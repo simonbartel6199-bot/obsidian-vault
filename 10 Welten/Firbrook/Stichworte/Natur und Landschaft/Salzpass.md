@@ -21,7 +21,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Zwei Lawinengalerien schützen die Passstraßen, eine am Salzpass (ca. 200 m lang, auf ca. 1.740 m) und eine am Pilgrims Pass (ca. 210 m, auf ca. 1.260 m).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Ghislain Reinhold]] · [[Eoin Rivière]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Eoin Rivière]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -47,6 +47,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Buch_der_Menschen_Doerfer#Main Street]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+  - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
   - [[Buch_der_Menschen_Firbrook#Bei den Stadtwerken]]
   - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
   - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

@@ -592,6 +592,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Gehöfte | Elspeth Rochon (67), Bäuerin |
 | Gehöfte | Benoît MacRae (45), Bauer |
 | Gehöfte | Maëlle Lavallée (26), Eselführerin |
+| Gehöfte | Tigris Pappas (40), Fuhrhalterin |
 | An der Ategnatastraße | Shona Pugh (61), Taxifahrerin |
 | An der Ategnatastraße | Uta Brandt (59), Verwaltungsangestellte in der Polizeiinspektion |
 | An der Ategnatastraße | Werner G. Fahr (54), Bezirksbeamter der Polizeiinspektion |
@@ -609,7 +610,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 | Arena und Arenapark | Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH |
 
-**Verteilung.** 65 Benannte, je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 66 Benannte, je zehn in vier Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

@@ -15,10 +15,10 @@ tags: [firbrook, stichwort, teilgebiet, entwurf]
 Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 
 ## Stichworte
-- Verteilung. 52 Benannte, je zehn in drei Teilgebieten, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38.
+- Verteilung. 53 Benannte, je zehn in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft elf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Kenji Wolff]]
+- [[Klosterbrunn]] · [[Mönchsufer]] · [[Kenji Wolff]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]

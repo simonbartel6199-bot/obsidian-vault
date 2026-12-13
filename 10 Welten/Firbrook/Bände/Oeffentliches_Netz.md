@@ -412,7 +412,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 
 **Der Ursprungsanker: die Mettenschicht von 1897.**
 - **Datum:** dritter Adventssonntag 1897.
-- **Was geschehen ist:** Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben. Im Advent darauf halten die Bergleute im Stollen eine Andacht, stellen elf Grubenlampen auf und lesen die Namen.
+- **Was geschehen ist:** Im tiefsten Stollen bricht Wasser aus einer Kluft; Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder; elf Bergleute sterben (Ortsband Candlewick, Kapitel 2).
 - **Wer beteiligt war:** die Bergleute von Candlewick, unter den Toten zwei Söhne des Cathal MacEachern und vier Spieler der Eishockeymannschaft.
 - **Was seither offen ist:** ob hinter der Kluft im tiefsten Stollen noch Silber liegt (Sage vom Silber hinter der Kluft, Geschichtsbuch, Die Mettenschicht).
 

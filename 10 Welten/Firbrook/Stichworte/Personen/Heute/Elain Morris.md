@@ -5,9 +5,9 @@ id: FB-P-01390
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01390"]
 alter: 70
-viertel: []
+viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Oeffentliches_Netz"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Elain Morris
@@ -15,17 +15,21 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-70 Jahre · Altstadtfreunde
+70 Jahre · Antiquarin und Altstadtführerin · Altstadtfreunde · Am Hauptplatz · Neustadt
 
 ## Stichworte
+- führt im Rat die Fraktion der Altstadtfreunde
+- Kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer
 - 5
 - die Altstadt, wie sie ist; Denkmal vor Neubau, Läden statt Ketten
 - Antiquarin und Altstadtführerin (Betrieb)
 - kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Hauptplatz]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+- [[Viertelband_Altstadt#13 · Menschen]]

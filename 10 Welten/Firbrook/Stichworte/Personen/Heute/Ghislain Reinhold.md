@@ -5,9 +5,9 @@ id: FB-P-01388
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01388"]
 alter: 64
-viertel: []
+viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Oeffentliches_Netz"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_West"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ghislain Reinhold
@@ -15,17 +15,21 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-64 Jahre · Bergwald
+64 Jahre · Bergführer · Bergwald · Am Stadtrand · Fischerwiek
 
 ## Stichworte
+- führt im Sommer auf dem Salzpass und im Rat die Fraktion Bergwald
+- Liest die Haushaltsvorlagen im Rucksack auf der Hütte
 - 7
 - Nationalpark, Wald und Wasser, Bahn statt Autos, kein Bauen am Bergfuß
 - Bergführer, im Sommer auf dem Salzpass (Verband: Bergsteigerverein)
 - liest die Haushaltsvorlagen im Rucksack auf der Hütte
 
 ## Verbunden mit
-- [[Nationalpark]] · [[Salzpass]]
+- [[Fischerwiek]] · [[Salzpass]] · [[Nationalpark]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+- [[Viertelband_West#13 · Menschen]]

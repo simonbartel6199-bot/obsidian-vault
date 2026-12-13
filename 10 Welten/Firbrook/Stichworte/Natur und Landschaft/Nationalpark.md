@@ -20,7 +20,7 @@ Der Nationalpark umfasst ca. 407 km², das ganze Gebirge außerhalb der Gemeinde
 - Erholungszone: ca. 27 km²
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Gebirge]] · [[Ghislain Reinhold]]
+- [[Tal]] · [[Vorland]] · [[Gebirge]]
 
 ## Fundstellen
 - [[Natur-und-Klimaband]]

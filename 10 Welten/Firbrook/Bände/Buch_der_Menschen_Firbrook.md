@@ -46,6 +46,8 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 *Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Café im Ratskeller, Schmuck- und Modeläden in den Bürgerhäusern.*
 
+**Elain Morris (70), Antiquarin und Altstadtführerin** — führt im Rat die Fraktion der Altstadtfreunde. Kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer.
+
 #### Leise Verbindungen
 
 Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann. Aziz und Rhys teilen sich den Sitz der Sparkasse im Aufsichtsrat der Arena, jede ein halbes Jahr.
@@ -81,6 +83,8 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 **Sylvie Gagnon (67), Führerin im Museum im Roten Turm** — ehrenamtlich, pensionierte Lehrerin. Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt.
 
 *Kleine Geschäfte ohne eigene Personen: Optiker, Haushaltswaren, Kleidung und Schuhe an der Untertorstraße, eine Pension in einem Steinhaus an der Salzstraße.*
+
+**Ariadne Chiasson (43), Wirtin** — führt ein Gasthaus in der Altstadt und im Rat die Fraktion Tal und Gast. Hat im Gastraum schon abgestimmt, bevor sie die Stammgäste fragt.
 
 #### Leise Verbindungen
 
@@ -164,6 +168,8 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 *Kleine Geschäfte ohne eigene Personen: Schreiner, Antikläden, kleine Cafés an den Plätzen, eine Pension in einem Fachwerkhaus am Rhiannonplatz.*
 
+**Tiziana Colin (58), Zimmermeisterin** — führt einen eigenen Zimmereibetrieb in der Neustadt und im Rat die Fraktion der Bürgerliste Firbrook. Rechnet jeden Antrag in Festmeter um und sagt dazu, wie viel Dach es gäbe.
+
 #### Leise Verbindungen
 
 Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste hin. Nehr bringt MacDonald im Herbst die ersten Äpfel; abends sitzen beide bei Keane, sie mit einem Tee. Moretti bindet die Sträuße, für die Claes die Ringe macht. Morrison liefert das Steinöl an Winter. Aubert und Faber teilen sich im Advent die Schulklassen.
@@ -228,7 +234,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern fünfzehn, am Hauptplatz mit dem Leiter der Tourist-Information und den beiden Vorständinnen der Sparkasse dreizehn, an der Untertorstraße mit der Museumsleiterin und dem Leiter der Stadtbibliothek zwölf, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 71, davon 37 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern und der Fraktionsvorsitzenden der Bürgerliste sechzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek und der Fraktionsvorsitzenden von Tal und Gast dreizehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 74, davon 40 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -358,6 +364,8 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 
 *Kleine Geschäfte ohne eigene Personen: weitere Ateliers, Werkstätten und kleine Läden in den Souterrains unter den Freitreppen.*
 
+**Michal Giroux (36), Tierärztin mit eigener Praxis** — jüngstes Ratsmitglied, als Einzige der Freunde des Murmeltiers. Zählt jedes Frühjahr mit den Rangern die Murmeltierbaue.
+
 #### Leise Verbindungen
 
 Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Modell. Daly spielt auf der Brücke, die Russo malt. Lambert angelt vor der Kneipe von Desjardins. Rioux gießt die Blumen über Bairds Werkstatt, und Baird hat ihr den Stock für die Kanne gebaut.
@@ -395,6 +403,8 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 **Rupert Whelan (56), Hausmeister der Grundschule Gartenfeld Nord** — war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen. Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln. Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge.
 
 *Kleine Geschäfte ohne eigene Personen: Lebensmittelmarkt, Grundschule Gartenfeld West, die übrigen Kitas und eine Apotheke im Wohngebiet.*
+
+**Timo Blanc (47), Fahrer im Winterdienst bei Bau Duffy** — sitzt als Einziger der Weißen Weihnacht im Rat. Schickt der Bürgermeisterin jeden Dezember seine eigene Schneeprognose.
 
 #### Leise Verbindungen
 
@@ -462,7 +472,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Je zehn Benannte in vier Teilgebieten und dreizehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 82, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 42 Frauen und 40 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Je zehn Benannte in drei Teilgebieten, im Kanalviertel mit der Tierärztin elf und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 84, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 43 Frauen und 41 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek
@@ -623,6 +633,8 @@ Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Sc
 
 *Kleine Geschäfte ohne eigene Personen: keine weiteren; am Rand liegen nur Wiekmarkt, Gärtnerei, Kleingärten, Wertstoffhof und Tierheim.*
 
+**Ghislain Reinhold (64), Bergführer** — führt im Sommer auf dem Salzpass und im Rat die Fraktion Bergwald. Liest die Haushaltsvorlagen im Rucksack auf der Hütte.
+
 #### Leise Verbindungen
 
 Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne. Kraft und Coleman sitzen im Wiekmarkt nebeneinander, Thomsen ist ihre Chefin. Findus und Brooks arbeiten im Tierheim, Tadsen kommt zu beiden. Seifert hat die Bank am Wertstoffhof gebaut, auf der Ehlers samstags sitzt.
@@ -632,7 +644,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Je zehn Benannte in den fünf Teilgebieten: 50, darunter 11 Inhaber aus Kapitel 9; 25 Frauen und 25 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Je zehn Benannte in vier Teilgebieten, am Stadtrand mit dem Bergführer elf: 51, darunter 11 Inhaber aus Kapitel 9; 25 Frauen und 26 Männer. Alter von 8 bis 79, Median rund 41. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 
@@ -865,6 +877,8 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 *Kleine Geschäfte ohne eigene Personen: keine; das Krankenhaus mit seiner Cafeteria und das Pflegeheim.*
 
+**Arianwen Merz (57), Pflegefachkraft am Klinikum Firbrook** — führt im Rat die Fraktion Gemeinsam fürs Tal. Schreibt ihre Reden im Nachtdienst; bei Beschlüssen zum Klinikum stimmt sie nicht mit.
+
 #### Leise Verbindungen
 
 Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schläft. Bramwell leitet die Station, auf der Rushworth die Kinder holt; ihre Tochter geht zu Crowther in die Klasse. Sutherland mischt die Salben, die Bramwell auf der Station braucht. Pendleton bringt die Kränze, unter denen Tilda singt. Farley läuft am Mönchsufer an Crowthers Hochwassermarke vorbei.
@@ -973,7 +987,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Je zehn Benannte in drei Teilgebieten, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 52, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Je zehn Benannte in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft elf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 53, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 
@@ -1119,6 +1133,8 @@ Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstag
 
 *Kleine Geschäfte ohne eigene Personen: die Kasse des Vertrauens am Hofladen Hamilton, der Eierautomat am Hof Wiegand.*
 
+**Tigris Pappas (40), Fuhrhalterin** — hält zwei Haflinger und einen Pferdeschlitten und sitzt als Einzige der Schlittenfreunde im Rat. Fährt im Winter Hochzeitspaare und Ratskollegen zur Sitzung.
+
 #### Leise Verbindungen
 
 Urquhart lehrt Finlay Hamilton das Treiben, Morag Hamilton verkauft die Wolle an Morrison. Lorenz Wiegand, Guérin und Ahlers arbeiten auf demselben Hof, Dorothea Wiegand backt sonntags für alle. Grube repariert die Melkmaschine, Sheehan kommt zu den Kälbern, und Lotta hat beiden einen Namen für ihr Lieblingskalb verraten.
@@ -1183,7 +1199,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 65 Benannte: je zehn in vier Teilgebieten, neunzehn an den Gehöften und sechs in der Arena, darunter 10 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 66 Benannte: je zehn in vier Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, darunter 10 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

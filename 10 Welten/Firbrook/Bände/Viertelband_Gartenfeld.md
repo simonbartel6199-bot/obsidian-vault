@@ -580,6 +580,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Im Kanalviertel | Oskar Lorenzen (22), Student |
 | Im Kanalviertel | Théo Lambert (17), Schüler |
 | Im Kanalviertel | Marga Rine (39), Feinkost am Kai |
+| Im Kanalviertel | Michal Giroux (36), Tierärztin |
 | Im Wohngebiet am Rand | Finola MacLean (36), Gärtnerei MacLean |
 | Im Wohngebiet am Rand | Clément Fontaine (37), Bäckerei Fontaine |
 | Im Wohngebiet am Rand | Lindsay Gray (62), Küsterin der Gärtnerkirche |
@@ -593,6 +594,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Im Wohngebiet am Rand | Rupert Whelan (56), Hausmeister der Grundschule Gartenfeld Nord |
 | Im Wohngebiet am Rand | Mila Kowalski (8), Schülerin |
 | Im Wohngebiet am Rand | Peter Silie (33), Gärtnerhof |
+| Im Wohngebiet am Rand | Timo Blanc (47), Fahrer im Winterdienst |
 | Gewerbe an der Bahn und Güterbahnhof | Hagen Jenkins (29), Radwerkstatt Jenkins |
 | Gewerbe an der Bahn und Güterbahnhof | Scott Moreau (45), Zimmerei Moreau |
 | Gewerbe an der Bahn und Güterbahnhof | Duncan Ross (42), Wagenmeister am Güterbahnhof |

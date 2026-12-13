@@ -5,9 +5,9 @@ id: FB-P-01386
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01386"]
 alter: 58
-viertel: []
+viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Oeffentliches_Netz"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tiziana Colin
@@ -15,9 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Bürgerliste Firbrook
+58 Jahre · Zimmermeisterin · Bürgerliste Firbrook · In den Gassen · Neustadt
 
 ## Stichworte
+- führt einen eigenen Zimmereibetrieb in der Neustadt und im Rat die Fraktion der Bürgerliste Firbrook
+- Rechnet jeden Antrag in Festmeter um und sagt dazu, wie viel Dach es gäbe
 - 11
 - solide Kasse, Ordnung, Vereine und Ehrenamt, die Selbstständigkeit des Tals
 - Zimmermeisterin mit eigenem Betrieb in der Neustadt (Betrieb)
@@ -27,5 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Neustadt]]
 
 ## Fundstellen
+- [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+- [[Viertelband_Altstadt#13 · Menschen]]

@@ -511,6 +511,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Hauptplatz | Finn Marsden (16), Schüler |
 | Am Hauptplatz | Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen |
 | Am Hauptplatz | Kyla Rhys (42), Vorstand der Sparkasse Firglen |
+| Am Hauptplatz | Elain Morris (70), Antiquarin und Altstadtführerin |
 | Untertorstraße und Salzstraße | Imke Hinrichs (47), Bäckerei Hinrichs |
 | Untertorstraße und Salzstraße | Emil Hinrichs (19), Bäckerlehrling |
 | Untertorstraße und Salzstraße | Norman Gardner (74), Kiosk am Untertor |
@@ -523,6 +524,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Untertorstraße und Salzstraße | Victorine Monti (46), Museumsleiterin |
 | Untertorstraße und Salzstraße | Leonard Fink (60), Leiter der Stadtbibliothek |
 | Untertorstraße und Salzstraße | Sylvie Gagnon (67), Führerin im Museum im Roten Turm |
+| Untertorstraße und Salzstraße | Ariadne Chiasson (43), Wirtin |
 | Diviciacosstraße und Pilgerstraße | Lorenz Brandt (36), Friseur Brandt |
 | Diviciacosstraße und Pilgerstraße | Kurt C. Hose (61), Herrenausstatter |
 | Diviciacosstraße und Pilgerstraße | Dr. Claire Bradshaw (52), Hausärztin |
@@ -547,6 +549,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | In den Gassen | Silvia Claes (53), Goldschmiedin |
 | In den Gassen | Gerd Nehr (66), Hobbygärtner |
 | In den Gassen | Käthe MacDonald (85), Bewohnerin |
+| In den Gassen | Tiziana Colin (58), Zimmermeisterin |
 | Am Speicherufer | Cerys Owen (34), Café am Steg |
 | Am Speicherufer | Nora Hesse (22), Studentin an der Isla-Hochschule |
 | Am Speicherufer | Blair Lindsay (31), Malerin |
@@ -562,7 +565,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Johanne Boudreau (60), Stand Alte Kartoffelsorten |
 | Wochenmarkt | Antke Lindberg (49), Stand Tannenhonig, Bienenwachskerzen, im Advent Christbäume |
 
-**63 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 32 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**66 Benannte** in den fünf Teilgebieten und auf dem Wochenmarkt; 35 Frauen und 31 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

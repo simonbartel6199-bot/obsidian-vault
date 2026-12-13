@@ -512,8 +512,9 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Mélanie Coleman (29), Postfiliale im Wiekmarkt |
 | Am Stadtrand | Rasmus Bell (19), Auszubildender bei Blanchard |
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
+| Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 50 Benannte, je zehn in den fünf Teilgebieten, davon 11 Inhaber aus Kapitel 9; 25 Frauen und 25 Männer, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 51 Benannte, je zehn in vier Teilgebieten, am Stadtrand mit dem Bergführer elf, davon 11 Inhaber aus Kapitel 9; 25 Frauen und 26 Männer, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ---
 

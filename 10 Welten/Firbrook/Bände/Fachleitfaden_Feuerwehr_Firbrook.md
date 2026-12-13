@@ -1394,7 +1394,7 @@ Essen und Trinken sind im Gefahren- und Übergangsbereich verboten.
 > [!info] In Firbrook
 > - **Alarm:** Für Gefahrstoffe gibt es das Stichwort „TH U Chemie“ mit HLF 20, AB Gefahrgut/Umwelt und AB Dekon; es führt der B-Dienst. Nachgefordert werden der AB Atemschutz/Strahlenschutz und die Messkräfte des Landes ([[Organisationsband_Feuerwehr|Organisationsband Feuerwehr, Kapitel 9]]).
 > - **Wer unter Chemikalienschutzanzug geht:** nur die zwölf CSA-Träger der Gefahrstoffgruppe unter der Gruppenführerin **Hana Tanaka**, je Einsatz ein Trupp im Gefahrenbereich, ein Sicherheitstrupp und ein Trupp zur Ablösung. Den Lehrgang Gefahrstoffe (rund 18 Stunden) gibt die Ausbildung der Stadt.
-> - **Dekon:** Die Sofort-Dekon richten die ersten Kräfte vom HLF 20 ein. Den Dekon-Platz mit dem AB Dekon besetzt eine Gruppe aus dem zweiten Abmarsch unter einer Gruppenführerin oder einem Gruppenführer.
+> - **Dekon:** Die Sofort-Dekon richten die ersten Kräfte vom HLF 20 ein; den Dekon-Platz besetzt der zweite Abmarsch (Organisationsband Feuerwehr, Kapitel 9).
 > - **Beratung:** Fachberaterin Chemie und Gefahrstoffe ist **Kathleen Garrido**, Leiterin des Wasserlabors der Stadtwerke; Hana Tanaka arbeitet dort bei ihr.
 > - **A und B:** Strahlenschutz- und Absperrmaterial und Dosimeter liegen im AB Atemschutz/Strahlenschutz; Messungen machen die Messkräfte des Landes.
 > - **Wo es vorkommt:** an den Tankstellen, im Gewerbegebiet an der Isabeaustraße, am Güterbahnhof, auf den Passstraßen und auf den Höfen; bei Öl auf Fluss und Kanälen mit den Ölsperren aus dem AB Gefahrgut/Umwelt.
