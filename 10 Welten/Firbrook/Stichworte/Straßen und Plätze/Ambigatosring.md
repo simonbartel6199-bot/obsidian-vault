@@ -37,6 +37,9 @@ die Randstraße rings um die Unterstadt am Stadtrand
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 1 · Talstation – Hauptplatz – Bahnhof]]
+  - [[Haltestellenregister#Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
 - [[Themenband_Wirtschaft_und_Handel]]

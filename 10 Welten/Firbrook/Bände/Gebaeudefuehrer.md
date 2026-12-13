@@ -3127,7 +3127,7 @@ Zusammen stehen in Zwinger, Hof und Vorburg **ca. 60** Bäume.
 
 ### ST-35 · Arena · **A**
 
-*Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1*
+*Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus gebogenen Metallpaneelen in Bändern aus Tannengrün, Kerzenrot und Lärchengold, Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1*
 
 **Adresse:** MacIlwraithstraße 1
 

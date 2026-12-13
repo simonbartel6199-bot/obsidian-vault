@@ -31,6 +31,8 @@ Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fion
   - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-49 · Berggasthäuser · E]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#2 · Passbusse]]
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1 · Überblick]]
 - [[Ortsband_Glenhaven]]

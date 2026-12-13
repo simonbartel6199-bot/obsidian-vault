@@ -70,6 +70,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
   - [[Geschichtsbuch#Der Verrat am Salzpass (1388)]]
   - … und 4 weitere Abschnitte
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#2 · Passbusse]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]

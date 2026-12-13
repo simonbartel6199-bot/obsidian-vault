@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus Metallpaneelen in Silber und Schwarz (vorläufig), Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1
+Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus gebogenen Metallpaneelen in Bändern aus Tannengrün, Kerzenrot und Lärchengold, Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen · Unterstadt, in der Mitte des Arenaparks, Längsachse von West nach Ost · MacIlwraithstraße 1
 
 ## Stichworte
 - Name: Rosalie-Bouchard-Arena, nach Rosalie Bouchard, der Kapitänin der ersten Meistermannschaft des Firbrook HK

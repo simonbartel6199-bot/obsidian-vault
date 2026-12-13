@@ -60,6 +60,8 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Geschichtsbuch#Die Totenmatten (1253)]]
   - [[Geschichtsbuch#Heute]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
 - [[Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Kirchacker#2.5 · Stadion und Festwiese]]

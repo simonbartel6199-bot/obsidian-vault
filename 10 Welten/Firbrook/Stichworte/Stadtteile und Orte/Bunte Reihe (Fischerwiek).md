@@ -49,6 +49,8 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Woher die Menschen stammen]]
   - [[Gesellschaftsstruktur#Die Familien der Bahn]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Fischerwiek#2.2 · Bunte Reihe]]

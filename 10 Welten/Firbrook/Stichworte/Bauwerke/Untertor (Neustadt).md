@@ -45,6 +45,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 1 · Talstation – Hauptplatz – Bahnhof]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]

@@ -45,6 +45,8 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
   - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
 - [[Oertliches_Netz_Unterstadt]]
   - [[Oertliches_Netz_Unterstadt#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Unterstadt#2.6 · Arena und Arenapark]]

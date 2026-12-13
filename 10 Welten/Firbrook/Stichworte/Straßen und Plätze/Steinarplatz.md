@@ -41,6 +41,8 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Buch_der_kleinen_Vereine#Stammtisch der Fischerfamilien]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]

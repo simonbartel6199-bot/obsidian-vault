@@ -66,6 +66,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Gebaeudefuehrer#ST-37 · Polizeiinspektion · C]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 1 · Talstation – Hauptplatz – Bahnhof]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn#2.5 · An der Ategnatastraße]]

@@ -41,6 +41,8 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-23 · Bahnhof mit Bahnhofsplatz · A]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#2 · Passbusse]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Gartenfeld#2.2 · Herluinstraße und Bahnhofsviertel]]

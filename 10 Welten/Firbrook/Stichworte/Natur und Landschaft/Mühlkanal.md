@@ -66,6 +66,8 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Geschichtsbuch#Die Feuerwehr (1862)]]
   - [[Geschichtsbuch#Der Aubry-Ring vor der Mauer (1908)]]
   - [[Geschichtsbuch#Das Hochwasser (1927)]]
+- [[Haltestellenregister]]
+  - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1862 · Gründung nach dem Brand]]
   - [[Organisationsband_Feuerwehr#Fahrzeuge]]
