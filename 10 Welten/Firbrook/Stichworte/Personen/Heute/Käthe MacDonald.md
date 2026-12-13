@@ -19,10 +19,11 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz
+- Wohnt im Erdgeschoss der Zunftgasse 14; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet *(Entwurf)*
 - Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren
 
 ## Verbunden mit
-- [[Neustadt]] · [[Cian Keane]] · [[Gerd Nehr]] · [[Litumaraplatz]] · [[Sonnenfeuer]]
+- [[Neustadt]] · [[Cian Keane]] · [[Gerd Nehr]] · [[Litumaraplatz]] · [[Zunftgasse]] · [[Esme Bartel]] · [[Sonnenfeuer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

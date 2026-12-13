@@ -164,7 +164,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Gerd Nehr (66), Hobbygärtner** — pensionierter Gärtner der Stadt, pflegt ungefragt die öffentlichen Gärten in den Blöcken, als wären sie seine. Hat zu jedem Obstbaum eine Meinung und zu jedem Kind, das Äpfel klaut, eine noch bessere.
 
-**Käthe MacDonald (85), Bewohnerin** — sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.
+**Käthe MacDonald (85), Bewohnerin** — sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Wohnt im Erdgeschoss der Zunftgasse 14; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet *(Entwurf)*. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.
 
 *Kleine Geschäfte ohne eigene Personen: Schreiner, Antikläden, kleine Cafés an den Plätzen, eine Pension in einem Fachwerkhaus am Rhiannonplatz.*
 
