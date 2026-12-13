@@ -15,10 +15,9 @@ tags: [firbrook, stichwort, teilgebiet, entwurf]
 Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 
 ## Stichworte
-- Verteilung. 54 Benannte, je zehn in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38.
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Mönchsufer]] · [[Simon Bartel]] · [[Kenji Wolff]]
+- [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Viertelband_Nordwest]]

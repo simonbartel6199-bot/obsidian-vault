@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1535,
+ "naechste": 1536,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15361,6 +15361,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Erzieher in der Kita der Freien evangelischen Gemeinde; Bunte Reihe"
+  },
+  {
+   "id": "FB-P-01535",
+   "seit": "2026-12-13",
+   "name": "Stella Julien",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Stella Julien.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Skilehrerin und Bergretterin; Einsatzkraft; An der Ategnatastraße"
   }
  ],
  "weltjahr": 2026,

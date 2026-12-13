@@ -983,6 +983,8 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 **Robyn Dawes (30), Leichtathletiktrainerin** — trainiert nachmittags die Jugend im Stadion und richtet den Kurpark-Lauf mit aus. Hat Harris Oldroyd erklärt, dass man über den Bannasteig nicht rennt, sondern geht, und ist dann selbst gerannt.
 
+**Stella Julien (26), Skilehrerin und Bergretterin** — unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache. Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht. *(Entwurf)*
+
 **Reuben Barker (19), Lehrling in der Friedhofsgärtnerei** — lernt bei Neil Radcliffe, gießt im Sommer die Gräber und im Winter nichts, und fährt die Gestecke im Advent mit dem Lastenrad über den Friedhof. Hört bei der Arbeit Musik, aber nur, wenn keine Beerdigung ist.
 
 *Kleine Geschäfte ohne eigene Personen: die Fahrschule, die Cafeteria der Stadtverwaltung.*
@@ -995,7 +997,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Je zehn Benannte in zwei Teilgebieten, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf: 54, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zehn Benannte an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation elf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf: 55, *(Entwurf)* darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 
