@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Truppführer
 - Maschinist, Vorbeugender Brandschutz
 - ja
-- werktags nachmittags mit der Rollenden Praxis in den Dörfern *(Entwurf)*
+- werktags nachmittags mit der Rollenden Praxis in den Dörfern
 - Stufe 1
 - Aussehen, Beruf, Wohnort, seit wann dabei, Helm und Eigenheit *(offen)*
 - siehe Vollprofil Simon Bartel
