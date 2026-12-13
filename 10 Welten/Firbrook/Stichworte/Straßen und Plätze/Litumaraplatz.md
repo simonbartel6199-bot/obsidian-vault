@@ -53,5 +53,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
   - [[Themenband_Weihnachten_und_Advent#15 · Ein Adventsabend]]
+- [[Vollprofil_Esme_Bartel]]
+  - [[Vollprofil_Esme_Bartel#X · Lieblingsorte und Hobbys]]
 - [[Zahlenregister]]
   - [[Zahlenregister#9 · Weihnachten und Advent]]

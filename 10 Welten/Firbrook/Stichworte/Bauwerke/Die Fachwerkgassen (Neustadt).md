@@ -43,3 +43,5 @@ Baujahre 1275–1320, Ladenfronten 1880er · Fachwerk über steinernen Erdgescho
   - [[Viertelband_Altstadt#1274 · Der Stadtbrand]]
   - [[Viertelband_Altstadt#3 · Straßen und Bebauung]]
   - [[Viertelband_Altstadt#Die Bebauung]]
+- [[Vollprofil_Esme_Bartel]]
+  - [[Vollprofil_Esme_Bartel#VI · Wohnen]]

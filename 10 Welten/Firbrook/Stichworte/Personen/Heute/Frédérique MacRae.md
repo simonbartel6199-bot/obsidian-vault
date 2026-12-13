@@ -7,7 +7,7 @@ aliases: ["FB-P-01537"]
 alter: 25
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Frédérique MacRae
@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet
 - Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen
 - Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals
+- Tätowiererin; mehr dazu in Kapitel VIII
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Thibodeaustraße]] · [[Esme Bartel]]
@@ -28,3 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]
+- [[Vollprofil_Esme_Bartel#VII · Freunde]]

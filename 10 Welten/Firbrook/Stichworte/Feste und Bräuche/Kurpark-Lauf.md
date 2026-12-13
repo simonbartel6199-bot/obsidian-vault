@@ -17,6 +17,7 @@ Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der 
 - Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung — rechnet jede Abschlagszahlung erst im Kopf, dann am Rechner, und lag noch nie daneben; beim Kurpark-Lauf fährt er als Schlussradler hinter dem Feld her.
 - Sonntag im Juli — Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle · Kurpark, Bannasteig · TV Firbrook 1848 · *formelbasiert* · für alle, die mitlaufen
 - Im Sommer spielt jeden Sonntag eine Kapelle im Musikpavillon des Kurparks, und einmal im Jahr läuft die halbe Stadt beim Kurpark-Lauf durch den Park und den Bannasteig hinauf zur Quelle; die Linden blühen, und auf den Wiesen blüht es, bis gemäht wird.
+- Erscheint zum Kurpark-Lauf des TV Firbrook 1848 in Rennanzug und Helm und behauptet steif und fest, auf dem Plakat habe „Rennen“ gestanden.
 
 ## Verbunden mit
 - [[Kurpark (Klosterbrunn)]] · [[Harris Oldroyd]] · [[Flynn Stanley]] · [[Jayden Birch]] · [[Robyn Dawes]] · [[Jory Douglas]] · [[Bannasteig]]
@@ -46,3 +47,5 @@ Jory Douglas (58), Leitung des kaufmännischen Bereichs und Stellvertretung der 
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#XV · Eigenheiten auf einen Blick]]

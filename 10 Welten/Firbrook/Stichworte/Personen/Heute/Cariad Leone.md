@@ -7,7 +7,7 @@ aliases: ["FB-P-01416"]
 alter: 22
 viertel: ["[[Candlewick]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cariad Leone
@@ -24,6 +24,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team
 - Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest
 - Will die Serie gewinnen, bevor Morcant Griffin aufhört
+- seine Teamkollegin bei Firglen Racing
+- Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil
+- Den Teamchat füllt er mit Memes, sie mit Rundenzeiten
 
 ## Verbunden mit
 - [[Candlewick]] · [[Firglen]] · [[Morcant Griffin]]
@@ -34,3 +37,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Starterfelder#Kapitel 3 · Tourenwagen]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
+- [[Vollprofil_Simon_Bartel#VII · Freunde]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-01538"]
 alter: 26
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Maïka Robin
@@ -20,6 +20,9 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur
 - Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf
+- Partnerin im Kindergottesdienst der FeG
+- Samstags sitzen sie in Esmes Gaube und bereiten den Sonntag vor, Maïka die Geschichte, Esme die Deko dazu
+- Ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Agatha-MacCorquodale-Schulen]] · [[Netzgasse]] · [[Esme Bartel]]
@@ -27,3 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
 - [[Viertelband_West#13 · Menschen]]
+- [[Vollprofil_Esme_Bartel#VII · Freunde]]

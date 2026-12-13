@@ -39,3 +39,5 @@ Baujahre 1840–1960 · englische Steincottages aus Kalkbruchstein · Klosterbru
   - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#3 · Straßen und Bebauung]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#VI · Wohnen]]

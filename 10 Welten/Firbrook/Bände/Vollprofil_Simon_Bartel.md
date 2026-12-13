@@ -1,0 +1,292 @@
+# Vollprofil Simon Bartel
+
+**Zweck:** das Vollprofil der Hauptfigur Simon Bartel (FB-P-00849) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
+
+**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
+
+**Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
+
+---
+
+### I · Steckbrief
+
+| Feld | Angabe |
+|---|---|
+| **Name** | Simon Bartel |
+| **Geburtsdatum** | 6. Januar 1999 · 27 Jahre |
+| **Körpergröße** | 1,73 m |
+| **Wohnort** | Mönchsufer 14, Klosterbrunn |
+| **Beruf und Arbeitgeber** | Notfallsanitäter in der Hausarztpraxis Dr. Valérie Côté im Medizinischen Versorgungszentrum, Kirchacker |
+| **Beziehungsstatus** | Single |
+| **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache · Malteser Rettungsdienst, ehrenamtlich auf dem RTW · Freie evangelische Gemeinde, Band · Automobilclub Salzpass, Firglen Racing |
+
+### II · Aussehen und Stil
+
+**Maße und Figur.** 1,73 m, 66 kg *(veränderlich)*; kompakt und athletisch-schlank, die meiste Muskulatur in den Oberschenkeln.
+
+**Körper:** kompakt und athletisch-schlank, auf den ersten Blick unauffällig — kein Kraftprotz, aber bis ins Detail durchtrainiert. Schultern schmal bis mittelbreit, sauber definiert; Brustkorb schmal und flach; Bauch straff und flach, ohne übertriebene Definition; Arme schlank und sehnig, die Oberarme definierter; Hüften schmal, knapper Übergang zu den Oberschenkeln; Oberschenkel kräftig und definiert, hier sitzt die meiste sichtbare Muskulatur; Waden klar definiert; Rücken schmal und sportlich straff, das Kreuz etwas breiter, quadratisch symmetrisch.
+
+**Haut:** leicht gebräunt *(veränderlich)* und trotzdem hell, porig, überall kleine Muttermale, keines auffällig.
+
+**Gesicht:** oval bis leicht länglich, klare Kontur, jung; Augen mittelbraun, ruhig, direkt, leicht tiefliegend; Bart 3–6 mm, gestutzt und gleichmäßig gepflegt *(veränderlich)*.
+
+**Ergänzungen**
+
+- **Frisur** *(veränderlich)*: nach dem Kleiderschrank (6 · a), Haarfarbe nussbraun: Fade mit Textur — Seiten und Nacken sehr kurz, High Fade von der Haut bis auf wenige Millimeter, Oberkopf mittellang, texturiert und nach oben-hinten gestylt, kein Scheitel, saubere Konturlinie an Schläfe und Nacken.
+- **Brille:** nach dem Kleiderschrank (5 · f): Ray-Ban, runde Panto-Form mit dünner schwarzer Metallfassung, schmale Bügel mit schwarzen Enden, klare Gläser.
+- **Tattoos** (Kleiderschrank 7): Leuchtturm-Sleeve am rechten Arm von der Schulter bis zum Handgelenk (rot-weiß gestreifter Leuchtturm vor roter Sonnenscheibe, Steilküste mit Haus, Brandung, Möwen, Strandgras; schwarz-grau mit Aquarellflächen in Rot und Blau); Campingbus in Fineline am linken Unterarm innen (Bus mit Aufstelldach unter Mondsichel und Sternen, daneben eine Tanne).
+- **Veränderlich:** Frisur, Bart, Bräune, Gewicht.
+
+**Stil** (Kleiderschrank 2–5): Schwarzer Band-Merch, kantiges Leder und Küstenmotive — und einmal im Jahr eine Wand aus Strick. Basisfarben Schwarz, Anthrazit, Jeansblau und Marineblau; Akzente Gold, Giftgrün, Mint-Türkis und Weinrot aus den Bandprints. Die Stücke, die man immer an ihm sieht:
+
+- schwarze Bandshirts und Hoodies (Shadow of Intent, Heaven Shall Burn, Immortal Disfigurement)
+- Lederjacken (Café-Racer-Vintage-Jacke, Bikerjacke) und ein knöchellanger dunkelgrauer Trenchcoat
+- mittelblaue Jeans (Slim Fit, Destroyed) und das karierte Flanellhemd
+- Segeltau-Armbänder (Marine-Rot, Altrosa), Lederarmband-Set, goldene Kreuzkette, Smartwatch
+- schwarzer Laufschuh (adidas) im Alltag
+- in der Weihnachtszeit: dreizehn Ugly Christmas Sweater
+
+Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapitel XII.
+
+### III · Persönlichkeit
+
+**Kernwesen.** Simon lebt nach dem, was er für richtig hält, und sagt das selten mit großen Worten. Seine Überzeugungen geben die Richtung vor. Seine Fürsorge zeigt er durch das, was er tut, und versteckt sie dabei hinter trockenem Humor. Wenn es eng wird, macht er die Lage kleiner, als sie ist: für die anderen, damit sie ruhig werden, und für sich, damit er handeln kann. Aus diesen drei Strängen erklärt sich fast alles an ihm. Er ist Christ und hört Metal und sieht darin keinen Widerspruch. Im Einsatz ist er der Ruhigste im Raum, und in einem fremden Raum wird er leiser als alle anderen.
+
+**Werte und Antrieb.** Er glaubt, und er trägt das so offen wie seine Bandshirts, auch wenn beides auf den ersten Blick nicht zusammenpasst. Er will ein bisschen anders sein, ohne sich dafür zu verstellen. Gerechtigkeit, Nächstenliebe und Umweltschutz sind ihm wichtig. Sonst eher zurückhaltend, wird er bei diesen Themen unnachgiebig, rückt nicht ab und kann sehr überzeugend für seine Sache einstehen. Ein besonders großes Herz hat er für das Rettungswesen, für Feuerwehr und Seenotretter.
+
+**Unter Druck.** Er bleibt ruhig und sachlich, als Gruppenführer an der Hauptwache, auf dem RTW und auf der Rollenden Praxis in den Dörfern. Wenn es schnell gehen muss, entscheidet er pragmatisch und unkonventionell. Dass dabei etwas dreckig oder unsauber wird, nimmt er bewusst in Kauf: improvise, adapt, overcome. Der Sarkasmus bleibt dabei, er passt sich nur der Lage an. Spitzzüngig wird er, wenn jemand einen klaren Auftrag nicht versteht oder ihn absichtlich missversteht. Patzig wird er, wenn unter Zeitdruck jemand Unnötiges tut oder Offensichtliches übersieht. Fehler spricht er mit trockenen Fragen an. Den Trupp, der den Verteiler an die falsche Ecke legt, fragt er: „Sicher, dass der da hingehört?“ Einen Mann, der blutend am Boden seiner Werkstatt liegt, fragt er zuerst ruhig: „Was machen Sie denn da?“ Einen Blutdruck, der auf der Rollenden Praxis aus dem Rahmen fällt, kommentiert er mit „Oh. Das ist aber nicht normal.“ Im Rennwagen bleibt er am Funk genauso ruhig, wenn hinter ihm etwas schiefgeht. Seine Ruhe hat zwei Seiten. Sie zeigt Patienten, seiner Gruppe und aufgeregteren Kolleginnen und Kollegen, dass jemand die Lage im Griff hat. Zugleich schützt sie ihn selbst, weil er solche Lagen so besser bewältigt.
+
+**Humor und Kommunikationsstil.** Wer ihn kennt, erlebt ihn sarkastisch-zynisch und humorvoll, mit einem Wortwitz, der praktisch nie ausgeht. Seine Wortwitze haben Niveau, und bei Vergleichen ist er in seinem Element. Auf Suggestivfragen und halbe Sätze antwortet er mit einer Gegenfrage oder mit genau dem Gegenteil des Erwarteten. Wer Offensichtliches als etwas Besonderes verkaufen will, bekommt eine zynische Suggestivfrage zurück. Lagen spielt er gern herunter. Dad Jokes gehören für ihn dazu, und er hat eine ausgeprägt alberne Ader, mit der er eine ganze Situation ins Lächerliche ziehen kann. Sein Humor reicht von sehr trocken bis tiefschwarz. Im richtigen Rahmen scherzt er auch über Dinge, die er eigentlich bekämpft, aber nie beleidigend und nur mit Freunden, die denselben Humor und dieselben Werte teilen. Für ihn ist das eine sarkastische Antwort auf die Grundhaltung vieler Menschen in der Gesellschaft. Er hat ein großes Repertoire an Memes, viele davon als Sticker griffbereit.
+
+**Schwächen und Widersprüche.** Er schiebt Dinge auf, vor allem alles, was ein Telefonat bräuchte. Dafür findet er lieber Umwege. Er weiß, dass er selbst Nachlässigkeiten zeigt, die ihn bei anderen auf die Palme bringen würden. Das erkennt er selbstkritisch an, ohne es ganz aufzulösen. Neben größeren, älteren Menschen fühlt er sich wegen seiner Größe manchmal nicht ganz erwachsen. Dieser leise Selbstzweifel hat mit seinem Können wenig zu tun. Fremden gegenüber geht er Konfrontationen aus dem Weg, wenn sie nicht nötig sind, und Unangenehmes schiebt er auch hier lieber auf.
+
+**Beziehungen.** In vertrauter Umgebung und unter Leuten, zu denen er wirklich gehört, bei der Feuerwehr, in der Band der Gemeinde, bei Freunden und in der Familie, ist er einfach er selbst. Dort ist sein Sarkasmus keine Fassade, sondern seine offene, ehrliche Art. Dort übernimmt er auch gern die Führung und verbessert Dinge lieber selbst, als sie hinzunehmen. Nur in neuen Runden, in denen er noch nicht angekommen ist, hat er manchmal das Gefühl, eher mitzulaufen. Dann rutscht er gelegentlich in eine überspitzte Version seiner selbst, die ihm hinterher ein bisschen unangenehm ist. Nach solchen Gesprächen grübelt er, was er besser hätte sagen können. Dahinter steckt keine Berechnung, sondern der Anspruch, sich klarer auszudrücken.
+
+**Verborgenes.** In neuen, unvertrauten Umgebungen fühlt er sich manchmal klein, im übertragenen und im wörtlichen Sinn. Er kommt sich dann vor wie jemand, der gerade volljährig geworden ist und zwischen lauter Erwachsenen steht, weil ihm Erfahrung und die Zeit fehlen, in der man dazugehört. Auf dem RTW der Malteser war er das Gegenteil: Er ging voran, sprach Dinge an, und auch Ältere und Erfahrenere vertrauten ihm. In der Praxis von Dr. Côté, seit einem Jahr, fehlt ihm dieses Fundament noch. Aus der Arbeit nimmt er die Patienten mit, die allein sind, und die Einsätze, die nicht gut ausgegangen sind. Er erzählt nicht davon, sondern sitzt abends am Schlagzeug, bis es in ihm leiser wird. **Wer davon weiß:** seine Schwester Esme, die ihn in- und auswendig kennt. Dr. Côté ahnt es, ohne dass er es ihr gesagt hat. Alle anderen merken es nicht direkt.
+
+### IV · Beruf
+
+**Notfallsanitäter in der Hausarztpraxis.** Simon arbeitet seit Januar 2026 als Notfallsanitäter in der Hausarztpraxis von Dr. Valérie Côté, der ersten Praxis links im Medizinischen Versorgungszentrum am Aubry-Ring in Kirchacker (Themenband Gesundheitsversorgung). Nach dem Abitur 2018 an den MacCorquodale-Schulen lernte er drei Jahre bei den Maltesern: an der Berufsfachschule außerhalb des Tals, auf der Lehrrettungswache in Klosterbrunn und im Krankenhaus. Ab 2021 fuhr er hauptberuflich RTW, bis ihm Ende 2025 der Schichtdienst zu viel wurde.
+
+**Ein Arbeitstag.** In der Praxis arbeitet er von Montag bis Donnerstag. Vormittags nimmt er Blut ab, schreibt EKGs, versorgt Wunden und übernimmt die Notfälle, die unangemeldet durch die Tür kommen, damit Dr. Côté weiter Sprechstunde halten kann. Nachmittags fährt er mit ihr in der Rollenden Praxis in eines der Dörfer. Dort baut er auf, misst, verbindet und kennt nach einem Jahr die meisten Leute beim Vornamen. Einmal in der Woche fährt er ehrenamtlich einen Tagdienst auf dem RTW der Malteser (Organisationsband Rettungsdienst), meistens freitags von 7 bis 19 Uhr.
+
+**Was er gut kann, was nicht.** Er ist gut in allem, was schnell gehen muss: Notfälle sortieren, Ruhe hineinbringen, improvisieren, wenn das Material nicht reicht. Ältere Patienten mögen ihn, weil er ihnen Zeit lässt und sie trotzdem zum Lachen bringt. Schlecht ist er am Telefon. Rückrufe schiebt er auf, bis Kayleigh O'Brien am Empfang ihn daran erinnert, und das kommt oft vor.
+
+**Wie er zu seiner Arbeit steht.** Seine Berufung bleibt der Rettungsdienst, deshalb gibt er die Freitagsschicht nicht her. Die Praxis ist für ihn kein Abstieg, sondern das bessere Maß: feste Zeiten, Abende, an denen er planen kann, und Wochenenden, die immer frei sind — für die Heimspiele der Frauen des Firbrook HK, für seine Dauerkarte bei Firbrook Athletic und für die Rennwochenenden am Glenhaven Ring. Dazu die Dörfer, in denen er nicht nur im schlimmsten Moment kommt. Neu ist ihm noch, dass er dort nicht der Erfahrenste ist (Kapitel III, Verborgenes).
+
+**Feuerwehr.** Ehrenamtlich Brandmeister und Gruppenführer an der Hauptwache, seit 2015, mit 16 in die Einsatzabteilung, Helm und Atemschutzgerät AL·EX 015; Truppführer, Maschinist, Vorbeugender Brandschutz. Stufe 1 über den Arbeitsplatz am Aubry-Ring, rund 150 m von der Wache; montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW (Organisationsband Feuerwehr Kap. 6; Personenband Feuerwehr).
+
+**Wirtschaftliche Lage.** Dr. Côté zahlt ihn nach dem Tarif des Rettungsdienstes, rund **3.700 €** brutto im Monat. Weil das Haus am Mönchsufer ihm gehört, zahlt er keine Miete, nur die Nebenkosten und das, was ein Haus von 1850 laufend braucht. Er leistet sich Instrumente, Kamera, das gebrauchte Reisemobil, das ihm die Familie mitfinanziert hat, und den geleasten Volvo. Den Rennsport tragen die Sponsoren. Was nicht sein muss, kauft er nicht.
+
+### V · Herkunft und Familie
+
+**Aufgewachsen** ist Simon im Holzhaus seiner Eltern in Kirchacker, am Rand zwischen Ziegenweiden und Aubry-Ring, in einer Familie, in der immer jemand arbeitete und trotzdem jemand da war. Geboren wurde er im Krankenhaus in Klosterbrunn, ein paar hundert Meter vom Cottage seiner Großeltern am Mönchsufer, in dem er heute wohnt.
+
+**Familie:**
+
+| Person | Alter | Verhältnis |
+|---|---|---|
+| Gérald Bartel | 78 | Großvater; hat Haustechnik Bartel aufgebaut; lebt mit Isabel im Pflegeheim am Aubry-Ring |
+| Isabel Bartel | 75 | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989 |
+| Damien Bartel | 56 | Vater; führt Haustechnik Bartel |
+| Monique Bartel, geb. Houde | 54 | Mutter; Pflegefachfrau der Diakoniestation |
+| Esme Bartel | 24 | jüngere Schwester; Floristin (Vollprofil); kennt ihn in- und auswendig |
+
+**Was prägt.** Von der Großmutter hat er die Halle: Mit ihr saß er schon als Kind bei den Heimspielen der Frauen auf der Tribüne. Vom Großvater und vom Vater hat er die Hände, die anpacken, und den Satz, dass man etwas selbst repariert, bevor man es wegwirft. Von der Mutter hat er den Blick für Menschen, die Hilfe brauchen und nicht darum bitten. Dass weder er noch Esme in den Betrieb gingen, hat in der Familie nie jemand übel genommen; wer ihn einmal übernimmt, ist offen.
+
+**Kontakt heute.** Die Großeltern sieht er fast jeden Tag: Das Pflegeheim liegt am Aubry-Ring gegenüber dem Versorgungszentrum, und in der Mittagspause schaut er hinüber. Sonntagabends essen er und Esme meistens bei den Eltern in Kirchacker, wenn kein Rennen und kein Spiel dazwischenkommt.
+
+### VI · Wohnen
+
+**Wo und seit wann.** Simon wohnt allein im Cottage seiner Großeltern am **Mönchsufer 14** in Klosterbrunn, zweigeschossig, aus honigfarbenem Kalkbruchstein, mit Steinplattendach und dem Garten zum Kanal. Eingezogen ist er im Frühjahr 2024, als Gérald und Isabel ins Pflegeheim am Aubry-Ring gingen und ihm das Haus überschrieben. Davor wohnte er zur Miete in einer kleinen Wohnung in Klosterbrunn, nah an der Rettungswache der Malteser. Das Haus und die Gegend beschreiben der Gebäudeführer (ST-29) und der Viertelband Nordwest.
+
+**Form.** Eigentum, überschrieben von den Großeltern. Die Haustür ist salbeigrün, an der Hauswand zum Kanal sitzt die Hochwassermarke von 1927. Im Flur hängt das Meisterfoto der Großmutter von 1989, und das bleibt dort.
+
+**Seine Räume.** Oben unter dem Dach liegt das Zimmer mit Blick auf den Kanal. Dort hängen die beiden Gitarren an der Wand, und auf dem Schreibtisch liegt die Kamera. Sein eigentlicher Raum ist aber der steinerne Schuppen hinten im Garten. Mit Großvaters Hilfe hat er ihn gedämmt, und dort steht das Schlagzeug. Die Nachbarn hören es nur, wenn die Tür offen ist.
+
+**Was ihm das Wohnen bedeutet.** Das Haus ist sein Lebensprojekt, und zugleich lässt er es so, wie es war. Er hat die Heizung erneuert, Haustechnik Bartel natürlich, und den Schuppen ausgebaut. Den Garten pflegt er so, wie die Großmutter ihn angelegt hat, mit Rosen, Stockrosen und dem Apfelbaum am Wasser. Bei jedem Besuch fragt der Großvater, ob die Heizkörper warm werden.
+
+### VII · Freunde
+
+**Der enge Kreis.**
+- **Clémence Fournier (28)** kam 2022 zum Fotografieren zur Hauptwache und blieb. Seitdem ziehen die beiden mit ihren Kameras los, zu Übungen, an den Ring und in die Berge, und streiten über Brennweiten. Sie ist die, die sich zuerst meldet.
+- **Cariad Leone (22)**, seine Teamkollegin bei Firglen Racing. Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil. Den Teamchat füllt er mit Memes, sie mit Rundenzeiten.
+- **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
+
+**Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson. Die anderen Hauptfiguren laufen ihm ständig über den Weg, in der Stadt, an der Strecke und bei den Spielen, ohne dass daraus bisher mehr geworden ist.
+
+**Kontakt.** Er schreibt lieber, als dass er anruft, und antwortet meistens mit einem Sticker. Wer anruft, ist fast nie Simon. Das Verhältnis zueinander führt das private Beziehungsnetz.
+
+### VIII · Beziehungsdynamik
+
+**Stand.** Simon ist Single, offen für eine Beziehung, aber er sucht nicht aktiv. Er interessiert sich für Frauen. Aktuell gibt es niemanden, für den er sich romantisch interessiert. Zwischen Praxis, Freitagsschicht, Feuerwehr, Haus, Halle und Ring fehlt ihm nichts so sehr, dass er danach suchen würde. Wenn ihm jemand begegnet, wird er es aber nicht abwehren.
+
+**Frühere Beziehungen.** Er hatte ein paar Freundinnen, wie jeder andere auch. Keine hat große Spuren hinterlassen, weder gute noch schlechte. Die Beziehungen gingen zu Ende, ohne dass jemand daran zerbrach. Zu seiner letzten Freundin, **Stella Julien**, hat er noch guten Kontakt. Es endete ohne Streit, weil sie mehr am Berg war als im Tal. Bei gemeinsamen Einsätzen von Feuerwehr und Bergwacht laufen sie sich über den Weg, und sie verrät ihm die Stellen für seine Fotos. Das Verhältnis der beiden führt das private Beziehungsnetz.
+
+**In einer Beziehung.** Er ist dort der, der er im engen Kreis ist, nicht der Zurückhaltende aus den neuen Runden. Er übernimmt gern Dinge, plant die Fahrt im Reisemobil, kocht und repariert, was klemmt. Er nimmt die Partnerin mit in seine Welten: an den Ring, in die Halle, zum langen Tisch der Gemeinde. Dabei lässt er ihr ihre eigenen. Eifersucht liegt ihm fern, Verlässlichkeit ist ihm wichtig.
+
+**Was er braucht.** Jemanden, der seinen Humor nicht nur aushält, sondern zurückgibt, und der hinter dem Sarkasmus die Zuneigung erkennt. Er braucht Raum für seine Termine und jemanden, der akzeptiert, dass der Piepser manchmal mitten im Abendessen losgeht. Und er braucht jemanden, der ihn hin und wieder daran erinnert, dass er nicht der Kleinste im Raum ist, auch wenn er sich so fühlt.
+
+**Was er gibt.** Ruhe in Lagen, in denen andere nervös werden. Er hört aufmerksam zu und merkt sich Dinge, die man nur einmal nebenbei erwähnt hat. Er ist praktisch da: holt ab, bringt vorbei, steht vor der Tür, wenn etwas kaputt ist. Und er bringt sie zum Lachen, auch an Tagen, an denen es eigentlich nichts zu lachen gibt.
+
+**Konfliktmuster.** Anders als bei Fremden spricht er Konflikte hier offen an, ruhig und ohne Umweg. Er sagt, was ihn stört, und will es klären, bevor es sich festsetzt. Der Sarkasmus bleibt dabei draußen. Wenn er ernst wird, merkt man es daran, dass die Witze aufhören. Hinterher grübelt er trotzdem, ob er es besser hätte sagen können, und schreibt manchmal noch einen Satz nach.
+
+**Wie er Zuneigung zeigt.**
+- **Durch Tun:** Er kocht, repariert und ist da, wenn es brennt, im übertragenen und manchmal im wörtlichen Sinn.
+- **Durch Aufmerksamkeit:** Er schickt das genau passende Meme, Foto oder Lied. Er merkt sich die kleine Sache, die sie einmal erwähnt hat, und bringt sie Wochen später mit.
+- **Durch Necken:** Was sich liebt, das neckt sich. Je mehr ihm jemand bedeutet, desto mehr sarkastische Sprüche bekommt sie ab, liebevoll und nie verletzend. Wer ihn kennt, weiß: Ein Spruch von Simon ist ein Kompliment.
+
+### IX · Auftreten nach außen
+
+**Erster Eindruck.** Wer ihn nicht kennt, lernt zuerst einen zurückhaltenden jungen Mann kennen, der auf den ersten Blick etwas unstrukturiert und chaotisch wirkt. Er macht höchstens kleine, passende Bemerkungen. Von Zynismus oder echtem Sarkasmus ist in dieser Phase noch nichts zu spüren. Dass er Christ ist und Metal hört, zeigt er von Anfang an offen: Die goldene Kreuzkette hängt über dem Bandshirt.
+
+**Ruf in der Stadt.** In den Dörfern ist er „der von der Rollenden Praxis“, an der Hauptwache „der Gruppenführer, der Rennen fährt“ und am Ring „die 87 von Firglen Racing“. Die meisten kennen nur eine dieser Seiten.
+
+**Netzwerke.** Simon hat ein Konto für Fotos. Dort zeigt er Berge im ersten Licht, den Kanal im Nebel, Rennwagen in der Kurve und Übungen der Feuerwehr von außen. Er postet ein- bis zweimal in der Woche, Storys von den Rennwochenenden auch öfter. Die Bildunterschriften sind meistens ein einziger trockener Satz. Den Rennauftritt mit Sponsoren pflegt Firglen Racing; Simon liefert die Bilder dazu und teilt die Beiträge.
+
+**Was er nicht zeigt.** Patienten und Einsätze zeigt er nie, auch nicht von hinten, wegen der Schweigepflicht und aus Anstand. Familie, Haus und Stella kommen ebenfalls nicht vor. Sich selbst zeigt er selten, am ehesten im Rennanzug oder im Ugly Christmas Sweater.
+
+**Bild und Person.** Online wirkt er ruhig, ein Fotograf mit gutem Auge und ein Fahrer, der schnell ist. Den albernen, sarkastischen Simon bekommt nur zu sehen, wer mit ihm schreibt: in Memes, Stickern und Sprachnachrichten, die er nie schickt.
+
+**Wer zusieht.**
+- Esme kommentiert jeden Beitrag mit einem Seitenhieb.
+- Clémence Fournier kritisiert die Brennweiten.
+- Cariad Leone teilt die Rennbilder schneller als er selbst.
+- Die Großmutter hat kein Konto. Er druckt ihr die besten Bilder aus und bringt sie ins Pflegeheim, wo sie an ihrer Zimmertür hängen.
+
+### X · Lieblingsorte und Hobbys
+
+**Rennsport.** Simon fährt seit 2022 für Firglen Racing in der Tourenwagen-Clubserie am Glenhaven Ring, den Audi RS 3 LMS TCR mit der 87 (Vereinsbuch Motorsport, Kapitel 3; Wagen, Anzug und Helm in Kapitel XII). Die 87 ist die Nummer seiner Großmutter Isabel aus ihren Jahren beim Firbrook HK; Esme trägt sie in der zweiten Mannschaft. Die Saison läuft von Juni bis September (Rennkalender). Motorsport hebt er sich fürs Wochenende auf. In der Werkstatt von Morcant Griffin in Candlewick ist er nur selten, wenn vor einem Rennen etwas anzupassen ist. Seit 2025 fährt Cariad Leone im Team. Bezahlt wird der Sport über die Sponsoren, Zeit kostet er reichlich.
+
+**Die großen Serien am Ring.** Bei fast jedem Rennen der großen Serien ist er an der Strecke, bei IMSA, WEC, GT World Challenge und Intercontinental GT, als Zuschauer mit Kamera und meistens mit Clémence Fournier. Sein Platz ist die Tribüne an der Startbrücke, beim Zwölfstundenrennen auch die Nacht hindurch.
+
+**Handball.** Die Heimspiele der Frauen des Firbrook HK in der Rosalie-Bouchard-Arena verpasst er kaum. Als Kind saß er dort neben der Großmutter, die heute die meisten Spiele im Pflegeheim am Radio hört. Zu den großen Spielen holt er sie ab, und sie sitzen wieder nebeneinander.
+
+**Fußball.** Er hat eine Dauerkarte für Firbrook Athletic, Stehtribüne in der Ostkurve, hinter der Glasfront.
+
+**Musik.** Metal ist ein großer, eher unterschwelliger Teil von ihm. Seine Favoriten sind Heaven Shall Burn, Trivium, Shadow of Intent, Fit for an Autopsy, Knocked Loose, Whitechapel, Wolves in the Throne Room, Gojira, The Butcher Sisters, Thrown, Infant Annihilator, Lorna Shore, Paleface Swiss, Gaerea, Kanonenfieber und Thy Art Is Murder, und die Liste ist noch viel länger. Konzerte in der Arena nimmt er mit, für Festivals außerhalb des Tals fährt er im Reisemobil. Zu Hause spielt er Gitarre und Schlagzeug, in der Band der Freien evangelischen Gemeinde unter Florin Karlsson die Gibson.
+
+**Fotografie.** Mit der Sony zieht er los, in die Berge an die Stellen, die Stella Julien ihm verrät, an den Ring und an den Kanal im Nebel. Unterwegs ist er allein oder mit Clémence.
+
+**Reisemobil.** An Rennwochenenden, den eigenen und denen der großen Serien, bleibt er am liebsten von Freitag bis Sonntag an der Strecke, statt abends nach Hause zu fahren. Das Reisemobil steht dann im Fahrerlager oder auf dem Campingplatz am Ring. Zwischen den Rennwochenenden geht es für ein, zwei Nächte über den Salzpass oder an einen See hinter den Bergen, meistens allein, manchmal mit Cailean Iwanow. Für Festivals außerhalb des Tals nimmt er es auch.
+
+**Lieblingsorte.**
+- der Garten am Mönchsufer mit der Bank am Wasser und der Proberaum im Schuppen (Kapitel VI)
+- die Ostkurve im Stadion (Gebäudeführer ST-41)
+- die Arena an Handballabenden (ST-35)
+- die Tribüne an der Startbrücke (Bauwerksbuch Rennstrecke)
+- der lange Tisch in der weißen Kirche am Steinarplatz nach dem Gottesdienst (ST-28)
+
+### XI · Essen und Ernährung
+
+**Regelmäßig.** Unter der Woche isst er mittags den Mittagstisch von Stefano Lang aus der Stadiongaststätte, der in die Praxen am Aubry-Ring geliefert wird, und geht danach hinüber zu den Großeltern ins Pflegeheim. Abends kocht er schnell und einfach: Pasta, Pfannengerichte, Ofengemüse, alles in einem Topf. An Rennwochenenden gibt es, was der Grill am Reisemobil hergibt.
+
+**Was nie.** Gurken, in keiner Form, auch nicht im Salat versteckt. Er behauptet, sie seien „Wasser, das sich als Gemüse verkleidet hat“.
+
+**Kochen.** Pragmatisch unter der Woche, ehrgeizig am Sonntag, wenn er mit Cailean Iwanow abwechselnd für den langen Tisch der Gemeinde kocht. Dann gibt es Schmorgerichte für dreißig Leute und einen Wettbewerb, den keiner zugibt. Das Kochen hat er bei der Mutter gelernt, die Großmengen in der Gemeinde.
+
+**Auswärts.** Samstags frühstückt er im Café am Park, über die Brücke vom Mönchsufer, wo er Cecil Wolstenholme meistens schon an seinem Tisch trifft. Nach dem Übungsabend am Dienstag sitzt er im Wirtshaus am Eannaplatz. An Spieltagen holt er sich die Wurst an der Ostkurve, am Ring das, was im Fahrerlager gerade auf dem Grill liegt.
+
+**Trinken.** Morgens schwarzen Kaffee, zwei Tassen, bevor er spricht. Tagsüber Wasser und Mate. Alkohol trinkt er wenig, weil er an der Hauptwache Stufe 1 ist und der Piepser immer mitgeht. Nach dem letzten Rennen der Saison und an Abenden, an denen er nicht erreichbar sein muss, trinkt er ein Bier der Klosterbrauerei.
+
+### XII · Ausstattung
+
+| Gegenstand | Modell oder Machart | Besonderheit | Standort |
+|---|---|---|---|
+| Smartwatch | Garmin Fēnix | schwarz-anthrazit, fünf Tasten, eine rot abgesetzt, Silikonarmband | am Handgelenk |
+| Kreuzkette | feine goldene Kordelkette, schlichter Kreuzanhänger | auf Brustbeinhöhe | um den Hals |
+| Brille | Ray-Ban, runde Panto-Form | dünne schwarze Metallfassung, klare Gläser | auf der Nase, nachts auf dem Nachttisch |
+| Meldeempfänger | Piepser der Feuerwehr | geht immer mit, Stufe 1 | am Gürtel, nachts neben der Brille |
+| Kamera | Sony Alpha 7 IV mit Sigma 24-70 mm F2.8 DG DN II Art und Sigma 70-200 mm F2.8 DG DN OS Sports | Vollformat, beide Objektive lichtstark | Zimmer unterm Dach, unterwegs im Rucksack |
+| E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Zimmer unterm Dach, sonntags in der Kirche |
+| E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Zimmer unterm Dach |
+| Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
+| Auto | Volvo EX30 P8 AWD, Core, Modelljahr 2027, geleast | Crystal White Metallic; 428 PS, Allrad, 69 kWh, bis 450 km (WLTP), 0–100 in 3,6 s | am Mönchsufer 14 |
+| Reisemobil | Dethleffs Globebus Performance T 46 4×4, gebraucht gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2–3 Schlafplätze, beheizte Heckgarage | *(offen)* |
+| Rennwagen | Audi RS 3 LMS TCR, Design „Axalta Audi #87“ | gehört dem Team | Werkstatt Griffin, Candlewick |
+| Rennanzug | Alpinestars, Design „Axalta Audi #87“ | Marineblau mit Rot und Regenbogen | in der Heckgarage des Reisemobils |
+| Rennhelm | Schuberth, Integralhelm mit Carbonschale, Design „Axalta Audi #87“ | Blau, Rot, Regenbogen, Schwarz | in der Helmtasche, Heckgarage des Reisemobils |
+
+
+#### Rennausrüstung „Axalta Audi #87“
+
+Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausruestung/` (`Rennwagen_Axalta_Audi_87`, `Rennanzug_Axalta_Audi_87`, `Helm_Axalta_Audi_87`, `Designkonzept_Axalta_Audi_87`, je `.png` und `.py`).
+
+**Farbpalette** (Designkonzept, aus dem Fahrzeug abgeleitet): Rot · Orange · Gelb · Grün · Hellblau · Royalblau · Marineblau · Schwarz · Weiß. Das Leitmotiv aller drei Teile ist ein breites Regenbogenband in sechs Streifen — Rot, Orange, Gelb, Grün, Hellblau, Blau —, das in weichen Bögen über Wagen, Anzug und Helm läuft.
+
+**Rennwagen.** Audi RS 3 LMS TCR, viertürige Limousine in Tourenwagen-Ausbau mit verbreiterten Radhäusern, Frontsplitter, Seitenschwellern und Heckflügel auf zwei Schwanenhalsstützen. Front, Kotflügel, Heck und die hinteren Seitenteile leuchtend rot; Türen, Dach und Säulen royalblau. Zwischen beiden Flächen zieht sich das Regenbogenband von der Motorhaube über die A-Säule und das Dach nach hinten und fällt an der hinteren Tür in senkrechten Streifen bis auf den Schweller ab. Die Startnummer **87** steht groß in Gelb mit dunkler Kontur auf beiden Vordertüren und auf dem Dach. Großer weißer Schriftzug „AXALTA“ auf den hinteren Seitenteilen, das Axalta-„A“ mit Schriftzug groß auf der Motorhaube und klein auf dem Heckkotflügel. Hinter dem Vorderrad eine senkrechte Sponsorenleiste: Valvoline, AARP, 3M, Pepsi, Panasonic. „Audi Sport“ auf dem Blendstreifen der Frontscheibe und auf der schwarzen Schwellerleiste. Schwarzer Singleframe-Grill mit Wabengitter, Audi-Ringen und RS-Emblem, darunter rote Wabenstruktur im Lufteinlass; roter Frontsplitter. Heckflügel rot, die Endplatten mit den Audi-Ringen. Vielspeichenfelgen in Dunkelsilber, Reifenflanken mit roter Beschriftung.
+
+**Rennanzug.** Einteiliger Overall von Alpinestars (Sternlogo auf beiden Schulterpassen, auf dem Gürtel und am linken Unterarm), Grundton Marineblau mit Steppnähten. Stehkragen und Schulterpassen rot, der Kragen rot eingefasst, der Stern weiß abgesetzt. Rote Biesen laufen an den Außenseiten von Armen und Beinen entlang. Auf der Brust Audi-Ringe am Kragen und links, darunter „Audi Sport“ in Rot, rechts ein schwarz-roter Aufnäher „Audi / Audi Sport“; mittig in Weiß „AXALTA“, darunter die **87** in Gelb mit dunklem Schatten. Unter der Nummer schwingt das Regenbogenband diagonal über den Bauch, setzt sich unterhalb des marineblauen Gürtels fort und läuft über das linke Bein bis zur Wade aus; am linken Unterarm ein eigenes Regenbogenfeld. Auf beiden Oberarmen die Sponsorenleiste Valvoline, AARP, 3M, Pepsi, Panasonic; am rechten Unterarm „AXALTA“ senkrecht in Weiß; auf beiden Unterschenkeln „AXALTA“ senkrecht in Weiß. Rücken (Designkonzept): Audi-Ringe im Nacken, „Audi Sport“, groß „AXALTA“ und die 87, darunter der Regenbogen über dem Kreuz. Bündchen an Handgelenken und Knöcheln marineblau.
+
+**Rennhelm.** Schuberth-Integralhelm mit sichtbarer Carbonstruktur unter dem Klarlack. Kalotte oben royalblau, darin eine feine rote Linie; Kinnteil und Unterkante rot. Das Regenbogenband schwingt vom Kinn über die Seite nach hinten oben. Hinterkopf und hintere Seiten in schwarzem Carbon mit „AXALTA“ in Weiß und der **87** in Gelb; hinten das große Axalta-„A“ mit Schriftzug und Nummer. Auf der Stirn weiß das Schuberth-Logo und die Audi-Ringe, auf der schwarzen Visierblende ein rotes Quadrat mit „Audi Sport“. Visier rot-orange verspiegelt mit Pinlock-Scheibe, Schuberth-Aufdrucke am Visier.
+
+### XIII · Fortbewegung
+
+**Im Alltag.** Vom Mönchsufer bis zum Versorgungszentrum am Aubry-Ring sind es rund 3,6 km quer durch die Stadt (auf dem Stadtplan gemessen). Er fährt sie mit dem Volvo, morgens kurz nach sieben, wenn die Straßen noch leer sind, in wenigen Minuten. In die Dörfer kommt er mit der Rollenden Praxis, die er und Dr. Côté abwechselnd fahren. Abends in der Stadt, zum Stadion, in die Arena oder zum Eannaplatz, nimmt er die Straßenbahn, damit er danach nicht mehr fahren muss.
+
+**Auf Strecke.** An Rennwochenenden fährt er mit dem Reisemobil an den Ring und bleibt dort. Zu Festivals und auf Touren über die Pässe geht es ebenfalls mit dem Reisemobil. Für alles, was schnell gehen muss, oder wenn er Leute mitnimmt, ist es der Volvo.
+
+**Alarm.** Tagsüber ist er von der Praxis aus in zwei Minuten zu Fuß an der Hauptwache, rund 150 m. Nachts fährt er von zu Hause aus mit dem Volvo hin, rund 3,6 km, wenige Minuten bei freien Straßen.
+
+**Wie er fährt.** Im Alltag ruhig, vorausschauend und regelkonform. Was er im Rennwagen kann, muss er auf der Straße niemandem beweisen. Am Steuer des Löschfahrzeugs als Maschinist ist er gelassen und präzise. Auf der Rennstrecke ist er schnell, bremst spät und fährt sauber, und genau so redet er danach am Funk.
+
+**Führerscheine und Lizenz.** Klasse B und C, die C über die Feuerwehr; damit darf er auch das Reisemobil mit seinen 3.880 kg fahren. Dazu die Rennlizenz über den Automobilclub Salzpass.
+
+**Was er nicht tut.** Motorrad fährt er nicht, auch wenn die Bikerjacke danach aussieht. Und er ruft nie an, um zu sagen, dass er später kommt. Er schreibt, wenn er schon da ist.
+
+### XIV · Typischer Alltag
+
+**Praxistag, montags bis donnerstags.** Er steht um halb sieben auf und trinkt zwei Tassen Kaffee, bevor er spricht. Kurz nach sieben fährt er mit dem Volvo zum Aubry-Ring. Vormittags ist Praxis. Mittags gibt es den Mittagstisch von Stefano Lang, danach geht er für eine Viertelstunde zu den Großeltern ins Pflegeheim. Am Nachmittag ist er mit Dr. Côté und der Rollenden Praxis in einem der Dörfer, gegen fünf ist er zurück. Abends kocht er, schreibt Nachrichten und spielt Schlagzeug im Schuppen. **Dienstags** ist um 19 Uhr Übungsabend an der Hauptwache, danach sitzt er im Wirtshaus am Eannaplatz.
+
+**Freitag.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. An diesem Tag ist er für die Feuerwehr nicht da und für alle anderen auch nicht. Danach fährt er nach Hause und schläft, außer an Rennwochenenden.
+
+**Wochenende ohne Rennen.** Samstags frühstückt er im Café am Park. Danach zieht er mit der Kamera los, in die Berge oder an den Kanal, oft mit Clémence Fournier. Am Nachmittag oder Abend ist er im Stadion in der Ostkurve oder in der Arena beim Handball. Sonntags um 10:30 Uhr ist Gottesdienst in der weißen Kirche, mit der Gibson in der Band. Danach sitzt er am langen Tisch, jeden zweiten Sonntag selbst am Herd, im Wechsel mit Cailean Iwanow. Am Abend isst er bei den Eltern in Kirchacker.
+
+**Rennwochenende, Juni bis September.** Freitagabend nach dem RTW-Dienst fährt er mit dem Reisemobil an den Ring und bleibt bis Sonntagabend. An den eigenen Wochenenden ist er im Fahrerlager bei Firglen Racing, an denen der großen Serien mit der Kamera an der Startbrücke. Gottesdienst und Sonntagsessen fallen dann aus.
+
+**Erreichbar.** Für Alarme der Feuerwehr ist er von Montag bis Donnerstag erreichbar, tagsüber über die Praxis nah an der Wache, außer nachmittags auf Tour in den Dörfern. Abends, nachts und an freien Wochenenden ist er ebenfalls erreichbar. Nicht erreichbar ist er freitags und an Rennwochenenden am Ring. Schriftlich erreicht man ihn fast immer, aber es dauert. Am Telefon erreicht man ihn kaum.
+
+### XV · Eigenheiten auf einen Blick
+
+**Sprache und Humor**
+- Antwortet auf Suggestivfragen und halbe Sätze mit einer Gegenfrage oder dem Gegenteil: „Kann ich aufs Klo?“ – „Ich weiß nicht, ob du kannst.“ · „Kann ich Schokolade?“ – „Inhalieren, kochen, anzünden?“
+- Wortwitze mit Niveau: Der Kaffee zum Mitnehmen kommt aus Togo; im Ikea geht es nur in eine Richtung, weil es ein Einrichtungshaus ist; geschimpft wird viel auf Rügen; gute Nudeln brauchen die richtigen Ramenbedingungen.
+- Vergleiche sind sein Element, zum Beispiel: Die einen sind Backprofis, er ist Packprofi.
+- Weist auf Fehler mit trockenen Fragen hin: „Sicher, dass das so ist?“, „Gehört das so?“ Und wenn jemand liegt, wo er nicht liegen soll: „So soll der nicht da liegen, oder?“
+- Spielt Lagen herunter, reagiert auf Offensichtliches mit zynischen Suggestivfragen.
+- Dad Jokes als Pflichtprogramm.
+- Wird er sarkastisch, schiebt er vorher die Brille mit dem Mittelfinger hoch. Wer ihn kennt, weiß, was kommt.
+- Grübelt nach Gesprächen über bessere Formulierungen.
+
+**Telefon und Nachrichten**
+- Schiebt Telefonate auf und sucht Umwege.
+- Antwortet mit Memes und Stickern.
+- Lässt das Telefon klingeln und schreibt eine Minute später: „Was gibt's?“
+
+**Körper und Gesten**
+- Krempelt vor jeder Arbeit am Patienten die Ärmel hoch, auch im Winter, und der Leuchtturm kommt zum Vorschein.
+- Trommelt beim Warten mit den Füßen Doublebass-Muster unter dem Tisch.
+- Tippt vor jedem Rennstart zweimal auf das Kreuz unter dem Rennanzug.
+
+**Kleine Regeln**
+- Das Reisemobil steht immer vollgetankt und gepackt da. Gepackt wird in beschrifteten Kisten.
+- Vor Einsätzen keine Musik, danach laut.
+- Meldet sich nach einem Einsatz erst zurück, bevor er „Feierabend“ sagt.
+
+**Albernheiten**
+- Im Advent jeden Tag ein anderer Ugly Christmas Sweater, der hässlichste und dämlichste, den er finden kann. Dreizehn Stück hat er, darunter „Merry Christmas and a Heavy New Year“. „Birthday Boy“ trägt er an Heiligabend und am 6. Januar, an seinem eigenen Geburtstag, und behauptet, an beiden Tagen sei er gemeint.
+- Erscheint zum Kurpark-Lauf des TV Firbrook 1848 in Rennanzug und Helm und behauptet steif und fest, auf dem Plakat habe „Rennen“ gestanden. Läuft dann trotzdem mit, mit offenem Visier.
+- Probiert in der Trinkhalle das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abgespreizt, und urteilt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“
+
+**Abneigungen**
+- Laute Stimmen am Funk.
+- Leute, die im Kreisverkehr nicht blinken.
+
+**Stimme der Figur**
+
+| Teil | Inhalt |
+|---|---|
+| **Sprachmuster** | Ruhig, eher leise, kurze Sätze. Lieber Fragen als Behauptungen. Die Pointe kommt am Ende und trocken, ohne Lachen. Im engen Kreis schneller, alberner und voller Wortspiele; unter Fremden sparsam. Unter Druck noch kürzer: klare Ansagen ohne Lautstärke, dazwischen ein einziger trockener Satz. Hochdeutsch, ohne Dialekt. |
+| **Referenzsatz** | *(offen)* |
+| **Beispielsätze** | (Patient am Boden) „Was machen Sie denn da?“ · (Trupp legt den Verteiler falsch) „Sicher, dass der da hingehört?“ · (Kollegin: „Das ist ja voll heiß!“, über den Kaffee) „Ach was. Ich dachte, die Maschine macht Eiskaffee.“ · (am Funk im Rennwagen, Dreher hinter ihm) „Hinten wird's gerade bunt. Ich fahr weiter.“ · (Esme fragt, ob er beim Umzug hilft) „Klar. Ich bring den Kaffee und die Kommentare.“ |
+| **Schriftliche Nachrichten** | Kurz, meistens kleingeschrieben, selten ein Punkt am Ende. Statt Worten oft ein Sticker oder Meme. Emojis sparsam: 💀 und 🙃. Er antwortet spät, aber treffsicher. Sprachnachrichten nimmt er auf und löscht sie wieder. |

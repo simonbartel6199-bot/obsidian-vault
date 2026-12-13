@@ -49,3 +49,5 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Vereinsbuch_Handball#Kapitel 12 · Chronik]]
   - [[Vereinsbuch_Handball#Steckbrief]]
   - [[Vereinsbuch_Handball#Chronik der Männer]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#I · Steckbrief]]

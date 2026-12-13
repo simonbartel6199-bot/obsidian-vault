@@ -7,7 +7,7 @@ aliases: ["FB-P-00588"]
 alter: 29
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kira Pendleton
@@ -21,6 +21,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei
 - Im Advent bindet sie für jede Station einen Adventskranz, umsonst
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte
+- Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III)
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Mönchsufer]]
@@ -28,3 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Vollprofil_Esme_Bartel#VII · Freunde]]

@@ -46,3 +46,6 @@ die Straße an der Nord- und Westseite des Krankenhauses
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
   - [[Themenband_Gesundheitsversorgung#Haus MacPhail am Krankenhaus]]
   - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
+- [[Vollprofil_Esme_Bartel]]
+  - [[Vollprofil_Esme_Bartel#I · Steckbrief]]
+  - [[Vollprofil_Esme_Bartel#IV · Beruf]]

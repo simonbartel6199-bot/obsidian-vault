@@ -74,3 +74,7 @@ der Platz vor der Feldkirche
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#XI · Essen und Ernährung]]
+  - [[Vollprofil_Simon_Bartel#XIII · Fortbewegung]]
+  - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]

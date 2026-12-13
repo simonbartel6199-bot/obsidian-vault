@@ -61,3 +61,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_West#Adressen]]
+- [[Vollprofil_Esme_Bartel]]
+  - [[Vollprofil_Esme_Bartel#X · Lieblingsorte und Hobbys]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]

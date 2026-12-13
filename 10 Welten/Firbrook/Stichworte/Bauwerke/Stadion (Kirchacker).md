@@ -69,3 +69,5 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
   - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Ost#Adressen]]
   - [[Viertelband_Ost#Wer hier arbeitet]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]

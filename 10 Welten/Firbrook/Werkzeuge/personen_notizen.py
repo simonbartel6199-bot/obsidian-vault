@@ -74,7 +74,7 @@ for name,ps in by.items():
         f'alter: {alters[0] if len(alters)==1 else json.dumps(alters)}',
         'viertel: '+json.dumps(['[['+v+']]' for v in viertel],ensure_ascii=False),
         'organisation: '+json.dumps(['[['+o+']]' for o in orgs],ensure_ascii=False),
-        'quelle: '+json.dumps(list(dict.fromkeys(p['band'] for p in ps)),ensure_ascii=False),
+        'quelle: '+json.dumps(list(dict.fromkeys([p['band'] for p in ps]+([VP] if (VP:='Vollprofil_'+name.replace(' ','_')) and os.path.exists(os.path.join(BAND,VP+'.md')) else []))),ensure_ascii=False),
         'tags: [firbrook, stichwort, person, entwurf]','---']
     rolle='; '.join(dict.fromkeys(p['rolle'].rstrip('.').strip() for p in ps if p['rolle'].strip()))
     body=[f'# {name}','','*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*','']
@@ -99,6 +99,7 @@ for name,ps in by.items():
     body+=['','## Fundstellen']
     for p in ps:
         body.append(f"- [[{p['band']}#{clean(p['abschnitt'])}]]" if p['abschnitt'] else f"- [[{p['band']}]]")
+    if os.path.exists(os.path.join(BAND,'Vollprofil_'+name.replace(' ','_')+'.md')): body.append('- [[Vollprofil_'+name.replace(' ','_')+']]')
     fn=name.replace('/','-')+'.md'
     ziel=os.path.join(OUT,fn)
     pid=REG.id_fuer(name,ziel,geburtsjahr=WELTJAHR-alters[0] if len(alters)==1 else None,rolle=rolle)

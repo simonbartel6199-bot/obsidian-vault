@@ -84,5 +84,7 @@ Baujahre 1908–1912 (Gymnasium und Realschule), 1928 (Grundschule), 1974 (Dreif
   - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_West#8 · Gefahrenabwehr]]
   - [[Viertelband_West#Adressen]]
+- [[Vollprofil_Esme_Bartel]]
+  - [[Vollprofil_Esme_Bartel#X · Lieblingsorte und Hobbys]]
 - [[Zahlenregister]]
   - [[Zahlenregister#7 · Kultur und Medien]]

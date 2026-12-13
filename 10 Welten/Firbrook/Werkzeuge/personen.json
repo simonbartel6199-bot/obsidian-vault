@@ -36407,5 +36407,117 @@
   ],
   "zeile": 518,
   "art": "zelle"
+ },
+ {
+  "name": "Ivi Janssens",
+  "alter": 23,
+  "rolle": "",
+  "text": "Mitspielerin in der zweiten Mannschaft; Ivi Rückraum links, Esme Rückraum rechts, Rechts- und Linkshänderin, die von beiden Seiten auf dasselbe Tor werfen. Nach dem Training sitzen sie in der Kabine, Ivi tapet, Esme redet. Ivi ist die Einzige, die Esme sagen darf, dass ein Outfit nicht geht.",
+  "band": "Vollprofil_Esme_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Esme Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 125,
+  "art": "prosa"
+ },
+ {
+  "name": "Maïka Robin",
+  "alter": 26,
+  "rolle": "",
+  "text": "Partnerin im Kindergottesdienst der FeG. Samstags sitzen sie in Esmes Gaube und bereiten den Sonntag vor, Maïka die Geschichte, Esme die Deko dazu. Ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist.",
+  "band": "Vollprofil_Esme_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Esme Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 126,
+  "art": "prosa"
+ },
+ {
+  "name": "Kira Pendleton",
+  "alter": 29,
+  "rolle": "",
+  "text": "Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte. Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III).",
+  "band": "Vollprofil_Esme_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Esme Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 127,
+  "art": "prosa"
+ },
+ {
+  "name": "Käthe MacDonald",
+  "alter": 85,
+  "rolle": "",
+  "text": "Vermieterin, ein Stockwerk tiefer; Kuchen gegen Blumen, jede Woche (Kapitel VI).",
+  "band": "Vollprofil_Esme_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Esme Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 128,
+  "art": "prosa"
+ },
+ {
+  "name": "Frédérique MacRae",
+  "alter": 25,
+  "rolle": "",
+  "text": "Tätowiererin; mehr dazu in Kapitel VIII.",
+  "band": "Vollprofil_Esme_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Esme Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 129,
+  "art": "prosa"
+ },
+ {
+  "name": "Clémence Fournier",
+  "alter": 28,
+  "rolle": "",
+  "text": "kam 2022 zum Fotografieren zur Hauptwache und blieb. Seitdem ziehen die beiden mit ihren Kameras los, zu Übungen, an den Ring und in die Berge, und streiten über Brennweiten. Sie ist die, die sich zuerst meldet.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 112,
+  "art": "prosa"
+ },
+ {
+  "name": "Cariad Leone",
+  "alter": 22,
+  "rolle": "",
+  "text": "seine Teamkollegin bei Firglen Racing. Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil. Den Teamchat füllt er mit Memes, sie mit Rundenzeiten.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 113,
+  "art": "prosa"
+ },
+ {
+  "name": "Cailean Iwanow",
+  "alter": 28,
+  "rolle": "",
+  "text": "aus der Freien evangelischen Gemeinde. Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 114,
+  "art": "prosa"
  }
 ]

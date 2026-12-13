@@ -81,3 +81,5 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus gebogenen Metallpa
   - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Nord#Adressen]]
   - [[Viertelband_Nord#Wer hier arbeitet]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]

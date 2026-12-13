@@ -59,3 +59,5 @@ Großes Hochwasser; die Dampflok 24 001 kommt ins Tal
 - [[Viertelband_West]]
   - [[Viertelband_West#1927 · Das Hochwasser]]
   - [[Viertelband_West#8 · Gefahrenabwehr]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#VI · Wohnen]]

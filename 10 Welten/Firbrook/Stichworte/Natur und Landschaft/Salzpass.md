@@ -170,3 +170,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Viertelband_West#8 · Gefahrenabwehr]]
   - [[Viertelband_West#Was vom früheren Gewerbe bleibt]]
   - [[Viertelband_West#Nach Westen: das Außengebiet und die Firwater]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#I · Steckbrief]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Simon_Bartel#XIII · Fortbewegung]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-01534"]
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cailean Iwanow
@@ -21,6 +21,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann
 - Strickt während der Predigt und sagt, so höre er besser zu
 - Will am Stadtwald eine Waldgruppe gründen
+- aus der Freien evangelischen Gemeinde
+- Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei
+- Mit ihm redet Simon über das, worüber er sonst nur Witze macht
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]]
@@ -28,3 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
 - [[Viertelband_West#13 · Menschen]]
+- [[Vollprofil_Simon_Bartel#VII · Freunde]]

@@ -103,3 +103,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Themenband_Wirtschaft_und_Handel#9 · Glenhaven]]
 - [[Vereinsbuch_Motorsport]]
   - [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]
+- [[Vollprofil_Esme_Bartel]]
+  - [[Vollprofil_Esme_Bartel#X · Lieblingsorte und Hobbys]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#IV · Beruf]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
