@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Truppführer
 - Maschinist, Vorbeugender Brandschutz
 - ja
-- werktags nachmittags mit der Rollenden Praxis in den Dörfern
+- montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW *(Entwurf)*
 - Alles Weitere im Vollprofil
 - siehe Vollprofil Simon Bartel
 
