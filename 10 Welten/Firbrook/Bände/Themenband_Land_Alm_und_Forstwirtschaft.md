@@ -234,8 +234,8 @@ Alle acht Hütten sind gleich gebaut (GF ST-48): unten ein Stall aus Kalkbruchst
 | Alm | Lage, Höhe | Vieh im Sommer | Wer oben ist | Besonderes |
 |---|---|---|---|---|
 | **Ollersalm** | Osten, über Ollersgrund, ca. 1.960 m | rund 180 Rinder der Ranches | **Kyle Giguère (28)**, Hirte | niedrigste Alm, zuerst bestoßen; in geraden Jahren Almfest |
-| **Edelweißalm** | Nordosten, unter dem Edelweißkopf, ca. 2.160 m *(Entwurf)* | rund 200 Jungrinder aus Stadt und Glenhaven, 250 Ziegen | **Aoibhinn Larochelle (27)**, Sennerin | einzige Käserei der Ostalmen: Ziegenkäse |
-| **Lärchenalm** | Ostnordost, unter dem Lärchengipfel, ca. 2.169 m *(Entwurf)* | rund 1.200 Schafe | **Karine Ouellet (47)**, Schäferin | Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb |
+| **Edelweißalm** | Nordosten, unter dem Edelweißkopf, ca. 2.160 m | rund 200 Jungrinder aus Stadt und Glenhaven, 250 Ziegen | **Aoibhinn Larochelle (27)**, Sennerin | einzige Käserei der Ostalmen: Ziegenkäse |
+| **Lärchenalm** | Ostnordost, unter dem Lärchengipfel, ca. 2.169 m | rund 1.200 Schafe | **Karine Ouellet (47)**, Schäferin | Schafalm; die Hunde von Iolo Asselin helfen beim Auf- und Abtrieb |
 
 **Almgenossenschaft Warmes Land · Nord- und Westalmen**
 

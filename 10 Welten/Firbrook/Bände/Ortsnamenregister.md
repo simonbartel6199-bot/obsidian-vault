@@ -111,16 +111,16 @@ Einzelhöfe tragen den Namen der Familie, die sie bewirtschaftet, höchstens dre
 
 Hütten heißen nach dem Ort, an dem sie stehen, außer sie haben eine Verbindung zur Geschichte. Sie haben keinen gälischen Namen. Lage aus dem Stadtplan (`Plaene/Stadtplan_Skript.py`, `HUETTEN`).
 
-| Name | Art | Lage und Höhe | Lage auf der Karte *(Entwurf)* | Fundstelle |
+| Name | Art | Lage und Höhe | Lage auf der Karte | Fundstelle |
 |---|---|---|---|---|
 | **Nordalm** | Almhütte mit Stall | Norden, ca. 2.026 m | x 12.350 · y 2.200 | NK 3 |
-| **Edelweißalm** | Almhütte mit Stall | Nordosten, unter dem Edelweißkopf, ca. 2.160 m *(Entwurf)* | x 16.750 · y 4.500 | NK 3 |
+| **Edelweißalm** | Almhütte mit Stall | Nordosten, unter dem Edelweißkopf, ca. 2.160 m | x 16.750 · y 4.500 | NK 3 |
 | **Schwarzturmalm** | Almhütte mit Stall; nach der Ruine des Schwarzen Turms | Nordwesten, ca. 2.148 m | x 3.500 · y 6.000 | NK 3 |
 | **Ollersalm** | Almhütte mit Stall; über Ollersgrund | Osten, ca. 1.960 m | x 21.100 · y 13.400 | NK 3 |
 | **Gletscheralm** | Almhütte mit Stall | Südwesten, unter dem Glacierhorn, ca. 2.003 m | x 6.000 · y 16.600 | NK 3 |
 | **Eaglerock-Alm** | Almhütte mit Stall | Westen, unter dem Eaglerock, ca. 2.197 m | x 2.950 · y 11.850 | NK 3 |
 | **Klosteralm** | Almhütte mit Stall; über den Mauerresten des ersten Klosters | Nordnordwest, ca. 2.006 m | x 7.050 · y 2.200 | NK 3 |
-| **Lärchenalm** | Almhütte mit Stall | Ostnordost, unter dem Lärchengipfel, ca. 2.169 m *(Entwurf)* | x 20.900 · y 7.350 | NK 3 |
+| **Lärchenalm** | Almhütte mit Stall | Ostnordost, unter dem Lärchengipfel, ca. 2.169 m | x 20.900 · y 7.350 | NK 3 |
 | **Berggasthaus Edelweißkopf** | Berggasthaus (Kategorie III) an der Bergstation der Seilbahn | Edelweißkopf, ca. 2.714 m | x 20.347 · y 4.428 | NK 3 |
 | **Berggasthaus Salzpass** | Berggasthaus (Kategorie III) | Passhöhe des Salzpasses, ca. 2.167 m | x 1.685 · y 7.921 | NK 3 |
 | **Pilgerhaus** | Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fionnán | Passhöhe des Pilgrims Pass, ca. 2.242 m | x 23.072 · y 11.431 | NK 3 |

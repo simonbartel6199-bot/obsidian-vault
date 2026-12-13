@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - macht oben den Ziegenkäse; im Winter in der Molkerei der Höfe
 - Spielt abends auf dem Balkon Geige
-- Nordosten, unter dem Edelweißkopf, ca. 2.160 m *(Entwurf)*
+- Nordosten, unter dem Edelweißkopf, ca. 2.160 m
 - rund 200 Jungrinder aus Stadt und Glenhaven, 250 Ziegen
 - einzige Käserei der Ostalmen: Ziegenkäse
 - hat in einer Bergkäserei gelernt und verbringt ihren sechsten Sommer auf der Edelweißalm
