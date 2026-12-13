@@ -1,6 +1,6 @@
 # Vollprofil Esme Bartel
 
-**Zweck:** das Vollprofil der Hauptfigur Esme Bartel (FB-P-01536) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
+**Zweck:** das Vollprofil von Esme Bartel (FB-P-01536) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
 **Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
 
@@ -127,7 +127,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 - **Kira Pendleton (29)** — Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte. Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III).
 - **Käthe MacDonald (85)** — Vermieterin, ein Stockwerk tiefer; Kuchen gegen Blumen, jede Woche (Kapitel VI).
 - **Frédérique MacRae (25)** — Tätowiererin; mehr dazu in Kapitel VIII.
-- **Die anderen Hauptfiguren** — Sie laufen ihr ständig über den Weg, in der Neustadt, in der Halle und in der Gemeinde, aber eine engere Beziehung gibt es zu keiner von ihnen.
+- **Bekannte Gesichter** — Ein paar Leute laufen ihr ständig über den Weg, in der Neustadt, in der Halle und in der Gemeinde, etwa Justine Charbonneau; eine engere Beziehung gibt es zu keinem von ihnen.
 
 Das Verhältnis zueinander führt das private Beziehungsnetz.
 

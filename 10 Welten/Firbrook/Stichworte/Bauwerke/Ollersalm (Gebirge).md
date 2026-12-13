@@ -28,6 +28,7 @@ Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Oertliches_Netz_Glenhaven]]
+  - [[Oertliches_Netz_Glenhaven#2.3 · Höfe]]
   - [[Oertliches_Netz_Glenhaven#Der Almabtrieb]]
 - [[Terminkalender]]
   - [[Terminkalender#August]]

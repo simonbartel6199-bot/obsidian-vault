@@ -61,6 +61,7 @@
 | Fearghal Cyr → Áine Ó Laoghaire | beschlägt die Pferde ihrer Reitschule |
 | Kyle Giguère → Roxanne Leduc | wohnt im Winter in der Kammer über ihrem Stall |
 | Kyle Giguère → Mylène Paradis | zieht im Sommer mit ihrem Vieh auf die Ostalmen |
+| Kyle Giguère ↔ Tristan Gallant | zusammen im Dorf groß geworden; Tristan hilft im Sommer auf der Ollersalm beim Zäunen |
 
 ---
 

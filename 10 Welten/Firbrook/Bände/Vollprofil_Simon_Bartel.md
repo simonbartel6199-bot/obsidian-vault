@@ -1,6 +1,6 @@
 # Vollprofil Simon Bartel
 
-**Zweck:** das Vollprofil der Hauptfigur Simon Bartel (FB-P-00849) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
+**Zweck:** das Vollprofil von Simon Bartel (FB-P-00849) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
 **Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
 
@@ -114,7 +114,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 - **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
 - **Tristan Gallant (27)** aus Glenhaven (Vollprofil), der Freund aus der Musik; die beiden kennen sich seit der Schule, Abiturjahrgang 2018. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.
 
-**Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson. Die anderen Hauptfiguren laufen ihm ständig über den Weg, in der Stadt, an der Strecke und bei den Spielen, ohne dass daraus bisher mehr geworden ist.
+**Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson. Ein paar Leute laufen ihm ständig über den Weg, in der Stadt, an der Strecke und bei den Spielen, etwa Justine Charbonneau mit ihrem Kaffeewagen im Fahrerlager, ohne dass daraus bisher mehr geworden ist.
 
 **Kontakt.** Er schreibt lieber, als dass er anruft, und antwortet meistens mit einem Sticker. Wer anruft, ist fast nie Simon. Das Verhältnis zueinander führt das private Beziehungsnetz.
 

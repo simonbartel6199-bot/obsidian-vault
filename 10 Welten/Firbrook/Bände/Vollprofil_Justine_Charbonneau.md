@@ -1,6 +1,6 @@
 # Vollprofil Justine Charbonneau
 
-**Zweck:** das Vollprofil der Hauptfigur Justine Charbonneau (FB-P-01540) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
+**Zweck:** das Vollprofil von Justine Charbonneau (FB-P-01540) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
 **Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Buch der Menschen Firbrook) und das Haus im Einzelnen (Ortsband Glenhaven).
 
