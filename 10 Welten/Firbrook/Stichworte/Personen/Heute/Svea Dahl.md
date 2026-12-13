@@ -7,7 +7,7 @@ aliases: ["FB-P-00875"]
 alter: 27
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Svea Dahl
@@ -22,6 +22,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 - Ihre engste Freundin ist Justine Charbonneau (Vollprofil), die montags nach dem Essen beim Vater auf einen Kaffee vorbeikommt
+- Barista im Café de la Gare, ist ihre engste Freundin
+- Kennengelernt haben sie sich im Advent 2022, kurz nach Justines Rückkehr, als sie ihren Vater im Hotel besuchte; Svea malte ihr einen Zug in den Milchschaum, mit Waggon, obwohl Justine noch kein Trinkgeld gegeben hatte
+- Seitdem kommt Justine montags nach dem Essen beim Vater auf einen Kaffee vorbei
+- Die beiden reden über Gäste, über Fernweh und darüber, wer von ihnen die schönere Abfahrtstafel hätte, wenn sie eine hätte
+- Svea ist die Einzige, die einen Kuchen von Justine schlecht nennen darf
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Jekaterina Mazur]] · [[Justine Charbonneau]]
@@ -29,3 +34,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]
+- [[Vollprofil_Justine_Charbonneau#VII · Freunde]]

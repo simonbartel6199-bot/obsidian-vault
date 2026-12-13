@@ -7,7 +7,7 @@ aliases: ["FB-P-01540"]
 alter: 26
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Justine Charbonneau
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
+- [[Vollprofil_Justine_Charbonneau]]

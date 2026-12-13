@@ -102,3 +102,5 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Viertelband_Altstadt#13 · Menschen]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#13 · Menschen]]
+- [[Vollprofil_Justine_Charbonneau]]
+  - [[Vollprofil_Justine_Charbonneau#VII · Freunde]]

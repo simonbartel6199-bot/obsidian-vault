@@ -7,7 +7,7 @@ aliases: ["FB-P-01542"]
 alter: 21
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mira Babineau
@@ -20,10 +20,15 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - wohnt in einer WG in einem der Cottages und arbeitet drei Tage die Woche im Café Justine am Litumaraplatz; an den Rennwochenenden steht sie mit Justine Charbonneau (Vollprofil) am Kaffeewagen im Fahrerlager
 - Schreibt jeden Morgen die Kuchentafel und will ihre Abschlussarbeit über die Geschichte des Rings schreiben, weil sie ohnehin jedes Wochenende dort ist
+- Studentin der Geschichte an der Isla-Hochschule, ist ihre Aushilfe und irgendwo zwischen Kollegin und kleiner Schwester
+- Sie arbeitet drei Tage die Woche im Café und schreibt morgens die Kuchentafel, schöner, als Justine es je könnte
+- An jedem Rennwochenende steht sie mit am Kaffeewagen im Fahrerlager; inzwischen erkennt sie die Stammfahrer an der Bestellung, und ihre Abschlussarbeit soll von der Geschichte des Rings handeln
+- Justine fährt sie nach späten Schichten heim nach Klosterbrunn, auch wenn das ein Umweg ist
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Litumaraplatz]] · [[Justine Charbonneau]]
+- [[Klosterbrunn]] · [[Litumaraplatz]] · [[Justine Charbonneau]] · [[Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Vollprofil_Justine_Charbonneau#VII · Freunde]]

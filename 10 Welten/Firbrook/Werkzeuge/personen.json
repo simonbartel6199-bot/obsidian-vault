@@ -36479,6 +36479,48 @@
   "art": "prosa"
  },
  {
+  "name": "Svea Dahl",
+  "alter": 27,
+  "rolle": "",
+  "text": "Barista im Café de la Gare, ist ihre engste Freundin. Kennengelernt haben sie sich im Advent 2022, kurz nach Justines Rückkehr, als sie ihren Vater im Hotel besuchte; Svea malte ihr einen Zug in den Milchschaum, mit Waggon, obwohl Justine noch kein Trinkgeld gegeben hatte. Seitdem kommt Justine montags nach dem Essen beim Vater auf einen Kaffee vorbei. Die beiden reden über Gäste, über Fernweh und darüber, wer von ihnen die schönere Abfahrtstafel hätte, wenn sie eine hätte. Svea ist die Einzige, die einen Kuchen von Justine schlecht nennen darf.",
+  "band": "Vollprofil_Justine_Charbonneau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Justine Charbonneau",
+   "VII · Freunde"
+  ],
+  "zeile": 116,
+  "art": "prosa"
+ },
+ {
+  "name": "Mira Babineau",
+  "alter": 21,
+  "rolle": "",
+  "text": "Studentin der Geschichte an der Isla-Hochschule, ist ihre Aushilfe und irgendwo zwischen Kollegin und kleiner Schwester. Sie arbeitet drei Tage die Woche im Café und schreibt morgens die Kuchentafel, schöner, als Justine es je könnte. An jedem Rennwochenende steht sie mit am Kaffeewagen im Fahrerlager; inzwischen erkennt sie die Stammfahrer an der Bestellung, und ihre Abschlussarbeit soll von der Geschichte des Rings handeln. Justine fährt sie nach späten Schichten heim nach Klosterbrunn, auch wenn das ein Umweg ist.",
+  "band": "Vollprofil_Justine_Charbonneau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Justine Charbonneau",
+   "VII · Freunde"
+  ],
+  "zeile": 117,
+  "art": "prosa"
+ },
+ {
+  "name": "Bryony Mercer",
+  "alter": 36,
+  "rolle": "",
+  "text": "Lodge mit den tannenblauen Läden, ist ihre Nachbarin an der Blandovikastraße, eine gute Bekannte. Sonntagabends trägt Justine ihr die Probestücke aus ihrer Küche hinüber, und am Montag essen die Wanderer sie zum Frühstück. Dafür schaut Bryony nach dem Camper, wenn der zu lange steht, und fragt, wann es endlich wieder losgeht.",
+  "band": "Vollprofil_Justine_Charbonneau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Justine Charbonneau",
+   "VII · Freunde"
+  ],
+  "zeile": 118,
+  "art": "prosa"
+ },
+ {
   "name": "Clémence Fournier",
   "alter": 28,
   "rolle": "",
