@@ -42,7 +42,7 @@
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
 | Aktive, Stadtwehr (Hauptwache 99 + Wache Nordwest 18) | 117 | Personen | OB Fw 3, 6 |
-| Aktive, Hauptwache | 100 | Personen | OB Fw 3, 6 |
+| Aktive, Hauptwache | 99 | Personen | OB Fw 3, 6 |
 | Aktive, Wache Nordwest | 18 | Personen | OB Fw 3, 6 |
 | Stufe 1, Hauptwache | 30 | Personen | OB Fw 3, 6 |
 | Jugendfeuerwehr | 25 | Jugendliche | OB Fw 8 |
@@ -192,7 +192,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Eintritt Kino: Saal 1 / kleine Säle / Kinder / Rang / Kinotag | 10 / 8 / 5 / +2 / 6 | € | TB KuM 4 |
 | Kurorchester | rund 10 | Musikerinnen und Musiker in Teilzeit | TB KuM 5 |
 | Konzerte ohne Arena | rund 250 | im Jahr | TB KuM 5 |
-| Stadtbibliothek: Personal / Bestand | rund 8 / rund 45.000 | Personen / Medien | TB KuM 6 |
+| Stadtbibliothek: Personal / Bestand | rund 8 / rund 79.000 | Personen / Medien | TB KuM 6 |
 | Stadtbibliothek: Ausweise / Ausleihen | rund 4.500 / rund 120.000 | im Jahr | TB KuM 6 |
 | Ausweis Stadtbibliothek (Erwachsene) | 15 | € im Jahr | TB KuM 6 |
 | Geld der Stadt: Bibliothek / Musikschule / Volkshochschule | rund 0,6 / 0,6 / 0,3 | Mio. € im Jahr | TB KuM 6 |

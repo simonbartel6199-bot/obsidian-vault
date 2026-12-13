@@ -219,7 +219,7 @@ Dieses Dokument führt die Technik aller Fahrzeuge des Rettungsdienstes der Stad
 
 **Fahrgestell und Motor.** **Iveco Daily 4×4 70S18HA8 WX**, Allradantrieb mit Differentialsperren, **129 kW (176 PS)**, Automatikgetriebe.
 
-**Maße und Massen.** Radstand **3.780 mm**, Wattiefe **600 mm**, zulässige Gesamtmasse **7.000 kg**. Geländefähig nach Kategorie 2 der DIN EN 1846-2.
+**Maße und Massen.** Radstand **3.780 mm**, Wattiefe **600 mm**, zulässige Gesamtmasse **7.000 kg**. Geländefähig nach Kategorie 2 der DIN EN 1846-1.
 
 **Kabine.** Besatzung RettSan und Rettungshelfer. Mittelkonsole mit Bedieneinheiten und Ordnerfach, Navigationssystem, Funkvorrüstung, Wechselsprechanlage, Monitor für Rückfahr- und Patientenraumkamera; 12/230-V-CAN-Bus-Elektrik an der Trennwand.
 

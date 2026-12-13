@@ -528,7 +528,7 @@ Innere Struktur, Personal und Abläufe stehen in den Organisationsbänden; hier 
 
 | Wer | Was die Stadt hat | Leitung | Band |
 |---|---|---|---|
-| **Feuerwehr** | rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen: Hauptwache in Kirchacker (Löschzug und Sonderfahrzeuge), Wache Nordwest für den Erstangriff im Westen; rund **118** Aktive, **19** Fahrzeuge und **11** Abrollbehälter; dazu Jugend-, Kinderfeuerwehr und Ehrenabteilung | Wehrleiterin **Ivy Cormier**, Stellvertreter **Rhys Okafor** | Organisationsband Feuerwehr |
+| **Feuerwehr** | rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen: Hauptwache in Kirchacker (Löschzug und Sonderfahrzeuge), Wache Nordwest für den Erstangriff im Westen; **117** Aktive, **19** Fahrzeuge und **11** Abrollbehälter; dazu Jugend-, Kinderfeuerwehr und Ehrenabteilung | Wehrleiterin **Ivy Cormier**, Stellvertreter **Rhys Okafor** | Organisationsband Feuerwehr |
 | **Rettungsdienst** | im Auftrag der Stadt von den Maltesern: Rettungswache am Krankenhaus, Notarzt mit NEF, Medical Intervention Car, Notfallkrankenwagen in jedem der drei Dörfer, Schnelleinsatzgruppen; rund **95** Stellen und **18** Ehrenamtliche, **31** Fahrzeuge; Hilfsfrist **15 Minuten** | Leitung Rettungsdienst **Gwendolyn Harcourt**, Ärztliche Leitung **Dr. Corinne Lafrance** | Organisationsband Rettungsdienst |
 | **Luftrettung** | Luftrettungsstation am Westrand von Klosterbrunn, mit Landeplatz und Hangar | Stationsleiter Jamie Walters (DRF, Pilot) | Organisationsband Rettungsdienst |
 | **Katastrophenschutz** | Amt 37 der Stadtverwaltung, Verwaltungsstab, Standort östlich des Bauhofs mit den Fahrzeugen der Schnelleinsatzgruppen | Brandoberinspektor **Kofi Lindqvist** | Organisationsband Stadtverwaltung |

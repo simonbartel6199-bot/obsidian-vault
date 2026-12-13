@@ -520,11 +520,11 @@ Elf Behälter in der Abrollbehälterhalle, gezählt aus der Halle zum Hof von li
 
 **Kabine.** Neun Sitzplätze, Besatzung **1/8**; zwei Atemschutztrupps rüsten sich schon während der Fahrt aus.
 
-**Aufbau.** Magirus, nach DIN EN 1846 und DIN 14530-25; 2022 bei Magirus generalüberholt.
+**Aufbau.** Magirus, nach DIN EN 1846, angelehnt an DIN 14530-25; 2022 bei Magirus generalüberholt.
 
 **Löschtechnik.** Feuerlöschkreiselpumpe **2.000 l/min**, Wassertank **2.500 l**, Schaummitteltank **200 l** mit Zumischanlage; Hochdruck-Kleinlöschgerät.
 
-**Beladung.** Normbeladung StLF 20/25. Dazu: Rauchvorhang XXL, Rettungs-Pressluftatmer, Mehrgasmessgerät, Leinensuchsystem, Überdrucklüfter mit Benzin- und Akkuantrieb, Einpersonen-Haspel mit B-Schläuchen am Heck.
+**Beladung.** Beladung angelehnt an DIN 14530-25. Dazu: Rauchvorhang XXL, Rettungs-Pressluftatmer, Mehrgasmessgerät, Leinensuchsystem, Überdrucklüfter mit Benzin- und Akkuantrieb, Einpersonen-Haspel mit B-Schläuchen am Heck.
 
 **Folierung.** wie HLF 20 (Organisationsband, Kapitel 12).
 

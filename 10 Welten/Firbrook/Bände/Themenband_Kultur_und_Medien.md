@@ -122,7 +122,7 @@ Wer ein Instrument lernt, lernt es an der Musikschule. Wer danach weiterspielen 
 | **Haus** | das Steinhaus an der Köhlergasse 10 (GF ST-17): Ausleihe und Kinderbibliothek in der Halle im Erdgeschoss, darüber der Lesesaal |
 | **Leitung** | **Leonard Fink** (60), dazu Bibliothekarin **Julie Voss** (25) |
 | **Personal** | rund **8**, zum Teil in Teilzeit |
-| **Bestand** | rund **45.000** Medien: Bücher, Zeitschriften, Hörbücher, Filme und Noten; dazu die alten Bestände aus der Bücherei von 1763 im Lesesaal |
+| **Bestand** | rund **79.000** Medien: Bücher, Zeitschriften, Hörbücher, Filme und Noten; dazu die alten Bestände aus der Bücherei von 1763 im Lesesaal |
 | **Nutzung** | rund **4.500** Leserinnen und Leser mit Ausweis, rund **120.000** Ausleihen im Jahr |
 | **Öffnungszeiten** | Dienstag bis Freitag 10 bis 18 Uhr, Samstag 10 bis 14 Uhr; der Lesesaal donnerstags bis 19 Uhr, danach spielt der Schachclub |
 | **Ausweis** | Erwachsene **15 €** im Jahr, Kinder, Schüler und Studierende frei; Gäste lesen im Lesesaal ohne Ausweis |
