@@ -33,6 +33,7 @@
 | Ciara Hadley → Cameron Ferguson | isst nach jeder Fahrt im Bahnhofsrestaurant, immer dasselbe |
 | Lola Caron → Islay Sonntag | spielt die Kinoorgel in seinem Lichtspielhaus, jeden Monat zum Stummfilm |
 | Rhys Parry → Odile Charbonneau | Portier unter ihr im Grand Hôtel; pfeift mit seiner Zugpfeife trotz ihres Verbots, nur leiser |
+| Didier Charbonneau ↔ Odile Charbonneau | geschieden; arbeiten weiter im selben Haus, er in der Backstube, sie am Empfang *(Entwurf)* |
 | Rhys Parry ↔ Mateo Ferreira | spielen in den Pausen Schach auf der Motorhaube unter der Marquise; Charbonneau sieht es vom Empfang und sagt nichts |
 | Svea Dahl → Jekaterina Mazur | bezieht die Blumen für das Café de la Gare von ihr |
 

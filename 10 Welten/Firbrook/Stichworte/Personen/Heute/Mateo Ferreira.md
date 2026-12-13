@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Odile Charbonneau]] · [[Rhys Parry]]
+- [[Gartenfeld]] · [[Rhys Parry]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]

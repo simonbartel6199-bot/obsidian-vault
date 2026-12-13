@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat sich eine Pfeife wie die des Dampfzugs gebaut und pfeift damit, wenn ein Taxi kommt; Odile hat es ihm verboten, er tut es trotzdem, nur leiser
 
 ## Verbunden mit
-- [[Gartenfeld]] · [[Mateo Ferreira]] · [[Odile Charbonneau]]
+- [[Gartenfeld]] · [[Mateo Ferreira]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]

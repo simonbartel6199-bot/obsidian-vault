@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1541,
+ "naechste": 1542,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15421,6 +15421,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Café Justine; Blandovikastraße"
+  },
+  {
+   "id": "FB-P-01541",
+   "seit": "2026-12-13",
+   "name": "Didier Charbonneau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Didier Charbonneau.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Konditor im Grand Hôtel de la Gare; Am Bahnhof"
   }
  ],
  "weltjahr": 2026,
