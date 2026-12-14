@@ -1,6 +1,6 @@
-# Privates Netz Firbrook · Umfeld *(Entwurf)*
+# Privates Netz Firbrook · Umfeld
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(offen)* für Ungeklärtes.
 
 *Regeln: `Leitfaden Privates Netz.md` · das Netz der sieben untereinander: [[Privates_Netz_Firbrook|Privates Netz Firbrook]] · die einzelnen Figuren: Vollprofile · Personen im Einzelnen: Buch der Menschen, Organisationsbände, Örtliche Netze*
 
@@ -164,8 +164,6 @@
 | Cilian ↔ Ariane Dufour (23) | über Rhiannon; abends manchmal am Küchentisch |
 
 ## 9 · Querverbindungen
-
-*(Entwurf)*
 
 Personen aus dem Umfeld, die mehrere der sieben berühren (ausgeführt im [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe|Privaten Netz, Abschnitt 7]]):
 
