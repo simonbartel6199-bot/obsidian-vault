@@ -70,6 +70,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Ortsband_Glenhaven#Was das Dorf selbst hat]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#Was das Dorf selbst hat]]
+- [[Privates_Netz_Firbrook]]
+  - [[Privates_Netz_Firbrook#Im Café Justine nach dem Markt: Justine, Rhiannon, Maëlle]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Entfernungen]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00602"]
 alter: 28
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson", "Vollprofil_Tristan_Gallant"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Privates_Netz_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson", "Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kyle Giguère
@@ -20,6 +20,9 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen
 - Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall
+- Hirte auf den Ranches von Glenhaven
+- Tristans Freund aus dem Dorf und Rhiannons Freund vom Vieh; über ihn haben sich Tristan und Rhiannon kennengelernt
+- Cilian kennt ihn über Rhiannon. (Örtliches Netz Glenhaven, Örtliches Netz Gartenfeld)
 - Osten, über Ollersgrund, ca. 1.960 m
 - rund 180 Rinder der Ranches
 - niedrigste Alm, zuerst bestoßen; in geraden Jahren Almfest
@@ -33,11 +36,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - Und jedes Frühjahr richtet er Kyle das Telefon wieder ein, das der über den Winter verstellt hat
 
 ## Verbunden mit
-- [[Glenhaven]] · [[MacPherson-Hof]]
+- [[Glenhaven]] · [[Gartenfeld]] · [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
+- [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
 - [[Vollprofil_Rhiannon_MacPherson#VII · Freunde]]
 - [[Vollprofil_Tristan_Gallant#VII · Freunde]]

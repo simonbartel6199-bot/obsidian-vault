@@ -7,7 +7,7 @@ aliases: ["FB-P-01555"]
 alter: 23
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Vollprofil_Rhiannon_MacPherson"]
+quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ariane Dufour
@@ -20,6 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt den RE und die Regionalbahn durchs Tal und wohnt in einer Wohnung nahe am Bahnhof, damit sie zur Frühschicht nur über den Platz muss
 - Ist pünktlich, trocken und immer müde; seit der Grundschule mit Rhiannon MacPherson (Vollprofil) befreundet
+- Lokführerin
+- Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. (Buch der Menschen Firbrook, Gartenfeld)
 - Lokführerin bei den Verkehrsbetrieben, fährt den RE und die Regionalbahn durchs Tal
 - Die beiden sind seit der Grundschule befreundet, seit sie jeden Morgen nebeneinander im Schulbus saßen
 - Ariane ist pünktlich, trocken und immer müde, und sie ist die Einzige, die Rhiannon mit einem einzigen Satz zum Schweigen bringt
@@ -30,4 +32,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
 - [[Vollprofil_Rhiannon_MacPherson#VII · Freunde]]

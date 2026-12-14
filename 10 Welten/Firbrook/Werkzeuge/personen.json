@@ -20114,6 +20114,62 @@
   "art": "prosa"
  },
  {
+  "name": "Kyle Giguère",
+  "alter": 28,
+  "rolle": "",
+  "text": "Hirte auf den Ranches von Glenhaven. Tristans Freund aus dem Dorf und Rhiannons Freund vom Vieh; über ihn haben sich Tristan und Rhiannon kennengelernt. Cilian kennt ihn über Rhiannon. (Örtliches Netz Glenhaven, Örtliches Netz Gartenfeld)",
+  "band": "Privates_Netz_Firbrook",
+  "abschnitt": "7 · Umfeld der Gruppe",
+  "kopf": [
+   "Privates Netz Firbrook",
+   "7 · Umfeld der Gruppe"
+  ],
+  "zeile": 194,
+  "art": "prosa"
+ },
+ {
+  "name": "Frédérique MacRae",
+  "alter": 25,
+  "rolle": "",
+  "text": "Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. (Buch der Menschen Firbrook)",
+  "band": "Privates_Netz_Firbrook",
+  "abschnitt": "7 · Umfeld der Gruppe",
+  "kopf": [
+   "Privates Netz Firbrook",
+   "7 · Umfeld der Gruppe"
+  ],
+  "zeile": 195,
+  "art": "prosa"
+ },
+ {
+  "name": "Mira Babineau",
+  "alter": 21,
+  "rolle": "",
+  "text": "Aushilfe im Café Justine und am Kaffeewagen. Kennt Justine am besten und Simon von der Bestellung am Kaffeewagen. (Buch der Menschen Firbrook)",
+  "band": "Privates_Netz_Firbrook",
+  "abschnitt": "7 · Umfeld der Gruppe",
+  "kopf": [
+   "Privates Netz Firbrook",
+   "7 · Umfeld der Gruppe"
+  ],
+  "zeile": 196,
+  "art": "prosa"
+ },
+ {
+  "name": "Ariane Dufour",
+  "alter": 23,
+  "rolle": "",
+  "text": "Lokführerin. Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. (Buch der Menschen Firbrook, Gartenfeld)",
+  "band": "Privates_Netz_Firbrook",
+  "abschnitt": "7 · Umfeld der Gruppe",
+  "kopf": [
+   "Privates Netz Firbrook",
+   "7 · Umfeld der Gruppe"
+  ],
+  "zeile": 197,
+  "art": "prosa"
+ },
+ {
   "name": "Davina Ó Néill",
   "alter": 44,
   "rolle": "Bürgermeisterin",
