@@ -125,8 +125,6 @@
 
 ## 7 · Rhiannon MacPherson
 
-*(Entwurf)*
-
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
