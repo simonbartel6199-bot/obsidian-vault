@@ -86,8 +86,6 @@
 
 ## 5 · Maëlle Thibodeau
 
-*(Entwurf)*
-
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
