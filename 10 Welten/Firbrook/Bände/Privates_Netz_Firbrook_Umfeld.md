@@ -144,8 +144,6 @@
 
 ## 8 · Cilian MacPherson
 
-*(Entwurf)*
-
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
