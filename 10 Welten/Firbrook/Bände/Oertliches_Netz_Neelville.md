@@ -32,6 +32,7 @@
 | Amaury Fitz-Néel ↔ Nadège Roussel | haben das Burgfest vor zehn Jahren zusammen wieder ins Leben gerufen und richten es aus |
 | Arvid Holm → Amaury Fitz-Néel | erzählt zum Burgfest die Geschichten |
 | Idun Paulsen → Laure Marchand | fährt an Regentagen mit ihrem Bus zur Schule |
+| Maxime Thibodeau → Mireille Vidal | kocht in ihrem Café |
 
 ### 2.2 · Gassen
 
@@ -40,6 +41,10 @@
 | Clémence Brion → Dirk Tator | spielt Trompete in seiner Blaskapelle |
 | Eirik Hansen ↔ Aurélie Dupuis | sie malt die Häuser, er schmiedet die Gitter davor |
 | Tjorben Wiese → Marthe Lefebvre | trägt bei der Übung der Wehr die Socken, die sie strickt |
+| Christophe Thibodeau ↔ Véronique Thibodeau | verheiratet |
+| Christophe Thibodeau ↔ Maxime Thibodeau | Vater und Sohn |
+| Véronique Thibodeau ↔ Maxime Thibodeau | Mutter und Sohn |
+| Clémence Brion ↔ Maëlle Thibodeau | zusammen in den Gassen groß geworden, Freundinnen seit der Schule |
 
 ### 2.3 · Höfe
 
