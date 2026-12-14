@@ -241,7 +241,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 
 ### XIV · Typischer Alltag
 
-**Praxistag, montags bis donnerstags.** Er steht um halb sieben auf und trinkt zwei Tassen Kaffee, bevor er spricht. Kurz nach sieben fährt er mit dem Volvo zum Aubry-Ring. Vormittags ist Praxis. Mittags gibt es den Mittagstisch von Stefano Lang, danach geht er für eine Viertelstunde zu den Großeltern ins Pflegeheim. Am Nachmittag ist er mit Dr. Côté und der Rollenden Praxis in einem der Dörfer, gegen fünf ist er zurück. Abends kocht er, schreibt Nachrichten und spielt Schlagzeug im Schuppen. **Dienstags** ist um 19 Uhr Übungsabend an der Hauptwache, danach sitzt er im Wirtshaus am Eannaplatz. **Mittwochs** kommt Tristan Gallant zur Probe in den Schuppen.
+**Praxistag, montags bis donnerstags.** Er steht um halb sieben auf und trinkt zwei Tassen Kaffee, bevor er spricht. Kurz nach sieben fährt er mit dem Volvo zum Aubry-Ring. Vormittags ist Praxis. Mittags gibt es den Mittagstisch von Stefano Lang, danach geht er für eine Viertelstunde zu den Großeltern ins Pflegeheim. Am Nachmittag ist er mit Dr. Côté und der Rollenden Praxis in einem der Dörfer, gegen fünf ist er zurück. Abends kocht er, schreibt Nachrichten und spielt Schlagzeug im Schuppen. **Dienstags** ist um 19:30 Uhr Übungsabend an der Hauptwache, danach sitzt er im Wirtshaus am Eannaplatz. **Mittwochs** kommt Tristan Gallant zur Probe in den Schuppen.
 
 **Freitag.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. An diesem Tag ist er für die Feuerwehr nicht da und für alle anderen auch nicht. Danach fährt er nach Hause und schläft, außer an Rennwochenenden.
 
