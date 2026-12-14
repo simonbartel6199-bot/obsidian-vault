@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Maëlle Thibodeau (FB-P-01545) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen (Buch der Menschen Dörfer und Ortsband Neelville) und das Haus im Einzelnen (Viertelband West).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Maëlle Thibodeau|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen (Buch der Menschen Dörfer und Ortsband Neelville) und das Haus im Einzelnen (Viertelband West).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -43,11 +43,11 @@
 
 **Ergänzungen**
 - **Frisuren** *(veränderlich)*: nach dem Kleiderschrank; die Frisuren gelten nur für die Form, nicht für die Haarfarbe. Meist ein Pferdeschwanz, einmal mit blauer Satinschleife.
-- **Tattoos** (Kleiderschrank 7): Blumenranke am linken Arm von der Schulter bis über den Ellenbogen außen, Fineline in Schwarz-Grau; Wellenband am rechten Unterarm mit brechender Welle, Sternen und gepunkteter Sonne, Fineline in Schwarz.
-- **Piercings** (Kleiderschrank 5): mehrere Löcher an den Ohren; Bauchnabelpiercing in Blütenform.
+- **Tattoos** ([[Kleiderschrank Maëlle Thibodeau#7 · Tattoos|Kleiderschrank 7]]): Blumenranke am linken Arm von der Schulter bis über den Ellenbogen außen, Fineline in Schwarz-Grau; Wellenband am rechten Unterarm mit brechender Welle, Sternen und gepunkteter Sonne, Fineline in Schwarz.
+- **Piercings** ([[Kleiderschrank Maëlle Thibodeau#5 · Accessoires|Kleiderschrank 5]]): mehrere Löcher an den Ohren; Bauchnabelpiercing in Blütenform.
 - **Veränderlich:** Haarlänge und Frisur, Nägel, Gewicht.
 
-**Stil** (Kleiderschrank 2): preppy Strick in Creme und Pastell, schwarze Miniröcke mit Gold, dazu ein paar Stücke für den Abend. Die Basis ist Schwarz, Cremeweiß und Sand, die Akzente sind Gold, Schokobraun, Hellblau und Flieder. Die Stücke, die man immer an ihr sieht:
+**Stil** ([[Kleiderschrank Maëlle Thibodeau#2 · Stilbeschreibung|Kleiderschrank 2]]): preppy Strick in Creme und Pastell, schwarze Miniröcke mit Gold, dazu ein paar Stücke für den Abend. Die Basis ist Schwarz, Cremeweiß und Sand, die Akzente sind Gold, Schokobraun, Hellblau und Flieder. Die Stücke, die man immer an ihr sieht:
 - Ralph-Lauren-Pullunder und -Strickjacken mit Zopfmuster, Polokragen und Perlmuttknöpfen
 - schwarze Miniröcke aus Kunstleder und Stoff mit Goldschnalle, Goldknöpfen oder Strassfransen, dazu schwarze Strumpfhosen
 - Rollkragenbodys in Dunkelbraun und Rot, ein camelfarbener Trenchcoat

@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Tristan Gallant (FB-P-01544) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen und das Haus im Einzelnen (Ortsband Glenhaven).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Tristan Gallant|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen und das Haus im Einzelnen (Ortsband Glenhaven).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -38,13 +38,13 @@
 
 **Ergänzungen**
 - **Frisur:** Der Kleiderschrank führt keine Frisur; es gilt die Beschreibung oben.
-- **Tattoos** (Kleiderschrank 7), alle schwarz-grau bzw. schwarz:
+- **Tattoos** ([[Kleiderschrank Tristan Gallant#7 · Tattoos|Kleiderschrank 7]]), alle schwarz-grau bzw. schwarz:
   - rechter Arm, Schulter bis Handgelenk: Engel-Sleeve, Engelsfiguren zwischen Wolken und Lichtstrahlen, Realistik
   - linker Arm, Schulter bis Handgelenk: weinendes Gesicht unter einem Dornenkranz, Herz mit Dornen, Rosen und eine Uhr, Realistik
   - mittig auf Brust und Bauch: religiöse Fineline-Komposition mit Kreuzigung, Kreisen und Konstruktionslinien, knienden Figuren, einer Engelsstatue, kleinen Schriftblöcken und Punktraster
 - **Veränderlich:** Haar und Frisur, Bart, Gewicht.
 
-**Stil** (Kleiderschrank 2): schwarzer Band-Merch und Jeans, ein heller Dreiteiler als Ausreißer, dazu die religiösen Motive auf beiden Armen. Basis Schwarz, Anthrazit und Jeansblau; Akzente Gold, Weinrot, Pink und Giftgrün aus den Bandprints, Mint-Türkis aus Hoodie und Laufschuh. Die Stücke, die man immer an ihm sieht:
+**Stil** ([[Kleiderschrank Tristan Gallant#2 · Stilbeschreibung|Kleiderschrank 2]]): schwarzer Band-Merch und Jeans, ein heller Dreiteiler als Ausreißer, dazu die religiösen Motive auf beiden Armen. Basis Schwarz, Anthrazit und Jeansblau; Akzente Gold, Weinrot, Pink und Giftgrün aus den Bandprints, Mint-Türkis aus Hoodie und Laufschuh. Die Stücke, die man immer an ihm sieht:
 - schwarze Bandshirts und Hoodies (Shadow of Intent, Infant Annihilator, Heaven Shall Burn, Immortal Disfigurement), dazu ein mintgrüner Shadow-of-Intent-Hoodie
 - schwarze Destroyed-Skinny-Jeans und mittelblaue Slim-Fit-Jeans
 - knöchellanger dunkelgrauer Trenchcoat; als formeller Ausreißer ein beiger Dreiteiler
@@ -198,7 +198,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 | Lederarmbänder | schwarzes Set | trägt er jeden Tag | am Handgelenk |
 | Sonnenbrille | eckig, schwarz | auch im Winter im Schnee | im Haar oder am Shirt |
 
-(Bogen, Datenblätter, Rassesteckbrief; Kleiderschrank 5)
+(Bogen, Datenblätter, Rassesteckbrief; [[Kleiderschrank Tristan Gallant#5 · Accessoires|Kleiderschrank 5]])
 
 ### XIII · Fortbewegung
 

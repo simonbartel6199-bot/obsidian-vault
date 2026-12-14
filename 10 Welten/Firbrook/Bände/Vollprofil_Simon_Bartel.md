@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Simon Bartel (FB-P-00849) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Simon Bartel|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -34,10 +34,10 @@
 
 - **Frisur** *(veränderlich)*: nach dem Kleiderschrank (6 · a), Haarfarbe nussbraun: Fade mit Textur — Seiten und Nacken sehr kurz, High Fade von der Haut bis auf wenige Millimeter, Oberkopf mittellang, texturiert und nach oben-hinten gestylt, kein Scheitel, saubere Konturlinie an Schläfe und Nacken.
 - **Brille:** nach dem Kleiderschrank (5 · f): Ray-Ban, runde Panto-Form mit dünner schwarzer Metallfassung, schmale Bügel mit schwarzen Enden, klare Gläser.
-- **Tattoos** (Kleiderschrank 7): Leuchtturm-Sleeve am rechten Arm von der Schulter bis zum Handgelenk (rot-weiß gestreifter Leuchtturm vor roter Sonnenscheibe, Steilküste mit Haus, Brandung, Möwen, Strandgras; schwarz-grau mit Aquarellflächen in Rot und Blau); Campingbus in Fineline am linken Unterarm innen (Bus mit Aufstelldach unter Mondsichel und Sternen, daneben eine Tanne).
+- **Tattoos** ([[Kleiderschrank Simon Bartel#7 · Tattoos|Kleiderschrank 7]]): Leuchtturm-Sleeve am rechten Arm von der Schulter bis zum Handgelenk (rot-weiß gestreifter Leuchtturm vor roter Sonnenscheibe, Steilküste mit Haus, Brandung, Möwen, Strandgras; schwarz-grau mit Aquarellflächen in Rot und Blau); Campingbus in Fineline am linken Unterarm innen (Bus mit Aufstelldach unter Mondsichel und Sternen, daneben eine Tanne).
 - **Veränderlich:** Frisur, Bart, Bräune, Gewicht.
 
-**Stil** (Kleiderschrank 2–5): Schwarzer Band-Merch, kantiges Leder und Küstenmotive — und einmal im Jahr eine Wand aus Strick. Basisfarben Schwarz, Anthrazit, Jeansblau und Marineblau; Akzente Gold, Giftgrün, Mint-Türkis und Weinrot aus den Bandprints. Die Stücke, die man immer an ihm sieht:
+**Stil** ([[Kleiderschrank Simon Bartel|Kleiderschrank 2–5]]): Schwarzer Band-Merch, kantiges Leder und Küstenmotive — und einmal im Jahr eine Wand aus Strick. Basisfarben Schwarz, Anthrazit, Jeansblau und Marineblau; Akzente Gold, Giftgrün, Mint-Türkis und Weinrot aus den Bandprints. Die Stücke, die man immer an ihm sieht:
 
 - schwarze Bandshirts und Hoodies (Shadow of Intent, Heaven Shall Burn, Immortal Disfigurement)
 - Lederjacken (Café-Racer-Vintage-Jacke, Bikerjacke) und ein knöchellanger dunkelgrauer Trenchcoat

@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Justine Charbonneau (FB-P-01540) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Buch der Menschen Firbrook) und das Haus im Einzelnen (Ortsband Glenhaven).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Justine Charbonneau|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Buch der Menschen Firbrook) und das Haus im Einzelnen (Ortsband Glenhaven).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -42,11 +42,11 @@
 
 **Ergänzungen**
 - **Frisuren** *(veränderlich)*: nach dem Kleiderschrank (6 · a–h); die Frisuren gelten nur für die Form, nicht für die Haarfarbe.
-- **Tattoos** (Kleiderschrank 7): Blumenranke am linken Schulterblatt; Zeltplatz mit Mond am linken Unterarm innen; Katze am Zelt am rechten Oberarm innen; Avocado-Pärchen am rechten Handgelenk innen, alle in Fineline.
-- **Piercings:** goldener runder Nasenring rechts; Bauchnabelpiercing aus Gold mit drei hängenden Herzsteinen; Ohrschmuck in mehreren Löchern (Kleiderschrank 5).
+- **Tattoos** ([[Kleiderschrank Justine Charbonneau#7 · Tattoos|Kleiderschrank 7]]): Blumenranke am linken Schulterblatt; Zeltplatz mit Mond am linken Unterarm innen; Katze am Zelt am rechten Oberarm innen; Avocado-Pärchen am rechten Handgelenk innen, alle in Fineline.
+- **Piercings:** goldener runder Nasenring rechts; Bauchnabelpiercing aus Gold mit drei hängenden Herzsteinen; Ohrschmuck in mehreren Löchern ([[Kleiderschrank Justine Charbonneau#5 · Accessoires|Kleiderschrank 5]]).
 - **Veränderlich:** Haarlänge und Frisur, Nägel, Bräune, Gewicht.
 
-**Stil** (Kleiderschrank 2): Blumen, Punkte und Puffärmel in Creme und Rosa, dazu Spitze, Denim und ein Hauch Abendglanz. Die Basis ist Cremeweiß, Rosa und Schwarz, die Akzente sind Himmelblau, Jeansblau, Gold und Salbei. Die Stücke, die man immer an ihr sieht:
+**Stil** ([[Kleiderschrank Justine Charbonneau#2 · Stilbeschreibung|Kleiderschrank 2]]): Blumen, Punkte und Puffärmel in Creme und Rosa, dazu Spitze, Denim und ein Hauch Abendglanz. Die Basis ist Cremeweiß, Rosa und Schwarz, die Akzente sind Himmelblau, Jeansblau, Gold und Salbei. Die Stücke, die man immer an ihr sieht:
 - romantische Blumenkleider mit Puffärmeln und Corsagenoberteil
 - Punktekleider im Petticoat-Stil der Fünfzigerjahre
 - geblümte Corsagentops und Spitzenbodys

@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Rhiannon MacPherson (FB-P-01551) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen (Buch der Menschen Firbrook) und den Hof im Einzelnen (Themenband Land-, Alm- und Forstwirtschaft).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Rhiannon MacPherson|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen (Buch der Menschen Firbrook) und den Hof im Einzelnen (Themenband Land-, Alm- und Forstwirtschaft).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -41,11 +41,11 @@
 
 **Ergänzungen**
 - **Frisuren** *(veränderlich)*: nach dem Kleiderschrank, nur in der Form, nicht in der Farbe: zwei geflochtene Zöpfe, Dutch Braids, Boxer-Zöpfe, Zöpfe zum Dirndl, lockerer Pferdeschwanz, Messy Bun, Pferdeschwanz mit Punkteschleife.
-- **Tattoos** (Kleiderschrank 7): Blumen-Sleeve am linken Arm mit Pfingstrosen, Blüten und Blättern, am Oberarm ein sitzender Vogel, Fineline in Schwarz-Grau; ein Espressokocher im Umriss innen am rechten Unterarm, Fineline in Schwarz.
-- **Piercings** (Kleiderschrank 5): Septum mit silbernem Hufeisenring; Bauchnabel in Gold mit Steinen.
+- **Tattoos** ([[Kleiderschrank Rhiannon MacPherson#7 · Tattoos|Kleiderschrank 7]]): Blumen-Sleeve am linken Arm mit Pfingstrosen, Blüten und Blättern, am Oberarm ein sitzender Vogel, Fineline in Schwarz-Grau; ein Espressokocher im Umriss innen am rechten Unterarm, Fineline in Schwarz.
+- **Piercings** ([[Kleiderschrank Rhiannon MacPherson#5 · Accessoires|Kleiderschrank 5]]): Septum mit silbernem Hufeisenring; Bauchnabel in Gold mit Steinen.
 - **Veränderlich:** Haarlänge und Frisur, Nägel, Gewicht.
 
-**Stil** (Kleiderschrank 2): Denim in allen Längen, graue Crop-Tops und Zöpfe, dazu drei Dirndl und ein paar Kleider für den Abend. Die Basis ist Jeansblau, Grau und Schwarz, die Akzente sind Cremeweiß, Flieder, Olivgrün und Gold. Die Stücke, die man immer an ihr sieht:
+**Stil** ([[Kleiderschrank Rhiannon MacPherson#2 · Stilbeschreibung|Kleiderschrank 2]]): Denim in allen Längen, graue Crop-Tops und Zöpfe, dazu drei Dirndl und ein paar Kleider für den Abend. Die Basis ist Jeansblau, Grau und Schwarz, die Akzente sind Cremeweiß, Flieder, Olivgrün und Gold. Die Stücke, die man immer an ihr sieht:
 - Jeansshorts, Jeansröcke, die Jeans-Latzhose
 - graue und weiße Crop-Tops, fast immer bauchfrei
 - Ralph-Lauren-Strickjacken in Flieder und Creme, eine kurze schwarze Bikerjacke aus Kunstleder

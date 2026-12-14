@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Esme Bartel (FB-P-01536) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen (Kurzprofile) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -47,11 +47,11 @@
 **Ergänzungen**
 
 - **Frisuren** *(veränderlich)*: nach dem Kleiderschrank (6 · a–l), meist hochgesteckt.
-- **Tattoos** (Kleiderschrank 7): Blumenranke am linken Schulterblatt (Fineline, schwarz-grau); Rankenblumen am rechten Arm von der Schulter bis über den Ellenbogen außen (Fineline, schwarz-grau); Avocado-Pärchen mit Gesichtern am linken Handgelenk innen (Fineline im Comic-Stil, schwarz). Gestochen von Frédérique MacRae, das erste 2023.
-- **Piercings** (Kleiderschrank 5): Nasenring (Roségold), Bauchnabelpiercing (Silber), mehrere Ohrpiercings an Helix, Conch und Ohrläppchen (Gold).
+- **Tattoos** ([[Kleiderschrank Esme Bartel#7 · Tattoos|Kleiderschrank 7]]): Blumenranke am linken Schulterblatt (Fineline, schwarz-grau); Rankenblumen am rechten Arm von der Schulter bis über den Ellenbogen außen (Fineline, schwarz-grau); Avocado-Pärchen mit Gesichtern am linken Handgelenk innen (Fineline im Comic-Stil, schwarz). Gestochen von Frédérique MacRae, das erste 2023.
+- **Piercings** ([[Kleiderschrank Esme Bartel#5 · Accessoires|Kleiderschrank 5]]): Nasenring (Roségold), Bauchnabelpiercing (Silber), mehrere Ohrpiercings an Helix, Conch und Ohrläppchen (Gold).
 - **Veränderlich:** Haarlänge und Frisur, Bräune, Sommersprossen, Nägel, Gewicht.
 
-**Stil** (Kleiderschrank 2–3): Schwarz und bauchfrei, Miniröcke und Overknees — dazu nahtlose Leggings und Shorts in Erdtönen und Haare, die meistens hochgesteckt sind. Basis Schwarz und Cremeweiß; Akzente Taupe, Jeansblau und Gold; Ausreißer Bordeaux, Rosa, Olivgrün, Petrol, Orange, Mintgrün und das Blau des Firbrook HK. Die Stücke, die man immer an ihr sieht:
+**Stil** ([[Kleiderschrank Esme Bartel|Kleiderschrank 2–3]]): Schwarz und bauchfrei, Miniröcke und Overknees — dazu nahtlose Leggings und Shorts in Erdtönen und Haare, die meistens hochgesteckt sind. Basis Schwarz und Cremeweiß; Akzente Taupe, Jeansblau und Gold; Ausreißer Bordeaux, Rosa, Olivgrün, Petrol, Orange, Mintgrün und das Blau des Firbrook HK. Die Stücke, die man immer an ihr sieht:
 
 - schwarze, figurnahe Tops (Bandeau, Korsett, Crop-Tops mit Bindebändern) und schwarze Kleider
 - Jeans-Miniröcke, schwarzer Minirock mit Goldknöpfen, Strumpfhose mit Gittermuster
@@ -167,7 +167,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Die Profis.** Zu den Heimspielen der Frauen in der Arena geht sie mit Simon, Block hinter der Bank. Danach erzählen beide der Großmutter im Pflegeheim alles, was sie am Radio schon gehört hat.
 
-**Kleidung.** Ihr teuerstes Hobby. Esme kauft neu statt gebraucht, stöbert in den Läden der Neustadt und bestellt zu viel im Netz. Aussortiert wird selten, deshalb sind die Kleiderstangen in der Gaube voll (Kapitel VI, Kleiderschrank).
+**Kleidung.** Ihr teuerstes Hobby. Esme kauft neu statt gebraucht, stöbert in den Läden der Neustadt und bestellt zu viel im Netz. Aussortiert wird selten, deshalb sind die Kleiderstangen in der Gaube voll (Kapitel VI, [[Kleiderschrank Esme Bartel|Kleiderschrank]]).
 
 **Deko und Blumen.** Für die besonderen Gottesdienste der FeG baut sie die Deko in der weißen Kirche am Steinarplatz (ST-28), meist mit Resten aus dem Laden. Zu Hause trocknet sie Sträuße über dem Bett. Das kostet Zeit, aber kaum Geld.
 
@@ -196,7 +196,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
 | Kettentasche | Saint Laurent, schwarzes Leder mit Chevron-Steppung, Kettenriemen | Geschenk der Großmutter (Kapitel IV) | an der Schulter, nachts am Spiegel |
-| Schmuck | mehrreihige Goldkette, Creolen, Ohrpiercings, Nasenring (Kleiderschrank 5) | trägt sie jeden Tag, auch im Laden | am Körper, sonst in der Schale am Waschbecken |
+| Schmuck | mehrreihige Goldkette, Creolen, Ohrpiercings, Nasenring ([[Kleiderschrank Esme Bartel#5 · Accessoires|Kleiderschrank 5]]) | trägt sie jeden Tag, auch im Laden | am Körper, sonst in der Schale am Waschbecken |
 | Sonnenbrille | große eckige Form, schwarz glänzend | auch im Winter, auch bei Schnee | im Haar |
 | Floristenmesser | Klappmesser mit Holzgriff | aus der Ausbildung, von Kira Pendleton | in der Schürzentasche |
 | Handy | Hülle mit Trockenblumen, selbst gemacht | Akku nie über 30 % | in der Hand |
