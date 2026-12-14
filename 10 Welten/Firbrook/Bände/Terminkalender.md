@@ -398,7 +398,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **1. Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr** · Hauptwache der Feuerwehr · Feuerwehr · *formelbasiert* · für alle
 
-**2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt** · Festwiese · Ehrbare Käsergilde vom Tal · *formelbasiert* · für alle
+**2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Käse vom MacPherson-Hof, Jury aus der Stadt** · Festwiese · Ehrbare Käsergilde vom Tal · *formelbasiert* · für alle
 
 **2. Sonntag im Oktober — Abrudern mit Bootstaufe** · Bootshaus an der Firwater · Ruderclub Firwater · *formelbasiert*
 
