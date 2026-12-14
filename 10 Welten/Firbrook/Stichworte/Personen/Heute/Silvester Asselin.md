@@ -7,7 +7,7 @@ aliases: ["FB-P-01424"]
 alter: 41
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Starterfelder", "Vereinsbuch_Motorsport"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Silvester Asselin
@@ -25,6 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte
 - Spielt im Winter Curling
 - Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken
+- ihr Teamkollege; sie vergleichen nach jedem Lauf die Rundenzeiten, und meistens ist er gleichmäßiger und sie schneller
 
 ## Verbunden mit
 - [[Neelville]]
@@ -35,3 +36,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Starterfelder#Kapitel 4 · Cuprennen]]
 - [[Vereinsbuch_Motorsport#4.2 · Racing Neelville]]
 - [[Vereinsbuch_Motorsport#4.2 · Racing Neelville]]
+- [[Vollprofil_Maelle_Thibodeau#VII · Freunde]]

@@ -36755,6 +36755,76 @@
   "art": "prosa"
  },
  {
+  "name": "Clémence Brion",
+  "alter": 28,
+  "rolle": "",
+  "text": "ihre engste Freundin im Tal, Lehrerin am MacCorquodale-Gymnasium, aus Neelville. Die beiden sind in den Gassen zusammen groß geworden, haben zusammen Abitur gemacht und sich nie aus den Augen verloren, auch nicht in den vier Jahren, in denen Maëlle weg war. Clémence spielt Trompete in der Blaskapelle und sagt Maëlle als Einzige ins Gesicht, wenn sie zu hart mit sich ist. Freitagabends sitzen die beiden oft im Café am Anger, wenn Maxime Küchendienst hat.",
+  "band": "Vollprofil_Maelle_Thibodeau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Maëlle Thibodeau",
+   "VII · Freunde"
+  ],
+  "zeile": 109,
+  "art": "prosa"
+ },
+ {
+  "name": "Ronja Albrecht",
+  "alter": 28,
+  "rolle": "",
+  "text": "ihre Freundin aus dem Studium, lebt außerhalb des Tals und arbeitet dort als Schnittdirektrice. Die beiden telefonieren jede Woche, meist sonntagabends. Ronja ist die Einzige, die die Abschlusskollektion gesehen hat und weiß, warum sie durchgefallen ist; sie fragt jedes Mal, ob Maëlle noch zeichnet, und bekommt nie eine klare Antwort.",
+  "band": "Vollprofil_Maelle_Thibodeau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Maëlle Thibodeau",
+   "VII · Freunde"
+  ],
+  "zeile": 111,
+  "art": "prosa"
+ },
+ {
+  "name": "Marcella Renault",
+  "alter": 58,
+  "rolle": "",
+  "text": "Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin, bei der sie mit achtzehn den Führerschein gemacht hat",
+  "band": "Vollprofil_Maelle_Thibodeau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Maëlle Thibodeau",
+   "VII · Freunde"
+  ],
+  "zeile": 114,
+  "art": "prosa"
+ },
+ {
+  "name": "Silvester Asselin",
+  "alter": 41,
+  "rolle": "",
+  "text": "ihr Teamkollege; sie vergleichen nach jedem Lauf die Rundenzeiten, und meistens ist er gleichmäßiger und sie schneller",
+  "band": "Vollprofil_Maelle_Thibodeau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Maëlle Thibodeau",
+   "VII · Freunde"
+  ],
+  "zeile": 115,
+  "art": "prosa"
+ },
+ {
+  "name": "Léa Fortin",
+  "alter": 23,
+  "rolle": "",
+  "text": "ihre Angestellte",
+  "band": "Vollprofil_Maelle_Thibodeau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Maëlle Thibodeau",
+   "VII · Freunde"
+  ],
+  "zeile": 117,
+  "art": "prosa"
+ },
+ {
   "name": "Clémence Fournier",
   "alter": 28,
   "rolle": "",

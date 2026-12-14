@@ -62,5 +62,7 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Vollprofil_Justine_Charbonneau#XIII · Fortbewegung]]
   - [[Vollprofil_Justine_Charbonneau#XIV · Typischer Alltag]]
   - [[Vollprofil_Justine_Charbonneau#XV · Eigenheiten auf einen Blick]]
+- [[Vollprofil_Maelle_Thibodeau]]
+  - [[Vollprofil_Maelle_Thibodeau#XI · Essen und Ernährung]]
 - [[Zahlenregister]]
   - [[Zahlenregister#9 · Weihnachten und Advent]]

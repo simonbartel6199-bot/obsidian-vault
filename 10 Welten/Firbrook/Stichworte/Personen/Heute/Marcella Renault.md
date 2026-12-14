@@ -7,7 +7,7 @@ aliases: ["FB-P-01423"]
 alter: 58
 viertel: ["[[Neelville]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Vereinsbuch_Motorsport"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Vereinsbuch_Motorsport", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Marcella Renault
@@ -22,6 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club
 - Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst
 - Will einmal den Titel der Klasse ins Dorf holen
+- Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin, bei der sie mit achtzehn den Führerschein gemacht hat
 
 ## Verbunden mit
 - [[Neelville]] · [[Salzpass]] · [[Silvester Asselin]]
@@ -31,3 +32,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Ortsband_Neelville#7 · Menschen]]
 - [[Vereinsbuch_Motorsport#4.2 · Racing Neelville]]
 - [[Vereinsbuch_Motorsport#4.2 · Racing Neelville]]
+- [[Vollprofil_Maelle_Thibodeau#VII · Freunde]]

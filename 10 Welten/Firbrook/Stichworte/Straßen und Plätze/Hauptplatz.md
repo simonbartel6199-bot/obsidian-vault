@@ -171,6 +171,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_West#Die Treffpunkte]]
   - [[Viertelband_West#Zur Neustadt: durch das Westtor]]
+- [[Vollprofil_Maelle_Thibodeau]]
+  - [[Vollprofil_Maelle_Thibodeau#IV · Beruf]]
 - [[Vorbildband]]
   - [[Vorbildband#3 · Plätze, Straßenzüge und Freiflächen]]
   - [[Vorbildband#5 · Baustile und Epochen]]
