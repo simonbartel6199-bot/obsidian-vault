@@ -105,8 +105,6 @@
 
 ## 6 · Tristan Gallant
 
-*(Entwurf)*
-
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
