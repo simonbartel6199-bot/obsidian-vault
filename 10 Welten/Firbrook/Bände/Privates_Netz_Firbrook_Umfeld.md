@@ -50,8 +50,6 @@
 
 ## 3 · Esme Bartel
 
-*(Entwurf)*
-
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
