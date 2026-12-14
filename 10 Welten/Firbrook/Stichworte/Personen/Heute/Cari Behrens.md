@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben
-- Deckt bis heute vor jedem Gottesdienst den langen Tisch, denn in dieser Gemeinde isst man nach dem Gottesdienst gemeinsam, jeden Sonntag
+- Lädt bis heute zum langen Tisch, wie die Gemeinde ihr gemeinsames Essen nennt: Am letzten Sonntag im Monat isst man nach dem Gottesdienst zusammen
 
 ## Verbunden mit
 - 

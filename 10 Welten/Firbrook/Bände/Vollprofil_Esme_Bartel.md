@@ -187,7 +187,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Kochen.** Gut, wenn jemand zuschaut, sonst schnell. Gekocht wird für Instagram fast so sehr wie für den Hunger. Für den langen Tisch der Gemeinde macht sie keine Schmorgerichte wie Simon, sondern das Dessert und dekoriert es so, dass keiner es anschneiden will.
 
-**Auswärts.** Sonntags isst sie mittags am langen Tisch in der weißen Kirche, abends bei den Eltern in Kirchacker. Nach Heimspielen geht sie mit der Mannschaft noch etwas essen. Im Advent gibt es auf dem Weihnachtsmarkt unter ihrem Fenster alles, was süß ist.
+**Auswärts.** Am letzten Sonntag im Monat isst sie mittags am langen Tisch in der weißen Kirche, abends bei den Eltern in Kirchacker. Nach Heimspielen geht sie mit der Mannschaft noch etwas essen. Im Advent gibt es auf dem Weihnachtsmarkt unter ihrem Fenster alles, was süß ist.
 
 **Trinken.** Tagsüber Iced Latte mit Hafermilch, auch im Winter, und Matcha, wenn sie gesund sein will. Abends trinkt sie gern und weiß, was ihr schmeckt: Aperol Spritz und Hugo im Sommer, Gin Tonic mit Gurke, den Simon nicht anrührt, im Advent Glühwein und Punsch in der Gaube. Nach Heimspielen bleibt es nicht bei einem Radler, und an Samstagen mit der Mannschaft wird es auch mal spät. Trotzdem steht sie sonntags um halb elf mit Maïka vor den Kindern. Wie, fragt Simon jedes Mal, und sie antwortet, das sei Übung.
 
@@ -225,7 +225,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Samstag.** Von acht bis zwei steht sie im Laden. Danach holt sie den Yaris am Mönchsufer und bringt die übrig gebliebenen Blumen ins Pflegeheim am Aubry-Ring. Am Nachmittag sitzt sie mit Maïka in der Gaube und bereitet den Sonntag vor. Abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts, danach geht sie mit der Mannschaft aus und kommt spät heim.
 
-**Sonntag.** Gegen zehn ist sie in der weißen Kirche, um halb elf hält sie mit Maïka den Kindergottesdienst. Danach sitzt sie am langen Tisch mit ihrem Dessert. Am Nachmittag ist sie bei Käthe MacDonald auf Kuchen oder liegt auf dem Sofa. Abends fährt sie mit Simon zu den Eltern nach Kirchacker. Vor Feiertagen steht sie stattdessen schon vormittags im Laden.
+**Sonntag.** Gegen zehn ist sie in der weißen Kirche, um halb elf hält sie mit Maïka den Kindergottesdienst. Am letzten Sonntag im Monat sitzt sie danach am langen Tisch mit ihrem Dessert. Am Nachmittag ist sie bei Käthe MacDonald auf Kuchen oder liegt auf dem Sofa. Abends fährt sie mit Simon zu den Eltern nach Kirchacker. Vor Feiertagen steht sie stattdessen schon vormittags im Laden.
 
 **Im Advent.** Im Laden ist mehr los, vor allem mit Kränzen. Der Weihnachtsmarkt zieht unter ihrem Fenster vorbei, und die Abende verbringt sie mit Punsch in der Gaube.
 

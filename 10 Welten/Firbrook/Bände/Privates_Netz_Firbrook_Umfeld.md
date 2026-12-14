@@ -35,7 +35,7 @@
 | **Freunde** | |
 | Simon ↔ Clémence Fournier (28) | kam 2022 zum Fotografieren zur Hauptwache und blieb; mit der Kamera in den Bergen, am Kanal und bei fast jedem großen Rennen an der Strecke; kritisiert die Brennweiten |
 | Simon ↔ Cariad Leone (22) | Teamkollegin bei Firglen Racing; morgens Kaffee aus seinem Reisemobil; teilt die Rennbilder schneller als er selbst |
-| Simon ↔ Cailean Iwanow (28) | aus der Freien evangelischen Gemeinde; kochen jeden zweiten Sonntag im Wechsel für den langen Tisch; manchmal mit auf einer Tour im Reisemobil |
+| Simon ↔ Cailean Iwanow (28) | aus der Freien evangelischen Gemeinde; kochen am letzten Sonntag im Monat zusammen für den langen Tisch; manchmal mit auf einer Tour im Reisemobil |
 | **Arbeit und Ehrenamt** | |
 | Simon → Dr. Valérie Côté | Praxisinhaberin, MVZ am Aubry-Ring; er ist ihr Notfallsanitäter, nachmittags mit ihr in der Rollenden Praxis |
 | Simon ↔ Kayleigh O'Brien | Empfang der Praxis; erinnert ihn an die Rückrufe, die er aufschiebt |
@@ -66,7 +66,7 @@
 | **Arbeit und Verein** | |
 | Esme ↔ Blumen Pendleton | Floristin seit der Gesellenprüfung 2022, Klosterbrunn gegenüber dem Krankenhaus |
 | Esme ↔ Firbrook HK, zweite Mannschaft | Rückraum rechts, Linkshänderin, mit der 87; Training montags und donnerstags |
-| Esme ↔ Freie evangelische Gemeinde | Kindergottesdienst mit Maïka, Dessert für den langen Tisch |
+| Esme ↔ Freie evangelische Gemeinde | Kindergottesdienst mit Maïka, Dessert für den langen Tisch am letzten Sonntag im Monat |
 
 ## 4 · Justine Charbonneau
 

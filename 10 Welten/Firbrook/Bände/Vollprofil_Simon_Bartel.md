@@ -111,7 +111,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 **Der enge Kreis.**
 - **Clémence Fournier (28)** kam 2022 zum Fotografieren zur Hauptwache und blieb. Seitdem ziehen die beiden mit ihren Kameras los, zu Übungen, an den Ring und in die Berge, und streiten über Brennweiten. Sie ist die, die sich zuerst meldet.
 - **Cariad Leone (22)**, seine Teamkollegin bei Firglen Racing. Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil. Den Teamchat füllt er mit Memes, sie mit Rundenzeiten.
-- **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
+- **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Für den langen Tisch am letzten Sonntag im Monat kochen die beiden zusammen und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
 - **Tristan Gallant (27)** aus Glenhaven (Vollprofil), der Freund aus der Musik; die beiden kennen sich seit der Schule, Abiturjahrgang 2018. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.
 
 **Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson.
@@ -180,7 +180,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 - die Ostkurve im Stadion (Gebäudeführer ST-41)
 - die Arena an Handballabenden (ST-35)
 - die Tribüne an der Startbrücke (Bauwerksbuch Rennstrecke)
-- der lange Tisch in der weißen Kirche am Steinarplatz nach dem Gottesdienst (ST-28)
+- der lange Tisch, das gemeinsame Essen der Gemeinde am letzten Sonntag im Monat in der weißen Kirche am Steinarplatz (ST-28)
 
 ### XI · Essen und Ernährung
 
@@ -188,7 +188,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Was nie.** Gurken, in keiner Form, auch nicht im Salat versteckt. Er behauptet, sie seien „Wasser, das sich als Gemüse verkleidet hat“.
 
-**Kochen.** Pragmatisch unter der Woche, ehrgeizig am Sonntag, wenn er mit Cailean Iwanow abwechselnd für den langen Tisch der Gemeinde kocht. Dann gibt es Schmorgerichte für dreißig Leute und einen Wettbewerb, den keiner zugibt. Das Kochen hat er bei der Mutter gelernt, die Großmengen in der Gemeinde.
+**Kochen.** Pragmatisch unter der Woche, ehrgeizig am letzten Sonntag im Monat, wenn er mit Cailean Iwanow zusammen für den langen Tisch der Gemeinde kocht. Dann gibt es Schmorgerichte für dreißig Leute und einen Wettbewerb, den keiner zugibt. Das Kochen hat er bei der Mutter gelernt, die Großmengen in der Gemeinde.
 
 **Auswärts.** Samstags frühstückt er im Café am Park, über die Brücke vom Mönchsufer, wo er Cecil Wolstenholme meistens schon an seinem Tisch trifft. Nach dem Übungsabend am Dienstag sitzt er im Wirtshaus am Eannaplatz. An Spieltagen holt er sich die Wurst an der Ostkurve, am Ring das, was im Fahrerlager gerade auf dem Grill liegt.
 
@@ -245,7 +245,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 
 **Freitag.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. An diesem Tag ist er für die Feuerwehr nicht da und für alle anderen auch nicht. Danach fährt er nach Hause und schläft, außer an Rennwochenenden.
 
-**Wochenende ohne Rennen.** Samstags frühstückt er im Café am Park. Danach zieht er mit der Kamera los, in die Berge oder an den Kanal, oft mit Clémence Fournier. Am Nachmittag oder Abend ist er im Stadion in der Ostkurve oder in der Arena beim Handball. Sonntags um 10:30 Uhr ist Gottesdienst in der weißen Kirche, mit der Gibson in der Band. Danach sitzt er am langen Tisch, jeden zweiten Sonntag selbst am Herd, im Wechsel mit Cailean Iwanow. Am Abend isst er bei den Eltern in Kirchacker.
+**Wochenende ohne Rennen.** Samstags frühstückt er im Café am Park. Danach zieht er mit der Kamera los, in die Berge oder an den Kanal, oft mit Clémence Fournier. Am Nachmittag oder Abend ist er im Stadion in der Ostkurve oder in der Arena beim Handball. Sonntags um 10:30 Uhr ist Gottesdienst in der weißen Kirche, mit der Gibson in der Band. Am letzten Sonntag im Monat steht er danach mit Cailean Iwanow für den langen Tisch am Herd. Am Abend isst er bei den Eltern in Kirchacker.
 
 **Rennwochenende, Juni bis September.** Freitagabend nach dem RTW-Dienst fährt er mit dem Reisemobil an den Ring und bleibt bis Sonntagabend. An den eigenen Wochenenden ist er im Fahrerlager bei Firglen Racing, an denen der großen Serien mit der Kamera an der Startbrücke. Gottesdienst und Sonntagsessen fallen dann aus.
 

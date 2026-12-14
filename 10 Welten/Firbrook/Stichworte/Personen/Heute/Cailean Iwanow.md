@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Strickt während der Predigt und sagt, so höre er besser zu
 - Will am Stadtwald eine Waldgruppe gründen
 - aus der Freien evangelischen Gemeinde
-- Sonntags kochen die beiden abwechselnd für den langen Tisch und überbieten sich dabei
+- Für den langen Tisch am letzten Sonntag im Monat kochen die beiden zusammen und überbieten sich dabei
 - Mit ihm redet Simon über das, worüber er sonst nur Witze macht
 
 ## Verbunden mit

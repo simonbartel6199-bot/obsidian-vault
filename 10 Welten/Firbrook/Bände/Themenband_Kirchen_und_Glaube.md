@@ -188,7 +188,7 @@ Die Gemeinde ist jung und hat viele Familien; sonntags isst sie nach dem Gottesd
 
 **Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** — kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche. Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt.
 
-**Cari Behrens (60), Älteste, Vorsitz der Gemeindeleitung** — gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben. Deckt bis heute vor jedem Gottesdienst den langen Tisch, denn in dieser Gemeinde isst man nach dem Gottesdienst gemeinsam, jeden Sonntag.
+**Cari Behrens (60), Älteste, Vorsitz der Gemeindeleitung** — gehörte zu den Familien, die die Gemeinde in den 1990er-Jahren gegründet haben. Lädt bis heute zum langen Tisch, wie die Gemeinde ihr gemeinsames Essen nennt: Am letzten Sonntag im Monat isst man nach dem Gottesdienst zusammen.
 
 **Corey Holm (44), Ältester, Kasse und Gebäude** — Bootsbauer; hat die Bänke der weißen Kirche so umgebaut, dass sie sich für das Familienfest zur Seite klappen lassen, und baut sie danach jedes Mal selbst wieder auf.
 
@@ -284,7 +284,7 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 
 **Der Sonntag.** Um fünf, wenn die Stadt noch schläft, singen im Kloster die Mönche die Vigil; wer früh auf ist, sitzt auf den Bänken vor dem Lettner und singt mit. Um sieben läutet die Kathedrale den Angelus, und kurz danach schließt in der Unterstadt Chris Tus die Kirche auf, in Glenhaven Eileen Cloutier die Blockkirche und am Steinarplatz Margaret Wainwright die weiße Kirche. Am Vormittag läuten alle Kirchen der Stadt fast zur selben Zeit, und wer auf dem Burgweg steht, hört sie nacheinander: zuerst das Hauptgeläut der Kathedrale, dann den Zinnenturm der Unterstadt, die Glocke der Feldkirche, und von weit draußen die alte Glocke von Glenhaven, die den Brand von 1491 überlebt hat.
 
-**Nach dem Gottesdienst.** Jede Gemeinde hat ihre Gewohnheit. In der Unterstadt geht man ins Wirtshaus am Dónalsplatz und erfährt dort, wie die Predigt war; in Gartenfeld holt man bei Fontaine das Sonntagsbrot; in der Fischerwiek deckt Cari Behrens den langen Tisch, und die Freie evangelische Gemeinde isst zusammen; in Candlewick gibt es Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben. Wer neu in Candlewick ist, hat bis dahin schon einen Brief von Zebedee Martin im Briefkasten.
+**Nach dem Gottesdienst.** Jede Gemeinde hat ihre Gewohnheit. In der Unterstadt geht man ins Wirtshaus am Dónalsplatz und erfährt dort, wie die Predigt war; in Gartenfeld holt man bei Fontaine das Sonntagsbrot; in der Fischerwiek lädt Cari Behrens am letzten Sonntag im Monat zum langen Tisch, dem gemeinsamen Essen der Freien evangelischen Gemeinde; in Candlewick gibt es Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben. Wer neu in Candlewick ist, hat bis dahin schon einen Brief von Zebedee Martin im Briefkasten.
 
 **Unter der Woche.** Die Kirchen sind offen. Morgens beten im Kloster Gäste mit, die ein paar Tage Stille suchen, mittags gibt es in der Klosterstube Suppe für jeden, der kommt. Donnerstags probt die Band der weißen Kirche bei offener Tür, dienstags übt Nerys Bowen an der Orgel der Unterstadt, und der Dónalsplatz hört zu. Freitags ist in der Fischerwiek Familienabend.
 

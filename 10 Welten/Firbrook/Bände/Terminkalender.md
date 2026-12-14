@@ -112,7 +112,9 @@
 
 **Sonntags, 10 Uhr — Gottesdienst** · Feldkirche, Eannaplatz 1 (ST-43) · evangelische Gemeinde Kirchacker · *fest* · für alle
 
-**Sonntags, 10:30 Uhr — Gottesdienst, danach essen alle am langen Tisch** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für alle
+**Sonntags, 10:30 Uhr — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für alle
+
+**Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch: die Gemeinde isst gemeinsam** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · für alle
 
 **Sonntags, 18 Uhr — Abendmesse** · Kathedrale · Kathedrale · *fest* · für alle
 
