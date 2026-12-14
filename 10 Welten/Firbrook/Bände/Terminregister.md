@@ -423,3 +423,14 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Cuprennen des Automobilclubs | Silvester | *(offen)* | *(offen)* | Vollprofil Maelle Thibodeau | Zeitangabe · Sport | Mit dem Abitur und dem Studium war das vorbei. 2023, im Jahr der Boutique, holte Marcella Renault sie zu Racing Neelville; seitdem fährt sie im Cuprennen des Automobilclubs Salzpas… |
+
+### Aus Persoenliche Terminkalender · 2026-12-14
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Dienstag ab 19:30 Uhr — Übungsabend | 19:30 Uhr | Organisationsband_Feuerwehr | *(offen)* | Persoenliche Terminkalender 1 | Zeitangabe · Übung | Dienstag ab 19:30 Uhr — Übungsabend · Hauptwache · Freiwillige Feuerwehr · formelbasiert · Organisationsband Feuerwehr, Kap. 11 |
+| Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover | 22:30 Uhr | Persoenliche_Terminkalender | *(offen)* | Persoenliche Terminkalender 1, 5 | Zeitangabe · Übung | Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover · Schuppen am Mönchsufer · formelbasiert · mit Tristan Gallant · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag/Vollprofil T… |
+| Jahreshauptversammlung | November; 19 Uhr | Organisationsband_Feuerwehr | *(offen)* | Persoenliche Terminkalender 1 | Zeitangabe · Versammlung | Freitag im November, 19 Uhr — Jahreshauptversammlung · Hauptwache · Freiwillige Feuerwehr · formelbasiert · Organisationsband Feuerwehr, Kap. 11 |
+| Zwölfstundenrennen | Juni; September; 18 Uhr | Organisationsband_Rennstrecke | *(offen)* | Persoenliche Terminkalender 3 | Zeitangabe · Sport | Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlager; das Café läuft mit der zweiten Aushi… |
+| Herbstmarkt | Oktober | Terminkalender | *(offen)* | Persoenliche Terminkalender 6 | Zeitangabe · Markt | Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis; der MacPherson-Hof ist mit seinem Käse dabei · Festwiese · Ehrbare Käsergilde vom Tal · formelbasiert · mit A… |
+| Donnerstag ab 19:30 Uhr — Bandprobe, Bass | 19:30 Uhr | *(offen)* | *(offen)* | Persoenliche Terminkalender 7 | Zeitangabe · Übung | Donnerstag ab 19:30 Uhr — Bandprobe, Bass · wechselnd · die Band (ohne Namen) · formelbasiert · mit Ciannait Cormier · [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag/Vollpro… |
