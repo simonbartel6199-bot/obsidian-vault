@@ -128,6 +128,9 @@
 | Alison MacPherson, Dónal MacPherson ↔ Cilian MacPherson | Eltern und Sohn; Cilian arbeitet auf dem Hof |
 | Cilian MacPherson ↔ Rhiannon MacPherson | Geschwister; leben und arbeiten beide auf dem Hof |
 | Cilian MacPherson ↔ Éléonore Lecomte | ein Paar; sie arbeitet im Hofladen und wohnt bei ihren Eltern in Candlewick |
+| Cilian MacPherson ↔ Ciannait Cormier | eng befreundet; sie spielen zusammen in einer Band, er Bass, sie Schlagzeug |
+| Cilian MacPherson ↔ Saoirse Lavoie | eng befreundet; haben zusammen bei Wade Coombs gelernt und helfen sich bei Maschinen |
+| Wade Coombs → Cilian MacPherson | hat ihn zum Land- und Baumaschinenmechatroniker ausgebildet; holt ihn, wenn in der Werkstatt jemand fehlt |
 | Ariane Dufour ↔ Rhiannon MacPherson | befreundet seit der Grundschule, saßen jeden Morgen nebeneinander im Schulbus |
 | Kyle Giguère ↔ Rhiannon MacPherson | befreundet über das Vieh; hilft nachts beim Kalben, sie steigt im Sommer zu ihm auf die Ollersalm (Glenhaven) |
 | Iolo Asselin → MacPherson-Hof | hat die Hütehunde des Hofs ausgebildet und Rhiannon die Arbeit mit ihnen beigebracht (Kirchacker) |

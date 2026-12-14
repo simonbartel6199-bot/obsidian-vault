@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - beide zugleich Gerätewarte ihrer Wehr
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]]
+- [[Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Saoirse Lavoie]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven#Die Dorfwehr]]

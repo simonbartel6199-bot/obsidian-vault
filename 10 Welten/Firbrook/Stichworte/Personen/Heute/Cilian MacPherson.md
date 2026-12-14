@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 150 ha Weide und Wiese
 
 ## Verbunden mit
-- [[MacPherson-Hof]] · [[Firwater]]
+- [[MacPherson-Hof]] · [[Firwater]] · [[Saoirse Lavoie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

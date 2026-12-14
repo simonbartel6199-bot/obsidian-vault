@@ -24,7 +24,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Éléonore Lecomte (26), Hofladen des MacPherson-Hofs — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Éléonore Lecomte]] · [[Candlewick]] · [[Cilian MacPherson]] · [[MacPherson-Hofweg]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Éléonore Lecomte]] · [[Candlewick]] · [[MacPherson-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -800,6 +800,10 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Éléonore Lecomte (26), Hofladen des MacPherson-Hofs** — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
 
+**Ciannait Cormier (29), Brauerin** — spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet.
+
+**Saoirse Lavoie (25), Gesellin bei Wade Coombs** — hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine.
+
 **Allan Munro (64), Bauer und Müller** — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
 
 **Margaux Munro (62), Bäuerin** — hat vor vierzig Jahren aus dem Warmen Land in die Mühle eingeheiratet und führt heute die Bücher und den Hofladen. Singt im Kirchenchor und hört dabei die Mühle nicht mehr, sagt sie.

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1558,
+ "naechste": 1560,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15590,6 +15590,26 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Hofladen des MacPherson-Hofs"
+  },
+  {
+   "id": "FB-P-01558",
+   "seit": "2026-12-14",
+   "name": "Ciannait Cormier",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ciannait Cormier.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Brauerin"
+  },
+  {
+   "id": "FB-P-01559",
+   "seit": "2026-12-14",
+   "name": "Saoirse Lavoie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Saoirse Lavoie.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gesellin bei Wade Coombs"
   }
  ],
  "weltjahr": 2026,
