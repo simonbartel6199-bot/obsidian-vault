@@ -7,7 +7,7 @@ aliases: ["FB-P-00602"]
 alter: 28
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Tristan_Gallant"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson", "Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kyle Giguère
@@ -23,16 +23,21 @@ tags: [firbrook, stichwort, person, entwurf]
 - Osten, über Ollersgrund, ca. 1.960 m
 - rund 180 Rinder der Ranches
 - niedrigste Alm, zuerst bestoßen; in geraden Jahren Almfest
+- Hirte, arbeitet auf den Ranches in Glenhaven und zieht im Sommer mit dem Vieh auf die Ostalmen
+- Die beiden verbindet das Vieh: Sie kennen sich, seit Rhiannon als Kind mit ihrem Vater zum Viehhandel nach Glenhaven fuhr, und wenn auf dem MacPherson-Hof im Frühjahr viele Kälber auf einmal kommen, steht Kyle in der Nacht mit im Stall
+- Im Sommer steigt sie an freien Tagen zu ihm auf die Ollersalm
+- Mit ihm redet sie über Tiere, Wetter und Weiden so lange, wie sonst mit niemandem
 - Hirte auf den Ranches von Glenhaven, ist sein Freund aus dem Dorf
 - Die beiden sind zusammen im Dorf groß geworden
 - Im Sommer fährt Tristan mit dem Campervan bis in den Ollersgrund, steigt mit dem Malamute zu ihm auf die Ollersalm hinauf und hilft beim Zäunen
 - Und jedes Frühjahr richtet er Kyle das Telefon wieder ein, das der über den Winter verstellt hat
 
 ## Verbunden mit
-- [[Glenhaven]]
+- [[Glenhaven]] · [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+- [[Vollprofil_Rhiannon_MacPherson#VII · Freunde]]
 - [[Vollprofil_Tristan_Gallant#VII · Freunde]]

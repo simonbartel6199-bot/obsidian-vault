@@ -36900,6 +36900,34 @@
   "art": "prosa"
  },
  {
+  "name": "Kyle Giguère",
+  "alter": 28,
+  "rolle": "",
+  "text": "Hirte, arbeitet auf den Ranches in Glenhaven und zieht im Sommer mit dem Vieh auf die Ostalmen. Die beiden verbindet das Vieh: Sie kennen sich, seit Rhiannon als Kind mit ihrem Vater zum Viehhandel nach Glenhaven fuhr, und wenn auf dem MacPherson-Hof im Frühjahr viele Kälber auf einmal kommen, steht Kyle in der Nacht mit im Stall. Im Sommer steigt sie an freien Tagen zu ihm auf die Ollersalm. Mit ihm redet sie über Tiere, Wetter und Weiden so lange, wie sonst mit niemandem.",
+  "band": "Vollprofil_Rhiannon_MacPherson",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Rhiannon MacPherson",
+   "VII · Freunde"
+  ],
+  "zeile": 110,
+  "art": "prosa"
+ },
+ {
+  "name": "Ariane Dufour",
+  "alter": 23,
+  "rolle": "",
+  "text": "Lokführerin bei den Verkehrsbetrieben, fährt den RE und die Regionalbahn durchs Tal. Die beiden sind seit der Grundschule befreundet, seit sie jeden Morgen nebeneinander im Schulbus saßen. Ariane ist pünktlich, trocken und immer müde, und sie ist die Einzige, die Rhiannon mit einem einzigen Satz zum Schweigen bringt. Wenn ihre Schicht es zulässt, sitzen sie abends zusammen, mal auf dem Hof, mal bei Ariane in der Stadt.",
+  "band": "Vollprofil_Rhiannon_MacPherson",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Rhiannon MacPherson",
+   "VII · Freunde"
+  ],
+  "zeile": 112,
+  "art": "prosa"
+ },
+ {
   "name": "Clémence Fournier",
   "alter": 28,
   "rolle": "",

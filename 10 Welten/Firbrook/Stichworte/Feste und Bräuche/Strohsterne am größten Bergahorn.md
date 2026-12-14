@@ -19,9 +19,10 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
 - Advent — Strohsterne am größten Bergahorn · Burg, Kapellengarten · Burg · *beweglich*
 - Am Dónalsplatz stellen die Nachbarn den Baum aus dem Wäldchen der Bauern auf und schmücken ihn mit dem, was jeder mitbringt: Strohsterne, Äpfel, Holzfiguren und eine Kinderzeichnung in Folie.
 - Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn.
+- Irgendwo zwischen festlich und gemütlich: Lichterketten an der Hofeinfahrt und um die Stalltür, ein Kranz aus Tannengrün mit roten Bändern, ein Baum vom Lindberg-Hof in der Stube mit Strohsternen, roten Kugeln und ein paar goldenen, Kerzen auf dem Tisch.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Dónalsplatz]]
+- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Dónalsplatz]] · [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -39,3 +40,5 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
   - [[Themenband_Weihnachten_und_Advent#Der Adventsmarkt auf der Festwiese]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
+- [[Vollprofil_Rhiannon_MacPherson]]
+  - [[Vollprofil_Rhiannon_MacPherson#X · Lieblingsorte und Hobbys]]

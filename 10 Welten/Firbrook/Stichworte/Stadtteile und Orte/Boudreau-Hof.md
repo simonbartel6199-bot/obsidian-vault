@@ -20,6 +20,7 @@ Einzelhof im Norden, Kartoffelhof
 - Einzelhöfe 49: vier Familienhöfe, auf denen bis zu vier Generationen unter einem Dach leben, von der Großmutter auf dem Boudreau-Hof bis zu den Kindern bei Munro und Lindberg; die Jungen bleiben, weil sie den Hof übernehmen.
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 - Die Kartoffeln vom Boudreau-Hof reichen für das ganze Tal, und ohne seine Pflanzkartoffeln hätten die Kleingärten in Gartenfeld keine.
+- Sie achtet darauf, was sie isst, und weiß bei fast allem, woher es kommt: der Käse aus der eigenen Käserei, die Kartoffeln vom Boudreau-Hof, Mehl und Haferflocken vom Munro-Hof, Gemüse aus dem Garten und vom Markt.
 
 ## Verbunden mit
 - [[Tal]] · [[Johanne Boudreau]] · [[Munro-Hof]] · [[Lindberg-Hof]] · [[Gartenfeld]] · [[Gabin Boudreau]] · [[Boudreau-Hofweg]]
@@ -39,3 +40,5 @@ Einzelhof im Norden, Kartoffelhof
   - [[Themenband_Land_Alm_und_Forstwirtschaft#1 · Überblick]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#12 · Fleisch, Wolle, Acker und Garten]]
+- [[Vollprofil_Rhiannon_MacPherson]]
+  - [[Vollprofil_Rhiannon_MacPherson#XI · Essen und Ernährung]]

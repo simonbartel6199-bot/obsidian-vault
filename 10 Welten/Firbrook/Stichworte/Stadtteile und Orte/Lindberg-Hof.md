@@ -24,7 +24,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen.
 
 ## Verbunden mit
-- [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]] · [[Lindberg-Hofweg]]
+- [[Tal]] · [[Antke Lindberg]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Glenhaven]] · [[Strohsterne am größten Bergahorn]] · [[Lindberg-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -51,5 +51,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
   - [[Themenband_Weihnachten_und_Advent#Der Weihnachtsmarkt am Ring]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
+- [[Vollprofil_Rhiannon_MacPherson]]
+  - [[Vollprofil_Rhiannon_MacPherson#X · Lieblingsorte und Hobbys]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-01551"]
 alter: 23
 viertel: []
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhiannon MacPherson
@@ -29,3 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
+- [[Vollprofil_Rhiannon_MacPherson]]
