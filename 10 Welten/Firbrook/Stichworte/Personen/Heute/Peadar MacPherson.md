@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01553
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01553"]
+alter: 86
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Peadar MacPherson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+86 Jahre · Altbauer
+
+## Stichworte
+- Alisons Vater; lebt mit Nuala im Altenteil, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt
+
+## Verbunden mit
+- [[Nuala]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

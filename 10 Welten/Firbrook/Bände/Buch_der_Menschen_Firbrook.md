@@ -784,7 +784,13 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 *vier Höfe an den Fluren vor der Stadt, je mit Wohnhaus, Scheune und Stall und einem eigenen Feldweg*
 
-**Alison MacPherson (58), Bäuerin** — führt den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Alison MacPherson (58), Bäuerin** — führt mit ihrem Mann Dónal den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+
+**Dónal MacPherson (60), Landwirt** — hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr. Wenn eine Maschine streikt, holt man meistens ihn.
+
+**Peadar MacPherson (86), Altbauer** — Alisons Vater; lebt mit Nuala im Altenteil, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
+
+**Nuala MacPherson (84), Altbäuerin** — Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste.
 
 **Rhiannon MacPherson (23), Landwirtin** — Vollprofil.
 
@@ -812,7 +818,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Daire Lindberg (12), Schüler** — will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben.
 
-*Verhältnisse: Örtliche Beziehungsnetze Unterstadt (Munro und Boudreau) und Gartenfeld (Lindberg), Kapitel 4.*
+*Verhältnisse: Örtliche Beziehungsnetze Unterstadt (Munro und Boudreau) und Gartenfeld (MacPherson und Lindberg), Kapitel 4.*
 
 ### Forsthaus
 

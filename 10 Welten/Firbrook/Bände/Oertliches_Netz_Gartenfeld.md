@@ -117,6 +117,15 @@
 | Amara Traoré → Asaf McMillan | Erzieherin in der Kita am Feldrand, die McMillan leitet |
 | Mateo Ferreira → Leonard Fink | spielt donnerstags mit dem Schachclub, dessen Vorsitzender er ist, im Lesesaal der Stadtbibliothek (Neustadt) |
 
+### MacPherson-Hof
+
+| Verbindung | Grund |
+|---|---|
+| Alison MacPherson ↔ Dónal MacPherson | verheiratet; führen den MacPherson-Hof zusammen |
+| Peadar MacPherson ↔ Nuala MacPherson | verheiratet; leben im Altenteil auf der Hofstelle |
+| Peadar MacPherson, Nuala MacPherson → Alison MacPherson | Eltern und Tochter; haben ihr und Dónal den Hof übergeben |
+| Alison MacPherson, Dónal MacPherson ↔ Rhiannon MacPherson | Eltern und Tochter; Rhiannon übernimmt einmal den Hof |
+
 ### Lindberg-Hof
 
 | Verbindung | Grund |

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1552,
+ "naechste": 1555,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -2072,7 +2072,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alison MacPherson.md",
    "geburtsjahr": 1968,
    "zeit": null,
-   "rolle": "Käse und Weidefleisch; Bäuerin; MacPherson-Hof, Weidehof; Wochenmarkt",
+   "rolle": "Käse und Weidefleisch; Bäuerin; Wochenmarkt",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -15529,7 +15529,37 @@
    "geburtsjahr": 2003,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Landwirtin"
+   "rolle": "Landwirtin; MacPherson-Hof, Weidehof"
+  },
+  {
+   "id": "FB-P-01552",
+   "seit": "2026-12-14",
+   "name": "Dónal MacPherson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Dónal MacPherson.md",
+   "geburtsjahr": 1966,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Landwirt"
+  },
+  {
+   "id": "FB-P-01553",
+   "seit": "2026-12-14",
+   "name": "Peadar MacPherson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Peadar MacPherson.md",
+   "geburtsjahr": 1940,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Altbauer"
+  },
+  {
+   "id": "FB-P-01554",
+   "seit": "2026-12-14",
+   "name": "Nuala MacPherson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nuala MacPherson.md",
+   "geburtsjahr": 1942,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Altbäuerin"
   }
  ],
  "weltjahr": 2026,

@@ -7,7 +7,7 @@ aliases: ["FB-P-01551"]
 alter: 23
 viertel: []
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rhiannon MacPherson
@@ -15,13 +15,17 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-23 Jahre · Landwirtin
+23 Jahre · Landwirtin · MacPherson-Hof, Weidehof
 
 ## Stichworte
 - Vollprofil
+- Südwesten, jenseits der Firwater, Feldweg 1,8 km
+- rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall
+- rund 150 ha Weide und Wiese
 
 ## Verbunden mit
-- 
+- [[MacPherson-Hof]] · [[Firwater]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
