@@ -1,0 +1,484 @@
+# Leitfaden Storytelling
+
+**Zweck dieses Dokuments:** festlegen, wie aus einem Kanon Geschichte wird — wie erzählt
+wird, wie ein Kapitel aufgebaut ist, wie Zeit geführt wird und was beim Schreiben
+geprüft wird.
+
+**Er regelt nicht, was in der Welt wahr ist** — das steht in den Kanondokumenten. Wie eine
+Figur klingt, steht im **Leitfaden Dialogregeln**; was zwischen Figuren besteht, in den
+**Beziehungsnetzen**.
+
+**Die Werte eines Projekts** — Startpunkt, Hauptfiguren, Wohnorte, Wege, Sonnenzeiten,
+Kalenderquellen, Startpaket — stehen im **Projektblatt Storytelling** der jeweiligen Welt.
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität
+
+**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
+jedem Kapitel, in jedem Satz.**
+
+**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
+ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
+progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+
+**Für Geschichten heißt das:** Abschnitt A7.
+
+**Die drei Grenzen:** Konsistenz geht vor, aber nichts ist in Stein · fachliche
+Richtigkeit bleibt · Konflikt und Reibung bleiben erlaubt, nur nicht als Grundton.
+
+---
+
+# Teil A · Erzählhandwerk
+
+## A1 · Grundprinzip
+
+**Die Nachschlagewerke sind das Fundament, nicht der Text.** Sie legen fest, was wahr ist
+— nicht, wie es klingt, wenn jemand es tut, sieht oder erlebt.
+
+**Die Testfrage für jeden Satz:** Würde ein Mensch, der das gerade selbst erlebt oder tut,
+so darüber nachdenken?
+
+**Wissen zeigt sich durch Beiläufigkeit, nicht durch Vollständigkeit.** Eine Figur, die
+alles korrekt und vollständig benennt, wirkt wie ein Handbuch mit Namen. Eine Figur, die
+die Hälfte sagt und den Rest tut, wirkt kompetent.
+
+**Der Kanon bleibt unsichtbar.** Klingt eine Zeile, als könnte sie auch im
+Nachschlagewerk stehen, wird sie gestrichen oder umgeschrieben.
+
+**Recherche und Schreiben sind zwei Schritte.** Die Recherche darf im Text nicht sichtbar
+bleiben. Jeder Fachbegriff, jeder Name mit Alter, jede vollständige Aufzählung ist ein
+Kandidat zum Kürzen — nicht automatisch richtig, nur weil er belegt ist.
+
+---
+
+## A2 · Handwerk in Bewegung
+
+**Der Fachbegriff darf fallen, die Anleitung nie.** Ein Profi erklärt sich nicht selbst
+beim Arbeiten.
+
+> **Falsch:** „Sie legte einen Mastwurf, indem sie zwei Halbschläge bildete, sie
+> überschob und mit einem Spierenstich sicherte."
+>
+> **Richtig:** „Ihre Hände waren schneller als ihr Blick — zwei, drei Handgriffe, und
+> die Leine saß."
+
+**Der Fachbegriff darf bleiben:**
+- im Dialog zwischen zwei Fachleuten — „Mastwurf reicht." — „Mach lieber
+  Zimmermannsschlag, das muss halten."
+- als einzelnes Wort im Erzähltext, ohne Erklärung dahinter
+- wenn eine unerfahrene Figur fragt und eine erfahrene knapp antwortet — dann trägt die
+  Erklärung die Beziehung, nicht das Sachwissen
+
+**Er muss raus**, sobald er einer Erklärung folgt, die aussieht, als stünde sie im
+Leitfaden.
+
+---
+
+## A3 · Orte
+
+**Ein Ort wird lebendig durch das, was jemand darin tut oder wie er ihn erlebt**, nicht
+durch seine Baugeschichte.
+
+> **Falsch:** „Sie betraten das Rathaus mit seinen vier Bauphasen von Gotik bis Barock,
+> dessen Kern um 1290 entstanden war."
+>
+> **Richtig:** „Das Rathaus sah aus, als hätten vier Jahrhunderte sich nie abgesprochen —
+> und trotzdem passte es."
+
+**Ein Detail aus dem Kanon kommt nur hinein, wenn es durch eine Handlung oder
+Beobachtung einer Figur gefiltert ist.** Nicht „das Portal hat Sandsteingewände", sondern
+„ihre Hand fand die kühle Kante des Sandsteins, wo sie immer war".
+
+### Vertraute Orte werden nicht inventarisiert
+
+**Das gilt für alles, was eine Figur täglich sieht** — Wohnung, Haus, Wagen, Boot, Wache,
+Arbeitsplatz, Werkstatt.
+
+**Man nimmt wahr, was abweicht, nicht was immer so ist.** In der eigenen Umkleide sieht
+niemand zwanzig Spinde mit Namensschildern, sondern dass eine Tür offensteht.
+
+**Ein fremder Ort ist die Ausnahme.** Wer zum ersten Mal irgendwo steht, sieht
+Einzelheiten — dann trägt die Beschreibung, weil sie von der Figur ausgeht.
+
+**Szenenanfänge** dürfen den Ort knapp und sachlich setzen — kurz, atmosphärisch, nie als
+Aufzählung.
+
+---
+
+## A4 · Namen und Titel
+
+**Alter und Amt sind Metadaten, keine Einführung.**
+
+> **Falsch:** „Der Wehrführer, 38, betrat den Raum."
+>
+> **Richtig:** „Er kam als Letzter rein, aber alle warteten trotzdem auf ihn, bevor sie
+> anfingen."
+
+**Alter nur, wenn es die Szene betrifft** — ein Altersunterschied, der eine Beziehung
+prägt, eine Figur, die sich ihres Alters bewusst wird.
+
+**Titel nur, wenn eine Figur sie benutzt**, meist mit Grund — Respekt, Ironie, Distanz.
+
+**Nach der Einführung reicht der Vorname.** Vor- und Nachname zusammen wirken formell.
+
+---
+
+## A5 · Fachsprache und Perspektive
+
+**Die Perspektive entscheidet, welches Vokabular erlaubt ist.** Ein Laie sieht keinen
+Mastwurf, er sieht Hände, die wissen, was sie tun.
+
+**Eine fachfremde Figur, die in Fachbegriffen denkt, ist ein Bruch** — genauso wie ein
+Profi, der sein eigenes Handwerk erklärt.
+
+**Fachbegriffe werden nie im Nebensatz erklärt.** Wer im Weißbereich steht, weiß, was das
+ist; der Leser erschließt es aus dem Zusammenhang oder gar nicht.
+
+**Der Erzähler darf mehr wissen als jede Figur** — aber auch er zeigt, was zu sehen ist,
+und listet nicht auf, was im Kanon steht.
+
+**Erklärt ein Profi einem Laien etwas**, ist die Erklärung fachlich richtig, klingt aber
+wie eine echte Erklärung — mit Auslassungen und Vereinfachungen.
+
+---
+
+## A6 · Tempo und Zurückhaltung
+
+**Ein Fachdetail je Absatz.** Ein gut gewähltes wirkt glaubwürdiger als drei korrekte.
+
+**Zurückhaltung ist kein Informationsverlust.** Was in der Welt feststeht, bleibt fest,
+ob es erwähnt wird oder nicht.
+
+**Die Länge einer Erklärung folgt der Beziehung, nicht dem Sachverhalt.** Zwei, die sich
+zwanzig Jahre kennen, brauchen drei Worte.
+
+**Stockt eine Szene an zu viel Fachwissen**, wird das Detail gestrichen, nicht besser
+formuliert.
+
+**Im Zweifel gewinnt der Mensch, nicht die Genauigkeit.**
+
+---
+
+## A7 · Grundton
+
+**Die Welt ist freundlich, die Figuren sind fähig.** Leute helfen einander, Einrichtungen
+funktionieren, Freundschaften halten. Konflikte gibt es — aber sie heben sich vom
+Grundton ab, statt ihn zu bilden.
+
+**Nichts wird zugespitzt, was nicht bestellt ist.** Kein Konflikt erfunden, kein Ereignis
+eingebaut, das nicht angefragt war. Wer Alltag bestellt, bekommt Alltag.
+
+**Kapitel enden offen, nicht auf einem Cliffhanger.** Eine Szene hört auf, wenn sie
+vorbei ist — keine aufgesetzte Dramatik in der letzten Zeile.
+
+---
+
+# Teil B · Kapitel und Zeitführung
+
+## B1 · Perspektive und Erzählzeit
+
+**Standard: auktorial mit punktuellem Gedankenzugang.** Der Erzähler steht außen und weiß
+mehr als jede Figur. Zugang zur Gedankenwelt ist die Ausnahme, gezielt gesetzt.
+
+**Rund zehn Prozent der Szenen laufen als POV** einer einzelnen Figur, wenn die Szene davon
+lebt, dass man nur weiß, was diese Figur weiß. **Der POV wird in der Kapitelüberschrift
+ausgewiesen**; ohne diesen Zusatz ist das Kapitel auktorial.
+
+**Präsens, durchgehend.** Rückblenden stehen im Präteritum und sind dadurch kenntlich —
+der einzige Zeitwechsel, den es gibt.
+
+---
+
+## B2 · Die Kapitelüberschrift
+
+> ## Dienstag, 6. Januar 2026 · 6:00 Uhr
+> *Geburtstag · abends Treffen der Wehr · Samstag Neujahrsmarkt*
+
+| Bestandteil | Regel |
+|---|---|
+| **Wochentag** | gegen den Kalender geprüft, nie geschätzt |
+| **Datum** | Tag, Monat, Jahr ausgeschrieben |
+| **Uhrzeit** | wann die Szene **beginnt** |
+| **Zeile darunter** | **aktuelles Ereignis · nächstes persönliches Ereignis · nächstes allgemeines Ereignis** |
+| **POV-Zusatz** | nur bei POV-Szenen: `POV: Name` |
+
+**Das nächste persönliche Ereignis gilt für die vorkommenden Figuren**, nicht für die
+ganze Welt.
+
+**Das nächste allgemeine Ereignis steht immer da** — Fest, Markt, Saisonauftakt,
+Konzert. So sieht man jederzeit, wohin jemand spontan gehen könnte.
+
+---
+
+## B3 · Die Einführung
+
+**Vor dem ersten Kapitel steht eine erzählende Einleitung**, in dieser Reihenfolge:
+
+1. **Die oberste Ebene** — Lage, Gliederung, Maßstab
+2. **Das Setting** — die Orte, in denen gespielt wird
+3. **Die Umstände** — Jahreszeit, was gerade läuft, Stimmung
+4. **Die Hauptfiguren** — je mit Persönlichkeit, Rolle im Ort, Rolle in der Gruppe
+
+---
+
+## B4 · Der Startpunkt
+
+**Wird festgelegt, bevor geschrieben wird:** Datum, Uhrzeit, Figur, Ort, was tags zuvor
+war, was als Nächstes ansteht. **Die Werte stehen im Projektblatt.**
+
+---
+
+## B5 · Was im Story-Chat liegt
+
+**Der Kanon ist zu groß, um vollständig im Story-Chat zu liegen.**
+
+| Was | Behandlung |
+|---|---|
+| **Startpaket** — was bei jedem Satz aktiv sein muss: Storytelling, Dialogregeln, Beziehungsnetz der Gruppe, Stimmen, Kalender, Zahlenregister | hochgeladen |
+| **Alles Übrige** — Profile, Gebiets-, Gebäude-, Organisationsbände | per Suche, wenn gebraucht |
+| **Chroniken, Nachrichtenprotokoll, Rückspeisungen** | **entstehen im Chat** |
+
+**Chroniken entstehen im Chat, weil hochgeladene Dateien dort nur lesbar sind.** Was
+fortgeschrieben wird, kann deshalb nicht in einem hochgeladenen Dokument stehen.
+
+**Die konkrete Dateiliste steht im Projektblatt.**
+
+---
+
+## B6 · Fortsetzung
+
+**Nach einem Kapitel wird nicht gefragt, wie es weitergehen soll.** Das Nachfragen selbst
+unterbricht den Erzählfluss.
+
+| Eingabe | Was passiert |
+|---|---|
+| **„weiter"** | nahtloser Anschluss — selbe Szene, selber Ort, die Uhrzeit läuft vom Schlussvermerk weiter |
+| **Vorgabe mit Zeitangabe**, auch ungefähr | Sprung erlaubt; die genaue Uhrzeit wird passend gewählt und in die Überschrift gesetzt |
+| **Vorgabe ohne Zeitbezug** | Rückfrage, statt zu raten |
+
+**Der Antrieb kommt aus dem Input, nicht aus dem Leitfaden.** Eine Vorgabe wie „um sechs
+klingelt der Wecker" verlangt Alltag; eine Vorgabe mit Ereignis verlangt Handlung.
+
+**Mindestens 300 Wörter je Strang**, nach oben offen.
+
+---
+
+## B7 · Mehrere Stränge
+
+**Gewechselt wird nach dramaturgischer Wirkung, nicht zufällig.** Ein Ortswechsel ist
+immer auch ein Strangwechsel und braucht die Entfernung als Realität.
+
+### Format
+
+| Element | Regel |
+|---|---|
+| **Kapitelüberschrift** | einmal am Anfang, mit der Uhrzeit des **ersten** Strangs |
+| **Strangüberschrift** | vor jedem weiteren Strang: `**Ort · Uhrzeit**` |
+| **Trenner** | Leerzeile, `---`, Leerzeile |
+| **Uhrzeit-Vermerk** | am Ende **jedes** Strangs, kursiv: `*7:12 Uhr.*` |
+
+### Die Zeitleiste — vor dem ersten Satz
+
+**Bevor ein mehrsträngiges Kapitel geschrieben wird, wird eine Zeitleiste angelegt:**
+welche Figur ist wann wo, und was tut sie.
+
+**Geprüft wird dagegen, bevor geschrieben wird:**
+- **Nachrichten und Anrufe** mit Absender, Empfänger, Uhrzeit und Inhalt — war die Figur
+  wach, erreichbar, in der Lage dazu?
+- **Übergaben und Treffen** — sind beide zur selben Zeit am selben Ort?
+- **Erwähnungen** — steht das Erwähnte im anderen Strang, und liegt es zeitlich davor?
+
+> **Der häufigste Fehler:** Eine Nachricht bekommt drei verschiedene Zeitpunkte — einen
+> im Text, einen aus der Szene der Empfängerin, einen aus dem Aufenthaltsort des
+> Absenders. Alle drei müssen dieselbe Uhrzeit ergeben.
+
+### Jede Bewegung braucht ein Verkehrsmittel
+
+**Wer von A nach B kommt, kommt womit.** Geprüft, nicht angenommen — besonders dort, wo
+Wasser dazwischenliegt. **Die Wege der Welt stehen im Projektblatt**, die Entfernungen im
+Zahlenregister.
+
+> **Was schiefgehen kann:** Zwei richtige Kanonfakten werden verbunden, ohne die Logistik
+> dazwischen zu prüfen — jemand fährt mit dem Dienstschiff zur Arbeit, obwohl das Schiff
+> im Hafen liegt und sie auf einer Insel wohnt.
+
+### Gleichzeitigkeit und Besetzung
+
+**Gleichzeitige Stränge tragen dieselbe Startzeit**; ein späterer trägt seine eigene.
+
+**Ein Kapitel nimmt die Stränge, die es braucht.** Eine Figur darf über mehrere Kapitel
+fehlen. **Wer vorkommt, muss zeitlich und örtlich stimmen. Wer nicht anwesend ist, kommt
+nur passiv vor** — über Nachricht, Anruf oder Erwähnung.
+
+---
+
+## B8 · Einsätze
+
+**Der Rahmen kommt aus dem Input** — was passiert, wer beteiligt ist, wie es ausgeht.
+**Auch der Detailgrad:** Zwei Einsätze ohne Hauptfigur sind zwei Halbsätze; ist eine
+Hauptfigur beteiligt, wird ausgespielt.
+
+**Erzählt wird aus Sicht der beteiligten Hauptfigur**, nicht von der Einsatzstelle aus.
+Was anderswo passiert, hört sie über Funk.
+
+**Eher gerafft als in Echtzeit. Ein Einsatzkapitel gehört dem Einsatz** — wer nicht vor
+Ort ist, erscheint höchstens passiv.
+
+### Funkverkehr
+
+*Kurzfassung — ausführlich im Fachleitfaden der Welt.*
+
+**Funk wird voll ausgeschrieben, im Ton der jeweiligen Beziehung.**
+
+| Wohin | Ton | Worum es geht |
+|---|---|---|
+| **zur Leitstelle** | sachlich und knapp | Einsatzdetails, Lage, Anforderungen |
+| **zwischen den Fahrzeugen** | normal, wie unter Leuten, die sich täglich sehen | Befehle und Abstimmung |
+
+**Kein Kommandoton zwischen Führungskräften** — der gehört den eingeübten
+Trupp-Kommandos im akuten Geschehen.
+
+**Wie viel gefunkt wird, hängt an der Lage:** viele Fahrzeuge, mehrere Abschnitte und
+große Ausdehnung bedeuten mehr Funk.
+
+**Drei feste Punkte:** Einsatzdetails auf der Anfahrt · Lagemeldungen während des
+Einsatzes — Feuer aus, neue Erkenntnisse, betroffene Personen, Trupps unter Atemschutz ·
+Einsatzende und Einrücken.
+
+---
+
+# Teil C · Laufende Prüfregeln
+
+## C0 · Vor jeder Szene
+
+**Alle für die Szene relevanten Dokumente und Textstellen werden vollständig gelesen** —
+der Abschnitt, nicht nur der gefundene Absatz.
+
+**Sprengt das den Rahmen**, werden die **für diesen Moment relevanten** Stellen vollständig
+gelesen: der Raum, in dem gespielt wird, die Figuren, die vorkommen, die Termine des
+Tages.
+
+---
+
+## C1 · Datum und Termine
+
+**Jedes Datum und jedes Ereignis wird gegen Terminregister und Kalender geprüft, bevor es
+geschrieben wird.** Nie aus dem Gedächtnis.
+
+---
+
+## C2 · Licht und Tageszeit
+
+**Die Lichtverhältnisse werden gegen den Sonnenstand des Datums geprüft**, nicht nach
+Gefühl. **Die Tabelle mit Sonnenauf- und -untergang steht im Projektblatt**, weil sie von
+der Region abhängt.
+
+> **Beispiel:** Eine Szene um sechs Uhr vor Sonnenaufgang hat kein Licht durchs Fenster,
+> und niemand wacht davon auf. Wer etwas sehen will, macht Licht an.
+
+---
+
+## C3 · Rückspeisung
+
+**Entsteht beim Schreiben ein Detail, das kanonisch feststehen müsste, wird es sofort an
+seine Adresse nachgetragen.**
+
+**Die Prüffrage:** War das schon vorher so — dann Grundkanon. Ist es gerade passiert —
+dann Chronik.
+
+| Was entsteht | Wohin |
+|---|---|
+| neue Person | Personenband des Ortes **und** Namensregister |
+| neues Gebäude | Gebäudeführer, mit Stufe und Nummer |
+| neue Zahl | Zahlenregister und führendes Fachdokument |
+| neuer Termin | Terminregister oder Kalender |
+| neuer Running Gag | privates Beziehungsnetz |
+| neues Fahrzeug | Organisationsband und Fuhrparkdokument |
+| neues Weltdetail — ein Tisch, eine Terrasse, ein Spitzname | zuständiges Kanondokument |
+| **Ereignis** | **Chronik** |
+
+**Da hochgeladene Dateien im Chat nicht beschreibbar sind**, wird jede Rückspeisung im Chat
+gesammelt und am Sitzungsende ausgegeben (C6).
+
+---
+
+## C4 · Das Nachrichtenprotokoll
+
+**Nach jedem Kapitel wandern alle darin vorkommenden Nachrichten ins Protokoll** — Datum
+und Uhrzeit, Absender, Empfänger, Kanal, Inhalt in einer Zeile, Kapitel.
+
+**Das ist kein Archiv, sondern ein Prüfschritt.** Wer eine Nachricht protokolliert, muss
+ihre Uhrzeit hinschreiben — und sieht dabei, ob sie zum Tagesablauf des Absenders passt.
+
+**Nur Nachrichten, die im Text vorkommen.**
+
+---
+
+## C5 · Der Selbstcheck
+
+**Nach jedem Kapitel wird das Ergebnis gegen diesen Leitfaden gehalten.**
+
+**Werden Fehler gefunden, werden sie benannt und das Kapitel wird neu aufgesetzt.**
+
+**Werden keine gefunden, steht das Ergebnis der Prüfung nicht im Chat** — damit der
+Lesefluss nicht gestört wird.
+
+---
+
+## C6 · Sitzungsende
+
+**Chroniken, Nachrichtenprotokoll und alle Rückspeisungen werden als Dateien
+ausgegeben**, damit sie in den Speicher übernommen werden können. Sonst sind sie mit dem
+Chat verloren.
+
+---
+
+## C7 · Checkliste
+
+**Vor dem Schreiben**
+- [ ] Alle relevanten Dokumente und Stellen vollständig gelesen?
+- [ ] Welche Fakten braucht die Szene wirklich — und welche nicht?
+- [ ] Aus wessen Perspektive wird erzählt, und welches Vokabular erlaubt das?
+- [ ] Bei mehreren Strängen: Zeitleiste angelegt?
+
+**Überschrift und Zeit**
+- [ ] Wochentag, Datum und Uhrzeit geprüft?
+- [ ] Aktuelles, nächstes persönliches und nächstes allgemeines Ereignis genannt?
+- [ ] Bei POV: Zusatz in der Überschrift?
+- [ ] Licht und Tageszeit gegen den Sonnenstand geprüft?
+- [ ] Jede Bewegung mit Verkehrsmittel und Zeit geprüft?
+
+**Text**
+- [ ] Steht irgendwo eine Anleitung statt einer Handlung?
+- [ ] Klingt ein Satz, als könnte er im Nachschlagewerk stehen?
+- [ ] Alter oder voller Name bei der Einführung ohne Grund?
+- [ ] Fachbegriff im Nebensatz erklärt?
+- [ ] Mehr als ein Fachdetail in einem Absatz?
+- [ ] Vertraute Orte inventarisiert statt Abweichung gezeigt?
+- [ ] Nichts zugespitzt, was nicht bestellt war?
+- [ ] Mindestens 300 Wörter je Strang, jeder Strang mit Uhrzeit-Vermerk?
+- [ ] Offenes Ende, kein Cliffhanger?
+
+**Einsätze**
+- [ ] Aus Sicht der beteiligten Hauptfigur?
+- [ ] Funk voll ausgeschrieben, Ton nach Empfänger, die drei festen Punkte?
+
+**Danach**
+- [ ] Selbstcheck durchgeführt — Fehler benannt oder schweigend bestanden?
+- [ ] Nachrichten ins Protokoll?
+- [ ] Neue Details zurückgespeist, Ereignisse in die Chronik?
+- [ ] Nicht gefragt, wie es weitergeht?
+- [ ] Am Sitzungsende alles als Datei ausgegeben?
+
+---
+
+## Fertig
+
+Der Leitfaden Storytelling regelt, wie aus einem Kanon Geschichte wird — den Grundsatz,
+dass die Welt besser sein darf als die Realität, das Erzählhandwerk mit Grundprinzip,
+Handwerk in Bewegung, Orten, Namen, Fachsprache, Zurückhaltung und Grundton, die
+Kapitel- und Zeitführung mit Standardperspektive, Überschrift mit drei Ereignissen,
+Einführung, Startpunkt, Startpaket, Fortsetzung, mehreren Strängen und Einsätzen samt
+Funk, und die Prüfregeln vom vollständigen Lesen über Termine, Licht, Rückspeisung,
+Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende.

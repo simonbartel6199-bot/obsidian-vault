@@ -1,0 +1,170 @@
+# Leitfaden Fachleitfaden
+
+**Zweck dieses Dokuments:** festlegen, wie ein Fachleitfaden entsteht — für jedes
+Fachgebiet, das in Geschichten mit Handwerk, Abläufen und Fachsprache vorkommt.
+
+**Gegenstand:** Fachleitfäden wie Feuerwehr, Rettungsdienst, Polizei, Medizin und
+Pflege, Seefahrt, Luftfahrt, Justiz. Sie machen reale Vorschriften fürs Schreiben
+greifbar, ohne dass man erst Hunderte Seiten lesen und selbst zusammensetzen muss, was
+wo zusammengehört.
+
+**Er regelt nicht:** wer in einer Welt antritt, mit welchen Fahrzeugen und in welcher
+Struktur (**Leitfaden Organisationsband**), wie Einsätze erzählt werden (**Leitfaden
+Storytelling**, B8) und wie Fachleute sprechen (**Leitfaden Dialogregeln**, B4).
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität
+
+**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument.**
+
+**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
+ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
+progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+
+**Für Fachleitfäden gilt die zweite Grenze besonders streng: Fachliche Richtigkeit
+bleibt.** Ein Fachleitfaden beschönigt kein Verfahren und erfindet keine Regel. Schöner
+wird die Welt, in der die Verfahren angewendet werden — nicht die Verfahren selbst.
+
+---
+
+## 1 · Zwei Fassungen
+
+| Fassung | Inhalt | Wandert mit |
+|---|---|---|
+| **Neutraler Fachleitfaden** | das Fachliche, mit neutralen Beispielen, ohne Namen und Orte einer Welt | **in jedes Projekt** |
+| **Projektfassung** | derselbe Leitfaden, **erweitert um die Welt** — ihre Namen, Orte, Stufen, Einrichtungen und Beispiele | bleibt beim Projekt |
+
+**Die Projektfassung ersetzt nichts, sie erweitert.** Der fachliche Kern ist wortgleich;
+die Welt ist an den passenden Stellen eingewoben — ein Beispiel mit den eigenen Orten,
+ein Kasten, was das für diese Welt heißt, eine Tabelle mit den eigenen Alarmstufen.
+
+**Der neutrale Leitfaden führt.** Ändert sich ein fachlicher Inhalt, wird er dort
+geändert und läuft in alle Projektfassungen mit.
+
+**Dateinamen:** `Fachleitfaden_<Fachgebiet>.md` und
+`Fachleitfaden_<Fachgebiet>_<Projekt>.md`.
+
+---
+
+## 2 · Quellen
+
+**Die Vorschriften stehen ganz oben**, mit Kurzbezeichnung und Titel — etwa „DV 100
+(Führung und Leitung im Einsatz)".
+
+**Zahlen, Fristen, Stundenumfänge und Wortlaute werden exakt aus der Vorschrift
+übernommen.** Kein Runden, kein Schätzen. Wer nachrechnet, wie lange ein Werdegang
+gedauert hat, muss sich darauf verlassen können.
+
+**Wortlautfeste Kommandos und Formeln bleiben wörtlich** — Kommandosprache,
+Funkformeln, Buchstabiertafeln. Alles andere wird in eigene Worte gefasst und
+verdichtet.
+
+**Der Fachleitfaden ist eine Arbeitsfassung, keine Abschrift.** Er bündelt, was fürs
+Schreiben gebraucht wird, und führt zusammen, was in den Vorschriften verstreut steht.
+
+**Was die Vorschrift nicht regelt, sondern jede Ebene selbst festlegt**, wird als solches
+gekennzeichnet — etwa Alarmstufen neben den Führungsstufen der Vorschrift. In der
+neutralen Fassung steht dann ein Muster, in der Projektfassung die Festlegung der Welt.
+
+---
+
+## 3 · Das Kapitelmuster
+
+**Abgeleitet aus dem ersten Fachleitfaden.** Die Reihenfolge ist bindend, die Kapitel
+richten sich nach dem Fachgebiet — was es nicht gibt, entfällt, was hinzukommt, wird
+eingefügt.
+
+| # | Kapitel | Feuerwehr | Anderswo |
+|---|---|---|---|
+| 1 | **Ausbildungswege** | Truppmann bis Leiter einer Feuerwehr | Laufbahnen, Qualifikationen, Weiterbildungen |
+| 2 | **Die Grundlogik des Handelns** | Führungsvorgang | Behandlungskreislauf, Ermittlungsablauf |
+| 3 | **Stufen und Zuständigkeiten** | Führungs- und Alarmstufen | Eskalationsstufen, Dringlichkeit, Instanzen |
+| 4 | **Ketten nach oben und unten** | Befehlsketten, Befehlsschemata | Anordnung, Meldung, Übergabe |
+| 5 | **Abläufe auf unterster Ebene** | Handlungsketten im Trupp | eingeübte Routinen am Einsatzort oder Patienten |
+| 6 | **Kommunikation** | Funkdisziplin, Buchstabiertafel, Vorrangstufen | Funk, Übergabeformate, Dokumentation |
+| 7 | **Handwerk** | Knoten, Schläuche, Leitern, Rettungsgeräte | Grundhandgriffe des Fachs |
+| 8 | **Sondergebiete** | Atemschutz, ABC | was eigene Regeln hat |
+| 9 | **Glossar** | Begriffe aus DV 100 und FwDV | Fachbegriffe mit knapper Erklärung |
+| 10 | **Kurzübersicht: wer führt und trägt was** | Trupp bis Kreis | Rollen und Verantwortungen auf einen Blick |
+
+---
+
+## 4 · Regeln für den Text
+
+**Jedes Kapitel beginnt mit dem Grundsatz**, dann folgen Tabellen und Abläufe, am Ende
+ein Absatz, **wofür das in Geschichten nützlich ist** — neutral in der neutralen Fassung,
+mit Namen in der Projektfassung.
+
+**Beispiele sind konkret, aber neutral.** Ein ausgefülltes Befehlsformular, ein
+Funkgespräch, ein Übergabeprotokoll — mit Platzhaltern wie „Löschzug 1", „Kreisstadt",
+„Altstadt", nicht mit Orten einer Welt.
+
+**Die Praxis steht neben der Norm.** Wo in der Wirklichkeit anders gehandelt wird als
+im Buch — unter Zeitdruck, im Hauptamt, unter Kollegen —, steht das dabei. **Die
+Information bleibt fest, der Ton nicht.**
+
+**Für Erzählungen darf verdichtet werden**, wenn es gekennzeichnet ist — etwa „Kommen"
+nur beim ersten und letzten Wort statt bei jeder Zeile.
+
+**Kein Absatz ohne Nutzen fürs Schreiben.** Was keine Szene je braucht, bleibt in der
+Vorschrift.
+
+---
+
+## 5 · Die Projektfassung
+
+**Sie entsteht aus dem neutralen Leitfaden**, nicht umgekehrt: den neutralen Text
+nehmen, die Welt einweben.
+
+**Eingewoben wird:**
+- **Festlegungen der Ebene**, die die Vorschrift offenlässt — Alarmstufen,
+  Führungseinrichtungen, Rufnamen
+- **Beispiele mit eigenen Orten und Namen**, an der Stelle der neutralen
+- **Kästen, was das für diese Welt heißt** — mit Verweisen auf Organisationsbände und
+  Register
+- **Die Kurzübersicht mit den Einrichtungen der Welt**
+
+**Ein Kopfabsatz sagt, dass es eine Projektfassung ist**, auf welchem neutralen Leitfaden
+sie beruht und dass der fachliche Kern wortgleich ist.
+
+**Beim Einweben gilt:** Keine fachliche Aussage wird verändert. Wer beide Fassungen
+nebeneinanderlegt, findet Unterschiede nur dort, wo die Welt dazukommt.
+
+---
+
+## 6 · Verhältnis zu anderen Leitfäden
+
+| Leitfaden | Was er vom Fachleitfaden übernimmt |
+|---|---|
+| **Organisationsband** | nichts Fachliches — er beschreibt die Aufstellung und verweist fürs Handwerk hierher |
+| **Storytelling** | eine Kurzfassung zum Funk mit Verweis, B8 |
+| **Dialogregeln** | die Regel, wer fachlich mitreden kann, B4 |
+| **Projektblätter** | den Verweis auf die zuständige Projektfassung |
+
+**Kurzfassungen in anderen Leitfäden sind erlaubt**, wenn sie als solche erkennbar sind
+und auf den Fachleitfaden verweisen — sie sparen Wege.
+
+---
+
+## 7 · Checkliste
+
+- [ ] Stehen die Vorschriften mit Kurzbezeichnung und Titel oben?
+- [ ] Sind Zahlen, Fristen und Wortlaute exakt übernommen?
+- [ ] Ist gekennzeichnet, was die Vorschrift regelt und was jede Ebene selbst festlegt?
+- [ ] Folgt der Aufbau dem Kapitelmuster?
+- [ ] Hat jedes Kapitel seinen Absatz, wofür es in Geschichten nützlich ist?
+- [ ] Sind alle Beispiele der neutralen Fassung ohne Namen und Orte einer Welt?
+- [ ] Steht die Praxis neben der Norm, wo sie abweicht?
+- [ ] Ist der fachliche Kern der Projektfassung wortgleich mit der neutralen?
+- [ ] Sagt der Kopf der Projektfassung, worauf sie beruht?
+
+---
+
+## Fertig
+
+Der Leitfaden Fachleitfaden regelt, wie ein Fachleitfaden entsteht — den Grundsatz mit
+besonders strenger fachlicher Richtigkeit, die zwei Fassungen aus neutralem Leitfaden und
+Projektfassung mit wortgleichem Kern, die Quellenregeln, das Kapitelmuster mit zehn
+Kapiteln, die Regeln für den Text, das Einweben der Welt in die Projektfassung, das
+Verhältnis zu den übrigen Leitfäden und eine Checkliste.

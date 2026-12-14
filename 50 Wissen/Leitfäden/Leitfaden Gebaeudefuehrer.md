@@ -1,0 +1,199 @@
+# Leitfaden Gebäudeführer
+
+**Zweck dieses Dokuments:** festlegen, wie das Verzeichnis aller Bauwerke einer Welt
+aufgebaut ist, wie ein Eintrag aussieht und wie tief er je nach Stufe geht.
+
+**Gegenstand:** das Grundlagenwerk zur gebauten Welt. Jedes Bauwerk, das architektonisch
+etwas hergibt, bekommt hier seine bauliche Beschreibung — andere Dokumente verweisen
+hierher, statt Architektur zu wiederholen. Die Einordnung steht im **Leitfaden
+Dokumenttypen, Abschnitt 7**.
+
+**Er regelt nicht:** die eigenen Bücher einzelner Bauwerke (Leitfäden Hausbuch,
+Bauwerksbuch, Dienstgebäudebuch) und die Zeichnungen (Leitfaden Pläne).
+
+**Der Gebäudeführer führt die baulichen Fakten.** Maße, Höhen, Material, Aufbau stehen
+hier. Hat ein Bauwerk ein eigenes Buch, greift es diese Fakten auf und geht tiefer — es
+setzt keine eigenen.
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität
+
+**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
+jedem Kapitel, in jedem Satz.**
+
+**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
+ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
+progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+
+**Für den Gebäudeführer heißt das:** Die gebaute Welt ist reich. Zierrat ist erhalten,
+Fassaden sind gepflegt, Ensembles sind geschlossen, Baulücken sind die Ausnahme. Was
+anderswo abgerissen wurde, steht hier noch.
+
+**Sichtbeton kommt nicht vor.**
+
+**Im Zweifel die reichere Variante.**
+
+**Die drei Grenzen:**
+
+1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
+   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
+2. **Fachliche Richtigkeit bleibt.** Stilmerkmale, Bauweisen und Maße sind stimmig.
+3. **Konflikt und Reibung bleiben erlaubt** — ein Kriegsschaden, eine Baulücke, eine
+   misslungene Sanierung, wenn es einen Grund hat.
+
+---
+
+## 1 · Aufnahmekriterium
+
+**Aufgenommen wird, was architektonisch etwas hergibt** — historische Substanz,
+eigenständige Bauform, Bedeutung im Ortsbild.
+
+**Reine Nutzbauten ohne Beschreibungswert bleiben draußen** und stehen nur im Gebiets-
+oder Viertelband. Ein Zweckbau einer Organisation steht stattdessen knapp in seinem
+Dienstgebäudebuch.
+
+---
+
+## 2 · Die Stufen
+
+**Jedes Bauwerk bekommt genau eine Stufe**, und sie steht in der Kopfzeile des Eintrags.
+
+| Stufe | Was beschrieben wird |
+|---|---|
+| **A** | volle Detailtiefe — der komplette Architekturblock |
+| **B** | Grundriss und Architektur, knapper |
+| **C** | Architektur stichpunktartig |
+| **E** | **Ensemble** — nicht das Einzelhaus, sondern das wiederkehrende Muster aus Traufhöhe, Giebelform, Fensterordnung, Material, Rhythmus der Parzellen |
+| **G** | **eigenes Gebäudebuch** — hier die vollständigen baulichen Fakten, dort die Vertiefung |
+
+**Stufe G ist eine eigene Stufe**, keine Verweisstufe. Ein Bauwerk mit eigenem Buch wird
+hier mit seinen baulichen Fakten vollständig beschrieben — Grundriss, Maße, Höhen,
+Fassaden, Material, Aufbau — und das Buch greift sie auf.
+
+### Führer und Buch bei Stufe G
+
+| Gebäudeführer | Gebäudebuch |
+|---|---|
+| **die Fakten** — Material, Maße, Höhen, Aufbau, Gliederung | **die Vertiefung** — woher, warum, wie im Einzelnen, was es bedeutet, wie es genutzt wird |
+| kompakt, mit Tabellen | ausführlich, mit Zusammenhängen |
+
+**Beispiel für dieselbe Fassade:** Im Führer steht, dass sie aus Kalkstein ist, in drei
+Zonen über fünf Achsen gegliedert, mit drei Portalen. Im Buch steht, woher der Kalkstein
+kam, warum er nur bei Hochwasser transportiert werden konnte und warum deshalb nur diese
+eine Seite aus Kalkstein besteht.
+
+**Das Buch übernimmt die Maße aus dem Führer**, statt eigene zu setzen. Weicht es ab, ist
+es ein Fehler.
+
+**Wie tief ein Buch den Außenbau vertieft, hängt von seinem Typ ab.** Ein Bauwerksbuch
+vertieft ihn ausführlich; ein Dienstgebäudebuch umschreibt ihn grob und legt den
+Schwerpunkt auf das Innere.
+
+---
+
+## 3 · Gliederung
+
+**Nach Geografie, nicht nach Bautyp.** Ein Teil je Ort, darin ein Kapitel je Teilgebiet.
+
+**Was außerhalb der Ortslage liegt**, bekommt ein eigenes Kapitel am Ende des Teils.
+
+**Jeder Teil endet mit einem Abschluss**, der die Zahl der Einträge je Stufe nennt.
+
+**Am Ende des Bandes steht eine Gesamtübersicht** aller Einträge mit Nummer, Name, Stufe
+und Teilgebiet.
+
+---
+
+## 4 · Nummerierung
+
+**Ortskürzel und laufende Nummer, durchlaufend je Ort:** R-01, R-02, N-01.
+
+**Die Nummer ist dauerhaft.** Sie wird im Gebiets- oder Viertelband, im Gebäudebuch und
+in der Sammelliste zitiert. Fällt ein Eintrag weg, bleibt seine Nummer unbesetzt; wird
+einer ergänzt, bekommt er die nächste freie Nummer, auch wenn er räumlich dazwischen
+liegt.
+
+---
+
+## 5 · Der Eintrag
+
+### Kopfzeile
+
+> ### R-01 · Der Markt · **A**
+
+**Nummer · Name · Stufe.** Bei Stufe G zusätzlich der Verweis auf das Buch und den
+Grundriss, mit Dateinamen.
+
+### Zeile darunter
+
+**Kursiv, in einer Zeile:** Baujahr · Stil · Standort · Adresse.
+
+### Die Beschreibung nach Stufe
+
+| Stufe | Umfang | Inhalt |
+|---|---|---|
+| **A** | 40 bis 120 Zeilen | Grundriss und Maße, Höhen, Fassaden, Dach, Material, Belag, Besonderheiten — mit Tabellen |
+| **B** | 15 bis 40 Zeilen | Grundriss und Architektur in Absätzen, Maße im Text |
+| **C** | 5 bis 15 Zeilen | Stichpunkte zu Form, Material, Auffälligem |
+| **E** | 20 bis 60 Zeilen | das wiederkehrende Muster, dazu die Ausnahmen davon |
+| **G** | 40 bis 220 Zeilen | die vollständigen baulichen Fakten wie bei A, mit Tabellen |
+
+**Maße werden fett gesetzt**, damit sie beim Überfliegen gefunden werden.
+
+**Beschrieben wird, was man sieht und misst.** Nutzung, Geschichte, Bewohner und
+Ausstattung stehen in den anderen Bänden.
+
+---
+
+## 6 · Die Sammelliste
+
+**Der Vorlauf des Führers.** Was beim Schreiben an Bauwerken erwähnt wird, kommt sofort
+dorthin, mit dem, was schon feststeht, und wird später übernommen.
+
+**Sie ist ein speisendes Register** und darf Material enthalten, das nie ausgearbeitet
+wird.
+
+**Reale Vorbilder stehen in der Sammelliste oder im Vorbildband, nie im Führer selbst.**
+
+---
+
+## 7 · Was nicht in den Gebäudeführer gehört
+
+| Nicht hier | Sondern |
+|---|---|
+| Nutzung, Öffnungszeiten, Betrieb | Gebäudebuch, Organisationsband |
+| Innenräume im Detail | Gebäudebuch |
+| Geschichte über die Baudaten hinaus | Gebäudebuch, Gebietsband |
+| Bewohner und Eigentümer | Gebietsband, Personenband |
+| reale Vorbilder | Sammelliste, Vorbildband |
+| Zweckbauten ohne Beschreibungswert | Gebietsband, Dienstgebäudebuch |
+
+---
+
+## 8 · Checkliste
+
+- [ ] Erfüllt jedes Bauwerk das Aufnahmekriterium?
+- [ ] Ist der Band nach Geografie gegliedert?
+- [ ] Hat jeder Eintrag Nummer, Name und Stufe in der Kopfzeile?
+- [ ] Ist jede Nummer dauerhaft und nur einmal vergeben?
+- [ ] Steht die kursive Zeile mit Baujahr, Stil, Standort und Adresse?
+- [ ] Passt der Umfang zur Stufe?
+- [ ] Hat jedes Bauwerk mit eigenem Buch Stufe G, mit Verweis?
+- [ ] Übernehmen die Gebäudebücher die Maße aus dem Führer, ohne abzuweichen?
+- [ ] Sind Maße fett gesetzt?
+- [ ] Hat jeder Teil einen Abschluss, der Band eine Gesamtübersicht?
+- [ ] Stehen reale Vorbilder nur in Sammelliste oder Vorbildband?
+- [ ] Kommt kein Sichtbeton vor?
+- [ ] Ist überall die reichere plausible Variante gewählt worden?
+
+---
+
+## Fertig
+
+Der Leitfaden Gebäudeführer regelt das Verzeichnis aller Bauwerke — den Grundsatz, dass
+die Welt besser sein darf als die Realität, das Aufnahmekriterium, die fünf Stufen A, B,
+C, E und G mit der Arbeitsteilung zwischen Führer und Buch bei Stufe G, die Gliederung
+nach Geografie mit Teilabschlüssen und Gesamtübersicht, die dauerhafte Nummerierung mit
+Ortskürzel, den Eintrag mit Kopfzeile, Datenzeile und Umfang je Stufe, die Sammelliste
+als Vorlauf und eine Checkliste.

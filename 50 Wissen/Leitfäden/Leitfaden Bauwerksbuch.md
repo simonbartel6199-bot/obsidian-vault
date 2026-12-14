@@ -1,0 +1,248 @@
+# Leitfaden Bauwerksbuch
+
+**Zweck dieses Dokuments:** festlegen, wie das Buch über ein öffentliches Bauwerk
+aufgebaut ist — und wo es bewusst frei bleibt.
+
+**Gegenstand:** Kirche, Dom, Schloss, Rathaus, Museum, Theater, Bahnhof, Stadion, Halle,
+Bad, Park mit Bauten — jedes Bauwerk, das öffentlich ist oder Publikum empfängt. Wann es
+ein eigenes Buch bekommt, steht im **Leitfaden Dokumenttypen, Abschnitte 6.3 und 8.4**.
+
+**Er regelt nicht:** Wohnhäuser (Leitfaden Hausbuch), Gebäude von Organisationen
+(Leitfaden Dienstgebäudebuch), das Verzeichnis aller Bauwerke (Leitfaden
+Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
+
+**Bei Widerspruch zwischen Text und Plan gilt der Plan.**
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität
+
+**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
+jedem Kapitel, in jedem Satz.**
+
+**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
+ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
+progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+
+**Für öffentliche Bauwerke heißt das mehr als irgendwo sonst:** Die Türme stehen noch,
+die Fenster sind original oder sorgfältig ersetzt, die Ausstattung ist vollständig, der
+Garten ist wiederhergestellt, das Gebäude ist offen und wird genutzt. Wo andernorts
+abgerissen, verkauft oder zugemauert wurde, wurde hier erhalten.
+
+**Sichtbeton kommt nicht vor.**
+
+**Im Zweifel die prächtigere Variante.**
+
+**Die drei Grenzen:**
+
+1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
+   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
+2. **Fachliche Richtigkeit bleibt.** Bautypen, Konstruktion, Stilmerkmale und
+   Liturgie, Museumsbetrieb oder Spielbetrieb werden korrekt abgebildet.
+3. **Konflikt und Reibung bleiben erlaubt** — ein Kriegsschaden, eine umstrittene
+   Restaurierung, ein fehlender Turm, wenn es einen Grund hat.
+
+---
+
+## 1 · Kein Korsett
+
+**Ein Schloss ist kein Dom, und ein Dom ist kein Stadion.** Das Bauwerksbuch hat deshalb
+einen **festen Rahmen** und eine **freie Mitte**.
+
+| Teil | |
+|---|---|
+| **Kopf** | fest |
+| **Gesamteindruck** | fest, immer zuerst |
+| **Grundriss und Maße** | fest, immer an zweiter Stelle |
+| **Die Mitte** — Außenbau, Innenräume, Ausstattung, Außenanlagen | **frei nach Bauwerk** |
+| **Nutzung heute** | fest, vorletztes Kapitel |
+| **Der Bau in Etappen** | fest, immer zuletzt |
+
+**Das Buch bekommt den Umfang, den das Bauwerk braucht.** Es gibt keinen Richtwert für
+den ganzen Band — eine Dorfkirche kommt mit zweihundert Zeilen aus, ein Schloss mit
+bewohnten Flügeln, Museum und Garten braucht das Achtfache.
+
+---
+
+## 2 · Vor dem Schreiben
+
+| Quelle | Wofür |
+|---|---|
+| **Pläne** — Grundriss, Detailserie, Lageplan | alles Räumliche; sie entstehen vor oder mit dem Text |
+| **Vorbildband** | Bauart, Stil, Epoche — **nicht der Grundriss des Vorbilds** |
+| **Gebietsband** | Lage, Umgebung, Bedeutung im Ort |
+| **Gebäudeführer** | der Eintrag mit Stufe G — **er führt die baulichen Fakten**, dieses Buch vertieft sie |
+| **Organisationsband und Themenband** | Träger und Betrieb, falls vorhanden |
+
+**Das Vorbild liefert die Bauart, nicht den Bauplan.** Übernommen wird, was zum Bautyp
+gehört; der Grundriss wird selbst entworfen.
+
+---
+
+## 3 · Der Kopf
+
+**Pflichtbestandteile:**
+
+| Teil | Inhalt |
+|---|---|
+| **Bauwerksnummer** | wie im Gebäudeführer |
+| **Grundriss** | Dateiname, Zahl der Ebenen, Maßstab |
+| **Detailpläne** | Tabelle mit Nummer, Bereich, Dateiname — bei Detailserien |
+| **Maßkette** | die Längen der Abschnitte, die sich zur Gesamtlänge und -breite addieren |
+| **Steckbrief** | Baujahr, Stil, Standort, Träger, Nutzung — als Tabelle |
+
+**Maße und Maßkette übernimmt das Buch aus dem Gebäudeführer**, der sie führt. Weichen sie
+ab, ist es ein Fehler.
+
+**Die Maßkette ist Pflicht**, weil sie den Plan prüfbar macht: Westbau plus Langhaus plus
+Vierung plus Chor muss die Gesamtlänge ergeben. Stimmt die Summe nicht, stimmt der Plan
+nicht.
+
+---
+
+## 4 · Gesamteindruck
+
+**Umfang:** 15 bis 30 Zeilen.
+
+**Was man zuerst sieht** — aus der Ferne, beim Näherkommen, am Eingang. Wirkung,
+Silhouette, Farbe, Material, Lage in der Umgebung.
+
+**Kein Fachvokabular in diesem Kapitel.** Es beschreibt, was jemand sieht, der zum ersten
+Mal davorsteht.
+
+---
+
+## 5 · Grundriss und Maße
+
+**Umfang:** 30 bis 60 Zeilen.
+
+**Pflichtfragen:**
+- Welcher Bautyp — und was davon gehört zum Typ, was ist eigen?
+- Wie ist das Bauwerk gegliedert?
+- Welche Maße hat es — Länge, Breite, Höhen?
+- Wie liegt es zur Himmelsrichtung, und warum?
+
+**Verweis auf Grundriss und Detailserie**, mit Dateinamen.
+
+---
+
+## 6 · Die freie Mitte
+
+**Sie folgt dem Bauwerk.** Ihre Kapitel ergeben sich aus dem, was es hat.
+
+**Die Mitte greift den Gebäudeführer auf und geht tiefer.** Dort stehen Material, Maße und
+Aufbau; hier steht, woher, warum, wie im Einzelnen und was es bedeutet.
+
+**Die Reihenfolge ist trotzdem fest in ihrer Logik:** von außen nach innen, vom Ganzen
+zum Einzelnen, vom Gebäude zu seinen Außenanlagen.
+
+| Bauwerk | Mögliche Kapitel der Mitte |
+|---|---|
+| **Kirche, Dom** | Hauptfassade · übrige Fassaden · Dach und Türme · Innenraum als Rundgang · Fenster · Ausstattung · Kreuzgang und Hof |
+| **Schloss** | Anlage · Flügel · Türme · Tor und Einfahrt · Hof · Anbauten · Innenräume · Garten · Anleger |
+| **Rathaus** | Fassade · Turm · Sitzungssaal · Amtsräume · Ratskeller |
+| **Stadion, Halle** | Außenansicht · Zugänge und Kassen · Ränge · Spielfläche · Katakomben · Gastronomie |
+| **Museum** | Fassade · Eingang · Rundgang durch die Säle · Depot · Café |
+
+**Die Tabelle ist ein Beispiel, keine Vorgabe.**
+
+### Regeln für die Mitte
+
+**Ein eigenes Kapitel entsteht, wo ein Bauteil selbst ein Gegenstand ist.** Die Fenster
+einer gotischen Kirche sind einer; die Fenster eines Rathauses nicht.
+
+**Innenräume werden als Rundgang beschrieben**, in der Reihenfolge, in der man hindurchgeht.
+
+**Bei Publikumsgebäuden gehört der Besucherweg dazu:** Zugänge, Kassen, Sitzreihen oder
+Ränge, Gastronomie, Toiletten, wo man steht, wenn es voll ist.
+
+**Bewohnte oder privat genutzte Teile** — eine Wohnung im Schloss, das Pfarrhaus am Dom —
+folgen innerhalb ihres Kapitels den Regeln des **Leitfadens Hausbuch** für Räume, mit
+Rundgang und möblierter Fassung.
+
+**Ausstattung mit Herkunft.** Wer etwas geschaffen, gestiftet oder hierher gebracht hat,
+gehört dazu, wo es bekannt ist.
+
+---
+
+## 7 · Nutzung heute
+
+**Pflicht, vorletztes Kapitel.** Man betritt ein öffentliches Gebäude meistens, um etwas
+darin zu tun.
+
+**Umfang:** 25 bis 60 Zeilen.
+
+**Pflichtfragen:**
+- Wofür wird das Bauwerk heute genutzt — Gottesdienst, Museum, Verwaltung, Spielbetrieb,
+  Veranstaltungen, Wohnen?
+- Wann ist es offen, wann nicht?
+- Wer arbeitet dort, und wer leitet es? **Verweis auf den Organisationsband**, falls es
+  einen gibt.
+- Welche Führungen, Termine, Feste gibt es? **Verweis auf das Terminregister.**
+- Was ist öffentlich, was nicht?
+
+**Nach dem Grundsatz ist es genutzt und offen.** Ein verschlossenes, leerstehendes
+Baudenkmal ist die graue Variante und braucht einen Anlass.
+
+---
+
+## 8 · Der Bau in Etappen
+
+**Pflicht, immer zuletzt.** Man sucht beim Nachschlagen den heutigen Zustand, nicht die
+Chronologie.
+
+**Umfang:** 40 bis 70 Zeilen.
+
+**Form:** datierte Abschnitte, nach jedem Bruch ein Absatz **„Was das bedeutet"** — was man
+heute davon sieht.
+
+**Pflichtfragen:**
+- Wann begonnen, von wem, womit finanziert?
+- Welche Bauphasen, welche Stilwechsel?
+- Welche Zerstörungen, Umbauten, Restaurierungen?
+- Was ist von welcher Phase heute sichtbar?
+
+**Gerahmte Lücken gehören hierher**, wenn es sie gibt — etwa ungeklärte Bauherren. Sie
+stehen zusätzlich im Ausnahmenregister.
+
+---
+
+## 9 · Was nicht ins Bauwerksbuch gehört
+
+| Nicht hier | Sondern |
+|---|---|
+| Maße, Wandverläufe, Möbelstellung im Einzelnen | Pläne |
+| Personal und Struktur des Betreibers | Organisationsband |
+| Termine im Einzelnen | Terminregister |
+| die Bedeutung des Bauwerks für Ort oder Viertel | Gebietsband, Viertelband |
+| reale Vorbilder | Vorbildband |
+| Ereignisse aus Geschichten | Chronik |
+
+---
+
+## 10 · Checkliste
+
+- [ ] Hat der Kopf Bauwerksnummer, Grundriss mit Maßstab, Detailplantabelle, Maßkette und Steckbrief?
+- [ ] Ergibt die Maßkette die Gesamtmaße?
+- [ ] Steht der Gesamteindruck zuerst und kommt ohne Fachvokabular aus?
+- [ ] Folgt die Mitte dem Bauwerk, von außen nach innen?
+- [ ] Hat jedes Bauteil ein eigenes Kapitel, das selbst ein Gegenstand ist — und nur das?
+- [ ] Sind die Innenräume als Rundgang beschrieben?
+- [ ] Ist bei Publikumsgebäuden der Besucherweg beschrieben?
+- [ ] Folgen bewohnte Teile den Regeln des Hausbuchs?
+- [ ] Steht „Nutzung heute" als vorletztes Kapitel, mit Verweisen?
+- [ ] Steht der Bau in Etappen zuletzt?
+- [ ] Ist der Grundriss selbst entworfen und nicht vom Vorbild übernommen?
+- [ ] Kommt kein Sichtbeton vor?
+- [ ] Ist überall die prächtigere plausible Variante gewählt worden?
+
+---
+
+## Fertig
+
+Der Leitfaden Bauwerksbuch regelt Rahmen und Freiheit des Buchs über ein öffentliches
+Bauwerk — den Grundsatz, dass die Welt besser sein darf als die Realität und hier
+besonders prächtig und erhalten, den festen Rahmen aus Kopf mit Maßkette,
+Gesamteindruck, Grundriss und Maße, Nutzung heute und dem Bau in Etappen, die freie
+Mitte, die dem Bauwerk folgt, mit Rundgang, Besucherweg und Hausbuchregeln für bewohnte
+Teile, und eine Checkliste.

@@ -1,0 +1,504 @@
+# Leitfaden Viertelband
+
+**Zweck dieses Dokuments:** festlegen, wie tief jedes Kapitel eines Viertelbands geht,
+was darin zwingend beantwortet sein muss und wie ein fertiger Absatz aussieht.
+
+**Gegenstand:** der Band über ein Viertel innerhalb einer Stadt. Wann ein Viertel einen
+eigenen Band bekommt, steht im **Leitfaden Dokumenttypen, Abschnitt 2**; die gemeinsamen
+Bausteine stehen dort in Abschnitt 1.
+
+**Er regelt nicht:** den Band über einen Ort (Leitfaden Ortsband), Gebäude,
+Organisationen und Personen (eigene Leitfäden) und die Pläne (Leitfaden Pläne).
+
+**Ein Viertelband ist kein längeres Viertelkapitel.** Er bekommt das, wofür im Stadtband
+kein Platz ist: eigene Baugeschichte, eigene Versorgung, Sozialstruktur, Tagesrhythmus
+und Wandel.
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität
+
+**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
+jedem Kapitel, in jedem Satz.**
+
+**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
+ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
+progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+
+**Sie ist kein Abbild.** Sie ist eine Welt, in der die guten Entscheidungen getroffen
+wurden: Der Altbau wurde saniert statt abgerissen, die Bahnstrecke wurde nie
+stillgelegt, der Platz wurde begrünt statt zugeparkt, das Handwerk gibt es noch, die
+Fassade ist gestrichen, das Rathaus hat seinen Turm behalten.
+
+**Im Zweifel die schönere Variante.** Wo zwei Fassungen gleich plausibel sind, wird die
+gewählt, die reicher, erhaltener und freundlicher ist. Das ist keine Beschönigung,
+sondern die Grundentscheidung des Projekts.
+
+**Was das konkret heißt:**
+
+| Statt | Besser |
+|---|---|
+| Leerstand, Verfall, geschlossene Läden als Normalzustand | belebte Erdgeschosse, Betriebe in zweiter Generation |
+| abgerissen, überbaut, zugeschüttet | erhalten, saniert, umgenutzt |
+| Zweckbau, Beton, Asphalt — **Sichtbeton kommt nie vor** | Material, Handwerk, Zierrat, gepflegtes Grün |
+| Verwaltung als Hindernis | Verwaltung, die funktioniert und Leute, die ihre Arbeit können |
+| Männer in allen Führungsrollen, Frauen am Rand | Frauen selbstverständlich in Leitung, Technik, Handwerk und Einsatz |
+| überaltert, wegziehend, resigniert | junge Leute, die bleiben oder zurückkommen |
+| stillgelegt, eingestellt, wegrationalisiert | Strecke fährt, Schule offen, Laden da |
+| grau in grau | Farbe, Licht, Jahreszeiten, Feste |
+
+**Die drei Grenzen dieses Grundsatzes:**
+
+1. **Konsistenz geht vor — aber nichts ist in Stein.** Schöner heißt nie widersprüchlich.
+   Fällt später eine hübschere Variante ein, wird sie nicht stillschweigend eingebaut und
+   auch nicht reflexhaft verworfen, sondern **geprüft**: Was zieht sie nach sich, welche
+   Dokumente, Pläne und Zahlen müssten mitlaufen, und **lohnt der Aufwand das Ergebnis?**
+   Die Antwort darf Ja sein. Sie wird vorgelegt und entschieden, nicht nebenbei
+   getroffen; wird geändert, läuft die ganze Kaskade mit.
+2. **Fachliche Richtigkeit bleibt.** Normen, Technik, Abläufe und Fachsprache werden
+   korrekt abgebildet. Schöner heißt nicht falsch.
+3. **Konflikt und Reibung bleiben erlaubt.** Eine freundliche Welt ist keine
+   konfliktfreie. Es gibt Streit, alte Rechnungen, Sorgen und Trauer — sie sind nur nicht
+   der Grundton, sondern das, was sich im Grundton abhebt.
+
+**Die Prüffrage nach jedem Kapitel:** Habe ich hier aus Gewohnheit die graue Variante
+geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
+
+---
+
+## 1 · Vor dem Schreiben
+
+| Quelle | Wofür |
+|---|---|
+| **Stadtband** | Grundfigur, Geschichte, stadtweite Netze, Gliederung |
+| **Stadtplan** | Grenzen, Straßenverlauf, Lage der Einrichtungen |
+| **Bände der Nachbarviertel** | Grenzen, Wege, gemeinsame Einrichtungen |
+| **Organisationsbände** | Zuständigkeiten für Verwaltung, Versorgung, Notfall |
+| **Namensregister · Zahlenregister · Vorbildband** | vor jeder Person, jeder Zahl, jedem Bauwerk |
+
+**Was vorher feststehen muss:** Grenzen, Einwohnerzahl, Fläche, Bauzeit und die Prägung
+in einem Satz.
+
+**Die Grenzen entstehen im Plan, nicht im Text.** Ein Viertel, dessen Grenze nicht
+gezeichnet ist, lässt sich nicht gegen seine Nachbarn abgrenzen.
+
+---
+
+## 2 · Umfang des ganzen Bandes
+
+| Viertel | Richtwert |
+|---|---|
+| **kleines Wohnviertel ohne eigene Einrichtungen** | 250 bis 400 Zeilen |
+| **Viertel mit Geschäftsstraße, Schule, Praxen** | 400 bis 600 Zeilen |
+| **Viertel mit eigener Wache, Bahnhalt, großem Gewerbe** | 600 bis 800 Zeilen |
+
+**Was den Umfang treibt:** die Zahl eigener Einrichtungen, die Vielfalt der Bebauung und
+die Rolle des Viertels in den Geschichten.
+
+---
+
+## 3 · Die Kapitelfolge
+
+| # | Kapitel | |
+|---|---|---|
+| 1 | Überblick | Pflicht |
+| 2 | Entstehung und Baugeschichte | Pflicht |
+| 3 | Straßen und Bebauung | Pflicht |
+| 4 | Wahrzeichen und Orientierungspunkte | Pflicht |
+| 5 | Grün und Freiflächen | Pflicht |
+| 6 | Verkehr im Viertel | Pflicht |
+| 7 | Infrastruktur und Versorgung | optional |
+| 8 | Gefahrenabwehr | optional |
+| 9 | Was es hier gibt | Pflicht |
+| 10 | Arbeiten im Viertel | Pflicht |
+| 11 | Wer hier wohnt | Pflicht |
+| 12 | Wo man sich trifft | Pflicht |
+| 13 | Menschen | Pflicht |
+| 14 | Was sich gerade ändert | optional |
+| 15 | Verhältnis zu den Nachbarvierteln | Pflicht |
+
+**Die Folge geht von außen nach innen:** erst der Raum, dann seine Ausstattung, dann die
+Menschen darin, zuletzt Wandel und Ränder. **Die Nummerierung bleibt erhalten**, auch
+wenn ein optionales Kapitel entfällt.
+
+---
+
+## 4 · Kapitel 1 · Überblick
+
+**Umfang:** 25 bis 40 Zeilen.
+
+| Feld | |
+|---|---|
+| **Einwohner · Fläche** | Pflicht |
+| **Grenzen** — woran das Viertel aufhört | Pflicht |
+| **Angrenzende Viertel** | Pflicht |
+| **Namensherkunft** | Pflicht |
+| **Bauzeit** als Zeitraum | Pflicht |
+| **Prägung in einem Satz** | Pflicht |
+| **Zuständigkeiten** — Verwaltung, Versorgung, **zuständige Wache** | Pflicht |
+| Entfernungen mit Zweck · Anbindung · Gliederung in Blöcke | optional |
+
+**Die Grenzen ersetzen die Lage.** Ein Viertel wird nicht über den Naturraum erklärt,
+sondern darüber, woran es aufhört: eine Straße, ein Wasserlauf, eine Bahnlinie, ein
+Bruch in der Bebauung.
+
+**Die angrenzenden Viertel gehören in den Steckbrief**, weil man beim Schreiben einer
+Szene, die quer durch die Stadt führt, sofort sieht, welcher Band als Nächstes dran ist.
+
+**Die zuständige Wache steht immer dort** — auch dann, wenn keine im Viertel liegt.
+
+---
+
+## 5 · Kapitel 2 · Entstehung und Baugeschichte
+
+**Umfang:** 30 bis 60 Zeilen.
+
+**Form:** datierte Abschnitte, nach **jedem Bruch** ein Absatz „Was das bedeutet".
+
+**Pflichtfragen:**
+- Wann und warum wurde hier gebaut — Stadterweiterung, Industrie, Wohnungsnot, Zerstörung?
+- Welche Brüche gab es — Krieg, Abriss, Sanierung, Umwidmung?
+
+**Optional:** wer gebaut hat und für wen. Bei planmäßig angelegten Vierteln erklärt das
+viel; bei gewachsenen ist es oft nicht zu beantworten.
+
+**Die Baugeschichte endet an der Fassade.** Was erhalten ist und was ersetzt wurde, wird
+nur erwähnt, **wo man es sieht** — eine Traufhöhe, ein Fenstertyp, eine Baulücke, ein
+Materialwechsel mitten in der Straße. Keine eigene Bestandsaufnahme.
+
+**Das Viertel verweist auf die Stadt, statt sie zu wiederholen.** Ein Stadtbrand steht im
+Stadtband; hier steht, was er **an dieser Stelle** bewirkt hat.
+
+---
+
+## 6 · Kapitel 3 · Straßen und Bebauung
+
+**Umfang:** 50 bis 90 Zeilen. Das längste Kapitel des Bandes.
+
+**Drei Teile:**
+
+| Teil | Inhalt |
+|---|---|
+| **Die Bebauung** | Bautypen, Geschosszahl, Material, Fassadenmerkmale, Dachform, was dazwischen steht |
+| **Das Gelände** | Gefälle, Höhenunterschiede, wie die Straßen darauf reagieren |
+| **Die Straßen** | nach Rang und Richtung, mit Namensherkunft, **Belag und Beleuchtung** |
+
+**Pflichtfragen:**
+- Welcher Bautyp herrscht vor, in welcher Höhe, aus welchem Material?
+- Was steht dazwischen, das nicht dazu passt?
+- Wie sind die Straßen befestigt und beleuchtet?
+
+**Belag und Beleuchtung sind hier Pflicht.** Sobald eine Stadt Viertelbände führt,
+wandern sie aus dem Stadtband hierher, weil sie sich je Viertel unterscheiden.
+
+**Die Straßenliste nennt nur Hauptstraßen und prägende Gassen**, geordnet nach Rang und
+Himmelsrichtung, nicht alphabetisch. **Vollständige Listen gehören auf den Plan.**
+
+**Die Erdgeschosszone nur bei Geschäftsstraßen.** In einem reinen Wohnviertel kostet sie
+fünf Zeilen, um zu sagen, dass dort gewohnt wird.
+
+**Musterabsatz:**
+
+> **Die Bebauung.** Speicher von fünf bis sieben Geschossen, schmucklos, mit Ladeluken
+> über die ganze Fassadenhöhe und Windenbalken unter dem Giebel. Dazwischen niedrigere
+> Häuser der Schiffer und Hafenarbeiter. Alles fällt zur Uferstraße hin ab; die
+> Querstraßen enden dort mit Stufen.
+
+---
+
+## 7 · Kapitel 4 · Wahrzeichen und Orientierungspunkte
+
+**Umfang:** 20 bis 40 Zeilen.
+
+**Zweck:** woran man erkennt, dass man hier ist — und wonach man sich richtet, wenn man
+jemandem den Weg beschreibt.
+
+**Pflichtfragen:**
+- Was sieht man von Weitem?
+- Was nennt man, wenn man sich hier verabredet?
+- Welches Bauwerk gilt als das des Viertels, und warum?
+- Gibt es einen Punkt, von dem aus man das Viertel überblickt?
+
+**Je Wahrzeichen zwei bis drei Sätze, dann der Verweis — Pflicht:**
+
+| Fall | Verweis auf |
+|---|---|
+| Bauwerk mit eigenem Band | das **Bauwerksbuch** und den **Gebäudeführer** (Stufe G), mit Dateinamen, dazu die Pläne |
+| Bauwerk ohne eigenen Band | den **Gebäudeführer**, mit Eintrag und Stufe |
+| noch nicht erfasst | die **Sammelliste**, damit es einen Eintrag bekommt |
+
+**Die Beschreibung des Bauwerks gehört nicht hierher**, sondern dorthin. Hier steht nur,
+**wofür es im Viertel steht** — Erkennungszeichen, Treffpunkt, Blickachse.
+
+**Ein Wahrzeichen muss kein Denkmal sein.** Ein Schornstein, ein Kran, eine Reklame, ein
+alter Baum, eine Brücke tun es genauso — entscheidend ist, dass die Leute sich danach
+richten.
+
+---
+
+## 8 · Kapitel 5 · Grün und Freiflächen
+
+**Umfang:** 20 bis 40 Zeilen.
+
+**Pflichtfragen:**
+- Welche öffentlichen Freiflächen gibt es — Park, Platz, Spielplatz, Ufer, Brache?
+- Wie sind die Höfe: offen, geschlossen, begrünt, zugestellt?
+- Gibt es Bäume an den Straßen, und welche?
+- Wohin geht man, wenn man im Viertel ins Freie will?
+- Was passiert dort im Sommer und was im Winter?
+
+**Auch Freiflächen verweisen.** Park, Platz, Friedhof, Uferanlage oder Gartenanlage mit
+eigenem Band bekommen den Verweis auf ihr Bauwerksbuch, alle übrigen den Eintrag im
+Gebäudeführer, sofern sie dort geführt werden. Die Gestaltung — Wege, Bepflanzung,
+Möblierung, Denkmäler — steht dort, hier steht ihre Rolle im Viertel.
+
+**Brachen und Zwischennutzungen gehören dazu.** Sie sind oft die lebendigsten Flächen
+eines Viertels und verschwinden als Erstes, wenn gebaut wird — womit sie direkt an
+Kapitel 14 anschließen.
+
+---
+
+## 9 · Kapitel 6 · Verkehr im Viertel
+
+**Umfang:** 25 bis 45 Zeilen.
+
+**Zweck:** wie man sich hier bewegt. **Die Anbindung von außen steht in Kapitel 7**,
+hier steht alles innerhalb der Grenzen.
+
+**Pflichtfragen:**
+- Läuft Durchgangsverkehr hindurch, und über welche Straßen?
+- Wo parkt man, und reicht das?
+- Wo wird es eng — Einbahnstraßen, Engstellen, Lieferverkehr?
+- Wie fährt man mit dem Rad, wie geht man zu Fuß?
+- Welche Halte des öffentlichen Verkehrs liegen im Viertel?
+
+**Das Kapitel entscheidet, wie Figuren ankommen.** Wer parken muss und keinen Platz
+findet, betritt eine Szene anders als wer vor der Tür hält.
+
+---
+
+## 10 · Kapitel 7 · Infrastruktur und Versorgung — optional
+
+**Auslöser:** eigene Schule, Praxis, Nahversorgung, Verwaltungsstelle, eigener Bahnhalt.
+
+**Umfang:** 25 bis 45 Zeilen.
+
+**Pflichtfragen:**
+- Was gibt es hier, was fehlt?
+- Wohin geht man für das Fehlende, und wie lange braucht man?
+- Wie erreicht man das Viertel von außen, mit welchem Takt?
+
+**Ohne eigene Einrichtungen entfällt das Kapitel**, und es bleibt bei der
+Zuständigkeitszeile im Steckbrief.
+
+---
+
+## 11 · Kapitel 8 · Gefahrenabwehr — optional
+
+**Auslöser:** Wache, Revier oder Rettungswache im Viertel.
+
+**Umfang:** 30 bis 60 Zeilen.
+
+**Pflichtfragen:**
+- Welche Einheit sitzt hier, mit welcher **Spezialisierung**?
+- Welche Fahrzeuge, und warum genau diese hier?
+- Wer ergänzt sie von den Nachbarwachen?
+
+**Die Spezialisierung ist in Städten praktisch immer anzugeben.** Wenn eine Stadt mehrere
+Wachen unterhält, ist die Aufgabenteilung eine Entscheidung, die außerhalb der einzelnen
+Wache getroffen wurde — Höhenrettung, Gefahrgut, Wasser, Technische Hilfe.
+
+**Das Ausrückgebiet steht hier als ein Satz**, grob, samt dem Hinweis, dass es sich mit
+den Viertelgrenzen nicht deckt. Ausführlich steht es im Organisationsband.
+
+**Das Kapitel beschreibt eine Einrichtung im Viertel, keine Einrichtung des Viertels.**
+Ohne diesen Satz entsteht der Eindruck, jedes Viertel habe seine eigene Feuerwehr.
+
+**Die Wache selbst bekommt ein Dienstgebäudebuch**, hier steht nur der Verweis.
+
+---
+
+## 12 · Kapitel 9 · Was es hier gibt
+
+**Umfang:** 30 bis 60 Zeilen.
+
+**Der Unterschied zu Kapitel 7:** Dort geht es darum, **ob die Versorgung gesichert ist**.
+Hier geht es darum, **wo man hingeht** — Läden, Kneipen, Bäcker, Kiosk, Imbiss, Friseur,
+Werkstätten.
+
+**Form:** nach Art gruppiert oder nach Straße, je nachdem, ob sich das Angebot an einer
+Geschäftsstraße bündelt oder verteilt.
+
+**Pflichtfragen:**
+- Was kauft man hier, was anderswo?
+- Wo isst und trinkt man?
+- Welche Betriebe sind seit Langem da, welche wechseln ständig?
+- Was hat zu welchen Zeiten offen?
+
+**Personen nur bei inhabergeführten Betrieben.** Der alteingesessene Bäcker bekommt einen
+Namen, die Filiale einer Kette nicht.
+
+**Öffnungszeiten in Stichworten**, nicht als Tabelle: „mittags zu", „sonntags geöffnet",
+„nach der Frühschicht voll".
+
+**Welche dieser Orte Treffpunkt sind, steht in Kapitel 12.**
+
+---
+
+## 13 · Kapitel 10 · Arbeiten im Viertel
+
+**Umfang:** 25 bis 50 Zeilen.
+
+**Zweck:** wer hier arbeitet, ohne hier zu wohnen — und umgekehrt.
+
+**Pflichtfragen:**
+- Welche Betriebe sitzen hier, mit Größe und Leitung?
+- Gibt es Gewerbehöfe, Werkstätten, Büros, Lager?
+- Wie viele kommen morgens herein, wie viele gehen hinaus?
+- Was bleibt von früherem Gewerbe übrig — Gebäude, Namen, Gerüche?
+
+**Das Kapitel ist das Gegenstück zur Tagesbevölkerung im Ortsband.** Ein Betrieb mit
+dreihundert Beschäftigten füllt morgens die Straßen und leert sie um siebzehn Uhr, und
+das prägt das Viertel stärker als seine Einwohnerzahl.
+
+---
+
+## 14 · Kapitel 11 · Wer hier wohnt
+
+**Umfang:** 30 bis 50 Zeilen.
+
+**Pflichtfragen:**
+- Wer wohnte hier ursprünglich, wer wohnt heute hier?
+- Altersbild — überaltert, jung, gemischt?
+- Eigentum oder Miete, und wie teuer im Vergleich zu den Nachbarvierteln?
+- Zieht man hierher, bleibt man, oder zieht man weg?
+
+**Immer mit Früher und Heute.** Der Wandel erklärt das Viertel in zwei Sätzen besser als
+jede Momentaufnahme.
+
+**Die Gesellschaftsstruktur führt die Sozialstruktur.** Dort stehen Zahlen,
+Altersaufbau, Haushalte, Eigentumsquoten und Mieten für alle Viertel nebeneinander —
+und nur dort. **Hier steht, was davon dieses Viertel ausmacht**, in eigenen Worten, mit
+Verweis auf den Abschnitt dort.
+
+**Optional: der Ruf des Viertels in der Stadt — und ob er stimmt.** Wo es ihn gibt, ist
+die Differenz zwischen Ruf und Wirklichkeit in Szenen dauernd brauchbar: Wer von außen
+kommt, redet anders über das Viertel als wer dort wohnt. Ein erfundener Ruf ist
+schlechter als keiner.
+
+---
+
+## 15 · Kapitel 12 · Wo man sich trifft
+
+**Umfang:** 30 bis 55 Zeilen.
+
+**Pflichtfragen:**
+- Welche Orte sind Treffpunkt — Platz, Kneipe, Bank, Spielplatz, Hauseingang?
+- Wer trifft sich wo?
+- Wo ist es leer, und wann?
+- Was ist am Wochenende anders?
+
+**Der Tagesablauf nennt nur auffällige Zeiten** — die Stunden, in denen das Viertel anders
+ist als sonst. Ein Viertel, das rund um die Uhr gleich wirkt, braucht dazu einen Satz.
+
+**Hier stehen auch Geräusche und Gerüche**, soweit sie zum Aufenthalt gehören: der Lärm
+einer Durchgangsstraße, Küchengerüche am Abend, Stille nach Feierabend.
+
+---
+
+## 16 · Kapitel 13 · Menschen
+
+**Umfang:** 25 bis 45 Zeilen. Ab zweistelliger Zahl benannter Personen eigener
+Personenband, hier bleibt die Tabelle mit Verweis.
+
+**Gliederung:** erst Funktionsträger, dann Bewohner **nach Straße oder Block** — das
+Viertel selbst ist schon das Teilgebiet.
+
+**Es gelten die Regeln des Ortsbands:** Personenzeile mit Aufhänger, Eintrag im
+Namensregister, geprüfte Verteilung nach Alter und Geschlecht, und die Zwei-Ausschnitte-
+Regel für Funktionsträger — das Menschenkapitel beantwortet, wer jemand ist, das
+Fachkapitel, was sein Amt bedeutet.
+
+---
+
+## 17 · Kapitel 14 · Was sich gerade ändert — optional
+
+**Auslöser:** laufende Bauprojekte, Sanierungen, Leerstand, Verdrängung, ein Viertel im
+Umbruch.
+
+**Umfang:** 20 bis 40 Zeilen.
+
+**Pflichtfragen:**
+- Was wird gerade gebaut, saniert oder abgerissen?
+- Wer zieht weg, wer zieht zu, und warum?
+- Was steht leer, und wie lange schon?
+- Wer profitiert davon, wer nicht?
+
+**Dieses Kapitel altert schnell** — es beschreibt einen Zustand, keinen Bestand. Deshalb
+gehört hinein, **was gerade läuft**, nicht was einmal geplant war.
+
+**Was in Geschichten daraus wird, steht in der Chronik**, nicht hier. Der Grundkanon
+bleibt im Ausgangszustand.
+
+---
+
+## 18 · Kapitel 15 · Verhältnis zu den Nachbarvierteln
+
+**Umfang:** 20 bis 40 Zeilen.
+
+**Form:** ein Abschnitt je Nachbarviertel, mit **wertender Überschrift** wie im Ortsband.
+
+**Pflichtfragen:**
+- Was holt man sich von dort, was hat man selbst?
+- Welche Wege verbinden die Viertel, und welche werden gemieden?
+- Welche alte Rechnung besteht?
+
+**Die zwei Grenzen** — die amtliche und die im Kopf — werden beantwortet, **sobald die
+Differenz erzählerisch trägt**: wenn also jemand sagt „das ist schon drüben", obwohl es
+amtlich nicht so ist. Wo beide zusammenfallen, genügt ein Satz.
+
+---
+
+## 19 · Was nicht in den Viertelband gehört
+
+| Nicht hier | Sondern |
+|---|---|
+| Gebäudebeschreibungen über zwei bis drei Sätze | Gebäudeführer oder Gebäudebuch |
+| innere Struktur der Wache oder anderer Organisationen | Organisationsband |
+| stadtweite Netze, Geschichte der ganzen Stadt | Stadtband |
+| ausformulierte Personenprofile | Kurzprofilband oder Vollprofil |
+| vollständige Straßenlisten, Maße, Grenzverläufe | Stadtplan |
+| Ereignisse aus Geschichten | Chronik |
+| reale Vorbilder | Vorbildband |
+
+---
+
+## 20 · Checkliste
+
+- [ ] Nennt der Steckbrief Grenzen, angrenzende Viertel, Namensherkunft und zuständige Wache?
+- [ ] Steht die Prägung in einem Satz, fett und allein?
+- [ ] Endet jeder Abschnitt der Baugeschichte an etwas Sichtbarem?
+- [ ] Hat die Bebauung Bautyp, Höhe, Material und Fassadenmerkmale?
+- [ ] Sind Belag und Beleuchtung genannt?
+- [ ] Beschränkt sich die Straßenliste auf Hauptstraßen und prägende Gassen?
+- [ ] Hat jedes Wahrzeichen und jede Freifläche seinen Verweis auf Bauwerksbuch, Gebäudeführer oder Sammelliste?
+- [ ] Ist klar, wie Figuren ankommen und wo sie parken?
+- [ ] Steht bei der Wache die Spezialisierung und der Satz zum Ausrückgebiet?
+- [ ] Haben inhabergeführte Betriebe einen Namen, Ketten nicht?
+- [ ] Arbeitet „Wer hier wohnt" mit Früher und Heute und verweist auf die Gesellschaftsstruktur?
+- [ ] Nennt der Tagesrhythmus nur auffällige Zeiten?
+- [ ] Hat jede benannte Person einen Aufhänger und einen Registereintrag?
+- [ ] Bleiben die Kapitelnummern erhalten, auch wenn ein optionales Kapitel entfällt?
+- [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
+- [ ] Ist überall die schönere plausible Variante gewählt worden?
+
+---
+
+## Fertig
+
+Der Leitfaden Viertelband regelt die Tiefe aller fünfzehn Kapitel — den Grundsatz, dass
+die Welt besser sein darf als die Realität, die Lesearbeit vor
+dem Schreiben, drei Umfangsspannen nach Ausstattung des Viertels, die Kapitelfolge von
+außen nach innen mit drei optionalen Kapiteln, je Kapitel Zweck, Umfang, Pflichtfragen
+und Form, dazu die Abgrenzung zu Stadtband, Gebäudebüchern und Organisationsbänden und
+eine Checkliste.

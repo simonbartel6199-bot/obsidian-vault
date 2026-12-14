@@ -1,0 +1,378 @@
+# Leitfaden Hausbuch
+
+**Zweck dieses Dokuments:** festlegen, wie ein Hausbuch und ein Wohnungsbuch aufgebaut
+sind, wie tief jedes Kapitel geht und wie Text, Pläne und Profile zusammenpassen.
+
+**Gegenstand:** das eigene Buch über ein Wohnhaus mit Grundstück (Teil A) oder über eine
+Wohnung in einem fremden Gebäude (Teil B). Wann ein Gebäude ein eigenes Buch bekommt,
+steht im **Leitfaden Dokumenttypen, Abschnitt 6**.
+
+**Er regelt nicht:** öffentliche Bauwerke (Leitfaden Bauwerksbuch), Gebäude von
+Organisationen (Leitfaden Dienstgebäudebuch), das Verzeichnis aller Bauwerke (Leitfaden
+Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
+
+**Bei Widerspruch zwischen Text und Plan gilt der Plan.**
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität
+
+**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
+jedem Kapitel, in jedem Satz.**
+
+**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
+ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
+progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+
+**Für Häuser heißt das:** Die alte Substanz ist erhalten, Sanierungen sind sorgfältig,
+die Fassade ist gepflegt, der Garten angelegt. Wo modernisiert wurde, sieht man es an
+Ausstattung und Einrichtung, nicht am Baukörper. Material und Handwerk statt Zweckbau.
+
+**Sichtbeton kommt nicht vor.** Weder außen noch innen, weder als Stil noch als Rest
+einer Sanierung.
+
+**Im Zweifel die schönere Variante.**
+
+**Die drei Grenzen:**
+
+1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
+   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
+2. **Fachliche Richtigkeit bleibt.** Maße, Durchgänge, Statik und Erschließung
+   funktionieren wie in der Wirklichkeit.
+3. **Konflikt und Reibung bleiben erlaubt** — ein Raum darf eng sein, eine Treppe steil,
+   ein Keller feucht, wenn es einen Grund hat.
+
+---
+
+## 1 · Vor dem Schreiben
+
+| Quelle | Wofür |
+|---|---|
+| **Pläne** — Lageplan, Grundrisse, möblierte Fassungen, Garten | alles Räumliche; sie entstehen **vor oder mit** dem Text |
+| **Vollprofile der Bewohner** | wer hier wohnt, Ausstattung, Gewohnheiten |
+| **Gebietsband** | Lage, Nachbarschaft, ortstypische Bauweise |
+| **Gebäudeführer** | ob das Haus dort schon mit Eintrag und Stufe steht |
+| **Vorbildband** | das reale Vorbild für Bauart und Anmutung |
+
+**Der Plan entsteht vor oder mit dem Text, nicht danach.** Wer Räume beschreibt, bevor
+sie gezeichnet sind, beschreibt etwas, das sich beim Zeichnen als unmöglich
+herausstellt.
+
+---
+
+# Teil A · Hausbuch
+
+## 2 · Umfang und Aufbau
+
+**Richtwert: 250 bis 450 Zeilen.** Die Räume machen etwa die Hälfte aus; ihr Umfang folgt
+der Zahl der Räume, nicht der Hausgröße.
+
+| # | Teil | Umfang | |
+|---|---|---|---|
+| — | **Kopf** — Steckbrief, Kanon-Grundsatz | 10–20 | Steckbrief Pflicht, Grundsatz optional |
+| 1 | **Grundstück** | 30–40 | Pflicht |
+| 2 | **Architektur** | 35–50 | Pflicht |
+| 3 | **Grundriss und Flächenübersicht** | 30–45 | Pflicht |
+| 4 | **Räume im Detail** | je Raum 1–25 | Pflicht |
+| 5 | **Terrasse und Garten** | 30–60 | Pflicht |
+| — | **Eigenheit des Hauses** | 5–15 | optional |
+
+---
+
+## 3 · Der Kopf
+
+### Steckbrief — Pflicht, als Tabelle
+
+| Feld | |
+|---|---|
+| **Lage** — Straße, Teilgebiet | Pflicht |
+| **Wohnfläche** | Pflicht |
+| **Geschosse** | Pflicht |
+| **Zimmerzahl** | Pflicht |
+| **Grundstücksfläche** | Pflicht |
+| **Baujahr** | Pflicht |
+| **Stil** | Pflicht |
+| **Bewohner** | Pflicht |
+| **Eigentum oder Miete** | Pflicht |
+
+### Kanon-Grundsatz — optional
+
+**Ein Satz, der festlegt, was an diesem Gebäude unantastbar ist.**
+
+> **Kanon-Grundsatz:** Die Modernität des Hauses zeigt sich ausschließlich in Ausstattung
+> und Einrichtung, nie am Baukörper selbst — die historische Bausubstanz bleibt
+> unangetastet.
+
+**Er schützt das Haus vor späteren Änderungen**, die gut gemeint sind und den Charakter
+zerstören — eine Glasfront, ein Flachdachanbau, eine verputzte Backsteinfassade.
+
+---
+
+## 4 · Kapitel 1 · Grundstück
+
+**Zweck: was wo liegt.**
+
+**Etiketten in fester Reihenfolge:**
+
+| Etikett | Inhalt |
+|---|---|
+| **Lage** | Straße, Stellung im Teilgebiet, Nachbarn, Besonderheit der Lage |
+| **Zuschnitt** | Form, Maße, Grenzen nach Himmelsrichtung |
+| **Vorgarten** | Zufahrt, Einfriedung, Weg zur Tür |
+| **Nebengebäude** | Garage, Carport, Schuppen, Werkstatt — mit Stellplätzen |
+| **Rückwärtiger Bereich** | Lage von Terrasse, Rasen, Pavillon, Beeten — **nur wo, nicht wie** |
+| **Besonderheiten** | Steg, Zugang zum Wasser, Wegerecht, alter Baum |
+
+**Das Grundstück sagt, was wo liegt. Wie es dort aussieht und wie man es nutzt, steht in
+Kapitel 5.**
+
+**Verweis auf den Lageplan**, mit Dateinamen.
+
+---
+
+## 5 · Kapitel 2 · Architektur
+
+**Zweck: wie das Haus gebaut ist** — von außen nach innen, von unten nach oben.
+
+| Etikett | Inhalt | |
+|---|---|---|
+| **Baukörper** | Grundform, Geschosse, Stellung zur Straße | Pflicht |
+| **Fassade** | Material, Farbe, Gliederung | Pflicht |
+| **Eingang** | Lage, Tür, Vordach, Stufen | Pflicht |
+| **Fenster und Türen** | Form, Material, Besonderheiten | Pflicht |
+| **Dach** | Form, Deckung, Gauben, Schornstein | Pflicht |
+| **Anbauten** | Erker, Wintergarten, Garage am Haus | wo vorhanden |
+| **Zustand** | gepflegt, saniert, sichtbare Spuren | Pflicht |
+| **Baugeschichte** | Anbau, Aufstockung, Umnutzung | optional |
+
+**Der Eingang gehört hierher**, weil hier das Haus gebaut wird — nicht zum Grundstück.
+
+**Die Baugeschichte nur bei echten baulichen Veränderungen.** Ausgetauschte Fenster, eine
+neue Tür oder neue Ziegel rechtfertigen das Etikett nicht; ein Anbau, eine Aufstockung
+oder eine Umnutzung schon.
+
+---
+
+## 6 · Kapitel 3 · Grundriss und Flächenübersicht
+
+**Drei Teile:**
+
+### Flächentabelle je Geschoss
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+
+- **Die Himmelsrichtung ist Pflichtspalte** — wohin die Fenster zeigen
+- **Nebenflächen stehen in derselben Tabelle**, mit eigener Zwischensumme: Abstellflächen
+  unter der Dachschräge, Keller, Dachboden. Sie zählen nicht zur Wohnfläche.
+- **Die Flächen folgen aus dem Plan** und stimmen mit ihm überein
+
+### Erschließung
+
+**Welcher Raum wird von welchem aus erreicht** — Flure, Treppen, Durchgangszimmer.
+
+**Durchgangszimmer werden ausdrücklich benannt.** Wer durch einen Raum muss, um in einen
+anderen zu kommen, verändert, wie dieser Raum genutzt wird.
+
+**Die Erschließung wird am Plan geprüft, bevor sie geschrieben wird.** Sie ist der Teil,
+der zwischen Text und Zeichnung am ehesten auseinanderläuft.
+
+### Verweis auf die Pläne
+
+**Unmöbliert und möbliert, je Geschoss, mit Dateinamen.**
+
+---
+
+## 7 · Kapitel 4 · Räume im Detail
+
+**Gliederung nach Geschoss, darin in der Reihenfolge des Rundgangs** — vom Eingang aus,
+so wie man durch das Haus geht, nicht wie in der Tabelle.
+
+### Je Raum
+
+- **Raumname und Fläche** fett als Einstieg, die Fläche wie in der Tabelle
+- **Fenster** mit Himmelsrichtung, **Türen** mit Ziel
+- **Einrichtung** in der Reihenfolge, in der man sie beim Hereinkommen sieht
+- **Wer den Raum wofür nutzt**
+
+**Umfang je Raum nach seiner Einrichtung:** Ein leeres Treppenhaus bekommt eine Zeile,
+ein Gäste-WC mit auffälliger Ausstattung einen Absatz, ein Wohnzimmer mit Geschichte
+fünfundzwanzig Zeilen.
+
+**Die Beschreibung passt zur möblierten Fassung.** Wer einen Gegenstand aufstellt, prüft
+am Plan, ob dort Platz ist — unter einer Dachschräge steht kein Schrank, vor einer Tür
+kein Regal.
+
+### Gegenstände mit Modellangabe
+
+**Sie stehen hier, wenn ein konkretes Produkt benannt wurde**, als eigene fette Zeile im
+Raum. Wurde keines benannt, steht der Gegenstand ohne Modell.
+
+**Persönliche Gegenstände stehen in beiden Büchern** — im Vollprofil der Person und hier.
+**Das ist keine Doppelung, sondern zwei Ausschnitte:** Das Profil sagt, wem der
+Gegenstand gehört und was er bedeutet; das Hausbuch sagt, **wo er steht**.
+
+---
+
+## 8 · Kapitel 5 · Terrasse und Garten
+
+**Zweck: wie es draußen aussieht und wie man es nutzt.**
+
+**Pflichtfragen:**
+- Wie sind Terrasse und Sitzplätze möbliert?
+- Was wächst wo — Rasen, Beete, Bäume, Hecken?
+- Welche Nebengebäude stehen im Garten, und wozu?
+- Wer kümmert sich um was?
+- Wie wird der Garten über das Jahr genutzt?
+
+**Die möblierte Gartenzeichnung ist Pflicht** — mit Verweis und Dateinamen.
+
+**Der Garten ist angelegt und gepflegt**, nicht verwildert oder zugepflastert.
+
+---
+
+## 9 · Die Eigenheit des Hauses — optional
+
+**Am Schluss, wenn es sie gibt:** ein Gegenstand, eine wiederkehrende Absurdität, etwas,
+das die Bewohner erzählen.
+
+**Nicht erfinden, um das Schema zu füllen.** Ein Haus ohne Eigenheit bekommt keinen
+Abschnitt.
+
+---
+
+# Teil B · Wohnungsbuch
+
+## 10 · Umfang und Aufbau
+
+**Richtwert: 100 bis 220 Zeilen.**
+
+**Eine Wohnung hat keine eigene Architektur.** Sie erbt sie vom Haus, und ihr Zuschnitt
+folgt der Lage darin.
+
+| # | Teil | Umfang | |
+|---|---|---|---|
+| — | **Kopf** — Steckbrief, Kanon-Grundsatz | 8–15 | Steckbrief Pflicht, Grundsatz optional |
+| 1 | **Das Gebäude** | 10–25 | Pflicht |
+| 2 | **Lage im Haus** | 10–30 | Pflicht |
+| 3 | **Grundriss und Raumaufteilung** | 20–35 | Pflicht |
+| 4 | **Räume im Detail** | je Raum 1–25 | Pflicht |
+| 5 | **Gemeinschaftsflächen** | 15–40 | optional |
+| — | **Eigenheit der Wohnung** | 5–15 | optional |
+
+---
+
+## 11 · Der Kopf
+
+| Feld | |
+|---|---|
+| **Lage** — Straße, Teilgebiet | Pflicht |
+| **Wohnfläche** | Pflicht |
+| **Geschoss der Wohnung** | Pflicht |
+| **Geschosse innerhalb der Wohnung** | optional — bei Maisonetten und Wohnungen über mehrere Ebenen |
+| **Zimmerzahl** | Pflicht |
+| **Baujahr des Hauses** | Pflicht |
+| **Stil der Innenarchitektur** | optional — wenn sie selbst etwas erzählt, etwa Stuck, Dielen und hohe Decken in einem Gründerzeitbau |
+| **Bewohner** | Pflicht |
+| **Eigentum oder Miete** | Pflicht |
+
+---
+
+## 12 · Kapitel 1 · Das Gebäude
+
+**Zwei bis drei Sätze**, mit **Verweis auf das Hausbuch** und dessen Pläne, falls es eines
+gibt; sonst Bauart, Baujahr und Anmutung knapp.
+
+**Was aus dem Haus kommt, wird nicht wiederholt**, sondern verlinkt: Fassade, Dach,
+Bauzeit, Treppenhaus.
+
+---
+
+## 13 · Kapitel 2 · Lage im Haus
+
+**Pflichtfragen:**
+- In welchem Geschoss, auf welcher Seite, mit welcher Himmelsrichtung?
+- Wie kommt man hin — Eingang, Treppenhaus, Aufzug?
+- Wer wohnt darüber, darunter, nebenan?
+- **Was gehört der Wohnung im Haus?** Kellerabteil, Dachbodenabteil, Stellplatz — je ein
+  Satz, wo es liegt und was darin ist
+- **Was teilt man mit allen?** Hof, Garten, Waschküche, Fahrradkeller — knapp
+
+---
+
+## 14 · Kapitel 3 · Grundriss und Raumaufteilung
+
+**Wie im Hausbuch:** Flächentabelle mit Himmelsrichtung, Nebenflächen mit eigener
+Zwischensumme, Erschließung mit ausdrücklich benannten Durchgangszimmern, Verweis auf die
+Pläne unmöbliert und möbliert.
+
+---
+
+## 15 · Kapitel 4 · Räume im Detail
+
+**Wie im Hausbuch**, mit Rundgang vom Wohnungseingang aus.
+
+**Balkon, Loggia und Dachterrasse stehen hier**, als eigener Absatz wie ein Raum — mit
+Fläche, Himmelsrichtung und Möblierung, und in der möblierten Fassung eingezeichnet. **Was
+man allein nutzt, ist Teil der Wohnung.**
+
+---
+
+## 16 · Kapitel 5 · Gemeinschaftsflächen — optional
+
+**Nur wenn Hof, Garten, Waschküche oder Dachterrasse tatsächlich genutzt werden und
+Szenen tragen.** Sonst genügt der knappe Satz in Kapitel 2.
+
+**Pflichtfragen, wenn das Kapitel entsteht:** Wie sieht die Fläche aus? Wer nutzt sie,
+wann? Welche Regeln gibt es, geschrieben oder ungeschrieben? Wer kümmert sich?
+
+**Die Regel dahinter:** Was man allein nutzt, ist Teil der Wohnung. Was man teilt, ist
+Teil des Hauses — und bekommt nur dann mehr Platz, wenn dort etwas passiert.
+
+---
+
+## 17 · Was nicht ins Haus- oder Wohnungsbuch gehört
+
+| Nicht hier | Sondern |
+|---|---|
+| Maße, Wandverläufe, Möbelstellung im Einzelnen | Pläne |
+| wem ein Gegenstand gehört und was er bedeutet | Vollprofil |
+| Geschichte und Innenleben der Bewohner | Vollprofil, Kurzprofil |
+| reale Vorbilder | Vorbildband |
+| Nachbarschaft über das Haus hinaus | Gebietsband, örtliches Netz |
+| Ereignisse aus Geschichten | Chronik |
+
+---
+
+## 18 · Checkliste
+
+- [ ] Ist der Steckbrief eine Tabelle mit allen Pflichtfeldern?
+- [ ] Sagt das Grundstück, was wo liegt, und der Garten, wie es aussieht?
+- [ ] Steht der Eingang in der Architektur?
+- [ ] Steht Baugeschichte nur bei echten baulichen Veränderungen?
+- [ ] Hat die Flächentabelle die Spalte Himmelsrichtung?
+- [ ] Sind Nebenflächen getrennt summiert?
+- [ ] Stimmen die Flächen mit dem Plan überein?
+- [ ] Ist die Erschließung am Plan geprüft, mit benannten Durchgangszimmern?
+- [ ] Folgen die Räume dem Rundgang?
+- [ ] Passt jeder beschriebene Gegenstand in die möblierte Fassung?
+- [ ] Stehen Modelle nur dort, wo ein Produkt benannt wurde?
+- [ ] Gibt es die möblierte Gartenzeichnung?
+- [ ] Verweist das Wohnungsbuch auf das Hausbuch, statt es zu wiederholen?
+- [ ] Stehen Balkone bei den Räumen, Kellerabteile in der Lage im Haus?
+- [ ] Kommt kein Sichtbeton vor?
+- [ ] Ist überall die schönere plausible Variante gewählt worden?
+
+---
+
+## Fertig
+
+Der Leitfaden Hausbuch regelt Aufbau und Tiefe von Haus- und Wohnungsbüchern — den
+Grundsatz, dass die Welt besser sein darf als die Realität, ohne Sichtbeton, die
+Lesearbeit vor dem Schreiben mit Plan vor Text, für das Hausbuch den Steckbrief als
+Tabelle, den optionalen Kanon-Grundsatz, Grundstück und Garten mit klarer Trennung, die
+Architektur von außen nach innen mit Eingang und optionaler Baugeschichte, die
+Flächentabelle mit Himmelsrichtung und Nebenflächen, die Erschließung, die Räume im
+Rundgang mit Gegenständen in zwei Ausschnitten, für das Wohnungsbuch Gebäude, Lage im
+Haus, Raumaufteilung, Räume und optionale Gemeinschaftsflächen mit der Regel, dass
+Alleingenutztes zur Wohnung und Geteiltes zum Haus gehört, und eine Checkliste.
