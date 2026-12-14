@@ -107,7 +107,7 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 
 | Hof | Lage | Was er hält und macht | Fläche | Familie |
 |---|---|---|---|---|
-| **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater, Feldweg 1,8 km | rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall | rund 150 ha Weide und Wiese | Alison (58) und Dónal MacPherson (60), Peadar (86) und Nuala MacPherson (84), Rhiannon MacPherson (23) |
+| **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater, Feldweg 1,8 km | rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall | rund 150 ha Weide und Wiese | Alison (58) und Dónal MacPherson (60), Peadar (86) und Nuala MacPherson (84), Cilian MacPherson (26), Rhiannon MacPherson (23) |
 | **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten, Feldweg 0,5 km | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein | rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras | Allan (64) und Margaux Munro (62), Fenella Munro (36), Lachie Munro (7) |
 | **Boudreau-Hof**, Kartoffelhof | Norden, Feldweg 2,8 km zur Ategnatastraße | alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals | rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras | Johanne (60) und Yves Boudreau (63), Gabin Boudreau (29), Berthe Fréchette (87) |
 | **Lindberg-Hof**, Christbaumhof | Südsüdwesten, Feldweg 1,7 km | Weißtanne, Fichte und Nobilistanne; rund 80 Bienenvölker; Christbäume, Tannenhonig, Bienenwachskerzen | rund 30 ha Kultur | Antke (49) und Clodagh Lindberg (47), Ailbhe (16) und Daire Lindberg (12) |
@@ -122,7 +122,7 @@ Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat 
 
 #### Die Menschen
 
-**Alison MacPherson (58), Bäuerin** — steht für den Hof auf dem Wochenmarkt; Mutter von Rhiannon und ihrem Bruder.
+**Alison MacPherson (58), Bäuerin** — steht für den Hof auf dem Wochenmarkt; Mutter von Cilian und Rhiannon.
 
 **Margaux Munro (62), Bäuerin** (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 

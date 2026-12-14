@@ -125,6 +125,9 @@
 | Peadar MacPherson ↔ Nuala MacPherson | verheiratet; leben im Altenteil auf der Hofstelle |
 | Peadar MacPherson, Nuala MacPherson → Alison MacPherson | Eltern und Tochter; haben ihr und Dónal den Hof übergeben |
 | Alison MacPherson, Dónal MacPherson ↔ Rhiannon MacPherson | Eltern und Tochter; Rhiannon übernimmt einmal den Hof |
+| Alison MacPherson, Dónal MacPherson ↔ Cilian MacPherson | Eltern und Sohn; Cilian arbeitet auf dem Hof |
+| Cilian MacPherson ↔ Rhiannon MacPherson | Geschwister; leben und arbeiten beide auf dem Hof |
+| Cilian MacPherson ↔ Éléonore Lecomte | ein Paar; sie arbeitet im Hofladen und wohnt bei ihren Eltern in Candlewick |
 | Ariane Dufour ↔ Rhiannon MacPherson | befreundet seit der Grundschule, saßen jeden Morgen nebeneinander im Schulbus |
 | Kyle Giguère ↔ Rhiannon MacPherson | befreundet über das Vieh; hilft nachts beim Kalben, sie steigt im Sommer zu ihm auf die Ollersalm (Glenhaven) |
 | Iolo Asselin → MacPherson-Hof | hat die Hütehunde des Hofs ausgebildet und Rhiannon die Arbeit mit ihnen beigebracht (Kirchacker) |

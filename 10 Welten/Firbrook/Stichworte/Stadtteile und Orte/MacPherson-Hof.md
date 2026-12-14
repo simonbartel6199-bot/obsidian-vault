@@ -21,10 +21,10 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
 - Alison MacPherson (58), Bäuerin — führt mit ihrem Mann Dónal den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt.
-- Der MacPherson-Hof.
+- Éléonore Lecomte (26), Hofladen des MacPherson-Hofs — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[MacPherson-Hofweg]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Éléonore Lecomte]] · [[Candlewick]] · [[Cilian MacPherson]] · [[MacPherson-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

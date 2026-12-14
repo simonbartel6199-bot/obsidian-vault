@@ -794,7 +794,11 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Nuala MacPherson (84), Altbäuerin** — Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste.
 
+**Cilian MacPherson (26), Landwirt** — Vollprofil.
+
 **Rhiannon MacPherson (23), Landwirtin** — Vollprofil.
+
+**Éléonore Lecomte (26), Hofladen des MacPherson-Hofs** — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
 
 **Allan Munro (64), Bauer und Müller** — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
 
