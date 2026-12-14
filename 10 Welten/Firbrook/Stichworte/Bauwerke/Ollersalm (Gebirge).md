@@ -32,6 +32,8 @@ Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
 - [[Oertliches_Netz_Glenhaven]]
   - [[Oertliches_Netz_Glenhaven#2.3 · Höfe]]
   - [[Oertliches_Netz_Glenhaven#Der Almabtrieb]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#6 · Tristan Gallant]]
 - [[Terminkalender]]
   - [[Terminkalender#August]]
 - [[Terminregister]]

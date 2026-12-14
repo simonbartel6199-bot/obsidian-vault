@@ -74,6 +74,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Organisationsband_Rettungsdienst#13 · Verhältnis zu anderen Organisationen]]
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#Am Kaffeewagen im Fahrerlager: Justine, Simon, Maëlle]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
 - [[Terminkalender]]
   - [[Terminkalender#Täglich]]
   - [[Terminkalender#Januar]]

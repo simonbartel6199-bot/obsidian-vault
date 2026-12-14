@@ -52,6 +52,8 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#3 · Was die Gruppe zusammenhält]]
   - [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
 - [[Starterfelder]]

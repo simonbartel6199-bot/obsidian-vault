@@ -20170,6 +20170,76 @@
   "art": "prosa"
  },
  {
+  "name": "Wade Coombs",
+  "alter": 52,
+  "rolle": "hat ihn ausgebildet, hält ihn für seinen besten Lehrling und ruft ihn, wenn in der Werkstatt jemand fehlt",
+  "text": "",
+  "band": "Privates_Netz_Firbrook_Umfeld",
+  "abschnitt": "8 · Cilian MacPherson *(Entwurf)*",
+  "kopf": [
+   "Privates Netz Firbrook · Umfeld *(Entwurf)*",
+   "8 · Cilian MacPherson *(Entwurf)*"
+  ],
+  "zeile": 154,
+  "art": "zelle"
+ },
+ {
+  "name": "Kyle Giguère",
+  "alter": 28,
+  "rolle": "Tristan, Rhiannon, Cilian",
+  "text": "",
+  "band": "Privates_Netz_Firbrook_Umfeld",
+  "abschnitt": "9 · Querverbindungen *(Entwurf)*",
+  "kopf": [
+   "Privates Netz Firbrook · Umfeld *(Entwurf)*",
+   "9 · Querverbindungen *(Entwurf)*"
+  ],
+  "zeile": 165,
+  "art": "zelle"
+ },
+ {
+  "name": "Frédérique MacRae",
+  "alter": 25,
+  "rolle": "Esme, Rhiannon",
+  "text": "",
+  "band": "Privates_Netz_Firbrook_Umfeld",
+  "abschnitt": "9 · Querverbindungen *(Entwurf)*",
+  "kopf": [
+   "Privates Netz Firbrook · Umfeld *(Entwurf)*",
+   "9 · Querverbindungen *(Entwurf)*"
+  ],
+  "zeile": 166,
+  "art": "zelle"
+ },
+ {
+  "name": "Mira Babineau",
+  "alter": 21,
+  "rolle": "Justine, Simon (am Kaffeewagen)",
+  "text": "",
+  "band": "Privates_Netz_Firbrook_Umfeld",
+  "abschnitt": "9 · Querverbindungen *(Entwurf)*",
+  "kopf": [
+   "Privates Netz Firbrook · Umfeld *(Entwurf)*",
+   "9 · Querverbindungen *(Entwurf)*"
+  ],
+  "zeile": 167,
+  "art": "zelle"
+ },
+ {
+  "name": "Ariane Dufour",
+  "alter": 23,
+  "rolle": "Rhiannon, Cilian",
+  "text": "",
+  "band": "Privates_Netz_Firbrook_Umfeld",
+  "abschnitt": "9 · Querverbindungen *(Entwurf)*",
+  "kopf": [
+   "Privates Netz Firbrook · Umfeld *(Entwurf)*",
+   "9 · Querverbindungen *(Entwurf)*"
+  ],
+  "zeile": 168,
+  "art": "zelle"
+ },
+ {
   "name": "Davina Ó Néill",
   "alter": 44,
   "rolle": "Bürgermeisterin",

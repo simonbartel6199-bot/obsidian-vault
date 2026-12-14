@@ -128,6 +128,8 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Organisationsband_Feuerwehr#Wache Nordwest]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Außenposten Candlewick]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Grundfigur]]

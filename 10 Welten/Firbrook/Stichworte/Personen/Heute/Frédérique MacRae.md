@@ -7,7 +7,7 @@ aliases: ["FB-P-01537"]
 alter: 25
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Viertelband_Gartenfeld", "Vollprofil_Esme_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Gartenfeld", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Frédérique MacRae
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · Tätowiererin · Herluinstraße und Bahnhofsviertel · Gartenfeld
+25 Jahre · Tätowiererin · Esme, Rhiannon · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet
@@ -31,5 +31,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
+- [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]
 - [[Vollprofil_Esme_Bartel#VII · Freunde]]

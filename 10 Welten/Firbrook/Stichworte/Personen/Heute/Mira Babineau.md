@@ -7,7 +7,7 @@ aliases: ["FB-P-01542"]
 alter: 21
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Viertelband_Nordwest", "Vollprofil_Justine_Charbonneau"]
+quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Nordwest", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mira Babineau
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-21 Jahre · Studentin der Geschichte, Aushilfe im Café Justine · Cottages · Klosterbrunn
+21 Jahre · Studentin der Geschichte, Aushilfe im Café Justine · Justine, Simon (am Kaffeewagen) · Cottages · Klosterbrunn
 
 ## Stichworte
 - wohnt in einer WG in einem der Cottages und arbeitet drei Tage die Woche im Café Justine am Litumaraplatz; an den Rennwochenenden steht sie mit Justine Charbonneau (Vollprofil) am Kaffeewagen im Fahrerlager
@@ -33,5 +33,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
+- [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
 - [[Viertelband_Nordwest#13 · Menschen]]
 - [[Vollprofil_Justine_Charbonneau#VII · Freunde]]
