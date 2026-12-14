@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1551,
+ "naechste": 1552,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15520,6 +15520,16 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv"
+  },
+  {
+   "id": "FB-P-01551",
+   "seit": "2026-12-14",
+   "name": "Rhiannon MacPherson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rhiannon MacPherson.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Landwirtin"
   }
  ],
  "weltjahr": 2026,
