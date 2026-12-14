@@ -70,8 +70,6 @@
 
 ## 4 · Justine Charbonneau
 
-*(Entwurf)*
-
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
