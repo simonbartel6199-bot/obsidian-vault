@@ -113,8 +113,12 @@
 | Tristan → Ethel MacAulay († 2023) | Großmutter; nach den ersten zwölf Jahren zog er zu ihr an die Blandovikastraße 3; das Haus hat er von ihr geerbt |
 | Tristan ↔ Denis Gallant (55) | Vater, Bauingenieur, lebt außerhalb des Tals; im Sommer fährt Tristan zu den Eltern |
 | Tristan ↔ Catriona Gallant (54) | Mutter, Grundschullehrerin, lebt außerhalb des Tals |
+| **Frühere Beziehung** | |
+| Tristan – eine Freundin aus dem Studium *(ohne Namen)* | gut zwei Jahre; endete, als er zurück ins Tal wollte und sie nicht; ohne Streit, seitdem kein Kontakt |
 | **Freunde** | |
 | Tristan ↔ Kyle Giguère (28) | Hirte, Freund aus dem Dorf, zusammen groß geworden; im Sommer besucht Tristan ihn auf der Ollersalm, jedes Frühjahr richtet er ihm das Telefon wieder ein; nimmt den Hund, wenn Tristan zur Firma fährt |
+| **Arbeit** | |
+| Tristan ↔ Softwarehaus außerhalb des Tals | Softwareentwickler seit 2022, im Homeoffice; Kernzeit neun bis drei |
 | **Glenhaven** | |
 | Tristan ↔ Pfarrer Conor Lessard | Blockkirche, Tristan sitzt in der Bank der Großmutter; kennt die Geschichte hinter seinen Tattoos |
 | Tristan ↔ Eileen Cloutier | Küsterin der Blockkirche |
