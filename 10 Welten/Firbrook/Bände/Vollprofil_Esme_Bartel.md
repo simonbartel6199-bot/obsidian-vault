@@ -127,7 +127,6 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 - **Kira Pendleton (29)** — Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte. Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III).
 - **Käthe MacDonald (85)** — Vermieterin, ein Stockwerk tiefer; Kuchen gegen Blumen, jede Woche (Kapitel VI).
 - **Frédérique MacRae (25)** — Tätowiererin; mehr dazu in Kapitel VIII.
-- **Bekannte Gesichter** — Ein paar Leute laufen ihr ständig über den Weg, in der Neustadt, in der Halle und in der Gemeinde, etwa Justine Charbonneau; eine engere Beziehung gibt es zu keinem von ihnen.
 
 Das Verhältnis zueinander führt das private Beziehungsnetz.
 
