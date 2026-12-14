@@ -158,8 +158,9 @@
 | **Freunde** | |
 | Cilian ↔ Ciannait Cormier (29) | Brauerin, Schlagzeug in seiner Band; ahnt, was er eigentlich spielen will; die erste Flasche jedes neuen Suds trinkt er |
 | Cilian ↔ Saoirse Lavoie (25) | Gesellin bei Wade Coombs; haben zusammen gelernt und helfen sich bei jeder Maschine |
-| **Arbeit** | |
+| **Arbeit und Band** | |
 | Wade Coombs → Cilian | hat ihn ausgebildet, hält ihn für seinen besten Lehrling und ruft ihn, wenn in der Werkstatt jemand fehlt |
+| Cilian ↔ die Band *(ohne Namen)* | Bass, Blues und Country; Proben donnerstags ab 19:30 Uhr; einmal im Monat samstags in einer Kneipe, im Sommer auf Festen, im Advent auf dem Weihnachtsmarkt |
 | **Bekanntschaften** | |
 | Cilian ↔ Kyle Giguère (28) | über Rhiannon; im Frühjahr mit im Stall |
 | Cilian ↔ Ariane Dufour (23) | über Rhiannon; abends manchmal am Küchentisch |
