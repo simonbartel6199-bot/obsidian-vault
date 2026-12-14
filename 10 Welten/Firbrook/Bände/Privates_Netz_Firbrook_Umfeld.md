@@ -93,10 +93,10 @@
 | **Familie** | |
 | Maëlle ↔ Véronique Thibodeau (54) | Mutter, Kriminalhauptkommissarin; sonntags isst die Familie zusammen in Neelville, wenn kein Rennen ist |
 | Maëlle ↔ Christophe Thibodeau (56) | Vater, Uhrmacher am Anger; kommentiert jedes Rennbild mit ihrer Rundenzeit, auf die Hundertstel |
-| Maëlle ↔ Maxime Thibodeau (24) | Bruder, Koch im Café und Restaurant am Anger, freitagabends sitzen sie dort oft zusammen; der Einzige, dem sie nach einem schlechten Rennen sofort schreibt |
+| Maëlle ↔ Maxime Thibodeau (24) | Bruder, Koch im Café und Restaurant am Anger, kocht sonntags für die Familie; der Einzige, dem sie nach einem schlechten Rennen sofort schreibt |
 | **Freunde** | |
-| Maëlle ↔ Clémence Brion (28) | engste Freundin im Tal, Lehrerin am MacCorquodale-Gymnasium, aus Neelville |
-| Maëlle ↔ Ronja Albrecht (28) | Freundin aus dem Studium, lebt außerhalb des Tals, Schnittdirektrice; ruft abends um acht an; die Einzige, die die Abschlusskollektion gesehen hat |
+| Maëlle ↔ Clémence Brion (28) | engste Freundin im Tal, Lehrerin am MacCorquodale-Gymnasium, aus Neelville; zusammen groß geworden, zusammen Abitur; freitagabends im Café am Anger |
+| Maëlle ↔ Ronja Albrecht (28) | Freundin aus dem Studium, lebt außerhalb des Tals, Schnittdirektrice; ruft sonntagabends um acht an; die Einzige, die die Abschlusskollektion gesehen hat |
 | **Arbeit und Rennsport** | |
 | Maëlle ↔ Léa Fortin (23) | ihre Angestellte; bei ihr ausgebildet, seit Sommer 2026 fest; führt an Rennwochenenden den Laden allein |
 | Maëlle ↔ Marcella Renault (58) | Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin; holte sie 2023 ins Team |
