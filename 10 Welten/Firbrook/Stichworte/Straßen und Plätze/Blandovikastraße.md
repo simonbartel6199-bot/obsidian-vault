@@ -47,6 +47,7 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Privates_Netz_Firbrook#Vorhanden]]
 - [[Privates_Netz_Firbrook_Umfeld]]
   - [[Privates_Netz_Firbrook_Umfeld#4 · Justine Charbonneau]]
+  - [[Privates_Netz_Firbrook_Umfeld#6 · Tristan Gallant]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]
   - [[Terminkalender#Im Jahr]]

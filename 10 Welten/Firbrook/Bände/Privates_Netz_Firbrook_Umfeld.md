@@ -26,19 +26,19 @@
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
-| Simon ↔ Gérald Bartel (78) | Großvater; hat Haustechnik Bartel aufgebaut, lebt mit Isabel im Pflegeheim am Aubry-Ring; Simon schaut fast jeden Mittag hinüber |
-| Simon ↔ Isabel Bartel (75) | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, trug die 87; mit ihr saß er als Kind auf der Tribüne |
-| Simon ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel; von ihm die Hände, die anpacken |
-| Simon ↔ Monique Bartel (54) | Mutter; Pflegefachfrau der Diakoniestation; sonntagabends Essen in Kirchacker |
+| Simon ↔ Gérald Bartel (78) | Großvater; hat Haustechnik Bartel aufgebaut, lebt mit Isabel im Pflegeheim am Aubry-Ring; beide haben Simon 2024 ihr Haus überschrieben |
+| Simon ↔ Isabel Bartel (75) | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989; trug die 87, die Simon am Ring fährt |
+| Simon ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel |
+| Simon ↔ Monique Bartel (54) | Mutter; Pflegefachfrau der Diakoniestation; sonntagabends isst er mit Esme bei den Eltern in Kirchacker |
 | **Frühere Beziehung** | |
 | Simon ↔ Stella Julien | seine letzte Freundin, Bergwacht; Ende ohne Streit, guter Kontakt; sie verrät ihm Stellen für seine Fotos |
 | **Freunde** | |
-| Simon ↔ Clémence Fournier (28) | kam 2022 zum Fotografieren zur Hauptwache; gemeinsam mit den Kameras unterwegs, Streit über Brennweiten; meldet sich zuerst |
-| Simon ↔ Cariad Leone (22) | Teamkollegin bei Firglen Racing; morgens Kaffee aus seinem Reisemobil; Teamchat mit Memes und Rundenzeiten |
-| Simon ↔ Cailean Iwanow (28) | aus der Freien evangelischen Gemeinde; kochen sonntags abwechselnd für den langen Tisch; mit ihm redet Simon über Ernstes |
+| Simon ↔ Clémence Fournier (28) | kam 2022 zum Fotografieren zur Hauptwache und blieb; mit der Kamera in den Bergen, am Kanal und bei fast jedem großen Rennen an der Strecke; kritisiert die Brennweiten |
+| Simon ↔ Cariad Leone (22) | Teamkollegin bei Firglen Racing; morgens Kaffee aus seinem Reisemobil; teilt die Rennbilder schneller als er selbst |
+| Simon ↔ Cailean Iwanow (28) | aus der Freien evangelischen Gemeinde; kochen jeden zweiten Sonntag im Wechsel für den langen Tisch; manchmal mit auf einer Tour im Reisemobil |
 | **Arbeit und Ehrenamt** | |
 | Simon → Dr. Valérie Côté | Praxisinhaberin, MVZ am Aubry-Ring; er ist ihr Notfallsanitäter, nachmittags mit ihr in der Rollenden Praxis |
-| Simon ↔ Kayleigh O'Brien | Empfang der Praxis; erinnert ihn an jeden Rückruf |
+| Simon ↔ Kayleigh O'Brien | Empfang der Praxis; erinnert ihn an die Rückrufe, die er aufschiebt |
 | Simon → Ngaio Parata | er war ihr Praxisanleiter auf dem RTW der Malteser |
 | Simon ↔ die Hauptwache | Brandmeister und Gruppenführer der Freiwilligen Feuerwehr seit 2015 |
 | Simon ↔ die Band der Gemeinde | spielt in der Band der Freien evangelischen Gemeinde unter Florin Karlsson |
@@ -53,14 +53,14 @@
 |---|---|
 | **Familie** | |
 | Esme ↔ Gérald und Isabel Bartel | Großeltern im Pflegeheim; jeden Samstag nach Ladenschluss ein kleiner Strauß, die Großmutter stellt ihn in den Gemeinschaftsraum |
-| Esme ↔ Damien Bartel (56) | Vater; von ihm die Ansage, Dinge fertig zu machen |
-| Esme ↔ Monique Bartel (54) | Mutter; „jemand für die Heizung, jemand für die Notfälle und jemand für die Blumen“ |
+| Esme ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel |
+| Esme ↔ Monique Bartel (54) | Mutter; sonntagabends fährt Esme meist mit Simon im Volvo zu den Eltern |
 | **Partnerin** | |
-| Esme ↔ Frédérique MacRae (25) | Tätowiererin; seit dem ersten Tattoo 2023 an und aus, gerade irgendwo dazwischen; es scheitert an der Zeit |
+| Esme ↔ Frédérique MacRae (25) | Tätowiererin; hat ihr 2023 das erste Tattoo gestochen; mit ihr geht es seit Jahren hin und her |
 | **Freunde** | |
 | Esme ↔ Ivi Janssens (23) | Mitspielerin in der zweiten Mannschaft, Rückraum links; die Einzige, die sagen darf, dass ein Outfit nicht geht |
 | Esme ↔ Maïka Robin (26) | Partnerin im Kindergottesdienst der Freien evangelischen Gemeinde; samstags Vorbereitung in Esmes Gaube |
-| Esme ↔ Kira Pendleton (29) | Chefin bei Blumen Pendleton, mehr Freundin als Vorgesetzte; hat sie ausgebildet und weiß, was hinter „ich mach ja nur Blumen“ steckt |
+| Esme ↔ Kira Pendleton (29) | Chefin bei Blumen Pendleton, mehr Freundin als Vorgesetzte; Esme war ihre erste Auszubildende |
 | Esme ↔ Käthe MacDonald (85) | Vermieterin, ein Stockwerk tiefer; Kuchen gegen Blumen, jede Woche |
 | **Arbeit und Verein** | |
 | Esme ↔ Blumen Pendleton | Floristin seit der Gesellenprüfung 2022, Klosterbrunn gegenüber dem Krankenhaus |
@@ -72,14 +72,14 @@
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
-| Justine ↔ Didier Charbonneau (60) | Vater, Konditor im Grand Hôtel de la Gare; montags Mittagessen bei ihm im Kanalviertel; merkt als Einziger, wenn sie vor einer Anschaffung still wird |
+| Justine ↔ Didier Charbonneau (60) | Vater, Konditor im Grand Hôtel de la Gare; montags, am Ruhetag, isst sie mittags bei ihm im Kanalviertel; er sagt ihr dann, was er anders gebacken hätte |
 | Justine → Odile Charbonneau (58) | Mutter, Empfangschefin im Grand Hôtel; seit 2011 vom Vater geschieden; Kontakt seltener und vorsichtiger, sie kommt manchmal sonntags ins Café |
 | **Freunde** | |
 | Justine ↔ Svea Dahl (27) | Barista im Café de la Gare, engste Freundin seit Advent 2022; montags Kaffee nach dem Essen beim Vater; die Einzige, die einen Kuchen von Justine schlecht nennen darf |
-| Justine ↔ Mira Babineau (21) | Aushilfe im Café und am Kaffeewagen, zwischen Kollegin und kleiner Schwester; Justine fährt sie nach späten Schichten heim nach Klosterbrunn |
+| Justine ↔ Mira Babineau (21) | Aushilfe im Café und am Kaffeewagen, zwischen Kollegin und kleiner Schwester; Studentin der Geschichte; Justine fährt sie nach späten Schichten heim nach Klosterbrunn |
 | Justine ↔ Bryony Mercer (36) | Nachbarin an der Blandovikastraße, Lodge mit den tannenblauen Läden; sonntags Probestücke gegen ein Auge auf den Camper |
 | **Arbeit** | |
-| Justine → Harriet Moorhouse | ihre Lehrmeisterin, Konditorlehre 2016–2019 im Café am Park |
+| Justine → Harriet Moorhouse | ihre Lehrmeisterin, Konditorlehre 2016–2019 im Café am Park; heute ab und zu ein Besuch „zum Spionieren“ |
 | Justine ↔ Café Justine | Inhaberin seit Frühjahr 2023, Litumaraplatz 4; zwei Teilzeitkräfte, eine davon Mira |
 | Justine ↔ das Fahrerlager | Kaffeewagen an den Rennwochenenden von Juni bis September, mit Mira |
 
@@ -88,16 +88,16 @@
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
-| Maëlle ↔ Véronique Thibodeau (54) | Mutter, Kriminalhauptkommissarin; von ihr das Nachfragen und die Zähigkeit |
-| Maëlle ↔ Christophe Thibodeau (56) | Vater, Uhrmacher am Anger; schreibt bei fast jedem Rennen ihre Rundenzeiten von Hand mit |
-| Maëlle ↔ Maxime Thibodeau (24) | Bruder, Koch im Café und Restaurant am Anger; der Einzige, dem sie nach einem schlechten Rennen sofort schreibt |
+| Maëlle ↔ Véronique Thibodeau (54) | Mutter, Kriminalhauptkommissarin; sonntags isst die Familie zusammen in Neelville, wenn kein Rennen ist |
+| Maëlle ↔ Christophe Thibodeau (56) | Vater, Uhrmacher am Anger; kommentiert jedes Rennbild mit ihrer Rundenzeit, auf die Hundertstel |
+| Maëlle ↔ Maxime Thibodeau (24) | Bruder, Koch im Café und Restaurant am Anger, freitagabends sitzen sie dort oft zusammen; der Einzige, dem sie nach einem schlechten Rennen sofort schreibt |
 | **Freunde** | |
-| Maëlle ↔ Clémence Brion (28) | engste Freundin im Tal, Lehrerin am MacCorquodale-Gymnasium, aus Neelville; sagt ihr als Einzige, wenn sie zu hart mit sich ist |
-| Maëlle ↔ Ronja Albrecht (28) | Freundin aus dem Studium, lebt außerhalb des Tals; Telefonat jeden Sonntagabend; kennt die Abschlusskollektion |
+| Maëlle ↔ Clémence Brion (28) | engste Freundin im Tal, Lehrerin am MacCorquodale-Gymnasium, aus Neelville |
+| Maëlle ↔ Ronja Albrecht (28) | Freundin aus dem Studium, lebt außerhalb des Tals, Schnittdirektrice; ruft abends um acht an; die Einzige, die die Abschlusskollektion gesehen hat |
 | **Arbeit und Rennsport** | |
-| Maëlle ↔ Léa Fortin (23) | ihre Angestellte; bei ihr ausgebildet, seit Sommer 2026 fest; die beiden sind sich ähnlicher, als ihnen lieb ist |
-| Maëlle ↔ Marcella Renault (58) | Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin |
-| Maëlle ↔ Silvester Asselin (41) | Teamkollege; nach jedem Lauf der Vergleich der Rundenzeiten |
+| Maëlle ↔ Léa Fortin (23) | ihre Angestellte; bei ihr ausgebildet, seit Sommer 2026 fest; führt an Rennwochenenden den Laden allein |
+| Maëlle ↔ Marcella Renault (58) | Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin; holte sie 2023 ins Team |
+| Maëlle ↔ Silvester Asselin (41) | Teamkollege; nach jedem Lauf der Vergleich der Rundenzeiten, er meist gleichmäßiger, sie schneller |
 | **Bekanntschaften** | |
 | Maëlle → Jan G. Sund | führt den Lauftreff des Laufclubs Wiek donnerstags an |
 | Maëlle → Candlewick HC | geht allein zu den Spielen in der Arena, für sich |
@@ -107,13 +107,13 @@
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
-| Tristan → Ethel MacAulay († 2023) | Großmutter; bei ihr wuchs er ab zwölf auf; von ihr der Glaube, die Geduld und das Haus |
-| Tristan ↔ Denis Gallant (55) | Vater, Bauingenieur außerhalb des Tals; von ihm das Tüfteln |
-| Tristan ↔ Catriona Gallant (54) | Mutter, Grundschullehrerin außerhalb des Tals; sonntags Videotelefonat, an Weihnachten kommen beide nach Glenhaven |
+| Tristan → Ethel MacAulay († 2023) | Großmutter; nach den ersten zwölf Jahren zog er zu ihr an die Blandovikastraße 3; das Haus hat er von ihr geerbt |
+| Tristan ↔ Denis Gallant (55) | Vater, Bauingenieur, lebt außerhalb des Tals; im Sommer fährt Tristan zu den Eltern |
+| Tristan ↔ Catriona Gallant (54) | Mutter, Grundschullehrerin, lebt außerhalb des Tals |
 | **Freunde** | |
-| Tristan ↔ Kyle Giguère (28) | Freund aus dem Dorf, Hirte; im Sommer auf der Ollersalm, im Frühjahr richtet Tristan ihm das Telefon wieder ein |
+| Tristan ↔ Kyle Giguère (28) | Hirte, Freund aus dem Dorf, zusammen groß geworden; im Sommer besucht Tristan ihn auf der Ollersalm, jedes Frühjahr richtet er ihm das Telefon wieder ein; nimmt den Hund, wenn Tristan zur Firma fährt |
 | **Glenhaven** | |
-| Tristan ↔ Pfarrer Conor Lessard | Blockkirche; Tristan sitzt in der Bank der Großmutter |
+| Tristan ↔ Pfarrer Conor Lessard | Blockkirche, Tristan sitzt in der Bank der Großmutter; kennt die Geschichte hinter seinen Tattoos |
 | Tristan ↔ Eileen Cloutier | Küsterin der Blockkirche |
 | Tristan ↔ Brett Rowe | hängt im Advent auch an Tristans Veranda die Lichterketten auf |
 | die Älteren im Dorf → Tristan | rufen ihn, wenn der Fernseher nicht geht |
@@ -125,10 +125,10 @@
 | **Familie** | |
 | Rhiannon ↔ Alison MacPherson (58) | Mutter, Bäuerin; streiten gern und gründlich über Weideführung und Zucht |
 | Rhiannon ↔ Dónal MacPherson (60) | Vater, Landwirt; hat eingeheiratet und Alisons Namen angenommen |
-| Rhiannon ↔ Peadar MacPherson (86) | Großvater; sieht sie auf dem Traktor headbangen, immer |
+| Rhiannon ↔ Peadar MacPherson (86) | Großvater; Altenteil auf der Hofstelle |
 | Rhiannon ↔ Nuala MacPherson (84) | Großmutter; von ihr die gälischen Wörter |
 | **Freunde** | |
-| Rhiannon ↔ Ariane Dufour (23) | Lokführerin, engste Freundin seit dem Schulbus; bringt sie mit einem Satz zum Schweigen |
+| Rhiannon ↔ Ariane Dufour (23) | Lokführerin, engste Freundin; die Einzige, die Rhiannon mit einem Satz zum Schweigen bringt; abends sitzen sie zusammen, mal auf dem Hof, mal bei Ariane in der Stadt |
 | Rhiannon ↔ Kyle Giguère (28) | Hirte; die beiden verbindet das Vieh; im Frühjahr nachts mit im Stall |
 | **Bekanntschaften** | |
 | Rhiannon ↔ Frédérique MacRae (25) | hat ihr den Blumen-Sleeve und den Espressokocher gestochen |
@@ -143,15 +143,15 @@
 | **Familie** | |
 | Cilian ↔ Alison MacPherson (58) | Mutter; ruft ihn, wenn die Kühlung in der Käserei spinnt, und bringt ihm abends einen Teller in die Scheune |
 | Cilian ↔ Dónal MacPherson (60) | Vater; von ihm das Schrauben; heute stehen beide vor jeder streikenden Maschine |
-| Cilian ↔ Peadar MacPherson (86) | Großvater; Cilian baut auf dem Rahmen seiner Bonneville; fragt jede Woche, wie weit es ist |
+| Cilian ↔ Peadar MacPherson (86) | Großvater; Cilian baut auf dem Rahmen seines Motorrads den Café-Racer; der alte Traktor heißt „Peadar der Zweite“ |
 | Cilian ↔ Nuala MacPherson (84) | Großmutter; murmelt Gälisch, Cilian versteht mehr, als er zugibt |
 | **Partnerin** | |
-| Cilian ↔ Éléonore Lecomte (26) | zusammen seit Herbst 2016, Hofladen, wohnt bei ihren Eltern in Candlewick |
+| Cilian ↔ Éléonore Lecomte (26) | zusammen seit Herbst 2016, kennt ihn seit der Schule; Hofladen, wohnt bei ihren Eltern in Candlewick |
 | **Freunde** | |
-| Cilian ↔ Ciannait Cormier (29) | Brauerin, Schlagzeug in seiner Band; die erste Flasche jedes neuen Suds |
+| Cilian ↔ Ciannait Cormier (29) | Brauerin, Schlagzeug in seiner Band; ahnt, was er eigentlich spielen will; die erste Flasche jedes neuen Suds trinkt er |
 | Cilian ↔ Saoirse Lavoie (25) | Gesellin bei Wade Coombs; haben zusammen gelernt und helfen sich bei jeder Maschine |
 | **Arbeit** | |
-| Wade Coombs (52) → Cilian | hat ihn ausgebildet, hält ihn für seinen besten Lehrling und ruft ihn, wenn in der Werkstatt jemand fehlt |
+| Wade Coombs → Cilian | hat ihn ausgebildet, hält ihn für seinen besten Lehrling und ruft ihn, wenn in der Werkstatt jemand fehlt |
 | **Bekanntschaften** | |
 | Cilian ↔ Kyle Giguère (28) | über Rhiannon; im Frühjahr mit im Stall |
 | Cilian ↔ Ariane Dufour (23) | über Rhiannon; abends manchmal am Küchentisch |
