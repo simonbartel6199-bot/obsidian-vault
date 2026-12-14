@@ -12,8 +12,6 @@
 
 ## 1 · Notation und Zuschnitt
 
-*(Entwurf)*
-
 | Zeichen | Bedeutung |
 |---|---|
 | **A ↔ B** | beidseitig etwa gleich stark |
@@ -24,8 +22,6 @@
 ---
 
 ## 2 · Simon Bartel
-
-*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
