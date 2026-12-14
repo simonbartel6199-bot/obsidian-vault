@@ -37,6 +37,8 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#4 · Nach außen]]
   - [[Oertliches_Netz_Gartenfeld#MacPherson-Hof]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Jahreslauf]]
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#Tragend]]
   - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]

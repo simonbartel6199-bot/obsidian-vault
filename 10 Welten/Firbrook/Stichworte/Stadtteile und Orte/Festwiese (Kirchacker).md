@@ -74,6 +74,8 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
   - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Jahreslauf]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1049 · Die Normannen]]
   - [[Stadtbuch#Sport und Freizeit]]

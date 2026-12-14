@@ -16,6 +16,7 @@ Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalks
 ## Stichworte
 - Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 40 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
 - Im Mai weiße Kerzen, im Herbst sammeln die Kinder Kastanien auf dem Pflaster; im Advent hängen Laternen an den Stämmen und darunter steht der Glühweinstand.
+- Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr — Glühweinstand · Weihnachtsmarkt · Freiwillige Feuerwehr · *beweglich* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 - Am Wochenende steht die Feuerwehr mit ihrem Glühweinstand am Markt, und man hört ihr Lachen über den ganzen Platz.
 - Im Advent — die Burg mit verlängerter Öffnung und ohne Ruhetag; Sonderausstellung, jährlich wechselnd, abwechselnd im Festsaal und in der Führerstube; Kapellenglocken am Abend; Glühweinstand unter den Kastanien im Vorburghof · Burg · Stiftung der Burgherren, Burgschenke · *beweglich* · für alle
 - An den vier Adventswochenenden ab 15 Uhr — Glühweinstand der Feuerwehr · Weihnachtsmarkt · Feuerwehr · *beweglich* · für alle
@@ -34,6 +35,8 @@ Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalks
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Jahreslauf]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
 - [[Terminkalender]]

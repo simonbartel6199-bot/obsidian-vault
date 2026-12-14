@@ -107,6 +107,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Organisationsband_Stadtverwaltung#10 · Belastung und Nachsorge]]
 - [[Organisationsband_Stadtwerke]]
   - [[Organisationsband_Stadtwerke#1899–1900 · Das Licht]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Jahreslauf]]
 - [[Privates_Netz_Firbrook_Umfeld]]
   - [[Privates_Netz_Firbrook_Umfeld#8 · Cilian MacPherson]]
 - [[Stadtbuch]]

@@ -42,6 +42,8 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Oertliches_Netz_Glenhaven#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Glenhaven#2.1 · Blandovikastraße]]
   - [[Oertliches_Netz_Glenhaven#Die drei Lodges]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#3 · Was die Gruppe zusammenhält]]
   - [[Privates_Netz_Firbrook#Vorhanden]]

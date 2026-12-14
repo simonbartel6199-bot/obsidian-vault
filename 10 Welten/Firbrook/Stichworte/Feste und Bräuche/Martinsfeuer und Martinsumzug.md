@@ -15,6 +15,7 @@ Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsf
 
 ## Stichworte
 - Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört (Themenband Kirchen und Glaube, vorgemerkt).
+- November ab 17 Uhr — Martinsfeuer und Martinsumzug, abgesichert von der Wehr · im Wechsel Stadtplatz und Burg · Freiwillige Feuerwehr · *fest* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 - Wenige Wochen später, am elften November, ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg.
 - November ab 17 Uhr — Martinsfeuer und Martinsumzug · jährlich im Wechsel Stadtplatz und Burg · Stadt, abgesichert von der Feuerwehr · *fest* · für alle
 - Advent, Weihnachten, Martinsfeuer und Orgelreihe feiert die ganze Stadt, gleich wer wohin gehört; in den Dörfern ist die Kirche neben Rathaus, Laden und Café einer der wenigen gemeinsamen Räume.
@@ -32,6 +33,8 @@ Die Kirchen sind in der Stadt mehr als Konfession: Advent, Weihnachten, Martinsf
   - [[Organisationsband_Feuerwehr#Wiederkehrende Termine]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Jahreslauf]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Jahreslauf]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Terminkalender]]

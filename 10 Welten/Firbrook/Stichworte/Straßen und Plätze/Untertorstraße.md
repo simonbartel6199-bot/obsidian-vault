@@ -46,6 +46,8 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
   - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
 - [[Themenband_Gesundheitsversorgung]]

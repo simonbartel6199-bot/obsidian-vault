@@ -61,6 +61,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Organisationsband_Stadtverwaltung#Bürgerbüro (ST-14)]]
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#7 · Historische Orte]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
   - [[Stadtbuch#Verwaltung und Ordnung]]

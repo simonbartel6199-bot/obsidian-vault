@@ -38,6 +38,8 @@ die Straße an der Nord- und Westseite des Krankenhauses
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Was der Vergleich zeigt]]
   - [[Gesellschaftsstruktur#Wohin, wer nichts findet]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Gesundheitsversorgung]]

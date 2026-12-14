@@ -43,6 +43,8 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]

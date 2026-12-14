@@ -38,6 +38,8 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]

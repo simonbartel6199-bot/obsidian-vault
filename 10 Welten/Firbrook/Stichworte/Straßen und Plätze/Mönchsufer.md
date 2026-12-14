@@ -46,6 +46,8 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn#2.2 · Krankenhaus und Mönchsufer]]
   - [[Oertliches_Netz_Klosterbrunn#Die Komplet]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#3 · Was die Gruppe zusammenhält]]
   - [[Privates_Netz_Firbrook#Tragend]]
