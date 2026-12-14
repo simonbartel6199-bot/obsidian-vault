@@ -10,7 +10,9 @@
 
 ---
 
-## 1 · Notation und Zuschnitt *(Entwurf)*
+## 1 · Notation und Zuschnitt
+
+*(Entwurf)*
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -21,7 +23,9 @@
 
 ---
 
-## 2 · Simon Bartel *(Entwurf)*
+## 2 · Simon Bartel
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -47,7 +51,9 @@
 | Simon → Firbrook HK, Frauen | Heimspiele in der Arena, Block hinter der Bank, mit Esme |
 | Simon → Firbrook Athletic | Dauerkarte, Stehtribüne in der Ostkurve |
 
-## 3 · Esme Bartel *(Entwurf)*
+## 3 · Esme Bartel
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -67,7 +73,9 @@
 | Esme ↔ Firbrook HK, zweite Mannschaft | Rückraum rechts, Linkshänderin, mit der 87; Training montags und donnerstags |
 | Esme ↔ Freie evangelische Gemeinde | Kindergottesdienst mit Maïka, Dessert für den langen Tisch |
 
-## 4 · Justine Charbonneau *(Entwurf)*
+## 4 · Justine Charbonneau
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -83,7 +91,9 @@
 | Justine ↔ Café Justine | Inhaberin seit Frühjahr 2023, Litumaraplatz 4; zwei Teilzeitkräfte, eine davon Mira |
 | Justine ↔ das Fahrerlager | Kaffeewagen an den Rennwochenenden von Juni bis September, mit Mira |
 
-## 5 · Maëlle Thibodeau *(Entwurf)*
+## 5 · Maëlle Thibodeau
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -102,7 +112,9 @@
 | Maëlle → Jan G. Sund | führt den Lauftreff des Laufclubs Wiek donnerstags an |
 | Maëlle → Candlewick HC | geht allein zu den Spielen in der Arena, für sich |
 
-## 6 · Tristan Gallant *(Entwurf)*
+## 6 · Tristan Gallant
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -118,7 +130,9 @@
 | Tristan ↔ Brett Rowe | hängt im Advent auch an Tristans Veranda die Lichterketten auf |
 | die Älteren im Dorf → Tristan | rufen ihn, wenn der Fernseher nicht geht |
 
-## 7 · Rhiannon MacPherson *(Entwurf)*
+## 7 · Rhiannon MacPherson
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -136,7 +150,9 @@
 | Rhiannon → Iolo Asselin | Schäfer und Hundeführer; bei ihm hat der Hof die Hütehunde gekauft, Rhiannon hat bei ihm gelernt, mit ihnen zu arbeiten |
 | Rhiannon ↔ Éléonore Lecomte (26) | Freundin ihres Bruders, Hofladen *(Verhältnis offen)* |
 
-## 8 · Cilian MacPherson *(Entwurf)*
+## 8 · Cilian MacPherson
+
+*(Entwurf)*
 
 | Verbindung | Woran sie hängt |
 |---|---|
@@ -156,7 +172,9 @@
 | Cilian ↔ Kyle Giguère (28) | über Rhiannon; im Frühjahr mit im Stall |
 | Cilian ↔ Ariane Dufour (23) | über Rhiannon; abends manchmal am Küchentisch |
 
-## 9 · Querverbindungen *(Entwurf)*
+## 9 · Querverbindungen
+
+*(Entwurf)*
 
 Personen aus dem Umfeld, die mehrere der sieben berühren (ausgeführt im [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe|Privaten Netz, Abschnitt 7]]):
 
