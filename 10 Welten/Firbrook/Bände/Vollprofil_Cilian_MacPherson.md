@@ -233,6 +233,6 @@
 | Teil | Inhalt |
 |---|---|
 | **Sprachmuster** | Ruhig, kurz und trocken; mittellange Sätze, keine Füllwörter. Er hört erst zu und sagt dann das, was fehlt. Unter Druck langsamer, nicht hektischer. Hochdeutsch mit Firbrooker Einschlag; Gälisch versteht er, spricht es aber nicht. |
-| **Referenzsatz** | *(offen)* |
+| **Referenzsatz** | „Weiß nich, ob wir dat heute noch schaffen.“ — ohne „Ich“, nich, dat |
 | **Beispielsätze** | (zu Dónal, vor einer streikenden Pumpe) „Gib mir zehn Minuten.“ · (zu Rhiannon, die ihn zum dritten Mal ruft) „Ich hab's gehört. Ich hab's nur noch nicht repariert.“ · (zu Éléonore, als sie fragt, warum er so spät kommt) „Der Vergaser hat angefangen.“ · (zu einem Kunden am Marktstand, der fragt, ob die Waage stimmt) „Die stimmt. Die hab ich letzte Woche aufgeschraubt.“ |
 | **Schriftliche Nachrichten** | Ein Wort, ein Foto, oft gar nichts; lieber ein Anruf. |

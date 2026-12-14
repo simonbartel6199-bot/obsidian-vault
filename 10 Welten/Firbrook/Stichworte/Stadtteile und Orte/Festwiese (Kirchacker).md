@@ -96,6 +96,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Terminregister#Herbst]]
   - [[Terminregister#3 · Ohne Rahmen]]
   - [[Terminregister#Aus Buch der Menschen Firbrook · 2026-12-12]]
+  - [[Terminregister#Aus Persoenliche Terminkalender · 2026-12-14]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#6 · Alltag und Jahreslauf]]
 - [[Themenband_Kultur_und_Medien]]

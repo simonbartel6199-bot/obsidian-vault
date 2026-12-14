@@ -46,6 +46,8 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Stadtbuch#Höfe]]
 - [[Terminkalender]]
   - [[Terminkalender#Oktober]]
+- [[Terminregister]]
+  - [[Terminregister#Aus Persoenliche Terminkalender · 2026-12-14]]
 - [[Themenband_Infrastruktur]]
   - [[Themenband_Infrastruktur#3 · Strom]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]

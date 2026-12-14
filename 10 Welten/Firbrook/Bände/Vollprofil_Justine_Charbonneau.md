@@ -288,7 +288,7 @@
 | Teil | Inhalt |
 |---|---|
 | **Sprachmuster** | Warm und offen, mittleres Tempo, eher kurze Sätze. Fragt lieber nach dem anderen, als von sich zu erzählen, und sagt geradeheraus, was sie fühlt. Ihr Humor ist ein Augenzwinkern, kein Spruch. Unter Druck wird sie nicht lauter, sondern freundlicher und langsamer. Hochdeutsch mit Firbrooker Einschlag. |
-| **Referenzsatz** | *(offen)* |
+| **Referenzsatz** | „Ich weiß nich, ob wir das heute noch schaffen.“ — nich |
 | **Beispielsätze** | (zu einem müden Gast am frühen Morgen) „Setz dich, ich bring dir was. Nein, nicht fragen, einfach essen.“ · (Mira hat die Tarte fallen lassen) „So, jetzt wissen wir, wie sie von unten aussieht. Ich mach eine neue.“ · (am Kaffeewagen, die Schlange bis zur Tribüne) „Einen Moment noch, der hier soll auch schmecken.“ · (zu ihrem Vater beim Essen) „Ich hab an dich gedacht, als ich die Tarte gemacht hab. Sie ist schief geworden, also ganz du.“ |
 | **Schriftliche Nachrichten** | Ganze Sätze, mittellang, freundlich. Herzen, ☕ und 🥐, sonst wenig. Antwortet schnell, morgens mit Tippfehlern, ab halb zehn abends gar nicht mehr. Lieber ein Foto als eine Sprachnachricht. |
 

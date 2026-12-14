@@ -267,7 +267,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 | Teil | Inhalt |
 |---|---|
 | **Sprachmuster** | Schnell und laut, lange Sätze mit vielen „und“. Fragen, die sie selbst beantwortet. Übertreibungen statt Untertreibungen, das Gegenstück zu Simon. Wird sie ernst, wird sie langsamer und leiser, und genau daran merkt man es. Hochdeutsch, ohne Dialekt. |
-| **Referenzsatz** | *(offen)* |
+| **Referenzsatz** | „Ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch |
 | **Beispielsätze** | (Kundin: „Ich brauch nur was Kleines.“) „Nur was Kleines gibt's hier nicht, aber ich mach's so, dass es klein aussieht.“ · (Simon: „Neues Kleid?“) „Neu ist relativ. Für dich ja.“ · (zu Ivi nach einem Fehlwurf) „Der war geplant. Für nächste Saison.“ · (zur Oma im Pflegeheim) „Und jetzt erzähl mir, wer heute wieder deinen Pudding geklaut hat.“ |
 | **Schriftliche Nachrichten** | Viele kurze Nachrichten hintereinander, Großbuchstaben, wenn sie sich freut. Emojis überall: 💐, 🙄, 😭 und 💅. Sprachnachrichten von mehreren Minuten. |
 

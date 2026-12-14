@@ -263,7 +263,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 | Teil | Inhalt |
 |---|---|
 | **Sprachmuster** | Ruhig und langsam, mit kurzen Pausen, bevor er antwortet. Ganze Sätze, wenig Füllwörter. Sein Humor ist freundlich und ein bisschen nerdig, oft ein Vergleich. Unter Druck wird er noch ruhiger, kürzer und sachlich. Hochdeutsch mit Firbrooker Einschlag. |
-| **Referenzsatz** | *(offen)* |
+| **Referenzsatz** | „Ich weiß nich, ob mer das heute noch schaffen.“ — nich, mer |
 | **Beispielsätze** | (Simon schlägt einen neuen Song vor) „Wie schnell? Nein, ernsthaft, wie schnell.“ · (eine Nachbarin bringt den kaputten Toaster) „Lass ihn da. Ich sag dir morgen, was er hatte.“ · (im Videocall, der Fehler ist gefunden) „Ich glaube, es ist nicht der Server. Ich glaube, es ist Montag.“ · (zu Nuka, die beim Spielen heult) „Ja, ich weiß. Zu tief gestimmt.“ |
 | **Schriftliche Nachrichten** | Lang, mit Absätzen und sauberer Zeichensetzung, selten ein Emoji. Er antwortet spät, aber gründlich, und beantwortet jede Frage einzeln. |
 
