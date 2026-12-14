@@ -51,6 +51,8 @@ Einzelhof im Südsüdwesten, Christbaumhof
   - [[Themenband_Weihnachten_und_Advent#4 · Die Stände]]
   - [[Themenband_Weihnachten_und_Advent#Der Weihnachtsmarkt am Ring]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
+- [[Vollprofil_Cilian_MacPherson]]
+  - [[Vollprofil_Cilian_MacPherson#X · Lieblingsorte und Hobbys]]
 - [[Vollprofil_Rhiannon_MacPherson]]
   - [[Vollprofil_Rhiannon_MacPherson#X · Lieblingsorte und Hobbys]]
 - [[Zahlenregister]]

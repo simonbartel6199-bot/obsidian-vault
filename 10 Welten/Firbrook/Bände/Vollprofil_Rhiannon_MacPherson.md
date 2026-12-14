@@ -91,7 +91,7 @@
 
 **Großmutter: Nuala MacPherson (84).** Alisons Mutter; spinnt die Wolle der Schafe, strickt daraus, was die Familie im Winter trägt, und ist in der Käserei immer noch schneller als alle anderen.
 
-**Bruder: Cilian MacPherson (26),** Landwirt. Gut zwei Jahre älter als Rhiannon, lebt und arbeitet ebenfalls auf dem Hof.
+**Bruder: Cilian MacPherson (26),** Landwirt (Vollprofil). Gut zwei Jahre älter als Rhiannon, lebt und arbeitet ebenfalls auf dem Hof.
 
 **Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern im Altenteil. Dass Rhiannon den Hof einmal übernimmt, ist in der Familie ausgesprochen.
 

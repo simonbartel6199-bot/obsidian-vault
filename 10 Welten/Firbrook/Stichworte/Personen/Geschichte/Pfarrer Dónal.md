@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1412 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Gartenfeld", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord", "Vollprofil_Rhiannon_MacPherson"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Gartenfeld", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord", "Vollprofil_Cilian_MacPherson", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Dónal
@@ -27,7 +27,7 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht.
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt
 - Kirche St. Dónal
-- … weitere 8 Stellen in den Fundstellen
+- … weitere 12 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Unterstadt]] · [[Nerys Bowen]]
@@ -50,5 +50,8 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - [[Viertelband_Nord#1378–1412 · Die Kirche der Unterstadt]]
 - [[Viertelband_Nord#Die Straßen]]
 - [[Viertelband_Nord#Der Zinnenturm der Kirche]]
+- [[Vollprofil_Cilian_MacPherson#V · Herkunft und Familie]]
+- [[Vollprofil_Cilian_MacPherson#XI · Essen und Ernährung]]
+- [[Vollprofil_Cilian_MacPherson#XV · Eigenheiten auf einen Blick]]
 - [[Vollprofil_Rhiannon_MacPherson#V · Herkunft und Familie]]
 - [[Vollprofil_Rhiannon_MacPherson#XI · Essen und Ernährung]]

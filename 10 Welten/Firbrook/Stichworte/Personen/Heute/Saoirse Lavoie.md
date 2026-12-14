@@ -7,7 +7,7 @@ aliases: ["FB-P-01559"]
 alter: 25
 viertel: []
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Vollprofil_Cilian_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Saoirse Lavoie
@@ -19,9 +19,14 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine
+- Gesellin in der Werkstatt von Wade Coombs in Glenhaven
+- Die beiden haben 2021 zusammen dort angefangen und dreieinhalb, bei ihm drei Jahre lang dieselben Traktoren auseinandergenommen
+- Seitdem rufen sie sich gegenseitig an, wenn einer an einer Maschine nicht weiterkommt: sie ihn bei alter Hydraulik, er sie bei neuer Elektronik
+- Wenn Teile fehlen, findet sie sie; wenn eine Maschine auf dem Hof liegen bleibt, kommt sie mit dem Werkstattwagen
 
 ## Verbunden mit
 - [[Wade Coombs]] · [[Cilian MacPherson]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Vollprofil_Cilian_MacPherson#VII · Freunde]]

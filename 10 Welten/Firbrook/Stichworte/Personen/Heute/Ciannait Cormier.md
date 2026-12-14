@@ -7,7 +7,7 @@ aliases: ["FB-P-01558"]
 alter: 29
 viertel: []
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Vollprofil_Cilian_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ciannait Cormier
@@ -19,9 +19,14 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet
+- Brauerin, sitzt in der Band am Schlagzeug
+- Sie hält den Takt, er den Bass, und nach den Proben bleiben die beiden oft als Letzte, weil noch ein Kabel wackelt oder ein Ständer klemmt und Cilian das nicht so lassen kann
+- Sie ist die, mit der er über Musik redet, über Blues und Country und über alles, was sie im Proberaum hören, wenn die anderen gegangen sind
+- Wenn sie ein neues Bier angesetzt hat, bringt sie ihm die erste Flasche auf den Hof
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Vollprofil_Cilian_MacPherson#VII · Freunde]]

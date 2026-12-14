@@ -1,13 +1,13 @@
 ---
 typ: kleiderschrank
-figur: "(offen)"
+figur: FB-P-01556
 welt: "[[Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
 ---
-# Kleiderschrank Rhiannons Bruder
+# Kleiderschrank Cilian MacPherson
 
-**Figur:** Rhiannons Bruder, Vorname folgt mit seinem Profil · Schwester: [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]]
+**Figur:** Cilian MacPherson (FB-P-01556) · [[Vollprofil_Cilian_MacPherson|Vollprofil]]
 
 **Stilbeschreibung & Farbpalette**
 

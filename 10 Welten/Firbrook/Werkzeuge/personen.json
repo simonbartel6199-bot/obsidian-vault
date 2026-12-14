@@ -36792,6 +36792,34 @@
   "art": "zelle"
  },
  {
+  "name": "Ciannait Cormier",
+  "alter": 29,
+  "rolle": "",
+  "text": "Brauerin, sitzt in der Band am Schlagzeug. Sie hält den Takt, er den Bass, und nach den Proben bleiben die beiden oft als Letzte, weil noch ein Kabel wackelt oder ein Ständer klemmt und Cilian das nicht so lassen kann. Sie ist die, mit der er über Musik redet, über Blues und Country und über alles, was sie im Proberaum hören, wenn die anderen gegangen sind. Wenn sie ein neues Bier angesetzt hat, bringt sie ihm die erste Flasche auf den Hof.",
+  "band": "Vollprofil_Cilian_MacPherson",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Cilian MacPherson",
+   "VII · Freunde"
+  ],
+  "zeile": 97,
+  "art": "prosa"
+ },
+ {
+  "name": "Saoirse Lavoie",
+  "alter": 25,
+  "rolle": "",
+  "text": "Gesellin in der Werkstatt von Wade Coombs in Glenhaven. Die beiden haben 2021 zusammen dort angefangen und dreieinhalb, bei ihm drei Jahre lang dieselben Traktoren auseinandergenommen. Seitdem rufen sie sich gegenseitig an, wenn einer an einer Maschine nicht weiterkommt: sie ihn bei alter Hydraulik, er sie bei neuer Elektronik. Wenn Teile fehlen, findet sie sie; wenn eine Maschine auf dem Hof liegen bleibt, kommt sie mit dem Werkstattwagen.",
+  "band": "Vollprofil_Cilian_MacPherson",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Cilian MacPherson",
+   "VII · Freunde"
+  ],
+  "zeile": 99,
+  "art": "prosa"
+ },
+ {
   "name": "Ivi Janssens",
   "alter": 23,
   "rolle": "",
