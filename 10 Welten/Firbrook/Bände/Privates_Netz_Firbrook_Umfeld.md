@@ -56,7 +56,7 @@
 |---|---|
 | **Familie** | |
 | Esme ↔ Gérald und Isabel Bartel | Großeltern im Pflegeheim; jeden Samstag nach Ladenschluss ein kleiner Strauß, die Großmutter stellt ihn in den Gemeinschaftsraum |
-| Esme ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel |
+| Esme ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel; von ihm die Ansage, dass man fertig macht, was man anfängt |
 | Esme ↔ Monique Bartel (54) | Mutter; sonntagabends fährt Esme meist mit Simon im Volvo zu den Eltern |
 | **Partnerin** | |
 | Esme ↔ Frédérique MacRae (25) | Tätowiererin; hat ihr 2023 das erste Tattoo gestochen; mit ihr geht es seit Jahren hin und her |
