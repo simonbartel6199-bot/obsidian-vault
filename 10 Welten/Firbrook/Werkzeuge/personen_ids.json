@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1547,
+ "naechste": 1550,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15481,6 +15481,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Boutique Maëlle; Untertorstraße und Salzstraße"
+  },
+  {
+   "id": "FB-P-01547",
+   "seit": "2026-12-14",
+   "name": "Maxime Thibodeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maxime Thibodeau.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Koch im Café; Anger"
+  },
+  {
+   "id": "FB-P-01548",
+   "seit": "2026-12-14",
+   "name": "Christophe Thibodeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Christophe Thibodeau.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Uhrmacher; Uhrmacherwerkstatt; Gassen"
+  },
+  {
+   "id": "FB-P-01549",
+   "seit": "2026-12-14",
+   "name": "Véronique Thibodeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Véronique Thibodeau.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kriminalhauptkommissarin; Kriminalhauptkommissarin, Eigentumsdelikte; Gassen"
   }
  ],
  "weltjahr": 2026,

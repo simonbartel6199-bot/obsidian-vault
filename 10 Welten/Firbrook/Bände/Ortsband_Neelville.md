@@ -157,6 +157,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 | evangelische Pfarrkirche | Anger (GF DV-02) | Pfarrerin Ylva Rousseau (41) |
 | Kita | Néelring, nördlich des Matugenaplatzes an der Ecke zur Burggasse | Jonna Garnier (37) |
 | Café und Restaurant mit Gastgarten | Anger (GF DV-05) | Mireille Vidal (60) |
+| Uhrmacherwerkstatt | Anger | Christophe Thibodeau (56) |
 | Sportplatz des SV Neelville mit Vereinsheim und Trattoria Marchetti | am Ende der Rabengasse | SV: Brice Fleury (55); Trattoria: Enrico Marchetti (52) |
 | Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst | an zwei der fünf Bauernhöfe (GF DV-01) | Marit Ek (48), Florent Masson (41) |
 | Tankstelle mit Ladesäulen und kleinem Laden für den täglichen Bedarf | an der Bundesstraße östlich des Dorfs | Ben Zin |
@@ -183,6 +184,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Dorfplatz aus aufs
 | Bauwerk oder Betrieb | Adresse |
 |---|---|
 | Rathaus (DV-03) | Matugenaplatz 5 |
+| Uhrmacherwerkstatt Thibodeau | Matugenaplatz 3 |
 | Café und Restaurant (DV-05) | Matugenaplatz 8 |
 | Sportplatz mit Vereinsheim | Rabengasse 24 |
 | Kirche (DV-02) | Matugenaplatz 12 |
@@ -255,7 +257,7 @@ Der Dampfzug bringt im Sommer sonntags und im Advent an allen Wochenenden Ausfl�
 
 ### Im Dorf selbst
 
-Das Café und Restaurant am Anger, das Rathaus, die Kirche, die Kita und die Tankstelle von Ben Zin an der Bundesstraße mit Ladesäulen und kleinem Laden. Dazu Handwerk für die Höfe: eine Zimmerei, die die Blockbau-Obergeschosse pflegt, eine Lüftlmalerin, die die Wandmalereien erneuert, und ein Hufschmied. Die Blaskapelle unter Dirk Tator ist noch jung und spielt bei jedem Fest auf dem Anger.
+Das Café und Restaurant am Anger, das Rathaus, die Kirche, die Kita und die Tankstelle von Ben Zin an der Bundesstraße mit Ladesäulen und kleinem Laden. Dazu Handwerk für die Höfe: eine Zimmerei, die die Blockbau-Obergeschosse pflegt, eine Lüftlmalerin, die die Wandmalereien erneuert, ein Hufschmied und ein Uhrmacher, der die Standuhren der alten Häuser in Gang hält. Die Blaskapelle unter Dirk Tator ist noch jung und spielt bei jedem Fest auf dem Anger.
 
 **Was das bedeutet.** Neelville lebt zuerst von seinen Höfen, dann von der Stadt und an den Wochenenden von den Gästen. Weil die Höfe das meiste selbst erzeugen, ist das Dorf weniger von der Stadt abhängig als die anderen beiden.
 
@@ -273,6 +275,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Anger | Arvid Holm (78), Bewohner am Anger |
 | Anger | Amaury Fitz-Néel (63), Bewohner des größten Hauses am Anger |
 | Anger | Émile Fournier (20), Kellner im Café |
+| Anger | Maxime Thibodeau (24), Koch im Café |
 | Anger | Idun Paulsen (9), Schülerin |
 | Anger | Solveig Iversen (69), Witwe |
 | Anger | Laure Marchand (39), Busfahrerin |
@@ -288,6 +291,8 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Tjorben Wiese (10), Schüler |
 | Gassen | Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium |
 | Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |
+| Gassen | Christophe Thibodeau (56), Uhrmacher mit Werkstatt am Anger |
+| Gassen | Véronique Thibodeau (54), Kriminalhauptkommissarin |
 | Gassen | Brice Fleury (55), Landmaschinenmechaniker, Vorsitzender des SV Neelville |
 | Gassen | Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker, Fahrer der Formelserie |
 | Anger | Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville |

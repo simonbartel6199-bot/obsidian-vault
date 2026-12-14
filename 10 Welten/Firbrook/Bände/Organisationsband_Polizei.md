@@ -278,6 +278,7 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 | Arthur Palmieri | Kriminalpolizei | Kriminalhauptkommissar, Spurensicherung | Kapitel 6 |
 | Tiphaine McFarlane | Kriminalpolizei | Kriminaloberkommissarin, Betrug und Internet | Kapitel 6 |
 | Edwige Lougher | Kriminalpolizei | Kriminalhauptkommissarin, Gewalt und Todesermittlungen | Kapitel 6 |
+| Véronique Thibodeau | Kriminalpolizei | Kriminalhauptkommissarin, Eigentumsdelikte | Kapitel 6, Buch der Menschen der Dörfer |
 | Johannes Doucet | Verkehrspolizei | Leiter | Kapitel 3 |
 | Iker Evans | Verkehrspolizei | Polizeioberkommissar, Motorrad | Kapitel 6 |
 | Virginie Lévesque | Verkehrspolizei | Polizeihauptkommissarin, Unfallaufnahme | Kapitel 6 |
@@ -313,6 +314,8 @@ Die Streifenwagen fahren im Winter mit Winterreifen und haben Schneeketten an Bo
 **Tiphaine McFarlane (35), Kriminaloberkommissarin, Betrug und Internet** — die einzige in der Kriminalpolizei, die mit dem Computer schneller ist als mit dem Telefon. Bekommt im Advent die meisten Anzeigen des Jahres, falsche Ferienwohnungen und Pakete, die nie ankommen, und arbeitet sie vor Weihnachten ab, so gut es geht. Spielt in einer Band in der Unterstadt Bass und schreibt die Setlist auf die Rückseite alter Vernehmungsbögen.
 
 **Edwige Lougher (43), Kriminalhauptkommissarin, Gewalt und Todesermittlungen** — übernimmt die Fälle, über die im Tal niemand gern spricht, und die Gespräche mit den Angehörigen gleich mit. Hat Josiane McInnes zugesagt, die Akte zur Rennstrecke weiterzulesen, wenn diese einmal geht. Wandert jeden Sonntag allein auf eine der Hütten im Gebirge und spricht dort mit niemandem über die Arbeit.
+
+**Véronique Thibodeau (54), Kriminalhauptkommissarin, Eigentumsdelikte** — bearbeitet alles von Einbruch bis Fahrraddiebstahl und pendelt jeden Morgen aus Neelville. Fragt lieber einmal zu viel nach als einmal zu wenig und lässt sich von keiner Geschichte beeindrucken, die sie nicht nachprüfen konnte.
 
 ### Verkehrspolizei
 

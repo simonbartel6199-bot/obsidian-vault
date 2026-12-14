@@ -28,7 +28,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 ## Verbunden mit
 - [[Polizeiinspektion (Unterstadt)]] · [[Unterstadt]] · [[Stadtverwaltung Firbrook]] · [[Clermont Mostyn]] · [[Ategnatastraße]] · [[Tag der offenen Tür der Polizeiinspektion]] · [[Laternentag]] · [[Weihnachtsfeier der Polizeiinspektion]] · [[Talvan Skene]] · [[Vaughan Davis]] · [[Murdo]] · [[Aymeric]]
 
-## Personen (34)
+## Personen (35)
 - [[Kirrily Boyd]] (46) · Dienstgruppenleiterin E
 - [[Vicky Brady]] (58) · Angestellte, Personal
 - [[Uta Brandt]] (59) · Verwaltungsangestellte in der Polizeiinspektion
@@ -62,6 +62,7 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
 - [[Jérôme Plante]] (56) · Bezirksbeamter für die Altstadt
 - [[Kate Probert]] (40) · Dienstgruppenleiterin C
 - [[Lucas Simard]] (19) · Ordner
+- [[Véronique Thibodeau]] (54) · Kriminalhauptkommissarin, Eigentumsdelikte
 - [[Maximilien Wynn]] (47) · Polizeihauptkommissar, Technik und Funk
 
 ## Fundstellen

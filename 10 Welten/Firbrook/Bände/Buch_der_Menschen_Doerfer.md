@@ -152,6 +152,8 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 **Émile Fournier (20), Kellner im Café** — studiert in der Stadt und bedient an den Wochenenden, wenn der Dampfzug kommt. Kann die Geschichte jeder Wandmalerei am Anger erzählen und tut es für ein Trinkgeld.
 
+**Maxime Thibodeau (24), Koch im Café** — kocht bei Mireille Vidal und sonntags für die ganze Familie. Gelassener als seine Schwester Maëlle Thibodeau (Vollprofil), lacht viel und ist der Erste, dem sie nach einem schlechten Rennen schreibt.
+
 **Idun Paulsen (9), Schülerin** — fährt mit der RB zur Grundschule in die Stadt und winkt jedem Dampfzug, der am Haltepunkt einfährt. Hat sich vorgenommen, beim Burgfest einmal das Pferd von Torin Lambert zu reiten.
 
 **Solveig Iversen (69), Witwe** — wohnt im Haus mit der Sonnenuhr am Anger und hat die meisten Geranien im Dorf, in jedem Kasten an jedem Balkon. Hält den Schlüssel zum Gedenkstein am Kirchhof und legt dort jeden Winter einen Tannenzweig ab.
@@ -194,6 +196,10 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 **Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse. Spielt Trompete in der Blaskapelle von Dirk Tator.
 
 **Benoît Lévesque (54), Leiter der Diakoniestation im Tal** → Themenband Gesundheitsversorgung, Kapitel 6.
+
+**Christophe Thibodeau (56), Uhrmacher** — hat eine kleine Werkstatt am Anger und repariert Taschenuhren, Wanduhren und die Standuhren der alten Häuser im Vorland. Steht bei fast jedem Rennen seiner Tochter Maëlle Thibodeau (Vollprofil) an der Strecke und schreibt die Rundenzeiten von Hand mit.
+
+**Véronique Thibodeau (54), Kriminalhauptkommissarin** — bei der Kriminalpolizei für Eigentumsdelikte zuständig, pendelt jeden Morgen in die Stadt. Ruhig, genau und nicht leicht zu beeindrucken; verheiratet mit Christophe Thibodeau, Mutter von Maëlle (Vollprofil) und Maxime.
 
 #### Leise Verbindungen
 
@@ -258,7 +264,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 ---
 
-**Verteilung Neelville.** Elf Benannte am Anger, sechzehn in den Gassen, siebzehn an den Höfen: 44; 20 Frauen und 24 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
+**Verteilung Neelville.** Zwölf Benannte am Anger, achtzehn in den Gassen, siebzehn an den Höfen: 47; 21 Frauen und 26 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Christophe, Véronique und Maxime Thibodeau, Eltern und Bruder von Maëlle Thibodeau (Vollprofil); Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
 
 
 ## Candlewick

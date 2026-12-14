@@ -740,6 +740,21 @@
   "art": "prosa"
  },
  {
+  "name": "Maxime Thibodeau",
+  "alter": 24,
+  "rolle": "Koch im Café",
+  "text": "kocht bei Mireille Vidal und sonntags für die ganze Familie. Gelassener als seine Schwester Maëlle Thibodeau (Vollprofil), lacht viel und ist der Erste, dem sie nach einem schlechten Rennen schreibt.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Anger",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Anger"
+  ],
+  "zeile": 155,
+  "art": "prosa"
+ },
+ {
   "name": "Idun Paulsen",
   "alter": 9,
   "rolle": "Schülerin",
@@ -751,7 +766,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 155,
+  "zeile": 157,
   "art": "prosa"
  },
  {
@@ -766,7 +781,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 157,
+  "zeile": 159,
   "art": "prosa"
  },
  {
@@ -781,7 +796,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 159,
+  "zeile": 161,
   "art": "prosa"
  },
  {
@@ -796,7 +811,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 161,
+  "zeile": 163,
   "art": "prosa"
  },
  {
@@ -812,7 +827,7 @@
    "Anger",
    "Leise Verbindungen"
   ],
-  "zeile": 169,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -827,7 +842,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 176,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -842,7 +857,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 178,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -857,7 +872,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 180,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -872,7 +887,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 182,
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -887,7 +902,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 184,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -902,7 +917,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 186,
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -917,7 +932,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 188,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -932,7 +947,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 190,
+  "zeile": 192,
   "art": "prosa"
  },
  {
@@ -947,7 +962,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 192,
+  "zeile": 194,
   "art": "prosa"
  },
  {
@@ -962,7 +977,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 194,
+  "zeile": 196,
   "art": "prosa"
  },
  {
@@ -977,7 +992,37 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 196,
+  "zeile": 198,
+  "art": "prosa"
+ },
+ {
+  "name": "Christophe Thibodeau",
+  "alter": 56,
+  "rolle": "Uhrmacher",
+  "text": "hat eine kleine Werkstatt am Anger und repariert Taschenuhren, Wanduhren und die Standuhren der alten Häuser im Vorland. Steht bei fast jedem Rennen seiner Tochter Maëlle Thibodeau (Vollprofil) an der Strecke und schreibt die Rundenzeiten von Hand mit.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Gassen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen"
+  ],
+  "zeile": 200,
+  "art": "prosa"
+ },
+ {
+  "name": "Véronique Thibodeau",
+  "alter": 54,
+  "rolle": "Kriminalhauptkommissarin",
+  "text": "bei der Kriminalpolizei für Eigentumsdelikte zuständig, pendelt jeden Morgen in die Stadt. Ruhig, genau und nicht leicht zu beeindrucken; verheiratet mit Christophe Thibodeau, Mutter von Maëlle (Vollprofil) und Maxime.",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Gassen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen"
+  ],
+  "zeile": 202,
   "art": "prosa"
  },
  {
@@ -993,7 +1038,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 204,
+  "zeile": 210,
   "art": "prosa"
  },
  {
@@ -1009,7 +1054,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 206,
+  "zeile": 212,
   "art": "prosa"
  },
  {
@@ -1025,7 +1070,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 208,
+  "zeile": 214,
   "art": "prosa"
  },
  {
@@ -1041,7 +1086,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 210,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -1057,7 +1102,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 212,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -1072,7 +1117,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 219,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -1087,7 +1132,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 221,
+  "zeile": 227,
   "art": "prosa"
  },
  {
@@ -1102,7 +1147,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 223,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -1117,7 +1162,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 225,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -1132,7 +1177,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 227,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -1147,7 +1192,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 229,
+  "zeile": 235,
   "art": "prosa"
  },
  {
@@ -1162,7 +1207,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 231,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -1177,7 +1222,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 233,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -1192,7 +1237,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 235,
+  "zeile": 241,
   "art": "prosa"
  },
  {
@@ -1207,7 +1252,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 237,
+  "zeile": 243,
   "art": "prosa"
  },
  {
@@ -1222,7 +1267,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 239,
+  "zeile": 245,
   "art": "prosa"
  },
  {
@@ -1237,7 +1282,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 241,
+  "zeile": 247,
   "art": "prosa"
  },
  {
@@ -1252,7 +1297,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 243,
+  "zeile": 249,
   "art": "prosa"
  },
  {
@@ -1267,7 +1312,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 245,
+  "zeile": 251,
   "art": "prosa"
  },
  {
@@ -1282,7 +1327,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 247,
+  "zeile": 253,
   "art": "prosa"
  },
  {
@@ -1297,7 +1342,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 249,
+  "zeile": 255,
   "art": "prosa"
  },
  {
@@ -1312,7 +1357,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 251,
+  "zeile": 257,
   "art": "prosa"
  },
  {
@@ -1327,7 +1372,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 272,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1342,7 +1387,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 274,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -1357,7 +1402,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 276,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -1372,7 +1417,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 278,
+  "zeile": 284,
   "art": "prosa"
  },
  {
@@ -1387,7 +1432,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 280,
+  "zeile": 286,
   "art": "prosa"
  },
  {
@@ -1402,7 +1447,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 282,
+  "zeile": 288,
   "art": "prosa"
  },
  {
@@ -1417,7 +1462,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 284,
+  "zeile": 290,
   "art": "prosa"
  },
  {
@@ -1432,7 +1477,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 286,
+  "zeile": 292,
   "art": "prosa"
  },
  {
@@ -1447,7 +1492,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 288,
+  "zeile": 294,
   "art": "prosa"
  },
  {
@@ -1462,7 +1507,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 290,
+  "zeile": 296,
   "art": "prosa"
  },
  {
@@ -1478,7 +1523,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 298,
+  "zeile": 304,
   "art": "prosa"
  },
  {
@@ -1493,7 +1538,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 305,
+  "zeile": 311,
   "art": "prosa"
  },
  {
@@ -1508,7 +1553,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 307,
+  "zeile": 313,
   "art": "prosa"
  },
  {
@@ -1523,7 +1568,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 309,
+  "zeile": 315,
   "art": "prosa"
  },
  {
@@ -1538,7 +1583,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 311,
+  "zeile": 317,
   "art": "prosa"
  },
  {
@@ -1553,7 +1598,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 313,
+  "zeile": 319,
   "art": "prosa"
  },
  {
@@ -1568,7 +1613,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 315,
+  "zeile": 321,
   "art": "prosa"
  },
  {
@@ -1583,7 +1628,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 317,
+  "zeile": 323,
   "art": "prosa"
  },
  {
@@ -1598,7 +1643,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 319,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -1613,7 +1658,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 321,
+  "zeile": 327,
   "art": "prosa"
  },
  {
@@ -1628,7 +1673,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 323,
+  "zeile": 329,
   "art": "prosa"
  },
  {
@@ -1643,7 +1688,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 325,
+  "zeile": 331,
   "art": "prosa"
  },
  {
@@ -1659,7 +1704,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 333,
+  "zeile": 339,
   "art": "prosa"
  },
  {
@@ -1675,7 +1720,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 335,
+  "zeile": 341,
   "art": "prosa"
  },
  {
@@ -1690,7 +1735,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 342,
+  "zeile": 348,
   "art": "prosa"
  },
  {
@@ -1705,7 +1750,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 344,
+  "zeile": 350,
   "art": "prosa"
  },
  {
@@ -1720,7 +1765,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 346,
+  "zeile": 352,
   "art": "prosa"
  },
  {
@@ -1734,7 +1779,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 360,
+  "zeile": 366,
   "art": "prosa"
  },
  {
@@ -1748,7 +1793,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 362,
+  "zeile": 368,
   "art": "prosa"
  },
  {
@@ -1762,7 +1807,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 364,
+  "zeile": 370,
   "art": "prosa"
  },
  {
@@ -1776,7 +1821,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 366,
+  "zeile": 372,
   "art": "prosa"
  },
  {
@@ -1790,7 +1835,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 368,
+  "zeile": 374,
   "art": "prosa"
  },
  {
@@ -1804,7 +1849,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 370,
+  "zeile": 376,
   "art": "prosa"
  },
  {
@@ -13033,7 +13078,7 @@
    "6 · Personal",
    "Wach- und Streifendienst"
   ],
-  "zeile": 295,
+  "zeile": 296,
   "art": "prosa"
  },
  {
@@ -13048,7 +13093,7 @@
    "6 · Personal",
    "Wach- und Streifendienst"
   ],
-  "zeile": 297,
+  "zeile": 298,
   "art": "prosa"
  },
  {
@@ -13063,7 +13108,7 @@
    "6 · Personal",
    "Wach- und Streifendienst"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "prosa"
  },
  {
@@ -13078,7 +13123,7 @@
    "6 · Personal",
    "Bezirksdienst"
   ],
-  "zeile": 303,
+  "zeile": 304,
   "art": "prosa"
  },
  {
@@ -13093,7 +13138,7 @@
    "6 · Personal",
    "Bezirksdienst"
   ],
-  "zeile": 305,
+  "zeile": 306,
   "art": "prosa"
  },
  {
@@ -13108,7 +13153,7 @@
    "6 · Personal",
    "Bezirksdienst"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "prosa"
  },
  {
@@ -13123,7 +13168,7 @@
    "6 · Personal",
    "Kriminalpolizei"
   ],
-  "zeile": 311,
+  "zeile": 312,
   "art": "prosa"
  },
  {
@@ -13138,7 +13183,7 @@
    "6 · Personal",
    "Kriminalpolizei"
   ],
-  "zeile": 313,
+  "zeile": 314,
   "art": "prosa"
  },
  {
@@ -13153,7 +13198,22 @@
    "6 · Personal",
    "Kriminalpolizei"
   ],
-  "zeile": 315,
+  "zeile": 316,
+  "art": "prosa"
+ },
+ {
+  "name": "Véronique Thibodeau",
+  "alter": 54,
+  "rolle": "Kriminalhauptkommissarin, Eigentumsdelikte",
+  "text": "bearbeitet alles von Einbruch bis Fahrraddiebstahl und pendelt jeden Morgen aus Neelville. Fragt lieber einmal zu viel nach als einmal zu wenig und lässt sich von keiner Geschichte beeindrucken, die sie nicht nachprüfen konnte.",
+  "band": "Organisationsband_Polizei",
+  "abschnitt": "Kriminalpolizei",
+  "kopf": [
+   "Organisationsband Polizeiinspektion Firbrook",
+   "6 · Personal",
+   "Kriminalpolizei"
+  ],
+  "zeile": 318,
   "art": "prosa"
  },
  {
@@ -13168,7 +13228,7 @@
    "6 · Personal",
    "Verkehrspolizei"
   ],
-  "zeile": 319,
+  "zeile": 322,
   "art": "prosa"
  },
  {
@@ -13183,7 +13243,7 @@
    "6 · Personal",
    "Verkehrspolizei"
   ],
-  "zeile": 321,
+  "zeile": 324,
   "art": "prosa"
  },
  {
@@ -13198,7 +13258,7 @@
    "6 · Personal",
    "Verkehrspolizei"
   ],
-  "zeile": 323,
+  "zeile": 326,
   "art": "prosa"
  },
  {
@@ -13213,7 +13273,7 @@
    "6 · Personal",
    "Führungsgruppe"
   ],
-  "zeile": 327,
+  "zeile": 330,
   "art": "prosa"
  },
  {
@@ -13228,7 +13288,7 @@
    "6 · Personal",
    "Führungsgruppe"
   ],
-  "zeile": 329,
+  "zeile": 332,
   "art": "prosa"
  },
  {
@@ -13243,7 +13303,7 @@
    "6 · Personal",
    "Führungsgruppe"
   ],
-  "zeile": 331,
+  "zeile": 334,
   "art": "prosa"
  },
  {
@@ -13258,7 +13318,7 @@
    "6 · Personal",
    "Verwaltung"
   ],
-  "zeile": 335,
+  "zeile": 338,
   "art": "prosa"
  },
  {
@@ -13273,7 +13333,7 @@
    "6 · Personal",
    "Verwaltung"
   ],
-  "zeile": 337,
+  "zeile": 340,
   "art": "prosa"
  },
  {
@@ -13288,7 +13348,7 @@
    "6 · Personal",
    "Verwaltung"
   ],
-  "zeile": 339,
+  "zeile": 342,
   "art": "prosa"
  },
  {
@@ -13303,7 +13363,7 @@
    "8 · Nachwuchs",
    "Die Jungen"
   ],
-  "zeile": 406,
+  "zeile": 409,
   "art": "prosa"
  },
  {
@@ -17319,6 +17379,21 @@
   "art": "zelle"
  },
  {
+  "name": "Christophe Thibodeau",
+  "alter": 56,
+  "rolle": "Uhrmacherwerkstatt",
+  "text": "Anger",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "Was das Dorf selbst hat",
+  "kopf": [
+   "Ortsband Neelville",
+   "4 · Infrastruktur und Versorgung",
+   "Was das Dorf selbst hat"
+  ],
+  "zeile": 160,
+  "art": "zelle"
+ },
+ {
   "name": "Marit Ek",
   "alter": 48,
   "rolle": "Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst",
@@ -17330,7 +17405,7 @@
    "4 · Infrastruktur und Versorgung",
    "Was das Dorf selbst hat"
   ],
-  "zeile": 161,
+  "zeile": 162,
   "art": "zelle"
  },
  {
@@ -17345,7 +17420,7 @@
    "4 · Infrastruktur und Versorgung",
    "Was das Dorf selbst hat"
   ],
-  "zeile": 161,
+  "zeile": 162,
   "art": "zelle"
  },
  {
@@ -17360,7 +17435,7 @@
    "5 · Gefahrenabwehr",
    "Die Dorfwehr"
   ],
-  "zeile": 206,
+  "zeile": 208,
   "art": "zelle"
  },
  {
@@ -17375,7 +17450,7 @@
    "5 · Gefahrenabwehr",
    "Die Dorfwehr"
   ],
-  "zeile": 206,
+  "zeile": 208,
   "art": "zelle"
  },
  {
@@ -17390,7 +17465,7 @@
    "5 · Gefahrenabwehr",
    "Die Dorfwehr"
   ],
-  "zeile": 206,
+  "zeile": 208,
   "art": "zelle"
  },
  {
@@ -17404,7 +17479,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 270,
+  "zeile": 272,
   "art": "zelle"
  },
  {
@@ -17418,7 +17493,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 271,
+  "zeile": 273,
   "art": "zelle"
  },
  {
@@ -17432,7 +17507,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 272,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -17446,7 +17521,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 273,
+  "zeile": 275,
   "art": "zelle"
  },
  {
@@ -17460,7 +17535,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 274,
+  "zeile": 276,
   "art": "zelle"
  },
  {
@@ -17474,7 +17549,21 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 275,
+  "zeile": 277,
+  "art": "zelle"
+ },
+ {
+  "name": "Maxime Thibodeau",
+  "alter": 24,
+  "rolle": "Anger",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 278,
   "art": "zelle"
  },
  {
@@ -17488,7 +17577,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 276,
+  "zeile": 279,
   "art": "zelle"
  },
  {
@@ -17502,7 +17591,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 277,
+  "zeile": 280,
   "art": "zelle"
  },
  {
@@ -17516,7 +17605,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 278,
+  "zeile": 281,
   "art": "zelle"
  },
  {
@@ -17530,7 +17619,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 279,
+  "zeile": 282,
   "art": "zelle"
  },
  {
@@ -17544,7 +17633,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 280,
+  "zeile": 283,
   "art": "zelle"
  },
  {
@@ -17558,7 +17647,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 281,
+  "zeile": 284,
   "art": "zelle"
  },
  {
@@ -17572,7 +17661,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 282,
+  "zeile": 285,
   "art": "zelle"
  },
  {
@@ -17586,7 +17675,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 283,
+  "zeile": 286,
   "art": "zelle"
  },
  {
@@ -17600,7 +17689,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 284,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -17614,7 +17703,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 285,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -17628,7 +17717,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -17642,7 +17731,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -17656,7 +17745,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -17670,7 +17759,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -17684,7 +17773,35 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 293,
+  "art": "zelle"
+ },
+ {
+  "name": "Christophe Thibodeau",
+  "alter": 56,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 294,
+  "art": "zelle"
+ },
+ {
+  "name": "Véronique Thibodeau",
+  "alter": 54,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 295,
   "art": "zelle"
  },
  {
@@ -17698,7 +17815,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 296,
   "art": "zelle"
  },
  {
@@ -17712,7 +17829,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 297,
   "art": "zelle"
  },
  {
@@ -17726,7 +17843,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 293,
+  "zeile": 298,
   "art": "zelle"
  },
  {
@@ -17740,7 +17857,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 294,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -17754,7 +17871,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 295,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -17768,7 +17885,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 296,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -17782,7 +17899,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 297,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -17796,7 +17913,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -17810,7 +17927,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -17824,7 +17941,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 305,
   "art": "zelle"
  },
  {
@@ -17838,7 +17955,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -17852,7 +17969,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -17866,7 +17983,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -17880,7 +17997,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -17894,7 +18011,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 305,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -17908,7 +18025,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 306,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -17922,7 +18039,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 307,
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -17936,7 +18053,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 308,
+  "zeile": 313,
   "art": "zelle"
  },
  {
@@ -17950,7 +18067,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 309,
+  "zeile": 314,
   "art": "zelle"
  },
  {
@@ -17964,7 +18081,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 310,
+  "zeile": 315,
   "art": "zelle"
  },
  {
@@ -17978,7 +18095,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 311,
+  "zeile": 316,
   "art": "zelle"
  },
  {
@@ -17992,7 +18109,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 312,
+  "zeile": 317,
   "art": "zelle"
  },
  {
@@ -18006,7 +18123,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 313,
+  "zeile": 318,
   "art": "zelle"
  },
  {
