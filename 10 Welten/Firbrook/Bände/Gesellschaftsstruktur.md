@@ -28,7 +28,7 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 | Glenhaven | 480 | | **44** |
 | Neelville | 560 | | **45** |
 | Candlewick | 100 | | **48** |
-| Einzelhöfe (MacPherson, Munro, Boudreau, Lindberg) | rund 20 | | **49** *(offen bis Hauptfiguren stehen)* |
+| Einzelhöfe (MacPherson, Munro, Boudreau, Lindberg) | rund 20 | | **49** |
 | **Tal** (Stadt + Ortsgemeinden + Einzelhöfe) | **39.360** | | |
 
 **Warum die Mediane so liegen:**
