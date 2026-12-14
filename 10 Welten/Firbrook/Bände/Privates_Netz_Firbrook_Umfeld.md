@@ -132,8 +132,10 @@
 | **Familie** | |
 | Rhiannon ↔ Alison MacPherson (58) | Mutter, Bäuerin; streiten gern und gründlich über Weideführung und Zucht |
 | Rhiannon ↔ Dónal MacPherson (60) | Vater, Landwirt; hat eingeheiratet und Alisons Namen angenommen |
-| Rhiannon ↔ Peadar MacPherson (86) | Großvater; Altenteil auf der Hofstelle |
+| Rhiannon ↔ Peadar MacPherson (86) | Großvater; Altenteil auf der Hofstelle; wenn sie auf dem Traktor headbangt, sieht er es immer |
 | Rhiannon ↔ Nuala MacPherson (84) | Großmutter; von ihr die gälischen Wörter |
+| **Frühere Beziehung** | |
+| Rhiannon – ein Junge aus ihrem Jahrgang *(ohne Namen)* | Beziehung in der Schulzeit; kurz nach dem Abitur auseinander, ohne Drama, weil er zum Studium aus dem Tal zog |
 | **Freunde** | |
 | Rhiannon ↔ Ariane Dufour (23) | Lokführerin, engste Freundin; die Einzige, die Rhiannon mit einem Satz zum Schweigen bringt; abends sitzen sie zusammen, mal auf dem Hof, mal bei Ariane in der Stadt |
 | Rhiannon ↔ Kyle Giguère (28) | Hirte; die beiden verbindet das Vieh; im Frühjahr nachts mit im Stall |
@@ -141,7 +143,6 @@
 | Rhiannon ↔ Frédérique MacRae (25) | hat ihr den Blumen-Sleeve und den Espressokocher gestochen |
 | Rhiannon ↔ Marga Rine | Feinkost am Kai; bezieht die Butter vom Hof |
 | Rhiannon → Iolo Asselin | Schäfer und Hundeführer; bei ihm hat der Hof die Hütehunde gekauft, Rhiannon hat bei ihm gelernt, mit ihnen zu arbeiten |
-| Rhiannon ↔ Éléonore Lecomte (26) | Freundin ihres Bruders, Hofladen *(Verhältnis offen)* |
 
 ## 8 · Cilian MacPherson
 
