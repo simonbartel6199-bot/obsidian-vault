@@ -94,7 +94,7 @@ Mehrere Klassen in einem Rennen.
 | 3 | Mercedes-AMG GT3 Evo | GT3 | Privatfahrerin, Stonehaven | Rita Stein (56) |
 | 4 | Audi R8 LMS GT3 Evo II | GT3 | Privatfahrerin, Halbrook | Klara Wolff (56) |
 | 8 | Porsche 911 GT3 R (992.2) | GT3 | Privatfahrer, Altenhafen | Neil Nicolas (50) |
-| 9 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Boutique-Besitzerin (siehe Vollprofil) |
+| 9 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Maëlle Thibodeau (siehe Vollprofil) |
 | 14 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Saga Dvořák (30) |
 | 15 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Edvin Petrow (40) |
 | 17 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Maïwenn Kumar (30) |

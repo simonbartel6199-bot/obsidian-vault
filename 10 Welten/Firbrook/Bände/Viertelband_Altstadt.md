@@ -315,6 +315,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 - **Bäckerei Hinrichs** gleich innen am Untertor; **Imke Hinrichs**, 47, backt mit Mehl vom Einzelhof. Ab 6 Uhr offen, nach der Frühschicht steht die Schlange bis auf den Gehweg, mittags ist das Brot oft aus.
 - **Kiosk am Untertor** mit Zeitungen, Tabak und Fahrkarten; früh auf, auch sonntags.
+- **Boutique Maëlle**; **Maëlle Thibodeau**, 28 (Vollprofil).
 - Läden in jedem Erdgeschoss: Kleidung, Schuhe, Haushalt, ein Optiker.
 
 ### Salzstraße
@@ -375,6 +376,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Sparkasse Firglen, Hauptstelle (ST-68) | Hauptplatz 10 |
 | Bäckerei Hinrichs | Untertorstraße 37 |
 | Kiosk am Untertor | Untertorstraße 35 |
+| Boutique Maëlle | Untertorstraße 18 |
 | Metzgerei Grant | Salzstraße 19 |
 | Gasthaus an der Salzbrücke | Salzstraße 2 |
 | Friseur Brandt | Diviciacosstraße 22 |

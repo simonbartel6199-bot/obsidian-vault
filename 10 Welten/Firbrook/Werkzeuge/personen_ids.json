@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1545,
+ "naechste": 1546,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15461,6 +15461,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Softwareentwickler; Blandovikastraße"
+  },
+  {
+   "id": "FB-P-01545",
+   "seit": "2026-12-14",
+   "name": "Maëlle Thibodeau",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Maëlle Thibodeau.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Boutique Maëlle; Fahrer; Fahrerin, Startnummer 9; Bunte Reihe"
   }
  ],
  "weltjahr": 2026,

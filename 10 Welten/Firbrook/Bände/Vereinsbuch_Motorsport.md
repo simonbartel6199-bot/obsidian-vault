@@ -167,11 +167,11 @@
 | **Klasse** | BMW M2 Cup |
 | **Startnummern** | 9 und 62 |
 | **Teamchefin** | Marcella Renault (58) |
-| **Fahrer** | Boutique-Besitzerin *(Name offen)*, Silvester Asselin (41) |
+| **Fahrer** | Maëlle Thibodeau (28), Silvester Asselin (41) |
 
 **Marcella Renault (58), Teamchefin** — Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club. Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst. Will einmal den Titel der Klasse ins Dorf holen.
 
-**Boutique-Besitzerin *(Name offen)*, Fahrerin, Startnummer 9** — siehe Vollprofil.
+**Maëlle Thibodeau (28), Fahrerin, Startnummer 9** — siehe Vollprofil.
 
 **Silvester Asselin (41), Fahrer, Startnummer 62** — Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte. Spielt im Winter Curling. Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken.
 
