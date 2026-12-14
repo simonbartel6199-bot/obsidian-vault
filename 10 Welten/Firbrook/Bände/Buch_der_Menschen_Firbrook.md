@@ -256,6 +256,8 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Ciara Hadley (29), Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde** — fährt beruflich RE und RB; an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr). Isst danach im Bahnhofsrestaurant immer dasselbe und behauptet, die Lok merke es, wenn sie etwas anderes bestellt.
 
+**Ariane Dufour (23), Lokführerin** — fährt den RE und die Regionalbahn durchs Tal und wohnt in einer Wohnung nahe am Bahnhof, damit sie zur Frühschicht nur über den Platz muss. Ist pünktlich, trocken und immer müde; seit der Grundschule mit Rhiannon MacPherson (Vollprofil) befreundet.
+
 **Wilf Greenwood (76), Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde** — sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr). Erklärt jedem Kind, das stehen bleibt, warum eine Dampflok nicht rückwärts fahren mag, und jedem Erwachsenen, warum die Elektrifizierung ein Fehler war.
 
 **Islay Sonntag (51), Pächter des Lichtspielhauses** — pachtet das Kino am Bahnhofsplatz seit 2014; ließ Fassade und Leuchtschild restaurieren und die Kinoorgel wieder spielbar machen. Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird (Themenband Kultur und Medien).
@@ -481,7 +483,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Zehn Benannte im Gewerbe an der Bahn, je elf am Bahnhof mit dem Konditor, an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 86, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 44 Frauen und 42 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Zehn Benannte im Gewerbe an der Bahn, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, je elf an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 87, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 45 Frauen und 42 Männer. Alter von 8 bis 76, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek

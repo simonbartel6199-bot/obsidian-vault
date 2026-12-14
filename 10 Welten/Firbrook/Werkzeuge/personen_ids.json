@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1555,
+ "naechste": 1556,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15560,6 +15560,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Altbäuerin"
+  },
+  {
+   "id": "FB-P-01555",
+   "seit": "2026-12-14",
+   "name": "Ariane Dufour",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ariane Dufour.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lokführerin"
   }
  ],
  "weltjahr": 2026,
