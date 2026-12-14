@@ -315,7 +315,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 - **Bäckerei Hinrichs** gleich innen am Untertor; **Imke Hinrichs**, 47, backt mit Mehl vom Einzelhof. Ab 6 Uhr offen, nach der Frühschicht steht die Schlange bis auf den Gehweg, mittags ist das Brot oft aus.
 - **Kiosk am Untertor** mit Zeitungen, Tabak und Fahrkarten; früh auf, auch sonntags.
-- **Boutique Maëlle**; **Maëlle Thibodeau**, 28 (Vollprofil).
+- **Boutique Maëlle**; **Maëlle Thibodeau**, 28 (Vollprofil); Angestellte **Léa Fortin**, 23.
 - Läden in jedem Erdgeschoss: Kleidung, Schuhe, Haushalt, ein Optiker.
 
 ### Salzstraße
@@ -528,6 +528,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Untertorstraße und Salzstraße | Victorine Monti (46), Museumsleiterin |
 | Untertorstraße und Salzstraße | Leonard Fink (60), Leiter der Stadtbibliothek |
 | Untertorstraße und Salzstraße | Sylvie Gagnon (67), Führerin im Museum im Roten Turm |
+| Untertorstraße und Salzstraße | Léa Fortin (23), Boutique Maëlle |
 | Untertorstraße und Salzstraße | Ariadne Chiasson (43), Wirtin |
 | Diviciacosstraße und Pilgerstraße | Lorenz Brandt (36), Friseur Brandt |
 | Diviciacosstraße und Pilgerstraße | Kurt C. Hose (61), Herrenausstatter |

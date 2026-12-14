@@ -82,6 +82,8 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 
 **Sylvie Gagnon (67), Führerin im Museum im Roten Turm** — ehrenamtlich, pensionierte Lehrerin. Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt.
 
+**Léa Fortin (23), Boutique Maëlle** — hat bei Maëlle Thibodeau (Vollprofil) Kauffrau im Einzelhandel gelernt und ist seit Sommer 2026 fest angestellt. Wohnt in einer kleinen Wohnung unter dem Dach an der Salzstraße und führt an den Rennwochenenden den Laden allein.
+
 *Kleine Geschäfte ohne eigene Personen: Optiker, Haushaltswaren, Kleidung und Schuhe an der Untertorstraße, eine Pension in einem Steinhaus an der Salzstraße.*
 
 **Ariadne Chiasson (43), Wirtin** — führt ein Gasthaus in der Altstadt und im Rat die Fraktion Tal und Gast. Hat im Gastraum schon abgestimmt, bevor sie die Stammgäste fragt.
@@ -236,7 +238,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek und der Fraktionsvorsitzenden von Tal und Gast dreizehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 75, davon 41 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast und der Angestellten der Boutique Maëlle vierzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 76, davon 42 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 

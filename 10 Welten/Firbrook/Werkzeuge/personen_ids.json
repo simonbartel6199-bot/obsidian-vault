@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1546,
+ "naechste": 1547,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15471,6 +15471,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Boutique Maëlle; Fahrer; Fahrerin, Startnummer 9; Bunte Reihe"
+  },
+  {
+   "id": "FB-P-01546",
+   "seit": "2026-12-14",
+   "name": "Léa Fortin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Léa Fortin.md",
+   "geburtsjahr": 2003,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Boutique Maëlle; Untertorstraße und Salzstraße"
   }
  ],
  "weltjahr": 2026,
