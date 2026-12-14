@@ -417,3 +417,9 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Heimspiel der Profis | Anlass: zu jedem Heimspiel der; wenn die Oma zu Hause am Radio sitzt | *(offen)* | *(offen)* | Vollprofil Esme Bartel | Anlass · Sport | Stellt zu jedem Heimspiel der Profis einen Mini-Strauß in Vereinsblau auf den Sitz der Großmutter neben sich, auch wenn die Oma zu Hause am Radio sitzt. |
+
+### Aus Vollprofil Maelle Thibodeau · 2026-12-14
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Cuprennen des Automobilclubs | Silvester | *(offen)* | *(offen)* | Vollprofil Maelle Thibodeau | Zeitangabe · Sport | Mit dem Abitur und dem Studium war das vorbei. 2023, im Jahr der Boutique, holte Marcella Renault sie zu Racing Neelville; seitdem fährt sie im Cuprennen des Automobilclubs Salzpas… |
