@@ -44,6 +44,7 @@
 | Simon → Dr. Valérie Côté | Praxisinhaberin, MVZ am Aubry-Ring; er ist ihr Notfallsanitäter, nachmittags mit ihr in der Rollenden Praxis |
 | Simon ↔ Kayleigh O'Brien | Empfang der Praxis; erinnert ihn an die Rückrufe, die er aufschiebt |
 | Simon → Ngaio Parata | er war ihr Praxisanleiter auf dem RTW der Malteser |
+| Simon ↔ Malteser Rettungsdienst | ehrenamtlich ein Tagdienst in der Woche auf dem RTW, meistens freitags von 7 bis 19 Uhr |
 | Simon ↔ die Hauptwache | Brandmeister und Gruppenführer der Freiwilligen Feuerwehr seit 2015 |
 | Simon ↔ die Band der Gemeinde | spielt in der Band der Freien evangelischen Gemeinde unter Florin Karlsson |
 | Simon ↔ Firglen Racing | fährt seit 2022 die 87 in der Tourenwagen-Clubserie am Glenhaven Ring |
