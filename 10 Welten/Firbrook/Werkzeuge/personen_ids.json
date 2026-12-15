@@ -730,9 +730,8 @@
    "geburtsjahr": null,
    "zeit": null,
    "rolle": "Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital d",
-   "status": "verwaist",
-   "seit": "2026-12-03",
-   "verwaist_seit": "2026-12-09"
+   "status": "aktiv",
+   "seit": "2026-12-03"
   },
   {
    "id": "FB-P-00074",
@@ -899,7 +898,7 @@
    "name": "Fürstin Elen",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Fürstin Elen.md",
    "geburtsjahr": null,
-   "zeit": "1632–1848 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1632–1632 (Jahreszahlen in den Fundstellen)",
    "rolle": "Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemeinden bleiben evangelisch",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -919,7 +918,7 @@
    "name": "Fürstin Rhiannon",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Fürstin Rhiannon.md",
    "geburtsjahr": null,
-   "zeit": "11–1730 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1290–1730 (Jahreszahlen in den Fundstellen)",
    "rolle": "Herrscht 1420–1470 aus eigenem Recht über das Tal, die erste große Frau der Stadt. Unter ihr wird die Burg zu dem, was s",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -13624,8 +13623,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Florent.md",
    "geburtsjahr": null,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital d"
+   "status": "verwaist",
+   "rolle": "Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster und die Kranken der Kommende dem Spital d",
+   "verwaist_seit": "2026-12-15"
   },
   {
    "id": "FB-P-01361",

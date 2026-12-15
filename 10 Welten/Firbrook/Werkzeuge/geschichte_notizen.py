@@ -27,11 +27,12 @@ LEBEND0={p['name'] for p in json.load(open(os.path.join(HIER,'personen.json'),en
 LEBEND=LEBEND0|{re.sub(TITEL,'',n) for n in LEBEND0}
 volle={n for n,_,_ in personen}|{s for _,_,ss in personen for s in ss if ' ' in s}|LEBEND0
 # Sätze aller Bände mit Abschnitt
-saetze=[]
+saetze=[]; TEXT={}
 ERZ=os.path.join(HIER,'..','Erzählgrundlagen')  # Erzählgrundlagen werden wie die Bände gelesen
 for fn,DD in sorted([(f,BAND) for f in os.listdir(BAND)]+([(f,ERZ) for f in os.listdir(ERZ)] if os.path.isdir(ERZ) else [])):
     if not fn.endswith('.md'): continue
     b=fn[:-3]; kopf=[None]*7
+    TEXT[b]=open(os.path.join(DD,fn),encoding='utf-8').read()
     for l in open(os.path.join(DD,fn),encoding='utf-8'):
         l=l.rstrip('\n'); m=re.match(r'^(#{1,6}) (.*)',l)
         if m:
@@ -45,6 +46,9 @@ for fn,DD in sorted([(f,BAND) for f in os.listdir(BAND)]+([(f,ERZ) for f in os.l
 JAHR=re.compile(r'(\d{1,2}\.\d{3}|\d{1,4})(?:–\d{1,4})? v\. Chr\.'          # 550 v. Chr., 2000 v. Chr.
                r'|\b(1\d{3}|20[0-2]\d)\b'                                    # 1000–2029
                r'|(?:\b(?:um|ca\.|im Jahr|seit|ab|bis|nach|vor|gegen|Winter|Sommer|Frühjahr|Herbst)\s+|\*\*|(?<=\| ))(\d{2,3})(?:–\d{2,4})?(?![\d.,]| ?(?:m|km|Jahre|Jahren|Mann|Männer|Leute|Schritt|Fuß|Stufen)\b)')
+# Vornamen, die in einem Band zu einer heutigen Person gehören (voller Name steht dort):
+# dort zählt der Vorname allein nicht als Nennung der historischen Person (z. B. Nuala, Dónal MacPherson).
+HEUTIG={b:{v.split()[0] for v in LEBEND0 if ' ' in v and re.search(r'(?<![\w-])'+re.escape(v)+r'(?![\w-])',tx)} for b,tx in TEXT.items()}
 def jahr_am_namen(t,such):
     """Jahreszahl der Fundstelle, die dem Namen am nächsten steht; v. Chr. negativ."""
     pos=[m.start() for s in such for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t)]
@@ -61,7 +65,7 @@ for name,alias,such in personen:
     treffer=[]
     for b,ab,t in saetze:
         for s in such:
-            if ' ' not in s and b in MODERN: continue
+            if ' ' not in s and (b in MODERN or s in HEUTIG.get(b,())): continue
             for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t):
                 rest=t[m.end():m.end()+40]; nach=re.match(r' ([A-ZÄÖÜÓ][\w’\'-]+(?: [A-ZÄÖÜ][\w’\'-]+)?)',rest)
                 if ' ' not in s and nach and any((s+' '+nach.group(1)).startswith(v) for v in volle if v!=name and not v.endswith(s)): continue
