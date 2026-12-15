@@ -31,8 +31,8 @@ w(f'<path d="M-10 {-RAND - NORD} L-6 30 L0 39" fill="none" stroke="{P["weg"]}" s
 # Hofstelle
 rect(0, -NORD, BW, BH + NORD, P["papier"], "Hofstelle 110 x 92 m, rund 1,0 ha (Entwurf)", sw=0.6, extra='stroke-dasharray="2 1"')
 w(f'<path d="M-8 -16 L{BW + 2} -16" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden (Entwurf) -->')
-rect(48, -11.5, 60, 10, P["holz"], "Gerätehalle 60 x 10 m, Holz auf Feldsteinsockel, nach Norden offen zum Feldweg, für Anhänger und Geräte (Entwurf)")
-w(f'<path d="M48 -11.5 L108 -11.5" stroke="{P["papier"]}" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Nordseite der Gerätehalle -->')
+rect(48, -11.5, 56, 10, P["holz"], "Gerätehalle 56 x 10 m, Holz auf Feldsteinsockel, nach Norden offen zum Feldweg, für Anhänger und Geräte (Entwurf)")
+w(f'<path d="M48 -11.5 L104 -11.5" stroke="{P["papier"]}" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Nordseite der Gerätehalle -->')
 rect(0, -NORD, 45, NORD, P["gruen"], "Wiese im Nordstreifen (Entwurf)", sw=0.1, extra='fill-opacity="0.25"')
 # Westteil an der Einfahrt: Wohnen, Laden, Obstgarten
 rect(0, 0, 45, 33, P["gruen"], "Obstgarten mit Bauerngarten 45 x 33 m, hinter den beiden Wohnhäusern", sw=0.2, extra='fill-opacity="0.55"')
@@ -51,13 +51,15 @@ rect(3, 56, 12, 2.5, P["weg"], "Zufahrt zum Carport vom Parkplatz (Entwurf)", sw
 rect(41.5, 45, 4, 10, P["holz"], "Unterstand für das Marktmobil 4 x 10 m beim Hofladen, mit Stromanschluss für die Kühlung (Entwurf)")
 # Ostteil: Wirtschaft um den Hofplatz
 rect(47, 25, 40, 30, P["weg"], "Hofplatz 40 x 30 m, Natursteinpflaster, Wendefläche für Lkw und Marktmobil", sw=0.2)
-for x, y, b, h, k in ((47, 20, 61, 5, "Fahrweg vor Scheune und Maschinenhalle, 5 m, an die Tore"),
+for x, y, b, h, k in ((47, 19, 63, 5, "Fahrweg vor Scheune und Maschinenhalle, 5 m, an die Tore und zur Durchfahrt"),
                       (87, 25, 9, 33, "Fahrweg an der Ostseite, 9 m, zum Schaf- und Ziegenstall, zum BHKW und zur Mistplatte"),
                       (47, 55, 50, 3, "Vorplatz am Laufstall, 3 m, an die Tore des Futtertischs"),
                       (96, 55, 3, 7, "Zufahrt zu Fermenter und Mistplatte")):
     w(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" fill="{P["weg"]}"/><!-- {k}, Natursteinpflaster -->')
 rect(48, 3, 30, 18, P["stein"], "Scheune 30 x 18 m, Feldstein, Heuboden und Werkstattecke")
-rect(80, 4, 28, 15, P["holz"], "Maschinenhalle 28 x 15 m, Holz auf Steinsockel, drei Tore zum Hof")
+rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, drei Tore zum Hof (Entwurf)")
+w(f'<rect x="104" y="-12" width="6" height="32" fill="{P["weg"]}"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz (Entwurf) -->')
+w(f'<path d="M104 -12 L110 -12" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg (Entwurf) -->')
 rect(97, 24, 11, 22, P["holz"], "Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten")
 rect(47, 58, 40, 20, P["holz"], "Laufstall für die Rinder 40 x 20 m, Winterstall, Futtertisch in der Mitte")
 rect(89, 62, 10, 15, P["bau"], "Mistplatte 10 x 15 m mit Mauer", extra='fill-opacity="0.55"')
@@ -65,10 +67,10 @@ kreis(104.5, 58, 5, P["acker"], "Fermenter der Biogasanlage, Ø 10 m")
 kreis(104.5, 71.5, 5, P["acker"], "Gärrestlager, Ø 10 m, abgedeckt")
 rect(89, 50, 8, 5, P["stein"], "BHKW-Häuschen der Biogasanlage 8 x 5 m, Nahwärme zu Käserei und beiden Wohnhäusern")
 # Beschriftung
-for x, y, s in ((63, 12.5, "Scheune"), (94, 12, "Maschinenhalle"), (33, 27, "Wohnhaus"), 
+for x, y, s in ((63, 12.5, "Scheune"), (92, 12, "Maschinenhalle"), (33, 27, "Wohnhaus"), 
                 (33.5, 50, "Hofladen"), (33.5, 53, "Käserei"), (13, 54, "Parkplatz"), (67, 68.5, "Laufstall Rinder"),
                 (102.5, 34, "Schafe"), (102.5, 37, "Ziegen"), (94, 70, "Mist"), (67, 41, "Hofplatz"),
-                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 73, "Wiese mit Linde"), (9, 62, "Carport"), (78, -6, "Gerätehalle"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
+                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 73, "Wiese mit Linde"), (9, 62, "Carport"), (76, -6, "Gerätehalle"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
     txt(x, y, s)
 for x, y, s in ((104.5, 58.6, "Fermenter"), (104.5, 72.1, "Gärrest"), (10, 27.6, "Wohnhaus 2")):
     txt(x, y, s, 1.7)

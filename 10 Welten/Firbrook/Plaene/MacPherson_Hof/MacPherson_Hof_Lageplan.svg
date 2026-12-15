@@ -3,8 +3,8 @@
 <path d="M-10 -26 L-6 30 L0 39" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg, Feldweg 4 m, rund 1,8 km nach Nordwesten -->
 <rect x="0" y="-12" width="110" height="92" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6" stroke-dasharray="2 1"/><!-- Hofstelle 110 x 92 m, rund 1,0 ha (Entwurf) -->
 <path d="M-8 -16 L112 -16" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden (Entwurf) -->
-<rect x="48" y="-11.5" width="60" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle 60 x 10 m, Holz auf Feldsteinsockel, nach Norden offen zum Feldweg, für Anhänger und Geräte (Entwurf) -->
-<path d="M48 -11.5 L108 -11.5" stroke="#f4f1ea" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Nordseite der Gerätehalle -->
+<rect x="48" y="-11.5" width="56" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle 56 x 10 m, Holz auf Feldsteinsockel, nach Norden offen zum Feldweg, für Anhänger und Geräte (Entwurf) -->
+<path d="M48 -11.5 L104 -11.5" stroke="#f4f1ea" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Nordseite der Gerätehalle -->
 <rect x="0" y="-12" width="45" height="12" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.25"/><!-- Wiese im Nordstreifen (Entwurf) -->
 <rect x="0" y="0" width="45" height="33" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.2" fill-opacity="0.55"/><!-- Obstgarten mit Bauerngarten 45 x 33 m, hinter den beiden Wohnhäusern -->
 <path d="M0 36 L47 36 L47 42 L0 42 Z" fill="#cbbfa2"/><!-- Hofeinfahrt von Westen, 6 m breit, gepflastert, mit Hoftor an der Grenze -->
@@ -25,12 +25,14 @@
 <rect x="3" y="56" width="12" height="2.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05" /><!-- Zufahrt zum Carport vom Parkplatz (Entwurf) -->
 <rect x="41.5" y="45" width="4" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Unterstand für das Marktmobil 4 x 10 m beim Hofladen, mit Stromanschluss für die Kühlung (Entwurf) -->
 <rect x="47" y="25" width="40" height="30" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.2" /><!-- Hofplatz 40 x 30 m, Natursteinpflaster, Wendefläche für Lkw und Marktmobil -->
-<rect x="47" y="20" width="61" height="5" fill="#cbbfa2"/><!-- Fahrweg vor Scheune und Maschinenhalle, 5 m, an die Tore, Natursteinpflaster -->
+<rect x="47" y="19" width="63" height="5" fill="#cbbfa2"/><!-- Fahrweg vor Scheune und Maschinenhalle, 5 m, an die Tore und zur Durchfahrt, Natursteinpflaster -->
 <rect x="87" y="25" width="9" height="33" fill="#cbbfa2"/><!-- Fahrweg an der Ostseite, 9 m, zum Schaf- und Ziegenstall, zum BHKW und zur Mistplatte, Natursteinpflaster -->
 <rect x="47" y="55" width="50" height="3" fill="#cbbfa2"/><!-- Vorplatz am Laufstall, 3 m, an die Tore des Futtertischs, Natursteinpflaster -->
 <rect x="96" y="55" width="3" height="7" fill="#cbbfa2"/><!-- Zufahrt zu Fermenter und Mistplatte, Natursteinpflaster -->
 <rect x="48" y="3" width="30" height="18" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Scheune 30 x 18 m, Feldstein, Heuboden und Werkstattecke -->
-<rect x="80" y="4" width="28" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle 28 x 15 m, Holz auf Steinsockel, drei Tore zum Hof -->
+<rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle 24 x 15 m, Holz auf Steinsockel, drei Tore zum Hof (Entwurf) -->
+<rect x="104" y="-12" width="6" height="32" fill="#cbbfa2"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz (Entwurf) -->
+<path d="M104 -12 L110 -12" stroke="#2a2622" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg (Entwurf) -->
 <rect x="97" y="24" width="11" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten -->
 <rect x="47" y="58" width="40" height="20" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Laufstall für die Rinder 40 x 20 m, Winterstall, Futtertisch in der Mitte -->
 <rect x="89" y="62" width="10" height="15" fill="#5c5442" stroke="#2a2622" stroke-width="0.4" fill-opacity="0.55"/><!-- Mistplatte 10 x 15 m mit Mauer -->
@@ -38,7 +40,7 @@
 <circle cx="104.5" cy="71.5" r="5" fill="#d6cc9c" stroke="#2a2622" stroke-width="0.4"/><!-- Gärrestlager, Ø 10 m, abgedeckt -->
 <rect x="89" y="50" width="8" height="5" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- BHKW-Häuschen der Biogasanlage 8 x 5 m, Nahwärme zu Käserei und beiden Wohnhäusern -->
 <text x="63" y="12.5" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Scheune</text>
-<text x="94" y="12" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Maschinenhalle</text>
+<text x="92" y="12" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Maschinenhalle</text>
 <text x="33" y="27" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Wohnhaus</text>
 <text x="33.5" y="50" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Hofladen</text>
 <text x="33.5" y="53" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Käserei</text>
@@ -52,7 +54,7 @@
 <text x="18.25" y="27.3" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Gas</text>
 <text x="22" y="73" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Wiese mit Linde</text>
 <text x="9" y="62" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Carport</text>
-<text x="78" y="-6" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Gerätehalle</text>
+<text x="76" y="-6" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Gerätehalle</text>
 <text x="93" y="53.3" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">BHKW</text>
 <text x="20" y="39.8" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle">Einfahrt</text>
 <text x="104.5" y="58.6" font-family="Georgia, serif" font-size="1.7" fill="#1a1a1a" text-anchor="middle">Fermenter</text>
