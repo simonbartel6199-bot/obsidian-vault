@@ -33,6 +33,8 @@ w(f'<path d="M0 36 L47 36 L47 42 L0 42 Z" fill="{P["weg"]}"/><!-- Hofeinfahrt vo
 rect(25, 21, 16, 11, P["stein"], "Wohnhaus 16 x 11 m, Feldstein, weiß gekalkt, Schieferdach; Alison, Dónal, Cilian, Rhiannon", sw=0.6)
 rect(5, 23, 10, 8, P["stein"], "Wohnhaus 2, 10 x 8 m, Feldstein, eingeschossig mit Dachkammer; Peadar und Nuala", sw=0.6)
 w(f'<path d="M33 32 L33 36 M10 31 L10 36" stroke="{P["weg"]}" stroke-width="1.5"/><!-- Wege von der Einfahrt zu den Haustüren -->')
+w(f'<rect x="17" y="24" width="2.5" height="1.25" fill="none" stroke="{P["kontur"]}" stroke-width="0.3" stroke-dasharray="0.6 0.4"/><!-- Flüssiggasbehälter, erdgedeckt, 1,2 t, 2,5 x 1,25 m, für die Gasherde beider Wohnhäuser (Entwurf) -->')
+kreis(18.25, 24.6, 0.45, P["bau"], "Domschacht des Flüssiggasbehälters (Entwurf)")
 rect(26, 45, 15, 11, P["stein"], "Hofladen mit Käserei und Reifekeller 15 x 11 m, Ladentür zum Parkplatz")
 rect(3, 45, 20, 11, P["weg"], "Parkplatz für Besucher 20 x 11 m, sechs Stellplätze, Schotterrasen", sw=0.2)
 for k in range(1, 6): w(f'<path d="M{3 + k * 20 / 6:.1f} 45 L{3 + k * 20 / 6:.1f} 51" stroke="{P["papier"]}" stroke-width="0.3"/>')
@@ -56,7 +58,7 @@ rect(89, 50, 8, 5, P["stein"], "BHKW-Häuschen der Biogasanlage 8 x 5 m, Nahwär
 for x, y, s in ((63, 12.5, "Scheune"), (94, 12, "Maschinenhalle"), (33, 27, "Wohnhaus"), 
                 (33.5, 50, "Hofladen"), (33.5, 53, "Käserei"), (13, 54, "Parkplatz"), (67, 68.5, "Laufstall Rinder"),
                 (102.5, 34, "Schafe"), (102.5, 37, "Ziegen"), (94, 70, "Mist"), (67, 41, "Hofplatz"),
-                (22, 10, "Obstgarten"), (22, 70, "Wiese mit Linde"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
+                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 70, "Wiese mit Linde"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
     txt(x, y, s)
 for x, y, s in ((104.5, 58.6, "Fermenter"), (104.5, 72.1, "Gärrest"), (10, 27.6, "Wohnhaus 2")):
     txt(x, y, s, 1.7)
