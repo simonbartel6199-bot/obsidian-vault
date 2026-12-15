@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "scope": "10 Welten/Firbrook",
+  "origin": "ChatGPT",
+  "status": "not_yet_audited",
+  "last_full_audit": null,
+  "last_partial_audit": null,
+  "findings": [],
+  "coverage": [],
+  "note": "Initialisiert am 15.12.2026. Kein Prüflauf durchgeführt. Kein Claude-Prüfstand übernommen."
+}
