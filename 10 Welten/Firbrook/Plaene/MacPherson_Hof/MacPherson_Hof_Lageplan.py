@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Lageplan der Hofstelle des MacPherson-Hofs (bestätigt 15.12.2026).
-1 Einheit = 1 m. Hofstelle 110 x 80 m, Norden oben, Nullpunkt oben links an der Nordwestecke der Hofstelle.
+1 Einheit = 1 m. Hofstelle 110 x 92 m, Norden oben; Nullpunkt oben links an der Nordwestecke des alten Hofs, der Streifen
+mit der Gerätehalle reicht bis y = -12 (Entwurf).
 Aufruf: python3 MacPherson_Hof_Lageplan.py  ->  schreibt MacPherson_Hof_Lageplan.svg und MacPherson_Hof_Garten.svg
 (möblierte Gartenzeichnung des Westteils: Obstgarten, Bauerngarten, Sitzplatz, Einfahrt, Wiese mit Linde) neben das Skript.
 Keine Eingabedateien, kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
@@ -11,7 +12,8 @@ P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", 
          schrift2="#5a584f", papier="#f4f1ea", weg="#cbbfa2", bau="#5c5442", acker="#d6cc9c",
          stein="#e8e4da", schiefer="#55595c", holz="#a8845a", rot="#8a1216")
 RAND = 14                      # Rand um die Hofstelle in m
-BW, BH = 110, 80               # Hofstelle in m
+BW, BH = 110, 80               # Hofstelle in m ab y = 0
+NORD = 12                      # Streifen im Norden mit der Gerätehalle (Entwurf)
 out = []
 def w(s): out.append(s)
 def rect(x, y, b, h, fill, kommentar, sw=0.4, extra=""):
@@ -22,12 +24,16 @@ def txt(x, y, s, gr=2.2, farbe=None, kursiv=False, fett=False):
     w(f'<text x="{x}" y="{y}" font-family="Georgia, serif" font-size="{gr}" fill="{farbe or P["schrift"]}" text-anchor="middle"'
       f'{" font-style=\"italic\"" if kursiv else ""}{" font-weight=\"bold\"" if fett else ""}>{s}</text>')
 
-w(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-RAND} {-RAND} {BW + 2 * RAND} {BH + 2 * RAND + 10}" width="{(BW + 2 * RAND) * 10}" height="{(BH + 2 * RAND + 10) * 10}">')
-w(f'<rect x="{-RAND}" y="{-RAND}" width="{BW + 2 * RAND}" height="{BH + 2 * RAND + 10}" fill="{P["hgruen"]}"/><!-- Weide und Wiese rund um die Hofstelle -->')
+w(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{-RAND} {-RAND - NORD} {BW + 2 * RAND} {BH + 2 * RAND + 10 + NORD}" width="{(BW + 2 * RAND) * 10}" height="{(BH + 2 * RAND + 10 + NORD) * 10}">')
+w(f'<rect x="{-RAND}" y="{-RAND - NORD}" width="{BW + 2 * RAND}" height="{BH + 2 * RAND + 10 + NORD}" fill="{P["hgruen"]}"/><!-- Weide und Wiese rund um die Hofstelle -->')
 # Feldweg von Nordwesten (MacPherson-Hofweg, 4 m)
-w(f'<path d="M{-RAND} {-RAND + 2} L-6 30 L0 39" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg, Feldweg 4 m, rund 1,8 km nach Nordwesten -->')
+w(f'<path d="M-10 {-RAND - NORD} L-6 30 L0 39" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg, Feldweg 4 m, rund 1,8 km nach Nordwesten -->')
 # Hofstelle
-rect(0, 0, BW, BH, P["papier"], "Hofstelle 110 x 80 m, knapp 0,9 ha", sw=0.6, extra='stroke-dasharray="2 1"')
+rect(0, -NORD, BW, BH + NORD, P["papier"], "Hofstelle 110 x 92 m, rund 1,0 ha (Entwurf)", sw=0.6, extra='stroke-dasharray="2 1"')
+w(f'<path d="M-8 -16 L{BW + 2} -16" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden (Entwurf) -->')
+rect(48, -11.5, 60, 10, P["holz"], "Gerätehalle 60 x 10 m, Holz auf Feldsteinsockel, nach Norden offen zum Feldweg, für Anhänger und Geräte (Entwurf)")
+w(f'<path d="M48 -11.5 L108 -11.5" stroke="{P["papier"]}" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Nordseite der Gerätehalle -->')
+rect(0, -NORD, 45, NORD, P["gruen"], "Wiese im Nordstreifen (Entwurf)", sw=0.1, extra='fill-opacity="0.25"')
 # Westteil an der Einfahrt: Wohnen, Laden, Obstgarten
 rect(0, 0, 45, 33, P["gruen"], "Obstgarten mit Bauerngarten 45 x 33 m, hinter den beiden Wohnhäusern", sw=0.2, extra='fill-opacity="0.55"')
 w(f'<path d="M0 36 L47 36 L47 42 L0 42 Z" fill="{P["weg"]}"/><!-- Hofeinfahrt von Westen, 6 m breit, gepflastert, mit Hoftor an der Grenze -->')
@@ -39,7 +45,10 @@ kreis(18.25, 24.6, 0.45, P["bau"], "Domschacht des Flüssiggasbehälters")
 rect(26, 45, 15, 11, P["stein"], "Hofladen mit Käserei und Reifekeller 15 x 11 m, Ladentür zum Parkplatz")
 rect(3, 45, 20, 11, P["weg"], "Parkplatz für Besucher 20 x 11 m, sechs Stellplätze, Schotterrasen", sw=0.2)
 for k in range(1, 6): w(f'<path d="M{3 + k * 20 / 6:.1f} 45 L{3 + k * 20 / 6:.1f} 51" stroke="{P["papier"]}" stroke-width="0.3"/>')
-rect(0, 59, 45, 21, P["gruen"], "Wiese mit Linde und Bank vor dem Laden, Kräuter am Weg", sw=0.2, extra='fill-opacity="0.35"')
+rect(0, 66, 45, 14, P["gruen"], "Wiese mit Linde und Bank vor dem Laden, Kräuter am Weg", sw=0.2, extra='fill-opacity="0.35"')
+rect(3, 58.5, 12, 6, P["holz"], "Carport aus Holz 12 x 6 m, vier Stellplätze für die Autos des Hofs und der Familie (Entwurf)")
+rect(3, 56, 12, 2.5, P["weg"], "Zufahrt zum Carport vom Parkplatz (Entwurf)", sw=0.05)
+rect(41.5, 45, 4, 10, P["holz"], "Unterstand für das Marktmobil 4 x 10 m beim Hofladen, mit Stromanschluss für die Kühlung (Entwurf)")
 # Ostteil: Wirtschaft um den Hofplatz
 rect(47, 25, 40, 30, P["weg"], "Hofplatz 40 x 30 m, Natursteinpflaster, Wendefläche für Lkw und Marktmobil", sw=0.2)
 for x, y, b, h, k in ((47, 20, 61, 5, "Fahrweg vor Scheune und Maschinenhalle, 5 m, an die Tore"),
@@ -59,7 +68,7 @@ rect(89, 50, 8, 5, P["stein"], "BHKW-Häuschen der Biogasanlage 8 x 5 m, Nahwär
 for x, y, s in ((63, 12.5, "Scheune"), (94, 12, "Maschinenhalle"), (33, 27, "Wohnhaus"), 
                 (33.5, 50, "Hofladen"), (33.5, 53, "Käserei"), (13, 54, "Parkplatz"), (67, 68.5, "Laufstall Rinder"),
                 (102.5, 34, "Schafe"), (102.5, 37, "Ziegen"), (94, 70, "Mist"), (67, 41, "Hofplatz"),
-                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 70, "Wiese mit Linde"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
+                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 73, "Wiese mit Linde"), (9, 62, "Carport"), (78, -6, "Gerätehalle"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
     txt(x, y, s)
 for x, y, s in ((104.5, 58.6, "Fermenter"), (104.5, 72.1, "Gärrest"), (10, 27.6, "Wohnhaus 2")):
     txt(x, y, s, 1.7)
@@ -122,10 +131,12 @@ gr_(26, 45, 15, 11, P["stein"], "Hofladen mit Käserei", sw=0.4); gt(33.5, 50.5,
 gr_(24, 42.5, 1.5, 13.5, P["acker"], "Kräuterstreifen am Weg zum Laden", sw=0.08); gt(24.75, 57.2, "Kräuter", 0.7)
 gr_(30, 42.6, 2.5, 1.0, P["bau"], "Milchkannen mit Blumen neben der Ladentür")
 # Wiese mit Linde
-gr_(0, 59, 45, 21, P["gruen"], "Wiese 45 x 21 m", sw=0.1, extra='fill-opacity="0.25"')
-baum(22, 69, 7, "Linde, Krone Ø 14 m")
-g(f'<circle cx="22" cy="69" r="1.6" fill="none" stroke="{P["bau"]}" stroke-width="0.5"/><!-- Rundbank um den Stamm der Linde -->')
-gt(22, 78.5, "Wiese mit Linde", 1.1, kursiv=True)
+gr_(0, 66, 45, 14, P["gruen"], "Wiese 45 x 14 m", sw=0.1, extra='fill-opacity="0.25"')
+gr_(3, 58.5, 12, 6, P["holz"], "Carport aus Holz, vier Stellplätze (Entwurf)", sw=0.2); gt(9, 61.9, "Carport", 0.9)
+gr_(41.5, 45, 4, 10, P["holz"], "Unterstand für das Marktmobil (Entwurf)", sw=0.2); gt(43.5, 50.3, "Markt-", 0.6); gt(43.5, 51.1, "mobil", 0.6)
+baum(26, 73, 6.5, "Linde, Krone Ø 13 m")
+g(f'<circle cx="26" cy="73" r="1.6" fill="none" stroke="{P["bau"]}" stroke-width="0.5"/><!-- Rundbank um den Stamm der Linde -->')
+gt(9, 78.5, "Wiese mit Linde", 1.1, kursiv=True)
 gt(47 + 1.3, 30, "Hofplatz →", 0.9, P["schrift2"], kursiv=True)
 g(f'<rect x="0" y="82" width="10" height="0.4" fill="{P["kontur"]}"/>'); gt(5, 81.5, "10 m", 0.9)
 g(f'<path d="M50 -4.5 l-0.8 2 l1.6 0 z" fill="{P["kontur"]}"/>'); gt(50, -1.2, "N", 1.0)
