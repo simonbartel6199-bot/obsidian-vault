@@ -6,7 +6,7 @@
 
 **Zweck:** wie in Firbrook aus dem Kanon Geschichte wird — wie erzählt wird, wie ein Kapitel aufgebaut ist, wie Zeit geführt wird und was vor, beim und nach dem Schreiben geprüft wird. Gilt für jede Szene.
 
-**Es regelt nicht:** was in der Welt wahr ist (die Bände), wie Figuren sprechen und schreiben (Dialogregeln), was zwischen Figuren besteht (Privates Netz), die Werte der Welt fürs Erzählen — Startpunkt, Wohnorte, Wege, Sonnenzeiten, Kalenderquellen (Projektblatt Storytelling).
+**Es regelt nicht:** was in der Welt wahr ist (die Bände), wie Figuren sprechen und schreiben ([[Dialogregeln_Firbrook|Dialogregeln]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]), die Werte der Welt fürs Erzählen — Startpunkt, Wohnorte, Wege, Sonnenzeiten, Kalenderquellen (Projektblatt Storytelling).
 
 **Gliederung:**
 Teil A · Erzählen — 1 Grundsatz und Grundton · 2 Grundprinzip · 3 Handwerk in Bewegung · 4 Orte · 5 Namen und Titel · 6 Fachsprache und Perspektive · 7 Tempo und Zurückhaltung
@@ -39,7 +39,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Wissen zeigt sich durch Beiläufigkeit, nicht durch Vollständigkeit.** Eine Figur, die alles korrekt und vollständig benennt, wirkt wie ein Band mit Namen. Eine Figur, die die Hälfte sagt und den Rest tut, wirkt kompetent.
 
-**Der Kanon bleibt unsichtbar.** Klingt ein Satz, als könnte er so im Gebäudeführer oder im Stadtbuch stehen, wird er gestrichen oder umgeschrieben.
+**Der Kanon bleibt unsichtbar.** Klingt ein Satz, als könnte er so im [[Gebaeudefuehrer|Gebäudeführer]] oder im [[Stadtbuch]] stehen, wird er gestrichen oder umgeschrieben.
 
 **Nachschlagen und Schreiben sind zwei Schritte.** Das Nachschlagen darf im Text nicht sichtbar bleiben. Jeder Fachbegriff, jeder Name mit Alter, jede vollständige Aufzählung ist ein Kandidat zum Kürzen, nicht automatisch richtig, nur weil er belegt ist.
 
@@ -323,7 +323,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 ## 17 · Selbstcheck
 
-**Nach jedem Kapitel wird das Ergebnis geprüft, bevor es gezeigt wird**: gegen diese Regeln mit der Prüfliste in Kapitel 18 und gegen die Dialogregeln mit deren Prüfliste ([[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Dialogregeln, Kapitel 11]]).
+**Nach jedem Kapitel wird das Ergebnis geprüft, bevor es gezeigt wird**: gegen diese Regeln mit der Prüfliste in Kapitel 18 und gegen die [[Dialogregeln_Firbrook|Dialogregeln]] mit deren Prüfliste ([[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Dialogregeln, Kapitel 11]]).
 
 **Findet sich ein Fehler, wird er benannt und das Kapitel neu geschrieben.** Gezeigt wird die neue Fassung.
 
@@ -335,7 +335,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 ### Vor dem Schreiben
 
-- [ ] Erzählgrundlagen ganz gelesen, Zahlenregister dazu? (14)
+- [ ] Erzählgrundlagen ganz gelesen, [[Zahlenregister]] dazu? (14)
 - [ ] Die berührten Bände vollständig gelesen, die Vollprofile der Figuren, die vorkommen? (14)
 - [ ] Erste Szene einer Geschichte: Einführung geschrieben, Startpunkt festgelegt? (10)
 - [ ] Mehrere Stränge: Zeitleiste angelegt, Nachrichten, Treffen und Erwähnungen dagegen geprüft? (12)
@@ -346,7 +346,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 - [ ] Wochentag und Datum gegen den Kalender geprüft? (9)
 - [ ] Uhrzeit ist der Beginn der Szene, darunter aktuelles, nächstes persönliches und nächstes allgemeines Ereignis? (9)
 - [ ] POV-Zusatz nur bei POV-Szenen? (8, 9)
-- [ ] Termine gegen Terminkalender und Persönliche Terminkalender geprüft? (15)
+- [ ] Termine gegen [[Terminkalender]] und [[Persoenliche_Terminkalender|Persönliche Terminkalender]] geprüft? (15)
 - [ ] Licht passt zum Sonnenstand? (15)
 - [ ] Strangüberschrift *Ort · Uhrzeit*, Trenner, Uhrzeit-Vermerk am Ende jedes Strangs? (12)
 - [ ] Anschluss oder Sprung nach der Vorgabe, ohne Nachfrage? (11)
@@ -375,4 +375,4 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 - [ ] Rückspeisungen gesammelt und vorgelegt, nichts ohne OK eingetragen? (16)
 - [ ] Chronik und [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen? (16)
-- [ ] Prüfliste der Dialogregeln durchgegangen? (17)
+- [ ] Prüfliste der [[Dialogregeln_Firbrook|Dialogregeln]] durchgegangen? (17)

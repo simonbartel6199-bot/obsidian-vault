@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Tagesablauf und Erreichbarkeit: Vollprofile, Kapitel XIV · öffentliche Termine: Terminkalender der Stadt Firbrook · Rennwochenenden: Rennkalender · Spieltage: Spielpläne*
+*Tagesablauf und Erreichbarkeit: Vollprofile, Kapitel XIV · öffentliche Termine: [[Terminkalender|Terminkalender der Stadt Firbrook]] · Rennwochenenden: [[Rennkalender]] · Spieltage: [[Spielplaene|Spielpläne]]*
 
 **Zweck:** die wiederkehrenden Termine der sieben, je Person an einer Stelle. Er beantwortet, wo jemand an einem beliebigen Tag gerade ist.
 
@@ -10,7 +10,7 @@
 
 **Uhrzeiten:** Laufende Termine stehen immer mit fester Uhrzeit.
 
-**Verweise:** Was auf einem anderen Band oder dem Terminkalender der Stadt beruht, verweist und verlinkt direkt dorthin; dort gilt die Regel.
+**Verweise:** Was auf einem anderen Band oder dem [[Terminkalender|Terminkalender der Stadt]] beruht, verweist und verlinkt direkt dorthin; dort gilt die Regel.
 
 **Überschneidungen:** Fallen zwei Termine zusammen, entscheidet das Erzählen, was geschieht, nicht der Kalender.
 

@@ -15,7 +15,7 @@ Dezember ist das Lucia-Spiel und geht vor.
 
 ## Stichworte
 - Dezember ist das Lucia-Spiel und geht vor.
-- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
+- Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 ## Verbunden mit
 - [[Firbrook HK]] · [[Arena (Unterstadt)]] · [[Nordlicht-Spiel]]

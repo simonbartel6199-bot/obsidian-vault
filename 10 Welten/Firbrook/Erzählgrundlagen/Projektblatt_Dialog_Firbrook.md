@@ -6,7 +6,7 @@
 
 **Zweck:** die Werte der Welt für jeden Dialog — wie im Tal gesprochen wird, wer wie klingt, wer wen wie anredet, wer fachlich mitreden kann und was alle wissen können.
 
-**Es regelt nicht:** wie Figuren sprechen und schreiben im Allgemeinen ([[Dialogregeln_Firbrook|Dialogregeln]]), die Stimme einer einzelnen Figur (Vollprofil), was zwischen Figuren besteht (Privates Netz).
+**Es regelt nicht:** wie Figuren sprechen und schreiben im Allgemeinen ([[Dialogregeln_Firbrook|Dialogregeln]]), die Stimme einer einzelnen Figur (Vollprofil), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]).
 
 **Gliederung:** 1 Sprachvarianten der Welt · 2 Referenzsatz und Varianten · 3 Anredetabelle · 4 Fachdomänen · 5 Öffentliche Medien.
 
@@ -190,8 +190,8 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 | Motorsport | Simon, Maëlle | verschiedene Serien am selben Ring: Typen und Strecke gleich, Reglement und Team verschieden |
 | Landwirtschaft | Rhiannon, Cilian | derselbe Hof; sie die Weide und das Vieh, er die Maschinen |
 | Hunde | Tristan, Rhiannon, Cilian | Tristan mit dem Malamute, die beiden mit Bran und den Hütehunden des Hofs |
-| Skijöring | Tristan, Rhiannon | dieselben Feldwege im Winter, er mit dem Malamute, sie mit dem Husky (Privates Netz) |
-| Musik | Simon, Tristan, Rhiannon, Cilian | jeder in seiner Musik; was die anderen spielen, wissen sie nur zum Teil (Privates Netz) |
+| Skijöring | Tristan, Rhiannon | dieselben Feldwege im Winter, er mit dem Malamute, sie mit dem Husky ([[Privates_Netz_Firbrook|Privates Netz]]) |
+| Musik | Simon, Tristan, Rhiannon, Cilian | jeder in seiner Musik; was die anderen spielen, wissen sie nur zum Teil ([[Privates_Netz_Firbrook|Privates Netz]]) |
 
 ### 4.3 · Die übrigen Domänen der Welt
 
@@ -217,4 +217,4 @@ Feuerwehr, Rettungsdienst, Polizei, Verwaltung, Kirche, Schule, Krankenhaus und 
 ### 5.2 · Was nicht in die Medien kommt
 
 - **Einsätze** stehen nur so im Herald, wie die Polizei sie meldet; wer mitgefahren ist, sagt nichts darüber.
-- **Was in den Familien und zwischen den sieben passiert**, steht in keinem Medium; davon weiß nur, wer dabei war oder wem es erzählt wurde (Privates Netz).
+- **Was in den Familien und zwischen den sieben passiert**, steht in keinem Medium; davon weiß nur, wer dabei war oder wem es erzählt wurde ([[Privates_Netz_Firbrook|Privates Netz]]).

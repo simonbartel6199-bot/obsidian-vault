@@ -120,17 +120,17 @@
 
 ### Spielzeiten
 
-**Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten — Fußball, National Football League** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle
+**Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten — Fußball, National Football League** · Stadion · Firbrook Athletic 1900 · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle
 
-**Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“** · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Band Spielpläne)
+**Zweimal je Saison, ein Heim- und ein Auswärtsspiel — Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“** · Stadion; Kilbrannan · Firbrook Athletic 1900, Fanabteilung · *lose* (Band [[Spielplaene|Spielpläne]])
 
-**Mitte September bis Mitte März, Playoffs bis Anfang Mai — Eishockey** · Rosalie-Bouchard-Arena · Candlewick HC (Candlewick Ospreys) · *lose* (Band Spielpläne)
+**Mitte September bis Mitte März, Playoffs bis Anfang Mai — Eishockey** · Rosalie-Bouchard-Arena · Candlewick HC (Candlewick Ospreys) · *lose* (Band [[Spielplaene|Spielpläne]])
 
-**September bis Juni, Spieltage Freitag bis Montag, Pause im Januar — Handball** · Rosalie-Bouchard-Arena (Frauen), Dreifeldhalle (Männer) · Firbrook HK · *lose* (Band Spielpläne)
+**September bis Juni, Spieltage Freitag bis Montag, Pause im Januar — Handball** · Rosalie-Bouchard-Arena (Frauen), Dreifeldhalle (Männer) · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]])
 
-**Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne)
+**Erstes und letztes Heimspiel der Saison, Nordduell gegen IK Skarvik — Heimspiele im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]])
 
-**An Heimspieltagen — Heimspiele von Firbrook Athletic und Firbrook HK live im Radio** · Antenne Firwater · *lose* (Band Spielpläne)
+**An Heimspieltagen — Heimspiele von Firbrook Athletic und Firbrook HK live im Radio** · Antenne Firwater · *lose* (Band [[Spielplaene|Spielpläne]])
 
 **An Spieltagen — Shuttlebusse vom Busbahnhof zu Arena und Stadion; die Festwiese als Sammelfläche, Licht in Vereinsfarben** · Busbahnhof, Stadion, Festwiese · Verkehrsbetriebe, Stadion · *lose*
 
@@ -164,7 +164,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Freitag im Januar, abends — Nachtrodeln** · Rodelweg von der Mittelstation zur Talstation (ST-46) · SC Firbrook · *formelbasiert* · für alle
 
-**Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß** · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Band Spielpläne) · für alle mit Karte
+**Erstes Heimspiel im Januar — Whiteout Game, Mannschaft und ganzes Stadion in Weiß** · Stadion · Firbrook Athletic 1900, Fanabteilung · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **3. Samstag im Januar und der Sonntag danach — Eis- und Schneerennen** · Rennstrecke, Eisbahn und Runde · Glenhaven Ring GmbH · *formelbasiert* · für alle
 
@@ -176,7 +176,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 ### Februar
 
-**Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Band Spielpläne) · für alle mit Karte
+**Ein Heimspiel im Februar — Freiluftspiel der Candlewick Ospreys mit Eisbühne auf dem Rasen** · Stadion · Candlewick HC · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **2. Samstag im Februar — Vereinsmeisterschaft im Skifahren** · Pisten am Hausberg (ST-46) · SC Firbrook · *formelbasiert* · für alle, die zuschauen
 
@@ -198,7 +198,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Samstag im März — Saatgutbörse** · Vereinsheim der Kleingärten, Gartenfeld · Kleingartenverein Firbrook · *formelbasiert* · für alle
 
-**Das Heimspiel, das dem 17. März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
+**Das Heimspiel, das dem 17. März am nächsten liegt — St.-Patrick's-Spiel im St.-Patrick's-Trikot** · Stadion · Firbrook Athletic 1900 · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **3. Samstag im März — Premiere des Lustspiels der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *formelbasiert* · für alle
 
@@ -278,9 +278,9 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Pfingstmontag — Wallfahrt zur Marienkapelle mit Kerzen** · Kloster, Marienkapelle · Abtei St. Johannes · *beweglich* · für alle
 
-**Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League** · Firwaterstadion (ST-41) · National Football League · *fest* (Band Spielpläne) · für alle mit Karte
+**Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League** · Firwaterstadion (ST-41) · National Football League · *fest* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
-**Samstag und Sonntag, 27. und 28. Mai 2028, nur in diesem Jahr — Final Four im Pokal der Nationalen Handball Liga, Frauen und Männer** · Rosalie-Bouchard-Arena (ST-35) · Nationale Handball Liga · *fest* (Band Spielpläne) · für alle mit Karte
+**Samstag und Sonntag, 27. und 28. Mai 2028, nur in diesem Jahr — Final Four im Pokal der Nationalen Handball Liga, Frauen und Männer** · Rosalie-Bouchard-Arena (ST-35) · Nationale Handball Liga · *fest* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 ### Juni
 
@@ -310,7 +310,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Nach dem Finale der Playoffs — NFL-Draft** · *(Ort offen)* · National Football League · *lose*
 
-**Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* (Band Rennkalender) · für alle mit Karte
+**Juni bis September, je Lauf nach dem [[Rennkalender]] — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* (Band [[Rennkalender]]) · für alle mit Karte
 
 **1. Sonntag im Juni — Kräutermarkt** · Vorplatz und Kräutergarten des Klosters · Abtei St. Johannes · *formelbasiert* · für alle
 
@@ -512,7 +512,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Im Winter, wenn das Eis trägt — Eislaufen auf dem Kurparkteich** · Kurpark, Klosterbrunn · Kurdirektion · *lose* · für alle
 
-**Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne)
+**Erstes Heimspiel im Dezember — Schweigeminute für die Toten des Seilbahnunglücks von 1994** · Stadion · Firbrook Athletic 1900 · *lose* (Band [[Spielplaene|Spielpläne]])
 
 #### Im Advent nach Tagen
 
@@ -540,17 +540,17 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **13. Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz** · Fischerwiek, Bunte Reihe, Steinarplatz · Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde · *fest* · für alle
 
-**Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
+**Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **Freitag vor dem 4. Advent — Finale des Pokalabends** · Studio von Kanal 9, Lagerhausstraße 16 · Kanal 9 · *beweglich*
 
-**Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* (Band Spielpläne) · für alle mit Karte
+**Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **21. Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche** · Unterstadt, Burgweg und Burg · Stadt mit der Stiftung der Burgherren und der Kirche · *fest* · für alle
 
 **21. Dezember, die längste Nacht — Nachtwache und Ritterschlag** · Kapelle der Burg · Ritterschaft vom Burghügel · *fest* · für alle
 
-**Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band Spielpläne) · für alle mit Karte
+**Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **Samstag vor Heiligabend — Speicherkisten öffnen, Sammlung des Speicherbrauchs** · Kirchen und Rathaus · Stadt, Kirchen und Vereine · *formelbasiert* · für alle
 

@@ -2,11 +2,11 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Die einzelnen Figuren: Vollprofile · alle weiteren Verbindungen der sieben: Privates Netz Firbrook · Umfeld*
+*Die einzelnen Figuren: Vollprofile · alle weiteren Verbindungen der sieben: [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]*
 
 **Zweck:** das Netz zwischen den sieben Hauptfiguren: wer mit wem wie verbunden ist, wer was vom anderen will und wer davon weiß.
 
-**Es regelt nicht:** die einzelne Figur (Vollprofile), die Verbindungen der sieben zu allen anderen Menschen im Tal (Privates Netz Firbrook · Umfeld), die Verhältnisse der Ortsbevölkerung (Örtliche Netze) und die Sprechweise (Stimmenbuch).
+**Es regelt nicht:** die einzelne Figur (Vollprofile), die Verbindungen der sieben zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]), die Verhältnisse der Ortsbevölkerung (Örtliche Netze) und die Sprechweise (Stimmenbuch).
 
 **Veränderlich.** Das Netz ist kein fester Stand. Es wird beim Erzählen mitgelesen, und was sich in einer Geschichte zwischen den sieben verändert, wird hier fortgeschrieben; eine Verbindung, die in Szenen wächst, steigt eine Stufe.
 
@@ -189,12 +189,12 @@ Untereinander nennen sich die sieben beim Vornamen. Was es darüber hinaus gibt:
 
 ## 7 · Umfeld der Gruppe
 
-Alle weiteren Verbindungen der sieben führt das **Privates Netz Firbrook · Umfeld**. Hier stehen nur die Menschen, die zwei oder mehr der sieben miteinander verbinden.
+Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]**. Hier stehen nur die Menschen, die zwei oder mehr der sieben miteinander verbinden.
 
 - **Kyle Giguère (28)**, Hirte auf den Ranches von Glenhaven. Tristans Freund aus dem Dorf und Rhiannons Freund vom Vieh; über ihn haben sich Tristan und Rhiannon kennengelernt. Cilian kennt ihn über Rhiannon. (Örtliches Netz Glenhaven, Örtliches Netz Gartenfeld)
-- **Frédérique MacRae (25)**, Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. (Buch der Menschen Firbrook)
-- **Mira Babineau (21)**, Aushilfe im Café Justine und am Kaffeewagen. Kennt Justine am besten und Simon von der Bestellung am Kaffeewagen. (Buch der Menschen Firbrook)
-- **Ariane Dufour (23)**, Lokführerin. Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. (Buch der Menschen Firbrook, Gartenfeld)
+- **Frédérique MacRae (25)**, Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
+- **Mira Babineau (21)**, Aushilfe im Café Justine und am Kaffeewagen. Kennt Justine am besten und Simon von der Bestellung am Kaffeewagen. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
+- **Ariane Dufour (23)**, Lokführerin. Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Gartenfeld)
 
 ## 8 · Laufende Späße und Rituale
 

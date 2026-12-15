@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Das Netz der sieben untereinander: [[Privates_Netz_Firbrook|Privates Netz Firbrook]] · die einzelnen Figuren: Vollprofile · Personen im Einzelnen: Buch der Menschen, Organisationsbände, Örtliche Netze*
+*Das Netz der sieben untereinander: [[Privates_Netz_Firbrook|Privates Netz Firbrook]] · die einzelnen Figuren: Vollprofile · Personen im Einzelnen: [[Buch_der_Menschen_Firbrook|Buch der Menschen]], Organisationsbände, Örtliche Netze*
 
 **Zweck:** alle Verbindungen der sieben Hauptfiguren zu den Menschen außerhalb ihres Kreises: Familie, Partner, Freunde, Arbeit, Verein und Bekanntschaften, je Hauptfigur an einer Stelle.
 
@@ -17,7 +17,7 @@
 | **A ↔ B** | beidseitig etwa gleich stark |
 | **A → B** | einseitig gerichtet |
 
-**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, Partner, Freunde, Arbeit und Verein, Bekanntschaften. Verbindungen der sieben untereinander stehen nur im Privaten Netz. Wer mehrere der sieben berührt, steht in Kapitel 9.
+**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, Partner, Freunde, Arbeit und Verein, Bekanntschaften. Verbindungen der sieben untereinander stehen nur im [[Privates_Netz_Firbrook|Privaten Netz]]. Wer mehrere der sieben berührt, steht in Kapitel 9.
 
 ---
 

@@ -6,7 +6,7 @@
 
 **Zweck:** wie in Firbrook gesprochen und geschrieben wird — Ton, Mundart, Anrede, Stimme, Wissen, Fachsprache, Gesprächsführung, Nachrichten und wie all das im Text steht. Gilt für jede Szene.
 
-**Es regelt nicht:** Perspektive, Erzählzeit, Kapitelaufbau und Zeitführung ([[Regeln_Storytelling_Firbrook|Regeln Storytelling]]), die Werte der Welt — Marker, Referenzsätze, Anredetabelle, Fachdomänen, Medien (Projektblatt Dialog), was zwischen Figuren besteht (Privates Netz), die Stimme einer einzelnen Figur (Vollprofil).
+**Es regelt nicht:** Perspektive, Erzählzeit, Kapitelaufbau und Zeitführung ([[Regeln_Storytelling_Firbrook|Regeln Storytelling]]), die Werte der Welt — Marker, Referenzsätze, Anredetabelle, Fachdomänen, Medien ([[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]), die Stimme einer einzelnen Figur (Vollprofil).
 
 **Gliederung:** 1 Grundton · 2 Mundart und Grammatik · 3 Anrede · 4 Stimme · 5 Wer was wissen kann · 6 Erklären, Subtext, Fachsprache · 7 Rhythmus und Gesprächsführung · 8 Nachrichten und Schriftliches · 9 Darstellung im Text · 10 Running Gags · 11 Prüfliste je Szene.
 
@@ -97,7 +97,7 @@
 
 ### Subtext
 
-**Was im Privaten Netz als unausgesprochen steht, bleibt es auch im Dialog**, bis eine Szene es bewusst ausspricht. Simon erwähnt Tristan gegenüber seine Bandidee nicht ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]).
+**Was im [[Privates_Netz_Firbrook|Privaten Netz]] als unausgesprochen steht, bleibt es auch im Dialog**, bis eine Szene es bewusst ausspricht. Simon erwähnt Tristan gegenüber seine Bandidee nicht ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]).
 
 ### Fachsprache
 
@@ -163,7 +163,7 @@
 
 **Ein Running Gag gehört denen, die ihn tragen.** Andere spielen ihn nicht nach, es sei denn, das Private Netz sagt, dass sie ihn kennen und mittragen.
 
-**Neue Running Gags werden im Privaten Netz nachgetragen**, nicht nur im Kapitel gelassen, in dem sie entstehen.
+**Neue Running Gags werden im [[Privates_Netz_Firbrook|Privaten Netz]] nachgetragen**, nicht nur im Kapitel gelassen, in dem sie entstehen.
 
 ---
 
@@ -183,5 +183,5 @@
 - [ ] Satzlängen natürlich, Redebegleitsätze nur, wo nötig? (7)
 - [ ] Nachrichten wie getippt, in Hochdeutsch, im eigenen Stil? (8)
 - [ ] Funk kursiv eingerückt mit Anrede, Gedanken kursiv in Klammern, Nachrichten als Block mit Absender und Uhrzeit? (9)
-- [ ] Running Gags nur bei denen, die sie tragen; neue im Privaten Netz nachgetragen? (10)
-- [ ] Neues Du, neue Nachrichten und Neues zwischen Figuren im Privaten Netz und im [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen? (3, 5, 10)
+- [ ] Running Gags nur bei denen, die sie tragen; neue im [[Privates_Netz_Firbrook|Privaten Netz]] nachgetragen? (10)
+- [ ] Neues Du, neue Nachrichten und Neues zwischen Figuren im [[Privates_Netz_Firbrook|Privaten Netz]] und im [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen? (3, 5, 10)
