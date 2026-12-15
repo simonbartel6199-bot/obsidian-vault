@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "2e2f92395e440e477acfc6402386731e41b058f2",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Erstpruefung.md"
+    "source_commit": "512c3f91a2b56473b8fc281d4d992ac1ee463fa4",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Geschichte.md"
   },
   "findings": [
     {
@@ -51,6 +51,101 @@
       ],
       "evidence": "Das Geschichtsbuch berichtet Verbannung und ausbleibende Rückkehr Cintugnatos', nicht seinen Tod. Der Ortsband nennt Matugena bei der Gründung um 50 v. Chr. Witwe; im eigenen Geschichtsabschnitt Frau des Verbannten. Kein bewiesener Widerspruch, aber der Tod ist in den geprüften Passagen nicht belegt.",
       "proposal": "Falls der Witwenstatus bewusst festgelegt wurde, Todesumstand bzw. Zeitpunkt referenzieren; andernfalls neutral 'Frau des verbannten Cintugnatos'."
+    },
+    {
+      "id": "FB-CGPT-0004",
+      "category": "Chronologie",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Zünfte vor dem Zusammenschluss 1458",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L466-L470",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L546-L550",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L69-L72"
+      ],
+      "evidence": "Nach 1220 setzen Ategnatoi Mitglieder in Zünfte; 1458 schließen sich Handwerker und Säumer zu Zünften zusammen. Die Zeitleiste kennt zudem die Käsergilde 1220.",
+      "proposal": "Frühe Einzelzünfte von umfassender Organisation 1458 unterscheiden oder die frühe Formulierung präzisieren."
+    },
+    {
+      "id": "FB-CGPT-0005",
+      "category": "Handelswege",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Anreise nordischer Händler",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L44-L46",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L304-L308"
+      ],
+      "evidence": "Zeitleiste nennt Firwater, Kapitel Pilgrims Pass. Beide Wege könnten miteinander vereinbar sein; ihre Beziehung ist nicht erläutert.",
+      "proposal": "Anreiseweg oder Kombination eindeutig beschreiben."
+    },
+    {
+      "id": "FB-CGPT-0006",
+      "category": "Baugeschichte",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Kloster am späteren Mühlkanal",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kloster.md#L493-L496",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L594-L596"
+      ],
+      "evidence": "Klosterneubau 1096–1130 wird am Mühlkanal verortet, der erst 1520–1560 entsteht. Retrospektive Ortsangabe möglich.",
+      "proposal": "Am heutigen Mühlkanal schreiben."
+    },
+    {
+      "id": "FB-CGPT-0007",
+      "category": "Baugeschichte",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Roter Turm nicht erstes Steingebäude seit 540",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L300-L300",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L348-L348",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L370-L372",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kloster.md#L493-L494"
+      ],
+      "evidence": "Roter Turm um 1060 wird erstes Steingebäude seit Litumaras Speicher genannt. Das Zollhaus um 790 ist ausdrücklich aus Stein; das Kloster um 990 aus Holz und Bruchstein.",
+      "proposal": "Absolutaussage streichen oder auf repräsentative weltliche Bauten einschränken, sofern belegt."
+    },
+    {
+      "id": "FB-CGPT-0008",
+      "category": "Kirchengeschichte",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Beginn des Bistums und erste Amtszeit",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L75-L77",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L478-L482",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kathedrale.md#L530-L534"
+      ],
+      "evidence": "Camulogenos kommt um 1240 als Bischof zurück, das Bistum besteht laut Geschichtsbuch ab dann; Bischofsliste beginnt 1247. Möglich ist Unterschied zwischen Ernennung und Amtsantritt.",
+      "proposal": "Zeitpunkt der Gründung, Ernennung und Amtsübernahme abgleichen."
+    },
+    {
+      "id": "FB-CGPT-0009",
+      "category": "Chronologie",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Dauer der Burgbelagerung im Säumerkrieg",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L502-L506",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2349-L2350"
+      ],
+      "evidence": "Geschichtsbuch nennt vier Jahre Handelsverweigerung, Belagerung erst Winter 1315, Frieden Frühjahr 1316. Burgbuch schreibt vier Winter Belagerung.",
+      "proposal": "Handelsstreik und eigentliche Belagerung trennen; Dauer nach maßgeblicher Festlegung angleichen."
+    },
+    {
+      "id": "FB-CGPT-0010",
+      "category": "Chronologie",
+      "severity": "gering",
+      "status": "bestätigt",
+      "title": "Zollhöhe für nordische Händler",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L45-L46",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L304-L308"
+      ],
+      "evidence": "Zeitleiste nennt verdoppelten Zoll beim Streit 841; Kapitel unterscheidet Verdoppelung für Fremde und Verdreifachung für Nordmänner.",
+      "proposal": "Zeitleiste für Ketils konkreten Streit auf verdreifachten Zoll präzisieren."
     }
   ],
   "coverage": [
@@ -59,7 +154,12 @@
     "Themenband Wirtschaft und Handel, Land-, Alm- und Forstwirtschaft, Nahverkehr, Sehenswürdigkeiten und Tourismus: ausgewählte Zahlen und Querbezüge",
     "Organisationsband Rettungsdienst: ausgewählte Personal-, Dienst- und Fahrzeugangaben",
     "Geschichtsbuch und Ortsband Neelville: Gründung, ausgewählte historische Querbezüge",
-    "Sieben Vollprofile: Geburtsdaten und ausgewählte Verwandtschafts-/historische Bezüge"
+    "Sieben Vollprofile: Geburtsdaten und ausgewählte Verwandtschafts-/historische Bezüge",
+    "Geschichtsbuch: Zeitleiste, Kapitel 2–15 und Einwohnerentwicklung; Kapitel 1 nur Anfangspassagen",
+    "Bauwerksbücher Burg, Kathedrale, Kloster: gezielte historische Fundstellen",
+    "Ortsbände Neelville, Glenhaven, Candlewick: historische Stichproben",
+    "Kirchenband, Landwirtschaftsband, Terminregister, Eishockeyband und Tourismusband: ausgewählte historische Querbezüge",
+    "Rahmenfestlegung, Ausnahmenregister und eigenes Arbeitsregelwerk berücksichtigt"
   ],
-  "note": "Teilprüfung; keine Vollprüfung, kein mechanischer Lauf, kein Claude-Abgleich."
+  "note": "Thematische historische Teilprüfung ergänzt; kein Vollprüfstand, kein Claude-Abgleich."
 }
