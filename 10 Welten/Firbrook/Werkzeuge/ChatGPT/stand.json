@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "512c3f91a2b56473b8fc281d4d992ac1ee463fa4",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Geschichte.md"
+    "source_commit": "a0f3755f8de78a4549b3d9dcbdff58680f1e38d5",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Historischer-Gesamtpruefbericht.md"
   },
   "findings": [
     {
@@ -146,6 +146,160 @@
       ],
       "evidence": "Zeitleiste nennt verdoppelten Zoll beim Streit 841; Kapitel unterscheidet Verdoppelung für Fremde und Verdreifachung für Nordmänner.",
       "proposal": "Zeitleiste für Ketils konkreten Streit auf verdreifachten Zoll präzisieren."
+    },
+    {
+      "id": "FB-CGPT-0011",
+      "category": "Historische Identität",
+      "severity": "hoch",
+      "status": "bestätigt",
+      "title": "Sieben unterschiedliche Opfer des Bürgeraufstands 1848",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L704-L708",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nord.md#L86-L89",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L551-L552"
+      ],
+      "evidence": "Geschichtsbuch und Unterstadt: Roderick Lamont, Bridget Maxwell, Gregor Urquhart, Agnes McQueen, Martha Dunne, René Gaillard, Colin Sweeney. Rathausgedenktafel: Seumas Ó Briain, Wallace MacConnachie, Nesta Corbet, Peadar Ó Ruairc, Ronald Tirel, Blodwen MacOmish, Gaston le Breton. Keine Übereinstimmung.",
+      "proposal": "Nach Freigabe die Rathausliste an die führende Geschichtsbuchliste angleichen; alle Namensregister und Gedenkorte danach überprüfen."
+    },
+    {
+      "id": "FB-CGPT-0012",
+      "category": "Historische Topografie",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Standort des Kornspeichers von 540",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2338-L2342",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nord.md#L76-L79",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nord.md#L225-L230",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L2959-L2963"
+      ],
+      "evidence": "Burgbuch und Gebäudeführer: Speicher neben der Halle auf der Kuppe, keine oberirdischen Reste. Unterstadt: heutiger Speicher am Fuß des Hügels an derselben Stelle wie der Speicher von 540.",
+      "proposal": "Ursprungsstandort entscheiden; gegebenenfalls spätere Verlegung belegen und heutige Bäckerei erhalten."
+    },
+    {
+      "id": "FB-CGPT-0013",
+      "category": "Chronologie",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_West.md#L36-L39",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L450-L454",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L635-L638"
+      ],
+      "evidence": "Frühe Fischer beliefern den Markt unter der Burg, dessen Gründung die späteren Quellen Smertula um 1180 zuschreiben. Informeller älterer Tauschplatz oder geraffte Erzählung möglich.",
+      "proposal": "Frühen Tauschhandel vom späteren institutionalisierten Markt unterscheiden."
+    },
+    {
+      "id": "FB-CGPT-0014",
+      "category": "Infrastrukturgeschichte",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Kanal in Fischerwiek vor seinem Bau",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_West.md#L46-L49",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L594-L596"
+      ],
+      "evidence": "Im Abschnitt 1210–1260 tränken Säumer ihre Tiere am Kanal; Mühlkanal entsteht 1520–1560. Falls anderer Kanal gemeint ist, ist er nicht bezeichnet.",
+      "proposal": "Gewässer konkret benennen oder späteren Brauch in passende Epoche verschieben."
+    },
+    {
+      "id": "FB-CGPT-0015",
+      "category": "Infrastrukturgeschichte",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Hauptwache um 1885 am erst 1908 angelegten Aubry-Ring",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Ost.md#L65-L68",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L758-L760",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Dienstgebaeudebuch_Feuerwache.md#L23-L24",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L1692-L1695"
+      ],
+      "evidence": "Der Viertelband verbindet den Bau des Nordflügels um 1885 mit dem neuen Aubry-Ring; dessen Anlage datiert auf 1908.",
+      "proposal": "Wache an der damaligen Straße bzw. am heutigen Ring verorten; Ringanbindung ab 1908."
+    },
+    {
+      "id": "FB-CGPT-0016",
+      "category": "Infrastrukturgeschichte",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Spritzenhaus Nordwest 1864 am Ring",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nordwest.md#L81-L84",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nordwest.md#L101-L104",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L2308-L2314"
+      ],
+      "evidence": "Die historische Beschreibung nennt ein Steincottage am Ring 1864; der Aubry-Ring folgt 1908. Rückblickende Verortung möglich.",
+      "proposal": "Am heutigen Aubry-Ring formulieren."
+    },
+    {
+      "id": "FB-CGPT-0017",
+      "category": "Medizingeschichte",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Spital der Nuala und Klosterbrunn",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nordwest.md#L56-L59",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L91-L91",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L1176-L1190",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Gesundheitsversorgung.md#L343-L343"
+      ],
+      "evidence": "Viertelband suggeriert, Spital, Kur und Krankenhaus seien nach Klosterbrunn gekommen; ursprüngliches Spital vor dem Untertor, im Gebäudeführer Neustadt. Pflege im Kloster ist davon zu unterscheiden.",
+      "proposal": "Spital am Untertor und spätere medizinische Entwicklung Klosterbrunns ausdrücklich trennen."
+    },
+    {
+      "id": "FB-CGPT-0018",
+      "category": "Organisationsgeschichte",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Feuerwehr vor 1862",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L684-L688",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L710-L712",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Feuerwehr.md#L32-L34"
+      ],
+      "evidence": "1817 heißt es, Feuerwehr gebe es noch nicht; 1862 besteht Pflichtfeuerwehr. Gründungsjahr der Pflichtfeuerwehr nicht angegeben, also kein sicherer Widerspruch.",
+      "proposal": "Klären, ob Pflichtfeuerwehr 1817 schon bestand; gegebenenfalls freiwillige/organisierte Feuerwehr präzisieren."
+    },
+    {
+      "id": "FB-CGPT-0019",
+      "category": "Verfassungsgeschichte",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Eigene Einnahmen und Verwaltung erst 1724",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L456-L464",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L502-L506",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Stadtbuch.md#L103-L106",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Stadtverwaltung.md#L33-L45"
+      ],
+      "evidence": "Marktpfennig ab 1210 und halber Zoll ab 1316 sind Einnahmen; 1724 wird erstmals eigene sichere Einnahme und Verwaltung behauptet. Sicher/allein verfügbares Zolleinkommen kann gemeint sein.",
+      "proposal": "1724 als vollständige Zollhoheit und Ausbau der Verwaltung beschreiben, nicht als erstmalige eigene Einnahmen."
+    },
+    {
+      "id": "FB-CGPT-0020",
+      "category": "Baugeschichte",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Steinhalle und Holzhallen der frühen Fürsten",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L264-L266",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2338-L2342"
+      ],
+      "evidence": "Burgbuch nennt um 30 v. Chr. eine Steinhalle, Geschichtsbuch später hölzerne Hallen. Koexistenz möglich, Material der jeweils gemeinten Halle nicht eindeutig.",
+      "proposal": "Steinhalle und spätere hölzerne Nebengebäude oder Ersatzbauten unterscheiden."
+    },
+    {
+      "id": "FB-CGPT-0021",
+      "category": "Redaktion",
+      "severity": "gering",
+      "status": "bestätigt",
+      "title": "Zeitleiste nicht vollständig chronologisch sortiert",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L135-L154"
+      ],
+      "evidence": "1905 folgt 1907–1909; 1926 folgt 1913 vor 1918; 1924 folgt 1925; 1931 folgt 1934.",
+      "proposal": "Zeilen chronologisch sortieren, ohne Jahreszahlen zu ändern."
     }
   ],
   "coverage": [
@@ -159,7 +313,14 @@
     "Bauwerksbücher Burg, Kathedrale, Kloster: gezielte historische Fundstellen",
     "Ortsbände Neelville, Glenhaven, Candlewick: historische Stichproben",
     "Kirchenband, Landwirtschaftsband, Terminregister, Eishockeyband und Tourismusband: ausgewählte historische Querbezüge",
-    "Rahmenfestlegung, Ausnahmenregister und eigenes Arbeitsregelwerk berücksichtigt"
+    "Rahmenfestlegung, Ausnahmenregister und eigenes Arbeitsregelwerk berücksichtigt",
+    "Geschichtsbuch: bisherige Prüfung Zeitleiste, Kapitel 2–15, Einwohnerentwicklung; Kapitel 1 nur teilweise",
+    "Stadtbuch Kapitel 2 vollständig",
+    "Alle drei Ortsbände Kapitel 2 vollständig",
+    "Alle sechs Viertelbände Kapitel 2 vollständig",
+    "Bauwerksbücher Burg, Kathedrale, Kloster, Rennstrecke und Gebäudeführer: gezielte historische Gegenstellen",
+    "Historische Kapitel der acht Organisationsbände (Bergbahnen, Bergwacht, Feuerwehr, Polizei, Rennstrecke, Rettungsdienst, Stadtverwaltung, Stadtwerke) abgerufen, ausgewählte Aussagen abgeglichen",
+    "Themenbände Bildung, Gesundheit, Kirche, Infrastruktur, Nahverkehr, Landwirtschaft, Tourismus, Kultur, Wirtschaft, Sport, Weihnachten, Behörden, Kitas; kleine Vereine, Vereinsbücher Fußball, Eishockey, Handball, Motorsport, Ortsnamenregister, öffentliches Netz und Terminregister: gezielte historische Stichproben"
   ],
-  "note": "Thematische historische Teilprüfung ergänzt; kein Vollprüfstand, kein Claude-Abgleich."
+  "note": "Erweiterte historische Themenprüfung mit vollständigen Geschichtskapiteln der Stadt-, Orts- und Viertelbände; übrige Bände stichprobenartig. Kein vollständiger historischer oder weltweiter Prüfstand."
 }
