@@ -14,7 +14,7 @@
 <rect x="26" y="45" width="15" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Hofladen -->
 <rect x="97" y="24" width="11" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Stall für Schafe und Ziegen -->
 <rect x="47" y="58" width="40" height="20" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Laufstall -->
-<rect x="108" y="24" width="5.5" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.55"/><!-- überdachter Auslauf -->
+<rect x="108" y="24" width="7" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.55"/><!-- überdachter Auslauf -->
 <path d="M47 78 L87 78" stroke="#f4f1ea" stroke-width="1.2"/><!-- offene Südseite des Laufstalls zur Winterweide -->
 <text x="162" y="30" font-family="Georgia, serif" font-size="5" fill="#1a1a1a" text-anchor="middle">Schaf- und Ziegenweide</text>
 <text x="162" y="37" font-family="Georgia, serif" font-size="4" fill="#5a584f" text-anchor="middle">rund 1 ha</text>

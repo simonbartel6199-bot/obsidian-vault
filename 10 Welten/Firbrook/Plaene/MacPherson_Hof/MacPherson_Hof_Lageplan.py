@@ -63,7 +63,7 @@ rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, 
 w(f'<rect x="104" y="-14" width="6" height="34" fill="{P["weg"]}"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->')
 w(f'<path d="M104 -14 L110 -14" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->')
 rect(97, 24, 11, 22, P["holz"], "Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten")
-rect(108, 24, 5.5, 22, P["holz"], "Überdachter Auslauf 5,5 x 22 m (121 m²) an der Ostwand, offen zur Weide, Pultdach, Tor auf die Schaf- und Ziegenweide; Stall und Auslauf zusammen 363 m²", extra='fill-opacity="0.55" stroke-dasharray="1 0.5"')
+rect(108, 24, 7, 22, P["holz"], "Überdachter Auslauf 7 x 22 m (154 m²) an der Ostwand, offen zur Weide, Pultdach, Tore auf die Schaf- und Ziegenweide; Stall und Auslauf zusammen 396 m², als Offenstall", extra='fill-opacity="0.55" stroke-dasharray="1 0.5"')
 rect(47, 58, 40, 20, P["holz"], "Laufstall für die Rinder 40 x 20 m, Futtertisch in der Mitte, nach Süden offen zur Winterweide; Liege- und Futterplatz im Winter, zum Kalben, bei Unwetter und für kranke Tiere")
 rect(89, 62, 10, 15, P["bau"], "Mistplatte 10 x 15 m mit Mauer", extra='fill-opacity="0.55"')
 kreis(104.5, 58, 5, P["acker"], "Fermenter der Biogasanlage, Ø 10 m")
@@ -173,7 +173,7 @@ for x, y, b, h, k in ((48, -14, 56, 9, "Gerätehalle"), (48, 3, 30, 18, "Scheune
                       (25, 21, 16, 11, "Wohnhaus"), (5, 23, 10, 8, "Wohnhaus 2"), (26, 45, 15, 11, "Hofladen"),
                       (97, 24, 11, 22, "Stall für Schafe und Ziegen"), (47, 58, 40, 20, "Laufstall")):
     ur(x, y, b, h, P["holz"] if k not in ("Wohnhaus", "Wohnhaus 2", "Hofladen", "Scheune") else P["stein"], k, sw=0.4)
-ur(108, 24, 5.5, 22, P["holz"], "überdachter Auslauf", sw=0.3, extra='fill-opacity="0.55"')
+ur(108, 24, 7, 22, P["holz"], "überdachter Auslauf", sw=0.3, extra='fill-opacity="0.55"')
 u(f'<path d="M47 78 L87 78" stroke="{P["papier"]}" stroke-width="1.2"/><!-- offene Südseite des Laufstalls zur Winterweide -->')
 # Beschriftung
 ut(162, 30, "Schaf- und Ziegenweide", 5); ut(162, 37, "rund 1 ha", 4, P["schrift2"])
