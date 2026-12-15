@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -28 138 132" width="1380" height="1320">
 <rect x="-14" y="-28" width="138" height="132" fill="#8fa87a"/><!-- Weide und Wiese rund um die Hofstelle -->
 <path d="M-10 -28 L-6 30 L0 39" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg, Feldweg 4 m, rund 1,8 km nach Nordwesten -->
-<rect x="0" y="-14" width="110" height="94" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6" stroke-dasharray="2 1"/><!-- Hofstelle 110 x 94 m, rund 1,0 ha (Entwurf) -->
-<path d="M-8 -18 L112 -18" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden (Entwurf) -->
-<rect x="48" y="-14" width="56" height="9" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle 56 x 9 m, Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte (Entwurf) -->
-<rect x="48" y="-5" width="56" height="8" fill="#cbbfa2"/><!-- Fahrweg vor der Gerätehalle, 8 m, gepflastert, bis zur Durchfahrt (Entwurf) -->
+<rect x="0" y="-14" width="110" height="94" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6" stroke-dasharray="2 1"/><!-- Hofstelle 110 x 94 m, rund 1,0 ha -->
+<path d="M-8 -18 L112 -18" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden -->
+<rect x="48" y="-14" width="56" height="9" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle 56 x 9 m, Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte -->
+<rect x="48" y="-5" width="56" height="8" fill="#cbbfa2"/><!-- Fahrweg vor der Gerätehalle, 8 m, gepflastert, bis zur Durchfahrt -->
 <path d="M48 -5 L104 -5" stroke="#f4f1ea" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Südseite der Gerätehalle -->
-<rect x="0" y="-14" width="45" height="14" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.25"/><!-- Wiese im Nordstreifen (Entwurf) -->
+<rect x="0" y="-14" width="45" height="14" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.25"/><!-- Wiese im Nordstreifen -->
 <rect x="0" y="0" width="45" height="33" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.2" fill-opacity="0.55"/><!-- Obstgarten mit Bauerngarten 45 x 33 m, hinter den beiden Wohnhäusern -->
 <path d="M0 36 L47 36 L47 42 L0 42 Z" fill="#cbbfa2"/><!-- Hofeinfahrt von Westen, 6 m breit, gepflastert, mit Hoftor an der Grenze -->
 <rect x="25" y="21" width="16" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.6" /><!-- Wohnhaus 16 x 11 m, Feldstein, weiß gekalkt, Schieferdach; Alison, Dónal, Cilian, Rhiannon -->
@@ -22,18 +22,18 @@
 <path d="M16.3 45 L16.3 51" stroke="#f4f1ea" stroke-width="0.3"/>
 <path d="M19.7 45 L19.7 51" stroke="#f4f1ea" stroke-width="0.3"/>
 <rect x="0" y="66" width="45" height="14" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.2" fill-opacity="0.35"/><!-- Wiese mit Linde und Bank vor dem Laden, Kräuter am Weg -->
-<rect x="3" y="58.5" width="12" height="6" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Carport aus Holz 12 x 6 m, vier Stellplätze für die Autos des Hofs und der Familie (Entwurf) -->
-<rect x="3" y="56" width="12" height="2.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05" /><!-- Zufahrt zum Carport vom Parkplatz (Entwurf) -->
-<rect x="41.5" y="45" width="4" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Unterstand für das Marktmobil 4 x 10 m beim Hofladen, mit Stromanschluss für die Kühlung (Entwurf) -->
+<rect x="3" y="58.5" width="12" height="6" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Carport aus Holz 12 x 6 m, vier Stellplätze für die Autos des Hofs und der Familie -->
+<rect x="3" y="56" width="12" height="2.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05" /><!-- Zufahrt zum Carport vom Parkplatz -->
+<rect x="41.5" y="45" width="4" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Unterstand für das Marktmobil 4 x 10 m beim Hofladen, mit Stromanschluss für die Kühlung -->
 <rect x="47" y="25" width="40" height="30" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.2" /><!-- Hofplatz 40 x 30 m, Natursteinpflaster, Wendefläche für Lkw und Marktmobil -->
 <rect x="47" y="19" width="63" height="5" fill="#cbbfa2"/><!-- Fahrweg vor Scheune und Maschinenhalle, 5 m, an die Tore und zur Durchfahrt, Natursteinpflaster -->
 <rect x="87" y="25" width="9" height="33" fill="#cbbfa2"/><!-- Fahrweg an der Ostseite, 9 m, zum Schaf- und Ziegenstall, zum BHKW und zur Mistplatte, Natursteinpflaster -->
 <rect x="47" y="55" width="50" height="3" fill="#cbbfa2"/><!-- Vorplatz am Laufstall, 3 m, an die Tore des Futtertischs, Natursteinpflaster -->
 <rect x="96" y="55" width="3" height="7" fill="#cbbfa2"/><!-- Zufahrt zu Fermenter und Mistplatte, Natursteinpflaster -->
 <rect x="48" y="3" width="30" height="18" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Scheune 30 x 18 m, Feldstein, Heuboden und Werkstattecke -->
-<rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle 24 x 15 m, Holz auf Steinsockel, drei Tore zum Hof (Entwurf) -->
-<rect x="104" y="-14" width="6" height="34" fill="#cbbfa2"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz (Entwurf) -->
-<path d="M104 -14 L110 -14" stroke="#2a2622" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg (Entwurf) -->
+<rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle 24 x 15 m, Holz auf Steinsockel, drei Tore zum Hof -->
+<rect x="104" y="-14" width="6" height="34" fill="#cbbfa2"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->
+<path d="M104 -14 L110 -14" stroke="#2a2622" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->
 <rect x="97" y="24" width="11" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten -->
 <rect x="47" y="58" width="40" height="20" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Laufstall für die Rinder 40 x 20 m, Winterstall, Futtertisch in der Mitte -->
 <rect x="89" y="62" width="10" height="15" fill="#5c5442" stroke="#2a2622" stroke-width="0.4" fill-opacity="0.55"/><!-- Mistplatte 10 x 15 m mit Mauer -->

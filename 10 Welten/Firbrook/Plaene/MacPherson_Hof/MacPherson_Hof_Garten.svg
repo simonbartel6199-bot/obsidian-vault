@@ -56,9 +56,9 @@
 <text x="24.75" y="57.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle">Kräuter</text>
 <rect x="30" y="42.6" width="2.5" height="1.0" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Milchkannen mit Blumen neben der Ladentür -->
 <rect x="0" y="66" width="45" height="14" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.25"/><!-- Wiese 45 x 14 m -->
-<rect x="3" y="58.5" width="12" height="6" fill="#a8845a" stroke="#2a2622" stroke-width="0.2" /><!-- Carport aus Holz, vier Stellplätze (Entwurf) -->
+<rect x="3" y="58.5" width="12" height="6" fill="#a8845a" stroke="#2a2622" stroke-width="0.2" /><!-- Carport aus Holz, vier Stellplätze -->
 <text x="9" y="61.9" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Carport</text>
-<rect x="41.5" y="45" width="4" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.2" /><!-- Unterstand für das Marktmobil (Entwurf) -->
+<rect x="41.5" y="45" width="4" height="10" fill="#a8845a" stroke="#2a2622" stroke-width="0.2" /><!-- Unterstand für das Marktmobil -->
 <text x="43.5" y="50.3" font-family="Georgia, serif" font-size="0.6" fill="#1a1a1a" text-anchor="middle">Markt-</text>
 <text x="43.5" y="51.1" font-family="Georgia, serif" font-size="0.6" fill="#1a1a1a" text-anchor="middle">mobil</text>
 <circle cx="26" cy="73" r="6.5" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Linde, Krone Ø 13 m -->
