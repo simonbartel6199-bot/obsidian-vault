@@ -71,7 +71,7 @@
 
 **Softwareentwickler im Homeoffice.** Tristan arbeitet seit 2022 als Softwareentwickler bei einem Softwarehaus außerhalb des Tals. Er baut Webanwendungen und die Schnittstellen dahinter, für Kunden aus ganz verschiedenen Branchen; was er gerade programmiert, wechselt mit dem Projekt. Nach dem Abitur 2018 an den MacCorquodale-Schulen, im selben Jahrgang wie Simon Bartel, studierte er außerhalb des Tals Informatik. Nach dem Studium zog er 2022 zurück zu ihr an die Blandovikastraße; seit ihrem Tod 2023 gehört ihm das Haus, und er arbeitet von dort aus.
 
-**Ein Arbeitstag.** Montags bis freitags, Kernzeit von neun bis drei, der Rest ist frei einteilbar. Der Schreibtisch steht im Zimmer unter dem Dach mit Blick auf die Straße, der Hund liegt darunter. Vormittags Besprechungen per Video, nachmittags die ruhigen Stunden, in denen er am meisten schafft. Ein paarmal im Jahr fährt er mit dem Zug für zwei, drei Tage zur Firma.
+**Ein Arbeitstag.** Montags bis freitags, Kernzeit von neun bis drei, der Rest ist frei einteilbar. Der Schreibtisch steht im Zimmer unter dem Dach mit Blick auf die Straße, der Hund liegt darunter. Vormittags Besprechungen per Video, nachmittags die ruhigen Stunden, in denen er am meisten schafft. Einmal im Monat fährt er mit dem Zug für einen Tag zur Firma, ein paarmal im Jahr für zwei, drei Tage.
 
 **Was er gut kann, was nicht.** Er findet Fehler, die andere übersehen, weil er geduldig ist und ein Problem so lange zerlegt, bis es klein genug ist. Seine Kolleginnen und Kollegen schätzen, dass er Dinge zu Ende bringt. Schlecht ist er darin, Schluss zu machen: Wenn ihn etwas packt, sitzt er abends noch daran. Und Präsentationen vor vielen Leuten mag er nicht.
 

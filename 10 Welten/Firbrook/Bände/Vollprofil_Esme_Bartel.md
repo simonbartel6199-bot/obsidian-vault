@@ -219,7 +219,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 ### XIV · Typischer Alltag
 
-**Ladentag, dienstags bis freitags.** Sie steht um halb sieben auf, dienstags, wenn die Lieferung kommt, schon um fünf, und das Outfit dauert länger als das Frühstück, das ausfällt. Kurz nach halb acht geht sie los und holt den Scone im Café am Park. Ab acht steht sie mit Kira Pendleton im Laden bis 18 Uhr: Sträuße für die Krankenhausbesucher, Kränze für den Friedhof, Bestellungen und Fotos fürs Konto. Mittags isst sie aus der Dose zwischen zwei Sträußen. Gegen halb sieben ist sie zu Hause. **Donnerstags** ist um 19:30 Uhr Training in der Dreifeldhalle, danach Nudeln. An den anderen Abenden: Outfits, Nachrichten an Simon, Serien. Und manchmal um elf ein „komm vorbei“ von Frédérique.
+**Ladentag, dienstags bis freitags.** Sie steht um halb sieben auf, dienstags, wenn die Lieferung kommt, schon um fünf, und das Outfit dauert länger als das Frühstück, das ausfällt. Kurz nach halb acht geht sie los und holt den Scone im Café am Park; dienstags geht sie schon vor sechs und holt ihn, sobald das Café aufmacht. Ab acht steht sie mit Kira Pendleton im Laden bis 18 Uhr: Sträuße für die Krankenhausbesucher, Kränze für den Friedhof, Bestellungen und Fotos fürs Konto. Mittags isst sie aus der Dose zwischen zwei Sträußen. Gegen halb sieben ist sie zu Hause. **Donnerstags** ist um 19:30 Uhr Training in der Dreifeldhalle, danach Nudeln. An den anderen Abenden: Outfits, Nachrichten an Simon, Serien. Und manchmal um elf ein „komm vorbei“ von Frédérique.
 
 **Montag.** Der Laden ist zu. Sie schläft aus, wäscht, räumt die Kleiderstangen um und geht in der Neustadt einkaufen, meistens mehr als geplant. Abends um 19:30 Uhr ist Training.
 

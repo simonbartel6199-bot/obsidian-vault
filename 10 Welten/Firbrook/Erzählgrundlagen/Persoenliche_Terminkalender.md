@@ -72,7 +72,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Montag ab 19:30 Uhr — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
 
-**Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags kommt die Lieferung** · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton · [[Viertelband_Nordwest|Viertelband Nordwest]]
+**Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt** · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton · [[Viertelband_Nordwest|Viertelband Nordwest]]
 
 **Donnerstag ab 19:30 Uhr — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
 
@@ -90,7 +90,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **September bis Juni — Spielzeit der zweiten Mannschaft; spielfrei von Weihnachten bis Anfang Februar, an Ostern und Pfingsten** · Firbrook HK · *lose* · [[Spielplaene#2.1 · Rahmen|Spielpläne, Kap. 2.1]]
 
-**Sonntag vor einem Feiertag, 8 bis 12 Uhr — Laden statt Gottesdienst** · Blumen Pendleton · *beweglich*
+**Sonntage vor Feiertagen, Muttertag, zu Allerheiligen, die Adventssonntage und vor Ostern, 8 bis 12 Uhr — Laden; den Kindergottesdienst übernimmt jemand anderes aus der Gemeinde** · Blumen Pendleton · *beweglich*
 
 ## 3 · Justine Charbonneau
 
@@ -162,6 +162,8 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 **Sonntag, 10 Uhr — Messe, in der Bank der Großmutter** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender#3 · Glenhaven|Terminkalender, Kap. 3]]
 
 **Einmal im Monat — ein Tag in der Firma, mit der Linie 2 zum Bahnhof und weiter mit dem Zug; den Hund nimmt Kyle oder Justine** · Softwarehaus außerhalb des Tals · *lose*
+
+**Ein paarmal im Jahr — zwei, drei Tage in der Firma, mit dem Zug; den Hund nimmt Kyle oder Justine** · Softwarehaus außerhalb des Tals · *lose*
 
 ### Jahreslauf
 
