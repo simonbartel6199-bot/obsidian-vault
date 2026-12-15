@@ -57,7 +57,7 @@
 *zeitlos:* Bonnie, Glenna **(1)**, Deenah, Ivera, Muira **(1)**, Mór, Muirne **(1)**, Murron **(1)**, Rowan **(1)**, Morag **(5)**, Rosie **(2)**, Margot **(2)**
 
 ### Walisisch
-*vor 1955:* Blodwen **(1)**, Gwladys **(1)**, Glenys **(2)**, Winifred **(1)**, Winnifred, Olwen **(1)**, Olwyn **(1)**, Nesta **(1)**, Gwenfrewi
+*vor 1955:* Blodwen, Gwladys **(1)**, Glenys **(2)**, Winifred **(1)**, Winnifred, Olwen **(1)**, Olwyn **(1)**, Nesta, Gwenfrewi
 *1955–1970:* Glenda, Glynis **(1)**, Gwyneth **(2)**, Carol, Margaret **(1)**, Mary, Patricia **(1)**, Susan, Helen, Elizabeth **(1)**
 *1970–1985:* Bronwen **(2)**, Bronwyn **(1)**, Rhian **(2)**, Sian **(2)**, Nerys **(3)**, Meriel, Claire **(2)**, Lisa, Sarah, Jennifer **(1)**, Jenny, Kathleen **(1)**
 *1985–2000:* Bethan **(1)**, Carys **(1)**, Cerys **(1)**, Ffion **(3)**, Megan **(3)**, Rhiannon **(3)**, Tegan **(2)**, Elin **(1)**, Catrin **(1)**, Delyth **(1)**
@@ -186,7 +186,7 @@
 *nach 2000:* Zacharie, Charles, Émeric, Mathys, Brayden, Hayden, Rhett **(1)**, Colton, Landon, Easton, Bryce, Jackson, Gage, Ryan **(1)**, Nolan **(1)**
 
 ### Schottisch
-*vor 1955:* Hamish **(3)**, Angus **(2)**, Archie **(2)**, Donald **(2)**, Ronald **(2)**, Malcolm **(2)**, Douglas **(1)**, Gordon **(3)**, Kenny **(1)**, Seumas **(3)**, Wallace **(2)**, Rutherford
+*vor 1955:* Hamish **(3)**, Angus **(2)**, Archie **(2)**, Donald **(2)**, Ronald **(1)**, Malcolm **(2)**, Douglas **(1)**, Gordon **(3)**, Kenny **(1)**, Seumas **(2)**, Wallace, Rutherford
 *1955–1970:* Alan **(1)**, Allan **(1)**, Allen **(1)**, Iain **(3)**, Ian **(1)**, Alastair **(1)**, Alistair **(1)**, Alister **(1)**, Alasdair **(3)**, Graham **(1)**, Keith **(1)**, Russell **(1)**, Russel, Roy **(1)**, Stuart **(1)**, Clyde **(1)**, Bruce **(1)**, Boyd, Craig **(1)**
 *1970–1985:* Euan **(1)**, Gavin **(3)**, Grant **(1)**, Scott **(1)**, Scotty **(1)**, Ross **(2)**, Fraser **(2)**, Duncan **(3)**, Murray **(1)**, Cameron **(1)**, Campbell **(2)**, Glenn **(2)**
 *1985–2000:* Callum **(4)**, Calum **(1)**, Lewis **(1)**, Jamie **(1)**, Ruairi **(2)**, Ruairidh **(1)**, Ruaridh **(2)**, Rory **(4)**, Lachlan **(4)**, Fergus **(3)**, Kerr **(1)**, Innes **(1)**, Struan **(3)**, Finlay **(3)**, Findlay **(1)**, Kyle **(1)**, Teàrlach **(1)**
@@ -202,7 +202,7 @@
 *zeitlos:* Adeon, Teagan **(1)**, Afon, Arawn, Brac, Brychan **(1)**, Cadel **(1)**, Cadoc **(1)**, Cynwrig **(2)**, Dalvin, Deri, Derwen **(1)**, Elisud **(1)**, Emrys **(2)**, Ened, Enian, Eurin, Gildas **(1)**, Gwalchgwyn, Hrys, Janto **(1)**, Kimball, Kynan **(1)**, Llewellyn **(1)**, Madoc **(1)**, Maredudd **(1)**, Marmaduke, Maxen **(1)**, Nye **(1)**, Padrig, Reece, Sadwyn **(1)**, Sath, Sion, Slevin, Tarrant, Treva **(1)**, Trevyn, Uther, Vaughan **(1)**, Yale, Yvain, Ywain **(1)**, Caeriw, Cynbel **(1)**, Kendal, Kendall, Aedan, Aedd **(1)**, Aeron, Amaethon, Aneira, Aneurin **(1)**, Anwell, Anwyll **(1)**, Arjan, Artie **(1)**, Awin, Beavan, Bedwyr **(1)**, Bevan, Blegywryd, Bobi, Brice **(1)**, Brinthan, Gawain, Taliesin **(1)**, Iolyn **(1)**, Madox, Cederic **(1)**, Floyd **(2)**, Tudor **(1)**, Rhys **(2)**, Tudwal **(1)**
 
 ### Französisch
-*vor 1955:* Achille **(1)**, Alphonse, Anatole **(1)**, Armand **(1)**, Edmond **(1)**, Fernand **(1)**, Firmin **(1)**, Gaston **(2)**, Honoré **(1)**, Isidore **(1)**, Lazare **(1)**, Marcellin **(1)**, Maurice, Octave **(1)**, Prosper **(1)**, Raoul, Raymond **(1)**, Roger, René **(1)**, Gustave, Hippolyte **(1)**, Léon, Léopold, Napoléon
+*vor 1955:* Achille **(1)**, Alphonse, Anatole **(1)**, Armand **(1)**, Edmond **(1)**, Fernand **(1)**, Firmin **(1)**, Gaston **(1)**, Honoré **(1)**, Isidore **(1)**, Lazare **(1)**, Marcellin **(1)**, Maurice, Octave **(1)**, Prosper **(1)**, Raoul, Raymond **(1)**, Roger, René **(1)**, Gustave, Hippolyte **(1)**, Léon, Léopold, Napoléon
 *1955–1970:* Alain, André **(1)**, Bernard, Claude, Didier **(1)**, Gérard **(2)**, Gilbert **(1)**, Jacques, Jean, Jean-Claude, Michel, Philippe, Pierre, Roland, Serge, Thierry, Patrice **(1)**, Pascal, Denis, Hervé, Yves **(1)**
 *1970–1985:* Arnaud, Benoît **(4)**, Bertrand **(1)**, Cédric **(1)**, Christophe **(2)**, Damien **(1)**, Éric, Fabien **(1)**, Frédéric, Guillaume **(1)**, Julien **(1)**, Laurent **(2)**, Lionel **(1)**, Loïc, Mickaël, Nicolas **(1)**, Olivier **(1)**, Sébastien, Sylvain **(1)**, Xavier, Jérôme **(1)**, Joël
 *1985–2000:* Bastien **(1)**, Adrien **(1)**, Alexandre **(1)**, Alexis, Antoine **(1)**, Aurélien **(1)**, Baptiste **(1)**, Clément **(1)**, Florent **(2)**, Kévin, Mathieu **(1)**, Matthieu **(1)**, Maxime **(1)**, Quentin, Romain **(1)**, Thibault **(1)**, Vincent, Jérémie, Lucien **(3)**, Gaëtan
@@ -218,7 +218,7 @@
 *zeitlos:* Henrik **(3)**, Lars **(3)**, Ivar **(3)**, Mikael **(1)**, Mads **(1)**, Anders **(1)**
 
 ### Keltisch und irisch
-*vor 1955:* Peadar **(2)**, Séamus **(1)**, Muiris **(1)**, Proinsias **(1)**, Turlough **(1)**, Laoghaire **(1)**
+*vor 1955:* Peadar **(1)**, Séamus **(1)**, Muiris **(1)**, Proinsias **(1)**, Turlough **(1)**, Laoghaire **(1)**
 *1955–1970:* Dónal **(2)**, Colm **(2)**, Cathal **(2)**, Éamonn **(1)**, Eamon **(1)**
 *1970–1985:* Ciarán **(3)**, Kieran **(1)**, Niall **(1)**, Brendan **(1)**, Breandán **(1)**, Conor **(2)**, Declan **(1)**, Fergal **(1)**, Fearghal **(2)**
 *1985–2000:* Cian **(2)**, Darragh **(2)**, Diarmuid **(1)**, Oisín **(1)**, Cormac **(2)**, Tiernan **(1)**, Shay **(2)**, Cilian **(1)**
@@ -492,9 +492,9 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 **Für Personen der Geschichte ab etwa 1300** und für alte Familien bis heute. Familiennamen verfestigen sich im Tal zuerst bei Adel, Burgmannen und Bürgern der Stadt (ab etwa 1300), dann in Unterstadt und Vorland (bis etwa 1550), zuletzt im Kessel und auf abgelegenen Höfen (um 1600–1700), wo sich Vatersnamen am längsten halten. Im Geschichtsbuch tragen Personen erst ab Kapitel 13 (1816) ihren Familiennamen.
 
-*irisch:* Ó Briain **(1)**, Ó Néill **(1)**, Ó Conchobhair **(1)**, Mac Cárthaigh, Ó Ceallaigh **(1)**, Ó Dubhghaill **(1)**, Mac Mathúna, Ó Floinn **(1)**, Ó Muirchertaigh, Ó Ruairc **(1)**, Mac Giolla Phádraig, Ó Súilleabháin **(1)**, Ó Donnchadha **(2)**, Mac Diarmada, Ó Laoghaire **(3)**, Ó hEadhra, Mac Aodha, Ó Cearbhaill, Ó Maolagáin **(1)**, Ó Riain **(1)**
-*schottisch:* MacGillivray **(1)**, MacAulay **(1)**, MacKinlay **(1)**, MacLachlan **(1)**, MacNicol **(1)**, MacRory **(1)**, MacIain **(2)**, MacEachern **(3)**, MacIver **(1)**, MacQuarrie **(4)**, MacFie **(2)**, MacGillebride **(2)**, MacCorquodale **(1)**, MacIlwraith **(1)**, MacPhail **(1)**, MacOmish **(1)**, MacConnachie **(1)**, MacGlashan **(1)**, MacAskill **(1)**, MacCrimmon **(1)**
-*normannisch:* FitzOsbern, FitzHamon **(1)**, Fitz-Néel **(4)**, le Roux, le Breton **(1)**, Malet **(1)**, Giffard **(1)**, Basset **(1)**, Crespin **(1)**, de la Haye **(2)**, Mauduit **(1)**, Paynel **(1)**, Peverel **(1)**, Talbot **(2)**, Tirel **(1)**, Picot **(1)**, Lovel **(1)**, Corbet **(1)**, Marmion **(1)**, Pantulf **(1)**
+*irisch:* Ó Briain, Ó Néill **(1)**, Ó Conchobhair **(1)**, Mac Cárthaigh, Ó Ceallaigh **(1)**, Ó Dubhghaill **(1)**, Mac Mathúna, Ó Floinn **(1)**, Ó Muirchertaigh, Ó Ruairc, Mac Giolla Phádraig, Ó Súilleabháin **(1)**, Ó Donnchadha **(2)**, Mac Diarmada, Ó Laoghaire **(3)**, Ó hEadhra, Mac Aodha, Ó Cearbhaill, Ó Maolagáin **(1)**, Ó Riain **(1)**
+*schottisch:* MacGillivray **(1)**, MacAulay **(1)**, MacKinlay **(1)**, MacLachlan **(1)**, MacNicol **(1)**, MacRory **(1)**, MacIain **(2)**, MacEachern **(3)**, MacIver **(1)**, MacQuarrie **(4)**, MacFie **(2)**, MacGillebride **(2)**, MacCorquodale **(1)**, MacIlwraith **(1)**, MacPhail **(1)**, MacOmish, MacConnachie, MacGlashan **(1)**, MacAskill **(1)**, MacCrimmon **(1)**
+*normannisch:* FitzOsbern, FitzHamon **(1)**, Fitz-Néel **(4)**, le Roux, le Breton, Malet **(1)**, Giffard **(1)**, Basset **(1)**, Crespin **(1)**, de la Haye **(2)**, Mauduit **(1)**, Paynel **(1)**, Peverel **(1)**, Talbot **(2)**, Tirel, Picot **(1)**, Lovel **(1)**, Corbet, Marmion **(1)**, Pantulf **(1)**
 *adelig, vom Fürstenhaus abgeleitet:* von Eporedor **(5)**
 *nordisch:* Ketilsson **(1)**, Hrafnsson **(1)**, Ulfsson **(1)**, Ormsson, Grímsson, Steinsson, Bjarnason **(1)**, Hákonsson, Eiríksson, Sveinsson **(1)**, Kolbeinsson, Þorsteinsson, Ásgeirsson, Önundarson, Ragnvaldsson
 
@@ -524,12 +524,12 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 
 | | Register | davon vergeben |
 |---|---|---|
-| Vornamen weiblich | 1416 | 369 |
-| Vornamen männlich | 1443 | 448 |
+| Vornamen weiblich | 1416 | 367 |
+| Vornamen männlich | 1443 | 447 |
 | Vornamen unisex | 130 | 2 |
 | Nachnamen (einfach) | 1373 | 598 |
 | Doppelvornamen und Doppelnachnamen | 567 | 17 |
 | Historische Namen | 184 | 82 |
-| Alte Familiennamen | 76 | 55 |
+| Alte Familiennamen | 76 | 48 |
 
 **Vergeben insgesamt:** 1.289 lebende Personen (Stand 14.12.2026), gezählt über alle Bände, jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine.
