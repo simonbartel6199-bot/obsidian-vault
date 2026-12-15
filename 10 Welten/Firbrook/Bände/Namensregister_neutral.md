@@ -441,7 +441,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 **Deutsch, ohne Bindestrich:** Koch Schwarz, Fischer Wilbert, Wagner Schlarb, Roth Nick, Jung Bockius, Keller Stumm, Schäfer Orth, Bauer Laux, Meyer Lehmann, Richter Sommer, Hahn Engel, Scholz Krüger, König Herrmann, Becker Hahn, Weber Lang, Schmidt Vogt
 
-**Französisch und deutsch:** Cornet-Müller, Brion-Schneider, Allard-Becker, Bouquet-Koch, Collignon-Wagner, Dumont-Roth, Arnaud-Jung, Brunel-Keller, Baron-Frank, Borell-Bauer, André-Hoffmann, Chevalier-Brandt **(1)**, Lefèvre-Roth **(1)**, Cornet Roth, Baron Fuchs, Allard Krause, Brunel **(2)** Vogel, Dumont Peters
+**Französisch und deutsch:** Cornet-Müller, Brion-Schneider, Allard-Becker, Bouquet-Koch, Collignon-Wagner, Dumont-Roth, Arnaud-Jung, Brunel-Keller, Baron-Frank, Borell-Bauer, André-Hoffmann, Chevalier-Brandt **(1)**, Lefèvre-Roth **(1)**, Cornet Roth, Baron Fuchs, Allard Krause, Brunel Vogel, Dumont Peters
 
 **Gemischter Herkunft und deutsch:** Yılmaz-Becker, Kaya-Schneider, Demir-Wagner, Şahin-Koch, Çelik-Jung, Kowalski-Weber, Nowak-Fischer, Wójcik-Schäfer, Rossi-Keller, Russo-Hoffmann, Ferrari-Roth, Popescu-Bauer, Al-Ali-Schmitt, Haddad-Müller, Khalil-Becker **(1)**, Novak-Frank, Kowalczyk-Schmitt **(1)**, Okonkwo-Lang **(1)**, Yılmaz Keller, Nowak Koch, Rossi Schäfer, Popa Wagner, Kaya Huber, Demir Jung, Haddad Bauer
 
@@ -468,7 +468,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 **Bildung:** zusammengesetzte Namen aus belegten gallischen Gliedern, etwa *-rix* (König), *-maros* (groß), *dumno-* (Welt), *vindo-* (weiß, hell), *cintu-* (erst), *-gnatos / -gnata* (geboren), *sego-* (Sieg), *epo-* (Pferd), *ande-* (sehr), *-genos / -genia* (Spross). Männliche Namen enden auf *-os* oder *-rix*, weibliche auf *-a*.
 
 *weiblich:* Ategnata **(1)**, Banna **(1)**, Blandovika **(1)**, Cintugnata **(1)**, Dagovassa **(1)**, Catugnata, Eponina **(1)**, Litumara **(1)**, Matugena **(1)**, Onomaris **(1)**, Dumnogenia, Segomara **(1)**, Senovira **(1)**, Segolitana **(1)**, Toutissa **(1)**, Vindogenia **(1)**, Vindovera **(1)**, Andegnata **(1)**, Biraca **(1)**, Cammia **(1)**, Divixta **(1)**, Ebureta **(1)**, Iantumara **(1)**, Mallisa **(1)**, Nertomara **(1)**, Ollagena, Rigana **(1)**, Smertula **(1)**, Suadugena, Uxela **(1)**
-*männlich:* Andecamulos **(1)**, Ateporix **(1)**, Bellovesos **(1)**, Camulogenos **(1)**, Cassicos **(1)**, Cintugnatos **(1)**, Commios **(1)**, Diviciacos **(1)**, Dubnotalos **(1)**, Gobannitios **(1)**, Dumnorix **(1)**, Eporedorix **(1)**, Esunertos **(1)**, Litaviccos **(1)**, Lucterios **(1)**, Moritasgos **(1)**, Segovesos **(1)**, Senoviros **(1)**, Tasgetios **(1)**, Togirix **(1)**, Vepotalos **(1)**, Vindoros **(1)**, Viridomaros **(1)**, Ambigatos **(1)**, Atepomaros **(1)**, Bituitos **(1)**, Brogimaros **(1)**, Catuvolcos **(1)**, Carantos **(1)*, Excingos **(1)*, Cingetorix **(1)**, Dagodubnos **(1)**, Iantumaros **(1)**, Nertomaros **(1)**, Ollovicos **(1)**, Toutorix **(1)**
+*männlich:* Andecamulos **(1)**, Ateporix **(1)**, Bellovesos **(1)**, Camulogenos **(1)**, Cassicos **(1)**, Cintugnatos **(1)**, Commios **(1)**, Diviciacos **(1)**, Dubnotalos **(1)**, Gobannitios **(1)**, Dumnorix **(1)**, Eporedorix **(1)**, Esunertos **(1)**, Litaviccos **(1)**, Lucterios **(1)**, Moritasgos **(1)**, Segovesos **(1)**, Senoviros **(1)**, Tasgetios **(1)**, Togirix **(1)**, Vepotalos **(1)**, Vindoros **(1)**, Viridomaros **(1)**, Ambigatos **(1)**, Atepomaros **(1)**, Bituitos **(1)**, Brogimaros **(1)**, Catuvolcos **(1)**, Carantos **(1)**, Excingos **(1)**, Cingetorix **(1)**, Dagodubnos **(1)**, Iantumaros **(1)**, Nertomaros **(1)**, Ollovicos **(1)**, Toutorix **(1)**
 
 ### Nordmänner (Frühmittelalter)
 
@@ -524,12 +524,12 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 
 | | Register | davon vergeben |
 |---|---|---|
-| Vornamen weiblich | 1416 | 559 |
-| Vornamen männlich | 1443 | 626 |
-| Vornamen unisex | 130 | 4 |
-| Nachnamen (einfach) | 1373 | 885 |
-| Doppelvornamen und Doppelnachnamen | 567 | 17 |
-| Historische Namen | 184 | 103 |
+| Vornamen weiblich | 1423 | 559 |
+| Vornamen männlich | 1451 | 626 |
+| Vornamen unisex | 129 | 4 |
+| Nachnamen (einfach) | 1389 | 885 |
+| Doppelvornamen und Doppelnachnamen | 565 | 17 |
+| Historische Namen | 191 | 105 |
 | Alte Familiennamen | 76 | 49 |
 
 **Vergeben insgesamt:** 1.289 lebende Personen (Stand 14.12.2026), gezählt über alle Bände, jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine.
