@@ -267,11 +267,11 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Vor jeder Szene wird der Ordner Erzählgrundlagen gelesen**, ganz. Dort liegt alles, was bei jeder Szene gebraucht wird: diese Regeln, die [[Dialogregeln_Firbrook|Dialogregeln]], das [[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]], das [[Privates_Netz_Firbrook|Private Netz]] mit [[Privates_Netz_Firbrook_Umfeld|Umfeld]], der [[Terminkalender]] und die [[Persoenliche_Terminkalender|Persönlichen Terminkalender]]. Was dort später dazukommt, wird mitgelesen. Das [[Zahlenregister]] gehört dazu, auch solange es noch bei den Bänden liegt.
 
-**Dann werden die Bände gelesen, die die Szene berührt**, und zwar vollständig: der Abschnitt, nicht nur der gefundene Absatz. Die Vollprofile der Figuren, die vorkommen, gehören immer dazu.
+**Dann werden die Bände gelesen, die die Szene berührt**, und zwar vollständig: der Abschnitt, nicht nur der gefundene Absatz. Die [[Vollprofile|Vollprofile]] der Figuren, die vorkommen, gehören immer dazu.
 
 **Sprengt das den Rahmen**, werden die Stellen vollständig gelesen, die **für diesen Moment** zählen: der Raum, in dem gespielt wird, die Figuren, die vorkommen, die Termine des Tages.
 
-**Alles Übrige wird nachgeschlagen, wenn es gebraucht wird** — Viertel-, Orts-, Gebäude- und Organisationsbände —, nie aus dem Gedächtnis.
+**Alles Übrige wird nachgeschlagen, wenn es gebraucht wird** — Viertel-, Orts-, Gebäude- und [[Organisationsbaende|Organisationsbände]] —, nie aus dem Gedächtnis.
 
 ---
 
@@ -299,7 +299,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 | neue Zahl | [[Zahlenregister]] und das führende Fachdokument |
 | neuer Termin | [[Terminregister]] und [[Terminkalender]] oder [[Persoenliche_Terminkalender|Persönliche Terminkalender]] |
 | neues Du, neuer Spitzname, neuer Running Gag | [[Privates_Netz_Firbrook|Privates Netz]] |
-| neues Fahrzeug | Organisationsband und Fuhrparkdokument |
+| neues Fahrzeug | [[Organisationsbaende|Organisationsband]] und Fuhrparkdokument |
 | neues Weltdetail — ein Tisch, eine Terrasse, ein Hofhund | der zuständige Band |
 | **Ereignis** | **Chronik** |
 
@@ -336,7 +336,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 ### Vor dem Schreiben
 
 - [ ] Erzählgrundlagen ganz gelesen, [[Zahlenregister]] dazu? (14)
-- [ ] Die berührten Bände vollständig gelesen, die Vollprofile der Figuren, die vorkommen? (14)
+- [ ] Die berührten Bände vollständig gelesen, die [[Vollprofile|Vollprofile]] der Figuren, die vorkommen? (14)
 - [ ] Erste Szene einer Geschichte: Einführung geschrieben, Startpunkt festgelegt? (10)
 - [ ] Mehrere Stränge: Zeitleiste angelegt, Nachrichten, Treffen und Erwähnungen dagegen geprüft? (12)
 - [ ] Jeder Weg mit Verkehrsmittel und Zeit geprüft? (12)

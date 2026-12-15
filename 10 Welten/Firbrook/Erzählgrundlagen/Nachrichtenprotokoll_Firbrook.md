@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Wie Nachrichten geschrieben und dargestellt werden: [[Dialogregeln_Firbrook#8 · Nachrichten und Schriftliches|Dialogregeln, Kapitel 8]] und [[Dialogregeln_Firbrook#9 · Darstellung im Text|Kapitel 9]] · wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Tagesablauf und Erreichbarkeit: [[Persoenliche_Terminkalender]], Vollprofile*
+*Wie Nachrichten geschrieben und dargestellt werden: [[Dialogregeln_Firbrook#8 · Nachrichten und Schriftliches|Dialogregeln, Kapitel 8]] und [[Dialogregeln_Firbrook#9 · Darstellung im Text|Kapitel 9]] · wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Tagesablauf und Erreichbarkeit: [[Persoenliche_Terminkalender]], [[Vollprofile|Vollprofile]]*
 
 **Zweck:** alle Nachrichten, die in den Geschichten vorkommen, in der Reihenfolge, in der sie abgeschickt werden. Das Protokoll ist kein Archiv, sondern ein Prüfschritt: Wer eine Nachricht einträgt, schreibt ihre Uhrzeit hin und sieht dabei, ob sie zum Tagesablauf des Absenders passt.
 

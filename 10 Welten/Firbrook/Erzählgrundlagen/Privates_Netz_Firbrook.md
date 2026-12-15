@@ -2,11 +2,11 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Die einzelnen Figuren: Vollprofile · alle weiteren Verbindungen der sieben: [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]*
+*Die einzelnen Figuren: [[Vollprofile|Vollprofile]] · alle weiteren Verbindungen der sieben: [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]*
 
 **Zweck:** das Netz zwischen den sieben Hauptfiguren: wer mit wem wie verbunden ist, wer was vom anderen will und wer davon weiß.
 
-**Es regelt nicht:** die einzelne Figur (Vollprofile), die Verbindungen der sieben zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]), die Verhältnisse der Ortsbevölkerung (Örtliche Netze) und die Sprechweise (Stimmenbuch).
+**Es regelt nicht:** die einzelne Figur ([[Vollprofile|Vollprofile]]), die Verbindungen der sieben zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]), die Verhältnisse der Ortsbevölkerung ([[Oertliche_Netze|Örtliche Netze]]) und die Sprechweise (Stimmenbuch).
 
 **Veränderlich.** Das Netz ist kein fester Stand. Es wird beim Erzählen mitgelesen, und was sich in einer Geschichte zwischen den sieben verändert, wird hier fortgeschrieben; eine Verbindung, die in Szenen wächst, steigt eine Stufe.
 

@@ -2,11 +2,11 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Werte der Welt: [[Projektblatt_Dialog_Firbrook]] · was zwischen den Figuren besteht: [[Privates_Netz_Firbrook]], [[Privates_Netz_Firbrook_Umfeld]] · die Stimme der einzelnen Figur: Vollprofile, Kasten am Ende von Kapitel XV*
+*Werte der Welt: [[Projektblatt_Dialog_Firbrook]] · was zwischen den Figuren besteht: [[Privates_Netz_Firbrook]], [[Privates_Netz_Firbrook_Umfeld]] · die Stimme der einzelnen Figur: [[Vollprofile|Vollprofile]], Kasten am Ende von Kapitel XV*
 
 **Zweck:** wie in Firbrook gesprochen und geschrieben wird — Ton, Mundart, Anrede, Stimme, Wissen, Fachsprache, Gesprächsführung, Nachrichten und wie all das im Text steht. Gilt für jede Szene.
 
-**Es regelt nicht:** Perspektive, Erzählzeit, Kapitelaufbau und Zeitführung ([[Regeln_Storytelling_Firbrook|Regeln Storytelling]]), die Werte der Welt — Marker, Referenzsätze, Anredetabelle, Fachdomänen, Medien ([[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]), die Stimme einer einzelnen Figur (Vollprofil).
+**Es regelt nicht:** Perspektive, Erzählzeit, Kapitelaufbau und Zeitführung ([[Regeln_Storytelling_Firbrook|Regeln Storytelling]]), die Werte der Welt — Marker, Referenzsätze, Anredetabelle, Fachdomänen, Medien ([[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]), die Stimme einer einzelnen Figur ([[Vollprofile|Vollprofil]]).
 
 **Gliederung:** 1 Grundton · 2 Mundart und Grammatik · 3 Anrede · 4 Stimme · 5 Wer was wissen kann · 6 Erklären, Subtext, Fachsprache · 7 Rhythmus und Gesprächsführung · 8 Nachrichten und Schriftliches · 9 Darstellung im Text · 10 Running Gags · 11 Prüfliste je Szene.
 
@@ -63,13 +63,13 @@
 
 ## 4 · Stimme
 
-**Jede der sieben hat ihre Stimme im Vollprofil**, im Kasten am Ende von Kapitel XV: Sprachmuster, Referenzsatz, Beispielsätze und wie sie Nachrichten schreibt.
+**Jede der sieben hat ihre Stimme im [[Vollprofile|Vollprofil]]**, im Kasten am Ende von Kapitel XV: Sprachmuster, Referenzsatz, Beispielsätze und wie sie Nachrichten schreibt.
 
-**Vor jedem Dialog die Prüffrage:** *Könnte das nur diese eine Person sagen?* Wenn nein, Stimmenbuch oder Vollprofil aufschlagen.
+**Vor jedem Dialog die Prüffrage:** *Könnte das nur diese eine Person sagen?* Wenn nein, Stimmenbuch oder [[Vollprofile|Vollprofil]] aufschlagen.
 
 **Sprachmarker wandern nicht zwischen Figuren.** Ein Wort, eine Floskel, ein Tick gehört einer Figur allein; niemand antwortet ihr damit, keine andere benutzt ihn. *Dar fia!* sagt unter den sieben nur Rhiannon, „Doc“ zu Simon nur Esme.
 
-**Das Stimmenbuch** ist die Kompaktfassung der Stimmen aller sieben, damit beim Erzählen nicht jedes Vollprofil einzeln aufgeschlagen werden muss. **Das Vollprofil führt, das Stimmenbuch spiegelt:** Ändert sich der Kasten im Vollprofil, läuft das Stimmenbuch mit.
+**Das Stimmenbuch** ist die Kompaktfassung der Stimmen aller sieben, damit beim Erzählen nicht jedes [[Vollprofile|Vollprofil]] einzeln aufgeschlagen werden muss. **Das Vollprofil führt, das Stimmenbuch spiegelt:** Ändert sich der Kasten im Vollprofil, läuft das Stimmenbuch mit.
 
 **Wiederkehrende Nebenfiguren**, die oft sprechen, dürfen einen eigenen, kürzeren Eintrag im Stimmenbuch bekommen.
 
@@ -117,7 +117,7 @@
 
 **Gespräche klingen natürlich und echt.** Das ist die Grundregel; alles andere ordnet sich ihr unter, auch die Eindeutigkeit, wer gerade spricht.
 
-**Natürliche Satzlängen.** Wer davon abweicht, tut es sichtbar und aus einem Grund: Die eine antwortet knapper als alle anderen, der andere redet länger, sobald es technisch wird. Wie lang eine Figur spricht, steht im Kasten ihres Vollprofils.
+**Natürliche Satzlängen.** Wer davon abweicht, tut es sichtbar und aus einem Grund: Die eine antwortet knapper als alle anderen, der andere redet länger, sobald es technisch wird. Wie lang eine Figur spricht, steht im Kasten ihres [[Vollprofile|Vollprofils]].
 
 **Redebegleitsätze nur, wenn nötig.** Bei zwei Personen fast nie, bei mehr öfter, aber **nie so, dass sie den Lesefluss stören.** Lieber eine Zeile ohne Zuordnung als jede Antwort mit „sagt sie“ beschwert.
 
@@ -129,7 +129,7 @@
 
 **Nachrichten stehen so da, wie sie getippt wurden**: mit Emojis, Satzzeichen, Kleinschreibung, in Raten, ein Link ohne Kommentar. **Nicht geglättet, nicht zusammengefasst.**
 
-**Jede schreibt anders.** Simon schickt Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Wie die sieben schreiben, steht im Kasten ihres Vollprofils und im Stimmenbuch.
+**Jede schreibt anders.** Simon schickt Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Wie die sieben schreiben, steht im Kasten ihres [[Vollprofile|Vollprofils]] und im Stimmenbuch.
 
 **Was in welcher Gruppe und auf welchem Weg geschrieben wird**, steht im [[Privates_Netz_Firbrook#9 · Wo und wie man sich austauscht|Privaten Netz, Abschnitt 9]].
 

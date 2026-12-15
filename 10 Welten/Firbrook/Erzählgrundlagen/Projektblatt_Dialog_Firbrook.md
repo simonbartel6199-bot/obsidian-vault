@@ -2,11 +2,11 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Regeln: [[Dialogregeln_Firbrook|Dialogregeln]] · die Stimme der einzelnen Figur: Vollprofile, Kasten am Ende von Kapitel XV · Sprachen und Herkunft der Bevölkerung: [[Gesellschaftsstruktur]] · Namen: [[Ortsnamenregister]], [[Namensregister_neutral|Namensregister]]*
+*Regeln: [[Dialogregeln_Firbrook|Dialogregeln]] · die Stimme der einzelnen Figur: [[Vollprofile|Vollprofile]], Kasten am Ende von Kapitel XV · Sprachen und Herkunft der Bevölkerung: [[Gesellschaftsstruktur]] · Namen: [[Ortsnamenregister]], [[Namensregister_neutral|Namensregister]]*
 
 **Zweck:** die Werte der Welt für jeden Dialog — wie im Tal gesprochen wird, wer wie klingt, wer wen wie anredet, wer fachlich mitreden kann und was alle wissen können.
 
-**Es regelt nicht:** wie Figuren sprechen und schreiben im Allgemeinen ([[Dialogregeln_Firbrook|Dialogregeln]]), die Stimme einer einzelnen Figur (Vollprofil), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]).
+**Es regelt nicht:** wie Figuren sprechen und schreiben im Allgemeinen ([[Dialogregeln_Firbrook|Dialogregeln]]), die Stimme einer einzelnen Figur ([[Vollprofile|Vollprofil]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]).
 
 **Gliederung:** 1 Sprachvarianten der Welt · 2 Referenzsatz und Varianten · 3 Anredetabelle · 4 Fachdomänen · 5 Öffentliche Medien.
 
@@ -82,7 +82,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 
 ### 1.6 · Die sieben
 
-| Figur | Sprache laut Vollprofil |
+| Figur | Sprache laut [[Vollprofile|Vollprofil]] |
 |---|---|
 | [[Vollprofil_Simon_Bartel|Simon Bartel]] | Hochdeutsch, ohne Dialekt |
 | [[Vollprofil_Esme_Bartel|Esme Bartel]] | Hochdeutsch, ohne Dialekt |
@@ -100,7 +100,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 
 **Der Referenzsatz** für alle Figuren: **„Ich weiß nicht, ob wir das heute noch schaffen.“**
 
-Jede Figur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen. Die Variante steht zusätzlich im Kasten am Ende von Kapitel XV des Vollprofils.
+Jede Figur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen. Die Variante steht zusätzlich im Kasten am Ende von Kapitel XV des [[Vollprofile|Vollprofils]].
 
 | Figur | Variante | Was verändert ist |
 |---|---|---|
@@ -195,7 +195,7 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 ### 4.3 · Die übrigen Domänen der Welt
 
-Feuerwehr, Rettungsdienst, Polizei, Verwaltung, Kirche, Schule, Krankenhaus und Verkehr haben ihre Organisationsbände; wer dort arbeitet, hat die Domäne. Fachleitfäden gibt es bisher für die Feuerwehr.
+Feuerwehr, Rettungsdienst, Polizei, Verwaltung, Kirche, Schule, Krankenhaus und Verkehr haben ihre [[Organisationsbaende|Organisationsbände]]; wer dort arbeitet, hat die Domäne. Fachleitfäden gibt es bisher für die Feuerwehr.
 
 ---
 
