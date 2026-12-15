@@ -165,3 +165,13 @@ SVG-Punkte sind gerundet und teilweise ausgedünnt. Hauptbahn endet grafisch vor
 ## Grenzen
 JavaScript-Auswertung ist kein Lauf des gespeicherten Python-Skripts. Python-Selbsttests, vollständige explizite Kreuzungstopologie, unabhängige Gebäudeidentifikation und konkrete Routen bleiben offen. Ausnahmenregister und bisherige Prüfregeln gelten unverändert.
 
+
+
+## 10. Fortsetzung der Abschlussprüfung – Verkehr und Adressen (15.12.2026)
+Quellen: Stadtplan_Skript.py (Blob 2bb22e37a0194ebcf78272dbf58fb5aab606e2ae), Stadtbuch Z. 34–51, 197; Themenband_Infrastruktur Z. 164–180; Bauwerksbuch_Rennstrecke Z. 171–222; Ortsbände Glenhaven, Candlewick, Neelville jeweils Entfernungstabelle Z. 26 ff. Keine Kanonänderung.
+
+- **FB-CGPT-0042/0043 vertieft:** Hauptplatz autofrei, Granitpoller an Einmündungen; Tram 1 und 2 kreuzen dort. Allgemeiner ungerichteter Distanzgraph unterscheidet Fuß-, Kfz- und Schienenverkehr nicht. Dies ist ein bestätigter Modellmangel, kein nachgewiesener konkreter falscher Kfz-Fahrweg. Generator Z. 5821–5875.
+- Brückeninventar: ST-12 Salz- und Diviciacosbrücke (Straße und Tram), ST-13 Stege, ST-25 Ringbrücke, ST-47 Lawinengalerien West/Ost, ST-35 unterirdische Stadionrampe (Generator Z. 3624–3629), ST-44 Rennstreckenanlagen mit vier Zuschauerbrücken, drei Postenbögen und zwei Tunneln T/T2. Startbrücke ist gesondertes Anzeige-/Tragwerk. Galerien sind Schutzbauten entlang derselben Trasse, keine selbständige Verbindung. Über-/Unterführungen nur an tatsächlichen Anschlüssen verbinden, nicht an Projektionsebenen. Inventar und Funktionen textlich abgeglichen; keine vollständige geometrische Freigabe.
+- Ortsbandvergleich: Glenhaven–Candlewick 5,1 km und Glenhaven–Neelville 16,7 km beidseitig gleich; Glenhaven–Pilgrims Pass 9,0 km = 5,1 + 3,9 km über Candlewick. Glenhaven–Rennstrecke 6,3 km, Candlewick–Bahnhof 11,9 km, Candlewick–Neelville 19,0 km ohne unabhängigen Routennachweis. Neelville–Bahnhof 10,6 km für Regionalbus oder Bahn formuliert; getrennte Trassenmessung erforderlich, kein nachgewiesener Widerspruch. FB-CGPT-0041 bleibt offen; frühere sechs Luftlinienmessungen gelten unverändert.
+- Adressen: 16.036 Registerpunkte, 15.212 zugeordnet, 15.211 eindeutige Schlüssel, 824 nicht zugeordnet, Rhiannonring 1 doppelt. 55 explizite Gebäudeführerfelder, 17 eindeutig, 1 mehrdeutig, 37 ohne exakten Treffer. Keine erneute Zählung und keine neuen bestätigten Primäradressfehler.
+- **Abschlussgrenze:** 416 geometrische Kreuzungskandidaten noch nicht vollständig semantisch klassifiziert; Gebäudeidentitäten/Zugänge, sämtliche kanonische Strecken, vollständige Bauwerksgeometrien und Ebenenzuordnung noch nicht abschließend geprüft. Keine Freigabe.
