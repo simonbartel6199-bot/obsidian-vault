@@ -15,6 +15,7 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 BAND = os.path.join(WELT, 'Bände')
+ERZ = os.path.join(WELT, 'Erzählgrundlagen')  # Erzählgrundlagen: Dokumente fürs Storytelling, mitgelesen wie die Bände
 STICH = os.path.join(WELT, 'Stichworte')
 sys.path.insert(0, HIER)
 from orgregeln import orgs_von
@@ -251,7 +252,9 @@ def clean(h):
 _cache = {}
 def text(b):
     if b not in _cache:
-        _cache[b] = open(os.path.join(BAND, b + '.md'), encoding='utf-8').read()
+        p = os.path.join(BAND, b + '.md')
+        if not os.path.exists(p): p = os.path.join(ERZ, b + '.md')
+        _cache[b] = open(p, encoding='utf-8').read()
     return _cache[b]
 
 
@@ -265,7 +268,7 @@ def treffer(muster, nur=None):
     if isinstance(muster, dict):
         nur = list(muster)
     out = {}
-    for f in sorted(os.listdir(BAND)):
+    for f in sorted(os.listdir(BAND) + (os.listdir(ERZ) if os.path.isdir(ERZ) else [])):
         b = f[:-3]
         if not f.endswith('.md') or (nur and b not in nur) or b.startswith('Namensregister'):
             continue

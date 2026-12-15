@@ -28,10 +28,11 @@ LEBEND=LEBEND0|{re.sub(TITEL,'',n) for n in LEBEND0}
 volle={n for n,_,_ in personen}|{s for _,_,ss in personen for s in ss if ' ' in s}|LEBEND0
 # Sätze aller Bände mit Abschnitt
 saetze=[]
-for fn in sorted(os.listdir(BAND)):
+ERZ=os.path.join(HIER,'..','Erzählgrundlagen')  # Erzählgrundlagen werden wie die Bände gelesen
+for fn,DD in sorted([(f,BAND) for f in os.listdir(BAND)]+([(f,ERZ) for f in os.listdir(ERZ)] if os.path.isdir(ERZ) else [])):
     if not fn.endswith('.md'): continue
     b=fn[:-3]; kopf=[None]*7
-    for l in open(os.path.join(BAND,fn),encoding='utf-8'):
+    for l in open(os.path.join(DD,fn),encoding='utf-8'):
         l=l.rstrip('\n'); m=re.match(r'^(#{1,6}) (.*)',l)
         if m:
             lv=len(m.group(1)); kopf[lv]=m.group(2); kopf[lv+1:]=[None]*(6-lv); continue

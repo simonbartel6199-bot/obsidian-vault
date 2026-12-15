@@ -18,7 +18,10 @@ def clean(h):
 # Leise Verbindungen je Abschnitt
 lines={}
 def band_lines(b):
-    if b not in lines: lines[b]=open(os.path.join(BAND,b+'.md'),encoding='utf-8').read().split('\n')
+    if b not in lines:
+        p=os.path.join(BAND,b+'.md')
+        if not os.path.exists(p): p=os.path.join(HIER,'..','Erzählgrundlagen',b+'.md')
+        lines[b]=open(p,encoding='utf-8').read().split('\n')
     return lines[b]
 sec=collections.defaultdict(list)
 for p in P: sec[(p['band'],tuple(p['kopf'][:3]))].append(p)

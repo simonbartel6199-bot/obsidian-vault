@@ -10,6 +10,7 @@ import os, re, glob
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 BAND = os.path.join(WELT, 'Bände')
+ERZ = os.path.join(WELT, 'Erzählgrundlagen')  # Erzählgrundlagen: Dokumente fürs Storytelling, mitgelesen wie die Bände
 STICH = os.path.join(WELT, 'Stichworte')
 PFAD = '10 Welten/Firbrook'
 
@@ -78,6 +79,8 @@ def main():
         if da: z.append(f'- **{titel}:** ' + ' · '.join(f'[[{b}]]' for b in da))
     rest = sorted(baende - {b for _, l in GRUPPEN for b in l})
     if rest: z.append('- **Weitere:** ' + ' · '.join(f'[[{b}]]' for b in rest))
+    erz = sorted(f[:-3] for f in os.listdir(ERZ) if f.endswith('.md')) if os.path.isdir(ERZ) else []
+    if erz: z += ['', '## Erzählgrundlagen', '- ' + ' · '.join(f'[[{b}]]' for b in erz)]
     arbeit = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(WELT, 'Arbeitsdokumente', '*.md')))
     if arbeit: z += ['', '## Arbeitsdokumente'] + ['- ' + ' · '.join(f'[[{a}]]' for a in arbeit)]
     plaene = sorted(os.path.basename(f) for f in glob.glob(os.path.join(WELT, 'Plaene', '*.svg')))

@@ -17,6 +17,7 @@ import json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 BAND = os.path.join(WELT, 'Bände')
+ERZ = os.path.join(WELT, 'Erzählgrundlagen')  # Erzählgrundlagen: Dokumente fürs Storytelling, mitgelesen wie die Bände
 STICH = os.path.join(WELT, 'Stichworte')
 
 # Notizname, Suchmuster, Viertel/Ort, Quellband, Aliasse
@@ -72,7 +73,7 @@ def saetze(text):
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(BAND, f), encoding='utf-8').read() for f in os.listdir(BAND) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
     anhang = {}
     for z in alle['Geschichtsbuch'].split('\n'):
         m = re.match(r'^\| ([^|]+?) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|$', z)

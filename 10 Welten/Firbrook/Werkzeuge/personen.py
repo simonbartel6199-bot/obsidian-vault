@@ -9,10 +9,12 @@ out=[]
 ROLLEN=r'(?:Ortsbürgermeister(?:in)?|Pfarrer(?:in)?|Pastor(?:in)?|Lehrer(?:in)?|Wehrführer(?:in)?|Stellvertreter(?:in)?|Gerätewart(?:in)?|Vorsitzende[r]?)'
 ZELLE=re.compile(r"(?:^|, )("+ROLLEN+r" )?(?:Dr\. )?([A-ZÄÖÜÁÉÍÓÚ][\w'’-]+(?: (?:Ó |Ní |Mac|de |la )?[A-ZÄÖÜÁÉÍÓÚ][\w'’-]+){1,2}) \((\d{1,3})\)")
 PAAR=re.compile(r"^\*\*([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\) und ([A-ZÄÖÜ][\w'’-]+) ([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\),\s*(.*?)\*\*\s*—\s*(.*)$")
-for fn in sorted(os.listdir(D)):
+ERZ=os.path.join(HIER,'..','Erzählgrundlagen')  # Erzählgrundlagen werden wie die Bände gelesen
+DATEIEN=sorted([(fn,D) for fn in os.listdir(D)]+([(fn,ERZ) for fn in os.listdir(ERZ)] if len(sys.argv)<=1 and os.path.isdir(ERZ) else []))
+for fn,DD in DATEIEN:
     if not fn.endswith('.md'): continue
     band=fn[:-3]; heads={}; cur=[None]*7; header=None
-    for i,l in enumerate(open(os.path.join(D,fn),encoding='utf-8')):
+    for i,l in enumerate(open(os.path.join(DD,fn),encoding='utf-8')):
         l=l.rstrip('\n')
         m=re.match(r'^(#{1,6}) (.*)',l)
         if m:

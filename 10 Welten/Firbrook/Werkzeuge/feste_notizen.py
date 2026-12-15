@@ -15,6 +15,7 @@ import json, os, re, sys, glob
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 BAND = os.path.join(WELT, 'Bände')
+ERZ = os.path.join(WELT, 'Erzählgrundlagen')  # Erzählgrundlagen: Dokumente fürs Storytelling, mitgelesen wie die Bände
 STICH = os.path.join(WELT, 'Stichworte')
 ZIEL = os.path.join(STICH, 'Feste und Bräuche')
 sys.path.insert(0, HIER)
@@ -88,7 +89,7 @@ F = [
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(BAND, f), encoding='utf-8').read() for f in os.listdir(BAND) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
     vorhanden = {os.path.basename(f)[:-3] for f in glob.glob(os.path.join(STICH, '**', '*.md'), recursive=True)} | {x[0] for x in F}
     # Zeilen des Terminregisters mit Kopf und Abschnitt
     rows = []; kopf = None; h = None
