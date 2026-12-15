@@ -1,0 +1,16 @@
+# Nachrichtenprotokoll Firbrook
+
+**Kennzeichnung:** *(offen)* für Ungeklärtes.
+
+*Wie Nachrichten geschrieben und dargestellt werden: [[Dialogregeln_Firbrook#8 · Nachrichten und Schriftliches|Dialogregeln, Kapitel 8]] und [[Dialogregeln_Firbrook#9 · Darstellung im Text|Kapitel 9]] · wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Tagesablauf und Erreichbarkeit: [[Persoenliche_Terminkalender]], Vollprofile*
+
+**Zweck:** alle Nachrichten, die in den Geschichten vorkommen, in der Reihenfolge, in der sie abgeschickt werden. Das Protokoll ist kein Archiv, sondern ein Prüfschritt: Wer eine Nachricht einträgt, schreibt ihre Uhrzeit hin und sieht dabei, ob sie zum Tagesablauf des Absenders passt.
+
+**Es hält Nachricht und Antwort über Szenen und Stränge hinweg zusammen.** Eine Nachricht kann in einer Szene abgeschickt und erst Szenen später, in einem anderen Strang, gelesen und beantwortet werden. Spielt eine spätere Szene im Moment des Empfangs, egal wie viel später sie erzählt wird, stehen dort wortgleich dieselbe Nachricht und dieselbe Antwort, mit derselben Uhrzeit. Maßgeblich ist der Eintrag hier.
+
+**Aufnahmekriterium:** nur Nachrichten, die im Text vorkommen. Eingetragen wird nach jedem Kapitel, je Nachricht eine Zeile: Datum und Uhrzeit, Absender, Empfänger, Weg, Inhalt in einer Zeile, Kapitel.
+
+---
+
+| Datum | Uhrzeit | Absender | Empfänger | Weg | Inhalt | Kapitel |
+|---|---|---|---|---|---|---|
