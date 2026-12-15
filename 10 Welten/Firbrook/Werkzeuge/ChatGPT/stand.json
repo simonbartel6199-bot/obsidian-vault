@@ -463,8 +463,8 @@
     {
       "id": "FB-CGPT-0032",
       "category": "Natur / Lebensraum",
-      "status": "unklar",
-      "severity": "mittel",
+      "status": "außerhalb Prüfumfang",
+      "severity": "gering",
       "title": "Schneefuchs: Nahrung und Bauplätze in der Hochlage",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L219-L219",
@@ -475,12 +475,15 @@
       "external_sources": [
         "https://npolar.no/en/species/arctic-fox/",
         "https://nsojournals.onlinelibrary.wiley.com/doi/10.2981/wlb.2002.032"
-      ]
+      ],
+      "previous_status": "unklar",
+      "previous_severity": "mittel",
+      "review_note": "15.12.2026: Nach Entscheidung des Auftraggebers zurückgestellt, kein aktiver Korrekturauftrag. Grundsätzlicher Höhenlebensraum plausibel; fehlende Nahrungsdetails sind kein Befund. Historischer Befund und Quellen bleiben nachvollziehbar."
     },
     {
       "id": "FB-CGPT-0033",
       "category": "Natur / Lebensraum",
-      "status": "unklar",
+      "status": "außerhalb Prüfumfang",
       "severity": "gering",
       "title": "Winterliche Nahrungsflächen der Schneehühner",
       "sources": [
@@ -491,7 +494,10 @@
       "proposal": "Winterhabitat um windoffene Matten und Zwergweiden ergänzen.",
       "external_sources": [
         "https://www.allaboutbirds.org/guide/White-tailed_Ptarmigan/lifehistory"
-      ]
+      ],
+      "previous_status": "unklar",
+      "previous_severity": "gering",
+      "review_note": "15.12.2026: Nach Entscheidung des Auftraggebers zurückgestellt, kein aktiver Korrekturauftrag. Grundsätzlicher Höhenlebensraum plausibel; fehlende Nahrungsdetails sind kein Befund. Historischer Befund und Quellen bleiben nachvollziehbar."
     },
     {
       "id": "FB-CGPT-0034",
@@ -605,5 +611,23 @@
     "Stadtplan-Skript: Kopf, Raster, Grundgelände und Gipfelmodell gelesen; nicht ausgeführt, keine unabhängige Nachmessung",
     "Externe Fachrecherche: Parks Canada, USDA, Norwegian Polar Institute, kanadische Amphibienquellen, Cornell, USNO; ausgewählte Arten und physikalische Grundlagen"
   ],
-  "note": "Geografie/Natur: Teilprüfung; keine unabhängige Kartenmessung. Personen-Nebenprofile zurückgestellt."
+  "note": "Geografie/Natur: Teilprüfung; keine unabhängige Kartenmessung. Personen-Nebenprofile zurückgestellt. Naturprüfumfang am 15.12.2026 eingegrenzt: keine Einzelpflanzen, Nahrungsnetze, Populationen oder Lebensraumkapazitäten; 0032/0033 archiviert (außerhalb Prüfumfang).",
+  "scope_decisions": {
+    "nature": {
+      "date": "2026-12-15",
+      "included": [
+        "Höhenverbreitung der Tierarten",
+        "Grundsätzliche Lebensraumeignung",
+        "Jahreszeitliches Tierverhalten",
+        "Vegetations- und Waldgrenzen"
+      ],
+      "excluded": [
+        "Einzelne Pflanzenarten",
+        "Nahrungsketten und Nahrungsnetze",
+        "Populationsgrößen und Lebensraumkapazitäten",
+        "Reale geografische Herkunft als Ausschlusskriterium"
+      ],
+      "principle": "Fehlende Details sind kein Mangel; erzählerische Relevanz, Konsistenz und fachliche Plausibilität entscheiden."
+    }
+  }
 }
