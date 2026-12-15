@@ -66,7 +66,7 @@
 
 ### ST-02 · Die Häuser am Hauptplatz · **E**
 
-*Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen am Hauptplatz*
+*Baujahre 1590–1640 · Weserrenaissance und flämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen am Hauptplatz*
 
 **Geschichte**
 - **1590–1640 · Im Schatten des Rathauses:** Die reichen Kaufleute bauen mit dem Rathaus um die Wette. Die Witwe Ealasaid baut 1622 das höchste Haus am Platz, mit sieben Stufen am Giebel.
@@ -74,7 +74,7 @@
 
 **Umfang.** **6 Bürgerhäuser** am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information; das Eckhaus Hauptplatz 10 an der Diviciacosstraße steht als Sparkasse unter ST-68. Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen mit dem Rathaus die Kulisse gegenüber der Kathedrale.
 
-**Verteilung der Stile.** Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin neoflämische Renaissance, dazwischen wechseln beide Haus um Haus. Nie stehen mehr als zwei Häuser desselben Stils nebeneinander.
+**Verteilung der Stile.** Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin flämische Renaissance, dazwischen wechseln beide Haus um Haus. Nie stehen mehr als zwei Häuser desselben Stils nebeneinander.
 
 | Bauteil | Maß |
 |---|---|
@@ -97,7 +97,7 @@
 - **Farbe:** Ornamente farbig gefasst (Rot, Grün, Gold), Wappen bemalt.
 - **Dach:** dunkelgrauer Schiefer in altdeutscher Deckung.
 
-**Neoflämische Renaissance.**
+**Flämische Renaissance.**
 - **Wand:** roter Backstein, durchzogen von hellen Hausteinbändern in jedem zweiten bis dritten Schichtpaket; Fenster- und Türgewände aus Haustein.
 - **Fenster:** unter Entlastungsbögen mit Muschel- oder Fächerlünetten, die Kreuzstöcke weiß gefasst.
 - **Maueranker:** schmiedeeiserne Anker in Zier- und Ziffernform an der Giebelwand.
@@ -160,7 +160,7 @@
 - **1886–1902 · Die Straße zum Bahnhof:** Die alten Häuser sind zu klein für den Verkehr vom Bahnhof. Der Architekt Prosper Mauduit baut die Diviciacosstraße fast ganz neu, in Backstein und Haustein.
 - **Heute:** Geschäftsstraße mit Banken, Läden und Büros.
 
-**Umfang.** **117 Häuser** an beiden Seiten der Diviciacosstraße, **12 m** breit, vom Südtor über die Kanalbrücke bis an die Südostecke des Hauptplatzes. Die Straße setzt den neoflämischen Teil des Platzes fort: eine Reihe roter Giebel, jeder anders geschwungen oder gestuft.
+**Umfang.** **117 Häuser** an beiden Seiten der Diviciacosstraße, **12 m** breit, vom Südtor über die Kanalbrücke bis an die Südostecke des Hauptplatzes. Die Straße setzt den flämischen Teil des Platzes fort: eine Reihe roter Giebel, jeder anders geschwungen oder gestuft.
 
 **Parzellen und Rhythmus.** Hausbreite **7–10 m**, Tiefe **14–16 m**. Fast alle Häuser stehen giebelständig; etwa jedes fünfte steht traufständig und trägt einen breiten Zwerchgiebel. Die Giebelformen wechseln von Haus zu Haus, nie zwei gleiche nebeneinander.
 
@@ -541,7 +541,7 @@ Jeder Giebel hat ein Ochsenauge oder eine kleine Figurennische, auf der Spitze e
 
 ### ST-08 · Rathaus · **A**
 
-*Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und neoflämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Hauptplatz 2*
+*Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und flämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Hauptplatz 2*
 
 **Adresse:** Hauptplatz 2
 
@@ -804,7 +804,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-15 · Tourist-Information · **B**
 
-*Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Hauptplatz 7*
+*Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und flämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Hauptplatz 7*
 
 **Adresse:** Hauptplatz 7
 
@@ -818,7 +818,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 **Aufbau und Höhen.** Sockel aus Kalkstein (**0,5 m**), Erdgeschoss **4,5 m**, zwei Obergeschosse je **3,5 m**; Traufhöhe **ca. 12 m**. Darüber steigt der Giebel über **15 m** Breite mit **drei** Giebelgeschossen bis zur Spitze auf **ca. 22,7 m**; der Obelisk darauf reicht bis **ca. 24 m**. Das Satteldach dahinter (**55°**) ist mit dunkelgrauem Schiefer in altdeutscher Deckung gedeckt.
 
-**Wand.** Unten Weserrenaissance, oben neoflämische Renaissance: Das Erdgeschoss ist aus hellem Kalkstein mit Kerbschnitt-Bossen an Ecken und Bögen. Die Obergeschosse und der Giebel sind aus rotem Backstein, durchzogen von Bändern aus hellem Kalkstein in jedem zweiten bis dritten Schichtpaket und einer Reihe schwarz glasierter Ziegel. Gesimse, Fenstergewände und alles Bildhauerische sind aus warmgelbem bis rötlichem Sandstein. An der Giebelwand schmiedeeiserne Maueranker in Zierform.
+**Wand.** Unten Weserrenaissance, oben flämische Renaissance: Das Erdgeschoss ist aus hellem Kalkstein mit Kerbschnitt-Bossen an Ecken und Bögen. Die Obergeschosse und der Giebel sind aus rotem Backstein, durchzogen von Bändern aus hellem Kalkstein in jedem zweiten bis dritten Schichtpaket und einer Reihe schwarz glasierter Ziegel. Gesimse, Fenstergewände und alles Bildhauerische sind aus warmgelbem bis rötlichem Sandstein. An der Giebelwand schmiedeeiserne Maueranker in Zierform.
 
 **Giebel.** Ein Treppengiebel, dessen **fünf** Stufen je Seite mit halbrunden welschen Aufsätzen besetzt sind; an jeder Stufe eine Volute, auf jedem Absatz ein Obelisk oder eine Kugel, in den Feldern Beschlagwerk. Im untersten Giebelgeschoss **drei** Fenster, im mittleren eine Figurennische mit einer Figur aus Sandstein, im obersten ein Ochsenauge mit einer Uhr; auf der Spitze ein Obelisk mit vergoldeter Wetterfahne. Die Zier ist rot, grün und golden gefasst.
 
@@ -835,7 +835,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 
 ### ST-68 · Sparkasse · **B**
 
-*Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10*
+*Baujahre 1626–1630, Schalterhalle 1907 · flämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10*
 
 **Adresse:** Hauptplatz 10
 
@@ -858,7 +858,7 @@ Die Gehbahn liegt wie bei den Kanalbrücken **ca. 2 m** über dem Wasser und **c
 | 3. Obergeschoss | **3,4 m** | Büros der Verwaltung |
 | Giebelgeschosse | — | Büros der Verwaltung |
 
-**Wand und Zier.** Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein. Die Fenster sitzen unter Entlastungsbögen mit Muschellünetten, die Kreuzstöcke weiß gefasst. Am Giebel schmiedeeiserne Maueranker in Ziffernform mit der Jahreszahl 1628. Im Giebel Voluten in den Stufen, eine Figurennische mit einem Merkur aus Sandstein, dem Zeichen des Tuchhändlers, und im obersten Feld ein Ochsenauge. Das Dach ist mit roten Tonziegeln in Hohlpfannen gedeckt.
+**Wand und Zier.** Wie die flämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein. Die Fenster sitzen unter Entlastungsbögen mit Muschellünetten, die Kreuzstöcke weiß gefasst. Am Giebel schmiedeeiserne Maueranker in Ziffernform mit der Jahreszahl 1628. Im Giebel Voluten in den Stufen, eine Figurennische mit einem Merkur aus Sandstein, dem Zeichen des Tuchhändlers, und im obersten Feld ein Ochsenauge. Das Dach ist mit roten Tonziegeln in Hohlpfannen gedeckt.
 
 **Eckerker.** An der Ecke zur Diviciacosstraße ein Eckerker über das 1. und 2. Obergeschoss, dreiseitig, auf einer Konsole aus Sandstein mit Fruchtgehänge; im 1. Obergeschoss gehört er zum Saal des Verwaltungsrats.
 

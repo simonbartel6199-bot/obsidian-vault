@@ -35,7 +35,7 @@ Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadtbuch; hier s
 
 ### Um 550 v. Chr. · Das Dorf am Wall
 
-Die Witwe Ategnata überwintert mit den Familien des Säumerzugs am Fuß des Burghügels in drei Grubenhäusern und bleibt; der Schmied Ambigatos beschlägt die Tiere der Säumer. Aus dem Dorf am Wall wird der Ort, an dem das Tal rastet.
+Die Witwe Ategnata überwintert mit den Familien des Säumerzugs am Fuß des Burghügels in drei Grubenhäusern und bleibt; der Schmied Ambigatos richtet den Säumern Packsättel und Zaumzeug. Aus dem Dorf am Wall wird der Ort, an dem das Tal rastet.
 > **Was das bedeutet:** Die Unterstadt ist der älteste Ort des Tals; ihre Häuser stehen auf Grundmauern, die immer wieder neu bebaut wurden.
 
 ### Um 100 v. Chr. bis 1049 · Unter dem Fürstensitz
@@ -136,7 +136,7 @@ Zusammen rund **54 km** in **283** Stücken, ohne lose Enden; die Unterstadt hat
 | **Ategnatastraße** (Nordachse) | vom Untertor nach Norden an Polizeiinspektion und Stadtverwaltung vorbei, um den Arenapark herum hinaus zur Seilbahn, mit der Linie 1 | rund 1,9 km an der Unterstadt | Ategnata, der Gründerin, deren Dorf am Wall an dieser Straße lag |
 | **Aubry-Ring** | quer durch die Unterstadt von der Ategnatastraße bis an die Senovirastraße, mit der Linie 3 | 12 m, ca. 2,7 km | bleibt |
 | **Senovirastraße** (Ostachse) | Grenze zu Kirchacker, vom Osttor hinaus nach Glenhaven, mit der Linie 2 | ca. 2,5 km | Senovira, der Hirtin, die um 280 Glenhaven gründete |
-| **Ambigatosring** | die Randstraße rings um die Unterstadt am Stadtrand | 8 m, ca. 4,2 km | Ambigatos, dem Schmied, der um 550 v. Chr. mit Ategnata blieb und die Tiere der Säumer beschlug |
+| **Ambigatosring** | die Randstraße rings um die Unterstadt am Stadtrand | 8 m, ca. 4,2 km | Ambigatos, dem Schmied, der um 550 v. Chr. mit Ategnata blieb und den Säumern Packsättel und Zaumzeug richtete |
 | **MacIlwraithstraße** | die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz | 10 m, ca. 2,2 km | Ronna MacIlwraith, die 1909 das Volksbad durchsetzte |
 | **Nualastraße** | die Straßen um die Grundschule | 8 m, ca. 0,5 km | Nuala, der Heilerin, die 1349 die Pestkranken vor der Mauer pflegte |
 | **Mostynstraße** | die Straße an der Polizeiinspektion | 8 m, ca. 0,2 km | Clermont Mostyn, dem ersten Kommandanten der Stadtwache |

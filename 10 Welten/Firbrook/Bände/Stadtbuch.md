@@ -155,7 +155,7 @@ Die Stadt liegt fast eben im Talboden, zwischen 980 und 1.040 m. Über ihr steht
 
 | Stadtteil | Gesicht | Dichte |
 |---|---|---|
-| **Altstadt** | Fachwerk in den Gassen, Weserrenaissance und neoflämische Renaissance am Hauptplatz, jede Hauptstraße in einem Stil; Häuser am Kanal | geschlossen, Haus an Haus, rund 3.100 Häuser |
+| **Altstadt** | Fachwerk in den Gassen, Weserrenaissance und flämische Renaissance am Hauptplatz, jede Hauptstraße in einem Stil; Häuser am Kanal | geschlossen, Haus an Haus, rund 3.100 Häuser |
 | **Gartenfeld** | neoflämisches Bahnhofsviertel der Gründerzeit, schmale Häuser an den Grachten des Kanals, außen bunte Fachwerkhäuser mit steilen Dächern | am dichtesten nach der Altstadt, rund 4.840 Häuser |
 | **Fischerwiek** | niedrige, bunt verputzte Straßen- und Fischerhäuser mit Satteldach | aufgelockert |
 | **Klosterbrunn** | Cottages aus honigfarbenem Kalkstein mit Steinplattendach hinter niedrigen Mauern | locker, große Gärten |

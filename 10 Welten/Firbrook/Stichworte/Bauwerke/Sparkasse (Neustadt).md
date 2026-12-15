@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10
+Baujahre 1626–1630, Schalterhalle 1907 · flämische Renaissance, roter Backstein mit Bändern aus hellem Haustein, Zier aus Sandstein · Neustadt, Südostecke des Hauptplatzes an der Einmündung der Diviciacosstraße · Hauptplatz 10
 
 ## Stichworte
 - 1626–1630 · Das Eckhaus: Ein Tuchhändler baut das letzte der Bürgerhäuser am Platz, an der Ecke zur Diviciacosstraße, mit Laden und Tuchlager im Erdgeschoss; der Maueranker am Giebel trägt die Zahl 1628.
@@ -25,7 +25,7 @@ Baujahre 1626–1630, Schalterhalle 1907 · neoflämische Renaissance, roter Bac
 - Heute: Hauptstelle der Sparkasse Firglen mit Schalterhalle, Beratung, Vorstand, Verwaltung und dem Saal des Verwaltungsrats; Betrieb im Themenband Wirtschaft und Handel.
 - Lage und Grundriss: Ein Eckhaus von 11,2 × 15,3 m: die Schmalseite von 11,2 m mit dem Giebel zum Platz, die Langseite von 15,3 m zur Diviciacosstraße, die hier in den Platz mündet.
 - Aufbau und Höhen: Erdgeschoss 4,3 m mit einem Sockel aus Kalkstein von 0,5 m, drei Obergeschosse je 3,4 m; Traufhöhe ca. 14,5 m.
-- Wand und Zier: Wie die neoflämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein.
+- Wand und Zier: Wie die flämischen Häuser am Platz (ST-02): roter Backstein, in jedem zweiten bis dritten Schichtpaket ein Band aus hellem Haustein, Fenster- und Türgewände aus Haustein.
 - Eckerker: An der Ecke zur Diviciacosstraße ein Eckerker über das 1. und 2. Obergeschoss, dreiseitig, auf einer Konsole aus Sandstein mit Fruchtgehänge; im 1. Obergeschoss gehört er zum Saal des Verwaltungsrats.
 - Erdgeschoss und Portal: Zum Platz drei weite Bogenöffnungen in Steingewänden.
 - Vorraum: Hinter dem Portal, rund 2,8 m tief über die ganze Breite, mit drei Automaten; zur Halle eine Glaswand in Messingrahmen mit gläserner Tür.

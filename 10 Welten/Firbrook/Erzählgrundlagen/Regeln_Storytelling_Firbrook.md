@@ -66,7 +66,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Ein Ort wird lebendig durch das, was jemand darin tut oder wie er ihn erlebt**, nicht durch seine Baugeschichte.
 
-> **Falsch:** „Sie betreten das Rathaus, 1584 bis 1612 erbaut, in dem Weserrenaissance und neoflämische Renaissance verschmelzen.“
+> **Falsch:** „Sie betreten das Rathaus, 1584 bis 1612 erbaut, in dem Weserrenaissance und flämische Renaissance verschmelzen.“
 >
 > **Richtig:** „Am Rathaus weiß niemand, wo der Backstein aufhört und der Sandstein anfängt — und es stört auch keinen.“
 

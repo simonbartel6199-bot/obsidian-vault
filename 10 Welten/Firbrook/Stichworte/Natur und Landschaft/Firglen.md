@@ -32,6 +32,8 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#3 · Die Gründung]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#1 · Namen]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Main Street]]
   - [[Buch_der_Menschen_Doerfer#Hang]]

@@ -19,7 +19,7 @@ Chr., fünf Generationen nach Ategnata, lebt im Dorf am Wall Banna, eine Nachfah
 - Sie lässt die Quelle mit Steinen fassen, sodass das Wasser in ein Becken läuft, und umgibt den Platz mit einer niedrigen Mauer.
 - Kranke kommen zu ihr, Menschen und Tiere.
 - Banna wäscht Wunden mit dem kalten Wasser und reibt sie mit dem schwarzen Öl ein, das man aus dem Schiefer brennt; sie ist die Erste, die beides zusammen gibt.
-- Wer gesund wird, legt etwas ins Becken: eine Münze, eine Fibel, eine kleine Figur.
+- Wer gesund wird, legt etwas ins Becken: einen Armring, eine Fibel, eine kleine Figur.
 
 ## Verbunden mit
 - Ereignisse: [[Gründung des Dorfs im Vorland (um 50 v. Chr.)]]

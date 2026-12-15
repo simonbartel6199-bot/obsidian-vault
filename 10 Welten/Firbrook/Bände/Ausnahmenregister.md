@@ -21,6 +21,7 @@
 | Isabel Bartel und Isabelle Bertrand, ähnliche Vornamen im selben Teilgebiet (Am Aubry-Ring: Versorgungszentrum und Pflegeheim) | `Buch_der_Menschen_Firbrook.md`, Abschnitt Kirchacker; `Viertelband_Ost.md`, Kapitel 13 | Namensregister, Grundsatz 4 (Ähnlichkeit) | beide Namen vom Auftraggeber gewollt | 13.12.2026 |
 | Reale Orte und Marken in den Wortwitzen von Simon Bartel (Togo, Rügen, Ikea) | Vollprofil Simon Bartel, Kapitel XV (bis zur Aufnahme in den Kanon `claude/Hauptfiguren_Sammlung.md`) | Kanon ohne reale Orte | nur gesprochene Witze der Figur, keine Verortung der Welt | 13.12.2026 |
 | Reale Namen von Marken und Herstellern, Sportlerinnen und Sportlern, Vereinen und Ligen, Bands, Alben, Songs, Filmen und Serien und von Großereignissen (Super Bowl, Fußball-WM) in den Geschichten | `Regeln_Storytelling_Firbrook.md`, Kapitel 5; alle Geschichten | reale Namen nur im Vorbildband | Firbrook liegt auf der realen Erde: Wer Peugeot fährt, fährt Peugeot, wer über Musik oder Sport redet, nennt Namen (Auftraggeber); das Tal selbst bleibt unverortet, reale Personen handeln nicht, Liedtexte werden nicht zitiert | 15.12.2026 |
+| Gälische Namen aus vorgeschichtlicher Zeit in heutiger schottisch-gälischer Schreibung (z. B. *Gleann a' Ghiuthais*, *Na h-Àirighean*, *Am Fonn Blàth*) | `Ortsnamenregister.md`, Namensregel; `Geschichtsbuch.md`, Kapitel 1 | Realismus (Sprachstand der Zeit) | die Namen bleiben lesbar und einheitlich; eine erfundene Frühform wäre nicht belegbar | 15.12.2026 |
 
 ## 2 · Pläne
 

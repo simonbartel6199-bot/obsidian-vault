@@ -18,6 +18,7 @@
 - Neelville hatte bis zum Lehen des Néel um 1150 keinen eigenen Namen; seitdem heißt es Neelville.
 - Die Haltestelle von Glenhaven heißt wie das Dorf.
 - Das Tal und seine Teile tragen gälische Namen aus der Zeit der Hirten und der ersten Siedler; amtlich steht der Name mit seiner deutschen Übersetzung, im Alltag sagt man das Tal, der Kessel, die Engstelle und das Vorland.
+- Gälische Namen aus der Zeit vor der Schrift stehen in ihrer heutigen schottisch-gälischen Schreibung; gemeint ist der Name, nicht seine damalige Lautung. Bewusst so (Ausnahmenregister, Abschnitt 1).
 - **Straßen, Gassen und Plätze** werden in drei Stufen benannt: Die **wichtigsten** (Hauptstraßen, prägende Gassen und Plätze) tragen Namen von Personen und Ereignissen aus der Geschichte des Tals; die **nächsten** Namen allgemeiner Personen und gegebenenfalls Ereignisse; **alle übrigen** Namen nach Pflanzen, Werkstoffen, Handwerken und dem, was dort war. Benannt wird je Viertel mit seinem Band; jede Straße der Karte kann einen Namen bekommen.
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2.*

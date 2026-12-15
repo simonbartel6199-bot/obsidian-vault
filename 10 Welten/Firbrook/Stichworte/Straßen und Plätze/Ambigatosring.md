@@ -17,7 +17,7 @@ die Randstraße rings um die Unterstadt am Stadtrand
 ## Stichworte
 - Verlauf: die Randstraße rings um die Unterstadt am Stadtrand
 - Breite, Länge: 8 m, ca. 4,2 km
-- Name nach: Ambigatos, dem Schmied, der um 550 v. Chr. mit Ategnata blieb und die Tiere der Säumer beschlug
+- Name nach: Ambigatos, dem Schmied, der um 550 v. Chr. mit Ategnata blieb und den Säumern Packsättel und Zaumzeug richtete
 
 ## Verbunden mit
 - [[Unterstadt]]

@@ -96,7 +96,7 @@ Die Häuser im Einzelnen im Gebäudeführer (ST-01 bis ST-06), Lage und Verlauf 
 | Wo | Bautyp | Höhe | Material und Merkmale |
 |---|---|---|---|
 | **Gassen** (ST-01) | Fachwerk auf steinernem Erdgeschoss, trauf- und giebelständig gemischt | 2–3 Geschosse und Dach | Hölzer ochsenblutrot, dunkelbraun oder schwarzgrau, Gefache in hellen Farben, Biberschwanz; unten Ladenfronten mit Schaufenstern in jedem fünften Haus |
-| **Hauptplatz** (ST-02) | Bürgerhäuser in Weserrenaissance und neoflämischer Renaissance, giebelständig | 3–4 Geschosse | Haustein und Backstein, Volutengiebel, Utluchten |
+| **Hauptplatz** (ST-02) | Bürgerhäuser in Weserrenaissance und flämischer Renaissance, giebelständig | 3–4 Geschosse | Haustein und Backstein, Volutengiebel, Utluchten |
 | **Salz- und Untertorstraße** (ST-03) | hohe, schmale Steinhäuser mit Staffelgiebeln, Closes in die Höfe | 3–4 Geschosse | grauer Kalkstein, teils geschlämmt; alle Erdgeschosse bunt; Schiefer, zum Untertor hin Kalksteinplatten |
 | **Diviciacosstraße** (ST-04) | Geschäftshäuser der Gründerzeit in neoflämischer Renaissance | 3–4 Geschosse | roter Backstein mit Hausteinbändern, jeder Giebel anders |
 | **Pilgerstraße** (ST-05) | Schwarz-Weiß-Fachwerk mit vorkragenden Geschossen | 2–3 Geschosse und Dach | schwarze Eiche, weiße Gefache, Bleiglas, Kamine aus Ziegel |

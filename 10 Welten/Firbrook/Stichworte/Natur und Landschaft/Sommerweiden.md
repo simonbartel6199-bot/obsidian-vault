@@ -35,6 +35,8 @@ Talbecken · alles im Becken außer der Stadt, mit Glenhaven und dem Kranichsee
   - [[Geschichtsbuch#2 · Die Menschen vor der Siedlung]]
   - [[Geschichtsbuch#3 · Die Gründung]]
   - [[Geschichtsbuch#Die Blütezeit]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#1 · Namen]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Höfe]]
 - [[Buch_der_Menschen_Firbrook]]

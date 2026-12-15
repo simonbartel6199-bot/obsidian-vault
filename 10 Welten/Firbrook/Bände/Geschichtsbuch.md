@@ -217,7 +217,7 @@
 
 **Was im Frühling da ist.** Als der Schnee schmilzt, sehen die Überlebenden das Tal zum ersten Mal ohne Weiß: einen flachen, warmen Boden voller Gras, einen See voller Fische, den Kranichsee, Wald an allen Hängen, Wasser aus jedem Bach. Im Sommer kommen die Hirten mit ihrem Vieh ins Tal. Ategnata steigt mit Segomara hinter ihnen her, durch den Wald hinauf bis an die dunkle Schicht am Hang, und sieht die Quelle, an der die Hirten seit Menschengedenken Gaben niederlegen. Sie trinkt, wäscht sich, und legt die Fibel ihres Mannes dazu. Sie nennen das Tal nach dem, was sie zuerst sehen: *Gleann a' Ghiuthais*, das Tannental, nach dem dunklen Wald, der an allen Hängen bis unter die Grate steht. Die Namen der Hirten, die Sommerweiden und das warme Land, übernehmen sie. Nach dem Tal heißen später der Fluss, der Bach am Nordhang und die Stadt. Im Alltag sagt man bald nur noch *an Gleann*, das Tal.
 
-**Sie bleiben.** Als die ersten Händler über den Pass kommen, gehen die meisten mit ihnen. Ategnata bleibt, mit ihren Kindern, mit Ambigatos, Mallisa und Bellovesos. Sie bauen am Wall Häuser mit Steinsockeln und Wänden aus Holz und Flechtwerk, säen Gerste und Bohnen, halten die Pferde für die nächsten Züge und verkaufen den Reisenden Futter, Brot und eine Nacht am Feuer. Ambigatos beschlägt ihre Tiere, und bald fragen die Säumer nicht mehr, ob sie im Tal rasten, sondern nur noch, wo.
+**Sie bleiben.** Als die ersten Händler über den Pass kommen, gehen die meisten mit ihnen. Ategnata bleibt, mit ihren Kindern, mit Ambigatos, Mallisa und Bellovesos. Sie bauen am Wall Häuser mit Steinsockeln und Wänden aus Holz und Flechtwerk, säen Gerste und Bohnen, halten die Pferde für die nächsten Züge und verkaufen den Reisenden Futter, Brot und eine Nacht am Feuer. Ambigatos richtet ihre Packsättel und Zaumzeuge und pflegt die Hufe der Tiere, und bald fragen die Säumer nicht mehr, ob sie im Tal rasten, sondern nur noch, wo.
 
 **Das Grab auf dem Wall.** Ategnata stirbt hochbetagt. Man begräbt sie auf dem Moränenwall über dem Dorf, unter einem Hügel aus Erde und Steinen, mit dem Zaumzeug ihres Mannes an der Seite. Ihr Grab ist der älteste Ort der Stadt, der Hügel heißt bis heute **Witwenbühl**. Ihren Namen hat das Tal vergessen; dass hier eine Witwe liegt, nicht.
 
@@ -225,7 +225,7 @@
 
 ## 4 · Die Quelle, der Weg und der Zoll
 
-**Banna fasst die Quelle.** Um 400 v. Chr., fünf Generationen nach Ategnata, lebt im Dorf am Wall Banna, eine Nachfahrin ihrer Tochter Segomara. Seit ihrer Kindheit steigt sie jeden Sommer zur Quelle hinauf, und eines Tages bleibt sie oben. Sie lässt die Quelle mit Steinen fassen, sodass das Wasser in ein Becken läuft, und umgibt den Platz mit einer niedrigen Mauer. Kranke kommen zu ihr, Menschen und Tiere. Banna wäscht Wunden mit dem kalten Wasser und reibt sie mit dem schwarzen Öl ein, das man aus dem Schiefer brennt; sie ist die Erste, die beides zusammen gibt. Wer gesund wird, legt etwas ins Becken: eine Münze, eine Fibel, eine kleine Figur. Nach ihr hüten die Frauen ihrer Linie die Quelle, immer von der Mutter auf die Tochter.
+**Banna fasst die Quelle.** Um 400 v. Chr., fünf Generationen nach Ategnata, lebt im Dorf am Wall Banna, eine Nachfahrin ihrer Tochter Segomara. Seit ihrer Kindheit steigt sie jeden Sommer zur Quelle hinauf, und eines Tages bleibt sie oben. Sie lässt die Quelle mit Steinen fassen, sodass das Wasser in ein Becken läuft, und umgibt den Platz mit einer niedrigen Mauer. Kranke kommen zu ihr, Menschen und Tiere. Banna wäscht Wunden mit dem kalten Wasser und reibt sie mit dem schwarzen Öl ein, das man aus dem Schiefer brennt; sie ist die Erste, die beides zusammen gibt. Wer gesund wird, legt etwas ins Becken: einen Armring, eine Fibel, eine kleine Figur. Nach ihr hüten die Frauen ihrer Linie die Quelle, immer von der Mutter auf die Tochter.
 
 **Der Ruf des Öls.** Die Säumer nehmen das Öl in kleinen Tonkrügen mit über die Pässe. Es hilft gegen offene Wunden, gegen Räude bei den Tieren und gegen steife Gelenke, und bald fragen Händler auf beiden Seiten des Gebirges danach. Im Dorf brennt man den Schiefer nun nicht mehr nur für den eigenen Bedarf: In kleinen Öfen am Hang wird er erhitzt, bis das Öl austritt, und es riecht im Herbst im ganzen Tal danach.
 
@@ -541,7 +541,7 @@ Rhiannon regiert fünfzig Jahre lang. Sie heiratet, aber ihr Mann bleibt an ihre
 
 ### Das Steinöl (1446)
 
-Seit keltischer Zeit tritt an einigen Stellen im Tal ein dunkles, zähes Öl aus dem Fels, das Steinöl. Man heilt damit Wunden, schmiert Räder und dichtet Fässer. Im Jahr 1446 verleiht Fürstin Rhiannon dem Ölsieder **Alun** ein **Privileg**: Er darf das Steinöl sieden, reinigen und unter dem Siegel der Fürstin verkaufen. Alun baut am Fluss eine Siederei. Bald geht das Steinöl des Tals in Fässern über beide Pässe, bis weit über das Gebirge.
+Seit keltischer Zeit gewinnt man im Tal aus dem dunklen Schiefer ein zähes Öl, das Steinöl; an einigen Stellen tritt es auch von selbst aus dem Fels. Man heilt damit Wunden, schmiert Räder und dichtet Fässer. Im Jahr 1446 verleiht Fürstin Rhiannon dem Ölsieder **Alun** ein **Privileg**: Er darf das Steinöl sieden, reinigen und unter dem Siegel der Fürstin verkaufen. Alun baut am Fluss eine Siederei. Bald geht das Steinöl des Tals in Fässern über beide Pässe, bis weit über das Gebirge.
 
 ### Die Zünfte und der Aufstand (1458 und 1463)
 
@@ -793,7 +793,7 @@ Die Bergrennen auf den Passstraßen werden schneller und gefährlicher. Nach meh
 
 ### Das Ende des Steinöls (1931)
 
-Das Steinöl, das seit keltischer Zeit aus dem Fels tritt, kann gegen das billige Öl, das nun mit der Bahn von weit her kommt, nicht mehr bestehen. Im Jahr 1931 schließt die letzte große **Steinölbrennerei**. Der Brennmeister **Lewis Hrafnsson** löscht das Feuer unter dem letzten Kessel selbst. Dann mietet er einen Schuppen am Fluss und siedet weiter, in kleinen Mengen, für Salben, Seifen und für die Leute, die schwören, dass nichts so gut gegen Frostbeulen hilft. Aus diesem Schuppen wird die kleine **Steinöl-Manufaktur**, die es bis heute gibt.
+Das Steinöl, das man seit keltischer Zeit aus dem Schiefer gewinnt, kann gegen das billige Öl, das nun mit der Bahn von weit her kommt, nicht mehr bestehen. Im Jahr 1931 schließt die letzte große **Steinölbrennerei**. Der Brennmeister **Lewis Hrafnsson** löscht das Feuer unter dem letzten Kessel selbst. Dann mietet er einen Schuppen am Fluss und siedet weiter, in kleinen Mengen, für Salben, Seifen und für die Leute, die schwören, dass nichts so gut gegen Frostbeulen hilft. Aus diesem Schuppen wird die kleine **Steinöl-Manufaktur**, die es bis heute gibt.
 
 ### Die Seilbahn (1938)
 

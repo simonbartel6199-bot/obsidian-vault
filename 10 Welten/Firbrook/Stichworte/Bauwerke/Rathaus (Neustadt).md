@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und neoflämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Hauptplatz 2
+Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und flämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein · Neustadt, Nordbogen des Hauptplatzes, Schauseite nach Südosten zum Platz · Hauptplatz 2
 
 ## Stichworte
 - 1584–1612 · Der Bau: Bürgermeister Hector lässt das Rathaus bauen, damit man auch den Bürgern ansieht, was sie sind.

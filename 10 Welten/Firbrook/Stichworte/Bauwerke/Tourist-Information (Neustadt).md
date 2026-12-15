@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Hauptplatz 7
+Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und flämischer Renaissance, Kalkstein, Backstein und Sandstein · Neustadt, am Westbogen des Hauptplatzes zur Südseite hin · Hauptplatz 7
 
 ## Stichworte
 - 1614–1618 · Das Haus der Säumer: Die Säumerzunft ist aus ihrem alten Zunfthaus herausgewachsen und baut sich ihr neues Haus am Markt; in die Figurennische des Giebels kommt ein Säumer mit seinem Maultier in Sandstein.
@@ -25,7 +25,7 @@ Baujahre 1614–1618 · eigener Mischstil aus Weserrenaissance und neoflämische
 - Heute: Tourist-Information; der Säumer in der Giebelnische ist das Zeichen der Stadtführungen.
 - Lage und Grundriss: Ein schmales, hohes Haus von 15 × 12 m in der Reihe der Häuser am Platz, mit der Breitseite von 15 m zum Platz und 12 m Tiefe bis an die Rückseite zur Uferstraße.
 - Aufbau und Höhen: Sockel aus Kalkstein (0,5 m), Erdgeschoss 4,5 m, zwei Obergeschosse je 3,5 m; Traufhöhe ca. 12 m.
-- Wand: Unten Weserrenaissance, oben neoflämische Renaissance: Das Erdgeschoss ist aus hellem Kalkstein mit Kerbschnitt-Bossen an Ecken und Bögen.
+- Wand: Unten Weserrenaissance, oben flämische Renaissance: Das Erdgeschoss ist aus hellem Kalkstein mit Kerbschnitt-Bossen an Ecken und Bögen.
 - Giebel: Ein Treppengiebel, dessen fünf Stufen je Seite mit halbrunden welschen Aufsätzen besetzt sind; an jeder Stufe eine Volute, auf jedem Absatz ein Obelisk oder eine Kugel, in den Feldern Beschlagwerk.
 - Erdgeschoss mit Laube: Zum Platz öffnet sich eine Laube aus drei Korbbögen auf Pfeilern aus Kalkstein, 2,5 m tief, mit Kreuzgewölbe und Kalksteinplatten am Boden.
 - Utlucht und Obergeschosse: Über der mittleren Arkade steigt eine Utlucht aus Sandstein über beide Obergeschosse, 4,5 m breit und 1,5 m vorspringend, mit Fächerrosetten in den Brüstungen und einer Steinbalustrade als Austritt darüber.

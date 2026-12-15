@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, bauwerk, ensemble, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahre 1590–1640 · Weserrenaissance und neoflämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen am Hauptplatz
+Baujahre 1590–1640 · Weserrenaissance und flämische Renaissance · Neustadt, Rand des Hauptplatzes · Adressen am Hauptplatz
 
 ## Stichworte
 - 1590–1640 · Im Schatten des Rathauses: Die reichen Kaufleute bauen mit dem Rathaus um die Wette.
 - Heute: Läden, Gasthäuser und Kanzleien; Ealasaids Haus ist das Hotel am Markt mit rund 26 Zimmern.
 - Umfang: 6 Bürgerhäuser am Bogen des Hauptplatzes, zwischen Rathaus, Bürgerbüro und Tourist-Information; das Eckhaus Hauptplatz 10 an der Diviciacosstraße steht als Sparkasse unter ST-68. Alle stehen giebelständig zum Platz, Wand an Wand, und bilden zusammen …
-- Verteilung der Stile: Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin neoflämische Renaissance, dazwischen wechseln beide Haus um Haus.
+- Verteilung der Stile: Zum Rathaus hin und am Westbogen Weserrenaissance, zur Südostecke und zur Diviciacosstraße hin flämische Renaissance, dazwischen wechseln beide Haus um Haus.
 - Gemeinsam: Jedes Haus hat im Erdgeschoss einen Laden oder ein Café hinter großen Bogenöffnungen in Steingewänden.
 - Wand: gemischt — die Flächen aus hellem, cremefarbenem Kalkstein der eigenen Berge, alles Bildhauerische aus warmgelbem bis rötlichem Sandstein von auswärts: Kerbschnitt-Bossen an den Ecken und um die Fenster, Gesimse, Rosetten, Utlucht und Giebelaufsätze.
 - Gliederung: Gesimse über jedem Geschoss, in den Brüstungen Fächerrosetten, an den glatten Flächen Streifenputz.

@@ -132,7 +132,7 @@ Die Verwaltung arbeitet an **drei** Orten in der Altstadt und gleich vor ihrem U
 
 ### Rathaus (ST-08)
 
-Am Nordbogen des Hauptplatzes, erbaut **1584–1612** im eigenen Mischstil aus Weserrenaissance und neoflämischer Renaissance. Hier sitzen die **Bürgermeisterin** mit ihrem Büro, der **Stadtvorstand**, das **Ratsbüro** des Hauptamts, die **Rechnungsprüfung** und das **Amt 37 Brand- und Katastrophenschutz** mit dem Büro des Brandoberinspektors. Im Ratssaal tagt der Stadtrat, das Standesamt traut im Rathaus. Durch den gedeckten Gang ist es mit dem Bürgerbüro verbunden.
+Am Nordbogen des Hauptplatzes, erbaut **1584–1612** im eigenen Mischstil aus Weserrenaissance und flämischer Renaissance. Hier sitzen die **Bürgermeisterin** mit ihrem Büro, der **Stadtvorstand**, das **Ratsbüro** des Hauptamts, die **Rechnungsprüfung** und das **Amt 37 Brand- und Katastrophenschutz** mit dem Büro des Brandoberinspektors. Im Ratssaal tagt der Stadtrat, das Standesamt traut im Rathaus. Durch den gedeckten Gang ist es mit dem Bürgerbüro verbunden.
 - **Stellen:** rund **30**.
 - **Gebäude:** Gebäudeführer ST-08.
 
