@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "cf7b09f3899b4485940d66da93f433cfffeed915",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Stadtplanpruefung.md"
+    "source_commit": "6942bb328117ed424d2b810e4e6e89dde34c384c",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Stadtplan-SVG-Nachpruefung.md"
   },
   "findings": [
     {
@@ -584,7 +584,8 @@
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L1178-L1180"
       ],
       "evidence": "Registerpunkte (12672,10765) und (11888,10370), Abstand 878 m. Spital separat nummeriert. Kein Nachweis einer doppelten Primäradresse.",
-      "proposal": "Beide Punkte in ausgeführter Karte überprüfen, abgeleitete Zuordnung berichtigen."
+      "proposal": "Beide Punkte in ausgeführter Karte überprüfen, abgeleitete Zuordnung berichtigen.",
+      "review_note": "SVG-Nachprüfung 15.12.2026: Nummer 1 bei (12672,10766) sichtbar; Spitalgrundriss um (11888,10370), eigene Nummer 1 bei (11881,10350). Zwei sichtbare Nummern, aber Zuordnung der östlichen Nummer zum Rhiannonring weiterhin nicht unabhängig bewiesen. Registerdoppelung bestätigt."
     },
     {
       "id": "FB-CGPT-0040",
@@ -597,7 +598,8 @@
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Werkzeuge/strassenregister.py#L1-L13"
       ],
       "evidence": "16036 Nummernpunkte, 824 ohne Straßenname, 15211 eindeutige Schlüssel, ein doppelter Schlüssel. 159 maschinell erkannte Adressen in Gebäudeführer, sechs Viertel-, drei Ortsbänden und Stadtbuch; 100 Treffer, 59 ohne direkten Treffer. Sondergebäude und Registeralter begrenzen Aussagekraft. Kein Primärkanonfehler.",
-      "proposal": "Register bei Bedarf aktualisieren und Sondergebäude ergänzen; Nichttreffer einzeln anhand Karte prüfen."
+      "proposal": "Register bei Bedarf aktualisieren und Sondergebäude ergänzen; Nichttreffer einzeln anhand Karte prüfen.",
+      "review_note": "SVG-Nachprüfung: 16001 erkannte Nummernbeschriftungen (Schriftgröße 3,2 oder 6); 38 zugeordnete Registerpunkte ohne gleichlautende Nummer innerhalb 4 m. Darunter beabsichtigt entfernte De-la-Haye-Straße 15/17 und separat positionierte Spitalnummer. Keine pauschalen Kanonfehler."
     },
     {
       "id": "FB-CGPT-0041",
@@ -670,9 +672,10 @@
     "Gebäudeführer, sechs Viertelbände, drei Ortsbände, Stadtbuch: regulärer Ausdruck für bekannte Straßennamen plus einzelne Hausnummer; 159 eindeutige Trefferkandidaten, keine vollständige semantische Adressprüfung",
     "67 Haltestellenregistereinträge vollständig mit HS_NAMEN im Kartenskript verglichen; Namen und Koordinaten identisch, nicht gegen berechnete Gleise geprüft",
     "Luftlinien aus sechs nominellen Skriptkoordinaten und Längen zweier Ringstraßen aus Registerpolylinien unabhängig berechnet",
-    "Straßenbahnlinienlängen und Fahrzeiten anhand Nahverkehrsband rechnerisch abgeglichen; Distanzgraph im Kartenskript statisch geprüft"
+    "Straßenbahnlinienlängen und Fahrzeiten anhand Nahverkehrsband rechnerisch abgeglichen; Distanzgraph im Kartenskript statisch geprüft",
+    "SVG-Nachprüfung: vollständige Karte per GitHub, alternative JS-Auswertung; 67 Haltestellen auf zugehörigen Gleisen, Straßen-/Verkehrslängen, Nummern und konservativer Graph. Python nicht ausgeführt."
   ],
-  "note": "Stadtplan-Teilprüfung: Register maschinell ausgewertet, Haltestellenliste vollständig abgeglichen; keine Ausführung des Kartenskripts oder vollständige unabhängige Routenmessung. Ökologische Detailgrenzen und Nebenfiguren bleiben zurückgestellt.",
+  "note": "SVG-Nachprüfung tatsächlich in JavaScript ausgeführt; Python-Selbsttests und vollständige Routentopologie offen. Keine neuen Befund-IDs.",
   "scope_decisions": {
     "nature": {
       "date": "2026-12-15",
