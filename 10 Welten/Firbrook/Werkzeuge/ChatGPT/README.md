@@ -45,3 +45,6 @@ Bei tatsächlichen Szenen und Fortsetzungen zusätzlich die vollständigen aktue
 
 ## Ausgabe und Betrieb
 Natürliche Sprache genügt zur Moduswahl. Quellen mit Pfad, Abschnitt und möglichst commitfestem Link angeben. Bei großen Aufträgen abschnittsweise erschließen und verbleibende Lücken offenlegen; keine vollständige Prüfung vortäuschen. Externe Recherche nur zur fachlichen Verifikation, nicht zur Erfindung oder Überschreibung des Kanons. Ergebnisse auf Wunsch separat speichern; keine Änderungen an Primärquellen ohne ausdrückliche Freigabe. Dieses Regelwerk ist keine automatisch laufende Integration: In neuen Chats muss der Zugriff auf das Repository bestehen und das Regelwerk eingelesen werden.
+
+## Verbindliche Kalenderregel (15.12.2026)
+Mehrere Termine einer Person an einem Tag, auch zeitgleich, sind ausdrücklich kein Prüfbefund. Die Geschichte entscheidet, welche Termine wahrgenommen werden. Kalender sind Möglichkeiten, keine Chronik tatsächlicher Teilnahme. Abweichende Angaben zum selben Termin und tatsächlich erzählte unvereinbare Handlungen bleiben prüfbar. Das Ausnahmenregister bei jeder Prüfung berücksichtigen.
