@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -45 320 400" width="1280" height="1600">
+<rect x="-80" y="-45" width="320" height="400" fill="#8fa87a" stroke="#2a2622" stroke-width="0" /><!-- Weiden und Wiesen des Hofs -->
+<path d="M-30 -45 L-6 30 L0 39" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg -->
+<path d="M-8 -18 L112 -18" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite -->
+<rect x="110" y="-16" width="104" height="96" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.8" fill-opacity="0.45" stroke-dasharray="4 2"/><!-- Schaf- und Ziegenweide 104 x 96 m, rund 1,0 ha, Knotengitterzaun, direkt am Stall (Entwurf) -->
+<rect x="-60" y="80" width="200" height="250" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.8" fill-opacity="0.3" stroke-dasharray="4 2"/><!-- Winterweide der Rinder 200 x 250 m, 5,0 ha, Elektrozaun, am offenen Laufstall; Hecke an der Westseite als Windschutz (Entwurf, Größe offen) -->
+<path d="M-60 82 L-60 328" fill="none" stroke="#5f8a4a" stroke-width="5" stroke-linecap="round"/><!-- Hecke als Windschutz an der Westseite der Winterweide (Entwurf) -->
+<rect x="0" y="-14" width="110" height="94" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6" stroke-dasharray="2 1"/><!-- Hofstelle 110 x 94 m (Einzelheiten im Lageplan) -->
+<rect x="48" y="-14" width="56" height="9" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle -->
+<rect x="48" y="3" width="30" height="18" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Scheune -->
+<rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle -->
+<rect x="25" y="21" width="16" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Wohnhaus -->
+<rect x="5" y="23" width="10" height="8" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Wohnhaus 2 -->
+<rect x="26" y="45" width="15" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Hofladen -->
+<rect x="97" y="24" width="11" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Stall für Schafe und Ziegen -->
+<rect x="47" y="58" width="40" height="20" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Laufstall -->
+<rect x="108" y="24" width="5.5" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.55"/><!-- überdachter Auslauf -->
+<path d="M47 78 L87 78" stroke="#f4f1ea" stroke-width="1.2"/><!-- offene Südseite des Laufstalls zur Winterweide -->
+<text x="162" y="30" font-family="Georgia, serif" font-size="5" fill="#1a1a1a" text-anchor="middle">Schaf- und Ziegenweide</text>
+<text x="162" y="37" font-family="Georgia, serif" font-size="4" fill="#5a584f" text-anchor="middle">rund 1 ha</text>
+<text x="40" y="200" font-family="Georgia, serif" font-size="6" fill="#1a1a1a" text-anchor="middle">Winterweide der Rinder</text>
+<text x="40" y="208" font-family="Georgia, serif" font-size="4.5" fill="#5a584f" text-anchor="middle">rund 5 ha (offen)</text>
+<text x="-70" y="210" font-family="Georgia, serif" font-size="4" fill="#5a584f" text-anchor="middle" font-style="italic">Hecke</text>
+<text x="55" y="35" font-family="Georgia, serif" font-size="5" fill="#1a1a1a" text-anchor="middle">Hofstelle</text>
+<rect x="150" y="325" width="50" height="2" fill="#2a2622"/><!-- Maßstab 50 m -->
+<text x="175" y="322" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" text-anchor="middle">50 m</text>
+<path d="M225 -35 l-3 8 l6 0 z" fill="#2a2622"/>
+<text x="225" y="-22" font-family="Georgia, serif" font-size="4.5" fill="#1a1a1a" text-anchor="middle">N</text>
+<text x="80" y="345" font-family="Georgia, serif" font-size="7" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MacPherson-Hof · Weiden am Hof</text>
+</svg>
