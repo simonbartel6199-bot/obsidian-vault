@@ -97,12 +97,12 @@ RAEUME = [
     R("Maschinenhalle", "Erdgeschoss", "Halle", 0, 0, 23.6, 14.6,
       fenster=[("N", 3.0, 2.0), ("N", 11.0, 2.0), ("N", 19.0, 2.0)],
       tore=[("S", 0.72, "außen", 5.0), ("S", 6.44, "außen", 5.0), ("S", 12.16, "außen", 5.0), ("S", 17.88, "außen", 5.0), ("O", 1.0, "außen", 1.0)],
-      # vier Tore von 5 m, jedes Fahrzeug steht in der Gasse seines Tors; Maße aus den Datenblättern (Iveco und Thaler überschlagen)
+      # vier Tore von 5 m, jedes Fahrzeug steht in der Gasse seines Tors; Maße aus den Datenblättern (Iveco überschlagen)
       einr=[("Fendt 826 Vario Gen5", 1.85, 0.8, 2.75, 5.66, "fahrzeug"),
             ("Fendt Favorit 515 C", 7.72, 1.0, 2.44, 4.48, "fahrzeug"), ("Fendt Farmer 5 S, Reserve", 7.95, 7.0, 1.98, 3.82, "fahrzeug"),
             ("MB-Trac 1100", 12.3, 1.0, 2.24, 4.48, "fahrzeug"), ("Fendt Farmer 308", 14.9, 1.0, 2.14, 4.04, "fahrzeug"),
             ("Iveco Daily 72C21 mit Koffer", 18.0, 0.6, 2.55, 8.3, "fahrzeug"), ("Radlader Kramer 5065e", 21.0, 0.6, 1.6, 5.11, "fahrzeug"),
-            ("Hoflader Thaler 3448 T-5A", 21.0, 6.2, 1.15, 4.1, "fahrzeug"), ("Ladestation für den Kramer", 22.7, 0.05, 0.8, 0.5, "modern"),
+            ("Hoflader Thaler 3448 T-5A", 21.0, 6.2, 1.66, 4.37, "fahrzeug"), ("Ladestation für den Kramer", 22.7, 0.05, 0.8, 0.5, "modern"),
             ("Schmierstelle und Ölfässer", 5.2, 0.3, 1.4, 0.8, "modern")]),
 
     # ---- Laufstall 40 x 20 m, Holz; Futtertisch längs, Südseite offen zur Winterweide ----
