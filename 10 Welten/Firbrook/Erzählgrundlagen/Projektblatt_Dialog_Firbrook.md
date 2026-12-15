@@ -78,12 +78,7 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 
 ### 1.5 · Darstellung im Text
 
-Nach den Dialogregeln:
-- **phonetisch**, so wie es klingt, nicht in Klammern erklärt;
-- **Marker ersetzen Wörter**, die Satzstellung bleibt hochdeutsch;
-- **die sieben** bleiben bei ihren Markern; **Nebenfiguren**, die nur einmal vorkommen, dürfen einen ganzen Mundartsatz sagen;
-- **Gälisch und Nordisches** kursiv, ohne Übersetzung, wenn die Figuren es verstehen;
-- **wer Mundart spricht, schreibt trotzdem Hochdeutsch** (Dialogregeln).
+Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die Dialogregeln, Kapitel 2.
 
 ### 1.6 · Die sieben
 
