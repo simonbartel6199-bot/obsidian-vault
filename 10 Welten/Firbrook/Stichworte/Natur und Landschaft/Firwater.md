@@ -59,7 +59,6 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
 - [[Geschichtsbuch]]
-  - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Das Hochwasser (1372)]]
   - [[Geschichtsbuch#Der Kanal (1520–1560)]]
   - [[Geschichtsbuch#Das Hochwasser (1927)]]

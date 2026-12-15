@@ -42,7 +42,7 @@
 | **725** | **Der erste Grenzbegang:** Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre |
 | **um 760** | Säumer aus dem Osten finden einen Weg über den Schutt; der Pilgrims Pass ist wieder offen, mit dem Handel kehrt der Zoll zurück |
 | **um 790** | Fürstin Andegnata baut das **Zollhaus** aus Stein am Westende der Andekamsbrücke |
-| **um 820** | Nordische Händler kommen regelmäßig die Firwater herauf |
+| **um 820** | Nordische Händler kommen regelmäßig über den Pilgrims Pass |
 | **Herbst 841** | Streit um den verdreifachten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen |
 | **842–858** | **Der Rabe:** Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten das Vorland; zusammen rund 200 Tote und Verschleppte; der Kessel hält sich hinter Steinwällen |
 | **857** | **Der Verrat:** Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhalt in der Schlucht unterhalb der Quelle, über sechzig Tote, Dumnorix der Harte fällt; Litaviccos lässt sich zum Fürsten ausrufen |
@@ -119,7 +119,7 @@
 | **1799–1801** | **Die Durchzüge:** Fremde Truppen ziehen über beide Pässe, quartieren sich ein und plündern das Vorland; im Kessel wehren sich Bauern, achtzehn Tote |
 | **1811** | Aufhebung der Kommende des Ordens; Hospiz und Krankenpflege gehen an das Kloster und das Spital der Nuala; die alte Kommende gegenüber der Nordmauer wird Pfarrhaus des Klosters |
 | **1816** | **Das Jahr ohne Sommer:** Nach dem Ausbruch des Tambora im Jahr zuvor fällt im Juli Schnee im Tal, das Korn verfault auf den Feldern, das Vieh bleibt im Stall; Hunger bis ins nächste Frühjahr |
-| **Frühjahr 1817** | **Der Brotaufstand:** Ein Kornhändler hält Getreide zurück und treibt den Preis; Bürger, Säumer und Leute aus den Dörfern stürmen seinen Speicher am Mühlkanal; die Feuerwehr gibt es noch nicht, der Speicher brennt |
+| **Frühjahr 1817** | **Der Brotaufstand:** Ein Kornhändler hält Getreide zurück und treibt den Preis; Bürger, Säumer und Leute aus den Dörfern stürmen seinen Speicher am Mühlkanal; die Freiwillige Feuerwehr gibt es noch nicht, der Speicher brennt |
 | **1817** | Das Kloster öffnet die **Klosterstube** und gibt jeden Mittag Suppe an alle; sie besteht bis heute |
 | **1817–1819** | **Auswanderung:** Viele Familien aus dem Kessel und dem Vorland wandern nach Übersee aus |
 | **Herbst 1817** | Die erste gute Ernte nach dem Hunger: Der erste Erntewagen wird bekränzt durch die Stadt gefahren; daraus wird das **Erntewagenfest** |
@@ -263,7 +263,7 @@ Mit dem Vorland bleiben sie verwandt, denn dort leben die Nachfahren der Matugen
 
 ### Die Blütezeit
 
-Zwischen 150 und 450 ist der Saumweg so belebt wie nie zuvor. Salz, Bernstein, Felle und Bronze ziehen über den Pass, später auch Glas und Wein in Krügen. Der Zoll macht das Haus des Vindoros reich. Es baut hölzerne Hallen am Burghügel, legt Vorratsgruben an und hält sich bewaffnete Männer, die die Säumer bis zur Passhöhe begleiten.
+Zwischen 150 und 450 ist der Saumweg so belebt wie nie zuvor. Salz, Bernstein, Felle und Bronze ziehen über den Pass, später auch Glas und Wein in Krügen. Der Zoll macht das Haus des Vindoros reich. Es baut neben seiner Steinhalle hölzerne Hallen am Burghügel, legt Vorratsgruben an und hält sich bewaffnete Männer, die die Säumer bis zur Passhöhe begleiten.
 
 Um 280 wird das Tal im Hauptort zu eng. Die Hirtin **Senovira** zieht mit drei Familien in den Kessel hinauf, wo die Sommerweiden liegen, und bleibt über den Winter. Es ist ein harter erster Winter, zwei Kinder sterben. Aber im Frühjahr stehen die Häuser noch, und so entsteht das Dorf ***Caladh a' Ghlinne***, das heutige **Glenhaven**. Die Kesselleute halten sich von Anfang an für die eigentlichen Hüter der Quelle, weil sie näher an ihr wohnen als der Fürst.
 
@@ -683,7 +683,7 @@ Im Frühjahr 1815 bricht weit jenseits des Meeres der Tambora aus, ein Berg, von
 
 ### Der Brotaufstand (1817)
 
-Im Frühjahr 1817 kostet ein Laib Brot so viel wie sonst ein Wochenlohn. Der Kornhändler **Baptiste Picot** hat seinen Speicher am Mühlkanal voll, aber er verkauft nicht. Er wartet, bis der Preis noch höher steigt. **Ffion MacRory**, eine Wäscherin aus der Unterstadt mit fünf Kindern, holt an einem Märzmorgen die Frauen von den Waschplätzen am Kanal zusammen. Mit Waschbrettern, Kochlöffeln und leeren Körben ziehen sie vor Baptistes Speicher. Bürger, Säumer und Leute aus den Dörfern schließen sich an. Als Baptiste die Tür nicht öffnet, wird sie aufgebrochen. Jemand wirft eine Laterne. Eine Feuerwehr gibt es noch nicht, und der Speicher brennt mit dem halben Korn darin nieder. Was gerettet wird, verteilt Ffion auf dem Pflaster, Korb für Korb.
+Im Frühjahr 1817 kostet ein Laib Brot so viel wie sonst ein Wochenlohn. Der Kornhändler **Baptiste Picot** hat seinen Speicher am Mühlkanal voll, aber er verkauft nicht. Er wartet, bis der Preis noch höher steigt. **Ffion MacRory**, eine Wäscherin aus der Unterstadt mit fünf Kindern, holt an einem Märzmorgen die Frauen von den Waschplätzen am Kanal zusammen. Mit Waschbrettern, Kochlöffeln und leeren Körben ziehen sie vor Baptistes Speicher. Bürger, Säumer und Leute aus den Dörfern schließen sich an. Als Baptiste die Tür nicht öffnet, wird sie aufgebrochen. Jemand wirft eine Laterne. Eine Freiwillige Feuerwehr gibt es noch nicht, und der Speicher brennt mit dem halben Korn darin nieder. Was gerettet wird, verteilt Ffion auf dem Pflaster, Korb für Korb.
 
 Baptiste verlässt das Tal im Sommer darauf. Ffion wird angeklagt und freigesprochen, weil kein Zeuge sich findet, der gegen sie aussagt.
 

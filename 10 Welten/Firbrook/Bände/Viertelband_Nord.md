@@ -76,7 +76,7 @@ Zwei Gassen mit Scheunen und Werkstätten brennen nieder; die Leute halten das F
 ### 1689 · Der Hungerwinter
 
 Die Pässe bleiben von Oktober bis Juni zu. Kornmeister Hamish öffnet die Speicher nach dem alten Speicherbrauch; in der Unterstadt backt die Bäckerin **Gráinne** aus dem Korn des Speichers jeden Morgen Brot für alle Häuser ihrer Gasse und verlangt dafür nur, dass jeder einmal in der Woche den Ofen mit Holz füttert.
-> **Was das bedeutet:** Am Fuß des Burghügels steht noch der steinerne Speicher, an der Stelle, an der schon Litumaras Kornspeicher von 540 stand; in seinem Erdgeschoss backt heute wieder ein Bäcker.
+> **Was das bedeutet:** Am Fuß des Burghügels steht noch der steinerne Speicher, der Nachfolger von Litumaras Kornspeicher, der 540 oben auf der Kuppe neben der Halle stand; in seinem Erdgeschoss backt heute wieder ein Bäcker.
 
 ### 1799–1801 · Die Durchzüge
 
@@ -226,7 +226,7 @@ Gleich hinter dem Rhiannonring an der Ategnatastraße das Amtshaus von 1891 aus 
 |---|---|---|
 | **Gedenkstein der Sieben** | am Burgweg, an der Stelle der Schüsse von 1848 | grauer Kalkstein mit den sieben Namen; im April Blumen |
 | **Bronzetafel für Cammia** | im Untertor | für die Torwächterin, die 1274 das Tor offen hielt |
-| **Der Speicher** | am Speicherplatz am Fuß des Burghügels | der steinerne Kornspeicher an der Stelle von Litumaras Speicher von 540, im Erdgeschoss ein Bäcker |
+| **Der Speicher** | am Speicherplatz am Fuß des Burghügels | der steinerne Kornspeicher in der Nachfolge von Litumaras Speicher von 540, im Erdgeschoss ein Bäcker |
 | **Ultans Keller** | unter dem Burghügel | der Kellergang, in dem 1799 die Pferde versteckt wurden; die Kinder zeigen ihn jedem Besuch |
 | **Die Laternenkette am Burgweg** | in jeder Kehre | abends die Lichter hinauf zur Burg |
 | **Die alte Unterstadt** | um Kirche und Gassen von 1667 | der historische Ort, auf der Karte als benannter Ort markiert |

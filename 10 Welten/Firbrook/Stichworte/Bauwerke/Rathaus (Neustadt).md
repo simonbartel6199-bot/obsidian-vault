@@ -35,7 +35,7 @@ Baujahre 1584–1612 · eigener Mischstil, in dem Weserrenaissance und neoflämi
 - Giebel: Den Vorderbau krönen zum Platz drei Zwerchgiebel, die jeden Stil in sich tragen: Treppengiebel, deren Stufen mit halbrunden welschen Aufsätzen und Fächerrosetten besetzt sind, an jeder Stufe eine Volute, auf jedem Absatz ein Obelisk oder eine Kugel, …
 
 ## Verbunden mit
-- [[Neustadt]] · [[Stadtverwaltung Firbrook]] · [[Baumeister Baudouin]] · [[Blodwen MacOmish]] · [[Bürgermeister Hector]] · [[Davina Ó Néill]] · [[Glockengießer Madoc]] · [[Meister Gwilyn]] · [[Nesta Corbet]] · [[Peadar Ó Ruairc]] · [[Ronald Tirel]] · [[Seumas Ó Briain]] · [[Wallace MacConnachie]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Bürgerbüro (Neustadt)]] · [[Hauptplatz]]
+- [[Neustadt]] · [[Stadtverwaltung Firbrook]] · [[Agnes McQueen]] · [[Baumeister Baudouin]] · [[Bridget Maxwell]] · [[Bürgermeister Hector]] · [[Colin Sweeney]] · [[Davina Ó Néill]] · [[Glockengießer Madoc]] · [[Gregor Urquhart]] · [[Martha Dunne]] · [[Meister Gwilyn]] · [[René Gaillard]] · [[Roderick Lamont]] · [[Die Häuser am Hauptplatz (Neustadt)]] · [[Bürgerbüro (Neustadt)]] · [[Hauptplatz]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

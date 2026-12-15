@@ -103,7 +103,7 @@ Gegen das Hochwasser und für die Mühlen wird der Mühlkanal gegraben; am Haupt
 ### 1724 · Der Zoll gehört der Stadt
 
 Die Stadt kauft dem Fürsten den Zoll vollständig ab.
-> **Was das bedeutet:** Die Stadt hat seitdem eigenes Geld und eine eigene Verwaltung; die Macht verschiebt sich von der Burg zum Rathaus.
+> **Was das bedeutet:** Die Stadt hat seitdem den ganzen Zoll und eine eigene Zollverwaltung; die Macht verschiebt sich von der Burg zum Rathaus.
 
 ### 1816 bis 1819 · Hunger und Auswanderung
 

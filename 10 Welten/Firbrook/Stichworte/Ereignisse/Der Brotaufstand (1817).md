@@ -12,7 +12,7 @@ tags: [firbrook, stichwort, ereignis, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Der Brotaufstand: Ein Kornhändler hält Getreide zurück und treibt den Preis; Bürger, Säumer und Leute aus den Dörfern stürmen seinen Speicher am Mühlkanal; die Feuerwehr gibt es noch nicht, der Speicher brennt
+Der Brotaufstand: Ein Kornhändler hält Getreide zurück und treibt den Preis; Bürger, Säumer und Leute aus den Dörfern stürmen seinen Speicher am Mühlkanal; die Freiwillige Feuerwehr gibt es noch nicht, der Speicher brennt
 
 ## Stichworte
 - Im Frühjahr 1817 kostet ein Laib Brot so viel wie sonst ein Wochenlohn.

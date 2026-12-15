@@ -40,7 +40,7 @@
 > **Was das bedeutet:** Rat und Bürgermeister haben seitdem ihren festen Sitz am Hauptplatz; Ratssaal und Glocke von 1612 sind bis heute in Gebrauch.
 
 **1724 · Der Zoll gehört der Stadt.** Bürgermeister **Graham** kauft dem Fürsten den Zoll an beiden Pässen ab; die Zollverwaltung zieht in die Ratswaage.
-> **Was das bedeutet:** Zum ersten Mal hat die Stadt eigene, sichere Einnahmen und eine eigene Verwaltung mit Schreibern und Kasse.
+> **Was das bedeutet:** Mit dem ganzen Zoll werden die Einnahmen der Stadt groß und sicher, und sie baut eine eigene Zollverwaltung mit Schreibern und Kasse auf.
 
 **1848 · Ein Rat für das ganze Tal.** Nach dem Bürgeraufstand dankt der Fürst ab. Ein gewählter Rat regiert die Stadt, und weil es im Tal sonst niemanden gibt, der verwalten könnte, übernimmt die Stadt nach und nach alles, was zu tun ist: Kasse, Register, Bau, Armenpflege, Ordnung. Die Stadtkanzlei zieht in die alte Ratswaage, und sie erledigt von Anfang an auch die Geschäfte der Dörfer, die ihre eigenen Räte behalten.
 > **Was das bedeutet:** Hier liegt der Grund, warum die Stadt heute alle Aufgaben des Tals selbst trägt und die Verwaltung der Ortsgemeinden führt. Es wurde nie beschlossen, es hat sich so ergeben.

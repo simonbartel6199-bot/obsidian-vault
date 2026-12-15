@@ -56,7 +56,7 @@ Seit dem Hochwasser von 1372 fürchtet die Stadt die Firwater; Fürst Idris läs
 ### 1566 und 1591–1597 · Pest und Hexenprozesse
 
 Als die Pest zurückkehrt, holt Mairi, die Meisterin des Spitals der Nuala, die alten Regeln der Nuala hervor; wer im Spital keinen Platz mehr findet, wird von den Mönchen im Kloster gepflegt. Bruder Ludger, der Infirmar, richtet dafür das Refektorium als Krankensaal ein und stirbt im Herbst an der Seuche; die Mönche begraben ihn unter der Schwelle des Saals. Trotzdem stirbt fast jeder Fünfte im Tal. Dreißig Jahre später, im Winter 1597, liegt die Hebamme Morven als Zwölfte im Kerker; Abt Ignace zieht mit seinen Mönchen und den Ordensbrüdern vor das Gericht, erklärt die Geständnisse für erfoltert, und Morven kommt frei. Elf Frauen waren schon hingerichtet.
-> **Was das bedeutet:** Das Kloster gilt im Tal seitdem als Ort, an dem man Zuflucht findet; daraus erklärt sich, warum Spital, Kur und Krankenhaus später alle hierher kommen.
+> **Was das bedeutet:** Das Kloster gilt im Tal seitdem als Ort, an dem man Zuflucht findet; daraus erklärt sich, warum Kur und Krankenhaus später hierher kommen.
 
 ### 1763 · Die Klosterschule
 

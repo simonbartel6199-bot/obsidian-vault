@@ -529,7 +529,7 @@ Eintritt: Kirche frei, Turm **5 €**, mit Gästekarte **4 €**; Schatzkammer n
 
 | Zeit | Bischof |
 |---|---|
-| 1247–1271 | Camulogenos, der erste Bischof, legt mit Iantumara den Grundstein |
+| um 1240–1271 | Camulogenos, der erste Bischof, legt mit Iantumara den Grundstein |
 | 1271–1290 | Ateporix |
 | 1290–1312 | Bérenger |
 | 1312–1330 | Dubnotalos |

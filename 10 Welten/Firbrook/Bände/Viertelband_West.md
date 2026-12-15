@@ -35,7 +35,7 @@ Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadtbuch; hier s
 
 ### Um 900 · Die Fischer an der Firwater
 
-Aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter ins Tal kamen, ziehen einige an die Firwater westlich der Stadt. In einer flachen Bucht des Flusses legen sie ihre Boote an, stellen Reusen und hängen ihre Netze zum Trocknen auf; sie fischen Forellen und Saiblinge für den Markt unter der Burg.
+Aus den Familien der Nordmänner, die um 900 mit Ulf Breitschulter ins Tal kamen, ziehen einige an die Firwater westlich der Stadt. In einer flachen Bucht des Flusses legen sie ihre Boote an, stellen Reusen und hängen ihre Netze zum Trocknen auf; sie fischen Forellen und Saiblinge für die Leute unter der Burg.
 > **Was das bedeutet:** Die Bucht gibt dem Stadtteil den Namen. Von ihr selbst ist nichts mehr zu sehen; die Firwater hat ihr Bett seitdem verlegt, und die Leute zeigen auf die Wiese am Stadtrand, wo sie gewesen sein soll.
 
 ### Um 1170 · Die Kirche der Fischer
