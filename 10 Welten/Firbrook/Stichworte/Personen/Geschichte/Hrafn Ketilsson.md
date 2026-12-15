@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00114
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00114"]
-zeit:
+zeit: "842–842 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Geschichtsbuch", "Namensregister_neutral", "Organisationsband_Polizei", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

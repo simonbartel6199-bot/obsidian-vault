@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00098
 welt: "[[Firbrook]]"
 aliases: ["Madoc", "FB-P-00098"]
-zeit: "1094–1612 (Jahreszahlen in den Fundstellen)"
+zeit: "1520–1612 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Ausnahmenregister", "Bauwerksbuch_Kathedrale", "Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

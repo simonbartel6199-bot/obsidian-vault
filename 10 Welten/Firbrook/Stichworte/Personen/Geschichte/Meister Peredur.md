@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00145
 welt: "[[Firbrook]]"
 aliases: ["Peredur", "FB-P-00145"]
-zeit: "1340–1360 (Jahreszahlen in den Fundstellen)"
+zeit: "1360–1360 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

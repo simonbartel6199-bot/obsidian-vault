@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00132
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00132"]
-zeit: "1912–1930 (Jahreszahlen in den Fundstellen)"
+zeit: "1914–1930 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

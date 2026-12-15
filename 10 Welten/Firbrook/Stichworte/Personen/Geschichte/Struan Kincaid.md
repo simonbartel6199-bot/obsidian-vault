@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00181
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00181"]
-zeit: "1894–1906 (Jahreszahlen in den Fundstellen)"
+zeit: "1898–1903 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

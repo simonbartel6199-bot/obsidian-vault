@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00002
 welt: "[[Firbrook]]"
 aliases: ["Aodh", "FB-P-00002"]
-zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
+zeit: "1923–1923 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

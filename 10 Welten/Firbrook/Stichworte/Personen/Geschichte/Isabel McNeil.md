@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-01230
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01230"]
-zeit: "1931–2019 (Jahreszahlen in den Fundstellen)"
+zeit: "1931–1931 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

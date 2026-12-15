@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00088
 welt: "[[Firbrook]]"
 aliases: ["Rhydian", "FB-P-00088"]
-zeit: "1632–1848 (Jahreszahlen in den Fundstellen)"
+zeit: "1632–1724 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

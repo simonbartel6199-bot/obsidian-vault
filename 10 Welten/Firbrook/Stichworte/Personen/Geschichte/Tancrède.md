@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00182
 welt: "[[Firbrook]]"
 aliases: ["Tancrède le Roux", "FB-P-00182"]
-zeit: "1000–2000 (Jahreszahlen in den Fundstellen)"
+zeit: "1000–1712 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kultur_und_Medien", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

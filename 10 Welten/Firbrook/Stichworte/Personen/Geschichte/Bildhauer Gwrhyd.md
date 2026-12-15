@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00028
 welt: "[[Firbrook]]"
 aliases: ["Gwrhyd", "FB-P-00028"]
-zeit: "1428–1465 (Jahreszahlen in den Fundstellen)"
+zeit: "1428–1428 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

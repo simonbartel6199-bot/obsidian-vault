@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00979
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00979"]
-zeit: "1926–2004 (Jahreszahlen in den Fundstellen)"
+zeit: "1926–1926 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00087
 welt: "[[Firbrook]]"
 aliases: ["Rhodri", "FB-P-00087"]
-zeit: "1312–1316 (Jahreszahlen in den Fundstellen)"
+zeit: "1316–1316 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

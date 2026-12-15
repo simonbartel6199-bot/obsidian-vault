@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00104
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00104"]
-zeit:
+zeit: "960–960 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

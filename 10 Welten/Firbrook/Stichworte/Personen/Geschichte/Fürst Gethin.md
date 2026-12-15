@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00081
 welt: "[[Firbrook]]"
 aliases: ["Gethin", "FB-P-00081"]
-zeit: "1632–1848 (Jahreszahlen in den Fundstellen)"
+zeit: "1632–1632 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

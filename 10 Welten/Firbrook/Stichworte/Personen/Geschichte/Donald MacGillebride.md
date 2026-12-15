@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00963
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00963"]
-zeit: "1962–1968 (Jahreszahlen in den Fundstellen)"
+zeit: "1968–1968 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00077
 welt: "[[Firbrook]]"
 aliases: ["Dewi", "FB-P-00077"]
-zeit: "1632–1968 (Jahreszahlen in den Fundstellen)"
+zeit: "1632–1871 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

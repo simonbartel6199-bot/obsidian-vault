@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00019
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00019"]
-zeit: "1312–1316 (Jahreszahlen in den Fundstellen)"
+zeit: "1315–1316 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Themenband_Land_Alm_und_Forstwirtschaft", "Themenband_Weihnachten_und_Advent"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

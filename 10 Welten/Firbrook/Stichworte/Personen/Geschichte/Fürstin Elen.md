@@ -19,7 +19,7 @@ Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemei
 ## Stichworte
 - eine Garderobe aus Eiche, eine Truhenbank, ein Läufer aus Wolle; an den Wänden die Ahnengalerie mit Bildnissen der Familie: Fürstin Elen (1632), Fürst Rhydian, Fürst Gethin und Fürst Dewi, dazu Fotografien der Burgherren seit 1848
 - die Liste der Kastellanin über jedes Silberstück, mit dem Fürstin Elen die Stadt von den Söldnern freikaufte; daneben die leere Silbertruhe
-- 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt jedes Stück auf; ihre Liste liegt im Archiv.
+- 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt jedes Stück auf; ihre Liste liegt im Archiv. Die Burg bleibt unberührt.
 - 1632 · Die Söldner: Hinter der Mauer wartet die Stadt, bis Fürstin Elen sie freikauft.
 - Der Sohn der Fürstin Elen kehrt als Fürst zum alten Glauben zurück; die Gemeinden bleiben evangelisch
 - Hywel stirbt vor 1632; seine Witwe, Fürstin Elen, kauft in jenem Herbst die Stadt frei, mit dem Silber der Burg, des Rats und der Kathedrale.

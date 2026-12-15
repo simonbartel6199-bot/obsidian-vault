@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00054
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00054"]
-zeit: "1558–1889 (Jahreszahlen in den Fundstellen)"
+zeit: "1889–1889 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Themenband_Infrastruktur"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

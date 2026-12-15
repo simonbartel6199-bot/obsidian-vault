@@ -38,10 +38,23 @@ for fn,DD in sorted([(f,BAND) for f in os.listdir(BAND)]+([(f,ERZ) for f in os.l
             lv=len(m.group(1)); kopf[lv]=m.group(2); kopf[lv+1:]=[None]*(6-lv); continue
         if not l.strip() or set(l)<=set('|-: '): continue
         ab=[k for k in kopf if k]; ab=clean(ab[-1]) if ab else ''
-        teile=[c.strip() for c in l.strip('|').split('|')] if l.startswith('|') else re.split(r'(?<=[.!?])\s+(?=[A-ZÄÖÜ„*])',l.lstrip('-> ').strip())
+        teile=[c.strip() for c in l.strip('|').split('|')] if l.startswith('|') else re.split(r'(?<!v\.)(?<=[.!?])\s+(?=[A-ZÄÖÜ„*])(?!Chr\.)',l.lstrip('-> ').strip())
         for t in teile:
             t=t.strip()
             if len(t)>12: saetze.append((b,ab,t.replace('**','')))
+JAHR=re.compile(r'(\d{1,2}\.\d{3}|\d{1,4})(?:–\d{1,4})? v\. Chr\.'          # 550 v. Chr., 2000 v. Chr.
+               r'|\b(1\d{3}|20[0-2]\d)\b'                                    # 1000–2029
+               r'|(?:\b(?:um|ca\.|im Jahr|seit|ab|bis|nach|vor|gegen|Winter|Sommer|Frühjahr|Herbst)\s+|\*\*|(?<=\| ))(\d{2,3})(?:–\d{2,4})?(?![\d.,]| ?(?:m|km|Jahre|Jahren|Mann|Männer|Leute|Schritt|Fuß|Stufen)\b)')
+def jahr_am_namen(t,such):
+    """Jahreszahl der Fundstelle, die dem Namen am nächsten steht; v. Chr. negativ."""
+    pos=[m.start() for s in such for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t)]
+    best=None
+    for m in JAHR.finditer(t):
+        j=-int(m.group(1).replace('.','')) if m.group(1) else int(m.group(2) or m.group(3))
+        d=min((abs(m.start()-p) for p in pos),default=0)
+        if best is None or d<best[0]: best=(d,j)
+    return best[1] if best else None
+def jahrtext(j): return f'{-j} v. Chr.' if j<0 else str(j)
 n=0
 for name,alias,such in personen:
     if name in LEBEND or re.sub(TITEL,'',name) in LEBEND: continue
@@ -56,12 +69,12 @@ for name,alias,such in personen:
             else: continue
             break
     if not treffer: print('KEIN TREFFER',name); continue
-    jahre=[int(j) for _,_,t in treffer for j in re.findall(r'\b(1\d{3}|20[0-2]\d)\b',t)]
+    jahre=[j for _,_,t in treffer for j in [jahr_am_namen(t,such)] if j is not None]
     kern=re.sub(TITEL,'',name)
     ordner='Heute' if name in HEUTE or any(re.search(r'(?<!\w\s)(?<!\w)'+re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
     ziel=os.path.join(ST,ordner,name+'.md')
     if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400):
-        REG.id_fuer(name,ziel,zeit=f'{min(jahre)}–{max(jahre)} (Jahreszahlen in den Fundstellen)' if jahre else None); continue
+        REG.id_fuer(name,ziel,zeit=f'{jahrtext(min(jahre))}–{jahrtext(max(jahre))} (Jahreszahlen in den Fundstellen)' if jahre else None); continue
     if ordner=='Heute' and os.path.exists(ziel): os.utime(ziel); print('SCHON DA',name); continue  # Zeitstempel für das Aufräumen
     st=[]; fund=[]
     for b,ab,t in treffer:
@@ -70,7 +83,7 @@ for name,alias,such in personen:
         if f not in fund: fund.append(f)
     gb=[t for b,_,t in treffer if b=='Geschichtsbuch']
     kurz=(gb or st)[0]
-    zeit=f'{min(jahre)}–{max(jahre)}' if jahre else ''
+    zeit=f'{jahrtext(min(jahre))}–{jahrtext(max(jahre))}' if jahre else ''
     pid=REG.id_fuer(name,ziel,zeit=f'{zeit} (Jahreszahlen in den Fundstellen)' if zeit else None,rolle=kurz)
     fm=['---','typ: person',f'id: {pid}','welt: "[[Firbrook]]"',f'aliases: {json.dumps([a for a in alias if a!=name]+[pid],ensure_ascii=False)}',
         f'zeit: "{zeit} (Jahreszahlen in den Fundstellen)"' if zeit else 'zeit:',

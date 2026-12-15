@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00034
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00034"]
-zeit: "1902–1914 (Jahreszahlen in den Fundstellen)"
+zeit: "1908–1912 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

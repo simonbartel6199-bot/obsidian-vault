@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00069
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00069"]
-zeit: "1868–1968 (Jahreszahlen in den Fundstellen)"
+zeit: "1899–1962 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]", "[[Firbrook Athletic 1900]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtwerke", "Themenband_Weihnachten_und_Advent", "Vereinsbuch_Fussball", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

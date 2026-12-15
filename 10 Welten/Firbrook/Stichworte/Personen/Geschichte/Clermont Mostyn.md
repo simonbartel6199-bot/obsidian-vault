@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00048
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00048"]
-zeit: "1848–1911 (Jahreszahlen in den Fundstellen)"
+zeit: "1848–1891 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Gebaeudefuehrer", "Organisationsband_Polizei", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

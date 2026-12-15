@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00079
 welt: "[[Firbrook]]"
 aliases: ["Emrys", "FB-P-00079"]
-zeit: "1499–1501 (Jahreszahlen in den Fundstellen)"
+zeit: "1501–1501 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

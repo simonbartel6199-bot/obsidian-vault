@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00064
 welt: "[[Firbrook]]"
 aliases: ["Aubry", "FB-P-00064"]
-zeit: "1903–1908 (Jahreszahlen in den Fundstellen)"
+zeit: "1906–1908 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00162
 welt: "[[Firbrook]]"
 aliases: ["Proinsias", "FB-P-00162"]
-zeit: "1452–1470 (Jahreszahlen in den Fundstellen)"
+zeit: "1470–1470 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

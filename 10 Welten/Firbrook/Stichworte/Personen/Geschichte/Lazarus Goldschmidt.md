@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-01291
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01291"]
-zeit: "1815–1889 (Jahreszahlen in den Fundstellen)"
+zeit: "1815–1815 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00082
 welt: "[[Firbrook]]"
 aliases: ["Idris", "FB-P-00082"]
-zeit: "1372–1662 (Jahreszahlen in den Fundstellen)"
+zeit: "1520–1662 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00170
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00170"]
-zeit: "1951–2006 (Jahreszahlen in den Fundstellen)"
+zeit: "1951–1953 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

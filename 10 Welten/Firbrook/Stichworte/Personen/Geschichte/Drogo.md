@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00062
 welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]
-zeit: "1170–1261 (Jahreszahlen in den Fundstellen)"
+zeit: "1261–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

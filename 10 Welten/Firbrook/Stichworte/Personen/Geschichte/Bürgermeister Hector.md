@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00043
 welt: "[[Firbrook]]"
 aliases: ["Hector", "FB-P-00043"]
-zeit: "1584–1622 (Jahreszahlen in den Fundstellen)"
+zeit: "1612–1622 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

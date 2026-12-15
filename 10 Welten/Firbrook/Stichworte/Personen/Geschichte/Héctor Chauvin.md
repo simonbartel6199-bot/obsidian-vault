@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-01283
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01283"]
-zeit: "1926–1927 (Jahreszahlen in den Fundstellen)"
+zeit: "1927–1927 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00965
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00965"]
-zeit: "1892–1902 (Jahreszahlen in den Fundstellen)"
+zeit: "1902–1902 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

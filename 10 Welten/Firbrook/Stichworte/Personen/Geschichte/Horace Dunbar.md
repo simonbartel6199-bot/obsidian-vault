@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00113
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00113"]
-zeit: "1880–1881 (Jahreszahlen in den Fundstellen)"
+zeit: "1881–1881 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Ortsband_Candlewick", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

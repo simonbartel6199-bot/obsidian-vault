@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00080
 welt: "[[Firbrook]]"
 aliases: ["Eudes", "FB-P-00080"]
-zeit: "1203–1811 (Jahreszahlen in den Fundstellen)"
+zeit: "1203–1203 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

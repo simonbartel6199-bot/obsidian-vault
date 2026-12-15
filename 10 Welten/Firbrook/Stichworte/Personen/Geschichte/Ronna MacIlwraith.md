@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00169
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00169"]
-zeit: "1891–1911 (Jahreszahlen in den Fundstellen)"
+zeit: "1909–1911 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

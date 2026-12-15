@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00076
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00076"]
-zeit: "1938–1996 (Jahreszahlen in den Fundstellen)"
+zeit: "1938–1938 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergbahnen", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

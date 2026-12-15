@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00980
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00980"]
-zeit: "1980–2001 (Jahreszahlen in den Fundstellen)"
+zeit: "1980–1980 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

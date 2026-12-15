@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00072
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00072"]
-zeit: "1020–1051 (Jahreszahlen in den Fundstellen)"
+zeit: "960–1020 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Natur-und-Klimaband", "Ortsnamenregister", "Viertelband_Nordwest"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

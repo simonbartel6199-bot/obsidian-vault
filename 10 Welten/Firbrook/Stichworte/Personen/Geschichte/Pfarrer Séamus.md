@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00163
 welt: "[[Firbrook]]"
 aliases: ["Séamus", "FB-P-00163"]
-zeit: "1491–1852 (Jahreszahlen in den Fundstellen)"
+zeit: "1852–1852 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

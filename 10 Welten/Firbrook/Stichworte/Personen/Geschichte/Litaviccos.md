@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00131
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00131"]
-zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
+zeit: "857–1049 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

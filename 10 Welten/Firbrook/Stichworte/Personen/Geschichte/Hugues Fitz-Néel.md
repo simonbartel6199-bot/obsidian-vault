@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00115
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00115"]
-zeit: "1903–1933 (Jahreszahlen in den Fundstellen)"
+zeit: "1905–1933 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Glenhaven Ring GmbH]]"]
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Themenband_Vereine_und_Sport", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

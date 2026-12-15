@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00140
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00140"]
-zeit: "1591–1597 (Jahreszahlen in den Fundstellen)"
+zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

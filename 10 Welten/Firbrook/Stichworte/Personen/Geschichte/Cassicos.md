@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00044
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00044"]
-zeit:
+zeit: "538–538 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

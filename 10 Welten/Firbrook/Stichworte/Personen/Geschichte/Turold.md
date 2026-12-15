@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00186
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00186"]
-zeit: "1253–1388 (Jahreszahlen in den Fundstellen)"
+zeit: "1388–1388 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

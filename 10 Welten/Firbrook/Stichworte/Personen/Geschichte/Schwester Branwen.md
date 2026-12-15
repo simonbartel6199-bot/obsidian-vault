@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00172
 welt: "[[Firbrook]]"
 aliases: ["Branwen", "FB-P-00172"]
-zeit: "1499–1501 (Jahreszahlen in den Fundstellen)"
+zeit: "1499–1499 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

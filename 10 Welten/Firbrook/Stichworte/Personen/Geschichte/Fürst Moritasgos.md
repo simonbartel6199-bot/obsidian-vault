@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00084
 welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]
-zeit: "1053–2027 (Jahreszahlen in den Fundstellen)"
+zeit: "3500 v. Chr.–2027 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Terminkalender", "Terminregister", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
 
 ## Stichworte
-- Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
+- seit ca. 3500 v. Chr. · Die Almen: Die Hirten treiben im Sommer das Vieh hinauf; seit Moritasgos teilen Grenzsteine die Almen zwischen Vorland und Kessel.
 - Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt; Fürst Moritasgos setzt sich allein zwischen die Herden und teilt die Almen mit Grenzsteinen
 - Der erste Grenzbegang: Moritasgos geht mit Vindogenia (Kessel) und Carantos (Vorland) die Grenzsteine ab; seitdem alle sieben Jahre
 - Fürst Moritasgos herrscht über ein Haus, dem nur eine Halle geblieben ist.

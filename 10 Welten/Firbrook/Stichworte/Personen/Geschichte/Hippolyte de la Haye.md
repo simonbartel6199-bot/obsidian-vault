@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00112
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00112"]
-zeit: "1900–1901 (Jahreszahlen in den Fundstellen)"
+zeit: "1900–1900 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

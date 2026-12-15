@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00185
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00185"]
-zeit:
+zeit: "30–30 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
@@ -17,7 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Toutorix, der Ältere, sitzt am Zoll und hat die Säumer hinter sich.
 
 ## Stichworte
-- Chr. · Die Halle aus Stein: Nach dem Erbstreit an der Andekamsbrücke behält Toutorix den Zoll und baut die erste Halle aus Stein auf der Kuppe.
+- um 30 v. Chr. · Die Halle aus Stein: Nach dem Erbstreit an der Andekamsbrücke behält Toutorix den Zoll und baut die erste Halle aus Stein auf der Kuppe.
 - Toutorix, der Ältere, sitzt am Zoll und hat die Säumer hinter sich.
 - Toutorix bleibt Fürst.
 

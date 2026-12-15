@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00066
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00066"]
-zeit: "1612–1887 (Jahreszahlen in den Fundstellen)"
+zeit: "1887–1887 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]

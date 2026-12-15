@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 id: FB-P-00158
 welt: "[[Firbrook]]"
 aliases: ["Ivor", "FB-P-00158"]
-zeit: "1612–1887 (Jahreszahlen in den Fundstellen)"
+zeit: "1742–1742 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
