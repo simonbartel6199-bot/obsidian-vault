@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "0f867baca44a774666a1c110c4aaf4d43e3c8042",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Geografie-Natur.md"
+    "source_commit": "cf7b09f3899b4485940d66da93f433cfffeed915",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Stadtplanpruefung.md"
   },
   "findings": [
     {
@@ -571,6 +571,61 @@
       "evidence": "Kapitel 2.1 nennt ca. 16 km² Talwald/Gehölze; Messbilanz zählt zusätzlich 1,3 km² Bergwald im Tal. 17 km² Wald insgesamt sind im Zahlenabschnitt korrekt. Beschreibung kann gerundet bzw. zusammengefasst sein.",
       "proposal": "Zusätzlichen Bergwaldanteil nennen oder Überschrift als vereinfachte Flächenübersicht kennzeichnen.",
       "external_sources": []
+    },
+    {
+      "id": "FB-CGPT-0039",
+      "category": "Abgeleitetes Adressregister",
+      "status": "bestätigt",
+      "severity": "mittel",
+      "title": "Doppelte Zuordnung Rhiannonring 1 im Register",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Werkzeuge/Strassenregister.json#L1-L1",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Plaene/Stadtplan_Skript.py#L5306-L5322",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L1178-L1180"
+      ],
+      "evidence": "Registerpunkte (12672,10765) und (11888,10370), Abstand 878 m. Spital separat nummeriert. Kein Nachweis einer doppelten Primäradresse.",
+      "proposal": "Beide Punkte in ausgeführter Karte überprüfen, abgeleitete Zuordnung berichtigen."
+    },
+    {
+      "id": "FB-CGPT-0040",
+      "category": "Abgeleitetes Adressregister",
+      "status": "bestätigt",
+      "severity": "gering",
+      "title": "Unvollständige maschinelle Straßenzuordnung",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Werkzeuge/Strassenregister.json#L1-L1",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Werkzeuge/strassenregister.py#L1-L13"
+      ],
+      "evidence": "16036 Nummernpunkte, 824 ohne Straßenname, 15211 eindeutige Schlüssel, ein doppelter Schlüssel. 159 maschinell erkannte Adressen in Gebäudeführer, sechs Viertel-, drei Ortsbänden und Stadtbuch; 100 Treffer, 59 ohne direkten Treffer. Sondergebäude und Registeralter begrenzen Aussagekraft. Kein Primärkanonfehler.",
+      "proposal": "Register bei Bedarf aktualisieren und Sondergebäude ergänzen; Nichttreffer einzeln anhand Karte prüfen."
+    },
+    {
+      "id": "FB-CGPT-0041",
+      "category": "Distanzen",
+      "status": "unklar",
+      "severity": "mittel",
+      "title": "Abweichende Luftlinien und nicht einheitlich definierte Zielpunkte",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/B%C3%A4nde/Stadtbuch.md#L34-L51",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Plaene/Stadtplan_Skript.py#L88-L110",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Plaene/Stadtplan_Skript.py#L179-L187",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Plaene/Stadtplan_Skript.py#L338-L345",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Plaene/Stadtplan_Skript.py#L692-L706"
+      ],
+      "evidence": "Brunnen (11970.6,10715); nominelle Skriptkoordinaten ergeben Bahnhof 2,26 statt 2,5 km, Burg 2,25 statt 2,7, Glenhaven 5,22 statt 5,3, Rennstrecke 4,97 statt 5,4, Kranichsee 6,29 statt 6,9, Blauer Karsee 8,93 statt 9,1. Zielpunkte sind teils Mittelpunkte bzw. Anker, nicht zwingend tatsächliche Eingänge oder Uferpunkte.",
+      "proposal": "Messpunkte definieren und aktuelle Karte reproduzierbar nachmessen."
+    },
+    {
+      "id": "FB-CGPT-0042",
+      "category": "Messmethodik / Verkehrsnetz",
+      "status": "bestätigt",
+      "severity": "mittel",
+      "title": "Distanzgraph verbindet räumlich nahe Punkte ohne explizite Kreuzungstopologie",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/cf7b09f3899b4485940d66da93f433cfffeed915/10%20Welten/Firbrook/Plaene/Stadtplan_Skript.py#L5821-L5848"
+      ],
+      "evidence": "5-m-Abtastung, query_pairs mit 30 m bzw. 9 m. Verbindungen allein nach Nähe können unbeabsichtigte Abkürzungen erzeugen. Keine konkrete fehlerhafte Wegstrecke nachgewiesen.",
+      "proposal": "Bei unabhängiger Routennachmessung Kanten entlang der jeweiligen Straße und explizite Anschlussknoten verwenden; Brücken und getrennte Ebenen berücksichtigen."
     }
   ],
   "coverage": [
@@ -609,9 +664,15 @@
     "Natur-und-Klimaband: Klima, Hauptlebensräume, Großwild, Höhen- und Flächenbilanz, Wasser, Schutzgebiete, Lawinenmodell; ausgewählte Detailangaben",
     "Stadtbuch, Zahlenregister, Ortsnamenregister, drei Ortsbände, Infrastruktur, Nahverkehr, Landwirtschaft und Gebäudeführer: ausgewählte räumliche Gegenstellen",
     "Stadtplan-Skript: Kopf, Raster, Grundgelände und Gipfelmodell gelesen; nicht ausgeführt, keine unabhängige Nachmessung",
-    "Externe Fachrecherche: Parks Canada, USDA, Norwegian Polar Institute, kanadische Amphibienquellen, Cornell, USNO; ausgewählte Arten und physikalische Grundlagen"
+    "Externe Fachrecherche: Parks Canada, USDA, Norwegian Polar Institute, kanadische Amphibienquellen, Cornell, USNO; ausgewählte Arten und physikalische Grundlagen",
+    "Ausnahmenregister und eigenes Arbeitsregelwerk eingelesen; Maßstab 1:1 zulässig",
+    "Strassenregister.json vollständig maschinell ausgewertet (16036 Nummernpunkte, 455 Straßenschlüssel)",
+    "Gebäudeführer, sechs Viertelbände, drei Ortsbände, Stadtbuch: regulärer Ausdruck für bekannte Straßennamen plus einzelne Hausnummer; 159 eindeutige Trefferkandidaten, keine vollständige semantische Adressprüfung",
+    "67 Haltestellenregistereinträge vollständig mit HS_NAMEN im Kartenskript verglichen; Namen und Koordinaten identisch, nicht gegen berechnete Gleise geprüft",
+    "Luftlinien aus sechs nominellen Skriptkoordinaten und Längen zweier Ringstraßen aus Registerpolylinien unabhängig berechnet",
+    "Straßenbahnlinienlängen und Fahrzeiten anhand Nahverkehrsband rechnerisch abgeglichen; Distanzgraph im Kartenskript statisch geprüft"
   ],
-  "note": "Geografie/Natur: Teilprüfung; keine unabhängige Kartenmessung. Personen-Nebenprofile zurückgestellt. Naturprüfumfang am 15.12.2026 eingegrenzt: keine Einzelpflanzen, Nahrungsnetze, Populationen oder Lebensraumkapazitäten; 0032/0033 archiviert (außerhalb Prüfumfang).",
+  "note": "Stadtplan-Teilprüfung: Register maschinell ausgewertet, Haltestellenliste vollständig abgeglichen; keine Ausführung des Kartenskripts oder vollständige unabhängige Routenmessung. Ökologische Detailgrenzen und Nebenfiguren bleiben zurückgestellt.",
   "scope_decisions": {
     "nature": {
       "date": "2026-12-15",
