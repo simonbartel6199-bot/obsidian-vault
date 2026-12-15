@@ -2,7 +2,7 @@
 """Lageplan der Hofstelle des MacPherson-Hofs (bestätigt 15.12.2026).
 1 Einheit = 1 m. Hofstelle 110 x 80 m, Norden oben, Nullpunkt oben links an der Nordwestecke der Hofstelle.
 Aufruf: python3 MacPherson_Hof_Lageplan.py  ->  schreibt MacPherson_Hof_Lageplan.svg und MacPherson_Hof_Garten.svg
-(möblierte Gartenzeichnung des Westteils: Obstgarten, Bauerngarten, Sitzplatz, Einfahrt, Wiese mit Linde; Entwurf) neben das Skript.
+(möblierte Gartenzeichnung des Westteils: Obstgarten, Bauerngarten, Sitzplatz, Einfahrt, Wiese mit Linde) neben das Skript.
 Keine Eingabedateien, kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
 Palette wie im Stadtplan (Plaene/Stadtplan_Skript.py)."""
 import os, math
@@ -73,7 +73,7 @@ ziel = os.path.join(os.path.dirname(os.path.abspath(__file__)), "MacPherson_Hof_
 open(ziel, "w", encoding="utf-8").write("\n".join(out))
 print(ziel)
 
-# ---- Gartenzeichnung (Entwurf): Westteil der Hofstelle, x 0–47 m, möbliert ---------------------------
+# ---- Gartenzeichnung (bestätigt 15.12.2026): Westteil der Hofstelle, x 0–47 m, möbliert ---------------------------
 G = []
 def g(s_): G.append(s_)
 def gt(x, y, s_, gr=1.1, farbe=None, kursiv=False, fett=False):
@@ -129,6 +129,6 @@ gt(22, 78.5, "Wiese mit Linde", 1.1, kursiv=True)
 gt(47 + 1.3, 30, "Hofplatz →", 0.9, P["schrift2"], kursiv=True)
 g(f'<rect x="0" y="82" width="10" height="0.4" fill="{P["kontur"]}"/>'); gt(5, 81.5, "10 m", 0.9)
 g(f'<path d="M50 -4.5 l-0.8 2 l1.6 0 z" fill="{P["kontur"]}"/>'); gt(50, -1.2, "N", 1.0)
-gt(23.5, 86.5, "MacPherson-Hof · Garten im Westteil (Entwurf)", 1.5, fett=True)
+gt(23.5, 86.5, "MacPherson-Hof · Garten im Westteil", 1.5, fett=True)
 g('</svg>')
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "MacPherson_Hof_Garten.svg"), "w", encoding="utf-8").write("\n".join(G))

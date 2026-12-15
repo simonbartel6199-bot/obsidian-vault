@@ -65,5 +65,5 @@
 <text x="5" y="81.5" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">10 m</text>
 <path d="M50 -4.5 l-0.8 2 l1.6 0 z" fill="#2a2622"/>
 <text x="50" y="-1.2" font-family="Georgia, serif" font-size="1.0" fill="#1a1a1a" text-anchor="middle">N</text>
-<text x="23.5" y="86.5" font-family="Georgia, serif" font-size="1.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MacPherson-Hof · Garten im Westteil (Entwurf)</text>
+<text x="23.5" y="86.5" font-family="Georgia, serif" font-size="1.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MacPherson-Hof · Garten im Westteil</text>
 </svg>
