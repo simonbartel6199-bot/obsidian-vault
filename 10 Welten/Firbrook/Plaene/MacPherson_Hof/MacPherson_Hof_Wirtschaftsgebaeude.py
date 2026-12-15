@@ -74,7 +74,9 @@ RAEUME = [
       fenster=[("W", 2.0, 1.2), ("S", 1.0, 1.2)], tore=[("S", 4.6, "außen", 2.8), ("N", 6.6, "Strohlager", 1.0)],
       einr=[("Werkbank mit Schraubstock", 0.05, 11.05, 0.8, 3.0, "holz"), ("Schweißgerät", 0.05, 14.6, 0.7, 0.9, "modern"),
             ("Regal mit Kisten, Lagern und Schrauben", 7.4, 13.4, 0.55, 2.5, "holz"), ("Ständerbohrmaschine", 2.5, 11.05, 0.7, 0.6, "alt"),
-            ("Kompressor", 3.6, 11.05, 0.7, 0.6, "modern"), ("Werkzeugwand", 4.6, 11.05, 1.8, 0.3, "holz")]),
+            ("Kompressor", 3.6, 11.05, 0.7, 0.6, "modern"), ("Werkzeugwand", 4.6, 11.05, 1.8, 0.3, "holz"),
+            ("Café-Racer unter der Plane: Triumph Bonneville T120 von 1968, Peadars Motorrad", 1.5, 12.9, 2.15, 0.8, "alt"),
+            ("Werkzeugwagen", 1.0, 15.4, 0.8, 0.5, "modern")]),  # Vollprofil Cilian (Entwurf)
     R("Scheune", "Erdgeschoss", "Futterkammer", 8, 11, 4, 6,
       tore=[("O", 2.5, "Tenne", 1.2)],
       einr=[("Mineralfutter und Lecksteine", 8.05, 11.05, 1.8, 0.8, "holz"), ("Getreide für die Schafe, Kisten", 8.05, 16.1, 2.5, 0.85, "holz"),
