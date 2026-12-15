@@ -71,7 +71,7 @@
 
 ### IV · Beruf
 
-**Landwirtin auf dem MacPherson-Hof.** Rhiannon arbeitet auf dem Hof ihrer Mutter, rund 150 ha Weide und Wiese mit rund 60 Hochlandrindern und Galloways, 150 Schafen und 40 Ziegen alter Rassen. Auf dem Hof packen alle an, wo es gerade nötig ist; Rhiannon ist am meisten bei der Herde, auf den Weiden und an den Zäunen, beim Heu und im Winter im Stall. Mittwochs und samstags steht die Familie auf dem Wochenmarkt am Hauptplatz, im Advent auf dem Weihnachtsmarkt.
+**Landwirtin auf dem MacPherson-Hof.** Rhiannon arbeitet auf dem Hof ihrer Mutter, rund 150 ha Weide und Wiese mit rund 60 Hochlandrindern und Galloways, 150 Schafen und 40 Ziegen alter Rassen. Auf dem Hof packen alle an, wo es gerade nötig ist; Rhiannon ist am meisten bei der Herde, auf den Weiden und an den Zäunen, beim Heu und im Winter am Laufstall. Mittwochs und samstags steht die Familie auf dem Wochenmarkt am Hauptplatz, im Advent auf dem Weihnachtsmarkt.
 
 **Die Nachfolge.** Den Hof wird einmal Rhiannon übernehmen. Das ist in der Familie ausgesprochen und für sie keine Frage.
 
@@ -87,17 +87,17 @@
 
 **Vater: Dónal MacPherson (60),** Landwirt. Er hat in den Hof eingeheiratet, Alisons Namen angenommen und führt den Hof mit ihr. Er ist im Stall, auf der Weide und am Marktstand so zu Hause wie sie; wenn eine Maschine streikt, holt man meistens ihn.
 
-**Großvater: Peadar MacPherson (86).** Alisons Vater; hat den Hof an Alison und Dónal übergeben und lebt mit seiner Frau im Altenteil. Er hilft noch mit, wo er kann, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
+**Großvater: Peadar MacPherson (86).** Alisons Vater; hat den Hof an Alison und Dónal übergeben und lebt mit seiner Frau in Wohnhaus 2. Er hilft noch mit, wo er kann, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
 
 **Großmutter: Nuala MacPherson (84).** Alisons Mutter; spinnt die Wolle der Schafe, strickt daraus, was die Familie im Winter trägt, und ist in der Käserei immer noch schneller als alle anderen.
 
 **Bruder: Cilian MacPherson (26),** Landwirt (Vollprofil). Gut zwei Jahre älter als Rhiannon, lebt und arbeitet ebenfalls auf dem Hof.
 
-**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern im Altenteil. Dass Rhiannon den Hof einmal übernimmt, ist in der Familie ausgesprochen.
+**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern in Wohnhaus 2. Dass Rhiannon den Hof einmal übernimmt, ist in der Familie ausgesprochen.
 
 ### VI · Wohnen
 
-**Das Haus.** Rhiannon wohnt im Wohnhaus auf der Hofstelle des MacPherson-Hofs, einem alten Bauernhaus aus Feldstein, weiß gekalkt, mit Schieferdach und dicken Mauern, in denen es im Sommer kühl und im Winter warm bleibt. Darin leben ihre Eltern, ihr Bruder und sie; Peadar und Nuala haben ihr Altenteil auf der Hofstelle.
+**Das Haus.** Rhiannon wohnt im Wohnhaus auf der Hofstelle des MacPherson-Hofs, einem alten Bauernhaus aus Feldstein, weiß gekalkt, mit Schieferdach und dicken Mauern, in denen es im Sommer kühl und im Winter warm bleibt. Darin leben ihre Eltern, ihr Bruder und sie; Peadar und Nuala wohnen nebenan in Wohnhaus 2, einem kleinen Haus auf der Hofstelle ([[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]]).
 
 **Ihr Zimmer.** Sie hat ihr eigenes Zimmer im Wohnhaus. Dort stehen die Gitarre und der Verstärker, auf dem Schreibtisch liegen die Unterlagen fürs Studium.
 
@@ -197,7 +197,7 @@
 
 **Zu den Freunden.** Zu Ariane an den Bahnhof sind es rund 8,3 km, zu Kyle nach Glenhaven rund 13 km; im Sommer fährt sie bis in den Ollersgrund und steigt mit Bran zu ihm auf die Ollersalm.
 
-**Führerschein.** Klasse T mit sechzehn für den Traktor, Klasse B mit achtzehn.
+**Führerschein.** Klasse T mit sechzehn für den Traktor, Klasse B mit achtzehn, später Klasse C1 für den Lkw des Hofs.
 
 ### XIV · Typischer Alltag
 
@@ -205,7 +205,7 @@
 
 **Markttage, mittwochs und samstags.** Früher auf, um fünf Uhr laden, vor sieben am Hauptplatz rund um Grahams Brunnen. Bis mittags am Stand, mit Sprüchen für jeden; danach den Wagen vor das Tor und zu Fuß ins Café Justine auf einen Kaffee, bevor es zurück auf den Hof geht.
 
-**Durch das Jahr.** Im Frühjahr Kalben und Lammen, oft nachts, manchmal mit Kyle im Stall; im Sommer Heu und Weide, an freien Tagen auf die Ollersalm; im Herbst Absetzen und Zäune vor dem Winter; im Winter steht das Vieh im Stall, und mit Bran geht es zum Skijöring auf die Feldwege. Das Studium lernt sie vor allem im Winter.
+**Durch das Jahr.** Im Frühjahr Kalben und Lammen, oft nachts, manchmal mit Kyle im Stall; im Sommer Heu und Weide, an freien Tagen auf die Ollersalm; im Herbst Absetzen und Zäune vor dem Winter; im Winter bleibt das Vieh draußen auf der Winterweide am offenen Laufstall, jeden Tag wird Heu gefahren, und mit Bran geht es zum Skijöring auf die Feldwege. Das Studium lernt sie vor allem im Winter.
 
 **Advent.** Der Stand des Hofs auf dem Weihnachtsmarkt ist jeden Tag ab 11 Uhr offen; Rhiannon steht dort, wenn der Stall es zulässt, vor allem an den Wochenenden und an den langen Abenden. Dazu die Markttage und der Stall; an Heiligabend wird zuerst gefüttert, dann gefeiert.
 

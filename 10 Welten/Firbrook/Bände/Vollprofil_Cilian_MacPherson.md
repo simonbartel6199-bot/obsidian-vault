@@ -72,17 +72,17 @@
 
 **Vater: Dónal MacPherson (60),** Landwirt. Er hat in den Hof eingeheiratet, Alisons Namen angenommen und führt den Hof mit ihr. Von ihm hat Cilian das Schrauben: Früher holte man bei einer streikenden Maschine Dónal, heute holt Dónal meistens Cilian, und meistens stehen dann beide davor.
 
-**Großvater: Peadar MacPherson (86).** Alisons Vater; hat den Hof an Alison und Dónal übergeben und lebt mit seiner Frau im Altenteil. Ihm gehörte das alte Motorrad, auf dessen Rahmen Cilian in der Scheune baut; er fragt jede Woche, wie weit es ist, und bekommt jede Woche dieselbe Antwort.
+**Großvater: Peadar MacPherson (86).** Alisons Vater; hat den Hof an Alison und Dónal übergeben und lebt mit seiner Frau in Wohnhaus 2. Ihm gehörte das alte Motorrad, auf dessen Rahmen Cilian in der Scheune baut; er fragt jede Woche, wie weit es ist, und bekommt jede Woche dieselbe Antwort.
 
 **Großmutter: Nuala MacPherson (84).** Alisons Mutter; spinnt die Wolle der Schafe, strickt daraus, was die Familie im Winter trägt, und ist in der Käserei immer noch schneller als alle anderen.
 
 **Schwester: Rhiannon MacPherson (23),** Landwirtin (Vollprofil). Gut zwei Jahre jünger, lebt und arbeitet ebenfalls auf dem Hof und wird ihn einmal übernehmen. Sie redet mehr, er wartet länger; gestritten wird zwischen den beiden kaum, geneckt umso mehr.
 
-**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern im Altenteil. Dass Rhiannon den Hof einmal übernimmt und Cilian ihn mit ihr führt, ist in der Familie ausgesprochen.
+**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern in Wohnhaus 2. Dass Rhiannon den Hof einmal übernimmt und Cilian ihn mit ihr führt, ist in der Familie ausgesprochen.
 
 ### VI · Wohnen
 
-**Das Haus.** Cilian wohnt im Wohnhaus auf der Hofstelle des MacPherson-Hofs, einem alten Bauernhaus aus Feldstein, weiß gekalkt, mit Schieferdach und dicken Mauern, in denen es im Sommer kühl und im Winter warm bleibt. Darin leben seine Eltern, seine Schwester und er; Peadar und Nuala haben ihr Altenteil auf der Hofstelle.
+**Das Haus.** Cilian wohnt im Wohnhaus auf der Hofstelle des MacPherson-Hofs, einem alten Bauernhaus aus Feldstein, weiß gekalkt, mit Schieferdach und dicken Mauern, in denen es im Sommer kühl und im Winter warm bleibt. Darin leben seine Eltern, seine Schwester und er; Peadar und Nuala wohnen nebenan in Wohnhaus 2, einem kleinen Haus auf der Hofstelle ([[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]]).
 
 **Sein Zimmer.** Er hat sein eigenes Zimmer im Wohnhaus. Dort stehen der Bass und der Verstärker, und auf dem Fensterbrett liegt immer irgendein Teil, das gerade auf seine Reparatur wartet.
 
@@ -181,7 +181,7 @@
 
 **Zur Werkstatt und zu Éléonore.** Zu Wade Coombs und Saoirse nach Glenhaven sind es rund 13 km. Nach Candlewick zu Éléonore rund 17,5 km über die Passstraße, im Alltag gut eine halbe Stunde; bei Wintersperre gar nicht.
 
-**Führerschein.** Klasse T mit sechzehn für den Traktor, Klasse B und Klasse A2 mit achtzehn, zwei Jahre später den Aufstieg auf Klasse A.
+**Führerschein.** Klasse T mit sechzehn für den Traktor, Klasse B und Klasse A2 mit achtzehn, zwei Jahre später den Aufstieg auf Klasse A, dazu Klasse C1 für den Lkw des Hofs.
 
 ### XIV · Typischer Alltag
 
@@ -191,7 +191,7 @@
 
 **Die Band.** Geprobt wird donnerstags ab 19:30 Uhr; er fährt nach dem Stall los und kommt als einer der Letzten zurück. Einmal im Monat spielt die Band samstags in einer Kneipe in der Stadt, im Sommer auf Festen im Tal und im Advent auf dem Weihnachtsmarkt.
 
-**Durch das Jahr.** Im Frühjahr Kalben und Lammen und die Maschinen fit für die Saison; im Sommer Heu, das Grillen danach und frühe Morgen an der Firwater; im Herbst Zäune vor dem Winter und die Maschinen in die Scheune; im Winter Stall, Reparaturen und die langen Abende am Café-Racer.
+**Durch das Jahr.** Im Frühjahr Kalben und Lammen und die Maschinen fit für die Saison; im Sommer Heu, das Grillen danach und frühe Morgen an der Firwater; im Herbst Zäune vor dem Winter und die Maschinen in die Maschinenhalle; im Winter Stall, Reparaturen und die langen Abende am Café-Racer.
 
 **Advent.** Zuerst die Lichterketten an der Hofeinfahrt und an der Stalltür, jede vorher geprüft. Dann der Stand des Hofs auf dem Weihnachtsmarkt, der jeden Tag ab 11 Uhr offen ist; Cilian steht dort, wenn Stall und Maschinen es zulassen. An Heiligabend wird zuerst gefüttert, dann gefeiert.
 
