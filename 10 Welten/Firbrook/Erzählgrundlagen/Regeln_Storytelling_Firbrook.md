@@ -315,6 +315,10 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Nur Nachrichten, die im Text vorkommen.**
 
+**Nachricht und Antwort bleiben über Szenen hinweg gleich.** Eine Nachricht kann in einer Szene abgeschickt und erst Szenen später, in einem anderen Strang, beantwortet werden. Spielt eine spätere Szene im Moment des Empfangs, stehen dort wortgleich dieselbe Nachricht und dieselbe Antwort, mit denselben Uhrzeiten. Maßgeblich ist der Eintrag im Nachrichtenprotokoll.
+
+> **Beispiel:** Simon schreibt Esme „Hey, wie geht's?“, Esme antwortet „Gut, und dir?“. Die nächsten beiden Szenen spielen zur selben Zeit bei Rhiannon und ihrem Bruder. In der vierten Szene liest Esme Simons Nachricht: genau „Hey, wie geht's?“, und sie antwortet genau „Gut, und dir?“, zu derselben Uhrzeit wie in der ersten Szene.
+
 ---
 
 ## 17 · Selbstcheck
@@ -360,6 +364,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 - [ ] Präsens durchgehend, Rückblenden im Präteritum? (8)
 - [ ] Mindestens 300 Wörter je Strang? (11)
 - [ ] Wer nicht da ist, kommt nur mittelbar vor? (12)
+- [ ] Nachrichten, die schon im Nachrichtenprotokoll stehen, wortgleich und mit derselben Uhrzeit übernommen? (16)
 
 ### Einsätze
 
