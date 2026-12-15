@@ -51,3 +51,16 @@ Mehrere Termine einer Person an einem Tag, auch zeitgleich, sind ausdrücklich k
 
 ## Verbindlicher Maßstab Natur und Geografie (15.12.2026)
 Firbrook ist geografisch nicht verortet. Koordinaten und Geologie sind Rechen- und Plausibilitätsgrundlagen, keine reale Ortsfestlegung. Kanada und Alpen sind bewusst kombiniert. Flora und Fauna nicht nach realer Verbreitungsregion beanstanden. Geprüft werden Höhenverbreitung der Tierarten, grundsätzliche Lebensraumeignung, jahreszeitliches Tierverhalten sowie Vegetations- und Waldgrenzen. Einzelne Pflanzenarten, Nahrungsketten und Nahrungsnetze, Populationsgrößen und Lebensraumkapazitäten sind ausdrücklich vom Prüfumfang ausgeschlossen. Fehlende ökologische Details sind kein Mangel; maßgeblich sind Konsistenz vorhandener Festlegungen, fachliche Plausibilität und erzählerische Relevanz. Bei Unklarheit Fachquellen recherchieren; Ausnahmenregister immer berücksichtigen. Nebenfiguren erst eigenständig prüfen, sobald entsprechende Profile angelegt sind; übrige Detailgrenzen der Personenprüfung vorerst zurückgestellt.
+
+
+## Unabhängige Stadtplangeometrie (15.12.2026)
+Das Werkzeug `stadtplan_pruefen.py` liest die bereits erzeugte `Plaene/Stadtplan.svg`, das Straßenregister, das Haltestellenregister, die Stadt-, Orts- und Viertelbände und den Gebäudeführer. Es schreibt ausschließlich JSON auf stdout; keine automatische Änderung an Karte, Primärquellen, Claude-Werkzeugen oder stand.json. Prüflauf mit festem Commit und Eingabe-Hashes dokumentieren. Python >= 3.10, Shapely >= 2.0. Das SVG muss zum zu prüfenden Commit gehören; keine automatische Neugenerierung.
+```bash
+python -m pip install "shapely>=2,<3"
+python stadtplan_pruefen.py --selftest
+python stadtplan_pruefen.py > stadtplan_messwerte.json
+python stadtplan_pruefen.py --route 11970.6 10715 11650 12950
+python stadtplan_pruefen.py --junctions bestaetigte_kreuzungen.json --route 11970.6 10715 11650 12950
+```
+Befehle aus dem Verzeichnis Werkzeuge/ChatGPT ausführen. Die optionale Kreuzungsdatei enthält eine Liste explizit verifizierter Kartenpunkte, z.B. [[100,200],[300,400]] (nur Syntaxbeispiel, keine Firbrook-Kreuzungen). Straßengeometrie wird über SVG-Kommentare und Doppelpfade identifiziert; Kreuzungskandidaten und fehlende Wege im konservativen Teilgraphen sind keine bestätigten Kanonfehler. Exakt gemeinsame Stützpunkte belegen nur geometrische Verbindung; Ebenen, Einbahnstraßen, Sperrungen und Wegrechte separat prüfen. Bei Adressen ist eine sichtbare Nummer nicht automatisch eine bestätigte Gebäudeidentität. Fehlende Registertreffer, unklassifizierte SVG-Pfade, Rundungs- und Snap-Differenzen zunächst als Kandidaten behandeln. Ausnahmenregister vor Befundbewertung inhaltlich lesen; das Skript hasht es lediglich als Eingabe, es interpretiert die Ausnahmen nicht automatisch.
+Vor produktiver Nutzung Selbsttests und einen tatsächlichen Lauf am vollständigen SVG ausführen. Die Erstellung des Werkzeugs ist noch kein neuer Kanonprüflauf; vorherige Befund-IDs und Status bleiben unverändert.
