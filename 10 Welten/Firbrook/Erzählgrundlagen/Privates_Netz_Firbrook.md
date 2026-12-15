@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Privates Netz.md` · die einzelnen Figuren: Vollprofile · alle weiteren Verbindungen der sieben: Privates Netz Firbrook · Umfeld*
+*Die einzelnen Figuren: Vollprofile · alle weiteren Verbindungen der sieben: Privates Netz Firbrook · Umfeld*
 
 **Zweck:** das Netz zwischen den sieben Hauptfiguren: wer mit wem wie verbunden ist, wer was vom anderen will und wer davon weiß.
 
