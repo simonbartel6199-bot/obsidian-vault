@@ -546,10 +546,12 @@ w('<g fill="%s" stroke="%s" stroke-width="5">' % (P["acker"], P["schrift3"]))
 for f in FELDER: w(f'<path d="{poly_d(f)}"/>')
 w('</g>')
 
-w('<!-- Einzelhöfe an den Feldern (Entwurf): Hofstelle 50 x 40 m mit Wohnhaus, Scheune und Stall; Feldweg 4 m zur nächsten Hauptstraße -->')
+w('<!-- Einzelhöfe an den Feldern (Entwurf): Hofstelle 50 x 40 m mit Wohnhaus, Scheune und Stall, der MacPherson-Hof nach seinem Lageplan 110 x 94 m mit den Weiden am Hof; Feldweg 4 m zur nächsten Hauptstraße -->')
 _m_hof = np.zeros_like(low)
 for _h in EINZELHOEFE: _m_hof |= poly_mask(_h["poly"])
 _av_fw = blocked_out | (m_felder & ~_m_hof) | poly_mask(TRAIN_BUF)   # Feldweg um das Trainingszentrum ST-64 herum (Entwurf)
+MPH0 = np.array([7811.0, 13728.0])   # MacPherson-Hof: Nullpunkt des Lageplans (Nordwestecke des alten Hofs), 150 m westlich der Feldspitze, damit Hofstelle und Weiden frei vom Feld liegen (Entwurf)
+EINZELHOEFE[0]["start"] = MPH0 + (-10, 39)   # MacPherson-Hofweg endet an der Einfahrt im Westen (Lageplan y = 39) (Entwurf)
 def _dicht(l_, d=20):
     l_ = np.asarray(l_, float); o = [l_[0]]
     for p_, q_ in zip(l_[:-1], l_[1:]):
@@ -566,7 +568,7 @@ for _k_, _h in enumerate(EINZELHOEFE):
     _best = None
     for _zz in _cand:
         try:
-            _p = route(tuple(_c + _h["u"] * 30), tuple(_zz), 0.12, _av_fw & ~poly_mask(np.array([_zz - 60, _zz + (60, -60), _zz + 60, _zz + (-60, 60)])), water_pen=3000, climb_w=6.0, step=2)
+            _p = route(tuple(_h.get("start", _c + _h["u"] * 30)), tuple(_zz), 0.12, _av_fw & ~poly_mask(np.array([_zz - 60, _zz + (60, -60), _zz + 60, _zz + (-60, 60)])), water_pen=3000, climb_w=6.0, step=2)
         except RuntimeError:
             continue
         _wi_ = [int(np.clip(y_, 0, H - 1) / G) for x_, y_ in _p]; _wj_ = [int(np.clip(x_, 0, W - 1) / G) for x_, y_ in _p]
@@ -585,8 +587,37 @@ for _k_, _h in enumerate(EINZELHOEFE):
     w(f'<path d="{poly_d(_fwz, False)}" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><!-- Feldweg 4 m zum Einzelhof {_k_ + 1}, ca. {_h["weg_m"]} m, Brücken {_h["bruecken"]} (Entwurf) -->')
     for _q in _fw[np.where(np.diff(np.r_[0, m_water[_wi, _wj].astype(int)]) == 1)[0]]:
         w(f'<circle cx="{_q[0]:.0f}" cy="{_q[1]:.0f}" r="18" fill="none" stroke="{P["kontur"]}" stroke-width="5"/><!-- Holzbrücke des Feldwegs über den Fluss (Entwurf) -->')
+# ---- MacPherson-Hof (Einzelhof 1) nach dem Lageplan Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.py (Entwurf):
+# Hofstelle 110 x 94 m, Norden oben; Lageplan-Nullpunkt (Nordwestecke des alten Hofs) bei MPH0 (oben festgelegt),
+# der Hofweg endet an der Mitte der Einfahrt (Lageplan y = 39).
+MPH_WEIDEN = ((110, -16, 104, 96, "Schaf- und Ziegenweide 104 x 96 m, rund 1,0 ha, direkt am Stall"),
+              (-60, 80, 200, 250, "Winterweide der Rinder 200 x 250 m, 5,0 ha, am offenen Laufstall; Hecke an der Westseite"))
+MPH_FLAECHEN = ((0, 0, 45, 33, "gruen", "Obstgarten mit Bauerngarten 45 x 33 m"), (0, 36, 47, 6, "weg", "Hofeinfahrt 6 m von Westen"),
+                (47, 25, 40, 30, "weg", "Hofplatz 40 x 30 m"), (3, 45, 20, 11, "weg", "Parkplatz für Besucher 20 x 11 m"))
+MPH_BAUTEN = ((25, 21, 16, 11, "Wohnhaus 16 x 11 m"), (5, 23, 10, 8, "Wohnhaus 2, 10 x 8 m"),
+              (26, 45, 15, 11, "Hofladen mit Käserei 15 x 11 m"), (41.5, 45, 4, 10, "Unterstand für das Marktmobil 4 x 10 m"),
+              (3, 58.5, 12, 6, "Carport 12 x 6 m"), (48, 3, 30, 18, "Scheune 30 x 18 m"), (80, 4, 24, 15, "Maschinenhalle 24 x 15 m"),
+              (48, -14, 56, 10.5, "Gerätehalle 56 x 10,5 m"), (97, 24, 11, 22, "Stall für Schafe und Ziegen 11 x 22 m"),
+              (108, 24, 7, 22, "Überdachter Auslauf 7 x 22 m"), (47, 58, 40, 20, "Laufstall 40 x 20 m, nach Süden offen"),
+              (89, 62, 10, 15, "Mistplatte 10 x 15 m"), (89, 50, 8, 5, "BHKW-Häuschen 8 x 5 m"))
+def _mph(x_, y_, b_, h_):
+    o_ = MPH0 + (x_, y_); return np.array([o_, o_ + (b_, 0), o_ + (b_, h_), o_ + (0, h_)])
 for _k_, _h in enumerate(EINZELHOEFE):
     _c, _u, _v = _h["c"], _h["u"], _h["v"]
+    if _k_ == 0:
+        for _x, _y, _b, _hh, _nm in MPH_WEIDEN:
+            w(f'<path d="{poly_d(_mph(_x, _y, _b, _hh))}" fill="{P["gruen"]}" fill-opacity="0.3" stroke="{P["kontur"]}" stroke-width="1" stroke-dasharray="6 4"/><!-- MacPherson-Hof: {_nm} (Entwurf) -->')
+        _hk = MPH0 + (-60, 82)
+        w(f'<path d="M{_hk[0]:.0f},{_hk[1]:.0f} L{_hk[0]:.0f},{_hk[1] + 246:.0f}" stroke="{P["gruen"]}" stroke-width="5"/><!-- MacPherson-Hof: Hecke als Windschutz an der Westseite der Winterweide (Entwurf) -->')
+        w(f'<path d="{poly_d(_mph(0, -14, 110, 94))}" fill="{P["weg"]}" fill-opacity="0.5" stroke="{P["kontur"]}" stroke-width="1"/><!-- Einzelhof 1: MacPherson-Hof, Hofstelle 110 x 94 m, ca. {round(_dcity(MPH0 + (55, 33)))} m vom Stadtrand (Entwurf) -->')
+        for _x, _y, _b, _hh, _f, _nm in MPH_FLAECHEN:
+            w(f'<path d="{poly_d(_mph(_x, _y, _b, _hh))}" fill="{P[_f]}" fill-opacity="0.6"/><!-- MacPherson-Hof: {_nm} (Entwurf) -->')
+        for _x, _y, _b, _hh, _nm in MPH_BAUTEN:
+            w(f'<path d="{poly_d(_mph(_x, _y, _b, _hh))}" fill="{P["acker"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- MacPherson-Hof: {_nm} (Entwurf) -->')
+        for _cy, _nm in ((58, "Fermenter, Ø 10 m"), (71.5, "Gärrestlager, Ø 10 m")):
+            _q = MPH0 + (104.5, _cy)
+            w(f'<circle cx="{_q[0]:.1f}" cy="{_q[1]:.1f}" r="5" fill="{P["acker"]}" stroke="{P["kontur"]}" stroke-width="1"/><!-- MacPherson-Hof: {_nm} (Entwurf) -->')
+        continue
     w(f'<path d="{poly_d(_h["poly"])}" fill="{P["weg"]}" fill-opacity="0.5" stroke="{P["kontur"]}" stroke-width="1"/><!-- Einzelhof {_k_ + 1}: Hofstelle 50 x 40 m, ca. {_h["d_stadt"]} m vom Stadtrand (Entwurf) -->')
     for _a0, _a1, _b0, _b1, _nm in ((-18, -4, -22, 0, "Wohnhaus 14 x 22 m"), (2, 18, -22, 8, "Scheune 16 x 30 m"), (-18, -4, 4, 22, "Stall 14 x 18 m")):
         _q = np.array([_c + _u * _a0 + _v * _b0, _c + _u * _a1 + _v * _b0, _c + _u * _a1 + _v * _b1, _c + _u * _a0 + _v * _b1])
