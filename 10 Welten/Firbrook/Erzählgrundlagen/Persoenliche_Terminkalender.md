@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Register und Chroniken.md`, Abschnitt 5 · Tagesablauf und Erreichbarkeit: Vollprofile, Kapitel XIV · öffentliche Termine: Terminkalender der Stadt Firbrook · Rennwochenenden: Rennkalender · Spieltage: Spielpläne*
+*Tagesablauf und Erreichbarkeit: Vollprofile, Kapitel XIV · öffentliche Termine: Terminkalender der Stadt Firbrook · Rennwochenenden: Rennkalender · Spieltage: Spielpläne*
 
 **Zweck:** die wiederkehrenden Termine der sieben, je Person an einer Stelle. Er beantwortet, wo jemand an einem beliebigen Tag gerade ist.
 
