@@ -107,16 +107,16 @@ Die Höfe der Stadt stehen mitten in der Unterstadt und am Rand von Kirchacker, 
 
 | Hof | Lage | Was er hält und macht | Fläche | Familie |
 |---|---|---|---|---|
-| **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater, Feldweg 1,8 km | rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall | rund 150 ha Weide und Wiese | Alison (58) und Dónal MacPherson (60), Peadar (86) und Nuala MacPherson (84), Cilian MacPherson (26), Rhiannon MacPherson (23) |
+| **MacPherson-Hof**, Weidehof | Südwesten, jenseits der Firwater, Feldweg 1,8 km | rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen, gemolken werden alle Ziegen und 30 Milchschafe; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Laufstall | rund 150 ha Weide und Wiese | Alison (58) und Dónal MacPherson (60), Peadar (86) und Nuala MacPherson (84), Cilian MacPherson (26), Rhiannon MacPherson (23) |
 | **Munro-Hof**, Getreidehof mit Steinmühle | Nordnordosten, Feldweg 0,5 km | Waldstaudenroggen, Fahnenhafer, Dinkel und Braugerste; Mehl, Haferflocken, Bauernbrot; Mühle mit zwei Mahlgängen aus Stein | rund 405 ha Acker in der Fruchtfolge: rund 380 ha Getreide, rund 10 ha Feldgemüse, rund 15 ha Kleegras | Allan (64) und Margaux Munro (62), Fenella Munro (36), Lachie Munro (7) |
 | **Boudreau-Hof**, Kartoffelhof | Norden, Feldweg 2,8 km zur Ategnatastraße | alte Kartoffelsorten auf rund 90 ha, Futterhafer für die Pferde der Stadt auf rund 30 ha; Pflanzkartoffeln für die Höfe und Gärten des Tals | rund 145 ha Acker in der Fruchtfolge: rund 120 ha Kartoffeln und Futterhafer, rund 10 ha Feldgemüse, rund 15 ha Kleegras | Johanne (60) und Yves Boudreau (63), Gabin Boudreau (29), Berthe Fréchette (87) |
 | **Lindberg-Hof**, Christbaumhof | Südsüdwesten, Feldweg 1,7 km | Weißtanne, Fichte und Nobilistanne; rund 80 Bienenvölker; Christbäume, Tannenhonig, Bienenwachskerzen | rund 30 ha Kultur | Antke (49) und Clodagh Lindberg (47), Ailbhe (16) und Daire Lindberg (12) |
 
-Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat eine Hofstelle von 50 × 40 m mit Wohnhaus, Scheune und Stall und einen eigenen Feldweg zur nächsten Straße; auf jedem leben vier bis fünf Menschen, zusammen rund zwanzig. Sie gehören zur Stadt, haben aber den weitesten Weg in sie hinein. Alle vier wirtschaften biologisch, mit alten, robusten Rassen und Sorten, und alle vier stehen an jedem Markttag auf dem Hauptplatz.
+Die vier Einzelhöfe liegen 2 bis 2,8 km vor der Stadt an den Fluren. Jeder hat eine Hofstelle mit Wohnhaus, Scheune und Stall und einen eigenen Feldweg zur nächsten Straße. Drei Hofstellen messen 50 × 40 m, die des MacPherson-Hofs ist mit 110 × 94 m die größte ([[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]]). Auf jedem leben vier bis sechs Menschen, zusammen rund zwanzig. Sie gehören zur Stadt, haben aber den weitesten Weg in sie hinein. Alle vier wirtschaften biologisch, mit alten, robusten Rassen und Sorten, und alle vier stehen an jedem Markttag auf dem Hauptplatz.
 
 **Was sie für die Stadt sind.** Der MacPherson-Hof liefert das Weidefleisch an die Metzgereien Grant und Boysen und die Butter an die Feinkost am Kai. Die Mühle des Munro-Hofs mahlt das Mehl für die Bäckereien der Stadt, und die Braugerste geht an das Brauhaus im Kloster und an das Passbier. Die Kartoffeln vom Boudreau-Hof reichen für das ganze Tal, und ohne seine Pflanzkartoffeln hätten die Kleingärten in Gartenfeld keine. Die Christbäume vom Lindberg-Hof stehen im Advent in der halben Stadt, der Tannenhonig auf den Betten der Lodges in Glenhaven. Brot, Kartoffeln und Bier kommen so fast ganz aus dem Tal.
 
-**Über das Jahr.** Im Frühjahr gehen bei Boudreau die Pflanzkartoffeln weg, bei Munro werden Hafer und Gerste gesät. Im Sommer bleiben die MacPhersons mit ihrem Vieh unten auf den eigenen Weiden; sie treiben nicht auf die Alm. Im Herbst mahlt bei Munro die Mühle das neue Korn. Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen. Im Winter steht das Vieh vom MacPherson-Hof im Stall; der Mist geht in die Biogasanlage, deren Wärme die Käserei heizt.
+**Über das Jahr.** Im Frühjahr gehen bei Boudreau die Pflanzkartoffeln weg, bei Munro werden Hafer und Gerste gesät. Im Sommer bleiben die MacPhersons mit ihrem Vieh unten auf den eigenen Weiden; sie treiben nicht auf die Alm. Im Herbst mahlt bei Munro die Mühle das neue Korn. Ab Ende November wird auf dem Lindberg-Hof geschlagen, und an den Adventswochenenden kommen die Familien zum Selberschlagen. Das Vieh vom MacPherson-Hof bleibt auch im Winter draußen. Die Rinder stehen auf der Winterweide, an der der Laufstall offen steht, liegen dort auf Stroh und fressen Heu. Schafe und Ziegen bleiben im Offenstall mit dem Auslauf zur Weide. Der Mist geht in die Biogasanlage, deren Wärme die Käserei und die beiden Wohnhäuser heizt.
 
 **Die Christbäume.** Der Lindberg-Hof zieht seine Bäume selbst: Das Saatgut sammelt Antke Lindberg von alten Weißtannen am Hof, in einer kleinen Baumschule hinter dem Haus stehen die Sämlinge drei bis vier Jahre, dann kommen sie auf die Kultur und brauchen bis zum Schlagen noch acht bis zehn Jahre. Gespritzt wird nicht; zwischen den Reihen grasen Shropshire-Schafe. Im Jahr werden rund 7.000 Bäume bis 3 m geschlagen, für Stuben, Läden, Hotels und Wirtshäuser im ganzen Tal und an den Adventswochenenden zum Selberschlagen; für jeden geschlagenen Baum wird ein neuer gesetzt. Den übrigen Bedarf bringt die Bahn von außerhalb, und manche Haushalte, Ferienwohnungen und Hotels stellen keinen echten Baum auf.
 
@@ -324,7 +324,7 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 
 ## 11 · Milch und Käse
 
-**Die Milch des Tals.** Im Tal stehen rund 220 Milchkühe: rund 75 in der Stadt (Fournel, Wiegand, Gauvin, Paterson), 35 auf der Ranch Ohse, 80 auf dem Hof Ek und rund 30 in den Nebenerwerben von Neelville. Dazu kommen die Milchschafe von Noémie Gillis und die Milchziegen von Gráinne Turcotte, Delyth Robertson und vom Hof Brun. Weil sie im Sommer Gras und im Winter Heu fressen und kein Kraftfutter bekommen, geben die Kühe weniger als im Flachland, rund 5.500 kg im Jahr; zusammen sind das rund 1.200 t Kuhmilch und gut 40 t Schaf- und Ziegenmilch.
+**Die Milch des Tals.** Im Tal stehen rund 220 Milchkühe: rund 75 in der Stadt (Fournel, Wiegand, Gauvin, Paterson), 35 auf der Ranch Ohse, 80 auf dem Hof Ek und rund 30 in den Nebenerwerben von Neelville. Dazu kommen die Milchschafe von Noémie Gillis, die Milchziegen von Gráinne Turcotte, Delyth Robertson und vom Hof Brun und die Milchziegen und Milchschafe des MacPherson-Hofs. Weil sie im Sommer Gras und im Winter Heu fressen und kein Kraftfutter bekommen, geben die Kühe weniger als im Flachland, rund 5.500 kg im Jahr; zusammen sind das rund 1.200 t Kuhmilch und gut 70 t Schaf- und Ziegenmilch, davon rund 30 t vom MacPherson-Hof.
 
 **Wohin die Milch geht.**
 
@@ -343,7 +343,7 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 | **Hof Ek**, Neelville | Bergkäse aus Rohmilch, zwei Winter gereift; im Sommer auf der Nordalm | Marit Ek, Agathe Perrin; Gunnar Ek wendet die Laibe |
 | **Ranch Ohse**, Glenhaven | Heumilchkäse aus der Käserei in der alten Scheune | Konstantin Opel |
 | **Hof Wiegand**, Unterstadt | Bergkäse, dazu der mit Kräutern von der Streuobstwiese | Lorenz Wiegand, Solène Guérin |
-| **MacPherson-Hof** | Käse und Butter vom Weidehof | Alison MacPherson |
+| **MacPherson-Hof** | Käse und Butter aus der Milch der eigenen Ziegen und Milchschafe | Alison MacPherson, Nuala MacPherson |
 | **Hof Gillis**, Unterstadt | weicher Schafkäse | Noémie Gillis |
 | **Hof Robertson**, Kirchacker | Ziegenkäse | Delyth Robertson |
 | **Edelweißalm** und **Gletscheralm** | Ziegenkäse, nur im Sommer | Aoibhinn Larochelle, Ivar Brun |
@@ -356,7 +356,7 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 
 ## 12 · Fleisch, Wolle, Acker und Garten
 
-**Fleisch.** Das meiste Vieh im Tal ist Fleischvieh: die Rinder der Ranches, der Höfe Masson und Lambert und des MacPherson-Hofs, dazu Schafe, Ziegen, Weideschweine und Geflügel. Alle Tiere stehen draußen, im Sommer auf den Almen, im Winter im Laufstall. Geschlachtet wird nur, was im Tal gegessen wird, im Jahr ungefähr:
+**Fleisch.** Das meiste Vieh im Tal ist Fleischvieh: die Rinder der Ranches, der Höfe Masson und Lambert und des MacPherson-Hofs, dazu Schafe, Ziegen, Weideschweine und Geflügel. Alle Tiere stehen draußen, im Sommer auf den Almen, im Winter im Laufstall. Die Tiere des MacPherson-Hofs bleiben das ganze Jahr auf den eigenen Weiden, im Winter auf der Winterweide am offenen Laufstall. Geschlachtet wird nur, was im Tal gegessen wird, im Jahr ungefähr:
 
 | Tiere | Anzahl im Jahr | Von wo |
 |---|---|---|

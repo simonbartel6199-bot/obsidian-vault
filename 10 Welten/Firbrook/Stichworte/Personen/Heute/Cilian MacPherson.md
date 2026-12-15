@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Vollprofil
 - Südwesten, jenseits der Firwater, Feldweg 1,8 km
-- rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Winterstall
+- rund 60 Hochlandrinder und Galloways, 150 Schafe und 40 Ziegen alter Rassen, gemolken werden alle Ziegen und 30 Milchschafe; Käse, Butter, Weidefleisch, Wolle; Biogasanlage für den Mist aus dem Laufstall
 - rund 150 ha Weide und Wiese
 
 ## Verbunden mit
