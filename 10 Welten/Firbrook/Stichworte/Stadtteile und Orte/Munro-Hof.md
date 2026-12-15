@@ -20,8 +20,8 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Imke Hinrichs (47), Bäckerei Hinrichs — backt gleich innen am Untertor mit Mehl vom Munro-Hof.
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Allan Munro (64), Bauer und Müller — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
+- Regale aus Holz an beiden Wänden mit Eingemachtem, Mehl und Haferflocken vom Munro-Hof und Käse für den eigenen Tisch, dazu eine Gefriertruhe mit Fleisch vom eigenen Hof.
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
-- Die Mühle des Munro-Hofs mahlt das Mehl für die Bäckereien der Stadt, und die Braugerste geht an das Brauhaus im Kloster und an das Passbier.
 
 ## Verbunden mit
 - [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Boudreau-Hof]] · [[Lindberg-Hof]] · [[Lachie Munro]] · [[Fenella Munro]] · [[Munro-Hofweg]]
@@ -33,6 +33,8 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Hausbuch_MacPherson_Hof]]
+  - [[Hausbuch_MacPherson_Hof#Das Wohnhaus · Erdgeschoss]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#4 · Nach außen]]
 - [[Oertliches_Netz_Neustadt]]

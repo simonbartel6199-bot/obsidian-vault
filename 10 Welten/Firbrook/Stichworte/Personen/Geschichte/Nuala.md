@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00154"]
 zeit: "1349–1909 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Klosterbrunn", "Organisationsband_Stadtverwaltung", "Projektblatt_Dialog_Firbrook", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Altstadt", "Viertelband_Nord", "Viertelband_Nordwest", "Vollprofil_Cilian_MacPherson", "Vollprofil_Rhiannon_MacPherson", "Zahlenregister"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Hausbuch_MacPherson_Hof", "Oertliches_Netz_Klosterbrunn", "Organisationsband_Stadtverwaltung", "Projektblatt_Dialog_Firbrook", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Altstadt", "Viertelband_Nord", "Viertelband_Nordwest", "Vollprofil_Cilian_MacPherson", "Vollprofil_Rhiannon_MacPherson", "Zahlenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Nuala
@@ -27,10 +27,10 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - Darin stehen acht Figuren von ca. 1,8 m: Christus als Weltenrichter nach Westen, daneben Maria und Nikolaus und die Gestalten des Tals: Ategnata, die Gründerin, Senovira, die Hirtin, Fionnán, der erste Christ im Tal, Komtur Herluin, der nach der Schlacht den Frieden stiftete, und die Heilerin Nuala.
 - Spital der Nuala
 - Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang
-- … weitere 43 Stellen in den Fundstellen
+- … weitere 54 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Herluin]] · [[Senovira]] · [[Morven]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt)]] · [[Gwilym Bernhardt]] · [[Peadar MacPherson]]
+- [[Stadtverwaltung Firbrook]] · [[Herluin]] · [[Senovira]] · [[Morven]] · [[Mairi]] · [[Fürst Gethin]] · [[Florent]] · [[Fionnán]] · [[Bronwen Ó Ceallaigh]] · [[Pfarrer Dónal]] · [[Spital der Nuala (Neustadt)]] · [[Strohsterne am größten Bergahorn]] · [[Gwilym Bernhardt]] · [[Peadar MacPherson]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
@@ -42,6 +42,14 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Geschichtsbuch#Die zweite Pest (1566)]]
 - [[Geschichtsbuch#Das Ende der Kommende (1811)]]
 - [[Geschichtsbuch#Bahnhof, Straßenbahn und Krankenhaus (um 1900)]]
+- [[Hausbuch_MacPherson_Hof#Steckbrief]]
+- [[Hausbuch_MacPherson_Hof#Wohnhaus 2]]
+- [[Hausbuch_MacPherson_Hof#Das Wohnhaus · Erdgeschoss]]
+- [[Hausbuch_MacPherson_Hof#Wohnhaus 2 · Erdgeschoss]]
+- [[Hausbuch_MacPherson_Hof#Wohnhaus 2 · Dachkammer]]
+- [[Hausbuch_MacPherson_Hof#5 · Garten und Hofplatz]]
+- [[Hausbuch_MacPherson_Hof#Der Stall für Schafe und Ziegen]]
+- [[Hausbuch_MacPherson_Hof#Der Hofladen mit der Käserei]]
 - [[Oertliches_Netz_Klosterbrunn#2.2 · Krankenhaus und Mönchsufer]]
 - [[Oertliches_Netz_Klosterbrunn#Die Station Nuala]]
 - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]

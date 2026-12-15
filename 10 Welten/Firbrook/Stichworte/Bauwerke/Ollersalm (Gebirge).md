@@ -27,6 +27,8 @@ Almhütte mit Stall; über Ollersgrund · Osten, ca. 1.960 m
   - [[Ortsnamenregister#6 · Hütten]]
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Höfe]]
+- [[Hausbuch_MacPherson_Hof]]
+  - [[Hausbuch_MacPherson_Hof#Das Wohnhaus · Obergeschoss]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#MacPherson-Hof]]
 - [[Oertliches_Netz_Glenhaven]]

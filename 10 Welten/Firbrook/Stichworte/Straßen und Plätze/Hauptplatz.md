@@ -49,6 +49,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 1 · Talstation – Hauptplatz – Bahnhof]]
   - [[Haltestellenregister#Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
+- [[Hausbuch_MacPherson_Hof]]
+  - [[Hausbuch_MacPherson_Hof#1 · Grundstück]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
 - [[Oeffentliches_Netz]]

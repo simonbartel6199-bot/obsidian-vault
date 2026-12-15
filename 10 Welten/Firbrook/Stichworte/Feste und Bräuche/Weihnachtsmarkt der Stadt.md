@@ -24,7 +24,7 @@ Sanitätsdienst auf dem Weihnachtsmarkt
 - Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 - Im Advent: die Markthalle des Weihnachtsmarkts.
 - Der Weihnachtsmarkt verteilt sich mit Buden zwischen den Pavillons; die Abnahmehalle ist Markthalle.
-- Die leise Elektrokehrmaschine für den Weihnachtsmarkt nach Marktschluss.
+- Seit 2012 im Dienst des Hofs, mittwochs und samstags auf dem Wochenmarkt und im Advent auf dem Weihnachtsmarkt.
 
 ## Verbunden mit
 - [[Hauptplatz]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Alison MacPherson]] · [[Antke Lindberg]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Falko Burkhardt]] · [[Cédric Gagné]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gráinne Turcotte]] · [[Gilles Arsenault]] · [[Paul Lahner]] · [[Colm Ó Laoghaire]] · [[Franz Ohse]] · [[Mylène Paradis]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Roxanne Leduc]] · [[Konstantin Opel]] · [[Fearghal Cyr]] · [[Marit Ek]] · [[Florent Masson]] · [[Chris T. Stollen]] · [[Emrys Pugh]] · [[Nerys Bevan]]
@@ -61,6 +61,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]
+- [[Fuhrparkdokument_MacPherson_Hof]]
+  - [[Fuhrparkdokument_MacPherson_Hof#Marktmobil · Fiat Ducato Maxi 35 130 Multijet · 2012 · Unterstand am Hofladen]]
 - [[Fuhrparkdokument_Stadtwerke]]
   - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Bauhof]]
 - [[Gebaeudefuehrer]]
