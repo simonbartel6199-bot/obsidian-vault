@@ -122,7 +122,7 @@
 | Verbindung | Grund |
 |---|---|
 | Alison MacPherson ↔ Dónal MacPherson | verheiratet; führen den MacPherson-Hof zusammen |
-| Peadar MacPherson ↔ Nuala MacPherson | verheiratet; leben im Altenteil auf der Hofstelle |
+| Peadar MacPherson ↔ Nuala MacPherson | verheiratet; leben in Wohnhaus 2 auf der Hofstelle |
 | Peadar MacPherson, Nuala MacPherson → Alison MacPherson | Eltern und Tochter; haben ihr und Dónal den Hof übergeben |
 | Alison MacPherson, Dónal MacPherson ↔ Rhiannon MacPherson | Eltern und Tochter; Rhiannon übernimmt einmal den Hof |
 | Alison MacPherson, Dónal MacPherson ↔ Cilian MacPherson | Eltern und Sohn; Cilian arbeitet auf dem Hof |

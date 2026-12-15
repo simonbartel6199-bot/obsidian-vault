@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 86 Jahre · Altbauer
 
 ## Stichworte
-- Alisons Vater; lebt mit Nuala im Altenteil, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt
+- Alisons Vater; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt
 
 ## Verbunden mit
 - [[Nuala]]

@@ -130,7 +130,7 @@
 | **Familie** | |
 | Rhiannon ↔ Alison MacPherson (58) | Mutter, Bäuerin; streiten gern und gründlich über Weideführung und Zucht |
 | Rhiannon ↔ Dónal MacPherson (60) | Vater, Landwirt; hat eingeheiratet und Alisons Namen angenommen |
-| Rhiannon ↔ Peadar MacPherson (86) | Großvater; Altenteil auf der Hofstelle; wenn sie auf dem Traktor headbangt, sieht er es immer |
+| Rhiannon ↔ Peadar MacPherson (86) | Großvater; wohnt in Wohnhaus 2 auf der Hofstelle; wenn sie auf dem Traktor headbangt, sieht er es immer |
 | Rhiannon ↔ Nuala MacPherson (84) | Großmutter; von ihr die gälischen Wörter |
 | **Frühere Beziehung** | |
 | Rhiannon – ein Junge aus ihrem Jahrgang *(ohne Namen)* | Beziehung in der Schulzeit; kurz nach dem Abitur auseinander, ohne Drama, weil er zum Studium aus dem Tal zog |

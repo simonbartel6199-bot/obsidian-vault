@@ -790,7 +790,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Dónal MacPherson (60), Landwirt** — hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr. Wenn eine Maschine streikt, holt man meistens ihn.
 
-**Peadar MacPherson (86), Altbauer** — Alisons Vater; lebt mit Nuala im Altenteil, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
+**Peadar MacPherson (86), Altbauer** — Alisons Vater; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
 
 **Nuala MacPherson (84), Altbäuerin** — Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste.
 
