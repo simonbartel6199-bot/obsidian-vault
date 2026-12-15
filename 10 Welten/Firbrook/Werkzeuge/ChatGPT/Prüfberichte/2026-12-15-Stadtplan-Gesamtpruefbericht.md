@@ -175,3 +175,83 @@ Quellen: Stadtplan_Skript.py (Blob 2bb22e37a0194ebcf78272dbf58fb5aab606e2ae), St
 - Ortsbandvergleich: Glenhaven–Candlewick 5,1 km und Glenhaven–Neelville 16,7 km beidseitig gleich; Glenhaven–Pilgrims Pass 9,0 km = 5,1 + 3,9 km über Candlewick. Glenhaven–Rennstrecke 6,3 km, Candlewick–Bahnhof 11,9 km, Candlewick–Neelville 19,0 km ohne unabhängigen Routennachweis. Neelville–Bahnhof 10,6 km für Regionalbus oder Bahn formuliert; getrennte Trassenmessung erforderlich, kein nachgewiesener Widerspruch. FB-CGPT-0041 bleibt offen; frühere sechs Luftlinienmessungen gelten unverändert.
 - Adressen: 16.036 Registerpunkte, 15.212 zugeordnet, 15.211 eindeutige Schlüssel, 824 nicht zugeordnet, Rhiannonring 1 doppelt. 55 explizite Gebäudeführerfelder, 17 eindeutig, 1 mehrdeutig, 37 ohne exakten Treffer. Keine erneute Zählung und keine neuen bestätigten Primäradressfehler.
 - **Abschlussgrenze:** 416 geometrische Kreuzungskandidaten noch nicht vollständig semantisch klassifiziert; Gebäudeidentitäten/Zugänge, sämtliche kanonische Strecken, vollständige Bauwerksgeometrien und Ebenenzuordnung noch nicht abschließend geprüft. Keine Freigabe.
+
+## 11. Vertiefung: Gebäudeadressfelder und Rennstreckenbauwerke
+Vollständiger Textabgleich aller 55 expliziten Adressfelder gegen Generatorzeilen unter 4000 Zeichen (keine Dekompression von _HN, keine geometrische Identifikation). 11 Felder mit wörtlichem Treffer. Ein fehlender Literal-Treffer ist kein Fehler. Sammeladresse DK-07 bleibt ein Feld.
+
+| ID | Adresse | Generatorzeilen mit Literal |
+|---|---|---|
+| ST-07 | Hauptplatz 11 | kein Literal |
+| ST-08 | Hauptplatz 2 | kein Literal |
+| ST-11 | Metzgergasse 17 | kein Literal |
+| ST-14 | Hauptplatz 1 | 4887 |
+| ST-15 | Hauptplatz 7 | kein Literal |
+| ST-68 | Hauptplatz 10 | 4887 |
+| ST-16 | Salzstraße 7 | kein Literal |
+| ST-17 | Köhlergasse 10 | kein Literal |
+| ST-18 | Müllergasse 2 | kein Literal |
+| ST-19 | Litumaraplatz 6 | kein Literal |
+| ST-54 | Pfeilmachergasse 9 | kein Literal |
+| ST-65 | Rhiannonring 1 | 5306 |
+| ST-23 | Bahnhofsplatz 2 | kein Literal |
+| ST-63 | Bahnhofsplatz 4 | kein Literal |
+| ST-67 | Bahnhofsplatz 1 | 3367, 5301 |
+| ST-24 | Proinsiasplatz 1 | kein Literal |
+| ST-61 | Straße am Bahnhof 50 | kein Literal |
+| ST-27 | Sveinssonstraße 7 | kein Literal |
+| ST-28 | Steinarplatz 1 | kein Literal |
+| ST-30 | Islastraße 1 | kein Literal |
+| ST-31 | Ó-Ceallaigh-Straße 7 | kein Literal |
+| ST-32 | Haworthstraße 2 | kein Literal |
+| ST-53 | Aubry-Ring 140 | kein Literal |
+| ST-55 | Ó-Ceallaigh-Straße 1 | kein Literal |
+| ST-59 | Kurstraße 3 | 5291 |
+| ST-60 | Kurstraße 1 | 5291 |
+| ST-62 | Ategnatastraße 5 | kein Literal |
+| ST-34 | Burgweg 2 | kein Literal |
+| ST-35 | MacIlwraithstraße 1 | kein Literal |
+| ST-64 | Eisenbahnerweg 1 | 5330, 5346 |
+| ST-36 | MacIlwraithstraße 3 | kein Literal |
+| ST-37 | Ategnatastraße 2 | 2224, 2253 |
+| ST-38 | Dónalsplatz 1 | kein Literal |
+| ST-41 | Maletstraße 2 | kein Literal |
+| ST-42 | Aubry-Ring 337 | kein Literal |
+| ST-43 | Eannaplatz 1 | kein Literal |
+| ST-56 | Maletstraße 1 | kein Literal |
+| ST-44 | Isabeaustraße 33 | 5293 |
+| ST-45 | Isabeaustraße 31 | kein Literal |
+| ST-46 | Ategnatastraße 37 | kein Literal |
+| ST-66 | Ategnatastraße 39 | 4585 |
+| DK-02 | Blandovikastraße 9 | kein Literal |
+| DK-03 | Blandovikastraße 13 | kein Literal |
+| DK-04 | Esunertosplatz 4 | kein Literal |
+| DK-05 | Esunertosplatz 1 | kein Literal |
+| DK-06 | Esunertosplatz 3 | kein Literal |
+| DK-07 | Blandovikastraße 24, 26 und 28 | kein Literal |
+| DV-02 | Matugenaplatz 12 | kein Literal |
+| DV-03 | Matugenaplatz 5 | kein Literal |
+| DV-04 | Matugenaplatz 18 | kein Literal |
+| DV-05 | Matugenaplatz 8 | kein Literal |
+| BS-02 | Glück-auf-Weg 1 | 5293 |
+| BS-03 | Cathal Street 5 | kein Literal |
+| BS-04 | Fenwick Square 3 | kein Literal |
+| BS-05 | Fenwick Square 1 | kein Literal |
+
+Rennstrecke: JSON-Geometrien _RG und _IN (Generator Z. 4720, 4747) tatsächlich geparst. Mittelpunkte der Bounding-Boxen (m), maximale Punktdistanz als Diagonale, nicht Brückenlänge:
+
+| Objekt | x | y | Diagonale m |
+|---|---:|---:|---:|
+| ST-44 Fußgängerbrücke I über die Strecke | 15090.00 | 13511.00 | 100.38 |
+| ST-44 Fußgängerbrücke I über die Strecke | 16465.00 | 14717.00 | 62.68 |
+| ST-44 Fußgängerbrücke I über die Strecke | 15867.00 | 13804.00 | 120.31 |
+| ST-44 Tunnel T ins Fahrerlager, Portal | 15277.00 | 13871.00 | 17.30 |
+| ST-44 Tunnel, Portal | 15223.00 | 13897.00 | 17.30 |
+| ST-44 Fußgängerbrücke I über die Strecke vom Hotel zwischen Kurve 12 und 13, 70 m | 15012.00 | 13644.00 | 70.52 |
+| ST-44 Tunnel T2 zum Campingplatz, 14 m, Portal | 15985.00 | 13796.00 | 17.24 |
+| ST-44 Tunnel, Portal | 15968.00 | 13738.00 | 17.24 |
+| ST-44 Startbrücke über der Start- und Ziellinie, Spannweite ca. 22 m von der Stütze hinter der Leitplanke bis zur Stütze auf der Boxenmauer, mit LED-Anzeige als Startampel, auf der auch Grafiken eingeblendet werden können, Wiederholer an beiden Seiten | 15152.20 | 13654.05 | 21.54 |
+| ST-44 Bogen am Fuß der Bergauf-Geraden | 16548.65 | 13957.55 | 24.22 |
+| ST-44 Bogen zwischen Kurve 5 und 6 | 16189.75 | 14679.95 | 24.21 |
+| ST-44 Bogen zwischen Kurve 9 und 10 | 15260.70 | 14371.40 | 24.21 |
+
+Vier Zuschauerbrücken und vier Tunnelportale liegen bis auf Rundung an den kanonischen Koordinaten (Bauwerksbuch Rennstrecke Z. 176–185). Drei Postenbögen und Startbrücke vorhanden. Portalabstände T = 59.93 m, T2 = 60.44 m; beide ca. 60 m plausibel. Kein Nachweis der Durchfahrtshöhen aus 2D-Geometrie. Keine vollständige Kreuzungs-, Adress- oder Routenfreigabe.
