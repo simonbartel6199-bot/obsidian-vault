@@ -62,6 +62,7 @@ rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, 
 w(f'<rect x="104" y="-14" width="6" height="34" fill="{P["weg"]}"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->')
 w(f'<path d="M104 -14 L110 -14" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->')
 rect(97, 24, 11, 22, P["holz"], "Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten")
+rect(108, 24, 5.5, 22, P["holz"], "Überdachter Auslauf 5,5 x 22 m (121 m²) an der Ostwand, offen zur Weide, Pultdach; Stall und Auslauf zusammen 363 m² (Entwurf)", extra='fill-opacity="0.55" stroke-dasharray="1 0.5"')
 rect(47, 58, 40, 20, P["holz"], "Laufstall für die Rinder 40 x 20 m, Winterstall, Futtertisch in der Mitte")
 rect(89, 62, 10, 15, P["bau"], "Mistplatte 10 x 15 m mit Mauer", extra='fill-opacity="0.55"')
 kreis(104.5, 58, 5, P["acker"], "Fermenter der Biogasanlage, Ø 10 m")
