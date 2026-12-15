@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "17cc6baf671926263fe7829910188b21f7a073be",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Historische-Vertiefungspruefung.md"
+    "source_commit": "fdc598a26fe9d9863b8793f08d6a0980301f88fe",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Personenpruefung.md"
   },
   "findings": [
     {
@@ -405,6 +405,60 @@
       "external_sources": [],
       "evidence": "Ulf wird um 900 genannt; abgeleitete Notiz weist 1170–1170 aus. Regex erfasst nur 1000–2029, zudem auch spätere Erwähnungen. Metadatum ist ausdrücklich Fundstellenjahre, keine Lebenszeit; daher kein Primärkanonwiderspruch. Systematische Fehlerquelle für Recherche.",
       "proposal": "Zeitmetadaten als Ereignisbezug statt Lebenszeit behandeln; datierte Ereignisse einschließlich v. Chr. und dreistelliger Jahre gezielt erfassen. Keine Änderung bestehender Claude-Werkzeuge ohne Freigabe."
+    },
+    {
+      "id": "FB-CGPT-0028",
+      "category": "Personen / Kalender",
+      "title": "Tristan: Häufigkeit der Firmenbesuche",
+      "status": "unklar",
+      "severity": "mittel",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Tristan_Gallant.md#L72-L74",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L158-L164"
+      ],
+      "evidence": "Vollprofil: einige Male im Jahr zwei bis drei Tage; Kalender: monatlich ein Tag. Beide Besuchsarten könnten nebeneinander bestehen.",
+      "proposal": "Regelmäßige Tagesbesuche und mehrtägige Aufenthalte ausdrücklich unterscheiden."
+    },
+    {
+      "id": "FB-CGPT-0029",
+      "category": "Personen / Kalender",
+      "title": "Esme: Arbeitsbeginn bei Dienstagslieferung",
+      "status": "unklar",
+      "severity": "gering",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L85-L87",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L222-L222",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L75-L75"
+      ],
+      "evidence": "Berufskapitel nennt 6 Uhr, Alltagskapitel und Kalender bilden 8 Uhr ab. Öffnungszeit und tatsächlicher Dienstbeginn unterscheiden.",
+      "proposal": "Dienstags 6 Uhr als Lieferdienst, 8 Uhr als Ladenöffnung kennzeichnen."
+    },
+    {
+      "id": "FB-CGPT-0030",
+      "category": "Personen / Kalender",
+      "title": "Freitagsbesetzung Rollende Praxis",
+      "status": "unklar",
+      "severity": "mittel",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Gesundheitsversorgung.md#L270-L280",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Terminkalender.md#L633-L633",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L29-L39"
+      ],
+      "evidence": "Praxis fährt freitags nach Neelville, Simon fährt gewöhnlich RTW; Gesundheitsband beschreibt ihn allgemein als Begleiter. Kein Terminkonflikt, sondern ungeklärte Besetzung.",
+      "proposal": "Besetzung der Freitagstour festlegen oder offen lassen; keine automatische Änderung an Simons Terminen."
+    },
+    {
+      "id": "FB-CGPT-0031",
+      "category": "Personen / Kalender",
+      "title": "Esme: besondere Sonntagsdienste unvollständig",
+      "status": "bestätigt",
+      "severity": "gering",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L87-L87",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L91-L93"
+      ],
+      "evidence": "Vollprofil nennt Muttertag, Adventssonntage und vor Ostern zusätzlich; Kalender nur Sonntag vor Feiertag. Muttertag und Advent sind nicht generell Feiertagsvorabende.",
+      "proposal": "Zusätzliche Regeln aufnehmen; Kindergottesdienst nicht aus Kalender löschen."
     }
   ],
   "coverage": [
@@ -431,7 +485,14 @@
     "Gebäudeführer: Baujahre/Stilangaben aller erfassten Einträge gesichtet; ausgewählte Detailstellen, kein vollständiger Satz-für-Satz-Abgleich der ca. 4900 Zeilen",
     "Bauwerksbücher Burg, Kathedrale, Kloster: Stilphasen und ausgewählte Bauteile",
     "Geschichtsbuch explizite Generationenbeziehungen, ausgewählte historische Personennotiz und Generator; 242 historische Notizen gelistet, nicht einzeln validiert",
-    "Externe Stichproben zu Trias, Eiszeit, Ölschiefer, Münzen, Hufbeschlag, gälischer Sprachgeschichte, Neorenaissance, Gotik, Art déco, Rustikalstil und Befestigung"
+    "Externe Stichproben zu Trias, Eiszeit, Ölschiefer, Münzen, Hufbeschlag, gälischer Sprachgeschichte, Neorenaissance, Gotik, Art déco, Rustikalstil und Befestigung",
+    "Sieben Vollprofile: ausgewählte biografische, berufliche, familiäre, terminliche, sprachliche und Wissensangaben",
+    "Persönlicher Kalender und beide private Netze: sämtliche Personenabschnitte; 21 Paarbeziehungen",
+    "Öffentlicher Kalender, Rennkalender und Spielpläne: relevante Terminregeln und Rennwochenenden 2027/28",
+    "Sieben Kleiderschrankdokumente: 17 Tattoo-Motive und Körperseiten abgeglichen; Stilbeschreibungen gesichtet",
+    "Neun örtliche Netze: direkte Namensfundstellen; Personenbücher, Feuerwehr, Rettungsdienst, Gesundheit, Bildung, Landwirtschaft, Motorsport und Handball: ausgewählte Gegenstellen",
+    "Projektblatt und Dialogregeln: ausgewählte Sprachmerkmale; Ausnahmenregister berücksichtigt",
+    "Externe Herstellerstichproben: Volvo EX30 P8, Dethleffs T46, Toyota Yaris GR Sport, Sunlight IBEX; keine vollständige Fahrzeugdatenprüfung"
   ],
-  "note": "Historische Vertiefung mit externer Fachrecherche, Ausnahmenregister und Baujahres-/Stilprüfung; keine lückenlose Einzelprüfung aller historischen Notizen und Bauteile."
+  "note": "Personenprüfung ergänzt; Kalenderüberschneidungen kein Befund; keine Vollprüfung."
 }
