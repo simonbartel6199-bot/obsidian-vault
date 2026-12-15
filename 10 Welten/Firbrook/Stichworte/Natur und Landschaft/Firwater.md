@@ -147,6 +147,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - [[Viertelband_West]]
   - [[Viertelband_West#1 · Überblick]]
   - [[Viertelband_West#Um 900 · Die Fischer an der Firwater]]
+  - [[Viertelband_West#1210–1260 · Vor dem Westtor]]
   - [[Viertelband_West#1927 · Das Hochwasser]]
   - [[Viertelband_West#Die Straßen]]
   - [[Viertelband_West#Belag]]
@@ -154,8 +155,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Viertelband_West#Von wo man alles überblickt]]
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#8 · Gefahrenabwehr]]
-  - [[Viertelband_West#In der Altwiek]]
-  - … und 3 weitere Abschnitte
+  - … und 4 weitere Abschnitte
 - [[Vollprofil_Cilian_MacPherson]]
   - [[Vollprofil_Cilian_MacPherson#I · Steckbrief]]
   - [[Vollprofil_Cilian_MacPherson#V · Herkunft und Familie]]

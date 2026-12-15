@@ -80,7 +80,7 @@ Für die Kurgäste baut der Baumeister Reginald Pemberton zwischen Kloster und K
 
 ### 1864 · Die erste Wache
 
-Zwei Jahre nach dem Speicherbrand am Westarm baut die junge Freiwillige Feuerwehr ihr erstes Spritzenhaus, ein Steincottage am Ring mit zwei roten Rundbogentoren. 1926 bekommt es das erste Motorfahrzeug der Wehr.
+Zwei Jahre nach dem Speicherbrand am Westarm baut die junge Freiwillige Feuerwehr ihr erstes Spritzenhaus, ein Steincottage am heutigen Aubry-Ring mit zwei roten Rundbogentoren. 1926 bekommt es das erste Motorfahrzeug der Wehr.
 > **Was das bedeutet:** Die Wache Nordwest (ST-53) ist die älteste der Stadt; die Motorspritze von 1926 steht bis heute darin und wird jeden ersten Sonntag im Monat poliert.
 
 ### 1872 · Der Hauptfriedhof

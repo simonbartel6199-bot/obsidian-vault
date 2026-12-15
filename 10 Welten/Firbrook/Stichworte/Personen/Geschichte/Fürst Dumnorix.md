@@ -14,11 +14,11 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen
+Streit um den verdreifachten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen
 
 ## Stichworte
 - 857 und 1049: Nach dem Tod des Dumnorix in der Schlucht zieht Litaviccos in die Halle; 1049 fällt sie an die Normannen.
-- Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen
+- Streit um den verdreifachten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen
 - Der Verrat: Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhalt in der Schlucht unterhalb der Quelle, über sechzig Tote, Dumnorix der Harte fällt; Litaviccos lässt sich zum Fürsten ausrufen
 - Dann wird Dumnorix Fürst, den man bald nur noch den Harten nennt.
 - Dumnorix lässt ihn und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen und ihre Ware einziehen.

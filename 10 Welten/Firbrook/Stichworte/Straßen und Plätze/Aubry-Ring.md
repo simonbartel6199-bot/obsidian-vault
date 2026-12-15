@@ -59,6 +59,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - … und 1 weitere Abschnitte
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1 · Überblick]]
+  - [[Viertelband_Nordwest#1864 · Die erste Wache]]
   - [[Viertelband_Nordwest#1908 · Der Aubry-Ring]]
   - [[Viertelband_Nordwest#Die Straßen]]
   - [[Viertelband_Nordwest#Belag]]
@@ -67,8 +68,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
   - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nordwest#Adressen]]
-  - … und 1 weitere Abschnitte
+  - … und 2 weitere Abschnitte
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1 · Überblick]]
   - [[Viertelband_Nord#Die Straßen]]

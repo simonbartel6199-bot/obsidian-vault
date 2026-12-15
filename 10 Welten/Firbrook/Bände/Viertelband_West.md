@@ -45,7 +45,7 @@ Der Fischer Steinar baut den Familien eine kleine Kirche, weiß gekalkt, mit Tre
 
 ### 1210–1260 · Vor dem Westtor
 
-Die Bürger bauen die Mauer. Die Wiek bleibt draußen, wie die Unterstadt, aber vor ihr öffnet sich das Westtor, und aus dem alten Weg der Säumer zum Salzpass wird die Straße, die von der Salzstraße der Stadt durch die Wiek hinausführt. Die Säumer tränken ihre Tiere am Kanal und kaufen bei den Fischern Räucherfisch für den Weg über den Pass.
+Die Bürger bauen die Mauer. Die Wiek bleibt draußen, wie die Unterstadt, aber vor ihr öffnet sich das Westtor, und aus dem alten Weg der Säumer zum Salzpass wird die Straße, die von der Salzstraße der Stadt durch die Wiek hinausführt. Die Säumer tränken ihre Tiere an der Firwater und kaufen bei den Fischern Räucherfisch für den Weg über den Pass.
 > **Was das bedeutet:** Die Sveinssonstraße folgt dem alten Saumweg; sie knickt zweimal leicht nach Süden ab, wo der Weg einst Gräben umging, und alle Wohnstraßen der Wiek richten sich bis heute nach ihr aus.
 
 ### Um 1600 · Die Fischerhäuser

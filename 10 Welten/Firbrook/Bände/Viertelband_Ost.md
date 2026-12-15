@@ -64,7 +64,7 @@ Als der Bergsturz den Weiler Ollersgrund am Osthang begräbt, überleben nur die
 
 ### Um 1885 · Über die Felder
 
-Mit der Eisenbahn wird die Stadt zu eng für ihre Mauer. Der Baumeister **Konrad Gebhardt**, der mit der Bahn ins Tal gekommen ist, legt über die Felder der Unterstadt neue Straßen an und baut in rot-weißem Fachwerk über Bruchstein, mit großen Gärten; die Straßen legt er so, dass die Feldkirche in ihrer Mitte bleibt. 1890 setzt er ihr die Sakristei an. Im selben Zug entsteht am neuen Aubry-Ring die zweite Feuerwache mit Halle und Schlauchturm.
+Mit der Eisenbahn wird die Stadt zu eng für ihre Mauer. Der Baumeister **Konrad Gebhardt**, der mit der Bahn ins Tal gekommen ist, legt über die Felder der Unterstadt neue Straßen an und baut in rot-weißem Fachwerk über Bruchstein, mit großen Gärten; die Straßen legt er so, dass die Feldkirche in ihrer Mitte bleibt. 1890 setzt er ihr die Sakristei an. Im selben Zug entsteht am heutigen Aubry-Ring die zweite Feuerwache mit Halle und Schlauchturm.
 > **Was das bedeutet:** Das Fachwerkviertel innerhalb des Aubry-Rings (ST-39) und der heutige Nordflügel der Hauptwache (ST-42) stammen aus diesen Jahren; Kirchacker ist das erste Viertel, das ein Zugezogener gebaut hat.
 
 ### Um 1904 · Die Hauptwache

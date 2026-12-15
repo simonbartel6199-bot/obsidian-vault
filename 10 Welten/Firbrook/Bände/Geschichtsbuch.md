@@ -43,7 +43,7 @@
 | **um 760** | Säumer aus dem Osten finden einen Weg über den Schutt; der Pilgrims Pass ist wieder offen, mit dem Handel kehrt der Zoll zurück |
 | **um 790** | Fürstin Andegnata baut das **Zollhaus** aus Stein am Westende der Andekamsbrücke |
 | **um 820** | Nordische Händler kommen regelmäßig die Firwater herauf |
-| **Herbst 841** | Streit um den verdoppelten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen |
+| **Herbst 841** | Streit um den verdreifachten Zoll; Fürst Dumnorix der Harte lässt den nordischen Händler Ketil und vier seiner Männer vor dem Zollhaus an der Andekamsbrücke erschlagen |
 | **842–858** | **Der Rabe:** Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten das Vorland; zusammen rund 200 Tote und Verschleppte; der Kessel hält sich hinter Steinwällen |
 | **857** | **Der Verrat:** Litaviccos verrät dem Raben den Zug des Fürsten zur Alm; Hinterhalt in der Schlucht unterhalb der Quelle, über sechzig Tote, Dumnorix der Harte fällt; Litaviccos lässt sich zum Fürsten ausrufen |
 | **Wintersonnenwende 858** | **Frieden der längsten Nacht** beim Sonnenfeuer: einfacher Zoll für die Nordmänner, Wergeld für Ketil, die Verschleppten bleiben fort; Beginn des Hauses des Cintugnatos |
@@ -137,21 +137,21 @@
 | **1901** | Lokschuppen mit Drehscheibe am Bahnhof |
 | **1903–1906** | Die Stadtverwaltung vor dem Nordtor, das erste Prachthaus vor der Mauer |
 | **1904** | Neue Hauptwache der Feuerwehr |
-| **1907–1909** | Das alte Spital der Nuala wird Stadtarchiv und Museum der Heilkunde |
 | **ab 1905** | Bergrennen auf den Passstraßen; Gründung des Automobilclubs Salzpass |
+| **1907–1909** | Das alte Spital der Nuala wird Stadtarchiv und Museum der Heilkunde |
 | **1908** | Der Aubry-Ring verbindet die Stadtteile vor der Mauer |
 | **1912** | Das Bergwerk schließt; Candlewick schrumpft |
 | **1913** | Frühere Bergleute aus Candlewick gründen in der Stadt den Eishockeyverein Candlewick HC |
-| **1926** | Der Glenhaven Hockey Club geht im Candlewick HC auf |
 | **1918–1920** | Eine Grippe geht um; über hundert Tote im Tal |
 | **1920** | Maud Rennie wird die erste Bürgermeisterin der Stadt |
 | **1920er** | Stadion in Hufeisenform für den Fußballverein |
 | **1923** | **Gründung der Hochschule** am Kloster aus der Klosterschule |
-| **1925** | Bürger erneuern das eingeschlafene Winterturnier unter der Burg |
 | **1924** | Brand in den Fachwerkgassen, der Wasserturm hält den Druck |
+| **1925** | Bürger erneuern das eingeschlafene Winterturnier unter der Burg |
+| **1926** | Der Glenhaven Hockey Club geht im Candlewick HC auf |
 | **1927** | Großes Hochwasser; die Dampflok 24 001 kommt ins Tal |
-| **1934** | Eröffnung der Rennstrecke durch den Automobilclub; 1937 das Hotel |
 | **1931** | Die letzte große Steinölbrennerei schließt; das Steinöl wird nur noch in einer kleinen Manufaktur gewonnen |
+| **1934** | Eröffnung der Rennstrecke durch den Automobilclub; 1937 das Hotel |
 | **1938** | Seilbahn auf den Berg |
 | **1951** | Lawinenwinter; Gründung der Bergwacht; Bau der Lawinengalerien an den Pässen |
 | **1960er** | Wintertourismus; Stadt wird als Winterwunderland bekannt |
@@ -369,7 +369,7 @@ Im Frühjahr 1053 verrät ein Hirte das Versteck des Esunertos in einer Höhle o
 
 ### Der Turm
 
-Nach dem Aufstand verlässt Tancrède die alte Halle auf dem Burghügel, in der die keltischen Fürsten gesessen haben. Um 1060 lässt er sich unten im Tal, an der Straße zum Salzpass, einen Turm aus Stein bauen. Es ist kein Wehrturm, sondern ein Haus von Rang: unten eine Halle, darüber der Saal mit Arkadenfenstern nach allen Seiten, darüber eine Hauskapelle, Wohnstube und Kammer, ganz oben ein offener Laufgang rund um den Turm. Das Portal liegt ebenerdig zum Hof, eine niedrige Mauer umgibt ihn. Ein Mann, der dreihundert Talleute hat sterben lassen, braucht keine Mauern, sagen die Kesselleute; er hat Reiter. Es ist das erste Steingebäude des Tals seit Litumaras Kornspeicher, und die Talleute müssen die Steine selbst heranschaffen. Um den Turm wachsen die Häuser seiner Ritter und Knechte, die erste normannische Siedlung im Tal. Dieser Turm, den die Leute nach seinem Erbauer bald den **Roten Turm** nennen, *An Tùr Ruadh*, steht bis heute.
+Nach dem Aufstand verlässt Tancrède die alte Halle auf dem Burghügel, in der die keltischen Fürsten gesessen haben. Um 1060 lässt er sich unten im Tal, an der Straße zum Salzpass, einen Turm aus Stein bauen. Es ist kein Wehrturm, sondern ein Haus von Rang: unten eine Halle, darüber der Saal mit Arkadenfenstern nach allen Seiten, darüber eine Hauskapelle, Wohnstube und Kammer, ganz oben ein offener Laufgang rund um den Turm. Das Portal liegt ebenerdig zum Hof, eine niedrige Mauer umgibt ihn. Ein Mann, der dreihundert Talleute hat sterben lassen, braucht keine Mauern, sagen die Kesselleute; er hat Reiter. Die Talleute müssen die Steine selbst heranschaffen. Um den Turm wachsen die Häuser seiner Ritter und Knechte, die erste normannische Siedlung im Tal. Dieser Turm, den die Leute nach seinem Erbauer bald den **Roten Turm** nennen, *An Tùr Ruadh*, steht bis heute.
 
 Mit der Zeit mischen sich Sieger und Besiegte. Normannische Krieger heiraten Töchter aus dem Vorland, die Sprache des Tals nimmt normannische Wörter auf, und die Enkel des Tancrède sprechen beide Sprachen. Vergessen wird der Aufstand nie.
 
@@ -467,7 +467,7 @@ Bei der Planung zeigt sich, wohin die Stadt gehört. Der Rat lässt die Mauer um
 
 In den Jahren nach 1220 wollen Abt und Fürst die Bürger aus dem Rat drängen; der Rat soll nur noch nicken, wenn die Burg spricht. In der Unterstadt sammelt **Iantumara** die Kelten um sich, die Tochter eines Gerbers mit einer Stimme, die man über den ganzen Markt hört. Sie nennen sich **Ategnatoi**, die Kinder der Ategnata, nach der Gründerin im Witwenbühl. Ihr Satz geht von Haus zu Haus: Das Tal gehöre denen, die es seit tausend Jahren bewohnen, nicht denen, die vor zweihundert Jahren über den Pass geritten sind.
 
-Die Ategnatoi greifen nicht zu den Waffen. Sie kaufen Häuser in der Mauer, setzen ihre Leute in die Zünfte, wählen ihre Männer in den Rat und verweigern geschlossen die Fron. Die Normannen nennen sie Aufrührer. Was die Ritter draußen mit dem Schwert austragen, tragen die Ategnatoi in die Stadt: den Streit zwischen denen, die das Tal behalten wollen, weil es ihnen seit jeher gehört, und denen, die es halten wollen, weil sie es erobert haben.
+Die Ategnatoi greifen nicht zu den Waffen. Sie kaufen Häuser in der Mauer, setzen ihre Leute in die Werkstätten der Meister, wählen ihre Männer in den Rat und verweigern geschlossen die Fron. Die Normannen nennen sie Aufrührer. Was die Ritter draußen mit dem Schwert austragen, tragen die Ategnatoi in die Stadt: den Streit zwischen denen, die das Tal behalten wollen, weil es ihnen seit jeher gehört, und denen, die es halten wollen, weil sie es erobert haben.
 
 ### Das Kloster der Normannen
 
