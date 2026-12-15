@@ -6,7 +6,7 @@
 
 **Zweck:** wie in Firbrook gesprochen und geschrieben wird — Ton, Mundart, Anrede, Stimme, Wissen, Fachsprache, Gesprächsführung, Nachrichten und wie all das im Text steht. Gilt für jede Szene.
 
-**Es regelt nicht:** Perspektive, Erzählzeit, Kapitelaufbau und Zeitführung (Regeln fürs Storytelling), die Werte der Welt — Marker, Referenzsätze, Anredetabelle, Fachdomänen, Medien (Projektblatt Dialog), was zwischen Figuren besteht (Privates Netz), die Stimme einer einzelnen Figur (Vollprofil).
+**Es regelt nicht:** Perspektive, Erzählzeit, Kapitelaufbau und Zeitführung ([[Regeln_Storytelling_Firbrook|Regeln Storytelling]]), die Werte der Welt — Marker, Referenzsätze, Anredetabelle, Fachdomänen, Medien (Projektblatt Dialog), was zwischen Figuren besteht (Privates Netz), die Stimme einer einzelnen Figur (Vollprofil).
 
 **Gliederung:** 1 Grundton · 2 Mundart und Grammatik · 3 Anrede · 4 Stimme · 5 Wer was wissen kann · 6 Erklären, Subtext, Fachsprache · 7 Rhythmus und Gesprächsführung · 8 Nachrichten und Schriftliches · 9 Darstellung im Text · 10 Running Gags · 11 Prüfliste je Szene.
 
