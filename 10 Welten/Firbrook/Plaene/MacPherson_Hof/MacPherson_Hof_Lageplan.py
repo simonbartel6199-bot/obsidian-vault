@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Lageplan der Hofstelle des MacPherson-Hofs (bestätigt 15.12.2026).
 1 Einheit = 1 m. Hofstelle 110 x 80 m, Norden oben, Nullpunkt oben links an der Nordwestecke der Hofstelle.
-Aufruf: python3 MacPherson_Hof_Lageplan.py  ->  schreibt MacPherson_Hof_Lageplan.svg neben das Skript.
+Aufruf: python3 MacPherson_Hof_Lageplan.py  ->  schreibt MacPherson_Hof_Lageplan.svg und MacPherson_Hof_Garten.svg
+(möblierte Gartenzeichnung des Westteils: Obstgarten, Bauerngarten, Sitzplatz, Einfahrt, Wiese mit Linde; Entwurf) neben das Skript.
 Keine Eingabedateien, kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
 Palette wie im Stadtplan (Plaene/Stadtplan_Skript.py)."""
 import os, math
@@ -33,8 +34,8 @@ w(f'<path d="M0 36 L47 36 L47 42 L0 42 Z" fill="{P["weg"]}"/><!-- Hofeinfahrt vo
 rect(25, 21, 16, 11, P["stein"], "Wohnhaus 16 x 11 m, Feldstein, weiß gekalkt, Schieferdach; Alison, Dónal, Cilian, Rhiannon", sw=0.6)
 rect(5, 23, 10, 8, P["stein"], "Wohnhaus 2, 10 x 8 m, Feldstein, eingeschossig mit Dachkammer; Peadar und Nuala", sw=0.6)
 w(f'<path d="M33 32 L33 36 M10 31 L10 36" stroke="{P["weg"]}" stroke-width="1.5"/><!-- Wege von der Einfahrt zu den Haustüren -->')
-w(f'<rect x="17" y="24" width="2.5" height="1.25" fill="none" stroke="{P["kontur"]}" stroke-width="0.3" stroke-dasharray="0.6 0.4"/><!-- Flüssiggasbehälter, erdgedeckt, 1,2 t, 2,5 x 1,25 m, für die Gasherde beider Wohnhäuser (Entwurf) -->')
-kreis(18.25, 24.6, 0.45, P["bau"], "Domschacht des Flüssiggasbehälters (Entwurf)")
+w(f'<rect x="17" y="24" width="2.5" height="1.25" fill="none" stroke="{P["kontur"]}" stroke-width="0.3" stroke-dasharray="0.6 0.4"/><!-- Flüssiggasbehälter, erdgedeckt, 1,2 t, 2,5 x 1,25 m, für die Gasherde beider Wohnhäuser -->')
+kreis(18.25, 24.6, 0.45, P["bau"], "Domschacht des Flüssiggasbehälters")
 rect(26, 45, 15, 11, P["stein"], "Hofladen mit Käserei und Reifekeller 15 x 11 m, Ladentür zum Parkplatz")
 rect(3, 45, 20, 11, P["weg"], "Parkplatz für Besucher 20 x 11 m, sechs Stellplätze, Schotterrasen", sw=0.2)
 for k in range(1, 6): w(f'<path d="M{3 + k * 20 / 6:.1f} 45 L{3 + k * 20 / 6:.1f} 51" stroke="{P["papier"]}" stroke-width="0.3"/>')
@@ -71,3 +72,63 @@ w('</svg>')
 ziel = os.path.join(os.path.dirname(os.path.abspath(__file__)), "MacPherson_Hof_Lageplan.svg")
 open(ziel, "w", encoding="utf-8").write("\n".join(out))
 print(ziel)
+
+# ---- Gartenzeichnung (Entwurf): Westteil der Hofstelle, x 0–47 m, möbliert ---------------------------
+G = []
+def g(s_): G.append(s_)
+def gt(x, y, s_, gr=1.1, farbe=None, kursiv=False, fett=False):
+    g(f'<text x="{x}" y="{y}" font-family="Georgia, serif" font-size="{gr}" fill="{farbe or P["schrift"]}" text-anchor="middle"'
+      f'{" font-style=\"italic\"" if kursiv else ""}{" font-weight=\"bold\"" if fett else ""}>{s_}</text>')
+def gr_(x, y, b, h, fill, k, sw=0.15, extra=""):
+    g(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" fill="{fill}" stroke="{P["kontur"]}" stroke-width="{sw}" {extra}/><!-- {k} -->')
+def baum(x, y, r, k, fill=None):
+    g(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill or P["gruen"]}" fill-opacity="0.75" stroke="{P["kontur"]}" stroke-width="0.12"/><!-- {k} -->')
+    g(f'<circle cx="{x}" cy="{y}" r="0.25" fill="{P["bau"]}"/>')
+g('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 60 96" width="1200" height="1920">')
+g(f'<rect x="-6" y="-6" width="60" height="96" fill="{P["hgruen"]}"/>')
+gr_(0, 0, 47, 80, P["papier"], "Westteil der Hofstelle 47 x 80 m", sw=0.25, extra='stroke-dasharray="1 0.5"')
+gr_(0, 0, 45, 33, P["gruen"], "Obstgarten mit Bauerngarten 45 x 33 m, Wiese unter den Bäumen", sw=0.1, extra='fill-opacity="0.35"')
+# Obstbäume, Hochstämme, Kronen Ø 8 m
+for x, y, k in ((5, 5, "Apfel, Kaiser Wilhelm"), (14, 5, "Apfel, Jakob Fischer"), (23, 5, "Apfel, Gravensteiner"),
+                (5, 14, "Birne"), (14, 14, "Apfel, Rheinischer Bohnapfel"), (23, 14, "Zwetschge")):
+    baum(x, y, 4, f"Hochstamm {k}, Krone Ø 8 m")
+gt(14, 9.7, "Obstgarten", 1.3, kursiv=True)
+# Bauerngarten mit Wegkreuz
+gr_(29, 2, 15, 14, P["acker"], "Bauerngarten 15 x 14 m, vier Beete um ein Wegkreuz, Staketenzaun", sw=0.2)
+g(f'<path d="M36.5 2 L36.5 16 M29 9 L44 9" stroke="{P["weg"]}" stroke-width="1.2"/><!-- Wegkreuz aus Kies -->')
+gt(32.75, 5.8, "Gemüse", 0.9); gt(40.25, 5.8, "Kräuter", 0.9); gt(32.75, 13, "Beeren", 0.9); gt(40.25, 13, "Blumen", 0.9)
+baum(36.5, 9, 0.8, "Rosenbogen über dem Wegkreuz", P["rot"])
+# Sitzplatz hinter dem Wohnhaus
+gr_(27, 16.5, 12, 4, P["weg"], "Sitzplatz hinter dem Wohnhaus 12 x 4 m, Natursteinpflaster", sw=0.1)
+gr_(29, 17.4, 6, 1.0, P["bau"], "langer Tisch für zehn, Eiche", sw=0.08); gr_(29, 16.7, 6, 0.4, P["bau"], "Bank"); gr_(29, 18.7, 6, 0.4, P["bau"], "Bank")
+gr_(36.5, 17.2, 1.2, 1.2, P["schrift2"], "Feuerschale")
+gt(33, 20.4, "Sitzplatz", 0.8)
+# Häuser und Gas
+gr_(25, 21, 16, 11, P["stein"], "Wohnhaus", sw=0.4); gt(33, 27, "Wohnhaus", 1.2)
+gr_(5, 23, 10, 8, P["stein"], "Wohnhaus 2", sw=0.4); gt(10, 27.5, "Wohnhaus 2", 1.0)
+gr_(5.5, 31.3, 2.2, 0.5, P["bau"], "Bank in der Sonne vor Wohnhaus 2")
+gr_(28, 32.2, 2.2, 0.5, P["bau"], "Bank neben der Haustür")
+g(f'<rect x="17" y="24" width="2.5" height="1.25" fill="none" stroke="{P["kontur"]}" stroke-width="0.15" stroke-dasharray="0.4 0.3"/><!-- Flüssiggasbehälter, erdgedeckt -->')
+g(f'<circle cx="18.25" cy="24.6" r="0.45" fill="{P["gruen"]}" stroke="{P["kontur"]}" stroke-width="0.1"/><!-- Domschacht, grüner Deckel -->')
+# Einfahrt, Parkplatz, Laden
+gr_(0, 36, 47, 6, P["weg"], "Einfahrt 6 m, Natursteinpflaster", sw=0.1)
+gr_(-0.6, 35.4, 0.6, 1.2, P["stein"], "Torpfeiler Feldstein"); gr_(-0.6, 41.4, 0.6, 1.2, P["stein"], "Torpfeiler Feldstein")
+gt(23, 39.4, "Einfahrt", 1.1)
+for x, y in ((10, 32.5), (32.5, 32.5)): g(f'<rect x="{x - 0.75}" y="{y}" width="1.5" height="3.5" fill="{P["weg"]}"/><!-- Weg zur Haustür -->')
+gr_(3, 45, 20, 11, P["weg"], "Parkplatz für Besucher, Schotterrasen, sechs Stellplätze", sw=0.1)
+for k in range(1, 6): g(f'<path d="M{3 + k * 20 / 6:.2f} 45 L{3 + k * 20 / 6:.2f} 51" stroke="{P["papier"]}" stroke-width="0.15"/>')
+gt(13, 54, "Parkplatz", 1.0)
+gr_(26, 45, 15, 11, P["stein"], "Hofladen mit Käserei", sw=0.4); gt(33.5, 50.5, "Hofladen", 1.1)
+gr_(24, 42.5, 1.5, 13.5, P["acker"], "Kräuterstreifen am Weg zum Laden", sw=0.08); gt(24.75, 57.2, "Kräuter", 0.7)
+gr_(30, 42.6, 2.5, 1.0, P["bau"], "Milchkannen mit Blumen neben der Ladentür")
+# Wiese mit Linde
+gr_(0, 59, 45, 21, P["gruen"], "Wiese 45 x 21 m", sw=0.1, extra='fill-opacity="0.25"')
+baum(22, 69, 7, "Linde, Krone Ø 14 m")
+g(f'<circle cx="22" cy="69" r="1.6" fill="none" stroke="{P["bau"]}" stroke-width="0.5"/><!-- Rundbank um den Stamm der Linde -->')
+gt(22, 78.5, "Wiese mit Linde", 1.1, kursiv=True)
+gt(47 + 1.3, 30, "Hofplatz →", 0.9, P["schrift2"], kursiv=True)
+g(f'<rect x="0" y="82" width="10" height="0.4" fill="{P["kontur"]}"/>'); gt(5, 81.5, "10 m", 0.9)
+g(f'<path d="M50 -4.5 l-0.8 2 l1.6 0 z" fill="{P["kontur"]}"/>'); gt(50, -1.2, "N", 1.0)
+gt(23.5, 86.5, "MacPherson-Hof · Garten im Westteil (Entwurf)", 1.5, fett=True)
+g('</svg>')
+open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "MacPherson_Hof_Garten.svg"), "w", encoding="utf-8").write("\n".join(G))

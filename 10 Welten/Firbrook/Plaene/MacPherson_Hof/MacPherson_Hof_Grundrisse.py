@@ -15,7 +15,7 @@ Aufruf:
   python3 MacPherson_Hof_Grundrisse.py --raum "Wohnhaus 2/Bad"   bei gleichen Namen mit Haus davor
   python3 MacPherson_Hof_Grundrisse.py --pruefen            alle Räume prüfen (Möbel im Raum, keine Überschneidung, Türen frei)
 
-Stand: unmöblierte Fassung bestätigt (15.12.2026), Möblierung Entwurf.
+Stand: unmöblierte und möblierte Fassung bestätigt (15.12.2026).
 Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung. Palette wie im Stadtplan. Nur Python 3, keine weiteren Pakete."""
 import os, sys
 

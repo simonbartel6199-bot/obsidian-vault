@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 60 96" width="1200" height="1920">
+<rect x="-6" y="-6" width="60" height="96" fill="#8fa87a"/>
+<rect x="0" y="0" width="47" height="80" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.25" stroke-dasharray="1 0.5"/><!-- Westteil der Hofstelle 47 x 80 m -->
+<rect x="0" y="0" width="45" height="33" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.35"/><!-- Obstgarten mit Bauerngarten 45 x 33 m, Wiese unter den Bäumen -->
+<circle cx="5" cy="5" r="4" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Hochstamm Apfel, Kaiser Wilhelm, Krone Ø 8 m -->
+<circle cx="5" cy="5" r="0.25" fill="#5c5442"/>
+<circle cx="14" cy="5" r="4" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Hochstamm Apfel, Jakob Fischer, Krone Ø 8 m -->
+<circle cx="14" cy="5" r="0.25" fill="#5c5442"/>
+<circle cx="23" cy="5" r="4" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Hochstamm Apfel, Gravensteiner, Krone Ø 8 m -->
+<circle cx="23" cy="5" r="0.25" fill="#5c5442"/>
+<circle cx="5" cy="14" r="4" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Hochstamm Birne, Krone Ø 8 m -->
+<circle cx="5" cy="14" r="0.25" fill="#5c5442"/>
+<circle cx="14" cy="14" r="4" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Hochstamm Apfel, Rheinischer Bohnapfel, Krone Ø 8 m -->
+<circle cx="14" cy="14" r="0.25" fill="#5c5442"/>
+<circle cx="23" cy="14" r="4" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Hochstamm Zwetschge, Krone Ø 8 m -->
+<circle cx="23" cy="14" r="0.25" fill="#5c5442"/>
+<text x="14" y="9.7" font-family="Georgia, serif" font-size="1.3" fill="#1a1a1a" text-anchor="middle" font-style="italic">Obstgarten</text>
+<rect x="29" y="2" width="15" height="14" fill="#d6cc9c" stroke="#2a2622" stroke-width="0.2" /><!-- Bauerngarten 15 x 14 m, vier Beete um ein Wegkreuz, Staketenzaun -->
+<path d="M36.5 2 L36.5 16 M29 9 L44 9" stroke="#cbbfa2" stroke-width="1.2"/><!-- Wegkreuz aus Kies -->
+<text x="32.75" y="5.8" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Gemüse</text>
+<text x="40.25" y="5.8" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Kräuter</text>
+<text x="32.75" y="13" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Beeren</text>
+<text x="40.25" y="13" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Blumen</text>
+<circle cx="36.5" cy="9" r="0.8" fill="#8a1216" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Rosenbogen über dem Wegkreuz -->
+<circle cx="36.5" cy="9" r="0.25" fill="#5c5442"/>
+<rect x="27" y="16.5" width="12" height="4" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.1" /><!-- Sitzplatz hinter dem Wohnhaus 12 x 4 m, Natursteinpflaster -->
+<rect x="29" y="17.4" width="6" height="1.0" fill="#5c5442" stroke="#2a2622" stroke-width="0.08" /><!-- langer Tisch für zehn, Eiche -->
+<rect x="29" y="16.7" width="6" height="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Bank -->
+<rect x="29" y="18.7" width="6" height="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Bank -->
+<rect x="36.5" y="17.2" width="1.2" height="1.2" fill="#5a584f" stroke="#2a2622" stroke-width="0.15" /><!-- Feuerschale -->
+<text x="33" y="20.4" font-family="Georgia, serif" font-size="0.8" fill="#1a1a1a" text-anchor="middle">Sitzplatz</text>
+<rect x="25" y="21" width="16" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Wohnhaus -->
+<text x="33" y="27" font-family="Georgia, serif" font-size="1.2" fill="#1a1a1a" text-anchor="middle">Wohnhaus</text>
+<rect x="5" y="23" width="10" height="8" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Wohnhaus 2 -->
+<text x="10" y="27.5" font-family="Georgia, serif" font-size="1.0" fill="#1a1a1a" text-anchor="middle">Wohnhaus 2</text>
+<rect x="5.5" y="31.3" width="2.2" height="0.5" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Bank in der Sonne vor Wohnhaus 2 -->
+<rect x="28" y="32.2" width="2.2" height="0.5" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Bank neben der Haustür -->
+<rect x="17" y="24" width="2.5" height="1.25" fill="none" stroke="#2a2622" stroke-width="0.15" stroke-dasharray="0.4 0.3"/><!-- Flüssiggasbehälter, erdgedeckt -->
+<circle cx="18.25" cy="24.6" r="0.45" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1"/><!-- Domschacht, grüner Deckel -->
+<rect x="0" y="36" width="47" height="6" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.1" /><!-- Einfahrt 6 m, Natursteinpflaster -->
+<rect x="-0.6" y="35.4" width="0.6" height="1.2" fill="#e8e4da" stroke="#2a2622" stroke-width="0.15" /><!-- Torpfeiler Feldstein -->
+<rect x="-0.6" y="41.4" width="0.6" height="1.2" fill="#e8e4da" stroke="#2a2622" stroke-width="0.15" /><!-- Torpfeiler Feldstein -->
+<text x="23" y="39.4" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle">Einfahrt</text>
+<rect x="9.25" y="32.5" width="1.5" height="3.5" fill="#cbbfa2"/><!-- Weg zur Haustür -->
+<rect x="31.75" y="32.5" width="1.5" height="3.5" fill="#cbbfa2"/><!-- Weg zur Haustür -->
+<rect x="3" y="45" width="20" height="11" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.1" /><!-- Parkplatz für Besucher, Schotterrasen, sechs Stellplätze -->
+<path d="M6.33 45 L6.33 51" stroke="#f4f1ea" stroke-width="0.15"/>
+<path d="M9.67 45 L9.67 51" stroke="#f4f1ea" stroke-width="0.15"/>
+<path d="M13.00 45 L13.00 51" stroke="#f4f1ea" stroke-width="0.15"/>
+<path d="M16.33 45 L16.33 51" stroke="#f4f1ea" stroke-width="0.15"/>
+<path d="M19.67 45 L19.67 51" stroke="#f4f1ea" stroke-width="0.15"/>
+<text x="13" y="54" font-family="Georgia, serif" font-size="1.0" fill="#1a1a1a" text-anchor="middle">Parkplatz</text>
+<rect x="26" y="45" width="15" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Hofladen mit Käserei -->
+<text x="33.5" y="50.5" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle">Hofladen</text>
+<rect x="24" y="42.5" width="1.5" height="13.5" fill="#d6cc9c" stroke="#2a2622" stroke-width="0.08" /><!-- Kräuterstreifen am Weg zum Laden -->
+<text x="24.75" y="57.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle">Kräuter</text>
+<rect x="30" y="42.6" width="2.5" height="1.0" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Milchkannen mit Blumen neben der Ladentür -->
+<rect x="0" y="59" width="45" height="21" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.25"/><!-- Wiese 45 x 21 m -->
+<circle cx="22" cy="69" r="7" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.12"/><!-- Linde, Krone Ø 14 m -->
+<circle cx="22" cy="69" r="0.25" fill="#5c5442"/>
+<circle cx="22" cy="69" r="1.6" fill="none" stroke="#5c5442" stroke-width="0.5"/><!-- Rundbank um den Stamm der Linde -->
+<text x="22" y="78.5" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle" font-style="italic">Wiese mit Linde</text>
+<text x="48.3" y="30" font-family="Georgia, serif" font-size="0.9" fill="#5a584f" text-anchor="middle" font-style="italic">Hofplatz →</text>
+<rect x="0" y="82" width="10" height="0.4" fill="#2a2622"/>
+<text x="5" y="81.5" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">10 m</text>
+<path d="M50 -4.5 l-0.8 2 l1.6 0 z" fill="#2a2622"/>
+<text x="50" y="-1.2" font-family="Georgia, serif" font-size="1.0" fill="#1a1a1a" text-anchor="middle">N</text>
+<text x="23.5" y="86.5" font-family="Georgia, serif" font-size="1.5" fill="#1a1a1a" text-anchor="middle" font-weight="bold">MacPherson-Hof · Garten im Westteil (Entwurf)</text>
+</svg>
