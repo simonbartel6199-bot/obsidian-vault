@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "a0f3755f8de78a4549b3d9dcbdff58680f1e38d5",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Historischer-Gesamtpruefbericht.md"
+    "source_commit": "17cc6baf671926263fe7829910188b21f7a073be",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Historische-Vertiefungspruefung.md"
   },
   "findings": [
     {
@@ -300,6 +300,111 @@
       ],
       "evidence": "1905 folgt 1907–1909; 1926 folgt 1913 vor 1918; 1924 folgt 1925; 1931 folgt 1934.",
       "proposal": "Zeilen chronologisch sortieren, ohne Jahreszahlen zu ändern."
+    },
+    {
+      "id": "FB-CGPT-0022",
+      "category": "Architekturgeschichte",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Neoflämische Renaissance an Originalbauten von 1584–1640",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L67-L77",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L542-L544",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L805-L821",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L836-L861"
+      ],
+      "external_sources": [
+        "https://monument.heritage.brussels/nl/glossary/522",
+        "https://www.cambridge.org/core/journals/architectural-history/article/abs/expressing-local-specificity-the-flemish-renaissance-revival-in-belgium-and-the-antwerp-city-architect-pieter-jan-auguste-dens/199C5EF927EF23326DD5CDA350A1217D",
+        "https://bib.onroerenderfgoed.be/werken/18496"
+      ],
+      "evidence": "Der Begriff bezeichnet die historistische Wiederaufnahme der flämischen Renaissance vor allem im 19. Jahrhundert. Die Fassadengestalt ist für die Renaissance prinzipiell möglich; die Bezeichnung ist anachronistisch. Keine einschlägige Ausnahme.",
+      "proposal": "Für Originalbauten flämische Renaissance bzw. niederländisch-flämische Renaissance mit frühbarocken Einflüssen verwenden. Neo-Bezeichnung für die Gründerzeit beibehalten; alle Querverweise prüfen."
+    },
+    {
+      "id": "FB-CGPT-0023",
+      "category": "Geologie / Technikgeschichte",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Natürlich austretendes Steinöl und thermische Ölschiefergewinnung",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L178-L190",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L228-L230",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L542-L544",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L257-L279"
+      ],
+      "external_sources": [
+        "https://www.usgs.gov/publications/oil-shale",
+        "https://pubs.usgs.gov/publication/ofr741112"
+      ],
+      "evidence": "Ölschiefer enthält vor allem Kerogen, aus dem durch Erhitzen unter Sauerstoffausschluss Öl gewonnen wird. Natürliche Erdölaustritte sind ein anderer Prozess. Beide können im selben Gebiet vorkommen, werden hier aber nicht unterschieden.",
+      "proposal": "Gestein als organikreichen kalkhaltigen Ölschiefer präzisieren; natürliche Ölaustritte separat erklären und historisches Sieden von trockener Destillation trennen."
+    },
+    {
+      "id": "FB-CGPT-0024",
+      "category": "Wirtschaftsgeschichte",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Münzen als Opfergabe um 400 v. Chr.",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L228-L228"
+      ],
+      "external_sources": [
+        "https://academic.oup.com/edited-volume/34750/chapter-abstract/386841786",
+        "https://numismatics.org.uk/society-publications-2/the-numismatic-chronicle/celtic-numismatics/"
+      ],
+      "evidence": "Breitere Übernahme keltischer Münzprägung ca. 300 v. Chr.; frühere mediterrane Importmünzen sind nicht ausgeschlossen. Die Literatur setzt unterschiedliche Grenzen je Region.",
+      "proposal": "Wenn die frühe Münze erhalten bleiben soll, als seltene Importmünze kennzeichnen oder die Opfergabe allgemein halten."
+    },
+    {
+      "id": "FB-CGPT-0025",
+      "category": "Technikgeschichte",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Genagelter Pferdebeschlag um 550 v. Chr.",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L220-L220",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nord.md#L36-L39"
+      ],
+      "external_sources": [
+        "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/iron-age-horseshoe-and-its-derivatives/509D8D1707E132FC0BE39C8BF8E485EF",
+        "https://penelope.uchicago.edu/Thayer/E/Journals/CJ/26/8/Horseshoes_in_Antiquity%2A.html"
+      ],
+      "evidence": "Üblicher genagelter Hufbeschlag ist zu diesem Zeitpunkt nicht belastbar belegt; ältere archäologische Literatur ist uneinheitlich. Beschlägt kann verschiedene Formen des Hufschutzes meinen.",
+      "proposal": "Hufe pflegen, Hufschutz instand setzen oder technische Form zeitlich plausibel festlegen."
+    },
+    {
+      "id": "FB-CGPT-0026",
+      "category": "Sprachgeschichte",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Moderne gälische Formen in prähistorischen Namensgebungen",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L200-L200",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L216-L218",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Ortsnamenregister.md#L31-L31"
+      ],
+      "external_sources": [
+        "https://academic.oup.com/book/55329/chapter/434347335",
+        "https://www.cambridge.org/core/books/abs/cambridge-history-of-irish-literature/literature-of-medieval-ireland-to-c-800-st-patrick-to-the-vikings/6AE580C76D97BDF68447594B76800C56"
+      ],
+      "evidence": "Prähistorische Ortsnamen erscheinen in modernen gälischen Formen. Die ältesten irischen Schriftzeugnisse stammen aus der Spätantike; die konkrete moderne Form ist für 3500 oder 550 v. Chr. nicht belegt. Retrospektive Wiedergabe möglich.",
+      "proposal": "Allgemeine Editionskonvention: historische Namen in heutiger überlieferter gälischer Form, keine Behauptung ursprünglicher Lautung."
+    },
+    {
+      "id": "FB-CGPT-0027",
+      "category": "Abgeleitetes Register",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Ungeeignete Zeitmetadaten historischer Personennotizen",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/Stichworte/Personen/Geschichte/Ulf%20Breitschulter.md#L1-L16",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/Werkzeuge/geschichte_notizen.py#L52-L76",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L334-L346"
+      ],
+      "external_sources": [],
+      "evidence": "Ulf wird um 900 genannt; abgeleitete Notiz weist 1170–1170 aus. Regex erfasst nur 1000–2029, zudem auch spätere Erwähnungen. Metadatum ist ausdrücklich Fundstellenjahre, keine Lebenszeit; daher kein Primärkanonwiderspruch. Systematische Fehlerquelle für Recherche.",
+      "proposal": "Zeitmetadaten als Ereignisbezug statt Lebenszeit behandeln; datierte Ereignisse einschließlich v. Chr. und dreistelliger Jahre gezielt erfassen. Keine Änderung bestehender Claude-Werkzeuge ohne Freigabe."
     }
   ],
   "coverage": [
@@ -320,7 +425,13 @@
     "Alle sechs Viertelbände Kapitel 2 vollständig",
     "Bauwerksbücher Burg, Kathedrale, Kloster, Rennstrecke und Gebäudeführer: gezielte historische Gegenstellen",
     "Historische Kapitel der acht Organisationsbände (Bergbahnen, Bergwacht, Feuerwehr, Polizei, Rennstrecke, Rettungsdienst, Stadtverwaltung, Stadtwerke) abgerufen, ausgewählte Aussagen abgeglichen",
-    "Themenbände Bildung, Gesundheit, Kirche, Infrastruktur, Nahverkehr, Landwirtschaft, Tourismus, Kultur, Wirtschaft, Sport, Weihnachten, Behörden, Kitas; kleine Vereine, Vereinsbücher Fußball, Eishockey, Handball, Motorsport, Ortsnamenregister, öffentliches Netz und Terminregister: gezielte historische Stichproben"
+    "Themenbände Bildung, Gesundheit, Kirche, Infrastruktur, Nahverkehr, Landwirtschaft, Tourismus, Kultur, Wirtschaft, Sport, Weihnachten, Behörden, Kitas; kleine Vereine, Vereinsbücher Fußball, Eishockey, Handball, Motorsport, Ortsnamenregister, öffentliches Netz und Terminregister: gezielte historische Stichproben",
+    "Ausnahmenregister und Rahmenfestlegung vollständig erneut gelesen",
+    "Geschichtsbuch Kapitel 1 vollständig, Natur-und-Klimaband gezielte Geologie- und Gletscherangaben",
+    "Gebäudeführer: Baujahre/Stilangaben aller erfassten Einträge gesichtet; ausgewählte Detailstellen, kein vollständiger Satz-für-Satz-Abgleich der ca. 4900 Zeilen",
+    "Bauwerksbücher Burg, Kathedrale, Kloster: Stilphasen und ausgewählte Bauteile",
+    "Geschichtsbuch explizite Generationenbeziehungen, ausgewählte historische Personennotiz und Generator; 242 historische Notizen gelistet, nicht einzeln validiert",
+    "Externe Stichproben zu Trias, Eiszeit, Ölschiefer, Münzen, Hufbeschlag, gälischer Sprachgeschichte, Neorenaissance, Gotik, Art déco, Rustikalstil und Befestigung"
   ],
-  "note": "Erweiterte historische Themenprüfung mit vollständigen Geschichtskapiteln der Stadt-, Orts- und Viertelbände; übrige Bände stichprobenartig. Kein vollständiger historischer oder weltweiter Prüfstand."
+  "note": "Historische Vertiefung mit externer Fachrecherche, Ausnahmenregister und Baujahres-/Stilprüfung; keine lückenlose Einzelprüfung aller historischen Notizen und Bauteile."
 }
