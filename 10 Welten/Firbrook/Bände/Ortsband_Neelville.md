@@ -17,7 +17,7 @@
 | **Einwohner** | rund 560 |
 | **Fläche** | Gemarkung rund 5,3 km², davon rund 0,23 km² bebaut |
 | **Lage** | im Vorland vor der Engstelle, an der Bundesstraße und an der Bahnschleife |
-| **Gründung** | um 50 v. Chr. durch Matugena, die Witwe des verbannten Cintugnatos, mit zwei Familien; Name seit dem Lehen des Néel um 1150 |
+| **Gründung** | um 50 v. Chr. durch Matugena, die Frau des verbannten Cintugnatos, mit zwei Familien; Name seit dem Lehen des Néel um 1150 |
 | **Gliederung** | der Anger mit der Ringstraße als Kern, die Gassen nach außen und die Höfe am Rand, mit Burgruine, Haltepunkt und Tankstelle |
 | **Anlageform** | Haufendorf um einen Anger |
 | **Anbindung** | Regionalbus Warmes Land, werktags in den Spitzenzeiten alle 30 Minuten, sonst stündlich, abends und sonntags alle 2 Stunden · RB stündlich von 5 bis 24 Uhr über die Bahnschleife mit Halt am Haltepunkt · Dampfzug im Sommer sonntags und im Advent an allen Wochenenden · Bundesstraße |

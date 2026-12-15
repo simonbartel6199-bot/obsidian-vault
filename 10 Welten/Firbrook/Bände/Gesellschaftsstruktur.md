@@ -42,8 +42,6 @@ Aus dem Zahlenregister und dem Stadtbuch; die Summe ist gerechnet.
 - **Einzelhöfe 49:** vier Familienhöfe, auf denen bis zu vier Generationen unter einem Dach leben, von der Großmutter auf dem Boudreau-Hof bis zu den Kindern bei Munro und Lindberg; die Jungen bleiben, weil sie den Hof übernehmen.
 - **Unterstadt und Kirchacker 42:** aus dem alten Ort unter der Burg und seinen Feldern gewachsen, alteingesessene Familien, die ihre Kinder im Stadtteil halten; in Kirchacker ein Pflegeheim.
 
-**Gewichteter Schnitt der sechs Mediane:** (7.000 × 47 + 15.500 × 38 + 5.000 × 39 + 3.600 × 36 + 4.300 × 42 + 2.800 × 42) ÷ 38.200 = **40,3**, passend zum Durchschnittsalter von rund 41 im Stadtbuch.
-
 ### Altersaufbau der Stadt
 
 | Altersgruppe | Einwohner | Anteil |
@@ -195,7 +193,7 @@ Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze, die meisten in Betrieb
 | Medien und Kultur | rund 220 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
 | **zusammen** | **rund 16.900** | **100 %** | |
 
-**Was daraus folgt.** Kein Arbeitgeber trägt die Stadt allein; der größte, das Krankenhaus, hat weniger als jeden zwanzigsten Arbeitsplatz. Die öffentliche Hand mit Krankenhaus, Verwaltung, Schulen, Kitas, Stadtwerken und Verkehrsbetrieben ist zusammen der breiteste Pfeiler und hält auch in schlechten Wintern. Am meisten hängt an den Gästen: Ein verregneter Advent oder ein schneearmer Winter trifft Gasthäuser, Läden und Handwerk gemeinsam, und weil viele Familien ein zweites Standbein haben, fängt das Tal es meist selbst auf. Rund 2.600 pendeln aus dem Tal hinaus, rund 700 herein; wer bleibt, findet fast in jedem Beruf Arbeit, nur nicht in der Industrie.
+**Was daraus folgt.** Kein Arbeitgeber trägt die Stadt allein; der größte, das Krankenhaus, hat weniger als jeden zwanzigsten Arbeitsplatz. Die öffentliche Hand mit Krankenhaus, Verwaltung, Schulen, Kitas, Stadtwerken und Verkehrsbetrieben ist zusammen der breiteste Pfeiler und hält auch in schlechten Wintern. Am meisten hängt an den Gästen: Ein verregneter Advent oder ein schneearmer Winter trifft Gasthäuser, Läden und Handwerk gemeinsam, und weil viele Familien ein zweites Standbein haben, fängt das Tal es meist selbst auf. Rund 2.600 pendeln aus der Stadt hinaus, rund 700 herein, davon rund 400 von außerhalb des Tals; wer bleibt, findet fast in jedem Beruf Arbeit, nur nicht in der Industrie.
 
 ## 4 · Herkunft und Zugehörigkeit
 

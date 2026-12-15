@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: "[[Firbrook]]"
-zeit: "um 50 v. Chr. durch Matugena, die Witwe des verbannten Cintugnatos, mit zwei Familien"
+zeit: "um 50 v. Chr. durch Matugena, die Frau des verbannten Cintugnatos, mit zwei Familien"
 quelle: ["Ortsband_Neelville"]
 tags: [firbrook, stichwort, dorf, entwurf]
 ---
@@ -21,7 +21,7 @@ Neelville liegt auf der besten Weide des Tals, gerodet von einer Familie, die de
 - Einwohner: rund 560
 - Fläche: Gemarkung rund 5,3 km², davon rund 0,23 km² bebaut
 - Lage: im Vorland vor der Engstelle, an der Bundesstraße und an der Bahnschleife
-- Gründung: um 50 v. Chr. durch Matugena, die Witwe des verbannten Cintugnatos, mit zwei Familien
+- Gründung: um 50 v. Chr. durch Matugena, die Frau des verbannten Cintugnatos, mit zwei Familien
 - Gliederung: der Anger mit der Ringstraße als Kern, die Gassen nach außen und die Höfe am Rand, mit Burgruine, Haltepunkt und Tankstelle
 - Anlageform: Haufendorf um einen Anger
 

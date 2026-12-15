@@ -13,7 +13,7 @@
 | Feld | Angabe |
 |---|---|
 | **Arbeitsplätze in der Stadt** | rund **16.900** |
-| **Erwerbstätige mit Wohnsitz in der Stadt** | rund **18.800**; rund 2.600 pendeln aus dem Tal, rund 700 kommen herein |
+| **Erwerbstätige mit Wohnsitz in der Stadt** | rund **18.800**; rund 2.600 pendeln aus der Stadt hinaus, rund 700 kommen herein, davon rund 400 von außerhalb des Tals |
 | **Betriebe** | rund 1.300 in den Vierteln, rund 40 im Gewerbegebiet an der Isabeaustraße, dazu die Betriebe der drei Ortsgemeinden |
 | **Größter Arbeitgeber** | das Gastgewerbe als Ganzes; kein privater Betrieb hat mehr als rund 150 Beschäftigte |
 | **Öffentliche Hand** | Stadtverwaltung, Stadtwerke, Verkehrsbetriebe, Krankenhaus, Schulen und Kitas; Kurzeinträge mit Verweis |
@@ -40,7 +40,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 | Feld | Angabe |
 |---|---|
-| **Arbeitsplätze** | rund **4.300**, davon rund 2.600 von außen |
+| **Arbeitsplätze** | rund **4.300**, davon rund 2.600 von außerhalb des Viertels |
 | **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 3.150 Beschäftigten; dazu Hotels und Pensionen mit rund 400 |
 | **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Sparkasse, Praxen und Apotheke rund 150 |
 | **Größter Betrieb** | keiner über rund 100 Beschäftigte; das Gastgewerbe als Ganzes ist der größte Arbeitgeber |
@@ -84,7 +84,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 | Feld | Angabe |
 |---|---|
-| **Arbeitsplätze** | rund **2.400**, davon rund 700 von außen |
+| **Arbeitsplätze** | rund **2.400**, davon rund 700 von außerhalb des Viertels |
 | **Betriebe** | rund **300** Läden, Gasthäuser, Cafés und Werkstätten mit rund 900 Beschäftigten; rund **25** Betriebe im Gewerbe an der Bahn mit rund 300 |
 | **Hotels** | drei Hotels und rund zehn Pensionen mit zusammen rund 250 Beschäftigten |
 | **Weitere** | Verkehrsbetriebe am Bahnhof rund 150 (Themenband Nahverkehr); Praxen, Apotheken, Post und Bank rund 250; Büros rund 250 |
@@ -111,7 +111,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 | Feld | Angabe |
 |---|---|
-| **Arbeitsplätze** | rund **560**, davon rund 350 von außen; gut die Hälfte an den Schulen |
+| **Arbeitsplätze** | rund **560**, davon rund 350 von außerhalb des Viertels; gut die Hälfte an den Schulen |
 | **Betriebe** | rund **30** Läden, Café, Gasthaus und Handwerk mit rund 120 Beschäftigten; der Wiekmarkt mit rund 50; die Gärtnerei Blanchard mit rund 15; rund 15 Werkstätten und Ateliers in den Nebenhäusern |
 | **Besonderheit** | der einzige Supermarkt der Stadt |
 | **Einzelheiten und Adressen** | Viertelband West, Kapitel 9 und 10 |
@@ -157,7 +157,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 | Feld | Angabe |
 |---|---|
-| **Arbeitsplätze** | rund **1.400**, davon rund 850 von außen; fast alle in wenigen großen Häusern |
+| **Arbeitsplätze** | rund **1.400**, davon rund 850 von außerhalb des Viertels; fast alle in wenigen großen Häusern |
 | **Öffentliche Arbeitgeber** | Krankenhaus rund 650 (Themenband Gesundheitsversorgung), Stadtverwaltung rund 280 (Organisationsband Stadtverwaltung), Rettungswache rund 125 (Organisationsband Rettungsdienst), Pflegeheim rund 70, Isla-Hochschule rund 40 |
 | **Kur** | Kurhotel, Kurhaus, Badehaus und Trinkhalle mit rund 120 Beschäftigten |
 | **Kloster** | rund 60 Mönche und rund 30 weltliche Kräfte in Laden, Brauerei, Klosterstube und Gästehaus |
