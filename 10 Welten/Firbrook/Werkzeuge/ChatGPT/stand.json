@@ -2,10 +2,64 @@
   "schema_version": 1,
   "scope": "10 Welten/Firbrook",
   "origin": "ChatGPT",
-  "status": "not_yet_audited",
+  "status": "partially_audited",
   "last_full_audit": null,
-  "last_partial_audit": null,
-  "findings": [],
-  "coverage": [],
-  "note": "Initialisiert am 15.12.2026. Kein Prüflauf durchgeführt. Kein Claude-Prüfstand übernommen."
+  "last_partial_audit": {
+    "date": "2026-12-15",
+    "source_commit": "2e2f92395e440e477acfc6402386731e41b058f2",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Erstpruefung.md"
+  },
+  "findings": [
+    {
+      "id": "FB-CGPT-0001",
+      "category": "Statistik",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L19-L45",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L47-L60"
+      ],
+      "evidence": "Zeile 45 berechnet korrekt 40,3 als gewichteten Schnitt der sechs Mediane, verwendet ihn aber als Vergleich zum Durchschnittsalter von rund 41. Aus Teilgruppenmedianen lässt sich weder der Gesamtmedian noch das arithmetische Mittel bestimmen. Der Altersaufbau bietet eine unabhängige Näherung.",
+      "proposal": "Gewichteten Medianvergleich als statistischen Nachweis streichen; gruppierte Altersverteilung zur Schätzung nutzen. Keine Änderung der Alterswerte erforderlich."
+    },
+    {
+      "id": "FB-CGPT-0002",
+      "category": "Wirtschaft / räumlicher Bezugsrahmen",
+      "severity": "mittel",
+      "status": "unklar",
+      "title": "Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L77-L82",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L196-L198",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L15-L22",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L39-L44"
+      ],
+      "evidence": "700 Einpendler in die Stadt umfassen 300 aus den Ortsgemeinden und 400 von außerhalb des Tals. Später werden alle 700 als Einpendler ins Tal beschrieben. Für die Neustadt stehen 2.600 Arbeitsplätze 'von außen'; das ist plausibel, wenn damit außerhalb des Viertels gemeint ist, aber nicht wenn außerhalb der Stadt gemeint ist.",
+      "proposal": "Bezugsgrenzen explizit trennen. 400 externe Tal-Einpendler und 700 Stadt-Einpendler unterscheiden; Auspendler aus Stadt und Tal separat definieren. Neustadt-Formulierung präzisieren."
+    },
+    {
+      "id": "FB-CGPT-0003",
+      "category": "Geschichte / Quellenpräzision",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Matugenas Witwenstatus zum Gründungszeitpunkt",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L240-L246",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Neelville.md#L19-L20",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Neelville.md#L37-L41"
+      ],
+      "evidence": "Das Geschichtsbuch berichtet Verbannung und ausbleibende Rückkehr Cintugnatos', nicht seinen Tod. Der Ortsband nennt Matugena bei der Gründung um 50 v. Chr. Witwe; im eigenen Geschichtsabschnitt Frau des Verbannten. Kein bewiesener Widerspruch, aber der Tod ist in den geprüften Passagen nicht belegt.",
+      "proposal": "Falls der Witwenstatus bewusst festgelegt wurde, Todesumstand bzw. Zeitpunkt referenzieren; andernfalls neutral 'Frau des verbannten Cintugnatos'."
+    }
+  ],
+  "coverage": [
+    "Rahmenfestlegung und Ausnahmenregister: abgerufen; Regelwerk eingelesen",
+    "Zahlenregister, Gesellschaftsstruktur, Stadtbuch: ausgewählte Bevölkerungs-, Haushalts-, Wirtschafts- und Summenangaben",
+    "Themenband Wirtschaft und Handel, Land-, Alm- und Forstwirtschaft, Nahverkehr, Sehenswürdigkeiten und Tourismus: ausgewählte Zahlen und Querbezüge",
+    "Organisationsband Rettungsdienst: ausgewählte Personal-, Dienst- und Fahrzeugangaben",
+    "Geschichtsbuch und Ortsband Neelville: Gründung, ausgewählte historische Querbezüge",
+    "Sieben Vollprofile: Geburtsdaten und ausgewählte Verwandtschafts-/historische Bezüge"
+  ],
+  "note": "Teilprüfung; keine Vollprüfung, kein mechanischer Lauf, kein Claude-Abgleich."
 }
