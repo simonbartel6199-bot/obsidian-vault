@@ -309,13 +309,13 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 ### Nachrichtenprotokoll
 
-**Nach jedem Kapitel kommen alle Nachrichten, die darin vorkommen, ins Nachrichtenprotokoll**: Datum und Uhrzeit, Absender, Empfänger, Weg, Inhalt in einer Zeile, Kapitel.
+**Nach jedem Kapitel kommen alle Nachrichten, die darin vorkommen, ins [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]]**: Datum und Uhrzeit, Absender, Empfänger, Weg, Inhalt in einer Zeile, Kapitel.
 
 **Das ist kein Archiv, sondern ein Prüfschritt.** Wer eine Nachricht einträgt, muss ihre Uhrzeit hinschreiben, und sieht dabei, ob sie zum Tagesablauf des Absenders passt.
 
 **Nur Nachrichten, die im Text vorkommen.**
 
-**Nachricht und Antwort bleiben über Szenen hinweg gleich.** Eine Nachricht kann in einer Szene abgeschickt und erst Szenen später, in einem anderen Strang, beantwortet werden. Spielt eine spätere Szene im Moment des Empfangs, stehen dort wortgleich dieselbe Nachricht und dieselbe Antwort, mit denselben Uhrzeiten. Maßgeblich ist der Eintrag im Nachrichtenprotokoll.
+**Nachricht und Antwort bleiben über Szenen hinweg gleich.** Eine Nachricht kann in einer Szene abgeschickt und erst Szenen später, in einem anderen Strang, beantwortet werden. Spielt eine spätere Szene im Moment des Empfangs, stehen dort wortgleich dieselbe Nachricht und dieselbe Antwort, mit denselben Uhrzeiten. Maßgeblich ist der Eintrag im [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]].
 
 > **Beispiel:** Simon schreibt Esme „Hey, wie geht's?“, Esme antwortet „Gut, und dir?“. Die nächsten beiden Szenen spielen zur selben Zeit bei Rhiannon und ihrem Bruder. In der vierten Szene liest Esme Simons Nachricht: genau „Hey, wie geht's?“, und sie antwortet genau „Gut, und dir?“, zu derselben Uhrzeit wie in der ersten Szene.
 
@@ -364,7 +364,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 - [ ] Präsens durchgehend, Rückblenden im Präteritum? (8)
 - [ ] Mindestens 300 Wörter je Strang? (11)
 - [ ] Wer nicht da ist, kommt nur mittelbar vor? (12)
-- [ ] Nachrichten, die schon im Nachrichtenprotokoll stehen, wortgleich und mit derselben Uhrzeit übernommen? (16)
+- [ ] Nachrichten, die schon im [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] stehen, wortgleich und mit derselben Uhrzeit übernommen? (16)
 
 ### Einsätze
 
@@ -374,5 +374,5 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 ### Danach
 
 - [ ] Rückspeisungen gesammelt und vorgelegt, nichts ohne OK eingetragen? (16)
-- [ ] Chronik und Nachrichtenprotokoll nachgetragen? (16)
+- [ ] Chronik und [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen? (16)
 - [ ] Prüfliste der Dialogregeln durchgegangen? (17)

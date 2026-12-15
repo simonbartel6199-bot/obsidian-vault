@@ -85,7 +85,7 @@
 
 **Was im eigenen Viertel oder Dorf passiert, weiß man. Was ein Viertel oder ein Dorf weiter passiert, erfährt man über jemanden.** Wer es erzählt hat, muss in der Szene oder davor erkennbar sein.
 
-**Wer was einander geschrieben hat, steht im Nachrichtenprotokoll der Geschichte.**
+**Wer was einander geschrieben hat, steht im [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]].**
 
 ---
 
@@ -184,4 +184,4 @@
 - [ ] Nachrichten wie getippt, in Hochdeutsch, im eigenen Stil? (8)
 - [ ] Funk kursiv eingerückt mit Anrede, Gedanken kursiv in Klammern, Nachrichten als Block mit Absender und Uhrzeit? (9)
 - [ ] Running Gags nur bei denen, die sie tragen; neue im Privaten Netz nachgetragen? (10)
-- [ ] Neues Du, neue Nachrichten und Neues zwischen Figuren im Privaten Netz und im Nachrichtenprotokoll nachgetragen? (3, 5, 10)
+- [ ] Neues Du, neue Nachrichten und Neues zwischen Figuren im Privaten Netz und im [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen? (3, 5, 10)
