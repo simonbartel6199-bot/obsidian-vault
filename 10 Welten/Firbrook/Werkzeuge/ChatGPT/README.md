@@ -48,3 +48,6 @@ Natürliche Sprache genügt zur Moduswahl. Quellen mit Pfad, Abschnitt und mögl
 
 ## Verbindliche Kalenderregel (15.12.2026)
 Mehrere Termine einer Person an einem Tag, auch zeitgleich, sind ausdrücklich kein Prüfbefund. Die Geschichte entscheidet, welche Termine wahrgenommen werden. Kalender sind Möglichkeiten, keine Chronik tatsächlicher Teilnahme. Abweichende Angaben zum selben Termin und tatsächlich erzählte unvereinbare Handlungen bleiben prüfbar. Das Ausnahmenregister bei jeder Prüfung berücksichtigen.
+
+## Verbindlicher Maßstab Natur und Geografie (15.12.2026)
+Firbrook ist geografisch nicht verortet. Koordinaten und Geologie sind Rechen- und Plausibilitätsgrundlagen, keine reale Ortsfestlegung. Kanada und Alpen sind bewusst kombiniert. Flora und Fauna nicht nach realer Verbreitungsregion beanstanden, sondern Höhenlage, Klima, Habitat, Nahrung, Fortpflanzung, Überwinterung und ökologische Zusammenhänge prüfen. Bei Unklarheit Fachquellen recherchieren; Ausnahmenregister immer berücksichtigen. Nebenfiguren erst eigenständig prüfen, sobald entsprechende Profile angelegt sind; übrige Detailgrenzen der Personenprüfung vorerst zurückgestellt.
