@@ -3,7 +3,7 @@
 1 Einheit = 1 m. Hofstelle 110 x 94 m, Norden oben; Nullpunkt oben links an der Nordwestecke des alten Hofs, der Streifen
 mit der Gerätehalle reicht bis y = -14.
 Aufruf: python3 MacPherson_Hof_Lageplan.py  ->  schreibt MacPherson_Hof_Lageplan.svg, MacPherson_Hof_Garten.svg
-und MacPherson_Hof_Weiden.svg (Hofstelle mit den Weiden am Hof, Entwurf)
+und MacPherson_Hof_Weiden.svg (Hofstelle mit den Weiden am Hof)
 (möblierte Gartenzeichnung des Westteils: Obstgarten, Bauerngarten, Sitzplatz, Einfahrt, Wiese mit Linde) neben das Skript.
 Keine Eingabedateien, kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung.
 Palette wie im Stadtplan (Plaene/Stadtplan_Skript.py)."""
@@ -63,8 +63,8 @@ rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, 
 w(f'<rect x="104" y="-14" width="6" height="34" fill="{P["weg"]}"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->')
 w(f'<path d="M104 -14 L110 -14" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->')
 rect(97, 24, 11, 22, P["holz"], "Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten")
-rect(108, 24, 5.5, 22, P["holz"], "Überdachter Auslauf 5,5 x 22 m (121 m²) an der Ostwand, offen zur Weide, Pultdach, Tor auf die Schaf- und Ziegenweide; Stall und Auslauf zusammen 363 m² (Entwurf)", extra='fill-opacity="0.55" stroke-dasharray="1 0.5"')
-rect(47, 58, 40, 20, P["holz"], "Laufstall für die Rinder 40 x 20 m, Futtertisch in der Mitte, nach Süden offen zur Winterweide; Liege- und Futterplatz im Winter, zum Kalben, bei Unwetter und für kranke Tiere (Entwurf)")
+rect(108, 24, 5.5, 22, P["holz"], "Überdachter Auslauf 5,5 x 22 m (121 m²) an der Ostwand, offen zur Weide, Pultdach, Tor auf die Schaf- und Ziegenweide; Stall und Auslauf zusammen 363 m²", extra='fill-opacity="0.55" stroke-dasharray="1 0.5"')
+rect(47, 58, 40, 20, P["holz"], "Laufstall für die Rinder 40 x 20 m, Futtertisch in der Mitte, nach Süden offen zur Winterweide; Liege- und Futterplatz im Winter, zum Kalben, bei Unwetter und für kranke Tiere")
 rect(89, 62, 10, 15, P["bau"], "Mistplatte 10 x 15 m mit Mauer", extra='fill-opacity="0.55"')
 kreis(104.5, 58, 5, P["acker"], "Fermenter der Biogasanlage, Ø 10 m")
 kreis(104.5, 71.5, 5, P["acker"], "Gärrestlager, Ø 10 m, abgedeckt")
@@ -150,7 +150,7 @@ g('</svg>')
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "MacPherson_Hof_Garten.svg"), "w", encoding="utf-8").write("\n".join(G))
 
 
-# ---- Weiden am Hof (Entwurf 15.12.2026): Hofstelle mit der Schaf- und Ziegenweide und der Winterweide der Rinder ----
+# ---- Weiden am Hof (bestätigt 15.12.2026): Hofstelle mit der Schaf- und Ziegenweide und der Winterweide der Rinder ----
 U = []
 def u(s_): U.append(s_)
 def ut(x, y, s_, gr=4, farbe=None, kursiv=False, fett=False):
@@ -164,9 +164,9 @@ ur(X0, Y0, UB, UH, P["hgruen"], "Weiden und Wiesen des Hofs", sw=0)
 u(f'<path d="M-30 {Y0} L-6 30 L0 39" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg -->')
 u(f'<path d="M-8 -18 L112 -18" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite -->')
 # Weiden
-ur(110, -16, 104, 96, P["gruen"], "Schaf- und Ziegenweide 104 x 96 m, rund 1,0 ha, Knotengitterzaun, direkt am Stall (Entwurf)", sw=0.8, extra='fill-opacity="0.45" stroke-dasharray="4 2"')
-ur(-60, 80, 200, 250, P["gruen"], "Winterweide der Rinder 200 x 250 m, 5,0 ha, Elektrozaun, am offenen Laufstall; Hecke an der Westseite als Windschutz (Entwurf, Größe offen)", sw=0.8, extra='fill-opacity="0.3" stroke-dasharray="4 2"')
-u(f'<path d="M-60 82 L-60 328" fill="none" stroke="{P["gruen"]}" stroke-width="5" stroke-linecap="round"/><!-- Hecke als Windschutz an der Westseite der Winterweide (Entwurf) -->')
+ur(110, -16, 104, 96, P["gruen"], "Schaf- und Ziegenweide 104 x 96 m, rund 1,0 ha, Knotengitterzaun, direkt am Stall", sw=0.8, extra='fill-opacity="0.45" stroke-dasharray="4 2"')
+ur(-60, 80, 200, 250, P["gruen"], "Winterweide der Rinder 200 x 250 m, 5,0 ha, Elektrozaun, am offenen Laufstall; Hecke an der Westseite als Windschutz", sw=0.8, extra='fill-opacity="0.3" stroke-dasharray="4 2"')
+u(f'<path d="M-60 82 L-60 328" fill="none" stroke="{P["gruen"]}" stroke-width="5" stroke-linecap="round"/><!-- Hecke als Windschutz an der Westseite der Winterweide -->')
 # Hofstelle vereinfacht
 ur(0, -14, 110, 94, P["papier"], "Hofstelle 110 x 94 m (Einzelheiten im Lageplan)", sw=0.6, extra='stroke-dasharray="2 1"')
 for x, y, b, h, k in ((48, -14, 56, 9, "Gerätehalle"), (48, 3, 30, 18, "Scheune"), (80, 4, 24, 15, "Maschinenhalle"),
@@ -177,7 +177,7 @@ ur(108, 24, 5.5, 22, P["holz"], "überdachter Auslauf", sw=0.3, extra='fill-opac
 u(f'<path d="M47 78 L87 78" stroke="{P["papier"]}" stroke-width="1.2"/><!-- offene Südseite des Laufstalls zur Winterweide -->')
 # Beschriftung
 ut(162, 30, "Schaf- und Ziegenweide", 5); ut(162, 37, "rund 1 ha", 4, P["schrift2"])
-ut(40, 200, "Winterweide der Rinder", 6); ut(40, 208, "rund 5 ha (offen)", 4.5, P["schrift2"])
+ut(40, 200, "Winterweide der Rinder", 6); ut(40, 208, "rund 5 ha", 4.5, P["schrift2"])
 ut(-70, 210, "Hecke", 4, P["schrift2"], kursiv=True)
 ut(55, 35, "Hofstelle", 5)
 u(f'<rect x="150" y="{Y0 + UH - 30}" width="50" height="2" fill="{P["kontur"]}"/><!-- Maßstab 50 m -->'); ut(175, Y0 + UH - 33, "50 m", 4)
