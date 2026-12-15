@@ -6,8 +6,8 @@
   "last_full_audit": null,
   "last_partial_audit": {
     "date": "2026-12-15",
-    "source_commit": "fdc598a26fe9d9863b8793f08d6a0980301f88fe",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Personenpruefung.md"
+    "source_commit": "0f867baca44a774666a1c110c4aaf4d43e3c8042",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-15-Geografie-Natur.md"
   },
   "findings": [
     {
@@ -459,6 +459,112 @@
       ],
       "evidence": "Vollprofil nennt Muttertag, Adventssonntage und vor Ostern zusätzlich; Kalender nur Sonntag vor Feiertag. Muttertag und Advent sind nicht generell Feiertagsvorabende.",
       "proposal": "Zusätzliche Regeln aufnehmen; Kindergottesdienst nicht aus Kalender löschen."
+    },
+    {
+      "id": "FB-CGPT-0032",
+      "category": "Natur / Lebensraum",
+      "status": "unklar",
+      "severity": "mittel",
+      "title": "Schneefuchs: Nahrung und Bauplätze in der Hochlage",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L219-L219",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L243-L243"
+      ],
+      "evidence": "Fels und Eis sind als alleinige Habitatangabe zu eng. Alpine Tundra ist real belegt; Nahrung und geeignete Bauplätze müssen vorhanden sein. Keine Beanstandung der geografischen Herkunft.",
+      "proposal": "Alpine Matten, Geröll und Gletschervorfeld mit Kleinsäugern, Aas und grabfähigen Böden ergänzen.",
+      "external_sources": [
+        "https://npolar.no/en/species/arctic-fox/",
+        "https://nsojournals.onlinelibrary.wiley.com/doi/10.2981/wlb.2002.032"
+      ]
+    },
+    {
+      "id": "FB-CGPT-0033",
+      "category": "Natur / Lebensraum",
+      "status": "unklar",
+      "severity": "gering",
+      "title": "Winterliche Nahrungsflächen der Schneehühner",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L215-L219",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L251-L251"
+      ],
+      "evidence": "Wechten als Schutz sind möglich, aber allein keine winterliche Nahrungsgrundlage. Weißschwanz-Schneehühner nutzen windfreigelegte Vegetation und Weiden, bei hartem Winter teils niedrigere Lagen.",
+      "proposal": "Winterhabitat um windoffene Matten und Zwergweiden ergänzen.",
+      "external_sources": [
+        "https://www.allaboutbirds.org/guide/White-tailed_Ptarmigan/lifehistory"
+      ]
+    },
+    {
+      "id": "FB-CGPT-0034",
+      "category": "Natur / Zonierung",
+      "status": "unklar",
+      "severity": "gering",
+      "title": "Großwild ausschließlich im Gebirge",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L147-L147",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L189-L189",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L210-L213",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L227-L239"
+      ],
+      "evidence": "Wapiti und Schwarzbären nutzen natürlicherweise auch tiefere Talbereiche; die Gebirgszone enthält hier Hangfuß bis 818 m und bietet deshalb durchaus Winterhabitat. Absolutes Ausschließen von Talbesuchen ist ökologisch unnötig, aber nicht nachweislich unvereinbar mit der fiktiven Verteilung.",
+      "proposal": "Gebirge als Hauptlebensraum, gelegentliche Talbesuche zulassen; keine Arten entfernen.",
+      "external_sources": [
+        "https://parks.canada.ca/pn-np/ab/banff/nature/faune-wildlife/mammal/carnivores/~/link.aspx?_id=9EAC1D9600084ED0B983F5E9FBADBD88&_z=z"
+      ]
+    },
+    {
+      "id": "FB-CGPT-0035",
+      "category": "Verkehr / Kapazität",
+      "status": "bestätigt",
+      "severity": "mittel",
+      "title": "Seilbahnleistung rechnerisch nicht aus Takt ableitbar",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L278-L287"
+      ],
+      "evidence": "60 Personen je Kabine bei 10-Minuten-Takt ergeben 360 Personen je Stunde und Richtung, nicht 300. 300 wäre bei 12 Minuten oder 50 effektiv beförderten Personen möglich.",
+      "proposal": "Nennleistung und praktische Leistung unterscheiden oder Takt/Kapazität angleichen.",
+      "external_sources": []
+    },
+    {
+      "id": "FB-CGPT-0036",
+      "category": "Verkehr / Takt",
+      "status": "bestätigt",
+      "severity": "gering",
+      "title": "Glenhaven: pauschaler Zehnminutentakt",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Glenhaven.md#L131-L136",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L102-L109"
+      ],
+      "evidence": "Ortsband nennt alle 10 Minuten wie alle Linien; Nahverkehrsband nennt abends und sonntags 15 Minuten und Wochenendnacht stündlich.",
+      "proposal": "Als Tagesgrundtakt Mo–Sa formulieren; übrige Zeiten per Verweis.",
+      "external_sources": []
+    },
+    {
+      "id": "FB-CGPT-0037",
+      "category": "Natur / Redaktion",
+      "status": "unklar",
+      "severity": "gering",
+      "title": "Erster Schnee im November vs September",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Stadtbuch.md#L400-L408",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L64-L69"
+      ],
+      "evidence": "Stadtbuch schildert ersten Schnee auf Gipfeln nach Martinsfeuer; Klimaband nennt Hochlagenschnee ab September. Einzelnes ungewöhnliches Jahr oder erster sichtbarer dauerhafter Schnee möglich.",
+      "proposal": "Saisonbeschreibung präzisieren, falls typisches Jahr gemeint.",
+      "external_sources": []
+    },
+    {
+      "id": "FB-CGPT-0038",
+      "category": "Natur / Flächenklassen",
+      "status": "unklar",
+      "severity": "gering",
+      "title": "Oberflächenbeschreibung lässt Bergwald im Tal aus",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L111-L119",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Natur-und-Klimaband.md#L454-L480"
+      ],
+      "evidence": "Kapitel 2.1 nennt ca. 16 km² Talwald/Gehölze; Messbilanz zählt zusätzlich 1,3 km² Bergwald im Tal. 17 km² Wald insgesamt sind im Zahlenabschnitt korrekt. Beschreibung kann gerundet bzw. zusammengefasst sein.",
+      "proposal": "Zusätzlichen Bergwaldanteil nennen oder Überschrift als vereinfachte Flächenübersicht kennzeichnen.",
+      "external_sources": []
     }
   ],
   "coverage": [
@@ -492,7 +598,12 @@
     "Sieben Kleiderschrankdokumente: 17 Tattoo-Motive und Körperseiten abgeglichen; Stilbeschreibungen gesichtet",
     "Neun örtliche Netze: direkte Namensfundstellen; Personenbücher, Feuerwehr, Rettungsdienst, Gesundheit, Bildung, Landwirtschaft, Motorsport und Handball: ausgewählte Gegenstellen",
     "Projektblatt und Dialogregeln: ausgewählte Sprachmerkmale; Ausnahmenregister berücksichtigt",
-    "Externe Herstellerstichproben: Volvo EX30 P8, Dethleffs T46, Toyota Yaris GR Sport, Sunlight IBEX; keine vollständige Fahrzeugdatenprüfung"
+    "Externe Herstellerstichproben: Volvo EX30 P8, Dethleffs T46, Toyota Yaris GR Sport, Sunlight IBEX; keine vollständige Fahrzeugdatenprüfung",
+    "Rahmenfestlegung und Ausnahmenregister abgerufen; einschlägige Karten- und Namensausnahmen beachtet",
+    "Natur-und-Klimaband: Klima, Hauptlebensräume, Großwild, Höhen- und Flächenbilanz, Wasser, Schutzgebiete, Lawinenmodell; ausgewählte Detailangaben",
+    "Stadtbuch, Zahlenregister, Ortsnamenregister, drei Ortsbände, Infrastruktur, Nahverkehr, Landwirtschaft und Gebäudeführer: ausgewählte räumliche Gegenstellen",
+    "Stadtplan-Skript: Kopf, Raster, Grundgelände und Gipfelmodell gelesen; nicht ausgeführt, keine unabhängige Nachmessung",
+    "Externe Fachrecherche: Parks Canada, USDA, Norwegian Polar Institute, kanadische Amphibienquellen, Cornell, USNO; ausgewählte Arten und physikalische Grundlagen"
   ],
-  "note": "Personenprüfung ergänzt; Kalenderüberschneidungen kein Befund; keine Vollprüfung."
+  "note": "Geografie/Natur: Teilprüfung; keine unabhängige Kartenmessung. Personen-Nebenprofile zurückgestellt."
 }
