@@ -201,7 +201,7 @@ Feuerwehr, Rettungsdienst, Polizei, Verwaltung, Kirche, Schule, Krankenhaus und 
 
 ## 5 · Öffentliche Medien
 
-**Öffentliches Wissen ist, was in den Medien der Welt lief.** Was im eigenen Ort passiert, weiß man; was im Nachbarort passiert, erfährt man über jemanden ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]). Die Medien selbst beschreibt der [[Themenband_Kultur_und_Medien|Themenband Kultur und Medien]], Teil II.
+**Öffentliches Wissen ist, was in den Medien der Welt lief.** Was im eigenen Viertel oder Dorf passiert, weiß man; was ein Viertel oder ein Dorf weiter passiert, erfährt man über jemanden ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]). Die Medien selbst beschreibt der [[Themenband_Kultur_und_Medien|Themenband Kultur und Medien]], Teil II.
 
 ### 5.1 · Die Medien des Tals
 
