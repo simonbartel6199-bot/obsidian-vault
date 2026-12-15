@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundrisse der Wirtschaftsgebäude auf dem MacPherson-Hof, leer und eingerichtet (bestätigt 15.12.2026).
+"""Grundrisse der Wirtschaftsgebäude auf dem MacPherson-Hof, leer und eingerichtet (bestätigt 15.12.2026; Gerätehalle 10,5 m tief und Maschinenhalle mit vier Toren als Entwurf).
 
 1 Einheit = 1 m, Norden oben. Außenmaße wie im Lageplan (MacPherson_Hof_Lageplan.py).
 Koordinaten je Gebäude ab der Innenkante Nordwest (x nach Osten, y nach Süden).
@@ -28,7 +28,7 @@ P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1e
 
 # Gebäude: lichte Innenmaße, Wandstärke und Baustoff, Lage der Geschosse auf dem Blatt
 GEBAEUDE = {
-    "Gerätehalle":     dict(ib=55.6, ih=8.8,  wand=0.2, stoff="holzwand", offen="S", geschosse={"Erdgeschoss": (0, 0)}),
+    "Gerätehalle":     dict(ib=55.6, ih=10.3,  wand=0.2, stoff="holzwand", offen="S", geschosse={"Erdgeschoss": (0, 0)}),
     "Scheune":         dict(ib=29.0, ih=17.0, wand=0.5, stoff="stein",    geschosse={"Erdgeschoss": (0, 14), "Heuboden": (32, 14)}),
     "Maschinenhalle":  dict(ib=23.6, ih=14.6, wand=0.2, stoff="holzwand", geschosse={"Erdgeschoss": (64, 14)}),
     "Laufstall":       dict(ib=39.6, ih=19.6, wand=0.2, stoff="holzwand", offen="S", geschosse={"Erdgeschoss": (0, 37)}),
@@ -51,19 +51,19 @@ def feld(i, name, geraete):
     x0 = i * FELD; e = []; x = x0 + 0.3
     for n, b, h, art in geraete:
         e.append((n, round(x, 2), 0.3, b, h, art)); x += b + 0.4
-    return R("Gerätehalle", "Erdgeschoss", name, round(x0, 2), 0, round(FELD, 2), 8.8, tore=[("S", 0.4, "außen", round(FELD - 0.8, 2))], einr=e)
+    return R("Gerätehalle", "Erdgeschoss", name, round(x0, 2), 0, round(FELD, 2), 10.3, tore=[("S", 0.4, "außen", round(FELD - 0.8, 2))], einr=e)
 
 RAEUME = [
     # ---- Gerätehalle 56 x 9 m: neun offene Felder zwischen Holzstützen, nach Süden offen ----
-    feld(0, "Feld 1 · Mähwerke", [("Frontmähwerk Pöttinger Novacat Alpha Motion", 3.1, 2.0, "modern"), ("Heckmähwerk Pöttinger Novadisc", 2.0, 4.8, "modern")]),
-    feld(1, "Feld 2 · Zetter", [("Kreiselzetter Pöttinger HIT V Alpin", 2.6, 3.5, "modern"), ("Kreiselzetter Pöttinger HIT", 2.6, 3.5, "modern")]),
-    feld(2, "Feld 3 · Schwader", [("Einkreiselschwader Pöttinger TOP", 2.4, 4.5, "modern"), ("Zweikreiselschwader Pöttinger TOP V C", 2.9, 7.5, "modern")]),
-    feld(3, "Feld 4 · Ladewagen", [("Ladewagen Pöttinger Boss 2000 Alpin", 2.3, 6.5, "modern"), ("Ladewagen Pöttinger Boss 5000", 2.5, 7.8, "modern")]),
-    feld(4, "Feld 5 · Miststreuer", [("Miststreuer 10 t", 2.5, 7.5, "modern"), ("Winterdienststreuer", 2.0, 1.5, "modern")]),
-    feld(5, "Feld 6 · Fass und Kipper", [("Fassanhänger", 2.5, 6.5, "modern"), ("Kipper Conow", 2.5, 6.0, "modern")]),
-    feld(6, "Feld 7 · Vieh und Ballen", [("Viehanhänger", 2.3, 5.5, "modern"), ("Ballentransportwagen", 2.5, 8.0, "modern")]),
-    feld(7, "Feld 8 · Bodengeräte", [("Grünlandegge", 3.0, 2.2, "modern"), ("Wiesenwalze", 2.4, 1.8, "modern")]),
-    R("Gerätehalle", "Erdgeschoss", "Feld 9 · Kleingerät", round(8 * FELD, 2), 0, round(FELD, 2), 8.8,
+    feld(0, "Feld 1 · Mähwerke", [("Frontmähwerk Pöttinger Novacat 261 Alpha Motion", 2.57, 1.8, "modern"), ("Heckmähwerk Pöttinger Novadisc 302, hochgeklappt", 1.8, 3.2, "modern")]),
+    feld(1, "Feld 2 · Zetter", [("Kreiselzetter Pöttinger HIT V 4240 Alpin", 2.45, 1.8, "modern"), ("Kreiselzetter Pöttinger HIT 4.47", 2.5, 1.9, "modern")]),
+    feld(2, "Feld 3 · Schwader", [("Einkreiselschwader Pöttinger TOP 342", 1.95, 3.5, "modern"), ("Zweikreiselschwader Pöttinger TOP V 6520 C", 2.91, 3.65, "modern")]),
+    feld(3, "Feld 4 · Ladewagen", [("Ladewagen Pöttinger Boss 2140 LP Alpin", 2.47, 6.13, "modern"), ("Ladewagen Pöttinger Boss 5290 DB", 2.53, 9.54, "modern")]),
+    feld(4, "Feld 5 · Miststreuer", [("Miststreuer 10 t, Tandemachse", 2.46, 8.43, "modern"), ("Winterdienststreuer Amazone IceTiger 1.600 l", 2.0, 1.5, "modern")]),
+    feld(5, "Feld 6 · Fass und Kipper", [("Fassanhänger 10.000 l", 2.55, 7.0, "modern"), ("Dreiseitenkipper Conow HW80, 16 t", 2.55, 7.1, "modern")]),
+    feld(6, "Feld 7 · Vieh und Ballen", [("Viehanhänger Cynkomet T-677", 2.42, 5.74, "modern"), ("Ballentransportwagen, 22 Ballen", 2.44, 8.14, "modern")]),
+    feld(7, "Feld 8 · Bodengeräte", [("Grünlandegge 4 m, eingeklappt", 1.75, 2.2, "modern"), ("Wiesenwalze 3 m", 3.2, 1.8, "modern")]),
+    R("Gerätehalle", "Erdgeschoss", "Feld 9 · Kleingerät", round(8 * FELD, 2), 0, round(FELD, 2), 10.3,
       tore=[("S", 0.4, "außen", round(FELD - 0.8, 2))],
       einr=[("Striegel", round(8 * FELD + 0.3, 2), 0.3, 3.0, 1.8, "modern"),
             ("Regal mit Schaufeln und Ballengabeln für die Lader", round(8 * FELD + 0.3, 2), 2.5, 0.6, 5.5, "holz"),
@@ -96,13 +96,14 @@ RAEUME = [
     # ---- Maschinenhalle 24 x 15 m, Holz auf Feldsteinsockel, drei Tore nach Süden zum Fahrweg ----
     R("Maschinenhalle", "Erdgeschoss", "Halle", 0, 0, 23.6, 14.6,
       fenster=[("N", 3.0, 2.0), ("N", 11.0, 2.0), ("N", 19.0, 2.0)],
-      tore=[("S", 1.4, "außen", 5.0), ("S", 9.3, "außen", 5.0), ("S", 17.2, "außen", 5.0), ("O", 1.0, "außen", 1.0)],
-      # jedes Fahrzeug steht in der Gasse seines Tors (Tore 5 m breit, 4,2 m hoch)
-      einr=[("Fendt Favorit 515 C", 1.5, 1.0, 2.44, 4.48, "fahrzeug"), ("Fendt Farmer 308", 4.2, 1.0, 2.14, 4.04, "fahrzeug"),
-            ("MB-Trac 1100", 8.3, 1.0, 2.4, 4.6, "fahrzeug"), ("Fendt Farmer 5 S", 11.6, 1.0, 1.98, 3.82, "fahrzeug"),
-            ("Iveco Daily 72C mit Koffer", 17.3, 0.6, 2.55, 8.2, "fahrzeug"), ("Radlader Kramer 5065e", 20.2, 0.6, 1.9, 5.0, "fahrzeug"),
-            ("Hoflader Thaler 3448 T-5A", 20.5, 6.2, 1.15, 4.1, "fahrzeug"), ("Ladestation für den Kramer", 22.3, 0.4, 1.2, 0.5, "modern"),
-            ("Schmierstelle und Ölfässer", 6.7, 0.3, 1.4, 0.8, "modern")]),
+      tore=[("S", 0.72, "außen", 5.0), ("S", 6.44, "außen", 5.0), ("S", 12.16, "außen", 5.0), ("S", 17.88, "außen", 5.0), ("O", 1.0, "außen", 1.0)],
+      # vier Tore von 5 m, jedes Fahrzeug steht in der Gasse seines Tors; Maße aus den Datenblättern (Iveco und Thaler überschlagen)
+      einr=[("Fendt Favorit 515 C", 2.0, 1.0, 2.44, 4.48, "fahrzeug"),
+            ("MB-Trac 1100", 7.82, 1.0, 2.24, 4.48, "fahrzeug"),
+            ("Fendt Farmer 308", 12.4, 1.0, 2.14, 4.04, "fahrzeug"), ("Fendt Farmer 5 S", 14.94, 1.0, 1.98, 3.82, "fahrzeug"),
+            ("Iveco Daily 72C21 mit Koffer", 18.0, 0.6, 2.55, 8.3, "fahrzeug"), ("Radlader Kramer 5065e", 21.0, 0.6, 1.6, 5.11, "fahrzeug"),
+            ("Hoflader Thaler 3448 T-5A", 21.0, 6.2, 1.15, 4.1, "fahrzeug"), ("Ladestation für den Kramer", 22.7, 0.05, 0.8, 0.5, "modern"),
+            ("Schmierstelle und Ölfässer", 5.2, 0.3, 1.4, 0.8, "modern")]),
 
     # ---- Laufstall 40 x 20 m, Holz; Futtertisch längs, Südseite offen zur Winterweide ----
     R("Laufstall", "Erdgeschoss", "Abkalbebucht 1", 0, 0, 6, 6, fenster=[("N", 2.0, 2.0)], tore=[("S", 2.5, "Futtertisch", 1.2)],

@@ -32,9 +32,9 @@ w(f'<path d="M-10 {-RAND - NORD} L-6 30 L0 39" fill="none" stroke="{P["weg"]}" s
 # Hofstelle
 rect(0, -NORD, BW, BH + NORD, P["papier"], "Hofstelle 110 x 94 m, rund 1,0 ha", sw=0.6, extra='stroke-dasharray="2 1"')
 w(f'<path d="M-8 -18 L{BW + 2} -18" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden -->')
-rect(48, -14, 56, 9, P["holz"], "Gerätehalle 56 x 9 m, Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte")
-w(f'<rect x="48" y="-5" width="56" height="8" fill="{P["weg"]}"/><!-- Fahrweg vor der Gerätehalle, 8 m, gepflastert, bis zur Durchfahrt -->')
-w(f'<path d="M48 -5 L104 -5" stroke="{P["papier"]}" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Südseite der Gerätehalle -->')
+rect(48, -14, 56, 10.5, P["holz"], "Gerätehalle 56 x 10,5 m (Entwurf), Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte")
+w(f'<rect x="48" y="-3.5" width="56" height="6.5" fill="{P["weg"]}"/><!-- Fahrweg vor der Gerätehalle, 6,5 m (Entwurf), gepflastert, bis zur Durchfahrt -->')
+w(f'<path d="M48 -3.5 L104 -3.5" stroke="{P["papier"]}" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Südseite der Gerätehalle -->')
 rect(0, -NORD, 45, NORD, P["gruen"], "Wiese im Nordstreifen", sw=0.1, extra='fill-opacity="0.25"')
 # Westteil an der Einfahrt: Wohnen, Laden, Obstgarten
 rect(0, 0, 45, 33, P["gruen"], "Obstgarten mit Bauerngarten 45 x 33 m, hinter den beiden Wohnhäusern", sw=0.2, extra='fill-opacity="0.55"')
@@ -59,7 +59,7 @@ for x, y, b, h, k in ((47, 19, 63, 5, "Fahrweg vor Scheune und Maschinenhalle, 5
                       (96, 55, 3, 7, "Zufahrt zu Fermenter und Mistplatte")):
     w(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" fill="{P["weg"]}"/><!-- {k}, Natursteinpflaster -->')
 rect(48, 3, 30, 18, P["stein"], "Scheune 30 x 18 m, Feldstein, Heuboden und Werkstattecke")
-rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, drei Tore zum Hof")
+rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, vier Tore zum Hof (Entwurf)")
 w(f'<rect x="104" y="-14" width="6" height="34" fill="{P["weg"]}"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->')
 w(f'<path d="M104 -14 L110 -14" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->')
 rect(97, 24, 11, 22, P["holz"], "Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten")
@@ -73,7 +73,7 @@ rect(89, 50, 8, 5, P["stein"], "BHKW-Häuschen der Biogasanlage 8 x 5 m, Nahwär
 for x, y, s in ((63, 12.5, "Scheune"), (92, 12, "Maschinenhalle"), (33, 27, "Wohnhaus"), 
                 (33.5, 50, "Hofladen"), (33.5, 53, "Käserei"), (13, 54, "Parkplatz"), (67, 68.5, "Laufstall Rinder"),
                 (102.5, 34, "Schafe"), (102.5, 37, "Ziegen"), (94, 70, "Mist"), (67, 41, "Hofplatz"),
-                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 73, "Wiese mit Linde"), (9, 62, "Carport"), (76, -9, "Gerätehalle"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
+                (22, 10, "Obstgarten"), (18.25, 27.3, "Gas"), (22, 73, "Wiese mit Linde"), (9, 62, "Carport"), (76, -8, "Gerätehalle"), (93, 53.3, "BHKW"), (20, 39.8, "Einfahrt")):
     txt(x, y, s)
 for x, y, s in ((104.5, 58.6, "Fermenter"), (104.5, 72.1, "Gärrest"), (10, 27.6, "Wohnhaus 2")):
     txt(x, y, s, 1.7)
@@ -169,7 +169,7 @@ ur(-60, 80, 200, 250, P["gruen"], "Winterweide der Rinder 200 x 250 m, 5,0 ha, E
 u(f'<path d="M-60 82 L-60 328" fill="none" stroke="{P["gruen"]}" stroke-width="5" stroke-linecap="round"/><!-- Hecke als Windschutz an der Westseite der Winterweide -->')
 # Hofstelle vereinfacht
 ur(0, -14, 110, 94, P["papier"], "Hofstelle 110 x 94 m (Einzelheiten im Lageplan)", sw=0.6, extra='stroke-dasharray="2 1"')
-for x, y, b, h, k in ((48, -14, 56, 9, "Gerätehalle"), (48, 3, 30, 18, "Scheune"), (80, 4, 24, 15, "Maschinenhalle"),
+for x, y, b, h, k in ((48, -14, 56, 10.5, "Gerätehalle"), (48, 3, 30, 18, "Scheune"), (80, 4, 24, 15, "Maschinenhalle"),
                       (25, 21, 16, 11, "Wohnhaus"), (5, 23, 10, 8, "Wohnhaus 2"), (26, 45, 15, 11, "Hofladen"),
                       (97, 24, 11, 22, "Stall für Schafe und Ziegen"), (47, 58, 40, 20, "Laufstall")):
     ur(x, y, b, h, P["holz"] if k not in ("Wohnhaus", "Wohnhaus 2", "Hofladen", "Scheune") else P["stein"], k, sw=0.4)

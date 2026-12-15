@@ -6,7 +6,7 @@
 <rect x="-60" y="80" width="200" height="250" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.8" fill-opacity="0.3" stroke-dasharray="4 2"/><!-- Winterweide der Rinder 200 x 250 m, 5,0 ha, Elektrozaun, am offenen Laufstall; Hecke an der Westseite als Windschutz -->
 <path d="M-60 82 L-60 328" fill="none" stroke="#5f8a4a" stroke-width="5" stroke-linecap="round"/><!-- Hecke als Windschutz an der Westseite der Winterweide -->
 <rect x="0" y="-14" width="110" height="94" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6" stroke-dasharray="2 1"/><!-- Hofstelle 110 x 94 m (Einzelheiten im Lageplan) -->
-<rect x="48" y="-14" width="56" height="9" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle -->
+<rect x="48" y="-14" width="56" height="10.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle -->
 <rect x="48" y="3" width="30" height="18" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Scheune -->
 <rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle -->
 <rect x="25" y="21" width="16" height="11" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Wohnhaus -->
