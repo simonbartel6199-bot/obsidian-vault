@@ -3,8 +3,8 @@
 <path d="M-10 -28 L-6 30 L0 39" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- MacPherson-Hofweg, Feldweg 4 m, rund 1,8 km nach Nordwesten -->
 <rect x="0" y="-14" width="110" height="94" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6" stroke-dasharray="2 1"/><!-- Hofstelle 110 x 94 m, rund 1,0 ha -->
 <path d="M-8 -18 L112 -18" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden -->
-<rect x="48" y="-14" width="56" height="10.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle 56 x 10,5 m (Entwurf), Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte -->
-<rect x="48" y="-3.5" width="56" height="6.5" fill="#cbbfa2"/><!-- Fahrweg vor der Gerätehalle, 6,5 m (Entwurf), gepflastert, bis zur Durchfahrt -->
+<rect x="48" y="-14" width="56" height="10.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Gerätehalle 56 x 10,5 m, Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte -->
+<rect x="48" y="-3.5" width="56" height="6.5" fill="#cbbfa2"/><!-- Fahrweg vor der Gerätehalle, 6,5 m, gepflastert, bis zur Durchfahrt -->
 <path d="M48 -3.5 L104 -3.5" stroke="#f4f1ea" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Südseite der Gerätehalle -->
 <rect x="0" y="-14" width="45" height="14" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.25"/><!-- Wiese im Nordstreifen -->
 <rect x="0" y="0" width="45" height="33" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.2" fill-opacity="0.55"/><!-- Obstgarten mit Bauerngarten 45 x 33 m, hinter den beiden Wohnhäusern -->
@@ -31,7 +31,7 @@
 <rect x="47" y="55" width="50" height="3" fill="#cbbfa2"/><!-- Vorplatz am Laufstall, 3 m, an die Tore des Futtertischs, Natursteinpflaster -->
 <rect x="96" y="55" width="3" height="7" fill="#cbbfa2"/><!-- Zufahrt zu Fermenter und Mistplatte, Natursteinpflaster -->
 <rect x="48" y="3" width="30" height="18" fill="#e8e4da" stroke="#2a2622" stroke-width="0.4" /><!-- Scheune 30 x 18 m, Feldstein, Heuboden und Werkstattecke -->
-<rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle 24 x 15 m, Holz auf Steinsockel, vier Tore zum Hof (Entwurf) -->
+<rect x="80" y="4" width="24" height="15" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Maschinenhalle 24 x 15 m, Holz auf Steinsockel, vier Tore zum Hof -->
 <rect x="104" y="-14" width="6" height="34" fill="#cbbfa2"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->
 <path d="M104 -14 L110 -14" stroke="#2a2622" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->
 <rect x="97" y="24" width="11" height="22" fill="#a8845a" stroke="#2a2622" stroke-width="0.4" /><!-- Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten -->

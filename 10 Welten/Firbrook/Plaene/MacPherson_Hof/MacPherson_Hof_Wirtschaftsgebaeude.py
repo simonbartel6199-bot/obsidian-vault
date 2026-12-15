@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundrisse der Wirtschaftsgebäude auf dem MacPherson-Hof, leer und eingerichtet (bestätigt 15.12.2026; Gerätehalle 10,5 m tief, Maschinenhalle mit vier Toren und Fendt 826 Vario als Entwurf).
+"""Grundrisse der Wirtschaftsgebäude auf dem MacPherson-Hof, leer und eingerichtet (bestätigt 15.12.2026).
 
 1 Einheit = 1 m, Norden oben. Außenmaße wie im Lageplan (MacPherson_Hof_Lageplan.py).
 Koordinaten je Gebäude ab der Innenkante Nordwest (x nach Osten, y nach Süden).

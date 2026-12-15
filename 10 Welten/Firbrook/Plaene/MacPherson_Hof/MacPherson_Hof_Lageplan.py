@@ -32,8 +32,8 @@ w(f'<path d="M-10 {-RAND - NORD} L-6 30 L0 39" fill="none" stroke="{P["weg"]}" s
 # Hofstelle
 rect(0, -NORD, BW, BH + NORD, P["papier"], "Hofstelle 110 x 94 m, rund 1,0 ha", sw=0.6, extra='stroke-dasharray="2 1"')
 w(f'<path d="M-8 -18 L{BW + 2} -18" fill="none" stroke="{P["weg"]}" stroke-width="4" stroke-linecap="round"/><!-- Feldweg an der Nordseite, 4 m, vom Hofweg zur Gerätehalle und auf die Weiden -->')
-rect(48, -14, 56, 10.5, P["holz"], "Gerätehalle 56 x 10,5 m (Entwurf), Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte")
-w(f'<rect x="48" y="-3.5" width="56" height="6.5" fill="{P["weg"]}"/><!-- Fahrweg vor der Gerätehalle, 6,5 m (Entwurf), gepflastert, bis zur Durchfahrt -->')
+rect(48, -14, 56, 10.5, P["holz"], "Gerätehalle 56 x 10,5 m, Holz auf Feldsteinsockel, nach Süden offen zum Fahrweg vor der Halle, für Anhänger und Geräte")
+w(f'<rect x="48" y="-3.5" width="56" height="6.5" fill="{P["weg"]}"/><!-- Fahrweg vor der Gerätehalle, 6,5 m, gepflastert, bis zur Durchfahrt -->')
 w(f'<path d="M48 -3.5 L104 -3.5" stroke="{P["papier"]}" stroke-width="0.6" stroke-dasharray="3 1"/><!-- offene Südseite der Gerätehalle -->')
 rect(0, -NORD, 45, NORD, P["gruen"], "Wiese im Nordstreifen", sw=0.1, extra='fill-opacity="0.25"')
 # Westteil an der Einfahrt: Wohnen, Laden, Obstgarten
@@ -59,7 +59,7 @@ for x, y, b, h, k in ((47, 19, 63, 5, "Fahrweg vor Scheune und Maschinenhalle, 5
                       (96, 55, 3, 7, "Zufahrt zu Fermenter und Mistplatte")):
     w(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" fill="{P["weg"]}"/><!-- {k}, Natursteinpflaster -->')
 rect(48, 3, 30, 18, P["stein"], "Scheune 30 x 18 m, Feldstein, Heuboden und Werkstattecke")
-rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, vier Tore zum Hof (Entwurf)")
+rect(80, 4, 24, 15, P["holz"], "Maschinenhalle 24 x 15 m, Holz auf Steinsockel, vier Tore zum Hof")
 w(f'<rect x="104" y="-14" width="6" height="34" fill="{P["weg"]}"/><!-- Durchfahrt an der Ostseite, 6 m, gepflastert, von der Gerätehalle zum Fahrweg vor den Hallen und auf den Hofplatz -->')
 w(f'<path d="M104 -14 L110 -14" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- Tor im Norden zum Feldweg -->')
 rect(97, 24, 11, 22, P["holz"], "Stall für Schafe und Ziegen 11 x 22 m, mit Auslauf nach Osten")
