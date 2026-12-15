@@ -51,6 +51,8 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
   - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
   - [[Buch_der_kleinen_Vereine#Angelverein Firwater]]
+- [[Dialogregeln_Firbrook]]
+  - [[Dialogregeln_Firbrook#5 · Wer was wissen kann]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
   - [[Gebaeudefuehrer#ST-28 · Kirche · C]]

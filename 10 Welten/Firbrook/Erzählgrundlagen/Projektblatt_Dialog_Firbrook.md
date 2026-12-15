@@ -2,11 +2,11 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Regeln: Dialogregeln · die Stimme der einzelnen Figur: Vollprofile, Kasten am Ende von Kapitel XV · Sprachen und Herkunft der Bevölkerung: [[Gesellschaftsstruktur]] · Namen: [[Ortsnamenregister]], [[Namensregister_neutral|Namensregister]]*
+*Regeln: [[Dialogregeln_Firbrook|Dialogregeln]] · die Stimme der einzelnen Figur: Vollprofile, Kasten am Ende von Kapitel XV · Sprachen und Herkunft der Bevölkerung: [[Gesellschaftsstruktur]] · Namen: [[Ortsnamenregister]], [[Namensregister_neutral|Namensregister]]*
 
 **Zweck:** die Werte der Welt für jeden Dialog — wie im Tal gesprochen wird, wer wie klingt, wer wen wie anredet, wer fachlich mitreden kann und was alle wissen können.
 
-**Es regelt nicht:** wie Figuren sprechen und schreiben im Allgemeinen (Dialogregeln), die Stimme einer einzelnen Figur (Vollprofil), was zwischen Figuren besteht (Privates Netz).
+**Es regelt nicht:** wie Figuren sprechen und schreiben im Allgemeinen ([[Dialogregeln_Firbrook|Dialogregeln]]), die Stimme einer einzelnen Figur (Vollprofil), was zwischen Figuren besteht (Privates Netz).
 
 **Gliederung:** 1 Sprachvarianten der Welt · 2 Referenzsatz und Varianten · 3 Anredetabelle · 4 Fachdomänen · 5 Öffentliche Medien.
 
@@ -78,7 +78,7 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 
 ### 1.5 · Darstellung im Text
 
-Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die Dialogregeln, Kapitel 2.
+Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_Firbrook#2 · Mundart und Grammatik|Dialogregeln, Kapitel 2]].
 
 ### 1.6 · Die sieben
 
@@ -116,7 +116,7 @@ Jede Figur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen. Die Vari
 
 ## 3 · Anredetabelle
 
-**Du oder Sie folgt der Nähe**, nicht dem Rang oder dem Amt (Dialogregeln). Dieselbe Person kann von zwei Figuren verschieden angeredet werden, wenn sie verschieden nah dran sind.
+**Du oder Sie folgt der Nähe**, nicht dem Rang oder dem Amt ([[Dialogregeln_Firbrook#3 · Anrede|Dialogregeln, Kapitel 3]]). Dieselbe Person kann von zwei Figuren verschieden angeredet werden, wenn sie verschieden nah dran sind.
 
 ### 3.1 · Die sieben
 
@@ -156,7 +156,7 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 ## 4 · Fachdomänen
 
-**Fachlich mitreden kann nur, wer die Domäne hat**, durch Beruf, Ausbildung oder Ehrenamt. Wer keine hat, kennt Begriffe aus dem Umfeld, benutzt sie aber nicht selbstverständlich und ordnet sie nicht ein; wer keinen Dienst macht, kennt keine Kennungen. Wer dieselbe Domäne anderswo ausübt, redet auf Augenhöhe mit (Dialogregeln). Das Fachliche selbst steht im Fachleitfaden.
+**Fachlich mitreden kann nur, wer die Domäne hat**, durch Beruf, Ausbildung oder Ehrenamt. Wer keine hat, kennt Begriffe aus dem Umfeld, benutzt sie aber nicht selbstverständlich und ordnet sie nicht ein; wer keinen Dienst macht, kennt keine Kennungen. Wer dieselbe Domäne anderswo ausübt, redet auf Augenhöhe mit ([[Dialogregeln_Firbrook#6 · Erklären, Subtext, Fachsprache|Dialogregeln, Kapitel 6]]). Das Fachliche selbst steht im Fachleitfaden.
 
 ### 4.1 · Die Domänen der sieben
 
@@ -201,7 +201,7 @@ Feuerwehr, Rettungsdienst, Polizei, Verwaltung, Kirche, Schule, Krankenhaus und 
 
 ## 5 · Öffentliche Medien
 
-**Öffentliches Wissen ist, was in den Medien der Welt lief.** Was im eigenen Ort passiert, weiß man; was im Nachbarort passiert, erfährt man über jemanden (Dialogregeln). Die Medien selbst beschreibt der [[Themenband_Kultur_und_Medien|Themenband Kultur und Medien]], Teil II.
+**Öffentliches Wissen ist, was in den Medien der Welt lief.** Was im eigenen Ort passiert, weiß man; was im Nachbarort passiert, erfährt man über jemanden ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]). Die Medien selbst beschreibt der [[Themenband_Kultur_und_Medien|Themenband Kultur und Medien]], Teil II.
 
 ### 5.1 · Die Medien des Tals
 
