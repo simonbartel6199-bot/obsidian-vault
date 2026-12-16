@@ -90,7 +90,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Ihr Wunsch ist der Meisterkurs. Danach würde sie den Laden gern mit Kira zusammen führen.
 
-**Wirtschaftliche Lage.** Sie verdient rund **2.600 €** brutto, also etwa 1.800 € netto. Davon gehen rund 650 € warm für die Dachwohnung in der Zunftgasse ab und grob 350 € für Leasingrate, Versicherung und Laden des Yaris, den sie als Jahreswagen least (Kapitel XII). Was übrig bleibt, landet zu einem guten Teil im Kleiderschrank: Neue Kleider, Tops und Stiefel kauft sie gern und oft, und am Monatsende ist das Konto entsprechend leer. Sparen ist nicht ihre Stärke. Die Saint-Laurent-Tasche hat ihr die Großmutter zur Gesellenprüfung geschenkt. Esme nennt sie trotzdem „meine beste Investition“.
+**Wirtschaftliche Lage.** Sie verdient rund **2.600 €** brutto, also etwa 1.800 € netto. Davon gehen rund 650 € warm für die Dachwohnung in der Zunftgasse ab und grob 350 € für Leasingrate, Versicherung und Tanken des Yaris, den sie als Jahreswagen least (Kapitel XII). Was übrig bleibt, landet zu einem guten Teil im Kleiderschrank: Neue Kleider, Tops und Stiefel kauft sie gern und oft, und am Monatsende ist das Konto entsprechend leer. Sparen ist nicht ihre Stärke. Die Saint-Laurent-Tasche hat ihr die Großmutter zur Gesellenprüfung geschenkt. Esme nennt sie trotzdem „meine beste Investition“.
 
 ### V · Herkunft und Familie
 
@@ -181,7 +181,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 ### XI · Essen und Ernährung
 
-**Regelmäßig.** Frühstück fällt meistens aus, das Outfit dauert länger. Stattdessen holt sie sich auf dem Weg in den Laden einen Scone bei Harriet Moorhouse im Café am Park, schräg gegenüber von Blumen Pendleton. Mittags isst sie im Laden zwischen zwei Sträußen, was sie am Abend vorher vorbereitet hat: Bowls, Salate, Reste. An Trainingstagen gibt es danach spät noch Nudeln, viel davon.
+**Regelmäßig.** Frühstück fällt meistens aus, das Outfit dauert länger. Stattdessen holt sie sich auf dem Weg in den Laden einen Scone bei Harriet Moorhouse im Café am Park, zwei Häuser neben Blumen Pendleton. Mittags isst sie im Laden zwischen zwei Sträußen, was sie am Abend vorher vorbereitet hat: Bowls, Salate, Reste. An Trainingstagen gibt es danach spät noch Nudeln, viel davon.
 
 **Was nie.** Oliven. Dafür isst sie Gurken mit Begeisterung, am liebsten vor Simon, und schiebt ihm am Familientisch jedes Stück zu, das er aus dem Salat sortiert.
 

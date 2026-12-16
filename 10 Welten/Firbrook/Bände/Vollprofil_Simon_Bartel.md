@@ -94,7 +94,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Was prägt.** Von der Großmutter hat er die Halle: Mit ihr saß er schon als Kind bei den Heimspielen der Frauen auf der Tribüne. Vom Großvater und vom Vater hat er die Hände, die anpacken, und den Satz, dass man etwas selbst repariert, bevor man es wegwirft. Von der Mutter hat er den Blick für Menschen, die Hilfe brauchen und nicht darum bitten. Dass weder er noch Esme in den Betrieb gingen, hat in der Familie nie jemand übel genommen; wer ihn einmal übernimmt, ist offen.
 
-**Kontakt heute.** Die Großeltern sieht er fast jeden Tag: Das Pflegeheim liegt am Aubry-Ring gegenüber dem Versorgungszentrum, und in der Mittagspause schaut er hinüber. Sonntagabends essen er und Esme meistens bei den Eltern in Kirchacker, wenn kein Rennen und kein Spiel dazwischenkommt.
+**Kontakt heute.** Die Großeltern sieht er fast jeden Tag: Das Pflegeheim liegt keine 200 m vom Versorgungszentrum, mit dem Garten zum Aubry-Ring, und in der Mittagspause schaut er hinüber. Sonntagabends essen er und Esme meistens bei den Eltern in Kirchacker, wenn kein Rennen und kein Spiel dazwischenkommt.
 
 ### VI · Wohnen
 
@@ -114,7 +114,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 - **Cailean Iwanow (28)** aus der Freien evangelischen Gemeinde. Für den langen Tisch am letzten Sonntag im Monat kochen die beiden zusammen und überbieten sich dabei. Mit ihm redet Simon über das, worüber er sonst nur Witze macht.
 - **Tristan Gallant (27)** aus Glenhaven (Vollprofil), der Freund aus der Musik; die beiden kennen sich seit der Schule, Abiturjahrgang 2018. Die beiden treffen sich im Schuppen am Mönchsufer, Simon am Schlagzeug, er an Gitarre oder Bass, und spielen Popsongs als Metal-Cover; je kitschiger das Original, desto besser.
 
-**Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war; die Band der Gemeinde unter Florin Karlsson.
+**Bekanntschaften.** Die Kameradinnen und Kameraden der Hauptwache; Kayleigh O'Brien am Empfang der Praxis; Ngaio Parata, deren Praxisanleiter er auf dem RTW war, bis er Anfang 2026 in die Praxis wechselte; seitdem leitet Catrin Lockwood sie an; die Band der Gemeinde unter Florin Karlsson.
 
 **Kontakt.** Er schreibt lieber, als dass er anruft, und antwortet meistens mit einem Sticker. Wer anruft, ist fast nie Simon. Das Verhältnis zueinander führt das private Beziehungsnetz.
 
@@ -279,7 +279,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 - Meldet sich nach einem Einsatz erst zurück, bevor er „Feierabend“ sagt.
 
 **Albernheiten**
-- Im Advent jeden Tag ein anderer Ugly Christmas Sweater, der hässlichste und dämlichste, den er finden kann. Dreizehn Stück hat er, darunter „Merry Christmas and a Heavy New Year“. „Birthday Boy“ trägt er an Heiligabend und am 6. Januar, an seinem eigenen Geburtstag, und behauptet, an beiden Tagen sei er gemeint.
+- Im Advent jeden Tag einer seiner Ugly Christmas Sweater, jeder kommt zweimal dran, der hässlichste und dämlichste, den er finden kann. Dreizehn Stück hat er, darunter „Merry Christmas and a Heavy New Year“. „Birthday Boy“ trägt er an Heiligabend und am 6. Januar, an seinem eigenen Geburtstag, und behauptet, an beiden Tagen sei er gemeint.
 - Erscheint zum Kurpark-Lauf des TV Firbrook 1848 in Rennanzug und Helm und behauptet steif und fest, auf dem Plakat habe „Rennen“ gestanden. Läuft dann trotzdem mit, mit offenem Visier.
 - Probiert in der Trinkhalle das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abgespreizt, und urteilt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“
 

@@ -78,7 +78,7 @@
 
 **Öffnungszeiten.** Montag bis Freitag 10 bis 18:30 Uhr, samstags 10 bis 16 Uhr; im Advent bis 20 Uhr, samstags bis 18 Uhr.
 
-**Werdegang.** Abitur 2017 an den MacCorquodale-Schulen. Danach Modedesign-Studium außerhalb des Tals, 2021 mit der Abschlusskollektion durchgefallen und abgebrochen. Von 2021 bis 2023 Verkäuferin in einem Modegeschäft in der Neustadt, wo sie Einkauf, Kundschaft und Kasse von innen kennenlernt. 2023 Ausbildereignung und Eröffnung der eigenen Boutique mit 25.
+**Werdegang.** Abitur 2017 an den MacCorquodale-Schulen. Danach Modedesign-Studium außerhalb des Tals, 2021 mit der Abschlusskollektion durchgefallen und abgebrochen. Von 2021 bis 2023 Verkäuferin in einem Modegeschäft in der Neustadt, wo sie Einkauf, Kundschaft und Kasse von innen kennenlernt. 2023 Ausbildereignung und Eröffnung der eigenen Boutique mit 24.
 
 **Wirtschaftliche Lage.** Die Boutique läuft gut bis sehr gut. Sie setzt rund 420.000 € im Jahr um, am meisten im Advent und an den Wochenenden mit vielen Gästen. Nach Ware, Miete, Léas Gehalt und den übrigen Kosten bleiben rund 60.000 € vor Steuern. Damit trägt die Boutique auch den Rennsport mit, und es bleibt etwas übrig.
 
@@ -90,7 +90,7 @@
 
 **Vater: Christophe Thibodeau (56),** Uhrmacher mit einer kleinen Werkstatt am Anger. Hat außerhalb des Tals gelernt und repariert Taschenuhren, Wanduhren und die Standuhren der alten Häuser im Vorland. Von ihm hat Maëlle den Blick für das Kleine und die Freude an Zeiten: Er war es, der ihr als Kind die erste Stoppuhr in die Hand gedrückt hat. Er steht bei fast jedem Rennen an der Strecke und schreibt ihre Rundenzeiten von Hand mit.
 
-**Bruder: Maxime Thibodeau (24),** Koch im Café und Restaurant am Anger bei Mireille Vidal. Gelassener als seine Schwester, lacht viel und kocht für die Familie jeden Sonntag. Die beiden necken sich wie mit zwölf und zehn, und er ist der Einzige, dem Maëlle nach einem schlechten Rennen sofort schreibt.
+**Bruder: Maxime Thibodeau (24),** Koch im Café und Restaurant am Anger bei Mireille Vidal. Gelassener als seine Schwester, lacht viel und kocht für die Familie jeden Sonntag. Die beiden necken sich wie mit zwölf und acht, und er ist der Einzige, dem Maëlle nach einem schlechten Rennen sofort schreibt.
 
 **Die Familie heute.** Die Eltern sind seit über dreißig Jahren verheiratet. Sonntags isst die Familie zusammen in Neelville, wenn kein Rennen ist; Maxime kocht, der Vater erzählt von den Uhren, die Mutter sagt wenig und hört alles. Dass Maëlle das Studium abgebrochen hat, wissen alle; warum, hat sie nie erzählt, und gefragt wird nicht mehr.
 

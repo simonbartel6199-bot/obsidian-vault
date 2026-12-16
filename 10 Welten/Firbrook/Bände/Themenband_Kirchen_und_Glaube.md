@@ -184,7 +184,7 @@ Pastor Horace Dunbar baute sie 1881 mit den Bergleuten über der Main Street; di
 
 Die weiße Kirche am Steinarplatz (GF ST-28) baute um 1170 der Fischer Steinar, und sie gehörte nie einer Gemeinde, sondern den Fischerfamilien selbst; ein Priester kam nur zu Taufen, Hochzeiten und Beerdigungen. In den 1990er-Jahren gründet sich die Freie evangelische Gemeinde, eine junge Gemeinde mit vielen Familien aus der Bunten Reihe, und die Familien überlassen ihr die Kirche. Die Küsterin der Familien, Margaret Wainwright, behält die Schlüssel.
 
-Die Gemeinde ist jung und hat viele Familien; sonntags isst sie nach dem Gottesdienst gemeinsam, freitags ist Familienabend. Ihre Kita ist für Pastor Momsen das wichtigste Amt.
+Die Gemeinde ist jung und hat viele Familien; am letzten Sonntag im Monat isst sie nach dem Gottesdienst gemeinsam, freitags ist Familienabend. Ihre Kita ist für Pastor Momsen das wichtigste Amt.
 
 **Eirik Momsen (42), Pastor der Freien evangelischen Gemeinde** — kam vor acht Jahren mit Frau und drei kleinen Kindern in die Wiek und wohnt im Pfarrhaus gleich neben der Kirche. Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt.
 
