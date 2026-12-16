@@ -158,7 +158,7 @@ Zusammen rund **39,3 km** in **141** Stücken, ohne lose Enden.
 
 | Name | Verlauf | Name nach |
 |---|---|---|
-| **Mönchsufer** | der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit **sechs** kleinen Brücken und der niedrigen Mauer von 1927 | den Mönchen, deren Mühle hier stand |
+| **Mönchsufer** | der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit **sechs** kleinen Brücken und der niedrigen Mauer von 1927; wo die Grundstücke der Cottages bis ans Wasser reichen, führt er über sie und bleibt öffentlich | den Mönchen, deren Mühle hier stand |
 | **Pembertonweg** | die Wohnstraße zwischen Kloster und Kanal mit den ersten Cottages von 1840 | Reginald Pemberton, der die ersten Cottages baute |
 | **Lovels Garten** | der kleine Platz vor dem Badehaus am Kurpark | Osian Lovel, dem Badearzt |
 | **Bannasteig** | der Fußweg von der Kurstraße gegenüber dem Kurhotel durch die Felder zum Brunnenhaus an der Quelle, 3 m, Kies, ca. 4,8 km | Banna, die um 400 v. Chr. die Quelle fasste |
