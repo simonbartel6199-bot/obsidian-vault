@@ -84,8 +84,8 @@ RAEUME = [
       fenster=[("N", 1.6, 1.0), ("W", 1.5, 1.0)], tueren=[("O", 3.8, "Flur mit Treppen")],
       moebel=[("Schornstein in der Ostwand", 4.2, 2.85, 0.4, 0.8, "alt"),
               ("Doppelbett 1,8 m, Kopfende an der Südwand", 1.3, 2.6, 1.8, 2.1, "stoff"),
-              ("Nachttisch rechts mit Wecker und Ladestation", 0.75, 4.25, 0.5, 0.45, "holz"),
-              ("Nachttisch links mit Era 100", 3.15, 4.25, 0.5, 0.45, "holz"),
+              ("Nachttisch rechts mit Wecker und Ladestation", 3.15, 4.25, 0.5, 0.45, "holz"),
+              ("Nachttisch links mit Era 100", 0.75, 4.25, 0.5, 0.45, "holz"),
               ("Kommode für Bettwäsche und Schlafanzüge, mit Pokal", 4.1, 0.3, 0.5, 1.3, "holz")]),
     R("Cottage", "Obergeschoss", "Ankleide", 0, 4.7, 4.6, 1.8,
       fenster=[("S", 1.8, 1.0)], tueren=[("O", 0.7, "Flur mit Treppen")],
@@ -221,16 +221,21 @@ def blatt(moebliert):
     return "\n".join(o)
 
 def einzelraum(r):
-    W = HAEUSER[r["haus"]]["wand"]; m = 1.2
-    x0, y0, bb, hh = r["x"] - m, r["y"] - m - 0.6, r["b"] + 2 * m, r["h"] + 2 * m + 0.6
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {bb} {hh}" width="{bb * 120:.0f}" height="{hh * 120:.0f}">',
+    """Ein Raum möbliert, Möbel nummeriert, Liste rechts daneben (lesbar auch auf dem Handy)."""
+    W = HAEUSER[r["haus"]]["wand"]; m = 1.0
+    liste_b = 8.5
+    x0, y0 = r["x"] - m, r["y"] - m - 0.8
+    bb, hh = r["b"] + 2 * m + liste_b, max(r["h"] + 2 * m + 0.8, 1.6 + 0.5 * len(r["moebel"]))
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {bb} {hh}" width="{bb * 110:.0f}" height="{hh * 110:.0f}">',
          f'<rect x="{x0}" y="{y0}" width="{bb}" height="{hh}" fill="{P["papier"]}"/>',
          f'<rect x="{r["x"] - W}" y="{r["y"] - W}" width="{r["b"] + 2 * W}" height="{r["h"] + 2 * W}" fill="{P["stein"]}"/>']
     o += raum_svg(r, True, beschriften=False)
-    for n, x, y, b, h, _ in r["moebel"]:
-        kurz = n.replace("Decke: ", "").split(",")[0]
-        o.append(svg_text(x + b / 2, y + h / 2 + 0.07, kurz, min(0.2, 0.95 * max(b, 0.7) / (0.5 * max(1, len(kurz))))))
-    o.append(svg_text(r["x"] + r["b"] / 2, y0 + 0.5, f'{r["geschoss"]} · {r["name"]} · {flaeche(r):.1f} m²'.replace(".", ","), 0.32, fett=True))
+    lx = r["x"] + r["b"] + m + 0.2
+    for k, (n, x, y, b, h, _) in enumerate(r["moebel"], 1):
+        o.append(f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="0.2" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.03"/>')
+        o.append(svg_text(x + b / 2, y + h / 2 + 0.09, str(k), 0.24, fett=True))
+        o.append(svg_text(lx, y0 + 1.4 + 0.5 * (k - 1), f"{k}  {n}", 0.27, anker="start"))
+    o.append(svg_text(x0 + bb / 2, y0 + 0.55, f'{r["geschoss"]} · {r["name"]} · {flaeche(r):.1f} m²'.replace(".", ","), 0.4, fett=True))
     o.append('</svg>')
     return "\n".join(o)
 
