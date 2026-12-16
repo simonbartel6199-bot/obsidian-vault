@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1412 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Ausnahmenregister", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Dónal
@@ -17,7 +17,6 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt der Fürst seine neunjährige Tochter Rhiannon an der Hand, stellt sie vor Rat, Burgmannen und Ritter und sagt, dies sei seine Erbin.
 
 ## Stichworte
-- MacPherson (nach): sechs Vergaben, alle in der Familie des MacPherson-Hofs (Alison, Dónal, Peadar, Nuala, Cilian, Rhiannon)
 - Kirchenchor St. Dónal der Unterstadt
 - Pfarrer Dónal baut eine neue Kirche weiter oben am Hang, mit Zinnenturm, damit man sie vom ganzen Tal aus sieht.
 - Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt der Fürst seine neunjährige Tochter Rhiannon an der Hand, stellt sie vor Rat, Burgmannen und Ritter und sagt, dies sei seine Erbin.
@@ -27,13 +26,13 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht.
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt
 - Kirche St. Dónal
-- … weitere 5 Stellen in den Fundstellen
+- Kirchenchor St. Dónal, Nerys Bowen
+- … weitere 4 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Fürstin Rhiannon]] · [[Nuala]] · [[Unterstadt]] · [[Nerys Bowen]]
+- [[Fürstin Rhiannon]] · [[Unterstadt]] · [[Nerys Bowen]]
 
 ## Fundstellen
-- [[Ausnahmenregister#1 · Namen]]
 - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]
 - [[Buch_der_kleinen_Vereine#Kirchenchor St. Dónal der Unterstadt]]
 - [[Gebaeudefuehrer#ST-38 · Kirche mit Kirchhof · C]]
