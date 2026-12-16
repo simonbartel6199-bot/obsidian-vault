@@ -31,6 +31,7 @@ P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1e
 HAEUSER = {
     "Cottage":  dict(ib=9, ih=6.5, wand=0.5, geschosse={"Erdgeschoss": (0, 0), "Obergeschoss": (11.5, 0), "Dachzimmer": (23, 0)}),
     "Schuppen": dict(ib=4.2, ih=3.2, wand=0.4, geschosse={"Proberaum": (0, 11)}),
+    "Anbau":    dict(ib=4.0, ih=4.5, wand=0.5, geschosse={"Esszimmer": (5.0, -5.0)}),  # nördlich an der Küche, Südwand = Nordwand des Hauses (Entwurf)
 }
 
 def R(haus, geschoss, name, x, y, b, h, neben=False, fenster=(), tueren=(), moebel=(), wf=1.0):
@@ -61,7 +62,7 @@ RAEUME = [
               ("Garderobe mit Hakenleiste", 6.15, 0.15, 0.4, 1.6, "holz"),
               ("Schuhbank", 6.15, 1.9, 0.4, 1.0, "holz")]),
     R("Cottage", "Erdgeschoss", "Küche", 6.6, 0, 2.4, 6.5,
-      fenster=[("O", 1.0, 1.0), ("O", 4.6, 1.0), ("S", 0.7, 1.0)], tueren=[("W", 4.2, "Diele mit Treppe"), ("N", 0.2, "außen")],
+      fenster=[("O", 1.0, 1.0), ("O", 4.6, 1.0), ("S", 0.7, 1.0)], tueren=[("W", 4.2, "Diele mit Treppe"), ("N", 0.2, "Esszimmer")],
       moebel=[("Küchenzeile Nord neben der Hintertür, mit Kaffeevollautomat und Era 100", 7.7, 0.0, 1.3, 0.6, "holz"),
               ("Küchenzeile Ost mit Spüle unter dem Fenster und Geschirrspüler", 8.4, 0.6, 0.6, 2.2, "holz"),
               ("Range Cooker Gurari, 90 cm, mittig an der Ostwand, Haube darüber", 8.385, 2.8, 0.615, 0.9, "alt"),
@@ -97,6 +98,10 @@ RAEUME = [
       moebel=[("Treppe vom Obergeschoss", 5.75, 0.6, 0.8, 2.5, "alt")]),
     R("Cottage", "Dachzimmer", "Abseite Nord", 0, 0, 9, 0.6, neben=True, wf=0),
     R("Cottage", "Dachzimmer", "Abseite Süd", 0, 5.9, 9, 0.6, neben=True, wf=0),
+    # ---- Anbau ----
+    R("Anbau", "Esszimmer", "Esszimmer", 0, 0, 4.0, 4.5,
+      fenster=[("N", 1.0, 1.5), ("O", 1.5, 1.5)], tueren=[("S", 1.8, "Küche"), ("W", 2.0, "außen")],
+      moebel=[]),
     # ---- Schuppen ----
     R("Schuppen", "Proberaum", "Proberaum", 0, 0, 4.2, 3.2, wf=0,
       fenster=[("W", 1.1, 0.8)], tueren=[("S", 1.6, "außen")],
@@ -180,8 +185,8 @@ def raum_svg(r, moebliert, beschriften=True):
     return o
 
 def blatt(moebliert):
-    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -3 37 21" width="1850" height="1050">',
-         f'<rect x="-2" y="-3" width="37" height="21" fill="{P["papier"]}"/>']
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -8 37 26" width="1850" height="1300">',
+         f'<rect x="-2" y="-8" width="37" height="26" fill="{P["papier"]}"/>']
     for haus, d in HAEUSER.items():
         W = d["wand"]
         for gs, (ox, oy) in d["geschosse"].items():
@@ -189,7 +194,7 @@ def blatt(moebliert):
             o.append(f'<rect x="{-W}" y="{-W}" width="{d["ib"] + 2 * W}" height="{d["ih"] + 2 * W}" fill="{P["stein"]}"/><!-- Außenwand Kalkbruchstein {W} m -->')
             for r in RAEUME:
                 if r["haus"] == haus and r["geschoss"] == gs: o += raum_svg(r, moebliert)
-            o.append(svg_text(d["ib"] / 2, -1.2, gs if haus == "Cottage" else f"{haus} · {gs}", 0.6, fett=True))
+            o.append(svg_text(2.3 if gs == "Erdgeschoss" else d["ib"] / 2, -1.2 if haus != "Anbau" else -1.0, gs if haus == "Cottage" else f"{haus} · {gs}", 0.6 if haus != "Anbau" else 0.45, fett=True))
             o.append('</g>')
     leg = [(P["stein"], "Außenwand Kalkbruchstein"), (P["glas"], "Fenster, im Dach Gaube"), (P["weg"], "Haustür / Hintertür"), (P["neben"], "Abseite unter 1 m")]
     if moebliert:
@@ -201,8 +206,8 @@ def blatt(moebliert):
         o.append(svg_text(11.1 + sp * 9, 12.4 + ze * 0.9, s, 0.4, anker="start"))
     o.append(f'<rect x="27" y="15.5" width="5" height="0.2" fill="{P["kontur"]}"/><!-- Maßstab 5 m -->')
     o.append(svg_text(29.5, 15.2, "5 m", 0.4))
-    o.append(f'<path d="M33.5 -2.5 l-0.5 1.3 l1 0 z" fill="{P["kontur"]}"/>')
-    o.append(svg_text(33.5, -0.6, "N", 0.45))
+    o.append(f'<path d="M33.5 -7.5 l-0.5 1.3 l1 0 z" fill="{P["kontur"]}"/>')
+    o.append(svg_text(33.5, -5.6, "N", 0.45))
     o.append(svg_text(16.5, 17.3, f'{TITEL} · {"möbliert" if moebliert else "unmöbliert"}', 0.7, fett=True))
     o.append('</svg>')
     return "\n".join(o)

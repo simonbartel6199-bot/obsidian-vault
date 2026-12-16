@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -3 37 21" width="1850" height="1050">
-<rect x="-2" y="-3" width="37" height="21" fill="#f4f1ea"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -8 37 26" width="1850" height="1300">
+<rect x="-2" y="-8" width="37" height="26" fill="#f4f1ea"/>
 <g transform="translate(0,0)"><!-- Cottage · Erdgeschoss -->
 <rect x="-0.5" y="-0.5" width="10.0" height="7.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
 <rect x="0" y="0" width="4.6" height="6.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Wohnzimmer, 29.9 m² -->
@@ -19,10 +19,10 @@
 <rect x="9.0" y="4.6" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach O -->
 <rect x="7.3" y="6.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach S -->
 <rect x="6.4799999999999995" y="4.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele mit Treppe -->
-<rect x="6.8" y="-0.5" width="0.9" height="0.5" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="6.8" y="-0.12" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Esszimmer -->
 <text x="7.80" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Küche</text>
 <text x="7.80" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">15,6 m²</text>
-<text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Erdgeschoss</text>
+<text x="2.30" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Erdgeschoss</text>
 </g>
 <g transform="translate(11.5,0)"><!-- Cottage · Obergeschoss -->
 <rect x="-0.5" y="-0.5" width="10.0" height="7.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
@@ -77,6 +77,17 @@
 <text x="2.10" y="2.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">13,4 m²</text>
 <text x="2.10" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Schuppen · Proberaum</text>
 </g>
+<g transform="translate(5.0,-5.0)"><!-- Anbau · Esszimmer -->
+<rect x="-0.5" y="-0.5" width="5.0" height="5.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
+<rect x="0" y="0" width="4.0" height="4.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Esszimmer, 18.0 m² -->
+<rect x="1.0" y="-0.5" width="1.5" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.5 m nach N -->
+<rect x="4.0" y="1.5" width="0.5" height="1.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.5 m nach O -->
+<rect x="1.8" y="4.38" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Küche -->
+<rect x="-0.5" y="2.0" width="0.5" height="0.9" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<text x="2.00" y="2.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Esszimmer</text>
+<text x="2.00" y="2.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">18,0 m²</text>
+<text x="2.00" y="-1.00" font-family="Georgia, serif" font-size="0.450" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Anbau · Esszimmer</text>
+</g>
 <text x="10.00" y="11.30" font-family="Georgia, serif" font-size="0.500" fill="#1a1a1a" text-anchor="start" font-weight="bold">Legende</text>
 <rect x="10" y="11.9" width="0.8" height="0.6" fill="#d9c48f" stroke="#2a2622" stroke-width="0.04"/>
 <text x="11.10" y="12.40" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Außenwand Kalkbruchstein</text>
@@ -88,7 +99,7 @@
 <text x="11.10" y="15.10" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Abseite unter 1 m</text>
 <rect x="27" y="15.5" width="5" height="0.2" fill="#2a2622"/><!-- Maßstab 5 m -->
 <text x="29.50" y="15.20" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="middle">5 m</text>
-<path d="M33.5 -2.5 l-0.5 1.3 l1 0 z" fill="#2a2622"/>
-<text x="33.50" y="-0.60" font-family="Georgia, serif" font-size="0.450" fill="#1a1a1a" text-anchor="middle">N</text>
+<path d="M33.5 -7.5 l-0.5 1.3 l1 0 z" fill="#2a2622"/>
+<text x="33.50" y="-5.60" font-family="Georgia, serif" font-size="0.450" fill="#1a1a1a" text-anchor="middle">N</text>
 <text x="16.50" y="17.30" font-family="Georgia, serif" font-size="0.700" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mönchsufer 54 · Grundrisse (Entwurf) · unmöbliert</text>
 </svg>

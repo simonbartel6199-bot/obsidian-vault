@@ -19,6 +19,7 @@ P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", 
 GB, GH = 34.5, 38                        # Garten bis zur Mauer am Uferweg
 GT = 54                                  # Grundstück bis an den Kanal
 HAUS = (12, 23.5, 10, 7.5)               # Cottage außen
+ANBAU = (17, 18, 5, 5.5)                 # Esszimmer, alter einstöckiger Anbau an der Küche (Entwurf)
 SCHUPPEN = (15, 5, 5, 4)                 # Proberaum
 HAUSTUER_X = 12 + 0.5 + 4.95             # Haustür in der Diele, 0,9 m breit
 
@@ -71,14 +72,15 @@ def zeichnung(garten):
     rect(26.5, 3.5, 3.0, 5.5, "none", "Stellplatz Volvo EX30, 3,0 x 5,5 m", sw=0.1, extra='stroke-dasharray="0.4 0.3"')
     rect(24.0, 3.8, 0.4, 0.4, P["modern"], "Wallbox am Pfosten für den Volvo (Entwurf)", sw=0.06)
     # Gebäude
+    rect(*ANBAU, P["stein"], "Anbau mit dem Esszimmer, 5 x 5,5 m, Kalkbruchstein, Steinplattendach, so alt wie das Haus (Entwurf)", sw=0.3)
     rect(*HAUS, P["stein"], "Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850", sw=0.3)
     rect(*SCHUPPEN, P["bau"], "Steinerner Schuppen 5 x 4 m, gedämmt, Proberaum", sw=0.25)
     txt(17, 27.6, "Cottage", 1.1 if garten else 1.3, P["schrift"], fett=True)
     txt(17.5, 7.4, "Proberaum", 0.8, P["papier"])
     # Wege
     w(f'<rect x="{HAUSTUER_X - 0.1}" y="31" width="1.1" height="7" fill="{P["weg"]}"/><!-- Plattenweg von der Haustür zum Gartentor, Kalkstein -->')
-    w(f'<path d="M20.1 23.5 L20.1 20 L25.5 13 L25.5 10" fill="none" stroke="{P["weg"]}" stroke-width="1.1"/><!-- Plattenweg von der Hintertür (Küche) zum Kiesplatz -->')
-    w(f'<path d="M17.5 9 L17.5 12 L20.1 16" fill="none" stroke="{P["weg"]}" stroke-width="0.9"/><!-- Trittplatten zum Proberaum -->')
+    w(f'<path d="M17 17 L25.5 11 L25.5 10" fill="none" stroke="{P["weg"]}" stroke-width="1.1"/><!-- Plattenweg von der Terrasse zum Kiesplatz -->')
+    w(f'<path d="M17.5 9 L17.5 12 L15 17" fill="none" stroke="{P["weg"]}" stroke-width="0.9"/><!-- Trittplatten zum Proberaum -->')
     rect(HAUSTUER_X - 0.1, 37.7, 1.1, 0.3, P["holz"], "Gartentor zum Uferweg", sw=0.05)
     w(f'<path d="M0 38 L{HAUSTUER_X - 0.1} 38 M{HAUSTUER_X + 1.0} 38 L{GB} 38" stroke="{P["bau"]}" stroke-width="0.5"/><!-- Trockenmauer zum Uferweg, 0,8 m hoch -->')
 
@@ -95,18 +97,18 @@ def zeichnung(garten):
         rect(24, 51.2, 2.2, 0.6, P["bank"], "Holzbank am Wasser, Blick auf den Mühlkanal")
         kreis(27.2, 51.5, 0.3, P["kontur"], "Feuerkorb Verona, Ø 60 cm, neben der Bank (Entwurf)", sw=0.05)
         # hinter dem Haus
-        rect(14, 17, 8, 6.5, P["weg"], "Terrasse hinter dem Haus, Kalksteinplatten, 8 x 6,5 m (Entwurf)", sw=0.1)
-        rect(15, 18.5, 2.0, 1.0, P["holz"], "Gartentisch, Eiche, mit vier Stühlen", sw=0.05)
-        kreis(21, 18, 0.45, P["modern"], "Schwenkgrill VILLE 80, Edelstahl (Entwurf)", sw=0.05)
-        rect(14.1, 17.1, 0.3, 0.3, P["modern"], "Sonos-Außenlautsprecher links an der Pergola", sw=0.04)
-        rect(21.6, 22.6, 0.3, 0.3, P["modern"], "Sonos-Außenlautsprecher rechts an der Hauswand", sw=0.04)
+        rect(9.5, 17, 7.5, 6.5, P["weg"], "Terrasse hinter dem Haus, neben dem Esszimmer, Kalksteinplatten, 7,5 x 6,5 m (Entwurf)", sw=0.1)
+        rect(11, 18.5, 2.0, 1.0, P["holz"], "Gartentisch, Eiche, mit vier Stühlen", sw=0.05)
+        kreis(15.8, 18, 0.45, P["modern"], "Schwenkgrill VILLE 80, Edelstahl (Entwurf)", sw=0.05)
+        rect(9.6, 17.1, 0.3, 0.3, P["modern"], "Sonos-Außenlautsprecher links an einem Pfosten", sw=0.04)
+        rect(16.6, 22.6, 0.3, 0.3, P["modern"], "Sonos-Außenlautsprecher rechts an der Wand des Esszimmers", sw=0.04)
         kreis(6, 12, 2.0, P["kies"], "Feuerplatz, Kies, Ø 4 m (Entwurf)", sw=0.08)
         kreis(6, 12, 0.4, P["bau"], "Feuerschale HARRI 80, rustikal (Entwurf)", sw=0.05)
         for dx, dy in ((-1.5, -0.8), (1.5, -0.8), (0, 1.6)):
             rect(6 + dx - 0.4, 12 + dy - 0.2, 0.8, 0.4, P["bank"], "Baumstammhocker am Feuer", sw=0.04)
         kreis(4, 5, 2.4, P["gruen"], "Walnussbaum im hinteren Garten (Entwurf)")
         rect(0.5, 18, 9, 4, P["gruen"], "Staudenbeet mit Lavendel und Rittersporn (Entwurf)", sw=0.05, extra='fill-opacity="0.6"')
-        txt(17, 15.9, "Terrasse", 0.7, kursiv=True)
+        txt(13.2, 15.9, "Terrasse", 0.7, kursiv=True); txt(19.5, 21, "Esszimmer", 0.7)
         txt(6, 15.2, "Feuerplatz", 0.7, kursiv=True)
         txt(28.7, 11.2, "Kiesplatz", 0.7, kursiv=True)
         txt(GB / 2, GT + 10.5, "Mönchsufer 54 · Garten und Ufer (Entwurf)", 1.4, fett=True)
