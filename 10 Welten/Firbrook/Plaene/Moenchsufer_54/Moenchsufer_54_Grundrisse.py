@@ -5,7 +5,7 @@ Eingerichtet wird Raum für Raum gemeinsam mit Simon; Räume ohne bestätigte Ei
 1 Einheit = 1 m, Norden oben. Außenmaße 10 x 7,5 m wie im Stadtplan, traufständig zum Uferweg im Süden,
 Außenwände aus Kalkbruchstein 0,5 m, Innenwände vereinfacht als Linie. Lichte Innenmaße 9 x 6,5 m.
 Koordinaten ab der Innenkante Nordwest (x nach Osten, y nach Süden).
-Geschosse: Erdgeschoss, Obergeschoss, Dachzimmer (Kniestock 1,0 m, Dachneigung 45°, Abseiten 0,6 m tief);
+Geschosse: Erdgeschoss, Obergeschoss, Dachgeschoss mit Dachzimmer und Dachboden (Kniestock 1,0 m, Dachneigung 45°, Abseiten 0,6 m tief);
 dazu der steinerne Schuppen im Garten (außen 5 x 4 m, Wände 0,4 m) mit dem Proberaum.
 
 Die Daten stehen Raum für Raum in RAEUME; jeder Raum lässt sich einzeln ausgeben und prüfen.
@@ -29,7 +29,7 @@ P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1e
 
 # Häuser: lichte Innenmaße, Wanddicke und Lage der Geschosse auf dem Blatt
 HAEUSER = {
-    "Cottage":  dict(ib=9, ih=6.5, wand=0.5, geschosse={"Erdgeschoss": (0, 0), "Obergeschoss": (11.5, 0), "Dachzimmer": (23, 0)}),
+    "Cottage":  dict(ib=9, ih=6.5, wand=0.5, geschosse={"Erdgeschoss": (0, 0), "Obergeschoss": (11.5, 0), "Dachgeschoss": (23, 0)}),
     "Schuppen": dict(ib=4.2, ih=3.2, wand=0.4, geschosse={"Proberaum": (0, 11)}),
     "Anbau":    dict(ib=4.0, ih=4.5, wand=0.5, geschosse={"Esszimmer": (5.0, -5.0)}),  # nördlich an der Küche, Südwand = Nordwand des Hauses (Entwurf)
 }
@@ -55,7 +55,8 @@ RAEUME = [
               ("Schaukelstuhl nördlich vom Ofen, versetzt zum Feuer", 3.4, 1.0, 0.9, 1.15, "stoff"),
               ("Schaukelstuhl südlich vom Ofen, versetzt zum Feuer", 3.4, 4.1, 0.9, 1.15, "stoff"),
               ("Platz für den Christbaum", 0.1, 5.3, 1.1, 1.1, "gruen"),
-              ("Buchregal an der Nordwand, Ostecke", 2.8, 0.05, 1.75, 0.35, "holz")]),
+              ("Buchregal an der Nordwand, Ostecke", 2.8, 0.05, 1.75, 0.35, "holz"),
+              ("Sideboard mit der Kamera, Nordwand Westecke", 0.5, 0.05, 1.05, 0.45, "holz")]),
     R("Cottage", "Erdgeschoss", "Diele mit Treppe", 4.6, 0, 2.0, 6.5,
       tueren=[("S", 0.55, "außen"), ("O", 4.2, "Küche")],
       moebel=[("Treppe ins Obergeschoss, Eiche, gerade", 4.65, 0.1, 1.0, 3.6, "alt"),
@@ -79,7 +80,7 @@ RAEUME = [
     R("Cottage", "Obergeschoss", "Flur mit Treppen", 4.6, 0, 2.0, 6.5,
       fenster=[],
       moebel=[("Treppe vom Erdgeschoss", 4.65, 0.1, 1.0, 3.6, "alt"),
-              ("Treppe ins Dachzimmer, steiler, Eiche", 5.75, 0.6, 0.8, 2.5, "alt")]),
+              ("Treppe in das Dachgeschoss, steiler, Eiche", 5.75, 0.6, 0.8, 2.5, "alt")]),
     R("Cottage", "Obergeschoss", "Schlafzimmer", 0, 0, 4.6, 4.7,
       fenster=[("N", 1.6, 1.0), ("W", 1.5, 1.0)], tueren=[("O", 3.8, "Flur mit Treppen")],
       moebel=[("Schornstein in der Ostwand", 4.2, 2.85, 0.4, 0.8, "alt"),
@@ -105,12 +106,21 @@ RAEUME = [
               ("Waschmaschine", 8.4, 5.85, 0.6, 0.6, "modern"),
               ("Regal mit Waschmittel und Putzzeug, Nordwand", 6.6, 4.7, 1.7, 0.4, "holz"),
               ("Wäscheständer, zusammengeklappt an der Südwand", 7.5, 6.35, 0.8, 0.15, "modern")]),
-    # ---- Dachzimmer ----
-    R("Cottage", "Dachzimmer", "Dachzimmer", 0, 0.6, 9, 5.3,
-      fenster=[("S", 3.6, 1.6), ("W", 1.9, 0.9), ("O", 1.9, 0.9)],
-      moebel=[("Treppe vom Obergeschoss", 5.75, 0.6, 0.8, 2.5, "alt")]),
-    R("Cottage", "Dachzimmer", "Abseite Nord", 0, 0, 9, 0.6, neben=True, wf=0),
-    R("Cottage", "Dachzimmer", "Abseite Süd", 0, 5.9, 9, 0.6, neben=True, wf=0),
+    # ---- Dachgeschoss: Dachzimmer (West, mit Gaube) und Dachboden (Ost, Lager) ----
+    R("Cottage", "Dachgeschoss", "Dachzimmer", 0, 0.6, 5.6, 5.3,
+      fenster=[("S", 3.6, 1.6), ("W", 1.9, 0.9)], tueren=[("O", 2.6, "Dachboden")],
+      moebel=[("Schornstein", 4.2, 2.85, 0.4, 0.8, "alt"),
+              ("Schreibtisch unter der Gaube mit Bildschirm und Simracing-Lenkrad, Gaming-PC darunter", 3.6, 5.2, 1.6, 0.7, "holz"),
+              ("Schreibtischstuhl", 4.1, 4.45, 0.6, 0.6, "modern"),
+              ("Sitzsack", 0.1, 0.7, 0.9, 0.9, "stoff"),
+              ("Sitzsack", 1.1, 0.7, 0.9, 0.9, "stoff")]),
+    R("Cottage", "Dachgeschoss", "Dachboden", 5.6, 0.6, 3.4, 5.3, wf=0,
+      fenster=[("O", 1.9, 0.9)], tueren=[("W", 2.6, "Dachzimmer")],
+      moebel=[("Treppe vom Obergeschoss", 5.75, 0.6, 0.8, 2.5, "alt"),
+              ("Regale mit Deko-Kisten, Ostwand", 8.5, 0.6, 0.5, 5.3, "holz"),
+              ("Regale mit Kisten, Südseite", 6.6, 5.4, 1.85, 0.5, "holz")]),
+    R("Cottage", "Dachgeschoss", "Abseite Nord", 0, 0, 9, 0.6, neben=True, wf=0),
+    R("Cottage", "Dachgeschoss", "Abseite Süd", 0, 5.9, 9, 0.6, neben=True, wf=0),
     # ---- Anbau ----
     R("Anbau", "Esszimmer", "Esszimmer", 0, 0, 4.0, 4.5,
       fenster=[("N", 1.0, 1.5), ("O", 1.5, 1.5)], tueren=[("S", 1.8, "Küche"), ("W", 2.0, "außen")],
@@ -131,7 +141,8 @@ DACH_HALB = 0.4  # m je Seite im Raum zwischen 1 und 2 m lichter Höhe (bei 0,6 
 # ---------------------------------------------------------------------------------------------
 def flaeche(r): return r["b"] * r["h"]
 def wohnflaeche(r):
-    if r["geschoss"] == "Dachzimmer" and not r["neben"]:
+    if r["wf"] == 0: return 0.0
+    if r["geschoss"] == "Dachgeschoss" and not r["neben"]:
         return flaeche(r) - 2 * DACH_HALB * r["b"] * 0.5
     return flaeche(r) * r["wf"]
 def finde(name):
@@ -182,7 +193,7 @@ def raum_svg(r, moebliert, beschriften=True):
     o.append(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" fill="{farbe}" stroke="{P["kontur"]}" stroke-width="0.08"/><!-- {r["name"]}, {flaeche(r):.1f} m² -->')
     for wand, von, l in r["fenster"]:
         q = {"N": (x + von, y - W, l, W), "S": (x + von, y + h, l, W), "W": (x - W, y + von, W, l), "O": (x + b, y + von, W, l)}[wand]
-        if r["geschoss"] == "Dachzimmer" and wand == "S": q = (x + von, y + h, l, 0.6 + W)  # Gaube bis in die Traufe
+        if r["geschoss"] == "Dachgeschoss" and wand == "S": q = (x + von, y + h, l, 0.6 + W)  # Gaube bis in die Traufe
         o.append(f'<rect x="{q[0]}" y="{q[1]}" width="{q[2]}" height="{q[3]}" fill="{P["glas"]}" stroke="{P["kontur"]}" stroke-width="0.04"/><!-- Fenster {l} m nach {wand} -->')
     for wand, von, ziel in r["tueren"]:
         if ziel == "außen":

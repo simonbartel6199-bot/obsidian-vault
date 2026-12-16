@@ -52,21 +52,26 @@
 <text x="7.80" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">4,3 m²</text>
 <text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Obergeschoss</text>
 </g>
-<g transform="translate(23,0)"><!-- Cottage · Dachzimmer -->
+<g transform="translate(23,0)"><!-- Cottage · Dachgeschoss -->
 <rect x="-0.5" y="-0.5" width="10.0" height="7.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
-<rect x="0" y="0.6" width="9" height="5.3" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Dachzimmer, 47.7 m² -->
+<rect x="0" y="0.6" width="5.6" height="5.3" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Dachzimmer, 29.7 m² -->
 <rect x="3.6" y="5.8999999999999995" width="1.6" height="1.1" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.6 m nach S -->
 <rect x="-0.5" y="2.5" width="0.5" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
-<rect x="9" y="2.5" width="0.5" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O -->
-<text x="4.50" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Dachzimmer</text>
-<text x="4.50" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">47,7 m²</text>
+<rect x="5.4799999999999995" y="3.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Dachboden -->
+<text x="2.80" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Dachzimmer</text>
+<text x="2.80" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">29,7 m²</text>
+<rect x="5.6" y="0.6" width="3.4" height="5.3" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Dachboden, 18.0 m² -->
+<rect x="9.0" y="2.5" width="0.5" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O -->
+<rect x="5.4799999999999995" y="3.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Dachzimmer -->
+<text x="7.30" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Dachboden</text>
+<text x="7.30" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">18,0 m²</text>
 <rect x="0" y="0" width="9" height="0.6" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abseite Nord, 5.4 m² -->
 <text x="4.50" y="0.20" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Abseite Nord</text>
 <text x="4.50" y="0.75" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">5,4 m²</text>
 <rect x="0" y="5.9" width="9" height="0.6" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abseite Süd, 5.4 m² -->
 <text x="4.50" y="6.10" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Abseite Süd</text>
 <text x="4.50" y="6.65" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">5,4 m²</text>
-<text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dachzimmer</text>
+<text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dachgeschoss</text>
 </g>
 <g transform="translate(0,11)"><!-- Schuppen · Proberaum -->
 <rect x="-0.4" y="-0.4" width="5.0" height="4.0" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.4 m -->
