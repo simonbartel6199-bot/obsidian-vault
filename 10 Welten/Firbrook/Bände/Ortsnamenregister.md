@@ -103,7 +103,7 @@ Einzelhöfe tragen den Namen der Familie, die sie bewirtschaftet, höchstens dre
 | **Munro-Hof** | Einzelhof im Nordnordosten, Getreidehof mit Steinmühle | SB 3c |
 | **Boudreau-Hof** | Einzelhof im Norden, Kartoffelhof | SB 3c |
 | **Lindberg-Hof** | Einzelhof im Südsüdwesten, Christbaumhof | SB 3c |
-| **MacPherson-Hofweg** | Feldweg 4 m zum MacPherson-Hof, ca. 1,8 km | Stadtplan |
+| **MacPherson-Hofweg** | Feldweg 4 m zum MacPherson-Hof, ca. 1,7 km | Stadtplan |
 | **Munro-Hofweg** | Feldweg 4 m zum Munro-Hof, ca. 0,5 km | Stadtplan |
 | **Boudreau-Hofweg** | Feldweg 4 m zum Boudreau-Hof, ca. 2,8 km bis zur Ategnatastraße | Stadtplan |
 | **Lindberg-Hofweg** | Feldweg 4 m zum Lindberg-Hof, ca. 1,7 km | Stadtplan |

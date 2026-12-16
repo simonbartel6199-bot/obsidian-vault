@@ -70,7 +70,7 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <path d="M13919,22645 L14088,22693 L14054,23390 L13883,23375 Z"/>
 <path d="M14091,22643 L14366,22699 L14330,23411 L14055,23368 Z"/>
 </g>
-<!-- Einzelhöfe an den Feldern: Hofstelle 50 x 40 m mit Wohnhaus, Scheune und Stall, der MacPherson-Hof nach seinem Lageplan 110 x 94 m mit den Weiden am Hof; Feldweg 4 m zur nächsten Hauptstraße -->
+<!-- Einzelhöfe an den Feldern: Hofstelle 50 x 40 m mit Wohnhaus, Scheune und Stall, der MacPherson-Hof (freigegeben) nach seinem Lageplan 110 x 94 m mit den Weiden am Hof; Feldweg 4 m zur nächsten Hauptstraße -->
 <path d="M7801,13767 L7543,13408 L7355,13143 L7155,12858 L6842,12399" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><!-- Feldweg 4 m zum Einzelhof 1, ca. 1671 m, Brücken 0 -->
 <path d="M14261,6769 L14656,7066" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><!-- Feldweg 4 m zum Einzelhof 2, ca. 494 m, Brücken 0 -->
 <path d="M10843,7032 L10695,7289 L10666,7512 L10714,7755 L10836,7972 L11008,8159 L11202,8332 L11401,8497 L11599,8655 L11670,8700 L11670,8910 L12000,8910 L12054,8973" fill="none" stroke="#cbbfa2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><!-- Feldweg 4 m zum Einzelhof 3, ca. 2751 m, Brücken 0 -->

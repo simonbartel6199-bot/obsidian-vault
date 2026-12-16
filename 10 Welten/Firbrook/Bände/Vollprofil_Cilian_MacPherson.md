@@ -175,7 +175,7 @@
 
 **Auf dem Hof.** Zu Fuß und auf dem Traktor; über die Weiden geht es querfeldein.
 
-**In die Stadt.** Mit der G-Klasse über den MacPherson-Hofweg, einen Feldweg von rund 1,8 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. Auf dem Weg läuft Metal.
+**In die Stadt.** Mit der G-Klasse über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. Auf dem Weg läuft Metal.
 
 **Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf.
 

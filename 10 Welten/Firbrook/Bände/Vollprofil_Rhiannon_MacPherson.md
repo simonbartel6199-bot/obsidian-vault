@@ -191,7 +191,7 @@
 
 **Auf dem Hof.** Zu Fuß, mit Bran, und auf dem Traktor; über die Weiden geht es querfeldein.
 
-**In die Stadt.** Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,8 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. In die Neustadt darf sie nach 9 Uhr nicht mehr hineinfahren; nach dem Markt stellt sie den Wagen vor dem Tor ab und geht zu Fuß zum Café Justine.
+**In die Stadt.** Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. In die Neustadt darf sie nach 9 Uhr nicht mehr hineinfahren; nach dem Markt stellt sie den Wagen vor dem Tor ab und geht zu Fuß zum Café Justine.
 
 **Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf.
 
