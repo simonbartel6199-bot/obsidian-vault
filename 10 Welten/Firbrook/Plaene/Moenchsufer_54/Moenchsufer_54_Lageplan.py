@@ -90,7 +90,7 @@ def zeichnung(garten):
             kreis(x, 32, 0.6, P["rose"], "Rosen im Vorgarten")
         for x in (12.4, 13.4, 14.4, 15.4, 16.4, 19.6, 20.6, 21.6):
             kreis(x, 31.6, 0.35, P["rot"], "Stockrosen an der Hauswand")
-        kreis(5, 35, 2.6, P["gruen"], "Quittenbaum im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf)")
+        kreis(5, 35, 2.6, P["gruen"], "Magnolie im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf)")
         kreis(5, 48, 2.8, P["gruen"], "Apfelbaum am Wasser, auf dem Ufer jenseits des Weges")
         rect(24, 51.2, 2.2, 0.6, P["bank"], "Holzbank am Wasser, Blick auf den Mühlkanal")
         kreis(27.2, 51.5, 0.3, P["kontur"], "Feuerkorb Verona, Ø 60 cm, neben der Bank (Entwurf)", sw=0.05)
