@@ -101,7 +101,7 @@ RAEUME = [
     # ---- Anbau ----
     R("Anbau", "Esszimmer", "Esszimmer", 0, 0, 4.0, 4.5,
       fenster=[("N", 1.0, 1.5), ("O", 1.5, 1.5)], tueren=[("S", 1.8, "Küche"), ("W", 2.0, "außen")],
-      moebel=[("Runder Eichentisch, Ø 1,3 m, in der Mitte", 1.35, 1.6, 1.3, 1.3, "holz"),
+      moebel=[("Runder Eichentisch, Ø 1,5 m, mit acht gepolsterten Stühlen ringsum", 0.9, 1.0, 2.5, 2.5, "holz"),
               ("Regal für Geschirr und Gläser, Ostwand Nord", 3.6, 0.05, 0.4, 1.4, "holz"),
               ("Regal für Geschirr, Gläser und Tischwäsche, Ostwand Süd", 3.6, 3.05, 0.4, 1.4, "holz"),
               ("Regal mit Ablage, Westwand Nord", 0.0, 0.05, 0.45, 1.9, "holz"),
