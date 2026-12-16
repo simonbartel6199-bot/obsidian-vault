@@ -91,6 +91,10 @@
 <rect x="6.6" y="4.7" width="2.4" height="1.8" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Hauswirtschaft, 4.3 m² -->
 <rect x="7.3999999999999995" y="6.5" width="0.8" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach S -->
 <rect x="6.4799999999999995" y="5.4" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="8.4" y="4.75" width="0.6" height="0.7" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Wärmepumpe, Innenteil mit Speicher -->
+<rect x="8.4" y="5.85" width="0.6" height="0.6" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschmaschine -->
+<rect x="6.6" y="4.7" width="1.7" height="0.4" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Regal mit Waschmittel und Putzzeug, Nordwand -->
+<rect x="7.5" y="6.35" width="0.8" height="0.15" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Wäscheständer, zusammengeklappt an der Südwand -->
 <text x="7.80" y="5.50" font-family="Georgia, serif" font-size="0.309" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Hauswirtschaft</text>
 <text x="7.80" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">4,3 m²</text>
 <text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Obergeschoss</text>

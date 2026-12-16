@@ -17,6 +17,7 @@
 <rect x="24.0" y="3.8" width="0.4" height="0.4" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Wallbox am Pfosten für den Volvo (Entwurf) -->
 <rect x="17" y="18" width="5" height="5.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Anbau mit dem Esszimmer, 5 x 5,5 m, Kalkbruchstein, Steinplattendach, so alt wie das Haus (Entwurf) -->
 <rect x="12" y="23.5" width="10" height="7.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850 -->
+<rect x="22.1" y="26.0" width="1.0" height="0.45" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Außeneinheit der Wärmepumpe am Ostgiebel (Entwurf) -->
 <rect x="15" y="5" width="5" height="4" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" /><!-- Steinerner Schuppen 5 x 4 m, gedämmt, Proberaum -->
 <text x="17" y="27.6" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Cottage</text>
 <text x="17.5" y="7.4" font-family="Georgia, serif" font-size="0.8" fill="#f4f1ea" text-anchor="middle">Proberaum</text>

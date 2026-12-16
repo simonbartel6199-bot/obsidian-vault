@@ -74,6 +74,7 @@ def zeichnung(garten):
     # Gebäude
     rect(*ANBAU, P["stein"], "Anbau mit dem Esszimmer, 5 x 5,5 m, Kalkbruchstein, Steinplattendach, so alt wie das Haus (Entwurf)", sw=0.3)
     rect(*HAUS, P["stein"], "Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850", sw=0.3)
+    rect(22.1, 26.0, 1.0, 0.45, P["modern"], "Außeneinheit der Wärmepumpe am Ostgiebel (Entwurf)", sw=0.06)
     rect(*SCHUPPEN, P["bau"], "Steinerner Schuppen 5 x 4 m, gedämmt, Proberaum", sw=0.25)
     txt(17, 27.6, "Cottage", 1.1 if garten else 1.3, P["schrift"], fett=True)
     txt(17.5, 7.4, "Proberaum", 0.8, P["papier"])
