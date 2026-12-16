@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -24 86.5 90" width="1384" height="1440">
+<rect x="-26" y="-24" width="86.5" height="90" fill="#8fa87a"/><!-- Gärten der Nachbarn -->
+<rect x="-26" y="38" width="86.5" height="9" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.2" /><!-- Uferweg am Mönchsufer, rund 9 m, nur Fuß- und Radverkehr -->
+<rect x="-26" y="47" width="86.5" height="7" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.5"/><!-- Uferböschung mit Gras zwischen Weg und Wasser -->
+<rect x="-26" y="54" width="86.5" height="8" fill="#2f6b9e" stroke="#2a2622" stroke-width="0.1" /><!-- Kanal, rund 8 m breit -->
+<text x="17.25" y="43.4" font-family="Georgia, serif" font-size="1.6" fill="#1a1a1a" text-anchor="middle" font-style="italic">Mönchsufer</text>
+<text x="17.25" y="59" font-family="Georgia, serif" font-size="1.6" fill="#f4f1ea" text-anchor="middle" font-style="italic">Kanal</text>
+<rect x="-26" y="-24" width="86.5" height="6" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.2" /><!-- Fenchelweg -->
+<text x="-6" y="-20.4" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-style="italic">Fenchelweg</text>
+<rect x="11" y="-18" width="11" height="8" fill="#d9c48f" stroke="#2a2622" stroke-width="0.15" /><!-- Fenchelweg 13, Wohnhaus -->
+<rect x="17" y="-7" width="5" height="4" fill="#5c5442" stroke="#2a2622" stroke-width="0.15" /><!-- Fenchelweg 13, Schuppen -->
+<rect x="49" y="-18" width="10" height="8" fill="#d9c48f" stroke="#2a2622" stroke-width="0.15" /><!-- Fenchelweg 11, Wohnhaus -->
+<text x="16.5" y="-13.2" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Fenchelweg 13</text>
+<text x="54" y="-13.2" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">Fenchelweg 11</text>
+<rect x="-22" y="23" width="11" height="8" fill="#d9c48f" stroke="#2a2622" stroke-width="0.15" /><!-- Mönchsufer 56 -->
+<text x="-16.5" y="27.6" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle">56</text>
+<rect x="48" y="24.5" width="10" height="8" fill="#d9c48f" stroke="#2a2622" stroke-width="0.15" /><!-- Mönchsufer 52 -->
+<text x="53" y="29.1" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle">52</text>
+<rect x="27.5" y="-18" width="3" height="18" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.1"/><!-- Zufahrt über Wegerecht vom Fenchelweg zwischen Nr. 13 und Nr. 11, Kies, 3 m breit, rund 18 m (Entwurf) -->
+<text x="29" y="-9" font-family="Georgia, serif" font-size="0.8" fill="#1a1a1a" text-anchor="middle" font-style="italic">Wegerecht</text>
+<rect x="0" y="0" width="34.5" height="38" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25" stroke-dasharray="1 0.5"/><!-- Grundstück Mönchsufer 54, 34,5 x 38 m, rund 1.310 m² -->
+<rect x="23" y="0" width="11.5" height="10" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.15" /><!-- Kiesplatz 11,5 x 10 m für Volvo und Reisemobil (Entwurf) -->
+<rect x="30.5" y="0.5" width="3.5" height="8.5" fill="none" stroke="#2a2622" stroke-width="0.1" stroke-dasharray="0.4 0.3"/><!-- Stellplatz Reisemobil 3,5 x 8,5 m, Dethleffs Globebus T46 4x4, 6,85 x 2,20 m -->
+<rect x="26.5" y="3.5" width="3.0" height="5.5" fill="none" stroke="#2a2622" stroke-width="0.1" stroke-dasharray="0.4 0.3"/><!-- Stellplatz Volvo EX30, 3,0 x 5,5 m -->
+<rect x="24.0" y="3.8" width="0.4" height="0.4" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Wallbox am Pfosten für den Volvo (Entwurf) -->
+<rect x="12" y="23.5" width="10" height="7.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850 -->
+<rect x="15" y="5" width="5" height="4" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" /><!-- Steinerner Schuppen 5 x 4 m, gedämmt, Proberaum -->
+<text x="17" y="27.6" font-family="Georgia, serif" font-size="1.3" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Cottage</text>
+<text x="17.5" y="7.4" font-family="Georgia, serif" font-size="0.8" fill="#f4f1ea" text-anchor="middle">Proberaum</text>
+<rect x="17.349999999999998" y="31" width="1.1" height="7" fill="#cbbfa2"/><!-- Plattenweg von der Haustür zum Gartentor, Kalkstein -->
+<path d="M20.1 23.5 L20.1 20 L25.5 13 L25.5 10" fill="none" stroke="#cbbfa2" stroke-width="1.1"/><!-- Plattenweg von der Hintertür (Küche) zum Kiesplatz -->
+<path d="M17.5 9 L17.5 12 L20.1 16" fill="none" stroke="#cbbfa2" stroke-width="0.9"/><!-- Trittplatten zum Proberaum -->
+<rect x="17.349999999999998" y="37.7" width="1.1" height="0.3" fill="#a8845a" stroke="#2a2622" stroke-width="0.05" /><!-- Gartentor zum Uferweg -->
+<path d="M0 38 L17.349999999999998 38 M18.45 38 L34.5 38" stroke="#5c5442" stroke-width="0.5"/><!-- Trockenmauer zum Uferweg, 0,8 m hoch -->
+<text x="17.25" y="63" font-family="Georgia, serif" font-size="2.2" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mönchsufer 54 · Lageplan (Entwurf)</text>
+<rect x="44.5" y="60" width="10" height="0.4" fill="#2a2622"/>
+<text x="49.5" y="59.4" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle">10 m</text>
+<path d="M58.0 -23 l-0.8 2 l1.6 0 z" fill="#2a2622"/>
+<text x="58.0" y="-19.8" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle">N</text>
+</svg>

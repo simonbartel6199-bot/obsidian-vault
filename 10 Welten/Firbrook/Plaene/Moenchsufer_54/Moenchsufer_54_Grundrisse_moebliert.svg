@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -3 37 21" width="1850" height="1050">
+<rect x="-2" y="-3" width="37" height="21" fill="#f4f1ea"/>
+<g transform="translate(0,0)"><!-- Cottage · Erdgeschoss -->
+<rect x="-0.5" y="-0.5" width="10.0" height="7.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
+<rect x="0" y="0" width="4.6" height="6.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Wohnzimmer, 29.9 m² -->
+<rect x="0.8" y="6.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach S -->
+<rect x="2.8" y="6.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach S -->
+<rect x="1.6" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach N -->
+<rect x="4.4799999999999995" y="5.3" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele mit Treppe -->
+<rect x="0.0" y="2.05" width="0.04" height="2.3" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Leinwand, motorisch, 100 Zoll, an der Giebelwand -->
+<rect x="0.06" y="2.15" width="0.45" height="2.1" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Lowboard mit Arc Ultra und Blu-ray-Recorder -->
+<rect x="0.06" y="4.35" width="0.4" height="0.16" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sub 4 neben dem Lowboard -->
+<rect x="2.6" y="3.05" width="0.3" height="0.25" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: Beamer XGIMI Horizon 20, 2,7 m vor der Leinwand -->
+<rect x="3.4" y="1.8" width="0.95" height="2.6" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sofa, Dreisitzer, Blick zur Leinwand -->
+<rect x="2.3" y="2.6" width="0.7" height="1.2" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Couchtisch, Eiche -->
+<rect x="4.3" y="1.35" width="0.3" height="0.3" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Era 300 links auf Ständer -->
+<rect x="4.3" y="4.55" width="0.3" height="0.3" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Era 300 rechts auf Ständer -->
+<rect x="1.0" y="0.05" width="2.4" height="0.35" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Bücherregal mit Filmen und Fotobänden -->
+<rect x="0.25" y="5.4" width="0.8" height="0.8" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Lesesessel -->
+<rect x="2.0" y="5.4" width="1.0" height="1.0" fill="#8fa87a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Platz für den Christbaum -->
+<text x="2.30" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Wohnzimmer</text>
+<text x="2.30" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">29,9 m²</text>
+<rect x="4.6" y="0" width="2.0" height="6.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Diele mit Treppe, 13.0 m² -->
+<rect x="5.1499999999999995" y="6.5" width="0.9" height="0.5" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="6.4799999999999995" y="4.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Küche -->
+<rect x="4.65" y="0.1" width="1.0" height="3.6" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe ins Obergeschoss, Eiche, gerade -->
+<rect x="6.15" y="0.15" width="0.4" height="1.6" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Garderobe mit Hakenleiste -->
+<rect x="6.15" y="1.9" width="0.4" height="1.0" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schuhbank -->
+<text x="5.60" y="3.15" font-family="Georgia, serif" font-size="0.225" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Diele mit Treppe</text>
+<text x="5.60" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">13,0 m²</text>
+<rect x="6.6" y="0" width="2.4" height="6.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Küche, 15.6 m² -->
+<rect x="9.0" y="1.0" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach O -->
+<rect x="9.0" y="4.6" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach O -->
+<rect x="7.3" y="6.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach S -->
+<rect x="6.4799999999999995" y="4.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele mit Treppe -->
+<rect x="6.8" y="-0.5" width="0.9" height="0.5" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="7.7" y="0.05" width="0.65" height="0.65" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Hochschrank mit Kühlschrank -->
+<rect x="8.38" y="0.05" width="0.62" height="1.3" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Arbeitsplatte mit Kaffeevollautomat -->
+<rect x="8.38" y="1.4" width="0.615" height="0.89" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Range Cooker Gurari, 90 cm, creme, Haube darüber -->
+<rect x="8.38" y="2.35" width="0.62" height="1.6" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Arbeitsplatte mit Spüle, Küchenmaschine und Era 100 -->
+<rect x="7.55" y="4.5" width="0.85" height="1.2" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Tisch für zwei, Eiche -->
+<rect x="8.45" y="4.3" width="0.5" height="1.6" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sitzbank an der Ostwand -->
+<text x="7.80" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Küche</text>
+<text x="7.80" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">15,6 m²</text>
+<text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Erdgeschoss</text>
+</g>
+<g transform="translate(11.5,0)"><!-- Cottage · Obergeschoss -->
+<rect x="-0.5" y="-0.5" width="10.0" height="7.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
+<rect x="4.6" y="0" width="2.0" height="6.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Flur mit Treppen, 13.0 m² -->
+<rect x="4.65" y="0.1" width="1.0" height="3.6" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe vom Erdgeschoss -->
+<rect x="5.75" y="0.6" width="0.8" height="2.5" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe ins Dachzimmer, steiler, Eiche -->
+<rect x="6.15" y="5.4" width="0.4" height="0.9" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Wäschetruhe -->
+<text x="5.60" y="3.15" font-family="Georgia, serif" font-size="0.225" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Flur mit Treppen</text>
+<text x="5.60" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">13,0 m²</text>
+<rect x="0" y="0" width="4.6" height="4.7" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Schlafzimmer, 21.6 m² -->
+<rect x="1.6" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach N -->
+<rect x="-0.5" y="1.5" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach W -->
+<rect x="4.4799999999999995" y="3.8" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="0.05" y="1.3" width="2.05" height="1.7" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Doppelbett 1,6 m -->
+<rect x="0.05" y="0.75" width="0.45" height="0.45" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Nachttisch mit Era 100 -->
+<rect x="0.05" y="3.05" width="0.45" height="0.45" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Nachttisch -->
+<rect x="3.95" y="0.3" width="0.55" height="1.2" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Kommode -->
+<rect x="3.0" y="0.1" width="0.8" height="0.8" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sessel -->
+<text x="2.30" y="2.25" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Schlafzimmer</text>
+<text x="2.30" y="2.80" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">21,6 m²</text>
+<rect x="0" y="4.7" width="4.6" height="1.8" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Ankleide, 8.3 m² -->
+<rect x="1.8" y="6.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach S -->
+<rect x="4.4799999999999995" y="5.4" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="0.05" y="4.75" width="3.2" height="0.6" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schrankwand -->
+<rect x="0.05" y="5.95" width="2.2" height="0.5" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Hemden- und Pulloverregal -->
+<text x="2.30" y="5.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Ankleide</text>
+<text x="2.30" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">8,3 m²</text>
+<rect x="6.6" y="0" width="2.4" height="4.7" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Bad, 11.3 m² -->
+<rect x="9.0" y="1.6" width="0.5" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach O -->
+<rect x="6.4799999999999995" y="3.8" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="7.6" y="0.05" width="1.35" height="1.2" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Dusche, bodengleich -->
+<rect x="8.4" y="1.4" width="0.55" height="1.0" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschtisch -->
+<rect x="8.3" y="2.6" width="0.65" height="0.55" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- WC -->
+<rect x="6.65" y="0.3" width="0.1" height="0.8" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Handtuchheizkörper -->
+<text x="7.80" y="2.25" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Bad</text>
+<text x="7.80" y="2.80" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">11,3 m²</text>
+<rect x="6.6" y="4.7" width="2.4" height="1.8" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Hauswirtschaft, 4.3 m² -->
+<rect x="7.3999999999999995" y="6.5" width="0.8" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach S -->
+<rect x="6.4799999999999995" y="5.4" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="8.35" y="4.75" width="0.6" height="1.3" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschmaschine und Trockner -->
+<rect x="7.6" y="6.05" width="0.7" height="0.4" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Regal -->
+<text x="7.80" y="5.50" font-family="Georgia, serif" font-size="0.309" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Hauswirtschaft</text>
+<text x="7.80" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">4,3 m²</text>
+<text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Obergeschoss</text>
+</g>
+<g transform="translate(23,0)"><!-- Cottage · Dachzimmer -->
+<rect x="-0.5" y="-0.5" width="10.0" height="7.5" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.5 m -->
+<rect x="0" y="0.6" width="9" height="5.3" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Dachzimmer, 47.7 m² -->
+<rect x="3.6" y="5.8999999999999995" width="1.6" height="1.1" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.6 m nach S -->
+<rect x="-0.5" y="2.5" width="0.5" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
+<rect x="9" y="2.5" width="0.5" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O -->
+<rect x="5.75" y="0.6" width="0.8" height="2.5" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe vom Obergeschoss -->
+<rect x="3.6" y="5.2" width="1.6" height="0.65" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schreibtisch unter der Gaube, Laptop und Kamera -->
+<rect x="4.1" y="4.5" width="0.55" height="0.55" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schreibtischstuhl -->
+<rect x="0.3" y="3.6" width="0.5" height="0.9" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Gitarrenständer, zwei Gitarren -->
+<rect x="0.15" y="4.7" width="0.6" height="0.3" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Verstärker -->
+<rect x="0.05" y="0.65" width="2.0" height="0.9" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Tagesbett für Gäste -->
+<rect x="7.2" y="0.65" width="1.7" height="0.4" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Regal mit Kamerataschen und Objektiven -->
+<rect x="7.8" y="3.6" width="0.8" height="0.8" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sessel -->
+<text x="4.50" y="3.15" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dachzimmer</text>
+<text x="4.50" y="3.70" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">47,7 m²</text>
+<rect x="0" y="0" width="9" height="0.6" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abseite Nord, 5.4 m² -->
+<text x="4.50" y="0.20" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Abseite Nord</text>
+<text x="4.50" y="0.75" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">5,4 m²</text>
+<rect x="0" y="5.9" width="9" height="0.6" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abseite Süd, 5.4 m² -->
+<text x="4.50" y="6.10" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Abseite Süd</text>
+<text x="4.50" y="6.65" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">5,4 m²</text>
+<text x="4.50" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dachzimmer</text>
+</g>
+<g transform="translate(0,11)"><!-- Schuppen · Proberaum -->
+<rect x="-0.4" y="-0.4" width="5.0" height="4.0" fill="#d9c48f"/><!-- Außenwand Kalkbruchstein 0.4 m -->
+<rect x="0" y="0" width="4.2" height="3.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Proberaum, 13.4 m² -->
+<rect x="-0.4" y="1.1" width="0.4" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach W -->
+<rect x="1.6" y="3.2" width="0.9" height="0.4" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="0.3" y="0.3" width="2.0" height="1.8" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schlagzeug auf Teppich -->
+<rect x="3.4" y="0.1" width="0.7" height="0.4" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Gitarrenverstärker -->
+<rect x="3.4" y="0.7" width="0.7" height="0.5" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Bassverstärker -->
+<rect x="3.75" y="1.5" width="0.4" height="1.2" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Regal mit Kabeln und Ständern -->
+<text x="2.10" y="1.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Proberaum</text>
+<text x="2.10" y="2.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">13,4 m²</text>
+<text x="2.10" y="-1.20" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Schuppen · Proberaum</text>
+</g>
+<text x="10.00" y="11.30" font-family="Georgia, serif" font-size="0.500" fill="#1a1a1a" text-anchor="start" font-weight="bold">Legende</text>
+<rect x="10" y="11.9" width="0.8" height="0.6" fill="#d9c48f" stroke="#2a2622" stroke-width="0.04"/>
+<text x="11.10" y="12.40" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Außenwand Kalkbruchstein</text>
+<rect x="10" y="12.8" width="0.8" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/>
+<text x="11.10" y="13.30" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Fenster, im Dach Gaube</text>
+<rect x="10" y="13.700000000000001" width="0.8" height="0.6" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/>
+<text x="11.10" y="14.20" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Haustür / Hintertür</text>
+<rect x="10" y="14.600000000000001" width="0.8" height="0.6" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/>
+<text x="11.10" y="15.10" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Abseite unter 1 m</text>
+<rect x="10" y="15.5" width="0.8" height="0.6" fill="#a8845a" stroke="#2a2622" stroke-width="0.04"/>
+<text x="11.10" y="16.00" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">altes Möbel, Eiche</text>
+<rect x="19" y="11.9" width="0.8" height="0.6" fill="#c9a77c" stroke="#2a2622" stroke-width="0.04"/>
+<text x="20.10" y="12.40" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Holz, schlicht</text>
+<rect x="19" y="12.8" width="0.8" height="0.6" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.04"/>
+<text x="20.10" y="13.30" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Technik</text>
+<rect x="19" y="13.700000000000001" width="0.8" height="0.6" fill="#b9a7a0" stroke="#2a2622" stroke-width="0.04"/>
+<text x="20.10" y="14.20" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Polster, Textil</text>
+<rect x="19" y="14.600000000000001" width="0.8" height="0.6" fill="#cfe0e6" stroke="#2a2622" stroke-width="0.04"/>
+<text x="20.10" y="15.10" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="start">Sanitär</text>
+<rect x="27" y="15.5" width="5" height="0.2" fill="#2a2622"/><!-- Maßstab 5 m -->
+<text x="29.50" y="15.20" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="middle">5 m</text>
+<path d="M33.5 -2.5 l-0.5 1.3 l1 0 z" fill="#2a2622"/>
+<text x="33.50" y="-0.60" font-family="Georgia, serif" font-size="0.450" fill="#1a1a1a" text-anchor="middle">N</text>
+<text x="16.50" y="17.30" font-family="Georgia, serif" font-size="0.700" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mönchsufer 54 · Grundrisse (Entwurf) · möbliert</text>
+</svg>
