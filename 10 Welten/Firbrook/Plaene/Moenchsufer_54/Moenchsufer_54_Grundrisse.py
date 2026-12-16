@@ -49,7 +49,7 @@ RAEUME = [
               ("Couchtisch, Eiche", 2.3, 2.6, 0.7, 1.2, "holz"),
               ("Era 300 links auf Ständer", 4.3, 1.35, 0.3, 0.3, "modern"),
               ("Era 300 rechts auf Ständer", 4.3, 4.55, 0.3, 0.3, "modern"),
-              ("Kaminofen auf Steinplatte, am Schornstein im Westgiebel, Modell offen", 0.05, 0.4, 0.75, 0.75, "modern"),
+              ("Kaminofen auf Steinplatte, am Schornstein im Westgiebel", 0.05, 0.4, 0.75, 0.75, "modern"),
               ("Bücherregal mit Filmen und Fotobänden", 1.6, 0.05, 2.4, 0.35, "holz"),
               ("Lesesessel", 0.25, 5.4, 0.8, 0.8, "stoff"),
               ("Platz für den Christbaum", 2.0, 5.4, 1.0, 1.0, "gruen")]),
