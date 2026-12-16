@@ -15,7 +15,7 @@
 | **Name** | Simon Bartel |
 | **Geburtsdatum** | 6. Januar 1999 · 27 Jahre |
 | **Körpergröße** | 1,73 m |
-| **Wohnort** | Mönchsufer 14, Klosterbrunn |
+| **Wohnort** | Mönchsufer 54, Klosterbrunn |
 | **Beruf und Arbeitgeber** | Notfallsanitäter in der Hausarztpraxis Dr. Valérie Côté im Medizinischen Versorgungszentrum, Kirchacker |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache · Malteser Rettungsdienst, ehrenamtlich auf dem RTW · Freie evangelische Gemeinde, Band · Automobilclub Salzpass, Firglen Racing |
@@ -80,7 +80,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 ### V · Herkunft und Familie
 
-**Aufgewachsen** ist Simon im Holzhaus seiner Eltern in Kirchacker, am Rand zwischen Ziegenweiden und Aubry-Ring, in einer Familie, in der immer jemand arbeitete und trotzdem jemand da war. Geboren wurde er im Krankenhaus in Klosterbrunn, ein paar hundert Meter vom Cottage seiner Großeltern am Mönchsufer, in dem er heute wohnt.
+**Aufgewachsen** ist Simon im Holzhaus seiner Eltern in Kirchacker, am Rand zwischen Ziegenweiden und Aubry-Ring, in einer Familie, in der immer jemand arbeitete und trotzdem jemand da war. Geboren wurde er im Krankenhaus in Klosterbrunn, knapp einen Kilometer vom Cottage seiner Großeltern am Mönchsufer, in dem er heute wohnt.
 
 **Familie:**
 
@@ -98,7 +98,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 ### VI · Wohnen
 
-**Wo und seit wann.** Simon wohnt allein im Cottage seiner Großeltern am **Mönchsufer 14** in Klosterbrunn, zweigeschossig, aus honigfarbenem Kalkbruchstein, mit Steinplattendach und dem Garten zum Kanal. Eingezogen ist er im Frühjahr 2024, als Gérald und Isabel ins Pflegeheim am Aubry-Ring gingen und ihm das Haus überschrieben. Davor wohnte er zur Miete in einer kleinen Wohnung in Klosterbrunn, nah an der Rettungswache der Malteser. Das Haus und die Gegend beschreiben der Gebäudeführer (ST-29) und der Viertelband Nordwest.
+**Wo und seit wann.** Simon wohnt allein im Cottage seiner Großeltern am **Mönchsufer 54** in Klosterbrunn, zweigeschossig, aus honigfarbenem Kalkbruchstein, mit Steinplattendach und dem Garten zum Kanal. Eingezogen ist er im Frühjahr 2024, als Gérald und Isabel ins Pflegeheim am Aubry-Ring gingen und ihm das Haus überschrieben. Davor wohnte er zur Miete in einer kleinen Wohnung in Klosterbrunn, nah an der Rettungswache der Malteser. Das Haus und die Gegend beschreiben der Gebäudeführer (ST-29) und der Viertelband Nordwest.
 
 **Form.** Eigentum, überschrieben von den Großeltern. Die Haustür ist salbeigrün, an der Hauswand zum Kanal sitzt die Hochwassermarke von 1927. Im Flur hängt das Meisterfoto der Großmutter von 1989, und das bleibt dort.
 
@@ -190,7 +190,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Kochen.** Pragmatisch unter der Woche, ehrgeizig am letzten Sonntag im Monat, wenn er mit Cailean Iwanow zusammen für den langen Tisch der Gemeinde kocht. Dann gibt es Schmorgerichte für dreißig Leute und einen Wettbewerb, den keiner zugibt. Das Kochen hat er bei der Mutter gelernt, die Großmengen in der Gemeinde.
 
-**Auswärts.** Samstags frühstückt er im Café am Park, über die Brücke vom Mönchsufer, wo er Cecil Wolstenholme meistens schon an seinem Tisch trifft. Nach dem Übungsabend am Dienstag sitzt er im Wirtshaus am Eannaplatz. An Spieltagen holt er sich die Wurst an der Ostkurve, am Ring das, was im Fahrerlager gerade auf dem Grill liegt.
+**Auswärts.** Samstags frühstückt er im Café am Park, zehn Minuten zu Fuß vom Mönchsufer, wo er Cecil Wolstenholme meistens schon an seinem Tisch trifft. Nach dem Übungsabend am Dienstag sitzt er im Wirtshaus am Eannaplatz. An Spieltagen holt er sich die Wurst an der Ostkurve, am Ring das, was im Fahrerlager gerade auf dem Grill liegt.
 
 **Trinken.** Morgens schwarzen Kaffee, zwei Tassen, bevor er spricht. Tagsüber Wasser und Mate. Alkohol trinkt er wenig, weil er an der Hauptwache Stufe 1 ist und der Piepser immer mitgeht. Nach dem letzten Rennen der Saison und an Abenden, an denen er nicht erreichbar sein muss, trinkt er ein Bier der Klosterbrauerei.
 
@@ -206,7 +206,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 | E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Zimmer unterm Dach, sonntags in der Kirche |
 | E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Zimmer unterm Dach |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
-| Auto | Volvo EX30 P8 AWD, Core, Modelljahr 2027, geleast | Crystal White Metallic; 428 PS, Allrad, 69 kWh, bis 450 km (WLTP), 0–100 in 3,6 s | am Mönchsufer 14 |
+| Auto | Volvo EX30 P8 AWD, Core, Modelljahr 2027, geleast | Crystal White Metallic; 428 PS, Allrad, 69 kWh, bis 450 km (WLTP), 0–100 in 3,6 s | am Mönchsufer 54 |
 | Reisemobil | Dethleffs Globebus Performance T 46 4×4, gebraucht gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2–3 Schlafplätze, beheizte Heckgarage | *(offen)* |
 | Rennwagen | Audi RS 3 LMS TCR, Design „Axalta Audi #87“ | gehört dem Team | Werkstatt Griffin, Candlewick |
 | Rennanzug | Alpinestars, Design „Axalta Audi #87“ | Marineblau mit Rot und Regenbogen | in der Heckgarage des Reisemobils |
@@ -227,11 +227,11 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 
 ### XIII · Fortbewegung
 
-**Im Alltag.** Vom Mönchsufer bis zum Versorgungszentrum am Aubry-Ring sind es rund 3,6 km quer durch die Stadt (auf dem Stadtplan gemessen). Er fährt sie mit dem Volvo, morgens kurz nach sieben, wenn die Straßen noch leer sind, in wenigen Minuten. In die Dörfer kommt er mit der Rollenden Praxis, die er und Dr. Côté abwechselnd fahren. Abends in der Stadt, zum Stadion, in die Arena oder zum Eannaplatz, nimmt er die Straßenbahn, damit er danach nicht mehr fahren muss.
+**Im Alltag.** Vom Mönchsufer bis zum Versorgungszentrum am Aubry-Ring sind es rund 4,0 km quer durch die Stadt (auf dem Stadtplan gemessen). Er fährt sie mit dem Volvo, morgens kurz nach sieben, wenn die Straßen noch leer sind, in wenigen Minuten. In die Dörfer kommt er mit der Rollenden Praxis, die er und Dr. Côté abwechselnd fahren. Abends in der Stadt, zum Stadion, in die Arena oder zum Eannaplatz, nimmt er die Straßenbahn, damit er danach nicht mehr fahren muss.
 
 **Auf Strecke.** An Rennwochenenden fährt er mit dem Reisemobil an den Ring und bleibt dort. Zu Festivals und auf Touren über die Pässe geht es ebenfalls mit dem Reisemobil. Für alles, was schnell gehen muss, oder wenn er Leute mitnimmt, ist es der Volvo.
 
-**Alarm.** Tagsüber ist er von der Praxis aus in zwei Minuten zu Fuß an der Hauptwache, rund 150 m. Nachts fährt er von zu Hause aus mit dem Volvo hin, rund 3,6 km, wenige Minuten bei freien Straßen.
+**Alarm.** Tagsüber ist er von der Praxis aus in zwei Minuten zu Fuß an der Hauptwache, rund 150 m. Nachts fährt er von zu Hause aus mit dem Volvo hin, rund 4,0 km, wenige Minuten bei freien Straßen.
 
 **Wie er fährt.** Im Alltag ruhig, vorausschauend und regelkonform. Was er im Rennwagen kann, muss er auf der Straße niemandem beweisen. Am Steuer des Löschfahrzeugs als Maschinist ist er gelassen und präzise. Auf der Rennstrecke ist er schnell, bremst spät und fährt sauber, und genau so redet er danach am Funk.
 
