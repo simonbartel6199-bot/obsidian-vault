@@ -85,7 +85,7 @@ Der Dampf treibt im Maschinenhaus die Turbine; neben ihr steht, grün gestrichen
 
 **Die Wasserkraft.** Am Mühlkanal in der Neustadt und an den Bächen laufen kleine Wasserkraftwerke, manche in alten Mühlen. Sie liefern das ganze Jahr, am meisten zur Schneeschmelze, am wenigsten im Spätwinter, wenn die Bäche zugefroren sind.
 
-**Der MacPherson-Hof.** Der Hof versorgt sich mit seiner Biogasanlage selbst und speist höchstens einen Überschuss ins Netz *(offen: Leistung der Anlage, kommt mit dem Hausbuch des Hofes)*.
+**Der MacPherson-Hof.** Der Hof versorgt sich mit seiner Biogasanlage selbst: Aus dem eigenen Mist und dem von Höfen der Unterstadt macht das Blockheizkraftwerk rund 30 kW Strom und heizt die Käserei und beide Wohnhäuser; was der Hof nicht braucht, geht ins Netz ([[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]]).
 
 **Das Umspannwerk.** An der Senovirastraße verbindet das Umspannwerk das Tal mit dem 110-kV-Netz außerhalb. Hier gleicht das Tal aus: Im Winter, wenn das Heizkraftwerk voll läuft, gibt es Strom ab, im Sommer bezieht es dazu.
 

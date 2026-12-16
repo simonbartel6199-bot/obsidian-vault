@@ -53,7 +53,7 @@ Nach Stellplatz: erst die Maschinenhalle von Tor 1 im Westen bis Tor 4, dann der
 
 **Sondertechnik.** Heckkraftheber mit 11.682 kg Hubkraft, Frontkraftheber mit 5.300 kg und Frontzapfwelle für das Frontmähwerk; Heckzapfwelle 540 und 1.000 U/min. Bereifung 600/65 R34 vorn und 710/75 R42 hinten.
 
-**Besonderheiten.** Der jüngste und stärkste Traktor des Hofs. Er fährt die Mähkombination aus Front- und Heckmähwerk und zieht, was schwer ist: den großen Ladewagen, das Fass mit 10.000 l, den Miststreuer und die Wiesenwalze, die mindestens 120 PS braucht. Mit 2,75 m Breite hat er ein Tor für sich.
+**Besonderheiten.** Der jüngste und stärkste Traktor des Hofs. Er fährt die Mähkombination aus Front- und Heckmähwerk und zieht, was schwer ist: den großen Ladewagen, das Fass mit 10.000 l, den Miststreuer, mit dem Kipper den Mist von den Höfen der Unterstadt und die Wiesenwalze, die mindestens 120 PS braucht. Mit 2,75 m Breite hat er ein Tor für sich.
 
 ### Favorit · Fendt Favorit 515 C · 1998 · Maschinenhalle, Tor 2
 

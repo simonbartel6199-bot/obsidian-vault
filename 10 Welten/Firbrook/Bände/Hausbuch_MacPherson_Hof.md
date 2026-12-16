@@ -383,9 +383,9 @@ Jedes Feld hat 63,7 m²; zusammen sind es 572,7 m². Der größte Ladewagen ist 
 
 ### Die Biogasanlage
 
-**Fermenter und Gärrestlager.** Zwei runde Behälter von je 10 m Durchmesser in der Südostecke, mit grünen Dächern aus Folie. In den Fermenter kommt der Mist aus dem Laufstall und vom Futterplatz; was vergoren ist, geht ins Gärrestlager und von dort als Dünger auf die Wiesen.
+**Fermenter und Gärrestlager.** Zwei runde Behälter von je 10 m Durchmesser in der Südostecke, mit grünen Dächern aus Folie. In den Fermenter kommen der Mist aus dem Laufstall und vom Futterplatz, rund 200 t im Jahr, und rund 1.000 t Mist von den Höfen Larivière, Fournel, Wiegand und Ducharme in der Unterstadt; ihn holt der Hof etwa zweimal die Woche mit dem Vario und dem Kipper. Was vergoren ist, geht ins Gärrestlager und von dort als Dünger auf die eigenen Wiesen und zurück an die Höfe, die den Mist geliefert haben.
 
-**Häuschen des Blockheizkraftwerks, 8 × 5 m.** Gemauert, mit einer Tür nach Westen. Darin der Gasmotor mit dem Generator, der Wärmespeicher für 5.000 l, die Gaskühlung mit dem Filter und der Schaltschrank. Die Wärme geht über die Nahwärmeleitung in die Käserei und in beide Wohnhäuser, der Strom ins Netz und an die Ladestation des Kramer.
+**Häuschen des Blockheizkraftwerks, 8 × 5 m.** Gemauert, mit einer Tür nach Westen. Darin der Gasmotor mit dem Generator, rund 30 kW Strom, der Wärmespeicher für 5.000 l, die Gaskühlung mit dem Filter und der Schaltschrank. Die Wärme geht über die Nahwärmeleitung in die Käserei und in beide Wohnhäuser, der Strom ins Netz und an die Ladestation des Kramer.
 
 ### Carport und Unterstand
 
