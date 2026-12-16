@@ -11,3 +11,4 @@ for s in personen.py personen_notizen.py geschichte_notizen.py bauwerke_notizen.
 done
 echo "== personen_ids.py abschluss"; python3 personen_ids.py abschluss
 echo "== pruefen_personen.py"; python3 pruefen_personen.py | tail -8
+echo "== Grafiken"; sh Grafiken/alle_grafiken.sh

@@ -1,0 +1,36 @@
+# Erzeugt die Grafiken und Lesefassungen von Firbrook neu, wenn sich eine ihrer Quellen oder Skripte ändert.
+# Skripte: 10 Welten/Firbrook/Werkzeuge/Grafiken/ · Ausgabe: 10 Welten/Firbrook/Grafiken/
+name: Grafiken
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '10 Welten/Firbrook/Erzählgrundlagen/Terminkalender.md'
+      - '10 Welten/Firbrook/Erzählgrundlagen/Persoenliche_Terminkalender.md'
+      - '10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md'
+      - '10 Welten/Firbrook/Werkzeuge/Grafiken/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grafiken
+  cancel-in-progress: false
+
+jobs:
+  erzeugen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Grafiken erzeugen
+        run: sh "10 Welten/Firbrook/Werkzeuge/Grafiken/alle_grafiken.sh"
+      - name: Grafiken committen
+        run: |
+          git config user.name "Grafiken"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '10 Welten/Firbrook/Grafiken'
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Grafiken: neu erzeugt"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
