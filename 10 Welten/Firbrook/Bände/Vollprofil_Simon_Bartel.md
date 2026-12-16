@@ -102,7 +102,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 **Form.** Eigentum, überschrieben von den Großeltern. Die Haustür ist salbeigrün, an der Hauswand zum Kanal sitzt die Hochwassermarke von 1927. Im Flur hängt das Meisterfoto der Großmutter von 1989, und das bleibt dort.
 
-**Seine Räume.** Oben unter dem Dach liegt das Zimmer mit Blick auf den Kanal. Dort hängen die beiden Gitarren an der Wand, und auf dem Schreibtisch liegt die Kamera. Sein eigentlicher Raum ist aber der steinerne Schuppen hinten im Garten. Mit Großvaters Hilfe hat er ihn gedämmt, und dort steht das Schlagzeug. Die Nachbarn hören es nur, wenn die Tür offen ist.
+**Seine Räume.** Oben unter dem Dach liegt das Zimmer mit Blick auf den Kanal, mit dem Schreibtisch, dem Gaming-PC und dem Simracing-Lenkrad. Die Kamera liegt im Wohnzimmer im Sideboard. Sein eigentlicher Raum ist aber der steinerne Schuppen hinten im Garten. Mit Großvaters Hilfe hat er ihn gedämmt, und dort stehen das Schlagzeug und die beiden Gitarren. Die Nachbarn hören es nur, wenn die Tür offen ist.
 
 **Was ihm das Wohnen bedeutet.** Das Haus ist sein Lebensprojekt, und zugleich lässt er es so, wie es war. Er hat die Heizung erneuert, Haustechnik Bartel natürlich, und den Schuppen ausgebaut. Den Garten pflegt er so, wie die Großmutter ihn angelegt hat, mit Rosen, Stockrosen und dem Apfelbaum am Wasser. Bei jedem Besuch fragt der Großvater, ob die Heizkörper warm werden.
 
@@ -202,9 +202,9 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 | Kreuzkette | feine goldene Kordelkette, schlichter Kreuzanhänger | auf Brustbeinhöhe | um den Hals |
 | Brille | Ray-Ban, runde Panto-Form | dünne schwarze Metallfassung, klare Gläser | auf der Nase, nachts auf dem Nachttisch |
 | Meldeempfänger | Piepser der Feuerwehr | geht immer mit, Stufe 1 | am Gürtel, nachts neben der Brille |
-| Kamera | Sony Alpha 7 IV mit Sigma 24-70 mm F2.8 DG DN II Art und Sigma 70-200 mm F2.8 DG DN OS Sports | Vollformat, beide Objektive lichtstark | Zimmer unterm Dach, unterwegs im Rucksack |
-| E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Zimmer unterm Dach, sonntags in der Kirche |
-| E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Zimmer unterm Dach |
+| Kamera | Sony Alpha 7 IV mit Sigma 24-70 mm F2.8 DG DN II Art und Sigma 70-200 mm F2.8 DG DN OS Sports | Vollformat, beide Objektive lichtstark | im Sideboard im Wohnzimmer, unterwegs im Rucksack |
+| E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Proberaum, sonntags in der Kirche |
+| E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Proberaum |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
 | Auto | Volvo EX30 P8 AWD, Core, Modelljahr 2027, geleast | Crystal White Metallic; 428 PS, Allrad, 69 kWh, bis 450 km (WLTP), 0–100 in 3,6 s | am Mönchsufer 54 |
 | Reisemobil | Dethleffs Globebus Performance T 46 4×4, gebraucht gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2–3 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
