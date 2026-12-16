@@ -6,7 +6,7 @@
 
 **Zweck:** die wiederkehrenden Termine der sieben, je Person an einer Stelle. Er beantwortet, wo jemand an einem beliebigen Tag gerade ist.
 
-**Aufnahmekriterium:** nur feststehende Termine — Arbeitszeiten, Dienste, Gottesdienste, Übungen, Rennen, Vereinstermine mit fester Regel. Private Gewohnheiten und regelmäßige Unternehmungen allein oder mit anderen stehen nicht hier ([[Vollprofile|Vollprofil]], Kapitel XIV). Einmalige Termine stehen in den Chroniken.
+**Aufnahmekriterium:** nur feststehende Termine — Arbeitszeiten, Dienste, Gottesdienste, Übungen, Rennen, Vereinstermine mit fester Regel. Private Gewohnheiten und regelmäßige Unternehmungen allein oder mit anderen stehen nicht hier ([[Vollprofile|Vollprofil]], Kapitel XIV). Einmalige Termine stehen in den Chroniken *(offen)*.
 
 **Uhrzeiten:** Laufende Termine stehen immer mit fester Uhrzeit.
 

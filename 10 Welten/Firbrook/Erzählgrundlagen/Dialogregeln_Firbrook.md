@@ -65,11 +65,11 @@
 
 **Jede der sieben hat ihre Stimme im [[Vollprofile|Vollprofil]]**, im Kasten am Ende von Kapitel XV: Sprachmuster, Referenzsatz, Beispielsätze und wie sie Nachrichten schreibt.
 
-**Vor jedem Dialog die Prüffrage:** *Könnte das nur diese eine Person sagen?* Wenn nein, Stimmenbuch oder [[Vollprofile|Vollprofil]] aufschlagen.
+**Vor jedem Dialog die Prüffrage:** *Könnte das nur diese eine Person sagen?* Wenn nein, Stimmenbuch *(offen)* oder [[Vollprofile|Vollprofil]] aufschlagen.
 
 **Sprachmarker wandern nicht zwischen Figuren.** Ein Wort, eine Floskel, ein Tick gehört einer Figur allein; niemand antwortet ihr damit, keine andere benutzt ihn. *Dar fia!* sagt unter den sieben nur Rhiannon, „Doc“ zu Simon nur Esme.
 
-**Das Stimmenbuch** ist die Kompaktfassung der Stimmen aller sieben, damit beim Erzählen nicht jedes [[Vollprofile|Vollprofil]] einzeln aufgeschlagen werden muss. **Das Vollprofil führt, das Stimmenbuch spiegelt:** Ändert sich der Kasten im Vollprofil, läuft das Stimmenbuch mit.
+**Das Stimmenbuch** *(offen)* ist die Kompaktfassung der Stimmen aller sieben, damit beim Erzählen nicht jedes [[Vollprofile|Vollprofil]] einzeln aufgeschlagen werden muss. **Das Vollprofil führt, das Stimmenbuch spiegelt:** Ändert sich der Kasten im Vollprofil, läuft das Stimmenbuch mit.
 
 **Wiederkehrende Nebenfiguren**, die oft sprechen, dürfen einen eigenen, kürzeren Eintrag im Stimmenbuch bekommen.
 
@@ -129,7 +129,7 @@
 
 **Nachrichten stehen so da, wie sie getippt wurden**: mit Emojis, Satzzeichen, Kleinschreibung, in Raten, ein Link ohne Kommentar. **Nicht geglättet, nicht zusammengefasst.**
 
-**Jede schreibt anders.** Simon schickt Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Wie die sieben schreiben, steht im Kasten ihres [[Vollprofile|Vollprofils]] und im Stimmenbuch.
+**Jede schreibt anders.** Simon schickt Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Wie die sieben schreiben, steht im Kasten ihres [[Vollprofile|Vollprofils]] und im Stimmenbuch *(offen)*.
 
 **Was in welcher Gruppe und auf welchem Weg geschrieben wird**, steht im [[Privates_Netz_Firbrook#9 · Wo und wie man sich austauscht|Privaten Netz, Abschnitt 9]].
 

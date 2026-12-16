@@ -446,7 +446,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 #### Den ganzen Advent über
 
-**1. bis 23. Dezember, täglich 18 Uhr — Der lebendige Adventskalender: jeden Abend ein Fenster bei einem Haus, einer Werkstatt oder einem Verein (Plan im Themenband Weihnachten und Advent, Kapitel 9)** · wechselnd in der Stadt · die Kirchengemeinden der Stadt · *fest* · für alle
+**1. bis 23. Dezember, täglich 18 Uhr — Der lebendige Adventskalender: jeden Abend ein Fenster bei einem Haus, einer Werkstatt oder einem Verein, am 24. die offenen Kirchentüren zu den Christvespern als letztes Fenster (Plan im Themenband Weihnachten und Advent, Kapitel 9)** · wechselnd in der Stadt · die Kirchengemeinden der Stadt · *fest* · für alle
 
 **Im Advent — Weihnachtsschmuck in der ganzen Stadt; Weihnachtsbäume, Girlanden und Kränze an Rathaus, Bibliothek, Bahnhof und Krankenhaus; Bäume und Licht an Arena, Stadion und Rennstrecke** · ganze Stadt · Stadt und die jeweiligen Häuser · *beweglich*
 
@@ -533,6 +533,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **Sonntag vor dem 3. Advent — Friedenslicht** · Kathedrale · Pfadfinderstamm Firbrook · *beweglich* · für alle
 
 **Freitag vor dem 3. Advent — Adventssingen der Grundschule Klosterbrunn auf den Stationen** · Krankenhaus · Grundschule Klosterbrunn · *beweglich* · für Patientinnen und Patienten
+
+**Freitag vor dem 3. Advent, ab 19:30 Uhr — Bands aus dem Tal auf der Bühne vor der Kathedrale** · Weihnachtsmarkt, Hauptplatz · Stadt, Amt 80 Wirtschaft und Tourismus · *beweglich* · für alle
 
 **Samstag vor dem 3. Advent, 19 Uhr — Weihnachtsoratorium** · Kathedrale · Domchor · *beweglich* · für alle
 

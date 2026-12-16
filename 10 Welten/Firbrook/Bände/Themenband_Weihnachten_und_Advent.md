@@ -53,7 +53,7 @@
 
 | Teil | Wo | Stände | Was dort ist |
 |---|---|---|---|
-| **Hauptplatz** | das halbe Oval vor Rathaus und Kathedrale, um Grahams Brunnen | rund 30 | die Mitte des Marktes: im Brunnen der große Weihnachtsbaum, ringsum Essen, Glühwein und die großen Handwerksstände, an der Südseite ein altes Kettenkarussell, vor dem Westbau der Kathedrale die Bühne für Chöre und Musik |
+| **Hauptplatz** | das halbe Oval vor Rathaus und Kathedrale, um Grahams Brunnen | rund 30 | die Mitte des Marktes: im Brunnen der große Weihnachtsbaum, ringsum Essen, Glühwein und die großen Handwerksstände, an der Südseite ein altes Kettenkarussell, vor dem Westbau der Kathedrale die Bühne für Chöre und Musik, am Freitag vor dem 3. Advent ab 19:30 Uhr für Bands aus dem Tal |
 | **Zunftgasse** | von der Südwestecke des Platzes rund 150 m weit | rund 12 | die Gasse des Handwerks; die Läden der Gasse stellen ihre Stände vor die eigene Tür, Kerzen Aubert und Goldschmiede Beaton |
 | **Isobelgasse** | hinter dem Rathaus rund 150 m weit | rund 10 | Glas, Holz und Papier; Faber bläst die Kugeln im Laden, sein Stand steht davor |
 | **Litumaraplatz** | der kleine Platz zum Burghügel | rund 8 | der Platz für die Kleinsten: ein Karussell mit Handkurbel, Bratäpfel und Kinderpunsch; in der längsten Nacht sieht man von hier das Sonnenfeuer |
@@ -372,7 +372,7 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 
 **Das Lied der Säumer.** Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, zum Schluss das Lied der Säumer, und die Leute bleiben auf dem Markt stehen, bis es verklungen ist.
 
-**Der lebendige Adventskalender.** Die Kirchengemeinden der Stadt richten ihn gemeinsam aus: die Kathedrale St. Nikolaus, die Kirche der Unterstadt, die Gärtnerkirche, die Feldkirche und die Freie evangelische Gemeinde. Vom 1. bis zum 23. Dezember öffnet jeden Abend um 18 Uhr ein Haus, eine Werkstatt oder ein Verein in der Stadt ein geschmücktes Fenster mit der Zahl des Tages. Ein Lied, eine kurze Geschichte oder ein Gebet, danach etwas Warmes und ein kleines Erlebnis; nach einer halben Stunde ist es vorbei. Wer etwas mitbringt, legt es in den Korb für den Speicherbrauch. Den Plan hängen die Gemeinden im November in den Kirchen aus.
+**Der lebendige Adventskalender.** Die Kirchengemeinden der Stadt richten ihn gemeinsam aus: die Kathedrale St. Nikolaus, die Kirche der Unterstadt, die Gärtnerkirche, die Feldkirche und die Freie evangelische Gemeinde. Vom 1. bis zum 23. Dezember öffnet jeden Abend um 18 Uhr ein Haus, eine Werkstatt oder ein Verein in der Stadt ein geschmücktes Fenster mit der Zahl des Tages; am 24. sind die offenen Kirchentüren zu den Christvespern das letzte Fenster. Ein Lied, eine kurze Geschichte oder ein Gebet, danach etwas Warmes und ein kleines Erlebnis; nach einer halben Stunde ist es vorbei. Wer etwas mitbringt, legt es in den Korb für den Speicherbrauch. Den Plan hängen die Gemeinden im November in den Kirchen aus.
 
 | Tag | Wo | Gastgeber | Was es gibt |
 |---|---|---|---|
