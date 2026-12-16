@@ -35,7 +35,7 @@
 <circle cx="20.6" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="21.6" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="5" cy="35" r="2.8" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Apfelbaum im Vorgarten, zum Kanal hin -->
-<rect x="24" y="36.6" width="2.2" height="0.6" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.15" /><!-- Holzbank an der Mauer, Blick über den Uferweg auf den Kanal -->
+<rect x="24" y="36.6" width="2.2" height="0.6" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.15" /><!-- Holzbank an der Gartenmauer, Blick über den Uferweg auf den Mühlkanal -->
 <circle cx="27.2" cy="36.3" r="0.3" fill="#2a2622" stroke="#2a2622" stroke-width="0.05"/><!-- Feuerkorb Verona, Ø 60 cm, neben der Bank (Entwurf) -->
 <rect x="14" y="17" width="8" height="6.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.1" /><!-- Terrasse hinter dem Haus, Kalksteinplatten, 8 x 6,5 m (Entwurf) -->
 <rect x="15" y="18.5" width="2.0" height="1.0" fill="#a8845a" stroke="#2a2622" stroke-width="0.05" /><!-- Gartentisch, Eiche, mit vier Stühlen -->
@@ -53,7 +53,7 @@
 <text x="6" y="15.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle" font-style="italic">Feuerplatz</text>
 <text x="28.7" y="11.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle" font-style="italic">Kiesplatz</text>
 <text x="17.25" y="40.5" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mönchsufer 54 · Garten (Entwurf)</text>
-<text x="17.25" y="42.3" font-family="Georgia, serif" font-size="0.8" fill="#5a584f" text-anchor="middle" font-style="italic">Uferweg und Kanal im Süden</text>
+<text x="17.25" y="42.3" font-family="Georgia, serif" font-size="0.8" fill="#5a584f" text-anchor="middle" font-style="italic">Uferweg und Mühlkanal im Süden</text>
 <rect x="28.5" y="43.3" width="5" height="0.25" fill="#2a2622"/>
 <text x="31.0" y="43.1" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle">5 m</text>
 <path d="M37.0 -2 l-0.8 2 l1.6 0 z" fill="#2a2622"/>

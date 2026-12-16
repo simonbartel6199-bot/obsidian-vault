@@ -41,11 +41,13 @@ def zeichnung(garten):
 
     if not garten:
         # Umgebung: Uferweg, Kanal, Nachbarn, Fenchelweg
-        rect(x0, 38, bb, 9, P["papier"], "Uferweg am Mönchsufer, rund 9 m, nur Fuß- und Radverkehr", sw=0.2)
-        rect(x0, 47, bb, 7, P["gruen"], "Uferböschung mit Gras zwischen Weg und Wasser", sw=0.05, extra='fill-opacity="0.5"')
-        rect(x0, 54, bb, 8, P["wasser"], "Kanal, rund 8 m breit", sw=0.1)
-        txt(GB / 2, 43.4, "Mönchsufer", 1.6, kursiv=True)
-        txt(GB / 2, 59, "Kanal", 1.6, P["papier"], kursiv=True)
+        rect(x0, 38, bb, 5, P["kies"], "Mönchsufer, Uferweg 5 m, Kies, nur Fuß- und Radverkehr", sw=0.2)
+        rect(x0, 43, bb, 10.5, P["gruen"], "Grasstreifen mit Weiden zwischen Weg und Wasser", sw=0.05, extra='fill-opacity="0.5"')
+        for wx in (-18, 2, 26, 50): kreis(wx, 48, 2.6, P["gruen"], "Weide am Mühlkanal")
+        w(f'<path d="M{x0} 53.7 L{x0 + bb} 53.7" stroke="{P["bau"]}" stroke-width="0.5"/><!-- niedrige Mauer von 1927 am Wasser -->')
+        rect(x0, 54, bb, 8, P["wasser"], "Mühlkanal, Westarm, rund 8 m breit", sw=0.1)
+        txt(GB / 2, 41.4, "Mönchsufer", 1.4, kursiv=True)
+        txt(GB / 2, 59, "Mühlkanal (Westarm)", 1.6, P["papier"], kursiv=True)
         rect(x0, -24, bb, 6, P["papier"], "Fenchelweg", sw=0.2)
         txt(-6, -20.4, "Fenchelweg", 1.4, kursiv=True)
         rect(11, -18, 11, 8, P["stein"], "Fenchelweg 13, Wohnhaus")
@@ -84,7 +86,7 @@ def zeichnung(garten):
         for x in (12.4, 13.4, 14.4, 15.4, 16.4, 19.6, 20.6, 21.6):
             kreis(x, 31.6, 0.35, P["rot"], "Stockrosen an der Hauswand")
         kreis(5, 35, 2.8, P["gruen"], "Apfelbaum im Vorgarten, zum Kanal hin")
-        rect(24, 36.6, 2.2, 0.6, P["bank"], "Holzbank an der Mauer, Blick über den Uferweg auf den Kanal")
+        rect(24, 36.6, 2.2, 0.6, P["bank"], "Holzbank an der Gartenmauer, Blick über den Uferweg auf den Mühlkanal")
         kreis(27.2, 36.3, 0.3, P["kontur"], "Feuerkorb Verona, Ø 60 cm, neben der Bank (Entwurf)", sw=0.05)
         # hinter dem Haus
         rect(14, 17, 8, 6.5, P["weg"], "Terrasse hinter dem Haus, Kalksteinplatten, 8 x 6,5 m (Entwurf)", sw=0.1)
@@ -102,7 +104,7 @@ def zeichnung(garten):
         txt(6, 15.2, "Feuerplatz", 0.7, kursiv=True)
         txt(28.7, 11.2, "Kiesplatz", 0.7, kursiv=True)
         txt(GB / 2, GH + 2.5, "Mönchsufer 54 · Garten (Entwurf)", 1.4, fett=True)
-        txt(GB / 2, GH + 4.3, "Uferweg und Kanal im Süden", 0.8, P["schrift2"], kursiv=True)
+        txt(GB / 2, GH + 4.3, "Uferweg und Mühlkanal im Süden", 0.8, P["schrift2"], kursiv=True)
         w(f'<rect x="{GB - 6}" y="{GH + 5.3}" width="5" height="0.25" fill="{P["kontur"]}"/>'); txt(GB - 3.5, GH + 5.1, "5 m", 0.7)
     else:
         txt(GB / 2, GH + 25, "Mönchsufer 54 · Lageplan (Entwurf)", 2.2, fett=True)

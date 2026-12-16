@@ -98,7 +98,7 @@ RAEUME = [
       moebel=[("Treppe vom Obergeschoss", 5.75, 0.6, 0.8, 2.5, "alt"),
               ("Schreibtisch unter der Gaube, Laptop und Kamera", 3.6, 5.2, 1.6, 0.65, "holz"),
               ("Schreibtischstuhl", 4.1, 4.5, 0.55, 0.55, "modern"),
-              ("Gitarrenständer, zwei Gitarren", 0.3, 3.6, 0.5, 0.9, "alt"),
+              ("Wandhalter mit den zwei Gitarren an der Giebelwand", 0.0, 3.4, 0.15, 1.2, "alt"),
               ("Verstärker", 0.15, 4.7, 0.6, 0.3, "modern"),
               ("Tagesbett für Gäste", 0.05, 0.65, 2.0, 0.9, "stoff"),
               ("Regal mit Kamerataschen und Objektiven", 7.2, 0.65, 1.7, 0.4, "holz"),
