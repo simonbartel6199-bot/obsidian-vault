@@ -1,0 +1,47 @@
+name: Firbrook ChatGPT technische Prüfung
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2 * * *'
+    - cron: '0 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: firbrook-chatgpt-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Lokale Zeit prüfen
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          case "$(TZ=Europe/Berlin date +%z):$CRON" in
+            '+0200:0 2 * * *'|'+0100:0 3 * * *') echo "run=true" >> "$GITHUB_OUTPUT" ;;
+            *) echo "run=false" >> "$GITHUB_OUTPUT" ;;
+          esac
+      - name: Selbsttests und technische Prüfung
+        if: steps.gate.outputs.run == 'true'
+        id: audit
+        run: |
+          python3 .github/chatgpt-kanonpruefung/pruefen.py --selftest
+          python3 .github/chatgpt-kanonpruefung/pruefen.py
+      - name: Prüfbericht sichern
+        if: always() && steps.gate.outputs.run == 'true'
+        run: |
+          dir='10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung'
+          if [ ! -f "$dir/latest.json" ]; then exit 1; fi
+          git config user.name 'Firbrook ChatGPT audit'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add -- "$dir"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'ChatGPT: technische Firbrook-Prüfung'
+          git push origin HEAD
