@@ -43,6 +43,7 @@
 <rect x="6.6" y="5.9" width="2.4" height="0.6" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Küchenzeile Süd unter dem Fenster, freie Arbeitsfläche und Küchenmaschine -->
 <rect x="6.6" y="1.0" width="0.65" height="0.6" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Kühlschrank, raumhoch -->
 <rect x="6.6" y="1.6" width="0.65" height="0.6" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Gefrierschrank, raumhoch -->
+<rect x="6.6" y="2.3" width="0.45" height="1.8" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sideboards mit Ablage an der Westwand -->
 <rect x="8.65" y="0.0" width="0.35" height="1.0" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: Hängeschränke Ost, Nordende -->
 <rect x="8.65" y="2.0" width="0.35" height="0.8" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: Hängeschränke Ost, zwischen Fenster und Haube -->
 <rect x="8.65" y="3.7" width="0.35" height="0.9" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: Hängeschränke Ost, zwischen Haube und Fenster -->

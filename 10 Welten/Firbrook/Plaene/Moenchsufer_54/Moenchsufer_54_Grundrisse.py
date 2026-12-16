@@ -69,6 +69,7 @@ RAEUME = [
               ("Küchenzeile Süd unter dem Fenster, freie Arbeitsfläche und Küchenmaschine", 6.6, 5.9, 2.4, 0.6, "holz"),
               ("Kühlschrank, raumhoch", 6.6, 1.0, 0.65, 0.6, "modern"),
               ("Gefrierschrank, raumhoch", 6.6, 1.6, 0.65, 0.6, "modern"),
+              ("Sideboards mit Ablage an der Westwand", 6.6, 2.3, 0.45, 1.8, "holz"),
               ("Decke: Hängeschränke Ost, Nordende", 8.65, 0.0, 0.35, 1.0, "holz"),
               ("Decke: Hängeschränke Ost, zwischen Fenster und Haube", 8.65, 2.0, 0.35, 0.8, "holz"),
               ("Decke: Hängeschränke Ost, zwischen Haube und Fenster", 8.65, 3.7, 0.35, 0.9, "holz"),
