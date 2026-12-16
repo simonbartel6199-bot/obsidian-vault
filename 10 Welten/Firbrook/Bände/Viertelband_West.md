@@ -518,7 +518,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 54 Benannte, zehn an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, in der Bunten Reihe mit dem Erzieher der Gemeindekita, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, davon 11 Inhaber aus Kapitel 9; 27 Frauen und 27 Männer, Alter von 8 bis 79, Median rund 41. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 55 Benannte, zehn an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, zwölf in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil), davon 11 Inhaber aus Kapitel 9; 28 Frauen und 27 Männer, Alter von 8 bis 79, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ---
 

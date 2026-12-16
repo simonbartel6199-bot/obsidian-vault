@@ -26,7 +26,7 @@ Baujahre um 1150 (Sockel des Bergfrieds), um 1290–1320 (Wohntürme), 1420–14
 - um 1060: Tancrède le Roux verlässt die alte Halle und zieht in den Turm im Tal; die Kuppe bleibt fast hundert Jahre leer.
 - um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Kapelle.
 - um 1290–1320 · Das Haus des Eporedorix: Fürst Nertomaros lässt den Bergfried in warmgelbem Sandstein aufstocken und nach dem Landfrieden die sechs Wohntürme aus Stein bauen.
-- 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg vier Winter lang gegen Angus und die Säumer, ohne dass Blut auf den Mauern fließt; abends lässt er die Belagerer am Tor Wasser holen.
+- 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg im Winter 1315 gegen Angus und die Säumer, ohne dass Blut auf den Mauern fließt; abends lässt er die Belagerer am Tor Wasser holen.
 - 1420–1470 · Rhiannon: Baumeister Glyn, Sohn eines Steinmetzen aus dem Kessel, legt für sie den Zwinger mit Rondellen und Schalentürmen gegen die neuen Feuerwaffen an.
 - 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt jedes Stück auf; ihre Liste liegt im Archiv.
 - 1712 · Das Bildnis: Céleste malt das große Bildnis der Rhiannon für den Rittersaal.

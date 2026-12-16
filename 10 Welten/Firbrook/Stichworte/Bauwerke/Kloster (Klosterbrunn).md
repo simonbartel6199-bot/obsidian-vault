@@ -21,7 +21,7 @@ Abtei St. Johannes im Tal, Patron Johannes der Täufer · Baujahre 1096–1130, 
 ## Stichworte
 - um 990 · Am Hang: Fionnán und seine Brüder bauen ein kleines Kloster aus Holz und Bruchstein am Hang über dem Tal.
 - 1094 · Die Lawine: In der Christnacht reißt sie die Kirche mit, vierzehn Brüder sterben.
-- 1096–1130 · Umzug ins Tal: Abt Ilbert baut das Kloster am Kanal neu, romanisch.
+- 1096–1130 · Umzug ins Tal: Abt Ilbert baut das Kloster am heutigen Mühlkanal neu, romanisch.
 - um 1230 · Das Refektorium: Abt Serlo baut es im neuen, hohen Stil, frühgotisch, als ersten Bau dieser Art im Tal.
 - 1480–1530 · Der große Neubau: Abt Étienne lässt die romanische Kirche Stück für Stück durch die heutige ersetzen, in englischer Spätgotik.
 - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.

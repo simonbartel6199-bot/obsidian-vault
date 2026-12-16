@@ -7,7 +7,7 @@ aliases: ["FB-P-01555"]
 alter: 23
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Vollprofil_Rhiannon_MacPherson"]
+quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Gartenfeld", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ariane Dufour
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-23 Jahre · Lokführerin · Rhiannon, Cilian · Gartenfeld
+23 Jahre · Lokführerin · Rhiannon, Cilian · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - fährt den RE und die Regionalbahn durchs Tal und wohnt in einer Wohnung nahe am Bahnhof, damit sie zur Frühschicht nur über den Platz muss
@@ -34,4 +34,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
 - [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]
 - [[Vollprofil_Rhiannon_MacPherson#VII · Freunde]]

@@ -21,7 +21,7 @@ Abt Ilbert gehört zu den Überlebenden.
 - Im mittleren Joch beider Seiten steht das Grabmal eines Abtes mit liegender Figur, Mitra und Stab: im Norden Abt Ilbert, der das Kloster ins Tal brachte, im Süden Abt Étienne, der es neu baute.
 - Abtsgräber: Ilbert, Étienne, Serlo, Adrien
 - 1096–1130 · Umzug ins Tal: Abt Ilbert, einer der Überlebenden, erklärt den Hang zum Ort für Einsiedler, nicht für ein Kloster, und baut das Kloster am heutigen Mühlkanal neu, romanisch.
-- 1096–1130 · Umzug ins Tal: Abt Ilbert baut das Kloster am Kanal neu, romanisch.
+- 1096–1130 · Umzug ins Tal: Abt Ilbert baut das Kloster am heutigen Mühlkanal neu, romanisch.
 - Nordpfeiler; an den 16 Pfeilern Propheten und Prophetinnen unter goldenen Baldachinen, darüber ein Engelsfries mit Wappenschilden; Wandmalereien in den Seitenschiffen, im Norden das Leben des Johannes, im Süden das Wasser in der Bibel; Abtsgräber von Ilbert und Étienne in den Seitenschiffen, von Serlo und Adrien im Querhaus, Messinggrabplatten vor dem Lettner; Seitenkapellen mit Taufaltar (Nord) und Elija am Karmel (Süd); Gemeindealtar; Triumphkreuz mit Maria und Johannes in ca.
 - Abt Ilbert gehört zu den Überlebenden.
 - Abt Ilbert, einer der Überlebenden, erklärt den Hang zum Ort für Einsiedler und lässt das Kloster ab 1096 ins Tal verlegen; bis 1130 entstehen Torbau, Kapitelsaal, Ostflügel und Abtshaus.

@@ -18,7 +18,6 @@ Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwis
 
 ## Stichworte
 - 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg im Winter 1315 gegen Angus und die Säumer, ohne dass Blut auf den Mauern fließt; abends lässt er die Belagerer am Tor Wasser holen.
-- 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg vier Winter lang gegen Angus und die Säumer, ohne dass Blut auf den Mauern fließt; abends lässt er die Belagerer am Tor Wasser holen.
 - Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwischen Pilgrims Pass und Salzpass kennt.
 - 1312–1316 · Der Säumerkrieg. Fürst Rhodri verdoppelt den Zoll, und die Säumer unter Angus tragen vier Jahre lang nichts mehr über die Pässe.
 - rund 120 Rinder (Aberdeen Angus; Mutterkühe mit Kälbern und Jungvieh), Reitpferde

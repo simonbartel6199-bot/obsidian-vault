@@ -1430,7 +1430,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Je zehn Benannte am Eannaplatz und am Aubry-Ring, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 61, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, zwölf am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 63, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
 
 ## Motorsport
 

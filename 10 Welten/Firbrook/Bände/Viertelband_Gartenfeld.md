@@ -537,6 +537,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Am Bahnhof | Marit Berg (34), Laden für Zeitungen und Bücher in der Kuppelhalle |
 | Am Bahnhof | Cameron Ferguson (49), Bahnhofsrestaurant |
 | Am Bahnhof | Ciara Hadley (29), Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde |
+| Am Bahnhof | Ariane Dufour (23), Lokführerin |
 | Am Bahnhof | Wilf Greenwood (76), Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde |
 | Am Bahnhof | Odile Charbonneau (58), Empfangschefin im Grand Hôtel de la Gare |
 | Am Bahnhof | Didier Charbonneau (60), Konditor im Grand Hôtel de la Gare |
