@@ -10,7 +10,7 @@ Grundlage: Namenswerk `stand` (gezählt aus `personen.json` und Personennotizen)
 
 ## Ergebnis kurz
 
-- **Echte Kandidaten (Gruppe 2):** Konstantin (Konstantin Opel) und Claude (Claude Eckel) haben keinen Zähler; Guillot zählt im Register 2, im Text stehen Kamau, Théophile und die Familie Guillot; Fitzgerald zählt 2, im Text nur Naoise Fitzgerald.
+- **Gruppe 2 nachgeprüft:** Konstantin Opel und Claude Eckel stehen als volle Namen bei den Scherznamen mit Zähler (1), kein Fehler. Guillot (2) stimmt: Kamau und Théophile Guillot, „Familie Guillot“ ist keine Person. **Einziger Kandidat: Fitzgerald** – Register (2), im Text nur der Säumer Naoise Fitzgerald (Organisationsband Bergwacht, Geschichte).
 - **Obergrenze:** Bartel (6), MacPherson (6), Thibodeau (7). Die Zeile „Über fünf nur Familien nach Grundsatz 5“ im Namensregister (Abschnitt „Vergeben insgesamt“) nennt bisher nur MacPherson und Thibodeau; Bartel fehlt dort und im Ausnahmenregister.
 - **Gruppe 2b (136):** weniger volle Namen als im Register, aber Einzelnennungen (historische Personen mit einem Namen, Titel oder Beruf davor, Possessiv wie „Muirnes Trift“). Meist zählt hier das Werkzeug zu wenig; stichprobenhaft prüfen, ob eine Einzelnennung dieselbe Person wie ein voller Name ist.
 - **Gruppe 3 (78):** stehen im Register, meist bei den Scherznamen (ohne Zähler), bei den Fahrern der Serien (nicht gezählt) oder in der anderen Namensart; kein Handlungsbedarf außer Einzelfällen.
