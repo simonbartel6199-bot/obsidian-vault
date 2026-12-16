@@ -22,6 +22,8 @@
 | Reale Orte und Marken in den Wortwitzen von Simon Bartel (Togo, Rügen, Ikea) | Vollprofil Simon Bartel, Kapitel XV (bis zur Aufnahme in den Kanon `claude/Hauptfiguren_Sammlung.md`) | Kanon ohne reale Orte | nur gesprochene Witze der Figur, keine Verortung der Welt | 13.12.2026 |
 | Reale Namen von Marken und Herstellern, Sportlerinnen und Sportlern, Vereinen und Ligen, Bands, Alben, Songs, Filmen und Serien und von Großereignissen (Super Bowl, Fußball-WM) in den Geschichten | `Regeln_Storytelling_Firbrook.md`, Kapitel 5; alle Geschichten | reale Namen nur im Vorbildband | Firbrook liegt auf der realen Erde: Wer Peugeot fährt, fährt Peugeot, wer über Musik oder Sport redet, nennt Namen (Auftraggeber); das Tal selbst bleibt unverortet, reale Personen handeln nicht, Liedtexte werden nicht zitiert | 15.12.2026 |
 | Gälische Namen aus vorgeschichtlicher Zeit in heutiger schottisch-gälischer Schreibung (z. B. *Gleann a' Ghiuthais*, *Na h-Àirighean*, *Am Fonn Blàth*) | `Ortsnamenregister.md`, Namensregel; `Geschichtsbuch.md`, Kapitel 1 | Realismus (Sprachstand der Zeit) | die Namen bleiben lesbar und einheitlich; eine erfundene Frühform wäre nicht belegbar | 15.12.2026 |
+| MacPherson (nach): sechs Vergaben, alle in der Familie des MacPherson-Hofs (Alison, Dónal, Peadar, Nuala, Cilian, Rhiannon) | `Namensregister_neutral.md` | Namensregister, Grundsatz 5 (Obergrenze fünf) | Familien dürfen nach Grundsatz 5 und 6 über die Obergrenze; die Familie ist in den Vollprofilen ausdrücklich festgehalten | 16.12.2026 |
+| Thibodeau (nach): sieben Vergaben, davon vier in der Familie von Maëlle Thibodeau (Christophe, Véronique, Maëlle, Maxime) | `Namensregister_neutral.md` | Namensregister, Grundsatz 5 (Obergrenze fünf) | Familien dürfen nach Grundsatz 5 und 6 über die Obergrenze; ohne die Familie bleiben drei Vergaben | 16.12.2026 |
 
 ## 2 · Pläne
 
@@ -75,6 +77,7 @@
 | Satzanfänge der Zeitleisten der Bauwerksbücher (Burg 16, Kathedrale 11, Kloster 10 Sätze), wörtlich im Gebäudeführer | `Bauwerksbuch_Burg.md`, `Bauwerksbuch_Kathedrale.md`, `Bauwerksbuch_Kloster.md`, `Gebaeudefuehrer.md` | ein Satz an einer Stelle | der Gebäudeführer übernimmt die Zeitleiste wörtlich (Ausnahmenregister 4); **kein Befund** | 08.12.2026 |
 | Satzanfang „Aufbau. Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete …“: gleicher Aufbausatz in allen Örtlichen Netzen | alle `Oertliches_Netz_*.md` | ein Satz an einer Stelle | gleicher Bauplan aller Netze; **kein Befund** | 13.12.2026 |
 | Wappen „Ähren“ an Wohnturm 3 und „Eber“ an Wohnturm 4 an den Gängen (1420–1470) | `Bauwerksbuch_Burg.md`, 3.20 | Wappen der Häuser, die 1420 gingen | gewollt, Erinnerung an die Häuser der Burgmannen (Auftraggeber); **kein Befund** | 08.12.2026 |
+| Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson | `Vollprofil_Rhiannon_MacPherson.md`, `Vollprofil_Cilian_MacPherson.md` | keine Dopplungen | jedes Vollprofil steht für sich und muss ohne das andere lesbar sein | 16.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 

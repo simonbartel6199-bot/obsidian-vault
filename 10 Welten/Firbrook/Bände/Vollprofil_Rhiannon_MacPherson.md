@@ -17,7 +17,7 @@
 | **Geburtsdatum** | 14. März 2003 (23) |
 | **Körpergröße** | 1,67 m |
 | **Wohnort** | MacPherson-Hof, im Wohnhaus auf der Hofstelle, Südwesten jenseits der Firwater |
-| **Beruf und Arbeitgeber** | Landwirtin auf dem MacPherson-Hof, dem Hof ihrer Mutter Alison MacPherson |
+| **Beruf und Arbeitgeber** | Landwirtin auf dem MacPherson-Hof, dem Hof ihrer Eltern Alison und Dónal MacPherson |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | der MacPherson-Hof; mittwochs und samstags mit dem Hof auf dem Wochenmarkt am Hauptplatz, im Advent auf dem Weihnachtsmarkt; kennt die anderen Höfe des Tals; ihr Husky; spielt für sich Gitarre |
 
@@ -71,7 +71,7 @@
 
 ### IV · Beruf
 
-**Landwirtin auf dem MacPherson-Hof.** Rhiannon arbeitet auf dem Hof ihrer Mutter, rund 150 ha Weide und Wiese mit rund 60 Hochlandrindern und Galloways, 150 Schafen und 40 Ziegen alter Rassen. Auf dem Hof packen alle an, wo es gerade nötig ist; Rhiannon ist am meisten bei der Herde, auf den Weiden und an den Zäunen, beim Heu und im Winter am Laufstall. Mittwochs und samstags steht die Familie auf dem Wochenmarkt am Hauptplatz, im Advent auf dem Weihnachtsmarkt.
+**Landwirtin auf dem MacPherson-Hof.** Rhiannon arbeitet auf dem Hof ihrer Eltern, rund 150 ha Weide und Wiese mit rund 60 Hochlandrindern und Galloways, 150 Schafen und 40 Ziegen alter Rassen. Auf dem Hof packen alle an, wo es gerade nötig ist; Rhiannon ist am meisten bei der Herde, auf den Weiden und an den Zäunen, beim Heu und im Winter am Laufstall. Mittwochs und samstags steht die Familie auf dem Wochenmarkt am Hauptplatz, im Advent auf dem Weihnachtsmarkt.
 
 **Die Nachfolge.** Den Hof wird einmal Rhiannon übernehmen. Das ist in der Familie ausgesprochen und für sie keine Frage.
 

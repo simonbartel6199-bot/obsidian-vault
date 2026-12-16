@@ -179,7 +179,7 @@ Alle Anhänger und Geräte stehen in den neun Feldern der Gerätehalle, Feld 1 i
 | Winterdienststreuer Amazone IceTiger | 1 | Feld 5 | 1.600 l, Streubreite 2–8 m | Farmer 308 |
 | Fassanhänger | 1 | Feld 6 | Fass 10.000 l, 3.140 kg leer, zulässige Gesamtmasse 16.000 kg | Vario |
 | Dreiseitenkipper Conow HW80, Tandem | 1 | Feld 6 | Ladefläche 5,20 × 2,55 m, Bordwände 1,60 m, Länge 7,10 m, 5.050 kg leer, zulässige Gesamtmasse 16.000 kg | Vario |
-| Viehanhänger Cynkomet T-677 | 1 | Feld 7 | 5,74 × 2,42 m, 1.760 kg leer, Nutzlast 3.430 kg, zulässige Gesamtmasse 5.860 kg | Farmer 308 |
+| Viehanhänger Cynkomet T-677 | 1 | Feld 7 | 5,74 × 2,42 m, 1.760 kg leer, zulässige Gesamtmasse 5.860 kg | Farmer 308 |
 | Ballentransportwagen | 1 | Feld 7 | 22 Rundballen, 8,14 × 2,44 × 1,64 m, Nutzlast rund 6.000 kg, zulässige Gesamtmasse 7.800 kg, 40 km/h | Favorit |
 | Grünlandegge Düvelsdorf, dreireihig | 1 | Feld 8 | Arbeitsbreite 4,00 m, Transportbreite 1,75 m | Farmer 308 |
 | Wiesenwalze Sukov Grass Terra | 1 | Feld 8 | Arbeitsbreite 3,00 m, braucht ab 120 PS | Vario |

@@ -117,9 +117,9 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 | Raum | Fläche | Himmelsrichtung |
 |---|---|---|
 | Zimmer Cilian | 32,5 m² | Süden, Westen |
-| Zimmer Rhiannon | 30,3 m² | Osten, Norden |
+| Zimmer Rhiannon | 30,25 m² | Osten, Norden |
 | Flur mit Treppe | 30,0 m² | Norden |
-| Eltern | 24,8 m² | Süden |
+| Eltern | 24,75 m² | Süden |
 | Bad | 20,0 m² | Norden |
 | Wäsche | 12,5 m² | Norden |
 | **Obergeschoss** | **150,0 m²** | |
@@ -139,8 +139,8 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 | Raum | Fläche | Himmelsrichtung |
 |---|---|---|
 | Wohnküche | 31,5 m² | Süden, Westen, Norden |
-| Schlafzimmer | 11,3 m² | Norden, Osten |
-| Diele mit Treppe | 11,3 m² | Süden (Haustür) |
+| Schlafzimmer | 11,25 m² | Norden, Osten |
+| Diele mit Treppe | 11,25 m² | Süden (Haustür) |
 | Bad | 9,0 m² | Osten |
 | **Erdgeschoss** | **63,0 m²** | |
 
@@ -202,24 +202,24 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 
 **Wäsche, 12,5 m².** Ein Fenster nach Norden, die Tür vom Flur. Waschmaschine und Trockner übereinander, ein Regal, das Bügelbrett und die Wäschekörbe; hier landet, was vom Hof dreckig zurückkommt.
 
-**Zimmer Rhiannon, 30,3 m².** Ein Fenster nach Norden, zwei nach Osten zum Hof und zu den Ställen; die Tür vom Flur. Wer hereinkommt, hat links den alten bemalten Bauernschrank, dann am Nordfenster einen Sessel, über den immer eine Latzhose hängt. In der Nordostecke am Fenster stehen der Röhrenverstärker mit seiner Box und auf dem Ständer die Gitarre; ist das Fenster offen, hört man im Stall, was sie spielt. An der Ostwand der Schreibtisch mit dem Laptop, dem kleinen Audio-Interface und den Unterlagen fürs Studium. An der Südwand das Bett mit dem Eisenrahmen, davor die Decke, auf der Bran abends liegt.
+**Zimmer Rhiannon, 30,25 m².** Ein Fenster nach Norden, zwei nach Osten zum Hof und zu den Ställen; die Tür vom Flur. Wer hereinkommt, hat links den alten bemalten Bauernschrank, dann am Nordfenster einen Sessel, über den immer eine Latzhose hängt. In der Nordostecke am Fenster stehen der Röhrenverstärker mit seiner Box und auf dem Ständer die Gitarre; ist das Fenster offen, hört man im Stall, was sie spielt. An der Ostwand der Schreibtisch mit dem Laptop, dem kleinen Audio-Interface und den Unterlagen fürs Studium. An der Südwand das Bett mit dem Eisenrahmen, davor die Decke, auf der Bran abends liegt.
 
 **Was an den Wänden hängt, ist sie selbst:** Poster von Thrash- und Black-Metal-Bands über dem Verstärker, daneben mit Reißzwecken Zettel mit Riffs und Songtexten. Über dem Schreibtisch eine Bodenkarte der Weiden des Hofs mit ihren Notizen und ein Foto vom Stand des Hofs auf dem Herbstmarkt. Gerahmte Fotos: Bran als Welpe, eine Hochlandkuh, die sie großgezogen hat, Ariane und sie im Schulbus, Kyle auf der Ollersalm. Getrocknete Wiesenblumen in Bündeln an einem Balken, eine Lichterkette um den Spiegel an der Schranktür, ihre Sonnenbrille auf dem Schreibtisch. Und an der Tür innen ein Schild aus dem Stall, „Bitte nicht füttern“, das sie einmal abgeschraubt hat.
 
 **E-Gitarre:** Gibson Explorer DES, Ghost Burst, limitierte Serie von 2026.
 **Verstärker:** Röhrenverstärker mit Box.
 
-**Eltern, 24,8 m².** Zwei Fenster nach Süden, die Tür vom Flur. Links der bemalte Bauernschrank aus Alisons Familie, an der Nordwand eine Kommode, an der Ostwand das Doppelbett aus Eiche mit zwei Nachttischen.
+**Eltern, 24,75 m².** Zwei Fenster nach Süden, die Tür vom Flur. Links der bemalte Bauernschrank aus Alisons Familie, an der Nordwand eine Kommode, an der Ostwand das Doppelbett aus Eiche mit zwei Nachttischen.
 
 **Dachboden.** Über die Bodentreppe; unbeheizt, mit zwei kleinen Fenstern nach Norden. Kisten mit Weihnachtsschmuck und Lichterketten, alte Möbel, Koffer und das, was keiner wegwerfen will.
 
 ### Wohnhaus 2 · Erdgeschoss
 
-**Diele mit Treppe, 11,3 m².** Die Haustür kommt ebenerdig von Süden. Links Garderobe und Bank, rechts die Treppe in die Dachkammer; links geht es in die Wohnküche, geradeaus ins Bad.
+**Diele mit Treppe, 11,25 m².** Die Haustür kommt ebenerdig von Süden. Links Garderobe und Bank, rechts die Treppe in die Dachkammer; links geht es in die Wohnküche, geradeaus ins Bad.
 
 **Wohnküche, 31,5 m².** Ein Fenster nach Süden, eines nach Westen, eines nach Norden zum Obstgarten; die Tür von der Diele, eine zweite ins Schlafzimmer. An der Nordwand der alte Gaskochherd, daneben Arbeitsplatte mit Spüle und ein kleiner Kühlschrank. In der Mitte der Tisch aus Eiche mit vier Stühlen, am Westgiebel der Kamin. Vor dem Südfenster stehen nebeneinander die beiden Ohrensessel von Peadar und Nuala, an der Ostwand eine Kommode mit einem Fernseher. Hierher kommt abends, wer noch Zeit hat, und sitzt bei den Großeltern.
 
-**Schlafzimmer, 11,3 m².** Ein Fenster nach Norden, eines nach Osten; die Tür von der Wohnküche, eine zweite ins Bad. Ein alter Kleiderschrank neben der Tür, das Doppelbett aus Eiche, ein Nachttisch.
+**Schlafzimmer, 11,25 m².** Ein Fenster nach Norden, eines nach Osten; die Tür von der Wohnküche, eine zweite ins Bad. Ein alter Kleiderschrank neben der Tür, das Doppelbett aus Eiche, ein Nachttisch.
 
 **Bad, 9,0 m².** Ein Fenster nach Osten; die Tür von der Diele, eine zweite vom Schlafzimmer. Eine bodengleiche Dusche mit Haltegriff, ein WC mit Stützgriffen und ein Waschtisch, unter den man mit einem Stuhl fahren kann.
 
@@ -311,7 +311,7 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 | 8 | Grünlandegge, Wiesenwalze |
 | 9 | Striegel, Schaufeln und Ballengabeln für die Lader, Zaunmaterial |
 
-Jedes Feld hat 63,7 m²; zusammen sind es 572,7 m². Der größte Ladewagen ist 9,5 m lang und passt gerade hinein.
+Jedes Feld hat rund 63,6 m²; zusammen sind es 572,7 m². Der größte Ladewagen ist 9,5 m lang und passt gerade hinein.
 
 ### Der Laufstall
 
@@ -337,7 +337,7 @@ Jedes Feld hat 63,7 m²; zusammen sind es 572,7 m². Der größte Ladewagen ist 
 
 ### Der Stall für Schafe und Ziegen
 
-**Baukörper.** 11 × 22 m, Holz auf Feldsteinsockel, an der Ostseite des Hofs; nach Osten schließt der überdachte Auslauf an, 7 × 22 m, mit einem Pultdach. Zusammen ein Offenstall, der nach Osten zur Weide offen steht; zwei Tore führen auf die Weide für Schafe und Ziegen. Für die Tiere bleiben 293,8 m², rund 1,55 m² je Tier.
+**Baukörper.** 11 × 22 m, Holz auf Feldsteinsockel, an der Ostseite des Hofs; nach Osten schließt der überdachte Auslauf an, 7 × 22 m, mit einem Pultdach; er reicht 5 m über die Hofstelle hinaus auf die Weide. Zusammen ein Offenstall, der nach Osten zur Weide offen steht; zwei Tore führen auf die Weide für Schafe und Ziegen. Für die Tiere bleiben 293,8 m², rund 1,55 m² je Tier.
 
 | Raum | Fläche | Lage |
 |---|---|---|
@@ -360,15 +360,15 @@ Jedes Feld hat 63,7 m²; zusammen sind es 572,7 m². Der größte Ladewagen ist 
 
 ### Der Hofladen mit der Käserei
 
-**Baukörper.** 15 × 11 m, Feldstein, weiß gekalkt, unter Schiefer, an der Einfahrt südlich vom Hofplatz. Die Ladentür liegt nach Westen zum Parkplatz, eine Tür nach Norden zur Einfahrt für die, die in der Käserei arbeiten, eine nach Osten zum Unterstand des Marktmobils, wo die Milch ankommt. Darunter ein gewölbter Keller.
+**Baukörper.** 15 × 11 m, Feldstein, weiß gekalkt, unter Schiefer, an der Einfahrt, westlich vom Hofplatz. Die Ladentür liegt nach Westen zum Parkplatz, eine Tür nach Norden zur Einfahrt für die, die in der Käserei arbeiten, eine nach Osten zum Unterstand des Marktmobils, wo die Milch ankommt. Darunter ein gewölbter Keller.
 
 | Raum | Fläche | Lage |
 |---|---|---|
 | Laden | 60,0 m² | Westen |
 | Käserei | 52,0 m² | Osten, Süden |
 | Kühlraum | 10,5 m² | Norden |
-| Hygieneschleuse | 8,8 m² | Norden, Tür zur Einfahrt |
-| Milchannahme | 8,8 m² | Nordosten, Tür nach Osten |
+| Hygieneschleuse | 8,75 m² | Norden, Tür zur Einfahrt |
+| Milchannahme | 8,75 m² | Nordosten, Tür nach Osten |
 | **Erdgeschoss** | **140,0 m²** | |
 | Reifekeller | 80,0 m² | Keller, unter der Käserei |
 | Kellerlager | 60,0 m² | Keller, unter dem Laden |

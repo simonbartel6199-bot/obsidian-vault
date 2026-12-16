@@ -34,6 +34,8 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#1 · Namen]]
 - [[Fuhrparkdokument_MacPherson_Hof]]
   - [[Fuhrparkdokument_MacPherson_Hof#1 · Zuschnitt]]
 - [[Hausbuch_MacPherson_Hof]]
