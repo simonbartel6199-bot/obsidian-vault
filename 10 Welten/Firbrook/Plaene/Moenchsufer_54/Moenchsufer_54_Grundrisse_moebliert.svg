@@ -73,11 +73,19 @@
 <rect x="0" y="4.7" width="4.6" height="1.8" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Ankleide, 8.3 m² -->
 <rect x="1.8" y="6.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach S -->
 <rect x="4.4799999999999995" y="5.4" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="0.0" y="4.7" width="4.6" height="0.5" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Spiegelschrank raumhoch, Nordwand -->
+<rect x="0.0" y="6.0" width="1.8" height="0.5" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Spiegelschrank raumhoch, Südwand links vom Fenster -->
+<rect x="2.8" y="6.0" width="0.9" height="0.5" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Spiegelschrank raumhoch, Südwand rechts vom Fenster -->
 <text x="2.30" y="5.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Ankleide</text>
 <text x="2.30" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">8,3 m²</text>
 <rect x="6.6" y="0" width="2.4" height="4.7" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Bad, 11.3 m² -->
 <rect x="9.0" y="1.6" width="0.5" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach O -->
 <rect x="6.4799999999999995" y="3.8" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur mit Treppen -->
+<rect x="6.9" y="0.3" width="1.8" height="0.8" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Freistehende Duobadewanne, 1,8 x 0,8 m -->
+<rect x="6.6" y="1.4" width="0.5" height="1.4" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschtischschrank mit zwei Waschbecken, Westwand -->
+<rect x="8.4" y="2.6" width="0.6" height="0.4" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- WC, wandhängend -->
+<rect x="6.6" y="2.95" width="0.1" height="0.75" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Handtuchheizkörper -->
+<rect x="7.8" y="3.5" width="1.2" height="1.2" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Bodentiefe Dusche mit Glaswand, Südostecke -->
 <text x="7.80" y="2.25" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Bad</text>
 <text x="7.80" y="2.80" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">11,3 m²</text>
 <rect x="6.6" y="4.7" width="2.4" height="1.8" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Hauswirtschaft, 4.3 m² -->
