@@ -137,7 +137,7 @@
 
 ### Kurz und modern
 *1970–1985:* Tina, Ina **(1)**, Petra, Mona **(1)**, Ilka **(1)**, Tanja **(1)**
-*1985–2000:* Lea **(1)**, Mia **(1)**, Liv **(1)**, Kira **(1)**, Nele **(1)**, Jule **(1)**, Tessa **(1)**, Ronja **(1)**, Lena **(2)**, Saskia **(1)**
+*1985–2000:* Lea **(1)**, Mia **(1)**, Liv **(1)**, Kira **(1)**, Nele **(1)**, Jule **(1)**, Tessa **(1)**, Ronja **(2)**, Lena **(2)**, Saskia **(1)**
 *nach 2000:* Andrina, Cara, Laurena, Leandra, Suri, Lia, Zoe, Ema, Bea, Yva, Juna, Lumi, Tara, Mira **(1)**, Elina, Serena **(1)**, Ally, Ana **(1)**, Ani, Aya, Bela **(1)**, Bri, Cia, Dea, Ela, Ena, Evi, Ilvi, Isa, Ivi **(1)**, Kea, Kia, Leni, Lilo, Liz, Lua, Mea **(1)**, Mel, Mina, Momo, Nea, Nell, Nike, Rae, Ria, Rue, Sia, Sol, Tia, Uma, Vea, Yla, Zia, Elli, Emmi, Jella, Lenja **(1)**, Liya **(1)**, Lotta **(1)**, Neela, Zelda, Alea, Elva, Fee, Hela, Lale, Lene, Lulu, Mavi, Nika, Ola, Pina, Rike, Sana, Sari, Tilli, Vela, Ari, Aura, Eja, Gia, Tamy, Vivi
 *zeitlos:* Wiebke **(1)**, Selma **(1)**, Greta **(1)**, Noa **(1)**
 
@@ -315,7 +315,7 @@
 ## 4 · Nachnamen
 
 ### Altdeutsch
-Hagedorn **(1)**, Ehrhardt **(1)**, Lindemann **(1)**, Wiegand **(3)**, Gebhardt **(3)**, Reinhardt **(1)**, Hildebrandt, Burkhardt **(1)**, Gerhardt **(1)**, Leonhardt, Siegmund, Hartwig **(1)**, Wolfram, Eckert, Dietrich, Albrecht **(1)**, Seifert **(1)**, Rüdiger, Gottschalk, Adelmann, Bernhardt **(1)**, Engelbrecht **(1)**, Friedrich **(1)**, Gerlach **(1)**, Giesbrecht **(1)**, Gunther, Hartmann **(2)**, Hinz **(1)**, Kunz, Lambrecht **(1)**, Lienhard, Meinhardt, Notz, Ortwein, Reinhold **(1)**, Rupprecht **(1)**, Siegfried **(1)**, Volkmann **(2)**, Walther, Wendel, Wernher, Wilhelmi, Wolfhardt
+Hagedorn **(1)**, Ehrhardt **(1)**, Lindemann **(1)**, Wiegand **(3)**, Gebhardt **(3)**, Reinhardt **(1)**, Hildebrandt, Burkhardt **(1)**, Gerhardt **(1)**, Leonhardt, Siegmund, Hartwig **(1)**, Wolfram, Eckert, Dietrich, Albrecht **(2)**, Seifert **(1)**, Rüdiger, Gottschalk, Adelmann, Bernhardt **(1)**, Engelbrecht **(1)**, Friedrich **(1)**, Gerlach **(1)**, Giesbrecht **(1)**, Gunther, Hartmann **(2)**, Hinz **(1)**, Kunz, Lambrecht **(1)**, Lienhard, Meinhardt, Notz, Ortwein, Reinhold **(1)**, Rupprecht **(1)**, Siegfried **(1)**, Volkmann **(2)**, Walther, Wendel, Wernher, Wilhelmi, Wolfhardt
 
 ### Deutsch, kurz
 Roth, Lang **(2)**, Kern **(1)**, Frey **(1)**, Haas **(1)**, Voss **(1)**, Graf, Brandt **(4)**, Kraft **(1)**, Funk, Lenz, Arndt **(1)**, Ernst, Busch, Stein **(1)**, Vogt, Witt **(1)**, Kühn **(1)**, Pohl, Jahn, Thiel **(1)**, Beck **(1)**, Mohr **(1)**, Rau, Sander **(1)**, Ebert, Wolff **(2)**, Seidel **(2)**, Raab, Ries, Lutz **(1)**, Kurz, Merz **(1)**, Bach **(1)**, Böhm **(1)**, Dorn **(1)**, Eck, Falk **(1)**, Geis **(1)**, Hein, Hesse **(1)**, Kamp **(1)**, Klee **(1)**, Lux, Marx, Nolte, Popp, Rabe **(1)**, Rehm **(1)**, Sieg, Wahl **(1)**, Zahn, Bartel **(6)**, Weber **(1)**, Krause **(1)**, Wagner **(1)**, Krüger **(1)**, Schulte **(1)**, Hoffmann **(1)**
