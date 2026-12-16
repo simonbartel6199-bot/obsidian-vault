@@ -25,6 +25,7 @@
 | Bartel (nach): sechs Vergaben, alle in der Familie von Simon und Esme Bartel (Eltern Damien und Monique, Großeltern Gérald und Isabel) | `Namensregister_neutral.md` | Namensregister, Grundsatz 5 (Obergrenze fünf) | Familien dürfen nach Grundsatz 5 und 6 über die Obergrenze; die Familie ist in den Vollprofilen ausdrücklich festgehalten | 16.12.2026 |
 | MacPherson (nach): sechs Vergaben, alle in der Familie des MacPherson-Hofs | `Namensregister_neutral.md` | Namensregister, Grundsatz 5 (Obergrenze fünf) | Familien dürfen nach Grundsatz 5 und 6 über die Obergrenze; die Familie ist in den Vollprofilen ausdrücklich festgehalten | 16.12.2026 |
 | Thibodeau (nach): sieben Vergaben, davon vier in der Familie von Maëlle Thibodeau | `Namensregister_neutral.md` | Namensregister, Grundsatz 5 (Obergrenze fünf) | Familien dürfen nach Grundsatz 5 und 6 über die Obergrenze; ohne die Familie bleiben drei Vergaben | 16.12.2026 |
+| Ronja Albrecht, Studienfreundin von Maëlle Thibodeau, lebt außerhalb des Tals: Ronja (vor) und Albrecht (nach) zählen sie nicht mit und stehen je auf (1) | `Namensregister_neutral.md`, `Vollprofil_Maelle_Thibodeau.md` | Namensregister, Zähler (jede vergebene Person zählt) | gezählt werden nur Personen im Tal; Stichwortnotiz und ID FB-P-01550 bleiben, falls sie in der Geschichte vorkommt | 16.12.2026 |
 
 ## 2 · Pläne
 
