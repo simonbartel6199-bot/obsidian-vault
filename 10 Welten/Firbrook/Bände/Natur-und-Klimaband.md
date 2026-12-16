@@ -351,7 +351,7 @@ Weil die Entwicklungszone eines Biosphärenreservats mindestens die Hälfte sein
 |---|---|---|---|---|
 | Almhütte mit Stall | 8 | auf den beweideten Almen rund um den Kessel, ca. 150–600 m oberhalb der Ringstraße, mindestens ca. 2,5 km voneinander; im Sommer bewirtschaftet mit Milch, Käse und Brotzeit | ca. 1.960–2.200 m | je ca. 18 × 12 m |
 | Berggasthaus an der Bergstation (Kategorie III) | 1 | neben der Bergstation der Seilbahn im Nordosten | ca. 2.710 m | ca. 30 × 20 m |
-| Berggasthaus auf der Passhöhe (Kategorie III) | 2 | auf den Passhöhen von Salzpass und Pilgrims Pass, je am Blattrand, ca. 40 m neben der Straße | ca. 2.170 m (Salzpass) und 2.240 m (Pilgrims Pass) | je ca. 30 × 20 m |
+| Berggasthaus auf der Passhöhe (Kategorie III) | 2 | auf den Passhöhen von Salzpass und Pilgrims Pass, je am Blattrand, ca. 40 m neben der Straße | ca. 2.170 m (Salzpass) und 2.242 m (Pilgrims Pass) | je ca. 30 × 20 m |
 | Karseehütte (Kategorie II) | 1 | am Ufer des Blauen Karsees im Nordwesten | ca. 1.880 m | ca. 25 × 15 m |
 | Teehaus am Edelweißsee | 1 | am Ufer des Edelweißsees zum Kessel hin; mit dem Teehaus an der Stillen Halde durch einen Höhenweg von ca. 6,7 km verbunden; liegt nur rund 350 m oberhalb der Ringstraße, hat dort aber keinen eigenen Zugang: Man steigt vom Seerosenweiher am Fallbrook mit seinen Wasserfällen hinauf | ca. 1.790 m | ca. 10 × 8 m |
 | Teehaus an der Stillen Halde | 1 | am Ufer des Miner's Lake zum Kessel hin, rund 800 m von der Stillen Halde | ca. 1.480 m | ca. 10 × 8 m |

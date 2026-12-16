@@ -80,7 +80,7 @@
 | **Klinikum Firbrook gGmbH** | Betrieb | gemeinnützige GmbH der Stadt; größter Arbeitgeber mit rund 650 Beschäftigten |
 | **Glenhaven Ring GmbH**, Geschäftsführerin **Jenna Maddox** (49) | Betrieb | Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 % |
 | **Bauunternehmen Duffy**, **Tom Duffy** (52) | Betrieb | rund 150 Beschäftigte; Winterdienst für die Passstraßen im Auftrag der Stadt, Kranwagen an Renntagen |
-| **Christbaumschmuck-Manufaktur Halvorsen**, **Imogen Halvorsen** (55) | Betrieb | größter Betrieb Gartenfelds, mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein |
+| **Christbaumschmuck-Manufaktur Halvorsen**, **Imogen Halvorsen** (55) | Betrieb | einer der größten Betriebe Gartenfelds, mit rund 60 Beschäftigten, im Herbst mehr; hält Anteile am Eishockeyverein |
 | **Molkerei der Höfe**, Käsermeisterin **Caryl Patterson** (57) | Betrieb und Verband | Genossenschaft der Höfe von Kessel und Vorland |
 | **Kur**, Kurdirektion **Mirren Hargreaves** | Amt | Träger ist die Stadt; die Kurtaxe läuft über die Kämmerei |
 | **Kurhotel**, **Amber Prescott** | Betrieb | gehört der Familie Fitz-Néel |

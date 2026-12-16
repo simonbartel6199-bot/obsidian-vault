@@ -146,7 +146,7 @@ Zusammen fahren **9** Wagen in A, **9** in B und **8** in C.
 |---|---|---|---|
 | **Regionalbus Warmes Land** | Herluinstraße – Bundesstraße – Engstelle – Neelville – Nachbargemeinden im Vorland | werktags in den Spitzenzeiten alle **30** Minuten, sonst stündlich; abends und sonntags alle **2** Stunden | Solaris |
 | **Passbus Salzpass** | Herluinstraße – Aubry-Ring – Sveinssonstraße – Passstraße West über den Salzpass (**ca. 2.170 m**) aus dem Tal | alle **2** Stunden, solange der Pass befahrbar ist | Ebusco |
-| **Passbus Pilgrims Pass** | Herluinstraße – Aubry-Ring – Senovirastraße – Glenhaven – Passstraße Ost über den Pilgrims Pass (**ca. 2.260 m**) aus dem Tal | alle **2** Stunden, solange der Pass befahrbar ist | Ebusco |
+| **Passbus Pilgrims Pass** | Herluinstraße – Aubry-Ring – Senovirastraße – Glenhaven – Passstraße Ost über den Pilgrims Pass (**ca. 2.242 m**) aus dem Tal | alle **2** Stunden, solange der Pass befahrbar ist | Ebusco |
 | **Wanderbus Nord und Süd** | über die Passstraßen Nord und Süd bis zur Ringstraße | Juni bis Oktober stündlich | Solaris |
 | **Skibus** | Busbahnhof – Ategnatastraße – Talstation der Seilbahn, mit Skihaltern außen | im Winter am Wochenende alle **20**, werktags alle **30** Minuten | Solaris |
 | **Shuttle Arena und Shuttle Stadion** | vom Busbahnhof und den Parkplätzen am Stadtrand zu Arena und Stadion, zusätzlich zur Straßenbahn | an Spieltagen alle **5** Minuten, **2** Stunden vor bis **1** Stunde nach dem Spiel | Solaris |

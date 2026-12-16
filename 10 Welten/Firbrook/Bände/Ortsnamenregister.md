@@ -70,7 +70,7 @@
 | Name | gälisch | deutsche Bedeutung | Art | Lage und Höhe | Fundstelle |
 |---|---|---|---|---|---|
 | **Salzpass** | *Bealach an t-Salainn* | — | Pass, Passstraße West | Westen, ca. 2.170 m | SB 3c, NK 3 |
-| **Pilgrims Pass** | *Bealach an Taistealaich* | Pilgerpass | Pass, Passstraße Ost über Glenhaven | Osten, ca. 2.260 m | SB 3c, NK 3 |
+| **Pilgrims Pass** | *Bealach an Taistealaich* | Pilgerpass | Pass, Passstraße Ost über Glenhaven | Osten, ca. 2.242 m | SB 3c, NK 3 |
 
 ## 4 · Gewässer
 

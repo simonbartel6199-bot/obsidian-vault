@@ -266,7 +266,7 @@ Von der **Ringbrücke**: nach Norden den Kanal entlang mit den Giebeln und Stege
 
 | Linie | Weg in Gartenfeld | Länge im Viertel | Haltestellen |
 |---|---|---|---|
-| **1** | Südtor – Herluinstraße – Bahnhof | ca. 1,7 km | Südtor · Kanalviertel (am Aubry-Ring, Umstieg in Linie 3) · Gärtnerei · Thibodeaustraße · Bahnhof, nach rund 575, 1.000, 1.450 und 1.690 m; am gemeinsamen Gleis mit Linie 3 hält sie auch an der De-la-Haye-Straße |
+| **1** | Südtor – Herluinstraße – Bahnhof | ca. 1,7 km | Südtor · Kanalviertel (am Aubry-Ring) · Gärtnerei (Umstieg in Linie 3) · Thibodeaustraße · Bahnhof, nach rund 575, 1.000, 1.450 und 1.690 m |
 | **3** | Aubry-Ring, im Bahnhofsviertel über den Bahnhofsplatz | ca. 3,6 km | Möhrenstraße · Rote-Bete-Weg · Ringbrücke · De-la-Haye-Straße · Bahnhof · Thibodeaustraße · Gärtnerei · Greenwoodstraße · Rosenstraße |
 | **E** | Bahnhof – Isabeaustraße, nur zu Veranstaltungen | ca. 1,2 km | Bahnhof · Gärtnerring · Himbeerstraße |
 

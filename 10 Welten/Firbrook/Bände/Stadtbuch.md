@@ -325,7 +325,7 @@ Die Bauernhöfe der Ortsgemeinden, je fünf, gehören zu den Dörfern.
 - **Hütten:** 26 im Gebirge, die meisten über der Waldgrenze: 8 Almhütten mit Stall, 3 Berggasthäuser an der Bergstation und auf beiden Passhöhen, die Karseehütte, 2 Teehäuser, 2 Schutzhütten, 2 Biwakschachteln und 8 Unterstände an der Ringstraße (Gebäudeführer ST-48 bis ST-52).
 - **Ringstraße:** an der Waldgrenze rund um den Kessel, ca. 58 km, einspurig mit Ausweichen, im Winter gesperrt.
 - **Seilbahn:** vom Nordostrand des Stadtgebiets in zwei Abschnitten auf den Hausberg (ca. 2.770 m), mit Berggasthaus an der Bergstation (ST-46).
-- **Pässe:** Salzpass (ca. 2.170 m) im Westen und Pilgrims Pass (ca. 2.260 m) im Osten, die beiden Straßen aus dem Tal über die Berge, mit Lawinengalerien (ST-47).
+- **Pässe:** Salzpass (ca. 2.170 m) im Westen und Pilgrims Pass (ca. 2.242 m) im Osten, die beiden Straßen aus dem Tal über die Berge, mit Lawinengalerien (ST-47).
 
 ### Wasser
 

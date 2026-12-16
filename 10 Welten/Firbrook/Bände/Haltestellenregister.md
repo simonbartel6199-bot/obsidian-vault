@@ -71,7 +71,7 @@ Weitere Haltestellen der Linie 3 stehen bei Linie 1 und 2: Aubry-Ring Nord, Gär
 
 | Haltestelle | Linien | Stadtteil | Lage auf der Karte | benannt nach |
 |---|---|---|---|---|
-| **De-la-Haye-Straße** | 1 · 3 | Gartenfeld | x 11.708 · y 12.813 | Straße |
+| **De-la-Haye-Straße** | 3 | Gartenfeld | x 11.708 · y 12.813 | Straße |
 | **Ringbrücke** | 3 | Gartenfeld | x 11.649 · y 12.539 | Brücke |
 | **Rote-Bete-Weg** | 3 | Gartenfeld | x 11.693 · y 11.975 | Straße |
 | **Möhrenstraße** | 3 | Gartenfeld | x 11.327 · y 11.818 | Straße |

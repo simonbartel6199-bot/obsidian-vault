@@ -12,13 +12,13 @@ tags: [firbrook, stichwort, pass, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.260 m
+Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.242 m
 
 ## Stichworte
 - gälisch: Bealach an Taistealaich
 - Bedeutung: Pilgerpass
 - Art: Pass, Passstraße Ost über Glenhaven
-- Lage: Osten, ca. 2.260 m
+- Lage: Osten, ca. 2.242 m
 - Zwei Lawinengalerien schützen die Passstraßen, eine am Salzpass (ca. 200 m lang, auf ca. 1.740 m) und eine am Pilgrims Pass (ca. 210 m, auf ca. 1.260 m).
 - Nach den Hängen heißt er Sonnenwald, Schattenwald, Lärchenwald, Rabenwald, Sturmwald, Ulfsholz und Mönchswald am Pilgrims Pass (Ortsnamenregister, Abschnitt 8).
 

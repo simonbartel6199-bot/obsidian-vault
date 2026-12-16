@@ -20,7 +20,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - Drehleiter, Rüstwagen mit Kran, Wechselladersystem mit elf Abrollbehältern und Boot
 - Hauptwache in Kirchacker am Aubry-Ring
 - Wache Nordwest an der Südseite des Aubry-Rings
-- rund 118 Aktive (Hauptwache rund 100, Wache Nordwest 18)
+- rund 117 Aktive (Hauptwache 99, Wache Nordwest 18)
 - Jugendfeuerwehr mit 25 Jugendlichen, Kinderfeuerwehr mit 15 Kindern und Ehrenabteilung mit rund 30 Mitgliedern
 - Wehrleiterin Ivy Cormier, Stellvertreter Rhys Okafor
 - „Florian Firbrook“
