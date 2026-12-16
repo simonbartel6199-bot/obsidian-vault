@@ -3,7 +3,8 @@
 
 1 Einheit = 1 m, Norden oben. Nullpunkt an der Nordwestecke des Grundstücks; im Stadtplan liegt er bei x 10226, y 10293
 (Plaene/Stadtplan.svg). Der Stadtplan zeigt die Häuserzeile um rund 6° gedreht; hier ist sie gerade gezeichnet.
-Grundstück 34,5 x 38 m (rund 1.310 m²). Cottage außen 10 x 7,5 m, traufständig zum Uferweg; Schuppen 5 x 4 m dahinter.
+Grundstück 34,5 x 54 m (rund 1.863 m²) bis an den Mühlkanal; der Uferweg (y 38–43) quert es und bleibt öffentlich,
+der Garten endet an der Mauer am Weg, südlich davon das Ufer mit Apfelbaum und Bank. Cottage außen 10 x 7,5 m, traufständig zum Uferweg; Schuppen 5 x 4 m dahinter.
 Zufahrt über ein Wegerecht vom Fenchelweg zwischen Nr. 13 und Nr. 11, das Mönchsufer ist nur für Fuß- und Radverkehr.
 
 Aufruf: python3 Moenchsufer_54_Lageplan.py  ->  schreibt Moenchsufer_54_Lageplan.svg (Grundstück mit Nachbarn, Uferweg
@@ -15,7 +16,8 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 P = dict(gruen="#5f8a4a", hgruen="#8fa87a", wasser="#2f6b9e", kontur="#2a2622", schrift="#1a1a1a",
          schrift2="#5a584f", papier="#f4f1ea", weg="#cbbfa2", kies="#ddd3bd", bau="#5c5442", stein="#d9c48f",
          holz="#a8845a", modern="#9aa3a8", rot="#8a1216", rose="#c98a8f", bank="#7a5a3a")
-GB, GH = 34.5, 38                        # Grundstück
+GB, GH = 34.5, 38                        # Garten bis zur Mauer am Uferweg
+GT = 54                                  # Grundstück bis an den Kanal
 HAUS = (12, 23.5, 10, 7.5)               # Cottage außen
 SCHUPPEN = (15, 5, 5, 4)                 # Proberaum
 HAUSTUER_X = 12 + 0.5 + 4.95             # Haustür in der Diele, 0,9 m breit
@@ -32,22 +34,25 @@ def zeichnung(garten):
           f'{" font-style=\"italic\"" if kursiv else ""}{" font-weight=\"bold\"" if fett else ""}>{s}</text>')
 
     if garten:
-        x0, y0, bb, hh = -2, -3, GB + 7, GH + 9
+        x0, y0, bb, hh = -2, -3, GB + 7, GT + 16
     else:
         x0, y0, bb, hh = -26, -24, GB + 52, GH + 52
     f = 30 if garten else 16
     w(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {bb} {hh}" width="{bb * f:.0f}" height="{hh * f:.0f}">')
     w(f'<rect x="{x0}" y="{y0}" width="{bb}" height="{hh}" fill="{P["hgruen"]}"/><!-- Gärten der Nachbarn -->')
 
-    if not garten:
-        # Umgebung: Uferweg, Kanal, Nachbarn, Fenchelweg
+    rect(0, 0, GB, GT, P["hgruen"], "Grundstück Mönchsufer 54, 34,5 x 54 m, rund 1.863 m², bis an den Kanal (Entwurf)", sw=0.25, extra='stroke-dasharray="1 0.5"')
+    if True:
+        # Uferweg, Ufer und Kanal
         rect(x0, 38, bb, 5, P["kies"], "Mönchsufer, Uferweg 5 m, Kies, nur Fuß- und Radverkehr", sw=0.2)
         rect(x0, 43, bb, 10.5, P["gruen"], "Grasstreifen mit Weiden zwischen Weg und Wasser", sw=0.05, extra='fill-opacity="0.5"')
-        for wx in (-18, 2, 26, 50): kreis(wx, 48, 2.6, P["gruen"], "Weide am Mühlkanal")
+        for wx in (-18, 50): kreis(wx, 48, 2.6, P["gruen"], "Weide am Mühlkanal")
+        w(f'<rect x="0" y="43" width="{GB}" height="10.7" fill="none" stroke="{P["kontur"]}" stroke-width="0.15" stroke-dasharray="1 0.5"/><!-- Ufer von Mönchsufer 54, 34,5 x 10,7 m, Gras, zum Grundstück gehörig (Entwurf) -->')
         w(f'<path d="M{x0} 53.7 L{x0 + bb} 53.7" stroke="{P["bau"]}" stroke-width="0.5"/><!-- niedrige Mauer von 1927 am Wasser -->')
         rect(x0, 54, bb, 8, P["wasser"], "Mühlkanal, Westarm, rund 8 m breit", sw=0.1)
         txt(GB / 2, 41.4, "Mönchsufer", 1.4, kursiv=True)
         txt(GB / 2, 59, "Mühlkanal (Westarm)", 1.6, P["papier"], kursiv=True)
+    if not garten:
         rect(x0, -24, bb, 6, P["papier"], "Fenchelweg", sw=0.2)
         txt(-6, -20.4, "Fenchelweg", 1.4, kursiv=True)
         rect(11, -18, 11, 8, P["stein"], "Fenchelweg 13, Wohnhaus")
@@ -59,7 +64,7 @@ def zeichnung(garten):
         w(f'<rect x="27.5" y="-18" width="3" height="18" fill="{P["kies"]}" stroke="{P["kontur"]}" stroke-width="0.1"/><!-- Zufahrt über Wegerecht vom Fenchelweg zwischen Nr. 13 und Nr. 11, Kies, 3 m breit, rund 18 m (Entwurf) -->')
         txt(29, -9, "Wegerecht", 0.8, kursiv=True)
 
-    rect(0, 0, GB, GH, P["hgruen"], "Grundstück Mönchsufer 54, 34,5 x 38 m, rund 1.310 m²", sw=0.25, extra='stroke-dasharray="1 0.5"')
+    w(f'<rect x="0" y="0" width="{GB}" height="{GH}" fill="{P["hgruen"]}" stroke="{P["kontur"]}" stroke-width="0.25"/><!-- Garten hinter der Mauer, 34,5 x 38 m, rund 1.310 m² -->')
     # Kiesplatz und Zufahrt
     rect(23, 0, 11.5, 10, P["kies"], "Kiesplatz 11,5 x 10 m für Volvo und Reisemobil (Entwurf)")
     rect(30.5, 0.5, 3.5, 8.5, "none", "Stellplatz Reisemobil 3,5 x 8,5 m, Dethleffs Globebus T46 4x4, 6,85 x 2,20 m", sw=0.1, extra='stroke-dasharray="0.4 0.3"')
@@ -85,9 +90,10 @@ def zeichnung(garten):
             kreis(x, 32, 0.6, P["rose"], "Rosen im Vorgarten")
         for x in (12.4, 13.4, 14.4, 15.4, 16.4, 19.6, 20.6, 21.6):
             kreis(x, 31.6, 0.35, P["rot"], "Stockrosen an der Hauswand")
-        kreis(5, 35, 2.8, P["gruen"], "Apfelbaum im Vorgarten, zum Kanal hin")
-        rect(24, 36.6, 2.2, 0.6, P["bank"], "Holzbank an der Gartenmauer, Blick über den Uferweg auf den Mühlkanal")
-        kreis(27.2, 36.3, 0.3, P["kontur"], "Feuerkorb Verona, Ø 60 cm, neben der Bank (Entwurf)", sw=0.05)
+        kreis(5, 35, 2.6, P["gruen"], "Quittenbaum im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf)")
+        kreis(5, 48, 2.8, P["gruen"], "Apfelbaum am Wasser, auf dem Ufer jenseits des Weges")
+        rect(24, 51.2, 2.2, 0.6, P["bank"], "Holzbank am Wasser, Blick auf den Mühlkanal")
+        kreis(27.2, 51.5, 0.3, P["kontur"], "Feuerkorb Verona, Ø 60 cm, neben der Bank (Entwurf)", sw=0.05)
         # hinter dem Haus
         rect(14, 17, 8, 6.5, P["weg"], "Terrasse hinter dem Haus, Kalksteinplatten, 8 x 6,5 m (Entwurf)", sw=0.1)
         rect(15, 18.5, 2.0, 1.0, P["holz"], "Gartentisch, Eiche, mit vier Stühlen", sw=0.05)
@@ -103,9 +109,9 @@ def zeichnung(garten):
         txt(17, 15.9, "Terrasse", 0.7, kursiv=True)
         txt(6, 15.2, "Feuerplatz", 0.7, kursiv=True)
         txt(28.7, 11.2, "Kiesplatz", 0.7, kursiv=True)
-        txt(GB / 2, GH + 2.5, "Mönchsufer 54 · Garten (Entwurf)", 1.4, fett=True)
-        txt(GB / 2, GH + 4.3, "Uferweg und Mühlkanal im Süden", 0.8, P["schrift2"], kursiv=True)
-        w(f'<rect x="{GB - 6}" y="{GH + 5.3}" width="5" height="0.25" fill="{P["kontur"]}"/>'); txt(GB - 3.5, GH + 5.1, "5 m", 0.7)
+        txt(GB / 2, GT + 10.5, "Mönchsufer 54 · Garten und Ufer (Entwurf)", 1.4, fett=True)
+        txt(GB / 2, GT + 12.3, "der Uferweg bleibt öffentlich", 0.8, P["schrift2"], kursiv=True)
+        w(f'<rect x="{GB - 6}" y="{GT + 14}" width="5" height="0.25" fill="{P["kontur"]}"/>'); txt(GB - 3.5, GT + 13.6, "5 m", 0.7)
     else:
         txt(GB / 2, GH + 25, "Mönchsufer 54 · Lageplan (Entwurf)", 2.2, fett=True)
         w(f'<rect x="{GB + 10}" y="{GH + 22}" width="10" height="0.4" fill="{P["kontur"]}"/>'); txt(GB + 15, GH + 21.4, "10 m", 1.1)

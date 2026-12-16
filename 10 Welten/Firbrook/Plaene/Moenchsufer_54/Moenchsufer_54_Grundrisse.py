@@ -91,7 +91,8 @@ RAEUME = [
     R("Cottage", "Obergeschoss", "Hauswirtschaft", 6.6, 4.7, 2.4, 1.8,
       fenster=[("S", 0.8, 0.8)], tueren=[("W", 0.7, "Flur mit Treppen")],
       moebel=[("Waschmaschine und Trockner", 8.35, 4.75, 0.6, 1.3, "modern"),
-              ("Regal", 7.6, 6.05, 0.7, 0.4, "holz")]),
+              ("Regal", 7.6, 6.05, 0.7, 0.4, "holz"),
+              ("Heizanlage, Art offen", 7.6, 4.75, 0.6, 0.4, "modern")]),
     # ---- Dachzimmer ----
     R("Cottage", "Dachzimmer", "Dachzimmer", 0, 0.6, 9, 5.3,
       fenster=[("S", 3.6, 1.6), ("W", 1.9, 0.9), ("O", 1.9, 0.9)],

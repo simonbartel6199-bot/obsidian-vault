@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-26 -24 86.5 90" width="1384" height="1440">
 <rect x="-26" y="-24" width="86.5" height="90" fill="#8fa87a"/><!-- Gärten der Nachbarn -->
+<rect x="0" y="0" width="34.5" height="54" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25" stroke-dasharray="1 0.5"/><!-- Grundstück Mönchsufer 54, 34,5 x 54 m, rund 1.863 m², bis an den Kanal (Entwurf) -->
 <rect x="-26" y="38" width="86.5" height="5" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.2" /><!-- Mönchsufer, Uferweg 5 m, Kies, nur Fuß- und Radverkehr -->
 <rect x="-26" y="43" width="86.5" height="10.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.5"/><!-- Grasstreifen mit Weiden zwischen Weg und Wasser -->
 <circle cx="-18" cy="48" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Weide am Mühlkanal -->
-<circle cx="2" cy="48" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Weide am Mühlkanal -->
-<circle cx="26" cy="48" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Weide am Mühlkanal -->
 <circle cx="50" cy="48" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Weide am Mühlkanal -->
+<rect x="0" y="43" width="34.5" height="10.7" fill="none" stroke="#2a2622" stroke-width="0.15" stroke-dasharray="1 0.5"/><!-- Ufer von Mönchsufer 54, 34,5 x 10,7 m, Gras, zum Grundstück gehörig (Entwurf) -->
 <path d="M-26 53.7 L60.5 53.7" stroke="#5c5442" stroke-width="0.5"/><!-- niedrige Mauer von 1927 am Wasser -->
 <rect x="-26" y="54" width="86.5" height="8" fill="#2f6b9e" stroke="#2a2622" stroke-width="0.1" /><!-- Mühlkanal, Westarm, rund 8 m breit -->
 <text x="17.25" y="41.4" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-style="italic">Mönchsufer</text>
@@ -23,7 +23,7 @@
 <text x="53" y="29.1" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle">52</text>
 <rect x="27.5" y="-18" width="3" height="18" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.1"/><!-- Zufahrt über Wegerecht vom Fenchelweg zwischen Nr. 13 und Nr. 11, Kies, 3 m breit, rund 18 m (Entwurf) -->
 <text x="29" y="-9" font-family="Georgia, serif" font-size="0.8" fill="#1a1a1a" text-anchor="middle" font-style="italic">Wegerecht</text>
-<rect x="0" y="0" width="34.5" height="38" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25" stroke-dasharray="1 0.5"/><!-- Grundstück Mönchsufer 54, 34,5 x 38 m, rund 1.310 m² -->
+<rect x="0" y="0" width="34.5" height="38" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25"/><!-- Garten hinter der Mauer, 34,5 x 38 m, rund 1.310 m² -->
 <rect x="23" y="0" width="11.5" height="10" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.15" /><!-- Kiesplatz 11,5 x 10 m für Volvo und Reisemobil (Entwurf) -->
 <rect x="30.5" y="0.5" width="3.5" height="8.5" fill="none" stroke="#2a2622" stroke-width="0.1" stroke-dasharray="0.4 0.3"/><!-- Stellplatz Reisemobil 3,5 x 8,5 m, Dethleffs Globebus T46 4x4, 6,85 x 2,20 m -->
 <rect x="26.5" y="3.5" width="3.0" height="5.5" fill="none" stroke="#2a2622" stroke-width="0.1" stroke-dasharray="0.4 0.3"/><!-- Stellplatz Volvo EX30, 3,0 x 5,5 m -->
