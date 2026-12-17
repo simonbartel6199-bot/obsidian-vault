@@ -80,6 +80,9 @@
 | Satzanfang „Aufbau. Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete …“: gleicher Aufbausatz in allen Örtlichen Netzen | alle `Oertliches_Netz_*.md` | ein Satz an einer Stelle | gleicher Bauplan aller Netze; **kein Befund** | 13.12.2026 |
 | Wappen „Ähren“ an Wohnturm 3 und „Eber“ an Wohnturm 4 an den Gängen (1420–1470) | `Bauwerksbuch_Burg.md`, 3.20 | Wappen der Häuser, die 1420 gingen | gewollt, Erinnerung an die Häuser der Burgmannen (Auftraggeber); **kein Befund** | 08.12.2026 |
 | Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson | `Vollprofil_Rhiannon_MacPherson.md`, `Vollprofil_Cilian_MacPherson.md` | keine Dopplungen | jedes Vollprofil steht für sich und muss ohne das andere lesbar sein | 16.12.2026 |
+| Satzanfang „Gliederung: Steckbrief · 1 Grundstück · 2 Architektur …“: gleiche Gliederungszeile in den Haus- und Wohnungsbüchern | `Hausbuch_*.md`, `Wohnungsbuch_*.md` | ein Satz an einer Stelle | gleicher Bauplan aller Haus- und Wohnungsbücher nach dem Leitfaden; **kein Befund** | 17.12.2026 |
+| Satzanfang „An Spieltagen kehrt sich das um“: gleicher Satz zur Arena im Themenband und im Viertelband | `Themenband_Wirtschaft_und_Handel.md`, `Viertelband_Nord.md` | ein Satz an einer Stelle | gilt für die Wirtschaft der Stadt wie für das Viertel; **kein Befund** | 17.12.2026 |
+| Notizen Hausbuch_Blandovikastrasse_3 und Hausbuch_Blandovikastrasse_4: zwei Häuser derselben Straße, nur die Hausnummer verschieden | `Hausbuch_Blandovikastrasse_3.md`, `Hausbuch_Blandovikastrasse_4.md` | keine Notizen, die sich nur in der Schreibweise unterscheiden | Tristans und Justines Häuser stehen sich gegenüber; **kein Befund** | 17.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 

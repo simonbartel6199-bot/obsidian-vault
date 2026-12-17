@@ -88,7 +88,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Betriebe** | rund **300** Läden, Gasthäuser, Cafés und Werkstätten mit rund 900 Beschäftigten; rund **25** Betriebe im Gewerbe an der Bahn mit rund 300 |
 | **Hotels** | drei Hotels und rund zehn Pensionen mit zusammen rund 250 Beschäftigten |
 | **Weitere** | Verkehrsbetriebe am Bahnhof rund 150 (Themenband Nahverkehr); Praxen, Apotheken, Post und Bank rund 250; Büros rund 250 |
-| **Größter privater Betrieb** | die Christbaumschmuck-Manufaktur Halvorsen mit rund 60 Beschäftigten, im Herbst mehr |
+| **Einer der größten Betriebe** | die Christbaumschmuck-Manufaktur Halvorsen mit rund 60 Beschäftigten, im Herbst mehr |
 | **Einzelheiten und Adressen** | Viertelband Gartenfeld, Kapitel 9 und 10 |
 
 **Handel.** In Gartenfeld kauft man für die Woche ein. Im Bahnhof liegen der Laden für Zeitungen und Bücher von Marit Berg (ab 5 Uhr, zum ersten Zug) und das Bahnhofsrestaurant von Cameron Ferguson (bis zum letzten Zug). An der Herluinstraße steht der **Markt Lemieux** mit Käse und Wurst aus dem Tal, in zweiter Generation; an der Thibodeaustraße liefert der **Frischemarkt Yılmaz** mit dem Lastenrad bis ins Kanalviertel. Dazu kommen die **Eisdiele Costa** unter den Linden, Drogerie, Bank, Post und drei Apotheken. Gemüse kauft man in der **Gärtnerei MacLean**, die Finola MacLean in vierter Generation führt, Brot in der **Bäckerei Fontaine** am Proinsiasplatz.

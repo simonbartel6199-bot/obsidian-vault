@@ -31,6 +31,7 @@ TITEL = {'dr.', 'prof.', 'abt', 'äbtissin', 'bruder', 'schwester', 'pfarrer', '
 def ist_nachname_eintrag(e):
     return bool(e['abschnitt'].startswith(('Nachnamen', 'Doppelnach'))
                 or re.search(r'familienname|nachname', (e['herkunft'] or ''), re.I)
+                or (e['abschnitt'].startswith('Historische') and re.search(r'familienname|beiname', e.get('unterabschnitt') or '', re.I))
                 or (e['abschnitt'].startswith('Historische') and re.match(r"(Ó |O'|Mac|Mc|Fitz|von |de |van |ap |ferch |Ní |Nic )", e['name'])))
 OBERGRENZE = 5
 
@@ -154,9 +155,9 @@ def register_lesen(pfad):
             if not m:
                 continue
             name = m.group(1).strip().strip('*').strip()
-            if not name or len(name) > 40 or ' ' in name.strip() and abschnitt.startswith('Vornamen'):
+            if not name or len(name) > 40 or len(name.split()) > 2 and abschnitt.startswith('Vornamen') or ' ' in name and abschnitt.startswith('Vornamen') and not all(w[:1].isupper() for w in name.split()):
                 continue
-            eintraege.append({'name': name, 'abschnitt': abschnitt, 'herkunft': her, 'jahrgang': jg,
+            eintraege.append({'name': name, 'abschnitt': abschnitt, 'herkunft': her, 'jahrgang': jg, 'unterabschnitt': herkunft,
                               'zaehler': int(m.group(2)) if m.group(2) else 0})
     return eintraege, jahrgaenge
 
@@ -225,14 +226,63 @@ def in_gruppe(p, gruppe):
 
 # ------------------------------------------------------------------ Befehle
 
+def scherznamen_lesen(pfad):
+    """Volle Namen aus dem Abschnitt Scherznamen (gezählt wird dort von Hand, nicht über die Personen)."""
+    namen, drin = set(), False
+    for z in open(pfad, encoding='utf-8'):
+        if z.startswith('## '):
+            drin = 'scherz' in z.lower(); continue
+        if drin:
+            for t in re.split(r',|\bund\b|:', re.sub(r'\*\*\(\d+\)\*\*|\*', '', z)):
+                t = t.strip(' .\n')
+                if t and len(t.split()) >= 2 and t[0].isupper():
+                    namen.add(ohne_akzente(t.lower()))
+    return namen
+
+
+def bereinigen(voll, vornamen):
+    """Rollen vor dem Namen weglassen („Geschäftsführerin Jenna Maddox“ → „Jenna Maddox“)."""
+    teile = voll.split()
+    while len(teile) >= 2 and teile[0] not in vornamen and teile[1] in vornamen:
+        teile = teile[1:]
+    if len(teile) > 2 and ' '.join(teile[:2]) in vornamen:   # Vorname mit Leerzeichen („Mehmet Ali“)
+        teile = ['\u00a0'.join(teile[:2])] + teile[2:]
+    return ' '.join(teile)
+
+
+def baende_text(vault, welt):
+    t = []
+    for f in glob.glob(os.path.join(vault, welt, '**', 'Bände', '*.md'), recursive=True):
+        b = os.path.basename(f)
+        if b.startswith(('Namensregister', 'Vorbildband')):
+            continue
+        try:
+            t.append(open(f, encoding='utf-8', errors='replace').read())
+        except Exception:
+            pass
+    return '\n'.join(t)
+
+
 def cmd_stand(a):
     out = opt(a, '--json'); reg = opt(a, '--register'); pp = opt(a, '--personen')
     vault, welt = a[0], a[1]
     eintraege, _ = register_lesen(register_finden(vault, welt, reg))
     leute = personen_lesen(vault, welt, pp)
+    regpfad = register_finden(vault, welt, reg)
+    scherz = scherznamen_lesen(regpfad)
+    vornamen = {e['name'] for e in eintraege if not ist_nachname_eintrag(e)}
+    nachnamen = {e['name'] for e in eintraege if ist_nachname_eintrag(e)}
+    gesehen = set()
     vor, nach = collections.Counter(), collections.Counter()
     for p in leute:
-        v, n = zerlegen(p['name'])
+        name = bereinigen(p['name'], vornamen)
+        if ohne_akzente(name.lower()) in scherz or name in gesehen:
+            continue
+        gesehen.add(name)
+        v, n = zerlegen(name)
+        v = v.replace('\u00a0', ' ') if v else v
+        if n and n not in nachnamen and n in vornamen:   # zweiter Name ist ein Vorname (Vatersname, „Ieuan Madoc“)
+            vor[n] += 1; n = None
         if v:
             for x in v.split('-') if '-' in v and v not in {e['name'] for e in eintraege} else [v]:
                 vor[x] += 1
@@ -246,6 +296,13 @@ def cmd_stand(a):
         ist = (nach if art == 'nach' else vor).get(name, 0)
         if ist != e['zaehler']:
             abw.append({'name': name, 'art': art, 'register': e['zaehler'], 'gezaehlt': ist})
+    # Register zählt mehr als die Personennotizen: Personen, die nur im Fließtext der Bände stehen
+    # (ohne eigene Notiz), zählt das Register von Hand mit. Steht der Name als ganzes Wort in den Bänden,
+    # ist das kein Fehler, sondern geht in die Liste nur_im_fliesstext.
+    text = baende_text(vault, welt)
+    fliess = [x for x in abw if x['gezaehlt'] < x['register']
+              and re.search(r'(?<![\w-])' + re.escape(x['name']) + r'(?![\w-])', text)]
+    abw = [x for x in abw if x not in fliess]
     bekannt = {k for k in erste}
     for name, c in vor.items():
         if (name, 'vor') not in bekannt:
@@ -257,10 +314,11 @@ def cmd_stand(a):
     res = {'register_eintraege': len(eintraege), 'personen': len(leute),
            'zaehler_abweichend': sorted(abw, key=lambda x: -abs(x['gezaehlt'] - x['register'])),
            'ohne_registereintrag': sorted(fehlt, key=lambda x: -x['gezaehlt']),
+           'nur_im_fliesstext': fliess,
            'gesperrt_oder_drueber': [x for x in abw if x['gezaehlt'] >= OBERGRENZE] +
                                     [{'name': n, 'gezaehlt': c} for n, c in (vor + nach).items() if c > OBERGRENZE],
            'voller_name_doppelt': [n for n, c in voll.items() if c > 1],
-           'hinweis': 'Gezählt wird aus personen.json und Personennotizen. Abweichungen können auch an der Zählung liegen '
+           'hinweis': 'Gezählt wird aus personen.json und Personennotizen (Rollen vor dem Namen weggelassen, Scherznamen ausgenommen); was nur im Fließtext der Bände steht, steht unter nur_im_fliesstext. Abweichungen können auch an der Zählung liegen '
                       '(Titel, zusammengesetzte Namen, Familien-Ausnahme) – jede vor einer Korrektur prüfen.'}
     kurz = {k: (len(v) if isinstance(v, list) else v) for k, v in res.items() if k != 'hinweis'}
     js = json.dumps(res, ensure_ascii=False, indent=1)

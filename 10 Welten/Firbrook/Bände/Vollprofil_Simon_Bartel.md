@@ -279,7 +279,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 - Meldet sich nach einem Einsatz erst zurück, bevor er „Feierabend“ sagt.
 
 **Albernheiten**
-- Im Advent jeden Tag einer seiner Ugly Christmas Sweater, jeder kommt zweimal dran, der hässlichste und dämlichste, den er finden kann. Dreizehn Stück hat er, darunter „Merry Christmas and a Heavy New Year“. „Birthday Boy“ trägt er an Heiligabend und am 6. Januar, an seinem eigenen Geburtstag, und behauptet, an beiden Tagen sei er gemeint.
+- Im Advent jeden Tag einer seiner Ugly Christmas Sweater, manche trägt er mehrmals, der hässlichste und dämlichste, den er finden kann. Dreizehn Stück hat er, darunter „Merry Christmas and a Heavy New Year“. „Birthday Boy“ trägt er an Heiligabend und am 6. Januar, an seinem eigenen Geburtstag, und behauptet, an beiden Tagen sei er gemeint.
 - Erscheint zum Kurpark-Lauf des TV Firbrook 1848 in Rennanzug und Helm und behauptet steif und fest, auf dem Plakat habe „Rennen“ gestanden. Läuft dann trotzdem mit, mit offenem Visier.
 - Probiert in der Trinkhalle das Quellwasser wie ein Weinkenner: schwenken, riechen, den kleinen Finger abgespreizt, und urteilt mit ernster Miene: „Leicht mineralisch. Im Abgang deutlich 1834.“
 
