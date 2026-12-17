@@ -151,7 +151,7 @@
       "id": "FB-CGPT-0011",
       "category": "Historische Identität",
       "severity": "hoch",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Sieben unterschiedliche Opfer des Bürgeraufstands 1848",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L704-L708",
@@ -159,7 +159,17 @@
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L551-L552"
       ],
       "evidence": "Geschichtsbuch und Unterstadt: Roderick Lamont, Bridget Maxwell, Gregor Urquhart, Agnes McQueen, Martha Dunne, René Gaillard, Colin Sweeney. Rathausgedenktafel: Seumas Ó Briain, Wallace MacConnachie, Nesta Corbet, Peadar Ó Ruairc, Ronald Tirel, Blodwen MacOmish, Gaston le Breton. Keine Übereinstimmung.",
-      "proposal": "Nach Freigabe die Rathausliste an die führende Geschichtsbuchliste angleichen; alle Namensregister und Gedenkorte danach überprüfen."
+      "proposal": "Nach Freigabe die Rathausliste an die führende Geschichtsbuchliste angleichen; alle Namensregister und Gedenkorte danach überprüfen.",
+      "recheck": {
+        "date": "2026-12-17",
+        "commit": "19da0195f96e3eac69aca74c141d044f0d154ea7",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L708",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Nord.md#L88",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L551"
+        ],
+        "evidence": "Alle drei Listen stimmen namentlich überein."
+      }
     },
     {
       "id": "FB-CGPT-0012",
@@ -697,6 +707,31 @@
       "proposal": "Allgemeine Formulierung auf letzten Sonntag im Monat präzisieren, sofern dasselbe Essen gemeint ist.",
       "claude": "Bestätigt.",
       "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a"
+    },
+    {
+      "id": "FB-CGPT-TECH-0001",
+      "category": "Prüfung der Prüfung",
+      "severity": "mittel",
+      "status": "bestätigt",
+      "title": "Massenbilanz ohne tatsächlich geprüfte Datensätze",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json#L1"
+      ],
+      "evidence": "Vier mass_balance-Regelzeilen, insgesamt null checks, dennoch passed; implemented_rules_completed ist kein Nachweis einer Massenprüfung.",
+      "proposal": "Nulltreffer als not_applicable oder unparsed ausweisen und erwartete Fahrzeugdatensätze zählen."
+    },
+    {
+      "id": "FB-CGPT-CAL-0001",
+      "category": "Personenkalender",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "Advent-Pulloverregel außerhalb 2026",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L282",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Rahmenfestlegung.md#L13"
+      ],
+      "evidence": "13×2=26; Advent bis Heiligabend einschließlich 2026 26, 2027 27, 2028 22 Tage (UTC-Datumsrechnung, Sonntag spätestens 3. Dezember). Weltjahr 2026 passt; nur bei jahresübergreifender Lesart Widerspruch. Claude ebenfalls.",
+      "proposal": "Bei Bedarf Regel ausdrücklich auf 2026 begrenzen oder Wiederholungszahl flexibel formulieren."
     }
   ],
   "coverage": [
@@ -743,7 +778,8 @@
     "Luftlinien aus sechs nominellen Skriptkoordinaten und Längen zweier Ringstraßen aus Registerpolylinien unabhängig berechnet",
     "Straßenbahnlinienlängen und Fahrzeiten anhand Nahverkehrsband rechnerisch abgeglichen; Distanzgraph im Kartenskript statisch geprüft",
     "SVG-Nachprüfung: vollständige Karte per GitHub, alternative JS-Auswertung; 67 Haltestellen auf zugehörigen Gleisen, Straßen-/Verkehrslängen, Nummern und konservativer Graph. Python nicht ausgeführt.",
-    "16.12.2026 tägliche Teilprüfung: siehe daily_audit; keine Karten-/Naturprüfung. Änderungsbasis bleibt wegen Restprüfung unverändert."
+    "16.12.2026 tägliche Teilprüfung: siehe daily_audit; keine Karten-/Naturprüfung. Änderungsbasis bleibt wegen Restprüfung unverändert.",
+    "17.12.2026 tägliche Teilprüfung: siehe daily_audit; keine Karten-/Naturprüfung."
   ],
   "note": "SVG-Nachprüfung tatsächlich in JavaScript ausgeführt; Python-Selbsttests und vollständige Routentopologie offen. Keine neuen Befund-IDs.",
   "scope_decisions": {
@@ -765,25 +801,27 @@
     }
   },
   "daily_audit": {
-    "date": "2026-12-16",
-    "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
+    "date": "2026-12-17",
+    "source_commit": "19da0195f96e3eac69aca74c141d044f0d154ea7",
     "change_baseline": "6942bb328117ed424d2b810e4e6e89dde34c384c",
     "status": "partial",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-16-Komplementaere-Kanonpruefung.md",
-    "claude_source_commit": "f1bb8be328eb66f349d191fc17169698329f97f2",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-17-Komplementaere-Kanonpruefung.md",
+    "claude_source_commit": "4d78dea41c99b6a56adc82d1450315cb8a718434",
     "excluded": [
       "Geografie und Kartografie",
       "Naturwissenschaftliche Plausibilität"
     ],
-    "deep_review": "Hauptfiguren: Geburtsdaten, ausgewählte Familien- und Kalenderregeln; teilweise",
-    "next_deep_review": "Chronologie und historische Register",
-    "pending": "Restliche Änderungen seit change_baseline und transitive Folgen; vollständiger Claude-Abgleich und Altbefunde",
+    "deep_review": "Chronologie: 1848 und Zunft-Stichprobe; teilweise",
+    "next_deep_review": "Chronologie und historische Register fortsetzen",
+    "pending": "Restliche Änderungen und transitive Folgen seit unveränderter Basis; weitere Altbefunde, vollständiger Graph und Claude-Abgleich",
     "coverage": [
-      "34 Commits inventarisiert",
-      "1559 Personen-IDs vollständig maschinell verglichen",
-      "27 Rennsamstage berechnet",
-      "Sieben Geburtsdaten abgeglichen",
-      "MacPherson, Kalender, Kirche und Rettungsdienst gezielt geprüft"
-    ]
+      "83 Commits inventarisiert (Compare-Dateiliste möglicherweise begrenzt)",
+      "1559 IDs unabhängig auf Eindeutigkeit geprüft",
+      "1848 drei Primärquellen abgeglichen",
+      "Technische Regelabdeckung aggregiert",
+      "Advent 2026–2028 berechnet",
+      "Claude neue Dopplung und zwei zulässige Rückfragen gegengeprüft"
+    ],
+    "technical_source_commit": "6c032079400dc4ba386c3c4f77a661cbd70c5d13"
   }
 }
