@@ -167,7 +167,7 @@
 
 **Zeichnen.** Abends im Hinterzimmer der Boutique, in einem Skizzenbuch, das niemand sieht (Kapitel III).
 
-**Weihnachten.** Elegant statt kitschig: zu Hause ein schmaler, hoher Baum in der Glasveranda mit goldenen Kugeln und echten Kerzen, Tannengrün auf dem Fensterbrett, sonst nichts. In der Boutique ist es dasselbe in Groß, mit Gold, Kerzenlicht und Tannenzweigen im Schaufenster, und jeden Tag im Advent einem neuen Teil darin.
+**Weihnachten.** Elegant statt kitschig: Gold, echtes Kerzenlicht und Tannengrün, nichts Buntes und nichts Blinkendes. So schmückt sie zu Hause und in der Boutique, dort in Groß und jeden Tag im Advent mit einem neuen Teil im Schaufenster.
 
 **Lieblingsorte**
 - die Box von Racing Neelville im Fahrerlager, morgens vor dem ersten Lauf
