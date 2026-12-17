@@ -11,23 +11,23 @@
 <rect x="4.88" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele -->
 <text x="2.50" y="3.40" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Wohnzimmer</text>
 <text x="2.50" y="3.95" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">35,0 m²</text>
-<rect x="5.0" y="0" width="1.5" height="2.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Diele, 3.3 m² -->
-<rect x="5.3" y="-0.25" width="0.9" height="0.25" fill="#cbbfa2" stroke="#d98aa0" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="5.0" y="0" width="2.0" height="2.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Diele, 4.4 m² -->
+<rect x="5.55" y="-0.25" width="0.9" height="0.25" fill="#cbbfa2" stroke="#d98aa0" stroke-width="0.06"/><!-- Haustür / Hintertür -->
 <rect x="4.88" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Wohnzimmer -->
-<rect x="6.38" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Hauswirtschaft -->
-<rect x="5.3" y="2.08" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Küche -->
-<text x="5.75" y="1.00" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Diele</text>
-<text x="5.75" y="1.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">3,3 m²</text>
-<rect x="6.5" y="0" width="2.0" height="2.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Hauswirtschaft, 4.4 m² -->
-<rect x="7.1" y="-0.25" width="0.8" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach N -->
-<rect x="6.38" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele -->
-<text x="7.50" y="1.00" font-family="Georgia, serif" font-size="0.257" fill="#1a1a1a" text-anchor="middle">Hauswirtschaft</text>
-<text x="7.50" y="1.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">4,4 m²</text>
+<rect x="6.88" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Hauswirtschaft -->
+<rect x="5.55" y="2.08" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Küche -->
+<text x="6.00" y="1.00" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Diele</text>
+<text x="6.00" y="1.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">4,4 m²</text>
+<rect x="7.0" y="0" width="1.5" height="2.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Hauswirtschaft, 3.3 m² -->
+<rect x="7.4" y="-0.25" width="0.7" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.7 m nach N -->
+<rect x="6.88" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele -->
+<text x="7.75" y="1.00" font-family="Georgia, serif" font-size="0.193" fill="#1a1a1a" text-anchor="middle">Hauswirtschaft</text>
+<text x="7.75" y="1.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">3,3 m²</text>
 <rect x="5.0" y="2.2" width="3.5" height="4.8" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Küche, 16.8 m² -->
 <rect x="8.5" y="3.0" width="0.25" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach O -->
 <rect x="8.5" y="5.2" width="0.25" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach O -->
 <rect x="5.4" y="7.0" width="1.0" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach S -->
-<rect x="5.3" y="2.08" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Diele -->
+<rect x="5.55" y="2.08" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Diele -->
 <rect x="7.4" y="7.0" width="0.9" height="0.25" fill="#cbbfa2" stroke="#d98aa0" stroke-width="0.06"/><!-- Haustür / Hintertür -->
 <text x="6.75" y="4.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Küche</text>
 <text x="6.75" y="5.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">16,8 m²</text>
