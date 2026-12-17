@@ -35,6 +35,8 @@ der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe 
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
+- [[Hausbuch_Groppenstrasse_14]]
+  - [[Hausbuch_Groppenstrasse_14#1 · Grundstück]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Bezirksdienst]]
 - [[Terminkalender]]

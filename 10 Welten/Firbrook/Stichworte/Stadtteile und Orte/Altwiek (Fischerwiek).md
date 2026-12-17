@@ -48,6 +48,8 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
+- [[Hausbuch_Groppenstrasse_14]]
+  - [[Hausbuch_Groppenstrasse_14#1 · Grundstück]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Fischerwiek#2.1 · Altwiek]]

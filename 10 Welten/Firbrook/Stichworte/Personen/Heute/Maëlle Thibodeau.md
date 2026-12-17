@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Vollprofil
 - siehe Vollprofil
+- Hausbuch Groppenstraße 14]])
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]]
