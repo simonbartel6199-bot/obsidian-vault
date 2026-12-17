@@ -15,7 +15,7 @@
 | **Name** | Esme Bartel |
 | **Geburtsdatum** | 23. August 2002 · 24 Jahre |
 | **Körpergröße** | 1,64 m |
-| **Wohnort** | Zunftgasse 14, Dachgeschoss, Neustadt (zur Miete) |
+| **Wohnort** | Zunftgasse 14, Dachgeschoss, Neustadt (zur Miete) ([[Wohnungsbuch_Zunftgasse_14|Wohnungsbuch Zunftgasse 14]]) |
 | **Beruf und Arbeitgeber** | Floristin bei Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn |
 | **Beziehungsstatus** | On-off mit Frédérique MacRae, Tätowiererin |
 | **Zugehörigkeiten** | Freie evangelische Gemeinde, Kindergottesdienst und Dekoration · Firbrook HK, zweite Mannschaft der Frauen, Rückraum rechts, Nummer 87 |

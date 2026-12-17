@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundriss der Dachwohnung Zunftgasse 14 (Esme Bartel), unmöbliert und möbliert. (Entwurf)
+"""Grundriss der Dachwohnung Zunftgasse 14 (Esme Bartel), unmöbliert und möbliert.
 Eingerichtet wird Raum für Raum gemeinsam mit Simon; Räume ohne bestätigte Einrichtung stehen leer (nur Treppe).
 
 1 Einheit = 1 m. Haus traufständig zur Zunftgasse, außen rund 9,8 x 8 m, Fachwerk; Dachgeschoss licht 9,4 x 7,6 m.
@@ -35,11 +35,38 @@ G = ("Haus", "Dachgeschoss")
 RAEUME = [
     R(*G, "Treppenhaus", 0, 2.0, 1.3, 3.6, neben=True, wf=0, tueren=[("O", 0.3, "Wohnung")],
       moebel=[("Treppe vom ersten Stock, Holz, steil", 0.15, 2.5, 1.0, 3.0, "alt")]),
-    R(*G, "Bad", 0, 0, 3.0, 2.0, fenster=[("N", 1.0, 0.8)], tueren=[("S", 1.6, "Flur")]),
-    R(*G, "Flur", 1.3, 2.0, 1.7, 1.6, tueren=[("W", 0.3, "Treppenhaus"), ("N", 0.3, "Bad"), ("O", 0.4, "Schlafzimmer"), ("S", 0.4, "Wohnküche")]),
-    R(*G, "Schlafzimmer", 3.0, 0, 6.4, 3.6, fenster=[("N", 1.4, 0.8), ("N", 4.2, 0.8)], tueren=[("W", 2.4, "Flur")]),
-    R(*G, "Wohnküche", 1.3, 3.6, 8.1, 4.0, fenster=[("S", GAUBE[0] - 1.3, GAUBE[1] - GAUBE[0]), ("S", 6.4, 0.8)], tueren=[("N", 0.4, "Flur"), ("W", 2.3, "Abstellraum")]),
-    R(*G, "Abstellraum", 0, 5.6, 1.3, 2.0, neben=True, wf=0, tueren=[("O", 0.3, "Wohnküche")]),
+    R(*G, "Bad", 0, 0, 3.0, 2.0, fenster=[("N", 1.0, 0.8)], tueren=[("S", 1.6, "Flur")],
+      moebel=[("Dusche an der Innenwand, Glaswand", 0.05, 1.1, 0.9, 0.9, "nass"),
+              ("Waschbecken auf altem Unterschrank, Spiegel darüber", 0.95, 1.5, 0.6, 0.45, "nass"),
+              ("WC unter der Schräge", 2.5, 0.5, 0.4, 0.6, "nass"),
+              ("Handtuchleiter an der Wand zum Schlafzimmer", 2.85, 1.2, 0.1, 0.6, "holz")]),
+    R(*G, "Flur", 1.3, 2.0, 1.7, 1.6, tueren=[("W", 0.3, "Treppenhaus"), ("N", 0.3, "Bad"), ("O", 0.4, "Schlafzimmer"), ("S", 0.4, "Wohnküche")],
+      moebel=[("Hakenleiste für Jacken, Nordwand", 2.5, 2.0, 0.5, 0.1, "holz"),
+              ("Schuhregal, schmal, Südostecke", 2.6, 3.32, 0.4, 0.28, "holz"),
+              ("Brett mit Schlüsselschale, darüber Trockenstrauß, Westwand", 1.3, 3.25, 0.12, 0.33, "holz")]),
+    R(*G, "Schlafzimmer", 3.0, 0, 6.4, 3.6, fenster=[("N", 1.4, 0.8), ("N", 4.2, 0.8)], tueren=[("W", 2.4, "Flur")],
+      moebel=[("Kleiderstange unter der Schräge, Schwarz links", 3.2, 1.0, 2.0, 0.6, "stoff"),
+              ("Kleiderstange unter der Schräge, Blumenkleider rechts", 5.4, 1.0, 1.9, 0.6, "stoff"),
+              ("Großer Standspiegel vor dem Fenster", 4.5, 1.7, 0.7, 0.12, "modern"),
+              ("Holzbett 1,4 m vom Flohmarkt, Kopfende am Ostgiebel", 7.4, 1.6, 2.0, 1.4, "alt"),
+              ("Nachttisch mit Lampe und Ladekabel", 8.9, 3.05, 0.45, 0.45, "alt"),
+              ("Schminktisch mit Spiegel und Licht", 4.2, 3.1, 1.0, 0.5, "alt"),
+              ("Kommode für Wäsche und Kleinkram", 5.4, 3.1, 1.2, 0.5, "alt"),
+              ("Schuhbank", 6.7, 3.2, 0.6, 0.4, "holz"),
+              ("Decke: Trockensträuße kopfüber am Balken über dem Bett", 7.6, 1.65, 1.6, 0.25, "gruen")]),
+    R(*G, "Wohnküche", 1.3, 3.6, 8.1, 4.0, fenster=[("S", GAUBE[0] - 1.3, GAUBE[1] - GAUBE[0]), ("S", 6.4, 0.8)], tueren=[("N", 0.4, "Flur"), ("W", 2.0, "Abstellraum")],
+      moebel=[("Küchenzeile, bunt zusammengewürfelt", 2.7, 3.6, 2.4, 0.6, "holz"),
+              ("Kühlschrank, hoch, am Ende der Zeile", 5.1, 3.6, 0.6, 0.65, "modern"),
+              ("Esstisch, klein, mit zwei Stühlen", 2.8, 5.2, 0.8, 0.8, "holz"),
+              ("Stuhl am Esstisch, West", 2.3, 5.35, 0.45, 0.45, "holz"),
+              ("Stuhl am Esstisch, Ost", 3.65, 5.35, 0.45, 0.45, "holz"),
+              ("Schmaler Tisch in der Gaube für die Deko", 4.65, 7.05, 1.4, 0.5, "holz"),
+              ("Sofa mit vielen Kissen, unter der Schräge zur Gasse", 6.9, 6.6, 2.3, 0.9, "stoff"),
+              ("Lowboard mit Fernseher, an der Wand zum Schlafzimmer", 7.3, 3.6, 1.3, 0.4, "modern"),
+              ("Monstera und Pflanzen in der Nordostecke", 8.85, 3.65, 0.5, 0.5, "gruen")]),
+    R(*G, "Abstellraum", 0, 5.6, 1.3, 2.0, neben=True, wf=0, tueren=[("O", 0.0, "Wohnküche")],
+      moebel=[("Waschmaschine", 0.05, 6.55, 0.6, 0.6, "modern"),
+              ("Regal unter der Schräge: Vorräte, Staubsauger, Bügelbrett", 0.7, 6.55, 0.55, 1.0, "holz")]),
 ]
 
 def _faktor(y):
