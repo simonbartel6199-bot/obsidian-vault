@@ -71,6 +71,7 @@ def zeichnung(garten):
     rect(30.5, 0.5, 3.5, 8.5, "none", "Stellplatz Reisemobil 3,5 x 8,5 m, Dethleffs Globebus T46 4x4, 6,85 x 2,20 m", sw=0.1, extra='stroke-dasharray="0.4 0.3"')
     rect(26.5, 3.5, 3.0, 5.5, "none", "Stellplatz Volvo EX30, 3,0 x 5,5 m", sw=0.1, extra='stroke-dasharray="0.4 0.3"')
     rect(24.0, 3.8, 0.4, 0.4, P["modern"], "Wallbox am Pfosten für den Volvo", sw=0.06)
+    rect(23.4, 4.4, 2.8, 5.0, "none", "Stellplatz Toyota Yaris von Esme Bartel, 2,8 x 5,0 m, neben dem Volvo", sw=0.1, extra='stroke-dasharray="0.4 0.3"')
     # Gebäude
     rect(*ANBAU, P["stein"], "Anbau mit dem Esszimmer, 5 x 5,5 m, Kalkbruchstein, Steinplattendach, so alt wie das Haus", sw=0.3)
     rect(*HAUS, P["stein"], "Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850", sw=0.3)
