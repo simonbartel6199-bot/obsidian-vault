@@ -58,6 +58,8 @@ Pass, Passstraße Ost über Glenhaven · Osten, ca. 2.242 m
   - … und 4 weitere Abschnitte
 - [[Haltestellenregister]]
   - [[Haltestellenregister#2 · Passbusse]]
+- [[Hausbuch_Blandovikastrasse_3]]
+  - [[Hausbuch_Blandovikastrasse_3#Erdgeschoss]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Um 1170 bis 1811 · Das Hospiz]]
   - [[Organisationsband_Bergwacht#1870 bis 1950 · Die Bergführer]]

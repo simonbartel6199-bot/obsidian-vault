@@ -19,7 +19,7 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
 - Benannt nach: Blandovika, die 842 bis 858 die Wege zum Kessel mit Steinwällen sperrte
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Blandovika]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]]
+- [[Glenhaven]] · [[Blandovika]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Strohsterne am größten Bergahorn]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven]]
@@ -38,6 +38,12 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Gebaeudefuehrer#DK-02 · Kirche mit Kirchhof · C]]
   - [[Gebaeudefuehrer#DK-03 · Rathaus · C]]
   - [[Gebaeudefuehrer#DK-07 · Gasthäuser mit Frühstückspension · C]]
+- [[Hausbuch_Blandovikastrasse_3]]
+  - [[Hausbuch_Blandovikastrasse_3#Steckbrief]]
+  - [[Hausbuch_Blandovikastrasse_3#1 · Grundstück]]
+  - [[Hausbuch_Blandovikastrasse_3#2 · Architektur]]
+  - [[Hausbuch_Blandovikastrasse_3#Erdgeschoss]]
+  - [[Hausbuch_Blandovikastrasse_3#Dachgeschoss]]
 - [[Hausbuch_Blandovikastrasse_4]]
   - [[Hausbuch_Blandovikastrasse_4#Steckbrief]]
   - [[Hausbuch_Blandovikastrasse_4#1 · Grundstück]]
@@ -75,4 +81,5 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Vollprofil_Tristan_Gallant#IV · Beruf]]
   - [[Vollprofil_Tristan_Gallant#V · Herkunft und Familie]]
   - [[Vollprofil_Tristan_Gallant#VI · Wohnen]]
+  - [[Vollprofil_Tristan_Gallant#XII · Ausstattung]]
   - [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag]]

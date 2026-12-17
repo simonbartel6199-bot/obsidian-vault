@@ -16,6 +16,7 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
 ## Stichworte
 - Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mit Strohsternen.
 - Sterne: Strohsterne in vielen Größen, vielzackige Papiersterne in Weiß und Rot, die von innen leuchten, und Sterne aus vergoldetem Draht.
+- Im Advent steht der Christbaum in der Südostecke vor dem Fenster zur Straße, eine echte Tanne mit Strohsternen und warmweißen Lichtern, die man von der Blandovikastraße aus sieht.
 - Die Ecke zwischen dem östlichen Südfenster und der Diele bleibt frei: Dort steht im Advent der Baum vom Lindberg-Hof, mit Strohsternen, roten Kugeln und ein paar goldenen, und darunter liegt, was Nuala über das Jahr gestrickt hat.
 - Advent — Strohsterne am größten Bergahorn · Burg, Kapellengarten · Burg · *beweglich*
 - Am Dónalsplatz stellen die Nachbarn den Baum aus dem Wäldchen der Bauern auf und schmücken ihn mit dem, was jeder mitbringt: Strohsterne, Äpfel, Holzfiguren und eine Kinderzeichnung in Folie.
@@ -24,7 +25,7 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
 - Überall brennen Kerzen, in alten Gläsern und auf Tellern, und in der Ecke neben der Monstera steht ein kleiner Weihnachtsbaum im Topf, mit Strohsternen und Glaskugeln behängt.
 
 ## Verbunden mit
-- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Lindberg-Hof]] · [[Nuala]] · [[Dónalsplatz]]
+- [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Blandovikastraße]] · [[Lindberg-Hof]] · [[Nuala]] · [[Dónalsplatz]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -35,6 +36,8 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Hausbuch_Blandovikastrasse_3]]
+  - [[Hausbuch_Blandovikastrasse_3#Erdgeschoss]]
 - [[Hausbuch_MacPherson_Hof]]
   - [[Hausbuch_MacPherson_Hof#Das Wohnhaus · Erdgeschoss]]
 - [[Terminkalender]]
