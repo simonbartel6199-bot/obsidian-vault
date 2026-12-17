@@ -75,3 +75,4 @@ Hauptstraße, 8 m, von der Landstraße bis zur Passstraße
   - [[Vollprofil_Tristan_Gallant#IV · Beruf]]
   - [[Vollprofil_Tristan_Gallant#V · Herkunft und Familie]]
   - [[Vollprofil_Tristan_Gallant#VI · Wohnen]]
+  - [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag]]
