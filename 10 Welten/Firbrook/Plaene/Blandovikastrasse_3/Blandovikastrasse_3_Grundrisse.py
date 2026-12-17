@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundrisse des Blockhauses Blandovikastraße 3 in Glenhaven (Tristan Gallant), unmöbliert und möbliert (Entwurf).
+"""Grundrisse des Blockhauses Blandovikastraße 3 in Glenhaven (Tristan Gallant), unmöbliert und möbliert.
 Eingerichtet wird Raum für Raum gemeinsam mit Simon; Räume ohne bestätigte Einrichtung stehen leer (nur Treppe, Kamin, Holzofen, Speicher).
 
 1 Einheit = 1 m, Norden oben (Garten im Norden, Straße und Veranda im Süden). Außen 10 x 7,5 m, Wände aus Rundstämmen 0,3 m,
@@ -35,14 +35,27 @@ def R(haus, geschoss, name, x, y, b, h, neben=False, fenster=(), tueren=(), moeb
 
 E, D = ("Haus", "Erdgeschoss"), ("Haus", "Dachgeschoss")
 RAEUME = [
-    # ---- Erdgeschoss (Entwurf) ----
+    # ---- Erdgeschoss ----
     R(*E, "Küche", 0, 0, 3.6, 4.2, fenster=[("W", 0.6, 1.0), ("W", 2.6, 1.0), ("N", 1.2, 1.0)],
       tueren=[("O", 1.5, "Diele")],
-      moebel=[("Holzofen der Großmutter mit Rauchrohr", 2.7, 0.0, 0.9, 0.65, "alt")]),
+      moebel=[("Holzofen der Großmutter mit Rauchrohr", 2.7, 0.0, 0.9, 0.65, "alt"),
+              ("Eckbank, Westwand", 0.0, 0.5, 0.5, 2.3, "alt"),
+              ("Eckbank, Nordwand", 0.0, 0.0, 1.15, 0.5, "alt"),
+              ("Tisch der Großmutter", 0.6, 0.6, 0.8, 1.8, "alt"),
+              ("Stuhl", 1.5, 0.85, 0.45, 0.45, "alt"),
+              ("Stuhl", 1.5, 1.75, 0.45, 0.45, "alt"),
+              ("Zeile mit Keramikspüle und Spülmaschine", 1.3, 3.6, 2.3, 0.6, "alt"),
+              ("Kühlschrank in Retro-Form", 2.95, 2.55, 0.65, 0.65, "modern"),
+              ("Holzkorb neben dem Ofen", 3.15, 0.8, 0.45, 0.5, "holz")]),
     R(*E, "Hauswirtschaft", 0, 4.2, 1.6, 2.7, fenster=[("S", 0.5, 0.6)], tueren=[("N", 0.35, "Küche")],
-      moebel=[("Warmwasserspeicher 300 l mit Heizstab", 0.85, 6.15, 0.7, 0.7, "modern")]),
+      moebel=[("Warmwasserspeicher 300 l mit Heizstab", 0.85, 6.15, 0.7, 0.7, "modern"),
+              ("Waschmaschine, darauf der Trockner", 0.05, 6.25, 0.6, 0.6, "modern"),
+              ("Regal mit Eingemachtem und Putzzeug", 0.0, 5.15, 0.4, 1.0, "holz")]),
     R(*E, "WC", 1.6, 4.2, 2.0, 2.7, fenster=[("S", 0.7, 0.6)], tueren=[("O", 0.8, "Diele")],
-      moebel=[("Hundedusche, bodengleich, mit Handbrause", 1.6, 6.0, 1.2, 0.9, "nass")]),
+      moebel=[("Hundedusche, bodengleich, mit Handbrause", 1.6, 6.0, 1.2, 0.9, "nass"),
+              ("WC", 2.0, 4.2, 0.4, 0.6, "nass"),
+              ("Waschbecken", 2.8, 4.2, 0.6, 0.45, "nass"),
+              ("Hakenleiste mit Hundehandtüchern", 1.6, 5.0, 0.08, 0.8, "holz")]),
     R(*E, "Diele", 3.6, 0, 2.2, 6.9, abzug=3.2,
       tueren=[("S", 0.65, "außen"), ("N", 0.2, "außen"), ("W", 1.5, "Küche"), ("W", 5.0, "WC"), ("O", 5.6, "Stube")],
       moebel=[("Treppe, steil, Geländer aus Rundholz", 4.85, 2.0, 0.95, 3.4, "alt"),
@@ -63,14 +76,36 @@ RAEUME = [
               ("Rücklautsprecher Teufel UL 20 an der Wand, rechts", 5.8, 4.75, 0.25, 0.25, "modern"),
               ("Regal mit Vinyl und Plattenspieler", 5.85, 0.05, 1.15, 0.4, "holz"),
               ("Platz für den Christbaum vor dem Fenster zur Straße", 8.3, 5.85, 1.05, 1.0, "gruen")]),
-    # ---- Dachgeschoss (Entwurf) ----
-    R(*D, "Schlafzimmer", 0, 0, 3.6, 4.2, fenster=[("N", 0.8, 2.0), ("W", 1.6, 0.8)], tueren=[("O", 1.6, "Flur")]),
-    R(*D, "Kammer", 0, 4.2, 3.6, 2.7, neben=True, wf=0, fenster=[("W", 0.9, 0.6)], tueren=[("O", 0.4, "Flur")]),
+    # ---- Dachgeschoss ----
+    R(*D, "Schlafzimmer", 0, 0, 3.6, 4.2, fenster=[("N", 0.8, 2.0), ("W", 1.6, 0.8)], tueren=[("O", 1.6, "Flur")],
+      moebel=[("Rauchrohr des Holzofens aus der Küche", 3.0, 0.2, 0.25, 0.25, "alt"),
+              ("Boxspringbett 1,8 m, schwarz, Kopfteil an der Südwand", 0.75, 2.2, 1.8, 2.0, "stoff"),
+              ("Nachttisch West", 0.3, 3.75, 0.45, 0.45, "holz"),
+              ("Nachttisch Ost", 2.55, 3.75, 0.45, 0.45, "holz"),
+              ("Kleiderschrank mit Schiebetüren an der Wand zum Flur", 3.0, 2.6, 0.6, 1.6, "holz"),
+              ("Lesesessel in der Gaube", 1.0, 0.1, 0.8, 0.8, "stoff"),
+              ("Stehlampe", 1.9, 0.15, 0.3, 0.3, "modern")]),
+    R(*D, "Kammer", 0, 4.2, 3.6, 2.7, neben=True, wf=0, fenster=[("W", 0.9, 0.6)], tueren=[("O", 0.4, "Flur")],
+      moebel=[("Schwerlastregal mit Weihnachtskisten und Campingsachen", 0.3, 4.2, 2.3, 0.5, "holz"),
+              ("Ethels Truhen unter der Schräge", 0.4, 6.2, 2.6, 0.6, "alt")]),
     R(*D, "Flur", 3.6, 0, 2.2, 6.9, abzug=2.9,
       tueren=[("W", 1.6, "Schlafzimmer"), ("W", 4.6, "Kammer"), ("O", 1.05, "Bad"), ("O", 5.0, "Arbeitszimmer")],
-      moebel=[("Treppenloch über dem oberen Lauf", 4.85, 2.0, 0.95, 3.0, "neben")]),
-    R(*D, "Bad", 5.8, 0, 3.6, 3.45, fenster=[("O", 1.3, 0.8)], tueren=[("W", 1.05, "Flur")]),
-    R(*D, "Arbeitszimmer", 5.8, 3.45, 3.6, 3.45, fenster=[("S", 0.8, 2.0), ("O", 1.0, 0.8)], tueren=[("W", 1.55, "Flur")]),
+      moebel=[("Treppenloch über dem oberen Lauf, Geländer aus Rundholz", 4.85, 2.0, 0.95, 3.0, "neben"),
+              ("Nukas Decke neben der Schlafzimmertür", 3.65, 2.6, 0.8, 0.7, "stoff"),
+              ("Niedriges Bücherregal", 3.6, 3.45, 0.3, 1.05, "holz")]),
+    R(*D, "Bad", 5.8, 0, 3.6, 3.45, fenster=[("O", 1.3, 0.8)], tueren=[("W", 1.05, "Flur")],
+      moebel=[("Begehbare Dusche mit Regenbrause", 8.2, 2.15, 1.2, 1.3, "nass"),
+              ("Waschtisch aus Holz mit Spiegel", 7.1, 2.95, 0.9, 0.5, "holz"),
+              ("Infrarotkabine für eine Person", 5.9, 2.5, 0.9, 0.9, "holz"),
+              ("WC unter der Schräge", 7.5, 0.3, 0.4, 0.6, "nass"),
+              ("Handtuchheizkörper, elektrisch", 9.3, 0.9, 0.1, 0.4, "modern")]),
+    R(*D, "Arbeitszimmer", 5.8, 3.45, 3.6, 3.45, fenster=[("S", 0.8, 2.0), ("O", 0.2, 0.8)], tueren=[("W", 1.55, "Flur")],
+      moebel=[("L-Schreibtisch, Teil in der Gaube: Laptop mit zwei Bildschirmen", 6.6, 6.1, 2.8, 0.8, "holz"),
+              ("L-Schreibtisch, Teil an der Ostwand: Curved Monitor 49 Zoll, PC darunter", 8.6, 4.5, 0.8, 1.6, "holz"),
+              ("Schreibtischstuhl", 7.9, 5.4, 0.6, 0.6, "stoff"),
+              ("Wandhalter mit Gitarre und Bass, Nordwand", 6.0, 3.45, 1.1, 0.1, "holz"),
+              ("Übungsverstärker", 6.1, 3.6, 0.45, 0.3, "modern"),
+              ("Hocker", 6.7, 3.65, 0.4, 0.4, "holz")]),
 ]
 
 def _faktor(y):
