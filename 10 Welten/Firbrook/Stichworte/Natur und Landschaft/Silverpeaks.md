@@ -30,6 +30,8 @@ Gebirge · rahmt den Kessel
   - [[Ortsnamenregister#2 · Gebirge und Gipfel]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#6 · Bände]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
 - [[Vereinsbuch_Handball]]
