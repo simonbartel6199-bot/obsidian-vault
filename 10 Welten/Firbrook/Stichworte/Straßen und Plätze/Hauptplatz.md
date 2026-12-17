@@ -196,5 +196,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - [[Vorbildband]]
   - [[Vorbildband#3 · Plätze, Straßenzüge und Freiflächen]]
   - [[Vorbildband#5 · Baustile und Epochen]]
+- [[Wohnungsbuch_Zunftgasse_14]]
+  - [[Wohnungsbuch_Zunftgasse_14#Steckbrief]]
 - [[Zahlenregister]]
   - [[Zahlenregister#9 · Weihnachten und Advent]]
