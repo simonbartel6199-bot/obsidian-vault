@@ -2,7 +2,7 @@
 
 **Zweck:** das Buch der Dachwohnung von Esme Bartel in der Zunftgasse 14: das Haus in knappen Zügen, die Lage der Wohnung darin, ihr Grundriss und ihre Räume.
 
-**Es regelt nicht:** die Bewohnerin selbst ([[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]]), ihre Kleidung im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank Esme Bartel]]), die Gasse und das Viertel ([[Viertelband_Altstadt|Viertelband Altstadt]], [[Gebaeudefuehrer|Gebäudeführer, ST-01]]) und die Vermieterin ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Käthe MacDonald).
+**Es regelt nicht:** die Bewohnerin selbst ([[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]]), ihre Kleidung im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank Esme Bartel]]), die Gasse und das Viertel ([[Viertelband_Altstadt|Viertelband Altstadt]], [[Gebaeudefuehrer#ST-01 · Die Fachwerkgassen · **E**|Gebäudeführer, ST-01]]) und die Vermieterin ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Käthe MacDonald).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
