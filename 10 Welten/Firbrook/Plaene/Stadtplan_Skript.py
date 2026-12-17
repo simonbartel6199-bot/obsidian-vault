@@ -2999,6 +2999,19 @@ print("ALTSTADT_HAEUSER", json.dumps(dict(je_typ={t: sum(1 for _, t_ in HAEUSER 
       kath_bezirk_m2=int(KATH_BEZIRK.sum() * _AR ** 2), kath_garten_m2=int(KATH_GARTEN.sum() * _AR ** 2), plaetze_neu=[round(area(p_)) for p_ in PLAETZE_NEU], freiraum={a: [round(area(p_)) for p_, a_, _ in FREIRAUM if a_ == a] for a in ("Öffentlicher Garten", "Spielplatz", "Kleiner Hof")},
       ueberbaut_anteil=round(sum(area(R) for R, _ in HAEUSER) / area(ALTSTADT), 3)), ensure_ascii=False))
 # ---- Stufe e: allgemeines Verfahren zum Einzeichnen der Häuser in einem Stadtteil (je Haus nur die Grundfläche) ----
+# ---- Stufe e (Entwurf): einzelne Häuser auf das Maß ihres Hausbuchs bringen (Mitte des alten Umrisses, Breite an der Straße, Tiefe inklusive Veranda) ----
+HAUS_MASSE = [((16882.3, 10066.0), 9.0, 10.0, "Blandovikastraße 4, Hausbuch Blandovikastraße 4: Haus 9 x 7,5 m mit Veranda 9 x 2,5 m")]
+def _hausmass(R):
+    R = np.asarray(R, float); c_ = R.mean(0)
+    for (mx_, my_), b_, t_, _k in HAUS_MASSE:
+        if np.hypot(c_[0] - mx_, c_[1] - my_) > 4.0 or len(R) != 4: continue
+        k_ = sorted([(R[i_], R[(i_ + 1) % 4]) for i_ in range(4)], key=lambda e_: float((e_[0][1] + e_[1][1]) / 2))[0]   # Straßenkante (nördlichste)
+        a_, e_ = sorted(k_, key=lambda q_: float(q_[0]))
+        u_ = (e_ - a_) / np.hypot(*(e_ - a_)); v_ = np.array([-u_[1], u_[0]])
+        if np.dot(v_, c_ - a_) < 0: v_ = -v_
+        s_ = a_ + u_ * (float(np.hypot(*(e_ - a_))) - b_) / 2
+        return np.array([s_, s_ + u_ * b_, s_ + u_ * b_ + v_ * t_, s_ + v_ * t_])
+    return R
 def _bebauen(name, region10, linien, sperr_polys, sperr10, typ_at, typen, freiraum_plan, seed, gruenluecke=None, ganze_bloecke=(), bloecke_um=(), halbe_bloecke=(), hof_bloecke=(), mitte_bloecke=()):
     """region10: Maske des Stadtteils (10-m-Raster). linien: [(Linie, halbe Breite)]. typ_at(p, nn): Haustyp an der Baulinie oder None.
     typen: Typ -> dict(w=(min,max), d=(min,max), vor=(min,max) Vorgarten, abst=(min,max) Abstand zum Nachbarn, paar=bool, farbe, name).
@@ -3229,6 +3242,7 @@ def _bebauen(name, region10, linien, sperr_polys, sperr10, typ_at, typen, freira
         f_, o_ = farbe_fr[art]
         w(f'<path d="{poly_d(poly)}" fill="{f_}" fill-opacity="{o_}" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- {art} in {name}, ca. {area(poly):.0f} m² (Entwurf) -->')
         if art in ("Spielplatz", "Miniwald", "Kleiner Park"): c_ = poly.mean(0); txt(c_[0], c_[1] + 2, art, 5, P["schrift"])
+    HS = [(_hausmass(R), t_) for R, t_ in HS]
     for typ, T in typen.items():
         d_all = " ".join(poly_d(R) for R, t_ in HS if t_ == typ)
         if d_all: w(f'<path d="{d_all}" fill="{T["farbe"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="0.4"/><!-- Häuser in {name}: {T["name"]}, {sum(1 for _, t_ in HS if t_ == typ)} Häuser (Entwurf) -->')
