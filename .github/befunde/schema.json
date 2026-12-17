@@ -1,25 +1,55 @@
 {
- "beschreibung": "Gemeinsame Befundform der drei Prüfungen (Claude, ChatGPT, Perplexity). Jede Prüfung darf ihre Befunde in dieser Form ablegen; gemeinsam.py liest sie und baut daraus einen Tagesbericht.",
- "felder": {
-  "herkunft": {"typ": "text", "werte": ["Claude", "ChatGPT", "Perplexity"], "pflicht": true,
-               "hinweis": "Welche Prüfung den Befund meldet"},
-  "pruefung": {"typ": "text", "pflicht": true,
-               "hinweis": "Name der Prüfung, z. B. 'wikilink_target' oder 'Zähler im Namensregister weicht ab'"},
-  "dokument": {"typ": "text", "pflicht": false,
-               "hinweis": "Pfad im Vault, relativ und mit Schrägstrichen, z. B. '10 Welten/Firbrook/Bände/Terminregister.md'; leer, wenn die Quelle keinen Pfad nennt"},
-  "zeile": {"typ": "zahl oder null", "pflicht": false, "hinweis": "Zeilennummer, wenn bekannt"},
-  "text": {"typ": "text", "pflicht": true, "hinweis": "Der Befund im Wortlaut der Quelle, ein bis drei Sätze"},
-  "status": {"typ": "text", "pflicht": false, "werte": ["offen", "candidate", "bestaetigt", "verworfen"],
-             "hinweis": "Bewertung der Quelle; 'offen' wenn sie keine nennt"}
+ "version": 2,
+ "beschreibung": "Gemeinsames Befundmodell des Firbrook-Prüfsystems. Jede Ergebnisquelle wird auf diese Form gebracht; die Ursprungsdaten bleiben unverändert erhalten.",
+ "befund": {
+  "id": {"typ": "text", "hinweis": "Befund-ID der Quelle, sonst Ersatzkennung FP-… oder 'unbekannt'"},
+  "original_ids": {"typ": "liste", "hinweis": "Liste aus {source, method, id}; Ursprungs-IDs werden nie ersetzt"},
+  "source": {"typ": "text", "werte": ["Claude", "ChatGPT", "Perplexity"]},
+  "method": {"typ": "text", "werte": ["Inhaltlich", "Technisch", "Formal"]},
+  "category": {"typ": "text", "hinweis": "Prüfbereich oder Regelname der Quelle"},
+  "title": {"typ": "text"},
+  "description": {"typ": "text", "hinweis": "Befund im Wortlaut der Quelle"},
+  "severity": {"typ": "text", "werte": ["Kritisch", "Hoch", "Mittel", "Gering", "Hinweis", "Unbekannt"]},
+  "severity_original": {"typ": "text", "hinweis": "unveränderte Einstufung der Quelle"},
+  "status": {"typ": "text", "werte": ["Neu", "Offen", "Bestätigt", "Strittig", "Verdachtsfall", "Informationslücke", "Durch Ausnahme gedeckt", "Bewusst offengelassen", "Zurückgestellt", "Außerhalb des Prüfumfangs", "Behoben", "Widerlegt", "Nicht erneut geprüft"]},
+  "status_original": {"typ": "text", "hinweis": "unveränderte Bewertung der Quelle"},
+  "confidence": {"typ": "text", "hinweis": "'unbekannt', wenn die Quelle keine Sicherheit nennt"},
+  "files": {"typ": "liste", "hinweis": "Dokumentpfade relativ zum Vault"},
+  "locations": {"typ": "liste", "hinweis": "Liste aus {zeile, bis}"},
+  "entities": {"typ": "liste", "hinweis": "Personen, Orte, Bauwerke, Objekte"},
+  "evidence": {"typ": "text", "hinweis": "Belegtext der Quelle"},
+  "source_commit": {"typ": "text", "hinweis": "Commit des geprüften Kanonstands"},
+  "first_seen": {"typ": "datum", "hinweis": "JJJJ-MM-TT oder unbekannt"},
+  "last_seen": {"typ": "datum"},
+  "last_verified": {"typ": "datum", "hinweis": "nur bei dokumentierter Nachprüfung gesetzt"},
+  "proposal": {"typ": "text", "hinweis": "Korrekturvorschlag der Quelle; wird nie automatisch angewendet"},
+  "reviews": {"typ": "liste", "hinweis": "Bewertungen anderer Prüfinstanzen {instanz, urteil, aussage}"},
+  "original": {"typ": "objekt", "hinweis": "unveränderter Ursprungsdatensatz der Quelle"}
  },
- "vergleich": {
-  "regel": "Zwei Befunde gehören zusammen, wenn ihre Wortmengen (klein geschrieben, ohne Akzente, ohne Füllwörter) sich in mindestens vier Wörtern überschneiden und die Schnittmenge mindestens die Hälfte der Vereinigung ausmacht (Jaccard >= 0,5).",
-  "querlage": "Ein Cluster mit Befunden aus mehr als einer Herkunft.",
-  "statuskonflikt": "Ein Cluster, in dem die Quellen verschiedene status-Werte nennen."
+ "zuordnung": {
+  "stufen": ["identisch", "wahrscheinlich", "verwandt", "verschieden"],
+  "regel": "Gewichtete Ähnlichkeit aus Wortlaut (Jaccard), Dokument, Zeilennähe, Kategorie, Entitäten, Zahlen und Titel. Nur 'identisch' wird automatisch gruppiert.",
+  "sperren": ["getrennte Entitäten schließen eine Zusammenführung aus", "getrennte Zahlen erlauben höchstens 'wahrscheinlich'", "gleiche Kategorie im gleichen Dokument allein genügt nicht"],
+  "verkettung": "keine transitive Zusammenführung; jede Gruppe entsteht um genau einen Keim"
+ },
+ "unabhaengigkeit": {
+  "uebernahme": "Wortlautgleichheit ab Jaccard 0,85 mit mindestens sechs gemeinsamen Wörtern; die spätere Quelle gilt als Übernahme",
+  "regel": "Zwei Methoden derselben Prüfinstanz sind keine zwei unabhängigen Bestätigungen; eine Mehrheit bestätigt nichts automatisch"
+ },
+ "ausnahmen": {
+  "bedingung": "Dokumentdeckung und Elementdeckung (mindestens drei gemeinsame bedeutungstragende Wörter und ein Drittel des Elements)",
+  "unklar": "Fälle mit bloßer Wortähnlichkeit bleiben als Prüfbedarf sichtbar"
+ },
+ "register": {
+  "schema": 2,
+  "felder": ["zaehler", "befunde", "zuordnungen"],
+  "befund": ["id", "erstellt", "titel", "kategorie", "beschreibung", "files", "locations", "entities", "status", "severity", "severity_original", "first_seen", "last_seen", "last_verified", "verlauf", "mitglieder", "reviews", "ausnahme"],
+  "zuordnungen": "\"Quelle|Methode|Ursprungs-ID\" → FB-GEM-…"
  },
  "dateien": {
-  ".github/befunde/stand/latest.json": "Letzter Stand aller Befunde und Cluster, maschinenlesbar",
-  ".github/befunde/stand/JJJJ-MM-TT.json": "Derselbe Stand für diesen Tag",
-  "00 Inbox/Befundbericht JJJJ-MM-TT.md": "Der Tagesbericht für Menschen"
+  "bericht": "00 Inbox/Befundbericht JJJJ-MM-TT.md",
+  "archiv": ".github/befunde/berichte/JJJJ-MM-TT-rN.md",
+  "tagesstand": ".github/befunde/stand/JJJJ-MM-TT.json",
+  "register": ".github/befunde/register.json"
  }
 }

@@ -1,56 +1,135 @@
-# Befunde – gemeinsame Sammelstelle der drei Prüfungen
+# Befunde – gemeinsames Prüfsystem (Version 2.0)
 
-Drei KIs prüfen denselben Kanon auf verschiedene Weise. Bisher lag jedes Ergebnis in einem eigenen
-Format an einem eigenen Ort. Dieses Verzeichnis bringt sie in eine Form und in eine Reihenfolge.
+Vier Ergebnisquellen aus drei Prüfinstanzen prüfen denselben Kanon auf verschiedene Weise. Dieses
+Verzeichnis führt ihre Befunde in einem reproduzierbaren, nachvollziehbaren Bericht zusammen.
+Die unabhängigen Prüfungen bleiben unverändert: hier wird nur gelesen, nie korrigiert.
 
-| Prüfung | Werkzeug | Ergebnisablage |
+| Prüfinstanz | Methode | Ergebnisquelle |
 |---|---|---|
-| Claude | `.github/nachtpruefung/nacht.py` | `00 Inbox/Nachtprüfung JJJJ-MM-TT.md`, Abschnitt „Alle Befunde“ |
-| ChatGPT | `.github/chatgpt-kanonpruefung/pruefen.py` | `10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json` |
-| Perplexity | `.github/formpruefung/form.py`, `.github/kanonabgleich/abgleich.py` | JSON auf der Kommandozeile; hier als Unterprozess gelesen |
+| Claude | Inhaltlich | `00 Inbox/Nachtprüfung JJJJ-MM-TT.md`, Abschnitt „Alle Befunde“ |
+| ChatGPT | Technisch | `10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json` |
+| ChatGPT | Inhaltlich | `10 Welten/Firbrook/Werkzeuge/ChatGPT/stand.json` + dort genannter Bericht in `Prüfberichte/` |
+| Perplexity | Formal, Inhaltlich | `.github/formpruefung/form.py`, `.github/kanonabgleich/abgleich.py` (als Unterprozess) |
 
-## Was das Werkzeug tut
-
-`gemeinsam.py` arbeitet in drei Schritten:
-
-1. **sammeln** – liest die Befunde aller drei Prüfungen und bringt jeden auf dieselbe Form:
-   Herkunft, Prüfung, Dokument, Zeile, Text, Status (siehe `schema.json`).
-   Die Perplexity-Werkzeuge werden dabei frisch ausgeführt, nicht aus alten Dateien gelesen.
-2. **vergleichen** – gruppiert Befunde, die dieselbe Sache meinen. Zwei Befunde gehören zusammen,
-   wenn sich ihre Wortmengen in mindestens vier Wörtern überschneiden und die Schnittmenge
-   mindestens die Hälfte der Vereinigung ausmacht. So findet der Vergleich dieselbe Sache in
-   verschiedenen Formulierungen, ohne Pfade zu raten, die eine Quelle nicht nennt.
-   Ein Cluster mit mehr als einer Herkunft ist eine **Querlage**, ein Cluster mit verschiedenen
-   status-Werten ein **Statuskonflikt**.
-3. **bericht** – schreibt einen Tagesbericht und eine maschinenlesbare Befunddatei.
+Technische und inhaltliche Prüfung von ChatGPT sind zwei Methoden, aber keine zwei unabhängigen
+Instanzen. Die beiden Perplexity-Werkzeuge bilden zusammen eine Ergebnisquelle. Damit: drei
+Prüfinstanzen, vier Ergebnisquellen.
 
 ## Aufruf
 
 ```
-python3 -I .github/befunde/gemeinsam.py <vault> [--datum JJJJ-MM-TT] [--md <datei>] [--json <datei>] [--ohne-perplexity]
+python3 -I .github/befunde/gemeinsam.py <vault> [--datum JJJJ-MM-TT] [--md <datei>]
+        [--json <datei>] [--register <datei>] [--ohne-perplexity] [--warte-minuten N]
 ```
 
 Ohne Angaben: Datum von heute, Bericht nach `00 Inbox/Befundbericht JJJJ-MM-TT.md`,
-Befunddatei nach `.github/befunde/stand/JJJJ-MM-TT.json` und zusätzlich `stand/latest.json`.
-Das Werkzeug liest nur und schreibt nur diese beiden Dateien. Ein Lauf dauert etwa fünfzehn Sekunden,
-weil die Perplexity-Prüfungen mitlaufen; mit `--ohne-perplexity` entfällt das.
+Befunddatei nach `.github/befunde/stand/JJJJ-MM-TT.json`, Register `.github/befunde/register.json`.
+Jeder Lauf legt zusätzlich eine Archivfassung unter `.github/befunde/berichte/JJJJ-MM-TT-rN.md` ab;
+gleicher Inhalt ergibt dieselbe Revision, neue Ergebnisse eine neue.
 
-## Was der Bericht enthält
+`--warte-minuten N` wartet bis zu N Minuten in Minutenabständen darauf, dass fehlende Ergebnisquellen
+für den Zyklus eintreffen. Es gibt keine unbegrenzte Warteschleife: nach Ablauf entsteht ein
+vorläufiger Bericht, der die fehlende Quelle ausdrücklich nennt. Treffen später Ergebnisse ein,
+entsteht eine neue Revision desselben Tages.
 
-- **Woher die Befunde kommen** – je Prüfung die Anzahl und die gelesene Grundlage.
-- **Von mehreren Prüfungen gemeldet** – die Querlagen, mit allen Wortlauten. Das ist der Teil,
-  den keine Einzelprüfung liefern kann.
-- **Statuskonflikte** – dieselbe Sache, verschieden bewertet.
-- **Nur eine Prüfung meldet** – die Befunde von Perplexity und ChatGPT vollständig; die von Claude
-  in Anzahl und Verweis, weil sie im vollen Wortlaut schon in der Nachtprüfung stehen.
+## Ablauf
 
-## Für die anderen KIs
+1. **sammeln** (`quellen.py`) – liest alle vier Ergebnisquellen, prüft jede Eingabe, bildet je Quelle
+   einen Metadatensatz (Datum, Beginn/Ende soweit bekannt, geprüfter Commit, Berichtscommit,
+   Laufstatus, Alter, Aktualität, Umfang, Vollständigkeit, Fehler) und eine Abdeckungsangabe.
+   Fehlende oder defekte Dateien werden als Fehler geführt, nie als leere Befundliste.
+2. **Ausnahmen zuordnen** (`ausnahmen.py`) – prüft je Befund, ob eine genehmigte Ausnahme aus dem
+   Ausnahmenregister greift. Nötig sind Dokumentdeckung **und** Elementdeckung (mindestens drei
+   gemeinsame bedeutungstragende Wörter und ein Drittel des Elements). Bloße Wortähnlichkeit
+   unterdrückt keinen Befund; unklare Fälle bleiben als Prüfbedarf sichtbar.
+3. **gruppieren** (`zuordnung.py`) – ordnet Befunde demselben Sachverhalt zu, wenn die Ähnlichkeit
+   hoch genug ist, und weist vier Stufen aus: `identisch` (hohe Sicherheit, wird zusammengeführt),
+   `wahrscheinlich`, `verwandt`, `verschieden`. Nur `identisch` wird automatisch gruppiert.
+4. **Register führen** (`register.py`) – vergibt stabile IDs (`FB-GEM-000001`), führt Verlauf,
+   Mitglieder, Bewertungen und Ausnahmen fort und markiert verschwundene Befunde als
+   `Nicht erneut geprüft`, niemals automatisch als `Behoben`.
+5. **Bericht** (`bericht.py`) – baut die 16 Kapitel, kennzeichnet den Bericht als vorläufig, solange
+   eine Ergebnisquelle fehlt, und weist Prüfabdeckung und technische Grenzen aus.
 
-Wer eigene Befunde beisteuern will, legt sie in der Form aus `schema.json` ab – als JSON-Liste
-unter `befunde` oder als Zeilen mit denselben Feldern. Der Vergleich läuft über den Wortlaut,
-nicht über Kennungen: derselbe Fehler in anderer Formulierung wird also erkannt, eine andere
-Formulierung desselben Fehlers aber nur, wenn sie sich in den Wörtern deckt. Wer eine Querlage
-sicher melden will, nennt im Text desselben Befunds dieselben Gegenstände (Dokument, Figur,
-Zahl) wie die andere Prüfung.
+## Datenmodell
 
-Der letzte Stand steht immer in `stand/latest.json`; die Tagesstände bleiben daneben liegen.
+Ein Befund ist ein Wörterbuch mit 21 Feldern (`schema.json` beschreibt sie im Einzelnen):
+`id`, `original_ids`, `source`, `method`, `category`, `title`, `description`, `severity`,
+`status`, `confidence`, `files`, `locations`, `entities`, `evidence`, `source_commit`,
+`first_seen`, `last_seen`, `last_verified`, `proposal`, `reviews` sowie dem Feld `original`
+für den unveränderten Ursprungsdatensatz.
+
+- Fehlende Angaben werden als `unbekannt` ausgewiesen, nicht geschätzt und nicht erfunden.
+- `severity_original` und `status_original` halten die Bewertung der Quelle unverändert fest.
+  Die gemeinsame Skala lautet Kritisch, Hoch, Mittel, Gering, Hinweis, Unbekannt; es gibt keine
+  stille Einebnung abweichender Einstufungen.
+- Statuswerte: Neu, Offen, Bestätigt, Strittig, Verdachtsfall, Informationslücke, Durch Ausnahme
+  gedeckt, Bewusst offengelassen, Zurückgestellt, Außerhalb des Prüfumfangs, Behoben, Widerlegt,
+  Nicht erneut geprüft.
+- Ursprungs-IDs werden unverändert übernommen (`ChatGPT` liefert `FB-CGPT-…`/`FB-MECH-…`).
+  Quellen ohne eigene IDs (Claude-Bericht, Perplexity) erhalten eine inhaltsbasierte Ersatzkennung
+  `FP-…`; sie ist in den technischen Grenzen als Ersatzkennung ausgewiesen.
+
+## Zuordnung
+
+Merkmale je Befund: Wortmenge (normalisiert, ohne Füllwörter), Dokumente, Zeilennähe, Kategorie,
+Entitäten, Zahlen, Titel. Die Ähnlichkeit ist eine gewichtete Summe plus Jaccard-Koeffizient der
+Wortmengen. Zusätzlich gilt:
+
+- Getrennte Entitäten (etwa zwei verschiedene Personen) schließen eine Zusammenführung aus.
+- Getrennte Zahlen erlauben höchstens `wahrscheinlich`.
+- Für `identisch` müssen Wortlaut **und** mindestens zwei weitere Merkmale deutlich passen; gleiche
+  Kategorie im gleichen Dokument allein genügt nicht.
+- Gruppen entstehen nur um einen Keim; es gibt keine transitive Verkettung, die unterschiedliche
+  Sachverhalte zusammenzieht. Originalbefunde werden nie gelöscht.
+- Jede Gruppe trägt eine stabile ID aus dem Register. Sie überlebt neue Instanzen, geänderte
+  Formulierungen, verschobene Zeilen, geänderte Schweregrade, Schließung und Wiederauftreten, weil
+  die Zuordnung über Ursprungs-IDs und Registereinträge fortgeschrieben wird.
+
+## Register
+
+`register.json` (Schema 2) enthält `zaehler`, `befunde` (je `FB-GEM-…` mit Titel, Beschreibung,
+Status, Schweregrad, `verlauf`, `mitglieder`, `reviews`, `ausnahme`) und `zuordnungen`
+(`"Quelle|Methode|Ursprungs-ID" → FB-GEM-…`). Gelöste Befunde bleiben erhalten; Berichte und Stände
+werden nicht überschrieben, sondern als Revisionen ergänzt.
+
+## Unabhängigkeit
+
+Je Befund wird ausgewiesen, welche Instanzen ihn unabhängig fanden, welche ihn übernommen haben
+(Wortlautgleichheit ab Jaccard 0,85 mit mindestens sechs gemeinsamen Wörtern), welche ihn anders
+bewerteten und welche ihn nicht prüften. Zwei Methoden derselben Instanz zählen nicht als zwei
+unabhängige Bestätigungen; eine Mehrheit bestätigt nichts automatisch.
+
+## Prüfabdeckung
+
+Je Quelle werden, soweit angegeben, gegenübergestellt: inventarisierte, gelesene, technisch
+geprüfte, inhaltlich geprüfte und übergreifend geprüfte Dokumente, ausgeführte Regeln, tatsächlich
+geprüfte Datensätze, fehlgeschlagene Regeln, Regeln ohne Datensatz und nicht geprüfte Bereiche.
+Unbekannte Werte bleiben unbekannt und werden nicht rechnerisch ergänzt. Eine Regel mit null
+Datensätzen ist kein Nachweis eines geprüften Sachverhalts. Eine vollständige technische Prüfung ist
+keine vollständige semantische Prüfung.
+
+## Tests
+
+```
+python3 -m unittest discover -s .github/befunde/tests -v
+```
+
+Die 15 Tests decken die im Auftrag genannten Situationen ab: gleicher Befund in anderer
+Formulierung, zwei verschiedene Befunde im selben Dokument, fehlende Prüfinstanz, defektes JSON,
+veralteter Bericht, widersprüchliche Bewertungen, wiederauftretender behobener Befund,
+verschwundener Befund ohne Nachprüfung, ausnahmengedeckter Befund, bewusst ausgeschlossener Bereich,
+Regel ohne Datensatz, unterschiedliche Commitstände, mehrere Berichte am selben Tag, Erhalt der
+Ursprungs-IDs und stabile IDs sowie technische und inhaltliche ChatGPT-Prüfung als eine Instanz.
+
+## Technische Grenzen
+
+- Die Zuordnung ist eine Heuristik aus Wortlaut, Dokument, Zeile, Kategorie, Entitäten und Zahlen.
+  Inhaltlich gleiche Sachverhalte mit ganz anderer Formulierung werden nicht sicher erkannt; sie
+  bleiben getrennt und erscheinen höchstens als mögliche Überschneidung.
+- Ob eine Instanz einen Befund übernommen hat, wird aus Wortlautgleichheit geschlossen. Das ist ein
+  Indiz, kein Beweis.
+- Der Claude-Bericht und die Perplexity-Werkzeuge liefern keine eigenen Befund-IDs; dort greift die
+  Ersatzkennung `FP-…`, die an den Wortlaut gebunden ist.
+- Angaben zur Prüfabdeckung sind nur so genau wie die Selbstauskunft der Quellen.
+- Die Kanonhoheit bleibt beim Auftraggeber. Das System schlägt vor, es korrigiert nichts.
