@@ -15,7 +15,7 @@
 | **Name** | Justine Charbonneau |
 | **Geburtsdatum** | 14. Mai 2000 · 26 Jahre |
 | **Körpergröße** | 1,68 m |
-| **Wohnort** | Blandovikastraße 4, Glenhaven, am Westende beim Esunertosplatz, zur Miete |
+| **Wohnort** | Blandovikastraße 4, Glenhaven, am Westende beim Esunertosplatz, zur Miete ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]) |
 | **Beruf und Arbeitgeber** | Inhaberin des Café Justine, Litumaraplatz 4, Neustadt; an Rennwochenenden mit einem Kaffeewagen am Glenhaven Ring |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Eisenbahnfreunde Firbrook, Fördermitglied |

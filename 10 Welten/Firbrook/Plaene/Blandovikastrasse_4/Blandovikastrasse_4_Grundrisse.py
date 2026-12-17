@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundrisse des Holzcottages Blandovikastraße 4 in Glenhaven (Justine Charbonneau), unmöbliert und möbliert. (Entwurf)
+"""Grundrisse des Holzcottages Blandovikastraße 4 in Glenhaven (Justine Charbonneau), unmöbliert und möbliert.
 Eingerichtet wird Raum für Raum gemeinsam mit Simon; Räume ohne bestätigte Einrichtung stehen leer (nur Treppe).
 
 1 Einheit = 1 m, Norden oben (Straße und Veranda im Norden, Garten im Süden). Außen 9 x 7,5 m, Holzwände 0,25 m,

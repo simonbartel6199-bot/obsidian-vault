@@ -2999,7 +2999,7 @@ print("ALTSTADT_HAEUSER", json.dumps(dict(je_typ={t: sum(1 for _, t_ in HAEUSER 
       kath_bezirk_m2=int(KATH_BEZIRK.sum() * _AR ** 2), kath_garten_m2=int(KATH_GARTEN.sum() * _AR ** 2), plaetze_neu=[round(area(p_)) for p_ in PLAETZE_NEU], freiraum={a: [round(area(p_)) for p_, a_, _ in FREIRAUM if a_ == a] for a in ("Öffentlicher Garten", "Spielplatz", "Kleiner Hof")},
       ueberbaut_anteil=round(sum(area(R) for R, _ in HAEUSER) / area(ALTSTADT), 3)), ensure_ascii=False))
 # ---- Stufe e: allgemeines Verfahren zum Einzeichnen der Häuser in einem Stadtteil (je Haus nur die Grundfläche) ----
-# ---- Stufe e (Entwurf): einzelne Häuser auf das Maß ihres Hausbuchs bringen (Mitte des alten Umrisses, Breite an der Straße, Tiefe inklusive Veranda) ----
+# ---- Stufe e: einzelne Häuser auf das Maß ihres Hausbuchs bringen (Mitte des alten Umrisses, Breite an der Straße, Tiefe inklusive Veranda) ----
 HAUS_MASSE = [((16882.3, 10066.0), 9.0, 10.0, "Blandovikastraße 4, Hausbuch Blandovikastraße 4: Haus 9 x 7,5 m mit Veranda 9 x 2,5 m")]
 def _hausmass(R):
     R = np.asarray(R, float); c_ = R.mean(0)

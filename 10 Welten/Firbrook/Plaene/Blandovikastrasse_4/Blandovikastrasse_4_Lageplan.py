@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lageplan und Garten Blandovikastraße 4 in Glenhaven (Justine Charbonneau). (Entwurf)
+"""Lageplan und Garten Blandovikastraße 4 in Glenhaven (Justine Charbonneau).
 
 1 Einheit = 1 m, Norden oben. Grundstück 27 x 40 m, die Straße im Norden (y < 0).
 Haus 9 x 7,5 m mit Veranda 9 x 2,5 m davor (zusammen 9 x 10 m, wie im Stadtplan), Lage nach dem Stadtplan:
