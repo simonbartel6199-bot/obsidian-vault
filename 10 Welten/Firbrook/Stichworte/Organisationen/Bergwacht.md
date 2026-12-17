@@ -86,6 +86,8 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
   - [[Gebaeudefuehrer#ST-52 · Schutzhütten · E]]
+- [[Kurzprofile_MacPherson_Hof]]
+  - [[Kurzprofile_MacPherson_Hof#VII · Eigenheiten]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
 - [[Oertliches_Netz_Klosterbrunn]]

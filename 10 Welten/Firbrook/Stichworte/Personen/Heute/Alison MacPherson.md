@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - MacPherson-Hof
 - führt mit ihrem Mann Dónal den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Kurzprofil: [[Kurzprofile_MacPherson_Hof#Alison MacPherson|Kurzprofile MacPherson-Hof]]
 - steht für den Hof auf dem Wochenmarkt; Mutter von Cilian und Rhiannon
 
 ## Verbunden mit

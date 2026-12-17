@@ -19,18 +19,19 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Käse und Weidefleisch · Alison MacPherson (58)
 - Finlay Grant (40), Metzgerei Grant — dritte Generation, verkauft Weidefleisch vom MacPherson-Hof und räuchert die Wurst in der Kammer im Hof.
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
+- Sein Sohn Dónal hat in den MacPherson-Hof eingeheiratet und kommt sonntags mit Alison zum Kaffee; ihnen liest er den Brief der Woche vor, bevor er ihn abschickt.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
 - Alison MacPherson (58), Bäuerin — führt mit ihrem Mann Dónal den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt.
-- Éléonore Lecomte (26), Hofladen des MacPherson-Hofs — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Éléonore Lecomte]] · [[Candlewick]] · [[MacPherson-Hofweg]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[MacPherson-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#5 · Höfe]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
+  - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
   - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
@@ -42,6 +43,11 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Hausbuch_MacPherson_Hof#Steckbrief]]
   - [[Hausbuch_MacPherson_Hof#1 · Grundstück]]
   - [[Hausbuch_MacPherson_Hof#7 · Maschinen und Fahrzeuge]]
+- [[Kurzprofile_MacPherson_Hof]]
+  - [[Kurzprofile_MacPherson_Hof#Übersicht]]
+  - [[Kurzprofile_MacPherson_Hof#I · Steckbrief]]
+  - [[Kurzprofile_MacPherson_Hof#IV · Beruf und Alltag]]
+  - [[Kurzprofile_MacPherson_Hof#Alison und Dónal · Gemeinsam]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#4 · Nach außen]]
   - [[Oertliches_Netz_Gartenfeld#MacPherson-Hof]]

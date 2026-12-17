@@ -20,10 +20,10 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
 - Der Käsepreis folgt seit 1220 derselben Ordnung.
 - Ole Ek und Franz Ohse stellen beim Käsepreis ihre Laibe so weit auseinander, wie die Gildenordnung es erlaubt.
 - Beim Käsepreis auf dem Herbstmarkt hält sie bis heute zu Neelville, wegen des Vaters und gegen alle in der Familie.
+- Vom Kessel ist ihr der Stolz geblieben, und beim Käsepreis hält sie zum Kessel, wenn der Hof nicht gewinnt.
+- Tritt seit 1975 mit einem Schafskäse vom Hof beim Käsepreis an, war zweimal Zweite und will einmal gewinnen.
+- Jeden Oktober fahren sie zusammen zum Käsepreis auf den Herbstmarkt, sie mit ihrem Laib, er mit der Thermoskanne.
 - Beteiligte: fünf Höfe → Hofläden, Café Vidal, Wochenmarkt der Stadt, Molkerei der Höfe für die Milch, die sie nicht verkäsen; Vorland ↔ Kessel beim Käsepreis auf dem Herbstmarkt.
-- Was geschehen ist: Beim Käsepreis auf dem Herbstmarkt gewinnt das Vorland; ein Ritter vom Kessel verspottet den Käse, einer vom Vorland antwortet mit Spott über den Kessel; Käsereien brennen, neunzehn Tote in einem Jahr.
-- Auf dem ersten Hof machen drei Generationen den Bergkäse, der seit Generationen auf dem Herbstmarkt antritt; Marit hat den Käsepreis dreimal gewonnen und sagt, der Kessel habe es jedes Mal schwer verkraftet.
-- Wiegand macht in der alten Milchkammer Käse, Guérin wendet die Laibe im Keller; ihr Bergkäse mit Kräutern von der Streuobstwiese hat den Käsepreis zweimal gewonnen und tritt seit einem Urteil des Gildengerichts als „Kräuterlaib“ an.
 
 ## Verbunden mit
 - [[Die Käsefehde (1219)]] · [[Neelville]] · [[Solène Guérin]] · [[Noémie Gillis]] · [[Marit Ek]] · [[Monument der Totenmatten (Kirchacker)]] · [[Ole Ek]] · [[Franz Ohse]] · [[Vorland]] · [[Totenmatten (Tal)]]
@@ -43,6 +43,10 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
 - [[Kurzprofile_Familie_Bartel]]
   - [[Kurzprofile_Familie_Bartel#V · Herkunft und Familie]]
+- [[Kurzprofile_MacPherson_Hof]]
+  - [[Kurzprofile_MacPherson_Hof#V · Herkunft und Familie]]
+  - [[Kurzprofile_MacPherson_Hof#VII · Eigenheiten]]
+  - [[Kurzprofile_MacPherson_Hof#Peadar und Nuala · Gemeinsam]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
 - [[Oertliches_Netz_Neelville]]

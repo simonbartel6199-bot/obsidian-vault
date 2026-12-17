@@ -18,11 +18,12 @@ tags: [firbrook, stichwort, person, entwurf]
 60 Jahre · Landwirt
 
 ## Stichworte
-- hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr
+- geboren als Dónal Ouellet, Sohn von Hamish Ouellet; hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr
 - Wenn eine Maschine streikt, holt man meistens ihn
+- Kurzprofil: [[Kurzprofile_MacPherson_Hof#Dónal MacPherson|Kurzprofile MacPherson-Hof]]
 
 ## Verbunden mit
-- 
+- [[Hamish Ouellet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

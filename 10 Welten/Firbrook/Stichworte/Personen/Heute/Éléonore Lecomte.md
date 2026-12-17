@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Cilians Freundin; wohnt bei ihren Eltern in Candlewick
+- Kurzprofil: [[Kurzprofile_MacPherson_Hof#Éléonore Lecomte|Kurzprofile MacPherson-Hof]]
 
 ## Verbunden mit
 - [[Candlewick]]

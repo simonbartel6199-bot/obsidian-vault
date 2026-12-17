@@ -68,6 +68,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Fuhrparkdokument_Stadtwerke#SW 35 · Saugkehrmaschine, elektrisch · Bauhof]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-45 · Heizkraftwerk · B]]
+- [[Kurzprofile_MacPherson_Hof]]
+  - [[Kurzprofile_MacPherson_Hof#IV · Beruf und Alltag]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]

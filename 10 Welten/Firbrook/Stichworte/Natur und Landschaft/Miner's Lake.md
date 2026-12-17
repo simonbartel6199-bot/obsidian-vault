@@ -50,6 +50,8 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
   - [[Geschichtsbuch#Das Schaubergwerk (späte 1980er)]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Die Rückkehrer]]
+- [[Kurzprofile_MacPherson_Hof]]
+  - [[Kurzprofile_MacPherson_Hof#V · Herkunft und Familie]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Oertliches_Netz_Candlewick]]

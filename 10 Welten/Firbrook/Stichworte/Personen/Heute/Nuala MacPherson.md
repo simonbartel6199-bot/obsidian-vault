@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste
+- Kurzprofil: [[Kurzprofile_MacPherson_Hof#Nuala MacPherson|Kurzprofile MacPherson-Hof]]
 
 ## Verbunden mit
 - 

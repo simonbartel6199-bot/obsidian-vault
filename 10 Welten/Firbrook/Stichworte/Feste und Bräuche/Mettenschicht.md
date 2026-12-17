@@ -23,7 +23,7 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
 - Heute: Schaubergwerk; im Advent wird im Stollen die Mettenschicht gehalten.
 - Ihre Eltern leben noch dort; zur Mettenschicht im Advent fährt sie jedes Jahr hinauf und läuft im Lichterzug zum Mundloch mit.
 - Man begegnet ihr frühmorgens in den Fachwerkstraßen von Kirchacker, mittags in der Diakoniestation mit den Auszubildenden, an Sommernachmittagen auf der Passstraße und einmal im Jahr bei der Mettenschicht in Candlewick.
-- CAW1 · Bergwerk und Mettenschicht *(rein wirtschaftlich)*
+- Die Mettenschicht ist für sie die wichtigste Nacht des Jahres; beim Lichterzug zum Mundloch trägt sie die Grubenlampe ihres Großvaters ([[Ortsband_Candlewick|Ortsband Candlewick]]).
 
 ## Verbunden mit
 - [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Kirchacker]] · [[Neujahrsgeläut]] · [[Luciafest in der Fischerwiek]]
@@ -49,6 +49,8 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
 - [[Kurzprofile_Familie_Bartel]]
   - [[Kurzprofile_Familie_Bartel#V · Herkunft und Familie]]
   - [[Kurzprofile_Familie_Bartel#VI · Rolle im Gefüge]]
+- [[Kurzprofile_MacPherson_Hof]]
+  - [[Kurzprofile_MacPherson_Hof#V · Herkunft und Familie]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
   - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
