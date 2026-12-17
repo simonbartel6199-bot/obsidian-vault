@@ -3311,7 +3311,7 @@ _bu_nw = ([(KLOSTER, "Klosterumfeld")] if KLOSTER is not None else []) + [(R, "S
 HAEUSER_NW, FREIRAUM_NW, GRUENLUECKEN_NW, STAT_NW = _bebauen("Nordwest", NW_M, _lin_nw, _sperr_nw, [], _typ_nw, TYPEN_NW,
     [("Kleiner Park", _z_nw, 5, 35.0, 250.0, 20.0), ("Miniwald", _z_nw, 6, 22.0, 200.0, 20.0), ("Spielplatz", _z_nw, 4, 14.0, 220.0, 20.0)],
     20261120, gruenluecke=("frei", 0.15, (20, 30)), ganze_bloecke=[("Wiese", _z_nw, 6, 300.0)], bloecke_um=_bu_nw)
-# ---- Stufe e (Entwurf): Mönchsufer 54 — der alte Anbau mit dem Esszimmer an der Nordseite (Hausbuch Mönchsufer 54) ----
+# ---- Stufe e: Mönchsufer 54 — der alte Anbau mit dem Esszimmer an der Nordseite (Hausbuch Mönchsufer 54) ----
 _m54 = np.asarray(min(HAEUSER_NW, key=lambda h_: float(np.hypot(*(np.asarray(h_[0], float).mean(0) - (10243.0, 10320.0)))))[0], float)
 _m54c = _m54.mean(0)
 _m54k = [(_m54[i_], _m54[(i_ + 1) % len(_m54)]) for i_ in range(len(_m54))]
@@ -3321,7 +3321,7 @@ _u = (_b - _a) / np.hypot(*(_b - _a)); _nv = np.array([_u[1], -_u[0]])
 if np.dot(_nv, _a - _m54c) < 0: _nv = -_nv                                         # Normale zeigt vom Haus weg nach Norden
 _L = float(np.hypot(*(_b - _a)))
 ANBAU_M54 = np.array([_a + _u * (_L - 5.0), _b, _b + _nv * 5.5, _a + _u * (_L - 5.0) + _nv * 5.5])
-w(f'<path d="{poly_d(ANBAU_M54)}" fill="{TYPEN_NW["frei"]["farbe"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="0.4"/><!-- Mönchsufer 54: Anbau mit dem Esszimmer, 5 x 5,5 m, an der Nordseite des Cottages (Entwurf) -->')
+w(f'<path d="{poly_d(ANBAU_M54)}" fill="{TYPEN_NW["frei"]["farbe"]}" fill-opacity="0.9" stroke="{P["kontur"]}" stroke-width="0.4"/><!-- Mönchsufer 54: Anbau mit dem Esszimmer, 5 x 5,5 m, an der Nordseite des Cottages -->')
 # ---- Stufe e (Entwurf): Häuser in Nord — Steinhäuser nach Corfe Castle und Castleton ----
 TYPEN_N = {
     "zwei": dict(w=(11, 14), d=(9, 11), vor=(4, 6), abst=(10, 15), farbe="#a7a39a", name="Ein- und Zweifamilienhäuser an der Nordachse (Stein)"),
