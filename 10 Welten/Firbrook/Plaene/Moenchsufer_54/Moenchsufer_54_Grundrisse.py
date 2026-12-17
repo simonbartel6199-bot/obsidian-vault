@@ -134,7 +134,12 @@ RAEUME = [
     # ---- Schuppen ----
     R("Schuppen", "Proberaum", "Proberaum", 0, 0, 4.2, 3.2, wf=0,
       fenster=[("W", 1.1, 0.8)], tueren=[("S", 1.6, "außen")],
-      moebel=[]),
+      moebel=[("Schlagzeug Tama, schräg in der Nordostecke, auf Teppich", 2.0, 0.0, 2.2, 2.0, "modern"),
+              ("Gitarrenverstärker", 0.3, 0.05, 0.75, 0.4, "modern"),
+              ("Bassverstärker", 1.15, 0.05, 0.65, 0.45, "modern"),
+              ("Sofa unter dem Westfenster", 0.0, 0.8, 0.85, 1.8, "stoff"),
+              ("Kühlschrank für Getränke", 0.05, 2.65, 0.5, 0.5, "modern"),
+              ("Tisch Aufnahme-Ecke: Interface, Laptop, Mischpult", 2.7, 2.6, 1.5, 0.6, "holz")]),
 ]
 
 # Wohnfläche Dachzimmer: lichte Höhe 2 m erst 1,0 m hinter dem Kniestock; die Streifen dazwischen zählen zur Hälfte
