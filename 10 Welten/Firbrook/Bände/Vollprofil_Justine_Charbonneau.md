@@ -105,7 +105,7 @@
 
 **Form.** Das ganze Haus ist gemietet, rund 750 € warm. Das ist nicht wenig, aber jeden Euro wert.
 
-**Ihre Räume.** Drinnen sieht alles aus wie sie: Creme, Rosa und Salbei, Blumenstoffe, Spitze an den Fenstern, hier und da etwas Gold. Gelebt wird in zwei Ecken. Die eine ist die Küche mit dem großen Holztisch, an dem sie sonntagabends Rezepte ausprobiert, bevor sie sich ins Café trauen. Die andere ist die Veranda, auf der sie im Winter in eine Decke gewickelt sitzt, Tee in der Hand, und auf den Camper vor dem Haus schaut.
+**Ihre Räume.** Drinnen sieht alles aus wie sie: Creme, Rosa und Salbei, Blumenstoffe, Spitze an den Fenstern, hier und da etwas Gold. Gelebt wird in zwei Ecken. Die eine ist die Küche mit dem runden Holztisch, an dem sie sonntagabends Rezepte ausprobiert, bevor sie sich ins Café trauen. Die andere ist die Veranda, auf der sie im Winter in eine Decke gewickelt sitzt, Tee in der Hand, und auf den Camper vor dem Haus schaut.
 
 **Mitbewohnerin.** Eine rote Tigerkatze aus dem Tierheim, **Crème Brûlée**. Sie hält die Veranda für ihr Revier und Justine für ihre Angestellte.
 
