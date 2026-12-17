@@ -1,0 +1,203 @@
+#!/usr/bin/env python3
+"""Grundriss der Dachwohnung Zunftgasse 14 (Esme Bartel), unmöbliert und möbliert. (Entwurf)
+Eingerichtet wird Raum für Raum gemeinsam mit Simon; Räume ohne bestätigte Einrichtung stehen leer (nur Treppe).
+
+1 Einheit = 1 m. Haus traufständig zur Zunftgasse, außen rund 9,8 x 8 m, Fachwerk; Dachgeschoss licht 9,4 x 7,6 m.
+Gezeichnet mit dem Hof oben (Nordwesten) und der Gasse unten (Südosten); x entlang der Gasse, y von der Hofseite.
+Dach: Kniestock 0,5 m, Neigung 45°; lichte Höhe 1 m bei 0,5 m, 2 m bei 1,5 m hinter dem Kniestock (beide Traufseiten).
+Wohnfläche: unter 1 m nicht, 1–2 m zur Hälfte, ab 2 m voll; die Gaube zur Gasse (2,0 m breit) zählt voll.
+
+Aufruf:
+  python3 Zunftgasse_14_Grundriss.py                  ganzes Blatt, unmöbliert und möbliert (SVG neben dem Skript)
+  python3 Zunftgasse_14_Grundriss.py --liste          alle Räume mit Fläche und Wohnfläche
+  python3 Zunftgasse_14_Grundriss.py --raum "Bad"     ein Raum: Fläche, Fenster, Türen, Möbel, Prüfung; SVG des Raums
+  python3 Zunftgasse_14_Grundriss.py --pruefen        alle Räume prüfen
+
+Möbel, deren Name mit „Decke:“ beginnt, hängen an der Decke und werden bei Überschneidungen nicht geprüft.
+Kein Zufall: jeder Lauf erzeugt dieselbe Zeichnung. Nur Python 3."""
+import os, sys
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+TITEL = "Zunftgasse 14 · Dachwohnung"
+P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1ea", stein="#b8584a",
+         raum="#fbf9f4", neben="#e4ded0", weg="#cbbfa2", rot="#8a1216", glas="#9fc3d9",
+         holz="#c9a77c", alt="#a8845a", modern="#9aa3a8", stoff="#b9a7a0", nass="#cfe0e6", gruen="#8fa87a")
+
+HAEUSER = {"Haus": dict(ib=9.4, ih=7.6, wand=0.2, geschosse={"Dachgeschoss": (0, 0)})}
+IH = 7.6
+GAUBE = (4.35, 6.35)   # x-Bereich der Gaube zur Gasse
+
+def R(haus, geschoss, name, x, y, b, h, neben=False, fenster=(), tueren=(), moebel=(), wf=1.0):
+    return dict(haus=haus, geschoss=geschoss, name=name, x=x, y=y, b=b, h=h, neben=neben, wf=wf,
+                fenster=list(fenster), tueren=list(tueren), moebel=list(moebel))
+
+G = ("Haus", "Dachgeschoss")
+RAEUME = [
+    R(*G, "Treppenhaus", 0, 2.0, 1.3, 3.6, neben=True, wf=0, tueren=[("O", 0.3, "Wohnung")],
+      moebel=[("Treppe vom ersten Stock, Holz, steil", 0.15, 2.5, 1.0, 3.0, "alt")]),
+    R(*G, "Bad", 0, 0, 3.0, 2.0, fenster=[("N", 1.0, 0.8)], tueren=[("S", 1.6, "Flur")]),
+    R(*G, "Flur", 1.3, 2.0, 1.7, 1.6, tueren=[("W", 0.3, "Treppenhaus"), ("N", 0.3, "Bad"), ("O", 0.4, "Schlafzimmer"), ("S", 0.4, "Wohnküche")]),
+    R(*G, "Schlafzimmer", 3.0, 0, 6.4, 3.6, fenster=[("N", 1.4, 0.8), ("N", 4.2, 0.8)], tueren=[("W", 2.4, "Flur")]),
+    R(*G, "Wohnküche", 1.3, 3.6, 8.1, 4.0, fenster=[("S", GAUBE[0] - 1.3, GAUBE[1] - GAUBE[0]), ("S", 6.4, 0.8)], tueren=[("N", 0.4, "Flur"), ("W", 2.3, "Abstellraum")]),
+    R(*G, "Abstellraum", 0, 5.6, 1.3, 2.0, neben=True, wf=0, tueren=[("O", 0.3, "Wohnküche")]),
+]
+
+def _faktor(y):
+    if y < 0.5 or y > IH - 0.5: return 0.0
+    if y < 1.5 or y > IH - 1.5: return 0.5
+    return 1.0
+
+# ---------------------------------------------------------------------------------------------
+def flaeche(r): return r["b"] * r["h"]
+def wohnflaeche(r):
+    """Fläche in Streifen von 1 cm, je nach lichter Höhe; in der Gaube voll."""
+    if r["wf"] == 0: return 0.0
+    s, n = 0.0, 100
+    for i in range(int(round(r["h"] * n))):
+        y = r["y"] + (i + 0.5) / n
+        f = _faktor(y)
+        voll_gaube = 0.0
+        if y > IH - 1.5:
+            g0, g1 = max(GAUBE[0], r["x"]), min(GAUBE[1], r["x"] + r["b"])
+            voll_gaube = max(0.0, g1 - g0)
+        s += ((r["b"] - voll_gaube) * f + voll_gaube) / n
+    return s
+def finde(name):
+    treffer = [r for r in RAEUME if f'{r["haus"]}/{r["name"]}' == name or r["name"] == name]
+    if not treffer: sys.exit(f"Kein Raum „{name}“. --liste zeigt alle.")
+    if len(treffer) > 1: sys.exit("Mehrdeutig, bitte mit Haus: " + ", ".join(f'„{r["haus"]}/{r["name"]}“' for r in treffer))
+    return treffer[0]
+
+def tuer_rechteck(r, wand, von):
+    x, y, b, h = r["x"], r["y"], r["b"], r["h"]
+    return {"N": (x + von, y, 0.9, 0.9), "S": (x + von, y + h - 0.9, 0.9, 0.9),
+            "W": (x, y + von, 0.9, 0.9), "O": (x + b - 0.9, y + von, 0.9, 0.9)}[wand]
+
+def schneidet(a, b, tol=0.02):
+    return a[0] < b[0] + b[2] - tol and b[0] < a[0] + a[2] - tol and a[1] < b[1] + b[3] - tol and b[1] < a[1] + a[3] - tol
+
+def pruefe(r):
+    meld = []
+    m = [(n, (x, y, b, h)) for n, x, y, b, h, _ in r["moebel"]]
+    boden = [(n, q) for n, q in m if not n.startswith("Decke:")]
+    for n, q in m:
+        if q[0] < r["x"] - 0.01 or q[1] < r["y"] - 0.01 or q[0] + q[2] > r["x"] + r["b"] + 0.01 or q[1] + q[3] > r["y"] + r["h"] + 0.01:
+            meld.append(f"ragt aus dem Raum: {n}")
+    for i in range(len(boden)):
+        for j in range(i + 1, len(boden)):
+            if schneidet(boden[i][1], boden[j][1]): meld.append(f"überschneidet sich: {boden[i][0]} / {boden[j][0]}")
+    for wand, von, ziel in r["tueren"]:
+        t = tuer_rechteck(r, wand, von)
+        for n, q in boden:
+            if schneidet(q, t) and not n.startswith("Treppe"): meld.append(f"steht vor der Tür nach {ziel}: {n}")
+        lang = r["b"] if wand in "NS" else r["h"]
+        if von < 0 or von + 0.9 > lang + 0.01: meld.append(f"Tür nach {ziel} liegt nicht in der Wand")
+    for wand, von, l in r["fenster"]:
+        lang = r["b"] if wand in "NS" else r["h"]
+        if von < 0 or von + l > lang + 0.01: meld.append(f"Fenster nach {wand} ab {von} m liegt nicht in der Wand")
+    return meld
+
+# ---------------------------------------------------------------------------------------------
+def svg_text(x, y, s, gr=0.42, farbe=None, fett=False, kursiv=False, anker="middle"):
+    return (f'<text x="{x:.2f}" y="{y:.2f}" font-family="Georgia, serif" font-size="{gr:.3f}" fill="{farbe or P["schrift"]}" text-anchor="{anker}"'
+            f'{" font-weight=\"bold\"" if fett else ""}{" font-style=\"italic\"" if kursiv else ""}>{s}</text>')
+
+def raum_svg(r, moebliert, beschriften=True):
+    o = []
+    W = HAEUSER[r["haus"]]["wand"]
+    farbe = P["neben"] if r["neben"] else P["raum"]
+    x, y, b, h = r["x"], r["y"], r["b"], r["h"]
+    o.append(f'<rect x="{x}" y="{y}" width="{b}" height="{h}" fill="{farbe}" stroke="{P["kontur"]}" stroke-width="0.08"/><!-- {r["name"]}, {flaeche(r):.1f} m² -->')
+    for wand, von, l in r["fenster"]:
+        q = {"N": (x + von, y - W, l, W), "S": (x + von, y + h, l, W), "W": (x - W, y + von, W, l), "O": (x + b, y + von, W, l)}[wand]
+        if r["geschoss"] == "Dachgeschoss" and wand == "S" and l > 1.5: q = (x + von, y + h, l, 0.4 + W)  # Gaube bis in die Traufe
+        o.append(f'<rect x="{q[0]}" y="{q[1]}" width="{q[2]}" height="{q[3]}" fill="{P["glas"]}" stroke="{P["kontur"]}" stroke-width="0.04"/><!-- Fenster {l} m nach {wand} -->')
+    for wand, von, ziel in r["tueren"]:
+        if ziel == "außen":
+            q = {"N": (x + von, y - W, 0.9, W), "S": (x + von, y + h, 0.9, W), "W": (x - W, y + von, W, 0.9), "O": (x + b, y + von, W, 0.9)}[wand]
+            o.append(f'<rect x="{q[0]}" y="{q[1]}" width="{q[2]}" height="{q[3]}" fill="{P["weg"]}" stroke="{P["rot"]}" stroke-width="0.06"/><!-- Haustür / Hintertür -->')
+        else:
+            q = {"N": (x + von, y - 0.12, 0.9, 0.24), "S": (x + von, y + h - 0.12, 0.9, 0.24), "W": (x - 0.12, y + von, 0.24, 0.9), "O": (x + b - 0.12, y + von, 0.24, 0.9)}[wand]
+            o.append(f'<rect x="{q[0]}" y="{q[1]}" width="{q[2]}" height="{q[3]}" fill="{P["raum"]}"/><!-- Tür nach {ziel} -->')
+    if moebliert:
+        for n, mx, my, mb, mh, art in r["moebel"]:
+            extra = ' stroke-dasharray="0.08 0.06"' if n.startswith("Decke:") else ""
+            o.append(f'<rect x="{mx}" y="{my}" width="{mb}" height="{mh}" fill="{P.get(art, P["holz"])}" fill-opacity="0.75" stroke="{P["kontur"]}" stroke-width="0.03"{extra}/><!-- {n} -->')
+    if beschriften:
+        gr = min(0.42, 0.9 * b / (0.5 * len(r["name"])))
+        o.append(svg_text(x + b / 2, y + h / 2 - 0.1, r["name"], gr, fett=moebliert))
+        o.append(svg_text(x + b / 2, y + h / 2 + 0.45, f"{flaeche(r):.1f} m²".replace(".", ","), 0.34, P["schrift2"]))
+    return o
+
+def blatt(moebliert):
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 -2.5 22 13" width="1760" height="1040">',
+         f'<rect x="-1.5" y="-2.5" width="22" height="13" fill="{P["papier"]}"/>']
+    for haus, d in HAEUSER.items():
+        W = d["wand"]
+        for gs, (ox, oy) in d["geschosse"].items():
+            o.append(f'<g transform="translate({ox},{oy})"><!-- {haus} · {gs} -->')
+            o.append(f'<rect x="{-W}" y="{-W}" width="{d["ib"] + 2 * W}" height="{d["ih"] + 2 * W}" fill="{P["stein"]}"/><!-- Außenwand Fachwerk {W} m -->')
+            for r in RAEUME:
+                if r["haus"] == haus and r["geschoss"] == gs: o += raum_svg(r, moebliert)
+            o.append(svg_text(d["ib"] / 2, -1.0, "Hof (Nordwesten)", 0.45, P["schrift2"], kursiv=True))
+            o.append(svg_text(d["ib"] / 2, d["ih"] + 1.4, "Zunftgasse (Südosten)", 0.45, P["schrift2"], kursiv=True))
+            o.append('</g>')
+    leg = [(P["stein"], "Außenwand Fachwerk, ochsenblutrot"), (P["glas"], "Dachfenster, zur Gasse die Gaube"), (P["neben"], "Treppenhaus, Abstellraum")]
+    if moebliert:
+        leg += [(P["alt"], "altes Möbel, Eiche"), (P["holz"], "Holz, schlicht"), (P["modern"], "Technik"), (P["stoff"], "Polster, Textil"), (P["nass"], "Sanitär")]
+    o.append(svg_text(10.6, 0.2, "Legende", 0.45, fett=True, anker="start"))
+    for k, (f, s) in enumerate(leg):
+        o.append(f'<rect x="10.6" y="{0.8 + k * 0.75}" width="0.7" height="0.5" fill="{f}" stroke="{P["kontur"]}" stroke-width="0.04"/>')
+        o.append(svg_text(11.6, 1.2 + k * 0.75, s, 0.36, anker="start"))
+    o.append(f'<rect x="10.6" y="8.6" width="5" height="0.15" fill="{P["kontur"]}"/><!-- Maßstab 5 m -->')
+    o.append(svg_text(13.1, 8.4, "5 m", 0.36))
+    o.append(svg_text(9.25, 10.1, f'{TITEL} · {"möbliert" if moebliert else "unmöbliert"}', 0.7, fett=True))
+    o.append('</svg>')
+    return "\n".join(o)
+
+def einzelraum(r):
+    """Ein Raum möbliert, Möbel nummeriert, Liste rechts daneben (lesbar auch auf dem Handy)."""
+    W = HAEUSER[r["haus"]]["wand"]; m = 1.0
+    liste_b = 8.5
+    x0, y0 = r["x"] - m, r["y"] - m - 0.8
+    bb, hh = r["b"] + 2 * m + liste_b, max(r["h"] + 2 * m + 0.8, 1.6 + 0.5 * len(r["moebel"]))
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {bb} {hh}" width="{bb * 110:.0f}" height="{hh * 110:.0f}">',
+         f'<rect x="{x0}" y="{y0}" width="{bb}" height="{hh}" fill="{P["papier"]}"/>',
+         f'<rect x="{r["x"] - W}" y="{r["y"] - W}" width="{r["b"] + 2 * W}" height="{r["h"] + 2 * W}" fill="{P["stein"]}"/>']
+    o += raum_svg(r, True, beschriften=False)
+    lx = r["x"] + r["b"] + m + 0.2
+    for k, (n, x, y, b, h, _) in enumerate(r["moebel"], 1):
+        o.append(f'<circle cx="{x + b / 2:.2f}" cy="{y + h / 2:.2f}" r="0.2" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.03"/>')
+        o.append(svg_text(x + b / 2, y + h / 2 + 0.09, str(k), 0.24, fett=True))
+        o.append(svg_text(lx, y0 + 1.4 + 0.5 * (k - 1), f"{k}  {n}", 0.27, anker="start"))
+    o.append(svg_text(x0 + bb / 2, y0 + 0.55, f'{r["geschoss"]} · {r["name"]} · {flaeche(r):.1f} m²'.replace(".", ","), 0.4, fett=True))
+    o.append('</svg>')
+    return "\n".join(o)
+
+# ---------------------------------------------------------------------------------------------
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if "--liste" in a:
+        summe = 0
+        for r in RAEUME:
+            summe += wohnflaeche(r)
+            print(f'{r["geschoss"]:<12} {r["name"]:<18} {flaeche(r):6.1f} m²   Wohnfläche {wohnflaeche(r):5.1f} m²')
+        print(f"Wohnfläche gesamt: {summe:.1f} m²")
+    elif "--pruefen" in a:
+        n = 0
+        for r in RAEUME:
+            for z in pruefe(r):
+                print(f'{r["haus"]}/{r["name"]}: {z}'); n += 1
+        print(f"{n} Befunde")
+    elif "--raum" in a:
+        r = finde(a[a.index("--raum") + 1])
+        print(f'{r["haus"]} · {r["geschoss"]} · {r["name"]}: {flaeche(r):.1f} m², {r["b"]} x {r["h"]} m')
+        for w, v, l in r["fenster"]: print(f"  Fenster nach {w}, {l} m, ab {v} m")
+        for w, v, z in r["tueren"]: print(f"  Tür in der Wand {w} ab {v} m nach {z}")
+        for n, x, y, b, h, art in r["moebel"]: print(f"  {n}: {b} x {h} m bei {x}/{y} ({art})")
+        for z in pruefe(r): print("  Prüfung:", z)
+        ziel = os.path.join(HIER, f'Raum_{r["name"]}.svg'.replace(" ", "_"))
+        open(ziel, "w", encoding="utf-8").write(einzelraum(r)); print(ziel)
+    else:
+        for moebliert, datei in ((False, "Zunftgasse_14_Grundriss.svg"), (True, "Zunftgasse_14_Grundriss_moebliert.svg")):
+            open(os.path.join(HIER, datei), "w", encoding="utf-8").write(blatt(moebliert)); print(os.path.join(HIER, datei))
