@@ -143,6 +143,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Letzter Samstag im Mai, 9–17 Uhr — Tag der offenen Strecke: Radfahrer, Läufer, Skater, Rollstuhlfahrer und Familien mit Kinderwagen haben den Ring für sich; Autos und Motorräder bleiben draußen · Rennstrecke
 - Letzter Sonntag im Mai — Blaulichttag: alle Blaulichtorganisationen zeigen sich gemeinsam in der Innenstadt · Hauptplatz und Domplatz
 - Pfingstmontag — Wallfahrt zur Marienkapelle mit Kerzen · Kloster, Marienkapelle
+- Pfingstmontag — Frühlingsfahrt des Edelweiß-Express aus dem Tal hinaus · ab dem Bahnhof
 - Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League · Firwaterstadion (ST-41)
 - Samstag und Sonntag, 27. und 28. Mai 2028, nur in diesem Jahr — Final Four im Pokal der Nationalen Handball Liga, Frauen und Männer · Rosalie-Bouchard-Arena (ST-35)
 
@@ -210,6 +211,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - 1. Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr · Hauptwache der Feuerwehr
 - 2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis, Bergkäse aus dem Vorland und aus dem Kessel, Käse vom MacPherson-Hof, Jury aus der Stadt · Festwiese
 - 2. Sonntag im Oktober — Abrudern mit Bootstaufe · Bootshaus an der Firwater
+- 2. Sonntag im Oktober — Herbstfahrt des Edelweiß-Express zur Laubfärbung · ab dem Bahnhof
 - 3. Samstag im Oktober — Premiere des Herbststücks der Laienbühne · Festsaal der Burg
 - Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk · Heizkraftwerk, Isabeaustraße 31
 - 31. Oktober — Liederabend zu Samhain · Saal der Stadtpfeifer, Musikschule (ST-18)
@@ -245,6 +247,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Im Advent — die Burg mit verlängerter Öffnung und ohne Ruhetag; Sonderausstellung, jährlich wechselnd, abwechselnd im Festsaal und in der Führerstube; Kapellenglocken am Abend; Glühweinstand unter den Kastanien im Vorburghof · Burg
 - Im Advent jeden Abend — Laternenführung mit Fackeln, zum Schluss Glühwein · Burg
 - An den Adventswochenenden — Plätzchenbacken für Familien und Kinder · Burg, Wohnturm 4 und 6
+- Im Advent mittwochs und samstags, 14 Uhr — Kinderführungen im Burgmuseum mit Freya Sinclair · Burg
 - Zum Advent — Kranzbinden für Tore und Türen · Burg
 - An den Adventssonntagen nachmittags — Schlittenzug, ohne Schnee die Kutsche · Burg, Burgweg
 - An den Adventswochenenden — Krippenspiel der Laienbühne · Festsaal der Burg
@@ -275,6 +278,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - 6. Dezember — Nikolauszug mit dem Nikolaus an Bord · Bahnhof – Neelville
 - 6. Dezember nachmittags — Nikolausaktion der Malteser · Krankenhaus und Pflegeheime
 - Samstag vor dem 2. Advent — Weihnachtsturnen der Kinder · Dreifeldhalle der MacCorquodale-Schulen (ST-27)
+- Samstag vor dem 2. Advent — Adventsfahrt des Edelweiß-Express zu einem Weihnachtsmarkt außerhalb des Tals · ab dem Bahnhof
 - 2. Advent, 17 Uhr — Adventssingen des Kirchenchors der Unterstadt · Kirche mit Kirchhof (ST-38), Dónalsplatz
 - Sonntag vor dem 3. Advent — Friedenslicht · Kathedrale
 - Freitag vor dem 3. Advent — Adventssingen der Grundschule Klosterbrunn auf den Stationen · Krankenhaus
@@ -307,6 +311,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Erstes Wochenende nach Weihnachten (Samstag zwischen 27. Dezember und 2. Januar und der Sonntag danach) — Stadtturnier im Hallenfußball auf dem Kleinfeld: die Mannschaften des Firbrook Athletic 1900 e. V. ohne die Profis, des FC Klosterbrunn, der SG Glenhaven-Candlewick und des SV Neelville, die Freizeitmannschaften und Mannschaften von Feuerwehr, Polizeiinspektion, Maltesern, Stadtwerken, Stadtverwaltung, Bau Duffy, Glenhaven Ring GmbH, den Brüdern der Abtei St. Johannes und dem Schulzentrum der MacCorquodale-Schulen · Rosalie-Bouchard-Arena (ST-35)
 - *Silvester*
 - 31. Dezember, 14 Uhr — Silvesterlauf auf dem Bootsweg · Fischerwiek, Bootsweg
+- 31. Dezember, 18 Uhr — Silvesterfahrt des Edelweiß-Express mit Speisewagen, zurück gegen 23 Uhr · ab dem Bahnhof
 - 31. Dezember ab 22 Uhr — Silvesterfest auf dem Hauptplatz · Hauptplatz
 - 31. Dezember, 23:40 Uhr — Drohnenshow · über dem Burghügel
 
