@@ -122,7 +122,7 @@ Dixon kauft bei Hinrichs, deren Sohn das Brot in die Gassen fährt. Lister legt 
 
 **Saoirse Dufresne (34), Lokalreporterin des Herald** — hat Journalismus studiert und im Herald volontiert; macht die Dörfer, den Pegel und die Fundsachen und fährt dafür mit dem Rad bis Candlewick und zurück.
 
-**Hamish Ouellet (81), Leserbriefschreiber** — hat seit 1971 keine Woche ohne einen Brief an den Herald ausgelassen, immer mit der Hand geschrieben und immer zur Titelseite. Die Redaktion antwortet ihm jedes Mal, höflich und in einer Zeile.
+**Hamish Ouellet (81), Leserbriefschreiber** — hat seit 1971 keine Woche ohne einen Brief an den Herald ausgelassen, immer mit der Hand geschrieben und immer zur Titelseite. Die Redaktion antwortet ihm jedes Mal, höflich und in einer Zeile. Sein Sohn Dónal hat in den MacPherson-Hof eingeheiratet und kommt sonntags mit Alison zum Kaffee; ihnen liest er den Brief der Woche vor, bevor er ihn abschickt.
 
 **Alisa Pelletier (30), Reporterin des Herald, „Gefragt am Untertor“** — hat Germanistik und Journalismus studiert und kam über ein Volontariat zum Herald. Stellt jede Frage mit demselben ruhigen Gesicht und schreibt die Antworten vollständig in Kurzschrift mit; gedruckt wird eine davon, unter einer anderen Frage.
 
@@ -786,19 +786,19 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 *vier Höfe an den Fluren vor der Stadt, je mit Wohnhaus, Scheune und Stall und einem eigenen Feldweg*
 
-**Alison MacPherson (58), Bäuerin** — führt mit ihrem Mann Dónal den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Alison MacPherson (58), Bäuerin** — führt mit ihrem Mann Dónal den MacPherson-Hof mit Hochlandrindern, Galloways, Schafen und Ziegen alter Rassen und steht mit Käse und Weidefleisch auf dem Wochenmarkt. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Kurzprofil: [[Kurzprofile_MacPherson_Hof#Alison MacPherson|Kurzprofile MacPherson-Hof]].
 
-**Dónal MacPherson (60), Landwirt** — hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr. Wenn eine Maschine streikt, holt man meistens ihn.
+**Dónal MacPherson (60), Landwirt** — geboren als Dónal Ouellet, Sohn von Hamish Ouellet; hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr. Wenn eine Maschine streikt, holt man meistens ihn. Kurzprofil: [[Kurzprofile_MacPherson_Hof#Dónal MacPherson|Kurzprofile MacPherson-Hof]].
 
-**Peadar MacPherson (86), Altbauer** — Alisons Vater; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
+**Peadar MacPherson (86), Altbauer** — Alisons Vater; lebt mit Nuala in Wohnhaus 2 auf der Hofstelle, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt. Kurzprofil: [[Kurzprofile_MacPherson_Hof#Peadar MacPherson|Kurzprofile MacPherson-Hof]].
 
-**Nuala MacPherson (84), Altbäuerin** — Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste.
+**Nuala MacPherson (84), Altbäuerin** — Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste. Kurzprofil: [[Kurzprofile_MacPherson_Hof#Nuala MacPherson|Kurzprofile MacPherson-Hof]].
 
 **Cilian MacPherson (26), Landwirt** — Vollprofil.
 
 **Rhiannon MacPherson (23), Landwirtin** — Vollprofil.
 
-**Éléonore Lecomte (26), Hofladen des MacPherson-Hofs** — Cilians Freundin; wohnt bei ihren Eltern in Candlewick.
+**Éléonore Lecomte (26), Hofladen des MacPherson-Hofs** — Cilians Freundin; wohnt bei ihren Eltern in Candlewick. Kurzprofil: [[Kurzprofile_MacPherson_Hof#Éléonore Lecomte|Kurzprofile MacPherson-Hof]].
 
 **Ciannait Cormier (29), Brauerin** — spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet.
 
