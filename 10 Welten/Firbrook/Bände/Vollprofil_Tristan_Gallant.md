@@ -214,7 +214,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 ### XIV · Typischer Alltag
 
-**Arbeitstag, montags bis freitags.** Um halb sieben klingelt der Wecker, Nuka steht schon an der Tür. Die erste Runde geht bis zum Biberweiher und zurück, danach Kaffee aus der Kanne der Großmutter. Um halb neun sitzt er am Schreibtisch unter dem Dach, von neun bis zwölf sind die Besprechungen per Video. Mittags kocht er unten in der Küche, um drei geht er die zweite Runde mit dem Hund, danach kommen die ruhigen Stunden bis etwa sechs. Abends kocht er, spielt in der Stube Gitarre und geht gegen elf ins Bett, wenn ihn kein Problem wach hält.
+**Arbeitstag, montags bis freitags.** Um halb sieben klingelt der Wecker, Nuka steht schon an der Tür. Die erste Runde geht bis zum Biberweiher und zurück, danach Kaffee aus der Kanne der Großmutter. Um halb neun sitzt er am Schreibtisch unter dem Dach, von neun bis zwölf sind die Besprechungen per Video. Mittags kocht er unten in der Küche, um drei geht er die zweite Runde mit dem Hund, danach kommen die ruhigen Stunden bis etwa sechs. Abends kocht er, spielt unter dem Dach Gitarre und geht gegen elf ins Bett, wenn ihn kein Problem wach hält.
 
 **Mittwochabend.** Probe mit Simon im Schuppen am Mönchsufer, mit dem Rafale in die Stadt, gegen elf zurück.
 
