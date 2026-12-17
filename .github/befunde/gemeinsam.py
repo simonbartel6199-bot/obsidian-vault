@@ -218,7 +218,12 @@ def revision_bestimmen(archiv, datum, inhalt):
 def hauptlauf(argv):
     vault = argv[0] if argv and not argv[0].startswith('-') else '.'
     def arg(name, vorgabe=None):
-        return argv[argv.index(name) + 1] if name in argv else vorgabe
+        if name not in argv:
+            return vorgabe
+        i = argv.index(name) + 1
+        if i >= len(argv) or argv[i].startswith('--'):
+            sys.exit(f'{name} braucht einen Wert')
+        return argv[i]
     zyklus = arg('--datum') or datetime.date.today().isoformat()
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', zyklus):
         sys.exit('Datum bitte als JJJJ-MM-TT angeben')
@@ -262,7 +267,9 @@ def hauptlauf(argv):
 
         archiv = os.path.join(vault, '.github', 'befunde', 'berichte')
         md_pfad = arg('--md') or os.path.join(vault, '00 Inbox', f'Befundbericht {zyklus}.md')
-        js_pfad = arg('--json') or os.path.join(vault, '.github', 'befunde', 'stand', f'{zyklus}.json')
+        # Ohne --json nur stand/latest.json: ein Tagesstand ist über 1 MB groß, und die
+        # Geschichte steht ohnehin in git. Mit --json zusätzlich die genannte Datei.
+        js_pfad = arg('--json') or os.path.join(vault, '.github', 'befunde', 'stand', 'latest.json')
 
         gesamtstatus = ('Vorläufig: nicht alle Ergebnisquellen liegen für den Zyklus vor. '
                         if vorlaeufig else
@@ -306,7 +313,9 @@ def hauptlauf(argv):
         }
         js = json.dumps(stand, ensure_ascii=False, indent=1, sort_keys=True)
         atomar_schreiben(js_pfad, js)
-        atomar_schreiben(os.path.join(os.path.dirname(js_pfad), 'latest.json'), js)
+        latest = os.path.join(os.path.dirname(js_pfad), 'latest.json')
+        if os.path.abspath(latest) != os.path.abspath(js_pfad):
+            atomar_schreiben(latest, js)
         register_modul.speichern(regpfad, reg)
 
         print(json.dumps({

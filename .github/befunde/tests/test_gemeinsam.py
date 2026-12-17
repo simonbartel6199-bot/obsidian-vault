@@ -248,6 +248,67 @@ class GemeinsamesSystem(unittest.TestCase):
         self.assertFalse(ergebnis['FB-GEM-000001']['unabhaengig'],
                          'zwei Methoden derselben Instanz sind keine unabhängige Bestätigung')
 
+    # 16 -----------------------------------------------------------------
+    def test_claude_inhaltliche_befunde_und_gedeckte_werden_getrennt_gelesen(self):
+        bericht_text = '\n'.join([
+            '# Nachtprüfung 2026-12-17', '',
+            '## Inhaltlich (Claude)', '',
+            '- **Rückfrage** · [[Hausbuch_MacPherson_Hof#Die Biogasanlage]] ↔ '
+            '[[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]: Ducharme liefert Mist '
+            '(Z. 386), seine Rinder stehen ganzjährig draußen (Z. 1167).',
+            '- **Widerspruch** · [[Stadtbuch#3]] ↔ [[Natur-und-Klimaband#3]]: Pass 2.260 m gegen 2.242 m (Z. 328).',
+            '', 'Gelesen (Änderungen): Stadtbuch, Hausbuch_MacPherson_Hof', '',
+            '## Neu seit der letzten Nacht', '',
+            '## Alle Befunde', '',
+            '> [!note]- Firbrook · seltener typ-Wert (1)',
+            '> - typ: welt · anzahl: 1 · notizen: Firbrook', '',
+            '## Durch das Ausnahmenregister gedeckt (1)', '',
+            '> [!note]- Gedeckte Befunde (1)',
+            '> - Firbrook · Nummer bei mehreren Notizen: nummer: ST-37 ← *Organisationen tragen die Gebäudenummer*',
+        ])
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, '00 Inbox'))
+            with open(os.path.join(tmp, '00 Inbox', 'Nachtprüfung 2026-12-17.md'), 'w',
+                      encoding='utf-8') as f:
+                f.write(bericht_text)
+            ergebnis = quellen.claude(tmp, '2026-12-17')
+        befunde = ergebnis['befunde']
+        inhaltlich = [b for b in befunde if (b['original'] or {}).get('abschnitt') == 'Inhaltlich (Claude)']
+        self.assertEqual(len(inhaltlich), 2, 'beide inhaltlichen Zeilen müssen gelesen werden')
+        rueck = next(b for b in inhaltlich if b['category'] == 'Rückfrage')
+        self.assertEqual(rueck['status'], modell.VERDACHT)
+        self.assertIn('Hausbuch_MacPherson_Hof', rueck['files'])
+        self.assertIn({'zeile': 386, 'bis': None}, rueck['locations'])
+        offen = [b for b in befunde if b['category'] == 'seltener typ-Wert']
+        self.assertEqual(len(offen), 1, 'gedeckte Befunde dürfen nicht beim letzten Titel landen')
+        self.assertEqual(sum(1 for b in befunde if b['status'] == modell.AUSNAHME), 1)
+
+    # 17 -----------------------------------------------------------------
+    def test_ausnahme_mit_baenden_in_backticks_braucht_alle_baende(self):
+        nord_ost = {'abschnitt': '6 · Bände', 'element': 'Satzanfang „Was fehlt, und wohin man dafür '
+                    'geht.“: gleiche Zeile in Viertelband Nord und Ost',
+                    'dokument': '`Viertelband_Nord.md`, `Viertelband_Ost.md`', 'regel': 'ein Satz',
+                    'grund': 'gilt für beide', 'datum': '07.12.2026', 'quelle': 'Register', 'zeile': ''}
+        alle = {'abschnitt': '6 · Bände', 'element': 'Satzanfang „Die Geschichte der ganzen Stadt steht '
+                'im Geschichtsbuch und im Stadtbuch“: gleicher Einleitungssatz in allen Viertelbänden',
+                'dokument': 'alle `Viertelband_*.md`, Kapitel Geschichte', 'regel': 'ein Satz',
+                'grund': 'fester Einstieg', 'datum': '07.12.2026', 'quelle': 'Register', 'zeile': ''}
+        b = befund('Claude', 'Inhaltlich', 'derselbe Satz in mehreren Bänden',
+                   'satz: Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadtbuch; '
+                   'hier steht, was sie gebaut hat · baende: Viertelband_Altstadt, Viertelband_Nord, '
+                   'Viertelband_Ost', files=['Viertelband_Altstadt', 'Viertelband_Nord', 'Viertelband_Ost'])
+        treffer, _ = ausnahmen.pruefen(b, [nord_ost, alle])
+        self.assertIsNotNone(treffer)
+        self.assertIs(treffer['dokument'], alle['dokument'],
+                      'der Eintrag nur für Nord und Ost darf drei Viertelbände nicht decken')
+        self.assertFalse(ausnahmen.dokument_deckung(b, nord_ost))
+
+    # 18 -----------------------------------------------------------------
+    def test_werte_mit_umlaut_finden_ihre_einstufung(self):
+        self.assertEqual(modell.schweregrad('Claude', 'Rückfrage'), modell.GERING)
+        self.assertEqual(modell.status('Claude', 'Rückfrage'), modell.VERDACHT)
+        self.assertEqual(modell.status('ChatGPT', 'bestätigt'), modell.BESTAETIGT)
+        self.assertEqual(modell.status('ChatGPT', 'zurückgestellt'), modell.ZURUECKGESTELLT)
 
 if __name__ == '__main__':
     unittest.main()

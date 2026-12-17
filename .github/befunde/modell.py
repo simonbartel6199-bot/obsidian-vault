@@ -41,11 +41,12 @@ SCHWERE_QUELLE = {
 }
 STATUS_QUELLE = {
     'Claude': {'offen': OFFEN, 'neu': NEU, 'erledigt': BEHOBEN, 'behoben': BEHOBEN,
-               'gedeckt': AUSNAHME, 'rückfrage': OFFEN, 'rueckfrage': OFFEN},
+               'gedeckt': AUSNAHME, 'rückfrage': VERDACHT, 'rueckfrage': VERDACHT},
     'ChatGPT': {'bestätigt': BESTAETIGT, 'bestaetigt': BESTAETIGT, 'behoben': BEHOBEN,
                 'unklar': VERDACHT, 'candidate': VERDACHT, 'offen': OFFEN,
                 'widerlegt': WIDERLEGT, 'zurückgestellt': ZURUECKGESTELLT,
-                'ausnahme': AUSNAHME, 'informationslücke': INFO_LUECKE},
+                'ausnahme': AUSNAHME, 'informationslücke': INFO_LUECKE,
+                'außerhalb prüfumfang': AUSSERHALB, 'außerhalb des prüfumfangs': AUSSERHALB},
     'Perplexity': {'offen': OFFEN, 'kandidat': VERDACHT, 'candidate': VERDACHT},
 }
 
@@ -58,16 +59,26 @@ def norm(s):
     return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9\s]', ' ', s)).strip()
 
 
+def _genormt(tabelle):
+    # norm() entfernt Umlautzeichen (rückfrage → ruckfrage); die Schlüssel der Tabellen
+    # werden deshalb genauso genormt, sonst fänden Werte mit Umlaut nie ihren Eintrag.
+    return {q: {norm(k): v for k, v in werte.items()} for q, werte in tabelle.items()}
+
+
+_SCHWERE_NORM = _genormt(SCHWERE_QUELLE)
+_STATUS_NORM = _genormt(STATUS_QUELLE)
+
+
 def schweregrad(quelle, wert):
     if not wert:
         return SCHWERE_UNBEKANNT
-    return SCHWERE_QUELLE.get(quelle, {}).get(norm(wert), SCHWERE_UNBEKANNT)
+    return _SCHWERE_NORM.get(quelle, {}).get(norm(wert), SCHWERE_UNBEKANNT)
 
 
 def status(quelle, wert):
     if not wert:
         return OFFEN
-    return STATUS_QUELLE.get(quelle, {}).get(norm(wert), OFFEN)
+    return _STATUS_NORM.get(quelle, {}).get(norm(wert), OFFEN)
 
 
 def titel_hash(text):

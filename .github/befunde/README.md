@@ -6,7 +6,7 @@ Die unabhängigen Prüfungen bleiben unverändert: hier wird nur gelesen, nie ko
 
 | Prüfinstanz | Methode | Ergebnisquelle |
 |---|---|---|
-| Claude | Inhaltlich | `00 Inbox/Nachtprüfung JJJJ-MM-TT.md`, Abschnitt „Alle Befunde“ |
+| Claude | Inhaltlich | `00 Inbox/Nachtprüfung JJJJ-MM-TT.md`, Abschnitte „Inhaltlich (Claude)“, „Alle Befunde“ und „Durch das Ausnahmenregister gedeckt“ |
 | ChatGPT | Technisch | `10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json` |
 | ChatGPT | Inhaltlich | `10 Welten/Firbrook/Werkzeuge/ChatGPT/stand.json` + dort genannter Bericht in `Prüfberichte/` |
 | Perplexity | Formal, Inhaltlich | `.github/formpruefung/form.py`, `.github/kanonabgleich/abgleich.py` (als Unterprozess) |
@@ -23,7 +23,8 @@ python3 -I .github/befunde/gemeinsam.py <vault> [--datum JJJJ-MM-TT] [--md <date
 ```
 
 Ohne Angaben: Datum von heute, Bericht nach `00 Inbox/Befundbericht JJJJ-MM-TT.md`,
-Befunddatei nach `.github/befunde/stand/JJJJ-MM-TT.json`, Register `.github/befunde/register.json`.
+Befunddatei nach `.github/befunde/stand/latest.json` (ein Tagesstand ist über 1 MB groß, die Geschichte steht
+in git; mit `--json <datei>` zusätzlich dorthin), Register `.github/befunde/register.json`.
 Jeder Lauf legt zusätzlich eine Archivfassung unter `.github/befunde/berichte/JJJJ-MM-TT-rN.md` ab;
 gleicher Inhalt ergibt dieselbe Revision, neue Ergebnisse eine neue.
 
@@ -39,7 +40,9 @@ entsteht eine neue Revision desselben Tages.
    Laufstatus, Alter, Aktualität, Umfang, Vollständigkeit, Fehler) und eine Abdeckungsangabe.
    Fehlende oder defekte Dateien werden als Fehler geführt, nie als leere Befundliste.
 2. **Ausnahmen zuordnen** (`ausnahmen.py`) – prüft je Befund, ob eine genehmigte Ausnahme aus dem
-   Ausnahmenregister greift. Nötig sind Dokumentdeckung **und** Elementdeckung (mindestens drei
+   Ausnahmenregister greift. Nennt die Dokumentspalte Bände in Backticks, muss jedes Dokument des
+   Befunds darunter fallen (`*` als Platzhalter, z. B. `Viertelband_*.md`); ein Eintrag für zwei Bände
+   deckt also keinen Befund, der fünf nennt. Nötig sind Dokumentdeckung **und** Elementdeckung (mindestens drei
    gemeinsame bedeutungstragende Wörter und ein Drittel des Elements). Bloße Wortähnlichkeit
    unterdrückt keinen Befund; unklare Fälle bleiben als Prüfbedarf sichtbar.
 3. **gruppieren** (`zuordnung.py`) – ordnet Befunde demselben Sachverhalt zu, wenn die Ähnlichkeit

@@ -209,6 +209,32 @@ def claude(vault, zyklus):
         offen, neu, erledigt, gedeckt = (int(g) for g in m.groups())
 
     befunde = []
+    # inhaltliche Befunde: Abschnitt "## Inhaltlich (Claude)", je Zeile
+    # - **Art** · [[Band#Abschnitt]] ↔ [[Band#Abschnitt]]: Text
+    inhalt_teil = text.split('## Inhaltlich (Claude)', 1)
+    if len(inhalt_teil) > 1:
+        for zeile in inhalt_teil[1].split('\n## ', 1)[0].splitlines():
+            m = re.match(r'^-\s*\*\*(Widerspruch|Dopplung|Fehler|Rückfrage|Hinweis)\*\*\s*·\s*(.+\S)\s*$',
+                         zeile.strip())
+            if not m:
+                continue
+            art, rest = m.group(1), m.group(2)
+            if ']]: ' in rest:
+                ort, aussage = rest.split(']]: ', 1)
+                ort += ']]'
+            else:
+                ort, aussage = '', rest
+            befunde.append(neuer_befund(
+                'Claude', 'Inhaltlich', art, aussage,
+                title=f'{art}: {aussage[:70]}',
+                severity=schweregrad('Claude', art), severity_original=art,
+                status=VERDACHT if art == 'Rückfrage' else OFFEN, status_original=art.lower(),
+                files=_claude_dokumente(rest), locations=_claude_zeilen(aussage),
+                entities=[], evidence=rest,
+                source_commit=commit, first_seen=datum, last_seen=datum,
+                original={'datei': rel, 'abschnitt': 'Inhaltlich (Claude)', 'ort': ort,
+                          'zeile': zeile.strip()}))
+
     # offene Befunde: Callouts je Prüfung, Bullet je Befund
     teil = text.split('## Alle Befunde', 1)[-1]
     teil = teil.split('## Durch das Ausnahmenregister gedeckt', 1)[0]
@@ -591,9 +617,8 @@ def sammeln(vault, zyklus, mit_perplexity=True):
         metas.extend(pe['metas'])
         for a, m in zip(pe['abdeckungen'], pe['metas']):
             abdeckungen.append(dict(a, quelle='Perplexity', methode=m['methode']))
-        if pe['fehler']:
-            metas.append(meta('Perplexity', 'Formal', fehler=pe['fehler'],
-                              laufstatus='fehlgeschlagen', zyklus=zyklus))
+        # Fehler stehen schon in der Meta des fehlgeschlagenen Werkzeugs (pe['metas']);
+        # eine zweite Fehler-Meta würde dieselbe Störung doppelt ausweisen.
     for b in befunde:
         b['first_seen'] = b['first_seen'] or None
         b['last_seen'] = b['last_seen'] or zyklus
