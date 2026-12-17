@@ -146,6 +146,7 @@
 | ✓ Schlittenzug (ohne Schnee Kutsche) | an den Adventssonntagen nachmittags | Burg, Burgweg | Stiftung der Burgherren | BWB Burg 4.4 |
 | ✓ Sonderausstellung, jährlich wechselnd | Advent, abwechselnd im Festsaal und in der Führerstube | Burg | Stiftung der Burgherren | BWB Burg 4.1, 4.5 |
 | ✓ Plätzchenbacken für Familien und Kinder | Advent | Burg, Wohnturm 4 und 6 | Stiftung der Burgherren | BWB Burg 3.13, 3.15 |
+| Kinderführungen im Burgmuseum mit Freya Sinclair | im Advent *(Tage offen)* | Burg | Stiftung der Burgherren | Buch der Menschen, Burg und Burgweg |
 | ✓ Kranzbinden für Tore und Türen | zum Advent | Burg | Burggärtner | BWB Burg 3.21, 4.5 |
 | ✓ Strohsterne am größten Bergahorn | erster Advent | Burg, Kapellengarten | Burg | BWB Burg 3.21 |
 | ✓ Glühweinstand unter den Kastanien | Advent | Burg, Vorburghof | Burgschenke | BWB Burg 3.5 |
@@ -268,6 +269,7 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | ✓ Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
+| Feste Fahrten des Edelweiß-Express | *(Tag offen)* | Bahnhof | Eisenbahnfreunde Firbrook | Buch der kleinen Vereine |
 | ✓ Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | TB Nahverkehr |
 | ✓ Almauftrieb | Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |
@@ -368,16 +370,3 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
-
-### Aus Buch der Menschen Firbrook · 2026-12-12
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Kinderführungen | im Advent | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Führung | Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders. |
-
-### Aus Buch der kleinen Vereine · 2026-12-12
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Feste Termine | im Frühjahr; im Sommer; im Advent; sonntags; 9 Uhr; April; donnerstags; 31. Dezember; 14 Uhr; Februar; Januar; November; Mai; Oktober; Juni; Juli; September; im Winter; 13. Dezember; August; am ersten Samstag im Monat; am ersten Freitag im Monat; 21. Dezember; Weihnachten; im Herbst; am dritten Advent; 4. Dezember; März; Erntedank; am Sonntag; Heiligabend; 23 Uhr; am zweiten Advent | *(offen)* | *(offen)* | Buch der kleinen Vereine | Zeitangabe · Fest | / Feste Termine / Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer im Leichtathletik- und Breitensportstadion; Kurpark-Lauf im Sommer; Weihnachtsturnen der… |
-
