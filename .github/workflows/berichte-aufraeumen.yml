@@ -1,0 +1,33 @@
+name: Alte Prüfberichte löschen
+# Löscht jeden Morgen wiederkehrende Prüfberichte, die älter als zwei Tage sind
+# (Nachtprüfung, Befundbericht, ChatGPT-Prüfberichte). Der neueste jeder Art bleibt immer.
+# Was gelöscht wird, steht in .github/aufraeumen/berichte.py.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'   # 6:23 Uhr Winterzeit, 7:23 Uhr Sommerzeit; nach der Nachtprüfung
+permissions:
+  contents: write
+concurrency:
+  group: berichte-aufraeumen
+  cancel-in-progress: false
+jobs:
+  aufraeumen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Alte Berichte löschen
+        run: python3 -I .github/aufraeumen/berichte.py .
+      - name: Löschungen sichern
+        run: |
+          git add -u -- '00 Inbox' '.github/befunde' '10 Welten'
+          if git diff --cached --quiet; then echo 'Nichts zu löschen.'; exit 0; fi
+          git config user.name 'Prüfberichte aufräumen'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Alte Prüfberichte gelöscht (älter als zwei Tage)'
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD && exit 0
+            sleep 10
+          done
+          exit 1

@@ -15,7 +15,7 @@ Satzanfang) oder Prüfungstitel dort in der Spalte Element steht – bei passend
 gedeckt; sie stehen im Bericht in einem eigenen Abschnitt und zählen nicht als offen.
 Liest den Vault; schreibt nur den Bericht und .github/nachtpruefung/stand.json.
 """
-import argparse, collections, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile
+import argparse, collections, datetime as dt, fnmatch, hashlib, json, os, re, subprocess, sys, tempfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 STAND = os.path.join('.github', 'nachtpruefung', 'stand.json')
@@ -175,9 +175,26 @@ def ausnahmen(wp):
                 if len(c) < 2 or c[0].lower() == 'element':
                     continue
                 rows.append({'element': c[0], 'dokument': c[1], 'datum': c[-1] if len(c) > 4 else '',
-                             'docs': [norm(d) for d in re.findall(r'`([^`]+?)(?:\.md)?`', c[1])],
-                             'text': norm(c[0])})
+                             'docs': [doc_muster(d) for d in re.findall(r'`([^`]+?)(?:\.md)?`', c[1])],
+                             'text': norm(c[0]),
+                             'anfaenge': [norm(a.strip(' …')) for a in re.findall(r'„([^“]+)“', c[0])]})
     return rows
+
+
+def doc_muster(d):
+    """Band aus der Dokumentspalte wie norm(), aber mit * als Platzhalter (`Viertelband_*.md`)."""
+    return '*'.join(norm(t) for t in str(d).split('*'))
+
+
+def satz_schluessel(satz, laenge=40):
+    """Anfang eines doppelten Satzes zum Abgleich mit dem Ausnahmenregister.
+
+    Auf ganze Wörter gekürzt: Ein mitten im Wort abgeschnittener Anfang („… der r“) fände im
+    Register nie ein ganzes Wort und deckte deshalb keinen Satz."""
+    k = norm(str(satz).strip(' ·-…'))
+    if len(k) > laenge:
+        k = k[:laenge + 1].rsplit(' ', 1)[0] if ' ' in k[:laenge + 1] else k[:laenge]
+    return k.strip(' ,;:')
 
 
 def norm(s):
@@ -193,34 +210,54 @@ def gedeckt_durch(item, titel, rows):
     """Die Zeile des Ausnahmenregisters, die diesen Befund deckt, sonst None.
     Gedeckt ist ein Befund, wenn das Element sein Kennzeichen (Funkrufname, Nummer,
     Name, Alias, typ, Satzanfang) als ganzes Wort nennt oder den Titel der Prüfung, und die Dokumentspalte
-    (in Backticks) alle betroffenen Bände nennt bzw. gar keinen Band nennt. Steht beim Namen (vor) oder (nach),
-    muss auch die Art passen."""
+    (in Backticks, * als Platzhalter) alle betroffenen Bände nennt bzw. gar keinen Band nennt. Steht beim Namen
+    (vor) oder (nach), muss auch die Art passen.
+    Doppelte Sätze: gedeckt, wenn der Satz mit einem im Element zitierten Anfang („…“) beginnt, oder wenn das
+    Element allgemein von „Satzanfänge“ spricht, nichts zitiert und die Bände in Backticks alle Bände des Satzes
+    nennen. Namensvarianten (Notizpaare): gedeckt, wenn das Element alle Notiznamen nennt."""
     if not rows:
         return None
     keys, docs = [], []
     if isinstance(item, dict):
         keys = [norm(item[k]) for k in SCHLUESSEL if item.get(k) and isinstance(item[k], (str, int))]
         if item.get('satz'):
-            keys.append(norm(str(item['satz']).strip(' ·-…'))[:40])
+            keys.append(satz_schluessel(item['satz']))
         for k in ('dokument', 'baende', 'datei'):
             v = item.get(k)
             if v:
                 docs += [norm(os.path.basename(str(x))) for x in (v if isinstance(v, list) else [v])]
     elif isinstance(item, list):
+        # Paare von Notizen (Namensvarianten): gedeckt nur, wenn die Zeile alle Notizen nennt
+        namen = [norm(os.path.basename(str(x))) for x in item]
+        for r in rows:
+            if namen and all(wort_in(n, r['text']) for n in namen):
+                return r
         keys = [norm(x) for x in item]
     else:
         keys = [norm(item)]
     keys = [k for k in keys if len(k) >= 3] + [norm(titel)]
+    satz = norm(str(item.get('satz')).strip(' ·-…')) if isinstance(item, dict) and item.get('satz') else ''
     for r in rows:
-        if docs and r['docs'] and not set(docs) <= set(r['docs']):
+        if docs and r['docs'] and not all(any(fnmatch.fnmatchcase(d, m) for m in r['docs']) for d in docs):
             continue
         art = isinstance(item, dict) and item.get('art')
         if art and re.search(r'\((vor|nach)\)', r['text']) and f'({norm(art)})' not in r['text']:
             continue
+        # zitierter Satzanfang im Register („…“), mit dem der doppelte Satz beginnt
+        if satz and any(len(a) >= 15 and satz.startswith(a) for a in r['anfaenge']):
+            return r
+        # Zeile über Satzanfänge ohne zitierten Anfang, mit Bänden in Backticks (z. B. die Zeitleisten
+        # der Bauwerksbücher im Gebäudeführer): deckt jeden doppelten Satz, der nur in diesen Bänden steht
+        if satz and docs and r['docs'] and not r['anfaenge'] and wort_in('satzanfänge', r['text']):
+            return r
         for k in keys:
-            if re.search(r'(?<!\w)' + re.escape(k) + r'(?!\w)', r['text']):
+            if wort_in(k, r['text']):
                 return r
     return None
+
+
+def wort_in(k, text):
+    return bool(re.search(r'(?<!\w)' + re.escape(k) + r'(?!\w)', text))
 
 
 # ---------- Lauf

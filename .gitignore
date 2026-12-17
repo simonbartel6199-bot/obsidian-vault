@@ -8,3 +8,6 @@
 .trash/
 .DS_Store
 10 Welten/Firbrook/Werkzeuge/.laufbeginn
+
+# Python-Zwischendateien der Prüfskripte
+__pycache__/
