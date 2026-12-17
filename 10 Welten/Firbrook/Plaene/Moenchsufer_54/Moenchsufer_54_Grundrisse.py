@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundrisse des Cottages Mönchsufer 54 in Klosterbrunn (Simon Bartel), unmöbliert und möbliert. (Entwurf)
+"""Grundrisse des Cottages Mönchsufer 54 in Klosterbrunn (Simon Bartel), unmöbliert und möbliert.
 Eingerichtet wird Raum für Raum gemeinsam mit Simon; Räume ohne bestätigte Einrichtung stehen leer (nur Treppen).
 
 1 Einheit = 1 m, Norden oben. Außenmaße 10 x 7,5 m wie im Stadtplan, traufständig zum Uferweg im Süden,
@@ -22,7 +22,7 @@ import os, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WAND = 0.5
-TITEL = "Mönchsufer 54 · Grundrisse (Entwurf)"
+TITEL = "Mönchsufer 54 · Grundrisse"
 P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1ea", stein="#d9c48f",
          raum="#fbf9f4", neben="#e4ded0", weg="#cbbfa2", rot="#8a1216", glas="#9fc3d9",
          holz="#c9a77c", alt="#a8845a", modern="#9aa3a8", stoff="#b9a7a0", nass="#cfe0e6", gruen="#8fa87a")
@@ -31,7 +31,7 @@ P = dict(kontur="#2a2622", schrift="#1a1a1a", schrift2="#5a584f", papier="#f4f1e
 HAEUSER = {
     "Cottage":  dict(ib=9, ih=6.5, wand=0.5, geschosse={"Erdgeschoss": (0, 0), "Obergeschoss": (11.5, 0), "Dachgeschoss": (23, 0)}),
     "Schuppen": dict(ib=4.2, ih=3.2, wand=0.4, geschosse={"Proberaum": (0, 11)}),
-    "Anbau":    dict(ib=4.0, ih=4.5, wand=0.5, geschosse={"Esszimmer": (5.0, -5.0)}),  # nördlich an der Küche, Südwand = Nordwand des Hauses (Entwurf)
+    "Anbau":    dict(ib=4.0, ih=4.5, wand=0.5, geschosse={"Esszimmer": (5.0, -5.0)}),  # nördlich an der Küche, Südwand = Nordwand des Hauses
 }
 
 def R(haus, geschoss, name, x, y, b, h, neben=False, fenster=(), tueren=(), moebel=(), wf=1.0):

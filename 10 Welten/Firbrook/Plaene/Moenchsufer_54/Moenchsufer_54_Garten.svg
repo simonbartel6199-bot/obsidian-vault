@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 -3 41.5 70" width="1245" height="2100">
 <rect x="-2" y="-3" width="41.5" height="70" fill="#8fa87a"/><!-- Gärten der Nachbarn -->
-<rect x="0" y="0" width="34.5" height="54" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25" stroke-dasharray="1 0.5"/><!-- Grundstück Mönchsufer 54, 34,5 x 54 m, rund 1.863 m², bis an den Kanal (Entwurf) -->
+<rect x="0" y="0" width="34.5" height="54" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25" stroke-dasharray="1 0.5"/><!-- Grundstück Mönchsufer 54, 34,5 x 54 m, rund 1.863 m², bis an den Kanal -->
 <rect x="-2" y="38" width="41.5" height="5" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.2" /><!-- Mönchsufer, Uferweg 5 m, Kies, nur Fuß- und Radverkehr -->
 <rect x="-2" y="43" width="41.5" height="10.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.5"/><!-- Grasstreifen mit Weiden zwischen Weg und Wasser -->
 <circle cx="-18" cy="48" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Weide am Mühlkanal -->
 <circle cx="50" cy="48" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Weide am Mühlkanal -->
-<rect x="0" y="43" width="34.5" height="10.7" fill="none" stroke="#2a2622" stroke-width="0.15" stroke-dasharray="1 0.5"/><!-- Ufer von Mönchsufer 54, 34,5 x 10,7 m, Gras, zum Grundstück gehörig (Entwurf) -->
+<rect x="0" y="43" width="34.5" height="10.7" fill="none" stroke="#2a2622" stroke-width="0.15" stroke-dasharray="1 0.5"/><!-- Ufer von Mönchsufer 54, 34,5 x 10,7 m, Gras, zum Grundstück gehörig -->
 <path d="M-2 53.7 L39.5 53.7" stroke="#5c5442" stroke-width="0.5"/><!-- niedrige Mauer von 1927 am Wasser -->
 <rect x="-2" y="54" width="41.5" height="8" fill="#2f6b9e" stroke="#2a2622" stroke-width="0.1" /><!-- Mühlkanal, Westarm, rund 8 m breit -->
 <text x="17.25" y="41.4" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-style="italic">Mönchsufer</text>
 <text x="17.25" y="59" font-family="Georgia, serif" font-size="1.6" fill="#f4f1ea" text-anchor="middle" font-style="italic">Mühlkanal (Westarm)</text>
 <rect x="0" y="0" width="34.5" height="38" fill="#8fa87a" stroke="#2a2622" stroke-width="0.25"/><!-- Garten hinter der Mauer, 34,5 x 38 m, rund 1.310 m² -->
-<rect x="23" y="0" width="11.5" height="10" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.15" /><!-- Kiesplatz 11,5 x 10 m für Volvo und Reisemobil (Entwurf) -->
+<rect x="23" y="0" width="11.5" height="10" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.15" /><!-- Kiesplatz 11,5 x 10 m für Volvo und Reisemobil -->
 <rect x="30.5" y="0.5" width="3.5" height="8.5" fill="none" stroke="#2a2622" stroke-width="0.1" stroke-dasharray="0.4 0.3"/><!-- Stellplatz Reisemobil 3,5 x 8,5 m, Dethleffs Globebus T46 4x4, 6,85 x 2,20 m -->
 <rect x="26.5" y="3.5" width="3.0" height="5.5" fill="none" stroke="#2a2622" stroke-width="0.1" stroke-dasharray="0.4 0.3"/><!-- Stellplatz Volvo EX30, 3,0 x 5,5 m -->
-<rect x="24.0" y="3.8" width="0.4" height="0.4" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Wallbox am Pfosten für den Volvo (Entwurf) -->
-<rect x="17" y="18" width="5" height="5.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Anbau mit dem Esszimmer, 5 x 5,5 m, Kalkbruchstein, Steinplattendach, so alt wie das Haus (Entwurf) -->
+<rect x="24.0" y="3.8" width="0.4" height="0.4" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Wallbox am Pfosten für den Volvo -->
+<rect x="17" y="18" width="5" height="5.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Anbau mit dem Esszimmer, 5 x 5,5 m, Kalkbruchstein, Steinplattendach, so alt wie das Haus -->
 <rect x="12" y="23.5" width="10" height="7.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850 -->
-<rect x="22.1" y="26.0" width="1.0" height="0.45" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Außeneinheit der Wärmepumpe am Ostgiebel (Entwurf) -->
+<rect x="22.1" y="26.0" width="1.0" height="0.45" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Außeneinheit der Wärmepumpe am Ostgiebel -->
 <rect x="15" y="5" width="5" height="4" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" /><!-- Steinerner Schuppen 5 x 4 m, gedämmt, Proberaum -->
-<rect x="30.5" y="10.4" width="3.0" height="2.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.15" /><!-- Gartenschuppen aus Lärche, naturbelassen, 3 x 2,5 m, direkt hinter dem Kiesplatz, für Gartengeräte und den Feuerkorb Verona (Entwurf) -->
+<rect x="30.5" y="10.4" width="3.0" height="2.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.15" /><!-- Gartenschuppen aus Lärche, naturbelassen, 3 x 2,5 m, direkt hinter dem Kiesplatz, für Gartengeräte und den Feuerkorb Verona -->
 <text x="17" y="27.6" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Cottage</text>
 <text x="17.5" y="7.4" font-family="Georgia, serif" font-size="0.8" fill="#f4f1ea" text-anchor="middle">Proberaum</text>
 <rect x="17.349999999999998" y="31" width="1.1" height="7" fill="#cbbfa2"/><!-- Plattenweg von der Haustür zum Gartentor, Kalkstein -->
@@ -27,11 +27,11 @@
 <path d="M17.5 9 L17.5 12 L15 17" fill="none" stroke="#cbbfa2" stroke-width="0.9"/><!-- Trittplatten zum Proberaum -->
 <rect x="17.349999999999998" y="37.7" width="1.1" height="0.3" fill="#a8845a" stroke="#2a2622" stroke-width="0.05" /><!-- Gartentor zum Uferweg -->
 <path d="M0 38 L17.349999999999998 38 M18.45 38 L34.5 38" stroke="#5c5442" stroke-width="0.5"/><!-- Trockenmauer zum Uferweg, 0,8 m hoch -->
-<rect x="0.3" y="33" width="16.3" height="4.5" fill="#8fa87a" stroke="#2a2622" stroke-width="0.0" /><!-- Rasen im Vorgarten, westlich vom Plattenweg (Entwurf) -->
-<rect x="19.2" y="33" width="15.0" height="4.5" fill="#8fa87a" stroke="#2a2622" stroke-width="0.0" /><!-- Rasen im Vorgarten, östlich vom Plattenweg (Entwurf) -->
-<rect x="16.6" y="32.6" width="0.6" height="5.0" fill="#8f7fb0" stroke="#2a2622" stroke-width="0.03" /><!-- Lavendel und Kräuter am Plattenweg, Westseite (Entwurf) -->
-<rect x="18.6" y="32.6" width="0.6" height="5.0" fill="#8f7fb0" stroke="#2a2622" stroke-width="0.03" /><!-- Lavendel und Kräuter am Plattenweg, Ostseite (Entwurf) -->
-<rect x="19.2" y="31.05" width="1.7" height="0.5" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Holzbank an der Hauswand, östlich der Haustür (Entwurf) -->
+<rect x="0.3" y="33" width="16.3" height="4.5" fill="#8fa87a" stroke="#2a2622" stroke-width="0.0" /><!-- Rasen im Vorgarten, westlich vom Plattenweg -->
+<rect x="19.2" y="33" width="15.0" height="4.5" fill="#8fa87a" stroke="#2a2622" stroke-width="0.0" /><!-- Rasen im Vorgarten, östlich vom Plattenweg -->
+<rect x="16.6" y="32.6" width="0.6" height="5.0" fill="#8f7fb0" stroke="#2a2622" stroke-width="0.03" /><!-- Lavendel und Kräuter am Plattenweg, Westseite -->
+<rect x="18.6" y="32.6" width="0.6" height="5.0" fill="#8f7fb0" stroke="#2a2622" stroke-width="0.03" /><!-- Lavendel und Kräuter am Plattenweg, Ostseite -->
+<rect x="19.2" y="31.05" width="1.7" height="0.5" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Holzbank an der Hauswand, östlich der Haustür -->
 <circle cx="1.6" cy="32" r="0.6" fill="#c98a8f" stroke="#2a2622" stroke-width="0.12"/><!-- Rosen im Vorgarten -->
 <circle cx="3.6" cy="32" r="0.6" fill="#c98a8f" stroke="#2a2622" stroke-width="0.12"/><!-- Rosen im Vorgarten -->
 <circle cx="5.6" cy="32" r="0.6" fill="#c98a8f" stroke="#2a2622" stroke-width="0.12"/><!-- Rosen im Vorgarten -->
@@ -50,14 +50,14 @@
 <circle cx="15.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="16.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="21.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
-<circle cx="5" cy="35" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Magnolie im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf) -->
+<circle cx="5" cy="35" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Magnolie im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer -->
 <circle cx="5" cy="48" r="2.8" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Apfelbaum am Wasser, auf dem Ufer jenseits des Weges -->
-<rect x="0.3" y="52.6" width="33.9" height="0.9" fill="#c9a8c9" stroke="#2a2622" stroke-width="0.0" fill-opacity="0.7"/><!-- Wildblumenstreifen an der Ufermauer, ungemäht (Entwurf) -->
+<rect x="0.3" y="52.6" width="33.9" height="0.9" fill="#c9a8c9" stroke="#2a2622" stroke-width="0.0" fill-opacity="0.7"/><!-- Wildblumenstreifen an der Ufermauer, ungemäht -->
 <rect x="24" y="51.2" width="2.2" height="0.6" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.15" /><!-- Holzbank am Wasser, Blick auf den Mühlkanal -->
-<circle cx="27.4" cy="51.5" r="0.7" fill="#d9c48f" stroke="#2a2622" stroke-width="0.12"/><!-- Feuerplatz an der Bank: Steinkreis aus Kalkstein, Ø 1,4 m, für den Feuerkorb (Entwurf) -->
-<rect x="17.3" y="53.4" width="1.2" height="2.4" fill="#a8845a" stroke="#2a2622" stroke-width="0.06" /><!-- Kleiner Holzsteg über die Ufermauer ins Wasser, 1,2 x 2,4 m, mit zwei Stufen über die Mauer (Entwurf) -->
-<rect x="9.5" y="17" width="7.5" height="6.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.55"/><!-- Terrasse hinter dem Haus, neben dem Esszimmer, Holzdeck, 7,5 x 6,5 m (Entwurf) -->
-<rect x="14.1" y="18.9" width="1.0" height="2.4" fill="#a8845a" stroke="#2a2622" stroke-width="0.05" /><!-- Esstisch, Eiche, 2,4 x 1,0 m, unter der Markise (Entwurf) -->
+<circle cx="27.4" cy="51.5" r="0.7" fill="#d9c48f" stroke="#2a2622" stroke-width="0.12"/><!-- Feuerplatz an der Bank: Steinkreis aus Kalkstein, Ø 1,4 m, für den Feuerkorb -->
+<rect x="17.3" y="53.4" width="1.2" height="2.4" fill="#a8845a" stroke="#2a2622" stroke-width="0.06" /><!-- Kleiner Holzsteg über die Ufermauer ins Wasser, 1,2 x 2,4 m, mit zwei Stufen über die Mauer -->
+<rect x="9.5" y="17" width="7.5" height="6.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.55"/><!-- Terrasse hinter dem Haus, neben dem Esszimmer, Holzdeck, 7,5 x 6,5 m -->
+<rect x="14.1" y="18.9" width="1.0" height="2.4" fill="#a8845a" stroke="#2a2622" stroke-width="0.05" /><!-- Esstisch, Eiche, 2,4 x 1,0 m, unter der Markise -->
 <rect x="13.55" y="19.0" width="0.45" height="0.45" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.03" /><!-- Stuhl am Esstisch -->
 <rect x="15.2" y="19.0" width="0.45" height="0.45" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.03" /><!-- Stuhl am Esstisch -->
 <rect x="13.55" y="19.9" width="0.45" height="0.45" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.03" /><!-- Stuhl am Esstisch -->
@@ -66,34 +66,34 @@
 <rect x="15.2" y="20.8" width="0.45" height="0.45" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.03" /><!-- Stuhl am Esstisch -->
 <rect x="14.375" y="18.4" width="0.45" height="0.45" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.03" /><!-- Stuhl am Kopfende Nord -->
 <rect x="14.375" y="21.35" width="0.45" height="0.45" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.03" /><!-- Stuhl am Kopfende Süd -->
-<rect x="14.0" y="18.5" width="3.0" height="4.5" fill="none" stroke="#2a2622" stroke-width="0.06" stroke-dasharray="0.3 0.2"/><!-- Markise an der Westwand des Anbaus, 4,5 m breit, 3,0 m Ausfall (Entwurf) -->
-<rect x="9.7" y="20.6" width="2.3" height="0.9" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Lounge-Ecke: Gartensofa, Längsseite (Entwurf) -->
-<rect x="9.7" y="21.5" width="0.9" height="1.8" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Lounge-Ecke: Gartensofa, Eckteil an der Hauswand (Entwurf) -->
-<rect x="11.0" y="22.0" width="1.0" height="0.7" fill="#a8845a" stroke="#2a2622" stroke-width="0.04" /><!-- Lounge-Tisch (Entwurf) -->
-<rect x="9.7" y="17.3" width="1.9" height="0.7" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl (Entwurf) -->
-<rect x="9.7" y="18.3" width="1.9" height="0.7" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl (Entwurf) -->
-<rect x="12.4" y="22.9" width="1.47" height="0.6" fill="#d9c48f" stroke="#2a2622" stroke-width="0.06" /><!-- Gemauerter Holzkohlegrill aus Backstein mit Schornstein, 1,47 x 0,6 m, 2,38 m hoch, Grillfläche 63 x 53 cm, von Simon selbst gemauert (Entwurf) -->
+<rect x="14.0" y="18.5" width="3.0" height="4.5" fill="none" stroke="#2a2622" stroke-width="0.06" stroke-dasharray="0.3 0.2"/><!-- Markise an der Westwand des Anbaus, 4,5 m breit, 3,0 m Ausfall -->
+<rect x="9.7" y="20.6" width="2.3" height="0.9" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Lounge-Ecke: Gartensofa, Längsseite -->
+<rect x="9.7" y="21.5" width="0.9" height="1.8" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Lounge-Ecke: Gartensofa, Eckteil an der Hauswand -->
+<rect x="11.0" y="22.0" width="1.0" height="0.7" fill="#a8845a" stroke="#2a2622" stroke-width="0.04" /><!-- Lounge-Tisch -->
+<rect x="9.7" y="17.3" width="1.9" height="0.7" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl -->
+<rect x="9.7" y="18.3" width="1.9" height="0.7" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl -->
+<rect x="12.4" y="22.9" width="1.47" height="0.6" fill="#d9c48f" stroke="#2a2622" stroke-width="0.06" /><!-- Gemauerter Holzkohlegrill aus Backstein mit Schornstein, 1,47 x 0,6 m, 2,38 m hoch, Grillfläche 63 x 53 cm, von Simon selbst gemauert -->
 <rect x="9.6" y="17.1" width="0.3" height="0.3" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.04" /><!-- Sonos-Außenlautsprecher links an einem Pfosten -->
 <rect x="16.6" y="22.6" width="0.3" height="0.3" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.04" /><!-- Sonos-Außenlautsprecher rechts an der Wand des Esszimmers -->
-<circle cx="6" cy="12" r="2.0" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.08"/><!-- Feuerplatz, Kies, Ø 4 m (Entwurf) -->
-<circle cx="6" cy="12" r="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.05"/><!-- Feuerschale HARRI 80, rustikal, mit Schwenkgrill VILLE 80 darüber (Entwurf) -->
+<circle cx="6" cy="12" r="2.0" fill="#ddd3bd" stroke="#2a2622" stroke-width="0.08"/><!-- Feuerplatz, Kies, Ø 4 m -->
+<circle cx="6" cy="12" r="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.05"/><!-- Feuerschale HARRI 80, rustikal, mit Schwenkgrill VILLE 80 darüber -->
 <circle cx="7.255736835487436" cy="12.725" r="0.25" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04"/><!-- Baumstammhocker am Feuer, sechs Stück -->
 <circle cx="6.0" cy="13.45" r="0.25" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04"/><!-- Baumstammhocker am Feuer, sechs Stück -->
 <circle cx="4.744263164512564" cy="12.725" r="0.25" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04"/><!-- Baumstammhocker am Feuer, sechs Stück -->
 <circle cx="4.744263164512564" cy="11.275" r="0.25" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04"/><!-- Baumstammhocker am Feuer, sechs Stück -->
 <circle cx="6.0" cy="10.55" r="0.25" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04"/><!-- Baumstammhocker am Feuer, sechs Stück -->
 <circle cx="7.255736835487435" cy="11.274999999999999" r="0.25" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04"/><!-- Baumstammhocker am Feuer, sechs Stück -->
-<rect x="0.3" y="0.2" width="22.4" height="1.0" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" /><!-- Hecke an der Nordgrenze, Hainbuche, Sichtschutz zu den Gärten am Fenchelweg (Entwurf) -->
-<circle cx="4" cy="5" r="2.4" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Walnussbaum im hinteren Garten (Entwurf) -->
-<line x1="4.6" y1="5.4" x2="8.2" y2="5.4" stroke="#2a2622" stroke-width="0.12"/><!-- Hängematte zwischen Walnuss und Pfosten, 3,6 m (Entwurf) -->
-<circle cx="8.3" cy="5.4" r="0.12" fill="#a8845a" stroke="#2a2622" stroke-width="0.04"/><!-- Holzpfosten für die Hängematte (Entwurf) -->
-<rect x="33.55" y="10.6" width="0.85" height="1.0" fill="#a8845a" stroke="#2a2622" stroke-width="0.04" /><!-- Komposter aus Holz, unauffällig hinter dem Gartenschuppen (Entwurf) -->
-<rect x="0.5" y="18" width="9" height="4" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.6"/><!-- Staudenbeet mit Lavendel und Rittersporn (Entwurf) -->
+<rect x="0.3" y="0.2" width="22.4" height="1.0" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" /><!-- Hecke an der Nordgrenze, Hainbuche, Sichtschutz zu den Gärten am Fenchelweg -->
+<circle cx="4" cy="5" r="2.4" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Walnussbaum im hinteren Garten -->
+<line x1="4.6" y1="5.4" x2="8.2" y2="5.4" stroke="#2a2622" stroke-width="0.12"/><!-- Hängematte zwischen Walnuss und Pfosten, 3,6 m -->
+<circle cx="8.3" cy="5.4" r="0.12" fill="#a8845a" stroke="#2a2622" stroke-width="0.04"/><!-- Holzpfosten für die Hängematte -->
+<rect x="33.55" y="10.6" width="0.85" height="1.0" fill="#a8845a" stroke="#2a2622" stroke-width="0.04" /><!-- Komposter aus Holz, unauffällig hinter dem Gartenschuppen -->
+<rect x="0.5" y="18" width="9" height="4" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.6"/><!-- Staudenbeet mit Lavendel und Rittersporn -->
 <text x="13.2" y="15.9" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle" font-style="italic">Terrasse</text>
 <text x="19.5" y="21" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle">Esszimmer</text>
 <text x="6" y="15.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle" font-style="italic">Feuerplatz</text>
 <text x="28.7" y="11.2" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle" font-style="italic">Kiesplatz</text>
-<text x="17.25" y="64.5" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mönchsufer 54 · Garten und Ufer (Entwurf)</text>
+<text x="17.25" y="64.5" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mönchsufer 54 · Garten und Ufer</text>
 <text x="17.25" y="66.3" font-family="Georgia, serif" font-size="0.8" fill="#5a584f" text-anchor="middle" font-style="italic">der Uferweg bleibt öffentlich</text>
 <rect x="28.5" y="68" width="5" height="0.25" fill="#2a2622"/>
 <text x="31.0" y="67.6" font-family="Georgia, serif" font-size="0.7" fill="#1a1a1a" text-anchor="middle">5 m</text>

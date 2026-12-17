@@ -15,7 +15,7 @@
 | **Name** | Simon Bartel |
 | **Geburtsdatum** | 6. Januar 1999 · 27 Jahre |
 | **Körpergröße** | 1,73 m |
-| **Wohnort** | Mönchsufer 54, Klosterbrunn |
+| **Wohnort** | Mönchsufer 54, Klosterbrunn ([[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]]) |
 | **Beruf und Arbeitgeber** | Notfallsanitäter in der Hausarztpraxis Dr. Valérie Côté im Medizinischen Versorgungszentrum, Kirchacker |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache · Malteser Rettungsdienst, ehrenamtlich auf dem RTW · Freie evangelische Gemeinde, Band · Automobilclub Salzpass, Firglen Racing |
