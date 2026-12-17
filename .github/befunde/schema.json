@@ -1,0 +1,25 @@
+{
+ "beschreibung": "Gemeinsame Befundform der drei Prüfungen (Claude, ChatGPT, Perplexity). Jede Prüfung darf ihre Befunde in dieser Form ablegen; gemeinsam.py liest sie und baut daraus einen Tagesbericht.",
+ "felder": {
+  "herkunft": {"typ": "text", "werte": ["Claude", "ChatGPT", "Perplexity"], "pflicht": true,
+               "hinweis": "Welche Prüfung den Befund meldet"},
+  "pruefung": {"typ": "text", "pflicht": true,
+               "hinweis": "Name der Prüfung, z. B. 'wikilink_target' oder 'Zähler im Namensregister weicht ab'"},
+  "dokument": {"typ": "text", "pflicht": false,
+               "hinweis": "Pfad im Vault, relativ und mit Schrägstrichen, z. B. '10 Welten/Firbrook/Bände/Terminregister.md'; leer, wenn die Quelle keinen Pfad nennt"},
+  "zeile": {"typ": "zahl oder null", "pflicht": false, "hinweis": "Zeilennummer, wenn bekannt"},
+  "text": {"typ": "text", "pflicht": true, "hinweis": "Der Befund im Wortlaut der Quelle, ein bis drei Sätze"},
+  "status": {"typ": "text", "pflicht": false, "werte": ["offen", "candidate", "bestaetigt", "verworfen"],
+             "hinweis": "Bewertung der Quelle; 'offen' wenn sie keine nennt"}
+ },
+ "vergleich": {
+  "regel": "Zwei Befunde gehören zusammen, wenn ihre Wortmengen (klein geschrieben, ohne Akzente, ohne Füllwörter) sich in mindestens vier Wörtern überschneiden und die Schnittmenge mindestens die Hälfte der Vereinigung ausmacht (Jaccard >= 0,5).",
+  "querlage": "Ein Cluster mit Befunden aus mehr als einer Herkunft.",
+  "statuskonflikt": "Ein Cluster, in dem die Quellen verschiedene status-Werte nennen."
+ },
+ "dateien": {
+  ".github/befunde/stand/latest.json": "Letzter Stand aller Befunde und Cluster, maschinenlesbar",
+  ".github/befunde/stand/JJJJ-MM-TT.json": "Derselbe Stand für diesen Tag",
+  "00 Inbox/Befundbericht JJJJ-MM-TT.md": "Der Tagesbericht für Menschen"
+ }
+}

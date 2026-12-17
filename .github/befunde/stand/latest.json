@@ -1,0 +1,4778 @@
+{
+ "datum": "2026-12-17",
+ "befunde": [
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: von Eporedor · art: nach · register: 5 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: MacQuarrie · art: nach · register: 4 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Talbot · art: vor · register: 2 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Senga · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Seonag · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Rodina · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ealasaid · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Orla · art: vor · register: 3 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Muirne · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Olwen · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gwyneth · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bethan · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Angharad · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Marceline · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ségolène · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Treasa · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bláthnaid · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gráinne · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Aisling · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Méabh · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ríona · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Una · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Konstantin · art: vor · register: 0 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Godfrey · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Alasdair · art: vor · register: 3 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ruaridh · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Fergus · art: vor · register: 3 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Innes · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lennox · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Aonghus · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cináed · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Emlyn · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Alwyn · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Arwel · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ieuan · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Brychan · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cadel · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cadoc · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cynwrig · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Derwen · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Elisud · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cynbel · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Aneurin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Taliesin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Iolyn · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Anatole · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Firmin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Honoré · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Isidore · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lazare · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Marcellin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Claude · art: vor · register: 0 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gervais · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Josselin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Théophile · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Turlough · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Breandán · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Fearghal · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Senan · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mael · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Torin · art: vor · register: 3 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Alpin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bedran · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ceallach · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Domhnall · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Drystan · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Maeron · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Morcant · art: vor · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ultan · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Donncha · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Eanna · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gwrhyd · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Houde · art: nach · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Wallace · art: nach · register: 3 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Guillot · art: nach · register: 2 · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Detlefsen · art: nach · register: 3 · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lombardi · art: nach · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Demir · art: nach · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Kılıç · art: nach · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ategnata · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Banna · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cintugnata · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Dagovassa · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Eponina · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Matugena · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Onomaris · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Segomara · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Segolitana · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Vindogenia · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Vindovera · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Andegnata · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Biraca · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cammia · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Divixta · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ebureta · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mallisa · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Nertomara · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Rigana · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Andecamulos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ateporix · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bellovesos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cintugnatos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Dubnotalos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Senoviros · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Togirix · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Vindoros · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ambigatos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Atepomaros · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bituitos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Brogimaros · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Catuvolcos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Carantos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Excingos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cingetorix · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Iantumaros · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ollovicos · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ingunn · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Sigríð · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Eyvind · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Steinar · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Önund · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Anquetil · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ascelin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bérenger · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Enguerrand · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Guérin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ingelram · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Osmond · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Rainald · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ranulf · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Richier · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Turstin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Malet · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Basset · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Crespin · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mauduit · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Paynel · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Peverel · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Picot · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lovel · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Marmion · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Pantulf · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ketilsson · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Hrafnsson · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ulfsson · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bjarnason · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Sveinsson · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: der Jüngere · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Zähler im Namensregister weicht ab",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Breitschulter · art: vor · register: 1 · gezaehlt: 0",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Geschäftsführerin · art: vor · gezaehlt: 3",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Chris · art: vor · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Leitung · art: vor · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Sveinsson · art: nach · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Talbot · art: nach · gezaehlt: 2",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Christian · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Dirk · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Rainer · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Melitta · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Karsten · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Kurt · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gerd · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Tim · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Misty · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Frank · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Axel · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Matt · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Petersson · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Al · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gerold · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Werner · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Armin · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Sergej · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Jeff · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Käsermeisterin · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gasthäuser · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Nachfolger · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mehmet · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Pächter · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Geschäftsführer · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Försterin · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bildhauer · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Säumerin · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Steinmetz · art: vor · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lahner · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ulfsson · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Steifen · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ohse · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Opel · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Janisch · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Tator · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Zin · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: T. Stollen · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Zufall · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mann · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bier · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: C. Hose · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Nehr · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Buktu · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Toe · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Krismes · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Tin · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Reich · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Rine · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Silie · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Schweiß · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Tisch · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: G. Sund · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: B. Rötchen · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lüse · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Findus · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Krapp · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: N. Gelium · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mnese · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mauer · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Arm · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: S. Horn · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Tus · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gerung · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Steiner · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Grube · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: G. Fahr · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Olaus · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gips · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Peverel · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Eckel · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Fährlich · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Trainer · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gwenaëlle McCarthy · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Seonaid Whitaker · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Jenna Maddox · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Caryl Patterson · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Fiona Landry · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ewan Kincaid · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ali Demir · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Asaf Kılıç · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Hélène Dupuis · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Islay Sonntag · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Aodhán Clément · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Wiebke Hansen-Feddersen · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Nicolas Garnier · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Gwrhyd · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Paynel · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Mauduit · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Lovel · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Hrafnsson · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Pantulf · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: der Jüngere · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Marmion · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ríona · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Cináed · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Breitschulter · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Malet · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Picot · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Ketilsson · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Giffard · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Basset · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Bjarnason · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "vergebener Name ohne Registereintrag",
+   "dokument": "",
+   "zeile": null,
+   "text": "name: Crespin · art: nach · gezaehlt: 1",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: · Die erste Wehranlage: Vindoros macht aus dem alten Fluchtplatz mit Wall auf der Kuppe einen Sitz mit Palisade und Torbau, von dem aus er d… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: · Die Halle aus Stein: Nach dem Erbstreit an der Andekamsbrücke behält Toutorix den Zoll und baut die erste Halle aus Stein auf der Kuppe.… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf … · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 857 und 1049: Nach dem Tod des Dumnorix in der Schlucht zieht Litaviccos in die Halle; 1049 fällt sie an die Normannen.… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - um 1060: Tancrède le Roux verlässt die alte Halle und zieht in den Turm im Tal; die Kuppe bleibt fast hundert Jahre leer.… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Kapelle.… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Erhalten sind der romanische Sockel des Bergfrieds bis 14 m, die innere Ringmauer und der Palas als Kern von Wohnturm 1; die Kapelle dieser … · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - um 1290–1320 · Das Haus des Eporedorix: Fürst Nertomaros lässt den Bergfried in warmgelbem Sandstein aufstocken und nach dem Landfrieden d… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Die großen Rittergeschlechter müssen nun einen Teil des Jahres auf der Burg wohnen, unter den Augen des Fürsten.… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg im Winter 1315 gegen Angus und die Säumer, ohne dass Blut auf den Mauern fli… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1420–1470 · Rhiannon: Baumeister Glyn, Sohn eines Steinmetzen aus dem Kessel, legt für sie den Zwinger mit Rondellen und Schalentürmen geg… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Die Wohntürme werden mit Fachwerk und Erkern aufgestockt, die Gänge gebaut, im Zwinger Kapelle, Festsaal und Burgvogtei, in der Vorburg Sche… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freikauf der Stadt und schreibt … · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1927 · Stiftung und Museum: Kastellan Gordon MacQuarrie bringt die Familie dazu, die Stiftung der Burgherren zu gründen, und richtet das M… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - Heute: Burgherr ist Alwyn von Eporedor (1962), Vorsitzender der Stiftung, der in der längsten Nacht das Sonnenfeuer entzündet; an Silveste… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Ihre Tochter Bethan (1992) soll die Burg einmal übernehmen und lebt wieder in der Burgvogtei; ihr Sohn Ieuan (1996) lebt in der Stadt.… · baende: Bauwerksbuch_Burg, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Mai 1248 · Grundstein: Am Tag der Übertragung des heiligen Nikolaus legen Bischof Camulogenos und Iantumara den Grundstein; Baumeister Vepot… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zeichen in jede Säule.… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - um 1290 · Die ersten Fenster: Uxela, Tochter eines Glasers, malt die ersten Chorfenster und führt danach vierzig Jahre lang die Glaswerkst… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1336 · Der Chor: Bischof Cormac weiht Chor, Umgang und Kapellenkranz; über dem Grab der Iantumara in der Krypta brennen hundert Kerzen.… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Für die Maria am Mittelpfosten soll eine junge Mutter aus der Unterstadt Modell gestanden haben; im Tal heißt die Figur „die Maria aus der U… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1420–1462 · Langhaus und Querhaus: Dombaumeister Maredudd vollendet sie mit dem Geld der Fürstin Rhiannon; 1470 kommt ihr Grabmal ins Lang… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1517 · Der Brand: In der Christnacht brennt der Dachstuhl über dem Langhaus; Glöckner Huw läutet Sturm, bis alle draußen sind.… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1520 · Das neue Geläut: Glockengießer Madoc gießt im Hof hinter dem Chor aus dem geschmolzenen Erz das neue Geläut, darunter die Nikolausg… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1618–1626 · Die Kuppel: Baumeister Lorcan ersetzt die gerissene Vierung durch Kuppel, Tambour und Strebetürme und gibt der Westwand ihre g… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1715–1748 · Barock: Bischof Aled lässt Mittelschiff, Querhaus, Vierung und Chor barock ausstatten; Meister der Stuckateure und Vergolder i… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: An der Stirnwand zwischen den Türen steht das Standbild der Isla, 1923 zur Gründung gegossen: Bronze, lebensgroß, auf einem Sockel aus honig… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Sie ist als junge Lehrerin dargestellt, in schlichtem Kleid mit Schultertuch, in der Linken ein aufgeschlagenes Buch, an der Rechten ein Mäd… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Bruder Ithel, der Bibliothekar, ist in dieser Nacht bei den Büchern geblieben; er rettet sie aus den Trümmern, unter ihnen die Chronik des M… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Aus dieser Zeit stammen Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus; der Torbau ist der älteste Bau.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - um 1230 · Das Refektorium: Abt Serlo baut es im neuen, hohen Stil, frühgotisch, als ersten Bau dieser Art im Tal.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische Bruder, der im Kloster etwas zu sagen hat.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Baumeister ist Meister Barthélemy, der mit den Mönchen aus dem Westen kommt und bis zu seinem Tod bleibt; er liegt im Kreuzgang begraben.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: - 1817 · Die Klosterstube: Abt Declan gibt jeden Mittag Suppe und Brot aus, für jeden, der kommt.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Aufbau. Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete, Kapitel 3 die Verbindungen quer durch das Dorf, Kapitel 4 die nach außen… · baende: Oertliches_Netz_Candlewick, Oertliches_Netz_Glenhaven, Oertliches_Netz_Neelville",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, Krankenhaus und die Ämter, soweit sie nicht in der Sprechstunde erledigt … · baende: Ortsband_Glenhaven, Ortsband_Neelville",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Sie rückt grundsätzlich allein aus; braucht sie mehr Kräfte, mehr Material oder ein Sonderfahrzeug, alarmiert die Leitstelle die Stadt mit (… · baende: Ortsband_Glenhaven, Ortsband_Neelville",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: An Spieltagen kehrt sich das um: Am Abend kommen Tausende, und die Arena braucht jede helfende Hand aus der Unterstadt.… · baende: Themenband_Wirtschaft_und_Handel, Viertelband_Nord",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: --- Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadtbuch; hier steht, was sie an dieser Stelle gebaut hat.… · baende: Viertelband_Altstadt, Viertelband_Gartenfeld, Viertelband_Nord, Viertelband_Nordwest, Viertelband_Ost, Viertelband_West",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "derselbe Satz in mehreren Bänden",
+   "dokument": "",
+   "zeile": null,
+   "text": "satz: Was fehlt, und wohin man dafür geht. - Einkaufen: der Wocheneinkauf im Wiekmarkt in der Fischerwiek, dem einzigen Supermarkt der Stadt, mit … · baende: Viertelband_Nord, Viertelband_Ost",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Notizen, die sich nur in der Schreibweise unterscheiden",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook, Fir Brook",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Notizen, die sich nur in der Schreibweise unterscheiden",
+   "dokument": "",
+   "zeile": null,
+   "text": "Das Hochwasser (1372), Das Hochwasser (1927)",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "Notizen, die sich nur in der Schreibweise unterscheiden",
+   "dokument": "",
+   "zeile": null,
+   "text": "Der Lawinenwinter (1951), Der Lawinenwinter (1999)",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: welt · anzahl: 1 · notizen: Firbrook",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: gebirge · anzahl: 1 · notizen: Silverpeaks",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: arbeitsdokument · anzahl: 1 · notizen: Arbeitsdokumente/Gestaltungskatalog",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: wuerfeltabelle · anzahl: 1 · notizen: Erzählen/Würfeltabellen/Neue Würfeltabelle",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: zeitleiste · anzahl: 1 · notizen: Zeitleiste Star Wars",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: welt · anzahl: 1 · notizen: Star Wars",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: plotstrang · anzahl: 1 · notizen: Handlung/Suche nach dem Holocron",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "typ: lore · anzahl: 1 · notizen: Lore/Regel der Zwei",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Nummer bei mehreren Notizen: nummer: ST-37 · notizen: Polizeiinspektion, Polizeiinspektion (Unterstadt) ← *Organisationen tragen die Gebäudenummer ihres Hauses; mehrere Organisationen in einem Haus führen dieselbe Nummer: **ST-37** Polizeiinspektion, **ST-27** Agatha-MacCorquodale-Schulen, **ST-30** Abtei St. Johannes und Isla-Hochschule (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Nummer bei mehreren Notizen: nummer: ST-27 · notizen: Agatha-MacCorquodale-Schulen, Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek) ← *Organisationen tragen die Gebäudenummer ihres Hauses; mehrere Organisationen in einem Haus führen dieselbe Nummer: **ST-37** Polizeiinspektion, **ST-27** Agatha-MacCorquodale-Schulen, **ST-30** Abtei St. Johannes und Isla-Hochschule (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Nummer bei mehreren Notizen: nummer: ST-30 · notizen: Isla-Hochschule, Abtei St. Johannes, Kloster (Klosterbrunn) ← *Organisationen tragen die Gebäudenummer ihres Hauses; mehrere Organisationen in einem Haus führen dieselbe Nummer: **ST-37** Polizeiinspektion, **ST-27** Agatha-MacCorquodale-Schulen, **ST-30** Abtei St. Johannes und Isla-Hochschule (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Alias zugleich Name oder Alias einer anderen Notiz: alias: feuerwehr · notizen: Freiwillige Feuerwehr der Stadt, 50 Wissen/Feuerwehr/Feuerwehr ← *A-Dienst der Feuerwehr ohne Vertretung auf dem Papier (24.11.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Zähler im Namensregister weicht ab: name: Ronja · art: vor · register: 1 · gezaehlt: 2 ← *Ronja Albrecht, Studienfreundin von Maëlle Thibodeau, lebt außerhalb des Tals: Ronja (vor) und Albrecht (nach) zählen sie nicht mit und stehen je auf (1) (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Zähler im Namensregister weicht ab: name: Madoc · art: vor · register: 1 · gezaehlt: 0 ← *Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Zähler im Namensregister weicht ab: name: Albrecht · art: nach · register: 1 · gezaehlt: 2 ← *Ronja Albrecht, Studienfreundin von Maëlle Thibodeau, lebt außerhalb des Tals: Ronja (vor) und Albrecht (nach) zählen sie nicht mit und stehen je auf (1) (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · vergebener Name ohne Registereintrag: name: Glockengießer · art: vor · gezaehlt: 1 ← *Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · vergebener Name ohne Registereintrag: name: Madoc · art: nach · gezaehlt: 1 ← *Namensregister: Scherznamen (Abschnitt 8), Beinamen, alte Familiennamen (Abschnitt 7) und Berufe vor Namen („Glockengießer Madoc“) (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Name über der Obergrenze: name: Thibodeau · gezaehlt: 7 ← *Thibodeau (nach): sieben Vergaben, davon vier in der Familie von Maëlle Thibodeau (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Name über der Obergrenze: name: Bartel · gezaehlt: 6 ← *Isabel Bartel und Isabelle Bertrand, ähnliche Vornamen im selben Teilgebiet (Am Aubry-Ring: Versorgungszentrum und Pflegeheim) (13.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Name über der Obergrenze: name: MacPherson · gezaehlt: 6 ← *MacPherson (nach): sechs Vergaben, alle in der Familie des MacPherson-Hofs (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Fuhrparkdokument: stufe: Rückfrage · fahrzeug: 1/44-1 · befund: nur 2 Atemschutzgeräte genannt, Mindestbeladung LF 10: 4 (weitere im Geräteraum?) · dokument: Fuhrparkdokument_Feuerwehr ← *LF 10 (1/44-1) mit zwei Pressluftatmern in der Kabine (03.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Fuhrparkdokument: stufe: Rückfrage · fahrzeug: 1/46-1 · befund: Besatzung 1/5, Normtyp HLF 20 sieht 1/8 vor (bewusst? dann Ausnahmenregister) · dokument: Fuhrparkdokument_Feuerwehr ← ***HLF 20 (1/46-1) mit Staffelkabine, Besatzung 1/5 – GEKLÄRT, GEWOLLT** (**03.12.2026**)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · Fuhrparkdokument: stufe: Hinweis · fahrzeug: „Christoph Silverpeak“ · befund: in der Übersicht, aber ohne eigenen Abschnitt · dokument: Fuhrparkdokument_Rettungsdienst ← ***RTH „Christoph Silverpeak“ ohne Kennung n/nn-n** (07.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Am liebsten steht sie in der Käserei, aber wie alle auf dem Hof packt sie an, wo es gerade fehlt.… · baende: Vollprofil_Cilian_MacPherson, Vollprofil_Rhiannon_MacPherson ← *Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Großvater: Peadar MacPherson (86). Alisons Vater; hat den Hof an Alison und Dónal übergeben und lebt mit seiner Frau in Wohnhaus 2.… · baende: Vollprofil_Cilian_MacPherson, Vollprofil_Rhiannon_MacPherson ← *Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Großmutter: Nuala MacPherson (84). Alisons Mutter; spinnt die Wolle der Schafe, strickt daraus, was die Familie im Winter trägt, und ist in … · baende: Vollprofil_Cilian_MacPherson, Vollprofil_Rhiannon_MacPherson ← *Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Die Familie heute. Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch.… · baende: Vollprofil_Cilian_MacPherson, Vollprofil_Rhiannon_MacPherson ← *Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Claude",
+   "pruefung": "seltener typ-Wert",
+   "dokument": "",
+   "zeile": null,
+   "text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Zum Markt. Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch dar… · baende: Vollprofil_Cilian_MacPherson, Vollprofil_Rhiannon_MacPherson ← *Derselbe Satz in mehreren Bänden: gleiche Sätze zu Familie und Hof (Großeltern, Mutter in der Käserei, gemeinsames Mittagessen, Markt) in den Vollprofilen der Geschwister Rhiannon und Cilian MacPherson (16.12.2026)*",
+   "status": "offen"
+  },
+  {
+   "herkunft": "ChatGPT",
+   "pruefung": "wikilink_target",
+   "dokument": "10 Welten/Firbrook/Bände/Fachleitfaden_Feuerwehr_Firbrook.md",
+   "zeile": 22,
+   "text": "Fachleitfaden_Feuerwehr",
+   "status": "candidate"
+  },
+  {
+   "herkunft": "ChatGPT",
+   "pruefung": "wikilink_target",
+   "dokument": "10 Welten/Firbrook/Bände/Fachleitfaden_Feuerwehr_Firbrook.md",
+   "zeile": 1034,
+   "text": "Mindestbeladung_Feuerwehrfahrzeuge",
+   "status": "candidate"
+  },
+  {
+   "herkunft": "Perplexity",
+   "pruefung": "tabelle_zeile_abweichend",
+   "dokument": "10 Welten/Firbrook/Bände/Terminregister.md",
+   "zeile": 343,
+   "text": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
+   "status": "offen"
+  },
+  {
+   "herkunft": "Perplexity",
+   "pruefung": "zahl_nicht_belegt",
+   "dokument": "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hofweg.md",
+   "zeile": null,
+   "text": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
+   "status": "offen"
+  }
+ ],
+ "gruppen": [
+  {
+   "herkuenfte": [
+    "ChatGPT"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "ChatGPT · wikilink_target · Fachleitfaden_Feuerwehr"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "ChatGPT"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "ChatGPT · wikilink_target · Mindestbeladung_Feuerwehrfahrzeuge"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: von Eporedor · art: nach · register: 5 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: MacQuarrie · art: nach · register: 4 · gezaehlt: 2",
+    "Claude · Zähler im Namensregister weicht ab · name: Talbot · art: vor · register: 2 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Senga · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Kılıç · art: nach · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Talbot · art: nach · gezaehlt: 2"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Seonag · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Rodina · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ealasaid · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Orla · art: vor · register: 3 · gezaehlt: 2"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Muirne · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Olwen · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Gwyneth · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Bethan · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Angharad · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Marceline · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ségolène · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Treasa · art: vor · register: 2 · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Bláthnaid · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Gráinne · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Aisling · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Méabh · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Ríona · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Una · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Konstantin · art: vor · register: 0 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Godfrey · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Ríona · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Alasdair · art: vor · register: 3 · gezaehlt: 2",
+    "Claude · Zähler im Namensregister weicht ab · name: Ruaridh · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Fergus · art: vor · register: 3 · gezaehlt: 2",
+    "Claude · Zähler im Namensregister weicht ab · name: Innes · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Lennox · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Aonghus · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Cináed · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Emlyn · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Cináed · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Alwyn · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Arwel · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ieuan · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Brychan · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Cadel · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Cadoc · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Cynwrig · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Derwen · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Elisud · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Cynbel · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Aneurin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Taliesin · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Iolyn · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Anatole · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Firmin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Honoré · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Isidore · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Lazare · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Marcellin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Claude · art: vor · register: 0 · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Gervais · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Josselin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Théophile · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Turlough · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Breandán · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Fearghal · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Senan · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Mael · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Torin · art: vor · register: 3 · gezaehlt: 2",
+    "Claude · Zähler im Namensregister weicht ab · name: Alpin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Bedran · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ceallach · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Domhnall · art: vor · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Drystan · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Maeron · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Morcant · art: vor · register: 2 · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Ultan · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Donncha · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Eanna · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Gwrhyd · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Gwrhyd · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Houde · art: nach · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Wallace · art: nach · register: 3 · gezaehlt: 2",
+    "Claude · Zähler im Namensregister weicht ab · name: Guillot · art: nach · register: 2 · gezaehlt: 1",
+    "Claude · Zähler im Namensregister weicht ab · name: Detlefsen · art: nach · register: 3 · gezaehlt: 2"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Lombardi · art: nach · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Demir · art: nach · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ategnata · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Banna · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Cintugnata · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Dagovassa · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Eponina · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Matugena · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Onomaris · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Segomara · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Segolitana · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Vindogenia · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Vindovera · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Andegnata · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Biraca · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Cammia · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Divixta · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ebureta · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Mallisa · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Nertomara · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Rigana · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Andecamulos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ateporix · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Bellovesos · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Cintugnatos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Dubnotalos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Senoviros · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Togirix · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Vindoros · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ambigatos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Atepomaros · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Bituitos · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Brogimaros · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Catuvolcos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Carantos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Excingos · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Cingetorix · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Iantumaros · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ollovicos · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ingunn · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Sigríð · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Eyvind · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Steinar · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Önund · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Anquetil · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ascelin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Bérenger · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Enguerrand · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Guérin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ingelram · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Osmond · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Rainald · art: vor · register: 1 · gezaehlt: 0"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Ranulf · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Richier · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Turstin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Malet · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Malet · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Basset · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Crespin · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Mauduit · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Paynel · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Paynel · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Mauduit · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Basset · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Crespin · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Peverel · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Picot · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Lovel · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Marmion · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Peverel · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Lovel · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Marmion · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Picot · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Pantulf · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ketilsson · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Hrafnsson · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Ulfsson · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Ulfsson · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Hrafnsson · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Pantulf · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Ketilsson · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Zähler im Namensregister weicht ab · name: Bjarnason · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Sveinsson · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: der Jüngere · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · Zähler im Namensregister weicht ab · name: Breitschulter · art: vor · register: 1 · gezaehlt: 0",
+    "Claude · vergebener Name ohne Registereintrag · name: Sveinsson · art: nach · gezaehlt: 2",
+    "Claude · vergebener Name ohne Registereintrag · name: der Jüngere · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Breitschulter · art: nach · gezaehlt: 1",
+    "Claude · vergebener Name ohne Registereintrag · name: Bjarnason · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Geschäftsführerin · art: vor · gezaehlt: 3"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Chris · art: vor · gezaehlt: 2"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Leitung · art: vor · gezaehlt: 2"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Christian · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Dirk · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Rainer · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Melitta · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Karsten · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Kurt · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Gerd · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Tim · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Misty · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Frank · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Axel · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Matt · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Petersson · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Al · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Gerold · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Werner · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Armin · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Sergej · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Jeff · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Käsermeisterin · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Gasthäuser · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Nachfolger · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Mehmet · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Pächter · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Geschäftsführer · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Försterin · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Bildhauer · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Säumerin · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Steinmetz · art: vor · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Lahner · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Steifen · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Ohse · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Opel · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Janisch · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Tator · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Zin · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: T. Stollen · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Zufall · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Mann · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Bier · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: C. Hose · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Nehr · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Buktu · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Toe · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Krismes · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Tin · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Reich · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Rine · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Silie · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Schweiß · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Tisch · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: G. Sund · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: B. Rötchen · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Lüse · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Findus · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Krapp · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: N. Gelium · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Mnese · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Mauer · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Arm · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: S. Horn · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Tus · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Gerung · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Steiner · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Grube · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: G. Fahr · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Olaus · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Gips · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Eckel · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Fährlich · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Trainer · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Gwenaëlle McCarthy · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Seonaid Whitaker · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Jenna Maddox · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Caryl Patterson · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Fiona Landry · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Ewan Kincaid · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Ali Demir · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Asaf Kılıç · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Hélène Dupuis · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Islay Sonntag · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Aodhán Clément · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Wiebke Hansen-Feddersen · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Nicolas Garnier · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · vergebener Name ohne Registereintrag · name: Giffard · art: nach · gezaehlt: 1"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: · Die erste Wehranlage: Vindoros macht aus dem alten Fluchtplatz mit Wall auf der Kuppe einen Sitz mit Palisade u…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: · Die Halle aus Stein: Nach dem Erbstreit an der Andekamsbrücke behält Toutorix den Zoll und baut die erste Halle…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen;…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 857 und 1049: Nach dem Tod des Dumnorix in der Schlucht zieht Litaviccos in die Halle; 1049 fällt sie an die No…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - um 1060: Tancrède le Roux verlässt die alte Halle und zieht in den Turm im Tal; die Kuppe bleibt fast hundert J…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und K…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Erhalten sind der romanische Sockel des Bergfrieds bis 14 m, die innere Ringmauer und der Palas als Kern von Wohn…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - um 1290–1320 · Das Haus des Eporedorix: Fürst Nertomaros lässt den Bergfried in warmgelbem Sandstein aufstocken…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Die großen Rittergeschlechter müssen nun einen Teil des Jahres auf der Burg wohnen, unter den Augen des Fürsten.……"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1312–1316 · Der Säumerkrieg: Kastellan Turlough hält die Burg im Winter 1315 gegen Angus und die Säumer, ohne d…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1420–1470 · Rhiannon: Baumeister Glyn, Sohn eines Steinmetzen aus dem Kessel, legt für sie den Zwinger mit Rond…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Die Wohntürme werden mit Fachwerk und Erkern aufgestockt, die Gänge gebaut, im Zwinger Kapelle, Festsaal und Burg…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1632 · Der Freikauf: Kastellanin Olwen öffnet für Fürstin Elen die Schatzkammer, zählt das Silber für den Freik…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1927 · Stiftung und Museum: Kastellan Gordon MacQuarrie bringt die Familie dazu, die Stiftung der Burgherren zu…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - Heute: Burgherr ist Alwyn von Eporedor (1962), Vorsitzender der Stiftung, der in der längsten Nacht das Sonnenf…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Ihre Tochter Bethan (1992) soll die Burg einmal übernehmen und lebt wieder in der Burgvogtei; ihr Sohn Ieuan (199…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Mai 1248 · Grundstein: Am Tag der Übertragung des heiligen Nikolaus legen Bischof Camulogenos und Iantumara den G…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zei…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - um 1290 · Die ersten Fenster: Uxela, Tochter eines Glasers, malt die ersten Chorfenster und führt danach vierzi…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1336 · Der Chor: Bischof Cormac weiht Chor, Umgang und Kapellenkranz; über dem Grab der Iantumara in der Krypta…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Für die Maria am Mittelpfosten soll eine junge Mutter aus der Unterstadt Modell gestanden haben; im Tal heißt die…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1420–1462 · Langhaus und Querhaus: Dombaumeister Maredudd vollendet sie mit dem Geld der Fürstin Rhiannon; 1470…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1517 · Der Brand: In der Christnacht brennt der Dachstuhl über dem Langhaus; Glöckner Huw läutet Sturm, bis all…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1520 · Das neue Geläut: Glockengießer Madoc gießt im Hof hinter dem Chor aus dem geschmolzenen Erz das neue Gel…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1618–1626 · Die Kuppel: Baumeister Lorcan ersetzt die gerissene Vierung durch Kuppel, Tambour und Strebetürme u…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1715–1748 · Barock: Bischof Aled lässt Mittelschiff, Querhaus, Vierung und Chor barock ausstatten; Meister der…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, d…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: An der Stirnwand zwischen den Türen steht das Standbild der Isla, 1923 zur Gründung gegossen: Bronze, lebensgroß,…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Sie ist als junge Lehrerin dargestellt, in schlichtem Kleid mit Schultertuch, in der Linken ein aufgeschlagenes B…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Bruder Ithel, der Bibliothekar, ist in dieser Nacht bei den Büchern geblieben; er rettet sie aus den Trümmern, un…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Aus dieser Zeit stammen Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus; der Torbau ist der älteste…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - um 1230 · Das Refektorium: Abt Serlo baut es im neuen, hohen Stil, frühgotisch, als ersten Bau dieser Art im Ta…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische Bruder, der im Kloster etwas zu s…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Baumeister ist Meister Barthélemy, der mit den Mönchen aus dem Westen kommt und bis zu seinem Tod bleibt; er lieg…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, de…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: - 1817 · Die Klosterstube: Abt Declan gibt jeden Mittag Suppe und Brot aus, für jeden, der kommt.… · baende: Bauw…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Aufbau. Kapitel 2 führt die Verbindungen innerhalb der Teilgebiete, Kapitel 3 die Verbindungen quer durch das Dor…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Schule, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, Krankenhaus und die Ämter, soweit sie nicht in…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Sie rückt grundsätzlich allein aus; braucht sie mehr Kräfte, mehr Material oder ein Sonderfahrzeug, alarmiert die…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: An Spieltagen kehrt sich das um: Am Abend kommen Tausende, und die Arena braucht jede helfende Hand aus der Unter…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: --- Die Geschichte der ganzen Stadt steht im Geschichtsbuch und im Stadtbuch; hier steht, was sie an dieser Stell…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · derselbe Satz in mehreren Bänden · satz: Was fehlt, und wohin man dafür geht. - Einkaufen: der Wocheneinkauf im Wiekmarkt in der Fischerwiek, dem einzigen…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Notizen, die sich nur in der Schreibweise unterscheiden · Firbrook, Fir Brook"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Notizen, die sich nur in der Schreibweise unterscheiden · Das Hochwasser (1372), Das Hochwasser (1927)"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · Notizen, die sich nur in der Schreibweise unterscheiden · Der Lawinenwinter (1951), Der Lawinenwinter (1999)"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: welt · anzahl: 1 · notizen: Firbrook",
+    "Claude · seltener typ-Wert · typ: welt · anzahl: 1 · notizen: Star Wars"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: gebirge · anzahl: 1 · notizen: Silverpeaks"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: arbeitsdokument · anzahl: 1 · notizen: Arbeitsdokumente/Gestaltungskatalog"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: wuerfeltabelle · anzahl: 1 · notizen: Erzählen/Würfeltabellen/Neue Würfeltabelle"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: zeitleiste · anzahl: 1 · notizen: Zeitleiste Star Wars"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: plotstrang · anzahl: 1 · notizen: Handlung/Suche nach dem Holocron"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · typ: lore · anzahl: 1 · notizen: Lore/Regel der Zwei"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Nummer bei mehreren Notizen: nummer: ST-37 · notizen: Polizeiinspektion, Polizeiinspektion (Unterstadt) ← *O…",
+    "Claude · seltener typ-Wert · Firbrook · Nummer bei mehreren Notizen: nummer: ST-27 · notizen: Agatha-MacCorquodale-Schulen, Schulzentrum der Agatha-…",
+    "Claude · seltener typ-Wert · Firbrook · Nummer bei mehreren Notizen: nummer: ST-30 · notizen: Isla-Hochschule, Abtei St. Johannes, Kloster (Klosterb…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Alias zugleich Name oder Alias einer anderen Notiz: alias: feuerwehr · notizen: Freiwillige Feuerwehr der St…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Zähler im Namensregister weicht ab: name: Ronja · art: vor · register: 1 · gezaehlt: 2 ← *Ronja Albrecht, St…",
+    "Claude · seltener typ-Wert · Firbrook · Zähler im Namensregister weicht ab: name: Albrecht · art: nach · register: 1 · gezaehlt: 2 ← *Ronja Albrecht…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Zähler im Namensregister weicht ab: name: Madoc · art: vor · register: 1 · gezaehlt: 0 ← *Namensregister: Sc…",
+    "Claude · seltener typ-Wert · Firbrook · vergebener Name ohne Registereintrag: name: Glockengießer · art: vor · gezaehlt: 1 ← *Namensregister: Scherz…",
+    "Claude · seltener typ-Wert · Firbrook · vergebener Name ohne Registereintrag: name: Madoc · art: nach · gezaehlt: 1 ← *Namensregister: Scherznamen (…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Name über der Obergrenze: name: Thibodeau · gezaehlt: 7 ← *Thibodeau (nach): sieben Vergaben, davon vier in…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Name über der Obergrenze: name: Bartel · gezaehlt: 6 ← *Isabel Bartel und Isabelle Bertrand, ähnliche Vornam…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Name über der Obergrenze: name: MacPherson · gezaehlt: 6 ← *MacPherson (nach): sechs Vergaben, alle in der F…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Fuhrparkdokument: stufe: Rückfrage · fahrzeug: 1/44-1 · befund: nur 2 Atemschutzgeräte genannt, Mindestbelad…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Fuhrparkdokument: stufe: Rückfrage · fahrzeug: 1/46-1 · befund: Besatzung 1/5, Normtyp HLF 20 sieht 1/8 vor…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · Fuhrparkdokument: stufe: Hinweis · fahrzeug: „Christoph Silverpeak“ · befund: in der Übersicht, aber ohne ei…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · derselbe Satz in mehreren Bänden: satz: Am liebsten steht sie in der Käserei, aber wie alle auf dem Hof pack…",
+    "Claude · seltener typ-Wert · Firbrook · derselbe Satz in mehreren Bänden: satz: Großvater: Peadar MacPherson (86). Alisons Vater; hat den Hof an Ali…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · derselbe Satz in mehreren Bänden: satz: Großmutter: Nuala MacPherson (84). Alisons Mutter; spinnt die Wolle…",
+    "Claude · seltener typ-Wert · Firbrook · derselbe Satz in mehreren Bänden: satz: Die Familie heute. Gegessen wird mittags zusammen in der großen Küch…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Claude"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Claude · seltener typ-Wert · Firbrook · derselbe Satz in mehreren Bänden: satz: Zum Markt. Mittwochs und samstags fährt die Familie Stand und Ware v…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Perplexity"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Perplexity · tabelle_zeile_abweichend · | ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ort…"
+   ]
+  },
+  {
+   "herkuenfte": [
+    "Perplexity"
+   ],
+   "querlage": false,
+   "statuskonflikt": false,
+   "befunde": [
+    "Perplexity · zahl_nicht_belegt · 7,5 km – diese Zahl steht in keiner der genannten Quellen"
+   ]
+  }
+ ],
+ "zusammenfassung": {
+  "befunde": 335,
+  "je_herkunft": {
+   "Claude": 331,
+   "ChatGPT": 2,
+   "Perplexity": 2
+  },
+  "querlagen": 0,
+  "statuskonflikte": 0
+ }
+}
