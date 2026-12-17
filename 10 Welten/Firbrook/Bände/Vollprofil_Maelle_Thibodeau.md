@@ -100,7 +100,7 @@
 
 **Innen.** Unten die Küche mit dem alten Fliesenspiegel, die Stube mit Ofen und die Glasveranda zum Garten, in der sie morgens Kaffee trinkt und abends ihre Rundenzeiten durchgeht. Unter dem Dach das Schlafzimmer, ein Bad mit Dachfenster und eine Kammer, die sie zum Ankleidezimmer gemacht hat: Stangen statt Schränke, die Stiefel in einer Reihe, der Schmuck auf einem Brett am Fenster. Eingerichtet hell, in Creme und Holz, mit ein paar Stücken aus der Vintage-Stange, die nie in den Laden gekommen sind.
 
-**Garten und Nebenhaus.** Hinter dem Haus ein schmaler Garten mit den Rosen der Besitzerin und einem Apfelbaum; im Nebenhaus Laufschuhe, Fahrrad, die Winterreifen und eine Kiste mit allem, was vom Rennwochenende übrig bleibt. Das Auto steht vor dem Haus in der Groppenstraße.
+**Garten und Nebenhaus.** Hinter dem Haus ein Garten mit den Rosen der Besitzerin und einem Apfelbaum; im Nebenhaus Laufschuhe, Fahrrad, die Winterreifen und eine Kiste mit allem, was vom Rennwochenende übrig bleibt. Das Auto steht vor dem Haus in der Groppenstraße.
 
 **Miete.** Rund 1.200 € kalt für Haus, Nebenhaus und Garten.
 
