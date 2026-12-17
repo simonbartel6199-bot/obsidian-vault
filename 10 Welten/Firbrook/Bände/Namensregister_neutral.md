@@ -496,7 +496,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 *schottisch:* MacGillivray **(1)**, MacAulay **(1)**, MacKinlay **(1)**, MacLachlan **(1)**, MacNicol **(1)**, MacRory **(1)**, MacIain **(2)**, MacEachern **(3)**, MacIver **(1)**, MacQuarrie **(4)**, MacFie **(2)**, MacGillebride **(2)**, MacCorquodale **(1)**, MacIlwraith **(1)**, MacPhail **(1)**, MacOmish, MacConnachie, MacGlashan **(1)**, MacAskill **(1)**, MacCrimmon **(1)**
 *normannisch:* FitzOsbern, FitzHamon **(1)**, Fitz-Néel **(4)**, le Roux, le Breton, Malet **(1)**, Giffard **(1)**, Basset **(1)**, Crespin **(1)**, de la Haye **(2)**, Mauduit **(1)**, Paynel **(1)**, Peverel **(1)**, Talbot **(2)**, Tirel, Picot **(1)**, Lovel **(1)**, Corbet, Marmion **(1)**, Pantulf **(1)**
 *adelig, vom Fürstenhaus abgeleitet:* von Eporedor **(5)**
-*nordisch:* Ketilsson **(1)**, Hrafnsson **(1)**, Ulfsson **(1)**, Ormsson, Grímsson, Steinsson, Bjarnason **(1)**, Hákonsson, Eiríksson, Sveinsson **(1)**, Kolbeinsson, Þorsteinsson, Ásgeirsson, Önundarson, Ragnvaldsson
+*nordisch:* Ketilsson **(1)**, Hrafnsson **(1)**, Ulfsson **(1)**, Ormsson, Grímsson, Steinsson, Bjarnason **(1)**, Hákonsson, Eiríksson, Sveinsson **(2)**, Kolbeinsson, Þorsteinsson, Ásgeirsson, Önundarson, Ragnvaldsson
 
 ### Beinamen
 

@@ -83,6 +83,7 @@
 | Satzanfang „Gliederung: Steckbrief · 1 Grundstück · 2 Architektur …“: gleiche Gliederungszeile in den Haus- und Wohnungsbüchern | `Hausbuch_*.md`, `Wohnungsbuch_*.md` | ein Satz an einer Stelle | gleicher Bauplan aller Haus- und Wohnungsbücher nach dem Leitfaden; **kein Befund** | 17.12.2026 |
 | Satzanfang „An Spieltagen kehrt sich das um“: gleicher Satz zur Arena im Themenband und im Viertelband | `Themenband_Wirtschaft_und_Handel.md`, `Viertelband_Nord.md` | ein Satz an einer Stelle | gilt für die Wirtschaft der Stadt wie für das Viertel; **kein Befund** | 17.12.2026 |
 | Notizen Hausbuch_Blandovikastrasse_3 und Hausbuch_Blandovikastrasse_4: zwei Häuser derselben Straße, nur die Hausnummer verschieden | `Hausbuch_Blandovikastrasse_3.md`, `Hausbuch_Blandovikastrasse_4.md` | keine Notizen, die sich nur in der Schreibweise unterscheiden | Tristans und Justines Häuser stehen sich gegenüber; **kein Befund** | 17.12.2026 |
+| Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog) | – | einheitliche typ-Werte | es gibt jeweils nur eine solche Notiz; **kein Befund** | 17.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 
