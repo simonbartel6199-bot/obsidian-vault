@@ -33,6 +33,8 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
+- [[Hausbuch_Blandovikastrasse_4]]
+  - [[Hausbuch_Blandovikastrasse_4#1 · Grundstück]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Persoenliche_Terminkalender]]
