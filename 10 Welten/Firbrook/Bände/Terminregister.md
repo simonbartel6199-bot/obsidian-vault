@@ -426,3 +426,9 @@
 | Lichterkette | Im Advent | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4, 5 | Zeitangabe · Sonstiges | Im Advent wird die Diele so üppig wie das Wohnzimmer: Eine dicke Girlande aus Tannengrün mit Lichtern, Kugeln und roten Schleifen windet sich das ganze Treppengeländer hinauf, an d… |
 | Rennplakate und Fotos von Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4 | Name · Sport | An der Wand zur Diele, nördlich vom Ofen, hängen Rennplakate und Fotos von Rennen. |
 | Plakate von Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4 | Name · Sport | An den Wänden hängen Plakate von Rennen, die Simon als Zuschauer besucht hat, und dazwischen Bilder mit Bibelversen. |
+
+### Aus Hausbuch Groppenstrasse 14 · 2026-12-17
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Pressefotos ihrer Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Groppenstrasse 14 4 | Name · Sport | Fotowand. An der Wand zum Bad hängen Pressefotos ihrer Rennen, schwarz gerahmt: der Wagen in der Kurve, die Box, ein Siegerpodest. |
