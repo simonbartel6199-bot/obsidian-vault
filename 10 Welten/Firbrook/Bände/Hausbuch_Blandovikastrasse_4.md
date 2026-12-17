@@ -111,6 +111,11 @@ Im Advent steht neben dem Kamin der **Christbaum**, der kaum durch die Tür pass
 
 **Küche, 16,8 m².** Die Küche liegt nach Osten und Süden zum Garten, 3,5 × 4,8 m, mit zwei Fenstern nach Osten, einem nach Süden und der Hintertür in den Garten; der Boden ist aus Holzdielen. Eingerichtet ist sie als **Landhausküche in Creme**: cremeweiße Kassettenfronten mit goldenen Griffen, eine Arbeitsplatte aus hellem **Marmor**, auf der sie Teig ausrollt, und offene Borde mit Porzellan, Gläsern mit Mehl, Zucker und Haferflocken und den Backformen.
 Die **Küchenzeile** läuft an der Westwand entlang und um die Ecke unter das Südfenster, wo die **Spüle** steht. In der Westzeile sitzt der **Elektroherd** für den Alltag. In der Nordostecke steht der alte **Holzofen** mit einem Rauchrohr durchs Dach, in dem sie am Wochenende Brot und Tartes backt.
+
+**KitchenAid Artisan 5KSM175PSEBK** in Gusseisen Schwarz, mit der Rührschüssel aus Edelstahl (4,8 l), auf der Marmorplatte der Westzeile links vom Elektroherd. Mit ihr knetet und rührt sie die Teige fürs Wochenende.
+
+**Sage the Barista Express (SES875BSS)** in gebürstetem Edelstahl, mit eingebautem Mahlwerk, auf der Westzeile rechts vom Herd. Daraus kommt ihr Kaffee zu Hause, die kleine Schwester der Maschine mit zwei Gruppen im Café.
+
 Vor den Ostfenstern steht der **runde Holztisch**, 1,2 m im Durchmesser, mit vier Stühlen. Hier probiert sie sonntagabends die Rezepte aus, bevor sie sich ins Café trauen, mit dem **Rezeptbuch** ihres Vaters aufgeschlagen daneben. Auf dem Tisch steht immer ein frischer Strauß, auf der Fensterbank Kräuter in Töpfen.
 Im Advent riecht die Küche nach Zimt und Butter: Über den Borden hängt eine **Girlande** mit getrockneten Orangen, auf dem Tisch steht der **Adventskranz**, in den Fenstern hängen Sterne, und auf dem Bord über dem Herd steht das **Lebkuchenhaus**, das sie jedes Jahr nach dem Vorbild des Vaters baut.
 
