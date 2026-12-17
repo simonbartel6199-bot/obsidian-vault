@@ -16,7 +16,7 @@
 | **Rufname** | Maëlle |
 | **Geburtsdatum** | 17. Mai 1998 (28) |
 | **Körpergröße** | 1,70 m |
-| **Wohnort** | Fischerwiek, Bootsweg 14 (Bunte Reihe) |
+| **Wohnort** | Fischerwiek, Groppenstraße 14 (Bunte Reihe) |
 | **Beruf und Arbeitgeber** | Inhaberin der Boutique Maëlle, Untertorstraße 18, Neustadt |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | fährt im Cuprennen des Automobilclubs Salzpass einen BMW M2 Cup für Racing Neelville, Startnummer 9; Fan des Candlewick HC; läuft donnerstags beim Lauftreff des Laufclubs Wiek mit |
@@ -96,11 +96,11 @@
 
 ### VI · Wohnen
 
-**Das Haus.** Maëlle wohnt allein zur Miete am Bootsweg 14 in der Bunten Reihe, in einem der Häuser nach dem Muster der alten Fischerhäuser: ein Geschoss mit ausgebautem Dach und Zwerchhaus, rosa gestrichen, Ecken und Fenster weiß abgesetzt, ausgesägte Zierbretter unter der Traufe. Die Besitzerin ist zu ihrer Tochter gezogen und vermietet das Haus seit 2023; sie hat Maëlle genommen, weil sie versprochen hat, die Rosen im Garten nicht eingehen zu lassen. In der Bunten Reihe, wo fast alle Häuser den Familien gehören, die darin wohnen, ist das eine der wenigen Mieten.
+**Das Haus.** Maëlle wohnt allein zur Miete in der Groppenstraße 14 in der Bunten Reihe, in einem der Häuser nach dem Muster der alten Fischerhäuser: ein Geschoss mit ausgebautem Dach und Zwerchhaus, rosa gestrichen, Ecken und Fenster weiß abgesetzt, ausgesägte Zierbretter unter der Traufe. Die Besitzerin ist zu ihrer Tochter gezogen und vermietet das Haus seit 2023; sie hat Maëlle genommen, weil sie versprochen hat, die Rosen im Garten nicht eingehen zu lassen. In der Bunten Reihe, wo fast alle Häuser den Familien gehören, die darin wohnen, ist das eine der wenigen Mieten.
 
 **Innen.** Unten die Küche mit dem alten Fliesenspiegel, die Stube mit Ofen und die Glasveranda zum Garten, in der sie morgens Kaffee trinkt und abends ihre Rundenzeiten durchgeht. Unter dem Dach das Schlafzimmer, ein Bad mit Dachfenster und eine Kammer, die sie zum Ankleidezimmer gemacht hat: Stangen statt Schränke, die Stiefel in einer Reihe, der Schmuck auf einem Brett am Fenster. Eingerichtet hell, in Creme und Holz, mit ein paar Stücken aus der Vintage-Stange, die nie in den Laden gekommen sind.
 
-**Garten und Nebenhaus.** Hinter dem Haus ein schmaler Garten mit den Rosen der Besitzerin und einem Apfelbaum; im Nebenhaus Laufschuhe, Fahrrad, die Winterreifen und eine Kiste mit allem, was vom Rennwochenende übrig bleibt. Das Auto steht vor dem Haus am Bootsweg.
+**Garten und Nebenhaus.** Hinter dem Haus ein schmaler Garten mit den Rosen der Besitzerin und einem Apfelbaum; im Nebenhaus Laufschuhe, Fahrrad, die Winterreifen und eine Kiste mit allem, was vom Rennwochenende übrig bleibt. Das Auto steht vor dem Haus in der Groppenstraße.
 
 **Miete.** Rund 1.200 € kalt für Haus, Nebenhaus und Garten.
 
@@ -172,7 +172,7 @@
 **Lieblingsorte**
 - die Box von Racing Neelville im Fahrerlager, morgens vor dem ersten Lauf
 - der Bootsweg im ersten Licht, draußen bei den Feldern
-- die Glasveranda am Bootsweg 14, abends mit den Rundenzeiten
+- die Glasveranda in der Groppenstraße 14, abends mit den Rundenzeiten
 - das Hinterzimmer der Boutique nach Ladenschluss
 - die Arena beim Candlewick HC
 - das Café am Anger in Neelville, freitags mit Clémence
@@ -183,7 +183,7 @@
 
 **Was sie nie isst.** Rosenkohl.
 
-**Zu Hause.** Der Kühlschrank am Bootsweg ist meist halb leer: Joghurt, Käse, Obst, eine Flasche Wasser und Reste vom Sonntag, die Maxime ihr mitgibt. Wenn sie doch kocht, dann schnell und ohne Rezept: Nudeln mit dem, was da ist, ein Omelette, ein Brot mit Käse aus dem Vorland.
+**Zu Hause.** Der Kühlschrank in der Groppenstraße ist meist halb leer: Joghurt, Käse, Obst, eine Flasche Wasser und Reste vom Sonntag, die Maxime ihr mitgibt. Wenn sie doch kocht, dann schnell und ohne Rezept: Nudeln mit dem, was da ist, ein Omelette, ein Brot mit Käse aus dem Vorland.
 
 **Unterwegs.**
 - morgens ein Brot oder Gebäck aus der Bäckerei Hinrichs am Untertor, auf dem Weg zum Laden
@@ -201,7 +201,7 @@
 
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
-| E-Auto | Peugeot E-3008, vollelektrisches Fastback-SUV, 73 kWh | Panorama-i-Cockpit mit 21-Zoll-Bildschirm; Lack Obsession Blau Metallic; 2024 neu gekauft, abbezahlt | vor dem Haus am Bootsweg |
+| E-Auto | Peugeot E-3008, vollelektrisches Fastback-SUV, 73 kWh | Panorama-i-Cockpit mit 21-Zoll-Bildschirm; Lack Obsession Blau Metallic; 2024 neu gekauft, abbezahlt | vor dem Haus in der Groppenstraße |
 | Rennwagen | BMW M2 Cup, Design „NAPA Auto Parts #9“ | gehört dem Team Racing Neelville; Maëlle zahlt jede Saison ihren Anteil für Wagen, Reifen und Startgelder | Neelville, beim Team |
 | Rennanzug | Alpinestars, Design „NAPA Auto Parts #9“, taillierter Schnitt | Royalblau, Weiß und Gelb; dazu Handschuhe und Rennschuhe von Alpinestars | in einer Tasche im Ankleidezimmer |
 | Rennhelm | Sparco, Integralhelm mit Carbonschale, Design „NAPA Auto Parts #9“ | Blau, Weiß, Gelb | in der Helmtasche neben dem Rennanzug |
@@ -229,9 +229,9 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Maëlle Thibodeau/Renna
 
 ### XIII · Fortbewegung
 
-**In die Boutique.** Meistens mit der Straßenbahn: Linie 2 von der Haltestelle Bunte Reihe bis zum Westtor, dann zu Fuß über die Salzstraße in die Untertorstraße, rund 1,1 km. Zusammen etwa 25 Minuten. Im Sommer läuft sie manchmal die rund 3,8 km vom Bootsweg bis in den Laden, die Sachen für den Tag im Rucksack, und zieht sich im Hinterzimmer um, bevor Léa kommt.
+**In die Boutique.** Meistens zu Fuß: durch die Altwiek und das Westtor, über die Salzstraße in die Untertorstraße, rund 1,9 km, knapp 25 Minuten. Bei Regen nimmt sie die Linie 2 von der Haltestelle Schulzentrum bis zum Westtor. Im Sommer läuft sie die Strecke manchmal im Laufschritt, die Sachen für den Tag im Rucksack, und zieht sich im Hinterzimmer um, bevor Léa kommt.
 
-**Mit dem Auto.** Für alles, was weiter ist, nimmt sie den E-3008: zum Fahrerlager am Ring, rund 6,6 km und eine Viertelstunde; sonntags nach Neelville, rund 14 km und 20 Minuten; zum Eishockey zum Parkplatz an der Arena, rund 5,9 km. Geladen wird er über Nacht an einer Wallbox am Haus, die die Besitzerin ihr erlaubt hat.
+**Mit dem Auto.** Für alles, was weiter ist, nimmt sie den E-3008: zum Fahrerlager am Ring, rund 4,9 km und gut zehn Minuten; sonntags nach Neelville, rund 12,7 km und 20 Minuten; zum Eishockey zum Parkplatz an der Arena, rund 3,8 km. Geladen wird er über Nacht an einer Wallbox am Haus, die die Besitzerin ihr erlaubt hat.
 
 **Führerscheine.** Klasse B mit achtzehn bei Marcella Renault in Neelville; dazu die Rennlizenz für das Cuprennen.
 
@@ -239,7 +239,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Maëlle Thibodeau/Renna
 
 ### XIV · Typischer Alltag
 
-**Ein Tag in der Boutique, Montag bis Freitag.** Wecker um 6:30. An zwei, drei Morgen in der Woche läuft sie vorher den Bootsweg hinaus, manchmal mit den Sechs-Uhr-Läufern von Jan G. Sund. Duschen, Kombination wählen, Spiegelbild fürs Konto. Kurz nach neun die Linie 2 bis zum Westtor, ein Gebäck bei Hinrichs am Untertor, um halb zehn im Laden: Ware auspacken, Schaufenster, Kasse. Von 10 bis 18:30 Uhr offen; Mittag im Hinterzimmer zwischen zwei Kundinnen. Nach Ladenschluss Abrechnung, dann oft noch eine Stunde allein im Hinterzimmer mit dem Skizzenbuch. Gegen acht zu Hause, abends die Glasveranda, die Rundenzeiten oder ein Date.
+**Ein Tag in der Boutique, Montag bis Freitag.** Wecker um 6:30. An zwei, drei Morgen in der Woche läuft sie vorher den Bootsweg hinaus, manchmal mit den Sechs-Uhr-Läufern von Jan G. Sund. Duschen, Kombination wählen, Spiegelbild fürs Konto. Kurz nach neun zu Fuß durch die Altwiek und das Westtor, ein Gebäck bei Hinrichs am Untertor, um halb zehn im Laden: Ware auspacken, Schaufenster, Kasse. Von 10 bis 18:30 Uhr offen; Mittag im Hinterzimmer zwischen zwei Kundinnen. Nach Ladenschluss Abrechnung, dann oft noch eine Stunde allein im Hinterzimmer mit dem Skizzenbuch. Gegen acht zu Hause, abends die Glasveranda, die Rundenzeiten oder ein Date.
 
 **Donnerstag.** Léa schließt den Laden, Maëlle geht um sechs zum Lauftreff des Laufclubs Wiek auf den Sportplatz der MacCorquodale-Schulen. Sund schickt sie regelmäßig zum Turnverein, weil sie zu schnell wird; sie kommt trotzdem jede Woche wieder.
 
