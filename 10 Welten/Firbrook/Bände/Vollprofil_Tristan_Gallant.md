@@ -95,7 +95,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Was prägt.** Von der Großmutter hat er den Glauben, die Geduld und das Haus. Sie nahm ihn sonntags mit in die Blockkirche und ließ ihn danach in der Küche Brot kneten, bis es gut war, nicht bis es fertig war. Vom Vater hat er das Tüfteln: Als Kind zerlegte er mit ihm Radios und Fahrräder, um zu sehen, wie sie funktionieren. Von der Mutter hat er die Art, ehrlich zu sagen, was er denkt.
 
-**Kontakt heute.** Gut, aber weit weg. Sonntags telefoniert er mit den Eltern per Video, an Weihnachten kommen sie nach Glenhaven und schlafen im Gästezimmer der Großmutter, und im Sommer fährt er mit dem Campervan zu ihnen.
+**Kontakt heute.** Gut, aber weit weg. Sonntags telefoniert er mit den Eltern per Video, an Weihnachten kommen sie nach Glenhaven und wohnen in einer der Lodges an der Blandovikastraße, und im Sommer fährt er mit dem Campervan zu ihnen.
 
 ### VI · Wohnen
 
@@ -103,7 +103,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Form.** Eigentum, geerbt von der Großmutter Ethel MacAulay.
 
-**Seine Räume.** Unten die Küche der Großmutter, die er so gelassen hat, wie sie war, mit dem Holzofen und dem Tisch, an dem er als Kind Brot geknetet hat; daneben die Stube mit Gitarre und Bass an der Wand. Unter dem Dach sein Arbeitszimmer mit Blick auf die Straße und das Schlafzimmer, dazu das Gästezimmer, in dem an Weihnachten die Eltern schlafen. Hinter dem Haus ein Garten mit einem Zaun aus Rundhölzern und ein Schuppen; der Campervan und der Rafale stehen in der Einfahrt neben dem Haus.
+**Seine Räume.** Unten die Küche der Großmutter, die er so gelassen hat, wie sie war, mit dem Holzofen und dem Tisch, an dem er als Kind Brot geknetet hat; daneben die Stube mit Gitarre und Bass an der Wand. Unter dem Dach sein Arbeitszimmer mit Blick auf die Straße, das Schlafzimmer und das Bad; ein Gästezimmer hat das Haus nicht. Hinter dem Haus ein Garten mit einem Zaun aus Rundhölzern und ein Schuppen; der Campervan und der Rafale stehen in der Einfahrt neben dem Haus.
 
 **Was ihm das Wohnen bedeutet.** Erinnerung und Verantwortung. Es ist noch ihr Haus und schon seins, und er will, dass es in fünfzig Jahren noch steht.
 
@@ -222,7 +222,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Sonntag.** Um zehn ist Messe in der Blockkirche, er sitzt in der Bank der Großmutter. Danach geht er manchmal auf ein Passbier in eine der Lodges, am Nachmittag telefoniert er per Video mit den Eltern.
 
-**Im Advent und an Weihnachten.** Die Eltern kommen und schlafen im Gästezimmer; Heiligabend um vier gehen sie zu dritt in die Blockkirche, wie früher mit der Großmutter.
+**Im Advent und an Weihnachten.** Die Eltern kommen und wohnen in einer der Lodges an der Blandovikastraße; Heiligabend um vier gehen sie zu dritt in die Blockkirche, wie früher mit der Großmutter.
 
 **Erreichbar.** Während der Arbeitszeit schriftlich, aber nicht vormittags in den Besprechungen. Abends gern, auch spät. Sonntags während der Messe und auf der Alm bei Kyle gar nicht.
 
