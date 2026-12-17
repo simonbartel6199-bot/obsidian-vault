@@ -54,7 +54,10 @@ RAEUME = [
               ("Hakenleiste für Jacken mit Schlüsselhaken, rechts neben der Haustür", 6.5, 0.0, 0.5, 0.08, "holz"),
               ("Katzenkorb für Crème Brûlée", 5.0, 1.65, 0.5, 0.5, "stoff"),
               ("Schuhbank mit Fach für Stiefel", 6.5, 1.5, 0.5, 0.7, "holz")]),
-    R(*E, "Hauswirtschaft", 7.0, 0, 1.5, 2.2, fenster=[("N", 0.4, 0.7)], tueren=[("W", 0.6, "Diele")]),
+    R(*E, "Hauswirtschaft", 7.0, 0, 1.5, 2.2, fenster=[("N", 0.4, 0.7)], tueren=[("W", 0.6, "Diele")],
+      moebel=[("Waschmaschine und Trockner übereinander", 7.9, 0.05, 0.6, 0.6, "modern"),
+              ("Katzenklo von Crème Brûlée", 7.95, 1.6, 0.55, 0.55, "modern"),
+              ("Regal mit Vorräten fürs Backen", 7.0, 1.8, 0.85, 0.4, "holz")]),
     R(*E, "Küche", 5.0, 2.2, 3.5, 4.8, fenster=[("O", 0.8, 1.2), ("O", 3.0, 1.0), ("S", 0.4, 1.0)],
       tueren=[("N", 0.55, "Diele"), ("S", 2.4, "außen")],
       moebel=[("Küchenzeile West, cremeweiß, Elektroherd, Marmorplatte", 5.0, 3.2, 0.6, 3.2, "holz"),
@@ -66,13 +69,28 @@ RAEUME = [
               ("Stuhl West", 6.55, 4.375, 0.45, 0.45, "holz"),
               ("Stuhl Ost", 8.2, 4.375, 0.3, 0.45, "holz")]),
     # ---- Dachgeschoss ----
-    R(*D, "Ankleide", 0, 0, 3.0, 2.2, fenster=[("W", 0.8, 0.6)], tueren=[("S", 1.0, "Schlafzimmer")]),
-    R(*D, "Schlafzimmer", 0, 2.2, 3.0, 4.8, fenster=[("W", 1.6, 0.9), ("S", 0.8, 0.8)], tueren=[("N", 1.0, "Ankleide"), ("O", 0.9, "Flur")]),
+    R(*D, "Ankleide", 0, 0, 3.0, 2.2, fenster=[("W", 0.8, 0.6)], tueren=[("S", 1.0, "Schlafzimmer")],
+      moebel=[("Bemalter Bauernschrank, Ostwand", 2.4, 1.1, 0.6, 1.1, "alt"),
+              ("Bemalter Bauernschrank, Westwand", 0.0, 1.45, 0.6, 0.75, "alt"),
+              ("Bemalte Truhe unter der Schräge", 0.7, 0.3, 1.5, 0.5, "alt")]),
+    R(*D, "Schlafzimmer", 0, 2.2, 3.0, 4.8, fenster=[("W", 1.6, 0.9), ("S", 0.8, 0.8)], tueren=[("N", 1.0, "Ankleide"), ("O", 0.9, "Flur")],
+      moebel=[("Bett 1,6 m mit Tüllhimmel, Kopfende am Westgiebel", 0.0, 4.4, 2.0, 1.6, "stoff"),
+              ("Nachttisch Nord", 0.0, 3.9, 0.45, 0.45, "alt"),
+              ("Nachttisch Süd", 0.0, 6.05, 0.45, 0.45, "alt"),
+              ("Frisierkommode", 2.55, 4.3, 0.45, 1.2, "alt"),
+              ("Decke: Mobile aus getrockneten Hortensien über dem Bett", 0.6, 4.9, 0.8, 0.6, "gruen")]),
     R(*D, "Flur", 3.0, 0, 2.0, 7.0, abzug=3.0, fenster=[("N", 0.0, 2.0), ("S", 0.0, 2.0)],
       tueren=[("W", 3.1, "Schlafzimmer"), ("O", 1.1, "Gästezimmer"), ("O", 4.8, "Bad")],
       moebel=[("Treppenloch über dem oberen Lauf", 4.0, 1.6, 1.0, 3.0, "neben")]),
-    R(*D, "Gästezimmer", 5.0, 0, 3.5, 3.5, fenster=[("O", 1.4, 0.8)], tueren=[("W", 1.1, "Flur")]),
-    R(*D, "Bad", 5.0, 3.5, 3.5, 3.5, fenster=[("O", 1.2, 0.8)], tueren=[("W", 1.3, "Flur")]),
+    R(*D, "Gästezimmer", 5.0, 0, 3.5, 3.5, fenster=[("O", 1.4, 0.8)], tueren=[("W", 1.1, "Flur")],
+      moebel=[("Schreibtisch am Fenster mit Ringlicht", 7.8, 1.1, 0.7, 1.4, "holz"),
+              ("Nähtisch mit Nähmaschine", 6.0, 3.0, 1.2, 0.5, "holz"),
+              ("Schlafsofa unter der Schräge", 5.9, 0.1, 1.9, 0.9, "stoff"),
+              ("Regal mit Ordnern, Stoffen und Requisiten", 5.0, 2.1, 0.4, 1.4, "holz")]),
+    R(*D, "Bad", 5.0, 3.5, 3.5, 3.5, fenster=[("O", 1.2, 0.8)], tueren=[("W", 1.3, "Flur")],
+      moebel=[("Wanne auf Löwenfüßen unter der Schräge", 6.3, 5.95, 1.7, 0.8, "nass"),
+              ("Waschtisch, rosa, mit Messing", 6.0, 3.5, 1.0, 0.5, "nass"),
+              ("WC", 7.9, 3.9, 0.6, 0.4, "nass")]),
 ]
 
 def _faktor(y):
@@ -185,8 +203,8 @@ def blatt(moebliert):
     for k, (f, s) in enumerate(leg):
         o.append(f'<rect x="{(k % 3) * 6.2}" y="{9.2 + (k // 3) * 0.75}" width="0.7" height="0.5" fill="{f}" stroke="{P["kontur"]}" stroke-width="0.04"/>')
         o.append(svg_text((k % 3) * 6.2 + 1.0, 9.6 + (k // 3) * 0.75, s, 0.36, anker="start"))
-    o.append(f'<rect x="13.5" y="10.9" width="5" height="0.15" fill="{P["kontur"]}"/><!-- Maßstab 5 m -->')
-    o.append(svg_text(16.0, 10.7, "5 m", 0.36))
+    o.append(f'<rect x="13.5" y="8.4" width="5" height="0.15" fill="{P["kontur"]}"/><!-- Maßstab 5 m -->')
+    o.append(svg_text(16.0, 8.2, "5 m", 0.36))
     o.append(f'<path d="M18.6 -4.2 l-0.4 1.0 l0.8 0 z" fill="{P["kontur"]}"/>')
     o.append(svg_text(18.6, -2.7, "N", 0.4))
     o.append(svg_text(9.5, 12.0, f'{TITEL} · {"möbliert" if moebliert else "unmöbliert"}', 0.7, fett=True))
