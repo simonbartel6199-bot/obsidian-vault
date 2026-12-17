@@ -60,6 +60,7 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - … und 8 weitere Abschnitte
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
+  - [[Buch_der_kleinen_Vereine#Eisenbahnfreunde Firbrook]]
   - [[Buch_der_kleinen_Vereine#Landfrauen Firbrook und Tal]]
 - [[Fuhrparkdokument_MacPherson_Hof]]
   - [[Fuhrparkdokument_MacPherson_Hof#Marktmobil · Fiat Ducato Maxi 35 130 Multijet · 2012 · Unterstand am Hofladen]]
