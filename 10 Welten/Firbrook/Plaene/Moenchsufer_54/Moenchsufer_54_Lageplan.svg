@@ -32,6 +32,7 @@
 <rect x="12" y="23.5" width="10" height="7.5" fill="#d9c48f" stroke="#2a2622" stroke-width="0.3" /><!-- Cottage Mönchsufer 54, 10 x 7,5 m, honigfarbener Kalkbruchstein, Steinplattendach, erbaut 1850 -->
 <rect x="22.1" y="26.0" width="1.0" height="0.45" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.06" /><!-- Außeneinheit der Wärmepumpe am Ostgiebel (Entwurf) -->
 <rect x="15" y="5" width="5" height="4" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" /><!-- Steinerner Schuppen 5 x 4 m, gedämmt, Proberaum -->
+<rect x="30.5" y="10.4" width="3.0" height="2.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.15" /><!-- Gartenschuppen aus Lärche, naturbelassen, 3 x 2,5 m, direkt hinter dem Kiesplatz, für Gartengeräte und den Feuerkorb Verona (Entwurf) -->
 <text x="17" y="27.6" font-family="Georgia, serif" font-size="1.3" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Cottage</text>
 <text x="17.5" y="7.4" font-family="Georgia, serif" font-size="0.8" fill="#f4f1ea" text-anchor="middle">Proberaum</text>
 <rect x="17.349999999999998" y="31" width="1.1" height="7" fill="#cbbfa2"/><!-- Plattenweg von der Haustür zum Gartentor, Kalkstein -->
