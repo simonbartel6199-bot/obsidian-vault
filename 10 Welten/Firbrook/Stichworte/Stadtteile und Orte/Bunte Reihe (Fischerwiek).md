@@ -78,4 +78,3 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
 - [[Vollprofil_Maelle_Thibodeau]]
   - [[Vollprofil_Maelle_Thibodeau#I · Steckbrief]]
   - [[Vollprofil_Maelle_Thibodeau#VI · Wohnen]]
-  - [[Vollprofil_Maelle_Thibodeau#XIII · Fortbewegung]]

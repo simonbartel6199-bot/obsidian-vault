@@ -207,6 +207,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Vollprofil_Maelle_Thibodeau]]
   - [[Vollprofil_Maelle_Thibodeau#IV · Beruf]]
   - [[Vollprofil_Maelle_Thibodeau#VII · Freunde]]
+  - [[Vollprofil_Maelle_Thibodeau#XIII · Fortbewegung]]
   - [[Vollprofil_Maelle_Thibodeau#XIV · Typischer Alltag]]
 - [[Vollprofil_Rhiannon_MacPherson]]
   - [[Vollprofil_Rhiannon_MacPherson#IV · Beruf]]
