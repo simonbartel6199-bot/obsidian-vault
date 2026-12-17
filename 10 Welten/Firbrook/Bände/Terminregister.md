@@ -146,7 +146,7 @@
 | ✓ Schlittenzug (ohne Schnee Kutsche) | an den Adventssonntagen nachmittags | Burg, Burgweg | Stiftung der Burgherren | BWB Burg 4.4 |
 | ✓ Sonderausstellung, jährlich wechselnd | Advent, abwechselnd im Festsaal und in der Führerstube | Burg | Stiftung der Burgherren | BWB Burg 4.1, 4.5 |
 | ✓ Plätzchenbacken für Familien und Kinder | Advent | Burg, Wohnturm 4 und 6 | Stiftung der Burgherren | BWB Burg 3.13, 3.15 |
-| Kinderführungen im Burgmuseum mit Freya Sinclair | im Advent *(Tage offen)* | Burg | Stiftung der Burgherren | Buch der Menschen, Burg und Burgweg |
+| ✓ Kinderführungen im Burgmuseum mit Freya Sinclair | im Advent mittwochs und samstags, 14 Uhr | Burg | Stiftung der Burgherren | Buch der Menschen, Burg und Burgweg |
 | ✓ Kranzbinden für Tore und Türen | zum Advent | Burg | Burggärtner | BWB Burg 3.21, 4.5 |
 | ✓ Strohsterne am größten Bergahorn | erster Advent | Burg, Kapellengarten | Burg | BWB Burg 3.21 |
 | ✓ Glühweinstand unter den Kastanien | Advent | Burg, Vorburghof | Burgschenke | BWB Burg 3.5 |
@@ -269,7 +269,7 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
 | ✓ Dampfzug nach Neelville | im Sommer sonntags, zwei Fahrten am Tag | Bahnhof – Neelville | Verkehrsbetriebe | Themenband Nahverkehr |
-| Feste Fahrten des Edelweiß-Express | *(Tag offen)* | Bahnhof | Eisenbahnfreunde Firbrook | Buch der kleinen Vereine |
+| ✓ Feste Fahrten des Edelweiß-Express: Frühlingsfahrt, Herbstfahrt zur Laubfärbung, Adventsfahrt, Silvesterfahrt mit Speisewagen | Pfingstmontag; 2. Sonntag im Oktober; Samstag vor dem 2. Advent; 31. Dezember, 18 Uhr | Bahnhof | Eisenbahnfreunde Firbrook | Buch der kleinen Vereine |
 | ✓ Wanderbus | Juni bis Oktober | Busbahnhof – Ringstraße | Verkehrsbetriebe | TB Nahverkehr |
 | ✓ Almauftrieb | Samstag Mitte Juni, wenn die Almen schneefrei sind; Eaglerock-Alm gut zwei Wochen später; die Tiere der Stadt-Höfe ziehen früh um fünf durch Unterstadt und Kirchacker, Kreuzungen eine Stunde gesperrt | Almen | Almgenossenschaften Warmes Land und Sommerweiden | NK, TB LAF 1 |
 | Lindenblüte im Burghof | Juni | Burg | — | BWB Burg 3.21 |

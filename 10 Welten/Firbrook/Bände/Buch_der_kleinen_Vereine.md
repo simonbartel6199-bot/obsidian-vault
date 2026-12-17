@@ -347,7 +347,7 @@ Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in
 | **Ort** | Lokschuppen mit Drehscheibe am Bahnhof (GF ST-61), Straße am Bahnhof 50; Wagenhalle für den Edelweiß-Express auf dem Gelände des Straßenbahn-Betriebshofs an der Isabeaustraße |
 | **Vorsitz** | **Ciara Hadley** (29), Lokführerin und Leiterin der Dampfmannschaft; **Wilf Greenwood** (76) Ehrenvorsitzender |
 | **Was er tut** | fährt und pflegt den Dampfzug der Stadt mit der 24 001 im Auftrag der Stadt; besitzt und fährt den Edelweiß-Express, eine BR 103 mit fünf Wagen der 1960er, für Ausflugsfahrten der Talbewohner, Vereinsfahrten, feste Fahrten im Jahr und Fahrten, die man für Anlässe mieten kann; bezahlt das aus Fahrkarten, Mieten, Beiträgen und dem Zuschuss der Stadt für die 24 001 |
-| **Feste Termine** | Fahrtage des Dampfzugs (Themenband Nahverkehr); feste Fahrten des Edelweiß-Express *(Tag offen)* |
+| **Feste Termine** | Fahrtage des Dampfzugs (Themenband Nahverkehr); feste Fahrten des Edelweiß-Express: Frühlingsfahrt am Pfingstmontag, Herbstfahrt zur Laubfärbung am 2. Sonntag im Oktober, Adventsfahrt zu einem Weihnachtsmarkt außerhalb des Tals am Samstag vor dem 2. Advent, Silvesterfahrt mit Speisewagen am 31. Dezember ab 18 Uhr |
 
 Was 1967 eine Tür war, die ein junger Heizer zuhielt, ist heute ein Verein mit zwei Zügen. Die Wagen des Edelweiß-Express haben die Mitglieder in den 1990er Jahren einzeln aufgespürt und in vielen Wintern restauriert; die Lok kam 2015 dazu.
 

@@ -278,6 +278,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Pfingstmontag — Wallfahrt zur Marienkapelle mit Kerzen** · Kloster, Marienkapelle · Abtei St. Johannes · *beweglich* · für alle
 
+**Pfingstmontag — Frühlingsfahrt des Edelweiß-Express aus dem Tal hinaus** · ab dem Bahnhof · Eisenbahnfreunde Firbrook · *beweglich* · für alle
+
 **Samstag, 29. Mai 2027, nur in diesem Jahr — Finale der National Football League** · Firwaterstadion (ST-41) · National Football League · *fest* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **Samstag und Sonntag, 27. und 28. Mai 2028, nur in diesem Jahr — Final Four im Pokal der Nationalen Handball Liga, Frauen und Männer** · Rosalie-Bouchard-Arena (ST-35) · Nationale Handball Liga · *fest* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
@@ -402,6 +404,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **2. Sonntag im Oktober — Abrudern mit Bootstaufe** · Bootshaus an der Firwater · Ruderclub Firwater · *formelbasiert*
 
+**2. Sonntag im Oktober — Herbstfahrt des Edelweiß-Express zur Laubfärbung** · ab dem Bahnhof · Eisenbahnfreunde Firbrook · *formelbasiert* · für alle
+
 **3. Samstag im Oktober — Premiere des Herbststücks der Laienbühne** · Festsaal der Burg · Laienbühne Firbrook · *formelbasiert* · für alle
 
 **Letzter Samstag im Oktober — Tag der offenen Tür im Heizkraftwerk** · Heizkraftwerk, Isabeaustraße 31 · Stadtwerke · *formelbasiert* · für alle
@@ -468,6 +472,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **An den Adventswochenenden — Plätzchenbacken für Familien und Kinder** · Burg, Wohnturm 4 und 6 · Stiftung der Burgherren · *beweglich* · für Familien
 
+**Im Advent mittwochs und samstags, 14 Uhr — Kinderführungen im Burgmuseum mit Freya Sinclair** · Burg · Stiftung der Burgherren · *beweglich* · für Kinder
+
 **Zum Advent — Kranzbinden für Tore und Türen** · Burg · Burggärtner · *lose*
 
 **An den Adventssonntagen nachmittags — Schlittenzug, ohne Schnee die Kutsche** · Burg, Burgweg · Stiftung der Burgherren · *beweglich* · für alle
@@ -527,6 +533,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **6. Dezember nachmittags — Nikolausaktion der Malteser** · Krankenhaus und Pflegeheime · Malteser · *fest* · für Patientinnen, Patienten, Bewohnerinnen und Bewohner
 
 **Samstag vor dem 2. Advent — Weihnachtsturnen der Kinder** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · TV Firbrook 1848 · *beweglich* · für Familien
+
+**Samstag vor dem 2. Advent — Adventsfahrt des Edelweiß-Express zu einem Weihnachtsmarkt außerhalb des Tals** · ab dem Bahnhof · Eisenbahnfreunde Firbrook · *beweglich* · für alle
 
 **2. Advent, 17 Uhr — Adventssingen des Kirchenchors der Unterstadt** · Kirche mit Kirchhof (ST-38), Dónalsplatz · Kirchenchor St. Dónal der Unterstadt · *beweglich* · für alle
 
@@ -591,6 +599,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 #### Silvester
 
 **31. Dezember, 14 Uhr — Silvesterlauf auf dem Bootsweg** · Fischerwiek, Bootsweg · Laufclub Wiek · *fest* · für alle, die mitlaufen
+
+**31. Dezember, 18 Uhr — Silvesterfahrt des Edelweiß-Express mit Speisewagen, zurück gegen 23 Uhr** · ab dem Bahnhof · Eisenbahnfreunde Firbrook · *fest* · für alle
 
 **31. Dezember ab 22 Uhr — Silvesterfest auf dem Hauptplatz** · Hauptplatz · Stadt · *fest* · für alle
 
