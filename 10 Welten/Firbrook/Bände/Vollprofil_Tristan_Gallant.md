@@ -103,7 +103,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Form.** Eigentum, geerbt von der Großmutter Ethel MacAulay.
 
-**Seine Räume.** Unten die Küche der Großmutter, die er so gelassen hat, wie sie war, mit dem Holzofen und dem Tisch, an dem er als Kind Brot geknetet hat; daneben die Stube mit Gitarre und Bass an der Wand. Unter dem Dach sein Arbeitszimmer mit Blick auf die Straße und das Schlafzimmer, dazu das Gästezimmer, in dem an Weihnachten die Eltern schlafen. Hinter dem Haus ein Garten mit hohem Zaun für den Malamute und ein Schuppen; der Campervan und der Rafale stehen in der Einfahrt neben dem Haus.
+**Seine Räume.** Unten die Küche der Großmutter, die er so gelassen hat, wie sie war, mit dem Holzofen und dem Tisch, an dem er als Kind Brot geknetet hat; daneben die Stube mit Gitarre und Bass an der Wand. Unter dem Dach sein Arbeitszimmer mit Blick auf die Straße und das Schlafzimmer, dazu das Gästezimmer, in dem an Weihnachten die Eltern schlafen. Hinter dem Haus ein Garten mit einem Zaun aus Rundhölzern und ein Schuppen; der Campervan und der Rafale stehen in der Einfahrt neben dem Haus.
 
 **Was ihm das Wohnen bedeutet.** Erinnerung und Verantwortung. Es ist noch ihr Haus und schon seins, und er will, dass es in fünfzig Jahren noch steht.
 
