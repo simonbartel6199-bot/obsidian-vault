@@ -42,6 +42,8 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-68 · Sparkasse · B]]
   - [[Gebaeudefuehrer#ST-35 · Arena · A]]
+- [[Hausbuch_Moenchsufer_54]]
+  - [[Hausbuch_Moenchsufer_54#Obergeschoss]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Ortsband_Candlewick]]
