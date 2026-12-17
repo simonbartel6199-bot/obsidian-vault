@@ -103,7 +103,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Form.** Eigentum, geerbt von der Großmutter Ethel MacAulay.
 
-**Seine Räume.** Unten die Küche der Großmutter, die er so gelassen hat, wie sie war, mit dem Holzofen und dem Tisch, an dem er als Kind Brot geknetet hat; daneben die Stube mit Gitarre und Bass an der Wand. Unter dem Dach sein Arbeitszimmer mit Blick auf die Straße, das Schlafzimmer und das Bad; ein Gästezimmer hat das Haus nicht. Hinter dem Haus ein Garten mit einem Zaun aus Rundhölzern und ein Schuppen; der Campervan und der Rafale stehen in der Einfahrt neben dem Haus.
+**Seine Räume.** Unten die Küche der Großmutter, die er so gelassen hat, wie sie war, mit dem Holzofen und dem Tisch, an dem er als Kind Brot geknetet hat; daneben die Stube mit dem Kamin. Unter dem Dach sein Arbeitszimmer mit Blick auf die Straße, das Schlafzimmer und das Bad; ein Gästezimmer hat das Haus nicht. Hinter dem Haus ein Garten mit einem Zaun aus Rundhölzern und ein Schuppen; der Campervan und der Rafale stehen in der Einfahrt neben dem Haus.
 
 **Was ihm das Wohnen bedeutet.** Erinnerung und Verantwortung. Es ist noch ihr Haus und schon seins, und er will, dass es in fünfzig Jahren noch steht.
 
@@ -154,7 +154,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 ### X · Lieblingsorte und Hobbys
 
-**Musik.** Gitarre und Bass, beides seit der Schulzeit. Er hört Metal, vor allem Shadow of Intent, Infant Annihilator, Heaven Shall Burn und Immortal Disfigurement. Mit Simon spielt er im Schuppen am Mönchsufer Popsongs als Metal-Cover, mal an der Gitarre, mal am Bass, je nachdem, was der Song braucht. Zu Hause spielt er abends in der Stube, leise, damit der Hund schläft. Von Simons Bandidee weiß er nichts.
+**Musik.** Gitarre und Bass, beides seit der Schulzeit. Er hört Metal, vor allem Shadow of Intent, Infant Annihilator, Heaven Shall Burn und Immortal Disfigurement. Mit Simon spielt er im Schuppen am Mönchsufer Popsongs als Metal-Cover, mal an der Gitarre, mal am Bass, je nachdem, was der Song braucht. Zu Hause spielt er abends unter dem Dach im Arbeitszimmer, leise, damit der Hund schläft. Von Simons Bandidee weiß er nichts.
 
 **Mit dem Hund.** Jeden Tag eine lange Runde, morgens vor der Arbeit und nach drei Uhr noch einmal. Im Winter spannt er den Malamute ins Zuggeschirr und lässt sich auf Langlaufski über die Feldwege um Glenhaven ziehen; der Hund liebt es, und Tristan fällt jedes Jahr mindestens einmal in den Schnee.
 
@@ -190,8 +190,8 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 | Hund | Alaskan Malamute, Hündin „Nuka“, 4 Jahre | grau-weiß in Wolfsfärbung, rund 34 kg; FCI-Gruppe 5, Herkunft USA; zieht im Winter am Zuggeschirr | überall, wo er ist; nachts im Flur vor der Schlafzimmertür |
 | Auto | Renault Rafale Hyper Hybrid E-Tech 4x4, Plug-in-Hybrid | SUV-Coupé, 4.710 mm lang, 300 PS, 22 kWh, bis 105 km elektrisch, Allradlenkung 4Control; als Jahreswagen gebraucht gekauft | in der Einfahrt, an der Wallbox |
 | Campervan | Sunlight IBEX auf VW Crafter 4MOTION | 2,0 l, 163 PS, 8-Gang-Automatik, Allrad; 5,99 m lang, zGG 3,5 t; 4 Sitz- und 2+1 Schlafplätze, Stehhöhe bis 1,98 m, Querbett im Heck, Dieselheizung; neu gekauft, finanziert, der Kredit läuft noch | in der Einfahrt neben dem Haus |
-| E-Gitarre | Ibanez RG5320R Prestige, Cosmic Shadow | African Mahogany, Lo-Pro-Edge-Steg, 2 × DiMarzio Fusion Edge, 24 Edelstahlbünde | an der Wand in der Stube; zum Proben im Koffer im Rafale |
-| E-Bass | Fender American Professional Jazz Bass V, 3-Color Sunburst | fünfsaitig, Erle, Ahornhals, Palisandergriffbrett, 34″ Mensur, Schlagbrett Tortoiseshell | an der Wand in der Stube |
+| E-Gitarre | Ibanez RG5320R Prestige, Cosmic Shadow | African Mahogany, Lo-Pro-Edge-Steg, 2 × DiMarzio Fusion Edge, 24 Edelstahlbünde | an der Wand im Arbeitszimmer; zum Proben im Koffer im Rafale |
+| E-Bass | Fender American Professional Jazz Bass V, 3-Color Sunburst | fünfsaitig, Erle, Ahornhals, Palisandergriffbrett, 34″ Mensur, Schlagbrett Tortoiseshell | an der Wand im Arbeitszimmer |
 | Arbeitsplatz | Laptop mit zwei Bildschirmen, Headset | vom Arbeitgeber gestellt | im Arbeitszimmer unter dem Dach |
 | Kaffeekanne | emaillierte Kanne der Großmutter, Blau mit weißen Sprenkeln | der Kaffee den ganzen Tag kommt aus ihr | auf dem Holzofen in der Küche |
 | Langlaufski und Zuggeschirr | Skijöring-Gürtel mit Ruckdämpfer-Leine, Zuggeschirr für Nuka | für die Winterrunden auf den Feldwegen | im Schuppen hinter dem Haus |
