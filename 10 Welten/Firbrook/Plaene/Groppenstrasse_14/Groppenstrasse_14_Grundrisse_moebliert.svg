@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.5 -5.6 31 17.6" width="2480" height="1408">
+<rect x="-1.5" y="-5.6" width="31" height="17.6" fill="#f4f1ea"/>
+<g transform="translate(0,0)"><!-- Haus · Erdgeschoss -->
+<rect x="-0.4" y="-0.4" width="14.0" height="8.0" fill="#e8b4b8"/><!-- Außenwand 0.4 m -->
+<rect x="0" y="0" width="4.0" height="4.0" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Küche, 16.0 m² -->
+<rect x="1.4" y="-0.4" width="1.2" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="-0.4" y="1.4" width="0.4" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach W -->
+<rect x="1.5" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Esszimmer -->
+<rect x="1.35" y="0.0" width="1.3" height="0.6" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Spülenschrank unter dem Gartenfenster, Wasserkocher -->
+<rect x="2.65" y="0.0" width="1.35" height="0.6" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Eckschrank, darauf die Küchenmaschine -->
+<rect x="3.4" y="0.6" width="0.6" height="0.9" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Smeg-Standherd Victoria, Creme, 90 cm -->
+<rect x="3.4" y="1.5" width="0.6" height="1.0" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Kommode mit Siebträger, darüber Hängeschrank -->
+<rect x="3.27" y="2.6" width="0.73" height="0.6" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Smeg FAB28 Creme -->
+<rect x="0.0" y="0.0" width="1.35" height="0.6" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Unterschrank links der Spüle -->
+<rect x="0.0" y="2.55" width="0.5" height="1.2" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Alter Buffetschrank, weiß lackiert, Glastüren -->
+<text x="2.00" y="1.90" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Küche</text>
+<text x="2.00" y="2.45" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">16,0 m²</text>
+<rect x="4.0" y="0" width="6.4" height="4.0" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Stube, 25.6 m² -->
+<rect x="4.9" y="-0.4" width="1.2" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="8.3" y="-0.4" width="1.2" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="6.75" y="-0.4" width="0.9" height="0.4" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="4.4" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Esszimmer -->
+<rect x="7.5" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Diele -->
+<rect x="4.05" y="1.4" width="0.6" height="0.6" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schwedenofen, schwarzes Gusseisen, rund -->
+<rect x="4.9" y="0.95" width="0.8" height="0.8" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Lesesessel am Ofen -->
+<rect x="5.0" y="1.95" width="0.5" height="0.4" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Fußhocker -->
+<rect x="4.0" y="2.4" width="0.35" height="1.5" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Bücherregal: Modebände, Rennsport-Biografien -->
+<rect x="7.7" y="1.0" width="0.9" height="2.0" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtsofa Hellblau, Messingfüße -->
+<rect x="8.85" y="1.5" width="0.6" height="1.0" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Couchtisch -->
+<rect x="10.0" y="1.2" width="0.4" height="1.6" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Fernseher an der Wand, Lowboard darunter -->
+<text x="7.20" y="1.90" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Stube</text>
+<text x="7.20" y="2.45" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">25,6 m²</text>
+<rect x="10.4" y="0" width="2.8" height="4.0" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Hauswirtschaft, 11.2 m² -->
+<rect x="11.4" y="-0.4" width="0.8" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach N -->
+<rect x="13.2" y="1.6" width="0.4" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach O -->
+<rect x="10.700000000000001" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Diele -->
+<rect x="12.6" y="0.0" width="0.6" height="0.7" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Wärmepumpe Inneneinheit mit Warmwasserspeicher -->
+<rect x="12.55" y="2.6" width="0.65" height="0.65" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschmaschine, darauf der Trockner -->
+<rect x="10.4" y="0.3" width="0.4" height="1.5" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Kleiderstange mit Dampfglätter -->
+<rect x="10.4" y="1.95" width="0.4" height="1.05" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Regal mit Vorräten und Putzzeug -->
+<text x="11.80" y="1.90" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Hauswirtschaft</text>
+<text x="11.80" y="2.45" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">11,2 m²</text>
+<rect x="0" y="4.0" width="5.6" height="3.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Esszimmer, 17.9 m² -->
+<rect x="0.9" y="7.2" width="1.1" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.1 m nach S -->
+<rect x="3.2" y="7.2" width="1.1" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.1 m nach S -->
+<rect x="-0.4" y="5.1" width="0.4" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach W -->
+<rect x="1.5" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Küche -->
+<rect x="4.4" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Stube -->
+<rect x="5.4799999999999995" y="5.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele -->
+<rect x="2.4" y="5.1" width="1.8" height="1.0" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Ovaler Bistrotisch, schwarzer Gussfuß, Marmorplatte -->
+<rect x="2.65" y="4.6" width="0.5" height="0.5" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtstuhl Schokobraun -->
+<rect x="3.45" y="4.6" width="0.5" height="0.5" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtstuhl Schokobraun -->
+<rect x="2.65" y="6.1" width="0.5" height="0.5" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtstuhl Schokobraun -->
+<rect x="3.45" y="6.1" width="0.5" height="0.5" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtstuhl Schokobraun -->
+<rect x="1.9" y="5.35" width="0.5" height="0.5" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtstuhl Schokobraun -->
+<rect x="4.2" y="5.35" width="0.5" height="0.5" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtstuhl Schokobraun -->
+<rect x="0.0" y="4.0" width="1.4" height="0.45" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Vitrine schwarz mit Glastüren -->
+<rect x="0.0" y="4.6" width="0.45" height="1.8" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sideboard Nussbaum, Plattenspieler, Pokal -->
+<rect x="3.05" y="5.35" width="0.5" height="0.5" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: kleiner Kronleuchter, Messing und Glas -->
+<text x="2.80" y="5.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Esszimmer</text>
+<text x="2.80" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">17,9 m²</text>
+<rect x="5.6" y="4.0" width="7.6" height="3.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Diele, 24.3 m² -->
+<rect x="8.6" y="7.2" width="1.1" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.1 m nach S -->
+<rect x="10.8" y="7.2" width="1.1" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.1 m nach S -->
+<rect x="6.1499999999999995" y="7.2" width="0.9" height="0.4" fill="#cbbfa2" stroke="#8a1216" stroke-width="0.06"/><!-- Haustür / Hintertür -->
+<rect x="7.5" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Stube -->
+<rect x="10.7" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Hauswirtschaft -->
+<rect x="5.4799999999999995" y="5.2" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Esszimmer -->
+<rect x="12.4" y="5.0" width="0.8" height="2.2" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe, steil, alt, Holz, steigt nach Norden -->
+<rect x="5.6" y="4.0" width="1.8" height="0.6" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Einbauschrank cremeweiß, Tür mit Spiegel -->
+<rect x="9.0" y="4.0" width="1.2" height="0.35" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Konsole mit Marmorplatte, Schlüsselschale -->
+<rect x="9.85" y="7.1" width="0.8" height="0.1" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Bodenlanger Spiegel im Goldrahmen, zwischen den Fenstern -->
+<rect x="5.6" y="6.2" width="0.4" height="1.0" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Lederbank, darunter die Stiefel -->
+<rect x="5.6" y="4.65" width="0.45" height="0.45" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Hutschachteln, gestreift Creme und Schwarz -->
+<rect x="13.1" y="4.1" width="0.1" height="0.8" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Rundenzeiten, gerahmt, die Treppe hinauf -->
+<rect x="8.6" y="5.3" width="0.5" height="0.5" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: Pendelleuchte über der Diele -->
+<text x="9.40" y="5.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Diele</text>
+<text x="9.40" y="6.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">24,3 m²</text>
+<text x="6.60" y="-4.60" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Erdgeschoss</text>
+<rect x="4.7" y="-3.4" width="5.0" height="3.0" fill="#9fc3d9" fill-opacity="0.45" stroke="#2a2622" stroke-width="0.06"/><!-- Glasveranda 5 x 3 m vor der Stube -->
+<text x="7.20" y="-1.80" font-family="Georgia, serif" font-size="0.420" fill="#5a584f" text-anchor="middle" font-style="italic">Glasveranda</text>
+</g>
+<g transform="translate(14.6,0)"><!-- Haus · Dachgeschoss -->
+<rect x="-0.4" y="-0.4" width="14.0" height="8.0" fill="#e8b4b8"/><!-- Außenwand 0.4 m -->
+<rect x="0" y="0" width="4.0" height="7.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Ankleidezimmer, 28.8 m² -->
+<rect x="-0.4" y="2.9" width="0.4" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach W -->
+<rect x="3.88" y="4.05" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur -->
+<rect x="0.3" y="0.3" width="3.4" height="0.4" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Taschenregal, offen, unter der Nordschräge -->
+<rect x="0.3" y="1.0" width="3.4" height="0.6" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Stange Nord, schwarzes Stahlrohr: Laden und Abend -->
+<rect x="0.3" y="5.6" width="3.4" height="0.6" fill="#2a2a2a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Stange Süd, schwarzes Stahlrohr: Rennwochenende und Sport -->
+<rect x="0.3" y="6.3" width="3.4" height="0.4" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Stiefel in einer Reihe unter der Südschräge -->
+<rect x="0.0" y="2.9" width="0.25" height="1.2" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Brett mit dem Schmuck am Fenster -->
+<rect x="3.75" y="1.8" width="0.25" height="1.4" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Dreiteiliger Spiegel, bodenlang -->
+<rect x="1.7" y="3.0" width="0.6" height="0.6" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtpouf Schokobraun -->
+<rect x="2.7" y="2.0" width="0.4" height="0.4" fill="#9aa3a8" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Ringlicht auf Stativ -->
+<rect x="1.75" y="3.35" width="0.5" height="0.5" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03" stroke-dasharray="0.08 0.06"/><!-- Decke: kleiner Kristallkronleuchter -->
+<text x="2.00" y="3.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Ankleidezimmer</text>
+<text x="2.00" y="4.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">28,8 m²</text>
+<rect x="4.0" y="0" width="6.4" height="4.0" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Schlafzimmer, 25.6 m² -->
+<rect x="5.6" y="-0.4" width="1.0" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach N -->
+<rect x="7.8" y="-0.4" width="1.0" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach N -->
+<rect x="5.0" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Flur -->
+<rect x="6.45" y="1.9" width="1.6" height="2.1" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Pariser Messingbett 1,6 m, Kopfteil an der Südwand -->
+<rect x="5.95" y="3.5" width="0.45" height="0.45" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Nachttisch West, Marmor und Messing, Lampe -->
+<rect x="8.1" y="3.5" width="0.45" height="0.45" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Nachttisch Ost, Marmor und Messing, Lampe -->
+<rect x="6.7" y="0.1" width="0.8" height="0.8" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Sessel im Zwerchhaus zwischen den Fenstern -->
+<rect x="9.85" y="1.2" width="0.55" height="1.0" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Schminktisch mit Lichterspiegel -->
+<rect x="9.3" y="1.5" width="0.45" height="0.45" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samthocker -->
+<rect x="4.0" y="1.2" width="0.5" height="1.2" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Kommode, darauf die getrockneten Rosen -->
+<text x="7.20" y="1.90" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Schlafzimmer</text>
+<text x="7.20" y="2.45" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">25,6 m²</text>
+<rect x="10.4" y="0" width="2.8" height="4.0" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Atelier, 11.2 m² -->
+<rect x="13.2" y="1.6" width="0.4" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach O -->
+<rect x="10.9" y="3.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Flur -->
+<rect x="12.4" y="1.4" width="0.8" height="1.2" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Zeichentisch, alter Architektentisch, am Ostfenster -->
+<rect x="11.9" y="1.8" width="0.4" height="0.4" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Hocker -->
+<rect x="10.4" y="1.2" width="0.5" height="1.2" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Nähmaschine auf schmalem Tisch -->
+<rect x="10.5" y="0.1" width="2.5" height="0.4" fill="#efe6d2" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Stoffregal unter der Nordschräge, nach Farben -->
+<text x="11.80" y="1.90" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Atelier</text>
+<text x="11.80" y="2.45" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">11,2 m²</text>
+<rect x="4.0" y="4.0" width="9.2" height="1.0" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Flur, 9.2 m² -->
+<rect x="3.88" y="4.05" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Ankleidezimmer -->
+<text x="8.60" y="4.40" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Flur</text>
+<text x="8.60" y="4.95" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">9,2 m²</text>
+<rect x="4.0" y="5.0" width="2.4" height="2.2" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abstellraum, 5.3 m² -->
+<rect x="4.7" y="4.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Flur -->
+<text x="5.20" y="6.00" font-family="Georgia, serif" font-size="0.393" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Abstellraum</text>
+<text x="5.20" y="6.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">5,3 m²</text>
+<rect x="6.4" y="5.0" width="6.0" height="2.2" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Bad, 13.2 m² -->
+<rect x="8.9" y="7.2" width="1.0" height="0.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.0 m nach S -->
+<rect x="6.800000000000001" y="4.88" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Flur -->
+<rect x="8.55" y="6.1" width="1.7" height="0.75" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Freistehende Wanne unter dem Dachfenster -->
+<rect x="11.3" y="5.0" width="1.1" height="1.0" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Dusche, Glas, goldene Armaturen -->
+<rect x="8.0" y="5.0" width="1.2" height="0.5" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschtisch Marmor, Spiegel in Gold -->
+<rect x="6.45" y="6.4" width="0.4" height="0.6" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- WC unter der Schräge -->
+<rect x="10.6" y="5.0" width="0.5" height="0.1" fill="#c8a24a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Handtuchheizkörper -->
+<text x="9.40" y="6.00" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Bad</text>
+<text x="9.40" y="6.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">13,2 m²</text>
+<rect x="12.4" y="5.0" width="0.8" height="2.2" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Treppenloch, 1.8 m² -->
+<text x="12.80" y="6.00" font-family="Georgia, serif" font-size="0.131" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Treppenloch</text>
+<text x="12.80" y="6.55" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">1,8 m²</text>
+<text x="6.60" y="-4.60" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dachgeschoss</text>
+<rect x="5.2" y="-0.65" width="4.0" height="0.25" fill="none" stroke="#2a2622" stroke-width="0.05" stroke-dasharray="0.15 0.1"/><!-- Zwerchhaus 4 m in der Flucht der Rückwand -->
+</g>
+<text x="0.00" y="8.90" font-family="Georgia, serif" font-size="0.450" fill="#1a1a1a" text-anchor="start" font-weight="bold">Legende</text>
+<rect x="0.0" y="9.4" width="0.7" height="0.5" fill="#e8b4b8" stroke="#2a2622" stroke-width="0.04"/>
+<text x="1.00" y="9.80" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Außenwand, verputzt, rosa</text>
+<rect x="6.2" y="9.4" width="0.7" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/>
+<text x="7.20" y="9.80" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Fenster, Glasveranda</text>
+<rect x="12.4" y="9.4" width="0.7" height="0.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/>
+<text x="13.40" y="9.80" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Haustür, Verandatür</text>
+<rect x="0.0" y="10.15" width="0.7" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/>
+<text x="1.00" y="10.55" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Abstellraum, Treppenloch</text>
+<rect x="6.2" y="10.15" width="0.7" height="0.5" fill="#a8845a" stroke="#2a2622" stroke-width="0.04"/>
+<text x="7.20" y="10.55" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">altes Möbel, Treppe</text>
+<rect x="12.4" y="10.15" width="0.7" height="0.5" fill="#c9a77c" stroke="#2a2622" stroke-width="0.04"/>
+<text x="13.40" y="10.55" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Holz, schlicht</text>
+<rect x="0.0" y="10.9" width="0.7" height="0.5" fill="#9aa3a8" stroke="#2a2622" stroke-width="0.04"/>
+<text x="1.00" y="11.30" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Technik</text>
+<rect x="6.2" y="10.9" width="0.7" height="0.5" fill="#b9a7a0" stroke="#2a2622" stroke-width="0.04"/>
+<text x="7.20" y="11.30" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Polster, Textil</text>
+<rect x="12.4" y="10.9" width="0.7" height="0.5" fill="#cfe0e6" stroke="#2a2622" stroke-width="0.04"/>
+<text x="13.40" y="11.30" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="start">Sanitär</text>
+<rect x="23" y="8.9" width="5" height="0.15" fill="#2a2622"/><!-- Maßstab 5 m -->
+<text x="25.50" y="8.70" font-family="Georgia, serif" font-size="0.360" fill="#1a1a1a" text-anchor="middle">5 m</text>
+<path d="M28.5 -5.3 l-0.4 1.0 l0.8 0 z" fill="#2a2622"/>
+<text x="28.50" y="-3.80" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="middle">N</text>
+<text x="14.00" y="11.60" font-family="Georgia, serif" font-size="0.700" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Groppenstraße 14 · Grundrisse · möbliert</text>
+</svg>

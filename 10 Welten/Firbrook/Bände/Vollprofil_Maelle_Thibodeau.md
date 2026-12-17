@@ -16,7 +16,7 @@
 | **Rufname** | Maëlle |
 | **Geburtsdatum** | 17. Mai 1998 (28) |
 | **Körpergröße** | 1,70 m |
-| **Wohnort** | Fischerwiek, Groppenstraße 14 (Bunte Reihe) |
+| **Wohnort** | Fischerwiek, Groppenstraße 14 (Bunte Reihe), zur Miete ([[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]]) |
 | **Beruf und Arbeitgeber** | Inhaberin der Boutique Maëlle, Untertorstraße 18, Neustadt |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | fährt im Cuprennen des Automobilclubs Salzpass einen BMW M2 Cup für Racing Neelville, Startnummer 9; Fan des Candlewick HC; läuft donnerstags beim Lauftreff des Laufclubs Wiek mit |
