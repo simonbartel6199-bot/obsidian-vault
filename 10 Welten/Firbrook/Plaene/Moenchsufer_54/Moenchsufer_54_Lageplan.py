@@ -121,9 +121,15 @@ def zeichnung(garten):
         rect(16.6, 22.6, 0.3, 0.3, P["modern"], "Sonos-Außenlautsprecher rechts an der Wand des Esszimmers", sw=0.04)
         kreis(6, 12, 2.0, P["kies"], "Feuerplatz, Kies, Ø 4 m (Entwurf)", sw=0.08)
         kreis(6, 12, 0.4, P["bau"], "Feuerschale HARRI 80, rustikal, mit Schwenkgrill VILLE 80 darüber (Entwurf)", sw=0.05)
-        for dx, dy in ((-1.5, -0.8), (1.5, -0.8), (0, 1.6)):
-            rect(6 + dx - 0.4, 12 + dy - 0.2, 0.8, 0.4, P["bank"], "Baumstammhocker am Feuer", sw=0.04)
+        import math
+        for i in range(6):
+            wk = math.radians(30 + 60 * i)
+            kreis(6 + 1.45 * math.cos(wk), 12 + 1.45 * math.sin(wk), 0.25, P["bank"], "Baumstammhocker am Feuer, sechs Stück", sw=0.04)
+        rect(0.3, 0.2, 22.4, 1.0, P["gruen"], "Hecke an der Nordgrenze, Hainbuche, Sichtschutz zu den Gärten am Fenchelweg (Entwurf)", sw=0.05)
         kreis(4, 5, 2.4, P["gruen"], "Walnussbaum im hinteren Garten (Entwurf)")
+        w(f'<line x1="4.6" y1="5.4" x2="8.2" y2="5.4" stroke="{P["kontur"]}" stroke-width="0.12"/><!-- Hängematte zwischen Walnuss und Pfosten, 3,6 m (Entwurf) -->')
+        kreis(8.3, 5.4, 0.12, P["holz"], "Holzpfosten für die Hängematte (Entwurf)", sw=0.04)
+        rect(33.55, 10.6, 0.85, 1.0, P["holz"], "Komposter aus Holz, unauffällig hinter dem Gartenschuppen (Entwurf)", sw=0.04)
         rect(0.5, 18, 9, 4, P["gruen"], "Staudenbeet mit Lavendel und Rittersporn (Entwurf)", sw=0.05, extra='fill-opacity="0.6"')
         txt(13.2, 15.9, "Terrasse", 0.7, kursiv=True); txt(19.5, 21, "Esszimmer", 0.7)
         txt(6, 15.2, "Feuerplatz", 0.7, kursiv=True)
