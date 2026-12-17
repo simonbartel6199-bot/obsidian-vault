@@ -418,3 +418,11 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Heimspiel der Profis | Anlass: zu jedem Heimspiel der; wenn die Oma zu Hause am Radio sitzt | *(offen)* | *(offen)* | Vollprofil Esme Bartel | Anlass · Sport | Stellt zu jedem Heimspiel der Profis einen Mini-Strauß in Vereinsblau auf den Sitz der Großmutter neben sich, auch wenn die Oma zu Hause am Radio sitzt. |
+
+### Aus Hausbuch Moenchsufer 54 · 2026-12-17
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Lichterkette | Im Advent | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4, 5 | Zeitangabe · Sonstiges | Im Advent wird die Diele so üppig wie das Wohnzimmer: Eine dicke Girlande aus Tannengrün mit Lichtern, Kugeln und roten Schleifen windet sich das ganze Treppengeländer hinauf, an d… |
+| Rennplakate und Fotos von Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4 | Name · Sport | An der Wand zur Diele, nördlich vom Ofen, hängen Rennplakate und Fotos von Rennen. |
+| Plakate von Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4 | Name · Sport | An den Wänden hängen Plakate von Rennen, die Simon als Zuschauer besucht hat, und dazwischen Bilder mit Bibelversen. |
