@@ -369,29 +369,11 @@
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
 
-### Aus Spielpläne · 2026-12-10
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| ✓ Heimspiel der Männer | Februar | *(offen)* | *(offen)* | Spielpläne | Zeitangabe · Sport | Stadion im Februar: Zwischen dem Heimspiel der Männer Mitte Februar und dem nächsten Ende Februar bleibt das Firwaterstadion frei für das Freiluftspiel der Candlewick Ospreys auf d… |
-| ✓ Heimspiel der Frauen | März; Mai | *(offen)* | *(offen)* | Spielpläne | Zeitangabe · Sport | Von Mitte März bis Anfang Mai hält die MLH die Arena für ihre Playoffs frei; ein Heimspiel der Frauen, das auf einen Playoff-Tag der Ospreys fällt, verlegt die Liga innerhalb des S… |
-
-### Aus Rennkalender · 2026-12-10
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| ✓ Achtstundenrennen der WEC | 18 Uhr | *(offen)* | *(offen)* | Rennkalender | Zeitangabe · Sport | Ruhe an der Strecke: ab 18 Uhr, außer beim Achtstundenrennen der WEC und beim Zwölfstundenrennen der IGTC. |
-| ✓ Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) | 10–11 Uhr; 14 Uhr; 13 Uhr | *(offen)* | *(offen)* | Rennkalender | Zeitangabe · Sport | / Rennen des Clubs (Formelserie, Tourenwagen, Cuprennen) / — / Training 10–11 Uhr; Technische Abnahme ab 14 Uhr / Freies Training 8:30–9:00, Qualifying 9:30–10:00 (Cuprennen 9:30–1… |
-
 ### Aus Buch der Menschen Firbrook · 2026-12-12
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Kinderführungen | im Advent | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Führung | Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders. |
-| Weihnachtsmärkte | im Sommer | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Markt | Wiebke Hansen-Feddersen (35), Försterin im Revier Stadtwald — sucht im Sommer die Christbäume für Kathedrale, Weihnachtsmärkte und Plätze aus; ist seit einem Waldbrand in ihrem Rev… |
-| Jahresversammlung der Bergwacht | jedes Jahr | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Zeitangabe · Versammlung | Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Wes… |
-| Ratssitzung | Anlass: vor jeder Ratssitzung die | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Anlass · Versammlung | Udo Hagedorn (64), Hausmeister des Rathauses — hat die Schlüssel zu Ratskeller, Diele und Ehrenhof und stellt vor jeder Ratssitzung die Stühle selbst, nach Fraktionen. |
-| Volksfest | Anlass: nach jedem Volksfest über | *(offen)* | *(offen)* | Buch der Menschen Firbrook | Anlass · Fest | Dale Gallant (60), Platzwart — pflegt den Rasen im Stadion und die Festwiese und schimpft nach jedem Volksfest über die Spuren der Fahrgeschäfte. |
 
 ### Aus Buch der kleinen Vereine · 2026-12-12
 
@@ -399,36 +381,3 @@
 |---|---|---|---|---|---|---|
 | Feste Termine | im Frühjahr; im Sommer; im Advent; sonntags; 9 Uhr; April; donnerstags; 31. Dezember; 14 Uhr; Februar; Januar; November; Mai; Oktober; Juni; Juli; September; im Winter; 13. Dezember; August; am ersten Samstag im Monat; am ersten Freitag im Monat; 21. Dezember; Weihnachten; im Herbst; am dritten Advent; 4. Dezember; März; Erntedank; am Sonntag; Heiligabend; 23 Uhr; am zweiten Advent | *(offen)* | *(offen)* | Buch der kleinen Vereine | Zeitangabe · Fest | / Feste Termine / Schauturnen im Frühjahr in der Dreifeldhalle; Sportabzeichentag im Sommer im Leichtathletik- und Breitensportstadion; Kurpark-Lauf im Sommer; Weihnachtsturnen der… |
 
-### Aus Vereinsbuch Eishockey · 2026-12-12
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Mitgliederversammlung | einmal im Jahr | *(offen)* | *(offen)* | Vereinsbuch Eishockey | Zeitangabe · Versammlung | / Mitgliederversammlung / einmal im Jahr / wählt das Präsidium und den Ehrenrat, beschließt die Satzung; über Verkauf oder Verringerung der Anteile des e. V. an der AG entscheidet … |
-
-### Aus Fachleitfaden Feuerwehr Firbrook · 2026-12-12
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Eintreffen | Anlass: wenn die Lage beim Eintreffen noch zu unklar für e | *(offen)* | *(offen)* | Fachleitfaden Feuerwehr Firbrook 6 | Anlass · Versammlung | Saugschläuche, oder wenn die Lage beim Eintreffen noch zu unklar für einen |
-| Nach jedem Gebrauch | Anlass: Nach jedem Gebrauch wird | *(offen)* | *(offen)* | Fachleitfaden Feuerwehr Firbrook 9 | Anlass · Fest | Nach jedem Gebrauch wird das Gerät gereinigt, desinfiziert und geprüft. |
-| Nach Gebrauch unbrauchbar machen und entsorgen | *(offen)* | *(offen)* | *(offen)* | Fachleitfaden Feuerwehr Firbrook 9 | Name · Fest | Nach Gebrauch unbrauchbar machen und entsorgen — benutzte Filter |
-
-### Aus Vollprofil Esme Bartel · 2026-12-13
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Heimspiel der Profis | Anlass: zu jedem Heimspiel der; wenn die Oma zu Hause am Radio sitzt | *(offen)* | *(offen)* | Vollprofil Esme Bartel | Anlass · Sport | Stellt zu jedem Heimspiel der Profis einen Mini-Strauß in Vereinsblau auf den Sitz der Großmutter neben sich, auch wenn die Oma zu Hause am Radio sitzt. |
-
-### Aus Hausbuch Moenchsufer 54 · 2026-12-17
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Lichterkette | Im Advent | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4, 5 | Zeitangabe · Sonstiges | Im Advent wird die Diele so üppig wie das Wohnzimmer: Eine dicke Girlande aus Tannengrün mit Lichtern, Kugeln und roten Schleifen windet sich das ganze Treppengeländer hinauf, an d… |
-| Rennplakate und Fotos von Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4 | Name · Sport | An der Wand zur Diele, nördlich vom Ofen, hängen Rennplakate und Fotos von Rennen. |
-| Plakate von Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Moenchsufer 54 4 | Name · Sport | An den Wänden hängen Plakate von Rennen, die Simon als Zuschauer besucht hat, und dazwischen Bilder mit Bibelversen. |
-
-### Aus Hausbuch Groppenstrasse 14 · 2026-12-17
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Pressefotos ihrer Rennen | *(offen)* | *(offen)* | *(offen)* | Hausbuch Groppenstrasse 14 4 | Name · Sport | Fotowand. An der Wand zum Bad hängen Pressefotos ihrer Rennen, schwarz gerahmt: der Wagen in der Kurve, die Box, ein Siegerpodest. |
