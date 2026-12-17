@@ -17,12 +17,13 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
 - Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mit Strohsternen.
 - Sterne: Strohsterne in vielen Größen, vielzackige Papiersterne in Weiß und Rot, die von innen leuchten, und Sterne aus vergoldetem Draht.
 - Im Advent steht der Christbaum in der Südostecke vor dem Fenster zur Straße, eine echte Tanne mit Strohsternen und warmweißen Lichtern, die man von der Blandovikastraße aus sieht.
+- Advent: Um das Treppengeländer läuft eine Tannengirlande mit roten Schleifen, an der Standuhr hängen ein paar Strohsterne, und auf der Truhe brennt eine Laterne mit echter Kerze.
 - Die Ecke zwischen dem östlichen Südfenster und der Diele bleibt frei: Dort steht im Advent der Baum vom Lindberg-Hof, mit Strohsternen, roten Kugeln und ein paar goldenen, und darunter liegt, was Nuala über das Jahr gestrickt hat.
+- Advent: Vor der Ladentür steht ein Tannenbaum mit Strohsternen.
 - Advent — Strohsterne am größten Bergahorn · Burg, Kapellengarten · Burg · *beweglich*
 - Am Dónalsplatz stellen die Nachbarn den Baum aus dem Wäldchen der Bauern auf und schmücken ihn mit dem, was jeder mitbringt: Strohsterne, Äpfel, Holzfiguren und eine Kinderzeichnung in Folie.
 - Am ersten Advent hängt Torin Ashby die Strohsterne an den größten Bergahorn.
 - Irgendwo zwischen festlich und gemütlich: Lichterketten an der Hofeinfahrt und um die Stalltür, ein Kranz aus Tannengrün mit roten Bändern, ein Baum vom Lindberg-Hof in der Stube mit Strohsternen, roten Kugeln und ein paar goldenen, Kerzen auf dem Tisch.
-- Überall brennen Kerzen, in alten Gläsern und auf Tellern, und in der Ecke neben der Monstera steht ein kleiner Weihnachtsbaum im Topf, mit Strohsternen und Glaskugeln behängt.
 
 ## Verbunden mit
 - [[Burg (Unterstadt)]] · [[Torin Ashby]] · [[Blandovikastraße]] · [[Lindberg-Hof]] · [[Nuala]] · [[Dónalsplatz]]
@@ -40,6 +41,7 @@ Am ersten Advent schmückt die Burg den größten Bergahorn im Kapellengarten mi
   - [[Hausbuch_Blandovikastrasse_3#Erdgeschoss]]
 - [[Hausbuch_MacPherson_Hof]]
   - [[Hausbuch_MacPherson_Hof#Das Wohnhaus · Erdgeschoss]]
+  - [[Hausbuch_MacPherson_Hof#Der Hofladen mit der Käserei]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Weihnachten_und_Advent]]
