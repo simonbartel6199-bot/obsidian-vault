@@ -101,7 +101,10 @@ def zeichnung(garten):
             kreis(x, 31.6, 0.35, P["rot"], "Stockrosen an der Hauswand")
         kreis(5, 35, 2.6, P["gruen"], "Magnolie im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf)")
         kreis(5, 48, 2.8, P["gruen"], "Apfelbaum am Wasser, auf dem Ufer jenseits des Weges")
+        rect(0.3, 52.6, 33.9, 0.9, "#c9a8c9", "Wildblumenstreifen an der Ufermauer, ungemäht (Entwurf)", sw=0.0, extra='fill-opacity="0.7"')
         rect(24, 51.2, 2.2, 0.6, P["bank"], "Holzbank am Wasser, Blick auf den Mühlkanal")
+        kreis(27.4, 51.5, 0.7, P["stein"], "Feuerplatz an der Bank: Steinkreis aus Kalkstein, Ø 1,4 m, für den Feuerkorb (Entwurf)", sw=0.12)
+        rect(17.3, 53.4, 1.2, 2.4, P["holz"], "Kleiner Holzsteg über die Ufermauer ins Wasser, 1,2 x 2,4 m, mit zwei Stufen über die Mauer (Entwurf)", sw=0.06)
         # hinter dem Haus
         rect(9.5, 17, 7.5, 6.5, P["holz"], "Terrasse hinter dem Haus, neben dem Esszimmer, Holzdeck, 7,5 x 6,5 m (Entwurf)", sw=0.1, extra='fill-opacity="0.55"')
         rect(14.1, 18.9, 1.0, 2.4, P["holz"], "Esstisch, Eiche, 2,4 x 1,0 m, unter der Markise (Entwurf)", sw=0.05)
