@@ -334,6 +334,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 | **Rekordspielerin** | Bente Kjeldsen, heute Vorsitzende, über **450** Pflichtspiele von 1984 bis 2001 |
 | **Rekordtorschützin** | Tilda Nommensen, Kapitänin |
 | **Legende** | **Rosalie Bouchard** (66), Spielmacherin im Rückraum, 1977–1995 nur beim Firbrook HK; Kapitänin der ersten Meistermannschaft 1989 und der Meisterjahre danach, Kapitänin der Nationalmannschaft, die bekannteste Sportlerin des Tals; die Arena trägt ihren Namen. Sie sitzt bei jedem Heimspiel auf demselben Platz hinter der Bank und gibt dienstags den Mädchen in der Dreifeldhalle der Wiek Wurftraining, wo sie selbst angefangen hat. |
+| **Die 87** | **Isabel Bartel** (75), Linkshänderin im rechten Rückraum und auf Rechtsaußen, 1968–1989; Nationalspielerin in den Achtzigern, Meisterin 1989, danach hörte sie auf. Ihre Nummer tragen heute ihre Enkelin Esme Bartel ([[Vollprofil_Esme_Bartel|Vollprofil]]) in der zweiten Mannschaft und ihr Enkel Simon Bartel ([[Vollprofil_Simon_Bartel|Vollprofil]]) am Glenhaven Ring ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]). |
 | **Zuschauerrekord Arena** | ca. **7.500**, ausverkauft, beim entscheidenden Spiel um die Meisterschaft 2025 gegen IK Skarvik |
 | **Zuschauerrekord Dreifeldhalle** | rund **1.200** beim Frauenspiel 1975, mit Zuschauern auf der Galerie und am Hallenrand |
 
@@ -345,6 +346,7 @@ Der Firbrook HK ist kleiner als Firbrook Athletic und schlanker gebaut: Die Prof
 | 1936 | Gründung der Männerabteilung |
 | 1940er | Die Netzmacherinnen knüpfen die Tornetze aus altem Fischernetz |
 | 1950er–1960er | Feldhandball auf dem Sportplatz, im Winter in der Turnhalle; erste regionale Titel der Frauen |
+| 1968 | Isabel Bartel kommt aus Neelville in die Mannschaft und trägt die 87 bis 1989 |
 | 1974 | Die Dreifeldhalle wird Zuhause des Vereins |
 | 1975 | Zuschauerrekord in der Dreifeldhalle mit rund 1.200 |
 | Ende der 1970er | Umzug in die Mehrzweckhalle in der Unterstadt |
