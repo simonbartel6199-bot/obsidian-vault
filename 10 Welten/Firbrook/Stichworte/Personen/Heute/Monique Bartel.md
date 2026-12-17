@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - geborene Houde; wohnt in Kirchacker und fährt die Frühtour durch die Fachwerkstraßen
 - Hat im Auto immer eine Thermoskanne Tee für die, die sonst niemand besucht
+- Kurzprofil: [[Kurzprofile_Familie_Bartel#Monique Bartel|Kurzprofile Familie Bartel]]
 
 ## Verbunden mit
 - [[Kirchacker]]

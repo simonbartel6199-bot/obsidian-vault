@@ -28,6 +28,8 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Geschichtsbuch#Der Lawinenwinter (1999)]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#1 · Namen]]
+- [[Kurzprofile_Familie_Bartel]]
+  - [[Kurzprofile_Familie_Bartel#Damien und Monique · Gemeinsam]]
 - [[Ligenband]]
   - [[Ligenband#Geschichte und Titel]]
 - [[Organisationsband_Bergwacht]]

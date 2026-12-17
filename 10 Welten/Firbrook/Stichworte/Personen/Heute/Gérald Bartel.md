@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat Haustechnik Bartel aufgebaut und an seinen Sohn Damien übergeben; als er und seine Frau Isabel es im Haus am Kanal in Klosterbrunn nicht mehr schafften, haben sie es ihrem Enkel Simon Bartel (Vollprofil) überschrieben
 - Legt bei jedem Rundgang die flache Hand auf die Heizkörper und meldet Pascale Robichaud, welcher nicht warm wird
+- Kurzprofil: [[Kurzprofile_Familie_Bartel#Gérald Bartel|Kurzprofile Familie Bartel]]
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Klosterbrunn]] · [[Simon Bartel]] · [[Pascale Robichaud]]

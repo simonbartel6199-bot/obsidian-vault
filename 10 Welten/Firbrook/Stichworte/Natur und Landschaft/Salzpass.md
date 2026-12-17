@@ -72,6 +72,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - … und 4 weitere Abschnitte
 - [[Haltestellenregister]]
   - [[Haltestellenregister#2 · Passbusse]]
+- [[Kurzprofile_Familie_Bartel]]
+  - [[Kurzprofile_Familie_Bartel#IV · Beruf und Alltag]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]

@@ -27,9 +27,10 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 ## Verbunden mit
 - [[Fischerwiek]] · [[Astrid Momsen]] · [[Bente Kjeldsen]] · [[IK Skarvik]]
 
-## Personen (51)
+## Personen (52)
 - [[Sindre Bakken]] (29) · Rückraum links
 - [[Sanne Bakker]] (25) · Niederländerin
+- [[Isabel Bartel]] (75) · Die 87
 - [[Keno Behrens]] (20) · Linksaußen
 - [[Annika Berg]] (30) · Schwedin
 - [[Rosalie Bouchard]] (66) · Legende

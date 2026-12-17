@@ -21,12 +21,12 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
 - Am Abend der Mettenschicht zieht der Lichterzug mit Grubenlampen über den Bergwerksweg hinauf zum Mundloch.
 - Advent 1897 · Der Wassereinbruch: Elf Bergleute sterben, unter ihnen Obersteiger Murray MacCrimmon; daraus wird die Mettenschicht.
 - Heute: Schaubergwerk; im Advent wird im Stollen die Mettenschicht gehalten.
+- Ihre Eltern leben noch dort; zur Mettenschicht im Advent fährt sie jedes Jahr hinauf und läuft im Lichterzug zum Mundloch mit.
+- Man begegnet ihr frühmorgens in den Fachwerkstraßen von Kirchacker, mittags in der Diakoniestation mit den Auszubildenden, an Sommernachmittagen auf der Passstraße und einmal im Jahr bei der Mettenschicht in Candlewick.
 - CAW1 · Bergwerk und Mettenschicht *(rein wirtschaftlich)*
-- Beteiligte: Grubenverein → Schaubergwerk und Museum; Hotel Sutherland, General Store Hynes, Bäckerei Stollen; im Advent kommt das ganze Tal zur Mettenschicht und zum Lichterzug; zehn Buden auf dem Fenwick Square.
-- Woran sie hängt: an der Mettenschicht am dritten Adventssonntag und an den Führungen durch den Stollen.
 
 ## Verbunden mit
-- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Fenwick Square]] · [[Neujahrsgeläut]] · [[Luciafest in der Fischerwiek]]
+- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Kirchacker]] · [[Neujahrsgeläut]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -46,6 +46,9 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#BS-01 · Candlewick am Miner's Lake · E]]
   - [[Gebaeudefuehrer#BS-02 · Altes Bergwerk · C]]
+- [[Kurzprofile_Familie_Bartel]]
+  - [[Kurzprofile_Familie_Bartel#V · Herkunft und Familie]]
+  - [[Kurzprofile_Familie_Bartel#VI · Rolle im Gefüge]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
   - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]
