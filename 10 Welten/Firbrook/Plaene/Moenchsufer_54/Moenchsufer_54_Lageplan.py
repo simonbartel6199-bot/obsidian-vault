@@ -88,11 +88,16 @@ def zeichnung(garten):
 
     if garten:
         # Vorgarten
+        rect(0.3, 33, 16.3, 4.5, P["hgruen"], "Rasen im Vorgarten, westlich vom Plattenweg (Entwurf)", sw=0.0)
+        rect(19.2, 33, 15.0, 4.5, P["hgruen"], "Rasen im Vorgarten, östlich vom Plattenweg (Entwurf)", sw=0.0)
+        rect(16.6, 32.6, 0.6, 5.0, "#8f7fb0", "Lavendel und Kräuter am Plattenweg, Westseite (Entwurf)", sw=0.03)
+        rect(18.6, 32.6, 0.6, 5.0, "#8f7fb0", "Lavendel und Kräuter am Plattenweg, Ostseite (Entwurf)", sw=0.03)
+        rect(19.2, 31.05, 1.7, 0.5, P["bank"], "Holzbank an der Hauswand, östlich der Haustür (Entwurf)", sw=0.04)
         for x in range(1, 12, 2):
             kreis(x + 0.6, 32, 0.6, P["rose"], "Rosen im Vorgarten")
         for x in (22.6, 24.6, 26.6, 28.6, 30.6, 32.6):
             kreis(x, 32, 0.6, P["rose"], "Rosen im Vorgarten")
-        for x in (12.4, 13.4, 14.4, 15.4, 16.4, 19.6, 20.6, 21.6):
+        for x in (12.4, 13.4, 14.4, 15.4, 16.4, 21.4):
             kreis(x, 31.6, 0.35, P["rot"], "Stockrosen an der Hauswand")
         kreis(5, 35, 2.6, P["gruen"], "Magnolie im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf)")
         kreis(5, 48, 2.8, P["gruen"], "Apfelbaum am Wasser, auf dem Ufer jenseits des Weges")

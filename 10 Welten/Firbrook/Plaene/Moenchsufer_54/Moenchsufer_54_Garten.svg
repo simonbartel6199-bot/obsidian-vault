@@ -27,6 +27,11 @@
 <path d="M17.5 9 L17.5 12 L15 17" fill="none" stroke="#cbbfa2" stroke-width="0.9"/><!-- Trittplatten zum Proberaum -->
 <rect x="17.349999999999998" y="37.7" width="1.1" height="0.3" fill="#a8845a" stroke="#2a2622" stroke-width="0.05" /><!-- Gartentor zum Uferweg -->
 <path d="M0 38 L17.349999999999998 38 M18.45 38 L34.5 38" stroke="#5c5442" stroke-width="0.5"/><!-- Trockenmauer zum Uferweg, 0,8 m hoch -->
+<rect x="0.3" y="33" width="16.3" height="4.5" fill="#8fa87a" stroke="#2a2622" stroke-width="0.0" /><!-- Rasen im Vorgarten, westlich vom Plattenweg (Entwurf) -->
+<rect x="19.2" y="33" width="15.0" height="4.5" fill="#8fa87a" stroke="#2a2622" stroke-width="0.0" /><!-- Rasen im Vorgarten, östlich vom Plattenweg (Entwurf) -->
+<rect x="16.6" y="32.6" width="0.6" height="5.0" fill="#8f7fb0" stroke="#2a2622" stroke-width="0.03" /><!-- Lavendel und Kräuter am Plattenweg, Westseite (Entwurf) -->
+<rect x="18.6" y="32.6" width="0.6" height="5.0" fill="#8f7fb0" stroke="#2a2622" stroke-width="0.03" /><!-- Lavendel und Kräuter am Plattenweg, Ostseite (Entwurf) -->
+<rect x="19.2" y="31.05" width="1.7" height="0.5" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Holzbank an der Hauswand, östlich der Haustür (Entwurf) -->
 <circle cx="1.6" cy="32" r="0.6" fill="#c98a8f" stroke="#2a2622" stroke-width="0.12"/><!-- Rosen im Vorgarten -->
 <circle cx="3.6" cy="32" r="0.6" fill="#c98a8f" stroke="#2a2622" stroke-width="0.12"/><!-- Rosen im Vorgarten -->
 <circle cx="5.6" cy="32" r="0.6" fill="#c98a8f" stroke="#2a2622" stroke-width="0.12"/><!-- Rosen im Vorgarten -->
@@ -44,9 +49,7 @@
 <circle cx="14.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="15.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="16.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
-<circle cx="19.6" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
-<circle cx="20.6" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
-<circle cx="21.6" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
+<circle cx="21.4" cy="31.6" r="0.35" fill="#8a1216" stroke="#2a2622" stroke-width="0.12"/><!-- Stockrosen an der Hauswand -->
 <circle cx="5" cy="35" r="2.6" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Magnolie im Vorgarten, an derselben Stelle wie der Apfelbaum am Ufer (Entwurf) -->
 <circle cx="5" cy="48" r="2.8" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.12"/><!-- Apfelbaum am Wasser, auf dem Ufer jenseits des Weges -->
 <rect x="24" y="51.2" width="2.2" height="0.6" fill="#7a5a3a" stroke="#2a2622" stroke-width="0.15" /><!-- Holzbank am Wasser, Blick auf den Mühlkanal -->
