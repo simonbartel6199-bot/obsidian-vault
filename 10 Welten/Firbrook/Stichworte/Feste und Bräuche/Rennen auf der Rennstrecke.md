@@ -47,6 +47,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
+- [[Motorsportchronik_Firbrook]]
+  - [[Motorsportchronik_Firbrook#Meister 2026]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Jahreslauf]]
 - [[Organisationsband_Rennstrecke]]

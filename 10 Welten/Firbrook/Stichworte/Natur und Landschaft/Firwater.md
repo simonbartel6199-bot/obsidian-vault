@@ -95,6 +95,8 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]
 - [[Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook#5.1 · Die Medien des Tals]]
+- [[Projektblatt_Storytelling_Firbrook]]
+  - [[Projektblatt_Storytelling_Firbrook#3 · Wohnorte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Topografie]]

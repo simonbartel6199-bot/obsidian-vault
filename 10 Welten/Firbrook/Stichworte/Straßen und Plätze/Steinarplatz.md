@@ -48,6 +48,8 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
 - [[Persoenliche_Terminkalender]]
   - [[Persoenliche_Terminkalender#Laufende Termine]]
+- [[Projektblatt_Storytelling_Firbrook]]
+  - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]

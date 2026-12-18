@@ -43,6 +43,8 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Ortsband_Glenhaven#Warum genau diese Ausstattung]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]
+- [[Projektblatt_Storytelling_Firbrook]]
+  - [[Projektblatt_Storytelling_Firbrook#2 · Hauptfiguren]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#4 · Glenhaven]]
 - [[Vereinsbuch_Eishockey]]

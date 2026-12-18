@@ -141,6 +141,8 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Privates_Netz_Firbrook_Umfeld]]
   - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
+- [[Projektblatt_Storytelling_Firbrook]]
+  - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Grundfigur]]
