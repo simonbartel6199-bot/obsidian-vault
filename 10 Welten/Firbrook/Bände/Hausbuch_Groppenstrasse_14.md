@@ -16,7 +16,7 @@
 
 | Feld | |
 |---|---|
-| **Lage** | Groppenstraße 14, Bunte Reihe, Fischerwiek; Nordseite der Straße, rund 700 m westlich des Westtors |
+| **Lage** | Groppenstraße 14, Bunte Reihe, Fischerwiek; Nordseite der Straße, rund 700 m südwestlich des Westtors |
 | **Wohnfläche** | rund 172 m² |
 | **Geschosse** | ein Geschoss mit ausgebautem Dach und Zwerchhaus |
 | **Zimmerzahl** | sechs Zimmer (Küche, Stube, Esszimmer, Schlafzimmer, Ankleidezimmer, Atelier), dazu Glasveranda, Diele, Hauswirtschaftsraum, Flur, Bad und Abstellraum |
@@ -54,7 +54,7 @@
 
 **Eingang.** Mittig in der Straßenseite die Haustür, eine **Füllungstür in Schokobraun, hochglänzend lackiert**, mit Klinke und Briefschlitz in **Gold**. Darüber ein kleines Vordach auf zwei weißen Konsolen; zwei Stufen aus Kalkstein führen hinauf.
 
-**Fenster.** Weiße **Holzsprossenfenster**, zweiflüglig, in den weißen Faschen; je zwei links und rechts der Tür an der Straße, zum Garten die Fenster der Küche und die Tür in die Glasveranda, in den Giebeln je ein Fenster unter dem Dach. Das Bad hat ein **Dachfenster** im Südhang zur Straße. Die genaue Lage folgt mit Kapitel 3.
+**Fenster.** Weiße **Holzsprossenfenster**, zweiflüglig, in den weißen Faschen; je zwei links und rechts der Tür an der Straße, zum Garten die Fenster der Küche und die Tür in die Glasveranda, in den Giebeln je ein Fenster unter dem Dach. Das Bad hat ein **Dachfenster** im Südhang zur Straße.
 
 **Dach.** Satteldach mit **45°**, gedeckt mit **roten Tonpfannen**, Rinnen und Fallrohre aus Zink. Zum Garten sitzt ein **Zwerchhaus** von rund 4 m Breite in der Flucht der Rückwand, mit eigenem kleinem Giebel, eigenen Zierbrettern und **zwei Fenstern** zum Garten. Aus dem First steigt der Schornstein des Ofens in der Stube.
 
@@ -109,7 +109,7 @@ Eingerichtet ist das Haus wie Maëlle selbst: zeitlos elegant, hell in Creme, Sa
 
 **Boden und Wände.** Breite **helle Eichendielen**, geölt; die Wände cremeweiß. Von der Haustür bis zur Treppe liegt ein schmaler **Läufer in Sand** mit schwarzer Kante.
 
-**Einbauschrank.** An der Nordwand gleich neben der Haustür ein **Einbauschrank in Cremeweiß**, rund 1,8 m breit, für Mäntel, Jacken und Taschen. Seine Tür ist ganz verspiegelt.
+**Einbauschrank.** An der Nordwand gegenüber der Haustür ein **Einbauschrank in Cremeweiß**, rund 1,8 m breit, für Mäntel, Jacken und Taschen. Seine Tür ist ganz verspiegelt.
 
 **Konsole.** Zwischen den Türen zur Stube und zum Hauswirtschaftsraum eine schmale **Konsole mit Marmorplatte**; darauf die Schlüsselschale und eine **Duftkerze in schwarzem Glas**, Feige und Zeder.
 

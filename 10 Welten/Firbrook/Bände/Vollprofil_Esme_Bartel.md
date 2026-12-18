@@ -112,7 +112,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 ### VI · Wohnen
 
-**Wo und seit wann.** Esme wohnt seit Herbst 2022, kurz nach der Gesellenprüfung, allein unterm Dach der **Zunftgasse 14** in der Neustadt: zwei Zimmer, rund 48 m², schräge Wände und eine Gaube, aus der man über die Dächer bis zu den Türmen der Kathedrale sieht. Im Erdgeschoss ist ein Laden, im ersten Stock wohnt ihre Vermieterin Käthe MacDonald (85). Die Gasse beschreiben der Viertelband Altstadt und der Gebäudeführer (ST-01).
+**Wo und seit wann.** Esme wohnt seit Herbst 2022, kurz nach der Gesellenprüfung, allein unterm Dach der **Zunftgasse 14** in der Neustadt: zwei Zimmer, rund 48 m², schräge Wände und eine Gaube, aus der man über die Dächer bis zu den Türmen der Kathedrale sieht. Im Erdgeschoss ist das Café La Brioche, im ersten Stock wohnt ihre Vermieterin Käthe MacDonald (85). Die Gasse beschreiben der Viertelband Altstadt und der Gebäudeführer (ST-01).
 
 **Form.** Miete, rund 650 € warm. Die Wohnung ist ihr erstes eigenes Reich.
 

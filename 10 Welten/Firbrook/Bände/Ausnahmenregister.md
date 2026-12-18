@@ -50,6 +50,7 @@
 | „Nutzung heute“ länger als 60 Zeilen bei Anlagen aus vielen Gebäuden | `Bauwerksbuch_Burg.md`, `Bauwerksbuch_Kathedrale.md` | Umfang 25 bis 60 Zeilen (`Leitfaden Bauwerksbuch.md`, Abschnitt 7) | der Leitfaden sah keine Anlage aus mehreren Gebäuden vor | 27.11.2026 |
 | Geschichte mit prägenden Personen und „Heute“ in jedem Eintrag | `Gebaeudefuehrer.md`, alle Einträge | Geschichte über die Baudaten hinaus, Bewohner und Nutzung gehören nicht in den Gebäudeführer (`Leitfaden Gebaeudefuehrer.md`, Abschnitte 5 und 7) | jedes Bauwerk soll mit seinen Menschen und seiner heutigen Rolle an einer Stelle lesbar sein; bei Bauten mit eigenem Bauwerksbuch (Burg, Kathedrale, Kloster) übernimmt der Gebäudeführer dessen Zeitleiste wörtlich, **kein Befund** (08.12.2026) | 27.11.2026 |
 | Organisationen tragen die Gebäudenummer ihres Hauses; mehrere Organisationen in einem Haus führen dieselbe Nummer: **ST-37** Polizeiinspektion, **ST-27** Agatha-MacCorquodale-Schulen, **ST-30** Abtei St. Johannes und Isla-Hochschule | `Gebaeudefuehrer.md`; Stichwortnotizen Organisationen und Bauwerke | eine Nummer je Notiz | die Nummer bezeichnet das Gebäude, die Organisation sitzt darin; **kein Befund** | 07.12.2026 |
+| Einzelhäuser, die vom Bautyp ihres Viertels abweichen: Mönchsufer 54 (Dach 45°, Holzsprossenfenster, kein Vordach), Zunftgasse 14 (rund 10 m breit, Dach 45°), Blandovikastraße 3 und 4 (7,5 m tief; Nr. 4 in Naturholz) | `Hausbuch_Moenchsufer_54.md`, `Wohnungsbuch_Zunftgasse_14.md`, `Hausbuch_Blandovikastrasse_3.md`, `Hausbuch_Blandovikastrasse_4.md`; `Gebaeudefuehrer.md` | Maße und Bauweise nach dem Bautyp im Gebäudeführer | der Gebäudeführer beschreibt den Typ, das Haus- oder Wohnungsbuch das einzelne Haus; **kein Befund** | 18.12.2026 |
 
 ## 5 · Organisationen
 
@@ -84,6 +85,7 @@
 | Satzanfang „An Spieltagen kehrt sich das um“: gleicher Satz zur Arena im Themenband und im Viertelband | `Themenband_Wirtschaft_und_Handel.md`, `Viertelband_Nord.md` | ein Satz an einer Stelle | gilt für die Wirtschaft der Stadt wie für das Viertel; **kein Befund** | 17.12.2026 |
 | Notizen Hausbuch_Blandovikastrasse_3 und Hausbuch_Blandovikastrasse_4: zwei Häuser derselben Straße, nur die Hausnummer verschieden | `Hausbuch_Blandovikastrasse_3.md`, `Hausbuch_Blandovikastrasse_4.md` | keine Notizen, die sich nur in der Schreibweise unterscheiden | Tristans und Justines Häuser stehen sich gegenüber; **kein Befund** | 17.12.2026 |
 | Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog) | – | einheitliche typ-Werte | es gibt jeweils nur eine solche Notiz; **kein Befund** | 17.12.2026 |
+| Satzanfang „Die Wechselwirkung führen …“: gleicher Verweissatz auf die Netze bei jeder Person in allen Kurzprofilbänden | alle `Kurzprofile_*.md` | ein Satz an einer Stelle | fester Verweis auf die Netze nach dem Bauplan der Kurzprofile; **kein Befund** | 18.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 

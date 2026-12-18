@@ -127,7 +127,7 @@ Ihr Tag: um sieben in der Praxis, Labor vorbereiten, Post sichten; Sprechstunde 
 
 ### V · Herkunft und Familie
 
-Catalina ist 1991 in Gartenfeld geboren und im Bahnhofsviertel aufgewachsen. Ihr Vater ist Fahrdienstleiter am Bahnhof, ihre Mutter kam als junge Pflegefachfrau aus Spanien ins Krankenhaus des Tals und blieb; von ihr hat Catalina den Vornamen, die Haare und das Spanische, das sie mit ihrem Sohn spricht. Zum Curling kam sie mit zwölf über eine Schulfreundin, deren Großvater Steine schärfte. Verheiratet ist sie seit 2018 mit einem Elektriker der Stadtwerke; ihr Sohn ist vier und geht in die Kita in Gartenfeld. Sie wohnen in einer Altbauwohnung im dritten Stock mit Blick auf die Gleise, und der Sohn kennt jeden Zug, der dort hält, beim Namen. Ihre Eltern wohnen zwei Straßen weiter und holen den Enkel ab, wenn die Hausbesuche länger dauern.
+Catalina ist 1991 in Gartenfeld geboren und im Bahnhofsviertel aufgewachsen. Ihr Vater ist Fahrdienstleiter am Bahnhof, ihre Mutter kam als junge Pflegefachfrau aus Spanien ins Krankenhaus des Tals und blieb; von ihr hat Catalina den Vornamen, die Haare und das Spanische, das sie mit ihrem Sohn spricht. Zum Curling kam sie mit zwölf über eine Schulfreundin, deren Großvater Steine schärfte. Verheiratet ist sie seit 2018 mit einem Elektriker der Stadtwerke; ihr Sohn ist vier und geht in die Kita in Gartenfeld. Sie wohnen in einem schmalen Reihenhaus mit Garten am Feldrand von Gartenfeld, und vom Kinderzimmer aus sieht der Sohn die Züge ins Vorland, die er alle beim Namen kennt. Ihre Eltern wohnen noch im Bahnhofsviertel und holen den Enkel ab, wenn die Hausbesuche länger dauern.
 
 ### VI · Rolle im Gefüge
 
@@ -155,7 +155,7 @@ Catalina ist die Person, an der in der Praxis alles vorbeigeht. Für Valérie is
 | **Beruf** | Medizinische Fachangestellte am Empfang: Telefon, Termine, Rückrufe, Aufnahme |
 | **Körpergröße** | 1,67 m |
 | **Beziehungsstatus** | in einer Beziehung mit einem Mann, dessen Namen in der Praxis niemand kennt |
-| **Zugehörigkeiten** | Firbrook HK, dritte Frauenmannschaft, Kreisläuferin |
+| **Zugehörigkeiten** | Freizeitmannschaft der Frauen im Handball, Kreisläuferin |
 
 ### II · Erscheinung und Auftreten
 
@@ -175,7 +175,7 @@ Kayleigh hat nach der Realschule an den MacCorquodale-Schulen Medizinische Facha
 
 ### V · Herkunft und Familie
 
-Kayleigh ist 1997 in der Altwiek geboren, als älteste von drei Schwestern; ihr Vater kommt aus einer der alten Fischerfamilien, ist Hausmeister am Schulzentrum und stellt nach Feierabend noch Reusen in die Firwater, ihre Mutter arbeitet im Supermarkt an der Sveinssonstraße. Den Handball hat sie aus der Wiek, wo er im Verein vor fast hundert Jahren angefangen hat, und mit sieben stand sie zum ersten Mal in der Halle. Ihre Schwestern spielen beide auch, eine in der A-Jugend. Ihre Familie wohnt drei Straßen weiter, und sonntags nach dem Spiel isst sie bei den Eltern, mit Eis auf dem Knie. Sie selbst wohnt allein unter dem Dach eines alten Fischerhauses mit Blick auf die Firwater; die Treppe ist so steil, dass sie montags nach dem Spiel rückwärts hinuntergeht. Was sie geprägt hat, ist die Küche der Mutter, in der immer jemand mehr am Tisch saß als eingeplant.
+Kayleigh ist 1997 in der Altwiek geboren, als älteste von drei Schwestern; ihr Vater kommt aus einer der alten Fischerfamilien, ist Hausmeister am Schulzentrum und stellt nach Feierabend noch Reusen in die Firwater, ihre Mutter arbeitet im Supermarkt an der Sveinssonstraße. Den Handball hat sie aus der Wiek, wo er im Verein vor fast hundert Jahren angefangen hat, und mit sieben stand sie zum ersten Mal in der Halle. Ihre Schwestern spielen beide auch, eine in der A-Jugend. Ihre Familie wohnt drei Straßen weiter, und sonntags nach dem Spiel isst sie bei den Eltern, mit Eis auf dem Knie. Sie selbst wohnt allein unter dem Dach eines alten Fischerhauses mit Blick über die Dächer zur weißen Kirche; die Treppe ist so steil, dass sie montags nach dem Spiel rückwärts hinuntergeht. Was sie geprägt hat, ist die Küche der Mutter, in der immer jemand mehr am Tisch saß als eingeplant.
 
 ### VI · Rolle im Gefüge
 

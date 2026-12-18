@@ -30,7 +30,7 @@
 
 ## 1 · Grundstück
 
-**Lage.** Das Haus steht ganz hinten in Glenhaven, auf der Südseite der **Blandovikastraße**, dort, wo sie am **Esunertosplatz** mit der Endhaltestelle ausläuft. Es ist das erste Haus der Straße auf dieser Seite. Im Westen grenzt der **Bauernhof an der Blandovikastraße 2** mit seiner Hofstelle an, im Osten folgt nach gut 15 m Garten die **Nr. 6**. Schräg gegenüber, auf der Nordseite, steht die **Nr. 3**, in der Tristan Gallant wohnt. Bis zum Café am Litumaraplatz sind es rund 5,4 km, zehn Minuten mit dem Auto.
+**Lage.** Das Haus steht am Ortseingang von Glenhaven, auf der Südseite der **Blandovikastraße**, nahe dem **Esunertosplatz** mit der Endhaltestelle. Im Westen grenzt der **Bauernhof an der Blandovikastraße 2** mit seiner Hofstelle an, im Osten folgt nach gut 15 m Garten die **Nr. 6**. Schräg gegenüber, auf der Nordseite, steht die **Nr. 3**, in der Tristan Gallant wohnt. Bis zum Café am Litumaraplatz sind es rund 5,4 km, zehn Minuten mit dem Auto.
 
 **Zuschnitt.** Ein Rechteck von rund **27 m Breite** an der Straße und **40 m Tiefe** nach Süden, rund 1.080 m². Vorn liegt das Haus mit der Veranda nah an der Straße, daneben im Osten die Einfahrt mit dem **Carport**, dahinter der Garten bis an die Südgrenze, am Ende das Holz unter den Fichten.
 

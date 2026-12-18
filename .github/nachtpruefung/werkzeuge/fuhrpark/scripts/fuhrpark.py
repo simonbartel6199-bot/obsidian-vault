@@ -195,8 +195,19 @@ def pruefen(pfad, tor=None, stell=None):
         melde('Hinweis', f, 'in der Übersicht, aber ohne eigenen Abschnitt')
     stufe = {'Fehler': 0, 'Rückfrage': 1, 'Hinweis': 2}
     bef.sort(key=lambda b: (stufe[b['stufe']], b['fahrzeug']))
+    # Nulltreffer nicht als bestanden ausgeben (Befund TECH-0001, 18.12.2026)
+    if not ueb and not abs_:
+        status = 'nicht_ausgewertet'; grund = 'keine Übersicht mit Spalte Funkrufname und keine Abschnitte „### Funkrufname · Typ · Baujahr · Stellplatz“ erkannt; das Dokument folgt nicht dem Schema der Einsatzfahrzeuge'
+    elif not ueb or not abs_:
+        status = 'teilweise_ausgewertet'; grund = ('keine Übersicht mit Spalte Funkrufname: Abgleich Übersicht ↔ Abschnitt nicht möglich' if not ueb
+                                                   else 'keine Abschnitte im Schema: nur die Übersicht geprüft')
+    else:
+        status = 'ausgewertet'; grund = ''
+    z = {s: sum(b['stufe'] == s for b in bef) for s in stufe}
+    z['status'] = status
+    if grund: z['grund'] = grund
     return {'dokument': os.path.basename(pfad), 'fahrzeuge_uebersicht': len(ueb), 'abschnitte': len(abs_),
-            'befunde': bef, 'zusammenfassung': {s: sum(b['stufe'] == s for b in bef) for s in stufe}}
+            'befunde': bef, 'zusammenfassung': z}
 
 
 def geraet(typ, gegenstand):
@@ -233,7 +244,7 @@ def main():
         r = geraet(a[1], a[2])
     elif cmd == 'liste':
         _, ueb, abs_ = lesen(a[1])
-        r = {'uebersicht': ueb, 'abschnitte': [{k: v for k, v in x.items() if k not in ('text',)} | {'felder': list(x['felder'])} for x in abs_]}
+        r = {'uebersicht': ueb, 'abschnitte': [{k: v for k, v in x.items() if k not in ('text',)} | {'felder': list(x['felder']), 'codes': sorted(x['codes'])} for x in abs_]}
     else:
         print(__doc__); sys.exit(1)
     js = json.dumps(r, ensure_ascii=False, indent=1)

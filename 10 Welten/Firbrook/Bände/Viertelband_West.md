@@ -119,7 +119,7 @@ Die Häuser im Einzelnen im Gebäudeführer (ST-26 bis ST-28), Lage und Verlauf 
 |---|---|---|
 | **Steinarplatz** | der Platz vor der alten Kirche, unter den Linden des Kirchhofs | Steinar, dem Fischer, der um 1170 die Kirche baute |
 | **Netzgasse** | die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netzschuppen | den Netzen der Fischer, die hier zum Trocknen hingen |
-| **Bootsweg** | der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe (ca. 1,0 km), dann als Feldweg von 4 m über die Felder des Außengebiets West bis an die Firwater (ca. 2,1 km), dort, wo die Bucht gewesen sein soll | dem Weg der Fischer zu ihren Booten |
+| **Bootsweg** | der Feldweg von 4 m, der am Stadtrand am Westende der Groppenstraße beginnt und über die Felder des Außengebiets West bis an die Firwater führt (ca. 2,1 km), dort, wo die Bucht gewesen sein soll | dem Weg der Fischer zu ihren Booten |
 
 Die übrigen Wohnstraßen, rund **118** Stücke mit zusammen rund **29 km**, 6 m breit und leicht geschwungen, bilden mit dem Bootsweg **28** Straßen. Zwei tragen die Namen von Menschen der Wiek, die übrigen die Namen von Fischen, Booten und Netzen; kurze Stücke heißen Gasse.
 

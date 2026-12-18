@@ -155,7 +155,7 @@ Christophe ist 1970 in Neelville geboren, als Sohn eines Landwirts von einem der
 
 ### VI · Rolle im Gefüge
 
-Für Maëlle ist Christophe der Vater, der ihr die erste Stoppuhr in die Hand gedrückt hat und bis heute bei fast jedem Rennen auf der Haupttribüne an der Start-Ziel-Geraden sitzt, oberste Reihe, und die Rundenzeiten von Hand mitschreibt; unter jedes Rennbild schreibt er ihre Zeit, auf die Hundertstel. Für Maxime ist er der, der am Sonntagstisch von den Uhren erzählt. Man begegnet ihm in der Werkstatt am Anger, auf der Haupttribüne am Ring und mit der Tuba bei jedem Fest auf dem Anger. Er weiß, welche Standuhr im Vorland in welchem Haus steht und wann sie zuletzt gelaufen ist. Fehlt er, stehen die alten Uhren im Vorland still, und Maëlle sieht in der Startaufstellung keine grüne Jacke in der obersten Reihe der Haupttribüne. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Neelville|Örtliches Netz Neelville]].
+Für Maëlle ist Christophe der Vater, der ihr die erste Stoppuhr in die Hand gedrückt hat und bis heute bei fast jedem Rennen an der Strecke steht, am Zaun an der Start-Ziel-Geraden, und die Rundenzeiten von Hand mitschreibt; unter jedes Rennbild schreibt er ihre Zeit, auf die Hundertstel. Für Maxime ist er der, der am Sonntagstisch von den Uhren erzählt. Man begegnet ihm in der Werkstatt am Anger, an der Strecke am Ring und mit der Tuba bei jedem Fest auf dem Anger. Er weiß, welche Standuhr im Vorland in welchem Haus steht und wann sie zuletzt gelaufen ist. Fehlt er, stehen die alten Uhren im Vorland still, und Maëlle sieht in der Startaufstellung keine grüne Jacke am Zaun. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Neelville|Örtliches Netz Neelville]].
 
 ### VII · Eigenheiten
 
@@ -196,7 +196,7 @@ Véronique arbeitet bei der Kriminalpolizei der Polizeiinspektion an der Ategnat
 
 ### V · Herkunft und Familie
 
-Véronique ist 1972 in Candlewick geboren und am Hang zwischen den Bergmannshäusern aufgewachsen, als ältere von zwei Töchtern eines Steigers und einer Pflegefachfrau im Krankenhaus des Tals. Vom Vater hat sie die Geduld unter Tage, der jeden Morgen zweimal prüfte, was er schon einmal geprüft hatte. Nach dem Abitur ging sie zur Polizei, lernte außerhalb des Tals und kam als junge Polizeikommissarin zurück an die Inspektion; zur Kriminalpolizei wechselte sie, als Maxime in die Schule kam. Ihre Eltern leben noch in Candlewick, die jüngere Schwester ebenfalls, und jeden zweiten Sonntag fährt sie nach dem Essen noch zu ihnen hinauf. Ihre Familie heute sind Christophe, Maëlle und Maxime.
+Véronique ist 1972 in Candlewick geboren und am Hang zwischen den Bergmannshäusern aufgewachsen, als ältere von zwei Töchtern eines Mineurs im Tunnelbau und einer Pflegefachfrau im Krankenhaus des Tals. Vom Vater hat sie die Geduld unter Tage, der jeden Morgen zweimal prüfte, was er schon einmal geprüft hatte. Nach dem Abitur ging sie zur Polizei, lernte außerhalb des Tals und kam als junge Polizeikommissarin zurück an die Inspektion; zur Kriminalpolizei wechselte sie, als Maxime in die Schule kam. Ihre Eltern leben noch in Candlewick, die jüngere Schwester ebenfalls, und jeden zweiten Sonntag fährt sie nach dem Essen noch zu ihnen hinauf. Ihre Familie heute sind Christophe, Maëlle und Maxime.
 
 ### VI · Rolle im Gefüge
 
@@ -212,7 +212,7 @@ Für Maëlle ist Véronique die Mutter, von der sie das Nachfragen und die Zähi
 
 ## Christophe und Véronique · Gemeinsam
 
-**Kennenlernen.** Am dritten Samstag im September 1991, beim Almabtrieb der Nord- und Westalmen nach Neelville. Véronique war mit Freundinnen aus Candlewick fast zwanzig Kilometer über die Stadt herübergeradelt, um den Viehscheid am Matugenaplatz zu sehen, und nach dem Umzug war ihr Fahrrad weg. Christophe, der an diesem Wochenende von der Lehre zu Hause war und mit der Blaskapelle gespielt hatte, fand es hinter dem Probenraum an die Wand gelehnt, wo es jemand nach dem Fest vergessen hatte. Sie sagt bis heute, es war ihr erster gelöster Fall; er sagt, es war seiner.
+**Kennenlernen.** Am dritten Samstag im September 1991, beim Almabtrieb der Nord- und Westalmen nach Neelville. Véronique war mit Freundinnen aus Candlewick gut zwanzig Kilometer über die Stadt herübergeradelt, um den Viehscheid am Matugenaplatz zu sehen, und nach dem Umzug war ihr Fahrrad weg. Christophe, der an diesem Wochenende von der Lehre zu Hause war und mit der Blaskapelle gespielt hatte, fand es hinter dem Probenraum an die Wand gelehnt, wo es jemand nach dem Fest vergessen hatte. Sie sagt bis heute, es war ihr erster gelöster Fall; er sagt, es war seiner.
 
 **Ehe und Haus.** Ein paar Jahre waren beide außerhalb, er in der Lehre und beim Meister, sie in der Ausbildung, und sahen sich an den Wochenenden in Neelville. Geheiratet haben sie 1994 in der Kirche am Anger, und die Blaskapelle spielte ohne ihren Tubisten. 1995 übernahm Christophe die Werkstatt am Matugenaplatz, und sie zogen in das Haus in den Gassen, in dem sie bis heute wohnen. 1998 kam Maëlle, 2002 Maxime.
 

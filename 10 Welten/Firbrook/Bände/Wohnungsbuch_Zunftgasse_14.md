@@ -20,7 +20,7 @@
 | **Wohnfläche** | rund 48 m² |
 | **Geschoss der Wohnung** | Dachgeschoss über dem ersten Obergeschoss |
 | **Zimmerzahl** | zwei Zimmer (Wohnküche mit Gaube, Schlafzimmer), Bad, Flur, Abstellraum |
-| **Baujahr des Hauses** | um 1620; Ladenfront mit Schaufenster aus den 1890er-Jahren |
+| **Baujahr des Hauses** | um 1620 auf älterem Kern neu aufgebaut; Ladenfront mit Schaufenster aus den 1890er-Jahren |
 | **Bewohner** | Esme Bartel, allein, seit Herbst 2022 |
 | **Eigentum oder Miete** | Miete, rund 650 € warm; Vermieterin ist Käthe MacDonald aus dem ersten Stock |
 
@@ -28,7 +28,7 @@
 
 ## 1 · Das Gebäude
 
-Die Zunftgasse 14 ist eines der Fachwerkhäuser der Gassen: ein steinernes Erdgeschoss, darüber ein Fachwerkgeschoss und das steile Dach, gebaut um 1620, mit Biberschwanz, **traufständig** zur Gasse und rund 10 m breit. Die Hölzer sind **ochsenblutrot**, die Gefache **cremeweiß**. Im Erdgeschoss liegt hinter einer Ladenfront mit Schaufenster das französische Café **La Brioche**; Ladenfront und Schaufenster sind in den 1890er-Jahren eingesetzt worden, wie in vielen Häusern der Gassen. Ein eigenes Hausbuch hat das Haus nicht; die Bebauung der Gassen beschreiben der [[Viertelband_Altstadt#Die Bebauung|Viertelband Altstadt]] und der Gebäudeführer (ST-01).
+Die Zunftgasse 14 ist eines der Fachwerkhäuser der Gassen: ein steinernes Erdgeschoss, darüber ein Fachwerkgeschoss und das steile Dach, um 1620 auf älterem Kern neu aufgebaut, mit Biberschwanz, **traufständig** zur Gasse und rund 10 m breit. Die Hölzer sind **ochsenblutrot**, die Gefache **cremeweiß**. Im Erdgeschoss liegt hinter einer Ladenfront mit Schaufenster das französische Café **La Brioche**; Ladenfront und Schaufenster sind in den 1890er-Jahren eingesetzt worden, wie in vielen Häusern der Gassen. Ein eigenes Hausbuch hat das Haus nicht; die Bebauung der Gassen beschreiben der [[Viertelband_Altstadt#Die Bebauung|Viertelband Altstadt]] und der Gebäudeführer (ST-01).
 
 ---
 

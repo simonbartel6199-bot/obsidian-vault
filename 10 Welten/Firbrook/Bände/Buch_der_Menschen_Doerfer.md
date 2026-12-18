@@ -83,7 +83,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Glenhaven, Abschnitt 2.2.*
 
-**Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.
+**Keren Gauvin (42), Vorsitzende der SG Glenhaven-Candlewick** — Vermessungstechnikerin im Bauamt der Stadt und führt dort den Vermessungstrupp; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.
 
 **Xenia Stavrou (48), Taverne Stavrou im Vereinsheim der SG** — kam als junge Köchin für eine Saison in die Lodges und blieb; führt seit 2009 die Gaststätte am Sportplatz. Kocht nach jedem Heimspiel ein Blech Pastitsio für beide Mannschaften und kennt die Tabelle der Liga besser als der Trainer. Will ihre Mutter einmal zu einem Heimspiel ins Tal holen.
 

@@ -85,7 +85,7 @@
 
 **Mutter: Alison MacPherson (58),** Bäuerin. Sie ist auf dem Hof groß geworden und führt ihn zusammen mit Dónal. Am liebsten steht sie in der Käserei, aber wie alle auf dem Hof packt sie an, wo es gerade fehlt. Mit Rhiannon streitet sie gern und gründlich über Weideführung und Zucht und lässt sie trotzdem machen.
 
-**Vater: Dónal MacPherson (60),** Landwirt. Er hat in den Hof eingeheiratet, Alisons Namen angenommen und führt den Hof mit ihr. Er ist im Stall, auf der Weide und am Marktstand so zu Hause wie sie; wenn eine Maschine streikt, holt man meistens ihn.
+**Vater: Dónal MacPherson (60),** Landwirt. Er hat in den Hof eingeheiratet, Alisons Namen angenommen und führt den Hof mit ihr. Er ist im Stall, auf der Weide und am Marktstand so zu Hause wie sie; wenn eine Maschine streikt, holt man ihn, und er holt meistens Cilian dazu.
 
 **Großvater: Peadar MacPherson (86).** Alisons Vater; hat den Hof an Alison und Dónal übergeben und lebt mit seiner Frau in Wohnhaus 2. Er hilft noch mit, wo er kann, steht fast jeden Tag am Weidezaun und weiß zu jedem Tier, von welcher Kuh es abstammt.
 

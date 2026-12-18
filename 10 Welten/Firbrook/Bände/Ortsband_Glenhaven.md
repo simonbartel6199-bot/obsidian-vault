@@ -132,7 +132,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 
 | Verbindung | Takt | Fahrzeit |
 |---|---|---|
-| Straßenbahnlinie 2, Endhaltestelle am Dorfplatz | alle 10 Minuten wie alle Linien | rund 18 Minuten bis zum Hauptplatz (5,4 km) |
+| Straßenbahnlinie 2, Endhaltestelle am Dorfplatz | alle 10 Minuten, abends und sonntags alle 15, in Wochenendnächten stündlich | rund 18 Minuten bis zum Hauptplatz (5,4 km) |
 | Passbus Pilgrims Pass, Haltestelle an der Hauptstraße | alle 2 Stunden, solange der Pass befahrbar ist | rund 9 km bis zur Passhöhe |
 | Landstraße in die Stadt | — | — |
 

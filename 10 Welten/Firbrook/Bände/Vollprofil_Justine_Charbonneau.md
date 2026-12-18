@@ -103,7 +103,7 @@
 
 ### VI · Wohnen
 
-**Wo und seit wann.** Seit Herbst 2022 wohnt Justine ganz hinten in Glenhaven, in der **Blandovikastraße 4**, dort, wo die Straße am Esunertosplatz ausläuft. Das Haus ist ein Holzcottage mit Feldsteinsockel, Zedernschindeln und einem Kamin, der im Winter fast nie ausgeht. Davor hat es eine Veranda, auf der zwei Stühle stehen, obwohl meistens nur einer gebraucht wird. Eingezogen ist sie, als sie nach drei Jahren draußen zurückkam, ein halbes Jahr bevor das Café aufmachte. Morgens fährt sie zehn Minuten in die Stadt, abends zehn Minuten wieder hinaus, und irgendwo dazwischen wird es jedes Mal ruhiger.
+**Wo und seit wann.** Seit Herbst 2022 wohnt Justine am Ortseingang von Glenhaven, in der **Blandovikastraße 4**, nahe dem Esunertosplatz. Das Haus ist ein Holzcottage mit Feldsteinsockel, Zedernschindeln und einem Kamin, der im Winter fast nie ausgeht. Davor hat es eine Veranda, auf der zwei Stühle stehen, obwohl meistens nur einer gebraucht wird. Eingezogen ist sie, als sie nach drei Jahren draußen zurückkam, ein halbes Jahr bevor das Café aufmachte. Morgens fährt sie zehn Minuten in die Stadt, abends zehn Minuten wieder hinaus, und irgendwo dazwischen wird es jedes Mal ruhiger.
 
 **Form.** Das ganze Haus ist gemietet, rund 750 € warm. Das ist nicht wenig, aber jeden Euro wert.
 

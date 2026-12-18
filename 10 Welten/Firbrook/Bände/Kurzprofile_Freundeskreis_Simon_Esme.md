@@ -277,7 +277,7 @@ Kira führt Blumen Pendleton in der Ó-Ceallaigh-Straße 30, gegenüber dem Kran
 
 ### V · Herkunft und Familie
 
-Kira ist 1997 in Klosterbrunn geboren und über dem Laden aufgewachsen. Ihre Großmutter hat Blumen Pendleton 1971 gegründet, als das Krankenhaus noch kleiner war, ihre Mutter kam als Studentin aus Malta ins Tal, ist heute Lehrerin für Englisch am MacCorquodale-Gymnasium und heiratete den Sohn des Hauses. Kira lernte nach der Realschule an den MacCorquodale-Schulen Floristin bei ihrer Großmutter, von 2013 bis 2016, machte 2018 den Ausbilderschein und übernahm im selben Jahr den Laden, als die Großmutter mit achtzig aufhörte. Esme war 2019 ihre erste Auszubildende. Die Großmutter lebt noch und kommt jeden Donnerstag in den Laden, um die Kränze zu prüfen; die Eltern wohnen im Mönchsufer.
+Kira ist 1997 in Klosterbrunn geboren und über dem Laden aufgewachsen. Ihre Großmutter hat Blumen Pendleton 1971 gegründet, als das Krankenhaus noch kleiner war, ihre Mutter kam als Studentin aus Malta ins Tal, ist heute Lehrerin für Englisch am MacCorquodale-Gymnasium und heiratete den Sohn des Hauses. Kira lernte nach der Realschule an den MacCorquodale-Schulen Floristin bei ihrer Großmutter, von 2013 bis 2016, machte 2018 den Ausbilderschein und übernahm im selben Jahr den Laden, als die Großmutter mit achtzig aufhörte. Esme war 2019 ihre erste Auszubildende. Die Großmutter lebt noch und kommt jeden Donnerstag in den Laden, um die Kränze zu prüfen; die Eltern wohnen am Mönchsufer.
 
 ### VI · Rolle im Gefüge
 
@@ -401,11 +401,11 @@ Maïka unterrichtet an der Grundschule Fischerwiek im Schulzentrum ([[Themenband
 
 ### V · Herkunft und Familie
 
-Maïka ist 2000 in Gartenfeld geboren, als Tochter einer Vermessungstechnikerin im Bauamt und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte sie Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest. Die Eltern wohnen noch in Gartenfeld.
+Maïka ist 2000 in Gartenfeld geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die mit Arianes Mutter im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brüder, Zwillinge. Nach dem Abitur 2019 an den MacCorquodale-Schulen studierte sie Lehramt an Grundschulen außerhalb des Tals, machte 2024 den Master und danach das Referendariat an der Grundschule Fischerwiek; seit Anfang 2026 ist sie dort fest. Die Eltern wohnen noch in Gartenfeld.
 
 ### VI · Rolle im Gefüge
 
-Für Esme ist Maïka die Partnerin am Sonntag: Maïka erzählt die Geschichte, Esme macht die Deko dazu, und Maïka speichert jede Deko-Idee, die Esme unter der Woche hat. Sie ist ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist. Man begegnet ihr in ihrem Klassenzimmer, samstags in Esmes Gaube am kleinen Esstisch und sonntags vorn in der weißen Kirche mit der Ukulele. Fehlt sie, gibt es am Sonntag eine Deko ohne Geschichte. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek|Örtliches Netz Fischerwiek]].
+Für Esme ist Maïka die Partnerin am Sonntag: Maïka erzählt die Geschichte, Esme macht die Deko dazu, und Maïka speichert jede Deko-Idee, die Esme unter der Woche hat. Sie ist ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist. Man begegnet ihr in ihrem Klassenzimmer, samstags in Esmes Gaube am schmalen Tisch und sonntags vorn in der weißen Kirche mit der Ukulele. Fehlt sie, gibt es am Sonntag eine Deko ohne Geschichte. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Fischerwiek|Örtliches Netz Fischerwiek]].
 
 ### VII · Eigenheiten
 

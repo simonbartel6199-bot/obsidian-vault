@@ -33,21 +33,21 @@
 
 ### Entfernungen
 
-Luftlinie vom Hauptplatz.
+Luftlinie vom Hauptplatz bis zur Mitte des Ziels, auf dem Stadtplan gemessen.
 
 | Ziel | Entfernung | Wofür |
 |---|---|---|
 | Krankenhaus | ca. 1,0 km | Notfall, Geburt, Fachärzte |
 | Kloster | ca. 1,5 km | Gottesdienst, Hochschule |
-| Bahnhof | ca. 2,5 km | Bahn und Busbahnhof, alles außerhalb des Tals |
-| Burghügel | ca. 2,7 km | Burg, Feste, Sonnenfeuer |
-| Glenhaven | ca. 5,3 km | Straßenbahn, Gasthäuser an der Rennstrecke |
-| Rennstrecke | ca. 5,4 km | Veranstaltungen, Linie E |
+| Bahnhof | ca. 2,1 km | Bahn und Busbahnhof, alles außerhalb des Tals |
+| Burghügel | ca. 2,2 km | Burg, Feste, Sonnenfeuer |
+| Glenhaven | ca. 5,0 km | Straßenbahn, Gasthäuser an der Rennstrecke |
+| Rennstrecke | ca. 4,9 km | Veranstaltungen, Linie E |
 | Kranichsee | ca. 6,9 km | Ausflug, im Winter Eis |
 | Candlewick | ca. 8,3 km | Schaubergwerk, Passbus Pilgrims Pass |
-| Blauer Karsee | ca. 9,1 km | Wandern |
+| Blauer Karsee | ca. 9,2 km | Wandern |
 | Salzpass / Pilgrims Pass | ca. 10,6 / 11,1 km | die beiden Straßen aus dem Tal über die Berge |
-| Neelville | ca. 11,5 km | Hofläden, Regionalbus, Bahn |
+| Neelville | ca. 11,4 km | Hofläden, Regionalbus, Bahn |
 | außerhalb des Tals | jenseits der Engstelle oder der Pässe | was das Tal nicht selbst hat |
 
 **Das Gebirge hat die Stadt gegründet, und es formt sie bis heute.**
@@ -405,7 +405,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 **Am Nachmittag** fährt er zurück. Vom Hof aus sieht er die Hänge, die über dem dunklen Nadelwald in Bändern golden leuchten, wo die Lärchen stehen, und unten im Tal die gelben und roten Pappeln und Ahorne an der Firwater. Es riecht nach Laub, Kartoffelfeuer und Holzrauch.
 
-**Abends** wird es früh dunkel. Wenige Wochen später, am elften November, ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg. Am Morgen danach liegt auf den Gipfeln der erste Schnee. Ende November hebt die Feuerwehr den Obelisken vom Brunnen und stellt den Baum hinein.
+**Abends** wird es früh dunkel. Wenige Wochen später, am elften November, ziehen die Kinder mit Laternen zum Martinsfeuer, im Wechsel auf dem Stadtplatz und auf der Burg. Um diese Zeit fällt im Tal der erste Schnee; auf den Gipfeln liegt er schon seit September. Ende November hebt die Feuerwehr den Obelisken vom Brunnen und stellt den Baum hinein.
 
 ---
 

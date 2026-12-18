@@ -151,7 +151,7 @@ Am Wochenende fährt sie, wenn der Plan es will, und an freien Tagen ist sie auf
 
 ### V · Herkunft und Familie
 
-Ariane ist 2003 am westlichen Rand von Gartenfeld geboren, im letzten Haus an der Ausfallstraße vor den Feldern. Ihre Mutter ist Vermessungstechnikerin bei der Stadt, ihr Vater Bäcker in einer Backstube in Gartenfeld; er stand jeden Morgen um drei auf, und sie ist mit dem Gedanken groß geworden, dass Arbeit im Dunkeln anfängt. Von ihm kann sie Hefezopf backen, den besten am Küchentisch der MacPhersons. Ein jüngerer Bruder geht noch aufs Schulzentrum und fährt jeden Morgen mit ihrem Zug, wenn sie Frühschicht hat, ohne je zu sagen, dass die Lokführerin seine Schwester ist.
+Ariane ist 2003 am westlichen Rand von Gartenfeld geboren, im letzten Haus an der Ausfallstraße vor den Feldern. Ihre Mutter ist Vermessungstechnikerin im Bauamt der Stadt, im Trupp von Keren Gauvin, mit Maïka Robins Mutter als Kollegin; ihr Vater Bäcker in einer Backstube in Gartenfeld; er stand jeden Morgen um drei auf, und sie ist mit dem Gedanken groß geworden, dass Arbeit im Dunkeln anfängt. Von ihm kann sie Hefezopf backen, den besten am Küchentisch der MacPhersons. Ein jüngerer Bruder geht noch aufs Schulzentrum und fährt jeden Morgen mit ihrem Zug, wenn sie Frühschicht hat, ohne je zu sagen, dass die Lokführerin seine Schwester ist.
 
 Die Familie hat nie im selben Rhythmus geschlafen: Der Vater ging um drei, die Mutter um sieben, die Kinder um halb acht. Gemeinsam gegessen wurde am Nachmittag, wenn der Vater ausgeschlafen hatte, und so ist es bei Ariane bis heute: Ihr Abendessen ist um vier.
 
@@ -231,7 +231,7 @@ Nach dem Abitur am Schulzentrum ging sie zur Ausbildung als Brauerin und Mälzer
 
 ### VI · Rolle im Gefüge
 
-Für Cilian ist Ciannait die engste Freundin aus der Band und die, mit der er über Musik redet, über Blues und Country und alles, was sie im Proberaum hören, wenn die anderen gegangen sind. Sie hält den Takt, er den Bass, und nach den Proben bleiben die beiden oft als Letzte, weil noch ein Kabel wackelt oder ein Ständer klemmt und Cilian das nicht so lassen kann. Sie wartet, bis er fertig ist. Er trinkt ihr Bier am liebsten, und die erste Flasche jedes Suds gehört ihm.
+Für Cilian ist Ciannait die engste Freundin aus der Band und die, mit der er über Musik redet, über Blues und Country und die Platten, die im Proberaum laufen, wenn die anderen schon weg sind. Am Schlagzeug gibt sie den Takt vor, auf den sich sein Bass legt; nach den Proben sind sie meist die Letzten im Raum, weil Cilian an keinem wackelnden Kabel vorbeikommt, und sie wartet, bis er fertig ist. Er trinkt ihr Bier am liebsten, und die erste Flasche jedes Suds gehört ihm.
 
 Für die Band ist sie das Fundament und die, die einzählt. Für Bruder Dominic ist sie die Brauerin, der er die Kessel überlässt, wenn er Führungen hat. Rhiannon kennt sie über Cilian und vom Weihnachtsmarkt.
 
@@ -289,7 +289,7 @@ Ihr Wunsch für sich selbst: den Meisterbrief, bevor sie dreißig wird, damit si
 
 Saoirse arbeitet als Gesellin in der Landmaschinenwerkstatt von Wade Coombs am Ortsrand von Glenhaven ([[Ortsband_Glenhaven|Ortsband Glenhaven]]). Sie ist die für die neue Elektronik: Diagnose am Laptop, Sensoren, Steuergeräte, alles, was in Traktoren nach 2010 steckt. Wenn eine Maschine auf einem Hof liegen bleibt, fährt sie mit dem Werkstattwagen hin; wenn Teile fehlen, findet sie sie, beim Händler, bei der Genossenschaft der Höfe oder in einer alten Scheune, wo noch ein Traktor desselben Baujahrs steht.
 
-Ihr Tag beginnt um sieben in der Werkstatt, in der Heuernte im Juli und August oft früher und länger, weil dann keine Maschine stehen darf. Im Herbst kommen die Mähdrescher und die Rundballenpresse der Genossenschaft, im Winter die Räumfahrzeuge. Morgens und abends fährt sie die rund 13 km zwischen Gartenfeld und Glenhaven mit dem Motorrad, einer Triumph Speed Twin 900, im Winter, wenn Schnee liegt, mit dem Bus.
+Ihr Tag beginnt um sieben in der Werkstatt, in der Heuernte im Juli und August oft früher und länger, weil dann keine Maschine stehen darf. Im Herbst kommen die Mähdrescher und die Rundballenpresse der Genossenschaft, im Winter die Räumfahrzeuge. Morgens und abends fährt sie die rund 5,4 km zwischen Gartenfeld und Glenhaven mit dem Motorrad, einer Triumph Speed Twin 900, im Winter, wenn Schnee liegt, mit der Straßenbahn.
 
 ### V · Herkunft und Familie
 

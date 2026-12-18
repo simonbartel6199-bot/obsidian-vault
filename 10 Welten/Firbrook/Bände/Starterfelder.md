@@ -94,12 +94,12 @@ Mehrere Klassen in einem Rennen.
 | 3 | Mercedes-AMG GT3 Evo | GT3 | Privatfahrerin, Stonehaven | Rita Stein (56) |
 | 4 | Audi R8 LMS GT3 Evo II | GT3 | Privatfahrerin, Halbrook | Klara Wolff (56) |
 | 8 | Porsche 911 GT3 R (992.2) | GT3 | Privatfahrer, Altenhafen | Neil Nicolas (50) |
-| 9 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Maëlle Thibodeau (siehe Vollprofil) |
+| 9 | BMW M2 Racing | BMW M2 Cup | Racing Neelville, Neelville | Maëlle Thibodeau (siehe Vollprofil) |
 | 14 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Saga Dvořák (30) |
 | 15 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Edvin Petrow (40) |
 | 17 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Maïwenn Kumar (30) |
 | 18 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Val d'Orsenne Compétition, Val d'Orsenne | Scotty Lemmens (40) |
-| 22 | BMW M2 Cup | BMW M2 Cup | Privatfahrerin, Candlewick | Éadaoin Farouk (30) |
+| 22 | BMW M2 Racing | BMW M2 Cup | Privatfahrerin, Candlewick | Éadaoin Farouk (30) |
 | 24 | Audi R8 LMS GT4 | GT4 | Saint-Aldric GT4 Racing, Saint-Aldric | Rosalia Bartholomäi (42) |
 | 25 | Audi R8 LMS GT4 | GT4 | Saint-Aldric GT4 Racing, Saint-Aldric | Jeremia Gillis (34) |
 | 27 | Ferrari 296 GT3 | GT3 | Barre Motorsport, Stonehaven | Mordecai Guillaume (45) |
@@ -112,13 +112,13 @@ Mehrere Klassen in einem Rennen.
 | 46 | BMW M240i Racing | BMW M240i Racing | Privatfahrerin, Saint-Aldric | Fay Němec (56) |
 | 47 | BMW M4 GT4 | GT4 | Blandovika Motorsport, Glenhaven | Arianwen Mahmoud (56) |
 | 48 | BMW M4 GT4 | GT4 | Blandovika Motorsport, Glenhaven | Caelan Mondschein (26) |
-| 55 | BMW M2 Cup | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Tabitha Procházka (42) |
-| 56 | BMW M2 Cup | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Maxence Desmet (34) |
+| 55 | BMW M2 Racing | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Tabitha Procházka (42) |
+| 56 | BMW M2 Racing | BMW M2 Cup | Hohenstein Cup Team, Hohenstein | Maxence Desmet (34) |
 | 57 | BMW M4 GT4 | GT4 | Ellingford GT4 Team, Ellingford | Venia Amato (24) |
 | 58 | BMW M4 GT4 | GT4 | Ellingford GT4 Team, Ellingford | Campbell Fjodorow (40) |
-| 62 | BMW M2 Cup | BMW M2 Cup | Racing Neelville, Neelville | Silvester Asselin (41) |
-| 63 | BMW M2 Cup | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Verity Jacquet (42) |
-| 64 | BMW M2 Cup | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Kynan Ducharme (50) |
+| 62 | BMW M2 Racing | BMW M2 Cup | Racing Neelville, Neelville | Silvester Asselin (41) |
+| 63 | BMW M2 Racing | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Verity Jacquet (42) |
+| 64 | BMW M2 Racing | BMW M2 Cup | Kirchacker Motorsport, Firbrook | Kynan Ducharme (50) |
 | 70 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Port Lismore Racing, Port Lismore | Liat Gerhardt (30) |
 | 71 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Port Lismore Racing, Port Lismore | Valerio Wilson (50) |
 | 77 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Privatfahrer, Ellingford | Tyson Blumenthal (40) |

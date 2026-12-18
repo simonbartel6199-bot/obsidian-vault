@@ -112,6 +112,7 @@ Was Schnee, Frost, Nebel, Hochwasser und Lawinen für Landwirtschaft, Forst, Was
 |---|---|---|
 | Wiesen, Weiden und Brachen | ca. 76 km² | überall zwischen Stadt, Feldern und Gehölzen, am weitesten im Westen und Süden |
 | Talwald, Auen und Gehölze | ca. 16 km² (ca. 14 %) | lose verteilt, als Auwald an Firwater und Mühlkanal, am Talrand in den Bergwald übergehend |
+| Bergwald | ca. 1,3 km² | am Talrand, wo die Hänge des Kessels beginnen |
 | Stadt und Glenhaven | ca. 16 km² | Mitte und Osten |
 | Felder | ca. 5 km² | sechs Fluren im Westen, Norden, Osten und Süden der Stadt |
 | Rennstrecke | ca. 2,5 km² | Südosten |

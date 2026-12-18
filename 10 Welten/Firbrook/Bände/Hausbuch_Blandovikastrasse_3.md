@@ -30,7 +30,7 @@
 
 ## 1 · Grundstück
 
-**Lage.** Das Haus steht am Westende von Glenhaven auf der **Nordseite der Blandovikastraße**, das zweite Haus auf dieser Seite, kurz bevor die Straße am **Esunertosplatz** ausläuft. Im Westen steht die **Nr. 1**, im Osten die **Nr. 5**. Schräg gegenüber auf der Südseite wohnt Justine Charbonneau in der **Nr. 4** ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]).
+**Lage.** Das Haus steht am Westende von Glenhaven auf der **Nordseite der Blandovikastraße**, das zweite Haus auf dieser Seite, am Ortseingang nahe dem **Esunertosplatz**. Im Westen steht die **Nr. 1**, im Osten die **Nr. 5**. Schräg gegenüber auf der Südseite wohnt Justine Charbonneau in der **Nr. 4** ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]).
 
 **Zuschnitt.** Ein Rechteck von rund **20 m Breite** an der Straße und **40 m Tiefe** nach Norden, rund 800 m². Vorn steht das Haus mit der Veranda nah an der Straße, im Westen daneben die Einfahrt mit dem Unterstand, dahinter der Garten bis an die Nordgrenze.
 

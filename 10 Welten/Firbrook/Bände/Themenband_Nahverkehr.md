@@ -282,7 +282,7 @@ In Neelville setzt die Lok über ein Umsetzgleis am Haltepunkt um und fährt mit
 | 1 · Talstation – Mittelstation | **ca. 2,4 km** | **ca. 855 m** | **ca. 4,5 Minuten** | **2** |
 | 2 · Mittelstation – Bergstation | **ca. 2,2 km** | **ca. 840 m** | **ca. 4 Minuten** | **2** |
 
-Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine; das ergibt **ca. 300** Personen je Stunde und Richtung. Von der Talstation bis zum Gipfel dauert es mit dem Umsteigen **ca. 15 Minuten**. Im Winter gibt es am Wochenende Schlangen.
+Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine; das ergibt **ca. 360** Personen je Stunde und Richtung. Von der Talstation bis zum Gipfel dauert es mit dem Umsteigen **ca. 15 Minuten**. Im Winter gibt es am Wochenende Schlangen.
 
 **Die Kabinen.** **Vier** zwölfeckige Kabinen, 1996 größer, aber in der alten Form nachgebaut: rot mit cremefarbenem Band, ringsum Fenster, für **ca. 60** Personen, jede mit Begleiter. Sie tragen Namen:
 

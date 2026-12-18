@@ -163,7 +163,7 @@
 | Feld | Angabe |
 |---|---|
 | **Sitz** | Neelville |
-| **Fahrzeuge** | zwei BMW M2 Cup, ein Transporter mit Doppelanhänger |
+| **Fahrzeuge** | zwei BMW M2 Racing, ein Transporter mit Doppelanhänger |
 | **Klasse** | BMW M2 Cup |
 | **Startnummern** | 9 und 62 |
 | **Teamchefin** | Marcella Renault (58) |

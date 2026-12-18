@@ -132,7 +132,7 @@ Svea steht hinter der langen Theke des Café de la Gare im Erdgeschoss des Grand
 
 ### V · Herkunft und Familie
 
-Svea ist 1999 in einer kleinen Stadt an einem Eisenbahnknoten im Norden geboren, weit außerhalb des Tals. Ihre Mutter führt die Bahnhofsbuchhandlung, ihr Vater ist Tischler; sie hat eine jüngere Schwester. Als Kind saß sie nach der Schule im Laden der Mutter und zählte die Züge. Nach dem Abitur fuhr sie fünf Jahre Saison als Barista, im Sommer an der See, im Winter in den Bergen, bis sie im Advent 2021 als Saisonkraft ans Grand Hôtel kam und im Januar blieb. Die Eltern schicken ihr jedes Jahr zum Geburtstag einen alten Fahrplan aus dem Laden, und die Schwester besucht sie jeden Sommer mit dem Nachtzug. Vom Bahnhof ihrer Kindheit hat sie die Liebe zu Abfahrten, die sie selbst nie nimmt, und die Gewohnheit, Fremde zu fragen, wohin sie fahren. Bei den Saisonstellen hat sie gelernt, an einem Ort schnell anzukommen; im Tal lernt sie zum ersten Mal, an einem Ort zu bleiben.
+Svea ist 1999 in einer kleinen Stadt an einem Eisenbahnknoten im Norden geboren, weit außerhalb des Tals. Ihre Mutter führt die Bahnhofsbuchhandlung, ihr Vater ist Tischler; sie hat eine jüngere Schwester. Als Kind saß sie nach der Schule im Laden der Mutter und zählte die Züge. Nach dem Abitur fuhr sie drei Jahre Saison als Barista, im Sommer an der See, im Winter in den Bergen, bis sie im Advent 2021 als Saisonkraft ans Grand Hôtel kam und im Januar blieb. Die Eltern schicken ihr jedes Jahr zum Geburtstag einen alten Fahrplan aus dem Laden, und die Schwester besucht sie jeden Sommer mit dem Nachtzug. Vom Bahnhof ihrer Kindheit hat sie die Liebe zu Abfahrten, die sie selbst nie nimmt, und die Gewohnheit, Fremde zu fragen, wohin sie fahren. Bei den Saisonstellen hat sie gelernt, an einem Ort schnell anzukommen; im Tal lernt sie zum ersten Mal, an einem Ort zu bleiben.
 
 ### VI · Rolle im Gefüge
 
@@ -312,7 +312,7 @@ Silvester ist ruhig, geduldig und von einer Gleichmäßigkeit, die andere zur Ve
 
 ### IV · Beruf und Alltag
 
-Silvester fährt für die Verkehrsbetriebe vom Busdepot an der Isabeaustraße aus, meist den Regionalbus Warmes Land von der Herluinstraße über die Engstelle nach Neelville und ins Vorland, manchmal den Passbus über den Salzpass ([[Themenband_Nahverkehr|Themenband Nahverkehr]]). Im Advent fährt er einen der beiden alten Busse von 1986, geschmückt mit Lichterketten und Girlanden. An den Rennwochenenden von Juni bis September fährt er für Racing Neelville den BMW M2 Cup mit der 62 im Cuprennen ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]), im Winter spielt er an zwei Abenden in der Woche Curling an der Arena. Erreichbar ist er nach Dienstschluss, am Steuer nie.
+Silvester fährt für die Verkehrsbetriebe vom Busdepot an der Isabeaustraße aus, meist den Regionalbus Warmes Land von der Herluinstraße über die Engstelle nach Neelville und ins Vorland, manchmal den Passbus über den Salzpass ([[Themenband_Nahverkehr|Themenband Nahverkehr]]). Im Advent fährt er einen der beiden alten Busse von 1986, geschmückt mit Lichterketten und Girlanden. An den Rennwochenenden von Juni bis September fährt er für Racing Neelville den BMW M2 Racing mit der 62 im Cuprennen, Klasse BMW M2 Cup ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]), im Winter spielt er an zwei Abenden in der Woche Curling an der Arena. Erreichbar ist er nach Dienstschluss, am Steuer nie.
 
 ### V · Herkunft und Familie
 

@@ -88,7 +88,7 @@ Der kleine Verein der Stadt, gegründet von Arbeitern, die bei Athletic nicht un
 | **Gegründet** | 1949 als SV Glenhaven; seit 1978 Spielgemeinschaft mit Candlewick |
 | **Mitglieder** | rund 120 |
 | **Ort** | Sportplatz mit Rasen vor dem Dorf, Blandovikastraße 35; Vereinsheim mit Umkleiden und der Taverne Stavrou |
-| **Vorsitz** | **Keren Gauvin** (42), Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes |
+| **Vorsitz** | **Keren Gauvin** (42), Vermessungstechnikerin im Bauamt der Stadt, führt dort den Vermessungstrupp; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes |
 | **Mannschaften** | eine Herrenmannschaft und eine Altherrenmannschaft; Jugend in allen Altersklassen von den Bambini bis zur A-Jugend |
 | **Liga** | unterste Amateurklasse in den Ligen des Vorlands |
 | **Feste Termine** | Stadtturnier im Hallenfußball zwischen den Jahren |
