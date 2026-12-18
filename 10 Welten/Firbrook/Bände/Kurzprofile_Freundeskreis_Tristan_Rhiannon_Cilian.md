@@ -28,7 +28,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 28 (geboren 1998) |
+| **Alter** | 28 (geboren 3. April 1998) |
 | **Wohnort** | im Sommer die Hütte auf der Ollersalm, im Winter die Kammer über dem Stall der Ranch Leduc, Glenhaven; allein |
 | **Zuordnung** | Tristans Freund aus dem Dorf; Rhiannons Freund vom Vieh |
 | **Beruf** | Hirte auf den fünf Ranches von Glenhaven; im Sommer Hirte der Ollersalm |
@@ -104,7 +104,7 @@ Fehlt er, hat die Ollersalm keinen Hirten, Tristan niemanden, der ihm den Hund a
 
 | Feld | |
 |---|---|
-| **Alter** | 23 (geboren 2003) |
+| **Alter** | 23 (geboren 12. Februar 2003) |
 | **Wohnort** | Wohnung am Bahnhof, Gartenfeld; allein |
 | **Zuordnung** | Rhiannons engste Freundin |
 | **Beruf** | Triebfahrzeugführerin bei den Firbrooker Verkehrsbetrieben, RE und Regionalbahn |
@@ -190,7 +190,7 @@ Fehlt sie, hat Rhiannon niemanden, der sie mit einem Satz bremst, und der Küche
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 1997) |
+| **Alter** | 29 (geboren 19. September 1997) |
 | **Wohnort** | Wohnung im Kanalviertel, Gartenfeld; allein |
 | **Zuordnung** | Cilians Freundin aus der Band |
 | **Beruf** | Brauerin in der Klosterbrauerei |
@@ -258,7 +258,7 @@ Fehlt sie, hat die Band keinen Takt und Cilian niemanden, mit dem er nach der Pr
 
 | Feld | |
 |---|---|
-| **Alter** | 25 (geboren 2001) |
+| **Alter** | 25 (geboren 7. Juni 2001) |
 | **Wohnort** | Hinterhauswohnung mit Garage an der Herluinstraße, Gartenfeld; allein |
 | **Zuordnung** | Cilians Freundin aus der Werkstatt |
 | **Beruf** | Land- und Baumaschinenmechatronikerin, Gesellin bei Wade Coombs in Glenhaven |
@@ -327,7 +327,7 @@ Fehlt sie, steht im Tal eine Maschine länger, und Cilian hat niemanden, den er 
 
 | Feld | |
 |---|---|
-| **Alter** | 52 (geboren 1974) |
+| **Alter** | 52 (geboren 24. März 1974) |
 | **Wohnort** | Haus neben der Werkstatt am Ortsrand von Glenhaven; mit seiner Frau |
 | **Zuordnung** | Cilians und Saoirses Lehrmeister |
 | **Beruf** | Landmaschinenmechanikermeister, eigene Werkstatt; Gerätewart der Feuerwehr Glenhaven |

@@ -29,7 +29,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 21 (geboren 2005) |
+| **Alter** | 21 (geboren 2. Februar 2005) |
 | **Wohnort** | Wohngemeinschaft in einem der Cottages, Klosterbrunn, mit zwei anderen Studentinnen |
 | **Zuordnung** | Justines Aushilfe im Café Justine und am Kaffeewagen; zwischen Kollegin und kleiner Schwester |
 | **Beruf** | Studentin der Geschichte an der Isla-Hochschule; Aushilfe im Café Justine seit Herbst 2023 |
@@ -106,7 +106,7 @@ Sie weiß, wer wann im Café sitzt und was er bestellt, und sie weiß aus dem Ar
 
 | Feld | |
 |---|---|
-| **Alter** | 27 (geboren 1999) |
+| **Alter** | 27 (geboren 28. November 1999) |
 | **Wohnort** | Zweizimmerwohnung im Bahnhofsviertel, Gartenfeld; allein |
 | **Zuordnung** | Justines engste Freundin |
 | **Beruf** | Barista im Café de la Gare im Grand Hôtel de la Gare, seit Advent 2021 |
@@ -156,7 +156,7 @@ Für Justine ist Svea die engste Freundin. Kennengelernt haben sie sich im Adven
 
 | Feld | |
 |---|---|
-| **Alter** | 28 (geboren 1998) |
+| **Alter** | 28 (geboren 22. März 1998) |
 | **Wohnort** | eines der bemalten Häuser in den Gassen, Neelville, zur Miete; allein |
 | **Zuordnung** | Maëlles engste Freundin im Tal, seit der Schule |
 | **Beruf** | Lehrerin für Französisch und Biologie am MacCorquodale-Gymnasium, seit 2024 |
@@ -205,7 +205,7 @@ Für Maëlle ist Clémence die engste Freundin im Tal. Die beiden haben sich auc
 
 | Feld | |
 |---|---|
-| **Alter** | 23 (geboren 2003) |
+| **Alter** | 23 (geboren 16. Oktober 2003) |
 | **Wohnort** | kleine Wohnung unter dem Dach an der Salzstraße, Altstadt; allein |
 | **Zuordnung** | Maëlles Angestellte in der Boutique Maëlle; bei ihr ausgebildet |
 | **Beruf** | Kauffrau im Einzelhandel, Ausbildung 2023 bis 2026, seit Sommer 2026 fest angestellt |
@@ -254,7 +254,7 @@ Für Maëlle ist Léa die Angestellte, die sie ausgebildet hat und die ihr inzwi
 
 | Feld | |
 |---|---|
-| **Alter** | 58 (geboren 1968) |
+| **Alter** | 58 (geboren 9. August 1968) |
 | **Wohnort** | Haus am Anger über der Fahrschule, Neelville; mit ihrer Frau |
 | **Zuordnung** | Maëlles Teamchefin bei Racing Neelville und frühere Fahrlehrerin |
 | **Beruf** | Fahrlehrerin mit eigener Fahrschule am Anger |
@@ -295,7 +295,7 @@ Für Maëlle ist Marcella die Teamchefin, die sie 2023 ins Team holte, und die F
 
 | Feld | |
 |---|---|
-| **Alter** | 41 (geboren 1985) |
+| **Alter** | 41 (geboren 13. Juni 1985) |
 | **Wohnort** | Haus in den Gassen, Neelville; mit seiner Frau und zwei Töchtern |
 | **Zuordnung** | Maëlles Teamkollege bei Racing Neelville |
 | **Beruf** | Busfahrer bei den Verkehrsbetrieben, meist auf dem Regionalbus Warmes Land |

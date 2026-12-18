@@ -27,7 +27,7 @@
 
 **Neue Geschichte, neue Chronik.** Wie mit den Chroniken einer früheren Geschichte verfahren wird, steht im Kopf jeder Chronik.
 
-**Alter.** Wer ein Geburtsdatum hat, wird mit dem Datum der Geschichte älter; das sind die sieben Hauptfiguren. Wer nur ein Alter hat, behält es.
+**Alter.** Wer ein Geburtsdatum hat, wird mit dem Datum der Geschichte älter; das sind die sieben Hauptfiguren und alle mit Kurzprofil (Daten in den Kurzprofilbänden und in den [[Persoenliche_Terminkalender#8 · Geburtstage|Persönlichen Terminkalendern, Kapitel 8]]). Wer nur ein Alter hat, behält es.
 
 ---
 

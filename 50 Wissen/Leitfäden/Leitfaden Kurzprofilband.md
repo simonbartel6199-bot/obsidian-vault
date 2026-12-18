@@ -120,7 +120,7 @@ zwei Haushalte miteinander verbindet.
 | **Beruf** | Pflicht |
 | Körpergröße · Beziehungsstatus · Zugehörigkeiten | wenn sie eine Rolle spielen |
 
-**Geführt wird das Geburtsjahr, angezeigt das Alter** — wie überall.
+**Geführt wird das Geburtsjahr oder das Geburtsdatum, angezeigt das Alter** — wie überall, etwa „60 (geboren 11. Februar 1966)“.
 
 ### Kapitel II · Erscheinung und Auftreten
 

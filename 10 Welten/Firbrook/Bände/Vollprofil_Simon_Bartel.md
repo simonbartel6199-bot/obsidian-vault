@@ -86,7 +86,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 | Person | Alter | Verhältnis |
 |---|---|---|
-| Gérald Bartel | 78 | Großvater; hat Haustechnik Bartel aufgebaut; lebt mit Isabel im Pflegeheim am Aubry-Ring |
+| Gérald Bartel | 78 | Großvater; hat Haustechnik Bartel aufgebaut; lebt mit Isabel im Pflegeheim am Feldrainweg 27a, Kirchacker |
 | Isabel Bartel | 75 | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989 |
 | Damien Bartel | 56 | Vater; führt Haustechnik Bartel |
 | Monique Bartel, geb. Houde | 54 | Mutter; Pflegefachfrau der Diakoniestation |
@@ -98,7 +98,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 
 ### VI · Wohnen
 
-**Wo und seit wann.** Simon wohnt allein im Cottage seiner Großeltern am **Mönchsufer 54** in Klosterbrunn, zweigeschossig, aus honigfarbenem Kalkbruchstein, mit Steinplattendach und dem Garten zum Kanal. Eingezogen ist er im Frühjahr 2024, als Gérald und Isabel ins Pflegeheim am Aubry-Ring gingen und ihm das Haus überschrieben. Davor wohnte er zur Miete in einer kleinen Wohnung in Klosterbrunn, nah an der Rettungswache der Malteser. Das Haus und die Gegend beschreiben der Gebäudeführer (ST-29) und der Viertelband Nordwest.
+**Wo und seit wann.** Simon wohnt allein im Cottage seiner Großeltern am **Mönchsufer 54** in Klosterbrunn, zweigeschossig, aus honigfarbenem Kalkbruchstein, mit Steinplattendach und dem Garten zum Kanal. Eingezogen ist er im Frühjahr 2024, als Gérald und Isabel ins Pflegeheim am Feldrainweg 27a in Kirchacker gingen und ihm das Haus überschrieben. Davor wohnte er zur Miete in einer kleinen Wohnung in Klosterbrunn, nah an der Rettungswache der Malteser. Das Haus und die Gegend beschreiben der Gebäudeführer (ST-29) und der Viertelband Nordwest.
 
 **Form.** Eigentum, überschrieben von den Großeltern. Die Haustür ist salbeigrün, an der Hauswand zum Kanal sitzt die Hochwassermarke von 1927. Im Flur hängt das Meisterfoto der Großmutter von 1989, und das bleibt dort.
 

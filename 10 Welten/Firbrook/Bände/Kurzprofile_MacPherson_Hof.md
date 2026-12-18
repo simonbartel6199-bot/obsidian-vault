@@ -28,7 +28,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 86 (geboren 1940) |
+| **Alter** | 86 (geboren 17. Oktober 1940) |
 | **Wohnort** | Wohnhaus 2 auf der Hofstelle des MacPherson-Hofs, mit Nuala |
 | **Zuordnung** | Großvater von Rhiannon und Cilian MacPherson; Vater von Alison MacPherson |
 | **Beruf** | Landwirt, Altbauer; hat den Hof 2005 an Alison und Dónal übergeben |
@@ -70,7 +70,7 @@ Peadar ist das Gedächtnis der Herde. Rhiannon fragt ihn vor jeder Zuchtentschei
 
 | Feld | |
 |---|---|
-| **Alter** | 84 (geboren 1942) |
+| **Alter** | 84 (geboren 5. Januar 1942) |
 | **Wohnort** | Wohnhaus 2 auf der Hofstelle des MacPherson-Hofs, mit Peadar |
 | **Zuordnung** | Großmutter von Rhiannon und Cilian MacPherson; Mutter von Alison MacPherson |
 | **Beruf** | Bäuerin, Altbäuerin; Käserei und Wolle |
@@ -125,7 +125,7 @@ Mit Nuala klingt auf dem Hof noch Gälisch: Rhiannon hat von ihr „a stór“, 
 
 | Feld | |
 |---|---|
-| **Alter** | 58 (geboren 1968) |
+| **Alter** | 58 (geboren 28. Oktober 1968) |
 | **Wohnort** | Wohnhaus auf der Hofstelle des MacPherson-Hofs, mit Dónal, Rhiannon und Cilian |
 | **Zuordnung** | Mutter von Rhiannon und Cilian MacPherson; Tochter von Peadar und Nuala MacPherson |
 | **Beruf** | Bäuerin und Molkereimeisterin; führt den MacPherson-Hof mit Dónal, Käserei, Hofladen und Markt |
@@ -172,7 +172,7 @@ Alison ist das Gesicht des Hofs in der Stadt. Wer auf dem Wochenmarkt Käse kauf
 
 | Feld | |
 |---|---|
-| **Alter** | 60 (geboren 1966) |
+| **Alter** | 60 (geboren 1. Juli 1966) |
 | **Wohnort** | Wohnhaus auf der Hofstelle des MacPherson-Hofs, mit Alison, Rhiannon und Cilian |
 | **Zuordnung** | Vater von Rhiannon und Cilian MacPherson; Schwiegersohn von Peadar und Nuala MacPherson |
 | **Beruf** | Landwirt, gelernter Landmaschinenmechaniker; führt den MacPherson-Hof mit Alison, Stall, Weiden und Maschinen |
@@ -231,7 +231,7 @@ Dónal hält den Hof am Laufen, ohne dass man es merkt. Für Cilian ist er der L
 
 | Feld | |
 |---|---|
-| **Alter** | 26 (geboren 2000) |
+| **Alter** | 26 (geboren 4. Februar 2000) |
 | **Wohnort** | bei ihren Eltern in Candlewick, am Hang; bei Wintersperre der Passstraße auf dem MacPherson-Hof bei Cilian |
 | **Zuordnung** | Freundin von Cilian MacPherson; Hofladen des MacPherson-Hofs |
 | **Beruf** | gelernte Köchin; führt den Hofladen des MacPherson-Hofs, macht das Eingemachte |

@@ -30,7 +30,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 60 (geboren 1966) |
+| **Alter** | 60 (geboren 11. Februar 1966) |
 | **Wohnort** | Wohnung im Kanalviertel, Gartenfeld, an einer der Grachten; allein |
 | **Zuordnung** | Vater von Justine Charbonneau |
 | **Beruf** | Konditormeister im Grand Hôtel de la Gare seit 1992, seit 2004 Chef der Backstube |
@@ -77,7 +77,7 @@ Für Justine ist Didier der Mensch, bei dem sie gelernt hat, was sie heute kann,
 
 | Feld | |
 |---|---|
-| **Alter** | 58 (geboren 1968) |
+| **Alter** | 58 (geboren 27. Juli 1968) |
 | **Wohnort** | Wohnung im Bahnhofsviertel, Gartenfeld, im dritten Stock mit Blick auf die Gleise; allein |
 | **Zuordnung** | Mutter von Justine Charbonneau |
 | **Beruf** | Empfangschefin im Grand Hôtel de la Gare seit 1996 |
@@ -130,7 +130,7 @@ Für Justine ist Odile die Mutter, von der sie das Fernweh hat: die vier Uhren, 
 
 | Feld | |
 |---|---|
-| **Alter** | 56 (geboren 1970) |
+| **Alter** | 56 (geboren 4. November 1970) |
 | **Wohnort** | Haus in den Gassen von Neelville, mit Véronique |
 | **Zuordnung** | Vater von Maëlle und Maxime Thibodeau |
 | **Beruf** | Uhrmachermeister mit eigener Werkstatt am Matugenaplatz 3, am Anger von Neelville |
@@ -172,7 +172,7 @@ Für Maëlle ist Christophe der Vater, der ihr die erste Stoppuhr in die Hand ge
 
 | Feld | |
 |---|---|
-| **Alter** | 54 (geboren 1972) |
+| **Alter** | 54 (geboren 19. April 1972) |
 | **Wohnort** | Haus in den Gassen von Neelville, mit Christophe |
 | **Zuordnung** | Mutter von Maëlle und Maxime Thibodeau |
 | **Beruf** | Kriminalhauptkommissarin bei der Kriminalpolizei der Polizeiinspektion, Eigentumsdelikte |
@@ -230,7 +230,7 @@ Für Maëlle ist Véronique die Mutter, von der sie das Nachfragen und die Zähi
 
 | Feld | |
 |---|---|
-| **Alter** | 24 (geboren 2002) |
+| **Alter** | 24 (geboren 8. September 2002) |
 | **Wohnort** | kleine Wohnung im Obergeschoss des Café und Restaurant am Anger, Neelville |
 | **Zuordnung** | Bruder von Maëlle Thibodeau; Sohn von Christophe und Véronique Thibodeau |
 | **Beruf** | Koch im Café und Restaurant am Anger bei Mireille Vidal |

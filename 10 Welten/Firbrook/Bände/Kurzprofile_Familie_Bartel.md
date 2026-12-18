@@ -27,7 +27,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 78 (geboren 1948) |
+| **Alter** | 78 (geboren 30. Januar 1948) |
 | **Wohnort** | Haus am Eannaplatz, Kirchacker, mit Isabel |
 | **Zuordnung** | Großvater von Simon und Esme Bartel; Vater von Damien Bartel |
 | **Beruf** | Heizungsbaumeister im Ruhestand; Gründer von Haustechnik Bartel |
@@ -70,7 +70,7 @@ Gérald ist die Verbindung der Familie zu ihrem Handwerk. Simon sieht ihn fast j
 
 | Feld | |
 |---|---|
-| **Alter** | 75 (geboren 1951) |
+| **Alter** | 75 (geboren 21. Juni 1951) |
 | **Wohnort** | Haus am Eannaplatz, Kirchacker, mit Gérald |
 | **Zuordnung** | Großmutter von Simon und Esme Bartel; Mutter von Damien Bartel |
 | **Beruf** | Industriekauffrau im Ruhestand; führte die Bücher von Haustechnik Bartel; Handballerin beim Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989 |
@@ -131,7 +131,7 @@ Isabel ist der Grund, warum die Familie Handball schaut und die 87 trägt. Mit S
 
 | Feld | |
 |---|---|
-| **Alter** | 56 (geboren 1970) |
+| **Alter** | 56 (geboren 3. Juli 1970) |
 | **Wohnort** | Holzhaus in Kirchacker, am Rand zwischen den Ziegenweiden und dem Aubry-Ring, mit Monique |
 | **Zuordnung** | Vater von Simon und Esme Bartel; Sohn von Gérald und Isabel Bartel |
 | **Beruf** | Installateur- und Heizungsbauermeister; Inhaber von Haustechnik Bartel, Am Sägewerk 4 |
@@ -177,7 +177,7 @@ Damien ist das Scharnier zwischen den Generationen: Er hat den Betrieb vom Vater
 
 | Feld | |
 |---|---|
-| **Alter** | 54 (geboren 1972) |
+| **Alter** | 54 (geboren 26. Oktober 1972) |
 | **Wohnort** | Holzhaus in Kirchacker, mit Damien |
 | **Zuordnung** | Mutter von Simon und Esme Bartel; Schwiegertochter von Gérald und Isabel Bartel |
 | **Beruf** | Pflegefachfrau der Diakoniestation im Tal, Frühtour durch Kirchacker |

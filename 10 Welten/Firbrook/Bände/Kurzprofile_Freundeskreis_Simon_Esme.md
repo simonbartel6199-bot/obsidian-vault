@@ -31,7 +31,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 25 (geboren 2001) |
+| **Alter** | 25 (geboren 18. April 2001) |
 | **Wohnort** | Wohnung über ihrem Studio an der Thibodeaustraße, Bahnhofsviertel, Gartenfeld; allein |
 | **Zuordnung** | Esmes On-off-Beziehung; hat Esme und Rhiannon MacPherson tätowiert |
 | **Beruf** | Tätowiererin mit eigenem Studio an der Thibodeaustraße seit 2023 |
@@ -107,7 +107,7 @@ Fehlt sie, gibt es in der Stadt kein Studio für feine Linien, und Esme hat niem
 
 | Feld | |
 |---|---|
-| **Alter** | 28 (geboren 1998) |
+| **Alter** | 28 (geboren 1. September 1998) |
 | **Wohnort** | Wohnung über ihrem Atelier in einem Speicher am Speicherufer, Altstadt, Neustadt; allein |
 | **Zuordnung** | Simons Freundin mit der Kamera; Kameradin in der Freiwilligen Feuerwehr |
 | **Beruf** | Fotografin mit eigenem Atelier in der Altstadt |
@@ -156,7 +156,7 @@ Für Simon ist Clémence die Freundin, mit der er die Kamera teilt: Sie ziehen z
 
 | Feld | |
 |---|---|
-| **Alter** | 22 (geboren 2004) |
+| **Alter** | 22 (geboren 25. Februar 2004) |
 | **Wohnort** | ausgebautes Dachgeschoss im Haus ihrer Eltern am Hang, Candlewick |
 | **Zuordnung** | Simons Teamkollegin bei Firglen Racing |
 | **Beruf** | Physiotherapeutin in der Kuranlage, Klosterbrunn, seit Herbst 2026 |
@@ -204,7 +204,7 @@ Für Simon ist Cariad die jüngere Teamkollegin. An Rennwochenenden holt sie sic
 
 | Feld | |
 |---|---|
-| **Alter** | 28 (geboren 1998) |
+| **Alter** | 28 (geboren 10. Dezember 1998) |
 | **Wohnort** | eines der bunten Häuser in der Bunten Reihe, Fischerwiek; allein |
 | **Zuordnung** | Simons Freund aus der Freien evangelischen Gemeinde |
 | **Beruf** | Erzieher in der Kita der Freien evangelischen Gemeinde, Groppenstraße 81 |
@@ -252,7 +252,7 @@ Für Simon ist Cailean der Freund aus der Gemeinde, mit dem er ernst reden kann,
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 1997) |
+| **Alter** | 29 (geboren 6. Mai 1997) |
 | **Wohnort** | Wohnung über dem Laden, Ó-Ceallaigh-Straße 30, Klosterbrunn; allein |
 | **Zuordnung** | Esmes Chefin und Freundin; hat Esme ausgebildet |
 | **Beruf** | Floristin, Inhaberin von Blumen Pendleton seit 2018 |
@@ -299,7 +299,7 @@ Für Esme ist Kira die Chefin, die mehr Freundin als Vorgesetzte ist: Sie hat si
 
 | Feld | |
 |---|---|
-| **Alter** | 26 (geboren 2000) |
+| **Alter** | 26 (geboren 29. Juli 2000) |
 | **Wohnort** | Cottage an der Ategnatastraße, Klosterbrunn, wenige Schritte von der Bergrettungswache; allein |
 | **Zuordnung** | Simons letzte Freundin; Einsatzkraft der Bergwacht |
 | **Beruf** | Skilehrerin an der Skischule Sutherland an der Talstation; in der Ausbildung zur staatlich geprüften Bergführerin |
@@ -340,7 +340,7 @@ Mit Simon war sie gut ein Jahr zusammen; es endete ohne Streit, weil sie mehr am
 
 | Feld | |
 |---|---|
-| **Alter** | 23 (geboren 2003) |
+| **Alter** | 23 (geboren 20. Januar 2003) |
 | **Wohnort** | Wohnung in der Bunten Reihe, Fischerwiek, mit einer Mitspielerin aus der zweiten Mannschaft |
 | **Zuordnung** | Esmes Mitspielerin in der zweiten Mannschaft von Firbrook HK |
 | **Beruf** | Physiotherapeutin in Ausbildung, seit 2024 |
@@ -381,7 +381,7 @@ Für Esme ist Ivi die andere Seite des Rückraums: Ivi wirft von links mit recht
 
 | Feld | |
 |---|---|
-| **Alter** | 26 (geboren 2000) |
+| **Alter** | 26 (geboren 11. November 2000) |
 | **Wohnort** | Fischerhaus an der Netzgasse, Altwiek, Fischerwiek; zur Miete, allein |
 | **Zuordnung** | Esmes Partnerin im Kindergottesdienst der Freien evangelischen Gemeinde |
 | **Beruf** | Lehrerin an der Grundschule Fischerwiek, seit 2026 fest |

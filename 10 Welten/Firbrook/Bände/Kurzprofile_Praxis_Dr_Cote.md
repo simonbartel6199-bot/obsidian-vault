@@ -27,7 +27,7 @@
 
 | Feld | |
 |---|---|
-| **Alter** | 48 (geboren 1978) |
+| **Alter** | 48 (geboren 16. August 1978) |
 | **Wohnort** | Fachwerkhaus in Kirchacker, wenige Minuten zu Fuß vom Versorgungszentrum |
 | **Zuordnung** | Simons Chefin; Inhaberin der Praxis und der Rollenden Praxis |
 | **Beruf** | Fachärztin für Allgemeinmedizin, Hausärztin im Medizinischen Versorgungszentrum am Aubry-Ring |
@@ -101,7 +101,7 @@ Mit den Besatzungen der Notfall-Krankentransportwagen in den Dörfern spricht si
 
 | Feld | |
 |---|---|
-| **Alter** | 35 (geboren 1991) |
+| **Alter** | 35 (geboren 9. Juni 1991) |
 | **Wohnort** | Wohnung in Gartenfeld, im Bahnhofsviertel, mit ihrem Mann und ihrem Sohn (4) |
 | **Zuordnung** | Erstkraft der Praxis Dr. Côté; Simons Kollegin |
 | **Beruf** | Medizinische Fachangestellte, Erstkraft und Versorgungsassistentin in der Hausarztpraxis; führt Abrechnung, Dienstplan und Ausbildung |
@@ -149,7 +149,7 @@ Catalina ist die Person, an der in der Praxis alles vorbeigeht. Für Valérie is
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 1997) |
+| **Alter** | 29 (geboren 26. Januar 1997) |
 | **Wohnort** | Dachwohnung in der Altwiek, Fischerwiek |
 | **Zuordnung** | Empfang der Praxis Dr. Côté; Simons Kollegin |
 | **Beruf** | Medizinische Fachangestellte am Empfang: Telefon, Termine, Rückrufe, Aufnahme |
@@ -198,7 +198,7 @@ Kayleigh ist die Stimme der Praxis. Wer anruft, hat sie am Telefon; wer kommt, s
 
 | Feld | |
 |---|---|
-| **Alter** | 19 (geboren 2007) |
+| **Alter** | 19 (geboren 11. April 2007) |
 | **Wohnort** | bei ihren Eltern in Klosterbrunn |
 | **Zuordnung** | Auszubildende der Praxis Dr. Côté; Simons Kollegin |
 | **Beruf** | Auszubildende zur Medizinischen Fachangestellten, zweites Lehrjahr |
