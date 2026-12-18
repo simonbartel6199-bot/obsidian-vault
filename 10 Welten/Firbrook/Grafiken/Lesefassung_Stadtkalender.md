@@ -160,7 +160,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Erster Sonntag ab dem 24. Juni — Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen, nach dem Gottesdienst · Kirche und Rettungswache
 - Letzter Samstag im Juni — Hüttenöffnung der Karseehütte · Karseehütte (ST-50)
 - Letzter Samstag vor den Sommerferien, 17–23 Uhr (Juni oder Juli) — Bandabend der Bands aus dem Jugendzentrum · Festwiese
-- Nach dem Finale der Playoffs — NFL-Draft · (Ort offen)
+- Nach dem Finale der Playoffs — NFL-Draft · außerhalb des Tals, am Sitz der Liga
 - Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays · Rennstrecke
 - 1. Sonntag im Juni — Kräutermarkt · Vorplatz und Kräutergarten des Klosters
 - Samstag und Sonntag ab dem 12. Juni — Stadtfest zum Stadtgeburtstag; Bühnen auf Hauptplatz und Litumaraplatz, Stände in den Gassen · Neustadt
