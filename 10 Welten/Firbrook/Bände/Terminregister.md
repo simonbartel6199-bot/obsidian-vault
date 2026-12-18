@@ -383,3 +383,10 @@
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
 |---|---|---|---|---|---|---|
 | Eisrennen | im Winter | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Simon Esme | Zeitangabe · Sport | Läuft im Winter jeden Sonntagnachmittag Schlittschuh auf der Eisbahn im Innenfeld des Rings und fotografiert dabei die Eisrennen. |
+
+### Aus Kurzprofile Freundeskreis Justine Maelle · 2026-12-18
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Zwölfstundenrennen | Juni; September; samstags; jedes Jahr | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Justine Maelle | Zeitangabe · Sport | An den Rennwochenenden von Juni bis September steht sie samstags und sonntags mit Justine am Kaffeewagen im Fahrerlager, einem umgebauten Citroën in Creme und Rosa, von sieben bis … |
+| Nachtzug | jedes Jahr; jeden Sommer | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Justine Maelle | Zeitangabe · Sonstiges | Die Eltern schicken ihr jedes Jahr zum Geburtstag einen alten Fahrplan aus dem Laden, und die Schwester besucht sie jeden Sommer mit dem Nachtzug. |
