@@ -203,15 +203,13 @@ Für Simon ist Cariad die jüngere Teamkollegin. An Rennwochenenden holt sie sic
 
 ### I · Steckbrief
 
-| Feld | Angabe |
+| Feld | |
 |---|---|
-| Name | Cole Bobby |
-| Spitzname | Goose |
-| Alter | 30 (geboren 1996) |
-| Wohnort | Candlewick |
-| Zuordnung | Simon, Motorsport |
-| Beruf | Fahrzeugingenieur |
-| Zugehörigkeit | Firglen Racing, Renningenieur der Startnummer 87 |
+| **Alter** | 30 (geboren 1996) |
+| **Wohnort** | Main Street, Candlewick |
+| **Zuordnung** | Simons Renningenieur bei Firglen Racing |
+| **Beruf** | Fahrzeugingenieur |
+| **Zugehörigkeiten** | Firglen Racing, Renningenieur der Startnummer 87 |
 
 ### II · Erscheinung und Auftreten
 

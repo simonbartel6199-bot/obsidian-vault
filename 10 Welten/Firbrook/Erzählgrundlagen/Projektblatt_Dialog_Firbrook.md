@@ -84,7 +84,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 
 | Figur | Sprache laut [[Vollprofile|Vollprofil]] |
 |---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] | Hochdeutsch, ohne Dialekt |
+| [[Vollprofil_Simon_Bartel|Simon Bartel]] | Hochdeutsch, ohne Dialekt; am Boxenfunk mit seinem Renningenieur Cole Bobby grundsätzlich Englisch |
 | [[Vollprofil_Esme_Bartel|Esme Bartel]] | Hochdeutsch, ohne Dialekt |
 | [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] | Hochdeutsch mit Firbrooker Einschlag |
 | [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] | Hochdeutsch mit Firbrooker Einschlag; aufgeregt kommt der Neelviller Einschlag durch |
