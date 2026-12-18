@@ -84,4 +84,4 @@ tags: [welt, firbrook]
 - Burg und Rennstrecke: `Plaene/Burg/`, `Plaene/Rennstrecke/`
 
 ## Werkzeuge
-- [[10 Welten/Firbrook/Werkzeuge/README|Werkzeuge und Reihenfolge der Skripte]]
+- [[10 Welten/Firbrook/Werkzeuge/README|README der Werkzeuge und Reihenfolge der Skripte]]

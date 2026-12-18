@@ -86,7 +86,7 @@ def main():
     plaene = sorted(os.path.basename(f) for f in glob.glob(os.path.join(WELT, 'Plaene', '*.svg')))
     z += ['', '## Pläne'] + [f'- [[{PFAD}/Plaene/{p}|{p[:-4]}]]' for p in plaene]
     z += ['- Burg und Rennstrecke: `Plaene/Burg/`, `Plaene/Rennstrecke/`', '',
-          '## Werkzeuge', f'- [[{PFAD}/Werkzeuge/README|Werkzeuge und Reihenfolge der Skripte]]', '']
+          '## Werkzeuge', f'- [[{PFAD}/Werkzeuge/README|README der Werkzeuge und Reihenfolge der Skripte]]', '']
     open(os.path.join(WELT, 'Firbrook.md'), 'w', encoding='utf-8').write('\n'.join(z))
     for name, (tag, spalten) in BASES.items():
         ordner = 'Personen' if name == 'Personen' else name

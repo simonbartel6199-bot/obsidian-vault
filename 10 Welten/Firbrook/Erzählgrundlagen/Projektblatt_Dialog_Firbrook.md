@@ -195,7 +195,7 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 ### 4.3 · Die übrigen Domänen der Welt
 
-[[Organisationsband_Feuerwehr|Feuerwehr]], [[Organisationsband_Rettungsdienst|Rettungsdienst]], [[Organisationsband_Polizei|Polizei]], [[Organisationsband_Stadtverwaltung|Verwaltung]], [[Themenband_Kirchen_und_Glaube|Kirche]], [[Themenband_Bildung|Schule]], [[Themenband_Gesundheitsversorgung|Krankenhaus]] und [[Themenband_Nahverkehr|Verkehr]] haben ihre [[Organisationsbaende|Organisations-]] oder Themenbände; wer dort arbeitet, hat die Domäne. Fachleitfäden gibt es bisher für die Feuerwehr ([[Fachleitfaden_Feuerwehr_Firbrook]]).
+[[Organisationsband_Feuerwehr|Feuerwehr]], [[Organisationsband_Rettungsdienst|Rettungsdienst]], [[Organisationsband_Polizei|Polizei]], [[Organisationsband_Stadtverwaltung|Verwaltung]], [[Themenband_Kirchen_und_Glaube|Kirche]], [[Themenband_Bildung|Bildung]], [[Themenband_Gesundheitsversorgung|Gesundheit]] und [[Themenband_Nahverkehr|Verkehr]] haben ihre [[Organisationsbaende|Organisations-]] oder Themenbände; wer dort arbeitet, hat die Domäne. Fachleitfäden gibt es bisher für die Feuerwehr ([[Fachleitfaden_Feuerwehr_Firbrook]]).
 
 ---
 
