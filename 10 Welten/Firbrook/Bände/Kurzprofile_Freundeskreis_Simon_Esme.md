@@ -238,6 +238,7 @@ Für Simon ist Cailean der Freund aus der Gemeinde, mit dem er ernst reden kann,
 
 - Misst die Predigt in gestrickten Reihen: „Heute waren es vierzig.“
 - Führt mit Simon an der Kühlschranktür der Gemeindeküche eine Strichliste, wessen Topf am langen Tisch zuerst leer war; beide behaupten, sie zählten nicht mit.
+- Sagt seit der Nacht am Salzpass im Oktober 2026 bei jedem Wetterbericht: „Wenn der Reiter umgeht, bleib unten.“
 - Strickt jedem Kind, das die Kita verlässt, einen Streifen in seiner Lieblingsfarbe in einen langen Schal, der im Flur hängt und jedes Jahr länger wird.
 - Macht im Kitagarten einen Handstand, wenn ein Kind eine Wette verliert, und hält ihn, bis das Kind bis zwanzig gezählt hat; die Kinder verlieren absichtlich.
 - Lässt die Gummistiefel an, bis jemand schimpft, und dann noch fünf Minuten.
