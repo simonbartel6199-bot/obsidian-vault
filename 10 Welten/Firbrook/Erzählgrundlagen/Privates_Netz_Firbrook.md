@@ -220,6 +220,7 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 
 - **Der Himmel um sechs.** Clémence Fournier schickt Simon jeden Morgen um sechs ein Bild vom Himmel, ohne Text; er antwortet nur mit der Uhrzeit. Beide machen ihn, außer ihnen weiß niemand davon. Läuft täglich.
 - **Die Strichliste.** An der Kühlschranktür der Gemeindeküche führen Simon und Cailean Iwanow eine Strichliste, wessen Topf am langen Tisch zuerst leer war. Beide behaupten, sie zählten nicht mit; alle, die in der Gemeindeküche helfen, sehen die Liste. Läuft an jedem langen Tisch.
+- **Der Reiter.** Seit der Nacht am Salzpass im Oktober 2026, als der Pass zu war und die Wirtsleute die Sage vom schwarzen Reiter erzählten, sagt Cailean Iwanow bei jedem Wetterbericht: „Wenn der Reiter umgeht, bleib unten.“ Simon antwortet, er habe das Pferd gehört. Beide machen ihn; wer nicht dabei war, versteht ihn nicht. Läuft. ([[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys|Vollprofil Simon, Kap. X]])
 - **Der halbe Becher.** Vor dem Start wärmt sich Cariad Leone die Hände an Simons Kaffeebecher und gibt ihn halb leer zurück. Simon erträgt es; Justine füllt ihn am Kaffeewagen wieder auf, ohne zu fragen. Läuft an jedem Rennwochenende von Firglen Racing.
 
 ([[Kurzprofile_Freundeskreis_Simon_Esme|Kurzprofile Freundeskreis Simon und Esme]])
