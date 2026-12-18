@@ -19,7 +19,7 @@
 | **Wohnort** | Fischerwiek, Groppenstraße 14 (Bunte Reihe), zur Miete ([[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]]) |
 | **Beruf und Arbeitgeber** | Inhaberin der Boutique Maëlle, Untertorstraße 18, Neustadt |
 | **Beziehungsstatus** | Single |
-| **Zugehörigkeiten** | fährt im Cuprennen des Automobilclubs Salzpass einen BMW M2 Cup für Racing Neelville, Startnummer 9; Fan des Candlewick HC; läuft donnerstags beim Lauftreff des Laufclubs Wiek mit |
+| **Zugehörigkeiten** | fährt im Cuprennen des Automobilclubs Salzpass einen BMW M2 Racing in der Klasse BMW M2 Cup für Racing Neelville, Startnummer 9; Fan des Candlewick HC; läuft donnerstags beim Lauftreff des Laufclubs Wiek mit |
 
 ### II · Aussehen und Stil
 
@@ -159,7 +159,7 @@
 
 ### X · Lieblingsorte und Hobbys
 
-**Rennsport.** Mit zwölf kam Maëlle in die Jugendgruppe des Automobilclubs Salzpass und fuhr jeden Sommer Kart auf der Kartbahn im Fahrerlager, den Vater mit der Stoppuhr an der Bande. Mit dem Abitur und dem Studium war das vorbei. 2023, im Jahr der Boutique, holte Marcella Renault sie zu Racing Neelville; seitdem fährt sie im Cuprennen des Automobilclubs Salzpass den BMW M2 Cup mit der Startnummer 9, neben Silvester Asselin. Sie fährt spät auf die Bremse und früh aufs Gas, sitzt nach jedem Lauf über den Sektorzeiten und will in jeder Saison schneller sein als in der davor. Das Design „NAPA Auto Parts #9“ steht in Kapitel XII.
+**Rennsport.** Mit zwölf kam Maëlle in die Jugendgruppe des Automobilclubs Salzpass und fuhr jeden Sommer Kart auf der Kartbahn im Fahrerlager, den Vater mit der Stoppuhr an der Bande. Mit dem Abitur und dem Studium war das vorbei. 2023, im Jahr der Boutique, holte Marcella Renault sie zu Racing Neelville; seitdem fährt sie im Cuprennen des Automobilclubs Salzpass den BMW M2 Racing in der Klasse BMW M2 Cup mit der Startnummer 9, neben Silvester Asselin. Sie fährt spät auf die Bremse und früh aufs Gas, sitzt nach jedem Lauf über den Sektorzeiten und will in jeder Saison schneller sein als in der davor. Das Design „NAPA Auto Parts #9“ steht in Kapitel XII.
 
 **Laufen.** Donnerstags beim Lauftreff des Laufclubs Wiek, sonst allein, früh am Morgen den Bootsweg hinaus bis an die Firwater und zurück. Sie läuft, um den Kopf frei zu bekommen, und kann trotzdem nicht langsam machen, wenn jemand neben ihr ist.
 
@@ -202,7 +202,7 @@
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
 | E-Auto | Peugeot E-3008, vollelektrisches Fastback-SUV, 73 kWh | Panorama-i-Cockpit mit 21-Zoll-Bildschirm; Lack Obsession Blau Metallic; 2024 neu gekauft, abbezahlt | vor dem Haus in der Groppenstraße |
-| Rennwagen | BMW M2 Cup, Design „NAPA Auto Parts #9“ | gehört dem Team Racing Neelville; Maëlle zahlt jede Saison ihren Anteil für Wagen, Reifen und Startgelder | Neelville, beim Team |
+| Rennwagen | BMW M2 Racing (Klasse BMW M2 Cup), Design „NAPA Auto Parts #9“ | gehört dem Team Racing Neelville; Maëlle zahlt jede Saison ihren Anteil für Wagen, Reifen und Startgelder | Neelville, beim Team |
 | Rennanzug | Alpinestars, Design „NAPA Auto Parts #9“, taillierter Schnitt | Royalblau, Weiß und Gelb; dazu Handschuhe und Rennschuhe von Alpinestars | in einer Tasche im Ankleidezimmer |
 | Rennhelm | Sparco, Integralhelm mit Carbonschale, Design „NAPA Auto Parts #9“ | Blau, Weiß, Gelb | in der Helmtasche neben dem Rennanzug |
 | Stoppuhr | alte mechanische Stoppuhr | die Uhr, mit der der Vater ihr auf der Kartbahn die Runden gestoppt hat | auf dem Fensterbrett der Glasveranda |
