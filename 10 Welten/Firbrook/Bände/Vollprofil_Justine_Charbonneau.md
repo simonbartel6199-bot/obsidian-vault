@@ -84,7 +84,7 @@
 
 **Wie sie zu ihrer Arbeit steht.** Das Café ist das, was sie immer wollte, und zugleich das, was sie hält. Sie liebt es, und an manchen Morgen beneidet sie die Gäste, die nach dem Kaffee einfach weiterfahren.
 
-**Wirtschaftliche Lage.** Das Café setzt mit dem Kaffeewagen rund **260.000 €** im Jahr um. Nach Miete, Ware, Personal, Kredit und Abgaben bleiben ihr rund **30.000 €** vor Steuern, also grob **1.800 €** netto im Monat. Davon zahlt sie das Haus in Glenhaven und das Leasing für den Enyaq. Den Camper hat sie 2022 gebraucht gekauft, mit dem Ersparten aus den drei Jahren draußen und einem Zuschuss vom Vater, und er ist abbezahlt. Es läuft gut. Für große Sprünge reicht es nicht, aber die vermisst sie selten.
+**Wirtschaftliche Lage.** Das Café setzt mit dem Kaffeewagen rund **260.000 €** im Jahr um. Nach Miete, Ware, Personal, Kredit und Abgaben bleiben ihr rund **30.000 €** vor Steuern, also grob **1.800 €** netto im Monat. Davon zahlt sie das Haus in Glenhaven und das Leasing für den Enyaq. Den Camper hat sie im Frühjahr 2026 gekauft, einen Vorführwagen. Dafür gab sie den alten Camper in Zahlung, den sie 2022 gebraucht gekauft hatte, legte das Ersparte dazu und bekam einen Zuschuss vom Vater. Er ist bezahlt. Es läuft gut. Für große Sprünge reicht es nicht, aber die vermisst sie selten.
 
 ### V · Herkunft und Familie
 
@@ -208,7 +208,7 @@
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
 | E-Auto | Škoda Enyaq Coupé | vollelektrisches SUV-Coupé, 4.658 mm lang; geleast | tagsüber auf einem gemieteten Stellplatz vor dem Nordtor, nachts vor dem Haus an der Blandovikastraße 4 |
-| Camper | Ahorn Camp CV 560, Kastenwagen auf Renault Master, Baujahr 2020 | 5,68 × 2,08 × 2,60 m, zGG 3.500 kg; Heckbett 190 × 134 cm, hochklappbar, darunter großer Heckstauraum; Küche mit 2-Flammen-Kochfeld, Kühlschrank 70 l; Bad mit Kassettentoilette; Truma Combi 4; 2022 gebraucht gekauft, abbezahlt | vor dem Haus, Blandovikastraße 4 |
+| Camper | Ahorn Camp CV 560, Kastenwagen auf Renault Master, Baujahr 2026 | 5,68 × 2,08 × 2,60 m, zGG 3.500 kg; Heckbett 190 × 134 cm, hochklappbar, darunter großer Heckstauraum; Küche mit 2-Flammen-Kochfeld, Kühlschrank 70 l; Bad mit Kassettentoilette; Truma Combi 4; 2026 als Vorführwagen gekauft, bezahlt | vor dem Haus, Blandovikastraße 4 |
 | Kaffeewagen | Citroën Typ H (HY), Wellblech-Kastenwagen, umgebaut zum Kaffeemobil | rund 4,26 m lang, 2,30 m hoch; Verkaufsklappe an der Seite, Siebträger und Vitrine im Laderaum, Creme und Rosa lackiert | außerhalb der Saison unter dem Carport neben dem Haus in Glenhaven; an Rennwochenenden im Fahrerlager |
 | Siebträgermaschine | zwei Gruppen | für sie läuft noch der Kredit (Kapitel IV) | im Café hinter dem Tresen |
 | Küchenmaschine | KitchenAid Artisan 5KSM175PSEBK, Gusseisen Schwarz | Rührschüsseln aus Edelstahl, 4,8 l und 3 l; für die Teige fürs Wochenende | Küche zu Hause, Blandovikastraße 4 ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]) |

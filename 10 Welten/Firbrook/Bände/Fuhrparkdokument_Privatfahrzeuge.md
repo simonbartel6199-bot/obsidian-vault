@@ -24,7 +24,7 @@
 | Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, gebraucht | 2022 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
 | Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
 | Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 × 1,62 m | Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
-| Camper | Justine Charbonneau | Kastenwagen, gebraucht | 2020 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
+| Camper | Justine Charbonneau | Kastenwagen, Vorführwagen | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | fahrbereit rund 2.820 kg, zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
 | Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
 | E-3008 | Maëlle Thibodeau | Elektroauto | 2024 | Peugeot E-3008 Electric 210 | 4,54 × 1,90 × 1,64 m | Leergewicht 2.183 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
 | Rafale | Tristan Gallant | Plug-in-Hybrid, Jahreswagen | 2025 | Renault Rafale E-Tech 4x4 300 | 4,71 × 1,87 × 1,61 m | Leergewicht 2.009 kg, zul. Gesamtmasse 2.440 kg | Blandovikastraße 3, Unterstand vorn |
@@ -73,13 +73,13 @@
 - **Maße und Massen:** 4.658 × 1.879 × 1.623 mm (mit Spiegeln 2.148 mm breit); Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg.
 - **Stellplatz:** nachts in der Einfahrt vor dem Carport an der Wallbox, tagsüber auf dem gemieteten Stellplatz vor dem Nordtor.
 
-#### Camper · Ahorn Camp CV 560 · 2020 · Blandovikastraße 4, Straßenrand
+#### Camper · Ahorn Camp CV 560 · 2026 · Blandovikastraße 4, Straßenrand
 
-- **Fahrgestell:** Renault Master; Motor und Leistung *(offen)*.
+- **Fahrgestell und Motor:** Renault Master, dCi 130 mit 96 kW (130 PS), 6-Gang-Schaltgetriebe, Frontantrieb.
 - **Maße und Massen:** 5,68 × 2,08 × 2,60 m, Innenhöhe 1,87 m; zul. Gesamtmasse 3.500 kg, auf Wunsch 4.000 kg; Justines hat 3.500 kg und ist mit Klasse B zu fahren.
 - **Aufbau:** festes Querbett im Heck, 190 × 134 cm, samt Lattenrost hochklappbar, darunter großer Heckstauraum mit Campingstühlen und Klapptisch; flexible Dinette; Küche mit Zweiflammkocher und 70-l-Kühlschrank; Bad mit Kassettentoilette und Waschbecken.
 - **Ausstattung:** Heizung Truma Combi 4; 80 + 20 l Frischwasser, 80 l Abwasser; zwei 11-kg-Gasflaschen; Steckdosen für 12 und 230 V, USB und USB-C; LED-Ambientebeleuchtung; Dometic-Fenster; Smart-Home-System.
-- **Besonderheiten:** 2022 gebraucht gekauft und abbezahlt.
+- **Besonderheiten:** Im Frühjahr 2026 als Vorführwagen gekauft und bezahlt.
 
 #### Kaffeewagen · Citroën Typ H (HY) · 1968 · Blandovikastraße 4, Carport
 
