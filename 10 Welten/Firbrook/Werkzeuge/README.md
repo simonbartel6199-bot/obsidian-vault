@@ -40,3 +40,11 @@ Arbeitsregister für Claude, kein Kanon: Hausnummern der Karte mit Lage und Stra
 
 ## Arbeitsdokumente
 In `../Arbeitsdokumente/` liegen Arbeitsdokumente (Stadtband, Gestaltungskatalog). Sie sind kein Kanon; die Generatoren lesen sie nicht, `hub_notiz.py` verlinkt sie, `pruefen_personen.py` kennt sie als Linkziel.
+
+## Spielpläne und Ligen
+Die Spielpläne der Ligen erzeugen `spielplan_fussball.py` (NFL, WFC), `spielplan_handball.py` (NHL Frauen und Männer) und danach `spielplan_eishockey.py` (MLH, braucht den Handballplan wegen der Arena). Ohne Argument rechnen sie die festen Saisons 2026/27 und 2027/28 unverändert nach; mit einem Jahr kommt eine neue Saison dazu (`python3 spielplan_fussball.py 2028`, dann handball, dann eishockey).
+
+`ligen.py` baut daraus:
+- `python3 ligen.py plaene 2026/27` – den Band `../Bände/Ligaspielplaene_2026_27.md` mit allen Spielen aller Ligen; nicht von Hand ändern.
+- `python3 ligen.py ergebnisse 2026/27 --bis JJJJ-MM-TT` – die Ergebnisse aller Spiele bis zum Datum, Tabellen „Stand Spieltag X“, Founders' Cup und Pokal der NHL, nach `ergebnisse_2026_27.json` und in die `../Erzählgrundlagen/Sportchronik_Firbrook.md` unter der Marke `<!-- ab hier erzeugt von Werkzeuge/ligen.py -->`; der Kopf darüber bleibt. Jedes Spiel hat einen festen Zufallswert, gespielte Ergebnisse ändern sich beim Weiterrechnen nicht.
+- Stärke der Vereine in vier Stufen je Liga, Regionalliga und Conferences der NHL: `ligen_staerke.json`. Wird die Stärke geändert, ändern sich auch schon gespielte Ergebnisse; deshalb nur zwischen zwei Saisons.

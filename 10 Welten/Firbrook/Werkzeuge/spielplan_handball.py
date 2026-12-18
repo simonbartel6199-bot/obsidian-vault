@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Spielplan Handball (NHL Frauen und Männer) für Firbrook, Saisons 2026/27 und 2027/28. Deterministisch.
 Hinrunde September bis Dezember, Rückrunde Februar bis Juni als gespiegelte Hinrunde; Spieltage Freitag bis Montag."""
-import json, random, datetime as dt
+import sys, json, random, datetime as dt
 NHL = ["Firbrook HK","IK Skarvik","Ravnsholm HK","Kilbrannan Handball Club","HSG Hohenstein","TV Bergfeld 1885","Glenrowan Wolves",
        "Val d'Orsenne Handball","HC Westerdiek","Port Lismore Mariners","HV Lindwijk","Tarnmouth Handball","SG Altenhafen",
        "US Saint-Aldric","Halbrook Harriers","Stonehaven HC"]
@@ -47,9 +47,17 @@ def plan(y, seed, flip=False, sperr=()):
     return games, fenster
 SAISONS = {2026: dict(frauen=70, maenner=55, sperr=("2027-02-27",)), 2027: dict(frauen=68, maenner=33, sperr=("2028-02-26",))}   # Sperrtage Arena: Ausbildungsbörse
 VERLEGT = {("2027-04-26", "Firbrook HK"): dict(datum="2027-04-25", tag="So", zeit="17:00")}
+def last_sat(y, m):
+    d = dt.date(y, m + 1, 1) - dt.timedelta(1)
+    while d.weekday() != 5: d -= dt.timedelta(1)
+    return d
+def saison(y):   # weitere Jahre: Sperrtag Arena am letzten Samstag im Februar (Ausbildungsbörse)
+    return SAISONS.get(y, dict(frauen=y * 7 % 97 + 3, maenner=y * 11 % 89 + 3, sperr=(last_sat(y + 1, 2).isoformat(),)))
 if __name__ == "__main__":
-    out = {}
-    for y, c in SAISONS.items():
+    import os
+    out = json.load(open("spielplan_handball.json")) if os.path.exists("spielplan_handball.json") else {}
+    for y in ([int(x) for x in sys.argv[1:]] or list(SAISONS)):
+        c = saison(y)
         f, fe = plan(y, c["frauen"], sperr=c["sperr"]); m, _ = plan(y, c["maenner"], flip=True)
         ff = easter(y + 1) + dt.timedelta(39); fri = ff + dt.timedelta(1)   # Final Four am Wochenende nach Christi Himmelfahrt (bestätigt 10.12.2026)
         for g in f + m:   # Spieltag dieses Wochenendes an Christi Himmelfahrt

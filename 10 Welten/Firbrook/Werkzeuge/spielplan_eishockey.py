@@ -87,9 +87,19 @@ def plan(y, seed, blocked, freiluft):
     return games, pausen
 SAISONS = {2026: dict(seed=1, freiluft=dt.date(2027, 2, 21), sperr={"2027-02-27", "2027-01-02", "2027-01-03"}),
            2027: dict(seed=1, freiluft=dt.date(2028, 2, 20), sperr={"2028-02-26", "2028-01-01", "2028-01-02"})}   # Arena gesperrt: Ausbildungsbörse, Stadtturnier
+def saison(y):   # weitere Jahre: Freiluftspiel am 3. Sonntag im Februar; Arena gesperrt am letzten Samstag im Februar und am ersten Januarwochenende
+    if y in SAISONS: return SAISONS[y]
+    fl = nth_sun(y + 1, 2, 3); d = dt.date(y + 1, 2, 28) + dt.timedelta(1 if (y + 1) % 4 == 0 else 0)
+    while d.weekday() != 5: d -= dt.timedelta(1)
+    sa = dt.date(y + 1, 1, 1)
+    while sa.weekday() != 5: sa += dt.timedelta(1)
+    return dict(seed=y % 50 + 2, freiluft=fl, sperr={d.isoformat(), sa.isoformat(), (sa + dt.timedelta(1)).isoformat()})
 if __name__ == "__main__":
-    H = json.load(open("spielplan_handball.json")); out = {}
-    for y, c in SAISONS.items():
+    import os
+    H = json.load(open("spielplan_handball.json"))
+    out = json.load(open("spielplan_eishockey.json")) if os.path.exists("spielplan_eishockey.json") else {}
+    for y in ([int(x) for x in sys.argv[1:]] or list(SAISONS)):
+        c = saison(y)
         s = f"{y}/{str(y+1)[2:]}"
         blocked = {g["datum"] for g in H[s]["frauen"] if g["heim"] == "Firbrook HK"} | c["sperr"]
         g, p = plan(y, c["seed"], blocked, c["freiluft"])

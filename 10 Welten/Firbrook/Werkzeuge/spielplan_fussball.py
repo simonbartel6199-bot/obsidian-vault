@@ -49,9 +49,14 @@ def plan(teams, y, seed, home_ok=None, women=False, flip=False):
     return games, s, pause
 def athletic(games, name):
     return [g for g in games if name in (g["heim"], g["gast"])]
+SEEDS = {2026: (68, 55), 2027: (55, 68)}   # feste Saisons; weitere Jahre: python3 spielplan_fussball.py 2028 2029
+def seeds(y): return SEEDS.get(y, (y * 7 % 97 + 1, y * 11 % 89 + 1))
 if __name__ == "__main__":
-    out = {}
-    for y, seeds in ((2026, (68, 55)), (2027, (55, 68))):
-        m, s, pause = plan(NFL, y, seeds[0]); w, _, _ = plan(WFC, y, seeds[1], women=True, flip=True)
+    import os
+    out = json.load(open("spielplan_fussball.json")) if os.path.exists("spielplan_fussball.json") else {}
+    jahre = [int(x) for x in sys.argv[1:]] or list(SEEDS)
+    for y in jahre:
+        seeds_y = seeds(y)
+        m, s, pause = plan(NFL, y, seeds_y[0]); w, _, _ = plan(WFC, y, seeds_y[1], women=True, flip=True)
         out[f"{y}/{str(y+1)[2:]}"] = dict(nfl=m, wfc=w, freitage=[x.isoformat() for x in s], pausen=[x.isoformat() for x in pause])
     json.dump(out, open("spielplan_fussball.json", "w"), ensure_ascii=False, indent=1)

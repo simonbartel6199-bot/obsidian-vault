@@ -1,0 +1,18 @@
+# Chronik Firbrook
+
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+
+*Wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Startpunkt und Werte der Welt: [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]] · was die Figuren wissen können: [[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]*
+
+**Zweck:** alles, was in der Geschichte passiert ist und für sie zählt: Ereignisse, Entscheidungen, neue Informationen, wer was erfahren hat. Sie ist die Grundlage für alles, was die Figuren später wissen können.
+
+**Aufnahmekriterium:** nur, was im Text steht. Eingetragen wird nach jedem Kapitel. Was schon vorher so war, gehört nicht hierher, sondern als Rückspeisung in die Bände.
+
+**Neue Geschichte, neue Chronik.** Jede Geschichte bekommt ihre eigene Chronik. Beginnt eine neue Geschichte, wird nachgefragt, was mit der Chronik der vorigen geschieht: Sie wird archiviert, oder sie läuft weiter, wenn beide Geschichten parallel laufen.
+
+**Eine Chronik wird nie umgeschrieben.** Was sich später anders darstellt, bekommt einen neuen Eintrag mit neuem Datum. Aufbau streng nach Datum, neueste Einträge zuletzt.
+
+---
+
+| Datum | Uhrzeit | Was geschehen ist | Wer beteiligt war | Berührte Dokumente | Kapitel |
+|---|---|---|---|---|---|

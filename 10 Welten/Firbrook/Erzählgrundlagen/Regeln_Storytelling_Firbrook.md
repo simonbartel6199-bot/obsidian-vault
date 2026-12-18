@@ -2,11 +2,11 @@
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Wie gesprochen und geschrieben wird: [[Dialogregeln_Firbrook]] · was zwischen den Figuren besteht: [[Privates_Netz_Firbrook]], [[Privates_Netz_Firbrook_Umfeld]] · Termine: [[Terminkalender]], [[Persoenliche_Terminkalender]] · Werte der Welt fürs Erzählen: Projektblatt Storytelling (offen)*
+*Wie gesprochen und geschrieben wird: [[Dialogregeln_Firbrook]] · was zwischen den Figuren besteht: [[Privates_Netz_Firbrook]], [[Privates_Netz_Firbrook_Umfeld]] · Termine: [[Terminkalender]], [[Persoenliche_Terminkalender]] · Werte der Welt fürs Erzählen: [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]] · was geschehen ist: [[Chronik_Firbrook|Chronik]]*
 
 **Zweck:** wie in Firbrook aus dem Kanon Geschichte wird — wie erzählt wird, wie ein Kapitel aufgebaut ist, wie Zeit geführt wird und was vor, beim und nach dem Schreiben geprüft wird. Gilt für jede Szene.
 
-**Es regelt nicht:** was in der Welt wahr ist (die Bände), wie Figuren sprechen und schreiben ([[Dialogregeln_Firbrook|Dialogregeln]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]), die Werte der Welt fürs Erzählen — Startpunkt, Wohnorte, Wege, Sonnenzeiten, Kalenderquellen (Projektblatt Storytelling *(offen)*).
+**Es regelt nicht:** was in der Welt wahr ist (die Bände), wie Figuren sprechen und schreiben ([[Dialogregeln_Firbrook|Dialogregeln]]), was zwischen Figuren besteht ([[Privates_Netz_Firbrook|Privates Netz]]), die Werte der Welt fürs Erzählen — Startpunkt, Wohnorte, Wege, Sonnenzeiten, Kalenderquellen ([[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]]).
 
 **Gliederung:**
 Teil A · Erzählen — 1 Grundsatz und Grundton · 2 Grundprinzip · 3 Handwerk in Bewegung · 4 Orte · 5 Namen und Titel · 6 Fachsprache und Perspektive · 7 Tempo und Zurückhaltung
@@ -178,7 +178,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 3. **Die Umstände:** Jahreszeit, was gerade läuft, Stimmung
 4. **Die Figuren:** je mit Persönlichkeit, Rolle im Tal und Rolle in der Gruppe
 
-**Der Startpunkt wird festgelegt, bevor geschrieben wird:** Datum, Uhrzeit, Figur, Ort, was am Tag zuvor war, was als Nächstes ansteht. Die Werte stehen im Projektblatt Storytelling *(offen)*.
+**Der Startpunkt wird festgelegt, bevor geschrieben wird:** Datum, Uhrzeit, Figur, Ort, was am Tag zuvor war, was als Nächstes ansteht. Die Werte stehen im [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]], Kapitel 1.
 
 ---
 
@@ -224,7 +224,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 ### Jede Bewegung braucht ein Verkehrsmittel
 
-**Wer von A nach B kommt, kommt womit.** Geprüft, nicht angenommen: zu Fuß, mit Straßenbahn, Bus, Bahn, Rad oder Wagen, mit der Zeit, die der Weg auf dem Stadtplan braucht. **Die Wege der Figuren stehen im Projektblatt Storytelling** *(offen)*, die Entfernungen im [[Zahlenregister]].
+**Wer von A nach B kommt, kommt womit.** Geprüft, nicht angenommen: zu Fuß, mit Straßenbahn, Bus, Bahn, Rad oder Wagen, mit der Zeit, die der Weg auf dem Stadtplan braucht. **Die Wege der Figuren stehen im [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]]**, Kapitel 4, die Entfernungen im [[Zahlenregister]].
 
 > **Was schiefgehen kann:** Zwei richtige Angaben aus den Bänden werden verbunden, ohne den Weg dazwischen zu prüfen — jemand aus Neelville sitzt um halb eins noch in der Stadt und ist zehn Minuten später zu Hause, obwohl die Regionalbahn nur bis Mitternacht fährt, der Bus abends nur alle zwei Stunden und bis Neelville rund 10,6 km zu fahren sind ([[Ortsband_Neelville]]).
 
@@ -279,7 +279,7 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Jedes Datum und jedes Ereignis wird gegen den [[Terminkalender]] und die [[Persoenliche_Terminkalender|Persönlichen Terminkalender]] geprüft, bevor es geschrieben wird.** Nie aus dem Gedächtnis.
 
-**Das Licht wird gegen den Sonnenstand des Datums geprüft**, nicht nach Gefühl. Für Sonne und Tageslänge gilt die Lage aus der [[Rahmenfestlegung]], rund 47,4° N und 11° O, Mitteleuropäische Zeit. **Die Tabelle mit Sonnenauf- und -untergang steht im Projektblatt Storytelling.** *(offen)*
+**Das Licht wird gegen den Sonnenstand des Datums geprüft**, nicht nach Gefühl. Für Sonne und Tageslänge gilt die Lage aus der [[Rahmenfestlegung]], rund 47,4° N und 11° O, Mitteleuropäische Zeit. **Die Tabelle mit Sonnenauf- und -untergang steht im [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]]**, Kapitel 5.
 
 > **Beispiel:** Am 15. Dezember geht die Sonne erst gegen acht auf, die Dämmerung beginnt gegen Viertel nach sieben. Eine Szene um sechs Uhr hat kein Licht durchs Fenster, und niemand wacht davon auf. Wer etwas sehen will, macht Licht an.
 
@@ -303,9 +303,9 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 | neues Weltdetail — ein Tisch, eine Terrasse, ein Hofhund | der zuständige Band |
 | **Ereignis** | **Chronik** |
 
-### Chronik *(offen)*
+### Chronik
 
-**Die Chronik hält fest, was in der Geschichte passiert ist**, nach jedem Kapitel, mit Datum und Kapitel. Sie ist die Grundlage für alles, was die Figuren später wissen können ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]). Sie liegt im Ordner Erzählgrundlagen, weil sie immer mitgeschrieben wird.
+**Die Chronik hält fest, was in der Geschichte passiert ist**, nach jedem Kapitel, mit Datum und Kapitel. Sie ist die Grundlage für alles, was die Figuren später wissen können ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]). Sie liegt im Ordner Erzählgrundlagen, weil sie immer mitgeschrieben wird: die [[Chronik_Firbrook|Chronik]] für die Geschichte, dazu die [[Einsatzchronik_Firbrook|Einsatzchronik]], die [[Motorsportchronik_Firbrook|Motorsportchronik]] und die [[Sportchronik_Firbrook|Sportchronik]].
 
 ### Nachrichtenprotokoll
 
