@@ -20,7 +20,7 @@
 | **Wohnort** | Mönchsufer 54, Klosterbrunn |
 | **Im Tal** | Notfallsanitäter in der Praxis Dr. Côté, Feuerwehr, Tourenwagen für Firglen Racing |
 | **In der Gruppe** | der Knoten |
-| **Sprache** | Hochdeutsch, ohne Dialekt |
+| **Sprache** | Hochdeutsch, ohne Dialekt; am Boxenfunk mit seinem Renningenieur Cole Bobby grundsätzlich Englisch |
 | **Genannt** | Simon; „Doc“, ironisch, weil er eben kein Arzt ist, und er korrigiert sie jedes Mal; am Ring „die 87 von Firglen Racing“, in den Dörfern „der von der Rollenden Praxis“ |
 
 | Stimme | |
