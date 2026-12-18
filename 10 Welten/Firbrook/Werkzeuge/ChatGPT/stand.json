@@ -96,7 +96,7 @@
       "id": "FB-CGPT-0007",
       "category": "Baugeschichte",
       "severity": "mittel",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Roter Turm nicht erstes Steingebäude seit 540",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L300-L300",
@@ -105,7 +105,16 @@
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kloster.md#L493-L494"
       ],
       "evidence": "Roter Turm um 1060 wird erstes Steingebäude seit Litumaras Speicher genannt. Das Zollhaus um 790 ist ausdrücklich aus Stein; das Kloster um 990 aus Holz und Bruchstein.",
-      "proposal": "Absolutaussage streichen oder auf repräsentative weltliche Bauten einschränken, sofern belegt."
+      "proposal": "Absolutaussage streichen oder auf repräsentative weltliche Bauten einschränken, sofern belegt.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
+        "evidence": "Geschichtsbuch 372 enthält die frühere Absolutaussage über das erste Steingebäude nicht mehr, während das steinerne Zollhaus um 790 in Z.300 erhalten ist.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L300",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L372"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0008",
@@ -147,14 +156,23 @@
       "id": "FB-CGPT-0010",
       "category": "Chronologie",
       "severity": "gering",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Zollhöhe für nordische Händler",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L45-L46",
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L304-L308"
       ],
       "evidence": "Zeitleiste nennt verdoppelten Zoll beim Streit 841; Kapitel unterscheidet Verdoppelung für Fremde und Verdreifachung für Nordmänner.",
-      "proposal": "Zeitleiste für Ketils konkreten Streit auf verdreifachten Zoll präzisieren."
+      "proposal": "Zeitleiste für Ketils konkreten Streit auf verdreifachten Zoll präzisieren.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
+        "evidence": "Zeitleiste 46 und Erzähltext 308 benennen für die Nordmänner beide den verdreifachten Zoll.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L46",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L308"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0011",
@@ -451,14 +469,23 @@
       "id": "FB-CGPT-0028",
       "category": "Personen / Kalender",
       "title": "Tristan: Häufigkeit der Firmenbesuche",
-      "status": "unklar",
+      "status": "behoben",
       "severity": "mittel",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Tristan_Gallant.md#L72-L74",
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L158-L164"
       ],
       "evidence": "Vollprofil: einige Male im Jahr zwei bis drei Tage; Kalender: monatlich ein Tag. Beide Besuchsarten könnten nebeneinander bestehen.",
-      "proposal": "Regelmäßige Tagesbesuche und mehrtägige Aufenthalte ausdrücklich unterscheiden."
+      "proposal": "Regelmäßige Tagesbesuche und mehrtägige Aufenthalte ausdrücklich unterscheiden.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
+        "evidence": "Vollprofil 74 und persönlicher Kalender 164/166 unterscheiden ausdrücklich monatliche Tagesbesuche und gelegentliche mehrtägige Aufenthalte.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Tristan_Gallant.md#L74",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L164"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0029",
@@ -489,7 +516,7 @@
       "id": "FB-CGPT-0030",
       "category": "Personen / Kalender",
       "title": "Freitagsbesetzung Rollende Praxis",
-      "status": "unklar",
+      "status": "behoben",
       "severity": "mittel",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Gesundheitsversorgung.md#L270-L280",
@@ -497,7 +524,17 @@
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L29-L39"
       ],
       "evidence": "Praxis fährt freitags nach Neelville, Simon fährt gewöhnlich RTW; Gesundheitsband beschreibt ihn allgemein als Begleiter. Kein Terminkonflikt, sondern ungeklärte Besetzung.",
-      "proposal": "Besetzung der Freitagstour festlegen oder offen lassen; keine automatische Änderung an Simons Terminen."
+      "proposal": "Besetzung der Freitagstour festlegen oder offen lassen; keine automatische Änderung an Simons Terminen.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
+        "evidence": "Gesundheitsband 280 legt fest: Dr. Côté fährt freitags allein; Simon begleitet montags bis donnerstags. Kalender 31 und Vollprofil 252 passen. Keine Kollisionsprüfung.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Gesundheitsversorgung.md#L280",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md#L31",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L252"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0031",
@@ -726,7 +763,7 @@
       "id": "FB-CGPT-0045",
       "category": "Personen / Rettungsdienst",
       "severity": "mittel",
-      "status": "unklar",
+      "status": "behoben",
       "title": "Simons frühere Praxisanleitung von Ngaio",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/b2548e8d4736f867ab5c5f57af3302af07f9259a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L117",
@@ -735,7 +772,17 @@
       "evidence": "Simon war laut Profil Praxisanleiter; Catrin ist aktuell zuständig, Simon fehlt in aktueller Liste. Frühere Tätigkeit nicht ausgeschlossen.",
       "proposal": "Zeitpunkt und formale Rolle klären, keine automatische Streichung.",
       "claude": "Abweichend: zeitlicher Bezug verhindert sicheren Widerspruch.",
-      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a"
+      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
+        "evidence": "Vollprofil 119 benennt Wechsel Anfang 2026, seither Catrin; Rettungsdienstband 252/260/287 beschreibt die heutige Besetzung, somit kein zeitlicher Widerspruch. Historische formale Weiterbildung nicht separat verifiziert.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L119",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Rettungsdienst.md#L252",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/c4a2c9df628f9fc887e69413eb5a49e0e45f1590/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Rettungsdienst.md#L287"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0046",
@@ -898,27 +945,26 @@
   },
   "daily_audit": {
     "date": "2026-12-18",
-    "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+    "source_commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
     "change_baseline": "6942bb328117ed424d2b810e4e6e89dde34c384c",
     "status": "partial",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-18-Komplementaere-Kanonpruefung.md",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-18-Komplementaere-Kanonpruefung-Zusatzlauf.md",
     "claude_source_commit": "45d1fc1ff07fc1847dd363ad6c592a30a50cfa34",
-    "technical_source_commit": "e403631e5b39c8dcb48c4a0411aade155c1d71cf",
+    "technical_source_commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
     "excluded": [
       "Geografie und Kartografie",
       "Naturwissenschaftliche Plausibilität"
     ],
-    "deep_review": "Historische Zeitleiste und Altbefunde; teilweise",
+    "deep_review": "Historische Altbefunde; Personen- und Fahrzeugstichprobe; rechnerische Spielplanprüfung",
     "next_deep_review": "Chronologie und historische Register fortsetzen",
     "pending": "Restliche Änderungen und transitive Folgen seit unveränderter Basis; weitere Altbefunde, vollständiger Graph und Claude-Abgleich",
     "coverage": [
-      "150 Commits inventarisiert, Compare 300 Dateien wahrscheinlich begrenzt",
-      "1559 eindeutige IDs; alle 27 fehlenden Pfade verwaist",
-      "7 Geburtsjahre konsistent",
-      "155 datierte Zeitleistenzeilen geprüft",
-      "7 Altbefunde erneut geprüft und geschlossen",
-      "2 neue dokumentierte Hinweise; Claude-Abgleich teilweise",
-      "Technische Massenbilanz-Lücke bestätigt"
+      "47 Commits / 165 Dateien seit eigenem letztem Quellstand; Gesamtbasis 197 Commits/300 Dateien API-Grenze",
+      "Original-Python-Skript: 7 Selbsttests, 114 Datei-Hashes, keine Ausführungsfehler",
+      "1562 eindeutige IDs, 27 verwaiste Pfade",
+      "1440 Liga-Spiele: Datum, Paarung, Spieltag fehlerfrei (Entwurf)",
+      "5 Altbefunde geschlossen, 2 vorherige Hinweise weiter offen",
+      "Technische Massenbilanz-Lücke bleibt bestätigt"
     ]
   }
 }
