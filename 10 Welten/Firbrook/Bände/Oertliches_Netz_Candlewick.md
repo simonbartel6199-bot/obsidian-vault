@@ -86,6 +86,7 @@
 | Ffion Jenkins → Daireann Egan | studiert Handschriftenkunde an der Hochschule, deren Rektorin Egan ist (Klosterbrunn) |
 | Ffion Jenkins ↔ Calla Hepworth | studieren beide Handschriftenkunde an der Isla-Hochschule (Klosterbrunn) |
 | Émile Bergeron → Yannick Arsenault | Pflegefachmann in seinem Pflegedienst; fährt die Pass-Tour (Kirchacker) |
+| Cariad Leone ↔ Maëlle Thibodeau | vergleichen im Fahrerlager nach jedem Lauf die Rundenzeiten (Neelville) |
 
 ---
 

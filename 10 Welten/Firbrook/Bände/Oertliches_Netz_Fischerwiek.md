@@ -103,6 +103,8 @@
 | Nele Vasseur → Eirik Momsen | Erzieherin in der Kita seiner Gemeinde |
 | Matt B. Rötchen → Kalle Weir | bringt ihm die Zimtschnecken für sein Preisschild |
 | Fenna Mitchell → Ayla Strachan | hat durchgesetzt, dass es an ihrem Kiosk wieder Lakritz gibt |
+| Ivi Janssens → Okke Feddersen | tapet in der Kabine und schaut ihm dabei über die Schulter |
+| Maïka Robin ↔ Caitlin Hayes | Kolleginnen an der Grundschule Fischerwiek, beim Luciafest gemeinsam |
 
 ---
 
