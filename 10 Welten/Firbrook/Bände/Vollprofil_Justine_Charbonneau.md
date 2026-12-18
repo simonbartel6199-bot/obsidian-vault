@@ -43,32 +43,34 @@
 **Ergänzungen**
 - **Frisuren** *(veränderlich)*: nach dem Kleiderschrank (6 · a–h); die Frisuren gelten nur für die Form, nicht für die Haarfarbe.
 - **Tattoos** ([[Kleiderschrank Justine Charbonneau#7 · Tattoos|Kleiderschrank 7]]): Blumenranke am linken Schulterblatt; Zeltplatz mit Mond am linken Unterarm innen; Katze am Zelt am rechten Oberarm innen; Avocado-Pärchen am rechten Handgelenk innen, alle in Fineline.
-- **Piercings:** goldener runder Nasenring rechts; Bauchnabelpiercing aus Gold mit drei hängenden Herzsteinen; Ohrschmuck in mehreren Löchern ([[Kleiderschrank Justine Charbonneau#5 · Accessoires|Kleiderschrank 5]]).
+- **Piercings:** goldener runder Nasenring rechts; Bauchnabelpiercing aus Gold mit Zirkoniakugel und einem Hänger aus zwei runden Zirkonia und einem Tropfen; Ohrschmuck in mehreren Löchern ([[Kleiderschrank Justine Charbonneau#5 · Accessoires|Kleiderschrank 5]]).
+- **Brille:** runde Pantobrille, cremeweiß transparent mit goldenen Bügeln ([[Kleiderschrank Justine Charbonneau#5 · Accessoires|Kleiderschrank 5]]). Sie trägt sie nicht immer, nur bei der Abrechnung und wenn sie zum Outfit passt.
 - **Veränderlich:** Haarlänge und Frisur, Nägel, Bräune, Gewicht.
 
-**Stil** ([[Kleiderschrank Justine Charbonneau#2 · Stilbeschreibung|Kleiderschrank 2]]): Blumen, Punkte und Puffärmel in Creme und Rosa, dazu Spitze, Denim und ein Hauch Abendglanz. Die Basis ist Cremeweiß, Rosa und Schwarz, die Akzente sind Himmelblau, Jeansblau, Gold und Salbei. Die Stücke, die man immer an ihr sieht:
-- romantische Blumenkleider mit Puffärmeln und Corsagenoberteil
-- Punktekleider im Petticoat-Stil der Fünfzigerjahre
-- geblümte Corsagentops und Spitzenbodys
-- Jeansshorts, Jeansjacke, Stiefel in Schwarz und Camel
-- gelayerter Goldschmuck, Ringset, Segeltau-Armbänder
-- für den Abend drei bodenlange Kleider: rote Pailletten, smaragdgrüner Satin, hellblauer Glitzer
+**Stil** ([[Kleiderschrank Justine Charbonneau#2 · Stilbeschreibung|Kleiderschrank 2]]): Blümchen, Puffärmel und Corsagen-Taillen in Creme und Rosa, dazu schwarzes Leder und Spitze als Gegengewicht. Die Basis ist Cremeweiß, Zartrosa und Schwarz, die Akzente sind Gold, Sandbeige und Vanillegelb. Die Stücke, die man immer an ihr sieht:
+- romantische Blümchenkleider mit Puffärmeln, Off-Shoulder und Corsagentaille
+- Milkmaid-Tops mit Rüschen und Schleifen
+- Swingkleider der Fünfziger mit Polka Dots, marineblaue Trägerhose
+- schwarze Leder- und Kunstlederröcke, Overknees und kniehohe Stiefel
+- Spitzenbodys als Oberteil
+- zarter Goldschmuck, runde Brille mit goldenen Bügeln
+- für besondere Anlässe Dirndl, petrolfarbenes Neckholderkleid, hellblaues Satin-Abendkleid
 
 ### III · Persönlichkeit
 
-**Kernwesen.** Justine ist warm, und zwar so, dass man es merkt, bevor sie etwas gesagt hat. Wer ins Café Justine kommt, wird angesehen, nicht nur bedient. Sie merkt sich, wie jemand seinen Kaffee trinkt, wer gerade umzieht und wessen Mutter im Krankenhaus liegt, und fragt beim nächsten Mal danach. Zugleich zieht es sie hinaus. Wenn das Café zu ist, steht der Camper gepackt in Glenhaven, und die Leica liegt auf dem Beifahrersitz. Das Café ist ihr Zuhause, die Straße ihr Atem. Beides braucht sie, und keins von beidem ganz.
+**Kernwesen.** Justine ist romantisch, und zwar mit Absicht. Sie hat entschieden, dass ein gewöhnlicher Dienstag ein Kleid verdient, ein Croissant eine Schleife aus Puderzucker und ein müder Gast ein Lächeln, bevor er bestellt. Das ist kein Träumen, sondern eine Haltung: Die Welt ist so schön, wie man sie herrichtet. Dazu gehört eine zweite Seite, die man seltener sieht. Wenn sie abends Leder und hohe Stiefel trägt, ist sie nicht jemand anderes, sondern dieselbe Frau mit mehr Mut. Das Café ist ihr Zuhause, die Straße ihr Atem, und beides richtet sie sich so hübsch ein, wie es geht.
 
-**Werte und Antrieb.** Menschen sollen sich willkommen fühlen. Das ist ihr wichtiger als Umsatz, Ruhm oder recht zu haben. Sie glaubt an Kleinigkeiten, die etwas ausmachen: das Croissant, das sie einem müden Pfleger nach dem Nachtdienst einfach hinlegt, oder der Tisch am Fenster, den sie für die alte Dame jeden Dienstag frei hält. Ehrlich ist sie auch beim Gebäck: Was ihr nicht gelungen ist, kommt nicht in die Vitrine, und was sie selbst nicht essen würde, verkauft sie nicht. Freiheit bedeutet ihr viel. Sie will sich irgendwann einen Sommer lang nur die Küste hinauffahren, und sie weiß, dass sie es wahrscheinlich nie tut.
+**Werte und Antrieb.** Menschen sollen sich willkommen fühlen, und Dinge sollen mit Liebe gemacht sein. Sie mag, was lange hält, weil sich jemand Mühe gegeben hat: die Kladde des Vaters, den Citroën von 1968, Lieder und Schnitte aus den Fünfzigern. Das Croissant, das sie einem müden Pfleger nach dem Nachtdienst hinlegt, und der Tisch am Fenster, den sie dienstags für die alte Dame frei hält, gehören für sie in dieselbe Reihe wie ein ordentlich gebügelter Puffärmel. Ehrlich ist sie auch beim Gebäck: Was ihr nicht gelungen ist, kommt nicht in die Vitrine. Freiheit bedeutet ihr viel. Sie will sich irgendwann einen Sommer lang nur die Küste hinauffahren, und sie weiß, dass sie es wahrscheinlich nie tut.
 
-**Unter Druck.** Sie wird nicht laut und nicht kühl, sondern freundlicher und langsamer. Wenn am Rennwochenende die Schlange am Kaffeewagen bis zur Tribüne reicht, lächelt sie jeden einzeln an und macht den Kaffee trotzdem richtig. Erst abends, allein im Camper, atmet sie aus. Streit schlichtet sie lieber, als ihn zu gewinnen. Wenn der Ofen streikt oder eine Lieferung fehlt, klagt sie nicht, sondern ändert den Plan: Dann gibt es eben Tarte statt Croissants, und auf der Tafel steht, das sei Absicht.
+**Unter Druck.** Sie wird nicht laut und nicht kühl, sondern freundlicher, langsamer und ordentlicher. Wenn am Rennwochenende die Schlange am Kaffeewagen bis zur Tribüne reicht, lächelt sie jeden einzeln an und macht den Kaffee trotzdem richtig. Wenn der Ofen streikt, klagt sie nicht, sondern ändert den Plan: Dann gibt es eben Tarte statt Croissants, und auf der Tafel steht, das sei Absicht. Erst abends, allein im Camper, atmet sie aus. Ist es ein schlimmer Tag gewesen, zieht sie sich danach etwas Schönes an, auch wenn es niemand sieht.
 
-**Humor und Kommunikationsstil.** Sie lacht leicht und gern, am meisten über die Witze anderer. Trockene Pointen findet sie umwerfend, gerade weil sie selbst keine macht. Ihr eigener Humor ist sanft, eher ein Augenzwinkern als ein Spruch. Sie redet offen über das, was sie fühlt, macht Komplimente ohne Hintergedanken und sagt „Ich hab an dich gedacht“, wenn sie es getan hat.
+**Humor und Kommunikationsstil.** Sie lacht leicht und gern, am meisten über die Witze anderer; trockene Pointen findet sie umwerfend, gerade weil sie selbst keine macht. Ihr eigener Humor ist verspielt und ein bisschen kokett: ein Augenzwinkern, ein Kompliment, das eine Spur zu lange dauert. Sie weiß, wie sie wirkt, und freut sich, wenn man es merkt; ein Kompliment zu ihrem Kleid nimmt sie mit einer kleinen Drehung an. Sie redet offen über das, was sie fühlt, und sagt „Ich hab an dich gedacht“, wenn sie es getan hat.
 
-**Schwächen und Widersprüche.** Sie kann schlecht Nein sagen, auch nicht zu Wünschen, die sie Zeit und Geld kosten: noch ein Kuchen für den Verein, noch ein Kaffee aufs Haus. Sie träumt vom Weggehen und hält trotzdem jeden Morgen um sieben den Schlüssel in der Hand. Sie kümmert sich um alle anderen zuerst und um sich selbst zuletzt. Kritik an ihrem Gebäck nimmt sie sich mehr zu Herzen, als sie zugibt; ein halb gegessenes Stück, das zurückkommt, beschäftigt sie den ganzen Nachmittag. Und sie fängt mehr an, als sie fertig macht: drei Fotobücher, ein halbes Rezeptheft, eine Schachtel Postkarten ohne Album.
+**Schwächen und Widersprüche.** Sie kann schlecht Nein sagen, auch nicht zu Wünschen, die sie Zeit und Geld kosten. Sie träumt vom Weggehen und hält trotzdem jeden Morgen den Schlüssel in der Hand. Sie gibt mehr Geld für ein Kleid aus, als sie sollte, und rechnet es sich danach mit Kuchenstücken schön. Sie zieht sich für jeden Tag an, als hätte er etwas vor, und ist enttäuscht, wenn er nichts vorhat. Kritik an ihrem Gebäck nimmt sie sich mehr zu Herzen, als sie zugibt. Und sie fängt mehr an, als sie fertig macht: drei Fotobücher, ein halbes Rezeptheft, eine Schachtel Postkarten ohne Album.
 
-**Beziehungen.** Sie macht es Menschen leicht, sich zu öffnen, weil sie selbst offen ist. Freundschaften pflegt sie mit Zeit und Aufmerksamkeit: Sie schickt Postkarten von unterwegs und backt zu Geburtstagen. Leute, die wenig sagen, schrecken sie nicht ab. Sie hört gut zu und wartet. Distanz hält sie dagegen schlecht aus: Meldet sich jemand länger nicht, schickt sie ein Foto, ohne zu fragen, warum.
+**Beziehungen.** Sie macht es Menschen leicht, sich zu öffnen, weil sie selbst offen ist. Freundschaften pflegt sie mit Zeit und Aufmerksamkeit: Postkarten von unterwegs, Kuchen zu Geburtstagen. Leute, die wenig sagen, schrecken sie nicht ab; sie hört gut zu und wartet. In der Liebe glaubt sie an das große Gefühl, will aber umworben werden und nicht überredet. Distanz hält sie schlecht aus: Meldet sich jemand länger nicht, schickt sie ein Foto, ohne zu fragen, warum.
 
-**Verborgenes.** Viel verbirgt sie nicht. Das Café läuft gut, sie backt selbst, und der Kaffeewagen am Ring bringt im Sommer etwas dazu. Für große Sprünge reicht es nicht, und vor einer größeren Anschaffung wird sie kurz still und überschlägt im Kopf. Darüber redet sie nicht, weil es für sie nichts ist, worüber man reden müsste. **Wer davon weiß:** ihr Vater.
+**Verborgenes.** Zwei Dinge. Das Café läuft gut, aber für große Sprünge reicht es nicht, und vor einer größeren Anschaffung wird sie kurz still und überschlägt im Kopf. Und sie hat eine Seite, die nur ihr gehört. In der untersten Schublade der Frisierkommode im Schlafzimmer liegen, in Seidenpapier, Spitze in Rot, Königsblau und Schwarz, Strapse und ein Negligé aus Satin. Sie trägt das nicht für jemanden, sondern für sich: an einem freien Abend nach einem Bad in der Wanne mit den Löwenfüßen, mit Kerze und einer Platte aus den Fünfzigern, manchmal einfach nur, um sich im Spiegel anzusehen und sich schön zu finden. Dieselbe Frau, die tagsüber Puderzucker auf Croissants siebt, weiß dann sehr genau, wie sie aussieht, und genießt es ohne Publikum. Im Camper reist immer ein Set mit, auch wenn es niemand sieht. Sie schämt sich dafür nicht; sie findet nur, dass es niemanden etwas angeht, bis jemand da ist, der lange genug geblieben ist, um es sehen zu dürfen. **Wer davon weiß:** vom Geld ihr Vater, vom Rest niemand.
 
 **Fotografie.** Mit der Leica Q3 43 fotografiert sie Menschen und Augenblicke: Gäste im Café, Hände an Tassen, Abende am Camper, Straßen auf Reisen.
 
@@ -217,7 +219,7 @@
 | Smartphone | ohne Modell | Hülle mit gepressten Blumen, Display meist voller Mehl | in der Schürzentasche, nachts auf dem Küchentisch |
 | Schlüsselbund | Café, Haus, Camper, Citroën | Anhänger: ein kleines Croissant aus Emaille, Geschenk von Svea | am Haken neben der Haustür, tagsüber in der Schürze |
 | Schürzen | fünf Leinenschürzen in Creme und Rosa, eine mit „Justine“ bestickt | die bestickte war das Geschenk des Vaters zur Eröffnung | an der Garderobe hinter der Backstube |
-| Schmuck | Layer-Kette, mehrreihige Halskette, Ringset mit neun Ringen | Gold | am Körper; den Ringset legt sie zum Teigkneten in eine Schale am Spülbecken |
+| Schmuck | Layer-Kette, Creolen, Ohrstecker mit Zirkonia | Gold | am Körper; die Kette legt sie zum Teigkneten in eine Schale am Spülbecken |
 
 ### XIII · Fortbewegung
 
