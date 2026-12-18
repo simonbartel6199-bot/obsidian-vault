@@ -23176,123 +23176,6 @@
     }
    ]
   },
-  "FB-GEM-000382": {
-   "ausnahme": null,
-   "beschreibung": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
-   "entities": [],
-   "erstellt": "2026-12-17",
-   "files": [
-    "10 Welten/Firbrook/Bände/Terminregister.md"
-   ],
-   "first_seen": "2026-12-17",
-   "id": "FB-GEM-000382",
-   "kategorie": "tabelle_zeile_abweichend",
-   "last_seen": "2026-12-18",
-   "last_verified": null,
-   "locations": [
-    {
-     "bis": null,
-     "zeile": 343
-    },
-    {
-     "bis": null,
-     "zeile": 345
-    }
-   ],
-   "mitglieder": [
-    {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
-     "last_verified": null,
-     "method": "Formal",
-     "original_id": "FP-7b7bebc08192",
-     "severity": "Mittel",
-     "severity_original": null,
-     "source": "Perplexity",
-     "status": "Offen",
-     "status_original": "offen"
-    }
-   ],
-   "reviews": [],
-   "severity": "Mittel",
-   "severity_original": null,
-   "status": "Offen",
-   "titel": "tabelle_zeile_abweichend",
-   "verlauf": [
-    {
-     "art": "status",
-     "datum": "2026-12-17",
-     "original": "offen",
-     "quelle": "Perplexity",
-     "wert": "Offen"
-    },
-    {
-     "art": "schweregrad",
-     "datum": "2026-12-17",
-     "original": null,
-     "quelle": "Perplexity",
-     "wert": "Mittel"
-    }
-   ]
-  },
-  "FB-GEM-000383": {
-   "abgeschlossen": true,
-   "ausnahme": null,
-   "beschreibung": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
-   "entities": [],
-   "erstellt": "2026-12-17",
-   "files": [
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hofweg.md"
-   ],
-   "first_seen": "2026-12-17",
-   "id": "FB-GEM-000383",
-   "kategorie": "zahl_nicht_belegt",
-   "last_seen": "2026-12-18",
-   "last_verified": null,
-   "locations": [],
-   "mitglieder": [
-    {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
-     "last_verified": null,
-     "method": "Inhaltlich",
-     "original_id": "FP-6e9a300f272f",
-     "severity": "Gering",
-     "severity_original": null,
-     "source": "Perplexity",
-     "status": "Offen",
-     "status_original": "offen"
-    }
-   ],
-   "reviews": [],
-   "severity": "Gering",
-   "severity_original": null,
-   "status": "Widerlegt",
-   "titel": "zahl_nicht_belegt",
-   "verlauf": [
-    {
-     "art": "status",
-     "datum": "2026-12-17",
-     "original": "offen",
-     "quelle": "Perplexity",
-     "wert": "Offen"
-    },
-    {
-     "art": "schweregrad",
-     "datum": "2026-12-17",
-     "original": null,
-     "quelle": "Perplexity",
-     "wert": "Gering"
-    },
-    {
-     "art": "status",
-     "datum": "2026-12-18",
-     "original": "Fehlalarm: 7,5 km steht in Vollprofil_Cilian_MacPherson Z. 180 und Vollprofil_Rhiannon_MacPherson Z. 196, beide unter „Fundstellen“ der Notiz genannt",
-     "quelle": "Claude",
-     "wert": "Widerlegt"
-    }
-   ]
-  },
   "FB-GEM-000384": {
    "ausnahme": null,
    "beschreibung": "Éléonore erwähnt ihren Pullover „bei jedem Mittagessen, an dem Rhiannon dabei ist“ (Z. 268), isst also mit. Am Tisch sitzen sonst überall „alle sechs“ der Familie (Kurzprofile Z. 21, Vollprofile), und in der Küche stehen sechs Stühle (Hausbuch Z. 188). Isst sie an den Ladentagen als Siebte mit?",
@@ -25627,7 +25510,6 @@
   "Claude|Inhaltlich|FP-811b9dbf620f": "FB-GEM-000227",
   "Claude|Inhaltlich|FP-814135f9d5fe": "FB-GEM-000228",
   "Claude|Inhaltlich|FP-816cece9b8f0": "FB-GEM-000400",
-  "Claude|Inhaltlich|FP-819b837353cb": "FB-GEM-000382",
   "Claude|Inhaltlich|FP-81d50820fde6": "FB-GEM-000229",
   "Claude|Inhaltlich|FP-821069204155": "FB-GEM-000401",
   "Claude|Inhaltlich|FP-829d3a733429": "FB-GEM-000230",
@@ -25814,8 +25696,6 @@
   "Claude|Inhaltlich|FP-fd7eed782c3a": "FB-GEM-000380",
   "Claude|Inhaltlich|FP-feaef5c2c761": "FB-GEM-000381",
   "Claude|Inhaltlich|FP-ff16baee23bf": "FB-GEM-000417",
-  "Claude|Inhaltlich|FP-ffbc10978c2c": "FB-GEM-000108",
-  "Perplexity|Formal|FP-7b7bebc08192": "FB-GEM-000382",
-  "Perplexity|Inhaltlich|FP-6e9a300f272f": "FB-GEM-000383"
+  "Claude|Inhaltlich|FP-ffbc10978c2c": "FB-GEM-000108"
  }
 }

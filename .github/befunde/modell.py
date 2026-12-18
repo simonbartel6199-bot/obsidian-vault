@@ -28,10 +28,7 @@ STATUS = (NEU, OFFEN, BESTAETIGT, STRITTIG, VERDACHT, INFO_LUECKE, AUSNAHME, BEW
           ZURUECKGESTELLT, AUSSERHALB, BEHOBEN, WIDERLEGT, NICHT_GEPRUEFT)
 
 METHODEN = ('Technisch', 'Inhaltlich', 'Formal')
-QUELLEN = ('Claude', 'ChatGPT', 'Perplexity')
-# Stillgelegte Quellen: ihre alten Einträge bleiben im Register, zählen aber nicht mehr für den Status.
-# Perplexitys Prüfungen laufen seit 18.12.2026 in der Nachtprüfung (Claude) mit.
-STILLGELEGT = ('Perplexity',)
+QUELLEN = ('Claude', 'ChatGPT')
 
 # Abbildung der Quellwerte auf die gemeinsame Klassifikation.
 # Der Schlüssel ist klein geschrieben und ohne Akzente; der Originalwert bleibt erhalten.
@@ -40,7 +37,6 @@ SCHWERE_QUELLE = {
                'rückfrage': GERING, 'rueckfrage': GERING},
     'ChatGPT': {'kritisch': KRITISCH, 'hoch': HOCH, 'mittel': MITTEL, 'gering': GERING,
                 'hinweis': HINWEIS, 'info': HINWEIS},
-    'Perplexity': {'hoch': HOCH, 'mittel': MITTEL, 'gering': GERING, 'hinweis': HINWEIS},
 }
 STATUS_QUELLE = {
     'Claude': {'offen': OFFEN, 'neu': NEU, 'erledigt': BEHOBEN, 'behoben': BEHOBEN,
@@ -50,7 +46,6 @@ STATUS_QUELLE = {
                 'widerlegt': WIDERLEGT, 'zurückgestellt': ZURUECKGESTELLT,
                 'ausnahme': AUSNAHME, 'informationslücke': INFO_LUECKE,
                 'außerhalb prüfumfang': AUSSERHALB, 'außerhalb des prüfumfangs': AUSSERHALB},
-    'Perplexity': {'offen': OFFEN, 'kandidat': VERDACHT, 'candidate': VERDACHT},
 }
 
 

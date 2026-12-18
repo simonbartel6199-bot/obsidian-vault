@@ -5,7 +5,7 @@
   ChatGPT       technische Python-Prüfengine              (Technische_Pruefung/latest.json)
   ChatGPT       inhaltliche Kanonprüfung                  (Werkzeuge/ChatGPT/stand.json + Prüfbericht)
 
-Formprüfung und Quellenabgleich (bis 18.12.2026 eine eigene Quelle, Perplexity) laufen in der Nachtprüfung mit.
+Formprüfung und Quellenabgleich laufen in der Nachtprüfung mit.
 
 Jeder Adapter gibt ein Bündel zurück: befunde, meta, abdeckung. Fehlt eine Quelle oder ist
 sie beschädigt, wird das als Zustand gemeldet und nicht als leere Befundliste ausgegeben.

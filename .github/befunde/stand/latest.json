@@ -66,40 +66,6 @@
    "uebergreifend": null,
    "ungepruefte_bereiche": "Geografie und Kartografie, Naturwissenschaftliche Plausibilität",
    "zustand": "Teilweise bekannt"
-  },
-  {
-   "datensaetze": 1,
-   "gelesen": null,
-   "hinweis": "eigene Prüfungen; Regeln mit null Treffern sind ausgeführt, aber ohne geprüften Sachverhalt",
-   "inhaltlich_geprueft": null,
-   "inventarisiert": null,
-   "methode": "Formal",
-   "null_treffer_regeln": [],
-   "quelle": "Perplexity",
-   "regeln_ausgefuehrt": 1,
-   "regeln_fehlgeschlagen": 0,
-   "regeln_null_treffer": 0,
-   "technisch_geprueft": null,
-   "uebergreifend": null,
-   "ungepruefte_bereiche": "unbekannt",
-   "zustand": "Teilweise bekannt"
-  },
-  {
-   "datensaetze": 1,
-   "gelesen": 2192,
-   "hinweis": "eigene Prüfungen; Regeln mit null Treffern sind ausgeführt, aber ohne geprüften Sachverhalt",
-   "inhaltlich_geprueft": null,
-   "inventarisiert": 2192,
-   "methode": "Inhaltlich",
-   "null_treffer_regeln": [],
-   "quelle": "Perplexity",
-   "regeln_ausgefuehrt": 1,
-   "regeln_fehlgeschlagen": 0,
-   "regeln_null_treffer": 0,
-   "technisch_geprueft": null,
-   "uebergreifend": null,
-   "ungepruefte_bereiche": "unbekannt",
-   "zustand": "Teilweise bekannt"
   }
  ],
  "befunde": [
@@ -19411,240 +19377,6 @@
      "original": "Hinweis",
      "quelle": "Claude",
      "wert": "Hinweis"
-    }
-   ],
-   "wiederaufgetreten": false
-  },
-  {
-   "ausnahme": null,
-   "category": "tabelle_zeile_abweichend",
-   "description": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
-   "entities": [],
-   "files": [
-    "10 Welten/Firbrook/Bände/Terminregister.md"
-   ],
-   "first_seen": "2026-12-17",
-   "id": "FB-GEM-000382",
-   "last_seen": "2026-12-18",
-   "last_verified": null,
-   "locations": [
-    {
-     "bis": null,
-     "zeile": 343
-    },
-    {
-     "bis": null,
-     "zeile": 345
-    }
-   ],
-   "method": "Formal",
-   "mitglieder": [
-    {
-     "category": "tabelle_zeile_abweichend",
-     "confidence": "unbekannt",
-     "description": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
-     "entities": [],
-     "evidence": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
-     "files": [
-      "10 Welten/Firbrook/Bände/Terminregister.md"
-     ],
-     "first_seen": "2026-12-18",
-     "id": "FP-7b7bebc08192",
-     "last_seen": "2026-12-18",
-     "last_verified": "unbekannt",
-     "locations": [
-      {
-       "bis": null,
-       "zeile": 345
-      }
-     ],
-     "method": "Formal",
-     "original": {
-      "kopf": 5,
-      "notiz": "10 Welten/Firbrook/Bände/Terminregister.md",
-      "text": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
-      "zeile": 345,
-      "zeile_zellen": 6
-     },
-     "original_ids": [
-      {
-       "id": "FP-7b7bebc08192",
-       "method": "Formal",
-       "source": "Perplexity"
-      }
-     ],
-     "proposal": "unbekannt",
-     "reviews": [],
-     "severity": "Mittel",
-     "severity_original": "unbekannt",
-     "source": "Perplexity",
-     "source_commit": "49db16ea91eaeac6bdbb3b060168e3596f443b5e",
-     "status": "Offen",
-     "status_original": "offen",
-     "title": "tabelle_zeile_abweichend"
-    }
-   ],
-   "moegliche_ueberschneidung": null,
-   "neu": false,
-   "ohne_nachpruefung": false,
-   "quellen": [
-    {
-     "last_seen": "2026-12-18",
-     "methoden": [
-      "Formal"
-     ],
-     "original_ids": [
-      {
-       "id": "FP-7b7bebc08192",
-       "method": "Formal",
-       "source": "Perplexity"
-      }
-     ],
-     "severity": [
-      "Mittel"
-     ],
-     "severity_original": [],
-     "source": "Perplexity",
-     "status": [
-      "Offen"
-     ],
-     "status_original": [
-      "offen"
-     ]
-    }
-   ],
-   "reviews": [],
-   "severity": "Mittel",
-   "severity_abweichend": false,
-   "severity_gemeldet": [
-    "Mittel"
-   ],
-   "source": "Perplexity",
-   "status": "Offen",
-   "title": "tabelle_zeile_abweichend",
-   "verlauf": [
-    {
-     "art": "status",
-     "datum": "2026-12-17",
-     "original": "offen",
-     "quelle": "Perplexity",
-     "wert": "Offen"
-    },
-    {
-     "art": "schweregrad",
-     "datum": "2026-12-17",
-     "original": null,
-     "quelle": "Perplexity",
-     "wert": "Mittel"
-    }
-   ],
-   "wiederaufgetreten": false
-  },
-  {
-   "ausnahme": null,
-   "category": "zahl_nicht_belegt",
-   "description": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
-   "entities": [],
-   "files": [
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hofweg.md"
-   ],
-   "first_seen": "2026-12-17",
-   "id": "FB-GEM-000383",
-   "last_seen": "2026-12-18",
-   "last_verified": null,
-   "locations": [],
-   "method": "Inhaltlich",
-   "mitglieder": [
-    {
-     "category": "zahl_nicht_belegt",
-     "confidence": "unbekannt",
-     "description": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
-     "entities": [],
-     "evidence": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
-     "files": [
-      "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hofweg.md"
-     ],
-     "first_seen": "2026-12-18",
-     "id": "FP-6e9a300f272f",
-     "last_seen": "2026-12-18",
-     "last_verified": "unbekannt",
-     "locations": [],
-     "method": "Inhaltlich",
-     "original": {
-      "notiz": "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hofweg.md",
-      "text": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
-      "zahl": "7,5 km"
-     },
-     "original_ids": [
-      {
-       "id": "FP-6e9a300f272f",
-       "method": "Inhaltlich",
-       "source": "Perplexity"
-      }
-     ],
-     "proposal": "unbekannt",
-     "reviews": [],
-     "severity": "Gering",
-     "severity_original": "unbekannt",
-     "source": "Perplexity",
-     "source_commit": "49db16ea91eaeac6bdbb3b060168e3596f443b5e",
-     "status": "Offen",
-     "status_original": "offen",
-     "title": "zahl_nicht_belegt"
-    }
-   ],
-   "moegliche_ueberschneidung": null,
-   "neu": false,
-   "ohne_nachpruefung": false,
-   "quellen": [
-    {
-     "last_seen": "2026-12-18",
-     "methoden": [
-      "Inhaltlich"
-     ],
-     "original_ids": [
-      {
-       "id": "FP-6e9a300f272f",
-       "method": "Inhaltlich",
-       "source": "Perplexity"
-      }
-     ],
-     "severity": [
-      "Gering"
-     ],
-     "severity_original": [],
-     "source": "Perplexity",
-     "status": [
-      "Offen"
-     ],
-     "status_original": [
-      "offen"
-     ]
-    }
-   ],
-   "reviews": [],
-   "severity": "Gering",
-   "severity_abweichend": false,
-   "severity_gemeldet": [
-    "Gering"
-   ],
-   "source": "Perplexity",
-   "status": "Offen",
-   "title": "zahl_nicht_belegt",
-   "verlauf": [
-    {
-     "art": "status",
-     "datum": "2026-12-17",
-     "original": "offen",
-     "quelle": "Perplexity",
-     "wert": "Offen"
-    },
-    {
-     "art": "schweregrad",
-     "datum": "2026-12-17",
-     "original": null,
-     "quelle": "Perplexity",
-     "wert": "Gering"
     }
    ],
    "wiederaufgetreten": false
@@ -45521,13 +45253,13 @@
  "kennzahlen": {
   "behobene_befunde": 2,
   "bestaetigte_ueberschneidungen": 0,
-  "gemeinsame_sachverhalte": 417,
+  "gemeinsame_sachverhalte": 415,
   "genehmigte_ausnahmen": 38,
   "moegliche_ueberschneidungen": 14,
   "neue_befunde": 34,
   "nicht_abgeschlossene_pruefbereiche": 1,
-  "offene_altbefunde": 29,
-  "originalbefunde": 140,
+  "offene_altbefunde": 27,
+  "originalbefunde": 138,
   "strittige_befunde": 34,
   "technische_prueffehler": 0,
   "verwandte_befunde": 46,
@@ -45578,36 +45310,6 @@
    "quelle": "ChatGPT",
    "umfang": "48 Befunde, Bericht 10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-17-Komplementaere-Kanonpruefung.md",
    "vollstaendigkeit": "teilweise (eigene Angabe)"
-  },
-  {
-   "aktualitaet": "Aktuell",
-   "alter_tage": 0,
-   "beginn": null,
-   "bericht_commit": "c6786bb2653af26d5577b2e0537ecc49d5391a99",
-   "commit": "49db16ea91eaeac6bdbb3b060168e3596f443b5e",
-   "datum": "2026-12-18",
-   "ende": null,
-   "fehler": [],
-   "laufstatus": "abgeschlossen",
-   "methode": "Formal",
-   "quelle": "Perplexity",
-   "umfang": "1 Regeln, 1 Befunde",
-   "vollstaendigkeit": "unbekannt"
-  },
-  {
-   "aktualitaet": "Aktuell",
-   "alter_tage": 0,
-   "beginn": null,
-   "bericht_commit": "c6786bb2653af26d5577b2e0537ecc49d5391a99",
-   "commit": "49db16ea91eaeac6bdbb3b060168e3596f443b5e",
-   "datum": "2026-12-18",
-   "ende": null,
-   "fehler": [],
-   "laufstatus": "abgeschlossen",
-   "methode": "Inhaltlich",
-   "quelle": "Perplexity",
-   "umfang": "1 Regeln, 1 Befunde",
-   "vollstaendigkeit": "unbekannt"
   }
  ],
  "moegliche_ueberschneidungen": [
@@ -50426,26 +50128,6 @@
     "Claude"
    ]
   },
-  "FB-GEM-000382": {
-   "je_quelle": {
-    "Perplexity": "Offen"
-   },
-   "uebernommen": [],
-   "unabhaengig": false,
-   "unabhaengig_von": [
-    "Perplexity"
-   ]
-  },
-  "FB-GEM-000383": {
-   "je_quelle": {
-    "Perplexity": "Offen"
-   },
-   "uebernommen": [],
-   "unabhaengig": false,
-   "unabhaengig_von": [
-    "Perplexity"
-   ]
-  },
   "FB-GEM-000384": {
    "je_quelle": {
     "Claude": "Verdachtsfall"
@@ -51283,20 +50965,6 @@
    "gemeinsam": [],
    "nur_dokument": true,
    "quelle": "ChatGPT"
-  },
-  {
-   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
-   "befund": "| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Verei",
-   "gemeinsam": [],
-   "nur_dokument": true,
-   "quelle": "Perplexity"
-  },
-  {
-   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
-   "befund": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
-   "gemeinsam": [],
-   "nur_dokument": true,
-   "quelle": "Perplexity"
   }
  ],
  "vorlaeufig": true

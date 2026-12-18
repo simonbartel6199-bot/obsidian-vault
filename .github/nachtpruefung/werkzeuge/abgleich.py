@@ -14,7 +14,6 @@ dort steht.“ Quellen einer Notiz sind die Eigenschaft „quelle“ und die Lin
 Kandidaten, keine Urteile: Eine Zahl kann bewusst gerundet sein. Ganze Zahlen unter 10 zählen nicht,
 Jahre auch nicht (das Alter prüft konsistenz.py). „geprueft“
 nennt je Prüfung, wie viele Stellen angesehen wurden. Liest nur.
-Übernommen aus dem Kanonabgleich von Perplexity (17.12.2026) und erweitert.
 """
 import json, os, re, sys, unicodedata
 

@@ -13,7 +13,6 @@
 
 Pipes in Wikilinks und maskierte Pipes trennen keine Spalten; Tabellen und Überschriften in Codeblöcken zählen
 nicht. „geprueft“ nennt je Prüfung, wie viele Stellen angesehen wurden: 0 heißt, dass nichts geprüft wurde.
-Übernommen aus der Formprüfung von Perplexity (17.12.2026) und erweitert.
 """
 import json, os, re, sys
 

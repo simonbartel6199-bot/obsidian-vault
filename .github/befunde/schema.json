@@ -4,7 +4,7 @@
  "befund": {
   "id": {"typ": "text", "hinweis": "Befund-ID der Quelle, sonst Ersatzkennung FP-… oder 'unbekannt'"},
   "original_ids": {"typ": "liste", "hinweis": "Liste aus {source, method, id}; Ursprungs-IDs werden nie ersetzt"},
-  "source": {"typ": "text", "werte": ["Claude", "ChatGPT", "Perplexity"]},
+  "source": {"typ": "text", "werte": ["Claude", "ChatGPT"]},
   "method": {"typ": "text", "werte": ["Inhaltlich", "Technisch", "Formal"]},
   "category": {"typ": "text", "hinweis": "Prüfbereich oder Regelname der Quelle"},
   "title": {"typ": "text"},

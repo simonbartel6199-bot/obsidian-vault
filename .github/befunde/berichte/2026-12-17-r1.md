@@ -11,11 +11,11 @@ vorlaeufig: ja
 
 Vorläufig: nicht alle Ergebnisquellen liegen für den Zyklus vor. Die Prüfabdeckung ist je Quelle unterschiedlich und in Abschnitt 15 ausgewiesen; keine Quelle weist eine vollständige semantische Prüfung nach.
 
-- Eingelesene Originalbefunde: 383
-- Eindeutige gemeinsame Sachverhalte: 383
+- Eingelesene Originalbefunde: 381
+- Eindeutige gemeinsame Sachverhalte: 381
 - Bestätigte Überschneidungen (mehrere Prüfinstanzen): 0
 - Mögliche Überschneidungen (nicht zusammengeführt): 17
-- Neu heute: 383; offene Altbefunde: 0
+- Neu heute: 381; offene Altbefunde: 0
 - Strittig: 0; behoben: 2; wiederaufgetreten: 0
 - Genehmigte Ausnahmen: 24; technische Prüffehler: 0
 
@@ -28,9 +28,8 @@ Die Zahl der Originalbefunde ist keine Zahl von Kanonfehlern: dieselbe Sache kan
 | Claude | Inhaltlich | 2026-12-17 | 0 | Aktuell | unbekannt | 331 Befunde im Bericht |
 | ChatGPT | Technisch | 2026-12-17 | 0 | Aktuell | implemented_rules_completed | 203 Regelzeilen, 95 gelesene Dokumente |
 | ChatGPT | Inhaltlich | 2026-12-17 | 0 | Teilweise abgeschlossen | partial | 48 Befunde, Bericht 10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte… |
-| Perplexity | Formal + Inhaltlich | 2026-12-17 | 0 | Aktuell | abgeschlossen | 1 Regeln, 1 Befunde; 1 Regeln, 1 Befunde |
 
-Eindeutige Prüfinstanzen: 3; Ergebnisquellen: 4. Technische und inhaltliche Prüfung von ChatGPT zählen als zwei Methoden, nicht als zwei unabhängige Prüfinstanzen; die beiden eigenen Perplexity-Werkzeuge bilden zusammen eine Ergebnisquelle.
+Eindeutige Prüfinstanzen: 2; Ergebnisquellen: 3. Technische und inhaltliche Prüfung von ChatGPT zählen als zwei Methoden, nicht als zwei unabhängige Prüfinstanzen.
 
 Fehlend oder nicht verwendbar: ChatGPT (Inhaltlich): Teilweise abgeschlossen. Der Bericht ist deshalb vorläufig.
 
@@ -41,8 +40,6 @@ Fehlend oder nicht verwendbar: ChatGPT (Inhaltlich): Teilweise abgeschlossen. De
 | Claude | Inhaltlich | 4d78dea41c9… | 6c032079400… |
 | ChatGPT | Technisch | 6c032079400… | 19da0195f96… |
 | ChatGPT | Inhaltlich | 19da0195f96… | 221a2f9cb5e… |
-| Perplexity | Formal | c6786bb2653… | c6786bb2653… |
-| Perplexity | Inhaltlich | c6786bb2653… | c6786bb2653… |
 
 Abweichende Stände sind nicht automatisch ein Problem. Geprüft wurde, ob dazwischen überhaupt Kanonänderungen liegen (ohne Werkzeuge und Prüfberichte):
 
@@ -139,11 +136,6 @@ Heute nichts.
 ## 8 · Ausschließlich von einer Prüfinstanz erkannt
 
 Getrennt je Prüfinstanz. Die vollständigen Wortlaute stehen im Befundregister; hier die Zählung und die Befunde der kleineren Quellen vollständig.
-
-### Perplexity (2)
-
-- **FB-GEM-000382** · tabelle_zeile_abweichend · Mittel · 10 Welten/Firbrook/Bände/Terminregister.md, Zeile 343
-- **FB-GEM-000383** · zahl_nicht_belegt · Gering · 10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hofweg.md
 
 ### ChatGPT (50)
 
@@ -309,18 +301,14 @@ Unbekannte Werte bleiben unbekannt und werden nicht rechnerisch ergänzt. Eine a
 | Claude | Inhaltlich | unbekannt | 31 | unbekannt | unbekannt | unbekannt | unbekannt | unbekannt | unbekannt | unbekannt |
 | ChatGPT | Technisch | 2370 | 95 | 95 | 0 | unbekannt | 203 | 2018 | 0 | 72 |
 | ChatGPT | Inhaltlich | unbekannt | unbekannt | 0 | unbekannt | unbekannt | unbekannt | unbekannt | unbekannt | unbekannt |
-| Perplexity | Formal | unbekannt | unbekannt | unbekannt | unbekannt | unbekannt | 1 | 1 | 0 | 0 |
-| Perplexity | Inhaltlich | 2190 | 2190 | unbekannt | unbekannt | unbekannt | 1 | 1 | 0 | 0 |
 
 - Claude (Inhaltlich): Zahlen aus dem Kopf der Nachtprüfung; Dokumentzahlen nur für die tatsächlich gegengelesenen Änderungen bekannt
 - ChatGPT (Technisch): Regeln ohne Datensatz: mass_balance, wikilink_target · technische Prüfung, keine semantische; Regeln mit null Datensätzen sind ausgeführt, aber ohne geprüften Sachverhalt · ausgeschlossen: 2275
 - ChatGPT (Inhaltlich): eigene Angaben: 83 Commits inventarisiert (Compare-Dateiliste möglicherweise begrenzt); 1559 IDs unabhängig auf Eindeutigkeit geprüft; 1848 drei Primärquellen abgeglichen; Technische Regelabdeckung aggregiert · inhaltliche Teilprüfung; eigene Abdeckungsangaben als Text, keine Zahl geprüfter Dokumente · ausgeschlossen: Geografie und Kartografie, Naturwissenschaftliche Plausibilität
-- Perplexity (Formal): eigene Prüfungen; Regeln mit null Treffern sind ausgeführt, aber ohne geprüften Sachverhalt
-- Perplexity (Inhaltlich): eigene Prüfungen; Regeln mit null Treffern sind ausgeführt, aber ohne geprüften Sachverhalt
 
 ## 16 · Vollständiges Befundregister
 
-Alle 383 gemeinsamen Befunde stehen vollständig in der Befunddatei `.github/befunde/stand/2026-12-17.json` und im dauerhaften Register `.github/befunde/register.json`. Dort sind auch die Originalbefunde, Ursprungs-IDs, Verläufe und Nachprüfungen enthalten.
+Alle 381 gemeinsamen Befunde stehen vollständig in der Befunddatei `.github/befunde/stand/2026-12-17.json` und im dauerhaften Register `.github/befunde/register.json`. Dort sind auch die Originalbefunde, Ursprungs-IDs, Verläufe und Nachprüfungen enthalten.
 
 - Register: `.github/befunde/register.json` (Schema 2)
 - Tagesstand: `.github/befunde/stand/2026-12-17.json`

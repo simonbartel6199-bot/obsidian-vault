@@ -130,4 +130,4 @@ Beide haben die Ligaspielpläne 2026/27 per Skript geprüft und keine Abweichung
 
 - **ChatGPT:** Teilprüfung ohne Karten, Natur, Nebenfiguren ohne Vollprofil und Terminüberschneidungen. Die fünf neuen Kurzprofilbände, aus denen fast alle neuen Befunde stammen, fallen damit weitgehend heraus; eine zweite Meinung dazu gibt es nicht.
 - **Claude:** Pokalergebnisse und der Abgleich der Ligaspielpläne mit den Spielplänen der Firbrook-Vereine.
-- **Perplexity** ist nicht enthalten; zusammengeführt sind nur Claude und ChatGPT. Das gemeinsame Befundregister und der Bericht von heute früh sind unverändert.
+- Zusammengeführt sind Claude und ChatGPT. Das gemeinsame Befundregister und der Bericht von heute früh sind unverändert.

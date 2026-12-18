@@ -13,10 +13,8 @@ Die unabhängigen Prüfungen bleiben unverändert: hier wird nur gelesen, nie ko
 Technische und inhaltliche Prüfung von ChatGPT sind zwei Methoden, aber keine zwei unabhängigen
 Instanzen. Damit: zwei Prüfinstanzen, drei Ergebnisquellen.
 
-Formprüfung und Kanonabgleich waren bis 18.12.2026 eine eigene Ergebnisquelle (Perplexity). Sie laufen
-jetzt in der Nachtprüfung mit (`.github/nachtpruefung/werkzeuge/form.py` und `abgleich.py`); ihre Befunde
-kommen mit dem Bericht von Claude. Alte Einträge von Perplexity bleiben im Register, zählen aber nicht mehr
-für den Status (`STILLGELEGT` in `modell.py`).
+Formprüfung und Quellenabgleich laufen in der Nachtprüfung mit
+(`.github/nachtpruefung/werkzeuge/form.py` und `abgleich.py`); ihre Befunde kommen mit dem Bericht von Claude.
 
 ## Aufruf
 

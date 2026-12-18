@@ -17,7 +17,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 ## Stichworte
 - Die Firbrooker Verkehrsbetriebe (FVB) sind ein stadteigenes Unternehmen
 - Sie fahren Straßenbahn, Bus, Bahn und Seilbahn
-- Ca. 300 Beschäftigte
+- Ca. 329 Beschäftigte
 - Straßenbahn-Betriebshof an der Isabeaustraße außerhalb der bebauten Stadt
 - Kundencenter im Bahnhof
 - Ersatzteile für die DÜWAG-Wagen werden zum Teil selbst gefertigt

@@ -342,7 +342,7 @@
 | ✓ Zirkus | Festwiese | *(offen)* | SL |
 | ✓ Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
 | ✓ Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
-| ✓ Auftritte der Blaskapelle Neelville | bei jedem Fest auf dem Anger | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
+| ✓ Auftritte der Blaskapelle Neelville *(bei jedem Fest auf dem Anger)* | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
 | ✓ Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt | weiße Kirche | Freie evangelische Gemeinde | TB KuG 6 |
 
 ---
