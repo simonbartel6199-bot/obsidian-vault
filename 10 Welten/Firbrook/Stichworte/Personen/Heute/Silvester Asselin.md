@@ -19,12 +19,14 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport)
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]]
 - BMW M2 Cup
 - BMW M2 Cup
 - Racing Neelville, Neelville
 - Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte
 - Spielt im Winter Curling
 - Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]]
 - ihr Teamkollege; sie vergleichen nach jedem Lauf die Rundenzeiten, und meistens ist er gleichmäßiger und sie schneller
 
 ## Verbunden mit

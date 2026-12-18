@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville]] · [[Clémence Brion]]
+- [[Neelville]] · [[Clémence Brion]] · [[Adventskonzerte]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Gassen]]

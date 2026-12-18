@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat bei Maëlle Thibodeau (Vollprofil) Kauffrau im Einzelhandel gelernt und ist seit Sommer 2026 fest angestellt
 - Wohnt in einer kleinen Wohnung unter dem Dach an der Salzstraße und führt an den Rennwochenenden den Laden allein
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Léa Fortin|Kurzprofile Freundeskreis Justine und Maëlle]]
 - ihre Angestellte
 
 ## Verbunden mit

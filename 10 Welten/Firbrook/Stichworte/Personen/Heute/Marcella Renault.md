@@ -19,9 +19,11 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport)
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Marcella Renault|Kurzprofile Freundeskreis Justine und Maëlle]]
 - Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club
 - Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst
 - Will einmal den Titel der Klasse ins Dorf holen
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Marcella Renault|Kurzprofile Freundeskreis Justine und Maëlle]]
 - Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin, bei der sie mit achtzehn den Führerschein gemacht hat
 
 ## Verbunden mit

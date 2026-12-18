@@ -42,6 +42,8 @@ Baujahre 1899–1902 · neoflämische Renaissance des Bahnhofsviertels in ihrer 
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
 - [[Kurzprofile_Charbonneau_Thibodeau]]
   - [[Kurzprofile_Charbonneau_Thibodeau#IV · Beruf und Alltag]]
+- [[Kurzprofile_Freundeskreis_Justine_Maelle]]
+  - [[Kurzprofile_Freundeskreis_Justine_Maelle#IV · Beruf und Alltag]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]
 - [[Viertelband_Gartenfeld]]

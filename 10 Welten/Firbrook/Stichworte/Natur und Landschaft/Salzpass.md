@@ -74,6 +74,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
   - [[Haltestellenregister#2 · Passbusse]]
 - [[Kurzprofile_Familie_Bartel]]
   - [[Kurzprofile_Familie_Bartel#IV · Beruf und Alltag]]
+- [[Kurzprofile_Freundeskreis_Justine_Maelle]]
+  - [[Kurzprofile_Freundeskreis_Justine_Maelle#IV · Beruf und Alltag]]
 - [[Kurzprofile_Freundeskreis_Simon_Esme]]
   - [[Kurzprofile_Freundeskreis_Simon_Esme#I · Steckbrief]]
 - [[Oeffentliches_Netz]]

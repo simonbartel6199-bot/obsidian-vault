@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - wohnt in einer WG in einem der Cottages und arbeitet drei Tage die Woche im Café Justine am Litumaraplatz; an den Rennwochenenden steht sie mit Justine Charbonneau (Vollprofil) am Kaffeewagen im Fahrerlager
 - Schreibt jeden Morgen die Kuchentafel und will ihre Abschlussarbeit über die Geschichte des Rings schreiben, weil sie ohnehin jedes Wochenende dort ist
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Mira Babineau|Kurzprofile Freundeskreis Justine und Maëlle]]
 - Aushilfe im Café Justine und am Kaffeewagen
 - Kennt Justine am besten und Simon von der Bestellung am Kaffeewagen. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - Studentin der Geschichte an der Isla-Hochschule, ist ihre Aushilfe und irgendwo zwischen Kollegin und kleiner Schwester

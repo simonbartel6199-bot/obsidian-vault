@@ -35,6 +35,8 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
 - [[Hausbuch_Blandovikastrasse_4]]
   - [[Hausbuch_Blandovikastrasse_4#1 · Grundstück]]
+- [[Kurzprofile_Freundeskreis_Justine_Maelle]]
+  - [[Kurzprofile_Freundeskreis_Justine_Maelle#IV · Beruf und Alltag]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Persoenliche_Terminkalender]]

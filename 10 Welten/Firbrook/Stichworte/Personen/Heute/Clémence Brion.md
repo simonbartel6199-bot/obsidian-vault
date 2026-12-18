@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse
 - Spielt Trompete in der Blaskapelle von Dirk Tator
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Clémence Brion|Kurzprofile Freundeskreis Justine und Maëlle]]
 - kommt jeden Morgen mit der RB aus Neelville
 - ihre engste Freundin im Tal, Lehrerin am MacCorquodale-Gymnasium, aus Neelville
 - Die beiden sind in den Gassen zusammen groß geworden, haben zusammen Abitur gemacht und sich nie aus den Augen verloren, auch nicht in den vier Jahren, in denen Maëlle weg war

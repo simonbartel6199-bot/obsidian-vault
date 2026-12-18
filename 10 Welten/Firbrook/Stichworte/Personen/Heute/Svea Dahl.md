@@ -22,6 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Malt jedem Gast einen kleinen Zug in den Milchschaum, und wer ihr Trinkgeld gibt, bekommt einen mit Waggon
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 - Ihre engste Freundin ist Justine Charbonneau (Vollprofil), die montags nach dem Essen beim Vater auf einen Kaffee vorbeikommt
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Svea Dahl|Kurzprofile Freundeskreis Justine und Maëlle]]
 - Barista im Café de la Gare, ist ihre engste Freundin
 - Kennengelernt haben sie sich im Advent 2022, kurz nach Justines Rückkehr, als sie ihren Vater im Hotel besuchte; Svea malte ihr einen Zug in den Milchschaum, mit Waggon, obwohl Justine noch kein Trinkgeld gegeben hatte
 - Seitdem kommt Justine montags nach dem Essen beim Vater auf einen Kaffee vorbei
