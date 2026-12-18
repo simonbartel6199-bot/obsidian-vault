@@ -103,7 +103,13 @@ Die sechs Wohntürme waren die Häuser der Burgmannen, normannischer Abstammung 
 | **6** mit Weihnacht | **Haus des Rainald** | in Blau ein goldener Stern über silbernem Berg; Helmzier der Stern | Im ersten Winter Rhiannons stellt Rainald einen Stern auf seinen Turm, damit das Tal sieht, dass die Burg bleibt. Seitdem leuchtet der Stern jeden Advent. |
 
 - **Ausführung:** wie die Fürstenwappen: normannischer Langschild, damaszierter Grund, Topfhelm, Helmdecke in den Schildfarben und Helmzier.
-- Nachfahren der Häuser heute: *(offen)*.
+- **Nachfahren der Häuser heute:**
+  - **Haus des Osbern:** die Familie FitzOsbern in der Stadt.
+  - **Haus des Geoffroi:** ausgestorben.
+  - **Haus des Ascelin:** die Asselin, über die Höfe verstreut, darunter Iolo Asselin (57) vom Hof Asselin in Kirchacker und Silvester Asselin (41) in Neelville.
+  - **Haus des Richier:** im Haus des Néel aufgegangen; die Nachfahren sind die Fitz-Néel in Neelville, darunter Amaury Fitz-Néel (63) und Bérénice Fitz-Néel (34).
+  - **Haus des Ingelram:** in weiblicher Linie die MacQuarrie, die Familie der Kastellane, heute Conor MacQuarrie (45); so ist der Schlüssel des Wappens beim Kastellan geblieben.
+  - **Haus des Rainald:** die Renault, darunter Marcella Renault (58) in Neelville.
 
 ## 2 · Grundriss und Maße
 
