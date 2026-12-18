@@ -50,6 +50,7 @@ Hauptstraße am Nordufer, 8 m
 - [[Kurzprofile_Freundeskreis_Simon_Esme]]
   - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
   - [[Kurzprofile_Freundeskreis_Simon_Esme#VI · Rolle im Gefüge]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#I · Steckbrief]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
 - [[Oertliches_Netz_Candlewick]]
