@@ -40,3 +40,5 @@ Berggasthaus (Kategorie III); hier fand Gunnhild um 960 den halb erfrorenen Fion
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
+- [[Vollprofil_Justine_Charbonneau]]
+  - [[Vollprofil_Justine_Charbonneau#X · Lieblingsorte und Hobbys]]

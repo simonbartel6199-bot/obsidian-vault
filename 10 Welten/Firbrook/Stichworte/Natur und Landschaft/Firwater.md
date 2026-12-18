@@ -179,6 +179,8 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Vollprofil_Cilian_MacPherson#XI · Essen und Ernährung]]
   - [[Vollprofil_Cilian_MacPherson#XII · Ausstattung]]
   - [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag]]
+- [[Vollprofil_Justine_Charbonneau]]
+  - [[Vollprofil_Justine_Charbonneau#X · Lieblingsorte und Hobbys]]
 - [[Vollprofil_Maelle_Thibodeau]]
   - [[Vollprofil_Maelle_Thibodeau#X · Lieblingsorte und Hobbys]]
 - [[Vollprofil_Rhiannon_MacPherson]]

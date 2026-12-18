@@ -64,6 +64,7 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
 - [[Viertelband_West]]
   - [[Viertelband_West#In der Altwiek]]
 - [[Vollprofil_Justine_Charbonneau]]
+  - [[Vollprofil_Justine_Charbonneau#IX · Auftreten nach außen]]
   - [[Vollprofil_Justine_Charbonneau#X · Lieblingsorte und Hobbys]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
