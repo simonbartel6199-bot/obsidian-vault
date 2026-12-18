@@ -370,3 +370,10 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
+
+### Aus Kurzprofile Praxis Dr Cote · 2026-12-18
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Handballspiel am Sonntag | am Sonntag | *(offen)* | *(offen)* | Kurzprofile Praxis Dr Cote | Zeitangabe · Sport | Hört an Kayleighs Stimme am Montagmorgen, wie das Handballspiel am Sonntag ausgegangen ist, und fragt nur, wenn es verloren war. |
+| Handballspiel | am Montag | *(offen)* | *(offen)* | Kurzprofile Praxis Dr Cote | Zeitangabe · Sport | Für Simon ist sie die Kollegin, die ihn an die Rückrufe erinnert, die er aufschiebt, und die ihm dabei einen Spruch mitgibt; mit ihm redet sie am Montag über das Handballspiel vom … |
