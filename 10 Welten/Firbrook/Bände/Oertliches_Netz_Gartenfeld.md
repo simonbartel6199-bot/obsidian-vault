@@ -36,6 +36,7 @@
 | Didier Charbonneau ↔ Odile Charbonneau | geschieden; arbeiten weiter im selben Haus, er in der Backstube, sie am Empfang |
 | Rhys Parry ↔ Mateo Ferreira | spielen in den Pausen Schach auf der Motorhaube unter der Marquise; Charbonneau sieht es vom Empfang und sagt nichts |
 | Svea Dahl → Jekaterina Mazur | bezieht die Blumen für das Café de la Gare von ihr |
+| Svea Dahl → Didier Charbonneau | verkauft im Café de la Gare, was er backt |
 
 ### 2.2 · Herluinstraße und Bahnhofsviertel
 

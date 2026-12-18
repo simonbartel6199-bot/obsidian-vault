@@ -45,6 +45,7 @@
 | Christophe Thibodeau ↔ Maxime Thibodeau | Vater und Sohn |
 | Véronique Thibodeau ↔ Maxime Thibodeau | Mutter und Sohn |
 | Clémence Brion ↔ Maëlle Thibodeau | zusammen in den Gassen groß geworden, Freundinnen seit der Schule |
+| Véronique Thibodeau ↔ Clémence Brion | fahren morgens mit derselben Regionalbahn in die Stadt; Clémence hört ihr die Rollen ab |
 
 ### 2.3 · Höfe
 
@@ -73,6 +74,7 @@
 |---|---|
 | Mireille Vidal → Marit Ek | backt sonntags Käsekuchen mit dem Käse vom Hof Ek |
 | Florent Masson → Mireille Vidal | liefert jeden Samstag an ihr Café |
+| Maxime Thibodeau → Florent Masson | kocht abends mit dem, was Masson samstags liefert |
 | Nolwenn Brun → Mireille Vidal | brennt den Obstbrand, den Vidal ausschenkt |
 | Bente Martens → Marit Ek | hilft samstags in ihrem Hofladen, weil sie auf dem Hof aufgewachsen ist |
 | Annaig Le Floch → Marit Ek | verkauft ihren Honig in ihrem Hofladen |
