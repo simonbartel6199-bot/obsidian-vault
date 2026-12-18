@@ -332,6 +332,7 @@
 | ✓ Radrennen zur Kerwe durch den Kessel und über den Salzpass | Kerwemontag ab 15 Uhr, zum Abschluss der Kerwe | Festwiese, Glenhaven, Passstraße zum Salzpass | Stadt, Amt 40 | Terminkalender 2 |
 | ✓ Marathon mit Halbmarathon, 10-km-Lauf und Kinderlauf | 3. Sonntag im September | Hauptplatz, Glenhaven, Neelville, Kurpark | TV Firbrook 1848 | Terminkalender 2 |
 | ✓ Ringlauf auf der Rennstrecke | 1. Samstag im Oktober | Rennstrecke | TV Firbrook 1848 | Terminkalender 2 |
+| Jahreshauptversammlung der Feuerwehr | vierter Freitag im November, 19 Uhr | Hauptwache | Freiwillige Feuerwehr | OB Fw 11 |
 
 ---
 
