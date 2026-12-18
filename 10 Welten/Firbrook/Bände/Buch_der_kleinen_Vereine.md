@@ -452,7 +452,7 @@ Conán Gosselin studiert und organisiert nebenher alles, vom Gruppenplan bis zum
 | **Name** | Musikverein Blaskapelle Neelville |
 | **Gegründet** | 1891 |
 | **Mitglieder** | rund 45 Aktive, dazu eine Jugendkapelle mit etwa 20 Kindern |
-| **Ort** | Probenraum über der Schreinerei Tator am Anger; gespielt wird bei jedem Fest auf dem Anger |
+| **Ort** | Probenraum über der Schreinerei Tator am Anger, Probe mittwochs ab 19:30 Uhr; gespielt wird bei jedem Fest auf dem Anger |
 | **Vorsitz** | **Glenna Li** (34), Grundschullehrerin in Neelville, Klarinette |
 | **Dirigent** | Dirk Tator (55) |
 | **Was sie tut** | Marschmusik bei Umzügen und beim Almabtrieb; Frühschoppen auf dem Anger; Adventskonzert; Turmblasen an Heiligabend; Ausbildung der Jugendkapelle |

@@ -2302,7 +2302,7 @@ Burgschenke und Turmcafé haben eigene Zeiten; Zwinger, Hof und Kapelle sind tag
 | Kochschule | Wohnturm 4 (3.13) | Backstube und Lehrküche für **16** |
 | Gästezimmer und Brautsuite | Wohnturm 4 (3.13) | **vier** Zimmer, Salon, Brautsuite |
 | Trauzimmer | Bergfried (3.9) | **ca. 40** Gäste, standesamtlich |
-| Kapelle | Zwinger (3.16) | **ca. 64** Plätze, Gottesdienste, kirchliche Trauungen, Taufen |
+| Kapelle | Zwinger (3.16) | **ca. 64** Plätze, Gottesdienste, kirchliche Trauungen, Taufen; die Stiftung der Burgherren vergibt die Kapelle, den Gottesdienst hält die Gemeinde des Paares |
 | Festsaal | Zwinger (3.17) | **ca. 120** Gäste |
 | Jugendherberge | Zwinger (3.18) | **60** Betten, **4** für Betreuer |
 | Lesesaal | Wohnturm 5 (3.14) | **12** Plätze, Dienstag bis Freitag **10–16 Uhr** nach Anmeldung beim Archiv |

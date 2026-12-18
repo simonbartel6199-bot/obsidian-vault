@@ -39,13 +39,13 @@
 | Jugendfeuerwehr | montags 17:30–19:30, außer in den Schulferien | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Übungsabend Hauptwache | dienstags ab 19:30 Uhr | Hauptwache | Freiwillige Feuerwehr | OB Fw 11 |
 | Übungsabend Nordwest | donnerstags ab 19:30 Uhr | Wache Nordwest | Freiwillige Feuerwehr | OB Fw 11 |
-| Probe Blaskapelle Neelville | *(offen)* | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
+| Probe Blaskapelle Neelville | mittwochs ab 19:30 Uhr | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | ✓ Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |
 | ✓ Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
 | ✓ Fiddle im Saloon | freitags abends | Candlewick, Hotel mit Saloon-Bar | Alasdair Ross | Buch der Menschen der Dörfer (Candlewick) |
 | Malteser Jugend | jeden zweiten Freitag nachmittags, außer in den Schulferien | Standort des Katastrophenschutzes | Malteser | OB RD 8, 11 |
 | ✓ Lauftreff | donnerstags | Sportplatz der MacCorquodale-Schulen (ST-27) | Laufclub Wiek (Jan G. Sund) | Buch der Menschen, Buch der kleinen Vereine |
-| Curling | zwei Abende in der Woche *(Tage offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
+| Curling | dienstags und donnerstags abends, im Winter | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine, Kurzprofile Praxis Dr. Côté |
 | ✓ Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
 | ✓ Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband West, Buch der kleinen Vereine |
 | ✓ Vorlesestunde für Kinder | dienstags | Stadtbibliothek (GF ST-17), Kinderecke | Stadtbibliothek | TB KuM 6 |
@@ -80,13 +80,7 @@
 | ✓ Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum | das ganze Jahr *(Zeiten offen)* | Candlewick, altes Bergwerk | Grubenverein | Ortsband Candlewick 4, GF BS-02 |
 | ✓ Führungen Kathedrale: Rundgang, Portalfiguren, Orgel und Glocken, Turm | *(offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
 | ✓ Führung Schatzkammer der Kathedrale | nur als Führung *(offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
-| Gottesdienste, kirchliche Trauungen, Taufen | *(offen)* | Burgkapelle | *(offen)* | BWB Burg 3.16, 4.3 |
-| Standesamtliche Trauungen | *(offen)* | Burg, Trauzimmer im Bergfried | Stiftung der Burgherren | BWB Burg 3.9, 4.3 |
-| Hochzeiten und Feste | *(offen)* | Burg, Festsaal und Saal der Burgschenke | Stiftung der Burgherren | BWB Burg 3.17, 3.22 |
-| Kochkurse | *(offen)* | Burg, Wohnturm 4 | Stiftung der Burgherren | BWB Burg 3.13 |
 | Lesesaal | Di–Fr 10–16 Uhr | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
-| Clubabende, Bälle, Siegerfeiern, Hochzeiten | *(offen)* | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
-| Feste im Ballsaal | *(offen)* | Rennstrecke, Hotel | Hotel Le Phare der Glenhaven Ring GmbH | BWB Rennstrecke |
 | Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Führungen im Museum der frühen Stadtgeschichte | *(offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | ✓ Tag des offenen Turms | am Gründungstag der Stadt *(Tag offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
@@ -348,6 +342,12 @@
 | ✓ Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 | ✓ Auftritte der Blaskapelle Neelville *(bei jedem Fest auf dem Anger)* | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
 | ✓ Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt | weiße Kirche | Freie evangelische Gemeinde | TB KuG 6 |
+| Gottesdienste, kirchliche Trauungen, Taufen | Burgkapelle | Stiftung der Burgherren; den Gottesdienst hält die Gemeinde des Paares | BWB Burg 3.16, 4.3 |
+| Standesamtliche Trauungen | Burg, Trauzimmer im Bergfried | Stiftung der Burgherren | BWB Burg 3.9, 4.3 |
+| Hochzeiten und Feste | Burg, Festsaal und Saal der Burgschenke | Stiftung der Burgherren | BWB Burg 3.17, 3.22 |
+| Kochkurse | Burg, Wohnturm 4 | Stiftung der Burgherren | BWB Burg 3.13 |
+| Clubabende, Bälle, Siegerfeiern, Hochzeiten | Rennstrecke, Saal des Clubhauses | Automobilclub | BWB Rennstrecke |
+| Feste im Ballsaal | Rennstrecke, Hotel | Hotel Le Phare der Glenhaven Ring GmbH | BWB Rennstrecke |
 
 ---
 
