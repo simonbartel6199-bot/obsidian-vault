@@ -168,7 +168,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.1.*
 
-**Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville** — führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport).
+**Marcella Renault (58), Fahrlehrerin, Teamchefin von Racing Neelville** — führt das Team im Cuprennen des Automobilclubs Salzpass und steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer (Vereinsbuch Motorsport). Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Marcella Renault|Kurzprofile Freundeskreis Justine und Maëlle]].
 
 
 ### Gassen
@@ -193,7 +193,7 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Tjorben Wiese (10), Schüler** — Sohn von Freya Wiese; darf bei der Übung der Wehr den Schlauch halten und hilft auf dem Hof der Großeltern beim Melken.
 
-**Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse. Spielt Trompete in der Blaskapelle von Dirk Tator.
+**Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium** — fährt jeden Morgen mit der RB in die Stadt und hat die Hälfte der Jugendlichen aus Neelville in ihrer Klasse. Spielt Trompete in der Blaskapelle von Dirk Tator. Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Clémence Brion|Kurzprofile Freundeskreis Justine und Maëlle]].
 
 **Benoît Lévesque (54), Leiter der Diakoniestation im Tal** → Themenband Gesundheitsversorgung, Kapitel 6.
 
@@ -213,7 +213,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport).
 
-**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport).
+**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]].
 
 **Llewellyn Mendel (45), Lehrer für Geschichte** — fährt beim historischen Rennen den Porsche 911 2.0 seines Großvaters, mit dessen Fahrtenbuch von 1965 im Handschuhfach (Vereinsbuch Motorsport).
 
