@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Rhiannon MacPherson (FB-P-01551) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Rhiannon MacPherson|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]]) und den Hof im Einzelnen (Themenband Land-, Alm- und Forstwirtschaft).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Rhiannon MacPherson|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]]), die Freundinnen und Freunde im Einzelnen ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]) und den Hof im Einzelnen (Themenband Land-, Alm- und Forstwirtschaft).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 

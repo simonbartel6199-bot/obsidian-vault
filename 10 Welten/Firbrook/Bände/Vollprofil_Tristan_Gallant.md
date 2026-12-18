@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Tristan Gallant (FB-P-01544) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Tristan Gallant|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen und das Haus im Einzelnen (Ortsband Glenhaven).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Tristan Gallant|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen, die Freundinnen und Freunde im Einzelnen ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]) und das Haus im Einzelnen (Ortsband Glenhaven).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 

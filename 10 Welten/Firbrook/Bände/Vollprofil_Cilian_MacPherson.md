@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Cilian MacPherson (FB-P-01556) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Cilian MacPherson|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie und Éléonore im Einzelnen ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]]), den Freundeskreis im Einzelnen (Buch der Menschen Firbrook) und den Hof im Einzelnen (Themenband Land-, Alm- und Forstwirtschaft).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Cilian MacPherson|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie und Éléonore im Einzelnen ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]]), den Freundeskreis im Einzelnen ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]) und den Hof im Einzelnen (Themenband Land-, Alm- und Forstwirtschaft).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 

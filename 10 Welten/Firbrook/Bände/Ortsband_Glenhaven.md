@@ -198,7 +198,7 @@ Glenhaven hat eine **eigene Freiwillige Feuerwehr** mit eigenem Feuerwehrhaus (G
 
 - **Duncan Rideout**, 46, Wehrführer; Zimmermann, der die Blockhäuser im Dorf pflegt, darum fast immer tagsüber im Ort. Spricht im Einsatz wenig und leise, und gerade deshalb hören alle hin. Hat den Unimog 2025 im Rat der Ortsgemeinde durchgesetzt, mit Bildern vom Waldbrand 2021.
 - **Kendra Penney**, 33, stellvertretende Wehrführerin; arbeitet als Streckenposten-Koordinatorin an der Rennstrecke und kennt jeden Weg zwischen Dorf und Strecke. Führt die Jugendarbeit der Wehr und hat die halbe Kita schon einmal in den Fahrersitz des StLF gesetzt.
-- **Wade Coombs**, 52, Gerätewart; hat eine Werkstatt für Landmaschinen am Ortsrand und wartet dort nebenbei auch die Fahrzeuge der Wehr. Kennt das StLF seit seiner Indienststellung 2009 und nennt es bis heute „die Neue“.
+- **Wade Coombs**, 52, Gerätewart; hat eine Werkstatt für Landmaschinen am Ortsrand und wartet dort nebenbei auch die Fahrzeuge der Wehr. Kennt das StLF seit seiner Indienststellung 2009 und nennt es bis heute „die Neue“. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Wade Coombs|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
 
 ### Fahrzeuge
 

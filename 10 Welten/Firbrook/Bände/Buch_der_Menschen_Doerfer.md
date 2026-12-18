@@ -110,7 +110,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Roxanne Leduc (44), Pferdezüchterin** — züchtet auf der fünften Ranch Kaltblüter für die Arbeit im Wald und für den Pferdeomnibus in Klosterbrunn. Hat Roy Crabtree seine beiden Pferde verkauft und besucht sie jeden Sommer. Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring.
 
-**Kyle Giguère (28), Hirte** — arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall.
+**Kyle Giguère (28), Hirte** — arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen. Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Kyle Giguère|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
 
 **Rowan Paradis (12), Schülerin** — Tochter von Mylène Paradis; reitet bei Áine Ó Laoghaire und darf beim Almabtrieb das Leittier führen, seit sie zehn ist.
 

@@ -256,7 +256,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 **Ciara Hadley (29), Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde** — fährt beruflich RE und RB; an den Fahrtagen vor Sonnenaufgang am Lokschuppen, um die 24 001 anzuheizen (Themenband Nahverkehr). Isst danach im Bahnhofsrestaurant immer dasselbe und behauptet, die Lok merke es, wenn sie etwas anderes bestellt.
 
-**Ariane Dufour (23), Lokführerin** — fährt den RE und die Regionalbahn durchs Tal und wohnt in einer Wohnung nahe am Bahnhof, damit sie zur Frühschicht nur über den Platz muss. Ist pünktlich, trocken und immer müde; seit der Grundschule mit Rhiannon MacPherson (Vollprofil) befreundet.
+**Ariane Dufour (23), Lokführerin** — fährt den RE und die Regionalbahn durchs Tal und wohnt in einer Wohnung nahe am Bahnhof, damit sie zur Frühschicht nur über den Platz muss. Ist pünktlich, trocken und immer müde; seit der Grundschule mit Rhiannon MacPherson (Vollprofil) befreundet. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ariane Dufour|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
 
 **Wilf Greenwood (76), Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde** — sitzt an Fahrtagen auf der Bank neben der Drehscheibe und sieht zu, wie Ciara die Lok dreht (Themenband Nahverkehr). Erklärt jedem Kind, das stehen bleibt, warum eine Dampflok nicht rückwärts fahren mag, und jedem Erwachsenen, warum die Elektrifizierung ein Fehler war.
 
@@ -800,9 +800,9 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Éléonore Lecomte (26), Hofladen des MacPherson-Hofs** — Cilians Freundin; wohnt bei ihren Eltern in Candlewick. Kurzprofil: [[Kurzprofile_MacPherson_Hof#Éléonore Lecomte|Kurzprofile MacPherson-Hof]].
 
-**Ciannait Cormier (29), Brauerin** — spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet.
+**Ciannait Cormier (29), Brauerin** — spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ciannait Cormier|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
 
-**Saoirse Lavoie (25), Gesellin bei Wade Coombs** — hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine.
+**Saoirse Lavoie (25), Gesellin bei Wade Coombs** — hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Saoirse Lavoie|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
 
 **Allan Munro (64), Bauer und Müller** — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
 
