@@ -395,7 +395,7 @@
   "name": "Keren Gauvin",
   "alter": 42,
   "rolle": "Vorsitzende der SG Glenhaven-Candlewick",
-  "text": "Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.",
+  "text": "Vermessungstechnikerin im Bauamt der Stadt und führt dort den Vermessungstrupp; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes. Will eine Frauenmannschaft gründen.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -2711,7 +2711,7 @@
   "name": "Käthe MacDonald",
   "alter": 85,
   "rolle": "Bewohnerin",
-  "text": "sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Wohnt im ersten Stock der Zunftgasse 14, über dem Laden; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.",
+  "text": "sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Wohnt im ersten Stock der Zunftgasse 14, über dem Café La Brioche; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "In den Gassen",
   "kopf": [
@@ -20959,7 +20959,7 @@
   "name": "Éadaoin Farouk",
   "alter": 30,
   "rolle": "22",
-  "text": "BMW M2 Cup · BMW M2 Cup · Privatfahrerin, Candlewick",
+  "text": "BMW M2 Racing · BMW M2 Cup · Privatfahrerin, Candlewick",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
@@ -21141,7 +21141,7 @@
   "name": "Tabitha Procházka",
   "alter": 42,
   "rolle": "55",
-  "text": "BMW M2 Cup · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
+  "text": "BMW M2 Racing · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
@@ -21155,7 +21155,7 @@
   "name": "Maxence Desmet",
   "alter": 34,
   "rolle": "56",
-  "text": "BMW M2 Cup · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
+  "text": "BMW M2 Racing · BMW M2 Cup · Hohenstein Cup Team, Hohenstein",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
@@ -21197,7 +21197,7 @@
   "name": "Silvester Asselin",
   "alter": 41,
   "rolle": "62",
-  "text": "BMW M2 Cup · BMW M2 Cup · Racing Neelville, Neelville",
+  "text": "BMW M2 Racing · BMW M2 Cup · Racing Neelville, Neelville",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
@@ -21211,7 +21211,7 @@
   "name": "Verity Jacquet",
   "alter": 42,
   "rolle": "63",
-  "text": "BMW M2 Cup · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
+  "text": "BMW M2 Racing · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [
@@ -21225,7 +21225,7 @@
   "name": "Kynan Ducharme",
   "alter": 50,
   "rolle": "64",
-  "text": "BMW M2 Cup · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
+  "text": "BMW M2 Racing · BMW M2 Cup · Kirchacker Motorsport, Firbrook",
   "band": "Starterfelder",
   "abschnitt": "Kapitel 4 · Cuprennen",
   "kopf": [

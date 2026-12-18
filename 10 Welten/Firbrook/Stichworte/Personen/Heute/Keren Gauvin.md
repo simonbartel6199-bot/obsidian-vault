@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 42 Jahre · Vorsitzende der SG Glenhaven-Candlewick · Vorsitz · Hintergassen · Glenhaven
 
 ## Stichworte
-- Vermessungstechnikerin im Bauamt der Stadt; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes
+- Vermessungstechnikerin im Bauamt der Stadt und führt dort den Vermessungstrupp; kreidet die Linien des Platzes selbst ab, mit dem Maßband ihres Amtes
 - Will eine Frauenmannschaft gründen
 
 ## Verbunden mit

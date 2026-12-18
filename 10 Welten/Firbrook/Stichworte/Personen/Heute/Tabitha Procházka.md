@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 42 Jahre · 55
 
 ## Stichworte
-- BMW M2 Cup
+- BMW M2 Racing
 - BMW M2 Cup
 - Hohenstein Cup Team, Hohenstein
 

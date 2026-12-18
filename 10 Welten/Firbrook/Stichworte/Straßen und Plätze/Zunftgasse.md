@@ -28,6 +28,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Viertelband_Altstadt#In den Gassen]]
   - [[Viertelband_Altstadt#Adressen]]
   - [[Viertelband_Altstadt#13 · Menschen]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Kurzprofile_Freundeskreis_Simon_Esme]]

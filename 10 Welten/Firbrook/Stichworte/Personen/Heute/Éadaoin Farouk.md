@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Cuprennen (Starterfelder)
-- BMW M2 Cup
+- BMW M2 Racing
 - BMW M2 Cup
 - Privatfahrerin, Candlewick
 

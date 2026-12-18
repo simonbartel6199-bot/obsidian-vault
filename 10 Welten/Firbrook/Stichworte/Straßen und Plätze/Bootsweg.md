@@ -12,14 +12,14 @@ tags: [firbrook, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe (ca. 1,0 km), dann als Feldweg von 4 m über die Felder des Außengebiets West bis an die Firwater (ca. 2,1 km), dort, wo die Bucht gewesen sein soll
+der Feldweg von 4 m, der am Stadtrand am Westende der Groppenstraße beginnt und über die Felder des Außengebiets West bis an die Firwater führt (ca. 2,1 km), dort, wo die Bucht gewesen sein soll
 
 ## Stichworte
-- Verlauf: der Weg von der Altwiek nach Westen, erst als Wohnstraße durch die Bunte Reihe (ca. 1,0 km), dann als Feldweg von 4 m über die Felder des Außengebiets West bis an die Firwater (ca. 2,1 km), dort, wo die Bucht gewesen sein soll
+- Verlauf: der Feldweg von 4 m, der am Stadtrand am Westende der Groppenstraße beginnt und über die Felder des Außengebiets West bis an die Firwater führt (ca. 2,1 km), dort, wo die Bucht gewesen sein soll
 - Name nach: dem Weg der Fischer zu ihren Booten
 
 ## Verbunden mit
-- [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Firwater]]
+- [[Fischerwiek]] · [[Firwater]]
 
 ## Fundstellen
 - [[Viertelband_West]]

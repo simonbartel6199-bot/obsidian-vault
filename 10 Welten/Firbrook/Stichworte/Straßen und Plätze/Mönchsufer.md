@@ -34,6 +34,8 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
   - [[Viertelband_Nordwest#Die Treffpunkte]]
   - … und 4 weitere Abschnitte
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
   - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
