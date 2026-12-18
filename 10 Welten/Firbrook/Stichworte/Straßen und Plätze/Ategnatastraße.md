@@ -68,6 +68,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 1 · Talstation – Hauptplatz – Bahnhof]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn#2.5 · An der Ategnatastraße]]

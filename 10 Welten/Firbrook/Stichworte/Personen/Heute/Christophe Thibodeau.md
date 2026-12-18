@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat eine kleine Werkstatt am Anger und repariert Taschenuhren, Wanduhren und die Standuhren der alten Häuser im Vorland
 - Steht bei fast jedem Rennen seiner Tochter Maëlle Thibodeau (Vollprofil) an der Strecke und schreibt die Rundenzeiten von Hand mit
+- Kurzprofil: [[Kurzprofile_Charbonneau_Thibodeau#Christophe Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]]
 - Anger
 
 ## Verbunden mit

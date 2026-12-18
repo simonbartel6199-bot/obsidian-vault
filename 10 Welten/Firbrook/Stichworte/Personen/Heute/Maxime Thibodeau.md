@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - kocht bei Mireille Vidal und sonntags für die ganze Familie
 - Gelassener als seine Schwester Maëlle Thibodeau (Vollprofil), lacht viel und ist der Erste, dem sie nach einem schlechten Rennen schreibt
+- Kurzprofil: [[Kurzprofile_Charbonneau_Thibodeau#Maxime Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]]
 
 ## Verbunden mit
 - [[Neelville]] · [[Mireille Vidal]] · [[Maëlle Thibodeau]]

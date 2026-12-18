@@ -30,6 +30,8 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#Christophe und Véronique · Gemeinsam]]
 - [[Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen#2 · Geschichte]]
   - [[Organisationsband_Bergbahnen#Das Unglück (1994–1996)]]

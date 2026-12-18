@@ -91,6 +91,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Haltestellenregister#Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
 - [[Hausbuch_Groppenstrasse_14]]
   - [[Hausbuch_Groppenstrasse_14#1 · Grundstück]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#V · Herkunft und Familie]]
 - [[Kurzprofile_MacPherson_Hof]]
   - [[Kurzprofile_MacPherson_Hof#V · Herkunft und Familie]]
   - [[Kurzprofile_MacPherson_Hof#IV · Beruf und Alltag]]

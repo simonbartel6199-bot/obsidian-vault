@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - bei der Kriminalpolizei für Eigentumsdelikte zuständig, pendelt jeden Morgen in die Stadt
 - Ruhig, genau und nicht leicht zu beeindrucken; verheiratet mit Christophe Thibodeau, Mutter von Maëlle (Vollprofil) und Maxime
+- Kurzprofil: [[Kurzprofile_Charbonneau_Thibodeau#Véronique Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]]
 - bearbeitet alles von Einbruch bis Fahrraddiebstahl und pendelt jeden Morgen aus Neelville
 - Fragt lieber einmal zu viel nach als einmal zu wenig und lässt sich von keiner Geschichte beeindrucken, die sie nicht nachprüfen konnte
 

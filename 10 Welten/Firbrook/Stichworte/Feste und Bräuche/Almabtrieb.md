@@ -11,9 +11,12 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
+Am dritten Samstag im September 1991, beim Almabtrieb der Nord- und Westalmen nach Neelville.
 
 ## Stichworte
+- Am dritten Samstag im September 1991, beim Almabtrieb der Nord- und Westalmen nach Neelville.
+- Was andere aus der Ruhe bringt, nimmt er als Aufgabe: Wird es eng, vierzig Essen auf einmal am Tag des Almabtriebs, ein Lieferant, der nicht kommt, fängt er an zu singen, laut und schief, und die Küche weiß, dass er alles im Griff hat.
+- Man begegnet ihm in der Küche und im Gastgarten am Anger, am Sonntag am Herd seiner Eltern, samstags im Tor an der Rabengasse und beim Almabtrieb, wenn er draußen Würste grillt.
 - Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im September mit Viehscheid am Esunertosplatz.
 - Auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich; beim Almabtrieb begegnen sich beide Dörfer.
 - Im September treibt Colm seine Rinder als Erster durchs Dorf, Paradis führt die Almabtriebe der kleineren Höfe zusammen, und Rowan führt das Leittier, seit sie zehn ist. Áine reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück.
@@ -21,12 +24,9 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
 - Fünf Ranches am Ortsrand halten Vieh auf den Weiden und Almen (GF DK-01), alle in der Almgenossenschaft Sommerweiden; im Sommer gehen die Ostalmen direkt von Glenhaven aus, am zweiten Samstag im September kommt das Vieh beim Almabtrieb zurück und wird am Esunertosplatz geschieden.
 - Alle gehören zur Almgenossenschaft Warmes Land, und am dritten Samstag im September wird das Vieh nach dem Almabtrieb auf dem Matugenaplatz geschieden; dazu halten einige Familien im Dorf im Nebenerwerb ein paar Kühe.
 - Die beiden Dörfer liegen an entgegengesetzten Enden des Tals und haben wenig miteinander zu tun, außer beim Almabtrieb und auf dem Wochenmarkt, wo Ek und Ohse so weit auseinander stehen wie möglich.
-- Samstag im Juni), das Wochenende des Musikfestivals (letzter Freitag im Juli bis Sonntag), das Wochenende des Almabtriebs in Glenhaven (2.
-- Mittags erzählen die Hirten am Käsestand vom Almabtrieb vor drei Wochen, als die Herden der Nord- und Westalmen über den Aubry-Ring nach Neelville zogen: die Kühe mit Kränzen und Glocken, ein Lärm, der von den Häusern widerhallte, und Kinder, die nebenherliefen.
-- Samstag im September — Almabtrieb der Nord- und Westalmen über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz in Neelville · Almgenossenschaft Warmes Land · *formelbasiert* · für alle am Weg
 
 ## Verbunden mit
-- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]] · [[Aubry-Ring]] · [[Neelville]] · [[Ategnatastraße]] · [[Herluinstraße]]
+- [[Almhütten (Gebirge)]] · [[Gebirge]] · [[Glenhaven]] · [[Sorcha Dawe]] · [[Colm Ó Laoghaire]] · [[Mylène Paradis]] · [[Rowan Paradis]] · [[Neelville]] · [[Rabengasse]] · [[Almauftrieb]] · [[Esunertosplatz]] · [[Sommerweiden]] · [[Warmes Land]] · [[Matugenaplatz]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -40,6 +40,10 @@ Woran sie hängt: am Almauftrieb und am Almabtrieb am zweiten Samstag im Septemb
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#Christophe und Véronique · Gemeinsam]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#III · Wesen]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#VI · Rolle im Gefüge]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.1 · Glenhaven]]
   - [[Oeffentliches_Netz#4 · Zwischen den Ebenen]]

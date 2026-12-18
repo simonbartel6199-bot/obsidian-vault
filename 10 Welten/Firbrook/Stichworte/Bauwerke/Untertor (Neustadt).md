@@ -47,6 +47,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Gebaeudefuehrer#Abschluss Teil 4]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 1 · Talstation – Hauptplatz – Bahnhof]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#V · Herkunft und Familie]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Neustadt#2.2 · Untertorstraße und Salzstraße]]

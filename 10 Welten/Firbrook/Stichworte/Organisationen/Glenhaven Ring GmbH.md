@@ -64,6 +64,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
 - [[Hausbuch_Moenchsufer_54]]
   - [[Hausbuch_Moenchsufer_54#Obergeschoss]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#IV · Beruf und Alltag]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]

@@ -38,6 +38,8 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
   - [[Gebaeudefuehrer#ST-67 · Lichtspielhaus · A]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
+- [[Kurzprofile_Charbonneau_Thibodeau]]
+  - [[Kurzprofile_Charbonneau_Thibodeau#IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#Antenne Firwater]]
 - [[Themenband_Gesundheitsversorgung]]
