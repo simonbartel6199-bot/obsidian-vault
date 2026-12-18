@@ -24,7 +24,7 @@
 | **Baujahr** | 1850 |
 | **Stil** | englisches Steincottage aus honigfarbenem Kalkbruchstein, zweigeschossig und traufständig zum Uferweg, mit einstöckigem Anbau nach Norden, Steinplattendach mit Gaube, salbeigrüne Haustür |
 | **Bewohner** | Simon Bartel, allein, seit Frühjahr 2024 |
-| **Eigentum oder Miete** | Eigentum; Gérald und Isabel haben ihm das Haus überschrieben, als sie ins Pflegeheim am Aubry-Ring zogen |
+| **Eigentum oder Miete** | Eigentum; Gérald und Isabel haben ihm das Haus überschrieben, als sie ins Pflegeheim am Feldrainweg 27a zogen |
 
 > **Kanon-Grundsatz:** Das Haus bleibt, wie die Großeltern es hatten. Neu sind nur Technik und Einrichtung, nie der Baukörper, und das Meisterfoto der Großmutter hängt in der Diele.
 

@@ -100,7 +100,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 | Person | Alter | Verhältnis |
 |---|---|---|
-| Gérald Bartel | 78 | Großvater; hat Haustechnik Bartel aufgebaut; lebt mit Isabel im Pflegeheim am Aubry-Ring |
+| Gérald Bartel | 78 | Großvater; hat Haustechnik Bartel aufgebaut; lebt mit Isabel im Pflegeheim am Feldrainweg 27a |
 | Isabel Bartel | 75 | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989; trug die 87 |
 | Damien Bartel | 56 | Vater; führt Haustechnik Bartel |
 | Monique Bartel, geb. Houde | 54 | Mutter; Pflegefachfrau der Diakoniestation |
@@ -211,7 +211,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Im Alltag.** Zu Fuß. Von der Zunftgasse bis zu Blumen Pendleton sind es rund 1,2 km, gut eine Viertelstunde quer durch die Neustadt und über die Brücke nach Klosterbrunn. Zur Dreifeldhalle sind es rund 650 m, keine zehn Minuten. Zur weißen Kirche am Steinarplatz braucht sie eine gute Viertelstunde. Bei Regen und Schnee nimmt sie die Straßenbahn, in Overknees auch bei trockenem Wetter. (Wege auf dem Stadtplan gemessen, Richtwerte.)
 
-**Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: samstags die Blumen ins Pflegeheim am Aubry-Ring, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Volvo mit.
+**Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: samstags die Blumen ins Pflegeheim am Feldrainweg 27a, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Volvo mit.
 
 **Wie sie fährt.** Zügig, mit Musik laut und Fenster offen, aber ordentlich. Einparken ist ihre Schwäche. Am Mönchsufer stellt sie den Yaris so hin, dass Simon jedes Mal ein Foto davon in den Familienchat schickt.
 
@@ -225,7 +225,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Montag.** Der Laden ist zu. Sie schläft aus, wäscht, räumt die Kleiderstangen um und geht in der Neustadt einkaufen, meistens mehr als geplant. Abends um 19:30 Uhr ist Training.
 
-**Samstag.** Von acht bis zwei steht sie im Laden. Danach holt sie den Yaris am Mönchsufer und bringt die übrig gebliebenen Blumen ins Pflegeheim am Aubry-Ring. Am Nachmittag sitzt sie mit Maïka in der Gaube und bereitet den Sonntag vor. Abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts, danach geht sie mit der Mannschaft aus und kommt spät heim.
+**Samstag.** Von acht bis zwei steht sie im Laden. Danach holt sie den Yaris am Mönchsufer und bringt die übrig gebliebenen Blumen ins Pflegeheim am Feldrainweg 27a. Am Nachmittag sitzt sie mit Maïka in der Gaube und bereitet den Sonntag vor. Abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts, danach geht sie mit der Mannschaft aus und kommt spät heim.
 
 **Sonntag.** Gegen zehn ist sie in der weißen Kirche, um halb elf hält sie mit Maïka den Kindergottesdienst. Am letzten Sonntag im Monat sitzt sie danach am langen Tisch mit ihrem Dessert. Am Nachmittag ist sie bei Käthe MacDonald auf Kuchen oder liegt auf dem Sofa. Abends fährt sie mit Simon zu den Eltern nach Kirchacker. Vor Feiertagen steht sie stattdessen schon vormittags im Laden.
 

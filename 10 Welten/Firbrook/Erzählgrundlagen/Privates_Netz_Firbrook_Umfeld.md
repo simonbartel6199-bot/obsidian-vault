@@ -26,7 +26,7 @@
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
-| Simon ↔ Gérald Bartel (78) | Großvater; hat Haustechnik Bartel aufgebaut, lebt mit Isabel im Pflegeheim am Aubry-Ring; beide haben Simon 2024 ihr Haus überschrieben |
+| Simon ↔ Gérald Bartel (78) | Großvater; hat Haustechnik Bartel aufgebaut, lebt mit Isabel im Pflegeheim am Feldrainweg 27a; beide haben Simon 2024 ihr Haus überschrieben |
 | Simon ↔ Isabel Bartel (75) | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989; trug die 87, die Simon am Ring fährt |
 | Simon ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel |
 | Simon ↔ Monique Bartel (54) | Mutter; Pflegefachfrau der Diakoniestation; sonntagabends isst er mit Esme bei den Eltern in Kirchacker |
