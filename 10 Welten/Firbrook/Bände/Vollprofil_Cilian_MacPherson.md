@@ -238,3 +238,5 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Referenzsatz** | „Weiß nich, ob wir dat heute noch schaffen.“ — ohne „Ich“, nich, dat |
 | **Beispielsätze** | (zu Dónal, vor einer streikenden Pumpe) „Gib mir zehn Minuten.“ · (zu Rhiannon, die ihn zum dritten Mal ruft) „Ich hab's gehört. Ich hab's nur noch nicht repariert.“ · (zu Éléonore, als sie fragt, warum er so spät kommt) „Der Vergaser hat angefangen.“ · (zu einem Kunden am Marktstand, der fragt, ob die Waage stimmt) „Die stimmt. Die hab ich letzte Woche aufgeschraubt.“ |
 | **Schriftliche Nachrichten** | Ein Wort, ein Foto, oft gar nichts; lieber ein Anruf. |
+
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]

@@ -273,4 +273,6 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Beispielsätze** | (Kundin: „Ich brauch nur was Kleines.“) „Nur was Kleines gibt's hier nicht, aber ich mach's so, dass es klein aussieht.“ · (Simon: „Neues Kleid?“) „Neu ist relativ. Für dich ja.“ · (zu Ivi nach einem Fehlwurf) „Der war geplant. Für nächste Saison.“ · (zur Oma im Pflegeheim) „Und jetzt erzähl mir, wer heute wieder deinen Pudding geklaut hat.“ |
 | **Schriftliche Nachrichten** | Viele kurze Nachrichten hintereinander, Großbuchstaben, wenn sie sich freut. Emojis überall: 💐, 🙄, 😭 und 💅. Sprachnachrichten von mehreren Minuten. |
 
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]
+
 ---

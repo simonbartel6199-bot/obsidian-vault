@@ -277,4 +277,6 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Beispielsätze** | (Simon schlägt einen neuen Song vor) „Wie schnell? Nein, ernsthaft, wie schnell.“ · (eine Nachbarin bringt den kaputten Toaster) „Lass ihn da. Ich sag dir morgen, was er hatte.“ · (im Videocall, der Fehler ist gefunden) „Ich glaube, es ist nicht der Server. Ich glaube, es ist Montag.“ · (zu Nuka, die beim Spielen heult) „Ja, ich weiß. Zu tief gestimmt.“ |
 | **Schriftliche Nachrichten** | Lang, mit Absätzen und sauberer Zeichensetzung, selten ein Emoji. Er antwortet spät, aber gründlich, und beantwortet jede Frage einzeln. |
 
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]
+
 ---

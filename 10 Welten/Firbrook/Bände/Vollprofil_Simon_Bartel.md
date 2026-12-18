@@ -301,3 +301,5 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Referenzsatz** | „Ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch |
 | **Beispielsätze** | (Patient am Boden) „Was machen Sie denn da?“ · (Trupp legt den Verteiler falsch) „Sicher, dass der da hingehört?“ · (Kollegin: „Das ist ja voll heiß!“, über den Kaffee) „Ach was. Ich dachte, die Maschine macht Eiskaffee.“ · (am Funk im Rennwagen, Dreher hinter ihm) „Hinten wird's gerade bunt. Ich fahr weiter.“ · (Esme fragt, ob er beim Umzug hilft) „Klar. Ich bring den Kaffee und die Kommentare.“ |
 | **Schriftliche Nachrichten** | Kurz, meistens kleingeschrieben, selten ein Punkt am Ende. Statt Worten oft ein Sticker oder Meme. Emojis sparsam: 💀 und 🙃. Er antwortet spät, aber treffsicher. Sprachnachrichten nimmt er auf und löscht sie wieder. |
+
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]

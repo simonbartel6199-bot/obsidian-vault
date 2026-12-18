@@ -252,3 +252,5 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Referenzsatz** | „Ich weiß nich, ob wir dat heute noch schaffen. *Dar fia!*“ — nich, dat; gälischer Ausruf von Nuala |
 | **Beispielsätze** | (zu einem Kunden, der fragt, ob die Kühe glücklich sind) „Glücklicher als ich. Die müssen nicht um halb sechs aufstehen.“ · (zu einer Kuh, die nicht in den Stall will) „Morgen ist auch noch ein Tag, a stór. Aber nicht draußen.“ · (zu Ariane am Telefon) „Nein, ich hab's nicht vergessen. Ich hab's nur noch nicht gemacht.“ · (der Zaun reißt wieder) „Dar fia! Das war der letzte Draht.“ |
 | **Schriftliche Nachrichten** | Kurz, oft ein Bild, ein Wort oder ein Spruch; Bran schreibt auf ihrem Konto längere Texte als Rhiannon irgendwo sonst. |
+
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]

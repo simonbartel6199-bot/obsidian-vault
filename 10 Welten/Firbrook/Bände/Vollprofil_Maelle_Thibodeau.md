@@ -303,3 +303,5 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Referenzsatz** | ruhig: „Ich weiß nich, ob wir dat heute noch schaffen.“ · aufgeregt: „Ich weiß nich, ob mer dat heute noch schaffen.“ — nich, dat; aufgeregt dazu mer (Neelviller Einschlag) |
 | **Beispielsätze** | (zu einer Kundin im falschen Kleid) „Ehrlich? Das Kleid trägt Sie. Wir suchen eins, das Sie tragen.“ · (am Funk nach dem Qualifying) „Über die Kuppe sauber, in der Fünf drei Zehntel liegen lassen. Weiß ich.“ · (zu Léa, die eine Puppe umzieht) „Boxenstopp an der Schikane. Unter drei Minuten, sehr gut.“ · (freitags zu Clémence) „Ich hab gefragt, er hat Ja gesagt. Worauf soll ich da noch warten?“ |
 | **Schriftliche Nachrichten** | Kurz, oft nur eine Uhrzeit, ein Bild oder ein Wort, kaum Satzzeichen, gern ein Herz. Im Auto spricht sie ein. |
+
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]

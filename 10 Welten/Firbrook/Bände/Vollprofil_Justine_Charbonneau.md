@@ -298,4 +298,6 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 | **Beispielsätze** | (zu einem müden Gast am frühen Morgen) „Setz dich, ich bring dir was. Nein, nicht fragen, einfach essen.“ · (Mira hat die Tarte fallen lassen) „So, jetzt wissen wir, wie sie von unten aussieht. Ich mach eine neue.“ · (am Kaffeewagen, die Schlange bis zur Tribüne) „Einen Moment noch, der hier soll auch schmecken.“ · (zu ihrem Vater beim Essen) „Ich hab an dich gedacht, als ich die Tarte gemacht hab. Sie ist schief geworden, also ganz du.“ |
 | **Schriftliche Nachrichten** | Ganze Sätze, mittellang, freundlich. Herzen, ☕ und 🥐, sonst wenig. Antwortet schnell, morgens mit Tippfehlern, ab halb zehn abends gar nicht mehr. Lieber ein Foto als eine Sprachnachricht. |
 
+**Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]
+
 ---
