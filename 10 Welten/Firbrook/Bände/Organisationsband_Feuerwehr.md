@@ -1,4 +1,4 @@
-# Organisationsband Freiwillige Feuerwehr der Stadt *(Entwurf)*
+# Organisationsband Freiwillige Feuerwehr der Stadt
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -472,7 +472,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | **Atemschutzgerätewart** | rund **35 Stunden** | Ausbildung der Stadt | 2, die beiden Gerätewarte |
 | **Jugendfeuerwehrwart** | Jugendleiterausbildung | Jugendfeuerwehr der Stadt | 1 |
 | **Drohnenpilot** | EU-Kompetenznachweis A1/A3 und Fernpilotenzeugnis A2 als Grundlage, dazu ein Lehrgang für Einsätze mit Flugpraxis und regelmäßige Übungsflüge | Online-Prüfung, Lehrgang mit Flugpraxis, Übung im Gelände | 6 |
-| **Vorbeugender Brandschutz** *(Entwurf)* | Lehrgang für Gruppenführer, danach Fortbildung alle zwei Jahre | Landesfeuerwehrakademie | 4: Simon Bartel, Henrik Jacobsen, Maëlle Le Bihan, Jannis Brodersen; sie gehen bei der Abnahme des Weihnachtsmarkts mit und bilden Brandschutzhelfer in den Betrieben des Tals aus |
+| **Vorbeugender Brandschutz** | Lehrgang für Gruppenführer, danach Fortbildung alle zwei Jahre | Landesfeuerwehrakademie | 4: Simon Bartel, Henrik Jacobsen, Maëlle Le Bihan, Jannis Brodersen; sie gehen bei der Abnahme des Weihnachtsmarkts mit und bilden Brandschutzhelfer in den Betrieben des Tals aus |
 | **Einsatznachsorge** (Peer) | rund **40 Stunden** | Landesfeuerwehrakademie | 3 |
 
 ### Beförderungsregel der Wehr
