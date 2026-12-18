@@ -1,6 +1,6 @@
 # Kurzprofile Freundeskreis Simon und Esme
 
-**Zweck:** die Kurzprofile der Menschen um Simon und Esme Bartel, die nicht zur Familie gehören: Frédérique MacRae, Clémence Fournier, Cariad Leone, Cailean Iwanow, Kira Pendleton, Stella Julien, Ivi Janssens und Maïka Robin.
+**Zweck:** die Kurzprofile der Menschen um Simon und Esme Bartel, die nicht zur Familie gehören: Frédérique MacRae, Clémence Fournier, Cariad Leone, Cole Bobby, Cailean Iwanow, Kira Pendleton, Stella Julien, Ivi Janssens und Maïka Robin.
 
 **Es regelt nicht:** Simon und Esme selbst ([[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]], [[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]]), ihre Familie ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze|Örtliche Netze]]) und die Organisationen, in denen sie Dienst tun ([[Organisationsband_Feuerwehr|Organisationsband Feuerwehr]], [[Organisationsband_Bergwacht|Organisationsband Bergwacht]], [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]).
 
@@ -15,6 +15,7 @@
 | Frédérique MacRae | 25 | Esmes On-off-Beziehung; Tätowiererin von Esme und Rhiannon | voll |
 | Clémence Fournier | 28 | Simons Freundin mit der Kamera; Feuerwehr, Drohne | mittel |
 | Cariad Leone | 22 | Simons Teamkollegin bei Firglen Racing | mittel |
+| Cole Bobby | 30 | Simons Renningenieur bei Firglen Racing | knapp |
 | Cailean Iwanow | 28 | Simons Freund aus der Freien evangelischen Gemeinde | mittel |
 | Kira Pendleton | 29 | Esmes Chefin bei Blumen Pendleton und Freundin | mittel |
 | Stella Julien | 26 | Simons letzte Freundin; Bergwacht | knapp |
@@ -195,6 +196,51 @@ Für Simon ist Cariad die jüngere Teamkollegin. An Rennwochenenden holt sie sic
 - Wärmt sich vor dem Start die Hände an Simons Kaffeebecher und gibt ihn halb leer zurück.
 - Fährt im Alltag so vorsichtig, dass ihre Mutter sie auslacht.
 - Fährt beim Erzählen jede Kurve mit der Hand nach, auch beim Abendessen.
+
+---
+
+## Cole Bobby
+
+### I · Steckbrief
+
+| Feld | Angabe |
+|---|---|
+| Name | Cole Bobby |
+| Spitzname | Goose |
+| Alter | 30 (geboren 1996) |
+| Wohnort | Candlewick |
+| Zuordnung | Simon, Motorsport |
+| Beruf | Fahrzeugingenieur |
+| Zugehörigkeit | Firglen Racing, Renningenieur der Startnummer 87 |
+
+### II · Erscheinung und Auftreten
+
+Cole ist mittelgroß und schlank, hat dunkelblondes, kurzes Haar *(veränderlich)*, braune Augen und einen kurzen Dreitagebart *(veränderlich)*. An der Rennstrecke trägt er Teamkleidung, Headset und meistens eine Baseballkappe. Er wirkt gelassen und konzentriert und spricht ruhig und präzise.
+
+### III · Wesen
+
+Cole ist pragmatisch, technisch versiert und hat einen trockenen Humor. Unter Druck bleibt er sachlich und arbeitet Probleme systematisch ab. Er nimmt seine Arbeit ernst, sich selbst dagegen selten. Fehler ärgern ihn länger, als er nach außen zeigt.
+
+### IV · Beruf und Alltag
+
+Cole ist Fahrzeugingenieur und betreut bei Firglen Racing den Audi RS 3 LMS TCR mit der Startnummer 87. An Rennwochenenden kümmert er sich um die Fahrzeugabstimmung, wertet Telemetriedaten aus und kommuniziert über den Boxenfunk mit Simon. ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]])
+
+### V · Herkunft und Familie
+
+Cole stammt aus einer Familie mit nordamerikanischen Wurzeln und ist in Candlewick aufgewachsen. Sein Interesse an Fahrzeugtechnik entstand bereits in seiner Jugend.
+
+### VI · Rolle im Gefüge
+
+Cole ist Simons unmittelbarer Ansprechpartner für technische Fragen an der Rennstrecke. Die beiden verbindet eine vertrauensvolle Zusammenarbeit mit trockenem Humor und gemeinsamen Anspielungen auf *Top Gun*. Am Boxenfunk unterhalten sie sich grundsätzlich auf Englisch. Man begegnet ihm vor allem in der Boxengasse, am Kommandostand und in der Werkstatt von Firglen Racing.
+
+Die Wechselwirkung führen das [[Privates_Netz_Firbrook|Private Netz Firbrook]] und das [[Privates_Netz_Firbrook_Umfeld|Private Netz Firbrook · Umfeld]].
+
+### VII · Eigenheiten
+
+- Wird von Simon Goose genannt.
+- Nennt Simon im Gegenzug Maverick.
+- Reagiert auf Simons Funksprüche mit trockenem Humor.
+- Kennt die Eigenheiten des Audi mit der Startnummer 87 sehr genau.
 
 ---
 

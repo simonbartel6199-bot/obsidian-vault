@@ -303,6 +303,8 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 **Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing** — hat eine eigene Werkstatt im Dorf und fuhr bis 2009 selbst Tourenwagen im Automobilclub Salzpass (Vereinsbuch Motorsport).
 
+**Cole Bobby (30), Fahrzeugingenieur** — Renningenieur für Simon bei Firglen Racing, betreut den Audi mit der Startnummer 87; arbeitet in der Werkstatt von Morcant Griffin. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].
+
 
 ### Hang
 
@@ -359,7 +361,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Elf Benannte an der Main Street, dreizehn am Hang, drei am Bergwerk: 27, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 13 Frauen und 14 Männer. Alter von 8 bis 82, Median 49. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+**Verteilung Candlewick.** Zwölf Benannte an der Main Street, dreizehn am Hang, drei am Bergwerk: 28, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 13 Frauen und 15 Männer. Alter von 8 bis 82, Median 47,5. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
 
 ## Motorsport
 

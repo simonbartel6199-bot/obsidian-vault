@@ -108,10 +108,13 @@
 | **Startnummern** | 11 und 87 |
 | **Teamchef** | Morcant Griffin (54) |
 | **Fahrer** | Simon Bartel (27), Cariad Leone (22) |
+| **Renningenieur #87** | Cole Bobby (30), „Goose“ |
 
 **Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
 
-**Simon Bartel (27), Fahrer, Startnummer 87** — siehe Vollprofil Simon Bartel.
+**Simon Bartel (27), Fahrer, Startnummer 87** — fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel.
+
+**Cole Bobby (30), Renningenieur der Startnummer 87** — betreut Simons Audi „Tomcat“, stimmt den Wagen ab und wertet die Telemetrie aus. Simon nennt ihn Goose, Cole nennt Simon Maverick. Beide unterhalten sich am Boxenfunk grundsätzlich auf Englisch. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Cariad Leone (22), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone|Kurzprofile Freundeskreis Simon und Esme]].
 

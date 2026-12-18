@@ -148,6 +148,8 @@ Beide gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen un
 #### Audi #87 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick
 
 - **Team und Fahrer:** Firglen Racing, Simon Bartel, Startnummer 87; Design „Axalta Audi #87“.
+- **Name:** Tomcat.
+- **Renningenieur:** Cole Bobby („Goose“).
 - **Motor und Antrieb:** 2,0-l-Vierzylinder-Turbo mit 1.984 cm³, rund 350 PS und rund 460 Nm; sequentielles Sechsganggetriebe mit Wippen am Lenkrad, Frontantrieb.
 - **Masse:** 1.285 kg.
 - **Klasse:** Tourenwagen nach den Regeln der TCR mit Leistungsausgleich zwischen den Marken.

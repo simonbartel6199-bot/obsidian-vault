@@ -35,6 +35,7 @@
 | Nerys Bevan ↔ Emrys Pugh | sie verkauft ihre Steine neben seiner Werkstatt |
 | Isla Penry → Emrys Pugh | trägt beim Lichterzug eine Grubenlampe, wie er sie schnitzt |
 | Angus Drummond → Megan Sutherland | zählt vor seinem Haus die Gäste, die bei ihr schlafen, und sagt, er wisse besser als das Hotel, wie gut ein Advent war |
+| Cole Bobby → Morcant Griffin | Fahrzeugingenieur in dessen Rennteam Firglen Racing; betreut die Startnummer 87 |
 
 ### 2.2 · Hang
 
@@ -87,6 +88,7 @@
 | Ffion Jenkins ↔ Calla Hepworth | studieren beide Handschriftenkunde an der Isla-Hochschule (Klosterbrunn) |
 | Émile Bergeron → Yannick Arsenault | Pflegefachmann in seinem Pflegedienst; fährt die Pass-Tour (Kirchacker) |
 | Cariad Leone ↔ Maëlle Thibodeau | vergleichen im Fahrerlager nach jedem Lauf die Rundenzeiten (Neelville) |
+| Cole Bobby ↔ Simon | Renningenieur und Fahrer bei Firglen Racing; Zusammenarbeit an der Rennstrecke |
 
 ---
 
