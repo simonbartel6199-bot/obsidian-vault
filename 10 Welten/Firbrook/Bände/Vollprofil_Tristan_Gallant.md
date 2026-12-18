@@ -158,7 +158,9 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Mit dem Hund.** Jeden Tag eine lange Runde, morgens vor der Arbeit und nach drei Uhr noch einmal. Im Winter spannt er den Malamute ins Zuggeschirr und lässt sich auf Langlaufski über die Feldwege um Glenhaven ziehen; der Hund liebt es, und Tristan fällt jedes Jahr mindestens einmal in den Schnee.
 
-**Unterwegs mit dem Campervan.** An freien Wochenenden über den Pilgrims Pass oder an einen See hinter den Bergen, mit Hund, Gitarre und Laptop. Im Sommer zu den Eltern und zu Kyle in den Ollersgrund, für Festivals außerhalb des Tals manchmal zusammen mit Simon.
+**Unterwegs mit dem Campervan.** An freien Wochenenden fährt Tristan mit seinem Campervan Gimli über den Pilgrims Pass oder an einen See hinter den Bergen, mit Nuka, Gitarre und Laptop. Im Sommer fährt er zu den Eltern und zu Kyle in den Ollersgrund, für Festivals außerhalb des Tals manchmal zusammen mit Simon. Einer seiner liebsten Plätze ist der Biberweiher bei Glenhaven. Wenn er irgendwo ankommt, geht er zuerst eine Runde mit Nuka, macht sich anschließend einen Kaffee und setzt sich vor den Campervan. Ein paar Minuten genießt er die Stille, erst dann macht er Musik an.
+
+**Die Gefährten im Schnee.** Im Spätherbst 2026 waren Simon und Tristan gemeinsam mit dem Campervan unterwegs. Den Abend verbrachten sie mit Metal, langen Gesprächen und schlechten Herr-der-Ringe-Witzen. Über Nacht fiel so viel Schnee, dass sie am nächsten Morgen eingeschneit waren. Statt sich gleich um die Weiterfahrt zu kümmern, zogen sie ihre Winterjacken an und gingen mit Nuka durch die verschneite Landschaft spazieren. Die Hündin tobte durch den Tiefschnee, während die beiden darüber witzelten, dass die Gemeinschaft des Rings offenbar am Caradhras angekommen sei. Bis heute erzählen sie gern von diesem Spaziergang.
 
 **Reparieren.** Das alte Blockhaus hält ihn beschäftigt: Fensterrahmen, Schindeln, der Holzofen. Im Schuppen hinter dem Haus richtet er alte Möbel her und repariert, was die Nachbarn ihm bringen, vom Radio bis zum Toaster.
 
@@ -189,7 +191,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 |---|---|---|---|
 | Hund | Alaskan Malamute, Hündin „Nuka“, 4 Jahre | grau-weiß in Wolfsfärbung, rund 34 kg; FCI-Gruppe 5, Herkunft USA; zieht im Winter am Zuggeschirr | überall, wo er ist; nachts im Flur vor der Schlafzimmertür |
 | Auto | Renault Rafale Hyper Hybrid E-Tech 4x4, Plug-in-Hybrid | SUV-Coupé, 4.710 mm lang, 300 PS, 22 kWh, bis 105 km elektrisch, Allradlenkung 4Control; als Jahreswagen gebraucht gekauft | in der Einfahrt, an der Wallbox |
-| Campervan | Sunlight IBEX auf VW Crafter 4MOTION | 2,0 l, 163 PS, 8-Gang-Automatik, Allrad; 5,99 m lang, zGG 3,5 t; 4 Sitz- und 2+1 Schlafplätze, Stehhöhe bis 1,98 m, Querbett im Heck, Dieselheizung; neu gekauft, finanziert, der Kredit läuft noch | in der Einfahrt neben dem Haus |
+| Campervan | Sunlight IBEX 604D auf VW Crafter 4MOTION „Gimli“ | Baujahr 2026; 2,0 l, 163 PS, 8-Gang-Automatik, Allrad; 5,99 m lang, zGG 3,5 t; vier Sitzplätze, zwei reguläre Schlafplätze, optionaler dritter Schlafplatz; Stehhöhe 1,98 m; Heckquerbett, Dieselheizung; 2026 neu gekauft, finanziert, der Kredit läuft noch | hinter dem Rafale unter dem Unterstand neben dem Haus |
 | E-Gitarre | Ibanez RG5320R Prestige, Cosmic Shadow | African Mahogany, Lo-Pro-Edge-Steg, 2 × DiMarzio Fusion Edge, 24 Edelstahlbünde | an der Wand im Arbeitszimmer; zum Proben im Koffer im Rafale |
 | E-Bass | Fender American Professional Jazz Bass V, 3-Color Sunburst | fünfsaitig, Erle, Ahornhals, Palisandergriffbrett, 34″ Mensur, Schlagbrett Tortoiseshell | an der Wand im Arbeitszimmer |
 | Arbeitsplatz | Laptop mit zwei Bildschirmen, Headset | vom Arbeitgeber gestellt | im Arbeitszimmer unter dem Dach |
@@ -263,6 +265,9 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 **Albernheiten**
 - Spielt Nuka die Metal-Cover vor und behauptet, sie heule im richtigen Ton mit.
 - Benennt seine Rechner und Server nach den Bergen und Almen des Tals.
+- Am Schlüssel seines Campervans hängt eine kleine Zwergenaxt.
+- Bezeichnet Simon und sich bei gemeinsamen Campingausflügen gelegentlich als die Gemeinschaft des Rings.
+- Sobald der Campervan steht, macht es sich Nuka auf dem Fahrersitz bequem. Tristan hat sich damit abgefunden.
 
 **Abneigungen**
 - Leute, die sagen „das ist doch nur Computer“.

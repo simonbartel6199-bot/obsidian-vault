@@ -28,7 +28,7 @@
 | Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
 | E-3008 | Maëlle Thibodeau | Elektroauto | 2024 | Peugeot E-3008 Electric 210 | 4,54 × 1,90 × 1,64 m | Leergewicht 2.183 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
 | Rafale | Tristan Gallant | Plug-in-Hybrid, Jahreswagen | 2025 | Renault Rafale E-Tech 4x4 300 | 4,71 × 1,87 × 1,61 m | Leergewicht 2.009 kg, zul. Gesamtmasse 2.440 kg | Blandovikastraße 3, Unterstand vorn |
-| Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2024 | Sunlight IBEX auf VW Crafter 4MOTION | 5,99 m lang | zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
+| Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2026 | Sunlight IBEX 604D auf VW Crafter 4MOTION | 5,99 × 2,04 × 2,72 m | fahrbereit rund 3.062 kg, zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
 | 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
 | Bonneville | Cilian MacPherson | Motorrad im Umbau zum Café-Racer | 1968 | Triumph Bonneville T120 | — | — | MacPherson-Hof, Werkstattecke der Scheune |
 
@@ -108,14 +108,20 @@
 - **Maße und Massen:** 4.710 × 1.866 × 1.613 mm (mit Spiegeln 2.085 mm breit), Radstand 2.738 mm, Wendekreis 10,4 m; Leergewicht 2.009 kg mit Fahrer, zul. Gesamtmasse 2.440 kg.
 - **Stellplatz:** vorn unter dem Unterstand (rund 4 × 12 m) an der Wallbox.
 
-#### Campervan · Sunlight IBEX auf VW Crafter 4MOTION · 2024 · Blandovikastraße 3, Unterstand
+#### Campervan · Sunlight IBEX 604D · 2026 · Blandovikastraße 3, Unterstand
 
-- **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0 l mit 163 PS, Achtgang-Automatik, Allrad.
-- **Maße und Massen:** 5,99 m lang, zul. Gesamtmasse 3.500 kg.
-- **Aufbau:** vier Sitz- und zwei plus ein Schlafplätze; eigenes Hochdach mit Stehhöhe bis 1,98 m; Querbett im Heck mit Heckverbreiterungen; Dinette; vollwertige Küche mit 84-l-Kompressorkühlschrank, von innen und außen zugänglich; Bad mit klappbarem Waschbecken.
-- **Ausstattung:** Dieselheizung Combi 4; Markise im Hochdach; elektrische Offroad-Trittstufe; LED-Hauptscheinwerfer; Rahmenfenster; Digital Cockpit Pro.
-- **Stellplatz:** hinter dem Rafale unter dem Unterstand; beide zusammen rund 10,7 m auf 12 m.
-- **Besonderheiten:** neu gekauft und finanziert, der Kredit läuft noch.
+- **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0-l-Dieselmotor mit 120 kW (163 PS), Achtgang-Automatik, Allradantrieb.
+- **Maße und Massen:** 5,99 × 2,04 × 2,72 m, Innenhöhe 1,98 m; fahrbereit rund 3.062 kg, zulässige Gesamtmasse 3.500 kg.
+- **Aufbau:** vier Sitzplätze, zwei reguläre Schlafplätze und ein optionaler dritter Schlafplatz; eigenes Hochdach, Querbett im Heck mit Heckverbreiterungen (200 × 136 cm), Dinette, Küche mit 84-l-Kompressorkühlschrank, von innen und außen zugänglich; Bad mit klappbarem Waschbecken.
+- **Ausstattung:** Dieselheizung Truma Combi 4; integrierte Markise im Hochdach; elektrische Offroad-Trittstufe; LED-Hauptscheinwerfer; Rahmenfenster; Digital Cockpit Pro.
+- **Beladung:**
+  - **Draußen:** zwei faltbare Campingstühle, robuster Klapptisch, kompakter Gasgrill, transportable Feuerschale, Campinglaterne, tragbarer Wassernapf, wetterfeste Hundeliegematte und lange Schleppleine für Nuka.
+  - **Küche:** Campinggeschirr aus Edelstahl, Besteck für zwei Personen, zwei Emailletassen, keramikbeschichtete Bratpfanne, zwei stapelbare Kochtöpfe, gusseiserne Grillpfanne, Holzschneidebrett, Kochmesser, Gewürzset, Grillbesteck, Thermoskanne, wiederverwendbare Vorratsbehälter, Futternapf und Futterbehälter für Nuka.
+  - **Sicherheit und Technik:** Rauch- und Kohlenmonoxidmelder, Feuerlöscher der Brandklassen A, B und F, Erste-Hilfe-Set für Nuka, mobiler Reifenkompressor, Werkzeugkoffer, Multitool, Stirnlampe, Schneeketten, Powerbank, CEE-Anschlusskabel und Adapter.
+  - **Freizeit:** Kopfhörer, E-Book-Reader, Taschenbuchausgabe von *Der Herr der Ringe*, kleine Reisebibel, Kartenspiele, kleine Gesellschaftsspiele, Notizbuch für Ideen und Projekte, Hundespielzeug und warme Wolldecke. Gitarre und Laptop nimmt Tristan bei Bedarf mit.
+- **Stellplatz:** hinter dem Rafale unter dem Unterstand; beide Fahrzeuge zusammen rund 10,7 m auf 12 m.
+- **Besonderheiten:** Der Campervan heißt Gimli, nach dem Zwerg aus *Der Herr der Ringe*. Tristan hat ihn 2026 neu gekauft und finanziert; der Kredit läuft noch. Die Inneneinrichtung ist ab Werk erhalten, ergänzt durch robuste Textilien, olivgrüne und anthrazitfarbene Decken und Kissen sowie einen festen, abwaschbaren Liegeplatz für Nuka. Am Fahrzeugschlüssel hängt eine kleine Zwergenaxt. Sobald der Campervan steht, sitzt Nuka am liebsten auf dem Fahrersitz.
+
 
 ### Rhiannon MacPherson
 

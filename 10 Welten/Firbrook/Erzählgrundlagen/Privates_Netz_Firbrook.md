@@ -215,6 +215,7 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 
 - **Je kitschiger, desto besser.** Im Schuppen am Mönchsufer werden Popsongs zu Metal-Covern, und je kitschiger das Original, desto besser. Entstanden in der Schulzeit; beide tragen ihn, außer ihnen weiß kaum jemand davon.
 - **Das Hundebild.** Tristan postet alle paar Wochen ein Bild von Nuka, Simon kommentiert jedes mit einem trockenen Satz, und Tristan lacht als Erster darüber.
+- **Die Gemeinschaft des Rings.** Bei gemeinsamen Campingausflügen bezeichnet Tristan Simon und sich gelegentlich als die Gemeinschaft des Rings. Seit sie im Spätherbst 2026 mit Tristans Campervan Gimli eingeschneit waren und mit Nuka durch den Tiefschnee spazierten, vergleichen sie winterliche Reisehindernisse mit dem Caradhras. Beide kennen den Spaß. ([[Vollprofil_Tristan_Gallant#X · Lieblingsorte und Hobbys|Vollprofil Tristan, Kap. X]])
 
 ### Simon und seine Freunde
 
