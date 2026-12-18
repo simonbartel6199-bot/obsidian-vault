@@ -1,0 +1,152 @@
+# Fuhrparkdokument Privatfahrzeuge
+
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+
+**Gliederung:** 1 Zuschnitt · 2 Übersicht · 3 Fahrzeuge · 4 Rennwagen.
+
+---
+
+## 1 · Zuschnitt
+
+**Es enthält:** die privaten Fahrzeuge der sieben Hauptfiguren, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, und die beiden Rennwagen, die Simon Bartel und Maëlle Thibodeau für ihre Teams fahren.
+
+**Es regelt nicht:** wie die sieben fahren und wohin (Vollprofile, Kapitel XIII), Besitz, Kauf und Wert (Vollprofile, Kapitel XII), die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs; die G-Klasse, die Cilian am meisten fährt, gehört dem Hof und steht im [[Fuhrparkdokument_MacPherson_Hof|Fuhrparkdokument MacPherson-Hof]].
+
+**Zieht mit:** [[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]] · [[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Vollprofil Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Vollprofil Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]] · [[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]] · [[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]] · [[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]] · [[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]] · [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]] · [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]].
+
+---
+
+## 2 · Übersicht
+
+| Fahrzeug | Halterin oder Halter | Art | Baujahr | Hersteller und Typ | L × B × H | Masse | Stellplatz |
+|---|---|---|---|---|---|---|---|
+| Volvo | Simon Bartel | Elektroauto, geleast | 2026 (Modelljahr 2027) | Volvo EX30 P8 AWD | 4,23 × 1,84 × 1,55 m | Leergewicht 1.960 kg, zul. Gesamtmasse 2.335 kg | Mönchsufer 54, Kiesplatz |
+| Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, gebraucht | 2022 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
+| Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
+| Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 m × *(offen)* | *(offen)* | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
+| Camper | Justine Charbonneau | Kastenwagen, gebraucht | 2020 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
+| Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
+| E-3008 | Maëlle Thibodeau | Elektroauto | 2024 | Peugeot E-3008 Electric 210 | 4,54 × 1,90 × 1,64 m | Leergewicht 2.183 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
+| Rafale | Tristan Gallant | Plug-in-Hybrid, Jahreswagen | 2025 | Renault Rafale E-Tech 4x4 300 | 4,71 m lang | *(offen)* | Blandovikastraße 3, Unterstand vorn |
+| Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2024 | Sunlight IBEX auf VW Crafter 4MOTION | 5,99 m lang | zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
+| 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
+| Bonneville | Cilian MacPherson | Motorrad im Umbau zum Café-Racer | 1968 | Triumph Bonneville T120 | — | — | MacPherson-Hof, Werkstattecke der Scheune |
+
+**Elf Fahrzeuge:** sechs Autos, drei Reisemobile und Camper, der Kaffeewagen und ein Motorrad im Aufbau; dazu die beiden Rennwagen in Kapitel 4, die den Teams gehören.
+
+---
+
+## 3 · Fahrzeuge
+
+### Simon Bartel
+
+#### Volvo · Volvo EX30 P8 AWD · 2026 · Mönchsufer 54, Kiesplatz
+
+- **Antrieb:** zwei Elektromotoren, Allrad, zusammen 315 kW (428 PS) und 543 Nm; Batterie 69 kWh, Reichweite bis 450 km nach WLTP; 0–100 km/h in 3,6 s, Höchstgeschwindigkeit 180 km/h.
+- **Maße und Massen:** 4.233 × 1.838 × 1.550 mm; Wendekreis 11,2 m; Leergewicht 1.960 kg, zul. Gesamtmasse 2.335 kg.
+- **Ausführung:** Core, Crystal White Metallic; geleast.
+- **Stellplatz:** 3,0 × 5,5 m auf dem Kiesplatz, Wallbox am Holzpfosten.
+
+#### Reisemobil · Dethleffs Globebus Performance 4x4 T 46 · 2022 · Mönchsufer 54, Kiesplatz
+
+- **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0 l TDI mit 120 kW (163 PS), Achtgang-Automatik, Allrad mit Differenzialsperre an der Hinterachse.
+- **Maße und Massen:** 6.850 × 2.200 × 2.880 mm; fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg, daher Klasse C1 oder C (Simon hat C).
+- **Aufbau:** teilintegriert, zwei bis drei Schlafplätze, beheizte Heckgarage; darin Rennanzug und Helm.
+- **Stellplatz:** 3,5 × 8,5 m auf dem Kiesplatz, Zufahrt über den 3 m breiten Kiesweg vom Fenchelweg.
+- **Besonderheiten:** mit Hilfe der Familie gebraucht gekauft.
+
+### Esme Bartel
+
+#### Yaris · Toyota Yaris Hybrid 130 GR Sport · 2025 · Mönchsufer 54, Kiesplatz
+
+- **Antrieb:** 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 80 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstgeschwindigkeit 175 km/h.
+- **Maße und Massen:** 3.940 × 1.695 × 1.500 mm (mit Spiegeln 1.745 mm breit), Radstand 2.560 mm, Wendekreis 10,4 m; Leergewicht 1.175–1.180 kg, zul. Gesamtmasse 1.615 kg.
+- **Ausführung:** Juniper Blue Metallic, Dach Mysticschwarz; als Jahreswagen geleast.
+- **Stellplatz:** 2,8 × 5,0 m auf dem Kiesplatz, westlich neben dem Volvo.
+- **Besonderheiten:** Wie er dort steht, zeigt das Einparkfoto im Familienchat.
+
+### Justine Charbonneau
+
+#### Enyaq · Škoda Enyaq Coupé 85 · 2025 · Blandovikastraße 4, Einfahrt
+
+- **Antrieb:** Elektromotor an der Hinterachse, 210 kW (286 PS), 545 Nm; Batterie 77 kWh netto, Reichweite bis rund 590 km nach WLTP; 0–100 km/h in 6,7 s, Höchstgeschwindigkeit 180 km/h.
+- **Maße:** 4.658 mm lang, 1.879 mm breit.
+- **Stellplatz:** nachts in der Einfahrt vor dem Carport an der Wallbox, tagsüber auf dem gemieteten Stellplatz vor dem Nordtor.
+
+#### Camper · Ahorn Camp CV 560 · 2020 · Blandovikastraße 4, Straßenrand
+
+- **Fahrgestell:** Renault Master; Motor und Leistung *(offen)*.
+- **Maße und Massen:** 5,68 × 2,08 × 2,60 m, Innenhöhe 1,87 m; zul. Gesamtmasse 3.500 kg, auf Wunsch 4.000 kg; Justines hat 3.500 kg und ist mit Klasse B zu fahren.
+- **Aufbau:** festes Querbett im Heck, 190 × 134 cm, samt Lattenrost hochklappbar, darunter großer Heckstauraum mit Campingstühlen und Klapptisch; flexible Dinette; Küche mit Zweiflammkocher und 70-l-Kühlschrank; Bad mit Kassettentoilette und Waschbecken.
+- **Ausstattung:** Heizung Truma Combi 4; 80 + 20 l Frischwasser, 80 l Abwasser; zwei 11-kg-Gasflaschen; Steckdosen für 12 und 230 V, USB und USB-C; LED-Ambientebeleuchtung; Dometic-Fenster; Smart-Home-System.
+- **Besonderheiten:** 2022 gebraucht gekauft und abbezahlt.
+
+#### Kaffeewagen · Citroën Typ H (HY) · 1968 · Blandovikastraße 4, Carport
+
+- **Fahrgestell und Motor:** Vierzylinder-Benziner mit 1,6 l, rund 45 PS, Frontantrieb.
+- **Maße und Massen:** 4.260 mm lang, rund 2.000 mm breit, 2.300 mm hoch; Leergewicht rund 1.400 kg.
+- **Aufbau:** Wellblech-Kastenwagen, zum Kaffeemobil umgebaut: Verkaufsklappe an der Seite, Siebträger und Vitrine im Laderaum; Creme und Rosa lackiert.
+- **Stellplatz:** außerhalb der Saison unter dem Carport, an Rennwochenenden im Fahrerlager.
+- **Besonderheiten:** fährt am liebsten 60 und hustet an der Steigung zum Ring.
+
+### Maëlle Thibodeau
+
+#### E-3008 · Peugeot E-3008 Electric 210 · 2024 · Groppenstraße 14, Stellplatz
+
+- **Antrieb:** Elektromotor, Frontantrieb, 157 kW (210 PS), 345 Nm; Batterie 73 kWh netto, Gleichstromladen bis 160 kW; Höchstgeschwindigkeit 170 km/h.
+- **Maße und Massen:** 4.542 × 1.895 × 1.641 mm; Leergewicht 2.183 kg.
+- **Ausführung:** Obsession Blau Metallic, Panorama-i-Cockpit; 2024 neu gekauft, abbezahlt.
+- **Stellplatz:** gepflasterter Stellplatz von rund 3 × 6 m am Ostgiebel, Wallbox vorn am Giebel.
+
+### Tristan Gallant
+
+#### Rafale · Renault Rafale E-Tech 4x4 300 · 2025 · Blandovikastraße 3, Unterstand
+
+- **Antrieb:** 1,2-l-Dreizylinder-Turbo mit zwei Elektromotoren, Systemleistung 221 kW (300 PS), 400 Nm; Allrad, Allradlenkung 4Control, Automatik; Batterie 22 kWh, bis 105 km elektrisch; 0–100 km/h in 6,4 s, Höchstgeschwindigkeit 175 km/h.
+- **Maße:** 4.710 mm lang.
+- **Stellplatz:** vorn unter dem Unterstand (rund 4 × 12 m) an der Wallbox.
+
+#### Campervan · Sunlight IBEX auf VW Crafter 4MOTION · 2024 · Blandovikastraße 3, Unterstand
+
+- **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0 l mit 163 PS, Achtgang-Automatik, Allrad.
+- **Maße und Massen:** 5,99 m lang, zul. Gesamtmasse 3.500 kg.
+- **Aufbau:** vier Sitz- und zwei plus ein Schlafplätze; eigenes Hochdach mit Stehhöhe bis 1,98 m; Querbett im Heck mit Heckverbreiterungen; Dinette; vollwertige Küche mit 84-l-Kompressorkühlschrank, von innen und außen zugänglich; Bad mit klappbarem Waschbecken.
+- **Ausstattung:** Dieselheizung Combi 4; Markise im Hochdach; elektrische Offroad-Trittstufe; LED-Hauptscheinwerfer; Rahmenfenster; Digital Cockpit Pro.
+- **Stellplatz:** hinter dem Rafale unter dem Unterstand; beide zusammen rund 10,7 m auf 12 m.
+- **Besonderheiten:** neu gekauft und finanziert, der Kredit läuft noch.
+
+### Rhiannon MacPherson
+
+#### 208 · Peugeot 208 Hybrid 110 e-DSC6 · 2026 · MacPherson-Hof, Carport
+
+- **Antrieb:** 1,2-l-Dreizylinder mit Mildhybrid, 81 kW (110 PS), Sechsgang-Doppelkupplung, Frontantrieb.
+- **Maße und Massen:** 4.055 × 1.745 × 1.430 mm, Wendekreis 10,4 m; zul. Gesamtmasse 1.690 kg.
+- **Ausführung:** Alvao Grün; 2026 neu gekauft und finanziert.
+- **Stellplatz:** im Carport des Hofs (12 × 6 m, vier Stellplätze).
+
+### Cilian MacPherson
+
+#### Bonneville · Triumph Bonneville T120 · 1968 · MacPherson-Hof, Scheune
+
+- **Motor:** luftgekühlter Zweizylinder-Reihenmotor mit 649 cm³, Viergang.
+- **Besonderheiten:** Peadars Motorrad, das er sich mit 28 gekauft hat; Cilian baut es auf dem alten Rahmen zum Café-Racer um. Es steht unter einer Plane in der Werkstattecke der Scheune und ist nicht zugelassen.
+
+---
+
+## 4 · Rennwagen
+
+Beide gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen und Teams führt das [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]], Design, Anzug und Helm die Vollprofile, Kapitel XII.
+
+#### Audi #87 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick
+
+- **Team und Fahrer:** Firglen Racing, Simon Bartel, Startnummer 87; Design „Axalta Audi #87“.
+- **Motor und Antrieb:** 2,0-l-Vierzylinder-Turbo mit 1.984 cm³, rund 350 PS und rund 460 Nm; sequentielles Sechsganggetriebe mit Wippen am Lenkrad, Frontantrieb.
+- **Masse:** 1.285 kg.
+- **Klasse:** Tourenwagen nach den Regeln der TCR mit Leistungsausgleich zwischen den Marken.
+
+#### BMW #9 · BMW M2 Racing · aktuelle Generation · Neelville, beim Team
+
+- **Team und Fahrerin:** Racing Neelville, Maëlle Thibodeau, Startnummer 9; Design „NAPA Auto Parts #9“.
+- **Motor und Antrieb:** 2,0-l-Vierzylinder-Turbo mit 1.998 cm³, 230 kW (313 PS), 420 Nm; Automatik mit Software von BMW M Motorsport, mechanisches Sperrdifferenzial mit eigener Kühlung, Hinterradantrieb; Höchstgeschwindigkeit über 270 km/h.
+- **Maße und Massen:** 4.587 × 2.068 × 1.369 mm, Radstand 2.747 mm; 1.498 kg.
+- **Klasse:** BMW M2 Cup, Einheitsfahrzeug.

@@ -189,6 +189,8 @@
 
 ### XIII · Fortbewegung
 
+Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Auf dem Hof.** Zu Fuß, mit Bran, und auf dem Traktor; über die Weiden geht es querfeldein.
 
 **In die Stadt.** Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. In die Neustadt darf sie nach 9 Uhr nicht mehr hineinfahren; nach dem Markt stellt sie den Wagen vor dem Tor ab und geht zu Fuß zum Café Justine.

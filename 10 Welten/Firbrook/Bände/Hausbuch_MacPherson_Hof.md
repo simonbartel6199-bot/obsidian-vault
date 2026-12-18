@@ -415,6 +415,6 @@ Die Fahrzeuge des Hofs mit ihrem Stellplatz. Was sie im Einzelnen sind, mit Maß
 
 **Anhänger und Geräte** stehen in den neun Feldern der Gerätehalle (Kapitel 6).
 
-**Private Autos auf der Hofstelle.** Im Carport stehen außerdem Rhiannons Peugeot 208 Hybrid ([[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]]) und der Volvo EX40 von Alison und Dónal.
+**Private Autos auf der Hofstelle.** Im Carport stehen außerdem Rhiannons Peugeot 208 Hybrid ([[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]) und der Volvo EX40 von Alison und Dónal.
 
 **Wer was fährt.** Alison, Dónal, Cilian und Rhiannon haben den Führerschein der Klasse C1 und fahren den Iveco; die Traktoren fahren alle vier.

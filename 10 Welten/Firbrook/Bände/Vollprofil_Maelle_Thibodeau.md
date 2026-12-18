@@ -229,6 +229,8 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Maëlle Thibodeau/Renna
 
 ### XIII · Fortbewegung
 
+Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **In die Boutique.** Meistens zu Fuß: durch die Altwiek und das Westtor, über die Salzstraße in die Untertorstraße, rund 1,9 km, knapp 25 Minuten. Bei Regen nimmt sie die Linie 2 von der Haltestelle Schulzentrum bis zum Westtor. Im Sommer läuft sie die Strecke manchmal im Laufschritt, die Sachen für den Tag im Rucksack, und zieht sich im Hinterzimmer um, bevor Léa kommt.
 
 **Mit dem Auto.** Für alles, was weiter ist, nimmt sie den E-3008: zum Fahrerlager am Ring, rund 4,9 km und gut zehn Minuten; sonntags nach Neelville, rund 12,7 km und 20 Minuten; zum Eishockey zum Parkplatz an der Arena, rund 3,8 km. Geladen wird er über Nacht an einer Wallbox am Haus, die die Besitzerin ihr erlaubt hat.

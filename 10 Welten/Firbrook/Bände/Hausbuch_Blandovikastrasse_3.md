@@ -37,7 +37,7 @@
 **Vorgarten.** Schmal, wie an der ganzen Blandovikastraße: rund 5 m Rasen zwischen Straße und Veranda, ein Weg aus Feldsteinplatten zu den Verandastufen und ein niedriger Zaun aus Rundhölzern an der Straße.
 
 **Nebengebäude.**
-- Westlich neben dem Haus ein offener **Unterstand** aus Rundholz mit Schindeldach, rund 4 × 12 m, über der Einfahrt. Unter ihm stehen hintereinander der **Renault Rafale** vorn an der **Wallbox** am vorderen Pfosten und der **Sunlight IBEX** dahinter.
+- Westlich neben dem Haus ein offener **Unterstand** aus Rundholz mit Schindeldach, rund 4 × 12 m, über der Einfahrt. Unter ihm stehen hintereinander der **Renault Rafale** vorn an der **Wallbox** am vorderen Pfosten und der **Sunlight IBEX** dahinter. Was sie im Einzelnen sind, steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
 - Rund 7 m hinter dem Haus der **Schuppen** aus Holz, rund 6 × 4 m, mit einem Vordach an der Außenwand. Unter dem Vordach liegt das **Brennholz**, daneben ist **Nukas Ecke** mit ihrer Hütte; drinnen hängen Zuggeschirr, Skijöring-Gürtel und Langlaufski.
 
 **Rückwärtiger Bereich.** Hinter dem Haus der Garten bis an die Nordgrenze, ringsum mit einem **Zaun aus Rundhölzern**, wie er an den Gärten von Glenhaven üblich ist; von der Einfahrt führt ein Tor in den Garten.

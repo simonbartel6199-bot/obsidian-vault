@@ -43,6 +43,8 @@
 - der **Škoda Enyaq** nachts in der Einfahrt vor dem Carport, an der **Wallbox**, die am Carportpfosten hängt;
 - der **Camper** Ahorn Camp CV 560 am Straßenrand vor dem Haus.
 
+Was sie im Einzelnen sind, steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Lageplan:** `Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Lageplan.svg`.
 
 ---

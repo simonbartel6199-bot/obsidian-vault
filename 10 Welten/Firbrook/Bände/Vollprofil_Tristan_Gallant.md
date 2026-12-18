@@ -210,6 +210,8 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 ### XIII · Fortbewegung
 
+Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Im Alltag.** Einen Arbeitsweg hat er nicht: Vom Schlafzimmer ins Arbeitszimmer sind es zehn Schritte. Im Dorf geht er zu Fuß, mit Nuka. In die Stadt fährt er mit dem Rafale, meistens elektrisch: zu Simon ans Mönchsufer rund 6,6 km, eine knappe Viertelstunde. Wenn er nach dem Proben ein Bier trinken will, nimmt er die Linie 2 ab dem Dorfplatz.
 
 **Auf Strecke.** Mit dem Campervan über den Pilgrims Pass, an die Seen hinter den Bergen, im Sommer zu den Eltern und in den Ollersgrund. Zur Firma fährt er mit der Linie 2 an den Bahnhof und von dort mit dem Zug; den Hund nimmt dann Kyle oder Justine von gegenüber.

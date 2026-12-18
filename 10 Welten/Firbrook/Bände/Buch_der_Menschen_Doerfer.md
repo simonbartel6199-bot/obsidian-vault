@@ -213,7 +213,7 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 
 **Jaro Proulx (16), Auszubildender zum Land- und Baumaschinenmechatroniker** — fährt die Formelserie des Automobilclubs Salzpass und schraubt am eigenen Wagen mit (Vereinsbuch Motorsport).
 
-**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]].
+**Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Racing in der Klasse BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]].
 
 **Llewellyn Mendel (45), Lehrer für Geschichte** — fährt beim historischen Rennen den Porsche 911 2.0 seines Großvaters, mit dessen Fahrtenbuch von 1965 im Handschuhfach (Vereinsbuch Motorsport).
 

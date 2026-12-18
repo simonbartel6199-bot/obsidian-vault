@@ -231,6 +231,8 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Simon Bartel/Rennausrue
 
 ### XIII · Fortbewegung
 
+Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Im Alltag.** Vom Mönchsufer bis zum Versorgungszentrum am Aubry-Ring sind es rund 4,0 km quer durch die Stadt (auf dem Stadtplan gemessen). Er fährt sie mit dem Volvo, morgens kurz nach sieben, wenn die Straßen noch leer sind, in wenigen Minuten. In die Dörfer kommt er mit der Rollenden Praxis, die er und Dr. Côté abwechselnd fahren. Abends in der Stadt, zum Stadion, in die Arena oder zum Eannaplatz, nimmt er die Straßenbahn, damit er danach nicht mehr fahren muss.
 
 **Auf Strecke.** An Rennwochenenden fährt er mit dem Reisemobil an den Ring und bleibt dort. Zu Festivals und auf Touren über die Pässe geht es ebenfalls mit dem Reisemobil. Für alles, was schnell gehen muss, oder wenn er Leute mitnimmt, ist es der Volvo.

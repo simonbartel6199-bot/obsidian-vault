@@ -221,6 +221,8 @@
 
 ### XIII · Fortbewegung
 
+Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Im Alltag.** Morgens um kurz vor fünf fährt sie mit dem Enyaq von Glenhaven in die Stadt, rund 5,4 km, zehn Minuten auf leeren Straßen. Am Litumaraplatz lädt sie aus, was sie von zu Hause mitbringt, und stellt den Wagen dann auf ihren Stellplatz vor dem Nordtor; in der Neustadt geht sie zu Fuß. Nach späten Schichten fährt sie Mira heim nach Klosterbrunn, montags ins Kanalviertel zum Vater und danach zu Svea ans Café de la Gare.
 
 **Auf Strecke.** Mit dem Camper geht es auf die Sonntagstouren und in den Betriebsferien weit weg. Zu den Rennwochenenden fährt sie den Citroën selbst ins Fahrerlager, laut Karte rund 5,4 km von ihrem Haus; Mira kommt im Enyaq nach.

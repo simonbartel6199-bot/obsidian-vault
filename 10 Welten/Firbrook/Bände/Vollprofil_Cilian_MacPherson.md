@@ -173,6 +173,8 @@
 
 ### XIII · Fortbewegung
 
+Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Auf dem Hof.** Zu Fuß und auf dem Traktor; über die Weiden geht es querfeldein.
 
 **In die Stadt.** Mit der G-Klasse über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. Auf dem Weg läuft Metal.

@@ -36,7 +36,7 @@
 
 **Vorgarten.** Rund 4 m zwischen Straße und Hauswand, zur Straße hin von einer **niedrigen, streng geschnittenen Buchshecke** abgegrenzt. Ein gerader Weg aus hellen Kalksteinplatten führt von einer Lücke in der Hecke zur Haustür unter dem kleinen Vordach; links und rechts davon die ersten Rosen der Besitzerin.
 
-**Stellplatz.** Östlich neben dem Haus ein gepflasterter **Stellplatz**, rund 3 × 6 m, zwischen Hauswand und der Grenze zur Nr. 12. Der **Peugeot E-3008** steht längs am Ostgiebel, an dem vorn die **Wallbox** hängt; die Besitzerin hat sie 2023 erlaubt. Vom Stellplatz führt ein schmaler Weg am Giebel entlang in den Garten.
+**Stellplatz.** Östlich neben dem Haus ein gepflasterter **Stellplatz**, rund 3 × 6 m, zwischen Hauswand und der Grenze zur Nr. 12. Der **Peugeot E-3008** steht längs am Ostgiebel, an dem vorn die **Wallbox** hängt; die Besitzerin hat sie 2023 erlaubt; der Wagen im Einzelnen steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]. Vom Stellplatz führt ein schmaler Weg am Giebel entlang in den Garten.
 
 **Nebengebäude.** Rund 12 m hinter dem Haus, etwas nach Westen gerückt, das **Nebenhaus**, rund 5 × 4 m, im selben Rosa wie das Haus. Darin Laufschuhe, Fahrrad, die Winterreifen, die Kiste mit allem, was vom Rennwochenende übrig bleibt, und an der Rückwand die **Gartengeräte der Besitzerin** für die Rosen.
 

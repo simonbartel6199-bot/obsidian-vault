@@ -10,7 +10,7 @@
 
 **Es enthält:** die Fahrzeuge des MacPherson-Hofs, je Fahrzeug mit Technik, Maßen, Massen und Stellplatz, und die Anhänger und Geräte des Hofs.
 
-**Es regelt nicht:** die Hofstelle, die Hallen und Stellplätze ([[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]], Kapitel 6 und 7), den Betrieb mit Tieren, Flächen und Erzeugnissen ([[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe|Themenband Land-, Alm- und Forstwirtschaft, Kapitel 3]]) und die privaten Autos der Familie; Rhiannons Peugeot 208 steht im [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]].
+**Es regelt nicht:** die Hofstelle, die Hallen und Stellplätze ([[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]], Kapitel 6 und 7), den Betrieb mit Tieren, Flächen und Erzeugnissen ([[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe|Themenband Land-, Alm- und Forstwirtschaft, Kapitel 3]]) und die privaten Autos der Familie; Rhiannons Peugeot 208 und Cilians Triumph Bonneville stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
 
 **Stellplätze:** Maschinenhalle mit vier Toren von 5 m Breite und 4,2 m Höhe, Tor 1 im Westen, Gerätehalle mit neun offenen Feldern von gut 6 m Breite und 10,3 m Tiefe, Unterstand für das Marktmobil (4 × 10 m) und Carport (12 × 6 m, vier Stellplätze); Lage und Maße im Hausbuch, Kapitel 6.
 

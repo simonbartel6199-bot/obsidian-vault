@@ -48,6 +48,8 @@ Im Westen grenzt es an Nr. 56, im Osten an Nr. 52, im Norden an die Gärten am F
 - für den **Toyota Yaris** von Esme, 2,8 × 5,0 m, westlich neben dem Volvo;
 - für das **Reisemobil**, 3,5 × 8,5 m, für den Dethleffs Globebus mit seinen 6,85 m.
 
+Was sie im Einzelnen sind, steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
+
 **Rückwärtiger Bereich.** Hinter dem Haus steht der **Anbau** mit dem Esszimmer, und westlich daneben, parallel zu ihm, liegt die **Terrasse**. Dahinter Rasen bis zum Schuppen, im Nordwesten der **Feuerplatz** und der **Walnussbaum**, an der Westgrenze das **Staudenbeet**. Von der Terrasse führen Trittplatten zum Schuppen und ein Plattenweg zum Kiesplatz.
 
 **Besonderheiten.**
