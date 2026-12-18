@@ -242,7 +242,7 @@ def bericht(daten):
         z.append('')
 
     # 13 Altbefunde
-    alt = [b for b in g if not b.get('neu') and b['status'] in (OFFEN, NEU, VERDACHT, INFO_LUECHE)]
+    alt = [b for b in g if not b.get('neu') and b['status'] in (OFFEN, NEU, VERDACHT, INFO_LUECKE)]
     liste('Offene Altbefunde', 13, alt,
           'Seit früheren Läufen offen. Die vollständige Liste steht im Register.', grenze=20)
 
