@@ -51,7 +51,7 @@ Aufgewachsen ist Gérald in der Unterstadt als Sohn eines Kesselschmieds. Vom Va
 
 ### VI · Rolle im Gefüge
 
-Gérald ist die Verbindung der Familie zu ihrem Handwerk. Simon sieht ihn fast jeden Mittag, Esme jeden Samstag mit den Blumen; Damien ruft ihn an, wenn auf einer Baustelle ein altes Rohrnetz keinen Sinn ergibt. Im Heim meldet er Pascale Robichaud jeden Heizkörper, der nicht warm wird. Man begegnet ihm im Haus am Eannaplatz, auf der Bank davor und in Erinnerungen am Mönchsufer, wo er mit Simon den Schuppen gedämmt hat. Er weiß, wie fast jedes ältere Haus im Tal beheizt ist, wo die Rohre laufen und welcher Keller einmal einen Öltank hatte; Damien und Simon fragen ihn danach. Fehlt er, merkt es zuerst die Heizung im Heim und dann Simons Mittagspause. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
+Gérald ist die Verbindung der Familie zu ihrem Handwerk. Simon sieht ihn fast jeden Mittag, Esme jeden Samstag mit den Blumen; Damien ruft ihn an, wenn auf einer Baustelle ein altes Rohrnetz keinen Sinn ergibt. Im Heim meldet er Pascale Robichaud jeden Heizkörper, der nicht warm wird. Man begegnet ihm im Haus am Eannaplatz, auf der Bank am Eannaplatz und in Erinnerungen am Mönchsufer, wo er mit Simon den Schuppen gedämmt hat. Er weiß, wie fast jedes ältere Haus im Tal beheizt ist, wo die Rohre laufen und welcher Keller einmal einen Öltank hatte; Damien und Simon fragen ihn danach. Fehlt er, merkt es zuerst die Heizung im Heim und dann Simons Mittagspause. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
@@ -117,7 +117,7 @@ Isabel ist der Grund, warum die Familie Handball schaut und die 87 trägt. Mit S
 
 **Haus und Besitz.** 1975 kauften sie das Haus am Mönchsufer 54, ein Jahr später zog der Betrieb in den Schuppen dahinter. Isabel legte den Garten an, Gérald die Heizung. Im Frühjahr 2024 wurden ihnen die steile Treppe und der Garten zu viel; sie zogen ins Haus am Eannaplatz, nah bei Damien und Monique, und überschrieben das Haus Simon ([[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]]). Das Meisterfoto von 1989 blieb in der Diele, so wollten sie es.
 
-**Als Paar.** Man trifft sie nachmittags zusammen auf der Bank am Eannaplatz, sie mit dem Blick auf die Tür des Heims, er mit dem Blick auf die Heizungsrohre am Nachbarhaus. Gemeinsam sind sie die Adresse, an der die Familie zusammenläuft: Simon mittags, Esme samstags, Damien mit Fragen zu alten Rohrnetzen.
+**Als Paar.** Man trifft sie nachmittags zusammen auf der Bank am Eannaplatz, sie mit dem Blick auf die Kinder, die über den Platz laufen, er mit dem Blick auf die Heizungsrohre am Nachbarhaus. Gemeinsam sind sie die Adresse, an der die Familie zusammenläuft: Simon mittags, Esme samstags, Damien mit Fragen zu alten Rohrnetzen.
 
 **Was sie gemeinsam tun.** Seit über fünfzig Jahren streiten sie über das Thermostat: Isabel dreht es auf, Gérald eine halbe Stufe zurück, sobald sie aus dem Zimmer ist. Abends lösen sie zusammen das Kreuzworträtsel aus der Zeitung, sie liest vor, er rät die Wörter aus dem Handwerk.
 
