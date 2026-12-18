@@ -154,7 +154,7 @@
 
 **Netzwerke.**
 - **Café-Konto:** öffentlich, Justine macht es selbst. Es gibt Reels vom Backen mit Händen im Teig und Blechen, die aus dem Ofen kommen, und Fotos vom Gebäck in der Vitrine. Dazwischen stehen die Bilder, die sie mit der Leica im Café aufnimmt: Licht auf den Tischen, Gäste von hinten, Dampf über einer Tasse, die Linden vor dem Fenster. Mira filmt manchmal, wenn Justine beide Hände im Teig hat.
-- **Privates Konto:** Das Konto ist geschlossen, aber dort ist sie genauso wie im Café, nur noch verträumter. Man sieht Sonnenuntergänge von der Veranda, Crème Brûlée im Fenster, den Camper am Bergsee, Blumen und Kerzen. Dazu schreibt sie kleine Sätze, mit Herz und ohne Ironie.
+- **Privates Konto:** Das Konto ist geschlossen, aber dort ist sie genauso wie im Café, nur noch verträumter. Man sieht Sonnenuntergänge von der Veranda, Crème Brûlée im Fenster, den Camper am Kranichsee, Blumen und Kerzen. Dazu schreibt sie kleine Sätze, mit Herz und ohne Ironie.
 
 **Was sie nicht zeigt.** Gesichter von Menschen, die sie nicht gefragt hat, und Büroarbeit. Die Abrechnung macht sie montags früh, und die findet sie selbst zu langweilig für ein Foto.
 
@@ -168,7 +168,7 @@
 
 ### X · Lieblingsorte und Hobbys
 
-**Unterwegs mit dem Camper.** Jeden zweiten Sonntag fährt sie los, sobald um sechs der Schlüssel umgedreht ist; an den anderen probiert sie in der Küche Rezepte aus. Die Fahrt geht an einen See hinter den Bergen, auf einen Parkplatz am Pass oder einfach an den Kranichsee. Sie kocht auf dem Zweiflammer, schläft mit offener Schiebetür, solange es geht, und ist Montagmittag zurück, rechtzeitig zum Essen beim Vater; die Abrechnung wartet in diesen Wochen bis Dienstagabend. Richtig weg kommt sie einmal im Jahr: Nach Dreikönig hat das Café zwei Wochen Betriebsferien, und dann fährt sie so weit, wie die zwei Wochen reichen. Von jeder Reise bringt sie ein Rezept mit, das im Frühjahr in der Vitrine steht.
+**Unterwegs mit dem Camper.** Jeden zweiten Sonntag fährt sie los, sobald um sechs der Schlüssel umgedreht ist; an den anderen probiert sie in der Küche Rezepte aus. Die Fahrt geht an einen See hinter den Bergen oder an einen ihrer beiden Stammplätze: ans Ufer des Kranichsees, dort, wo die Firwater aus dem See fließt, oder hinauf auf den Pilgrims Pass, auf den Vorplatz des Pilgerhauses, mit dem Blick zurück über Glenhaven ins Tal. Sie kocht auf dem Zweiflammer, schläft mit offener Schiebetür, solange es geht, und ist Montagmittag zurück, rechtzeitig zum Essen beim Vater; die Abrechnung wartet in diesen Wochen bis Dienstagabend. Richtig weg kommt sie einmal im Jahr: Nach Dreikönig hat das Café zwei Wochen Betriebsferien, und dann fährt sie so weit, wie die zwei Wochen reichen. Von jeder Reise bringt sie ein Rezept mit, das im Frühjahr in der Vitrine steht.
 
 **Fotografie.** Die Leica ist immer dabei. Sie fotografiert Menschen, Hände, Licht und Augenblicke, im Café, im Fahrerlager und unterwegs. Die besten Bilder lässt sie drucken und hängt sie im Café auf, jeden Monat andere. Stammgäste suchen sich darauf, und wer sich findet, darf das Bild am Monatsende mitnehmen.
 
