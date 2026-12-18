@@ -1,24 +1,24 @@
 {
   "schema": 1,
-  "source_commit": "6c032079400dc4ba386c3c4f77a661cbd70c5d13",
-  "previous_technical_commit": null,
-  "created_at": "2026-12-17T03:33:17.542013+00:00",
+  "source_commit": "e403631e5b39c8dcb48c4a0411aade155c1d71cf",
+  "previous_technical_commit": "6c032079400dc4ba386c3c4f77a661cbd70c5d13",
+  "created_at": "2026-12-18T03:38:39.426410+00:00",
   "status": "implemented_rules_completed",
   "inventory": {
-    "tracked": 2370,
-    "selected": 95,
-    "read": 95,
-    "excluded": 2275
+    "tracked": 2397,
+    "selected": 102,
+    "read": 102,
+    "excluded": 2295
   },
   "input_hashes": {
-    "10 Welten/Firbrook/Bände/Ausnahmenregister.md": "f212a47b000c505edb80b82580a289ab49f30eab62c2142b5f5b4f724e4840a0",
+    "10 Welten/Firbrook/Bände/Ausnahmenregister.md": "95ea609d6d0237b4acb6b70d976ed0c0f80ab6056a0642bb28d6f91fdc0acfd0",
     "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md": "344191e07f07b9f3d2a665ce9029ef6746296e946396f34e0021c2dfb54cb20c",
     "10 Welten/Firbrook/Bände/Bauwerksbuch_Kathedrale.md": "1351be609500859e3548f16b7b9ef0227d752e9a429f93c50dae5db1f02d45fd",
     "10 Welten/Firbrook/Bände/Bauwerksbuch_Kloster.md": "e197374e2c27741dd12afb9537e6935a7cb4d785e2e8880071dd93050ac7b47f",
     "10 Welten/Firbrook/Bände/Bauwerksbuch_Rennstrecke.md": "54c88739a7e3fefb86ba6c3e33d023246f07fca6d082868cc2f18adf64dc430a",
     "10 Welten/Firbrook/Bände/Buch_der_Menschen_Doerfer.md": "7f4cbb382bdfa8203aa70f0f41d97f37fff8be2fa3c1cfcb8f6c2475f3508c46",
-    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md": "cb242e2b8e400574445424fb74480e5dab5b7a9e3d64898909e1c60e788d3ddf",
-    "10 Welten/Firbrook/Bände/Buch_der_kleinen_Vereine.md": "7e5d9b305226ad8d7e3b07d617d35e523c6b6a5926fbde184122b86f0a8cac73",
+    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md": "a7c5ee56c4ba2050285dcdd08d1767d4937f4a5523e837c1d674a1380d20859e",
+    "10 Welten/Firbrook/Bände/Buch_der_kleinen_Vereine.md": "35fb47e4b3ba244e7d61b0f221989daafe14e90589294436565576fb05ce5deb",
     "10 Welten/Firbrook/Bände/Dienstgebaeudebuch_Feuerwache.md": "689a661c13f9960d887ddb43c8a7485fc94f9d3455e005bdbe5004ce3aab85b1",
     "10 Welten/Firbrook/Bände/Fachleitfaden_Feuerwehr_Firbrook.md": "0868da6cae3b346d7f4ff42d494654c54689c3a9d94e5357388deb630ab4ddfd",
     "10 Welten/Firbrook/Bände/Fuhrparkdokument_Feuerwehr.md": "29601bc4e5032ac53b72f336f32df0c61d9403349aa911b81409f68f6441698b",
@@ -28,9 +28,15 @@
     "10 Welten/Firbrook/Bände/Gebaeudefuehrer.md": "865d64d047dff406cad9f6c2e2fda63f6326ef3158bb84359f1d5ec243dd0d91",
     "10 Welten/Firbrook/Bände/Geschichtsbuch.md": "d3afc5845085fda71cf0123fda78e6d3607055137735be654e16bab82ec83743",
     "10 Welten/Firbrook/Bände/Gesellschaftsstruktur.md": "b308405e6283104522f7d470978d8787aa7a2514168a0fb0a87660e573c299c8",
-    "10 Welten/Firbrook/Bände/Hausbuch_MacPherson_Hof.md": "0a3fc07c3dfdfce4c9461eb0a8cb0fbacf16bcca5e91f379f70bd2a25a2867df",
+    "10 Welten/Firbrook/Bände/Hausbuch_Blandovikastrasse_3.md": "1c9b3aca9ed8b146942fbbcf21c00c6e4ee2e6429213b704c62aa6314c261dd7",
+    "10 Welten/Firbrook/Bände/Hausbuch_Blandovikastrasse_4.md": "01db78789cef6330474ef7bc4c9d5b751920636744c828c5b013d9187484980b",
+    "10 Welten/Firbrook/Bände/Hausbuch_Groppenstrasse_14.md": "0f3e71743c2816e74aa3ebacc7bc12832d1c1e716b24f65ea0bf661a6a419073",
+    "10 Welten/Firbrook/Bände/Hausbuch_MacPherson_Hof.md": "56654e16a115bb73fd80afee696345f1b935db83d38b5e2c2f211d1b5b12b39a",
+    "10 Welten/Firbrook/Bände/Hausbuch_Moenchsufer_54.md": "fac0c74171952ca026e19b1d040ace55ed0e6e66ce7ffd15b799d7c851fd23f0",
+    "10 Welten/Firbrook/Bände/Kurzprofile_Familie_Bartel.md": "c4eb256c31ba79ae34968c22e825fbdc6f943cc279826cc5493f23ccd85cadd0",
+    "10 Welten/Firbrook/Bände/Kurzprofile_MacPherson_Hof.md": "058997797bebde739dc000645d14c2a83ab28e3286f2566edbc9666d0a935fd5",
     "10 Welten/Firbrook/Bände/Ligenband.md": "cdc098434bc75176e014512ca1ec41eb97abf808005bc17eec176916983a4f45",
-    "10 Welten/Firbrook/Bände/Namensregister_neutral.md": "a81ac61f4ee74aa6b0e896abe13ce522ff649a2865b27b966d4beb41c37154bb",
+    "10 Welten/Firbrook/Bände/Namensregister_neutral.md": "c4026cf030c5393ab382c70f6d64f1a21cefab69616cf30c2de80a377d7e6688",
     "10 Welten/Firbrook/Bände/Oeffentliches_Netz.md": "85a6e9884f0688c199519453c0c01d688e2f96435971decf4d8d0304dab2dda9",
     "10 Welten/Firbrook/Bände/Oertliches_Netz_Candlewick.md": "13454c5143f8db35238e5fea852849bdc9e02e4695e8b71a4d88d9c4e4554057",
     "10 Welten/Firbrook/Bände/Oertliches_Netz_Fischerwiek.md": "2e9ecf9b4bda1532e73506fd41c92408015e6b5b815c81fae93482ecb8819cea",
@@ -50,7 +56,7 @@
     "10 Welten/Firbrook/Bände/Organisationsband_Stadtverwaltung.md": "240c2aaf67c65d6bd430cf0923720c258c14868f87a7129c8eb43b670ecdd640",
     "10 Welten/Firbrook/Bände/Organisationsband_Stadtwerke.md": "12ea9fd59b26a20e5f923fa5e1616984e499ce4d70efd8d7aafdbf3f29bdf26a",
     "10 Welten/Firbrook/Bände/Ortsband_Candlewick.md": "72ea61521a2f81361f6097e1cb181bfd0b30a68c420701dde326b523b6a3cce1",
-    "10 Welten/Firbrook/Bände/Ortsband_Glenhaven.md": "b1d919a1a30dd792b57ee1911e23fbd0e13248e94d9fcadf9972f6291f417cb7",
+    "10 Welten/Firbrook/Bände/Ortsband_Glenhaven.md": "e84efd137cee2fa3e38fd8d087666c69db4db296c2877374938ca07fc6620e36",
     "10 Welten/Firbrook/Bände/Ortsband_Neelville.md": "822185c051f21ee1462741c5f3c2c16b68dcb703c931bb00acf05588c9911480",
     "10 Welten/Firbrook/Bände/Ortsnamenregister.md": "13939ce631a7d06f71e6c8a0069c024c4905a93334197d66da4631af6c2551f4",
     "10 Welten/Firbrook/Bände/Personenband_Feuerwehr.md": "2183e884159ce1cb4a56de4870d3538e58a9bb0a6fc2f6e3f4636cc2f11782f0",
@@ -59,7 +65,7 @@
     "10 Welten/Firbrook/Bände/Spielplaene.md": "cab395d70770f7e690e2e7c0bd995716fa718ff773373092cc088c901c6438c3",
     "10 Welten/Firbrook/Bände/Stadtbuch.md": "f9815a3760d786aafe23958b35677890b15303ded1b5ab7e114ae4e39c5fedf9",
     "10 Welten/Firbrook/Bände/Starterfelder.md": "c5ac7fb06dda63b0d7806e58e31e4016d27bc45321cc689b134fedf98cf0afa0",
-    "10 Welten/Firbrook/Bände/Terminregister.md": "fce0da5086bb03744483c57e88ae4f3d078f513c01c9ed54655a69e3fb8b4b18",
+    "10 Welten/Firbrook/Bände/Terminregister.md": "1af34e2374cac14f8880f29fa806d516d5d67c120b6a7b195e767db2a379a262",
     "10 Welten/Firbrook/Bände/Themenband_Behoerden.md": "7d19f99e7936edad19a1b04c03de44e72b69f5b7b03f02040b792ab9471c7845",
     "10 Welten/Firbrook/Bände/Themenband_Bildung.md": "41c1b44fe79804bb6cf595fb76d8691f3c24ea02d723b5dff7fa7d54b6d02a22",
     "10 Welten/Firbrook/Bände/Themenband_Gesundheitsversorgung.md": "a65fcc9a890973b239788000821c608aff784795088fd0193d0280cc53dcd68e",
@@ -72,24 +78,25 @@
     "10 Welten/Firbrook/Bände/Themenband_Sehenswuerdigkeiten_und_Tourismus.md": "93e9059a009e61c3292449085a2c28126286db832895d1400e1fc610c8c156d3",
     "10 Welten/Firbrook/Bände/Themenband_Vereine_und_Sport.md": "f9a655b85624058523ea8d39a8e435143ff89f5b3febe65b185f2a00653d91fb",
     "10 Welten/Firbrook/Bände/Themenband_Weihnachten_und_Advent.md": "e197d3e57ad29ff0b990e20307ec9a00562726b4864cbf72c37a5c01bd852e3e",
-    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md": "f498546fdb09607b64dffe62bd99cb7c0ef202ac59c60d2571be78ec18300fc2",
+    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md": "497676d943c9e32cf60be1d1ad1a18e9ca6cd8843c08a34a62ab5a7f49b4571b",
     "10 Welten/Firbrook/Bände/Vereinsbuch_Eishockey.md": "07d61c88130cfb28c9f4534193a6c6136d941a9a8153d3424b75bb307a4b639c",
     "10 Welten/Firbrook/Bände/Vereinsbuch_Fussball.md": "29089a6a6be9b6d9117d9381b739490c048ebbc0a3ae6de1e73b8054cbda3355",
-    "10 Welten/Firbrook/Bände/Vereinsbuch_Handball.md": "f444a0583c86fd5d946c9f1f545a50d8b923d5363f7d516545753d250898f4f3",
+    "10 Welten/Firbrook/Bände/Vereinsbuch_Handball.md": "dfc352e44c348392c76689d6fa2bb93ca6f24812777d46f3c3ce4e5faf36034c",
     "10 Welten/Firbrook/Bände/Vereinsbuch_Motorsport.md": "c65ad115002ab19ba65a834663b83698845d2797afa76a2226bab6575ba46254",
-    "10 Welten/Firbrook/Bände/Viertelband_Altstadt.md": "5d1777a9895a2130345eacdb96fedbbce7caf38f399e7ca378d20bca5a5bbc9f",
+    "10 Welten/Firbrook/Bände/Viertelband_Altstadt.md": "67a1bf6b3eb103f39e0c389c8f31a9225e814fc9b6b3eb17b1d9d096b03b19d6",
     "10 Welten/Firbrook/Bände/Viertelband_Gartenfeld.md": "71fe637b0c71f869fa5b716384b26cbffecac261e38098809cce75dab0a3db63",
     "10 Welten/Firbrook/Bände/Viertelband_Nord.md": "12d8c4eff3146b5bf191a8909bf8798928bfc3e25f8f2a7419eea116517f6067",
-    "10 Welten/Firbrook/Bände/Viertelband_Nordwest.md": "3ebd1cd9d5576890589d6ee4926b01b8071c1eadb004a2db3549842b0fa4e92c",
+    "10 Welten/Firbrook/Bände/Viertelband_Nordwest.md": "4904dc9606203079dcfcc4e6276c17119fb4927b160209b72fab7c4a306a988e",
     "10 Welten/Firbrook/Bände/Viertelband_Ost.md": "81757acca5f077955650f5cf21200e68ecbd31f2a91125a039a61bd2aafda9ce",
-    "10 Welten/Firbrook/Bände/Viertelband_West.md": "d77eaaa9509d8c967e61d33b6185ad8e7fe683ceb97e5447700a400ed2461045",
-    "10 Welten/Firbrook/Bände/Vollprofil_Cilian_MacPherson.md": "11bed1584c1a4fdd7af3c5e5eb8aeb914d17ce7cb372731083a4e1ba347795d3",
-    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md": "c978be04376b3d2571d60f706aca0f6183708c84bdc9daa079981eaa1cacbff4",
-    "10 Welten/Firbrook/Bände/Vollprofil_Justine_Charbonneau.md": "04e507ec92563ab7282e1d617bcb6f315ef3a4f05574da732b14a5a056dd4e13",
-    "10 Welten/Firbrook/Bände/Vollprofil_Maelle_Thibodeau.md": "9e38ef03ae112c57c7e4b44f05ea71a37b0ae774965fc1214d6825d80a316fee",
-    "10 Welten/Firbrook/Bände/Vollprofil_Rhiannon_MacPherson.md": "39b11d91eccfbf8c414239294d63a10e3b8e3c42bc668b4ed7332288a2727bc5",
-    "10 Welten/Firbrook/Bände/Vollprofil_Simon_Bartel.md": "2fc8964a5eee541d7159a0c710013a89394c8c022e2472e52b56931bcc37feb2",
-    "10 Welten/Firbrook/Bände/Vollprofil_Tristan_Gallant.md": "3ed3b0581ca3e600854e05aa4890759bebc389cfc8d524e3924f0932d302acbf",
+    "10 Welten/Firbrook/Bände/Viertelband_West.md": "5a7f8c33709a9769c8501d52b97d168c44ee55a903224cc1bccc7aaf3447f5a6",
+    "10 Welten/Firbrook/Bände/Vollprofil_Cilian_MacPherson.md": "69520aec5597d18860d805ebaaafe53251b42a2019d7c52325e85a4886372813",
+    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md": "6d3df1a79f8f1f6ab52bab8158a11ba68affcc9c9639c59a1ad9fbdcb1e43677",
+    "10 Welten/Firbrook/Bände/Vollprofil_Justine_Charbonneau.md": "d865b136a925152584d0b52a909fb14d4464ed986d42429819c80069ebb5e044",
+    "10 Welten/Firbrook/Bände/Vollprofil_Maelle_Thibodeau.md": "5ba40bd18b36121bb958599b3599506c3197e234b79c88e12ac5405398d00e59",
+    "10 Welten/Firbrook/Bände/Vollprofil_Rhiannon_MacPherson.md": "31d12008edb01830e402334e0e7641da81507d861e06f47509079babbd573583",
+    "10 Welten/Firbrook/Bände/Vollprofil_Simon_Bartel.md": "6c8df9e50efd5e0419d5cd106b0ce9eeafa4e43652f912f3f869789da5f3484b",
+    "10 Welten/Firbrook/Bände/Vollprofil_Tristan_Gallant.md": "29753634a455e4bcc4de3930aa9b1e0df65ff5f63a3a057483063066cbdb7f4e",
+    "10 Welten/Firbrook/Bände/Wohnungsbuch_Zunftgasse_14.md": "5fb7d3a593c09f30a581d5a8bbfe734772d6418aa605dfca4246ee7d81c0453b",
     "10 Welten/Firbrook/Bände/Zahlenregister.md": "1f11b22a7337cf64df4d33b5fd28c5d041af7aeeeadfdf11fa2e917c6af32fb3",
     "10 Welten/Firbrook/Erzählgrundlagen/Dialogregeln_Firbrook.md": "577ed2e26d90b4c01980bb6996e1aefa5bfeaaa022410389f3a779c95ee2c045",
     "10 Welten/Firbrook/Erzählgrundlagen/Nachrichtenprotokoll_Firbrook.md": "93f70d66dc8ce74d73515e9e0d1c0916d9fe8e43c8a37b78a6909137528bdef8",
@@ -100,14 +107,135 @@
     "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md": "6a6b0484abaca8c4ffd64946a508f73c68af5530a2edda06992bda83ba490663",
     "10 Welten/Firbrook/Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md": "e99b5621e5763489d4e2c21e87223ab5d849852af3fa442483a5463bdfb68982",
     "10 Welten/Firbrook/Erzählgrundlagen/Regeln_Storytelling_Firbrook.md": "7f213fa5534958bbc250783411c4e8bb423e47f2995e50dd79d838019efbed60",
-    "10 Welten/Firbrook/Erzählgrundlagen/Terminkalender.md": "d1a81f141306d22b0f5c75e193b26ea4c5e74a142e1b09297a43fee96080c221",
+    "10 Welten/Firbrook/Erzählgrundlagen/Terminkalender.md": "6970fb6c10d5eccd4338181766b67b72e8a3c0ae0375faa98f1adb8fb4626fc9",
     "10 Welten/Firbrook/Erzählgrundlagen/Vollprofile.md": "605ceee585c201a215bd36cdad2132b6a74fb84d0aa405be72299f9a8a3e9a7d",
     "10 Welten/Firbrook/Werkzeuge/ChatGPT/persoenliche_terminkalender.py": "78285a7784ed0a56935c59587e1295b085211de2b224553a93fa5ac5c115c5d5",
     "10 Welten/Firbrook/Werkzeuge/geschichte_notizen.py": "4943f70f228384f2f8779ba327aaec7b7537c97ebdd332554631398caa65f3c0",
-    "10 Welten/Firbrook/Werkzeuge/personen.json": "778006ed4bf190add2b1db0d8f7f7bc97fe3e904eddc454bafb1197ee11df4e3",
-    "10 Welten/Firbrook/Werkzeuge/personen_ids.json": "44689a1975be68a52fd8c44ea1333f76ca808083a99f8e356a0e744ab04ccace"
+    "10 Welten/Firbrook/Werkzeuge/personen.json": "5e60dc75d80d4bb6c90de54913c2d3aca7c11bb09b1545dcedd44df2e30f10e3",
+    "10 Welten/Firbrook/Werkzeuge/personen_ids.json": "4ea41bd35ceeee7fa004d22023f28684ad8b0762e91e86195b28aca3d46e5fcc"
   },
-  "changes": [],
+  "changes": [
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Ausnahmenregister.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Buch_der_Menschen_Firbrook.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Buch_der_kleinen_Vereine.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Hausbuch_Blandovikastrasse_3.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Hausbuch_Blandovikastrasse_4.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Hausbuch_Groppenstrasse_14.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Hausbuch_MacPherson_Hof.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Hausbuch_Moenchsufer_54.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Kurzprofile_Familie_Bartel.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Kurzprofile_MacPherson_Hof.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Namensregister_neutral.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Ortsband_Glenhaven.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Terminregister.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Themenband_Wirtschaft_und_Handel.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vereinsbuch_Handball.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Viertelband_Altstadt.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Viertelband_Nordwest.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Viertelband_West.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Cilian_MacPherson.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Esme_Bartel.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Justine_Charbonneau.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Maelle_Thibodeau.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Rhiannon_MacPherson.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Simon_Bartel.md\"",
+    "M\t\"10 Welten/Firbrook/B\\303\\244nde/Vollprofil_Tristan_Gallant.md\"",
+    "A\t\"10 Welten/Firbrook/B\\303\\244nde/Wohnungsbuch_Zunftgasse_14.md\"",
+    "D\t\"10 Welten/Firbrook/Erz\\303\\244hlen/W\\303\\274rfeltabellen/Neue W\\303\\274rfeltabelle.md\"",
+    "M\t\"10 Welten/Firbrook/Erz\\303\\244hlgrundlagen/Terminkalender.md\"",
+    "M\t10 Welten/Firbrook/Firbrook.md",
+    "M\t10 Welten/Firbrook/Grafiken/Lesefassung_Stadtkalender.md",
+    "M\t10 Welten/Firbrook/Grafiken/Stadtkalender/05_Mai.svg",
+    "M\t10 Welten/Firbrook/Grafiken/Stadtkalender/10_Oktober.svg",
+    "M\t10 Welten/Firbrook/Grafiken/Stadtkalender/12_Dezember.svg",
+    "M\t10 Welten/Firbrook/Grafiken/Stadtkalender/Stadtkalender.html",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_3/Blandovikastrasse_3_Grundrisse.py",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_3/Blandovikastrasse_3_Grundrisse.svg",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_3/Blandovikastrasse_3_Grundrisse_moebliert.svg",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_3/Blandovikastrasse_3_Lageplan.py",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_3/Blandovikastrasse_3_Lageplan.svg",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Grundrisse.py",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Grundrisse.svg",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Grundrisse_moebliert.svg",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Lageplan.py",
+    "A\t10 Welten/Firbrook/Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Lageplan.svg",
+    "A\t10 Welten/Firbrook/Plaene/Groppenstrasse_14/Groppenstrasse_14_Grundrisse.py",
+    "A\t10 Welten/Firbrook/Plaene/Groppenstrasse_14/Groppenstrasse_14_Grundrisse.svg",
+    "A\t10 Welten/Firbrook/Plaene/Groppenstrasse_14/Groppenstrasse_14_Grundrisse_moebliert.svg",
+    "A\t10 Welten/Firbrook/Plaene/Groppenstrasse_14/Groppenstrasse_14_Lageplan.py",
+    "A\t10 Welten/Firbrook/Plaene/Groppenstrasse_14/Groppenstrasse_14_Lageplan.svg",
+    "M\t10 Welten/Firbrook/Plaene/Moenchsufer_54/Moenchsufer_54_Garten.svg",
+    "M\t10 Welten/Firbrook/Plaene/Moenchsufer_54/Moenchsufer_54_Grundrisse.py",
+    "M\t10 Welten/Firbrook/Plaene/Moenchsufer_54/Moenchsufer_54_Grundrisse.svg",
+    "M\t10 Welten/Firbrook/Plaene/Moenchsufer_54/Moenchsufer_54_Grundrisse_moebliert.svg",
+    "M\t10 Welten/Firbrook/Plaene/Moenchsufer_54/Moenchsufer_54_Lageplan.py",
+    "M\t10 Welten/Firbrook/Plaene/Moenchsufer_54/Moenchsufer_54_Lageplan.svg",
+    "M\t10 Welten/Firbrook/Plaene/Stadtplan.svg",
+    "M\t10 Welten/Firbrook/Plaene/Stadtplan_Skript.py",
+    "A\t10 Welten/Firbrook/Plaene/Zunftgasse_14/Zunftgasse_14_Grundriss.py",
+    "A\t10 Welten/Firbrook/Plaene/Zunftgasse_14/Zunftgasse_14_Grundriss.svg",
+    "A\t10 Welten/Firbrook/Plaene/Zunftgasse_14/Zunftgasse_14_Grundriss_moebliert.svg",
+    "M\t10 Welten/Firbrook/Stichworte/Bauwerke/Die Fachwerkgassen (Neustadt).md",
+    "M\t10 Welten/Firbrook/Stichworte/Ereignisse/Das Hochwasser (1927).md",
+    "M\t10 Welten/Firbrook/Stichworte/Ereignisse/Der Lawinenwinter (1999).md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Feste und Br\\303\\244uche/Kurpark-Lauf.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Feste und Br\\303\\244uche/K\\303\\244sepreis.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Feste und Br\\303\\244uche/Mettenschicht.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Feste und Br\\303\\244uche/Rennen auf der Rennstrecke.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Feste und Br\\303\\244uche/Strohsterne am gr\\303\\266\\303\\237ten Bergahorn.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Feste und Br\\303\\244uche/Weihnachtsmarkt der Stadt.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Natur und Landschaft/Firglen.md",
+    "M\t10 Welten/Firbrook/Stichworte/Natur und Landschaft/Miner's Lake.md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Natur und Landschaft/M\\303\\274hlkanal.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Natur und Landschaft/Pilgrims Pass.md",
+    "M\t10 Welten/Firbrook/Stichworte/Natur und Landschaft/Salzpass.md",
+    "M\t10 Welten/Firbrook/Stichworte/Natur und Landschaft/Silverpeaks.md",
+    "M\t10 Welten/Firbrook/Stichworte/Organisationen/Agatha-MacCorquodale-Schulen.md",
+    "M\t10 Welten/Firbrook/Stichworte/Organisationen/Bergwacht.md",
+    "M\t10 Welten/Firbrook/Stichworte/Organisationen/Glenhaven Ring GmbH.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Geschichte/Wilfred Crowther.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Alison MacPherson.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Dale Gallant.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Damien Bartel.md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Personen/Heute/D\\303\\263nal MacPherson.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Esme Bartel.md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Personen/Heute/G\\303\\251rald Bartel.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Hamish Ouellet.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Isabel Bartel.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Jamie Walters.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Justine Charbonneau.md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Personen/Heute/Ma\\303\\253lle Thibodeau.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Monique Bartel.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Nuala MacPherson.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Peadar MacPherson.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Simon Bartel.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Tristan Gallant.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Udo Hagedorn.md",
+    "M\t10 Welten/Firbrook/Stichworte/Personen/Heute/Wiebke Hansen-Feddersen.md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Personen/Heute/\\303\\211l\\303\\251onore Lecomte.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Altwiek (Fischerwiek).md",
+    "M\t10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Bunte Reihe (Fischerwiek).md",
+    "M\t10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Candlewick.md",
+    "M\t10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Cottages (Klosterbrunn).md",
+    "M\t10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Festwiese (Kirchacker).md",
+    "M\t10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hof.md",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Aubry-Ring.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Blandovikastra\\303\\237e.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Bootsweg.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Eannaplatz.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Esunertosplatz.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Hauptplatz.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Litumaraplatz.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/M\\303\\266nchsufer.md\"",
+    "M\t\"10 Welten/Firbrook/Stichworte/Stra\\303\\237en und Pl\\303\\244tze/Zunftgasse.md\"",
+    "M\t10 Welten/Firbrook/Stichworte/Vereine und Ligen/Firbrook HK.md",
+    "A\t\"10 Welten/Firbrook/Werkzeuge/ChatGPT/Pr\\303\\274fberichte/2026-12-17-Komplementaere-Kanonpruefung.md\"",
+    "A\t10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/20261217T033317Z-6c032079400d.json",
+    "A\t10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json",
+    "M\t10 Welten/Firbrook/Werkzeuge/ChatGPT/stand.json",
+    "M\t10 Welten/Firbrook/Werkzeuge/personen.json",
+    "M\t10 Welten/Firbrook/Werkzeuge/personen_ids.json"
+  ],
   "coverage": [
     {
       "rule": "read",
@@ -230,7 +358,49 @@
     },
     {
       "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Blandovikastrasse_3.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Blandovikastrasse_4.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Groppenstrasse_14.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
       "path": "10 Welten/Firbrook/Bände/Hausbuch_MacPherson_Hof.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Moenchsufer_54.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Kurzprofile_Familie_Bartel.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Kurzprofile_MacPherson_Hof.md",
       "status": "passed",
       "checks": 1,
       "reason": null
@@ -658,6 +828,13 @@
     {
       "rule": "read",
       "path": "10 Welten/Firbrook/Bände/Vollprofil_Tristan_Gallant.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "read",
+      "path": "10 Welten/Firbrook/Bände/Wohnungsbuch_Zunftgasse_14.md",
       "status": "passed",
       "checks": 1,
       "reason": null
@@ -820,7 +997,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
       "status": "passed",
-      "checks": 0,
+      "checks": 9,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -895,9 +1072,51 @@
     },
     {
       "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Blandovikastrasse_3.md",
+      "status": "passed",
+      "checks": 4,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Blandovikastrasse_4.md",
+      "status": "passed",
+      "checks": 3,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Groppenstrasse_14.md",
+      "status": "passed",
+      "checks": 3,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Hausbuch_MacPherson_Hof.md",
       "status": "passed",
       "checks": 7,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Hausbuch_Moenchsufer_54.md",
+      "status": "passed",
+      "checks": 3,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Kurzprofile_Familie_Bartel.md",
+      "status": "passed",
+      "checks": 20,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Kurzprofile_MacPherson_Hof.md",
+      "status": "passed",
+      "checks": 35,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1051,7 +1270,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Ortsband_Glenhaven.md",
       "status": "passed",
-      "checks": 0,
+      "checks": 2,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1226,7 +1445,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Vereinsbuch_Handball.md",
       "status": "passed",
-      "checks": 0,
+      "checks": 3,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1240,7 +1459,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Viertelband_Altstadt.md",
       "status": "passed",
-      "checks": 0,
+      "checks": 1,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1261,7 +1480,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Viertelband_Nordwest.md",
       "status": "passed",
-      "checks": 0,
+      "checks": 1,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1275,74 +1494,74 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Viertelband_West.md",
       "status": "passed",
-      "checks": 0,
+      "checks": 1,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Vollprofil_Cilian_MacPherson.md",
-      "status": "passed",
-      "checks": 4,
-      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
-    },
-    {
-      "rule": "world_year_age",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Cilian_MacPherson.md",
-      "status": "passed",
-      "checks": 1,
-      "reason": null
-    },
-    {
-      "rule": "wikilink_target",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
-      "status": "passed",
-      "checks": 6,
-      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
-    },
-    {
-      "rule": "world_year_age",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
-      "status": "passed",
-      "checks": 1,
-      "reason": null
-    },
-    {
-      "rule": "wikilink_target",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Justine_Charbonneau.md",
-      "status": "passed",
-      "checks": 4,
-      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
-    },
-    {
-      "rule": "world_year_age",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Justine_Charbonneau.md",
-      "status": "passed",
-      "checks": 1,
-      "reason": null
-    },
-    {
-      "rule": "wikilink_target",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Maelle_Thibodeau.md",
-      "status": "passed",
-      "checks": 4,
-      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
-    },
-    {
-      "rule": "world_year_age",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Maelle_Thibodeau.md",
-      "status": "passed",
-      "checks": 1,
-      "reason": null
-    },
-    {
-      "rule": "wikilink_target",
-      "path": "10 Welten/Firbrook/Bände/Vollprofil_Rhiannon_MacPherson.md",
       "status": "passed",
       "checks": 5,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
       "rule": "world_year_age",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Cilian_MacPherson.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+      "status": "passed",
+      "checks": 8,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "world_year_age",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Justine_Charbonneau.md",
+      "status": "passed",
+      "checks": 6,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "world_year_age",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Justine_Charbonneau.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Maelle_Thibodeau.md",
+      "status": "passed",
+      "checks": 5,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "world_year_age",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Maelle_Thibodeau.md",
+      "status": "passed",
+      "checks": 1,
+      "reason": null
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Vollprofil_Rhiannon_MacPherson.md",
+      "status": "passed",
+      "checks": 6,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
+    },
+    {
+      "rule": "world_year_age",
       "path": "10 Welten/Firbrook/Bände/Vollprofil_Rhiannon_MacPherson.md",
       "status": "passed",
       "checks": 1,
@@ -1352,7 +1571,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Vollprofil_Simon_Bartel.md",
       "status": "passed",
-      "checks": 3,
+      "checks": 5,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1366,7 +1585,7 @@
       "rule": "wikilink_target",
       "path": "10 Welten/Firbrook/Bände/Vollprofil_Tristan_Gallant.md",
       "status": "passed",
-      "checks": 4,
+      "checks": 6,
       "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
@@ -1375,6 +1594,13 @@
       "status": "passed",
       "checks": 1,
       "reason": null
+    },
+    {
+      "rule": "wikilink_target",
+      "path": "10 Welten/Firbrook/Bände/Wohnungsbuch_Zunftgasse_14.md",
+      "status": "passed",
+      "checks": 6,
+      "reason": "Basename only; aliases and external-world links may yield candidates; anchors not checked."
     },
     {
       "rule": "wikilink_target",
