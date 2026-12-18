@@ -338,7 +338,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.
 
-**Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen. Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals.
+**Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen. Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae|Kurzprofile Freundeskreis Simon und Esme]].
 
 
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Bank und Post an der Herluinstraße, zwei weitere Apotheken, Praxen und die Läden in jedem vierten Haus.*
@@ -514,7 +514,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 **Smilla Ohlsen (17), Schülerin am MacCorquodale-Gymnasium** — war mit neun die Lucia der Grundschule und trägt die Lichterkrone bis heute für die Kleinen zur Probe. Arbeitet samstags im Gasthaus Zum Netz und will Bootsbauerin werden, wenn Ubbo Martensen sie lässt.
 
-**Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek** — wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur. Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf.
+**Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek** — wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur. Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Maïka Robin|Kurzprofile Freundeskreis Simon und Esme]].
 
 
 *Kleine Geschäfte ohne eigene Personen: keine; wer in der Altwiek etwas braucht, geht an die Sveinssonstraße.*
@@ -545,7 +545,7 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Lenny Gerlach (31), Elektriker bei den Stadtwerken** — hängt im Advent mit der Hebebühne die Lichterketten in die Mehlbeeren an der Sveinssonstraße und zu Mittsommer die Lampions an die Maibäume. Wohnt zur Miete im Nebenhaus von Tammo Behrens und bringt ihm dafür jeden Winter die Uhren der Stadtwerke zum Richten.
 
-**Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde** — wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann. Strickt während der Predigt und sagt, so höre er besser zu. Will am Stadtwald eine Waldgruppe gründen.
+**Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde** — wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann. Strickt während der Predigt und sagt, so höre er besser zu. Will am Stadtwald eine Waldgruppe gründen. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cailean Iwanow|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Maëlle Thibodeau (28), Boutique Maëlle** — Vollprofil.
 
@@ -617,7 +617,7 @@ Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Hende
 
 **Fenna Mitchell (15), Schülersprecherin der Realschule** — hat durchgesetzt, dass der Innenhof in den Pausen auch für die Jüngeren offen ist und dass es am Kiosk Strachan wieder Lakritz gibt. Will später in den Rat und weiß schon, mit welchem Antrag sie anfängt.
 
-**Ivi Janssens (23), Physiotherapeutin in Ausbildung** — spielt Rückraum links in der zweiten Mannschaft der Frauen von Firbrook HK, auf der anderen Seite von Esme Bartel (Vollprofil). Tapet in der Kabine den Mitspielerinnen die Finger, weil sie es gerade gelernt hat, und schaut dafür Okke Feddersen jedes Mal über die Schulter. Will die Profimannschaft einmal betreuen, nicht in ihr spielen.
+**Ivi Janssens (23), Physiotherapeutin in Ausbildung** — spielt Rückraum links in der zweiten Mannschaft der Frauen von Firbrook HK, auf der anderen Seite von Esme Bartel (Vollprofil). Tapet in der Kabine den Mitspielerinnen die Finger, weil sie es gerade gelernt hat, und schaut dafür Okke Feddersen jedes Mal über die Schulter. Will die Profimannschaft einmal betreuen, nicht in ihr spielen. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Ivi Janssens|Kurzprofile Freundeskreis Simon und Esme]].
 
 
 *Kleine Geschäfte ohne eigene Personen: keine; die Schulen, die Dreifeldhalle und das Jugendzentrum.*
@@ -912,7 +912,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Julian Farley (31), Assistenzarzt in der Inneren** — kam vor zwei Jahren für ein halbes Jahr ins Tal und ist geblieben, weil er im ersten Winter mit der Luftrettung auf dem Salzpass war. Joggt nach dem Dienst am Mönchsufer und kennt jede der sechs Brücken am Klang.
 
-**Kira Pendleton (29), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Kira Pendleton (29), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Simon Bartel (27), Notfallsanitäter** — Vollprofil.
 
@@ -1020,7 +1020,7 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 **Robyn Dawes (30), Leichtathletiktrainerin** — trainiert nachmittags die Jugend im Stadion und richtet den Kurpark-Lauf mit aus. Hat Harris Oldroyd erklärt, dass man über den Bannasteig nicht rennt, sondern geht, und ist dann selbst gerannt.
 
-**Stella Julien (26), Skilehrerin und Bergretterin** — unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache. Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht.
+**Stella Julien (26), Skilehrerin und Bergretterin** — unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache. Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Stella Julien|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Reuben Barker (19), Lehrling in der Friedhofsgärtnerei** — lernt bei Neil Radcliffe, gießt im Sommer die Gräber und im Winter nichts, und fährt die Gestecke im Advent mit dem Lastenrad über den Friedhof. Hört bei der Arbeit Musik, aber nur, wenn keine Beerdigung ist.
 

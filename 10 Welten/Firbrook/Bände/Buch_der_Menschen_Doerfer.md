@@ -336,7 +336,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
 
-**Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport).
+**Cariad Leone (22), Physiotherapeutin in der Kuranlage** — fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport). Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Bénédicte Rostami (58), Restauratorin für Gemälde** — fährt beim historischen Rennen einen Porsche 911 Carrera RSR 2.8, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport).
 

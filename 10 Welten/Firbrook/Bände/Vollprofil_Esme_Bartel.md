@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Esme Bartel (FB-P-01536) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]), die Freundinnen und Freunde im Einzelnen ([[Kurzprofile_Freundeskreis_Simon_Esme|Kurzprofile Freundeskreis Simon und Esme]]) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
