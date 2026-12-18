@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1563,
+ "naechste": 1564,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15646,6 +15646,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Restauratorin"
+  },
+  {
+   "id": "FB-P-01563",
+   "seit": "2026-12-18",
+   "name": "Cole Bobby",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Cole Bobby.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrzeugingenieur; Main Street; Renningenieur #87; Renningenieur der Startnummer 87"
   }
  ],
  "weltjahr": 2026,

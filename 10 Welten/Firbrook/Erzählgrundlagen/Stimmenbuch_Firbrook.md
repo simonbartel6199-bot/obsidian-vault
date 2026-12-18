@@ -27,7 +27,7 @@
 |---|---|
 | **Sprachmuster** | Ruhig, eher leise, kurze Sätze. Lieber Fragen als Behauptungen. Die Pointe kommt am Ende und trocken, ohne Lachen. Im engen Kreis schneller, alberner und voller Wortspiele; unter Fremden sparsam. Unter Druck noch kürzer: klare Ansagen ohne Lautstärke, dazwischen ein einziger trockener Satz. Hochdeutsch, ohne Dialekt. |
 | **Referenzsatz** | „Ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch |
-| **Beispielsätze** | (Patient am Boden) „Was machen Sie denn da?“ · (Trupp legt den Verteiler falsch) „Sicher, dass der da hingehört?“ · (Kollegin: „Das ist ja voll heiß!“, über den Kaffee) „Ach was. Ich dachte, die Maschine macht Eiskaffee.“ · (am Funk im Rennwagen, Dreher hinter ihm) „Hinten wird's gerade bunt. Ich fahr weiter.“ · (Esme fragt, ob er beim Umzug hilft) „Klar. Ich bring den Kaffee und die Kommentare.“ |
+| **Beispielsätze** | (Patient am Boden) „Was machen Sie denn da?“ · (Trupp legt den Verteiler falsch) „Sicher, dass der da hingehört?“ · (Kollegin: „Das ist ja voll heiß!“, über den Kaffee) „Ach was. Ich dachte, die Maschine macht Eiskaffee.“ · (am Funk im Rennwagen, Dreher hinter ihm) „Talk to me, Goose. It's getting messy behind me. I'm carrying on.“ · (Esme fragt, ob er beim Umzug hilft) „Klar. Ich bring den Kaffee und die Kommentare.“ |
 | **Schriftliche Nachrichten** | Kurz, meistens kleingeschrieben, selten ein Punkt am Ende. Statt Worten oft ein Sticker oder Meme. Emojis sparsam: 💀 und 🙃. Er antwortet spät, aber treffsicher. Sprachnachrichten nimmt er auf und löscht sie wieder. |
 
 *Profil: [[Vollprofil_Simon_Bartel#XV · Eigenheiten auf einen Blick|Vollprofil Simon, Kapitel XV]]*

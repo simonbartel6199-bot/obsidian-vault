@@ -1527,6 +1527,22 @@
   "art": "prosa"
  },
  {
+  "name": "Cole Bobby",
+  "alter": 30,
+  "rolle": "Fahrzeugingenieur",
+  "text": "Renningenieur für Simon bei Firglen Racing, betreut den Audi mit der Startnummer 87; arbeitet in der Werkstatt von Morcant Griffin. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Main Street",
+   "Leise Verbindungen"
+  ],
+  "zeile": 306,
+  "art": "prosa"
+ },
+ {
   "name": "Rainer Zufall",
   "alter": 55,
   "rolle": "Ranger im Nationalpark",
@@ -1538,7 +1554,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 311,
+  "zeile": 313,
   "art": "prosa"
  },
  {
@@ -1553,7 +1569,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 313,
+  "zeile": 315,
   "art": "prosa"
  },
  {
@@ -1568,7 +1584,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 315,
+  "zeile": 317,
   "art": "prosa"
  },
  {
@@ -1583,7 +1599,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 317,
+  "zeile": 319,
   "art": "prosa"
  },
  {
@@ -1598,7 +1614,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 319,
+  "zeile": 321,
   "art": "prosa"
  },
  {
@@ -1613,7 +1629,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 321,
+  "zeile": 323,
   "art": "prosa"
  },
  {
@@ -1628,7 +1644,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 323,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -1643,7 +1659,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 325,
+  "zeile": 327,
   "art": "prosa"
  },
  {
@@ -1658,7 +1674,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 327,
+  "zeile": 329,
   "art": "prosa"
  },
  {
@@ -1673,7 +1689,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 329,
+  "zeile": 331,
   "art": "prosa"
  },
  {
@@ -1688,7 +1704,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 331,
+  "zeile": 333,
   "art": "prosa"
  },
  {
@@ -1704,7 +1720,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 339,
+  "zeile": 341,
   "art": "prosa"
  },
  {
@@ -1720,7 +1736,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 341,
+  "zeile": 343,
   "art": "prosa"
  },
  {
@@ -1735,7 +1751,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 348,
+  "zeile": 350,
   "art": "prosa"
  },
  {
@@ -1750,7 +1766,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 350,
+  "zeile": 352,
   "art": "prosa"
  },
  {
@@ -1765,7 +1781,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 352,
+  "zeile": 354,
   "art": "prosa"
  },
  {
@@ -1779,7 +1795,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 366,
+  "zeile": 368,
   "art": "prosa"
  },
  {
@@ -1793,7 +1809,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 368,
+  "zeile": 370,
   "art": "prosa"
  },
  {
@@ -1807,7 +1823,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 370,
+  "zeile": 372,
   "art": "prosa"
  },
  {
@@ -1821,7 +1837,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 372,
+  "zeile": 374,
   "art": "prosa"
  },
  {
@@ -1835,7 +1851,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 374,
+  "zeile": 376,
   "art": "prosa"
  },
  {
@@ -1849,7 +1865,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 376,
+  "zeile": 378,
   "art": "prosa"
  },
  {
@@ -16647,6 +16663,20 @@
   "art": "zelle"
  },
  {
+  "name": "Cole Bobby",
+  "alter": 30,
+  "rolle": "Main Street",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 271,
+  "art": "zelle"
+ },
+ {
   "name": "Émile Bergeron",
   "alter": 25,
   "rolle": "Hang",
@@ -16657,7 +16687,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 271,
+  "zeile": 272,
   "art": "zelle"
  },
  {
@@ -16671,7 +16701,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 272,
+  "zeile": 273,
   "art": "zelle"
  },
  {
@@ -16685,7 +16715,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 273,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -16699,7 +16729,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 274,
+  "zeile": 275,
   "art": "zelle"
  },
  {
@@ -16713,7 +16743,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 275,
+  "zeile": 276,
   "art": "zelle"
  },
  {
@@ -16727,7 +16757,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 276,
+  "zeile": 277,
   "art": "zelle"
  },
  {
@@ -20210,7 +20240,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 174,
+  "zeile": 175,
   "art": "zelle"
  },
  {
@@ -20224,7 +20254,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 175,
+  "zeile": 176,
   "art": "zelle"
  },
  {
@@ -20238,7 +20268,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 176,
+  "zeile": 177,
   "art": "zelle"
  },
  {
@@ -20252,7 +20282,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 177,
+  "zeile": 178,
   "art": "zelle"
  },
  {
@@ -30622,6 +30652,21 @@
   "art": "zelle"
  },
  {
+  "name": "Cole Bobby",
+  "alter": 30,
+  "rolle": "Renningenieur #87",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 3 · Tourenwagen",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 111,
+  "art": "zelle"
+ },
+ {
   "name": "Morcant Griffin",
   "alter": 54,
   "rolle": "Teamchef",
@@ -30633,14 +30678,14 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 112,
+  "zeile": 113,
   "art": "prosa"
  },
  {
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Fahrer, Startnummer 87",
-  "text": "siehe Vollprofil Simon Bartel.",
+  "text": "fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
@@ -30648,7 +30693,22 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 114,
+  "zeile": 115,
+  "art": "prosa"
+ },
+ {
+  "name": "Cole Bobby",
+  "alter": 30,
+  "rolle": "Renningenieur der Startnummer 87",
+  "text": "betreut Simons Audi „Tomcat“, stimmt den Wagen ab und wertet die Telemetrie aus. Simon nennt ihn Goose, Cole nennt Simon Maverick. Beide unterhalten sich am Boxenfunk grundsätzlich auf Englisch. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 3 · Tourenwagen",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 117,
   "art": "prosa"
  },
  {
@@ -30663,7 +30723,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 116,
+  "zeile": 119,
   "art": "prosa"
  },
  {
@@ -30678,7 +30738,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 125,
+  "zeile": 128,
   "art": "zelle"
  },
  {
@@ -30693,7 +30753,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 126,
+  "zeile": 129,
   "art": "zelle"
  },
  {
@@ -30708,7 +30768,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 126,
+  "zeile": 129,
   "art": "zelle"
  },
  {
@@ -30723,7 +30783,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 128,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -30738,7 +30798,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 130,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -30753,7 +30813,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 132,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -30768,7 +30828,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 141,
+  "zeile": 144,
   "art": "zelle"
  },
  {
@@ -30783,7 +30843,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 142,
+  "zeile": 145,
   "art": "zelle"
  },
  {
@@ -30798,7 +30858,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 142,
+  "zeile": 145,
   "art": "zelle"
  },
  {
@@ -30813,7 +30873,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 144,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -30828,7 +30888,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 146,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -30843,7 +30903,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 148,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -30858,7 +30918,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 169,
+  "zeile": 172,
   "art": "zelle"
  },
  {
@@ -30873,7 +30933,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 170,
+  "zeile": 173,
   "art": "zelle"
  },
  {
@@ -30888,7 +30948,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 170,
+  "zeile": 173,
   "art": "zelle"
  },
  {
@@ -30903,14 +30963,14 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 172,
+  "zeile": 175,
   "art": "prosa"
  },
  {
   "name": "Maëlle Thibodeau",
   "alter": 28,
   "rolle": "Fahrerin, Startnummer 9",
-  "text": "siehe Vollprofil.",
+  "text": "fährt den BMW M2 Racing „Mirage“; siehe Vollprofil.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.2 · Racing Neelville",
   "kopf": [
@@ -30918,7 +30978,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 174,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -30933,7 +30993,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 176,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -30948,7 +31008,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 186,
+  "zeile": 189,
   "art": "zelle"
  },
  {
@@ -30963,7 +31023,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 187,
+  "zeile": 190,
   "art": "zelle"
  },
  {
@@ -30978,7 +31038,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 187,
+  "zeile": 190,
   "art": "zelle"
  },
  {
@@ -30993,7 +31053,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 189,
+  "zeile": 192,
   "art": "prosa"
  },
  {
@@ -31008,7 +31068,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 191,
+  "zeile": 194,
   "art": "prosa"
  },
  {
@@ -31023,7 +31083,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 193,
+  "zeile": 196,
   "art": "prosa"
  },
  {
@@ -31038,7 +31098,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 203,
+  "zeile": 206,
   "art": "zelle"
  },
  {
@@ -31053,7 +31113,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 204,
+  "zeile": 207,
   "art": "zelle"
  },
  {
@@ -31068,7 +31128,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 204,
+  "zeile": 207,
   "art": "zelle"
  },
  {
@@ -31083,7 +31143,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 206,
+  "zeile": 209,
   "art": "prosa"
  },
  {
@@ -31098,7 +31158,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 208,
+  "zeile": 211,
   "art": "prosa"
  },
  {
@@ -31113,7 +31173,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 210,
+  "zeile": 213,
   "art": "prosa"
  },
  {
@@ -31128,7 +31188,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 231,
+  "zeile": 234,
   "art": "zelle"
  },
  {
@@ -31143,7 +31203,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 232,
+  "zeile": 235,
   "art": "zelle"
  },
  {
@@ -31158,7 +31218,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 232,
+  "zeile": 235,
   "art": "zelle"
  },
  {
@@ -31173,7 +31233,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 234,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -31188,7 +31248,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 236,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -31203,7 +31263,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 238,
+  "zeile": 241,
   "art": "prosa"
  },
  {
@@ -31218,7 +31278,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 248,
+  "zeile": 251,
   "art": "zelle"
  },
  {
@@ -31233,7 +31293,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 249,
+  "zeile": 252,
   "art": "zelle"
  },
  {
@@ -31248,7 +31308,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 249,
+  "zeile": 252,
   "art": "zelle"
  },
  {
@@ -31263,7 +31323,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 251,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -31278,7 +31338,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 253,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -31293,7 +31353,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 255,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -31308,7 +31368,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 265,
+  "zeile": 268,
   "art": "zelle"
  },
  {
@@ -31323,7 +31383,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 266,
+  "zeile": 269,
   "art": "zelle"
  },
  {
@@ -31338,7 +31398,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 266,
+  "zeile": 269,
   "art": "zelle"
  },
  {
@@ -31353,7 +31413,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 268,
+  "zeile": 271,
   "art": "prosa"
  },
  {
@@ -31368,7 +31428,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 270,
+  "zeile": 273,
   "art": "prosa"
  },
  {
@@ -31383,7 +31443,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 272,
+  "zeile": 275,
   "art": "prosa"
  },
  {

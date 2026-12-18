@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ja
 - montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW
 - Alles Weitere im Vollprofil
-- siehe Vollprofil Simon Bartel
+- fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel
 - Hausbuch Mönchsufer 54]])
 - (Vollprofil) ist sein engster Freund
 - Die beiden kennen sich seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen
