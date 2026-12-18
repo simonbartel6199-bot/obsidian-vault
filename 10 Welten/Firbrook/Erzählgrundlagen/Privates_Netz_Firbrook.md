@@ -205,21 +205,71 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 - **Das Einparkfoto.** Jedes Mal, wenn Esme den Yaris am Mönchsufer abstellt, schickt Simon ein Foto davon in den Familienchat. Die Familie lacht, Esme erträgt es.
 - **Die Gurken.** Am Familientisch isst Esme demonstrativ Gurkenscheiben in Simons Richtung und schiebt ihm jedes Stück zu, das er aus dem Salat sortiert. Die ganze Familie kennt es.
 - **„Doc“.** Esme nennt Simon „Doc“, und er korrigiert sie jedes Mal. Nur sie darf das.
+- **Das Gegenfoto.** Auf jedes Einparkfoto von Esmes Yaris antwortet Monique im Familienchat mit einem Foto ihres Corsa, rückwärts und auf den Zentimeter eingeparkt. Entstanden aus Simons Einparkfoto; Monique macht ihn, Esme erträgt jetzt zwei Fotos statt einem, die Familie lacht über beide. Läuft.
+
+### Die Familie Bartel
+
+- **„Meister“ und „Nummer 87“.** Will Isabel Gérald ärgern, nennt sie ihn „Meister“; er antwortet mit „Nummer 87“, ihrer Rückennummer beim Firbrook HK, die Simon heute am Ring fährt. Die ganze Familie kennt es; dass die 87 am Audi daher kommt, wissen am Ring die wenigsten. Läuft seit Jahrzehnten. ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]])
 
 ### Simon und Tristan
 
 - **Je kitschiger, desto besser.** Im Schuppen am Mönchsufer werden Popsongs zu Metal-Covern, und je kitschiger das Original, desto besser. Entstanden in der Schulzeit; beide tragen ihn, außer ihnen weiß kaum jemand davon.
 - **Das Hundebild.** Tristan postet alle paar Wochen ein Bild von Nuka, Simon kommentiert jedes mit einem trockenen Satz, und Tristan lacht als Erster darüber.
 
+### Simon und seine Freunde
+
+- **Der Himmel um sechs.** Clémence Fournier schickt Simon jeden Morgen um sechs ein Bild vom Himmel, ohne Text; er antwortet nur mit der Uhrzeit. Beide machen ihn, außer ihnen weiß niemand davon. Läuft täglich.
+- **Die Strichliste.** An der Kühlschranktür der Gemeindeküche führen Simon und Cailean Iwanow eine Strichliste, wessen Topf am langen Tisch zuerst leer war. Beide behaupten, sie zählten nicht mit; alle, die in der Gemeindeküche helfen, sehen die Liste. Läuft an jedem langen Tisch.
+- **Der halbe Becher.** Vor dem Start wärmt sich Cariad Leone die Hände an Simons Kaffeebecher und gibt ihn halb leer zurück. Simon erträgt es; Justine füllt ihn am Kaffeewagen wieder auf, ohne zu fragen. Läuft an jedem Rennwochenende von Firglen Racing.
+
+([[Kurzprofile_Freundeskreis_Simon_Esme|Kurzprofile Freundeskreis Simon und Esme]])
+
 ### Rhiannon und Cilian
 
 - **„Ich hab's gehört.“** Rhiannon ruft Cilian dreimal, bevor er antwortet: „Ich hab's gehört. Ich hab's nur noch nicht repariert.“ Der ganze Hof kennt es.
 - **Der Café-Racer.** Rhiannon fragt, wann er endlich fertig ist; Cilian sagt „bald“, seit Jahren.
 - **„Peadar der Zweite“.** Cilian nennt den alten Traktor nach dem Großvater, und Peadar tut jedes Mal beleidigt. Die Familie trägt es mit.
+- **„Nur noch nicht gemacht.“** Cilians „Ich hab's nur noch nicht repariert“ benutzt auch Rhiannon: „Ich hab's nicht vergessen. Ich hab's nur noch nicht gemacht.“, am Telefon zu Ariane Dufour. Die Formel gehört der Familie; außerhalb des Hofs kennen sie Ariane und alle, die am Küchentisch sitzen. Läuft.
+- **„Rhi, ich hab Frühschicht.“** Mit diesem Satz bringt Ariane Dufour Rhiannon zum Schweigen, als Einzige. Ariane macht ihn, Rhiannon erträgt ihn; die Familie am Küchentisch kennt ihn. Läuft. ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]])
+- **Der Salzstreuer.** Streiten Alison und Rhiannon beim Mittagessen, stellt Dónal wortlos den Salzstreuer in die Mitte des Tischs; wer darüber hinausgreift, hat verloren. Dónal macht ihn, die beiden ertragen ihn; die ganze Familie kennt die Regel. Läuft.
+- **Nualas Pullover.** Éléonore Lecomte hat von Nuala als Einzige genau den Pullover bekommen, den sie sich gewünscht hat, und erwähnt das bei jedem Mittagessen, an dem Rhiannon dabei ist. Éléonore macht ihn, Rhiannon erträgt ihn, Nuala lächelt. Läuft.
+- **„Du bist schneller.“** Alison ruft Cilian für alles, was einen Mechanismus hat, auch für einen klemmenden Kugelschreiber, und sagt jedes Mal: „Du bist schneller.“ Alison macht ihn, Cilian kommt trotzdem. Läuft. ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]])
 
 ### Simon und die Praxis
 
 - **„Er ist süß.“** Kayleigh O'Brien erzählt in jeder Pause von „ihm“ und schreibt ihm in jeder freien Minute, mit Herzen und Seufzern; wie er heißt oder aussieht, weiß in der Praxis niemand, und wer fragt, bekommt nur „Er ist süß.“ Kayleigh trägt ihn, Simon, Catalina Madden und Josephine Laurent kennen ihn. Läuft täglich.
+- **„Du darfst messen, aber nicht lenken.“** Dr. Valérie Côté lässt Simon nie ans Steuer der Rollenden Praxis, obwohl er Rennfahrer ist. Sie sagt den Satz, er erträgt ihn; die ganze Praxis kennt ihn. Läuft bei jeder Tour.
+- **Der Handrücken.** Kayleigh O'Brien schreibt Simon die Rückrufe, die er aufschiebt, mit Kugelschreiber auf den Handrücken, damit er sie nicht verlegen kann. Kayleigh macht ihn, Simon hält still; Catalina Madden und Josephine Laurent sehen es jeden Tag. Läuft.
+
+([[Kurzprofile_Praxis_Dr_Cote|Kurzprofile Praxis Dr. Côté]])
+
+### Esme und ihre Freundinnen
+
+- **„Ja.“** Ivi Janssens bewertet Esmes Outfits mit einem einzigen Wort, „Nein.“ oder „Ja.“. Esme zählt die „Ja.“ mit, bisher drei; Ivi weiß nicht, dass gezählt wird. Läuft.
+- **Gesehen, nicht reagiert.** Frédérique MacRae schaut jede Story von Esme an und reagiert auf keine. Esme sieht ihren Namen in der Liste und sagt nichts; beide wissen, dass die andere es weiß. Läuft, solange es zwischen den beiden hin und her geht.
+
+([[Kurzprofile_Freundeskreis_Simon_Esme|Kurzprofile Freundeskreis Simon und Esme]])
+
+### Justine
+
+- **Die Marzipan-Justine.** Didier versteckt jedes Jahr eine winzige Justine aus Marzipan im Lebkuchenbahnhof, mal auf dem Bahnsteig, mal hinter der Uhr; an ihrem Montag muss sie sie finden, bevor sie die Zuckerfenster einsetzen darf. Didier macht ihn, Justine sucht; die Backstube im Grand Hôtel weiß davon. Läuft jeden Advent. ([[Kurzprofile_Charbonneau_Thibodeau|Kurzprofile Charbonneau und Thibodeau]])
+- **Der Zug ohne Waggon.** Svea Dahl schreibt unter jedes Kuchenbild von Justine nur einen Zug, unter einen schlechten Kuchen einen Zug ohne Waggon. Entstanden aus dem Zug mit Waggon, den Svea ihr im Advent 2022 in den Milchschaum malte; Svea macht ihn, Justine erträgt ihn, Mira Babineau liest mit. Läuft bei jedem Kuchen. ([[Kurzprofile_Freundeskreis_Justine_Maelle|Kurzprofile Freundeskreis Justine und Maëlle]])
+
+### Maëlle
+
+- **Farben gegen Marken.** Léa Fortin ordnet die Kleiderstangen der Boutique nach Farben, Maëlle nach Marken; jeden Morgen hängt die eine um, was die andere am Abend gehängt hat. Keine von beiden spricht es an. Läuft täglich. ([[Kurzprofile_Freundeskreis_Justine_Maelle|Kurzprofile Freundeskreis Justine und Maëlle]])
+- **Das Sonntagsessen.** Maxime kocht Maëlle nach jedem schlechten Rennen am Sonntag ihr Lieblingsessen, nach jedem guten das, was sie am wenigsten mag; sie weiß nie, ob das eine Strafe ist. Maxime macht ihn, die Familie Thibodeau isst mit. Läuft in jeder Saison. ([[Kurzprofile_Charbonneau_Thibodeau|Kurzprofile Charbonneau und Thibodeau]])
+
+### Tristan
+
+- **Das Herz.** Kyle Giguère setzt unter jede Nachricht ein Herz, weil er nicht weiß, wie man es wieder wegmacht; Tristan richtet ihm jedes Frühjahr das Telefon neu ein, und spätestens im Advent ist das Herz wieder da. Kyle macht ihn ohne Absicht, Tristan erträgt ihn; das ganze Dorf weiß, dass das Herz nichts bedeutet. Läuft jedes Jahr. ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]])
+
+### Cilian
+
+- **Die Takte nach der Probe.** Am Ende jeder Probe, wenn die anderen gegangen sind, spielt Ciannait Cormier ein paar Takte, die mit Blues nichts zu tun haben, und wartet, ob Cilian einsteigt. Nur die beiden wissen davon; eingestiegen ist er bisher nie. Läuft jeden Donnerstag.
+- **Der beste Lehrling.** Wade Coombs erzählt jedem, dass Cilian sein bester Lehrling war, auch wenn Saoirse Lavoie danebensteht; Saoirse sagt Cilian nie, wie gut er ist, aber erzählt es Wade. Wade macht ihn, Saoirse trägt ihn mit, Cilian hört nur Wades Hälfte. Läuft.
+
+([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]])
 
 ## 9 · Wo und wie man sich austauscht
 
