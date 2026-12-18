@@ -81,6 +81,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Oertliches_Netz_Fischerwiek#Der Fisch der Wiek]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#1 · Notation und Zuschnitt]]
+  - [[Oertliches_Netz_Gartenfeld#4 · Nach außen]]
   - [[Oertliches_Netz_Gartenfeld#Antenne Firwater]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#1927 · Das Hochwasser]]
