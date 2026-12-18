@@ -87,6 +87,8 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Stadtbuch#Einrichtungen]]
   - [[Stadtbuch#Ver- und Entsorgung]]
   - [[Stadtbuch#Die öffentliche Hand]]
+- [[Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook#Mira Babineau]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#4 · Berufliche Bildung]]

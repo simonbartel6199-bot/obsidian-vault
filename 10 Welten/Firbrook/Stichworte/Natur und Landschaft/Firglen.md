@@ -77,6 +77,8 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
   - [[Stadtbuch#Steckbrief]]
 - [[Starterfelder]]
   - [[Starterfelder#Kapitel 3 · Tourenwagen]]
+- [[Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook#Simon Bartel]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]
 - [[Themenband_Kultur_und_Medien]]

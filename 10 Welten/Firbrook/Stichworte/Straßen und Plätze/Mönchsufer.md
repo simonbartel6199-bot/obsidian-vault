@@ -77,6 +77,8 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - [[Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook#3 · Wohnorte]]
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
+- [[Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook#Simon Bartel]]
 - [[Vollprofil_Esme_Bartel]]
   - [[Vollprofil_Esme_Bartel#XII · Ausstattung]]
   - [[Vollprofil_Esme_Bartel#XIII · Fortbewegung]]

@@ -70,6 +70,8 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bebauung]]
+- [[Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook#Mira Babineau]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Infrastruktur]]
