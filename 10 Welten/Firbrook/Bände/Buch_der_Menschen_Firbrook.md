@@ -1298,7 +1298,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Isabelle Bertrand (50), Apotheke im Versorgungszentrum** — versorgt die Praxen, das Pflegeheim und die halbe Stadt. Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst.
 
-**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim. Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer. Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte.
+**Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim. Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer. Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Dr. Valérie Côté|Kurzprofile Praxis Dr. Côté]].
 
 **Dr. Marcus Ehrhardt (44), Kinderarzt** — hat ein Wartezimmer voller Holzspielzeug, das die Zimmerleute aus den Ställen gebaut haben. Im Winter kommen die Kinder mit Schnupfen, im Sommer mit Knien von der Festwiese.
 
@@ -1306,7 +1306,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Lukas Wiśniewski (31), Pflegefachmann im Pflegeheim** — arbeitet in der Frühschicht und fährt mit dem Rad zur Arbeit, auch im Schnee. Bringt Hedwig MacKay jeden Nachmittag zur Bank am Eannaplatz.
 
-**Kayleigh O'Brien (29), Medizinische Fachangestellte** — sitzt am Empfang der Praxis von Dr. Côté und kennt jede Stimme am Telefon. Spielt sonntags Handball und kommt montags mit blauen Flecken.
+**Kayleigh O'Brien (29), Medizinische Fachangestellte** — sitzt am Empfang der Praxis von Dr. Côté und kennt jede Stimme am Telefon. Spielt sonntags Handball und kommt montags mit blauen Flecken. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Kayleigh O'Brien|Kurzprofile Praxis Dr. Côté]].
 
 **Lina Thiel (20), Auszubildende in der Pflege** — lernt im Pflegeheim und in der Pflegeschule am Krankenhaus. Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt.
 

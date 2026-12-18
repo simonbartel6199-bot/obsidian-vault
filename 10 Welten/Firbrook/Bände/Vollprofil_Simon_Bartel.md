@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Simon Bartel (FB-P-00849) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Simon Bartel|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Simon Bartel|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familienmitglieder im Einzelnen ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]), die Kolleginnen in der Praxis im Einzelnen ([[Kurzprofile_Praxis_Dr_Cote|Kurzprofile Praxis Dr. Côté]]) und die Wohnung im Einzelnen (Gebäudeführer, Viertelband).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
