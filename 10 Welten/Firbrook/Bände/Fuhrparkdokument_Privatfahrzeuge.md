@@ -21,7 +21,7 @@
 | Fahrzeug | Halterin oder Halter | Art | Baujahr | Hersteller und Typ | L × B × H | Masse | Stellplatz |
 |---|---|---|---|---|---|---|---|
 | Volvo | Simon Bartel | Elektroauto, geleast | 2026 (Modelljahr 2027) | Volvo EX30 P8 AWD | 4,23 × 1,84 × 1,55 m | Leergewicht 1.960 kg, zul. Gesamtmasse 2.335 kg | Mönchsufer 54, Kiesplatz |
-| Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, gebraucht | 2022 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
+| Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, Jahreswagen | 2025 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
 | Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
 | Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 × 1,62 m | Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
 | Camper | Justine Charbonneau | Kastenwagen, Vorführwagen | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | fahrbereit rund 2.820 kg, zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
@@ -47,13 +47,13 @@
 - **Ausführung:** Core, Crystal White Metallic; geleast.
 - **Stellplatz:** 3,0 × 5,5 m auf dem Kiesplatz, Wallbox am Holzpfosten.
 
-#### Reisemobil · Dethleffs Globebus Performance 4x4 T 46 · 2022 · Mönchsufer 54, Kiesplatz
+#### Reisemobil · Dethleffs Globebus Performance 4x4 T 46 · 2025 · Mönchsufer 54, Kiesplatz
 
 - **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0 l TDI mit 120 kW (163 PS), Achtgang-Automatik, Allrad mit Differenzialsperre an der Hinterachse.
 - **Maße und Massen:** 6.850 × 2.200 × 2.880 mm; fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg, daher Klasse C1 oder C (Simon hat C).
 - **Aufbau:** teilintegriert, zwei bis drei Schlafplätze, beheizte Heckgarage.
 - **Stellplatz:** 3,5 × 8,5 m auf dem Kiesplatz, Zufahrt über den 3 m breiten Kiesweg vom Fenchelweg.
-- **Besonderheiten:** heißt Klaus; mit Hilfe der Familie gebraucht gekauft.
+- **Besonderheiten:** heißt Klaus; als Jahreswagen mit Hilfe der Familie gekauft.
 
 ### Esme Bartel
 
