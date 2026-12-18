@@ -377,3 +377,9 @@
 |---|---|---|---|---|---|---|
 | Handballspiel am Sonntag | am Sonntag | *(offen)* | *(offen)* | Kurzprofile Praxis Dr Cote | Zeitangabe · Sport | Hört an Kayleighs Stimme am Montagmorgen, wie das Handballspiel am Sonntag ausgegangen ist, und fragt nur, wenn es verloren war. |
 | Handballspiel | am Montag | *(offen)* | *(offen)* | Kurzprofile Praxis Dr Cote | Zeitangabe · Sport | Für Simon ist sie die Kollegin, die ihn an die Rückrufe erinnert, die er aufschiebt, und die ihm dabei einen Spruch mitgibt; mit ihm redet sie am Montag über das Handballspiel vom … |
+
+### Aus Kurzprofile Freundeskreis Simon Esme · 2026-12-18
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Eisrennen | im Winter | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Simon Esme | Zeitangabe · Sport | Läuft im Winter jeden Sonntagnachmittag Schlittschuh auf der Eisbahn im Innenfeld des Rings und fotografiert dabei die Eisrennen. |
