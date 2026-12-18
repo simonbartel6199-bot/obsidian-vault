@@ -125,14 +125,23 @@
       "id": "FB-CGPT-0009",
       "category": "Chronologie",
       "severity": "mittel",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Dauer der Burgbelagerung im Säumerkrieg",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L502-L506",
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2349-L2350"
       ],
       "evidence": "Geschichtsbuch nennt vier Jahre Handelsverweigerung, Belagerung erst Winter 1315, Frieden Frühjahr 1316. Burgbuch schreibt vier Winter Belagerung.",
-      "proposal": "Handelsstreik und eigentliche Belagerung trennen; Dauer nach maßgeblicher Festlegung angleichen."
+      "proposal": "Handelsstreik und eigentliche Belagerung trennen; Dauer nach maßgeblicher Festlegung angleichen.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Geschichtsbuch 502–506 und Burgbuch 2348 nennen jetzt beide Winter 1315; 1312–1316 ist der gesamte Konflikt.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L506",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2348"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0010",
@@ -275,7 +284,7 @@
       "id": "FB-CGPT-0019",
       "category": "Verfassungsgeschichte",
       "severity": "mittel",
-      "status": "unklar",
+      "status": "behoben",
       "title": "Eigene Einnahmen und Verwaltung erst 1724",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L456-L464",
@@ -284,7 +293,17 @@
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Stadtverwaltung.md#L33-L45"
       ],
       "evidence": "Marktpfennig ab 1210 und halber Zoll ab 1316 sind Einnahmen; 1724 wird erstmals eigene sichere Einnahme und Verwaltung behauptet. Sicher/allein verfügbares Zolleinkommen kann gemeint sein.",
-      "proposal": "1724 als vollständige Zollhoheit und Ausbau der Verwaltung beschreiben, nicht als erstmalige eigene Einnahmen."
+      "proposal": "1724 als vollständige Zollhoheit und Ausbau der Verwaltung beschreiben, nicht als erstmalige eigene Einnahmen.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Stadtbuch 105–106 und Stadtverwaltung 33–43 unterscheiden Selbstverwaltung 1203 und vollständige Zollhoheit 1724.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Stadtbuch.md#L106",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Stadtverwaltung.md#L33",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Stadtverwaltung.md#L43"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0020",
@@ -303,13 +322,23 @@
       "id": "FB-CGPT-0021",
       "category": "Redaktion",
       "severity": "gering",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Zeitleiste nicht vollständig chronologisch sortiert",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L135-L154"
       ],
       "evidence": "1905 folgt 1907–1909; 1926 folgt 1913 vor 1918; 1924 folgt 1925; 1931 folgt 1934.",
-      "proposal": "Zeilen chronologisch sortieren, ohne Jahreszahlen zu ändern."
+      "proposal": "Zeilen chronologisch sortieren, ohne Jahreszahlen zu ändern.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Alle zuvor beanstandeten Einträge 1905–1934 jetzt in aufsteigender Reihenfolge; zusätzliche Jahreszahl-Gegenprobe 155 Tabellenzeilen, einzige numerische Rückwärtsfolge 'späte 1980er' nach 1984 ist innerhalb desselben Jahrzehnts plausibel.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L140",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L154",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L164"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0022",
@@ -435,7 +464,7 @@
       "id": "FB-CGPT-0029",
       "category": "Personen / Kalender",
       "title": "Esme: Arbeitsbeginn bei Dienstagslieferung",
-      "status": "unklar",
+      "status": "behoben",
       "severity": "gering",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/fdc598a26fe9d9863b8793f08d6a0980301f88fe/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L85-L87",
@@ -445,7 +474,16 @@
       "evidence": "Berufskapitel nennt 6 Uhr, Alltagskapitel und Kalender bilden 8 Uhr ab. Öffnungszeit und tatsächlicher Dienstbeginn unterscheiden.",
       "proposal": "Dienstags 6 Uhr als Lieferdienst, 8 Uhr als Ladenöffnung kennzeichnen.",
       "review_note": "16.12.2026: Kalender nennt Dienstagslieferung ab 6 Uhr; Kapitel IV bestätigt, Kapitel XIV beschreibt regulären Dienst ab 8. Restpräzision offen.",
-      "review_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a"
+      "review_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Esme 87 und 222 unterscheiden Lieferbeginn um sechs vom gemeinsamen regulären Ladenbetrieb ab acht.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L87",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L222"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0030",
@@ -650,7 +688,7 @@
       "id": "FB-CGPT-0043",
       "category": "Fuhrpark / Rechenprüfung",
       "severity": "mittel",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Viehanhänger: 670 kg Differenz zwischen Nutzlastsumme und Gesamtmasse",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/b2548e8d4736f867ab5c5f57af3302af07f9259a/10%20Welten/Firbrook/B%C3%A4nde/Fuhrparkdokument_MacPherson_Hof.md#L152-L182"
@@ -658,7 +696,15 @@
       "evidence": "1760 + 3430 = 5190 kg, gegenüber 5860 kg zulässiger Gesamtmasse. Differenz 670 kg. Nicht bewiesen, dass technische Nutzlast zwingend der gesamten rechnerischen Reserve entspricht.",
       "proposal": "Herstellerdaten und Definition der Nutzlast abgleichen; keine Zahl ohne Beleg ändern.",
       "claude": "Rechendifferenz bestätigt; eindeutiger Zahlenfehler nicht bewiesen.",
-      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a"
+      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Hof-Fuhrpark 182 nennt keine 3430 kg Nutzlast mehr, nur 1760 kg leer und 5860 kg zulässig. Die ursprüngliche textliche Differenz ist entfallen; tatsächliche technische Nutzlast nicht verifiziert.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Fuhrparkdokument_MacPherson_Hof.md#L182"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-0044",
@@ -695,7 +741,7 @@
       "id": "FB-CGPT-0046",
       "category": "Institutionen / Terminregel",
       "severity": "gering",
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "FeG: sonntags gemeinsam essen versus letzter Sonntag",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/b2548e8d4736f867ab5c5f57af3302af07f9259a/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Kirchen_und_Glaube.md#L187-L191",
@@ -706,7 +752,18 @@
       "evidence": "Allgemeine Sonntagsformulierung steht neben präziser Monatsregel des langen Tisches; redaktionelle Unstimmigkeit.",
       "proposal": "Allgemeine Formulierung auf letzten Sonntag im Monat präzisieren, sofern dasselbe Essen gemeint ist.",
       "claude": "Bestätigt.",
-      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a"
+      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Themenband Kirchen 187, 191, 287, Simon 114/248 und Esme 190 nennen übereinstimmend den letzten Sonntag im Monat; Personenkalender ebenso.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Kirchen_und_Glaube.md#L187",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L248",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L190",
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Persoenliche_Terminkalender.md"
+        ]
+      }
     },
     {
       "id": "FB-CGPT-TECH-0001",
@@ -724,14 +781,53 @@
       "id": "FB-CGPT-CAL-0001",
       "category": "Personenkalender",
       "severity": "gering",
-      "status": "unklar",
+      "status": "behoben",
       "title": "Advent-Pulloverregel außerhalb 2026",
       "sources": [
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L282",
         "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/B%C3%A4nde/Rahmenfestlegung.md#L13"
       ],
       "evidence": "13×2=26; Advent bis Heiligabend einschließlich 2026 26, 2027 27, 2028 22 Tage (UTC-Datumsrechnung, Sonntag spätestens 3. Dezember). Weltjahr 2026 passt; nur bei jahresübergreifender Lesart Widerspruch. Claude ebenfalls.",
-      "proposal": "Bei Bedarf Regel ausdrücklich auf 2026 begrenzen oder Wiederholungszahl flexibel formulieren."
+      "proposal": "Bei Bedarf Regel ausdrücklich auf 2026 begrenzen oder Wiederholungszahl flexibel formulieren.",
+      "recheck": {
+        "date": "2026-12-18",
+        "commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
+        "evidence": "Simon 282: manche Sweater werden mehrmals getragen, keine starre Zweimal-Regel mehr. 13 Stück bleiben; Widerspruch entfällt.",
+        "sources": [
+          "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Simon_Bartel.md#L282"
+        ]
+      }
+    },
+    {
+      "id": "FB-CGPT-0047",
+      "category": "Redaktion",
+      "severity": "gering",
+      "status": "bestätigt",
+      "title": "Überholter Arbeitsvermerk im Hausbuch Groppenstraße",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Hausbuch_Groppenstrasse_14.md#L57",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Hausbuch_Groppenstrasse_14.md#L86",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Hausbuch_Groppenstrasse_14.md#L98"
+      ],
+      "evidence": "Kapitel 2 kündigt genaue Fensterlage in Kapitel 3 an; Kapitel 3 enthält bereits Grundriss und Fensterorientierungen. Claude ebenfalls, keine unabhängige Erstentdeckung behauptet.",
+      "proposal": "Arbeitsvermerk entfernen oder auf Kapitel 3 verweisen.",
+      "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a"
+    },
+    {
+      "id": "FB-CGPT-0048",
+      "category": "Personen / Wohnungsbeschreibung",
+      "severity": "gering",
+      "status": "unklar",
+      "title": "La Brioche als Laden oder Café",
+      "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Wohnungsbuch_Zunftgasse_14.md#L31",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L115",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L169",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md"
+      ],
+      "evidence": "Wohnungsbuch konkretisiert den Gewerberaum als Café; Vollprofil und Personenband nennen Laden. La Brioche fehlt im Wirtschaftsthemenband (Textsuche). Ladenfront kann ein Café beherbergen; kein gesicherter Widerspruch. Claude ebenfalls.",
+      "proposal": "Bei bestätigter Café-Nutzung präzisieren; nur falls Register vollständig sein soll ergänzen.",
+      "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a"
     }
   ],
   "coverage": [
@@ -801,27 +897,28 @@
     }
   },
   "daily_audit": {
-    "date": "2026-12-17",
-    "source_commit": "19da0195f96e3eac69aca74c141d044f0d154ea7",
+    "date": "2026-12-18",
+    "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
     "change_baseline": "6942bb328117ed424d2b810e4e6e89dde34c384c",
     "status": "partial",
-    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-17-Komplementaere-Kanonpruefung.md",
-    "claude_source_commit": "4d78dea41c99b6a56adc82d1450315cb8a718434",
+    "report": "10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-18-Komplementaere-Kanonpruefung.md",
+    "claude_source_commit": "45d1fc1ff07fc1847dd363ad6c592a30a50cfa34",
+    "technical_source_commit": "e403631e5b39c8dcb48c4a0411aade155c1d71cf",
     "excluded": [
       "Geografie und Kartografie",
       "Naturwissenschaftliche Plausibilität"
     ],
-    "deep_review": "Chronologie: 1848 und Zunft-Stichprobe; teilweise",
+    "deep_review": "Historische Zeitleiste und Altbefunde; teilweise",
     "next_deep_review": "Chronologie und historische Register fortsetzen",
     "pending": "Restliche Änderungen und transitive Folgen seit unveränderter Basis; weitere Altbefunde, vollständiger Graph und Claude-Abgleich",
     "coverage": [
-      "83 Commits inventarisiert (Compare-Dateiliste möglicherweise begrenzt)",
-      "1559 IDs unabhängig auf Eindeutigkeit geprüft",
-      "1848 drei Primärquellen abgeglichen",
-      "Technische Regelabdeckung aggregiert",
-      "Advent 2026–2028 berechnet",
-      "Claude neue Dopplung und zwei zulässige Rückfragen gegengeprüft"
-    ],
-    "technical_source_commit": "6c032079400dc4ba386c3c4f77a661cbd70c5d13"
+      "150 Commits inventarisiert, Compare 300 Dateien wahrscheinlich begrenzt",
+      "1559 eindeutige IDs; alle 27 fehlenden Pfade verwaist",
+      "7 Geburtsjahre konsistent",
+      "155 datierte Zeitleistenzeilen geprüft",
+      "7 Altbefunde erneut geprüft und geschlossen",
+      "2 neue dokumentierte Hinweise; Claude-Abgleich teilweise",
+      "Technische Massenbilanz-Lücke bestätigt"
+    ]
   }
 }
