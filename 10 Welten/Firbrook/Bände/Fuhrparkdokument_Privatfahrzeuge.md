@@ -51,9 +51,9 @@
 
 - **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0 l TDI mit 120 kW (163 PS), Achtgang-Automatik, Allrad mit Differenzialsperre an der Hinterachse.
 - **Maße und Massen:** 6.850 × 2.200 × 2.880 mm; fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg, daher Klasse C1 oder C (Simon hat C).
-- **Aufbau:** teilintegriert, zwei bis drei Schlafplätze, beheizte Heckgarage.
+- **Aufbau:** teilintegriert, für zwei Personen; vorn eine Halbdinette mit drehbaren Fahrerhaussitzen, in der Mitte die Küche mit Zweiflammkocher an einer 2,8-kg-Gasflasche und 131-l-Kompressorkühlschrank, gegenüber das Bad mit Schwenkwand zur Dusche und Trockentoilette, hinten zwei Einzelbetten über der beheizten Heckgarage; Dieselheizung, Lithiumbatterien, 5G-Router.
 - **Stellplatz:** 3,5 × 8,5 m auf dem Kiesplatz, Zufahrt über den 3 m breiten Kiesweg vom Fenchelweg.
-- **Besonderheiten:** heißt Klaus; als Jahreswagen mit Hilfe der Familie gekauft.
+- **Besonderheiten:** heißt Klaus; als Jahreswagen mit Hilfe der Familie gekauft. Innen wie ab Werk, mit den Farben und Stoffen von Dethleffs, aber ganz auf Simon eingerichtet: Alles hat seinen festen Platz in den Schränken, Staufächern und der Heckgarage, und für einen allein ist es viel zu viel Ausrüstung. Herum liegt nichts.
 
 ### Esme Bartel
 
