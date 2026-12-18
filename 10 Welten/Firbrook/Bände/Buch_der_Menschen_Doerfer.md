@@ -152,7 +152,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 **Émile Fournier (20), Kellner im Café** — studiert in der Stadt und bedient an den Wochenenden, wenn der Dampfzug kommt. Kann die Geschichte jeder Wandmalerei am Anger erzählen und tut es für ein Trinkgeld.
 
-**Maxime Thibodeau (24), Koch im Café** — kocht bei Mireille Vidal und sonntags für die ganze Familie. Gelassener als seine Schwester Maëlle Thibodeau (Vollprofil), lacht viel und ist der Erste, dem sie nach einem schlechten Rennen schreibt.
+**Maxime Thibodeau (24), Koch im Café** — kocht bei Mireille Vidal und sonntags für die ganze Familie. Gelassener als seine Schwester Maëlle Thibodeau (Vollprofil), lacht viel und ist der Erste, dem sie nach einem schlechten Rennen schreibt. Kurzprofil: [[Kurzprofile_Charbonneau_Thibodeau#Maxime Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]].
 
 **Idun Paulsen (9), Schülerin** — fährt mit der RB zur Grundschule in die Stadt und winkt jedem Dampfzug, der am Haltepunkt einfährt. Hat sich vorgenommen, beim Burgfest einmal das Pferd von Torin Lambert zu reiten.
 
@@ -197,9 +197,9 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Benoît Lévesque (54), Leiter der Diakoniestation im Tal** → Themenband Gesundheitsversorgung, Kapitel 6.
 
-**Christophe Thibodeau (56), Uhrmacher** — hat eine kleine Werkstatt am Anger und repariert Taschenuhren, Wanduhren und die Standuhren der alten Häuser im Vorland. Steht bei fast jedem Rennen seiner Tochter Maëlle Thibodeau (Vollprofil) an der Strecke und schreibt die Rundenzeiten von Hand mit.
+**Christophe Thibodeau (56), Uhrmacher** — hat eine kleine Werkstatt am Anger und repariert Taschenuhren, Wanduhren und die Standuhren der alten Häuser im Vorland. Steht bei fast jedem Rennen seiner Tochter Maëlle Thibodeau (Vollprofil) an der Strecke und schreibt die Rundenzeiten von Hand mit. Kurzprofil: [[Kurzprofile_Charbonneau_Thibodeau#Christophe Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]].
 
-**Véronique Thibodeau (54), Kriminalhauptkommissarin** — bei der Kriminalpolizei für Eigentumsdelikte zuständig, pendelt jeden Morgen in die Stadt. Ruhig, genau und nicht leicht zu beeindrucken; verheiratet mit Christophe Thibodeau, Mutter von Maëlle (Vollprofil) und Maxime.
+**Véronique Thibodeau (54), Kriminalhauptkommissarin** — bei der Kriminalpolizei für Eigentumsdelikte zuständig, pendelt jeden Morgen in die Stadt. Ruhig, genau und nicht leicht zu beeindrucken; verheiratet mit Christophe Thibodeau, Mutter von Maëlle (Vollprofil) und Maxime. Kurzprofil: [[Kurzprofile_Charbonneau_Thibodeau#Véronique Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]].
 
 #### Leise Verbindungen
 

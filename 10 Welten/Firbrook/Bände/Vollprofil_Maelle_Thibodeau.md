@@ -2,7 +2,7 @@
 
 **Zweck:** das Vollprofil von Maëlle Thibodeau (FB-P-01545) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Maëlle Thibodeau|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen (Buch der Menschen Dörfer und Ortsband Neelville) und das Haus im Einzelnen (Viertelband West).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Maëlle Thibodeau|Kleiderschrank]]), die Wechselwirkung mit anderen Figuren (Privates Beziehungsnetz), die Familie im Einzelnen ([[Kurzprofile_Charbonneau_Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]]) und das Haus im Einzelnen (Viertelband West).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
