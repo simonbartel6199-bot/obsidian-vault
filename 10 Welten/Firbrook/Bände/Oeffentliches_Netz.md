@@ -289,7 +289,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Datum:** 1971.
 - **Was geschehen ist:** Von 1969 an blockieren die Höfe des Kessels zwei Jahre lang die Baustelle für Fahrerlager und Campingplatz, im Herbst 1970 brennen die Baumaschinen; 1971 schließen Stadt, Club und Dorf den Vergleich und gründen die Glenhaven Ring GmbH.
 - **Wer beteiligt war:** Deirdre Ó Laoghaire und die Höfe des Kessels, der Automobilclub Salzpass unter Präsident Ludwig Hartmann, die Stadt, die Ortsgemeinde.
-- **Was seither offen ist:** wer die Brandstifter von 1970 waren. *(offen)*
+- **Was seither offen ist:** Wer die Baumaschinen 1970 angezündet hat, ist nie herausgekommen.
 
 ### 3.2 · Neelville
 

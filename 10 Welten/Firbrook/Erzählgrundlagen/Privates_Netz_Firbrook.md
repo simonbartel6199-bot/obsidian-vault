@@ -273,6 +273,5 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 
 ## 9 · Wo und wie man sich austauscht
 
-- **Der Familienchat der Bartels.** Simon, Esme und die Eltern sind drin; dort landen die Einparkfotos und die Kommentare zu den Outfits. Wer sonst noch drin ist, ist *(offen)*.
+- **Der Familienchat der Bartels.** Simon, Esme und die Eltern sind drin; dort landen die Einparkfotos und die Kommentare zu den Outfits.
 - **Die Chats zwischen Simon und Tristan.** Simon schreibt Sticker, Tristan lange Antworten.
-- **Weitere Kanäle** *(offen)*: einen gemeinsamen Chat der sieben gibt es bisher nicht.
