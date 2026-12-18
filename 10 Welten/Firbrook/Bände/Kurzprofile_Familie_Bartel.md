@@ -107,7 +107,7 @@ Isabel ist der Grund, warum die Familie Handball schaut und die 87 trägt. Mit S
 - Sagt „Tempo!“, wenn jemand zu langsam aus dem Auto steigt, auch Gérald.
 - Nennt Gérald „Meister“, wenn sie ihn ärgern will, und er antwortet mit „Nummer 87“.
 - Schneidet jeden Spielbericht der Frauen aus der Zeitung und legt ihn in eine Mappe, seit 1968.
-- Setzt sich in jedem Raum so, dass sie die Tür im Blick hat, wie auf der Bank.
+- Setzt sich in jedem Raum so, dass sie die Tür im Blick hat.
 
 ---
 
