@@ -94,6 +94,7 @@
 | Lars Detlefsen → Leif Ohrt | Gerätewart der Wehr, die Ohrt führt |
 | Aurélie Dupuis ↔ Leif Ohrt | hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen |
 | Marthe Lefebvre → Leif Ohrt | strickt Socken für die ganze Feuerwehr |
+| Clémence Brion ↔ Glenna Li | Trompete und Klarinette in der Blaskapelle; Li führt den Verein |
 
 ---
 

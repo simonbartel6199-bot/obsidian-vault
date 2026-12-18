@@ -117,6 +117,7 @@
 | Delphine Urquhart → Cathal Gauthier | war zwanzig Jahre beim Herald, bevor sie zu Kanal 9 ging (Neustadt) |
 | Amara Traoré → Asaf McMillan | Erzieherin in der Kita am Feldrand, die McMillan leitet |
 | Mateo Ferreira → Leonard Fink | spielt donnerstags mit dem Schachclub, dessen Vorsitzender er ist, im Lesesaal der Stadtbibliothek (Neustadt) |
+| Svea Dahl → Pauline Fortin | rudert im Ruderclub Firwater, den Fortin leitet |
 
 ### MacPherson-Hof
 

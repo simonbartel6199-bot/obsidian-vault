@@ -145,6 +145,7 @@
 | Kenji Wolff ↔ Nadia Rahimi | Ansprechpartner der Einsatznachsorge für Rettungsdienst und Feuerwehr (Hauptwache) |
 | Jannis Brodersen → Faustine Lennox | Hausmeister im Haus MacPhail, das sie leitet |
 | Robyn Dawes ↔ Morgane Gittins | richten den Kurpark-Lauf des TV Firbrook 1848 aus, Dawes am Stadion, Gittins als Vorsitzende |
+| Mira Babineau ↔ Marcella Renault | die Stoppuhr ihres Vaters und seine Rennen, Erinnerungen für Miras Arbeit über den Ring (Neelville) |
 
 ### Klosteralm
 
