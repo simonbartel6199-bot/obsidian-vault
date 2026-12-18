@@ -53,7 +53,7 @@
 | ✓ Der Frühschoppen, Talk mit Leuten aus dem Tal | sonntags 10–13 Uhr | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | ✓ Heimspiele von Firbrook Athletic und Firbrook HK live im Radio | an Heimspieltagen | Stadion, Arena | Antenne Firwater | TB KuM 11 |
 | ✓ Ratssaal live: Sitzung des Stadtrats im Fernsehen | mittwochs ab 20:15 Uhr | Kanal 9 | Kanal 9 | TB KuM 12 |
-| ✓ Kinderführung „Der Säumer“ mit Philippa Stewart | mittwochs *(Zeit offen)* | Tourist-Information, Hauptplatz 7 | Tourist-Information | TB ST 12 |
+| ✓ Kinderführung „Der Säumer“ mit Philippa Stewart | mittwochs | Tourist-Information, Hauptplatz 7 | Tourist-Information | TB ST 12 |
 | ✓ Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, „mindestens zwei Stunden“, gegen eine Spende | samstags | ab dem Untertor | Eugen Allard | TB ST 12 |
 
 ### Monatlich und vierteljährlich
@@ -63,27 +63,27 @@
 | Kinderfeuerwehr | 1. und 3. Freitag im Monat, 15:30–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | Treffen der Ehrenabteilung der Feuerwehr | 1. Montag im Monat, 15:00 | Hauptwache, Küche | Feuerwehr | OB Fw 11 |
 | Motorspritze von 1926 polieren | 1. Sonntag im Monat, vormittags | Wache Nordwest | Feuerwehr | OB Fw 11 |
-| ✓ Turmführung auf den Vierungsturm des Klosters | einmal im Monat *(Tag offen)* | Kloster, Vierungsturm | Abtei St. Johannes | Viertelband Klosterbrunn 4 |
+| ✓ Turmführung auf den Vierungsturm des Klosters | einmal im Monat | Kloster, Vierungsturm | Abtei St. Johannes | Viertelband Klosterbrunn 4 |
 | ✓ Sprechstunde der Stadt in Candlewick | erster Mittwoch im Monat, 9 bis 12 Uhr | Candlewick, Rathaus im Obergeschoss des General Store | Stadt | Ortsband Candlewick 4 |
 | Berufsfeuerwehrtag der Jugendfeuerwehr | 2. Samstag im Februar, Mai, September und November, 24 Stunden ab 10:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
 | ✓ Ceilidh | am ersten Samstag im Monat, im Winterhalbjahr | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | Ordenskapitel der Ritterschaft | am ersten Freitag im Monat | Rittersaal der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | Stammtisch der Ehemaligen | jeden ersten Donnerstag im Monat | Gasthaus an der Salzbrücke, Altstadt | Stammtisch der Ehemaligen | Organisationsband Stadtverwaltung, Buch der kleinen Vereine |
-| ✓ Tausch der Bücherkisten | monatlich *(Tag offen)* | Rathaus Neelville, General Store Candlewick | Stadtbibliothek | TB KuM 6 |
+| ✓ Tausch der Bücherkisten | monatlich | Rathaus Neelville, General Store Candlewick | Stadtbibliothek | TB KuM 6 |
 | ✓ Samstag im Kurhaus, Spielshow live | einmal im Monat samstags, 20:15 Uhr, außer im Dezember | großer Saal im Kurhaus (ST-59) | Kanal 9 | TB KuM 12 |
 
 ### Ganzjährig, Rhythmus offen
 
 | Termin | Rahmen | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|---|
-| ✓ Orgelkonzerte | das ganze Jahr *(Rhythmus offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
-| ✓ Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum | das ganze Jahr *(Zeiten offen)* | Candlewick, altes Bergwerk | Grubenverein | Ortsband Candlewick 4, GF BS-02 |
-| ✓ Führungen Kathedrale: Rundgang, Portalfiguren, Orgel und Glocken, Turm | *(offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
-| ✓ Führung Schatzkammer der Kathedrale | nur als Führung *(offen)* | Kathedrale | Kathedrale | BWB Kathedrale |
+| ✓ Orgelkonzerte | das ganze Jahr | Kathedrale | Kathedrale | BWB Kathedrale |
+| ✓ Führungen im Schaubergwerk: Stollen, Zechenhaus, Museum | das ganze Jahr | Candlewick, altes Bergwerk | Grubenverein | Ortsband Candlewick 4, GF BS-02 |
+| ✓ Führungen Kathedrale: Rundgang, Portalfiguren, Orgel und Glocken, Turm | täglich außer sonntags | Kathedrale | Kathedrale | BWB Kathedrale |
+| ✓ Führung Schatzkammer der Kathedrale | samstags und sonntags, nur als Führung | Kathedrale | Kathedrale | BWB Kathedrale |
 | Lesesaal | Di–Fr 10–16 Uhr | Burg, Wohnturm 5 | Stiftung der Burgherren | BWB Burg 3.14 |
 | Feiern auf der Terrasse der Boxen | zu mieten, an Tagen ohne Rennen | Rennstrecke | Glenhaven Ring GmbH | BWB Rennstrecke |
-| ✓ Führungen im Museum der frühen Stadtgeschichte | *(offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
-| ✓ Tag des offenen Turms | am Gründungstag der Stadt *(Tag offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
+| ✓ Führungen im Museum der frühen Stadtgeschichte | samstags und sonntags | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
+| ✓ Tag des offenen Turms | am Gründungstag der Stadt | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 
 ### An Spieltagen und Veranstaltungstagen
 
@@ -91,12 +91,12 @@
 |---|---|---|---|---|
 | ✓ Fußball, National Football League | Saison Mitte August bis Mai, Spieltage Freitag bis Sonntag, Winterpause um Weihnachten (Ligenband) | Stadion | Firbrook Athletic 1900 | GF ST-41, SB, Vereinsbuch Fußball |
 | ✓ Derby der Pässe gegen die Kilbrannan Rovers; zum Auswärtsspiel der Sonderzug „Lantern Express“ | zweimal je Saison, ein Heim- und ein Auswärtsspiel | Stadion; Kilbrannan | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 10 |
-| ✓ American Football | gelegentlich *(offen)* | Stadion | Firbrook Athletic | Spielpläne, Vereinsbuch Fußball, SL |
-| ✓ Eishockey als Stadionspiel: Freiluftspiel der Candlewick Ospreys | einmal im Jahr im Februar *(Tag offen)*, mit Eisbühne auf dem Rasen | Stadion | Candlewick HC | GF ST-41, SB, Vereinsbuch Eishockey |
+| ✓ American Football | gelegentlich | Stadion | Firbrook Athletic | Spielpläne, Vereinsbuch Fußball, SL |
+| ✓ Eishockey als Stadionspiel: Freiluftspiel der Candlewick Ospreys | einmal im Jahr im Februar, mit Eisbühne auf dem Rasen | Stadion | Candlewick HC | GF ST-41, SB, Vereinsbuch Eishockey |
 | ✓ Eishockey | Hauptrunde Mitte September bis Mitte März, Playoffs bis Anfang Mai (Ligenband) | Arena | Candlewick HC (Candlewick Ospreys) | GF Arena, SL, Vereinsbuch Eishockey |
 | ✓ Handball | Saison September bis Juni, Spieltage Freitag bis Montag, Pause im Januar (Ligenband) | Arena (Frauen), Dreifeldhalle (Männer) | Firbrook HK | GF Arena, SL, Vereinsbuch Handball |
 | ✓ Heimspiele im Nordlicht-Trikot | erstes Heimspiel der Saison, Heimspiel im Nordduell gegen IK Skarvik, letztes Heimspiel der Saison (dazu das Nordlicht-Spiel zur längsten Nacht) | Arena | Firbrook HK | Vereinsbuch Handball 3 |
-| ✓ Konzerte, Theater, Messen | *(offen)* | Arena | *(offen)* | GF Arena, SL |
+| ✓ Konzerte, Theater, Messen | übers Jahr | Arena | Arena GmbH | GF Arena, SL |
 | ✓ Shuttlebusse zu Arena und Stadion | an Spieltagen | Busbahnhof – Arena / Stadion | Verkehrsbetriebe | TB Nahverkehr, Übergabedokument |
 | ✓ Festwiese als Sammelfläche, Licht in Vereinsfarben | an Spieltagen | Stadion, Festwiese | Stadion | GF ST-41, GK |
 
@@ -173,9 +173,9 @@
 | ✓ Christmette, danach die Torglocken | Heilige Nacht, Mitternacht | Kloster | Abtei St. Johannes | BWB Kloster |
 | Sanitätsdienst auf dem Weihnachtsmarkt | während des Weihnachtsmarkts zu den Öffnungszeiten | Unfallhilfsstelle am Markt | Malteser | OB RD 9, 11 |
 | ✓ Luciafest in der Fischerwiek: Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz | 13. Dezember | Fischerwiek, Bunte Reihe, Steinarplatz | Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde | Viertelband Fischerwiek 12, Buch der kleinen Vereine |
-| ✓ Adventssingen der Grundschule Klosterbrunn auf den Stationen | Advent *(Tag offen)* | Krankenhaus | Grundschule Klosterbrunn | Viertelband Klosterbrunn 12 |
+| ✓ Adventssingen der Grundschule Klosterbrunn auf den Stationen | Advent | Krankenhaus | Grundschule Klosterbrunn | Viertelband Klosterbrunn 12 |
 | ✓ Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche | längste Nacht, 21. Dezember, abends | Unterstadt, Burgweg und Burg | Stadt, mit der Stiftung der Burgherren und der Kirche | Viertelband Unterstadt 12 |
-| ✓ Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern | Advent *(Tag offen)* | Unterstadt, Dónalsplatz | Bauern und Nachbarn der Unterstadt | Viertelband Unterstadt 12 |
+| ✓ Weihnachtsbaum am Dónalsplatz aus dem Wäldchen der Bauern | Advent | Unterstadt, Dónalsplatz | Bauern und Nachbarn der Unterstadt | Viertelband Unterstadt 12 |
 | ✓ Winterturnier der Ritter, seit 1290 | Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren | Unterstadt, Wiesen am Burghügel | Ritterschaft vom Burghügel | Geschichtsbuch 8, Viertelband Unterstadt 12, Buch der kleinen Vereine |
 | ✓ Mettenschicht im Stollen: Andacht an der Stelle des Wassereinbruchs von 1897, elf Grubenlampen, die Namen werden gelesen | dritter Adventssonntag, der Tag des Unglücks von 1897 | Candlewick, Stollen des alten Bergwerks | Grubenverein, Kirche Candlewick | Geschichtsbuch 14, Ortsband Candlewick 2 |
 | ✓ Lichterzug mit Grubenlampen über den Bergwerksweg zum Mundloch | am Abend der Mettenschicht | Candlewick, Main Street – Mundloch | Grubenverein, Dorfschule | GF BS-01, Ortsband Candlewick 2 |
@@ -184,7 +184,7 @@
 | ✓ Weihnachtsspiel: Heimspiel im Christmas Jersey, Kurve aus Kerzenlicht | letztes Heimspiel vor Weihnachten | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3, 10 |
 | ✓ Lucia-Spiel: Heimspiel im Lucia-Trikot | das Heimspiel, das dem 13. Dezember am nächsten liegt; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen | Arena | Firbrook HK | Vereinsbuch Handball 3 |
 | ✓ Nordlicht-Spiel: Heimspiel im Nordlicht-Trikot zur längsten Nacht | das Heimspiel, das dem 21. Dezember am nächsten liegt | Arena | Firbrook HK | Vereinsbuch Handball 3 |
-| ✓ Weihnachtsturnen der Kinder | im Advent *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
+| ✓ Weihnachtsturnen der Kinder | im Advent | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
 | ✓ Silvesterlauf auf dem Bootsweg | 31. Dezember, 14 Uhr | Fischerwiek, Bootsweg | Laufclub Wiek | Buch der kleinen Vereine |
 | ✓ Silvesterfest auf dem Hauptplatz | 31. Dezember ab 22 Uhr | Hauptplatz | Stadt | TB WuA 12 |
 | ✓ Drohnenshow | 31. Dezember, 23:40 Uhr | über dem Burghügel | Stadt, Amt 80 | TB WuA 12 |
@@ -193,7 +193,7 @@
 | ✓ Sternsinger | 2. bis 6. Januar | alle Viertel | katholische Gemeinden | TB WuA 12 |
 | ✓ Nachtwache und Ritterschlag | längste Nacht, 21. Dezember | Kapelle der Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine, BWB Burg |
 | ✓ Krippenspiel der Laienbühne | an den Adventswochenenden | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
-| ✓ Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent *(Tage offen)* | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
+| ✓ Lichter in den Arkaden des Roten Turms, Turm geöffnet | im Advent | Roter Turm (ST-54) | Turmverein | GF ST-54, Buch der kleinen Vereine |
 | ✓ Barbaratag mit dem Licht am Mundloch | 4. Dezember | Candlewick, Mundloch des Alten Bergwerks (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
 | ✓ Adventsstand mit Plätzchen und Stollen | im Advent | Weihnachtsmarkt | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
 | ✓ Friedenslicht | Sonntag vor dem 3. Advent | Kathedrale | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
@@ -201,11 +201,11 @@
 | ✓ Turmblasen der Blaskapelle | 24. Dezember, 17 Uhr | Turm der Kirche am Anger, Neelville | Blaskapelle Neelville | Buch der kleinen Vereine |
 | ✓ Christmette mit dem Kirchenchor der Unterstadt | Heiligabend, 23 Uhr | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | ✓ Adventssingen des Kirchenchors der Unterstadt | 2. Advent, 17 Uhr | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
-| ✓ Gottesdienst an Heiligabend mit dem Kirchenchor Neelville | 24. Dezember *(Uhrzeit offen)* | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
+| ✓ Gottesdienst an Heiligabend mit dem Kirchenchor Neelville | 24. Dezember | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
 | ✓ „Der Adventskalender“ mit einem Gast aus dem Tal | täglich im Advent | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | ✓ Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |
-| ✓ Finale des Pokalabends | im Advent *(Tag offen)* | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
-| ✓ Nachtwächterführung | im Advent *(Tage offen)* | Neustadt | Tourist-Information | TB ST 12 |
+| ✓ Finale des Pokalabends | im Advent | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
+| ✓ Nachtwächterführung | im Advent | Neustadt | Tourist-Information | TB ST 12 |
 | ✓ Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf | Heiligabend, 15 Uhr | Gärtnerkirche, Proinsiasplatz 1 (ST-24) | evangelische Gemeinde Gartenfeld | TB KuG 5 |
 
 ### Winter
@@ -221,12 +221,12 @@
 | ✓ Museum Burg, Winterzeit | November bis März | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
 | ✓ Whiteout Game: ein Heimspiel, bei dem Mannschaft und ganzes Stadion in Weiß kommen; die Mannschaft spielt im Whiteout-Trikot | erstes Heimspiel im Januar | Stadion | Firbrook Athletic 1900, Fanabteilung | Vereinsbuch Fußball 3, 10 |
 | ✓ Schweigeminute für die Toten des Seilbahnunglücks von 1994 | erstes Heimspiel im Dezember | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 2, 10 |
-| ✓ Nachtrodeln | im Januar *(Tag offen)* | Rodelweg von der Mittelstation zur Talstation (ST-46) | SC Firbrook | Buch der kleinen Vereine |
-| ✓ Vereinsmeisterschaft im Skifahren | im Februar *(Tag offen)* | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
-| ✓ Vereinsmeisterschaft im Curling | im Januar *(Tag offen)* | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
+| ✓ Nachtrodeln | im Januar | Rodelweg von der Mittelstation zur Talstation (ST-46) | SC Firbrook | Buch der kleinen Vereine |
+| ✓ Vereinsmeisterschaft im Skifahren | im Februar | Pisten am Hausberg (ST-46) | SC Firbrook | Buch der kleinen Vereine |
+| ✓ Vereinsmeisterschaft im Curling | im Januar | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | ✓ Bonspiel auf dem Kurparkteich | in kalten Wintern, wenn die Stadt das Eis freigibt (lose) | Kurparkteich, Klosterbrunn | Firbrook Curling Club | Buch der kleinen Vereine |
-| ✓ Stadtmeisterschaft im Schach | im Winter *(Tag offen)* | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
-| ✓ Burns-Abend | im Januar *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
+| ✓ Stadtmeisterschaft im Schach | im Winter | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
+| ✓ Burns-Abend | im Januar | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
 | ✓ Schwur des Landfriedens zum Auftakt des Winterturniers | am ersten Turniertag | Burg | Ritterschaft vom Burghügel | Buch der kleinen Vereine |
 | ✓ Stadtturnier im Hallenfußball auf dem Kleinfeld, ohne die Profis von Athletic | erstes Wochenende nach Weihnachten | Rosalie-Bouchard-Arena (ST-35) | Firbrook Athletic 1900 e. V. und FC Klosterbrunn im Wechsel | Terminkalender 2 |
 
@@ -237,25 +237,25 @@
 | ✓ Laternentag der Polizeiinspektion: die blaue Laterne wird geputzt und wieder aufgehängt | Samstag nach Ostern | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 11 |
 | ✓ Fackelabfahrt der Bergwacht zum Ende der Skisaison | Samstag vor Ostern, abends | Gipfelabfahrt bis zur Mittelstation (ST-46) | Bergwacht | OB BW 11 |
 | ✓ Museum Burg, Sommerzeit | April bis Oktober | Burg | Stiftung der Burgherren | BWB Burg 4.2 |
-| ✓ Gedenken an die Sieben von 1848: Blumen am Gedenkstein am Burgweg | im April *(Tag offen)* | Unterstadt, Burgweg | Leute der Unterstadt | Viertelband Unterstadt 2 |
+| ✓ Gedenken an die Sieben von 1848: Blumen am Gedenkstein am Burgweg | im April | Unterstadt, Burgweg | Leute der Unterstadt | Viertelband Unterstadt 2 |
 | ✓ Grundsteintag der Kathedrale, die Iantumaraglocke läutet allein | 9. Mai, 12 Uhr | Kathedrale | Kathedrale | BWB Kathedrale |
 | ✓ Viehtrieb über den Domplatz, eine Herde zieht wie am Grundsteintag 1248 zum Maiensäß | 9. Mai | Domplatz | Hirten des Tals, Kathedrale | BWB Kathedrale, Monatsbilder |
 | ✓ St.-Patrick's-Spiel: Heimspiel im St.-Patrick's-Trikot | das Heimspiel, das dem 17. März am nächsten liegt | Stadion | Firbrook Athletic 1900 | Vereinsbuch Fußball 3 |
 | Obstblüte | Mitte Mai im Tal, auf der Burg eine Woche später | Dörfer, Burg | — | NK, BWB Burg 3.21 |
-| ✓ Schauturnen | im Frühjahr *(Tag offen)* | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
-| ✓ Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
-| ✓ Premiere des Lustspiels der Laienbühne | im Frühjahr *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
-| ✓ Saisonbeginn der Führungen im Schaubergwerk | im Frühjahr *(Tag offen)* | Candlewick, Altes Bergwerk (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
-| ✓ Saatgutbörse | im März *(Tag offen)* | Vereinsheim der Kleingärten, Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
-| ✓ Anfischen | im April *(Tag offen)* | Firwater und Mühlkanal | Angelverein Firwater | Buch der kleinen Vereine |
-| ✓ Uferputz | im Mai *(Tag offen)* | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
+| ✓ Schauturnen | im Frühjahr | Dreifeldhalle der MacCorquodale-Schulen (ST-27) | TV Firbrook 1848 | Buch der kleinen Vereine |
+| ✓ Anrudern | im Mai, wenn das Schmelzwasser abgeflossen ist | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
+| ✓ Premiere des Lustspiels der Laienbühne | im Frühjahr | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
+| ✓ Saisonbeginn der Führungen im Schaubergwerk | im Frühjahr | Candlewick, Altes Bergwerk (BS-02) | Grubenverein Candlewick | Buch der kleinen Vereine |
+| ✓ Saatgutbörse | im März | Vereinsheim der Kleingärten, Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
+| ✓ Anfischen | im April | Firwater und Mühlkanal | Angelverein Firwater | Buch der kleinen Vereine |
+| ✓ Uferputz | im Mai | Ufer von Firwater, Mühlkanal und Weihern | Angelverein Firwater | Buch der kleinen Vereine |
 | Schwarmsaison mit Notruf für Bienenschwärme | Mai und Juni | Stadt und Dörfer | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
-| ✓ Gildentag der Käsergilde | im Frühjahr *(Tag offen)* | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
-| ✓ Georgstag der Pfadfinder | im April *(Tag offen)* | Wiesen am Burghügel | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
-| ✓ Frühjahrskonzert der Blaskapelle | im Frühjahr *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville; bei schlechtem Wetter im Saal | Blaskapelle Neelville | Buch der kleinen Vereine |
+| ✓ Gildentag der Käsergilde | im Frühjahr | reihum auf einem Hof, abwechselnd Vorland, Kessel, Stadt | Ehrbare Käsergilde vom Tal | Buch der kleinen Vereine |
+| ✓ Georgstag der Pfadfinder | im April | Wiesen am Burghügel | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
+| ✓ Frühjahrskonzert der Blaskapelle | im Frühjahr | Gastgarten des Cafés und Restaurants am Anger, Neelville; bei schlechtem Wetter im Saal | Blaskapelle Neelville | Buch der kleinen Vereine |
 | ✓ Hochamt zu Ostern mit dem Kirchenchor der Unterstadt | Ostersonntag | Kirche mit Kirchhof (ST-38), Dónalsplatz | Kirchenchor St. Dónal der Unterstadt | Buch der kleinen Vereine |
 | ✓ Osternacht mit dem Kirchenchor Neelville | Karsamstag auf Ostersonntag | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
-| ✓ Pflanzenmarkt im Hof der Gärtnerei Blanchard | im Frühjahr *(Tag offen)* | Bunte Reihe, Fischerwiek | Gärtnerei Blanchard | TB WuH 4 |
+| ✓ Pflanzenmarkt im Hof der Gärtnerei Blanchard | im Frühjahr | Bunte Reihe, Fischerwiek | Gärtnerei Blanchard | TB WuH 4 |
 | ✓ Tag der offenen Strecke für Radfahrer, Läufer, Skater und alle ohne Motor | letzter Samstag im Mai | Rennstrecke | Glenhaven Ring GmbH mit dem Automobilclub Salzpass | Terminkalender 2 |
 | ✓ Finale der National Football League im Firwaterstadion | Samstag, 29. Mai 2027, einmalig | Firwaterstadion (ST-41) | National Football League | Spielpläne 1.2 |
 | ✓ Final Four im Pokal der Nationalen Handball Liga in der Arena | Samstag und Sonntag, 27. und 28. Mai 2028, einmalig | Rosalie-Bouchard-Arena (ST-35) | Nationale Handball Liga | Spielpläne 2.3 |
@@ -276,24 +276,26 @@
 | ✓ Musikfestival | einmal im Jahr, Ende Juli, Freitag bis Sonntag | Rennstrecke, Besucherplatz und Innenfeld | Glenhaven Ring GmbH | BWB Rennstrecke |
 | ✓ Feuerwehrfest | 2. Wochenende im Juli, Samstag und Sonntag ab 11:00 | Marktplatz | Feuerwehr | OB Fw 11 |
 | Zeltlager der Jugendfeuerwehr | eine Woche in den Sommerferien | reihum in Glenhaven, Neelville und Candlewick | Jugendfeuerwehren der Stadt und der Nachbarorte | OB Fw 8, 11 |
-| ✓ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni *(Tag offen)* | Fischerwiek, Grünplätze | Norden-Verein Wiek, mit den Bewohnern der Wiek | Viertelband Fischerwiek 5, Buch der kleinen Vereine |
+| ✓ Mittsommer in der Fischerwiek: Maibäume nach nordischer Art auf den drei Grünplätzen geschmückt, Feier um die Bäume | Mittsommer, um den 21. Juni | Fischerwiek, Grünplätze | Norden-Verein Wiek, mit den Bewohnern der Wiek | Viertelband Fischerwiek 5, Buch der kleinen Vereine |
 | ✓ Pferdeomnibus Nordtor – Kloster – Kurpark | Mai bis September, stündlich; im Advent geschlossen mit Decken und Laternen | Klosterbrunn | Roy Crabtree | Viertelband Klosterbrunn 6, 9 |
 | ✓ Kurkonzert im Musikpavillon | im Sommer jeden Sonntag | Kurpark | Kurdirektion | GF ST-58, Viertelband Klosterbrunn 5 |
-| ✓ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer *(Tag offen)* | Kurpark, Bannasteig | TV Firbrook 1848 | Viertelband Klosterbrunn 5, Buch der Menschen, Buch der kleinen Vereine |
+| ✓ Kurpark-Lauf durch den Kurpark und über den Bannasteig zur Quelle | einmal im Jahr im Sommer | Kurpark, Bannasteig | TV Firbrook 1848 | Viertelband Klosterbrunn 5, Buch der Menschen, Buch der kleinen Vereine |
 | ✓ Johannistag, Fest des Patrons, volles Geläut | 24. Juni | Kloster | Abtei St. Johannes | BWB Kloster |
 | ✓ Johannifeier der Malteser mit Fahrzeugsegnung und Ehrungen | um den 24. Juni, Sonntag nach dem Gottesdienst | Kirche und Rettungswache | Malteser | OB RD 11 |
-| ✓ Sportabzeichentag | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | TV Firbrook 1848 | Buch der kleinen Vereine |
-| ✓ Sommerturnier der Freizeitmannschaften | im Sommer *(Tag offen)* | Leichtathletik- und Breitensportstadion, Klosterbrunn | FC Klosterbrunn | Buch der kleinen Vereine |
-| ✓ Hüttenöffnung der Karseehütte | im Juni *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
-| ✓ Wegebautag | im Juli *(Tag offen)* | Wege im Gebirge | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
-| ✓ Blitzturnier am Bahnhofsplatz | im Sommer *(Tag offen)* | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
-| ✓ Krebsfest | im August *(Tag offen)* | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
-| ✓ Gartenfest mit Rosenschau | im August *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
+| ✓ Sportabzeichentag | im Sommer | Leichtathletik- und Breitensportstadion, Klosterbrunn | TV Firbrook 1848 | Buch der kleinen Vereine |
+| ✓ Sommerturnier der Freizeitmannschaften | im Sommer | Leichtathletik- und Breitensportstadion, Klosterbrunn | FC Klosterbrunn | Buch der kleinen Vereine |
+| ✓ Hüttenöffnung der Karseehütte | im Juni | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
+| ✓ Wegebautag | im Juli | Wege im Gebirge | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
+| ✓ Blitzturnier am Bahnhofsplatz | im Sommer | Bahnhofsplatz, unter der Marquise des Grand Hôtel | Schachclub Firbrook | Buch der kleinen Vereine |
+| ✓ Krebsfest | im August | Gasthaus Zum Netz, Steinarplatz | Norden-Verein Wiek | Buch der kleinen Vereine |
+| ✓ Gartenfest mit Rosenschau | im August | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
 | Sommerlager der Pfadfinder | in den Sommerferien | Wiese am Karsee unterhalb der Karseehütte (ST-50) | Pfadfinderstamm Firbrook | Buch der kleinen Vereine |
 | ✓ Bandabend der Bands aus dem Jugendzentrum | letzter Samstag vor den Sommerferien, 17–23 Uhr | Festwiese | Jugendzentrum | TB KuM 5 |
 | ✓ Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland | letzter Sonntag im August, ab 10 Uhr | in geraden Jahren Ollersalm, in ungeraden Nordalm | die ausrichtende Almgenossenschaft (Sommerweiden bzw. Warmes Land) | TB LAF 2 |
-| ✓ Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen | alle sieben Jahre im Sommer *(Tag offen)*, zuletzt 2020, nächster 2027 | Grenzsteine im Südosten bei der Galgenalm | beide Almgenossenschaften | TB LAF 6 |
+| ✓ Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen | alle sieben Jahre im Sommer, zuletzt 2020, nächster 2027 | Grenzsteine im Südosten bei der Galgenalm | beide Almgenossenschaften | TB LAF 6 |
 | Atemschutz-Belastungsübung | einmal im Jahr, Datum im Übungskalender | Atemschutzstrecke an der Hauptwache | Freiwillige Feuerwehr | OB Fw 7, 14 |
+| ✓ Tag der offenen Tür der Polizeiinspektion | 1. Sonntag im Juni | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
+| ✓ Burgfest mit Markt und Ritterspielen | im August | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 
 ### Herbst
 
@@ -303,24 +305,24 @@
 | ✓ Almabtrieb der Nord- und Westalmen | dritter Samstag im September | über Passstraße Nord, Ategnatastraße, Aubry-Ring und Herluinstraße nach Neelville, der Aubry-Ring an diesem Tag gesperrt; Viehscheid am Matugenaplatz | Almgenossenschaft Warmes Land | GF ST-07 (Monatsbild), Stadtbuch 3d, TB LAF 8 |
 | ✓ Obsternte mit Gästen und Schulklassen | Oktober | Burg, Streuobstwiese | Burggärtner, Jugendherberge | BWB Burg 3.21 |
 | ✓ Obelisk des Brunnens abgehoben und eingelagert, danach wieder aufgesetzt | Ende November mit dem Aufstellen des Baums; zurück am letzten Samstag im Februar | Hauptplatz | Stadt, Feuerwehr | GF ST-09 |
-| ✓ Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt *(Tag offen)* | Herbstmarkt *(Ort offen)* | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |
-| ✓ Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst *(Tag offen)* | Stadt | Genossenschaft der Höfe | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
+| ✓ Käsepreis: Bergkäse aus dem Vorland und aus dem Kessel, Jury aus der Stadt | Herbstmarkt, im Oktober | Festwiese, auf dem Herbstmarkt | Ehrbare Käsergilde vom Tal; Jury aus der Stadt | Geschichtsbuch 8, Stadtbuch, Buch der kleinen Vereine |
+| ✓ Erntewagenfest: der erste Erntewagen wird bekränzt durch die Stadt gefahren, seit 1817 | Herbst | Stadt | Genossenschaft der Höfe | Geschichtsbuch 13, Stadtbuch, Themenband Nahverkehr 9 |
 | ✓ Tag der offenen Tür der Feuerwehr | 1. Sonntag im Oktober, 10:00–17:00 | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 11 |
-| ✓ Tag der offenen Tür im Heizkraftwerk | *(offen)* | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
+| ✓ Tag der offenen Tür im Heizkraftwerk | Ende Oktober | Heizkraftwerk, Isabeaustraße 31 | Stadtwerke | OB SW 1, 8 |
 | ✓ Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | ✓ Gedenken an die Verschleppten des Raben, die Pfarrerin liest die überlieferten Namen | 1. Sonntag im November | Neelville, Stein neben dem Kirchhoftor | Pfarrerin Ylva Rousseau | Ortsband Neelville |
 | ✓ Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
 | ✓ NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
-| ✓ Skibörse | im November *(Tag offen)* | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
-| ✓ Abrudern mit Bootstaufe | im Oktober *(Tag offen)* | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
-| ✓ Hüttenschluss mit Bergmesse | im September *(Tag offen)* | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
-| ✓ Liederabend zu Samhain | Ende Oktober *(Tag offen)* | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
-| ✓ Premiere des Herbststücks der Laienbühne | im Herbst *(Tag offen)* | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
-| ✓ Erntedank mit Preis für den schwersten Kürbis | im Oktober *(Tag offen)* | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
-| ✓ Königsfischen | im September *(Tag offen)* | Flussschleife der Firwater am Wiekenahorn, Ende des Bootswegs, Außengebiet West | Angelverein Firwater | Buch der kleinen Vereine |
-| ✓ Honigmarkt mit Honigprämierung | im September *(Tag offen)* | Obstgarten des Klosters, Klosterbrunn | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
-| ✓ Erntedank mit Erntedankkranz | im Oktober *(Tag offen)* | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
-| ✓ Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank *(Tag offen)* | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
+| ✓ Skibörse | im November | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
+| ✓ Abrudern mit Bootstaufe | im Oktober | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
+| ✓ Hüttenschluss mit Bergmesse | im September | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
+| ✓ Liederabend zu Samhain | Ende Oktober | Saal der Stadtpfeifer, Musikschule (ST-18) | Gälische Gesellschaft Firbrook | Buch der kleinen Vereine |
+| ✓ Premiere des Herbststücks der Laienbühne | im Herbst | Festsaal der Burg | Laienbühne Firbrook | Buch der kleinen Vereine |
+| ✓ Erntedank mit Preis für den schwersten Kürbis | im Oktober | Kleingärten in Gartenfeld | Kleingartenverein Firbrook | Buch der kleinen Vereine |
+| ✓ Königsfischen | im September | Flussschleife der Firwater am Wiekenahorn, Ende des Bootswegs, Außengebiet West | Angelverein Firwater | Buch der kleinen Vereine |
+| ✓ Honigmarkt mit Honigprämierung | im September | Obstgarten des Klosters, Klosterbrunn | Imkerverein Firbrook und Tal | Buch der kleinen Vereine |
+| ✓ Erntedank mit Erntedankkranz | im Oktober | Kathedrale | Landfrauen Firbrook und Tal | Buch der kleinen Vereine |
+| ✓ Erntedankgottesdienst mit dem Kirchenchor Neelville | Erntedank | Gastgarten des Cafés und Restaurants am Anger, Neelville | Kirchenchor Neelville mit Pfarrerin Ylva Rousseau | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | ✓ Offene Speicher: Ateliers und Werkstätten offen | erstes Oktoberwochenende, Samstag und Sonntag | Speicherufer, Ringbrücke, Gassen der Neustadt, Fischerwiek | Ateliers und Werkstätten der Stadt | TB KuM 7 |
 | ✓ Jahreshauptübung der Feuerwehr, öffentlich | vierter Samstag im September, 14 Uhr | wechselndes Objekt | Feuerwehr Firbrook | OB Fw 11 |
 | ✓ Radrennen zur Kerwe durch den Kessel und über den Salzpass | Kerwemontag ab 15 Uhr, zum Abschluss der Kerwe | Festwiese, Glenhaven, Passstraße zum Salzpass | Stadt, Amt 40 | Terminkalender 2 |
@@ -334,12 +336,10 @@
 
 | Termin | Ort | Ausrichter | Fundstelle |
 |---|---|---|---|
-| ✓ Tag der offenen Tür der Polizeiinspektion *(Termin offen)* | Polizeiinspektion, Ategnatastraße 2 | Polizeiinspektion | OB Pol 8 |
-| ✓ Volksfeste | Festwiese | *(offen)* | SL |
-| ✓ Märkte | Festwiese | *(offen)* | SL |
-| ✓ Zirkus | Festwiese | *(offen)* | SL |
+| ✓ Volksfeste | Festwiese | Schausteller, beraten von Amt 80 | SL |
+| ✓ Märkte | Festwiese | Höfe von Kirchacker und der Unterstadt | SL |
+| ✓ Zirkus | Festwiese | Zirkus von außerhalb | SL |
 | ✓ Gottesdienste an den hohen Festen (Ostern, Pfingsten, Weihnachten) mit dem ganzen Hauptgeläut | Kathedrale | Kathedrale | BWB Kathedrale |
-| ✓ Burgfest mit Markt und Ritterspielen *(Termin offen)* | Burghof der Ruine *Caisteal Nèill*, Neelville | Nadège Roussel und Amaury Fitz-Néel | Ortsband Neelville 6, Buch der Menschen der Dörfer |
 | ✓ Auftritte der Blaskapelle Neelville *(bei jedem Fest auf dem Anger)* | Anger, Neelville | Blaskapelle Neelville | Ortsband Neelville 6, Buch der kleinen Vereine |
 | ✓ Familienfest der Freien evangelischen Gemeinde, die Bänke werden zur Seite geklappt | weiße Kirche | Freie evangelische Gemeinde | TB KuG 6 |
 | Gottesdienste, kirchliche Trauungen, Taufen | Burgkapelle | Stiftung der Burgherren; den Gottesdienst hält die Gemeinde des Paares | BWB Burg 3.16, 4.3 |
