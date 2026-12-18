@@ -129,7 +129,7 @@
 
 **Nachrichten stehen so da, wie sie getippt wurden**: mit Emojis, Satzzeichen, Kleinschreibung, in Raten, ein Link ohne Kommentar. **Nicht geglättet, nicht zusammengefasst.**
 
-**Jede schreibt anders.** Simon schickt Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Wie die sieben schreiben, steht im Kasten ihres [[Vollprofile|Vollprofils]] und im Stimmenbuch *(offen)*.
+**Jede schreibt anders.** Simon schickt Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Wie die sieben schreiben, steht im Kasten ihres [[Vollprofile|Vollprofils]] und im [[Stimmenbuch_Firbrook|Stimmenbuch]].
 
 **Was in welcher Gruppe und auf welchem Weg geschrieben wird**, steht im [[Privates_Netz_Firbrook#9 · Wo und wie man sich austauscht|Privaten Netz, Abschnitt 9]].
 
