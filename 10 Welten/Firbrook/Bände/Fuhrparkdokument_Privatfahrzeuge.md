@@ -54,7 +54,7 @@
 - **Aufbau:** teilintegriert, für zwei Personen; vorn eine Halbdinette mit drehbaren Fahrerhaussitzen, in der Mitte die Küche mit Zweiflammkocher an einer 2,8-kg-Gasflasche und 131-l-Kompressorkühlschrank, gegenüber das Bad mit Schwenkwand zur Dusche und Trockentoilette, hinten zwei Einzelbetten über der beheizten Heckgarage; Dieselheizung, Lithiumbatterien, 5G-Router.
 - **Beladung:** draußen Markise, Tisch, Campingstühle, eine kleine Feuerschale und ein Gasgrill; in der Küche alles, was man braucht, eine Keramikpfanne und vor allem Campinggeschirr; ein handelsüblicher Feuerlöscher (AB-F), ein Kompressor und ein kleiner Stromerzeuger; die Sony, Over-Ear-Kopfhörer von Heavys und die Wanderausrüstung; Cards Against Humanity, Uno und Mensch ärgere dich nicht.
 - **Stellplatz:** 3,5 × 8,5 m auf dem Kiesplatz, Zufahrt über den 3 m breiten Kiesweg vom Fenchelweg.
-- **Besonderheiten:** heißt Klaus; als Jahreswagen mit Hilfe der Familie gekauft. Innen wie ab Werk, mit den Farben und Stoffen von Dethleffs, aber ganz auf Simon eingerichtet: Alles hat seinen festen Platz in den Schränken, Staufächern und der Heckgarage, und für einen allein ist es viel zu viel Ausrüstung. Herum liegt nichts.
+- **Besonderheiten:** heißt Klaus; als Jahreswagen mit Hilfe der Familie gekauft. Innen wie ab Werk, mit den Farben und Stoffen von Dethleffs, aber ganz auf Simon eingerichtet: Alles hat seinen festen Platz in den Schränken, Staufächern und der Heckgarage, und für einen allein ist es viel zu viel Ausrüstung. Herum liegt nichts. Die Schranktür mit den Töpfen schließt nicht richtig, egal was Simon macht; schließt sie jemand anderes, geht sie problemlos zu.
 
 ### Esme Bartel
 
