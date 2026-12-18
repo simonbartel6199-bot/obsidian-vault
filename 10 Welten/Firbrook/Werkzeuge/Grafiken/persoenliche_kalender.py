@@ -31,6 +31,7 @@ def parse(src=None):
     people=[]
     for part in re.split(r'^## \d+ · ', src, flags=re.M)[1:]:
         name,rest=part.split('\n',1)
+        if '### Jahreslauf' not in rest: continue  # z. B. Kapitel Geburtstage
         weekly,year=rest.split('### Jahreslauf',1)
         def events(s):
             return [(m.group(1).strip(),re.sub(r'\[\[([^\]|]+)\|([^\]]+)\]\]',r'\2',m.group(2).strip())) for m in re.finditer(r'^\*\*(.*?) — (.*?)\*\*(.*)$',s,re.M) for m in [m]]
