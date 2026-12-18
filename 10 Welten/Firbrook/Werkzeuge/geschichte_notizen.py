@@ -75,7 +75,7 @@ for name,alias,such in personen:
     if not treffer: print('KEIN TREFFER',name); continue
     jahre=[j for _,_,t in treffer for j in [jahr_am_namen(t,such)] if j is not None]
     kern=re.sub(TITEL,'',name)
-    ordner='Heute' if name in HEUTE or any(re.search(r'(?<!\w\s)(?<!\w)'+re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
+    ordner='Heute' if name in HEUTE or any(re.search(r'(?<!\w\s)(?<!\w)(?<!-)'+re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
     ziel=os.path.join(ST,ordner,name+'.md')
     if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400):
         REG.id_fuer(name,ziel,zeit=f'{jahrtext(min(jahre))}–{jahrtext(max(jahre))} (Jahreszahlen in den Fundstellen)' if jahre else None); continue

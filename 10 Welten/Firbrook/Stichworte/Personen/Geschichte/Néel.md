@@ -1,9 +1,9 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: FB-P-01563
+id: FB-P-00155
 welt: "[[Firbrook]]"
-aliases: ["Ritter Néel", "FB-P-01563"]
+aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
