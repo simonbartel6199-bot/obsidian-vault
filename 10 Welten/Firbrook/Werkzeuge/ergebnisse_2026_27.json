@@ -1,6 +1,6 @@
 {
  "saison": "2026/27",
- "bis": "2026-12-17",
+ "bis": "2026-12-18",
  "ligen": {
   "nfl": [
    {
@@ -1505,7 +1505,10 @@
     "tag": "Fr",
     "zeit": "20:30",
     "heim": "Kilbrannan Rovers",
-    "gast": "AS Belmaris"
+    "gast": "AS Belmaris",
+    "x": 2,
+    "y": 1,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -1513,7 +1516,10 @@
     "tag": "Fr",
     "zeit": "20:30",
     "heim": "Halbrook Rangers",
-    "gast": "Glenrowan Thistle"
+    "gast": "Glenrowan Thistle",
+    "x": 3,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -5901,7 +5907,10 @@
     "tag": "Fr",
     "zeit": "19:30",
     "heim": "Port Lismore Mariners",
-    "gast": "Val d'Orsenne Handball"
+    "gast": "Val d'Orsenne Handball",
+    "x": 32,
+    "y": 29,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -5909,7 +5918,10 @@
     "tag": "Fr",
     "zeit": "19:30",
     "heim": "SG Altenhafen",
-    "gast": "Glenrowan Wolves"
+    "gast": "Glenrowan Wolves",
+    "x": 31,
+    "y": 22,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -11913,7 +11925,10 @@
     "heim": "Halbrook Hawks",
     "gast": "EC Hohenstein",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 4,
+    "y": 3,
+    "note": ""
    },
    {
     "spieltag": 32,
@@ -11921,7 +11936,10 @@
     "heim": "Candlewick HC",
     "gast": "Glenrowan Highlanders",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 6,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 32,
@@ -11929,7 +11947,10 @@
     "heim": "Port Lismore Pirates",
     "gast": "Tarnmouth Tide",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 1,
+    "y": 2,
+    "note": "n. V."
    },
    {
     "spieltag": 32,
@@ -11937,7 +11958,10 @@
     "heim": "Skarvik Frost",
     "gast": "Altenhafen Seewölfe",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 3,
+    "y": 4,
+    "note": ""
    },
    {
     "spieltag": 32,
@@ -11945,7 +11969,10 @@
     "heim": "Corrbridge Blades",
     "gast": "ERC Bergfeld",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 2,
+    "y": 3,
+    "note": ""
    },
    {
     "spieltag": 32,
@@ -11953,7 +11980,10 @@
     "heim": "EHC Kaltenbrunn",
     "gast": "Kilbrannan Stags",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 1,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 32,
@@ -11961,7 +11991,10 @@
     "heim": "Stonehaven Kings",
     "gast": "Fort Bellamy Voyageurs",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 2,
+    "y": 4,
+    "note": ""
    },
    {
     "spieltag": 32,
@@ -11969,7 +12002,10 @@
     "heim": "HC Val d'Orsenne",
     "gast": "Saint-Aldric Voltigeurs",
     "zeit": "19:30",
-    "tag": "Fr"
+    "tag": "Fr",
+    "x": 1,
+    "y": 3,
+    "note": ""
    },
    {
     "spieltag": 33,
