@@ -2,10 +2,6 @@
 
 Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_Netz_Firbrook.md` von `Werkzeuge/Grafiken/beziehungsnetz.py`. Kein Kanon; maßgeblich ist das Private Netz. Für Anrede, Rituale, Konstellationen und Unausgesprochenes das Private Netz lesen.
 
-**Veraltet:** Beschreibungen beruhen auf einem älteren Stand:
-
-- Privates Netz ab Kapitel 4 geändert: Tragende Beziehungen und Nebenfiguren prüfen, dann BASIS_HASH neu setzen
-
 ## tragend
 
 - Simon ↔ Esme: Gleich starke Geschwisterbindung. Esme neckt stärker, Simon passt stärker auf. Täglicher Kontakt.
