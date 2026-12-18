@@ -978,7 +978,7 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 **Tracey Marlow (50), Bademeisterin im Badehaus** — führt die Gäste durch die Wannen und Becken unter der Flachkuppel und erklärt jedem, warum das Wasser aus dem Berg so warm ist. Ist es nicht, sagt sie dann, aber man glaubt es.
 
-**Bérénice Fitz-Néel (34), Eigentümerin des Kurhotels** — Architektin; hat das Haus mit dreißig von ihrer Großtante geerbt und den Betrieb Amber Prescott gelassen, weil sie lieber die Kuppelhauben restauriert. Steht öfter auf dem Gerüst als im Büro.
+**Bérénice Fitz-Néel (34), Eigentümerin des Kurhotels** — Architektin; hat das Haus mit dreißig von ihrer Großtante geerbt und den Betrieb Amber Prescott gelassen, weil sie lieber die Kuppelhauben restauriert. Steht öfter auf dem Gerüst als im Büro. Über das Haus des Néel auch eine Nachfahrin des Hauses Richier.
 
 **Amber Prescott (45), Direktorin des Kurhotels** — führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, kennt die Stammgäste seit Jahrzehnten und gibt den Adventsball, zu dem die halbe Stadt kommt. Lässt Janet Townsend ihr Zimmer jedes Jahr frei halten, auch wenn andere mehr zahlen würden.
 
@@ -1078,7 +1078,7 @@ Fontaine schreibt seine Chronik im Laden von Hartwig, und MacIain erzählt ihm, 
 
 **Ivar Dahl (71), Laternenwärter am Burgweg** — geht jeden Abend den Burgweg hinauf und sieht nach den Laternen auf den Steinpfosten, auch seit sie von selbst angehen. Sein Großvater zündete sie noch an; er putzt die Gläser und wechselt die Lampen, die Leif Ketelsen schmiedet.
 
-**Conor MacQuarrie (45), Kastellan der Burg** — trägt die Schlüssel zu allen sechs Wohntürmen und kennt jeden Riss im Mauerwerk. Urenkel des Kastellans Gordon MacQuarrie, der 1927 das Museum einrichtete; wohnt mit seiner Frau Aisling, Lehrerin an der Grundschule Unterstadt, und den Kindern Orla und Senan in Wohnturm 3 (Bauwerksbuch Burg 3.12). Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“.
+**Conor MacQuarrie (45), Kastellan der Burg** — trägt die Schlüssel zu allen sechs Wohntürmen und kennt jeden Riss im Mauerwerk. Urenkel des Kastellans Gordon MacQuarrie, der 1927 das Museum einrichtete. Über eine Großmutter des 18. Jahrhunderts stammen die MacQuarrie in weiblicher Linie vom Haus des Ingelram ab. Conor wohnt mit seiner Frau Aisling, Lehrerin an der Grundschule Unterstadt, und den Kindern Orla und Senan in Wohnturm 3 (Bauwerksbuch Burg 3.12). Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“.
 
 **Torin Ashby (57), Burggärtner** — pflegt den Burggarten und den Hangwald, bindet im Advent die Kränze für Tore und Türen und hängt am ersten Advent die Strohsterne an den größten Bergahorn. Weiß, welcher Baum am Hang wackelt, bevor der Sturm es tut. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
@@ -1392,7 +1392,7 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Gráinne Turcotte (58), Ziegenhalterin** — siedet aus der Milch ihrer Ziegen Seife und verkauft sie im Hofladen von Delyth Robertson. War früher Chemielaborantin im Heizkraftwerk und rechnet jedes Rezept auf das Gramm genau. Im Advent mit einem Stand auf dem Weihnachtsmarkt und auf dem Adventsmarkt auf der Festwiese.
 
-**Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
+**Iolo Asselin (57), Schäfer und Hundeführer** — bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben. Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese. Wie alle Asselin ein Nachfahre des Hauses Ascelin, das die Kornspeicher der Burg verwaltete.
 
 **Eoghan Morin (44), Betriebshelfer der Genossenschaft der Höfe** — Landwirtschaftsmeister; hat den Hof seiner Eltern verpachtet, weil er lieber auf vielen Höfen arbeitet. Kann jede Kuh im Tal mit Namen rufen und macht im Winter die Klauenpflege.
 

@@ -148,7 +148,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 **Arvid Holm (78), Bewohner am Anger** — sitzt an jedem warmen Tag auf der Bank unter den Linden und erzählt, wie das Vorland 1253 Schwarz trug, als wäre er dabei gewesen. Seine Familie stammt von den Nordmännern an den Hängen, und er sagt es jedem, der einen nordischen Namen hat.
 
-**Amaury Fitz-Néel (63), Bewohner des größten Hauses am Anger** — Nachfahre des Hauses Néel und Isabeau Fitz-Néels; bezahlt das Burgfest in *Caisteal Nèill* jedes Jahr zu einem guten Teil selbst und reitet bei den Ritterspielen den ersten Umzug. Grüßt die Stadt bei Festen auf der Burg mit einem Nicken, wie es sich für einen Vorländer gehört.
+**Amaury Fitz-Néel (63), Bewohner des größten Hauses am Anger** — Nachfahre des Hauses Néel, in dem auch das Haus des Richier aufging, und Isabeau Fitz-Néels; bezahlt das Burgfest in *Caisteal Nèill* jedes Jahr zu einem guten Teil selbst und reitet bei den Ritterspielen den ersten Umzug. Grüßt die Stadt bei Festen auf der Burg mit einem Nicken, wie es sich für einen Vorländer gehört.
 
 **Émile Fournier (20), Kellner im Café** — studiert in der Stadt und bedient an den Wochenenden, wenn der Dampfzug kommt. Kann die Geschichte jeder Wandmalerei am Anger erzählen und tut es für ein Trinkgeld.
 

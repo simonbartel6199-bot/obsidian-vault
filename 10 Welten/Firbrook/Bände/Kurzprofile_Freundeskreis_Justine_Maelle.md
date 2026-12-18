@@ -274,7 +274,7 @@ Marcella führt die Fahrschule am Anger, die einzige in Neelville; fast jeder im
 
 ### V · Herkunft und Familie
 
-Marcella ist 1968 in Neelville geboren. Ihr Vater war über dreißig Jahre Zeitnehmer am Glenhaven Ring, und von ihm hat sie die Stoppuhr und die Gewohnheit, jede Runde selbst zu messen; die Mutter führte die Fahrschule vor ihr. Sie übernahm die Fahrschule 1995. Verheiratet ist sie mit einer Tierärztin für Kleintiere, die in der Stadt arbeitet und an den Rennwochenenden Kuchen für das Team backt. Kinder haben die beiden nicht; Marcella sagt, sie habe genug im Dorf.
+Marcella ist 1968 in Neelville geboren. Die Renault stammen vom Haus des Rainald ab, das den Stern auf Wohnturm 6 aufstellte. Ihr Vater war über dreißig Jahre Zeitnehmer am Glenhaven Ring, und von ihm hat sie die Stoppuhr und die Gewohnheit, jede Runde selbst zu messen; die Mutter führte die Fahrschule vor ihr. Sie übernahm die Fahrschule 1995. Verheiratet ist sie mit einer Tierärztin für Kleintiere, die in der Stadt arbeitet und an den Rennwochenenden Kuchen für das Team backt. Kinder haben die beiden nicht; Marcella sagt, sie habe genug im Dorf.
 
 ### VI · Rolle im Gefüge
 
@@ -316,7 +316,7 @@ Silvester fährt für die Verkehrsbetriebe vom Busdepot an der Isabeaustraße au
 
 ### V · Herkunft und Familie
 
-Silvester ist 1985 in Neelville geboren, als Sohn einer Organistin der Kirche am Anger und eines Fliesenlegers, und hat eine Zwillingsschwester, die außerhalb des Tals lebt. Mit achtzehn machte er bei Marcella Renault den Führerschein und wollte danach nur noch fahren, erst Lastwagen, dann Bus. Verheiratet ist er mit einer Grundschullehrerin aus dem Vorland; die Töchter sind neun und zwölf und stehen an jedem Rennsonntag mit Schildern an der Tribüne.
+Silvester ist 1985 in Neelville geboren, als Sohn einer Organistin der Kirche am Anger und eines Fliesenlegers, aus einer Familie, die vom Haus des Ascelin abstammt, und hat eine Zwillingsschwester, die außerhalb des Tals lebt. Mit achtzehn machte er bei Marcella Renault den Führerschein und wollte danach nur noch fahren, erst Lastwagen, dann Bus. Verheiratet ist er mit einer Grundschullehrerin aus dem Vorland; die Töchter sind neun und zwölf und stehen an jedem Rennsonntag mit Schildern an der Tribüne.
 
 ### VI · Rolle im Gefüge
 
