@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Côté]]
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Dr. Valérie Côté]] · [[Isabelle Bertrand]]
+- [[Kirchacker]] · [[Catalina Madden]] · [[Dr. Valérie Côté]] · [[Isabelle Bertrand]] · [[Josephine Laurent]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

@@ -8243,6 +8243,21 @@
   "art": "prosa"
  },
  {
+  "name": "Catalina Madden",
+  "alter": 35,
+  "rolle": "Medizinische Fachangestellte",
+  "text": "Erstkraft der Praxis von Dr. Côté; hält Dienstplan, Abrechnung und Labor zusammen und macht nachmittags die Hausbesuche in Kirchacker, wenn die Ärztin mit der Rollenden Praxis in den Dörfern ist. Dienstags und donnerstags abends steht sie als Skip im Curling Club auf dem Eis. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Catalina Madden|Kurzprofile Praxis Dr. Côté]].",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Am Aubry-Ring: Versorgungszentrum und Pflegeheim",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Kirchacker",
+   "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
+  ],
+  "zeile": 1307,
+  "art": "prosa"
+ },
+ {
   "name": "Lukas Wiśniewski",
   "alter": 31,
   "rolle": "Pflegefachmann im Pflegeheim",
@@ -8254,7 +8269,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1307,
+  "zeile": 1309,
   "art": "prosa"
  },
  {
@@ -8269,7 +8284,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1309,
+  "zeile": 1311,
   "art": "prosa"
  },
  {
@@ -8284,7 +8299,22 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1311,
+  "zeile": 1313,
+  "art": "prosa"
+ },
+ {
+  "name": "Josephine Laurent",
+  "alter": 19,
+  "rolle": "Auszubildende zur Medizinischen Fachangestellten",
+  "text": "lernt im zweiten Jahr in der Praxis von Dr. Côté und kommt jeden Tag in einem anderen Kleid, die Sneaker in derselben Farbe. Malt Kindern nach der Blutabnahme eine kleine Blume aufs Pflaster. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Josephine Laurent|Kurzprofile Praxis Dr. Côté]].",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Am Aubry-Ring: Versorgungszentrum und Pflegeheim",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Kirchacker",
+   "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
+  ],
+  "zeile": 1315,
   "art": "prosa"
  },
  {
@@ -8299,7 +8329,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1323,
+  "zeile": 1327,
   "art": "prosa"
  },
  {
@@ -8314,7 +8344,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1325,
+  "zeile": 1329,
   "art": "prosa"
  },
  {
@@ -8329,7 +8359,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1327,
+  "zeile": 1331,
   "art": "prosa"
  },
  {
@@ -8344,7 +8374,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1329,
+  "zeile": 1333,
   "art": "prosa"
  },
  {
@@ -8359,7 +8389,22 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1331,
+  "zeile": 1335,
+  "art": "prosa"
+ },
+ {
+  "name": "Hélène Tétreault",
+  "alter": 46,
+  "rolle": "Restauratorin",
+  "text": "pflegt die Wandmalereien in den Kirchen des Tals und steht dafür oft wochenlang auf einem Gerüst. Verheiratet mit Dr. Valérie Côté; im gemeinsamen Fachwerkhaus stehen Farbproben, Gerüstbretter und Bücher, und gekocht wird von ihr. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#V · Herkunft und Familie|Kurzprofile Praxis Dr. Côté]].",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Fachwerkviertel",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Kirchacker",
+   "Fachwerkviertel"
+  ],
+  "zeile": 1337,
   "art": "prosa"
  },
  {
@@ -8374,7 +8419,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1333,
+  "zeile": 1339,
   "art": "prosa"
  },
  {
@@ -8389,7 +8434,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1335,
+  "zeile": 1341,
   "art": "prosa"
  },
  {
@@ -8404,7 +8449,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1337,
+  "zeile": 1343,
   "art": "prosa"
  },
  {
@@ -8419,7 +8464,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1339,
+  "zeile": 1345,
   "art": "prosa"
  },
  {
@@ -8434,7 +8479,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1341,
+  "zeile": 1347,
   "art": "prosa"
  },
  {
@@ -8449,7 +8494,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1343,
+  "zeile": 1349,
   "art": "prosa"
  },
  {
@@ -8464,7 +8509,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1355,
+  "zeile": 1361,
   "art": "prosa"
  },
  {
@@ -8479,7 +8524,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1357,
+  "zeile": 1363,
   "art": "prosa"
  },
  {
@@ -8494,7 +8539,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1359,
+  "zeile": 1365,
   "art": "prosa"
  },
  {
@@ -8509,7 +8554,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1361,
+  "zeile": 1367,
   "art": "prosa"
  },
  {
@@ -8524,7 +8569,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1363,
+  "zeile": 1369,
   "art": "prosa"
  },
  {
@@ -8539,7 +8584,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1365,
+  "zeile": 1371,
   "art": "prosa"
  },
  {
@@ -8554,7 +8599,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1367,
+  "zeile": 1373,
   "art": "prosa"
  },
  {
@@ -8569,7 +8614,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1369,
+  "zeile": 1375,
   "art": "prosa"
  },
  {
@@ -8584,7 +8629,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1371,
+  "zeile": 1377,
   "art": "prosa"
  },
  {
@@ -8599,7 +8644,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1373,
+  "zeile": 1379,
   "art": "prosa"
  },
  {
@@ -8614,7 +8659,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1375,
+  "zeile": 1381,
   "art": "prosa"
  },
  {
@@ -8629,7 +8674,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1377,
+  "zeile": 1383,
   "art": "prosa"
  },
  {
@@ -8644,7 +8689,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1379,
+  "zeile": 1385,
   "art": "prosa"
  },
  {
@@ -8659,7 +8704,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1381,
+  "zeile": 1387,
   "art": "prosa"
  },
  {
@@ -8674,7 +8719,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1383,
+  "zeile": 1389,
   "art": "prosa"
  },
  {
@@ -8689,7 +8734,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1385,
+  "zeile": 1391,
   "art": "prosa"
  },
  {
@@ -8704,7 +8749,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1387,
+  "zeile": 1393,
   "art": "prosa"
  },
  {
@@ -8719,7 +8764,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1389,
+  "zeile": 1395,
   "art": "prosa"
  },
  {
@@ -8734,7 +8779,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1391,
+  "zeile": 1397,
   "art": "prosa"
  },
  {
@@ -8749,7 +8794,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1403,
+  "zeile": 1409,
   "art": "prosa"
  },
  {
@@ -8764,7 +8809,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1405,
+  "zeile": 1411,
   "art": "prosa"
  },
  {
@@ -8779,7 +8824,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1407,
+  "zeile": 1413,
   "art": "prosa"
  },
  {
@@ -8794,7 +8839,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1409,
+  "zeile": 1415,
   "art": "prosa"
  },
  {
@@ -8809,7 +8854,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1411,
+  "zeile": 1417,
   "art": "prosa"
  },
  {
@@ -8824,7 +8869,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1413,
+  "zeile": 1419,
   "art": "prosa"
  },
  {
@@ -8839,7 +8884,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1415,
+  "zeile": 1421,
   "art": "prosa"
  },
  {
@@ -8854,7 +8899,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1417,
+  "zeile": 1423,
   "art": "prosa"
  },
  {
@@ -8869,7 +8914,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1419,
+  "zeile": 1425,
   "art": "prosa"
  },
  {
@@ -8884,7 +8929,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1421,
+  "zeile": 1427,
   "art": "prosa"
  },
  {
@@ -8899,7 +8944,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1423,
+  "zeile": 1429,
   "art": "prosa"
  },
  {
@@ -8913,7 +8958,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1437,
+  "zeile": 1443,
   "art": "prosa"
  },
  {
@@ -8927,7 +8972,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1439,
+  "zeile": 1445,
   "art": "prosa"
  },
  {
@@ -8941,7 +8986,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1441,
+  "zeile": 1447,
   "art": "prosa"
  },
  {
@@ -8955,7 +9000,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1443,
+  "zeile": 1449,
   "art": "prosa"
  },
  {
@@ -8969,7 +9014,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1445,
+  "zeile": 1451,
   "art": "prosa"
  },
  {
@@ -8983,7 +9028,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1447,
+  "zeile": 1453,
   "art": "prosa"
  },
  {
@@ -8997,7 +9042,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1449,
+  "zeile": 1455,
   "art": "prosa"
  },
  {
@@ -9011,7 +9056,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1451,
+  "zeile": 1457,
   "art": "prosa"
  },
  {
@@ -20180,7 +20225,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 172,
+  "zeile": 174,
   "art": "zelle"
  },
  {
@@ -20194,7 +20239,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 173,
+  "zeile": 175,
   "art": "zelle"
  },
  {
@@ -20208,7 +20253,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 174,
+  "zeile": 176,
   "art": "zelle"
  },
  {
@@ -20222,7 +20267,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 175,
+  "zeile": 177,
   "art": "zelle"
  },
  {

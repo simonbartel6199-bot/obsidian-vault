@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1560,
+ "naechste": 1563,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15616,6 +15616,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Gesellin bei Wade Coombs"
+  },
+  {
+   "id": "FB-P-01560",
+   "seit": "2026-12-18",
+   "name": "Catalina Madden",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Catalina Madden.md",
+   "geburtsjahr": 1991,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Medizinische Fachangestellte"
+  },
+  {
+   "id": "FB-P-01561",
+   "seit": "2026-12-18",
+   "name": "Josephine Laurent",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Josephine Laurent.md",
+   "geburtsjahr": 2007,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Auszubildende zur Medizinischen Fachangestellten"
+  },
+  {
+   "id": "FB-P-01562",
+   "seit": "2026-12-18",
+   "name": "Hélène Tétreault",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hélène Tétreault.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Restauratorin"
   }
  ],
  "weltjahr": 2026,

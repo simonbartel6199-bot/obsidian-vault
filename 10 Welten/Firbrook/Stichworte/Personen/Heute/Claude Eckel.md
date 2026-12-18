@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Den Witz über seinen Namen hat er auf seinen Wagen schreiben lassen, weil man ihn sowieso nicht vergisst
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Gero Witt]] · [[Ruprecht Gebhardt]]
+- [[Kirchacker]] · [[Gero Witt]] · [[Hélène Tétreault]] · [[Ruprecht Gebhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Fachwerkviertel]]

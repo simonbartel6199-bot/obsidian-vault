@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7)
 
 ## Verbunden mit
-- [[Kirchacker]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]] · [[Eannaplatz]]
+- [[Kirchacker]] · [[Catalina Madden]] · [[Isabelle Bertrand]] · [[Josephine Laurent]] · [[Kayleigh O'Brien]] · [[Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
