@@ -102,7 +102,7 @@ Mit den Besatzungen der Notfall-Krankentransportwagen in den Dörfern spricht si
 | Feld | |
 |---|---|
 | **Alter** | 35 (geboren 9. Juni 1991) |
-| **Wohnort** | Wohnung in Gartenfeld, im Bahnhofsviertel, mit ihrem Mann und ihrem Sohn (4) |
+| **Wohnort** | Reihenhaus am Feldrand von Gartenfeld, mit ihrem Mann und ihrem Sohn (4) |
 | **Zuordnung** | Erstkraft der Praxis Dr. Côté; Simons Kollegin |
 | **Beruf** | Medizinische Fachangestellte, Erstkraft und Versorgungsassistentin in der Hausarztpraxis; führt Abrechnung, Dienstplan und Ausbildung |
 | **Körpergröße** | 1,71 m |
