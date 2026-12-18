@@ -1,6 +1,6 @@
-# Gesellschaftsstruktur Firbrook *(Entwurf)*
+# Gesellschaftsstruktur Firbrook
 
-**Zweck:** die Zahlenseite der Bevölkerung von Stadt und Tal: Einwohner, Alter, Haushalte, Pendeln, und später, wer wo wohnt, wovon man lebt, Herkunft, Wohnen und Generationen.
+**Zweck:** die Zahlenseite der Bevölkerung von Stadt und Tal: Einwohner, Alter, Haushalte, Pendeln, wer wo wohnt, wovon man lebt, Herkunft, Wohnen und Generationen.
 
 **Er regelt nicht:** die einzelnen Menschen (Buch der Menschen, Personenbände der Organisationen), die Wirtschaft als Branche (Themenband Wirtschaft und Handel) und die Beschreibung der Viertel (Viertelbände).
 
