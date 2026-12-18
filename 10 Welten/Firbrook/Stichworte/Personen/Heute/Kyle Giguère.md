@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - arbeitet auf allen fünf Ranches, wo er gebraucht wird, und zieht im Sommer mit dem Vieh auf die Ostalmen
 - Wohnt im Sommer auf der Ollersalm und im Winter in der Kammer über Leducs Stall
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Kyle Giguère|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]
 - Hirte auf den Ranches von Glenhaven
 - Tristans Freund aus dem Dorf und Rhiannons Freund vom Vieh; über ihn haben sich Tristan und Rhiannon kennengelernt
 - Cilian kennt ihn über Rhiannon. (Örtliches Netz Glenhaven, Örtliches Netz Gartenfeld)

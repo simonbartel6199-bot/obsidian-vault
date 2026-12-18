@@ -132,6 +132,8 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Gesellschaftsstruktur#3 · Wovon man lebt]]
 - [[Kurzprofile_Freundeskreis_Justine_Maelle]]
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#V · Herkunft und Familie]]
+- [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian]]
+  - [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#V · Herkunft und Familie]]
 - [[Kurzprofile_Praxis_Dr_Cote]]
   - [[Kurzprofile_Praxis_Dr_Cote#V · Herkunft und Familie]]
 - [[Oeffentliches_Netz]]

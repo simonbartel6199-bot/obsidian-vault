@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - fährt den RE und die Regionalbahn durchs Tal und wohnt in einer Wohnung nahe am Bahnhof, damit sie zur Frühschicht nur über den Platz muss
 - Ist pünktlich, trocken und immer müde; seit der Grundschule mit Rhiannon MacPherson (Vollprofil) befreundet
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ariane Dufour|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]
 - Lokführerin
 - Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Gartenfeld)
 - Lokführerin bei den Verkehrsbetrieben, fährt den RE und die Regionalbahn durchs Tal

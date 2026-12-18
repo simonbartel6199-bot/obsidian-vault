@@ -100,6 +100,8 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Kurzprofile_Freundeskreis_Simon_Esme#V · Herkunft und Familie]]
   - [[Kurzprofile_Freundeskreis_Simon_Esme#VI · Rolle im Gefüge]]
   - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
+- [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian]]
+  - [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#V · Herkunft und Familie]]
 - [[Kurzprofile_MacPherson_Hof]]
   - [[Kurzprofile_MacPherson_Hof#V · Herkunft und Familie]]
   - [[Kurzprofile_MacPherson_Hof#IV · Beruf und Alltag]]

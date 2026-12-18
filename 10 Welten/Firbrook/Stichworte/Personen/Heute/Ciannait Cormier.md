@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - spielt Schlagzeug in Cilian MacPhersons Band; mit ihm eng befreundet
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ciannait Cormier|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]
 - Brauerin, sitzt in der Band am Schlagzeug
 - Sie hält den Takt, er den Bass, und nach den Proben bleiben die beiden oft als Letzte, weil noch ein Kabel wackelt oder ein Ständer klemmt und Cilian das nicht so lassen kann
 - Sie ist die, mit der er über Musik redet, über Blues und Country und über alles, was sie im Proberaum hören, wenn die anderen gegangen sind

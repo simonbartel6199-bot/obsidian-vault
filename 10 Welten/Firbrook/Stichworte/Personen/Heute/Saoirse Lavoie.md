@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Saoirse Lavoie|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]
 - Gesellin in der Werkstatt von Wade Coombs in Glenhaven
 - Die beiden haben 2021 zusammen dort angefangen und dreieinhalb, bei ihm drei Jahre lang dieselben Traktoren auseinandergenommen
 - Seitdem rufen sie sich gegenseitig an, wenn einer an einer Maschine nicht weiterkommt: sie ihn bei alter Hydraulik, er sie bei neuer Elektronik

@@ -54,6 +54,8 @@ In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versamm
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
+- [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian]]
+  - [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#2.1 · Kloster und Hochschule]]
   - [[Oertliches_Netz_Klosterbrunn#Der Quellbock]]

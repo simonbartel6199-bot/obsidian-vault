@@ -32,6 +32,8 @@ verschütteter Weiler am Osthang, Bergsturz von 1741
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-51 · Teehäuser · E]]
+- [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian]]
+  - [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#VI · Rolle im Gefüge]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#3 · Was quer liegt]]
 - [[Organisationsband_Bergwacht]]

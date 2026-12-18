@@ -21,10 +21,10 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Allan Munro (64), Bauer und Müller — führt den Munro-Hof mit Margaux; baut Roggen, Hafer, Dinkel und Braugerste an, mahlt in der Steinmühle das Mehl für die Bäckereien der Stadt und steht mit Mehl, Haferflocken und Brot auf dem Wochenmarkt.
 - Regale aus Holz an beiden Wänden mit Eingemachtem, Mehl und Haferflocken vom Munro-Hof und Käse für den eigenen Tisch, dazu eine Gefriertruhe mit Fleisch vom eigenen Hof.
-- Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
+- Ihr Wunsch für sich selbst: ein eigenes Bier aus der Gerste des Munro-Hofs, das in der Kneipe ausgeschenkt wird, in der die Band spielt.
 
 ## Verbunden mit
-- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Boudreau-Hof]] · [[Lindberg-Hof]] · [[Lachie Munro]] · [[Fenella Munro]] · [[Munro-Hofweg]]
+- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Lachie Munro]] · [[Fenella Munro]] · [[Munro-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
@@ -35,6 +35,8 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
   - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Hausbuch_MacPherson_Hof]]
   - [[Hausbuch_MacPherson_Hof#Das Wohnhaus · Erdgeschoss]]
+- [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian]]
+  - [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#III · Wesen]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#4 · Nach außen]]
 - [[Oertliches_Netz_Neustadt]]
