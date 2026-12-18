@@ -8,7 +8,7 @@
 
 **Kennzeichnung:** ✓ = im Terminkalender vergeben, damit nichts doppelt vergeben wird; *(offen)* = noch kein Rahmen oder kein Ausrichter. **Abkürzungen der Fundstellen:** GF = Gebäudeführer · BWB = Bauwerksbuch · SB = Stadtbuch · NK = Natur- und Klimaband · GK = Gestaltungskatalog · SL = Sammelliste · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · OB SW = Organisationsband Stadtwerke · OB Pol = Organisationsband Polizei · OB BW = Organisationsband Bergwacht.
 
-**Beschreibungen stehen nicht hier**, sondern in der Fundstelle (Leitfaden Register und Chroniken, Abschnitt 2 und 5).
+**Beschreibungen stehen nicht hier**, sondern in der Fundstelle.
 
 ---
 
@@ -37,6 +37,8 @@
 | ✓ Gefragt am Untertor im Firbrook Herald | donnerstags | Firbrook Herald | Verlag Goldschmidt | TB KuM 9 |
 | ✓ Glosse „Was der Säumer sah“ im Firbrook Herald | samstags | Firbrook Herald | Verlag Goldschmidt | TB KuM 9 |
 | Jugendfeuerwehr | montags 17:30–19:30, außer in den Schulferien | Hauptwache der Feuerwehr | Feuerwehr | OB Fw 8, 11 |
+| Übungsabend Hauptwache | dienstags ab 19:30 Uhr | Hauptwache | Freiwillige Feuerwehr | OB Fw 11 |
+| Übungsabend Nordwest | donnerstags ab 19:30 Uhr | Wache Nordwest | Freiwillige Feuerwehr | OB Fw 11 |
 | Probe Blaskapelle Neelville | *(offen)* | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
 | ✓ Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |
 | ✓ Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
@@ -297,6 +299,7 @@
 | ✓ Bandabend der Bands aus dem Jugendzentrum | letzter Samstag vor den Sommerferien, 17–23 Uhr | Festwiese | Jugendzentrum | TB KuM 5 |
 | ✓ Almfest: Gottesdienst unter freiem Himmel, Hütewettbewerb mit Hunden, Käse von der Alm, Blaskapelle, am Nachmittag Tauziehen Kessel gegen Vorland | letzter Sonntag im August, ab 10 Uhr | in geraden Jahren Ollersalm, in ungeraden Nordalm | die ausrichtende Almgenossenschaft (Sommerweiden bzw. Warmes Land) | TB LAF 2 |
 | ✓ Grenzbegang an den Grenzsteinen des Moritasgos, mit gemeinsamem Essen | alle sieben Jahre im Sommer *(Tag offen)*, zuletzt 2020, nächster 2027 | Grenzsteine im Südosten bei der Galgenalm | beide Almgenossenschaften | TB LAF 6 |
+| Atemschutz-Belastungsübung | einmal im Jahr, Datum im Übungskalender | Atemschutzstrecke an der Hauptwache | Freiwillige Feuerwehr | OB Fw 7, 14 |
 
 ### Herbst
 
@@ -370,32 +373,3 @@
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
-
-### Aus Kurzprofile Praxis Dr Cote · 2026-12-18
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Handballspiel am Sonntag | am Sonntag | *(offen)* | *(offen)* | Kurzprofile Praxis Dr Cote | Zeitangabe · Sport | Hört an Kayleighs Stimme am Montagmorgen, wie das Handballspiel am Sonntag ausgegangen ist, und fragt nur, wenn es verloren war. |
-| Handballspiel | am Montag | *(offen)* | *(offen)* | Kurzprofile Praxis Dr Cote | Zeitangabe · Sport | Für Simon ist sie die Kollegin, die ihn an die Rückrufe erinnert, die er aufschiebt, und die ihm dabei einen Spruch mitgibt; mit ihm redet sie am Montag über das Handballspiel vom … |
-
-### Aus Kurzprofile Freundeskreis Simon Esme · 2026-12-18
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Eisrennen | im Winter | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Simon Esme | Zeitangabe · Sport | Läuft im Winter jeden Sonntagnachmittag Schlittschuh auf der Eisbahn im Innenfeld des Rings und fotografiert dabei die Eisrennen. |
-
-### Aus Kurzprofile Freundeskreis Justine Maelle · 2026-12-18
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Zwölfstundenrennen | Juni; September; samstags; jedes Jahr | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Justine Maelle | Zeitangabe · Sport | An den Rennwochenenden von Juni bis September steht sie samstags und sonntags mit Justine am Kaffeewagen im Fahrerlager, einem umgebauten Citroën in Creme und Rosa, von sieben bis … |
-| Nachtzug | jedes Jahr; jeden Sommer | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Justine Maelle | Zeitangabe · Sonstiges | Die Eltern schicken ihr jedes Jahr zum Geburtstag einen alten Fahrplan aus dem Laden, und die Schwester besucht sie jeden Sommer mit dem Nachtzug. |
-
-### Aus Organisationsband Feuerwehr · 2026-12-18
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Atemschutz-Belastungsübung | einmal im Jahr | *(offen)* | *(offen)* | OB Fw 7 | Zeitangabe · Übung | Übungsabende an der Hauptwache, auch für die Wache Nordwest; jährliche Atemschutz-Belastungsübung und Unterweisung; Maschinisten fahren einmal im Jahr jedes Fahrzeug, das sie fahre… |
-| Übungsabend Hauptwache | jeden Dienstag | *(offen)* | *(offen)* | OB Fw 11 | Zeitangabe · Übung | / Übungsabend Hauptwache / formelbasiert / jeden Dienstag / ab 19:30 / Hauptwache / |
-| Übungsabend Nordwest | jeden Donnerstag | *(offen)* | *(offen)* | OB Fw 11 | Zeitangabe · Übung | / Übungsabend Nordwest / formelbasiert / jeden Donnerstag / ab 19:30 / Wache Nordwest / |
-| Jahreshauptversammlung | November | *(offen)* | *(offen)* | OB Fw 11 | Zeitangabe · Versammlung | / Jahreshauptversammlung / formelbasiert / 4. Freitag im November / 19:00 / Hauptwache / |
