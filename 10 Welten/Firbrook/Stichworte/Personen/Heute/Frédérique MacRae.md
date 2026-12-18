@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet
 - Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen
 - Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae|Kurzprofile Freundeskreis Simon und Esme]]
 - Tätowiererin
 - Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - Tätowiererin; mehr dazu in Kapitel VIII

@@ -54,6 +54,8 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Kurzprofile_Familie_Bartel#VII · Eigenheiten]]
   - [[Kurzprofile_Familie_Bartel#Gérald und Isabel · Gemeinsam]]
   - [[Kurzprofile_Familie_Bartel#V · Herkunft und Familie]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#V · Herkunft und Familie]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn#2.2 · Krankenhaus und Mönchsufer]]

@@ -37,6 +37,8 @@ Baujahr 2006 · Rustikalstil der Nationalparkbauten wie die Talstation; Feldstei
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Bergwacht#Bergrettungswache, Ategnatastraße 39]]

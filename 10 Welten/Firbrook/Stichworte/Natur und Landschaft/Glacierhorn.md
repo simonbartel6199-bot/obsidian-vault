@@ -32,5 +32,7 @@ Gipfel · Südwesten, ca. 2.955 m
   - [[Natur-und-Klimaband#4.1 Zonen und Höhen]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#III · Wesen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]

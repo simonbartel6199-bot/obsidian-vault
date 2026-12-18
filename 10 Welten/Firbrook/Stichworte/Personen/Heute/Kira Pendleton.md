@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei
 - Im Advent bindet sie für jede Station einen Adventskranz, umsonst
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]]
 - Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte
 - Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III)
 

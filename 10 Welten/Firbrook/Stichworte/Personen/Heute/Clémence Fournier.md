@@ -20,9 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Truppmann 2
 - Drohnenpilotin
-- Groß und schlaksig, langes Gesicht mit Sommersprossen, rotes Haar lang und meist offen, eine Kamera um den Hals
+- Mittelgroß und aufrecht, breite Hüften, ovales Gesicht mit grünen Augen und goldbraunen Sommersprossen, dunkelblondes, leicht gewelltes Haar meist im lockeren Dutt, eine Kamera um den Hals
 - Fotografin mit Atelier in der Altstadt, ledig, wohnt in der Altstadt
 - Dokumentiert Übungen für die Chronik — und steht dabei ständig im Weg
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Clémence Fournier|Kurzprofile Freundeskreis Simon und Esme]]
 - kam 2022 zum Fotografieren zur Hauptwache und blieb
 - Seitdem ziehen die beiden mit ihren Kameras los, zu Übungen, an den Ring und in die Berge, und streiten über Brennweiten
 - Sie ist die, die sich zuerst meldet

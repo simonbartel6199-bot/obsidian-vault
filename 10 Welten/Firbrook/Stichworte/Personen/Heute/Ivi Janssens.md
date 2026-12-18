@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spielt Rückraum links in der zweiten Mannschaft der Frauen von Firbrook HK, auf der anderen Seite von Esme Bartel (Vollprofil)
 - Tapet in der Kabine den Mitspielerinnen die Finger, weil sie es gerade gelernt hat, und schaut dafür Okke Feddersen jedes Mal über die Schulter
 - Will die Profimannschaft einmal betreuen, nicht in ihr spielen
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Ivi Janssens|Kurzprofile Freundeskreis Simon und Esme]]
 - Mitspielerin in der zweiten Mannschaft; Ivi Rückraum links, Esme Rückraum rechts, Rechts- und Linkshänderin, die von beiden Seiten auf dasselbe Tor werfen
 - Nach dem Training sitzen sie in der Kabine, Ivi tapet, Esme redet
 - Ivi ist die Einzige, die Esme sagen darf, dass ein Outfit nicht geht

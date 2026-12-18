@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - wohnt in einem der Fischerhäuser an der Netzgasse und hält mit Esme Bartel (Vollprofil) den Kindergottesdienst der Freien evangelischen Gemeinde: Esme macht die Deko, Maïka erzählt die Geschichten, mit einer eigenen Stimme für jede Figur
 - Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Maïka Robin|Kurzprofile Freundeskreis Simon und Esme]]
 - Partnerin im Kindergottesdienst der FeG
 - Samstags sitzen sie in Esmes Gaube und bereiten den Sonntag vor, Maïka die Geschichte, Esme die Deko dazu
 - Ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist

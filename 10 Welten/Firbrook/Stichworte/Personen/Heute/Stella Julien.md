@@ -20,6 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache
 - Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Stella Julien|Kurzprofile Freundeskreis Simon und Esme]]
 - Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal
 
 ## Verbunden mit

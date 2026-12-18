@@ -30,6 +30,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Viertelband_Altstadt#13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
 - [[Persoenliche_Terminkalender]]

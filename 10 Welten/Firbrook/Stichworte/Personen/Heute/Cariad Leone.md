@@ -19,6 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - fährt ihre zweite Saison Tourenwagen für Firglen Racing und behandelt nach dem Rennen schon die Nacken der halben Boxengasse (Vereinsbuch Motorsport)
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone|Kurzprofile Freundeskreis Simon und Esme]]
 - Audi RS 3 LMS TCR
 - Firglen Racing, Candlewick
 - Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team

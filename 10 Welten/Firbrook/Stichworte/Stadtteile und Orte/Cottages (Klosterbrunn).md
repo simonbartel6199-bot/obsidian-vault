@@ -56,6 +56,8 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
 - [[Hausbuch_Moenchsufer_54]]
   - [[Hausbuch_Moenchsufer_54#1 · Grundstück]]
   - [[Hausbuch_Moenchsufer_54#2 · Architektur]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#V · Herkunft und Familie]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn#2.3 · Cottages]]

@@ -3,7 +3,7 @@ typ: fest
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Luciafest"]
-quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Oertliches_Netz_Fischerwiek"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Kurzprofile_Freundeskreis_Simon_Esme"]
 tags: [firbrook, stichwort, fest, entwurf]
 ---
 # Luciafest in der Fischerwiek
@@ -11,9 +11,10 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
+Im Dezember hilft sie beim Luciafest der Grundschule.
 
 ## Stichworte
+- Im Dezember hilft sie beim Luciafest der Grundschule.
 - Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 - Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz · Fischerwiek, Bunte Reihe, Steinarplatz · Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde · *fest* · für alle
 - Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.
@@ -33,6 +34,8 @@ Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den 
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Norden-Verein Wiek]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#3 · Quer durch die Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#Das Luciafest]]

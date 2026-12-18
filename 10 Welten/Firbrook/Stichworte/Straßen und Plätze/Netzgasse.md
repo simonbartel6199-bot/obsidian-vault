@@ -32,3 +32,5 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
   - [[Viertelband_West#Was vom früheren Gewerbe bleibt]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#I · Steckbrief]]

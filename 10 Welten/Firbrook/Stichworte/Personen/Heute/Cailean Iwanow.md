@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wohnt in einem der bunten Häuser und ist im Team der Kita der einzige Mann
 - Strickt während der Predigt und sagt, so höre er besser zu
 - Will am Stadtwald eine Waldgruppe gründen
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cailean Iwanow|Kurzprofile Freundeskreis Simon und Esme]]
 - aus der Freien evangelischen Gemeinde
 - Für den langen Tisch am letzten Sonntag im Monat kochen die beiden zusammen und überbieten sich dabei
 - Mit ihm redet Simon über das, worüber er sonst nur Witze macht
