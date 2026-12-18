@@ -236,4 +236,4 @@
 
 **Wer wen wie anredet**, in den Organisationen, im Alltag und im Beruf, steht im [[Projektblatt_Dialog_Firbrook#3 · Anredetabelle|Projektblatt Dialog, Kapitel 3]]; Spitznamen und wer sie benutzt im [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden|Privaten Netz, Abschnitt 6]].
 
-**Die Profile:** [[Vollprofil_Simon_Bartel|Simon]] · [[Vollprofil_Esme_Bartel|Esme]] · [[Vollprofil_Justine_Charbonneau|Justine]] · [[Vollprofil_Maelle_Thibodeau|Maëlle]] · [[Vollprofil_Tristan_Gallant|Tristan]] · [[Vollprofil_Rhiannon_MacPherson|Rhiannon]] · [[Vollprofil_Cilian_MacPherson|Cilian]]
+**Die Profile:** [[Vollprofil_Simon_Bartel|Simon Bartel]] · [[Vollprofil_Esme_Bartel|Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]]
