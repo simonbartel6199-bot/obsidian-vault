@@ -343,19 +343,20 @@ def aenderungen(vault):
 
 def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=()):
     alt = set(vorher.get('befunde', []))
+    bekannt = 'befunde' in vorher  # ein leerer Stand ist ein Stand, nicht die erste Nacht
     jetzt = {b['fp'] for b in befunde}
-    neu = [b for b in befunde if b['fp'] not in alt] if alt else []
-    erledigt = len(alt - jetzt) if alt else 0
+    neu = [b for b in befunde if b['fp'] not in alt] if bekannt else []
+    erledigt = len(alt - jetzt)
     z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'tags: [bericht, nachtpruefung]', '---',
          f'# Nachtprüfung {datum}', '',
          f"*Ganzer Kanon aller Welten, automatisch in der Nacht geprüft. {len(befunde)} Befunde offen"
-         + (f", **{len(neu)} neu**, {erledigt} seit der letzten Nacht erledigt" if alt else ' (erste Nacht, alles gilt als Bestand)')
+         + (f", **{len(neu)} neu**, {erledigt} seit der letzten Nacht erledigt" if bekannt else ' (erste Nacht, alles gilt als Bestand)')
          + (f'; {len(gedeckt)} weitere sind durch das Ausnahmenregister gedeckt' if gedeckt else '')
          + '. Geändert wird nichts – Korrekturen nur nach deinem OK.*', '']
     if stoerungen:
         z += ['> [!warning] Nicht alle Prüfungen liefen', ''] + [f'> - {s}' for s in stoerungen] + ['']
     z += ['## Inhaltlich (Claude)', '', MARKE, '']
-    if alt:
+    if bekannt:
         z += ['## Neu seit der letzten Nacht', '']
         if not neu:
             z.append('Nichts Neues aus den Prüfskripten.')
