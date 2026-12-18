@@ -211,7 +211,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 | E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Proberaum |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
 | Auto | Volvo EX30 P8 AWD, Core, Modelljahr 2027, geleast | Crystal White Metallic; 428 PS, Allrad, 69 kWh, bis 450 km (WLTP), 0–100 in 3,6 s | am Mönchsufer 54 |
-| Reisemobil | Dethleffs Globebus Performance T 46 4×4, gebraucht gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2–3 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
+| Reisemobil | Dethleffs Globebus Performance T 46 4×4, „Klaus“, gebraucht gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2–3 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
 | Rennwagen | Audi RS 3 LMS TCR, Design „Axalta Audi #87“ | gehört dem Team | Werkstatt Griffin, Candlewick |
 | Rennanzug | Alpinestars, Design „Axalta Audi #87“ | Marineblau mit Rot und Regenbogen | beim Team, Werkstatt Griffin, Candlewick |
 | Rennhelm | Schuberth, Integralhelm mit Carbonschale, Design „Axalta Audi #87“ | Blau, Rot, Regenbogen, Schwarz | in der Helmtasche beim Team, Werkstatt Griffin, Candlewick |
