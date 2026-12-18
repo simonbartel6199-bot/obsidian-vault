@@ -494,7 +494,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 *irisch:* Ó Briain, Ó Néill **(1)**, Ó Conchobhair **(1)**, Mac Cárthaigh, Ó Ceallaigh **(1)**, Ó Dubhghaill **(1)**, Mac Mathúna, Ó Floinn **(1)**, Ó Muirchertaigh, Ó Ruairc, Mac Giolla Phádraig, Ó Súilleabháin **(1)**, Ó Donnchadha **(2)**, Mac Diarmada, Ó Laoghaire **(3)**, Ó hEadhra, Mac Aodha, Ó Cearbhaill, Ó Maolagáin **(1)**, Ó Riain **(1)**
 *schottisch:* MacGillivray **(1)**, MacAulay **(1)**, MacKinlay **(1)**, MacLachlan **(1)**, MacNicol **(1)**, MacRory **(1)**, MacIain **(2)**, MacEachern **(3)**, MacIver **(1)**, MacQuarrie **(4)**, MacFie **(2)**, MacGillebride **(2)**, MacCorquodale **(1)**, MacIlwraith **(1)**, MacPhail **(1)**, MacOmish, MacConnachie, MacGlashan **(1)**, MacAskill **(1)**, MacCrimmon **(1)**
-*normannisch:* FitzOsbern, FitzHamon **(1)**, Fitz-Néel **(4)**, le Roux, le Breton, Malet **(1)**, Giffard **(1)**, Basset **(1)**, Crespin **(1)**, de la Haye **(2)**, Mauduit **(1)**, Paynel **(1)**, Peverel **(1)**, Talbot **(2)**, Tirel, Picot **(1)**, Lovel **(1)**, Corbet, Marmion **(1)**, Pantulf **(1)**
+*normannisch:* FitzOsbern **(1)**, FitzHamon **(1)**, Fitz-Néel **(4)**, le Roux, le Breton, Malet **(1)**, Giffard **(1)**, Basset **(1)**, Crespin **(1)**, de la Haye **(2)**, Mauduit **(1)**, Paynel **(1)**, Peverel **(1)**, Talbot **(2)**, Tirel, Picot **(1)**, Lovel **(1)**, Corbet, Marmion **(1)**, Pantulf **(1)**
 *adelig, vom Fürstenhaus abgeleitet:* von Eporedor **(5)**
 *nordisch:* Ketilsson **(1)**, Hrafnsson **(1)**, Ulfsson **(1)**, Ormsson, Grímsson, Steinsson, Bjarnason **(1)**, Hákonsson, Eiríksson, Sveinsson **(2)**, Kolbeinsson, Þorsteinsson, Ásgeirsson, Önundarson, Ragnvaldsson
 
@@ -530,6 +530,6 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 | Nachnamen (einfach) | 1389 | 887 |
 | Doppelvornamen und Doppelnachnamen | 565 | 17 |
 | Historische Namen | 191 | 105 |
-| Alte Familiennamen | 76 | 49 |
+| Alte Familiennamen | 76 | 50 |
 
 **Vergeben insgesamt:** 1.292 lebende Personen (Stand 18.12.2026), gezählt über alle Bände, jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine. Über fünf nur Familien nach Grundsatz 5: Bartel (6, Familie von Simon und Esme Bartel), MacPherson (6, Familie des MacPherson-Hofs), Thibodeau (7, davon vier in der Familie von Maëlle Thibodeau).
