@@ -41,6 +41,10 @@
 |---|---|
 | Valérie Côté ↔ Isabelle Bertrand | Côté schreibt die Rezepte, Bertrand prüft sie und ruft an, wenn etwas nicht zusammenpasst |
 | Kayleigh O'Brien → Valérie Côté | sitzt am Empfang ihrer Praxis |
+| Catalina Madden → Valérie Côté | Erstkraft ihrer Praxis; macht nachmittags die Hausbesuche in Kirchacker |
+| Kayleigh O'Brien ↔ Catalina Madden | eingespieltes Paar am Empfang und im Labor |
+| Josephine Laurent → Valérie Côté | Auszubildende in ihrer Praxis |
+| Catalina Madden → Josephine Laurent | leitet sie in der Ausbildung an |
 | Valérie Côté → Pascale Robichaud | macht donnerstags die Visite in ihrem Pflegeheim |
 | Isabelle Bertrand → Pascale Robichaud | versorgt ihr Pflegeheim aus der Apotheke |
 | Lukas Wiśniewski → Pascale Robichaud | Pflegefachmann in ihrem Pflegeheim |
@@ -90,6 +94,7 @@
 | Stefano Lang → Pascale Robichaud | kocht unter der Woche den Mittagstisch für ihr Pflegeheim und die Praxen |
 | Odhrán Moran → Rhian Llewellyn | trägt samstags ihre Zeitungen aus |
 | Damien Bartel ↔ Monique Bartel | Ehepaar |
+| Valérie Côté ↔ Hélène Tétreault | Ehepaar; wohnen zusammen in einem Fachwerkhaus im Fachwerkviertel |
 | Damien Bartel ↔ Gérald Bartel | Sohn und Vater; Damien führt den Betrieb, den der Vater aufgebaut hat |
 | Ilan Cohen → Ilka Vaughan | Hausmeister der Grundschule, an der sie unterrichtet |
 | Jeff Trainer → Federica Bianchi | Zeugwart des Vereins, dessen Geschäftsstelle sie führt |

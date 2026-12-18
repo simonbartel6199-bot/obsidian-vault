@@ -217,6 +217,10 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 - **Der Café-Racer.** Rhiannon fragt, wann er endlich fertig ist; Cilian sagt „bald“, seit Jahren.
 - **„Peadar der Zweite“.** Cilian nennt den alten Traktor nach dem Großvater, und Peadar tut jedes Mal beleidigt. Die Familie trägt es mit.
 
+### Simon und die Praxis
+
+- **„Er ist süß.“** Kayleigh O'Brien erzählt in jeder Pause von „ihm“ und schreibt ihm in jeder freien Minute, mit Herzen und Seufzern; wie er heißt oder aussieht, weiß in der Praxis niemand, und wer fragt, bekommt nur „Er ist süß.“ Kayleigh trägt ihn, Simon, Catalina Madden und Josephine Laurent kennen ihn. Läuft täglich.
+
 ## 9 · Wo und wie man sich austauscht
 
 - **Der Familienchat der Bartels.** Simon, Esme und die Eltern sind drin; dort landen die Einparkfotos und die Kommentare zu den Outfits. Wer sonst noch drin ist, ist *(offen)*.

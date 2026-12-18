@@ -1304,15 +1304,19 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Dr. Meera Nair (35), Zahnärztin** — hat die Praxis im Obergeschoss übernommen und den Bohrer gegen Musik aus dem Radio getauscht. Geht einmal im Jahr in die Grundschule und lässt jedes Kind einen Zahn aus Gips putzen.
 
+**Catalina Madden (35), Medizinische Fachangestellte** — Erstkraft der Praxis von Dr. Côté; hält Dienstplan, Abrechnung und Labor zusammen und macht nachmittags die Hausbesuche in Kirchacker, wenn die Ärztin mit der Rollenden Praxis in den Dörfern ist. Dienstags und donnerstags abends steht sie als Skip im Curling Club auf dem Eis. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Catalina Madden|Kurzprofile Praxis Dr. Côté]].
+
 **Lukas Wiśniewski (31), Pflegefachmann im Pflegeheim** — arbeitet in der Frühschicht und fährt mit dem Rad zur Arbeit, auch im Schnee. Bringt Hedwig MacKay jeden Nachmittag zur Bank am Eannaplatz.
 
 **Kayleigh O'Brien (29), Medizinische Fachangestellte** — sitzt am Empfang der Praxis von Dr. Côté und kennt jede Stimme am Telefon. Spielt sonntags Handball und kommt montags mit blauen Flecken. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Kayleigh O'Brien|Kurzprofile Praxis Dr. Côté]].
 
 **Lina Thiel (20), Auszubildende in der Pflege** — lernt im Pflegeheim und in der Pflegeschule am Krankenhaus. Liest den Bewohnern abends die Zeitung vor, die Rhian Llewellyn hinüberschickt.
 
+**Josephine Laurent (19), Auszubildende zur Medizinischen Fachangestellten** — lernt im zweiten Jahr in der Praxis von Dr. Côté und kommt jeden Tag in einem anderen Kleid, die Sneaker in derselben Farbe. Malt Kindern nach der Blutabnahme eine kleine Blume aufs Pflaster. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Josephine Laurent|Kurzprofile Praxis Dr. Côté]].
+
 #### Leise Verbindungen
 
-Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten auf. Robichaud führt das Heim, Wiśniewski bringt MacKay zur Bank, Thiel liest vor. Gips richtet die Knochen, Ehrhardt die Kinder, Nair die Zähne.
+Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten auf, Madden hält die Praxis zusammen, Laurent lernt bei allen. Robichaud führt das Heim, Wiśniewski bringt MacKay zur Bank, Thiel liest vor. Gips richtet die Knochen, Ehrhardt die Kinder, Nair die Zähne.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.2.*
 
@@ -1330,6 +1334,8 @@ Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten
 
 **Ilka Vaughan (46), Lehrerin an der Grundschule Kirchacker** — unterrichtet die dritte und vierte Klasse und geht mit jeder Klasse einmal zur Hauptwache und einmal zu den Pestgräbern. Wohnt drei Häuser von der Schule entfernt und kommt trotzdem zu spät.
 
+**Hélène Tétreault (46), Restauratorin** — pflegt die Wandmalereien in den Kirchen des Tals und steht dafür oft wochenlang auf einem Gerüst. Verheiratet mit Dr. Valérie Côté; im gemeinsamen Fachwerkhaus stehen Farbproben, Gerüstbretter und Bücher, und gekocht wird von ihr. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#V · Herkunft und Familie|Kurzprofile Praxis Dr. Côté]].
+
 **Steven Mackenzie (42), Elektriker bei den Stadtwerken** — läuft morgens hinaus zum Betriebshof an der Isabeaustraße und kümmert sich um die Laternen der Stadt, auch die alten im eigenen Viertel. Vater von Ella Mackenzie.
 
 **Gero Witt (41), Schreiner** — hat seine Werkstatt im Erdgeschoss eines Fachwerkhauses und macht Fenster, Türen und Klappläden nach den alten Mustern. Die roten Klappläden in der halben Straße sind von ihm. Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese.
@@ -1344,7 +1350,7 @@ Dr. Côté schreibt die Rezepte, Bertrand prüft sie, O'Brien ruft die Patienten
 
 #### Leise Verbindungen
 
-Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel die Rohre dahinter. Albrecht bringt Kuchen, Bonnet zeichnet die Häuser, Vaughan und Pelletier gehen mit den Kindern hinaus. Moran trägt die Zeitung, Ella zählt die Laternen.
+Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel die Rohre dahinter, Tétreault die Farben in den Kirchen. Albrecht bringt Kuchen, Bonnet zeichnet die Häuser, Vaughan und Pelletier gehen mit den Kindern hinaus. Moran trägt die Zeitung, Ella zählt die Laternen.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.3.*
 
@@ -1430,7 +1436,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, zwölf am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. elf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 63, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 43. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas.
+**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, vierzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 66, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
 
 ## Motorsport
 
