@@ -67,6 +67,8 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - [[Hausbuch_MacPherson_Hof]]
   - [[Hausbuch_MacPherson_Hof#Steckbrief]]
   - [[Hausbuch_MacPherson_Hof#1 · Grundstück]]
+- [[Kurzprofile_Praxis_Dr_Cote]]
+  - [[Kurzprofile_Praxis_Dr_Cote#V · Herkunft und Familie]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#2.1 · Altwiek]]
   - [[Oertliches_Netz_Fischerwiek#4 · Nach außen]]

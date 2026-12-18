@@ -21,6 +21,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - sitzt am Empfang der Praxis von Dr
 - Côté und kennt jede Stimme am Telefon
 - Spielt sonntags Handball und kommt montags mit blauen Flecken
+- Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Kayleigh O'Brien|Kurzprofile Praxis Dr
+- Côté]]
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Dr. Valérie Côté]] · [[Isabelle Bertrand]]

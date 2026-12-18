@@ -21,7 +21,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim
 - Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer
 - Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte
-- die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7)
+- Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Dr
+- Valérie Côté|Kurzprofile Praxis Dr
+- Côté]]
+- die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7)
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]] · [[Eannaplatz]]

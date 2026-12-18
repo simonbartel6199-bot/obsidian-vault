@@ -49,6 +49,8 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Gesellschaftsstruktur#Was der Vergleich zeigt]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#2 · Passbusse]]
+- [[Kurzprofile_Praxis_Dr_Cote]]
+  - [[Kurzprofile_Praxis_Dr_Cote#V · Herkunft und Familie]]
 - [[Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Fischerwiek#2.3 · Sveinssonstraße]]
