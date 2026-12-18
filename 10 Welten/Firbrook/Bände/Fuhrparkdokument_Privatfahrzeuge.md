@@ -51,7 +51,7 @@
 
 - **Fahrgestell und Motor:** VW Crafter 4MOTION, 2,0 l TDI mit 120 kW (163 PS), Achtgang-Automatik, Allrad mit Differenzialsperre an der Hinterachse.
 - **Maße und Massen:** 6.850 × 2.200 × 2.880 mm; fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg, daher Klasse C1 oder C (Simon hat C).
-- **Aufbau:** teilintegriert, zwei bis drei Schlafplätze, beheizte Heckgarage; darin Rennanzug und Helm.
+- **Aufbau:** teilintegriert, zwei bis drei Schlafplätze, beheizte Heckgarage.
 - **Stellplatz:** 3,5 × 8,5 m auf dem Kiesplatz, Zufahrt über den 3 m breiten Kiesweg vom Fenchelweg.
 - **Besonderheiten:** mit Hilfe der Familie gebraucht gekauft.
 
