@@ -390,3 +390,12 @@
 |---|---|---|---|---|---|---|
 | Zwölfstundenrennen | Juni; September; samstags; jedes Jahr | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Justine Maelle | Zeitangabe · Sport | An den Rennwochenenden von Juni bis September steht sie samstags und sonntags mit Justine am Kaffeewagen im Fahrerlager, einem umgebauten Citroën in Creme und Rosa, von sieben bis … |
 | Nachtzug | jedes Jahr; jeden Sommer | *(offen)* | *(offen)* | Kurzprofile Freundeskreis Justine Maelle | Zeitangabe · Sonstiges | Die Eltern schicken ihr jedes Jahr zum Geburtstag einen alten Fahrplan aus dem Laden, und die Schwester besucht sie jeden Sommer mit dem Nachtzug. |
+
+### Aus Organisationsband Feuerwehr · 2026-12-18
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Atemschutz-Belastungsübung | einmal im Jahr | *(offen)* | *(offen)* | OB Fw 7 | Zeitangabe · Übung | Übungsabende an der Hauptwache, auch für die Wache Nordwest; jährliche Atemschutz-Belastungsübung und Unterweisung; Maschinisten fahren einmal im Jahr jedes Fahrzeug, das sie fahre… |
+| Übungsabend Hauptwache | jeden Dienstag | *(offen)* | *(offen)* | OB Fw 11 | Zeitangabe · Übung | / Übungsabend Hauptwache / formelbasiert / jeden Dienstag / ab 19:30 / Hauptwache / |
+| Übungsabend Nordwest | jeden Donnerstag | *(offen)* | *(offen)* | OB Fw 11 | Zeitangabe · Übung | / Übungsabend Nordwest / formelbasiert / jeden Donnerstag / ab 19:30 / Wache Nordwest / |
+| Jahreshauptversammlung | November | *(offen)* | *(offen)* | OB Fw 11 | Zeitangabe · Versammlung | / Jahreshauptversammlung / formelbasiert / 4. Freitag im November / 19:00 / Hauptwache / |
