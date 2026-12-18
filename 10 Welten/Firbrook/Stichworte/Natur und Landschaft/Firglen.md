@@ -87,6 +87,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
   - [[Viertelband_Altstadt#13 · Menschen]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#I · Steckbrief]]
+  - [[Vollprofil_Simon_Bartel#VI · Wohnen]]
   - [[Vollprofil_Simon_Bartel#VII · Freunde]]
   - [[Vollprofil_Simon_Bartel#IX · Auftreten nach außen]]
   - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
