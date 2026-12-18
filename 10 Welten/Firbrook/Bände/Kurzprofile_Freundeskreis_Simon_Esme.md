@@ -205,7 +205,7 @@ Für Simon ist Cariad die jüngere Teamkollegin. An Rennwochenenden holt sie sic
 
 | Feld | |
 |---|---|
-| **Alter** | 30 (geboren 1996) |
+| **Alter** | 30 (geboren 14. Mai 1996) |
 | **Wohnort** | Main Street, Candlewick |
 | **Zuordnung** | Simons Renningenieur bei Firglen Racing |
 | **Beruf** | Fahrzeugingenieur |

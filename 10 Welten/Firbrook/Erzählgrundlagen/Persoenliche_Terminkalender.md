@@ -221,6 +221,7 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 18. April | Frédérique MacRae (2001) | [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae|Kurzprofile Freundeskreis Simon und Esme]] |
 | 19. April | Véronique Thibodeau (1972) | [[Kurzprofile_Charbonneau_Thibodeau#Véronique Thibodeau|Kurzprofile Familien Charbonneau und Thibodeau]] |
 | 6. Mai | Kira Pendleton (1997) | [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]] |
+| 14. Mai | Cole Bobby (1996) | [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]] |
 | 14. Mai | Justine Charbonneau (2000) | [[Vollprofil_Justine_Charbonneau|Vollprofil Justine]] |
 | 17. Mai | Maëlle Thibodeau (1998) | [[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle]] |
 | 7. Juni | Saoirse Lavoie (2001) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Saoirse Lavoie|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
