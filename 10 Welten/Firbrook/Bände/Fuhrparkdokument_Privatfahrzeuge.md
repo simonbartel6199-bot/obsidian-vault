@@ -23,11 +23,11 @@
 | Volvo | Simon Bartel | Elektroauto, geleast | 2026 (Modelljahr 2027) | Volvo EX30 P8 AWD | 4,23 × 1,84 × 1,55 m | Leergewicht 1.960 kg, zul. Gesamtmasse 2.335 kg | Mönchsufer 54, Kiesplatz |
 | Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, gebraucht | 2022 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
 | Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
-| Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 m × *(offen)* | *(offen)* | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
+| Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 × 1,62 m | Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
 | Camper | Justine Charbonneau | Kastenwagen, gebraucht | 2020 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
 | Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
 | E-3008 | Maëlle Thibodeau | Elektroauto | 2024 | Peugeot E-3008 Electric 210 | 4,54 × 1,90 × 1,64 m | Leergewicht 2.183 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
-| Rafale | Tristan Gallant | Plug-in-Hybrid, Jahreswagen | 2025 | Renault Rafale E-Tech 4x4 300 | 4,71 m lang | *(offen)* | Blandovikastraße 3, Unterstand vorn |
+| Rafale | Tristan Gallant | Plug-in-Hybrid, Jahreswagen | 2025 | Renault Rafale E-Tech 4x4 300 | 4,71 × 1,87 × 1,61 m | Leergewicht 2.009 kg, zul. Gesamtmasse 2.440 kg | Blandovikastraße 3, Unterstand vorn |
 | Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2024 | Sunlight IBEX auf VW Crafter 4MOTION | 5,99 m lang | zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
 | 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
 | Bonneville | Cilian MacPherson | Motorrad im Umbau zum Café-Racer | 1968 | Triumph Bonneville T120 | — | — | MacPherson-Hof, Werkstattecke der Scheune |
@@ -70,7 +70,7 @@
 #### Enyaq · Škoda Enyaq Coupé 85 · 2025 · Blandovikastraße 4, Einfahrt
 
 - **Antrieb:** Elektromotor an der Hinterachse, 210 kW (286 PS), 545 Nm; Batterie 77 kWh netto, Reichweite bis rund 590 km nach WLTP; 0–100 km/h in 6,7 s, Höchstgeschwindigkeit 180 km/h.
-- **Maße:** 4.658 mm lang, 1.879 mm breit.
+- **Maße und Massen:** 4.658 × 1.879 × 1.623 mm (mit Spiegeln 2.148 mm breit); Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg.
 - **Stellplatz:** nachts in der Einfahrt vor dem Carport an der Wallbox, tagsüber auf dem gemieteten Stellplatz vor dem Nordtor.
 
 #### Camper · Ahorn Camp CV 560 · 2020 · Blandovikastraße 4, Straßenrand
@@ -103,7 +103,7 @@
 #### Rafale · Renault Rafale E-Tech 4x4 300 · 2025 · Blandovikastraße 3, Unterstand
 
 - **Antrieb:** 1,2-l-Dreizylinder-Turbo mit zwei Elektromotoren, Systemleistung 221 kW (300 PS), 400 Nm; Allrad, Allradlenkung 4Control, Automatik; Batterie 22 kWh, bis 105 km elektrisch; 0–100 km/h in 6,4 s, Höchstgeschwindigkeit 175 km/h.
-- **Maße:** 4.710 mm lang.
+- **Maße und Massen:** 4.710 × 1.866 × 1.613 mm (mit Spiegeln 2.085 mm breit), Radstand 2.738 mm, Wendekreis 10,4 m; Leergewicht 2.009 kg mit Fahrer, zul. Gesamtmasse 2.440 kg.
 - **Stellplatz:** vorn unter dem Unterstand (rund 4 × 12 m) an der Wallbox.
 
 #### Campervan · Sunlight IBEX auf VW Crafter 4MOTION · 2024 · Blandovikastraße 3, Unterstand
