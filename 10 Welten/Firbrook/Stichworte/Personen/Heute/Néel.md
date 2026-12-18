@@ -1,9 +1,9 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: FB-P-00155
+id: FB-P-01563
 welt: "[[Firbrook]]"
-aliases: ["Ritter Néel", "FB-P-00155"]
+aliases: ["Ritter Néel", "FB-P-01563"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
@@ -18,6 +18,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 
 ## Stichworte
 - Die Jäger der Burg. 1420 geht das Haus ins Vorland zum Haus des Néel; der Turm wird Küche und Vorratshaus.
+- Haus des Richier: im Haus des Néel aufgegangen; die Nachfahren sind die Fitz-Néel in Neelville, darunter Amaury Fitz-Néel (63) und Bérénice Fitz-Néel (34).
 - mit dem Eintrag über Turold aus dem Haus des Néel, 1388 auf der Burg enthauptet
 - aus der verfallenen Burg des Hauses Néel bei Neelville; daneben die Urkunde über das Sühnegeld von 1253
 - 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
@@ -26,11 +27,10 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - Das Haus des Néel und die Burgmannen stammen von den Normannen ab, die es vor hundert Jahren erobert haben.
 - Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tier, das man bis zum Kessel brüllen hört.
 - Josce aus dem Haus des Néel antwortet, im Kessel könne man Käse und Ziegen ohnehin nicht unterscheiden.
-- Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel.
-- … weitere 21 Stellen in den Fundstellen
+- … weitere 22 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Neelville]]
+- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Bérénice Fitz-Néel]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]

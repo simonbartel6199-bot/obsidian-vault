@@ -21,6 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - bildet Hütehunde aus, für die Höfe der Stadt und für die Hirten auf den Almen, und hält dazu eine kleine Herde zum Üben
 - Gewinnt mit seinen Hunden jeden Sommer das Hüten auf dem Almfest und tut, als sei es ihm egal
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
+- Wie alle Asselin ein Nachfahre des Hauses Ascelin, das die Kornspeicher der Burg verwaltete
 - Kirchacker, an Muirnes Trift
 - Schafe und Hütehunde
 - (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)

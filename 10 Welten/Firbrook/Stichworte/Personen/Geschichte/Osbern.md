@@ -19,6 +19,7 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 ## Stichworte
 - Haus des Osbern
 - Osbern führt 1253 die Burgmannen auf die Totenmatten und wird gefangen. Eporedorix lässt ihn gegen seinen Eid frei; seitdem hält das Haus den Rittersaal für den Fürsten.
+- Haus des Osbern: die Familie FitzOsbern in der Stadt.
 - Ein spätgotischer Wohnturm, das Haus des Osbern, mit dem Rittersaal als ihrem Festraum.
 - Auf den Schwellen Taustäbe und die geschnitzte Inschrift „Gefangen hab ich Treu geschworn und hab sie seither nie verlorn · Osbern 1253“.
 - Im Giebeldreieck zwei gekuppelte Fenster und darüber ein Wappenstein des Hauses Osbern, der Zinnenturm unter einem Topfhelm.
@@ -26,8 +27,7 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 - Bildfelder zwischen den Fenstern: die Geschichte der Burg bis zu ihrer Bauherrin: die Normannen kommen über den Salzpass (1049), die Schlacht auf den Totenmatten (1253), Osbern schwört auf den Knien, das Turnier des Landfriedens (1290), Rhiannon ruft die Burgmannen zusammen (1420).
 - 1253 · An das Haus des Eporedorix: Nach der Schlacht auf den Totenmatten, in der Osbern, der Hauptmann der Burgmannen, unterliegt, nimmt der neue Fürst den Turm an sich und gibt ihn den Burgmannen nicht zurück.
 - Osbern kommt mit den Burgmannen und Bürgern aus der Stadt;
-- Fouque fällt unter seinem Banner, Osbern wird vom Pferd geholt;
-- … weitere 7 Stellen in den Fundstellen
+- … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]] · [[Salzpass]]

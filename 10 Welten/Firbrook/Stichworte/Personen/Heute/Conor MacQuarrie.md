@@ -19,7 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - trägt die Schlüssel zu allen sechs Wohntürmen und kennt jeden Riss im Mauerwerk
-- Urenkel des Kastellans Gordon MacQuarrie, der 1927 das Museum einrichtete; wohnt mit seiner Frau Aisling, Lehrerin an der Grundschule Unterstadt, und den Kindern Orla und Senan in Wohnturm 3 (Bauwerksbuch Burg 3.12)
+- Urenkel des Kastellans Gordon MacQuarrie, der 1927 das Museum einrichtete
+- Über eine Großmutter des 18
+- Jahrhunderts stammen die MacQuarrie in weiblicher Linie vom Haus des Ingelram ab
+- Conor wohnt mit seiner Frau Aisling, Lehrerin an der Grundschule Unterstadt, und den Kindern Orla und Senan in Wohnturm 3 (Bauwerksbuch Burg 3.12)
 - Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“
 
 ## Verbunden mit

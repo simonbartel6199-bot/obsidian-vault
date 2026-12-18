@@ -20,9 +20,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Architektin; hat das Haus mit dreißig von ihrer Großtante geerbt und den Betrieb Amber Prescott gelassen, weil sie lieber die Kuppelhauben restauriert
 - Steht öfter auf dem Gerüst als im Büro
+- Über das Haus des Néel auch eine Nachfahrin des Hauses Richier
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Amber Prescott]]
+- [[Klosterbrunn]] · [[Amber Prescott]] · [[Néel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]

@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 63 Jahre · Bewohner des größten Hauses am Anger · Eigentum · Anger · Neelville
 
 ## Stichworte
-- Nachfahre des Hauses Néel und Isabeau Fitz-Néels; bezahlt das Burgfest in *Caisteal Nèill* jedes Jahr zu einem guten Teil selbst und reitet bei den Ritterspielen den ersten Umzug
+- Nachfahre des Hauses Néel, in dem auch das Haus des Richier aufging, und Isabeau Fitz-Néels; bezahlt das Burgfest in *Caisteal Nèill* jedes Jahr zu einem guten Teil selbst und reitet bei den Ritterspielen den ersten Umzug
 - Grüßt die Stadt bei Festen auf der Burg mit einem Nicken, wie es sich für einen Vorländer gehört
 - Nachfahre des Hauses Néel, größtes Haus am Anger; bezahlt das Burgfest zu einem guten Teil selbst
 

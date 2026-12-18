@@ -19,6 +19,7 @@ Im Jahr 1188 beschließt der Burgmann Geoffroi, dass auch Ritter künftig Brück
 ## Stichworte
 - Haus des Geoffroi
 - Geoffroi führt 1188 den Brückenzoll für Ritter ein. Das Recht hat das Haus nie aufgegeben, nur nie mehr eingefordert.
+- Haus des Geoffroi: ausgestorben.
 - Haus Geoffroi
 - Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen.
 - um 1200 · Das Steinhaus: Der Burgmann Geoffroi baut sich ein Haus aus Stein, eines der ersten der Stadt.
