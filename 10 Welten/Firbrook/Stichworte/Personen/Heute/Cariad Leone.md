@@ -25,6 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team
 - Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest
 - Will die Serie gewinnen, bevor Morcant Griffin aufhört
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone|Kurzprofile Freundeskreis Simon und Esme]]
 - seine Teamkollegin bei Firglen Racing
 - Sie ist die Jüngere, er der Ruhigere; an Rennwochenenden gibt es morgens den Kaffee aus seinem Reisemobil
 - Den Teamchat füllt er mit Memes, sie mit Rundenzeiten

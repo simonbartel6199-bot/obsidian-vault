@@ -11224,21 +11224,6 @@
   "art": "tabelle"
  },
  {
-  "name": "Stella Julien",
-  "alter": 26,
-  "rolle": "Einsatzkraft",
-  "text": "Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal",
-  "band": "Organisationsband_Bergwacht",
-  "abschnitt": "Benannte Personen",
-  "kopf": [
-   "Organisationsband Bergwacht Firbrook",
-   "6 · Personal",
-   "Benannte Personen"
-  ],
-  "zeile": 293,
-  "art": "tabelle"
- },
- {
   "name": "Mackenzie Ekholm",
   "alter": 18,
   "rolle": "Anwärter",
@@ -30670,7 +30655,7 @@
   "name": "Cariad Leone",
   "alter": 22,
   "rolle": "Fahrerin, Startnummer 11",
-  "text": "Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört.",
+  "text": "Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone|Kurzprofile Freundeskreis Simon und Esme]].",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "3.2 · Firglen Racing, Candlewick",
   "kopf": [
