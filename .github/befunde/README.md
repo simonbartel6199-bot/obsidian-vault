@@ -1,6 +1,6 @@
-# Befunde – gemeinsames Prüfsystem (Version 2.0)
+# Befunde – gemeinsames Prüfsystem (Version 2.1)
 
-Vier Ergebnisquellen aus drei Prüfinstanzen prüfen denselben Kanon auf verschiedene Weise. Dieses
+Drei Ergebnisquellen aus zwei Prüfinstanzen prüfen denselben Kanon auf verschiedene Weise. Dieses
 Verzeichnis führt ihre Befunde in einem reproduzierbaren, nachvollziehbaren Bericht zusammen.
 Die unabhängigen Prüfungen bleiben unverändert: hier wird nur gelesen, nie korrigiert.
 
@@ -9,17 +9,20 @@ Die unabhängigen Prüfungen bleiben unverändert: hier wird nur gelesen, nie ko
 | Claude | Inhaltlich | `00 Inbox/Nachtprüfung JJJJ-MM-TT.md`, Abschnitte „Inhaltlich (Claude)“, „Alle Befunde“ und „Durch das Ausnahmenregister gedeckt“ |
 | ChatGPT | Technisch | `10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json` |
 | ChatGPT | Inhaltlich | `10 Welten/Firbrook/Werkzeuge/ChatGPT/stand.json` + dort genannter Bericht in `Prüfberichte/` |
-| Perplexity | Formal, Inhaltlich | `.github/formpruefung/form.py`, `.github/kanonabgleich/abgleich.py` (als Unterprozess) |
 
 Technische und inhaltliche Prüfung von ChatGPT sind zwei Methoden, aber keine zwei unabhängigen
-Instanzen. Die beiden Perplexity-Werkzeuge bilden zusammen eine Ergebnisquelle. Damit: drei
-Prüfinstanzen, vier Ergebnisquellen.
+Instanzen. Damit: zwei Prüfinstanzen, drei Ergebnisquellen.
+
+Formprüfung und Kanonabgleich waren bis 18.12.2026 eine eigene Ergebnisquelle (Perplexity). Sie laufen
+jetzt in der Nachtprüfung mit (`.github/nachtpruefung/werkzeuge/form.py` und `abgleich.py`); ihre Befunde
+kommen mit dem Bericht von Claude. Alte Einträge von Perplexity bleiben im Register, zählen aber nicht mehr
+für den Status (`STILLGELEGT` in `modell.py`).
 
 ## Aufruf
 
 ```
 python3 -I .github/befunde/gemeinsam.py <vault> [--datum JJJJ-MM-TT] [--md <datei>]
-        [--json <datei>] [--register <datei>] [--ohne-perplexity] [--warte-minuten N]
+        [--json <datei>] [--register <datei>] [--warte-minuten N]
 ```
 
 Ohne Angaben: Datum von heute, Bericht nach `00 Inbox/Befundbericht JJJJ-MM-TT.md`,
@@ -35,7 +38,7 @@ entsteht eine neue Revision desselben Tages.
 
 ## Ablauf
 
-1. **sammeln** (`quellen.py`) – liest alle vier Ergebnisquellen, prüft jede Eingabe, bildet je Quelle
+1. **sammeln** (`quellen.py`) – liest alle drei Ergebnisquellen, prüft jede Eingabe, bildet je Quelle
    einen Metadatensatz (Datum, Beginn/Ende soweit bekannt, geprüfter Commit, Berichtscommit,
    Laufstatus, Alter, Aktualität, Umfang, Vollständigkeit, Fehler) und eine Abdeckungsangabe.
    Fehlende oder defekte Dateien werden als Fehler geführt, nie als leere Befundliste.
@@ -70,7 +73,7 @@ für den unveränderten Ursprungsdatensatz.
   gedeckt, Bewusst offengelassen, Zurückgestellt, Außerhalb des Prüfumfangs, Behoben, Widerlegt,
   Nicht erneut geprüft.
 - Ursprungs-IDs werden unverändert übernommen (`ChatGPT` liefert `FB-CGPT-…`/`FB-MECH-…`).
-  Quellen ohne eigene IDs (Claude-Bericht, Perplexity) erhalten eine inhaltsbasierte Ersatzkennung
+  Der Claude-Bericht hat keine eigenen IDs; seine Befunde erhalten eine inhaltsbasierte Ersatzkennung
   `FP-…`; sie ist in den technischen Grenzen als Ersatzkennung ausgewiesen.
 
 ## Zuordnung
@@ -118,7 +121,7 @@ keine vollständige semantische Prüfung.
 python3 -m unittest discover -s .github/befunde/tests -v
 ```
 
-Die 15 Tests decken die im Auftrag genannten Situationen ab: gleicher Befund in anderer
+Die Tests decken die im Auftrag genannten Situationen ab: gleicher Befund in anderer
 Formulierung, zwei verschiedene Befunde im selben Dokument, fehlende Prüfinstanz, defektes JSON,
 veralteter Bericht, widersprüchliche Bewertungen, wiederauftretender behobener Befund,
 verschwundener Befund ohne Nachprüfung, ausnahmengedeckter Befund, bewusst ausgeschlossener Bereich,
@@ -132,7 +135,7 @@ Ursprungs-IDs und stabile IDs sowie technische und inhaltliche ChatGPT-Prüfung 
   bleiben getrennt und erscheinen höchstens als mögliche Überschneidung.
 - Ob eine Instanz einen Befund übernommen hat, wird aus Wortlautgleichheit geschlossen. Das ist ein
   Indiz, kein Beweis.
-- Der Claude-Bericht und die Perplexity-Werkzeuge liefern keine eigenen Befund-IDs; dort greift die
+- Der Claude-Bericht liefert keine eigenen Befund-IDs; dort greift die
   Ersatzkennung `FP-…`, die an den Wortlaut gebunden ist.
 - Angaben zur Prüfabdeckung sind nur so genau wie die Selbstauskunft der Quellen.
 - Die Kanonhoheit bleibt beim Auftraggeber. Das System schlägt vor, es korrigiert nichts.

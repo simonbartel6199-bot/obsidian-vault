@@ -8,6 +8,8 @@
 
 Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge/):
   konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
+  form.py (Tabellen, Codeblöcke, Abschnittsnummern, Kennungen) · abgleich.py (Stichwortnotiz gegen Quelle, Wohnort gegen Hausbuch);
+  beide am 18.12.2026 aus der Prüfstruktur von Perplexity übernommen
 Eigene Prüfungen: Summen im Zahlenregister, doppelte Termine im Terminregister, doppelte Personen im ID-Register,
 wörtlich doppelte Sätze in verschiedenen Bänden.
 Liest das Ausnahmenregister jeder Welt mit: Befunde, deren Kennzeichen (Funkrufname, Nummer, Name, Alias, typ,
@@ -44,6 +46,15 @@ TITEL = {
     'zahlenregister_summe': ('Fehler', 'Summe im Zahlenregister stimmt nicht'),
     'termin_doppelt': ('Dopplung', 'Termin mehrfach im Terminregister'),
     'person_doppelt': ('Dopplung', 'Person mehrfach im ID-Register'),
+    'tabelle_zeile_abweichend': ('Fehler', 'Tabellenzeile mit falscher Spaltenzahl'),
+    'zaun_offen': ('Fehler', 'Codeblock nicht geschlossen'),
+    'abschnitt_nummer_doppelt': ('Fehler', 'Abschnittsnummer doppelt'),
+    'kennung_unbekannt': ('Fehler', 'Kennung fehlt im Gebäudeführer'),
+    'bauwerk_abschnitt_fehlt': ('Fehler', 'Fundstelle im Bauwerksbuch fehlt'),
+    'quelle_fehlt': ('Fehler', 'Stichwortnotiz ohne Quelle'),
+    'quelle_unbekannt': ('Fehler', 'Quelle der Stichwortnotiz gibt es nicht'),
+    'zahl_nicht_belegt': ('Fehler', 'Zahl der Stichwortnotiz steht in keiner Quelle'),
+    'wohnsitz_nicht_im_haus': ('Widerspruch', 'Wohnort und Hausbuch passen nicht zusammen'),
     'satz_doppelt': ('Dopplung', 'derselbe Satz in mehreren Bänden'),
 }
 ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
@@ -262,7 +273,7 @@ def wort_in(k, text):
 
 # ---------- Lauf
 def lauf(vault, werkzeuge):
-    befunde, stoerungen, gedeckt = [], [], []
+    befunde, stoerungen, gedeckt, umfang = [], [], [], collections.Counter()
     regs = {}
 
     def add(welt, pruefung, item):
@@ -270,7 +281,8 @@ def lauf(vault, werkzeuge):
         if pruefung == 'fuhrpark' and isinstance(item, dict):
             stufe = {'Fehler': 'Fehler', 'Rückfrage': 'Hinweis'}.get(item.get('stufe'), 'Hinweis')
         b = {'welt': welt, 'pruefung': pruefung, 'stufe': stufe, 'titel': titel,
-             'text': kurz(item), 'fp': fp(welt, pruefung, item)}
+             'text': kurz(item),
+             'fp': fp(welt, pruefung, {k: v for k, v in item.items() if k != 'zeile'} if isinstance(item, dict) else item)}
         r = gedeckt_durch(item, titel, regs.get(welt))
         if r:
             b['ausnahme'] = r['element'] + (f" ({r['datum']})" if r['datum'] else '')
@@ -295,6 +307,14 @@ def lauf(vault, werkzeuge):
         if err: stoerungen.append(f'{welt} verlinkung: {err}')
         for k in ('links_ohne_ziel', 'abschnitt_fehlt', 'mehrdeutige_namen', 'alias_kollisionen'):
             for x in (d or {}).get(k, []): add(welt, k, x)
+        for skript in ('form.py', 'abgleich.py'):
+            d, err = lauf_json([W(skript), vault, rel])
+            if err: stoerungen.append(f'{welt} {skript[:-3]}: {err}')
+            for k, v in (d or {}).items():
+                if k == 'geprueft':
+                    for p, n in v.items(): umfang[(welt, p)] += n
+                else:
+                    for x in v: add(welt, k, x)
         if hat_baende and any(f.startswith('Namensregister') for f in os.listdir(baende)):
             d, err = lauf_json([W('namen.py'), 'stand', vault, rel])
             if err: stoerungen.append(f'{welt} namen: {err}')
@@ -315,7 +335,7 @@ def lauf(vault, werkzeuge):
         for x in (d or []):
             if x.get('widerspruch') and x['stufe'] in ('kanon', 'entwurf', 'vorbild'):
                 add(welt, 'kanonstatus', {'notiz': x['pfad'], 'befund': x['widerspruch']})
-    return befunde, stoerungen, gedeckt
+    return befunde, stoerungen, gedeckt, umfang
 
 
 def stand_lesen(vault):
@@ -341,7 +361,7 @@ def aenderungen(vault):
     return {'seit': seit, 'datum': st.get('datum'), 'dateien': out}
 
 
-def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=()):
+def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=None):
     alt = set(vorher.get('befunde', []))
     bekannt = 'befunde' in vorher  # ein leerer Stand ist ein Stand, nicht die erste Nacht
     jetzt = {b['fp'] for b in befunde}
@@ -381,6 +401,11 @@ def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=()):
               'Diese Befunde der Prüfskripte stehen als bewusste Ausnahme im Ausnahmenregister und zählen nicht als offen.', '',
               f'> [!note]- Gedeckte Befunde ({len(gedeckt)})']
         z += [f"> - {b['welt']} · {b['titel']}: {b['text']} ← *{b['ausnahme']}*" for b in gedeckt] + ['']
+    if umfang:
+        z += ['## Umfang von Formprüfung und Quellenabgleich', '',
+              'So viele Stellen wurden angesehen. Steht dort 0, wurde nichts geprüft; das heißt nicht, dass alles stimmt.', '',
+              '| Welt | Prüfung | Stellen |', '|---|---|---|']
+        z += [f'| {w} | {TITEL[p][1]} | {n} |' for (w, p), n in umfang.items()] + ['']
     if aend.get('dateien'):
         z += ['## Seit der letzten Nacht geändert', ''] + [f"- {a['datei']} (+{a['plus']} / −{a['minus']})" for a in aend['dateien']]
     return '\n'.join(z) + '\n', neu
@@ -398,9 +423,9 @@ def main():
     if args.cmd == 'lauf':
         datum = args.datum or dt.date.today().isoformat()
         wz = args.werkzeuge or os.path.join(v, '.github', 'nachtpruefung', 'werkzeuge')
-        befunde, stoer, gedeckt = lauf(v, wz)
+        befunde, stoer, gedeckt, umfang = lauf(v, wz)
         vorher = stand_lesen(v)
-        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v), gedeckt)
+        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v), gedeckt, umfang)
         ziel = os.path.join('00 Inbox', f'Nachtprüfung {datum}.md')
         open(os.path.join(v, ziel), 'w', encoding='utf-8').write(text)
         json.dump({'befunde': befunde, 'gedeckt': gedeckt}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)

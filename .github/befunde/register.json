@@ -23236,6 +23236,7 @@
    ]
   },
   "FB-GEM-000383": {
+   "abgeschlossen": true,
    "ausnahme": null,
    "beschreibung": "7,5 km – diese Zahl steht in keiner der genannten Quellen",
    "entities": [],
@@ -23266,7 +23267,7 @@
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Widerlegt",
    "titel": "zahl_nicht_belegt",
    "verlauf": [
     {
@@ -23282,6 +23283,13 @@
      "original": null,
      "quelle": "Perplexity",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-18",
+     "original": "Fehlalarm: 7,5 km steht in Vollprofil_Cilian_MacPherson Z. 180 und Vollprofil_Rhiannon_MacPherson Z. 196, beide unter „Fundstellen“ der Notiz genannt",
+     "quelle": "Claude",
+     "wert": "Widerlegt"
     }
    ]
   },
@@ -25619,6 +25627,7 @@
   "Claude|Inhaltlich|FP-811b9dbf620f": "FB-GEM-000227",
   "Claude|Inhaltlich|FP-814135f9d5fe": "FB-GEM-000228",
   "Claude|Inhaltlich|FP-816cece9b8f0": "FB-GEM-000400",
+  "Claude|Inhaltlich|FP-819b837353cb": "FB-GEM-000382",
   "Claude|Inhaltlich|FP-81d50820fde6": "FB-GEM-000229",
   "Claude|Inhaltlich|FP-821069204155": "FB-GEM-000401",
   "Claude|Inhaltlich|FP-829d3a733429": "FB-GEM-000230",

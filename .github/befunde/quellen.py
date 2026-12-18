@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Adapter: liest die vier Ergebnisquellen und überführt sie in das gemeinsame Modell.
+"""Adapter: liest die drei Ergebnisquellen und überführt sie in das gemeinsame Modell.
 
   Claude        technische und inhaltliche Nachtprüfung   (00 Inbox/Nachtprüfung <Datum>.md)
   ChatGPT       technische Python-Prüfengine              (Technische_Pruefung/latest.json)
   ChatGPT       inhaltliche Kanonprüfung                  (Werkzeuge/ChatGPT/stand.json + Prüfbericht)
-  Perplexity    Formprüfung und Kanonabgleich             (form.py, abgleich.py)
+
+Formprüfung und Quellenabgleich (bis 18.12.2026 eine eigene Quelle, Perplexity) laufen in der Nachtprüfung mit.
 
 Jeder Adapter gibt ein Bündel zurück: befunde, meta, abdeckung. Fehlt eine Quelle oder ist
 sie beschädigt, wird das als Zustand gemeldet und nicht als leere Befundliste ausgegeben.
@@ -17,7 +18,6 @@ import os
 import re
 import subprocess
 import sys
-import tempfile
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -26,16 +26,6 @@ from modell import (AUSNAHME, BEHOBEN, METHODEN, OFFEN, SCHWERE_UNBEKANNT, VERDA
 
 KANON_WURZEL = '10 Welten/Firbrook'
 BERICHTE = '10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte'
-
-# Schweregrade der Perplexity-Prüfungen, bewusst je Prüfung festgelegt
-SCHWERE_PRUEFUNG = {
-    'tabelle_zeile_abweichend': 'Mittel', 'zaun_offen': 'Hoch',
-    'abschnitt_nummer_doppelt': 'Gering', 'kennung_unbekannt': 'Mittel',
-    'bauwerk_abschnitt_fehlt': 'Gering', 'quelle_unbekannt': 'Mittel',
-    'quelle_fehlt': 'Gering', 'zahl_nicht_belegt': 'Gering',
-    'wohnsitz_nicht_im_haus': 'Mittel',
-}
-METHODE_PRUEFUNG = {'formpruefung': 'Formal', 'kanonabgleich': 'Inhaltlich'}
 
 
 # ---------------------------------------------------------------- Hilfsmittel
@@ -203,7 +193,7 @@ def claude(vault, zyklus):
         if m:
             commit = m.group(2)
     offen = neu = erledigt = gedeckt = None
-    m = re.search(r'(\d+)\s+Befunde offen,\s*\*{0,2}(\d+)\*{0,2}\s+neu,\s*(\d+)\s+seit der letzten Nacht erledigt;'
+    m = re.search(r'(\d+)\s+Befunde offen,\s*\*{0,2}(\d+)\*{0,2}\s+neu\*{0,2},\s*(\d+)\s+seit der letzten Nacht erledigt;'
                   r'\s*(\d+)\s+weitere sind durch das Ausnahmenregister gedeckt', text)
     if m:
         offen, neu, erledigt, gedeckt = (int(g) for g in m.groups())
@@ -238,6 +228,7 @@ def claude(vault, zyklus):
     # offene Befunde: Callouts je Prüfung, Bullet je Befund
     teil = text.split('## Alle Befunde', 1)[-1]
     teil = teil.split('## Durch das Ausnahmenregister gedeckt', 1)[0]
+    stufen = dict(re.findall(r'^\| [^|]+ \| ([^|]+) \| (Widerspruch|Fehler|Dopplung|Hinweis) \| \d+ \|$', text, re.M))
     kategorie = None
     for zeile in teil.splitlines():
         m = re.match(r'^>\s*\[!note\]-\s*(.+?)\s*·\s*(.+?)\s*\((\d+)\)\s*$', zeile)
@@ -249,8 +240,8 @@ def claude(vault, zyklus):
             inhalt = m.group(1)
             befunde.append(neuer_befund(
                 'Claude', 'Inhaltlich', kategorie, inhalt,
-                title=kategorie, severity=schweregrad('Claude', _claude_stufe(inhalt, kategorie)),
-                severity_original=_claude_stufe(inhalt, kategorie),
+                title=kategorie, severity=schweregrad('Claude', _claude_stufe(inhalt, kategorie, stufen)),
+                severity_original=_claude_stufe(inhalt, kategorie, stufen),
                 status=OFFEN, status_original='offen',
                 files=_claude_dokumente(inhalt), locations=_claude_zeilen(inhalt),
                 entities=_claude_entitaeten(inhalt), evidence=inhalt,
@@ -311,11 +302,13 @@ def claude(vault, zyklus):
             'abdeckung': abdeckung}
 
 
-def _claude_stufe(inhalt, kategorie):
-    """Claude nennt die Stufe teils im Text (stufe: Rückfrage), sonst gibt sie der Prüfname."""
+def _claude_stufe(inhalt, kategorie, stufen=None):
+    """Claude nennt die Stufe teils im Text (stufe: Rückfrage), sonst die Tabelle „Gesamtstand“ oder der Prüfname."""
     m = re.search(r'\bstufe:\s*(\w+)', inhalt)
     if m:
         return m.group(1)
+    if stufen and kategorie in stufen:
+        return stufen[kategorie]
     for stufe in ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis'):
         if kategorie and stufe.lower() in kategorie.lower():
             return stufe
@@ -524,82 +517,10 @@ def chatgpt_inhaltlich(vault, zyklus):
             'bericht': bericht_rel}
 
 
-# ---------------------------------------------------------------- Perplexity
-
-def _starte(skript, vault, bereich):
-    with tempfile.NamedTemporaryFile('r', suffix='.json', delete=False) as tmp:
-        ziel = tmp.name
-    try:
-        r = subprocess.run([sys.executable, '-I', skript, vault, bereich, '--json', ziel],
-                           capture_output=True, text=True, timeout=900)
-        if r.returncode != 0:
-            return None, f'Fehler {r.returncode}: {(r.stderr or "").strip()[:200]}'
-        with open(ziel, encoding='utf-8') as f:
-            return json.load(f), None
-    except (OSError, subprocess.SubprocessError, ValueError) as e:
-        return None, f'{type(e).__name__}: {e}'
-    finally:
-        if os.path.exists(ziel):
-            os.unlink(ziel)
-
-
-def perplexity(vault, zyklus):
-    befunde, metas, abdeckungen, fehler = [], [], [], []
-    for ordner, skript in (('formpruefung', 'form.py'), ('kanonabgleich', 'abgleich.py')):
-        pfad = os.path.join(vault, '.github', ordner, skript)
-        rel = os.path.relpath(pfad, vault).replace(os.sep, '/')
-        if not os.path.exists(pfad):
-            fehler.append(f'{rel} fehlt')
-            metas.append(meta('Perplexity', METHODE_PRUEFUNG[ordner], fehler=[f'{rel} fehlt'],
-                              laufstatus='fehlgeschlagen', zyklus=zyklus))
-            continue
-        d, f = _starte(pfad, vault, '10 Welten')
-        if d is None:
-            fehler.append(f'{rel}: {f}')
-            metas.append(meta('Perplexity', METHODE_PRUEFUNG[ordner], fehler=[f], laufstatus='fehlgeschlagen', zyklus=zyklus))
-            continue
-        regeln, null_treffer, treffer = 0, [], 0
-        for pruefung, liste in d.items():
-            if not isinstance(liste, list):
-                continue
-            regeln += 1
-            if not liste:
-                null_treffer.append(pruefung)
-            for x in liste:
-                if not isinstance(x, dict):
-                    continue
-                treffer += 1
-                text = x.get('text') or x.get('fundstelle') or ''
-                befunde.append(neuer_befund(
-                    'Perplexity', METHODE_PRUEFUNG[ordner], pruefung, text,
-                    title=pruefung, severity=SCHWERE_PRUEFUNG.get(pruefung, SCHWERE_UNBEKANNT),
-                    severity_original=None, status=OFFEN, status_original='offen',
-                    files=[x['notiz']] if x.get('notiz') else [],
-                    locations=[{'zeile': x.get('zeile'), 'bis': None}] if x.get('zeile') else [],
-                    evidence=text, source_commit=git_kopf(vault),
-                    first_seen=zyklus, last_seen=zyklus, original=x))
-        metas.append(meta('Perplexity', METHODE_PRUEFUNG[ordner], datum=zyklus,
-                          commit=git_kopf(vault), bericht_commit=git_commit_datei(vault, rel),
-                          laufstatus='abgeschlossen', umfang=f'{regeln} Regeln, {treffer} Befunde',
-                          vollstaendigkeit='unbekannt', zyklus=zyklus))
-        abdeckungen.append({'zustand': 'Teilweise bekannt',
-                            'inventarisiert': d.get('zusammenfassung', {}).get('dokumente'),
-                            'gelesen': d.get('zusammenfassung', {}).get('dokumente'),
-                            'technisch_geprueft': None, 'inhaltlich_geprueft': None,
-                            'uebergreifend': None, 'regeln_ausgefuehrt': regeln,
-                            'datensaetze': treffer, 'regeln_fehlgeschlagen': 0,
-                            'regeln_null_treffer': len(null_treffer),
-                            'ungepruefte_bereiche': 'unbekannt',
-                            'hinweis': 'eigene Prüfungen; Regeln mit null Treffern sind ausgeführt, '
-                                       'aber ohne geprüften Sachverhalt',
-                            'null_treffer_regeln': null_treffer})
-    return {'befunde': befunde, 'metas': metas, 'abdeckungen': abdeckungen, 'fehler': fehler}
-
-
 # ---------------------------------------------------------------- Sammeln
 
-def sammeln(vault, zyklus, mit_perplexity=True):
-    """Führt alle vier Ergebnisquellen zusammen. Gibt Befunde, Quellenmetas, Abdeckung zurück."""
+def sammeln(vault, zyklus):
+    """Führt alle drei Ergebnisquellen zusammen. Gibt Befunde, Quellenmetas, Abdeckung zurück."""
     befunde, metas, abdeckungen, bewertungen, berichte = [], [], [], [], {}
     for ergebnis in (claude(vault, zyklus), chatgpt_technisch(vault, zyklus),
                      chatgpt_inhaltlich(vault, zyklus)):
@@ -611,14 +532,6 @@ def sammeln(vault, zyklus, mit_perplexity=True):
             bewertungen.extend(ergebnis['bewertungen'])
         if ergebnis.get('bericht'):
             berichte['chatgpt_inhaltlich'] = ergebnis['bericht']
-    if mit_perplexity:
-        pe = perplexity(vault, zyklus)
-        befunde.extend(pe['befunde'])
-        metas.extend(pe['metas'])
-        for a, m in zip(pe['abdeckungen'], pe['metas']):
-            abdeckungen.append(dict(a, quelle='Perplexity', methode=m['methode']))
-        # Fehler stehen schon in der Meta des fehlgeschlagenen Werkzeugs (pe['metas']);
-        # eine zweite Fehler-Meta würde dieselbe Störung doppelt ausweisen.
     for b in befunde:
         b['first_seen'] = b['first_seen'] or None
         b['last_seen'] = b['last_seen'] or zyklus

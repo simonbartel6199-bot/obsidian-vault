@@ -80,14 +80,6 @@ def bericht(daten):
           '|---|---|---|---|---|---|---|']
     zeilen = []
     for m in metas:
-        # Die beiden eigenen Perplexity-Werkzeuge bilden zusammen eine Ergebnisquelle.
-        if m['quelle'] == 'Perplexity' and zeilen and zeilen[-1]['quelle'] == 'Perplexity':
-            zeilen[-1]['methode'] += ' + ' + m['methode']
-            zeilen[-1]['aktualitaet'] = (zeilen[-1]['aktualitaet']
-                                         if zeilen[-1]['aktualitaet'] == m['aktualitaet']
-                                         else 'unterschiedlich')
-            zeilen[-1]['umfang'] = f"{zeilen[-1].get('umfang') or 'unbekannt'}; {m.get('umfang') or 'unbekannt'}"
-            continue
         zeilen.append(dict(m))
     for m in zeilen:
         z.append(f"| {m['quelle']} | {m['methode']} | {m['datum'] or 'unbekannt'} | "
@@ -95,8 +87,7 @@ def bericht(daten):
                  f"{m['aktualitaet']} | {m['laufstatus'] or 'unbekannt'} | {kuerzen(m.get('umfang') or 'unbekannt', 70)} |")
     z += ['', f"Eindeutige Prüfinstanzen: {len({m['quelle'] for m in metas})}; "
               f"Ergebnisquellen: {len(zeilen)}. Technische und inhaltliche Prüfung von ChatGPT "
-              f"zählen als zwei Methoden, nicht als zwei unabhängige Prüfinstanzen; die beiden "
-              f"eigenen Perplexity-Werkzeuge bilden zusammen eine Ergebnisquelle.", '']
+              f"zählen als zwei Methoden, nicht als zwei unabhängige Prüfinstanzen.", '']
     if daten['fehlende_quellen']:
         z += [f"Fehlend oder nicht verwendbar: {', '.join(daten['fehlende_quellen'])}. "
               f"Der Bericht ist deshalb vorläufig.", '']
@@ -193,7 +184,7 @@ def bericht(daten):
     z += ['## 8 · Ausschließlich von einer Prüfinstanz erkannt', '',
           'Getrennt je Prüfinstanz. Die vollständigen Wortlaute stehen im Befundregister; hier die '
           'Zählung und die Befunde der kleineren Quellen vollständig.', '']
-    for quelle in ('Perplexity', 'ChatGPT', 'Claude'):
+    for quelle in ('ChatGPT', 'Claude'):
         eigene = [b for b in g if b['quellen'] and {q['source'] for q in b['quellen']} == {quelle}]
         z += [f'### {quelle} ({len(eigene)})', '']
         if not eigene:

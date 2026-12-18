@@ -16,7 +16,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from modell import (AUSNAHME, BEHOBEN, BESTAETIGT, NEU, NICHT_GEPRUEFT, OFFEN, SCHWERE_RANG,
-                    SCHWERE_UNBEKANNT, STRITTIG, VERDACHT, WIDERLEGT, norm)
+                    SCHWERE_UNBEKANNT, STILLGELEGT, STRITTIG, VERDACHT, WIDERLEGT, norm)
 from zuordnung import aehnlichkeit, merkmale
 
 SCHEMA = 2
@@ -67,6 +67,7 @@ def _schluessel(befund):
 
 
 def _status_gemeinsam(mitglieder, verlauf):
+    mitglieder = [m for m in mitglieder if m.get('source') not in STILLGELEGT]
     staende = {m['status'] for m in mitglieder if m['status']}
     if not staende:
         return NICHT_GEPRUEFT

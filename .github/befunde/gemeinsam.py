@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Gemeinsames Firbrook-Prüfsystem 2.0: führt die Befunde der drei Prüfinstanzen zusammen.
+"""Gemeinsames Firbrook-Prüfsystem 2.0: führt die Befunde der beiden Prüfinstanzen zusammen.
 
   gemeinsam.py <vault> [--datum JJJJ-MM-TT] [--md <datei>] [--json <datei>]
-               [--register <datei>] [--ohne-perplexity] [--warte-minuten N] [--keine-sperre]
+               [--register <datei>] [--warte-minuten N] [--keine-sperre]
 
-Vier Ergebnisquellen aus drei Prüfinstanzen:
-  Claude      technische und inhaltliche Nachtprüfung
+Drei Ergebnisquellen aus zwei Prüfinstanzen:
+  Claude      technische und inhaltliche Nachtprüfung, mit Formprüfung und Quellenabgleich
   ChatGPT     technische Prüfengine
   ChatGPT     inhaltliche Kanonprüfung
-  Perplexity  Formprüfung und Kanonabgleich
 
 Ablauf: sammeln (quellen.py) → Ausnahmen zuordnen (ausnahmen.py) → gruppieren (zuordnung.py)
 → Register und Historie fortschreiben (register.py) → Bericht bauen (bericht.py).
@@ -77,7 +76,6 @@ def quelle_vollstaendig(vault, zyklus):
     d2, _ = quellen.lies_json(os.path.join(vault, quellen.KANON_WURZEL, 'Werkzeuge/ChatGPT/stand.json'))
     ta = (d2 or {}).get('daily_audit') or {}
     stand['ChatGPT inhaltlich'] = ta.get('date') == zyklus
-    stand['Perplexity'] = os.path.exists(os.path.join(vault, '.github', 'befunde', 'gemeinsam.py'))
     return stand
 
 
@@ -228,7 +226,6 @@ def hauptlauf(argv):
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', zyklus):
         sys.exit('Datum bitte als JJJJ-MM-TT angeben')
     warte = int(arg('--warte-minuten', '0'))
-    mit_perplexity = '--ohne-perplexity' not in argv
 
     sperrpfad = os.path.join(vault, '.github', 'befunde', '.sperre')
     os.makedirs(os.path.dirname(sperrpfad), exist_ok=True)
@@ -240,7 +237,7 @@ def hauptlauf(argv):
             sys.exit('Ein anderer Lauf schreibt gerade den gemeinsamen Stand. Nichts geändert.')
     try:
         warten(vault, zyklus, warte)
-        gesammelt = quellen.sammeln(vault, zyklus, mit_perplexity)
+        gesammelt = quellen.sammeln(vault, zyklus)
         befunde = [modell.ids_setzen(b) for b in gesammelt['befunde']]
 
         eintraege, fehler_ausnahmen = ausnahmen_modul.lesen(vault)

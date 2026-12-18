@@ -29,6 +29,9 @@ STATUS = (NEU, OFFEN, BESTAETIGT, STRITTIG, VERDACHT, INFO_LUECKE, AUSNAHME, BEW
 
 METHODEN = ('Technisch', 'Inhaltlich', 'Formal')
 QUELLEN = ('Claude', 'ChatGPT', 'Perplexity')
+# Stillgelegte Quellen: ihre alten Einträge bleiben im Register, zählen aber nicht mehr für den Status.
+# Perplexitys Prüfungen laufen seit 18.12.2026 in der Nachtprüfung (Claude) mit.
+STILLGELEGT = ('Perplexity',)
 
 # Abbildung der Quellwerte auf die gemeinsame Klassifikation.
 # Der Schlüssel ist klein geschrieben und ohne Akzente; der Originalwert bleibt erhalten.
