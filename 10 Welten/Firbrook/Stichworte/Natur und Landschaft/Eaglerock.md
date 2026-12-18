@@ -44,5 +44,7 @@ Gipfel · Westen, ca. 2.715 m
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#8 · Vom Auftrieb bis zum Abtrieb]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

@@ -25,3 +25,5 @@ Unterstand an der Ringstraße · Westen, unter dem Eaglerock, ca. 1.931 m
 ## Fundstellen
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#6 · Hütten]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]

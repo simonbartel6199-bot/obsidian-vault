@@ -31,3 +31,5 @@ Bergwald unter dem Lärchengipfel, im Herbst golden · Gebirge, Osthang
   - [[Natur-und-Klimaband#2.3 Gebirge]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#9 · Bergwald und Schutzwald]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]

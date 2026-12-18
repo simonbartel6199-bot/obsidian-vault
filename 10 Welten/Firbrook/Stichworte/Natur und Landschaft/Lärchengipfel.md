@@ -33,3 +33,5 @@ Gipfel · Osten, ca. 2.793 m
   - [[Bauwerksbuch_Burg#3.18 · Jugendherberge]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
