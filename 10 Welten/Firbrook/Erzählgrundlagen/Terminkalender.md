@@ -310,7 +310,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Letzter Samstag vor den Sommerferien, 17–23 Uhr (Juni oder Juli) — Bandabend der Bands aus dem Jugendzentrum** · Festwiese · Jugendzentrum · *formelbasiert* (Ferienkalender Rheinland-Pfalz) · für alle
 
-**Nach dem Finale der Playoffs — NFL-Draft** · *(Ort offen)* · National Football League · *lose*
+**Nach dem Finale der Playoffs — NFL-Draft** · außerhalb des Tals, am Sitz der Liga · National Football League · *lose*
 
 **Juni bis September, je Lauf nach dem [[Rennkalender]] — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays** · Rennstrecke · Serien, Automobilclub Salzpass und Glenhaven Ring GmbH; Betreiber und Clubs · *lose* (Band [[Rennkalender]]) · für alle mit Karte
 

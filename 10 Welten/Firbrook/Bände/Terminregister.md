@@ -1,4 +1,4 @@
-# Terminregister *(Entwurf)*
+# Terminregister
 
 **Zweck:** sammelt alle Feste, Veranstaltungen, Saisons und wiederkehrenden Elemente, die in den Kanondokumenten stehen, damit der spätere Terminkalender der Stadt daraus gefüllt werden kann und nichts doppelt angelegt wird. Das Register läuft mit: Jedes neue Fest und jede neue Veranstaltung, die in einem Dokument entsteht, wird hier im selben Schritt eingetragen.
 
@@ -312,7 +312,7 @@
 | ✓ Martinsfeuer und Martinsumzug | 11. November ab 17:00 | jährlich wechselnd Stadtplatz und Burg | Stadt; abgesichert von der Feuerwehr | OB Fw 11 |
 | ✓ Gedenken an die Verschleppten des Raben, die Pfarrerin liest die überlieferten Namen | 1. Sonntag im November | Neelville, Stein neben dem Kirchhoftor | Pfarrerin Ylva Rousseau | Ortsband Neelville |
 | ✓ Lichter an den Pestgräbern von 1566 | Allerseelen, 2. November, abends | Kirchacker, Kirchhof der Feldkirche | Leute von Kirchacker | Viertelband Kirchacker 2 |
-| ✓ NFL-Draft | nach dem Finale der Playoffs | *(Ort offen)* | National Football League | Ligenband 1 |
+| ✓ NFL-Draft | nach dem Finale der Playoffs | außerhalb des Tals, am Sitz der Liga | National Football League | Ligenband 1 |
 | ✓ Skibörse | im November | Talstation der Seilbahn (ST-46) | SC Firbrook | Buch der kleinen Vereine |
 | ✓ Abrudern mit Bootstaufe | im Oktober | Bootshaus an der Firwater | Ruderclub Firwater | Buch der kleinen Vereine |
 | ✓ Hüttenschluss mit Bergmesse | im September | Karseehütte (ST-50) | Bergsteigerverein Firbrook | Buch der kleinen Vereine |
@@ -366,7 +366,7 @@
 
 ---
 
-## 5 · Zur Klärung *(offen)*
+## 5 · Zur Klärung
 
 
 ---
