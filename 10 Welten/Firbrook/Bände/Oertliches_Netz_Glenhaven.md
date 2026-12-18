@@ -78,6 +78,7 @@
 | Christian Steifen ↔ Duncan Rideout | arbeiten oft zusammen; Rideout richtet die Balken, Steifen schließt das Dach |
 | Kendra Penney ↔ Duncan Rideout | stellvertretende Wehrführerin und Wehrführer der Dorfwehr |
 | Wade Coombs → Duncan Rideout | Gerätewart der Wehr, die Rideout führt |
+| Saoirse Lavoie → Wade Coombs | Gesellin in seiner Werkstatt; er ruft sie zuerst an (Gartenfeld) |
 | Struan Lyons → Duncan Rideout | fährt in seiner Dorfwehr als Maschinist das TLF |
 | Kendra Penney ↔ Holly Brennan | Penney hat die halbe Kita schon einmal in den Fahrersitz des StLF gesetzt |
 | Gilles Arsenault → Kendra Penney | schließt an Rennwochenenden erst, wenn der letzte Streckenposten gegessen hat; Penney koordiniert die Posten |

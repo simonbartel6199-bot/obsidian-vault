@@ -135,6 +135,7 @@
 | Wade Coombs → Cilian MacPherson | hat ihn zum Land- und Baumaschinenmechatroniker ausgebildet; holt ihn, wenn in der Werkstatt jemand fehlt |
 | Ariane Dufour ↔ Rhiannon MacPherson | befreundet seit der Grundschule, saßen jeden Morgen nebeneinander im Schulbus |
 | Kyle Giguère ↔ Rhiannon MacPherson | befreundet über das Vieh; hilft nachts beim Kalben, sie steigt im Sommer zu ihm auf die Ollersalm (Glenhaven) |
+| Ciannait Cormier → Bruder Dominic | Brauerin in seiner Klosterbrauerei; übernimmt die Kessel, wenn er Führungen hat (Klosterbrunn) |
 | Iolo Asselin → MacPherson-Hof | hat die Hütehunde des Hofs ausgebildet und Rhiannon die Arbeit mit ihnen beigebracht (Kirchacker) |
 | Frédérique MacRae → Rhiannon MacPherson | hat ihr den Blumen-Sleeve und den Espressokocher gestochen |
 
