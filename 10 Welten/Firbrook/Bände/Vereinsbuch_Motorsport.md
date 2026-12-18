@@ -174,7 +174,7 @@
 
 **Marcella Renault (58), Teamchefin** — Fahrlehrerin aus Neelville; gründete das Team, als ihr ehemaliger Fahrschüler Silvester Asselin unbedingt Rennen fahren wollte, und bringt seitdem den Nachwuchs des Dorfs zum Club. Steht bei jedem Rennen mit der Stoppuhr ihres Vaters an der Boxenmauer, obwohl die Zeitnahme alles misst. Will einmal den Titel der Klasse ins Dorf holen. Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Marcella Renault|Kurzprofile Freundeskreis Justine und Maëlle]].
 
-**Maëlle Thibodeau (28), Fahrerin, Startnummer 9** — siehe Vollprofil.
+**Maëlle Thibodeau (28), Fahrerin, Startnummer 9** — fährt den BMW M2 Racing „Mirage“; siehe Vollprofil.
 
 **Silvester Asselin (41), Fahrer, Startnummer 62** — Busfahrer im Regionalverkehr aus Neelville; kennt jede Kurve im Tal aus der Fahrerkabine und fährt im Rennen so gleichmäßig, dass man seine Rundenzeiten untereinander schreiben könnte. Spielt im Winter Curling. Will seiner früheren Fahrlehrerin einmal den Sieg in der Klasse schenken. Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]].
 

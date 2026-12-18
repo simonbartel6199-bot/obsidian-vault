@@ -157,6 +157,7 @@ Beide gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen un
 #### BMW #9 · BMW M2 Racing · aktuelle Generation · Neelville, beim Team
 
 - **Team und Fahrerin:** Racing Neelville, Maëlle Thibodeau, Startnummer 9; Design „NAPA Auto Parts #9“.
+- **Name:** Mirage.
 - **Motor und Antrieb:** 2,0-l-Vierzylinder-Turbo mit 1.998 cm³, 230 kW (313 PS), 420 Nm; Automatik mit Software von BMW M Motorsport, mechanisches Sperrdifferenzial mit eigener Kühlung, Hinterradantrieb; Höchstgeschwindigkeit über 270 km/h.
 - **Maße und Massen:** 4.587 × 2.068 × 1.369 mm, Radstand 2.747 mm; 1.498 kg.
 - **Klasse:** BMW M2 Cup, Einheitsfahrzeug.
