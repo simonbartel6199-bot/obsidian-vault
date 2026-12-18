@@ -21,7 +21,7 @@ Sonntag im Juni — Tag der offenen Tür der Polizeiinspektion · Polizeiinspekt
 
 ## Fundstellen
 - [[Terminregister]]
-  - [[Terminregister#3 · Ohne Rahmen]]
+  - [[Terminregister#Sommer]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Tag der offenen Tür der Polizeiinspektion]]
   - [[Organisationsband_Polizei#Feste und Jahrestage]]

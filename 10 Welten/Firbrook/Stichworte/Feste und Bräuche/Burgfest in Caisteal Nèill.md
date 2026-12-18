@@ -29,7 +29,7 @@ NVW3 · Dampfzug, Burgfest und Gäste *(rein wirtschaftlich)*
 
 ## Fundstellen
 - [[Terminregister]]
-  - [[Terminregister#3 · Ohne Rahmen]]
+  - [[Terminregister#Sommer]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#7 · Bewusst offen gelassen]]
 - [[Buch_der_Menschen_Doerfer]]

@@ -48,7 +48,7 @@ Das Haus des Néel führt das Vorland durch die Fehden bis zum Landfrieden 1290;
 - [[Terminkalender]]
   - [[Terminkalender#Im Jahr]]
 - [[Terminregister]]
-  - [[Terminregister#3 · Ohne Rahmen]]
+  - [[Terminregister#Sommer]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#1 · Überblick]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
