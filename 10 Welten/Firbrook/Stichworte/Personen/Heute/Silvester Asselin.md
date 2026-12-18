@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 41 Jahre · Busfahrer im Regionalverkehr · Gassen · 62 · Fahrer · Fahrer, Startnummer 62 · Neelville
 
 ## Stichworte
-- fährt für Racing Neelville einen BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport)
+- fährt für Racing Neelville einen BMW M2 Racing in der Klasse BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport)
 - Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]]
 - BMW M2 Cup
 - BMW M2 Cup
