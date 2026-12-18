@@ -6,7 +6,7 @@
 
 **Zweck:** die wiederkehrenden Termine der sieben, je Person an einer Stelle. Er beantwortet, wo jemand an einem beliebigen Tag gerade ist.
 
-**Aufnahmekriterium:** nur feststehende Termine — Arbeitszeiten, Dienste, Gottesdienste, Übungen, Rennen, Vereinstermine mit fester Regel. Private Gewohnheiten und regelmäßige Unternehmungen allein oder mit anderen stehen nicht hier ([[Vollprofile|Vollprofil]], Kapitel XIV). Einmalige Termine stehen in den Chroniken *(offen)*.
+**Aufnahmekriterium:** nur feststehende Termine — Arbeitszeiten, Dienste, Gottesdienste, Übungen, Rennen, Vereinstermine mit fester Regel. Private Gewohnheiten und regelmäßige Unternehmungen allein oder mit anderen stehen nicht hier ([[Vollprofile|Vollprofil]], Kapitel XIV). Einmalige Termine stehen in den Chroniken ([[Chronik_Firbrook|Chronik]], [[Einsatzchronik_Firbrook|Einsatzchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]], [[Sportchronik_Firbrook|Sportchronik]]).
 
 **Uhrzeiten:** Laufende Termine stehen immer mit fester Uhrzeit.
 
