@@ -184,7 +184,6 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#IV · Beruf]]
   - [[Vollprofil_Simon_Bartel#V · Herkunft und Familie]]
-  - [[Vollprofil_Simon_Bartel#VI · Wohnen]]
   - [[Vollprofil_Simon_Bartel#XI · Essen und Ernährung]]
   - [[Vollprofil_Simon_Bartel#XIII · Fortbewegung]]
   - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]
