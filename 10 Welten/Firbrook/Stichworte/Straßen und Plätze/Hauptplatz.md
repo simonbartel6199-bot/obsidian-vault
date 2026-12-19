@@ -59,6 +59,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Natur-und-Klimaband#Sonderlagen]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
+  - [[Oeffentliches_Netz#6.9 · Der Baum für den Brunnen]]
 - [[Oertliches_Netz_Neustadt]]
   - [[Oertliches_Netz_Neustadt#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Neustadt#2.1 · Am Hauptplatz]]

@@ -80,6 +80,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.2 · Die politischen Achsen]]
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
+  - [[Oeffentliches_Netz#6.1 · Wie groß darf der Advent werden?]]
+  - [[Oeffentliches_Netz#6.4 · Was nach der Kohle kommt]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]

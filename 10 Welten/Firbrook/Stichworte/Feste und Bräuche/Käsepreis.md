@@ -49,6 +49,7 @@ Auf dem Markt der Stadt ist es Brauch, im Herbst den besten Käse des Tals zu k�
   - [[Kurzprofile_MacPherson_Hof#Peadar und Nuala · Gemeinsam]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#3.2 · Neelville]]
+  - [[Oeffentliches_Netz#6.10 · Der Käsepreis]]
 - [[Oertliches_Netz_Neelville]]
   - [[Oertliches_Netz_Neelville#Der Käse vom Hof Ek]]
 - [[Oertliches_Netz_Unterstadt]]
