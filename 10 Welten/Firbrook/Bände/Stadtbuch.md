@@ -353,7 +353,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 **Wie die Stadt klingt, riecht und schmeckt.** Zuerst der Takt, nach dem die ganze Stadt ihren Tag einteilt, dann vier Tage, je einer im Advent, im Winter, im Sommer und im Herbst, jeder durch die Augen eines Menschen aus der Stadt, der keinen Namen braucht. Alles, was er sieht und hört, steht in den Bänden; hier steht, wie es sich anfühlt.
 
-### Der Takt der Stadt *(Entwurf)*
+### Der Takt der Stadt
 
 **Ein Werktag.** Um halb fünf brennt Licht in den Backstuben. Um fünf singen im [[Abtei St. Johannes|Kloster]] die Mönche die Vigil, die erste Straßenbahn fährt, und am [[Bahnhof mit Bahnhofsplatz (Gartenfeld)|Bahnhof]] gehen die ersten Züge. Um sechs schließt der Küster die [[Kathedrale St. Nikolaus (Neustadt)|Kathedrale]] auf, und die Bäckereien öffnen. Um sieben läutet der Angelus, und die Bauleute fahren ins Gewerbegebiet. Bis neun gehört die Neustadt den Lieferwagen, dann öffnen die Läden der Hauptstraßen, um zehn die Werkstätten in den Gassen. Um zwölf läutet der Angelus wieder, und die kleinen Läden der Neustadt schließen für eine Stunde. Am Nachmittag wird die Stadt ruhiger. Um sechs läutet der Angelus zum dritten Mal, die kleinen Läden schließen, und auf dem [[Hauptplatz]] beginnen die Spaziergänger. Um acht schließt der Küster die Kathedrale ab, und die großen Märkte machen zu, um zehn die Tankstellen. Ab acht fährt die Straßenbahn alle Viertelstunde, um Mitternacht zum letzten Mal; dann ist die Stadt still.
 
