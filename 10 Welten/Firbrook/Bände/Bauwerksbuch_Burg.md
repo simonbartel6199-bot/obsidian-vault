@@ -1043,11 +1043,11 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 | Boden | breite Eichendielen |
 | Wände | Kalkputz mit gemalten Quadern und einem Fries mit Helmzieren |
 | Decke | Balkendecke auf einem Unterzug, die Balken rot und schwarz gefasst |
-| Einrichtung | Harnische auf Ständern, eine Plattnerbank mit Hammer, Amboss und Nieten, ein Waffenrechen mit Schwertern und Lanzen, Schilde an den Wänden; die drei Rüstungen der Totenmatten *(Entwurf)* |
+| Einrichtung | Harnische auf Ständern, eine Plattnerbank mit Hammer, Amboss und Nieten, ein Waffenrechen mit Schwertern und Lanzen, Schilde an den Wänden; die drei Rüstungen der Totenmatten |
 | Fenster | **vier** Kreuzstockfenster mit Butzenscheiben |
 | Licht | **ein** Radleuchter |
 
-**Die drei Rüstungen der Totenmatten** *(Entwurf)*. In der Harnischkammer stehen als Gruppe die Rüstungen der drei Heere vom Tag der Schlacht von 1253, jede auf einer Figur aus Eiche in einer eigenen Eichenvitrine. Sie sind Originale und werden so gezeigt, wie sie getragen wurden. Alle Maße und Gewichte sind Plausibilitätsschätzungen *(Entwurf)*.
+**Die drei Rüstungen der Totenmatten**. In der Harnischkammer stehen als Gruppe die Rüstungen der drei Heere vom Tag der Schlacht von 1253, jede auf einer Figur aus Eiche in einer eigenen Eichenvitrine. Sie sind Originale und werden so gezeigt, wie sie getragen wurden. Alle Maße und Gewichte sind Plausibilitätsschätzungen.
 
 ***Die Rüstung des Eporedorix** (Kelten, Kessel)*
 
@@ -1070,7 +1070,7 @@ Die Rüstung des Ritters, der unter seinem Banner fiel. Sie ist die einzige der 
 - **Mantel:** roter Wollmantel mit zwei Spangen aus Bronze. Der Saum ist schlammverkrustet.
 - **Schild:** spitz, Lindenholz mit Leder, weiß, mit rotem Kreuz bemalt. Ein Splitter fehlt am oberen Rand, wo der Schild entzweigeschlagen wurde.
 - **Waffen:** langes Ritterschwert, Dolch am Gürtel, Sporen.
-- **Beischrift (Entwurf):** Fouque, Ritter des Vorlands, gefallen 1253 auf den Totenmatten.
+- **Beischrift:** Fouque, Ritter des Vorlands, gefallen 1253 auf den Totenmatten.
 
 ***Die Rüstung des Osbern** (Burg, Burgmannen)*
 
@@ -1082,7 +1082,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 - **Handschuhe:** Panzerhandschuhe mit goldgesäumtem Rand.
 - **Beine:** schwarze Kniekacheln und Schienen, Schuhe mit Eisenkappen.
 - **Waffen:** schweres Schwert, das er dem Eporedorix übergab und das bei der Rüstung steht, und ein langer Dolch.
-- **Beischrift (Entwurf):** Osbern, Hauptmann der Burgmannen. Mit diesem Schwert übergab er sich 1253.
+- **Beischrift:** Osbern, Hauptmann der Burgmannen. Mit diesem Schwert übergab er sich 1253.
 
 **4. Geschoss, 15–19,5 m · Herrenkammer.** **11,6 × 9,6 m**, **4,5 m** hoch, mit dem Erkertürmchen.
 
@@ -2303,9 +2303,9 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 | 7 Strafe und Gericht | **Richtschwert und Gerichtsbuch** | mit dem Eintrag über Turold aus dem Haus des Néel, 1388 auf der Burg enthauptet |
 | 8 Harnischkammer | **schwarzer Schild mit roten Streifen** | der Schild des Drogo le Noir, den Komtur Herluin 1261 nach dem Fall des Schwarzen Turms auf die Burg brachte |
 | 8 Rittersaal | **Banner des Eporedorix** | zerschlissen, rot mit dem Pferdekopf; unter ihm ritt er 1253 auf den Totenmatten den Hang hinab |
-| 8 Harnischkammer | **Rüstung des Eporedorix** *(Entwurf)* | dunkles Kettenhemd, grauer Waffenrock, unbemalter Schild; das Banner hängt im Rittersaal |
-| 8 Harnischkammer | **Rüstung des Fouque** *(Entwurf)* | weißer Waffenrock mit rotem Kreuz, roter Mantel; im Kettenhemd der Riss der Lanze des Brigomaros |
-| 8 Harnischkammer | **Rüstung des Osbern mit Schwert** *(Entwurf)* | schwarzer Harnisch mit dem Zinnenturm des Hauses und gehörntem Schlachthelm; das Schwert übergab er 1253 dem Eporedorix |
+| 8 Harnischkammer | **Rüstung des Eporedorix** | dunkles Kettenhemd, grauer Waffenrock, unbemalter Schild; das Banner hängt im Rittersaal |
+| 8 Harnischkammer | **Rüstung des Fouque** | weißer Waffenrock mit rotem Kreuz, roter Mantel; im Kettenhemd der Riss der Lanze des Brigomaros |
+| 8 Harnischkammer | **Rüstung des Osbern mit Schwert** | schwarzer Harnisch mit dem Zinnenturm des Hauses und gehörntem Schlachthelm; das Schwert übergab er 1253 dem Eporedorix |
 | 8 Rittersaal | **Wappenstein aus *Caisteal Nèill*** | aus der verfallenen Burg des Hauses Néel bei Neelville; daneben die Urkunde über das Sühnegeld von 1253 |
 | 8 Schreibstube | **Urkunde des Landfriedens 1290** | mit den Siegeln der Ritter aus Vorland und Kessel und der Burgmannen |
 | 8 Schreibstube | **Urkunden der Fürsten** | die Abschrift des Stadtrechts von 1203 (Fürst Eudes), das Privileg für den Ölsieder Alun (1446, Siegel der Rhiannon), der Kaufbrief des Zolls an die Stadt (1724), der Verkauf der Kommende (1811) |
