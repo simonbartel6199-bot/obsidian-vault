@@ -99,7 +99,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Stadtbuch#3a · Das Zentrum]]
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Was dort geschieht]]
-  - … und 8 weitere Abschnitte
+  - … und 9 weitere Abschnitte
 - [[Terminkalender]]
   - [[Terminkalender#Täglich]]
   - [[Terminkalender#Wöchentlich]]

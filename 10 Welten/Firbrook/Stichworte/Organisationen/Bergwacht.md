@@ -63,6 +63,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
   - [[Geschichtsbuch#Die Mure (2013)]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1938 bis heute · Berge, Sport und Winter]]
+  - [[Stadtbuch#Der Takt der Stadt]]
   - [[Stadtbuch#5 · Gefahrenabwehr]]
   - [[Stadtbuch#Spezialisierung]]
   - [[Stadtbuch#7 · Menschen]]
