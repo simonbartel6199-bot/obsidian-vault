@@ -40,7 +40,6 @@
 | **Säumerzeit** | Bevor im Spätherbst die Pässe zugehen, kommen die letzten Säumer mit den Maultieren heim und singen auf dem Markt ihr Lied | das **Lied der Säumer** zum Schluss des Glockenspiels um sechs |
 | **Advent 1897** | Wassereinbruch im Bergwerk von Candlewick, elf Bergleute sterben | die **Mettenschicht** und der Lichterzug zum Mundloch |
 | **1. Advent 1900** | Euan MacNicol legt auf dem Markt den Hebel um; die ersten elektrischen Lampen des Tals gehen über dem Weihnachtsmarkt an | der Markt wird mit dem Einschalten der Lichter eröffnet |
-| **1970er-Jahre** | Die Mehrzweckhalle im Norden, heute die Arena, nimmt den Markt bei schlechtem Wetter auf | heute bleibt der Markt bei jedem Wetter draußen |
 | **nach dem Lawinenwinter** | Wintergäste statt Kurgäste; der Advent wird die volle Zeit des Jahres | die Weihnachtsstadt mit ihren Gästen |
 
 **Was das bedeutet:** Die Weihnachtszeit im Tal ist älter als Weihnachten. Sie begann mit einem Feuer gegen die Dunkelheit, dann kamen der Heilige der Kathedrale, das Licht des Kraftwerks und die Lampen der Bergleute dazu. Darum brennt im Tal im Advent so viel Licht.
