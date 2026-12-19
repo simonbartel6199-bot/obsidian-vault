@@ -19,7 +19,7 @@
 | Variante | Wer spricht sie | Wo man sie hört | Darstellung im Text |
 |---|---|---|---|
 | **Hochdeutsch** | alle; Schriftsprache, Amt, Schule, Kirche, Medien | überall | normal |
-| **Mundart des Tals** | die meisten, die im Tal aufgewachsen sind, mehr oder weniger stark | im Alltag, in der Familie, auf dem Markt, in den Vereinen, auf der Laienbühne | phonetisch, als Wortersatz (1.5) |
+| **Mundart des Tals** | die meisten, die im Tal aufgewachsen sind, mehr oder weniger stark | im Alltag, in der Familie, auf dem Markt, in den Vereinen, auf der Laienbühne | phonetisch, als Wortersatz (1.6) |
 | **Gälisch** | die alten Familien, die Gälische Gesellschaft, wenige im Alltag | Unterstadt und Kessel, Ortsnamen, Ceilidh, Kabine von Firbrook Athletic vor dem Derby | einzelne Wörter und Wendungen, kursiv |
 | **Sprachen der Zugezogenen** | Zugezogene und ihre Familien | Klinik, Hochschule, Vereine, Klosterbrunn, Gartenfeld | einzelne Wörter, kursiv |
 
@@ -27,7 +27,7 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 
 ### 1.2 · Die Mundart des Tals
 
-**Eine Mundart für das ganze Tal**, mit Färbungen je Ort (1.4). Sie klingt **ein bisschen norddeutsch und ein bisschen pfälzisch** und hat Wörter aus den Völkern des Tals aufgenommen: gälische aus der Zeit der Hirten, normannische aus der Zeit der Eroberung, nordische aus der Fischerwiek.
+**Eine Mundart für das ganze Tal**, mit Färbungen je Ort (1.5). Sie klingt **ein bisschen norddeutsch und ein bisschen pfälzisch** und hat Wörter aus den Völkern des Tals aufgenommen: gälische aus der Zeit der Hirten, normannische aus der Zeit der Eroberung, nordische aus der Fischerwiek.
 
 **Die Marker** — sie ersetzen Wörter, nie die Satzstellung:
 
@@ -60,11 +60,35 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 | **allee** | los, auf geht’s | normannisch-französisch |
 | **Wiek** | Bucht, Hafenbucht | nordisch (Kanon: Fischerwiek) |
 
-### 1.3 · Wer wie stark spricht
+### 1.3 · Spitznamen und Redewendungen *(Entwurf)*
+
+**Spitznamen.** Vier Orte nennt man im Tal anders, als sie heißen. Alle übrigen heißen, was sie sind: die Kathedrale, die Burg, der Bahnhof.
+
+| Ort | So sagt man | Woher |
+|---|---|---|
+| [[Stadion (Kirchacker)|Stadion]] | **der Acker** | Bevor Firbrook Athletic in der höchsten Liga spielte, machten Winter und Wetter das Spielfeld Jahr für Jahr zum Acker. |
+| [[Arena (Unterstadt)|Arena]] | **der Ofen** | Drinnen ist es laut und heiß, abends glüht sie von außen. |
+| [[Hauptplatz]] | **die Mitte** | Hier trifft man sich. |
+| [[Rennstrecke mit ihren Bauten (Tal)|Rennstrecke]] | **der Ring** | kurz für Glenhaven Ring |
+
+**Redewendungen.**
+
+| Redewendung | Bedeutung | Woher |
+|---|---|---|
+| **den Hebel umlegen** | endlich anfangen | Am 1. Advent 1900 legte Euan MacNicol auf dem Markt den Hebel um, und die ersten elektrischen Lampen des Tals gingen über dem [[Weihnachtsmarkt der Stadt|Weihnachtsmarkt]] an. |
+| **„Wenn der Reiter umgeht, bleib unten.“** | bei Unwetter und Lawinengefahr nicht über den Pass; nichts riskieren | aus der Sage vom schwarzen Reiter am [[Salzpass]] |
+| **über den Pass sein** | vorbei, fort: „Der Sommer ist über den Pass.“ | von den Säumern, die mit ihren Waren über die Pässe zogen |
+| **vor der Mette** | gerade noch rechtzeitig: „Das schaff ich noch vor der Mette.“ | Bis zur Christmette muss im Advent alles fertig sein. |
+| **„Erst brennt das Sonnenfeuer.“** | alles zu seiner Zeit | das [[Sonnenfeuer]] auf der Burg zur Wintersonnenwende |
+| **„Fire in the hole!“** | Achtung, gleich knallt's; in [[Candlewick]] auch im Alltag | Warnruf der Bergleute vor der Sprengung, heute Torruf des [[Candlewick HC]] |
+| **„Glück auf!“** | Gruß und Abschied in Candlewick | Gruß der Bergleute; in der Arena ruft ihn die Halle bei der Aufstellung |
+| **„Schnee auf dem Lärchengipfel, Mantel aus dem Schrank.“** | Wetterregel: Liegt oben Schnee, wird es auch unten kalt. | vom [[Lärchengipfel]] |
+
+### 1.4 · Wer wie stark spricht
 
 **Im Tal Aufgewachsene** sprechen Mundart, in der Familie stärker, im Amt und vor Gästen schwächer. **Zugezogene** sprechen Hochdeutsch, ihre Kinder schon wieder mit Färbung. **Die Jüngeren** sprechen weniger Mundart als die Großeltern, aber die Marker bleiben.
 
-### 1.4 · Ortsfärbungen
+### 1.5 · Ortsfärbungen
 
 | Ort | Färbung |
 |---|---|
@@ -76,11 +100,11 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 | **Candlewick** | leicht amerikanisch, von den Rückkehrern aus Übersee (Kanon: [[Gesellschaftsstruktur]]); englische Einsprengsel wie *okay*, *yeah*, *Folks* |
 | **Gartenfeld, Kirchacker, Klosterbrunn** | die Grundform der Mundart, wie Neustadt und Altstadt |
 
-### 1.5 · Darstellung im Text
+### 1.6 · Darstellung im Text
 
 Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_Firbrook#2 · Mundart und Grammatik|Dialogregeln, Kapitel 2]].
 
-### 1.6 · Die sieben
+### 1.7 · Die sieben
 
 | Figur | Sprache laut [[Vollprofile|Vollprofil]] |
 |---|---|
