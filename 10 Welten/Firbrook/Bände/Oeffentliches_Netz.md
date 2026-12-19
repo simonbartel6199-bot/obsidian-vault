@@ -506,7 +506,7 @@ Worüber die Stadt redet: an der Theke, in der Straßenbahn, in der Schlange bei
 
 ### 6.5 · Die Sperrungen am Ring
 
-**So ist es:** Für jedes Rennwochenende genehmigt das Ordnungsamt die Sperrungen an der [[Rennstrecke mit ihren Bauten (Tal)|Rennstrecke]]; Marco Ferraro, der sie genehmigt, würde selbst gern mitfahren (2.4, W6).
+**So ist es:** Für jedes Rennwochenende genehmigt das Straßenverkehrsamt die Sperrungen an der [[Rennstrecke mit ihren Bauten (Tal)|Rennstrecke]]; Marco Ferraro, der sie genehmigt, würde selbst gern mitfahren (2.4, W6).
 
 **Was man sich erzählt:**
 - „Hast du gehört? Ferraro genehmigt nur, wenn er vorher selbst eine Runde fahren darf, und den Rundenrekord hält eigentlich er.“
