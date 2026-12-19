@@ -466,3 +466,105 @@ Die folgenden Fragen bleiben gewollt ungeklärt; die Entscheidung steht im Ausna
 - **Ob hinter der Kluft im tiefsten Stollen von Candlewick noch Silber liegt.** Gewollt offen (Kapitel 3.3, Ursprungsanker; Geschichtsbuch, Die Mettenschicht).
 - **Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt.** Gewollt offen bis zur Entscheidung des Stadtrats (Kapitel 2.3, G4).
 - **Wem die Ruine *Caisteal Nèill* wirklich gehört.** Offiziell gehört sie niemandem; die Ortsgemeinde lässt dort führen, Amaury Fitz-Néel bezahlt das Burgfest. Gewollt offen (Kapitel 3.2; Ortsband Neelville).
+
+## 6 · Stadtgespräch *(Entwurf)*
+
+Worüber die Stadt redet: an der Theke, in der Straßenbahn, in der Schlange beim Bäcker. Bei jedem Thema steht zuerst, wie es ist, darunter, was man sich erzählt. Was man sich erzählt, ist halb gehört, aus dem Zusammenhang gerissen und mit einem anderen Thema vermischt, und jeder hat es von jemandem, der es ganz genau weiß.
+
+### 6.1 · Wie groß darf der Advent werden?
+
+**So ist es:** Jeden Herbst entscheidet der Stadtrat neu über Stände und Gäste des [[Weihnachtsmarkt der Stadt|Weihnachtsmarkts]]; Tal und Gast will mehr, die Altstadtfreunde wollen es ruhiger (2.2, G1).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Nächstes Jahr kommen dreihundert Buden, bis runter zum Bahnhof, und in der Kathedrale gibt es Glühwein.“
+- „Die Altstadtfreunde wollen den Markt auf drei Buden kürzen: eine für Kerzen, eine für Lebkuchen und eine, an der man sich beschweren kann.“
+
+### 6.2 · Wohnungen am Bergfuß
+
+**So ist es:** Gemeinsam fürs Tal will am Rand der Stadt Wohnungen bauen, Bergwald will den Wald lassen; die Mehrheit hängt an genau 23 Stimmen (2.2, G3).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Die bauen ein Hochhaus an den Bergfuß, vierzig Stockwerke, damit man der Burg in die Fenster gucken kann.“
+- „Die ganze Sache hängt an einer einzigen Stimme, und der, der sie hat, entscheidet nach dem Wetter.“
+
+### 6.3 · Holzfenster oder Heizkosten
+
+**So ist es:** Bei jedem alten Haus ringen Bauherren und Denkmalpflege um die Fenster; meist wird es Holz mit Sprossen und einer zweiten Scheibe (2.2, V3).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Die Denkmalpflege zählt die Sprossen nach. Einer in der Altstadt hatte eine zu viel und musste das ganze Haus wieder abbauen.“
+- „Im Januar heizt die halbe Altstadt nur noch die Straße.“
+
+### 6.4 · Was nach der Kohle kommt
+
+**So ist es:** Bis 2038 geht das [[Heizkraftwerk (Tal)|Heizkraftwerk]] von der Kohle; ob Erdwärme oder Holz von außen, entscheidet der Stadtrat noch (2.3, G4).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Die bohren für die Erdwärme so tief, dass sie auf der anderen Seite der Welt rauskommen.“
+- „Ab 2038 wird der ganze Bergwald verheizt, Baum für Baum, und den letzten stellen sie in den Brunnen.“
+- „Die Kerzen vom Weihnachtsmarkt sollen ins Fernwärmenetz.“
+
+### 6.5 · Die Sperrungen am Ring
+
+**So ist es:** Für jedes Rennwochenende genehmigt das Ordnungsamt die Sperrungen an der [[Rennstrecke mit ihren Bauten (Tal)|Rennstrecke]]; Marco Ferraro, der sie genehmigt, würde selbst gern mitfahren (2.4, W6).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Ferraro genehmigt nur, wenn er vorher selbst eine Runde fahren darf, und den Rundenrekord hält eigentlich er.“
+- „In [[Glenhaven]] bekommt jedes Haus am Rennwochenende eine Palette Ohrstöpsel von der Stadt.“
+
+### 6.6 · Wer im Advent die Aushilfen bekommt
+
+**So ist es:** Am ersten Montag im November hängen alle Betriebe ihre Adventsstellen im Bürgerbüro aus; wer zuerst hängt, bekommt die Besten (2.4, W4).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Halvorsen hat schon im Juli ausgehängt, von innen an die Scheibe geklebt, damit keiner es abreißt.“
+- „Vor dem Bürgerbüro haben welche die Nacht im Schlafsack verbracht, um als Erste aufzuhängen. Mit Thermoskanne und Lichterkette.“
+
+### 6.7 · Die Umlage der Dörfer
+
+**So ist es:** Die Ortsgemeinden zahlen der Stadt für die Verwaltung; jedes Jahr wird verhandelt, jedes Jahr endet es mit einem Kompromiss, und die Kämmerin sagt zuerst Nein (2.2, G2 und V4).
+
+**Was man sich erzählt:**
+- „Hast du gehört? [[Neelville]] zahlt mehr an die Stadt, als es Einwohner hat.“
+- „Die Kämmerin sagt auch Nein, wenn man sie fragt, ob sie Kaffee will. Und trinkt ihn dann trotzdem.“
+
+### 6.8 · Die alten Rätsel
+
+**So ist es:** Wer 1970 die Baumaschinen am Ring anzündete, ob hinter der Kluft im tiefsten Stollen von [[Candlewick]] noch Silber liegt und wem [[Caisteal Nèill (Neelville)|Caisteal Nèill]] gehört, bleibt offen (5).
+
+**Was man sich erzählt:**
+- „Hast du gehört? Die Baumaschinen hat der schwarze Reiter angezündet. Der kam über den Salzpass, und seitdem sind die in Glenhaven ja auch so still.“
+- „Hinter der Kluft liegt so viel Silber, dass jeder im Tal einen Löffel bekäme. Es holt nur keiner raus, weil der Schlüssel weg ist.“
+- „Caisteal Nèill gehört eigentlich einer Kuh aus dem Vorland. Steht so im Grundbuch, hat einer gesehen.“
+
+### 6.9 · Der Baum für den Brunnen
+
+**So ist es:** Ende November stellt die Feuerwehr eine Weißtanne von rund 30 m aus dem Bergwald in den Brunnen auf dem [[Hauptplatz]].
+
+**Was man sich erzählt:**
+- „Hast du gehört? Dieses Jahr ist er nur zwölf Meter hoch, den Rest haben sie unten in die Hülse gesteckt.“
+- „Der Baum wird jedes Jahr nachts heimlich ausgetauscht, weil der erste immer schief steht.“
+
+### 6.10 · Der Käsepreis
+
+**So ist es:** Im Oktober vergibt eine Jury aus der Stadt auf dem Herbstmarkt den Preis für Bergkäse aus dem Vorland und aus dem Kessel.
+
+**Was man sich erzählt:**
+- „Hast du gehört? Der Sieger hat seinen Käse zwölf Jahre in der Kathedrale reifen lassen, und der Küster hat jeden Sonntag probiert.“
+- „Die Jury war bestochen. Mit Käse.“
+
+### 6.11 · Der erste Schnee im Tal
+
+**So ist es:** Wann der erste Schnee ins Tal fällt, sagt jedes Jahr jeder anders voraus.
+
+**Was man sich erzählt:**
+- „Hast du gehört? Wenn sich die Kühe auf die linke Seite legen, schneit es in drei Tagen. Die Kühe am Kartoffelhof liegen seit August links.“
+- „Dieses Jahr kommt er am 3. Juli. Steht so im Kalender, man muss nur richtig lesen.“
+
+### 6.12 · Das Derby der Pässe
+
+**So ist es:** Zweimal je Saison spielt Athletic gegen die [[Kilbrannan Rovers]]; jedes Derby ist ausverkauft.
+
+**Was man sich erzählt:**
+- „Hast du gehört? Die Rovers trainieren nachts heimlich bei uns auf dem Acker, mit Stirnlampen.“
+- „Im Lantern Express fahren dieses Mal zwölftausend Leute mit. Die Hälfte im Gepäcknetz.“
