@@ -20,7 +20,7 @@
 
 # Saison 2026/27
 
-*Stand: alle Spiele bis Fr 18.12.2026.*
+*Stand: alle Spiele bis Sa 19.12.2026.*
 
 ---
 
@@ -30,20 +30,20 @@
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Firbrook Athletic 1900 | 17 | 13 | 2 | 2 | 32:9 | +23 | 41 |
-| 2 | Olympique Val d'Orsenne | 17 | 11 | 2 | 4 | 24:15 | +9 | 35 |
-| 3 | SV Hohenstein 08 | 17 | 10 | 2 | 5 | 25:14 | +11 | 32 |
+| 1 | Firbrook Athletic 1900 | 18 | 14 | 2 | 2 | 34:10 | +24 | 44 |
+| 2 | Olympique Val d'Orsenne | 18 | 11 | 3 | 4 | 25:16 | +9 | 36 |
+| 3 | SV Hohenstein 08 | 18 | 11 | 2 | 5 | 27:15 | +12 | 35 |
 | 4 | Kilbrannan Rovers | 18 | 8 | 4 | 6 | 20:22 | -2 | 28 |
 | 5 | AS Belmaris | 18 | 7 | 6 | 5 | 20:17 | +3 | 27 |
-| 6 | Halbrook Rangers | 18 | 7 | 5 | 6 | 25:19 | +6 | 26 |
-| 7 | Racing Saint-Aldric | 17 | 8 | 1 | 8 | 21:24 | -3 | 25 |
-| 8 | Stonehaven County | 17 | 7 | 3 | 7 | 18:18 | +0 | 24 |
-| 9 | VfB Altenhafen | 17 | 7 | 3 | 7 | 20:22 | -2 | 24 |
+| 6 | VfB Altenhafen | 18 | 8 | 3 | 7 | 23:24 | -1 | 27 |
+| 7 | Halbrook Rangers | 18 | 7 | 5 | 6 | 25:19 | +6 | 26 |
+| 8 | Stonehaven County | 18 | 7 | 4 | 7 | 19:19 | +0 | 25 |
+| 9 | Racing Saint-Aldric | 17 | 8 | 1 | 8 | 21:24 | -3 | 25 |
 | 10 | Bergfelder SC | 17 | 5 | 7 | 5 | 16:13 | +3 | 22 |
-| 11 | Tarnmouth Swifts | 17 | 6 | 3 | 8 | 16:18 | -2 | 21 |
-| 12 | FC Lindwijk | 17 | 6 | 3 | 8 | 23:27 | -4 | 21 |
+| 11 | Tarnmouth Swifts | 18 | 6 | 3 | 9 | 17:20 | -3 | 21 |
+| 12 | FC Lindwijk | 18 | 6 | 3 | 9 | 25:30 | -5 | 21 |
 | 13 | Port Lismore United | 17 | 5 | 5 | 7 | 15:17 | -2 | 20 |
-| 14 | Corrbridge City | 17 | 4 | 3 | 10 | 14:25 | -11 | 15 |
+| 14 | Corrbridge City | 18 | 4 | 3 | 11 | 15:27 | -12 | 15 |
 | 15 | Glenrowan Thistle | 18 | 3 | 5 | 10 | 20:34 | -14 | 14 |
 | 16 | IF Skarvik | 17 | 1 | 6 | 10 | 13:28 | -15 | 9 |
 
@@ -189,6 +189,10 @@
 | So 13.12.2026 | 17:30 | 17 | Tarnmouth Swifts | AS Belmaris | 1:1 |
 | Fr 18.12.2026 | 20:30 | 18 | Halbrook Rangers | Glenrowan Thistle | 3:2 |
 | Fr 18.12.2026 | 20:30 | 18 | Kilbrannan Rovers | AS Belmaris | 2:1 |
+| Sa 19.12.2026 | 15:30 | 18 | VfB Altenhafen | FC Lindwijk | 3:2 |
+| Sa 19.12.2026 | 18:30 | 18 | SV Hohenstein 08 | Corrbridge City | 2:1 |
+| Sa 19.12.2026 | 18:30 | 18 | Stonehaven County | Olympique Val d'Orsenne | 1:1 |
+| Sa 19.12.2026 | 18:30 | 18 | Tarnmouth Swifts | Firbrook Athletic 1900 | 1:2 |
 
 ---
 
@@ -364,9 +368,9 @@
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Firbrook HK | 14 | 11 | 0 | 3 | 436:363 | +73 | 22:6 |
-| 2 | HC Westerdiek | 14 | 10 | 2 | 2 | 417:374 | +43 | 22:6 |
-| 3 | HSG Hohenstein | 14 | 10 | 0 | 4 | 425:368 | +57 | 20:8 |
+| 1 | Firbrook HK | 15 | 12 | 0 | 3 | 472:391 | +81 | 24:6 |
+| 2 | HSG Hohenstein | 15 | 11 | 0 | 4 | 453:392 | +61 | 22:8 |
+| 3 | HC Westerdiek | 15 | 10 | 2 | 3 | 441:402 | +39 | 22:8 |
 | 4 | IK Skarvik | 14 | 10 | 0 | 4 | 425:388 | +37 | 20:8 |
 | 5 | SG Altenhafen | 15 | 9 | 1 | 5 | 429:412 | +17 | 19:11 |
 | 6 | Halbrook Harriers | 14 | 7 | 2 | 5 | 412:385 | +27 | 16:12 |
@@ -378,7 +382,7 @@
 | 12 | US Saint-Aldric | 14 | 5 | 1 | 8 | 386:406 | -20 | 11:17 |
 | 13 | Tarnmouth Handball | 14 | 5 | 1 | 8 | 379:412 | -33 | 11:17 |
 | 14 | Glenrowan Wolves | 15 | 4 | 1 | 10 | 401:454 | -53 | 9:21 |
-| 15 | Stonehaven HC | 14 | 3 | 0 | 11 | 377:432 | -55 | 6:22 |
+| 15 | Stonehaven HC | 15 | 3 | 0 | 12 | 405:468 | -63 | 6:24 |
 | 16 | Ravnsholm HK | 14 | 1 | 1 | 12 | 355:431 | -76 | 3:25 |
 
 ### Ergebnisse
@@ -499,28 +503,30 @@
 | So 13.12.2026 | 17:00 | 14 | US Saint-Aldric | Firbrook HK | 18:29 |
 | Fr 18.12.2026 | 19:30 | 15 | Port Lismore Mariners | Val d'Orsenne Handball | 32:29 |
 | Fr 18.12.2026 | 19:30 | 15 | SG Altenhafen | Glenrowan Wolves | 31:22 |
+| Sa 19.12.2026 | 17:00 | 15 | HC Westerdiek | HSG Hohenstein | 24:28 |
+| Sa 19.12.2026 | 19:30 | 15 | Firbrook HK | Stonehaven HC | 36:28 |
 
 ---
 
 ## 4 · Handball · NHL, Männer
 
-### Tabelle *(Stand Spieltag 14)*
+### Tabelle *(Stand Spieltag 14, Spieltag 15 noch nicht ganz gespielt)*
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
 | 1 | HC Westerdiek | 14 | 13 | 0 | 1 | 448:378 | +70 | 26:2 |
 | 2 | HSG Hohenstein | 14 | 11 | 1 | 2 | 452:377 | +75 | 23:5 |
-| 3 | SG Altenhafen | 14 | 10 | 1 | 3 | 430:356 | +74 | 21:7 |
-| 4 | IK Skarvik | 14 | 9 | 3 | 2 | 419:365 | +54 | 21:7 |
+| 3 | IK Skarvik | 15 | 10 | 3 | 2 | 451:392 | +59 | 23:7 |
+| 4 | SG Altenhafen | 14 | 10 | 1 | 3 | 430:356 | +74 | 21:7 |
 | 5 | TV Bergfeld 1885 | 14 | 10 | 0 | 4 | 418:393 | +25 | 20:8 |
-| 6 | Glenrowan Wolves | 14 | 9 | 1 | 4 | 414:405 | +9 | 19:9 |
+| 6 | Glenrowan Wolves | 15 | 9 | 2 | 4 | 440:431 | +9 | 20:10 |
 | 7 | US Saint-Aldric | 14 | 7 | 1 | 6 | 401:409 | -8 | 15:13 |
-| 8 | HV Lindwijk | 14 | 7 | 0 | 7 | 412:399 | +13 | 14:14 |
-| 9 | Firbrook HK | 14 | 6 | 2 | 6 | 409:418 | -9 | 14:14 |
-| 10 | Halbrook Harriers | 14 | 4 | 2 | 8 | 417:412 | +5 | 10:18 |
+| 8 | Firbrook HK | 15 | 6 | 3 | 6 | 435:444 | -9 | 15:15 |
+| 9 | HV Lindwijk | 15 | 7 | 0 | 8 | 439:431 | +8 | 14:16 |
+| 10 | Halbrook Harriers | 15 | 5 | 2 | 8 | 448:442 | +6 | 12:18 |
 | 11 | Port Lismore Mariners | 14 | 4 | 0 | 10 | 370:403 | -33 | 8:20 |
 | 12 | Kilbrannan Handball Club | 14 | 3 | 2 | 9 | 395:441 | -46 | 8:20 |
-| 13 | Stonehaven HC | 14 | 3 | 1 | 10 | 380:431 | -51 | 7:21 |
+| 13 | Stonehaven HC | 15 | 3 | 1 | 11 | 410:462 | -52 | 7:23 |
 | 14 | Val d'Orsenne Handball | 14 | 3 | 0 | 11 | 365:418 | -53 | 6:22 |
 | 15 | Tarnmouth Handball | 14 | 3 | 0 | 11 | 380:436 | -56 | 6:22 |
 | 16 | Ravnsholm HK | 14 | 3 | 0 | 11 | 382:451 | -69 | 6:22 |
@@ -641,6 +647,9 @@
 | Mo 14.12.2026 | 19:30 | 14 | Firbrook HK | Val d'Orsenne Handball | 32:29 |
 | Mo 14.12.2026 | 19:30 | 14 | Port Lismore Mariners | Stonehaven HC | 29:17 |
 | Mo 14.12.2026 | 19:30 | 14 | Tarnmouth Handball | HV Lindwijk | 26:28 |
+| Sa 19.12.2026 | 19:30 | 15 | Glenrowan Wolves | Firbrook HK | 26:26 |
+| Sa 19.12.2026 | 19:30 | 15 | Halbrook Harriers | Stonehaven HC | 31:30 |
+| Sa 19.12.2026 | 19:30 | 15 | IK Skarvik | HV Lindwijk | 32:27 |
 
 ---
 

@@ -1,6 +1,6 @@
 {
  "saison": "2026/27",
- "bis": "2026-12-18",
+ "bis": "2026-12-19",
  "ligen": {
   "nfl": [
    {
@@ -1527,7 +1527,10 @@
     "tag": "Sa",
     "zeit": "15:30",
     "heim": "VfB Altenhafen",
-    "gast": "FC Lindwijk"
+    "gast": "FC Lindwijk",
+    "x": 3,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -1535,7 +1538,10 @@
     "tag": "Sa",
     "zeit": "18:30",
     "heim": "Tarnmouth Swifts",
-    "gast": "Firbrook Athletic 1900"
+    "gast": "Firbrook Athletic 1900",
+    "x": 1,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -1543,7 +1549,10 @@
     "tag": "Sa",
     "zeit": "18:30",
     "heim": "Stonehaven County",
-    "gast": "Olympique Val d'Orsenne"
+    "gast": "Olympique Val d'Orsenne",
+    "x": 1,
+    "y": 1,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -1551,7 +1560,10 @@
     "tag": "Sa",
     "zeit": "18:30",
     "heim": "SV Hohenstein 08",
-    "gast": "Corrbridge City"
+    "gast": "Corrbridge City",
+    "x": 2,
+    "y": 1,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -5929,7 +5941,10 @@
     "tag": "Sa",
     "zeit": "17:00",
     "heim": "HC Westerdiek",
-    "gast": "HSG Hohenstein"
+    "gast": "HSG Hohenstein",
+    "x": 24,
+    "y": 28,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -5937,7 +5952,10 @@
     "tag": "Sa",
     "zeit": "19:30",
     "heim": "Firbrook HK",
-    "gast": "Stonehaven HC"
+    "gast": "Stonehaven HC",
+    "x": 36,
+    "y": 28,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -8171,7 +8189,10 @@
     "tag": "Sa",
     "zeit": "19:30",
     "heim": "Glenrowan Wolves",
-    "gast": "Firbrook HK"
+    "gast": "Firbrook HK",
+    "x": 26,
+    "y": 26,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -8179,7 +8200,10 @@
     "tag": "Sa",
     "zeit": "19:30",
     "heim": "Halbrook Harriers",
-    "gast": "Stonehaven HC"
+    "gast": "Stonehaven HC",
+    "x": 31,
+    "y": 30,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -8187,7 +8211,10 @@
     "tag": "Sa",
     "zeit": "19:30",
     "heim": "IK Skarvik",
-    "gast": "HV Lindwijk"
+    "gast": "HV Lindwijk",
+    "x": 32,
+    "y": 27,
+    "note": ""
    },
    {
     "spieltag": 15,
