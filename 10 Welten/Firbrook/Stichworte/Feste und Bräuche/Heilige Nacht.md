@@ -61,6 +61,8 @@ In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versamm
   - [[Oertliches_Netz_Klosterbrunn#Der Quellbock]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Jahreslauf]]
+- [[Projektblatt_Dialog_Firbrook]]
+  - [[Projektblatt_Dialog_Firbrook#1.3 · Spitznamen und Redewendungen]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Kirchen_und_Glaube]]

@@ -86,6 +86,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Privates_Netz_Firbrook#Am Kaffeewagen im Fahrerlager: Justine, Simon, Maëlle]]
 - [[Privates_Netz_Firbrook_Umfeld]]
   - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
+- [[Projektblatt_Dialog_Firbrook]]
+  - [[Projektblatt_Dialog_Firbrook#1.3 · Spitznamen und Redewendungen]]
 - [[Terminkalender]]
   - [[Terminkalender#Täglich]]
   - [[Terminkalender#Januar]]

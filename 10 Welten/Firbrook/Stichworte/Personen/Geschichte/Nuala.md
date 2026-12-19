@@ -46,7 +46,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - [[Oertliches_Netz_Klosterbrunn#Die Station Nuala]]
 - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Privates_Netz_Firbrook#Rhiannon und Cilian]]
-- [[Projektblatt_Dialog_Firbrook#1.6 · Die sieben]]
+- [[Projektblatt_Dialog_Firbrook#1.7 · Die sieben]]
 - [[Projektblatt_Dialog_Firbrook#2 · Referenzsatz und Varianten]]
 - [[Stimmenbuch_Firbrook#Rhiannon MacPherson]]
 - [[Themenband_Bildung#4 · Berufliche Bildung]]
