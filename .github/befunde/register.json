@@ -11,7 +11,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000001",
    "kategorie": "Statistik",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -78,7 +78,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000002",
    "kategorie": "Wirtschaft / räumlicher Bezugsrahmen",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -146,7 +146,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000003",
    "kategorie": "Geschichte / Quellenpräzision",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -209,7 +209,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000004",
    "kategorie": "Chronologie",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -279,7 +279,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000005",
    "kategorie": "Handelswege",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -339,7 +339,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000006",
    "kategorie": "Baugeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -399,7 +399,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000007",
    "kategorie": "Baugeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -429,14 +429,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Roter Turm nicht erstes Steingebäude seit 540",
    "verlauf": [
     {
@@ -459,6 +459,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -474,7 +481,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000008",
    "kategorie": "Kirchengeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -538,7 +545,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000009",
    "kategorie": "Chronologie",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -560,14 +567,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Dauer der Burgbelagerung im Säumerkrieg",
    "verlauf": [
     {
@@ -590,6 +597,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -604,7 +618,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000010",
    "kategorie": "Chronologie",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -626,14 +640,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Zollhöhe für nordische Händler",
    "verlauf": [
     {
@@ -656,6 +670,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -672,7 +693,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000011",
    "kategorie": "Historische Identität",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -737,7 +758,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000012",
    "kategorie": "Historische Topografie",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -813,7 +834,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000013",
    "kategorie": "Chronologie",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -877,7 +898,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000014",
    "kategorie": "Infrastrukturgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -946,7 +967,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000015",
    "kategorie": "Infrastrukturgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1021,7 +1042,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000016",
    "kategorie": "Infrastrukturgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1087,7 +1108,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000017",
    "kategorie": "Medizingeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1155,7 +1176,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000018",
    "kategorie": "Organisationsgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1220,7 +1241,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000019",
    "kategorie": "Verfassungsgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1250,14 +1271,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Eigene Einnahmen und Verwaltung erst 1724",
    "verlauf": [
     {
@@ -1273,6 +1294,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1288,7 +1316,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000020",
    "kategorie": "Baugeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1347,7 +1375,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000021",
    "kategorie": "Redaktion",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1365,14 +1393,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Zeitleiste nicht vollständig chronologisch sortiert",
    "verlauf": [
     {
@@ -1395,6 +1423,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1409,7 +1444,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000022",
    "kategorie": "Architekturgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1484,7 +1519,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000023",
    "kategorie": "Geologie / Technikgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1551,7 +1586,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000024",
    "kategorie": "Wirtschaftsgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1607,7 +1642,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000025",
    "kategorie": "Technikgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1667,7 +1702,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000026",
    "kategorie": "Sprachgeschichte",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1732,7 +1767,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000027",
    "kategorie": "Abgeleitetes Register",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1803,7 +1838,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000028",
    "kategorie": "Personen / Kalender",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1825,14 +1860,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Tristan: Häufigkeit der Firmenbesuche",
    "verlauf": [
     {
@@ -1848,6 +1883,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1863,7 +1905,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000029",
    "kategorie": "Personen / Kalender",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1889,14 +1931,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Esme: Arbeitsbeginn bei Dienstagslieferung",
    "verlauf": [
     {
@@ -1912,6 +1954,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1928,7 +1977,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000030",
    "kategorie": "Personen / Kalender",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -1954,14 +2003,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Freitagsbesetzung Rollende Praxis",
    "verlauf": [
     {
@@ -1977,6 +2026,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1992,7 +2048,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000031",
    "kategorie": "Personen / Kalender",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2051,7 +2107,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000032",
    "kategorie": "Natur / Lebensraum",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2117,7 +2173,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000033",
    "kategorie": "Natur / Lebensraum",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2183,7 +2239,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000034",
    "kategorie": "Natur / Zonierung",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2250,7 +2306,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000035",
    "kategorie": "Verkehr / Kapazität",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2313,7 +2369,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000036",
    "kategorie": "Verkehr / Takt",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2380,7 +2436,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000037",
    "kategorie": "Natur / Redaktion",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2439,7 +2495,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000038",
    "kategorie": "Natur / Flächenklassen",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2500,7 +2556,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000039",
    "kategorie": "Abgeleitetes Adressregister",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2571,7 +2627,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000040",
    "kategorie": "Abgeleitetes Adressregister",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2638,7 +2694,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000041",
    "kategorie": "Distanzen",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2709,7 +2765,7 @@
    "first_seen": "2026-12-15",
    "id": "FB-GEM-000042",
    "kategorie": "Messmethodik / Verkehrsnetz",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2771,7 +2827,7 @@
    "first_seen": "2026-12-16",
    "id": "FB-GEM-000043",
    "kategorie": "Fuhrpark / Rechenprüfung",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2789,14 +2845,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Viehanhänger: 670 kg Differenz zwischen Nutzlastsumme und Gesamtmasse",
    "verlauf": [
     {
@@ -2819,6 +2875,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -2835,7 +2898,7 @@
    "first_seen": "2026-12-16",
    "id": "FB-GEM-000044",
    "kategorie": "Personen / Zuständigkeit",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2899,7 +2962,7 @@
    "first_seen": "2026-12-16",
    "id": "FB-GEM-000045",
    "kategorie": "Personen / Rettungsdienst",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2921,14 +2984,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Simons frühere Praxisanleitung von Ngaio",
    "verlauf": [
     {
@@ -2944,6 +3007,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -2960,7 +3030,7 @@
    "first_seen": "2026-12-16",
    "id": "FB-GEM-000046",
    "kategorie": "Institutionen / Terminregel",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -2990,14 +3060,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "FeG: sonntags gemeinsam essen versus letzter Sonntag",
    "verlauf": [
     {
@@ -3020,6 +3090,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -3035,7 +3112,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000047",
    "kategorie": "Personenkalender",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -3057,14 +3134,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Advent-Pulloverregel außerhalb 2026",
    "verlauf": [
     {
@@ -3080,6 +3157,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -3094,7 +3178,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000048",
    "kategorie": "Prüfung der Prüfung",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -3156,7 +3240,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000049",
    "kategorie": "wikilink_target",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -3166,8 +3250,8 @@
    ],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Technisch",
      "original_id": "FB-MECH-0ff42c6de986a7d9",
@@ -3211,7 +3295,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000050",
    "kategorie": "wikilink_target",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [
     {
@@ -3221,8 +3305,8 @@
    ],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Technisch",
      "original_id": "FB-MECH-7e6979f4d77e8fd1",
@@ -3672,7 +3756,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000058",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -3689,8 +3773,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-b6a27becf397",
@@ -3755,7 +3839,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000059",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -3772,8 +3856,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-b2c1b0f08fcd",
@@ -4066,7 +4150,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000064",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -4083,8 +4167,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-3430cb62e5e0",
@@ -4434,7 +4518,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000070",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -4451,8 +4535,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-beca3f45bdec",
@@ -4517,7 +4601,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000071",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -4534,8 +4618,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-891cdc1b9c17",
@@ -4656,13 +4740,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000073",
    "kategorie": "Nummer bei mehreren Notizen",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-0c8c8851e9f9",
@@ -5004,7 +5088,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000079",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -5021,8 +5105,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-5abf9df7839e",
@@ -5144,7 +5228,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000081",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -5161,8 +5245,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-679715d9845c",
@@ -5702,7 +5786,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000090",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -5719,8 +5803,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-2909c1165023",
@@ -6127,7 +6211,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000097",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -6144,8 +6228,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-4d7a16f38cbd",
@@ -6438,7 +6522,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000102",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -6455,8 +6539,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-e3f9fc231a80",
@@ -6806,7 +6890,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000108",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -6823,8 +6907,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-ffbc10978c2c",
@@ -6889,7 +6973,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000109",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -6906,8 +6990,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-0a7375c09841",
@@ -7434,7 +7518,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000118",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -7451,8 +7535,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-8fb8a23cebe5",
@@ -7516,13 +7600,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000119",
    "kategorie": "Zähler im Namensregister weicht ab",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-33ef40240947",
@@ -8201,13 +8285,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000131",
    "kategorie": "Fuhrparkdokument",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-3c95d8245f91",
@@ -8265,7 +8349,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000132",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -8282,8 +8366,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-cb49830816b9",
@@ -8405,13 +8489,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000134",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-400c9d3fe174",
@@ -9774,7 +9858,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000158",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -9791,8 +9875,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-b33f757f3c61",
@@ -9857,7 +9941,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000159",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -9874,8 +9958,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-01d68e2a62f7",
@@ -10287,13 +10371,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000166",
    "kategorie": "Name über der Obergrenze",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-530307c3c4d0",
@@ -10970,13 +11054,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000178",
    "kategorie": "Name über der Obergrenze",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-593ebabb87d3",
@@ -11483,13 +11567,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000187",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-628be6010970",
@@ -11540,7 +11624,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000188",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -11557,8 +11641,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-4f10e4038920",
@@ -11793,13 +11877,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000192",
    "kategorie": "Alias zugleich Name oder Alias einer anderen Notiz",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-6421a869b23f",
@@ -11964,7 +12048,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000195",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -11981,8 +12065,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-1d428bc4e73c",
@@ -12161,7 +12245,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000198",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -12178,8 +12262,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-293c49545b37",
@@ -12358,13 +12442,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000201",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-68815175695a",
@@ -12529,7 +12613,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000204",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -12546,8 +12630,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-fb5e2f0a5f31",
@@ -12687,7 +12771,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000206",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -12704,8 +12788,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-8594925d6964",
@@ -13054,13 +13138,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000212",
    "kategorie": "Zähler im Namensregister weicht ab",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-713f4933b654",
@@ -13225,7 +13309,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000215",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -13242,8 +13326,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-aaf42707bbcb",
@@ -13764,7 +13848,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000224",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -13781,8 +13865,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-56efb8849748",
@@ -13847,7 +13931,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000225",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -13864,8 +13948,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-2f4e6c4c6132",
@@ -14215,7 +14299,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000231",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -14232,8 +14316,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-a12b5b85bd9e",
@@ -14581,13 +14665,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000237",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-86c92290558d",
@@ -14695,7 +14779,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000239",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -14712,8 +14796,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-80e0729e9054",
@@ -15861,7 +15945,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000259",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -15878,8 +15962,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-5e6a539b4ece",
@@ -16057,13 +16141,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000262",
    "kategorie": "Name über der Obergrenze",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-9bcfcc301060",
@@ -16286,13 +16370,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000266",
    "kategorie": "Fuhrparkdokument",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-a206e4796d6b",
@@ -16692,7 +16776,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000273",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -16709,8 +16793,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-5b2188474ba7",
@@ -17402,7 +17486,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000285",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -17419,8 +17503,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-1d784b52d39b",
@@ -18683,7 +18767,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000307",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -18700,8 +18784,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-ead4dcbf0369",
@@ -19164,13 +19248,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000315",
    "kategorie": "Nummer bei mehreren Notizen",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-c6a2e3034b69",
@@ -19221,7 +19305,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000316",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -19238,8 +19322,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-1fbb5beab4d7",
@@ -19546,7 +19630,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000321",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -19563,8 +19647,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-797d280b5a50",
@@ -20428,13 +20512,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000336",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-d3692b37ce71",
@@ -21455,7 +21539,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000354",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -21472,8 +21556,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-1e172464434f",
@@ -21881,13 +21965,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000361",
    "kategorie": "Fuhrparkdokument",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-f1b993f08fa6",
@@ -21995,7 +22079,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000363",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -22012,8 +22096,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-4df2c221c7a0",
@@ -22135,7 +22219,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000365",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -22152,8 +22236,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-bfeae7123ff0",
@@ -22502,13 +22586,13 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000371",
    "kategorie": "Nummer bei mehreren Notizen",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-f85788e266e2",
@@ -22673,7 +22757,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000374",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -22690,8 +22774,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-e2b1408c4bf5",
@@ -22771,7 +22855,7 @@
    "first_seen": "2026-12-17",
    "id": "FB-GEM-000375",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
@@ -22788,8 +22872,8 @@
      "status_original": "offen"
     },
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-c7e2e1c67248",
@@ -23221,7 +23305,7 @@
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Nicht erneut geprüft",
    "titel": "Rückfrage: Éléonore erwähnt ihren Pullover „bei jedem Mittagessen, an dem Rhianno",
    "verlauf": [
     {
@@ -23237,6 +23321,13 @@
      "original": "Rückfrage",
      "quelle": "Claude",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Verdachtsfall",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23255,13 +23346,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000385",
    "kategorie": "Notizen, die sich nur in der Schreibweise unterscheiden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-1f18b3e87b15",
@@ -23345,7 +23436,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Justines Haus steht „ganz hinten in Glenhaven“, wo die Straße am Esune",
    "verlauf": [
     {
@@ -23361,6 +23452,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23417,7 +23515,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Gérald und Isabel sitzen auf der Bank am Eannaplatz, „sie mit dem Blic",
    "verlauf": [
     {
@@ -23433,6 +23531,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23451,13 +23556,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000388",
    "kategorie": "Notizen, die sich nur in der Schreibweise unterscheiden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-39d73a29070c",
@@ -23535,7 +23640,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Das Atelier ist im Vollprofil eine kleine Kammer „daneben“, also neben",
    "verlauf": [
     {
@@ -23551,6 +23656,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23604,7 +23716,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Beide Häuser sind 7,5 m tief (10 × 7,5 m, Z. 51; 9 × 7,5 m, Z. 52); de",
    "verlauf": [
     {
@@ -23620,6 +23732,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23677,7 +23796,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Das Cottage hat ein Dach von 45° (Z. 73), weiß gestrichene Holzsprosse",
    "verlauf": [
     {
@@ -23693,6 +23812,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23713,13 +23839,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000392",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-4c1a24a6abb4",
@@ -23769,13 +23895,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000393",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-4ebaea65f755",
@@ -23852,7 +23978,7 @@
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Nicht erneut geprüft",
    "titel": "Rückfrage: Alison ist im Herbst 1968 geboren (Z. 112), lernte nach der Realschule",
    "verlauf": [
     {
@@ -23868,6 +23994,13 @@
      "original": "Rückfrage",
      "quelle": "Claude",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Verdachtsfall",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -23890,13 +24023,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000395",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-5fd95ce92b97",
@@ -23947,13 +24080,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000396",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-6433baec4e8e",
@@ -24004,13 +24137,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000397",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-6c61268a03e0",
@@ -24088,7 +24221,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Das Haus ist rund 10 m breit (Z. 31), hat ein Dach von 45° (Z. 51), is",
    "verlauf": [
     {
@@ -24104,6 +24237,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24124,13 +24264,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000399",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-79aa9c21e64f",
@@ -24181,13 +24321,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000400",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-816cece9b8f0",
@@ -24256,7 +24396,7 @@
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Fehler: Bei den Fenstern steht noch der Arbeitsvermerk „Die genaue Lage folgt ",
    "verlauf": [
     {
@@ -24272,6 +24412,13 @@
      "original": "Fehler",
      "quelle": "Claude",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24329,7 +24476,7 @@
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Durch Ausnahme gedeckt",
+   "status": "Nicht erneut geprüft",
    "titel": "Fehler: Nr. 4 ist „das erste Haus der Straße auf dieser Seite“, im nächsten Sa",
    "verlauf": [
     {
@@ -24345,6 +24492,13 @@
      "original": "Fehler",
      "quelle": "Claude",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Durch Ausnahme gedeckt",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24365,13 +24519,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000403",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-9af26f1a7dbe",
@@ -24421,13 +24575,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000404",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-9b970c83cd65",
@@ -24500,7 +24654,7 @@
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Fehler: Der Einbauschrank steht „an der Nordwand gleich neben der Haustür“ (Z.",
    "verlauf": [
     {
@@ -24516,6 +24670,13 @@
      "original": "Fehler",
      "quelle": "Claude",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24569,7 +24730,7 @@
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Fehler: Éléonore kommt morgens „über den Pass“ (Z. 253) und plant „die Fahrt ü",
    "verlauf": [
     {
@@ -24585,6 +24746,13 @@
      "original": "Fehler",
      "quelle": "Claude",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24606,13 +24774,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000407",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-b15b4f7d9068",
@@ -24663,13 +24831,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000408",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-b3b4a88048ab",
@@ -24717,13 +24885,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000409",
    "kategorie": "Notizen, die sich nur in der Schreibweise unterscheiden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-cc96ccbc28eb",
@@ -24797,7 +24965,7 @@
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Fehler: Das Haus liegt laut Steckbrief „rund 700 m westlich des Westtors“ (Z. ",
    "verlauf": [
     {
@@ -24813,6 +24981,13 @@
      "original": "Fehler",
      "quelle": "Claude",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24831,13 +25006,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000411",
    "kategorie": "Notizen, die sich nur in der Schreibweise unterscheiden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-d4f6ba63ff9e",
@@ -24916,7 +25091,7 @@
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Nicht erneut geprüft",
    "titel": "Rückfrage: Bei Regen geht Maëlle zur Haltestelle Schulzentrum (Vollprofil Z. 232)",
    "verlauf": [
     {
@@ -24932,6 +25107,13 @@
      "original": "Rückfrage",
      "quelle": "Claude",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Verdachtsfall",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -24976,7 +25158,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Der E-3008 steht im Vollprofil „vor dem Haus in der Groppenstraße“ (Z.",
    "verlauf": [
     {
@@ -24992,6 +25174,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -25041,7 +25230,7 @@
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Nicht erneut geprüft",
    "titel": "Rückfrage: Im Erdgeschoss liegt nach dem Wohnungsbuch das französische Café **La ",
    "verlauf": [
     {
@@ -25057,6 +25246,13 @@
      "original": "Rückfrage",
      "quelle": "Claude",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Verdachtsfall",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -25105,7 +25301,7 @@
    "reviews": [],
    "severity": "Hoch",
    "severity_original": null,
-   "status": "Offen",
+   "status": "Nicht erneut geprüft",
    "titel": "Widerspruch: Im Hausbuch läuft die Groppenstraße als Wohnstraße von der Altwiek dur",
    "verlauf": [
     {
@@ -25121,6 +25317,13 @@
      "original": "Widerspruch",
      "quelle": "Claude",
      "wert": "Hoch"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "Offen",
+     "quelle": "Gemeinsamer Bericht",
+     "wert": "Nicht erneut geprüft"
     }
    ]
   },
@@ -25141,13 +25344,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000416",
    "kategorie": "seltener typ-Wert",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-f3b5970e18e9",
@@ -25202,13 +25405,13 @@
    "first_seen": "2026-12-18",
    "id": "FB-GEM-000417",
    "kategorie": "derselbe Satz in mehreren Bänden",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "last_verified": null,
    "locations": [],
    "mitglieder": [
     {
-     "first_seen": "2026-12-18",
-     "last_seen": "2026-12-18",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
      "last_verified": null,
      "method": "Inhaltlich",
      "original_id": "FP-ff16baee23bf",
@@ -25240,10 +25443,839 @@
      "wert": "Hinweis"
     }
    ]
+  },
+  "FB-GEM-000418": {
+   "ausnahme": null,
+   "beschreibung": "Kapitel 2 kündigt genaue Fensterlage in Kapitel 3 an; Kapitel 3 enthält bereits Grundriss und Fensterorientierungen. Claude ebenfalls, keine unabhängige Erstentdeckung behauptet.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "10 Welten/Firbrook/Bände/Hausbuch_Groppenstrasse_14.md"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "FB-GEM-000418",
+   "kategorie": "Redaktion",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 57
+    },
+    {
+     "bis": null,
+     "zeile": 86
+    },
+    {
+     "bis": null,
+     "zeile": 98
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0047",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Überholter Arbeitsvermerk im Hausbuch Groppenstraße",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000419": {
+   "ausnahme": null,
+   "beschreibung": "Wohnungsbuch konkretisiert den Gewerberaum als Café; Vollprofil und Personenband nennen Laden. La Brioche fehlt im Wirtschaftsthemenband (Textsuche). Ladenfront kann ein Café beherbergen; kein gesicherter Widerspruch. Claude ebenfalls.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md",
+    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+    "10 Welten/Firbrook/Bände/Wohnungsbuch_Zunftgasse_14.md"
+   ],
+   "first_seen": "2026-12-18",
+   "id": "FB-GEM-000419",
+   "kategorie": "Personen / Wohnungsbeschreibung",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 31
+    },
+    {
+     "bis": null,
+     "zeile": 115
+    },
+    {
+     "bis": null,
+     "zeile": 169
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-18",
+     "last_seen": "2026-12-18",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0048",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Verdachtsfall",
+     "status_original": "unklar"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Verdachtsfall",
+   "titel": "La Brioche als Laden oder Café",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000420": {
+   "ausnahme": null,
+   "beschreibung": "Im gemeinsamen Teil sitzt Christophe noch „auf der Haupttribüne an der Start-Ziel-Geraden, oberste Reihe“ (Z. 221). In seinem eigenen Teil steht er seit gestern „am Zaun an der Start-Ziel-Geraden“ (Z. 158), und auch Vollprofil (Z. 91) und Buch der Menschen (Z. 200) lassen ihn an der Strecke stehen. Z. 221 wurde beim Ändern übersehen; es gilt der Zaun.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Buch_der_Menschen_Doerfer",
+    "Kurzprofile_Charbonneau_Thibodeau",
+    "Vollprofil_Maelle_Thibodeau"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000420",
+   "kategorie": "Widerspruch",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 221
+    },
+    {
+     "bis": null,
+     "zeile": 158
+    },
+    {
+     "bis": null,
+     "zeile": 91
+    },
+    {
+     "bis": null,
+     "zeile": 200
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-23380e4dd688",
+     "severity": "Hoch",
+     "severity_original": "Widerspruch",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "widerspruch"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hoch",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Widerspruch: Im gemeinsamen Teil sitzt Christophe noch „auf der Haupttribüne an der",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "widerspruch",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Widerspruch",
+     "quelle": "Claude",
+     "wert": "Hoch"
+    }
+   ]
+  },
+  "FB-GEM-000421": {
+   "ausnahme": null,
+   "beschreibung": "Das Reisemobil hat im Vollprofil „2–3 Schlafplätze“ (Z. 216). Im Fuhrparkdokument ist es seit gestern „für zwei Personen“ ausgebaut, mit zwei Einzelbetten (Z. 54; die frühere Angabe „zwei bis drei Schlafplätze“ ist dort gestrichen). Es gilt das Fuhrparkdokument.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Fuhrparkdokument_Privatfahrzeuge",
+    "Vollprofil_Simon_Bartel"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000421",
+   "kategorie": "Widerspruch",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 216
+    },
+    {
+     "bis": null,
+     "zeile": 54
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-2ceb6e741e3a",
+     "severity": "Hoch",
+     "severity_original": "Widerspruch",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "widerspruch"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hoch",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Widerspruch: Das Reisemobil hat im Vollprofil „2–3 Schlafplätze“ (Z. 216). Im Fuhrp",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "widerspruch",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Widerspruch",
+     "quelle": "Claude",
+     "wert": "Hoch"
+    }
+   ]
+  },
+  "FB-GEM-000422": {
+   "ausnahme": null,
+   "beschreibung": "Im Steckbrief spielt Kayleigh seit gestern in der „Freizeitmannschaft der Frauen“ (Z. 158), unter Beruf und Alltag trainiert dienstags noch „die dritte Mannschaft“ (Z. 174). Das Vereinsbuch kennt Profis, zweite Mannschaften, Jugend, Freizeit- und Seniorenhandball, keine dritte (Z. 160). Es gilt das Vereinsbuch; Z. 174 ist nachzuziehen.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Kurzprofile_Praxis_Dr_Cote",
+    "Vereinsbuch_Handball"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000422",
+   "kategorie": "Widerspruch",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 158
+    },
+    {
+     "bis": null,
+     "zeile": 174
+    },
+    {
+     "bis": null,
+     "zeile": 160
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-45f86c994e23",
+     "severity": "Hoch",
+     "severity_original": "Widerspruch",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "widerspruch"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hoch",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Widerspruch: Im Steckbrief spielt Kayleigh seit gestern in der „Freizeitmannschaft ",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "widerspruch",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Widerspruch",
+     "quelle": "Claude",
+     "wert": "Hoch"
+    }
+   ]
+  },
+  "FB-GEM-000423": {
+   "ausnahme": null,
+   "beschreibung": "Mit der Straßenbahn sind es in der Entfernungstabelle „rund 5,3 km“ bis Firbrook (Z. 30), bei der Linie 2 „5,4 km“ bis zum Hauptplatz (Z. 135). Mit 5,4 km rechnen auch das Hausbuch Blandovikastraße 4 (Z. 33) und das Vollprofil Justine (Z. 230); das spricht für 5,4 km.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Ortsband_Glenhaven"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000423",
+   "kategorie": "Fehler",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 30
+    },
+    {
+     "bis": null,
+     "zeile": 135
+    },
+    {
+     "bis": null,
+     "zeile": 33
+    },
+    {
+     "bis": null,
+     "zeile": 230
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-52e4a1743e70",
+     "severity": "Mittel",
+     "severity_original": "Fehler",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "fehler"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Fehler: Mit der Straßenbahn sind es in der Entfernungstabelle „rund 5,3 km“ bi",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "fehler",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Fehler",
+     "quelle": "Claude",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000424": {
+   "ausnahme": null,
+   "beschreibung": "Die Übungsabende sind „an der Hauptwache, auch für die Wache Nordwest“ (Z. 499). In der Terminübersicht übt Nordwest donnerstags an der eigenen Wache (Z. 645), die Hauptwache dienstags (Z. 644), und nur die gemeinsame Übung am 2. Mittwoch im Monat führt beide zusammen (Z. 646). Welche Stelle gilt, ist zu entscheiden; das Terminregister folgt seit gestern der Übersicht (Z. 40 und 41).",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Organisationsband_Feuerwehr"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000424",
+   "kategorie": "Widerspruch",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 499
+    },
+    {
+     "bis": null,
+     "zeile": 645
+    },
+    {
+     "bis": null,
+     "zeile": 644
+    },
+    {
+     "bis": null,
+     "zeile": 646
+    },
+    {
+     "bis": null,
+     "zeile": 40
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-59991e76d8e0",
+     "severity": "Hoch",
+     "severity_original": "Widerspruch",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "widerspruch"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hoch",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Widerspruch: Die Übungsabende sind „an der Hauptwache, auch für die Wache Nordwest“",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "widerspruch",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Widerspruch",
+     "quelle": "Claude",
+     "wert": "Hoch"
+    }
+   ]
+  },
+  "FB-GEM-000425": {
+   "ausnahme": null,
+   "beschreibung": "dokument: Firbrooker Verkehrsbetriebe · zeile: 20 · befund: „300 Beschäftigte“ steht in keiner Quelle der Notiz",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Firbrooker Verkehrsbetriebe"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000425",
+   "kategorie": "Zahl der Stichwortnotiz steht in keiner Quelle",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 20
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-6ee93c4ee89a",
+     "severity": "Mittel",
+     "severity_original": "Fehler",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "offen"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Zahl der Stichwortnotiz steht in keiner Quelle",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "offen",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Fehler",
+     "quelle": "Claude",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000426": {
+   "ausnahme": {
+    "datum": null,
+    "element": "Satzanfang „Die Wechselwirkung führen …“: gleicher Verweissatz auf die Netze bei jeder Person in allen Kurzprofilbänden (18.12.2026)",
+    "grund": null,
+    "herkunft": "Angabe der Prüfinstanz, nicht im Ausnahmenregister nachgeschlagen",
+    "quelle": "Claude-Bericht"
+   },
+   "beschreibung": "Firbrook · derselbe Satz in mehreren Bänden: satz: Die Wechselwirkung führen das Privates_Netz_Firbrook|Privates Netz Firbrook, das Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfe… · baende: Kurzprofile_Freundeskreis_Simon_Esme, Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Kurzprofile_Freundeskreis_Simon_Esme",
+    "Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000426",
+   "kategorie": "derselbe Satz in mehreren Bänden",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-7a5150132200",
+     "severity": "Hinweis",
+     "severity_original": "Hinweis",
+     "source": "Claude",
+     "status": "Durch Ausnahme gedeckt",
+     "status_original": "durch Ausnahmenregister gedeckt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hinweis",
+   "severity_original": null,
+   "status": "Durch Ausnahme gedeckt",
+   "titel": "derselbe Satz in mehreren Bänden",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "durch Ausnahmenregister gedeckt",
+     "quelle": "Claude",
+     "wert": "Durch Ausnahme gedeckt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Hinweis",
+     "quelle": "Claude",
+     "wert": "Hinweis"
+    }
+   ]
+  },
+  "FB-GEM-000427": {
+   "ausnahme": null,
+   "beschreibung": "Die Notiz nennt „Ca. 300 Beschäftigte“ (Z. 20), der Band „ca. 329“ (Z. 26); die Bereiche in seiner Tabelle ergeben zusammen ebenfalls 329. Es gilt der Themenband, die Notiz ist veraltet. Das ist auch der einzige offene Skriptbefund dieser Nacht.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Firbrooker Verkehrsbetriebe",
+    "Themenband_Nahverkehr"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000427",
+   "kategorie": "Fehler",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 20
+    },
+    {
+     "bis": null,
+     "zeile": 26
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-a7c77066c706",
+     "severity": "Mittel",
+     "severity_original": "Fehler",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "fehler"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Fehler: Die Notiz nennt „Ca. 300 Beschäftigte“ (Z. 20), der Band „ca. 329“ (Z.",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "fehler",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Fehler",
+     "quelle": "Claude",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000428": {
+   "ausnahme": null,
+   "beschreibung": "Noch offen aus der letzten Nacht. Bei Regen geht Maëlle zur Haltestelle Schulzentrum (Vollprofil Z. 234), laut Hausbuch Groppenstraße 14 rund 660 m (Z. 33); zum Westtor selbst sind es nur rund 700 m. Die Haltestelle Steinarplatz der Linie 3 (Haltestellenregister Z. 78) liegt nach der Karte nur rund 110 m vom Haus. Soll sie dort einsteigen und am Aubry-Ring in die Linie 2 umsteigen?",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Haltestellenregister",
+    "Vollprofil_Maelle_Thibodeau"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000428",
+   "kategorie": "Rückfrage",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 234
+    },
+    {
+     "bis": null,
+     "zeile": 33
+    },
+    {
+     "bis": null,
+     "zeile": 78
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-af4c3e61f68c",
+     "severity": "Gering",
+     "severity_original": "Rückfrage",
+     "source": "Claude",
+     "status": "Verdachtsfall",
+     "status_original": "rückfrage"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Verdachtsfall",
+   "titel": "Rückfrage: Noch offen aus der letzten Nacht. Bei Regen geht Maëlle zur Haltestell",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "rückfrage",
+     "quelle": "Claude",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Rückfrage",
+     "quelle": "Claude",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000429": {
+   "ausnahme": null,
+   "beschreibung": "Klaus steht „am Rand des Campingplatzes am Busstop 10a–d, gegenüber der Tribüne K“ (Vollprofil Z. 178). Der Campingplatz liegt aber nicht am Busstop: Seine Mitte ist 15.970 / 14.094 (Bauwerksbuch Z. 203), der Busstop liegt bei 15.068 / 14.232 (Z. 151). Auf der Karte beginnt der Campingplatz erst rund 550 m östlich der Tribüne K. Es gilt das Bauwerksbuch mit der Karte. Simon stünde entweder am Westrand des Campingplatzes ohne Busstop und Tribüne K, oder er hat am Busstop einen eigenen Platz außerhalb des Campingplatzes.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Bauwerksbuch_Rennstrecke",
+    "Vollprofil_Simon_Bartel"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000429",
+   "kategorie": "Widerspruch",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 178
+    },
+    {
+     "bis": null,
+     "zeile": 203
+    },
+    {
+     "bis": null,
+     "zeile": 151
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-f731f09ac21e",
+     "severity": "Hoch",
+     "severity_original": "Widerspruch",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "widerspruch"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hoch",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Widerspruch: Klaus steht „am Rand des Campingplatzes am Busstop 10a–d, gegenüber de",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "widerspruch",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Widerspruch",
+     "quelle": "Claude",
+     "wert": "Hoch"
+    }
+   ]
+  },
+  "FB-GEM-000430": {
+   "ausnahme": null,
+   "beschreibung": "Die Nachfahren des Hauses Richier sind „die Fitz-Néel in Neelville, darunter Amaury […] und Bérénice Fitz-Néel“ (Z. 110). Bérénice steht aber im Kurviertel von Klosterbrunn (Viertelband Z. 585, Buch der Menschen Z. 981); in Neelville ist nur Amaury belegt (Buch der Menschen Dörfer Z. 151). Für den Wohnort gelten Viertelband und Buch der Menschen; es genügt, Neelville nur auf Amaury zu beziehen.",
+   "entities": [],
+   "erstellt": "2026-12-19",
+   "files": [
+    "Bauwerksbuch_Burg",
+    "Buch_der_Menschen_Firbrook",
+    "Viertelband_Nordwest"
+   ],
+   "first_seen": "2026-12-19",
+   "id": "FB-GEM-000430",
+   "kategorie": "Widerspruch",
+   "last_seen": "2026-12-19",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 110
+    },
+    {
+     "bis": null,
+     "zeile": 585
+    },
+    {
+     "bis": null,
+     "zeile": 981
+    },
+    {
+     "bis": null,
+     "zeile": 151
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FP-f9ea14030aa1",
+     "severity": "Hoch",
+     "severity_original": "Widerspruch",
+     "source": "Claude",
+     "status": "Offen",
+     "status_original": "widerspruch"
+    }
+   ],
+   "reviews": [],
+   "severity": "Hoch",
+   "severity_original": null,
+   "status": "Offen",
+   "titel": "Widerspruch: Die Nachfahren des Hauses Richier sind „die Fitz-Néel in Neelville, da",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "widerspruch",
+     "quelle": "Claude",
+     "wert": "Offen"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "Widerspruch",
+     "quelle": "Claude",
+     "wert": "Hoch"
+    }
+   ]
   }
  },
  "schema": 2,
- "zaehler": 417,
+ "zaehler": 430,
  "zuordnungen": {
   "ChatGPT|Inhaltlich|FB-CGPT-0001": "FB-GEM-000001",
   "ChatGPT|Inhaltlich|FB-CGPT-0002": "FB-GEM-000002",
@@ -25291,6 +26323,8 @@
   "ChatGPT|Inhaltlich|FB-CGPT-0044": "FB-GEM-000044",
   "ChatGPT|Inhaltlich|FB-CGPT-0045": "FB-GEM-000045",
   "ChatGPT|Inhaltlich|FB-CGPT-0046": "FB-GEM-000046",
+  "ChatGPT|Inhaltlich|FB-CGPT-0047": "FB-GEM-000418",
+  "ChatGPT|Inhaltlich|FB-CGPT-0048": "FB-GEM-000419",
   "ChatGPT|Inhaltlich|FB-CGPT-CAL-0001": "FB-GEM-000047",
   "ChatGPT|Inhaltlich|FB-CGPT-TECH-0001": "FB-GEM-000048",
   "ChatGPT|Technisch|FB-MECH-0ff42c6de986a7d9": "FB-GEM-000049",
@@ -25356,6 +26390,7 @@
   "Claude|Inhaltlich|FP-21ccf9add459": "FB-GEM-000101",
   "Claude|Inhaltlich|FP-22daa5d32dcf": "FB-GEM-000102",
   "Claude|Inhaltlich|FP-22f6e00623dd": "FB-GEM-000103",
+  "Claude|Inhaltlich|FP-23380e4dd688": "FB-GEM-000420",
   "Claude|Inhaltlich|FP-269b5c548cb2": "FB-GEM-000104",
   "Claude|Inhaltlich|FP-269e1003069e": "FB-GEM-000105",
   "Claude|Inhaltlich|FP-27599f4832d6": "FB-GEM-000106",
@@ -25367,6 +26402,7 @@
   "Claude|Inhaltlich|FP-2aa0db6a213b": "FB-GEM-000109",
   "Claude|Inhaltlich|FP-2b3e1c901fb9": "FB-GEM-000110",
   "Claude|Inhaltlich|FP-2b49ddfcb67e": "FB-GEM-000111",
+  "Claude|Inhaltlich|FP-2ceb6e741e3a": "FB-GEM-000421",
   "Claude|Inhaltlich|FP-2e4bf75963d4": "FB-GEM-000112",
   "Claude|Inhaltlich|FP-2e83b336f16d": "FB-GEM-000113",
   "Claude|Inhaltlich|FP-2f4e6c4c6132": "FB-GEM-000225",
@@ -25406,6 +26442,7 @@
   "Claude|Inhaltlich|FP-43f3274acf95": "FB-GEM-000389",
   "Claude|Inhaltlich|FP-440bf23241dd": "FB-GEM-000144",
   "Claude|Inhaltlich|FP-44a8f8ddd12c": "FB-GEM-000145",
+  "Claude|Inhaltlich|FP-45f86c994e23": "FB-GEM-000422",
   "Claude|Inhaltlich|FP-460a7890f261": "FB-GEM-000390",
   "Claude|Inhaltlich|FP-460f08b3059c": "FB-GEM-000391",
   "Claude|Inhaltlich|FP-473082238c1c": "FB-GEM-000146",
@@ -25433,6 +26470,7 @@
   "Claude|Inhaltlich|FP-504b7bbaecc4": "FB-GEM-000163",
   "Claude|Inhaltlich|FP-50b47c620e73": "FB-GEM-000164",
   "Claude|Inhaltlich|FP-50da4227d917": "FB-GEM-000165",
+  "Claude|Inhaltlich|FP-52e4a1743e70": "FB-GEM-000423",
   "Claude|Inhaltlich|FP-530307c3c4d0": "FB-GEM-000166",
   "Claude|Inhaltlich|FP-53e588a2bc2f": "FB-GEM-000167",
   "Claude|Inhaltlich|FP-5408f8c483af": "FB-GEM-000168",
@@ -25447,6 +26485,7 @@
   "Claude|Inhaltlich|FP-57253b53f261": "FB-GEM-000176",
   "Claude|Inhaltlich|FP-590c82f98233": "FB-GEM-000177",
   "Claude|Inhaltlich|FP-593ebabb87d3": "FB-GEM-000178",
+  "Claude|Inhaltlich|FP-59991e76d8e0": "FB-GEM-000424",
   "Claude|Inhaltlich|FP-5a715791046e": "FB-GEM-000179",
   "Claude|Inhaltlich|FP-5a7b1ac35b58": "FB-GEM-000180",
   "Claude|Inhaltlich|FP-5aa737389330": "FB-GEM-000181",
@@ -25487,6 +26526,7 @@
   "Claude|Inhaltlich|FP-6ca837bdae70": "FB-GEM-000208",
   "Claude|Inhaltlich|FP-6d098fab63de": "FB-GEM-000209",
   "Claude|Inhaltlich|FP-6ea939487c7b": "FB-GEM-000210",
+  "Claude|Inhaltlich|FP-6ee93c4ee89a": "FB-GEM-000425",
   "Claude|Inhaltlich|FP-6eeb94e7080f": "FB-GEM-000211",
   "Claude|Inhaltlich|FP-713f4933b654": "FB-GEM-000212",
   "Claude|Inhaltlich|FP-7151d482066b": "FB-GEM-000213",
@@ -25500,6 +26540,7 @@
   "Claude|Inhaltlich|FP-778d55551b58": "FB-GEM-000220",
   "Claude|Inhaltlich|FP-797d280b5a50": "FB-GEM-000321",
   "Claude|Inhaltlich|FP-79aa9c21e64f": "FB-GEM-000399",
+  "Claude|Inhaltlich|FP-7a5150132200": "FB-GEM-000426",
   "Claude|Inhaltlich|FP-7d487cd61d55": "FB-GEM-000221",
   "Claude|Inhaltlich|FP-7d67c770807d": "FB-GEM-000222",
   "Claude|Inhaltlich|FP-7ed1adb273fa": "FB-GEM-000223",
@@ -25563,6 +26604,7 @@
   "Claude|Inhaltlich|FP-a598f5c172c0": "FB-GEM-000271",
   "Claude|Inhaltlich|FP-a5b176a7d2b0": "FB-GEM-000272",
   "Claude|Inhaltlich|FP-a5e070768766": "FB-GEM-000273",
+  "Claude|Inhaltlich|FP-a7c77066c706": "FB-GEM-000427",
   "Claude|Inhaltlich|FP-a7f1d7144b6d": "FB-GEM-000274",
   "Claude|Inhaltlich|FP-a81c047986ec": "FB-GEM-000275",
   "Claude|Inhaltlich|FP-a8456ff37ba1": "FB-GEM-000405",
@@ -25572,6 +26614,7 @@
   "Claude|Inhaltlich|FP-ac2c18ffde5a": "FB-GEM-000277",
   "Claude|Inhaltlich|FP-ac3d22f8d6e4": "FB-GEM-000278",
   "Claude|Inhaltlich|FP-ae6b16963e84": "FB-GEM-000279",
+  "Claude|Inhaltlich|FP-af4c3e61f68c": "FB-GEM-000428",
   "Claude|Inhaltlich|FP-afccdfacf989": "FB-GEM-000280",
   "Claude|Inhaltlich|FP-b02a5cc50ae1": "FB-GEM-000281",
   "Claude|Inhaltlich|FP-b0aa0197a75d": "FB-GEM-000282",
@@ -25683,9 +26726,11 @@
   "Claude|Inhaltlich|FP-f5f89b6f2fbe": "FB-GEM-000368",
   "Claude|Inhaltlich|FP-f6715b4d522a": "FB-GEM-000369",
   "Claude|Inhaltlich|FP-f6a36a903d04": "FB-GEM-000370",
+  "Claude|Inhaltlich|FP-f731f09ac21e": "FB-GEM-000429",
   "Claude|Inhaltlich|FP-f85788e266e2": "FB-GEM-000371",
   "Claude|Inhaltlich|FP-f8f2a7076b16": "FB-GEM-000372",
   "Claude|Inhaltlich|FP-f9974d69108b": "FB-GEM-000373",
+  "Claude|Inhaltlich|FP-f9ea14030aa1": "FB-GEM-000430",
   "Claude|Inhaltlich|FP-fb049dfb1381": "FB-GEM-000374",
   "Claude|Inhaltlich|FP-fb3f75219090": "FB-GEM-000375",
   "Claude|Inhaltlich|FP-fb5e2f0a5f31": "FB-GEM-000204",
