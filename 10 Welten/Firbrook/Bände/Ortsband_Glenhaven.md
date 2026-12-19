@@ -27,7 +27,7 @@
 
 | Ort | Entfernung | Wofür |
 |---|---|---|
-| Firbrook | rund 5,3 km mit der Straßenbahn | Wiekmarkt, Ärzte, Krankenhaus, weiterführende Schulen, Ämter |
+| Firbrook | rund 5,4 km mit der Straßenbahn | Wiekmarkt, Ärzte, Krankenhaus, weiterführende Schulen, Ämter |
 | Rennstrecke | rund 6,3 km über die Landstraße | Arbeit, Veranstaltungen |
 | Pilgrims Pass | rund 9,0 km über die Passstraße Ost | Pilgerhaus, Wanderungen |
 | Candlewick | rund 5,1 km über die Passstraße Ost | Schaubergwerk, Mettenschicht |

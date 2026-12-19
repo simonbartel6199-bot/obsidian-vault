@@ -218,7 +218,7 @@ Für Maëlle ist Véronique die Mutter, von der sie das Nachfragen und die Zähi
 
 **Als Paar.** Er redet, sie hört zu; er erzählt von Uhren, sie fragt einmal nach, genau an der richtigen Stelle. Er glaubt jedem, sie prüft alles, und gemeinsam liegen sie meistens richtig. Die Abende verbringen sie in der Küche, er mit einem Uhrwerk auf einem Tuch, sie mit dem Textbuch der nächsten Rolle; er hört ihr die Stichworte ab, wenn Clémence es nicht schon im Zug getan hat.
 
-**Was sie gemeinsam tun.** Sonntags sitzen sie mit Maëlle und Maxime am Tisch, wenn kein Rennen ist; ist eines, sitzt Christophe auf der Haupttribüne an der Start-Ziel-Geraden, oberste Reihe, und Véronique kommt nach, sobald keine Rufbereitschaft ist. Bei jeder Premiere der Laienbühne sitzt Christophe in der ersten Reihe und stoppt, wie lange der Beifall dauert; die Zahl schreibt er ihr auf das Programmheft.
+**Was sie gemeinsam tun.** Sonntags sitzen sie mit Maëlle und Maxime am Tisch, wenn kein Rennen ist; ist eines, steht Christophe am Zaun an der Start-Ziel-Geraden, und Véronique kommt nach, sobald keine Rufbereitschaft ist. Bei jeder Premiere der Laienbühne sitzt Christophe in der ersten Reihe und stoppt, wie lange der Beifall dauert; die Zahl schreibt er ihr auf das Programmheft.
 
 **Fertig.** Christophe und Véronique sind Maëlles und Maximes Eltern und der feste Punkt am Sonntagstisch in Neelville: er die Uhren und das Erzählen, sie das Nachfragen und das Zuhören, und ein Paar, das sich über ein verschwundenes Fahrrad gefunden hat.
 

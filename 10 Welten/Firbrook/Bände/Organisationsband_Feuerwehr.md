@@ -496,7 +496,7 @@ Befördert wird bei der Jahresversammlung (Kapitel 11).
 
 ### Fortbildung
 
-**Übungsabende** an der Hauptwache, auch für die Wache Nordwest; jährliche **Atemschutz-Belastungsübung** und Unterweisung; **Maschinisten** fahren einmal im Jahr jedes Fahrzeug, das sie fahren dürfen, auf dem Übungsgelände und im Gelände; **Drehleiter, Wechsellader und Boot** werden im Monat mindestens einmal bewegt. Führungskräfte besuchen Fortbildungen an der Landesfeuerwehrakademie alle zwei Jahre.
+**Übungsabende** an jeder Wache für sich, einmal im Monat gemeinsam; jährliche **Atemschutz-Belastungsübung** und Unterweisung; **Maschinisten** fahren einmal im Jahr jedes Fahrzeug, das sie fahren dürfen, auf dem Übungsgelände und im Gelände; **Drehleiter, Wechsellader und Boot** werden im Monat mindestens einmal bewegt. Führungskräfte besuchen Fortbildungen an der Landesfeuerwehrakademie alle zwei Jahre.
 
 ---
 

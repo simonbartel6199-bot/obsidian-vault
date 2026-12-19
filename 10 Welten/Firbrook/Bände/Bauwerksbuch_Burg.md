@@ -107,7 +107,7 @@ Die sechs Wohntürme waren die Häuser der Burgmannen, normannischer Abstammung 
   - **Haus des Osbern:** die Familie FitzOsbern in der Stadt.
   - **Haus des Geoffroi:** ausgestorben.
   - **Haus des Ascelin:** die Asselin, über die Höfe verstreut, darunter Iolo Asselin (57) vom Hof Asselin in Kirchacker und Silvester Asselin (41) in Neelville.
-  - **Haus des Richier:** im Haus des Néel aufgegangen; die Nachfahren sind die Fitz-Néel in Neelville, darunter Amaury Fitz-Néel (63) und Bérénice Fitz-Néel (34).
+  - **Haus des Richier:** im Haus des Néel aufgegangen; die Nachfahren sind die Fitz-Néel, darunter Amaury Fitz-Néel (63) in Neelville und Bérénice Fitz-Néel (34) im Kurviertel von Klosterbrunn.
   - **Haus des Ingelram:** in weiblicher Linie die MacQuarrie, die Familie der Kastellane, heute Conor MacQuarrie (45); so ist der Schlüssel des Wappens beim Kastellan geblieben.
   - **Haus des Rainald:** die Renault, darunter Marcella Renault (58) in Neelville.
 

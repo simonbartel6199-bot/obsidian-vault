@@ -344,6 +344,7 @@ Etwa jedes fünfte Haus hat einen Betrieb: Werkstätten, kleine Läden, Cafés. 
 - **Glasbläserei Faber** in der Isobelgasse; **Kaspar Faber**, 39, bläst Christbaumkugeln vor dem Ofen, wie schon sein Vater und sein Großvater; nachmittags zu, wenn er bläst.
 - **Kneipe Zum Säumer** am Litumaraplatz, klein und dunkel, Holztäfelung; **Cian Keane**, 41. Erst ab 17 Uhr, die Stammgäste aus den Gassen sitzen schon um sechs.
 - **Café Justine** am Litumaraplatz; **Justine Charbonneau**, 26 (Vollprofil); Aushilfe **Mira Babineau**, 21. Nach Dreikönig zwei Wochen Betriebsferien.
+- **Café La Brioche** in der Zunftgasse, ein französisches Café im Erdgeschoss der [[Wohnungsbuch_Zunftgasse_14|Zunftgasse 14]].
 - **Goldschmiede Beaton** in der Zunftgasse; **Katell Beaton**, 54, arbeitet mit Bergkristall aus dem Tal und fertigt zu jeder Taufe in der Kathedrale einen Anhänger.
 - **Uhrmacher Wynn** in der Köhlergasse; **Geoffrey Wynn**, 65, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright aufzieht, und die Turmuhren der Stadt.
 - **Schneiderei Perrin** in der Pilgerstraße; **Neasa Perrin**, 38, näht Trachten und Festkleidung; vor dem Advent Wochen im Voraus ausgebucht.
@@ -394,6 +395,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Töpferei Laflamme | Isobelgasse 21 |
 | Kneipe Zum Säumer | Litumaraplatz 2 |
 | Café Justine | Litumaraplatz 4 |
+| Café La Brioche | Zunftgasse 14 |
 | Café am Steg | Speicherufer 201 |
 
 **Was lange bleibt und was wechselt.** Die Betriebe in den Gassen, am Platz und an Salz- und Pilgerstraße bleiben, oft über Generationen; wechseln tun die Filialen an der Diviciacosstraße und die Cafés der Gäste.
