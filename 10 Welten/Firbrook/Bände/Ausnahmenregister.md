@@ -86,6 +86,7 @@
 | Notizen Hausbuch_Blandovikastrasse_3 und Hausbuch_Blandovikastrasse_4: zwei Häuser derselben Straße, nur die Hausnummer verschieden | `Hausbuch_Blandovikastrasse_3.md`, `Hausbuch_Blandovikastrasse_4.md` | keine Notizen, die sich nur in der Schreibweise unterscheiden | Tristans und Justines Häuser stehen sich gegenüber; **kein Befund** | 17.12.2026 |
 | Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog) | – | einheitliche typ-Werte | es gibt jeweils nur eine solche Notiz; **kein Befund** | 17.12.2026 |
 | Satzanfang „Die Wechselwirkung führen …“: gleicher Verweissatz auf die Netze bei jeder Person in allen Kurzprofilbänden | alle `Kurzprofile_*.md` | ein Satz an einer Stelle | fester Verweis auf die Netze nach dem Bauplan der Kurzprofile; **kein Befund** | 18.12.2026 |
+| wikilink_target Fachleitfaden_Feuerwehr und Mindestbeladung_Feuerwehrfahrzeuge: Links nach `50 Wissen/Feuerwehr` | `Fachleitfaden_Feuerwehr_Firbrook.md` | Links nur innerhalb der Welt | die Projektfassung beruht auf der neutralen Fassung und der Mindestbeladung nach Norm; beide Ziele bestehen; **kein Befund** | 19.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 
