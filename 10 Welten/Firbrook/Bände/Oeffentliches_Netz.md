@@ -467,7 +467,7 @@ Die folgenden Fragen bleiben gewollt ungeklärt; die Entscheidung steht im Ausna
 - **Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt.** Gewollt offen bis zur Entscheidung des Stadtrats (Kapitel 2.3, G4).
 - **Wem die Ruine *Caisteal Nèill* wirklich gehört.** Offiziell gehört sie niemandem; die Ortsgemeinde lässt dort führen, Amaury Fitz-Néel bezahlt das Burgfest. Gewollt offen (Kapitel 3.2; Ortsband Neelville).
 
-## 6 · Stadtgespräch *(Entwurf)*
+## 6 · Stadtgespräch
 
 Worüber die Stadt redet: an der Theke, in der Straßenbahn, in der Schlange beim Bäcker. Bei jedem Thema steht zuerst, wie es ist, darunter, was man sich erzählt. Was man sich erzählt, ist halb gehört, aus dem Zusammenhang gerissen und mit einem anderen Thema vermischt, und jeder hat es von jemandem, der es ganz genau weiß.
 
