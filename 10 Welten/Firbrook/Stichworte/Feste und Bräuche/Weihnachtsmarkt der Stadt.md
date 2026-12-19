@@ -20,11 +20,11 @@ Sanitätsdienst auf dem Weihnachtsmarkt
 - Ausrichter: Malteser
 - Am ersten Adventssonntag 1900 legt er auf dem Markt den Hebel um, und über dem Weihnachtsmarkt gehen die ersten elektrischen Lampen des Tals an.
 - Seitdem beginnt der Weihnachtsmarkt mit dem Einschalten der Lichter.
-- In den 1970er-Jahren baut die Stadt im Norden eine Mehrzweckhalle mit Eisfläche, für den Eishockeyverein, für Bälle, Konzerte und den Weihnachtsmarkt bei schlechtem Wetter.
 - Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Bräuche der Burg und der Stadt: der alte Stern des Hauses Rainald aus Eisen und Glas, der jeden Advent auf Wohnturm 6 leuchtete, bevor ein neuer kam; Schellen des ersten Schlittenzugs; Kranzbinden mit Stechpalme; die ersten Plakate des Weihnachtsmarkts.
 - Im Advent: die Markthalle des Weihnachtsmarkts.
 - Der Weihnachtsmarkt verteilt sich mit Buden zwischen den Pavillons; die Abnahmehalle ist Markthalle.
 - Seit 2012 im Dienst des Hofs, mittwochs und samstags auf dem Wochenmarkt und im Advent auf dem Weihnachtsmarkt.
+- Die leise Elektrokehrmaschine für den Weihnachtsmarkt nach Marktschluss.
 
 ## Verbunden mit
 - [[Hauptplatz]] · [[Bronwyn Davies]] · [[Philippa Stewart]] · [[Finlay Grant]] · [[Matteo Sartorius]] · [[Kaspar Faber]] · [[Katell Beaton]] · [[Cian Keane]] · [[Sienna Moretti]] · [[Blair Lindsay]] · [[Misty Toe]] · [[Tjark Eriksson]] · [[Roman Tisch]] · [[Ole Andersen]] · [[Aliza Le Meur]] · [[Yumi Vachon]] · [[Alison MacPherson]] · [[Antke Lindberg]] · [[Clodagh Lindberg]] · [[Kira Pendleton]] · [[Christophe Lacroix]] · [[Torin Ashby]] · [[Gwyneth Morrison]] · [[Leif Ketelsen]] · [[Benno Volkmann]] · [[Morag Hamilton]] · [[Lorenz Wiegand]] · [[Lorcan Brassard]] · [[Falko Burkhardt]] · [[Cédric Gagné]] · [[Delyth Robertson]] · [[Màiri Charron]] · [[Gráinne Turcotte]] · [[Gilles Arsenault]] · [[Paul Lahner]] · [[Colm Ó Laoghaire]] · [[Franz Ohse]] · [[Mylène Paradis]] · [[Gordon Lyons]] · [[Struan Lyons]] · [[Roxanne Leduc]] · [[Konstantin Opel]] · [[Fearghal Cyr]] · [[Marit Ek]] · [[Florent Masson]] · [[Chris T. Stollen]] · [[Emrys Pugh]] · [[Nerys Bevan]]
@@ -35,7 +35,6 @@ Sanitätsdienst auf dem Weihnachtsmarkt
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Das Licht (1899–1900)]]
-  - [[Geschichtsbuch#Halle, Stadion und Arena (1970er bis 2020er)]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.15 · Wohnturm 6 mit Weihnacht auf der Burg und Turmcafé]]
 - [[Bauwerksbuch_Rennstrecke]]

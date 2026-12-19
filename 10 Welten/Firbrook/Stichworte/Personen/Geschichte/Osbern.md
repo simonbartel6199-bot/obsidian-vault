@@ -24,17 +24,18 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 - Auf den Schwellen Taustäbe und die geschnitzte Inschrift „Gefangen hab ich Treu geschworn und hab sie seither nie verlorn · Osbern 1253“.
 - Im Giebeldreieck zwei gekuppelte Fenster und darüber ein Wappenstein des Hauses Osbern, der Zinnenturm unter einem Topfhelm.
 - spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber der Wappenstein des Hauses Osbern; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring
-- Bildfelder zwischen den Fenstern: die Geschichte der Burg bis zu ihrer Bauherrin: die Normannen kommen über den Salzpass (1049), die Schlacht auf den Totenmatten (1253), Osbern schwört auf den Knien, das Turnier des Landfriedens (1290), Rhiannon ruft die Burgmannen zusammen (1420).
-- 1253 · An das Haus des Eporedorix: Nach der Schlacht auf den Totenmatten, in der Osbern, der Hauptmann der Burgmannen, unterliegt, nimmt der neue Fürst den Turm an sich und gibt ihn den Burgmannen nicht zurück.
-- Osbern kommt mit den Burgmannen und Bürgern aus der Stadt;
-- … weitere 8 Stellen in den Fundstellen
+- *Die Rüstung des Osbern (Burg, Burgmannen)*
+- Harnisch: geschwärzter Plattenharnisch, Brustplatte mit dem Wappen des Hauses Osbern, einem silbernen Zinnenturm auf blauem Grund, in Eisenintarsie und Farbe.
+- Beischrift: Osbern, Hauptmann der Burgmannen.
+- … weitere 12 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]] · [[Salzpass]]
+- [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
+- [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Gebaeudefuehrer#ST-54 · Roter Turm · A]]
 - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]
 - [[Geschichtsbuch#Die Totenmatten (1253)]]
