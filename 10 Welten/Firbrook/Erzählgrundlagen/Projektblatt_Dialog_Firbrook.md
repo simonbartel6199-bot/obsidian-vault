@@ -60,7 +60,7 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 | **allee** | los, auf geht’s | normannisch-französisch |
 | **Wiek** | Bucht, Hafenbucht | nordisch (Kanon: Fischerwiek) |
 
-### 1.3 · Spitznamen und Redewendungen *(Entwurf)*
+### 1.3 · Spitznamen und Redewendungen
 
 **Spitznamen.** Vier Orte nennt man im Tal anders, als sie heißen. Alle übrigen heißen, was sie sind: die Kathedrale, die Burg, der Bahnhof.
 
