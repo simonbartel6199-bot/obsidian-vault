@@ -18,7 +18,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 
 ## Stichworte
 - Die Jäger der Burg. 1420 geht das Haus ins Vorland zum Haus des Néel; der Turm wird Küche und Vorratshaus.
-- Haus des Richier: im Haus des Néel aufgegangen; die Nachfahren sind die Fitz-Néel in Neelville, darunter Amaury Fitz-Néel (63) und Bérénice Fitz-Néel (34).
+- Haus des Richier: im Haus des Néel aufgegangen; die Nachfahren sind die Fitz-Néel, darunter Amaury Fitz-Néel (63) in Neelville und Bérénice Fitz-Néel (34) im Kurviertel von Klosterbrunn.
 - mit dem Eintrag über Turold aus dem Haus des Néel, 1388 auf der Burg enthauptet
 - aus der verfallenen Burg des Hauses Néel bei Neelville; daneben die Urkunde über das Sühnegeld von 1253
 - 1903–1906 · Das Grandhotel: Hugues Fitz-Néel, Erbe des alten Hauses Néel, baut am Kurpark das größte der Kurhotels.
@@ -30,7 +30,7 @@ Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält 
 - … weitere 22 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Neelville]] · [[Amaury Fitz-Néel]] · [[Bérénice Fitz-Néel]]
+- [[Herluin]] · [[Waleran]] · [[Turold]] · [[Segovesos]] · [[Josce]] · [[Isabeau Fitz-Néel]] · [[Hugues Fitz-Néel]] · [[Hamon]] · [[Fouque]] · [[Eporedorix]] · [[Aelis]] · [[Vorland]] · [[Amaury Fitz-Néel]] · [[Neelville]] · [[Bérénice Fitz-Néel]] · [[Klosterbrunn]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]

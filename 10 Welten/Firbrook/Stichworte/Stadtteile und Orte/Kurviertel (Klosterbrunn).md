@@ -23,6 +23,8 @@ Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 - [[Viertelband_Nordwest]]
   - [[Viertelband_Nordwest#1 · Überblick]]
   - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Bauwerksbuch_Burg]]
+  - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
