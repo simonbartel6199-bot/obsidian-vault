@@ -31,9 +31,9 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
   - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
   - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
-  - [[Viertelband_Nordwest#Die Treffpunkte]]
-  - … und 5 weitere Abschnitte
+  - [[Viertelband_Nordwest#Gegenüber dem Krankenhaus]]
+  - [[Viertelband_Nordwest#Adressen]]
+  - … und 7 weitere Abschnitte
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Firbrook]]
@@ -79,6 +79,8 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
 - [[Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook#Simon Bartel]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Vollprofil_Esme_Bartel]]
   - [[Vollprofil_Esme_Bartel#XII · Ausstattung]]
   - [[Vollprofil_Esme_Bartel#XIII · Fortbewegung]]

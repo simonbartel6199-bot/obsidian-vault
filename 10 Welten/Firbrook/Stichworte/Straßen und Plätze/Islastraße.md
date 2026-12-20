@@ -32,6 +32,7 @@ die Straße an Kloster, Hochschule und Leichtathletikstadion
   - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
   - [[Viertelband_Nordwest#Am Kloster]]
   - [[Viertelband_Nordwest#Adressen]]
+  - [[Viertelband_Nordwest#Die Treffpunkte]]
 - [[Bauwerksbuch_Kloster]]
   - [[Bauwerksbuch_Kloster#Steckbrief]]
 - [[Gebaeudefuehrer]]

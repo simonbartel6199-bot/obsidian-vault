@@ -25,7 +25,9 @@ die Gewerbestraße zwischen den Lagerhäusern
 ## Fundstellen
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Die Straßen]]
+  - [[Viertelband_Gartenfeld#Gewerbe an der Bahn]]
   - [[Viertelband_Gartenfeld#Adressen]]
+  - [[Viertelband_Gartenfeld#Die Treffpunkte]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
 - [[Oertliches_Netz_Gartenfeld]]

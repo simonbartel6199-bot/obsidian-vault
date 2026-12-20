@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1573,
+ "naechste": 1580,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15746,6 +15746,76 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01573",
+   "seit": "2026-12-20",
+   "name": "Mirren Duncan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mirren Duncan.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirtin von Zum Kuppelblick"
+  },
+  {
+   "id": "FB-P-01574",
+   "seit": "2026-12-20",
+   "name": "Innes Lindsay",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Innes Lindsay.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirt der Säumerstube"
+  },
+  {
+   "id": "FB-P-01575",
+   "seit": "2026-12-20",
+   "name": "Declan Moran",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Declan Moran.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirt im Haken"
+  },
+  {
+   "id": "FB-P-01576",
+   "seit": "2026-12-20",
+   "name": "Clodagh Ferguson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clodagh Ferguson.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirtin der Buchecke"
+  },
+  {
+   "id": "FB-P-01577",
+   "seit": "2026-12-20",
+   "name": "Yvon Lapointe",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Yvon Lapointe.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirt am Mönchsufer"
+  },
+  {
+   "id": "FB-P-01578",
+   "seit": "2026-12-20",
+   "name": "Rodrigue Gingras",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rodrigue Gingras.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirt der Weinbar Am Kurpark"
+  },
+  {
+   "id": "FB-P-01579",
+   "seit": "2026-12-20",
+   "name": "Fionnuala MacIntyre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fionnuala MacIntyre.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Wirtin des Uisge"
   }
  ],
  "weltjahr": 2026,

@@ -1,0 +1,27 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01576
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01576"]
+alter: 44
+viertel: ["[[Klosterbrunn]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Clodagh Ferguson
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+44 Jahre · Wirtin der Buchecke · Klosterbrunn
+
+## Stichworte
+- hat an der Isla zwanzig Semester studiert, dann die Kneipe übernommen und kennt seitdem jede Prüfungsangst der Stadt
+
+## Verbunden mit
+- [[Klosterbrunn]] · [[Isla]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]

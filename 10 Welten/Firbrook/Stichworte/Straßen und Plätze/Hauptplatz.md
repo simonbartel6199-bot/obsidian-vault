@@ -176,7 +176,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Viertelband_Altstadt#Die Kathedrale St. Nikolaus · das Bauwerk der Neustadt]]
   - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
   - [[Viertelband_Altstadt#7 · Infrastruktur und Versorgung]]
-  - … und 8 weitere Abschnitte
+  - … und 9 weitere Abschnitte
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Im Advent]]
 - [[Viertelband_Nord]]

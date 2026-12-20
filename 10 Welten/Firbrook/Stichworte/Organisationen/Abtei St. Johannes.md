@@ -27,11 +27,12 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
 ## Verbunden mit
 - [[Kloster (Klosterbrunn)]] · [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Orden des heiligen Johannes]] · [[Abt Ciarán]] · [[Abt Ilbert]] · [[Abt Étienne]] · [[Mühlkanal]] · [[Heilige Nacht]]
 
-## Personen (7)
+## Personen (8)
 - [[Fintan Desrosiers]] (58) · Hirte auf der Klosteralm
 - [[Bruder Dominic]] (48) · Braumeister
 - [[Bruder Gregory]] (62) · Klosterladen
 - [[Bruder Jonte]] (22) · Novize
+- [[Yvon Lapointe]] (68) · Wirt am Mönchsufer
 - [[Rosemary Lennox]] (64) · Köchin der Klosterstube
 - [[Bruder Lionel]] (53) · Gästepater
 - [[Erik Sinclair]] (58) · wohnt im Winter im Kloster, im Sommer an der Firwater
