@@ -183,6 +183,9 @@
 | **Bekanntschaften** | |
 | Cilian ↔ Kyle Giguère (28) | über Rhiannon; im Frühjahr mit im Stall |
 | Cilian ↔ Ariane Dufour (23) | über Rhiannon; abends manchmal am Küchentisch |
+| **Am Weg** *(Entwurf)* | |
+| Cilian ↔ Aron Rioux (39) | Autohaus Rioux; Cilian holt dort seine Ersatzteile, und Rioux verkauft ihm keins, ohne zu fragen, woran er gerade baut |
+| Cilian ↔ Johanne Boudreau (60) | Kartoffeln vom Wochenmarkt; gibt ihm jeden Samstag einen Sack für den Hof mit und will nie Geld dafür |
 
 ## 9 · Querverbindungen
 
