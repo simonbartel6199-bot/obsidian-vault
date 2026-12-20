@@ -150,7 +150,7 @@ def main():
 
     for rel, n in notizen.items():
         for m in LINK_RE.finditer(n['text']):
-            roh = m.group(1).split('|')[0]
+            roh = m.group(1).split('|')[0].rstrip('\\')   # in Tabellen steht der Strich geschützt: [[Ziel\\|Text]]
             ziel, _, abschnitt = roh.partition('#')
             if not ziel.strip():           # [[#Abschnitt]] innerhalb der Notiz
                 treffer = [rel]

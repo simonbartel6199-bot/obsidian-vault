@@ -212,7 +212,7 @@ def personen_lesen(vault, welt, pfad=None):
         for feld in ('organisation', 'viertel', 'fraktion', 'heimat'):
             m = re.search(rf'^{feld}:\s*(.*)$', t, re.M)
             if m:
-                e['gruppen'].update(re.findall(r'\[\[([^\]|]+)', m.group(1)))
+                e['gruppen'].update(re.findall(r'\[\[([^\]|\\]+)', m.group(1)))
         m = re.search(r'^alter:\s*(\d+)', t, re.M)
         if m and not e['alter']:
             e['alter'] = int(m.group(1))

@@ -84,7 +84,7 @@ def main():
         if os.sep + 'Stichworte' + os.sep in p:
             n['quelle_fehlt'] += 1
             m = re.search(r'^quelle:[ \t]*(.*(?:\n[ \t]*- .*)*)', t, re.M)
-            qn = [re.sub(r'^\[\[|\]\]$', '', x.strip(' -"\'')).split('|')[0].split('#')[0]
+            qn = [re.sub(r'^\[\[|\]\]$', '', x.strip(' -"\'')).split('|')[0].rstrip('\\').split('#')[0]
                   for x in re.split(r',|\n', re.sub(r'^\[(?!\[)|(?<!\])\]$', '', m.group(1).strip()))] if m else []
             qn = [q for q in qn if q]
             if not qn:
@@ -98,7 +98,7 @@ def main():
                 else:
                     bef['quelle_unbekannt'].append({'dokument': dok, 'befund': f'Quelle „{q}“ gibt es nicht'})
             fund = t.split('## Fundstellen', 1)[1].split('\n## ')[0] if '## Fundstellen' in t else ''
-            quellen |= {finde(q) for q in re.findall(r'\[\[([^\]|#]+)', fund)} - {None, p}
+            quellen |= {finde(q) for q in re.findall(r'\[\[([^\]|\\#]+)', fund)} - {None, p}
             belegt = set()
             for q in quellen:
                 if q not in werte:
@@ -118,7 +118,7 @@ def main():
             if not m:
                 continue
             nr, ort = t[:m.start()].count('\n') + 1, m.group(1)
-            ziele = re.findall(r'\[\[([^\]|#]+)', ort)
+            ziele = re.findall(r'\[\[([^\]|\\#]+)', ort)
             if not ziele:  # ohne Link: Haus- oder Wohnungsbuch, dessen Name im Wohnort steht
                 ziele = [os.path.basename(q)[:-3] for q in texte
                          if re.match(r'(Haus|Wohnungs)buch_', os.path.basename(q))

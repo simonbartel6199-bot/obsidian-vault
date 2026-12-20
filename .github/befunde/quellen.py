@@ -139,7 +139,7 @@ def _leer(quelle, methode, grund):
 def _claude_dokumente(text):
     """Zieht Dokumentnamen aus einem Claude-Befundtext."""
     namen = []
-    for m in re.finditer(r'\[\[([^\]|#]+)', text):
+    for m in re.finditer(r'\[\[([^\]|\\#]+)', text):
         namen.append(m.group(1).strip())
     for feld in ('dokument', 'baende', 'band', 'datei', 'pfad'):
         m = re.search(rf'\b{feld}:\s*([^·←]+)', text)
