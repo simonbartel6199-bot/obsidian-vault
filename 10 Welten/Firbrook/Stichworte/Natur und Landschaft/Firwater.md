@@ -175,6 +175,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - [[Viertelband_Klosterbrunn]]
   - [[Viertelband_Klosterbrunn#1520–1560 · Der Mühlkanal]]
   - [[Viertelband_Klosterbrunn#1927 · Das Hochwasser]]
+  - [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Viertelband_Unterstadt]]
   - [[Viertelband_Unterstadt#1349 und 1372 · Pest und Hochwasser]]
 - [[Vollprofil_Cilian_MacPherson]]

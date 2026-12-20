@@ -7,7 +7,7 @@ aliases: ["FB-P-01575"]
 alter: 52
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Declan Moran
@@ -15,13 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Wirt im Haken · Gartenfeld
+52 Jahre · Wirt im Haken · Gewerbe an der Bahn und Güterbahnhof · Gartenfeld
 
 ## Stichworte
 - früher Gleisbauer bei der Bahn; spielt besser Billard als jeder Gast und füllt die Jukebox nur mit Platten, die er selbst besitzt
 
 ## Verbunden mit
-- [[Gartenfeld]]
+- [[Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbe an der Bahn und Güterbahnhof]]
+- [[Viertelband_Gartenfeld#13 · Menschen]]

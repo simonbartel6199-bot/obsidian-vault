@@ -7,7 +7,7 @@ aliases: ["FB-P-01560"]
 alter: 35
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Catalina Madden
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-35 Jahre · Medizinische Fachangestellte · Kirchacker
+35 Jahre · Medizinische Fachangestellte · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - Erstkraft der Praxis von Dr
@@ -29,3 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

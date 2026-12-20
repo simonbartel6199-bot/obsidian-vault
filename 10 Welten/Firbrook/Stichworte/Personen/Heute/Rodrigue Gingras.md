@@ -7,7 +7,7 @@ aliases: ["FB-P-01578"]
 alter: 47
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rodrigue Gingras
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Wirt der Weinbar Am Kurpark · Klosterbrunn
+47 Jahre · Wirt der Weinbar Am Kurpark · Kurviertel · Klosterbrunn
 
 ## Stichworte
 - kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; schenkt im Winter Eiswein aus Québec aus
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kurviertel]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

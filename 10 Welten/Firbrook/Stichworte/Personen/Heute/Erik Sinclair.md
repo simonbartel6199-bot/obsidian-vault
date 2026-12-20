@@ -7,7 +7,7 @@ aliases: ["FB-P-01570"]
 alter: 58
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Abtei St. Johannes]]"]
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Erik Sinclair
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · wohnt im Winter im Kloster, im Sommer an der Firwater · Klosterbrunn, Abtei St. Johannes
+58 Jahre · wohnt im Winter im Kloster, im Sommer an der Firwater · Kloster und Hochschule · Klosterbrunn, Abtei St. Johannes
 
 ## Stichworte
 - alle kennen ihn beim Vornamen; morgens fegt er die Stufen vor der Klosterstube, bevor sie aufmacht
@@ -25,3 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Kloster und Hochschule]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

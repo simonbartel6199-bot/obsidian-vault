@@ -39,6 +39,8 @@ die Straße an Kloster, Hochschule und Leichtathletikstadion
   - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Haltestellenregister]]
   - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
+- [[Terminkalender]]
+  - [[Terminkalender#Wöchentlich]]
 - [[Themenband_Kirchen_und_Glaube]]
   - [[Themenband_Kirchen_und_Glaube#3 · Das Kloster]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

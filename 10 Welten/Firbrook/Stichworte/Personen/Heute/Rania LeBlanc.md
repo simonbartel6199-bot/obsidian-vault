@@ -7,7 +7,7 @@ aliases: ["FB-P-01566"]
 alter: 28
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rania LeBlanc
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Café La Brioche · Neustadt
+28 Jahre · Café La Brioche · In den Gassen · Neustadt
 
 ## Stichworte
 - stellt morgens die Stühle in die Zunftgasse
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

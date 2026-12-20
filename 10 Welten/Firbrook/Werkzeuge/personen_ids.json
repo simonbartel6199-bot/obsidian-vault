@@ -15625,7 +15625,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Medizinische Fachangestellte"
+   "rolle": "Medizinische Fachangestellte; Versorgungszentrum und Pflegeheim"
   },
   {
    "id": "FB-P-01561",
@@ -15635,7 +15635,7 @@
    "geburtsjahr": 2007,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Auszubildende zur Medizinischen Fachangestellten"
+   "rolle": "Auszubildende zur Medizinischen Fachangestellten; Versorgungszentrum und Pflegeheim"
   },
   {
    "id": "FB-P-01562",
@@ -15645,7 +15645,7 @@
    "geburtsjahr": 1980,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Restauratorin"
+   "rolle": "Restauratorin; Fachwerkviertel"
   },
   {
    "id": "FB-P-01563",
@@ -15685,7 +15685,7 @@
    "geburtsjahr": 1998,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Café La Brioche"
+   "rolle": "Café La Brioche; In den Gassen"
   },
   {
    "id": "FB-P-01567",
@@ -15695,7 +15695,7 @@
    "geburtsjahr": 1959,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Nachbar in der Bunten Reihe"
+   "rolle": "Nachbar in der Bunten Reihe; Bunte Reihe"
   },
   {
    "id": "FB-P-01568",
@@ -15715,7 +15715,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Empfang des Pflegeheims"
+   "rolle": "Empfang des Pflegeheims; Versorgungszentrum und Pflegeheim"
   },
   {
    "id": "FB-P-01570",
@@ -15725,7 +15725,7 @@
    "geburtsjahr": 1968,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "wohnt im Winter im Kloster, im Sommer an der Firwater"
+   "rolle": "wohnt im Winter im Kloster, im Sommer an der Firwater; Kloster und Hochschule"
   },
   {
    "id": "FB-P-01571",
@@ -15755,7 +15755,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirtin von Zum Kuppelblick"
+   "rolle": "Wirtin von Zum Kuppelblick; Am Hauptplatz"
   },
   {
    "id": "FB-P-01574",
@@ -15765,7 +15765,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirt der Säumerstube"
+   "rolle": "Wirt der Säumerstube; Untertorstraße und Salzstraße"
   },
   {
    "id": "FB-P-01575",
@@ -15775,7 +15775,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirt im Haken"
+   "rolle": "Wirt im Haken; Gewerbe an der Bahn und Güterbahnhof"
   },
   {
    "id": "FB-P-01576",
@@ -15785,7 +15785,7 @@
    "geburtsjahr": 1982,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirtin der Buchecke"
+   "rolle": "Wirtin der Buchecke; Kloster und Hochschule"
   },
   {
    "id": "FB-P-01577",
@@ -15795,7 +15795,7 @@
    "geburtsjahr": 1958,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirt am Mönchsufer"
+   "rolle": "Wirt am Mönchsufer; Krankenhaus und Mönchsufer"
   },
   {
    "id": "FB-P-01578",
@@ -15805,7 +15805,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirt der Weinbar Am Kurpark"
+   "rolle": "Wirt der Weinbar Am Kurpark; Kurviertel"
   },
   {
    "id": "FB-P-01579",
@@ -15815,7 +15815,7 @@
    "geburtsjahr": 1965,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wirtin des Uisge"
+   "rolle": "Wirtin des Uisge; Alte Unterstadt"
   }
  ],
  "weltjahr": 2026,

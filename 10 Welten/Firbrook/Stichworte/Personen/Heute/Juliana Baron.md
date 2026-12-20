@@ -7,7 +7,7 @@ aliases: ["FB-P-01569"]
 alter: 43
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Juliana Baron
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Empfang des Pflegeheims · Kirchacker
+43 Jahre · Empfang des Pflegeheims · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
 - sitzt am Empfang und führt das Besucherbuch
@@ -26,3 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
+- [[Viertelband_Kirchacker#13 · Menschen]]
