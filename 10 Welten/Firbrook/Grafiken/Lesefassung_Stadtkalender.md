@@ -18,6 +18,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Montags, außer im Advent — Ruhetag des Burgmuseums · Burg
 - Montags — Fundsachen im Firbrook Herald · Firbrook Herald
 - Dienstags, 15:30 Uhr — Vorlesestunde für Kinder · Stadtbibliothek (ST-17), Kinderecke
+- Dienstags, abends — Quiz in der Buchecke · Die Buchecke, Islastraße 12
 - Mittwochs, 15 Uhr — Kinderführung „Der Säumer“ mit Philippa Stewart · ab der Tourist-Information, Hauptplatz 7
 - Mittwochs — Firbrook Woche in den Briefkästen · alle Haushalte im Tal
 - Mittwochs ab 20:15 Uhr — Ratssaal live, die Sitzung des Stadtrats im Fernsehen · Kanal 9
@@ -28,9 +29,11 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Donnerstags ab 19 Uhr — Spielabend des Schachclubs · Lesesaal der Stadtbibliothek (ST-17)
 - Freitags abends — Stammtisch der Fischerfamilien · Gasthaus Zum Netz, Steinarplatz
 - Freitags, 18 Uhr — Familienabend mit Liedern und Suppe · weiße Kirche, Steinarplatz (ST-28)
+- Freitags, abends — Konzert im Lager 9; vor allem Metal und Punk in allen Spielarten, ab und zu anderes · Lager 9, Idriskai 13–14
 - Samstags, 10 Uhr — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende · ab dem Untertor
 - Samstags, 14 Uhr — Führung durchs Brauhaus des Klosters · Kloster, Brauhaus
 - Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde · Kathedrale
+- Samstags, abends — Clubnacht im Lager 9 · Lager 9, Idriskai 13–14
 - Juni bis August, samstags, 18 Uhr — die Firbrook Pipe Band marschiert · Festwiese
 - Samstags und sonntags, 14 Uhr — Führung durch das Museum der frühen Stadtgeschichte · Roter Turm (ST-54)
 - Samstags und sonntags, 15 Uhr — Führung durch die Schatzkammer · Kathedrale
@@ -293,6 +296,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - 21. Dezember, die längste Nacht — Nachtwache und Ritterschlag · Kapelle der Burg
 - Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot · Rosalie-Bouchard-Arena
 - Samstag vor Heiligabend — Speicherkisten öffnen, Sammlung des Speicherbrauchs · Kirchen und Rathaus
+- Samstag vor Heiligabend, abends — Laute Nacht, das Gegenstück zur Stillen Nacht · Lager 9, Idriskai 13–14
 - Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren — Winterturnier der Ritter, seit 1290; am ersten Turniertag der Schwur des Landfriedens auf der Burg · Unterstadt, Wiesen am Burghügel; Burg
 - *Heiligabend und Weihnachten*
 - 24. Dezember, 10–14 Uhr — letzter Tag des Weihnachtsmarkts · Hauptplatz
