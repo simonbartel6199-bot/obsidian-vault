@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1572,
+ "naechste": 1573,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15733,6 +15733,16 @@
    "name": "Karis Henderson",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Karis Henderson.md",
    "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
+  },
+  {
+   "id": "FB-P-01572",
+   "seit": "2026-12-20",
+   "name": "Mégane Gagné",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mégane Gagné.md",
+   "geburtsjahr": 1990,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Vorsitz"

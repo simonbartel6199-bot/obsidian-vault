@@ -9498,6 +9498,21 @@
   "art": "zelle"
  },
  {
+  "name": "Mégane Gagné",
+  "alter": 36,
+  "rolle": "Vorsitz",
+  "text": "",
+  "band": "Buch_der_kleinen_Vereine",
+  "abschnitt": "Lager 9",
+  "kopf": [
+   "Buch der kleinen Vereine",
+   "Kapitel 3 · Kultur und Brauchtum",
+   "Lager 9"
+  ],
+  "zeile": 363,
+  "art": "zelle"
+ },
+ {
   "name": "Émilie Winterbottom",
   "alter": 66,
   "rolle": "Vorsitz",
