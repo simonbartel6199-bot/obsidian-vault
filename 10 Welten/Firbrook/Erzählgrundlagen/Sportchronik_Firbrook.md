@@ -194,6 +194,27 @@
 | Sa 19.12.2026 | 18:30 | 18 | Stonehaven County | Olympique Val d'Orsenne | 1:1 |
 | Sa 19.12.2026 | 18:30 | 18 | Tarnmouth Swifts | Firbrook Athletic 1900 | 1:2 |
 
+### Spielverläufe Firbrook Athletic 1900
+
+- **Sa 15.08.2026, 15:30 Uhr · Firbrook Athletic 1900 – AS Belmaris 2:0** · Halbzeit 0:0 · 47. Matías Romero 1:0 · 85. Eoin Gallagher 2:0
+- **Fr 21.08.2026, 20:30 Uhr · Racing Saint-Aldric – Firbrook Athletic 1900 0:1** · Halbzeit 0:1 · 11. Fionn Kearney 0:1
+- **Fr 28.08.2026, 20:30 Uhr · Firbrook Athletic 1900 – Tarnmouth Swifts 1:1** · Halbzeit 0:0 · 53. Dominik Jurić 1:0 · 80. 1:1
+- **So 06.09.2026, 17:30 Uhr · Port Lismore United – Firbrook Athletic 1900 0:1** · Halbzeit 0:1 · 18. Osian Pryce 0:1
+- **So 13.09.2026, 15:30 Uhr · Firbrook Athletic 1900 – Kilbrannan Rovers 5:0** · Halbzeit 2:0 · 11. Kwame Asante 1:0 · 38. Matías Romero 2:0 · 66. Lucas Dupuis 3:0 · 71. Fionn Kearney 4:0 · 89. Lucas Dupuis 5:0
+- **So 20.09.2026, 17:30 Uhr · FC Lindwijk – Firbrook Athletic 1900 2:3** · Halbzeit 0:0 · 46. Dominik Jurić 0:1 · 69. Soren Dahl 0:2 · 80. Fionn Kearney 0:3 · 86. 1:3 · 87. 2:3
+- **Fr 25.09.2026, 20:30 Uhr · Firbrook Athletic 1900 – Halbrook Rangers 3:0** · Halbzeit 2:0 · 7. Dominik Jurić 1:0 · 15. Osian Pryce 2:0 · 63. Thiago Ribeiro 3:0
+- **So 04.10.2026, 13:30 Uhr · Olympique Val d'Orsenne – Firbrook Athletic 1900 2:1** · Halbzeit 1:0 · 26. 1:0 · 78. 2:0 · 90. Soren Dahl 2:1
+- **Sa 17.10.2026, 18:30 Uhr · Firbrook Athletic 1900 – IF Skarvik 2:1** · Halbzeit 2:1 · 5. Lucas Dupuis 1:0 · 8. Rory Sinclair 2:0 · 10. 2:1
+- **So 25.10.2026, 13:30 Uhr · Corrbridge City – Firbrook Athletic 1900 0:2** · Halbzeit 0:0 · 55. Osian Pryce 0:1 · 60. Soren Dahl 0:2
+- **Fr 30.10.2026, 20:30 Uhr · Firbrook Athletic 1900 – SV Hohenstein 08 1:0** · Halbzeit 1:0 · 37. Lucas Dupuis 1:0
+- **So 08.11.2026, 15:30 Uhr · Bergfelder SC – Firbrook Athletic 1900 1:0** · Halbzeit 1:0 · 37. 1:0
+- **Fr 13.11.2026, 20:30 Uhr · Firbrook Athletic 1900 – Stonehaven County 2:0** · Halbzeit 0:0 · 77. Dominik Jurić 1:0 · 82. Struan Rankin 2:0
+- **Sa 21.11.2026, 15:30 Uhr · Glenrowan Thistle – Firbrook Athletic 1900 0:3** · Halbzeit 0:2 · 34. Cian Doyle 0:1 · 39. Milan Petrović 0:2 · 48. Soren Dahl 0:3
+- **So 29.11.2026, 17:30 Uhr · Firbrook Athletic 1900 – VfB Altenhafen 2:0** · Halbzeit 2:0 · 8. Haruto Sato 1:0 · 21. Thiago Ribeiro 2:0
+- **Sa 05.12.2026, 15:30 Uhr · AS Belmaris – Firbrook Athletic 1900 1:1** · Halbzeit 1:0 · 34. 1:0 · 82. Matías Romero 1:1
+- **So 13.12.2026, 13:30 Uhr · Firbrook Athletic 1900 – Racing Saint-Aldric 2:1** · Halbzeit 1:1 · 12. Haruto Sato 1:0 · 35. 1:1 · 51. Dominik Jurić 2:1
+- **Sa 19.12.2026, 18:30 Uhr · Tarnmouth Swifts – Firbrook Athletic 1900 1:2** · Halbzeit 0:0 · 47. Haruto Sato 0:1 · 70. Diogo Ferreira 0:2 · 87. 1:2
+
 ---
 
 ## 2 · Fußball · WFC, Frauen
@@ -360,6 +381,26 @@
 | So 13.12.2026 | 14:00 | 17 | US Val-Brémont | SC Westerdiek | 0:0 |
 | So 13.12.2026 | 14:00 | 17 | VV Oosterveld | Dunmorie Albion | 0:1 |
 
+### Spielverläufe Firbrook Athletic
+
+- **So 16.08.2026, 14:00 Uhr · Corrbridge City – Firbrook Athletic 1:0** · Halbzeit 0:0 · 87. 1:0
+- **So 23.08.2026, 14:00 Uhr · Firbrook Athletic – AS Belmaris 0:0** · Halbzeit 0:0
+- **So 30.08.2026, 14:00 Uhr · Sporting Lamarelle – Firbrook Athletic 0:2** · Halbzeit 0:2 · 4. Gabrielle Thériault 0:1 · 27. Lowri Daly 0:2
+- **So 06.09.2026, 14:00 Uhr · Firbrook Athletic – VV Oosterveld 1:0** · Halbzeit 0:0 · 89. Ylva Berg 1:0
+- **So 13.09.2026, 14:00 Uhr · Ravnsholm BK – Firbrook Athletic 1:1** · Halbzeit 1:1 · 6. 1:0 · 19. Bryony Ashby 1:1
+- **So 20.09.2026, 14:00 Uhr · Firbrook Athletic – Kilbrannan Rovers 2:1** · Halbzeit 1:1 · 31. Sorcha Kavanagh 1:0 · 36. 1:1 · 81. Ailsa Drummond 2:1
+- **So 27.09.2026, 14:00 Uhr · Kilmara Shamrocks – Firbrook Athletic 1:6** · Halbzeit 0:3 · 13. Fiadh Nolan 0:1 · 36. Lowri Daly 0:2 · 39. Yui Tanaka 0:3 · 63. Ylva Berg 0:4 · 65. 1:4 · 72. Ama Owusu 1:5 · 75. Ama Owusu 1:6
+- **So 04.10.2026, 14:00 Uhr · Firbrook Athletic – Ellingford Corinthians 0:1** · Halbzeit 0:0 · 89. 0:1
+- **So 18.10.2026, 14:00 Uhr · SC Westerdiek – Firbrook Athletic 1:1** · Halbzeit 1:1 · 39. Ama Owusu 0:1 · 45. 1:1
+- **So 25.10.2026, 14:00 Uhr · Firbrook Athletic – US Val-Brémont 2:1** · Halbzeit 1:1 · 23. 0:1 · 40. Yui Tanaka 1:1 · 87. Fiadh Nolan 2:1
+- **So 01.11.2026, 14:00 Uhr · TSV Kaltenbrunn – Firbrook Athletic 0:0** · Halbzeit 0:0
+- **So 08.11.2026, 14:00 Uhr · Firbrook Athletic – Eintracht Brühlstedt 1:1** · Halbzeit 1:0 · 37. Fiadh Nolan 1:0 · 71. 1:1
+- **So 15.11.2026, 14:00 Uhr · Ardnish Saints – Firbrook Athletic 0:1** · Halbzeit 0:1 · 38. Ama Owusu 0:1
+- **Sa 21.11.2026, 14:00 Uhr · Firbrook Athletic – Lochgarry Harriers 4:0** · Halbzeit 2:0 · 1. Bryony Ashby 1:0 · 10. Ylva Berg 2:0 · 48. Ama Owusu 3:0 · 62. Ylva Berg 4:0
+- **So 29.11.2026, 14:00 Uhr · Dunmorie Albion – Firbrook Athletic 0:3** · Halbzeit 0:2 · 9. Fiadh Nolan 0:1 · 26. Fiadh Nolan 0:2 · 56. Fiadh Nolan 0:3
+- **So 06.12.2026, 14:00 Uhr · Firbrook Athletic – Corrbridge City 3:0** · Halbzeit 3:0 · 4. Fiadh Nolan 1:0 · 12. Ama Owusu 2:0 · 31. Fiadh Nolan 3:0
+- **Sa 12.12.2026, 14:00 Uhr · AS Belmaris – Firbrook Athletic 2:1** · Halbzeit 0:0 · 50. Saoirse Keane 0:1 · 57. 1:1 · 64. 2:1
+
 ---
 
 ## 3 · Handball · NHL, Frauen
@@ -506,6 +547,24 @@
 | Sa 19.12.2026 | 17:00 | 15 | HC Westerdiek | HSG Hohenstein | 24:28 |
 | Sa 19.12.2026 | 19:30 | 15 | Firbrook HK | Stonehaven HC | 36:28 |
 
+### Spielverläufe Firbrook HK
+
+- **So 06.09.2026, 15:00 Uhr · Firbrook HK – Kilbrannan Handball Club 32:21** · 10. 5:4 · 20. 11:7 · Halbzeit 16:11 · 40. 22:14 · 50. 27:18 · 60. 32:21 · beste Werferinnen: Sophie Krause 7, Rosa Iversen 7, Amandine Faure 4
+- **So 13.09.2026, 15:00 Uhr · HSG Hohenstein – Firbrook HK 31:30** · 10. 6:5 · 20. 11:10 · Halbzeit 15:15 · 40. 21:20 · 50. 25:25 · 60. 31:30 · beste Werferinnen: Rosa Iversen 7, Amandine Faure 4, Ingrid Solberg 3
+- **Sa 19.09.2026, 17:00 Uhr · Firbrook HK – Tarnmouth Handball 29:31** · 10. 5:5 · 20. 10:10 · Halbzeit 14:15 · 40. 19:21 · 50. 24:26 · 60. 29:31 · beste Werferinnen: Rosa Iversen 6, Louise Mercier 5, Annika Berg 3
+- **Sa 26.09.2026, 17:00 Uhr · Val d'Orsenne Handball – Firbrook HK 28:38** · 10. 4:6 · 20. 9:13 · Halbzeit 14:19 · 40. 18:26 · 50. 24:32 · 60. 28:38 · beste Werferinnen: Rosa Iversen 5, Hanne Martens 4, Charlotte Weber 4
+- **So 04.10.2026, 15:00 Uhr · Firbrook HK – SG Altenhafen 31:22** · 10. 6:3 · 20. 10:7 · Halbzeit 16:11 · 40. 21:15 · 50. 26:18 · 60. 31:22 · beste Werferinnen: Annika Berg 5, Rosa Iversen 4, Sophie Krause 3
+- **Fr 16.10.2026, 19:30 Uhr · Ravnsholm HK – Firbrook HK 29:35** · 10. 5:6 · 20. 10:11 · Halbzeit 14:17 · 40. 19:23 · 50. 25:29 · 60. 29:35 · beste Werferinnen: Tilda Nommensen 6, Louise Mercier 6, Rosa Iversen 5
+- **Sa 24.10.2026, 19:30 Uhr · Firbrook HK – TV Bergfeld 1885 33:27** · 10. 5:5 · 20. 11:9 · Halbzeit 17:13 · 40. 22:18 · 50. 28:23 · 60. 33:27 · beste Werferinnen: Hanne Martens 7, Sanne Bakker 4, Rosa Iversen 4
+- **So 01.11.2026, 17:00 Uhr · IK Skarvik – Firbrook HK 28:26** · 10. 4:4 · 20. 9:9 · Halbzeit 14:13 · 40. 19:17 · 50. 23:22 · 60. 28:26 · beste Werferinnen: Charlotte Weber 5, Hanne Martens 3, Louise Mercier 3
+- **Fr 06.11.2026, 19:30 Uhr · Firbrook HK – HV Lindwijk 31:27** · 10. 6:4 · 20. 11:9 · Halbzeit 16:14 · 40. 21:18 · 50. 26:22 · 60. 31:27 · beste Werferinnen: Rosa Iversen 6, Louise Mercier 5, Ingrid Solberg 5
+- **Fr 13.11.2026, 19:30 Uhr · Glenrowan Wolves – Firbrook HK 26:33** · 10. 4:5 · 20. 9:11 · Halbzeit 13:17 · 40. 17:22 · 50. 22:28 · 60. 26:33 · beste Werferinnen: Amandine Faure 6, Louise Mercier 5, Annika Berg 4
+- **Fr 20.11.2026, 19:30 Uhr · Firbrook HK – Port Lismore Mariners 29:25** · 10. 5:4 · 20. 10:8 · Halbzeit 14:12 · 40. 19:17 · 50. 24:21 · 60. 29:25 · beste Werferinnen: Rosa Iversen 6, Sophie Krause 5, Louise Mercier 4
+- **Mo 30.11.2026, 19:30 Uhr · Halbrook Harriers – Firbrook HK 26:34** · 10. 5:6 · 20. 8:12 · Halbzeit 13:17 · 40. 17:23 · 50. 22:29 · 60. 26:34 · beste Werferinnen: Louise Mercier 6, Ingrid Solberg 6, Rosa Iversen 6
+- **Mo 07.12.2026, 19:30 Uhr · Firbrook HK – HC Westerdiek 26:24** · 10. 5:4 · 20. 8:8 · Halbzeit 13:12 · 40. 17:16 · 50. 22:20 · 60. 26:24 · beste Werferinnen: Ingrid Solberg 5, Hanne Martens 4, Tilda Nommensen 3
+- **So 13.12.2026, 17:00 Uhr · US Saint-Aldric – Firbrook HK 18:29** · 10. 3:5 · 20. 6:10 · Halbzeit 9:14 · 40. 12:19 · 50. 15:24 · 60. 18:29 · beste Werferinnen: Rosa Iversen 4, Sanne Bakker 4, Annika Berg 3
+- **Sa 19.12.2026, 19:30 Uhr · Firbrook HK – Stonehaven HC 36:28** · 10. 6:5 · 20. 12:9 · Halbzeit 18:14 · 40. 24:18 · 50. 30:24 · 60. 36:28 · beste Werferinnen: Louise Mercier 7, Rosa Iversen 5, Sanne Bakker 5
+
 ---
 
 ## 4 · Handball · NHL, Männer
@@ -650,6 +709,24 @@
 | Sa 19.12.2026 | 19:30 | 15 | Glenrowan Wolves | Firbrook HK | 26:26 |
 | Sa 19.12.2026 | 19:30 | 15 | Halbrook Harriers | Stonehaven HC | 31:30 |
 | Sa 19.12.2026 | 19:30 | 15 | IK Skarvik | HV Lindwijk | 32:27 |
+
+### Spielverläufe Firbrook HK
+
+- **Sa 05.09.2026, 19:30 Uhr · Ravnsholm HK – Firbrook HK 31:36** · 10. 5:6 · 20. 11:12 · Halbzeit 16:18 · 40. 21:24 · 50. 26:30 · 60. 31:36 · beste Werfer: Till Carstens 8, Viggo Lindholm 7, Lasse Boysen 5
+- **Fr 11.09.2026, 19:30 Uhr · Firbrook HK – Kilbrannan Handball Club 32:26** · 10. 5:4 · 20. 10:8 · Halbzeit 16:13 · 40. 21:18 · 50. 27:21 · 60. 32:26 · beste Werfer: Lasse Boysen 7, Viggo Lindholm 6, Till Carstens 4
+- **Fr 18.09.2026, 19:30 Uhr · Stonehaven HC – Firbrook HK 28:26** · 10. 5:4 · 20. 10:8 · Halbzeit 14:13 · 40. 18:18 · 50. 23:21 · 60. 28:26 · beste Werfer: Tobias Krüger 4, Bastien Roche 4, Till Carstens 3
+- **Sa 26.09.2026, 17:00 Uhr · Firbrook HK – Tarnmouth Handball 30:29** · 10. 5:5 · 20. 10:10 · Halbzeit 15:14 · 40. 20:20 · 50. 25:24 · 60. 30:29 · beste Werfer: Viggo Lindholm 5, Mats Nissen 4, Till Carstens 4
+- **Fr 02.10.2026, 19:30 Uhr · HSG Hohenstein – Firbrook HK 37:30** · 10. 6:5 · 20. 12:10 · Halbzeit 19:15 · 40. 25:20 · 50. 31:25 · 60. 37:30 · beste Werfer: Viggo Lindholm 8, Lasse Boysen 6, Till Carstens 5
+- **So 18.10.2026, 15:00 Uhr · Firbrook HK – IK Skarvik 28:28** · 10. 5:4 · 20. 9:9 · Halbzeit 14:14 · 40. 18:19 · 50. 23:23 · 60. 28:28 · beste Werfer: Till Carstens 5, Lasse Boysen 5, Hugo Dubois 4
+- **Sa 24.10.2026, 17:00 Uhr · US Saint-Aldric – Firbrook HK 32:30** · 10. 5:5 · 20. 11:10 · Halbzeit 16:15 · 40. 21:20 · 50. 27:25 · 60. 32:30 · beste Werfer: Viggo Lindholm 8, Bastien Roche 5, Till Carstens 4
+- **So 01.11.2026, 17:00 Uhr · Firbrook HK – SG Altenhafen 25:32** · 10. 4:6 · 20. 8:10 · Halbzeit 13:16 · 40. 17:21 · 50. 21:27 · 60. 25:32 · beste Werfer: Viggo Lindholm 5, Lasse Boysen 5, Mats Nissen 4
+- **Fr 06.11.2026, 19:30 Uhr · HV Lindwijk – Firbrook HK 30:25** · 10. 5:4 · 20. 10:8 · Halbzeit 15:13 · 40. 20:17 · 50. 25:21 · 60. 30:25 · beste Werfer: Mats Nissen 7, Viggo Lindholm 3, Hugo Dubois 3
+- **Fr 13.11.2026, 19:30 Uhr · Firbrook HK – Port Lismore Mariners 32:29** · 10. 6:5 · 20. 10:9 · Halbzeit 16:15 · 40. 22:20 · 50. 26:24 · 60. 32:29 · beste Werfer: Lasse Boysen 6, Till Carstens 5, Bastien Roche 4
+- **Sa 21.11.2026, 19:30 Uhr · TV Bergfeld 1885 – Firbrook HK 26:28** · 10. 4:5 · 20. 9:9 · Halbzeit 13:14 · 40. 17:18 · 50. 22:23 · 60. 26:28 · beste Werfer: Lasse Boysen 6, Jasper Visser 5, Till Carstens 4
+- **So 29.11.2026, 15:00 Uhr · Firbrook HK – Halbrook Harriers 31:31** · 10. 5:5 · 20. 10:10 · Halbzeit 15:16 · 40. 21:21 · 50. 26:26 · 60. 31:31 · beste Werfer: Viggo Lindholm 8, Mats Nissen 5, Jasper Visser 5
+- **Mo 07.12.2026, 19:30 Uhr · HC Westerdiek – Firbrook HK 30:24** · 10. 5:4 · 20. 10:8 · Halbzeit 15:12 · 40. 20:16 · 50. 25:20 · 60. 30:24 · beste Werfer: Till Carstens 8, Bastien Roche 3, Lasse Boysen 3
+- **Mo 14.12.2026, 19:30 Uhr · Firbrook HK – Val d'Orsenne Handball 32:29** · 10. 5:5 · 20. 10:10 · Halbzeit 16:14 · 40. 22:19 · 50. 27:24 · 60. 32:29 · beste Werfer: Lasse Boysen 5, Viggo Lindholm 4, Till Carstens 3
+- **Sa 19.12.2026, 19:30 Uhr · Glenrowan Wolves – Firbrook HK 26:26** · 10. 5:4 · 20. 8:9 · Halbzeit 13:13 · 40. 17:17 · 50. 22:22 · 60. 26:26 · beste Werfer: Lasse Boysen 6, Viggo Lindholm 5, Jasper Visser 4
 
 ---
 
@@ -937,6 +1014,41 @@
 | Fr 18.12.2026 | 19:30 | 32 | Skarvik Frost | Altenhafen Seewölfe | 3:4 |
 | Fr 18.12.2026 | 19:30 | 32 | Stonehaven Kings | Fort Bellamy Voyageurs | 2:4 |
 
+### Spielverläufe Candlewick HC
+
+- **Fr 18.09.2026, 19:30 Uhr · Candlewick HC – Altenhafen Seewölfe 1:2** · Drittel 0:1, 1:1, 1:2 · 10. 0:1 · 37. Felix Hartmann 1:1 · 59. 1:2
+- **So 20.09.2026, 16:00 Uhr · Candlewick HC – Kilbrannan Stags 9:2** · Drittel 6:0, 6:0, 9:2 · 3. Dylan Chiasson 1:0 · 6. Jake Moffatt 2:0 · 7. Gavin Pothier 3:0 · 8. Jake Moffatt 4:0 · 12. Austin Reilly 5:0 · 15. Dylan Chiasson 6:0 · 44. Oskar Lindahl 7:0 · 49. Ryan Arsenault 8:0 · 54. Cole Landry 9:0 · 57. 9:1 · 60. 9:2
+- **Fr 25.09.2026, 19:30 Uhr · Candlewick HC – Saint-Aldric Voltigeurs 0:1** · Drittel 0:0, 0:1, 0:1 · 39. 0:1
+- **So 27.09.2026, 16:00 Uhr · Glenrowan Highlanders – Candlewick HC 1:6** · Drittel 0:2, 0:3, 1:6 · 11. Marc-Olivier Gagné 0:1 · 13. Evan Boudreau 0:2 · 33. Nolan Fraser 0:3 · 50. Tyler Hackett 0:4 · 53. Jonas Mertens 0:5 · 53. 1:5 · 57. Gavin Pothier 1:6
+- **Do 01.10.2026, 19:30 Uhr · Candlewick HC – Fort Bellamy Voyageurs 5:6 n. V.** · Drittel 2:1, 3:1, 5:5 · 11. 0:1 · 13. Jordan Leclair 1:1 · 16. Nolan Fraser 2:1 · 29. Evan Boudreau 3:1 · 42. 3:2 · 48. 3:3 · 55. Jake Moffatt 4:3 · 56. Oskar Lindahl 5:3 · 60. 5:4 · 60. 5:5 · 64. 5:6
+- **Fr 02.10.2026, 19:30 Uhr · Altenhafen Seewölfe – Candlewick HC 1:6** · Drittel 0:1, 0:3, 1:6 · 15. Gavin Pothier 0:1 · 25. Nolan Fraser 0:2 · 28. Nolan Fraser 0:3 · 47. Felix Hartmann 0:4 · 53. Tyler Hackett 0:5 · 56. Felix Hartmann 0:6 · 57. 1:6
+- **So 04.10.2026, 16:00 Uhr · Kilbrannan Stags – Candlewick HC 5:4 n. P.** · Drittel 0:0, 1:3, 4:4 · 24. Cole Landry 0:1 · 25. 1:1 · 30. Gavin Pothier 1:2 · 37. Cole Landry 1:3 · 47. 2:3 · 48. 3:3 · 52. Evan Boudreau 3:4 · 55. 4:4
+- **Di 06.10.2026, 19:30 Uhr · Candlewick HC – ERC Bergfeld 3:4** · Drittel 2:1, 3:3, 3:4 · 1. Iain Gillies 1:0 · 13. Gavin Pothier 2:0 · 16. 2:1 · 24. Evan Boudreau 3:1 · 28. 3:2 · 40. 3:3 · 42. 3:4
+- **Fr 09.10.2026, 19:30 Uhr · Saint-Aldric Voltigeurs – Candlewick HC 4:5** · Drittel 2:2, 4:4, 4:5 · 5. 1:0 · 8. Oskar Lindahl 1:1 · 19. Gavin Pothier 1:2 · 20. 2:2 · 21. 3:2 · 22. Cole Landry 3:3 · 28. Cole Landry 3:4 · 32. 4:4 · 44. Jordan Leclair 4:5
+- **So 11.10.2026, 16:00 Uhr · Fort Bellamy Voyageurs – Candlewick HC 5:1** · Drittel 2:0, 4:1, 5:1 · 5. 1:0 · 8. 2:0 · 33. Felix Hartmann 2:1 · 33. 3:1 · 37. 4:1 · 47. 5:1
+- **Fr 16.10.2026, 19:30 Uhr · Candlewick HC – Tarnmouth Tide 4:2** · Drittel 0:0, 1:1, 4:2 · 31. Cole Landry 1:0 · 36. 1:1 · 41. Gavin Pothier 2:1 · 42. 2:2 · 48. Evan Boudreau 3:2 · 60. Evan Boudreau 4:2
+- **So 18.10.2026, 16:00 Uhr · ERC Bergfeld – Candlewick HC 0:5** · Drittel 0:1, 0:1, 0:5 · 16. Ty Kowalczyk 0:1 · 41. Cole Landry 0:2 · 56. Evan Boudreau 0:3 · 57. Oskar Lindahl 0:4 · 59. Rory MacKinnon 0:5
+- **Di 20.10.2026, 19:30 Uhr · Candlewick HC – Halbrook Hawks 1:6** · Drittel 1:1, 1:4, 1:6 · 19. 0:1 · 19. Gavin Pothier 1:1 · 28. 1:2 · 30. 1:3 · 34. 1:4 · 57. 1:5 · 60. 1:6
+- **Fr 23.10.2026, 19:30 Uhr · Candlewick HC – Port Lismore Pirates 4:3 n. P.** · Drittel 1:1, 3:2, 3:3 · 13. 0:1 · 14. Ty Kowalczyk 1:1 · 27. Mads Kragh 2:1 · 34. Nolan Fraser 3:1 · 35. 3:2 · 48. 3:3
+- **So 25.10.2026, 16:00 Uhr · Tarnmouth Tide – Candlewick HC 1:2 n. V.** · Drittel 1:1, 1:1, 1:1 · 1. Cole Landry 0:1 · 7. 1:1 · 62. Evan Boudreau 1:2
+- **Do 29.10.2026, 19:30 Uhr · Halbrook Hawks – Candlewick HC 2:4** · Drittel 0:0, 0:3, 2:4 · 25. Mads Kragh 0:1 · 32. Felix Hartmann 0:2 · 36. Rory MacKinnon 0:3 · 43. 1:3 · 51. Mads Kragh 1:4 · 58. 2:4
+- **Fr 30.10.2026, 19:30 Uhr · Candlewick HC – Corrbridge Blades 4:3** · Drittel 0:1, 0:2, 4:3 · 18. 0:1 · 30. 0:2 · 41. 0:3 · 45. Oskar Lindahl 1:3 · 47. Nolan Fraser 2:3 · 59. Ethan LeBlanc 3:3 · 59. Jake Moffatt 4:3
+- **So 01.11.2026, 16:00 Uhr · Port Lismore Pirates – Candlewick HC 2:5** · Drittel 0:1, 2:2, 2:5 · 1. Rory MacKinnon 0:1 · 26. 1:1 · 30. 2:1 · 38. Gavin Pothier 2:2 · 46. Dylan Chiasson 2:3 · 52. Cole Landry 2:4 · 58. Gavin Pothier 2:5
+- **Do 12.11.2026, 19:30 Uhr · Candlewick HC – Stonehaven Kings 3:1** · Drittel 0:0, 0:0, 3:1 · 44. Cole Landry 1:0 · 52. Ty Kowalczyk 2:0 · 57. 2:1 · 59. Oskar Lindahl 3:1
+- **Fr 13.11.2026, 19:30 Uhr · Candlewick HC – HC Val d'Orsenne 4:1** · Drittel 1:0, 2:0, 4:1 · 15. Nolan Fraser 1:0 · 30. Oskar Lindahl 2:0 · 45. Cole Landry 3:0 · 58. 3:1 · 60. Dylan Chiasson 4:1
+- **So 15.11.2026, 16:00 Uhr · Corrbridge Blades – Candlewick HC 3:2 n. P.** · Drittel 1:1, 2:2, 2:2 · 2. Nolan Fraser 0:1 · 18. 1:1 · 28. Evan Boudreau 1:2 · 38. 2:2
+- **Di 17.11.2026, 19:30 Uhr · Candlewick HC – EHC Kaltenbrunn 3:1** · Drittel 2:0, 3:1, 3:1 · 1. Evan Boudreau 1:0 · 10. Jake Moffatt 2:0 · 24. 2:1 · 28. Ryan Arsenault 3:1
+- **Fr 20.11.2026, 19:30 Uhr · Stonehaven Kings – Candlewick HC 1:3** · Drittel 1:1, 1:1, 1:3 · 1. 1:0 · 13. Jake Moffatt 1:1 · 42. Evan Boudreau 1:2 · 59. Felix Hartmann 1:3
+- **So 22.11.2026, 16:00 Uhr · HC Val d'Orsenne – Candlewick HC 0:2** · Drittel 0:0, 0:1, 0:2 · 34. Cole Landry 0:1 · 46. Gavin Pothier 0:2
+- **Fr 27.11.2026, 19:30 Uhr · Candlewick HC – Skarvik Frost 5:1** · Drittel 1:1, 2:1, 5:1 · 8. Evan Boudreau 1:0 · 19. 1:1 · 23. Cole Landry 2:1 · 41. Mads Kragh 3:1 · 42. Evan Boudreau 4:1 · 53. Nolan Fraser 5:1
+- **So 29.11.2026, 16:00 Uhr · EHC Kaltenbrunn – Candlewick HC 2:3** · Drittel 1:2, 1:3, 2:3 · 11. Oskar Lindahl 0:1 · 13. Felix Hartmann 0:2 · 18. 1:2 · 34. Sam Beaulieu 1:3 · 44. 2:3
+- **Di 01.12.2026, 19:30 Uhr · Skarvik Frost – Candlewick HC 8:3** · Drittel 4:1, 5:2, 8:3 · 1. 1:0 · 5. 2:0 · 8. Cole Landry 2:1 · 8. 3:1 · 10. 4:1 · 23. 5:1 · 34. Gavin Pothier 5:2 · 47. 6:2 · 47. 7:2 · 60. Ryan Arsenault 7:3 · 60. 8:3
+- **Fr 04.12.2026, 19:30 Uhr · EC Hohenstein – Candlewick HC 5:4** · Drittel 0:1, 3:3, 5:4 · 10. Austin Reilly 0:1 · 22. 1:1 · 32. Ty Kowalczyk 1:2 · 33. 2:2 · 37. 3:2 · 38. Cole Landry 3:3 · 41. Nolan Fraser 3:4 · 49. 4:4 · 54. 5:4
+- **So 06.12.2026, 16:00 Uhr · Candlewick HC – EC Hohenstein 4:0** · Drittel 2:0, 3:0, 4:0 · 16. Oskar Lindahl 1:0 · 19. Cole Landry 2:0 · 36. Nolan Fraser 3:0 · 42. Ryan Arsenault 4:0
+- **Do 10.12.2026, 19:30 Uhr · Candlewick HC – Glenrowan Highlanders 3:2 n. V.** · Drittel 1:0, 1:2, 2:2 · 19. Evan Boudreau 1:0 · 27. 1:1 · 28. 1:2 · 46. Evan Boudreau 2:2 · 62. Oskar Lindahl 3:2
+- **Fr 11.12.2026, 19:30 Uhr · Saint-Aldric Voltigeurs – Candlewick HC 6:4** · Drittel 1:2, 4:3, 6:4 · 2. Finlay MacAulay 0:1 · 14. 1:1 · 16. Ethan LeBlanc 1:2 · 27. Evan Boudreau 1:3 · 33. 2:3 · 35. 3:3 · 40. 4:3 · 42. 5:3 · 57. 6:3 · 60. Evan Boudreau 6:4
+- **Fr 18.12.2026, 19:30 Uhr · Candlewick HC – Glenrowan Highlanders 6:2** · Drittel 2:0, 2:1, 6:2 · 3. Jake Moffatt 1:0 · 9. Cole Landry 2:0 · 31. 2:1 · 43. Evan Boudreau 3:1 · 46. Austin Reilly 4:1 · 50. 4:2 · 52. Ty Kowalczyk 5:2 · 56. Evan Boudreau 6:2
+
 ---
 
 ## 6 · Fußball · Founders' Cup
@@ -970,6 +1082,9 @@
 | Di 27.10.2026 | Achtelfinale | Port Lismore United | SV Hohenstein 08 | 0:1 |
 | Mi 28.10.2026 | Achtelfinale | Ravnsholm BK | Firbrook Athletic 1900 | 2:0 |
 
+- **Mi 26.08.2026, 20:30 Uhr · Tarnmouth Swifts – Firbrook Athletic 1900 0:4** · Halbzeit 0:3 · 2. Lucas Dupuis 0:1 · 13. Dominik Jurić 0:2 · 31. Haruto Sato 0:3 · 85. Osian Pryce 0:4
+- **Mi 28.10.2026, 20:30 Uhr · Ravnsholm BK – Firbrook Athletic 1900 2:0** · Halbzeit 0:0 · 46. 1:0 · 87. 2:0
+
 ---
 
 ## 7 · Handball · Pokal der NHL, Frauen
@@ -999,3 +1114,5 @@
 | Mi 25.11.2026 | 2. Runde | Glenrowan Wolves | TV Bergfeld 1885 | 27:32 |
 | Mi 25.11.2026 | 2. Runde | HV Lindwijk | Kilbrannan Handball Club | 30:19 |
 | Mi 25.11.2026 | 2. Runde | US Saint-Aldric | Stonehaven HC | 37:37 n. 7m 4:3 |
+
+- **Mi 25.11.2026, 19:30 Uhr · Firbrook HK – Halbrook Harriers 27:32** · 10. 4:5 · 20. 9:10 · Halbzeit 13:16 · 40. 18:22 · 50. 23:27 · 60. 27:32 · beste Werfer: Mats Nissen 6, Viggo Lindholm 4, Till Carstens 4

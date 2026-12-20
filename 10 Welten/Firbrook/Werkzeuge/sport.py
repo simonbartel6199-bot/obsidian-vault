@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""Sport zur Zeit der Geschichte: rechnet Ligen und Motorsport bis zum spätesten Zeitpunkt der Chronik und schreibt
+das Spieltagsblatt mit den Spielen und Rennen der nächsten Tage.
+
+Aufruf im Ordner Werkzeuge (so ruft es auch die GitHub Action .github/workflows/spieltage.yml auf):
+  python3 sport.py                         Zeit der Geschichte aus ../Erzählgrundlagen/Chronik_Firbrook.md
+  python3 sport.py --bis "2026-12-20 17:45"   Zeitpunkt von Hand
+Ohne Einträge in der Chronik und ohne --bis passiert nichts.
+
+Schreibt: ../Erzählgrundlagen/Sportchronik_Firbrook.md (ligen.py), ../Erzählgrundlagen/Motorsportchronik_Firbrook.md
+(motorsport.py, sobald das erste Rennwochenende erreicht ist) und ../Erzählgrundlagen/Spieltagsblatt_Firbrook.md."""
+import os, sys, json, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sport_gemeinsam as SG, ligen, motorsport
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+TAGE = 7
+
+
+def saison_fuer(tag):
+    erste = {}
+    for datei, felder in [("fussball", ["nfl", "wfc"]), ("handball", ["frauen", "maenner"]), ("eishockey", ["spiele"])]:
+        d = json.load(open(os.path.join(HIER, f"spielplan_{datei}.json"), encoding="utf-8"))
+        for s, inhalt in d.items():
+            for f in felder:
+                for g in inhalt[f]:
+                    erste[s] = min(erste.get(s, g["datum"]), g["datum"])
+    laufend = [s for s, a in erste.items() if a <= tag.isoformat()]
+    return max(laufend) if laufend else None
+
+
+def main():
+    a = sys.argv[1:]
+    bis = SG.zeitpunkt_lesen(a[1]) if len(a) >= 2 and a[0] == "--bis" else SG.zeit_der_geschichte()
+    if not bis:
+        print("Keine Zeit der Geschichte (Chronik leer); nichts zu rechnen."); return
+    print("Zeit der Geschichte:", bis.strftime("%d.%m.%Y %H:%M"))
+    saison = saison_fuer(bis.date())
+    blatt = ["# Spieltagsblatt Firbrook\n",
+             "**Kennzeichnung:** erzeugt; nicht von Hand ändern.\n",
+             "*Was schon gespielt ist: [[Sportchronik_Firbrook|Sportchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]] · "
+             "Spiele aller Vereine: [[Spielplaene|Spielpläne]], [[Rennkalender]] · wie festgelegt wird: "
+             "[[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]]*\n",
+             f"**Zweck:** die Spiele der Vereine aus dem Tal und die Rennen am Ring in den {TAGE} Tagen nach der Zeit der Geschichte, "
+             "mit einem **vorgeschlagenen** Verlauf. Der Vorschlag gilt, bis die Geschichte etwas anderes erzählt; was erzählt ist, "
+             "steht als Festlegung in der Sport- oder Motorsportchronik und wird beim nächsten Rechnen eingehalten. Die Figuren wissen "
+             "nur, was bis zur Uhrzeit ihrer Szene gespielt ist.\n",
+             f"*Zeit der Geschichte: {ligen.datum(bis.date().isoformat())}, {bis.strftime('%H:%M')} Uhr · gerechnet bis "
+             f"{ligen.datum((bis + dt.timedelta(days=TAGE)).date().isoformat())}, Ende des Tages.*\n", "---\n", "## Ligen und Pokale\n"]
+    if saison:
+        P = f"../Bände/Ligaspielplaene_{saison.replace('/', '_')}.md"
+        if not os.path.exists(os.path.join(HIER, P)): ligen.plaene(saison)
+        ligen.ergebnisse(saison, bis)
+        zeilen, hinweise = ligen.blatt(saison, bis, TAGE)
+        blatt += zeilen or ["*In diesen Tagen spielt kein Verein aus dem Tal.*"]
+        if hinweise: blatt += ["", "**Hinweise:**"] + [f"- {h}" for h in hinweise]
+    else:
+        blatt.append("*Keine Saison hat begonnen.*")
+    blatt += ["", "---\n", "## Am Ring\n"]
+    sitz = motorsport.sitzungen()
+    if sitz and sitz[0]["beginn"] <= bis: motorsport.ergebnisse(bis)
+    zeilen, hinweise = motorsport.blatt(bis, TAGE)
+    blatt += zeilen or ["*In diesen Tagen fährt am Ring niemand Rennen.*"]
+    if hinweise: blatt += ["", "**Hinweise:**"] + [f"- {h}" for h in hinweise]
+    f = os.path.join(HIER, "..", "Erzählgrundlagen", "Spieltagsblatt_Firbrook.md")
+    open(f, "w", encoding="utf-8").write("\n".join(blatt) + "\n"); print("geschrieben:", os.path.relpath(f, HIER))
+
+
+if __name__ == "__main__":
+    main()

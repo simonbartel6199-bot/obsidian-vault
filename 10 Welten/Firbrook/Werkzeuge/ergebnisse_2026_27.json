@@ -1,6 +1,6 @@
 {
  "saison": "2026/27",
- "bis": "2026-12-19",
+ "bis": "2026-12-19T23:59",
  "ligen": {
   "nfl": [
    {
@@ -34,7 +34,22 @@
     "gast": "AS Belmaris",
     "x": 2,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       47,
+       "h",
+       "Matías Romero"
+      ],
+      [
+       85,
+       "h",
+       "Eoin Gallagher"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 1,
@@ -100,7 +115,17 @@
     "gast": "Firbrook Athletic 1900",
     "x": 0,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       11,
+       "g",
+       "Fionn Kearney"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 2,
@@ -188,7 +213,22 @@
     "gast": "Tarnmouth Swifts",
     "x": 1,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       53,
+       "h",
+       "Dominik Jurić"
+      ],
+      [
+       80,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 3,
@@ -331,7 +371,17 @@
     "gast": "Firbrook Athletic 1900",
     "x": 0,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       18,
+       "g",
+       "Osian Pryce"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 4,
@@ -430,7 +480,37 @@
     "gast": "Kilbrannan Rovers",
     "x": 5,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       11,
+       "h",
+       "Kwame Asante"
+      ],
+      [
+       38,
+       "h",
+       "Matías Romero"
+      ],
+      [
+       66,
+       "h",
+       "Lucas Dupuis"
+      ],
+      [
+       71,
+       "h",
+       "Fionn Kearney"
+      ],
+      [
+       89,
+       "h",
+       "Lucas Dupuis"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 5,
@@ -529,7 +609,37 @@
     "gast": "Firbrook Athletic 1900",
     "x": 2,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       46,
+       "g",
+       "Dominik Jurić"
+      ],
+      [
+       69,
+       "g",
+       "Soren Dahl"
+      ],
+      [
+       80,
+       "g",
+       "Fionn Kearney"
+      ],
+      [
+       86,
+       "h",
+       null
+      ],
+      [
+       87,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 7,
@@ -540,7 +650,27 @@
     "gast": "Halbrook Rangers",
     "x": 3,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       7,
+       "h",
+       "Dominik Jurić"
+      ],
+      [
+       15,
+       "h",
+       "Osian Pryce"
+      ],
+      [
+       63,
+       "h",
+       "Thiago Ribeiro"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 7,
@@ -672,7 +802,27 @@
     "gast": "Firbrook Athletic 1900",
     "x": 2,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       26,
+       "h",
+       null
+      ],
+      [
+       78,
+       "h",
+       null
+      ],
+      [
+       90,
+       "g",
+       "Soren Dahl"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 8,
@@ -727,7 +877,27 @@
     "gast": "IF Skarvik",
     "x": 2,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       5,
+       "h",
+       "Lucas Dupuis"
+      ],
+      [
+       8,
+       "h",
+       "Rory Sinclair"
+      ],
+      [
+       10,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 9,
@@ -826,7 +996,22 @@
     "gast": "Firbrook Athletic 1900",
     "x": 0,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       55,
+       "g",
+       "Osian Pryce"
+      ],
+      [
+       60,
+       "g",
+       "Soren Dahl"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 10,
@@ -892,7 +1077,17 @@
     "gast": "SV Hohenstein 08",
     "x": 1,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       37,
+       "h",
+       "Lucas Dupuis"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 11,
@@ -1046,7 +1241,17 @@
     "gast": "Firbrook Athletic 1900",
     "x": 1,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       37,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 12,
@@ -1068,7 +1273,22 @@
     "gast": "Stonehaven County",
     "x": 2,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       77,
+       "h",
+       "Dominik Jurić"
+      ],
+      [
+       82,
+       "h",
+       "Struan Rankin"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 13,
@@ -1167,7 +1387,27 @@
     "gast": "Firbrook Athletic 1900",
     "x": 0,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       34,
+       "g",
+       "Cian Doyle"
+      ],
+      [
+       39,
+       "g",
+       "Milan Petrović"
+      ],
+      [
+       48,
+       "g",
+       "Soren Dahl"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 14,
@@ -1299,7 +1539,22 @@
     "gast": "VfB Altenhafen",
     "x": 2,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       8,
+       "h",
+       "Haruto Sato"
+      ],
+      [
+       21,
+       "h",
+       "Thiago Ribeiro"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 15,
@@ -1332,7 +1587,22 @@
     "gast": "Firbrook Athletic 1900",
     "x": 1,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       82,
+       "g",
+       "Matías Romero"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 16,
@@ -1442,7 +1712,27 @@
     "gast": "Racing Saint-Aldric",
     "x": 2,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       12,
+       "h",
+       "Haruto Sato"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       51,
+       "h",
+       "Dominik Jurić"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 17,
@@ -1541,7 +1831,27 @@
     "gast": "Firbrook Athletic 1900",
     "x": 1,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       47,
+       "g",
+       "Haruto Sato"
+      ],
+      [
+       70,
+       "g",
+       "Diogo Ferreira"
+      ],
+      [
+       87,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 18,
@@ -2393,7 +2703,17 @@
     "gast": "Firbrook Athletic",
     "x": 1,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       87,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 1,
@@ -2448,7 +2768,11 @@
     "gast": "AS Belmaris",
     "x": 0,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [],
+     "fest": []
+    }
    },
    {
     "spieltag": 2,
@@ -2547,7 +2871,22 @@
     "gast": "Firbrook Athletic",
     "x": 0,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       4,
+       "g",
+       "Gabrielle Thériault"
+      ],
+      [
+       27,
+       "g",
+       "Lowri Daly"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 3,
@@ -2635,7 +2974,17 @@
     "gast": "VV Oosterveld",
     "x": 1,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       89,
+       "h",
+       "Ylva Berg"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 4,
@@ -2723,7 +3072,22 @@
     "gast": "Firbrook Athletic",
     "x": 1,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Bryony Ashby"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 5,
@@ -2800,7 +3164,27 @@
     "gast": "Kilbrannan Rovers",
     "x": 2,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       31,
+       "h",
+       "Sorcha Kavanagh"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       81,
+       "h",
+       "Ailsa Drummond"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 6,
@@ -2888,7 +3272,47 @@
     "gast": "Firbrook Athletic",
     "x": 1,
     "y": 6,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       13,
+       "g",
+       "Fiadh Nolan"
+      ],
+      [
+       36,
+       "g",
+       "Lowri Daly"
+      ],
+      [
+       39,
+       "g",
+       "Yui Tanaka"
+      ],
+      [
+       63,
+       "g",
+       "Ylva Berg"
+      ],
+      [
+       65,
+       "h",
+       null
+      ],
+      [
+       72,
+       "g",
+       "Ama Owusu"
+      ],
+      [
+       75,
+       "g",
+       "Ama Owusu"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 7,
@@ -3009,7 +3433,17 @@
     "gast": "Ellingford Corinthians",
     "x": 0,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       89,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 8,
@@ -3064,7 +3498,22 @@
     "gast": "Firbrook Athletic",
     "x": 1,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       39,
+       "g",
+       "Ama Owusu"
+      ],
+      [
+       45,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 9,
@@ -3174,7 +3623,27 @@
     "gast": "US Val-Brémont",
     "x": 2,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Yui Tanaka"
+      ],
+      [
+       87,
+       "h",
+       "Fiadh Nolan"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 10,
@@ -3251,7 +3720,11 @@
     "gast": "Firbrook Athletic",
     "x": 0,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [],
+     "fest": []
+    }
    },
    {
     "spieltag": 11,
@@ -3339,7 +3812,22 @@
     "gast": "Eintracht Brühlstedt",
     "x": 1,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       37,
+       "h",
+       "Fiadh Nolan"
+      ],
+      [
+       71,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 12,
@@ -3416,7 +3904,17 @@
     "gast": "Firbrook Athletic",
     "x": 0,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       38,
+       "g",
+       "Ama Owusu"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 13,
@@ -3504,7 +4002,32 @@
     "gast": "Lochgarry Harriers",
     "x": 4,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       "Bryony Ashby"
+      ],
+      [
+       10,
+       "h",
+       "Ylva Berg"
+      ],
+      [
+       48,
+       "h",
+       "Ama Owusu"
+      ],
+      [
+       62,
+       "h",
+       "Ylva Berg"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 14,
@@ -3592,7 +4115,27 @@
     "gast": "Firbrook Athletic",
     "x": 0,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       9,
+       "g",
+       "Fiadh Nolan"
+      ],
+      [
+       26,
+       "g",
+       "Fiadh Nolan"
+      ],
+      [
+       56,
+       "g",
+       "Fiadh Nolan"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 15,
@@ -3691,7 +4234,27 @@
     "gast": "Corrbridge City",
     "x": 3,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       4,
+       "h",
+       "Fiadh Nolan"
+      ],
+      [
+       12,
+       "h",
+       "Ama Owusu"
+      ],
+      [
+       31,
+       "h",
+       "Fiadh Nolan"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 16,
@@ -3768,7 +4331,27 @@
     "gast": "Firbrook Athletic",
     "x": 2,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       50,
+       "g",
+       "Saoirse Keane"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       64,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 17,
@@ -4734,7 +5317,277 @@
     "gast": "Kilbrannan Handball Club",
     "x": 32,
     "y": 21,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       3,
+       "g",
+       null
+      ],
+      [
+       3,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       5,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       7,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       11,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       13,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       16,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       20,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       26,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       27,
+       "g",
+       null
+      ],
+      [
+       27,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       30,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       32,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       36,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       40,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       42,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       46,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       48,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Emma Lindgren"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       53,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       54,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       56,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       58,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       59,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Tilda Nommensen"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 1,
@@ -4833,7 +5686,317 @@
     "gast": "Firbrook HK",
     "x": 31,
     "y": 30,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       6,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       8,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       9,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       9,
+       "h",
+       null
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       11,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       14,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       14,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       16,
+       "h",
+       null
+      ],
+      [
+       17,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       19,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       21,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       23,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       25,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       26,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       28,
+       "h",
+       null
+      ],
+      [
+       29,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       31,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       36,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       39,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       41,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       42,
+       "h",
+       null
+      ],
+      [
+       43,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       49,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       51,
+       "h",
+       null
+      ],
+      [
+       51,
+       "h",
+       null
+      ],
+      [
+       52,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       53,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       53,
+       "h",
+       null
+      ],
+      [
+       56,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       56,
+       "h",
+       null
+      ],
+      [
+       58,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       58,
+       "h",
+       null
+      ],
+      [
+       59,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       60,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 2,
@@ -4899,7 +6062,312 @@
     "gast": "Tarnmouth Handball",
     "x": 29,
     "y": 31,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       1,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       3,
+       "g",
+       null
+      ],
+      [
+       4,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       5,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       6,
+       "g",
+       null
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       8,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       9,
+       "g",
+       null
+      ],
+      [
+       9,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Maren Ohrt"
+      ],
+      [
+       14,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       16,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       20,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       25,
+       "g",
+       null
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       29,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       31,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       32,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       34,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       37,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       38,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       45,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       47,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       48,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       51,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       53,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       55,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       59,
+       "g",
+       null
+      ],
+      [
+       59,
+       "h",
+       "Annika Berg"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 3,
@@ -4976,7 +6444,342 @@
     "gast": "Firbrook HK",
     "x": 28,
     "y": 38,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       2,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       2,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       6,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       7,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       11,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       12,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       14,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       14,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       17,
+       "g",
+       "Mia Hinrichs"
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       18,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       20,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       21,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       21,
+       "h",
+       null
+      ],
+      [
+       23,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       25,
+       "g",
+       "Lena Brandt"
+      ],
+      [
+       27,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       29,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       31,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       31,
+       "h",
+       null
+      ],
+      [
+       33,
+       "g",
+       "Maren Ohrt"
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       35,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       36,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       37,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       38,
+       "h",
+       null
+      ],
+      [
+       39,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       40,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       44,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       46,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       47,
+       "g",
+       "Emma Lindgren"
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       49,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       50,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       52,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       56,
+       "h",
+       null
+      ],
+      [
+       57,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       58,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       59,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       59,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 4,
@@ -5086,7 +6889,277 @@
     "gast": "SG Altenhafen",
     "x": 31,
     "y": 22,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       3,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       6,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       8,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       9,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       10,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       14,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       14,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       19,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       22,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       29,
+       "h",
+       "Mia Hinrichs"
+      ],
+      [
+       30,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       36,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       40,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       41,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       45,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       45,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       50,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       51,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       53,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       56,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       59,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Sophie Krause"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 5,
@@ -5130,7 +7203,332 @@
     "gast": "Firbrook HK",
     "x": 29,
     "y": 35,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       3,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       7,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       10,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       12,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       12,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       14,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       16,
+       "h",
+       null
+      ],
+      [
+       17,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       21,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       22,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       23,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       26,
+       "h",
+       null
+      ],
+      [
+       27,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       28,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       31,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       31,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       35,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Lena Brandt"
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       39,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       41,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       43,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Maren Ohrt"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       46,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       47,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       50,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Maren Ohrt"
+      ],
+      [
+       53,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       56,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       56,
+       "h",
+       null
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       58,
+       "g",
+       "Maren Ohrt"
+      ],
+      [
+       59,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       59,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 6,
@@ -5240,7 +7638,312 @@
     "gast": "TV Bergfeld 1885",
     "x": 33,
     "y": 27,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Emma Lindgren"
+      ],
+      [
+       4,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       6,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       7,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       9,
+       "g",
+       null
+      ],
+      [
+       9,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       11,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       12,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       15,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       16,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       23,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       25,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       27,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       30,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       32,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       34,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Lena Brandt"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       38,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       42,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       45,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       47,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       48,
+       "g",
+       null
+      ],
+      [
+       48,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       54,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       58,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Sanne Bakker"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 7,
@@ -5350,7 +8053,282 @@
     "gast": "Firbrook HK",
     "x": 28,
     "y": 26,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       4,
+       "h",
+       null
+      ],
+      [
+       5,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       7,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       11,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Maren Ohrt"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       20,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       21,
+       "h",
+       null
+      ],
+      [
+       22,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       25,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       27,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       28,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       30,
+       "h",
+       null
+      ],
+      [
+       31,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       35,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       36,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       40,
+       "h",
+       null
+      ],
+      [
+       41,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       43,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       48,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       50,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Maren Ohrt"
+      ],
+      [
+       53,
+       "h",
+       null
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       56,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       57,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Ingrid Solberg"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 8,
@@ -5394,7 +8372,302 @@
     "gast": "HV Lindwijk",
     "x": 31,
     "y": 27,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       1,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       3,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       5,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       6,
+       "g",
+       null
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       8,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       9,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       10,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       14,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       15,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       16,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       20,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       27,
+       "h",
+       "Maren Ohrt"
+      ],
+      [
+       28,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       30,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       32,
+       "h",
+       "Mia Hinrichs"
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       36,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       38,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       41,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       45,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       46,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       48,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       53,
+       "g",
+       null
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       54,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       56,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       58,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Ingrid Solberg"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 9,
@@ -5482,7 +8755,307 @@
     "gast": "Firbrook HK",
     "x": 26,
     "y": 33,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       3,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       6,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       6,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       11,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       14,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       18,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       20,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       21,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       27,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       28,
+       "h",
+       null
+      ],
+      [
+       29,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       33,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       34,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       36,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       38,
+       "h",
+       null
+      ],
+      [
+       40,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       43,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       46,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       48,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       50,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       53,
+       "h",
+       null
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       56,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       56,
+       "h",
+       null
+      ],
+      [
+       57,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       58,
+       "h",
+       null
+      ],
+      [
+       59,
+       "g",
+       "Louise Mercier"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 10,
@@ -5570,7 +9143,282 @@
     "gast": "Port Lismore Mariners",
     "x": 29,
     "y": 25,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       3,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       5,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       9,
+       "g",
+       null
+      ],
+      [
+       9,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       9,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       11,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       14,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       16,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       20,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       21,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       22,
+       "g",
+       null
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       25,
+       "g",
+       null
+      ],
+      [
+       27,
+       "g",
+       null
+      ],
+      [
+       27,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       29,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       31,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       32,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       36,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       38,
+       "g",
+       null
+      ],
+      [
+       38,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       46,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       46,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       51,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       53,
+       "g",
+       null
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       54,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       55,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       59,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       60,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 11,
@@ -5735,7 +9583,312 @@
     "gast": "Firbrook HK",
     "x": 26,
     "y": 34,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       3,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       4,
+       "h",
+       null
+      ],
+      [
+       5,
+       "g",
+       "Mia Hinrichs"
+      ],
+      [
+       7,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       10,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       12,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       14,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       17,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       20,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       21,
+       "h",
+       null
+      ],
+      [
+       23,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       25,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       32,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       33,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       35,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       38,
+       "h",
+       null
+      ],
+      [
+       40,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Lena Brandt"
+      ],
+      [
+       44,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       49,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       50,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       52,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       56,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       58,
+       "g",
+       "Ingrid Solberg"
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Rosa Iversen"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 13,
@@ -5801,7 +9954,262 @@
     "gast": "HC Westerdiek",
     "x": 26,
     "y": 24,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       1,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       4,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       7,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       8,
+       "h",
+       "Maren Ohrt"
+      ],
+      [
+       9,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       16,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       22,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       29,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       32,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       34,
+       "g",
+       null
+      ],
+      [
+       34,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       38,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       41,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       45,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       48,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       54,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Charlotte Weber"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 13,
@@ -5900,7 +10308,247 @@
     "gast": "Firbrook HK",
     "x": 18,
     "y": 29,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       2,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       4,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       5,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       7,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       10,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       11,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       14,
+       "g",
+       "Amandine Faure"
+      ],
+      [
+       16,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       16,
+       "h",
+       null
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Charlotte Weber"
+      ],
+      [
+       20,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       21,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       22,
+       "h",
+       null
+      ],
+      [
+       24,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       27,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       28,
+       "g",
+       "Hanne Martens"
+      ],
+      [
+       28,
+       "h",
+       null
+      ],
+      [
+       31,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       32,
+       "g",
+       "Sophie Krause"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       35,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Annika Berg"
+      ],
+      [
+       39,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       41,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       43,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       44,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Neele Paulsen"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       49,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       51,
+       "g",
+       "Sanne Bakker"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       54,
+       "g",
+       "Louise Mercier"
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       56,
+       "g",
+       "Tilda Nommensen"
+      ],
+      [
+       57,
+       "g",
+       "Rosa Iversen"
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Emma Lindgren"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 14,
@@ -5955,7 +10603,332 @@
     "gast": "Stonehaven HC",
     "x": 36,
     "y": 28,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       1,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       2,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       4,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       6,
+       "h",
+       "Maren Ohrt"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       8,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       12,
+       "h",
+       "Amandine Faure"
+      ],
+      [
+       13,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       16,
+       "h",
+       "Neele Paulsen"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       19,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       25,
+       "g",
+       null
+      ],
+      [
+       25,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       26,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Hanne Martens"
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       30,
+       "h",
+       "Lena Brandt"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       32,
+       "h",
+       "Sanne Bakker"
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Tilda Nommensen"
+      ],
+      [
+       34,
+       "h",
+       "Lena Brandt"
+      ],
+      [
+       36,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       38,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       40,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       41,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Charlotte Weber"
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       47,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Rosa Iversen"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       52,
+       "h",
+       "Emma Lindgren"
+      ],
+      [
+       53,
+       "h",
+       "Ingrid Solberg"
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       55,
+       "h",
+       "Sophie Krause"
+      ],
+      [
+       56,
+       "h",
+       "Annika Berg"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Louise Mercier"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Louise Mercier"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 15,
@@ -6971,7 +11944,347 @@
     "gast": "Firbrook HK",
     "x": 31,
     "y": 36,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       3,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       5,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       6,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       8,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "h",
+       null
+      ],
+      [
+       10,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       11,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       12,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       14,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       18,
+       "g",
+       "Daan de Groot"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       20,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       22,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       23,
+       "g",
+       "Sindre Bakken"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       28,
+       "h",
+       null
+      ],
+      [
+       29,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       30,
+       "h",
+       null
+      ],
+      [
+       31,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       32,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       38,
+       "h",
+       null
+      ],
+      [
+       40,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       40,
+       "h",
+       null
+      ],
+      [
+       41,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       42,
+       "h",
+       null
+      ],
+      [
+       44,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       45,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       46,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       48,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       49,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       56,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       58,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Till Carstens"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 1,
@@ -7048,7 +12361,302 @@
     "gast": "Kilbrannan Handball Club",
     "x": 32,
     "y": 26,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       3,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       6,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       7,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       9,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       11,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Hauke Ingwersen"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       15,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Daan de Groot"
+      ],
+      [
+       17,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Keno Behrens"
+      ],
+      [
+       21,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       25,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       30,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       31,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       34,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       41,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       44,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       46,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Hauke Ingwersen"
+      ],
+      [
+       50,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       54,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       55,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Viggo Lindholm"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 2,
@@ -7136,7 +12744,282 @@
     "gast": "Firbrook HK",
     "x": 28,
     "y": 26,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       2,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       7,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       12,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       12,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       15,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       16,
+       "h",
+       null
+      ],
+      [
+       18,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       21,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       22,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       24,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       29,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       33,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       36,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       39,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       40,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       46,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       51,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       57,
+       "g",
+       "Daan de Groot"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Daan de Groot"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 3,
@@ -7235,7 +13118,307 @@
     "gast": "Tarnmouth Handball",
     "x": 30,
     "y": 29,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       3,
+       "g",
+       null
+      ],
+      [
+       3,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       6,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       7,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       11,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Keno Behrens"
+      ],
+      [
+       15,
+       "g",
+       null
+      ],
+      [
+       16,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       17,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       20,
+       "g",
+       null
+      ],
+      [
+       20,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       22,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       23,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       27,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       29,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       32,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       33,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Daan de Groot"
+      ],
+      [
+       38,
+       "h",
+       "Hauke Ingwersen"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Hauke Ingwersen"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       45,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       47,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Moritz Schulte"
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       53,
+       "g",
+       null
+      ],
+      [
+       53,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       55,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       56,
+       "g",
+       null
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       59,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Jasper Visser"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 4,
@@ -7312,7 +13495,347 @@
     "gast": "Firbrook HK",
     "x": 37,
     "y": 30,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       3,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       4,
+       "h",
+       null
+      ],
+      [
+       6,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       7,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       11,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       12,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       14,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       18,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       21,
+       "h",
+       null
+      ],
+      [
+       22,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       26,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       26,
+       "h",
+       null
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       30,
+       "h",
+       null
+      ],
+      [
+       31,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       36,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       38,
+       "h",
+       null
+      ],
+      [
+       40,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       40,
+       "h",
+       null
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       43,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       46,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       48,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       49,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       51,
+       "h",
+       null
+      ],
+      [
+       54,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       58,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       58,
+       "h",
+       null
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Viggo Lindholm"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 5,
@@ -7455,7 +13978,292 @@
     "gast": "IK Skarvik",
     "x": 28,
     "y": 28,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Keno Behrens"
+      ],
+      [
+       3,
+       "g",
+       null
+      ],
+      [
+       3,
+       "h",
+       "Daan de Groot"
+      ],
+      [
+       6,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       8,
+       "g",
+       null
+      ],
+      [
+       8,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       10,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       12,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       17,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Keno Behrens"
+      ],
+      [
+       22,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       25,
+       "g",
+       null
+      ],
+      [
+       25,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       27,
+       "g",
+       null
+      ],
+      [
+       27,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       29,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       31,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       34,
+       "g",
+       null
+      ],
+      [
+       34,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       38,
+       "g",
+       null
+      ],
+      [
+       38,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       44,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       45,
+       "g",
+       null
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       47,
+       "h",
+       "Moritz Schulte"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       53,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       55,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       56,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       58,
+       "g",
+       null
+      ],
+      [
+       59,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       60,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 6,
@@ -7488,7 +14296,322 @@
     "gast": "Firbrook HK",
     "x": 32,
     "y": 30,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       2,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Daan de Groot"
+      ],
+      [
+       5,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       8,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       9,
+       "h",
+       null
+      ],
+      [
+       10,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       11,
+       "g",
+       "Keno Behrens"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       14,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       14,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       17,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       19,
+       "h",
+       null
+      ],
+      [
+       21,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       27,
+       "g",
+       "Daan de Groot"
+      ],
+      [
+       28,
+       "h",
+       null
+      ],
+      [
+       29,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       31,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       33,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       35,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       40,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       42,
+       "h",
+       null
+      ],
+      [
+       43,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       46,
+       "g",
+       "Hauke Ingwersen"
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       49,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       54,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       56,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       57,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       59,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       60,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 7,
@@ -7620,7 +14743,297 @@
     "gast": "SG Altenhafen",
     "x": 25,
     "y": 32,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       3,
+       "g",
+       null
+      ],
+      [
+       4,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       6,
+       "g",
+       null
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       7,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       9,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       11,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Jakob Hoffmann"
+      ],
+      [
+       15,
+       "g",
+       null
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       16,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       25,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       29,
+       "g",
+       null
+      ],
+      [
+       30,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       37,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       38,
+       "g",
+       null
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       41,
+       "g",
+       null
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       45,
+       "g",
+       null
+      ],
+      [
+       45,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       47,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       51,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       54,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       56,
+       "g",
+       null
+      ],
+      [
+       56,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       58,
+       "g",
+       null
+      ],
+      [
+       59,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       60,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 8,
@@ -7664,7 +15077,287 @@
     "gast": "Firbrook HK",
     "x": 30,
     "y": 25,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       3,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       3,
+       "h",
+       null
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       7,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       9,
+       "h",
+       null
+      ],
+      [
+       11,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Keno Behrens"
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       18,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       21,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       22,
+       "h",
+       null
+      ],
+      [
+       23,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Moritz Schulte"
+      ],
+      [
+       27,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       32,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       39,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       42,
+       "h",
+       null
+      ],
+      [
+       43,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       44,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       48,
+       "g",
+       "Hauke Ingwersen"
+      ],
+      [
+       50,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       53,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       56,
+       "h",
+       null
+      ],
+      [
+       57,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       58,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       60,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 9,
@@ -7752,7 +15445,317 @@
     "gast": "Port Lismore Mariners",
     "x": 32,
     "y": 29,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       1,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       3,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       5,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       7,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       8,
+       "g",
+       null
+      ],
+      [
+       9,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       12,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       16,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       22,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       23,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       25,
+       "h",
+       "Jakob Hoffmann"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       29,
+       "h",
+       "Sindre Bakken"
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       32,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       34,
+       "h",
+       "Hauke Ingwersen"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       37,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       45,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       46,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       48,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       51,
+       "g",
+       null
+      ],
+      [
+       51,
+       "h",
+       "Jakob Hoffmann"
+      ],
+      [
+       53,
+       "g",
+       null
+      ],
+      [
+       53,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       53,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       55,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Lasse Boysen"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 10,
@@ -7862,7 +15865,282 @@
     "gast": "Firbrook HK",
     "x": 26,
     "y": 28,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       4,
+       "h",
+       null
+      ],
+      [
+       5,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       8,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       11,
+       "h",
+       null
+      ],
+      [
+       12,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       16,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       16,
+       "h",
+       null
+      ],
+      [
+       18,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       22,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       23,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       26,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       30,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       30,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       33,
+       "g",
+       "Moritz Schulte"
+      ],
+      [
+       34,
+       "h",
+       null
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       36,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       39,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       41,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Sindre Bakken"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Hauke Ingwersen"
+      ],
+      [
+       48,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       52,
+       "h",
+       null
+      ],
+      [
+       54,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       55,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       55,
+       "h",
+       null
+      ],
+      [
+       57,
+       "g",
+       "Daan de Groot"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       59,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Mats Nissen"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 11,
@@ -7972,7 +16250,322 @@
     "gast": "Halbrook Harriers",
     "x": 31,
     "y": 31,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       3,
+       "g",
+       null
+      ],
+      [
+       3,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       5,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       6,
+       "g",
+       null
+      ],
+      [
+       7,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       8,
+       "g",
+       null
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       10,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       12,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       14,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       15,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       17,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       20,
+       "g",
+       null
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       25,
+       "g",
+       null
+      ],
+      [
+       25,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       26,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       27,
+       "g",
+       null
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       29,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       31,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       37,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       42,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       44,
+       "g",
+       null
+      ],
+      [
+       45,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       46,
+       "g",
+       null
+      ],
+      [
+       46,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       47,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       48,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       53,
+       "g",
+       null
+      ],
+      [
+       53,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       55,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       56,
+       "g",
+       null
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       59,
+       "g",
+       null
+      ],
+      [
+       59,
+       "h",
+       "Viggo Lindholm"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 12,
@@ -8071,7 +16664,282 @@
     "gast": "Firbrook HK",
     "x": 30,
     "y": 24,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       4,
+       "h",
+       null
+      ],
+      [
+       5,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       6,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       6,
+       "h",
+       null
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       9,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       9,
+       "h",
+       null
+      ],
+      [
+       11,
+       "g",
+       "Keno Behrens"
+      ],
+      [
+       12,
+       "h",
+       null
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       15,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       16,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       16,
+       "h",
+       null
+      ],
+      [
+       17,
+       "h",
+       null
+      ],
+      [
+       20,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       22,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       22,
+       "h",
+       null
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       25,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       26,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       31,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Hugo Dubois"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       37,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       39,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       41,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       44,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       45,
+       "h",
+       null
+      ],
+      [
+       47,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       50,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       51,
+       "h",
+       null
+      ],
+      [
+       52,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       56,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       56,
+       "h",
+       null
+      ],
+      [
+       58,
+       "h",
+       null
+      ],
+      [
+       59,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       59,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 13,
@@ -8159,7 +17027,317 @@
     "gast": "Val d'Orsenne Handball",
     "x": 32,
     "y": 29,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       null
+      ],
+      [
+       2,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       3,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       5,
+       "g",
+       null
+      ],
+      [
+       5,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       7,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       8,
+       "g",
+       null
+      ],
+      [
+       9,
+       "g",
+       null
+      ],
+      [
+       9,
+       "h",
+       "Jakob Hoffmann"
+      ],
+      [
+       12,
+       "g",
+       null
+      ],
+      [
+       12,
+       "h",
+       "Hugo Dubois"
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       15,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Felix Wagner"
+      ],
+      [
+       16,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       17,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       20,
+       "g",
+       null
+      ],
+      [
+       21,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       22,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       23,
+       "g",
+       null
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       27,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       30,
+       "h",
+       "Jakob Hoffmann"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       31,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Felix Wagner"
+      ],
+      [
+       34,
+       "g",
+       null
+      ],
+      [
+       35,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       37,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       39,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       40,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       42,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       45,
+       "g",
+       null
+      ],
+      [
+       46,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       49,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Hauke Ingwersen"
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Keno Behrens"
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       54,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       55,
+       "g",
+       null
+      ],
+      [
+       56,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       58,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       59,
+       "g",
+       null
+      ],
+      [
+       59,
+       "h",
+       "Tobias Krüger"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 14,
@@ -8192,7 +17370,272 @@
     "gast": "Firbrook HK",
     "x": 26,
     "y": 26,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       2,
+       "h",
+       null
+      ],
+      [
+       4,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       6,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       8,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       9,
+       "h",
+       null
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       11,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       13,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       13,
+       "h",
+       null
+      ],
+      [
+       15,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Tobias Krüger"
+      ],
+      [
+       18,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       19,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       21,
+       "h",
+       null
+      ],
+      [
+       23,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       24,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       27,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       27,
+       "h",
+       null
+      ],
+      [
+       29,
+       "g",
+       "Enno Petersen"
+      ],
+      [
+       29,
+       "h",
+       null
+      ],
+      [
+       31,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       36,
+       "g",
+       "Jasper Visser"
+      ],
+      [
+       36,
+       "h",
+       null
+      ],
+      [
+       39,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       39,
+       "h",
+       null
+      ],
+      [
+       42,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       42,
+       "h",
+       null
+      ],
+      [
+       43,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       45,
+       "g",
+       "Mats Nissen"
+      ],
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       48,
+       "g",
+       "Keno Behrens"
+      ],
+      [
+       50,
+       "g",
+       "Bastien Roche"
+      ],
+      [
+       50,
+       "h",
+       null
+      ],
+      [
+       53,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       53,
+       "h",
+       null
+      ],
+      [
+       54,
+       "h",
+       null
+      ],
+      [
+       55,
+       "g",
+       "Viggo Lindholm"
+      ],
+      [
+       57,
+       "g",
+       "Till Carstens"
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       58,
+       "g",
+       "Lasse Boysen"
+      ],
+      [
+       59,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 15,
@@ -9249,7 +18692,27 @@
     "tag": "Fr",
     "x": 1,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       37,
+       "h",
+       "Felix Hartmann"
+      ],
+      [
+       59,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 1,
@@ -9348,7 +18811,67 @@
     "tag": "So",
     "x": 9,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       3,
+       "h",
+       "Dylan Chiasson"
+      ],
+      [
+       6,
+       "h",
+       "Jake Moffatt"
+      ],
+      [
+       7,
+       "h",
+       "Gavin Pothier"
+      ],
+      [
+       8,
+       "h",
+       "Jake Moffatt"
+      ],
+      [
+       12,
+       "h",
+       "Austin Reilly"
+      ],
+      [
+       15,
+       "h",
+       "Dylan Chiasson"
+      ],
+      [
+       44,
+       "h",
+       "Oskar Lindahl"
+      ],
+      [
+       49,
+       "h",
+       "Ryan Arsenault"
+      ],
+      [
+       54,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       60,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 2,
@@ -9447,7 +18970,17 @@
     "tag": "Fr",
     "x": 0,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       39,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 3,
@@ -9502,7 +19035,47 @@
     "tag": "So",
     "x": 1,
     "y": 6,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       11,
+       "g",
+       "Marc-Olivier Gagné"
+      ],
+      [
+       13,
+       "g",
+       "Evan Boudreau"
+      ],
+      [
+       33,
+       "g",
+       "Nolan Fraser"
+      ],
+      [
+       50,
+       "g",
+       "Tyler Hackett"
+      ],
+      [
+       53,
+       "g",
+       "Jonas Mertens"
+      ],
+      [
+       53,
+       "h",
+       null
+      ],
+      [
+       57,
+       "g",
+       "Gavin Pothier"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 4,
@@ -9634,7 +19207,67 @@
     "tag": "Do",
     "x": 5,
     "y": 6,
-    "note": "n. V."
+    "note": "n. V.",
+    "verlauf": {
+     "tore": [
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       13,
+       "h",
+       "Jordan Leclair"
+      ],
+      [
+       16,
+       "h",
+       "Nolan Fraser"
+      ],
+      [
+       29,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       48,
+       "g",
+       null
+      ],
+      [
+       55,
+       "h",
+       "Jake Moffatt"
+      ],
+      [
+       56,
+       "h",
+       "Oskar Lindahl"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       64,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 5,
@@ -9689,7 +19322,47 @@
     "tag": "Fr",
     "x": 1,
     "y": 6,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       15,
+       "g",
+       "Gavin Pothier"
+      ],
+      [
+       25,
+       "g",
+       "Nolan Fraser"
+      ],
+      [
+       28,
+       "g",
+       "Nolan Fraser"
+      ],
+      [
+       47,
+       "g",
+       "Felix Hartmann"
+      ],
+      [
+       53,
+       "g",
+       "Tyler Hackett"
+      ],
+      [
+       56,
+       "g",
+       "Felix Hartmann"
+      ],
+      [
+       57,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 6,
@@ -9788,7 +19461,52 @@
     "tag": "So",
     "x": 5,
     "y": 4,
-    "note": "n. P."
+    "note": "n. P.",
+    "verlauf": {
+     "tore": [
+      [
+       24,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       25,
+       "h",
+       null
+      ],
+      [
+       30,
+       "g",
+       "Gavin Pothier"
+      ],
+      [
+       37,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       52,
+       "g",
+       "Evan Boudreau"
+      ],
+      [
+       55,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 7,
@@ -9909,7 +19627,47 @@
     "tag": "Di",
     "x": 3,
     "y": 4,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       "Iain Gillies"
+      ],
+      [
+       13,
+       "h",
+       "Gavin Pothier"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       42,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 8,
@@ -9975,7 +19733,57 @@
     "tag": "Fr",
     "x": 4,
     "y": 5,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       8,
+       "g",
+       "Oskar Lindahl"
+      ],
+      [
+       19,
+       "g",
+       "Gavin Pothier"
+      ],
+      [
+       20,
+       "h",
+       null
+      ],
+      [
+       21,
+       "h",
+       null
+      ],
+      [
+       22,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       28,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       32,
+       "h",
+       null
+      ],
+      [
+       44,
+       "g",
+       "Jordan Leclair"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 9,
@@ -10074,7 +19882,42 @@
     "tag": "So",
     "x": 5,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       33,
+       "g",
+       "Felix Hartmann"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       47,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 10,
@@ -10184,7 +20027,42 @@
     "tag": "Fr",
     "x": 4,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       31,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       41,
+       "h",
+       "Gavin Pothier"
+      ],
+      [
+       42,
+       "g",
+       null
+      ],
+      [
+       48,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       60,
+       "h",
+       "Evan Boudreau"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 12,
@@ -10261,7 +20139,37 @@
     "tag": "So",
     "x": 0,
     "y": 5,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       16,
+       "g",
+       "Ty Kowalczyk"
+      ],
+      [
+       41,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       56,
+       "g",
+       "Evan Boudreau"
+      ],
+      [
+       57,
+       "g",
+       "Oskar Lindahl"
+      ],
+      [
+       59,
+       "g",
+       "Rory MacKinnon"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 12,
@@ -10360,7 +20268,47 @@
     "tag": "Di",
     "x": 1,
     "y": 6,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       19,
+       "h",
+       "Gavin Pothier"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       34,
+       "g",
+       null
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       60,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 14,
@@ -10437,7 +20385,42 @@
     "tag": "Fr",
     "x": 4,
     "y": 3,
-    "note": "n. P."
+    "note": "n. P.",
+    "verlauf": {
+     "tore": [
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       14,
+       "h",
+       "Ty Kowalczyk"
+      ],
+      [
+       27,
+       "h",
+       "Mads Kragh"
+      ],
+      [
+       34,
+       "h",
+       "Nolan Fraser"
+      ],
+      [
+       35,
+       "g",
+       null
+      ],
+      [
+       48,
+       "g",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 14,
@@ -10536,7 +20519,27 @@
     "tag": "So",
     "x": 1,
     "y": 2,
-    "note": "n. V."
+    "note": "n. V.",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       62,
+       "g",
+       "Evan Boudreau"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 16,
@@ -10624,7 +20627,42 @@
     "tag": "Do",
     "x": 2,
     "y": 4,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       25,
+       "g",
+       "Mads Kragh"
+      ],
+      [
+       32,
+       "g",
+       "Felix Hartmann"
+      ],
+      [
+       36,
+       "g",
+       "Rory MacKinnon"
+      ],
+      [
+       43,
+       "h",
+       null
+      ],
+      [
+       51,
+       "g",
+       "Mads Kragh"
+      ],
+      [
+       58,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 17,
@@ -10690,7 +20728,47 @@
     "tag": "Fr",
     "x": 4,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       41,
+       "g",
+       null
+      ],
+      [
+       45,
+       "h",
+       "Oskar Lindahl"
+      ],
+      [
+       47,
+       "h",
+       "Nolan Fraser"
+      ],
+      [
+       59,
+       "h",
+       "Ethan LeBlanc"
+      ],
+      [
+       59,
+       "h",
+       "Jake Moffatt"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 17,
@@ -10789,7 +20867,47 @@
     "tag": "So",
     "x": 2,
     "y": 5,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       "Rory MacKinnon"
+      ],
+      [
+       26,
+       "h",
+       null
+      ],
+      [
+       30,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Gavin Pothier"
+      ],
+      [
+       46,
+       "g",
+       "Dylan Chiasson"
+      ],
+      [
+       52,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       58,
+       "g",
+       "Gavin Pothier"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 18,
@@ -10855,7 +20973,32 @@
     "tag": "Do",
     "x": 3,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       44,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       52,
+       "h",
+       "Ty Kowalczyk"
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       59,
+       "h",
+       "Oskar Lindahl"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 19,
@@ -10932,7 +21075,37 @@
     "tag": "Fr",
     "x": 4,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       15,
+       "h",
+       "Nolan Fraser"
+      ],
+      [
+       30,
+       "h",
+       "Oskar Lindahl"
+      ],
+      [
+       45,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       58,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Dylan Chiasson"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 20,
@@ -11042,7 +21215,32 @@
     "tag": "So",
     "x": 3,
     "y": 2,
-    "note": "n. P."
+    "note": "n. P.",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Nolan Fraser"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       28,
+       "g",
+       "Evan Boudreau"
+      ],
+      [
+       38,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 21,
@@ -11097,7 +21295,32 @@
     "tag": "Di",
     "x": 3,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       10,
+       "h",
+       "Jake Moffatt"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       28,
+       "h",
+       "Ryan Arsenault"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 22,
@@ -11207,7 +21430,32 @@
     "tag": "Fr",
     "x": 1,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       13,
+       "g",
+       "Jake Moffatt"
+      ],
+      [
+       42,
+       "g",
+       "Evan Boudreau"
+      ],
+      [
+       59,
+       "g",
+       "Felix Hartmann"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 23,
@@ -11284,7 +21532,22 @@
     "tag": "So",
     "x": 0,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       34,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       46,
+       "g",
+       "Gavin Pothier"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 24,
@@ -11350,7 +21613,42 @@
     "tag": "Fr",
     "x": 5,
     "y": 1,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       8,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       19,
+       "g",
+       null
+      ],
+      [
+       23,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       41,
+       "h",
+       "Mads Kragh"
+      ],
+      [
+       42,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       53,
+       "h",
+       "Nolan Fraser"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 25,
@@ -11449,7 +21747,37 @@
     "tag": "So",
     "x": 2,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       11,
+       "g",
+       "Oskar Lindahl"
+      ],
+      [
+       13,
+       "g",
+       "Felix Hartmann"
+      ],
+      [
+       18,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Sam Beaulieu"
+      ],
+      [
+       44,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 26,
@@ -11526,7 +21854,67 @@
     "tag": "Di",
     "x": 8,
     "y": 3,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "h",
+       null
+      ],
+      [
+       5,
+       "h",
+       null
+      ],
+      [
+       8,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       8,
+       "h",
+       null
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       23,
+       "h",
+       null
+      ],
+      [
+       34,
+       "g",
+       "Gavin Pothier"
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       47,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Ryan Arsenault"
+      ],
+      [
+       60,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 27,
@@ -11603,7 +21991,57 @@
     "tag": "Fr",
     "x": 5,
     "y": 4,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       10,
+       "g",
+       "Austin Reilly"
+      ],
+      [
+       22,
+       "h",
+       null
+      ],
+      [
+       32,
+       "g",
+       "Ty Kowalczyk"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       37,
+       "h",
+       null
+      ],
+      [
+       38,
+       "g",
+       "Cole Landry"
+      ],
+      [
+       41,
+       "g",
+       "Nolan Fraser"
+      ],
+      [
+       49,
+       "h",
+       null
+      ],
+      [
+       54,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 28,
@@ -11691,7 +22129,32 @@
     "tag": "So",
     "x": 4,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       16,
+       "h",
+       "Oskar Lindahl"
+      ],
+      [
+       19,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       36,
+       "h",
+       "Nolan Fraser"
+      ],
+      [
+       42,
+       "h",
+       "Ryan Arsenault"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 29,
@@ -11790,7 +22253,37 @@
     "tag": "Do",
     "x": 3,
     "y": 2,
-    "note": "n. V."
+    "note": "n. V.",
+    "verlauf": {
+     "tore": [
+      [
+       19,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       27,
+       "g",
+       null
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       46,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       62,
+       "h",
+       "Oskar Lindahl"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 30,
@@ -11911,7 +22404,62 @@
     "tag": "Fr",
     "x": 6,
     "y": 4,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Finlay MacAulay"
+      ],
+      [
+       14,
+       "h",
+       null
+      ],
+      [
+       16,
+       "g",
+       "Ethan LeBlanc"
+      ],
+      [
+       27,
+       "g",
+       "Evan Boudreau"
+      ],
+      [
+       33,
+       "h",
+       null
+      ],
+      [
+       35,
+       "h",
+       null
+      ],
+      [
+       40,
+       "h",
+       null
+      ],
+      [
+       42,
+       "h",
+       null
+      ],
+      [
+       57,
+       "h",
+       null
+      ],
+      [
+       60,
+       "g",
+       "Evan Boudreau"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 31,
@@ -11966,7 +22514,52 @@
     "tag": "Fr",
     "x": 6,
     "y": 2,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       3,
+       "h",
+       "Jake Moffatt"
+      ],
+      [
+       9,
+       "h",
+       "Cole Landry"
+      ],
+      [
+       31,
+       "g",
+       null
+      ],
+      [
+       43,
+       "h",
+       "Evan Boudreau"
+      ],
+      [
+       46,
+       "h",
+       "Austin Reilly"
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Ty Kowalczyk"
+      ],
+      [
+       56,
+       "h",
+       "Evan Boudreau"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 32,
@@ -13853,6 +24446,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "SpVgg Tannrode",
     "gast": "US Val-Brémont",
     "x": 2,
@@ -13862,15 +24456,42 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "Tarnmouth Swifts",
     "gast": "Firbrook Athletic 1900",
     "x": 0,
     "y": 4,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       2,
+       "g",
+       "Lucas Dupuis"
+      ],
+      [
+       13,
+       "g",
+       "Dominik Jurić"
+      ],
+      [
+       31,
+       "g",
+       "Haruto Sato"
+      ],
+      [
+       85,
+       "g",
+       "Osian Pryce"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Strathcorran Wanderers",
     "gast": "Kilbrannan Rovers",
     "x": 0,
@@ -13880,6 +24501,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "Glenrowan Thistle",
     "gast": "Olympique Val d'Orsenne",
     "x": 3,
@@ -13889,6 +24511,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Sandvold FK",
     "gast": "IF Skarvik",
     "x": 3,
@@ -13898,6 +24521,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "SV Hohenstein 08",
     "gast": "AS Belmaris",
     "x": 6,
@@ -13907,6 +24531,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Achnabrae FC",
     "gast": "Bergfelder SC",
     "x": 4,
@@ -13916,6 +24541,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "Corrbridge City",
     "gast": "VfB Altenhafen",
     "x": 1,
@@ -13925,6 +24551,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Hollesford Wednesday",
     "gast": "FC Hallstedt",
     "x": 2,
@@ -13934,6 +24561,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "VfR Lauterbrück",
     "gast": "Halbrook Rangers",
     "x": 1,
@@ -13943,6 +24571,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Penderby Park",
     "gast": "Dunmorie Albion",
     "x": 0,
@@ -13952,6 +24581,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "Kilmara Shamrocks",
     "gast": "Racing Saint-Aldric",
     "x": 0,
@@ -13961,6 +24591,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Eintracht Brühlstedt",
     "gast": "FC Lindwijk",
     "x": 1,
@@ -13970,6 +24601,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "SC Westerdiek",
     "gast": "Port Lismore United",
     "x": 0,
@@ -13979,6 +24611,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-25",
+    "zeit": "20:30",
     "heim": "Germania Ellerbruch",
     "gast": "Stonehaven County",
     "x": 0,
@@ -13988,6 +24621,7 @@
    {
     "runde": "Sechzehntelfinale",
     "datum": "2026-08-26",
+    "zeit": "20:30",
     "heim": "Ravnsholm BK",
     "gast": "Ellingford Corinthians",
     "x": 1,
@@ -13997,6 +24631,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-27",
+    "zeit": "20:30",
     "heim": "Penderby Park",
     "gast": "Halbrook Rangers",
     "x": 2,
@@ -14006,6 +24641,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-28",
+    "zeit": "20:30",
     "heim": "Achnabrae FC",
     "gast": "FC Lindwijk",
     "x": 1,
@@ -14015,6 +24651,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-27",
+    "zeit": "20:30",
     "heim": "SpVgg Tannrode",
     "gast": "Stonehaven County",
     "x": 0,
@@ -14024,6 +24661,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-28",
+    "zeit": "20:30",
     "heim": "Glenrowan Thistle",
     "gast": "Kilbrannan Rovers",
     "x": 2,
@@ -14033,6 +24671,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-27",
+    "zeit": "20:30",
     "heim": "Hollesford Wednesday",
     "gast": "VfB Altenhafen",
     "x": 2,
@@ -14042,6 +24681,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-28",
+    "zeit": "20:30",
     "heim": "Sandvold FK",
     "gast": "Racing Saint-Aldric",
     "x": 2,
@@ -14051,6 +24691,7 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-27",
+    "zeit": "20:30",
     "heim": "Port Lismore United",
     "gast": "SV Hohenstein 08",
     "x": 0,
@@ -14060,11 +24701,27 @@
    {
     "runde": "Achtelfinale",
     "datum": "2026-10-28",
+    "zeit": "20:30",
     "heim": "Ravnsholm BK",
     "gast": "Firbrook Athletic 1900",
     "x": 2,
     "y": 0,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       46,
+       "h",
+       null
+      ],
+      [
+       87,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    }
   ]
  },
@@ -14073,6 +24730,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "Kilbrannan Handball Club",
     "gast": "Val d'Orsenne Handball",
     "x": 22,
@@ -14082,6 +24740,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "Glenrowan Wolves",
     "gast": "HV Lindwijk",
     "x": 30,
@@ -14091,6 +24750,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "Tarnmouth Handball",
     "gast": "Stonehaven HC",
     "x": 32,
@@ -14100,6 +24760,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "US Saint-Aldric",
     "gast": "Ravnsholm HK",
     "x": 31,
@@ -14109,6 +24770,7 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "IK Skarvik",
     "gast": "Ravnsholm HK",
     "x": 30,
@@ -14118,6 +24780,7 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "TV Bergfeld 1885",
     "gast": "Glenrowan Wolves",
     "x": 33,
@@ -14127,6 +24790,7 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "Port Lismore Mariners",
     "gast": "Val d'Orsenne Handball",
     "x": 30,
@@ -14136,6 +24800,7 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "Halbrook Harriers",
     "gast": "Stonehaven HC",
     "x": 28,
@@ -14147,6 +24812,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "Kilbrannan Handball Club",
     "gast": "Val d'Orsenne Handball",
     "x": 34,
@@ -14156,6 +24822,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "TV Bergfeld 1885",
     "gast": "Tarnmouth Handball",
     "x": 34,
@@ -14165,6 +24832,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "Port Lismore Mariners",
     "gast": "Halbrook Harriers",
     "x": 32,
@@ -14174,6 +24842,7 @@
    {
     "runde": "1. Runde",
     "datum": "2026-10-28",
+    "zeit": "19:30",
     "heim": "Stonehaven HC",
     "gast": "Ravnsholm HK",
     "x": 33,
@@ -14183,15 +24852,317 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "Firbrook HK",
     "gast": "Halbrook Harriers",
     "x": 27,
     "y": 32,
-    "note": ""
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       1,
+       "g",
+       null
+      ],
+      [
+       1,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       4,
+       "g",
+       null
+      ],
+      [
+       5,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       6,
+       "g",
+       null
+      ],
+      [
+       6,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       7,
+       "g",
+       null
+      ],
+      [
+       9,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       10,
+       "g",
+       null
+      ],
+      [
+       11,
+       "g",
+       null
+      ],
+      [
+       11,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       12,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       13,
+       "g",
+       null
+      ],
+      [
+       14,
+       "g",
+       null
+      ],
+      [
+       15,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       16,
+       "g",
+       null
+      ],
+      [
+       18,
+       "g",
+       null
+      ],
+      [
+       18,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       20,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       21,
+       "g",
+       null
+      ],
+      [
+       22,
+       "g",
+       null
+      ],
+      [
+       22,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       24,
+       "g",
+       null
+      ],
+      [
+       24,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       26,
+       "g",
+       null
+      ],
+      [
+       26,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       27,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       28,
+       "g",
+       null
+      ],
+      [
+       30,
+       "g",
+       null
+      ],
+      [
+       31,
+       "h",
+       "Bastien Roche"
+      ],
+      [
+       32,
+       "g",
+       null
+      ],
+      [
+       33,
+       "g",
+       null
+      ],
+      [
+       33,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       36,
+       "g",
+       null
+      ],
+      [
+       36,
+       "h",
+       "Lasse Boysen"
+      ],
+      [
+       37,
+       "g",
+       null
+      ],
+      [
+       38,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       39,
+       "g",
+       null
+      ],
+      [
+       40,
+       "g",
+       null
+      ],
+      [
+       40,
+       "h",
+       "Enno Petersen"
+      ],
+      [
+       41,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       43,
+       "g",
+       null
+      ],
+      [
+       44,
+       "h",
+       "Daan de Groot"
+      ],
+      [
+       45,
+       "g",
+       null
+      ],
+      [
+       46,
+       "h",
+       "Jakob Hoffmann"
+      ],
+      [
+       47,
+       "g",
+       null
+      ],
+      [
+       48,
+       "h",
+       "Jasper Visser"
+      ],
+      [
+       49,
+       "g",
+       null
+      ],
+      [
+       50,
+       "g",
+       null
+      ],
+      [
+       50,
+       "h",
+       "Till Carstens"
+      ],
+      [
+       52,
+       "g",
+       null
+      ],
+      [
+       52,
+       "h",
+       "Tobias Krüger"
+      ],
+      [
+       54,
+       "g",
+       null
+      ],
+      [
+       55,
+       "h",
+       "Viggo Lindholm"
+      ],
+      [
+       56,
+       "g",
+       null
+      ],
+      [
+       57,
+       "g",
+       null
+      ],
+      [
+       57,
+       "h",
+       "Mats Nissen"
+      ],
+      [
+       60,
+       "g",
+       null
+      ],
+      [
+       60,
+       "h",
+       "Mats Nissen"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "Glenrowan Wolves",
     "gast": "TV Bergfeld 1885",
     "x": 27,
@@ -14201,6 +25172,7 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "HV Lindwijk",
     "gast": "Kilbrannan Handball Club",
     "x": 30,
@@ -14210,6 +25182,7 @@
    {
     "runde": "2. Runde",
     "datum": "2026-11-25",
+    "zeit": "19:30",
     "heim": "US Saint-Aldric",
     "gast": "Stonehaven HC",
     "x": 37,
