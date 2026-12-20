@@ -8,7 +8,7 @@
 
 **Es regelt nicht:** wie erzählt wird ([[Regeln_Storytelling_Firbrook|Regeln Storytelling]]), was in der Welt wahr ist (die Bände), was in den Geschichten geschehen ist (die Chroniken).
 
-**Gliederung:** 1 Startpunkt · 2 Hauptfiguren · 3 Wohnorte · 4 Wege · 5 Sonnenzeiten · 6 Kalenderquellen · 7 Was vor jeder Szene gelesen wird.
+**Gliederung:** 1 Startpunkt · 2 Hauptfiguren · 3 Wohnorte · 4 Wege · 5 Sonnenzeiten · 6 Kalenderquellen · 7 Was vor jeder Szene gelesen wird · 8 Ablage der Geschichte.
 
 ---
 
@@ -173,3 +173,9 @@
 **Der Ordner Erzählgrundlagen, ganz** ([[Regeln_Storytelling_Firbrook#14 · Vor jeder Szene|Regeln Storytelling, Kapitel 14]]): Regeln Storytelling, Dialogregeln, Projektblatt Dialog, dieses Projektblatt, Privates Netz mit Umfeld und den Örtlichen Netzen, Terminkalender, Persönliche Terminkalender, die vier Chroniken und das Nachrichtenprotokoll. Dazu das [[Zahlenregister]].
 
 **Dann die Bände, die die Szene berührt**, und immer die [[Vollprofile|Vollprofile]] der Figuren, die vorkommen.
+
+---
+
+## 8 · Ablage der Geschichte
+
+**Jede Geschichte hat einen Ordner** `Geschichten/<Titel>` im Weltordner, jedes Kapitel eine Notiz (`Kapitel 001.md`, `Kapitel 002.md` …). Die Eigenschaften halten fest, was die Werkzeuge brauchen: Geschichte, Kapitel, Beginn (Datum und Uhrzeit), Ort, Besetzung mit den Personen-IDs, POV und Kleidung. Der Text steht unter „## Text“, so wie er im Story-Chat erzählt wurde. Am Sitzungsende kommen Kapitel, Chroniken und Festlegungen in den Vault ([[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]]).
