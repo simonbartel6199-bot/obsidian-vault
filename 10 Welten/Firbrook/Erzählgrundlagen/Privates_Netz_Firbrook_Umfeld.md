@@ -17,7 +17,7 @@
 | **A ↔ B** | beidseitig etwa gleich stark |
 | **A → B** | einseitig gerichtet |
 
-**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, Partner, Freunde, Arbeit und Verein, Bekanntschaften. Verbindungen der sieben untereinander stehen nur im [[Privates_Netz_Firbrook|Privaten Netz]]. Wer mehrere der sieben berührt, steht in Kapitel 9.
+**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, Partner, Freunde, Arbeit und Verein, Bekanntschaften und Am Weg. Verbindungen der sieben untereinander stehen nur im [[Privates_Netz_Firbrook|Privaten Netz]]. Wer mehrere der sieben berührt, steht in Kapitel 9.
 
 ---
 
@@ -50,6 +50,9 @@
 | **Bekanntschaften** | |
 | Simon → Firbrook HK, Frauen | Heimspiele in der Arena, Block hinter der Bank, mit Esme |
 | Simon → Firbrook Athletic | Dauerkarte, Stehtribüne in der Ostkurve |
+| **Am Weg** *(Entwurf)* | |
+| Simon ↔ Harriet Moorhouse (34) | Café am Park; samstags beim Frühstück steht der zweite Kaffee da, bevor er fragt |
+| Simon ↔ Adriana Prescott (43) | Empfang des Pflegeheims; sagt ihm jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat |
 
 ## 3 · Esme Bartel
 

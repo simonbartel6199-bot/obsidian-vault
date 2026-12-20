@@ -1296,6 +1296,8 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Pascale Robichaud (51), Leiterin des Pflegeheims** — führt das Haus mit rund 80 Plätzen und kennt jeden Bewohner beim Vornamen. Hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
 
+**Adriana Prescott (43), Empfang des Pflegeheims** *(Entwurf)* — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.
+
 **Isabelle Bertrand (50), Apotheke im Versorgungszentrum** — versorgt die Praxen, das Pflegeheim und die halbe Stadt. Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst.
 
 **Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum; macht donnerstags die Visite im Pflegeheim. Hat vormittags ihre Praxis im Versorgungszentrum offen und fährt an jedem Werktag nachmittags mit ihrer eigenen Rollenden Praxis in eines der Dörfer. Hat die meisten Älteren von Kirchacker schon lange als Patienten und redet mit ihnen mehr über ihre Enkel als über ihre Werte. Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Dr. Valérie Côté|Kurzprofile Praxis Dr. Côté]].
@@ -1436,7 +1438,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, vierzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 66, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
+**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 67, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
 
 ## Motorsport
 
