@@ -170,7 +170,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Gerd Nehr (66), Hobbygärtner** — pensionierter Gärtner der Stadt, pflegt ungefragt die öffentlichen Gärten in den Blöcken, als wären sie seine. Hat zu jedem Obstbaum eine Meinung und zu jedem Kind, das Äpfel klaut, eine noch bessere.
 
-**Rania LeBlanc (28), Café La Brioche** — stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.
+**Rania LeBlanc (28), Café La Brioche** — stellt vormittags die Stühle in die Zunftgasse. Wischt morgens drinnen die Tische ab, wenn Esme Bartel vorbeigeht, und ruft ihr jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.
 
 **Käthe MacDonald (85), Bewohnerin** — sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Wohnt im ersten Stock der Zunftgasse 14, über dem Café La Brioche; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.
 
@@ -256,7 +256,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 *Kuppelhalle, Bahnhofsplatz, Grand Hôtel de la Gare und Lokschuppen*
 
-**Marit Berg (34), Laden für Zeitungen und Bücher in der Kuppelhalle** — schließt um fünf Uhr auf, eine Stunde vor dem ersten Zug, „weil die Zeitungen sonst ohne mich anfangen“. Hält Zeitungen von außerhalb des Tals für die Gäste aus dem RE und legt jedem Stammkunden seine schon zurecht, bevor er fragt.
+**Marit Berg (34), Laden für Zeitungen und Bücher in der Kuppelhalle** — schließt zum ersten Zug um fünf Uhr auf, „weil die Zeitungen sonst ohne mich anfangen“. Hält Zeitungen von außerhalb des Tals für die Gäste aus dem RE und legt jedem Stammkunden seine schon zurecht, bevor er fragt.
 
 **Cameron Ferguson (49), Bahnhofsrestaurant** — kocht unter der Kassettendecke für Reisende und für das halbe Viertel, das mittags kommt. Kennt den Fahrplan auswendig und serviert so, dass jeder seinen Zug bekommt; wer trotzdem zu spät ist, bekommt einen Nachtisch auf Kosten des Hauses.
 
@@ -774,7 +774,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Caryl Patterson (57), Käsermeisterin der Molkerei der Höfe** — leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
-**Loïc Buchanan (52), Fahrer des Milchsammelwagens** — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
+**Loïc Buchanan (52), Fahrer des Milchsammelwagens** — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Holt am MacPherson-Hof die Milch, die der Hof nicht selbst verkäst, hupt dort an der Einfahrt zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
 
 **Yumi Vachon (42), Getränkehandel Vachon** — beliefert die Wirtshäuser mit dem Bier der Klosterbrauerei und dem Wasser aus der Quelle. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 

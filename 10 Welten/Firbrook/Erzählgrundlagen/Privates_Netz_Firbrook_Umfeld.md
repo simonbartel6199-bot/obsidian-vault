@@ -74,8 +74,9 @@
 | Esme ↔ Firbrook HK, zweite Mannschaft | Rückraum rechts, Linkshänderin, mit der 87; Training montags und donnerstags |
 | Esme ↔ Freie evangelische Gemeinde | Kindergottesdienst mit Maïka, Dessert für den langen Tisch am letzten Sonntag im Monat |
 | **Am Weg** | |
-| Esme ↔ Katell Beaton (54) | Goldschmiede in der Zunftgasse; schließt morgens auf, wenn Esme vorbeigeht, und prüft mit einem Blick, ob die Ohrringe zum Outfit passen |
-| Esme ↔ Rania LeBlanc (28) | Café La Brioche unter ihrer Wohnung; stellt morgens die Stühle hinaus und ruft ihr nach, dass ihr Outfit für das Wetter zu kalt ist |
+| Esme ↔ Katell Beaton (54) | Goldschmiede in der Zunftgasse; schließt morgens die Werkstatt auf, um vor Ladenbeginn zu arbeiten, wenn Esme vorbeigeht, und prüft mit einem Blick, ob die Ohrringe zum Outfit passen |
+| Esme ↔ Harriet Moorhouse (34) | Café am Park, zwei Häuser neben Blumen Pendleton; auf dem Weg in den Laden holt sie sich dort einen Scone |
+| Esme ↔ Rania LeBlanc (28) | Café La Brioche unter ihrer Wohnung; wischt morgens drinnen die Tische ab, wenn Esme vorbeigeht, und ruft ihr nach, dass ihr Outfit für das Wetter zu kalt ist |
 
 ## 4 · Justine Charbonneau
 
@@ -161,7 +162,7 @@
 | Rhiannon → Iolo Asselin | Schäfer und Hundeführer; bei ihm hat der Hof die Hütehunde gekauft, Rhiannon hat bei ihm gelernt, mit ihnen zu arbeiten |
 | **Am Weg** | |
 | Rhiannon ↔ Misty Toe (29) | Floristin auf dem Wochenmarkt; hält ihr den Platz frei, wenn der Wagen spät kommt, und bekommt dafür jedes Mal ein Stück Käse |
-| Rhiannon ↔ Loïc Buchanan (52) | Fahrer des Milchsammelwagens; hupt an der Hofeinfahrt zweimal, und Bran rennt ihm bis zur Straße entgegen |
+| Rhiannon ↔ Loïc Buchanan (52) | Fahrer des Milchsammelwagens; holt die Milch, die der Hof nicht selbst verkäst, hupt an der Hofeinfahrt zweimal, und Bran rennt ihm bis zur Straße entgegen |
 
 ## 8 · Cilian MacPherson
 
@@ -197,4 +198,4 @@ Personen aus dem Umfeld, die mehrere der sieben berühren (ausgeführt im [[Priv
 | Frédérique MacRae (25) | Esme, Rhiannon |
 | Mira Babineau (21) | Justine, Simon (am Kaffeewagen) |
 | Ariane Dufour (23) | Rhiannon, Cilian |
-| Harriet Moorhouse (34) | Justine (Lehrmeisterin), Simon (am Weg) |
+| Harriet Moorhouse (34) | Justine (Lehrmeisterin), Simon (am Weg), Esme (am Weg) |
