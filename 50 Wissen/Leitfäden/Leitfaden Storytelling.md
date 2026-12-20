@@ -354,6 +354,13 @@ Was anderswo passiert, hört sie über Funk.
 **Eher gerafft als in Echtzeit. Ein Einsatzkapitel gehört dem Einsatz** — wer nicht vor
 Ort ist, erscheint höchstens passiv.
 
+**Geredet wird viel, im Kommandoton fast nie.** Man rätselt, was los ist und wie es
+passiert ist, macht Witze und Bemerkungen. Bei bekannter Lage wird schon im Fahrzeug
+gesagt, wer was macht. Der Befehlsinhalt wird immer vollständig gesagt — Einheit,
+Auftrag, Mittel, Ziel, Weg —, aber in Alltagssprache. Rufe, die etwas auslösen
+(„Erstes C-Rohr Wasser marsch!“, „Gefahr – alle sofort zurück!“), fallen genau im
+Wortlaut.
+
 ### Funkverkehr
 
 *Kurzfassung — ausführlich im Fachleitfaden der Welt.*
@@ -506,6 +513,7 @@ Chat verloren.
 
 **Einsätze**
 - [ ] Aus Sicht der beteiligten Hauptfigur?
+- [ ] Befehlsinhalt vollständig ohne Kommandoton, auslösende Rufe im Wortlaut?
 - [ ] Funk voll ausgeschrieben, Ton nach Empfänger, die drei festen Punkte?
 
 **Danach**
