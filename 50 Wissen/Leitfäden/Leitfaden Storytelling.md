@@ -268,6 +268,9 @@ fortgeschrieben wird, kann deshalb nicht in einem hochgeladenen Dokument stehen.
 
 ## B6 · Fortsetzung
 
+**Je Antwort genau ein Abschnitt.** Hat ein Kapitel mehrere Stränge oder nennt die
+Vorgabe mehrere Szenen, kommt der nächste Abschnitt erst mit der nächsten Eingabe.
+
 **Nach einem Kapitel wird nicht gefragt, wie es weitergehen soll.** Das Nachfragen selbst
 unterbricht den Erzählfluss.
 
@@ -509,6 +512,7 @@ Chat verloren.
 - [ ] Vertraute Orte inventarisiert statt Abweichung gezeigt?
 - [ ] Nichts zugespitzt, was nicht bestellt war?
 - [ ] Rund 400 bis 550 Wörter je Strang (300 bis 600), jeder Strang mit Uhrzeit-Vermerk?
+- [ ] Nur ein Abschnitt in dieser Antwort?
 - [ ] Offenes Ende, kein Cliffhanger?
 
 **Einsätze**
