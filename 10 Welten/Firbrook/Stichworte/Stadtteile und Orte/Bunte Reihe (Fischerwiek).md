@@ -38,7 +38,7 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Viertelband_West#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#6 · Verkehr im Viertel]]
-  - … und 9 weitere Abschnitte
+  - … und 10 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Fischerwiek]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

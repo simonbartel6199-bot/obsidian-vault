@@ -110,7 +110,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Viertelband_Altstadt#Von wo man alles überblickt]]
   - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
   - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
-  - … und 6 weitere Abschnitte
+  - … und 7 weitere Abschnitte
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#1 · Überblick]]
   - [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]

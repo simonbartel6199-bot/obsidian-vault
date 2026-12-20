@@ -57,7 +57,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Viertelband_West#An der Sveinssonstraße]]
   - [[Viertelband_West#Adressen]]
   - [[Viertelband_West#Wer hier arbeitet]]
-  - … und 4 weitere Abschnitte
+  - … und 5 weitere Abschnitte
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
   - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]

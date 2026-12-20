@@ -23,7 +23,7 @@ Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden h
 - Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.
 - Die Pipe Band spielt zur Eröffnung, zum Sonnenfeuer und zum Winterturnier, das Kurorchester zum Ball im Kurhotel.
 - Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
-- Schon in den ersten Wintertagen kommt die Stadt zum Winterturnier auf die Wiesen am Burghügel, gestiftet 1290 und seit 1925 wieder jedes Jahr.
+- Beim ersten Schnee fahren sie Schlitten auf den Wiesen am Burghügel, bevor das [[Winterturnier der Ritter|Winterturnier]] sie braucht.
 
 ## Verbunden mit
 - [[Der Landfrieden (1290)]] · [[Burg (Unterstadt)]] · [[Neelville]] · [[Unterstadt]] · [[Sonnenfeuer]]
@@ -58,4 +58,5 @@ Zum Winterturnier stehen die Pferde der Ritter in den Boxen; auf dem Dachboden h
   - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
 - [[Viertelband_Nord]]
   - [[Viertelband_Nord#Die Treffpunkte]]
+  - [[Viertelband_Nord#Die Jugend]]
   - [[Viertelband_Nord#Im Advent]]

@@ -43,6 +43,7 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
   - [[Viertelband_Gartenfeld#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]
+  - [[Viertelband_Gartenfeld#Die Jugend]]
   - [[Viertelband_Gartenfeld#Zur Fischerwiek: die Schule]]
   - [[Viertelband_Gartenfeld#Zu Kirchacker: die Feuerwehr und die Rennstrecke]]
 - [[Viertelband_West]]

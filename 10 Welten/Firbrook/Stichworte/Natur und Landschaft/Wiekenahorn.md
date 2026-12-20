@@ -31,6 +31,7 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#6 · Verkehr im Viertel]]
   - [[Viertelband_West#Die Treffpunkte]]
+  - [[Viertelband_West#Die Jugend]]
   - [[Viertelband_West#Nach Westen: das Außengebiet und die Firwater]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]

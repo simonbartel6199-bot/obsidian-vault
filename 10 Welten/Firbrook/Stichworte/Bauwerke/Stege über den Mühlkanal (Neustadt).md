@@ -41,3 +41,4 @@ Baujahre 1612 (Steg West), um 1720 (Ost, nördlicher), 1876 (Ost, mittlerer), 19
   - [[Viertelband_Altstadt#Der gedeckte Steg]]
   - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
   - [[Viertelband_Altstadt#Die Treffpunkte]]
+  - [[Viertelband_Altstadt#Die Jugend]]

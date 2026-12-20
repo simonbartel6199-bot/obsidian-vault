@@ -38,7 +38,7 @@ Am Ostrand Stadion und Festwiese mit dem Monument der Totenmatten.
   - [[Viertelband_Ost#Die Zeichen der Geschichte]]
   - [[Viertelband_Ost#Von wo man alles überblickt]]
   - [[Viertelband_Ost#5 · Grün und Freiflächen]]
-  - … und 8 weitere Abschnitte
+  - … und 9 weitere Abschnitte
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Gassen]]
 - [[Buch_der_Menschen_Firbrook]]

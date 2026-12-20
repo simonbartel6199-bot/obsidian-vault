@@ -23,5 +23,7 @@ die Uferstraßen beiderseits des Mühlkanals im Kanalviertel, westlich und östl
 - [[Gartenfeld]] · [[Fürst Idris]]
 
 ## Fundstellen
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Die Jugend]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]

@@ -34,7 +34,7 @@ vom Fuß des Hügels in einem weiten Bogen durch das Torhaus bis zum Zwingertor
   - [[Viertelband_Nord#Die Zeichen der Geschichte]]
   - [[Viertelband_Nord#Von wo man alles überblickt]]
   - [[Viertelband_Nord#5 · Grün und Freiflächen]]
-  - … und 9 weitere Abschnitte
+  - … und 10 weitere Abschnitte
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#2 · Grundriss und Maße]]
   - [[Bauwerksbuch_Burg#3.1 · Burggarten, Halsgraben und Torhaus]]

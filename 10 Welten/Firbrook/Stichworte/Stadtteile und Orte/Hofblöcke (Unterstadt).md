@@ -18,6 +18,7 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - Rund 2.070 freistehende Steinhäuser mit rund 1.690 Scheunen auf 4,0 km², dazu 44 Ein- und Zweifamilienhäuser an der Ategnatastraße; dazwischen Wiesen, Wäldchen, Weiden, Schafweiden und Streuobst, in den Hofblöcken nur wenige Gehöfte weit auseinander.
 - hinter den Häusern der Hofblöcke
 - hinter den Häusern der Hofblöcke, Apfel, Birne, Zwetschge
+- Auf den Bänken an der beleuchteten Einlasszone im [[Arenapark (Unterstadt)|Arenapark]] und auf der Trockenmauer an der Schafweide hinter den Hofblöcken.
 
 ## Verbunden mit
 - [[Unterstadt]] · [[Ategnatastraße]]
@@ -28,6 +29,7 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
   - [[Viertelband_Nord#Die Bebauung]]
   - [[Viertelband_Nord#5 · Grün und Freiflächen]]
   - [[Viertelband_Nord#Wer hier arbeitet]]
+  - [[Viertelband_Nord#Die Jugend]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
 - [[Gebaeudefuehrer]]

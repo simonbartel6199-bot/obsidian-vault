@@ -48,6 +48,7 @@ Hochschule für Theologie der Abtei St. Johannes in Klosterbrunn.
   - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Nordwest#Wer hier arbeitet]]
   - [[Viertelband_Nordwest#11 · Wer hier wohnt]]
+  - [[Viertelband_Nordwest#Die Jugend]]
   - [[Viertelband_Nordwest#13 · Menschen]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#4 · Bauwerke]]

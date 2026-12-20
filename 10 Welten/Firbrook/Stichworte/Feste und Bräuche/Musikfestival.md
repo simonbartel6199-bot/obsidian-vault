@@ -18,7 +18,7 @@ Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 - Ende Juli spielt zum ersten Mal das Musikfestival auf dem Besucherplatz und im Innenfeld, zwischen den Sommerrennen.
 - Samstag im Juni), das Wochenende des Musikfestivals (letzter Freitag im Juli bis Sonntag), das Wochenende des Almabtriebs in Glenhaven (2.
 - Letzter Freitag im Juli bis Sonntag — Musikfestival · Rennstrecke, Besucherplatz und Innenfeld · Glenhaven Ring GmbH · *formelbasiert* · für alle mit Karte
-- Dichter fahren sie auch zu den Heimspielen im Stadion, zu den Läufen der großen Serien und zum Musikfestival am Ring.
+- Dichter fahren sie auch zu den Heimspielen im Stadion und in der Arena, zu den Läufen der großen Serien und zum Musikfestival am Ring.
 
 ## Fundstellen
 - [[Terminregister]]

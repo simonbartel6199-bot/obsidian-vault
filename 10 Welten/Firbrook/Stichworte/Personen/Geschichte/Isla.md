@@ -27,7 +27,7 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - *Was das bedeutet:* Die Hochschule ist im Stil des Klosters gebaut, aber jünger; das Standbild in der Torhalle erinnert an Isla.
 - 1763 · Die Klosterschule: Abt Adrien gründet sie; Isla unterrichtet dort und öffnet sie den Mädchen.
 - Die Hochschule trägt den Namen der Isla, die 1763 an der Klosterschule unterrichtete und sie den Mädchen öffnete.
-- … weitere 14 Stellen in den Fundstellen
+- … weitere 15 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Bergwacht]] · [[Seren Ó Riain]] · [[Roderick Lamont]] · [[René Gaillard]] · [[Martha Dunne]] · [[Gregor Urquhart]] · [[Colin Sweeney]] · [[Bridget Maxwell]] · [[Abt Aodh]] · [[Agnes McQueen]] · [[Abt Adrien]] · [[Isla-Hochschule]]
@@ -46,3 +46,4 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - [[Viertelband_Nordwest#1763 · Die Klosterschule]]
 - [[Viertelband_Nordwest#Die Straßen]]
 - [[Viertelband_Nordwest#Die Treffpunkte]]
+- [[Viertelband_Nordwest#Die Jugend]]

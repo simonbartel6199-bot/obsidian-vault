@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, straße, entwurf]
   - [[Viertelband_Altstadt#Am Speicherufer]]
   - [[Viertelband_Altstadt#Adressen]]
   - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
-  - … und 2 weitere Abschnitte
+  - … und 3 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
 - [[Kurzprofile_Freundeskreis_Simon_Esme]]

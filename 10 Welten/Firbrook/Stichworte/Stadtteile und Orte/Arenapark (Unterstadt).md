@@ -38,7 +38,8 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
   - [[Viertelband_Nord#6 · Verkehr im Viertel]]
   - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Nord#Wer hier arbeitet]]
-  - [[Viertelband_Nord#13 · Menschen]]
+  - [[Viertelband_Nord#Die Jugend]]
+  - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]
 - [[Gebaeudefuehrer]]

@@ -31,8 +31,9 @@ der Weg hinaus zu den Ziegenweiden am Stadtrand
   - [[Viertelband_Ost#Draußen]]
   - [[Viertelband_Ost#Was vom früheren Gewerbe bleibt]]
   - [[Viertelband_Ost#Die Treffpunkte]]
+  - [[Viertelband_Ost#Die Jugend]]
   - [[Viertelband_Ost#Am Wochenende]]
-  - [[Viertelband_Ost#Nach Osten: das Außengebiet]]
+  - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
 - [[Oertliches_Netz_Kirchacker]]

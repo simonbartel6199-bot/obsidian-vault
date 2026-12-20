@@ -45,8 +45,8 @@ Grenze zu Kirchacker, vom Osttor hinaus nach Glenhaven, mit der Linie 2
   - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Ost#8 · Gefahrenabwehr]]
   - [[Viertelband_Ost#Adressen]]
-  - [[Viertelband_Ost#Am Wochenende]]
-  - … und 2 weitere Abschnitte
+  - [[Viertelband_Ost#Die Jugend]]
+  - … und 3 weitere Abschnitte
 - [[Haltestellenregister]]
   - [[Haltestellenregister#2 · Passbusse]]
 - [[Organisationsband_Stadtwerke]]

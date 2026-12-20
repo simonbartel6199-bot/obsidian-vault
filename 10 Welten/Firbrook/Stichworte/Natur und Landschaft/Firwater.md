@@ -171,7 +171,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Viertelband_West#Von wo man alles überblickt]]
   - [[Viertelband_West#5 · Grün und Freiflächen]]
   - [[Viertelband_West#8 · Gefahrenabwehr]]
-  - … und 4 weitere Abschnitte
+  - … und 5 weitere Abschnitte
 - [[Vollprofil_Cilian_MacPherson]]
   - [[Vollprofil_Cilian_MacPherson#I · Steckbrief]]
   - [[Vollprofil_Cilian_MacPherson#V · Herkunft und Familie]]
