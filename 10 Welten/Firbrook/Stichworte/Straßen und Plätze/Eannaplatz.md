@@ -68,6 +68,8 @@ der Platz vor der Feldkirche
   - [[Personenband_Feuerwehr#Weitere im harten Kern]]
 - [[Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Der Geschmack der Stadt]]
 - [[Terminkalender]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]
 - [[Themenband_Gesundheitsversorgung]]

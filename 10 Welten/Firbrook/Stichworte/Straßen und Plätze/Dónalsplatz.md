@@ -47,6 +47,8 @@ der Platz vor der Kirche
   - [[Haltestellenregister#Linie 3 · Aubry-Ring]]
 - [[Oertliches_Netz_Unterstadt]]
   - [[Oertliches_Netz_Unterstadt#Die Sieben]]
+- [[Stadtbuch]]
+  - [[Stadtbuch#Der Geschmack der Stadt]]
 - [[Terminkalender]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]
   - [[Terminkalender#April]]

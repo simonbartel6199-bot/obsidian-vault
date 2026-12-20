@@ -67,6 +67,7 @@ Am dritten Samstag im September 1991, beim Almabtrieb der Nord- und Westalmen na
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
 - [[Stadtbuch]]
+  - [[Stadtbuch#Der Geschmack der Stadt]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]
 - [[Terminkalender]]
   - [[Terminkalender#September]]

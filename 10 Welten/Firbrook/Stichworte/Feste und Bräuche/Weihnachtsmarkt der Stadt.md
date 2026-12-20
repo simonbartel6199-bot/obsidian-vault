@@ -133,6 +133,7 @@ Sanitätsdienst auf dem Weihnachtsmarkt
 - [[Stadtbuch]]
   - [[Stadtbuch#1862 bis 1910 · Kurort, Bahn und Gründerzeit]]
   - [[Stadtbuch#Im Jahreslauf]]
+  - [[Stadtbuch#Der Geschmack der Stadt]]
   - [[Stadtbuch#Wer mit wem nicht redet]]
   - [[Stadtbuch#Die Fraktionen]]
 - [[Terminkalender]]
