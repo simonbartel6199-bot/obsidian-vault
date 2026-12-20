@@ -137,6 +137,9 @@
 | Tristan ↔ Eileen Cloutier | Küsterin der Blockkirche |
 | Tristan ↔ Brett Rowe | hängt im Advent auch an Tristans Veranda die Lichterketten auf |
 | die Älteren im Dorf → Tristan | rufen ihn, wenn der Fernseher nicht geht |
+| **Am Weg** *(Entwurf)* | |
+| Tristan ↔ Mylène Paradis (46) | Ranch am Biberweiher; ruft ihm vom Zaun zu, er solle den Hund an der Leine lassen, obwohl Nuka immer an der Leine ist |
+| Tristan ↔ Quentin Simard (36) | geht mit seinem Hund Brot am Biberweiher; Brot und Nuka sind dicke Freunde, die beiden Männer kennen nur die Namen der Hunde |
 
 ## 7 · Rhiannon MacPherson
 

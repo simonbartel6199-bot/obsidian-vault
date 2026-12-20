@@ -91,6 +91,8 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium** — fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport).
 
+**Quentin Simard (36), Schichtarbeiter im Heizkraftwerk** *(Entwurf)* — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.
+
 
 ### Höfe
 
@@ -132,7 +134,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Siebzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch, Justine Charbonneau und Tristan Gallant (beide Vollprofil), dreizehn in den Hintergassen, vierzehn an den Höfen: 44, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 24 Frauen und 20 Männer. Alter von 8 bis 91, Median 42. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4); Justine Charbonneau ist Tochter von Odile und Didier Charbonneau (Buch der Menschen Firbrook).
+**Verteilung Glenhaven.** Siebzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch, Justine Charbonneau und Tristan Gallant (beide Vollprofil), vierzehn in den Hintergassen, vierzehn an den Höfen: 45, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 24 Frauen und 21 Männer. Alter von 8 bis 91, Median 42. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4); Justine Charbonneau ist Tochter von Odile und Didier Charbonneau (Buch der Menschen Firbrook).
 
 ## Neelville
 
