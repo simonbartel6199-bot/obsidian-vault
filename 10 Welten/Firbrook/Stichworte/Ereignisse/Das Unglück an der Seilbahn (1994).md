@@ -27,6 +27,8 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Das Unglück an der Seilbahn (1994)]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Lager 9]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]

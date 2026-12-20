@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminkalender", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien"]
+quelle: ["Buch_der_kleinen_Vereine", "Terminkalender", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Kurkonzert
@@ -26,6 +26,8 @@ Mai bis September, sonntags — Kurkonzert im Musikpavillon · Kurpark (ST-58) �
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Sommer]]
+- [[Buch_der_kleinen_Vereine]]
+  - [[Buch_der_kleinen_Vereine#Lager 9]]
 - [[Terminkalender]]
   - [[Terminkalender#Mai]]
 - [[Themenband_Gesundheitsversorgung]]

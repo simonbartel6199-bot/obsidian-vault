@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1571,
+ "naechste": 1572,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15726,6 +15726,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "wohnt im Winter im Kloster, im Sommer an der Firwater"
+  },
+  {
+   "id": "FB-P-01571",
+   "seit": "2026-12-20",
+   "name": "Karis Henderson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Karis Henderson.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vorsitz"
   }
  ],
  "weltjahr": 2026,
