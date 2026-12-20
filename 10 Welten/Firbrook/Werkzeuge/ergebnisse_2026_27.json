@@ -1,6 +1,6 @@
 {
  "saison": "2026/27",
- "bis": "2026-12-19T23:59",
+ "bis": "2026-12-21T06:30",
  "ligen": {
   "nfl": [
    {
@@ -1881,7 +1881,10 @@
     "tag": "So",
     "zeit": "13:30",
     "heim": "Racing Saint-Aldric",
-    "gast": "Port Lismore United"
+    "gast": "Port Lismore United",
+    "x": 0,
+    "y": 0,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -1889,7 +1892,10 @@
     "tag": "So",
     "zeit": "15:30",
     "heim": "IF Skarvik",
-    "gast": "Bergfelder SC"
+    "gast": "Bergfelder SC",
+    "x": 3,
+    "y": 1,
+    "note": ""
    },
    {
     "spieltag": 19,
@@ -4436,7 +4442,40 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "Firbrook Athletic",
-    "gast": "Sporting Lamarelle"
+    "gast": "Sporting Lamarelle",
+    "x": 5,
+    "y": 0,
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       15,
+       "h",
+       "Ama Owusu"
+      ],
+      [
+       34,
+       "h",
+       "Saoirse Keane"
+      ],
+      [
+       42,
+       "h",
+       "Yui Tanaka"
+      ],
+      [
+       58,
+       "h",
+       "Lowri Daly"
+      ],
+      [
+       78,
+       "h",
+       "Fiadh Nolan"
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 18,
@@ -4444,7 +4483,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "VV Oosterveld",
-    "gast": "AS Belmaris"
+    "gast": "AS Belmaris",
+    "x": 1,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -4452,7 +4494,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "Corrbridge City",
-    "gast": "Ravnsholm BK"
+    "gast": "Ravnsholm BK",
+    "x": 4,
+    "y": 0,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -4460,7 +4505,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "Kilbrannan Rovers",
-    "gast": "Dunmorie Albion"
+    "gast": "Dunmorie Albion",
+    "x": 4,
+    "y": 1,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -4468,7 +4516,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "Lochgarry Harriers",
-    "gast": "Kilmara Shamrocks"
+    "gast": "Kilmara Shamrocks",
+    "x": 1,
+    "y": 0,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -4476,7 +4527,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "Ellingford Corinthians",
-    "gast": "Ardnish Saints"
+    "gast": "Ardnish Saints",
+    "x": 0,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -4484,7 +4538,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "Eintracht Brühlstedt",
-    "gast": "SC Westerdiek"
+    "gast": "SC Westerdiek",
+    "x": 1,
+    "y": 3,
+    "note": ""
    },
    {
     "spieltag": 18,
@@ -4492,7 +4549,10 @@
     "tag": "So",
     "zeit": "14:00",
     "heim": "US Val-Brémont",
-    "gast": "TSV Kaltenbrunn"
+    "gast": "TSV Kaltenbrunn",
+    "x": 1,
+    "y": 5,
+    "note": ""
    },
    {
     "spieltag": 19,
@@ -10936,7 +10996,10 @@
     "tag": "So",
     "zeit": "15:00",
     "heim": "Kilbrannan Handball Club",
-    "gast": "US Saint-Aldric"
+    "gast": "US Saint-Aldric",
+    "x": 32,
+    "y": 25,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -10944,7 +11007,10 @@
     "tag": "So",
     "zeit": "15:00",
     "heim": "Tarnmouth Handball",
-    "gast": "Halbrook Harriers"
+    "gast": "Halbrook Harriers",
+    "x": 28,
+    "y": 34,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -10952,7 +11018,10 @@
     "tag": "So",
     "zeit": "17:00",
     "heim": "TV Bergfeld 1885",
-    "gast": "IK Skarvik"
+    "gast": "IK Skarvik",
+    "x": 24,
+    "y": 30,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -17665,7 +17734,10 @@
     "tag": "So",
     "zeit": "15:00",
     "heim": "Val d'Orsenne Handball",
-    "gast": "Ravnsholm HK"
+    "gast": "Ravnsholm HK",
+    "x": 24,
+    "y": 35,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -17673,7 +17745,10 @@
     "tag": "So",
     "zeit": "15:00",
     "heim": "Port Lismore Mariners",
-    "gast": "HSG Hohenstein"
+    "gast": "HSG Hohenstein",
+    "x": 27,
+    "y": 32,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -17681,7 +17756,10 @@
     "tag": "So",
     "zeit": "17:00",
     "heim": "Kilbrannan Handball Club",
-    "gast": "HC Westerdiek"
+    "gast": "HC Westerdiek",
+    "x": 20,
+    "y": 27,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -17689,7 +17767,10 @@
     "tag": "So",
     "zeit": "17:00",
     "heim": "Tarnmouth Handball",
-    "gast": "TV Bergfeld 1885"
+    "gast": "TV Bergfeld 1885",
+    "x": 22,
+    "y": 32,
+    "note": ""
    },
    {
     "spieltag": 15,
@@ -22633,7 +22714,10 @@
     "heim": "EC Hohenstein",
     "gast": "Corrbridge Blades",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 3,
+    "y": 2,
+    "note": "n. P."
    },
    {
     "spieltag": 33,
@@ -22641,7 +22725,10 @@
     "heim": "Kilbrannan Stags",
     "gast": "Altenhafen Seewölfe",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 2,
+    "y": 1,
+    "note": "n. P."
    },
    {
     "spieltag": 33,
@@ -22649,7 +22736,10 @@
     "heim": "Port Lismore Pirates",
     "gast": "Stonehaven Kings",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 5,
+    "y": 4,
+    "note": ""
    },
    {
     "spieltag": 33,
@@ -22657,7 +22747,10 @@
     "heim": "Saint-Aldric Voltigeurs",
     "gast": "Glenrowan Highlanders",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 4,
+    "y": 2,
+    "note": ""
    },
    {
     "spieltag": 33,
@@ -22665,7 +22758,10 @@
     "heim": "Halbrook Hawks",
     "gast": "HC Val d'Orsenne",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 3,
+    "y": 2,
+    "note": "n. P."
    },
    {
     "spieltag": 33,
@@ -22673,7 +22769,40 @@
     "heim": "Fort Bellamy Voyageurs",
     "gast": "Candlewick HC",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 5,
+    "y": 0,
+    "note": "",
+    "verlauf": {
+     "tore": [
+      [
+       7,
+       "h",
+       null
+      ],
+      [
+       10,
+       "h",
+       null
+      ],
+      [
+       38,
+       "h",
+       null
+      ],
+      [
+       48,
+       "h",
+       null
+      ],
+      [
+       53,
+       "h",
+       null
+      ]
+     ],
+     "fest": []
+    }
    },
    {
     "spieltag": 33,
@@ -22681,7 +22810,10 @@
     "heim": "Tarnmouth Tide",
     "gast": "EHC Kaltenbrunn",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 1,
+    "y": 4,
+    "note": ""
    },
    {
     "spieltag": 33,
@@ -22689,7 +22821,10 @@
     "heim": "ERC Bergfeld",
     "gast": "Skarvik Frost",
     "zeit": "16:00",
-    "tag": "So"
+    "tag": "So",
+    "x": 2,
+    "y": 4,
+    "note": ""
    },
    {
     "spieltag": 34,
