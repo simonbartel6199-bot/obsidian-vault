@@ -173,6 +173,14 @@
 - Erzählt aus Sicht der beteiligten Figur; was anderswo passiert, hört sie über Funk.
 - Eher gerafft als Echtzeit. Ein Einsatzkapitel gehört dem Einsatz; wer nicht vor Ort ist, höchstens mittelbar.
 
+### Sprechen im Einsatz
+
+- Kommandosprache kommt fast nicht vor. Gesprochen wird wie unter Leuten, die das zusammen schon oft gemacht haben: kurz, normal, oft gar nicht.
+- Bei bekannter Lage ist im Fahrzeug schon verteilt, wer was macht, formlos und mit Namen: „Simon, Iker, Schnellangriff auf den Mülleimer. Ilan, Wärmebild.“ An der Einsatzstelle wird dann gearbeitet, nicht befohlen.
+- Kein vollständiger Befehl nach Schema (Einheit – Auftrag – Mittel – Ziel – Weg – „Vor!“) und kein Wiederholen ab „Einheit“ als Normalfall. Ein Befehl fällt vor Ort nur, wenn sich die Lage erst dort zeigt oder ändert, und auch dann in Alltagssprache.
+- Feste Rufe nur, wo sie wirklich fallen und etwas auslösen: „Wasser marsch“ zum Maschinisten, „Gefahr – alle sofort zurück!“. Meldungen knapp: „Feuer aus.“ „Alles kalt.“
+- Erzählt wird das Tun, nicht der Ablauf: Wer weiß, was zu tun ist, tut es (3).
+
 ### Funkverkehr
 
 - Voll ausgeschrieben, im Ton der Beziehung. Rufnamen, Ablauf, Funkdisziplin: [[Fachleitfaden_Feuerwehr_Firbrook#7 · Kommunikation und Funkdisziplin|Fachleitfaden Feuerwehr, Kapitel 7]]; Darstellung: [[Dialogregeln_Firbrook#9 · Darstellung im Text|Dialogregeln, Kapitel 9]].
@@ -291,6 +299,7 @@
 ### Einsätze
 
 - [ ] Rahmen und Detailgrad aus der Vorgabe, Sicht der beteiligten Figur? (13)
+- [ ] Kaum Kommandosprache, Aufgaben bei bekannter Lage schon im Fahrzeug verteilt, vor Ort Tun statt Befehle? (13)
 - [ ] Funk voll ausgeschrieben, Ton nach Beziehung, die drei festen Punkte da? (13)
 
 ### Danach
