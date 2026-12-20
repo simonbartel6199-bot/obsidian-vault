@@ -36,10 +36,10 @@ def ohne_rede(z):
 
 def main(pfad):
     roh = open(pfad, encoding="utf-8").read()
-    m = re.search(r"^## Text\s*$", roh, re.M)
-    start = roh[:m.end()].count("\n") + 1 if m else 0
-    zeilen = (roh[m.end():] if m else roh).split("\n")
-    nr = lambda i: i + start + 1
+    m = re.search(r"^## Text[ \t]*$", roh, re.M)
+    start = roh[:m.start()].count("\n") + 1 if m else 1   # Zeile von „## Text“ (1-basiert)
+    zeilen = (roh[m.end():] if m else roh).split("\n")    # zeilen[0] = Rest dieser Zeile
+    nr = lambda i: i + start
     # Kopf
     ki = next((i for i, z in enumerate(zeilen) if z.strip()), None)
     if ki is None: melde("F", 0, "kein Text"); return
@@ -103,7 +103,7 @@ def main(pfad):
             if z.startswith(">") or z.startswith("*") and z.strip().endswith("*"): continue
             p = PRAET.findall(ohne_rede(z))
             if len(p) >= 2: melde("H", nr(i), f"Strang {n}: Präteritum außerhalb wörtlicher Rede ({', '.join(sorted(set(p)))}) – Rückblende?")
-            if re.search(r"\b(schreibt|tippt|schickt)\b[^„]*„[^“]{1,80}“", z) and not z.startswith(">"):
+            if re.search(r"\b(schreibt|tippt|schickt)\b(?! nichts)[^„.]{0,40}„[^“]{1,80}“", z) and not z.startswith(">"):
                 melde("H", nr(i), f"Strang {n}: Nachricht im Fließtext? Nachrichten stehen als Block (Dialogregeln 9)")
     # Nachrichtenblöcke
     prot = {}
