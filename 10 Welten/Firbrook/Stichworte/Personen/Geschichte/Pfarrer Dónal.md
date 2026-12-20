@@ -27,7 +27,7 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - Dónal der Unterstadt · *fest* · für alle
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt (Buch der kleinen Vereine)
 - Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht.
-- … weitere 7 Stellen in den Fundstellen
+- … weitere 8 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Unterstadt]] · [[Nerys Bowen]]

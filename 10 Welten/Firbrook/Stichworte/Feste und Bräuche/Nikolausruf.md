@@ -21,9 +21,9 @@ Zur vollen Stunde den Nikolausruf, die eigene kurze Melodie der Kathedrale aus a
 - Zur vollen Stunde, um 12 Uhr ein Lied nach dem Kirchenjahr — Glockenspiel mit dem Nikolausruf · Kathedrale, Mittelturm · Kathedrale · *fest* · für die ganze Neustadt hörbar
 - Im Advent jeden Abend, 18 Uhr, etwa 15 Minuten — Glockenspiel mit Weihnachtsliedern, zum Schluss das Lied der Säumer · Kathedrale · Kathedrale · *beweglich* · für die ganze Neustadt hörbar
 - Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, und die Leute bleiben auf dem Weihnachtsmarkt stehen, bis das Lied der Säumer verklungen ist.
+- Dann spielt die Pipe Band das Lied der Säumer, und wer es kann, singt mit.
 - Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, zum Schluss das Lied der Säumer, und die Leute bleiben auf dem Markt stehen, bis es verklungen ist.
 - Die 49 Glocken spielen im Advent jeden Abend um 18 Uhr rund 15 Minuten alte Weihnachtslieder, zum Schluss immer das Lied der Säumer; am Nikolaustag „Lasst uns froh und munter sein“, in der Heiligen Nacht nach dem Geläut „Stille Nacht“ und „O du fröhliche“.
-- Eine Viertelstunde lang klingen die alten Lieder über den Platz, „Macht hoch die Tür“, „Es ist ein Ros entsprungen“, „Kommet, ihr Hirten“, und zum Schluss das Lied der Säumer.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Neustadt]] · [[Hauptplatz]] · [[Nikolaustag]]

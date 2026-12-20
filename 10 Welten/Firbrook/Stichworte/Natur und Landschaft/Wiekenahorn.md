@@ -19,7 +19,7 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
 - Die Leute der Wiek nennen ihn den Wiekenahorn und gehen sonntags zu ihm hinaus.
 - Hinter dem Ulfsring beginnen die Felder des Außengebiets West; der Bootsweg führt durch sie zum Wiekenahorn an der Firwater (Sammelliste Nr. 53).
 - Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Rhiannonring in den Wallgarten.
-- Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
+- Im Sommer feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; der Norden-Verein Wiek singt die Lieder aus dem Norden, und alle summen mit; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
 - Sonntags radelt man den Bootsweg hinaus zum Wiekenahorn.
 
 ## Verbunden mit
