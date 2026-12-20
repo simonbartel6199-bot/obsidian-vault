@@ -77,7 +77,7 @@ Um 0:41 Uhr rollt der Volvo auf den Parkplatz der Hauptwache, und Simon stellt i
 
 Der Gehweg zur Hoftür ist geräumt und gestreut. Simon läuft ihn schnell, hält den Transponder an den Leser und nimmt im Treppenhaus zwei Stufen auf einmal. In der Umkleide hängt sein Einsatzzeug am Platz, die Stiefel stehen darunter. Die Bikerjacke kommt an den Haken, die Überhose über die Jeans, dann die Jacke, den Helm nimmt er in die Hand. Zwei Minuten später steht er in der Halle.
 
-An der Wand zeigt das Alarmdisplay in Rot, was der Melder schon gesagt hat: *B 1 · Mülltonne · Eannaplatz.* Dahinter stehen zwei Fahrzeuge. Der Platz des HLF daneben ist leer, auf dem Boden ein feuchter Streifen, wo der Schnee von den Reifen geschmolzen ist. Am TLF 20/40 brennt das Innenlicht, die Fahrertür steht offen, und Linus sitzt schon am Lenkrad, die Brille leicht beschlagen. Iker lehnt an der hinteren Tür und kaut an einem Stück Lebkuchen.
+An der Wand zeigt das Alarmdisplay in Rot, was der Melder schon gesagt hat: *B 1 · Mülltonne · Eannaplatz.* Dahinter stehen zwei Fahrzeuge. Der Platz des HLF daneben ist leer, auf dem Boden ein feuchter Streifen, wo der Schnee von den Reifen geschmolzen ist. Am TLF 20/40 brennt das Innenlicht, die Fahrertür steht offen, und Linus sitzt schon am Lenkrad, die Brille leicht beschlagen. Iker lehnt an der Kabine und kaut an einem Stück Lebkuchen.
 
 „Da bist du“, sagt Linus. „Wir wussten nicht, wer vorne sitzt, wenn du nicht kommst.“
 
@@ -85,7 +85,7 @@ An der Wand zeigt das Alarmdisplay in Rot, was der Melder schon gesagt hat: *B 1
 
 „Noch nicht. Wir haben auf dich gewartet.“
 
-„Dann gleich.“ Er sieht zu Iker hinüber, der noch kaut. „Eine Mülltonne am Eannaplatz, das HLF ist schon vorweg. Linus, du fährst. Iker, hinten, und vorher runterschlucken.“
+„Dann gleich.“ Er sieht zu Iker hinüber, der noch kaut. „Eine Mülltonne am Eannaplatz, das HLF ist schon vorweg. Linus, du fährst. Iker, einsteigen, und vorher runterschlucken.“
 
 „Zu spät“, sagt Iker, den Mund noch halb voll, und steigt ein.
 
