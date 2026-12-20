@@ -133,7 +133,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Donnerstag, 18 Uhr — Lauftreff** · Sportplatz der MacCorquodale-Schulen (ST-27) · Laufclub Wiek · *formelbasiert* · mit Jan G. Sund · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]; [[Buch_der_kleinen_Vereine#Laufclub Wiek|Buch der kleinen Vereine, Laufclub Wiek]]
 
-**Samstag, 9:30 bis 16 Uhr — Boutique, geöffnet von 10 bis 16 Uhr** · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
+**Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens — Boutique, geöffnet von 10 bis 16 Uhr** · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
 
 ### Jahreslauf
 

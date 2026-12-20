@@ -119,6 +119,27 @@ def passt(regel, d):
         if re.search(r"\bwerktags\b", r): return d.weekday() < 6
         tage = {i for i, w in enumerate(WTG) if re.search(r"\b" + w + r"s\b", r)}
         return d.weekday() in tage if tage else True
+    # Rennwochenenden selbst: einer Serie oder aller Serien
+    m = re.match(r"\s*rennwochenenden(?: (?:des |der )?(cuprennens|tourenwagen|formelserie))?\b", r)
+    if m:
+        serie = {"cuprennens": "Cuprennen"}.get(m[1], (m[1] or "").capitalize())
+        try:
+            import motorsport
+            tage = {x["sa"] + dt.timedelta(days=k) for x in motorsport.sitzungen() if not serie or x["serie"] == serie for k in (0, 1)}
+        except Exception:
+            tage = set()
+        return d in tage
+    # Rennwochenenden einer Serie (Samstag und Sonntag aus dem Rennkalender)
+    m = re.search(r"außer an den rennwochenenden (?:des |der )?(cuprennens|cuprennen|tourenwagen|formelserie)", r)
+    if m:
+        serie = {"cuprennens": "Cuprennen"}.get(m[1], m[1].capitalize())
+        try:
+            import motorsport
+            tage = {x["sa"] + dt.timedelta(days=k) for x in motorsport.sitzungen() if x["serie"] == serie for k in (0, 1)}
+        except Exception:
+            tage = set()
+        if d in tage: return False
+        r = r.replace(m[0], " ")
     # Schulferien
     if "außer in den ferien" in r:
         if any(von <= d <= bis for _, von, bis in ferien()): return False

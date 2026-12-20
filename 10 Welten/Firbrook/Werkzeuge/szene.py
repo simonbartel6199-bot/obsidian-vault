@@ -172,7 +172,7 @@ def wohnort(name):
     return ""
 
 
-def figur_teil(f, t, wetter_heute):
+def figur_teil(f, t, wetter_heute, ort=""):
     out = [f"### {f['name']} [{f['id']}]"]
     if f.get("mehrdeutig"): out.append("*Name mehrdeutig – ID prüfen.*")
     if not f["sieben"]:
@@ -181,6 +181,13 @@ def figur_teil(f, t, wetter_heute):
         for datei in glob.glob(os.path.join(B, "Buch_der_Menschen_*.md")):
             for l in lies(datei).split("\n"):
                 if l.startswith(f"**{f['name']} ("): out.append(f"- {l[:400]} ([[{os.path.basename(datei)[:-3]}]])")
+        for datei in sorted(glob.glob(os.path.join(B, "Kurzprofil*.md"))):
+            kp = abschnitt(lies(datei), re.escape(f["name"]) + r"\s*$")
+            if not kp: continue
+            for kap in (r"II · ", r"III · ", r"VII · "):
+                teil = abschnitt(kp, kap)
+                if teil: out.append(f"**{teil.split(chr(10), 1)[0].lstrip('# ')}** ([[{os.path.basename(datei)[:-3]}]])\n" + teil.split("\n", 1)[1].strip())
+            break
         if f.get("notiz"): out.append(f"- Notiz: [[{f['notiz']}]]")
         return out
     sb = abschnitt(lies(os.path.join(E, "Stimmenbuch_Firbrook.md")), re.escape(f["name"]))
@@ -197,6 +204,14 @@ def figur_teil(f, t, wetter_heute):
     if w: out.append(f"**Wohnort:** {w}")
     wege = [l for l in lies(os.path.join(E, "Projektblatt_Storytelling_Firbrook.md")).split("\n") if l.startswith(f"| {vorname(f)} |") or l.startswith(f"| {vorname(f)},") or (l.startswith("| Rhiannon, Cilian") and vorname(f) in ("Rhiannon", "Cilian"))]
     if wege: out.append("**Wege:** " + " · ".join(" ".join(c.strip() for c in SG_zellen(l)[1:5] if c.strip()) for l in wege))
+    aus = abschnitt(vp, r"XII · ")
+    if aus:
+        ortart = ("Renn|Helm" if re.search(r"Ring|Fahrerlager|Rennstrecke|Boxen", ort) else
+                  "Feuerwehr|Melde|Einsatz|Funk" if re.search(r"Wache|Einsatz|Feuerwehr", ort) else "^$")
+        reihen = [z for z in aus.split("\n") if z.startswith("| ") and not z.startswith("| Gegenstand") and
+                  (re.search(ortart, SG_zellen(z)[0] + SG_zellen(z)[1]) or (re.search(r"\b(am|um den|auf der|in der Hosen|in der Jacken)\b", SG_zellen(z)[-1])
+                   and not re.search(r"Auto|Reisemobil|Rad|Wagen|Camper|Motorrad|Gitarre|Schlagzeug|Kamera", SG_zellen(z)[0])))]
+        if reihen: out += ["", "**Dabei und am Ort gebraucht (Vollprofil XII):**", "| Gegenstand | Modell | Besonderheit | Standort |", "|---|---|---|---|", *reihen]
     ks = lies(os.path.join(G, f"Kleiderschrank {f['name']}.md"))
     if ks:
         stil = abschnitt(ks, r"2 · Stilbeschreibung")
@@ -205,6 +220,7 @@ def figur_teil(f, t, wetter_heute):
         inv = abschnitt(ks, r"8 · Inventar")
         for kopf in re.findall(r"^### ([IVX]+ · .+)$", inv, re.M):
             if re.search(r"Zeit alleine|Nacht|Dessous|Unterwäsche", kopf): continue
+            if re.search(r"Laufen|Sport", kopf) and not re.search(r"Lauf|Sport|Halle|Training|Stadion", ort): continue
             stuecke = re.findall(r"^\*\*\d+ · [IVX]+ · \w+ · (.+?)\*\*", abschnitt(inv, re.escape(kopf)), re.M)
             if stuecke: teile.append(f"{kopf.split(' · ', 1)[1]}: " + ", ".join(s.title() for s in stuecke))
         for nr_, titel in re.findall(r"^## (\d+) · (.+)$", ks, re.M):
@@ -390,7 +406,7 @@ def paket(zeit, ort, figuren):
     sp = sport_teil(t)
     if sp: teil += ["## Sport heute (Vorschlag, bis erzählt)", *sp, ""]
     teil += ["## Figuren"]
-    for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", "")) + [""]
+    for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", ""), ort) + [""]
     bz = beziehungen_teil(figs, ort)
     if bz: teil += ["## Zwischen den Anwesenden", *[x + "\n" for x in bz]]
     ot = ort_teil(ort)
