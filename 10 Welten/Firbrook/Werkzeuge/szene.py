@@ -188,7 +188,9 @@ def figur_teil(f, t, wetter_heute):
     vp_datei = os.path.join(B, f"Vollprofil_{ascii_name(f['name'])}.md")
     vp = lies(vp_datei)
     alltag = abschnitt(vp, r"XIV · ")
-    if alltag: out += ["", "**Alltag (Vollprofil XIV):**", alltag.split("\n", 1)[1].strip()]
+    if alltag:
+        gew = [a for a in absaetze(alltag.split("\n", 1)[1]) if alltag_passt(a, t)]
+        out += ["", "**Alltag heute (Vollprofil XIV, Auszug):**", *gew]
     kap = re.findall(r"^### ([IVX]+ · .+)$", vp, re.M)
     if kap: out.append(f"*Vollprofil zum Nachlesen: [[{os.path.basename(vp_datei)[:-3]}]] – " + " · ".join(kap) + "*")
     w = wohnort(f["name"])
@@ -206,6 +208,29 @@ def figur_teil(f, t, wetter_heute):
         out += ["", f"**Kleidung** (Wetter heute: {wetter_heute}) – Stil: {stil}", *[f"- {x}" for x in teile],
                 f"*Ganz: [[Kleiderschrank {f['name']}]] (Schuhe, Accessoires, Frisuren)*"]
     return out
+
+
+WTK = ["montag", "dienstag", "mittwoch", "donnerstag", "freitag", "samstag", "sonntag"]
+
+
+def alltag_passt(absatz, t):
+    """Absatz aus Vollprofil XIV passt zu Tag und Jahreszeit? Unklare Absätze bleiben drin."""
+    m = re.match(r"\*\*([^*]+)\*\*", absatz)
+    if not m: return True
+    k = m[1].lower(); wd = t.weekday(); d = t.date()
+    if "erreichbar" in k: return True
+    if "advent" in k:
+        weihn = dt.date(d.year, 12, 25); a1 = weihn - dt.timedelta(days=weihn.weekday() + 1 + 21)
+        return a1 <= d <= dt.date(d.year, 12, 24)
+    if "rennwochenende" in k: return 6 <= d.month <= 9 and wd >= 4
+    if "wochenende" in k: return wd >= 5
+    tage = [i for i, w in enumerate(WTK) if w in k]
+    bis = re.search(r"(\w+?)s? bis (\w+?)s?\b", k)
+    if bis and any(bis[1].startswith(w[:5]) for w in WTK) and any(bis[2].startswith(w[:5]) for w in WTK):
+        a = next(i for i, w in enumerate(WTK) if bis[1].startswith(w[:5])); b = next(i for i, w in enumerate(WTK) if bis[2].startswith(w[:5]))
+        return a <= wd <= b
+    if tage: return wd in tage
+    return True
 
 
 def SG_zellen(l):
@@ -238,19 +263,39 @@ def beziehungen_teil(figs):
         kopf = blk.split("\n", 1)[0]
         genannt = [n for n in SIEBEN if n in kopf]
         if (genannt and all(n in alle for n in genannt)) or ("Familie Bartel" in kopf and ("Simon" in alle or "Esme" in alle)):
-            out.append(blk.strip())
+            items = [z for z in blk.split("\n")[1:] if z.startswith("- ")]
+            if " und " in kopf and len(genannt) >= 2 or "Familie" in kopf:
+                out.append(blk.strip()); continue
+            voll = [z for z in items if sum(1 for n in alle if n in z) >= 2]
+            titel = [re.match(r"- \*\*(.+?)\*\*", z)[1].rstrip(".") for z in items if z not in voll and re.match(r"- \*\*(.+?)\*\*", z)]
+            teil = [kopf] + voll + ([f"- weitere (ohne Anwesende, bei Bedarf nachlesen): {', '.join(titel)}"] if titel else [])
+            out.append("\n".join(teil))
     wo = abschnitt(pn, r"9 · Wo und wie")
     for z in wo.split("\n"):
         if z.startswith("- ") and any(n in z for n in sieben) and z not in out: out.append(z)
     return out
 
 
-def umfeld_teil(figs, ort):
+def umfeld_teil(figs, ort, am_ort=""):
+    """Je Figur nur die Verbindungen, die die Szene berühren (Ort, Leute am Ort, Anwesende); die übrigen nur als Namen."""
     um = lies(os.path.join(E, "Privates_Netz_Firbrook_Umfeld.md")); out = []
+    worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß'-]{3,}", ort)] or [ort]
+    anwesend = {f["name"] for f in figs} | {vorname(f) for f in figs}
     for f in figs:
         if not f["sieben"]: continue
         blk = abschnitt(um, r"\d+ · " + re.escape(f["name"]))
-        if blk: out.append(blk)
+        if not blk: continue
+        rein, rest = [], []
+        for z in blk.split("\n"):
+            if not z.startswith("| ") or z.startswith("| Verbindung") or z.startswith("| **"): continue
+            c = SG_zellen(z); wer = re.sub(r"^\w+ [↔→] ", "", c[0].strip()); kurz = re.sub(r" \(\d+\)$", "", wer)
+            if any(w in z for w in worte) or kurz in am_ort or any(a in wer for a in anwesend if a != vorname(f)):
+                rein.append(z)
+            else: rest.append(kurz)
+        teil = [f"**{f['name']}:**"]
+        if rein: teil += ["| Verbindung | Woran sie hängt |", "|---|---|", *rein]
+        if rest: teil.append("Weitere (bei Bedarf in [[Privates_Netz_Firbrook_Umfeld]] nachlesen): " + ", ".join(rest))
+        out.append("\n".join(teil))
     return out
 
 
@@ -299,9 +344,10 @@ def paket(zeit, ort, figuren):
     for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", "")) + [""]
     bz = beziehungen_teil(figs)
     if bz: teil += ["## Zwischen den Anwesenden", *[x + "\n" for x in bz]]
-    um = umfeld_teil(figs, ort)
+    ot = ort_teil(ort)
+    um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
-    teil += ["## Der Ort", *ort_teil(ort), "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
+    teil += ["## Der Ort", *ot, "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
     return "\n".join(teil)
 
 
