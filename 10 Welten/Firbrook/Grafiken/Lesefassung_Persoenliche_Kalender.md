@@ -2,6 +2,11 @@
 
 Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `Werkzeuge/Grafiken/persoenliche_kalender.py`. Kein Kanon; maßgeblich sind die persönlichen Terminkalender. Überschneidungen sind zulässig, die Geschichte entscheidet.
 
+**Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
+
+- neu: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · *formelbasi
+- entfallen: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
+
 ## Simon Bartel
 
 Laufend:
@@ -54,7 +59,7 @@ Jahreslauf:
 Laufend:
 - Montag bis Freitag, 9:30 bis 18:30 Uhr — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa · Boutique Maëlle, Untertorstraße 18, Neustadt · Boutique Maëlle · mit Léa Fortin · Vollprofil Maëlle, Kap. IV
 - Donnerstag, 18 Uhr — Lauftreff · Sportplatz der MacCorquodale-Schulen (ST-27) · Laufclub Wiek · mit Jan G. Sund · Terminkalender, Kap. 1; Buch der kleinen Vereine, Laufclub Wiek
-- Samstag, 9:30 bis 16 Uhr — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · mit Léa Fortin
+- Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · mit Léa Fortin
 
 Jahreslauf:
 - Rennwochenenden des Cuprennens, je Samstag und Sonntag — Samstag Freies Training 8:30 Uhr, Qualifying 9:30 bis 10:15 Uhr, Rennen 1 um 13 Uhr; Sonntag Rennen 2 um 11 Uhr; Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr; die Boutique führt Léa allein · Glenhaven Ring · Automobilclub Salzpass, Racing Neelville (je Sommer gesetzt) · mit Silvester Asselin und Marcella Renault · Rennkalender, Kap. 1
