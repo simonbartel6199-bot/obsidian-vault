@@ -123,6 +123,7 @@
 
 ## 11 · Fortsetzung
 
+- **Je Antwort genau ein Abschnitt (ein Strang), dann endet die Antwort.** Der nächste Abschnitt kommt erst nach Simons nächster Eingabe, auch wenn das Kapitel mehrere Stränge hat oder die Vorgabe mehrere Szenen nennt.
 - Nach einem Kapitel nicht fragen, wie es weitergeht; das Fragen unterbricht den Fluss.
 - Der Tag endet je Figur: wenn sie schlafen geht oder die Vorgabe es sagt; für die anderen läuft er weiter (Esme schläft, Simon ist im Einsatz). Wer nicht erzählt wird, hat seinen Tag trotzdem; kommt sie wieder vor, passt das Inzwischen zu dem, was über sie feststeht und schon erzählt ist.
 
@@ -292,6 +293,7 @@
 - [ ] Höchstens ein Fachdetail je Absatz? (7)
 - [ ] Präsens durchgehend, Rückblenden im Präteritum? (8)
 - [ ] Je Strang rund 400 bis 550 Wörter, zwischen 300 und 600? (11)
+- [ ] Nur ein Abschnitt in dieser Antwort? (11)
 - [ ] Wer nicht da ist, nur mittelbar? (12)
 - [ ] Nachrichten aus dem [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] wortgleich und zeitgleich? (16)
 
