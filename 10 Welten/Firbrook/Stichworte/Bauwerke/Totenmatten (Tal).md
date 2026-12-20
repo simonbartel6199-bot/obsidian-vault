@@ -36,6 +36,8 @@ Felder zwischen Stadt und Vorland, Schlachtfeld von 1253
   - [[Geschichtsbuch#Das Monument (1353)]]
   - [[Geschichtsbuch#Heute]]
   - [[Geschichtsbuch#Anhang · Benannte Orte]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
   - [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]

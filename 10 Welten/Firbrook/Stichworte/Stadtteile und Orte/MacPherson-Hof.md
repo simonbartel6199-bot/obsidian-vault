@@ -21,10 +21,10 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Grant holt sein Fleisch vom MacPherson-Hof, Hinrichs ihr Mehl vom Munro-Hof.
 - Sein Sohn Dónal hat in den MacPherson-Hof eingeheiratet und kommt sonntags mit Alison zum Kaffee; ihnen liest er den Brief der Woche vor, bevor er ihn abschickt.
 - Marga Rine (39), Feinkost am Kai — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain.
-- Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
+- Holt am MacPherson-Hof die Milch, die der Hof nicht selbst verkäst, hupt dort an der Einfahrt zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[MacPherson-Hofweg]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Loïc Buchanan]] · [[MacPherson-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

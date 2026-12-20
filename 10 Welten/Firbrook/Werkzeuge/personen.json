@@ -2788,7 +2788,7 @@
   "name": "Rania LeBlanc",
   "alter": 28,
   "rolle": "Café La Brioche",
-  "text": "stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.",
+  "text": "stellt vormittags die Stühle in die Zunftgasse. Wischt morgens drinnen die Tische ab, wenn Esme Bartel vorbeigeht, und ruft ihr jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "In den Gassen",
   "kopf": [
@@ -3103,7 +3103,7 @@
   "name": "Marit Berg",
   "alter": 34,
   "rolle": "Laden für Zeitungen und Bücher in der Kuppelhalle",
-  "text": "schließt um fünf Uhr auf, eine Stunde vor dem ersten Zug, „weil die Zeitungen sonst ohne mich anfangen“. Hält Zeitungen von außerhalb des Tals für die Gäste aus dem RE und legt jedem Stammkunden seine schon zurecht, bevor er fragt.",
+  "text": "schließt zum ersten Zug um fünf Uhr auf, „weil die Zeitungen sonst ohne mich anfangen“. Hält Zeitungen von außerhalb des Tals für die Gäste aus dem RE und legt jedem Stammkunden seine schon zurecht, bevor er fragt.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Bahnhof",
   "kopf": [
@@ -5728,7 +5728,7 @@
   "name": "Loïc Buchanan",
   "alter": 52,
   "rolle": "Fahrer des Milchsammelwagens",
-  "text": "fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.",
+  "text": "fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Holt am MacPherson-Hof die Milch, die der Hof nicht selbst verkäst, hupt dort an der Einfahrt zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Gewerbegebiet an der Isabeaustraße und Tankstellen",
   "kopf": [
@@ -20502,7 +20502,7 @@
   "name": "Harriet Moorhouse",
   "alter": 34,
   "rolle": "",
-  "text": "Café am Park. Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])",
+  "text": "Café am Park. Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr; Esme holt sich dort auf dem Weg in den Laden einen Scone. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])",
   "band": "Privates_Netz_Firbrook",
   "abschnitt": "7 · Umfeld der Gruppe",
   "kopf": [
@@ -20523,7 +20523,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 196,
+  "zeile": 197,
   "art": "zelle"
  },
  {
@@ -20537,7 +20537,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 197,
+  "zeile": 198,
   "art": "zelle"
  },
  {
@@ -20551,7 +20551,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 198,
+  "zeile": 199,
   "art": "zelle"
  },
  {
@@ -20565,13 +20565,13 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 199,
+  "zeile": 200,
   "art": "zelle"
  },
  {
   "name": "Harriet Moorhouse",
   "alter": 34,
-  "rolle": "Justine (Lehrmeisterin), Simon (am Weg)",
+  "rolle": "Justine (Lehrmeisterin), Simon (am Weg), Esme (am Weg)",
   "text": "",
   "band": "Privates_Netz_Firbrook_Umfeld",
   "abschnitt": "9 · Querverbindungen",
@@ -20579,7 +20579,7 @@
    "Privates Netz Firbrook · Umfeld",
    "9 · Querverbindungen"
   ],
-  "zeile": 200,
+  "zeile": 201,
   "art": "zelle"
  },
  {

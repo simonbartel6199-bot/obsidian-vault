@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00159"]
 zeit: "1253–1253 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
+quelle: ["Ausnahmenregister", "Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Osbern
@@ -17,6 +17,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohnehin hält.
 
 ## Stichworte
+- Rüstung des Osbern: Plattenharnisch aus der Schlacht von 1253, als Original gezeigt
 - Haus des Osbern
 - Osbern führt 1253 die Burgmannen auf die Totenmatten und wird gefangen. Eporedorix lässt ihn gegen seinen Eid frei; seitdem hält das Haus den Rittersaal für den Fürsten.
 - Haus des Osbern: die Familie FitzOsbern in der Stadt.
@@ -26,13 +27,13 @@ Osbern, der Hauptmann der Burgmannen, beruft sich darauf, dass er die Burg ohneh
 - spätgotisches Portal mit überkreuzten Stäben aus Sandstein, darüber der Wappenstein des Hauses Osbern; die Tür aus Eiche mit Rautenaufdoppelung und Klopfring
 - *Die Rüstung des Osbern (Burg, Burgmannen)*
 - Harnisch: geschwärzter Plattenharnisch, Brustplatte mit dem Wappen des Hauses Osbern, einem silbernen Zinnenturm auf blauem Grund, in Eisenintarsie und Farbe.
-- Beischrift: Osbern, Hauptmann der Burgmannen.
-- … weitere 12 Stellen in den Fundstellen
+- … weitere 13 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Fürstin Rhiannon]] · [[Herluin]] · [[Fouque]] · [[Eporedorix]]
 
 ## Fundstellen
+- [[Ausnahmenregister#4 · Bauwerke]]
 - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]

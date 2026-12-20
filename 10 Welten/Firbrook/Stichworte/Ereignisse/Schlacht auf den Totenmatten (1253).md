@@ -32,6 +32,8 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
   - [[Geschichtsbuch#Die Totenmatten (1253)]]
   - [[Geschichtsbuch#10 · Das späte Mittelalter]]
   - [[Geschichtsbuch#Das Monument (1353)]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#3.10 · Wohnturm 1 mit Laubengang und Rittersaal]]
   - [[Bauwerksbuch_Burg#3.17 · Festsaal mit Vorhalle]]

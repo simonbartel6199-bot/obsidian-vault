@@ -18,8 +18,8 @@ tags: [firbrook, stichwort, person, entwurf]
 28 Jahre · Café La Brioche · In den Gassen · Neustadt
 
 ## Stichworte
-- stellt morgens die Stühle in die Zunftgasse
-- Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist
+- stellt vormittags die Stühle in die Zunftgasse
+- Wischt morgens drinnen die Tische ab, wenn Esme Bartel vorbeigeht, und ruft ihr jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist
 
 ## Verbunden mit
 - [[Neustadt]] · [[Zunftgasse]] · [[Esme Bartel]]

@@ -15,13 +15,13 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Café am Park · Justine (Lehrmeisterin), Simon (am Weg) · Krankenhaus und Mönchsufer · Klosterbrunn
+34 Jahre · Café am Park · Justine (Lehrmeisterin), Simon (am Weg), Esme (am Weg) · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - backt Scones und Kuchen ab fünf Uhr, damit um sechs, wenn der Nachtdienst endet, alles da ist
 - Kennt die Schichten des Krankenhauses besser als den Kalender
 - Café am Park
-- Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
+- Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr; Esme holt sich dort auf dem Weg in den Laden einen Scone. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Anna Mnese]] · [[Cecil Wolstenholme]] · [[Mönchsufer]]

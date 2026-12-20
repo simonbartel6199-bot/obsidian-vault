@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 34 Jahre · Laden für Zeitungen und Bücher in der Kuppelhalle · Am Bahnhof · Gartenfeld
 
 ## Stichworte
-- schließt um fünf Uhr auf, eine Stunde vor dem ersten Zug, „weil die Zeitungen sonst ohne mich anfangen“
+- schließt zum ersten Zug um fünf Uhr auf, „weil die Zeitungen sonst ohne mich anfangen“
 - Hält Zeitungen von außerhalb des Tals für die Gäste aus dem RE und legt jedem Stammkunden seine schon zurecht, bevor er fragt
 
 ## Verbunden mit

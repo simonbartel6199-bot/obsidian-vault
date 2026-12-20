@@ -19,10 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab
-- Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen
+- Holt am MacPherson-Hof die Milch, die der Hof nicht selbst verkäst, hupt dort an der Einfahrt zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen
 
 ## Verbunden mit
-- [[Vorland]]
+- [[Vorland]] · [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
