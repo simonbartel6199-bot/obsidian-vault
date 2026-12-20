@@ -33,7 +33,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Samstags, 10 Uhr — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende · ab dem Untertor
 - Samstags, 14 Uhr — Führung durchs Brauhaus des Klosters · Kloster, Brauhaus
 - Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde · Kathedrale
-- Samstags, abends — Clubnacht im Lager 9 · Lager 9, Idriskai 13–14
+- Samstags, abends — Clubnacht im Lager 9, oft mit einem Konzert davor · Lager 9, Idriskai 13–14
 - Juni bis August, samstags, 18 Uhr — die Firbrook Pipe Band marschiert · Festwiese
 - Samstags und sonntags, 14 Uhr — Führung durch das Museum der frühen Stadtgeschichte · Roter Turm (ST-54)
 - Samstags und sonntags, 15 Uhr — Führung durch die Schatzkammer · Kathedrale
