@@ -9,6 +9,11 @@ Festlegungen: die Tabelle „Aus der Geschichte“ im Kopf der Sport- und der Mo
 rechnen alles andere passend dazu."""
 import os, re, datetime as dt
 
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
+
 HIER = os.path.dirname(os.path.abspath(__file__))
 ERZ = os.path.join(HIER, "..", "Erzählgrundlagen")
 MONATE = {m: i for i, m in enumerate(["januar", "februar", "märz", "april", "mai", "juni", "juli", "august",
@@ -48,7 +53,7 @@ def tabellen(text):
     out = []; kopf = None; zeilen = []
     for l in text.split("\n") + [""]:
         if l.startswith("|"):
-            c = [x.strip() for x in l.strip().strip("|").split("|")]
+            c = [x.strip() for x in _zellen(l.strip().strip("|"))]
             if kopf is None: kopf = c
             elif not all(re.fullmatch(r":?-+:?", x) for x in c): zeilen.append(c)
         else:

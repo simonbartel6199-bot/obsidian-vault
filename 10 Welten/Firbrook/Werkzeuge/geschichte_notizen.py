@@ -6,6 +6,11 @@ import sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from personen_ids import Register
 from orgregeln import ORG_BAND
+
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
 REG=Register()
 HIER=os.path.dirname(os.path.abspath(__file__))
 BAND=os.path.join(HIER,'..','Bände'); ST=os.path.join(HIER,'..','Stichworte','Personen')
@@ -17,7 +22,7 @@ personen=[]; HEUTE=set()
 for l in open(os.path.join(HIER,'geschichte_namen.txt'),encoding='utf-8'):
     l=l.strip()
     if not l or l.startswith('#'): continue
-    teile=[t.strip() for t in l.split('|')]; name=teile[0]
+    teile=[t.strip() for t in _zellen(l)]; name=teile[0]
     alias=[a.strip() for a in teile[1].split(';') if a.strip()] if len(teile)>1 else []
     if len(teile)>2 and teile[2]=='heute': HEUTE.add(name)
     kern=re.sub(TITEL,'',name)
@@ -39,7 +44,7 @@ for fn,DD in sorted([(f,BAND) for f in os.listdir(BAND)]+([(f,ERZ) for f in os.l
             lv=len(m.group(1)); kopf[lv]=m.group(2); kopf[lv+1:]=[None]*(6-lv); continue
         if not l.strip() or set(l)<=set('|-: '): continue
         ab=[k for k in kopf if k]; ab=clean(ab[-1]) if ab else ''
-        teile=[c.strip() for c in l.strip('|').split('|')] if l.startswith('|') else re.split(r'(?<!v\.)(?<=[.!?])\s+(?=[A-ZÄÖÜ„*])(?!Chr\.)',l.lstrip('-> ').strip())
+        teile=[c.strip() for c in _zellen(l.strip('|'))] if l.startswith('|') else re.split(r'(?<!v\.)(?<=[.!?])\s+(?=[A-ZÄÖÜ„*])(?!Chr\.)',l.lstrip('-> ').strip())
         for t in teile:
             t=t.strip()
             if len(t)>12: saetze.append((b,ab,t.replace('**','')))

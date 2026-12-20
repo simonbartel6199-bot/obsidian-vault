@@ -20,6 +20,11 @@ ZIEL = os.path.join(STICH, 'Straßen und Plätze')
 sys.path.insert(0, HIER)
 import bauwerke_notizen as BW
 
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
+
 BAENDE = {'Viertelband_Neustadt': 'Neustadt', 'Viertelband_Gartenfeld': 'Gartenfeld', 'Viertelband_Fischerwiek': 'Fischerwiek',
           'Viertelband_Klosterbrunn': 'Klosterbrunn', 'Viertelband_Unterstadt': 'Unterstadt', 'Viertelband_Kirchacker': 'Kirchacker',
           'Ortsband_Glenhaven': 'Glenhaven', 'Ortsband_Neelville': 'Neelville', 'Ortsband_Candlewick': 'Candlewick'}
@@ -42,11 +47,11 @@ def tabellen(band, text):
     k = i; out = []
     while k < j:
         if z[k].startswith('|') and k + 1 < j and z[k + 1].startswith('|---'):
-            kopf = [c.strip() for c in z[k].strip('|').split('|')]
+            kopf = [c.strip() for c in _zellen(z[k].strip('|'))]
             if re.search(r'(Name|Benannt) nach', z[k]) and kopf[0] in ('Straße', 'Gasse', 'Name'):
                 k += 2
                 while k < j and z[k].startswith('|'):
-                    cells = [c.strip() for c in z[k].strip('|').split('|')]
+                    cells = [c.strip() for c in _zellen(z[k].strip('|'))]
                     out.append(dict(zip(kopf, cells))); k += 1
                 continue
         k += 1

@@ -26,7 +26,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 ## Verbunden mit
 - [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Setanta Howell]] · [[Naoise Fitzgerald]] · [[Bruce Anderson]] · [[Seumas Gunn]] · [[Bruder Diarmuid]] · [[Caelan Powell]] · [[Bruder Daithí]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
 
-## Personen (27)
+## Personen (28)
 - [[Virginie Archambault]] (43) · Ärztin
 - [[Fearghas Bach]] (52) · Ausbildung
 - [[Efraim Chiasson]] (41) · Drohne
@@ -37,6 +37,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - [[Taran Humphreys]] (66) · Fördermitglied
 - [[Julian Jarvis]] (39) · Gerät
 - [[Cedric John]] (38) · Einsatzkraft
+- [[Stella Julien]] (26) · Einsatzkraft
 - [[Caitriona Keith]] (43) · Hundestaffel
 - [[Rebecca Leblanc]] (17) · Jugend
 - [[Jacqueline Lyons]] (61) · Vorsitzende des Vereins

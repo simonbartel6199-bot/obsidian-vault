@@ -1,6 +1,11 @@
 """Liest alle Personenzeilen (Name und Alter) aus den Bänden und schreibt personen.json.
 Aufruf im Ordner Werkzeuge: python3 personen.py [Ordner der Bände]"""
 import re, json, sys, os, collections
+
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
 HIER=os.path.dirname(os.path.abspath(__file__))
 D=sys.argv[1] if len(sys.argv)>1 else os.path.join(HIER,'..','Bände')
 pros2=re.compile(r"^\s*- \*\*([A-ZÄÖÜÁÉÍÓÚ][\w'’.-]+(?: [\w'’.-]+){1,4}) \((\d{1,3})\)\*\*,\s*(.*?)\s+—\s+(.*)$")
@@ -21,7 +26,7 @@ for fn,DD in DATEIEN:
             lv=len(m.group(1)); cur[lv]=m.group(2).strip(); cur[lv+1:]=[None]*(6-lv); continue
         sect=[h for h in cur if h]
         if l.startswith('|'):
-            cells=[c.strip() for c in l.strip('|').split('|')]
+            cells=[c.strip() for c in _zellen(l.strip('|'))]
             if 'Name' in cells and 'Alter' in cells: header=cells; continue
             if set(l)<=set('|-: '): continue
             if header and len(cells)==len(header):

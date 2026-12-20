@@ -20,7 +20,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - Vollprofil
 - fährt den BMW M2 Racing „Mirage“; siehe Vollprofil
-- Hausbuch Groppenstraße 14]])
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]]

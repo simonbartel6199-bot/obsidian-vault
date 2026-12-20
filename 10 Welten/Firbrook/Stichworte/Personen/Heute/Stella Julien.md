@@ -6,8 +6,8 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01535"]
 alter: 26
 viertel: ["[[Klosterbrunn]]"]
-organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
+organisation: ["[[Bergwacht]]"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Stella Julien
@@ -15,16 +15,18 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Skilehrerin und Bergretterin · An der Ategnatastraße · Klosterbrunn
+26 Jahre · Skilehrerin und Bergretterin · Einsatzkraft · An der Ategnatastraße · Klosterbrunn, Bergwacht
 
 ## Stichworte
 - unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache
 - Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht
 - Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Stella Julien|Kurzprofile Freundeskreis Simon und Esme]]
+- Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal; Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Stella Julien|Kurzprofile Freundeskreis Simon und Esme]]
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Ategnatastraße]] · [[Bernardo Sutherland]] · [[Bergwacht]]
+- [[Klosterbrunn]] · [[Bergwacht]] · [[Ategnatastraße]] · [[Bernardo Sutherland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Organisationsband_Bergwacht#Benannte Personen]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]

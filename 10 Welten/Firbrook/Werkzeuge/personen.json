@@ -11481,6 +11481,21 @@
   "art": "tabelle"
  },
  {
+  "name": "Stella Julien",
+  "alter": 26,
+  "rolle": "Einsatzkraft",
+  "text": "Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal; Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Stella Julien|Kurzprofile Freundeskreis Simon und Esme]]",
+  "band": "Organisationsband_Bergwacht",
+  "abschnitt": "Benannte Personen",
+  "kopf": [
+   "Organisationsband Bergwacht Firbrook",
+   "6 · Personal",
+   "Benannte Personen"
+  ],
+  "zeile": 293,
+  "art": "tabelle"
+ },
+ {
   "name": "Mackenzie Ekholm",
   "alter": 18,
   "rolle": "Anwärter",
@@ -17338,7 +17353,7 @@
   "name": "Justine Charbonneau",
   "alter": 26,
   "rolle": "Blandovikastraße",
-  "text": "Hausbuch Blandovikastraße 4]])",
+  "text": "",
   "band": "Ortsband_Glenhaven",
   "abschnitt": "7 · Menschen",
   "kopf": [
@@ -17352,7 +17367,7 @@
   "name": "Tristan Gallant",
   "alter": 27,
   "rolle": "Blandovikastraße",
-  "text": "Hausbuch Blandovikastraße 3]])",
+  "text": "",
   "band": "Ortsband_Glenhaven",
   "abschnitt": "7 · Menschen",
   "kopf": [
@@ -30264,7 +30279,7 @@
   "name": "Isabel Bartel",
   "alter": 75,
   "rolle": "Die 87",
-  "text": "Vollprofil]]) in der zweiten Mannschaft und ihr Enkel Simon Bartel ([[Vollprofil_Simon_Bartel · Vollprofil]]) am Glenhaven Ring ([[Kurzprofile_Familie_Bartel · Kurzprofile Familie Bartel]]).",
+  "text": "",
   "band": "Vereinsbuch_Handball",
   "abschnitt": "Rekorde",
   "kopf": [
@@ -32027,7 +32042,7 @@
   "name": "Maëlle Thibodeau",
   "alter": 28,
   "rolle": "Bunte Reihe",
-  "text": "Hausbuch Groppenstraße 14]])",
+  "text": "",
   "band": "Viertelband_Fischerwiek",
   "abschnitt": "13 · Menschen",
   "kopf": [
@@ -34953,7 +34968,7 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Krankenhaus und Mönchsufer",
-  "text": "Hausbuch Mönchsufer 54]])",
+  "text": "",
   "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
@@ -36311,7 +36326,7 @@
   "name": "Esme Bartel",
   "alter": 24,
   "rolle": "In den Gassen",
-  "text": "Wohnungsbuch Zunftgasse 14]])",
+  "text": "",
   "band": "Viertelband_Neustadt",
   "abschnitt": "13 · Menschen",
   "kopf": [

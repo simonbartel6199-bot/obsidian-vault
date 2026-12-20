@@ -15,7 +15,7 @@
 | **Name** | Tristan Gallant |
 | **Geburtsdatum** | 2. Oktober 1999 · 27 Jahre |
 | **Körpergröße** | 1,83 m |
-| **Wohnort** | Blandovikastraße 3, Glenhaven, am Westende beim Esunertosplatz, eigenes Haus ([[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]]) |
+| **Wohnort** | Blandovikastraße 3, Glenhaven, am Westende beim Esunertosplatz, eigenes Haus ([[Hausbuch_Blandovikastrasse_3\|Hausbuch Blandovikastraße 3]]) |
 | **Beruf und Arbeitgeber** | Softwareentwickler bei einem Softwarehaus außerhalb des Tals, im Homeoffice |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | katholische Pfarrgemeinde Glenhaven, Blockkirche · spielt mit Simon Bartel Metal-Cover im Schuppen am Mönchsufer |
@@ -202,7 +202,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 | Steakstation | Cozze Quattro 900 | 4-in-1-Gasgrill mit Plancha, Pizzastein und Steakstation, 13 kW | am Westende der Veranda |
 | Pizzaofen | Cozze Pizzaofen 17 Zoll Premium Gas | drehbarer Pizzastein, 8 kW | am Platz an der Hintertür |
 | Keramikgrill | Big Green Egg Small, Starterset | Rost Ø 33 cm | am Platz an der Hintertür |
-| Feuerstelle | Moesta Bandit 2.0 FirePlace mit BBQ Disk | Cortenstahl, Gusseisenplatte Ø 75 cm | auf dem Feuerplatz im Garten ([[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]]) |
+| Feuerstelle | Moesta Bandit 2.0 FirePlace mit BBQ Disk | Cortenstahl, Gusseisenplatte Ø 75 cm | auf dem Feuerplatz im Garten ([[Hausbuch_Blandovikastrasse_3\|Hausbuch Blandovikastraße 3]]) |
 | Kaffeekanne | emaillierte Kanne der Großmutter, Blau mit weißen Sprenkeln | der Kaffee den ganzen Tag kommt aus ihr | auf dem Holzofen in der Küche |
 | Langlaufski und Zuggeschirr | Skijöring-Gürtel mit Ruckdämpfer-Leine, Zuggeschirr für Nuka | für die Winterrunden auf den Feldwegen | im Schuppen hinter dem Haus |
 | Lederarmbänder | schwarzes Set | trägt er jeden Tag | am Handgelenk |

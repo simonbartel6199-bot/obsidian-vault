@@ -591,7 +591,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Krankenhaus und Mönchsufer | Saga Rushworth (32), Hebamme |
 | Krankenhaus und Mönchsufer | Julian Farley (31), Assistenzarzt in der Inneren |
 | Krankenhaus und Mönchsufer | Kira Pendleton (29), Blumen Pendleton |
-| Krankenhaus und Mönchsufer | Simon Bartel (27), Notfallsanitäter, Vollprofil, wohnt am Mönchsufer 54 ([[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]]) |
+| Krankenhaus und Mönchsufer | Simon Bartel (27), Notfallsanitäter, Vollprofil, wohnt am Mönchsufer 54 ([[Hausbuch_Moenchsufer_54\|Hausbuch Mönchsufer 54]]) |
 | Krankenhaus und Mönchsufer | Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn |
 | Krankenhaus und Mönchsufer | Yvon Lapointe (68), Wirt am Mönchsufer |
 | Krankenhaus und Mönchsufer | Arianwen Merz (57), Pflegefachkraft am Klinikum |

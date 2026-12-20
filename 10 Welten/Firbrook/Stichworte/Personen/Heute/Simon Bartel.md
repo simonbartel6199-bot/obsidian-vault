@@ -26,7 +26,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW
 - Alles Weitere im Vollprofil
 - fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel
-- Hausbuch Mönchsufer 54]])
 - (Vollprofil) ist sein engster Freund
 - Die beiden kennen sich seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen
 - Im Schuppen am Mönchsufer spielen sie Popsongs als Metal-Cover, Simon am Schlagzeug, Tristan an Gitarre oder Bass, und je kitschiger das Original, desto besser

@@ -19,7 +19,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Vollprofil
-- Hausbuch Blandovikastraße 4]])
 
 ## Verbunden mit
 - [[Glenhaven]] · [[Blandovikastraße]]

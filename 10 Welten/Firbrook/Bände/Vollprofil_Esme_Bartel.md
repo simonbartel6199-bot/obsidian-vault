@@ -15,7 +15,7 @@
 | **Name** | Esme Bartel |
 | **Geburtsdatum** | 23. August 2002 · 24 Jahre |
 | **Körpergröße** | 1,64 m |
-| **Wohnort** | Zunftgasse 14, Dachgeschoss, Neustadt (zur Miete) ([[Wohnungsbuch_Zunftgasse_14|Wohnungsbuch Zunftgasse 14]]) |
+| **Wohnort** | Zunftgasse 14, Dachgeschoss, Neustadt (zur Miete) ([[Wohnungsbuch_Zunftgasse_14\|Wohnungsbuch Zunftgasse 14]]) |
 | **Beruf und Arbeitgeber** | Floristin bei Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn |
 | **Beziehungsstatus** | On-off mit Frédérique MacRae, Tätowiererin |
 | **Zugehörigkeiten** | Freie evangelische Gemeinde, Kindergottesdienst und Dekoration · Firbrook HK, zweite Mannschaft der Frauen, Rückraum rechts, Nummer 87 |
@@ -196,7 +196,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
 | Kettentasche | Saint Laurent, schwarzes Leder mit Chevron-Steppung, Kettenriemen | Geschenk der Großmutter (Kapitel IV) | an der Schulter, nachts am Spiegel |
-| Schmuck | mehrreihige Goldkette, Creolen, Ohrpiercings, Nasenring ([[Kleiderschrank Esme Bartel#5 · Accessoires|Kleiderschrank 5]]) | trägt sie jeden Tag, auch im Laden | am Körper, sonst in der Schale am Waschbecken |
+| Schmuck | mehrreihige Goldkette, Creolen, Ohrpiercings, Nasenring ([[Kleiderschrank Esme Bartel#5 · Accessoires\|Kleiderschrank 5]]) | trägt sie jeden Tag, auch im Laden | am Körper, sonst in der Schale am Waschbecken |
 | Sonnenbrille | große eckige Form, schwarz glänzend | auch im Winter, auch bei Schnee | im Haar |
 | Floristenmesser | Klappmesser mit Holzgriff | aus der Ausbildung, von Kira Pendleton | in der Schürzentasche |
 | Handy | Hülle mit Trockenblumen, selbst gemacht | Akku nie über 30 % | in der Hand |

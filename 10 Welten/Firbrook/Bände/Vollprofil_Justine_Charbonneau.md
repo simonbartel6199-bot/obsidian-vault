@@ -15,7 +15,7 @@
 | **Name** | Justine Charbonneau |
 | **Geburtsdatum** | 14. Mai 2000 · 26 Jahre |
 | **Körpergröße** | 1,68 m |
-| **Wohnort** | Blandovikastraße 4, Glenhaven, am Westende beim Esunertosplatz, zur Miete ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]) |
+| **Wohnort** | Blandovikastraße 4, Glenhaven, am Westende beim Esunertosplatz, zur Miete ([[Hausbuch_Blandovikastrasse_4\|Hausbuch Blandovikastraße 4]]) |
 | **Beruf und Arbeitgeber** | Inhaberin des Café Justine, Litumaraplatz 4, Neustadt; an Rennwochenenden mit einem Kaffeewagen am Glenhaven Ring |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Eisenbahnfreunde Firbrook, Fördermitglied |
@@ -213,7 +213,7 @@
 | Camper | Ahorn Camp CV 560, „Petit Four“, Kastenwagen auf Renault Master, Baujahr 2026 | 5,68 × 2,08 × 2,60 m, zGG 3.500 kg; Heckbett 190 × 134 cm, hochklappbar, darunter großer Heckstauraum; Küche mit 2-Flammen-Kochfeld, Kühlschrank 70 l; Bad mit Kassettentoilette; Truma Combi 4; 2026 als Vorführwagen gekauft, bezahlt | vor dem Haus, Blandovikastraße 4 |
 | Kaffeewagen | Citroën Typ H (HY), Wellblech-Kastenwagen, umgebaut zum Kaffeemobil | rund 4,26 m lang, 2,30 m hoch; Verkaufsklappe an der Seite, Siebträger und Vitrine im Laderaum, Creme und Rosa lackiert | außerhalb der Saison unter dem Carport neben dem Haus in Glenhaven; an Rennwochenenden im Fahrerlager |
 | Siebträgermaschine | zwei Gruppen | für sie läuft noch der Kredit (Kapitel IV) | im Café hinter dem Tresen |
-| Küchenmaschine | KitchenAid Artisan 5KSM175PSEBK, Gusseisen Schwarz | Rührschüsseln aus Edelstahl, 4,8 l und 3 l; für die Teige fürs Wochenende | Küche zu Hause, Blandovikastraße 4 ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]) |
+| Küchenmaschine | KitchenAid Artisan 5KSM175PSEBK, Gusseisen Schwarz | Rührschüsseln aus Edelstahl, 4,8 l und 3 l; für die Teige fürs Wochenende | Küche zu Hause, Blandovikastraße 4 ([[Hausbuch_Blandovikastrasse_4\|Hausbuch Blandovikastraße 4]]) |
 | Siebträgermaschine für zu Hause | Sage the Barista Express (SES875BSS), gebürsteter Edelstahl | mit eingebautem Mahlwerk und Milchdüse | Küche zu Hause, Blandovikastraße 4 |
 | Rezeptbuch des Vaters | handgeschriebene Kladde von Didier Charbonneau, Einband fleckig von Butter | seine Rezepte aus über dreißig Jahren im Grand Hôtel, dazwischen ihre Randnotizen; er hat es ihr zur Eröffnung des Cafés geschenkt | in der Backstube im Regal neben der Waage |
 | Kamera | Leica Q3 43 | Vollformat-Kompaktkamera, 60,3 MP, fest verbautes APO-Summicron 1:2/43 mm | über der Schulter; im Café am Haken neben dem Tresen |

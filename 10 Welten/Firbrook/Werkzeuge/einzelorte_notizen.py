@@ -20,6 +20,11 @@ ERZ = os.path.join(WELT, 'Erz채hlgrundlagen')  # Erz채hlgrundlagen: Dokumente f�
 STICH = os.path.join(WELT, 'Stichworte')
 sys.path.insert(0, HIER)
 import natur_notizen as NN
+
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein gesch체tzter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
 clean, plain = NN.clean, NN.plain
 
 GRUPPE = [(r'Almh체tte', 'Almh체tten (Gebirge)'), (r'Berggasthaus', 'Berggasth채user (Gebirge)'), (r'Teehaus', 'Teeh채user (Gebirge)'),
@@ -44,7 +49,7 @@ def zeilen(text, abschnitt):
     out = []
     for l in z[i:j]:
         if l.startswith('| **'):
-            out.append([plain(c).strip().strip('*').strip() for c in l.strip('|').split('|')])
+            out.append([plain(c).strip().strip('*').strip() for c in _zellen(l.strip('|'))])
     return out
 
 

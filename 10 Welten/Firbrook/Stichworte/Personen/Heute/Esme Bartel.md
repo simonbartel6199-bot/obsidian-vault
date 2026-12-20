@@ -19,10 +19,9 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Vollprofil
-- Wohnungsbuch Zunftgasse 14]])
 
 ## Verbunden mit
-- [[Neustadt]] · [[Zunftgasse]]
+- [[Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

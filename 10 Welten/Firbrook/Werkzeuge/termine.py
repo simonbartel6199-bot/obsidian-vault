@@ -13,6 +13,11 @@ Wochentage („Dienstags“, „Montag bis Donnerstag“, „Samstags und sonnta
 („Mai bis September“, „Juli und August“, „Mitte September bis Mitte März“). Was nicht passt, meldet `pruefen`."""
 import os, re, sys, datetime as dt
 
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
+
 HIER = os.path.dirname(os.path.abspath(__file__))
 ERZ = os.path.join(HIER, "..", "Erzählgrundlagen")
 MON = {m: i for i, m in enumerate(["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september",
@@ -70,7 +75,7 @@ def ferien():
         i = t.find("### Schulferien")
         for l in t[i:].split("\n")[1:]:
             if l.startswith("## "): break
-            c = [x.strip() for x in l.strip("|").split("|")]
+            c = [x.strip() for x in _zellen(l.strip("|"))]
             if len(c) == 5 and re.match(r"\d{4}/\d{2}", c[0]):
                 for art, feld in zip(("sommer", "herbst", "weihnacht", "oster"), c[1:]):
                     m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})?–(\d{2})\.(\d{2})\.(\d{4})", feld)

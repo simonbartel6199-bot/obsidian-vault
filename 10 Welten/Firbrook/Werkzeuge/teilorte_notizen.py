@@ -14,6 +14,11 @@ Aufruf: python3 teilorte_notizen.py   (nach bauwerke_notizen.py)
 """
 import json, os, re, sys
 
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
+
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 BAND = os.path.join(WELT, 'Bände')
@@ -67,7 +72,7 @@ def saetze(text):
         if z.startswith('#') or z.startswith('|---'): continue
         z = plain(z).strip().lstrip('-> ').strip()
         if z.startswith('|'):
-            out += [c.strip() for c in z.strip('|').split('|') if len(c.strip()) > 20]; continue
+            out += [c.strip() for c in _zellen(z.strip('|')) if len(c.strip()) > 20]; continue
         out += [s.strip() for s in re.split(r'(?<=[.!?])\s+(?=[A-ZÄÖÜ„])', z) if s.strip()]
     return out
 

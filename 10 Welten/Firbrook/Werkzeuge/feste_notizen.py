@@ -20,6 +20,11 @@ STICH = os.path.join(WELT, 'Stichworte')
 ZIEL = os.path.join(STICH, 'Feste und Bräuche')
 sys.path.insert(0, HIER)
 import natur_notizen as NN
+
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
 clean, plain = NN.clean, NN.plain
 TR = 'Terminregister'
 
@@ -96,7 +101,7 @@ def main():
     for l in alle[TR].split('\n'):
         if re.match(r'^#{2,3} ', l): h = clean(l.lstrip('#')); continue
         if l.startswith('|') and not l.startswith('|---'):
-            cells = [c.strip() for c in l.strip('|').split('|')]
+            cells = [c.strip() for c in _zellen(l.strip('|'))]
             if cells[0] in ('Termin', 'Element'): kopf = cells; continue
             if kopf: rows.append((h, dict(zip(kopf, cells))))
     os.makedirs(ZIEL, exist_ok=True); n = 0; fehlt = []

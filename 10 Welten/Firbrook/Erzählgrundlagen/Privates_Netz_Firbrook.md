@@ -16,13 +16,13 @@
 
 | Person | ID | Rolle in der Gruppe | Kernmerkmale |
 |---|---|---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] (27) | FB-P-00849 | der Knoten: durch Schwester, Schulfreund und Ring mit den meisten verbunden | Notfallsanitäter, Feuerwehr, Tourenwagen; sarkastisch, Wortwitz; Schlagzeug |
-| [[Vollprofil_Esme_Bartel|Esme Bartel]] (24) | FB-P-01536 | über ihren Bruder dabei; Kundin bei Maëlle | Floristin, Handball, Kinderkirche; laut, herzlich, redet zuerst |
-| [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] (26) | FB-P-01540 | der Treffpunkt: ihr Café und ihr Kaffeewagen sind die Orte, an denen sich die meisten über den Weg laufen | Café Justine, Kaffeewagen im Fahrerlager, Camper; meldet sich zuerst, mit einem Foto |
-| [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] (28) | FB-P-01545 | am Rand, an zwei Orten dabei: im Café und am Ring | Boutique, Cuprennen für Racing Neelville; schnell, offen, flirtet gern |
-| [[Vollprofil_Tristan_Gallant|Tristan Gallant]] (27) | FB-P-01544 | die Brücke nach Glenhaven: Simons Freund, Justines Nachbar, über die Hunde mit Rhiannon | Softwareentwickler, Malamute Nuka; Gitarre und Bass; meldet sich selten, dann lang |
-| [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] (23) | FB-P-01551 | vom Hof in die Stadt: nach dem Markt im Café, im Winter mit dem Husky auf denselben Wegen wie Tristan | Landwirtin, Husky Bran; schlagfertig, spitzbübisch; Gitarre, eigene Songs |
-| [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]] (26) | FB-P-01556 | am äußersten Rand: mit der Gruppe nur über seine Schwester verbunden | Landwirt und Mechatroniker, Tüftler; trockener, später Humor; Bass |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] (27) | FB-P-00849 | der Knoten: durch Schwester, Schulfreund und Ring mit den meisten verbunden | Notfallsanitäter, Feuerwehr, Tourenwagen; sarkastisch, Wortwitz; Schlagzeug |
+| [[Vollprofil_Esme_Bartel\|Esme Bartel]] (24) | FB-P-01536 | über ihren Bruder dabei; Kundin bei Maëlle | Floristin, Handball, Kinderkirche; laut, herzlich, redet zuerst |
+| [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] (26) | FB-P-01540 | der Treffpunkt: ihr Café und ihr Kaffeewagen sind die Orte, an denen sich die meisten über den Weg laufen | Café Justine, Kaffeewagen im Fahrerlager, Camper; meldet sich zuerst, mit einem Foto |
+| [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] (28) | FB-P-01545 | am Rand, an zwei Orten dabei: im Café und am Ring | Boutique, Cuprennen für Racing Neelville; schnell, offen, flirtet gern |
+| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] (27) | FB-P-01544 | die Brücke nach Glenhaven: Simons Freund, Justines Nachbar, über die Hunde mit Rhiannon | Softwareentwickler, Malamute Nuka; Gitarre und Bass; meldet sich selten, dann lang |
+| [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] (23) | FB-P-01551 | vom Hof in die Stadt: nach dem Markt im Café, im Winter mit dem Husky auf denselben Wegen wie Tristan | Landwirtin, Husky Bran; schlagfertig, spitzbübisch; Gitarre, eigene Songs |
+| [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] (26) | FB-P-01556 | am äußersten Rand: mit der Gruppe nur über seine Schwester verbunden | Landwirt und Mechatroniker, Tüftler; trockener, später Humor; Bass |
 
 ## 2 · Notation
 

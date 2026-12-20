@@ -66,16 +66,16 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 
 | Ort | So sagt man | Woher |
 |---|---|---|
-| [[Stadion (Kirchacker)|Stadion]] | **der Acker** | Bevor Firbrook Athletic in der höchsten Liga spielte, machten Winter und Wetter das Spielfeld Jahr für Jahr zum Acker. |
-| [[Arena (Unterstadt)|Arena]] | **der Ofen** | Drinnen ist es laut und heiß, abends glüht sie von außen. |
+| [[Stadion (Kirchacker)\|Stadion]] | **der Acker** | Bevor Firbrook Athletic in der höchsten Liga spielte, machten Winter und Wetter das Spielfeld Jahr für Jahr zum Acker. |
+| [[Arena (Unterstadt)\|Arena]] | **der Ofen** | Drinnen ist es laut und heiß, abends glüht sie von außen. |
 | [[Hauptplatz]] | **die Mitte** | Hier trifft man sich. |
-| [[Rennstrecke mit ihren Bauten (Tal)|Rennstrecke]] | **der Ring** | kurz für Glenhaven Ring |
+| [[Rennstrecke mit ihren Bauten (Tal)\|Rennstrecke]] | **der Ring** | kurz für Glenhaven Ring |
 
 **Redewendungen.**
 
 | Redewendung | Bedeutung | Woher |
 |---|---|---|
-| **den Hebel umlegen** | endlich anfangen | Am 1. Advent 1900 legte Euan MacNicol auf dem Markt den Hebel um, und die ersten elektrischen Lampen des Tals gingen über dem [[Weihnachtsmarkt der Stadt|Weihnachtsmarkt]] an. |
+| **den Hebel umlegen** | endlich anfangen | Am 1. Advent 1900 legte Euan MacNicol auf dem Markt den Hebel um, und die ersten elektrischen Lampen des Tals gingen über dem [[Weihnachtsmarkt der Stadt\|Weihnachtsmarkt]] an. |
 | **„Wenn der Reiter umgeht, bleib unten.“** | bei Unwetter und Lawinengefahr nicht über den Pass; nichts riskieren | aus der Sage vom schwarzen Reiter am [[Salzpass]] |
 | **über den Pass sein** | vorbei, fort: „Der Sommer ist über den Pass.“ | von den Säumern, die mit ihren Waren über die Pässe zogen |
 | **vor der Mette** | gerade noch rechtzeitig: „Das schaff ich noch vor der Mette.“ | Bis zur Christmette muss im Advent alles fertig sein. |
@@ -106,15 +106,15 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 
 ### 1.7 · Die sieben
 
-| Figur | Sprache laut [[Vollprofile|Vollprofil]] |
+| Figur | Sprache laut [[Vollprofile\|Vollprofil]] |
 |---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] | Hochdeutsch, ohne Dialekt; am Boxenfunk mit seinem Renningenieur Cole Bobby grundsätzlich Englisch |
-| [[Vollprofil_Esme_Bartel|Esme Bartel]] | Hochdeutsch, ohne Dialekt |
-| [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] | Hochdeutsch mit Firbrooker Einschlag |
-| [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] | Hochdeutsch mit Firbrooker Einschlag; aufgeregt kommt der Neelviller Einschlag durch |
-| [[Vollprofil_Tristan_Gallant|Tristan Gallant]] | Hochdeutsch mit Firbrooker Einschlag |
-| [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] | Hochdeutsch mit Firbrooker Einschlag, dazu gälische Wörter von Nuala |
-| [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]] | Hochdeutsch mit Firbrooker Einschlag; versteht Gälisch, spricht es nicht |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | Hochdeutsch, ohne Dialekt; am Boxenfunk mit seinem Renningenieur Cole Bobby grundsätzlich Englisch |
+| [[Vollprofil_Esme_Bartel\|Esme Bartel]] | Hochdeutsch, ohne Dialekt |
+| [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] | Hochdeutsch mit Firbrooker Einschlag |
+| [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] | Hochdeutsch mit Firbrooker Einschlag; aufgeregt kommt der Neelviller Einschlag durch |
+| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | Hochdeutsch mit Firbrooker Einschlag |
+| [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | Hochdeutsch mit Firbrooker Einschlag, dazu gälische Wörter von Nuala |
+| [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | Hochdeutsch mit Firbrooker Einschlag; versteht Gälisch, spricht es nicht |
 
 **Welche Marker** jede Figur benutzt, legt Kapitel 2 mit dem Referenzsatz fest.
 
@@ -128,13 +128,13 @@ Jede Figur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen. Die Vari
 
 | Figur | Variante | Was verändert ist |
 |---|---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] | „Ich weiß nicht, ob wir das heute noch schaffen.“ | nichts — Hochdeutsch |
-| [[Vollprofil_Esme_Bartel|Esme Bartel]] | „Ich weiß nicht, ob wir das heute noch schaffen.“ | nichts — Hochdeutsch |
-| [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] | „Ich weiß nich, ob wir das heute noch schaffen.“ | nich |
-| [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] | ruhig: „Ich weiß nich, ob wir dat heute noch schaffen.“ · aufgeregt: „Ich weiß nich, ob mer dat heute noch schaffen.“ | nich, dat; aufgeregt dazu mer (Neelviller Einschlag) |
-| [[Vollprofil_Tristan_Gallant|Tristan Gallant]] | „Ich weiß nich, ob mer das heute noch schaffen.“ | nich, mer |
-| [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] | „Ich weiß nich, ob wir dat heute noch schaffen. *Dar fia!*“ | nich, dat; gälischer Ausruf von Nuala |
-| [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]] | „Weiß nich, ob wir dat heute noch schaffen.“ | ohne „Ich“, nich, dat |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | „Ich weiß nicht, ob wir das heute noch schaffen.“ | nichts — Hochdeutsch |
+| [[Vollprofil_Esme_Bartel\|Esme Bartel]] | „Ich weiß nicht, ob wir das heute noch schaffen.“ | nichts — Hochdeutsch |
+| [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] | „Ich weiß nich, ob wir das heute noch schaffen.“ | nich |
+| [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] | ruhig: „Ich weiß nich, ob wir dat heute noch schaffen.“ · aufgeregt: „Ich weiß nich, ob mer dat heute noch schaffen.“ | nich, dat; aufgeregt dazu mer (Neelviller Einschlag) |
+| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | „Ich weiß nich, ob mer das heute noch schaffen.“ | nich, mer |
+| [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | „Ich weiß nich, ob wir dat heute noch schaffen. *Dar fia!*“ | nich, dat; gälischer Ausruf von Nuala |
+| [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | „Weiß nich, ob wir dat heute noch schaffen.“ | ohne „Ich“, nich, dat |
 
 ---
 
@@ -174,7 +174,7 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 | Figur | Wem gegenüber | Anrede |
 |---|---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] | Patienten in der Sprechstunde, in der Rollenden Praxis und auf dem RTW | Sie |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | Patienten in der Sprechstunde, in der Rollenden Praxis und auf dem RTW | Sie |
 
 ---
 
@@ -186,23 +186,23 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 | Figur | Domäne | woher | Fachleitfaden |
 |---|---|---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] | Feuerwehr | Ehrenamt: Brandmeister und Gruppenführer an der Hauptwache, Maschinist, Vorbeugender Brandschutz | [[Fachleitfaden_Feuerwehr_Firbrook]] |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | Feuerwehr | Ehrenamt: Brandmeister und Gruppenführer an der Hauptwache, Maschinist, Vorbeugender Brandschutz | [[Fachleitfaden_Feuerwehr_Firbrook]] |
 | | Rettungsdienst und Notfallmedizin | Beruf: Notfallsanitäter in der Hausarztpraxis; Ehrenamt auf dem RTW |  |
 | | Motorsport | Fahrer bei Firglen Racing |  |
 | | Musik | Band der Gemeinde, Metal-Cover mit Tristan |  |
-| [[Vollprofil_Esme_Bartel|Esme Bartel]] | Floristik | Beruf: Floristin bei Blumen Pendleton |  |
+| [[Vollprofil_Esme_Bartel\|Esme Bartel]] | Floristik | Beruf: Floristin bei Blumen Pendleton |  |
 | | Handball | Spielerin, Firbrook HK, zweite Mannschaft der Frauen |  |
-| [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] | Gastronomie | Beruf: Inhaberin des Café Justine, Kaffeewagen am Ring |  |
-| [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] | Mode und Einzelhandel | Beruf: Inhaberin der Boutique Maëlle |  |
+| [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] | Gastronomie | Beruf: Inhaberin des Café Justine, Kaffeewagen am Ring |  |
+| [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] | Mode und Einzelhandel | Beruf: Inhaberin der Boutique Maëlle |  |
 | | Motorsport | Fahrerin im Cuprennen, Racing Neelville |  |
 | | Laufen | Lauftreff des Laufclubs Wiek, donnerstags |  |
-| [[Vollprofil_Tristan_Gallant|Tristan Gallant]] | Softwareentwicklung | Beruf: Softwareentwickler |  |
+| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | Softwareentwicklung | Beruf: Softwareentwickler |  |
 | | Musik | Metal-Cover mit Simon |  |
 | | Hunde und Skijöring | Malamute Nuka; Skijöring auf den Feldwegen |  |
-| [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] | Landwirtschaft | Beruf: Landwirtin; Studium der Agrarwissenschaften |  |
+| [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | Landwirtschaft | Beruf: Landwirtin; Studium der Agrarwissenschaften |  |
 | | Musik | Gitarre, eigene Songs |  |
 | | Hunde und Skijöring | Husky Bran; die Hütehunde des Hofs, Arbeit mit ihnen bei Iolo Asselin gelernt; Skijöring mit Tristan |  |
-| [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]] | Landwirtschaft | Beruf: Landwirt |  |
+| [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | Landwirtschaft | Beruf: Landwirt |  |
 | | Land- und Baumaschinentechnik | Ausbildung zum Mechatroniker |  |
 | | Musik | Bass in einer Blues- und Countryband |  |
 | | Hunde | die Hütehunde des Hofs, Bran |  |
@@ -214,8 +214,8 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 | Motorsport | Simon, Maëlle | verschiedene Serien am selben Ring: Typen und Strecke gleich, Reglement und Team verschieden |
 | Landwirtschaft | Rhiannon, Cilian | derselbe Hof; sie die Weide und das Vieh, er die Maschinen |
 | Hunde | Tristan, Rhiannon, Cilian | Tristan mit dem Malamute, die beiden mit Bran und den Hütehunden des Hofs |
-| Skijöring | Tristan, Rhiannon | dieselben Feldwege im Winter, er mit dem Malamute, sie mit dem Husky ([[Privates_Netz_Firbrook|Privates Netz]]) |
-| Musik | Simon, Tristan, Rhiannon, Cilian | jeder in seiner Musik; was die anderen spielen, wissen sie nur zum Teil ([[Privates_Netz_Firbrook|Privates Netz]]) |
+| Skijöring | Tristan, Rhiannon | dieselben Feldwege im Winter, er mit dem Malamute, sie mit dem Husky ([[Privates_Netz_Firbrook\|Privates Netz]]) |
+| Musik | Simon, Tristan, Rhiannon, Cilian | jeder in seiner Musik; was die anderen spielen, wissen sie nur zum Teil ([[Privates_Netz_Firbrook\|Privates Netz]]) |
 
 ### 4.3 · Die übrigen Domänen der Welt
 
@@ -231,10 +231,10 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 | Medium | Art | Wann | Was alle daraus wissen | Quelle |
 |---|---|---|---|---|
-| **Firbrook Herald** | Tageszeitung, gedruckt und im Netz | montags bis samstags, morgens um fünf; im Netz den Tag über | den Aufmacher, den Pegel, die Polizeimeldungen („Aus dem Dienstbuch“), die Beschlüsse des Rats, Todesanzeigen, Sport, „Gefragt am Untertor“, „Was der Säumer sah“ | [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung|TB Kultur und Medien, Kap. 9]] |
-| **Firbrook Woche** | kostenloses Anzeigenblatt | mittwochs, in jedem Briefkasten | Kleinanzeigen, Termine der Woche, amtliche Bekanntmachungen, Vereinsnachrichten, Glückwünsche, Nachrufe | [[Themenband_Kultur_und_Medien#10 · Das Wochenblatt|Kap. 10]] |
-| **Antenne Firwater** | Lokalradio, UKW, DAB+, Netz | rund um die Uhr, live 5–21 Uhr; Nachrichten aus dem Tal zur halben Stunde | Pass- und Straßenlage, Sperrungen, Lawinenbericht, Geburtstagsgrüße, Heimspiele live, „Der Adventskalender“ | [[Themenband_Kultur_und_Medien#11 · Das Lokalradio|Kap. 11]] |
-| **Kanal 9** | Lokalfernsehen, Glasfaser und Netz | täglich 6–22:30 Uhr; Abendschau um 18 Uhr | Abendschau, Sport, Gipfelwetter, „Ratssaal live“ am Mittwoch, Gottesdienst am Sonntag | [[Themenband_Kultur_und_Medien#12 · Das Lokalfernsehen|Kap. 12]] |
+| **Firbrook Herald** | Tageszeitung, gedruckt und im Netz | montags bis samstags, morgens um fünf; im Netz den Tag über | den Aufmacher, den Pegel, die Polizeimeldungen („Aus dem Dienstbuch“), die Beschlüsse des Rats, Todesanzeigen, Sport, „Gefragt am Untertor“, „Was der Säumer sah“ | [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung\|TB Kultur und Medien, Kap. 9]] |
+| **Firbrook Woche** | kostenloses Anzeigenblatt | mittwochs, in jedem Briefkasten | Kleinanzeigen, Termine der Woche, amtliche Bekanntmachungen, Vereinsnachrichten, Glückwünsche, Nachrufe | [[Themenband_Kultur_und_Medien#10 · Das Wochenblatt\|Kap. 10]] |
+| **Antenne Firwater** | Lokalradio, UKW, DAB+, Netz | rund um die Uhr, live 5–21 Uhr; Nachrichten aus dem Tal zur halben Stunde | Pass- und Straßenlage, Sperrungen, Lawinenbericht, Geburtstagsgrüße, Heimspiele live, „Der Adventskalender“ | [[Themenband_Kultur_und_Medien#11 · Das Lokalradio\|Kap. 11]] |
+| **Kanal 9** | Lokalfernsehen, Glasfaser und Netz | täglich 6–22:30 Uhr; Abendschau um 18 Uhr | Abendschau, Sport, Gipfelwetter, „Ratssaal live“ am Mittwoch, Gottesdienst am Sonntag | [[Themenband_Kultur_und_Medien#12 · Das Lokalfernsehen\|Kap. 12]] |
 
 **Von außen** kommen die Seiten zu Land und Welt im Herald und die Nachrichten zur vollen Stunde im Radio.
 

@@ -20,6 +20,11 @@ import json, sys, os, re, math, random, hashlib, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sport_gemeinsam as SG
 
+def _zellen(z):
+    """Tabellenzeile in Zellen; ein geschützter Strich \\| (Link mit Anzeigetext) trennt nicht."""
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", z)]
+
+
 HIER = os.path.dirname(os.path.abspath(__file__))
 BAENDE = os.path.join(HIER, "..", "Bände")
 ERZ = os.path.join(HIER, "..", "Erzählgrundlagen")
@@ -119,9 +124,9 @@ def kader(key):
         label = ""; spalten = None
         for l in teil.split("\n"):
             if re.fullmatch(r"\*\*[^*|]+\*\*\s*", l.strip()): label = l.strip().strip("*")
-            if l.startswith("| Nr."): spalten = [x.strip() for x in l.strip().strip("|").split("|")]; continue
+            if l.startswith("| Nr."): spalten = [x.strip() for x in _zellen(l.strip().strip("|"))]; continue
             if l.startswith("|") and spalten and re.match(r"^\|\s*\d+\s*\|", l):
-                c = [x.strip() for x in l.strip().strip("|").split("|")]
+                c = [x.strip() for x in _zellen(l.strip().strip("|"))]
                 name = re.sub(r"\(.*?\)", "", c[1]).replace("*", "").strip()
                 pos = c[spalten.index("Position")] if "Position" in spalten and spalten.index("Position") < len(c) else label
                 out.append((name, pos))
@@ -340,7 +345,7 @@ def pokaltermine(titel, saison):
     rows = []
     for l in txt[j:].split("\n")[4:]:
         if not l.startswith("|"): break
-        c = [x.strip() for x in l.strip("|").split("|")]
+        c = [x.strip() for x in _zellen(l.strip("|"))]
         m2 = re.findall(r"(\d\d)\.", c[2]); yy = re.search(r"(\d{4})", c[2]).group(1); mm = m2[-1]
         tage = [dt.date(int(yy), int(mm), int(t)) for t in m2[:-1]]
         rows.append((c[0], tage))

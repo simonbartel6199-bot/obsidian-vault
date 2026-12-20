@@ -19,9 +19,9 @@
 | Wert | Regel |
 |---|---|
 | **Datum und Uhrzeit** | der Moment, in dem die Geschichte begonnen wird |
-| **Figur** | [[Vollprofil_Simon_Bartel|Simon Bartel]] |
-| **Ort** | wo Simon zu dieser Zeit ist: nach seinem Eintrag in den [[Persoenliche_Terminkalender|Persönlichen Terminkalendern]] und dem Tagesablauf im Vollprofil, Kapitel XIV (Praxis, Wache, zu Hause, Ring) |
-| **Tag davor** | aus den Persönlichen Terminkalendern und dem [[Terminkalender]]; gibt es schon Einträge in der [[Chronik_Firbrook|Chronik]], von dort |
+| **Figur** | [[Vollprofil_Simon_Bartel\|Simon Bartel]] |
+| **Ort** | wo Simon zu dieser Zeit ist: nach seinem Eintrag in den [[Persoenliche_Terminkalender\|Persönlichen Terminkalendern]] und dem Tagesablauf im Vollprofil, Kapitel XIV (Praxis, Wache, zu Hause, Ring) |
+| **Tag davor** | aus den Persönlichen Terminkalendern und dem [[Terminkalender]]; gibt es schon Einträge in der [[Chronik_Firbrook\|Chronik]], von dort |
 | **Was als Nächstes ansteht** | die nächsten Termine aus denselben Kalendern |
 | **Stand der Welt** | die Chroniken: was zuletzt passiert ist, die letzten Einsätze, Rennen und Spiele |
 
@@ -37,13 +37,13 @@
 
 | Figur | Geburtsdatum | Rolle im Tal | Rolle in der Gruppe |
 |---|---|---|---|
-| [[Vollprofil_Simon_Bartel|Simon Bartel]] | 6. Januar 1999 | Notfallsanitäter in der Praxis Dr. Côté, Feuerwehr, Tourenwagen für Firglen Racing | der Knoten |
-| [[Vollprofil_Esme_Bartel|Esme Bartel]] | 23. August 2002 | Floristin bei Blumen Pendleton, Handball, Kinderkirche | über ihren Bruder dabei |
-| [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] | 14. Mai 2000 | Inhaberin des Café Justine, Kaffeewagen im Fahrerlager | der Treffpunkt |
-| [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] | 17. Mai 1998 | Inhaberin der Boutique Maëlle, Cuprennen für Racing Neelville | am Rand, im Café und am Ring |
-| [[Vollprofil_Tristan_Gallant|Tristan Gallant]] | 2. Oktober 1999 | Softwareentwickler im Homeoffice | die Brücke nach Glenhaven |
-| [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] | 14. März 2003 | Landwirtin auf dem MacPherson-Hof | vom Hof in die Stadt |
-| [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]] | 9. Oktober 2000 | Landwirt auf dem MacPherson-Hof | am äußersten Rand |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | 6. Januar 1999 | Notfallsanitäter in der Praxis Dr. Côté, Feuerwehr, Tourenwagen für Firglen Racing | der Knoten |
+| [[Vollprofil_Esme_Bartel\|Esme Bartel]] | 23. August 2002 | Floristin bei Blumen Pendleton, Handball, Kinderkirche | über ihren Bruder dabei |
+| [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] | 14. Mai 2000 | Inhaberin des Café Justine, Kaffeewagen im Fahrerlager | der Treffpunkt |
+| [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] | 17. Mai 1998 | Inhaberin der Boutique Maëlle, Cuprennen für Racing Neelville | am Rand, im Café und am Ring |
+| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | 2. Oktober 1999 | Softwareentwickler im Homeoffice | die Brücke nach Glenhaven |
+| [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | 14. März 2003 | Landwirtin auf dem MacPherson-Hof | vom Hof in die Stadt |
+| [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | 9. Oktober 2000 | Landwirt auf dem MacPherson-Hof | am äußersten Rand |
 
 ---
 
@@ -51,13 +51,13 @@
 
 | Figur | Adresse | Ort | Haus |
 |---|---|---|---|
-| Simon Bartel | Mönchsufer 54 | Klosterbrunn | [[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]] |
-| Esme Bartel | Zunftgasse 14, Dachgeschoss | Neustadt | [[Wohnungsbuch_Zunftgasse_14|Wohnungsbuch Zunftgasse 14]] |
-| Justine Charbonneau | Blandovikastraße 4 | Glenhaven | [[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]] |
-| Maëlle Thibodeau | Groppenstraße 14 | Fischerwiek | [[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]] |
-| Tristan Gallant | Blandovikastraße 3 | Glenhaven | [[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]] |
-| Rhiannon MacPherson | MacPherson-Hof | Südwesten jenseits der Firwater | [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]] |
-| Cilian MacPherson | MacPherson-Hof | Südwesten jenseits der Firwater | [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]] |
+| Simon Bartel | Mönchsufer 54 | Klosterbrunn | [[Hausbuch_Moenchsufer_54\|Hausbuch Mönchsufer 54]] |
+| Esme Bartel | Zunftgasse 14, Dachgeschoss | Neustadt | [[Wohnungsbuch_Zunftgasse_14\|Wohnungsbuch Zunftgasse 14]] |
+| Justine Charbonneau | Blandovikastraße 4 | Glenhaven | [[Hausbuch_Blandovikastrasse_4\|Hausbuch Blandovikastraße 4]] |
+| Maëlle Thibodeau | Groppenstraße 14 | Fischerwiek | [[Hausbuch_Groppenstrasse_14\|Hausbuch Groppenstraße 14]] |
+| Tristan Gallant | Blandovikastraße 3 | Glenhaven | [[Hausbuch_Blandovikastrasse_3\|Hausbuch Blandovikastraße 3]] |
+| Rhiannon MacPherson | MacPherson-Hof | Südwesten jenseits der Firwater | [[Hausbuch_MacPherson_Hof\|Hausbuch MacPherson-Hof]] |
+| Cilian MacPherson | MacPherson-Hof | Südwesten jenseits der Firwater | [[Hausbuch_MacPherson_Hof\|Hausbuch MacPherson-Hof]] |
 
 ---
 
@@ -159,12 +159,12 @@
 | Kalender | Was er beantwortet |
 |---|---|
 | [[Terminkalender]] | was an einem Tag in Firbrook öffentlich läuft, mit Regel für jedes Jahr |
-| [[Persoenliche_Terminkalender|Persönliche Terminkalender]] | wo die sieben an einem Tag sind: Arbeit, Dienste, Übungen, Rennen, Vereine |
+| [[Persoenliche_Terminkalender\|Persönliche Terminkalender]] | wo die sieben an einem Tag sind: Arbeit, Dienste, Übungen, Rennen, Vereine |
 | [[Terminregister]] | alle Feste und Veranstaltungen der Bände, noch ohne Datum |
 | [[Rennkalender]] | die Rennwochenenden am Ring, Sommer 2027 und 2028 |
-| [[Spielplaene|Spielpläne]] | die Spieltage von Fußball, Handball und Eishockey, Saison 2026/27 und 2027/28 |
-| [[Organisationsband_Feuerwehr#14 · Übungskalender|Organisationsband Feuerwehr, Kapitel 14]] | die Übungsdienste der Wehr |
-| [[Tagesblatt_Firbrook|Tagesblatt]] | Wetter, Spiele aus dem Tal und Rennen der nächsten sieben Tage (Vorschlag) |
+| [[Spielplaene\|Spielpläne]] | die Spieltage von Fußball, Handball und Eishockey, Saison 2026/27 und 2027/28 |
+| [[Organisationsband_Feuerwehr#14 · Übungskalender\|Organisationsband Feuerwehr, Kapitel 14]] | die Übungsdienste der Wehr |
+| [[Tagesblatt_Firbrook\|Tagesblatt]] | Wetter, Spiele aus dem Tal und Rennen der nächsten sieben Tage (Vorschlag) |
 
 ### Schulferien
 
