@@ -21,8 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erstkraft der Praxis von Dr
 - Côté; hält Dienstplan, Abrechnung und Labor zusammen und macht nachmittags die Hausbesuche in Kirchacker, wenn die Ärztin mit der Rollenden Praxis in den Dörfern ist
 - Dienstags und donnerstags abends steht sie als Skip im Curling Club auf dem Eis
-- Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Catalina Madden|Kurzprofile Praxis Dr
-- Côté]]
+- Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Catalina Madden|Kurzprofile Praxis Dr. Côté]]
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Dr. Valérie Côté]] · [[Isabelle Bertrand]] · [[Josephine Laurent]] · [[Kayleigh O'Brien]]

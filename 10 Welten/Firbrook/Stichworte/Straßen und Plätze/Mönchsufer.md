@@ -79,6 +79,8 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
 - [[Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook#Simon Bartel]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Wetter]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
 - [[Vollprofil_Esme_Bartel]]

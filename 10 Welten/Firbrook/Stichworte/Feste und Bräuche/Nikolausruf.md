@@ -38,6 +38,8 @@ Zur vollen Stunde den Nikolausruf, die eigene kurze Melodie der Kathedrale aus a
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Ein Tag im Advent · die Verkäuferin vom Markt]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Täglich]]
   - [[Terminkalender#Dezember]]

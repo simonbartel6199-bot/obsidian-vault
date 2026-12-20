@@ -68,6 +68,8 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
 - [[Stadtbuch]]
   - [[Stadtbuch#Entfernungen]]
   - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Kitas]]

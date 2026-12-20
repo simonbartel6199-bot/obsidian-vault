@@ -60,6 +60,8 @@ vom Fuß des Hügels in einem weiten Bogen durch das Torhaus bis zum Zwingertor
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Was hilft]]
   - [[Organisationsband_Polizei#Der Weg zur Burg]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#April]]
   - [[Terminkalender#Dezember]]

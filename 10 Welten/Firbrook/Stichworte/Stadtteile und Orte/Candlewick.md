@@ -64,6 +64,8 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Organisationsband_Polizei#Außenposten Candlewick]]
 - [[Ortsband_Glenhaven]]
   - [[Ortsband_Glenhaven#Zu Candlewick: Verwandtschaft]]
+- [[Sportchronik_Firbrook]]
+  - [[Sportchronik_Firbrook#Spielverläufe Candlewick HC]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Candlewick: klein und geliebt]]
 - [[Terminkalender]]

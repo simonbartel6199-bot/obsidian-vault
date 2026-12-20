@@ -21,9 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spielte von 1968 bis 1989 beim Firbrook HK, war Nationalspielerin und hörte nach dem ersten Meistertitel 1989 auf
 - Hört die Heimspiele der Frauen im Gemeinschaftsraum am Radio, weil sie dort lauter rufen darf als in der Arena
 - Kurzprofil: [[Kurzprofile_Familie_Bartel#Isabel Bartel|Kurzprofile Familie Bartel]]
-- Vollprofil]]) in der zweiten Mannschaft und ihr Enkel Simon Bartel ([[Vollprofil_Simon_Bartel
-- Vollprofil]]) am Glenhaven Ring ([[Kurzprofile_Familie_Bartel
-- Kurzprofile Familie Bartel]])
+- Vollprofil]]) in der zweiten Mannschaft und ihr Enkel Simon Bartel ([[Vollprofil_Simon_Bartel · Vollprofil]]) am Glenhaven Ring ([[Kurzprofile_Familie_Bartel · Kurzprofile Familie Bartel]])
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Firbrook HK]] · [[Simon Bartel]] · [[Glenhaven Ring GmbH]]

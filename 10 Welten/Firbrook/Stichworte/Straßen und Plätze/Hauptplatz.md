@@ -102,6 +102,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Was dort geschieht]]
   - … und 10 weitere Abschnitte
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Wetter]]
 - [[Terminkalender]]
   - [[Terminkalender#Täglich]]
   - [[Terminkalender#Wöchentlich]]

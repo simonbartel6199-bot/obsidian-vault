@@ -36,6 +36,8 @@ Lichterketten an den Lisenen und am Kragdach, der Zielturm trägt einen Stern au
   - [[Organisationsband_Rennstrecke#2 · Geschichte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Der Geschmack der Stadt]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

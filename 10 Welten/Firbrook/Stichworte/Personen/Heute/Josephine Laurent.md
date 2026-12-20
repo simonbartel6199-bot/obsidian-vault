@@ -21,8 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt im zweiten Jahr in der Praxis von Dr
 - Côté und kommt jeden Tag in einem anderen Kleid, die Sneaker in derselben Farbe
 - Malt Kindern nach der Blutabnahme eine kleine Blume aufs Pflaster
-- Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Josephine Laurent|Kurzprofile Praxis Dr
-- Côté]]
+- Kurzprofil: [[Kurzprofile_Praxis_Dr_Cote#Josephine Laurent|Kurzprofile Praxis Dr. Côté]]
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Catalina Madden]] · [[Dr. Valérie Côté]] · [[Isabelle Bertrand]] · [[Kayleigh O'Brien]]

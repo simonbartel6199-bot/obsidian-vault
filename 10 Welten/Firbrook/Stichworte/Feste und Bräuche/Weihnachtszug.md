@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Nikolauszug"]
-quelle: ["Stadtbuch", "Terminkalender", "Themenband_Kitas"]
+quelle: ["Stadtbuch", "Tagesblatt_Firbrook", "Terminkalender"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Weihnachtszug
@@ -30,6 +30,8 @@ Neelville bringt der Stadt Hofläden, den Dampfzug am Wochenende und den Weihnac
   - [[Terminregister#Advent und Weihnachten]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Zu Neelville: freundlich, mit altem Spott]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
   - [[Terminkalender#4 · Neelville]]

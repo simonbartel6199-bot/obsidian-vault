@@ -209,7 +209,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
 
-**Im Alltag.** Zu Fuß. Von der Zunftgasse bis zu Blumen Pendleton sind es rund 1,2 km, gut eine Viertelstunde quer durch die Neustadt und über die Brücke nach Klosterbrunn. Zur Dreifeldhalle sind es rund 650 m, keine zehn Minuten. Zur weißen Kirche am Steinarplatz braucht sie eine gute Viertelstunde. Bei Regen und Schnee nimmt sie die Straßenbahn, in Overknees auch bei trockenem Wetter. (Wege auf dem Stadtplan gemessen, Richtwerte.)
+**Im Alltag.** Zu Fuß. Von der Zunftgasse bis zu Blumen Pendleton sind es auf ihrem Weg durch Höfe und Durchgänge rund 1,2 km, gut eine Viertelstunde quer durch die Neustadt und über die Brücke nach Klosterbrunn. Zur Dreifeldhalle sind es rund 650 m, keine zehn Minuten. Zur weißen Kirche am Steinarplatz braucht sie eine gute Viertelstunde. Bei Regen und Schnee nimmt sie die Straßenbahn, in Overknees auch bei trockenem Wetter. (Wege auf dem Stadtplan gemessen, Richtwerte.)
 
 **Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: samstags die Blumen ins Pflegeheim am Feldrainweg 27a, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Volvo mit.
 

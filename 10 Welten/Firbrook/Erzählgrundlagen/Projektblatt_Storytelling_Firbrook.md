@@ -72,7 +72,7 @@
 | Simon | Mönchsufer 54 → Hauptwache, nachts | Volvo | rund 4,0 km | wenige Minuten |
 | Simon | abends zum Stadion, in die Arena, zum Eannaplatz | Straßenbahn | | |
 | Simon | an Rennwochenenden an den Ring | Reisemobil | | |
-| Esme | Zunftgasse → Blumen Pendleton | zu Fuß, bei Regen und Schnee Straßenbahn | rund 1,2 km | gut eine Viertelstunde |
+| Esme | Zunftgasse → Blumen Pendleton | zu Fuß, durch Höfe und Durchgänge, bei Regen und Schnee Straßenbahn | rund 1,2 km | gut eine Viertelstunde |
 | Esme | Zunftgasse → Dreifeldhalle | zu Fuß | rund 650 m | keine zehn Minuten |
 | Esme | Zunftgasse → weiße Kirche am Steinarplatz | zu Fuß | | eine gute Viertelstunde |
 | Esme | Zunftgasse → Mönchsufer 54, zum Yaris | zu Fuß | rund 1,3 km | |

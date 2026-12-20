@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Buch_der_kleinen_Vereine", "Kurzprofile_Freundeskreis_Justine_Maelle", "Terminkalender"]
+quelle: ["Buch_der_kleinen_Vereine", "Kurzprofile_Freundeskreis_Justine_Maelle", "Tagesblatt_Firbrook"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Adventskonzerte
@@ -31,6 +31,8 @@ Was sie nicht zeigt: dass sie mittags im leeren Musikraum das Solo aus dem Adven
   - [[Buch_der_kleinen_Vereine#Blaskapelle Neelville]]
 - [[Kurzprofile_Freundeskreis_Justine_Maelle]]
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#III · Wesen]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
   - [[Terminkalender#Im Jahr]]

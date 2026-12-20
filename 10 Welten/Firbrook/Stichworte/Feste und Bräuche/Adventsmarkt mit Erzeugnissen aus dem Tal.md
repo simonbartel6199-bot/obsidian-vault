@@ -34,6 +34,8 @@ An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugniss
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker#Der Adventsmarkt auf der Festwiese]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Weihnachten_und_Advent]]

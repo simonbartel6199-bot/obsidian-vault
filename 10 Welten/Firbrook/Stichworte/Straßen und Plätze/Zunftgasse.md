@@ -49,6 +49,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Stadtbuch#Im Jahreslauf]]
 - [[Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook#Esme Bartel]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Wetter]]
 - [[Terminkalender]]
   - [[Terminkalender#November]]
 - [[Terminregister]]

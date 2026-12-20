@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Bauwerksbuch_Burg", "Terminkalender", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
+quelle: ["Bauwerksbuch_Burg", "Tagesblatt_Firbrook", "Terminkalender"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Schlittenzug
@@ -28,6 +28,8 @@ Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Br
   - [[Bauwerksbuch_Burg#3.15 · Wohnturm 6 mit Weihnacht auf der Burg und Turmcafé]]
   - [[Bauwerksbuch_Burg#4.4 · Pferde und Schlitten]]
   - [[Bauwerksbuch_Burg#4.5 · Die Burg im Advent]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

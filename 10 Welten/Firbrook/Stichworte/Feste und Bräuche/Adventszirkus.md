@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Terminkalender", "Themenband_Weihnachten_und_Advent", "Viertelband_Kirchacker"]
+quelle: ["Tagesblatt_Firbrook", "Terminkalender", "Themenband_Weihnachten_und_Advent"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Adventszirkus
@@ -20,6 +20,8 @@ An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugniss
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Weihnachten_und_Advent]]

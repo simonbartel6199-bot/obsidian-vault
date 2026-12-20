@@ -63,6 +63,8 @@ In der Christnacht 1094 sind die Brüder zur Mette in der kleinen Kirche versamm
   - [[Organisationsband_Polizei#Jahreslauf]]
 - [[Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook#1.3 · Spitznamen und Redewendungen]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Kirchen_und_Glaube]]

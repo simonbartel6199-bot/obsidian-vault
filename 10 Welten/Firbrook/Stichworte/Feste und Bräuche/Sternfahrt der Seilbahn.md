@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Organisationsband_Bergbahnen", "Terminkalender", "Themenband_Nahverkehr"]
+quelle: ["Organisationsband_Bergbahnen", "Tagesblatt_Firbrook", "Terminkalender"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Sternfahrt der Seilbahn
@@ -32,6 +32,8 @@ Steht bei den Revisionen im April und November jeden Tag in den Stützen und hat
   - [[Organisationsband_Bergbahnen#6 · Personal]]
   - [[Organisationsband_Bergbahnen#9 · Abläufe]]
   - [[Organisationsband_Bergbahnen#11 · Kultur und Traditionen]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Nahverkehr]]

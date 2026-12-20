@@ -53,8 +53,11 @@ def wohnt(t):
     return ('Neustadt' if m and m.group(1)=='Altstadt' else m.group(1)) if m else None
 def satz(t):
     t=t.strip()
+    links=[]   # Links nicht zerschneiden: „[[… Dr. Côté]]“ enthält einen Punkt
+    t=re.sub(r'\[\[[^\]]*\]\]',lambda m:(links.append(m.group(0)) or f'\x00{len(links)-1}\x00'),t)
     parts=re.split(r'(?<=[.!?“])\s+(?=[A-ZÄÖÜ„])',t) if ' · ' not in t else t.split(' · ')
-    return [x.strip().rstrip('.') for x in parts if x.strip()]
+    zur=lambda x:re.sub(r'\x00(\d+)\x00',lambda m:links[int(m.group(1))],x)
+    return [zur(x.strip().rstrip('.')) for x in parts if x.strip()]
 ZWEI_PERSONEN={'Fiete Ahlers','Ilan Cohen','Femi Okafor','Ama Mensah'}  # von Simon bestätigt: je zwei Personen, eine wird umbenannt
 GILT_ALTER={'Lars Detlefsen':(47,'Ortsband_Neelville')}  # von Simon bestätigt: eine Person, Alter aus der Dorfwehr
 os.makedirs(OUT,exist_ok=True); n=0

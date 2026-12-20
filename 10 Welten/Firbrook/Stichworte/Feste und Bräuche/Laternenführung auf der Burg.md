@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Terminkalender"]
+quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Tagesblatt_Firbrook"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Laternenführung auf der Burg
@@ -33,6 +33,8 @@ Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und e
   - [[Bauwerksbuch_Burg#4.5 · Die Burg im Advent]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]

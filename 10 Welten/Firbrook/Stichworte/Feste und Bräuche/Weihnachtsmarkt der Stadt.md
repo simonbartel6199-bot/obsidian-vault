@@ -137,6 +137,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Stadtbuch#Der Geschmack der Stadt]]
   - [[Stadtbuch#Wer mit wem nicht redet]]
   - [[Stadtbuch#Die Fraktionen]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#November]]
   - [[Terminkalender#Dezember]]
