@@ -209,6 +209,12 @@ ganze Welt.
 **Das nächste allgemeine Ereignis steht immer da** — Fest, Markt, Saisonauftakt,
 Konzert. So sieht man jederzeit, wohin jemand spontan gehen könnte.
 
+**Nach Mitternacht gilt das Kalenderdatum.** Beginnt ein Kapitel nach Mitternacht, trägt
+seine Überschrift den neuen Tag. Läuft ein Strang über Mitternacht oder beginnt ein
+späterer Strang danach, nennt seine Strangüberschrift das Datum:
+`**Ort · Mittwoch, 7. Januar 2026 · 0:30 Uhr**`. Ob der Tag einer Figur zu Ende ist, sagt
+das Datum nicht (B6).
+
 ---
 
 ## B3 · Die Einführung
@@ -251,11 +257,18 @@ fortgeschrieben wird, kann deshalb nicht in einem hochgeladenen Dokument stehen.
 **Nach einem Kapitel wird nicht gefragt, wie es weitergehen soll.** Das Nachfragen selbst
 unterbricht den Erzählfluss.
 
+**Der Tag endet für jede Figur einzeln:** wenn sie schlafen geht oder wenn die Vorgabe es
+sagt. Für die anderen läuft er weiter. Geht eine Figur schlafen, während eine andere noch
+im Einsatz ist, ist der Tag der einen vorbei, der der anderen nicht. Wer gerade nicht
+erzählt wird, hat seinen Tag trotzdem. Kommt die Figur wieder vor, passt das, was sie
+inzwischen getan hat, zu dem, was über sie feststeht und was schon erzählt ist.
+
 | Eingabe | Was passiert |
 |---|---|
 | **„weiter"** | nahtloser Anschluss — selbe Szene, selber Ort, die Uhrzeit läuft vom Schlussvermerk weiter |
 | **Vorgabe mit Zeitangabe**, auch ungefähr | Sprung erlaubt; die genaue Uhrzeit wird passend gewählt und in die Überschrift gesetzt |
 | **Vorgabe ohne Zeitbezug** | Rückfrage, statt zu raten |
+| **„weiter", wenn der letzte Strang mit dem Ende des Tages einer Figur schließt** | kurze Rückfrage, wann und mit wem es weitergeht, außer die Vorgabe sagt es schon. Wer zuerst aufwacht, steht nicht deshalb im Mittelpunkt der ersten Szene |
 
 **Der Antrieb kommt aus dem Input, nicht aus dem Leitfaden.** Eine Vorgabe wie „um sechs
 klingelt der Wecker" verlangt Alltag; eine Vorgabe mit Ereignis verlangt Handlung.

@@ -167,6 +167,8 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Das nächste allgemeine Ereignis steht immer da**: Fest, Markt, Spiel, Konzert. So sieht man jederzeit, wohin jemand spontan gehen könnte. Es steht im [[Terminkalender]] der Stadt.
 
+**Nach Mitternacht gilt das Kalenderdatum.** Beginnt ein Kapitel nach Mitternacht, trägt seine Überschrift den neuen Tag. Läuft ein Strang über Mitternacht oder beginnt ein späterer Strang danach, nennt seine Strangüberschrift das Datum: *Ort · Mittwoch, 16. Dezember 2026 · 0:30 Uhr*. Ob der Tag einer Figur zu Ende ist, sagt das Datum nicht (Kapitel 11).
+
 ---
 
 ## 10 · Einführung und Startpunkt
@@ -186,11 +188,14 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 **Nach einem Kapitel wird nicht gefragt, wie es weitergehen soll.** Das Nachfragen selbst unterbricht den Erzählfluss.
 
+**Der Tag endet für jede Figur einzeln:** wenn sie schlafen geht oder wenn die Vorgabe es sagt. Für die anderen läuft er weiter. Geht Esme schlafen, während Simon im Einsatz ist, ist ihr Tag vorbei, seiner nicht. Wer gerade nicht erzählt wird, hat seinen Tag trotzdem. Kommt die Figur wieder vor, passt das, was sie inzwischen getan hat, zu dem, was über sie feststeht und was schon erzählt ist.
+
 | Eingabe | Was passiert |
 |---|---|
 | **„weiter“** | nahtloser Anschluss: selbe Szene, selber Ort, die Uhrzeit läuft vom Uhrzeit-Vermerk am Ende weiter |
 | **Vorgabe mit Zeitangabe**, auch ungefähr | Sprung erlaubt; die genaue Uhrzeit wird passend gewählt und in die Überschrift gesetzt |
 | **Vorgabe ohne Zeitbezug** | Rückfrage, statt zu raten |
+| **„weiter“, wenn der letzte Strang mit dem Ende des Tages einer Figur schließt** | kurze Rückfrage, wann und mit wem es weitergeht, außer die Vorgabe sagt es schon. Wer zuerst aufwacht, steht nicht deshalb im Mittelpunkt der ersten Szene |
 
 **Der Antrieb kommt aus der Vorgabe, nicht aus diesen Regeln.** „Um sechs klingelt der Wecker“ verlangt Alltag; eine Vorgabe mit Ereignis verlangt Handlung.
 
