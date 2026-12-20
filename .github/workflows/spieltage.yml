@@ -1,8 +1,8 @@
-# Rechnet Ligen und Motorsport bis zur Zeit der Geschichte und schreibt das Spieltagsblatt.
+# Rechnet Wetter, Ligen und Motorsport bis zur Zeit der Geschichte und schreibt das Tagesblatt.
 # Zeit der Geschichte: der späteste Zeitpunkt in der Chronik (Erzählgrundlagen/Chronik_Firbrook.md).
-# Läuft, sobald die Chronik oder die Festlegungen in Sport- oder Motorsportchronik in den Vault kommen;
+# Läuft, sobald die Chronik oder die Festlegungen in Wetter-, Sport- oder Motorsportchronik in den Vault kommen;
 # von Hand auch mit einem Zeitpunkt („2026-12-20 17:45“).
-# Skript: 10 Welten/Firbrook/Werkzeuge/sport.py (mit ligen.py, motorsport.py, sport_gemeinsam.py).
+# Skript: 10 Welten/Firbrook/Werkzeuge/sport.py (mit wetter.py, ligen.py, motorsport.py, sport_gemeinsam.py).
 name: Spieltage
 
 on:
@@ -12,6 +12,7 @@ on:
       - '10 Welten/Firbrook/Erzählgrundlagen/Chronik_Firbrook.md'
       - '10 Welten/Firbrook/Erzählgrundlagen/Sportchronik_Firbrook.md'
       - '10 Welten/Firbrook/Erzählgrundlagen/Motorsportchronik_Firbrook.md'
+      - '10 Welten/Firbrook/Erzählgrundlagen/Wetterchronik_Firbrook.md'
   workflow_dispatch:
     inputs:
       bis:
@@ -41,7 +42,7 @@ jobs:
         run: |
           git config user.name "Spieltage"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- '10 Welten/Firbrook/Erzählgrundlagen/Sportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Motorsportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Spieltagsblatt_Firbrook.md' '10 Welten/Firbrook/Werkzeuge/ergebnisse_*.json' '10 Welten/Firbrook/Bände/Ligaspielplaene_*.md'
+          git add -A -- '10 Welten/Firbrook/Erzählgrundlagen/Sportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Motorsportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Tagesblatt_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Spieltagsblatt_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Wetterchronik_Firbrook.md' '10 Welten/Firbrook/Werkzeuge/ergebnisse_*.json' '10 Welten/Firbrook/Bände/Ligaspielplaene_*.md'
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Spieltage: gerechnet bis zur Zeit der Geschichte"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
