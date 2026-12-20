@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Bannasteig
@@ -22,11 +22,11 @@ der Fußweg von der Kurstraße gegenüber dem Kurhotel durch die Felder zum Brun
 - [[Klosterbrunn]] · [[Kurstraße]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nordwest#Die Treffpunkte]]
-  - [[Viertelband_Nordwest#Nach Westen und Norden: das Außengebiet und die Quelle]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]
+  - [[Viertelband_Klosterbrunn#Die Treffpunkte]]
+  - [[Viertelband_Klosterbrunn#Nach Westen und Norden: das Außengebiet und die Quelle]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00058"]
 zeit: "1203–1203 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
+quelle: ["Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Diviciacos
@@ -27,4 +27,4 @@ Erster Schultheiß wird Diviciacos, ein Tuchhändler aus der Unterstadt, der mit
 ## Fundstellen
 - [[Geschichtsbuch#Das Stadtrecht]]
 - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
-- [[Viertelband_Altstadt#Die Straßen]]
+- [[Viertelband_Neustadt#Die Straßen]]

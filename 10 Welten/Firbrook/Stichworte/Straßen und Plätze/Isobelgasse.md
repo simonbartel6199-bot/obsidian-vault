@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Isobelgasse
@@ -22,11 +22,11 @@ hinter dem Rathaus von der Untertorstraße nach Westen, ca. 490 m
 - [[Neustadt]] · [[Isobel]] · [[Untertorstraße]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
-  - [[Viertelband_Altstadt#In den Gassen]]
-  - [[Viertelband_Altstadt#Adressen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Neustadt#In den Gassen]]
+  - [[Viertelband_Neustadt#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Oertliches_Netz_Neustadt]]

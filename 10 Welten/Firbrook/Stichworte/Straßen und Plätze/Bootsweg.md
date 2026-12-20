@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Bootsweg
@@ -22,14 +22,14 @@ der Feldweg von 4 m, der am Stadtrand am Westende der Groppenstraße beginnt und
 - [[Fischerwiek]] · [[Firwater]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#Die Straßen]]
-  - [[Viertelband_West#Belag]]
-  - [[Viertelband_West#Der Wiekenahorn am Ende des Bootswegs]]
-  - [[Viertelband_West#5 · Grün und Freiflächen]]
-  - [[Viertelband_West#6 · Verkehr im Viertel]]
-  - [[Viertelband_West#Am Wochenende und in den Ferien]]
-  - [[Viertelband_West#Nach Westen: das Außengebiet und die Firwater]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]
+  - [[Viertelband_Fischerwiek#Belag]]
+  - [[Viertelband_Fischerwiek#Der Wiekenahorn am Ende des Bootswegs]]
+  - [[Viertelband_Fischerwiek#5 · Grün und Freiflächen]]
+  - [[Viertelband_Fischerwiek#6 · Verkehr im Viertel]]
+  - [[Viertelband_Fischerwiek#Am Wochenende und in den Ferien]]
+  - [[Viertelband_Fischerwiek#Nach Westen: das Außengebiet und die Firwater]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

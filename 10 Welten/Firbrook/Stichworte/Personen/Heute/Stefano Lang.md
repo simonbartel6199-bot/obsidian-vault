@@ -7,7 +7,7 @@ aliases: ["FB-P-00866"]
 alter: 46
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Stefano Lang
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

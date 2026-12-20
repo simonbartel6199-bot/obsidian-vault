@@ -7,7 +7,7 @@ aliases: ["FB-P-00791"]
 alter: 19
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Reuben Barker
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00926"]
 alter: 64
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Udo Hagedorn
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

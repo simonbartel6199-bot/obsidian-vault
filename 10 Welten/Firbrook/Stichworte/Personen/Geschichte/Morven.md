@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00149"]
 zeit: "1597–1909 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Morven
@@ -39,5 +39,5 @@ Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kesse
 - [[Ortsband_Glenhaven#3 · Struktur]]
 - [[Themenband_Gesundheitsversorgung#8 · Hebammen und Geburt]]
 - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
-- [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1566 und 1591–1597 · Pest und Hexenprozesse]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

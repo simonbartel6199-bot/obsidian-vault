@@ -39,6 +39,6 @@ Baujahre 1280–1350 · schottische Altstadt-Bauweise mit hohen Steinhäusern, S
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#1274 · Der Stadtbrand]]
-  - [[Viertelband_Altstadt#Die Bebauung]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#1274 · Der Stadtbrand]]
+  - [[Viertelband_Neustadt#Die Bebauung]]

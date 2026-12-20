@@ -7,7 +7,7 @@ aliases: ["FB-P-01265"]
 alter: 43
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Leah Laflamme
@@ -25,4 +25,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

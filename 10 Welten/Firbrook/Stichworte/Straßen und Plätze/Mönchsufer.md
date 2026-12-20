@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Mönchsufer
@@ -22,17 +22,17 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - [[Klosterbrunn]] · [[Kurkonzert]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#1 · Überblick]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Belag]]
-  - [[Viertelband_Nordwest#Beleuchtung]]
-  - [[Viertelband_Nordwest#Die Marken von 1927 am Mönchsufer]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nordwest#Gegenüber dem Krankenhaus]]
-  - [[Viertelband_Nordwest#Adressen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#1 · Überblick]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Belag]]
+  - [[Viertelband_Klosterbrunn#Beleuchtung]]
+  - [[Viertelband_Klosterbrunn#Die Marken von 1927 am Mönchsufer]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]
+  - [[Viertelband_Klosterbrunn#6 · Verkehr im Viertel]]
+  - [[Viertelband_Klosterbrunn#8 · Gefahrenabwehr]]
+  - [[Viertelband_Klosterbrunn#Gegenüber dem Krankenhaus]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
   - … und 7 weitere Abschnitte
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#4 · Bauwerke]]

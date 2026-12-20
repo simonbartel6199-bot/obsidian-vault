@@ -7,7 +7,7 @@ aliases: ["FB-P-01202"]
 alter: 58
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Bergwacht]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Jamie Walters
@@ -27,4 +27,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

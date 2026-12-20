@@ -7,7 +7,7 @@ aliases: ["FB-P-00571"]
 alter: 47
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Karine Ouellet
@@ -31,4 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

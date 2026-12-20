@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00191"]
 zeit: "1927–1927 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Hausbuch_Moenchsufer_54", "Viertelband_Nordwest"]
+quelle: ["Hausbuch_Moenchsufer_54", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Wilfred Crowther
@@ -27,6 +27,6 @@ Hochwassermarke von 1927 an der Südwand des Hauses, eingehauen von Wilfred Crow
 
 ## Fundstellen
 - [[Hausbuch_Moenchsufer_54#1 · Grundstück]]
-- [[Viertelband_Nordwest#1927 · Das Hochwasser]]
-- [[Viertelband_Nordwest#Die Straßen]]
-- [[Viertelband_Nordwest#Die Marken von 1927 am Mönchsufer]]
+- [[Viertelband_Klosterbrunn#1927 · Das Hochwasser]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Die Marken von 1927 am Mönchsufer]]

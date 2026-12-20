@@ -7,7 +7,7 @@ aliases: ["FB-P-00683"]
 alter: 20
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Mathis Barbier
@@ -28,4 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
 - [[Themenband_Bildung#4 · Berufliche Bildung]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

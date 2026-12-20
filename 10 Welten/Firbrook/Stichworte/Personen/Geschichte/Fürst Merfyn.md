@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Merfyn", "FB-P-00083"]
 zeit: "1353–1353 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Ost"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Merfyn
@@ -38,5 +38,5 @@ Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Tot
 - [[Geschichtsbuch#Das Monument (1353)]]
 - [[Geschichtsbuch#Anhang · Benannte Orte]]
 - [[Ortsnamenregister#7 · Historische Orte]]
-- [[Viertelband_Ost#1253 und 1353 · Die Wiese des Reiters]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#1253 und 1353 · Die Wiese des Reiters]]
+- [[Viertelband_Kirchacker#Die Straßen]]

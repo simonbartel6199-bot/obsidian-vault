@@ -7,7 +7,7 @@ aliases: ["FB-P-00527"]
 alter: 71
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ivar Dahl
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

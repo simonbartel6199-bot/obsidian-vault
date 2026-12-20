@@ -226,7 +226,7 @@ Léa ist schnell, ehrgeizig und voller eigener Ideen. Sie sieht ein Teil an der 
 
 ### IV · Beruf und Alltag
 
-Léa arbeitet in der Boutique Maëlle an der Untertorstraße 18 zwischen Nordtor und Hauptplatz, wo sie von 2023 bis 2026 Kauffrau im Einzelhandel gelernt hat ([[Viertelband_Altstadt|Viertelband Altstadt]]). Der Laden hat montags bis freitags von zehn bis halb sieben und samstags bis vier geöffnet; donnerstags schließt Léa ab, weil Maëlle zum Lauftreff geht. Sie zieht die vier Schaufensterpuppen um, führt mit Maëlle das Konto der Boutique, zählt abends die Herzen und sagt am nächsten Morgen, was ankam. An den Rennwochenenden des Cuprennens und an den Ordertagen im Januar und Juli führt sie den Laden allein. Im Advent kommt jeden Tag ein Teil aus dem Schaufenster aufs Konto, und Léa sucht es aus. Erreichbar ist sie im Laden, abends schriftlich und schnell.
+Léa arbeitet in der Boutique Maëlle an der Untertorstraße 18 zwischen Nordtor und Hauptplatz, wo sie von 2023 bis 2026 Kauffrau im Einzelhandel gelernt hat ([[Viertelband_Neustadt|Viertelband Neustadt]]). Der Laden hat montags bis freitags von zehn bis halb sieben und samstags bis vier geöffnet; donnerstags schließt Léa ab, weil Maëlle zum Lauftreff geht. Sie zieht die vier Schaufensterpuppen um, führt mit Maëlle das Konto der Boutique, zählt abends die Herzen und sagt am nächsten Morgen, was ankam. An den Rennwochenenden des Cuprennens und an den Ordertagen im Januar und Juli führt sie den Laden allein. Im Advent kommt jeden Tag ein Teil aus dem Schaufenster aufs Konto, und Léa sucht es aus. Erreichbar ist sie im Laden, abends schriftlich und schnell.
 
 ### V · Herkunft und Familie
 

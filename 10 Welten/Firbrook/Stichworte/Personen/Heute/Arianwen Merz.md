@@ -7,7 +7,7 @@ aliases: ["FB-P-01387"]
 alter: 57
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Arianwen Merz
@@ -32,4 +32,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

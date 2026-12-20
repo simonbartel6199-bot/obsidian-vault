@@ -7,7 +7,7 @@ aliases: ["FB-P-01533"]
 alter: 75
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Firbrook HK]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Vereinsbuch_Handball", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Vereinsbuch_Handball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Isabel Bartel
@@ -31,4 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
 - [[Vereinsbuch_Handball#Rekorde]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

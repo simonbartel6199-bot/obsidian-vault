@@ -7,7 +7,7 @@ aliases: ["FB-P-01389"]
 alter: 43
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ariadne Chiasson
@@ -32,4 +32,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

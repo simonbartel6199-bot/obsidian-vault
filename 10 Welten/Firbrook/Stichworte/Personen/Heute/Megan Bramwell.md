@@ -7,7 +7,7 @@ aliases: ["FB-P-00695"]
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Megan Bramwell
@@ -31,4 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Themenband_Bildung#4 · Berufliche Bildung]]
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00308"]
 alter: 47
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Clodagh Brunel
@@ -30,4 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

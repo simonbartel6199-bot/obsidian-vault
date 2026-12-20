@@ -2,7 +2,7 @@
 
 **Zweck:** das Buch der Dachwohnung von Esme Bartel in der Zunftgasse 14: das Haus in knappen Zügen, die Lage der Wohnung darin, ihr Grundriss und ihre Räume.
 
-**Es regelt nicht:** die Bewohnerin selbst ([[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]]), ihre Kleidung im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank Esme Bartel]]), die Gasse und das Viertel ([[Viertelband_Altstadt|Viertelband Altstadt]], [[Gebaeudefuehrer#ST-01 · Die Fachwerkgassen · **E**|Gebäudeführer, ST-01]]) und die Vermieterin ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Käthe MacDonald).
+**Es regelt nicht:** die Bewohnerin selbst ([[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]]), ihre Kleidung im Einzelnen ([[Kleiderschrank Esme Bartel|Kleiderschrank Esme Bartel]]), die Gasse und das Viertel ([[Viertelband_Neustadt|Viertelband Neustadt]], [[Gebaeudefuehrer#ST-01 · Die Fachwerkgassen · **E**|Gebäudeführer, ST-01]]) und die Vermieterin ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Käthe MacDonald).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -28,7 +28,7 @@
 
 ## 1 · Das Gebäude
 
-Die Zunftgasse 14 ist eines der Fachwerkhäuser der Gassen: ein steinernes Erdgeschoss, darüber ein Fachwerkgeschoss und das steile Dach, um 1620 auf älterem Kern neu aufgebaut, mit Biberschwanz, **traufständig** zur Gasse und rund 10 m breit. Die Hölzer sind **ochsenblutrot**, die Gefache **cremeweiß**. Im Erdgeschoss liegt hinter einer Ladenfront mit Schaufenster das französische Café **La Brioche**; Ladenfront und Schaufenster sind in den 1890er-Jahren eingesetzt worden, wie in vielen Häusern der Gassen. Ein eigenes Hausbuch hat das Haus nicht; die Bebauung der Gassen beschreiben der [[Viertelband_Altstadt#Die Bebauung|Viertelband Altstadt]] und der Gebäudeführer (ST-01).
+Die Zunftgasse 14 ist eines der Fachwerkhäuser der Gassen: ein steinernes Erdgeschoss, darüber ein Fachwerkgeschoss und das steile Dach, um 1620 auf älterem Kern neu aufgebaut, mit Biberschwanz, **traufständig** zur Gasse und rund 10 m breit. Die Hölzer sind **ochsenblutrot**, die Gefache **cremeweiß**. Im Erdgeschoss liegt hinter einer Ladenfront mit Schaufenster das französische Café **La Brioche**; Ladenfront und Schaufenster sind in den 1890er-Jahren eingesetzt worden, wie in vielen Häusern der Gassen. Ein eigenes Hausbuch hat das Haus nicht; die Bebauung der Gassen beschreiben der [[Viertelband_Neustadt#Die Bebauung|Viertelband Neustadt]] und der Gebäudeführer (ST-01).
 
 ---
 

@@ -7,7 +7,7 @@ aliases: ["FB-P-00864"]
 alter: 37
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Personenband_Feuerwehr", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Personenband_Feuerwehr", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Soren Kjeldsen
@@ -28,4 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Hauptplatz]]
 - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

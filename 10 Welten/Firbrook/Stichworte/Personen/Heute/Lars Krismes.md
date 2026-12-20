@@ -7,7 +7,7 @@ aliases: ["FB-P-01011"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lars Krismes
@@ -27,4 +27,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Lichter in der Stadt]]
 - [[Organisationsband_Stadtwerke#6 · Personal]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

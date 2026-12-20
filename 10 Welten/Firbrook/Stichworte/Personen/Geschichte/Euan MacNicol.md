@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00069"]
 zeit: "1899–1962 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]", "[[Firbrook Athletic 1900]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtwerke", "Projektblatt_Dialog_Firbrook", "Themenband_Weihnachten_und_Advent", "Vereinsbuch_Fussball", "Viertelband_Nord"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtwerke", "Projektblatt_Dialog_Firbrook", "Themenband_Weihnachten_und_Advent", "Vereinsbuch_Fussball", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Euan MacNicol
@@ -39,4 +39,4 @@ Der Ingenieur Euan MacNicol, ein Sohn der Unterstadt, der in der Fremde studiert
 - [[Projektblatt_Dialog_Firbrook#1.3 · Spitznamen und Redewendungen]]
 - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
 - [[Vereinsbuch_Fussball#Gründer und Anlass]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#Die Straßen]]

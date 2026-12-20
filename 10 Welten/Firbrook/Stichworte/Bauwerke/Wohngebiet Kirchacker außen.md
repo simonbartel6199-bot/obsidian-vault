@@ -36,5 +36,5 @@ Baujahre 1920er–1970er · norwegische Holzhäuser · Kirchacker, Wohngebiet au
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#1920er-Jahre · Das Hufeisen und die Holzhäuser]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Cottages am Kanal"]
 liegt_in: "[[Klosterbrunn]]"
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Cottages am Kanal (Klosterbrunn)
@@ -22,10 +22,10 @@ Am Uferweg die Cottages am Kanal mit der Schauseite zum Wasser.
 - [[Klosterbrunn]] · [[Wilfred Crowther]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#1 · Überblick]]
-  - [[Viertelband_Nordwest#Die Bebauung]]
-  - [[Viertelband_Nordwest#Die Marken von 1927 am Mönchsufer]]
-  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#1 · Überblick]]
+  - [[Viertelband_Klosterbrunn#Die Bebauung]]
+  - [[Viertelband_Klosterbrunn#Die Marken von 1927 am Mönchsufer]]
+  - [[Viertelband_Klosterbrunn#8 · Gefahrenabwehr]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]

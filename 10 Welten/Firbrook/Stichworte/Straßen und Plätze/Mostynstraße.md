@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Mostynstraße
@@ -23,11 +23,11 @@ die Straße an der Polizeiinspektion
 - [[Unterstadt]] · [[Clermont Mostyn]] · [[Polizeiinspektion]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Belag]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nord#Der Tag]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Belag]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Unterstadt#Der Tag]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Organisationsband_Polizei]]

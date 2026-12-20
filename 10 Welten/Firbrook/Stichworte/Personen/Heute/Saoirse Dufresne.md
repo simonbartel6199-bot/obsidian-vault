@@ -7,7 +7,7 @@ aliases: ["FB-P-01322"]
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Saoirse Dufresne
@@ -27,4 +27,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
 - [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

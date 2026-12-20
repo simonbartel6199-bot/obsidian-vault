@@ -51,7 +51,7 @@
 | **Amtsgericht** | außerhalb des Tals; Zivilsachen, Strafsachen, Familiensachen, Betreuung und Nachlass |
 | **Grundbuchamt** | beim Amtsgericht, außerhalb des Tals |
 | **Höhere Gerichte** | außerhalb des Tals |
-| **Im Tal** | die Schiedsperson der Stadt; Notar und Anwälte in den Obergeschossen der Altstadt (Viertelband Altstadt) |
+| **Im Tal** | die Schiedsperson der Stadt; Notar und Anwälte in den Obergeschossen der Altstadt (Viertelband Neustadt) |
 
 **Die Schiedsperson.** Streit unter Nachbarn um Hecken, Lärm und Beleidigungen kommt zuerst vor die Schiedsperson, ein Ehrenamt der Stadt. Sie hält ihre Sprechstunde im Rathaus.
 
@@ -66,7 +66,7 @@
 | Feld | Angabe |
 |---|---|
 | **Finanzamt** | außerhalb des Tals; Einkommen- und Lohnsteuer, Umsatzsteuer, Körperschaftsteuer, die Messbeträge für Grund- und Gewerbesteuer |
-| **Im Tal** | Amt 20 Kämmerei mit Stadtkasse und Steueramt: Grundsteuer, Gewerbesteuer, Hundesteuer und Gästebeitrag (Kurtaxe) (Organisationsband Stadtverwaltung); Steuerberater in den Obergeschossen der Altstadt (Viertelband Altstadt) |
+| **Im Tal** | Amt 20 Kämmerei mit Stadtkasse und Steueramt: Grundsteuer, Gewerbesteuer, Hundesteuer und Gästebeitrag (Kurtaxe) (Organisationsband Stadtverwaltung); Steuerberater in den Obergeschossen der Altstadt (Viertelband Neustadt) |
 
 **Wer was bekommt.** Das Finanzamt setzt die Messbeträge fest, die Stadt erhebt danach Grund- und Gewerbesteuer selbst; aus Einkommen- und Umsatzsteuer bekommt sie ihren Anteil.
 

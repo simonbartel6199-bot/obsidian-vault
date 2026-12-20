@@ -1,4 +1,4 @@
-# Viertelband Neustadt (Altstadt)
+# Viertelband Neustadt
 
 **Zweck:** der Band über die Altstadt im Mauerring: Baugeschichte, Straßen und Bebauung, Wahrzeichen, Grün, Verkehr, Einrichtungen, Arbeit, Bewohner, Treffpunkte, Menschen und Nachbarn.
 

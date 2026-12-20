@@ -253,7 +253,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Viertelba
 | **Rosalie-Bouchard-Arena** | MacIlwraithstraße 1, Unterstadt | Frauen des Firbrook HK (Handball) und Candlewick HC (Eishockey); dazu Konzerte, Theater und Messen | GF ST-35 |
 | **Trainingshalle Eishockey** | an der Arena | Candlewick HC; an zwei Abenden in der Woche der Curling Club | GF ST-35 |
 | **Trainingshalle Handball** | an der Arena | Firbrook HK | GF ST-35 |
-| **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Viertelband Nordwest |
+| **Leichtathletik- und Breitensportstadion** | Ategnatastraße 31, gegenüber dem Arenapark | FC Klosterbrunn; Leichtathletik und Sportabzeichentag des TV Firbrook 1848 | Viertelband Klosterbrunn |
 | **Dreifeldhalle und Sportplatz der MacCorquodale-Schulen** | Sveinssonstraße 7, Fischerwiek | Schulsport; TV Firbrook 1848; Männer und Jugend des Firbrook HK; Wurftraining von Rosalie Bouchard dienstags; Ergometer des Ruderclubs im Winter | GF ST-27 |
 | **Hallenbad und Freibad** | MacIlwraithstraße 3, Unterstadt | Schwimmen des TV Firbrook 1848, öffentlicher Badebetrieb | GF ST-36 |
 | **Rennstrecke** | Isabeaustraße 33, außerhalb der Ortslage | Automobilclub Salzpass; im Winter Eisbahn für alle | GF ST-44, Bauwerksbuch Rennstrecke |

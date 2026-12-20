@@ -39,8 +39,8 @@ Baujahre 1560–1650 · Grachtenhäuser und Fachwerk am Wasser mit stetigem Übe
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-06 · Die Häuser am Wasser · E]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#1520–1650 · Der Kanal]]
-  - [[Viertelband_Altstadt#3 · Straßen und Bebauung]]
-  - [[Viertelband_Altstadt#Die Bebauung]]
-  - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#1520–1650 · Der Kanal]]
+  - [[Viertelband_Neustadt#3 · Straßen und Bebauung]]
+  - [[Viertelband_Neustadt#Die Bebauung]]
+  - [[Viertelband_Neustadt#Was vom früheren Gewerbe bleibt]]

@@ -2,7 +2,7 @@
 
 **Zweck:** das Buch des Hauses in der Groppenstraße 14 in der Bunten Reihe: das Grundstück, das Haus mit seinen Räumen, der Garten mit dem Nebenhaus.
 
-**Es regelt nicht:** die Bewohnerin selbst ([[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle Thibodeau]]), das Viertel ([[Viertelband_West|Viertelband West]]) und die Bebauung der Fischerwiek als Ganzes ([[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · **E**|Gebäudeführer, ST-26]]).
+**Es regelt nicht:** die Bewohnerin selbst ([[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle Thibodeau]]), das Viertel ([[Viertelband_Fischerwiek|Viertelband Fischerwiek]]) und die Bebauung der Fischerwiek als Ganzes ([[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · **E**|Gebäudeführer, ST-26]]).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 

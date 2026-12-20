@@ -7,7 +7,7 @@ aliases: ["FB-P-00460"]
 alter: 52
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Glenn Heathcote
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Litumara", "FB-P-00091"]
 zeit: "536–1049 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Stadtbuch", "Themenband_Weihnachten_und_Advent", "Viertelband_Altstadt", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Stadtbuch", "Themenband_Weihnachten_und_Advent", "Viertelband_Neustadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürstin Litumara
@@ -41,5 +41,5 @@ Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn; Fürstin L
 - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]
 - [[Themenband_Weihnachten_und_Advent#2 · Woher es kommt]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_Altstadt#Die Straßen]]
-- [[Viertelband_Nord#Um 100 v. Chr. bis 1049 · Unter dem Fürstensitz]]
+- [[Viertelband_Neustadt#Die Straßen]]
+- [[Viertelband_Unterstadt#Um 100 v. Chr. bis 1049 · Unter dem Fürstensitz]]

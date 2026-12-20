@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Kurviertel"]
 liegt_in: "[[Klosterbrunn]]"
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Kurviertel (Klosterbrunn)
@@ -20,9 +20,9 @@ Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 - [[Klosterbrunn]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#1 · Überblick]]
-  - [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#1 · Überblick]]
+  - [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
 - [[Buch_der_Menschen_Firbrook]]

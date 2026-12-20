@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Serlo", "FB-P-00007"]
 zeit: "1230–1230 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Serlo
@@ -35,4 +35,4 @@ Um 1230 lässt Abt Serlo das Refektorium neu bauen, im neuen, hohen Stil mit spi
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Das Kloster der Normannen]]
-- [[Viertelband_Nordwest#Weihnachten 1094 · Die Lawine]]
+- [[Viertelband_Klosterbrunn#Weihnachten 1094 · Die Lawine]]

@@ -54,5 +54,5 @@ Baujahre 1612 · Fachwerk über steinernem Erdgeschoss, wie die Fachwerkgassen �
   - [[Themenband_Bildung#7 · Musikschule]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#Musikschule und Volkshochschule]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Adressen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Adressen]]

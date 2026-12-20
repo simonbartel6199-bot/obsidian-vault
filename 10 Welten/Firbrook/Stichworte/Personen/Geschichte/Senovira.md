@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00175"]
 zeit: "280–1969 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Glenhaven", "Ortsnamenregister", "Viertelband_Nord", "Viertelband_Ost"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Glenhaven", "Ortsnamenregister", "Viertelband_Kirchacker", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Senovira
@@ -45,5 +45,5 @@ Gründung von *Caladh a' Ghlinne*, dem heutigen Glenhaven: Die Hirtin Senovira �
 - [[Ortsband_Glenhaven#Die Sonderstellung]]
 - [[Ortsnamenregister#1 · Siedlungen]]
 - [[Ortsnamenregister#8 · Wälder und Wiesen]]
-- [[Viertelband_Nord#Die Straßen]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#Die Straßen]]
+- [[Viertelband_Unterstadt#Die Straßen]]

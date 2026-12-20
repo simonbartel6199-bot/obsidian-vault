@@ -7,7 +7,7 @@ aliases: ["FB-P-00888"]
 alter: 33
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tegan Midgley
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

@@ -7,7 +7,7 @@ aliases: ["Claire Bradshaw", "FB-P-00347"]
 alter: 52
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Dr. Claire Bradshaw
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
 - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

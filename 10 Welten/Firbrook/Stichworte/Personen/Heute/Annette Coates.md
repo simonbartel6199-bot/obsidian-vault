@@ -7,7 +7,7 @@ aliases: ["FB-P-00226"]
 alter: 61
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Annette Coates
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

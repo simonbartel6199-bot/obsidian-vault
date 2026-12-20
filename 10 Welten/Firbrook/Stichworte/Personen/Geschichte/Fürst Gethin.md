@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Gethin", "FB-P-00081"]
 zeit: "1632–1632 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Gethin
@@ -29,4 +29,4 @@ Fürst Gethin hat wenig mehr als die Burg und seinen Namen.
 - [[Bauwerksbuch_Burg#Grundriss mit Koordinaten]]
 - [[Geschichtsbuch#Das Ende der Kommende (1811)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
-- [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
+- [[Viertelband_Klosterbrunn#1811–1817 · Krankenpflege und Klosterstube]]

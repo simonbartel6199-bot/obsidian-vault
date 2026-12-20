@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Hector", "FB-P-00043"]
 zeit: "1612–1622 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bürgermeister Hector
@@ -29,4 +29,4 @@ Bürgermeister Hector, Kaufmann aus einer alten normannischen Familie, will, das
 - [[Gebaeudefuehrer#ST-08 · Rathaus · A]]
 - [[Geschichtsbuch#Das Rathaus (1584–1612)]]
 - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
-- [[Viertelband_Altstadt#1584–1640 · Rathaus und Hauptplatz]]
+- [[Viertelband_Neustadt#1584–1640 · Rathaus und Hauptplatz]]

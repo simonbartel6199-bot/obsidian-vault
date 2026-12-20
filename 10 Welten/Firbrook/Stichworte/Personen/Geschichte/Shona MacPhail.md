@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00177"]
 zeit: "1918–1920 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Shona MacPhail
@@ -33,6 +33,6 @@ Oberschwester Shona MacPhail hält das Krankenhaus zwei Winter lang am Laufen, a
 - [[Geschichtsbuch#Die Grippe (1918–1920)]]
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
 - [[Themenband_Gesundheitsversorgung#Haus MacPhail am Krankenhaus]]
-- [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
-- [[Viertelband_Nordwest#1927 · Das Hochwasser]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1902–1930 · Das Krankenhaus]]
+- [[Viertelband_Klosterbrunn#1927 · Das Hochwasser]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

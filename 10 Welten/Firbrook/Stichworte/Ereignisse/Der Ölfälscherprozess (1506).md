@@ -32,5 +32,5 @@ Der Ölfälscherprozess: Händler strecken das Steinöl mit Pech und Tran; vier 
   - [[Geschichtsbuch#Der Ölfälscherprozess (1506)]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]

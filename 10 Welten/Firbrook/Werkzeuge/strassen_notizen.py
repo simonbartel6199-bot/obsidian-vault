@@ -20,11 +20,11 @@ ZIEL = os.path.join(STICH, 'Straßen und Plätze')
 sys.path.insert(0, HIER)
 import bauwerke_notizen as BW
 
-BAENDE = {'Viertelband_Altstadt': 'Neustadt', 'Viertelband_Gartenfeld': 'Gartenfeld', 'Viertelband_West': 'Fischerwiek',
-          'Viertelband_Nordwest': 'Klosterbrunn', 'Viertelband_Nord': 'Unterstadt', 'Viertelband_Ost': 'Kirchacker',
+BAENDE = {'Viertelband_Neustadt': 'Neustadt', 'Viertelband_Gartenfeld': 'Gartenfeld', 'Viertelband_Fischerwiek': 'Fischerwiek',
+          'Viertelband_Klosterbrunn': 'Klosterbrunn', 'Viertelband_Unterstadt': 'Unterstadt', 'Viertelband_Kirchacker': 'Kirchacker',
           'Ortsband_Glenhaven': 'Glenhaven', 'Ortsband_Neelville': 'Neelville', 'Ortsband_Candlewick': 'Candlewick'}
 # aus dem Fließtext (Band, fetter Name, Ort)
-PROSA = [('Viertelband_Altstadt', 'Speicherufer', 'Neustadt'), ('Viertelband_Altstadt', 'Litumaraplatz', 'Neustadt')]
+PROSA = [('Viertelband_Neustadt', 'Speicherufer', 'Neustadt'), ('Viertelband_Neustadt', 'Litumaraplatz', 'Neustadt')]
 PLAETZE_GF = {'ST-09': 'Hauptplatz', 'ST-57': 'Rhiannonplatz'}
 
 clean, plain = BW.clean, BW.plain

@@ -16059,7 +16059,7 @@
   "name": "Steven Mackenzie",
   "alter": 42,
   "rolle": "Netze",
-  "text": "Elektriker · Viertelband Ost",
+  "text": "Elektriker · Viertelband Kirchacker",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -16087,7 +16087,7 @@
   "name": "Lenny Gerlach",
   "alter": 31,
   "rolle": "Netze",
-  "text": "Elektriker · Viertelband West",
+  "text": "Elektriker · Viertelband Fischerwiek",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -16479,7 +16479,7 @@
   "name": "Tanja Arndt",
   "alter": 52,
   "rolle": "Bauhof",
-  "text": "Fahrerin im Winterdienst · Viertelband Ost",
+  "text": "Fahrerin im Winterdienst · Viertelband Kirchacker",
   "band": "Organisationsband_Stadtwerke",
   "abschnitt": "6 · Personal",
   "kopf": [
@@ -31716,1025 +31716,745 @@
   "art": "prosa"
  },
  {
-  "name": "Bronwyn Davies",
-  "alter": 54,
-  "rolle": "Am Hauptplatz",
+  "name": "Tessa Nissen",
+  "alter": 30,
+  "rolle": "Altwiek",
   "text": "",
-  "band": "Viertelband_Altstadt",
+  "band": "Viertelband_Fischerwiek",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Neustadt (Altstadt)",
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 479,
+  "art": "zelle"
+ },
+ {
+  "name": "Knud Ingwersen",
+  "alter": 78,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 480,
+  "art": "zelle"
+ },
+ {
+  "name": "Ronja Tierney",
+  "alter": 32,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 481,
+  "art": "zelle"
+ },
+ {
+  "name": "Margaret Wainwright",
+  "alter": 66,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 482,
+  "art": "zelle"
+ },
+ {
+  "name": "Eirik Momsen",
+  "alter": 42,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 483,
+  "art": "zelle"
+ },
+ {
+  "name": "Ubbo Martensen",
+  "alter": 48,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 484,
+  "art": "zelle"
+ },
+ {
+  "name": "Tjark Eriksson",
+  "alter": 36,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 485,
+  "art": "zelle"
+ },
+ {
+  "name": "Jarno Nommensen",
+  "alter": 29,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 486,
+  "art": "zelle"
+ },
+ {
+  "name": "Roman Tisch",
+  "alter": 57,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 487,
+  "art": "zelle"
+ },
+ {
+  "name": "Smilla Ohlsen",
+  "alter": 17,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 488,
+  "art": "zelle"
+ },
+ {
+  "name": "Maïka Robin",
+  "alter": 26,
+  "rolle": "Altwiek",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 489,
+  "art": "zelle"
+ },
+ {
+  "name": "Tammo Behrens",
+  "alter": 32,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 490,
+  "art": "zelle"
+ },
+ {
+  "name": "Edith Hinrichsen",
+  "alter": 79,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 491,
+  "art": "zelle"
+ },
+ {
+  "name": "Annette Coates",
+  "alter": 61,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 492,
+  "art": "zelle"
+ },
+ {
+  "name": "Leanne McArthur",
+  "alter": 48,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 493,
+  "art": "zelle"
+ },
+ {
+  "name": "Fabien Delmas",
+  "alter": 45,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 494,
+  "art": "zelle"
+ },
+ {
+  "name": "Nele Vasseur",
+  "alter": 35,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 496,
+  "art": "zelle"
+ },
+ {
+  "name": "Lenny Gerlach",
+  "alter": 31,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 497,
+  "art": "zelle"
+ },
+ {
+  "name": "Cailean Iwanow",
+  "alter": 28,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 498,
+  "art": "zelle"
+ },
+ {
+  "name": "Maëlle Thibodeau",
+  "alter": 28,
+  "rolle": "Bunte Reihe",
+  "text": "Hausbuch Groppenstraße 14]])",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 499,
+  "art": "zelle"
+ },
+ {
+  "name": "Kalle Weir",
+  "alter": 24,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 500,
+  "art": "zelle"
+ },
+ {
+  "name": "Ylvie Delmas",
+  "alter": 12,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 501,
+  "art": "zelle"
+ },
+ {
+  "name": "Milan Larsen",
+  "alter": 28,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 502,
+  "art": "zelle"
+ },
+ {
+  "name": "Gunnar Boysen",
+  "alter": 72,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 503,
+  "art": "zelle"
+ },
+ {
+  "name": "Ilona Hammond",
+  "alter": 60,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 504,
+  "art": "zelle"
+ },
+ {
+  "name": "Ole Andersen",
+  "alter": 60,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 505,
+  "art": "zelle"
+ },
+ {
+  "name": "Wilma Henderson",
+  "alter": 76,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 506,
+  "art": "zelle"
+ },
+ {
+  "name": "Laurent Barbier",
+  "alter": 50,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 507,
+  "art": "zelle"
+ },
+ {
+  "name": "Ayla Strachan",
+  "alter": 45,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 508,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Kelly Bancroft",
+  "alter": 44,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 509,
+  "art": "zelle"
+ },
+ {
+  "name": "Jonna Karlsson",
+  "alter": 31,
+  "rolle": "Sveinssonstraße",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 510,
+  "art": "zelle"
+ },
+ {
+  "name": "Craig Cunningham",
+  "alter": 64,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 512,
+  "art": "zelle"
+ },
+ {
+  "name": "Dennis Fowler",
+  "alter": 59,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 513,
+  "art": "zelle"
+ },
+ {
+  "name": "Leah Forbes",
+  "alter": 52,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 514,
+  "art": "zelle"
+ },
+ {
+  "name": "Yannick Morin",
+  "alter": 47,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 515,
+  "art": "zelle"
+ },
+ {
+  "name": "Anna Lüse",
+  "alter": 41,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 516,
+  "art": "zelle"
+ },
+ {
+  "name": "Findlay Gibson",
+  "alter": 38,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 517,
+  "art": "zelle"
+ },
+ {
+  "name": "Ebba Sander",
+  "alter": 37,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 518,
+  "art": "zelle"
+ },
+ {
+  "name": "Caitlin Hayes",
+  "alter": 28,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 519,
+  "art": "zelle"
+ },
+ {
+  "name": "Rurik Olsen",
+  "alter": 17,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 520,
+  "art": "zelle"
+ },
+ {
+  "name": "Fenna Mitchell",
+  "alter": 15,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 521,
+  "art": "zelle"
+ },
+ {
+  "name": "Ivi Janssens",
+  "alter": 23,
+  "rolle": "Schulzentrum",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 522,
+  "art": "zelle"
+ },
+ {
+  "name": "Jule Ehlers",
+  "alter": 34,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 523,
+  "art": "zelle"
+ },
+ {
+  "name": "Sandra Kraft",
+  "alter": 62,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 524,
+  "art": "zelle"
+ },
+ {
+  "name": "Petersson Findus",
+  "alter": 55,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 525,
+  "art": "zelle"
+ },
+ {
+  "name": "Bjorn Seifert",
+  "alter": 49,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 526,
+  "art": "zelle"
+ },
+ {
+  "name": "Gesa Thomsen",
+  "alter": 47,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 527,
+  "art": "zelle"
+ },
+ {
+  "name": "Hayley Brooks",
+  "alter": 44,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 528,
+  "art": "zelle"
+ },
+ {
+  "name": "Theresa Blanchard",
+  "alter": 33,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 529,
+  "art": "zelle"
+ },
+ {
+  "name": "Mélanie Coleman",
+  "alter": 29,
+  "rolle": "Am Stadtrand",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
   "zeile": 530,
   "art": "zelle"
  },
  {
-  "name": "Soren Kjeldsen",
-  "alter": 37,
-  "rolle": "Am Hauptplatz",
+  "name": "Rasmus Bell",
+  "alter": 19,
+  "rolle": "Am Stadtrand",
   "text": "",
-  "band": "Viertelband_Altstadt",
+  "band": "Viertelband_Fischerwiek",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Neustadt (Altstadt)",
+   "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
   "zeile": 531,
   "art": "zelle"
  },
  {
-  "name": "Levke Jensen",
-  "alter": 29,
-  "rolle": "Am Hauptplatz",
+  "name": "Liva Tadsen",
+  "alter": 8,
+  "rolle": "Am Stadtrand",
   "text": "",
-  "band": "Viertelband_Altstadt",
+  "band": "Viertelband_Fischerwiek",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Neustadt (Altstadt)",
+   "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
   "zeile": 532,
   "art": "zelle"
  },
  {
-  "name": "Melitta Mann",
-  "alter": 58,
-  "rolle": "Am Hauptplatz",
+  "name": "Ghislain Reinhold",
+  "alter": 64,
+  "rolle": "Am Stadtrand",
   "text": "",
-  "band": "Viertelband_Altstadt",
+  "band": "Viertelband_Fischerwiek",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Neustadt (Altstadt)",
+   "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
   "zeile": 533,
-  "art": "zelle"
- },
- {
-  "name": "Gerald Ashworth",
-  "alter": 62,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 534,
-  "art": "zelle"
- },
- {
-  "name": "Ralph Cartwright",
-  "alter": 60,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 535,
-  "art": "zelle"
- },
- {
-  "name": "Udo Hagedorn",
-  "alter": 64,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 536,
-  "art": "zelle"
- },
- {
-  "name": "Renaud Konstantinou",
-  "alter": 51,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 537,
-  "art": "zelle"
- },
- {
-  "name": "Philippa Stewart",
-  "alter": 33,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 538,
-  "art": "zelle"
- },
- {
-  "name": "Adelheid Pelletier",
-  "alter": 78,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 539,
-  "art": "zelle"
- },
- {
-  "name": "Finn Marsden",
-  "alter": 16,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 540,
-  "art": "zelle"
- },
- {
-  "name": "Maryse Aziz",
-  "alter": 59,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 541,
-  "art": "zelle"
- },
- {
-  "name": "Kyla Rhys",
-  "alter": 42,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 542,
-  "art": "zelle"
- },
- {
-  "name": "Elain Morris",
-  "alter": 70,
-  "rolle": "Am Hauptplatz",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 543,
-  "art": "zelle"
- },
- {
-  "name": "Imke Hinrichs",
-  "alter": 47,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 544,
-  "art": "zelle"
- },
- {
-  "name": "Emil Hinrichs",
-  "alter": 19,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 545,
-  "art": "zelle"
- },
- {
-  "name": "Norman Gardner",
-  "alter": 74,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 546,
-  "art": "zelle"
- },
- {
-  "name": "Brenda Lister",
-  "alter": 61,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 547,
-  "art": "zelle"
- },
- {
-  "name": "Mechthild Dixon",
-  "alter": 82,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 548,
-  "art": "zelle"
- },
- {
-  "name": "Finlay Grant",
-  "alter": 40,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 549,
-  "art": "zelle"
- },
- {
-  "name": "Róisín Doyle",
-  "alter": 38,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 550,
-  "art": "zelle"
- },
- {
-  "name": "Karsten Bier",
-  "alter": 52,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 551,
-  "art": "zelle"
- },
- {
-  "name": "Kieran Falk",
-  "alter": 48,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 552,
-  "art": "zelle"
- },
- {
-  "name": "Victorine Monti",
-  "alter": 46,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 553,
-  "art": "zelle"
- },
- {
-  "name": "Leonard Fink",
-  "alter": 60,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 554,
-  "art": "zelle"
- },
- {
-  "name": "Sylvie Gagnon",
-  "alter": 67,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 555,
-  "art": "zelle"
- },
- {
-  "name": "Léa Fortin",
-  "alter": 23,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 556,
-  "art": "zelle"
- },
- {
-  "name": "Ariadne Chiasson",
-  "alter": 43,
-  "rolle": "Untertorstraße und Salzstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 557,
-  "art": "zelle"
- },
- {
-  "name": "Lorenz Brandt",
-  "alter": 36,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 558,
-  "art": "zelle"
- },
- {
-  "name": "Dr. Claire Bradshaw",
-  "alter": 52,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 560,
-  "art": "zelle"
- },
- {
-  "name": "Natalie Winter",
-  "alter": 49,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 561,
-  "art": "zelle"
- },
- {
-  "name": "Lauren Sandford",
-  "alter": 44,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 562,
-  "art": "zelle"
- },
- {
-  "name": "Matteo Sartorius",
-  "alter": 35,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 563,
-  "art": "zelle"
- },
- {
-  "name": "Timothy Blackwood",
-  "alter": 46,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 565,
-  "art": "zelle"
- },
- {
-  "name": "Eugen Allard",
-  "alter": 76,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 566,
-  "art": "zelle"
- },
- {
-  "name": "Mafalda Goldschmidt",
-  "alter": 49,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 567,
-  "art": "zelle"
- },
- {
-  "name": "Cathal Gauthier",
-  "alter": 58,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 568,
-  "art": "zelle"
- },
- {
-  "name": "Saoirse Dufresne",
-  "alter": 34,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 569,
-  "art": "zelle"
- },
- {
-  "name": "Hamish Ouellet",
-  "alter": 81,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 570,
-  "art": "zelle"
- },
- {
-  "name": "Alisa Pelletier",
-  "alter": 30,
-  "rolle": "Diviciacosstraße und Pilgerstraße",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 571,
-  "art": "zelle"
- },
- {
-  "name": "Calum Morrison",
-  "alter": 41,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 572,
-  "art": "zelle"
- },
- {
-  "name": "Amélie Aubert",
-  "alter": 39,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 573,
-  "art": "zelle"
- },
- {
-  "name": "Kaspar Faber",
-  "alter": 39,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 574,
-  "art": "zelle"
- },
- {
-  "name": "Gottfried Faber",
-  "alter": 72,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 575,
-  "art": "zelle"
- },
- {
-  "name": "Katell Beaton",
-  "alter": 54,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 576,
-  "art": "zelle"
- },
- {
-  "name": "Geoffrey Wynn",
-  "alter": 65,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 577,
-  "art": "zelle"
- },
- {
-  "name": "Neasa Perrin",
-  "alter": 38,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 578,
-  "art": "zelle"
- },
- {
-  "name": "Mats MacPhee",
-  "alter": 47,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 579,
-  "art": "zelle"
- },
- {
-  "name": "Leah Laflamme",
-  "alter": 43,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 580,
-  "art": "zelle"
- },
- {
-  "name": "Cian Keane",
-  "alter": 41,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 581,
-  "art": "zelle"
- },
- {
-  "name": "Sienna Moretti",
-  "alter": 25,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 582,
-  "art": "zelle"
- },
- {
-  "name": "Julie Voss",
-  "alter": 25,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 583,
-  "art": "zelle"
- },
- {
-  "name": "Silvia Claes",
-  "alter": 53,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 584,
-  "art": "zelle"
- },
- {
-  "name": "Gerd Nehr",
-  "alter": 66,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 585,
-  "art": "zelle"
- },
- {
-  "name": "Käthe MacDonald",
-  "alter": 85,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 586,
-  "art": "zelle"
- },
- {
-  "name": "Tiziana Colin",
-  "alter": 58,
-  "rolle": "In den Gassen",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 587,
-  "art": "zelle"
- },
- {
-  "name": "Esme Bartel",
-  "alter": 24,
-  "rolle": "In den Gassen",
-  "text": "Wohnungsbuch Zunftgasse 14]])",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 588,
-  "art": "zelle"
- },
- {
-  "name": "Cerys Owen",
-  "alter": 34,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 589,
-  "art": "zelle"
- },
- {
-  "name": "Nora Hesse",
-  "alter": 22,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 590,
-  "art": "zelle"
- },
- {
-  "name": "Blair Lindsay",
-  "alter": 31,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 591,
-  "art": "zelle"
- },
- {
-  "name": "Antoine Avril",
-  "alter": 36,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 592,
-  "art": "zelle"
- },
- {
-  "name": "Dylan Griffiths",
-  "alter": 29,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 593,
-  "art": "zelle"
- },
- {
-  "name": "Till Sutcliffe",
-  "alter": 34,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 594,
-  "art": "zelle"
- },
- {
-  "name": "Kate Holden",
-  "alter": 30,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 595,
-  "art": "zelle"
- },
- {
-  "name": "Tim Buktu",
-  "alter": 27,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 596,
-  "art": "zelle"
- },
- {
-  "name": "Gilbert Bouchard",
-  "alter": 68,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 597,
-  "art": "zelle"
- },
- {
-  "name": "Doris Sherwood",
-  "alter": 79,
-  "rolle": "Am Speicherufer",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 598,
-  "art": "zelle"
- },
- {
-  "name": "Alison MacPherson",
-  "alter": 58,
-  "rolle": "Wochenmarkt",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 599,
-  "art": "zelle"
- },
- {
-  "name": "Allan Munro",
-  "alter": 64,
-  "rolle": "Wochenmarkt",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 600,
-  "art": "zelle"
- },
- {
-  "name": "Johanne Boudreau",
-  "alter": 60,
-  "rolle": "Wochenmarkt",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 601,
-  "art": "zelle"
- },
- {
-  "name": "Antke Lindberg",
-  "alter": 49,
-  "rolle": "Wochenmarkt",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 602,
-  "art": "zelle"
- },
- {
-  "name": "Misty Toe",
-  "alter": 29,
-  "rolle": "Wochenmarkt",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 603,
-  "art": "zelle"
- },
- {
-  "name": "Lars Krismes",
-  "alter": 38,
-  "rolle": "Lichter in der Stadt",
-  "text": "",
-  "band": "Viertelband_Altstadt",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Neustadt (Altstadt)",
-   "13 · Menschen"
-  ],
-  "zeile": 604,
   "art": "zelle"
  },
  {
@@ -33956,1666 +33676,14 @@
   "art": "zelle"
  },
  {
-  "name": "Treasa MacIain",
-  "alter": 81,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 563,
-  "art": "zelle"
- },
- {
-  "name": "Gérard Fontaine",
-  "alter": 68,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 564,
-  "art": "zelle"
- },
- {
-  "name": "Margarete Hartwig",
-  "alter": 62,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 565,
-  "art": "zelle"
- },
- {
-  "name": "Chris Tus",
-  "alter": 55,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 566,
-  "art": "zelle"
- },
- {
-  "name": "Nerys Bowen",
-  "alter": 50,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 567,
-  "art": "zelle"
- },
- {
-  "name": "Fergal Daly",
-  "alter": 48,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 568,
-  "art": "zelle"
- },
- {
-  "name": "Christophe Lacroix",
-  "alter": 47,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 569,
-  "art": "zelle"
- },
- {
-  "name": "Ciarán Lebrun",
-  "alter": 45,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 570,
-  "art": "zelle"
- },
- {
-  "name": "Kalle Nyström",
-  "alter": 19,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 571,
-  "art": "zelle"
- },
- {
-  "name": "Fia Lacroix",
-  "alter": 8,
-  "rolle": "Alte Unterstadt",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 572,
-  "art": "zelle"
- },
- {
-  "name": "Ivar Dahl",
-  "alter": 71,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 573,
-  "art": "zelle"
- },
- {
-  "name": "Conor MacQuarrie",
-  "alter": 45,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 574,
-  "art": "zelle"
- },
- {
-  "name": "Torin Ashby",
-  "alter": 57,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 575,
-  "art": "zelle"
- },
- {
-  "name": "Sandrine Collet",
-  "alter": 44,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 576,
-  "art": "zelle"
- },
- {
-  "name": "Bela Gerung",
-  "alter": 38,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 577,
-  "art": "zelle"
- },
- {
-  "name": "Maude Gingras",
-  "alter": 35,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 578,
-  "art": "zelle"
- },
- {
-  "name": "Freya Sinclair",
-  "alter": 30,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 579,
-  "art": "zelle"
- },
- {
-  "name": "Iona Palmer",
-  "alter": 29,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 580,
-  "art": "zelle"
- },
- {
-  "name": "Mathis Barbier",
-  "alter": 20,
-  "rolle": "Burg und Burgweg",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 582,
-  "art": "zelle"
- },
- {
-  "name": "Gwyneth Morrison",
-  "alter": 66,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 583,
-  "art": "zelle"
- },
- {
-  "name": "Leif Ketelsen",
-  "alter": 58,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 584,
-  "art": "zelle"
- },
- {
-  "name": "Gerold Steiner",
-  "alter": 51,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 585,
-  "art": "zelle"
- },
- {
-  "name": "Clodagh Brunel",
-  "alter": 47,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 586,
-  "art": "zelle"
- },
- {
-  "name": "Gavin Hartley",
-  "alter": 46,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 587,
-  "art": "zelle"
- },
- {
-  "name": "Imke Rowlands",
-  "alter": 42,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 588,
-  "art": "zelle"
- },
- {
-  "name": "Benno Volkmann",
-  "alter": 38,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 589,
-  "art": "zelle"
- },
- {
-  "name": "Darragh Seidel",
-  "alter": 31,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 590,
-  "art": "zelle"
- },
- {
-  "name": "Orla Brunel",
-  "alter": 14,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 591,
-  "art": "zelle"
- },
- {
-  "name": "Kian Volkmann",
-  "alter": 7,
-  "rolle": "Steinhäuser",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 592,
-  "art": "zelle"
- },
- {
-  "name": "Seumas Urquhart",
-  "alter": 77,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 593,
-  "art": "zelle"
- },
- {
-  "name": "Morag Hamilton",
-  "alter": 63,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 594,
-  "art": "zelle"
- },
- {
-  "name": "Dorothea Wiegand",
-  "alter": 62,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 595,
-  "art": "zelle"
- },
- {
-  "name": "Claire Grube",
-  "alter": 49,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 596,
-  "art": "zelle"
- },
- {
-  "name": "Aoife Sheehan",
-  "alter": 39,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 597,
-  "art": "zelle"
- },
- {
-  "name": "Lorenz Wiegand",
-  "alter": 34,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 598,
-  "art": "zelle"
- },
- {
-  "name": "Solène Guérin",
-  "alter": 33,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 599,
-  "art": "zelle"
- },
- {
-  "name": "Finlay Hamilton",
-  "alter": 28,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 600,
-  "art": "zelle"
- },
- {
-  "name": "Fiete Ahlers",
-  "alter": 18,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 601,
-  "art": "zelle"
- },
- {
-  "name": "Lotta Wiegand",
-  "alter": 5,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 602,
-  "art": "zelle"
- },
- {
-  "name": "Tadhg Fournel",
-  "alter": 52,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 603,
-  "art": "zelle"
- },
- {
-  "name": "Isolde Larivière",
-  "alter": 29,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 604,
-  "art": "zelle"
- },
- {
-  "name": "Morven Ducharme",
-  "alter": 58,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 605,
-  "art": "zelle"
- },
- {
-  "name": "Hugues Dion",
-  "alter": 37,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 606,
-  "art": "zelle"
- },
- {
-  "name": "Noémie Gillis",
-  "alter": 41,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 607,
-  "art": "zelle"
- },
- {
-  "name": "Lorcan Brassard",
-  "alter": 31,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 608,
-  "art": "zelle"
- },
- {
-  "name": "Elspeth Rochon",
-  "alter": 67,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 609,
-  "art": "zelle"
- },
- {
-  "name": "Benoît MacRae",
-  "alter": 45,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 610,
-  "art": "zelle"
- },
- {
-  "name": "Maëlle Lavallée",
-  "alter": 26,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 611,
-  "art": "zelle"
- },
- {
-  "name": "Tigris Pappas",
-  "alter": 40,
-  "rolle": "Gehöfte",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 612,
-  "art": "zelle"
- },
- {
-  "name": "Shona Pugh",
-  "alter": 61,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 613,
-  "art": "zelle"
- },
- {
-  "name": "Uta Brandt",
-  "alter": 59,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 614,
-  "art": "zelle"
- },
- {
-  "name": "Stéphane Morel",
-  "alter": 50,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 616,
-  "art": "zelle"
- },
- {
-  "name": "Gemma Fairfax",
-  "alter": 42,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 617,
-  "art": "zelle"
- },
- {
-  "name": "Owain Fairfax",
-  "alter": 40,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 618,
-  "art": "zelle"
- },
- {
-  "name": "Ailsa Kowalczyk",
-  "alter": 32,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 619,
-  "art": "zelle"
- },
- {
-  "name": "Lucien Vasseur",
-  "alter": 30,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 620,
-  "art": "zelle"
- },
- {
-  "name": "Jannis Lund",
-  "alter": 26,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 621,
-  "art": "zelle"
- },
- {
-  "name": "Nora Fairfax",
-  "alter": 9,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 622,
-  "art": "zelle"
- },
- {
-  "name": "Bjorn Eriksson",
-  "alter": 51,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 623,
-  "art": "zelle"
- },
- {
-  "name": "Rory Kavanagh",
-  "alter": 40,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 624,
-  "art": "zelle"
- },
- {
-  "name": "Marit Leclerc",
-  "alter": 37,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 625,
-  "art": "zelle"
- },
- {
-  "name": "Tiago Ferreira",
-  "alter": 33,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 626,
-  "art": "zelle"
- },
- {
-  "name": "Finn Holmes",
-  "alter": 24,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 627,
-  "art": "zelle"
- },
- {
-  "name": "Joséphine Chevalier",
-  "alter": 47,
-  "rolle": "Arena und Arenapark",
-  "text": "",
-  "band": "Viertelband_Nord",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Unterstadt (Nord)",
-   "13 · Menschen"
-  ],
-  "zeile": 628,
-  "art": "zelle"
- },
- {
-  "name": "Rosemary Lennox",
-  "alter": 64,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 573,
-  "art": "zelle"
- },
- {
-  "name": "Bruder Gregory",
-  "alter": 62,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 574,
-  "art": "zelle"
- },
- {
-  "name": "Bruder Lionel",
-  "alter": 53,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 575,
-  "art": "zelle"
- },
- {
-  "name": "Sabine Metcalfe",
-  "alter": 49,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 576,
-  "art": "zelle"
- },
- {
-  "name": "Bruder Dominic",
-  "alter": 48,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 577,
-  "art": "zelle"
- },
- {
-  "name": "Wendy Booth",
-  "alter": 66,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 579,
-  "art": "zelle"
- },
- {
-  "name": "Ilmar Kirkby",
-  "alter": 23,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 580,
-  "art": "zelle"
- },
- {
-  "name": "Bruder Jonte",
-  "alter": 22,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 581,
-  "art": "zelle"
- },
- {
-  "name": "Wren Halliwell",
-  "alter": 21,
-  "rolle": "Kloster und Hochschule",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 582,
-  "art": "zelle"
- },
- {
-  "name": "Cecil Wolstenholme",
-  "alter": 79,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 583,
-  "art": "zelle"
- },
- {
-  "name": "Bethany Crowther",
-  "alter": 46,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 584,
-  "art": "zelle"
- },
- {
-  "name": "Megan Bramwell",
-  "alter": 39,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 585,
-  "art": "zelle"
- },
- {
-  "name": "Hannah Sutherland",
-  "alter": 36,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 586,
-  "art": "zelle"
- },
- {
-  "name": "Anna Mnese",
-  "alter": 35,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 587,
-  "art": "zelle"
- },
- {
-  "name": "Harriet Moorhouse",
-  "alter": 34,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 588,
-  "art": "zelle"
- },
- {
-  "name": "Saga Rushworth",
-  "alter": 32,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 589,
-  "art": "zelle"
- },
- {
-  "name": "Julian Farley",
-  "alter": 31,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 590,
-  "art": "zelle"
- },
- {
-  "name": "Kira Pendleton",
-  "alter": 29,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 591,
-  "art": "zelle"
- },
- {
-  "name": "Simon Bartel",
-  "alter": 27,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "Hausbuch Mönchsufer 54]])",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 592,
-  "art": "zelle"
- },
- {
-  "name": "Tilda Bramwell",
-  "alter": 8,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 593,
-  "art": "zelle"
- },
- {
-  "name": "Arianwen Merz",
-  "alter": 57,
-  "rolle": "Krankenhaus und Mönchsufer",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 594,
-  "art": "zelle"
- },
- {
-  "name": "Mildred Redfern",
-  "alter": 77,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 595,
-  "art": "zelle"
- },
- {
-  "name": "Jamie Walters",
-  "alter": 58,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 596,
-  "art": "zelle"
- },
- {
-  "name": "Glenn Heathcote",
-  "alter": 52,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 597,
-  "art": "zelle"
- },
- {
-  "name": "Darren Oldroyd",
-  "alter": 49,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 598,
-  "art": "zelle"
- },
- {
-  "name": "Vicky Oldroyd",
-  "alter": 47,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 599,
-  "art": "zelle"
- },
- {
-  "name": "Kai Mauer",
-  "alter": 44,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 600,
-  "art": "zelle"
- },
- {
-  "name": "Kit Midgley",
-  "alter": 35,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 601,
-  "art": "zelle"
- },
- {
-  "name": "Tegan Midgley",
-  "alter": 33,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 602,
-  "art": "zelle"
- },
- {
-  "name": "Calla Hepworth",
-  "alter": 22,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 603,
-  "art": "zelle"
- },
- {
-  "name": "Mira Babineau",
-  "alter": 21,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 604,
-  "art": "zelle"
- },
- {
-  "name": "Harris Oldroyd",
-  "alter": 15,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 605,
-  "art": "zelle"
- },
- {
-  "name": "Elsie Midgley",
-  "alter": 4,
-  "rolle": "Cottages",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 606,
-  "art": "zelle"
- },
- {
-  "name": "Janet Townsend",
-  "alter": 69,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 607,
-  "art": "zelle"
- },
- {
-  "name": "Roy Crabtree",
-  "alter": 66,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 608,
-  "art": "zelle"
- },
- {
-  "name": "Terence Pickering",
-  "alter": 63,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 609,
-  "art": "zelle"
- },
- {
-  "name": "Gary Langley",
-  "alter": 54,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 610,
-  "art": "zelle"
- },
- {
-  "name": "Tracey Marlow",
-  "alter": 50,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 611,
-  "art": "zelle"
- },
- {
-  "name": "Bérénice Fitz-Néel",
-  "alter": 34,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 612,
-  "art": "zelle"
- },
- {
-  "name": "Amber Prescott",
-  "alter": 45,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 613,
-  "art": "zelle"
- },
- {
-  "name": "Al Arm",
-  "alter": 41,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 614,
-  "art": "zelle"
- },
- {
-  "name": "Pippa Worthington",
-  "alter": 37,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 615,
-  "art": "zelle"
- },
- {
-  "name": "Flynn Stanley",
-  "alter": 34,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 616,
-  "art": "zelle"
- },
- {
-  "name": "Noel Winterbottom",
-  "alter": 30,
-  "rolle": "Kurviertel",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 617,
-  "art": "zelle"
- },
- {
-  "name": "Jayden Birch",
-  "alter": 24,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 618,
-  "art": "zelle"
- },
- {
-  "name": "Alfie Eastwood",
-  "alter": 25,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 619,
-  "art": "zelle"
- },
- {
-  "name": "Felicity Bentley",
-  "alter": 28,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 621,
-  "art": "zelle"
- },
- {
-  "name": "Neil Radcliffe",
-  "alter": 51,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 622,
-  "art": "zelle"
- },
- {
-  "name": "Kenji Wolff",
-  "alter": 39,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 623,
-  "art": "zelle"
- },
- {
-  "name": "Georgina Denton",
-  "alter": 34,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 624,
-  "art": "zelle"
- },
- {
-  "name": "Toby Haworth",
-  "alter": 33,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 625,
-  "art": "zelle"
- },
- {
-  "name": "Robyn Dawes",
-  "alter": 30,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 626,
-  "art": "zelle"
- },
- {
-  "name": "Stella Julien",
-  "alter": 26,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 627,
-  "art": "zelle"
- },
- {
-  "name": "Reuben Barker",
-  "alter": 19,
-  "rolle": "An der Ategnatastraße",
-  "text": "",
-  "band": "Viertelband_Nordwest",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Klosterbrunn (Nordwest)",
-   "13 · Menschen"
-  ],
-  "zeile": 628,
-  "art": "zelle"
- },
- {
   "name": "Éamonn Kearney",
   "alter": 64,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 551,
@@ -35626,10 +33694,10 @@
   "alter": 61,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 552,
@@ -35640,10 +33708,10 @@
   "alter": 58,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 553,
@@ -35654,10 +33722,10 @@
   "alter": 52,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 554,
@@ -35668,10 +33736,10 @@
   "alter": 47,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 555,
@@ -35682,10 +33750,10 @@
   "alter": 45,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 556,
@@ -35696,10 +33764,10 @@
   "alter": 43,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 557,
@@ -35710,10 +33778,10 @@
   "alter": 37,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 558,
@@ -35724,10 +33792,10 @@
   "alter": 33,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 559,
@@ -35738,10 +33806,10 @@
   "alter": 18,
   "rolle": "Eannaplatz und Feldkirche",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 560,
@@ -35752,10 +33820,10 @@
   "alter": 89,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 561,
@@ -35766,10 +33834,10 @@
   "alter": 78,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 562,
@@ -35780,10 +33848,10 @@
   "alter": 75,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 563,
@@ -35794,10 +33862,10 @@
   "alter": 53,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 564,
@@ -35808,10 +33876,10 @@
   "alter": 51,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 565,
@@ -35822,10 +33890,10 @@
   "alter": 50,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 566,
@@ -35836,10 +33904,10 @@
   "alter": 48,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 567,
@@ -35850,10 +33918,10 @@
   "alter": 44,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 568,
@@ -35864,10 +33932,10 @@
   "alter": 35,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 569,
@@ -35878,10 +33946,10 @@
   "alter": 31,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 570,
@@ -35892,10 +33960,10 @@
   "alter": 29,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 571,
@@ -35906,10 +33974,10 @@
   "alter": 20,
   "rolle": "Versorgungszentrum und Pflegeheim",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 572,
@@ -35920,10 +33988,10 @@
   "alter": 78,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 573,
@@ -35934,10 +34002,10 @@
   "alter": 76,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 574,
@@ -35948,10 +34016,10 @@
   "alter": 68,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 575,
@@ -35962,10 +34030,10 @@
   "alter": 49,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 576,
@@ -35976,10 +34044,10 @@
   "alter": 46,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 577,
@@ -35990,10 +34058,10 @@
   "alter": 42,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 578,
@@ -36004,10 +34072,10 @@
   "alter": 41,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 579,
@@ -36018,10 +34086,10 @@
   "alter": 30,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 580,
@@ -36032,10 +34100,10 @@
   "alter": 27,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 581,
@@ -36046,10 +34114,10 @@
   "alter": 16,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 582,
@@ -36060,10 +34128,10 @@
   "alter": 9,
   "rolle": "Fachwerkviertel",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 583,
@@ -36074,10 +34142,10 @@
   "alter": 63,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 584,
@@ -36088,10 +34156,10 @@
   "alter": 52,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 585,
@@ -36102,10 +34170,10 @@
   "alter": 47,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 586,
@@ -36116,10 +34184,10 @@
   "alter": 41,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 587,
@@ -36130,10 +34198,10 @@
   "alter": 39,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 588,
@@ -36144,10 +34212,10 @@
   "alter": 38,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 589,
@@ -36158,10 +34226,10 @@
   "alter": 36,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 590,
@@ -36172,10 +34240,10 @@
   "alter": 34,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 591,
@@ -36186,10 +34254,10 @@
   "alter": 50,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 592,
@@ -36200,10 +34268,10 @@
   "alter": 33,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 593,
@@ -36214,10 +34282,10 @@
   "alter": 11,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 594,
@@ -36228,10 +34296,10 @@
   "alter": 55,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 595,
@@ -36242,10 +34310,10 @@
   "alter": 60,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 596,
@@ -36256,10 +34324,10 @@
   "alter": 38,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 597,
@@ -36270,10 +34338,10 @@
   "alter": 70,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 598,
@@ -36284,10 +34352,10 @@
   "alter": 33,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 599,
@@ -36298,10 +34366,10 @@
   "alter": 58,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 600,
@@ -36312,10 +34380,10 @@
   "alter": 57,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 601,
@@ -36326,10 +34394,10 @@
   "alter": 44,
   "rolle": "Holzhäuser und Höfe",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 602,
@@ -36340,10 +34408,10 @@
   "alter": 69,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 603,
@@ -36354,10 +34422,10 @@
   "alter": 60,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 604,
@@ -36368,10 +34436,10 @@
   "alter": 58,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 605,
@@ -36382,10 +34450,10 @@
   "alter": 51,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 606,
@@ -36396,10 +34464,10 @@
   "alter": 46,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 607,
@@ -36410,10 +34478,10 @@
   "alter": 43,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 608,
@@ -36424,10 +34492,10 @@
   "alter": 54,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 609,
@@ -36438,10 +34506,10 @@
   "alter": 39,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 610,
@@ -36452,10 +34520,10 @@
   "alter": 28,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 611,
@@ -36466,10 +34534,10 @@
   "alter": 26,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 612,
@@ -36480,755 +34548,2687 @@
   "alter": 19,
   "rolle": "Stadion und Festwiese",
   "text": "",
-  "band": "Viertelband_Ost",
+  "band": "Viertelband_Kirchacker",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Kirchacker (Ost)",
+   "Viertelband Kirchacker",
    "13 · Menschen"
   ],
   "zeile": 613,
   "art": "zelle"
  },
  {
-  "name": "Tessa Nissen",
-  "alter": 30,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 479,
-  "art": "zelle"
- },
- {
-  "name": "Knud Ingwersen",
-  "alter": 78,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 480,
-  "art": "zelle"
- },
- {
-  "name": "Ronja Tierney",
-  "alter": 32,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 481,
-  "art": "zelle"
- },
- {
-  "name": "Margaret Wainwright",
-  "alter": 66,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 482,
-  "art": "zelle"
- },
- {
-  "name": "Eirik Momsen",
-  "alter": 42,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 483,
-  "art": "zelle"
- },
- {
-  "name": "Ubbo Martensen",
-  "alter": 48,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 484,
-  "art": "zelle"
- },
- {
-  "name": "Tjark Eriksson",
-  "alter": 36,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 485,
-  "art": "zelle"
- },
- {
-  "name": "Jarno Nommensen",
-  "alter": 29,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 486,
-  "art": "zelle"
- },
- {
-  "name": "Roman Tisch",
-  "alter": 57,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 487,
-  "art": "zelle"
- },
- {
-  "name": "Smilla Ohlsen",
-  "alter": 17,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 488,
-  "art": "zelle"
- },
- {
-  "name": "Maïka Robin",
-  "alter": 26,
-  "rolle": "Altwiek",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 489,
-  "art": "zelle"
- },
- {
-  "name": "Tammo Behrens",
-  "alter": 32,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 490,
-  "art": "zelle"
- },
- {
-  "name": "Edith Hinrichsen",
-  "alter": 79,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 491,
-  "art": "zelle"
- },
- {
-  "name": "Annette Coates",
-  "alter": 61,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 492,
-  "art": "zelle"
- },
- {
-  "name": "Leanne McArthur",
-  "alter": 48,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 493,
-  "art": "zelle"
- },
- {
-  "name": "Fabien Delmas",
-  "alter": 45,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 494,
-  "art": "zelle"
- },
- {
-  "name": "Nele Vasseur",
-  "alter": 35,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 496,
-  "art": "zelle"
- },
- {
-  "name": "Lenny Gerlach",
-  "alter": 31,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 497,
-  "art": "zelle"
- },
- {
-  "name": "Cailean Iwanow",
-  "alter": 28,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 498,
-  "art": "zelle"
- },
- {
-  "name": "Maëlle Thibodeau",
-  "alter": 28,
-  "rolle": "Bunte Reihe",
-  "text": "Hausbuch Groppenstraße 14]])",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 499,
-  "art": "zelle"
- },
- {
-  "name": "Kalle Weir",
-  "alter": 24,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 500,
-  "art": "zelle"
- },
- {
-  "name": "Ylvie Delmas",
-  "alter": 12,
-  "rolle": "Bunte Reihe",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 501,
-  "art": "zelle"
- },
- {
-  "name": "Milan Larsen",
-  "alter": 28,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 502,
-  "art": "zelle"
- },
- {
-  "name": "Gunnar Boysen",
-  "alter": 72,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 503,
-  "art": "zelle"
- },
- {
-  "name": "Ilona Hammond",
-  "alter": 60,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 504,
-  "art": "zelle"
- },
- {
-  "name": "Ole Andersen",
-  "alter": 60,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 505,
-  "art": "zelle"
- },
- {
-  "name": "Wilma Henderson",
-  "alter": 76,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 506,
-  "art": "zelle"
- },
- {
-  "name": "Laurent Barbier",
-  "alter": 50,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 507,
-  "art": "zelle"
- },
- {
-  "name": "Ayla Strachan",
-  "alter": 45,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 508,
-  "art": "zelle"
- },
- {
-  "name": "Dr. Kelly Bancroft",
-  "alter": 44,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 509,
-  "art": "zelle"
- },
- {
-  "name": "Jonna Karlsson",
-  "alter": 31,
-  "rolle": "Sveinssonstraße",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 510,
-  "art": "zelle"
- },
- {
-  "name": "Craig Cunningham",
+  "name": "Rosemary Lennox",
   "alter": 64,
-  "rolle": "Schulzentrum",
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 512,
+  "zeile": 573,
   "art": "zelle"
  },
  {
-  "name": "Dennis Fowler",
-  "alter": 59,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 513,
-  "art": "zelle"
- },
- {
-  "name": "Leah Forbes",
-  "alter": 52,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 514,
-  "art": "zelle"
- },
- {
-  "name": "Yannick Morin",
-  "alter": 47,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 515,
-  "art": "zelle"
- },
- {
-  "name": "Anna Lüse",
-  "alter": 41,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 516,
-  "art": "zelle"
- },
- {
-  "name": "Findlay Gibson",
-  "alter": 38,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 517,
-  "art": "zelle"
- },
- {
-  "name": "Ebba Sander",
-  "alter": 37,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 518,
-  "art": "zelle"
- },
- {
-  "name": "Caitlin Hayes",
-  "alter": 28,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 519,
-  "art": "zelle"
- },
- {
-  "name": "Rurik Olsen",
-  "alter": 17,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 520,
-  "art": "zelle"
- },
- {
-  "name": "Fenna Mitchell",
-  "alter": 15,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 521,
-  "art": "zelle"
- },
- {
-  "name": "Ivi Janssens",
-  "alter": 23,
-  "rolle": "Schulzentrum",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 522,
-  "art": "zelle"
- },
- {
-  "name": "Jule Ehlers",
-  "alter": 34,
-  "rolle": "Am Stadtrand",
-  "text": "",
-  "band": "Viertelband_West",
-  "abschnitt": "13 · Menschen",
-  "kopf": [
-   "Viertelband Fischerwiek (West)",
-   "13 · Menschen"
-  ],
-  "zeile": 523,
-  "art": "zelle"
- },
- {
-  "name": "Sandra Kraft",
+  "name": "Bruder Gregory",
   "alter": 62,
-  "rolle": "Am Stadtrand",
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 524,
+  "zeile": 574,
   "art": "zelle"
  },
  {
-  "name": "Petersson Findus",
-  "alter": 55,
-  "rolle": "Am Stadtrand",
+  "name": "Bruder Lionel",
+  "alter": 53,
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 525,
+  "zeile": 575,
   "art": "zelle"
  },
  {
-  "name": "Bjorn Seifert",
+  "name": "Sabine Metcalfe",
   "alter": 49,
-  "rolle": "Am Stadtrand",
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 526,
+  "zeile": 576,
   "art": "zelle"
  },
  {
-  "name": "Gesa Thomsen",
-  "alter": 47,
-  "rolle": "Am Stadtrand",
+  "name": "Bruder Dominic",
+  "alter": 48,
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 527,
+  "zeile": 577,
   "art": "zelle"
  },
  {
-  "name": "Hayley Brooks",
-  "alter": 44,
-  "rolle": "Am Stadtrand",
+  "name": "Wendy Booth",
+  "alter": 66,
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 528,
+  "zeile": 579,
   "art": "zelle"
  },
  {
-  "name": "Theresa Blanchard",
-  "alter": 33,
-  "rolle": "Am Stadtrand",
+  "name": "Ilmar Kirkby",
+  "alter": 23,
+  "rolle": "Kloster und Hochschule",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 529,
+  "zeile": 580,
   "art": "zelle"
  },
  {
-  "name": "Mélanie Coleman",
+  "name": "Bruder Jonte",
+  "alter": 22,
+  "rolle": "Kloster und Hochschule",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 581,
+  "art": "zelle"
+ },
+ {
+  "name": "Wren Halliwell",
+  "alter": 21,
+  "rolle": "Kloster und Hochschule",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 582,
+  "art": "zelle"
+ },
+ {
+  "name": "Cecil Wolstenholme",
+  "alter": 79,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 583,
+  "art": "zelle"
+ },
+ {
+  "name": "Bethany Crowther",
+  "alter": 46,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 584,
+  "art": "zelle"
+ },
+ {
+  "name": "Megan Bramwell",
+  "alter": 39,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 585,
+  "art": "zelle"
+ },
+ {
+  "name": "Hannah Sutherland",
+  "alter": 36,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 586,
+  "art": "zelle"
+ },
+ {
+  "name": "Anna Mnese",
+  "alter": 35,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 587,
+  "art": "zelle"
+ },
+ {
+  "name": "Harriet Moorhouse",
+  "alter": 34,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 588,
+  "art": "zelle"
+ },
+ {
+  "name": "Saga Rushworth",
+  "alter": 32,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 589,
+  "art": "zelle"
+ },
+ {
+  "name": "Julian Farley",
+  "alter": 31,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 590,
+  "art": "zelle"
+ },
+ {
+  "name": "Kira Pendleton",
   "alter": 29,
-  "rolle": "Am Stadtrand",
+  "rolle": "Krankenhaus und Mönchsufer",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Klosterbrunn",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 591,
+  "art": "zelle"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "Hausbuch Mönchsufer 54]])",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 592,
+  "art": "zelle"
+ },
+ {
+  "name": "Tilda Bramwell",
+  "alter": 8,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 593,
+  "art": "zelle"
+ },
+ {
+  "name": "Arianwen Merz",
+  "alter": 57,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 594,
+  "art": "zelle"
+ },
+ {
+  "name": "Mildred Redfern",
+  "alter": 77,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 595,
+  "art": "zelle"
+ },
+ {
+  "name": "Jamie Walters",
+  "alter": 58,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 596,
+  "art": "zelle"
+ },
+ {
+  "name": "Glenn Heathcote",
+  "alter": 52,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 597,
+  "art": "zelle"
+ },
+ {
+  "name": "Darren Oldroyd",
+  "alter": 49,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 598,
+  "art": "zelle"
+ },
+ {
+  "name": "Vicky Oldroyd",
+  "alter": 47,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 599,
+  "art": "zelle"
+ },
+ {
+  "name": "Kai Mauer",
+  "alter": 44,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 600,
+  "art": "zelle"
+ },
+ {
+  "name": "Kit Midgley",
+  "alter": 35,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 601,
+  "art": "zelle"
+ },
+ {
+  "name": "Tegan Midgley",
+  "alter": 33,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 602,
+  "art": "zelle"
+ },
+ {
+  "name": "Calla Hepworth",
+  "alter": 22,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 603,
+  "art": "zelle"
+ },
+ {
+  "name": "Mira Babineau",
+  "alter": 21,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 604,
+  "art": "zelle"
+ },
+ {
+  "name": "Harris Oldroyd",
+  "alter": 15,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 605,
+  "art": "zelle"
+ },
+ {
+  "name": "Elsie Midgley",
+  "alter": 4,
+  "rolle": "Cottages",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 606,
+  "art": "zelle"
+ },
+ {
+  "name": "Janet Townsend",
+  "alter": 69,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 607,
+  "art": "zelle"
+ },
+ {
+  "name": "Roy Crabtree",
+  "alter": 66,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 608,
+  "art": "zelle"
+ },
+ {
+  "name": "Terence Pickering",
+  "alter": 63,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 609,
+  "art": "zelle"
+ },
+ {
+  "name": "Gary Langley",
+  "alter": 54,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 610,
+  "art": "zelle"
+ },
+ {
+  "name": "Tracey Marlow",
+  "alter": 50,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 611,
+  "art": "zelle"
+ },
+ {
+  "name": "Bérénice Fitz-Néel",
+  "alter": 34,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 612,
+  "art": "zelle"
+ },
+ {
+  "name": "Amber Prescott",
+  "alter": 45,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 613,
+  "art": "zelle"
+ },
+ {
+  "name": "Al Arm",
+  "alter": 41,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 614,
+  "art": "zelle"
+ },
+ {
+  "name": "Pippa Worthington",
+  "alter": 37,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 615,
+  "art": "zelle"
+ },
+ {
+  "name": "Flynn Stanley",
+  "alter": 34,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 616,
+  "art": "zelle"
+ },
+ {
+  "name": "Noel Winterbottom",
+  "alter": 30,
+  "rolle": "Kurviertel",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 617,
+  "art": "zelle"
+ },
+ {
+  "name": "Jayden Birch",
+  "alter": 24,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 618,
+  "art": "zelle"
+ },
+ {
+  "name": "Alfie Eastwood",
+  "alter": 25,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 619,
+  "art": "zelle"
+ },
+ {
+  "name": "Felicity Bentley",
+  "alter": 28,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 621,
+  "art": "zelle"
+ },
+ {
+  "name": "Neil Radcliffe",
+  "alter": 51,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 622,
+  "art": "zelle"
+ },
+ {
+  "name": "Kenji Wolff",
+  "alter": 39,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 623,
+  "art": "zelle"
+ },
+ {
+  "name": "Georgina Denton",
+  "alter": 34,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 624,
+  "art": "zelle"
+ },
+ {
+  "name": "Toby Haworth",
+  "alter": 33,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 625,
+  "art": "zelle"
+ },
+ {
+  "name": "Robyn Dawes",
+  "alter": 30,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 626,
+  "art": "zelle"
+ },
+ {
+  "name": "Stella Julien",
+  "alter": 26,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 627,
+  "art": "zelle"
+ },
+ {
+  "name": "Reuben Barker",
+  "alter": 19,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 628,
+  "art": "zelle"
+ },
+ {
+  "name": "Bronwyn Davies",
+  "alter": 54,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
    "13 · Menschen"
   ],
   "zeile": 530,
   "art": "zelle"
  },
  {
-  "name": "Rasmus Bell",
-  "alter": 19,
-  "rolle": "Am Stadtrand",
+  "name": "Soren Kjeldsen",
+  "alter": 37,
+  "rolle": "Am Hauptplatz",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Neustadt",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Neustadt",
    "13 · Menschen"
   ],
   "zeile": 531,
   "art": "zelle"
  },
  {
-  "name": "Liva Tadsen",
-  "alter": 8,
-  "rolle": "Am Stadtrand",
+  "name": "Levke Jensen",
+  "alter": 29,
+  "rolle": "Am Hauptplatz",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Neustadt",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Neustadt",
    "13 · Menschen"
   ],
   "zeile": 532,
   "art": "zelle"
  },
  {
-  "name": "Ghislain Reinhold",
-  "alter": 64,
-  "rolle": "Am Stadtrand",
+  "name": "Melitta Mann",
+  "alter": 58,
+  "rolle": "Am Hauptplatz",
   "text": "",
-  "band": "Viertelband_West",
+  "band": "Viertelband_Neustadt",
   "abschnitt": "13 · Menschen",
   "kopf": [
-   "Viertelband Fischerwiek (West)",
+   "Viertelband Neustadt",
    "13 · Menschen"
   ],
   "zeile": 533,
+  "art": "zelle"
+ },
+ {
+  "name": "Gerald Ashworth",
+  "alter": 62,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 534,
+  "art": "zelle"
+ },
+ {
+  "name": "Ralph Cartwright",
+  "alter": 60,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 535,
+  "art": "zelle"
+ },
+ {
+  "name": "Udo Hagedorn",
+  "alter": 64,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 536,
+  "art": "zelle"
+ },
+ {
+  "name": "Renaud Konstantinou",
+  "alter": 51,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 537,
+  "art": "zelle"
+ },
+ {
+  "name": "Philippa Stewart",
+  "alter": 33,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 538,
+  "art": "zelle"
+ },
+ {
+  "name": "Adelheid Pelletier",
+  "alter": 78,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 539,
+  "art": "zelle"
+ },
+ {
+  "name": "Finn Marsden",
+  "alter": 16,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 540,
+  "art": "zelle"
+ },
+ {
+  "name": "Maryse Aziz",
+  "alter": 59,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 541,
+  "art": "zelle"
+ },
+ {
+  "name": "Kyla Rhys",
+  "alter": 42,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 542,
+  "art": "zelle"
+ },
+ {
+  "name": "Elain Morris",
+  "alter": 70,
+  "rolle": "Am Hauptplatz",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 543,
+  "art": "zelle"
+ },
+ {
+  "name": "Imke Hinrichs",
+  "alter": 47,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 544,
+  "art": "zelle"
+ },
+ {
+  "name": "Emil Hinrichs",
+  "alter": 19,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 545,
+  "art": "zelle"
+ },
+ {
+  "name": "Norman Gardner",
+  "alter": 74,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 546,
+  "art": "zelle"
+ },
+ {
+  "name": "Brenda Lister",
+  "alter": 61,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 547,
+  "art": "zelle"
+ },
+ {
+  "name": "Mechthild Dixon",
+  "alter": 82,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 548,
+  "art": "zelle"
+ },
+ {
+  "name": "Finlay Grant",
+  "alter": 40,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 549,
+  "art": "zelle"
+ },
+ {
+  "name": "Róisín Doyle",
+  "alter": 38,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 550,
+  "art": "zelle"
+ },
+ {
+  "name": "Karsten Bier",
+  "alter": 52,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 551,
+  "art": "zelle"
+ },
+ {
+  "name": "Kieran Falk",
+  "alter": 48,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 552,
+  "art": "zelle"
+ },
+ {
+  "name": "Victorine Monti",
+  "alter": 46,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 553,
+  "art": "zelle"
+ },
+ {
+  "name": "Leonard Fink",
+  "alter": 60,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 554,
+  "art": "zelle"
+ },
+ {
+  "name": "Sylvie Gagnon",
+  "alter": 67,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 555,
+  "art": "zelle"
+ },
+ {
+  "name": "Léa Fortin",
+  "alter": 23,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 556,
+  "art": "zelle"
+ },
+ {
+  "name": "Ariadne Chiasson",
+  "alter": 43,
+  "rolle": "Untertorstraße und Salzstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 557,
+  "art": "zelle"
+ },
+ {
+  "name": "Lorenz Brandt",
+  "alter": 36,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 558,
+  "art": "zelle"
+ },
+ {
+  "name": "Dr. Claire Bradshaw",
+  "alter": 52,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 560,
+  "art": "zelle"
+ },
+ {
+  "name": "Natalie Winter",
+  "alter": 49,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 561,
+  "art": "zelle"
+ },
+ {
+  "name": "Lauren Sandford",
+  "alter": 44,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 562,
+  "art": "zelle"
+ },
+ {
+  "name": "Matteo Sartorius",
+  "alter": 35,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 563,
+  "art": "zelle"
+ },
+ {
+  "name": "Timothy Blackwood",
+  "alter": 46,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 565,
+  "art": "zelle"
+ },
+ {
+  "name": "Eugen Allard",
+  "alter": 76,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 566,
+  "art": "zelle"
+ },
+ {
+  "name": "Mafalda Goldschmidt",
+  "alter": 49,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 567,
+  "art": "zelle"
+ },
+ {
+  "name": "Cathal Gauthier",
+  "alter": 58,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 568,
+  "art": "zelle"
+ },
+ {
+  "name": "Saoirse Dufresne",
+  "alter": 34,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 569,
+  "art": "zelle"
+ },
+ {
+  "name": "Hamish Ouellet",
+  "alter": 81,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 570,
+  "art": "zelle"
+ },
+ {
+  "name": "Alisa Pelletier",
+  "alter": 30,
+  "rolle": "Diviciacosstraße und Pilgerstraße",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 571,
+  "art": "zelle"
+ },
+ {
+  "name": "Calum Morrison",
+  "alter": 41,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 572,
+  "art": "zelle"
+ },
+ {
+  "name": "Amélie Aubert",
+  "alter": 39,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 573,
+  "art": "zelle"
+ },
+ {
+  "name": "Kaspar Faber",
+  "alter": 39,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 574,
+  "art": "zelle"
+ },
+ {
+  "name": "Gottfried Faber",
+  "alter": 72,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 575,
+  "art": "zelle"
+ },
+ {
+  "name": "Katell Beaton",
+  "alter": 54,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 576,
+  "art": "zelle"
+ },
+ {
+  "name": "Geoffrey Wynn",
+  "alter": 65,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 577,
+  "art": "zelle"
+ },
+ {
+  "name": "Neasa Perrin",
+  "alter": 38,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 578,
+  "art": "zelle"
+ },
+ {
+  "name": "Mats MacPhee",
+  "alter": 47,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 579,
+  "art": "zelle"
+ },
+ {
+  "name": "Leah Laflamme",
+  "alter": 43,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 580,
+  "art": "zelle"
+ },
+ {
+  "name": "Cian Keane",
+  "alter": 41,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 581,
+  "art": "zelle"
+ },
+ {
+  "name": "Sienna Moretti",
+  "alter": 25,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 582,
+  "art": "zelle"
+ },
+ {
+  "name": "Julie Voss",
+  "alter": 25,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 583,
+  "art": "zelle"
+ },
+ {
+  "name": "Silvia Claes",
+  "alter": 53,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 584,
+  "art": "zelle"
+ },
+ {
+  "name": "Gerd Nehr",
+  "alter": 66,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 585,
+  "art": "zelle"
+ },
+ {
+  "name": "Käthe MacDonald",
+  "alter": 85,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 586,
+  "art": "zelle"
+ },
+ {
+  "name": "Tiziana Colin",
+  "alter": 58,
+  "rolle": "In den Gassen",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 587,
+  "art": "zelle"
+ },
+ {
+  "name": "Esme Bartel",
+  "alter": 24,
+  "rolle": "In den Gassen",
+  "text": "Wohnungsbuch Zunftgasse 14]])",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 588,
+  "art": "zelle"
+ },
+ {
+  "name": "Cerys Owen",
+  "alter": 34,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 589,
+  "art": "zelle"
+ },
+ {
+  "name": "Nora Hesse",
+  "alter": 22,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 590,
+  "art": "zelle"
+ },
+ {
+  "name": "Blair Lindsay",
+  "alter": 31,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 591,
+  "art": "zelle"
+ },
+ {
+  "name": "Antoine Avril",
+  "alter": 36,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 592,
+  "art": "zelle"
+ },
+ {
+  "name": "Dylan Griffiths",
+  "alter": 29,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 593,
+  "art": "zelle"
+ },
+ {
+  "name": "Till Sutcliffe",
+  "alter": 34,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 594,
+  "art": "zelle"
+ },
+ {
+  "name": "Kate Holden",
+  "alter": 30,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 595,
+  "art": "zelle"
+ },
+ {
+  "name": "Tim Buktu",
+  "alter": 27,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 596,
+  "art": "zelle"
+ },
+ {
+  "name": "Gilbert Bouchard",
+  "alter": 68,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 597,
+  "art": "zelle"
+ },
+ {
+  "name": "Doris Sherwood",
+  "alter": 79,
+  "rolle": "Am Speicherufer",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 598,
+  "art": "zelle"
+ },
+ {
+  "name": "Alison MacPherson",
+  "alter": 58,
+  "rolle": "Wochenmarkt",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 599,
+  "art": "zelle"
+ },
+ {
+  "name": "Allan Munro",
+  "alter": 64,
+  "rolle": "Wochenmarkt",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 600,
+  "art": "zelle"
+ },
+ {
+  "name": "Johanne Boudreau",
+  "alter": 60,
+  "rolle": "Wochenmarkt",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 601,
+  "art": "zelle"
+ },
+ {
+  "name": "Antke Lindberg",
+  "alter": 49,
+  "rolle": "Wochenmarkt",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 602,
+  "art": "zelle"
+ },
+ {
+  "name": "Misty Toe",
+  "alter": 29,
+  "rolle": "Wochenmarkt",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 603,
+  "art": "zelle"
+ },
+ {
+  "name": "Lars Krismes",
+  "alter": 38,
+  "rolle": "Lichter in der Stadt",
+  "text": "",
+  "band": "Viertelband_Neustadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Neustadt",
+   "13 · Menschen"
+  ],
+  "zeile": 604,
+  "art": "zelle"
+ },
+ {
+  "name": "Treasa MacIain",
+  "alter": 81,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 563,
+  "art": "zelle"
+ },
+ {
+  "name": "Gérard Fontaine",
+  "alter": 68,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 564,
+  "art": "zelle"
+ },
+ {
+  "name": "Margarete Hartwig",
+  "alter": 62,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 565,
+  "art": "zelle"
+ },
+ {
+  "name": "Chris Tus",
+  "alter": 55,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 566,
+  "art": "zelle"
+ },
+ {
+  "name": "Nerys Bowen",
+  "alter": 50,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 567,
+  "art": "zelle"
+ },
+ {
+  "name": "Fergal Daly",
+  "alter": 48,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 568,
+  "art": "zelle"
+ },
+ {
+  "name": "Christophe Lacroix",
+  "alter": 47,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 569,
+  "art": "zelle"
+ },
+ {
+  "name": "Ciarán Lebrun",
+  "alter": 45,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 570,
+  "art": "zelle"
+ },
+ {
+  "name": "Kalle Nyström",
+  "alter": 19,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 571,
+  "art": "zelle"
+ },
+ {
+  "name": "Fia Lacroix",
+  "alter": 8,
+  "rolle": "Alte Unterstadt",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 572,
+  "art": "zelle"
+ },
+ {
+  "name": "Ivar Dahl",
+  "alter": 71,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 573,
+  "art": "zelle"
+ },
+ {
+  "name": "Conor MacQuarrie",
+  "alter": 45,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 574,
+  "art": "zelle"
+ },
+ {
+  "name": "Torin Ashby",
+  "alter": 57,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 575,
+  "art": "zelle"
+ },
+ {
+  "name": "Sandrine Collet",
+  "alter": 44,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 576,
+  "art": "zelle"
+ },
+ {
+  "name": "Bela Gerung",
+  "alter": 38,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 577,
+  "art": "zelle"
+ },
+ {
+  "name": "Maude Gingras",
+  "alter": 35,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 578,
+  "art": "zelle"
+ },
+ {
+  "name": "Freya Sinclair",
+  "alter": 30,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 579,
+  "art": "zelle"
+ },
+ {
+  "name": "Iona Palmer",
+  "alter": 29,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 580,
+  "art": "zelle"
+ },
+ {
+  "name": "Mathis Barbier",
+  "alter": 20,
+  "rolle": "Burg und Burgweg",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 582,
+  "art": "zelle"
+ },
+ {
+  "name": "Gwyneth Morrison",
+  "alter": 66,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 583,
+  "art": "zelle"
+ },
+ {
+  "name": "Leif Ketelsen",
+  "alter": 58,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 584,
+  "art": "zelle"
+ },
+ {
+  "name": "Gerold Steiner",
+  "alter": 51,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 585,
+  "art": "zelle"
+ },
+ {
+  "name": "Clodagh Brunel",
+  "alter": 47,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 586,
+  "art": "zelle"
+ },
+ {
+  "name": "Gavin Hartley",
+  "alter": 46,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 587,
+  "art": "zelle"
+ },
+ {
+  "name": "Imke Rowlands",
+  "alter": 42,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 588,
+  "art": "zelle"
+ },
+ {
+  "name": "Benno Volkmann",
+  "alter": 38,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 589,
+  "art": "zelle"
+ },
+ {
+  "name": "Darragh Seidel",
+  "alter": 31,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 590,
+  "art": "zelle"
+ },
+ {
+  "name": "Orla Brunel",
+  "alter": 14,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 591,
+  "art": "zelle"
+ },
+ {
+  "name": "Kian Volkmann",
+  "alter": 7,
+  "rolle": "Steinhäuser",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 592,
+  "art": "zelle"
+ },
+ {
+  "name": "Seumas Urquhart",
+  "alter": 77,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 593,
+  "art": "zelle"
+ },
+ {
+  "name": "Morag Hamilton",
+  "alter": 63,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 594,
+  "art": "zelle"
+ },
+ {
+  "name": "Dorothea Wiegand",
+  "alter": 62,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 595,
+  "art": "zelle"
+ },
+ {
+  "name": "Claire Grube",
+  "alter": 49,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 596,
+  "art": "zelle"
+ },
+ {
+  "name": "Aoife Sheehan",
+  "alter": 39,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 597,
+  "art": "zelle"
+ },
+ {
+  "name": "Lorenz Wiegand",
+  "alter": 34,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 598,
+  "art": "zelle"
+ },
+ {
+  "name": "Solène Guérin",
+  "alter": 33,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 599,
+  "art": "zelle"
+ },
+ {
+  "name": "Finlay Hamilton",
+  "alter": 28,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 600,
+  "art": "zelle"
+ },
+ {
+  "name": "Fiete Ahlers",
+  "alter": 18,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 601,
+  "art": "zelle"
+ },
+ {
+  "name": "Lotta Wiegand",
+  "alter": 5,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 602,
+  "art": "zelle"
+ },
+ {
+  "name": "Tadhg Fournel",
+  "alter": 52,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 603,
+  "art": "zelle"
+ },
+ {
+  "name": "Isolde Larivière",
+  "alter": 29,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 604,
+  "art": "zelle"
+ },
+ {
+  "name": "Morven Ducharme",
+  "alter": 58,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 605,
+  "art": "zelle"
+ },
+ {
+  "name": "Hugues Dion",
+  "alter": 37,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 606,
+  "art": "zelle"
+ },
+ {
+  "name": "Noémie Gillis",
+  "alter": 41,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 607,
+  "art": "zelle"
+ },
+ {
+  "name": "Lorcan Brassard",
+  "alter": 31,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 608,
+  "art": "zelle"
+ },
+ {
+  "name": "Elspeth Rochon",
+  "alter": 67,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 609,
+  "art": "zelle"
+ },
+ {
+  "name": "Benoît MacRae",
+  "alter": 45,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 610,
+  "art": "zelle"
+ },
+ {
+  "name": "Maëlle Lavallée",
+  "alter": 26,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 611,
+  "art": "zelle"
+ },
+ {
+  "name": "Tigris Pappas",
+  "alter": 40,
+  "rolle": "Gehöfte",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 612,
+  "art": "zelle"
+ },
+ {
+  "name": "Shona Pugh",
+  "alter": 61,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 613,
+  "art": "zelle"
+ },
+ {
+  "name": "Uta Brandt",
+  "alter": 59,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 614,
+  "art": "zelle"
+ },
+ {
+  "name": "Stéphane Morel",
+  "alter": 50,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 616,
+  "art": "zelle"
+ },
+ {
+  "name": "Gemma Fairfax",
+  "alter": 42,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 617,
+  "art": "zelle"
+ },
+ {
+  "name": "Owain Fairfax",
+  "alter": 40,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 618,
+  "art": "zelle"
+ },
+ {
+  "name": "Ailsa Kowalczyk",
+  "alter": 32,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 619,
+  "art": "zelle"
+ },
+ {
+  "name": "Lucien Vasseur",
+  "alter": 30,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 620,
+  "art": "zelle"
+ },
+ {
+  "name": "Jannis Lund",
+  "alter": 26,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 621,
+  "art": "zelle"
+ },
+ {
+  "name": "Nora Fairfax",
+  "alter": 9,
+  "rolle": "An der Ategnatastraße",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 622,
+  "art": "zelle"
+ },
+ {
+  "name": "Bjorn Eriksson",
+  "alter": 51,
+  "rolle": "Arena und Arenapark",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 623,
+  "art": "zelle"
+ },
+ {
+  "name": "Rory Kavanagh",
+  "alter": 40,
+  "rolle": "Arena und Arenapark",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 624,
+  "art": "zelle"
+ },
+ {
+  "name": "Marit Leclerc",
+  "alter": 37,
+  "rolle": "Arena und Arenapark",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 625,
+  "art": "zelle"
+ },
+ {
+  "name": "Tiago Ferreira",
+  "alter": 33,
+  "rolle": "Arena und Arenapark",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 626,
+  "art": "zelle"
+ },
+ {
+  "name": "Finn Holmes",
+  "alter": 24,
+  "rolle": "Arena und Arenapark",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 627,
+  "art": "zelle"
+ },
+ {
+  "name": "Joséphine Chevalier",
+  "alter": 47,
+  "rolle": "Arena und Arenapark",
+  "text": "",
+  "band": "Viertelband_Unterstadt",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Unterstadt",
+   "13 · Menschen"
+  ],
+  "zeile": 628,
   "art": "zelle"
  },
  {

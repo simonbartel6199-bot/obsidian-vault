@@ -37,5 +37,5 @@ Baujahre 16. bis 19. Jahrhundert, im Kern älter · englische Steinhäuser aus g
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-33 · Wohngebiet Unterstadt · E]]
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#3 · Straßen und Bebauung]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#3 · Straßen und Bebauung]]

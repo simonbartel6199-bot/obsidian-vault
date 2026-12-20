@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00034"]
 zeit: "1908–1912 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bronwen Ó Ceallaigh
@@ -34,5 +34,5 @@ Die Ärztin Bronwen Ó Ceallaigh, eine der ersten Frauen, die im Land ein Ärzte
 - [[Themenband_Gesundheitsversorgung#1 · Überblick]]
 - [[Themenband_Gesundheitsversorgung#2 · Das Krankenhaus]]
 - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
-- [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1902–1930 · Das Krankenhaus]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

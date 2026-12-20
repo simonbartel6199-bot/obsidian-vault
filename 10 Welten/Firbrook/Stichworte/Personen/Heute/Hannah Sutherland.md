@@ -7,7 +7,7 @@ aliases: ["FB-P-00482"]
 alter: 36
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hannah Sutherland
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

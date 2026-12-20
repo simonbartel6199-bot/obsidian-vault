@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00073"]
 zeit:
 organisation: []
-quelle: ["Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Florent
@@ -25,4 +25,4 @@ Der letzte Komtur, Florent, übergibt vorher das Hospiz am Salzpass dem Kloster 
 
 ## Fundstellen
 - [[Geschichtsbuch#Das Ende der Kommende (1811)]]
-- [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
+- [[Viertelband_Klosterbrunn#1811–1817 · Krankenpflege und Klosterstube]]

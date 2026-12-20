@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00070"]
 zeit: "1891–1906 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fernand Delattre
@@ -29,4 +29,4 @@ Er holt den Baumeister Fernand Delattre aus dem Nordwesten ins Tal, und gegenüb
 - [[Gebaeudefuehrer#ST-62 · Stadtverwaltung · A]]
 - [[Geschichtsbuch#Das erste Prachthaus vor der Mauer (1903–1906)]]
 - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
-- [[Viertelband_Nordwest#1892–1906 · Die Kur]]
+- [[Viertelband_Klosterbrunn#1892–1906 · Die Kur]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00053"]
 zeit: "1872–1872 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Cuthbert Haworth
@@ -31,6 +31,6 @@ Toby Haworth (33), Steinmetz Haworth — Ururenkel von Cuthbert Haworth, der 187
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Gebaeudefuehrer#ST-32 · Friedhofskapelle · C]]
 - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
-- [[Viertelband_Nordwest#1872 · Der Hauptfriedhof]]
-- [[Viertelband_Nordwest#Die Straßen]]
-- [[Viertelband_Nordwest#Am Friedhof]]
+- [[Viertelband_Klosterbrunn#1872 · Der Hauptfriedhof]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Am Friedhof]]

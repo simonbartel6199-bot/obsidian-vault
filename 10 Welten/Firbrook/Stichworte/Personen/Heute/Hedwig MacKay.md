@@ -7,7 +7,7 @@ aliases: ["FB-P-00490"]
 alter: 89
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Hedwig MacKay
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

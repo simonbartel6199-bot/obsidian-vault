@@ -7,7 +7,7 @@ aliases: ["FB-P-00735"]
 alter: 61
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nick Olaus
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Eannaplatz und Feldkirche]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

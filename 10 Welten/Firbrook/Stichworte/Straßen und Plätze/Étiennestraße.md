@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Étiennestraße
@@ -21,8 +21,8 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Klosterbrunn]] · [[Abt Étienne]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Adressen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
 - [[Themenband_Kitas]]
   - [[Themenband_Kitas#2 · Die Kitas der Stadt]]

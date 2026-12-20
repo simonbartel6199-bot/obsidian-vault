@@ -7,7 +7,7 @@ aliases: ["FB-P-01534"]
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Cailean Iwanow
@@ -31,5 +31,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]
 - [[Vollprofil_Simon_Bartel#VII · Freunde]]

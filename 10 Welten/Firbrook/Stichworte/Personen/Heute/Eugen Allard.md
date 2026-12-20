@@ -7,7 +7,7 @@ aliases: ["FB-P-00389"]
 alter: 76
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Eugen Allard
@@ -27,4 +27,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#12 · Tourist-Information und Führungen]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00207"]
 alter: 58
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Alison MacPherson
@@ -31,4 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

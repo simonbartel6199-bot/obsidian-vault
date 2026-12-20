@@ -7,7 +7,7 @@ aliases: ["FB-P-01332"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Benoît MacRae
@@ -32,4 +32,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

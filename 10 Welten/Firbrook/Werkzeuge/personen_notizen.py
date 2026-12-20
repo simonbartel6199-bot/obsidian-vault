@@ -10,7 +10,7 @@ sys.path.insert(0,HIER)
 from orgregeln import orgs_von
 from personen_ids import Register, WELTJAHR
 REG=Register()
-BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Altstadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Nord':'Unterstadt','Viertelband_Nordwest':'Klosterbrunn','Viertelband_Ost':'Kirchacker','Viertelband_West':'Fischerwiek'}
+BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Neustadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Unterstadt':'Unterstadt','Viertelband_Klosterbrunn':'Klosterbrunn','Viertelband_Kirchacker':'Kirchacker','Viertelband_Fischerwiek':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
 OHNE_VIERTEL={'Im Wald an der Passstraße West', 'Bei den Stadtwerken', 'Außengebiete', 'Ambulante Pflege', 'Motorsport'}   # Abschnitte, die für sich allein stehen und kein Viertel sind
 def clean(h): 

@@ -7,7 +7,7 @@ aliases: ["FB-P-00580"]
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kenji Wolff
@@ -43,4 +43,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Organisationsband_Rettungsdienst#Aufstellung]]
 - [[Organisationsband_Rettungsdienst#Profile]]
 - [[Personenband_Feuerwehr#Wachleitung Nordwest]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

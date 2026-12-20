@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Diviciacosstraße
@@ -22,17 +22,17 @@ vom Südtor über die Diviciacosbrücke an die Südostecke
 - [[Neustadt]] · [[Diviciacos]] · [[Diviciacosstraße (Neustadt)]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#1 · Überblick]]
-  - [[Viertelband_Altstadt#1880er–1902 · Läden und Diviciacosstraße]]
-  - [[Viertelband_Altstadt#Die Bebauung]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
-  - [[Viertelband_Altstadt#Diviciacosstraße]]
-  - [[Viertelband_Altstadt#Adressen]]
-  - [[Viertelband_Altstadt#Wer hier arbeitet]]
-  - [[Viertelband_Altstadt#13 · Menschen]]
-  - [[Viertelband_Altstadt#Zu Gartenfeld: der große Nachbar]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#1 · Überblick]]
+  - [[Viertelband_Neustadt#1880er–1902 · Läden und Diviciacosstraße]]
+  - [[Viertelband_Neustadt#Die Bebauung]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Neustadt#Diviciacosstraße]]
+  - [[Viertelband_Neustadt#Adressen]]
+  - [[Viertelband_Neustadt#Wer hier arbeitet]]
+  - [[Viertelband_Neustadt#13 · Menschen]]
+  - [[Viertelband_Neustadt#Zu Gartenfeld: der große Nachbar]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
   - [[Buch_der_Menschen_Firbrook#Die Lichter in der Stadt]]

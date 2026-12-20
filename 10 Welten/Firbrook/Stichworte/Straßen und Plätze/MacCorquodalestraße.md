@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # MacCorquodalestraße
@@ -23,13 +23,13 @@ die drei Straßen um das Schulzentrum
 - [[Fischerwiek]] · [[Agatha MacCorquodale]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#Die Straßen]]
-  - [[Viertelband_West#6 · Verkehr im Viertel]]
-  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_West#Adressen]]
-  - [[Viertelband_West#Wer hier arbeitet]]
-  - [[Viertelband_West#Der Tag]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]
+  - [[Viertelband_Fischerwiek#6 · Verkehr im Viertel]]
+  - [[Viertelband_Fischerwiek#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Fischerwiek#Adressen]]
+  - [[Viertelband_Fischerwiek#Wer hier arbeitet]]
+  - [[Viertelband_Fischerwiek#Der Tag]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
 - [[Vereinsbuch_Handball]]

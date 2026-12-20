@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ilbert", "FB-P-00006"]
 zeit: "1094–1130 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Ilbert
@@ -37,5 +37,5 @@ Abt Ilbert gehört zu den Überlebenden.
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Die Lawine am Kloster]]
-- [[Viertelband_Nordwest#Weihnachten 1094 · Die Lawine]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Weihnachten 1094 · Die Lawine]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

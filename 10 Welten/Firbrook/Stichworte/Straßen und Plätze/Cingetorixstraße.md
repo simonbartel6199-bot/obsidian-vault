@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Cingetorixstraße
@@ -21,5 +21,5 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Unterstadt]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]

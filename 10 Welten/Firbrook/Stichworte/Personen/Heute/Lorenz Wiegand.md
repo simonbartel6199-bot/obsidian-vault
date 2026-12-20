@@ -7,7 +7,7 @@ aliases: ["FB-P-00632"]
 alter: 34
 viertel: ["[[Unterstadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Organisationsband_Feuerwehr", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Organisationsband_Feuerwehr", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lorenz Wiegand
@@ -34,4 +34,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_kleinen_Vereine#Käsergilde vom Tal]]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

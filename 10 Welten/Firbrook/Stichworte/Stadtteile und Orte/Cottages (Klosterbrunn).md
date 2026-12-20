@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Cottages"]
 liegt_in: "[[Klosterbrunn]]"
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Cottages (Klosterbrunn)
@@ -27,17 +27,17 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
 - [[Klosterbrunn]] · [[Isla-Hochschule]] · [[Reginald Pemberton]] · [[Fischerwiek]] · [[Firwater]] · [[Mühlkanal]] · [[Shona MacPhail]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#1 · Überblick]]
-  - [[Viertelband_Nordwest#1520–1560 · Der Mühlkanal]]
-  - [[Viertelband_Nordwest#1840–1960 · Die Cottages]]
-  - [[Viertelband_Nordwest#1927 · Das Hochwasser]]
-  - [[Viertelband_Nordwest#Die Bebauung]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Der Vierungsturm des Klosters · das Bauwerk von Klosterbrunn]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#1 · Überblick]]
+  - [[Viertelband_Klosterbrunn#1520–1560 · Der Mühlkanal]]
+  - [[Viertelband_Klosterbrunn#1840–1960 · Die Cottages]]
+  - [[Viertelband_Klosterbrunn#1927 · Das Hochwasser]]
+  - [[Viertelband_Klosterbrunn#Die Bebauung]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Der Vierungsturm des Klosters · das Bauwerk von Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]
+  - [[Viertelband_Klosterbrunn#6 · Verkehr im Viertel]]
+  - [[Viertelband_Klosterbrunn#7 · Infrastruktur und Versorgung]]
   - … und 9 weitere Abschnitte
 - [[Bauwerksbuch_Kloster]]
   - [[Bauwerksbuch_Kloster#Das Torhaus]]
@@ -82,5 +82,5 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Themenband_Weihnachten_und_Advent#15 · Ein Adventsabend]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn]]
-- [[Viertelband_West]]
-  - [[Viertelband_West#Die Bebauung]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Die Bebauung]]

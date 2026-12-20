@@ -93,10 +93,10 @@ def main():
                 s_nd[1] if len(s_nd) > 1 else '', s_nd, ['Benannt: [[Wiekenahorn]] · [[Hoflinde (Burg)]]', '[[Tal]] · [[Vorland]] · [[Gebirge]] · [[Naturschutzgebiete]]'],
                 NN.fundstellen(alle, re.compile(r'Naturdenkmal')), ['Natur-und-Klimaband']); n += 1
     rx = re.compile('Wiekenahorn')
-    stw = [s for s in NN.saetze(alle['Viertelband_West']) if rx.search(s) or 'alter, breiter Bergahorn' in s][:6]
-    NN.schreibe('Wiekenahorn', 'naturdenkmal', [], ['Fischerwiek', 'Tal'], ['Viertelband_West', 'Natur-und-Klimaband'],
+    stw = [s for s in NN.saetze(alle['Viertelband_Fischerwiek']) if rx.search(s) or 'alter, breiter Bergahorn' in s][:6]
+    NN.schreibe('Wiekenahorn', 'naturdenkmal', [], ['Fischerwiek', 'Tal'], ['Viertelband_Fischerwiek', 'Natur-und-Klimaband'],
                 'Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebiet West.', stw,
-                ['[[Fischerwiek]] · [[Bootsweg]] · [[Firwater]] · [[Naturdenkmale]]'], NN.fundstellen(alle, rx), ['Viertelband_West']); n += 1
+                ['[[Fischerwiek]] · [[Bootsweg]] · [[Firwater]] · [[Naturdenkmale]]'], NN.fundstellen(alle, rx), ['Viertelband_Fischerwiek']); n += 1
     rx = re.compile(r'Hoflinde|Die Linde\.')
     bb = alle['Bauwerksbuch_Burg'].split('\n')
     stw = [NN.saetze(next(l for l in bb if l.startswith('**Die Linde.**')))[1]]

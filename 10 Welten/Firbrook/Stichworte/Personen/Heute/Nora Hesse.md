@@ -7,7 +7,7 @@ aliases: ["FB-P-00747"]
 alter: 22
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Isla-Hochschule]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nora Hesse
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Speicherufer]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

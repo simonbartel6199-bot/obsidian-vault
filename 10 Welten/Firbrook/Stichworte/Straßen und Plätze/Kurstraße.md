@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Kurstraße
@@ -23,11 +23,11 @@ hinter dem Kurhotel zum Nordtor des Kurparks
 - [[Klosterbrunn]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#1 · Überblick]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nordwest#Adressen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#1 · Überblick]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#8 · Gefahrenabwehr]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
   - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]

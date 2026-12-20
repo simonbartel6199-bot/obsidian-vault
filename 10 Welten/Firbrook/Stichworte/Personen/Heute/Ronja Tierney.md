@@ -7,7 +7,7 @@ aliases: ["FB-P-00804"]
 alter: 32
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ronja Tierney
@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

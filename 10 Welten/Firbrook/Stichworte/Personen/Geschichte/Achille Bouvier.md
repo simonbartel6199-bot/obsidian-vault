@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00009"]
 zeit:
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Achille Bouvier
@@ -25,4 +25,4 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-01 · Die Fachwerkgassen · E]]
-- [[Viertelband_Altstadt#1880er–1902 · Läden und Diviciacosstraße]]
+- [[Viertelband_Neustadt#1880er–1902 · Läden und Diviciacosstraße]]

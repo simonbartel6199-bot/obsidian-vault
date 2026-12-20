@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00048"]
 zeit: "1848–1891 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Gebaeudefuehrer", "Organisationsband_Polizei", "Viertelband_Nord"]
+quelle: ["Gebaeudefuehrer", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Clermont Mostyn
@@ -34,5 +34,5 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - [[Organisationsband_Polizei#Was im Haus bleibt]]
 - [[Organisationsband_Polizei#Das Aufnahmeritual]]
 - [[Organisationsband_Polizei#Umgangston]]
-- [[Viertelband_Nord#1891–1911 · Wache und Bad]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#1891–1911 · Wache und Bad]]
+- [[Viertelband_Unterstadt#Die Straßen]]

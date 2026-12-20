@@ -7,7 +7,7 @@ aliases: ["FB-P-00641"]
 alter: 19
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lucas Simard
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]
 - [[Organisationsband_Polizei#Die Jungen]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

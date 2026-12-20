@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00041"]
 zeit: "1094–1094 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Klosterbrunn", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Klosterbrunn", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bruder Ithel
@@ -32,4 +32,4 @@ Bruder Ithel, der Bibliothekar, rettet die Bücher aus den Trümmern, unter ihne
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Die Lawine am Kloster]]
 - [[Oertliches_Netz_Klosterbrunn#2.1 · Kloster und Hochschule]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

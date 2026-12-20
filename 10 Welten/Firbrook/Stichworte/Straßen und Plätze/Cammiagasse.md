@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Cammiagasse
@@ -22,6 +22,6 @@ die alte Gasse vom Untertor hinein in die Unterstadt
 - [[Unterstadt]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Belag]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Belag]]

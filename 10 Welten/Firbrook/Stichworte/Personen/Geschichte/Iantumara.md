@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00118"]
 zeit: "1220–1336 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kirchen_und_Glaube", "Viertelband_Altstadt", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kirchen_und_Glaube", "Viertelband_Neustadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Iantumara
@@ -45,6 +45,6 @@ In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerber
 - [[Geschichtsbuch#Die Weihe des Chors (1336)]]
 - [[Gesellschaftsstruktur#Die keltischen Familien]]
 - [[Themenband_Kirchen_und_Glaube#7 · Friedhöfe und Kirchhöfe]]
-- [[Viertelband_Altstadt#Die Straßen]]
-- [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]
-- [[Viertelband_Nord#Was vom früheren Gewerbe bleibt]]
+- [[Viertelband_Neustadt#Die Straßen]]
+- [[Viertelband_Unterstadt#1210–1274 · Draußen vor der Mauer]]
+- [[Viertelband_Unterstadt#Was vom früheren Gewerbe bleibt]]

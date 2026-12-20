@@ -23,15 +23,15 @@ STICH = os.path.join(WELT, 'Stichworte')
 # Notizname, Suchmuster, Viertel/Ort, Quellband, Aliasse
 TEILGEBIETE = [
     ('Gewerbe an der Bahn (Gartenfeld)', r'Gewerbe an der Bahn', 'Gartenfeld', 'Viertelband_Gartenfeld', ['Gewerbe an der Bahn']),
-    ('Alte Unterstadt', r'[Aa]lte Unterstadt|alten Unterstadt', 'Unterstadt', 'Viertelband_Nord', ['alte Unterstadt']),
-    ('Hofblöcke (Unterstadt)', r'Hofblöcke|Hofblöcken', 'Unterstadt', 'Viertelband_Nord', ['Hofblöcke']),
-    ('Arenapark (Unterstadt)', r'Arenapark', 'Unterstadt', 'Viertelband_Nord', ['Arenapark']),
-    ('Cottages am Kanal (Klosterbrunn)', r'Cottages am Kanal', 'Klosterbrunn', 'Viertelband_Nordwest', ['Cottages am Kanal']),
-    ('Cottages (Klosterbrunn)', r'Cottages(?! am Kanal)', 'Klosterbrunn', 'Viertelband_Nordwest', ['Cottages']),
-    ('Kurviertel (Klosterbrunn)', r'Kurviertel', 'Klosterbrunn', 'Viertelband_Nordwest', ['Kurviertel']),
-    ('Festwiese (Kirchacker)', r'Festwiese', 'Kirchacker', 'Viertelband_Ost', ['Festwiese']),
-    ('Altwiek (Fischerwiek)', r'Altwiek', 'Fischerwiek', 'Viertelband_West', ['Altwiek']),
-    ('Bunte Reihe (Fischerwiek)', r'Bunte(n)? Reihe', 'Fischerwiek', 'Viertelband_West', ['Bunte Reihe']),
+    ('Alte Unterstadt', r'[Aa]lte Unterstadt|alten Unterstadt', 'Unterstadt', 'Viertelband_Unterstadt', ['alte Unterstadt']),
+    ('Hofblöcke (Unterstadt)', r'Hofblöcke|Hofblöcken', 'Unterstadt', 'Viertelband_Unterstadt', ['Hofblöcke']),
+    ('Arenapark (Unterstadt)', r'Arenapark', 'Unterstadt', 'Viertelband_Unterstadt', ['Arenapark']),
+    ('Cottages am Kanal (Klosterbrunn)', r'Cottages am Kanal', 'Klosterbrunn', 'Viertelband_Klosterbrunn', ['Cottages am Kanal']),
+    ('Cottages (Klosterbrunn)', r'Cottages(?! am Kanal)', 'Klosterbrunn', 'Viertelband_Klosterbrunn', ['Cottages']),
+    ('Kurviertel (Klosterbrunn)', r'Kurviertel', 'Klosterbrunn', 'Viertelband_Klosterbrunn', ['Kurviertel']),
+    ('Festwiese (Kirchacker)', r'Festwiese', 'Kirchacker', 'Viertelband_Kirchacker', ['Festwiese']),
+    ('Altwiek (Fischerwiek)', r'Altwiek', 'Fischerwiek', 'Viertelband_Fischerwiek', ['Altwiek']),
+    ('Bunte Reihe (Fischerwiek)', r'Bunte(n)? Reihe', 'Fischerwiek', 'Viertelband_Fischerwiek', ['Bunte Reihe']),
 ]
 # Teilgebiet, das als Ensemble im Gebäudeführer steht -> Bauwerk-Notiz
 ENSEMBLE = {'Gartenfeld': ['Bahnhofsviertel (Gartenfeld)', 'Kanalviertel (Gartenfeld)', 'Wohngebiet am Rand (Gartenfeld)'],

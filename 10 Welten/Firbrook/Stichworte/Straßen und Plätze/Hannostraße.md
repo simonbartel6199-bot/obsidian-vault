@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Hannostraße
@@ -21,5 +21,5 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Klosterbrunn]] · [[Bruder Hanno]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]

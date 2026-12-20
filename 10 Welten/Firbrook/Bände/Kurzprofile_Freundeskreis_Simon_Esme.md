@@ -318,7 +318,7 @@ Kira ist praktisch, direkt und sehr warm, ohne es zu zeigen. Sie rechnet gern, k
 
 ### IV · Beruf und Alltag
 
-Kira führt Blumen Pendleton in der Ó-Ceallaigh-Straße 30, gegenüber dem Krankenhaus ([[Viertelband_Nordwest|Viertelband Nordwest]]). Der Laden öffnet um acht; sie bindet mit Esme die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, nimmt die Bestellungen für Hochzeiten und Taufen an und macht die Kalkulation, die Rechnungen und den Einkauf. Dienstags kommt die Lieferung von außerhalb des Tals. Jedem Strauß für die Wochenstation legt sie ein Zweiglein aus dem Klostergarten bei, und im Advent bindet sie für jede Station einen Adventskranz, umsonst; dann hat sie auch einen Stand auf dem Weihnachtsmarkt. Sonntags steht sie in der Regel allein im Laden, montags ist zu. Erreichbar ist sie im Laden immer, abends über die Klingel an der Seitentür.
+Kira führt Blumen Pendleton in der Ó-Ceallaigh-Straße 30, gegenüber dem Krankenhaus ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]). Der Laden öffnet um acht; sie bindet mit Esme die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, nimmt die Bestellungen für Hochzeiten und Taufen an und macht die Kalkulation, die Rechnungen und den Einkauf. Dienstags kommt die Lieferung von außerhalb des Tals. Jedem Strauß für die Wochenstation legt sie ein Zweiglein aus dem Klostergarten bei, und im Advent bindet sie für jede Station einen Adventskranz, umsonst; dann hat sie auch einen Stand auf dem Weihnachtsmarkt. Sonntags steht sie in der Regel allein im Laden, montags ist zu. Erreichbar ist sie im Laden immer, abends über die Klingel an der Seitentür.
 
 ### V · Herkunft und Familie
 

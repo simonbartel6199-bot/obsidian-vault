@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Fionnánring
@@ -23,13 +23,13 @@ die Randstraße rings um Klosterbrunn am Stadtrand, mit der Zufahrt zur Luftrett
 - [[Klosterbrunn]] · [[Fionnán]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Belag]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nordwest#Am Kurpark]]
-  - [[Viertelband_Nordwest#Adressen]]
-  - [[Viertelband_Nordwest#Nach Westen und Norden: das Außengebiet und die Quelle]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Belag]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]
+  - [[Viertelband_Klosterbrunn#6 · Verkehr im Viertel]]
+  - [[Viertelband_Klosterbrunn#Am Kurpark]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
+  - [[Viertelband_Klosterbrunn#Nach Westen und Norden: das Außengebiet und die Quelle]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]

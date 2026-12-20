@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00187"]
 zeit: "900–900 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Ortsband_Neelville", "Viertelband_West"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Ortsband_Neelville", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Ulf Breitschulter
@@ -39,5 +39,5 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - [[Geschichtsbuch#Der Mönch]]
 - [[Gesellschaftsstruktur#Die Nachfahren der Nordmänner]]
 - [[Ortsband_Neelville#Um 900 — Die Nordmänner bleiben]]
-- [[Viertelband_West#Um 900 · Die Fischer an der Firwater]]
-- [[Viertelband_West#Die Straßen]]
+- [[Viertelband_Fischerwiek#Um 900 · Die Fischer an der Firwater]]
+- [[Viertelband_Fischerwiek#Die Straßen]]

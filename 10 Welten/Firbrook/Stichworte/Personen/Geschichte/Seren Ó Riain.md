@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00176"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Seren Ó Riain
@@ -29,4 +29,4 @@ Die Bittschrift schreibt Seren Ó Riain, Lehrerin an der Mädchenschule der Isla
 - [[Bauwerksbuch_Burg#4.1 · Das Museum: Ausstellung]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
 - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#Die Straßen]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00072"]
 zeit: "960–1020 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Natur-und-Klimaband", "Ortsnamenregister", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Natur-und-Klimaband", "Ortsnamenregister", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fionnán
@@ -41,5 +41,5 @@ Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und 
 - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
 - [[Ortsnamenregister#6 · Hütten]]
 - [[Ortsnamenregister#7 · Historische Orte]]
-- [[Viertelband_Nordwest#Um 990 · Das Kloster am Hang]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Um 990 · Das Kloster am Hang]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

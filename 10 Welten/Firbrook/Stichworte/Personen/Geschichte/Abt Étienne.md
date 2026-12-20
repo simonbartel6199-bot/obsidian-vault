@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Étienne", "FB-P-00008"]
 zeit: "1480–1530 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Étienne
@@ -40,5 +40,5 @@ Abt Étienne, Sohn einer alten normannischen Familie, will das nicht länger hin
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Das Kloster wächst (1480–1530)]]
-- [[Viertelband_Nordwest#Weihnachten 1094 · Die Lawine]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Weihnachten 1094 · Die Lawine]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00318"]
 alter: 64
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Craig Cunningham
@@ -28,4 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
 - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

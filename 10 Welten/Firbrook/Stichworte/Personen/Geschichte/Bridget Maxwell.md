@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00033"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nord"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bridget Maxwell
@@ -28,5 +28,5 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-08 · Rathaus · A]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
-- [[Viertelband_Nord#1848 · Vor dem Burgtor]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#1848 · Vor dem Burgtor]]
+- [[Viertelband_Unterstadt#Die Straßen]]

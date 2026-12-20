@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # MacIlwraithstraße
@@ -23,12 +23,12 @@ die Straße um Arenapark, Hallenbad und Freibad, mit dem Parkplatz
 - [[Unterstadt]] · [[Ronna MacIlwraith]] · [[Arena (Unterstadt)]] · [[Hallenbad (Unterstadt)]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nord#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nord#Adressen]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Unterstadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Unterstadt#Adressen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Gebaeudefuehrer]]

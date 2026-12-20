@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ignace", "FB-P-00005"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Ignace
@@ -33,5 +33,5 @@ Als sie im Winter 1597 in den Kerker kommt, zieht Abt Ignace mit seinen Mönchen
 - [[Geschichtsbuch#Die Hexenprozesse (1591–1597)]]
 - [[Geschichtsbuch#Der Fürst und die neue Lehre (1619)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
-- [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1566 und 1591–1597 · Pest und Hexenprozesse]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

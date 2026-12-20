@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00132"]
 zeit: "1914–1930 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Lorna Ogilvy
@@ -28,5 +28,5 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-31 · Krankenhaus · A]]
 - [[Gebaeudefuehrer#ST-55 · Rettungswache · A]]
-- [[Viertelband_Nordwest#1902–1930 · Das Krankenhaus]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1902–1930 · Das Krankenhaus]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

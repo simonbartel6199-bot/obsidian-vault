@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Isabeau", "FB-P-00120"]
 zeit: "1253–1934 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Glenhaven Ring GmbH]]"]
-quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Rennkalender", "Starterfelder", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Vereinsbuch_Motorsport", "Viertelband_Nordwest", "Viertelband_Ost"]
+quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Rennkalender", "Starterfelder", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Isabeau Fitz-Néel
@@ -45,5 +45,5 @@ Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei
 - [[Starterfelder#Starterfelder · Rennen am Glenhaven Ring]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#10 · Die Dörfer]]
 - [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]
-- [[Viertelband_Nordwest#Am Kurpark]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Am Kurpark]]

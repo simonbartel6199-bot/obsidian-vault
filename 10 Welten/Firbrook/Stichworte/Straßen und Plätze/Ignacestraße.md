@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Ignacestraße
@@ -21,9 +21,9 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Klosterbrunn]] · [[Abt Ignace]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Adressen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00178"]
 zeit: "1180–1180 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nord"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Smertula
@@ -30,5 +30,5 @@ Um 1180 stellt Smertula, die Witwe eines Säumers, an der Straße zwischen der U
 - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
 - [[Geschichtsbuch#Der Markt unter der Burg]]
 - [[Organisationsband_Polizei#1049 bis 1290 · Burgmannen und Ordensritter]]
-- [[Viertelband_Nord#Um 1180 · Die Unterstadt und die neue Stadt]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#Um 1180 · Die Unterstadt und die neue Stadt]]
+- [[Viertelband_Unterstadt#Die Straßen]]

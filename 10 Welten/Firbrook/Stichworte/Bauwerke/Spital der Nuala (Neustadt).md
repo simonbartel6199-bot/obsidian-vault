@@ -48,5 +48,5 @@ Baujahre 1450–1462, Umbau zum Archiv 1907–1909 · spätgotische Spitalanlage
   - [[Themenband_Kultur_und_Medien#2 · Museen]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#5 · Grün und Freiflächen]]

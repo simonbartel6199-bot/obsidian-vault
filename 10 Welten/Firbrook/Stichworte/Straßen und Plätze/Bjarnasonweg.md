@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Bjarnasonweg
@@ -22,14 +22,14 @@ die Wohnstraße, an der die ersten Holzhäuser stehen
 - [[Kirchacker]] · [[Arvid Bjarnason]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Ost#9 · Was es hier gibt]]
-  - [[Viertelband_Ost#Draußen]]
-  - [[Viertelband_Ost#Adressen]]
-  - [[Viertelband_Ost#Wer hier arbeitet]]
-  - [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Kirchacker#9 · Was es hier gibt]]
+  - [[Viertelband_Kirchacker#Draußen]]
+  - [[Viertelband_Kirchacker#Adressen]]
+  - [[Viertelband_Kirchacker#Wer hier arbeitet]]
+  - [[Viertelband_Kirchacker#13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
 - [[Buch_der_kleinen_Vereine]]

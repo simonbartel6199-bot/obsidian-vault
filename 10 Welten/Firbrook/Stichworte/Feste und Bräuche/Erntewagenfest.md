@@ -37,5 +37,5 @@ Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit �
   - [[Terminkalender#September]]
 - [[Themenband_Nahverkehr]]
   - [[Themenband_Nahverkehr#9 · Was quer liegt]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]

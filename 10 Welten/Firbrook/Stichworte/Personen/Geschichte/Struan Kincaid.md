@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00181"]
 zeit: "1898–1903 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Struan Kincaid
@@ -26,5 +26,5 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
-- [[Viertelband_Nordwest#1892–1906 · Die Kur]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1892–1906 · Die Kur]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

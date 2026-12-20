@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00107"]
 zeit:
 organisation: []
-quelle: ["Geschichtsbuch", "Viertelband_Nord"]
+quelle: ["Geschichtsbuch", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Hamish
@@ -26,4 +26,4 @@ Kornmeister Hamish öffnet die Speicher der Stadt nach dem alten Speicherbrauch,
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Hungerwinter (1689)]]
-- [[Viertelband_Nord#1689 · Der Hungerwinter]]
+- [[Viertelband_Unterstadt#1689 · Der Hungerwinter]]

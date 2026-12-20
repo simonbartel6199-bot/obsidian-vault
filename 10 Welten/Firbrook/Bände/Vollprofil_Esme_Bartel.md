@@ -82,7 +82,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 ### IV · Beruf
 
-**Floristin bei Blumen Pendleton.** Esme ist Floristin bei Blumen Pendleton in der Ó-Ceallaigh-Straße 30 in Klosterbrunn, gegenüber dem Krankenhaus (Viertelband Nordwest). Nach dem Realschulabschluss 2019 an den MacCorquodale-Schulen lernte sie drei Jahre bei Kira Pendleton, als deren erste Auszubildende. Zur Berufsschule ging es im Block außerhalb des Tals. Seit der Gesellenprüfung 2022 arbeitet sie dort fest, mit Kira.
+**Floristin bei Blumen Pendleton.** Esme ist Floristin bei Blumen Pendleton in der Ó-Ceallaigh-Straße 30 in Klosterbrunn, gegenüber dem Krankenhaus (Viertelband Klosterbrunn). Nach dem Realschulabschluss 2019 an den MacCorquodale-Schulen lernte sie drei Jahre bei Kira Pendleton, als deren erste Auszubildende. Zur Berufsschule ging es im Block außerhalb des Tals. Seit der Gesellenprüfung 2022 arbeitet sie dort fest, mit Kira.
 
 **Ein Arbeitstag.** Der Laden öffnet um acht. Morgens bindet sie die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, Bestellungen für Hochzeiten und Taufen gibt es nach Absprache. Dienstags kommt die Lieferung von außerhalb des Tals, dann steht sie um sechs im Laden. Im Advent bindet sie die Kränze für die Stationen, und für besondere Gottesdienste schmückt sie abends die weiße Kirche am Steinarplatz. Sie arbeitet von Dienstag bis Samstag. Sonntags steht in der Regel Kira im Laden. Vor Feiertagen, an Muttertag, zu Allerheiligen, an den Adventssonntagen und vor Ostern, steht Esme sonntags vormittags mit im Laden, weil dann alle gleichzeitig Blumen wollen. Den Kindergottesdienst übernimmt an diesen Sonntagen jemand anderes aus der Gemeinde. Seit es dort mehr Bestellungen gibt, macht sie auch das Konto von Blumen Pendleton (Kapitel IX).
 
@@ -112,7 +112,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 ### VI · Wohnen
 
-**Wo und seit wann.** Esme wohnt seit Herbst 2022, kurz nach der Gesellenprüfung, allein unterm Dach der **Zunftgasse 14** in der Neustadt: zwei Zimmer, rund 48 m², schräge Wände und eine Gaube, aus der man über die Dächer bis zu den Türmen der Kathedrale sieht. Im Erdgeschoss ist das Café La Brioche, im ersten Stock wohnt ihre Vermieterin Käthe MacDonald (85). Die Gasse beschreiben der Viertelband Altstadt und der Gebäudeführer (ST-01).
+**Wo und seit wann.** Esme wohnt seit Herbst 2022, kurz nach der Gesellenprüfung, allein unterm Dach der **Zunftgasse 14** in der Neustadt: zwei Zimmer, rund 48 m², schräge Wände und eine Gaube, aus der man über die Dächer bis zu den Türmen der Kathedrale sieht. Im Erdgeschoss ist das Café La Brioche, im ersten Stock wohnt ihre Vermieterin Käthe MacDonald (85). Die Gasse beschreiben der Viertelband Neustadt und der Gebäudeführer (ST-01).
 
 **Form.** Miete, rund 650 € warm. Die Wohnung ist ihr erstes eigenes Reich.
 

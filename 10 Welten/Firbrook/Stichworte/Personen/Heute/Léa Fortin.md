@@ -7,7 +7,7 @@ aliases: ["FB-P-01546"]
 alter: 23
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt", "Vollprofil_Maelle_Thibodeau"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Léa Fortin
@@ -28,5 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]
 - [[Vollprofil_Maelle_Thibodeau#VII · Freunde]]

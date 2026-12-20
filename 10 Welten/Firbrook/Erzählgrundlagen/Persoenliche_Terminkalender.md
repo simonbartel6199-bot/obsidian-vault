@@ -72,7 +72,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Montag ab 19:30 Uhr — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
 
-**Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt** · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton · [[Viertelband_Nordwest|Viertelband Nordwest]]
+**Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt** · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton · [[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]
 
 **Donnerstag ab 19:30 Uhr — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
 

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Nualastraße
@@ -23,14 +23,14 @@ die Straßen um die Grundschule
 - [[Unterstadt]] · [[Nuala]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Nord#Adressen]]
-  - [[Viertelband_Nord#Wer hier arbeitet]]
-  - [[Viertelband_Nord#Der Tag]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Unterstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Unterstadt#Adressen]]
+  - [[Viertelband_Unterstadt#Wer hier arbeitet]]
+  - [[Viertelband_Unterstadt#Der Tag]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-01539"]
 alter: 23
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West", "Vollprofil_Esme_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ivi Janssens
@@ -31,5 +31,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]
 - [[Vollprofil_Esme_Bartel#VII · Freunde]]

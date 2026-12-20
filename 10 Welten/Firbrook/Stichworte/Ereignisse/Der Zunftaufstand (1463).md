@@ -38,5 +38,5 @@ Der Zunftaufstand: Die Zünfte fordern Sitze im Rat; Straßenkämpfe am Markt, v
   - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]

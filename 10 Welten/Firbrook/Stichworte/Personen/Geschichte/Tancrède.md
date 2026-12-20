@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Tancrède le Roux", "FB-P-00182"]
 zeit: "1000–1712 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kultur_und_Medien", "Viertelband_Nord"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kultur_und_Medien", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Tancrède
@@ -50,4 +50,4 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - [[Geschichtsbuch#Der Krieg am Pilgrims Pass (1499–1501)]]
 - [[Gesellschaftsstruktur#Die normannischen Familien]]
 - [[Themenband_Kultur_und_Medien#2 · Museen]]
-- [[Viertelband_Nord#Um 1150 · Die Burg]]
+- [[Viertelband_Unterstadt#Um 1150 · Die Burg]]

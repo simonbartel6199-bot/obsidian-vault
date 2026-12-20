@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Arenapark"]
 liegt_in: "[[Unterstadt]]"
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Arenapark (Unterstadt)
@@ -28,17 +28,17 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
 - [[Unterstadt]] · [[Ategnatastraße]] · [[Polizeiinspektion]] · [[Burgweg]] · [[Froschweiher]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#1 · Überblick]]
-  - [[Viertelband_Nord#1970er bis 2025 · Halle und Arena]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Das Dach der Arena]]
-  - [[Viertelband_Nord#Die Kuppel des Hallenbads]]
-  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Nord#Wer hier arbeitet]]
-  - [[Viertelband_Nord#Die Jugend]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#1 · Überblick]]
+  - [[Viertelband_Unterstadt#1970er bis 2025 · Halle und Arena]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Das Dach der Arena]]
+  - [[Viertelband_Unterstadt#Die Kuppel des Hallenbads]]
+  - [[Viertelband_Unterstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Unterstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Unterstadt#Wer hier arbeitet]]
+  - [[Viertelband_Unterstadt#Die Jugend]]
   - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Arena und Arenapark]]

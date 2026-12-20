@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, platz, entwurf]
 ---
 # Steinarplatz
@@ -22,17 +22,17 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
 - [[Fischerwiek]] · [[Kirche (Fischerwiek)]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#Die Straßen]]
-  - [[Viertelband_West#Belag]]
-  - [[Viertelband_West#Beleuchtung]]
-  - [[Viertelband_West#Die weiße Kirche am Steinarplatz]]
-  - [[Viertelband_West#5 · Grün und Freiflächen]]
-  - [[Viertelband_West#6 · Verkehr im Viertel]]
-  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_West#8 · Gefahrenabwehr]]
-  - [[Viertelband_West#In der Altwiek]]
-  - [[Viertelband_West#Adressen]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]
+  - [[Viertelband_Fischerwiek#Belag]]
+  - [[Viertelband_Fischerwiek#Beleuchtung]]
+  - [[Viertelband_Fischerwiek#Die weiße Kirche am Steinarplatz]]
+  - [[Viertelband_Fischerwiek#5 · Grün und Freiflächen]]
+  - [[Viertelband_Fischerwiek#6 · Verkehr im Viertel]]
+  - [[Viertelband_Fischerwiek#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Fischerwiek#8 · Gefahrenabwehr]]
+  - [[Viertelband_Fischerwiek#In der Altwiek]]
+  - [[Viertelband_Fischerwiek#Adressen]]
   - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]

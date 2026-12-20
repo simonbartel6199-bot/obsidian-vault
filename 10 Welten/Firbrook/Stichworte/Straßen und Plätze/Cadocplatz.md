@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, platz, entwurf]
 ---
 # Cadocplatz
@@ -22,12 +22,12 @@ der Platz an der Festwiese vor dem Atrium des Stadions
 - [[Kirchacker]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#Beleuchtung]]
-  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
-  - [[Viertelband_Ost#Was man hört und riecht]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#Beleuchtung]]
+  - [[Viertelband_Kirchacker#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Kirchacker#8 · Gefahrenabwehr]]
+  - [[Viertelband_Kirchacker#Was man hört und riecht]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Stadion und Festwiese]]

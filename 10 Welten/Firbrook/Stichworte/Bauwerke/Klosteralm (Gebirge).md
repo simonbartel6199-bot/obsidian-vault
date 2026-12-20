@@ -32,5 +32,5 @@ Almhütte mit Stall; über den Mauerresten des ersten Klosters · Nordnordwest, 
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#6 · Almrecht und die zwei Genossenschaften]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#7 · Die acht Almen]]
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Um 990 · Das Kloster am Hang]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Um 990 · Das Kloster am Hang]]

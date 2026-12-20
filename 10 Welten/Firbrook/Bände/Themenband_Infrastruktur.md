@@ -51,7 +51,7 @@
 
 **Die Brunnen der Stadt.** Grahams Brunnen auf dem Hauptplatz und die Brunnen im Ratshof und im Hof am Wasserturm hängen am Netz und laufen mit Trinkwasser. Wenn Frost kommt, stellt der Bauhof sie ab; im Advent steht in Grahams Brunnen die große Weißtanne.
 
-**Die heilige Quelle.** Die größte Quelle des Tals am Hang über Klosterbrunn speist seit jeher Kloster, Bad und Kur (Viertelband Nordwest). Sie hat eine eigene Fassung, aus der das Wasser in die Trinkhalle und das Badehaus läuft.
+**Die heilige Quelle.** Die größte Quelle des Tals am Hang über Klosterbrunn speist seit jeher Kloster, Bad und Kur (Viertelband Klosterbrunn). Sie hat eine eigene Fassung, aus der das Wasser in die Trinkhalle und das Badehaus läuft.
 
 **Über das Jahr.** Im Frühjahr, wenn der Schnee schmilzt, laufen die Quellen am stärksten; das Labor prüft dann öfter, weil das Wasser trüber werden kann. Im Sommer ist der Verbrauch am höchsten, mit den Gästen, den Gärten und den Almen. Im Winter liegen die Leitungen sicher unter dem Frost, aber wo eine Hausleitung zu flach liegt oder ein Keller kalt bleibt, friert es; dann ist die Bereitschaft unterwegs. Im Advent, wenn Stadt und Hotels voll sind, steigt der Verbrauch wieder.
 

@@ -38,5 +38,5 @@ Gebraut wird mit dem Wasser der heiligen Quelle: der Quellbock, ein dunkles, sta
   - [[Themenband_Kirchen_und_Glaube#Das Kirchenjahr in der Stadt]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#7 · Infrastruktur und Versorgung]]

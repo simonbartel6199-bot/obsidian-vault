@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Fischerwiek · Viertel: Viertelband West · Politik und Wirtschaft: Öffentliches Netz*
+*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Fischerwiek · Viertel: Viertelband Fischerwiek · Politik und Wirtschaft: Öffentliches Netz*
 
 **Zweck:** wer in der Fischerwiek mit wem zu tun hat und woran es hängt — Fisch, Brot, Schule, Kirche, Nachbarschaft, Verwandtschaft.
 

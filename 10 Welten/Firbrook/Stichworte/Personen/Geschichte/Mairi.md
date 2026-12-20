@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00136"]
 zeit: "1566–1909 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Mairi
@@ -32,5 +32,5 @@ Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus 
 - [[Gebaeudefuehrer#ST-65 · Spital der Nuala · A]]
 - [[Geschichtsbuch#Die zweite Pest (1566)]]
 - [[Themenband_Gesundheitsversorgung#12 · Was quer liegt]]
-- [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1566 und 1591–1597 · Pest und Hexenprozesse]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

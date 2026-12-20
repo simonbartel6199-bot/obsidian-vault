@@ -44,5 +44,5 @@ Baujahre 1626–1630, Schalterhalle 1907 · flämische Renaissance, roter Backst
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Adressen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Adressen]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00071"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nord"]
+quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Ffion MacRory
@@ -27,4 +27,4 @@ Ffion MacRory, eine Wäscherin aus der Unterstadt mit fünf Kindern, holt an ein
 ## Fundstellen
 - [[Geschichtsbuch#Der Brotaufstand (1817)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#Die Straßen]]

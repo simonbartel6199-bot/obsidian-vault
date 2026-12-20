@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, platz, entwurf]
 ---
 # Speicherplatz
@@ -22,16 +22,16 @@ der Platz am alten Kornspeicher am Fuß des Burghügels
 - [[Unterstadt]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Belag]]
-  - [[Viertelband_Nord#Die Zeichen der Geschichte]]
-  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Nord#9 · Was es hier gibt]]
-  - [[Viertelband_Nord#Am Speicherplatz und am Dónalsplatz]]
-  - [[Viertelband_Nord#Adressen]]
-  - [[Viertelband_Nord#Wer hier arbeitet]]
-  - [[Viertelband_Nord#11 · Wer hier wohnt]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Belag]]
+  - [[Viertelband_Unterstadt#Die Zeichen der Geschichte]]
+  - [[Viertelband_Unterstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Unterstadt#9 · Was es hier gibt]]
+  - [[Viertelband_Unterstadt#Am Speicherplatz und am Dónalsplatz]]
+  - [[Viertelband_Unterstadt#Adressen]]
+  - [[Viertelband_Unterstadt#Wer hier arbeitet]]
+  - [[Viertelband_Unterstadt#11 · Wer hier wohnt]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
 - [[Themenband_Wirtschaft_und_Handel]]

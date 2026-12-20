@@ -7,7 +7,7 @@ aliases: ["FB-P-00846"]
 alter: 25
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sienna Moretti
@@ -31,4 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Organisationsband_Feuerwehr#Hauptwache · erweiterter Kern]]
 - [[Personenband_Feuerwehr#3 · Hauptwache · Erweiterter Kern]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Südostachse"]
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Isabeaustraße
@@ -23,17 +23,17 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
 - [[Kirchacker]] · [[Isabeau Fitz-Néel]] · [[Néel]] · [[Heizkraftwerk (Tal)]] · [[Rennstrecke mit ihren Bauten (Tal)]] · [[Gartenfeld]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#1 · Überblick]]
-  - [[Viertelband_Ost#Die Bebauung]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#Beleuchtung]]
-  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
-  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
-  - [[Viertelband_Ost#Im Stadion]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#1 · Überblick]]
+  - [[Viertelband_Kirchacker#Die Bebauung]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#Beleuchtung]]
+  - [[Viertelband_Kirchacker#5 · Grün und Freiflächen]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Kirchacker#8 · Gefahrenabwehr]]
+  - [[Viertelband_Kirchacker#Im Stadion]]
   - … und 4 weitere Abschnitte
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Hintergassen]]

@@ -21,9 +21,9 @@ STICH = os.path.join(WELT, 'Stichworte')
 ZIEL = os.path.join(STICH, 'Stadtteile und Orte')
 
 ORTE = [  # Name, Band, typ
-    ('Neustadt', 'Viertelband_Altstadt', 'viertel'), ('Gartenfeld', 'Viertelband_Gartenfeld', 'viertel'),
-    ('Fischerwiek', 'Viertelband_West', 'viertel'), ('Klosterbrunn', 'Viertelband_Nordwest', 'viertel'),
-    ('Unterstadt', 'Viertelband_Nord', 'viertel'), ('Kirchacker', 'Viertelband_Ost', 'viertel'),
+    ('Neustadt', 'Viertelband_Neustadt', 'viertel'), ('Gartenfeld', 'Viertelband_Gartenfeld', 'viertel'),
+    ('Fischerwiek', 'Viertelband_Fischerwiek', 'viertel'), ('Klosterbrunn', 'Viertelband_Klosterbrunn', 'viertel'),
+    ('Unterstadt', 'Viertelband_Unterstadt', 'viertel'), ('Kirchacker', 'Viertelband_Kirchacker', 'viertel'),
     ('Glenhaven', 'Ortsband_Glenhaven', 'dorf'), ('Neelville', 'Ortsband_Neelville', 'dorf'),
     ('Candlewick', 'Ortsband_Candlewick', 'dorf'),
 ]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00164"]
 zeit: "1886–1886 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Prosper Mauduit
@@ -25,4 +25,4 @@ Der Architekt Prosper Mauduit baut die Diviciacosstraße fast ganz neu, in Backs
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-04 · Diviciacosstraße · E]]
-- [[Viertelband_Altstadt#1880er–1902 · Läden und Diviciacosstraße]]
+- [[Viertelband_Neustadt#1880er–1902 · Läden und Diviciacosstraße]]

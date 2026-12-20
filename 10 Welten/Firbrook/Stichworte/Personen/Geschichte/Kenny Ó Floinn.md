@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00125"]
 zeit: "1903–1904 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Ost"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Kenny Ó Floinn
@@ -28,5 +28,5 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-09 · Hauptplatz mit barockem Brunnen · B]]
 - [[Gebaeudefuehrer#ST-42 · Feuerwache · G]]
-- [[Viertelband_Ost#Um 1904 · Die Hauptwache]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#Um 1904 · Die Hauptwache]]
+- [[Viertelband_Kirchacker#Die Straßen]]

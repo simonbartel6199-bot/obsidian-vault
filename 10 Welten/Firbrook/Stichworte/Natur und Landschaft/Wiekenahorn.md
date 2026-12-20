@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]", "[[Tal]]"]
-quelle: ["Viertelband_West", "Natur-und-Klimaband"]
+quelle: ["Viertelband_Fischerwiek", "Natur-und-Klimaband"]
 tags: [firbrook, stichwort, naturdenkmal, entwurf]
 ---
 # Wiekenahorn
@@ -26,13 +26,13 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
 - [[Fischerwiek]] · [[Bootsweg]] · [[Firwater]] · [[Naturdenkmale]] · [[Ulfsring]] · [[Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#Der Wiekenahorn am Ende des Bootswegs]]
-  - [[Viertelband_West#5 · Grün und Freiflächen]]
-  - [[Viertelband_West#6 · Verkehr im Viertel]]
-  - [[Viertelband_West#Die Treffpunkte]]
-  - [[Viertelband_West#Die Jugend]]
-  - [[Viertelband_West#Nach Westen: das Außengebiet und die Firwater]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Der Wiekenahorn am Ende des Bootswegs]]
+  - [[Viertelband_Fischerwiek#5 · Grün und Freiflächen]]
+  - [[Viertelband_Fischerwiek#6 · Verkehr im Viertel]]
+  - [[Viertelband_Fischerwiek#Die Treffpunkte]]
+  - [[Viertelband_Fischerwiek#Die Jugend]]
+  - [[Viertelband_Fischerwiek#Nach Westen: das Außengebiet und die Firwater]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
   - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
@@ -53,5 +53,5 @@ Ein alter Bergahorn mit Bank am Ende des Bootswegs an der Firwater im Außengebi
   - [[Themenband_Vereine_und_Sport#Laufclub Wiek]]
   - [[Themenband_Vereine_und_Sport#Angelverein Firwater]]
   - [[Themenband_Vereine_und_Sport#7 · Das Sportjahr]]
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]

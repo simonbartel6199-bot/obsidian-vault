@@ -41,5 +41,5 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#7 · Bergbahnen und Gebirge]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#14 · Ein Tag mit Gästen]]
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Von wo man alles überblickt]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Von wo man alles überblickt]]

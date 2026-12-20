@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Declan", "FB-P-00004"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Declan
@@ -29,5 +29,5 @@ Noch im selben Frühjahr öffnet Abt Declan die Klosterstube: Jeden Mittag gibt 
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
-- [[Viertelband_Nordwest#1811–1817 · Krankenpflege und Klosterstube]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1811–1817 · Krankenpflege und Klosterstube]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

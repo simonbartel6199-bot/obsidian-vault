@@ -7,7 +7,7 @@ aliases: ["FB-P-00484"]
 alter: 34
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Nordwest"]
+quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Harriet Moorhouse
@@ -30,4 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
 - [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]

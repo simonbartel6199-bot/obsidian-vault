@@ -7,7 +7,7 @@ aliases: ["FB-P-00588"]
 alter: 29
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Nordwest", "Vollprofil_Esme_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Kira Pendleton
@@ -30,5 +30,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Vollprofil_Esme_Bartel#VII · Freunde]]

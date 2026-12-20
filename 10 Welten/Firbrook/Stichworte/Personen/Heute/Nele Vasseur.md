@@ -7,7 +7,7 @@ aliases: ["FB-P-00729"]
 alter: 35
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Nele Vasseur
@@ -33,4 +33,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
 - [[Themenband_Kitas#2 · Die Kitas der Stadt]]
 - [[Themenband_Kitas#4 · Die kirchlichen Kitas]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

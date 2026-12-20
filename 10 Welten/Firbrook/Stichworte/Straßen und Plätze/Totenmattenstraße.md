@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Totenmattenstraße
@@ -21,5 +21,5 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Kirchacker]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]

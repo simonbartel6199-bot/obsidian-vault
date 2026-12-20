@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00179"]
 zeit: "1895–1931 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Oertliches_Netz_Fischerwiek", "Themenband_Weihnachten_und_Advent", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Oertliches_Netz_Fischerwiek", "Themenband_Weihnachten_und_Advent", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Solveig Sveinsson
@@ -34,6 +34,6 @@ Edith Hinrichsen (79), Bewohnerin — wohnt im Haus, das Solveig Sveinsson 1931 
 - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
 - [[Oertliches_Netz_Fischerwiek#2.2 · Bunte Reihe]]
 - [[Themenband_Weihnachten_und_Advent#Der Markt am Bahnhof]]
-- [[Viertelband_West#1895–1960 · Die Bunte Reihe]]
-- [[Viertelband_West#Die Straßen]]
-- [[Viertelband_West#11 · Wer hier wohnt]]
+- [[Viertelband_Fischerwiek#1895–1960 · Die Bunte Reihe]]
+- [[Viertelband_Fischerwiek#Die Straßen]]
+- [[Viertelband_Fischerwiek#11 · Wer hier wohnt]]

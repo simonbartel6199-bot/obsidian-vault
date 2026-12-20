@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00128"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Nord"]
+quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Lachlan MacAulay
@@ -27,4 +27,4 @@ Der Anwalt Lachlan MacAulay führt die Bürger.
 ## Fundstellen
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
 - [[Organisationsband_Polizei#1848 bis 1947 · Die Stadtwache]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#Die Straßen]]

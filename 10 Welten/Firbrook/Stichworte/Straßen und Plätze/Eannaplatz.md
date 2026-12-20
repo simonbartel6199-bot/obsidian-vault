@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, platz, entwurf]
 ---
 # Eannaplatz
@@ -22,17 +22,17 @@ der Platz vor der Feldkirche
 - [[Kirchacker]] · [[Kirche mit Kirchhof (Kirchacker)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#Beleuchtung]]
-  - [[Viertelband_Ost#Die Feldkirche]]
-  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
-  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Ost#9 · Was es hier gibt]]
-  - [[Viertelband_Ost#Am Eannaplatz]]
-  - [[Viertelband_Ost#Adressen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#Beleuchtung]]
+  - [[Viertelband_Kirchacker#Die Feldkirche]]
+  - [[Viertelband_Kirchacker#5 · Grün und Freiflächen]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Kirchacker#9 · Was es hier gibt]]
+  - [[Viertelband_Kirchacker#Am Eannaplatz]]
+  - [[Viertelband_Kirchacker#Adressen]]
   - … und 9 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kirchacker]]
@@ -88,8 +88,8 @@ der Platz vor der Feldkirche
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
   - [[Themenband_Wirtschaft_und_Handel#7 · Kirchacker]]
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Nach Kirchacker: über die Senovirastraße]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Nach Kirchacker: über die Senovirastraße]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#XI · Essen und Ernährung]]
   - [[Vollprofil_Simon_Bartel#XIII · Fortbewegung]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00281"]
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Caitlin Hayes
@@ -30,4 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
 - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

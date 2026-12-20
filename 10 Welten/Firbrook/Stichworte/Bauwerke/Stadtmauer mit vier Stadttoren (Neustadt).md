@@ -37,7 +37,7 @@ Baujahre 1210–1260 · mittelalterliche Ringmauer mit überdachtem Wehrgang, Ka
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#1210–1260 · Die Mauer]]
-  - [[Viertelband_Altstadt#Das Untertor]]
-  - [[Viertelband_Altstadt#Von wo man alles überblickt]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#1210–1260 · Die Mauer]]
+  - [[Viertelband_Neustadt#Das Untertor]]
+  - [[Viertelband_Neustadt#Von wo man alles überblickt]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Islastraße
@@ -23,16 +23,16 @@ die Straße an Kloster, Hochschule und Leichtathletikstadion
 - [[Klosterbrunn]] · [[Isla]] · [[Kloster (Klosterbrunn)]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Belag]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nordwest#Am Kloster]]
-  - [[Viertelband_Nordwest#Adressen]]
-  - [[Viertelband_Nordwest#Die Treffpunkte]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Belag]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]
+  - [[Viertelband_Klosterbrunn#6 · Verkehr im Viertel]]
+  - [[Viertelband_Klosterbrunn#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Klosterbrunn#8 · Gefahrenabwehr]]
+  - [[Viertelband_Klosterbrunn#Am Kloster]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
+  - [[Viertelband_Klosterbrunn#Die Treffpunkte]]
 - [[Bauwerksbuch_Kloster]]
   - [[Bauwerksbuch_Kloster#Steckbrief]]
 - [[Gebaeudefuehrer]]

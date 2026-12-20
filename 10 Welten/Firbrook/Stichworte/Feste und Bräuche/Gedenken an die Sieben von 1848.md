@@ -3,7 +3,7 @@ typ: brauch
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Buch_der_Menschen_Firbrook", "Terminkalender", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Terminkalender", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, brauch, entwurf]
 ---
 # Gedenken an die Sieben von 1848
@@ -27,5 +27,5 @@ April — Gedenken an die Sieben von 1848, Blumen am Gedenkstein · Unterstadt, 
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
 - [[Terminkalender]]
   - [[Terminkalender#April]]
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]

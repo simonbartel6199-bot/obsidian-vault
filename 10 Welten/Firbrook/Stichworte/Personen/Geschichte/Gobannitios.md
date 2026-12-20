@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00099"]
 zeit: "1274–1274 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Altstadt", "Viertelband_Nord"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Neustadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gobannitios
@@ -33,8 +33,8 @@ Der Baumeister Gobannitios stammt aus einer Schmiedefamilie der Unterstadt.
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
 - [[Geschichtsbuch#Die Mauer]]
-- [[Viertelband_Altstadt#1210–1260 · Die Mauer]]
-- [[Viertelband_Altstadt#Zur Unterstadt: am ältesten verbunden]]
-- [[Viertelband_Nord#1210–1274 · Draußen vor der Mauer]]
-- [[Viertelband_Nord#Die Straßen]]
-- [[Viertelband_Nord#Zur Neustadt: die alte Rechnung am Untertor]]
+- [[Viertelband_Neustadt#1210–1260 · Die Mauer]]
+- [[Viertelband_Neustadt#Zur Unterstadt: am ältesten verbunden]]
+- [[Viertelband_Unterstadt#1210–1274 · Draußen vor der Mauer]]
+- [[Viertelband_Unterstadt#Die Straßen]]
+- [[Viertelband_Unterstadt#Zur Neustadt: die alte Rechnung am Untertor]]

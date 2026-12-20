@@ -36,6 +36,6 @@ Baujahre um 1885–1910 · rot-weißes Fachwerk über Bruchstein, Schieferdäche
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-39 · Wohngebiet Kirchacker innen · E]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Um 1885 · Über die Felder]]
-  - [[Viertelband_Ost#3 · Straßen und Bebauung]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Um 1885 · Über die Felder]]
+  - [[Viertelband_Kirchacker#3 · Straßen und Bebauung]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-00370"]
 alter: 42
 viertel: ["[[Fischerwiek]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kirchen_und_Glaube", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kirchen_und_Glaube", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Eirik Momsen
@@ -28,4 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Altwiek]]
 - [[Themenband_Kirchen_und_Glaube#6 · Die Freie evangelische Gemeinde]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

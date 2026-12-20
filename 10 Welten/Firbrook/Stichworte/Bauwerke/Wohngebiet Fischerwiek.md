@@ -37,7 +37,7 @@ Baujahre um 1600 bis 1960 · südschwedische Straßen- und Fischerhäuser · Fis
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
-- [[Viertelband_West]]
-  - [[Viertelband_West#3 · Straßen und Bebauung]]
-  - [[Viertelband_West#Die Ecktürmchen an der Sveinssonstraße]]
-  - [[Viertelband_West#Die Netzschuppen der Altwiek]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#3 · Straßen und Bebauung]]
+  - [[Viertelband_Fischerwiek#Die Ecktürmchen an der Sveinssonstraße]]
+  - [[Viertelband_Fischerwiek#Die Netzschuppen der Altwiek]]

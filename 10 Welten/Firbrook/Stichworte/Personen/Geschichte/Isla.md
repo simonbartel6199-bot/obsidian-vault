@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00121"]
 zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht", "Themenband_Bildung", "Viertelband_Nord", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht", "Themenband_Bildung", "Viertelband_Klosterbrunn", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Isla
@@ -42,9 +42,9 @@ Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen geler
 - [[Geschichtsbuch#Die Hochschule (1923)]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]
 - [[Themenband_Bildung#5 · Isla-Hochschule]]
-- [[Viertelband_Nord#1848 · Vor dem Burgtor]]
-- [[Viertelband_Nordwest#1763 · Die Klosterschule]]
-- [[Viertelband_Nordwest#Die Straßen]]
-- [[Viertelband_Nordwest#Am Kloster]]
-- [[Viertelband_Nordwest#Die Treffpunkte]]
-- [[Viertelband_Nordwest#Die Jugend]]
+- [[Viertelband_Klosterbrunn#1763 · Die Klosterschule]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Am Kloster]]
+- [[Viertelband_Klosterbrunn#Die Treffpunkte]]
+- [[Viertelband_Klosterbrunn#Die Jugend]]
+- [[Viertelband_Unterstadt#1848 · Vor dem Burgtor]]

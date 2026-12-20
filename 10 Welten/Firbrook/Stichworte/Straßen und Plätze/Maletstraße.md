@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Maletstraße
@@ -23,13 +23,13 @@ die Straße um Stadion und Festwiese
 - [[Kirchacker]] · [[Leopold Malet]] · [[Monument der Totenmatten (Kirchacker)]] · [[Stadion (Kirchacker)]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
-  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
-  - [[Viertelband_Ost#Adressen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#5 · Grün und Freiflächen]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker#8 · Gefahrenabwehr]]
+  - [[Viertelband_Kirchacker#Adressen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-41 · Stadion · A]]
   - [[Gebaeudefuehrer#ST-56 · Monument der Totenmatten · A]]

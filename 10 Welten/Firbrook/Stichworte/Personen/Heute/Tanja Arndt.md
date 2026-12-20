@@ -7,7 +7,7 @@ aliases: ["FB-P-00885"]
 alter: 52
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Tanja Arndt
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt im Winter den Räumer und streut Splitt, nie Salz, und kennt jede Straße im Viertel im Dunkeln
 - Wohnt in einem gelben Holzhaus am Bjarnasonweg
 - Fahrerin im Winterdienst
-- Viertelband Ost
+- Viertelband Kirchacker
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Stadtwerke]] · [[Nils Feddersen]] · [[Riccardo Conti]] · [[Sergej Fährlich]] · [[Bjarnasonweg]]
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]
 - [[Organisationsband_Stadtwerke#6 · Personal]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

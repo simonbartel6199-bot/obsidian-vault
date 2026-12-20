@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Ulfsring
@@ -23,17 +23,17 @@ die Randstraße rings um die Wiek am Stadtrand und am Kanal
 - [[Fischerwiek]] · [[Ulf Breitschulter]] · [[Gero Connolly]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#1 · Überblick]]
-  - [[Viertelband_West#1927 · Das Hochwasser]]
-  - [[Viertelband_West#Die Straßen]]
-  - [[Viertelband_West#Belag]]
-  - [[Viertelband_West#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
-  - [[Viertelband_West#Von wo man alles überblickt]]
-  - [[Viertelband_West#5 · Grün und Freiflächen]]
-  - [[Viertelband_West#6 · Verkehr im Viertel]]
-  - [[Viertelband_West#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_West#8 · Gefahrenabwehr]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#1 · Überblick]]
+  - [[Viertelband_Fischerwiek#1927 · Das Hochwasser]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]
+  - [[Viertelband_Fischerwiek#Belag]]
+  - [[Viertelband_Fischerwiek#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Von wo man alles überblickt]]
+  - [[Viertelband_Fischerwiek#5 · Grün und Freiflächen]]
+  - [[Viertelband_Fischerwiek#6 · Verkehr im Viertel]]
+  - [[Viertelband_Fischerwiek#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Fischerwiek#8 · Gefahrenabwehr]]
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Schulzentrum]]

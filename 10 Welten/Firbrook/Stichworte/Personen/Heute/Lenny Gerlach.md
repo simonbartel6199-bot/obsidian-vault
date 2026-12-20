@@ -7,7 +7,7 @@ aliases: ["FB-P-00622"]
 alter: 31
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Lenny Gerlach
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hängt im Advent mit der Hebebühne die Lichterketten in die Mehlbeeren an der Sveinssonstraße und zu Mittsommer die Lampions an die Maibäume
 - Wohnt zur Miete im Nebenhaus von Tammo Behrens und bringt ihm dafür jeden Winter die Uhren der Stadtwerke zum Richten
 - Elektriker
-- Viertelband West
+- Viertelband Fischerwiek
 
 ## Verbunden mit
 - [[Fischerwiek]] · [[Stadtwerke]] · [[Tammo Behrens]] · [[Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße]] · [[Mittsommer in der Fischerwiek]]
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
 - [[Organisationsband_Stadtwerke#6 · Personal]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

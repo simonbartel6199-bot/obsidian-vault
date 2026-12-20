@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00160"]
 zeit: "1834–1834 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Osian Lovel
@@ -32,5 +32,5 @@ Im Jahr 1834 baut der Badearzt Osian Lovel an der Quelle das erste Badehaus mit 
 - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
 - [[Geschichtsbuch#Die Kurstadt (1834)]]
 - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
-- [[Viertelband_Nordwest#1834 · Das Badehaus]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1834 · Das Badehaus]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

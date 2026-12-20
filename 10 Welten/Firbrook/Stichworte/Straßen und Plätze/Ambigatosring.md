@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Ambigatosring
@@ -23,17 +23,17 @@ die Randstraße rings um die Unterstadt am Stadtrand
 - [[Unterstadt]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Belag]]
-  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nord#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Nord#Am Speicherplatz und am Dónalsplatz]]
-  - [[Viertelband_Nord#Adressen]]
-  - [[Viertelband_Nord#Wer hier arbeitet]]
-  - [[Viertelband_Nord#Was vom früheren Gewerbe bleibt]]
-  - [[Viertelband_Nord#Der Tag]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Belag]]
+  - [[Viertelband_Unterstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Unterstadt#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Unterstadt#Am Speicherplatz und am Dónalsplatz]]
+  - [[Viertelband_Unterstadt#Adressen]]
+  - [[Viertelband_Unterstadt#Wer hier arbeitet]]
+  - [[Viertelband_Unterstadt#Was vom früheren Gewerbe bleibt]]
+  - [[Viertelband_Unterstadt#Der Tag]]
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
@@ -44,5 +44,5 @@ die Randstraße rings um die Unterstadt am Stadtrand
   - [[Themenband_Land_Alm_und_Forstwirtschaft#13 · Ausbildung, Hilfe und Maschinen]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#5 · Unterstadt]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]

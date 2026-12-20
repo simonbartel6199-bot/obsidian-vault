@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Hofblöcke"]
 liegt_in: "[[Unterstadt]]"
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Hofblöcke (Unterstadt)
@@ -24,12 +24,12 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - [[Unterstadt]] · [[Ategnatastraße]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#1 · Überblick]]
-  - [[Viertelband_Nord#Die Bebauung]]
-  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nord#Wer hier arbeitet]]
-  - [[Viertelband_Nord#Die Jugend]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#1 · Überblick]]
+  - [[Viertelband_Unterstadt#Die Bebauung]]
+  - [[Viertelband_Unterstadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Unterstadt#Wer hier arbeitet]]
+  - [[Viertelband_Unterstadt#Die Jugend]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Gehöfte und Hofblöcke]]
 - [[Gebaeudefuehrer]]
@@ -41,6 +41,6 @@ Am Rand die Hofblöcke mit Weiden, Schafweiden und Streuobst.
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#15 · Was quer liegt]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Bebauung]]
-  - [[Viertelband_Ost#Wer hier arbeitet]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Bebauung]]
+  - [[Viertelband_Kirchacker#Wer hier arbeitet]]

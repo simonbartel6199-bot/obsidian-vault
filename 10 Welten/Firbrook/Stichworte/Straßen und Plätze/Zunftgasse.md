@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Zunftgasse
@@ -22,12 +22,12 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
 - [[Neustadt]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
-  - [[Viertelband_Altstadt#In den Gassen]]
-  - [[Viertelband_Altstadt#Adressen]]
-  - [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Neustadt#In den Gassen]]
+  - [[Viertelband_Neustadt#Adressen]]
+  - [[Viertelband_Neustadt#13 · Menschen]]
 - [[Ausnahmenregister]]
   - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Buch_der_Menschen_Firbrook]]

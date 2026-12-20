@@ -7,7 +7,7 @@ aliases: ["FB-P-00603"]
 alter: 85
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Altstadt", "Vollprofil_Esme_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Käthe MacDonald
@@ -28,5 +28,5 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]
 - [[Vollprofil_Esme_Bartel#VII · Freunde]]

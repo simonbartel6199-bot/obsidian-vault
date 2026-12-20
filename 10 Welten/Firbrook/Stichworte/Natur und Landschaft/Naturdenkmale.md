@@ -27,5 +27,5 @@ Naturdenkmale sind die 14 Wasserfälle an den Bächen, die Höhlen in den Kalkw�
 ## Fundstellen
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#2.5 Schutzgebiete]]
-- [[Viertelband_West]]
-  - [[Viertelband_West#Der Wiekenahorn am Ende des Bootswegs]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Der Wiekenahorn am Ende des Bootswegs]]

@@ -39,8 +39,8 @@ Baujahre 1490–1560 · englisches Schwarz-Weiß-Fachwerk der Tudor- und elisabe
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-05 · Pilgerstraße · E]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#1490–1560 · Die Pilgerstraße]]
-  - [[Viertelband_Altstadt#Die Bebauung]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#1490–1560 · Die Pilgerstraße]]
+  - [[Viertelband_Neustadt#Die Bebauung]]
 - [[Vorbildband]]
   - [[Vorbildband#5 · Baustile und Epochen]]

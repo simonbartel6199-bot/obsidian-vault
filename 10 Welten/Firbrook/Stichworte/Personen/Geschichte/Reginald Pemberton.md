@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00165"]
 zeit: "1834–1834 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Reginald Pemberton
@@ -27,6 +27,6 @@ Der Baumeister Reginald Pemberton baut zwischen Kloster und Mühlkanal Cottages 
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
-- [[Viertelband_Nordwest#1840–1960 · Die Cottages]]
-- [[Viertelband_Nordwest#Die Straßen]]
-- [[Viertelband_Nordwest#11 · Wer hier wohnt]]
+- [[Viertelband_Klosterbrunn#1840–1960 · Die Cottages]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]
+- [[Viertelband_Klosterbrunn#11 · Wer hier wohnt]]

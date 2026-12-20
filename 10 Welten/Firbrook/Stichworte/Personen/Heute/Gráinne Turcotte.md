@@ -7,7 +7,7 @@ aliases: ["FB-P-01339"]
 alter: 58
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Themenband_Weihnachten_und_Advent", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Themenband_Weihnachten_und_Advent", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gráinne Turcotte
@@ -35,4 +35,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#Die Menschen]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

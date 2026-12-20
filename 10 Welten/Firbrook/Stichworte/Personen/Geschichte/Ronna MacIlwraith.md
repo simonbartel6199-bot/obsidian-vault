@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00169"]
 zeit: "1909–1911 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Ronna MacIlwraith
@@ -28,5 +28,5 @@ Gavin Hartley (46), Schwimmmeister im Hallenbad — hat in dem Bad von 1911 schw
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Gebaeudefuehrer#ST-36 · Hallenbad · B]]
-- [[Viertelband_Nord#1891–1911 · Wache und Bad]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#1891–1911 · Wache und Bad]]
+- [[Viertelband_Unterstadt#Die Straßen]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
 zeit: "180–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Ost"]
+quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Eporedorix
@@ -58,6 +58,6 @@ Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten a
 - [[Ortsband_Neelville#1253 und 1388 — Niederlage und Verrat]]
 - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#3 · Die Burg]]
-- [[Viertelband_Ost#1253 und 1353 · Die Wiese des Reiters]]
-- [[Viertelband_Ost#Die Straßen]]
-- [[Viertelband_Ost#Das Monument auf der Festwiese]]
+- [[Viertelband_Kirchacker#1253 und 1353 · Die Wiese des Reiters]]
+- [[Viertelband_Kirchacker#Die Straßen]]
+- [[Viertelband_Kirchacker#Das Monument auf der Festwiese]]

@@ -7,7 +7,7 @@ aliases: ["FB-P-01289"]
 alter: 60
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Leonard Fink
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
 - [[Themenband_Kultur_und_Medien#Die Stadtbibliothek]]
 - [[Themenband_Kultur_und_Medien#Die Stadtbibliothek]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

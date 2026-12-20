@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Atepomarosstraße
@@ -21,9 +21,9 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Kirchacker]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Adressen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Adressen]]
 - [[Themenband_Bildung]]
   - [[Themenband_Bildung#1 · Überblick]]
   - [[Themenband_Bildung#2 · Grundschulen und Dorfschule]]

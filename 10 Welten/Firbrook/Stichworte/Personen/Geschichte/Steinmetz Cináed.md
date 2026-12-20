@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Cináed", "FB-P-00180"]
 zeit:
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Steinmetz Cináed
@@ -25,4 +25,4 @@ Steinmetz Cináed baut die ersten Häuser mit Staffelgiebeln und Closes.
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-03 · Salz- und Untertorstraße · E]]
-- [[Viertelband_Altstadt#1274 · Der Stadtbrand]]
+- [[Viertelband_Neustadt#1274 · Der Stadtbrand]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Adrien", "FB-P-00001"]
 zeit: "1763–1763 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Abt Adrien
@@ -40,5 +40,5 @@ Abt Adrien gründet 1763 am Kloster eine Schule für die Söhne der Stadt, in de
 - [[Gebaeudefuehrer#ST-17 · Bibliothek · A]]
 - [[Gebaeudefuehrer#ST-30 · Kloster · G]]
 - [[Geschichtsbuch#Die Klosterschule (1763)]]
-- [[Viertelband_Nordwest#1763 · Die Klosterschule]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1763 · Die Klosterschule]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

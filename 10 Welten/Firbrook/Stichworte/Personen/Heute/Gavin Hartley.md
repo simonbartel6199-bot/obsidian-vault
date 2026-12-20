@@ -7,7 +7,7 @@ aliases: ["FB-P-00443"]
 alter: 46
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Bergwacht]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Organisationsband_Feuerwehr", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Organisationsband_Feuerwehr", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Gavin Hartley
@@ -31,4 +31,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Steinhäuser im Wohngebiet]]
 - [[Organisationsband_Bergwacht#Benannte Personen]]
 - [[Organisationsband_Feuerwehr#Fachberater und Fachgruppen]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

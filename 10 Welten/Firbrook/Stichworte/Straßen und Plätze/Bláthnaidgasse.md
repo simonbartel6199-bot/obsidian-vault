@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Bláthnaidgasse
@@ -22,13 +22,13 @@ die beiden Gassen von 1667
 - [[Unterstadt]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Belag]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nord#Am Speicherplatz und am Dónalsplatz]]
-  - [[Viertelband_Nord#Adressen]]
-  - [[Viertelband_Nord#Die Treffpunkte]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Belag]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Unterstadt#Am Speicherplatz und am Dónalsplatz]]
+  - [[Viertelband_Unterstadt#Adressen]]
+  - [[Viertelband_Unterstadt#Die Treffpunkte]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
 - [[Buch_der_kleinen_Vereine]]

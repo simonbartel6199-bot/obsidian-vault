@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00097"]
 zeit: "1866–1899 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
-quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Glenys Paynel
@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - [[Gebaeudefuehrer#ST-11 · Wasserturm · B]]
 - [[Organisationsband_Stadtwerke#1 · Überblick, Träger und Finanzierung]]
 - [[Organisationsband_Stadtwerke#1866–1868 · Wasserturm und Pumpwerk]]
-- [[Viertelband_Altstadt#1862–1868 · Speicherbrand und Wasserturm]]
+- [[Viertelband_Neustadt#1862–1868 · Speicherbrand und Wasserturm]]

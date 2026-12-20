@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00040"]
 zeit: "1560–1560 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Bauwerksbuch_Kloster", "Viertelband_Nordwest"]
+quelle: ["Bauwerksbuch_Kloster", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bruder Hanno
@@ -28,5 +28,5 @@ Die Mühle, 14 × 9 m, zwei Geschosse, baut Bruder Hanno um 1560 mit dem Kanal; 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
 - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
-- [[Viertelband_Nordwest#1520–1560 · Der Mühlkanal]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1520–1560 · Der Mühlkanal]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

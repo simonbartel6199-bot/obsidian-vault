@@ -57,5 +57,5 @@ Im Dezember hilft sie beim Luciafest der Grundschule.
   - [[Themenband_Weihnachten_und_Advent#11 · Essen und Trinken]]
 - [[Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball#Trikots]]
-- [[Viertelband_West]]
-  - [[Viertelband_West#Im Advent]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Im Advent]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Klosterbrunn]]"]
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Haworthstraße
@@ -23,16 +23,16 @@ die Straße rings um den Hauptfriedhof
 - [[Klosterbrunn]] · [[Cuthbert Haworth]] · [[Friedhofskapelle (Klosterbrunn)]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Die Straßen]]
-  - [[Viertelband_Nordwest#Belag]]
-  - [[Viertelband_Nordwest#5 · Grün und Freiflächen]]
-  - [[Viertelband_Nordwest#6 · Verkehr im Viertel]]
-  - [[Viertelband_Nordwest#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Nordwest#8 · Gefahrenabwehr]]
-  - [[Viertelband_Nordwest#Am Friedhof]]
-  - [[Viertelband_Nordwest#Adressen]]
-  - [[Viertelband_Nordwest#Wer hier arbeitet]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Die Straßen]]
+  - [[Viertelband_Klosterbrunn#Belag]]
+  - [[Viertelband_Klosterbrunn#5 · Grün und Freiflächen]]
+  - [[Viertelband_Klosterbrunn#6 · Verkehr im Viertel]]
+  - [[Viertelband_Klosterbrunn#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Klosterbrunn#8 · Gefahrenabwehr]]
+  - [[Viertelband_Klosterbrunn#Am Friedhof]]
+  - [[Viertelband_Klosterbrunn#Adressen]]
+  - [[Viertelband_Klosterbrunn#Wer hier arbeitet]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Gebaeudefuehrer]]

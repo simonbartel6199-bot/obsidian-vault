@@ -2,7 +2,7 @@
 
 **Zweck:** das Buch des Cottages am Mönchsufer 54 in Klosterbrunn: das Grundstück mit dem Ufer, das Haus mit seinen Räumen, der Garten und der Schuppen mit dem Proberaum.
 
-**Es regelt nicht:** den Bewohner selbst ([[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]]), das Viertel ([[Viertelband_Nordwest|Viertelband Nordwest]]) und das Wohngebiet als Ganzes ([[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · **E**|Gebäudeführer, ST-29]]).
+**Es regelt nicht:** den Bewohner selbst ([[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]]), das Viertel ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]) und das Wohngebiet als Ganzes ([[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · **E**|Gebäudeführer, ST-29]]).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 

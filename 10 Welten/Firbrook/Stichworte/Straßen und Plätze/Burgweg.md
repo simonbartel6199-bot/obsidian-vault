@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Unterstadt]]"]
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Burgweg
@@ -23,17 +23,17 @@ vom Fuß des Hügels in einem weiten Bogen durch das Torhaus bis zum Zwingertor
 - [[Unterstadt]] · [[Burg (Unterstadt)]] · [[Gedenken an die Sieben von 1848]] · [[Laternenführung auf der Burg]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#1 · Überblick]]
-  - [[Viertelband_Nord#Um 1150 · Die Burg]]
-  - [[Viertelband_Nord#1848 · Vor dem Burgtor]]
-  - [[Viertelband_Nord#Das Gelände]]
-  - [[Viertelband_Nord#Die Straßen]]
-  - [[Viertelband_Nord#Belag]]
-  - [[Viertelband_Nord#Beleuchtung]]
-  - [[Viertelband_Nord#Die Zeichen der Geschichte]]
-  - [[Viertelband_Nord#Von wo man alles überblickt]]
-  - [[Viertelband_Nord#5 · Grün und Freiflächen]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#1 · Überblick]]
+  - [[Viertelband_Unterstadt#Um 1150 · Die Burg]]
+  - [[Viertelband_Unterstadt#1848 · Vor dem Burgtor]]
+  - [[Viertelband_Unterstadt#Das Gelände]]
+  - [[Viertelband_Unterstadt#Die Straßen]]
+  - [[Viertelband_Unterstadt#Belag]]
+  - [[Viertelband_Unterstadt#Beleuchtung]]
+  - [[Viertelband_Unterstadt#Die Zeichen der Geschichte]]
+  - [[Viertelband_Unterstadt#Von wo man alles überblickt]]
+  - [[Viertelband_Unterstadt#5 · Grün und Freiflächen]]
   - … und 10 weitere Abschnitte
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#2 · Grundriss und Maße]]

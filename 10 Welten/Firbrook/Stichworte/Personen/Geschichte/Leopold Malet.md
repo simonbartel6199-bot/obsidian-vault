@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00129"]
 zeit:
 organisation: ["[[Firbrook Athletic 1900]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Ost"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Leopold Malet
@@ -34,5 +34,5 @@ In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normann
 - [[Geschichtsbuch#Halle, Stadion und Arena (1970er bis 2020er)]]
 - [[Vereinsbuch_Fussball#Weitere Stationen]]
 - [[Vereinsbuch_Fussball#Zeitleiste]]
-- [[Viertelband_Ost#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
+- [[Viertelband_Kirchacker#Die Straßen]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, platz, entwurf]
 ---
 # Litumaraplatz
@@ -21,13 +21,13 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
 - [[Neustadt]] · [[Volkshochschule (Neustadt)]] · [[Fürstin Litumara]] · [[Sonnenfeuer]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#5 · Grün und Freiflächen]]
-  - [[Viertelband_Altstadt#8 · Gefahrenabwehr]]
-  - [[Viertelband_Altstadt#In den Gassen]]
-  - [[Viertelband_Altstadt#Adressen]]
-  - [[Viertelband_Altstadt#Die Treffpunkte]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#5 · Grün und Freiflächen]]
+  - [[Viertelband_Neustadt#8 · Gefahrenabwehr]]
+  - [[Viertelband_Neustadt#In den Gassen]]
+  - [[Viertelband_Neustadt#Adressen]]
+  - [[Viertelband_Neustadt#Die Treffpunkte]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
   - [[Buch_der_Menschen_Firbrook#Cottages]]

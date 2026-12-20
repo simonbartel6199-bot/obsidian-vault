@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00167"]
 zeit: "1866–1866 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Rhoslyn MacIain
@@ -25,4 +25,4 @@ Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-10 · Stadtmauer mit vier Stadttoren · B]]
-- [[Viertelband_Altstadt#1862–1868 · Speicherbrand und Wasserturm]]
+- [[Viertelband_Neustadt#1862–1868 · Speicherbrand und Wasserturm]]

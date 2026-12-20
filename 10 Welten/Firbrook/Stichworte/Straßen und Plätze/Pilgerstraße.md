@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Pilgerstraße
@@ -22,17 +22,17 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
 - [[Neustadt]] · [[Pilgerstraße (Neustadt)]] · [[Pilgrims Pass]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#1 · Überblick]]
-  - [[Viertelband_Altstadt#1490–1560 · Die Pilgerstraße]]
-  - [[Viertelband_Altstadt#1900 · Licht und Straßenbahn]]
-  - [[Viertelband_Altstadt#Die Bebauung]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#6 · Verkehr im Viertel]]
-  - [[Viertelband_Altstadt#Pilgerstraße]]
-  - [[Viertelband_Altstadt#In den Gassen]]
-  - [[Viertelband_Altstadt#Adressen]]
-  - [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#1 · Überblick]]
+  - [[Viertelband_Neustadt#1490–1560 · Die Pilgerstraße]]
+  - [[Viertelband_Neustadt#1900 · Licht und Straßenbahn]]
+  - [[Viertelband_Neustadt#Die Bebauung]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#6 · Verkehr im Viertel]]
+  - [[Viertelband_Neustadt#Pilgerstraße]]
+  - [[Viertelband_Neustadt#In den Gassen]]
+  - [[Viertelband_Neustadt#Adressen]]
+  - [[Viertelband_Neustadt#13 · Menschen]]
   - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Diviciacosstraße und Pilgerstraße]]
@@ -57,5 +57,5 @@ vom Osttor südlich an der Kathedrale vorbei an die Südostecke
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Zur Neustadt: durch das Osttor]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Zur Neustadt: durch das Osttor]]

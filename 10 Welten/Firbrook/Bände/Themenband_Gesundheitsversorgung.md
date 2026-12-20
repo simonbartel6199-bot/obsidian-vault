@@ -13,8 +13,8 @@
 | Feld | Angabe |
 |---|---|
 | **Träger** | **Klinikum Firbrook gGmbH**, eine gemeinnützige GmbH der Stadt; zu ihr gehören das Krankenhaus, die beiden Pflegeheime und das Medizinische Versorgungszentrum |
-| **Krankenhaus** | **Klinikum Firbrook – Bronwen-Ó-Ceallaigh-Krankenhaus**, im Tal „das Krankenhaus“ oder „am Kanal“; Grundversorgung mit rund **220–250** Betten, Notaufnahme und Intensivstation; rund **650** Beschäftigte (Viertelband Nordwest); Klosterbrunn, Ó-Ceallaigh-Straße 7 (GF ST-31) |
-| **Versorgungszentrum** | Medizinisches Versorgungszentrum mit Apotheke in Kirchacker, Aubry-Ring 304; rund **55** Beschäftigte (Viertelband Ost) |
+| **Krankenhaus** | **Klinikum Firbrook – Bronwen-Ó-Ceallaigh-Krankenhaus**, im Tal „das Krankenhaus“ oder „am Kanal“; Grundversorgung mit rund **220–250** Betten, Notaufnahme und Intensivstation; rund **650** Beschäftigte (Viertelband Klosterbrunn); Klosterbrunn, Ó-Ceallaigh-Straße 7 (GF ST-31) |
+| **Versorgungszentrum** | Medizinisches Versorgungszentrum mit Apotheke in Kirchacker, Aubry-Ring 304; rund **55** Beschäftigte (Viertelband Kirchacker) |
 | **Pflegeheime** | **zwei**: Haus MacPhail am Krankenhaus in Klosterbrunn und Haus am Eannaplatz in Kirchacker, je rund **80** Plätze |
 | **Praxen und Apotheken** | Hausarzt-, Kinderarzt-, Zahnarzt- und Therapiepraxen in den Erdgeschossen der Viertel; Apotheken in jedem Stadtteil (Kapitel 4) |
 | **Dörfer** | keine eigene Praxis; die **Rollende Praxis** von Dr. Valérie Côté fährt an jedem Werktag nachmittags in ein Dorf; in jedem Dorf ein NKTW des Rettungsdienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Klinikum Firbrook gGmbH, Gesellschafterin ist die Stadt |
 | **Versorgungsstufe** | Grundversorgung, mit Notaufnahme, Intensivstation und Geburtshilfe |
 | **Größe** | rund **220–250** Betten: **acht** Stationen mit je rund **28** Betten, dazu **zehn** Intensiv- und **zehn** IMC-Betten (GF ST-31) |
-| **Beschäftigte** | rund **650**: Ärztinnen und Ärzte, Pflege, Therapie, Technik, Küche, Verwaltung (Viertelband Nordwest) |
+| **Beschäftigte** | rund **650**: Ärztinnen und Ärzte, Pflege, Therapie, Technik, Küche, Verwaltung (Viertelband Klosterbrunn) |
 | **Liegenschaft** | Klosterbrunn, im Park am Mühlkanal, Ó-Ceallaigh-Straße 7; fünf Pavillons mit Glasgängen auf **5 ha** (GF ST-31) |
 | **Schichten** | Wechsel um 6, 14 und 22 Uhr |
 
@@ -124,7 +124,7 @@
 | Feld | Angabe |
 |---|---|
 | **Träger** | Klinikum Firbrook gGmbH |
-| **Größe** | rund **55** Beschäftigte, davon rund **6** in der Apotheke (Viertelband Ost) |
+| **Größe** | rund **55** Beschäftigte, davon rund **6** in der Apotheke (Viertelband Kirchacker) |
 | **Praxen** | Hausärzte, Kinderarzt, Zahnarzt und Fachpraxen; dazu Unfallchirurgie |
 | **Liegenschaft** | Kirchacker, Aubry-Ring 304, Fachwerk nach Art des Viertels, gegenüber die Haltestelle Hauptwache |
 | **Offen** | werktags ab 8 Uhr; bis zum Nachmittag kommen Patienten aus der ganzen Stadt |
@@ -170,7 +170,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 |---|---|
 | **Träger** | Klinikum Firbrook gGmbH |
 | **Name** | nach Oberschwester **Shona MacPhail**, die das Krankenhaus durch die Grippewinter 1918–1920 brachte |
-| **Größe** | rund **80** Plätze, rund **70** Beschäftigte (Viertelband Nordwest) |
+| **Größe** | rund **80** Plätze, rund **70** Beschäftigte (Viertelband Klosterbrunn) |
 | **Liegenschaft** | Klosterbrunn, Ó-Ceallaigh-Straße 5, nördlich der Rettungswache am Krankenhaus |
 
 **Faustine Lennox (46), Leiterin des Hauses MacPhail** — war Altenpflegerin in Kanada und kam mit ihrem Mann ins Tal, der an der Hochschule lehrt; führt das Haus seit sechs Jahren. Hat einen Gang zum Krankenhauspark öffnen lassen, damit die Bewohner im Sommer unter den Linden sitzen können. Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird.
@@ -182,7 +182,7 @@ Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspiel
 | Feld | Angabe |
 |---|---|
 | **Träger** | Klinikum Firbrook gGmbH |
-| **Größe** | rund **80** Plätze, rund **65** Beschäftigte, viele in Teilzeit (Viertelband Ost) |
+| **Größe** | rund **80** Plätze, rund **65** Beschäftigte, viele in Teilzeit (Viertelband Kirchacker) |
 | **Liegenschaft** | Kirchacker, Feldrainweg 27a, Fachwerk mit Garten zum Aubry-Ring |
 
 **Pascale Robichaud (51), Leiterin des Hauses am Eannaplatz** — führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
@@ -283,7 +283,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 
 ## 8 · Hebammen und Geburt
 
-**Geboren wird im Krankenhaus**, auf der Station Nuala mit ihren Kreißsälen. Wer im Tal geboren ist, ist in Klosterbrunn geboren (Viertelband Nordwest).
+**Geboren wird im Krankenhaus**, auf der Station Nuala mit ihren Kreißsälen. Wer im Tal geboren ist, ist in Klosterbrunn geboren (Viertelband Klosterbrunn).
 
 **Die Hebammen.** Neben den Hebammen der Station arbeiten freiberufliche Hebammen in Vorsorge und Wochenbett und begleiten Geburten im Kreißsaal.
 
@@ -316,7 +316,7 @@ Geladen wird über Nacht an den Sitzen der Dienste; die Allradautos stehen im Wi
 
 **Rettungsdienst.** Im Auftrag der Stadt von den **Maltesern**, mit der Rettungswache am Krankenhaus (GF ST-55), NEF und MIC, einem NKTW in jedem Dorf und den Schnelleinsatzgruppen; rund **95** Stellen, Leitung Gwendolyn Harcourt, Ärztliche Leitung Dr. Corinne Lafrance. Die Notärztinnen und Notärzte stellt das Krankenhaus (Organisationsband Rettungsdienst).
 
-**Luftrettung.** Die Station am Westrand von Klosterbrunn besteht seit **1975**, betrieben von der **DRF**; der Hubschrauber „Christoph Silverpeak“ fliegt mit Notärzten des Krankenhauses und landet am Krankenhaus auf der Landestelle an der Liegewiese am Kanal (Organisationsband Rettungsdienst, Viertelband Nordwest).
+**Luftrettung.** Die Station am Westrand von Klosterbrunn besteht seit **1975**, betrieben von der **DRF**; der Hubschrauber „Christoph Silverpeak“ fliegt mit Notärzten des Krankenhauses und landet am Krankenhaus auf der Landestelle an der Liegewiese am Kanal (Organisationsband Rettungsdienst, Viertelband Klosterbrunn).
 
 **Bergwacht.** Eigener Verein mit Bergrettungswache an der Talstation, rund **70** Aktive, Leitung Tristram Chisholm; von ihren vier Ärztinnen und Ärzten kommen drei aus dem Krankenhaus, Virginie Archambault hat eine eigene Praxis (Organisationsband Bergwacht).
 

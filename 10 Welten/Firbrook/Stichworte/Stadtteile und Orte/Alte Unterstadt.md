@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["alte Unterstadt"]
 liegt_in: "[[Unterstadt]]"
-quelle: ["Viertelband_Nord"]
+quelle: ["Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Alte Unterstadt
@@ -23,12 +23,12 @@ Am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, 
 - [[Unterstadt]] · [[Speicherplatz]]
 
 ## Fundstellen
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#1 · Überblick]]
-  - [[Viertelband_Nord#Der Zinnenturm der Kirche]]
-  - [[Viertelband_Nord#Die Zeichen der Geschichte]]
-  - [[Viertelband_Nord#11 · Wer hier wohnt]]
-  - [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#1 · Überblick]]
+  - [[Viertelband_Unterstadt#Der Zinnenturm der Kirche]]
+  - [[Viertelband_Unterstadt#Die Zeichen der Geschichte]]
+  - [[Viertelband_Unterstadt#11 · Wer hier wohnt]]
+  - [[Viertelband_Unterstadt#13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
 - [[Buch_der_kleinen_Vereine]]
@@ -45,6 +45,6 @@ Am Fuß des Burghügels die alte Unterstadt mit Kirche und den Gassen von 1667, 
   - [[Ortsnamenregister#7 · Historische Orte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Die alten Familien]]
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#Das Untertor]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#Das Untertor]]

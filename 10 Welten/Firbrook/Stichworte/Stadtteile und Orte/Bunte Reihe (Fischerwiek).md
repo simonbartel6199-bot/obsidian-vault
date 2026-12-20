@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Bunte Reihe"]
 liegt_in: "[[Fischerwiek]]"
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Bunte Reihe (Fischerwiek)
@@ -27,17 +27,17 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
 - [[Fischerwiek]] · [[Sveinssonstraße]] · [[Neustadt]] · [[Salzstraße]] · [[Klosterbrunn]] · [[Gartenfeld]] · [[Solveig Sveinsson]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#1 · Überblick]]
-  - [[Viertelband_West#1895–1960 · Die Bunte Reihe]]
-  - [[Viertelband_West#Seit den 1990er-Jahren · Die junge Gemeinde]]
-  - [[Viertelband_West#Die Bebauung]]
-  - [[Viertelband_West#Die Straßen]]
-  - [[Viertelband_West#Belag]]
-  - [[Viertelband_West#Beleuchtung]]
-  - [[Viertelband_West#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
-  - [[Viertelband_West#5 · Grün und Freiflächen]]
-  - [[Viertelband_West#6 · Verkehr im Viertel]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#1 · Überblick]]
+  - [[Viertelband_Fischerwiek#1895–1960 · Die Bunte Reihe]]
+  - [[Viertelband_Fischerwiek#Seit den 1990er-Jahren · Die junge Gemeinde]]
+  - [[Viertelband_Fischerwiek#Die Bebauung]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]
+  - [[Viertelband_Fischerwiek#Belag]]
+  - [[Viertelband_Fischerwiek#Beleuchtung]]
+  - [[Viertelband_Fischerwiek#Der Uhrenturm des Schulzentrums · das Bauwerk der Fischerwiek]]
+  - [[Viertelband_Fischerwiek#5 · Grün und Freiflächen]]
+  - [[Viertelband_Fischerwiek#6 · Verkehr im Viertel]]
   - … und 10 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Fischerwiek]]

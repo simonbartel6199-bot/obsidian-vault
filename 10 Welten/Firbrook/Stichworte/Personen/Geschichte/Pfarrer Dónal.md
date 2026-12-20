@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1412 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Privates_Netz_Firbrook", "Stimmenbuch_Firbrook", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Nord"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Privates_Netz_Firbrook", "Stimmenbuch_Firbrook", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Dónal
@@ -48,6 +48,6 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
-- [[Viertelband_Nord#1378–1412 · Die Kirche der Unterstadt]]
-- [[Viertelband_Nord#Die Straßen]]
-- [[Viertelband_Nord#Der Zinnenturm der Kirche]]
+- [[Viertelband_Unterstadt#1378–1412 · Die Kirche der Unterstadt]]
+- [[Viertelband_Unterstadt#Die Straßen]]
+- [[Viertelband_Unterstadt#Der Zinnenturm der Kirche]]

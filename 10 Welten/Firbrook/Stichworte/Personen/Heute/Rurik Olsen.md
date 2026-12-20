@@ -7,7 +7,7 @@ aliases: ["FB-P-00821"]
 alter: 17
 viertel: ["[[Glenhaven]]", "[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
-quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Ortsband_Glenhaven", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Ortsband_Glenhaven", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Rurik Olsen
@@ -30,4 +30,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
 - [[Buch_der_Menschen_Firbrook#Schulzentrum]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
-- [[Viertelband_West#13 · Menschen]]
+- [[Viertelband_Fischerwiek#13 · Menschen]]

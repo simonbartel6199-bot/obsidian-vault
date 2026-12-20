@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Aubry", "FB-P-00064"]
 zeit: "1906–1908 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Edmond Aubry
@@ -33,4 +33,4 @@ Bürgermeister Edmond Aubry will kein weiteres Hinterhaus, sondern ein Haus, das
 - [[Geschichtsbuch#Das erste Prachthaus vor der Mauer (1903–1906)]]
 - [[Geschichtsbuch#Der Aubry-Ring vor der Mauer (1908)]]
 - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
-- [[Viertelband_Nordwest#1892–1906 · Die Kur]]
+- [[Viertelband_Klosterbrunn#1892–1906 · Die Kur]]

@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00011"]
 zeit: "1908–1912 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Themenband_Bildung", "Viertelband_West"]
+quelle: ["Gebaeudefuehrer", "Themenband_Bildung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Agatha MacCorquodale
@@ -29,5 +29,5 @@ Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule f
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]
 - [[Themenband_Bildung#3 · Die Agatha-MacCorquodale-Schulen]]
-- [[Viertelband_West#1908 · Aubry-Ring und Schulpalast]]
-- [[Viertelband_West#Die Straßen]]
+- [[Viertelband_Fischerwiek#1908 · Aubry-Ring und Schulpalast]]
+- [[Viertelband_Fischerwiek#Die Straßen]]

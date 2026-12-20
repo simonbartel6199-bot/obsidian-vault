@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00063"]
 zeit: "1931–1931 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_West"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Edda Sveinsson
@@ -26,5 +26,5 @@ Edith Hinrichsen (79), Bewohnerin — wohnt im Haus, das Solveig Sveinsson 1931 
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Bunte Reihe]]
-- [[Viertelband_West#1895–1960 · Die Bunte Reihe]]
-- [[Viertelband_West#Die Straßen]]
+- [[Viertelband_Fischerwiek#1895–1960 · Die Bunte Reihe]]
+- [[Viertelband_Fischerwiek#Die Straßen]]

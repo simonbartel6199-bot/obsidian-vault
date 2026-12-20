@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Gebhardtring
@@ -23,17 +23,17 @@ die Randstraße rings um Kirchacker am Stadtrand
 - [[Kirchacker]] · [[Konrad Gebhardt]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
-  - [[Viertelband_Ost#7 · Infrastruktur und Versorgung]]
-  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
-  - [[Viertelband_Ost#9 · Was es hier gibt]]
-  - [[Viertelband_Ost#Draußen]]
-  - [[Viertelband_Ost#Adressen]]
-  - [[Viertelband_Ost#Die Treffpunkte]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#5 · Grün und Freiflächen]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker#7 · Infrastruktur und Versorgung]]
+  - [[Viertelband_Kirchacker#8 · Gefahrenabwehr]]
+  - [[Viertelband_Kirchacker#9 · Was es hier gibt]]
+  - [[Viertelband_Kirchacker#Draußen]]
+  - [[Viertelband_Kirchacker#Adressen]]
+  - [[Viertelband_Kirchacker#Die Treffpunkte]]
   - … und 2 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

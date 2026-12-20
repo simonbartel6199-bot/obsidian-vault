@@ -54,5 +54,5 @@ Der Landfrieden: Der Fürst lässt Kelten und Normannen einen Frieden beschwöre
   - [[Terminregister#Winter]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]

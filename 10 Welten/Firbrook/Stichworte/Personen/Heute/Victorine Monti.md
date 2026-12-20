@@ -7,7 +7,7 @@ aliases: ["FB-P-01280"]
 alter: 46
 viertel: ["[[Neustadt]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Altstadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Victorine Monti
@@ -28,4 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Untertorstraße und Salzstraße]]
 - [[Themenband_Kultur_und_Medien#2 · Museen]]
 - [[Themenband_Kultur_und_Medien#2 · Museen]]
-- [[Viertelband_Altstadt#13 · Menschen]]
+- [[Viertelband_Neustadt#13 · Menschen]]

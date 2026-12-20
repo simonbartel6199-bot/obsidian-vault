@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Ó-Floinn-Straße
@@ -23,9 +23,9 @@ die Straßen an der Hauptwache
 - [[Kirchacker]] · [[Kenny Ó Floinn]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
-  - [[Viertelband_Ost#8 · Gefahrenabwehr]]
-  - [[Viertelband_Ost#Der Tag]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker#8 · Gefahrenabwehr]]
+  - [[Viertelband_Kirchacker#Der Tag]]

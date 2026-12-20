@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00102"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Unterstadt", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Unterstadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gregor Urquhart
@@ -32,5 +32,5 @@ Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Br
 - [[Gebaeudefuehrer#ST-08 · Rathaus · A]]
 - [[Geschichtsbuch#Der Bürgeraufstand (1848)]]
 - [[Oertliches_Netz_Unterstadt#Die Sieben]]
-- [[Viertelband_Nord#1848 · Vor dem Burgtor]]
-- [[Viertelband_Nord#Die Straßen]]
+- [[Viertelband_Unterstadt#1848 · Vor dem Burgtor]]
+- [[Viertelband_Unterstadt#Die Straßen]]

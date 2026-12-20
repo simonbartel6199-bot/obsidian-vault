@@ -39,5 +39,5 @@ Abends führt eine Laternenführung mit Fackeln durch Zwinger und Kernburg und e
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#3 · Die Burg]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#Im Advent]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#Im Advent]]

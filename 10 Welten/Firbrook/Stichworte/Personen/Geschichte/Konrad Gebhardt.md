@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00127"]
 zeit: "1885–1902 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Konrad Gebhardt
@@ -38,7 +38,7 @@ Um 1885 legt der Baumeister Konrad Gebhardt im Osten neue Straßen an, über die
 - [[Gebaeudefuehrer#ST-42 · Feuerwache · G]]
 - [[Gebaeudefuehrer#ST-43 · Kirche mit Kirchhof · C]]
 - [[Geschichtsbuch#Die Stadt wächst nach Osten (um 1885)]]
-- [[Viertelband_Ost#1 · Überblick]]
-- [[Viertelband_Ost#Um 1885 · Über die Felder]]
-- [[Viertelband_Ost#Die Straßen]]
-- [[Viertelband_Ost#11 · Wer hier wohnt]]
+- [[Viertelband_Kirchacker#1 · Überblick]]
+- [[Viertelband_Kirchacker#Um 1885 · Über die Felder]]
+- [[Viertelband_Kirchacker#Die Straßen]]
+- [[Viertelband_Kirchacker#11 · Wer hier wohnt]]

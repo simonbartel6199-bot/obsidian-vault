@@ -42,5 +42,5 @@ An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugniss
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#8 · Lichter, Bäume und Schmuck]]
   - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Im Advent]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Im Advent]]

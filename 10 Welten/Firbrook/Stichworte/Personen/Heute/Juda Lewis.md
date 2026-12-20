@@ -7,7 +7,7 @@ aliases: ["FB-P-01391"]
 alter: 50
 viertel: ["[[Kirchacker]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Ost"]
+quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Juda Lewis
@@ -34,4 +34,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#2 · Die Höfe der Stadt]]
-- [[Viertelband_Ost#13 · Menschen]]
+- [[Viertelband_Kirchacker#13 · Menschen]]

@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Iantumaragasse
@@ -22,8 +22,8 @@ von der Untertorstraße nach Osten über den Litumaraplatz bis an die Mauer, ca.
 - [[Neustadt]] · [[Iantumara]] · [[Untertorstraße]] · [[Litumaraplatz]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#Was vom früheren Gewerbe bleibt]]
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]

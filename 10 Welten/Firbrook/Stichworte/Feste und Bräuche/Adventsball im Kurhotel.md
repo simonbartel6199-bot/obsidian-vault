@@ -37,5 +37,5 @@ Am Samstag vor dem dritten Advent gibt Prescott den Adventsball, Pickering dirig
 - [[Themenband_Weihnachten_und_Advent]]
   - [[Themenband_Weihnachten_und_Advent#7 · Wie die Stadt im Advent aussieht]]
   - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
-- [[Viertelband_Nordwest]]
-  - [[Viertelband_Nordwest#Im Advent]]
+- [[Viertelband_Klosterbrunn]]
+  - [[Viertelband_Klosterbrunn#Im Advent]]

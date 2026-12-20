@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00021"]
 zeit:
 organisation: []
-quelle: ["Gebaeudefuehrer", "Viertelband_Ost"]
+quelle: ["Gebaeudefuehrer", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Arvid Bjarnason
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-40 · Wohngebiet Kirchacker außen · E]]
-- [[Viertelband_Ost#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
-- [[Viertelband_Ost#Die Straßen]]
-- [[Viertelband_Ost#Was vom früheren Gewerbe bleibt]]
-- [[Viertelband_Ost#11 · Wer hier wohnt]]
+- [[Viertelband_Kirchacker#1920er-Jahre · Das Hufeisen und die Holzhäuser]]
+- [[Viertelband_Kirchacker#Die Straßen]]
+- [[Viertelband_Kirchacker#Was vom früheren Gewerbe bleibt]]
+- [[Viertelband_Kirchacker#11 · Wer hier wohnt]]

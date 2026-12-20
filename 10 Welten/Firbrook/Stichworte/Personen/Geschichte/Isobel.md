@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00122"]
 zeit: "1463–1463 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]", "[[Stadtverwaltung Firbrook]]"]
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Organisationsband_Stadtverwaltung", "Viertelband_Altstadt"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Organisationsband_Stadtverwaltung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Isobel
@@ -33,4 +33,4 @@ Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen 
 - [[Geschichtsbuch#Die Zünfte und der Aufstand (1458 und 1463)]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
 - [[Organisationsband_Stadtverwaltung#2 · Geschichte]]
-- [[Viertelband_Altstadt#Die Straßen]]
+- [[Viertelband_Neustadt#Die Straßen]]

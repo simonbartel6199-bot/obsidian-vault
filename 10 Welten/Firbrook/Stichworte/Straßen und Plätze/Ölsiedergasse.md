@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Neustadt]]"]
-quelle: ["Viertelband_Altstadt"]
+quelle: ["Viertelband_Neustadt"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Ölsiedergasse
@@ -22,12 +22,12 @@ im Südosten zwischen Kanal und Mauer, ca. 310 m
 - [[Neustadt]]
 
 ## Fundstellen
-- [[Viertelband_Altstadt]]
-  - [[Viertelband_Altstadt#Die Straßen]]
-  - [[Viertelband_Altstadt#In den Gassen]]
-  - [[Viertelband_Altstadt#Adressen]]
-  - [[Viertelband_Altstadt#Was vom früheren Gewerbe bleibt]]
-  - [[Viertelband_Altstadt#Was man hört und riecht]]
+- [[Viertelband_Neustadt]]
+  - [[Viertelband_Neustadt#Die Straßen]]
+  - [[Viertelband_Neustadt#In den Gassen]]
+  - [[Viertelband_Neustadt#Adressen]]
+  - [[Viertelband_Neustadt#Was vom früheren Gewerbe bleibt]]
+  - [[Viertelband_Neustadt#Was man hört und riecht]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Themenband_Wirtschaft_und_Handel]]

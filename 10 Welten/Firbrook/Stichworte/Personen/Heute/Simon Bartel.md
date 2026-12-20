@@ -7,7 +7,7 @@ aliases: ["FB-P-00849"]
 alter: 27
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Nordwest", "Vollprofil_Tristan_Gallant", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Klosterbrunn", "Vollprofil_Tristan_Gallant", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -41,6 +41,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
-- [[Viertelband_Nordwest#13 · Menschen]]
+- [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Vollprofil_Tristan_Gallant#VII · Freunde]]
 - [[Vollprofil_Simon_Bartel]]

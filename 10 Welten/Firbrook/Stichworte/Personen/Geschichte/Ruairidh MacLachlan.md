@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00171"]
 zeit: "1871–1900 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrook Athletic 1900]]"]
-quelle: ["Geschichtsbuch", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball", "Viertelband_Ost"]
+quelle: ["Geschichtsbuch", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Ruairidh MacLachlan
@@ -33,4 +33,4 @@ Um 1900 gründet der Bahnarbeiter Ruairidh MacLachlan mit Kollegen aus dem Bahnb
 - [[Vereinsbuch_Fussball#Kapitel 1 · Steckbrief]]
 - [[Vereinsbuch_Fussball#Gründer und Anlass]]
 - [[Vereinsbuch_Fussball#Zeitleiste]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#Die Straßen]]

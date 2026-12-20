@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Kirchacker]]"]
-quelle: ["Viertelband_Ost"]
+quelle: ["Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Muirnes Trift
@@ -22,17 +22,17 @@ der Weg hinaus zu den Ziegenweiden am Stadtrand
 - [[Kirchacker]]
 
 ## Fundstellen
-- [[Viertelband_Ost]]
-  - [[Viertelband_Ost#Die Straßen]]
-  - [[Viertelband_Ost#Belag]]
-  - [[Viertelband_Ost#Die Zeichen der Geschichte]]
-  - [[Viertelband_Ost#5 · Grün und Freiflächen]]
-  - [[Viertelband_Ost#6 · Verkehr im Viertel]]
-  - [[Viertelband_Ost#Draußen]]
-  - [[Viertelband_Ost#Was vom früheren Gewerbe bleibt]]
-  - [[Viertelband_Ost#Die Treffpunkte]]
-  - [[Viertelband_Ost#Die Jugend]]
-  - [[Viertelband_Ost#Am Wochenende]]
+- [[Viertelband_Kirchacker]]
+  - [[Viertelband_Kirchacker#Die Straßen]]
+  - [[Viertelband_Kirchacker#Belag]]
+  - [[Viertelband_Kirchacker#Die Zeichen der Geschichte]]
+  - [[Viertelband_Kirchacker#5 · Grün und Freiflächen]]
+  - [[Viertelband_Kirchacker#6 · Verkehr im Viertel]]
+  - [[Viertelband_Kirchacker#Draußen]]
+  - [[Viertelband_Kirchacker#Was vom früheren Gewerbe bleibt]]
+  - [[Viertelband_Kirchacker#Die Treffpunkte]]
+  - [[Viertelband_Kirchacker#Die Jugend]]
+  - [[Viertelband_Kirchacker#Am Wochenende]]
   - … und 1 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Holzhäuser und Höfe]]

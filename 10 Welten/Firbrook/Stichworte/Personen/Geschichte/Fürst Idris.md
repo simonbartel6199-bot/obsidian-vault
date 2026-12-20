@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Idris", "FB-P-00082"]
 zeit: "1520–1662 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld", "Viertelband_Nordwest"]
+quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fürst Idris
@@ -34,4 +34,4 @@ Fürst Idris lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als
 - [[Geschichtsbuch#Das Hochwasser (1927)]]
 - [[Viertelband_Gartenfeld#1520–1560 · Der Kanal]]
 - [[Viertelband_Gartenfeld#Die Straßen]]
-- [[Viertelband_Nordwest#1520–1560 · Der Mühlkanal]]
+- [[Viertelband_Klosterbrunn#1520–1560 · Der Mühlkanal]]

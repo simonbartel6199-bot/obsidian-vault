@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: ["Altwiek"]
 liegt_in: "[[Fischerwiek]]"
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, teilgebiet, entwurf]
 ---
 # Altwiek (Fischerwiek)
@@ -27,17 +27,17 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
 - [[Fischerwiek]] · [[Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße]] · [[Aubry-Ring]] · [[Neustadt]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#1 · Überblick]]
-  - [[Viertelband_West#Um 1170 · Die Kirche der Fischer]]
-  - [[Viertelband_West#Um 1600 · Die Fischerhäuser]]
-  - [[Viertelband_West#1908 · Aubry-Ring und Schulpalast]]
-  - [[Viertelband_West#1927 · Das Hochwasser]]
-  - [[Viertelband_West#Die Bebauung]]
-  - [[Viertelband_West#Die Straßen]]
-  - [[Viertelband_West#Belag]]
-  - [[Viertelband_West#Beleuchtung]]
-  - [[Viertelband_West#Die weiße Kirche am Steinarplatz]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#1 · Überblick]]
+  - [[Viertelband_Fischerwiek#Um 1170 · Die Kirche der Fischer]]
+  - [[Viertelband_Fischerwiek#Um 1600 · Die Fischerhäuser]]
+  - [[Viertelband_Fischerwiek#1908 · Aubry-Ring und Schulpalast]]
+  - [[Viertelband_Fischerwiek#1927 · Das Hochwasser]]
+  - [[Viertelband_Fischerwiek#Die Bebauung]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]
+  - [[Viertelband_Fischerwiek#Belag]]
+  - [[Viertelband_Fischerwiek#Beleuchtung]]
+  - [[Viertelband_Fischerwiek#Die weiße Kirche am Steinarplatz]]
   - … und 13 weitere Abschnitte
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Altwiek]]

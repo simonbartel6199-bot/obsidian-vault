@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00105"]
 zeit: "1975–1975 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Gwen Rowntree
@@ -24,5 +24,5 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 - [[Salzpass]]
 
 ## Fundstellen
-- [[Viertelband_Nordwest#Seit 1975 · Retter und Besucher]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#Seit 1975 · Retter und Besucher]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

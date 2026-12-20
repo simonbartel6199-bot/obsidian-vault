@@ -4,7 +4,7 @@ dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
 liegt_in: ["[[Fischerwiek]]"]
-quelle: ["Viertelband_West"]
+quelle: ["Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, straße, entwurf]
 ---
 # Eddastraße
@@ -21,5 +21,5 @@ tags: [firbrook, stichwort, straße, entwurf]
 - [[Fischerwiek]] · [[Edda Sveinsson]] · [[Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
-- [[Viertelband_West]]
-  - [[Viertelband_West#Die Straßen]]
+- [[Viertelband_Fischerwiek]]
+  - [[Viertelband_Fischerwiek#Die Straßen]]

@@ -44,7 +44,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Betriebe** | rund **900** Läden, Werkstätten, Gasthäuser und Cafés mit rund 3.150 Beschäftigten; dazu Hotels und Pensionen mit rund 400 |
 | **Büros und Dienste** | rund 350 in den Obergeschossen (Anwälte, Notar, Steuerberater, Architekten, Versicherungen); Post, Sparkasse, Praxen und Apotheke rund 150 |
 | **Größter Betrieb** | keiner über rund 100 Beschäftigte; das Gastgewerbe als Ganzes ist der größte Arbeitgeber |
-| **Einzelheiten und Adressen** | Viertelband Altstadt, Kapitel 9 und 10 |
+| **Einzelheiten und Adressen** | Viertelband Neustadt, Kapitel 9 und 10 |
 
 **Handel.** Die Neustadt ist der Laden des Tals. Am Hauptplatz stehen die **Buchhandlung Davies** (seit 1871, Bronwyn Davies in vierter Generation) und der Wochenmarkt der Höfe. In der Untertorstraße liegt die **Bäckerei Hinrichs**, in der Salzstraße die **Metzgerei Grant** mit Fleisch der Einzelhöfe. Die Diviciacosstraße ist die einzige Straße mit Filialen: Mode, Drogerie, Schuhe, Telefonladen und die Bank. In der Pilgerstraße, auf dem Weg von der Kathedrale zum Platz, gibt es Andenken, Weihnachtsschmuck und Bleiglas.
 
@@ -114,7 +114,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Arbeitsplätze** | rund **560**, davon rund 350 von außerhalb des Viertels; gut die Hälfte an den Schulen |
 | **Betriebe** | rund **30** Läden, Café, Gasthaus und Handwerk mit rund 120 Beschäftigten; der Wiekmarkt mit rund 50; die Gärtnerei Blanchard mit rund 15; rund 15 Werkstätten und Ateliers in den Nebenhäusern |
 | **Besonderheit** | der einzige Supermarkt der Stadt |
-| **Einzelheiten und Adressen** | Viertelband West, Kapitel 9 und 10 |
+| **Einzelheiten und Adressen** | Viertelband Fischerwiek, Kapitel 9 und 10 |
 
 **Der Wiekmarkt.** Am Stadtrand, Sveinssonstraße 73, steht der einzige Supermarkt der Stadt, ein schwedischroter Holzbau, der einer Genossenschaft gehört. Marktleiterin Gesa Thomsen (47) füllt die Regale, so weit es geht, mit Waren aus dem Tal: Käse aus Vorland und Kessel, Mehl vom Getreidehof, Kartoffeln vom Kartoffelhof, Honig vom Christbaumhof; dazu die Postfiliale. Hier macht die ganze Stadt ihren Wocheneinkauf, samstags vormittags am vollsten. Wer nicht mehr gut zu Fuß ist, bekommt den Einkauf mit dem Lastenrad gebracht.
 
@@ -126,7 +126,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Wann offen, wann voll.** Das Viertel richtet sich nach der Schule: Um halb acht stehen die Schüler bei Bäcker und Kiosk an, im August ist die Buchhandlung bis auf die Straße voll, in den Ferien ist die Wiek still wie ein Dorf. Der Wiekmarkt hat montags bis samstags von 7 bis 20 Uhr offen, die Räucherei nur donnerstags bis samstags.
 
-**Was sich bewegt.** Welche Betriebe bleiben und welche wechseln, steht im Viertelband West.
+**Was sich bewegt.** Welche Betriebe bleiben und welche wechseln, steht im Viertelband Fischerwiek.
 
 ---
 
@@ -137,7 +137,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Arbeitsplätze** | rund **400**; die meisten in Polizeiinspektion, Arena, Burg, Bädern und Schule (in ihren Bänden) |
 | **Betriebe** | Bäckerei, Dorfladen, Wirtshaus, Schmiede und Apotheke mit rund 30 Beschäftigten; rund ein Dutzend Gehöfte mit rund 30; auf der Burg Burgschenke, Turmcafé und Kochschule |
 | **An Spieltagen** | die Arena mit rund 80 Festen und rund 250 Aushilfen, viele aus dem Viertel |
-| **Einzelheiten und Adressen** | Viertelband Nord, Kapitel 9 und 10 |
+| **Einzelheiten und Adressen** | Viertelband Unterstadt, Kapitel 9 und 10 |
 
 **Am Speicherplatz und am Dónalsplatz.** In der Unterstadt kauft man Brot, Eier und Wolle, nicht den Wocheneinkauf. In der **Bäckerei im Speicher** backt Christophe Lacroix (47) im Holzofen des alten Kornspeichers und hält Gráinnes Brauch von 1689: Wer einmal in der Woche Holz bringt, bekommt am Samstag ein Brot umsonst. Den **Dorfladen am Dónalsplatz** mit dem Nötigsten, Post und Zeitung führt Margarete Hartwig (62); er hat seit 1950 nur zweimal den Besitzer gewechselt. Im **Wirtshaus am Dónalsplatz** zapft Fergal Daly (48) das Bier der Klosterbrauerei. Dazu die **Apotheke am Dónalsplatz 4** von Arjun Gupta und am Aubry-Ring die beiden Hausarztpraxen des Viertels.
 
@@ -164,7 +164,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Kur** | Kurhotel, Kurhaus, Badehaus und Trinkhalle mit rund 120 Beschäftigten |
 | **Kloster** | rund 60 Mönche und rund 30 weltliche Kräfte in Laden, Brauerei, Klosterstube und Gästehaus |
 | **Läden und Handwerk** | Apotheke, Blumen, Café, Friedhofsgärtnerei und Steinmetz mit rund 30 |
-| **Einzelheiten und Adressen** | Viertelband Nordwest, Kapitel 9 und 10 |
+| **Einzelheiten und Adressen** | Viertelband Klosterbrunn, Kapitel 9 und 10 |
 
 **Das Kloster als Betrieb.** Was die Mönche herstellen, kauft das ganze Tal. In der **Klosterbrauerei** an der Südmauer braut Bruder Dominic (48) Quellbock und Fionnáns Halbgefrorenes mit dem Wasser der Quelle, samstags mit Führungen; das Bier fließt in den Wirtshäusern der Stadt, vom Dónalsplatz bis zur Salzbrücke. Im **Klosterladen** verkauft Bruder Gregory (62) Bücher, Kräuter, Tees, Honig, Likör und Kerzen, am Morgen nach der Christnacht den ersten Quellbock, und die Schlange reicht bis auf die Islastraße. In der **Klosterstube** kocht Rosemary Lennox (64) jeden Mittag Suppe und Brot für alle, die kommen. Die Gemeinschaft selbst steht im Bauwerksbuch Kloster und im Themenband Kirchen und Glaube.
 
@@ -190,7 +190,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Betriebe** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen und Fahrradwerkstatt mit rund 35 Beschäftigten; rund zehn Höfe mit rund 20, einer mit Hofladen |
 | **An Spieltagen** | das Stadion mit rund 60 Festen und rund 400 Aushilfen |
 | **Nachbarn** | gleich vor dem Viertel die Betriebshöfe und das Gewerbegebiet an der Isabeaustraße (Kapitel 8) |
-| **Einzelheiten und Adressen** | Viertelband Ost, Kapitel 9 und 10 |
+| **Einzelheiten und Adressen** | Viertelband Kirchacker, Kapitel 9 und 10 |
 
 **Am Eannaplatz.** Kirchacker kauft fast alles für die Woche am eigenen Platz, nur nicht im Supermarkt. In der **Bäckerei mit Café** backt Falko Burkhardt (47) Roggenbrot und im Advent Stollen; morgens sitzen die Älteren aus dem Pflegeheim im Café. Die **Metzgerei** von Cédric Gagné (45) verkauft Fleisch von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion. Im **Dorfladen** führt Rhian Llewellyn (52) das breiteste Sortiment des Viertels mit Post, Zeitung und Lotto und bestellt, was fehlt, bis zum nächsten Tag. Im **Wirtshaus** zapft Alistair Cameron (58) das Bier der Klosterbrauerei; am Stammtisch sitzen die Feuerwehrleute nach der Übung. Der **Friseur** Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im **Blumenladen am Kirchhof** verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
 

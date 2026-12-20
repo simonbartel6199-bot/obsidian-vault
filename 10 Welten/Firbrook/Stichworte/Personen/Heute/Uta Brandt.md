@@ -7,7 +7,7 @@ aliases: ["FB-P-00927"]
 alter: 59
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Polizeiinspektion]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Nord"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Uta Brandt
@@ -28,4 +28,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Organisationsband_Polizei#Tagdienst]]
-- [[Viertelband_Nord#13 · Menschen]]
+- [[Viertelband_Unterstadt#13 · Menschen]]

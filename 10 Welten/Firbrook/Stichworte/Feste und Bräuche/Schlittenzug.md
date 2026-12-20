@@ -32,5 +32,5 @@ Vitrinen: Lebkuchenherzen, Adventskalender und Adventskränze aus alter Zeit, Br
   - [[Terminkalender#Dezember]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#3 · Die Burg]]
-- [[Viertelband_Nord]]
-  - [[Viertelband_Nord#6 · Verkehr im Viertel]]
+- [[Viertelband_Unterstadt]]
+  - [[Viertelband_Unterstadt#6 · Verkehr im Viertel]]

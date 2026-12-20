@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00042"]
 zeit: "1566–1566 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Viertelband_Nordwest"]
+quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Bruder Ludger
@@ -24,5 +24,5 @@ Bruder Ludger, der Infirmar, richtet dafür das Refektorium als Krankensaal ein 
 - 
 
 ## Fundstellen
-- [[Viertelband_Nordwest#1566 und 1591–1597 · Pest und Hexenprozesse]]
-- [[Viertelband_Nordwest#Die Straßen]]
+- [[Viertelband_Klosterbrunn#1566 und 1591–1597 · Pest und Hexenprozesse]]
+- [[Viertelband_Klosterbrunn#Die Straßen]]

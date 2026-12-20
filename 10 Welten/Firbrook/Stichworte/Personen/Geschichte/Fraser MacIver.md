@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00075"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Ost"]
+quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Fraser MacIver
@@ -27,4 +27,4 @@ Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit �
 ## Fundstellen
 - [[Geschichtsbuch#Die Klosterstube und der Erntewagen (1817)]]
 - [[Ortsband_Glenhaven#3 · Struktur]]
-- [[Viertelband_Ost#Die Straßen]]
+- [[Viertelband_Kirchacker#Die Straßen]]

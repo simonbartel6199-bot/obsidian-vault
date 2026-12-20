@@ -190,9 +190,9 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Carlotta Babineau** | 58 | Kaufmännischer Bereich | Kundenservice | Buch der Menschen Firbrook |
 | **Ina James** | 50 | Netze | Leitung | Kap. 3 |
 | **Lars Krismes** | 38 | Netze | Lichtertechniker | Buch der Menschen Firbrook |
-| **Steven Mackenzie** | 42 | Netze | Elektriker | Viertelband Ost |
+| **Steven Mackenzie** | 42 | Netze | Elektriker | Viertelband Kirchacker |
 | **Brett Rowe** | 43 | Netze | Elektriker | Buch der Menschen der Dörfer |
-| **Lenny Gerlach** | 31 | Netze | Elektriker | Viertelband West |
+| **Lenny Gerlach** | 31 | Netze | Elektriker | Viertelband Fischerwiek |
 | **Matthieu Leroux** | 33 | Netze | Ingenieur, Stromnetz bis ins Vorland | Buch der Menschen der Dörfer |
 | **Fionn Byrne** | 21 | Netze | Auszubildender | Personenband Feuerwehr |
 | **Maëlle Le Bihan** | 26 | Netze | Elektrikerin | Personenband Feuerwehr |
@@ -220,7 +220,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Perrine Prieto** | 31 | Bauhof | Gärtnerin, Kurpark | Buch der Menschen Firbrook |
 | **Ornella Flanagan** | 58 | Bauhof | Gärtnerin, Hauptfriedhof | Buch der Menschen Firbrook |
 | **Aliza Le Meur** | 31 | Bauhof | Kehrmaschinenfahrerin | Buch der Menschen Firbrook |
-| **Tanja Arndt** | 52 | Bauhof | Fahrerin im Winterdienst | Viertelband Ost |
+| **Tanja Arndt** | 52 | Bauhof | Fahrerin im Winterdienst | Viertelband Kirchacker |
 | **Seth McNeil** | 81 | im Ruhestand | erster Geschäftsführer 1994 | Kap. 2 |
 
 Die Profile der Leitung stehen in Kapitel 3, die der übrigen in den genannten Bänden; die Beschäftigten ohne eigenes Viertel stehen im Buch der Menschen Firbrook unter „Bei den Stadtwerken“.

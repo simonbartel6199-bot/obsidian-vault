@@ -219,7 +219,7 @@ Sie hört genauer hin als die anderen. Dass Cilian eigentlich etwas anderes spie
 
 ### IV · Beruf und Alltag
 
-Ciannait braut in der Klosterbrauerei an der Südmauer, unter Bruder Dominic, der dort Braumeister ist ([[Viertelband_Nordwest|Viertelband Nordwest]]). Sie maischt, läutert, kocht und schlaucht um, das Jahr über für das Bier der Wirtshäuser und am Johannistag für den Quellbock, der bis zur Christnacht reift. Ihr Tag beginnt um sechs im Sudhaus und endet am Nachmittag; samstags, wenn Bruder Dominic die Gäste durch den Sudraum führt, steht sie manchmal am Kessel und erklärt, was er vergessen hat.
+Ciannait braut in der Klosterbrauerei an der Südmauer, unter Bruder Dominic, der dort Braumeister ist ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]). Sie maischt, läutert, kocht und schlaucht um, das Jahr über für das Bier der Wirtshäuser und am Johannistag für den Quellbock, der bis zur Christnacht reift. Ihr Tag beginnt um sechs im Sudhaus und endet am Nachmittag; samstags, wenn Bruder Dominic die Gäste durch den Sudraum führt, steht sie manchmal am Kessel und erklärt, was er vergessen hat.
 
 Zu Hause braut sie auf ihrem kleinen Kessel in der Küche ihre eigenen Sude, zwanzig Liter auf einmal, und die erste Flasche jedes neuen Suds bringt sie Cilian auf den Hof. Donnerstags ab 19:30 Uhr probt die Band, einmal im Monat spielt sie samstags in einer Kneipe in der Stadt, im Sommer auf Festen im Tal und im Advent auf dem Weihnachtsmarkt.
 
