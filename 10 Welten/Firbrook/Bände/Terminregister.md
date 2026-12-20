@@ -204,7 +204,7 @@
 | ✓ Gottesdienst an Heiligabend mit dem Kirchenchor Neelville | 24. Dezember | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine |
 | ✓ „Der Adventskalender“ mit einem Gast aus dem Tal | täglich im Advent | Antenne Firwater | Antenne Firwater | TB KuM 11 |
 | ✓ Kaminfeuer im Fernsehen | 24. Dezember ab 16 Uhr | Kurhotel (ST-60), Kanal 9 | Kanal 9 | TB KuM 12 |
-| ✓ Finale des Pokalabends | im Advent | Studio von Kanal 9, Lagerhausstraße 16 | Kanal 9 | TB KuM 12 |
+| ✓ Finale des Pokalabends | im Advent | Studio von Kanal 9, Am Güterbahnhof 6 | Kanal 9 | TB KuM 12 |
 | ✓ Nachtwächterführung | im Advent | Neustadt | Tourist-Information | TB ST 12 |
 | ✓ Kindergottesdienst mit Krippenspiel, jedes Jahr mit einem Gartenfelder Schaf | Heiligabend, 15 Uhr | Gärtnerkirche, Proinsiasplatz 1 (ST-24) | evangelische Gemeinde Gartenfeld | TB KuG 5 |
 

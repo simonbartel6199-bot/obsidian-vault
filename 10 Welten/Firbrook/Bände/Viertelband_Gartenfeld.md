@@ -431,8 +431,8 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Der Haken | Lagerhausstraße 5 |
 | Zimmerei Moreau | Am Güterbahnhof 22 |
 | Spedition Lavoie | Am Güterbahnhof 8 |
-| Christbaumschmuck-Manufaktur Halvorsen | Lagerhausstraße 10 |
-| Kanal 9, Studios und Redaktion | Lagerhausstraße 16 |
+| Christbaumschmuck-Manufaktur Halvorsen | Am Güterbahnhof 4 |
+| Kanal 9, Studios und Redaktion | Am Güterbahnhof 6 |
 
 **Was lange bleibt und was wechselt.** Die Läden der Familien, die Gärtnerei und die Kneipe am Kanal bleiben; wechseln tun die Läden im Bahnhof und die Filialen an der Herluinstraße.
 

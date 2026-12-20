@@ -95,7 +95,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Gewerbe an der Bahn.** Zwischen Güterbahnhof und Lagerhausstraße liegen Lagerhäuser mit Anschlussgleis, Speditionen und Werkstätten. Hier kommt an, was die Stadt braucht, und von hier geht es jeden Morgen in die Viertel.
 - **Spedition Lavoie**, Am Güterbahnhof 8: Hélène Lavoie (43) lädt die Waggons auf Lastwagen und auf die schmalen Elektrotransporter für die Gassen um.
-- **Christbaumschmuck-Manufaktur Halvorsen**, Lagerhausstraße 10: Imogen Halvorsen (55) führt sie in dritter Generation. Hier werden gläserne Engel, Nikoläuse, Vögel und Tiere des Tals von Hand geblasen und bemalt und in alle Welt verschickt; im Advent hat die Manufaktur ein Schaufenster in der Altstadt. Sie hält Anteile am Eishockeyverein (Vereinsbuch Eishockey).
+- **Christbaumschmuck-Manufaktur Halvorsen**, Am Güterbahnhof 4: Imogen Halvorsen (55) führt sie in dritter Generation. Hier werden gläserne Engel, Nikoläuse, Vögel und Tiere des Tals von Hand geblasen und bemalt und in alle Welt verschickt; im Advent hat die Manufaktur ein Schaufenster in der Altstadt. Sie hält Anteile am Eishockeyverein (Vereinsbuch Eishockey).
 - **Zimmerei Moreau**, Am Güterbahnhof 22: Scott Moreau (45), Fachwerk und Dachstühle, auf ein Jahr ausgebucht.
 - **Radwerkstatt Jenkins**, Lagerhausstraße 4: Hagen Jenkins (29) baut die Lastenräder der Läden und gibt jedem einen Namen.
 

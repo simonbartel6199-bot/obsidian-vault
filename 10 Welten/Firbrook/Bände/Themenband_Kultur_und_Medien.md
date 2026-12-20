@@ -322,7 +322,7 @@ Das Radio läuft in den Werkstätten, in den Küchen der Gasthäuser, in den Bus
 | **Träger** | eigene kleine GmbH, die sich aus Werbung trägt |
 | **Seit** | 2003 |
 | **Leitung** | Geschäftsführerin und Programmchefin **Fionnuala Arsenault** (58) |
-| **Studio** | frühere Lagerhalle an der Lagerhausstraße 16 im Gewerbe an der Bahn, mit zwei Studios und der Regie im alten Büro des Lagermeisters |
+| **Studio** | frühere Lagerhalle Am Güterbahnhof 6 im Gewerbe an der Bahn, mit zwei Studios und der Regie im alten Büro des Lagermeisters |
 | **Empfang** | über das Glasfasernetz der Stadtwerke in jedem Haus im Tal; dazu Livestream und Mediathek im Netz |
 | **Sendezeit** | täglich 6 bis 22:30 Uhr, danach Glockenspiel und Testbild |
 | **Beschäftigte** | rund **45**: Leitung, 13 vor der Kamera, 8 in der Redaktion, 12 an Kamera und Schnitt, 6 in Technik und Regie, 4 bei Werbung und Verkauf, dazu Volontärinnen und Volontäre; bei Sportübertragungen freie Mitarbeiter |
