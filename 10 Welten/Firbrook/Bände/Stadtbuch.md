@@ -648,6 +648,6 @@ Die Stadt führt die Verwaltungsgeschäfte der Ortsgemeinden, die eigene Räte b
 
 ### Nach außerhalb des Tals: wenig, aber verlässlich
 
-Draußen liegen das Land mit seiner Rechtsaufsicht und die nächste große Stadt, eine Zugstunde entfernt. Die Stadt braucht sie für wenig: Großklinik, Studium, große Einkäufe, Fernverkehr. Sie bringt ihnen dafür, was niemand sonst hat: ein Tal, in das man im Advent, zur Kur und im Winter fährt.
+Draußen liegen das Land mit seiner Rechtsaufsicht und die nächste große Stadt, eine Zugstunde entfernt. Die Stadt braucht sie für wenig: Großklinik, Studium, große Einkäufe, Fernverkehr. Sie bringt ihnen dafür, was niemand sonst hat: ein Tal, in das man im Advent, zur Kur und im Winter fährt. Partnerstädte sind Saint-Firmin-des-Neiges in Québec, Kilcarrow in Irland und Revontuli in Lappland ([[Oeffentliches_Netz#7.4 · Die Partnerstädte|Öffentliches Netz, Kapitel 7.4]]).
 
 **Die Sonderstellung.** Firbrook ist für das Tal alles zugleich: Stadt, Verwaltung, Versorgung und Gastgeber. Die Dörfer behalten ihre Räte und ihren Eigensinn, aber was das Tal zusammenhält, läuft über die Stadt.

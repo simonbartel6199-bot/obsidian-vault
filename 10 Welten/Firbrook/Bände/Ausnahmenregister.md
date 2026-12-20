@@ -87,7 +87,7 @@
 | Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog) | – | einheitliche typ-Werte | es gibt jeweils nur eine solche Notiz; **kein Befund** | 17.12.2026 |
 | Satzanfang „Die Wechselwirkung führen …“: gleicher Verweissatz auf die Netze bei jeder Person in allen Kurzprofilbänden | alle `Kurzprofile_*.md` | ein Satz an einer Stelle | fester Verweis auf die Netze nach dem Bauplan der Kurzprofile; **kein Befund** | 18.12.2026 |
 | wikilink_target Fachleitfaden_Feuerwehr und Mindestbeladung_Feuerwehrfahrzeuge: Links nach `50 Wissen/Feuerwehr` | `Fachleitfaden_Feuerwehr_Firbrook.md` | Links nur innerhalb der Welt | die Projektfassung beruht auf der neutralen Fassung und der Mindestbeladung nach Norm; beide Ziele bestehen; **kein Befund** | 19.12.2026 |
-| Stadtgespräch: Zitate unter „Was man sich erzählt“ mit Gerüchten, vermischten Themen und falschen Zahlen (dreihundert Buden, zwölf Meter Baum, zwölftausend im Zug …) | `Oeffentliches_Netz.md`, Kapitel 6 | Kanon widerspruchsfrei | Gerede der Leute, gewollt überzeichnet; was gilt, steht jeweils unter „So ist es“ und in den Fachbänden; **kein Befund** | 20.12.2026 |
+| Stadtgespräch und Blick von außen: Zitate unter „Was man sich erzählt“ und „Was man sagt“ mit Gerüchten, Vorurteilen, vermischten Themen und falschen Zahlen (dreihundert Buden, zwölf Meter Baum, zwölftausend im Zug, gegrüßt in der dritten Generation …) | `Oeffentliches_Netz.md`, Kapitel 6 und 7 | Kanon widerspruchsfrei | Gerede der Leute, gewollt überzeichnet; was gilt, steht jeweils unter „So ist es“ und in den Fachbänden; **kein Befund** | 20.12.2026 |
 
 ## 7 · Bewusst offen gelassen
 

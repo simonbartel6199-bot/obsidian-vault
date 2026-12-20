@@ -568,3 +568,42 @@ Worüber die Stadt redet: an der Theke, in der Straßenbahn, in der Schlange bei
 **Was man sich erzählt:**
 - „Hast du gehört? Die Rovers trainieren nachts heimlich bei uns auf dem Acker, mit Stirnlampen.“
 - „Im Lantern Express fahren dieses Mal zwölftausend Leute mit. Die Hälfte im Gepäcknetz.“
+
+## 7 · Blick von außen
+
+Wie das Tal draußen gesehen wird und wie es selbst nach draußen schaut. Bei jedem Blick steht zuerst, wie es ist, darunter, was gesagt wird.
+
+### 7.1 · Was man draußen über die Firbrooker sagt
+
+**So ist es:** Über den Käse des Tals urteilt die Ehrbare Käsergilde, bei Streit ihr Gildengericht. Wer zuzieht, gilt nach dem ersten Winter als von hier, nach einem Lawinenwinter für immer ([[Gesellschaftsstruktur]]). Im Winter ist die Ringstraße zu, bei Lawinengefahr werden die Passstraßen gesperrt.
+
+**Was man sagt:**
+- „Die haben ein Gericht nur für Käse.“
+- „Wer dahin zieht, wird in der dritten Generation gegrüßt.“
+- „Sobald der Pass zu ist, sind die froh.“
+
+### 7.2 · Was die Firbrooker über die von draußen sagen
+
+**So ist es:** Der Advent beginnt im Tal mit dem [[Weihnachtsmarkt der Stadt|Weihnachtsmarkt]], und Schnee liegt im Kessel den ganzen Winter.
+
+**Was man sagt:**
+- „Draußen fängt der Advent im Supermarkt an.“
+- „Die von draußen haben Schnee nur im Wetterbericht.“
+
+### 7.3 · Was man über die Gäste sagt
+
+**So ist es:** Die Kurgäste wohnen im [[Kurviertel (Klosterbrunn)|Kurviertel]], die Rennfans kommen zu den [[Rennen auf der Rennstrecke|Rennen]].
+
+**Was man sagt:**
+- „Die Kurgäste kommen wegen der Quelle und bleiben wegen des Kuchens.“
+- „Die Rennfans kennen jede Kurve am Ring und von der Kathedrale nur das Dach.“
+
+### 7.4 · Die Partnerstädte
+
+**So ist es:** Firbrook hat drei Partnerstädte:
+- **Saint-Firmin-des-Neiges** in Québec, seit 1967; dort ließen sich 1818 Familien aus dem Kessel nieder.
+- **Kilcarrow** in Irland, seit 1985, über die gälischen Wurzeln des Tals.
+- **Revontuli** in Lappland, am Polarkreis, seit 2004: zwei Weihnachtsstädte, eine im Tal, eine im Norden.
+
+**Was man sagt:**
+- „Hast du gehört? In Revontuli geht im Advent die Sonne gar nicht auf, und die kommen nur zum Lichtergucken her.“
