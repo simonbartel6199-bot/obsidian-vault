@@ -363,7 +363,7 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 
 **Das Luciafest, 13. Dezember.** In der Fischerwiek ziehen die Kinder der Grundschule mit Lichterkronen durch die Bunte Reihe zur alten Kirche (GF ST-28); danach gibt es im Gasthaus Zum Netz Safranbrötchen. Der Norden-Verein Wiek richtet es mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde aus.
 
-**Das Sonnenfeuer, 21. Dezember.** In der längsten Nacht brennt auf der Burg das Feuer, wie seit 539. Bei Einbruch der Dunkelheit steigt die Unterstadt mit Laternen den Burgweg hinauf, vorneweg die Pipe Band; der Burgweg ist für Autos gesperrt. Viele tragen ein Scheit mit hinauf, weil 539 das ganze Tal Holz heraufgetragen hat; das Holz für das Feuer selbst kommt aus der Durchforstung im Stadtwald. Der Burgherr **Alwyn von Eporedor** zündet das Feuer an, und unten läuten die Glocken der Kirche der Unterstadt. Es brennt bis zum Morgen und gilt seit dem Frieden von 858 auch als Friedensfeuer. In derselben Nacht hält die Ritterschaft vom Burghügel in der Kapelle Nachtwache und schlägt ihre neuen Ritter. Aus der Stadt sieht man das Feuer am besten vom Litumaraplatz.
+**Das Sonnenfeuer, 21. Dezember.** In der längsten Nacht brennt auf der Burg das Feuer, wie seit 539. Bei Einbruch der Dunkelheit steigt die Unterstadt mit Laternen den Burgweg hinauf, vorneweg die Pipe Band; der Burgweg ist für Autos gesperrt. Viele tragen ein Scheit mit hinauf, weil 539 das ganze Tal Holz heraufgetragen hat; das Holz für das Feuer selbst kommt aus der Durchforstung im Stadtwald. Der Burgherr **Alwyn von Eporedor** zündet das Feuer an, und unten läuten die Glocken der Kirche der Unterstadt. Dann spielt die Pipe Band das Lied der Säumer, und wer es kann, singt mit. Es brennt bis zum Morgen und gilt seit dem Frieden von 858 auch als Friedensfeuer. In derselben Nacht hält die Ritterschaft vom Burghügel in der Kapelle Nachtwache und schlägt ihre neuen Ritter. Aus der Stadt sieht man das Feuer am besten vom Litumaraplatz.
 
 **Das Winterturnier.** Die Ritterschaft vom Burghügel richtet es in den ersten Wintertagen aus: am Wochenende nach dem 21. Dezember, wenn Heiligabend nicht dazwischen fällt, sonst zwischen den Jahren. Zum Auftakt schwören die Ritter auf der Burg den Landfrieden; dann folgen auf den Wiesen am Burghügel Lanzenstechen am Ring, Schwertkampf und Bogenschießen, in Rüstungen und Gewändern nach Quellen um 1290, und die Pipe Band spielt (Buch der kleinen Vereine).
 
@@ -443,6 +443,8 @@ Die Bäume kommen Ende November nach dem Fällen im Stadtwald in die Stadt. Alle
 | 23 Uhr | Christmette in St. Dónal mit dem Kirchenchor der Unterstadt |
 | vor Mitternacht | im Kloster die Lawinenglocke, 14 Schläge |
 | Mitternacht | alle 16 Glocken der Kathedrale; im Kloster die Christmette, danach läuten auf dem Vorplatz die Torglocken |
+
+Zum Schluss der Christmetten in der Kathedrale und in St. Dónal singt die ganze Kirche das Lied der Stadt, „Down by the Firwater“.
 
 **Weihnachten bis Dreikönig.** Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
 

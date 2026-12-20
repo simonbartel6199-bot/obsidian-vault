@@ -203,7 +203,7 @@ Vom **Uhrenturm des Gymnasiums**: Einmal im Jahr, am Tag der offenen Tür der Sc
 
 **Wohin man ins Freie geht.** Auf die Grünplätze und Wiesen, in die Kleingärten, sonntags den Bootsweg hinaus zum Wiekenahorn und an den Fluss, und im Osten über den Rhiannonring in den Wallgarten.
 
-**Im Sommer** feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
+**Im Sommer** feiert die Wiek Mittsommer auf den Grünplätzen um die geschmückten Maibäume; der Norden-Verein Wiek singt die Lieder aus dem Norden, und alle summen mit; in den Gärten wird geerntet, die Kinder baden an der Firwater beim Wiekenahorn.
 
 **Im Winter** liegt Schnee auf den Wiesen und Feldern; die Kinder fahren auf den Grünplätzen Schlitten auf den Wällen, die beim Räumen entstehen, und am Ulfsring beginnt die Loipe über die Felder zum Fluss.
 
