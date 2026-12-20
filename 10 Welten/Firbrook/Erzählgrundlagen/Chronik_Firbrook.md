@@ -16,3 +16,9 @@
 
 | Datum | Uhrzeit | Was geschehen ist | Wer beteiligt war | Berührte Dokumente | Kapitel |
 |---|---|---|---|---|---|
+
+| Datum | Uhrzeit | Was geschehen ist | Wer beteiligt war | Berührte Dokumente | Kapitel |
+|---|---|---|---|---|---|
+| So 20.12.2026 | 23:58 | Simons Meldeempfänger meldet B 1 Mülleimerbrand am Bahnhofsplatz; er fährt mit dem Volvo von Mönchsufer 54 zur Hauptwache. *(Entwurf)* | Simon Bartel | Hausbuch Mönchsufer 54 | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 0:05 | An der Hauptwache rückt das HLF 20 (Freya Einheitsführerin, Mateo Maschinist, Simon und Iker Angriffstrupp, Giulia und Ilan Wassertrupp) mit dem TLF 20/40 (Linus) aus. *(Entwurf)* | Simon, Freya, Mateo, Iker, Giulia, Ilan, Linus | Organisationsband Feuerwehr | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 0:12 | Der Abfallbehälter an der Südwestecke des Bahnhofsplatzes ist gelöscht; ein Taxifahrer hat den Notruf gewählt. Rückkehr gegen 0:24. *(Entwurf)* | wie oben, ein Taxifahrer | Viertelband Gartenfeld | Advent im Tal, Kapitel 1 |
