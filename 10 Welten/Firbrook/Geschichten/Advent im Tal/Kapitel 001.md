@@ -40,3 +40,28 @@ Er legt den Melder in die Ablage, setzt den Rückwärtsgang ein und rollt über 
 Am Ende des Fenchelwegs setzt Simon den Blinker, obwohl weit und breit niemand fährt. Dann biegt er ab, Richtung Hauptwache, und Klosterbrunn schläft hinter ihm weiter.
 
 *0:36 Uhr.*
+
+---
+
+*Hauptwache Kirchacker · 0:40 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
+
+Der Aubry-Ring liegt um diese Zeit leer, die Schienen glänzen unter dem Schnee, und die Straßenbahnen stehen irgendwo und schlafen. Die Hauptwache taucht mit ihrem Uhrenturm aus dem Dunkel, die Zeiger auf zehn vor eins, und im Portal brennt das Licht, als hätte sie auf ihn gewartet.
+
+Simon nimmt die Zufahrt von der Seitenstraße im Norden, hinten am Schlauchturm, und parkt vorwärts ein, wie es auf der Wache jeder tut. Der Platz ist zur Hälfte besetzt. Im Fahrradständer neben dem Treppenhaus steht ein Rad, auf dessen Sattel noch kein Reif liegt. Jemand ist erst vor wenigen Minuten abgestiegen, und Simon weiß ziemlich genau, wer.
+
+Der Transponder piept freundlich, die Hoftür gibt nach. Zwei Treppenläufe, zwanzig Stufen und noch einmal zwanzig, dann der Mittelflur, die weiße Seite der Umkleide, sein Spind. Jacke, Hoodie und Jeans wandern hinein, die Brille in das Fach darüber, und er geht durch den Duschgang auf die schwarze Seite, wo die Einsatzkleidung hängt, von jemandem, der es ernst meint, ordentlich gelüftet. Der Überhang schließt mit dem vertrauten Klacken der Schnallen. Dann greift er die Messingstange und rutscht.
+
+Der Gang hinter den Fahrzeugen empfängt ihn mit Wärme. Die Deckenstrahlplatten halten die Halle auf mindestens sieben Grad über null, was sich nach fünf Grad Frost draußen wie Frühling anfühlt, und es riecht nach Dieselöl und Metall und kaltem Kaffee von irgendwoher. Simon folgt dem grün markierten Alarmweg an den Stellplätzen entlang, und die Fliesen im Schachbrett aus zwei Rottönen reichen ihm bis zu den Stiefeln.
+
+Zwei Stellplätze sind leer. Auf dem Boden vor ihnen stehen in weißer Schrift die Funkrufnamen, 1/46-1 und 1/24-1, und dahinter schwimmt der Abdruck der Räder noch nass auf den Fliesen. Das Tor zur Straße ist wieder geschlossen.
+
+An der Seitenwand zeigt das Alarmdisplay, was er sich schon denken kann: *B 1 · Mülltonne · Eannaplatz.* Darunter die zwei Fahrzeuge, ausgerückt um 0:36.
+
+Simon bleibt stehen, die Daumen im Gurt, und sieht eine Weile auf die leeren Plätze.
+
+„Dann bin ich wohl die Verstärkung“, sagt er zu niemandem.
+
+Hoch über ihm tickt das Werk der Uhr durch die Backsteinwand, ruhig und gleichmäßig, als hätte es mit alledem nichts zu tun.
+
+*0:42 Uhr.*
