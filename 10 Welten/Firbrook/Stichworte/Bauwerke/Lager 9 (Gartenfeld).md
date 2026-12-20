@@ -7,7 +7,7 @@ liegt_in: "[[Gartenfeld]]"
 nummer: ST-69
 stufe: A
 zeit: "um 1700"
-adresse: "Idriskai 9"
+adresse: "Idriskai 13–14"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +16,7 @@ tags: [firbrook, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter Backstein mit Zier aus warmgelbem Sandstein, passend zum Kanalviertel ringsum · Gartenfeld, Kanalviertel, am Idriskai an der Ecke einer Querstraße · Idriskai 9
+Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter Backstein mit Zier aus warmgelbem Sandstein, passend zum Kanalviertel ringsum · Gartenfeld, Kanalviertel, am Idriskai an der Ecke zur Krangasse · Idriskai 13–14
 
 ## Stichworte
 - Um 1700 · Der Speicher an der Lände: Ein Kaufmann der Lände baut über drei Parzellen einen Speicher für Salz, Getreide und Tuch, mit drei Giebeln zum Wasser und den Maueranken seines Baujahrs.
@@ -28,7 +28,7 @@ Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter B
 - Die Front zum Idriskai (Westen): Drei Treppengiebel mit je sechs Stufen auf jeder Seite.
 - Ladeluken: in jedem Giebel eine Reihe Ladeluken über alle Geschosse, 1,4 × 2 m, mit doppelten Holzläden in Ochsenblut; dazwischen schmale Fenster mit kleinen Scheiben, weiß gerahmt.
 - Lastenbalken: unter jeder Giebelspitze ein Lastenbalken aus Eiche, 1,8 m vorkragend, mit eisernem Haken und Rolle.
-- Das Ladetor: im mittleren Giebel im Erdgeschoss ein Tor von 3,5 × 3,6 m, zweiflügelig, aus Eiche mit Bändern aus Schmiedeeisen, über drei Stufen aus Kalkstein zur Straße; über dem Tor eine verblasste weiße 9 auf dem Backstein.
+- Das Ladetor: im mittleren Giebel im Erdgeschoss ein Tor von 3,5 × 3,6 m, zweiflügelig, aus Eiche mit Bändern aus Schmiedeeisen, über drei Stufen aus Kalkstein zur Straße; über dem Tor eine verblasste weiße 9 auf dem Backstein, aus der Zeit, als das Haus das …
 - Seitengiebel: im Erdgeschoss je zwei Fenster mit eisernen Gittern.
 - Die Seite zur Querstraße (Süden): Sieben Fensterachsen von je rund 5 m, von West nach Ost gezählt.
 - 1. Achse: Notausgang neben der Bühne, zweiflügelig, 1,8 m breit.
