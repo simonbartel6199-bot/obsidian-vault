@@ -27,7 +27,7 @@ Jahreslauf:
 
 Laufend:
 - Montag ab 19:30 Uhr — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · Vereinsbuch Handball, Kap. 4
-- Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · mit Kira Pendleton · Viertelband Nordwest
+- Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · mit Kira Pendleton · Viertelband Klosterbrunn
 - Donnerstag ab 19:30 Uhr — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · Vereinsbuch Handball, Kap. 4
 - Samstag, 8 bis 14 Uhr — Laden · Blumen Pendleton · mit Kira Pendleton
 - Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · mit Maïka Robin
