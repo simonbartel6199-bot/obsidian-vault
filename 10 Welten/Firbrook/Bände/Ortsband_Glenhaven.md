@@ -271,6 +271,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Blandovikastraße | Sorcha Dawe (22), Kellnerin im Café |
 | Blandovikastraße | Síle Parsons (79), Bewohnerin am Dorfplatz |
 | Blandovikastraße | Cillian Hiscock (10), Schüler |
+| Blandovikastraße | Hazel Le Bris (19), Zeitungsbotin |
 | Blandovikastraße | Lucien Gagnon (42), Pflegedienstleitung der Malteser |
 | Blandovikastraße | Justine Charbonneau (26), Café Justine, Vollprofil, wohnt in der Blandovikastraße 4 ([[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]]) |
 | Blandovikastraße | Tristan Gallant (27), Softwareentwickler, Vollprofil, wohnt in der Blandovikastraße 3 ([[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]]) |
@@ -281,6 +282,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Keren Gauvin (42), Vermessungstechnikerin, Vorsitzende der SG Glenhaven-Candlewick |
 | Blandovikastraße | Maite Guyot (42), Kfz-Meisterin, Teamchefin im Automobilclub Salzpass |
 | Hintergassen | Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie |
+| Hintergassen | Quentin Simard (36), Schichtarbeiter im Heizkraftwerk |
 | Blandovikastraße | Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge |
 | Hintergassen | Xenia Stavrou (48), Wirtin der Taverne Stavrou im Vereinsheim |
 | Hintergassen | Lorna Tizzard (61), Quilterin |
