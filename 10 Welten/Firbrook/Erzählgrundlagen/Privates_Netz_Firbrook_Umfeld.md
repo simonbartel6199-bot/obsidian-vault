@@ -159,6 +159,9 @@
 | Rhiannon ↔ Frédérique MacRae (25) | hat ihr den Blumen-Sleeve und den Espressokocher gestochen |
 | Rhiannon ↔ Marga Rine | Feinkost am Kai; bezieht die Butter vom Hof |
 | Rhiannon → Iolo Asselin | Schäfer und Hundeführer; bei ihm hat der Hof die Hütehunde gekauft, Rhiannon hat bei ihm gelernt, mit ihnen zu arbeiten |
+| **Am Weg** *(Entwurf)* | |
+| Rhiannon ↔ Misty Toe (29) | Floristin auf dem Wochenmarkt; hält ihr den Platz frei, wenn der Wagen spät kommt, und bekommt dafür jedes Mal ein Stück Käse |
+| Rhiannon ↔ Loïc Buchanan (52) | Fahrer des Milchsammelwagens; hupt an der Hofeinfahrt zweimal, und Bran rennt ihm bis zur Straße entgegen |
 
 ## 8 · Cilian MacPherson
 

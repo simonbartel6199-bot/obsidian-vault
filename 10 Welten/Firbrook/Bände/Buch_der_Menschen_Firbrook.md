@@ -768,6 +768,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Caryl Patterson (57), Käsermeisterin der Molkerei der Höfe** — leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
+**Loïc Buchanan (52), Fahrer des Milchsammelwagens** *(Entwurf)* — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
+
 **Yumi Vachon (42), Getränkehandel Vachon** — beliefert die Wirtshäuser mit dem Bier der Klosterbrauerei und dem Wasser aus der Quelle. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Nigel Ryan (67), Baustoffe Ryan** — handelt mit Baustoffen und stellt an Renntagen Kranwagen für den Ring; zog vom Güterbahnhof ins Gewerbegebiet.
