@@ -59,6 +59,8 @@ Alle Wagen: Tatuus F4-T421.
 | 61 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Liya De Luca (17) |
 | 62 | Tatuus F4-T421 | Glenrowan Motorsport, Glenrowan | Tomi Corvinus (18) |
 
+**Neulinge 2027:** Augustin Chadwick (3), Benedict Dimitriou (16), Enzo Hall (45), Jaro Proulx (8), Nara Jacobi (44), Yuna Böhm (33).
+
 ## Kapitel 3 · Tourenwagen
 
 Alle Wagen nach den Regeln der TCR.

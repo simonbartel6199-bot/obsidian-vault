@@ -13,7 +13,7 @@ Festlegungen aus der Geschichte (Tabelle „Aus der Geschichte“ im Kopf der Mo
   „Simon Bartel Platz 3“, „Platz 3 Simon Bartel“, „Sieg Phöbe Fabre“, „Pole Simon Bartel“, „Ausfall Simon Bartel“.
   In Serien mit mehreren Klassen zählt der Platz in der Klasse. Der Rest des Feldes wird passend gerechnet.
 Stärke: je Wagen ein fester Zufallswert; die Meister 2026 und die Platzierten aus dem Tal (Tabelle „Meister 2026“)
-sind stärker. Wertung der Clubserien: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1 Punkte je Rennen."""
+sind stärker. Wertung der Clubserien: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1 Punkte je Rennen; in der Formelserie dazu\ndie Wertung der Neulinge (Zeile „Neulinge 2027:“ in den Starterfeldern), mit den Punkten aus der Gesamtwertung."""
 import os, re, sys, random, hashlib, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sport_gemeinsam as SG
@@ -85,6 +85,14 @@ def felder():
                 wagen.append(dict(nr=d["Nr."], wagen=d.get("Fahrzeug", ""), klasse=d.get("Klasse", ""), team=d.get("Team", ""),
                                   fahrer=fahrer, tal=d.get("Team", "").strip().endswith(TAL_ORTE)))
         out[serie] = wagen
+    return out
+
+
+def neulinge():
+    """{Jahr: [Namen]} aus den Zeilen „**Neulinge 2027:** …“ der Starterfelder."""
+    txt = open(os.path.join(BAENDE, "Starterfelder.md"), encoding="utf-8").read(); out = {}
+    for j, liste in re.findall(r"\*\*Neulinge (\d{4}):\*\*\s*(.+)", txt):
+        out[int(j)] = [re.sub(r"\s*\(\d+\)", "", n).strip(" .") for n in liste.split(",")]
     return out
 
 
@@ -242,6 +250,11 @@ def ergebnisse(bis):
             k = (s["serie"], w["klasse"] if s["mehr"] else "")
             wert.setdefault(k, {}).setdefault(w["fahrer"], 0)
             if w["kp"] <= 10: wert[k][w["fahrer"]] += PUNKTE[w["kp"] - 1]
+    neu = neulinge()
+    for (serie, kl), pk in list(wert.items()):
+        if serie == "Formelserie":
+            jahr = max((s["sa"].year for s in fertig if s["serie"] == "Formelserie"), default=None)
+            if jahr in neu: wert[(serie, "Neulinge")] = {n: p for n, p in pk.items() if n in neu[jahr]}
     if wert:
         teil.append("\n## Wertungen der Clubserien\n")
         for (serie, kl), pk in sorted(wert.items()):
