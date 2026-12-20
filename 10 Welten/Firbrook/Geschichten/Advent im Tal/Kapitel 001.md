@@ -39,3 +39,45 @@ Erst als die Tasse leer ist, sagt Simon den ersten Satz des Tages, und er gilt d
 Er spült die Tasse aus, stellt sie umgekehrt auf das Abtropfgitter und sieht auf die Uhr. Noch ein paar Minuten, dann muss er los. Er nimmt die Lederjacke von der Garderobe, ohne sie überzustreifen, und bleibt einen Augenblick in der Diele stehen, unter dem Meisterfoto, das im Lichterkettenschein glänzt.
 
 *7:04 Uhr.*
+
+---
+
+*MacPherson-Hof · 6:30 Uhr*
+
+Über der Winterweide steht der Atem von rund sechzig Rindern wie eine kleine Wolke. Dahinter leuchtet der Laufstall, und an der Stalltür und an der Hofeinfahrt brennen die Lichterketten, die Cilian jedes Jahr aufhängt, nachdem er jede einzeln geprüft hat. Sonst ist es dunkel, bedeckt und windstill, fünf Grad unter null, und der Schnee knirscht bei jedem Schritt so laut, dass man ihn über den halben Hof hört.
+
+Rhiannon sitzt im Hoflader und fährt den dritten Ballen Heu an den Futtertisch. In ihren Ohren läuft Thrash, über der Latzhose liegt die Arbeitsjacke, die beiden Zöpfe hängen darüber. Bran sitzt neben dem Tor im Schnee, schwarz-weiß wie ein Scherenschnitt, und sieht aus wie jemand, dem minus fünf Grad fast zu warm sind. Die Rinder kommen aus der Dunkelheit der Weide, eine nach der anderen, und stellen sich ans Fressgitter, als hätte jede ihren Platz gebucht.
+
+Rhiannon lässt den Ballen ab, schiebt einen Kopfhörer ins Genick und zählt mit den Lippen. Dann wirft sie den Kopf in Richtung Stall.
+
+„Cil!“
+
+Aus der Liegehalle kommt nichts. Cilian kniet hinten an der linken Tränke, den Ärmel seines Flanellhemds bis zum Ellbogen hochgeschoben, die Hand im Wasser, das nicht mehr ganz so warm ist, wie es sein soll. Reif sitzt in seinem Kinnbart, in der Brusttasche der Arbeitsjacke steckt ein Schraubendreher.
+
+„Cil, die linke Tränke!“
+
+Nichts. Beim dritten Mal kommt es ruhig aus dem Halbdunkel hinter dem Fressgitter.
+
+„Ich hab's gehört. Ich hab's nur noch nicht repariert.“
+
+„Sag das den Kühen“, sagt Rhiannon. „Die stehen schon an.“
+
+Cilian sieht sich die Sache einen Moment an, dann nimmt er den Deckel ab. Die Klemme am Heizstab hat sich gelöst, mehr ist es nicht. Er greift in die Jackentasche und holt eine Schraube heraus, die er seit dem Sommer mit sich herumträgt, weil sie irgendwann noch einmal passen würde. Sie passt.
+
+„Gib mir zehn Minuten“, sagt er, ohne aufzusehen.
+
+„Das heißt zwölf“, sagt Rhiannon.
+
+Sie lässt den Hoflader stehen und geht mit Bran an der Reihe der Rinder entlang, eine Hand an den Flanken, die warm sind wie ein Ofen. Eine Hochlandkuh mit gelber Stirnfranse drängt sich vor und schiebt ihr die Nase unter den Ellbogen.
+
+„Genug jetzt, a stór. Die anderen wollen auch.“
+
+Hinter dem Fressgitter schraubt Cilian den Deckel wieder auf. Er hält die Hand noch einmal ins Wasser, wartet und nickt, mehr zu sich selbst als zu jemandem. Aus der Tränke steigt ein dünner Dampf, der im Licht der Stalllampe aussieht wie ein Gedanke. Von der anderen Seite des Hofs, aus dem Stall der Schafe und Ziegen, kommt ein leises Meckern, und im Haus der Großeltern brennt schon Licht.
+
+„Läuft“, sagt er.
+
+„Zwölf.“ Rhiannon tippt an ihr Handgelenk, an dem nur das Segeltau-Armband sitzt. „Ich hab mitgezählt.“
+
+Bis zum Frühstück um halb acht ist es noch knapp eine halbe Stunde. Sie schiebt den Kopfhörer zurück ans Ohr, und Bran läuft ihr voraus durch den Schnee zum nächsten Ballen.
+
+*7:03 Uhr.*

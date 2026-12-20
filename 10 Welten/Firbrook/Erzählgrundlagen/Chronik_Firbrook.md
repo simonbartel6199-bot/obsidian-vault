@@ -17,3 +17,4 @@
 | Datum | Uhrzeit | Was geschehen ist | Wer beteiligt war | Berührte Dokumente | Kapitel |
 |---|---|---|---|---|---|
 | 21.12.2026 | 6:30 bis 7:04 | Simons Wecker klingelt, er duscht, zieht den Pullover „Leuchtender Christbaum“ an, trinkt zwei Tassen Kaffee schweigend und frühstückt Brot mit Butter und Bergkäse; der erste Satz des Tages geht an den Kaffeevollautomaten. *(Entwurf)* | Simon Bartel | [[Hausbuch_Moenchsufer_54]] · [[Vollprofil_Simon_Bartel]] | Advent im Tal, Kapitel 1 |
+| 21.12.2026 | 6:30 bis 7:03 | Rhiannon fährt Heu an den Futtertisch, Cilian bringt die linke Tränke im Laufstall wieder zum Heizen: Klemme am Heizstab gelockert, mit einer Schraube aus seiner Jackentasche behoben. *(Entwurf)* | Rhiannon MacPherson, Cilian MacPherson | [[Hausbuch_MacPherson_Hof]] · [[Vollprofil_Rhiannon_MacPherson]] · [[Vollprofil_Cilian_MacPherson]] | Advent im Tal, Kapitel 1 |
