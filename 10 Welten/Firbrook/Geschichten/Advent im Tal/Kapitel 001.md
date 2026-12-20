@@ -8,6 +8,8 @@ ort: Mönchsufer 54
 pov:
 besetzung:
   - FB-P-00849 Simon Bartel
+  - FB-P-00627 Linus Haddad
+  - FB-P-00505 Iker Domínguez
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -65,3 +67,30 @@ Simon bleibt stehen, die Daumen im Gurt, und sieht eine Weile auf die leeren Pl�
 Hoch über ihm tickt das Werk der Uhr durch die Backsteinwand, ruhig und gleichmäßig, als hätte es mit alledem nichts zu tun.
 
 *0:42 Uhr.*
+
+---
+
+*Hauptwache · 0:41 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
+
+Um 0:41 Uhr rollt der Volvo auf den Parkplatz der Hauptwache, und Simon stellt ihn vorwärts zwischen zwei Autos, die schon da sind. Über dem Vorplatz steht der Uhrenturm als dunkle Silhouette, nur das Zifferblatt leuchtet. Die Halle dahinter ist hell, das Tor noch zu.
+
+Der Gehweg zur Hoftür ist geräumt und gestreut. Simon läuft ihn schnell, hält den Transponder an den Leser und nimmt im Treppenhaus zwei Stufen auf einmal. In der Umkleide hängt sein Einsatzzeug am Platz, die Stiefel stehen darunter. Die Bikerjacke kommt an den Haken, die Überhose über die Jeans, dann die Jacke, den Helm nimmt er in die Hand. Zwei Minuten später steht er in der Halle.
+
+An der Wand zeigt das Alarmdisplay in Rot, was der Melder schon gesagt hat: *B 1 · Mülltonne · Eannaplatz.* Dahinter stehen zwei Fahrzeuge. Der Platz des HLF daneben ist leer, auf dem Boden ein feuchter Streifen, wo der Schnee von den Reifen geschmolzen ist. Am TLF 20/40 brennt das Innenlicht, die Fahrertür steht offen, und Linus sitzt schon am Lenkrad, die Brille leicht beschlagen. Iker lehnt an der hinteren Tür und kaut an einem Stück Lebkuchen.
+
+„Da bist du“, sagt Linus. „Wir wussten nicht, wer vorne sitzt, wenn du nicht kommst.“
+
+„Seid ihr auf Drei?“, fragt Simon.
+
+„Noch nicht. Wir haben auf dich gewartet.“
+
+„Dann gleich.“ Er sieht zu Iker hinüber, der noch kaut. „Eine Mülltonne am Eannaplatz, das HLF ist schon vorweg. Linus, du fährst. Iker, hinten, und vorher runterschlucken.“
+
+„Zu spät“, sagt Iker, den Mund noch halb voll, und steigt ein.
+
+Simon klettert auf den Beifahrersitz, zieht die Tür zu und legt den Gurt an. Er drückt am Funkgerät die Drei, das Display quittiert, und Linus hat den Zündschlüssel schon gedreht.
+
+Das Falttor ist schon oben, Iker hat am Pfeiler den Tortaster gedrückt, bevor er einstieg, und die Rundumleuchte über dem Tor wirft ihr Licht über den Vorplatz. Der Schnee dort färbt sich für einen Moment blau, dann orange, dann wieder blau. Das TLF rollt aus der Halle, bremst kurz vor der Straße und biegt auf den Aubry-Ring.
+
+*0:44 Uhr.*

@@ -19,3 +19,4 @@
 
 | Datum | Alarm | Stichwort | Einsatzort | Alarmiert | Verlauf | Ende | Berührte Dokumente | Kapitel |
 |---|---|---|---|---|---|---|---|---|
+| Mo 21.12.2026 | 0:31 | B 1 Mülltonne | Eannaplatz | TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg | Abmarsch TLF gegen 0:44 *(Entwurf)* | offen | Organisationsband Feuerwehr | Advent im Tal, Kapitel 1 |
