@@ -139,10 +139,10 @@ Moore gibt es im Tal nicht; nasse Stellen liegen als Feuchtwiesen an den Weihern
 - der **rote Kater** von [[Petersson Findus]], der ihm überallhin folgt;
 - die **Tauben im Ratshof**, die [[Udo Hagedorn]] im Winter füttert, obwohl er das Verbotsschild selbst aufgehängt hat;
 - der **Schwan vom [[Bootsweg]]**, den [[Gwenna Knight]] einmal zurück ins Wasser getragen hat;
-- der **Graureiher an der schiefen Brücke**, der jeden Morgen auf demselben Stein im [[Mühlkanal]] steht, als wäre er dort angestellt, und sich auch für Touristen mit Kamera nicht rührt;
+- der **Graureiher an der schiefen Brücke**, der jeden Morgen auf demselben Stein im [[Mühlkanal]] steht, als wäre er dort angestellt, und auch für Touristen mit Kamera stehen bleibt;
 - der **Fuchs von der Mitte**, der nachts über den [[Hauptplatz]] läuft; wer in den letzten Kneipen zuschließt, kennt ihn, und er kennt die Tür, hinter der etwas übrig bleibt;
 - die **Elstern auf dem [[Weihnachtsmarkt der Stadt|Weihnachtsmarkt]]**, die glänzende Kugeln von den Buden holen; die Händler hängen jedes Jahr eine billige als Opfergabe hin;
-- die **Katze der Hauptwache**, die nach jedem Einsatz auf dem warmen Motor eines Fahrzeugs schläft; wem sie gehört, weiß niemand.
+- die **Katze der Hauptwache**, die nach jedem Einsatz auf dem warmen Motor eines Fahrzeugs schläft und der ganzen Wache gehört.
 
 **Größeres Wild**
 
