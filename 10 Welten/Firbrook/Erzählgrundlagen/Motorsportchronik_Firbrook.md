@@ -6,7 +6,7 @@
 
 **Zweck:** die Rennen und Ergebnisse aller Serien am Glenhaven Ring, damit die Figuren über Ergebnisse reden können und am Ende jeder Saison realistische Wertungen und Meister stehen.
 
-**Aufnahmekriterium:** jedes Rennwochenende des Rennkalenders, das in der Zeit der Geschichte liegt, mit allen Serien, auch wenn es im Text nicht vorkommt. Eingetragen wird, sobald die Geschichte das Wochenende erreicht hat.
+**Aufnahmekriterium:** jedes Rennwochenende des Rennkalenders, das in der Zeit der Geschichte liegt, mit allen Serien, auch wenn es im Text nicht vorkommt. Eingetragen wird von selbst, sobald die Chronik über das Ende eines Qualifyings oder Rennens hinaus ist; die Ergebnisse stehen darunter.
 
 **Neue Geschichte, neue Chronik.** Jede Geschichte bekommt ihre eigene Chronik. Beginnt eine neue Geschichte, wird nachgefragt, was mit der Chronik der vorigen geschieht: Sie wird archiviert, oder sie läuft weiter, wenn beide Geschichten parallel laufen.
 
@@ -32,5 +32,11 @@
 
 ---
 
-| Datum | Serie | Lauf und Rennen | Sieg | Zweiter Platz | Dritter Platz | Aus dem Tal | Kapitel |
-|---|---|---|---|---|---|---|---|
+## Aus der Geschichte
+
+Was die Geschichte über ein Qualifying oder Rennen erzählt, steht hier und gilt; das Werkzeug rechnet den Rest des Feldes passend dazu. Eingetragen wird nach jedem Kapitel, je Angabe eine Zeile. **Was feststeht** in dieser Form, mehrere Angaben mit Semikolon: „Simon Bartel Platz 3“ · „Sieg Phöbe Fabre“ · „Pole Simon Bartel“ · „Ausfall Simon Bartel“. In Serien mit mehreren Klassen zählt der Platz in der Klasse. Bei **Spiel oder Rennen** Serie, Lauf und Rennen, etwa „Tourenwagen, 1. Lauf, Rennen 1“.
+
+| Datum | Uhrzeit | Spiel oder Rennen | Was feststeht | Kapitel |
+|---|---|---|---|---|
+
+<!-- ab hier erzeugt von Werkzeuge/motorsport.py -->

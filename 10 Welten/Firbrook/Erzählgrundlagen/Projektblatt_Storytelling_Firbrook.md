@@ -164,6 +164,7 @@
 | [[Rennkalender]] | die Rennwochenenden am Ring, Sommer 2027 und 2028 |
 | [[Spielplaene|Spielpläne]] | die Spieltage von Fußball, Handball und Eishockey, Saison 2026/27 und 2027/28 |
 | [[Organisationsband_Feuerwehr#14 · Übungskalender|Organisationsband Feuerwehr, Kapitel 14]] | die Übungsdienste der Wehr |
+| [[Spieltagsblatt_Firbrook|Spieltagsblatt]] | wie die Spiele aus dem Tal und die Rennen der nächsten sieben Tage laufen könnten (Vorschlag) |
 
 ---
 

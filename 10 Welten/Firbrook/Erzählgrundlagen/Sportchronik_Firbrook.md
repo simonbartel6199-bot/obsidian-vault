@@ -10,11 +10,18 @@
 
 **Tabellen** werden nach jedem Spieltag ersetzt und tragen den Vermerk „Stand Spieltag X“; die Ergebnisse darunter werden nur ergänzt. Punkte: Fußball 3 für einen Sieg und 1 für ein Unentschieden; Handball 2:0 und 1:1; Eishockey 2 für einen Sieg, 1 für eine Niederlage nach Verlängerung oder Penaltyschießen.
 
-**Aufnahmekriterium:** jeder Spieltag der Spielpläne, der in der Zeit der Geschichte liegt, mit allen Spielen, auch wenn er im Text nicht vorkommt. Eingetragen wird, sobald die Geschichte den Spieltag erreicht hat, mit dem Werkzeug `ligen.py` (Aufruf im README der Werkzeuge); kommt ein Spiel in der Geschichte vor, steht das in der [[Chronik_Firbrook|Chronik]]. Der Teil unter der Kopfzeile wird vom Werkzeug geschrieben; gespielte Ergebnisse ändern sich dabei nicht.
+**Aufnahmekriterium:** jeder Spieltag der Spielpläne, der in der Zeit der Geschichte liegt, mit allen Spielen, auch wenn er im Text nicht vorkommt. Eingetragen wird von selbst, sobald die Chronik über das Spielende hinaus ist; Spiele der Vereine aus dem Tal stehen mit ihrem Verlauf darunter. Kommt ein Spiel in der Geschichte vor, steht das in der [[Chronik_Firbrook|Chronik]]. Der Teil unter der Kopfzeile wird vom Werkzeug geschrieben; gespielte Ergebnisse ändern sich dabei nicht.
 
 **Neue Geschichte, neue Chronik.** Jede Geschichte bekommt ihre eigene Chronik. Beginnt eine neue Geschichte, wird nachgefragt, was mit der Chronik der vorigen geschieht: Sie wird archiviert, oder sie läuft weiter, wenn beide Geschichten parallel laufen.
 
 **Eine Chronik wird nie umgeschrieben.** Was sich später anders darstellt, bekommt einen neuen Eintrag mit neuem Datum. Aufbau streng nach Datum, neueste Einträge zuletzt.
+
+## Aus der Geschichte
+
+Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge rechnen alles andere passend dazu. Eingetragen wird nach jedem Kapitel, je Angabe eine Zeile. **Was feststeht** in dieser Form, mehrere Angaben mit Semikolon: „1:0“ (Stand zur Uhrzeit der Zeile) · „Stand 1:0 in der 23. Minute“ · „Halbzeit 1:0“ · „nach dem 2. Drittel 2:1“ · „Endstand 2:1“, auch „Endstand 2:3 n. V.“ · „Tor Ama Owusu“, auch „Tor Ama Owusu in der 86. Minute“. Stände immer Heim zu Gast.
+
+| Datum | Uhrzeit | Spiel oder Rennen | Was feststeht | Kapitel |
+|---|---|---|---|---|
 
 <!-- ab hier erzeugt von Werkzeuge/ligen.py -->
 

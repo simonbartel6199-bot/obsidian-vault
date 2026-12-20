@@ -305,8 +305,11 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 | neuer Termin | [[Terminregister]] und [[Terminkalender]] oder [[Persoenliche_Terminkalender|Persönliche Terminkalender]] |
 | neues Du, neuer Spitzname, neuer Running Gag | [[Privates_Netz_Firbrook|Privates Netz]] |
 | neues Fahrzeug | [[Organisationsbaende|Organisationsband]] und Fuhrparkdokument |
+| Stand, Tor, Ergebnis oder Platz eines Spiels oder Rennens | Tabelle „Aus der Geschichte“ in der [[Sportchronik_Firbrook|Sportchronik]] oder [[Motorsportchronik_Firbrook|Motorsportchronik]] |
 | neues Weltdetail — ein Tisch, eine Terrasse, ein Hofhund | der zuständige Band |
 | **Ereignis** | **Chronik** |
+
+**Sport.** Spiele der Vereine aus dem Tal und die Rennen am Ring finden statt, auch wenn niemand zuschaut. Wie sie laufen, schlägt das [[Spieltagsblatt_Firbrook|Spieltagsblatt]] vor; die Geschichte kann dem Vorschlag folgen oder anders erzählen. Rennen von Simon und Maëlle werden vor dem Kapitel bestätigt oder geändert.
 
 ### Chronik
 
