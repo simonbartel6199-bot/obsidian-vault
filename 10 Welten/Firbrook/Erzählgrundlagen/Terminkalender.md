@@ -42,6 +42,8 @@
 
 **Dienstags, 15:30 Uhr — Vorlesestunde für Kinder** · Stadtbibliothek (ST-17), Kinderecke · Stadtbibliothek · *fest* · für Kinder
 
+**Dienstags, abends — Quiz in der Buchecke** · Die Buchecke, Islastraße 12 · Die Buchecke · *fest* · für alle
+
 **Mittwochs, 15 Uhr — Kinderführung „Der Säumer“ mit Philippa Stewart** · ab der Tourist-Information, Hauptplatz 7 · Tourist-Information · *fest* · für Kinder
 
 **Mittwochs — Firbrook Woche in den Briefkästen** · alle Haushalte im Tal · Verlag Goldschmidt · *fest*
@@ -62,11 +64,15 @@
 
 **Freitags, 18 Uhr — Familienabend mit Liedern und Suppe** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für Familien
 
+**Freitags, abends — Konzert im Lager 9; vor allem Metal und Punk in allen Spielarten, ab und zu anderes** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *fest* · für alle
+
 **Samstags, 10 Uhr — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende** · ab dem Untertor · Eugen Allard · *fest* · für alle
 
 **Samstags, 14 Uhr — Führung durchs Brauhaus des Klosters** · Kloster, Brauhaus · Abtei St. Johannes · *fest* · für Gäste
 
 **Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde** · Kathedrale · Kathedrale · *fest* · für alle
+
+**Samstags, abends — Clubnacht im Lager 9** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *fest* · für alle
 
 **Juni bis August, samstags, 18 Uhr — die Firbrook Pipe Band marschiert** · Festwiese · Firbrook Pipe Band · *fest* · für alle
 
@@ -563,6 +569,8 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 **Das Heimspiel, das dem 21. Dezember am nächsten liegt — Nordlicht-Spiel im Nordlicht-Trikot** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
 **Samstag vor Heiligabend — Speicherkisten öffnen, Sammlung des Speicherbrauchs** · Kirchen und Rathaus · Stadt, Kirchen und Vereine · *formelbasiert* · für alle
+
+**Samstag vor Heiligabend, abends — Laute Nacht, das Gegenstück zur Stillen Nacht** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *formelbasiert* · für alle
 
 **Wochenende nach dem 21. Dezember, fällt Heiligabend dazwischen, zwischen den Jahren — Winterturnier der Ritter, seit 1290; am ersten Turniertag der Schwur des Landfriedens auf der Burg** · Unterstadt, Wiesen am Burghügel; Burg · Ritterschaft vom Burghügel · *formelbasiert* · für alle
 
