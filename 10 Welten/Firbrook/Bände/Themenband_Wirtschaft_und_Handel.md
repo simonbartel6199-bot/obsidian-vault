@@ -72,7 +72,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Bilanzsumme** | rund **600 Mio. €** |
 | **Beteiligung** | 1 % an der Arena GmbH mit einem Sitz im Aufsichtsrat, den Aziz und Rhys im halbjährlichen Wechsel wahrnehmen; den Vorsitz dort führt die Sparkasse nie |
 
-**Gastgewerbe.** Das **Hotel am Markt** in Ealasaids Haus ist das erste Haus am Platz, mit Restaurant und Café unter den Utluchten. Dazu kommen das **Gasthaus an der Salzbrücke**, das älteste Wirtshaus der Neustadt (Róisín Doyle, 38), die **Kneipe Zum Säumer** (Cian Keane, 41), das französische **Café La Brioche** in der Zunftgasse 14 und das **Café am Steg** im Speicherhaus (Cerys Owen, 34). Hotels und Pensionen zählen hier als Betriebe; Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
+**Gastgewerbe.** Das **Hotel am Markt** in Ealasaids Haus ist das erste Haus am Platz, mit Restaurant und Café unter den Utluchten. Dazu kommen das **Gasthaus an der Salzbrücke**, das älteste Wirtshaus der Neustadt (Róisín Doyle, 38), die **Kneipe Zum Säumer** (Cian Keane, 41), das französische **Café La Brioche** in der Zunftgasse 14 und das **Café am Steg** im Speicherhaus (Cerys Owen, 34). Abends kommen die Whiskybar **Säumerstube** an der Salzstraße (Innes Lindsay, 34), die Dachbar **Zum Kuppelblick** am Hauptplatz (Mirren Duncan, 29) und die **Weinstube im Ratskeller** dazu. Hotels und Pensionen zählen hier als Betriebe; Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
 
 **Wann offen, wann voll.** Die Bäcker öffnen um sechs. Bis neun fährt der Lieferverkehr aus den Lagerhäusern östlich des Bahnhofs in die Gassen, danach gehören die Straßen den Fußgängern. Die Läden der Hauptstraßen öffnen um neun, die in den Gassen oft erst um zehn, mit einer Stunde Mittagspause; samstags ist um 18 Uhr Schluss, sonntags zu. Im Advent haben fast alle samstags bis zum Abend offen, sonntags bleiben sie zu; nach dem 6. Januar machen einige zwei Wochen Ferien.
 
@@ -99,7 +99,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 - **Zimmerei Moreau**, Am Güterbahnhof 22: Scott Moreau (45), Fachwerk und Dachstühle, auf ein Jahr ausgebucht.
 - **Radwerkstatt Jenkins**, Lagerhausstraße 4: Hagen Jenkins (29) baut die Lastenräder der Läden und gibt jedem einen Namen.
 
-**Gastgewerbe.** Das **Grand Hôtel de la Gare** mit rund 120 Zimmern, Café und Bar im Eckturm (ST-63), das **Hotel Lindenhof** und das **Hotel Portal** mit je rund 60 Zimmern, rund zehn Pensionen (Namen im Viertelband Gartenfeld), **The Crooked Lantern** mit Celia Woodward (35) als Vereinsheim des Fußballvereins, das **Café an der Gracht** und die **Kneipe Zum Kran** an den Kais. Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
+**Gastgewerbe.** Das **Grand Hôtel de la Gare** mit rund 120 Zimmern, Café und Bar im Eckturm (ST-63), das **Hotel Lindenhof** und das **Hotel Portal** mit je rund 60 Zimmern, rund zehn Pensionen (Namen im Viertelband Gartenfeld), **The Crooked Lantern** mit Celia Woodward (35) als Vereinsheim des Fußballvereins, das **Café an der Gracht** und die **Kneipe Zum Kran** an den Kais, abends die Cocktailbar **Die Laterne** im Eckturm des Grand Hôtel und die Rockkneipe **Der Haken** in der Lagerhausstraße (Declan Moran, 52). Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus.
 
 **Wann offen, wann voll.** Das Viertel läuft im Takt des Bahnhofs: Zur vollen Stunde, wenn der RE kommt und geht, füllen sich Bahnhofsplatz und Herluinstraße. Im Gewerbe an der Bahn beginnt der Tag um sechs, wenn die Güterwagen entladen werden. Der Markt Lemieux hat von 7 bis 20 Uhr offen, der Frischemarkt auch sonntags vormittags. Im Herbst arbeitet Halvorsen in zwei Schichten, damit die Figuren vor dem Advent in alle Welt gehen.
 
@@ -143,6 +143,8 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Handwerk.** Die **Schmiede am Ambigatosring** von Leif Ketelsen (58) beschlägt die Pferde der Gehöfte und des Pferdeomnibus und schmiedet Tore, Gitter und die Laternen für den Burgweg. In manchen Steinhäusern haben Schreiner, Steinmetze und ein Sattler ihre Werkstatt in der Scheune; Strickerinnen verarbeiten die Wolle von den Weiden.
 
+**Am Abend.** In der Bláthnaidgasse schenkt Fionnuala MacIntyre (61) im **Uisge** Whisky am Torffeuer aus, vor einer Wand mit rund 400 Flaschen.
+
 **Hofläden.** Rund ein Dutzend Gehöfte halten Vieh, viele verkaufen ab Hof. Im **Hofladen Hamilton** verkauft Morag Hamilton (63) Lammfleisch, Wolle, Strickzeug und Eier in einer Scheune mit einer Kasse des Vertrauens; im **Hofladen Wiegand** macht Lorenz Wiegand (34) Käse in der alten Milchkammer, darunter einen Bergkäse, der zwei Winter reift. Die Höfe selbst stehen im Themenband Land-, Alm- und Forstwirtschaft.
 
 **Auf der Burg und an der Arena.** Die Burgherren verpachten die **Burgschenke** von Sandrine Collet (44) mit rund 120 Plätzen; das **Turmcafé** mit Iona Palmer (29) und die **Kochschule** mit Maude Gingras (35) in der alten Burgküche führt die Stiftung der Burgherren. Die Stiftung und ihr Personal stehen im Bauwerksbuch Burg. Vor der Arena verkauft Finn Holmes (24) am **Vereinsstand** Trikots, Schals und Karten.
@@ -171,6 +173,8 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 **Gegenüber dem Krankenhaus.** Die Läden leben von Besuchern, Pflegekräften und Studierenden: die **Apotheke am Park** von Hannah Sutherland und Kiana Saleh mit Notdienst im Wechsel, **Blumen Pendleton** (Kira Pendleton, 29) mit den Sträußen für die Besucher und den Adventskränzen für die Stationen, und das **Café am Park** (Harriet Moorhouse, 34), das um sechs öffnet, weil dann der Nachtdienst endet.
 
 **Am Friedhof.** Die **Friedhofsgärtnerei Radcliffe** (Neil Radcliffe, 51) legt im Advent auf jedes Grab, das sie pflegt, ein Tannengesteck; der **Steinmetz Haworth** (Toby Haworth, 33) haut Grabsteine aus dem Kalkstein des Tals und bessert die Fenstergewände der Cottages aus. In manchen Cottages arbeiten Ärzte mit eigener Praxis, Übersetzer und Lektorinnen der Hochschule; einige vermieten Ferienzimmer.
+
+**Am Abend.** Die Studierenden gehen in **Die Buchecke** an der Islastraße (Clodagh Ferguson, 44), die Pflegekräfte nach dem Spätdienst in die Kneipe **Am Mönchsufer** (Yvon Lapointe, 68); am Park liegt die Weinbar **Am Kurpark** (Rodrigue Gingras, 47), im Kurhotel **Isabeaus Bar**.
 
 **Wann offen, wann voll.** Der Tag läuft nach den Schichten des Krankenhauses, um sechs, um vierzehn und um zweiundzwanzig Uhr; dann ist die Linie 3 voll und im Café am Park kein Platz frei. Die Stadtverwaltung bringt um halb acht die Ategnatastraße in Gang. Die Kurgäste kommen heute vor allem im Advent, im Sommer zum Pferdeomnibus und zur Kurkapelle.
 

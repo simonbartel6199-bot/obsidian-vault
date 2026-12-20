@@ -44,6 +44,8 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt.
 
+**Mirren Duncan (29), Wirtin von Zum Kuppelblick** — Dachdeckerin; hat die Terrasse auf Hauptplatz 6 mit ihrem Vater gebaut und kehrt im Advent morgens selbst den Schnee.
+
 *Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Café im Ratskeller, Schmuck- und Modeläden in den Bürgerhäusern.*
 
 **Elain Morris (70), Antiquarin und Altstadtführerin** — führt im Rat die Fraktion der Altstadtfreunde. Kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer.
@@ -83,6 +85,8 @@ Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright st
 **Sylvie Gagnon (67), Führerin im Museum im Roten Turm** — ehrenamtlich, pensionierte Lehrerin. Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt.
 
 **Léa Fortin (23), Boutique Maëlle** — hat bei Maëlle Thibodeau (Vollprofil) Kauffrau im Einzelhandel gelernt und ist seit Sommer 2026 fest angestellt. Wohnt in einer kleinen Wohnung unter dem Dach an der Salzstraße und führt an den Rennwochenenden den Laden allein. Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Léa Fortin|Kurzprofile Freundeskreis Justine und Maëlle]].
+
+**Innes Lindsay (34), Wirt der Säumerstube** — gelernter Holzbildhauer; hat die Salzregale für seine Whiskybar aus einem abgerissenen Speicher geholt und aufgearbeitet.
 
 *Kleine Geschäfte ohne eigene Personen: Optiker, Haushaltswaren, Kleidung und Schuhe an der Untertorstraße, eine Pension in einem Steinhaus an der Salzstraße.*
 
@@ -240,7 +244,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) achtzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast und der Angestellten der Boutique Maëlle vierzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 77, davon 43 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) achtzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde und der Wirtin vom Kuppelblick fünfzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Maëlle und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 79, davon 44 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -475,6 +479,8 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 **Ciarán Doucet (30), Sportreporter am Spielfeldrand** — stand selbst lange im Tor einer Kreisligamannschaft und kennt die Rückennummern aller Mannschaften im Tal.
 
+**Declan Moran (52), Wirt im Haken** — früher Gleisbauer bei der Bahn; spielt besser Billard als jeder Gast und füllt die Jukebox nur mit Platten, die er selbst besitzt.
+
 *Kleine Geschäfte ohne eigene Personen: Lagerhäuser, weitere Speditionen und kleine Betriebe ohne Laden.*
 
 #### Leise Verbindungen
@@ -485,7 +491,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Zehn Benannte im Gewerbe an der Bahn, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, je elf an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 87, darunter 11 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 45 Frauen und 42 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Elf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, je elf an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 an der Lagerhausstraße: 88, darunter 12 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 45 Frauen und 43 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek
@@ -892,6 +898,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Wren Halliwell (21), Studentin der Kirchenmusik** — übt nachts an der Orgel im Musiksaal und sonntags auf dem Lettner, wenn der Organist sie lässt. Spielt am Ende der Komplet manchmal einen Takt aus einem Weihnachtslied, und die Mönche tun so, als hätten sie es nicht gehört.
 
+**Clodagh Ferguson (44), Wirtin der Buchecke** — hat an der Isla zwanzig Semester studiert, dann die Kneipe übernommen und kennt seitdem jede Prüfungsangst der Stadt.
+
 *Kleine Geschäfte ohne eigene Personen: das Klostercafé am Torhaus und das Gästehaus.*
 
 #### Leise Verbindungen
@@ -925,6 +933,8 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 **Simon Bartel (27), Notfallsanitäter** — Vollprofil.
 
 **Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn** — die Tochter von Megan Bramwell, geht in die Klasse von Bethany Crowther und darf im Advent beim Singen auf den Stationen die Kerze tragen. Zählt jeden Hubschrauber, der landet, und hat eine Liste an der Kühlschranktür.
+
+**Yvon Lapointe (68), Wirt am Mönchsufer** — dreißig Jahre Krankenpfleger im Krankenhaus gegenüber; zapft den Pflegekräften nach dem Spätdienst das erste Bier ohne Frage.
 
 *Kleine Geschäfte ohne eigene Personen: keine; das Krankenhaus mit seiner Cafeteria und das Pflegeheim.*
 
@@ -998,6 +1008,8 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 **Noel Winterbottom (30), Portier im Kurhotel** — steht unter der Marquise, trägt Koffer und weiß, welcher Gast mit dem Pferdeomnibus kommt und welcher mit dem Taxi. Pfeift Roy Crabtree, wenn der Omnibus um die Ecke biegt, damit die Gäste rechtzeitig unten sind.
 
+**Rodrigue Gingras (47), Wirt der Weinbar Am Kurpark** — kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; schenkt im Winter Eiswein aus Québec aus.
+
 *Kleine Geschäfte ohne eigene Personen: Café im Kurhaus, Laden in der Trinkhalle, Ferienzimmer in den Cottages am Fionnánring.*
 
 #### Leise Verbindungen
@@ -1042,7 +1054,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Elf Benannte an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf: 57, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar zwölf, an der Ategnatastraße mit der Bergretterin elf: 60, darunter 13 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 
@@ -1071,6 +1083,8 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 **Kalle Nyström (19), Lehrling in der Bäckerei** — steht um vier in der Backstube bei Christophe Lacroix und schläft nachmittags, wenn alle anderen arbeiten. Trägt samstags das Freibrot zu den Älteren, die das Holz nicht mehr selbst bringen können.
 
 **Fia Lacroix (8), Schülerin an der Grundschule Unterstadt** — Tochter von Christophe Lacroix; zeigt jedem Besuch zuerst Ultans Keller und dann den Brunnen auf dem Dónalsplatz, in den man nichts werfen darf, außer im Advent.
+
+**Fionnuala MacIntyre (61), Wirtin des Uisge** — früher Chemielehrerin am Gymnasium; erklärt jeden Whisky wie ein Experiment, und wer zu schnell trinkt, bekommt ein Glas Wasser hingestellt.
 
 *Kleine Geschäfte ohne eigene Personen: die Post im Dorfladen.*
 
@@ -1254,7 +1268,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 66 Benannte: je zehn in vier Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, darunter 10 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 67 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, darunter 11 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

@@ -391,6 +391,7 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 - **Bäckerei im Speicher** im Erdgeschoss des alten Kornspeichers; **Christophe Lacroix**, 47, backt im Holzofen an der Stelle, an der Gráinne 1689 Brot für ihre Gasse buk, und hält ihren Brauch: Wer einmal in der Woche Holz bringt, bekommt am Samstag ein Brot umsonst. Ab 6 Uhr, sonntags bis 10 Uhr.
 - **Dorfladen am Dónalsplatz**; **Margarete Hartwig**, 62, führt den Laden mit dem Nötigsten, Post und Zeitung, kennt jede Familie der Unterstadt und weiß vor dem Pfarrer, wer heiratet. Werktags ab 7 Uhr, samstags vormittags.
 - **Wirtshaus am Dónalsplatz**; **Fergal Daly**, 48, zapft das Bier der Klosterbrauerei und im Winter den Quellbock, kocht Lammeintopf von den Weiden des Viertels und hat an der Wand die Namen aller Wirte seit 1790. Ab 11 Uhr, montags Ruhetag.
+- **Uisge** in der Bláthnaidgasse, eine Whiskybar in einem Haus von 1667: niedrige Decke, Torffeuer im Kamin, eine Wand mit rund 400 Flaschen, auf einer Tafel die Fässer, die die Wirtin selbst gekauft hat. **Fionnuala MacIntyre**, 61, früher Chemielehrerin am Gymnasium, erklärt jeden Whisky wie ein Experiment; wer zu schnell trinkt, bekommt ein Glas Wasser hingestellt. Ab 18 Uhr, montags und dienstags zu.
 - **Schmiede am Ambigatosring**; **Leif Ketelsen**, 58, beschlägt die Pferde der Gehöfte und des Pferdeomnibus, schmiedet Tore, Gitter und die Laternen für den Burgweg; die Leute sagen, seine Werkstatt stehe, wo Ambigatos schmiedete.
 
 ### An den Gehöften
@@ -425,6 +426,7 @@ Was mehr als ein bis zwei Fahrzeuge braucht, holt die Hauptwache dazu. Der **Ret
 | Talstation der Seilbahn (ST-46) | Ategnatastraße 37 |
 | Dorfladen am Dónalsplatz | Dónalsplatz 2 |
 | Wirtshaus am Dónalsplatz | Dónalsplatz 3 |
+| Uisge | Bláthnaidgasse 5 |
 | Bäckerei im Speicher, am Speicherplatz | Speicherplatz 1 |
 | Schmiede am Ambigatosring | Ambigatosring 84 |
 | Hofladen Hamilton | Ambigatosring 40 |
@@ -502,6 +504,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Bäckerei im Speicher** | alle, die früh aufstehen; samstags die, die Holz gebracht haben | ab sechs, samstags am vollsten |
 | **Dorfladen am Dónalsplatz** | Ältere, Mütter mit Kindern, wer Post holt | vormittags |
 | **Wirtshaus am Dónalsplatz** | die alten Familien, Handwerker, Bauern, nach dem Spiel die Fans | abends, sonntags nach der Messe |
+| **Uisge** in der Bláthnaidgasse | die alten Familien der Unterstadt, Whiskykenner, wer am Feuer sitzen will | abends, am Wochenende lang |
 | **Dónalsplatz** | Nachbarn auf den Bänken vor der Kirche, Kinder am Brunnen aus grauem Kalkstein | nachmittags und an Sommerabenden |
 | **Burgschenke und Turmcafé** | Gäste der Burg, Hochzeitsgesellschaften, sonntags die Unterstadt | nachmittags und am Wochenende |
 | **Burgweg** | Spaziergänger, Läufer, Kinder auf dem Weg zur Burg, Paare in den Kehren | abends, wenn die Laternen brennen |

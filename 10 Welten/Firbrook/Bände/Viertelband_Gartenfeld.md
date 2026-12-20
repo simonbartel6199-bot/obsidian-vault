@@ -365,6 +365,8 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
   - **Pension Am Ring**, Greenwoodstraße, 10 Zimmer
   - **Pension Zum Kandelaber**, Lemairestraße, 10 Zimmer
 
+- **Die Laterne** im Grand Hôtel: Abends wird die Aussichtsstube in der Laterne des Eckturms zur Cocktailbar für rund 20 Gäste, rund 31 m über dem Platz, ringsum Fenster über Gleise, Bahnhof und Stadt; man reserviert.
+
 ### Am Kanal
 
 - **Café an der Gracht** am Gervaiskai, mit Tischen unter den Bäumen am Wasser; **Ainsley Rees**, 31, backt Kuchen und stellt im Sommer Liegestühle auf den Kai. Ab 9 Uhr, sonntags voll.
@@ -384,6 +386,8 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Spedition Lavoie** am Güterbahnhof; **Hélène Lavoie**, 43, lädt die Waggons auf Lastwagen und Elektrotransporter für die Gassen um.
 - **Christbaumschmuck-Manufaktur Halvorsen** mit Werkstatt und Lager; **Imogen Halvorsen**, 55, in dritter Generation; gläserne Figuren von Hand, rund 60 Beschäftigte, im Herbst in zwei Schichten.
 - Lagerhäuser, Speditionen und kleine Betriebe ohne Laden.
+
+- **Der Haken** in der Lagerhausstraße, die Rockkneipe fünf Minuten vom Lager 9: Jukebox, Billard, vor dem Konzert voll und danach noch voller. **Declan Moran**, 52, früher Gleisbauer bei der Bahn, spielt besser Billard als jeder Gast und füllt die Jukebox nur mit Platten, die er selbst besitzt. Ab 17 Uhr, freitags und samstags bis 3 Uhr.
 
 ### Adressen
 
@@ -424,6 +428,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Lager 9 | Idriskai 9 |
 | Kneipe Zum Kran | Idriskai 68 |
 | Radwerkstatt Jenkins | Lagerhausstraße 4 |
+| Der Haken | Lagerhausstraße 7 |
 | Zimmerei Moreau | Am Güterbahnhof 22 |
 | Spedition Lavoie | Am Güterbahnhof 8 |
 | Christbaumschmuck-Manufaktur Halvorsen | Lagerhausstraße 10 |
@@ -502,6 +507,8 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **The Crooked Lantern** am Bahnhofsplatz | Fans und Mitglieder von Firbrook Athletic, Bahnarbeiter, Reisende | vor und nach jedem Spiel, sonst ab dem Abend |
 | **Kneipe Zum Kran** am Idriskai | Stammgäste vom Kanal, Leute vom Güterbahnhof und aus dem Gewerbe | ab fünf Uhr abends, am Wochenende lang |
 | **Lager 9** am Idriskai | die Szene aus dem ganzen Tal, Bands aus dem Proberaum | freitags und samstags ab acht, zur Lauten Nacht bis in den Morgen |
+| **Der Haken** in der Lagerhausstraße | die Szene vor und nach dem Lager 9, Billardspieler | ab fünf, freitags und samstags bis drei |
+| **Die Laterne** im Grand Hôtel | Gäste, Paare, wer reserviert hat | abends, über den Dächern |
 | **Bäckerei Fontaine** am Proinsiasplatz | das Wohngebiet; die Schlange nach dem Gottesdienst ist ein Treffpunkt für sich | früh am Morgen und sonntags mittags |
 | **Proinsiasplatz** vor der Gärtnerkirche | die alten Gärtnerfamilien, Kirchgänger | nach dem Gottesdienst und an warmen Abenden |
 | **Hofladen der Gärtnerei MacLean** | das Wohngebiet beim Einkauf | samstags vormittags |

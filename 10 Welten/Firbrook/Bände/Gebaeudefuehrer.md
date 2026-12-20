@@ -1550,7 +1550,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 | Zimmer zum Platz | 1.–4. Obergeschoss, Süden | je **4,5 × 4,8 m** | **3,5 m** | Blick auf Kuppel und Bahnhofsuhr, Balkon im 2. Obergeschoss, Möbel aus Nussbaum, Bad mit Wanne |
 | Zimmer zum Hof und in den Flügeln | 1.–4. Obergeschoss | je **4,5 × 4,8 m** | **3,5 m** | ruhiger, mit Blick in den Garten oder über die Dächer zu den Bergen |
 | Turmsuiten | 1.–4. Obergeschoss, Eckturm | je Ø **7,8 m** | **3,5 m** | rund, Fenster nach drei Seiten; die oberste mit dem Umgang |
-| Aussichtsstube | Laterne des Eckturms | Ø **6 m** | — | für die Gäste offen, Blick über Bahnhof, Gleise und Stadt |
+| Aussichtsstube | Laterne des Eckturms | Ø **6 m** | — | tagsüber für die Gäste offen, abends die Cocktailbar **Die Laterne** für rund **20** Gäste; Blick über Bahnhof, Gleise und Stadt |
 | Küche | Erdgeschoss, Ostflügel, neben dem Speisesaal | **13 × 18 m** | **5 m** | weiß gekachelt, Herde aus Gusseisen, Anrichte zum Speisesaal |
 | Dienst | Erdgeschoss, Westflügel nach Norden | **13 × 15 m** | **5 m** | Gepäck, Wäsche, Räume für das Personal, Zufahrt vom Hof |
 | Dachgeschoss | über dem 4. Obergeschoss | | bis **ca. 6 m** | Wäschekammern und Lager |
@@ -2852,7 +2852,7 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 | Salon | Erdgeschoss, Osten, zum Park | **20 × 16 m** | **5 m** | Wände mit Damast in Grün und Gold, Stuckdecke mit Medaillons, Kamin aus rotem Marmor mit Spiegel, Konzertflügel, Sessel und Sofas in Samt, **zwei** Kronleuchter |
 | Ballsaal | Erdgeschoss, Ostende | **18 × 16 m** | **5 m** | Spiegel auf allen Wänden zwischen Pilastern mit goldenen Kapitellen, Parkett in Rauten, **drei** Kronleuchter, kleine Empore für die Musik |
 | Lesezimmer | Erdgeschoss, Westturm | **8,2 × 8,2 m** | **5 m** | Bücherschränke aus Eiche bis unter die Decke, Kamin, Globus, Ledersessel, Kassettendecke |
-| Bar | Erdgeschoss, Ostturm | **8,2 × 8,2 m** | **5 m** | Theke und Rückwand aus Mahagoni mit Spiegeln und Messing, Lederbänke, Bilder der Bergrennen und der ersten Rennen der Strecke, ein Pokal aus Silber von Isabeau Fitz-Néel |
+| Isabeaus Bar | Erdgeschoss, Ostturm | **8,2 × 8,2 m** | **5 m** | Theke und Rückwand aus Mahagoni mit Spiegeln und Messing, Lederbänke, Bilder der Bergrennen und der ersten Rennen der Strecke, ein Pokal aus Silber von Isabeau Fitz-Néel |
 | Wintergarten | am Westende | **16 × 12 m** | bis **ca. 12 m** | Tonne aus Eisen und Glas, Boden aus Majolikafliesen, in der Mitte ein Brunnen aus Majolika, Palmen und Farne, Korbmöbel, Lampen aus Messing |
 | Flure | 1.–4. Obergeschoss | **2,4 m** breit | **3,6 m** | roter Läufer auf Parkett, Wandleuchten aus Messing, Türen aus Eiche mit Zimmernummern aus Messing, an den Enden Sitzecken an den Fenstern |
 | Zimmer zum Park | 1.–3. Obergeschoss, Süden | je **4,2 × 6,8 m** | **3,6 m** | Balkon, Bad aus Marmor mit Wanne und Armaturen aus Messing, Stuckdecke, Möbel aus Kirschholz, Seidentapete |

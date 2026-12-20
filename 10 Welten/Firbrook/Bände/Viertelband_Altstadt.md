@@ -309,6 +309,8 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 - **Hotel am Markt** in Ealasaids Haus (ST-02); unten Restaurant und Café mit Tischen unter den Utluchten, im Advent bis spät voll.
 - **Buchhandlung Davies**, in einem Bürgerhaus am Westbogen hinter Bogenöffnungen in Steingewänden, seit 1871; Inhaberin **Bronwyn Davies**, 54, führt sie in vierter Generation. Bücher über das Tal und die Pässe neben allem anderen; samstags bis 18 Uhr, sonntags zu.
+- **Zum Kuppelblick**, die Dachbar auf dem Haus Hauptplatz 6, mit Terrasse und Blick auf die Kuppel der Kathedrale; Cocktails, im Advent beheizt, mit Decken und Blick auf den Markt. **Mirren Duncan**, 29, Dachdeckerin, hat die Terrasse mit ihrem Vater gebaut und kehrt im Advent morgens selbst den Schnee. Ab 17 Uhr.
+- **Weinstube im Ratskeller**: Tagsüber ist unter den Gewölben des Rathauses das Café, abends Wein an langen Tischen. Ab 18 Uhr, montags zu.
 - **Wochenmarkt** mittwochs und samstags: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, mittags vorbei.
 
 ### Untertorstraße
@@ -323,6 +325,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 - **Postamt** am Platz (ST-16).
 - **Metzgerei Grant**, seit drei Generationen; **Finlay Grant**, 40, verkauft Weidefleisch der Einzelhöfe und Wurst aus eigener Räucherkammer im Hof. Mittwochnachmittag zu.
 - **Gasthaus an der Salzbrücke**, das älteste Wirtshaus der Neustadt, in einem Steinhaus mit Close; Wirtin **Róisín Doyle**, 38. Deftige Küche, Käse aus den Almen, Bier am Tresen; Ruhetag montags, sonst bis Mitternacht.
+- **Säumerstube** an der Salzstraße, eine Whiskybar mit Holz und Leder, die Flaschen auf alten Salzregalen; man trinkt aus kleinen Gläsern, still und lange. **Innes Lindsay**, 34, gelernter Holzbildhauer, hat die Regale aus einem abgerissenen Speicher geholt und aufgearbeitet. Ab 18 Uhr, sonntags zu.
 - Beim Roten Turm Läden für Wanderer und Bergsteiger.
 
 ### Diviciacosstraße
@@ -394,6 +397,9 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Schuhmacherei MacPhee | Untertorstraße 29 |
 | Töpferei Laflamme | Isobelgasse 21 |
 | Kneipe Zum Säumer | Litumaraplatz 2 |
+| Säumerstube | Salzstraße 13 |
+| Zum Kuppelblick | Hauptplatz 6 |
+| Weinstube im Ratskeller | Hauptplatz 2 |
 | Café Justine | Litumaraplatz 4 |
 | Café La Brioche | Zunftgasse 14 |
 | Café am Steg | Speicherufer 201 |
@@ -471,6 +477,9 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Am Untertor** | wer aus der Unterstadt kommt, Schüler auf dem Weg durch das Tor | morgens und am Nachmittag |
 | **Gasthaus an der Salzbrücke** | Handwerker, Säumerfamilien, Alteingesessene | mittags zum Essen, abends am Tresen |
 | **Kneipe Zum Säumer** am Litumaraplatz | die Stammgäste aus den Gassen | ab sechs Uhr abends |
+| **Säumerstube** an der Salzstraße | wer still trinken will, Whiskykenner aus dem ganzen Tal | ab sechs Uhr abends |
+| **Zum Kuppelblick** auf dem Dach am Hauptplatz | Paare, Gäste, wer etwas zu feiern hat | ab fünf, im Advent mit Decken über dem Markt |
+| **Weinstube im Ratskeller** | Ratsleute nach der Sitzung, Leute aus den Gassen | abends unter den Gewölben |
 | **Café am Steg** | Mütter mit Kinderwagen am Vormittag, Gäste am Nachmittag | sonntags voll |
 | **Bäckerei Hinrichs** | wer früh unterwegs ist; die Schlange ist ein Treffpunkt für sich | nach der Frühschicht |
 | **Bänke auf den kleinen Plätzen und in den Gärten** | die Alten der Gassen | an warmen Nachmittagen |
