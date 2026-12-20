@@ -133,7 +133,7 @@ Moore gibt es im Tal nicht; nasse Stellen liegen als Feuchtwiesen an den Weihern
 
 **Stadt, Dorf und Rennstrecke.** Gärten, Parks, Kleingärten und Streuobstwiesen machen die Stadt grün. Amsel, Rotkehlchen, Buchfink, Kohl- und Blaumeise, Haussperling, Star, Elster und Hudsonelster, Hausrotschwanz, Wanderdrossel, Junko und Dachsammer leben in den Gärten; Mauersegler, Rauch- und Mehlschwalben brüten an den Häusern, Braunes Langohr und Kleine Braune Fledermaus in Dachböden und Kirchtürmen. In den Parks springen Eichhörnchen, nachts geht der Fuchs durch die Gassen; in den Gärten blühen im Winter Christrosen. Auf den Wiesen der Rennstrecke leben Ziesel.
 
-**Bekannte Tiere der Stadt** *(Entwurf)*. Ein paar Tiere kennt in ihrem Viertel jeder, ohne dass sie einen Namen tragen:
+**Bekannte Tiere der Stadt.** Ein paar Tiere kennt in ihrem Viertel jeder, ohne dass sie einen Namen tragen:
 - die **Enten am Kanal**, die [[Doris Sherwood]] jeden Morgen füttert, obwohl das Café am Steg sie bittet, es zu lassen;
 - die **Enten auf der Gracht**, die [[Ainsley Rees]] jeden Frühling zählt; die Stammgäste wetten, welche zuerst Junge hat;
 - der **rote Kater** von [[Petersson Findus]], der ihm überallhin folgt;
