@@ -1056,7 +1056,7 @@ Die Rüstung des Fürsten, der 1253 den Hang der Totenmatten hinabritt. Sie ist 
 - **Kettenhemd:** dunkel, aus geschwärzten Eisenringen, knielang, mit geschlitztem Saum zum Reiten und Kettenhaube. Gewicht etwa 12 kg. Die Ringe sind an der rechten Schulter und an der Hüfte mehrfach geflickt, mit helleren Ringen, die man nie nachgedunkelt hat.
 - **Waffenrock:** ungefärbtes graues Leinen, ohne Wappen. Auf der Brust ein verwaschenes Leinenkreuz, wie es die Heimkehrer aus der Fremde trugen. Am Saum von Schlamm und Reif steif und fleckig, nie gereinigt.
 - **Helm:** schlichter Eisenhelm mit Nasenbügel, ohne Zier, ohne Bemalung. Eine alte Beule über der linken Schläfe.
-- **Schild:** unbemalt, aus Lindenholz mit Leder bezogen und Eisenrand. Das Wappen des Hauses Eporedorix gab es erst von 1253 an, also noch nicht an diesem Tag. Deshalb steht neben dem Schild eine Tafel mit der Wappenbeschreibung des Hauses.
+- **Schild:** aus Lindenholz mit Leder bezogen und Eisenrand, rot bemalt mit dem silbernen Pferdekopf, die Farbe abgeschlagen und verblasst. Es ist das Zeichen, unter dem er 1253 ritt; die drei goldenen Sterne kamen erst dazu, als er Fürst wurde. Neben dem Schild steht eine Tafel mit der Wappenbeschreibung des Hauses.
 - **Waffen:** einhändiges Schwert mit schlichtem Knauf, Reitersporen aus Eisen.
 - **Zaumzeug:** nur der Sattelgurt ist erhalten, aus altem, dunkel gefettetem Leder.
 
@@ -2303,7 +2303,7 @@ Der Burgweg (**ca. 8 %**) und die Rampen (**ca. 1 %**) sind befahrbar. Ohne Stuf
 | 7 Strafe und Gericht | **Richtschwert und Gerichtsbuch** | mit dem Eintrag über Turold aus dem Haus des Néel, 1388 auf der Burg enthauptet |
 | 8 Harnischkammer | **schwarzer Schild mit roten Streifen** | der Schild des Drogo le Noir, den Komtur Herluin 1261 nach dem Fall des Schwarzen Turms auf die Burg brachte |
 | 8 Rittersaal | **Banner des Eporedorix** | zerschlissen, rot mit dem Pferdekopf; unter ihm ritt er 1253 auf den Totenmatten den Hang hinab |
-| 8 Harnischkammer | **Rüstung des Eporedorix** | dunkles Kettenhemd, grauer Waffenrock, unbemalter Schild; das Banner hängt im Rittersaal |
+| 8 Harnischkammer | **Rüstung des Eporedorix** | dunkles Kettenhemd, grauer Waffenrock, roter Schild mit dem Pferdekopf; das Banner hängt im Rittersaal |
 | 8 Harnischkammer | **Rüstung des Fouque** | weißer Waffenrock mit rotem Kreuz, roter Mantel; im Kettenhemd der Riss der Lanze des Brigomaros |
 | 8 Harnischkammer | **Rüstung des Osbern mit Schwert** | schwarzer Harnisch mit dem Zinnenturm des Hauses und gehörntem Schlachthelm; das Schwert übergab er 1253 dem Eporedorix |
 | 8 Rittersaal | **Wappenstein aus *Caisteal Nèill*** | aus der verfallenen Burg des Hauses Néel bei Neelville; daneben die Urkunde über das Sühnegeld von 1253 |
