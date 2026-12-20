@@ -552,7 +552,7 @@ Die Monate in Kalenderfolge. Was an Ostern, Pfingsten oder am Advent hängt, ste
 
 **Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen** · Rosalie-Bouchard-Arena · Firbrook HK · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
-**Freitag vor dem 4. Advent — Finale des Pokalabends** · Studio von Kanal 9, Lagerhausstraße 16 · Kanal 9 · *beweglich*
+**Freitag vor dem 4. Advent — Finale des Pokalabends** · Studio von Kanal 9, Am Güterbahnhof 6 · Kanal 9 · *beweglich*
 
 **Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht** · Stadion · Firbrook Athletic 1900 · *lose* (Band [[Spielplaene|Spielpläne]]) · für alle mit Karte
 
