@@ -98,18 +98,22 @@
 ## 9 · Kapitelüberschrift
 
 > ## Dienstag, 15. Dezember 2026 · 6:00 Uhr
-> *Weihnachtsmarkt · abends Übungsabend der Wehr · Freitag Finale des Pokalabends*
+>
+> *Hauptwache · 6:00 Uhr*
+> *Öffentlich: 18 Uhr Adventsfenster: Neustadt, Rathaus · Simon: 8 Uhr Sprechstunde · Freya: abends Übungsabend der Wehr*
 
 | Teil | Regel |
 |---|---|
 | Wochentag | gegen den Kalender geprüft, nie geschätzt (Szenenpaket) |
 | Datum | Tag, Monat, Jahr ausgeschrieben |
 | Uhrzeit | Beginn der Szene |
-| Zeile darunter | aktuelles Ereignis · nächstes persönliches Ereignis · nächstes allgemeines Ereignis |
 | POV | nur bei POV-Szenen: `POV: Vorname` |
 
-- Nächstes persönliches Ereignis: der Figuren, die vorkommen, aus den [[Persoenliche_Terminkalender|Persönlichen Terminkalendern]].
-- Nächstes allgemeines Ereignis steht immer da (Fest, Markt, Spiel, Konzert): wohin man spontan gehen könnte; aus dem [[Terminkalender]].
+- Unter der Kapitelüberschrift folgt sofort der erste Abschnitt mit Strangüberschrift und Ereigniszeile (12). Die Kapitelüberschrift selbst hat keine Zeile darunter.
+- **Ereigniszeile, in jedem Abschnitt** direkt unter der Strangüberschrift: `*Öffentlich: … · Vorname: … · Vorname: …*`
+  - Öffentlich: der nächste öffentliche Termin ab der Uhrzeit des Abschnitts (Fest, Markt, Adventsfenster, Spiel, Konzert), aus dem [[Terminkalender]]; nicht, was jeden Tag gleich stattfindet (Glockenspiel, laufende Märkte).
+  - Je Figur, die im Abschnitt vorkommt: ihr nächster Termin oder ihr nächstes Ereignis ab der Uhrzeit des Abschnitts, aus den [[Persoenliche_Terminkalender|Persönlichen Terminkalendern]] (Rennen aus dem Rennkalender). Hat eine Figur keinen, fällt sie weg.
+  - Das Szenenpaket liefert die Zeile fertig („Ereigniszeile für diesen Abschnitt“); `kapitel_pruefen.py` gleicht sie mit dem Kalender ab.
 - Nach Mitternacht gilt das Kalenderdatum: Kapitel nach Mitternacht trägt den neuen Tag. Strang über Mitternacht oder später danach beginnend → Datum in der Strangüberschrift: *Ort · Mittwoch, 16. Dezember 2026 · 0:30 Uhr*. Das Datum sagt nicht, ob der Tag einer Figur zu Ende ist (11).
 
 ## 10 · Einführung und Startpunkt
@@ -141,7 +145,8 @@
 | Element | Regel |
 |---|---|
 | Kapitelüberschrift | einmal, mit der Uhrzeit des ersten Strangs (9) |
-| Strangüberschrift | vor jedem weiteren Strang, kursiv: *Ort · Uhrzeit* |
+| Strangüberschrift | vor jedem Strang, auch dem ersten, kursiv: *Ort · Uhrzeit* |
+| Ereigniszeile | direkt unter jeder Strangüberschrift, kursiv: *Öffentlich: … · Vorname: …* (9) |
 | Trenner | Leerzeile, `---`, Leerzeile |
 | Uhrzeit-Vermerk | am Ende jedes Strangs, kursiv: *7:12 Uhr.* |
 
@@ -239,8 +244,10 @@
 
 ## 17 · Selbstcheck
 
+**Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand im Vault, nicht, was gelesen wurde, um den Abschnitt zu schreiben, keine Ankündigungen, keine Zusammenfassungen. Außerhalb des Texts erscheint nur, was die Erzählgrundlagen in diesem Moment verlangen (Rückfrage nach 11, Rückspeisungen zur Bestätigung nach 16), und ein Fehler, der auffällt. Eintragen in Vault, Chronik und Protokolle geschieht still.
+
 - Nach jedem Kapitel, bevor es gezeigt wird: `python3 Werkzeuge/kapitel_pruefen.py <Kapitelnotiz>` (mechanisch), dann die Prüfliste (18) und die [[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Prüfliste der Dialogregeln]].
-- Fehler gefunden → benennen, Kapitel neu schreiben, die neue Fassung zeigen.
+- Fehler gefunden → kurz benennen, Kapitel neu schreiben, die neue Fassung zeigen.
 - Nichts gefunden → dazu nichts im Chat.
 
 ## 18 · Prüfliste
@@ -257,11 +264,12 @@
 ### Überschrift und Zeit
 
 - [ ] Wochentag und Datum gegen den Kalender? (9)
-- [ ] Uhrzeit = Beginn; darunter aktuelles, nächstes persönliches, nächstes allgemeines Ereignis? (9)
+- [ ] Uhrzeit = Beginn des ersten Abschnitts? (9)
+- [ ] Jeder Abschnitt mit Strangüberschrift und Ereigniszeile: nächster öffentlicher Termin und je vorkommende Figur ihr nächster Termin? (9, 12)
 - [ ] POV-Zusatz nur bei POV-Szenen? (8, 9)
 - [ ] Termine gegen [[Terminkalender]] und [[Persoenliche_Terminkalender|Persönliche Terminkalender]]? (15)
 - [ ] Licht passt zum Sonnenstand, Wetter zur Wetterchronik? (15)
-- [ ] Strangüberschrift *Ort · Uhrzeit*, Trenner, Uhrzeit-Vermerk am Ende jedes Strangs? (12)
+- [ ] Strangüberschrift *Ort · Uhrzeit* auch vor dem ersten Strang, Trenner, Uhrzeit-Vermerk am Ende jedes Strangs? (12)
 - [ ] Anschluss oder Sprung nach der Vorgabe, ohne Nachfrage? (11)
 
 ### Text
@@ -290,3 +298,4 @@
 - [ ] Rückspeisungen gesammelt und vorgelegt, nichts ohne OK eingetragen? (16)
 - [ ] Chronik und [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen, Festlegungen zu Wetter und Sport eingetragen? (16)
 - [ ] Prüfliste der [[Dialogregeln_Firbrook|Dialogregeln]] durchgegangen? (17)
+- [ ] Im Chat nur die Geschichte, außer Rückfrage, Rückspeisung oder gefundenem Fehler? (17)

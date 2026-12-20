@@ -131,23 +131,62 @@ def termine_teil(t, figs):
     out.append("**Laut Kalender gerade (prüfen, ob die Szene dazu passt):** " +
                (" · ".join(f"{x['abschnitt'].split()[0]}: {x['was']} ({x['regel']})" for x in jetzt) or "nichts"))
     out.append("**Persönlich heute:** " + (" · ".join(f"{x['abschnitt'].split()[0]}: {x['was']} ({x['regel']})" for x in pers) or "nichts"))
-    # nächstes persönliches und allgemeines Ereignis (für die Kapitelüberschrift)
-    naechst_p = {}; naechst_a = None
-    for k in range(0, 15):
-        tag = d + dt.timedelta(days=k)
-        for x in termine.am_tag(tag):
-            z = zeit_von(x["regel"])
-            if k == 0 and (not z or z[0] <= hm): continue
-            if x["quelle"] != "Stadt" and x["abschnitt"] in namen and x["abschnitt"] not in naechst_p:
-                if not re.match(r"(Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)\b", x["regel"]) or k > 0:
-                    naechst_p[x["abschnitt"]] = (tag, x)
-            if x["quelle"] == "Stadt" and x["abschnitt"] != "Laufende Termine" and not naechst_a and \
-                    not x["regel"].lower().startswith(("im advent", "advent", "den ganzen", "zum advent", "im winter", "täglich")):
-                naechst_a = (tag, x)
-    for n, (tag, x) in naechst_p.items():
-        out.append(f"**Nächstes persönlich, {n.split()[0]}:** {WT[tag.weekday()][:2]} {tag.strftime('%d.%m.')} – {x['was']} ({x['regel']})")
-    if naechst_a: out.append(f"**Nächstes allgemein:** {WT[naechst_a[0].weekday()][:2]} {naechst_a[0].strftime('%d.%m.')} – {naechst_a[1]['was']} ({naechst_a[1]['regel']})")
+    out.append("**Ereigniszeile für diesen Abschnitt:** " + ereigniszeile(t, figs))
     return out
+
+
+def uhr(m):
+    return f"{m // 60}:{m % 60:02d} Uhr" if m % 60 else f"{m // 60} Uhr"
+
+
+def ereigniszeile(t, figs):
+    """*Öffentlich: nächster öffentlicher Termin · Vorname: nächster Termin · …* – je Abschnitt, ab der Uhrzeit des Abschnitts.
+    Öffentlich zählt nicht, was jeden Tag stattfindet (Glockenspiel, Laufendes); persönlich zählt nur, was eine Uhrzeit hat oder
+    an einem späteren Tag liegt."""
+    d = t.date(); hm = t.hour * 60 + t.minute
+    tage = [termine.am_tag(d + dt.timedelta(days=k)) for k in range(15)]
+    taeglich = set.intersection(*[{x["was"] for x in tg if x["quelle"] == "Stadt"} for tg in tage[:3]])
+    try:
+        import motorsport
+        rennen = sorted(motorsport.sitzungen(), key=lambda x: x["beginn"])
+    except Exception:
+        rennen = []
+    tw = lies(os.path.join(B, "Themenband_Weihnachten_und_Advent.md")).split("**Der lebendige Adventskalender.**")
+    fenster = {}
+    if len(tw) > 1:
+        for z in tw[1].split("\n"):
+            mm = re.match(r"^\| (\d+) \|", z)
+            if mm: fenster[int(mm[1])] = re.sub(r" \(ST-\d+\)", "", SG_zellen(z)[1].strip())
+    namen = {f["name"]: vorname(f) for f in figs}
+    oeff = None; pers = {}
+    for k, tg in enumerate(tage):
+        tag = d + dt.timedelta(days=k)
+        kand = []
+        for x in tg:
+            z = zeit_von(x["regel"]); beg = z[0] if z else None
+            if x["regel"].lower().startswith("rennwochenenden") and rennen:
+                serie = next((n for n in ("Cuprennen", "Tourenwagen", "Formelserie") if n.lower()[:6] in x["regel"].lower()), None)
+                nx = next((q for q in rennen if (not serie or q["serie"] == serie) and q["beginn"] > t), None)
+                if not nx or nx["beginn"].date() != tag: continue
+                beg = nx["beginn"].hour * 60 + nx["beginn"].minute; x = dict(x, was=f"{nx['name']} ({nx['serie']})")
+            if k == 0:
+                if beg is not None and beg <= hm: continue
+                if beg is None and not (x["quelle"] == "Stadt" and (hm < 12 * 60 or "abend" in x["regel"].lower())): continue
+            kand.append((beg if beg is not None else 24 * 60, x))
+        for m, x in sorted(kand, key=lambda e: e[0]):
+            vor = "" if k == 0 else WT[tag.weekday()] + " "
+            was = x["was"].split(":")[0].strip()
+            if was.startswith("Der lebendige Adventskalender") and tag.month == 12 and tag.day in fenster:
+                was = f"Adventsfenster: {fenster[tag.day]}"
+            zeit = uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""
+            text = f"{vor}{zeit}{was}".strip()
+            if x["quelle"] == "Stadt":
+                if oeff is None and x["abschnitt"] != "Laufende Termine" and (x["was"] not in taeglich or was.startswith("Adventsfenster")): oeff = text
+            elif x["abschnitt"] in namen and x["abschnitt"] not in pers:
+                pers[x["abschnitt"]] = text
+        if oeff and len(pers) == len(namen): break
+    teile = [f"Öffentlich: {oeff or '–'}"] + [f"{namen[n]}: {pers[n]}" for n in namen if n in pers]
+    return "*" + " · ".join(teile) + "*"
 
 
 def sport_teil(t):

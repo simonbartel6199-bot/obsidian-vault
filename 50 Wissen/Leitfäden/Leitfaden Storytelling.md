@@ -198,21 +198,27 @@ der einzige Zeitwechsel, den es gibt.
 ## B2 · Die Kapitelüberschrift
 
 > ## Dienstag, 6. Januar 2026 · 6:00 Uhr
-> *Geburtstag · abends Treffen der Wehr · Samstag Neujahrsmarkt*
+>
+> *Gerätehaus · 6:00 Uhr*
+> *Öffentlich: Samstag Neujahrsmarkt · Lina: abends Treffen der Wehr · Pia: 9 Uhr Dienstbeginn*
 
 | Bestandteil | Regel |
 |---|---|
 | **Wochentag** | gegen den Kalender geprüft, nie geschätzt |
 | **Datum** | Tag, Monat, Jahr ausgeschrieben |
 | **Uhrzeit** | wann die Szene **beginnt** |
-| **Zeile darunter** | **aktuelles Ereignis · nächstes persönliches Ereignis · nächstes allgemeines Ereignis** |
 | **POV-Zusatz** | nur bei POV-Szenen: `POV: Name` |
 
-**Das nächste persönliche Ereignis gilt für die vorkommenden Figuren**, nicht für die
-ganze Welt.
+**Jeder Abschnitt hat eine Ereigniszeile**, direkt unter seiner Strangüberschrift, auch
+der erste: `*Öffentlich: … · Name: … · Name: …*`. Die Kapitelüberschrift selbst hat keine
+Zeile darunter.
 
-**Das nächste allgemeine Ereignis steht immer da** — Fest, Markt, Saisonauftakt,
-Konzert. So sieht man jederzeit, wohin jemand spontan gehen könnte.
+**Öffentlich steht immer da:** der nächste öffentliche Termin ab der Uhrzeit des
+Abschnitts — Fest, Markt, Spiel, Konzert —, nicht, was jeden Tag gleich stattfindet. So
+sieht man jederzeit, wohin jemand spontan gehen könnte.
+
+**Danach jede Figur, die im Abschnitt vorkommt,** mit ihrem nächsten Termin oder
+Ereignis, nicht die ganze Welt.
 
 **Nach Mitternacht gilt das Kalenderdatum.** Beginnt ein Kapitel nach Mitternacht, trägt
 seine Überschrift den neuen Tag. Läuft ein Strang über Mitternacht oder beginnt ein
@@ -296,7 +302,8 @@ immer auch ein Strangwechsel und braucht die Entfernung als Realität.
 | Element | Regel |
 |---|---|
 | **Kapitelüberschrift** | einmal am Anfang, mit der Uhrzeit des **ersten** Strangs |
-| **Strangüberschrift** | vor jedem weiteren Strang: `**Ort · Uhrzeit**` |
+| **Strangüberschrift** | vor jedem Strang, auch dem ersten: `**Ort · Uhrzeit**` |
+| **Ereigniszeile** | direkt darunter: nächster öffentlicher Termin · je vorkommende Figur ihr nächster Termin (B2) |
 | **Trenner** | Leerzeile, `---`, Leerzeile |
 | **Uhrzeit-Vermerk** | am Ende **jedes** Strangs, kursiv: `*7:12 Uhr.*` |
 
@@ -452,6 +459,11 @@ ihre Uhrzeit hinschreiben — und sieht dabei, ob sie zum Tagesablauf des Absend
 **Werden keine gefunden, steht das Ergebnis der Prüfung nicht im Chat** — damit der
 Lesefluss nicht gestört wird.
 
+**Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand, nicht,
+was gelesen wurde, um den Abschnitt zu schreiben. Außerhalb des Texts erscheint nur, was
+die Erzählgrundlagen in diesem Moment verlangen — eine Rückfrage, Rückspeisungen zur
+Bestätigung, die Ausgabe am Sitzungsende —, und ein Fehler, der auffällt.
+
 ---
 
 ## C6 · Sitzungsende
@@ -472,7 +484,8 @@ Chat verloren.
 
 **Überschrift und Zeit**
 - [ ] Wochentag, Datum und Uhrzeit geprüft?
-- [ ] Aktuelles, nächstes persönliches und nächstes allgemeines Ereignis genannt?
+- [ ] Jeder Abschnitt mit Ereigniszeile: nächster öffentlicher Termin, je vorkommende Figur ihr nächster Termin?
+- [ ] Im Chat nur die Geschichte, außer Rückfrage, Rückspeisung, Sitzungsende oder gefundenem Fehler?
 - [ ] Bei POV: Zusatz in der Überschrift?
 - [ ] Licht und Tageszeit gegen den Sonnenstand geprüft?
 - [ ] Jede Bewegung mit Verkehrsmittel und Zeit geprüft?
@@ -506,7 +519,7 @@ Chat verloren.
 Der Leitfaden Storytelling regelt, wie aus einem Kanon Geschichte wird — den Grundsatz,
 dass die Welt besser sein darf als die Realität, das Erzählhandwerk mit Grundprinzip,
 Handwerk in Bewegung, Orten, Namen, Fachsprache, Zurückhaltung und Grundton, die
-Kapitel- und Zeitführung mit Standardperspektive, Überschrift mit drei Ereignissen,
+Kapitel- und Zeitführung mit Standardperspektive, Überschrift und Ereigniszeile je Abschnitt,
 Einführung, Startpunkt, Startpaket, Fortsetzung, mehreren Strängen und Einsätzen samt
 Funk, und die Prüfregeln vom vollständigen Lesen über Termine, Licht, Rückspeisung,
 Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende.

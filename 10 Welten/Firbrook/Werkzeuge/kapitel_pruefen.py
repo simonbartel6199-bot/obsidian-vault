@@ -7,7 +7,7 @@ Aufruf im Ordner Werkzeuge:
 Der Text ist der Teil unter „## Text“; ohne diese Überschrift die ganze Datei.
 Befunde: F = Fehler (Regel verletzt), H = Hinweis (ansehen). Was nicht mechanisch prüfbar ist, bleibt der Prüfliste.
 
-Geprüft: Kapitelüberschrift (Wochentag zum Datum, Format, Ereigniszeile mit drei Teilen, POV) · Stränge (Trenner,
+Geprüft: Kapitelüberschrift (Wochentag zum Datum, Format) · je Strang Strangüberschrift und Ereigniszeile *Öffentlich: … · Vorname: …* (gegen den Kalender abgeglichen) · Stränge (Trenner,
 Strangüberschrift *Ort · Uhrzeit*, Uhrzeit-Vermerk am Ende, ≥ 300 Wörter, Vermerk nicht vor dem Beginn) · Licht (Sonne
 oder Tageslicht vor der Dämmerung oder nach ihrem Ende) · Nachrichtenblöcke (Format; gegen das Nachrichtenprotokoll:
 gleiche Uhrzeit und Absender → gleicher Wortlaut) · Präteritum außerhalb wörtlicher Rede (Hinweis) · Nachrichten im
@@ -51,10 +51,7 @@ def main(pfad):
         tag = dt.date(int(k[4]), MON.index(k[3]) + 1, int(k[2]))
         if WT[tag.weekday()] != k[1]: melde("F", nr(ki), f"Wochentag falsch: {tag:%d.%m.%Y} ist ein {WT[tag.weekday()]}, nicht {k[1]}")
         beginn = dt.datetime.combine(tag, dt.time(int(k[5]), int(k[6])))
-    ez = next((i for i in range(ki + 1, len(zeilen)) if zeilen[i].strip()), None)
-    if ez is None or not re.match(r"^\*[^*].*\*\s*$", zeilen[ez].strip()) or zeilen[ez].count(" · ") < 2:
-        melde("F", nr(ez or ki), "Ereigniszeile fehlt oder hat nicht drei Teile (aktuell · nächstes persönlich · nächstes allgemein)")
-    rest_ab = (ez or ki) + 1
+    rest_ab = ki + 1
     if rest_ab < len(zeilen) and re.match(r"^\*?POV: ", zeilen[rest_ab].strip()): rest_ab += 1
     # Stränge
     straenge, akt = [], {"kopf": None, "ab": rest_ab, "zeilen": []}
@@ -68,10 +65,28 @@ def main(pfad):
         inhalt = [(i, z) for i, z in s["zeilen"] if z.strip()]
         if not inhalt: continue
         s_beginn = beginn
-        if n > 1:
-            i0, z0 = inhalt[0]; m2 = STRANG.match(z0.strip())
-            if not m2: melde("F", nr(i0), f"Strang {n}: Strangüberschrift *Ort · Uhrzeit* fehlt")
-            elif tag:
+        i0, z0 = inhalt[0]; m2 = STRANG.match(z0.strip())
+        if not m2: melde("F", nr(i0), f"Strang {n}: Strangüberschrift *Ort · Uhrzeit* fehlt")
+        if len(inhalt) > 1:
+            i1, z1 = inhalt[1]
+            if not re.match(r"^\*Öffentlich: .+\*\s*$", z1.strip()):
+                melde("F", nr(i1), f"Strang {n}: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt")
+            elif m2 and tag:
+                try:
+                    import szene
+                    t2 = dt.datetime.combine(dt.date(int(m2[5]), MON.index(m2[4]) + 1, int(m2[3])) if m2[2] else tag, dt.time(int(m2[6]), int(m2[7])))
+                    soll = szene.ereigniszeile(t2, []).strip("*").split(" · ")[0]
+                    ist = z1.strip().strip("*").split(" · ")[0]
+                    if soll != ist: melde("H", nr(i1), f"Strang {n}: Öffentlich laut Kalender „{soll}“, im Text „{ist}“")
+                    for teil in z1.strip().strip("*").split(" · ")[1:]:
+                        name = teil.split(":")[0].strip()
+                        fig = szene.figuren_lesen(name)
+                        if fig and fig[0]["id"] != "?":
+                            soll_p = szene.ereigniszeile(t2, fig).strip("*").split(" · ")[1:]
+                            if soll_p and soll_p[0] != teil.strip(): melde("H", nr(i1), f"Strang {n}: {name} laut Kalender „{soll_p[0]}“, im Text „{teil.strip()}“")
+                except Exception as e:
+                    melde("H", nr(i1), f"Strang {n}: Ereigniszeile nicht gegen den Kalender geprüft ({e})")
+        if m2 and tag:
                 t2 = dt.date(int(m2[5]), MON.index(m2[4]) + 1, int(m2[3])) if m2[2] else tag
                 if m2[2] and WT[t2.weekday()] != m2[2]: melde("F", nr(i0), f"Strang {n}: Wochentag falsch für {t2:%d.%m.%Y}")
                 s_beginn = dt.datetime.combine(t2, dt.time(int(m2[6]), int(m2[7])))
@@ -85,7 +100,7 @@ def main(pfad):
             if ende < s_beginn: ende += dt.timedelta(days=1)
             if ende - s_beginn > dt.timedelta(hours=12): melde("H", nr(il), f"Strang {n}: Vermerk {v[1]}:{v[2]} liegt über zwölf Stunden nach dem Beginn")
             s["ende"] = ende
-        text = " ".join(z for _, z in inhalt[1 if n > 1 else 0:-1] if not z.startswith(">"))
+        text = " ".join(z for _, z in inhalt[2:-1] if not z.startswith(">"))
         w = len(re.findall(r"[\wÄÖÜäöüß'’-]+", text))
         if w < 300: melde("F", nr(inhalt[0][0]), f"Strang {n}: {w} Wörter, mindestens 300")
         elif w > 600: melde("F", nr(inhalt[0][0]), f"Strang {n}: {w} Wörter, Ziel rund 400 bis 550, höchstens 600 (Regeln 11)")
