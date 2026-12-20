@@ -11,7 +11,7 @@ Schreibt: ../Erzählgrundlagen/Wetterchronik_Firbrook.md (wetter.py), ../Erzähl
 (motorsport.py, sobald das erste Rennwochenende erreicht ist) und ../Erzählgrundlagen/Tagesblatt_Firbrook.md."""
 import os, sys, json, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import sport_gemeinsam as SG, ligen, motorsport, wetter
+import sport_gemeinsam as SG, ligen, motorsport, wetter, sonne
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 TAGE = 7
@@ -48,7 +48,12 @@ def main():
              f"*Zeit der Geschichte: {ligen.datum(bis.date().isoformat())}, {bis.strftime('%H:%M')} Uhr · gerechnet bis "
              f"{ligen.datum((bis + dt.timedelta(days=TAGE)).date().isoformat())}, Ende des Tages.*\n", "---\n", "## Wetter\n"]
     wetter.chronik(bis)
-    blatt += wetter.blatt(bis, TAGE) + ["", "---\n", "## Ligen und Pokale\n"]
+    blatt += wetter.blatt(bis, TAGE)
+    blatt += ["", "**Sonne über den Graten** (wann sie an diesen Orten über die Berge kommt und dahinter verschwindet; bei Wolken oder Nebel nur hinter den Wolken):", ""]
+    for k in range(TAGE + 1):
+        t = bis.date() + dt.timedelta(days=k)
+        blatt.append(f"- {ligen.datum(t.isoformat())}: {sonne.zeile(t)}")
+    blatt += ["", "---\n", "## Ligen und Pokale\n"]
     if saison:
         P = f"../Bände/Ligaspielplaene_{saison.replace('/', '_')}.md"
         if not os.path.exists(os.path.join(HIER, P)): ligen.plaene(saison)

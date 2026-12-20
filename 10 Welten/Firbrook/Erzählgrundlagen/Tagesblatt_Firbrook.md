@@ -23,6 +23,17 @@
 | Fr 25.12.2026 | Schneefall | −6 °C / −2 °C | 4 mm | 9 cm | 127 cm / 44 cm | mäßig aus West |  |
 | Sa 26.12.2026 | Schneefall | −6 °C / −2 °C | 7 mm | 11 cm | 134 cm / 48 cm | mäßig aus West |  |
 
+**Sonne über den Graten** (wann sie an diesen Orten über die Berge kommt und dahinter verschwindet; bei Wolken oder Nebel nur hinter den Wolken):
+
+- Sa 19.12.2026: Hauptplatz 9:52–14:16 · Mönchsufer 54 9:22–14:54 · Zunftgasse 14 9:48–14:16 · Groppenstraße 14 9:26–13:54 · Hauptwache 10:16–14:56 · Blandovikastraße 3 und 4 10:26–15:34 · Fahrerlager 11:22–15:44 · MacPherson-Hof 8:20–11:10
+- So 20.12.2026: Hauptplatz 9:53–14:17 · Mönchsufer 54 9:23–14:55 · Zunftgasse 14 9:49–14:15 · Groppenstraße 14 9:27–13:55 · Hauptwache 10:17–14:57 · Blandovikastraße 3 und 4 10:27–15:35 · Fahrerlager 11:23–15:45 · MacPherson-Hof 8:21–11:07
+- Mo 21.12.2026: Hauptplatz 9:53–14:17 · Mönchsufer 54 9:23–14:55 · Zunftgasse 14 9:49–14:15 · Groppenstraße 14 9:27–13:55 · Hauptwache 10:17–14:57 · Blandovikastraße 3 und 4 10:27–15:35 · Fahrerlager 11:23–15:45 · MacPherson-Hof 8:21–11:07
+- Di 22.12.2026: Hauptplatz 9:54–14:18 · Mönchsufer 54 9:24–14:56 · Zunftgasse 14 9:50–14:16 · Groppenstraße 14 9:28–13:56 · Hauptwache 10:18–14:58 · Blandovikastraße 3 und 4 10:30–15:36 · Fahrerlager 11:24–15:46 · MacPherson-Hof 8:22–11:08
+- Mi 23.12.2026: Hauptplatz 9:54–14:18 · Mönchsufer 54 9:24–14:56 · Zunftgasse 14 9:50–14:16 · Groppenstraße 14 9:28–13:56 · Hauptwache 10:18–14:58 · Blandovikastraße 3 und 4 10:28–15:36 · Fahrerlager 11:24–15:46 · MacPherson-Hof 8:22–11:08
+- Do 24.12.2026: Hauptplatz 9:55–14:19 · Mönchsufer 54 9:25–14:57 · Zunftgasse 14 9:51–14:17 · Groppenstraße 14 9:29–13:57 · Hauptwache 10:19–14:59 · Blandovikastraße 3 und 4 10:29–15:37 · Fahrerlager 11:25–15:47 · MacPherson-Hof 8:23–11:09
+- Fr 25.12.2026: Hauptplatz 9:55–14:19 · Mönchsufer 54 9:25–14:57 · Zunftgasse 14 9:51–14:19 · Groppenstraße 14 9:29–13:57 · Hauptwache 10:19–14:59 · Blandovikastraße 3 und 4 10:29–15:37 · Fahrerlager 11:25–15:47 · MacPherson-Hof 8:23–11:09
+- Sa 26.12.2026: Hauptplatz 9:54–14:22 · Mönchsufer 54 9:26–14:58 · Zunftgasse 14 9:54–14:20 · Groppenstraße 14 9:30–13:58 · Hauptwache 10:20–15:00 · Blandovikastraße 3 und 4 10:30–15:38 · Fahrerlager 11:26–15:48 · MacPherson-Hof 8:24–11:14
+
 ---
 
 ## Ligen und Pokale
