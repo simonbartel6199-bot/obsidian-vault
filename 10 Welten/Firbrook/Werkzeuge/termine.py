@@ -61,6 +61,25 @@ def bewegliche(j):
             "silvester": dt.date(j, 12, 31), "neujahr": dt.date(j, 1, 1)}
 
 
+_FERIEN = None
+def ferien():
+    """[(Art, von, bis)] aus der Tabelle Schulferien im Projektblatt Storytelling."""
+    global _FERIEN
+    if _FERIEN is None:
+        _FERIEN = []; t = open(os.path.join(ERZ, "Projektblatt_Storytelling_Firbrook.md"), encoding="utf-8").read()
+        i = t.find("### Schulferien")
+        for l in t[i:].split("\n")[1:]:
+            if l.startswith("## "): break
+            c = [x.strip() for x in l.strip("|").split("|")]
+            if len(c) == 5 and re.match(r"\d{4}/\d{2}", c[0]):
+                for art, feld in zip(("sommer", "herbst", "weihnacht", "oster"), c[1:]):
+                    m = re.match(r"(\d{2})\.(\d{2})\.(\d{4})?–(\d{2})\.(\d{2})\.(\d{4})", feld)
+                    if m:
+                        bis = dt.date(int(m[6]), int(m[5]), int(m[4])); von = dt.date(int(m[3] or m[6]), int(m[2]), int(m[1]))
+                        _FERIEN.append((art, von, bis))
+    return _FERIEN
+
+
 def passt(regel, d):
     """True/False, ob die Regel auf das Datum fällt; None, wenn die Regel nicht lesbar ist."""
     r = re.sub(r"\(.*?\)", " ", regel.lower().replace("’", "'")); j = d.year
@@ -95,6 +114,23 @@ def passt(regel, d):
         if re.search(r"\bwerktags\b", r): return d.weekday() < 6
         tage = {i for i, w in enumerate(WTG) if re.search(r"\b" + w + r"s\b", r)}
         return d.weekday() in tage if tage else True
+    # Schulferien
+    if "außer in den ferien" in r:
+        if any(von <= d <= bis for _, von, bis in ferien()): return False
+        r = r.replace("außer in den ferien", " ")
+    m = re.search(r"(letzte[rn]?|erste[rn]?) (montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag|schultag) (vor|nach) den (sommer|herbst|weihnachts|oster)ferien", r)
+    if m:
+        art = {"weihnachts": "weihnacht"}.get(m[4], m[4])
+        for a_, von, bis in ferien():
+            if a_ != art: continue
+            if m[3] == "vor":
+                wt = 4 if m[2] == "schultag" else wt_von(m[2])
+                t = von - dt.timedelta(days=(von.weekday() - wt) % 7 or 7)
+            else:
+                t = bis + dt.timedelta(days=1)
+                while (m[2] == "schultag" and t.weekday() > 4) or (m[2] != "schultag" and t.weekday() != wt_von(m[2])): t += dt.timedelta(days=1)
+            if d == t: return True
+        return False
     # Sonderformen
     o = ostern(j); D = dt.timedelta
     for name, tag in (("fastnachtssamstag", o - D(50)), ("fastnachtssonntag", o - D(49)), ("rosenmontag", o - D(48)),

@@ -166,13 +166,25 @@
 | [[Organisationsband_Feuerwehr#14 · Übungskalender|Organisationsband Feuerwehr, Kapitel 14]] | die Übungsdienste der Wehr |
 | [[Tagesblatt_Firbrook|Tagesblatt]] | Wetter, Spiele aus dem Tal und Rennen der nächsten sieben Tage (Vorschlag) |
 
+### Schulferien
+
+*Es gelten die Schulferien von Rheinland-Pfalz (Ministerium für Bildung, Ferientermine; je erster und letzter Ferientag). Danach richten sich die Termine „vor den Sommerferien“ und „nach den Sommerferien“ im [[Terminkalender]].*
+
+| Schuljahr | Sommerferien | Herbstferien | Weihnachtsferien | Osterferien |
+|---|---|---|---|---|
+| 2025/26 | 07.07.–15.08.2025 | 13.10.–24.10.2025 | 22.12.2025–07.01.2026 | 30.03.–10.04.2026 |
+| 2026/27 | 29.06.–07.08.2026 | 05.10.–16.10.2026 | 23.12.2026–08.01.2027 | 22.03.–02.04.2027 |
+| 2027/28 | 28.06.–06.08.2027 | 04.10.–15.10.2027 | 23.12.2027–07.01.2028 | 10.04.–21.04.2028 |
+| 2028/29 | 03.07.–11.08.2028 | 09.10.–20.10.2028 | 21.12.2028–08.01.2029 | 26.03.–06.04.2029 |
+| 2029/30 | 16.07.–24.08.2029 | 22.10.–02.11.2029 | 24.12.2029–09.01.2030 | 15.04.–30.04.2030 |
+
 ---
 
 ## 7 · Was vor jeder Szene gelesen wird
 
 **Der Ordner Erzählgrundlagen, ganz** ([[Regeln_Storytelling_Firbrook#14 · Vor jeder Szene|Regeln Storytelling, Kapitel 14]]): Regeln Storytelling, Dialogregeln, Projektblatt Dialog, dieses Projektblatt, Privates Netz mit Umfeld und den Örtlichen Netzen, Terminkalender, Persönliche Terminkalender, die vier Chroniken und das Nachrichtenprotokoll. Dazu das [[Zahlenregister]].
 
-**Dann die Bände, die die Szene berührt**, und immer die [[Vollprofile|Vollprofile]] der Figuren, die vorkommen.
+**Dann die Bände, die die Szene berührt**, und immer die [[Vollprofile|Vollprofile]] der Figuren, die vorkommen, und ihre Kleiderschränke (Ordner `Garderobe`).
 
 ---
 
