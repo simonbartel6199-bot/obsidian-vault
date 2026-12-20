@@ -351,7 +351,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 ## 3d · Textur
 
-**Wie die Stadt klingt, riecht und schmeckt.** Zuerst der Takt, nach dem die ganze Stadt ihren Tag einteilt, dann vier Tage, je einer im Advent, im Winter, im Sommer und im Herbst, jeder durch die Augen eines Menschen aus der Stadt, der keinen Namen braucht. Alles, was er sieht und hört, steht in den Bänden; hier steht, wie es sich anfühlt.
+**Wie die Stadt klingt, riecht und schmeckt.** Zuerst der Takt, nach dem die ganze Stadt ihren Tag einteilt, und der Geschmack der Stadt, dann vier Tage, je einer im Advent, im Winter, im Sommer und im Herbst, jeder durch die Augen eines Menschen aus der Stadt, der keinen Namen braucht. Alles, was er sieht und hört, steht in den Bänden; hier steht, wie es sich anfühlt.
 
 ### Der Takt der Stadt
 
@@ -364,6 +364,20 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 **Im Advent** gehen mit der Dämmerung die Lichter an und brennen bis elf. Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz. Nachts räumt der Winterdienst den Platz, bevor die Buden öffnen. Freitags und samstags fährt die Bergbahn bis neun, sonntags bleiben die Läden zu.
 
 **Im Sommer** fährt die Bergbahn bis halb sechs, und mittags sitzen alle auf dem Beckenrand des Brunnens.
+
+### Der Geschmack der Stadt
+
+**Im Advent** schmilzt der Käse der Ehrbaren Käsergilde vom Tal über dem Brot: Raclettebrot gibt es an den Buden der Märkte, am bekanntesten am Stand der Ranch Paradis von [[Mylène Paradis]] auf dem [[Weihnachtsmarkt im Fahrerlager|Weihnachtsmarkt am Ring]].
+
+**Auf dem Wochenmarkt** am [[Hauptplatz]] gibt es Galettes aus Buchweizen mit Käse, heiß von der Platte, und frischen Käsebruch aus den Käsereien der Höfe, der beim Kauen quietscht.
+
+**Am Spieltag** isst man auf dem Acker, im [[Stadion (Kirchacker)|Stadion]], maßlos: den **Eimer**, Poutine aus Pommes, Käsebruch und Bratensoße, gedacht für vier und von jedem allein gegessen, und **das Brot**, einen ganzen Laib, ausgehöhlt und randvoll mit flüssigem Käse, den man mit den Händen auseinanderreißt.
+
+**Im Ofen**, in der [[Arena (Unterstadt)|Arena]], holt sich die Halle in den Drittelpausen Bier und Pasties und am Stand von [[Tiago Ferreira]] geschmolzenen Bergkäse auf Brot. Maßlos wird es mit der **Glut**, einem Chili, so scharf, dass an der Wand eine Tafel mit allen hängt, die es aufgegessen haben; mit dem **Brikett**, einem Burger mit schwarzem Brötchen, doppelt so hoch wie breit, benannt nach der Kohle, die mit dem Zug zum [[Heizkraftwerk (Tal)|Heizkraftwerk]] kommt; und mit dem **Puck**, einer Scheibe Fleischkäse, so dick wie ein Puck, die es nur in den Drittelpausen gibt.
+
+**Beim [[Almabtrieb]]** brodelt neben den Würsten vom Grill der Lammeintopf im großen Kessel.
+
+**Im Alltag** ist der Lammeintopf das Gericht der Gasthäuser: Im Wirtshaus am Dónalsplatz kocht ihn [[Fergal Daly]] aus dem Lamm von [[Morag Hamilton]], im Wirtshaus am Eannaplatz [[Alistair Cameron]].
 
 ### Ein Tag im Advent · die Verkäuferin vom Markt
 
