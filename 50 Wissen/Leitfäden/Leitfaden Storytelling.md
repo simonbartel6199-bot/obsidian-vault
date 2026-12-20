@@ -436,6 +436,9 @@ dann Chronik.
 **Da hochgeladene Dateien im Chat nicht beschreibbar sind**, wird jede Rückspeisung im Chat
 gesammelt und am Sitzungsende ausgegeben (C6).
 
+**Rückspeisungen erscheinen nicht im Chattext.** Braucht ein Eintrag eine Bestätigung,
+wird höchstens als Q&A gefragt (Fragekarte), nicht unter dem Kapitel.
+
 ---
 
 ## C4 · Das Nachrichtenprotokoll
@@ -461,8 +464,8 @@ Lesefluss nicht gestört wird.
 
 **Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand, nicht,
 was gelesen wurde, um den Abschnitt zu schreiben. Außerhalb des Texts erscheint nur, was
-die Erzählgrundlagen in diesem Moment verlangen — eine Rückfrage, Rückspeisungen zur
-Bestätigung, die Ausgabe am Sitzungsende —, und ein Fehler, der auffällt.
+die Erzählgrundlagen in diesem Moment verlangen — eine Rückfrage oder die Ausgabe am
+Sitzungsende —, und ein Fehler, der auffällt.
 
 ---
 
@@ -485,7 +488,7 @@ Chat verloren.
 **Überschrift und Zeit**
 - [ ] Wochentag, Datum und Uhrzeit geprüft?
 - [ ] Jeder Abschnitt mit Ereigniszeile: nächster öffentlicher Termin, je vorkommende Figur ihr nächster Termin?
-- [ ] Im Chat nur die Geschichte, außer Rückfrage, Rückspeisung, Sitzungsende oder gefundenem Fehler?
+- [ ] Im Chat nur die Geschichte, außer Rückfrage, Sitzungsende oder gefundenem Fehler; Rückspeisungen höchstens als Q&A?
 - [ ] Bei POV: Zusatz in der Überschrift?
 - [ ] Licht und Tageszeit gegen den Sonnenstand geprüft?
 - [ ] Jede Bewegung mit Verkehrsmittel und Zeit geprüft?

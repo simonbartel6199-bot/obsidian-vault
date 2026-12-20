@@ -213,7 +213,8 @@
 
 ### Rückspeisung
 
-- Entsteht beim Schreiben ein Detail, das in den Bänden feststehen müsste: sammeln, nach jedem Kapitel vorlegen, erst nach OK eintragen.
+- Entsteht beim Schreiben ein Detail, das in den Bänden feststehen müsste: sammeln, erst nach OK eintragen.
+- Rückspeisungen erscheinen nicht im Chat. Gefragt wird höchstens als Q&A (Fragekarte), knapp, eine Frage je Detail; nie im Text unter dem Kapitel.
 - Prüffrage: War es schon vorher so → Bände. Ist es gerade passiert → Chronik.
 
 | Was entsteht | Wohin |
@@ -244,7 +245,7 @@
 
 ## 17 · Selbstcheck
 
-**Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand im Vault, nicht, was gelesen wurde, um den Abschnitt zu schreiben, keine Ankündigungen, keine Zusammenfassungen. Außerhalb des Texts erscheint nur, was die Erzählgrundlagen in diesem Moment verlangen (Rückfrage nach 11, Rückspeisungen zur Bestätigung nach 16), und ein Fehler, der auffällt. Eintragen in Vault, Chronik und Protokolle geschieht still.
+**Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand im Vault, nicht, was gelesen wurde, um den Abschnitt zu schreiben, keine Ankündigungen, keine Zusammenfassungen. Außerhalb des Texts erscheint nur, was die Erzählgrundlagen in diesem Moment verlangen (Rückfrage nach 11), und ein Fehler, der auffällt. Eintragen in Vault, Chronik und Protokolle geschieht still.
 
 - Nach jedem Kapitel, bevor es gezeigt wird: `python3 Werkzeuge/kapitel_pruefen.py <Kapitelnotiz>` (mechanisch), dann die Prüfliste (18) und die [[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Prüfliste der Dialogregeln]].
 - Fehler gefunden → kurz benennen, Kapitel neu schreiben, die neue Fassung zeigen.
@@ -295,7 +296,7 @@
 ### Danach
 
 - [ ] `kapitel_pruefen.py` ohne offenen Befund? (17)
-- [ ] Rückspeisungen gesammelt und vorgelegt, nichts ohne OK eingetragen? (16)
+- [ ] Rückspeisungen gesammelt, nur als Q&A gefragt, nichts ohne OK eingetragen? (16)
 - [ ] Chronik und [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen, Festlegungen zu Wetter und Sport eingetragen? (16)
 - [ ] Prüfliste der [[Dialogregeln_Firbrook|Dialogregeln]] durchgegangen? (17)
-- [ ] Im Chat nur die Geschichte, außer Rückfrage, Rückspeisung oder gefundenem Fehler? (17)
+- [ ] Im Chat nur die Geschichte, außer Rückfrage oder gefundenem Fehler? (17)
