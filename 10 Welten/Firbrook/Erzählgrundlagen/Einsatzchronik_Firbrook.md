@@ -19,4 +19,3 @@
 
 | Datum | Alarm | Stichwort | Einsatzort | Alarmiert | Verlauf | Ende | Berührte Dokumente | Kapitel |
 |---|---|---|---|---|---|---|---|---|
-| Mo 21.12.2026 | 23:58 (So 20.12.) | B 1 Mülleimerbrand | Bahnhofsplatz, Südwestecke vor dem Pub (Gartenfeld) | HLF 20 (1/46-1), TLF 20/40 (1/24-1) | Anfahrt ab 0:07, Ankunft 0:12; Abfallbehälter mit einem C-Rohr gelöscht, Kontrolle mit Wärmebildkamera, keine Verletzten *(Entwurf)* | 0:24 Einrücken | Fachleitfaden Feuerwehr, Kapitel 7 | Advent im Tal, Kapitel 1 |
