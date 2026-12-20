@@ -288,6 +288,8 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 
 > **Beispiel:** Am 15. Dezember geht die Sonne erst gegen acht auf, die Dämmerung beginnt gegen Viertel nach sieben. Eine Szene um sechs Uhr hat kein Licht durchs Fenster, und niemand wacht davon auf. Wer etwas sehen will, macht Licht an.
 
+**Das Wetter wird gegen die [[Wetterchronik_Firbrook|Wetterchronik]] geprüft**, für die nächsten Tage gegen das [[Tagesblatt_Firbrook|Tagesblatt]]. Die Figuren kennen das Wetter der kommenden Tage als Vorhersage.
+
 ---
 
 ## 16 · Rückspeisung, Chronik, Nachrichtenprotokoll
@@ -305,11 +307,12 @@ Teil C · Arbeit an der Szene — 14 Vor jeder Szene · 15 Datum, Termine, Licht
 | neuer Termin | [[Terminregister]] und [[Terminkalender]] oder [[Persoenliche_Terminkalender|Persönliche Terminkalender]] |
 | neues Du, neuer Spitzname, neuer Running Gag | [[Privates_Netz_Firbrook|Privates Netz]] |
 | neues Fahrzeug | [[Organisationsbaende|Organisationsband]] und Fuhrparkdokument |
+| Wetter eines Tages | Tabelle „Aus der Geschichte“ in der [[Wetterchronik_Firbrook|Wetterchronik]] |
 | Stand, Tor, Ergebnis oder Platz eines Spiels oder Rennens | Tabelle „Aus der Geschichte“ in der [[Sportchronik_Firbrook|Sportchronik]] oder [[Motorsportchronik_Firbrook|Motorsportchronik]] |
 | neues Weltdetail — ein Tisch, eine Terrasse, ein Hofhund | der zuständige Band |
 | **Ereignis** | **Chronik** |
 
-**Sport.** Spiele der Vereine aus dem Tal und die Rennen am Ring finden statt, auch wenn niemand zuschaut. Wie sie laufen, schlägt das [[Spieltagsblatt_Firbrook|Spieltagsblatt]] vor; die Geschichte kann dem Vorschlag folgen oder anders erzählen. Rennen von Simon und Maëlle werden vor dem Kapitel bestätigt oder geändert.
+**Sport.** Spiele der Vereine aus dem Tal und die Rennen am Ring finden statt, auch wenn niemand zuschaut. Wie sie laufen, schlägt das [[Tagesblatt_Firbrook|Tagesblatt]] vor; die Geschichte kann dem Vorschlag folgen oder anders erzählen. Rennen von Simon und Maëlle werden vor dem Kapitel bestätigt oder geändert.
 
 ### Chronik
 

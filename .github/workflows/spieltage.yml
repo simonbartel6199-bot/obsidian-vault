@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "Spieltage"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- '10 Welten/Firbrook/Erzählgrundlagen/Sportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Motorsportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Tagesblatt_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Spieltagsblatt_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Wetterchronik_Firbrook.md' '10 Welten/Firbrook/Werkzeuge/ergebnisse_*.json' '10 Welten/Firbrook/Bände/Ligaspielplaene_*.md'
+          git add -A -- '10 Welten/Firbrook/Erzählgrundlagen/Sportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Motorsportchronik_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Tagesblatt_Firbrook.md' '10 Welten/Firbrook/Erzählgrundlagen/Wetterchronik_Firbrook.md' '10 Welten/Firbrook/Werkzeuge/ergebnisse_*.json' '10 Welten/Firbrook/Bände/Ligaspielplaene_*.md'
           if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
           git commit -m "Spieltage: gerechnet bis zur Zeit der Geschichte"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
