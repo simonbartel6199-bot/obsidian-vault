@@ -572,6 +572,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 |---|---|
 | Kloster und Hochschule | Rosemary Lennox (64), Köchin der Klosterstube |
 | Kloster und Hochschule | Bruder Gregory (62), Klosterladen |
+| Kloster und Hochschule | Erik Sinclair (58), wohnt im Winter im Kloster, im Sommer an der Firwater |
 | Kloster und Hochschule | Bruder Lionel (53), Gästepater |
 | Kloster und Hochschule | Sabine Metcalfe (49), Restauratorin in der Handschriftenwerkstatt |
 | Kloster und Hochschule | Bruder Dominic (48), Braumeister |
@@ -580,6 +581,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Kloster und Hochschule | Ilmar Kirkby (23), Student der Theologie |
 | Kloster und Hochschule | Bruder Jonte (22), Novize |
 | Kloster und Hochschule | Wren Halliwell (21), Studentin der Kirchenmusik |
+| Kloster und Hochschule | Clodagh Ferguson (44), Wirtin der Buchecke |
 | Krankenhaus und Mönchsufer | Cecil Wolstenholme (79), Chirurg im Ruhestand |
 | Krankenhaus und Mönchsufer | Bethany Crowther (46), Lehrerin an der Grundschule Klosterbrunn |
 | Krankenhaus und Mönchsufer | Megan Bramwell (39), Bereichsleitung Frauenheilkunde und Geburtshilfe |
@@ -591,6 +593,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Krankenhaus und Mönchsufer | Kira Pendleton (29), Blumen Pendleton |
 | Krankenhaus und Mönchsufer | Simon Bartel (27), Notfallsanitäter, Vollprofil, wohnt am Mönchsufer 54 ([[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]]) |
 | Krankenhaus und Mönchsufer | Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn |
+| Krankenhaus und Mönchsufer | Yvon Lapointe (68), Wirt am Mönchsufer |
 | Krankenhaus und Mönchsufer | Arianwen Merz (57), Pflegefachkraft am Klinikum |
 | Cottages | Mildred Redfern (77), Bewohnerin |
 | Cottages | Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation |
@@ -615,6 +618,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Kurviertel | Pippa Worthington (37), Pilotin des Rettungshubschraubers |
 | Kurviertel | Flynn Stanley (34), Notfallsanitäter auf dem Hubschrauber |
 | Kurviertel | Noel Winterbottom (30), Portier im Kurhotel |
+| Kurviertel | Rodrigue Gingras (47), Wirt der Weinbar Am Kurpark |
 | An der Ategnatastraße | Jayden Birch (24), Platzwart im Leichtathletikstadion |
 | An der Ategnatastraße | Alfie Eastwood (25), Hausmeister der Stadtverwaltung |
 | An der Ategnatastraße | Martin S. Horn (58), Fahrlehrer |
@@ -627,7 +631,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | An der Ategnatastraße | Stella Julien (26), Skilehrerin und Bergretterin |
 | An der Ategnatastraße | Reuben Barker (19), Lehrling in der Friedhofsgärtnerei |
 
-**Verteilung.** 56 Benannte, zehn an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf, davon 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung.** 60 Benannte, zwölf an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar zwölf, an der Ategnatastraße mit der Bergretterin elf, davon 13 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ---
 

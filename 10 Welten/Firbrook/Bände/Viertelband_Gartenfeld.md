@@ -644,6 +644,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Gewerbe an der Bahn und Güterbahnhof | Amélie Galbraith (37), Meteorologin, Gipfelwetter |
 | Gewerbe an der Bahn und Güterbahnhof | Lachlan Thibodeau (51), Sportreporter, Moderator des Stammtischs |
 | Gewerbe an der Bahn und Güterbahnhof | Ciarán Doucet (30), Sportreporter am Spielfeldrand |
+| Gewerbe an der Bahn und Güterbahnhof | Declan Moran (52), Wirt im Haken |
 
 ---
 

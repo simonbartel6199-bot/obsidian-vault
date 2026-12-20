@@ -490,6 +490,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Bunte Reihe | Tammo Behrens (32), Uhrmacher im Nebenhaus |
 | Bunte Reihe | Edith Hinrichsen (79), Bewohnerin |
 | Bunte Reihe | Annette Coates (61), Weberin im Nebenhaus |
+| Bunte Reihe | Flann Mendel (67), Nachbar in der Bunten Reihe |
 | Bunte Reihe | Leanne McArthur (48), Pflegerin im Krankenhaus über dem Kanal |
 | Bunte Reihe | Fabien Delmas (45), Schreiner im Nebenhaus |
 | Bunte Reihe | Jan G. Sund (40), Lauftrainer |
@@ -532,7 +533,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 55 Benannte, zehn an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, zwölf in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil), davon 11 Inhaber aus Kapitel 9; 28 Frauen und 27 Männer, Alter von 8 bis 79, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 56 Benannte, zehn an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil), davon 11 Inhaber aus Kapitel 9; 28 Frauen und 28 Männer, Alter von 8 bis 79, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ---
 

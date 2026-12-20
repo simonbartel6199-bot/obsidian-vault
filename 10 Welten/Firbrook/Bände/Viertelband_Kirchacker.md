@@ -563,18 +563,22 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Versorgungszentrum und Pflegeheim | Isabel Bartel (75), Bewohnerin des Pflegeheims |
 | Versorgungszentrum und Pflegeheim | Armin Gips (53), Unfallchirurg |
 | Versorgungszentrum und Pflegeheim | Pascale Robichaud (51), Leiterin des Pflegeheims |
+| Versorgungszentrum und Pflegeheim | Juliana Baron (43), Empfang des Pflegeheims |
 | Versorgungszentrum und Pflegeheim | Isabelle Bertrand (50), Apotheke im Versorgungszentrum |
 | Versorgungszentrum und Pflegeheim | Dr. Valérie Côté (48), Hausärztin |
 | Versorgungszentrum und Pflegeheim | Dr. Marcus Ehrhardt (44), Kinderarzt |
 | Versorgungszentrum und Pflegeheim | Dr. Meera Nair (35), Zahnärztin |
+| Versorgungszentrum und Pflegeheim | Catalina Madden (35), Medizinische Fachangestellte |
 | Versorgungszentrum und Pflegeheim | Lukas Wiśniewski (31), Pflegefachmann im Pflegeheim |
 | Versorgungszentrum und Pflegeheim | Kayleigh O'Brien (29), Medizinische Fachangestellte |
 | Versorgungszentrum und Pflegeheim | Lina Thiel (20), Auszubildende in der Pflege |
+| Versorgungszentrum und Pflegeheim | Josephine Laurent (19), Auszubildende zur Medizinischen Fachangestellten |
 | Fachwerkviertel | Marga Albrecht (78), Witwe |
 | Fachwerkviertel | Albert Peverel (76), Bürgermeister a. D. |
 | Fachwerkviertel | Ruprecht Gebhardt (68), Rentner |
 | Fachwerkviertel | Claude Eckel (49), Installateur |
 | Fachwerkviertel | Ilka Vaughan (46), Lehrerin an der Grundschule Kirchacker |
+| Fachwerkviertel | Hélène Tétreault (46), Restauratorin |
 | Fachwerkviertel | Steven Mackenzie (42), Elektriker bei den Stadtwerken |
 | Fachwerkviertel | Gero Witt (41), Schreiner |
 | Fachwerkviertel | Andréanne Pelletier (30), Erzieherin in der Kita |

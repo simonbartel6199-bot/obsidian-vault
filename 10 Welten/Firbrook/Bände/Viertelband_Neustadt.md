@@ -540,6 +540,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Hauptplatz | Finn Marsden (16), Schüler |
 | Am Hauptplatz | Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen |
 | Am Hauptplatz | Kyla Rhys (42), Vorstand der Sparkasse Firglen |
+| Am Hauptplatz | Mirren Duncan (29), Wirtin von Zum Kuppelblick |
 | Am Hauptplatz | Elain Morris (70), Antiquarin und Altstadtführerin |
 | Untertorstraße und Salzstraße | Imke Hinrichs (47), Bäckerei Hinrichs |
 | Untertorstraße und Salzstraße | Emil Hinrichs (19), Bäckerlehrling |
@@ -554,6 +555,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Untertorstraße und Salzstraße | Leonard Fink (60), Leiter der Stadtbibliothek |
 | Untertorstraße und Salzstraße | Sylvie Gagnon (67), Führerin im Museum im Roten Turm |
 | Untertorstraße und Salzstraße | Léa Fortin (23), Boutique Maëlle |
+| Untertorstraße und Salzstraße | Innes Lindsay (34), Wirt der Säumerstube |
 | Untertorstraße und Salzstraße | Ariadne Chiasson (43), Wirtin |
 | Diviciacosstraße und Pilgerstraße | Lorenz Brandt (36), Friseur Brandt |
 | Diviciacosstraße und Pilgerstraße | Kurt C. Hose (61), Herrenausstatter |
@@ -583,6 +585,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | In den Gassen | Julie Voss (25), Bibliothekarin |
 | In den Gassen | Silvia Claes (53), Goldschmiedin |
 | In den Gassen | Gerd Nehr (66), Hobbygärtner |
+| In den Gassen | Rania LeBlanc (28), Café La Brioche |
 | In den Gassen | Käthe MacDonald (85), Bewohnerin |
 | In den Gassen | Tiziana Colin (58), Zimmermeisterin |
 | In den Gassen | Esme Bartel (24), Floristin, Vollprofil, wohnt unterm Dach der Zunftgasse 14 ([[Wohnungsbuch_Zunftgasse_14|Wohnungsbuch Zunftgasse 14]]) |
@@ -603,7 +606,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Misty Toe (29), Floristin, Stand Blumen, im Advent Mistelzweige |
 | Lichter in der Stadt | Lars Krismes (38), Lichtertechniker der Stadtwerke |
 
-**76 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 42 Frauen und 34 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**79 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 44 Frauen und 35 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

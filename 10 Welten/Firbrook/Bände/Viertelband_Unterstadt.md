@@ -570,6 +570,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Alte Unterstadt | Ciarán Lebrun (45), Pfarrer der Kirche der Unterstadt |
 | Alte Unterstadt | Kalle Nyström (19), Lehrling in der Bäckerei |
 | Alte Unterstadt | Fia Lacroix (8), Schülerin an der Grundschule Unterstadt |
+| Alte Unterstadt | Fionnuala MacIntyre (61), Wirtin des Uisge |
 | Burg und Burgweg | Ivar Dahl (71), Laternenwärter am Burgweg |
 | Burg und Burgweg | Conor MacQuarrie (45), Kastellan der Burg |
 | Burg und Burgweg | Torin Ashby (57), Burggärtner |
@@ -627,7 +628,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 | Arena und Arenapark | Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH |
 
-**Verteilung.** 66 Benannte, je zehn in vier Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, davon 10 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 67 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, davon 11 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 
