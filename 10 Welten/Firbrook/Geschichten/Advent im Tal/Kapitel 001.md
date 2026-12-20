@@ -14,7 +14,7 @@ status: Entwurf
 ## Text
 
 ## Montag, 21. Dezember 2026 · 6:30 Uhr
-*Vierte Adventswoche · 8 Uhr Sprechstunde in der Praxis · 18 Uhr Adventsfenster in Kirchacker*
+*Vierte Adventswoche · 8 Uhr Sprechstunde in der Praxis, 14 Uhr Rollende Praxis in Glenhaven, ab 17 Uhr Glühweinstand · Mittwoch Wochenmarkt, um 5 Uhr laden · ab 11 Uhr Weihnachtsmarkt, 18 Uhr Adventsfenster in Kirchacker, abends Laternenzug zum Sonnenfeuer*
 
 *Mönchsufer 54 · 6:30 Uhr*
 
