@@ -1,0 +1,28 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01567
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01567"]
+alter: 67
+viertel: ["[[Fischerwiek]]"]
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Flann Mendel
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+67 Jahre · Nachbar in der Bunten Reihe · Fischerwiek
+
+## Stichworte
+- *(Entwurf)* — wohnt seit seiner Kindheit in der Straße und kennt jeden Garten
+- Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin
+
+## Verbunden mit
+- [[Fischerwiek]]
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Bunte Reihe]]

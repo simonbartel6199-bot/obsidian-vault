@@ -62,6 +62,8 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Oertliches_Netz_Fischerwiek#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Fischerwiek#2.2 · Bunte Reihe]]
   - [[Oertliches_Netz_Fischerwiek#Das Luciafest]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#5 · Maëlle Thibodeau]]
 - [[Terminkalender]]
   - [[Terminkalender#Mai]]
   - [[Terminkalender#Dezember]]

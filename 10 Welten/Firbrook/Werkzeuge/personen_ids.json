@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1564,
+ "naechste": 1570,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -4842,7 +4842,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Harriet Moorhouse.md",
    "geburtsjahr": 1992,
    "zeit": null,
-   "rolle": "Café am Park; Krankenhaus und Mönchsufer",
+   "rolle": "Café am Park; Justine (Lehrmeisterin), Simon (am Weg); Krankenhaus und Mönchsufer",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -15656,6 +15656,66 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Fahrzeugingenieur; Main Street; Renningenieur #87; Renningenieur der Startnummer 87"
+  },
+  {
+   "id": "FB-P-01564",
+   "seit": "2026-12-20",
+   "name": "Hazel Le Bris",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hazel Le Bris.md",
+   "geburtsjahr": 2007,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Zeitungsbotin"
+  },
+  {
+   "id": "FB-P-01565",
+   "seit": "2026-12-20",
+   "name": "Quentin Simard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Quentin Simard.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schichtarbeiter im Heizkraftwerk"
+  },
+  {
+   "id": "FB-P-01566",
+   "seit": "2026-12-20",
+   "name": "Rania LeBlanc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Rania LeBlanc.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Café La Brioche"
+  },
+  {
+   "id": "FB-P-01567",
+   "seit": "2026-12-20",
+   "name": "Flann Mendel",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Flann Mendel.md",
+   "geburtsjahr": 1959,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Nachbar in der Bunten Reihe"
+  },
+  {
+   "id": "FB-P-01568",
+   "seit": "2026-12-20",
+   "name": "Loïc Buchanan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Loïc Buchanan.md",
+   "geburtsjahr": 1974,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer des Milchsammelwagens"
+  },
+  {
+   "id": "FB-P-01569",
+   "seit": "2026-12-20",
+   "name": "Juliana Baron",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Juliana Baron.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Empfang des Pflegeheims"
   }
  ],
  "weltjahr": 2026,

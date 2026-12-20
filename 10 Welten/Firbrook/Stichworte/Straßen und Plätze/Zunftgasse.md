@@ -40,6 +40,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#3 · Esme Bartel]]
 - [[Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook#3 · Wohnorte]]
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
