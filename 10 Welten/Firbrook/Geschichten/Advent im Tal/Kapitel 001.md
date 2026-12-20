@@ -85,11 +85,11 @@ An der Wand zeigt das Alarmdisplay in Rot, was der Melder schon gesagt hat: *B 1
 
 „Noch nicht. Wir haben auf dich gewartet.“
 
-„Dann gleich.“ Er sieht zu Iker hinüber, der noch kaut. „Eine Mülltonne am Eannaplatz, das HLF ist schon vorweg. Linus, du fährst. Iker, einsteigen, und vorher runterschlucken.“
+„Dann gleich.“ Er sieht zu Iker hinüber, der noch kaut. „Eine Mülltonne am Eannaplatz, das HLF ist schon vorweg. Linus, du fährst. Iker, in die Mitte, und vorher runterschlucken.“
 
-„Zu spät“, sagt Iker, den Mund noch halb voll, und steigt ein.
+„Zu spät“, sagt Iker, den Mund noch halb voll, und klettert auf den Mittelsitz.
 
-Simon klettert auf den Beifahrersitz, zieht die Tür zu und legt den Gurt an. Er drückt am Funkgerät die Drei, das Display quittiert, und Linus hat den Zündschlüssel schon gedreht.
+Simon steigt auf der Beifahrerseite ein, die Schulter an Ikers, zieht die Tür zu und legt den Gurt an. Er drückt am Funkgerät die Drei, das Display quittiert, und Linus hat den Zündschlüssel schon gedreht.
 
 Das Falttor ist schon oben, Iker hat am Pfeiler den Tortaster gedrückt, bevor er einstieg, und die Rundumleuchte über dem Tor wirft ihr Licht über den Vorplatz. Der Schnee dort färbt sich für einen Moment blau, dann orange, dann wieder blau. Das TLF rollt aus der Halle, bremst kurz vor der Straße und biegt auf den Aubry-Ring.
 
