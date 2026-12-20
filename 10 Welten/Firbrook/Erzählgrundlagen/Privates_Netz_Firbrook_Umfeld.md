@@ -50,7 +50,7 @@
 | **Bekanntschaften** | |
 | Simon → Firbrook HK, Frauen | Heimspiele in der Arena, Block hinter der Bank, mit Esme |
 | Simon → Firbrook Athletic | Dauerkarte, Stehtribüne in der Ostkurve |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Simon ↔ Harriet Moorhouse (34) | Café am Park; samstags beim Frühstück steht der zweite Kaffee da, bevor er fragt |
 | Simon ↔ Juliana Baron (43) | Empfang des Pflegeheims; sagt ihm jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat |
 
@@ -73,7 +73,7 @@
 | Esme ↔ Blumen Pendleton | Floristin seit der Gesellenprüfung 2022, Klosterbrunn gegenüber dem Krankenhaus |
 | Esme ↔ Firbrook HK, zweite Mannschaft | Rückraum rechts, Linkshänderin, mit der 87; Training montags und donnerstags |
 | Esme ↔ Freie evangelische Gemeinde | Kindergottesdienst mit Maïka, Dessert für den langen Tisch am letzten Sonntag im Monat |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Esme ↔ Katell Beaton (54) | Goldschmiede in der Zunftgasse; schließt morgens auf, wenn Esme vorbeigeht, und prüft mit einem Blick, ob die Ohrringe zum Outfit passen |
 | Esme ↔ Rania LeBlanc (28) | Café La Brioche unter ihrer Wohnung; stellt morgens die Stühle hinaus und ruft ihr nach, dass ihr Outfit für das Wetter zu kalt ist |
 
@@ -92,7 +92,7 @@
 | Justine → Harriet Moorhouse | ihre Lehrmeisterin, Konditorlehre 2016–2019 im Café am Park; heute ab und zu ein Besuch „zum Spionieren“ |
 | Justine ↔ Café Justine | Inhaberin seit Frühjahr 2023, Litumaraplatz 4; zwei Teilzeitkräfte, eine davon Mira |
 | Justine ↔ das Fahrerlager | Kaffeewagen an den Rennwochenenden von Juni bis September, mit Mira |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Justine ↔ Cian Keane (41) | Kneipe Zum Säumer am Litumaraplatz; sperrt manchmal gerade ab, wenn sie um fünf auslädt: er sagt „Gute Nacht“, sie „Guten Morgen“ |
 | Justine ↔ Hazel Le Bris (19) | Zeitungsbotin in Glenhaven; um Viertel vor fünf kreuzen sie sich an der Blandovikastraße, und die Zeitung landet direkt in Justines Hand |
 
@@ -114,7 +114,7 @@
 | **Bekanntschaften** | |
 | Maëlle → Jan G. Sund | führt den Lauftreff des Laufclubs Wiek donnerstags an |
 | Maëlle → Candlewick HC | geht allein zu den Spielen in der Arena, für sich |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Maëlle ↔ Roman Tisch (57) | Maler im Netzschuppen der Altwiek; steht morgens um neun an der Staffelei, wenn sie vorbeigeht; sie hat sich schon dreimal am Bootssteg wiedergefunden, jedes Mal mit einem anderen Mann |
 | Maëlle ↔ Flann Mendel (67) | Nachbar in der Bunten Reihe; prüft jeden Morgen über den Zaun, ob die Rosen der Besitzerin noch leben, und meldet es ihr |
 
@@ -137,7 +137,7 @@
 | Tristan ↔ Eileen Cloutier | Küsterin der Blockkirche |
 | Tristan ↔ Brett Rowe | hängt im Advent auch an Tristans Veranda die Lichterketten auf |
 | die Älteren im Dorf → Tristan | rufen ihn, wenn der Fernseher nicht geht |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Tristan ↔ Mylène Paradis (46) | Ranch am Biberweiher; ruft ihm vom Zaun zu, er solle den Hund an der Leine lassen, obwohl Nuka immer an der Leine ist |
 | Tristan ↔ Quentin Simard (36) | geht mit seinem Hund Brot am Biberweiher; Brot und Nuka sind dicke Freunde, die beiden Männer kennen nur die Namen der Hunde |
 
@@ -159,7 +159,7 @@
 | Rhiannon ↔ Frédérique MacRae (25) | hat ihr den Blumen-Sleeve und den Espressokocher gestochen |
 | Rhiannon ↔ Marga Rine | Feinkost am Kai; bezieht die Butter vom Hof |
 | Rhiannon → Iolo Asselin | Schäfer und Hundeführer; bei ihm hat der Hof die Hütehunde gekauft, Rhiannon hat bei ihm gelernt, mit ihnen zu arbeiten |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Rhiannon ↔ Misty Toe (29) | Floristin auf dem Wochenmarkt; hält ihr den Platz frei, wenn der Wagen spät kommt, und bekommt dafür jedes Mal ein Stück Käse |
 | Rhiannon ↔ Loïc Buchanan (52) | Fahrer des Milchsammelwagens; hupt an der Hofeinfahrt zweimal, und Bran rennt ihm bis zur Straße entgegen |
 
@@ -183,7 +183,7 @@
 | **Bekanntschaften** | |
 | Cilian ↔ Kyle Giguère (28) | über Rhiannon; im Frühjahr mit im Stall |
 | Cilian ↔ Ariane Dufour (23) | über Rhiannon; abends manchmal am Küchentisch |
-| **Am Weg** *(Entwurf)* | |
+| **Am Weg** | |
 | Cilian ↔ Aron Rioux (39) | Autohaus Rioux; Cilian holt dort seine Ersatzteile, und Rioux verkauft ihm keins, ohne zu fragen, woran er gerade baut |
 | Cilian ↔ Johanne Boudreau (60) | Kartoffeln vom Wochenmarkt; gibt ihm jeden Samstag einen Sack für den Hof mit und will nie Geld dafür |
 
@@ -197,4 +197,4 @@ Personen aus dem Umfeld, die mehrere der sieben berühren (ausgeführt im [[Priv
 | Frédérique MacRae (25) | Esme, Rhiannon |
 | Mira Babineau (21) | Justine, Simon (am Kaffeewagen) |
 | Ariane Dufour (23) | Rhiannon, Cilian |
-| Harriet Moorhouse (34) *(Entwurf)* | Justine (Lehrmeisterin), Simon (am Weg) |
+| Harriet Moorhouse (34) | Justine (Lehrmeisterin), Simon (am Weg) |

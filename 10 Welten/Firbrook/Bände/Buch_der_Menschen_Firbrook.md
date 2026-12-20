@@ -166,7 +166,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Gerd Nehr (66), Hobbygärtner** — pensionierter Gärtner der Stadt, pflegt ungefragt die öffentlichen Gärten in den Blöcken, als wären sie seine. Hat zu jedem Obstbaum eine Meinung und zu jedem Kind, das Äpfel klaut, eine noch bessere.
 
-**Rania LeBlanc (28), Café La Brioche** *(Entwurf)* — stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.
+**Rania LeBlanc (28), Café La Brioche** — stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.
 
 **Käthe MacDonald (85), Bewohnerin** — sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Wohnt im ersten Stock der Zunftgasse 14, über dem Café La Brioche; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.
 
@@ -537,7 +537,7 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Annette Coates (61), Weberin im Nebenhaus** — webt Läufer und Decken in den Farben der Bunten Reihe und hat für jedes Haus ihrer Straße schon einen gemacht. Zeigt den Kindern der Kita einmal im Jahr den Webstuhl, und jedes Kind darf einen Faden einlegen.
 
-**Flann Mendel (67), Nachbar in der Bunten Reihe** *(Entwurf)* — wohnt seit seiner Kindheit in der Straße und kennt jeden Garten. Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin.
+**Flann Mendel (67), Nachbar in der Bunten Reihe** — wohnt seit seiner Kindheit in der Straße und kennt jeden Garten. Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin.
 
 **Leanne McArthur (48), Pflegerin im Krankenhaus über dem Kanal** — fährt zu jedem Nachtdienst mit dem Rad über die Brücke am Aubry-Ring und kommt morgens heim, wenn die Schüler kommen. Schläft am Vormittag in der Glasveranda, weil es dort am stillsten ist, und die ganze Straße weiß das.
 
@@ -768,7 +768,7 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Caryl Patterson (57), Käsermeisterin der Molkerei der Höfe** — leitet die Molkerei der Genossenschaft der Höfe von Kessel und Vorland, Milch, Butter und Käse. Im Advent mit einem Stand auf dem Markt am Bahnhof.
 
-**Loïc Buchanan (52), Fahrer des Milchsammelwagens** *(Entwurf)* — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
+**Loïc Buchanan (52), Fahrer des Milchsammelwagens** — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
 
 **Yumi Vachon (42), Getränkehandel Vachon** — beliefert die Wirtshäuser mit dem Bier der Klosterbrauerei und dem Wasser aus der Quelle. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
@@ -1302,7 +1302,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Pascale Robichaud (51), Leiterin des Pflegeheims** — führt das Haus mit rund 80 Plätzen und kennt jeden Bewohner beim Vornamen. Hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
 
-**Juliana Baron (43), Empfang des Pflegeheims** *(Entwurf)* — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.
+**Juliana Baron (43), Empfang des Pflegeheims** — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.
 
 **Isabelle Bertrand (50), Apotheke im Versorgungszentrum** — versorgt die Praxen, das Pflegeheim und die halbe Stadt. Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst.
 

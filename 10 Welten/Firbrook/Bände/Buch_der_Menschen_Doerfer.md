@@ -34,7 +34,7 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Cillian Hiscock (10), Schüler** — fährt jeden Morgen mit der Linie 2 zur Grundschule in die Stadt und steigt immer in den ersten Wagen, „damit ich zuerst da bin“. Will Streckenposten werden und übt das Fahnenschwenken mit einem Geschirrtuch.
 
-**Hazel Le Bris (19), Zeitungsbotin** *(Entwurf)* — trägt vor dem Studium die Zeitungen durch Glenhaven aus. Gibt Justine Charbonneau die ihre um Viertel vor fünf direkt in die Hand statt in den Kasten.
+**Hazel Le Bris (19), Zeitungsbotin** — trägt vor dem Studium die Zeitungen durch Glenhaven aus. Gibt Justine Charbonneau die ihre um Viertel vor fünf direkt in die Hand statt in den Kasten.
 
 **Keith Ulfsson (91), Förster im Ruhestand** — hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben. Wohnt bei seiner Tochter am Ende der Blandovikastraße, wo die Passstraße beginnt, sitzt auf der Bank vor dem Haus und zählt die Autos, die zu hoch hinauffahren. Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede.
 
@@ -91,7 +91,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium** — fährt die Formelserie des Automobilclubs Salzpass und spielt Cello in der Musikschule (Vereinsbuch Motorsport).
 
-**Quentin Simard (36), Schichtarbeiter im Heizkraftwerk** *(Entwurf)* — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.
+**Quentin Simard (36), Schichtarbeiter im Heizkraftwerk** — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.
 
 
 ### Höfe
