@@ -10,6 +10,11 @@ besetzung:
   - FB-P-00849 Simon Bartel
   - FB-P-00627 Linus Haddad
   - FB-P-00505 Iker Domínguez
+  - FB-P-00434 Freya Nilsson
+  - FB-P-00682 Mateo Gallagher
+  - FB-P-00459 Giulia Rossi
+  - FB-P-00506 Ilan Cohen
+  - FB-P-00208 Alistair Cameron
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -94,3 +99,48 @@ Simon steigt auf der Beifahrerseite ein, die Schulter an Ikers, zieht die Tür z
 Das Falttor ist schon oben, Iker hat am Pfeiler den Tortaster gedrückt, bevor er einstieg, und die Rundumleuchte über dem Tor wirft ihr Licht über den Vorplatz. Der Schnee dort färbt sich für einen Moment blau, dann orange, dann wieder blau. Das TLF rollt aus der Halle, bremst kurz vor der Straße und biegt auf den Aubry-Ring.
 
 *0:44 Uhr.*
+
+---
+
+*Eannaplatz · 0:41 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg*
+
+Das HLF biegt um 0:41 Uhr auf den Eannaplatz, die Rundumleuchten legen blaues Licht auf das rot-weiße Fachwerk. Die Laternen von 1885 brennen und halten kleine Kegel in den Schnee. Hinter dem Rautenturm der Feldkirche hängt der Himmel bedeckt und dunkel.
+
+An der Bank vor dem Wirtshaus qualmt eine Mülltonne, über dem Rand flackert ein schmaler orangefarbener Streifen. In der Tür des Wirtshauses steht Alistair Cameron in Strickjacke und Hausschuhen und schwenkt eine Taschenlampe, als könnte man ihn sonst übersehen.
+
+Freya ist als Erste draußen, der Helm sitzt schief über dem Dutt. „Sie haben angerufen?“
+
+„Ich wollte nur abschließen“, sagt Alistair. „Es hat erst nur geraucht. Dann hat es gezüngelt.“
+
+„Gut, dass Sie nicht selbst mit dem Schnee losgegangen sind. Bleiben Sie bitte in der Tür.“
+
+Dann dreht sie sich zu ihrem Trupp. „Giulia, Ilan: Die Mülltonne an der Bank brennt. Ihr nehmt ein C-Rohr, geht über den Platz vor und löscht sie. Mateo, Wasser aus dem Tank, einen Hydranten brauchen wir dafür nicht.“
+
+Ilan rollt die Schlauchleitung ab, ohne auf die Nummern zu sehen, und weiß doch bei jedem Stück, welches es ist. Giulia nimmt das Strahlrohr, geht in die Hocke und prüft den Stand im Schnee. Dann hebt sie die Hand.
+
+„Erstes C-Rohr Wasser marsch!“
+
+Mateo steht am Pumpenstand und legt den Hebel um. Die Leitung füllt sich mit einem tiefen Rucken, und der Strahl fährt mit einem Zischen in die Tonne. Weißer Dampf steigt auf, riecht nach nassem Plastik und kaltem Rauch, und der orangefarbene Streifen verschwindet in zwei Atemzügen.
+
+„Erstes C-Rohr Wasser halt!“
+
+Es wird still. Nur der Dampf zieht langsam über die Bank und löst sich in der Kälte auf. Freya tritt heran und leuchtet mit der Lampe in die Tonne: eine schwarze, nasse Masse, nichts mehr, was glimmt. Sie tippt mit dem Haken den Deckel zu.
+
+„Das erinnert mich an die Tonne am Neumarkt“, sagt Mateo vom Pumpenstand her, „damals, als …“
+
+„Mateo, die kennen wir.“
+
+„Aber nicht das Ende.“
+
+„Das Ende kennen wir auch“, sagt Freya, und Ilan lacht lautlos in seinen Kragen.
+
+Alistair ist inzwischen in seinen Hausschuhen halb über die Schwelle getreten und hebt eine Kanne. „Wenn ihr fertig seid, steht der Tee bereit.“
+
+„Wir sind im Dienst.“
+
+„Dann steht er eben da“, sagt er und stellt die Kanne auf die Fensterbank, wo sie dampft.
+
+Von der Straße her schiebt sich blaues Licht über die Fachwerkhäuser, das TLF kommt.
+
+*0:45 Uhr.*
