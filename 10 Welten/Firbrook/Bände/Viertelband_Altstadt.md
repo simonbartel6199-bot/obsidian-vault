@@ -478,6 +478,20 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Der gedeckte Steg** (ST-13) | Paare | abends |
 | **Der Wallgarten** | Spaziergänger auf der Wallpromenade, Hunde, Jogger, im Winter Kinder beim Schneeburgenbau | morgens und nach Feierabend |
 
+### Die Jugend
+
+**Wo sie sitzen.** Auf dem Wehrgang der [[Stadtmauer mit vier Stadttoren (Neustadt)|Stadtmauer]] unter dem Ziegeldach zwischen Untertor und Westturm, und auf dem gedeckten Steg (ST-13), gleich neben den Paaren, die so tun, als sähen sie niemanden.
+
+**Was sie feiern.** Beim ersten Schnee eine Schneeballschlacht um Mitternacht im Wallgarten, Neustadt gegen [[Unterstadt]]; nach dem Abiball sehen sie vom Wehrgang aus die Sonne hinter den Bergen aufgehen.
+
+**Was geduldet wird.** Kreidebilder auf den Platten am [[Speicherufer]], bis der nächste Regen sie wegwischt; bis dahin werden sie fotografiert.
+
+**Wie sie heimkommen.** Kurz vor zwölf rennt man am [[Hauptplatz]] der letzten Bahn hinterher; wer sie verpasst, läuft, denn in der Mauer ist nichts weiter als zehn Minuten weg.
+
+**Was man sagt:**
+- „Auf dieser Mauer sitzt die Jugend seit 1203.“
+- „Die Nachtwächterführung zeigt die Jugendlichen inzwischen als Sehenswürdigkeit.“
+
 ### Der Tag
 
 - **Vor sechs** sind nur die Bäcker wach; aus den Backstuben riecht es nach Brot.

@@ -512,6 +512,20 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Wiesen am Burghügel** | die ganze Stadt beim Winterturnier | in den ersten Wintertagen |
 | **Gedenkstein der Sieben** | wer im April Blumen bringt | im April |
 
+### Die Jugend
+
+**Wo sie sitzen.** Auf den Bänken an der beleuchteten Einlasszone im [[Arenapark (Unterstadt)|Arenapark]] und auf der Trockenmauer an der Schafweide hinter den Hofblöcken.
+
+**Was sie feiern.** Am letzten Schultag lässt [[Gavin Hartley]] das Tor zum Freibad einmal im Jahr bis Mitternacht offen. Beim ersten Schnee fahren sie Schlitten auf den Wiesen am Burghügel, bevor das [[Winterturnier der Ritter|Winterturnier]] sie braucht.
+
+**Was geduldet wird.** Die Bank vor der Kirche am [[Dónalsplatz]] nach Mitternacht; der Pfarrer grüßt auf dem Heimweg. Und die Schafe über die Mauer füttern: Die Bauern wissen, wer es war, weil die Schafe dicker werden.
+
+**Wie sie heimkommen.** Nach einem Spiel in der Arena fahren die Bahnen dichter, und die ganze Unterstadt geht zusammen nach Hause.
+
+**Was man sagt:**
+- „Gavin Hartley kennt jeden seit dem Seepferdchen und grüßt nachts mit Namen.“
+- „Auf dem Burgweg gibt es mehr Liebeskummer als Kehren.“
+
 ### Der Tag
 
 - **Um sechs** brennt im Speicher der Ofen, und es riecht durch die Gassen von 1667 nach Brot; auf den Gehöften wird gemolken.

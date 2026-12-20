@@ -511,6 +511,19 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Hauptfriedhof** | Ältere an den Gräbern, Spaziergänger unter den Linden | vormittags |
 | **Leichtathletikstadion** | Vereine, Läufer, Schulklassen | nachmittags und am Wochenende |
 
+### Die Jugend
+
+**Wo sie sitzen.** Auf den Stufen vor der Torhalle der [[Isla-Hochschule]], bei der Isla mit der glänzenden Buchecke, und auf den Brücken am [[Mönchsufer]].
+
+**Was sie feiern.** Sobald der Teich im [[Kurpark (Klosterbrunn)|Kurpark]] im Winter freigegeben ist, laufen sie als Erste darauf Eis.
+
+**Was geduldet wird.** Picknick auf der Liegewiese am [[Krankenhaus (Klosterbrunn)|Krankenhaus]], bis der Hubschrauber landet.
+
+**Wie sie heimkommen.** Wer die letzte Linie 3 verpasst, läuft am Mönchsufer zurück, zwanzig Minuten bis zum Nordtor. Wer um zehn heimgeht, kommt der Nachtschicht des Krankenhauses entgegen, und man grüßt sich.
+
+**Was man sagt:**
+- „Im Pavillon spielt nachts eine Band, die tagsüber Kurgast ist.“
+
 ### Der Tag
 
 - **Um fünf** läuten die Torglocken des Klosters zur Vigil; in den Cottages ist noch alles dunkel, nur im Krankenhaus brennt Licht.

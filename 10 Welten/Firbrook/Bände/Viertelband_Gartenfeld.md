@@ -506,6 +506,19 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Die Ringbrücke** | Paare, Spaziergänger; der Aussichtspunkt des Viertels | abends |
 | **Am Lokschuppen** an den Fahrtagen | Kinder, Eisenbahnfreunde, Familien, die zusehen, wie die 24 001 auf der Drehscheibe gedreht wird | an den Fahrtagen des Dampfzugs |
 
+### Die Jugend
+
+**Wo sie sitzen.** Am Brunnen auf dem [[Bahnhof mit Bahnhofsplatz (Gartenfeld)|Bahnhofsplatz]], wenn um 23 Uhr der letzte RE weg ist; in einem der Miniwälder im Wohngebiet, den alle nur „den Wald“ nennen; und am Zaun vom [[Lokschuppen mit Drehscheibe am Bahnhof (Gartenfeld)|Lokschuppen]].
+
+**Was sie feiern.** Beim ersten Schnee fahren sie Schlitten die Rampe der Ringbrücke hinunter: zehn Meter, die längste Abfahrt von Gartenfeld.
+
+**Was geduldet wird.** Die Liegestühle am [[Gervaiskai und Idriskai|Gervaiskai]] nach Ladenschluss; das Café stellt sie morgens zurück. Und die Lauben der Kleingärten: Wer den Schlüssel vom Opa hat, hat das Partyhaus.
+
+**Wie sie heimkommen.** Von der Bahn am Aubry-Ring sind es an den Rand des Wohngebiets noch bis zu zwanzig Minuten zu Fuß durch die Gärten.
+
+**Was man sagt:**
+- „Im Miniwald verläuft sich jeder einmal.“
+
 ### Der Tag
 
 - **Vor sechs** leuchtet nur die Bahnhofsuhr; die ersten Pendler warten auf den ersten Zug, in der Bäckerei Fontaine brennt Licht.

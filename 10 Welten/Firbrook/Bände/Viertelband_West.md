@@ -431,6 +431,20 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Der Wiekenahorn** am Ende des Bootswegs | Spaziergänger, Paare, Familien, Kinder zum Baden in der Firwater | sonntags und an Sommerabenden |
 | **Räucherei Eriksson** | Leute aus der ganzen Stadt, die freitags vor neun da sein müssen | donnerstags bis samstags |
 
+### Die Jugend
+
+**Wo sie sitzen.** Im hölzernen Fischerboot auf dem Spielplatz in der [[Bunte Reihe (Fischerwiek)|Bunten Reihe]], abends von Sechzehnjährigen besetzt, und auf der Treppe vor dem Jugendzentrum, wenn es zu hat.
+
+**Was sie feiern.** Nach der [[Mittsommer in der Fischerwiek|Mittsommerfeier]] springt man um Mitternacht in die Firwater. Beim ersten Schnee gibt es eine Schneeballschlacht auf dem Sportplatz am [[Schulzentrum der Agatha-MacCorquodale-Schulen (Fischerwiek)|Schulzentrum]], Oberstufe gegen Unterstufe.
+
+**Was geduldet wird.** Bandprobe im Jugendzentrum bei offenem Fenster, bis zehn. Baden am [[Wiekenahorn]] nach Sonnenuntergang.
+
+**Wie sie heimkommen.** Die letzte Linie 2 sammelt am Schulzentrum die halbe Stadt ein und heißt bei allen „die Jugendzentrumsbahn“. Die aus der Wiek laufen, die Wiek ist flach: gut zwanzig Minuten vom Westtor.
+
+**Was man sagt:**
+- „In der Wiek riecht sogar der erste Kuss nach Räucherfisch.“
+- „Am Wiekenahorn stehen mehr Namen als im Telefonbuch.“
+
 ### Der Tag
 
 - **Vor sieben** riecht es in der Altwiek nach Rauch aus der Räucherei, an der Sveinssonstraße nach Brot; die Gärten sind still.

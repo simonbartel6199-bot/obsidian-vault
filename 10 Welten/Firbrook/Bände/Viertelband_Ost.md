@@ -503,6 +503,19 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Muirnes Trift** | Spaziergänger, Läufer, Kinder bei den Ziegen | abends und sonntags |
 | **Kirchhof der Feldkirche** | Ältere an den Gräbern, an Allerseelen ganz Kirchacker | vormittags, am 2. November abends |
 
+### Die Jugend
+
+**Wo sie sitzen.** Am [[Monument der Totenmatten (Kirchacker)|Monument]] auf der [[Festwiese (Kirchacker)|Festwiese]], am Zaun der Ziegenweide an [[Muirnes Trift]] und am Zaun vom Acker, wenn im [[Stadion (Kirchacker)|Stadion]] trainiert wird.
+
+**Was sie feiern.** Nach dem letzten Heimspiel der Saison läuft man einmal barfuß über die Festwiese. Beim ersten Schnee ziehen sie sich auf Schlitten rund um das Monument, bis es dunkel wird.
+
+**Was geduldet wird.** Nach dem Sommerkonzert des Jugendzentrums wird auf der Festwiese gezeltet.
+
+**Wie sie heimkommen.** Die Linie 2 fährt an der Senovirastraße bis zur Festwiese; wer sie verpasst, läuft vom Osttor eine knappe halbe Stunde.
+
+**Was man sagt:**
+- „In Kirchacker lernen die Kinder zuerst ‚Tor!‘ und dann ‚Mama‘.“
+
 ### Der Tag
 
 - **Um sechs** brennt beim Bäcker am Eannaplatz das Licht, im Pflegeheim wechselt die Schicht, und auf den Höfen meckern die Ziegen.
