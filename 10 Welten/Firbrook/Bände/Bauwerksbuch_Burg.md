@@ -1051,7 +1051,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 
 ***Die Rüstung des Eporedorix** (Kelten, Kessel)*
 
-Die Rüstung des Fürsten, der 1253 von Osten heimkehrte und den Hang der Totenmatten hinabritt. Sie ist die schlichteste der drei und zeigt am wenigsten Zierde.
+Die Rüstung des Fürsten, der 1253 den Hang der Totenmatten hinabritt. Sie ist die schlichteste der drei und zeigt am wenigsten Zierde.
 
 - **Kettenhemd:** dunkel, aus geschwärzten Eisenringen, knielang, mit geschlitztem Saum zum Reiten und Kettenhaube. Gewicht etwa 12 kg. Die Ringe sind an der rechten Schulter und an der Hüfte mehrfach geflickt, mit helleren Ringen, die man nie nachgedunkelt hat.
 - **Waffenrock:** ungefärbtes graues Leinen, ohne Wappen. Auf der Brust ein verwaschenes Leinenkreuz, wie es die Heimkehrer aus der Fremde trugen. Am Saum von Schlamm und Reif steif und fleckig, nie gereinigt.
@@ -1065,7 +1065,7 @@ Die Rüstung des Fürsten, der 1253 von Osten heimkehrte und den Hang der Totenm
 Die Rüstung des Ritters, der unter seinem Banner fiel. Sie ist die einzige der drei, in der noch der Tod des Trägers sichtbar ist.
 
 - **Kettenhemd:** helle, polierte Ringe, bis zu den Knien, mit Kettenfäustlingen. Gewicht etwa 12 kg. Quer durch den Leib ein klaffender Riss, wo Brigomaros' Lanze durchfuhr, bewusst nicht geschlossen.
-- **Waffenrock:** weißes Leinen, auf Brust und Rücken das rote Kreuz. Auf der rechten Seite ein dunkler Fleck, der nie ausgewaschen wurde und in das Rot des Kreuzes übergeht.
+- **Waffenrock:** weißes Leinen, auf Brust und Rücken das rote Kreuz, sein Zeichen in der Schlacht. Auf der rechten Seite ein dunkler Fleck, der nie ausgewaschen wurde und in das Rot des Kreuzes übergeht.
 - **Helm:** Topfhelm mit senkrechtem und waagerechtem Balken, ein Kreuz aus Eisen. Höhe etwa 28 cm, Gewicht etwa 2,5 kg. Seitlich eine Delle.
 - **Mantel:** roter Wollmantel mit zwei Spangen aus Bronze. Der Saum ist schlammverkrustet.
 - **Schild:** spitz, Lindenholz mit Leder, weiß, mit rotem Kreuz bemalt. Ein Splitter fehlt am oberen Rand, wo der Schild entzweigeschlagen wurde.
