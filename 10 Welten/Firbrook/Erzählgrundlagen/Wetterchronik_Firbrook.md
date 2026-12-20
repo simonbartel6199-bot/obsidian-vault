@@ -21,7 +21,7 @@ Was die Geschichte über das Wetter erzählt, steht hier und gilt; die Tage dana
 
 <!-- ab hier erzeugt von Werkzeuge/wetter.py -->
 
-*Stand: alle Tage bis Mo 21.12.2026; gerechnet ab dem 01.09.2026.*
+*Stand: alle Tage bis Sa 19.12.2026; gerechnet ab dem 01.09.2026.*
 
 *Vorland: ein bis zwei Grad wärmer, halb so viel Neuschnee; Gebirge: je 100 m Höhe ca. 0,6 °C kälter.*
 
@@ -137,5 +137,3 @@ Was die Geschichte über das Wetter erzählt, steht hier und gilt; die Tage dana
 | Do 17.12.2026 | starker Schneefall | −5 °C / 0 °C | 10 mm | 16 cm | 118 cm / 38 cm | mäßig aus West |  |
 | Fr 18.12.2026 | klar | −6 °C / 3 °C | – | – | 112 cm / 33 cm | windstill | Nebel im Kessel bis 10:00 Uhr |
 | Sa 19.12.2026 | klar | −9 °C / 0 °C | – | – | 108 cm / 32 cm | windstill |  |
-| So 20.12.2026 | bedeckt, trocken | −7 °C / −3 °C | – | – | 105 cm / 31 cm | windstill |  |
-| Mo 21.12.2026 | bedeckt, trocken | −5 °C / −1 °C | – | – | 102 cm / 30 cm | windstill |  |

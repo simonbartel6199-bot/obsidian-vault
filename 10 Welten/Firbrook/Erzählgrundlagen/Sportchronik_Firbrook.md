@@ -27,13 +27,13 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 # Saison 2026/27
 
-*Stand: alle Spiele bis Mo 21.12.2026, 06:30 Uhr.*
+*Stand: alle Spiele bis Sa 19.12.2026.*
 
 ---
 
 ## 1 · Fußball · NFL, Männer
 
-### Tabelle *(Stand Spieltag 18)*
+### Tabelle *(Stand Spieltag 17, Spieltag 18 noch nicht ganz gespielt)*
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
@@ -44,15 +44,15 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | 5 | AS Belmaris | 18 | 7 | 6 | 5 | 20:17 | +3 | 27 |
 | 6 | VfB Altenhafen | 18 | 8 | 3 | 7 | 23:24 | -1 | 27 |
 | 7 | Halbrook Rangers | 18 | 7 | 5 | 6 | 25:19 | +6 | 26 |
-| 8 | Racing Saint-Aldric | 18 | 8 | 2 | 8 | 21:24 | -3 | 26 |
-| 9 | Stonehaven County | 18 | 7 | 4 | 7 | 19:19 | +0 | 25 |
-| 10 | Bergfelder SC | 18 | 5 | 7 | 6 | 17:16 | +1 | 22 |
-| 11 | Port Lismore United | 18 | 5 | 6 | 7 | 15:17 | -2 | 21 |
-| 12 | Tarnmouth Swifts | 18 | 6 | 3 | 9 | 17:20 | -3 | 21 |
-| 13 | FC Lindwijk | 18 | 6 | 3 | 9 | 25:30 | -5 | 21 |
+| 8 | Stonehaven County | 18 | 7 | 4 | 7 | 19:19 | +0 | 25 |
+| 9 | Racing Saint-Aldric | 17 | 8 | 1 | 8 | 21:24 | -3 | 25 |
+| 10 | Bergfelder SC | 17 | 5 | 7 | 5 | 16:13 | +3 | 22 |
+| 11 | Tarnmouth Swifts | 18 | 6 | 3 | 9 | 17:20 | -3 | 21 |
+| 12 | FC Lindwijk | 18 | 6 | 3 | 9 | 25:30 | -5 | 21 |
+| 13 | Port Lismore United | 17 | 5 | 5 | 7 | 15:17 | -2 | 20 |
 | 14 | Corrbridge City | 18 | 4 | 3 | 11 | 15:27 | -12 | 15 |
 | 15 | Glenrowan Thistle | 18 | 3 | 5 | 10 | 20:34 | -14 | 14 |
-| 16 | IF Skarvik | 18 | 2 | 6 | 10 | 16:29 | -13 | 12 |
+| 16 | IF Skarvik | 17 | 1 | 6 | 10 | 13:28 | -15 | 9 |
 
 ### Ergebnisse
 
@@ -200,8 +200,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | Sa 19.12.2026 | 18:30 | 18 | SV Hohenstein 08 | Corrbridge City | 2:1 |
 | Sa 19.12.2026 | 18:30 | 18 | Stonehaven County | Olympique Val d'Orsenne | 1:1 |
 | Sa 19.12.2026 | 18:30 | 18 | Tarnmouth Swifts | Firbrook Athletic 1900 | 1:2 |
-| So 20.12.2026 | 13:30 | 18 | Racing Saint-Aldric | Port Lismore United | 0:0 |
-| So 20.12.2026 | 15:30 | 18 | IF Skarvik | Bergfelder SC | 3:1 |
 
 ### Spielverläufe Firbrook Athletic 1900
 
@@ -228,26 +226,26 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 ## 2 · Fußball · WFC, Frauen
 
-### Tabelle *(Stand Spieltag 18)*
+### Tabelle *(Stand Spieltag 17)*
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
-| 1 | AS Belmaris | 18 | 14 | 3 | 1 | 45:17 | +28 | 45 |
-| 2 | Kilbrannan Rovers | 18 | 12 | 3 | 3 | 44:16 | +28 | 39 |
-| 3 | Firbrook Athletic | 18 | 10 | 5 | 3 | 33:10 | +23 | 35 |
-| 4 | SC Westerdiek | 18 | 9 | 5 | 4 | 32:18 | +14 | 32 |
-| 5 | Corrbridge City | 18 | 9 | 5 | 4 | 28:18 | +10 | 32 |
-| 6 | TSV Kaltenbrunn | 18 | 8 | 4 | 6 | 27:21 | +6 | 28 |
-| 7 | Ravnsholm BK | 18 | 7 | 6 | 5 | 34:25 | +9 | 27 |
-| 8 | Ardnish Saints | 18 | 7 | 4 | 7 | 26:27 | -1 | 25 |
-| 9 | VV Oosterveld | 18 | 7 | 2 | 9 | 24:19 | +5 | 23 |
-| 10 | Lochgarry Harriers | 18 | 6 | 5 | 7 | 20:27 | -7 | 23 |
-| 11 | Ellingford Corinthians | 18 | 5 | 6 | 7 | 18:30 | -12 | 21 |
-| 12 | Dunmorie Albion | 18 | 6 | 3 | 9 | 19:33 | -14 | 21 |
-| 13 | US Val-Brémont | 18 | 5 | 4 | 9 | 15:30 | -15 | 19 |
-| 14 | Kilmara Shamrocks | 18 | 1 | 7 | 10 | 18:38 | -20 | 10 |
-| 15 | Sporting Lamarelle | 18 | 2 | 3 | 13 | 13:37 | -24 | 9 |
-| 16 | Eintracht Brühlstedt | 18 | 2 | 3 | 13 | 13:43 | -30 | 9 |
+| 1 | AS Belmaris | 17 | 13 | 3 | 1 | 43:16 | +27 | 42 |
+| 2 | Kilbrannan Rovers | 17 | 11 | 3 | 3 | 40:15 | +25 | 36 |
+| 3 | Firbrook Athletic | 17 | 9 | 5 | 3 | 28:10 | +18 | 32 |
+| 4 | SC Westerdiek | 17 | 8 | 5 | 4 | 29:17 | +12 | 29 |
+| 5 | Corrbridge City | 17 | 8 | 5 | 4 | 24:18 | +6 | 29 |
+| 6 | Ravnsholm BK | 17 | 7 | 6 | 4 | 34:21 | +13 | 27 |
+| 7 | TSV Kaltenbrunn | 17 | 7 | 4 | 6 | 22:20 | +2 | 25 |
+| 8 | VV Oosterveld | 17 | 7 | 2 | 8 | 23:17 | +6 | 23 |
+| 9 | Ardnish Saints | 17 | 6 | 4 | 7 | 24:27 | -3 | 22 |
+| 10 | Ellingford Corinthians | 17 | 5 | 6 | 6 | 18:28 | -10 | 21 |
+| 11 | Dunmorie Albion | 17 | 6 | 3 | 8 | 18:29 | -11 | 21 |
+| 12 | Lochgarry Harriers | 17 | 5 | 5 | 7 | 19:27 | -8 | 20 |
+| 13 | US Val-Brémont | 17 | 5 | 4 | 8 | 14:25 | -11 | 19 |
+| 14 | Kilmara Shamrocks | 17 | 1 | 7 | 9 | 18:37 | -19 | 10 |
+| 15 | Sporting Lamarelle | 17 | 2 | 3 | 12 | 13:32 | -19 | 9 |
+| 16 | Eintracht Brühlstedt | 17 | 2 | 3 | 12 | 12:40 | -28 | 9 |
 
 ### Ergebnisse
 
@@ -389,14 +387,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | So 13.12.2026 | 14:00 | 17 | Lochgarry Harriers | Ravnsholm BK | 0:3 |
 | So 13.12.2026 | 14:00 | 17 | US Val-Brémont | SC Westerdiek | 0:0 |
 | So 13.12.2026 | 14:00 | 17 | VV Oosterveld | Dunmorie Albion | 0:1 |
-| So 20.12.2026 | 14:00 | 18 | Corrbridge City | Ravnsholm BK | 4:0 |
-| So 20.12.2026 | 14:00 | 18 | Eintracht Brühlstedt | SC Westerdiek | 1:3 |
-| So 20.12.2026 | 14:00 | 18 | Ellingford Corinthians | Ardnish Saints | 0:2 |
-| So 20.12.2026 | 14:00 | 18 | Firbrook Athletic | Sporting Lamarelle | 5:0 |
-| So 20.12.2026 | 14:00 | 18 | Kilbrannan Rovers | Dunmorie Albion | 4:1 |
-| So 20.12.2026 | 14:00 | 18 | Lochgarry Harriers | Kilmara Shamrocks | 1:0 |
-| So 20.12.2026 | 14:00 | 18 | US Val-Brémont | TSV Kaltenbrunn | 1:5 |
-| So 20.12.2026 | 14:00 | 18 | VV Oosterveld | AS Belmaris | 1:2 |
 
 ### Spielverläufe Firbrook Athletic
 
@@ -417,7 +407,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 - **So 29.11.2026, 14:00 Uhr · Dunmorie Albion – Firbrook Athletic 0:3** · Halbzeit 0:2 · 9. Fiadh Nolan 0:1 · 26. Fiadh Nolan 0:2 · 56. Fiadh Nolan 0:3
 - **So 06.12.2026, 14:00 Uhr · Firbrook Athletic – Corrbridge City 3:0** · Halbzeit 3:0 · 4. Fiadh Nolan 1:0 · 12. Ama Owusu 2:0 · 31. Fiadh Nolan 3:0
 - **Sa 12.12.2026, 14:00 Uhr · AS Belmaris – Firbrook Athletic 2:1** · Halbzeit 0:0 · 50. Saoirse Keane 0:1 · 57. 1:1 · 64. 2:1
-- **So 20.12.2026, 14:00 Uhr · Firbrook Athletic – Sporting Lamarelle 5:0** · Halbzeit 3:0 · 15. Ama Owusu 1:0 · 34. Saoirse Keane 2:0 · 42. Yui Tanaka 3:0 · 58. Lowri Daly 4:0 · 78. Fiadh Nolan 5:0
 
 ---
 
@@ -429,17 +418,17 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 |---|---|---|---|---|---|---|---|---|
 | 1 | Firbrook HK | 15 | 12 | 0 | 3 | 472:391 | +81 | 24:6 |
 | 2 | HSG Hohenstein | 15 | 11 | 0 | 4 | 453:392 | +61 | 22:8 |
-| 3 | IK Skarvik | 15 | 11 | 0 | 4 | 455:412 | +43 | 22:8 |
-| 4 | HC Westerdiek | 15 | 10 | 2 | 3 | 441:402 | +39 | 22:8 |
+| 3 | HC Westerdiek | 15 | 10 | 2 | 3 | 441:402 | +39 | 22:8 |
+| 4 | IK Skarvik | 14 | 10 | 0 | 4 | 425:388 | +37 | 20:8 |
 | 5 | SG Altenhafen | 15 | 9 | 1 | 5 | 429:412 | +17 | 19:11 |
-| 6 | Halbrook Harriers | 15 | 8 | 2 | 5 | 446:413 | +33 | 18:12 |
+| 6 | Halbrook Harriers | 14 | 7 | 2 | 5 | 412:385 | +27 | 16:12 |
 | 7 | Val d'Orsenne Handball | 15 | 7 | 2 | 6 | 426:443 | -17 | 16:14 |
-| 8 | TV Bergfeld 1885 | 15 | 7 | 1 | 7 | 422:408 | +14 | 15:15 |
-| 9 | Kilbrannan Handball Club | 15 | 7 | 0 | 8 | 426:411 | +15 | 14:16 |
-| 10 | Port Lismore Mariners | 15 | 7 | 0 | 8 | 433:447 | -14 | 14:16 |
+| 8 | TV Bergfeld 1885 | 14 | 7 | 1 | 6 | 398:378 | +20 | 15:13 |
+| 9 | Port Lismore Mariners | 15 | 7 | 0 | 8 | 433:447 | -14 | 14:16 |
+| 10 | Kilbrannan Handball Club | 14 | 6 | 0 | 8 | 394:386 | +8 | 12:16 |
 | 11 | HV Lindwijk | 14 | 6 | 0 | 8 | 381:395 | -14 | 12:16 |
-| 12 | US Saint-Aldric | 15 | 5 | 1 | 9 | 411:438 | -27 | 11:19 |
-| 13 | Tarnmouth Handball | 15 | 5 | 1 | 9 | 407:446 | -39 | 11:19 |
+| 12 | US Saint-Aldric | 14 | 5 | 1 | 8 | 386:406 | -20 | 11:17 |
+| 13 | Tarnmouth Handball | 14 | 5 | 1 | 8 | 379:412 | -33 | 11:17 |
 | 14 | Glenrowan Wolves | 15 | 4 | 1 | 10 | 401:454 | -53 | 9:21 |
 | 15 | Stonehaven HC | 15 | 3 | 0 | 12 | 405:468 | -63 | 6:24 |
 | 16 | Ravnsholm HK | 14 | 1 | 1 | 12 | 355:431 | -76 | 3:25 |
@@ -564,9 +553,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | Fr 18.12.2026 | 19:30 | 15 | SG Altenhafen | Glenrowan Wolves | 31:22 |
 | Sa 19.12.2026 | 17:00 | 15 | HC Westerdiek | HSG Hohenstein | 24:28 |
 | Sa 19.12.2026 | 19:30 | 15 | Firbrook HK | Stonehaven HC | 36:28 |
-| So 20.12.2026 | 15:00 | 15 | Kilbrannan Handball Club | US Saint-Aldric | 32:25 |
-| So 20.12.2026 | 15:00 | 15 | Tarnmouth Handball | Halbrook Harriers | 28:34 |
-| So 20.12.2026 | 17:00 | 15 | TV Bergfeld 1885 | IK Skarvik | 24:30 |
 
 ### Spielverläufe Firbrook HK
 
@@ -594,22 +580,22 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
-| 1 | HC Westerdiek | 15 | 14 | 0 | 1 | 475:398 | +77 | 28:2 |
-| 2 | HSG Hohenstein | 15 | 12 | 1 | 2 | 484:404 | +80 | 25:5 |
+| 1 | HC Westerdiek | 14 | 13 | 0 | 1 | 448:378 | +70 | 26:2 |
+| 2 | HSG Hohenstein | 14 | 11 | 1 | 2 | 452:377 | +75 | 23:5 |
 | 3 | IK Skarvik | 15 | 10 | 3 | 2 | 451:392 | +59 | 23:7 |
-| 4 | TV Bergfeld 1885 | 15 | 11 | 0 | 4 | 450:415 | +35 | 22:8 |
-| 5 | SG Altenhafen | 14 | 10 | 1 | 3 | 430:356 | +74 | 21:7 |
+| 4 | SG Altenhafen | 14 | 10 | 1 | 3 | 430:356 | +74 | 21:7 |
+| 5 | TV Bergfeld 1885 | 14 | 10 | 0 | 4 | 418:393 | +25 | 20:8 |
 | 6 | Glenrowan Wolves | 15 | 9 | 2 | 4 | 440:431 | +9 | 20:10 |
 | 7 | US Saint-Aldric | 14 | 7 | 1 | 6 | 401:409 | -8 | 15:13 |
 | 8 | Firbrook HK | 15 | 6 | 3 | 6 | 435:444 | -9 | 15:15 |
 | 9 | HV Lindwijk | 15 | 7 | 0 | 8 | 439:431 | +8 | 14:16 |
 | 10 | Halbrook Harriers | 15 | 5 | 2 | 8 | 448:442 | +6 | 12:18 |
-| 11 | Port Lismore Mariners | 15 | 4 | 0 | 11 | 397:435 | -38 | 8:22 |
-| 12 | Kilbrannan Handball Club | 15 | 3 | 2 | 10 | 415:468 | -53 | 8:22 |
-| 13 | Ravnsholm HK | 15 | 4 | 0 | 11 | 417:475 | -58 | 8:22 |
-| 14 | Stonehaven HC | 15 | 3 | 1 | 11 | 410:462 | -52 | 7:23 |
-| 15 | Val d'Orsenne Handball | 15 | 3 | 0 | 12 | 389:453 | -64 | 6:24 |
-| 16 | Tarnmouth Handball | 15 | 3 | 0 | 12 | 402:468 | -66 | 6:24 |
+| 11 | Port Lismore Mariners | 14 | 4 | 0 | 10 | 370:403 | -33 | 8:20 |
+| 12 | Kilbrannan Handball Club | 14 | 3 | 2 | 9 | 395:441 | -46 | 8:20 |
+| 13 | Stonehaven HC | 15 | 3 | 1 | 11 | 410:462 | -52 | 7:23 |
+| 14 | Val d'Orsenne Handball | 14 | 3 | 0 | 11 | 365:418 | -53 | 6:22 |
+| 15 | Tarnmouth Handball | 14 | 3 | 0 | 11 | 380:436 | -56 | 6:22 |
+| 16 | Ravnsholm HK | 14 | 3 | 0 | 11 | 382:451 | -69 | 6:22 |
 
 ### Ergebnisse
 
@@ -730,10 +716,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | Sa 19.12.2026 | 19:30 | 15 | Glenrowan Wolves | Firbrook HK | 26:26 |
 | Sa 19.12.2026 | 19:30 | 15 | Halbrook Harriers | Stonehaven HC | 31:30 |
 | Sa 19.12.2026 | 19:30 | 15 | IK Skarvik | HV Lindwijk | 32:27 |
-| So 20.12.2026 | 15:00 | 15 | Port Lismore Mariners | HSG Hohenstein | 27:32 |
-| So 20.12.2026 | 15:00 | 15 | Val d'Orsenne Handball | Ravnsholm HK | 24:35 |
-| So 20.12.2026 | 17:00 | 15 | Kilbrannan Handball Club | HC Westerdiek | 20:27 |
-| So 20.12.2026 | 17:00 | 15 | Tarnmouth Handball | TV Bergfeld 1885 | 22:32 |
 
 ### Spielverläufe Firbrook HK
 
@@ -757,26 +739,26 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 ## 5 · Eishockey · MLH
 
-### Tabelle *(Stand Spieltag 33)*
+### Tabelle *(Stand Spieltag 32)*
 
 | Platz | Verein | Sp. | S | N n. V./P. | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Fort Bellamy Voyageurs | 33 | 23 | 4 | 6 | 131:90 | +41 | 50 |
-| 2 | Kilbrannan Stags | 33 | 23 | 2 | 8 | 104:96 | +8 | 48 |
-| 3 | Candlewick HC | 33 | 21 | 3 | 9 | 118:88 | +30 | 45 |
-| 4 | EC Hohenstein | 33 | 21 | 2 | 10 | 108:94 | +14 | 44 |
-| 5 | EHC Kaltenbrunn | 33 | 20 | 2 | 11 | 110:99 | +11 | 42 |
-| 6 | Port Lismore Pirates | 33 | 18 | 5 | 10 | 109:90 | +19 | 41 |
-| 7 | Stonehaven Kings | 33 | 17 | 3 | 13 | 111:98 | +13 | 37 |
-| 8 | Skarvik Frost | 33 | 17 | 2 | 14 | 107:96 | +11 | 36 |
-| 9 | Saint-Aldric Voltigeurs | 33 | 16 | 3 | 14 | 100:101 | -1 | 35 |
-| 10 | Halbrook Hawks | 33 | 16 | 3 | 14 | 100:109 | -9 | 35 |
-| 11 | ERC Bergfeld | 33 | 14 | 7 | 12 | 94:107 | -13 | 35 |
-| 12 | Corrbridge Blades | 33 | 15 | 5 | 13 | 92:115 | -23 | 35 |
-| 13 | Altenhafen Seewölfe | 33 | 14 | 6 | 13 | 96:107 | -11 | 34 |
-| 14 | Glenrowan Highlanders | 33 | 12 | 6 | 15 | 99:124 | -25 | 30 |
-| 15 | Tarnmouth Tide | 33 | 9 | 7 | 17 | 90:121 | -31 | 25 |
-| 16 | HC Val d'Orsenne | 33 | 8 | 7 | 18 | 83:117 | -34 | 23 |
+| 1 | Fort Bellamy Voyageurs | 32 | 22 | 4 | 6 | 126:90 | +36 | 48 |
+| 2 | Kilbrannan Stags | 32 | 22 | 2 | 8 | 102:95 | +7 | 46 |
+| 3 | Candlewick HC | 32 | 21 | 3 | 8 | 118:83 | +35 | 45 |
+| 4 | EC Hohenstein | 32 | 20 | 2 | 10 | 105:92 | +13 | 42 |
+| 5 | EHC Kaltenbrunn | 32 | 19 | 2 | 11 | 106:98 | +8 | 40 |
+| 6 | Port Lismore Pirates | 32 | 17 | 5 | 10 | 104:86 | +18 | 39 |
+| 7 | Stonehaven Kings | 32 | 17 | 3 | 12 | 107:93 | +14 | 37 |
+| 8 | ERC Bergfeld | 32 | 14 | 7 | 11 | 92:103 | -11 | 35 |
+| 9 | Skarvik Frost | 32 | 16 | 2 | 14 | 103:94 | +9 | 34 |
+| 10 | Corrbridge Blades | 32 | 15 | 4 | 13 | 90:112 | -22 | 34 |
+| 11 | Saint-Aldric Voltigeurs | 32 | 15 | 3 | 14 | 96:99 | -3 | 33 |
+| 12 | Halbrook Hawks | 32 | 15 | 3 | 14 | 97:107 | -10 | 33 |
+| 13 | Altenhafen Seewölfe | 32 | 14 | 5 | 13 | 95:105 | -10 | 33 |
+| 14 | Glenrowan Highlanders | 32 | 12 | 6 | 14 | 97:120 | -23 | 30 |
+| 15 | Tarnmouth Tide | 32 | 9 | 7 | 16 | 89:117 | -28 | 25 |
+| 16 | HC Val d'Orsenne | 32 | 8 | 6 | 18 | 81:114 | -33 | 22 |
 
 ### Ergebnisse
 
@@ -1038,14 +1020,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | Fr 18.12.2026 | 19:30 | 32 | Port Lismore Pirates | Tarnmouth Tide | 1:2 n. V. |
 | Fr 18.12.2026 | 19:30 | 32 | Skarvik Frost | Altenhafen Seewölfe | 3:4 |
 | Fr 18.12.2026 | 19:30 | 32 | Stonehaven Kings | Fort Bellamy Voyageurs | 2:4 |
-| So 20.12.2026 | 16:00 | 33 | EC Hohenstein | Corrbridge Blades | 3:2 n. P. |
-| So 20.12.2026 | 16:00 | 33 | ERC Bergfeld | Skarvik Frost | 2:4 |
-| So 20.12.2026 | 16:00 | 33 | Fort Bellamy Voyageurs | Candlewick HC | 5:0 |
-| So 20.12.2026 | 16:00 | 33 | Halbrook Hawks | HC Val d'Orsenne | 3:2 n. P. |
-| So 20.12.2026 | 16:00 | 33 | Kilbrannan Stags | Altenhafen Seewölfe | 2:1 n. P. |
-| So 20.12.2026 | 16:00 | 33 | Port Lismore Pirates | Stonehaven Kings | 5:4 |
-| So 20.12.2026 | 16:00 | 33 | Saint-Aldric Voltigeurs | Glenrowan Highlanders | 4:2 |
-| So 20.12.2026 | 16:00 | 33 | Tarnmouth Tide | EHC Kaltenbrunn | 1:4 |
 
 ### Spielverläufe Candlewick HC
 
@@ -1081,7 +1055,6 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 - **Do 10.12.2026, 19:30 Uhr · Candlewick HC – Glenrowan Highlanders 3:2 n. V.** · Drittel 1:0, 1:2, 2:2 · 19. Evan Boudreau 1:0 · 27. 1:1 · 28. 1:2 · 46. Evan Boudreau 2:2 · 62. Oskar Lindahl 3:2
 - **Fr 11.12.2026, 19:30 Uhr · Saint-Aldric Voltigeurs – Candlewick HC 6:4** · Drittel 1:2, 4:3, 6:4 · 2. Finlay MacAulay 0:1 · 14. 1:1 · 16. Ethan LeBlanc 1:2 · 27. Evan Boudreau 1:3 · 33. 2:3 · 35. 3:3 · 40. 4:3 · 42. 5:3 · 57. 6:3 · 60. Evan Boudreau 6:4
 - **Fr 18.12.2026, 19:30 Uhr · Candlewick HC – Glenrowan Highlanders 6:2** · Drittel 2:0, 2:1, 6:2 · 3. Jake Moffatt 1:0 · 9. Cole Landry 2:0 · 31. 2:1 · 43. Evan Boudreau 3:1 · 46. Austin Reilly 4:1 · 50. 4:2 · 52. Ty Kowalczyk 5:2 · 56. Evan Boudreau 6:2
-- **So 20.12.2026, 16:00 Uhr · Fort Bellamy Voyageurs – Candlewick HC 5:0** · Drittel 2:0, 3:0, 5:0 · 7. 1:0 · 10. 2:0 · 38. 3:0 · 48. 4:0 · 53. 5:0
 
 ---
 
