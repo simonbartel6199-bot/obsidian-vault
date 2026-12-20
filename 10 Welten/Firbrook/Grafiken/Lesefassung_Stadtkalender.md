@@ -287,7 +287,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Samstag vor dem 3. Advent — Adventsball im Kurhotel · Kurhotel, großer Saal
 - 13. Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz · Fischerwiek, Bunte Reihe, Steinarplatz
 - Das Heimspiel, das dem 13. Dezember am nächsten liegt — Lucia-Spiel im Lucia-Trikot; geht dem Nordlicht-Spiel vor, wenn beide auf dasselbe Spiel fallen · Rosalie-Bouchard-Arena
-- Freitag vor dem 4. Advent — Finale des Pokalabends · Studio von Kanal 9, Lagerhausstraße 16
+- Freitag vor dem 4. Advent — Finale des Pokalabends · Studio von Kanal 9, Am Güterbahnhof 6
 - Letztes Heimspiel vor Weihnachten — Weihnachtsspiel im Christmas Jersey, die Kurve aus Kerzenlicht · Stadion
 - 21. Dezember, die längste Nacht, abends — Laternenzug zum Sonnenfeuer: die Unterstadt steigt mit Laternen den Burgweg hinauf, der Burgherr entzündet das Feuer, dabei läuten die Glocken der Kirche · Unterstadt, Burgweg und Burg
 - 21. Dezember, die längste Nacht — Nachtwache und Ritterschlag · Kapelle der Burg
