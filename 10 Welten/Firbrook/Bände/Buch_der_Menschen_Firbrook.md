@@ -166,6 +166,8 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Gerd Nehr (66), Hobbygärtner** — pensionierter Gärtner der Stadt, pflegt ungefragt die öffentlichen Gärten in den Blöcken, als wären sie seine. Hat zu jedem Obstbaum eine Meinung und zu jedem Kind, das Äpfel klaut, eine noch bessere.
 
+**Rania LeBlanc (28), Café La Brioche** *(Entwurf)* — stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.
+
 **Käthe MacDonald (85), Bewohnerin** — sitzt an jedem warmen Nachmittag auf der Bank unter den Linden am Litumaraplatz. Wohnt im ersten Stock der Zunftgasse 14, über dem Café La Brioche; die Dachwohnung hat sie an Esme Bartel (Vollprofil) vermietet. Kennt jede Geschichte über jedes Haus der Gasse und erzählt sie jedem, der sich dazusetzt, die guten zweimal; in der längsten Nacht schaut sie vom Platz das Sonnenfeuer an, seit achtzig Jahren.
 
 *Kleine Geschäfte ohne eigene Personen: Schreiner, Antikläden, kleine Cafés an den Plätzen, eine Pension in einem Fachwerkhaus am Rhiannonplatz.*
@@ -238,7 +240,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast und der Angestellten der Boutique Maëlle vierzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 76, davon 42 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) achtzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse und der Fraktionsvorsitzenden der Altstadtfreunde vierzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast und der Angestellten der Boutique Maëlle vierzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 77, davon 43 Frauen und 34 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -1296,7 +1298,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Pascale Robichaud (51), Leiterin des Pflegeheims** — führt das Haus mit rund 80 Plätzen und kennt jeden Bewohner beim Vornamen. Hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
 
-**Adriana Prescott (43), Empfang des Pflegeheims** *(Entwurf)* — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.
+**Juliana Baron (43), Empfang des Pflegeheims** *(Entwurf)* — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.
 
 **Isabelle Bertrand (50), Apotheke im Versorgungszentrum** — versorgt die Praxen, das Pflegeheim und die halbe Stadt. Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst.
 

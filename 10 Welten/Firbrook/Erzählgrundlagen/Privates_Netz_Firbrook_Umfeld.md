@@ -52,7 +52,7 @@
 | Simon → Firbrook Athletic | Dauerkarte, Stehtribüne in der Ostkurve |
 | **Am Weg** *(Entwurf)* | |
 | Simon ↔ Harriet Moorhouse (34) | Café am Park; samstags beim Frühstück steht der zweite Kaffee da, bevor er fragt |
-| Simon ↔ Adriana Prescott (43) | Empfang des Pflegeheims; sagt ihm jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat |
+| Simon ↔ Juliana Baron (43) | Empfang des Pflegeheims; sagt ihm jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat |
 
 ## 3 · Esme Bartel
 
@@ -73,6 +73,9 @@
 | Esme ↔ Blumen Pendleton | Floristin seit der Gesellenprüfung 2022, Klosterbrunn gegenüber dem Krankenhaus |
 | Esme ↔ Firbrook HK, zweite Mannschaft | Rückraum rechts, Linkshänderin, mit der 87; Training montags und donnerstags |
 | Esme ↔ Freie evangelische Gemeinde | Kindergottesdienst mit Maïka, Dessert für den langen Tisch am letzten Sonntag im Monat |
+| **Am Weg** *(Entwurf)* | |
+| Esme ↔ Katell Beaton (54) | Goldschmiede in der Zunftgasse; schließt morgens auf, wenn Esme vorbeigeht, und prüft mit einem Blick, ob die Ohrringe zum Outfit passen |
+| Esme ↔ Rania LeBlanc (28) | Café La Brioche unter ihrer Wohnung; stellt morgens die Stühle hinaus und ruft ihr nach, dass ihr Outfit für das Wetter zu kalt ist |
 
 ## 4 · Justine Charbonneau
 
