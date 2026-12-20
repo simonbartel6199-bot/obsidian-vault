@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1570,
+ "naechste": 1571,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15716,6 +15716,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Empfang des Pflegeheims"
+  },
+  {
+   "id": "FB-P-01570",
+   "seit": "2026-12-20",
+   "name": "Erik Sinclair",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Erik Sinclair.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "wohnt im Winter im Kloster, im Sommer an der Firwater"
   }
  ],
  "weltjahr": 2026,
