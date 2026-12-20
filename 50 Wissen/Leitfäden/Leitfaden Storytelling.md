@@ -233,6 +233,9 @@ das Datum nicht (B6).
 **Wird festgelegt, bevor geschrieben wird:** Datum, Uhrzeit, Figur, Ort, was tags zuvor
 war, was als Nächstes ansteht. **Die Werte stehen im Projektblatt.**
 
+**Nach dem Start hat die Geschichte ihre eigene Uhr.** Sie steht im Uhrzeit-Vermerk am Ende
+des letzten Kapitels und läuft nur mit dem Erzählen weiter, nicht mit der wirklichen Zeit.
+
 ---
 
 ## B5 · Was im Story-Chat liegt

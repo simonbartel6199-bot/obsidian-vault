@@ -14,7 +14,7 @@
 
 ## 1 · Startpunkt
 
-**Eine Geschichte beginnt jetzt.** Datum und Uhrzeit des Starts sind Tag und Uhrzeit, an dem die Geschichte begonnen wird; die Zeit in Firbrook läuft mit der wirklichen Zeit. So kann jederzeit begonnen und neu begonnen werden.
+**Eine Geschichte beginnt jetzt.** Datum und Uhrzeit des Starts sind Tag und Uhrzeit, an dem die Geschichte begonnen wird. Danach hat die Geschichte ihre eigene Uhr: Sie steht im Uhrzeit-Vermerk am Ende des letzten Kapitels und läuft nur mit dem Erzählen weiter. So kann jederzeit begonnen und neu begonnen werden.
 
 | Wert | Regel |
 |---|---|
