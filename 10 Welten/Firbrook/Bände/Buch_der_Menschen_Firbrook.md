@@ -874,6 +874,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Bruder Gregory (62), Klosterladen** — steht seit dreißig Jahren hinter dem Ladentisch im Besucherzentrum und weiß zu jedem Tee, gegen was er hilft, und zu jedem Buch, wer es schon gekauft hat. Verkauft am Morgen nach der Christnacht den ersten Quellbock und schreibt die Namen der Ersten in der Schlange in ein Heft.
 
+**Erik Sinclair (58), wohnt im Winter im Kloster, im Sommer an der Firwater** — alle kennen ihn beim Vornamen; morgens fegt er die Stufen vor der Klosterstube, bevor sie aufmacht.
+
 **Bruder Lionel (53), Gästepater** — empfängt an der Klosterpforte jeden Gast, wie es die Regel verlangt, als käme Christus selbst, und vergisst trotzdem nie, nach dem Gepäck zu fragen. Im Advent ist das Gästehaus voll, und er schläft dann, sagen die Novizen, gar nicht.
 
 **Sabine Metcalfe (49), Restauratorin in der Handschriftenwerkstatt** — arbeitet im Westflügel der Hochschule an den Büchern, die Bruder Ithel 1094 aus der Lawine trug, mit Pinsel, Lupe und Engelsgeduld. Spricht mit den Seiten, wenn sie glaubt, dass keiner zuhört.
@@ -1040,7 +1042,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zehn Benannte an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf: 56, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Elf Benannte an Kloster und Hochschule, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und Simon Bartel (Vollprofil) zwölf, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels elf, an der Ategnatastraße mit der Bergretterin elf: 57, darunter 10 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

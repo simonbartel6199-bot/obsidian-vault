@@ -459,6 +459,16 @@ Wer in der Unterstadt, Klosterbrunn oder Kirchacker aufgewachsen ist, sagt bis h
 
 Kurgäste, Wintergäste und die Besucher der Weihnachtsstadt gehören nicht zur Stadt, aber zu ihrem Alltag. Dazu kommen **Saisonkräfte** in Hotels, Gasthäusern und an der Seilbahn, von denen jedes Jahr einige bleiben.
 
+### Am Rand
+
+**Wer am Rand lebt.** Eine alte Frau in der Neustadt, die nur noch der Briefträger besucht; er klingelt jeden Tag, mit Post und auch so. [[Erik Sinclair]], den alle beim Vornamen kennen: Im Winter schläft er im Kloster, im Sommer an der Firwater. Saisonkräfte, die im Advent zu sechst in einer Ferienwohnung wohnen. Und ein Bauer, der als Letzter seiner Familie den Hof führt.
+
+**Was knapp ist.** Wohnungen in Gartenfeld; wer eine sucht, steht auf einer Liste.
+
+**Was getan wird.** Im Winter bleibt die Klosterstube abends offen, als warmer Raum für alle. Im Advent bringen die Kirchengemeinden Essen zu denen, die selbst nicht mehr hinauskommen.
+
+**Was übrig geblieben ist.** In einer Seitengasse der Neustadt ein Laden für Knöpfe und Garn, seit Jahren zu, die alte Schrift noch im Fenster; im Advent schmückt ihn die Nachbarschaft trotzdem. Im Außengebiet ein Hof, dessen letzter Bauer gestorben ist; die Felder macht der Nachbar mit.
+
 ### Wer mit wem nicht redet
 
 - **Altstadt und Tourismus:** Die alten Familien der Altstadt wollen den Weihnachtsmarkt so klein, wie er ist; Wirtschaft und Tourismus wollen ihn größer. Gestritten wird jedes Jahr im Rat, gegrüßt wird trotzdem.
