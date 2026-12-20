@@ -509,7 +509,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 
 **Was sie feiern.** Nach dem letzten Heimspiel der Saison läuft man einmal barfuß über die Festwiese. Beim ersten Schnee ziehen sie sich auf Schlitten rund um das Monument, bis es dunkel wird.
 
-**Was geduldet wird.** Nach dem Sommerkonzert des Jugendzentrums wird auf der Festwiese gezeltet.
+**Was geduldet wird.** Nach dem Bandabend des Jugendzentrums wird auf der Festwiese gezeltet.
 
 **Wie sie heimkommen.** Die Linie 2 fährt an der Senovirastraße bis zur Festwiese; wer sie verpasst, läuft vom Osttor eine knappe halbe Stunde.
 
