@@ -387,7 +387,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Christbaumschmuck-Manufaktur Halvorsen** mit Werkstatt und Lager; **Imogen Halvorsen**, 55, in dritter Generation; gläserne Figuren von Hand, rund 60 Beschäftigte, im Herbst in zwei Schichten.
 - Lagerhäuser, Speditionen und kleine Betriebe ohne Laden.
 
-- **Der Haken** in der Lagerhausstraße, die Rockkneipe fünf Minuten vom Lager 9: Jukebox, Billard, vor dem Konzert voll und danach noch voller. **Declan Moran**, 52, früher Gleisbauer bei der Bahn, spielt besser Billard als jeder Gast und füllt die Jukebox nur mit Platten, die er selbst besitzt. Ab 17 Uhr, freitags und samstags bis 3 Uhr.
+- **Der Haken** in der Lagerhausstraße, die Rockkneipe zehn Minuten vom Lager 9: Jukebox, Billard, vor dem Konzert voll und danach noch voller. **Declan Moran**, 52, früher Gleisbauer bei der Bahn, spielt besser Billard als jeder Gast und füllt die Jukebox nur mit Platten, die er selbst besitzt. Ab 17 Uhr, freitags und samstags bis 3 Uhr.
 
 ### Adressen
 
@@ -425,10 +425,10 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Bank | Herluinstraße 128 |
 | Frischemarkt Yılmaz | Thibodeaustraße 39 |
 | Café an der Gracht | Gervaiskai 70 |
-| Lager 9 | Idriskai 9 |
+| Lager 9 | Idriskai 13–14 |
 | Kneipe Zum Kran | Idriskai 68 |
 | Radwerkstatt Jenkins | Lagerhausstraße 4 |
-| Der Haken | Lagerhausstraße 7 |
+| Der Haken | Lagerhausstraße 5 |
 | Zimmerei Moreau | Am Güterbahnhof 22 |
 | Spedition Lavoie | Am Güterbahnhof 8 |
 | Christbaumschmuck-Manufaktur Halvorsen | Lagerhausstraße 10 |

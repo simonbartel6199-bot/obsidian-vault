@@ -408,7 +408,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 - **Kurhotel**, im Besitz der Familie Fitz-Néel, Eigentümerin **Bérénice Fitz-Néel**, 34, Architektin; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal. Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves.
 - **Pferdeomnibus**; Kutscher **Roy Crabtree**, 66, fährt von Mai bis September mit seinen zwei Kaltblütern vom Nordtor zum Kurpark und im Advent mit Decken und Laternen; die Pferde stehen in einer Scheune am Fionnánring.
 
-- **Am Kurpark**, eine helle Weinbar mit Terrasse zum Park, im Sommer bis Mitternacht draußen. **Rodrigue Gingras**, 47, kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; im Winter schenkt er Eiswein aus Québec aus. Ab 16 Uhr.
+- **Am Kurpark**, eine helle Weinbar im Badehaus der Kuranlage, die Tische in der Loggia zum Park, im Sommer bis Mitternacht draußen. **Rodrigue Gingras**, 47, kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; im Winter schenkt er Eiswein aus Québec aus. Ab 16 Uhr.
 - **Isabeaus Bar** im Ostturm des Kurhotels, nach dem Silberpokal von Isabeau Fitz-Néel: still, mit Zeitungen und Whisky, für die, die reden wollen.
 
 ### Adressen
@@ -437,7 +437,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Café am Park | Ó-Ceallaigh-Straße 34 |
 | Die Buchecke | Islastraße 12 |
 | Am Mönchsufer | Mönchsufer 14 |
-| Am Kurpark | Kurstraße 6 |
+| Am Kurpark | Kurstraße 3 (Badehaus) |
 
 **Was lange bleibt und was wechselt.** Kloster, Brauerei, Klosterstube, Steinmetz und Friedhofsgärtnerei sind seit Generationen da und bleiben; das Café und der Blumenladen sind jünger, die Apotheke hat in zwanzig Jahren dreimal den Inhaber gewechselt.
 
@@ -512,7 +512,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Café am Park** | Pflegekräfte nach dem Nachtdienst, Besucher des Krankenhauses, Studierende | ab sechs, am vollsten nach jedem Schichtwechsel |
 | **Die Buchecke** an der Islastraße | Studierende, dienstags alle zum Quiz | abends, im Semester bis zwei |
 | **Am Mönchsufer** | Studierende, Pflegekräfte nach dem Spätdienst | nach zehn am vollsten, im Sommer auf den Bänken am Wasser |
-| **Am Kurpark** | Kurgäste, Paare, die Älteren aus Klosterbrunn | ab vier, im Sommer auf der Terrasse bis Mitternacht |
+| **Am Kurpark** | Kurgäste, Paare, die Älteren aus Klosterbrunn | ab vier, im Sommer in der Loggia bis Mitternacht |
 | **Isabeaus Bar** im Kurhotel | wer reden will, Gäste des Hotels | abends |
 | **Klostercafé** am Torhaus | Gäste des Klosters, Mütter mit Kindern, Rentner | nachmittags, sonntags nach dem Hochamt |
 | **Vorhof und Torhalle der Hochschule** | Studierende, vor Prüfungen an der Isla, deren Buchecke glänzt | an Werktagen |

@@ -1706,9 +1706,9 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 ### ST-69 · Lager 9 · **A**
 
-*Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter Backstein mit Zier aus warmgelbem Sandstein, passend zum Kanalviertel ringsum · Gartenfeld, Kanalviertel, am Idriskai an der Ecke einer Querstraße · Idriskai 9*
+*Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter Backstein mit Zier aus warmgelbem Sandstein, passend zum Kanalviertel ringsum · Gartenfeld, Kanalviertel, am Idriskai an der Ecke zur Krangasse · Idriskai 13–14*
 
-**Adresse:** Idriskai 9
+**Adresse:** Idriskai 13–14
 
 **Geschichte**
 - **Um 1700 · Der Speicher an der Lände:** Ein Kaufmann der Lände baut über drei Parzellen einen Speicher für Salz, Getreide und Tuch, mit drei Giebeln zum Wasser und den Maueranken seines Baujahrs.
@@ -1716,7 +1716,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **1994 · Lager 9:** Die letzte Firma zieht aus; Leute aus dem Proberaum des Jugendzentrums ziehen ein, ein Jahr später pachtet ihr Verein das Haus von der Stadt (Buch der kleinen Vereine).
 - **Heute:** Konzerte und Clubnächte, vor allem Metal und Punk; Betrieb im Buch der kleinen Vereine.
 
-**Lage und Grundriss.** Ein Eckgrundstück von **22 × 36 m**. Die Front mit den drei Giebeln liegt im **Westen** zum Idriskai, die Langseite von **36 m** im **Süden** an der Querstraße, die Rückseite im **Osten** zum Hof, im **Norden** die Brandwand zum Nachbarhaus. Zwischen Haus und Kai liegen die Straße und die Baumreihe. Drei Speicher von je **7,3 m** Breite stehen Wand an Wand und laufen von West nach Ost: das **Südschiff**, das **Mittelschiff** und das **Nordschiff**. Die beiden Brandwände zwischen ihnen sind im Erdgeschoss in Bögen geöffnet. In der **vorderen Hälfte** (die westlichen **17 m**) ist das Mittelschiff bis unter den 2. Speicherboden offen, über Süd- und Nordschiff liegen Emporen; die **hintere Hälfte** (die östlichen **19 m**) ist durchgehend niedrig.
+**Lage und Grundriss.** Ein Eckgrundstück von **22 × 36 m**. Die Front mit den drei Giebeln liegt im **Westen** zum Idriskai, die Langseite von **36 m** im **Süden** an der Querstraße, der Krangasse, die Rückseite im **Osten** zum Hof, im **Norden** die Brandwand zum Nachbarhaus. Zwischen Haus und Kai liegen die Straße und die Baumreihe. Drei Speicher von je **7,3 m** Breite stehen Wand an Wand und laufen von West nach Ost: das **Südschiff**, das **Mittelschiff** und das **Nordschiff**. Die beiden Brandwände zwischen ihnen sind im Erdgeschoss in Bögen geöffnet. In der **vorderen Hälfte** (die westlichen **17 m**) ist das Mittelschiff bis unter den 2. Speicherboden offen, über Süd- und Nordschiff liegen Emporen; die **hintere Hälfte** (die östlichen **19 m**) ist durchgehend niedrig.
 
 | Bauteil | Grundfläche | Geschosse |
 |---|---|---|
@@ -1744,7 +1744,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 **Die Front zum Idriskai (Westen).** Drei Treppengiebel mit je **sechs** Stufen auf jeder Seite.
 - **Ladeluken:** in jedem Giebel eine Reihe Ladeluken über alle Geschosse, **1,4 × 2 m**, mit doppelten Holzläden in Ochsenblut; dazwischen schmale Fenster mit kleinen Scheiben, weiß gerahmt.
 - **Lastenbalken:** unter jeder Giebelspitze ein Lastenbalken aus Eiche, **1,8 m** vorkragend, mit eisernem Haken und Rolle.
-- **Das Ladetor:** im mittleren Giebel im Erdgeschoss ein Tor von **3,5 × 3,6 m**, zweiflügelig, aus Eiche mit Bändern aus Schmiedeeisen, über drei Stufen aus Kalkstein zur Straße; über dem Tor eine verblasste weiße **9** auf dem Backstein.
+- **Das Ladetor:** im mittleren Giebel im Erdgeschoss ein Tor von **3,5 × 3,6 m**, zweiflügelig, aus Eiche mit Bändern aus Schmiedeeisen, über drei Stufen aus Kalkstein zur Straße; über dem Tor eine verblasste weiße **9** auf dem Backstein, aus der Zeit, als das Haus das Lager Nummer 9 war.
 - **Seitengiebel:** im Erdgeschoss je **zwei** Fenster mit eisernen Gittern.
 
 **Die Seite zur Querstraße (Süden).** **Sieben** Fensterachsen von je rund **5 m**, von West nach Ost gezählt.
@@ -2757,7 +2757,7 @@ Innen Notenpulte aus Gusseisen und eine Holzdecke in Blau mit goldenen Sternen.
 
 **Die Ostseite zur Stadt.** Ein Portikus aus **vier** dorischen Säulen auf einer Treppe; im Architrav in goldenen Buchstaben **SALUS EX FONTE**. Im Giebelfeld liegt die Quellnymphe mit dem Krug zwischen **zwei** kleineren Figuren; auf den Ecken Akrotere, auf der Spitze eine goldene Kugel. An der Treppe **zwei** Sphingen aus Kalkstein und **zwei** Laternen. Beiderseits des Portikus je **zwei** Nischen mit Statuen.
 
-**Die Westseite zum Park.** Eine Loggia aus **sieben** Säulen mit Triglyphenfries und Vasen auf der Brüstung; dahinter die Ruhehalle.
+**Die Westseite zum Park.** Eine Loggia aus **sieben** Säulen mit Triglyphenfries und Vasen auf der Brüstung; dahinter die Ruhehalle. In der Loggia stehen die Tische der Weinbar **Am Kurpark**, die Theke am Nordende der Ruhehalle.
 
 **Die Schmalseiten.** Je ein Thermenfenster, Ø **4,8 m**, mit **zwei** Pfosten, darüber ein Giebel über die ganze Breite und eine Figur auf dem Scheitel.
 

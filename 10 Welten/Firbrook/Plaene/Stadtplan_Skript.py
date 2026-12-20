@@ -3001,6 +3001,8 @@ print("ALTSTADT_HAEUSER", json.dumps(dict(je_typ={t: sum(1 for _, t_ in HAEUSER 
 # ---- Stufe e: allgemeines Verfahren zum Einzeichnen der Häuser in einem Stadtteil (je Haus nur die Grundfläche) ----
 # ---- Stufe e: einzelne Häuser auf das Maß ihres Hausbuchs bringen (Mitte des alten Umrisses, Breite an der Straße, Tiefe inklusive Veranda) ----
 HAUS_MASSE = [((16882.3, 10066.0), 9.0, 10.0, "Blandovikastraße 4, Hausbuch Blandovikastraße 4: Haus 9 x 7,5 m mit Veranda 9 x 2,5 m")]
+ERSETZT_WEG = []                                                   # Mitten der dadurch entfallenen Häuser (ihre Hausnummern entfallen mit)
+ERSETZT = []                                                       # Grundrisse von Einzelbauten, die nach dem Würfeln die Häuser an ihrer Stelle ersetzen
 def _hausmass(R):
     R = np.asarray(R, float); c_ = R.mean(0)
     for (mx_, my_), b_, t_, _k in HAUS_MASSE:
@@ -3242,6 +3244,9 @@ def _bebauen(name, region10, linien, sperr_polys, sperr10, typ_at, typen, freira
         f_, o_ = farbe_fr[art]
         w(f'<path d="{poly_d(poly)}" fill="{f_}" fill-opacity="{o_}" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- {art} in {name}, ca. {area(poly):.0f} m² (Entwurf) -->')
         if art in ("Spielplatz", "Miniwald", "Kleiner Park"): c_ = poly.mean(0); txt(c_[0], c_[1] + 2, art, 5, P["schrift"])
+    ERSETZT_WEG.extend(np.asarray(R, float).mean(0) for R, t_ in HS if any(_MP(E_).contains_points(np.r_[np.asarray(R, float), [np.asarray(R, float).mean(0)]]).any() for E_ in ERSETZT))
+    HS = [(R, t_) for R, t_ in HS if not any(_MP(E_).contains_points(np.r_[np.asarray(R, float), [np.asarray(R, float).mean(0)]]).any() for E_ in ERSETZT)]   # Einzelbauten auf mehreren Parzellen (z. B. ST-69)
+    NB = [(R, t_) for R, t_ in NB if not any(_MP(E_).contains_points(np.r_[np.asarray(R, float), [np.asarray(R, float).mean(0)]]).any() for E_ in ERSETZT)]
     HS = [(_hausmass(R), t_) for R, t_ in HS]
     for typ, T in typen.items():
         d_all = " ".join(poly_d(R) for R, t_ in HS if t_ == typ)
@@ -3282,6 +3287,11 @@ GARAGENHOEFE_SUED = [g_ for g_ in GARAGENHOEFE_SUED if not _MP(GRUNDSCHULE_GF3).
 # ST-67 Lichtspielhaus: Nordseite des Bahnhofsplatzes an der Ostecke der De-la-Haye-Straße, Eckgrundstück 30 x 50 m, runde Ecke R 7 m
 _kx0 = float(BAHNHOF[0]) + 6.5; _ky1 = float(BHF_PLATZ[:, 1].min())
 KINO = np.array([(_kx0, _ky1 - 50.0), (_kx0 + 30.0, _ky1 - 50.0), (_kx0 + 30.0, _ky1)] + [(_kx0 + 7 + 7 * np.cos(t_), _ky1 - 7 + 7 * np.sin(t_)) for t_ in np.linspace(np.pi / 2, np.pi, 9)], float)
+# ST-69 Lager 9 (bestätigt 20.12.2026): Speicher um 1700, 22 x 36 m an der Ecke Idriskai/Krangasse, Front nach Westen (Westnordwest) zum Kai, Langseite an der Krangasse
+_l9u = np.array([-25.0, 41.0]) / np.hypot(-25.0, 41.0); _l9n = np.array([_l9u[1], -_l9u[0]])          # u: Kai nach Süden, n: vom Kai nach Osten
+_l9p = np.array([12234.0, 11587.0]) + _l9n * 4.5 - _l9u * 3.0                                      # Südwestecke: 4 m Kai und 0,5 m Abstand, 2,5 m Krangasse und 0,5 m
+LAGER9 = np.array([_l9p, _l9p - _l9u * 22.0, _l9p - _l9u * 22.0 + _l9n * 36.0, _l9p + _l9n * 36.0])
+ERSETZT.append(LAGER9)                                                                             # Häuser an seiner Stelle entfallen erst nach dem Würfeln, damit alle übrigen bleiben
 _sperr_sued = [BHF_PLATZ, KINO] + [np.asarray(h_[1]) for h_ in GARAGENHOEFE_SUED] + [np.asarray(h_[2]) for h_ in GARAGENHOEFE_SUED] + [np.asarray(sg) for sg, _ in GRUEN] + [R for st, _, R in EINRICHTUNGEN if st == "Süd"]
 HAEUSER_SUED, FREIRAUM_SUED, GRUENLUECKEN_SUED, STAT_SUED = _bebauen("Süd", SUED_M & ~Z_BAHNGELAENDE, _lin_sued, _sperr_sued, [Z_BAHNGELAENDE], _typ_sued, TYPEN_SUED,
     [("Spielplatz", _z_bk, 4, 14.0, 180.0, 18.0), ("Grünfläche", _z_bk, 4, 12.0, 150.0, 18.0),
@@ -3417,6 +3427,11 @@ _g(_re(_kx0 + 12.0, _kx0 + 30.0, _ky1 - 44.0, _ky1 - 14.0), P["papier"], "ST-67 
 _g(_re(_kx0, _kx0 + 12.0, _ky1 - 50.0, _ky1 - 24.0), P["papier"], "ST-67 Seitenflügel 1956 mit Saal 2 (Jadesaal) und Saal 3 (Studio), Gang 1,8 m", 0.0, 0.4, "2 1.5")
 _g(_re(_kx0 + 13.0, _kx0 + 30.0, _ky1, _ky1 + 4.0), P["papier"], "ST-67 Vordach mit Programmtafeln, um die Ecke gezogen", 0.0, 0.4, "2 1.5")
 txt(_kx0 + 15.0, _ky1 - 28.0, "Lichtspielhaus", 9, P["schrift"], italic=True)
+_g(LAGER9, P["bau"], "ST-69 Lager 9, Speicher um 1700, 22 x 36 m, drei Treppengiebel zum Idriskai, Langseite an der Krangasse; Konzerte und Clubnächte", 1.0, 0.6)
+for _s9 in (7.3, 14.6):                                                                             # drei Schiffe von je 7,3 m, Brandwände von West nach Ost
+    _gbl9 = np.array([_l9p - _l9u * _s9, _l9p - _l9u * _s9 + _l9n * 36.0])
+    w(f'<path d="M{_gbl9[0][0]:.1f},{_gbl9[0][1]:.1f} L{_gbl9[1][0]:.1f},{_gbl9[1][1]:.1f}" stroke="{P["kontur"]}" stroke-width="0.4" stroke-dasharray="2 1.5" fill="none"/><!-- ST-69 Brandwand zwischen zwei Schiffen -->')
+_c9 = LAGER9.mean(0); txt(float(_c9[0]), float(_c9[1]) + 2.0, "Lager 9", 6, P["schrift"], italic=True)
 _g(_re(_hx0 + 22.0, _hx0 + 42.0, _hy1, _hy1 + 6.0), P["papier"], "ST-63 Marquise aus Eisen und Glas vor dem Portal, 20 x 6 m", 0.0, 0.4, "2 1.5")
 # ST-23 Bahnhofsplatz: drei Streifen — Busbahnhof 35 m, Schmuckplatz 90 m, Haltestelle der Straßenbahn 25 m
 _xb, _xs = _pw + 35.0, _pw + 125.0
@@ -5230,6 +5245,13 @@ _bm = BANNASTEIG[len(BANNASTEIG) // 2]; txt(_bm[0] + 14, _bm[1], "Bannasteig", 1
 print("BANNASTEIG_M", _bl)
 # ---- bestätigt 13.12.2026: Lovels Garten, kleiner Platz vor dem Badehaus am Osttor des Kurparks (VB Nordwest), Kalksteinpflaster, ca. 11 x 30 m ----
 w(f'<rect x="{_kx + 176:.1f}" y="{_ky + 95:.1f}" width="11" height="30" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.6"/><!-- Lovels Garten, Platz vor dem Badehaus, ca. 11 x 30 m, Kalksteinpflaster -->')
+# ---- bestätigt 20.12.2026: Bars der Stadt (Viertelbände, Kapitel 9), roter Punkt am Haus und Name ----
+for _barx, _bary, _barn, _bark in ((11769, 10753, "Säumerstube", "Whiskybar, Salzstraße 13"), (11941, 10739, "Zum Kuppelblick", "Dachbar, Hauptplatz 6"),
+                           (12922, 9397, "Uisge", "Whiskybar, Bláthnaidgasse 5"), (10691, 10092, "Die Buchecke", "Kneipe der Studierenden, Islastraße 12"),
+                           (11276, 10500, "Am Mönchsufer", "Kneipe, Mönchsufer 14"), (11932, 12612, "Der Haken", "Rockkneipe, Lagerhausstraße 5"),
+                           (_kx + 151.0, _ky + 110.0, "Am Kurpark", "Weinbar im Badehaus der Kuranlage, Tische in der Loggia, Kurstraße 3")):
+    w(f'<circle cx="{_barx:.1f}" cy="{_bary:.1f}" r="1.2" fill="{P["rot"]}"/><!-- Bar {_barn}: {_bark} -->')
+    txt(_barx + 2.0, _bary - 2.5, _barn, 4, P["schrift"], anchor="start", italic=True)
 txt(_kx + 200, _ky + 112, "Lovels Garten", 7, P["schrift"], anchor="start", italic=True)
 # Benannte Orte der Geschichte (Geschichtsbuch, Anhang „Benannte Orte“) (Entwurf)
 ORTE_GESCHICHTE = [("Witwenbühl", 17300, 9000), ("Andekamsbrücke", 20300, 10300), ("Grenzsteine des Moritasgos", 18000, 16000),
@@ -5354,6 +5376,9 @@ def _gs3_nah(x_, y_):
     d_ = min(np.hypot(*(q_ - (a_ + np.clip(np.dot(q_ - a_, b_ - a_) / max(np.dot(b_ - a_, b_ - a_), 1e-9), 0, 1) * (b_ - a_)))) for a_, b_ in zip(h_[:-1], h_[1:]))
     return _gs3_poly.contains_point((x_, y_)) or d_ < 18.0
 _HN = [e_ for e_ in _HN if not _gs3_nah(float(e_.split(",")[0]), float(e_.split(",")[1]))]   # Block der dritten Grundschule Gartenfeld ohne Wohnhäuser (Entwurf)
+_l9_p = _MP(LAGER9)
+_HN = [e_ for e_ in _HN if not _l9_p.contains_point((float(e_.split(",")[0]), float(e_.split(",")[1]))) and not any(np.hypot(float(e_.split(",")[0]) - q_[0], float(e_.split(",")[1]) - q_[1]) < 4.0 for q_ in ERSETZT_WEG)]   # ST-69 Lager 9 = Idriskai 13–14; Idriskai 13, 14 und Krangasse 1–9 entfallen
+_f9 = _l9p - _l9u * 11.0 + _l9n * 4.0; _HN.append(f"{_f9[0]:.0f},{_f9[1]:.0f},13–14")
 _kino_p = _MP(KINO)
 _HN = [e_ for e_ in _HN if not (_kino_p.contains_point((float(e_.split(",")[0]), float(e_.split(",")[1]))) and e_.split(",")[2] != "1")]   # ST-67 Lichtspielhaus = Bahnhofsplatz 1; De-la-Haye-Straße 15 und 17 entfallen
 for _e in _HN:
