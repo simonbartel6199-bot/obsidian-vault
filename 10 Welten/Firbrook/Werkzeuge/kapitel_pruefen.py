@@ -88,6 +88,7 @@ def main(pfad):
         text = " ".join(z for _, z in inhalt[1 if n > 1 else 0:-1] if not z.startswith(">"))
         w = len(re.findall(r"[\wÄÖÜäöüß'’-]+", text))
         if w < 300: melde("F", nr(inhalt[0][0]), f"Strang {n}: {w} Wörter, mindestens 300")
+        elif w > 600: melde("F", nr(inhalt[0][0]), f"Strang {n}: {w} Wörter, Ziel rund 400 bis 550, höchstens 600 (Regeln 11)")
         s["beginn"] = s_beginn
         # Licht
         if s_beginn:

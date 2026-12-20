@@ -130,7 +130,7 @@
 | „weiter“, wenn der letzte Strang mit dem Tagesende einer Figur schließt | kurze Rückfrage, wann und mit wem, außer die Vorgabe sagt es. Wer zuerst aufwacht, steht nicht deshalb im Mittelpunkt |
 
 - Der Antrieb kommt aus der Vorgabe: „Um sechs klingelt der Wecker“ = Alltag; Vorgabe mit Ereignis = Handlung.
-- Mindestens 300 Wörter je Strang, nach oben offen.
+- Länge je Strang (Kapitel oder Abschnitt): rund 400 bis 550 Wörter, mindestens 300, höchstens 600. Was mehr braucht, wird auf mehrere Stränge oder Kapitel verteilt; im Zweifel kürzen, nicht teilen.
 
 ## 12 · Mehrere Stränge
 
@@ -275,7 +275,7 @@
 - [ ] Fachbegriffe nur aus passender Perspektive, nie im Nebensatz erklärt? (6)
 - [ ] Höchstens ein Fachdetail je Absatz? (7)
 - [ ] Präsens durchgehend, Rückblenden im Präteritum? (8)
-- [ ] Mindestens 300 Wörter je Strang? (11)
+- [ ] Je Strang rund 400 bis 550 Wörter, zwischen 300 und 600? (11)
 - [ ] Wer nicht da ist, nur mittelbar? (12)
 - [ ] Nachrichten aus dem [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] wortgleich und zeitgleich? (16)
 

@@ -202,15 +202,29 @@ def figur_teil(f, t, wetter_heute):
         stil = abschnitt(ks, r"2 · Stilbeschreibung")
         stil = absaetze(stil.split("\n", 1)[1])[0][:500] if stil else ""
         teile = []
-        for kopf in re.findall(r"^### ([IVX]+ · .+)$", ks, re.M):
-            stuecke = re.findall(r"^\*\*\d+ · [IVX]+ · \w+ · (.+?)\*\*", abschnitt(ks, re.escape(kopf)), re.M)
+        inv = abschnitt(ks, r"8 · Inventar")
+        for kopf in re.findall(r"^### ([IVX]+ · .+)$", inv, re.M):
+            if re.search(r"Zeit alleine|Nacht|Dessous|Unterwäsche", kopf): continue
+            stuecke = re.findall(r"^\*\*\d+ · [IVX]+ · \w+ · (.+?)\*\*", abschnitt(inv, re.escape(kopf)), re.M)
             if stuecke: teile.append(f"{kopf.split(' · ', 1)[1]}: " + ", ".join(s.title() for s in stuecke))
+        for nr_, titel in re.findall(r"^## (\d+) · (.+)$", ks, re.M):
+            if int(nr_) < 9 or re.search(r"Zeit alleine|Nacht|Dessous|Unterwäsche", titel): continue
+            if re.search(r"Christmas|Weihnacht", titel) and not weihnachtszeit(t.date()): continue
+            stuecke = re.findall(r"^\*\*\d+ · \w+ · (.+?)\*\*", abschnitt(ks, re.escape(f"{nr_} · {titel}")), re.M)
+            if stuecke: teile.append(f"{titel}: " + ", ".join(s.strip("„“\"") for s in stuecke))
         out += ["", f"**Kleidung** (Wetter heute: {wetter_heute}) – Stil: {stil}", *[f"- {x}" for x in teile],
                 f"*Ganz: [[Kleiderschrank {f['name']}]] (Schuhe, Accessoires, Frisuren)*"]
     return out
 
 
 WTK = ["montag", "dienstag", "mittwoch", "donnerstag", "freitag", "samstag", "sonntag"]
+
+
+def weihnachtszeit(d):
+    """Vom Samstag vor dem 1. Advent bis Dreikönig."""
+    j = d.year if d.month >= 9 else d.year - 1
+    weihn = dt.date(j, 12, 25); a1 = weihn - dt.timedelta(days=weihn.weekday() + 1 + 21)
+    return a1 - dt.timedelta(days=1) <= d <= dt.date(j + 1, 1, 6)
 
 
 def alltag_passt(absatz, t):
@@ -237,7 +251,7 @@ def SG_zellen(l):
     return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", l.strip().strip("|"))]
 
 
-def beziehungen_teil(figs):
+def beziehungen_teil(figs, ort=""):
     sieben = [vorname(f) for f in figs if f["sieben"]]
     alle = [vorname(f) for f in figs]
     pn = lies(os.path.join(E, "Privates_Netz_Firbrook.md")); out = []
@@ -253,7 +267,9 @@ def beziehungen_teil(figs):
                     if (z.startswith("**") or z.startswith("- ")) and passt(z.split("—")[0].split(".")[0]): out.append(z)
         for blk in re.split(r"\n(?=### )", abschnitt(pn, r"5 · Konstellationen")):
             kopf = blk.split("\n", 1)[0]
-            if kopf.startswith("### ") and sum(1 for n in da if n in kopf.split(":")[-1]) >= 2: out.append(blk.strip())
+            worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß'-]{3,}", ort)] or [ort]
+            if kopf.startswith("### ") and sum(1 for n in da if n in kopf.split(":")[-1]) >= 2 and any(w in kopf.split(":")[0] for w in worte):
+                out.append(blk.strip())
     # Spitznamen und Späße der Anwesenden
     sp = abschnitt(pn, r"6 · Spitznamen")
     rows = [z for z in sp.split("\n") if z.startswith("| ") and any(z.startswith(f"| {f['name']}") for f in figs)]
@@ -342,7 +358,7 @@ def paket(zeit, ort, figuren):
     if sp: teil += ["## Sport heute (Vorschlag, bis erzählt)", *sp, ""]
     teil += ["## Figuren"]
     for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", "")) + [""]
-    bz = beziehungen_teil(figs)
+    bz = beziehungen_teil(figs, ort)
     if bz: teil += ["## Zwischen den Anwesenden", *[x + "\n" for x in bz]]
     ot = ort_teil(ort)
     um = umfeld_teil(figs, ort, "\n".join(ot))
