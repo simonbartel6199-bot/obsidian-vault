@@ -30,6 +30,7 @@ Unglück an der Seilbahn: Eine Gondel stürzt ab, sechs Tote
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Lager 9]]
 - [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-69 · Lager 9 · A]]
   - [[Gebaeudefuehrer#ST-46 · Seilbahn mit Tal-, Mittel- und Bergstation · C]]
   - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
 - [[Kurzprofile_Charbonneau_Thibodeau]]

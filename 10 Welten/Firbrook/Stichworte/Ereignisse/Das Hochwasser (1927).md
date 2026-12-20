@@ -36,6 +36,7 @@ Großes Hochwasser; die Dampflok 24 001 kommt ins Tal
   - [[Gebaeudefuehrer#ST-06 · Die Häuser am Wasser · E]]
   - [[Gebaeudefuehrer#ST-12 · Kanalbrücken der Hauptstraßen · B]]
   - [[Gebaeudefuehrer#ST-21 · Kanalviertel · E]]
+  - [[Gebaeudefuehrer#ST-69 · Lager 9 · A]]
 - [[Hausbuch_Moenchsufer_54]]
   - [[Hausbuch_Moenchsufer_54#1 · Grundstück]]
   - [[Hausbuch_Moenchsufer_54#2 · Architektur]]
