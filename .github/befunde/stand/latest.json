@@ -44,12 +44,12 @@
   },
   {
    "angaben": [
-    "47 Commits / 165 Dateien seit eigenem letztem Quellstand; Gesamtbasis 197 Commits/300 Dateien API-Grenze",
-    "Original-Python-Skript: 7 Selbsttests, 114 Datei-Hashes, keine Ausführungsfehler",
-    "1562 eindeutige IDs, 27 verwaiste Pfade",
-    "1440 Liga-Spiele: Datum, Paarung, Spieltag fehlerfrei (Entwurf)",
-    "5 Altbefunde geschlossen, 2 vorherige Hinweise weiter offen",
-    "Technische Massenbilanz-Lücke bleibt bestätigt"
+    "Vollständige Git-Trees: 202 veränderte Dateien (166 Firbrook) seit c4a2c9df, 586 (516 Firbrook) seit unveränderter Änderungsbasis 6942bb32, inklusive generierter und gelöschter Dateien; 84 Firbrook-Dateien abgerufen, 54 davon verändert, 31 alte/aktuelle Inhalte bzw. ID-Datei verglichen. Inhalte gezielt und nicht vollständig semantisch geprüft.",
+    "Technischer Bericht 20.12.: 115/115 ausgewählte Dateien, 244 Regelzeilen, 879 Linkchecks, 1569 IDs, 7 Alterschecks, 11 Wochenendchecks, 2 JSON- und 2 Syntaxchecks, keine Ausführungsfehler; fünf Massenregeln ohne Datensätze. Quellbaum seit technischem Commit ohne geänderte Primär-/Eingabedokumente. Nicht selbst als Python ausgeführt.",
+    "Eigener JS-Abgleich: 1569 IDs eindeutig, 1562 alte ID↔Name-Paare erhalten, 7 neue IDs, 27 fehlende Notizzielpfade sämtlich verwaist; alle sieben Vollprofil-IDs aktiv und namensgleich.",
+    "Alle 7 Geburtstage/Alterswerte gegen Kalender und Stimmenbuch; 28 Stimmfelder exakt gleich, 21 von 21 Paaren in Netzwerkübersicht vorhanden und eindeutig; kein vollständiger semantischer Netzgraph.",
+    "34 Bischofsamtszeiten, 33 frühere Bischöfe, alle Übergänge lückenlos; 70 datierte Dienstplanzeilen auf Wochentag geprüft, keine Abweichung; 8 Personalposten 329, Zeitannahme Sonntag separat beanstandet; technischer Regex bei fünf Fuhrparkbänden reproduziert (0 Treffer).",
+    "12 Altbefunde geschlossen, 1 durch Ausnahme gedeckt; FB-CGPT-TECH-0001 und FB-CGPT-0027 nachgeprüft; 12 neue IDs: 9 bestätigt (davon 6 Claude-Gegenprüfungen und 3 eigenständig, darunter Redaktion/Prüfmethodik), 3 unklar. Keine eigenständige erste Entdeckung für Claude-Befunde."
    ],
    "datensaetze": null,
    "gelesen": null,
@@ -57,7 +57,7 @@
    "inhaltlich_geprueft": null,
    "inventarisiert": null,
    "methode": "Inhaltlich",
-   "offen": "Restliche Änderungen und transitive Folgen seit unveränderter Basis; weitere Altbefunde, vollständiger Graph und Claude-Abgleich",
+   "offen": "Ungeprüfte Änderungsdifferenzen und transitive Folgefehler seit unveränderter Basis, vollständiger semantischer Graph, übrige Altbefunde und ergänzende Claude-Hinweise; Tiefenrotation nicht abgeschlossen.",
    "quelle": "ChatGPT",
    "regeln_ausgefuehrt": null,
    "regeln_fehlgeschlagen": null,
@@ -122,12 +122,20 @@
       "evidence": "Zeile 45 berechnet korrekt 40,3 als gewichteten Schnitt der sechs Mediane, verwendet ihn aber als Vergleich zum Durchschnittsalter von rund 41. Aus Teilgruppenmedianen lässt sich weder der Gesamtmedian noch das arithmetische Mittel bestimmen. Der Altersaufbau bietet eine unabhängige Näherung.",
       "id": "FB-CGPT-0001",
       "proposal": "Gewichteten Medianvergleich als statistischen Nachweis streichen; gruppierte Altersverteilung zur Schätzung nutzen. Keine Änderung der Alterswerte erforderlich.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Die gewichtete Mittelung der Teilgebietsmediane ist entfernt; die Schätzung des Durchschnitts wird nun ausdrücklich aus den Altersgruppen hergeleitet.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L19-L58"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L19-L45",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L47-L60"
       ],
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter"
      },
      "original_ids": [
@@ -143,14 +151,14 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "2e2f92395e440e477acfc6402386731e41b058f2",
-     "status": "Bestätigt",
-     "status_original": "bestätigt",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -172,10 +180,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Bestätigt"
+      "Behoben"
      ],
      "status_original": [
-      "bestätigt"
+      "behoben"
      ]
     }
    ],
@@ -186,7 +194,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Bestätigt",
+   "status": "Behoben",
    "title": "Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter",
    "verlauf": [
     {
@@ -209,6 +217,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -284,6 +299,17 @@
       "evidence": "700 Einpendler in die Stadt umfassen 300 aus den Ortsgemeinden und 400 von außerhalb des Tals. Später werden alle 700 als Einpendler ins Tal beschrieben. Für die Neustadt stehen 2.600 Arbeitsplätze 'von außen'; das ist plausibel, wenn damit außerhalb des Viertels gemeint ist, aber nicht wenn außerhalb der Stadt gemeint ist.",
       "id": "FB-CGPT-0002",
       "proposal": "Bezugsgrenzen explizit trennen. 400 externe Tal-Einpendler und 700 Stadt-Einpendler unterscheiden; Auspendler aus Stadt und Tal separat definieren. Neustadt-Formulierung präzisieren.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Die 700 Stadt-Einpendler werden in 300 aus Ortsgemeinden und 400 von außerhalb des Tals zerlegt; 2.600 Arbeitsplätze von außerhalb des Viertels sind ausdrücklich so benannt. Ausschließlich statistische Bezugsgrößen geprüft, keine räumlichen Grenzen oder Wege.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L77-L80",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L196",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L16",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L43"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Gesellschaftsstruktur.md#L77-L82",
@@ -291,7 +317,7 @@
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L15-L22",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L39-L44"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt"
      },
      "original_ids": [
@@ -307,14 +333,14 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "2e2f92395e440e477acfc6402386731e41b058f2",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -336,10 +362,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -350,7 +376,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt",
    "verlauf": [
     {
@@ -366,6 +392,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -433,13 +466,23 @@
       "evidence": "Das Geschichtsbuch berichtet Verbannung und ausbleibende Rückkehr Cintugnatos', nicht seinen Tod. Der Ortsband nennt Matugena bei der Gründung um 50 v. Chr. Witwe; im eigenen Geschichtsabschnitt Frau des Verbannten. Kein bewiesener Widerspruch, aber der Tod ist in den geprüften Passagen nicht belegt.",
       "id": "FB-CGPT-0003",
       "proposal": "Falls der Witwenstatus bewusst festgelegt wurde, Todesumstand bzw. Zeitpunkt referenzieren; andernfalls neutral 'Frau des verbannten Cintugnatos'.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Ortsband und Geschichtsbuch nennen Matugena übereinstimmend die Frau des verbannten Cintugnatos; kein unbelegter Witwenstatus mehr.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L242-L244",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Neelville.md#L20",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Neelville.md#L39"
+       ]
+      },
       "severity": "gering",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L240-L246",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Neelville.md#L19-L20",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/2e2f92395e440e477acfc6402386731e41b058f2/10%20Welten/Firbrook/B%C3%A4nde/Ortsband_Neelville.md#L37-L41"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Matugenas Witwenstatus zum Gründungszeitpunkt"
      },
      "original_ids": [
@@ -455,14 +498,14 @@
      "severity_original": "gering",
      "source": "ChatGPT",
      "source_commit": "2e2f92395e440e477acfc6402386731e41b058f2",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Matugenas Witwenstatus zum Gründungszeitpunkt"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -484,10 +527,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -498,7 +541,7 @@
     "Gering"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Matugenas Witwenstatus zum Gründungszeitpunkt",
    "verlauf": [
     {
@@ -514,6 +557,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -579,13 +629,23 @@
       "evidence": "Nach 1220 setzen Ategnatoi Mitglieder in Zünfte; 1458 schließen sich Handwerker und Säumer zu Zünften zusammen. Die Zeitleiste kennt zudem die Käsergilde 1220.",
       "id": "FB-CGPT-0004",
       "proposal": "Frühe Einzelzünfte von umfassender Organisation 1458 unterscheiden oder die frühe Formulierung präzisieren.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "In den Jahren nach 1220 werden Leute in die Werkstätten der Meister gesetzt, nicht mehr in Zünfte; einzelne Käsergilde 1220 ist von allgemeinem Zusammenschluss 1458 unterscheidbar.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L71-L72",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L470",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L548"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L466-L470",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L546-L550",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L69-L72"
       ],
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Zünfte vor dem Zusammenschluss 1458"
      },
      "original_ids": [
@@ -601,14 +661,14 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "512c3f91a2b56473b8fc281d4d992ac1ee463fa4",
-     "status": "Bestätigt",
-     "status_original": "bestätigt",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Zünfte vor dem Zusammenschluss 1458"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -630,10 +690,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Bestätigt"
+      "Behoben"
      ],
      "status_original": [
-      "bestätigt"
+      "behoben"
      ]
     }
    ],
@@ -644,7 +704,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Bestätigt",
+   "status": "Behoben",
    "title": "Zünfte vor dem Zusammenschluss 1458",
    "verlauf": [
     {
@@ -667,6 +727,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -1190,13 +1257,23 @@
       "evidence": "Camulogenos kommt um 1240 als Bischof zurück, das Bistum besteht laut Geschichtsbuch ab dann; Bischofsliste beginnt 1247. Möglich ist Unterschied zwischen Ernennung und Amtsantritt.",
       "id": "FB-CGPT-0008",
       "proposal": "Zeitpunkt der Gründung, Ernennung und Amtsübernahme abgleichen.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Bischofsliste beginnt jetzt um 1240 wie das Geschichtsbuch. 34 Amtszeiten ohne Lücke am Übergang, 33 frühere Bischöfe passen zu 33 Nischen.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L480",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kathedrale.md#L528-L565",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kathedrale.md#L419"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L75-L77",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L478-L482",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/512c3f91a2b56473b8fc281d4d992ac1ee463fa4/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Kathedrale.md#L530-L534"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Beginn des Bistums und erste Amtszeit"
      },
      "original_ids": [
@@ -1212,14 +1289,14 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "512c3f91a2b56473b8fc281d4d992ac1ee463fa4",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Beginn des Bistums und erste Amtszeit"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -1241,10 +1318,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -1255,7 +1332,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Beginn des Bistums und erste Amtszeit",
    "verlauf": [
     {
@@ -1271,6 +1348,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -1988,13 +2072,22 @@
       "evidence": "Frühe Fischer beliefern den Markt unter der Burg, dessen Gründung die späteren Quellen Smertula um 1180 zuschreiben. Informeller älterer Tauschplatz oder geraffte Erzählung möglich.",
       "id": "FB-CGPT-0013",
       "proposal": "Frühen Tauschhandel vom späteren institutionalisierten Markt unterscheiden.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Fischer um 900 fischen für die Leute unter der Burg, nicht für den erst um 1180 entstehenden Markt.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_West.md#L38",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L454"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_West.md#L36-L39",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L450-L454",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Gebaeudefuehrer.md#L635-L638"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt"
      },
      "original_ids": [
@@ -2010,14 +2103,14 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "a0f3755f8de78a4549b3d9dcbdff58680f1e38d5",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -2039,10 +2132,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -2053,7 +2146,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt",
    "verlauf": [
     {
@@ -2069,6 +2162,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -2759,13 +2859,23 @@
       "evidence": "1817 heißt es, Feuerwehr gebe es noch nicht; 1862 besteht Pflichtfeuerwehr. Gründungsjahr der Pflichtfeuerwehr nicht angegeben, also kein sicherer Widerspruch.",
       "id": "FB-CGPT-0018",
       "proposal": "Klären, ob Pflichtfeuerwehr 1817 schon bestand; gegebenenfalls freiwillige/organisierte Feuerwehr präzisieren.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "1817 steht ausdrücklich Freiwillige Feuerwehr, nicht jegliche Feuerwehr; 1862 Gründung nach Vorgänger-Pflichtfeuerwehr.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L686",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L712",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Feuerwehr.md#L34"
+       ]
+      },
       "severity": "gering",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L684-L688",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L710-L712",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Organisationsband_Feuerwehr.md#L32-L34"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Feuerwehr vor 1862"
      },
      "original_ids": [
@@ -2781,14 +2891,14 @@
      "severity_original": "gering",
      "source": "ChatGPT",
      "source_commit": "a0f3755f8de78a4549b3d9dcbdff58680f1e38d5",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Feuerwehr vor 1862"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -2810,10 +2920,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -2824,7 +2934,7 @@
     "Gering"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Feuerwehr vor 1862",
    "verlauf": [
     {
@@ -2840,6 +2950,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -3075,12 +3192,21 @@
       "evidence": "Burgbuch nennt um 30 v. Chr. eine Steinhalle, Geschichtsbuch später hölzerne Hallen. Koexistenz möglich, Material der jeweils gemeinten Halle nicht eindeutig.",
       "id": "FB-CGPT-0020",
       "proposal": "Steinhalle und spätere hölzerne Nebengebäude oder Ersatzbauten unterscheiden.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Geschichtsbuch unterscheidet die bestehende Steinhalle ausdrücklich von zusätzlichen Holzhallen; Burgbuch datiert erste Steinhalle um 30 v. Chr.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L266",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2385"
+       ]
+      },
       "severity": "gering",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L264-L266",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/a0f3755f8de78a4549b3d9dcbdff58680f1e38d5/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2338-L2342"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Steinhalle und Holzhallen der frühen Fürsten"
      },
      "original_ids": [
@@ -3096,14 +3222,14 @@
      "severity_original": "gering",
      "source": "ChatGPT",
      "source_commit": "a0f3755f8de78a4549b3d9dcbdff58680f1e38d5",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Steinhalle und Holzhallen der frühen Fürsten"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -3125,10 +3251,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -3139,7 +3265,7 @@
     "Gering"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Steinhalle und Holzhallen der frühen Fürsten",
    "verlauf": [
     {
@@ -3155,6 +3281,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -3744,7 +3877,14 @@
      ]
     }
    ],
-   "reviews": [],
+   "reviews": [
+    {
+     "aussage": "329 Beschäftigte (acht Posten), Simons Reisemobil zwei Schlafplätze (Vollprofil Z.216, Fuhrpark Z.54), Nordwest Donnerstag 19:30 am eigenen Standort plus monatlich gemeinsam (Organisationsband Z.499,645 und Terminregister Z.41), La Brioche als Café konsistent. Nicht alle früheren Claude-Hinweise geprüft.",
+     "betreff": "Frühere Claude-Hinweise nach eigener Prüfung",
+     "instanz": "ChatGPT",
+     "urteil": "unbekannt"
+    }
+   ],
    "severity": "Gering",
    "severity_abweichend": false,
    "severity_gemeldet": [
@@ -3981,13 +4121,22 @@
       ],
       "id": "FB-CGPT-0026",
       "proposal": "Allgemeine Editionskonvention: historische Namen in heutiger überlieferter gälischer Form, keine Behauptung ursprünglicher Lautung.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Heutige gälische Schreibung für vorgeschichtliche Namen ist ausdrücklich zugelassen; eigener Halbsatz im Geschichtsbuch, keine externe Sprachprüfung.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Ausnahmenregister.md#L24",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L200"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L200-L200",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L216-L218",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/17cc6baf671926263fe7829910188b21f7a073be/10%20Welten/Firbrook/B%C3%A4nde/Ortsnamenregister.md#L31-L31"
       ],
-      "status": "unklar",
+      "status": "durch Ausnahme gedeckt",
       "title": "Moderne gälische Formen in prähistorischen Namensgebungen"
      },
      "original_ids": [
@@ -4003,8 +4152,8 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "17cc6baf671926263fe7829910188b21f7a073be",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Offen",
+     "status_original": "durch Ausnahme gedeckt",
      "title": "Moderne gälische Formen in prähistorischen Namensgebungen"
     }
    ],
@@ -4032,10 +4181,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Offen"
      ],
      "status_original": [
-      "unklar"
+      "durch Ausnahme gedeckt"
      ]
     }
    ],
@@ -4046,7 +4195,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Offen",
    "title": "Moderne gälische Formen in prähistorischen Namensgebungen",
    "verlauf": [
     {
@@ -4062,6 +4211,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "durch Ausnahme gedeckt",
+     "quelle": "ChatGPT",
+     "wert": "Offen"
     }
    ],
    "wiederaufgetreten": false
@@ -4132,6 +4288,18 @@
       "external_sources": [],
       "id": "FB-CGPT-0027",
       "proposal": "Zeitmetadaten als Ereignisbezug statt Lebenszeit behandeln; datierte Ereignisse einschließlich v. Chr. und dreistelliger Jahre gezielt erfassen. Keine Änderung bestehender Claude-Werkzeuge ohne Freigabe.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Ulf-Zeitfeld 900–900 korrekt. Iantumara 1220–1336 umfasst 1336 Erwähnung ihres Grabes trotz Tod 1259; Feld ist ausdrücklich Fundstellenjahre, keine Lebenszeit. Verbesserter Generator erfasst Jahreszahlen näher am Namen, aber trennt Ereignis und retrospektive Erwähnung nicht. Verbleibende methodische Grenze, kein Primärkanonwiderspruch.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Stichworte/Personen/Geschichte/Ulf%20Breitschulter.md#L7",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Stichworte/Personen/Geschichte/Iantumara.md#L7",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L488",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L510",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Werkzeuge/geschichte_notizen.py#L49-L76"
+       ]
+      },
       "review_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
       "review_note": "16.12.2026: Ulf-Zeitfeld 900–900 korrigiert, Generator verbessert. 1559 IDs stabil; 92 Zeitfelder geändert, keine vollständige semantische Prüfung aller Felder.",
       "severity": "mittel",
@@ -5361,11 +5529,20 @@
       "external_sources": [],
       "id": "FB-CGPT-0035",
       "proposal": "Nennleistung und praktische Leistung unterscheiden oder Takt/Kapazität angleichen.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Reine Kapazitätsrechnung, keine Strecken-/Kartografieprüfung: 60 Personen × 60/10 = 360 Personen je Stunde und Richtung, jetzt genau so angegeben.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L23",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L285-L287"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/0f867baca44a774666a1c110c4aaf4d43e3c8042/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L278-L287"
       ],
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Seilbahnleistung rechnerisch nicht aus Takt ableitbar"
      },
      "original_ids": [
@@ -5381,14 +5558,14 @@
      "severity_original": "mittel",
      "source": "ChatGPT",
      "source_commit": "0f867baca44a774666a1c110c4aaf4d43e3c8042",
-     "status": "Bestätigt",
-     "status_original": "bestätigt",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Seilbahnleistung rechnerisch nicht aus Takt ableitbar"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-15",
@@ -5410,10 +5587,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Bestätigt"
+      "Behoben"
      ],
      "status_original": [
-      "bestätigt"
+      "behoben"
      ]
     }
    ],
@@ -5424,7 +5601,7 @@
     "Mittel"
    ],
    "source": "ChatGPT",
-   "status": "Bestätigt",
+   "status": "Behoben",
    "title": "Seilbahnleistung rechnerisch nicht aus Takt ableitbar",
    "verlauf": [
     {
@@ -5447,6 +5624,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -6700,6 +6884,16 @@
       "evidence": "Dónal wird meistens geholt; Dónal holt heute meistens Cilian hinzu. Beides kann gleichzeitig zutreffen.",
       "id": "FB-CGPT-0044",
       "proposal": "Nur bei Bedarf zwischen erstem Ansprechpartner und Ausführung unterscheiden.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Rhiannons Vollprofil nennt Dónal als ersten Ansprechpartner und Cilian als hinzugeholten Fachkundigen, wie bei Cilian und im Personenband. Kein eigenständiger Nebenfiguren-Check.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Rhiannon_MacPherson.md#L88",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Cilian_MacPherson.md#L73",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L797"
+       ]
+      },
       "severity": "gering",
       "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
       "sources": [
@@ -6707,7 +6901,7 @@
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/b2548e8d4736f867ab5c5f57af3302af07f9259a/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Rhiannon_MacPherson.md#L88",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/b2548e8d4736f867ab5c5f57af3302af07f9259a/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L791"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen"
      },
      "original_ids": [
@@ -6723,14 +6917,14 @@
      "severity_original": "gering",
      "source": "ChatGPT",
      "source_commit": "b2548e8d4736f867ab5c5f57af3302af07f9259a",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-16",
@@ -6752,10 +6946,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Verdachtsfall"
+      "Behoben"
      ],
      "status_original": [
-      "unklar"
+      "behoben"
      ]
     }
    ],
@@ -6766,7 +6960,7 @@
     "Gering"
    ],
    "source": "ChatGPT",
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "title": "Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen",
    "verlauf": [
     {
@@ -6782,6 +6976,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -7191,6 +7392,14 @@
       "evidence": "Kapitel 2 kündigt genaue Fensterlage in Kapitel 3 an; Kapitel 3 enthält bereits Grundriss und Fensterorientierungen. Claude ebenfalls, keine unabhängige Erstentdeckung behauptet.",
       "id": "FB-CGPT-0047",
       "proposal": "Arbeitsvermerk entfernen oder auf Kapitel 3 verweisen.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Der überholte Arbeitsvermerk in der Fensterbeschreibung wurde entfernt. Nur redaktionelle Nachprüfung, keine Grundriss- oder Kartengeometrieprüfung.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Hausbuch_Groppenstrasse_14.md#L57"
+       ]
+      },
       "severity": "gering",
       "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
       "sources": [
@@ -7198,7 +7407,7 @@
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Hausbuch_Groppenstrasse_14.md#L86",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Hausbuch_Groppenstrasse_14.md#L98"
       ],
-      "status": "bestätigt",
+      "status": "behoben",
       "title": "Überholter Arbeitsvermerk im Hausbuch Groppenstraße"
      },
      "original_ids": [
@@ -7214,14 +7423,14 @@
      "severity_original": "gering",
      "source": "ChatGPT",
      "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
-     "status": "Bestätigt",
-     "status_original": "bestätigt",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "Überholter Arbeitsvermerk im Hausbuch Groppenstraße"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-18",
@@ -7243,10 +7452,10 @@
      ],
      "source": "ChatGPT",
      "status": [
-      "Bestätigt"
+      "Behoben"
      ],
      "status_original": [
-      "bestätigt"
+      "behoben"
      ]
     }
    ],
@@ -7257,7 +7466,7 @@
     "Gering"
    ],
    "source": "ChatGPT",
-   "status": "Bestätigt",
+   "status": "Behoben",
    "title": "Überholter Arbeitsvermerk im Hausbuch Groppenstraße",
    "verlauf": [
     {
@@ -7273,6 +7482,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ],
    "wiederaufgetreten": false
@@ -7344,6 +7560,18 @@
       "evidence": "Wohnungsbuch konkretisiert den Gewerberaum als Café; Vollprofil und Personenband nennen Laden. La Brioche fehlt im Wirtschaftsthemenband (Textsuche). Ladenfront kann ein Café beherbergen; kein gesicherter Widerspruch. Claude ebenfalls.",
       "id": "FB-CGPT-0048",
       "proposal": "Bei bestätigter Café-Nutzung präzisieren; nur falls Register vollständig sein soll ergänzen.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Café La Brioche steht nun übereinstimmend im Vollprofil, Wohnungsbuch, Personenband, Viertelband und Wirtschaftsthemenband; Ladenfront bezeichnet Bauform, nicht Nutzungswiderspruch.",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L115",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Wohnungsbuch_Zunftgasse_14.md#L31",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L169-L171",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Altstadt.md#L347",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L75"
+       ]
+      },
       "severity": "gering",
       "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
       "sources": [
@@ -7352,7 +7580,7 @@
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L169",
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/f080d5666b69c63d269a46ba8f27fabd4a8b6c7a/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md"
       ],
-      "status": "unklar",
+      "status": "behoben",
       "title": "La Brioche als Laden oder Café"
      },
      "original_ids": [
@@ -7368,14 +7596,14 @@
      "severity_original": "gering",
      "source": "ChatGPT",
      "source_commit": "f080d5666b69c63d269a46ba8f27fabd4a8b6c7a",
-     "status": "Verdachtsfall",
-     "status_original": "unklar",
+     "status": "Behoben",
+     "status_original": "behoben",
      "title": "La Brioche als Laden oder Café"
     }
    ],
    "moegliche_ueberschneidung": null,
    "neu": false,
-   "ohne_nachpruefung": false,
+   "ohne_nachpruefung": true,
    "quellen": [
     {
      "last_seen": "2026-12-18",
@@ -7385,6 +7613,463 @@
      "original_ids": [
       {
        "id": "FB-CGPT-0048",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Gering"
+     ],
+     "severity_original": [
+      "gering"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Behoben"
+     ],
+     "status_original": [
+      "behoben"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Gering"
+   ],
+   "source": "ChatGPT",
+   "status": "Behoben",
+   "title": "La Brioche als Laden oder Café",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-19",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-19",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Redaktion / Erzählgrundlagen",
+   "description": "Primärquellen unabhängig: Das private Netz Z.9 bezeichnet das Stimmenbuch als offen. Das neue Stimmenbuch existiert, Dialogregeln Z.68–74 schreiben seine Benutzung vor; alle 28 Stimmfelder der sieben stimmen mit Vollprofilen überein.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Erzählgrundlagen/Dialogregeln_Firbrook.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Stimmenbuch_Firbrook.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000445",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 9
+    },
+    {
+     "bis": 13,
+     "zeile": 5
+    },
+    {
+     "bis": 74,
+     "zeile": 68
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Redaktion / Erzählgrundlagen",
+     "confidence": "unbekannt",
+     "description": "Primärquellen unabhängig: Das private Netz Z.9 bezeichnet das Stimmenbuch als offen. Das neue Stimmenbuch existiert, Dialogregeln Z.68–74 schreiben seine Benutzung vor; alle 28 Stimmfelder der sieben stimmen mit Vollprofilen überein.",
+     "entities": [],
+     "evidence": "Primärquellen unabhängig: Das private Netz Z.9 bezeichnet das Stimmenbuch als offen. Das neue Stimmenbuch existiert, Dialogregeln Z.68–74 schreiben seine Benutzung vor; alle 28 Stimmfelder der sieben stimmen mit Vollprofilen überein.",
+     "files": [
+      "10 Welten/Firbrook/Erzählgrundlagen/Dialogregeln_Firbrook.md",
+      "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md",
+      "10 Welten/Firbrook/Erzählgrundlagen/Stimmenbuch_Firbrook.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0049",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 9
+      },
+      {
+       "bis": 13,
+       "zeile": 5
+      },
+      {
+       "bis": 74,
+       "zeile": 68
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Redaktion / Erzählgrundlagen",
+      "claude": "unabhängig",
+      "evidence": "Primärquellen unabhängig: Das private Netz Z.9 bezeichnet das Stimmenbuch als offen. Das neue Stimmenbuch existiert, Dialogregeln Z.68–74 schreiben seine Benutzung vor; alle 28 Stimmfelder der sieben stimmen mit Vollprofilen überein.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0049",
+      "origin": "ChatGPT",
+      "proposal": "Arbeitsvermerk durch Link auf Stimmenbuch ersetzen.",
+      "reproduction": "Wortlaut in privatem Netz mit dem vorhandenen Dokument und Dialogregeln vergleichen.",
+      "severity": "gering",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Privates_Netz_Firbrook.md#L9",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Stimmenbuch_Firbrook.md#L5-L13",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Dialogregeln_Firbrook.md#L68-L74"
+      ],
+      "status": "bestätigt",
+      "title": "Stimmenbuch im privaten Netz noch als offen gekennzeichnet"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0049",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Arbeitsvermerk durch Link auf Stimmenbuch ersetzen.",
+     "reviews": [],
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Stimmenbuch im privaten Netz noch als offen gekennzeichnet"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0049",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Gering"
+     ],
+     "severity_original": [
+      "gering"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Gering"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Stimmenbuch im privaten Netz noch als offen gekennzeichnet",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Chronologie",
+   "description": "Burgbuch Z.1054 datiert die Heimkehr auf 1253; Geschichtsbuch Z.420 auf 1250, Z.422–434 datiert den Folgekonflikt 1253.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md",
+    "10 Welten/Firbrook/Bände/Geschichtsbuch.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000446",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 1054
+    },
+    {
+     "bis": 424,
+     "zeile": 416
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Chronologie",
+     "confidence": "unbekannt",
+     "description": "Burgbuch Z.1054 datiert die Heimkehr auf 1253; Geschichtsbuch Z.420 auf 1250, Z.422–434 datiert den Folgekonflikt 1253.",
+     "entities": [],
+     "evidence": "Burgbuch Z.1054 datiert die Heimkehr auf 1253; Geschichtsbuch Z.420 auf 1250, Z.422–434 datiert den Folgekonflikt 1253.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md",
+      "10 Welten/Firbrook/Bände/Geschichtsbuch.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0050",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 1054
+      },
+      {
+       "bis": 424,
+       "zeile": 416
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Chronologie",
+      "claude": "Claude-Hinweis, unabhängig an Primärquellen bestätigt",
+      "evidence": "Burgbuch Z.1054 datiert die Heimkehr auf 1253; Geschichtsbuch Z.420 auf 1250, Z.422–434 datiert den Folgekonflikt 1253.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0050",
+      "origin": "ChatGPT",
+      "proposal": "Rückkehrjahr in Museumsbeschreibung auf 1250 berichtigen, Schlachtjahr 1253 beibehalten.",
+      "reproduction": "Beide Jahresangaben und Ereignisüberschriften vergleichen.",
+      "severity": "mittel",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L1054",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Geschichtsbuch.md#L416-L424"
+      ],
+      "status": "bestätigt",
+      "title": "Eporedorix: Rückkehr 1250 statt 1253"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0050",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Rückkehrjahr in Museumsbeschreibung auf 1250 berichtigen, Schlachtjahr 1253 beibehalten.",
+     "reviews": [],
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Eporedorix: Rückkehr 1250 statt 1253"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0050",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Mittel"
+     ],
+     "severity_original": [
+      "mittel"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Mittel"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Eporedorix: Rückkehr 1250 statt 1253",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Chronologie / Heraldik",
+   "description": "Burgbuch Z.1059 sagt, das Hauswappen habe am Tag der Schlacht noch nicht bestanden; Z.2305 beschreibt ein rotes Pferdekopf-Banner an diesem Tag, Z.88 das spätere Hauswappen mit silbernem Pferdekopf und drei goldenen Sternen. Das Banner ist nicht als vollständiges Hauswappen beschrieben; persönliches Feldzeichen kann dem dynastischen Wappen vorausgehen.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000447",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 88
+    },
+    {
+     "bis": null,
+     "zeile": 1059
+    },
+    {
+     "bis": null,
+     "zeile": 2305
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Chronologie / Heraldik",
+     "confidence": "unbekannt",
+     "description": "Burgbuch Z.1059 sagt, das Hauswappen habe am Tag der Schlacht noch nicht bestanden; Z.2305 beschreibt ein rotes Pferdekopf-Banner an diesem Tag, Z.88 das spätere Hauswappen mit silbernem Pferdekopf und drei goldenen Sternen. Das Banner ist nicht als vollständiges Hauswappen beschrieben; persönliches Feldzeichen kann dem dynastischen Wappen vorausgehen.",
+     "entities": [],
+     "evidence": "Burgbuch Z.1059 sagt, das Hauswappen habe am Tag der Schlacht noch nicht bestanden; Z.2305 beschreibt ein rotes Pferdekopf-Banner an diesem Tag, Z.88 das spätere Hauswappen mit silbernem Pferdekopf und drei goldenen Sternen. Das Banner ist nicht als vollständiges Hauswappen beschrieben; persönliches Feldzeichen kann dem dynastischen Wappen vorausgehen.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0051",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 88
+      },
+      {
+       "bis": null,
+       "zeile": 1059
+      },
+      {
+       "bis": null,
+       "zeile": 2305
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Chronologie / Heraldik",
+      "claude": "Claude nennt Widerspruch; eigene Bewertung: Verdachtsfall",
+      "evidence": "Burgbuch Z.1059 sagt, das Hauswappen habe am Tag der Schlacht noch nicht bestanden; Z.2305 beschreibt ein rotes Pferdekopf-Banner an diesem Tag, Z.88 das spätere Hauswappen mit silbernem Pferdekopf und drei goldenen Sternen. Das Banner ist nicht als vollständiges Hauswappen beschrieben; persönliches Feldzeichen kann dem dynastischen Wappen vorausgehen.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0051",
+      "origin": "ChatGPT",
+      "proposal": "Persönliches Banner vor der Schlacht und späteres dynastisches Wappen unterscheiden oder Datierung klären; nicht automatisch als Widerspruch ändern.",
+      "reproduction": "Beschreibungen von Banner, Schild und Hauswappen nebeneinander lesen.",
+      "severity": "gering",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L88",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L1059",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Bauwerksbuch_Burg.md#L2305"
+      ],
+      "status": "unklar",
+      "title": "Pferdekopf-Banner vor dem Hauswappen"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0051",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Persönliches Banner vor der Schlacht und späteres dynastisches Wappen unterscheiden oder Datierung klären; nicht automatisch als Widerspruch ändern.",
+     "reviews": [],
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Verdachtsfall",
+     "status_original": "unklar",
+     "title": "Pferdekopf-Banner vor dem Hauswappen"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0051",
        "method": "Inhaltlich",
        "source": "ChatGPT"
       }
@@ -7412,21 +8097,1402 @@
    ],
    "source": "ChatGPT",
    "status": "Verdachtsfall",
-   "title": "La Brioche als Laden oder Café",
+   "title": "Pferdekopf-Banner vor dem Hauswappen",
    "verlauf": [
     {
      "art": "status",
-     "datum": "2026-12-19",
+     "datum": "2026-12-20",
      "original": "unklar",
      "quelle": "ChatGPT",
      "wert": "Verdachtsfall"
     },
     {
      "art": "schweregrad",
-     "datum": "2026-12-19",
+     "datum": "2026-12-20",
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Institutionen / Sportkultur",
+   "description": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Vereine_und_Sport.md",
+    "10 Welten/Firbrook/Bände/Vereinsbuch_Eishockey.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000448",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 342
+    },
+    {
+     "bis": 324,
+     "zeile": 322
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Institutionen / Sportkultur",
+     "confidence": "unbekannt",
+     "description": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+     "entities": [],
+     "evidence": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Themenband_Vereine_und_Sport.md",
+      "10 Welten/Firbrook/Bände/Vereinsbuch_Eishockey.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0052",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 342
+      },
+      {
+       "bis": 324,
+       "zeile": 322
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Institutionen / Sportkultur",
+      "claude": "Claude-Hinweis, unabhängig bestätigt",
+      "evidence": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0052",
+      "origin": "ChatGPT",
+      "proposal": "Torruf im Sportthemenband an Vereinsbuch angleichen.",
+      "reproduction": "Ereignisbezogene Rufzuordnung über beide Bände abgleichen.",
+      "severity": "mittel",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Vereine_und_Sport.md#L342",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vereinsbuch_Eishockey.md#L322-L324"
+      ],
+      "status": "bestätigt",
+      "title": "Eishockey-Torruf mit Aufstellungsruf verwechselt"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0052",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Torruf im Sportthemenband an Vereinsbuch angleichen.",
+     "reviews": [],
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Eishockey-Torruf mit Aufstellungsruf verwechselt"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0052",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Mittel"
+     ],
+     "severity_original": [
+      "mittel"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Mittel"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Eishockey-Torruf mit Aufstellungsruf verwechselt",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Personen / Beziehungsnetz",
+   "description": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justine und Simon. Die Querverbindung betrifft Esme selbst; keine eigenständige Prüfung der Nebenfigur.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000449",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 184
+    },
+    {
+     "bis": null,
+     "zeile": 224
+    },
+    {
+     "bis": null,
+     "zeile": 198
+    },
+    {
+     "bis": null,
+     "zeile": 200
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Personen / Beziehungsnetz",
+     "confidence": "unbekannt",
+     "description": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justine und Simon. Die Querverbindung betrifft Esme selbst; keine eigenständige Prüfung der Nebenfigur.",
+     "entities": [],
+     "evidence": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justine und Simon. Die Querverbindung betrifft Esme selbst; keine eigenständige Prüfung der Nebenfigur.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+      "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md",
+      "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0053",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 184
+      },
+      {
+       "bis": null,
+       "zeile": 224
+      },
+      {
+       "bis": null,
+       "zeile": 198
+      },
+      {
+       "bis": null,
+       "zeile": 200
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Personen / Beziehungsnetz",
+      "claude": "Claude-Hinweis, unabhängig bestätigt",
+      "evidence": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justine und Simon. Die Querverbindung betrifft Esme selbst; keine eigenständige Prüfung der Nebenfigur.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0053",
+      "origin": "ChatGPT",
+      "proposal": "Esme als regelmäßige Kundin in beiden Netzlisten ergänzen, ohne zusätzliche Beziehungsdynamik zu erfinden.",
+      "reproduction": "Rückwärtsreferenz aus Vollprofil Esme zu den beiden Netzlisten verfolgen.",
+      "severity": "gering",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L184",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L224",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Privates_Netz_Firbrook.md#L198",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Privates_Netz_Firbrook_Umfeld.md#L200"
+      ],
+      "status": "bestätigt",
+      "title": "Esmes regelmäßiger Kontakt zum Café am Park fehlt in beiden privaten Netzen"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0053",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Esme als regelmäßige Kundin in beiden Netzlisten ergänzen, ohne zusätzliche Beziehungsdynamik zu erfinden.",
+     "reviews": [],
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Esmes regelmäßiger Kontakt zum Café am Park fehlt in beiden privaten Netzen"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0053",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Gering"
+     ],
+     "severity_original": [
+      "gering"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Gering"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Esmes regelmäßiger Kontakt zum Café am Park fehlt in beiden privaten Netzen",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Personen / Betriebsabläufe",
+   "description": "Umfeld Z.77–78 nennt Aufschließen der Goldschmiede und Stühle des Cafés bei Esmes Vorbeigehen; Vollprofil Z.224 lässt sie vor 6 bzw. kurz nach 7:30 gehen. Wirtschaft Z.331 nennt Tischaufstellen nach Lieferfenster um 9 und Werkstattöffnung um 10. Aufschließen kann Vorbereitung sein, Stühle sind nicht ausdrücklich Tische; einzelne Beobachtung und allgemeiner Tagesablauf können koexistieren.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md",
+    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000450",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 78,
+     "zeile": 77
+    },
+    {
+     "bis": null,
+     "zeile": 224
+    },
+    {
+     "bis": null,
+     "zeile": 331
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Personen / Betriebsabläufe",
+     "confidence": "unbekannt",
+     "description": "Umfeld Z.77–78 nennt Aufschließen der Goldschmiede und Stühle des Cafés bei Esmes Vorbeigehen; Vollprofil Z.224 lässt sie vor 6 bzw. kurz nach 7:30 gehen. Wirtschaft Z.331 nennt Tischaufstellen nach Lieferfenster um 9 und Werkstattöffnung um 10. Aufschließen kann Vorbereitung sein, Stühle sind nicht ausdrücklich Tische; einzelne Beobachtung und allgemeiner Tagesablauf können koexistieren.",
+     "entities": [],
+     "evidence": "Umfeld Z.77–78 nennt Aufschließen der Goldschmiede und Stühle des Cafés bei Esmes Vorbeigehen; Vollprofil Z.224 lässt sie vor 6 bzw. kurz nach 7:30 gehen. Wirtschaft Z.331 nennt Tischaufstellen nach Lieferfenster um 9 und Werkstattöffnung um 10. Aufschließen kann Vorbereitung sein, Stühle sind nicht ausdrücklich Tische; einzelne Beobachtung und allgemeiner Tagesablauf können koexistieren.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md",
+      "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+      "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0054",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": 78,
+       "zeile": 77
+      },
+      {
+       "bis": null,
+       "zeile": 224
+      },
+      {
+       "bis": null,
+       "zeile": 331
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Personen / Betriebsabläufe",
+      "claude": "Claude nennt Widerspruch; eigene Bewertung: Verdachtsfall",
+      "evidence": "Umfeld Z.77–78 nennt Aufschließen der Goldschmiede und Stühle des Cafés bei Esmes Vorbeigehen; Vollprofil Z.224 lässt sie vor 6 bzw. kurz nach 7:30 gehen. Wirtschaft Z.331 nennt Tischaufstellen nach Lieferfenster um 9 und Werkstattöffnung um 10. Aufschließen kann Vorbereitung sein, Stühle sind nicht ausdrücklich Tische; einzelne Beobachtung und allgemeiner Tagesablauf können koexistieren.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0054",
+      "origin": "ChatGPT",
+      "proposal": "Ggf. Vorbereitungszeiten oder spätere Begegnungstage präzisieren; keine gesicherte Betriebsregelverletzung.",
+      "reproduction": "Zeitangaben und genaue Verben abgleichen; keine Terminkollision prüfen.",
+      "severity": "gering",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Privates_Netz_Firbrook_Umfeld.md#L77-L78",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Vollprofil_Esme_Bartel.md#L224",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L331"
+      ],
+      "status": "unklar",
+      "title": "Esmes morgendliche Begegnungen vor regulärer Geschäftsöffnung"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0054",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Ggf. Vorbereitungszeiten oder spätere Begegnungstage präzisieren; keine gesicherte Betriebsregelverletzung.",
+     "reviews": [],
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Verdachtsfall",
+     "status_original": "unklar",
+     "title": "Esmes morgendliche Begegnungen vor regulärer Geschäftsöffnung"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0054",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Gering"
+     ],
+     "severity_original": [
+      "gering"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Verdachtsfall"
+     ],
+     "status_original": [
+      "unklar"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Gering"
+   ],
+   "source": "ChatGPT",
+   "status": "Verdachtsfall",
+   "title": "Esmes morgendliche Begegnungen vor regulärer Geschäftsöffnung",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Personen / Institutionen",
+   "description": "Umfeld Z.97: Zeitungsübergabe gegen 4:45; Kulturband Z.193: Zeitung um 5 an Kiosk und Bahnhof, Z.196: nächtliche Anlieferung. Verkauf an Kiosk/Bahnhof und frühere Zustellung sind nicht gleichzusetzen. Keine Routen-/Transportwege geprüft.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Kultur_und_Medien.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000451",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 97
+    },
+    {
+     "bis": 196,
+     "zeile": 190
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Personen / Institutionen",
+     "confidence": "unbekannt",
+     "description": "Umfeld Z.97: Zeitungsübergabe gegen 4:45; Kulturband Z.193: Zeitung um 5 an Kiosk und Bahnhof, Z.196: nächtliche Anlieferung. Verkauf an Kiosk/Bahnhof und frühere Zustellung sind nicht gleichzusetzen. Keine Routen-/Transportwege geprüft.",
+     "entities": [],
+     "evidence": "Umfeld Z.97: Zeitungsübergabe gegen 4:45; Kulturband Z.193: Zeitung um 5 an Kiosk und Bahnhof, Z.196: nächtliche Anlieferung. Verkauf an Kiosk/Bahnhof und frühere Zustellung sind nicht gleichzusetzen. Keine Routen-/Transportwege geprüft.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Themenband_Kultur_und_Medien.md",
+      "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0055",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 97
+      },
+      {
+       "bis": 196,
+       "zeile": 190
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Personen / Institutionen",
+      "claude": "Claude nennt Widerspruch; eigene Bewertung: Informationslücke, nicht gesichert",
+      "evidence": "Umfeld Z.97: Zeitungsübergabe gegen 4:45; Kulturband Z.193: Zeitung um 5 an Kiosk und Bahnhof, Z.196: nächtliche Anlieferung. Verkauf an Kiosk/Bahnhof und frühere Zustellung sind nicht gleichzusetzen. Keine Routen-/Transportwege geprüft.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0055",
+      "origin": "ChatGPT",
+      "proposal": "Nur wenn dieselbe Ausgabe erst um 5 für alle verfügbar ist, Übergabezeit präzisieren; sonst als zulässige frühere Zustellung kenntlich machen.",
+      "reproduction": "Zeitpunkte und Vertriebskanal unterscheiden.",
+      "severity": "gering",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Privates_Netz_Firbrook_Umfeld.md#L97",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Kultur_und_Medien.md#L190-L196"
+      ],
+      "status": "unklar",
+      "title": "Zeitung in Justines Alltag um 4:45 vor Verkaufsbeginn"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0055",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Nur wenn dieselbe Ausgabe erst um 5 für alle verfügbar ist, Übergabezeit präzisieren; sonst als zulässige frühere Zustellung kenntlich machen.",
+     "reviews": [],
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Verdachtsfall",
+     "status_original": "unklar",
+     "title": "Zeitung in Justines Alltag um 4:45 vor Verkaufsbeginn"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0055",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Gering"
+     ],
+     "severity_original": [
+      "gering"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Verdachtsfall"
+     ],
+     "status_original": [
+      "unklar"
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "aussage": "historische fachliche Rüstungsdatierung und Kreuzzeichen/Rückkehrteilnehmer, Ausrufungsereignis mit räumlicher Deutung (keine Kartenprüfung), weitere geänderte Sachverhalte. Natur- und Haltestellenbefunde ausgeschlossen. Keine Einzelprüfung neu hinzugekommener Nebenfiguren. Keine eigenständige fachhistorische Externrecherche zu Rüstungen.",
+     "betreff": "Noch nicht geprüft",
+     "instanz": "ChatGPT",
+     "urteil": "unbekannt"
+    }
+   ],
+   "severity": "Gering",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Gering"
+   ],
+   "source": "ChatGPT",
+   "status": "Verdachtsfall",
+   "title": "Zeitung in Justines Alltag um 4:45 vor Verkaufsbeginn",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Institutionen / Personalrechnung",
+   "description": "Nahverkehr Z.47 rechnet täglich mit 5–24 Uhr; Z.106–109 nennt Sonntag 7–24 Uhr plus separaten Nachtbetrieb. Reguläre tägliche Fenster 19×7=133 h vs 19×6+17=131 h, ohne Nacht-/Taktgewichtung. Acht Personalposten summieren sich korrekt zu 329; Zahl nicht als falsch bestätigt.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000452",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 58,
+     "zeile": 47
+    },
+    {
+     "bis": 109,
+     "zeile": 105
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Institutionen / Personalrechnung",
+     "confidence": "unbekannt",
+     "description": "Nahverkehr Z.47 rechnet täglich mit 5–24 Uhr; Z.106–109 nennt Sonntag 7–24 Uhr plus separaten Nachtbetrieb. Reguläre tägliche Fenster 19×7=133 h vs 19×6+17=131 h, ohne Nacht-/Taktgewichtung. Acht Personalposten summieren sich korrekt zu 329; Zahl nicht als falsch bestätigt.",
+     "entities": [],
+     "evidence": "Nahverkehr Z.47 rechnet täglich mit 5–24 Uhr; Z.106–109 nennt Sonntag 7–24 Uhr plus separaten Nachtbetrieb. Reguläre tägliche Fenster 19×7=133 h vs 19×6+17=131 h, ohne Nacht-/Taktgewichtung. Acht Personalposten summieren sich korrekt zu 329; Zahl nicht als falsch bestätigt.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0056",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": 58,
+       "zeile": 47
+      },
+      {
+       "bis": 109,
+       "zeile": 105
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Institutionen / Personalrechnung",
+      "claude": "Claude-Hinweis, unabhängig bestätigt",
+      "evidence": "Nahverkehr Z.47 rechnet täglich mit 5–24 Uhr; Z.106–109 nennt Sonntag 7–24 Uhr plus separaten Nachtbetrieb. Reguläre tägliche Fenster 19×7=133 h vs 19×6+17=131 h, ohne Nacht-/Taktgewichtung. Acht Personalposten summieren sich korrekt zu 329; Zahl nicht als falsch bestätigt.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0056",
+      "origin": "ChatGPT",
+      "proposal": "Annahme als Näherung ausweisen oder Bedarf mit Sonntags- und Nachtbetrieb neu berechnen.",
+      "reproduction": "Zeitfenster arithmetisch vergleichen und 95+50+37+35+50+15+35+12 summieren. Keine Wege, Linienlängen oder örtliche Fahrzeiten prüfen.",
+      "severity": "mittel",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L47-L58",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L105-L109"
+      ],
+      "status": "bestätigt",
+      "title": "Personalbedarfsannahme Straßenbahn widerspricht Sonntags-Betriebsfenster"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0056",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Annahme als Näherung ausweisen oder Bedarf mit Sonntags- und Nachtbetrieb neu berechnen.",
+     "reviews": [],
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Personalbedarfsannahme Straßenbahn widerspricht Sonntags-Betriebsfenster"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0056",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Mittel"
+     ],
+     "severity_original": [
+      "mittel"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Mittel"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Personalbedarfsannahme Straßenbahn widerspricht Sonntags-Betriebsfenster",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Institutionen / Betriebsablauf",
+   "description": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widerspruch der relativen Betriebszeit, nicht der Person oder eines Verkehrswegs.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+    "10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md",
+    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000453",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 255
+    },
+    {
+     "bis": null,
+     "zeile": 94
+    },
+    {
+     "bis": 208,
+     "zeile": 205
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Institutionen / Betriebsablauf",
+     "confidence": "unbekannt",
+     "description": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widerspruch der relativen Betriebszeit, nicht der Person oder eines Verkehrswegs.",
+     "entities": [],
+     "evidence": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widerspruch der relativen Betriebszeit, nicht der Person oder eines Verkehrswegs.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+      "10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md",
+      "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0057",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 255
+      },
+      {
+       "bis": null,
+       "zeile": 94
+      },
+      {
+       "bis": 208,
+       "zeile": 205
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Institutionen / Betriebsablauf",
+      "claude": "Claude-Hinweis, unabhängig bestätigt",
+      "evidence": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widerspruch der relativen Betriebszeit, nicht der Person oder eines Verkehrswegs.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0057",
+      "origin": "ChatGPT",
+      "proposal": "Relativen Zeitpunkt in Personenband an die festgelegte Öffnungsregel angleichen.",
+      "reproduction": "Direkte Öffnungsbeschreibungen vergleichen; Fahrplanfenster nur als Gegenprobe.",
+      "severity": "gering",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L255",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Wirtschaft_und_Handel.md#L94",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Nahverkehr.md#L205-L208"
+      ],
+      "status": "bestätigt",
+      "title": "Bahnhofsladen: eine Stunde vor oder zum ersten Zug"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0057",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Relativen Zeitpunkt in Personenband an die festgelegte Öffnungsregel angleichen.",
+     "reviews": [],
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Bahnhofsladen: eine Stunde vor oder zum ersten Zug"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0057",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Gering"
+     ],
+     "severity_original": [
+      "gering"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Gering"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Bahnhofsladen: eine Stunde vor oder zum ersten Zug",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Prüfung der Prüfung / Archiv",
+   "description": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, löscht nach zwei Tagen bis auf den neuesten je Ordner. Git-Historie bleibt, aber alte Berichte sind im aktuellen Baum nicht mehr zugänglich; stand.json referenziert sogar einen entfernten Bericht vom 15.12. Dies gefährdet die geforderte fortlaufende Abdeckung und historische Vergleichbarkeit.",
+   "entities": [],
+   "files": [
+    ".github/aufraeumen/berichte.py",
+    ".github/workflows/berichte-aufraeumen.yml"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000454",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 38,
+     "zeile": 37
+    },
+    {
+     "bis": 69,
+     "zeile": 67
+    },
+    {
+     "bis": null,
+     "zeile": 93
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Prüfung der Prüfung / Archiv",
+     "confidence": "unbekannt",
+     "description": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, löscht nach zwei Tagen bis auf den neuesten je Ordner. Git-Historie bleibt, aber alte Berichte sind im aktuellen Baum nicht mehr zugänglich; stand.json referenziert sogar einen entfernten Bericht vom 15.12. Dies gefährdet die geforderte fortlaufende Abdeckung und historische Vergleichbarkeit.",
+     "entities": [],
+     "evidence": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, löscht nach zwei Tagen bis auf den neuesten je Ordner. Git-Historie bleibt, aber alte Berichte sind im aktuellen Baum nicht mehr zugänglich; stand.json referenziert sogar einen entfernten Bericht vom 15.12. Dies gefährdet die geforderte fortlaufende Abdeckung und historische Vergleichbarkeit.",
+     "files": [
+      ".github/aufraeumen/berichte.py",
+      ".github/workflows/berichte-aufraeumen.yml"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0058",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": 38,
+       "zeile": 37
+      },
+      {
+       "bis": 69,
+       "zeile": 67
+      },
+      {
+       "bis": null,
+       "zeile": 93
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Prüfung der Prüfung / Archiv",
+      "claude": "unabhängig",
+      "evidence": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, löscht nach zwei Tagen bis auf den neuesten je Ordner. Git-Historie bleibt, aber alte Berichte sind im aktuellen Baum nicht mehr zugänglich; stand.json referenziert sogar einen entfernten Bericht vom 15.12. Dies gefährdet die geforderte fortlaufende Abdeckung und historische Vergleichbarkeit.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0058",
+      "origin": "ChatGPT",
+      "proposal": "Mit Simon entscheiden, ob ChatGPT-Berichte separat archiviert oder vom Cleanup ausgenommen werden; bis dahin keine Änderung des Workflows.",
+      "reproduction": "Vollständige Trees 3c4dc3c3 und 51976e59 vergleichen und Löschregeln lesen.",
+      "severity": "mittel",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/aufraeumen/berichte.py#L37-L38",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/aufraeumen/berichte.py#L67-L69",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/aufraeumen/berichte.py#L93",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/workflows/berichte-aufraeumen.yml",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/commit/51976e59c5d68d84182d5b22cc66a183f1aec7b9"
+      ],
+      "status": "bestätigt",
+      "title": "Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0058",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Mit Simon entscheiden, ob ChatGPT-Berichte separat archiviert oder vom Cleanup ausgenommen werden; bis dahin keine Änderung des Workflows.",
+     "reviews": [],
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0058",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Mittel"
+     ],
+     "severity_original": [
+      "mittel"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "aussage": "//github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/befunde/berichte/2026-12-20-r1.md führt noch den semantischen Stand 18.12. als veraltet; dieser neue Teilstand ist erst bei einem späteren gemeinsamen Lauf berücksichtigt. Eigener Befund FB-CGPT-0060 zur falschen/unklaren Statusklassifikation.",
+     "betreff": "Der gemeinsame Bericht https",
+     "instanz": "ChatGPT",
+     "urteil": "unbekannt"
+    }
+   ],
+   "severity": "Mittel",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Mittel"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Kanon / aggregierte Registerzahlen",
+   "description": "Neustadt: 77 (43 Frauen/34 Männer) im Personenband vs 76 (42/34) im Viertelband. Fischerwiek: 56 (28/28), 13 Bunte Reihe vs 55 (28/27), 12 Bunte Reihe. Nur Summen der bereits vorhandenen Register geprüft, keine Einzelprüfung von Nebenfiguren oder Adressen.",
+   "entities": [],
+   "files": [
+    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+    "10 Welten/Firbrook/Bände/Viertelband_Altstadt.md",
+    "10 Welten/Firbrook/Bände/Viertelband_West.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000455",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 243
+    },
+    {
+     "bis": null,
+     "zeile": 583
+    },
+    {
+     "bis": null,
+     "zeile": 672
+    },
+    {
+     "bis": null,
+     "zeile": 521
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Kanon / aggregierte Registerzahlen",
+     "confidence": "unbekannt",
+     "description": "Neustadt: 77 (43 Frauen/34 Männer) im Personenband vs 76 (42/34) im Viertelband. Fischerwiek: 56 (28/28), 13 Bunte Reihe vs 55 (28/27), 12 Bunte Reihe. Nur Summen der bereits vorhandenen Register geprüft, keine Einzelprüfung von Nebenfiguren oder Adressen.",
+     "entities": [],
+     "evidence": "Neustadt: 77 (43 Frauen/34 Männer) im Personenband vs 76 (42/34) im Viertelband. Fischerwiek: 56 (28/28), 13 Bunte Reihe vs 55 (28/27), 12 Bunte Reihe. Nur Summen der bereits vorhandenen Register geprüft, keine Einzelprüfung von Nebenfiguren oder Adressen.",
+     "files": [
+      "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+      "10 Welten/Firbrook/Bände/Viertelband_Altstadt.md",
+      "10 Welten/Firbrook/Bände/Viertelband_West.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0059",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": null,
+       "zeile": 243
+      },
+      {
+       "bis": null,
+       "zeile": 583
+      },
+      {
+       "bis": null,
+       "zeile": 672
+      },
+      {
+       "bis": null,
+       "zeile": 521
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Kanon / aggregierte Registerzahlen",
+      "claude": "Claude-Hinweis, unabhängig bestätigt",
+      "evidence": "Neustadt: 77 (43 Frauen/34 Männer) im Personenband vs 76 (42/34) im Viertelband. Fischerwiek: 56 (28/28), 13 Bunte Reihe vs 55 (28/27), 12 Bunte Reihe. Nur Summen der bereits vorhandenen Register geprüft, keine Einzelprüfung von Nebenfiguren oder Adressen.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0059",
+      "origin": "ChatGPT",
+      "proposal": "Nach freigegebener Primärliste die aggregierten Zähler in den Viertelbänden synchronisieren.",
+      "reproduction": "Kopf-/Schlusssummen zweier Bände paarweise vergleichen.",
+      "severity": "mittel",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L243",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_Altstadt.md#L583",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L672",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Viertelband_West.md#L521"
+      ],
+      "status": "bestätigt",
+      "title": "Benanntenzählung Neustadt und Fischerwiek zwischen Bänden nicht synchron"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0059",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Nach freigegebener Primärliste die aggregierten Zähler in den Viertelbänden synchronisieren.",
+     "reviews": [],
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Benanntenzählung Neustadt und Fischerwiek zwischen Bänden nicht synchron"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0059",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Mittel"
+     ],
+     "severity_original": [
+      "mittel"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Mittel"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Benanntenzählung Neustadt und Fischerwiek zwischen Bänden nicht synchron",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ],
+   "wiederaufgetreten": false
+  },
+  {
+   "ausnahme": null,
+   "category": "Prüfung der Prüfung / Befundklassifikation",
+   "description": "Gemeinsamer Bericht 20.12. r1 Z.133–139 führt FB-GEM-000159 (gleicher Satz Burgbuch/Gebäudeführer) als strittig, nennt jedoch nur Claude mit Status durch Ausnahme gedeckt. Ausnahmenregister Z.80 deckt die wörtliche Übernahme der Bauwerkszeitleisten und Absätze explizit ab. Keine gegenteilige Primärfeststellung in dieser Berichtsposition; Klassifikation bedarf technischer Klärung, kein Kanonfehler.",
+   "entities": [],
+   "files": [
+    ".github/befunde/berichte/2026-12-20-r1.md",
+    "10 Welten/Firbrook/Bände/Ausnahmenregister.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000456",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 139,
+     "zeile": 133
+    },
+    {
+     "bis": null,
+     "zeile": 80
+    }
+   ],
+   "method": "Inhaltlich",
+   "mitglieder": [
+    {
+     "category": "Prüfung der Prüfung / Befundklassifikation",
+     "confidence": "unbekannt",
+     "description": "Gemeinsamer Bericht 20.12. r1 Z.133–139 führt FB-GEM-000159 (gleicher Satz Burgbuch/Gebäudeführer) als strittig, nennt jedoch nur Claude mit Status durch Ausnahme gedeckt. Ausnahmenregister Z.80 deckt die wörtliche Übernahme der Bauwerkszeitleisten und Absätze explizit ab. Keine gegenteilige Primärfeststellung in dieser Berichtsposition; Klassifikation bedarf technischer Klärung, kein Kanonfehler.",
+     "entities": [],
+     "evidence": "Gemeinsamer Bericht 20.12. r1 Z.133–139 führt FB-GEM-000159 (gleicher Satz Burgbuch/Gebäudeführer) als strittig, nennt jedoch nur Claude mit Status durch Ausnahme gedeckt. Ausnahmenregister Z.80 deckt die wörtliche Übernahme der Bauwerkszeitleisten und Absätze explizit ab. Keine gegenteilige Primärfeststellung in dieser Berichtsposition; Klassifikation bedarf technischer Klärung, kein Kanonfehler.",
+     "files": [
+      ".github/befunde/berichte/2026-12-20-r1.md",
+      "10 Welten/Firbrook/Bände/Ausnahmenregister.md"
+     ],
+     "first_seen": "2026-12-20",
+     "id": "FB-CGPT-0060",
+     "last_seen": "2026-12-20",
+     "last_verified": "unbekannt",
+     "locations": [
+      {
+       "bis": 139,
+       "zeile": 133
+      },
+      {
+       "bis": null,
+       "zeile": 80
+      }
+     ],
+     "method": "Inhaltlich",
+     "original": {
+      "category": "Prüfung der Prüfung / Befundklassifikation",
+      "claude": "unabhängiger Abgleich",
+      "evidence": "Gemeinsamer Bericht 20.12. r1 Z.133–139 führt FB-GEM-000159 (gleicher Satz Burgbuch/Gebäudeführer) als strittig, nennt jedoch nur Claude mit Status durch Ausnahme gedeckt. Ausnahmenregister Z.80 deckt die wörtliche Übernahme der Bauwerkszeitleisten und Absätze explizit ab. Keine gegenteilige Primärfeststellung in dieser Berichtsposition; Klassifikation bedarf technischer Klärung, kein Kanonfehler.",
+      "first_seen": "2026-12-20",
+      "id": "FB-CGPT-0060",
+      "origin": "ChatGPT",
+      "proposal": "Wenn keine echte Gegenposition existiert, gedeckte Befunde nicht als strittig führen; Zuordnung im gemeinsamen Generator prüfen, keine automatische Änderung.",
+      "reproduction": "Abschnitt 7 des gemeinsamen Berichts gegen Ausnahme abgleichen; konkrete ID als Reproduktionsbeispiel.",
+      "severity": "mittel",
+      "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+      "sources": [
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/befunde/berichte/2026-12-20-r1.md#L133-L139",
+       "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Ausnahmenregister.md#L80"
+      ],
+      "status": "bestätigt",
+      "title": "Explizit genehmigte Ausnahme im gemeinsamen Bericht als strittig"
+     },
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0060",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "proposal": "Wenn keine echte Gegenposition existiert, gedeckte Befunde nicht als strittig führen; Zuordnung im gemeinsamen Generator prüfen, keine automatische Änderung.",
+     "reviews": [],
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+     "status": "Bestätigt",
+     "status_original": "bestätigt",
+     "title": "Explizit genehmigte Ausnahme im gemeinsamen Bericht als strittig"
+    }
+   ],
+   "moegliche_ueberschneidung": null,
+   "neu": true,
+   "ohne_nachpruefung": false,
+   "quellen": [
+    {
+     "last_seen": "2026-12-20",
+     "methoden": [
+      "Inhaltlich"
+     ],
+     "original_ids": [
+      {
+       "id": "FB-CGPT-0060",
+       "method": "Inhaltlich",
+       "source": "ChatGPT"
+      }
+     ],
+     "severity": [
+      "Mittel"
+     ],
+     "severity_original": [
+      "mittel"
+     ],
+     "source": "ChatGPT",
+     "status": [
+      "Bestätigt"
+     ],
+     "status_original": [
+      "bestätigt"
+     ]
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_abweichend": false,
+   "severity_gemeldet": [
+    "Mittel"
+   ],
+   "source": "ChatGPT",
+   "status": "Bestätigt",
+   "title": "Explizit genehmigte Ausnahme im gemeinsamen Bericht als strittig",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
     }
    ],
    "wiederaufgetreten": false
@@ -7630,6 +9696,16 @@
       "evidence": "Vier mass_balance-Regelzeilen, insgesamt null checks, dennoch passed; implemented_rules_completed ist kein Nachweis einer Massenprüfung.",
       "id": "FB-CGPT-TECH-0001",
       "proposal": "Nulltreffer als not_applicable oder unparsed ausweisen und erwartete Fahrzeugdatensätze zählen.",
+      "recheck": {
+       "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+       "date": "2026-12-20",
+       "evidence": "Aktueller technischer Snapshot: 5 Regelzeilen mass_balance, alle passed, jeweils 0 checks. Strenger Regex per JS an fünf gleichartigen Eingabedokumenten nachgebildet; 0 Treffer. Alternative Textsuche erfasst u. a. Miststreuer mit 10 t Nutzlast, 5.920 kg leer, 16.000 kg Gesamtmasse (Differenz 80 kg; nicht als widersprüchlich bewiesen).",
+       "sources": [
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/chatgpt-kanonpruefung/pruefen.py#L117-L121",
+        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Fuhrparkdokument_MacPherson_Hof.md#L178"
+       ]
+      },
       "severity": "mittel",
       "sources": [
        "https://github.com/simonbartel6199-bot/obsidian-vault/blob/19da0195f96e3eac69aca74c141d044f0d154ea7/10%20Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json#L1"
@@ -10239,7 +12315,14 @@
      ]
     }
    ],
-   "reviews": [],
+   "reviews": [
+    {
+     "aussage": "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Land_Alm_und_Forstwirtschaft.md#L333-L337 lässt ausdrücklich Überschüsse der Käsereien zu. https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Buch_der_Menschen_Firbrook.md#L771 und https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/Erz%C3%A4hlgrundlagen/Privates_Netz_Firbrook_Umfeld.md#L164 belegen Hupen an Hofeinfahrt, nicht zwingend Abholung von Milch an genau diesem Hof. Kein gesicherter Widerspruch, kein eigener neuer Fehler.",
+     "betreff": "Milch",
+     "instanz": "ChatGPT",
+     "urteil": "unbekannt"
+    }
+   ],
    "severity": "Hoch",
    "severity_abweichend": false,
    "severity_gemeldet": [
@@ -48111,7 +50194,14 @@
      ]
     }
    ],
-   "reviews": [],
+   "reviews": [
+    {
+     "aussage": "https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/00%20Inbox/Nachtpr%C3%BCfung%202026-12-20.md. Vor dem Lesen des Berichts wurden Primärquellen, Altfunde und die deterministischen Gegenproben ausgewertet. Claudes 0 offene Skriptbefunde sind nicht gleichbedeutend mit 0 inhaltlichen Hinweisen. Historische Rückkehrdatierung, Torruf, Esmes fehlender Kontakt, Personalbedarfsannahme, Bahnhofsladen und aggregierte Zähler bestätigt; differenzierte Bewertungen von Banner, Zeitungszustellung und Geschäftsöffnung oben.",
+     "betreff": "Aktuelle Quelle",
+     "instanz": "ChatGPT",
+     "urteil": "bestätigt"
+    }
+   ],
    "severity": "Mittel",
    "severity_abweichend": false,
    "severity_gemeldet": [
@@ -48471,75 +50561,17 @@
  "commit_vergleich": [
   {
    "anzahl": 0,
-   "bis": "7a925d718e08fe3fd9bc2b0fbe9796fd9d22554c",
+   "bis": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
    "dateien": [],
    "unbekannt": false,
    "von": "3c4dc3c306cffddd3f9cef7ec7b0937588049066"
   },
   {
-   "anzahl": 57,
-   "bis": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
-   "dateien": [
-    "10 Welten/Firbrook/Firbrook.md",
-    "10 Welten/Firbrook/Grafiken/Lesefassung_Beziehungsnetz.md",
-    "10 Welten/Firbrook/Grafiken/Lesefassung_Stadtkalender.md",
-    "10 Welten/Firbrook/Stichworte/Bauwerke/Adlerfels-Unterstand (Gebirge).md",
-    "10 Welten/Firbrook/Stichworte/Bauwerke/Ollersalm (Gebirge).md",
-    "10 Welten/Firbrook/Stichworte/Bauwerke/Pilgerhaus (Gebirge).md",
-    "10 Welten/Firbrook/Stichworte/Bauwerke/Totenmatten (Tal).md",
-    "10 Welten/Firbrook/Stichworte/Ereignisse/Der Lawinenwinter (1999).md",
-    "10 Welten/Firbrook/Stichworte/Ereignisse/Schlacht auf den Totenmatten (1253).md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Biberweiher.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Eaglerock.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Firglen.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Firwater.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Kranichsee.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Pilgrims Pass.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Salzpass.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Tal.md",
-    "10 Welten/Firbrook/Stichworte/Natur und Landschaft/Vorland.md",
-    "10 Welten/Firbrook/Stichworte/Organisationen/Abtei St. Johannes.md",
-    "10 Welten/Firbrook/Stichworte/Organisationen/Bergwacht.md",
-    "10 Welten/Firbrook/Stichworte/Organisationen/Firbrooker Verkehrsbetriebe.md",
-    "10 Welten/Firbrook/Stichworte/Organisationen/Glenhaven Ring GmbH.md",
-    "10 Welten/Firbrook/Stichworte/Organisationen/Isla-Hochschule.md",
-    "10 Welten/Firbrook/Stichworte/Organisationen/Polizeiinspektion.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Eporedorix.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Euan MacNicol.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Fouque.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Geoffroi.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Gordon MacQuarrie.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Nuala.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Osbern.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Cole Bobby.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Conor MacQuarrie.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Flann Mendel.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Harriet Moorhouse.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Hazel Le Bris.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Iolo Asselin.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Juliana Baron.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Keren Gauvin.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Kynan Ducharme.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Maxence Desmet.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Morcant Griffin.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Quentin Simard.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Rania LeBlanc.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Silvester Asselin.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Simon Bartel.md",
-    "10 Welten/Firbrook/Stichworte/Personen/Heute/Verity Jacquet.md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Altwiek (Fischerwiek).md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Bunte Reihe (Fischerwiek).md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Candlewick.md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Cottages (Klosterbrunn).md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Fischerwiek.md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Glenhaven.md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Kirchacker.md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Kurviertel (Klosterbrunn).md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/MacPherson-Hof.md",
-    "10 Welten/Firbrook/Stichworte/Stadtteile und Orte/Neustadt.md"
-   ],
+   "anzahl": 0,
+   "bis": "7a925d718e08fe3fd9bc2b0fbe9796fd9d22554c",
+   "dateien": [],
    "unbekannt": false,
-   "von": "7a925d718e08fe3fd9bc2b0fbe9796fd9d22554c"
+   "von": "51976e59c5d68d84182d5b22cc66a183f1aec7b9"
   }
  ],
  "datum": "2026-12-20",
@@ -48552,18 +50584,18 @@
   "Dieses Skript prüft den Kanon nicht selbst nach. Es führt die Prüfungen anderer zusammen."
  ],
  "kennzahlen": {
-  "behobene_befunde": 14,
+  "behobene_befunde": 26,
   "bestaetigte_ueberschneidungen": 0,
-  "gemeinsame_sachverhalte": 442,
+  "gemeinsame_sachverhalte": 454,
   "genehmigte_ausnahmen": 40,
-  "moegliche_ueberschneidungen": 15,
-  "neue_befunde": 14,
+  "moegliche_ueberschneidungen": 17,
+  "neue_befunde": 26,
   "nicht_abgeschlossene_pruefbereiche": 1,
-  "offene_altbefunde": 21,
-  "originalbefunde": 139,
+  "offene_altbefunde": 13,
+  "originalbefunde": 151,
   "strittige_befunde": 34,
   "technische_prueffehler": 0,
-  "verwandte_befunde": 45,
+  "verwandte_befunde": 43,
   "wiederaufgetretene_befunde": 0
  },
  "metas": [
@@ -48598,18 +50630,18 @@
    "vollstaendigkeit": "technisch vollständig nach eigener Angabe"
   },
   {
-   "aktualitaet": "Veraltet",
-   "alter_tage": 2,
+   "aktualitaet": "Teilweise abgeschlossen",
+   "alter_tage": 0,
    "beginn": null,
-   "bericht_commit": "77ef28221b3ed3a8e0340fee87b58d374e365cfb",
-   "commit": "c4a2c9df628f9fc887e69413eb5a49e0e45f1590",
-   "datum": "2026-12-18",
+   "bericht_commit": "f70dbe45a85ca00d94e14a63325e484419d625ce",
+   "commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
+   "datum": "2026-12-20",
    "ende": null,
    "fehler": [],
    "laufstatus": "partial",
    "methode": "Inhaltlich",
    "quelle": "ChatGPT",
-   "umfang": "50 Befunde, Bericht 10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-18-Komplementaere-Kanonpruefung-Zusatzlauf.md",
+   "umfang": "62 Befunde, Bericht 10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte/2026-12-20-Komplementaere-Kanonpruefung-Zusatzlauf.md",
    "vollstaendigkeit": "teilweise (eigene Angabe)"
   }
  ],
@@ -48647,6 +50679,38 @@
    ],
    "punkte": 0.646,
    "stufe": "verwandt"
+  },
+  {
+   "a": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.2",
+   "a_id": "FB-GEM-000449",
+   "a_text": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justine und Simon. Die Querverbindung betrifft",
+   "b": "Harriet Moorhouse berührt laut neuer Zeile nur Justine und Simon (Z. 200; ebenso [[Privates_Netz_Firbrook#7 · Umfeld der",
+   "b_id": "FB-GEM-000441",
+   "b_text": "Harriet Moorhouse berührt laut neuer Zeile nur Justine und Simon (Z. 200; ebenso [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]], Z. 198). Esme holt aber dienstags bis freitags ihren Scone bei ihr im",
+   "merkmale": [
+    "wortlaut",
+    "dokument",
+    "zeile",
+    "zahl"
+   ],
+   "punkte": 0.627,
+   "stufe": "wahrscheinlich"
+  },
+  {
+   "a": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324",
+   "a_id": "FB-GEM-000448",
+   "a_text": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+   "b": "Nach einem Tor ruft es im Themenband von den Rängen „Glück auf!“ (Z. 342). Nach dem Vereinsbuch ist der Torruf „Fire in ",
+   "b_id": "FB-GEM-000442",
+   "b_text": "Nach einem Tor ruft es im Themenband von den Rängen „Glück auf!“ (Z. 342). Nach dem Vereinsbuch ist der Torruf „Fire in the hole!“ (Z. 322), und „Glück auf!“ kommt bei der Aufstellung (Z. 324); das ne",
+   "merkmale": [
+    "wortlaut",
+    "dokument",
+    "zeile",
+    "zahl"
+   ],
+   "punkte": 0.623,
+   "stufe": "wahrscheinlich"
   },
   {
    "a": "satz: - um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Ka",
@@ -49355,6 +51419,22 @@
    "stufe": "verwandt"
   },
   {
+   "a": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.",
+   "a_id": "FB-GEM-000453",
+   "a_text": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widerspruch der relativen Betriebszeit, nicht ",
+   "b": "Marit Berg schließt um fünf auf, „eine Stunde vor dem ersten Zug“ (Z. 255). RE und RB fahren aber ab 5 Uhr (Nahverkehr Z",
+   "b_id": "FB-GEM-000435",
+   "b_text": "Marit Berg schließt um fünf auf, „eine Stunde vor dem ersten Zug“ (Z. 255). RE und RB fahren aber ab 5 Uhr (Nahverkehr Z. 207 und 208), so steht es jetzt auch im Takt der Stadt (Z. 358); der Themenban",
+   "merkmale": [
+    "wortlaut",
+    "dokument",
+    "zeile",
+    "zahl"
+   ],
+   "punkte": 0.572,
+   "stufe": "wahrscheinlich"
+  },
+  {
    "a": "satz: - 1715–1748 · Barock: Bischof Aled lässt Mittelschiff, Querhaus, Vierung und Chor barock ausstatten; Meister der S",
    "a_id": "FB-GEM-000109",
    "a_text": "satz: - 1715–1748 · Barock: Bischof Aled lässt Mittelschiff, Querhaus, Vierung und Chor barock ausstatten; Meister der Stuckateure und Vergolder i… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
@@ -49529,80 +51609,30 @@
    ],
    "punkte": 0.571,
    "stufe": "wahrscheinlich"
-  },
-  {
-   "a": "satz: - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der",
-   "a_id": "FB-GEM-000231",
-   "a_text": "satz: - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
-   "b": "satz: Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische Bruder, der im Kloster etwas zu sa",
-   "b_id": "FB-GEM-000291",
-   "b_text": "satz: Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische Bruder, der im Kloster etwas zu sagen hat.… · baende: Bauwerksbuch_Kloster, Gebaeudefuehrer",
-   "merkmale": [
-    "wortlaut",
-    "dokument",
-    "kategorie",
-    "titel"
-   ],
-   "punkte": 0.571,
-   "stufe": "verwandt"
-  },
-  {
-   "a": "Firbrook · derselbe Satz in mehreren Bänden: satz: Die Wohntürme werden mit Fachwerk und Erkern aufgestockt, die Gänge g",
-   "a_id": "FB-GEM-000407",
-   "a_text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Die Wohntürme werden mit Fachwerk und Erkern aufgestockt, die Gänge gebaut, im Zwinger Kapelle, Festsaal und Burgvogtei, in der Vorburg Sche… · baend",
-   "b": "Firbrook · derselbe Satz in mehreren Bänden: satz: Die großen Rittergeschlechter müssen nun einen Teil des Jahres auf de",
-   "b_id": "FB-GEM-000408",
-   "b_text": "Firbrook · derselbe Satz in mehreren Bänden: satz: Die großen Rittergeschlechter müssen nun einen Teil des Jahres auf der Burg wohnen, unter den Augen des Fürsten.… · baende: Bauwerksbuch_Burg, Gebaeu",
-   "merkmale": [
-    "wortlaut",
-    "dokument",
-    "kategorie",
-    "titel"
-   ],
-   "punkte": 0.571,
-   "stufe": "verwandt"
-  },
-  {
-   "a": "satz: - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, de",
-   "a_id": "FB-GEM-000058",
-   "a_text": "satz: - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
-   "b": "satz: - um 1290 · Die ersten Fenster: Uxela, Tochter eines Glasers, malt die ersten Chorfenster und führt danach vierzig",
-   "b_id": "FB-GEM-000374",
-   "b_text": "satz: - um 1290 · Die ersten Fenster: Uxela, Tochter eines Glasers, malt die ersten Chorfenster und führt danach vierzig Jahre lang die Glaswerkst… · baende: Bauwerksbuch_Kathedrale, Gebaeudefuehrer",
-   "merkmale": [
-    "wortlaut",
-    "dokument",
-    "kategorie",
-    "titel"
-   ],
-   "punkte": 0.571,
-   "stufe": "wahrscheinlich"
   }
  ],
  "neue_ids": [
-  "FB-GEM-000431",
-  "FB-GEM-000432",
-  "FB-GEM-000433",
-  "FB-GEM-000434",
-  "FB-GEM-000435",
-  "FB-GEM-000436",
-  "FB-GEM-000437",
-  "FB-GEM-000438",
-  "FB-GEM-000439",
-  "FB-GEM-000440",
-  "FB-GEM-000441",
-  "FB-GEM-000442",
-  "FB-GEM-000443",
-  "FB-GEM-000444"
+  "FB-GEM-000445",
+  "FB-GEM-000446",
+  "FB-GEM-000447",
+  "FB-GEM-000448",
+  "FB-GEM-000449",
+  "FB-GEM-000450",
+  "FB-GEM-000451",
+  "FB-GEM-000452",
+  "FB-GEM-000453",
+  "FB-GEM-000454",
+  "FB-GEM-000455",
+  "FB-GEM-000456"
  ],
  "nicht_zugeordnete_bewertungen": [],
  "ohne_merkmale": [],
- "revision": 1,
+ "revision": 2,
  "schema": 2,
  "unabhaengigkeit": {
   "FB-GEM-000001": {
    "je_quelle": {
-    "ChatGPT": "Bestätigt"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49612,7 +51642,7 @@
   },
   "FB-GEM-000002": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49622,7 +51652,7 @@
   },
   "FB-GEM-000003": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49632,7 +51662,7 @@
   },
   "FB-GEM-000004": {
    "je_quelle": {
-    "ChatGPT": "Bestätigt"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49672,7 +51702,7 @@
   },
   "FB-GEM-000008": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49722,7 +51752,7 @@
   },
   "FB-GEM-000013": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49772,7 +51802,7 @@
   },
   "FB-GEM-000018": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49792,7 +51822,7 @@
   },
   "FB-GEM-000020": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49832,7 +51862,7 @@
   },
   "FB-GEM-000024": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "übernommen/nicht überprüft: 329 Beschäftigte (acht Posten), Simons Reisemobil zwei Schlafplätze (Vollprofil Z.216, Fuhrpark Z.54), Nordwest Donnerstag 19:30 am eigenen Standort plus monat…"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49852,7 +51882,7 @@
   },
   "FB-GEM-000026": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Offen"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -49942,7 +51972,7 @@
   },
   "FB-GEM-000035": {
    "je_quelle": {
-    "ChatGPT": "Bestätigt"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -50032,7 +52062,7 @@
   },
   "FB-GEM-000044": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -53752,7 +55782,7 @@
   },
   "FB-GEM-000418": {
    "je_quelle": {
-    "ChatGPT": "Bestätigt"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -53762,7 +55792,7 @@
   },
   "FB-GEM-000419": {
    "je_quelle": {
-    "ChatGPT": "Verdachtsfall"
+    "ChatGPT": "Behoben"
    },
    "uebernommen": [],
    "unabhaengig": false,
@@ -53822,6 +55852,7 @@
   },
   "FB-GEM-000425": {
    "je_quelle": {
+    "ChatGPT": "durch eigene Quellenprüfung bestätigt: https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/00%20Inbox/Nachtpr%C3%BCfung%202026-12-20.md. Vor dem Lesen…",
     "Claude": "Offen"
    },
    "uebernommen": [],
@@ -53902,6 +55933,7 @@
   },
   "FB-GEM-000433": {
    "je_quelle": {
+    "ChatGPT": "übernommen/nicht überprüft: https://github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/10%20Welten/Firbrook/B%C3%A4nde/Themenband_Land_Alm_und_For…",
     "Claude": "Offen"
    },
    "uebernommen": [],
@@ -54018,6 +56050,126 @@
    "unabhaengig": false,
    "unabhaengig_von": [
     "Claude"
+   ]
+  },
+  "FB-GEM-000445": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000446": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000447": {
+   "je_quelle": {
+    "ChatGPT": "Verdachtsfall"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000448": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000449": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000450": {
+   "je_quelle": {
+    "ChatGPT": "Verdachtsfall"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000451": {
+   "je_quelle": {
+    "ChatGPT": "übernommen/nicht überprüft: historische fachliche Rüstungsdatierung und Kreuzzeichen/Rückkehrteilnehmer, Ausrufungsereignis mit räumlicher Deutung (keine Kartenprüfung), weitere geänderte…"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000452": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000453": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000454": {
+   "je_quelle": {
+    "ChatGPT": "übernommen/nicht überprüft: //github.com/simonbartel6199-bot/obsidian-vault/blob/51976e59c5d68d84182d5b22cc66a183f1aec7b9/.github/befunde/berichte/2026-12-20-r1.md führt noch den semantis…"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000455": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
+   ]
+  },
+  "FB-GEM-000456": {
+   "je_quelle": {
+    "ChatGPT": "Bestätigt"
+   },
+   "uebernommen": [],
+   "unabhaengig": false,
+   "unabhaengig_von": [
+    "ChatGPT"
    ]
   }
  },
@@ -54503,6 +56655,92 @@
   {
    "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
    "befund": "Wohnungsbuch konkretisiert den Gewerberaum als Café; Vollprofil und Personenband nennen Laden. La Brioche fehlt im Wirtschaftsthemenband (Textsuche). Ladenfront",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Primärquellen unabhängig: Das private Netz Z.9 bezeichnet das Stimmenbuch als offen. Das neue Stimmenbuch existiert, Dialogregeln Z.68–74 schreiben seine Benutz",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Burgbuch Z.1054 datiert die Heimkehr auf 1253; Geschichtsbuch Z.420 auf 1250, Z.422–434 datiert den Folgekonflikt 1253.",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Wappen „Ähren“ an Wohnturm 3 und „Eber“ an Wohnturm 4 an den Gängen (1420–1470)",
+   "befund": "Burgbuch Z.1059 sagt, das Hauswappen habe am Tag der Schlacht noch nicht bestanden; Z.2305 beschreibt ein rotes Pferdekopf-Banner an diesem Tag, Z.88 das später",
+   "gemeinsam": [
+    "wappen"
+   ],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justin",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Umfeld Z.77–78 nennt Aufschließen der Goldschmiede und Stühle des Cafés bei Esmes Vorbeigehen; Vollprofil Z.224 lässt sie vor 6 bzw. kurz nach 7:30 gehen. Wirts",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Umfeld Z.97: Zeitungsübergabe gegen 4:45; Kulturband Z.193: Zeitung um 5 an Kiosk und Bahnhof, Z.196: nächtliche Anlieferung. Verkauf an Kiosk/Bahnhof und frühe",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Nahverkehr Z.47 rechnet täglich mit 5–24 Uhr; Z.106–109 nennt Sonntag 7–24 Uhr plus separaten Nachtbetrieb. Reguläre tägliche Fenster 19×7=133 h vs 19×6+17=131 ",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widers",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, lösc",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Neustadt: 77 (43 Frauen/34 Männer) im Personenband vs 76 (42/34) im Viertelband. Fischerwiek: 56 (28/28), 13 Bunte Reihe vs 55 (28/27), 12 Bunte Reihe. Nur Summ",
+   "gemeinsam": [],
+   "nur_dokument": true,
+   "quelle": "ChatGPT"
+  },
+  {
+   "ausnahme_element": "Seltener typ-Wert bei Einzelstücken: welt (Firbrook), gebirge (Silverpeaks), arbeitsdokument (Gestaltungskatalog)",
+   "befund": "Gemeinsamer Bericht 20.12. r1 Z.133–139 führt FB-GEM-000159 (gleicher Satz Burgbuch/Gebäudeführer) als strittig, nennt jedoch nur Claude mit Status durch Ausnah",
    "gemeinsam": [],
    "nur_dokument": true,
    "quelle": "ChatGPT"

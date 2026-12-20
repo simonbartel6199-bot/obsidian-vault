@@ -33,14 +33,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter",
    "verlauf": [
     {
@@ -63,6 +63,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -108,14 +115,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt",
    "verlauf": [
     {
@@ -131,6 +138,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -172,14 +186,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Matugenas Witwenstatus zum Gründungszeitpunkt",
    "verlauf": [
     {
@@ -195,6 +209,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -235,14 +256,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Zünfte vor dem Zusammenschluss 1458",
    "verlauf": [
     {
@@ -265,6 +286,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -507,14 +535,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Beginn des Bistums und erste Amtszeit",
    "verlauf": [
     {
@@ -530,6 +558,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -860,14 +895,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt",
    "verlauf": [
     {
@@ -883,6 +918,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1202,14 +1244,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Feuerwehr vor 1862",
    "verlauf": [
     {
@@ -1225,6 +1267,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1338,14 +1387,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Steinhalle und Holzhallen der frühen Fürsten",
    "verlauf": [
     {
@@ -1361,6 +1410,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -1728,14 +1784,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Offen",
+     "status_original": "durch Ausnahme gedeckt"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Offen",
    "titel": "Moderne gälische Formen in prähistorischen Namensgebungen",
    "verlauf": [
     {
@@ -1751,6 +1807,13 @@
      "original": "mittel",
      "quelle": "ChatGPT",
      "wert": "Mittel"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "durch Ausnahme gedeckt",
+     "quelle": "ChatGPT",
+     "wert": "Offen"
     }
    ]
   },
@@ -2324,14 +2387,14 @@
      "severity": "Mittel",
      "severity_original": "mittel",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Mittel",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Seilbahnleistung rechnerisch nicht aus Takt ableitbar",
    "verlauf": [
     {
@@ -2354,6 +2417,13 @@
      "original": "bestätigt",
      "quelle": "ChatGPT",
      "wert": "Bestätigt"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -2924,14 +2994,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen",
    "verlauf": [
     {
@@ -2947,6 +3017,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -25525,14 +25602,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Bestätigt",
-     "status_original": "bestätigt"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Bestätigt",
+   "status": "Behoben",
    "titel": "Überholter Arbeitsvermerk im Hausbuch Groppenstraße",
    "verlauf": [
     {
@@ -25548,6 +25625,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -25591,14 +25675,14 @@
      "severity": "Gering",
      "severity_original": "gering",
      "source": "ChatGPT",
-     "status": "Verdachtsfall",
-     "status_original": "unklar"
+     "status": "Behoben",
+     "status_original": "behoben"
     }
    ],
    "reviews": [],
    "severity": "Gering",
    "severity_original": null,
-   "status": "Verdachtsfall",
+   "status": "Behoben",
    "titel": "La Brioche als Laden oder Café",
    "verlauf": [
     {
@@ -25614,6 +25698,13 @@
      "original": "gering",
      "quelle": "ChatGPT",
      "wert": "Gering"
+    },
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "behoben",
+     "quelle": "ChatGPT",
+     "wert": "Behoben"
     }
    ]
   },
@@ -27345,10 +27436,769 @@
      "wert": "Hoch"
     }
    ]
+  },
+  "FB-GEM-000445": {
+   "ausnahme": null,
+   "beschreibung": "Primärquellen unabhängig: Das private Netz Z.9 bezeichnet das Stimmenbuch als offen. Das neue Stimmenbuch existiert, Dialogregeln Z.68–74 schreiben seine Benutzung vor; alle 28 Stimmfelder der sieben stimmen mit Vollprofilen überein.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Erzählgrundlagen/Dialogregeln_Firbrook.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Stimmenbuch_Firbrook.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000445",
+   "kategorie": "Redaktion / Erzählgrundlagen",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 9
+    },
+    {
+     "bis": 13,
+     "zeile": 5
+    },
+    {
+     "bis": 74,
+     "zeile": 68
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0049",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Stimmenbuch im privaten Netz noch als offen gekennzeichnet",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000446": {
+   "ausnahme": null,
+   "beschreibung": "Burgbuch Z.1054 datiert die Heimkehr auf 1253; Geschichtsbuch Z.420 auf 1250, Z.422–434 datiert den Folgekonflikt 1253.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md",
+    "10 Welten/Firbrook/Bände/Geschichtsbuch.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000446",
+   "kategorie": "Chronologie",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 1054
+    },
+    {
+     "bis": 424,
+     "zeile": 416
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0050",
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Eporedorix: Rückkehr 1250 statt 1253",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000447": {
+   "ausnahme": null,
+   "beschreibung": "Burgbuch Z.1059 sagt, das Hauswappen habe am Tag der Schlacht noch nicht bestanden; Z.2305 beschreibt ein rotes Pferdekopf-Banner an diesem Tag, Z.88 das spätere Hauswappen mit silbernem Pferdekopf und drei goldenen Sternen. Das Banner ist nicht als vollständiges Hauswappen beschrieben; persönliches Feldzeichen kann dem dynastischen Wappen vorausgehen.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000447",
+   "kategorie": "Chronologie / Heraldik",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 88
+    },
+    {
+     "bis": null,
+     "zeile": 1059
+    },
+    {
+     "bis": null,
+     "zeile": 2305
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0051",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Verdachtsfall",
+     "status_original": "unklar"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Verdachtsfall",
+   "titel": "Pferdekopf-Banner vor dem Hauswappen",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000448": {
+   "ausnahme": null,
+   "beschreibung": "Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Vereine_und_Sport.md",
+    "10 Welten/Firbrook/Bände/Vereinsbuch_Eishockey.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000448",
+   "kategorie": "Institutionen / Sportkultur",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 342
+    },
+    {
+     "bis": 324,
+     "zeile": 322
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0052",
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Eishockey-Torruf mit Aufstellungsruf verwechselt",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000449": {
+   "ausnahme": null,
+   "beschreibung": "Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur für Justine und Simon. Die Querverbindung betrifft Esme selbst; keine eigenständige Prüfung der Nebenfigur.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000449",
+   "kategorie": "Personen / Beziehungsnetz",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 184
+    },
+    {
+     "bis": null,
+     "zeile": 224
+    },
+    {
+     "bis": null,
+     "zeile": 198
+    },
+    {
+     "bis": null,
+     "zeile": 200
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0053",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Esmes regelmäßiger Kontakt zum Café am Park fehlt in beiden privaten Netzen",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000450": {
+   "ausnahme": null,
+   "beschreibung": "Umfeld Z.77–78 nennt Aufschließen der Goldschmiede und Stühle des Cafés bei Esmes Vorbeigehen; Vollprofil Z.224 lässt sie vor 6 bzw. kurz nach 7:30 gehen. Wirtschaft Z.331 nennt Tischaufstellen nach Lieferfenster um 9 und Werkstattöffnung um 10. Aufschließen kann Vorbereitung sein, Stühle sind nicht ausdrücklich Tische; einzelne Beobachtung und allgemeiner Tagesablauf können koexistieren.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md",
+    "10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000450",
+   "kategorie": "Personen / Betriebsabläufe",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 78,
+     "zeile": 77
+    },
+    {
+     "bis": null,
+     "zeile": 224
+    },
+    {
+     "bis": null,
+     "zeile": 331
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0054",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Verdachtsfall",
+     "status_original": "unklar"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Verdachtsfall",
+   "titel": "Esmes morgendliche Begegnungen vor regulärer Geschäftsöffnung",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000451": {
+   "ausnahme": null,
+   "beschreibung": "Umfeld Z.97: Zeitungsübergabe gegen 4:45; Kulturband Z.193: Zeitung um 5 an Kiosk und Bahnhof, Z.196: nächtliche Anlieferung. Verkauf an Kiosk/Bahnhof und frühere Zustellung sind nicht gleichzusetzen. Keine Routen-/Transportwege geprüft.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Kultur_und_Medien.md",
+    "10 Welten/Firbrook/Erzählgrundlagen/Privates_Netz_Firbrook_Umfeld.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000451",
+   "kategorie": "Personen / Institutionen",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 97
+    },
+    {
+     "bis": 196,
+     "zeile": 190
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0055",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Verdachtsfall",
+     "status_original": "unklar"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Verdachtsfall",
+   "titel": "Zeitung in Justines Alltag um 4:45 vor Verkaufsbeginn",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "unklar",
+     "quelle": "ChatGPT",
+     "wert": "Verdachtsfall"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000452": {
+   "ausnahme": null,
+   "beschreibung": "Nahverkehr Z.47 rechnet täglich mit 5–24 Uhr; Z.106–109 nennt Sonntag 7–24 Uhr plus separaten Nachtbetrieb. Reguläre tägliche Fenster 19×7=133 h vs 19×6+17=131 h, ohne Nacht-/Taktgewichtung. Acht Personalposten summieren sich korrekt zu 329; Zahl nicht als falsch bestätigt.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000452",
+   "kategorie": "Institutionen / Personalrechnung",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 58,
+     "zeile": 47
+    },
+    {
+     "bis": 109,
+     "zeile": 105
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0056",
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Personalbedarfsannahme Straßenbahn widerspricht Sonntags-Betriebsfenster",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000453": {
+   "ausnahme": null,
+   "beschreibung": "Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab fünf. Widerspruch der relativen Betriebszeit, nicht der Person oder eines Verkehrswegs.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+    "10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md",
+    "10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000453",
+   "kategorie": "Institutionen / Betriebsablauf",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 255
+    },
+    {
+     "bis": null,
+     "zeile": 94
+    },
+    {
+     "bis": 208,
+     "zeile": 205
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0057",
+     "severity": "Gering",
+     "severity_original": "gering",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Gering",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Bahnhofsladen: eine Stunde vor oder zum ersten Zug",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "gering",
+     "quelle": "ChatGPT",
+     "wert": "Gering"
+    }
+   ]
+  },
+  "FB-GEM-000454": {
+   "ausnahme": null,
+   "beschreibung": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, löscht nach zwei Tagen bis auf den neuesten je Ordner. Git-Historie bleibt, aber alte Berichte sind im aktuellen Baum nicht mehr zugänglich; stand.json referenziert sogar einen entfernten Bericht vom 15.12. Dies gefährdet die geforderte fortlaufende Abdeckung und historische Vergleichbarkeit.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    ".github/aufraeumen/berichte.py",
+    ".github/workflows/berichte-aufraeumen.yml"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000454",
+   "kategorie": "Prüfung der Prüfung / Archiv",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 38,
+     "zeile": 37
+    },
+    {
+     "bis": 69,
+     "zeile": 67
+    },
+    {
+     "bis": null,
+     "zeile": 93
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0058",
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000455": {
+   "ausnahme": null,
+   "beschreibung": "Neustadt: 77 (43 Frauen/34 Männer) im Personenband vs 76 (42/34) im Viertelband. Fischerwiek: 56 (28/28), 13 Bunte Reihe vs 55 (28/27), 12 Bunte Reihe. Nur Summen der bereits vorhandenen Register geprüft, keine Einzelprüfung von Nebenfiguren oder Adressen.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    "10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md",
+    "10 Welten/Firbrook/Bände/Viertelband_Altstadt.md",
+    "10 Welten/Firbrook/Bände/Viertelband_West.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000455",
+   "kategorie": "Kanon / aggregierte Registerzahlen",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": null,
+     "zeile": 243
+    },
+    {
+     "bis": null,
+     "zeile": 583
+    },
+    {
+     "bis": null,
+     "zeile": 672
+    },
+    {
+     "bis": null,
+     "zeile": 521
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0059",
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Benanntenzählung Neustadt und Fischerwiek zwischen Bänden nicht synchron",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ]
+  },
+  "FB-GEM-000456": {
+   "ausnahme": null,
+   "beschreibung": "Gemeinsamer Bericht 20.12. r1 Z.133–139 führt FB-GEM-000159 (gleicher Satz Burgbuch/Gebäudeführer) als strittig, nennt jedoch nur Claude mit Status durch Ausnahme gedeckt. Ausnahmenregister Z.80 deckt die wörtliche Übernahme der Bauwerkszeitleisten und Absätze explizit ab. Keine gegenteilige Primärfeststellung in dieser Berichtsposition; Klassifikation bedarf technischer Klärung, kein Kanonfehler.",
+   "entities": [],
+   "erstellt": "2026-12-20",
+   "files": [
+    ".github/befunde/berichte/2026-12-20-r1.md",
+    "10 Welten/Firbrook/Bände/Ausnahmenregister.md"
+   ],
+   "first_seen": "2026-12-20",
+   "id": "FB-GEM-000456",
+   "kategorie": "Prüfung der Prüfung / Befundklassifikation",
+   "last_seen": "2026-12-20",
+   "last_verified": null,
+   "locations": [
+    {
+     "bis": 139,
+     "zeile": 133
+    },
+    {
+     "bis": null,
+     "zeile": 80
+    }
+   ],
+   "mitglieder": [
+    {
+     "first_seen": "2026-12-20",
+     "last_seen": "2026-12-20",
+     "last_verified": null,
+     "method": "Inhaltlich",
+     "original_id": "FB-CGPT-0060",
+     "severity": "Mittel",
+     "severity_original": "mittel",
+     "source": "ChatGPT",
+     "status": "Bestätigt",
+     "status_original": "bestätigt"
+    }
+   ],
+   "reviews": [],
+   "severity": "Mittel",
+   "severity_original": null,
+   "status": "Bestätigt",
+   "titel": "Explizit genehmigte Ausnahme im gemeinsamen Bericht als strittig",
+   "verlauf": [
+    {
+     "art": "status",
+     "datum": "2026-12-20",
+     "original": "bestätigt",
+     "quelle": "ChatGPT",
+     "wert": "Bestätigt"
+    },
+    {
+     "art": "schweregrad",
+     "datum": "2026-12-20",
+     "original": "mittel",
+     "quelle": "ChatGPT",
+     "wert": "Mittel"
+    }
+   ]
   }
  },
  "schema": 2,
- "zaehler": 444,
+ "zaehler": 456,
  "zuordnungen": {
   "ChatGPT|Inhaltlich|FB-CGPT-0001": "FB-GEM-000001",
   "ChatGPT|Inhaltlich|FB-CGPT-0002": "FB-GEM-000002",
@@ -27398,6 +28248,18 @@
   "ChatGPT|Inhaltlich|FB-CGPT-0046": "FB-GEM-000046",
   "ChatGPT|Inhaltlich|FB-CGPT-0047": "FB-GEM-000418",
   "ChatGPT|Inhaltlich|FB-CGPT-0048": "FB-GEM-000419",
+  "ChatGPT|Inhaltlich|FB-CGPT-0049": "FB-GEM-000445",
+  "ChatGPT|Inhaltlich|FB-CGPT-0050": "FB-GEM-000446",
+  "ChatGPT|Inhaltlich|FB-CGPT-0051": "FB-GEM-000447",
+  "ChatGPT|Inhaltlich|FB-CGPT-0052": "FB-GEM-000448",
+  "ChatGPT|Inhaltlich|FB-CGPT-0053": "FB-GEM-000449",
+  "ChatGPT|Inhaltlich|FB-CGPT-0054": "FB-GEM-000450",
+  "ChatGPT|Inhaltlich|FB-CGPT-0055": "FB-GEM-000451",
+  "ChatGPT|Inhaltlich|FB-CGPT-0056": "FB-GEM-000452",
+  "ChatGPT|Inhaltlich|FB-CGPT-0057": "FB-GEM-000453",
+  "ChatGPT|Inhaltlich|FB-CGPT-0058": "FB-GEM-000454",
+  "ChatGPT|Inhaltlich|FB-CGPT-0059": "FB-GEM-000455",
+  "ChatGPT|Inhaltlich|FB-CGPT-0060": "FB-GEM-000456",
   "ChatGPT|Inhaltlich|FB-CGPT-CAL-0001": "FB-GEM-000047",
   "ChatGPT|Inhaltlich|FB-CGPT-TECH-0001": "FB-GEM-000048",
   "ChatGPT|Technisch|FB-MECH-0ff42c6de986a7d9": "FB-GEM-000049",

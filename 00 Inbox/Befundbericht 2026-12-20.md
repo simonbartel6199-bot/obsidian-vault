@@ -2,21 +2,21 @@
 typ: bericht
 dokumentart: arbeit
 tags: [bericht, befunde]
-revision: 1
+revision: 2
 vorlaeufig: ja
 ---
-# Befundbericht 2026-12-20 · Revision 1
+# Befundbericht 2026-12-20 · Revision 2
 
 ## 1 · Zusammenfassung und Gesamtstatus
 
 Vorläufig: nicht alle Ergebnisquellen liegen für den Zyklus vor. Die Prüfabdeckung ist je Quelle unterschiedlich und in Abschnitt 15 ausgewiesen; keine Quelle weist eine vollständige semantische Prüfung nach.
 
-- Eingelesene Originalbefunde: 139
-- Eindeutige gemeinsame Sachverhalte: 442
+- Eingelesene Originalbefunde: 151
+- Eindeutige gemeinsame Sachverhalte: 454
 - Bestätigte Überschneidungen (mehrere Prüfinstanzen): 0
-- Mögliche Überschneidungen (nicht zusammengeführt): 15
-- Neu heute: 14; offene Altbefunde: 21
-- Strittig: 34; behoben: 14; wiederaufgetreten: 0
+- Mögliche Überschneidungen (nicht zusammengeführt): 17
+- Neu heute: 26; offene Altbefunde: 13
+- Strittig: 34; behoben: 26; wiederaufgetreten: 0
 - Genehmigte Ausnahmen: 40; technische Prüffehler: 0
 
 Die Zahl der Originalbefunde ist keine Zahl von Kanonfehlern: dieselbe Sache kann mehrfach gemeldet sein. Eine hohe Befundzahl ist auch kein Beleg für eine bessere Prüfinstanz.
@@ -27,11 +27,11 @@ Die Zahl der Originalbefunde ist keine Zahl von Kanonfehlern: dieselbe Sache kan
 |---|---|---|---|---|---|---|
 | Claude | Inhaltlich | 2026-12-20 | 0 | Aktuell | abgeschlossen | 87 Befunde im Bericht |
 | ChatGPT | Technisch | 2026-12-20 | 0 | Aktuell | implemented_rules_completed | 244 Regelzeilen, 115 gelesene Dokumente |
-| ChatGPT | Inhaltlich | 2026-12-18 | 2 | Veraltet | partial | 50 Befunde, Bericht 10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte… |
+| ChatGPT | Inhaltlich | 2026-12-20 | 0 | Teilweise abgeschlossen | partial | 62 Befunde, Bericht 10 Welten/Firbrook/Werkzeuge/ChatGPT/Prüfberichte… |
 
 Eindeutige Prüfinstanzen: 2; Ergebnisquellen: 3. Technische und inhaltliche Prüfung von ChatGPT zählen als zwei Methoden, nicht als zwei unabhängige Prüfinstanzen.
 
-Fehlend oder nicht verwendbar: ChatGPT (Inhaltlich): Veraltet. Der Bericht ist deshalb vorläufig.
+Fehlend oder nicht verwendbar: ChatGPT (Inhaltlich): Teilweise abgeschlossen. Der Bericht ist deshalb vorläufig.
 
 ## 3 · Geprüfte Commitstände
 
@@ -39,12 +39,12 @@ Fehlend oder nicht verwendbar: ChatGPT (Inhaltlich): Veraltet. Der Bericht ist d
 |---|---|---|---|
 | Claude | Inhaltlich | 7a925d718e0… | 3242bb82b52… |
 | ChatGPT | Technisch | 3c4dc3c306c… | 7a925d718e0… |
-| ChatGPT | Inhaltlich | c4a2c9df628… | 77ef28221b3… |
+| ChatGPT | Inhaltlich | 51976e59c5d… | f70dbe45a85… |
 
 Abweichende Stände sind nicht automatisch ein Problem. Geprüft wurde, ob dazwischen überhaupt Kanonänderungen liegen (ohne Werkzeuge und Prüfberichte):
 
-- 3c4dc3c306c… → 7a925d718e0…: keine relevanten Kanonänderungen
-- 7a925d718e0… → c4a2c9df628…: 57 geänderte Kanondokumente, z. B. 10 Welten/Firbrook/Firbrook.md, 10 Welten/Firbrook/Grafiken/Lesefassung_Beziehungsnetz.md…
+- 3c4dc3c306c… → 51976e59c5d…: keine relevanten Kanonänderungen
+- 51976e59c5d… → 7a925d718e0…: keine relevanten Kanonänderungen
 
 ## 4 · Neue kritische Befunde
 
@@ -52,7 +52,15 @@ Heute nichts.
 
 ## 5 · Neue bestätigte Befunde
 
-Heute nichts.
+- **FB-GEM-000445** · Stimmenbuch im privaten Netz noch als offen gekennzeichnet · Gering · 10 Welten/Firbrook/Erzählgrundlagen/Dialogregeln_Firbrook.md, Zeile 9
+- **FB-GEM-000446** · Eporedorix: Rückkehr 1250 statt 1253 · Mittel · 10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md, Zeile 1054
+- **FB-GEM-000448** · Eishockey-Torruf mit Aufstellungsruf verwechselt · Mittel · 10 Welten/Firbrook/Bände/Themenband_Vereine_und_Sport.md, Zeile 342
+- **FB-GEM-000449** · Esmes regelmäßiger Kontakt zum Café am Park fehlt in beiden privaten Netzen · Gering · 10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md, Zeile 184
+- **FB-GEM-000452** · Personalbedarfsannahme Straßenbahn widerspricht Sonntags-Betriebsfenster · Mittel · 10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md, Zeile 47
+- **FB-GEM-000453** · Bahnhofsladen: eine Stunde vor oder zum ersten Zug · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 255
+- **FB-GEM-000454** · Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch · Mittel · .github/aufraeumen/berichte.py, Zeile 37
+- **FB-GEM-000455** · Benanntenzählung Neustadt und Fischerwiek zwischen Bänden nicht synchron · Mittel · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 243
+- **FB-GEM-000456** · Explizit genehmigte Ausnahme im gemeinsamen Bericht als strittig · Mittel · .github/befunde/berichte/2026-12-20-r1.md, Zeile 133
 
 ## 6 · Unabhängig mehrfach erkannte Befunde
 
@@ -67,6 +75,8 @@ Diese Paare ähneln sich, erreichen aber keine hohe Zuordnungssicherheit. Sie bl
 
 - verwandt (0.665, Merkmale: wortlaut, dokument, kategorie, zahl, titel): satz: - 1420–1462 · Langhaus und Querhaus: Dombaumeister Maredudd vollendet sie mit dem Geld der Fürstin Rhiannon; 1470 kommt ihr Grabmal ins Lang… ·…
 - verwandt (0.646, Merkmale: wortlaut, dokument, kategorie, zahl, titel): satz: - um 1290–1320 · Das Haus des Eporedorix: Fürst Nertomaros lässt den Bergfried in warmgelbem Sandstein aufstocken und nach dem Landfrieden d… ·…
+- wahrscheinlich (0.627, Merkmale: wortlaut, dokument, zeile, zahl): Vollprofil Esme Z.184 und 224: Sie holt regelmäßig bei Harriet Moorhouse einen Scone. Privates Netz Z.198 und Umfeld Z.200 führen Harriet jeweils nur…
+- wahrscheinlich (0.623, Merkmale: wortlaut, dokument, zeile, zahl): Sportthemenband Z.342 ordnet Glück auf dem Tor zu; Eishockey-Vereinsbuch Z.322 ordnet Fire in the hole dem Tor und Z.324 Glück auf der Aufstellung zu.
 - wahrscheinlich (0.617, Merkmale: wortlaut, dokument, kategorie, titel): satz: - um 1150 · Die Steinburg: Fürst Onfroi, ein Urenkel des Tancrède, baut Bergfried, Ringmauer, Torbau, Palas und Kapelle.… · baende: Bauwerksbuc…
 - verwandt (0.611, Merkmale: wortlaut, dokument, kategorie, titel): Firbrook · derselbe Satz in mehreren Bänden: satz: Die Familie heute. Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs a…
 - verwandt (0.611, Merkmale: wortlaut, dokument, kategorie, titel): Firbrook · derselbe Satz in mehreren Bänden: satz: Am liebsten steht sie in der Käserei, aber wie alle auf dem Hof packt sie an, wo es gerade fehlt.……
@@ -111,6 +121,7 @@ Diese Paare ähneln sich, erreichen aber keine hohe Zuordnungssicherheit. Sie bl
 - verwandt (0.575, Merkmale: wortlaut, dokument, kategorie, titel): satz: - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf … ·…
 - verwandt (0.573, Merkmale: wortlaut, dokument, kategorie, titel): satz: Bruder Ithel, der Bibliothekar, ist in dieser Nacht bei den Büchern geblieben; er rettet sie aus den Trümmern, unter ihnen die Chronik des M… ·…
 - verwandt (0.573, Merkmale: wortlaut, dokument, kategorie, titel): satz: Aus dieser Zeit stammen Torbau, Kapitelsaal und die Kerne von Ostflügel und Abtshaus; der Torbau ist der älteste Bau.… · baende: Bauwerksbuch_K…
+- wahrscheinlich (0.572, Merkmale: wortlaut, dokument, zeile, zahl): Personenband Z.255: Öffnung um fünf, eine Stunde vor erstem Zug; Wirtschaft Z.94: ab fünf, zum ersten Zug; Nahverkehr Z.207–208: Betriebsfenster ab f…
 - wahrscheinlich (0.572, Merkmale: wortlaut, dokument, kategorie, titel): satz: - 1715–1748 · Barock: Bischof Aled lässt Mittelschiff, Querhaus, Vierung und Chor barock ausstatten; Meister der Stuckateure und Vergolder i… ·…
 - verwandt (0.572, Merkmale: wortlaut, dokument, kategorie, titel): Firbrook · derselbe Satz in mehreren Bänden: satz: Die Familie heute. Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs a…
 - verwandt (0.571, Merkmale: wortlaut, dokument, kategorie, titel): satz: · Die erste Wehranlage: Vindoros macht aus dem alten Fluchtplatz mit Wall auf der Kuppe einen Sitz mit Palisade und Torbau, von dem aus er d… ·…
@@ -122,9 +133,6 @@ Diese Paare ähneln sich, erreichen aber keine hohe Zuordnungssicherheit. Sie bl
 - verwandt (0.571, Merkmale: wortlaut, dokument, kategorie, titel): Firbrook · derselbe Satz in mehreren Bänden: satz: · Die Halle aus Stein: Nach dem Erbstreit an der Andekamsbrücke behält Toutorix den Zoll und baut…
 - verwandt (0.571, Merkmale: wortlaut, dokument, kategorie, titel): satz: Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt, haut ihre Würfelkapitelle und setzt sein Zeichen in jede Säule.… · baende:…
 - wahrscheinlich (0.571, Merkmale: wortlaut, dokument, kategorie, titel): satz: - um 1230 · Das Refektorium: Abt Serlo baut es im neuen, hohen Stil, frühgotisch, als ersten Bau dieser Art im Tal.… · baende: Bauwerksbuch_Klo…
-- verwandt (0.571, Merkmale: wortlaut, dokument, kategorie, titel): satz: - 1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht; gedrängt hat ihn Bruder Colmán der Jüngere, der Krankenbruder im Spital.… ·…
-- verwandt (0.571, Merkmale: wortlaut, dokument, kategorie, titel): Firbrook · derselbe Satz in mehreren Bänden: satz: Die Wohntürme werden mit Fachwerk und Erkern aufgestockt, die Gänge gebaut, im Zwinger Kapelle, Fe…
-- wahrscheinlich (0.571, Merkmale: wortlaut, dokument, kategorie, titel): satz: - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.… · baende: B…
 
 ## 7 · Strittige Befunde
 
@@ -372,7 +380,7 @@ Verschiedene Bewertungen desselben Sachverhalts. Der Bericht stellt sie dar und 
 
 Getrennt je Prüfinstanz. Die vollständigen Wortlaute stehen im Befundregister; hier die Zählung und die Befunde der kleineren Quellen vollständig.
 
-### ChatGPT (52)
+### ChatGPT (64)
 
 - **FB-GEM-000001** · Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter · Mittel · 10 Welten/Firbrook/Bände/Gesellschaftsstruktur.md, Zeile 19
 - **FB-GEM-000002** · Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt · Mittel · 10 Welten/Firbrook/Bände/Gesellschaftsstruktur.md, Zeile 77
@@ -422,6 +430,18 @@ Getrennt je Prüfinstanz. Die vollständigen Wortlaute stehen im Befundregister;
 - **FB-GEM-000046** · FeG: sonntags gemeinsam essen versus letzter Sonntag · Gering · 10 Welten/Firbrook/Bände/Themenband_Kirchen_und_Glaube.md, Zeile 187
 - **FB-GEM-000418** · Überholter Arbeitsvermerk im Hausbuch Groppenstraße · Gering · 10 Welten/Firbrook/Bände/Hausbuch_Groppenstrasse_14.md, Zeile 57
 - **FB-GEM-000419** · La Brioche als Laden oder Café · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 31
+- **FB-GEM-000445** · Stimmenbuch im privaten Netz noch als offen gekennzeichnet · Gering · 10 Welten/Firbrook/Erzählgrundlagen/Dialogregeln_Firbrook.md, Zeile 9
+- **FB-GEM-000446** · Eporedorix: Rückkehr 1250 statt 1253 · Mittel · 10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md, Zeile 1054
+- **FB-GEM-000447** · Pferdekopf-Banner vor dem Hauswappen · Gering · 10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md, Zeile 88
+- **FB-GEM-000448** · Eishockey-Torruf mit Aufstellungsruf verwechselt · Mittel · 10 Welten/Firbrook/Bände/Themenband_Vereine_und_Sport.md, Zeile 342
+- **FB-GEM-000449** · Esmes regelmäßiger Kontakt zum Café am Park fehlt in beiden privaten Netzen · Gering · 10 Welten/Firbrook/Bände/Vollprofil_Esme_Bartel.md, Zeile 184
+- **FB-GEM-000450** · Esmes morgendliche Begegnungen vor regulärer Geschäftsöffnung · Gering · 10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md, Zeile 77
+- **FB-GEM-000451** · Zeitung in Justines Alltag um 4:45 vor Verkaufsbeginn · Gering · 10 Welten/Firbrook/Bände/Themenband_Kultur_und_Medien.md, Zeile 97
+- **FB-GEM-000452** · Personalbedarfsannahme Straßenbahn widerspricht Sonntags-Betriebsfenster · Mittel · 10 Welten/Firbrook/Bände/Themenband_Nahverkehr.md, Zeile 47
+- **FB-GEM-000453** · Bahnhofsladen: eine Stunde vor oder zum ersten Zug · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 255
+- **FB-GEM-000454** · Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch · Mittel · .github/aufraeumen/berichte.py, Zeile 37
+- **FB-GEM-000455** · Benanntenzählung Neustadt und Fischerwiek zwischen Bänden nicht synchron · Mittel · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 243
+- **FB-GEM-000456** · Explizit genehmigte Ausnahme im gemeinsamen Bericht als strittig · Mittel · .github/befunde/berichte/2026-12-20-r1.md, Zeile 133
 - **FB-GEM-000047** · Advent-Pulloverregel außerhalb 2026 · Gering · 10 Welten/Firbrook/Bände/Rahmenfestlegung.md, Zeile 282
 - **FB-GEM-000048** · Massenbilanz ohne tatsächlich geprüfte Datensätze · Mittel · 10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung/latest.json, Zeile 1
 - **FB-GEM-000049** · wikilink_target · Unbekannt · 10 Welten/Firbrook/Bände/Fachleitfaden_Feuerwehr_Firbrook.md, Zeile 22
@@ -451,26 +471,20 @@ Weitere 375 Befunde im Befundregister.
 
 Verdachtsfälle sind gemeldete, aber nicht bestätigte Sachverhalte. Sie sind keine Fehler.
 
-- **FB-GEM-000002** · Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt · Mittel · 10 Welten/Firbrook/Bände/Gesellschaftsstruktur.md, Zeile 77
-- **FB-GEM-000003** · Matugenas Witwenstatus zum Gründungszeitpunkt · Gering · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 240
 - **FB-GEM-000005** · Anreise nordischer Händler · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 44
 - **FB-GEM-000006** · Kloster am späteren Mühlkanal · Gering · 10 Welten/Firbrook/Bände/Bauwerksbuch_Kloster.md, Zeile 493
-- **FB-GEM-000008** · Beginn des Bistums und erste Amtszeit · Mittel · 10 Welten/Firbrook/Bände/Bauwerksbuch_Kathedrale.md, Zeile 75
-- **FB-GEM-000013** · Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt · Mittel · 10 Welten/Firbrook/Bände/Gebaeudefuehrer.md, Zeile 36
 - **FB-GEM-000016** · Spritzenhaus Nordwest 1864 am Ring · Gering · 10 Welten/Firbrook/Bände/Gebaeudefuehrer.md, Zeile 81
 - **FB-GEM-000017** · Spital der Nuala und Klosterbrunn · Gering · 10 Welten/Firbrook/Bände/Gebaeudefuehrer.md, Zeile 56
-- **FB-GEM-000018** · Feuerwehr vor 1862 · Gering · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 684
-- **FB-GEM-000020** · Steinhalle und Holzhallen der frühen Fürsten · Gering · 10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md, Zeile 264
 - **FB-GEM-000023** · Natürlich austretendes Steinöl und thermische Ölschiefergewinnung · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 178
 - **FB-GEM-000024** · Münzen als Opfergabe um 400 v. Chr. · Gering · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 228
 - **FB-GEM-000025** · Genagelter Pferdebeschlag um 550 v. Chr. · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 220
-- **FB-GEM-000026** · Moderne gälische Formen in prähistorischen Namensgebungen · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 200
 - **FB-GEM-000034** · Großwild ausschließlich im Gebirge · Gering · 10 Welten/Firbrook/Bände/Natur-und-Klimaband.md, Zeile 147
 - **FB-GEM-000037** · Erster Schnee im November vs September · Gering · 10 Welten/Firbrook/Bände/Natur-und-Klimaband.md, Zeile 400
 - **FB-GEM-000038** · Oberflächenbeschreibung lässt Bergwald im Tal aus · Gering · 10 Welten/Firbrook/Bände/Natur-und-Klimaband.md, Zeile 111
 - **FB-GEM-000041** · Abweichende Luftlinien und nicht einheitlich definierte Zielpunkte · Mittel · 10 Welten/Firbrook/Bände/Stadtbuch.md, Zeile 34
-- **FB-GEM-000044** · Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 73
-- **FB-GEM-000419** · La Brioche als Laden oder Café · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 31
+- **FB-GEM-000447** · Pferdekopf-Banner vor dem Hauswappen · Gering · 10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md, Zeile 88
+- **FB-GEM-000450** · Esmes morgendliche Begegnungen vor regulärer Geschäftsöffnung · Gering · 10 Welten/Firbrook/Bände/Themenband_Wirtschaft_und_Handel.md, Zeile 77
+- **FB-GEM-000451** · Zeitung in Justines Alltag um 4:45 vor Verkaufsbeginn · Gering · 10 Welten/Firbrook/Bände/Themenband_Kultur_und_Medien.md, Zeile 97
 - **FB-GEM-000432** · Rückfrage: Eporedorix lässt sich „auf der Burg zum Fürsten ausrufen“ (Z. 434). Na · Gering · Gebaeudefuehrer, Zeile 434
 - **FB-GEM-000428** · Rückfrage: Noch offen aus der letzten Nacht. Bei Regen geht Maëlle zur Haltestell · Gering · Haltestellenregister, Zeile 234
 - **FB-GEM-000438** · Rückfrage: Die drei Rüstungen „sind Originale und werden so gezeigt, wie sie getr · Gering · Bauwerksbuch_Burg, Zeile 1050
@@ -478,19 +492,31 @@ Verdachtsfälle sind gemeldete, aber nicht bestätigte Sachverhalte. Sie sind ke
 
 ## 10 · Behobene Befunde
 
+- **FB-GEM-000001** · Gewichtete Teilgebietsmediane sind kein Nachweis für das stadtweite Durchschnittsalter – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000002** · Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000003** · Matugenas Witwenstatus zum Gründungszeitpunkt – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000004** · Zünfte vor dem Zusammenschluss 1458 – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000007** · Roter Turm nicht erstes Steingebäude seit 540 – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000008** · Beginn des Bistums und erste Amtszeit – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000009** · Dauer der Burgbelagerung im Säumerkrieg – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000010** · Zollhöhe für nordische Händler – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000011** · Sieben unterschiedliche Opfer des Bürgeraufstands 1848 – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000013** · Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000018** · Feuerwehr vor 1862 – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000019** · Eigene Einnahmen und Verwaltung erst 1724 – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000020** · Steinhalle und Holzhallen der frühen Fürsten – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000021** · Zeitleiste nicht vollständig chronologisch sortiert – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000028** · Tristan: Häufigkeit der Firmenbesuche – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000029** · Esme: Arbeitsbeginn bei Dienstagslieferung – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000030** · Freitagsbesetzung Rollende Praxis – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000031** · Esme: besondere Sonntagsdienste unvollständig – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000035** · Seilbahnleistung rechnerisch nicht aus Takt ableitbar – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000043** · Viehanhänger: 670 kg Differenz zwischen Nutzlastsumme und Gesamtmasse – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000044** · Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000045** · Simons frühere Praxisanleitung von Ngaio – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000046** · FeG: sonntags gemeinsam essen versus letzter Sonntag – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000418** · Überholter Arbeitsvermerk im Hausbuch Groppenstraße – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
+- **FB-GEM-000419** · La Brioche als Laden oder Café – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 - **FB-GEM-000047** · Advent-Pulloverregel außerhalb 2026 – Achtung: keine dokumentierte Nachprüfung an den Primärquellen
 
 ## 11 · Wiederaufgetretene Befunde
@@ -548,16 +574,10 @@ Durch das Ausnahmenregister gedeckt; zählen nicht als offene Kanonfehler.
 
 Seit früheren Läufen offen. Die vollständige Liste steht im Register.
 
-- **FB-GEM-000002** · Einpendler: Stadtgrenze, Talgrenze und Viertelgrenze werden vermischt · Mittel · 10 Welten/Firbrook/Bände/Gesellschaftsstruktur.md, Zeile 77
-- **FB-GEM-000003** · Matugenas Witwenstatus zum Gründungszeitpunkt · Gering · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 240
 - **FB-GEM-000005** · Anreise nordischer Händler · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 44
 - **FB-GEM-000006** · Kloster am späteren Mühlkanal · Gering · 10 Welten/Firbrook/Bände/Bauwerksbuch_Kloster.md, Zeile 493
-- **FB-GEM-000008** · Beginn des Bistums und erste Amtszeit · Mittel · 10 Welten/Firbrook/Bände/Bauwerksbuch_Kathedrale.md, Zeile 75
-- **FB-GEM-000013** · Fischer handeln um 900 auf dem erst um 1180 entstehenden Markt · Mittel · 10 Welten/Firbrook/Bände/Gebaeudefuehrer.md, Zeile 36
 - **FB-GEM-000016** · Spritzenhaus Nordwest 1864 am Ring · Gering · 10 Welten/Firbrook/Bände/Gebaeudefuehrer.md, Zeile 81
 - **FB-GEM-000017** · Spital der Nuala und Klosterbrunn · Gering · 10 Welten/Firbrook/Bände/Gebaeudefuehrer.md, Zeile 56
-- **FB-GEM-000018** · Feuerwehr vor 1862 · Gering · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 684
-- **FB-GEM-000020** · Steinhalle und Holzhallen der frühen Fürsten · Gering · 10 Welten/Firbrook/Bände/Bauwerksbuch_Burg.md, Zeile 264
 - **FB-GEM-000023** · Natürlich austretendes Steinöl und thermische Ölschiefergewinnung · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 178
 - **FB-GEM-000024** · Münzen als Opfergabe um 400 v. Chr. · Gering · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 228
 - **FB-GEM-000025** · Genagelter Pferdebeschlag um 550 v. Chr. · Mittel · 10 Welten/Firbrook/Bände/Geschichtsbuch.md, Zeile 220
@@ -566,10 +586,7 @@ Seit früheren Läufen offen. Die vollständige Liste steht im Register.
 - **FB-GEM-000037** · Erster Schnee im November vs September · Gering · 10 Welten/Firbrook/Bände/Natur-und-Klimaband.md, Zeile 400
 - **FB-GEM-000038** · Oberflächenbeschreibung lässt Bergwald im Tal aus · Gering · 10 Welten/Firbrook/Bände/Natur-und-Klimaband.md, Zeile 111
 - **FB-GEM-000041** · Abweichende Luftlinien und nicht einheitlich definierte Zielpunkte · Mittel · 10 Welten/Firbrook/Bände/Stadtbuch.md, Zeile 34
-- **FB-GEM-000044** · Dónal und Cilian: Ansprechpartner bei Maschinenreparaturen · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 73
-- **FB-GEM-000419** · La Brioche als Laden oder Café · Gering · 10 Welten/Firbrook/Bände/Buch_der_Menschen_Firbrook.md, Zeile 31
-
-Weitere 1 Befunde dieser Gruppe stehen im Befundregister (Abschnitt 16).
+- **FB-GEM-000428** · Rückfrage: Noch offen aus der letzten Nacht. Bei Regen geht Maëlle zur Haltestell · Gering · Haltestellenregister, Zeile 234
 
 ## 14 · Technische Fehler der Prüfsysteme
 
@@ -587,11 +604,11 @@ Unbekannte Werte bleiben unbekannt und werden nicht rechnerisch ergänzt. Eine a
 
 - Claude (Inhaltlich): Zahlen aus dem Kopf der Nachtprüfung; Dokumentzahlen nur für die tatsächlich gegengelesenen Änderungen bekannt
 - ChatGPT (Technisch): Regeln ohne Datensatz: mass_balance, wikilink_target · technische Prüfung, keine semantische; Regeln mit null Datensätzen sind ausgeführt, aber ohne geprüften Sachverhalt · ausgeschlossen: 2303
-- ChatGPT (Inhaltlich): eigene Angaben: 47 Commits / 165 Dateien seit eigenem letztem Quellstand; Gesamtbasis 197 Commits/300 Dateien API-G…; Original-Python-Skript: 7 Selbsttests, 114 Datei-Hashes, keine Ausführungsfehler; 1562 eindeutige IDs, 27 verwaiste Pfade; 1440 Liga-Spiele: Datum, Paarung, Spieltag fehlerfrei (Entwurf) · inhaltliche Teilprüfung; eigene Abdeckungsangaben als Text, keine Zahl geprüfter Dokumente · ausgeschlossen: Geografie und Kartografie, Naturwissenschaftliche Plausibilität
+- ChatGPT (Inhaltlich): eigene Angaben: Vollständige Git-Trees: 202 veränderte Dateien (166 Firbrook) seit c4a2c9df, 586 (516 Firbrook) sei…; Technischer Bericht 20.12.: 115/115 ausgewählte Dateien, 244 Regelzeilen, 879 Linkchecks, 1569 IDs,…; Eigener JS-Abgleich: 1569 IDs eindeutig, 1562 alte ID↔Name-Paare erhalten, 7 neue IDs, 27 fehlende…; Alle 7 Geburtstage/Alterswerte gegen Kalender und Stimmenbuch; 28 Stimmfelder exakt gleich, 21 von… · inhaltliche Teilprüfung; eigene Abdeckungsangaben als Text, keine Zahl geprüfter Dokumente · ausgeschlossen: Geografie und Kartografie, Naturwissenschaftliche Plausibilität
 
 ## 16 · Vollständiges Befundregister
 
-Alle 442 gemeinsamen Befunde stehen vollständig in der Befunddatei `.github/befunde/stand/latest.json` und im dauerhaften Register `.github/befunde/register.json`. Dort sind auch die Originalbefunde, Ursprungs-IDs, Verläufe und Nachprüfungen enthalten.
+Alle 454 gemeinsamen Befunde stehen vollständig in der Befunddatei `.github/befunde/stand/latest.json` und im dauerhaften Register `.github/befunde/register.json`. Dort sind auch die Originalbefunde, Ursprungs-IDs, Verläufe und Nachprüfungen enthalten.
 
 - Register: `.github/befunde/register.json` (Schema 2)
 - Tagesstand: `.github/befunde/stand/latest.json`
