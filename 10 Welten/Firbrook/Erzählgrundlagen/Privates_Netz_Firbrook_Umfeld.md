@@ -92,6 +92,9 @@
 | Justine → Harriet Moorhouse | ihre Lehrmeisterin, Konditorlehre 2016–2019 im Café am Park; heute ab und zu ein Besuch „zum Spionieren“ |
 | Justine ↔ Café Justine | Inhaberin seit Frühjahr 2023, Litumaraplatz 4; zwei Teilzeitkräfte, eine davon Mira |
 | Justine ↔ das Fahrerlager | Kaffeewagen an den Rennwochenenden von Juni bis September, mit Mira |
+| **Am Weg** *(Entwurf)* | |
+| Justine ↔ Cian Keane (41) | Kneipe Zum Säumer am Litumaraplatz; sperrt manchmal gerade ab, wenn sie um fünf auslädt: er sagt „Gute Nacht“, sie „Guten Morgen“ |
+| Justine ↔ Hazel Le Bris (19) | Zeitungsbotin in Glenhaven; um Viertel vor fünf kreuzen sie sich an der Blandovikastraße, und die Zeitung landet direkt in Justines Hand |
 
 ## 5 · Maëlle Thibodeau
 
@@ -182,3 +185,4 @@ Personen aus dem Umfeld, die mehrere der sieben berühren (ausgeführt im [[Priv
 | Frédérique MacRae (25) | Esme, Rhiannon |
 | Mira Babineau (21) | Justine, Simon (am Kaffeewagen) |
 | Ariane Dufour (23) | Rhiannon, Cilian |
+| Harriet Moorhouse (34) *(Entwurf)* | Justine (Lehrmeisterin), Simon (am Weg) |

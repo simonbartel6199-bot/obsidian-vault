@@ -195,6 +195,7 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 - **Frédérique MacRae (25)**, Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - **Mira Babineau (21)**, Aushilfe im Café Justine und am Kaffeewagen. Kennt Justine am besten und Simon von der Bestellung am Kaffeewagen. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - **Ariane Dufour (23)**, Lokführerin. Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Gartenfeld)
+- **Harriet Moorhouse (34)**, Café am Park. *(Entwurf)* Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 
 ## 8 · Laufende Späße und Rituale
 
