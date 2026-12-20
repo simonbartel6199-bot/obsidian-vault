@@ -359,7 +359,7 @@ Was 1967 eine Tür war, die ein junger Heizer zuhielt, ist heute ein Verein mit 
 | **Name** | Lager 9, Verein für Musik am Kanal |
 | **Gegründet** | 1994 |
 | **Mitglieder** | rund 150 |
-| **Ort** | das alte Lagerhaus Idriskai 9 im Kanalviertel von Gartenfeld: Halle im Erdgeschoss rund 22 × 36 m für rund 900 Stehende, darüber zwei Speicherböden mit Galerie, Büro und Lager; die alte Ladeluke zum Kanal ist der Bühnenausgang |
+| **Ort** | das alte Lagerhaus Idriskai 9 im Kanalviertel von Gartenfeld: Halle im Erdgeschoss rund 22 × 36 m für rund 900 Stehende, darüber zwei Speicherböden mit Emporen, Büro und Lager; das alte Ladetor zum Kanal ist der Bühnenausgang (GF ST-69) |
 | **Vorsitz** | **Karis Henderson** (46), **Mégane Gagné** (36); Henderson ist Vermessungstechnikerin im Bauamt, spielte früher Bass im Proberaum des Jugendzentrums und begleitet jede Brandschutzabnahme selbst; Gagné ist Tontechnikerin, macht auch den Ton bei den Kurkonzerten und hält um 23 Uhr den Pegel im Blick |
 | **Was er tut** | rund 100 Konzerte im Jahr, freitags Konzerte, samstags Clubnacht; gespielt werden vor allem Metal und Punk in allen Spielarten, ab und zu auch anderes; hinter der Theke stehen die Mitglieder im Ehrenamt |
 | **Feste Termine** | „Laute Nacht“ am letzten Samstag im Advent, das Gegenstück zur Stillen Nacht |

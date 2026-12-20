@@ -369,7 +369,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 
 - **Café an der Gracht** am Gervaiskai, mit Tischen unter den Bäumen am Wasser; **Ainsley Rees**, 31, backt Kuchen und stellt im Sommer Liegestühle auf den Kai. Ab 9 Uhr, sonntags voll.
 - **Kneipe Zum Kran** am Idriskai, im Haus an der ersten Lände von 1662, unter dem alten Lastenbalken; **Bertrand Desjardins**, 54. Ab 17 Uhr, am Wochenende bis 2 Uhr.
-- **Lager 9** am Idriskai, im alten Lagerhaus; Konzerte und Clubnächte, vor allem Metal und Punk; freitags und samstags ab 20 Uhr (Buch der kleinen Vereine).
+- **Lager 9** am Idriskai, im alten Lagerhaus; Konzerte und Clubnächte, vor allem Metal und Punk; freitags und samstags ab 20 Uhr (Buch der kleinen Vereine; Gebäudeführer ST-69).
 - Kleine Läden und Ateliers in den Souterrains unter den Freitreppen.
 
 ### Im Wohngebiet

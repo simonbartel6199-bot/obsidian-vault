@@ -1704,6 +1704,100 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **Belag:** Fahrbahn mit Kopfsteinpflaster, Gehwege mit Kalksteinplatten; an den Widerlagern je eine Treppe zum Wasser.
 
 
+### ST-69 · Lager 9 · **A**
+
+*Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter Backstein mit Zier aus warmgelbem Sandstein, passend zum Kanalviertel ringsum · Gartenfeld, Kanalviertel, am Idriskai an der Ecke einer Querstraße · Idriskai 9*
+
+**Adresse:** Idriskai 9
+
+**Geschichte**
+- **Um 1700 · Der Speicher an der Lände:** Ein Kaufmann der Lände baut über drei Parzellen einen Speicher für Salz, Getreide und Tuch, mit drei Giebeln zum Wasser und den Maueranken seines Baujahrs.
+- **1927 · Das Hochwasser:** Das Wasser steht im Keller bis unter das Gewölbe.
+- **1994 · Lager 9:** Die letzte Firma zieht aus; Leute aus dem Proberaum des Jugendzentrums ziehen ein, ein Jahr später pachtet ihr Verein das Haus von der Stadt (Buch der kleinen Vereine).
+- **Heute:** Konzerte und Clubnächte, vor allem Metal und Punk; Betrieb im Buch der kleinen Vereine.
+
+**Lage und Grundriss.** Ein Eckgrundstück von **22 × 36 m**. Die Front mit den drei Giebeln liegt im **Westen** zum Idriskai, die Langseite von **36 m** im **Süden** an der Querstraße, die Rückseite im **Osten** zum Hof, im **Norden** die Brandwand zum Nachbarhaus. Zwischen Haus und Kai liegen die Straße und die Baumreihe. Drei Speicher von je **7,3 m** Breite stehen Wand an Wand und laufen von West nach Ost: das **Südschiff**, das **Mittelschiff** und das **Nordschiff**. Die beiden Brandwände zwischen ihnen sind im Erdgeschoss in Bögen geöffnet. In der **vorderen Hälfte** (die westlichen **17 m**) ist das Mittelschiff bis unter den 2. Speicherboden offen, über Süd- und Nordschiff liegen Emporen; die **hintere Hälfte** (die östlichen **19 m**) ist durchgehend niedrig.
+
+| Bauteil | Grundfläche | Geschosse |
+|---|---|---|
+| Speicher, drei Schiffe | **22 × 36 m**, je Schiff **7,3 × 36 m** | Gewölbekeller, Erdgeschoss, **zwei** Speicherböden, Dachboden |
+| Gewölbekeller | **drei** Tonnengewölbe unter den drei Schiffen, je **6,5 × 34 m** innen | |
+| Hohes Mittelschiff | **7,3 × 17 m**, vorn | Erdgeschoss und 1. Speicherboden offen |
+| Emporen | über Süd- und Nordschiff vorn, je **6,5 × 17 m** | auf der Höhe des 1. Speicherbodens |
+
+**Höhen.**
+
+| Bauteil | Höhe |
+|---|---|
+| Sockel aus Kalkstein über der Straße | **1 m** |
+| Gewölbekeller, im Scheitel | **2,8 m** |
+| Erdgeschoss | **4,2 m** |
+| Hohes Mittelschiff, bis unter den 2. Speicherboden | **ca. 7,6 m** |
+| 1. Speicherboden und Emporen | **3 m** |
+| 2. Speicherboden | **2,8 m** |
+| Traufe | **ca. 11 m** |
+| Dächer | **50°**, drei Satteldächer quer zum Kai |
+| Giebelspitzen | **ca. 15,4 m** |
+
+**Wand.** Dunkelroter bis brauner Backstein mit schmalen weißen Fugen, außen **0,6 m** stark, im Keller **0,9 m**. Die Stufen der Giebel sind mit warmgelbem Sandstein abgedeckt, die Fensterstürze aus Sandstein mit Schlussstein. Der Sockel aus Kalkstein zieht um die Ecke. An der Front Maueranker aus Schmiedeeisen in Zierform, am mittleren Giebel als Jahreszahl **1700**.
+
+**Die Front zum Idriskai (Westen).** Drei Treppengiebel mit je **sechs** Stufen auf jeder Seite.
+- **Ladeluken:** in jedem Giebel eine Reihe Ladeluken über alle Geschosse, **1,4 × 2 m**, mit doppelten Holzläden in Ochsenblut; dazwischen schmale Fenster mit kleinen Scheiben, weiß gerahmt.
+- **Lastenbalken:** unter jeder Giebelspitze ein Lastenbalken aus Eiche, **1,8 m** vorkragend, mit eisernem Haken und Rolle.
+- **Das Ladetor:** im mittleren Giebel im Erdgeschoss ein Tor von **3,5 × 3,6 m**, zweiflügelig, aus Eiche mit Bändern aus Schmiedeeisen, über drei Stufen aus Kalkstein zur Straße; über dem Tor eine verblasste weiße **9** auf dem Backstein.
+- **Seitengiebel:** im Erdgeschoss je **zwei** Fenster mit eisernen Gittern.
+
+**Die Seite zur Querstraße (Süden).** **Sieben** Fensterachsen von je rund **5 m**, von West nach Ost gezählt.
+- **1. Achse:** Notausgang neben der Bühne, zweiflügelig, **1,8 m** breit.
+- **4. Achse:** Notausgang in der Mitte der Halle, ebenso.
+- **5. Achse:** der **Eingang**, eine zweiflügelige Tür aus Eiche, **1,8 m** breit, unter einem Sturz aus Sandstein, darüber ein emailliertes Schild **LAGER 9**, Weiß auf Schwarz.
+- **7. Achse:** die Kellertür unter einer Kappe aus Sandstein.
+
+**Die Rückseite (Osten).** Drei schlichte Dreiecksgiebel, hell verputzt; am Ende des Nordschiffs die Hoftür, **1,2 m** breit.
+
+**Dach.** Rote Pfannen, an den Graten zwischen den Dächern Rinnen aus Blei; im mittleren Dach **zwei** Gauben über dem Dachboden.
+
+**Erdgeschoss.** Man betritt es von Süden und schaut in der Halle nach Westen zur Bühne.
+
+| Raum | Lage | Maße | Höhe | Ausstattung |
+|---|---|---|---|---|
+| **Foyer** | Südschiff, hinten, hinter dem Eingang | **8 × 6,5 m** | **4,2 m** | links die Kasse in einem Verschlag aus alten Dielen, rechts die Garderobe; an der Nordseite ein Bogen in die Halle; im Osten die Haupttreppe |
+| **Bühne** | Mittelschiff, Westende, vor dem Ladetor | **7 × 5 m**, **1 m** hoch | **ca. 7,6 m** | Bretter aus Eiche, schwarz gestrichen; die Spielrichtung nach Osten; an ihrer Nordseite die Bühnentreppe in den Keller |
+| **Vorn in der Halle** | alle drei Schiffe, westliche **17 m** | | Mittelschiff **ca. 7,6 m**, Seitenschiffe **4,2 m** | der Raum vor der Bühne; die Seitenschiffe unter den Emporen, durch die Bögen zum Mittelschiff offen |
+| **Mischplatz** | Mittelschiff, an der Grenze von vorn und hinten | Podest **3 × 3 m**, **0,6 m** hoch | | Pult für Ton und Licht, mit Blick nach Westen auf die Bühne |
+| **Hinten in der Halle** | alle drei Schiffe, östliche **19 m** | | **4,2 m** | ruhiger, mit Stehtischen an den Stützen |
+| **Theke** | Nordschiff, hinten, an der Nordwand | **12 m** lang | **4,2 m** | Front aus **sieben** alten Lagertüren mit ihren Bändern und Nummern, Platte aus Eiche; die Barleute schauen nach Süden |
+| **Hintere Treppe** | Nordschiff, Ostende | | | Treppe aus Eiche zur Nordempore und zu den Böden, unten die Hoftür |
+
+**Keller.** Drei Gewölbe unter den drei Schiffen.
+
+| Raum | Lage | Maße | Ausstattung |
+|---|---|---|---|
+| **Backstage** | mittleres Gewölbe, vorn, unter der Bühne | **6,5 × 12 m** | Sofas, Spiegel, eine Wand mit Unterschriften aller Bands; die Bühnentreppe führt hinauf |
+| **Bierlager** | Nordgewölbe, unter der Theke | **6,5 × 34 m** | Fässer, Kühlung, Leergut, die Leitungen zur Theke durch die Decke |
+| **Toiletten** | Südgewölbe, hinten, unter dem Foyer | | über die Haupttreppe |
+| **Lager** | übrige Teile der Gewölbe | | Bühnenteile, Kabel, alte Plakate; Kellertür zur Querstraße |
+
+**1. Speicherboden.**
+
+| Raum | Lage | Maße | Ausstattung |
+|---|---|---|---|
+| **Südempore** | über dem Südschiff, vorn | **6,5 × 17 m** | von der Haupttreppe über einen Gang am Südrand des hinteren Bodens; zum Mittelschiff eine Reihe Bögen mit Brüstung aus Eichenbohlen, Blick nach Westen auf die Bühne |
+| **Nordempore** | über dem Nordschiff, vorn | **6,5 × 17 m** | von der hinteren Treppe über einen Gang am Nordrand des hinteren Bodens; wie die Südempore |
+| **Hinterer Boden** | über allen drei Schiffen, hinten | **21 × 18 m** | an beiden Rändern die Gänge zu den Emporen, dazwischen Lager für Technik |
+
+**2. Speicherboden und Dachboden.**
+- **2. Speicherboden:** über die ganze Fläche Büro des Vereins, Archiv mit Plakaten seit 1994 und Lager, über die hintere Treppe.
+- **Dachboden:** unter dem mittleren Dach, vorn hinter dem Lastenbalken die hölzerne Winde des Lastenaufzugs mit einem Speichenrad von **2,4 m**.
+
+**Die Halle.** Rund **900** Stehende im Erdgeschoss und auf den Emporen.
+- **Arkaden:** Die beiden Brandwände zwischen den Schiffen sind im Erdgeschoss in je **sieben** Rundbögen aus Backstein geöffnet, **4,5 m** weit; in der vorderen Hälfte über dem Erdgeschoss noch einmal in **drei** Bögen zu den Emporen. So liest sich der vordere Teil wie eine Basilika.
+- **Stützen:** in der Mitte von Süd- und Nordschiff je eine Reihe Stützen aus Eiche, **0,35 m** im Quadrat, alle **4,5 m**, unter den Unterzügen; auf ihnen kleben Plakate in Schichten, die ältesten älter als der Verein.
+- **Wände und Decke:** Backstein und Balken schwarz gestrichen.
+- **Boden:** alte Dielen aus Eiche, abgetreten.
+- **Licht:** über der Bühne eine Traverse am Unterzug, an den Wänden alte Fabriklampen aus emailliertem Blech.
+- **Ausgänge:** der Eingang und die beiden Notausgänge an der Querstraße, je **1,8 m**, dazu die Hoftür von **1,2 m**: zusammen **6,6 m** lichte Breite. Das Ladetor hinter der Bühne ist der Weg für Bands und Technik.
+
 ### ST-61 · Lokschuppen mit Drehscheibe am Bahnhof · **B**
 
 *Baujahr 1901 · eigener Mischstil des Bahnhofs, Neorenaissance und Neobarock mit Beaux-Arts, in Eisen und Glas freier; heller Kalkstein über Granit, Bänder aus rosa Marmor, Dach aus grünem Eisen und Glas · Gartenfeld, südöstlich der Gleishalle des Bahnhofs (ST-23) am Ende des Gleisvorfelds an Gleis 4 · Straße am Bahnhof 50*
@@ -4363,7 +4457,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ## Abschluss Teil 1
 
-Stufe G: 5 · Stufe A: 16 · Stufe B: 14 · Stufe C: 13 · Stufe E: 19 · zusammen 67 Einträge.
+Stufe G: 5 · Stufe A: 17 · Stufe B: 14 · Stufe C: 13 · Stufe E: 19 · zusammen 68 Einträge.
 
 # Teil 2 · Glenhaven (Arbeitskürzel DK)
 
@@ -4895,6 +4989,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-66 | Bergrettungswache | C | Stadt, außerhalb der Ortslage |
 | ST-67 | Lichtspielhaus | A | Stadt, Gartenfeld |
 | ST-68 | Sparkasse | B | Stadt, Neustadt |
+| ST-69 | Lager 9 | A | Stadt, Gartenfeld |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |
