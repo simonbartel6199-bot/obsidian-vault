@@ -281,7 +281,8 @@ inzwischen getan hat, zu dem, was über sie feststeht und was schon erzählt ist
 **Der Antrieb kommt aus dem Input, nicht aus dem Leitfaden.** Eine Vorgabe wie „um sechs
 klingelt der Wecker" verlangt Alltag; eine Vorgabe mit Ereignis verlangt Handlung.
 
-**Mindestens 300 Wörter je Strang**, nach oben offen.
+**Rund 400 bis 550 Wörter je Strang** (Kapitel oder Abschnitt), mindestens 300, höchstens 600.
+Was mehr braucht, wird auf mehrere Stränge oder Kapitel verteilt; im Zweifel wird gekürzt.
 
 ---
 
@@ -484,7 +485,7 @@ Chat verloren.
 - [ ] Mehr als ein Fachdetail in einem Absatz?
 - [ ] Vertraute Orte inventarisiert statt Abweichung gezeigt?
 - [ ] Nichts zugespitzt, was nicht bestellt war?
-- [ ] Mindestens 300 Wörter je Strang, jeder Strang mit Uhrzeit-Vermerk?
+- [ ] Rund 400 bis 550 Wörter je Strang (300 bis 600), jeder Strang mit Uhrzeit-Vermerk?
 - [ ] Offenes Ende, kein Cliffhanger?
 
 **Einsätze**

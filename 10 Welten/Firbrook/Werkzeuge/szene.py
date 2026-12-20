@@ -329,9 +329,42 @@ def ort_teil(ort):
     leute = []
     for datei in sorted(glob.glob(os.path.join(B, "Oertliches_Netz_*.md")) + [os.path.join(B, "Buch_der_Menschen_Firbrook.md"), os.path.join(B, "Buch_der_Menschen_Doerfer.md")]):
         for z in lies(datei).split("\n"):
-            if any(w in z for w in worte) and (z.startswith("|") or z.startswith("**")) and not z.startswith("| Verbindung"):
+            if any(w in z for w in worte) and (re.match(r"^\| (?!Verbindung|---)", z) or re.match(r"^\*\*[^*]+ \(\d+\)", z)):
                 leute.append(f"- {z[:260]} ({os.path.basename(datei)[:-3]})")
     if leute: out += ["**Leute und Verbindungen am Ort:**", *leute[:15], *(["- … weitere: Örtliches Netz lesen"] if len(leute) > 15 else [])]
+    return out
+
+
+NACHBARN = {"Hauptplatz": ["Kathedrale", "Rathaus", "Grahams Brunnen"], "Zunftgasse": ["Hauptplatz"], "Litumaraplatz": ["Café Justine"]}
+
+
+def heute_am_ort(t, ort):
+    """Termine des Tages am Ort und in Hörweite, das Adventsfenster des Tages, die Stände des Weihnachtsmarkts am Ort."""
+    d = t.date(); out = []
+    worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß'-]{3,}", ort)] or [ort]
+    nah = worte + [n for w in worte for n in NACHBARN.get(w, [])]
+    ts = [x for x in termine.am_tag(d) if any(w in (x.get("ort") or "") or w in x["was"] for w in nah)]
+    if ts: out.append("**Termine heute am Ort und nebenan:** " + " · ".join(f"{x['was']} ({x['regel']}; {x.get('ort') or '–'})" for x in ts))
+    tw = lies(os.path.join(B, "Themenband_Weihnachten_und_Advent.md"))
+    if d.month == 12 and d.day <= 23:
+        teil = tw.split("**Der lebendige Adventskalender.**", 1)[1] if "**Der lebendige Adventskalender.**" in tw else ""
+        for z in teil.split("\n"):
+            if z.startswith(f"| {d.day} |"):
+                c = SG_zellen(z); out.append(f"**Adventsfenster heute, 18 Uhr:** {c[1].strip()} – {c[2].strip()}: {c[3].strip()}"); break
+    if weihnachtszeit(d) and (d.month == 11 or d.day <= 24):
+        wo = abschnitt(tw, r"3 · Der Weihnachtsmarkt der Stadt")
+        for z in wo.split("\n"):
+            if z.startswith("| **") and any(w in z for w in worte): out.append("**Weihnachtsmarkt hier:** " + " · ".join(c.strip().strip("*") for c in SG_zellen(z)[1:]))
+        wt = {0: "Montag", 1: "Montag", 2: "Montag", 3: "Montag", 4: "Freitag", 5: "Freitag", 6: "Sonntag"}[d.weekday()]
+        if d.day == 24: wt = "Heiligabend"
+        for z in wo.split("\n"):
+            if z.startswith(f"| {wt}"): out.append(f"**Markt offen:** {SG_zellen(z)[1].strip()}")
+        st = abschnitt(tw, r"4 · Die Stände")
+        for blk in re.split(r"\n(?=\*\*[^|*]+ \(\d+–\d+\)\*\*)", st):
+            kopf = blk.strip().split("\n", 1)[0]
+            if any(w in kopf for w in worte):
+                reihen = [SG_zellen(z) for z in blk.split("\n") if re.match(r"^\| \d+ \|", z)]
+                out.append(f"**Stände {kopf.strip('*')}:** " + " · ".join(f"{c[0].strip()} {c[1].replace('**', '').strip()} ({c[3].strip()})" for c in reihen))
     return out
 
 
@@ -363,7 +396,7 @@ def paket(zeit, ort, figuren):
     ot = ort_teil(ort)
     um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
-    teil += ["## Der Ort", *ot, "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
+    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
     return "\n".join(teil)
 
 
