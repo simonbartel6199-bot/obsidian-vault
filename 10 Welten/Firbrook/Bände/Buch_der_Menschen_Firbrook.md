@@ -537,6 +537,8 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Annette Coates (61), Weberin im Nebenhaus** — webt Läufer und Decken in den Farben der Bunten Reihe und hat für jedes Haus ihrer Straße schon einen gemacht. Zeigt den Kindern der Kita einmal im Jahr den Webstuhl, und jedes Kind darf einen Faden einlegen.
 
+**Flann Mendel (67), Nachbar in der Bunten Reihe** *(Entwurf)* — wohnt seit seiner Kindheit in der Straße und kennt jeden Garten. Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin.
+
 **Leanne McArthur (48), Pflegerin im Krankenhaus über dem Kanal** — fährt zu jedem Nachtdienst mit dem Rad über die Brücke am Aubry-Ring und kommt morgens heim, wenn die Schüler kommen. Schläft am Vormittag in der Glasveranda, weil es dort am stillsten ist, und die ganze Straße weiß das.
 
 **Fabien Delmas (45), Schreiner im Nebenhaus** — baut Glasveranden, Zierbretter und Fensterläden nach den alten Mustern von Solveig Sveinsson, die er sich bei Edith Hinrichsen abgezeichnet hat. Hat für den Spielplatz an seiner Straße das hölzerne Fischerboot gebaut. Im Advent mit einem Stand auf dem Markt am Bahnhof.
@@ -667,7 +669,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Zehn Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, zwölf in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil): 55, darunter 11 Inhaber aus Kapitel 9; 28 Frauen und 27 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Zehn Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil): 56, darunter 11 Inhaber aus Kapitel 9; 28 Frauen und 28 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 

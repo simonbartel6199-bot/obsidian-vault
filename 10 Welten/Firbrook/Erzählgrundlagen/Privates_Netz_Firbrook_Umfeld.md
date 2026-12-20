@@ -114,6 +114,9 @@
 | **Bekanntschaften** | |
 | Maëlle → Jan G. Sund | führt den Lauftreff des Laufclubs Wiek donnerstags an |
 | Maëlle → Candlewick HC | geht allein zu den Spielen in der Arena, für sich |
+| **Am Weg** *(Entwurf)* | |
+| Maëlle ↔ Roman Tisch (57) | Maler im Netzschuppen der Altwiek; steht morgens um neun an der Staffelei, wenn sie vorbeigeht; sie hat sich schon dreimal am Bootssteg wiedergefunden, jedes Mal mit einem anderen Mann |
+| Maëlle ↔ Flann Mendel (67) | Nachbar in der Bunten Reihe; prüft jeden Morgen über den Zaun, ob die Rosen der Besitzerin noch leben, und meldet es ihr |
 
 ## 6 · Tristan Gallant
 
