@@ -175,11 +175,10 @@
 
 ### Sprechen im Einsatz
 
-- Kommandosprache kommt fast nicht vor. Gesprochen wird wie unter Leuten, die das zusammen schon oft gemacht haben: kurz, normal, oft gar nicht.
-- Bei bekannter Lage ist im Fahrzeug schon verteilt, wer was macht, formlos und mit Namen: „Simon, Iker, Schnellangriff auf den Mülleimer. Ilan, Wärmebild.“ An der Einsatzstelle wird dann gearbeitet, nicht befohlen.
-- Kein vollständiger Befehl nach Schema (Einheit – Auftrag – Mittel – Ziel – Weg – „Vor!“) und kein Wiederholen ab „Einheit“ als Normalfall. Ein Befehl fällt vor Ort nur, wenn sich die Lage erst dort zeigt oder ändert, und auch dann in Alltagssprache.
-- Feste Rufe nur, wo sie wirklich fallen und etwas auslösen: „Wasser marsch“ zum Maschinisten, „Gefahr – alle sofort zurück!“. Meldungen knapp: „Feuer aus.“ „Alles kalt.“
-- Erzählt wird das Tun, nicht der Ablauf: Wer weiß, was zu tun ist, tut es (3).
+- Geredet wird viel: gerätselt, was los ist und wie es passiert ist, Witze, Bemerkungen, alles, was dazugehört. Nur der Kommandoton fehlt fast ganz.
+- Bei bekannter Lage wird schon im Fahrzeug gesagt, wer was macht.
+- Der Befehlsinhalt wird immer vollständig gesagt (Einheit – Auftrag – Mittel – Ziel – Weg; Fachleitfaden Kapitel 5), aber in Alltagssprache, nicht als Kommandoruf: „Simon, Iker, ihr nehmt den Schnellangriff, ein Rohr auf den Mülleimer, direkt über den Platz.“ Kein steifes Wiederholen ab „Einheit“ als Normalfall.
+- Rufe, die etwas auslösen, fallen genau im Wortlaut: „Erstes C-Rohr Wasser marsch!“, „Erstes C-Rohr Wasser halt!“, „Gefahr – alle sofort zurück!“, „Zum Abmarsch fertig!“ (Fachleitfaden Kapitel 6).
 
 ### Funkverkehr
 
@@ -299,7 +298,7 @@
 ### Einsätze
 
 - [ ] Rahmen und Detailgrad aus der Vorgabe, Sicht der beteiligten Figur? (13)
-- [ ] Kaum Kommandosprache, Aufgaben bei bekannter Lage schon im Fahrzeug verteilt, vor Ort Tun statt Befehle? (13)
+- [ ] Kaum Kommandoton, aber Befehlsinhalt vollständig in Alltagssprache; Rufe, die etwas auslösen, im Wortlaut; bei bekannter Lage Aufgaben schon im Fahrzeug? (13)
 - [ ] Funk voll ausgeschrieben, Ton nach Beziehung, die drei festen Punkte da? (13)
 
 ### Danach
