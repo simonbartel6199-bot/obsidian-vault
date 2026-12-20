@@ -1,0 +1,313 @@
+#!/usr/bin/env python3
+"""Szenenpaket: alles, was eine Szene braucht, in einem Block – statt die Erzählgrundlagen ganz zu lesen.
+
+Aufruf im Ordner Werkzeuge:
+  python3 szene.py --zeit "2026-12-21 07:30" --ort "Zunftgasse 14" --figuren "Esme, Simon" [--aus datei.md]
+
+--figuren: Vor- oder volle Namen (die sieben und jede Person aus personen_ids.json). --ort: Adresse, Gebäude, Platz
+oder Viertel, so wie er in den Bänden heißt. Ausgabe nach stdout oder --aus.
+
+Inhalt: Zeit und Licht am Ort · Wetter (heute, Vortag, Vorhersage) · Termine des Tages, laut Kalender jetzt, nächstes
+persönliches und allgemeines Ereignis · Sport des Tages · je Figur Stimme (Stimmenbuch), Alltag (Vollprofil XIV),
+Kleiderschrank kurz, Wohnort und Wege · Beziehungen zwischen den Anwesenden und ihr Umfeld · der Ort in Bänden und
+Netzen · was die Figuren schon erlebt und geschrieben haben (Chroniken, Nachrichtenprotokoll) · Fundstellen zum
+gezielten Nachlesen. Liest nur."""
+import os, re, sys, json, glob, datetime as dt
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sport_gemeinsam as SG, wetter, sonne, termine, ligen
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+WELT = os.path.join(HIER, "..")
+B = os.path.join(WELT, "Bände"); E = os.path.join(WELT, "Erzählgrundlagen"); G = os.path.join(WELT, "Garderobe")
+WT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+SIEBEN = {"Simon": "Simon Bartel", "Esme": "Esme Bartel", "Justine": "Justine Charbonneau", "Maëlle": "Maëlle Thibodeau",
+          "Tristan": "Tristan Gallant", "Rhiannon": "Rhiannon MacPherson", "Cilian": "Cilian MacPherson"}
+_T = {}
+
+
+def lies(pfad):
+    if pfad not in _T: _T[pfad] = open(pfad, encoding="utf-8").read() if os.path.exists(pfad) else ""
+    return _T[pfad]
+
+
+def abschnitt(text, kopf_rx):
+    """Text eines Abschnitts ab der Überschrift (Regex), bis zur nächsten Überschrift gleicher oder höherer Ebene."""
+    m = re.search(r"^(#{1,6}) " + kopf_rx + r".*$", text, re.M)
+    if not m: return ""
+    ebene = len(m[1]); rest = text[m.end():]
+    n = re.search(r"^#{1," + str(ebene) + r"} ", rest, re.M)
+    return (m[0] + rest[:n.start()] if n else m[0] + rest).strip()
+
+
+def absaetze(text):
+    return [a.strip() for a in re.split(r"\n\s*\n", text) if a.strip()]
+
+
+def ascii_name(n):
+    return n.replace("ë", "e").replace("é", "e").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace(" ", "_")
+
+
+# ---------------- Figuren ----------------
+def figuren_lesen(angabe):
+    reg = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))["personen"]
+    out = []
+    for teil in [t.strip() for t in angabe.split(",") if t.strip()]:
+        voll = SIEBEN.get(teil, teil)
+        treffer = [p for p in reg if p["name"] == voll] or [p for p in reg if p["name"].split()[0] == teil]
+        if not treffer: out.append(dict(name=voll, id="?", sieben=voll in SIEBEN.values())); continue
+        p = treffer[0]
+        out.append(dict(name=p["name"], id=p["id"], sieben=p["name"] in SIEBEN.values(), mehrdeutig=len(treffer) > 1,
+                        rolle=p.get("rolle", ""), notiz=p.get("notiz", "")))
+    return out
+
+
+def vorname(f): return f["name"].split()[0]
+
+
+# ---------------- Bausteine ----------------
+def zeit_licht(t, ort, figs):
+    d = t.date(); tg = sonne.tagesgang(d)
+    hm = t.hour * 60 + t.minute; mi = tg["_min"]
+    if hm < mi["daemmerung_von"] or hm > mi["daemmerung_bis"]: licht = "dunkel (vor der Dämmerung oder nach ihrem Ende)"
+    elif hm < mi["aufgang_von"]: licht = "Morgendämmerung, die Sonne ist noch nicht aufgegangen"
+    elif hm > mi["aufgang_bis"]: licht = "Abenddämmerung, die Sonne ist untergegangen"
+    else: licht = "Tag"
+    # Sonne über den Graten am nächsten bekannten Ort
+    orte = list(sonne.ORTE)
+    wahl = next((o for o in orte if o.split()[0].lower() in ort.lower()), None)
+    if not wahl:
+        for f in figs:
+            if f["sieben"]:
+                w = wohnort(f["name"])
+                wahl = next((o for o in orte if w and o.split()[0].lower() in w.lower()), None)
+                if wahl and any(x in ort.lower() for x in ("zuhause", "zu hause", "wohnung", "haus", "hof")): break
+                wahl = None
+    wahl = wahl or "Hauptplatz"
+    a, b = sonne.zeiten(wahl, d)
+    ueber = a and (int(a.split(":")[0]) * 60 + int(a.split(":")[1]) <= hm <= int(b.split(":")[0]) * 60 + int(b.split(":")[1]))
+    return [f"- **{WT[d.weekday()]}, {d.day}. {MON[d.month - 1]} {d.year} · {t.strftime('%H:%M')} Uhr** ({'Sommerzeit' if sonne.sommerzeit(d) else 'Winterzeit'})",
+            f"- Dämmerung {tg['daemmerung']} · Aufgang {tg['aufgang']} · Untergang {tg['untergang']} · Dämmerung bis {tg['daemmerung_ende']} (astronomisch)",
+            f"- Sonne über den Graten ({wahl}): " + (f"{a}–{b}" if a else "heute keine") + f" · jetzt: **{licht}**" +
+            ("" if licht != "Tag" else (", Sonne über den Graten" if ueber else ", Sonne hinter den Graten (Schatten im Tal)"))]
+
+
+def wetter_teil(t):
+    tage = wetter.rechnen(t.date() + dt.timedelta(days=2))
+    idx = {x["tag"]: x for x in tage}; d = t.date()
+    out = []
+    for k, label in ((-1, "gestern"), (0, "heute"), (1, "morgen"), (2, "übermorgen")):
+        x = idx.get(d + dt.timedelta(days=k))
+        if x:
+            zeile = wetter.zeile(x).strip("|").split("|")
+            out.append(f"- {label}: {zeile[1].strip()} · {zeile[2].strip()} · Neuschnee {zeile[4].strip()} · Schneehöhe Stadt/Vorland {zeile[5].strip()} · {zeile[6].strip()}" + (f" · {zeile[7].strip()}" if zeile[7].strip() else ""))
+    return out
+
+
+def zeit_von(regel):
+    """(Beginn, Ende) in Minuten aus einer Terminregel, sonst None."""
+    r = regel.replace("–", " bis ")
+    m = re.search(r"(\d{1,2})(?::(\d{2}))?\s*bis\s*(\d{1,2})(?::(\d{2}))?\s*Uhr", r)
+    if m: return int(m[1]) * 60 + int(m[2] or 0), int(m[3]) * 60 + int(m[4] or 0)
+    m = re.search(r"ab (\d{1,2})(?::(\d{2}))?\s*Uhr", r)
+    if m: a = int(m[1]) * 60 + int(m[2] or 0); return a, a + 180
+    m = re.search(r"(\d{1,2})(?::(\d{2}))\s*Uhr|(\d{1,2}) Uhr", r)
+    if m:
+        a = (int(m[1]) * 60 + int(m[2])) if m[1] else int(m[3]) * 60; return a, a + 60
+    return None
+
+
+def termine_teil(t, figs):
+    d = t.date(); hm = t.hour * 60 + t.minute
+    ts = termine.am_tag(d)
+    namen = {f["name"] for f in figs}
+    oeff = [x for x in ts if x["quelle"] == "Stadt" and x["abschnitt"] != "Laufende Termine"]
+    pers = [x for x in ts if x["quelle"] != "Stadt" and x["abschnitt"] in namen]
+    out = ["**Öffentlich heute:** " + (" · ".join(f"{x['was']} ({x['regel']})" for x in oeff) or "nichts Besonderes")]
+    jetzt = []
+    for x in pers:
+        z = zeit_von(x["regel"])
+        if z and z[0] <= hm < z[1]: jetzt.append(x)
+    out.append("**Laut Kalender gerade (prüfen, ob die Szene dazu passt):** " +
+               (" · ".join(f"{x['abschnitt'].split()[0]}: {x['was']} ({x['regel']})" for x in jetzt) or "nichts"))
+    out.append("**Persönlich heute:** " + (" · ".join(f"{x['abschnitt'].split()[0]}: {x['was']} ({x['regel']})" for x in pers) or "nichts"))
+    # nächstes persönliches und allgemeines Ereignis (für die Kapitelüberschrift)
+    naechst_p = {}; naechst_a = None
+    for k in range(0, 15):
+        tag = d + dt.timedelta(days=k)
+        for x in termine.am_tag(tag):
+            z = zeit_von(x["regel"])
+            if k == 0 and (not z or z[0] <= hm): continue
+            if x["quelle"] != "Stadt" and x["abschnitt"] in namen and x["abschnitt"] not in naechst_p:
+                if not re.match(r"(Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)\b", x["regel"]) or k > 0:
+                    naechst_p[x["abschnitt"]] = (tag, x)
+            if x["quelle"] == "Stadt" and x["abschnitt"] != "Laufende Termine" and not naechst_a and \
+                    not x["regel"].lower().startswith(("im advent", "advent", "den ganzen", "zum advent", "im winter", "täglich")):
+                naechst_a = (tag, x)
+    for n, (tag, x) in naechst_p.items():
+        out.append(f"**Nächstes persönlich, {n.split()[0]}:** {WT[tag.weekday()][:2]} {tag.strftime('%d.%m.')} – {x['was']} ({x['regel']})")
+    if naechst_a: out.append(f"**Nächstes allgemein:** {WT[naechst_a[0].weekday()][:2]} {naechst_a[0].strftime('%d.%m.')} – {naechst_a[1]['was']} ({naechst_a[1]['regel']})")
+    return out
+
+
+def sport_teil(t):
+    try:
+        import sport
+        saison = sport.saison_fuer(t.date())
+        ab = dt.datetime.combine(t.date(), dt.time(0, 0)); heute = t.strftime("%d.%m.%Y")
+        res = [z for z in ligen.blatt(saison, ab, 1)[0] if heute in z.split("\n")[0]] if saison else []
+        try:
+            import motorsport
+            res += [z for z in motorsport.blatt(ab, 1)[0] if heute in z.split("\n")[0] or t.strftime("%d.%m.") in z.split("\n")[0]]
+        except Exception as e:
+            res.append(f"*(Motorsport nicht gerechnet: {e})*")
+        return res
+    except Exception as e:
+        return [f"*(Sport nicht gerechnet: {e})*"]
+
+
+def wohnort(name):
+    for l in lies(os.path.join(E, "Projektblatt_Storytelling_Firbrook.md")).split("\n"):
+        if l.startswith(f"| {name} |"): return l.split("|")[2].strip() + ", " + l.split("|")[3].strip()
+    return ""
+
+
+def figur_teil(f, t, wetter_heute):
+    out = [f"### {f['name']} [{f['id']}]"]
+    if f.get("mehrdeutig"): out.append("*Name mehrdeutig – ID prüfen.*")
+    if not f["sieben"]:
+        sb = abschnitt(lies(os.path.join(E, "Stimmenbuch_Firbrook.md")), re.escape(f["name"]))
+        if sb: out.append(sb.split("\n", 1)[1].strip())
+        for datei in glob.glob(os.path.join(B, "Buch_der_Menschen_*.md")):
+            for l in lies(datei).split("\n"):
+                if l.startswith(f"**{f['name']} ("): out.append(f"- {l[:400]} ([[{os.path.basename(datei)[:-3]}]])")
+        if f.get("notiz"): out.append(f"- Notiz: [[{f['notiz']}]]")
+        return out
+    sb = abschnitt(lies(os.path.join(E, "Stimmenbuch_Firbrook.md")), re.escape(f["name"]))
+    if sb: out.append(sb.split("\n", 1)[1].strip())
+    vp_datei = os.path.join(B, f"Vollprofil_{ascii_name(f['name'])}.md")
+    vp = lies(vp_datei)
+    alltag = abschnitt(vp, r"XIV · ")
+    if alltag: out += ["", "**Alltag (Vollprofil XIV):**", alltag.split("\n", 1)[1].strip()]
+    kap = re.findall(r"^### ([IVX]+ · .+)$", vp, re.M)
+    if kap: out.append(f"*Vollprofil zum Nachlesen: [[{os.path.basename(vp_datei)[:-3]}]] – " + " · ".join(kap) + "*")
+    w = wohnort(f["name"])
+    if w: out.append(f"**Wohnort:** {w}")
+    wege = [l for l in lies(os.path.join(E, "Projektblatt_Storytelling_Firbrook.md")).split("\n") if l.startswith(f"| {vorname(f)} |") or l.startswith(f"| {vorname(f)},") or (l.startswith("| Rhiannon, Cilian") and vorname(f) in ("Rhiannon", "Cilian"))]
+    if wege: out.append("**Wege:** " + " · ".join(" ".join(c.strip() for c in SG_zellen(l)[1:5] if c.strip()) for l in wege))
+    ks = lies(os.path.join(G, f"Kleiderschrank {f['name']}.md"))
+    if ks:
+        stil = abschnitt(ks, r"2 · Stilbeschreibung")
+        stil = absaetze(stil.split("\n", 1)[1])[0][:500] if stil else ""
+        teile = []
+        for kopf in re.findall(r"^### ([IVX]+ · .+)$", ks, re.M):
+            stuecke = re.findall(r"^\*\*\d+ · [IVX]+ · \w+ · (.+?)\*\*", abschnitt(ks, re.escape(kopf)), re.M)
+            if stuecke: teile.append(f"{kopf.split(' · ', 1)[1]}: " + ", ".join(s.title() for s in stuecke))
+        out += ["", f"**Kleidung** (Wetter heute: {wetter_heute}) – Stil: {stil}", *[f"- {x}" for x in teile],
+                f"*Ganz: [[Kleiderschrank {f['name']}]] (Schuhe, Accessoires, Frisuren)*"]
+    return out
+
+
+def SG_zellen(l):
+    return [c.replace("\\|", "|") for c in re.split(r"(?<!\\)\|", l.strip().strip("|"))]
+
+
+def beziehungen_teil(figs):
+    sieben = [vorname(f) for f in figs if f["sieben"]]
+    alle = [vorname(f) for f in figs]
+    pn = lies(os.path.join(E, "Privates_Netz_Firbrook.md")); out = []
+    if len(sieben) >= 2:
+        da = set(sieben)
+        paar = lambda z: [(x, y) for x, y in re.findall(r"(\w+) [↔→] (\w+)", z)]
+        passt = lambda z: any(x in da and y in da for x, y in paar(z))
+        for blk in re.split(r"\n(?=#### )", abschnitt(pn, r"Tragend")):
+            if blk.startswith("#### ") and passt(blk.split("\n", 1)[0]): out.append(blk.strip())
+        for blk in (abschnitt(pn, r"Vorhanden"), abschnitt(pn, r"Lose")):
+            for a in absaetze(blk):
+                for z in a.split("\n"):
+                    if (z.startswith("**") or z.startswith("- ")) and passt(z.split("—")[0].split(".")[0]): out.append(z)
+        for blk in re.split(r"\n(?=### )", abschnitt(pn, r"5 · Konstellationen")):
+            kopf = blk.split("\n", 1)[0]
+            if kopf.startswith("### ") and sum(1 for n in da if n in kopf.split(":")[-1]) >= 2: out.append(blk.strip())
+    # Spitznamen und Späße der Anwesenden
+    sp = abschnitt(pn, r"6 · Spitznamen")
+    rows = [z for z in sp.split("\n") if z.startswith("| ") and any(z.startswith(f"| {f['name']}") for f in figs)]
+    if rows: out.append("**Spitznamen:**\n\n| Person | Wie | Von wem | Wer nicht |\n|---|---|---|---|\n" + "\n".join(rows))
+    spaesse = abschnitt(pn, r"8 · Laufende Späße")
+    for blk in re.split(r"\n(?=### )", spaesse):
+        kopf = blk.split("\n", 1)[0]
+        genannt = [n for n in SIEBEN if n in kopf]
+        if (genannt and all(n in alle for n in genannt)) or ("Familie Bartel" in kopf and ("Simon" in alle or "Esme" in alle)):
+            out.append(blk.strip())
+    wo = abschnitt(pn, r"9 · Wo und wie")
+    for z in wo.split("\n"):
+        if z.startswith("- ") and any(n in z for n in sieben) and z not in out: out.append(z)
+    return out
+
+
+def umfeld_teil(figs, ort):
+    um = lies(os.path.join(E, "Privates_Netz_Firbrook_Umfeld.md")); out = []
+    for f in figs:
+        if not f["sieben"]: continue
+        blk = abschnitt(um, r"\d+ · " + re.escape(f["name"]))
+        if blk: out.append(blk)
+    return out
+
+
+def ort_teil(ort):
+    worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß'-]{3,}", ort)] or [ort]
+    out = []; fund = []
+    for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
+        name = os.path.basename(datei)[:-3]
+        if name.startswith(("Vollprofil_", "Kurzprofile_", "Ausnahmenregister", "Buch_der_Menschen")): continue
+        teile = re.split(r"^(#{2,4} .+)$", lies(datei), flags=re.M)
+        for i in range(1, len(teile) - 1, 2):
+            h = teile[i].lstrip("#").strip()
+            if ort in h or ort in teile[i + 1] or all(w in h for w in worte): fund.append(f"[[{name}#{h}]]")
+    if fund: out.append("**Der Ort in den Bänden:** " + " · ".join(fund[:14]) + (f" · (+{len(fund) - 14})" if len(fund) > 14 else ""))
+    leute = []
+    for datei in sorted(glob.glob(os.path.join(B, "Oertliches_Netz_*.md")) + [os.path.join(B, "Buch_der_Menschen_Firbrook.md"), os.path.join(B, "Buch_der_Menschen_Doerfer.md")]):
+        for z in lies(datei).split("\n"):
+            if any(w in z for w in worte) and (z.startswith("|") or z.startswith("**")) and not z.startswith("| Verbindung"):
+                leute.append(f"- {z[:260]} ({os.path.basename(datei)[:-3]})")
+    if leute: out += ["**Leute und Verbindungen am Ort:**", *leute[:15], *(["- … weitere: Örtliches Netz lesen"] if len(leute) > 15 else [])]
+    return out
+
+
+def wissen_teil(figs):
+    out = []; alle = [vorname(f) for f in figs] + [f["name"] for f in figs]
+    for datei, titel in (("Chronik_Firbrook.md", "Chronik"), ("Nachrichtenprotokoll_Firbrook.md", "Nachrichten"),
+                         ("Einsatzchronik_Firbrook.md", "Einsätze")):
+        zeilen = [z for z in lies(os.path.join(E, datei)).split("\n") if z.startswith("| ") and not z.startswith("| Datum") and any(n in z for n in alle)]
+        if zeilen: out += [f"**{titel}** (letzte {min(12, len(zeilen))}):", *zeilen[-12:]]
+    for datei in ("Sportchronik_Firbrook.md", "Motorsportchronik_Firbrook.md", "Wetterchronik_Firbrook.md"):
+        fs = SG.festlegungen(datei)
+        if fs: out.append(f"**Festlegungen {datei.split('_')[0]}:** " + " · ".join(f"{f['datum']:%d.%m.} {f['spiel']}: {f['was']}" for f in fs[-8:]))
+    return out or ["*Noch nichts erzählt.*"]
+
+
+def paket(zeit, ort, figuren):
+    t = SG.zeitpunkt_lesen(zeit); figs = figuren_lesen(figuren)
+    wh = wetter_teil(t); heute = next((w for w in wh if w.startswith("- heute")), "")
+    teil = [f"# Szenenpaket · {ort} · {t.strftime('%d.%m.%Y %H:%M')}", "",
+            "*Erzeugt von `Werkzeuge/szene.py`. Ersetzt das vollständige Lesen der Erzählgrundlagen; die Fundstellen ganz lesen, wenn die Szene sie berührt.*", "",
+            "## Zeit und Licht", *zeit_licht(t, ort, figs), "", "## Wetter", *wh, "",
+            "## Termine", *[f"- {x}" for x in termine_teil(t, figs)], ""]
+    sp = sport_teil(t)
+    if sp: teil += ["## Sport heute (Vorschlag, bis erzählt)", *sp, ""]
+    teil += ["## Figuren"]
+    for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", "")) + [""]
+    bz = beziehungen_teil(figs)
+    if bz: teil += ["## Zwischen den Anwesenden", *[x + "\n" for x in bz]]
+    um = umfeld_teil(figs, ort)
+    if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
+    teil += ["## Der Ort", *ort_teil(ort), "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
+    return "\n".join(teil)
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]; opt = {a[i]: a[i + 1] for i in range(0, len(a) - 1, 2) if a[i].startswith("--")}
+    if "--zeit" not in opt or "--figuren" not in opt: print(__doc__); sys.exit()
+    txt = paket(opt["--zeit"], opt.get("--ort", "Hauptplatz"), opt["--figuren"])
+    if "--aus" in opt: open(opt["--aus"], "w", encoding="utf-8").write(txt); print("geschrieben:", opt["--aus"], len(txt), "Zeichen")
+    else: print(txt)

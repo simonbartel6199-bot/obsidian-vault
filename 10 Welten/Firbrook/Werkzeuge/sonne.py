@@ -71,6 +71,22 @@ def zeiten(ort, tag):
     return f(erst), f(letzt)
 
 
+def tagesgang(tag):
+    """Astronomisch: Beginn der Dämmerung, Aufgang, Untergang, Ende der Dämmerung (bürgerlich), MEZ/MESZ."""
+    g = 2 * math.pi / 365 * (tag.timetuple().tm_yday - 1)
+    dek = 0.006918 - 0.399912 * math.cos(g) + 0.070257 * math.sin(g) - 0.006758 * math.cos(2 * g) + 0.000907 * math.sin(2 * g) - 0.002697 * math.cos(3 * g) + 0.00148 * math.sin(3 * g)
+    zgl = 229.18 * (0.000075 + 0.001868 * math.cos(g) - 0.032077 * math.sin(g) - 0.014615 * math.cos(2 * g) - 0.040849 * math.sin(2 * g))
+    phi = math.radians(BREITE); out = {}
+    for name, h in (("daemmerung", -6.0), ("aufgang", -0.833)):
+        x = (math.sin(math.radians(h)) - math.sin(phi) * math.sin(dek)) / (math.cos(phi) * math.cos(dek))
+        ha = math.degrees(math.acos(max(-1, min(1, x)))) * 4
+        mittag = 720 - zgl + (15 - LAENGE) * 4 + (60 if sommerzeit(tag) else 0)
+        out[name + "_von"] = mittag - ha; out[name + "_bis"] = mittag + ha
+    f = lambda t: f"{int(round(t)) // 60}:{int(round(t)) % 60:02d}"
+    return dict(daemmerung=f(out["daemmerung_von"]), aufgang=f(out["aufgang_von"]), untergang=f(out["aufgang_bis"]),
+                daemmerung_ende=f(out["daemmerung_bis"]), _min=out)
+
+
 def zeile(tag):
     teile = []
     for ort in ORTE:

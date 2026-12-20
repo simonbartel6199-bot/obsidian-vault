@@ -182,9 +182,11 @@
 
 ## 7 · Was vor jeder Szene gelesen wird
 
-**Der Ordner Erzählgrundlagen, ganz** ([[Regeln_Storytelling_Firbrook#14 · Vor jeder Szene|Regeln Storytelling, Kapitel 14]]): Regeln Storytelling, Dialogregeln, Projektblatt Dialog, dieses Projektblatt, Privates Netz mit Umfeld und den Örtlichen Netzen, Terminkalender, Persönliche Terminkalender, die vier Chroniken und das Nachrichtenprotokoll. Dazu das [[Zahlenregister]].
+**Einmal je Sitzung der Regelkern:** [[Regeln_Storytelling_Firbrook|Regeln Storytelling]] und [[Dialogregeln_Firbrook|Dialogregeln]] ([[Regeln_Storytelling_Firbrook#14 · Vor jeder Szene|Regeln Storytelling, Kapitel 14]]).
 
-**Dann die Bände, die die Szene berührt**, und immer die [[Vollprofile|Vollprofile]] der Figuren, die vorkommen, und ihre Kleiderschränke (Ordner `Garderobe`).
+**Je Szene das Szenenpaket** aus `Werkzeuge/szene.py`. Es zieht aus dem Ordner Erzählgrundlagen, was für Zeit, Ort und Figuren zählt: Wetterchronik, Terminkalender, Persönliche Terminkalender, Stimmenbuch, Privates Netz mit Umfeld, dieses Projektblatt (Wohnorte, Wege), Chronik, Nachrichtenprotokoll, Einsatzchronik, Sport und Motorsport; dazu aus den Bänden Kapitel XIV der [[Vollprofile|Vollprofile]], das Buch der Menschen und die Abschnitte und Örtlichen Netze am Ort, aus dem Ordner `Garderobe` die Kleiderschränke.
+
+**Dann die Fundstellen, die die Szene berührt**, ganz; Vollprofile und Kleiderschränke nur in den Teilen, die Szene oder Tag berühren. [[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]], [[Zahlenregister]] und die übrigen Bände werden nachgeschlagen, wenn sie gebraucht werden.
 
 ---
 

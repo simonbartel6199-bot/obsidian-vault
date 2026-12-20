@@ -10,6 +10,11 @@ einzelnen Figur (**Vollprofil**, Kasten am Ende von Kapitel XV).
 **Die Werte eines Projekts** — Sprachvarianten, Referenzsatz-Varianten, Anredetabelle,
 Fachdomänen, öffentliche Medien — stehen im **Projektblatt Dialog** der jeweiligen Welt.
 
+**Die Dialogregeln einer Welt formuliert Claude für sich selbst:** Sie sind Arbeitsregeln
+für Claude und stehen in der Form, die Claude am schnellsten und sichersten verarbeitet —
+dicht, als Regelliste, in jedem Satzbau und jeder Struktur. Inhalt und Kapitelüberschriften
+bleiben, weil andere Dokumente auf sie verweisen.
+
 ---
 
 ## Grundsatz · Die Welt ist besser als die Realität

@@ -11,6 +11,11 @@ Figur klingt, steht im **Leitfaden Dialogregeln**; was zwischen Figuren besteht,
 **Die Werte eines Projekts** — Startpunkt, Hauptfiguren, Wohnorte, Wege, Sonnenzeiten,
 Kalenderquellen, Startpaket — stehen im **Projektblatt Storytelling** der jeweiligen Welt.
 
+**Die Regeln Storytelling und die Dialogregeln einer Welt formuliert Claude für sich selbst:**
+Sie sind Arbeitsregeln für Claude und stehen in der Form, die Claude am schnellsten und
+sichersten verarbeitet — dicht, als Regelliste, in jedem Satzbau und jeder Struktur. Inhalt
+und Kapitelüberschriften bleiben, weil andere Dokumente auf sie verweisen.
+
 ---
 
 ## Grundsatz · Die Welt ist besser als die Realität
@@ -374,6 +379,12 @@ der Abschnitt, nicht nur der gefundene Absatz.
 **Sprengt das den Rahmen**, werden die **für diesen Moment relevanten** Stellen vollständig
 gelesen: der Raum, in dem gespielt wird, die Figuren, die vorkommen, die Termine des
 Tages.
+
+**Werkzeuge dürfen das Lesen bündeln.** Ein Szenenpaket stellt aus den Erzählgrundlagen
+zusammen, was für Zeit, Ort und Figuren zählt; es ersetzt das vollständige Lesen dieser
+Dokumente. Die Regeln selbst werden einmal je Sitzung gelesen. Vollprofile und
+Kleiderschränke müssen nicht ganz gelesen werden: Es reicht, wo möglich, die Teile, die für
+die Szene oder den Tag relevant sind.
 
 ---
 
