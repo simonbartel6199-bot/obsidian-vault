@@ -3,7 +3,7 @@ typ: veranstaltung
 dokumentart: abgeleitet
 welt: "[[Firbrook]]"
 aliases: []
-quelle: ["Tagesblatt_Firbrook", "Terminkalender", "Themenband_Nahverkehr"]
+quelle: ["Terminkalender", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, veranstaltung, entwurf]
 ---
 # Weihnachtsbahn
@@ -23,8 +23,6 @@ An den Adventssonntagen — Weihnachtsbahn, ein ET12 mit Glühwein und Musik ein
 ## Fundstellen
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
-- [[Tagesblatt_Firbrook]]
-  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Nahverkehr]]

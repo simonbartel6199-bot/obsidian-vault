@@ -77,7 +77,6 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
   - [[Stimmenbuch_Firbrook#Cilian MacPherson]]
 - [[Tagesblatt_Firbrook]]
   - [[Tagesblatt_Firbrook#Wetter]]
-  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Oktober]]
 - [[Themenband_Infrastruktur]]
