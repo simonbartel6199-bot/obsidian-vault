@@ -11,7 +11,7 @@ Schreibt: ../Erzählgrundlagen/Wetterchronik_Firbrook.md (wetter.py), ../Erzähl
 (motorsport.py, sobald das erste Rennwochenende erreicht ist) und ../Erzählgrundlagen/Tagesblatt_Firbrook.md."""
 import os, sys, json, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import sport_gemeinsam as SG, ligen, motorsport, wetter, sonne
+import sport_gemeinsam as SG, ligen, motorsport, wetter, sonne, termine
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 TAGE = 7
@@ -41,7 +41,7 @@ def main():
              "*Wie es war: [[Wetterchronik_Firbrook|Wetterchronik]], [[Sportchronik_Firbrook|Sportchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]] · "
              "Spiele aller Vereine: [[Spielplaene|Spielpläne]], [[Rennkalender]] · wie festgelegt wird: "
              "[[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]]*\n",
-             f"**Zweck:** das Wetter, die Spiele der Vereine aus dem Tal und die Rennen am Ring in den {TAGE} Tagen nach der Zeit der "
+             f"**Zweck:** das Wetter, die Termine, die Spiele der Vereine aus dem Tal und die Rennen am Ring in den {TAGE} Tagen nach der Zeit der "
              "Geschichte, mit einem **vorgeschlagenen** Verlauf. Der Vorschlag gilt, bis die Geschichte etwas anderes erzählt; was erzählt ist, "
              "steht als Festlegung in der Wetter-, Sport- oder Motorsportchronik und wird beim nächsten Rechnen eingehalten. Die Figuren wissen "
              "nur, was bis zur Uhrzeit ihrer Szene gespielt ist; das Wetter der kommenden Tage kennen sie als Vorhersage.\n",
@@ -53,6 +53,10 @@ def main():
     for k in range(TAGE + 1):
         t = bis.date() + dt.timedelta(days=k)
         blatt.append(f"- {ligen.datum(t.isoformat())}: {sonne.zeile(t)}")
+    blatt += ["", "---\n", "## Termine\n",
+              "*Aus dem [[Terminkalender]] ohne die laufenden Termine (Kapitel 1) und aus den [[Persoenliche_Terminkalender|Persönlichen Terminkalendern]]. "
+              "Was nur mit Bedingung stattfindet (Heimspiel, Wetter, Ferien), steht nicht hier; dafür die Kalender selbst.*", ""]
+    blatt += termine.blatt(bis, TAGE)
     blatt += ["", "---\n", "## Ligen und Pokale\n"]
     if saison:
         P = f"../Bände/Ligaspielplaene_{saison.replace('/', '_')}.md"
