@@ -18,5 +18,5 @@
 |---|---|---|---|---|---|
 
 | Datum | Uhrzeit | Was geschehen ist | Wer beteiligt war | Berührte Dokumente | Kapitel |
-| Mo 21.12.2026 | 0:31 | Simons Meldeempfänger meldet B 1 Mülltonne am Eannaplatz; er verlässt das Haus am Mönchsufer 54 durch die Hintertür, fährt um 0:36 mit dem Volvo vom Kiesplatz los. *(Entwurf)* | Simon Bartel | Hausbuch Mönchsufer 54 | Advent im Tal, Kapitel 1 |
 |---|---|---|---|---|---|
+| Mo 21.12.2026 | 0:31 | Simons Meldeempfänger meldet B 1 Mülltonne am Eannaplatz; er verlässt das Haus am Mönchsufer 54 durch die Hintertür, fährt um 0:36 mit dem Volvo vom Kiesplatz los. *(Entwurf)* | Simon Bartel | Hausbuch Mönchsufer 54 | Advent im Tal, Kapitel 1 |
