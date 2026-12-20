@@ -84,6 +84,7 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Oeffentliches_Netz#3.3 · Candlewick]]
   - [[Oeffentliches_Netz#6.1 · Wie groß darf der Advent werden?]]
   - [[Oeffentliches_Netz#6.4 · Was nach der Kohle kommt]]
+  - [[Oeffentliches_Netz#7.2 · Was die Firbrooker über die von draußen sagen]]
 - [[Organisationsband_Bergwacht]]
   - [[Organisationsband_Bergwacht#Wie man sie findet]]
 - [[Organisationsband_Feuerwehr]]

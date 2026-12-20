@@ -28,6 +28,8 @@ Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
+- [[Oeffentliches_Netz]]
+  - [[Oeffentliches_Netz#7.3 · Was man über die Gäste sagt]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn#2.4 · Kurviertel]]
