@@ -62,12 +62,13 @@ Die Museen der Stadt sind klein und liegen nah beieinander: der Rote Turm in der
 | **Festsaal der Burg** (3.17) | rund **120** | Laienbühne, Hochzeiten, Kammermusik auf der Empore |
 | **Kathedrale** (Bauwerksbuch Kathedrale) | rund **1.800** Sitzplätze | Orgelkonzerte, Oratorien zu Weihnachten und Ostern |
 | **Aula der MacCorquodale-Schulen** (ST-27) | rund **350** | Schultheater, Abschlussfeiern, Konzerte der Musikschule |
+| **Lager 9** am Idriskai (Buch der kleinen Vereine) | rund **900** stehend | Konzerte und Clubnächte, vor allem Metal und Punk |
 
 | Feld | Angabe |
 |---|---|
 | **Gastspiele** | rund **12** Theatergastspiele im Jahr im Kurhaus, von reisenden Bühnen; Karten über die Tourist-Information |
 | **Träger** | Arena bei der Arena GmbH, die der Stadt, den beiden Vereinen und der Sparkasse Firglen gehört; Kurhaus bei der Kurdirektion; Hotels und Burg bei ihren Eigentümern; die Stadt mietet für ihre Veranstaltungen |
-| **Besucher** | rund **150.000** im Jahr in den Sälen und Bühnen ohne Arena; in der Arena rund **200.000** bei Konzerten und Shows |
+| **Besucher** | rund **190.000** im Jahr in den Sälen und Bühnen ohne Arena; in der Arena rund **200.000** bei Konzerten und Shows |
 
 Ein Theater mit eigenem Haus hat die Stadt nie gebaut, weil sie das Kurhaus hatte. Seit 1902 spielen dort die reisenden Bühnen, und im großen Saal unter der Kuppel sitzen die Kurgäste neben den Leuten aus der Stadt. Wer Großes will, geht in die Arena. Und wer Theater aus dem Tal sehen will, steigt im Frühjahr und im Herbst zur Burg hinauf, wenn die Laienbühne spielt.
 
@@ -101,8 +102,8 @@ Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelvi
 | **Kurorchester** | Träger ist die Kurdirektion; Kapellmeister **Terence Pickering** (63); rund **10** Musikerinnen und Musiker in Teilzeit, die meisten unterrichten auch an der Musikschule |
 | **Kurkonzerte** | Mai bis September jeden Sonntag um 15 Uhr im Musikpavillon, bei Regen in der Wandelhalle; im Winter einmal im Monat im Kurhaus; im Advent spielt es zum Ball im Kurhotel |
 | **Kirchenmusik** | Kathedrale und Kloster (Themenband Kirchen und Glaube, Bauwerksbücher); sie tragen die meisten Konzerte im Tal |
-| **Vereine** | Firbrook Pipe Band, Blaskapelle Neelville, Kirchenchöre der Unterstadt und von Neelville (Buch der kleinen Vereine) |
-| **Konzerte** | rund **250** im Jahr ohne die Arena, davon gut die Hälfte in Kathedrale und Kloster; Besucher stehen in Kapitel 3 |
+| **Vereine** | Firbrook Pipe Band, Blaskapelle Neelville, Kirchenchöre der Unterstadt und von Neelville, Lager 9 (Buch der kleinen Vereine) |
+| **Konzerte** | rund **350** im Jahr ohne die Arena, davon gut ein Drittel in Kathedrale und Kloster und rund 100 im Lager 9; Besucher stehen in Kapitel 3 |
 | **Ohne Bühne** | Ceilidh im Saal der Stadtpfeifer; Bands im Proberaum des Jugendzentrums; Straßenmusik auf der Ringbrücke und im Advent am Hauptplatz |
 | **Bandabend** | am letzten Samstag vor den Sommerferien auf der Festwiese, 17 bis 23 Uhr; es spielen die Bands aus dem Proberaum des Jugendzentrums und Schulbands der MacCorquodale-Schulen; ausgerichtet vom Jugendzentrum, Eintritt frei |
 | **Lied der Stadt** | „Down by the Firwater“, beginnt mit „Down by the Firwater the lanterns burn low …“; die ganze Stadt kann es, gesungen zum Schluss der Christmetten |

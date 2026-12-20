@@ -48,6 +48,7 @@
 | 30 | SG Glenhaven-Candlewick | Sport | Glenhaven | Kapitel 2 |
 | 31 | SV Neelville | Sport | Neelville | Kapitel 2 |
 | 32 | Radsportverein Firbrook | Sport | Kirchacker, Fahrradwerkstatt am Bjarnasonweg | Kapitel 2 |
+| 33 | Lager 9 | Kultur und Brauchtum, Musik; Konzerte und Clubnächte | Gartenfeld, Lagerhaus am Idriskai | Kapitel 3 |
 
 ## Kapitel 2 · Sport
 
@@ -350,6 +351,20 @@ Der Verein hat dem Dorf das Bergwerk zurückgegeben, diesmal ohne Silber. Wer in
 | **Feste Termine** | Fahrtage des Dampfzugs (Themenband Nahverkehr); feste Fahrten des Edelweiß-Express: Frühlingsfahrt am Pfingstmontag, Herbstfahrt zur Laubfärbung am 2. Sonntag im Oktober, Adventsfahrt zu einem Weihnachtsmarkt außerhalb des Tals am Samstag vor dem 2. Advent, Silvesterfahrt mit Speisewagen am 31. Dezember ab 18 Uhr |
 
 Was 1967 eine Tür war, die ein junger Heizer zuhielt, ist heute ein Verein mit zwei Zügen. Die Wagen des Edelweiß-Express haben die Mitglieder in den 1990er Jahren einzeln aufgespürt und in vielen Wintern restauriert; die Lok kam 2015 dazu.
+
+### Lager 9
+
+| | |
+|---|---|
+| **Name** | Lager 9, Verein für Musik am Kanal |
+| **Gegründet** | 1994 |
+| **Mitglieder** | rund 150 |
+| **Ort** | das alte Lagerhaus Idriskai 9 im Kanalviertel von Gartenfeld: Halle im Erdgeschoss rund 22 × 36 m für rund 900 Stehende, darüber zwei Speicherböden mit Galerie, Büro und Lager; die alte Ladeluke zum Kanal ist der Bühnenausgang |
+| **Vorsitz** | **Karis Henderson** (46), Vermessungstechnikerin im Bauamt; spielte früher Bass im Proberaum des Jugendzentrums und begleitet jede Brandschutzabnahme selbst. **Mégane Gagné** (36), Tontechnikerin; macht auch den Ton bei den Kurkonzerten und hält um 23 Uhr den Pegel im Blick |
+| **Was er tut** | rund 100 Konzerte im Jahr, freitags Konzerte, samstags Clubnacht; gespielt werden vor allem Metal und Punk in allen Spielarten, ab und zu auch anderes; hinter der Theke stehen die Mitglieder im Ehrenamt |
+| **Feste Termine** | „Laute Nacht“ am letzten Samstag im Advent, das Gegenstück zur Stillen Nacht |
+
+1994 zog die letzte Firma aus dem Lagerhaus, und Leute aus dem Proberaum des Jugendzentrums besetzten es; ein Jahr später pachtete der Verein das Haus von der Stadt. Die Wände sind schwarz, der Boden klebt, und auf dem Kai stehen in den Pausen mehr Leute als drinnen.
 
 ## Kapitel 4 · Natur und Land
 

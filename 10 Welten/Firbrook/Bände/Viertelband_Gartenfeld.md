@@ -369,6 +369,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 
 - **Café an der Gracht** am Gervaiskai, mit Tischen unter den Bäumen am Wasser; **Ainsley Rees**, 31, backt Kuchen und stellt im Sommer Liegestühle auf den Kai. Ab 9 Uhr, sonntags voll.
 - **Kneipe Zum Kran** am Idriskai, im Haus an der ersten Lände von 1662, unter dem alten Lastenbalken; **Bertrand Desjardins**, 54. Ab 17 Uhr, am Wochenende bis 2 Uhr.
+- **Lager 9** am Idriskai, im alten Lagerhaus; Konzerte und Clubnächte, vor allem Metal und Punk; freitags und samstags ab 20 Uhr (Buch der kleinen Vereine).
 - Kleine Läden und Ateliers in den Souterrains unter den Freitreppen.
 
 ### Im Wohngebiet
@@ -420,6 +421,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Bank | Herluinstraße 128 |
 | Frischemarkt Yılmaz | Thibodeaustraße 39 |
 | Café an der Gracht | Gervaiskai 70 |
+| Lager 9 | Idriskai 9 |
 | Kneipe Zum Kran | Idriskai 68 |
 | Radwerkstatt Jenkins | Lagerhausstraße 4 |
 | Zimmerei Moreau | Am Güterbahnhof 22 |
@@ -499,6 +501,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Café an der Gracht** am Gervaiskai | Paare, Mütter mit Kinderwagen, im Sommer alle auf den Liegestühlen am Kai | vormittags und sonntags |
 | **The Crooked Lantern** am Bahnhofsplatz | Fans und Mitglieder von Firbrook Athletic, Bahnarbeiter, Reisende | vor und nach jedem Spiel, sonst ab dem Abend |
 | **Kneipe Zum Kran** am Idriskai | Stammgäste vom Kanal, Leute vom Güterbahnhof und aus dem Gewerbe | ab fünf Uhr abends, am Wochenende lang |
+| **Lager 9** am Idriskai | die Szene aus dem ganzen Tal, Bands aus dem Proberaum | freitags und samstags ab acht, zur Lauten Nacht bis in den Morgen |
 | **Bäckerei Fontaine** am Proinsiasplatz | das Wohngebiet; die Schlange nach dem Gottesdienst ist ein Treffpunkt für sich | früh am Morgen und sonntags mittags |
 | **Proinsiasplatz** vor der Gärtnerkirche | die alten Gärtnerfamilien, Kirchgänger | nach dem Gottesdienst und an warmen Abenden |
 | **Hofladen der Gärtnerei MacLean** | das Wohngebiet beim Einkauf | samstags vormittags |
