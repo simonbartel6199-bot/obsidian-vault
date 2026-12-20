@@ -19,6 +19,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - Art: Kanal, 8 m, Seitenarm der Firwater
 - Lage: durch den inneren Teil der Stadt
 - Benannt sind der Stadtwald Mönchsholz, die Wäldchen Haselhag, Krähenholz, Birkenhag, Hofholz, Ellernbusch und Schäfersholz sowie die Erlenau an der Firwater und die Weidenau am Mühlkanal (Ortsnamenregister, Abschnitt 8).
+- der Graureiher an der schiefen Brücke, der jeden Morgen auf demselben Stein im [[Mühlkanal]] steht, als wäre er dort angestellt, und auch für Touristen mit Kamera stehen bleibt;
 - Unterhalb des Sees zweigt der Mühlkanal ab, läuft durch die Altstadt und das Kanalviertel und mündet unterhalb der Stadt wieder ein.
 
 ## Verbunden mit

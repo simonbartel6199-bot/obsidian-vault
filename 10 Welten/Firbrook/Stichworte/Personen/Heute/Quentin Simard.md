@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 36 Jahre · Schichtarbeiter im Heizkraftwerk · Glenhaven
 
 ## Stichworte
-- *(Entwurf)* — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher
+- geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher
 - Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde
 
 ## Verbunden mit

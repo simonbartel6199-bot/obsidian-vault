@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 28 Jahre · Café La Brioche · Neustadt
 
 ## Stichworte
-- *(Entwurf)* — stellt morgens die Stühle in die Zunftgasse
+- stellt morgens die Stühle in die Zunftgasse
 - Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist
 
 ## Verbunden mit

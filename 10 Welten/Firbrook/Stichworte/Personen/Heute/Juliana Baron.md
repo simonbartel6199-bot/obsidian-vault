@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 43 Jahre · Empfang des Pflegeheims · Kirchacker
 
 ## Stichworte
-- *(Entwurf)* — sitzt am Empfang und führt das Besucherbuch
+- sitzt am Empfang und führt das Besucherbuch
 - Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat
 
 ## Verbunden mit

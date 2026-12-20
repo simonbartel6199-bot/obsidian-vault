@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 67 Jahre · Nachbar in der Bunten Reihe · Fischerwiek
 
 ## Stichworte
-- *(Entwurf)* — wohnt seit seiner Kindheit in der Straße und kennt jeden Garten
+- wohnt seit seiner Kindheit in der Straße und kennt jeden Garten
 - Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin
 
 ## Verbunden mit

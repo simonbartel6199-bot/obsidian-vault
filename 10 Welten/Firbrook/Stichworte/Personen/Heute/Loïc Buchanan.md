@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 52 Jahre · Fahrer des Milchsammelwagens
 
 ## Stichworte
-- *(Entwurf)* — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab
+- fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab
 - Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen
 
 ## Verbunden mit

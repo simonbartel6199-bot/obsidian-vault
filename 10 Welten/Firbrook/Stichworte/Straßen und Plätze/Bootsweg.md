@@ -37,6 +37,8 @@ der Feldweg von 4 m, der am Stadtrand am Westende der Groppenstraße beginnt und
   - [[Buch_der_kleinen_Vereine#Laufclub Wiek]]
 - [[Hausbuch_Groppenstrasse_14]]
   - [[Hausbuch_Groppenstrasse_14#1 · Grundstück]]
+- [[Natur-und-Klimaband]]
+  - [[Natur-und-Klimaband#2.1 Tal]]
 - [[Organisationsband_Polizei]]
   - [[Organisationsband_Polizei#Bezirksdienst]]
 - [[Terminkalender]]

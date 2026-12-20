@@ -57,6 +57,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Kurzprofile_MacPherson_Hof#IV · Beruf und Alltag]]
 - [[Natur-und-Klimaband]]
   - [[Natur-und-Klimaband#Sonderlagen]]
+  - [[Natur-und-Klimaband#2.1 Tal]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#6.9 · Der Baum für den Brunnen]]

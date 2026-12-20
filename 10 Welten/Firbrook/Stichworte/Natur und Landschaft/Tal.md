@@ -21,6 +21,7 @@ Der Talboden des Kessels, im Kartenblatt etwa zwischen x 5,5 und 18,7 km und y 4
 - Fluss, Kanal und Bäche: Klares, kaltes Wasser über Kies.
 - See und Weiher: Am Ufer Schilf, Seggen, Sumpfdotterblume, Fieberklee und Wollgras, in den Buchten die Gelbe Teichrose.
 - Stadt, Dorf und Rennstrecke: Gärten, Parks, Kleingärten und Streuobstwiesen machen die Stadt grün.
+- Bekannte Tiere der Stadt: Ein paar Tiere kennt in ihrem Viertel jeder, ohne dass sie einen Namen tragen:
 - Jahreslauf: Im Frühling blühen die Krokusse am Schneerand, Kröten und Molche wandern zu den Weihern, die Kraniche ziehen nach Norden, und die Hirsche steigen den weichenden Schnee hinauf.
 - Was geschützt und zurückgekehrt ist: Biber und Fischotter sind zurück an Fluss und Weihern; welche Flächen geschützt sind, steht unter den Schutzgebieten.
 - Angrenzend: Am Talrand geht der Talwald ohne Bruch in den Bergwald des Gebirges über; im Süden führt die Engstelle ins Vorland.

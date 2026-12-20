@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 19 Jahre · Zeitungsbotin · Glenhaven
 
 ## Stichworte
-- *(Entwurf)* — trägt vor dem Studium die Zeitungen durch Glenhaven aus
+- trägt vor dem Studium die Zeitungen durch Glenhaven aus
 - Gibt Justine Charbonneau die ihre um Viertel vor fünf direkt in die Hand statt in den Kasten
 
 ## Verbunden mit

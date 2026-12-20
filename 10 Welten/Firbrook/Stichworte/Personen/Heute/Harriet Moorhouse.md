@@ -20,7 +20,8 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - backt Scones und Kuchen ab fünf Uhr, damit um sechs, wenn der Nachtdienst endet, alles da ist
 - Kennt die Schichten des Krankenhauses besser als den Kalender
-- Café am Park. *(Entwurf)* Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
+- Café am Park
+- Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 
 ## Verbunden mit
 - [[Klosterbrunn]] · [[Anna Mnese]] · [[Cecil Wolstenholme]] · [[Mönchsufer]]

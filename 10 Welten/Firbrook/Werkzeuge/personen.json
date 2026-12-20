@@ -153,7 +153,7 @@
   "name": "Hazel Le Bris",
   "alter": 19,
   "rolle": "Zeitungsbotin",
-  "text": "*(Entwurf)* — trägt vor dem Studium die Zeitungen durch Glenhaven aus. Gibt Justine Charbonneau die ihre um Viertel vor fünf direkt in die Hand statt in den Kasten.",
+  "text": "trägt vor dem Studium die Zeitungen durch Glenhaven aus. Gibt Justine Charbonneau die ihre um Viertel vor fünf direkt in die Hand statt in den Kasten.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Blandovikastraße",
   "kopf": [
@@ -458,7 +458,7 @@
   "name": "Quentin Simard",
   "alter": 36,
   "rolle": "Schichtarbeiter im Heizkraftwerk",
-  "text": "*(Entwurf)* — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.",
+  "text": "geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -2758,7 +2758,7 @@
   "name": "Rania LeBlanc",
   "alter": 28,
   "rolle": "Café La Brioche",
-  "text": "*(Entwurf)* — stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.",
+  "text": "stellt morgens die Stühle in die Zunftgasse. Ruft Esme Bartel jeden Morgen nach, dass ihr Outfit für das Wetter zu kalt ist.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "In den Gassen",
   "kopf": [
@@ -4588,7 +4588,7 @@
   "name": "Flann Mendel",
   "alter": 67,
   "rolle": "Nachbar in der Bunten Reihe",
-  "text": "*(Entwurf)* — wohnt seit seiner Kindheit in der Straße und kennt jeden Garten. Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin.",
+  "text": "wohnt seit seiner Kindheit in der Straße und kennt jeden Garten. Prüft jeden Morgen über den Zaun, ob die Rosen in der Groppenstraße 14 noch leben, und meldet es der Besitzerin.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Bunte Reihe",
   "kopf": [
@@ -5683,7 +5683,7 @@
   "name": "Loïc Buchanan",
   "alter": 52,
   "rolle": "Fahrer des Milchsammelwagens",
-  "text": "*(Entwurf)* — fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.",
+  "text": "fährt jeden zweiten Tag die Höfe von Kessel und Vorland für die Molkerei der Höfe ab. Hupt an der Einfahrt des MacPherson-Hofs zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Gewerbegebiet an der Isabeaustraße und Tankstellen",
   "kopf": [
@@ -8278,7 +8278,7 @@
   "name": "Juliana Baron",
   "alter": 43,
   "rolle": "Empfang des Pflegeheims",
-  "text": "*(Entwurf)* — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.",
+  "text": "sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Aubry-Ring: Versorgungszentrum und Pflegeheim",
   "kopf": [
@@ -20324,7 +20324,7 @@
   "name": "Harriet Moorhouse",
   "alter": 34,
   "rolle": "",
-  "text": "Café am Park. *(Entwurf)* Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])",
+  "text": "Café am Park. Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])",
   "band": "Privates_Netz_Firbrook",
   "abschnitt": "7 · Umfeld der Gruppe",
   "kopf": [
