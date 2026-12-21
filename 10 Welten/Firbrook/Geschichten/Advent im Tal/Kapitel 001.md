@@ -22,6 +22,8 @@ besetzung:
   - FB-P-01556 Cilian MacPherson
   - FB-P-01544 Tristan Gallant
   - FB-P-01540 Justine Charbonneau
+  - FB-P-00207 Alison MacPherson
+  - FB-P-01554 Nuala MacPherson
   - FB-P-01560 Catalina Madden
   - FB-P-01561 Josephine Laurent
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
@@ -513,3 +515,52 @@ Von der Tür her klingelt die Glocke zum zweiten Mal, und eine ältere Frau mit 
 „Boxenstopp“, sagt sie leise zu Léa, als die beiden aneinander vorbeigehen. „Kundschaft in Kabine drei, Strickjacke in Größe M. Unter drei Minuten.“
 
 *10:31 Uhr.*
+
+---
+
+*MacPherson-Hof · 10:05 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · 11 Uhr Stand des Hofs auf dem Weihnachtsmarkt*
+
+Die Tränke läuft wieder. Das Eis ist aus dem Rohr geklopft, ein kleiner Heizdraht umwickelt die Leitung, und aus dem Hahn kommt Wasser, das erst braun und dann klar ist. Die Rinder drängen sich heran, und Cilian steht daneben, die Hände in den Jackentaschen, und sieht zufrieden aus auf seine Art, nämlich überhaupt nicht.
+
+„Siehste“, sagt Rhiannon. „Zehn Minuten. Du hast vierzehn gebraucht.“
+
+„Vier davon hab ich gewartet, bis du aufhörst zu reden.“
+
+Sie lacht und schiebt Bran vom Rand des Troges weg, die gerade prüft, ob das Wasser auch schmeckt. Über dem Hofplatz hängt die Kälte still, und aus der Käserei auf der Nordseite steigt ein Schwaden warmer Luft, der nach Milch und Rinde riecht.
+
+Die Tür der Käserei geht auf, und Alison steht im Rahmen, in der weißen Arbeitskleidung, den Haarschutz noch auf dem Kopf, eine Hand am Türrahmen. Es ist Montag, ein Käsetag, und man sieht ihr an, dass sie seit sechs am Kessel steht.
+
+„Cil“, sagt sie. „Das Thermometer am großen Kessel zeigt vierunddreißig, und der Kessel sagt dreißig. Und der Kugelschreiber im Büro klemmt auch. Du bist schneller.“
+
+„Welcher zuerst?“
+
+„Der Kessel. Der Kugelschreiber bis heute Abend.“
+
+Cilian nickt und geht über den Platz, ruhig, ohne zu eilen. Rhiannon sieht ihm nach und wendet sich dann mit einem Ausdruck zu ihrer Mutter, den man auf dem Hof kennt.
+
+„Und die Weide am Bach? Du hast gestern gesagt, wir stecken sie um, und ich hab gesagt, nein, die Narbe ist noch zu feucht, und du hast gesagt, ich weiß nichts von Narbe.“
+
+„Du weißt nichts von Narbe“, sagt Alison.
+
+„Ich weiß mehr von Narbe als du von Zäunen.“
+
+„Das ist eine Frechheit.“
+
+„Das ist ein Kompliment, Mama. Das ist ein gut verkleidetes Kompliment.“
+
+Alison hält eine Sekunde inne, und dann lacht sie, kurz und laut, dass es über den ganzen Hofplatz trägt. In der Käserei dahinter ruft jemand mit einer schnellen Stimme etwas auf Gälisch, hell und scharf, und Alison dreht den Kopf.
+
+„*A stór*“, sagt Nuala in der Tür des Kesselraums, klein und schnell in der Tür, die Ärmel bis zu den Ellbogen aufgekrempelt, und zeigt mit einem Finger auf Rhiannon. „Der Zaun am Bach. Dónal hat gestern gesagt, er hängt schief.“
+
+„Er hängt nicht schief“, sagt Rhiannon. „Er hat Charakter.“
+
+„*Dar fia*“, sagt Nuala trocken, und Rhiannon grinst, weil sie weiß, von wem sie den Ausruf hat.
+
+Cilian ist inzwischen im Kesselraum verschwunden, von innen klopft es dreimal an Metall, und dann kommt seine Stimme, gedämpft und ruhig.
+
+„Dreißig“, sagt er. „Das Thermometer lügt.“
+
+„Das hab ich dir gesagt“, sagt Alison.
+
+*10:17 Uhr.*
