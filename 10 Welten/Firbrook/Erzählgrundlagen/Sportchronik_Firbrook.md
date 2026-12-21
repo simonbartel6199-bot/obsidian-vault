@@ -27,7 +27,7 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 # Saison 2026/27
 
-*Stand: alle Spiele bis Mo 21.12.2026, 10:20 Uhr.*
+*Stand: alle Spiele bis Mo 21.12.2026, 10:38 Uhr.*
 
 ---
 
