@@ -20,3 +20,9 @@
 | Mo 21.12.2026 | 9:53 | Esme Bartel | Simon Bartel | Chat | „und nein ich frag nicht ob du schon wieder ne mülltonne gelöscht hast 🙄“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
 | Mo 21.12.2026 | 12:46 | Tristan Gallant | Simon Bartel | Chat | Riff „steht jetzt“, Lauf in Sechzehnteln bei 170, sonst 160, Entscheidung am Mittwoch im Schuppen; ruhigen Dienst am Feuer *(Entwurf)* | Advent im Tal, Kapitel 1 |
 | Mo 21.12.2026 | 12:52 | Simon Bartel | Tristan Gallant | Chat | 👴 (Opa-Emoji, ohne Text) *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 21:48 | Esme Bartel | Simon Bartel | Chat | „TRAINING VORBEI 😭 ich bin tot“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 21:49 | Esme Bartel | Simon Bartel | Chat | „aber das feuer war so schön und ich hab den ganzen abend nur daran gedacht und dann hab ich eine rote karte bekommen, nein, ne gelbe, aber ich fand die rote passender“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 21:50 | Esme Bartel | Simon Bartel | Chat | „hast du gesehen dass ich dir heute früh geschrieben hab und DU HAST NICHT GEANTWORTET 🙄“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 21:50 | Esme Bartel | Simon Bartel | Chat | „ich verzeih dir weil ich dich oben gesehen hab“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 21:51 | Esme Bartel | Simon Bartel | Chat | „schlaf gut meister 💅“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 22:24 | Simon Bartel | Esme Bartel | Chat | „mütze war in der tasche 🙃“ *(Entwurf)* | Advent im Tal, Kapitel 1 |

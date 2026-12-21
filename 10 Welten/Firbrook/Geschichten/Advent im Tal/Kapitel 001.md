@@ -1214,3 +1214,40 @@ Cilian lässt sich auf die Armlehne des Sofas fallen, streckt die Beine aus, nim
 Rhiannon lacht, nimmt Bran die Pfote vom Fuß und zieht die Gitarre aus der Hülle, die hinter dem Sofa lehnt. Sie stimmt die Saiten, zupft ein paar Töne, dann ein langsames, einfaches Lied, das Nuala als Mädchen gesungen hat, und die Großmutter hebt den Kopf und beginnt, ohne das Spinnen zu unterbrechen, leise auf Gälisch mitzusummen.
 
 *19:21 Uhr.*
+
+---
+
+*Mönchsufer 54 · 22:20 Uhr*
+*Öffentlich: Dienstag 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Simon: Dienstag 8 Uhr Sprechstunde · Esme: Dienstag 8 Uhr Laden*
+
+Der Kies auf dem Platz hinter dem Haus knirscht unter den Reifen, dann ist es still. Simon sitzt noch einen Moment im Wagen, den Motor aus, die Hände am Lenkrad, und hört dem Metall beim Abkühlen zu. Vom Kanal her kommt kein Laut. Über den Dächern von Klosterbrunn liegt, ganz fern, ein rötlicher Schein auf den Wolken, dort, wo die Burg ist.
+
+Die Hintertür, die Küche, die Kaffeemaschine, an der er heute zum zweiten Mal vorbeigeht, ohne sie anzusehen. Er stellt die Stiefel auf die Matte, hängt die Bikerjacke an den Haken und bleibt einen Atemzug lang im dunklen Flur stehen, in dem es noch nach Rauch riecht, nach Würzwein und nach der Kälte da draußen. Aus dem Wohnzimmer sieht ihn das Filmregal an, der Schaukelstuhl am Ofen steht leer, und auf dem Ofen steht die Tasse, die er heute früh nicht mehr geschafft hat. Er fischt das Handy heraus. Fünf Nachrichten, alle von Esme, die älteste von 21:48.
+
+> **Esme** · 21:48
+> TRAINING VORBEI 😭 ich bin tot
+
+> **Esme** · 21:49
+> aber das feuer war so schön und ich hab den ganzen abend nur daran gedacht und dann hab ich eine rote karte bekommen, nein, ne gelbe, aber ich fand die rote passender
+
+> **Esme** · 21:50
+> hast du gesehen dass ich dir heute früh geschrieben hab und DU HAST NICHT GEANTWORTET 🙄
+
+> **Esme** · 21:50
+> ich verzeih dir weil ich dich oben gesehen hab
+
+> **Esme** · 21:51
+> schlaf gut meister 💅
+
+Er liest es im Stehen, ein Grinsen auf dem Gesicht, das niemand sieht. Dann tippt er mit dem Daumen, langsam, kleingeschrieben, wie immer.
+
+> **Simon** · 22:24
+> mütze war in der tasche 🙃
+
+Die Antwort kommt nach vier Sekunden. Ein einzelnes Emoji, ein Mützchen mit Bommel, dann ein zweites mit hochgezogener Augenbraue. Er legt das Handy mit dem Display nach unten auf die Arbeitsplatte, trinkt ein Glas Wasser im Stehen und schaltet das Licht in der Küche aus.
+
+Die Treppe aus Eiche trägt ihn leise nach oben, nur die Stufe in der Mitte knackt. Im Schlafzimmer liegt der Schnee draußen vor dem Fenster und gibt sein blasses Licht zurück. Auf dem Nachttisch steht der Melder, still, daneben die Brille, die er ablegt, und der Wecker, den er auf sieben stellt: Sprechstunde um acht. Der Tag hatte eine Mülltonne, ein Kerzenbett und ein Feuer auf einem Berg, und morgen wird es hoffentlich nur eine Praxis.
+
+Er zieht die Decke bis ans Kinn und sieht noch einen Moment an die Decke, auf der kein Licht mehr wandert. Irgendwo über der Burg brennt das Feuer weiter, bis zum Morgen, so wie es seit dem Frieden brennt. Der Melder bleibt dunkel.
+
+*22:41 Uhr.*
