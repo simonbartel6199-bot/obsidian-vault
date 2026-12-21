@@ -156,3 +156,44 @@ Freya nimmt das Funkgerät.
 Der Schnee knirscht unter den Stiefeln, der Tee dampft, und die Laternen von 1885 halten ihre kleinen Lichter über den Platz, als wäre nichts gewesen.
 
 *0:51 Uhr.*
+
+---
+
+*Eannaplatz · 0:52 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
+
+Simon stellt den Becher auf die Fensterbank neben die Kanne, geht zum TLF hinüber und öffnet das Rollo am Geräteraum. Die Kübelspritze hängt dort, wo sie immer hängt, ein roter Behälter mit Pumpe und Spritzrohr. Er hebt sie heraus und trägt sie an die rechte Seite des Fahrzeugs.
+
+„Rechter Abgang“, sagt er zu Linus.
+
+Linus nickt und geht zum Pumpenstand. Das Ventil quietscht leise, dann läuft das Wasser in den Behälter, ein dicker, gleichmäßiger Strahl, der im Kübel schäumt und gegen die Wand schlägt. Simon hält ihn mit beiden Händen fest und sieht zu, wie der Pegel steigt. Als er die Marke erreicht, hebt er die Hand, und Linus schließt.
+
+Der Behälter ist schwerer, als er aussieht. Simon trägt ihn quer über den Platz zur Bank, wo die Tonne steht, noch immer mit zugeklapptem Deckel, schwarz und nass im Licht der Laterne. Freya sieht ihm entgegen, die Arme verschränkt.
+
+„Die ist aus“, sagt sie.
+
+„Das glaube ich dir.“
+
+„Ich habe selbst reingeschaut.“
+
+„Ich auch gleich.“ Er hebt den Deckel an. Darunter liegt die schwarze, nasse Masse, die sie schon kennen, nichts glimmt, nichts raucht, und es riecht nach kaltem Rauch und feuchtem Karton. Simon kippt die Kübelspritze langsam darüber, bis das Wasser bis zum Rand steht und von der Seite ein dünnes Rinnsal in den Schnee läuft.
+
+„Sicherheitshalber“, sagt er.
+
+„Du gießt eine Tonne, die schon schwimmt.“
+
+„Dann schwimmt sie jetzt sicher.“
+
+Hinter ihnen lacht Ilan, diesmal hörbar. Mateo hebt die Tasse, als wolle er einen Trinkspruch ausbringen. „Das erinnert mich an …“
+
+„Mateo“, sagen Freya, Giulia und Ilan gleichzeitig.
+
+Simon stellt die leere Kübelspritze neben die Bank, schließt den Deckel und legt die flache Hand darauf. Das Plastik ist kalt, kälter als die Luft, und bleibt es auch, als er die Hand liegen lässt.
+
+„Kalt“, sagt er.
+
+„Das wollte ich dir die ganze Zeit sagen“, sagt Freya.
+
+Er nickt, nimmt die Kübelspritze wieder auf und trägt sie zum TLF zurück. Der Schnee fängt das Wasser, das aus dem Rinnsal an der Tonne gelaufen ist, und lässt es in einem kleinen dunklen Fleck verschwinden.
+
+*0:57 Uhr.*
