@@ -1133,3 +1133,50 @@ Ilan ist diskret ein paar Schritte weggegangen und tut so, als würde er das Bla
 „Um sieben muss ich los“, sagt sie. „Aber bis dahin bleib ich hier stehen.“
 
 *18:26 Uhr.*
+
+---
+
+*Café de la Gare, Bahnhof · 14:05 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Justine: Ruhetag des Cafés (Montag)*
+
+Die Abfahrtstafel an der Wand zeigt um fünf nach zwei den Dampfzug nach Neelville, Gleis 3, pünktlich, auch wenn er heute gar nicht fährt, weil Svea findet, dass eine Tafel mit leeren Zeilen traurig aussieht. Justine bleibt einen Moment unter den Spiegeln in den vergoldeten Rahmen stehen und lässt das Stimmengewirr ankommen. Es ist voll, der Dezember sitzt an allen Marmortischen, und hinter der langen Theke steht in Weste und Bordeaux-Schürze eine junge Frau mit einem Milchkännchen und sieht sie schon an.
+
+„Montag“, sagt Svea. „Das heißt, du hast bei deinem Vater gegessen, und das heißt, du willst keinen Kaffee, du willst einen Kaffee mit Zug.“
+
+„Zwei Züge. Aber nur wenn einer Waggons hat.“
+
+„Waggons gibt’s gegen Trinkgeld.“
+
+„Ich hab dir mal eine Tarte gebacken.“
+
+„Die zählt nicht, die war schief.“ Svea grinst, zieht den Hebel der Maschine, und aus dem Siebträger kommt dieses dunkle, dichte Rinnsal, das den ganzen Raum nach Röstung riechen lässt. Mit ruhiger Hand gießt sie die Milch in einem dünnen Strahl, zieht ein Muster hinein, und im Schaum entsteht eine Lok, ein Schornstein, ein Wölkchen. Dann ein zweiter Schwung, und die Lok bekommt drei kleine Waggons dazu. Sie stellt die Tasse auf eine Untertasse und schiebt sie über die Marmorplatte.
+
+Justine hält sie mit beiden Händen, wie immer, legt den Kopf schief und sieht dem Zug beim Zerfließen zu. „Der hat sogar ein Fenster.“
+
+„Das hab ich neu gelernt. Dienstag hab ich den ganzen Abend geübt.“
+
+„Wofür?“
+
+„Für dich. Für die Wette, wer die schönere Abfahrtstafel hätte, wenn sie eine hätte.“ Svea stützt die Ellbogen auf die Theke. „Ich hab deine gesehen. Ich glaub, ich gewinne.“
+
+„Ich hab keine Abfahrtstafel.“
+
+„Siehst du? Gewonnen.“
+
+Justine lacht, ein kurzes, leises Lachen, und der Zug in ihrer Tasse zerfällt zu einem hellen Wirbel. Svea nimmt ein Tuch, wischt die Platte, obwohl sie sauber ist, und fragt, ohne hochzusehen: „Und? Gehst du heute Abend hoch zum Feuer?“
+
+„Mal sehen.“
+
+„Das heißt ja.“
+
+„Das heißt mal sehen.“ Justine trinkt. Der Kaffee ist heiß, kräftig, mit einem Hauch Karamell, und sie spürt, wie ihr der Rücken ein bisschen weicher wird. „Mein Vater sagt, dieses Jahr wäre der Hang wieder steif von Schnee. Er geht nicht mit, er hat seine Bienen, aber er mag, dass es brennt.“
+
+„Dein Vater mag alles, was nach Feuer riecht und ihm nicht in die Backstube kommt.“
+
+Am Fenster steht ein älterer Herr mit einem Rollkoffer und studiert die Tafel wie ein Wetterkarte. Svea nickt ihm zu, ruft: „Zwölf Uhr zwanzig nach Klosterbrunn, Gleis 1, den kriegen Sie nur noch, wenn Sie rennen!“ Der Herr rennt nicht, aber er lächelt, und das ist offenbar der Plan gewesen.
+
+„Du bist ein Ungeheuer“, sagt Justine.
+
+„Ich bin Service.“ Svea klopft zweimal auf die Theke, ganz wie Justine selbst morgens auf die Vitrine, und merkt es nicht einmal. „Trink aus. Dann erzähl mir, wie du heute Nacht schläfst, wenn morgen früh um fünf wieder Backstube ist.“
+
+*14:21 Uhr.*
