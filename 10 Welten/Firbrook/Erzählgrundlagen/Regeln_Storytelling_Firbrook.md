@@ -100,7 +100,7 @@
 > ## Dienstag, 15. Dezember 2026 · 6:00 Uhr
 >
 > *Hauptwache · 6:00 Uhr*
-> *Öffentlich: 18 Uhr Adventsfenster: Neustadt, Rathaus · Simon: 8 Uhr Sprechstunde · Freya: abends Übungsabend der Wehr*
+> *Öffentlich: 18 Uhr Adventsfenster: Gartenfeld, Kanalviertel · Simon: 8 Uhr Sprechstunde · Esme: 8 Uhr Laden*
 
 | Teil | Regel |
 |---|---|
@@ -255,8 +255,8 @@
 
 **Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand im Vault, nicht, was gelesen wurde, um den Abschnitt zu schreiben, keine Ankündigungen, keine Zusammenfassungen. Außerhalb des Texts erscheint nur, was die Erzählgrundlagen in diesem Moment verlangen (Rückfrage nach 11), und ein Fehler, der auffällt. Eintragen in Vault, Chronik und Protokolle geschieht still.
 
-- Nach jedem Kapitel, bevor es gezeigt wird: `python3 Werkzeuge/kapitel_pruefen.py <Kapitelnotiz>` (mechanisch), dann die Prüfliste (18) und die [[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Prüfliste der Dialogregeln]].
-- Fehler gefunden → kurz benennen, Kapitel neu schreiben, die neue Fassung zeigen.
+- Nach jedem Abschnitt, bevor er gezeigt wird: den Abschnitt in eine Datei schreiben und `python3 Werkzeuge/kapitel_pruefen.py <Datei> --abschnitt JJJJ-MM-TT` laufen lassen (beginnt er das Kapitel, mit Kapitelüberschrift und ohne `--abschnitt`); mechanisch, dann die Prüfliste (18) und die [[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Prüfliste der Dialogregeln]].
+- Fehler gefunden → kurz benennen, Abschnitt neu schreiben, die neue Fassung zeigen.
 - Nichts gefunden → dazu nichts im Chat.
 
 ## 18 · Prüfliste
@@ -279,7 +279,7 @@
 - [ ] Termine gegen [[Terminkalender]] und [[Persoenliche_Terminkalender|Persönliche Terminkalender]]? (15)
 - [ ] Licht passt zum Sonnenstand, Wetter zur Wetterchronik? (15)
 - [ ] Strangüberschrift *Ort · Uhrzeit* auch vor dem ersten Strang, Trenner, Uhrzeit-Vermerk am Ende jedes Strangs? (12)
-- [ ] Anschluss oder Sprung nach der Vorgabe, ohne Nachfrage? (11)
+- [ ] Anschluss oder Sprung nach der Vorgabe; Rückfrage nur, wo Kapitel 11 sie verlangt? (11)
 
 ### Text
 

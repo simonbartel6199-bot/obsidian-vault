@@ -179,6 +179,12 @@ def ereigniszeile(t, figs):
         for m, x in sorted(kand, key=lambda e: e[0]):
             vor = "" if k == 0 else WT[tag.weekday()] + " "
             was = re.split(r":\s|;", x["was"])[0].strip()   # nur am Doppelpunkt mit Leerzeichen kürzen, nicht in Uhrzeiten
+            if x["quelle"] != "Stadt":
+                # gilt am Tag eine Adventsfassung desselben Termins (gleiches erstes Wort), deren Wortlaut nehmen
+                erst = was.split()[0].rstrip(",")
+                adv = next((y for y in tg if y is not x and y.get("abschnitt") == x.get("abschnitt") and "advent" in y["regel"].lower()
+                            and y["was"].split()[0].rstrip(",") == erst), None)
+                if adv: was = re.split(r":\s|;", adv["was"])[0].strip()
             if was.startswith("Der lebendige Adventskalender") and tag.month == 12 and tag.day in fenster:
                 was = f"Adventsfenster: {fenster[tag.day]}"
             zeit = ("gegen " if x.get("_gegen") else "") + uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""

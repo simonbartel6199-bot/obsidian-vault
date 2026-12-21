@@ -3,6 +3,8 @@
 
 Aufruf im Ordner Werkzeuge:
   python3 kapitel_pruefen.py "<Kapitelnotiz.md oder Textdatei>"
+  python3 kapitel_pruefen.py "<Datei mit einem Abschnitt>" --abschnitt JJJJ-MM-TT
+        prüft einen einzelnen Abschnitt ohne Kapitelüberschrift, bevor er gezeigt wird
 
 Der Text ist der Teil unter „## Text“; ohne diese Überschrift die ganze Datei.
 Befunde: F = Fehler (Regel verletzt), H = Hinweis (ansehen). Was nicht mechanisch prüfbar ist, bleibt der Prüfliste.
@@ -34,7 +36,7 @@ def ohne_rede(z):
     return re.sub(r"„[^“]*“", "", re.sub(r"\*\([^)]*\)\*", "", z))
 
 
-def main(pfad):
+def main(pfad, abschnitt_tag=None):
     roh = open(pfad, encoding="utf-8").read()
     m = re.search(r"^## Text[ \t]*$", roh, re.M)
     start = roh[:m.start()].count("\n") + 1 if m else 1   # Zeile von „## Text“ (1-basiert)
@@ -44,7 +46,10 @@ def main(pfad):
     ki = next((i for i, z in enumerate(zeilen) if z.strip()), None)
     if ki is None: melde("F", 0, "kein Text"); return
     k = KOPF.match(zeilen[ki].strip())
-    if not k:
+    if abschnitt_tag and not k:
+        # einzelner Abschnitt ohne Kapitelüberschrift (vor dem Zeigen geprüft): Tag aus --abschnitt
+        tag = dt.date.fromisoformat(abschnitt_tag); beginn = None; ki -= 1
+    elif not k:
         melde("F", nr(ki), f"Kapitelüberschrift nicht im Format „## Wochentag, T. Monat JJJJ · H:MM Uhr“: {zeilen[ki][:80]}")
         tag = None; beginn = None
     else:
@@ -104,7 +109,7 @@ def main(pfad):
                 s_beginn = dt.datetime.combine(t2, dt.time(int(m2[6]), int(m2[7])))
                 if s_beginn.hour < 6 and not m2[2] and beginn and beginn.hour >= 12:
                     melde("H", nr(i0), f"Strang {n}: Uhrzeit nach Mitternacht ohne Datum in der Strangüberschrift (Regeln 9)")
-                if s_beginn < beginn: melde("H", nr(i0), f"Strang {n} beginnt vor der Kapitelüberschrift ({s_beginn:%H:%M} < {beginn:%H:%M})")
+                if beginn and s_beginn < beginn: melde("H", nr(i0), f"Strang {n} beginnt vor der Kapitelüberschrift ({s_beginn:%H:%M} < {beginn:%H:%M})")
         il, zl = inhalt[-1]; v = VERMERK.match(zl.strip())
         if not v: melde("F", nr(il), f"Strang {n}: Uhrzeit-Vermerk *H:MM Uhr.* am Ende fehlt")
         elif s_beginn:
@@ -172,7 +177,8 @@ def main(pfad):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2: print(__doc__); sys.exit()
-    main(sys.argv[1])
+    a = sys.argv[1:]
+    main(a[0], a[a.index("--abschnitt") + 1] if "--abschnitt" in a else None)
     if not befunde: print("Keine Befunde."); sys.exit(0)
     for art, z, t in sorted(befunde, key=lambda b: (b[0] != "F", b[1])):
         print(f"{art} · Zeile {z}: {t}")
