@@ -22,6 +22,7 @@ besetzung:
   - FB-P-01556 Cilian MacPherson
   - FB-P-01544 Tristan Gallant
   - FB-P-01540 Justine Charbonneau
+  - FB-P-01541 Didier Charbonneau
   - FB-P-00207 Alison MacPherson
   - FB-P-00929 Valérie Côté
   - FB-P-00777 Pilar Ortega
@@ -809,3 +810,56 @@ Als sie fertig sind, hängt Linus die Schlüssel ans Brett zurück. „Du bist h
 „Nicht in der Sicherheitswache“, sagt Simon. „Meine Schwester bringt mich um, wenn ich den Laternenzug verpasse.“
 
 *11:57 Uhr.*
+
+---
+
+*Kanalviertel, Gartenfeld · 12:10 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Justine: Ruhetag des Cafés (Montag)*
+
+Didiers Haus steht am Kanal wie ein schmaler, höflicher Gast zwischen zwei größeren, mit dem Giebel zur Gracht und dem Lastenbalken darunter, an dem im Sommer ein Blumenkasten hängt und jetzt ein Büschel Tannenzweige. Justine hat den Enyaq am Bordstein geparkt, die Folie mit der Tarte unter dem Arm, und steigt die drei Stufen zur Tür hinauf, die nie abgeschlossen ist, weil sein Schlüssel im Kühlschrank liegt.
+
+„Papa?“
+
+„In der Küche“, sagt es leise von hinten. Er sagt alles leise.
+
+Der Flur riecht nach Zwiebeln, Butter und Thymian. Didier steht am Herd, in Cordhose in Flaschengrün und einem Hemd mit Stehkragen, die Ärmel hochgekrempelt, und rührt mit einem Holzlöffel in einer Pfanne. Sein kurzes Haar ist grau mit dunklen Strähnen am Hinterkopf, und ein Rest Mehl hängt darin, obwohl heute sein freier Tag ist. In der Pfanne brät eine Forelle, die Haut knusprig, daneben steht eine Schale mit Linsen und Schalotten.
+
+„Du siehst müde aus“, sagt er, ohne sich umzudrehen.
+
+„Ich hab Abrechnung gemacht.“
+
+„Dann bist du nicht müde, dann bist du beleidigt.“ Er dreht sich um und lächelt, ein schiefes, warmes Lächeln mit all den Lachfalten bis an die Schläfen. Sie reicht ihm die Folie. Er lüftet den Rand, schaut, hebt eine Augenbraue.
+
+„Schief.“
+
+„Mit Absicht.“
+
+„Gut.“ Er schneidet ein Stück ab, probiert es im Stehen, kaut lange, mit geschlossenen Augen, wie ein Weinkenner. „Die Birne ist zu hart. Eine halbe Minute zu früh aus dem Ofen.“
+
+„Das war der Ofen, nich ich.“
+
+„Das ist immer der Ofen.“ Er stellt die Folie zur Seite und deckt den Tisch, zwei Teller, zwei Gläser, eine Karaffe mit Wasser. Das macht er jeden Montag so, mit dem Ernst eines Mannes, der ein Menü für vierzig Gäste anrichtet. Justine sieht ihm dabei zu und hat plötzlich einen Kloß im Hals, aus dem Nichts, und sie wüsste nicht zu sagen, warum.
+
+Zum Essen gibt es die Linsen, den Fisch, einen Salat mit Radicchio und Orangen. Sie essen langsam. Er erzählt, dass die Imker im Verein gestern über den Preis von Honigtöpfen gestritten haben, zwei Stunden lang, und dass seine Schwester ein neues Glas geschickt hat, aus Tannenwald diesmal, dunkler, fast wie Karamell. Sie erzählt vom Samstag, von den Croissants, von Mira, die in Prüfungen steckt.
+
+„Und der Dezember?“, fragt er, als der Teller leer ist.
+
+„Gut.“
+
+„Wie gut?“
+
+Justine legt die Gabel hin. „Gut genug, dass ich mir in den Januar keine Sorgen machen muss.“
+
+Er nickt. Er fragt nicht weiter, aber seine Hand liegt einen Moment neben ihrer auf dem Tisch, so nah, dass man es kaum Berührung nennen würde.
+
+„Die Fenster“, sagt er nach einer Weile. „Für den Bahnhof, im Schaufenster. Zwei sind rissig geworden. Kannst du Donnerstag?“
+
+„Donnerstag hab ich offen.“
+
+„Dann Montag nach Weihnachten.“
+
+„Montag nach Weihnachten“, sagt sie, und der Kloß ist wieder da, aber diesmal ist er warm.
+
+Auf dem Weg nach draußen findet sie den Schlüssel, im Kühlschrank, zwischen Butter und einem Glas Senf. Sie legt ihn in die Schale im Flur zurück, wo er hingehört.
+
+*12:41 Uhr.*
