@@ -55,6 +55,7 @@ TITEL = {
     'zahl_nicht_belegt': ('Fehler', 'Zahl der Stichwortnotiz steht in keiner Quelle'),
     'wohnsitz_nicht_im_haus': ('Widerspruch', 'Wohnort und Hausbuch passen nicht zusammen'),
     'satz_doppelt': ('Dopplung', 'derselbe Satz in mehreren Bänden'),
+    'weltdatenbank': ('Hinweis', 'Weltdatenbank: doppelt angelegt oder abweichende Zahl'),
 }
 ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
 
@@ -332,6 +333,16 @@ def lauf(vault, werkzeuge):
             for x in terminregister(baende): add(welt, 'termin_doppelt', x)
             for x in saetze_doppelt(baende): add(welt, 'satz_doppelt', x)
         for x in personenregister(wp): add(welt, 'person_doppelt', x)
+        wdb = os.path.join(wp, 'Werkzeuge', 'weltdb.py')
+        if os.path.exists(wdb):   # Weltdatenbank der Welt: doppelt angelegte Dinge, abweichende Zahlen
+            try:
+                import importlib.util, tempfile
+                os.environ.setdefault('FIRBROOK_WELTDB', os.path.join(tempfile.gettempdir(), f'welt_{welt}.db'))
+                spec = importlib.util.spec_from_file_location(f'weltdb_{welt}', wdb); m = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(m); m.bauen(still=True)
+                for x in m.pruefen(): add(welt, 'weltdatenbank', x)
+            except Exception as e:
+                stoerungen.append(f'{welt} weltdatenbank: {e}')
         d, err = lauf_json([W('kanon.py'), 'einstufen', vault, rel])
         if err: stoerungen.append(f'{welt} kanonstatus: {err}')
         for x in (d or []):
