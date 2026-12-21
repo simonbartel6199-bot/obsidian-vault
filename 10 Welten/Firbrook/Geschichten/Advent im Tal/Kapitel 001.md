@@ -50,31 +50,6 @@ Am Ende des Fenchelwegs setzt Simon den Blinker, obwohl weit und breit niemand f
 
 ---
 
-*Hauptwache Kirchacker · 0:40 Uhr*
-*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
-
-Der Aubry-Ring liegt um diese Zeit leer, die Schienen glänzen unter dem Schnee, und die Straßenbahnen stehen irgendwo und schlafen. Die Hauptwache taucht mit ihrem Uhrenturm aus dem Dunkel, die Zeiger auf zehn vor eins, und im Portal brennt das Licht, als hätte sie auf ihn gewartet.
-
-Simon nimmt die Zufahrt von der Seitenstraße im Norden, hinten am Schlauchturm, und parkt vorwärts ein, wie es auf der Wache jeder tut. Der Platz ist zur Hälfte besetzt. Im Fahrradständer neben dem Treppenhaus steht ein Rad, auf dessen Sattel noch kein Reif liegt. Jemand ist erst vor wenigen Minuten abgestiegen, und Simon weiß ziemlich genau, wer.
-
-Der Transponder piept freundlich, die Hoftür gibt nach. Zwei Treppenläufe, zwanzig Stufen und noch einmal zwanzig, dann der Mittelflur, die weiße Seite der Umkleide, sein Spind. Jacke, Hoodie und Jeans wandern hinein, die Brille in das Fach darüber, und er geht durch den Duschgang auf die schwarze Seite, wo die Einsatzkleidung hängt, von jemandem, der es ernst meint, ordentlich gelüftet. Der Überhang schließt mit dem vertrauten Klacken der Schnallen. Dann greift er die Messingstange und rutscht.
-
-Der Gang hinter den Fahrzeugen empfängt ihn mit Wärme. Die Deckenstrahlplatten halten die Halle auf mindestens sieben Grad über null, was sich nach fünf Grad Frost draußen wie Frühling anfühlt, und es riecht nach Dieselöl und Metall und kaltem Kaffee von irgendwoher. Simon folgt dem grün markierten Alarmweg an den Stellplätzen entlang, und die Fliesen im Schachbrett aus zwei Rottönen reichen ihm bis zu den Stiefeln.
-
-Zwei Stellplätze sind leer. Auf dem Boden vor ihnen stehen in weißer Schrift die Funkrufnamen, 1/46-1 und 1/24-1, und dahinter schwimmt der Abdruck der Räder noch nass auf den Fliesen. Das Tor zur Straße ist wieder geschlossen.
-
-An der Seitenwand zeigt das Alarmdisplay, was er sich schon denken kann: *B 1 · Mülltonne · Eannaplatz.* Darunter die zwei Fahrzeuge, ausgerückt um 0:36.
-
-Simon bleibt stehen, die Daumen im Gurt, und sieht eine Weile auf die leeren Plätze.
-
-„Dann bin ich wohl die Verstärkung“, sagt er zu niemandem.
-
-Hoch über ihm tickt das Werk der Uhr durch die Backsteinwand, ruhig und gleichmäßig, als hätte es mit alledem nichts zu tun.
-
-*0:42 Uhr.*
-
----
-
 *Hauptwache · 0:41 Uhr*
 *Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
 
@@ -144,3 +119,40 @@ Alistair ist inzwischen in seinen Hausschuhen halb über die Schwelle getreten u
 Von der Straße her schiebt sich blaues Licht über die Fachwerkhäuser, das TLF kommt.
 
 *0:45 Uhr.*
+
+---
+
+*Eannaplatz · 0:46 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
+
+Das TLF schiebt sich um 0:46 Uhr auf den Eannaplatz und hält hinter dem HLF. Linus stellt den Motor ab, Simon öffnet die Tür und lässt Iker über die Mitte hinter sich herausrutschen. Der Dampf über der Bank ist fast verflogen, nur ein dünner Schleier hängt noch unter der nächsten Laterne.
+
+Freya steht mit der Lampe in der Hand neben der Mülltonne und hat den Deckel zugeklappt. „Die Tonne ist aus“, sagt sie, bevor Simon etwas sagen kann.
+
+„Ich sehe es“, sagt Simon. „War sie wenigstens schön?“
+
+„Qualm, Zischen, ein Wirt in Hausschuhen. Das Programm.“
+
+„Hat jemand reingeschaut?“
+
+„Ich. Nass, schwarz, nichts mehr, was glimmt.“
+
+„Dann lassen wir sie fünf Minuten stehen und sehen noch einmal nach, bevor wir einrücken.“ Er sieht zu Linus. „Du übernimmst das, wenn es so weit ist?“
+
+Linus nickt und lehnt sich gegen die Fahrertür, die Brille wieder klar. Iker steht schon drüben am Wirtshaus, wo Alistair Cameron die Kanne in beiden Händen hält und ihm einen Becher füllt. Es ist Tee mit Honig und Zitrone, und der Duft reicht bis zur Bank.
+
+„Wir sind im Dienst“, ruft Freya zur Tür hinüber.
+
+„Tee ist kein Bier“, sagt Simon. Er geht hinüber und nimmt den zweiten Becher, den Alistair ihm schon hinhält. Der Becher ist heiß genug, dass er ihn von einer Hand in die andere wechselt, und im Schnee glänzt das blaue Licht der Rundumleuchten noch immer in langsamen Wellen.
+
+Giulia und Ilan rollen die Schläuche auf, Ilan zählt halblaut mit, und Mateo erklärt dem Wirt, wie lange das Wasser im Tank für eine solche Tonne reicht und was man damals am Neumarkt hätte besser machen können. Alistair hört höflich zu und füllt Mateos Becher nach, damit er etwas zu tun hat.
+
+Freya nimmt das Funkgerät.
+
+> *Leitstelle von Florian Firbrook 1/46-1: Einsatzstelle Eannaplatz, Mülltonne gelöscht, keine Verletzten. Wir rücken nach einer Nachkontrolle ein — kommen.*
+
+> *Florian Firbrook 1/46-1 von Leitstelle: verstanden, Einsatzende nach Nachkontrolle — Ende.*
+
+Der Schnee knirscht unter den Stiefeln, der Tee dampft, und die Laternen von 1885 halten ihre kleinen Lichter über den Platz, als wäre nichts gewesen.
+
+*0:51 Uhr.*
