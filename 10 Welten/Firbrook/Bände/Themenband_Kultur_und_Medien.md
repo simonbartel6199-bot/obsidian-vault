@@ -192,7 +192,7 @@ Ein Theater hat Firbrook nicht, aber eine Laienbühne, die in einem Burgsaal spi
 | **Name** | **Firbrook Herald** |
 | **Verlag** | Eigenverlag der Familie Goldschmidt seit 1849; Verlegerin **Mafalda Goldschmidt** (49) |
 | **Haus** | Geschäftshaus an der Diviciacosstraße 14 (GF ST-04): unten die Anzeigenannahme mit dem Schaukasten, in dem jeden Morgen die Titelseite hängt, oben die Redaktion |
-| **Erscheint** | montags bis samstags, morgens um fünf an Kiosk und Bahnhof; auf der Anfahrt beliefert der Wagen zuerst Glenhaven; dazu die Ausgabe im Netz, die den Tag über fortgeschrieben wird |
+| **Erscheint** | montags bis samstags, morgens um fünf an Kiosk und Bahnhof, die Austräger tragen schon ab vier aus; dazu die Ausgabe im Netz, die den Tag über fortgeschrieben wird |
 | **Verbreitung** | rund **9.000** gedruckte Exemplare, rund **3.000** Abos im Netz; das ganze Tal, Stadt, Glenhaven, Neelville und Candlewick |
 | **Beschäftigte** | rund **35**: Lokalredaktion, Sport, Fotografen, Anzeigen, Vertrieb; dazu freie Mitarbeiter in den Dörfern |
 | **Druck** | außerhalb des Tals; die Zeitung kommt nachts mit dem Lkw über die Bundesstraße |
