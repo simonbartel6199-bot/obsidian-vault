@@ -126,6 +126,8 @@
 - **Je Antwort genau ein Abschnitt (ein Strang), dann endet die Antwort.** Der nächste Abschnitt kommt erst nach Simons nächster Eingabe, auch wenn das Kapitel mehrere Stränge hat oder die Vorgabe mehrere Szenen nennt.
 - Nach einem Kapitel nicht fragen, wie es weitergeht; das Fragen unterbricht den Fluss.
 - Der Tag endet je Figur: wenn sie schlafen geht oder die Vorgabe es sagt; für die anderen läuft er weiter (Esme schläft, Simon ist im Einsatz). Wer nicht erzählt wird, hat seinen Tag trotzdem; kommt sie wieder vor, passt das Inzwischen zu dem, was über sie feststeht und schon erzählt ist.
+- **Tagesende = Simons Ansage.** Dann ohne Abschnitt: Rückblick, kurzer Fließtext (ein bis zwei Absätze), wichtigste Ereignisse und Entwicklungen zwischen den Figuren, nur aus dem Erzählten (Chronik des Tages als Grundlage). Derselbe Text still in die Chronik unter die letzte Zeile des Tages: `**Rückblick Mo 21.12.2026** (Kapitel N): …`, darunter neuer Tabellenkopf.
+- **Tagesbeginn:** Vor dem ersten Abschnitt eines neuen Tages, in derselben Antwort davor: `python3 Werkzeuge/termine.py tagesplan JJJJ-MM-TT` ausgeben (öffentliche Termine, Spiele, die sieben). Nur im Chat, nicht in den Vault. Dann der Abschnitt.
 
 | Eingabe | Folge |
 |---|---|
@@ -242,6 +244,7 @@
 ### Chronik
 
 - Nach jedem Kapitel, mit Datum und Kapitel: was in der Geschichte passiert ist. Grundlage dafür, was die Figuren später wissen können ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]).
+- Am Tagesende der Rückblick als Kapitelende (11).
 - Mitgeschrieben im Ordner Erzählgrundlagen: [[Chronik_Firbrook|Chronik]], [[Einsatzchronik_Firbrook|Einsatzchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]], [[Sportchronik_Firbrook|Sportchronik]].
 
 ### Nachrichtenprotokoll
@@ -253,7 +256,7 @@
 
 ## 17 · Selbstcheck
 
-**Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand im Vault, nicht, was gelesen wurde, um den Abschnitt zu schreiben, keine Ankündigungen, keine Zusammenfassungen. Außerhalb des Texts erscheint nur, was die Erzählgrundlagen in diesem Moment verlangen (Rückfrage nach 11), und ein Fehler, der auffällt. Eintragen in Vault, Chronik und Protokolle geschieht still.
+**Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand im Vault, nicht, was gelesen wurde, um den Abschnitt zu schreiben, keine Ankündigungen, keine Zusammenfassungen. Außerhalb des Texts erscheint nur, was die Erzählgrundlagen in diesem Moment verlangen (Rückfrage, Rückblick am Tagesende, Übersicht am Tagesbeginn, alle nach 11), und ein Fehler, der auffällt. Eintragen in Vault, Chronik und Protokolle geschieht still.
 
 - Nach jedem Abschnitt, bevor er gezeigt wird: den Abschnitt in eine Datei schreiben und `python3 Werkzeuge/kapitel_pruefen.py <Datei> --abschnitt JJJJ-MM-TT` laufen lassen (beginnt er das Kapitel, mit Kapitelüberschrift und ohne `--abschnitt`); mechanisch, dann die Prüfliste (18) und die [[Dialogregeln_Firbrook#11 · Prüfliste je Szene|Prüfliste der Dialogregeln]].
 - Fehler gefunden → kurz benennen, Abschnitt neu schreiben, die neue Fassung zeigen.
@@ -307,6 +310,7 @@
 
 - [ ] `kapitel_pruefen.py` ohne offenen Befund? (17)
 - [ ] Rückspeisungen gesammelt, nur als Q&A gefragt, nichts ohne OK eingetragen? (16)
+- [ ] Tagesbeginn mit Übersicht; Tagesende mit Rückblick im Chat und in der Chronik? (11)
 - [ ] Chronik und [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]] nachgetragen, Festlegungen zu Wetter und Sport eingetragen? (16)
 - [ ] Prüfliste der [[Dialogregeln_Firbrook|Dialogregeln]] durchgegangen? (17)
 - [ ] Im Chat nur die Geschichte, außer Rückfrage oder gefundenem Fehler? (17)

@@ -280,6 +280,11 @@ im Einsatz ist, ist der Tag der einen vorbei, der der anderen nicht. Wer gerade 
 erzählt wird, hat seinen Tag trotzdem. Kommt die Figur wieder vor, passt das, was sie
 inzwischen getan hat, zu dem, was über sie feststeht und was schon erzählt ist.
 
+**Den Erzähltag beendet der Autor.** Dann folgt ein Rückblick als kurzer Fließtext: die wichtigen
+Ereignisse und Entwicklungen des Tages, nur aus dem Erzählten. Er steht im Chat und als
+Kapitelende in der Chronik. **Vor dem ersten Abschnitt eines neuen Tages** steht im Chat die
+Übersicht aller öffentlichen und privaten Termine des Tages, nur im Chat.
+
 | Eingabe | Was passiert |
 |---|---|
 | **„weiter"** | nahtloser Anschluss — selbe Szene, selber Ort, die Uhrzeit läuft vom Schlussvermerk weiter |
@@ -474,8 +479,9 @@ Lesefluss nicht gestört wird.
 
 **Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand, nicht,
 was gelesen wurde, um den Abschnitt zu schreiben. Außerhalb des Texts erscheint nur, was
-die Erzählgrundlagen in diesem Moment verlangen — eine Rückfrage oder die Ausgabe am
-Sitzungsende —, und ein Fehler, der auffällt.
+die Erzählgrundlagen in diesem Moment verlangen — eine Rückfrage, der Rückblick am Tagesende,
+die Übersicht der Termine am Tagesbeginn oder die Ausgabe am Sitzungsende —, und ein Fehler,
+der auffällt.
 
 ---
 
@@ -523,6 +529,7 @@ Chat verloren.
 **Danach**
 - [ ] Selbstcheck durchgeführt — Fehler benannt oder schweigend bestanden?
 - [ ] Nachrichten ins Protokoll?
+- [ ] Neuer Tag mit der Übersicht der Termine begonnen, beendeter Tag mit Rückblick (Chat und Chronik)?
 - [ ] Neue Details zurückgespeist, Ereignisse in die Chronik?
 - [ ] Nicht gefragt, wie es weitergeht?
 - [ ] Am Sitzungsende alles als Datei ausgegeben?
