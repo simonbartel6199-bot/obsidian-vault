@@ -9,12 +9,14 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 - neu: Esme Bartel: Dienstag bis Freitag, 8 bis 18 Uhr, außer vom 24. bis 26.12. — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Cea
 - neu: Esme Bartel: Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firb
 - neu: Esme Bartel: Montag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook
-- neu: Esme Bartel: Samstag, 18 Uhr, außer vom 24. bis 26.12. — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (
+- neu: Esme Bartel: Samstag, 18 Uhr, in der Spielzeit — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) o
 - neu: Esme Bartel: Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12. — Laden · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
 - neu: Justine Charbonneau: Dienstag bis Sonntag, 5 bis 18 Uhr, außer am 25. und 26.12. — Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr, an Heiligabend nur von 8 b
+- neu: Maëlle Thibodeau: Advent, außer an Heiligabend — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr · Boutique Maëlle · *beweglich* ·
 - neu: Maëlle Thibodeau: Montag bis Freitag, 9:30 bis 18:30 Uhr, außer vom 24. bis 26.12. — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa · Bouti
 - neu: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens, außer vom 24. bis 26.12. — Boutique, geöffnet von 10 bis 16 Uhr · Bou
 - neu: Rhiannon MacPherson: Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Dienst am Stand des MacPherson-Hofs auf dem Weihnacht
+- neu: Simon Bartel: Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr, außer an Heiligabend — Glühweinstand · Weihnachtsmarkt · Freiwi
 - neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallan
 - neu: Simon Bartel: Montag bis Donnerstag, 14 bis 17 Uhr, außer vom 24. bis 26.12. — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mi
 - neu: Simon Bartel: Montag bis Donnerstag, 8 bis 12 Uhr, außer vom 24. bis 26.12. — Sprechstunde · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszen
@@ -28,9 +30,11 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 - entfallen: Esme Bartel: Samstag, 18 Uhr — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Fir
 - entfallen: Esme Bartel: Samstag, 8 bis 14 Uhr — Laden · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
 - entfallen: Justine Charbonneau: Dienstag bis Sonntag, 5 bis 18 Uhr — Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr · Café Justine, Litumaraplatz 4, Neustadt · Café Jus
+- entfallen: Maëlle Thibodeau: Advent — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr · Boutique Maëlle · *beweglich* ·
 - entfallen: Maëlle Thibodeau: Montag bis Freitag, 9:30 bis 18:30 Uhr — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa · Boutique Maëlle, Untertorstraße
 - entfallen: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
 - entfallen: Rhiannon MacPherson: Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Stand des MacPherson-Hofs auf dem Weihnachtsmarkt · H
+- entfallen: Simon Bartel: Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr — Glühweinstand · Weihnachtsmarkt · Freiwillige Feuerwehr · *bew
 - entfallen: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant ·
 - entfallen: Simon Bartel: Montag bis Donnerstag, 14 bis 17 Uhr — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mittwochs Candlewick · auf d
 - entfallen: Simon Bartel: Montag bis Donnerstag, 8 bis 12 Uhr — Sprechstunde · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszentrum am Aubry-Ring · Praxi
@@ -56,7 +60,7 @@ Jahreslauf:
 - 1. Sonntag im Oktober, 10 bis 17 Uhr — Tag der offenen Tür · Hauptwache · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - 11. November ab 17 Uhr — Martinsfeuer und Martinsumzug, abgesichert von der Wehr · im Wechsel Stadtplatz und Burg · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - 4. Freitag im November, 19 Uhr — Jahreshauptversammlung · Hauptwache · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
-- Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr — Glühweinstand · Weihnachtsmarkt · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
+- Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr, außer an Heiligabend — Glühweinstand · Weihnachtsmarkt · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 
 ## Esme Bartel
 
@@ -66,7 +70,7 @@ Laufend:
 - Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · Vereinsbuch Handball, Kap. 4
 - Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12. — Laden · Blumen Pendleton · mit Kira Pendleton
 - Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · mit Maïka Robin
-- Samstag, 18 Uhr, außer vom 24. bis 26.12. — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK
+- Samstag, 18 Uhr, in der Spielzeit — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK
 - Sonntag 10:30 Uhr — Kindergottesdienst · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · mit Maïka Robin · Terminkalender, Kap. 1
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Esme bringt das Dessert · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender, Kap. 1
 
@@ -93,7 +97,7 @@ Laufend:
 
 Jahreslauf:
 - Rennwochenenden des Cuprennens, je Samstag und Sonntag — Samstag Freies Training 8:30 Uhr, Qualifying 9:30 bis 10:15 Uhr, Rennen 1 um 13 Uhr; Sonntag Rennen 2 um 11 Uhr; Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr; die Boutique führt Léa allein · Glenhaven Ring · Automobilclub Salzpass, Racing Neelville (je Sommer gesetzt) · mit Silvester Asselin und Marcella Renault · Rennkalender, Kap. 1
-- Advent — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr · Boutique Maëlle · Vollprofil Maëlle, Kap. IV
+- Advent, außer an Heiligabend — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr · Boutique Maëlle · Vollprofil Maëlle, Kap. IV
 - Zweimal im Jahr, Dienstag bis Donnerstag in der letzten Januarwoche und in der vorletzten Juliwoche — Ordertage außerhalb des Tals; die Boutique führt Léa · außerhalb des Tals
 
 ## Tristan Gallant
