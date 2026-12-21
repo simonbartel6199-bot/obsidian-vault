@@ -654,3 +654,38 @@ Im Treppenhaus riecht es nach Bohnerwachs und Kaffee. Im ersten Stock kommt ihne
 Der Gang liegt still. Ganz hinten blinkt über einer Tür ein rotes Licht im Takt der Anlage, ruhig, gleichmäßig. Und in der Luft, ganz fein, hängt etwas Süßliches und Scharfes zugleich.
 
 *10:53 Uhr.*
+
+---
+
+*Haus am Eannaplatz, Obergeschoss Ost · 10:53 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Zehn Meter sind es bis zur Tür, und Simon legt sie in der Hocke zurück, den Handrücken knapp über dem Boden. Bao und Iker folgen versetzt, der Schlauchtragekorb schleift leise über den Teppich. Vor dem Zimmer bleibt Simon stehen, hebt die Hand, und die beiden gehen in die Knie. Er tastet die Tür mit dem Handschuh ab, oben, in der Mitte, unten. Kalt. Er legt das Ohr an das Holz. Nichts, nur das Summen der Anlage.
+
+„Tür ist kalt, kein Knistern“, sagt er, und die Maske macht seine Stimme dumpf. „Ich öffne, Bao hält die Tür, Iker bleibt am Boden hinter mir. Wasserlöscher bereit.“
+
+„Wasserlöscher bereit“, sagt Iker und hebt die rote Kübelspritze ein Stück, wie eine Laterne.
+
+Simon sieht Bao kurz an, und selbst durch die Maske sieht er das Grinsen. „Kein Wort“, sagt er.
+
+Er drückt die Klinke herunter und schiebt die Tür einen Spalt auf. Der Geruch kommt als Welle: Wachs, versengte Wolle, etwas Süßes darunter. Unter der Decke steht eine dünne graue Schicht, nicht dicker als ein Handbreit, der Raum dahinter ist halbdunkel, die Vorhänge zu. Auf dem Bett, in der Ecke zum Fenster, glimmt ein orangefarbener Fleck, so groß wie ein Teller, mit einem schwarzen Rand. Daneben liegt ein Messingleuchter auf der Seite, daneben eine halb abgebrannte rote Kerze, der Docht noch rot.
+
+„Entstehungsbrand“, sagt Simon. „Bett, Decke glimmt, offene Flamme nicht erkennbar. Kein Mensch im Raum.“
+
+Er geht in die Hocke, zieht die Tür weiter auf, und Iker rutscht neben ihn. „Von der Seite, kurze Stöße auf die Glut, nicht auf die Wand“, sagt Simon. Iker drückt den Hebel. Ein klarer, harter Strahl trifft den Fleck, und es zischt, als würde man eine Pfanne ablöschen. Weißer Dampf steigt auf, die Glut verfärbt sich schwarz, ein, zwei Stöße noch. Bao springt vor, packt die Decke mit beiden Handschuhen und schiebt sie samt Matratzenbezug vom Bett, ein nasses, angesengtes Bündel, das er an den Rand zieht.
+
+„Wasser halt“, sagt Simon. Iker lässt den Hebel los.
+
+Er holt die Wärmebildkamera aus der Beintasche und fährt damit über die Matratze, die Wand, das Kissen. Das Display zeigt einen Fleck, der blau wird. „Matratze nass, Wand kalt, keine Glut mehr“, sagt er, und die Erleichterung rutscht ihm erst jetzt in die Schultern.
+
+> *Florian Firbrook 1/10-2 von 1/46-1 — Brandstelle gefunden, Zimmer 214, Bett. Entstehungsbrand, abgelöscht, keine Person im Zimmer, Ursache vermutlich Kerze. Wir kontrollieren nach und lüften. Kommen.*
+
+> *1/46-1 von 1/10-2 — verstanden. Ich lasse Hochdrucklüfter vorbereiten. Gebäude bleibt geräumt, nur Ostflügel.*
+
+Auf der Kommode liegt, ordentlich in einer Reihe, eine Schachtel Streichhölzer, ein Adventskranz aus Tannenzweigen mit drei Kerzen und einer Lücke, und ein Foto in einem Silberrahmen. Eine Frau mit grauem Dutt, die in eine Kamera lacht. Simon schaut einen Moment länger hin als nötig.
+
+Hinter ihnen im Gang hört er Schritte, die Pflegerin vom Frühdienst, die atemlos fragt: „Ist er … ist niemand …“
+
+„Niemand drin“, sagt Simon, und zum ersten Mal, seit der Melder gepiept hat, ist seine Stimme warm. „Wer wohnt hier?“
+
+*10:58 Uhr.*
