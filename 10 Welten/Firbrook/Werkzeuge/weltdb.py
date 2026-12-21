@@ -144,7 +144,7 @@ def bauen(still=False):
         if typ == "person":
             i = person_nach_notiz.get(rel) or fm.get("id")
             if not i: continue
-        elif fm.get("nummer", "").startswith("ST-"):
+        elif re.match(r"^[A-Z]{2}-\d+$", fm.get("nummer", "")):   # Kennungen der Bände (ST-, DK-) gelten
             i = fm["nummer"]
         else:
             i = K.hole(PRAEFIX.get(typ, NATUR), name)
@@ -209,6 +209,10 @@ def bauen(still=False):
                 if ort: eig.append((i, "ort", ort))
     except Exception as e:
         eig.append(("_", "fehler_termine", str(e)))
+    # Termin und gleichnamiges Fest, Brauch oder Veranstaltung verbinden (Kalenderzeile ↔ Stichwortnotiz)
+    feste = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art in ("fest", "brauch", "veranstaltung", "vereinsbrauch")}
+    for i, (_, art, n, _) in list(dinge.items()):
+        if art == "termin" and n.lower() in feste: bez.append((i, "termin_von", feste[n.lower()], "Name"))
 
     # Abschnitte und Volltext
     nr = 0; abschn = []
