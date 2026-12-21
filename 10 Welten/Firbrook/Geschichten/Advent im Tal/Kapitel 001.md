@@ -16,6 +16,8 @@ besetzung:
   - FB-P-00506 Ilan Cohen
   - FB-P-00208 Alistair Cameron
   - FB-P-01536 Esme Bartel
+  - FB-P-01545 Maëlle Thibodeau
+  - FB-P-01546 Léa Fortin
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -260,3 +262,36 @@ In der Wohnküche brennen noch die Kerzen vom Vorabend, die Lichterketten in der
 Unten klappert eine Tür, und durch die Dielen kommt Ranias Stimme, die irgendetwas auf Französisch ruft. Esme grinst, nimmt den Wasserkocher und füllt ihn.
 
 *9:41 Uhr.*
+
+---
+
+*Boutique Maëlle, Untertorstraße 18 · 9:30 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Maëlle: 9:30 Uhr Boutique, geöffnet von 10 bis 20 Uhr*
+
+Maëlle schiebt um 9:30 Uhr die Ladentür mit der Schulter auf, in der einen Hand eine Papiertüte von Hinrichs, in der anderen die Schlüssel. Die Glocke über der Tür klingelt, und aus dem Hinterzimmer kommt ein „Guten Morgen!“, das schon sehr wach ist.
+
+„Guten Morgen, Léa.“ Maëlle bleibt einen Moment stehen und lässt die Wärme des Ladens auf sich wirken, den Duft von Wolle und Leder und der Duftkerze, die jeden Morgen angezündet wird. Draußen auf der Untertorstraße liegt der Schnee in schmalen Wällen am Rand, und die Passanten ziehen die Schultern hoch. „Dreißig Minuten, vier Puppen, ein Mantel. Das schaffen wir.“
+
+„Ich hab schon zwei“, sagt Léa. Sie steht im Schaufenster, die Arme voll Strick, und sieht Maëlle über eine Schulterpolsterung hinweg an. Sie ist schnell und ehrgeizig, und das sieht man ihr an, wenn sie ihre eigenen Ideen im Gesicht hat. „Und ich dachte, heute ist die cremefarbene Strickjacke mit den Perlmuttknöpfen dran. Für das Konto. Ich hab sie gestern Abend schon fotografiert.“
+
+Maëlle stellt die Tüte auf den Tresen, zieht den Trenchcoat aus und hängt ihn an den Haken, darunter der Strick in Creme und der schwarze Rock mit der goldenen Schnalle. Sie nimmt die Strickjacke von der Puppe, hält sie ins Licht und dreht sie einmal um.
+
+„Perlmutt“, sagt sie. „Bei dem Wetter?“
+
+„Gerade bei dem Wetter. Es ist Advent, es ist grau, und die Leute wollen etwas, das glänzt.“
+
+Maëlle denkt kurz nach. „Gut“, sagt sie. „Aber wir hängen sie nicht vorne ins Fenster. Wir stellen sie an den zweiten Platz, da fällt das Licht von der Laterne drauf.“
+
+Léa strahlt, versucht es zu verbergen und scheitert. Sie läuft zur Tür, holt zwei Stoffbahnen aus dem Lager und kommt mit einem Armvoll Zubehör zurück. Maëlle packt in der Zwischenzeit die Kartons aus, die am Freitag gekommen sind: Strick, ein Mantel in Kamel, zwei Paar Stiefel. Sie schneidet das Klebeband mit einem schnellen Zug durch und zählt die Teile ab, ohne hinzusehen.
+
+„Heute Abend zähle ich die Herzen“, sagt Léa vom Fenster her. „Und morgen sage ich dir, was angekommen ist.“
+
+„Wie jeden Abend.“
+
+„Aber heute zähle ich genauer.“
+
+Maëlle lacht, kurz und trocken, nimmt das Gebäck aus der Tüte und legt das größere Stück auf einen Teller. Sie stellt ihn auf die Fensterbank, neben die Puppe, die gerade ihre Strickjacke bekommt.
+
+„Frühstück“, sagt sie. „Bevor die Kundschaft kommt.“
+
+*9:44 Uhr.*
