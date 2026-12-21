@@ -189,7 +189,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass** · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier · [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag|Vollprofil Cilian, Kap. XIV]]
 
-**Letzter Samstag im Monat, 20 Uhr — Auftritt der Band in einer Kneipe in der Stadt** · wechselnd · die Band · *formelbasiert* · mit Ciannait Cormier
+**Letzter Samstag im Monat, 20 Uhr, außer vom 24. bis 26.12. — Auftritt der Band in einer Kneipe in der Stadt** · wechselnd · die Band · *formelbasiert* · mit Ciannait Cormier
 
 ### Jahreslauf
 
