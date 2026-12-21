@@ -27,6 +27,11 @@ besetzung:
   - FB-P-00777 Pilar Ortega
   - FB-P-00232 Aoife Murphy
   - FB-P-00248 Bao Tran
+  - FB-P-00541 Jarek Kowalczyk
+  - FB-P-00738 Nikolai Orlow
+  - FB-P-00954 Zuri Diallo
+  - FB-P-00495 Henrik Jacobsen
+  - FB-P-00768 Pascale Robichaud
   - FB-P-01554 Nuala MacPherson
   - FB-P-01560 Catalina Madden
   - FB-P-01561 Josephine Laurent
@@ -613,79 +618,101 @@ Das Tor ist oben. Pilar rollt hinaus, das Licht dreht sich über die verschneite
 *Haus am Eannaplatz, Feldrainweg 27a · 10:46 Uhr*
 *Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
 
-Keine zwei Minuten dauert die Fahrt, und Pilar nimmt die Kurve zum Feldrainweg so weich, dass unter den Rädern nur der Schnee leise knirscht. Das Fachwerk des Heims steht dunkel und still hinter den Vogelkirschen, auf den Bänken am Platz sitzt niemand, nur eine Amsel hüpft auf der Lehne. Aus keinem Fenster dringt Rauch.
+Keine zwei Minuten dauert die Fahrt. Pilar stellt das HLF auf der Zufahrt am Hauptzugang ab, bewusst schräg, damit hinter ihr für die Drehleiter Platz bleibt, und schaltet das Blaulicht auf Standlicht. Das Fachwerk steht still hinter den Vogelkirschen, auf den Bänken am Platz sitzt niemand, nur eine Amsel hüpft über die Lehne. Aus keinem Fenster dringt Rauch.
 
-„Sieht nach Toaster aus“, sagt Bao von hinten.
+> *Leitstelle von Florian Firbrook 1/46-1 — an der Einsatzstelle eingetroffen, Erkundung läuft, kommen.*
 
-„Sieht aus wie alles“, sagt Simon und klinkt den Gurt aus. „Bis man drin ist.“
+> *Florian Firbrook 1/46-1, Leitstelle, verstanden.*
 
-> *Leitstelle von Florian Firbrook 1/46-1 — Einsatzstelle erreicht, Erkundung läuft.*
+Hinter dem HLF hält leise der Explorer. Linus steigt aus, setzt den Helm auf und hebt kurz die Hand, und Simon weiß, dass das heißt: *Ich übernehme.*
 
-Am Hauptzugang steht schon jemand in der offenen Schiebetür, die Hand am Rahmen, in der anderen einen Schlüsselbund: Pascale Robichaud, die Heimleiterin, in Strickjacke und Hausschuhen, die Brille in die Haare geschoben. Sie ist offensichtlich vom Schreibtisch hierher gerannt, aber sie spricht ruhig, wie jemand, der in diesem Haus jede Tür kennt.
+> *Leitstelle von Florian Firbrook 1/10-2 — ich übernehme die Einsatzleitung. Einsatzstelle Haus am Eannaplatz. Bitte Rettungsdienst vorsorglich bereithalten, kommen.*
 
-„Simon. Meldergruppe zwei, Obergeschoss Ost, das ist der Flügel mit den Zimmern zum Garten. Die Anlage zeigt Melder 214. Eine Kollegin vom Frühdienst ist oben und schaut, sie hat vor einer Minute angerufen, sie riecht etwas.“
+> *Florian Firbrook 1/10-2, Leitstelle — verstanden, Rettungsdienst wird vorinformiert.*
 
-„Was riecht sie?“
+Am Hauptzugang wartet der Haustechniker des Hauses, ein Mann in Arbeitsjacke, den Schlüsselbund in der Hand, die Stirn in Falten. „Die Zentrale ist hier“, sagt er und geht voran, an der Rezeption vorbei zu einem grauen Schrank neben dem Schlüsseldepot. Linus folgt ihm im Laufschritt. Auf dem Anzeigefeld der Brandmeldezentrale blinkt eine einzige rote Zeile: Meldergruppe 2, ein Melder, Obergeschoss Ost.
 
-„Sie sagt, wie Wachs. Und verbrannter Stoff.“
+„Zimmer 214“, liest der Haustechniker von der Laufkarte ab und tippt auf den Plan. „Gartenseite, drittes Fenster von links. Das ist ein Einzelzimmer.“
 
-Hinter ihnen hält der Explorer, fast lautlos, und Linus steigt aus, das Tablet unter dem Arm. Simon meldet ihm in drei Sätzen: Anlage, Melder, Geruch. Linus nickt, sieht kurz zur Fassade hinauf, zählt Fenster, so scheint es.
+„Rauchmelder oder Handmelder?“
 
-„Erkundung mit Atemschutz“, sagt er. „Du führst, ich übernehme die Einsatzleitung. Pascale, wo sind Bewohner im Ostflügel?“
+„Rauchmelder.“
 
-„Elf Zimmer, davon fünf belegt. Die meisten sitzen um die Zeit im Aufenthaltsraum, der ist unten.“ Sie zögert. „In 214 wohnt ein Herr, der geht erst nach dem Mittagessen wieder auf sein Zimmer.“
+> *Florian Firbrook 1/46-1 von 1/10-2 — die Anlage zeigt Melder Zimmer 214, Obergeschoss Ost, Gartenseite, drittes Fenster von links. Erkundung außen auf dieses Fenster. Angriffstrupp bereitet sich vor, kommen.*
 
-„Dann ist er hoffentlich unten“, sagt Linus.
+Simon, schon in Bewegung, hebt das Funkgerät. „1/46-1 verstanden. Ich gehe außen herum.“
 
-Im Funkgerät knackt es, und die Stimme der Leitstelle klingt nüchtern und eine Spur tiefer als sonst.
+An der HLF-Flanke hat Pilar die Pumpe angeworfen, der Motor dreht höher, dann im Leerlauf. Bao und Iker haben die Atemschutzgeräte aufgesetzt. Bao hat sich den Verteiler an die Hand genommen, Iker rollt zwei C-Schläuche aus, und Jarek und Nikolai vom Schlauchtrupp kuppeln die B-Leitung an die Pumpe, Storz um Storz, ohne ein Wort zu verlieren. „Verteiler am Hauptzugang“, sagt Bao und legt ihn an der Eingangstreppe ab.
 
-> *Florian Firbrook 1/10-2, Leitstelle — Rückruf vom Heim liegt vor. Pflegekraft meldet Brandgeruch Obergeschoss Ost, Rauch nicht sichtbar. Ende.*
+Simon läuft links am Fachwerk entlang, durch das offene Gartentor zum Aubry-Ring. Hier sitzen die Bewohner im Sommer unter dem Kastanienbaum, jetzt steht dort ein Klapptisch mit einer Thermoskanne. Er zählt Fenster, ein, zwei, drei. Das dritte steht auf Kipp. Aus dem Spalt zieht ein dünner grauer Faden, kaum mehr als der Hauch einer Zigarette, und biegt sich über die Dachkante.
 
-> *Leitstelle von 1/10-2 — verstanden. Wir erkunden mit Atemschutz.*
+> *Florian Firbrook 1/10-2 von 1/46-1 — Rauchaustritt am Fenster, Obergeschoss Ost, Gartenseite, drittes von links, Fenster gekippt. Keine Flammen sichtbar, kommen.*
 
-Simon ist schon am HLF. Bao und Iker haben die Atemschutzgeräte aufgesetzt, Masken noch am Hals, Pilar hängt Bao den Schlauchtragekorb über die Schulter und klopft ihm auf den Rücken. Auf Simons Nicken schließen die beiden die Masken, und die Welt wird um sie herum ein Stück kleiner und lauter. Der erste Atemzug aus dem Gerät, das Zischen, das metallische Klicken.
+> *1/46-1 von 1/10-2 — verstanden. Florian Firbrook 1/34-1 von 1/10-2: Drehleiter in Stellung Gartenseite, Zufahrt über den Aubry-Ring, Fenster drittes von links im Obergeschoss. Kommen.*
 
-„Trupp geht vor über Treppenhaus Ost“, sagt Simon. „Ich geh mit rein, Rauchmelder und Wärme prüfen, zuerst Tür 214. Pilar, Verteiler am Hauptzugang, Wasser steht bereit, aber noch nichts legen.“
+> *1/10-2 von 1/34-1 — verstanden, Drehleiter geht über den Aubry-Ring in Stellung.*
 
-„Wasser steht bereit“, sagt Pilar.
+Aus dem Erdgeschoss kommen Stimmen, zuerst Schritte, dann tritt eine Pflegerin durch die Seitentür, eine Bewohnerin am Arm. „Waagerecht in den Westflügel“, ruft eine Stimme, die Simon als Pascale Robichaud erkennt. „Rollstühle zuerst, dann die Gehfähigen, immer zwei Schwestern pro Bereich.“ Hinter einem Erdgeschossfenster sieht er Isabel Bartel, mit dem Rollator, den Mantel schon an. Sie sieht ihn, und für einen Moment hebt sie die Hand. Er hebt seine kurz.
 
-Im Treppenhaus riecht es nach Bohnerwachs und Kaffee. Im ersten Stock kommt ihnen ein Pfleger entgegen, jung, mit rotem Kittel und einem Feuerlöscher in der Hand, den er wie ein Baby hält. „Ich habe nichts gemacht“, sagt er, „aber es riecht, und die Tür ist zu.“
+> *Florian Firbrook 1/24-1 von 1/10-2 — Tanklöschfahrzeug: Steigleitung am Hauptzugang einspeisen, Entnahme aus dem eigenen Tank, Wasser auf Befehl. Kommen.*
 
-Der Gang liegt still. Ganz hinten blinkt über einer Tür ein rotes Licht im Takt der Anlage, ruhig, gleichmäßig. Und in der Luft, ganz fein, hängt etwas Süßliches und Scharfes zugleich.
+> *1/10-2 von 1/24-1 — verstanden, speise die Steigleitung am Hauptzugang ein, Wasser auf Befehl.*
 
-*10:53 Uhr.*
+> *Florian Firbrook 1/46-1 von 1/10-2 — Angriffstrupp über Treppenhaus Ost vor, Zimmer 214, ein C-Rohr. Schlauchtrupp rüstet sich als Sicherheitstrupp aus. Kommen.*
+
+*10:52 Uhr.*
 
 ---
 
-*Haus am Eannaplatz, Obergeschoss Ost · 10:53 Uhr*
+*Haus am Eannaplatz, Treppenhaus Ost · 10:52 Uhr*
 *Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
 
-Zehn Meter sind es bis zur Tür, und Simon legt sie in der Hocke zurück, den Handrücken knapp über dem Boden. Bao und Iker folgen versetzt, der Schlauchtragekorb schleift leise über den Teppich. Vor dem Zimmer bleibt Simon stehen, hebt die Hand, und die beiden gehen in die Knie. Er tastet die Tür mit dem Handschuh ab, oben, in der Mitte, unten. Kalt. Er legt das Ohr an das Holz. Nichts, nur das Summen der Anlage.
+Im Treppenhaus Ost riecht es nach Bohnerwachs. Bao geht voran, die Maske geschlossen, das Strahlrohr in der Hand, hinter ihm Iker mit dem Schlauch in großen Buchten über der Schulter. Vor dem ersten Absatz bleiben sie stehen. Bao hebt die Hand, Iker legt zwei Schlaufen ab.
 
-„Tür ist kalt, kein Knistern“, sagt er, und die Maske macht seine Stimme dumpf. „Ich öffne, Bao hält die Tür, Iker bleibt am Boden hinter mir. Wasserlöscher bereit.“
+> *Florian Firbrook 1/46-1.3 von 1/10-2 — Angriffstrupp einsatzbereit, Treppenhaus Ost, Erdgeschoss, kommen.*
 
-„Wasserlöscher bereit“, sagt Iker und hebt die rote Kübelspritze ein Stück, wie eine Laterne.
+> *1/46-1.3 von 1/10-2 — verstanden. Obergeschoss Ost, Zimmer 214, zweite Tür links vom Treppenabsatz. Vorgehen mit C-Rohr, Wasser auf Befehl. Kommen.*
 
-Simon sieht Bao kurz an, und selbst durch die Maske sieht er das Grinsen. „Kein Wort“, sagt er.
+Draußen ruft Linus über die Zufahrt nach dem ELW, dessen blaues Licht eben an der Hecke auftaucht. Zuri Diallo springt heraus, die Mappe in der Hand, und nimmt den Platz am Klapptisch hinter dem Fahrzeug ein, den Funkhörer am Ohr. „Angriffstrupp angeschlossen“, sagt sie und schreibt es auf. „Zehn Uhr dreiundfünfzig. Zwei Geräteträger, Bao Tran, Iker Domínguez.“
 
-Er drückt die Klinke herunter und schiebt die Tür einen Spalt auf. Der Geruch kommt als Welle: Wachs, versengte Wolle, etwas Süßes darunter. Unter der Decke steht eine dünne graue Schicht, nicht dicker als ein Handbreit, der Raum dahinter ist halbdunkel, die Vorhänge zu. Auf dem Bett, in der Ecke zum Fenster, glimmt ein orangefarbener Fleck, so groß wie ein Teller, mit einem schwarzen Rand. Daneben liegt ein Messingleuchter auf der Seite, daneben eine halb abgebrannte rote Kerze, der Docht noch rot.
+Pilar, am Bedienstand, ruft herüber: „Wasser am Verteiler, Druck steht.“
 
-„Entstehungsbrand“, sagt Simon. „Bett, Decke glimmt, offene Flamme nicht erkennbar. Kein Mensch im Raum.“
+Am Heck des HLF streift Jarek die Haube über, Nikolai hakt ihm den Gurt am Atemschutzgerät zu. Sie sehen aus wie zwei Männer, die wissen, dass man sie hoffentlich nicht braucht.
 
-Er geht in die Hocke, zieht die Tür weiter auf, und Iker rutscht neben ihn. „Von der Seite, kurze Stöße auf die Glut, nicht auf die Wand“, sagt Simon. Iker drückt den Hebel. Ein klarer, harter Strahl trifft den Fleck, und es zischt, als würde man eine Pfanne ablöschen. Weißer Dampf steigt auf, die Glut verfärbt sich schwarz, ein, zwei Stöße noch. Bao springt vor, packt die Decke mit beiden Handschuhen und schiebt sie samt Matratzenbezug vom Bett, ein nasses, angesengtes Bündel, das er an den Rand zieht.
+> *Florian Firbrook 1/46-1 von 1/10-2 — Schlauchtrupp als Sicherheitstrupp einsatzbereit?*
 
-„Wasser halt“, sagt Simon. Iker lässt den Hebel los.
+> *1/10-2 von 1/46-1.4 — Sicherheitstrupp einsatzbereit, am Treppenhaus Ost, Erdgeschoss.*
 
-Er holt die Wärmebildkamera aus der Beintasche und fährt damit über die Matratze, die Wand, das Kissen. Das Display zeigt einen Fleck, der blau wird. „Matratze nass, Wand kalt, keine Glut mehr“, sagt er, und die Erleichterung rutscht ihm erst jetzt in die Schultern.
+> *1/46-1.4, verstanden. Bleibt am Verteiler, kommen.*
 
-> *Florian Firbrook 1/10-2 von 1/46-1 — Brandstelle gefunden, Zimmer 214, Bett. Entstehungsbrand, abgelöscht, keine Person im Zimmer, Ursache vermutlich Kerze. Wir kontrollieren nach und lüften. Kommen.*
+Im Obergeschoss ziehen sich die ersten grauen Schlieren an der Decke entlang. Bao tastet die Tür von 214 ab, oben, in der Mitte, unten, und dreht sich zu Iker, der nickt.
 
-> *1/46-1 von 1/10-2 — verstanden. Ich lasse Hochdrucklüfter vorbereiten. Gebäude bleibt geräumt, nur Ostflügel.*
+> *Florian Firbrook 1/10-2 von 1/46-1.3 — Tür 214 warm, Rauch am Türrahmen, Zimmer verschlossen. Wir gehen rein, Wasser bereit.*
 
-Auf der Kommode liegt, ordentlich in einer Reihe, eine Schachtel Streichhölzer, ein Adventskranz aus Tannenzweigen mit drei Kerzen und einer Lücke, und ein Foto in einem Silberrahmen. Eine Frau mit grauem Dutt, die in eine Kamera lacht. Simon schaut einen Moment länger hin als nötig.
+> *1/46-1.3, 1/10-2 — verstanden. Wasser auf Zuruf.*
 
-Hinter ihnen im Gang hört er Schritte, die Pflegerin vom Frühdienst, die atemlos fragt: „Ist er … ist niemand …“
+Bao öffnet die Tür einen Spalt. Rauch drückt heraus, grau, träge, wie Nebel über einem Feld. Er schiebt die Tür weit auf, und im Halbdunkel glüht in der Ecke am Fenster ein Fleck auf dem Bett, ringsum züngelt eine Kante gelber Flamme an der Bettdecke. Daneben liegt ein Messingleuchter auf der Seite.
 
-„Niemand drin“, sagt Simon, und zum ersten Mal, seit der Melder gepiept hat, ist seine Stimme warm. „Wer wohnt hier?“
+„Feuer! Bett, Zimmer 214!“, ruft Bao. „Wasser marsch!“
 
-*10:58 Uhr.*
+Der Schlauch zuckt, wird hart, dann kommt der Strahl, ein kurzer, harter Stoß aufs Bett, dann ein zweiter in die Raumecke. Dampf steigt auf, dichter, weißer. Iker schiebt sich hinter Bao, hält den Schlauch, damit der Rücken nicht zieht.
+
+„Wasser halt!“
+
+Es tropft. Der gelbe Rand ist verschwunden, die Decke zischt noch leise. Bao hebt die Wärmebildkamera, sucht die Wand, das Kissen, die Matratze und schüttelt den Kopf. „Kein Brandherd mehr.“
+
+> *1/10-2 von 1/46-1.3 — Feuer in Zimmer 214 aus, Entstehungsbrand am Bett, Kerze als Ursache, keine Person im Zimmer. Wir kontrollieren nach, kommen.*
+
+> *1/46-1.3, verstanden.*
+
+Draußen schiebt sich im selben Moment das Gelenk der Drehleiter über die Hecke, Henrik schwenkt den Korb zum Fenster. Ilan lehnt am Bedienstand, die Hand am Hebel, und meldet über Funk, dass die Leiter in Stellung steht.
+
+> *Florian Firbrook 1/10-2 von 1/34-1 — Drehleiter in Stellung am Fenster, Gartenseite.*
+
+> *1/34-1, 1/10-2 — verstanden. Fenster öffnen und lüften, Überdrucklüfter folgt. Alle Bewohner?*
+
+Linus dreht sich zu Pascale, die vor dem Hauptzugang im Mantel wartet und die Namensliste an die Brust drückt. „Vollzählig“, sagt sie. „Alle im Westflügel. Auch der Bewohner aus 214, er hat im Aufenthaltsraum Karten gespielt.“
+
+> *Leitstelle von Florian Firbrook 1/10-2 — Brand im Pflegeheim aus, Personen vollzählig, keine Verletzten. Ostflügel Obergeschoss wird entraucht. Bitte B-Dienst zur Einsatzstelle, kommen.*
+
+*11:02 Uhr.*
