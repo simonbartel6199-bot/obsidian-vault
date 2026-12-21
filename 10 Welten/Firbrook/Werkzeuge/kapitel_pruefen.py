@@ -165,6 +165,12 @@ def main(pfad, abschnitt_tag=None):
     try:
         reg = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))["personen"]
         bekannt = {p["name"] for p in reg}; vornamen = {p["name"].split()[0] for p in reg}
+        try:
+            import weltdb   # auch Namen ohne Titel und Aliase („Valérie Côté“ für „Dr. Valérie Côté“)
+            bekannt |= {r[0] for r in weltdb.verbindung().execute("select a.name from alias a join ding d on d.id=a.id where d.art='person'")}
+            bekannt |= {n.title() for n in list(bekannt) if n.islower()}
+        except Exception:
+            pass
         nicht = re.compile(r"^(Uhr|Straße|Gasse|Platz|Kirche|Hof|Firbrook|Glenhaven|Neelville|Candlewick|Café|Blumen)$")
         for i, z in enumerate(zeilen):
             for vn, nn in re.findall(r"\b([A-ZÄÖÜ][a-zäöüßéèëïçáàâ]+) ([A-ZÄÖÜ][a-zäöüßéèëïç'-]+)\b", z):

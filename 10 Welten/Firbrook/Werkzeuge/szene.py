@@ -50,11 +50,19 @@ def ascii_name(n):
 
 # ---------------- Figuren ----------------
 def figuren_lesen(angabe):
-    reg = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))["personen"]
+    reg = [p for p in json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))["personen"]
+           if p.get("status") in (None, "aktiv")]   # verwaiste Kennungen (Notiz umbenannt) nicht mehr zuordnen
     out = []
     for teil in [t.strip() for t in angabe.split(",") if t.strip()]:
         voll = SIEBEN.get(teil, teil)
         treffer = [p for p in reg if p["name"] == voll] or [p for p in reg if p["name"].split()[0] == teil]
+        if not treffer:
+            try:
+                import weltdb
+                ids = [i for i in weltdb.finde(voll) if i.startswith("FB-P")]
+                treffer = [p for p in reg if p["id"] in ids]
+            except Exception:
+                pass
         if not treffer: out.append(dict(name=voll, id="?", sieben=voll in SIEBEN.values())); continue
         p = treffer[0]
         out.append(dict(name=p["name"], id=p["id"], sieben=p["name"] in SIEBEN.values(), mehrdeutig=len(treffer) > 1,
@@ -380,9 +388,34 @@ def umfeld_teil(figs, ort, am_ort=""):
     return out
 
 
+ORTSARTEN = ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "organisation", "gewässer", "wald", "wiese", "gipfel", "pass")
+
+
+def ort_db(ort):
+    """Der Ort laut Weltdatenbank: Kennung, Lage, Adresse, wer dort verbunden ist, wo er genannt wird."""
+    try:
+        import weltdb
+        out = []
+        for name, i in weltdb.im_text(ort, ORTSARTEN)[:3]:
+            d = weltdb.ding(i); e = d["eigenschaften"]
+            lage = [n for a, z, n in d["beziehungen"] if a == "liegt_in"]
+            teile = [f"**{d['name']}** ({i}, {d['art']})"] + ([f"liegt in {', '.join(lage)}"] if lage else []) + \
+                    ([f"Adresse {e['adresse'][0]}"] if e.get("adresse") else []) + ([f"Zeit {e['zeit'][0]}"] if e.get("zeit") else [])
+            out.append("- " + " · ".join(teile))
+            leute = sorted({n for a, v, n in d["rueckwaerts"] if a in ("verbunden_mit", "liegt_an", "mitglied_von") and v.startswith("FB-P")})
+            if leute: out.append(f"  - verbunden: {', '.join(leute[:15])}" + (f" (+{len(leute) - 15})" if len(leute) > 15 else ""))
+            anker = []
+            for b, a_, z in d["fundstellen"]:
+                if f"[[{b}#{a_}]]" not in anker: anker.append(f"[[{b}#{a_}]]")
+            if anker: out.append(f"  - genannt in: {' · '.join(anker[:10])}" + (f" (+{len(anker) - 10})" if len(anker) > 10 else ""))
+        return (["**Der Ort laut Weltdatenbank:**"] + out) if out else []
+    except Exception as e:
+        return [f"*(Weltdatenbank nicht gelesen: {e})*"]
+
+
 def ort_teil(ort):
     worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß'-]{3,}", ort)] or [ort]
-    out = []; fund = []
+    out = ort_db(ort); fund = []
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         name = os.path.basename(datei)[:-3]
         if name.startswith(("Vollprofil_", "Kurzprofile_", "Ausnahmenregister", "Buch_der_Menschen")): continue

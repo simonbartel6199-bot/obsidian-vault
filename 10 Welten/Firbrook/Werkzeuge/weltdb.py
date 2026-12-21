@@ -1,0 +1,395 @@
+#!/usr/bin/env python3
+"""Weltdatenbank Firbrook (Arbeitswerkzeug für Claude, kein Kanon).
+
+Die Bände bleiben Prosa und Kanon. Diese Datenbank wird aus dem Vault erzeugt, nie von Hand gepflegt,
+und liegt außerhalb des Vaults (Standard: ~/.cache/firbrook/welt.db). Feste Kennungen stehen in
+`welt_ids.json` (wird nur ergänzt, nie neu nummeriert; Personen behalten ihre FB-P-Nummern aus
+personen_ids.json, Bauwerke ihre ST-Kennung).
+
+  python3 weltdb.py bauen                    # neu bauen (sonst automatisch, sobald ein Band neuer ist)
+  python3 weltdb.py ding "<Name oder ID>"    # ein Ding: Art, Aliase, Eigenschaften, Beziehungen, Fundstellen
+  python3 weltdb.py suche "<Wörter>" [--band B] [-n 10]   # Volltext über alle Abschnitte der Bände
+  python3 weltdb.py wer "<Name>"             # alle Dinge, auf die ein Name passt (Mehrdeutigkeit sehen)
+  python3 weltdb.py stand                    # Zahlen der Datenbank
+  python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen zu einem Ding (nur melden)
+
+Im Code:  import weltdb; db = weltdb.verbindung()   # baut neu, wenn nötig
+          weltdb.finde("Simon Bartel") -> [ID, ...]; weltdb.ding(ID) -> dict; weltdb.suche(...)
+
+Tabellen
+  ding(id, art, name, notiz)               alles mit fester Kennung
+  alias(name, id)                          Namen, Kurznamen, Kennungen (ohne Groß/klein)
+  eigenschaft(id, schluessel, wert)        Felder der Stichwortnotizen und Register
+  beziehung(von, art, zu, quelle)          liegt_in, mitglied_von, wohnt_in_viertel, liegt_an, steht_auf, verbunden_mit …
+  abschnitt(nr, band, anker, ebene, von, bis, text) + abschnitt_fts (Volltext)
+  fundstelle(id, band, anker, zeile)       wo ein Ding in den Bänden genannt wird
+"""
+import datetime as dt, glob, json, os, re, sqlite3, sys
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+WELT = os.path.dirname(HIER)
+B = os.path.join(WELT, "Bände")
+ERZ = os.path.join(WELT, "Erzählgrundlagen")
+STW = os.path.join(WELT, "Stichworte")
+IDS = os.path.join(HIER, "welt_ids.json")
+DB = os.environ.get("FIRBROOK_WELTDB", os.path.join(os.path.expanduser("~"), ".cache", "firbrook", "welt.db"))
+
+PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-S", "organisation": "FB-O",
+           "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",
+           "vereinsbrauch": "FB-F", "viertel": "FB-G", "teilgebiet": "FB-G", "dorf": "FB-G", "hof": "FB-G",
+           "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T"}
+NATUR = "FB-N"
+
+
+def _lies(p):
+    with open(p, encoding="utf-8") as f: return f.read()
+
+
+def _frontmatter(text):
+    if not text.startswith("---"): return {}
+    kopf = text.split("---", 2)[1]; out = {}
+    for z in kopf.split("\n"):
+        m = re.match(r"^([a-z_]+):\s*(.*)$", z)
+        if not m: continue
+        k, v = m[1], m[2].strip()
+        if v.startswith("["):
+            out[k] = [x.strip().strip('"') for x in re.findall(r'"[^"]*"|[^,\[\]]+', v[1:-1]) if x.strip().strip('"')]
+        else:
+            out[k] = v.strip('"')
+    return out
+
+
+def _link_ziel(s):
+    m = re.match(r"\[\[([^\]|#]+)", s or ""); return m[1].strip() if m else (s or "").strip()
+
+
+def _zellen(z):
+    return [c.strip() for c in re.split(r"(?<!\\)\|", z.strip().strip("|"))]
+
+
+# ------------------------------------------------------------------ feste Kennungen
+
+class Kennungen:
+    def __init__(self):
+        self.d = json.load(open(IDS, encoding="utf-8")) if os.path.exists(IDS) else {"stand": None, "zaehler": {}, "ids": {}}
+        self.neu = 0
+
+    def hole(self, praefix, schluessel):
+        k = f"{praefix}|{schluessel}"
+        if k not in self.d["ids"]:
+            n = self.d["zaehler"].get(praefix, 0) + 1; self.d["zaehler"][praefix] = n
+            self.d["ids"][k] = f"{praefix}-{n:05d}"; self.neu += 1
+        return self.d["ids"][k]
+
+    def sichern(self):
+        if self.neu:
+            self.d["stand"] = dt.date.today().isoformat()
+            json.dump(self.d, open(IDS, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+
+
+# ------------------------------------------------------------------ bauen
+
+def _abschnitte(band, text):
+    zeilen = text.split("\n"); out = []; aktuell = [band, band, 0, 1, []]
+    for i, z in enumerate(zeilen, 1):
+        m = re.match(r"^(#{1,4})\s+(.+?)\s*$", z)
+        if m:
+            if aktuell[4]: out.append((band, aktuell[1], aktuell[2], aktuell[3], i - 1, "\n".join(aktuell[4])))
+            aktuell = [band, m[2].strip(), len(m[1]), i, []]
+        else:
+            aktuell[4].append(z)
+    if aktuell[4]: out.append((band, aktuell[1], aktuell[2], aktuell[3], len(zeilen), "\n".join(aktuell[4])))
+    return out
+
+
+def bauen(still=False):
+    t0 = dt.datetime.now()
+    os.makedirs(os.path.dirname(DB), exist_ok=True)
+    tmp = DB + ".neu"
+    if os.path.exists(tmp): os.remove(tmp)
+    c = sqlite3.connect(tmp)
+    c.executescript("""
+    create table ding(id text primary key, art text, name text, notiz text);
+    create table alias(name text, id text);
+    create table eigenschaft(id text, schluessel text, wert text);
+    create table beziehung(von text, art text, zu text, quelle text);
+    create table abschnitt(nr integer primary key, band text, anker text, ebene int, von int, bis int, text text);
+    create virtual table abschnitt_fts using fts5(text, content='abschnitt', content_rowid='nr', tokenize='unicode61 remove_diacritics 2');
+    create table fundstelle(id text, band text, anker text, zeile int);
+    create table meta(schluessel text primary key, wert text);
+    """)
+    K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
+
+    def ding(i, art, name, notiz=""):
+        if i not in dinge: dinge[i] = (i, art, name, notiz)
+        aliase.append((name.lower(), i))
+
+    # Personen: Kennungen aus personen_ids.json
+    pid = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))
+    for p in pid["personen"]:
+        if p.get("status") not in (None, "aktiv"): continue
+        ding(p["id"], "person", p["name"], p.get("notiz", ""))
+        ohne = re.sub(r"^(Dr\.|Prof\.|Abt|Äbtissin|Bruder|Schwester|Pater|Mutter|Fürst|Fürstin|Graf|Gräfin|Herzog|Herzogin|König|Königin|Ritter|Sir|Lady)\s+", "", p["name"])
+        if ohne != p["name"] and " " in ohne: aliase.append((ohne.lower(), p["id"]))
+        if p.get("geburtsjahr"): eig.append((p["id"], "geburtsjahr", str(p["geburtsjahr"])))
+        if p.get("rolle"): eig.append((p["id"], "rolle", p["rolle"]))
+        if p.get("zeit"): eig.append((p["id"], "zeit", p["zeit"]))
+    person_nach_notiz = {p.get("notiz"): p["id"] for p in pid["personen"]}
+
+    # Stichwortnotizen: alles andere bekommt eine feste Kennung, Felder werden Eigenschaften und Beziehungen
+    notiz_id = {}
+    for pfad in glob.glob(os.path.join(STW, "**", "*.md"), recursive=True):
+        fm = _frontmatter(_lies(pfad)); typ = fm.get("typ", "")
+        name = os.path.basename(pfad)[:-3]; rel = os.path.relpath(pfad, os.path.dirname(os.path.dirname(WELT)))
+        if typ == "person":
+            i = person_nach_notiz.get(rel) or fm.get("id")
+            if not i: continue
+        elif fm.get("nummer", "").startswith("ST-"):
+            i = fm["nummer"]
+        else:
+            i = K.hole(PRAEFIX.get(typ, NATUR), name)
+        ding(i, typ, name, rel); notiz_id[name.lower()] = i
+        for a in fm.get("aliases", []) if isinstance(fm.get("aliases"), list) else []:
+            aliase.append((a.lower(), i))
+        for k, v in fm.items():
+            if k in ("aliases", "tags", "welt", "dokumentart", "typ"): continue
+            for w in (v if isinstance(v, list) else [v]):
+                if w: eig.append((i, k, w))
+    # Beziehungen aus den Feldern (Ziele über Notizname)
+    art_von = {"liegt_in": "liegt_in", "viertel": "wohnt_in_viertel", "organisation": "mitglied_von"}
+    for pfad in glob.glob(os.path.join(STW, "**", "*.md"), recursive=True):
+        text = _lies(pfad); fm = _frontmatter(text); name = os.path.basename(pfad)[:-3]
+        i = notiz_id.get(name.lower())
+        if not i: continue
+        for feld, art in art_von.items():
+            for w in (fm.get(feld) if isinstance(fm.get(feld), list) else [fm.get(feld)] if fm.get(feld) else []):
+                z = notiz_id.get(_link_ziel(w).lower())
+                if z: bez.append((i, art, z, "Stichwortnotiz"))
+        if fm.get("adresse"):
+            st = re.sub(r"\s+\d+\w?$", "", fm["adresse"]).strip()
+            z = notiz_id.get(st.lower())
+            if z: bez.append((i, "liegt_an", z, "Stichwortnotiz"))
+        m = re.search(r"^## Verbunden mit\n(.+?)(?:\n## |\Z)", text, re.S | re.M)
+        if m:
+            for ziel in re.findall(r"\[\[([^\]|#]+)", m[1]):
+                z = notiz_id.get(ziel.strip().lower())
+                if z and z != i: bez.append((i, "verbunden_mit", z, "Stichwortnotiz"))
+
+    # Bauwerke aus dem Gebäudeführer, die keine Notiz haben
+    bw = json.load(open(os.path.join(HIER, "bauwerke.json"), encoding="utf-8"))
+    for st, name in bw.items():
+        if st not in dinge: ding(st, "bauwerk", name)
+        aliases_st = [st.lower(), name.lower()]
+        aliase.extend((a, st) for a in aliases_st)
+
+    # Fahrzeuge aus den Fuhrparkdokumenten: Funkrufname als Schlüssel, Stellplatz als Beziehung
+    for datei in sorted(glob.glob(os.path.join(B, "Fuhrparkdokument_*.md"))):
+        band = os.path.basename(datei)[:-3]
+        for z in _lies(datei).split("\n"):
+            m = re.match(r"^### ([^·]+?) · ([^·]+?) · (\d{4}) · (.+?)\s*$", z)
+            if not m: continue
+            fr, typ, bj, platz = (x.strip() for x in m.groups())
+            i = K.hole("FB-FZ", f"{band}|{fr}")
+            ding(i, "fahrzeug", f"{fr} {typ}", band)
+            aliase.extend(((fr.lower(), i), (f"{fr} {typ}".lower(), i)))
+            eig.extend(((i, "funkrufname", fr), (i, "fahrzeugtyp", typ), (i, "baujahr", bj), (i, "stellplatz", platz), (i, "quelle", band)))
+
+    # Termine aus den Kalendern (Regeln wie termine.py)
+    try:
+        sys.path.insert(0, HIER); import termine
+        for quelle, datei in (("Stadt", "Terminkalender.md"), ("persönlich", "Persoenliche_Terminkalender.md")):
+            for abschnitt, regel, was, rest in termine.lesen(datei):
+                i = K.hole("FB-T", f"{datei}|{abschnitt}|{was[:80]}")
+                ding(i, "termin", was.split(":")[0][:120], datei)
+                eig.extend(((i, "regel", regel), (i, "abschnitt", abschnitt), (i, "kalender", quelle)))
+                if quelle == "persönlich":
+                    p = [x for x in dinge.values() if x[1] == "person" and x[2] == abschnitt]
+                    if p: bez.append((i, "termin_von", p[0][0], datei))
+                ort = rest.split("·")[1].strip() if rest.count("·") >= 1 else ""
+                if ort: eig.append((i, "ort", ort))
+    except Exception as e:
+        eig.append(("_", "fehler_termine", str(e)))
+
+    # Abschnitte und Volltext
+    nr = 0; abschn = []
+    for datei in sorted(glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md"))):
+        band = os.path.basename(datei)[:-3]
+        if band == "Vorbildband": continue
+        for a in _abschnitte(band, _lies(datei)):
+            nr += 1; abschn.append((nr,) + a)
+    c.executemany("insert into abschnitt values (?,?,?,?,?,?,?)", abschn)
+    c.execute("insert into abschnitt_fts(abschnitt_fts) values('rebuild')")
+
+    # Fundstellen: Namen und mehrwortige Aliase in den Zeilen der Bände (nicht der Erzählgrundlagen)
+    namen = {}
+    for a, i in aliase:
+        if len(a) < 4 or re.fullmatch(r"fb-[a-z]+-\d+", a): continue
+        if " " not in a and not re.match(r"st-\d+", a) and a.count("-") == 0 and len(a) < 6: continue
+        namen.setdefault(a, set()).add(i)
+    erstes = {}
+    for a in namen: erstes.setdefault(a.split(" ")[0], []).append(a)
+    for k in erstes: erstes[k].sort(key=len, reverse=True)
+    fund = []
+    for nr_, band, anker, ebene, von, bis, text in abschn:
+        if band not in {os.path.basename(x)[:-3] for x in glob.glob(os.path.join(B, "*.md"))}: continue
+        for k, zeile in enumerate(text.split("\n"), von + 1):
+            klein = zeile.lower(); gesehen = set()
+            for w in set(re.findall(r"[\wäöüßéèêàâçëïîôûùœ'’/-]+", klein)) | set(re.findall(r"[\wäöüßéèêàâçëïîôûùœ'’-]+", klein)):
+                for a in erstes.get(w, ()):
+                    if a in klein and re.search(r"(?<![\w])" + re.escape(a) + r"(?![\w])", klein):
+                        for i in namen[a]:
+                            if i not in gesehen: gesehen.add(i); fund.append((i, band, anker, k))
+    c.executemany("insert into ding values (?,?,?,?)", dinge.values())
+    c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
+    c.executemany("insert into eigenschaft values (?,?,?)", eig)
+    c.executemany("insert into beziehung values (?,?,?,?)", sorted(set(bez)))
+    c.executemany("insert into fundstelle values (?,?,?,?)", fund)
+    c.executescript("""create index i_alias on alias(name); create index i_eig on eigenschaft(id);
+                       create index i_bez_von on beziehung(von); create index i_bez_zu on beziehung(zu);
+                       create index i_fund on fundstelle(id); create index i_ab on abschnitt(band, anker);""")
+    c.execute("insert into meta values ('gebaut', ?)", (dt.datetime.now().isoformat(timespec="seconds"),))
+    c.commit(); c.close(); os.replace(tmp, DB); K.sichern()
+    if not still:
+        print(f"welt.db gebaut in {(dt.datetime.now() - t0).seconds} s: {len(dinge)} Dinge, {len(set(aliase))} Namen, "
+              f"{len(eig)} Eigenschaften, {len(set(bez))} Beziehungen, {len(abschn)} Abschnitte, {len(fund)} Fundstellen; "
+              f"neue Kennungen {K.neu} → {DB}")
+
+
+def _veraltet():
+    if not os.path.exists(DB): return True
+    t = os.path.getmtime(DB)
+    quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")]
+    return any(os.path.getmtime(q) > t for q in quellen)
+
+
+_c = None
+def verbindung():
+    global _c
+    if _c is None:
+        if _veraltet(): bauen(still=True)
+        _c = sqlite3.connect(DB); _c.row_factory = sqlite3.Row
+    return _c
+
+
+# ------------------------------------------------------------------ abfragen
+
+def finde(name):
+    db = verbindung(); n = name.strip()
+    if re.fullmatch(r"(FB-[A-Z]+-\d+|ST-\d+)", n): return [n] if db.execute("select 1 from ding where id=?", (n,)).fetchone() else []
+    return [r[0] for r in db.execute("select distinct id from alias where name=?", (n.lower(),))]
+
+
+def im_text(text, arten=None):
+    """Dinge, deren Name (oder mehrwortiger Alias) im Text steht, längste Namen zuerst: [(name, id)]."""
+    db = verbindung(); klein = text.lower(); out = []; belegt = []
+    sql = "select a.name, a.id from alias a join ding d on d.id=a.id where length(a.name) >= 4"
+    if arten: sql += " and d.art in (%s)" % ",".join("?" * len(arten))
+    for name, i in sorted(db.execute(sql, list(arten or [])), key=lambda x: -len(x[0])):
+        if re.fullmatch(r"fb-[a-z]+-\d+", name): continue
+        for m in re.finditer(r"(?<![\w])" + re.escape(name) + r"(?![\w])", klein):
+            if any(a <= m.start() < b for a, b in belegt): continue
+            belegt.append((m.start(), m.end())); out.append((name, i)); break
+    return out
+
+
+def ding(i):
+    db = verbindung(); r = db.execute("select * from ding where id=?", (i,)).fetchone()
+    if not r: return None
+    d = dict(r)
+    d["aliase"] = [x[0] for x in db.execute("select name from alias where id=? order by name", (i,))]
+    d["eigenschaften"] = {}
+    for k, v in db.execute("select schluessel, wert from eigenschaft where id=?", (i,)): d["eigenschaften"].setdefault(k, []).append(v)
+    name = lambda j: (db.execute("select name from ding where id=?", (j,)).fetchone() or [j])[0]
+    d["beziehungen"] = [(a, z, name(z)) for a, z in db.execute("select art, zu from beziehung where von=?", (i,))]
+    d["rueckwaerts"] = [(a, v, name(v)) for a, v in db.execute("select art, von from beziehung where zu=?", (i,))]
+    d["fundstellen"] = [tuple(x) for x in db.execute("select band, anker, zeile from fundstelle where id=? order by band, zeile", (i,))]
+    return d
+
+
+def suche(woerter, band=None, n=10):
+    db = verbindung(); q = " ".join(f'"{w}"' for w in re.findall(r"[\wäöüß-]+", woerter))
+    sql = "select a.band, a.anker, a.von, snippet(abschnitt_fts, 0, '»', '«', ' … ', 18) from abschnitt_fts f join abschnitt a on a.nr=f.rowid where abschnitt_fts match ?"
+    arg = [q]
+    if band: sql += " and a.band=?"; arg.append(band)
+    return [tuple(r) for r in db.execute(sql + " order by rank limit ?", arg + [n])]
+
+
+def _drucke_ding(i):
+    d = ding(i)
+    print(f"{d['id']} · {d['art']} · {d['name']}" + (f" · {d['notiz']}" if d["notiz"] else ""))
+    al = [a for a in d["aliase"] if a != d["name"].lower()]
+    if al: print("  Namen:", ", ".join(al[:12]))
+    for k, v in d["eigenschaften"].items(): print(f"  {k}: {' · '.join(v)[:200]}")
+    for a, z, n in d["beziehungen"]: print(f"  → {a}: {n} ({z})")
+    for a, v, n in d["rueckwaerts"][:25]: print(f"  ← {a}: {n} ({v})")
+    if len(d["rueckwaerts"]) > 25: print(f"  ← … {len(d['rueckwaerts']) - 25} weitere")
+    fs = d["fundstellen"]; bands = {}
+    for b, a, z in fs: bands.setdefault(b, []).append(z)
+    print(f"  Fundstellen: {len(fs)} in {len(bands)} Bänden: " + " · ".join(f"{b} ({len(z)})" for b, z in sorted(bands.items(), key=lambda x: -len(x[1]))[:10]))
+
+
+# ------------------------------------------------------------------ Prüfungen (nur melden, nie ändern)
+
+EINHEIT = (r"Einwohner(?:innen)?|Mitglieder|Betten|Sitzplätze|Stehplätze|Stellplätze|Plätze|Zimmer|Wohnungen|Beschäftigte|"
+           r"Mitarbeitende|Schülerinnen und Schüler|Schüler|Kinder|Einsatzkräfte|Aktive|Fahrzeuge|Glocken|Stufen|Fenster|"
+           r"Meter hoch|m hoch|Meter lang|m lang|Höhenmeter|Zuschauer|Gäste")
+
+
+def pruefen():
+    """Doppelt angelegte Personen und abweichende Zahlen zu demselben Ding. Ausgabe: Liste von Befunden (Text)."""
+    db = verbindung(); out = []
+    # 1 Personen, die ohne Titel gleich heißen, aber zwei Kennungen haben
+    titel = re.compile(r"^(dr\.|prof\.|abt|äbtissin|bruder|schwester|pater|mutter|fürst|fürstin|graf|gräfin|ritter|sir|lady)\s+")
+    nach = {}
+    for i, name in db.execute("select id, name from ding where art='person'"):
+        nach.setdefault(titel.sub("", name.lower()), []).append((i, name))
+    for k, v in sorted(nach.items()):
+        if len(v) > 1:
+            jahre = {i: [w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel in ('alter','geburtsjahr','zeit')", (i,))] for i, _ in v}
+            out.append("Person doppelt? " + " · ".join(f"{n} ({i}; {', '.join(jahre[i]) or 'ohne Alter'})" for i, n in v))
+    # 2 Zahlen zu demselben Ding mit derselben Einheit, verschieden
+    namen = [(a, i) for a, i in db.execute("select a.name, a.id from alias a join ding d on d.id=a.id where d.art not in ('person','termin') and length(a.name) >= 6")]
+    werte = {}
+    rx = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})*|\d+)(?:,\d+)?\s+(" + EINHEIT + r")\b")
+    for band, anker, von, text in db.execute("select band, anker, von, text from abschnitt where band not like 'Vollprofil%'"):
+        for k, satz in enumerate(re.split(r"(?<=[.;!?])\s+|\n", text)):
+            if not rx.search(satz): continue
+            kl = satz.lower(); dinge = [i for a, i in namen if a in kl]
+            if len(set(dinge)) != 1: continue   # nur eindeutige Sätze: genau ein Ding genannt
+            for m in rx.finditer(satz):
+                vor = satz[max(0, m.start() - 12):m.start()].lower()
+                if re.search(r"(rund|etwa|ca\.|über|unter|bis zu|mehr als|knapp|je|pro|von|bis|und|zwischen)\s*$", vor): continue
+                werte.setdefault((dinge[0], m[2].replace("m hoch", "Meter hoch").replace("m lang", "Meter lang")), {}).setdefault(m[1], []).append(f"[[{band}#{anker}]]")
+    for (i, einheit), w in sorted(werte.items()):
+        if len(w) > 1:
+            name = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
+            out.append(f"Zahl weicht ab: {name} ({i}), {einheit}: " + " · ".join(f"{z} in {', '.join(sorted(set(f))[:2])}" for z, f in w.items()))
+    return out
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if not a: print(__doc__)
+    elif a[0] == "bauen": bauen()
+    elif a[0] == "pruefen":
+        bef = pruefen(); print(f"{len(bef)} Befunde"); print("\n".join("- " + x for x in bef))
+    elif a[0] == "stand":
+        db = verbindung()
+        for t in ("ding", "alias", "eigenschaft", "beziehung", "abschnitt", "fundstelle"):
+            print(t, db.execute(f"select count(*) from {t}").fetchone()[0])
+        for art, n in db.execute("select art, count(*) from ding group by art order by 2 desc"): print(f"  {art}: {n}")
+        print("gebaut:", db.execute("select wert from meta where schluessel='gebaut'").fetchone()[0])
+    elif a[0] in ("ding", "wer"):
+        ids = finde(" ".join(a[1:]))
+        if not ids: print("nichts gefunden")
+        for i in ids:
+            if a[0] == "ding": _drucke_ding(i)
+            else: d = ding(i); print(f"{i} · {d['art']} · {d['name']}")
+    elif a[0] == "suche":
+        band = a[a.index("--band") + 1] if "--band" in a else None
+        n = int(a[a.index("-n") + 1]) if "-n" in a else 10
+        w = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--band", "-n") and (k < 2 or a[k - 1] not in ("--band", "-n")))
+        for b, anker, z, snip in suche(w, band, n): print(f"[[{b}#{anker}]] (Z. {z}): {snip.replace(chr(10), ' ')}")
+    else: print(__doc__)
+
+
