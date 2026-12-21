@@ -1061,3 +1061,42 @@ Unten setzen die Dudelsäcke ein. Der Ton kommt den Hang herauf, tief und gleich
 Sie drückt seinen Arm, nimmt die Kanne und fädelt sich in den Zug ein, die Mütze mit dem Bommel zwischen den Laternen. Simon sieht ihr nach, bis sie in der nächsten Kehre verschwindet. Dann beginnen die Glocken zu läuten, und oben auf der Kuppe schlägt die erste Flamme gegen den dunklen Himmel.
 
 *17:29 Uhr.*
+
+---
+
+*Burgweg, Unterstadt · 17:48 Uhr*
+*Öffentlich: Sonnenfeuer auf der Burg, Glocken der Kirche der Unterstadt · Simon: Sicherheitswache der Feuerwehr am Burgweg*
+
+Die Letzten gehen an der ersten Kehre vorbei: ein Vater mit zwei Kindern auf den Schultern, ein altes Ehepaar, das sich bei jedem Schritt aufeinander verlässt, zwei Jugendliche, die ein Scheit zwischen sich tragen wie eine Trage. Ihre Laternen schwanken im Takt. Dahinter ist der Burgweg leer, nur die Kette der Lichter in den Kehren steht noch da und zieht sich den Hang hinauf.
+
+„Das war der Schluss“, sagt Linus ins Funkgerät und sieht noch einmal den Weg hinunter. „Hinter dem Ehepaar kommt keiner mehr.“
+
+> *Leitstelle von Florian Firbrook 1/44-1 — Zug vollständig an uns vorbei, wir setzen auf die Burg um, kommen.*
+
+> *Florian Firbrook 1/44-1, Leitstelle — verstanden, Sicherheitswache jetzt Vorburg.*
+
+Simon steigt auf der Beifahrerseite ein. Ilan hat den Motor schon laufen, die Heizung auf voller Stufe, und reicht ihm ohne ein Wort den Rest seines Punschs aus dem Becherhalter. „Der ist von Esme“, sagt er. „Hat sie mir vorhin noch zugesteckt.“
+
+„Dann ist er gut.“ Simon trinkt den Becher leer und klappt die Sonnenblende herunter. „Allrad zu?“
+
+„Zugeschaltet. Bei dem Splitt reicht der erste Gang, und bei acht Prozent mit der Last bin ich ihm dankbar.“
+
+Das LF 10 rollt an. Der Diesel brummt, die Reifen knirschen im Splitt, und die Lichtkegel streichen über die Steinpfosten, über die Laternen, über die Kalksteine, die in der Kälte matt glänzen. In der zweiten Kehre steht ein einsames Kind mit einem Scheit, das die Kita offenbar vergessen hat, bis eine Erzieherin aus dem Dunkel zurückkommt und es an die Hand nimmt. Ilan fährt im Schritttempo daran vorbei und hebt kurz die Hand, die Erzieherin nickt.
+
+Oben steigt Rauch auf. Er steht über der Kuppe wie eine helle Säule, rötlich von unten angeleuchtet, und mit jeder Kehre kommt der Ton näher: erst die Glocken von unten, dann die Dudelsäcke von oben, tief und ruhig. Ein paar Strophen später singen Stimmen mit, viele und nicht alle im Takt, das Lied der Säumer, das alle kennen und keiner ganz richtig kann.
+
+„Du hast Gänsehaut“, stellt Ilan fest.
+
+„Es ist minus vier.“
+
+„Es ist keine Kälte.“
+
+Am Gedenkstein der Sieben ziehen sie ganz langsam vorbei. Zwei, drei Laternen stehen davor, die jemand abgestellt hat. Dann öffnet sich der Weg zum Vorburghof, das Torhaus steht im Fackellicht, und Mathis Barbier kommt ihnen mit zwei großen Kannen entgegen, aus denen der Dampf aufsteigt. Er zeigt mit dem Kinn auf eine freie Fläche neben der Kastanie, wo schon die Flatterbänder hängen.
+
+„Hier ist euer Platz“, sagt er. „Sandrine lässt fragen, ob ihr nach dem Aufbau einen Würzwein wollt, und ich soll sagen, ohne Alkohol gäbe es auch einen.“
+
+„Später“, sagt Simon. „Wir sind im Dienst.“
+
+Ilan rangiert den Wagen rückwärts in die Lücke, den Heckstoß auf dem festgetretenen Schnee gut dosiert, und stellt den Motor ab. Es wird still im Fahrerhaus. Durch die Windschutzscheibe sieht Simon über die Dächer der Wehrgänge hinweg das Feuer, das sich unter dem schwarzen Himmel aufrichtet, und einen Funkenschwarm, der in die Dunkelheit steigt, ohne dass irgendetwas ihn aufhält.
+
+*17:58 Uhr.*
