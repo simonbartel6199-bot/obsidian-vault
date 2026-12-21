@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Kirchacker · Feuerwehr: Personenband Feuerwehr · Viertel: Viertelband Kirchacker (Ost) · Politik und Wirtschaft: Öffentliches Netz*
+*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Kirchacker · Feuerwehr: Personenband Feuerwehr · Viertel: Viertelband Kirchacker · Politik und Wirtschaft: Öffentliches Netz*
 
 **Zweck:** wer in Kirchacker mit wem zu tun hat und woran es hängt — Feldkirche, Eannaplatz, Versorgungszentrum und Pflegeheim, Fachwerk, Ziegen und Schafe, Stadion, Festwiese, Hauptwache, Nachbarschaft, Verwandtschaft.
 

@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Unterstadt · Viertel: Viertelband Unterstadt (Nord) · Politik und Wirtschaft: Öffentliches Netz*
+*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Unterstadt · Viertel: Viertelband Unterstadt · Politik und Wirtschaft: Öffentliches Netz*
 
 **Zweck:** wer in der Unterstadt mit wem zu tun hat und woran es hängt — Kirche, Wirtshaus, Burg, Schmiede, Höfe, Käse und Lamm, Inspektion, Arena, Nachbarschaft, Verwandtschaft.
 

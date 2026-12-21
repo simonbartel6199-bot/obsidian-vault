@@ -2,7 +2,7 @@
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Neustadt · Viertel: Viertelband Neustadt (Altstadt) · Politik und Wirtschaft: Öffentliches Netz*
+*Regeln: `Leitfaden Oertliches Netz.md` · Personen: Buch der Menschen Firbrook, Abschnitt Neustadt · Viertel: Viertelband Neustadt · Politik und Wirtschaft: Öffentliches Netz*
 
 **Zweck:** wer in der Neustadt mit wem zu tun hat und woran es hängt — Arbeit, Lieferung, Nachbarschaft, Verwandtschaft, alte Geschichten.
 
