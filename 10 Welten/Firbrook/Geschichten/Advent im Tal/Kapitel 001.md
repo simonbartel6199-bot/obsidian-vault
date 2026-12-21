@@ -439,3 +439,40 @@ Das zweite Röhrchen füllt sich dunkel. Simon hält den Blick auf dem Schlauch,
 Josephine hat. Simon nimmt die Hand von der Liege und stellt fest, dass sein Kaffee kalt geworden ist.
 
 *10:12 Uhr.*
+
+---
+
+*Zunftgasse 14 · 9:45 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Esme: 19:30 Uhr Training der zweiten Mannschaft*
+
+Der Wasserkocher klickt, und Esme schüttet das Wasser in die Kanne, ohne dass die Kerzen auf dem Esstisch auch nur flackern. Draußen über der Zunftgasse ist der Himmel hell und bedeckt, auf der Gasse unter der Gaube schiebt Rania gerade den Aufsteller für das Café an die Hauswand, wie jeden Morgen. Esme hebt grüßend die Tasse zum Fenster, und Rania winkt mit dem Besen zurück.
+
+Sie sitzt im Schneidersitz auf dem Küchenstuhl, die Leggings in Taupe, ein Crop-Tanktop in Weiß und die Haare in drei Klammern gefasst, und trinkt den ersten Schluck, der wie jeden Morgen etwas zu heiß ist. Die Goldkette liegt noch in der Schale am Waschbecken im Bad, aber die Creolen hat sie schon drin.
+
+„Waschen“, sagt sie zur Tasse. „Dann Stangen. Dann, wenn ich noch lebe, Einkaufen.“
+
+Sie geht in den Abstellraum unter der Schräge, wo die Waschmaschine zwischen Staubsauger und Bügelbrett steht, und stopft schwarze Wäsche hinein, bis die Trommel sich weigert. Ganz unten im Wäschekorb liegt das Blumenkleid mit der Schnürung, und sie hält es einen Moment hoch, ans Licht der Gaube. „Du bleibst draußen“, sagt sie zum Kleid. „Du bist Handwäsche und weißt es.“
+
+Als die Maschine zu rumpeln beginnt, nimmt sie das Handy vom Tisch. Es sind die ersten Nachrichten des Tages, und sie schickt sie, wie sie alles schickt: hintereinander, ohne Atem.
+
+> **Esme** · 9:52
+> GUTEN MORGEN 💐💐💐
+
+> **Esme** · 9:52
+> heute ist laternenzug!! um 5 ca.
+
+> **Esme** · 9:52
+> kommst du mit?? ich bring punsch mit 💅
+
+> **Esme** · 9:53
+> und nein ich frag nicht ob du schon wieder ne mülltonne gelöscht hast 🙄
+
+Sie sieht dem Display einen Augenblick zu, dann legt sie das Handy mit dem Bildschirm nach unten auf den Tisch, weil Simon in der Praxis ohnehin nie vor der Mittagspause antwortet und weil sie das weiß. Draußen gegenüber, auf dem First, sitzt eine Taube und plustert sich.
+
+Auf dem Ständer neben dem Sofa hängt noch die Wäsche vom Wochenende. Sie fasst ein Handballtrikot am Kragen und hält es hoch, die Rückennummer nach vorn.
+
+„Nummer Siebenundachtzig“, sagt sie. „Bleibt in der Familie.“
+
+Dann hängt sie es zurück, strafft den Ärmel, und im Abstellraum rattert die Maschine in den ersten Schleudergang.
+
+*9:55 Uhr.*
