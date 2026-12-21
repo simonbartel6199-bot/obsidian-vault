@@ -165,7 +165,7 @@ Aodhán Clément und sein Sender an der De-la-Haye-Straße: Ewan Gendron am Morg
 
 ### Kanal 9
 
-Fionnuala Arsenault und ihr Sender an der Lagerhausstraße: Ffion Landry und Étienne Menzies in der Frühschicht, Bronwen Lachance in der Mittagspost, Gwilym Thériault und Delphine Urquhart am Abend, Gaston Mackenzie, Mairead Boudreau und Morwenna Paradis mit ihren Sendungen, Cormac Beaulieu mit der Bärenbande, Amélie Galbraith mit dem Gipfelwetter, Lachlan Thibodeau und Ciarán Doucet beim Sport. Arsenault gründete den Sender 2003 mit zwei Kameras, schaut jede Sendung abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett. Der Bär in der Mittagspost ist seither verboten und wird im Haus noch immer erzählt.
+Fionnuala Arsenault und ihr Sender Am Güterbahnhof: Ffion Landry und Étienne Menzies in der Frühschicht, Bronwen Lachance in der Mittagspost, Gwilym Thériault und Delphine Urquhart am Abend, Gaston Mackenzie, Mairead Boudreau und Morwenna Paradis mit ihren Sendungen, Cormac Beaulieu mit der Bärenbande, Amélie Galbraith mit dem Gipfelwetter, Lachlan Thibodeau und Ciarán Doucet beim Sport. Arsenault gründete den Sender 2003 mit zwei Kameras, schaut jede Sendung abends noch einmal an und hängt am nächsten Morgen genau einen Zettel ans Schwarze Brett. Der Bär in der Mittagspost ist seither verboten und wird im Haus noch immer erzählt.
 
 ### Der Güterbahnhof
 
