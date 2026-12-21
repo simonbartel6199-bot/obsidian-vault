@@ -14,14 +14,14 @@
 
 | Datum | Wetter | Tiefst- / Höchstwert Stadt | Niederschlag | Neuschnee | Schneehöhe Stadt / Vorland | Wind | Besonderes |
 |---|---|---|---|---|---|---|---|
-| Mo 21.12.2026 | bedeckt, trocken | −5 °C / −1 °C | – | – | 102 cm / 30 cm | windstill |  |
-| Di 22.12.2026 | klar | −8 °C / 1 °C | – | – | 99 cm / 28 cm | windstill | Nebel im Kessel bis 10:30 Uhr |
-| Mi 23.12.2026 | starker Schneefall | −3 °C / 1 °C | 9 mm | 16 cm | 111 cm / 34 cm | mäßig aus West |  |
-| Do 24.12.2026 | Schneefall | −7 °C / −2 °C | 7 mm | 14 cm | 122 cm / 40 cm | mäßig aus West |  |
-| Fr 25.12.2026 | Schneefall | −6 °C / −2 °C | 4 mm | 9 cm | 127 cm / 44 cm | mäßig aus West |  |
-| Sa 26.12.2026 | Schneefall | −6 °C / −2 °C | 7 mm | 11 cm | 134 cm / 48 cm | mäßig aus West |  |
-| So 27.12.2026 | Schneefall | −4 °C / 0 °C | 1 mm | 1 cm | 131 cm / 47 cm | mäßig aus West |  |
-| Mo 28.12.2026 | Schneeregen | −1 °C / 4 °C | 1 mm | – | 125 cm / 41 cm | mäßig aus West |  |
+| Mo 21.12.2026 | bedeckt, trocken | −5 °C / −1 °C | – | – | 94 cm / 23 cm | windstill |  |
+| Di 22.12.2026 | klar | −11 °C / 2 °C | – | – | 89 cm / 20 cm | windstill | Nebel im Kessel bis 10:00 Uhr |
+| Mi 23.12.2026 | starker Schneefall | −3 °C / 1 °C | 10 mm | 17 cm | 103 cm / 26 cm | mäßig aus West |  |
+| Do 24.12.2026 | starker Schneefall | −7 °C / −2 °C | 8 mm | 15 cm | 115 cm / 33 cm | mäßig aus West |  |
+| Fr 25.12.2026 | Schneefall | −6 °C / −2 °C | 5 mm | 9 cm | 121 cm / 37 cm | mäßig aus West |  |
+| Sa 26.12.2026 | Schneefall | −6 °C / −2 °C | 7 mm | 12 cm | 129 cm / 42 cm | mäßig aus West |  |
+| So 27.12.2026 | bedeckt, trocken | −4 °C / 0 °C | – | – | 125 cm / 40 cm | windstill |  |
+| Mo 28.12.2026 | Schneeregen | −1 °C / 4 °C | 1 mm | – | 119 cm / 35 cm | mäßig aus West |  |
 
 **Sonne über den Graten** (wann sie an diesen Orten über die Berge kommt und dahinter verschwindet; bei Wolken oder Nebel nur hinter den Wolken):
 

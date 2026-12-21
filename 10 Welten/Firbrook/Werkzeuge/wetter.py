@@ -36,11 +36,11 @@ def normal_t(tag):
 def nass_p(tag):
     """Wahrscheinlichkeit für einen nassen Tag: im Sommer mehr (Gewitter), im Herbst weniger (schönste Zeit)."""
     m = tag.month
-    return {1: .42, 2: .40, 3: .44, 4: .46, 5: .50, 6: .55, 7: .55, 8: .54, 9: .40, 10: .34, 11: .42, 12: .44}[m]
+    return {1: .42, 2: .40, 3: .44, 4: .46, 5: .50, 6: .55, 7: .55, 8: .54, 9: .26, 10: .26, 11: .42, 12: .44}[m]
 
 def menge_mm(tag):
     m = tag.month
-    return {1: 7.0, 2: 7.0, 3: 7.5, 4: 7.5, 5: 8.5, 6: 10.5, 7: 11.5, 8: 11.0, 9: 9.5, 10: 9.0, 11: 8.5, 12: 7.5}[m]
+    return {1: 7.6, 2: 7.6, 3: 8.1, 4: 8.1, 5: 9.2, 6: 11.4, 7: 12.5, 8: 12.0, 9: 12.5, 10: 11.5, 11: 9.2, 12: 8.1}[m]
 
 def rng(*teile):
     return random.Random(int(hashlib.sha256("|".join(map(str, teile)).encode()).hexdigest()[:12], 16))
@@ -69,23 +69,35 @@ def tag_rechnen(tag, zustand, fest):
     tm = normal_t(tag) + zustand["abw"] + (7 if foehn else 0)
     spanne = {"klar": 11, "heiter": 9.5, "wolkig": 7, "bedeckt": 4.5}[wolken]
     winter = tag.month in (11, 12, 1, 2, 3)
-    if winter and wolken in ("klar", "heiter") and not foehn: tm -= 1.5; spanne += 1.0   # Kaltluftsee
+    if winter and wolken in ("klar", "heiter") and not foehn: tm -= 0.8; spanne += 1.0   # Kaltluftsee
     if zustand["schnee"] > 20 and not foehn: spanne = min(spanne, 9.0)   # Schneedecke dämpft den Tagesgang
     if zustand["schnee"] > 20 and wolken in ("klar", "heiter"): tm -= 1.0
     tmax = tm + spanne / 2; tmin = tm - spanne / 2
+    # Klare, windstille Winternächte über Schnee: Ausstrahlung, die Kälte sammelt sich im Kessel (Band: −15 bis −25 °C)
+    klar_nacht = winter and not foehn and wolken in ("klar", "heiter") and zustand["schnee"] > 10
+    zustand["klar_folge"] = zustand.get("klar_folge", 0) + 1 if klar_nacht else 0
+    if klar_nacht:
+        tmin -= (3.0 if wolken == "klar" else 1.5) + 1.5 * min(zustand["klar_folge"] - 1, 3) + r.random() * 3.0
+        tmax += 1.0   # die Mittagssonne über der Inversion; das Tagesmittel bleibt beim Band
     mm = round(r.expovariate(1 / (menge_mm(tag) * 0.83)), 1) if nass else 0.0
     if gewitter and nass and tag.month in (6, 7, 8): mm = round(mm * 1.3, 1)
     neuschnee = 0
     art = "trocken"
-    if mm > 0.2:
+    if mm < 1.0: mm = 0.0   # unter 1 mm zählt nicht als nasser Tag
+    if mm > 0:
         if tm < -0.5 or (tm < 1.5 and r.random() < 0.6): art = "Schnee"; neuschnee = round(mm * (2.0 if tm < -4 else 1.7))
         elif tm < 2.5: art = "Schneeregen"; neuschnee = round(mm * 0.3)
         else: art = "Regen"
     nebel = winter and not nass and not foehn and wolken in ("klar", "heiter") and r.random() < 0.55 or \
         (tag.month in (9, 10) and not nass and r.random() < 0.35)
     nebel_bis = (f"{10 + r.randrange(3)}:{r.choice(['00', '30'])}" if winter else f"{9 + r.randrange(2)}:00") if nebel else ""
-    wind = "Föhn aus Süd" if foehn else ("Sturm aus West" if sturm else
-           ("windstill" if winter and not nass else ("Talwind am Nachmittag" if tag.month in (6, 7, 8) else "mäßig aus West")))
+    if foehn: wind = "Föhn aus Süd"
+    elif sturm: wind = "Sturm aus West"
+    elif nass and mm > 0: wind = "mäßig aus West"
+    elif winter: wind = "windstill"
+    elif tag.month in (6, 7, 8): wind = "Talwind am Nachmittag"
+    elif tag.month in (9, 10): wind = "ruhig, am Nachmittag leichter Talwind"
+    else: wind = "schwach aus West"
     d = dict(tag=tag, art=art, wolken=wolken, tmin=tmin, tmax=tmax, mm=mm, neu=neuschnee, nebel=nebel_bis,
              foehn=foehn, sturm=sturm, gewitter=gewitter and nass and art == "Regen", wind=wind, fest=[])
     # Festlegungen
