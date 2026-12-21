@@ -9153,7 +9153,7 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <rect x="9876.0" y="9575.0" width="11" height="30" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.6"/><!-- Lovels Garten, Platz vor dem Badehaus, ca. 11 x 30 m, Kalksteinpflaster -->
 <circle cx="11769.0" cy="10753.0" r="1.2" fill="#8a1216"/><!-- Bar Säumerstube: Whiskybar, Salzstraße 13 -->
 <text x="11771" y="10750" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Säumerstube</text>
-<circle cx="11941.0" cy="10739.0" r="1.2" fill="#8a1216"/><!-- Bar Zum Kuppelblick: Dachbar, Hauptplatz 6 -->
+<circle cx="11941.0" cy="10739.0" r="1.2" fill="#8a1216"/><!-- Bar Zum Kuppelblick: Bar, Hauptplatz 6 -->
 <text x="11943" y="10736" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Zum Kuppelblick</text>
 <circle cx="12922.0" cy="9397.0" r="1.2" fill="#8a1216"/><!-- Bar Uisge: Whiskybar, Bláthnaidgasse 5 -->
 <text x="12924" y="9394" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Uisge</text>

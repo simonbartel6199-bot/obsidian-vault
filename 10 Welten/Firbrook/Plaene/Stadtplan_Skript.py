@@ -5246,7 +5246,7 @@ print("BANNASTEIG_M", _bl)
 # ---- bestätigt 13.12.2026: Lovels Garten, kleiner Platz vor dem Badehaus am Osttor des Kurparks (VB Klosterbrunn), Kalksteinpflaster, ca. 11 x 30 m ----
 w(f'<rect x="{_kx + 176:.1f}" y="{_ky + 95:.1f}" width="11" height="30" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.6"/><!-- Lovels Garten, Platz vor dem Badehaus, ca. 11 x 30 m, Kalksteinpflaster -->')
 # ---- bestätigt 20.12.2026: Bars der Stadt (Viertelbände, Kapitel 9), roter Punkt am Haus und Name ----
-for _barx, _bary, _barn, _bark in ((11769, 10753, "Säumerstube", "Whiskybar, Salzstraße 13"), (11941, 10739, "Zum Kuppelblick", "Dachbar, Hauptplatz 6"),
+for _barx, _bary, _barn, _bark in ((11769, 10753, "Säumerstube", "Whiskybar, Salzstraße 13"), (11941, 10739, "Zum Kuppelblick", "Bar, Hauptplatz 6"),
                            (12922, 9397, "Uisge", "Whiskybar, Bláthnaidgasse 5"), (10691, 10092, "Die Buchecke", "Kneipe der Studierenden, Islastraße 12"),
                            (11276, 10500, "Am Mönchsufer", "Kneipe, Mönchsufer 14"), (11932, 12612, "Der Haken", "Rockkneipe, Lagerhausstraße 5"),
                            (_kx + 151.0, _ky + 110.0, "Am Kurpark", "Weinbar im Badehaus der Kuranlage, Tische in der Loggia, Kurstraße 3")):
