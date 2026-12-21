@@ -607,3 +607,50 @@ Am HLF sitzt Pilar schon hinter dem Lenkrad, mit der Hand am Funkgerät, Bao und
 Das Tor ist oben. Pilar rollt hinaus, das Licht dreht sich über die verschneite Straße, und hinter ihnen setzen sich die anderen Fahrzeuge in Bewegung.
 
 *10:44 Uhr.*
+
+---
+
+*Haus am Eannaplatz, Feldrainweg 27a · 10:46 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Keine zwei Minuten dauert die Fahrt, und Pilar nimmt die Kurve zum Feldrainweg so weich, dass unter den Rädern nur der Schnee leise knirscht. Das Fachwerk des Heims steht dunkel und still hinter den Vogelkirschen, auf den Bänken am Platz sitzt niemand, nur eine Amsel hüpft auf der Lehne. Aus keinem Fenster dringt Rauch.
+
+„Sieht nach Toaster aus“, sagt Bao von hinten.
+
+„Sieht aus wie alles“, sagt Simon und klinkt den Gurt aus. „Bis man drin ist.“
+
+> *Leitstelle von Florian Firbrook 1/46-1 — Einsatzstelle erreicht, Erkundung läuft.*
+
+Am Hauptzugang steht schon jemand in der offenen Schiebetür, die Hand am Rahmen, in der anderen einen Schlüsselbund: Pascale Robichaud, die Heimleiterin, in Strickjacke und Hausschuhen, die Brille in die Haare geschoben. Sie ist offensichtlich vom Schreibtisch hierher gerannt, aber sie spricht ruhig, wie jemand, der in diesem Haus jede Tür kennt.
+
+„Simon. Meldergruppe zwei, Obergeschoss Ost, das ist der Flügel mit den Zimmern zum Garten. Die Anlage zeigt Melder 214. Eine Kollegin vom Frühdienst ist oben und schaut, sie hat vor einer Minute angerufen, sie riecht etwas.“
+
+„Was riecht sie?“
+
+„Sie sagt, wie Wachs. Und verbrannter Stoff.“
+
+Hinter ihnen hält der Explorer, fast lautlos, und Linus steigt aus, das Tablet unter dem Arm. Simon meldet ihm in drei Sätzen: Anlage, Melder, Geruch. Linus nickt, sieht kurz zur Fassade hinauf, zählt Fenster, so scheint es.
+
+„Erkundung mit Atemschutz“, sagt er. „Du führst, ich übernehme die Einsatzleitung. Pascale, wo sind Bewohner im Ostflügel?“
+
+„Elf Zimmer, davon fünf belegt. Die meisten sitzen um die Zeit im Aufenthaltsraum, der ist unten.“ Sie zögert. „In 214 wohnt ein Herr, der geht erst nach dem Mittagessen wieder auf sein Zimmer.“
+
+„Dann ist er hoffentlich unten“, sagt Linus.
+
+Im Funkgerät knackt es, und die Stimme der Leitstelle klingt nüchtern und eine Spur tiefer als sonst.
+
+> *Florian Firbrook 1/10-2, Leitstelle — Rückruf vom Heim liegt vor. Pflegekraft meldet Brandgeruch Obergeschoss Ost, Rauch nicht sichtbar. Ende.*
+
+> *Leitstelle von 1/10-2 — verstanden. Wir erkunden mit Atemschutz.*
+
+Simon ist schon am HLF. Bao und Iker haben die Atemschutzgeräte aufgesetzt, Masken noch am Hals, Pilar hängt Bao den Schlauchtragekorb über die Schulter und klopft ihm auf den Rücken. Auf Simons Nicken schließen die beiden die Masken, und die Welt wird um sie herum ein Stück kleiner und lauter. Der erste Atemzug aus dem Gerät, das Zischen, das metallische Klicken.
+
+„Trupp geht vor über Treppenhaus Ost“, sagt Simon. „Ich geh mit rein, Rauchmelder und Wärme prüfen, zuerst Tür 214. Pilar, Verteiler am Hauptzugang, Wasser steht bereit, aber noch nichts legen.“
+
+„Wasser steht bereit“, sagt Pilar.
+
+Im Treppenhaus riecht es nach Bohnerwachs und Kaffee. Im ersten Stock kommt ihnen ein Pfleger entgegen, jung, mit rotem Kittel und einem Feuerlöscher in der Hand, den er wie ein Baby hält. „Ich habe nichts gemacht“, sagt er, „aber es riecht, und die Tür ist zu.“
+
+Der Gang liegt still. Ganz hinten blinkt über einer Tür ein rotes Licht im Takt der Anlage, ruhig, gleichmäßig. Und in der Luft, ganz fein, hängt etwas Süßliches und Scharfes zugleich.
+
+*10:53 Uhr.*
