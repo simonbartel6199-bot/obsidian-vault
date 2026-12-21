@@ -417,6 +417,36 @@ def stellplaetze(ort):
             *[z for z in teil.split("\n")[1:] if z.strip()],
             "*Kommen Fahrzeuge vor: Platz und Nachbarn aus dieser Tabelle. „Daneben“ nur bei benachbarten Plätzen derselben Hallenhälfte.*"], sorted(plaetze)
 
+JAHRESZEIT = {12: "Winter", 1: "Winter", 2: "Winter", 3: "Frühjahr", 4: "Frühjahr", 5: "Frühjahr",
+              6: "Sommer", 7: "Sommer", 8: "Sommer", 9: "Herbst", 10: "Herbst", 11: "Herbst"}
+
+
+def hausbuch_teil(t, ort):
+    """Spielt die Szene in einem Haus mit Hausbuch: die Räume am Ort und was das Hausbuch zur Jahreszeit sagt."""
+    out = []
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md"))):
+        txt = lies(datei); titel = txt.split("\n", 1)[0].replace("# Hausbuch ", "").strip()
+        tok = re.findall(r"[\wäöüß]+", titel)
+        if not tok or not all(w.lower() in ort.lower() for w in tok): continue
+        name = os.path.basename(datei)[:-3]
+        rest = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß]{3,}", ort) if w not in tok]
+        jz = JAHRESZEIT[t.month]; jz_rx = {"Winter": r"\b[Ww]inter\b", "Frühjahr": r"\b(?:Frühjahr|Frühling)\b", "Sommer": r"\b[Ss]ommer\b", "Herbst": r"\b[Hh]erbst\b"}[jz]
+        teile = re.split(r"^(#{2,4} .+)$", txt, flags=re.M); raeume = []; saetze = []
+        for i in range(1, len(teile) - 1, 2):
+            h = teile[i].lstrip("#").strip()
+            for a in absaetze(teile[i + 1]):
+                kopf = re.match(r"^\*\*([^*]+)\*\*", a)
+                if rest and (any(w in h for w in rest) or (kopf and any(w in kopf[1] for w in rest))):
+                    raeume.append(f"- {a[:420]}{'…' if len(a) > 420 else ''} ([[{name}#{h}]])")
+                for satz in re.split(r"(?<=[.;])\s+", a):
+                    if re.search(jz_rx, satz) and not satz.startswith("|"):
+                        saetze.append(f"- {satz.strip()[:300]} ([[{name}#{h}]])")
+        out.append(f"**Hausbuch:** [[{name}]]")
+        if raeume: out += ["**Am Ort laut Hausbuch:**", *raeume[:8]]
+        if saetze: out += [f"**Im {jz} laut Hausbuch** (gilt vor eigenen Bildern):", *list(dict.fromkeys(saetze))[:14]]
+    return out
+
+
 NACHBARN = {"Hauptplatz": ["Kathedrale", "Rathaus", "Grahams Brunnen"], "Zunftgasse": ["Hauptplatz"], "Litumaraplatz": ["Café Justine"]}
 
 
@@ -478,7 +508,7 @@ def paket(zeit, ort, figuren):
     ot = ort_teil(ort)
     um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
-    sp_z, _ = stellplaetze(ort)
+    sp_z, _ = stellplaetze(ort); sp_z += hausbuch_teil(t, ort)
     teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
     return "\n".join(teil)
 
