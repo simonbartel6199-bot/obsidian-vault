@@ -300,6 +300,73 @@ def blatt(ab, tage=7):
     return zeilen
 
 
+def tagesplan(d):
+    """Übersicht vor dem ersten Abschnitt eines Tages (Regeln Storytelling Kap. 11): chatfertig, nur für den Chat."""
+    import szene
+    def kurz(was, n=90):
+        was = re.split(r":\s|;|\s\(", was)[0].strip()
+        return was if len(was) <= n else was[:n].rsplit(" ", 1)[0] + " …"
+    def zeit(regel):
+        m = re.search(r"unter der woche ab (\d{1,2})(?::(\d{2}))? uhr", regel.lower())
+        if m and d.weekday() < 5: regel = f"ab {m[1]}{':' + m[2] if m[2] else ''} Uhr"
+        z = szene.zeit_von(regel)
+        spanne = re.search(r"\d\s*(?:uhr)?\s*(?:bis|–)\s*\d", regel.lower())
+        if z: return z[0], szene.uhr(z[0]) + (f" bis {szene.uhr(z[1])}" if spanne else "")
+        if re.search(r"\babends?\b", regel.lower()): return 17 * 60 + 30, "abends"
+        if "nachmittag" in regel.lower(): return 14 * 60, "nachmittags"
+        if "vormittag" in regel.lower(): return 9 * 60, "vormittags"
+        if "mittag" in regel.lower(): return 12 * 60, "mittags"
+        return 24 * 60, "den ganzen Tag"
+    ts = am_tag(d, mit_alltag=True)
+    fenster = {}
+    tw = szene.lies(os.path.join(szene.B, "Themenband_Weihnachten_und_Advent.md")).split("**Der lebendige Adventskalender.**")
+    if len(tw) > 1:
+        for z in tw[1].split("\n"):
+            mm = re.match(r"^\| (\d+) \|", z)
+            if mm: fenster[int(mm[1])] = re.sub(r" \(ST-\d+\)", "", szene.SG_zellen(z)[1].strip())
+    oeff, laufend, deko, pers = [], [], [], {}
+    def ort_kurz(o, dorf):
+        o = re.sub(r"\s*\((?:GF |ST-|DK-)[^)]*\)", "", o or "").strip()
+        return o + (f" ({dorf})" if dorf and dorf not in o else "")
+    advent = {}
+    for t in ts:
+        if t["quelle"] != "Stadt" and "advent" in t["regel"].lower() and not szene.zeit_von(t["regel"]):
+            advent[(t["abschnitt"], t["was"].split()[0].rstrip(","))] = t
+    for t in ts:
+        r = t["regel"].lower(); m, z = zeit(t["regel"]); was = kurz(t["was"])
+        if t["quelle"] == "Stadt":
+            if was.startswith("Der lebendige Adventskalender") and d.day in fenster: was = f"Adventsfenster: {fenster[d.day]}"
+            dorf = t["abschnitt"] if t["abschnitt"] in ("Glenhaven", "Neelville", "Candlewick") else ""
+            if t["abschnitt"] == "Laufende Termine" and r.startswith(ALLTAG): laufend.append(was)
+            elif z == "den ganzen Tag": deko.append(was + (f" ({dorf})" if dorf else ""))
+            else:
+                o = ort_kurz(t["ort"], dorf)
+                if was.startswith("Adventsfenster"): o = ""
+                oeff.append((m, f"{z} {was}" + (f", {o}" if o and o.lower() != was.lower() else "")))
+        else:
+            if t in advent.values() and any(x is not t and x["abschnitt"] == t["abschnitt"] and x["was"].split()[0].rstrip(",") == k[1]
+                                             for k in [(t["abschnitt"], t["was"].split()[0].rstrip(","))] for x in ts): continue
+            ad = advent.get((t["abschnitt"], t["was"].split()[0].rstrip(",")))
+            if ad and ad is not t:
+                w = kurz(ad["was"]).split(" ", 1)
+                was = w[0].rstrip(",") + ", im Advent " + (w[1] if len(w) > 1 else ""); z = z.split(" bis ")[0]
+            if not (d.month == 12 and d.day == 24): was = re.sub(r",? an Heiligabend [^,;]*", "", was)
+            pers.setdefault(t["abschnitt"], []).append((m, f"{z} {was}"))
+    MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+    aus = [f"**{szene.WT[d.weekday()]}, {d.day}. {MON[d.month - 1]} {d.year}**", "", "**Öffentlich**"]
+    aus += [f"- {x}" for _, x in sorted(oeff)] or ["- nichts Besonderes"]
+    sport = [z.split("\n")[0].strip("- *") for z in szene.sport_teil(dt.datetime.combine(d, dt.time(0, 0))) if z.strip().startswith("- **")]
+    if sport: aus += [f"- {re.sub(r'^\w\w \d\d\.\d\d\.\d{4}, ', '', x)}" for x in sport]
+    if deko: aus.append("- Den ganzen Tag: " + " · ".join(deko))
+    if laufend: aus.append("- Wie jeden Tag: " + " · ".join(laufend))
+    aus += ["", "**Die sieben**"]
+    for name, liste in pers.items():
+        aus.append(f"- **{name.split()[0]}:** " + "; ".join(x for _, x in sorted(liste)))
+    ohne = [n for n in ("Simon Bartel", "Esme Bartel", "Maëlle Thibodeau", "Rhiannon MacPherson", "Tristan Gallant", "Justine Charbonneau", "Cilian MacPherson") if n not in pers]
+    if ohne: aus.append("- Ohne Termin: " + ", ".join(n.split()[0] for n in ohne))
+    return aus
+
+
 def pruefen():
     for datei in ("Terminkalender.md", "Persoenliche_Terminkalender.md"):
         offen = [(a, r, w) for a, r, w, _ in lesen(datei) if passt(r, dt.date(2027, 1, 1)) is None]
@@ -311,5 +378,6 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) >= 2 and a[0] == "tag":
         for t in am_tag(dt.date.fromisoformat(a[1]), mit_alltag=True): print(f"{t['quelle']} · {t['abschnitt']} · {t['regel']} — {t['was']}")
+    elif len(a) >= 2 and a[0] == "tagesplan": print("\n".join(tagesplan(dt.date.fromisoformat(a[1]))))
     elif a and a[0] == "pruefen": pruefen()
     else: print(__doc__)
