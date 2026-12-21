@@ -863,3 +863,40 @@ Er nickt. Er fragt nicht weiter, aber seine Hand liegt einen Moment neben ihrer 
 Auf dem Weg nach draußen findet sie den Schlüssel, im Kühlschrank, zwischen Butter und einem Glas Senf. Sie legt ihn in die Schale im Flur zurück, wo er hingehört.
 
 *12:41 Uhr.*
+
+---
+
+*Boutique Maëlle, Untertorstraße 18 · 12:55 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Maëlle: 9:30 Uhr Boutique, geöffnet von 10 bis 20 Uhr*
+
+Im Hinterzimmer riecht es nach Kaffee und kaltem Fenster. Maëlle sitzt auf einem umgedrehten Karton, den Salat im Plastikbehälter auf den Knien, und schiebt Oliven von einer Seite zur anderen. Durch den Türspalt hört sie Léa vorn am Tresen, wie sie mit einem Kunden über Stiefelgrößen verhandelt, freundlich und mit dem leisen Drängen, das Kundschaft nicht bemerkt und Maëlle immer bemerkt.
+
+Zwischen den Kartons, auf dem Regal mit den Etiketten, liegt das Skizzenbuch. Sie hat es nicht mitgenommen, sie hat es nur dort liegen lassen, wie man einen Schlüssel liegen lässt, von dem man weiß, wo er ist. Sie nimmt es nach dem dritten Bissen doch herunter, schlägt es auf, und der Bleistiftstummel fällt ihr in den Schoß.
+
+Auf der Seite steht ein Mantel, halb fertig: Kamel, weiter Kragen, ein Gürtel mit einer Schnalle, die sie noch nicht hat. Daneben ein Stoffmuster in einem blassen Grün. Sie zeichnet die Schulter zu Ende, den Ärmel, den Saum, der bei der Bewegung ein bisschen nachschwingen soll, als sei der Mantel ein Satz, der erst nach einer Pause endet. Dann hört sie auf. Es fehlt ein Knopf, vielleicht zwei.
+
+„Maëlle?“
+
+Das Buch ist zu, bevor die Tür ganz offen ist. Léa steht im Rahmen, ein Handy in der Hand, die Augen groß. „Die Strickjacke“, sagt sie. „Die cremefarbene, mit den Perlmuttknöpfen. Eine Frau hat gerade angerufen, sie will sie reservieren, für ihre Mutter, zum Geburtstag am Mittwoch. Sie kommt um halb fünf.“
+
+„In welcher Größe?“
+
+„M. Wie die in der Kabine.“
+
+„Dann leg sie zurück“, sagt Maëlle. „Mit Zettel. Und wir haben nur die eine.“
+
+„Haben wir nicht.“ Léa sieht auf ihre Schuhe. „Ich hab gestern Abend nach dem Foto noch eine nachbestellt. Kommt Mittwoch. Ich dachte, wenn sie so gut ankommt …“
+
+„Eine.“
+
+„Zwei. Eine für Esme, falls sie will.“
+
+Maëlle öffnet den Mund, um etwas Trockenes zu sagen, und schließt ihn wieder. Dann lacht sie, leise und kurz, und stellt den Salat auf den Karton. „Zwei Stück auf einmal, ohne mich zu fragen“, sagt sie. „Das ist ein Boxenstopp ohne Funkspruch. Ich hätte in der Zeit nur das Rad gewechselt.“
+
+„Ist das ein Ja?“
+
+„Das ist ein Ja. Und die Rechnung schreibst du.“
+
+Léa geht, aber nicht, ohne an der Tür noch einmal zurückzusehen, auf das Skizzenbuch, das jetzt wieder oben auf dem Regal liegt, zwischen den Etiketten. Maëlle sieht sie sehen und sagt nichts. Die Tür fällt ins Schloss. Nach zwei Gabeln Salat holt sie das Buch noch einmal herunter und zeichnet den Knopf.
+
+*13:12 Uhr.*
