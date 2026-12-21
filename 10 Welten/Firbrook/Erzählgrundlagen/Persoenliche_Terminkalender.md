@@ -179,7 +179,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis; der MacPherson-Hof ist mit seinem Käse dabei** · Festwiese · Ehrbare Käsergilde vom Tal · *formelbasiert* · mit Alison MacPherson · [[Terminkalender#2 · Der Jahreslauf der Stadt, Januar bis Dezember|Terminkalender, Kap. 2]]
 
-**Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Stand des MacPherson-Hofs auf dem Weihnachtsmarkt** · Hauptplatz, Stand 16 · MacPherson-Hof · *beweglich* · [[Terminkalender#2 · Der Jahreslauf der Stadt, Januar bis Dezember|Terminkalender, Kap. 2]]; [[Themenband_Weihnachten_und_Advent#4 · Die Stände|Themenband Weihnachten und Advent, Kap. 4]]
+**Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Dienst am Stand des MacPherson-Hofs auf dem Weihnachtsmarkt** (der Stand ist jeden Tag offen, unter der Woche steht Alison dort) · Hauptplatz, Stand 16 · MacPherson-Hof · *beweglich* · [[Terminkalender#2 · Der Jahreslauf der Stadt, Januar bis Dezember|Terminkalender, Kap. 2]]; [[Themenband_Weihnachten_und_Advent#4 · Die Stände|Themenband Weihnachten und Advent, Kap. 4]]
 
 ## 7 · Cilian MacPherson
 
