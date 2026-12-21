@@ -21,6 +21,7 @@ besetzung:
   - FB-P-01551 Rhiannon MacPherson
   - FB-P-01556 Cilian MacPherson
   - FB-P-01544 Tristan Gallant
+  - FB-P-01540 Justine Charbonneau
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -370,3 +371,30 @@ Er spielt das Riff noch zweimal durch, dann die Variante mit dem Quintenwechsel 
 Er legt die Gitarre auf die Halterung an der Wand, zieht den Stecker und klappt den Laptop auf. Auf dem Bildschirm blinkt die Einladung zur Besprechung um zehn. Er nimmt den Becher, den er vorhin unten aus der Kanne der Großmutter gefüllt hat, trinkt einen Schluck, noch warm, und setzt das Headset auf.
 
 *9:49 Uhr.*
+
+---
+
+*Blandovikastraße 4, Glenhaven · 9:30 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Justine: Ruhetag des Cafés (Montag)*
+
+Montag ist der einzige Morgen der Woche, an dem Justine nicht nach Mehl riecht. Um 9:30 Uhr sitzt sie am runden Holztisch in der Küche, die Pantobrille mit den goldenen Bügeln auf der Nase, vor sich einen Stapel Belege, einen Taschenrechner und eine Schale Milchkaffee, in die sie schon zweimal hineingesehen hat, ohne zu trinken. Der Holzofen knistert in der Ecke, im Fenster nach Osten hängt der Raureif in den Spitzengardinen, und der Garten liegt weiß und still unter dem bedeckten Himmel.
+
+Sie trägt ein Blumentop mit gesmokter Taille und die ausgestellten Leggings, die sie nur zu Hause anzieht, die Haare zu einem losen Knoten hochgesteckt, der nach der ersten Stunde schon nachgibt. Die Layer-Kette liegt in der Schale am Spülbecken, aus Gewohnheit, obwohl heute nichts geknetet wird.
+
+„Zwölf Croissants zu viel“, murmelt sie, als sie die Samstagszahlen mit der Bestellung vergleicht. „Aber dafür waren die Tartes ausverkauft.“
+
+Auf den Belegen sitzt Crème Brûlée, rot getigert und schwer, und hat sich genau auf die Rechnung der Mühle gelegt, die Justine sucht. Sie sieht die Katze an. Die Katze sieht zurück.
+
+„Das ist Erpressung“, sagt Justine.
+
+Crème Brûlée schließt langsam die Augen.
+
+Sie zieht den Zettel unter ihr heraus, vorsichtig, Millimeter für Millimeter, und die Katze lässt es zu, weil sie großzügig ist, wenn man ihr Zeit gibt. Dann geht es besser. Spalte für Spalte trägt Justine die Zahlen ein, Mehl, Butter, Strom, die Löhne von Mira und der anderen Kraft, im Advent die Zimtstangen und Orangen für die Bûche, und am Ende steht unten eine Summe, die ihr ein kleines Lächeln ins Gesicht holt. Dezember ist gut. Dezember ist immer gut, wenn nur die Backstube nicht ausfällt.
+
+„Ich weiß nich, ob wir das alles schaffen, bis Weihnachten“, sagt sie zur Katze. „Aber auf dem Papier schaffen wir es.“
+
+Sie legt den Stift hin und trinkt endlich einen Schluck. Der Milchkaffee ist lauwarm, schmeckt aber trotzdem nach Frankreich. Auf dem Kühlschrank steht, in einer Folie verpackt, das Probestück vom Sonntagabend, eine Tarte mit Birne und Walnuss, die schief geworden ist, ganz wie sie sein soll, und die Justine mittags zum Vater ins Kanalviertel mitnimmt.
+
+Draußen zieht ein Schatten am Fenster vorbei. Eine Wandergruppe, in Daunenjacken, auf dem Weg zu Bryonys Lodge. Justine winkt ihnen durch die Spitze zu, ohne dass sie es sehen können.
+
+*9:48 Uhr.*
