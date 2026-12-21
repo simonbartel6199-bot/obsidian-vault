@@ -18,6 +18,8 @@ besetzung:
   - FB-P-01536 Esme Bartel
   - FB-P-01545 Maëlle Thibodeau
   - FB-P-01546 Léa Fortin
+  - FB-P-01551 Rhiannon MacPherson
+  - FB-P-01556 Cilian MacPherson
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -295,3 +297,48 @@ Maëlle lacht, kurz und trocken, nimmt das Gebäck aus der Tüte und legt das gr
 „Frühstück“, sagt sie. „Bevor die Kundschaft kommt.“
 
 *9:44 Uhr.*
+
+---
+
+*MacPherson-Hof · 9:30 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg*
+
+Auf dem Hofplatz liegt der Schnee fest und grau unter dem bedeckten Himmel, und über dem Laufstall im Süden steht dünner Dampf, der von den Rindern aufsteigt. Um 9:30 Uhr rangiert Cilian den Thaler aus Tor 4 der Maschinenhalle, die gelbe Rundumleuchte auf dem Kabinendach noch dunkel, und fährt ihn rückwärts an die Scheune.
+
+Rhiannon hat das Tor zum Heuboden schon aufgeschoben. Sie trägt die Latzhose aus Jeans und eine Strickjacke mit Rundhals, die Zöpfe sind unter eine Mütze gestopft, die Sonnenbrille hängt am Kragen, obwohl weit und breit keine Sonne in Sicht ist. Bran läuft in weiten Kreisen durch den Schnee, schwarz und weiß, und wirft sich einmal quer in einen Haufen, nur um zu sehen, wie er sich anfühlt.
+
+„Zwanzig Ballen reichen für heute“, ruft Rhiannon. „Dat ist ein alter Spruch, den ich gerade erfunden hab.“
+
+„Fünfzehn“, sagt Cilian aus der Kabine. „Die Weide hat noch Reste.“
+
+„Du hast schon geguckt?“
+
+„Vorhin.“
+
+Sie lacht und stellt sich neben das Scheunentor. Cilian hebt sie mit dem Teleskoparm einen nach dem anderen aus dem Stapel, ruhig und sicher, und Rhiannon dirigiert mit der flachen Hand, ohne dass er hinsehen müsste. Der Staub von altem Heu schwebt im Licht der Scheunenlampe, es riecht nach Sommer, mitten im Dezember.
+
+An der Hofeinfahrt blinkt die Lichterkette, die Cilian vor einer Woche gespannt hat. Jede Glühbirne vorher geprüft, jede Klammer nachgezogen. Rhiannon sieht sie beim Vorbeigehen an und grinst.
+
+„Man könnte sie vom Mond aus sehen“, sagt sie.
+
+„Das war die Absicht.“
+
+Auf der Winterweide am offenen Laufstall kommen die Hochlandrinder langsam näher, die Hörner voraus, das Fell von Reif überzogen. Bran bleibt am Zaun stehen und sieht sie an, als wolle sie die Reihenfolge beschließen. Rhiannon geht dem Thaler voraus, öffnet das Tor mit einem Ruck, und die Tiere schieben sich an ihr vorbei zur Raufe.
+
+„Morgen ist auch noch ein Tag, a stór“, sagt sie zu der Ersten, die ihr den Kopf in den Rücken drückt. „Aber nicht ohne Heu.“
+
+An der Tränke bleibt sie stehen. Das Eis ist zwei Finger dick, und der Wasserhahn gibt nur ein Röcheln von sich.
+
+„Dar fia!“, sagt sie. „Cil!“
+
+Er stellt den Thaler ab, kommt zu Fuß über den Platz, hockt sich neben die Tränke und klopft mit dem Knöchel auf das Eis. Dann lauscht er einen Moment dem Rohr.
+
+„Gib mir zehn Minuten“, sagt er.
+
+„Und der Stand um elf?“
+
+„Der ist um elf. Die Tränke ist jetzt.“
+
+Rhiannon nickt und lässt sich neben ihn auf den Rand des Troges sinken. Bran legt ihr den Kopf aufs Knie. Von den Rindern kommt das gleichmäßige Mahlen, und aus dem Stall hört man irgendwo ein Radio.
+
+*9:47 Uhr.*
