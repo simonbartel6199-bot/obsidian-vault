@@ -5,7 +5,9 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 **Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
 
 - neu: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · *formelbasi
+- neu: Rhiannon MacPherson: Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Dienst am Stand des MacPherson-Hofs auf dem Weihnacht
 - entfallen: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
+- entfallen: Rhiannon MacPherson: Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Stand des MacPherson-Hofs auf dem Weihnachtsmarkt · H
 
 ## Simon Bartel
 
@@ -85,7 +87,7 @@ Laufend:
 
 Jahreslauf:
 - 2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis; der MacPherson-Hof ist mit seinem Käse dabei · Festwiese · Ehrbare Käsergilde vom Tal · mit Alison MacPherson · Terminkalender, Kap. 2
-- Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Stand des MacPherson-Hofs auf dem Weihnachtsmarkt · Hauptplatz, Stand 16 · MacPherson-Hof · Terminkalender, Kap. 2; Themenband Weihnachten und Advent, Kap. 4
+- Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Dienst am Stand des MacPherson-Hofs auf dem Weihnachtsmarkt (der Stand ist jeden Tag offen, unter der Woche steht Alison dort) · Hauptplatz, Stand 16 · MacPherson-Hof · Terminkalender, Kap. 2; Themenband Weihnachten und Advent, Kap. 4
 
 ## Cilian MacPherson
 
