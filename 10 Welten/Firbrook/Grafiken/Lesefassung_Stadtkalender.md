@@ -12,32 +12,32 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Stündlich zu den Öffnungszeiten, die letzte zweieinhalb Stunden vor Schluss — Große Burgführung · Burg
 - Täglich 11 und 15 Uhr — Kurze Burgführung mit Aufzug · Burg
 - Täglich mittags — Klosterstube, eine warme Mahlzeit aus der Klosterküche für jeden, der bedürftig ist, ohne Fragen · Kloster, Gästerefektorium
-- Dienstag bis Sonntag 11 und 15 Uhr, an Tagen ohne Veranstaltung — Führung durch Boxen, Rennleitung und Zielturm · Rennstrecke
+- Dienstag bis Sonntag 11 und 15 Uhr, an Tagen ohne Veranstaltung, außer vom 24. bis 26.12. — Führung durch Boxen, Rennleitung und Zielturm · Rennstrecke
 
 ### Wöchentlich
 - Montags, außer im Advent — Ruhetag des Burgmuseums · Burg
-- Montags — Fundsachen im Firbrook Herald · Firbrook Herald
-- Dienstags, 15:30 Uhr — Vorlesestunde für Kinder · Stadtbibliothek (ST-17), Kinderecke
-- Dienstags, abends — Quiz in der Buchecke · Die Buchecke, Islastraße 12
+- Montags, außer vom 24. bis 26.12. — Fundsachen im Firbrook Herald · Firbrook Herald
+- Dienstags, 15:30 Uhr, außer vom 24. bis 26.12. — Vorlesestunde für Kinder · Stadtbibliothek (ST-17), Kinderecke
+- Dienstags, abends, außer vom 24. bis 26.12. — Quiz in der Buchecke · Die Buchecke, Islastraße 12
 - Mittwochs, 15 Uhr — Kinderführung „Der Säumer“ mit Philippa Stewart · ab der Tourist-Information, Hauptplatz 7
 - Mittwochs — Firbrook Woche in den Briefkästen · alle Haushalte im Tal
-- Mittwochs ab 20:15 Uhr — Ratssaal live, die Sitzung des Stadtrats im Fernsehen · Kanal 9
+- Mittwochs ab 20:15 Uhr, außer vom 24. bis 26.12. — Ratssaal live, die Sitzung des Stadtrats im Fernsehen · Kanal 9
 - Mittwochs und samstags, 7–13 Uhr — Wochenmarkt rund um Grahams Brunnen; die vier Einzelhöfe, Misty Toe mit Blumen und Hofstände aus Glenhaven, Neelville und Candlewick · Hauptplatz
-- Mittwochs, zu Beginn jeder Sitzung des Stadtrats — Einwohnerfragestunde · Ratssaal im Rathaus
-- Donnerstags — Gefragt am Untertor im Firbrook Herald · Firbrook Herald
+- Mittwochs, zu Beginn jeder Sitzung des Stadtrats, außer vom 24. bis 26.12. — Einwohnerfragestunde · Ratssaal im Rathaus
+- Donnerstags, außer vom 24. bis 26.12. — Gefragt am Untertor im Firbrook Herald · Firbrook Herald
 - Donnerstags, 18 Uhr — Lauftreff · Sportplatz der MacCorquodale-Schulen (ST-27)
-- Donnerstags ab 19 Uhr — Spielabend des Schachclubs · Lesesaal der Stadtbibliothek (ST-17)
-- Freitags abends — Stammtisch der Fischerfamilien · Gasthaus Zum Netz, Steinarplatz
-- Freitags, 18 Uhr — Familienabend mit Liedern und Suppe · weiße Kirche, Steinarplatz (ST-28)
+- Donnerstags ab 19 Uhr, außer vom 24. bis 26.12. — Spielabend des Schachclubs · Lesesaal der Stadtbibliothek (ST-17)
+- Freitags abends, außer vom 24. bis 26.12. — Stammtisch der Fischerfamilien · Gasthaus Zum Netz, Steinarplatz
+- Freitags, 18 Uhr, außer vom 24. bis 26.12. — Familienabend mit Liedern und Suppe · weiße Kirche, Steinarplatz (ST-28)
 - Freitags, abends — Konzert im Lager 9; vor allem Metal und Punk in allen Spielarten, ab und zu anderes · Lager 9, Idriskai 13–14
-- Samstags, 10 Uhr — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende · ab dem Untertor
-- Samstags, 14 Uhr — Führung durchs Brauhaus des Klosters · Kloster, Brauhaus
+- Samstags, 10 Uhr, außer vom 24. bis 26.12. — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende · ab dem Untertor
+- Samstags, 14 Uhr, außer vom 24. bis 26.12. — Führung durchs Brauhaus des Klosters · Kloster, Brauhaus
 - Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde · Kathedrale
 - Samstags, abends — Clubnacht im Lager 9, oft mit einem Konzert davor · Lager 9, Idriskai 13–14
 - Juni bis August, samstags, 18 Uhr — die Firbrook Pipe Band marschiert · Festwiese
 - Samstags und sonntags, 14 Uhr — Führung durch das Museum der frühen Stadtgeschichte · Roter Turm (ST-54)
 - Samstags und sonntags, 15 Uhr — Führung durch die Schatzkammer · Kathedrale
-- Samstags — Glosse „Was der Säumer sah“ im Firbrook Herald · Firbrook Herald
+- Samstags, außer vom 24. bis 26.12. — Glosse „Was der Säumer sah“ im Firbrook Herald · Firbrook Herald
 - Sonntags, 10 Uhr — Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen · Kathedrale
 - Sonntags, 10–13 Uhr — Der Frühschoppen, Talk mit Leuten aus dem Tal · Antenne Firwater
 
