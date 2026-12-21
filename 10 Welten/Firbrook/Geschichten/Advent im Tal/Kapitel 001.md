@@ -23,6 +23,10 @@ besetzung:
   - FB-P-01544 Tristan Gallant
   - FB-P-01540 Justine Charbonneau
   - FB-P-00207 Alison MacPherson
+  - FB-P-00929 Valérie Côté
+  - FB-P-00777 Pilar Ortega
+  - FB-P-00232 Aoife Murphy
+  - FB-P-00248 Bao Tran
   - FB-P-01554 Nuala MacPherson
   - FB-P-01560 Catalina Madden
   - FB-P-01561 Josephine Laurent
@@ -564,3 +568,42 @@ Cilian ist inzwischen im Kesselraum verschwunden, von innen klopft es dreimal an
 „Das hab ich dir gesagt“, sagt Alison.
 
 *10:17 Uhr.*
+
+---
+
+*Praxis Dr. Côté, Aubry-Ring · 10:38 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Der Melder an Simons Gürtel piept, drei Töne, ein Stück Stille, noch einmal. Er hat gerade ein Röhrchen beschriftet, den Stift in der Hand, und liest die Anzeige mit dem Daumen auf dem Display: *B BMA · Haus am Eannaplatz · Feldrainweg 27a.*
+
+„Das Heim“, sagt Dr. Côté, die in der Tür zum Labor steht, die Wickelbluse in Smaragd, ein Rezept in der Hand. Sie sagt es ganz ruhig und leise, wie alles.
+
+„Brandmeldeanlage“, sagt Simon. „Das heißt in neun von zehn Fällen ein Toaster im Frühstücksraum.“
+
+„Deine Großeltern wohnen dort.“
+
+„Dort wohnen achtzig Leute.“ Er legt den Stift ab, krempelt die Ärmel herunter. „Der Rest ist nur Kaffee. Josephine, das Röhrchen von vorhin ist beschriftet, Nummer drei fehlt noch.“
+
+„Ich hab’s“, sagt Josephine. Sie sieht aus, als wolle sie noch etwas sagen, aber Catalina ist schon hinter ihr und sagt es für alle: „Ich übernehme die Elf-Uhr-Termine. Geh.“
+
+Er geht. Durch den Gang, am Empfang vorbei, wo Kayleigh mit dem Telefon am Ohr den Daumen hebt, durch die Glastür hinaus in die Kälte, die ihm ins Gesicht schlägt wie ein nasses Handtuch. Zu Fuß sind es hundertfünfzig Meter zur Wache, und er läuft sie schnell, nicht gehetzt, den Atem als weiße Fahne vor sich. Auf dem Aubry-Ring bremst ein Lieferwagen, der Fahrer sieht ihn laufen und fährt langsamer.
+
+Der Uhrenturm der Hauptwache steht grau im Dunst. Simon hält den Transponder an die Hoftür, hört das Klacken, und schon ist er im Hof. Aus der Halle kommt Motorenlärm, und im Tor drehen sich die ersten Blaulichter über den Schnee.
+
+Umkleide. Die Jacke vom Haken, die Hose, die Stiefel, in der Reihenfolge, die seine Hände auswendig kennen. Als er in die Halle tritt, steht Linus schon neben dem Explorer, dem Kommandowagen mit dem Elektroantrieb, den Helm unter dem Arm, das Tablet in der Hand. Er ist diese Woche C-Dienst, und man sieht es an der Art, wie er aufs Display schaut.
+
+„Heim am Eannaplatz“, sagt er. „Meldergruppe zwo, Obergeschoss Ost. Mehr weiß die Leitstelle auch nicht. Niemand hat angerufen.“
+
+„Dann ist es entweder nichts oder alles“, sagt Simon.
+
+„Meistens Mitte.“ Linus klappt die Tür auf. „Du nimmst das HLF vor. Ich bin gleich hinter euch.“
+
+Am HLF sitzt Pilar schon hinter dem Lenkrad, mit der Hand am Funkgerät, Bao und noch jemand vom Trupp klettern hinten hinein. Am TLF checkt Aoife die Atemschutzgeräte, Giulia sitzt am Steuer. Ilan, der Gerätewart, sitzt oben in der Drehleiter und hebt zwei Finger, bevor er die Tür zuzieht. Den ELW fährt Giulias Nachbar vom Tor, ein Schatten hinter beschlagenem Glas. Simon zieht sich ins HLF, rutscht auf den Beifahrersitz, zieht den Gurt über die Schulter.
+
+> *Leitstelle von Florian Firbrook 1/46-1 — Einsatz übernommen, wir rücken aus.*
+
+> *Florian Firbrook 1/46-1, Leitstelle, verstanden. Brandmeldeanlage Haus am Eannaplatz, Meldergruppe zwo, Obergeschoss Ost. Rückmeldung vom Objekt liegt nicht vor.*
+
+Das Tor ist oben. Pilar rollt hinaus, das Licht dreht sich über die verschneite Straße, und hinter ihnen setzen sich die anderen Fahrzeuge in Bewegung.
+
+*10:44 Uhr.*
