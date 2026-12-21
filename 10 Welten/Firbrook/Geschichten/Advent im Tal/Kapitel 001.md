@@ -15,6 +15,7 @@ besetzung:
   - FB-P-00459 Giulia Rossi
   - FB-P-00506 Ilan Cohen
   - FB-P-00208 Alistair Cameron
+  - FB-P-01536 Esme Bartel
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -234,3 +235,28 @@ Einen Augenblick ist es still, dann lacht Giulia, und Ilan stimmt ein, und Freya
 Simon zieht die Bikerjacke vom Haken und schlüpft in die eigenen Stiefel. Vor der Hoftür bleibt er stehen, hält den Transponder an den Leser und blickt noch einmal zurück in den Flur, wo das Licht warm auf den Fliesen liegt. Draußen schlägt ihm die Kälte ins Gesicht, trocken und klar, der Schnee knirscht unter den Sohlen. Der Volvo steht, wo er ihn gelassen hat, die Scheiben überzogen mit einem neuen, dünnen Reif.
 
 *1:12 Uhr.*
+
+---
+
+*Zunftgasse 14 · 9:30 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Esme: 19:30 Uhr Training der zweiten Mannschaft*
+
+Der Wecker klingelt um 9:30 Uhr, hell und beharrlich, und Esme zieht sich die Decke über den Kopf. Er klingelt weiter. Eine Hand taucht unter dem Stoff auf, tastet über den Nachttisch, findet die Lampe, das Ladekabel und endlich das Handy mit der Hülle aus Trockenblumen, und der Ton bricht ab.
+
+„Fünf Minuten“, sagt sie in das Kissen. „Oder zehn. Oder gleich, aber richtig.“
+
+Durch die beiden Dachfenster zum Hof fällt graues Licht, der Himmel hängt bedeckt über den Dächern, und die Schräge über dem Bett steht in einem milden Dämmer. Über ihrem Kopf pendeln die Trockensträuße von dem Balken, leicht, als hätte jemand sie angestoßen. Es riecht nach Staub, nach Lavendel und nach etwas Warmem, Süßem, das von unten durch die Dielen steigt: Rania hat die Croissants im Ofen.
+
+Esme setzt sich auf. Die Haare stehen nach allen Seiten ab, und sie streicht sie mit beiden Händen aus dem Gesicht und sieht dabei zu dem Standspiegel hinüber, der sie ungerührt anschaut. „Guten Morgen“, sagt sie zu ihrem Spiegelbild. „Du siehst aus, als hätte dich ein Strauß überfahren. Aber es ist Montag, der Laden ist zu, und ein Strauß hat noch nie jemanden aufgehalten.“
+
+Sie schwingt die Beine aus dem Bett, die Dielen sind kalt unter den Füßen, und sie tapst quer durch den Raum zu den zwei langen Stangen unter dem Balken. Schwarz links, die Blumenkleider rechts. Ihre Hand fährt zwischen den Bügeln hindurch, bleibt bei Leggings in Petrol hängen und zieht sie wieder heraus. Dann schüttelt sie den Kopf. „Nein. Heute Taupe. Heute ist ein Taupe-Tag.“
+
+Im Bad hängen die Haarklammern in Dutzenden am Spiegel, und sie sucht trotzdem eine, nimmt eine, legt sie zurück, nimmt eine andere. Das Wasser aus dem Hahn braucht eine Weile, bis es warm wird, und sie hält die Hände darunter und wartet, den Blick auf das Dachfenster, hinter dem der Himmel langsam heller wird.
+
+In der Wohnküche brennen noch die Kerzen vom Vorabend, die Lichterketten in der Gaube leuchten warmweiß in den Morgen, und auf dem Esstisch steht der Adventskranz mit seinen vier Kerzen, von denen die letzte noch Wachs vom Sonntag trägt. Esme bleibt in der Tür stehen und lässt den Raum auf sich wirken, bunt und gesammelt und genauso, wie er sein soll.
+
+„Kaffee“, sagt sie. „Und dann Waschen, Kleiderstangen, Einkaufen. In der Reihenfolge, und ich schaffe nur die Hälfte, aber das ist der Plan.“
+
+Unten klappert eine Tür, und durch die Dielen kommt Ranias Stimme, die irgendetwas auf Französisch ruft. Esme grinst, nimmt den Wasserkocher und füllt ihn.
+
+*9:41 Uhr.*
