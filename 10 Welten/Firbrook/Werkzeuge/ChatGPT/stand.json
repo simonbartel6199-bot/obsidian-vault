@@ -1195,7 +1195,7 @@
       "id": "FB-CGPT-0058",
       "category": "Prüfung der Prüfung / Archiv",
       "severity": "mittel",
-      "status": "bestätigt",
+      "status": "durch Ausnahme gedeckt",
       "title": "Aufräumworkflow entfernt ältere eigene Prüfberichte vom Default-Branch",
       "source_commit": "51976e59c5d68d84182d5b22cc66a183f1aec7b9",
       "first_seen": "2026-12-20",
@@ -1209,8 +1209,9 @@
       ],
       "evidence": "Commit 51976e59 löscht u. a. den eigenen Bericht vom 17.12. und dessen technischen Snapshot; Skript Z.37–38, 67–69, 93 enthält beide ChatGPT-Berichtstypen, löscht nach zwei Tagen bis auf den neuesten je Ordner. Git-Historie bleibt, aber alte Berichte sind im aktuellen Baum nicht mehr zugänglich; stand.json referenziert sogar einen entfernten Bericht vom 15.12. Dies gefährdet die geforderte fortlaufende Abdeckung und historische Vergleichbarkeit.",
       "reproduction": "Vollständige Trees 3c4dc3c3 und 51976e59 vergleichen und Löschregeln lesen.",
-      "proposal": "Mit Simon entscheiden, ob ChatGPT-Berichte separat archiviert oder vom Cleanup ausgenommen werden; bis dahin keine Änderung des Workflows.",
-      "claude": "unabhängig"
+      "proposal": "Keine Änderung oder Archivierung erforderlich; Aufräumworkflow unverändert lassen.",
+      "claude": "unabhängig",
+      "resolution": "21.12.2026: Simon bestätigt ausdrücklich, dass Berichte älter als zwei Tage gelöscht werden sollen, da sie tagesaktuell abgearbeitet werden. Geschlossen als genehmigte Regelung, nicht als technisch behoben. Prüfstand, offene Befunde und Abdeckung bleiben erhalten."
     },
     {
       "id": "FB-CGPT-0059",
