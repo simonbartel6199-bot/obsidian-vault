@@ -125,6 +125,8 @@ def bauen(still=False):
     def ding(i, art, name, notiz=""):
         if i not in dinge: dinge[i] = (i, art, name, notiz)
         aliase.append((name.lower(), i))
+        kurz = re.sub(r"\s*\([^)]*\)$", "", name).strip()   # „Rathaus (Glenhaven)“ heißt im Text „Rathaus“
+        if kurz != name and len(kurz) >= 6: aliase.append((kurz.lower(), i))
 
     # Personen: Kennungen aus personen_ids.json
     pid = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))
@@ -245,6 +247,65 @@ def bauen(still=False):
                     if a in klein and re.search(r"(?<![\w])" + re.escape(a) + r"(?![\w])", klein):
                         for i in namen[a]:
                             if i not in gesehen: gesehen.add(i); fund.append((i, band, anker, k))
+    # Adressen (Straße + Hausnummer) als Dinge; „wohnt“ in derselben Zeile wie genau eine Person → wohnt_in
+    strassen = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art in ("straße", "platz")}
+    adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b")
+    personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: -len(x[0]))
+    wohnwort = re.compile(r"\b(wohnt|wohnen|wohnte|lebt|leben|Wohnort|zur Miete|Cottage|Dachwohnung|Wohnung)\b")
+    eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?[,*]")
+    for nr_, band, anker, ebene, von, bis, text in abschn:
+        if band.startswith("Vorbild"): continue
+        for k, zeile in enumerate(text.split("\n"), von + 1):
+            for m in adr_rx.finditer(zeile):
+                st, hn = m[1].strip(), m[2]
+                sid = strassen.get(st.lower()) or strassen.get(re.sub(r"^(Am|An der|Auf der|Im|In der|Zum|Zur|Unter der) ", "", st).lower())
+                adr = f"{st} {hn}"
+                i = K.hole("FB-A", adr.lower())
+                if i not in dinge:
+                    ding(i, "adresse", adr)
+                    if sid: bez.append((i, "liegt_an", sid, "Adresse"))
+                fund.append((i, band, anker, k))
+                davor = zeile[max(0, m.start() - 90):m.start()]
+                if wohnwort.search(davor):
+                    wer = []
+                    if band.startswith("Vollprofil_") and re.match(r"^\|\s*\*\*Wohnort\*\*", zeile):
+                        eigner = band[len("Vollprofil_"):].replace("_", " ").lower()
+                        wer = [j for a_, j in personen_namen if a_ == eigner][:1]
+                    elif not band.startswith("Vollprofil_"):
+                        e = eintrag.match(zeile)
+                        if e: wer = [j for a_, j in personen_namen if a_ == e[1].strip().lower()][:1]
+                        if not wer:
+                            kl = zeile[:m.start()].lower()   # nur, wer vor der Adresse genannt ist
+                            for a_, j in personen_namen:
+                                if a_ in kl and j not in wer: wer.append(j)
+                    if len(wer) == 1: bez.append((wer[0], "wohnt_in", i, f"{band}#{anker}"))
+    # Wohnen ohne Hausnummer: Wohnort-Zeile der Vollprofile und „wohnt auf/im/in …“ mit einem Hof, Dorf oder Bauwerk
+    import unicodedata
+    falt = lambda x: unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+    orte = sorted(((a_, i) for a_, i in aliase if dinge.get(i, (0, ""))[1] in ("hof", "dorf", "teilgebiet", "viertel", "bauwerk") and len(a_) >= 6),
+                  key=lambda x: -len(x[0]))
+    pers_falt = {falt(a_): j for a_, j in personen_namen}
+    hat_wohnung = {v for v, art, z, q in bez if art == "wohnt_in"}
+    for nr_, band, anker, ebene, von, bis, text in abschn:
+        for k, zeile in enumerate(text.split("\n"), von + 1):
+            wer = None; rest = None
+            if band.startswith("Vollprofil_") and re.match(r"^\|\s*\*\*Wohnort\*\*", zeile):
+                wer = pers_falt.get(falt(band[len("Vollprofil_"):].replace("_", " "))); rest = zeile
+            else:
+                m = re.search(r"\bwohnt (?:auf|im|in|am) (.{0,60})", zeile)
+                e = eintrag.match(zeile)
+                if m and e: wer = pers_falt.get(falt(e[1].strip())); rest = m[1]
+            if not wer or wer in hat_wohnung or not rest: continue
+            kl = re.split(r"[.;]\s|\b(?:nahe|nah an|neben|bei|unweit|von der|vom|zwei|drei|gegenüber)\b", rest.lower())[0]
+            treffer = [(kl.find(a_), -len(a_), i) for a_, i in orte if a_ in kl]
+            ort = min(treffer)[2] if treffer else None   # der zuerst genannte Ort
+            if ort: bez.append((wer, "wohnt_in", ort, f"{band}#{anker}")); hat_wohnung.add(wer)
+    # Bauwerke mit Adresse: die Adresse ist das Bauwerk
+    for i, k_, w in list(eig):
+        if k_ == "adresse" and not i.startswith("FB-A"):
+            j = K.hole("FB-A", w.lower())
+            if j not in dinge: ding(j, "adresse", w)
+            bez.append((i, "hat_adresse", j, "Stichwortnotiz"))
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
@@ -353,19 +414,79 @@ def pruefen():
         if len(v) > 1:
             jahre = {i: [w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel in ('alter','geburtsjahr','zeit')", (i,))] for i, _ in v}
             out.append("Person doppelt? " + " · ".join(f"{n} ({i}; {', '.join(jahre[i]) or 'ohne Alter'})" for i, n in v))
-    # 2 Zahlen zu demselben Ding mit derselben Einheit, verschieden
+    # 2 Person mit mehreren Wohnadressen
+    for i, n, adr in db.execute("""select p.id, p.name, group_concat(distinct a.name) from beziehung b join ding p on p.id=b.von
+                                    join ding a on a.id=b.zu where b.art='wohnt_in' group by p.id having count(distinct b.zu) > 1"""):
+        out.append(f"Wohnt an mehreren Adressen? {n} ({i}): {adr}")
+    # 3 Wohnort und Viertel der Stichwortnotiz passen nicht zusammen (Wohnort ein Viertel, oder Adresse an einer Straße in einem Viertel)
+    def viertel_von(j, tiefe=0):
+        art = db.execute("select art from ding where id=?", (j,)).fetchone()
+        if not art or tiefe > 3: return None
+        if art[0] == "viertel": return j
+        for (z,) in db.execute("select zu from beziehung where von=? and art in ('liegt_an','liegt_in')", (j,)):
+            v = viertel_von(z, tiefe + 1)
+            if v: return v
+        return None
+    for p_, n, w, wn in db.execute("""select p.id, p.name, b.zu, a.name from beziehung b join ding p on p.id=b.von join ding a on a.id=b.zu
+                                      where b.art='wohnt_in'"""):
+        v = viertel_von(w); vs = [z for (z,) in db.execute("select zu from beziehung where von=? and art='wohnt_in_viertel'", (p_,))]
+        if v and vs and v not in vs:
+            vn = ", ".join(db.execute("select name from ding where id=?", (z,)).fetchone()[0] for z in vs)
+            out.append(f"Wohnort und Viertel passen nicht: {n} ({p_}) wohnt laut Band in {wn}, die Stichwortnotiz führt {vn}")
+    # 4 Zahlen zu demselben Ding mit derselben Einheit, verschieden
     namen = [(a, i) for a, i in db.execute("select a.name, a.id from alias a join ding d on d.id=a.id where d.art not in ('person','termin') and length(a.name) >= 6")]
     werte = {}
     rx = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})*|\d+)(?:,\d+)?\s+(" + EINHEIT + r")\b")
     for band, anker, von, text in db.execute("select band, anker, von, text from abschnitt where band not like 'Vollprofil%'"):
         for k, satz in enumerate(re.split(r"(?<=[.;!?])\s+|\n", text)):
             if not rx.search(satz): continue
-            kl = satz.lower(); dinge = [i for a, i in namen if a in kl]
-            if len(set(dinge)) != 1: continue   # nur eindeutige Sätze: genau ein Ding genannt
+            kl = satz.lower(); dinge = list({i for a, i in namen if a in kl})
+            if not dinge:   # kein Ding im Satz: das Ding der Abschnittsüberschrift
+                dinge = list({i for a, i in namen if a in anker.lower()})
+            if len(dinge) != 1: continue   # nur eindeutige Sätze: genau ein Ding
             for m in rx.finditer(satz):
                 vor = satz[max(0, m.start() - 12):m.start()].lower()
-                if re.search(r"(rund|etwa|ca\.|über|unter|bis zu|mehr als|knapp|je|pro|von|bis|und|zwischen)\s*$", vor): continue
+                if re.search(r"(über|unter|bis zu|mehr als|knapp|je|pro|von|bis|und|zwischen|weitere|zusätzlich)\s*$", vor): continue
                 werte.setdefault((dinge[0], m[2].replace("m hoch", "Meter hoch").replace("m lang", "Meter lang")), {}).setdefault(m[1], []).append(f"[[{band}#{anker}]]")
+    # Tabellen: erste Spalte ein Ding, Spaltenkopf eine Größe, Zelle eine reine Zahl
+    groesse = re.compile(r"einwohner|mitglieder|betten|plätze|zimmer|wohnungen|beschäftigte|schüler|kinder|aktive|fahrzeuge|"
+                         r"glocken|höhe|baujahr|gegründet|fläche|länge|zuschauer|gäste|stellplätze|haushalte|kräfte", re.I)
+    alias_genau = {}
+    for a_, i in db.execute("select a.name, a.id from alias a join ding d on d.id=a.id where d.art not in ('termin','adresse')"):
+        alias_genau.setdefault(a_, set()).add(i)
+    for band, anker, von, text in db.execute("select band, anker, von, text from abschnitt where band not like 'Vollprofil%'"):
+        kopf = None
+        for z in text.split("\n"):
+            if not z.startswith("|"): kopf = None; continue
+            zellen = _zellen(z)
+            if kopf is None: kopf = zellen; continue
+            if set(z.replace("|", "").strip()) <= set("-: "): continue
+            erste = re.sub(r"\*\*|\[\[|\]\]|\\", "", zellen[0]).split("|")[-1].strip().lower()
+            ids = alias_genau.get(erste, set())
+            if len(ids) != 1: continue
+            i = next(iter(ids))
+            for h, c in zip(kopf[1:], zellen[1:]):
+                if not groesse.search(h): continue
+                m = re.fullmatch(r"(?:ca\.\s*|rund\s*)?(\d{1,3}(?:\.\d{3})+|\d+)(?:,\d+)?\s*(m|m²|km|ha)?", c.replace("\u202f", " ").strip())
+                if m:
+                    werte.setdefault((i, re.sub(r"\s+", " ", h.lower().strip("* "))), {}).setdefault(m[1], []).append(f"[[{band}#{anker}]]")
+    # 5 Baujahr im Text gegen die Zeitangabe des Bauwerks
+    bau = re.compile(r"\b(?:erbaut|gebaut|errichtet|fertiggestellt|eingeweiht|vollendet)\s+(?:um |im Jahr |ab |bis )?(\d{3,4})\b|\b(\d{3,4})\s+(?:erbaut|gebaut|errichtet|fertiggestellt|eingeweiht|vollendet)\b")
+    zeit = {i: " ".join(w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='zeit'", (i,)))
+            for (i,) in db.execute("select id from ding where art='bauwerk'")}
+    bnamen = [(a, i) for a, i in namen if i in zeit and zeit[i]]
+    gemeldet = set()
+    for band, anker, von, text in db.execute("select band, anker, von, text from abschnitt where band not in ('Geschichtsbuch','Vorbildband')"):
+        for satz in re.split(r"(?<=[.;!?])\s+|\n", text):
+            for m in bau.finditer(satz):
+                jahr = m[1] or m[2]; kl = satz.lower()
+                ds = list({i for a, i in bnamen if a in kl})
+                if len(ds) != 1: continue
+                i = ds[0]; z = zeit[i]
+                jahre = [int(x) for x in re.findall(r"\b\d{3,4}\b", z)]
+                if jahre and str(jahr) not in z and not (min(jahre) - 5 <= int(jahr) <= max(jahre) + 5) and (i, jahr) not in gemeldet:
+                    gemeldet.add((i, jahr)); name = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
+                    out.append(f"Baujahr weicht ab: {name} ({i}) laut Gebäudeführer {z}; [[{band}#{anker}]] nennt {jahr}")
     for (i, einheit), w in sorted(werte.items()):
         if len(w) > 1:
             name = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
