@@ -32,43 +32,43 @@
 
 **Täglich mittags — Klosterstube, eine warme Mahlzeit aus der Klosterküche für jeden, der bedürftig ist, ohne Fragen** · Kloster, Gästerefektorium · Abtei St. Johannes · *fest* · für alle, die es brauchen
 
-**Dienstag bis Sonntag 11 und 15 Uhr, an Tagen ohne Veranstaltung — Führung durch Boxen, Rennleitung und Zielturm** · Rennstrecke · Glenhaven Ring GmbH · *fest* · für Gäste
+**Dienstag bis Sonntag 11 und 15 Uhr, an Tagen ohne Veranstaltung, außer vom 24. bis 26.12. — Führung durch Boxen, Rennleitung und Zielturm** · Rennstrecke · Glenhaven Ring GmbH · *fest* · für Gäste
 
 ### Wöchentlich
 
 **Montags, außer im Advent — Ruhetag des Burgmuseums** · Burg · Stiftung der Burgherren · *fest*
 
-**Montags — Fundsachen im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest* · für die Leserschaft
+**Montags, außer vom 24. bis 26.12. — Fundsachen im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest* · für die Leserschaft
 
-**Dienstags, 15:30 Uhr — Vorlesestunde für Kinder** · Stadtbibliothek (ST-17), Kinderecke · Stadtbibliothek · *fest* · für Kinder
+**Dienstags, 15:30 Uhr, außer vom 24. bis 26.12. — Vorlesestunde für Kinder** · Stadtbibliothek (ST-17), Kinderecke · Stadtbibliothek · *fest* · für Kinder
 
-**Dienstags, abends — Quiz in der Buchecke** · Die Buchecke, Islastraße 12 · Die Buchecke · *fest* · für alle
+**Dienstags, abends, außer vom 24. bis 26.12. — Quiz in der Buchecke** · Die Buchecke, Islastraße 12 · Die Buchecke · *fest* · für alle
 
 **Mittwochs, 15 Uhr — Kinderführung „Der Säumer“ mit Philippa Stewart** · ab der Tourist-Information, Hauptplatz 7 · Tourist-Information · *fest* · für Kinder
 
 **Mittwochs — Firbrook Woche in den Briefkästen** · alle Haushalte im Tal · Verlag Goldschmidt · *fest*
 
-**Mittwochs ab 20:15 Uhr — Ratssaal live, die Sitzung des Stadtrats im Fernsehen** · Kanal 9 · Kanal 9 · *fest* · für alle
+**Mittwochs ab 20:15 Uhr, außer vom 24. bis 26.12. — Ratssaal live, die Sitzung des Stadtrats im Fernsehen** · Kanal 9 · Kanal 9 · *fest* · für alle
 
 **Mittwochs und samstags, 7–13 Uhr — Wochenmarkt rund um Grahams Brunnen; die vier Einzelhöfe, Misty Toe mit Blumen und Hofstände aus Glenhaven, Neelville und Candlewick** · Hauptplatz · Stadt, Amt 80 · *fest* · für alle
 
-**Mittwochs, zu Beginn jeder Sitzung des Stadtrats — Einwohnerfragestunde** · Ratssaal im Rathaus · Stadt · *fest* · für alle Einwohner
+**Mittwochs, zu Beginn jeder Sitzung des Stadtrats, außer vom 24. bis 26.12. — Einwohnerfragestunde** · Ratssaal im Rathaus · Stadt · *fest* · für alle Einwohner
 
-**Donnerstags — Gefragt am Untertor im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest*
+**Donnerstags, außer vom 24. bis 26.12. — Gefragt am Untertor im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest*
 
 **Donnerstags, 18 Uhr — Lauftreff** · Sportplatz der MacCorquodale-Schulen (ST-27) · Laufclub Wiek · *fest* · für alle, die mitlaufen wollen
 
-**Donnerstags ab 19 Uhr — Spielabend des Schachclubs** · Lesesaal der Stadtbibliothek (ST-17) · Schachclub Firbrook · *fest* · für alle, Gäste willkommen
+**Donnerstags ab 19 Uhr, außer vom 24. bis 26.12. — Spielabend des Schachclubs** · Lesesaal der Stadtbibliothek (ST-17) · Schachclub Firbrook · *fest* · für alle, Gäste willkommen
 
-**Freitags abends — Stammtisch der Fischerfamilien** · Gasthaus Zum Netz, Steinarplatz · Stammtisch der Fischerfamilien · *fest*
+**Freitags abends, außer vom 24. bis 26.12. — Stammtisch der Fischerfamilien** · Gasthaus Zum Netz, Steinarplatz · Stammtisch der Fischerfamilien · *fest*
 
-**Freitags, 18 Uhr — Familienabend mit Liedern und Suppe** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für Familien
+**Freitags, 18 Uhr, außer vom 24. bis 26.12. — Familienabend mit Liedern und Suppe** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für Familien
 
 **Freitags, abends — Konzert im Lager 9; vor allem Metal und Punk in allen Spielarten, ab und zu anderes** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *fest* · für alle
 
-**Samstags, 10 Uhr — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende** · ab dem Untertor · Eugen Allard · *fest* · für alle
+**Samstags, 10 Uhr, außer vom 24. bis 26.12. — Ehrenamtliche Führung durch die Neustadt mit Eugen Allard, ohne Anmeldung, gegen eine Spende** · ab dem Untertor · Eugen Allard · *fest* · für alle
 
-**Samstags, 14 Uhr — Führung durchs Brauhaus des Klosters** · Kloster, Brauhaus · Abtei St. Johannes · *fest* · für Gäste
+**Samstags, 14 Uhr, außer vom 24. bis 26.12. — Führung durchs Brauhaus des Klosters** · Kloster, Brauhaus · Abtei St. Johannes · *fest* · für Gäste
 
 **Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde** · Kathedrale · Kathedrale · *fest* · für alle
 
@@ -80,7 +80,7 @@
 
 **Samstags und sonntags, 15 Uhr — Führung durch die Schatzkammer** · Kathedrale · Kathedrale · *fest* · für Gäste
 
-**Samstags — Glosse „Was der Säumer sah“ im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest*
+**Samstags, außer vom 24. bis 26.12. — Glosse „Was der Säumer sah“ im Firbrook Herald** · Firbrook Herald · Verlag Goldschmidt · *fest*
 
 **Sonntags, 10 Uhr — Hochamt mit Chor und Orgel, Hauptgeläut ohne Nikolausglocke; währenddessen keine Führungen** · Kathedrale · Bistum Allt a' Ghiuthais · *fest* · für alle
 

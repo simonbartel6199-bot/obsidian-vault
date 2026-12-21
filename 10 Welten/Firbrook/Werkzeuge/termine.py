@@ -101,6 +101,10 @@ def passt(regel, d):
     a1 = advent(j); a4 = advent(j, 4)
     m = re.search(r"(zwei|drei|einen|ein) sonntage? vor dem 1\. advent", r)
     if m: return d == a1 - dt.timedelta(weeks={"zwei": 2, "drei": 3, "einen": 1, "ein": 1}[m[1]])
+    m = re.search(r"außer vom 24\. bis 26\.12\.?", r)
+    if m:
+        if d.month == 12 and 24 <= d.day <= 26: return False
+        r = r.replace(m[0], " ")
     if "außer im advent" in r:
         if a1 <= d <= dt.date(j, 12, 24): return False
         r = r.replace("außer im advent", " ")
