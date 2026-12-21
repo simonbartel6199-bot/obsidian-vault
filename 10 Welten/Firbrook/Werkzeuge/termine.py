@@ -101,6 +101,9 @@ def passt(regel, d):
     a1 = advent(j); a4 = advent(j, 4)
     m = re.search(r"(zwei|drei|einen|ein) sonntage? vor dem 1\. advent", r)
     if m: return d == a1 - dt.timedelta(weeks={"zwei": 2, "drei": 3, "einen": 1, "ein": 1}[m[1]])
+    if "außer an heiligabend" in r:
+        if d.month == 12 and d.day == 24: return False
+        r = r.replace("außer an heiligabend", " ")
     if "in der spielzeit" in r:
         # Spielzeit September bis Juni; spielfrei von Heiligabend bis vor dem ersten Freitag im Februar, an Ostern und Pfingsten
         f = dt.date(j, 2, 1); f += dt.timedelta(days=(4 - f.weekday()) % 7)

@@ -64,7 +64,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **4. Freitag im November, 19 Uhr — Jahreshauptversammlung** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 
-**Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr — Glühweinstand** · Weihnachtsmarkt · Freiwillige Feuerwehr · *beweglich* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
+**Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr, außer an Heiligabend — Glühweinstand** · Weihnachtsmarkt · Freiwillige Feuerwehr · *beweglich* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 
 ## 2 · Esme Bartel
 
@@ -147,7 +147,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender#Kapitel 3 · Sommer 2028|Kap. 3]].
 
-**Advent — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr** · Boutique Maëlle · *beweglich* · [[Vollprofil_Maelle_Thibodeau#IV · Beruf|Vollprofil Maëlle, Kap. IV]]
+**Advent, außer an Heiligabend — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr** · Boutique Maëlle · *beweglich* · [[Vollprofil_Maelle_Thibodeau#IV · Beruf|Vollprofil Maëlle, Kap. IV]]
 
 **Zweimal im Jahr, Dienstag bis Donnerstag in der letzten Januarwoche und in der vorletzten Juliwoche — Ordertage außerhalb des Tals; die Boutique führt Léa** · außerhalb des Tals · *lose*
 
