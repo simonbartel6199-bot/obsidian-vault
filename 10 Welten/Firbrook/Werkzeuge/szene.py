@@ -184,7 +184,8 @@ def ereigniszeile(t, figs):
             zeit = ("gegen " if x.get("_gegen") else "") + uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""
             text = f"{vor}{zeit}{was}".strip()
             if x["quelle"] == "Stadt":
-                if oeff is None and x["abschnitt"] != "Laufende Termine" and (x["was"] not in taeglich or was.startswith("Adventsfenster")): oeff = text
+                woechentlich = re.match(r"(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|werktags|täglich)\b", x["regel"].lower())
+                if oeff is None and x["abschnitt"] != "Laufende Termine" and not woechentlich and (x["was"] not in taeglich or was.startswith("Adventsfenster")): oeff = text
             elif x["abschnitt"] in namen and x["abschnitt"] not in pers:
                 pers[x["abschnitt"]] = text
         if oeff and len(pers) == len(namen): break
