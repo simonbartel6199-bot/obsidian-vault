@@ -900,3 +900,37 @@ Maëlle öffnet den Mund, um etwas Trockenes zu sagen, und schließt ihn wieder.
 Léa geht, aber nicht, ohne an der Tür noch einmal zurückzusehen, auf das Skizzenbuch, das jetzt wieder oben auf dem Regal liegt, zwischen den Etiketten. Maëlle sieht sie sehen und sagt nichts. Die Tür fällt ins Schloss. Nach zwei Gabeln Salat holt sie das Buch noch einmal herunter und zeichnet den Knopf.
 
 *13:12 Uhr.*
+
+---
+
+*Blandovikastraße 3, Glenhaven · 12:30 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Tristan: 9 Uhr Arbeit im Homeoffice, Besprechungen per Video von 9 bis 12 Uhr*
+
+Die Besprechungen sind seit zwölf Uhr vorbei, aber erst um halb eins klappt Tristan den Laptop zu. Der Fehler, der das Team seit Donnerstag beschäftigt hat, saß nicht im Server. Eine Auswertung zählte die Woche ab Sonntag, der Kunde erwartete sie ab Montag, und deshalb fehlten im Bericht jede Woche ein paar Stunden. „Ich glaube, es ist nicht der Server“, sagte er im Call, nach der kurzen Pause, die jeder dort kennt. „Ich glaube, es ist Montag.“ Eine Kollegin schaltete den Ton aus, um nicht zu lachen.
+
+Unten in der Küche ist es warm. Der Holzofen in der Nordostecke hat den Vormittag durchgehalten; Tristan legt zwei Scheite Buche nach und rückt die emaillierte Kanne an den Rand der Platte, blau mit weißen Sprenkeln. Der Kaffee darin ist seit dem Morgen zäh geworden, so wie er ihn mag. Der Laptop bleibt oben, am Küchentisch gibt es keinen.
+
+Er schneidet Lauch in Ringe und Kartoffeln in Scheiben, nicht zu dünn, und gibt beides in die Pfanne. Nuka liegt in der Tür zur Diele und verfolgt jede Bewegung seiner Hände mit den Augen, grau und weiß und von einer geduldigen Hartnäckigkeit. Durch die beiden Fenster nach Westen sieht er in die Einfahrt: den Unterstand mit seiner Schneehaube, darunter die Hecks von Rafale und Gimli, daneben der Wall am Zaun, den der Winter hier jede Nacht ein Stück höher legt.
+
+„Weißt du, was das Ärgerlichste ist?“, fragt er in die Pfanne hinein. „Ich hätte es am Donnerstag sehen können.“
+
+Nuka legt den Kopf schief.
+
+„Ja. Eben.“
+
+Er wischt sich die Hände am Geschirrtuch ab und nimmt das Handy vom Fensterbrett. Es ist 12:46 Uhr, und er tippt, wie er immer tippt: langsam, mit Absätzen, jedes Komma an seinem Platz.
+
+> **Tristan** · 12:46
+> Hallo Simon,
+>
+> das Riff von gestern Abend steht jetzt. Sieben Achtel, dann ein Schlag, der zu früh kommt, am Ende der Quintenwechsel. Der Lauf in Sechzehnteln geht abwärts und sitzt bei 170.
+>
+> Du wirst fragen, wie schnell. Die Antwort ist: ernsthaft schnell. Wenn es dir am Mittwoch zu schnell ist, gehen wir auf 160 zurück, aber ich würde das erst im Schuppen entscheiden, nicht vorher.
+>
+> Ich wünsche dir und der Wehr heute Abend einen ruhigen Dienst am Feuer. Nuka lässt grüßen.
+
+Er liest es einmal durch, streicht sich mit Daumen und Zeigefinger den Kinnbart glatt und schickt es ab. Simon wird nicht sofort antworten, und Tristan erwartet es nicht; die beiden sind gut darin, aufeinander zu warten. Das Handy kommt zurück auf das Fensterbrett, mit dem Bildschirm nach unten.
+
+Der Käse kommt zuletzt über die Kartoffeln, hart und nussig, ein Rest vom letzten Laib der Sommerweiden, und schmilzt unter dem Deckel. Nuka bekommt ein kleines Stück, wartet, bis er nickt, und nimmt es dann, als wäre es ein Zugeständnis. Tristan isst am Tisch, an dem er als Kind Brot geknetet hat, bis es gut war, nicht bis es fertig war, den Blick auf den Ofen, und merkt erst beim letzten Bissen, wie hungrig er gewesen ist.
+
+*13:04 Uhr.*

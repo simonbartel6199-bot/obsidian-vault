@@ -18,3 +18,4 @@
 | Mo 21.12.2026 | 9:52 | Esme Bartel | Simon Bartel | Chat | „heute ist laternenzug!! um 5 ca.“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
 | Mo 21.12.2026 | 9:52 | Esme Bartel | Simon Bartel | Chat | „kommst du mit?? ich bring punsch mit 💅“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
 | Mo 21.12.2026 | 9:53 | Esme Bartel | Simon Bartel | Chat | „und nein ich frag nicht ob du schon wieder ne mülltonne gelöscht hast 🙄“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 12:46 | Tristan Gallant | Simon Bartel | Chat | Riff „steht jetzt“, Lauf in Sechzehnteln bei 170, sonst 160, Entscheidung am Mittwoch im Schuppen; ruhigen Dienst am Feuer *(Entwurf)* | Advent im Tal, Kapitel 1 |
