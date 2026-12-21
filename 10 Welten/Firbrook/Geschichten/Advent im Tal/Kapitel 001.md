@@ -1034,9 +1034,9 @@ Die Dämmerung ist schon vorbei, als sich unten am Fuß des Burghügels die erst
 
 In der ersten Kehre, auf dem verbreiterten Stück am Rand, steht das LF 10, das Magirus mit dem Allrad, den Lichtmast eingefahren, das Blaulicht aus. Simon lehnt in Jacke und Warnweste neben der Mannschaftskabine und sieht zu, wie unten die Pipe Band ihre Dudelsäcke aufbläst; das erste Quietschen geht zwei Mal schief, dann steht der Ton. Ilan sitzt am Steuer, Linus kommt vom Explorer herauf, das Handfunkgerät am Gurt.
 
-> *Leitstelle von Florian Firbrook 1/44-1 — Sicherheitswache Burgweg erste Kehre besetzt, Zug setzt sich gleich in Bewegung, kommen.*
+> *Florian Firbrook 1/24-1 von 1/44-1 — wir stehen in der ersten Kehre, der Zug setzt sich gleich in Bewegung, kommen.*
 
-> *Florian Firbrook 1/44-1, Leitstelle — verstanden.*
+> *1/44-1 von 1/24-1 — verstanden, wir stehen unten am Wiesenparkplatz und halten den Zugang frei.*
 
 „Da steht ein Kind mit einem Scheit, der halb so lang ist wie es selbst“, sagt Linus. „Das ist die Kita. Die kommen bis zur zweiten Kehre.“
 
@@ -1071,9 +1071,9 @@ Die Letzten gehen an der ersten Kehre vorbei: ein Vater mit zwei Kindern auf den
 
 „Das war der Schluss“, sagt Linus ins Funkgerät und sieht noch einmal den Weg hinunter. „Hinter dem Ehepaar kommt keiner mehr.“
 
-> *Leitstelle von Florian Firbrook 1/44-1 — Zug vollständig an uns vorbei, wir setzen auf die Burg um, kommen.*
+> *Florian Firbrook 1/24-1 von 1/44-1 — Zug vollständig an uns vorbei, wir setzen in die Vorburg um, kommen.*
 
-> *Florian Firbrook 1/44-1, Leitstelle — verstanden, Sicherheitswache jetzt Vorburg.*
+> *1/44-1 von 1/24-1 — verstanden, wir bleiben hier unten.*
 
 Simon steigt auf der Beifahrerseite ein. Ilan hat den Motor schon laufen, die Heizung auf voller Stufe, und reicht ihm ohne ein Wort den Rest seines Punschs aus dem Becherhalter. „Der ist von Esme“, sagt er. „Hat sie mir vorhin noch zugesteckt.“
 
