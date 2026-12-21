@@ -72,6 +72,9 @@ def _status_gemeinsam(mitglieder, verlauf):
         return NICHT_GEPRUEFT
     if len(staende) == 1:
         return staende.pop()
+    if AUSNAHME in staende:
+        # eine im Ausnahmenregister genehmigte Ausnahme geht vor (Kanon-Reihenfolge); kein Streit zwischen den Prüfinstanzen
+        return AUSNAHME
     behoben = [m for m in mitglieder if m['status'] == BEHOBEN]
     offen = [m for m in mitglieder if m['status'] in (OFFEN, NEU)]
     if behoben and offen:

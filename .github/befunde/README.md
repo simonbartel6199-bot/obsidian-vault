@@ -68,6 +68,7 @@ für den unveränderten Ursprungsdatensatz.
   Die gemeinsame Skala lautet Kritisch, Hoch, Mittel, Gering, Hinweis, Unbekannt; es gibt keine
   stille Einebnung abweichender Einstufungen.
 - Statuswerte: Neu, Offen, Bestätigt, Strittig, Verdachtsfall, Informationslücke, Durch Ausnahme
+- Sagen die Prüfinstanzen Verschiedenes und hat eine davon „Durch Ausnahme gedeckt“, gilt die Ausnahme (Ausnahmenregister geht vor); sonst „Strittig“.
   gedeckt, Bewusst offengelassen, Zurückgestellt, Außerhalb des Prüfumfangs, Behoben, Widerlegt,
   Nicht erneut geprüft.
 - Ursprungs-IDs werden unverändert übernommen (`ChatGPT` liefert `FB-CGPT-…`/`FB-MECH-…`).
