@@ -72,7 +72,7 @@
 
 **Samstags, 17 Uhr — Orgelmusik zum Wochenende, eine halbe Stunde** · Kathedrale · Kathedrale · *fest* · für alle
 
-**Samstags, abends — Clubnacht im Lager 9, oft mit einem Konzert davor** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *fest* · für alle
+**Samstags, abends — Clubnacht im Lager 9, oft mit einem Konzert davor; fällt der Samstag auf den 24. bis 26.12., ist es die Weihnachtsparty** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *fest* · für alle
 
 **Juni bis August, samstags, 18 Uhr — die Firbrook Pipe Band marschiert** · Festwiese · Firbrook Pipe Band · *fest* · für alle
 
