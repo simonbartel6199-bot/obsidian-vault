@@ -2,7 +2,7 @@
 
 **Zweck:** Arbeitsmittel für Claude, kein Kanon. Es soll Adressen nach der Karte bestimmen, ohne für jedes Gebäude das ganze Kartenskript (rund 7 Minuten) laufen zu lassen. Maßgeblich bleibt die Karte: Wo das Register und die Lage auf der Karte nicht übereinstimmen, gilt die Karte.
 
-**Stand:** 05.12.2026, aus `Plaene/Stadtplan_Skript.py` (Hausnummern `_HN`, Straßenverläufe) und `Plaene/Stadtplan.svg` (Beschriftungen).
+**Stand:** 21.12.2026, aus `Plaene/Stadtplan_Skript.py` (Hausnummern `_HN`, Straßenverläufe) und `Plaene/Stadtplan.svg` (Beschriftungen). Nach Änderungen an den Hausnummern der Karte: `python3 strassenregister_auffrischen.py` (übernimmt neue Zahlen an derselben Stelle, ordnet neue Nummern der nächsten Straße zu, meldet doppelte Adressen).
 
 ## Dateien
 
@@ -10,6 +10,7 @@
 |---|---|
 | `Strassenregister.json` | 16.035 Hausnummern mit Lage (x, y in Metern) und zugeordneter Straße, Verläufe von 452 Straßen und Plätzen, Beschriftungen der Karte |
 | `strassenregister.py` | Abfrage |
+| `strassenregister_auffrischen.py` | Register an die aktuelle Karte angleichen (`--probe` nur zählen) |
 | `Strassenregister.md` | diese Übersicht |
 
 ## Abfragen
