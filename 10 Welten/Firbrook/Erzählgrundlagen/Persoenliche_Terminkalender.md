@@ -80,7 +80,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes** · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
 
-**Samstag, 18 Uhr, außer vom 24. bis 26.12. — Spiel der zweiten Mannschaft, zu Hause oder auswärts** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK · *formelbasiert*
+**Samstag, 18 Uhr, in der Spielzeit — Spiel der zweiten Mannschaft, zu Hause oder auswärts** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK · *formelbasiert*
 
 **Sonntag 10:30 Uhr — Kindergottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · mit Maïka Robin · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
