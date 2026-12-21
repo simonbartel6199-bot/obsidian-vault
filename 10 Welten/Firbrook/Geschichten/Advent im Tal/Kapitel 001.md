@@ -1024,3 +1024,40 @@ Simon hält still. Draußen im Garten zum Aubry-Ring geht eine Pflegerin mit ein
 Isabel nimmt die Serviette, die sie sich für den Rest des Kompotts aufgehoben hat, und faltet sie zu einer Kugel. „Und ich sitze in der ersten Reihe“, sagt sie, und der Wurf zum Papierkorb sitzt wieder.
 
 *13:21 Uhr.*
+
+---
+
+*Burgweg, Unterstadt · 17:02 Uhr*
+*Öffentlich: Laternenzug zum Sonnenfeuer, die Unterstadt steigt mit Laternen den Burgweg hinauf · Simon: Sicherheitswache der Feuerwehr am Burgweg · Esme: 19:30 Uhr Training der zweiten Mannschaft*
+
+Die Dämmerung ist schon vorbei, als sich unten am Fuß des Burghügels die ersten Laternen sammeln. Der Burgweg ist für Autos gesperrt, das Kalksteinpflaster liegt unter einer Schicht Splitt, und in jeder Kehre steht auf ihrem Steinpfosten eine Laterne, sodass der Weg wie eine Kette zur Burg hinaufleuchtet. Bei minus vier Grad stehen die Leute dicht beieinander und atmen sich Wolken zu.
+
+In der ersten Kehre, auf dem verbreiterten Stück am Rand, steht das LF 10, das Magirus mit dem Allrad, den Lichtmast eingefahren, das Blaulicht aus. Simon lehnt in Jacke und Warnweste neben der Mannschaftskabine und sieht zu, wie unten die Pipe Band ihre Dudelsäcke aufbläst; das erste Quietschen geht zwei Mal schief, dann steht der Ton. Ilan sitzt am Steuer, Linus kommt vom Explorer herauf, das Handfunkgerät am Gurt.
+
+> *Leitstelle von Florian Firbrook 1/44-1 — Sicherheitswache Burgweg erste Kehre besetzt, Zug setzt sich gleich in Bewegung, kommen.*
+
+> *Florian Firbrook 1/44-1, Leitstelle — verstanden.*
+
+„Da steht ein Kind mit einem Scheit, der halb so lang ist wie es selbst“, sagt Linus. „Das ist die Kita. Die kommen bis zur zweiten Kehre.“
+
+„Dann sind wir die zweite Kehre“, sagt Simon.
+
+„Simon!“
+
+Er hört sie, bevor er sie sieht. Esme kommt zwischen den Laternen herauf, in der Mütze mit dem Bommel, unter dem Mantel Leggings und Stiefel, in der einen Hand eine Thermoskanne und in der anderen zwei Becher aus Pappe, und redet schon, als sie noch fünf Meter entfernt ist. „Du hast gesagt, du hast Dienst, und ich hab gesagt, dann komm ich eben zu dir, und siehst du, hier bin ich, und das ist Punsch, ohne Alkohol, weil ich ja nicht verrückt bin, mit Orange und Zimt und dem Gewürz von Käthe, und Käthe sitzt seit halb vier am Litumaraplatz, achtzig Jahre Sonnenfeuer, und sie hat gesagt, wenn ich dich sehe, soll ich dir ausrichten, du sollst eine Mütze tragen.“
+
+„Ich hab eine Mütze.“
+
+„Sie ist in deiner Tasche.“ Esme sieht an ihm herunter. „Sie guckt raus.“
+
+Simon zieht sie heraus und setzt sie auf. Esme gießt ein, der Dampf steigt auf, und sie reicht ihm den Becher, dann Linus einen zweiten, der ihn mit beiden Händen nimmt. „Und der Glühweinstand?“, fragt sie. „Du bist doch unter der Woche immer ab fünf dran.“
+
+„Den machen heute die anderen. Sicherheitswache geht vor.“
+
+„Dann hab ich also die Mülltonne verpasst und das hier nicht“, sagt Esme zufrieden.
+
+Unten setzen die Dudelsäcke ein. Der Ton kommt den Hang herauf, tief und gleichmäßig, und die Laternen setzen sich in Bewegung wie ein langsamer Fluss aus Licht. Esme hakt sich einen Moment bei ihm ein, trinkt, sieht hinauf zur Kuppe, wo die Fenster der Wohntürme glühen. „Ich geh mit“, sagt sie. „Bis oben. Um halb acht muss ich beim Training sein, aber das Feuer sehe ich mir an, das lass ich mir von Training nicht verbieten.“
+
+Sie drückt seinen Arm, nimmt die Kanne und fädelt sich in den Zug ein, die Mütze mit dem Bommel zwischen den Laternen. Simon sieht ihr nach, bis sie in der nächsten Kehre verschwindet. Dann beginnen die Glocken zu läuten, und oben auf der Kuppe schlägt die erste Flamme gegen den dunklen Himmel.
+
+*17:29 Uhr.*
