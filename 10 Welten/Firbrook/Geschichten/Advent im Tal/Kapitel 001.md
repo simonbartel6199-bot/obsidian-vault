@@ -197,3 +197,40 @@ Simon stellt die leere Kübelspritze neben die Bank, schließt den Deckel und le
 Er nickt, nimmt die Kübelspritze wieder auf und trägt sie zum TLF zurück. Der Schnee fängt das Wasser, das aus dem Rinnsal an der Tonne gelaufen ist, und lässt es in einem kleinen dunklen Fleck verschwinden.
 
 *0:57 Uhr.*
+
+---
+
+*Hauptwache · 1:01 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: 8 Uhr Sprechstunde*
+
+Um 1:01 Uhr fährt das TLF vom Aubry-Ring auf den Vorplatz der Hauptwache, das HLF dicht dahinter. Das Falttor steht offen, die Halle leuchtet in warmem Licht, und die beiden Fahrzeuge rollen auf ihre Plätze, bis die Räder auf den Fliesen kurz quietschen. Linus stellt den Motor ab, und es wird für einen Moment ganz still.
+
+„Status Zwei“, sagt Freya vom HLF herüber, und am Display über den Plätzen springen zwei Anzeigen von Rot auf Grün.
+
+Simon klettert aus der Kabine, zieht den Helm ab und fährt sich einmal durch die Haare. Der Geruch der Halle schlägt ihm entgegen, Diesel, kalter Rauch und etwas Süßes, das nur von Ikers Jackentasche kommen kann.
+
+„Lebkuchen?“, fragt er.
+
+„Zimtsterne“, sagt Iker. „Meine Mutter.“
+
+„Ist noch einer da?“
+
+Iker zieht eine kleine Tüte aus der Tasche und hält sie hin. Simon nimmt einen, und er schmeckt nach Butter und Zimt, genau so, wie er schmecken muss.
+
+Die Besatzungen gehen im Gänsemarsch die Treppe hinauf, nur Linus bleibt noch einen Moment am TLF und klopft mit dem Knöchel gegen die Seitenwand, als würde er einem Pferd danken. Oben hängt Simon die Einsatzkleidung zurück an ihren Platz. Die Überhose ist unten nass vom Schnee auf dem Platz, die Jacke riecht nach Rauch. Er legt beides in den Sack für die Wäscherei und bindet ihn zu.
+
+„Duschst du?“, fragt Mateo, der mit dem Handtuch über der Schulter vorbeikommt.
+
+„Zu Hause. Ich hab das Bett schon gesehen.“
+
+„Das erinnert mich an …“
+
+„Das Ende von Neumarkt“, sagt Freya aus der Tür, „bitte, jetzt, einmal.“
+
+Mateo bleibt stehen. Er sieht in die Runde, hebt die Schultern und lässt sie fallen. „Es war eine Mülltonne“, sagt er. „Sie hat gebrannt, wir haben sie gelöscht. Das Ende ist nicht besser als der Anfang.“
+
+Einen Augenblick ist es still, dann lacht Giulia, und Ilan stimmt ein, und Freya wischt sich mit dem Handrücken über die Augen. „Das ist die beste Geschichte, die du je erzählt hast“, sagt sie.
+
+Simon zieht die Bikerjacke vom Haken und schlüpft in die eigenen Stiefel. Vor der Hoftür bleibt er stehen, hält den Transponder an den Leser und blickt noch einmal zurück in den Flur, wo das Licht warm auf den Fliesen liegt. Draußen schlägt ihm die Kälte ins Gesicht, trocken und klar, der Schnee knirscht unter den Sohlen. Der Volvo steht, wo er ihn gelassen hat, die Scheiben überzogen mit einem neuen, dünnen Reif.
+
+*1:12 Uhr.*
