@@ -476,3 +476,40 @@ Auf dem Ständer neben dem Sofa hängt noch die Wäsche vom Wochenende. Sie fass
 Dann hängt sie es zurück, strafft den Ärmel, und im Abstellraum rattert die Maschine in den ersten Schleudergang.
 
 *9:55 Uhr.*
+
+---
+
+*Boutique Maëlle, Untertorstraße 18 · 10:20 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Esme: 19:30 Uhr Training der zweiten Mannschaft · Maëlle: 9:30 Uhr Boutique, geöffnet von 10 bis 20 Uhr*
+
+Die Glocke über der Tür klingelt, und die Kälte kommt zuerst herein, dann Esme, in der schwarzen Bikerjacke, den Leggings in Taupe und den Overknees, mit einem Schal, der nach zwei Wegen durch die Neustadt schon schief sitzt. Sie hat den Laden noch nicht ganz betreten, da redet sie bereits.
+
+„Das Fenster! Habt ihr das Fenster gesehen, ich meine, habt ihr es gesehen, wie ihr es seht, wenn ihr davorsteht, oder nur wie es von innen aussieht? Weil von draußen ist es nämlich Weihnachten, und zwar die Sorte, bei der man stehen bleibt, und ich bin ehrlich stehen geblieben, mit einer Tüte Brötchen, die jetzt kalt ist.“
+
+„Guten Morgen, Esme“, sagt Maëlle hinter dem Tresen, ohne aufzusehen, die Kasse noch offen, eine Rolle Etiketten in der Hand. Es ist ihr gutes Lächeln, das sie hat, wenn ein Gespräch genau so beginnt, wie sie es erwartet hat.
+
+Léa kommt aus dem Hinterzimmer, einen Arm voller Bügel, und bleibt stehen, als hätte jemand sie bei einer Prüfung aufgerufen. „Die Strickjacke“, sagt sie. „Es ist wegen der Strickjacke, oder?“
+
+Esme geht quer durch den Laden zum Schaufenster, bleibt vor der Puppe auf dem zweiten Platz stehen und betrachtet die cremefarbene Jacke mit den Perlmuttknöpfen, von oben nach unten, mit der Miene einer Gutachterin. Sie berührt den Ärmel nur mit zwei Fingern.
+
+„Das ist nicht Creme“, sagt sie. „Das ist Sonntagmorgen. Das ist die Stunde, in der man noch im Bett liegt, und jemand bringt einem Kaffee, und der Kaffee ist nicht zu heiß. Und die Knöpfe, also die Knöpfe, Léa. Wer hat die Knöpfe ausgesucht?“
+
+„Ich“, sagt Léa und kann es nicht verbergen.
+
+„Ich auch“, sagt Maëlle. „Ich habe sie bestellt.“
+
+„Ihr streitet euch um die Knöpfe“, stellt Esme fest. „Sehr gut. Das ist das Beste, was ein Laden haben kann.“
+
+Léa lacht. Sie hat die Bügel inzwischen an die Stange gehängt, nach Farben, und Maëlle sieht hin und sagt nichts, aber ihr Blick geht zweimal zwischen der Stange und dem Tresen hin und her, und man sieht, dass sie die Reihenfolge später ändern wird.
+
+„Ich will sie nicht kaufen“, sagt Esme. „Ich will sie nur anschauen. Und bei Gelegenheit, wenn sie in meiner Größe noch da ist, kaufen. Aber nicht heute. Heute habe ich Wäsche, Kleiderstangen und ein Mittagessen, das ich mir selbst verbiete, weil heute Abend Training ist.“
+
+„Dann bist du die erste Kundin, die nichts kauft“, sagt Maëlle.
+
+„Ich bin die erste Kundin, die alles sieht. Das ist mehr.“
+
+Von der Tür her klingelt die Glocke zum zweiten Mal, und eine ältere Frau mit Einkaufstasche tritt ein. Léa lässt die Bügel stehen und geht ihr entgegen, Esme zieht den Schal gerade, und Maëlle stellt die Etikettenrolle ab.
+
+„Boxenstopp“, sagt sie leise zu Léa, als die beiden aneinander vorbeigehen. „Kundschaft in Kabine drei, Strickjacke in Größe M. Unter drei Minuten.“
+
+*10:31 Uhr.*
