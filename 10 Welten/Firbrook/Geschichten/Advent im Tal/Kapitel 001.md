@@ -1100,3 +1100,36 @@ Am Gedenkstein der Sieben ziehen sie ganz langsam vorbei. Zwei, drei Laternen st
 Ilan rangiert den Wagen rückwärts in die Lücke, den Heckstoß auf dem festgetretenen Schnee gut dosiert, und stellt den Motor ab. Es wird still im Fahrerhaus. Durch die Windschutzscheibe sieht Simon über die Dächer der Wehrgänge hinweg das Feuer, das sich unter dem schwarzen Himmel aufrichtet, und einen Funkenschwarm, der in die Dunkelheit steigt, ohne dass irgendetwas ihn aufhält.
 
 *17:58 Uhr.*
+
+---
+
+*Vorburg, Burg · 18:10 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Simon: Sicherheitswache am Sonnenfeuer · Esme: 19:30 Uhr Training der zweiten Mannschaft*
+
+Der Vorburghof ist voll. Unter den Kastanien stehen die Leute in Gruppen, Laternen auf den Pflastersteinen, Becher in den Händen, und aus der Schenke wehen Zimt und Nelken über den Hof. Sandrine Collet steht in der offenen Tür, ein Tuch um die Schultern, und gibt Würzwein aus, so schnell Mathis die Kannen nachträgt. Über allem steht das Brummen der Dudelsäcke, die jetzt eine Pause machen und lachend die Säcke absetzen.
+
+Simon geht seine Runde. Das Feuer brennt auf der Kuppe oberhalb der Vorburg, eingefasst von einem Ring aus Steinen, die Scheite aufgeschichtet wie ein kleines Haus, und die Hitze ist noch zwanzig Meter entfernt auf dem Gesicht zu spüren. Links davon geht der Hang in den Wald über, schwarz und still unter der Schneedecke. Er bleibt am Rand der Absperrung stehen, tritt mit dem Stiefel in den Schnee und sieht, wie tief der Fuß einsinkt. Bis über den Knöchel, fast bis zum Schaft.
+
+„Vierundneunzig in der Stadt, hier oben bestimmt mehr“, sagt er zu Ilan, der neben ihn tritt. „Die Funken sterben im Flug, und wenn einer fällt, landet er im Schnee. Der Hangwald macht uns heute keine Sorgen.“
+
+„Dann sind wir arbeitslos.“
+
+„Dann sind wir Zuschauer mit Weste.“
+
+Auf der anderen Seite des Feuers, zwischen den Rittern der Wache mit ihren Fackeln, steht ein Mann in dunklem Mantel, der einem Kind die Hand auf die Schulter legt und mit der anderen auf die Flammen zeigt. Man erkennt ihn an der Haltung, an der Art, wie die Umstehenden ihm Platz lassen, ohne dass er es verlangt hat: der Burgherr. Er sagt etwas, das Kind lacht, und die Umstehenden lachen mit.
+
+„Simon!“
+
+Esme drängt sich zwischen zwei Männern mit Bierkrügen durch, die Wangen rot, die Mütze schief, in der Hand einen neuen Becher, diesmal aus dem Ausschank der Schenke. „Ich hab Käthes Auftrag erfüllt“, ruft sie schon von weitem. „Ich hab dir gesagt, sie schaut seit achtzig Jahren zu, und ich hab sie vorhin angerufen, und sie sagt, das Feuer sei dieses Jahr größer als im letzten, aber das sagt sie jedes Jahr, und sie hat jedes Jahr recht.“
+
+„Du hast sie angerufen?“
+
+„Ich hab ihr ein Foto geschickt. Sie hat sich beschwert, dass die Flamme nicht scharf genug ist.“ Esme stellt sich neben ihn, hält den Becher in beiden Händen und sieht in die Glut. „Ist das jedes Jahr so?“, fragt sie, schon leiser. „Dass man das Gefühl hat, es würde etwas anfangen?“
+
+Simon zögert einen Moment. „Ich glaube, schon“, sagt er.
+
+Ilan ist diskret ein paar Schritte weggegangen und tut so, als würde er das Blaulicht des Fahrzeugs prüfen. Der Dudelsack setzt wieder ein, ein langsamer, tiefer Ton, und ein paar Stimmen aus der Menge fangen an zu summen. Esme lehnt sich mit der Schulter an seinen Arm, nur kurz.
+
+„Um sieben muss ich los“, sagt sie. „Aber bis dahin bleib ich hier stehen.“
+
+*18:26 Uhr.*
