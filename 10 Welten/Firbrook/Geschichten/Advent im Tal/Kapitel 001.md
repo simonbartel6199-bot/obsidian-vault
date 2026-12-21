@@ -983,3 +983,44 @@ Simon tippt mit dem Daumen. Er sucht kurz, zwischen den Gesichtern und den Herze
 Gérald brummt und dreht den Becher einmal im Kreis. Isabel schiebt Simon den Teller mit dem Nachtisch hin, ohne ihn zu fragen.
 
 *13:09 Uhr.*
+
+---
+
+*Haus am Eannaplatz, Feldrainweg 27a · 13:10 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Der Nachtisch ist ein Apfelkompott mit Zimt, und Gérald löffelt ihn mit dem Ernst eines Mannes, der eine Dichtung prüft. Dann legt er den Löffel ab und sieht Simon unter den buschigen Brauen an. „Hundertsiebzig“, sagt er. „Das stand da. Hundertsiebzig was?“
+
+„Schläge pro Minute, Opa. Tristan hat ein Riff, und er fragt, ob ich es bei hundertsiebzig mitspielen kann. Oder ob ihm das zu schnell ist, sagt er, und dann gehen wir auf hundertsechzig.“
+
+„Und? Ist es zu schnell?“
+
+Simon rührt in seinem Kompott und tut, als müsste er überlegen. „Für mich ist hundertsiebzig niemals zu schnell“, sagt er. „Das ist ungefähr das Tempo, bei dem ich anfange, mich zu langweilen.“
+
+„Hundertsiebzig“, wiederholt Gérald. „Das ist ein Puls.“
+
+„Das ist ein Puls“, sagt Isabel, und in ihrer Stimme liegt etwas, das Simon aus der Halle kennt. Sie lehnt sich zurück, die langen Finger flach auf dem Tischtuch. „Das Finale 1989, die letzten fünfzehn Minuten, da stand ich bei hundertsiebzig und habe es erst nach dem Abpfiff gemerkt. Die Trainerin hat mir danach den Puls gemessen, und ich habe gefragt, warum sie mich festhält.“
+
+„Das hast du mir nie erzählt“, sagt Gérald.
+
+„Du hast Heizungen geprüft, Meister.“
+
+„Nummer 87.“ Er sagt es leiser, fast zärtlich, und greift über den Tisch nach Simons Handgelenk. Seine Hände sind groß und rissig, der Nagel am rechten Daumen gespalten wie eh und je. Er legt zwei Finger an die Innenseite, wie er es bei einem Rohr tun würde, dessen Temperatur er schätzen will, und sieht an die Decke.
+
+Simon hält still. Draußen im Garten zum Aubry-Ring geht eine Pflegerin mit einem Bewohner im Rollstuhl über den freigeräumten Weg, und die beiden haben es nicht eilig.
+
+„Siebzig“, sagt Gérald nach einer Weile. „Vielleicht zweiundsiebzig.“
+
+„Ich sitz ja auch beim Essen.“
+
+„Was warm sein soll, muss man anfassen“, sagt Gérald und lässt das Handgelenk los. „Aber hundertsiebzig, das will ich hören. Spiel es mir mal vor.“
+
+„Im Schuppen, Opa. Am Mittwoch. Ich bring dich hin.“
+
+„Mit Ohrenschützern.“
+
+„Mit Ohrenschützern“, sagt Simon.
+
+Isabel nimmt die Serviette, die sie sich für den Rest des Kompotts aufgehoben hat, und faltet sie zu einer Kugel. „Und ich sitze in der ersten Reihe“, sagt sie, und der Wurf zum Papierkorb sitzt wieder.
+
+*13:21 Uhr.*
