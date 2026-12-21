@@ -5,6 +5,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 **Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
 
 - neu: Cilian MacPherson: Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait C
+- neu: Cilian MacPherson: Letzter Samstag im Monat, 20 Uhr, außer vom 24. bis 26.12. — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · *formel
 - neu: Esme Bartel: Dienstag bis Freitag, 8 bis 18 Uhr, außer vom 24. bis 26.12. — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Cea
 - neu: Esme Bartel: Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firb
 - neu: Esme Bartel: Montag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook
@@ -20,6 +21,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 - neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
 - neu: Tristan Gallant: Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit im Homeoffice · Arbei
 - entfallen: Cilian MacPherson: Donnerstag ab 19:30 Uhr — Bandprobe, Bass · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier ·
+- entfallen: Cilian MacPherson: Letzter Samstag im Monat, 20 Uhr — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · *formelbasiert* · mit Ciannait Co
 - entfallen: Esme Bartel: Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterb
 - entfallen: Esme Bartel: Donnerstag ab 19:30 Uhr — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* 
 - entfallen: Esme Bartel: Montag ab 19:30 Uhr — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* ·
@@ -120,7 +122,7 @@ Jahreslauf:
 Laufend:
 - Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · mit Alison und Rhiannon MacPherson · Terminkalender, Kap. 1
 - Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass · wechselnd · die Band *(ohne Namen)* · mit Ciannait Cormier · Vollprofil Cilian, Kap. XIV
-- Letzter Samstag im Monat, 20 Uhr — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · mit Ciannait Cormier
+- Letzter Samstag im Monat, 20 Uhr, außer vom 24. bis 26.12. — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · mit Ciannait Cormier
 
 Jahreslauf:
 - Im Sommer — Auftritte auf verschiedenen Festen im Tal · wechselnd · die Band
