@@ -762,3 +762,50 @@ Gérald und Isabel Bartel sitzen am Ende der Reihe unter einer karierten Decke, 
 Er drückt Isabels Hand, nur kurz, und geht zurück zum HLF, wo Pilar bereits die Schläuche aufrollt.
 
 *11:25 Uhr.*
+
+---
+
+*Hauptwache, Aubry-Ring · 11:34 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Die Tore der Halle stehen offen, und der Dampf der warmen Motoren zieht in den Hof. Pilar rangiert das HLF rückwärts auf seinen Platz, Giulia das TLF, und aus dem Funkraum meldet jemand die Fahrzeuge einsatzbereit.
+
+> *Leitstelle von Florian Firbrook 1/46-1 — Einsatz beendet, wieder auf Wache, einsatzbereit über Funk und Telefon, kommen.*
+
+> *Florian Firbrook 1/46-1, Leitstelle — verstanden, Einsatzbereitschaft um elf Uhr vierunddreißig vermerkt.*
+
+Ilan rollt schon den Schlauchwagen heran. Die nassen C-Schläuche kommen in die Waschanlage, trockene wandern ins Fahrzeug, die Atemschutzgeräte auf den Tisch zum Prüfen. Svea Johansson-Berg steckt Flaschen an das Füllgerät, ohne aufzusehen. „Zwei Geräte fehlen noch zum Tausch“, sagt sie. „Wer von euch hat den Rest?“
+
+„Beim Trupp“, sagt Linus. „Wir sind auch gleich fertig.“ Er steht neben dem Explorer, den Helm unter dem Arm, und sieht zur Tafel am Schwarzen Brett, auf der mit Kreide steht: *21.12. Sonnenfeuer, Sicherheitswache Burgweg.* „Simon, hast du zwanzig Minuten?“
+
+Simon zögert nur kurz, zieht das Handy aus der Jackentasche und ruft die Praxis an. Kayleigh nimmt nach dem zweiten Ton ab. „Lass dir Zeit“, sagt sie. „Catalina hat die Zwölf-Uhr-Termine, Dr. Côté sitzt bei der Orgelbauerin. Komm, wenn du fertig bist.“
+
+„Danke dir.“ Er steckt das Handy weg. „Zwanzig Minuten.“
+
+Zwei Fahrzeuge sind es, die heute Abend gebraucht werden. Die Wache Nordwest stellt wie jedes Jahr ihr Fahrzeug in die Vorburg, aber bei 94 Zentimetern Schnee in der Stadt und einem gesperrten Burgweg soll die Hauptwache nachrücken können, falls oben jemand hinaufmuss. Das LF 10 mit Allrad, 1/44-1, und das TLF.
+
+Simon klettert in das LF 10, setzt sich auf den Fahrersitz und startet die Pumpe im Leerlauf. Der Motor kommt gleichmäßig. Er prüft das Display, Tank, Druck, Betriebsstunden. „Sechzehnhundert Liter, voll“, sagt er. „Lichtmast?“
+
+„Läuft“, ruft Linus vom Heck und fährt den pneumatischen Mast zur Hallendecke hinauf. Sechs LED-Scheinwerfer flammen auf, tauchen die Halle in ein weißes, fast sommerliches Licht. „Der Burgweg wird nicht so hell sein wie das hier.“
+
+„Die Schneeketten?“
+
+„Im Fach vier, vorn rechts.“
+
+„Wir legen sie erst vor dem Burgweg auf.“ Simon steigt aus, öffnet das Fach, hebt die schweren, eisigen Stahlketten ein Stück an, prüft die Glieder auf einen Bruch. „Passt.“
+
+Beim TLF steht Ilan auf dem Trittbrett, den Arm im Geräteraum. „Eins, zwei, drei“, murmelt er und zählt Leitungsroller, Verkehrsleitkegel, Blitzleuchten. „Stromerzeuger ist da. Hitzeschutzanzüge zwei.“
+
+„Und die Kübelspritze?“, fragt Linus ernst.
+
+Ilan sieht zu Simon. Simon sieht zur Hallendecke.
+
+„Fach drei, links“, sagt Ilan. „Wurde schon benutzt. Heute Nacht.“
+
+„Dann ist sie warm eingelaufen“, sagt Linus, und aus der Halle kommt ein Lachen, das viel zu laut für zwei Männer ist. Simon schüttelt den Kopf, lächelt trotzdem und füllt den Tank des TLF an der Hydrantenleitung auf, bis das Display auf viertausendsechshundert Liter springt.
+
+Als sie fertig sind, hängt Linus die Schlüssel ans Brett zurück. „Du bist heute Abend nicht dabei?“
+
+„Nicht in der Sicherheitswache“, sagt Simon. „Meine Schwester bringt mich um, wenn ich den Laternenzug verpasse.“
+
+*11:57 Uhr.*
