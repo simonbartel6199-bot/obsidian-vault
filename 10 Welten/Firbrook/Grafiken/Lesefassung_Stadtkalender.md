@@ -322,8 +322,8 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 ## Glenhaven
 
 ### Laufend
-- Montags und donnerstags nachmittags — Rollende Praxis · Glenhaven
-- Dienstags, 9–12 Uhr — Sprechstunde der Stadt · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03)
+- Montags und donnerstags nachmittags, außer vom 24. bis 26.12. — Rollende Praxis · Glenhaven
+- Dienstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03)
 - Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst · Blockkirche, Blandovikastraße 9 (GF DK-02)
 
 ### Im Jahr
@@ -337,8 +337,8 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 ## Neelville
 
 ### Laufend
-- Dienstags und freitags nachmittags — Rollende Praxis · Neelville
-- Donnerstags, 9–12 Uhr — Sprechstunde der Stadt · Rathaus der Ortsgemeinde am Anger (GF DV-03)
+- Dienstags und freitags nachmittags, außer vom 24. bis 26.12. — Rollende Praxis · Neelville
+- Donnerstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt · Rathaus der Ortsgemeinde am Anger (GF DV-03)
 - 1. Mittwoch im Monat — Tausch der Bücherkisten · Rathaus der Ortsgemeinde am Anger
 - Sonntags, 10 Uhr — Gottesdienst · Kirche am Anger, Matugenaplatz 12 (GF DV-02)
 - Bei jedem Fest auf dem Anger — Auftritt der Blaskapelle · Anger
@@ -360,8 +360,8 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 ## Candlewick
 
 ### Laufend
-- Mittwochs vormittags — Beratung der Sparkasse Firglen · General Store, Main Street
-- Mittwochs nachmittags — Rollende Praxis · Candlewick
+- Mittwochs vormittags, außer vom 24. bis 26.12. — Beratung der Sparkasse Firglen · General Store, Main Street
+- Mittwochs nachmittags, außer vom 24. bis 26.12. — Rollende Praxis · Candlewick
 - 1. Mittwoch im Monat, 9–12 Uhr — Sprechstunde der Stadt · Rathaus im Obergeschoss des General Store
 - 1. Mittwoch im Monat — Tausch der Bücherkisten · General Store
 - Sonntags, 11 Uhr — Gottesdienst, danach Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben · Holzkirche, Cathal Street 5 (GF BS-03)
