@@ -934,3 +934,52 @@ Er liest es einmal durch, streicht sich mit Daumen und Zeigefinger den Kinnbart 
 Der Käse kommt zuletzt über die Kartoffeln, hart und nussig, ein Rest vom letzten Laib der Sommerweiden, und schmilzt unter dem Deckel. Nuka bekommt ein kleines Stück, wartet, bis er nickt, und nimmt es dann, als wäre es ein Zugeständnis. Tristan isst am Tisch, an dem er als Kind Brot geknetet hat, bis es gut war, nicht bis es fertig war, den Blick auf den Ofen, und merkt erst beim letzten Bissen, wie hungrig er gewesen ist.
 
 *13:04 Uhr.*
+
+---
+
+*Haus am Eannaplatz, Feldrainweg 27a · 12:48 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Im Speisesaal riecht es nach Suppe und nach dem Holz der Vertäfelung, und die Sitzordnung ist noch immer die, die Isabel in den ersten drei Wochen umgestellt hat: keiner allein, jeder in Rufweite. Simon sitzt zwischen den Großeltern an dem Tisch am Fenster, vor sich die Schale von Stefano Lang, die er aus der Praxis mitgebracht hat, und löffelt sie leer, während Gérald zum dritten Mal fragt, ob am Mönchsufer die Heizkörper warm werden.
+
+„Sie sind warm, Opa.“
+
+„Alle?“
+
+„Alle. Auch im Bad.“
+
+„Hm“, sagt Gérald und legt die flache Hand auf den Heizkörper unter dem Fenster, als müsste er es nachprüfen. Der Firmenbecher von 1976 steht neben seinem Teller, schwarzer Kaffee, nichts anderes. „Der hier wird nicht richtig warm. Unten links.“
+
+„Ich sag es Pascale.“
+
+„Ich hab’s ihr gesagt. Im November.“
+
+Isabel faltet ihre Serviette zu einer Kugel, wirft sie mit links quer durch den Saal in den Papierkorb am Eingang und trifft. „Tempo, Meister“, sagt sie. „Er hat um zwei die Rollende Praxis.“
+
+„Nummer 87“, sagt Gérald, und es klingt wie eine Auszeichnung.
+
+In Simons Jackentasche brummt es, nicht zum ersten Mal, aber zum ersten Mal, seit er sich hingesetzt hat, hat er die Hand frei. Er zieht das Handy heraus und scrollt. Esme hat vier Nachrichten geschickt, mit Blumen und mit einem rosa Fingernagel, die er mit einem halben Lächeln überfliegt und sich für den Weg zur Praxis aufhebt. Darunter steht, seit sechs Minuten, Tristan.
+
+Simon liest. *Hallo Simon*, mit Komma. Drei Absätze, jeder mit Punkt, einer mit der Zahl 170 und der Frage, die Simon nicht gestellt hat. Dann: *Ich wünsche dir und der Wehr heute Abend einen ruhigen Dienst am Feuer.* Er liest es noch einmal, langsamer, und die Mundwinkel gehen von allein nach oben.
+
+„Was ist?“, fragt Gérald.
+
+„Tristan. Er hat mir ein Riff geschrieben.“ Simon dreht das Handy ein Stück. „So, als würde Papa mir schreiben, dass er das Auto zur Inspektion gebracht hat. Mit Anrede und Schlusswunsch.“
+
+Isabel beugt sich vor, ohne Brille, und sieht nur eine helle Fläche. „Ein Junge, der Absätze macht“, sagt sie. „Das gefällt mir.“
+
+„Damien schreibt immer noch am liebsten auf Papier“, sagt Gérald, was so nicht stimmt, aber sinngemäß.
+
+Simon tippt mit dem Daumen. Er sucht kurz, zwischen den Gesichtern und den Herzen, dann findet er ihn: den alten Herrn mit dem weißen Haar. Er schickt ihn ab, ohne ein Wort dazu.
+
+„Und das?“, fragt Gérald, der es von der Seite gesehen hat.
+
+„Ein Opa.“
+
+„Ich?“
+
+„Nein. Tristan.“ Simon steckt das Handy weg. „Aber du bist in guter Gesellschaft.“
+
+Gérald brummt und dreht den Becher einmal im Kreis. Isabel schiebt Simon den Teller mit dem Nachtisch hin, ohne ihn zu fragen.
+
+*13:09 Uhr.*
