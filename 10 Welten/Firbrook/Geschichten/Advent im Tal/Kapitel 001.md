@@ -22,6 +22,8 @@ besetzung:
   - FB-P-01556 Cilian MacPherson
   - FB-P-01544 Tristan Gallant
   - FB-P-01540 Justine Charbonneau
+  - FB-P-01560 Catalina Madden
+  - FB-P-01561 Josephine Laurent
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -398,3 +400,42 @@ Sie legt den Stift hin und trinkt endlich einen Schluck. Der Milchkaffee ist lau
 Draußen zieht ein Schatten am Fenster vorbei. Eine Wandergruppe, in Daunenjacken, auf dem Weg zu Bryonys Lodge. Justine winkt ihnen durch die Spitze zu, ohne dass sie es sehen können.
 
 *9:48 Uhr.*
+
+---
+
+*Praxis Dr. Côté, Aubry-Ring · 10:00 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: Sprechstunde bis 12 Uhr, 14 Uhr Rollende Praxis*
+
+Im Wartezimmer des Versorgungszentrums sitzen um 10:00 Uhr sechs Leute unter einem Papierstern, den Josephine am Freitag ans Fenster gehängt hat, und alle sechs wirken, als hätten sie es nicht eilig. Hinter der Tür zum Labor hat Simon nach fünf Stunden Schlaf die dritte Tasse Kaffee des Tages vor sich stehen und spricht inzwischen zusammenhängende Sätze.
+
+„Als Nächstes Blutabnahme, Frau aus der Unterstadt“, sagt Catalina vom Gang aus, im Vorbeilaufen, das Telefon am Ohr, auf der immer gleichen Strecke zwischen Empfang und Labor. „Nüchtern, Zehn-Uhr-Termin, Nadelangst.“ Dann, ins Telefon: „Nein, Herr Aksoy, der Befund ist noch nicht da.“
+
+Josephine steht neben der Liege, den Tupfer schon in der Hand, und sieht aus wie jemand, der die Reihenfolge der Handgriffe in Gedanken noch einmal abgeht. Sie ist neunzehn und seit September in der Ausbildung, und Simon hat ihr in der ersten Woche gesagt, dass man in diesem Beruf vor allem lernt, den Mund zu halten, wenn jemand sich konzentriert, und danach zu reden, damit er es nicht mehr tut.
+
+Die Patientin kommt herein, Mitte siebzig, ehemals Orgelbauerin, wie Simon weiß, mit einer Tasche voller Schals und einem Blick, der den Raum prüft wie eine Pfeife. Sie setzt sich, sieht die Kanüle und schließt die Augen.
+
+„Sagen Sie mir nicht, wann“, sagt sie.
+
+„Ich sag Ihnen gar nichts“, sagt Simon. „Ich erzähle Ihnen, was ich letzte Nacht gemacht habe. Dann kommt es von hinten.“
+
+Er krempelt die Ärmel bis zum Ellbogen hoch, wie vor jeder Arbeit am Patienten, und der kleine Leuchtturm auf dem Unterarm kommt zum Vorschein. Er tastet die Vene, die Haut ist kühl, die Hand der Frau liegt locker in seiner, und er fängt an zu erzählen, ruhig, mit den kurzen Sätzen, die er für solche Momente hat: dass nachts der Melder gepiept habe, wegen einer Mülltonne am Eannaplatz, und dass der Wirt dort im Hausschuh Tee angeboten habe.
+
+„Im Hausschuh?“
+
+„Der Wirt.“
+
+Die Nadel sitzt, bevor sie es merkt. Josephine hat bereits das erste Röhrchen bereit, beschriftet, und die Patientin öffnet ein Auge und sieht ihren Arm an.
+
+„Schon vorbei?“
+
+„Fast. Röhrchen Nummer zwei.“
+
+Das zweite Röhrchen füllt sich dunkel. Simon hält den Blick auf dem Schlauch, nicht auf der Frau, und spürt die Müdigkeit hinter den Augen, aber es ist die gute Art, die einen im Lauf des Vormittags freundlicher macht. Auf dem Gang läuft Catalina vorbei, zählt hörbar Röhrchen, und von draußen kommt das Kichern aus dem Wartezimmer, als jemand Kayleigh die Zahl eines Handballergebnisses vorliest.
+
+„Pflaster oder Wattebausch?“, fragt Josephine.
+
+„Pflaster“, sagt die Orgelbauerin. „Mit Sternen, wenn Sie haben.“
+
+Josephine hat. Simon nimmt die Hand von der Liege und stellt fest, dass sein Kaffee kalt geworden ist.
+
+*10:12 Uhr.*
