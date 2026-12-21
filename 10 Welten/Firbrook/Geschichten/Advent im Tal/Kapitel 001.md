@@ -598,7 +598,7 @@ Umkleide. Die Jacke vom Haken, die Hose, die Stiefel, in der Reihenfolge, die se
 
 „Meistens Mitte.“ Linus klappt die Tür auf. „Du nimmst das HLF vor. Ich bin gleich hinter euch.“
 
-Am HLF sitzt Pilar schon hinter dem Lenkrad, mit der Hand am Funkgerät, Bao und noch jemand vom Trupp klettern hinten hinein. Am TLF checkt Aoife die Atemschutzgeräte, Giulia sitzt am Steuer. Ilan, der Gerätewart, sitzt oben in der Drehleiter und hebt zwei Finger, bevor er die Tür zuzieht. Den ELW fährt Giulias Nachbar vom Tor, ein Schatten hinter beschlagenem Glas. Simon zieht sich ins HLF, rutscht auf den Beifahrersitz, zieht den Gurt über die Schulter.
+Am HLF sitzt Pilar schon hinter dem Lenkrad, mit der Hand am Funkgerät, Bao und noch jemand vom Trupp klettern hinten hinein. Am TLF checkt Aoife die Atemschutzgeräte, Giulia sitzt am Steuer. Ilan, der Gerätewart, sitzt oben in der Drehleiter und hebt zwei Finger, bevor er die Tür zuzieht. Simon zieht sich ins HLF, rutscht auf den Beifahrersitz, zieht den Gurt über die Schulter.
 
 > *Leitstelle von Florian Firbrook 1/46-1 — Einsatz übernommen, wir rücken aus.*
 
