@@ -20,6 +20,7 @@ besetzung:
   - FB-P-01546 Léa Fortin
   - FB-P-01551 Rhiannon MacPherson
   - FB-P-01556 Cilian MacPherson
+  - FB-P-01544 Tristan Gallant
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -342,3 +343,30 @@ Er stellt den Thaler ab, kommt zu Fuß über den Platz, hockt sich neben die Tr�
 Rhiannon nickt und lässt sich neben ihn auf den Rand des Troges sinken. Bran legt ihr den Kopf aufs Knie. Von den Rindern kommt das gleichmäßige Mahlen, und aus dem Stall hört man irgendwo ein Radio.
 
 *9:47 Uhr.*
+
+---
+
+*Blandovikastraße 3, Glenhaven · 9:30 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Tristan: 9 Uhr Arbeit im Homeoffice, Besprechungen per Video von 9 bis 12 Uhr*
+
+Unter dem Dach des alten Holzhauses ist es warm, weil die Wärme des Holzofens durch die offene Treppe heraufzieht. Um 9:30 Uhr sitzt Tristan nicht am Schreibtisch, sondern auf der Kante des Bürostuhls, die Ibanez auf dem Knie, den Kopfhörerstecker im Verstärker, die Lautstärke auf Zimmerniveau. Die erste Besprechung beginnt erst um zehn, und bis dahin gehört das Zimmer der Gitarre.
+
+Durch die Gaube fällt graues Licht auf die Straße hinaus, auf der der Schnee in sauberen Wällen liegt. Nuka hat sich unter dem Schreibtisch ausgestreckt, grau und weiß, und hebt nur die Ohren, wenn die Saite etwas Hohes macht.
+
+Tristan spielt das Riff, an dem er seit gestern Abend arbeitet, erst langsam. Es ist eines dieser Riffs, bei denen der Takt immer ein bisschen anders aufgeht, als man erwartet: sieben Achtel, dann ein Schlag, der zu früh kommt. Er zählt leise mit, die Lippen bewegen sich kaum. Beim dritten Durchlauf rutscht die Hand am Hals ab, und es klingt, als hätte jemand eine Treppe verfehlt.
+
+„Nein“, sagt er zu Nuka. „Das war nicht beabsichtigt.“
+
+Nuka seufzt durch die Nase.
+
+Er stellt das Metronom um zehn Schläge schneller und beginnt von vorn. Der Palm-Mute sitzt jetzt, die Griffhand findet den Sprung über drei Bünde, ohne hinzusehen. Dann folgt die Stelle, vor der er sich seit gestern fürchtet, ein Lauf, der in Sechzehnteln abwärts geht und auf einer leeren Saite endet. Beim ersten Mal stolpert er, beim zweiten Mal bleibt er hängen, beim dritten Mal sitzt es, und er grinst die Wand an.
+
+„Simon wird fragen, wie schnell“, sagt er. „Und ich werde sagen: ernsthaft schnell.“
+
+Er spielt das Riff noch zweimal durch, dann die Variante mit dem Quintenwechsel am Ende, die klingt wie eine Tür, die man zuschlägt. Nuka hebt den Kopf, sieht ihn an und heult einmal kurz und tief.
+
+„Ja, ich weiß“, sagt Tristan. „Zu tief gestimmt.“
+
+Er legt die Gitarre auf die Halterung an der Wand, zieht den Stecker und klappt den Laptop auf. Auf dem Bildschirm blinkt die Einladung zur Besprechung um zehn. Er nimmt den Becher, den er vorhin unten aus der Kanne der Großmutter gefüllt hat, trinkt einen Schluck, noch warm, und setzt das Headset auf.
+
+*9:49 Uhr.*
