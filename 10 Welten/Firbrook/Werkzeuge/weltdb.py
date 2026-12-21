@@ -2,7 +2,9 @@
 """Weltdatenbank Firbrook (Arbeitswerkzeug für Claude, kein Kanon).
 
 Die Bände bleiben Prosa und Kanon. Diese Datenbank wird aus dem Vault erzeugt, nie von Hand gepflegt,
-und liegt außerhalb des Vaults (Standard: ~/.cache/firbrook/welt.db). Feste Kennungen stehen in
+und liegt als `Werkzeuge/welt.db` im Vault, aber nicht in git (rund 13 MB; jede Fassung würde das Repo
+um so viel wachsen lassen). Sie bleibt bestehen und wird nur neu gebaut, wenn eine Quelle neuer ist (rund 3 s).
+Feste Kennungen stehen in
 `welt_ids.json` (wird nur ergänzt, nie neu nummeriert; Personen behalten ihre FB-P-Nummern aus
 personen_ids.json, Bauwerke ihre ST-Kennung).
 
@@ -32,7 +34,7 @@ B = os.path.join(WELT, "Bände")
 ERZ = os.path.join(WELT, "Erzählgrundlagen")
 STW = os.path.join(WELT, "Stichworte")
 IDS = os.path.join(HIER, "welt_ids.json")
-DB = os.environ.get("FIRBROOK_WELTDB", os.path.join(os.path.expanduser("~"), ".cache", "firbrook", "welt.db"))
+DB = os.environ.get("FIRBROOK_WELTDB", os.path.join(HIER, "welt.db"))   # im Vault, aber nicht in git (.gitignore)
 
 PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-S", "organisation": "FB-O",
            "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",

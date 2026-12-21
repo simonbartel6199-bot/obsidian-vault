@@ -11,3 +11,7 @@
 
 # Python-Zwischendateien der Prüfskripte
 __pycache__/
+
+# Weltdatenbank: wird aus dem Vault erzeugt (Werkzeuge/weltdb.py), nicht versionieren
+10 Welten/*/Werkzeuge/welt.db
+10 Welten/*/Werkzeuge/welt.db.neu
