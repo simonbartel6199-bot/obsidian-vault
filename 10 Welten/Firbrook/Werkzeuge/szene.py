@@ -178,7 +178,7 @@ def ereigniszeile(t, figs):
             kand.append((beg if beg is not None else 24 * 60, dict(x, _gegen=gegen)))
         for m, x in sorted(kand, key=lambda e: e[0]):
             vor = "" if k == 0 else WT[tag.weekday()] + " "
-            was = re.split(r":\s", x["was"])[0].strip()   # nur am Doppelpunkt mit Leerzeichen kürzen, nicht in Uhrzeiten
+            was = re.split(r":\s|;", x["was"])[0].strip()   # nur am Doppelpunkt mit Leerzeichen kürzen, nicht in Uhrzeiten
             if was.startswith("Der lebendige Adventskalender") and tag.month == 12 and tag.day in fenster:
                 was = f"Adventsfenster: {fenster[tag.day]}"
             zeit = ("gegen " if x.get("_gegen") else "") + uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""
