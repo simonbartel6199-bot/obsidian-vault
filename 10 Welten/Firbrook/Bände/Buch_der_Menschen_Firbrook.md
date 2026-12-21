@@ -44,7 +44,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt.
 
-**Mirren Duncan (29), Wirtin von Zum Kuppelblick** — Dachdeckerin; hat die Terrasse auf Hauptplatz 6 mit ihrem Vater gebaut und kehrt im Advent morgens selbst den Schnee.
+**Mirren Duncan (29), Wirtin von Zum Kuppelblick** — Dachdeckerin; hat den Altan auf Hauptplatz 6 mit ihrem Vater neu abgedichtet und kehrt im Advent morgens selbst den Schnee.
 
 *Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Café im Ratskeller, Schmuck- und Modeläden in den Bürgerhäusern.*
 

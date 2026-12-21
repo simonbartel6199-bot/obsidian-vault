@@ -108,6 +108,8 @@
 - **Eckhäuser an den Einmündungen der Hauptstraßen:** Giebel zum Platz, zur Straße ein Zwerchhaus im selben Stil, an der Ecke ein Eckerker über zwei Geschosse.
 - **Die Häuser neben dem Rathaus:** je ein Geschoss niedriger als das Rathaus, damit dessen Traufe und Giebel den Platz beherrschen.
 
+**Hauptplatz 6.** Ein Haus der Weserrenaissance. Im zweiten Obergeschoss liegt die Bar Zum Kuppelblick; ihre Fenstertür führt auf den Altan der Utlucht, auf dem hinter der Steinbalustrade drei Tische stehen.
+
 
 ### ST-03 · Salz- und Untertorstraße · **E**
 

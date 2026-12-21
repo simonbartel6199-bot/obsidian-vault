@@ -309,7 +309,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 
 - **Hotel am Markt** in Ealasaids Haus (ST-02); unten Restaurant und Café mit Tischen unter den Utluchten, im Advent bis spät voll.
 - **Buchhandlung Davies**, in einem Bürgerhaus am Westbogen hinter Bogenöffnungen in Steingewänden, seit 1871; Inhaberin **Bronwyn Davies**, 54, führt sie in vierter Generation. Bücher über das Tal und die Pässe neben allem anderen; samstags bis 18 Uhr, sonntags zu.
-- **Zum Kuppelblick**, die Dachbar auf dem Haus Hauptplatz 6, mit Terrasse und Blick auf die Kuppel der Kathedrale; Cocktails, im Advent beheizt, mit Decken und Blick auf den Markt. **Mirren Duncan**, 29, Dachdeckerin, hat die Terrasse mit ihrem Vater gebaut und kehrt im Advent morgens selbst den Schnee. Ab 17 Uhr.
+- **Zum Kuppelblick**, die Bar im zweiten Obergeschoss des Hauses Hauptplatz 6, mit einem Altan auf der Utlucht und Blick auf die Kuppel der Kathedrale; Cocktails, im Advent beheizt, mit Decken und Blick auf den Markt. **Mirren Duncan**, 29, Dachdeckerin, hat den Altan mit ihrem Vater neu abgedichtet und kehrt im Advent morgens selbst den Schnee. Ab 17 Uhr.
 - **Weinstube im Ratskeller**: Tagsüber ist unter den Gewölben des Rathauses das Café, abends Wein an langen Tischen. Ab 18 Uhr, montags zu.
 - **Wochenmarkt** mittwochs und samstags: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, mittags vorbei.
 
@@ -478,7 +478,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Gasthaus an der Salzbrücke** | Handwerker, Säumerfamilien, Alteingesessene | mittags zum Essen, abends am Tresen |
 | **Kneipe Zum Säumer** am Litumaraplatz | die Stammgäste aus den Gassen | ab sechs Uhr abends |
 | **Säumerstube** an der Salzstraße | wer still trinken will, Whiskykenner aus dem ganzen Tal | ab sechs Uhr abends |
-| **Zum Kuppelblick** auf dem Dach am Hauptplatz | Paare, Gäste, wer etwas zu feiern hat | ab fünf, im Advent mit Decken über dem Markt |
+| **Zum Kuppelblick** über dem Hauptplatz | Paare, Gäste, wer etwas zu feiern hat | ab fünf, im Advent mit Decken über dem Markt |
 | **Weinstube im Ratskeller** | Ratsleute nach der Sitzung, Leute aus den Gassen | abends unter den Gewölben |
 | **Café am Steg** | Mütter mit Kinderwagen am Vormittag, Gäste am Nachmittag | sonntags voll |
 | **Bäckerei Hinrichs** | wer früh unterwegs ist; die Schlange ist ein Treffpunkt für sich | nach der Frühschicht |

@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 29 Jahre · Wirtin von Zum Kuppelblick · Am Hauptplatz · Neustadt
 
 ## Stichworte
-- Dachdeckerin; hat die Terrasse auf Hauptplatz 6 mit ihrem Vater gebaut und kehrt im Advent morgens selbst den Schnee
+- Dachdeckerin; hat den Altan auf Hauptplatz 6 mit ihrem Vater neu abgedichtet und kehrt im Advent morgens selbst den Schnee
 
 ## Verbunden mit
 - [[Neustadt]] · [[Hauptplatz]]
