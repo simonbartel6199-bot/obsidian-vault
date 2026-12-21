@@ -26,15 +26,15 @@
 
 ### Laufende Termine
 
-**Montag bis Donnerstag, 8 bis 12 Uhr — Sprechstunde** · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszentrum am Aubry-Ring · Praxis Dr. Côté · *formelbasiert* · [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum|Themenband Gesundheitsversorgung, Kap. 3]]
+**Montag bis Donnerstag, 8 bis 12 Uhr, außer vom 24. bis 26.12. — Sprechstunde** · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszentrum am Aubry-Ring · Praxis Dr. Côté · *formelbasiert* · [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum|Themenband Gesundheitsversorgung, Kap. 3]]
 
-**Montag bis Donnerstag, 14 bis 17 Uhr — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mittwochs Candlewick** · auf dem Dorfplatz · Praxis Dr. Côté · *fest* · [[Terminkalender#3 · Glenhaven|Terminkalender, Kap. 3]], [[Terminkalender#4 · Neelville|Kap. 4]], [[Terminkalender#5 · Candlewick|Kap. 5]]; [[Themenband_Gesundheitsversorgung#7 · Die Dörfer und die Rollende Praxis|Themenband Gesundheitsversorgung, Kap. 7]]
+**Montag bis Donnerstag, 14 bis 17 Uhr, außer vom 24. bis 26.12. — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mittwochs Candlewick** · auf dem Dorfplatz · Praxis Dr. Côté · *fest* · [[Terminkalender#3 · Glenhaven|Terminkalender, Kap. 3]], [[Terminkalender#4 · Neelville|Kap. 4]], [[Terminkalender#5 · Candlewick|Kap. 5]]; [[Themenband_Gesundheitsversorgung#7 · Die Dörfer und die Rollende Praxis|Themenband Gesundheitsversorgung, Kap. 7]]
 
 **Dienstag ab 19:30 Uhr — Übungsabend** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 
 **2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen** · wechselnd · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 
-**Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag|Vollprofil Tristan, Kap. XIV]]
+**Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag|Vollprofil Tristan, Kap. XIV]]
 
 **Freitag, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich** · Rettungswache am Krankenhaus · Malteser Rettungsdienst · *formelbasiert* · [[Organisationsband_Rettungsdienst#4 · Standorte|Organisationsband Rettungsdienst, Kap. 4]]
 
@@ -70,17 +70,17 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Montag ab 19:30 Uhr — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
+**Montag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
 
-**Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt** · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton · [[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]
+**Dienstag bis Freitag, 8 bis 18 Uhr, außer vom 24. bis 26.12. — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt** · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton · [[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]
 
-**Donnerstag ab 19:30 Uhr — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
+**Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* · [[Vereinsbuch_Handball#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch Handball, Kap. 4]]
 
-**Samstag, 8 bis 14 Uhr — Laden** · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
+**Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12. — Laden** · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
 
 **Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes** · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
 
-**Samstag, 18 Uhr — Spiel der zweiten Mannschaft, zu Hause oder auswärts** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK · *formelbasiert*
+**Samstag, 18 Uhr, außer vom 24. bis 26.12. — Spiel der zweiten Mannschaft, zu Hause oder auswärts** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK · *formelbasiert*
 
 **Sonntag 10:30 Uhr — Kindergottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · mit Maïka Robin · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
@@ -96,7 +96,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Dienstag bis Sonntag, 5 bis 18 Uhr — Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr** · Café Justine, Litumaraplatz 4, Neustadt · Café Justine · *formelbasiert* · mit Mira Babineau und der zweiten Aushilfe
+**Dienstag bis Sonntag, 5 bis 18 Uhr, außer am 25. und 26.12. — Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr, an Heiligabend nur von 8 bis 12 Uhr** · Café Justine, Litumaraplatz 4, Neustadt · Café Justine · *formelbasiert* · mit Mira Babineau und der zweiten Aushilfe
 
 **Montag — Ruhetag des Cafés** · Café Justine · *formelbasiert*
 
@@ -129,11 +129,11 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Montag bis Freitag, 9:30 bis 18:30 Uhr — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa** · Boutique Maëlle, Untertorstraße 18, Neustadt · Boutique Maëlle · *formelbasiert* · mit Léa Fortin · [[Vollprofil_Maelle_Thibodeau#IV · Beruf|Vollprofil Maëlle, Kap. IV]]
+**Montag bis Freitag, 9:30 bis 18:30 Uhr, außer vom 24. bis 26.12. — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa** · Boutique Maëlle, Untertorstraße 18, Neustadt · Boutique Maëlle · *formelbasiert* · mit Léa Fortin · [[Vollprofil_Maelle_Thibodeau#IV · Beruf|Vollprofil Maëlle, Kap. IV]]
 
 **Donnerstag, 18 Uhr — Lauftreff** · Sportplatz der MacCorquodale-Schulen (ST-27) · Laufclub Wiek · *formelbasiert* · mit Jan G. Sund · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]; [[Buch_der_kleinen_Vereine#Laufclub Wiek|Buch der kleinen Vereine, Laufclub Wiek]]
 
-**Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens — Boutique, geöffnet von 10 bis 16 Uhr** · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
+**Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens, außer vom 24. bis 26.12. — Boutique, geöffnet von 10 bis 16 Uhr** · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
 
 ### Jahreslauf
 
@@ -155,9 +155,9 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr — Arbeit im Homeoffice** · Arbeitszimmer unter dem Dach, Blandovikastraße 3, Glenhaven · Softwarehaus außerhalb des Tals · *formelbasiert* · [[Vollprofil_Tristan_Gallant#IV · Beruf|Vollprofil Tristan, Kap. IV]]
+**Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit im Homeoffice** · Arbeitszimmer unter dem Dach, Blandovikastraße 3, Glenhaven · Softwarehaus außerhalb des Tals · *formelbasiert* · [[Vollprofil_Tristan_Gallant#IV · Beruf|Vollprofil Tristan, Kap. IV]]
 
-**Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel · [[Persoenliche_Terminkalender#1 · Simon Bartel|Kapitel 1]]
+**Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel · [[Persoenliche_Terminkalender#1 · Simon Bartel|Kapitel 1]]
 
 **Sonntag, 10 Uhr — Messe, in der Bank der Großmutter** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender#3 · Glenhaven|Terminkalender, Kap. 3]]
 
@@ -187,7 +187,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison und Rhiannon MacPherson · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
-**Donnerstag ab 19:30 Uhr — Bandprobe, Bass** · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier · [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag|Vollprofil Cilian, Kap. XIV]]
+**Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass** · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier · [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag|Vollprofil Cilian, Kap. XIV]]
 
 **Letzter Samstag im Monat, 20 Uhr — Auftritt der Band in einer Kneipe in der Stadt** · wechselnd · die Band · *formelbasiert* · mit Ciannait Cormier
 

@@ -622,9 +622,9 @@ Was Glenhaven im Jahr feiert, feiert es meist am Ring oder in der Stadt; die Ter
 
 ### Laufend
 
-**Montags und donnerstags nachmittags — Rollende Praxis** · Glenhaven · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
+**Montags und donnerstags nachmittags, außer vom 24. bis 26.12. — Rollende Praxis** · Glenhaven · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
 
-**Dienstags, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · *fest* · für alle
+**Dienstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde, Esunertosplatz (GF DK-03) · Stadt · *fest* · für alle
 
 **Sonntags, 10 Uhr — Messe; Pfarrer Lessard läutet die alte Glocke von vor 1491 selbst** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *fest* · für alle
 
@@ -650,9 +650,9 @@ Der Dampfzug, der Weihnachtszug und der Nikolauszug nach Neelville stehen in Kap
 
 ### Laufend
 
-**Dienstags und freitags nachmittags — Rollende Praxis** · Neelville · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
+**Dienstags und freitags nachmittags, außer vom 24. bis 26.12. — Rollende Praxis** · Neelville · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
 
-**Donnerstags, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde am Anger (GF DV-03) · Stadt · *fest* · für alle
+**Donnerstags, 9–12 Uhr, außer vom 24. bis 26.12. — Sprechstunde der Stadt** · Rathaus der Ortsgemeinde am Anger (GF DV-03) · Stadt · *fest* · für alle
 
 **1. Mittwoch im Monat — Tausch der Bücherkisten** · Rathaus der Ortsgemeinde am Anger · Stadtbibliothek · *formelbasiert* · für alle
 
@@ -694,9 +694,9 @@ Das einzige Dorf im Tal, das im Advent mehr Gäste hat als im Sommer.
 
 ### Laufend
 
-**Mittwochs vormittags — Beratung der Sparkasse Firglen** · General Store, Main Street · Sparkasse Firglen · *fest* · für alle
+**Mittwochs vormittags, außer vom 24. bis 26.12. — Beratung der Sparkasse Firglen** · General Store, Main Street · Sparkasse Firglen · *fest* · für alle
 
-**Mittwochs nachmittags — Rollende Praxis** · Candlewick · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
+**Mittwochs nachmittags, außer vom 24. bis 26.12. — Rollende Praxis** · Candlewick · Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker · *fest* · für alle
 
 **1. Mittwoch im Monat, 9–12 Uhr — Sprechstunde der Stadt** · Rathaus im Obergeschoss des General Store · Stadt · *formelbasiert* · für alle
 
