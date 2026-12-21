@@ -27,6 +27,9 @@ besetzung:
   - FB-P-00777 Pilar Ortega
   - FB-P-00232 Aoife Murphy
   - FB-P-00248 Bao Tran
+  - FB-P-00529 Ivy Cormier
+  - FB-P-01532 Gérald Bartel
+  - FB-P-01533 Isabel Bartel
   - FB-P-00541 Jarek Kowalczyk
   - FB-P-00738 Nikolai Orlow
   - FB-P-00954 Zuri Diallo
@@ -716,3 +719,46 @@ Linus dreht sich zu Pascale, die vor dem Hauptzugang im Mantel wartet und die Na
 > *Leitstelle von Florian Firbrook 1/10-2 — Brand im Pflegeheim aus, Personen vollzählig, keine Verletzten. Ostflügel Obergeschoss wird entraucht. Bitte B-Dienst zur Einsatzstelle, kommen.*
 
 *11:02 Uhr.*
+
+---
+
+*Haus am Eannaplatz, Feldrainweg 27a · 11:02 Uhr*
+*Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Simon: 14 Uhr Rollende Praxis*
+
+Der Überdrucklüfter steht auf der Treppe zum Obergeschoss Ost und brummt wie ein großes, zufriedenes Tier. Oben am Fenster von 214 schiebt Henrik aus dem Korb der Drehleiter die Scheibe auf, und der graue Rest des Rauchs zieht über die Dachkante ab. Bao und Iker kommen die Treppe herunter, die Masken im Nacken, die Gesichter rot und nass.
+
+> *Florian Firbrook 1/10-2 von 1/46-1.3 — Angriffstrupp Rückzug beendet, Zimmer 214 kontrolliert, keine Glut, keine Brandausbreitung. Matratze im Freien, kommen.*
+
+> *1/46-1.3 von 1/10-2 — verstanden. Atemschutz ablegen, Geräte tauschen. Sicherheitstrupp einrücken lassen.*
+
+Zuri streicht auf ihrer Mappe zwei Zeilen durch und trägt die Uhrzeit ein. „Rückzug elf Uhr acht“, sagt sie. „Fünfzehn Minuten Einsatzzeit. Beide Flaschen noch gut.“
+
+„Gut gelaufen“, sagt Linus und sieht kurz hinauf zum Dach, wo noch ein Hauch von Rauch steht. Dann kommt ein Kombi mit Blaulicht um die Ecke, der Ranger, der B-Dienst. Ivy Cormier steigt aus, im Helm, die Weste mit dem Leuchtstreifen über der Jacke, und geht ohne Eile auf den Hauptzugang zu.
+
+„Gebäudebrand Pflegeheim, Entstehungsbrand, gelöscht“, sagt Linus, bevor sie fragt. „Ursache vermutlich eine Kerze, Bett Zimmer 214. Alle Personen draußen oder im Westflügel, keine Verletzten, Steigleitung eingespeist, aber nicht gebraucht. Ich lasse jetzt entrauchen und gebe die Einsatzstelle zurück.“
+
+„Gut“, sagt Ivy. „Ich schau mir das Zimmer mit an, dann die Übergabe an die Heimleitung. Rettungsdienst?“
+
+„Steht bereit, wird nicht gebraucht.“
+
+> *Leitstelle von Florian Firbrook 1/10-2 — Lage unter Kontrolle. Rettungsdienst kann abbestellt werden. Einsatzstelle wird entraucht und an die Betreiberin übergeben, kommen.*
+
+> *Florian Firbrook 1/10-2, Leitstelle — verstanden, Rettungsdienst abbestellt.*
+
+Simon hat die Jacke geöffnet, den Helm unterm Arm. Er geht über den Hof zurück zum Westflügel, wo die Bewohner im Windschatten der Hauswand sitzen, einer neben dem anderen, mit Decken über den Knien. Pascale Robichaud geht durch die Reihen, legt eine Hand auf eine Schulter, sagt etwas zu einem Pfleger, schenkt aus einer Thermoskanne ein. Im Rollstuhl, die Brille schief, sitzt ein alter Herr mit Baskenmütze, der sich das Kinn reibt und nach allen Seiten entschuldigt.
+
+„Es war nur ein Lichtlein“, sagt er zu Pascale. „Ich hab’s nur für meine Frau angezündet, das Foto … es sollte ein bisschen schön sein. Und dann hab ich es vergessen.“
+
+„Es ist niemandem etwas passiert“, sagt Pascale. „Wir finden eine bessere Lösung, versprochen. Eine mit Batterie.“
+
+Gérald und Isabel Bartel sitzen am Ende der Reihe unter einer karierten Decke, Isabel mit ihrer Handtasche auf dem Schoß. „Da ist er“, sagt sie, bevor Simon heran ist. „Mein Junge hat das Feuer gelöscht.“
+
+„Ich hab gar nichts gelöscht, Oma. Das waren Bao und Iker.“
+
+„Ihr seid alle meine Jungs“, sagt Gérald, knapp wie immer, und es klingt nach einem Lob. „Hast du schon gegessen?“
+
+„Ich komm um halb eins zum Mittagstisch und schau nach euch“, sagt Simon. „Versprochen. Jetzt hab ich noch Sprechstunde.“
+
+Er drückt Isabels Hand, nur kurz, und geht zurück zum HLF, wo Pilar bereits die Schläuche aufrollt.
+
+*11:25 Uhr.*
