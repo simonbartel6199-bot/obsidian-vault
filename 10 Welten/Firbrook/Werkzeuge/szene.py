@@ -390,6 +390,33 @@ def ort_teil(ort):
     return out
 
 
+WACHEN = {"Hauptwache": r"Hauptwache|Feuerwache(?! Nordwest)|Wache Kirchacker", "Wache Nordwest": r"Nordwest"}
+TYPEN = r"ELW 1|ELW|HLF 20|HLF|DLK 23/12|DLK|Drehleiter|TLF 20/40|TLF|LF 20 KatS|LF 20|LF 16|LF 10|RW-K|RW|Rüstwagen|KdoW|WLF-Kran|WLF|Wechsellader|GW-Boot|GW-L|MTW"
+
+
+def wache_von(ort):
+    """Name der Feuerwache, in der der Ort liegt, sonst None."""
+    for name, rx in WACHEN.items():
+        if re.search(rx, ort or ""): return name
+    return None
+
+
+def stellplaetze(ort):
+    """Stellplatzbelegung der Wache aus dem Organisationsband (maßgeblich), als Textzeilen und als Liste (Platz, Fahrzeug)."""
+    w = wache_von(ort)
+    if not w: return [], []
+    ab = abschnitt(lies(os.path.join(B, "Organisationsband_Feuerwehr.md")), re.escape(w) + r"\s*$")
+    if "**Stellplatzbelegung.**" not in ab: return [], []
+    teil = ab.split("**Stellplatzbelegung.**", 1)[1].split("**Gebäudebuch", 1)[0].strip()
+    plaetze = []
+    for z in teil.split("\n"):
+        c = [x.strip() for x in z.strip().strip("|").split("|")]
+        for k in range(0, len(c) - 1, 3):
+            if c[k].isdigit() and c[k + 1]: plaetze.append((int(c[k]), c[k + 1]))
+    return ["**Stellplätze " + w + "** ([[Organisationsband_Feuerwehr#" + w + "]]): " + teil.split("\n", 1)[0],
+            *[z for z in teil.split("\n")[1:] if z.strip()],
+            "*Kommen Fahrzeuge vor: Platz und Nachbarn aus dieser Tabelle. „Daneben“ nur bei benachbarten Plätzen derselben Hallenhälfte.*"], sorted(plaetze)
+
 NACHBARN = {"Hauptplatz": ["Kathedrale", "Rathaus", "Grahams Brunnen"], "Zunftgasse": ["Hauptplatz"], "Litumaraplatz": ["Café Justine"]}
 
 
@@ -451,7 +478,8 @@ def paket(zeit, ort, figuren):
     ot = ort_teil(ort)
     um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
-    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
+    sp_z, _ = stellplaetze(ort)
+    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
     return "\n".join(teil)
 
 

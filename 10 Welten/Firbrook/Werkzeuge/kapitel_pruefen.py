@@ -11,7 +11,7 @@ Geprüft: Kapitelüberschrift (Wochentag zum Datum, Format) · je Strang Strang�
 Strangüberschrift *Ort · Uhrzeit*, Uhrzeit-Vermerk am Ende, ≥ 300 Wörter, Vermerk nicht vor dem Beginn) · Licht (Sonne
 oder Tageslicht vor der Dämmerung oder nach ihrem Ende) · Nachrichtenblöcke (Format; gegen das Nachrichtenprotokoll:
 gleiche Uhrzeit und Absender → gleicher Wortlaut) · Präteritum außerhalb wörtlicher Rede (Hinweis) · Nachrichten im
-Fließtext (Hinweis) · Namen mit Vor- und Nachname, die nicht im Personenregister stehen (Hinweis)."""
+Fließtext (Hinweis) · in einer Feuerwache: Sätze mit „daneben/neben“ und Fahrzeugtyp gegen die Stellplatzbelegung (Hinweis) · Namen mit Vor- und Nachname, die nicht im Personenregister stehen (Hinweis)."""
 import os, re, sys, json, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sport_gemeinsam as SG, sonne
@@ -86,6 +86,18 @@ def main(pfad):
                             if soll_p and soll_p[0] != teil.strip(): melde("H", nr(i1), f"Strang {n}: {name} laut Kalender „{soll_p[0]}“, im Text „{teil.strip()}“")
                 except Exception as e:
                     melde("H", nr(i1), f"Strang {n}: Ereigniszeile nicht gegen den Kalender geprüft ({e})")
+        if m2:
+            try:
+                import szene
+                _, plaetze = szene.stellplaetze(m2[1])
+                if plaetze:
+                    for i, z in inhalt[2:]:
+                        if re.search(r"\bdaneben\b|\bneben (?:dem|der|den)\b|\bnebenan\b", z) and re.search(r"\b(" + szene.TYPEN + r")\b", z):
+                            genannt = sorted(set(re.findall(r"\b(" + szene.TYPEN + r")\b", z)))
+                            wo = [f"{p} {f}" for p, f in plaetze if any(g.split()[0] in f for g in genannt)]
+                            melde("H", nr(i), f"Strang {n}: Lage von Fahrzeugen in der Wache („{', '.join(genannt)}“) – laut Organisationsband: {'; '.join(wo) or 'nicht gefunden'}")
+            except Exception as e:
+                melde("H", nr(i0), f"Strang {n}: Stellplätze nicht geprüft ({e})")
         if m2 and tag:
                 t2 = dt.date(int(m2[5]), MON.index(m2[4]) + 1, int(m2[3])) if m2[2] else tag
                 if m2[2] and WT[t2.weekday()] != m2[2]: melde("F", nr(i0), f"Strang {n}: Wochentag falsch für {t2:%d.%m.%Y}")
