@@ -1169,11 +1169,11 @@ Justine lacht, ein kurzes, leises Lachen, und der Zug in ihrer Tasse zerfällt z
 
 „Das heißt ja.“
 
-„Das heißt mal sehen.“ Justine trinkt. Der Kaffee ist heiß, kräftig, mit einem Hauch Karamell, und sie spürt, wie ihr der Rücken ein bisschen weicher wird. „Mein Vater sagt, dieses Jahr wäre der Hang wieder steif von Schnee. Er geht nicht mit, er hat seine Bienen, aber er mag, dass es brennt.“
+„Das heißt mal sehen.“ Justine trinkt. Der Kaffee ist heiß, kräftig, mit einem Hauch Karamell, und sie spürt, wie ihr der Rücken ein bisschen weicher wird. „Mein Vater sagt, dieses Jahr liegt am Hang so viel Schnee, dass nichts passieren kann. Er geht nicht mit, er hat seine Bienen, aber er mag, dass es brennt.“
 
 „Dein Vater mag alles, was nach Feuer riecht und ihm nicht in die Backstube kommt.“
 
-Am Fenster steht ein älterer Herr mit einem Rollkoffer und studiert die Tafel wie ein Wetterkarte. Svea nickt ihm zu, ruft: „Zwölf Uhr zwanzig nach Klosterbrunn, Gleis 1, den kriegen Sie nur noch, wenn Sie rennen!“ Der Herr rennt nicht, aber er lächelt, und das ist offenbar der Plan gewesen.
+Am Fenster steht ein älterer Herr mit einem Rollkoffer und studiert die Tafel wie eine Wetterkarte. Svea nickt ihm zu, ruft: „Vierzehn Uhr fünfzehn nach Klosterbrunn, Gleis 1, den kriegen Sie nur noch, wenn Sie rennen!“ Der Herr rennt nicht, aber er lächelt, und das ist offenbar der Plan gewesen.
 
 „Du bist ein Ungeheuer“, sagt Justine.
 
