@@ -163,22 +163,25 @@ def ereigniszeile(t, figs):
         tag = d + dt.timedelta(days=k)
         kand = []
         for x in tg:
-            z = zeit_von(x["regel"]); beg = z[0] if z else None
+            z = zeit_von(x["regel"]); beg = z[0] if z else None; gegen = False
+            if beg is None and re.search(r"\babends?\b", x["regel"].lower()):
+                # „abends“ ohne Uhrzeit: bei Einbruch der Dunkelheit, Ende der bürgerlichen Dämmerung auf die Viertelstunde
+                beg = int(round(sonne.tagesgang(tag)["_min"]["daemmerung_bis"] / 15) * 15); gegen = True
             if x["regel"].lower().startswith("rennwochenenden") and rennen:
                 serie = next((n for n in ("Cuprennen", "Tourenwagen", "Formelserie") if n.lower()[:6] in x["regel"].lower()), None)
                 nx = next((q for q in rennen if (not serie or q["serie"] == serie) and q["beginn"] > t), None)
                 if not nx or nx["beginn"].date() != tag: continue
                 beg = nx["beginn"].hour * 60 + nx["beginn"].minute; x = dict(x, was=f"{nx['name']} ({nx['serie']})")
             if k == 0:
-                if beg is not None and beg <= hm: continue
+                if beg is not None and beg < hm: continue   # was genau jetzt beginnt, zählt noch
                 if beg is None and not (x["quelle"] == "Stadt" and (hm < 12 * 60 or "abend" in x["regel"].lower())): continue
-            kand.append((beg if beg is not None else 24 * 60, x))
+            kand.append((beg if beg is not None else 24 * 60, dict(x, _gegen=gegen)))
         for m, x in sorted(kand, key=lambda e: e[0]):
             vor = "" if k == 0 else WT[tag.weekday()] + " "
-            was = x["was"].split(":")[0].strip()
+            was = re.split(r":\s", x["was"])[0].strip()   # nur am Doppelpunkt mit Leerzeichen kürzen, nicht in Uhrzeiten
             if was.startswith("Der lebendige Adventskalender") and tag.month == 12 and tag.day in fenster:
                 was = f"Adventsfenster: {fenster[tag.day]}"
-            zeit = uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""
+            zeit = ("gegen " if x.get("_gegen") else "") + uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""
             text = f"{vor}{zeit}{was}".strip()
             if x["quelle"] == "Stadt":
                 if oeff is None and x["abschnitt"] != "Laufende Termine" and (x["was"] not in taeglich or was.startswith("Adventsfenster")): oeff = text
