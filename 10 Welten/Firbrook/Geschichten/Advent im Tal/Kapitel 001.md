@@ -1195,7 +1195,7 @@ Im kleineren der beiden Wohnhäuser brennt nur die Stehlampe neben dem Sessel, u
 
 „Das ist das Erbe der Mutter.“
 
-Auf dem Sofa spinnt Nuala, ohne hinzusehen. Der Faden läuft ihr durch die Finger, gleichmäßig, hell, und ihr Fuß tritt im Takt das Pedal. Auf dem Tisch dampft Tee in vier Bechern, daneben steht ein Teller mit dem harten Käse vom Sommer, den sie nur in der Woche vor Weihnachten anschneidet.
+Auf dem Sofa spinnt Nuala, ohne hinzusehen. Der Faden läuft ihr durch die Finger, gleichmäßig, hell, und ihr Fuß tritt im Takt das Pedal. Auf dem Tisch dampft Tee in vier Bechern, daneben steht ein Teller mit dem Käse vom Sommer, an den Rändern schon etwas hart.
 
 Die Tür geht auf, ein Schwall Kälte kommt herein, und Cilian steht mit Schnee auf den Schultern im Rahmen. In der Hand hält er einen Kugelschreiber und schwenkt ihn wie einen Siegeszug. „Der Kessel war nur der Anfang“, sagt er. „Der hier hatte einen Haarriss im Federhalter. Ich hab ihn mit einem Stück Draht aus der Werkstatt geflickt. Mama muss nur noch versprechen, ihn nicht zu verlieren.“
 
