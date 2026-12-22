@@ -1,0 +1,13 @@
+## faktenabgleich
+H · Zeile 11: Öffnungszeiten: Boutique Maëlle, Untertorstraße 18 im Text offen, um 09:30 laut Band zu – geöffnet 10:00–20:00 Uhr (Öffnungszeiten. Montag bis Freitag 10 bis 18:30 Uhr, samstags 10 bis 16 Uhr; im Advent bis 20 Uhr, samstags bis 18 Uhr., Vollprofil_Maelle_Thibodeau)
+H · Zeile 11: Öffnungszeiten: Café Justine im Text offen, um 09:30 laut Band zu – an diesem Tag laut Band nicht geöffnet: Geöffnet ist dienstags bis sonntags von 8 bis 18 Uhr, montags ist Ruhetag. (Vollprofil_Justine_Charbonneau)
+
+2 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 33 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg“
+H · Zeile 9: Strang 1: Maëlle laut Kalender „Maëlle: 9:30 Uhr Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr“, im Text „Maëlle: 9:30 Uhr Boutique, geöffnet von 10 bis 20 Uhr“
+H · Zeile 11: Strang 1: Öffnungszeiten: Boutique Maëlle, Untertorstraße 18 im Text offen, um 09:30 laut Band zu – geöffnet 10:00–20:00 Uhr (Öffnungszeiten. Montag bis Freitag 10 bis 18:30 Uhr, samstags 10 bis 16 Uhr; im Advent bis 20 Uhr, samstags bis 18 Uhr., Vollprofil_Maelle_Thibodeau)
+H · Zeile 11: Strang 1: Öffnungszeiten: Café Justine im Text offen, um 09:30 laut Band zu – an diesem Tag laut Band nicht geöffnet: Geöffnet ist dienstags bis sonntags von 8 bis 18 Uhr, montags ist Ruhetag. (Vollprofil_Justine_Charbonneau)
+
+1 Fehler, 4 Hinweise.

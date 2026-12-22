@@ -1,0 +1,10 @@
+## faktenabgleich
+H · Zeile 16: Nachricht: Esme · 21:57 fehlt im Nachrichtenprotokoll
+
+1 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 2 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: Dienstag 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 16: Strang 1: Nachricht: Esme · 21:57 fehlt im Nachrichtenprotokoll
+
+1 Fehler, 2 Hinweise.

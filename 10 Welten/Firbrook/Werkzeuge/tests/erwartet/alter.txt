@@ -1,0 +1,10 @@
+## faktenabgleich
+H · Zeile 11: Alter Gérald Bartel: Text 78, Datenbank 79
+
+1 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 6 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: Mittwoch Tausch der Bücherkisten“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Alter Gérald Bartel: Text 78, Datenbank 79
+
+1 Fehler, 2 Hinweise.

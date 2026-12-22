@@ -60,6 +60,7 @@ TITEL = {
     'datenbank_verknuepfung': ('Hinweis', 'Datenbankprüfung: fehlende Verknüpfung'),
     'datenbank_vollstaendig': ('Hinweis', 'Datenbankprüfung: unvollständiger Eintrag'),
     'datenbank_geschichte': ('Hinweis', 'Datenbankprüfung: Ergänzung aus der Geschichte'),
+    'werkzeugtest': ('Hinweis', 'Werkzeugtests: Ergebnis weicht vom erwarteten ab'),
 }
 ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
 
@@ -351,6 +352,17 @@ def lauf(vault, werkzeuge):
                         add(welt, 'datenbank_fehler' if st == 'F' else art.get(teil[:1], 'datenbank_vollstaendig'), f'{teil} · {text}')
             except Exception as e:
                 stoerungen.append(f'{welt} weltdatenbank: {e}')
+        tst = os.path.join(wp, 'Werkzeuge', 'tests', 'tests.py')
+        if os.path.exists(tst):   # Werkzeugtests: Testfälle gegen erwartete Ergebnisse (Simon, 22.12.2026)
+            try:
+                r = subprocess.run([sys.executable, tst], cwd=os.path.dirname(os.path.dirname(tst)),
+                                   capture_output=True, text=True, timeout=900)
+                for z in r.stdout.split('\n'):
+                    if z.startswith(('ABWEICHUNG', 'ohne Erwartung')):
+                        add(welt, 'werkzeugtest', f'{z.split()[-1]}: {z[:16].strip()} (python3 tests/tests.py {z.split()[-1]} zeigt die Zeilen)')
+                if r.returncode not in (0, 1): stoerungen.append(f'{welt} werkzeugtests: {r.stderr.strip()[-300:]}')
+            except Exception as e:
+                stoerungen.append(f'{welt} werkzeugtests: {e}')
         d, err = lauf_json([W('kanon.py'), 'einstufen', vault, rel])
         if err: stoerungen.append(f'{welt} kanonstatus: {err}')
         for x in (d or []):

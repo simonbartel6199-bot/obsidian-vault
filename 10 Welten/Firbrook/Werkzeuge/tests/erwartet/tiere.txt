@@ -1,0 +1,18 @@
+## faktenabgleich
+H · Zeile 11: Tier: Nuka ist im Text Rüde, laut Bänden Hund, Alaskan Malamute, Hündin Nuka, 4 J
+H · Zeile 11: Tier: Tristans Hund heißt laut Bänden Nuka, im Text Bran
+H · Zeile 11: Tier: Simons Katze – Simon hat laut Bänden kein Tier
+H · Zeile 11: Tier: Brigid ist im Text Kater, laut Bänden Stute (Bauwerksbuch_Burg)
+H · Zeile 11: Tier: Fell von Nuka im Text rote, laut Bänden „grau-weiß in Wolfsfärbung, rund 34 kg; FCI-Gruppe 5, Herkunf“
+
+5 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 25 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Tier: Nuka ist im Text Rüde, laut Bänden Hund, Alaskan Malamute, Hündin Nuka, 4 J
+H · Zeile 11: Strang 1: Tier: Tristans Hund heißt laut Bänden Nuka, im Text Bran
+H · Zeile 11: Strang 1: Tier: Simons Katze – Simon hat laut Bänden kein Tier
+H · Zeile 11: Strang 1: Tier: Brigid ist im Text Kater, laut Bänden Stute (Bauwerksbuch_Burg)
+H · Zeile 11: Strang 1: Tier: Fell von Nuka im Text rote, laut Bänden „grau-weiß in Wolfsfärbung, rund 34 kg; FCI-Gruppe 5, Herkunf“
+
+1 Fehler, 6 Hinweise.

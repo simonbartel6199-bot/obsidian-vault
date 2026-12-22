@@ -1,0 +1,12 @@
+## faktenabgleich
+0 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 9 Wörter, mindestens 300
+F · Zeile 17: Strang 2: 11 Wörter, mindestens 300
+H · Zeile 0: Kalender · Maëlle Thibodeau laut Terminkalender 09:30–18:30 „Boutique, geöffnet von 10 bis 18“ (Boutique Maëlle), erzählt 11:00 Café Justine, Litumaraplatz 4 ((Entwurf), Strang 1); kein Grund im Strang oder in der Chronik des Tages – Hinweis, kein Fehler
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 9: Strang 1: Maëlle laut Kalender „Maëlle: Mittwoch 9:30 Uhr Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr“, im Text „Maëlle: Boutique bis 20 Uhr“
+H · Zeile 18: Strang 2: Öffentlich laut Kalender „Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 18: Strang 2: Esme laut Kalender „Esme: Mittwoch 8 Uhr Laden“, im Text „Esme: Laden bis 18 Uhr“
+
+2 Fehler, 5 Hinweise.

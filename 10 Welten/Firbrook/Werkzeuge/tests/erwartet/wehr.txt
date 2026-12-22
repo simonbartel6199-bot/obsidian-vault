@@ -1,0 +1,14 @@
+## faktenabgleich
+H · Zeile 11: Wehr: HLF 20 in der Halle genannt, laut Einsatzchronik um 10:50 im Einsatz (B BMA · Haus am Eannaplatz, Feldrainweg 27a)
+H · Zeile 20: Wehr: RW-K kommt an der Einsatzstelle an, laut Einsatzchronik nicht alarmiert (B BMA · Haus am Eannaplatz, Feldrainweg 27a)
+
+2 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 17 Wörter, mindestens 300
+F · Zeile 17: Strang 2: 17 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Wehr: HLF 20 in der Halle genannt, laut Einsatzchronik um 10:50 im Einsatz (B BMA · Haus am Eannaplatz, Feldrainweg 27a)
+H · Zeile 18: Strang 2: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 20: Strang 2: Wehr: RW-K kommt an der Einsatzstelle an, laut Einsatzchronik nicht alarmiert (B BMA · Haus am Eannaplatz, Feldrainweg 27a)
+
+2 Fehler, 4 Hinweise.

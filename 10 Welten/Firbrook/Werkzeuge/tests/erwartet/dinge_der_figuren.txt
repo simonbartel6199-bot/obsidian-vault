@@ -1,0 +1,15 @@
+## faktenabgleich
+H · Zeile 10: Ding: Simons Kamera ist laut Vollprofil Sony Alpha 7 IV mit Sigma 24-70 mm F2.8 DG DN II A, im Text Canon (Simon nimmt seine Canon vom Regal, dann seine Kamera von Sony.)
+H · Zeile 10: Ding: Simons Kamera ist laut Vollprofil Sony Alpha 7 IV mit Sigma 24-70 mm F2.8 DG DN II A, im Text Canon (Simons Kamera, eine Canon, liegt auf dem Tisch.)
+H · Zeile 10: Ding: Esme trägt laut Vollprofil keine Brille (Esme setzt ihre Brille auf.)
+H · Zeile 10: Ding: Tristans Gitarre ist laut Vollprofil Ibanez RG5320R Prestige, Cosmic Shadow, im Text Fender (Tristan greift nach seiner Fender-Gitarre.)
+H · Zeile 10: Ding: Maëlle trägt laut Vollprofil Brille, im Text Kontaktlinsen (Maëlle nimmt die Kontaktlinsen heraus.)
+H · Zeile 10: Ding: Simon trägt laut Vollprofil Brille, im Text Kontaktlinsen (Simon trägt heute Kontaktlinsen.)
+H · Zeile 10: Ding: Justines Kamera ist laut Vollprofil Leica Q3 43, im Text Canon (Justine fotografiert mit ihrer Kamera von Canon.)
+
+7 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 0 Wörter, mindestens 300
+F · Zeile 10: Strang 1: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt
+
+2 Fehler, 0 Hinweise.

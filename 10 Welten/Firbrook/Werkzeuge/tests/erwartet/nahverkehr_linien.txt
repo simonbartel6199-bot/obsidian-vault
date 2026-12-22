@@ -1,0 +1,17 @@
+## faktenabgleich
+H · Zeile 8: Nahverkehr: Linie 2 an der Haltestelle Kloster – dort halten laut Haltestellenregister Linie 3
+H · Zeile 8: Nahverkehr: Haltestelle „Blumenwiese“ steht nicht im Haltestellenregister
+
+2 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 5: Strang 1: 36 Wörter, mindestens 300
+F · Zeile 14: Strang 2: 13 Wörter, mindestens 300
+H · Zeile 6: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg“
+H · Zeile 8: Strang 1: Nahverkehr: Straßenbahn fährt im Text, um 00:31 am Montag aber laut Takt keine Fahrt
+H · Zeile 8: Strang 1: Nahverkehr: Linie 2 an der Haltestelle Kloster – dort halten laut Haltestellenregister Linie 3
+H · Zeile 8: Strang 1: Nahverkehr: Straßenbahn Linie 2 fährt im Text, um 00:31 am Montag aber laut Takt keine Fahrt
+H · Zeile 8: Strang 1: Nahverkehr: Haltestelle „Blumenwiese“ steht nicht im Haltestellenregister
+H · Zeile 8: Strang 1: Nahverkehr: Seilbahn fährt im Text, um 00:31 am Montag aber Betrieb nur 8:30 bis 16:30 Uhr
+H · Zeile 15: Strang 2: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg“
+
+2 Fehler, 7 Hinweise.

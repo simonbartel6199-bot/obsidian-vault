@@ -1,0 +1,13 @@
+## faktenabgleich
+H · Zeile 15: Bekannt: „kennt Léa Fortin seit Jahren“ zwischen Léa Fortin und Simon Bartel, ohne Verbindung in Netz, Verwandtschaft und Organisationen
+H · Zeile 15: Bekannt: Vorstellung zwischen Tristan Gallant und Simon Bartel, die sich laut Datenbank kennen (Netz: engste Freunde seit der Schule, Musik im Schuppen)
+
+2 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 12: Strang 1: 13 Wörter, mindestens 300
+H · Zeile 0: Kalender · Tristan Gallant laut Terminkalender 09:00–15:00 „Arbeit im Homeoffice“ (Arbeitszimmer unter dem Dach), erzählt 14:00 Hauptplatz ((Entwurf), Strang 1); kein Grund im Strang oder in der Chronik des Tages – Hinweis, kein Fehler
+H · Zeile 13: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 15: Strang 1: Bekannt: „kennt Léa Fortin seit Jahren“ zwischen Léa Fortin und Simon Bartel, ohne Verbindung in Netz, Verwandtschaft und Organisationen
+H · Zeile 15: Strang 1: Bekannt: Vorstellung zwischen Tristan Gallant und Simon Bartel, die sich laut Datenbank kennen (Netz: engste Freunde seit der Schule, Musik im Schuppen)
+
+1 Fehler, 4 Hinweise.

@@ -1,0 +1,13 @@
+## faktenabgleich
+H · Zeile 11: Fahrzeug: rot bei Yaris (Toyota Yaris Hybrid 130 GR Sport) – Ausführung laut Fuhrparkdokument: Juniper Blue Metallic, Dach Mysticschwarz
+H · Zeile 11: Fahrzeug: „Enyaq“ bei Simon Bartel – laut Fuhrparkdokument Privatfahrzeuge gehört es Justine Charbonneau; Simon Bartel hat Audi #87 (Audi RS 3 LMS TCR), Volvo (Volvo EX30 P8 AWD), Reisemobil (Dethleffs Globebus Performance 4x4 T 46)
+H · Zeile 11: Fahrzeug: Volvo (Volvo EX30 P8 AWD) ist ein Elektroauto – im Text getankt
+
+3 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 32 Wörter, mindestens 300
+H · Zeile 11: Strang 1: Fahrzeug: rot bei Yaris (Toyota Yaris Hybrid 130 GR Sport) – Ausführung laut Fuhrparkdokument: Juniper Blue Metallic, Dach Mysticschwarz
+H · Zeile 11: Strang 1: Fahrzeug: „Enyaq“ bei Simon Bartel – laut Fuhrparkdokument Privatfahrzeuge gehört es Justine Charbonneau; Simon Bartel hat Audi #87 (Audi RS 3 LMS TCR), Volvo (Volvo EX30 P8 AWD), Reisemobil (Dethleffs Globebus Performance 4x4 T 46)
+H · Zeile 11: Strang 1: Fahrzeug: Volvo (Volvo EX30 P8 AWD) ist ein Elektroauto – im Text getankt
+
+1 Fehler, 3 Hinweise.

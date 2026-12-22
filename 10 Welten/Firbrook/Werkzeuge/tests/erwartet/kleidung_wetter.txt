@@ -1,0 +1,10 @@
+## faktenabgleich
+H · Zeile 11: Kleidung und Wetter: T-Shirt draußen bei -4 °C (bedeckt, trocken)
+
+1 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 14 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Kleidung und Wetter: T-Shirt draußen bei -4 °C (bedeckt, trocken)
+
+1 Fehler, 2 Hinweise.

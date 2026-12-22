@@ -1,0 +1,3 @@
+echte Datenbank: ohne Befund
+eingebaut: 1 Links · Beziehung mitglied_von: Ausgang FB-P-99999 gibt es nicht (→ FB-O-00001)
+eingebaut: 1 Links · Fundstelle [[Stadtbuch#Gibt es nicht]] (Simon Bartel): Abschnitt gibt es nicht

@@ -1,0 +1,16 @@
+## faktenabgleich
+H · Zeile 10: Raum: „Balkon“ – das Haus hat laut [[Wohnungsbuch_Zunftgasse_14]] keinen (Esme tritt auf den Balkon und schaut auf die Gasse.)
+H · Zeile 18: Raum: „Wintergarten“ – das Haus hat laut [[Hausbuch_Moenchsufer_54]] keinen (Er sitzt im Wintergarten.)
+H · Zeile 26: Raum: „Balkon“ – das Haus hat laut [[Hausbuch_Blandovikastrasse_4]] keinen (Justine ist zu Hause auf dem Balkon, sagt sie am Telefon.)
+H · Zeile 26: Raum: „Sauna“ – das Haus hat laut [[Hausbuch_Blandovikastrasse_3]] keinen (Tristan sitzt daheim in der Sauna.)
+
+4 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 0 Wörter, mindestens 300
+F · Zeile 10: Strang 1: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt
+F · Zeile 16: Strang 2: 0 Wörter, mindestens 300
+F · Zeile 18: Strang 2: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt
+F · Zeile 24: Strang 3: 0 Wörter, mindestens 300
+F · Zeile 26: Strang 3: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt
+
+6 Fehler, 0 Hinweise.

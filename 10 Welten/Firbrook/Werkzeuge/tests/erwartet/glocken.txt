@@ -1,0 +1,12 @@
+## faktenabgleich
+H · Zeile 11: Glocken: läuten im Text, laut Läuteordnung der Kathedrale um 14:20 (±15 min) nichts
+H · Zeile 11: Glocken: schlägt zwölf im Text, um 14:20 schlägt die Nikolausglocke nicht
+
+2 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 12 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Glocken: läuten im Text, laut Läuteordnung der Kathedrale um 14:20 (±15 min) nichts
+H · Zeile 11: Strang 1: Glocken: schlägt zwölf im Text, um 14:20 schlägt die Nikolausglocke nicht
+
+1 Fehler, 3 Hinweise.
