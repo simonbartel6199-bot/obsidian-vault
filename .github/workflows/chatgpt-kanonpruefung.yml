@@ -35,16 +35,66 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         id: audit
         run: |
+          python3 .github/chatgpt-kanonpruefung/test_uebergabe.py
           python3 .github/chatgpt-kanonpruefung/pruefen.py --selftest
           python3 .github/chatgpt-kanonpruefung/pruefen.py
-      - name: Prüfbericht sichern
+      - name: Quellenpaket und Übergabe erstellen
         if: always() && steps.gate.outputs.run == 'true'
+        id: handoff
+        env:
+          TECHNICAL_OUTCOME: ${{ steps.audit.outcome }}
+        run: |
+          python3 .github/chatgpt-kanonpruefung/uebergabe.py --dest "$RUNNER_TEMP/firbrook-pruefgrundlage"
+      - name: Quellenpaket bereitstellen
+        if: always() && steps.handoff.outcome == 'success'
+        id: upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: firbrook-pruefgrundlage-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/firbrook-pruefgrundlage/
+          retention-days: 2
+          if-no-files-found: error
+      - name: Prüfbericht und Übergabe sichern
+        if: always() && steps.gate.outputs.run == 'true'
+        env:
+          HANDOFF_OUTCOME: ${{ steps.handoff.outcome }}
+          ARTIFACT_OUTCOME: ${{ steps.upload.outcome }}
+          ARTIFACT_ID: ${{ steps.upload.outputs.artifact-id }}
         run: |
           dir='10 Welten/Firbrook/Werkzeuge/ChatGPT/Technische_Pruefung'
-          if [ ! -f "$dir/latest.json" ]; then exit 1; fi
+          if [ "$HANDOFF_OUTCOME" != success ]; then
+            echo "::error::Quellenübergabe nicht erstellt; kein alter Stand wird als neue Übergabe ausgegeben."
+            exit 1
+          fi
+          python3 - "$dir/uebergabe.json" <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          p = Path(sys.argv[1])
+          data = json.loads(p.read_text(encoding="utf-8"))
+          data["source_package"]["upload_status"] = os.environ["ARTIFACT_OUTCOME"]
+          data["source_package"]["artifact_id"] = os.environ["ARTIFACT_ID"] or None
+          if os.environ["ARTIFACT_OUTCOME"] != "success":
+              data["status"] = "partial"
+              data["errors"].append({"phase": "artifact_upload", "error": os.environ["ARTIFACT_OUTCOME"]})
+          p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          PY
           git config user.name 'Firbrook ChatGPT audit'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
           git add -- "$dir"
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'ChatGPT: technische Firbrook-Prüfung'
-          git push origin HEAD
+          git commit -m 'ChatGPT: technische Firbrook-Prüfung mit Quellenübergabe'
+          # Temporäre Konkurrenz/Netzfehler führen nicht unmittelbar zum Abbruch.
+          # Keine Überschreibung fremder Commits und kein Force-Push.
+          delay=5
+          while ! git push origin HEAD; do
+            sleep "$delay"
+            if git fetch origin "${GITHUB_REF_NAME}"; then
+              if ! git rebase FETCH_HEAD; then
+                git rebase --abort || true
+                echo "::error::Konflikt beim Speichern der technischen Prüfung; keine fremden Änderungen überschrieben."
+                exit 1
+              fi
+            fi
+            delay=$((delay*2))
+            if [ "$delay" -gt 60 ]; then delay=60; fi
+          done
