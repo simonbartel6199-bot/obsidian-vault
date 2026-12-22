@@ -355,7 +355,7 @@ Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen
 | Werkstatt ohne Laden (Bootsbau, Schmiede) | 7–16:30 Uhr | nach Absprache | zu |
 | Tankstelle | 6–22 Uhr | 6–22 Uhr | 6–22 Uhr |
 
-Im Advent haben die Läden samstags bis 20 Uhr offen. An Heiligabend schließen alle Läden um 14 Uhr, die Bäckereien um 12 Uhr.
+Im Advent haben die Läden samstags bis 20 Uhr offen. An Heiligabend schließen alle Läden um 14 Uhr, die Bäckereien um 12 Uhr. An Feiertagen gilt die Spalte Sonntag. Am ersten und zweiten Weihnachtstag und an Neujahr sind Einzelhandel und Handwerk zu; offen haben die Cafés, Gasthäuser, Bars und Kioske und die Apotheke im Notdienst.
 
 **Ein Samstag im Advent.** Die Schlange vor Hinrichs reicht um die Ecke, Halvorsen hat sein Schaufenster in der Altstadt, bei Aubert ziehen Kinder ihre erste Kerze, und keine ist gerade. Am Abend sind alle Gasthäuser voll, und wer im Tal arbeitet, arbeitet doppelt.
 

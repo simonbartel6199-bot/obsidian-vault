@@ -18,6 +18,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
                                              # und ihre letzten Aufenthalte (Ort, von, bis, mit wem)
   python3 weltdb.py anwesend "JJJJ-MM-TT HH:MM"   # wer laut Erzählstand zu dieser Zeit wo ist (Stränge und Chronik)
   python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
+  python3 weltdb.py feiertage [JAHR]         # Feiertage nach der Rahmenfestlegung, mit Datum und Wochentag
   python3 weltdb.py offen ["<Ort>"] ["JJJJ-MM-TT HH:MM"]   # Öffnungszeiten aus den Bänden; mit Zeit: offen, zu oder unbekannt
   python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
   python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
@@ -1972,6 +1973,8 @@ def betrieb(verkehr, zeit, linie=""):
     """Fährt der Verkehr zur Zeit (datetime)? → (takt in Minuten oder None, Text). Straßenbahn und Bahn nach Takt,
     Seilbahn nach Betriebszeiten (Winter vom 1. Advent bis Ostern, Sommer Mai bis Oktober, Advent Fr/Sa bis 21 Uhr)."""
     db = verbindung(); m = zeit.hour * 60 + zeit.minute; wt = str(zeit.weekday())
+    ft = feiertag(zeit.date()) if verkehr == "Straßenbahn" else None
+    if ft and zeit.weekday() != 6: wt = "6"   # Sonntag und Feiertag
     if verkehr == "Seilbahn":
         j = zeit.year; tag = zeit.date()
         winter = tag >= _advent1(j) or tag <= _ostern(j)
@@ -1988,7 +1991,8 @@ def betrieb(verkehr, zeit, linie=""):
             return None, "Linie E nur zu Veranstaltungen und an den Adventswochenenden (Rennen laut Rennkalender geprüft, andere Veranstaltungen nicht)"
     for v, li, tage, von, bis, takt, text in db.execute("select * from takt where verkehr=? and linie in ('', ?) order by linie desc", (verkehr, linie)):
         if verkehr == "Straßenbahn" and li == "E" and linie != "E": continue
-        if wt in tage and von <= m < bis: return takt, text
+        echt = str(zeit.weekday()) if "Nächte" in text else wt   # Nachtfahrten nach dem echten Wochentag
+        if echt in tage and von <= m < bis: return takt, text + (f" ({ft})" if ft and "Nächte" not in text else "")
     return None, "laut Takt keine Fahrt"
 
 
@@ -2268,6 +2272,49 @@ def _pauschal(art):
 _PAUSCHAL = None
 
 
+# ------------------------------------------------------------------ Feiertage (Rahmenfestlegung, Zeile „Feiertage“)
+
+_FEIERTAG_REGEL = [
+    (r"Neujahr", lambda j: dt.date(j, 1, 1)),
+    (r"Karfreitag", lambda j: _ostern(j) - dt.timedelta(days=2)),
+    (r"Ostermontag", lambda j: _ostern(j) + dt.timedelta(days=1)),
+    (r"1\. Mai", lambda j: dt.date(j, 5, 1)),
+    (r"Christi Himmelfahrt", lambda j: _ostern(j) + dt.timedelta(days=39)),
+    (r"Muttertag", lambda j: dt.date(j, 5, 1) + dt.timedelta(days=(6 - dt.date(j, 5, 1).weekday()) % 7 + 7)),
+    (r"Pfingstmontag", lambda j: _ostern(j) + dt.timedelta(days=50)),
+    (r"Fronleichnam", lambda j: _ostern(j) + dt.timedelta(days=60)),
+    (r"Weltkindertag", lambda j: dt.date(j, 9, 20)),
+    (r"Tag der Deutschen Einheit(?! ?\))", lambda j: dt.date(j, 10, 3)),
+    (r"Allerheiligen", lambda j: dt.date(j, 11, 1)),
+    (r"erster und zweiter Weihnachtstag|1\. Weihnachtstag", lambda j: dt.date(j, 12, 25)),
+    (r"erster und zweiter Weihnachtstag|2\. Weihnachtstag", lambda j: dt.date(j, 12, 26)),
+]
+_FT = {}
+
+
+def feiertage(jahr):
+    """{Datum: Name} der Feiertage des Jahres nach der Rahmenfestlegung (nur die dort nach dem Doppelpunkt genannten)."""
+    if jahr in _FT: return _FT[jahr]
+    z = next((z for z in _lies(os.path.join(B, "Rahmenfestlegung.md")).split("\n") if z.startswith("| **Feiertage**")), "")
+    liste = z.split(":", 1)[1] if ":" in z else ""
+    out = {}
+    for rx, f in _FEIERTAG_REGEL:
+        m = re.search(rx, liste)
+        if m:
+            d = f(jahr); name = {25: "erster Weihnachtstag", 26: "zweiter Weihnachtstag"}.get(d.day) if d.month == 12 else re.sub(r"\\", "", m[0])
+            out[d] = name
+    _FT[jahr] = out
+    return out
+
+
+def feiertag(tag):
+    return feiertage(tag.year).get(tag)
+
+
+WEIHNACHT_ZU = ("Bäckerei", "Metzgerei", "Supermarkt", "Blumenladen", "Hofladen", "Friseur", "Laden in den Gassen",
+                "Laden an den Hauptstraßen", "Werkstatt ohne Laden", "Tankstelle")   # Einzelhandel und Handwerk (Themenband Wirtschaft und Handel 13)
+
+
 def offen(name, zeit):
     """Hat ein Ort zur Zeit (datetime) offen? → (True/False/None, Text). Eigene Angaben der Bände gehen vor, sonst die
     Pauschale der Betriebsart (Themenband Wirtschaft und Handel, Kapitel 13); None: keine Angabe."""
@@ -2281,6 +2328,9 @@ def offen(name, zeit):
     ids = mit_angabe + nach_name + [i for i in ids if i not in mit_angabe]
     if betriebsart(name): ids.append("art:" + name)
     tag = zeit.date(); m = zeit.hour * 60 + zeit.minute; wt = zeit.weekday(); mon = zeit.month
+    ft = feiertag(tag)
+    if ft: wt = 6   # An Feiertagen gilt die Spalte Sonntag
+    still = (tag.month, tag.day) in ((12, 25), (12, 26), (1, 1)) and ft
     MON = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
     advent = _advent1(tag.year) <= tag <= dt.date(tag.year, 12, 24)
     fmt = lambda iv: " und ".join(f"{a // 60 % 24}:{a % 60:02d}–{b // 60 % 24}:{b % 60:02d}" for a, b in iv) + " Uhr"
@@ -2290,8 +2340,11 @@ def offen(name, zeit):
         else:
             rows = db.execute("select regeln, text, band from oeffnung where id=?", (i,)).fetchall()
             nm = (db.execute("select name from ding where id=?", (i,)).fetchone() or [i])[0]
+        if still:   # erster und zweiter Weihnachtstag, Neujahr: Einzelhandel und Handwerk zu, eigene Schließung (Burg)
+            if betriebsart(nm) in WEIHNACHT_ZU: return False, f"{ft}: Einzelhandel und Handwerk zu (Themenband Wirtschaft und Handel, Kapitel 13)"
+            if any(re.search(r"Weihnachtstag und an Neujahr geschlossen", t) for _, t, _ in rows): return False, f"{ft}: geschlossen ({rows[0][2]})"
         ruhe = [w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='ruhetag'", (i,))]
-        if ruhe and _WTAG.get(ruhe[0]) == wt: return False, f"Ruhetag {ruhe[0]}"
+        if ruhe and _WTAG.get(ruhe[0]) == wt and not ft: return False, f"Ruhetag {ruhe[0]}"
         if rows:
             passend = []
             alle_r = [r for regeln, _, _ in rows for r in json.loads(regeln)]
@@ -2316,14 +2369,14 @@ def offen(name, zeit):
         iv = tage.get(wt)
         gestern = tage.get((wt - 1) % 7) or []
         if any(b > 1440 and m < b - 1440 for a, b in gestern): return True, f"Pauschale {art}: vom Vortag offen bis {(max(b for a, b in gestern) - 1440) // 60}:{(max(b for a, b in gestern) - 1440) % 60:02d} Uhr"
-        if iv is None: return None, f"Pauschale {art}: keine feste Zeit ({ptext})"
+        if iv is None: return None, f"Pauschale {art}: keine feste Zeit ({ptext})" + (f", {ft}" if ft else "")
         if art in LAEDEN and advent and wt == 5 and art not in ("Bäckerei", "Metzgerei"):
             iv = [(a, max(b, 20 * 60)) for a, b in iv[-1:]] if iv else iv
         if tag.month == 12 and tag.day == 24 and art in LAEDEN:
             ende = 12 * 60 if art == "Bäckerei" else 14 * 60
             iv = [(a, min(b, ende)) for a, b in iv if a < ende]
         if not iv: return False, f"Pauschale {art}: an diesem Tag zu"
-        return any(a <= m < b for a, b in iv), f"Pauschale {art}: {fmt(iv)} (Themenband Wirtschaft und Handel, Kapitel 13)"
+        return any(a <= m < b for a, b in iv), f"Pauschale {art}: {fmt(iv)}{' wie sonntags, ' + ft if ft else ''} (Themenband Wirtschaft und Handel, Kapitel 13)"
     return None, "keine Öffnungszeiten in den Bänden"
 
 
@@ -2881,6 +2934,9 @@ if __name__ == "__main__":
             for i, n, t, b in db.execute("select id, name, text, band from oeffnung order by name"):
                 if len(a) > 1 and " ".join(a[1:]).lower() not in n.lower(): continue
                 print(f"{n}{' (' + i + ')' if i else ''} · {t[:140]} · {b}")
+    elif a[0] == "feiertage":
+        j = int(a[1]) if len(a) > 1 else 2027
+        for d, n in sorted(feiertage(j).items()): print(f"{d:%d.%m.%Y} {['Mo','Di','Mi','Do','Fr','Sa','So'][d.weekday()]} · {n}")
     elif a[0] == "straenge":
         db = verbindung(); kap = " ".join(a[1:])
         for r in db.execute("select kapitel, nr, ort, beginn, ende, namen, woerter, chronik from strang order by kapitel, nr"):

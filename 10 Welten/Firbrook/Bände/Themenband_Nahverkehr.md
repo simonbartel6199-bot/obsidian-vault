@@ -105,7 +105,7 @@
 |---|---|
 | Montag bis Samstag, 5 bis 20 Uhr | alle **10** Minuten |
 | Montag bis Samstag, 20 bis 24 Uhr | alle **15** Minuten |
-| Sonntag, 7 bis 24 Uhr | alle **15** Minuten |
+| Sonntag und Feiertag, 7 bis 24 Uhr | alle **15** Minuten |
 | Nächte Freitag auf Samstag und Samstag auf Sonntag | jede Linie **einmal in der Stunde** |
 | Linie E an Veranstaltungstagen | alle **5** Minuten, mit allen freien ET12 |
 

@@ -15,6 +15,7 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
 
 ## Stichworte
 - Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 Plätzen in Parkett und Rang für Konzerte, Theatergastspiele und den Neujahrsempfang der Stadt; Kurdirektorin ist Mirren Hargreaves.
+- Geöffnet April bis Oktober 10–18 Uhr, November bis März 10–16 Uhr, im Advent 10–20 Uhr; am ersten und zweiten Weihnachtstag und an Neujahr geschlossen.
 - Heathcote kehrt die Kamine aller fünf Häuser und bringt zu Neujahr jedem ein Kleeblatt aus Blech.
 - Pausen: die Woche bis zum zweiten Sonntag im November und die Woche bis zum zweiten Sonntag im Februar, an dem die Ospreys beim Spiel auf dem Miner's Lake dabei sind; dazu Heiligabend bis zum zweiten Weihnachtstag, Silvester, Neujahr und der dritte Advent, der Tag der Mettenschicht.
 - Januar, Mitternacht — Neujahrsgeläut, das ganze Hauptgeläut · Kathedrale · Kathedrale · *fest* · für die ganze Stadt hörbar
@@ -23,7 +24,6 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
 - Die Kathedrale ist Bischofskirche und Kirche der ganzen Stadt: Ihre Glocken läuten zu Neujahr, zum Grundsteintag und in der Heiligen Nacht für alle, ihr Baum steht auf dem Hauptplatz, und der Kranz der Landfrauen hängt dort zum Erntedank.
 - Am ersten und zweiten Feiertag sind Hochämter in den Pfarrkirchen mit ihren Chören; zu Neujahr läutet das Neujahrsgeläut der Kathedrale, ab Dreikönig zieht in der Krippe der Zug der drei Könige ein.
 - Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
-- Am ersten Sonntag im Januar um 11 Uhr lädt die Stadt zum Neujahrsempfang in den großen Saal des Kurhauses, rund 600 Gäste; die Bürgermeisterin spricht, und die Ehrenamtlichen des Jahres werden geehrt.
 
 ## Verbunden mit
 - [[Kathedrale St. Nikolaus (Neustadt)]] · [[Glenn Heathcote]] · [[Mirren Hargreaves]] · [[Miner's Lake]] · [[Mettenschicht]] · [[Hauptplatz]]
@@ -37,6 +37,7 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
   - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
+  - [[Gebaeudefuehrer#ST-34 · Burg · G]]
 - [[Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn#Die Cottages]]
 - [[Spielplaene]]
@@ -53,3 +54,5 @@ Heute: Trinkkuren, Bäder und Konzerte; im Kurhaus der große Saal mit rund 600 
   - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
   - [[Themenband_Weihnachten_und_Advent#12 · Heiligabend bis Dreikönig]]
   - [[Themenband_Weihnachten_und_Advent#13 · Wer trägt und bezahlt]]
+- [[Themenband_Wirtschaft_und_Handel]]
+  - [[Themenband_Wirtschaft_und_Handel#13 · Vom Lieferwagen bis zum Ladenschluss]]

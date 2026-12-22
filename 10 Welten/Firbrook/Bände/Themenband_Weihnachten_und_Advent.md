@@ -490,7 +490,7 @@ Gebacken wird in fast jedem Haus: Butterplätzchen, Zimtsterne, Vanillekipferl. 
 
 **Heiligabend.** Um 14 Uhr schließt der Weihnachtsmarkt (Kap. 3). Am Nachmittag zeigt das Lichtspielhaus einen Weihnachtsfilm für Kinder bei freiem Eintritt, und ab 16 Uhr läuft auf Kanal 9 das Kaminfeuer aus dem Kurhotel, nur mit Knistern, unterbrochen von der Christmette aus der Kathedrale. Gottesdienste stehen in Kap. 10, das Essen in Kap. 11; die Rettungswache isst gemeinsam auf der Wache. Die Lichter der Stadt brennen die ganze Nacht.
 
-**Die Feiertage.** Die Stadt ist still. Die Läden sind zu; offen haben die Cafés, Restaurants und Gasthäuser, die Burg und das Kloster. Morgens sind die Hochämter, am Nachmittag gehen die Familien spazieren, im Kurpark zur Eisbahn auf dem Teich oder hinauf zur Burg.
+**Die Feiertage.** Die Stadt ist still. Die Läden und Werkstätten sind zu, auch die Burg; offen haben die Cafés, Restaurants und Gasthäuser, die Bars und Kioske und das Kloster. Morgens sind die Hochämter, am Nachmittag gehen die Familien spazieren, im Kurpark zur Eisbahn auf dem Teich oder hinauf zur Burg.
 
 **Zwischen den Jahren.** Ab dem 27. Dezember haben die Läden wieder offen. Viele Gäste bleiben bis Neujahr, und die Stadt ist voll: das Winterturnier, wenn es nicht schon vor Heiligabend war (Kap. 9), Eislaufen im Kurpark, Führungen auf der Burg, Kinderkino am Vormittag.
 
