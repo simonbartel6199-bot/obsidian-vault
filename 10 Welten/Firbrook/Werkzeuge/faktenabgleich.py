@@ -15,7 +15,8 @@ wo beide etwas Unvereinbares sagen:
   Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
   Dialog     Spitzname im falschen Mund; Sie zwischen Leuten, die sich duzen (Netz, Familie, Organisation)
   Wege       „zehn Minuten zu Fuß“, „2 km“ zwischen zwei Orten gegen die Luftlinie auf dem Stadtplan
-  Kleidung   Kleidungsstück und Farbe bei einer Figur gegen ihren Kleiderschrank (Dienst- und Einsatzkleidung ausgenommen)
+  Kleidung   Kleidungsstück und Farbe bei einer Figur gegen ihren Kleiderschrank (verbindlich und vollständig); Jacke, Weste,
+             Mütze, Mantel ohne Beschreibung reichen; Dienst- und Einsatzkleidung ausgenommen
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
@@ -415,6 +416,7 @@ KLEID = ["Jeans", "Hose", "Leggings", "Shorts", "Minirock", "Rock", "Kleid", "To
 FARBE = ["Schwarz", "Weiß", "Weiss", "Cremeweiß", "Creme", "Grau", "Anthrazit", "Taupe", "Beige", "Braun", "Cognac", "Rot", "Bordeaux", "Rosa",
          "Altrosa", "Pink", "Blau", "Jeansblau", "Dunkelblau", "Marine", "Navy", "Grün", "Oliv", "Olivgrün", "Flaschengrün", "Petrol",
          "Gelb", "Senf", "Orange", "Mint", "Gold", "Silber", "Lila", "Violett", "Khaki"]
+ALLGEMEIN = {"Jacke", "Weste", "Mütze", "Mantel"}   # Simon, 22.12.: reicht ohne Beschreibung; Kleiderschrank bleibt verbindlich
 DIENST = re.compile(r"(?i)einsatz|warnweste|helm|flammschutz|überhose|dienst|kasack|arbeitskleidung|haarschutz|umkleide|spind|vom haken|wäschesack")
 
 
@@ -443,13 +445,16 @@ def kleidung(zeilen):
             if namen: letzter = namen[0] if len(set(namen)) == 1 else None
             p = letzter
             if not p or not stuecke(p) or DIENST.search(satz): continue
+            if re.search(r"(?i)\b(betrachtet|Schaufenster|Puppe|Bügel|Kleiderstange|im Laden hängt|verkauft|anprobiert)\b", satz): continue   # nicht getragen
             for m in kl_rx.finditer(satz):
                 n = m[1]; inhalt = stuecke(p)
                 stamm = re.sub(r"(en|n|s|e)$", "", n.lower()) if len(n) > 5 else n.lower()
+                vor_ = re.search(r"(?i)(" + "|".join(FARBE) + r")\w*\s+(?:[a-zäöüß]+\s+)?$", satz[:m.start()])
+                nach_ = re.match(r"(?i)\s+in\s+(?:\w+\s+)?(" + "|".join(FARBE) + r")\w*", satz[m.end():])
+                fen = " ".join(x[1] for x in (vor_, nach_) if x)
+                if n in ALLGEMEIN and not fa_rx.search(fen): continue   # allgemein genannt, ohne Farbe: reicht
                 if not any(n.lower() in x or stamm in x for x in inhalt):
                     out.append((i, f"Kleidung: „{n}“ bei {weltdb.ding(p)['name']} – kein solches Stück im Kleiderschrank")); continue
-                vor_ = satz[:m.start()].split()[-2:]; nach_ = satz[m.end():].split()[:3]
-                fen = " ".join(vor_) + " " + n + " " + " ".join(nach_ if nach_[:1] and nach_[0] in ("in", "aus") else nach_[:0])
                 for f in fa_rx.findall(fen):
                     passend = [x for x in inhalt if n.lower() in x or stamm in x]
                     if passend and not any(f.lower()[:4] in x for x in passend):
