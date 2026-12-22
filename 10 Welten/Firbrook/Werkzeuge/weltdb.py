@@ -1532,20 +1532,35 @@ def ausnahmen_lesen(aliase, dinge):
             if len(x.strip()) >= 4: a_.setdefault(x.strip(" .").lower(), "wort")
         for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]{5,}", el):   # Vor- und Nachnamen von Personen zählen als Name, nicht als Stichwort
             if w not in AU_STOPP: a_.setdefault(w.lower(), "name" if w.lower() in pers_w else "wort")
+        for d_, mo, _j in re.findall(r"\b(\d{1,2})\. (" + "|".join(m_.capitalize() for m_ in _MONATE) + r")(?: (\d{4}))?", el):   # Daten als Kennung
+            mn = [m_.capitalize() for m_ in _MONATE].index(mo) + 1
+            a_[f"{int(d_)}. {mo.lower()}"] = "code"; a_[f"{int(d_):02d}.{mn:02d}"] = "code"
+        for d_, mn, _j in re.findall(r"\b(\d{2})\.(\d{2})\.(\d{4})\b", el):
+            a_[f"{d_}.{mn}"] = "code"; a_[f"{int(d_)}. {_MONATE[int(mn) - 1]}"] = "code"
         kp, st_ = re.findall(r"Kapitel (\d+)", c_[1]), re.findall(r"Strang (\d+)", c_[1])   # Ausnahmen in Geschichten
         for k_ in kp:
             if st_:   # Kapitel und Strang zusammen: deckt nur diesen Strang
                 for s__ in st_: a_[f"kapitel {int(k_)}, strang {int(s__)}"] = "code"
             else: a_[f"kapitel {int(k_)}"] = "code"
         anker += [(nr, x, art) for x, art in sorted(a_.items())]
+    # Allgemeine Wörter (in mindestens 15 % der Bände: Familie, Eltern, heute, Straße …) decken nichts
+    texte = [_lies(f).lower() for f in glob.glob(os.path.join(B, "*.md"))]
+    grenze = max(3, int(len(texte) * 0.15)); haeufig = {}
+    for i, (nr, x, art) in enumerate(anker):
+        if art != "wort": continue
+        if x not in haeufig:
+            muster = re.compile(r"(?<![\w-])" + re.escape(x) + r"(?![\w])")
+            haeufig[x] = sum(1 for t_ in texte if muster.search(t_)) >= grenze
+        if haeufig[x]: anker[i] = (nr, x, "allgemein")
     return out, anker
 
 
 def gedeckt(text):
     """Ausnahmen, die einen Befund oder Hinweis decken: [(nr, abschnitt, element)]. Gedeckt ist, was zwei Anker einer Zeile an
-    verschiedenen Stellen nennt, davon mindestens ein Stichwort oder eine Kennung (ST-07, 1/44-1, WEC); Namen allein reichen nicht."""
+    verschiedenen Stellen nennt, davon mindestens ein Stichwort oder eine Kennung (ST-07, 1/44-1, WEC); Namen allein reichen nicht.
+    Allgemeine Wörter (in mindestens 15 % der Bände: Familie, Eltern, heute …) zählen gar nicht."""
     db = verbindung(); kl = text.lower(); treffer = {}
-    for nr, a_, art in db.execute("select nr, anker, art from ausnahme_anker"):
+    for nr, a_, art in db.execute("select nr, anker, art from ausnahme_anker where art != 'allgemein'"):
         m = re.search(r"(?<![\w-])" + re.escape(a_) + r"(?![\w])", kl)
         if m: treffer.setdefault(nr, []).append((m.start(), m.end(), art))
     out = []
