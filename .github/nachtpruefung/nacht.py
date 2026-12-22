@@ -56,6 +56,10 @@ TITEL = {
     'wohnsitz_nicht_im_haus': ('Widerspruch', 'Wohnort und Hausbuch passen nicht zusammen'),
     'satz_doppelt': ('Dopplung', 'derselbe Satz in mehreren Bänden'),
     'weltdatenbank': ('Hinweis', 'Weltdatenbank: doppelt angelegt oder abweichende Zahl'),
+    'datenbank_fehler': ('Fehler', 'Datenbankprüfung: Links und Werkzeuge'),
+    'datenbank_verknuepfung': ('Hinweis', 'Datenbankprüfung: fehlende Verknüpfung'),
+    'datenbank_vollstaendig': ('Hinweis', 'Datenbankprüfung: unvollständiger Eintrag'),
+    'datenbank_geschichte': ('Hinweis', 'Datenbankprüfung: Ergänzung aus der Geschichte'),
 }
 ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
 
@@ -341,6 +345,10 @@ def lauf(vault, werkzeuge):
                 spec = importlib.util.spec_from_file_location(f'weltdb_{welt}', wdb); m = importlib.util.module_from_spec(spec)
                 spec.loader.exec_module(m); m.bauen(still=True)
                 for x in m.pruefen(): add(welt, 'weltdatenbank', x)
+                if hasattr(m, 'selbst'):   # Datenbankprüfung: die Datenbank prüft sich selbst (Simon, 22.12.2026)
+                    art = {'3': 'datenbank_verknuepfung', '4': 'datenbank_vollstaendig', '5': 'datenbank_geschichte'}
+                    for st, teil, text in m.selbst():
+                        add(welt, 'datenbank_fehler' if st == 'F' else art.get(teil[:1], 'datenbank_vollstaendig'), f'{teil} · {text}')
             except Exception as e:
                 stoerungen.append(f'{welt} weltdatenbank: {e}')
         d, err = lauf_json([W('kanon.py'), 'einstufen', vault, rel])

@@ -3674,14 +3674,8 @@ def selbst():
     heute = "not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='zeit')"
     # 3 · Verknüpfungen
     T = "3 Verknüpfungen"
-    for (i, n) in db.execute(f"""select id, name from ding d where art='person' and {heute} and not exists(select 1 from beziehung b where
-                                (b.von=d.id or b.zu=d.id) and b.art not in ('verbunden_mit','viertel_notiz'))
-                                and not exists(select 1 from verbindung v where v.von=d.id or v.zu=d.id)"""):
-        H(T, f"Person {n} ({i}): keine Familie, Organisation, Arbeit, Mannschaft oder Netz")
-    for (i, n) in db.execute("select id, name from ding d where art='betrieb' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('hat_adresse','liegt_in','liegt_an'))"):
-        H(T, f"Betrieb {n}: kein Haus, keine Adresse und keine Straße")
-    for (i, n) in db.execute("select id, name from ding d where art='betrieb' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='fuehrt')"):
-        H(T, f"Betrieb {n}: niemand führt ihn")
+    # Nicht geprüft (Simon, 22.12.2026): Personen ohne Familie, Organisation oder Netz und Betriebe ohne Führung brauchen für die
+    # Geschichte nichts davon; Betriebe ohne Adresse bekommen bei Bedarf eine.
     for (i, n) in db.execute("select id, name from ding d where art='raum' and not exists(select 1 from beziehung b where b.von=d.id and b.art='liegt_in')"):
         H(T, f"Raum {n}: in keinem Haus")
     for (i, n) in db.execute("select id, name from ding d where art='verein' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='mitglied_von')"):
