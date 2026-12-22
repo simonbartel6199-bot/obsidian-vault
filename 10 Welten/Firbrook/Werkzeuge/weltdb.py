@@ -389,6 +389,24 @@ def bauen(still=False):
         for j, txt in tt.items():
             if all(re.search(r"(?<![\wäöüß])" + re.escape(w), txt) for w in worte):
                 bez.append((j, "termin_von", f_, "Wörter des Namens"))
+    # Interne Feiern (Simon, 22.12.2026: „Es sind keine öffentliche Termine also haben sie im Terminkalender nichts zu suchen“):
+    # Fest ohne Kalenderzeile, das in einem Organisationsband steht → Termin aus der Zeile des Bands, die das erste Wort des Namens
+    # und eine Zeitangabe nennt („Weihnachtsessen … am Freitag vor dem 2. Advent“)
+    verbunden = {z for _, a_, z, _ in bez if a_ == "termin_von"}
+    q_ = {}
+    for j, k_, w in eig:
+        if k_ == "quelle": q_.setdefault(j, []).append(w)
+    zeitrx = re.compile(r"Advent|Dezember|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Ostern|Pfingsten|"
+                        r"Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|Heiligabend|\b\d{1,2}\. ")
+    for f_, (_, art, n, _) in list(dinge.items()):
+        if art not in ("fest", "brauch", "veranstaltung", "vereinsbrauch") or f_ in verbunden: continue
+        erstes = (re.findall(r"[\wäöüßÄÖÜ]{5,}", n) or [""])[0]
+        if not erstes: continue
+        for band in [b for b in q_.get(f_, []) if b.startswith("Organisationsband_")]:
+            z = next((z for z in _lies(os.path.join(B, band + ".md")).split("\n") if erstes in z and zeitrx.search(z)), None)
+            if z:
+                zt = re.sub(r"\*\*|\[\[[^|\]]*\|?|\]\]", "", z).strip(" |")
+                eig.append((f_, "termin_intern", f"{band}: {re.sub(r'\s*\|\s*', ' · ', zt)[:200]}")); break
 
     # Betriebe (Läden, Gasthäuser, Werkstätten …) aus den Viertel-, Orts- und Themenbänden, Vereine aus dem Buch der kleinen Vereine
     betriebe_lesen(ding, aliase, eig, bez, dinge, K)
@@ -3694,7 +3712,8 @@ def selbst():
     for (i, n) in db.execute("select id, name from ding d where art='verein' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='mitglied_von')"):
         H(T, f"Verein {n}: kein Mitglied")
     for (i, n, a_) in db.execute("""select id, name, art from ding d where art in ('fest','brauch','veranstaltung','vereinsbrauch')
-                                   and not exists(select 1 from beziehung b where b.zu=d.id and b.art='termin_von')"""):
+                                   and not exists(select 1 from beziehung b where b.zu=d.id and b.art='termin_von')
+                                   and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='termin_intern')"""):
         H(T, f"{a_.capitalize()} {n}: keine Zeile im Terminkalender")
     for (i, n) in db.execute("select id, name from ding d where art='termin' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='ort' and trim(e.wert)!='')"):
         H(T, f"Termin {n[:60]}: kein Ort")

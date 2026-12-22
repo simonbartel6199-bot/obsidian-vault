@@ -12,15 +12,12 @@ tags: [pruefbericht, datenbank]
 |---|---|---|
 | 1 Links | 0 | 0 |
 | 2 Werkzeuge | 0 | 0 |
-| 3 Verknüpfungen | 0 | 4 |
+| 3 Verknüpfungen | 0 | 1 |
 | 4 Vollständigkeit | 0 | 179 |
 | 5 Aus der Geschichte | 0 | 0 |
 
 ## 3 Verknüpfungen
 
-- Brauch Weihnachtsessen auf der Rettungswache: keine Zeile im Terminkalender
-- Fest Weihnachtsessen der Stadtwerke: keine Zeile im Terminkalender
-- Fest Weihnachtsfeier der Polizeiinspektion: keine Zeile im Terminkalender
 - Verein Firbrook Pipe Band: kein Mitglied
 
 ## 4 Vollständigkeit
