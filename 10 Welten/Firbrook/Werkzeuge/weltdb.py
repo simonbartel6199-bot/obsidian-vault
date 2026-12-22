@@ -17,6 +17,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py wo "<Name>" [--zeit "JJJJ-MM-TT HH:MM"]                      # was zuletzt mit der Person erzählt ist, mit Ort
   python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
+  python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
                                              # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
@@ -134,6 +135,8 @@ def bauen(still=False):
     create table gag(titel text, gruppe text, beteiligte text, text text, quelle text);
     create table lage(id text, x real, y real, quelle text);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
+    create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
+    create table tor(datum text, heim text, gast text, minute text, stand text, schuetze text, person text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -415,6 +418,10 @@ def bauen(still=False):
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
             bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
+    # Sport: alle Spiele der Saison, Spielverläufe der Vereine aus dem Tal mit Torschützen, Kader als Mitgliedschaft
+    sp = sport_lesen(aliase, bez)
+    c.executemany("insert into spiel values (?,?,?,?,?,?,?,?,?)", sp["spiel"])
+    c.executemany("insert into tor values (?,?,?,?,?,?,?)", sp["tor"])
     # Termine als Daten (1. September 2026 bis 31. Dezember 2027), zwischengespeichert, solange die Kalender gleich bleiben
     c.executemany("insert into termin_tag values (?,?,?,?)", termin_tage(K))
     # Lage auf dem Stadtplan (1 Einheit = 1 m, Nullpunkt oben links, Norden oben); nach den Adressen
@@ -880,6 +887,52 @@ def termine_am(datum, ort=None, ab=None):
     return sorted(out, key=lambda x: (tuple(map(int, x[0].split(":"))) if x[0] else (99, 0), x[1]))
 
 
+def sport_lesen(aliase, bez):
+    out = {"spiel": [], "tor": []}
+    personen = {a_: i for a_, i in aliase if i.startswith("FB-P") and " " in a_}
+    vereine = {a_: i for a_, i in aliase if not i.startswith(("FB-P", "FB-T", "FB-A"))}
+    try:
+        d = json.load(open(os.path.join(HIER, "ergebnisse_2026_27.json"), encoding="utf-8"))
+        for liga, spiele in d.get("ligen", {}).items():
+            for g in spiele:
+                out["spiel"].append((liga, g.get("spieltag"), g.get("datum"), g.get("zeit"), g.get("heim"), g.get("gast"),
+                                     g.get("x"), g.get("y"), g.get("note", "")))
+    except Exception:
+        pass
+    # Spielverläufe der Sportchronik: „**Sa 15.08.2026, 15:30 Uhr · Heim – Gast 2:0** · Halbzeit 0:0 · 47. Matías Romero 1:0 · …“
+    for z in _lies(os.path.join(ERZ, "Sportchronik_Firbrook.md")).split("\n"):
+        m = re.match(r"^-\s+\*\*\w+ (\d{2})\.(\d{2})\.(\d{4}), [\d:]+ Uhr · (.+?) – (.+?) \d+:\d+[^*]*\*\*(.*)$", z)
+        if not m: continue
+        datum = f"{m[3]}-{m[2]}-{m[1]}"
+        for t in re.finditer(r"(\d{1,3}(?:\+\d)?)\.\s+(?:([A-ZÄÖÜ][^·\d]*?)\s+)?(\d+:\d+)", m[6]):
+            name = (t[2] or "").strip()
+            out["tor"].append((datum, m[4].strip(), m[5].strip(), t[1], t[3], name, personen.get(name.lower())))
+    # Kader der Vereine aus dem Tal (Vereinsbücher) als Mitgliedschaft mit Position
+    try:
+        sys.path.insert(0, HIER); import ligen
+        for key, verein in ligen.TAL.items():
+            v = vereine.get(verein.lower())
+            for name, pos in ligen.kader(key):
+                p = personen.get(name.lower())
+                if p and v: bez.append((p, "spielt_fuer", v, f"Kader {key}: {pos}"))
+    except Exception:
+        pass
+    return out
+
+
+def spiele(verein=None, bis=None, seit=None, person=None):
+    """Spiele (eines Vereins) nach Datum: [(datum, zeit, liga, heim, gast, tore_heim, tore_gast, vermerk, [Torschützen])]."""
+    db = verbindung(); out = []
+    for liga, st, d, z, h, g, x, y, v in db.execute("select * from spiel order by datum, zeit"):
+        if verein and verein.lower() not in (h or "").lower() and verein.lower() not in (g or "").lower(): continue
+        if bis and d > bis: continue
+        if seit and d < seit: continue
+        tore = [f"{m}. {n or '–'} {st_}" for m, st_, n in db.execute("select minute, stand, schuetze from tor where datum=? and heim=? and gast=?", (d, h, g))]
+        if person and not any(person.lower() in t.lower() for t in tore): continue
+        out.append((d, z, liga, h, g, x, y, v, tore))
+    return out
+
+
 KARTE = os.path.join(WELT, "Plaene", "Stadtplan.svg")
 
 
@@ -1031,7 +1084,8 @@ def _veraltet():
     if not os.path.exists(DB): return True
     t = os.path.getmtime(DB)
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
-              glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md"))
+              glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
+              [os.path.join(HIER, "ergebnisse_2026_27.json")]
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -1317,6 +1371,14 @@ if __name__ == "__main__":
         ort = a[a.index("--ort") + 1] if "--ort" in a else None
         ab = a[a.index("--ab") + 1] if "--ab" in a else None
         for uhr, name, o, i in termine_am(a[1], ort, ab): print(f"{uhr or '—':>5} · {name[:110]}" + (f" · {o}" if o else ""))
+    elif a[0] == "spiele":
+        bis = a[a.index("--bis") + 1] if "--bis" in a else None
+        seit = a[a.index("--seit") + 1] if "--seit" in a else None
+        wer = a[a.index("--tor") + 1] if "--tor" in a else None
+        v = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit", "--tor") and a[k - 1] not in ("--bis", "--seit", "--tor")) or None
+        for d, z, liga, h, g, x, y, vm, tore in spiele(v, bis, seit, wer):
+            erg = f"{x}:{y}" if x is not None else "–"
+            print(f"{d} {z or ''} · {liga} · {h} – {g} {erg} {vm or ''}".rstrip() + (f" · {' · '.join(tore)}" if tore else ""))
     elif a[0] == "wo":
         zeit = a[a.index("--zeit") + 1] if "--zeit" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit")
