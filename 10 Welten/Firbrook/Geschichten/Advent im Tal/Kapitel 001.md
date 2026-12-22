@@ -814,7 +814,7 @@ Ilan sieht zu Simon. Simon sieht zur Hallendecke.
 
 Als sie fertig sind, hängt Linus die Schlüssel ans Brett zurück. „Du bist heute Abend nicht dabei?“
 
-„Nicht in der Sicherheitswache“, sagt Simon. „Meine Schwester bringt mich um, wenn ich den Laternenzug verpasse.“
+„Doch, ab fünf“, sagt Simon. „Esme kommt hoch.“
 
 *11:57 Uhr.*
 
