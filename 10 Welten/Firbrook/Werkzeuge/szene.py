@@ -388,7 +388,7 @@ def umfeld_teil(figs, ort, am_ort=""):
     return out
 
 
-ORTSARTEN = ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "organisation", "gewässer", "wald", "wiese", "gipfel", "pass")
+ORTSARTEN = ("betrieb", "verein", "bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "organisation", "gewässer", "wald", "wiese", "gipfel", "pass")
 
 
 def ort_db(ort):
@@ -401,6 +401,10 @@ def ort_db(ort):
             lage = [n for a, z, n in d["beziehungen"] if a == "liegt_in"]
             teile = [f"**{d['name']}** ({i}, {d['art']})"] + ([f"liegt in {', '.join(lage)}"] if lage else []) + \
                     ([f"Adresse {e['adresse'][0]}"] if e.get("adresse") else []) + ([f"Zeit {e['zeit'][0]}"] if e.get("zeit") else [])
+            if d["art"] == "betrieb":
+                fu = sorted({n for a, v, n in d["rueckwaerts"] if a == "fuehrt"}); ab = sorted({n for a, v, n in d["rueckwaerts"] if a == "arbeitet_bei"})
+                teile += ([f"geführt von {', '.join(fu)}"] if fu else []) + ([f"dort arbeiten {', '.join(ab)}"] if ab else []) + \
+                         ([f"Ruhetag {', '.join(e['ruhetag'])}"] if e.get("ruhetag") else [])
             out.append("- " + " · ".join(teile))
             leute = sorted({n for a, v, n in d["rueckwaerts"] if a in ("verbunden_mit", "liegt_an", "mitglied_von") and v.startswith("FB-P")})
             if leute: out.append(f"  - verbunden: {', '.join(leute[:15])}" + (f" (+{len(leute) - 15})" if len(leute) > 15 else ""))

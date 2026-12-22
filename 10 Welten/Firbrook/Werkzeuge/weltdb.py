@@ -13,7 +13,8 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py suche "<Wörter>" [--band B] [-n 10]   # Volltext über alle Abschnitte der Bände
   python3 weltdb.py wer "<Name>"             # alle Dinge, auf die ein Name passt (Mehrdeutigkeit sehen)
   python3 weltdb.py stand                    # Zahlen der Datenbank
-  python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen zu einem Ding (nur melden)
+  python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
+                                             # Adressen oder Ruhetagen (nur melden)
 
 Im Code:  import weltdb; db = weltdb.verbindung()   # baut neu, wenn nötig
           weltdb.finde("Simon Bartel") -> [ID, ...]; weltdb.ding(ID) -> dict; weltdb.suche(...)
@@ -22,7 +23,9 @@ Tabellen
   ding(id, art, name, notiz)               alles mit fester Kennung
   alias(name, id)                          Namen, Kurznamen, Kennungen (ohne Groß/klein)
   eigenschaft(id, schluessel, wert)        Felder der Stichwortnotizen und Register
-  beziehung(von, art, zu, quelle)          liegt_in, mitglied_von, wohnt_in_viertel, liegt_an, steht_auf, verbunden_mit …
+  beziehung(von, art, zu, quelle)          liegt_in, mitglied_von, wohnt_in_viertel, liegt_an, steht_auf, verbunden_mit,
+                                           fuehrt / arbeitet_bei (Person → Betrieb) …
+  Arten u. a. betrieb (FB-BT, aus Viertel-, Orts- und Themenbänden) und verein (FB-V, Buch der kleinen Vereine)
   abschnitt(nr, band, anker, ebene, von, bis, text) + abschnitt_fts (Volltext)
   fundstelle(id, band, anker, zeile)       wo ein Ding in den Bänden genannt wird
 """
@@ -39,7 +42,7 @@ DB = os.environ.get("FIRBROOK_WELTDB", os.path.join(HIER, "welt.db"))   # im Vau
 PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-S", "organisation": "FB-O",
            "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",
            "vereinsbrauch": "FB-F", "viertel": "FB-G", "teilgebiet": "FB-G", "dorf": "FB-G", "hof": "FB-G",
-           "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T"}
+           "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T", "betrieb": "FB-BT", "verein": "FB-V"}
 NATUR = "FB-N"
 
 
@@ -218,6 +221,9 @@ def bauen(still=False):
     for i, (_, art, n, _) in list(dinge.items()):
         if art == "termin" and n.lower() in feste: bez.append((i, "termin_von", feste[n.lower()], "Name"))
 
+    # Betriebe (Läden, Gasthäuser, Werkstätten …) aus den Viertel-, Orts- und Themenbänden, Vereine aus dem Buch der kleinen Vereine
+    betriebe_lesen(ding, aliase, eig, bez, dinge, K)
+
     # Abschnitte und Volltext
     nr = 0; abschn = []
     for datei in sorted(glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md"))):
@@ -320,6 +326,105 @@ def bauen(still=False):
         print(f"welt.db gebaut in {(dt.datetime.now() - t0).seconds} s: {len(dinge)} Dinge, {len(set(aliase))} Namen, "
               f"{len(eig)} Eigenschaften, {len(set(bez))} Beziehungen, {len(abschn)} Abschnitte, {len(fund)} Fundstellen; "
               f"neue Kennungen {K.neu} → {DB}")
+
+
+TYPWORT = re.compile(r"(?i)\b(Bäckerei|Backstube|Metzgerei|Konditorei|Confiserie|Café|Kaffeehaus|Rösterei|Gasthaus|Gasthof|Wirtshaus|Wirtsstube|Hotel|Pension|"
+                     r"Herberge|Bar|Kneipe|Pub|Weinstube|Brauerei|Brauhaus|Brennerei|Destille|Buchhandlung|Boutique|Laden|Kiosk|Apotheke|Drogerie|"
+                     r"Manufaktur|Werkstatt|Schreinerei|Tischlerei|Schmiede|Glasbläserei|Töpferei|Goldschmiede|Uhrmacher\w*|Schneiderei|"
+                     r"Schuhmacherei|Kerzenzieherei|Schnitzerei|Imbiss|Restaurant|Bistro|Stube|Käserei|Salon|Friseur\w*|Optiker|Sparkasse|"
+                     r"Markt|Supermarkt|Fischhandel|Räucherei|Gärtnerei|Blumen\w*|Werft|Bootsbau\w*|Sägewerk|Mühle|Garage|Tankstelle|Hofladen|"
+                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
+BETRIEB_BAENDE = re.compile(r"^(Viertelband_|Ortsband_|Themenband_Wirtschaft|Themenband_Kultur|Themenband_Land|Buch_der_Menschen)")
+FUEHRT = re.compile(r"(?i)\b(Inhaber\w*|Wirt\b|Wirtin|Wirte|führt\w*|Chef\w*|Besitzer\w*|gehört|Leiter\w*|Meister\w*)\b")
+RUHE = re.compile(r"(?i)\bRuhetag(?:e)? (?:ist )?(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)|\b(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags)(?:nachmittags?)? (?:zu|geschlossen)\b")
+
+
+def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
+    personen = {a: i for a, i in aliase if i.startswith("FB-P") and " " in a}
+    strassen = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art in ("straße", "platz")}
+    vorhanden = {a: i for a, i in aliase if not i.startswith(("FB-P", "FB-T", "FB-A"))}
+    adr_rx = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b")
+    gefunden = {}
+    for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(datei)[:-3]
+        if not BETRIEB_BAENDE.match(band): continue
+        strasse = None
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^#{2,4}\s+(.+?)\s*$", z)
+            if h: strasse = strassen.get(re.sub(r"^\d+[.\d]* · ", "", h[1]).strip().lower()); continue
+            m = re.match(r"^\s*-\s+\*\*([^*]{3,60})\*\*(.*)$", z)
+            if not m: continue
+            name = re.sub(r"\s+", " ", m[1]).strip(" ,.:;")
+            if name.lower() in personen or not TYPWORT.search(name) or re.match(r"(?i)^(Läden|Filialen|Wochenmarkt|Markt)$", name): continue
+            if re.fullmatch(r"[A-ZÄÖÜ][\wäöüß-]+", name) and TYPWORT.fullmatch(name): continue   # nur die Gattung („Apotheke“, „Wirtshaus“)
+            ort_ = re.sub(r"^(Am|Im|Zum|Zur|An der|In der) ", "", name).lower()
+            if re.match(r"^(Am|Im|An der|In der) ", name): continue   # Lage- oder Zeitangaben („Am Nachmittag“, „Im Pflegeheim“)
+            if not [w for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]+", name) if not TYPWORT.fullmatch(w) and w not in ("Zum", "Zur", "Café")]: continue
+            i = vorhanden.get(name.lower()) or K.hole("FB-BT", name.lower())
+            if i not in dinge: ding(i, "betrieb", name, band)
+            else: aliase.append((name.lower(), i))
+            gefunden[name.lower()] = i
+            eig.append((i, "quelle", band))
+            rest = m[2]
+            if strasse: bez.append((i, "liegt_an", strasse, band))
+            for am in adr_rx.finditer(rest[:120]):
+                eig.append((i, "adresse", f"{am[1]} {am[2]}"))
+            for r in RUHE.finditer(rest):
+                eig.append((i, "ruhetag", (r[1] or r[2]).lower().rstrip("s").replace("tag", "tag") + ("" if (r[1] or r[2]).endswith("s") else "")))
+            for pn in re.findall(r"\*\*([^*]{5,50})\*\*", rest):
+                pi = personen.get(re.sub(r"^(Dr\.|Prof\.)\s+", "", pn.strip()).lower()) or personen.get(pn.strip().lower())
+                if not pi: continue
+                vor = rest[:rest.find("**" + pn)][-60:]
+                angestellt = re.search(r"(?i)angestellt|mitarbeit|kellner|aushilf|lehrling|azubi|auszubild|verkäufer|bedienung", vor[-30:])
+                bez.append((pi, "arbeitet_bei" if angestellt else "fuehrt" if FUEHRT.search(vor) or rest.find("**" + pn) < 25 else "arbeitet_bei", i, band))
+    # Personeneinträge „**Name (Alter), Rolle**“: Rolle nennt einen Betrieb → arbeitet_bei / fuehrt
+    namen = sorted(gefunden.items(), key=lambda x: -len(x[0]))
+    eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?) \(\d+\),\s*([^*]+)\*\*")
+    for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(datei)[:-3]
+        for z in _lies(datei).split("\n"):
+            e = eintrag.match(z)
+            if not e: continue
+            pi = personen.get(e[1].strip().lower())
+            if not pi: continue
+            rolle = e[2].strip().lower()
+            for n, i in namen:
+                if n in rolle:
+                    danach = z[e.end():e.end() + 90]
+                    angestellt = re.search(r"(?i)angestellt|kellner|aushilf|lehrling|auszubild|bedienung", rolle + " " + danach)
+                    bez.append((pi, "fuehrt" if not angestellt and (FUEHRT.search(rolle) or FUEHRT.search(danach)) else "arbeitet_bei", i, band)); break
+    # Bereinigen: Nachname im Betriebsnamen → führt; wer einen Betrieb führt, arbeitet dort nicht zusätzlich
+    pname = {i: n for n, i in personen.items()}
+    bname = {i: n for n, i in gefunden.items()}
+    neu = []
+    for v, art, zu, q in bez:
+        if art == "arbeitet_bei" and v in pname and zu in bname and pname[v].split()[-1] in bname[zu].split():
+            art = "fuehrt"
+        neu.append((v, art, zu, q))
+    fuehrt = {(v, zu) for v, art, zu, q in neu if art == "fuehrt"}
+    bez[:] = [x for x in neu if not (x[1] == "arbeitet_bei" and (x[0], x[2]) in fuehrt)]
+    # Vereine: Übersichtstabelle des Buchs der kleinen Vereine
+    datei = os.path.join(B, "Buch_der_kleinen_Vereine.md")
+    text = _lies(datei); band = "Buch_der_kleinen_Vereine"
+    vereine = {}
+    for z in text.split("\n"):
+        c = _zellen(z) if z.startswith("|") else []
+        if len(c) >= 4 and re.fullmatch(r"\d+", c[0].strip()):
+            name = re.sub(r"\*\*|\[\[|\]\]", "", c[1]).split("|")[-1].strip()
+            i = vorhanden.get(name.lower()) or K.hole("FB-V", name.lower())
+            if i not in dinge: ding(i, "verein", name, band)
+            vereine[name] = i
+            eig.extend(((i, "bereich", c[2].strip()), (i, "ort", c[3].strip()), (i, "quelle", band)))
+    # Mitglieder: fett genannte Personen im Abschnitt des Vereins
+    akt = None
+    for z in text.split("\n"):
+        h = re.match(r"^###\s+(.+?)\s*$", z)
+        if h: akt = vereine.get(h[1].strip()); continue
+        if re.match(r"^##\s", z): akt = None; continue
+        if not akt: continue
+        for pn in re.findall(r"\*\*([^*(]{5,50}?)(?: \(\d+\))?\*\*", z):
+            pi = personen.get(pn.strip().lower())
+            if pi: bez.append((pi, "mitglied_von", akt, band))
 
 
 def _veraltet():
@@ -487,6 +592,17 @@ def pruefen():
                 if jahre and str(jahr) not in z and not (min(jahre) - 5 <= int(jahr) <= max(jahre) + 5) and (i, jahr) not in gemeldet:
                     gemeldet.add((i, jahr)); name = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
                     out.append(f"Baujahr weicht ab: {name} ({i}) laut Gebäudeführer {z}; [[{band}#{anker}]] nennt {jahr}")
+    # 6 Betriebe: mehrere, die ihn führen; mehrere Adressen; verschiedene Ruhetage
+    for i, n, wer in db.execute("""select d.id, d.name, group_concat(distinct p.name) from beziehung b join ding d on d.id=b.zu join ding p on p.id=b.von
+                                    where b.art='fuehrt' and d.art='betrieb' group by d.id having count(distinct b.von) > 1"""):
+        out.append(f"Betrieb mit mehreren, die ihn führen: {n} ({i}): {wer}")
+    for schl, text in (("adresse", "Adressen"), ("ruhetag", "Ruhetage")):
+        for i, n, w in db.execute(f"""select d.id, d.name, group_concat(distinct e.wert) from eigenschaft e join ding d on d.id=e.id
+                                      where e.schluessel='{schl}' and d.art='betrieb' group by d.id having count(distinct e.wert) > 1"""):
+            out.append(f"Betrieb mit verschiedenen {text}: {n} ({i}): {w}")
+    for i, n, w in db.execute("""select p.id, p.name, group_concat(distinct d.name) from beziehung b join ding p on p.id=b.von join ding d on d.id=b.zu
+                                 where b.art='fuehrt' and d.art='betrieb' group by p.id having count(distinct b.zu) > 1"""):
+        out.append(f"Person führt mehrere Betriebe (gewollt?): {n} ({i}): {w}")
     for (i, einheit), w in sorted(werte.items()):
         if len(w) > 1:
             # derselbe Band, jeder Wert in einem anderen Abschnitt: verschiedene Bezugsgrößen (z. B. ohne und mit SEG), kein Widerspruch
