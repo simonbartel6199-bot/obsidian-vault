@@ -1029,6 +1029,54 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+SONNE_DA = re.compile(r"\b(?:Sonne (?:scheint|steht|blendet|wärmt|brennt|fällt|liegt)|Sonnenlicht|Sonnenstrahl\w*|Sonnenschein|in der Sonne|"
+                      r"im Sonnenlicht|die Sonne auf)\b")
+DUNKEL = re.compile(r"\b(?:stockdunkel|stockfinster|es ist (?:noch |schon )?(?:dunkel|finster)|draußen (?:ist es )?(?:noch |schon )?dunkel|"
+                    r"wird (?:es )?dunkel|im Dunkeln|Dunkelheit|Nacht über)\b")   # Umgebung, nicht ein Gegenstand („Leuchte noch dunkel“)
+DAEMMER = re.compile(r"\b(?:Dämmerung|dämmert|Zwielicht|Abendrot|Morgenrot|blaue Stunde|Abenddämmerung|Morgendämmerung)\b")
+DRINNEN = re.compile(r"\b(?:Keller|Schlafzimmer|Vorhang|Vorhänge|Rollladen|Kammer|Stollen|Tunnel|Schrank|Kino|Saal|Flur|Treppenhaus|Halle|"
+                     r"Rauch|Qualm|Nebel|Schneesturm|Lampe|Licht aus|ohne Licht|Augen)\b")
+
+
+def licht(zeilen, ort, zeitpunkt=None):
+    """Licht im Text gegen den Sonnenstand zur Zeit des Strangs (sonne.py; am nächsten Ort mit Horizont auch die Grate):
+    Sonne scheint, obwohl Nacht oder die Sonne hinter den Graten ist; es ist dunkel am hellen Tag (nicht drinnen, nicht im
+    Rauch); Dämmerung weit weg von der Dämmerung. Wörtliche Rede ausgenommen."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import sonne, weltdb, math
+    except Exception:
+        return []
+    tg = sonne.tagesgang(zeitpunkt.date())["_min"]; m = zeitpunkt.hour * 60 + zeitpunkt.minute
+    nacht = m < tg["daemmerung_von"] - 20 or m > tg["daemmerung_bis"] + 20
+    tag = tg["aufgang_von"] + 30 < m < tg["aufgang_bis"] - 30
+    nah = min(abs(m - tg["daemmerung_von"]), abs(m - tg["aufgang_von"]), abs(m - tg["aufgang_bis"]), abs(m - tg["daemmerung_bis"]))
+    grat = None
+    p = weltdb.lage(ort.split(",")[0]) if ort else None
+    if p:
+        o_, d_ = min(((o, math.dist(p, xy)) for o, xy in sonne.ORTE.items()), key=lambda x: x[1])
+        if d_ < 1500:
+            a_, b_ = sonne.zeiten(o_, zeitpunkt.date())
+            hm = lambda s: int(s.split(":")[0]) * 60 + int(s.split(":")[1])
+            grat = (o_, None, None) if not a_ else (o_, hm(a_), hm(b_))
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            if re.search(r"\b(?:morgen|gestern|später|früher|wird|würde|im Sommer|erinnert|denkt)\b", s): continue
+            if SONNE_DA.search(s):
+                if nacht or m < tg["aufgang_von"] - 10 or m > tg["aufgang_bis"] + 10:
+                    out.append((i, f"Licht: Sonne im Text, um {zeitpunkt:%H:%M} ist die Sonne nicht über dem Horizont (Aufgang {sonne.tagesgang(zeitpunkt.date())['aufgang']}, Untergang {sonne.tagesgang(zeitpunkt.date())['untergang']})"))
+                elif grat and (grat[1] is None or not (grat[1] - 15 <= m <= grat[2] + 15)):
+                    out.append((i, f"Licht: Sonne im Text, am {grat[0]} ist die Sonne um {zeitpunkt:%H:%M} hinter den Graten "
+                                   + (f"(über den Graten {grat[1] // 60}:{grat[1] % 60:02d}–{grat[2] // 60}:{grat[2] % 60:02d})" if grat[1] is not None else "(an diesem Tag keine Sonne)")))
+            if DUNKEL.search(s) and tag and not DRINNEN.search(s):
+                out.append((i, f"Licht: dunkel im Text, um {zeitpunkt:%H:%M} ist heller Tag (Aufgang {sonne.tagesgang(zeitpunkt.date())['aufgang']}, Untergang {sonne.tagesgang(zeitpunkt.date())['untergang']})"))
+            if DAEMMER.search(s) and nah > 45:
+                out.append((i, f"Licht: Dämmerung im Text, um {zeitpunkt:%H:%M} ist keine Dämmerung (Morgen {sonne.tagesgang(zeitpunkt.date())['daemmerung']}–{sonne.tagesgang(zeitpunkt.date())['aufgang']}, Abend {sonne.tagesgang(zeitpunkt.date())['untergang']}–{sonne.tagesgang(zeitpunkt.date())['daemmerung_ende']})"))
+    return out
+
+
 AUSGERUHT = re.compile(r"\b(?:ausgeschlafen|ausgeruht|erholt|frisch wie)\b")
 
 
@@ -1068,7 +1116,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
