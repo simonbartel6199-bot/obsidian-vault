@@ -1963,13 +1963,13 @@ def _advent1(j):
 
 def betrieb(verkehr, zeit, linie=""):
     """Fährt der Verkehr zur Zeit (datetime)? → (takt in Minuten oder None, Text). Straßenbahn und Bahn nach Takt,
-    Seilbahn nach Betriebszeiten (Winter Mitte Dezember bis Ostern, Sommer Mai bis Oktober, Advent Fr/Sa bis 21 Uhr)."""
+    Seilbahn nach Betriebszeiten (Winter vom 1. Advent bis Ostern, Sommer Mai bis Oktober, Advent Fr/Sa bis 21 Uhr)."""
     db = verbindung(); m = zeit.hour * 60 + zeit.minute; wt = str(zeit.weekday())
     if verkehr == "Seilbahn":
         j = zeit.year; tag = zeit.date()
-        winter = tag >= dt.date(j, 12, 15) or tag <= _ostern(j)
+        winter = tag >= _advent1(j) or tag <= _ostern(j)
         sommer = 5 <= zeit.month <= 10
-        if not (winter or sommer): return None, "außerhalb der Saison (Winter Mitte Dezember bis Ostern, Sommer Mai bis Oktober)"
+        if not (winter or sommer): return None, "außerhalb der Saison (Winter vom 1. Advent bis Ostern, Sommer Mai bis Oktober)"
         bis = 16 * 60 + 30 if winter else 17 * 60 + 30
         if _advent1(j) <= tag <= dt.date(j, 12, 24) and zeit.weekday() in (4, 5): bis = 21 * 60
         return (10, f"Betrieb 8:30 bis {bis // 60}:{bis % 60:02d} Uhr") if 8 * 60 + 30 <= m <= bis else (None, f"Betrieb nur 8:30 bis {bis // 60}:{bis % 60:02d} Uhr")

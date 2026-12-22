@@ -359,7 +359,7 @@ Das ganze Hochgebirge außerhalb der Gemeindegebiete ist seit 1984 Nationalpark,
 
 **Am Sonntag** fährt die erste Straßenbahn um sieben, und am Wochenende ist sie tagsüber in der Stadt kostenlos.
 
-**Im Winter**, von Mitte Dezember bis Ostern, fährt die Bergbahn von halb neun bis halb fünf, und an der Bergstation steht der Pistendienst der Bergwacht von der ersten Bahn bis Liftschluss.
+**Im Winter**, vom ersten Advent bis Ostern, fährt die Bergbahn von halb neun bis halb fünf; von Mitte Dezember an, wenn die Skisaison beginnt, steht an der Bergstation der Pistendienst der Bergwacht von der ersten Bahn bis Liftschluss.
 
 **Im Advent** gehen mit der Dämmerung die Lichter an und brennen bis elf. Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz. Nachts räumt der Winterdienst den Platz, bevor die Buden öffnen. Freitags und samstags fährt die Bergbahn bis neun, sonntags bleiben die Läden zu.
 

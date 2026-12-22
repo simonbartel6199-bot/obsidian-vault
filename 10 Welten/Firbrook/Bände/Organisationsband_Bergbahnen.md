@@ -276,7 +276,8 @@
 
 | Wann | Was |
 |---|---|
-| **Mitte Dezember** | Saisonbeginn, wenn Schnee liegt; Unterweisung aller Saisonkräfte vorher |
+| **1. Advent** | Winterbetrieb der Bahn, 8:30 bis 16:30 Uhr |
+| **Mitte Dezember** | Saisonbeginn der Pisten und Lifte, wenn Schnee liegt; Unterweisung aller Saisonkräfte vorher |
 | **Advent** | Sternfahrt freitags und samstags |
 | **Ostern** | Saisonende Winter; Talabfahrt meist schon ab Mitte März zu |
 | **April** | Revision, zwei Wochen Stillstand |
