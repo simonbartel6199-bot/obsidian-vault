@@ -1348,6 +1348,60 @@ def schlaf(zeilen, zeitpunkt=None):
     return out
 
 
+RAUMART = ["Balkon", "Dachterrasse", "Terrasse", "Loggia", "Wintergarten", "Garten", "Keller", "Kellerraum", "Dachboden", "Garage",
+           "Carport", "Sauna", "Pool", "Whirlpool", "Gästezimmer", "Arbeitszimmer", "Esszimmer", "Waschküche", "Speisekammer",
+           "Ankleide", "Kinderzimmer", "Hobbyraum", "Proberaum", "Werkstatt"]
+_RAUM_RX = re.compile(r"\b(?:auf den|auf dem|auf die|auf der|im|in den|in die|in der|ins|aus dem|aus der|vom|von der|zum|zur|"
+                      r"durch den|durch die|durch das)\s+(?:[a-zäöüß]+(?:e|en|er|es|em)\s+)?(" + "|".join(sorted(RAUMART, key=len, reverse=True)) + r")\b")
+ZUHAUSE = re.compile(r"\b(?:zu Hause|zuhause|daheim|nach Hause|in (?:ihrer|seiner) Wohnung|in (?:ihrem|seinem) Haus)\b")
+
+
+def _haus_band(ort):
+    """Haus- oder Wohnungsbuch zum Ort; beim Titel zählt nur der Teil vor dem Komma („Zunftgasse 14, Dachgeschoss“)."""
+    band = hausbuch(ort or "")[0]
+    if band or not ort: return band
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
+        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", lies(datei).split("\n", 1)[0]).split(",")[0].strip()
+        tok = re.findall(r"[\wäöüß]+", titel)
+        if tok and all(w.lower() in ort.lower() for w in tok): return os.path.basename(datei)[:-3]
+    return None
+
+
+def _hat_raum(band, wort):
+    """Nennt das Haus- oder Wohnungsbuch den Raum (nicht nur verneint: „kein Balkon“, „ohne Garten“)?"""
+    t = lies(os.path.join(B, band + ".md"))
+    treffer = [m.start() for m in re.finditer(wort.lower(), t.lower())]   # auch in Zusammensetzungen: Gewölbekeller, Kellerabteil
+    return any(not re.search(r"\b(?:kein\w*|ohne|nicht|weder|noch nie)\b[^.]{0,25}$", t[max(0, p - 30):p].lower()) for p in treffer)
+
+
+def raeume(zeilen, ort):
+    """Räume und Häuser: eine Figur ist in einem Raum (Balkon, Keller, Garage, Gästezimmer …), den das Haus laut Haus- oder
+    Wohnungsbuch nicht hat. Haus: der Ort des Strangs, sonst bei „zu Hause“, „daheim“ die Wohnung der einen genannten Figur."""
+    hb_ort = _haus_band(ort)
+    heim = {}
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        for n in weltdb.SIEBEN:
+            pid = weltdb.finde(n)[:1]
+            r = db.execute("select d.name from beziehung b join ding d on d.id=b.zu where b.von=? and b.art='wohnt_in'", (pid[0],)).fetchone() if pid else None
+            if r: heim[n.split()[0]] = _haus_band(r[0])
+    except Exception:
+        pass
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            m = _RAUM_RX.search(s)
+            if not m: continue
+            band = hb_ort
+            if ZUHAUSE.search(s):
+                wer = [v for v in heim if re.search(r"\b" + v + r"\b", s)]
+                if len(wer) == 1 and heim[wer[0]]: band = heim[wer[0]]
+            if band and not _hat_raum(band, m[1]):
+                out.append((i, f"Raum: „{m[1]}“ – das Haus hat laut [[{band}]] keinen ({_kurz(s, 90)})"))
+    return out
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -1362,7 +1416,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen) + raeume(zeilen, ort)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
