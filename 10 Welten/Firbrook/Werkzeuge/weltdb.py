@@ -547,7 +547,12 @@ def bauen(still=False):
         band = os.path.basename(datei)[:-3]; gebiet = None; im_aussen = False; unter = None
         for z in _lies(datei).split("\n"):
             h = re.match(r"^##\s+(.+?)\s*$", z)
-            if h: gebiet = gebiete.get(h[1].strip().lower()); im_aussen = h[1].strip() == "Außengebiete"; unter = None; continue
+            if h:
+                gebiet = gebiete.get(h[1].strip().lower()); im_aussen = h[1].strip() == "Außengebiete"; unter = None
+                # „Im Wald an der Passstraße West“ (die Hütte des Einsiedlers, Simon 22.12.2026: „die Hütte wird Wohnort“) → Außengebiet West
+                hr = re.search(r"^Im Wald .*\b(Nord|Ost|Süd|West)$", h[1].strip())
+                if not gebiet and hr: gebiet = aussen.get(hr[1])
+                continue
             h3 = re.match(r"^###\s+(.+?)\s*$", z)
             if h3:
                 if im_aussen: unter = h3[1].strip()
@@ -3652,6 +3657,7 @@ GEDECKT = []   # [(befund, [(nr, abschnitt, element)])] aus dem letzten pruefen(
 LEER_ERLAUBT = {"rennergebnis": "erst gefüllt, wenn bis zur Zeit der Geschichte ein Rennen gelaufen ist"}
 FARBE_LEER = {"Reisemobil", "Enyaq", "Rafale", "Gimli", "Bonneville"}   # Simon, 22.12.2026: „Wir lasses es leer“
 FTS = ("abschnitt_fts",)
+ABSCHNITT_ARBEIT = ("Bei den Stadtwerken", "Motorsport")   # Abschnitte des Buchs der Menschen nach Arbeitsplatz: Wohnort nicht Pflicht
 
 
 def selbst():
@@ -3746,9 +3752,12 @@ def selbst():
     for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='rolle' and trim(e.wert)!='')"):
         H(T, f"Person {n}: keine Rolle")
     bdm = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(B, "Buch_der_Menschen*.md")))   # nur Personen mit eigenem Eintrag
+    # Wer unter seinem Arbeitsplatz steht, braucht keinen Wohnort; er bekommt einen, wenn die Geschichte ihn braucht (Simon, 22.12.2026: „Option A“)
     for (i, n) in db.execute("""select distinct d.id, d.name from ding d join fundstelle f on f.id=d.id and f.band like 'Buch_der_Menschen%'
                                where d.art='person' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('wohnt_in','wohnt_in_viertel'))"""):
         if f"**{n} (" not in bdm: continue
+        if db.execute("select 1 from fundstelle where id=? and band like 'Buch_der_Menschen%' and anker in (" + ",".join("?" * len(ABSCHNITT_ARBEIT)) + ")",
+                      (i, *ABSCHNITT_ARBEIT)).fetchone(): continue
         H(T, f"Person {n} (Buch der Menschen): kein Wohnort")
     for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from lage l where l.id=d.id)"):
         H(T, f"Bauwerk {n}: kein Punkt auf dem Stadtplan")

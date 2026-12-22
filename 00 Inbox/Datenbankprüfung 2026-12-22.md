@@ -13,7 +13,7 @@ tags: [pruefbericht, datenbank]
 | 1 Links | 0 | 0 |
 | 2 Werkzeuge | 0 | 0 |
 | 3 Verknüpfungen | 0 | 1 |
-| 4 Vollständigkeit | 0 | 170 |
+| 4 Vollständigkeit | 0 | 140 |
 | 5 Aus der Geschichte | 0 | 0 |
 
 ## 3 Verknüpfungen
@@ -97,14 +97,10 @@ tags: [pruefbericht, datenbank]
 - Person Abt Ciarán: kein Alter und kein Geburtsjahr
 - Person Achille Bouvier: kein Alter und kein Geburtsjahr
 - Person Aelis: kein Alter und kein Geburtsjahr
-- Person Aengus Hackett (Buch der Menschen): kein Wohnort
 - Person Ailsa Ramsden: kein Alter und kein Geburtsjahr
 - Person Alasdair Napier: kein Alter und kein Geburtsjahr
 - Person Alastair MacGlashan: kein Alter und kein Geburtsjahr
 - Person Alister Scott: kein Alter und kein Geburtsjahr
-- Person Aliza Le Meur (Buch der Menschen): kein Wohnort
-- Person Arianwen Mahmoud (Buch der Menschen): kein Wohnort
-- Person Artie Sabbagh (Buch der Menschen): kein Wohnort
 - Person Arvid Bjarnason: kein Alter und kein Geburtsjahr
 - Person Augusta Powell: kein Alter und kein Geburtsjahr
 - Person Aymeric: kein Alter und kein Geburtsjahr
@@ -112,29 +108,16 @@ tags: [pruefbericht, datenbank]
 - Person Bruder Daithí: kein Alter und kein Geburtsjahr
 - Person Bruder Diarmuid: kein Alter und kein Geburtsjahr
 - Person Bruder Fergan: kein Alter und kein Geburtsjahr
-- Person Caelan Mondschein (Buch der Menschen): kein Wohnort
 - Person Caelan Powell: kein Alter und kein Geburtsjahr
-- Person Carlotta Babineau (Buch der Menschen): kein Wohnort
 - Person Catriona Basset: kein Alter und kein Geburtsjahr
 - Person Cattavo: kein Alter und kein Geburtsjahr
-- Person Cedrik Laflamme (Buch der Menschen): kein Wohnort
-- Person Ciara Ramos (Buch der Menschen): kein Wohnort
 - Person Clarisse Parent: kein Alter und kein Geburtsjahr
-- Person Coilín Wheeler (Buch der Menschen): kein Wohnort
-- Person Coralie Pengelly (Buch der Menschen): kein Wohnort
-- Person Cynwrig Laurentius (Buch der Menschen): kein Wohnort
 - Person Dagodubnos: kein Alter und kein Geburtsjahr
-- Person Damhnait Spencer (Buch der Menschen): kein Wohnort
-- Person Dara Hunt (Buch der Menschen): kein Wohnort
 - Person Dione De Smet: kein Alter und kein Geburtsjahr
 - Person Donalda Murray: kein Alter und kein Geburtsjahr
-- Person Enda Poulin (Buch der Menschen): kein Wohnort
-- Person Enid Breton (Buch der Menschen): kein Wohnort
 - Person Florent: kein Alter und kein Geburtsjahr
-- Person Floyd Wahl (Buch der Menschen): kein Wohnort
 - Person Fürst Viridomaros: kein Alter und kein Geburtsjahr
 - Person Ghislaine de la Haye: kein Alter und kein Geburtsjahr
-- Person Giles Nicholas (Buch der Menschen): kein Wohnort
 - Person Hamish: kein Alter und kein Geburtsjahr
 - Person Hamon: kein Alter und kein Geburtsjahr
 - Person Henrik Strand: kein Alter und kein Geburtsjahr
@@ -142,7 +125,6 @@ tags: [pruefbericht, datenbank]
 - Person Ian Gordon: kein Alter und kein Geburtsjahr
 - Person Iestyn MacEachern: kein Alter und kein Geburtsjahr
 - Person Josce: kein Alter und kein Geburtsjahr
-- Person Kynan Ducharme (Buch der Menschen): kein Wohnort
 - Person Laoghaire Ó Conchobhair: kein Alter und kein Geburtsjahr
 - Person Leopold Malet: kein Alter und kein Geburtsjahr
 - Person Lewis Hrafnsson: kein Alter und kein Geburtsjahr
@@ -151,38 +133,26 @@ tags: [pruefbericht, datenbank]
 - Person Meister Barthélemy: kein Alter und kein Geburtsjahr
 - Person Meister Richer: kein Alter und kein Geburtsjahr
 - Person Meister Rotrou: kein Alter und kein Geburtsjahr
-- Person Mona Berger (Buch der Menschen): kein Wohnort
 - Person Muiris Ó Súilleabháin: kein Alter und kein Geburtsjahr
 - Person Murdo: kein Alter und kein Geburtsjahr
-- Person Murron Soares (Buch der Menschen): kein Wohnort
 - Person Mutter Hortense: kein Alter und kein Geburtsjahr
 - Person Myrddin Lewis: kein Alter und kein Geburtsjahr
 - Person Naoise Fitzgerald: kein Alter und kein Geburtsjahr
-- Person Nikodemus Xenakis (Buch der Menschen): kein Wohnort
 - Person Normand Thibodeau: kein Alter und kein Geburtsjahr
-- Person Ornella Flanagan (Buch der Menschen): kein Wohnort
-- Person Perrine Prieto (Buch der Menschen): kein Wohnort
 - Person Rian Edwards: kein Alter und kein Geburtsjahr
 - Person Ronald Baird: kein Alter und kein Geburtsjahr
 - Person Ronja Albrecht: keine Rolle
-- Person Ruadhar Pierre (Buch der Menschen): kein Wohnort
 - Person Ruaridh Munro: kein Alter und kein Geburtsjahr
 - Person Setanta Howell: kein Alter und kein Geburtsjahr
-- Person Shani Abendroth (Buch der Menschen): kein Wohnort
 - Person Sheila Giffard: kein Alter und kein Geburtsjahr
 - Person Steinmetz Cináed: kein Alter und kein Geburtsjahr
-- Person Steven Krapp (Buch der Menschen): kein Wohnort
 - Person Säumerin Ríona: kein Alter und kein Geburtsjahr
-- Person Tali McInnes (Buch der Menschen): kein Wohnort
 - Person Tasgetios: kein Alter und kein Geburtsjahr
-- Person Tiernan Emerson (Buch der Menschen): kein Wohnort
 - Person Tudwal: kein Alter und kein Geburtsjahr
 - Person Vaughan Davis: kein Alter und kein Geburtsjahr
-- Person Verity Jacquet (Buch der Menschen): kein Wohnort
 - Person Waleran: kein Alter und kein Geburtsjahr
 - Person Wendel Gethin: kein Alter und kein Geburtsjahr
 - Person Winifred FitzHamon: kein Alter und kein Geburtsjahr
-- Person Éadaoin Farouk (Buch der Menschen): kein Wohnort
 - Straße Diviciacosstraße: kein Punkt auf dem Stadtplan
 - Straße Gervaiskai und Idriskai: kein Punkt auf dem Stadtplan
 - Straße Miners' Step: kein Punkt auf dem Stadtplan
