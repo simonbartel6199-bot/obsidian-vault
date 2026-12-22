@@ -645,14 +645,35 @@ def stand_teil(figs, t, ort):
                 if z.strip() == "---": break
                 strang_z.append(z)
             andere = [n.split()[0] for n in weltdb.SIEBEN if n.split()[0] != vorname(f)]
+            vg = weltdb.vornamen_geschlecht(); ich = vorname(f); gs = vg.get(ich)
+            pron = {"w": r"\b(?:[Ss]ie|ihr|ihre[mnrs]?)\b", "m": r"\b(?:[Ee]r|sein|seine[mnrs]?|ihm|ihn)\b"}.get(gs)
+            bezug = []   # wer zuletzt beim Namen genannt war
             for satz in FA.SATZ.split(FA.ohne_rede(" ".join(strang_z))):
-                if vorname(f) not in satz or any(re.search(r"\b" + a_ + r"\b", satz) for a_ in andere): continue   # nur Sätze, die allein sie nennen
+                genannt = [n for n in vg if n in satz and re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", satz)]
+                ueber = ""
+                if genannt:
+                    bezug = genannt
+                    if ich not in genannt or any(re.search(r"\b" + a_ + r"\b", satz) for a_ in andere): continue   # nur Sätze, die allein sie nennen
+                elif (pron and bezug == [ich] and re.search(pron, satz) and not HANTIEREN.search(satz)
+                      and (TRAGEN.search(satz) or any(IN_KLEID.search(satz[:mk.start()]) for mk in kl_rx.finditer(satz)))):
+                    ueber = ", über „" + ("sie" if gs == "w" else "er") + "“"   # Satz ohne Namen, Pronomen auf die zuletzt allein Genannte
+                else: continue
                 for mk in kl_rx.finditer(satz):
                     w = mk[1].lower(); treffer = [n for low, n in schrank if w in low or re.sub(r"(en|n|s|e)$", "", w) in low]
-                    eintrag = f"{mk[1]} ({kap_.split(',')[-1].strip()}, Strang {nr_})" + (f" → {treffer[0][:50]}" if len(treffer) == 1 else "")
+                    eintrag = f"{mk[1]} ({kap_.split(',')[-1].strip()}, Strang {nr_}{ueber})" + (f" → {treffer[0][:50]}" if len(treffer) == 1 else "")
                     if eintrag not in gesehen: gesehen.append(eintrag)
-        if gesehen: out.append(f"  - Kleidung heute: " + " · ".join(gesehen[:8]))
+        kopf_ = [g for g in gesehen if g.startswith(vorname(f) + ":")]
+        rest_ = [g for g in gesehen if g not in kopf_]
+        if gesehen: out.append(f"  - Kleidung heute: " + " · ".join(kopf_ + rest_[-10:]))
     return out
+
+
+# Sätze ohne Namen zählen nur, wenn sie vom Tragen sprechen, nicht vom Hantieren mit Kleidung (Laden, Haken, Bügel)
+TRAGEN = re.compile(r"\b(?:trägt|trug|anhat|hat\b[^.]{0,40}\ban|zieht\b[^.]{0,60}\b(?:an|über|zu|hoch|tiefer|enger)\b|schlüpft|"
+                    r"steckt in|knöpft|schnürt|setzt\b[^.]{0,40}\bauf)\b", re.I)
+IN_KLEID = re.compile(r"\b(?:in|unter|mit) (?:der|dem|den|ihrer|ihrem|ihren|seiner|seinem|seinen|einer|einem)(?: [\wäöüß-]+){0,2} $", re.I)
+HANTIEREN = re.compile(r"\b(?:nimmt|legt|stellt|hängt|hält|faltet|reicht|bügelt|verkauft|zeigt|Puppe|Bügel|Kabine|Schaufenster|Regal|"
+                       r"Haken|Ständer|Größe)\b")
 
 
 def paket(zeit, ort, figuren):

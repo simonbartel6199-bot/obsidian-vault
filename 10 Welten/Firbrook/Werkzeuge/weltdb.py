@@ -1731,6 +1731,22 @@ def lage(name):
     return None
 
 
+_VG = None
+
+
+def vornamen_geschlecht():
+    """Vorname → "w" oder "m" aus dem Namensregister (Abschnitte „Vornamen weiblich“ und „Vornamen männlich“)."""
+    global _VG
+    if _VG is not None: return _VG
+    _VG = {}; art = None
+    for z in _lies(os.path.join(B, "Namensregister_neutral.md")).split("\n"):
+        if z.startswith("## "): art = "w" if "Vornamen weiblich" in z else "m" if "Vornamen männlich" in z else None; continue
+        if not art: continue
+        for n in re.findall(r"(?:^|[:,]\s*)([A-ZÄÖÜÉÈÁÍÓÚ][\wäöüßéèëêçñáíóúœ'’-]+)(?=\s*(?:\*\*\(\d+\)\*\*)?\s*(?:,|$))", re.sub(r"^\*[^*]+\*\s*", "", z)):
+            _VG.setdefault(n, art)
+    return _VG
+
+
 def weg(a, b, art="auto"):
     """Weg auf dem Straßennetz des Stadtplans (wege.py) zwischen zwei Dingen, Kennungen oder Punkten (x, y):
     {weg_m, min, luft_m, anschluss_m} oder None. art "auto" (Tempo nach Straßenart, freie Fahrt) oder "fuss"."""
