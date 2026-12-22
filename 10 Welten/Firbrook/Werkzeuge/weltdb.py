@@ -2167,36 +2167,139 @@ def oeffnung_lesen(aliase, dinge, eig, bez):
     return out
 
 
+# Pauschale Öffnungszeiten je Betriebsart (Themenband Wirtschaft und Handel, Kapitel 13, Absatz „Öffnungszeiten“).
+# Zuordnung eines Betriebs zu einer Zeile über das Wort im Namen (Auslegung des Werkzeugs).
+BETRIEBSART = [
+    ("Bäckerei", r"Bäckerei|Konditorei|Backstube|Confiserie"),
+    ("Metzgerei", r"Metzgerei"),
+    ("Supermarkt", r"Supermarkt|Markt Lemieux|Wiekmarkt"),
+    ("Apotheke", r"Apotheke"),
+    ("Blumenladen", r"Blumen|Gärtnerei"),
+    ("Kiosk", r"Kiosk|Zeitungen"),
+    ("Hofladen", r"Hofladen"),
+    ("Friseur", r"Friseur|Salon"),
+    ("Café", r"Café|Kaffeehaus"),
+    ("Gasthaus", r"Gasthaus|Gasthof|Wirtshaus|Weinstube|Restaurant|Bistro|Ratskeller"),
+    ("Kneipe", r"Kneipe|\bBar\b|Pub\b|Säumerstube"),
+    ("Hotel", r"Hotel|Pension|Herberge"),
+    ("Tankstelle", r"Tankstelle"),
+    ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage"),
+    ("Laden in den Gassen", r"Goldschmiede|Uhrmacher|Schuhmacherei|Schneiderei|Töpferei|Glasbläserei|Schnitzerei|Kerzenzieherei|Manufaktur|Atelier|Galerie"),
+    ("Laden an den Hauptstraßen", r"Boutique|Buchhandlung|Optiker|Drogerie|Schuh|Mode|Laden"),
+]
+LAEDEN = ("Bäckerei", "Metzgerei", "Supermarkt", "Apotheke", "Blumenladen", "Kiosk", "Hofladen", "Laden in den Gassen", "Laden an den Hauptstraßen")
+
+
+def betriebsart(name):
+    for art, rx in BETRIEBSART:
+        if re.search(rx, name): return art
+    return None
+
+
+def _spannen(zelle):
+    """„11:30–14:30 und 17:30–23 Uhr“ → [(690, 870), (1050, 1380)]; über Mitternacht: bis + 1440."""
+    out = []
+    for m in re.finditer(r"(\d{1,2})(?::(\d\d))?–(\d{1,2})(?::(\d\d))?", zelle):
+        a = int(m[1]) * 60 + int(m[2] or 0); b = int(m[3]) * 60 + int(m[4] or 0)
+        out.append((a, b + 1440 if b <= a else b))
+    return out
+
+
+def pauschal_lesen():
+    """Zeilen der Tabelle → [(betriebsart, {wochentag: [(von, bis)]}, text)]; None je Tag = keine Angabe (Notdienst, nach Absprache)."""
+    t = _lies(os.path.join(B, "Themenband_Wirtschaft_und_Handel.md"))
+    m = re.search(r"\*\*Öffnungszeiten\.\*\*.*?\n\n(\|.*?)\n\n", t, re.S)
+    if not m: return []
+    out = []
+    for z in m[1].split("\n")[2:]:
+        c = _zellen(z)
+        if len(c) < 4: continue
+        zeile = {"Laden an den Hauptstraßen": "Laden an den Hauptstraßen", "Laden und Werkstatt in den Gassen": "Laden in den Gassen",
+                 "Werkstatt ohne Laden": "Werkstatt ohne Laden"}
+        art = next((v for k, v in zeile.items() if c[0].startswith(k)), None) or \
+              next((a for a, _ in BETRIEBSART if c[0].startswith(a.split()[0]) and a not in zeile.values()), None)
+        if not art: continue
+        werk, sa, so = c[1], c[2], c[3]
+        sa = werk if sa.startswith("ebenso") else sa; so = werk if so.startswith("ebenso") else so
+        tage = {}
+        for d in range(7):
+            zelle = werk if d < 5 else (sa if d == 5 else so)
+            if re.search(r"Notdienst|nach Absprache", zelle): tage[d] = None; continue
+            if re.fullmatch(r"\s*zu\s*", zelle): tage[d] = []; continue
+            sp = _spannen(re.sub(r"\d{1,2}–\d{1,2} Uhr Mittag", "", zelle))
+            pause = re.search(r"(\d{1,2})–(\d{1,2}) Uhr Mittag", zelle)
+            if pause:
+                p0, p1 = int(pause[1]) * 60, int(pause[2]) * 60
+                sp = [x for a, b in sp for x in ((a, p0), (p1, b))]
+            tage[d] = sp
+        if re.search(r"Ruhetag Montag|Montag Ruhetag", werk): tage[0] = []
+        mb = re.search(r"Dienstag bis Freitag", werk)
+        if mb: tage[0] = []
+        if re.search(r"Mittwochnachmittag zu", werk): tage[2] = [(a, min(b, 12 * 60)) for a, b in tage[2] if a < 12 * 60]
+        if "auch freitags" in sa: tage[4] = list(tage[5])
+        out.append((art, tage, " · ".join(c)))
+    return out
+
+
+def _pauschal(art):
+    global _PAUSCHAL
+    if _PAUSCHAL is None: _PAUSCHAL = {a: (t, tx) for a, t, tx in pauschal_lesen()}
+    return _PAUSCHAL.get(art)
+
+
+_PAUSCHAL = None
+
+
 def offen(name, zeit):
-    """Hat ein Ort zur Zeit (datetime) offen? → (True/False/None, Text). None: keine Angabe in den Bänden."""
+    """Hat ein Ort zur Zeit (datetime) offen? → (True/False/None, Text). Eigene Angaben der Bände gehen vor, sonst die
+    Pauschale der Betriebsart (Themenband Wirtschaft und Handel, Kapitel 13); None: keine Angabe."""
     db = verbindung()
     ids = finde(name) if not re.fullmatch(r"(FB-[A-Z]+-\d+|ST-\d+)", name) else [name]
     if not ids: ids = [i for _, i in im_text(name, OE_ARTEN)[:1]]
     if not ids:   # ohne Ding: über den Namen der Angabe („Wiekmarkt (4 · Fischerwiek)“)
         ids = ["name:" + n for (n,) in db.execute("select distinct name from oeffnung where id is null and lower(name) like ?", (f"%{name.lower()}%",))][:1]
+    if not ids and betriebsart(name): ids = ["art:" + name]
+    tag = zeit.date(); m = zeit.hour * 60 + zeit.minute; wt = zeit.weekday(); mon = zeit.month
+    MON = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
+    advent = _advent1(tag.year) <= tag <= dt.date(tag.year, 12, 24)
+    fmt = lambda iv: " und ".join(f"{a // 60 % 24}:{a % 60:02d}–{b // 60 % 24}:{b % 60:02d}" for a, b in iv) + " Uhr"
     for i in ids:
-        rows = db.execute("select regeln, text, band from oeffnung where " + ("name=?" if i.startswith("name:") else "id=?"), (i[5:] if i.startswith("name:") else i,)).fetchall()
+        if i.startswith("name:"): rows = db.execute("select regeln, text, band from oeffnung where name=?", (i[5:],)).fetchall(); nm = i[5:]
+        elif i.startswith("art:"): rows = []; nm = i[4:]
+        else:
+            rows = db.execute("select regeln, text, band from oeffnung where id=?", (i,)).fetchall()
+            nm = (db.execute("select name from ding where id=?", (i,)).fetchone() or [i])[0]
         ruhe = [w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='ruhetag'", (i,))]
-        if ruhe and _WTAG.get(ruhe[0]) == zeit.weekday():
-            return False, f"Ruhetag {ruhe[0]}"
-        if not rows: continue
-        tag = zeit.date(); m = zeit.hour * 60 + zeit.minute; wt = zeit.weekday(); mon = zeit.month
-        MON = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
-        passend = []
-        for regeln, text, band in rows:
-            for tage, von, bis, zr in json.loads(regeln):
-                if zr == "advent" and not (_advent1(tag.year) <= tag <= dt.date(tag.year, 12, 24)): continue
-                if "-" in zr:
-                    a_, b_ = (MON.index(x) + 1 for x in zr.split("-"))
-                    if not (a_ <= mon <= b_ if a_ <= b_ else (mon >= a_ or mon <= b_)): continue
-                if wt in tage: passend.append((1 if zr else 0, von, bis, text, band))
-        alle = " · ".join(f"{t} ({b})" for _, t, b in rows)
-        if not passend: return False, f"an diesem Tag laut Band nicht geöffnet: {alle}"
-        rang = max(p[0] for p in passend)
-        oben = [p for p in passend if p[0] == rang]
-        von = min(p[1] for p in oben); bis = max(p[2] for p in oben)
-        txt = f"geöffnet {von // 60}:{von % 60:02d} bis {bis // 60}:{bis % 60:02d} Uhr ({oben[0][3][:120]}, {oben[0][4]})"
-        return (von <= m < bis), txt
+        if ruhe and _WTAG.get(ruhe[0]) == wt: return False, f"Ruhetag {ruhe[0]}"
+        if rows:
+            passend = []
+            for regeln, text, band in rows:
+                for tage, von, bis, zr in json.loads(regeln):
+                    if zr == "advent" and not advent: continue
+                    if "-" in zr:
+                        a_, b_ = (MON.index(x) + 1 for x in zr.split("-"))
+                        if not (a_ <= mon <= b_ if a_ <= b_ else (mon >= a_ or mon <= b_)): continue
+                    if wt in tage: passend.append((1 if zr else 0, von, bis, text, band))
+            alle = " · ".join(f"{t} ({b})" for _, t, b in rows)
+            if not passend: return False, f"an diesem Tag laut Band nicht geöffnet: {alle}"
+            rang = max(p[0] for p in passend); oben = [p for p in passend if p[0] == rang]
+            iv = [(min(p[1] for p in oben), max(p[2] for p in oben))]
+            return any(a <= m < b for a, b in iv), f"geöffnet {fmt(iv)} ({oben[0][3][:120]}, {oben[0][4]})"
+        art = betriebsart(nm)
+        p = _pauschal(art) if art else None
+        if not p: continue
+        tage, ptext = p
+        iv = tage.get(wt)
+        gestern = tage.get((wt - 1) % 7) or []
+        if any(b > 1440 and m < b - 1440 for a, b in gestern): return True, f"Pauschale {art}: vom Vortag offen bis {(max(b for a, b in gestern) - 1440) // 60}:{(max(b for a, b in gestern) - 1440) % 60:02d} Uhr"
+        if iv is None: return None, f"Pauschale {art}: keine feste Zeit ({ptext})"
+        if art in LAEDEN and advent and wt == 5 and art not in ("Bäckerei", "Metzgerei"):
+            iv = [(a, max(b, 20 * 60)) for a, b in iv[-1:]] if iv else iv
+        if tag.month == 12 and tag.day == 24 and art in LAEDEN:
+            ende = 12 * 60 if art == "Bäckerei" else 14 * 60
+            iv = [(a, min(b, ende)) for a, b in iv if a < ende]
+        if not iv: return False, f"Pauschale {art}: an diesem Tag zu"
+        return any(a <= m < b for a, b in iv), f"Pauschale {art}: {fmt(iv)} (Themenband Wirtschaft und Handel, Kapitel 13)"
     return None, "keine Öffnungszeiten in den Bänden"
 
 

@@ -334,6 +334,29 @@ Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen
 
 **Ein Werktag.** Um halb fünf brennt Licht in den Backstuben von Hinrichs, Andersen, Lacroix, Burkhardt und Stollen. Um sechs hebt am Güterbahnhof der Kran die ersten Paletten vom Zug, und auf der Tafel der Spedition Lavoie stehen die Lieferungen des Tages. Um halb sieben springen im Gewerbegebiet die Motoren an; um sieben fahren die Bauleute hinaus, die Elektrotransporter rollen in die Gassen, und die Bäcker haben ihre erste Schlange. Bis neun ist Lieferfenster in der Neustadt; erst wenn der letzte Wagen durch ist, stellen die Cafés ihre Tische hinaus, und der Fahrer bekommt seinen Kaffee. Um neun öffnen die Läden der Hauptstraßen, um zehn die Werkstätten in den Gassen; wer an Fabers Fenster vorbeigeht, sieht ihn eine Kugel blasen. Mittags essen die Leute aus Betriebshöfen und Gewerbegebiet im Stadion, und in der Neustadt schließen die kleinen Läden für eine Stunde. Am Nachmittag wird die Stadt ruhiger, nur im Wiekmarkt ist zu jeder Stunde jemand. Um sechs schließen die kleinen Läden, um acht Lemieux und der Wiekmarkt, um zehn die Tankstellen; danach ist nur noch das Bahnhofsrestaurant offen, bis zum letzten Zug.
 
+**Öffnungszeiten.** So halten es die Betriebe im Tal, wenn einer nicht eigene Zeiten hat:
+
+| Betriebsart | Werktags | Samstag | Sonntag |
+|---|---|---|---|
+| Bäckerei, Konditorei | 6–18 Uhr | 6–14 Uhr | 7–11 Uhr |
+| Metzgerei | 7:30–18 Uhr, Mittwochnachmittag zu | 7:30–13 Uhr | zu |
+| Laden an den Hauptstraßen (Mode, Bücher, Schuhe …) | 9–18 Uhr | 9–18 Uhr | zu |
+| Laden und Werkstatt in den Gassen (Handwerk, Manufaktur) | 10–18 Uhr, 12–13 Uhr Mittag | 10–18 Uhr | zu |
+| Supermarkt (Lemieux, Wiekmarkt) | 7–20 Uhr | 7–20 Uhr | zu |
+| Apotheke | 8–18:30 Uhr | 8–13 Uhr | Notdienst im Wechsel |
+| Blumenladen, Gärtnerei | 8–18 Uhr | 8–14 Uhr | 10–12 Uhr |
+| Kiosk, Zeitungen | 6–20 Uhr | 6–20 Uhr | 8–12 Uhr |
+| Hofladen | 8–18 Uhr | 8–18 Uhr | zu |
+| Friseur | Dienstag bis Freitag 9–18 Uhr, Montag Ruhetag | 8–13 Uhr | zu |
+| Café | 8–18 Uhr | 8–18 Uhr | 8–18 Uhr, viele mit Ruhetag am Montag |
+| Gasthaus, Wirtshaus, Weinstube | 11:30–14:30 und 17:30–23 Uhr, Ruhetag Montag | ebenso | ebenso |
+| Kneipe, Bar | 17–1 Uhr | 17–2 Uhr (auch freitags) | 17–1 Uhr |
+| Hotel, Pension | Empfang 7–22 Uhr | ebenso | ebenso |
+| Werkstatt ohne Laden (Bootsbau, Schmiede) | 7–16:30 Uhr | nach Absprache | zu |
+| Tankstelle | 6–22 Uhr | 6–22 Uhr | 6–22 Uhr |
+
+Im Advent haben die Läden samstags bis 20 Uhr offen. An Heiligabend schließen alle Läden um 14 Uhr, die Bäckereien um 12 Uhr.
+
 **Ein Samstag im Advent.** Die Schlange vor Hinrichs reicht um die Ecke, Halvorsen hat sein Schaufenster in der Altstadt, bei Aubert ziehen Kinder ihre erste Kerze, und keine ist gerade. Am Abend sind alle Gasthäuser voll, und wer im Tal arbeitet, arbeitet doppelt.
 
 **Was lästig ist.** Den großen Einkauf gibt es nur im Wiekmarkt, und samstags vormittags ist dort die ganze Stadt. Mittwochnachmittag hat Grant zu. Wer nach dem 6. Januar etwas braucht, steht vor manch geschlossener Tür, weil einige zwei Wochen Ferien machen.

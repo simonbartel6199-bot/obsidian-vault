@@ -858,6 +858,9 @@ ORTSWORT = re.compile(r"\b(Laden|Läden|Café|Boutique|Geschäft|Markt|Bibliothe
 BETRIEB_LAEUFT = re.compile(r"(?i)\b(bedient|kassiert|nimmt\s+\w+\s+Bestellung|verkauft\s+\w+\s+(?:an|einer|einem)|die ersten Kund\w+ kommen herein|steht an der Kasse)\b")
 
 
+_OE = {}   # einmal gebaut: Namen der Orte mit Öffnungsangabe → Kennung, als ein Ausdruck
+
+
 def oeffnung(zeilen, ort, zeitpunkt=None):
     """Öffnungszeiten: was der Text über offen oder zu sagt, gegen die Angaben der Bände zur Zeit des Strangs."""
     out = []
@@ -866,7 +869,14 @@ def oeffnung(zeilen, ort, zeitpunkt=None):
         import weltdb
         db = weltdb.verbindung()
         mit = {i for (i,) in db.execute("select distinct id from oeffnung where id is not null")} | \
-              {i for (i,) in db.execute("select id from eigenschaft where schluessel='ruhetag'")}
+              {i for (i,) in db.execute("select id from eigenschaft where schluessel='ruhetag'")} | \
+              {i for i, n in db.execute("select id, name from ding where art='betrieb'") if weltdb.betriebsart(n)}
+        if not _OE:
+            namen = {}
+            for a, d in db.execute("select name, id from alias"):
+                if d in mit and len(a) >= 5 and not re.fullmatch(r"(fb|st)-[a-z]*-?\d+", a): namen.setdefault(a, d)
+            _OE["rx"] = re.compile(r"(?<![\w-])(" + "|".join(re.escape(a) for a in sorted(namen, key=len, reverse=True)) + r")(?![\w])")
+            _OE["id"] = namen
     except Exception:
         return out
     ort_status = weltdb.offen(ort, zeitpunkt) if ort else (None, "")
@@ -875,7 +885,7 @@ def oeffnung(zeilen, ort, zeitpunkt=None):
         for satz in SATZ.split(z.lstrip("> ")):
             erz = ohne_rede(satz)
             if ANDERE_ZEIT.search(erz) and not re.search(r"\bjetzt\b", erz): continue
-            dinge = [d for n, d in weltdb.im_text(erz, weltdb.OE_ARTEN) if d in mit]
+            dinge = list(dict.fromkeys(_OE["id"][m[1]] for m in _OE["rx"].finditer(erz.lower())))
             ziele = [(d, weltdb.offen(d, zeitpunkt), True) for d in dinge] or \
                     ([(ort, ort_status, bool(ORTSWORT.search(erz)))] if ort_status[0] is not None else [])
             for d, (ist, text), genannt in ziele:
