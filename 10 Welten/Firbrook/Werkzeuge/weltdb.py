@@ -1731,6 +1731,48 @@ def lage(name):
     return None
 
 
+FUNKRUF = re.compile(r"\b\d/\d{2}-\d\b")
+
+
+def wehrfahrzeuge():
+    """Fahrzeuge der Feuerwehr: {id: (funkrufname, typ, stellplatz)}."""
+    db = verbindung(); out = {}
+    for i, n in db.execute("select id, name from ding where art='fahrzeug'"):
+        f = (db.execute("select wert from eigenschaft where id=? and schluessel='funkrufname'", (i,)).fetchone() or [""])[0]
+        if FUNKRUF.fullmatch(f or ""):
+            sp = (db.execute("select wert from eigenschaft where id=? and schluessel='stellplatz'", (i,)).fetchone() or [""])[0]
+            out[i] = (f, n[len(f):].strip(), sp)
+    return out
+
+
+def einsaetze():
+    """Einsätze der Einsatzchronik mit Zeitfenster: [(id, name, alarm, ende, funkrufnamen, einsatzort)]; ohne Ende 3 Stunden."""
+    db = verbindung(); out = []
+    for i, n in db.execute("select id, name from ding where art='einsatz'"):
+        e = {k: v for k, v in db.execute("select schluessel, wert from eigenschaft where id=?", (i,))}
+        if not re.match(r"\d{4}-\d\d-\d\d", e.get("datum", "")) or not re.match(r"\d{1,2}:\d\d", e.get("uhrzeit", "")): continue
+        a = dt.datetime.fromisoformat(f"{e['datum']} {int(e['uhrzeit'].split(':')[0]):02d}:{e['uhrzeit'].split(':')[1]}")
+        m = re.match(r"\s*(\d{1,2}):(\d\d)", e.get("ende", ""))
+        z = a.replace(hour=int(m[1]), minute=int(m[2])) if m else a + dt.timedelta(hours=3)
+        if z < a: z += dt.timedelta(days=1)
+        fz = {(db.execute("select wert from eigenschaft where id=? and schluessel='funkrufname'", (f,)).fetchone() or [""])[0]
+              for (f,) in db.execute("select von from beziehung where zu=? and art='rueckte_aus_zu'", (i,))}
+        out.append((i, n, a, z, {x for x in fz if x}, e.get("einsatzort", "")))
+    return out
+
+
+def fahrzeug_status(zeit):
+    """Wo die Fahrzeuge der Wehr zur Zeit sind: {id: (funkrufname, typ, status, einsatz)}; status „im Einsatz“ zwischen Alarm
+    und Ende (Einsatzchronik), sonst „am Stellplatz“."""
+    if isinstance(zeit, str): zeit = dt.datetime.fromisoformat(zeit)
+    lauf = [e for e in einsaetze() if e[2] <= zeit < e[3]]
+    out = {}
+    for i, (f, typ, sp) in wehrfahrzeuge().items():
+        e = next((x for x in lauf if f in x[4]), None)
+        out[i] = (f, typ, "im Einsatz" if e else f"am Stellplatz ({sp})", e[1] if e else "")
+    return out
+
+
 _VG = None
 
 
@@ -1971,12 +2013,13 @@ def erzaehlstand_pruefen(kapitel=None, extra=None):
             if kapitel and kapitel not in (a[5], b[5]): continue
             d = math.hypot(la[0] - lb[0], la[1] - lb[1])
             luecke = (dt.datetime.fromisoformat(b[1]) - dt.datetime.fromisoformat(a[2])).total_seconds() / 60
-            wa = weg(tuple(la), tuple(lb), "auto")
-            if wa:   # Straßennetz: schnellster Weg mit dem Auto bei freier Fahrt
+            ef = _einsatzfahrt(a, b)
+            wa = weg(tuple(la), tuple(lb), "einsatz" if ef else "auto")
+            if wa:   # Straßennetz: schnellster Weg mit dem Auto bei freier Fahrt, zur Einsatzstelle mit Sonderrechten
                 if luecke + 1 < wa["min"]:   # Uhrzeiten der Geschichte sind auf die Minute gerundet
                     wf = weg(tuple(la), tuple(lb), "fuss")
                     out.append(f"Erzählstand: Weg zu kurz für {nm(p)}: {a[3]} bis {hm(a[2])} → {b[3]} ab {hm(b[1])}: {luecke:.0f} min; "
-                               f"Weg auf dem Stadtplan {wa['weg_m'] / 1000:.1f} km, mit dem Auto bei freier Fahrt {wa['min']:.0f} min"
+                               f"Weg auf dem Stadtplan {wa['weg_m'] / 1000:.1f} km, " + (f"Einsatzfahrt ({ef}) {wa['min']:.0f} min" if ef else f"mit dem Auto bei freier Fahrt {wa['min']:.0f} min")
                                + (f", zu Fuß {wf['min']:.0f} min ({wf['weg_m'] / 1000:.1f} km)" if wf else "") + f" ({b[5]}, Strang {b[6]})")
                 continue
             weg_ = d * 1.3   # ohne Netz: Straße statt Luftlinie
@@ -1991,6 +2034,19 @@ SPANNE = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s*(?:bis|–|-)\s*(\d{1,2})(?::(\d
 GRUND = re.compile(r"(?i)\b(?:Alarm\w*|alarmiert|Melder|Einsatz\w*|krank\w*|Fieber|Grippe|im Bett|frei\b|freie[nm]? (?:Tag|Nachmittag|Vormittag)|"
                    r"Urlaub|Ferien|Auftrag|geschickt|schickt|vertritt|Vertretung|abgesagt|fällt aus|ausgefallen|Hausbesuch|Pause|Mittag\w*|"
                    r"Feierabend|Schluss|zu(?:gemacht| hat)|geschlossen|Besorgung|unterwegs|Termin|Notfall|Ruhetag)\b")
+
+
+def _einsatzfahrt(a, b):
+    """Weg zwischen zwei Aufenthalten während eines Einsatzes, der an einem der beiden Orte ist (Wache ↔ Einsatzstelle):
+    Name des Einsatzes, sonst None. Die Anfahrt zur Wache mit dem eigenen Auto ist keine Einsatzfahrt."""
+    t = dt.datetime.fromisoformat(b[1])
+    for i, n, al, ende, fz, eort in einsaetze():
+        if not (al <= t <= ende + dt.timedelta(minutes=30)) or not eort: continue
+        k = eort.split(",")[0].strip().lower()
+        wache = lambda o: bool(re.search(r"hauptwache|feuerwache|wache nordwest", o.lower()))
+        if (k in b[3].lower() and wache(a[3])) or (k in a[3].lower() and wache(b[3])) or (k in a[3].lower() and k in b[3].lower()):
+            return n
+    return None
 
 
 def kalender_soll(pid, zeit):

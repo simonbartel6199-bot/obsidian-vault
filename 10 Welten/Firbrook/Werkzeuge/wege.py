@@ -28,22 +28,28 @@ TEMPO_AUTO = [  # (Muster im Kommentar, km/h; 0 = nicht befahrbar)
     (r"feldweg|wirtschaftsweg|forstweg|almweg", 20),
     (r"weg|steg|durchgang|treppe|pfad|stiege", 0),
 ]
+TEMPO_EINSATZ = [  # Einsatzfahrt mit Sonderrechten (wie Plugin Kartenwerk, karte.py)
+    (r"autobahn", 100), (r"bundesstra|landstra|passstra", 70), (r"kreisstra", 60), (r"umgehung|ring\b|-ring", 50),
+    (r"hauptstra", 45), (r"uferstra|randstra|erschließungsstra|betriebsstra|dorfstra|querstra", 40), (r"wohnstra", 30),
+    (r"brücke", 30), (r"stra(ß|ss)e", 35), (r"zufahrt|garagenhof", 15), (r"gasse", 15), (r"platz", 15),
+    (r"feldweg|wirtschaftsweg|forstweg|almweg", 20), (r"weg|steg|durchgang|treppe|pfad|stiege", 0),
+]
 STRASSENWORT = re.compile(r"stra(ß|ss)e|gasse|weg|zufahrt|durchgang|brücke|steg|platz|garagenhof|treppe|pfad|stiege|ring", re.I)
 BAHN = re.compile(r"straßenbahn|strassenbahn|gleis|eisenbahn|seilbahn|bahnstrecke|piste|leitplanke|randstein|barriere", re.I)
 PFAD = re.compile(r'<path d="([^"]*)"([^>]*)/>\s*<!--(.*?)-->', re.S)
 PUNKT = re.compile(r"([MLml])\s*([-\d.]+)[ ,]([-\d.]+)")
 
 
-def _tempo(komm):
+def _tempo(komm, tabelle=None):
     k = komm.lower()
-    for muster, kmh in TEMPO_AUTO:
+    for muster, kmh in (tabelle or TEMPO_AUTO):
         if re.search(muster, k): return kmh
     return 0
 
 
 def _bauen():
     s = open(KARTE, encoding="utf-8", errors="replace").read()
-    kanten = {"auto": {}, "fuss": {}}; gesehen = set()
+    kanten = {"auto": {}, "fuss": {}, "einsatz": {}}; gesehen = set()
     for m in PFAD.finditer(s):
         d, attr, komm = m[1], m[2], m[3].strip()
         if 'fill="none"' not in attr or not STRASSENWORT.search(komm) or BAHN.search(komm): continue
@@ -56,17 +62,17 @@ def _bauen():
             L = math.hypot(x2 - x1, y2 - y1); n = max(1, int(L // 20))
             dicht += [(x1 + (x2 - x1) * i / n, y1 + (y2 - y1) * i / n) for i in range(n)]
         dicht.append(p[-1])
-        v = _tempo(komm)
+        v = _tempo(komm); ve = _tempo(komm, TEMPO_EINSATZ)
         for a, b in zip(dicht, dicht[1:]):
             ka, kb = (round(a[0] / RASTER), round(a[1] / RASTER)), (round(b[0] / RASTER), round(b[1] / RASTER))
             if ka == kb: continue
             L = math.hypot(b[0] - a[0], b[1] - a[1])
-            for netz, kmh in (("fuss", FUSS_KMH), ("auto", v)):
+            for netz, kmh in (("fuss", FUSS_KMH), ("auto", v), ("einsatz", ve)):
                 if kmh <= 0: continue
                 k = (min(ka, kb), max(ka, kb)); t = L / (kmh / 3.6)
                 if k not in kanten[netz] or kanten[netz][k][1] > t: kanten[netz][k] = (L, t)
     # Lücken unter FANG m schließen (Kreuzungen ohne gemeinsamen Punkt)
-    for netz, kmh in (("fuss", FUSS_KMH), ("auto", 15)):
+    for netz, kmh in (("fuss", FUSS_KMH), ("auto", 15), ("einsatz", 15)):
         knoten = {k for e in kanten[netz] for k in e}
         zelle = {}
         r = int(math.ceil(FANG / RASTER))
@@ -92,7 +98,7 @@ def netz(art):
     if os.path.exists(CACHE):
         try:
             c = json.load(open(CACHE, encoding="utf-8"))
-            if c.get("stand") == stand: roh = c["netz"]
+            if c.get("stand") == stand and "einsatz" in c["netz"]: roh = c["netz"]
         except Exception:
             pass
     if roh is None:

@@ -581,6 +581,20 @@ def oeffnung_teil(t, ort):
         return [f"*(Öffnungszeiten nicht gelesen: {e})*"]
 
 
+def wehr_teil(t, ort):
+    """Fahrzeuge der Wehr zur Uhrzeit (Einsatzchronik): laufende Einsätze mit Fahrzeugen; an einer Wache alle Stellplätze."""
+    try:
+        import weltdb
+        st = weltdb.fahrzeug_status(t); lauf = [e for e in weltdb.einsaetze() if e[2] <= t < e[3]]
+    except Exception:
+        return []
+    out = [f"- läuft: {n} (Alarm {a:%H:%M}, Ende {z:%H:%M}): " + ", ".join(sorted(f"{st[i][1]} ({st[i][0]})" for i in st if st[i][0] in fz))
+           for _, n, a, z, fz, _ in lauf]
+    if re.search(r"hauptwache|feuerwache|wache nordwest", ort.lower()):
+        out += [f"- {f} {typ}: {s}" for f, typ, s, _ in sorted(st.values())]
+    return out
+
+
 def nahverkehr_teil(t, ort):
     """Nächste Haltestellen am Ort, was zur Uhrzeit fährt (Straßenbahn, Linie E, RE, RB, Seilbahn)."""
     try:
@@ -700,6 +714,7 @@ def paket(zeit, ort, figuren):
     teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "",
              "## Geöffnet? (`weltdb.py offen`)", *oeffnung_teil(t, ort), "",
              "## Nahverkehr (Haltestellenregister, Themenband Nahverkehr; `weltdb.py fahrt` für Wege)", *nahverkehr_teil(t, ort), "",
+             *(["## Wehr (Einsatzchronik)", *wehr_teil(t, ort), ""] if wehr_teil(t, ort) else []),
              "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 

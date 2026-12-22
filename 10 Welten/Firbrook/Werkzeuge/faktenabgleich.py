@@ -995,6 +995,40 @@ def wissensstand(zeilen, zeitpunkt=None):
     return list(dict.fromkeys(out))
 
 
+HALLE = re.compile(r"\b(?:Halle|Fahrzeughalle|Stellplatz|Stellplätze|steht an seinem Platz|stehen in der Halle)\b")
+ANKUNFT = re.compile(r"\b(?:hält|halten|fährt vor|fahren vor|rollt|rollen|trifft ein|treffen ein|eingetroffen|kommt an|kommen an|steht vor|stehen vor|biegt|biegen)\b")
+
+
+def wehr(zeilen, ort, zeitpunkt=None):
+    """Fahrzeuge der Wehr zur Zeit des Strangs (Einsatzchronik): in der Halle genannt, obwohl im Einsatz; an der Einsatzstelle
+    ankommend, obwohl nicht alarmiert."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import weltdb
+        st = weltdb.fahrzeug_status(zeitpunkt); lauf = [e for e in weltdb.einsaetze() if e[2] <= zeitpunkt < e[3]]
+    except Exception:
+        return []
+    zeichen = {}
+    for i, (f, typ, status, e) in st.items():
+        for tok in {f, typ, typ.split()[0], " ".join(typ.split()[:2])} | ({"Drehleiter"} if typ.startswith("DLK") else set()):
+            if len(tok) >= 2: zeichen.setdefault(tok, set()).add(i)
+    rx = re.compile(r"(?<![\w/-])(" + "|".join(sorted(map(re.escape, zeichen), key=len, reverse=True)) + r")(?![\w/-])")
+    vor_ort = [e for e in lauf if e[5] and ort and e[5].split(",")[0].strip().lower() in ort.lower()]
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(z):
+            for m in rx.finditer(s):
+                ids = zeichen[m[1]]
+                if (HALLE.search(s) and re.search(r"\b(?:steht|stehen|parkt|parken|wartet|warten)\b", s)
+                        and not re.search(r"\b(?:aus der Halle|rückt|rücken|rollt|rollen|fährt|fahren)\b", s) and all(st[j][2] == "im Einsatz" for j in ids)):
+                    out.append((i, f"Wehr: {m[1]} in der Halle genannt, laut Einsatzchronik um {zeitpunkt:%H:%M} im Einsatz ({st[next(iter(ids))][3]})"))
+                if vor_ort and ANKUNFT.search(s) and not any(st[j][0] in vor_ort[0][4] for j in ids):
+                    out.append((i, f"Wehr: {m[1]} kommt an der Einsatzstelle an, laut Einsatzchronik nicht alarmiert ({vor_ort[0][1]})"))
+                break
+    return out
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -1007,7 +1041,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
