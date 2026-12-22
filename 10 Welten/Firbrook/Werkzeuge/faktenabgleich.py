@@ -14,6 +14,7 @@ wo beide etwas Unvereinbares sagen:
   Alter      „ist neunzehn“, „(19)“, „19 Jahre“ bei einer Person gegen ihr Alter laut Datenbank
   Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
   Dialog     Spitzname im falschen Mund; Sie zwischen Leuten, die sich duzen (Netz, Familie, Organisation)
+  Wege       „zehn Minuten zu Fuß“, „2 km“ zwischen zwei Orten gegen die Luftlinie auf dem Stadtplan
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
@@ -370,6 +371,42 @@ def feuerwehr(zeilen):
     return list(dict.fromkeys(out))
 
 
+TEMPO = {"zu fuß": 85, "gehen": 85, "läuft": 85, "laufen": 85, "mit dem rad": 300, "radelt": 300, "mit dem fahrrad": 300,
+         "mit dem auto": 700, "fährt": 700, "fahrt": 700, "mit dem wagen": 700, "mit der bahn": 700, "mit der straßenbahn": 350}   # Meter je Minute, großzügig
+ZEIT_RX = re.compile(r"\b(\d{1,3}|ein|eine|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|fünfzehn|zwanzig|dreißig|vierzig|fünfzig|sechzig)\s+Minuten?\b")
+WEG_RX = re.compile(r"\b(\d+(?:,\d+)?)\s*(km|Kilometer|Meter|m)\b")
+
+
+def wege(zeilen, ort):
+    """Zeit- oder Entfernungsangaben zwischen zwei Orten gegen die Luftlinie auf dem Stadtplan."""
+    out = []
+    try:
+        import weltdb
+    except Exception:
+        return out
+    arten = ["bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer"]
+    for i, z in zeilen:
+        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
+            zt = ZEIT_RX.search(satz); wg = WEG_RX.search(satz)
+            if not (zt or wg): continue
+            orte = [n for n, _ in weltdb.im_text(satz, arten)]
+            if len(orte) == 1 and ort: orte = [ort.split(",")[0]] + orte
+            if len(orte) < 2: continue
+            e = weltdb.entfernung(orte[0], orte[1])
+            if not e: continue
+            luft, richtung = e
+            if zt:
+                w = zt[1].lower(); minuten = int(w) if w.isdigit() else ZAHL.get(w, 1 if w in ("ein", "eine") else 0)
+                kl = satz.lower(); tempo = next((v for k, v in TEMPO.items() if k in kl), None)
+                if tempo and minuten and luft > tempo * minuten * 1.15:
+                    out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {minuten} min, Luftlinie laut Stadtplan schon {luft} m (≈ {round(luft / tempo)} min oder mehr)"))
+            if wg:
+                meter = float(wg[1].replace(",", ".")) * (1000 if wg[2] in ("km", "Kilometer") else 1)
+                if meter < luft * 0.85:
+                    out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {wg[0]}, Luftlinie laut Stadtplan {luft} m"))
+    return out
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile. Rückgabe [(index, hinweis)]."""
     text = "\n".join(z for _, z in zeilen)
@@ -381,7 +418,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

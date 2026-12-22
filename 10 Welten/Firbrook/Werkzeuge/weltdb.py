@@ -15,6 +15,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py stand                    # Zahlen der Datenbank
   python3 weltdb.py geschichte ["<Name>"] [--bis "JJJJ-MM-TT HH:MM"] [--seit …]   # Chronik und Nachrichten nach Zeit, je Person
   python3 weltdb.py wo "<Name>" [--zeit "JJJJ-MM-TT HH:MM"]                      # was zuletzt mit der Person erzählt ist, mit Ort
+  python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
                                              # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
@@ -130,6 +131,7 @@ def bauen(still=False):
     create table verbindung(von text, zu text, richtung text, stufe text, grund text, quelle text);
     create table spitzname(person text, name text, von text, nicht text, quelle text);
     create table gag(titel text, gruppe text, beteiligte text, text text, quelle text);
+    create table lage(id text, x real, y real, quelle text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -408,6 +410,8 @@ def bauen(still=False):
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
             bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
+    # Lage auf dem Stadtplan (1 Einheit = 1 m, Nullpunkt oben links, Norden oben); nach den Adressen
+    c.executemany("insert into lage values (?,?,?,?)", karte_lesen(aliase, dinge))
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
@@ -794,6 +798,75 @@ def feuerwehr_lesen(ding, aliase, eig, bez, dinge, K):
             if p: bez.append((p, "im_einsatz", i, "Einsatzchronik_Firbrook"))
 
 
+KARTE = os.path.join(WELT, "Plaene", "Stadtplan.svg")
+
+
+def _mitte(tag):
+    m = re.search(r'\bx="([\d.]+)"[^>]*\by="([\d.]+)"', tag)
+    if m: return float(m[1]), float(m[2])
+    m = re.search(r'\bcx="([\d.]+)"[^>]*\bcy="([\d.]+)"', tag)
+    if m: return float(m[1]), float(m[2])
+    d = re.search(r'\bd="([^"]+)"', tag) or re.search(r'\bpoints="([^"]+)"', tag)
+    if d:
+        z = [float(v) for v in re.findall(r"-?\d+(?:\.\d+)?", d[1])[:400]]
+        xs, ys = z[0::2], z[1::2]
+        if xs and ys: return sum(xs) / len(xs), sum(ys) / len(ys)
+    return None
+
+
+def karte_lesen(aliase, dinge):
+    """Punkte für Dinge: Kennungen und Namen in den Kommentaren, Adressen in den Kommentaren, eindeutige Beschriftungen."""
+    svg = _lies(KARTE)
+    if not svg: return []
+    namen = {}
+    for a_, i in aliase:
+        art = dinge.get(i, (0, ""))[1]
+        if art in ("person", "termin", "geschehen", "nachricht", "einsatz", "fahrzeug", "") or len(a_) < 5: continue
+        namen.setdefault(a_, set()).add(i)
+    einzig = {a_: next(iter(ids)) for a_, ids in namen.items() if len(ids) == 1}
+    rx_adr = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b")
+    out = []
+    for m in re.finditer(r"(<(?:path|rect|text|circle|ellipse|polygon|polyline|line)\b[^>]*>(?:([^<]{1,80})</text>)?)\s*(?:<!--\s*(.*?)\s*-->)?", svg):
+        tag, label, kom = m[1], m[2], m[3]
+        if not (label or kom): continue
+        pt = _mitte(tag)
+        if not pt: continue
+        if kom:
+            for st in set(re.findall(r"\b((?:ST|DK)-\d+)\b", kom)):
+                if st in dinge: out.append((st, pt[0], pt[1], "Kommentar"))
+            for am in rx_adr.finditer(kom):
+                i = einzig.get(f"{am[1]} {am[2]}".lower())
+                if i: out.append((i, pt[0], pt[1], "Adresse im Kommentar"))
+            kl = kom.lower(); kopf = kl.split(":")[0].split(",")[0].strip()
+            if kopf in einzig: out.append((einzig[kopf], pt[0], pt[1], "Kommentar"))
+        if label:
+            i = einzig.get(label.strip().lower())
+            if i: out.append((i, pt[0], pt[1], "Beschriftung"))
+    return out
+
+
+def lage(name):
+    """Mittelpunkt eines Dings auf dem Stadtplan (x, y) oder None; über Adresse oder liegt_an, wenn es selbst keinen Punkt hat."""
+    db = verbindung()
+    ids = finde(name) if not re.fullmatch(r"(FB-[A-Z]+-\d+|ST-\d+|DK-\d+)", name) else [name]
+    for i in ids:
+        for j in [i] + [z for (z,) in db.execute("select zu from beziehung where von=? and art in ('hat_adresse','wohnt_in','liegt_an')", (i,))]:
+            p = db.execute("select avg(x), avg(y), count(*) from lage where id=?", (j,)).fetchone()
+            if p and p[2]: return (p[0], p[1])
+    return None
+
+
+def entfernung(a, b):
+    """Luftlinie in Metern und Himmelsrichtung von a nach b, oder None."""
+    pa, pb = lage(a), lage(b)
+    if not pa or not pb: return None
+    import math
+    dx, dy = pb[0] - pa[0], pa[1] - pb[1]
+    w = (math.degrees(math.atan2(dx, dy)) + 360) % 360
+    richtung = ["Norden", "Nordosten", "Osten", "Südosten", "Süden", "Südwesten", "Westen", "Nordwesten"][int((w + 22.5) // 45) % 8]
+    return round(math.hypot(dx, dy)), richtung
+
+
 SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
 
 
@@ -1153,6 +1226,11 @@ if __name__ == "__main__":
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit") and a[k - 1] not in ("--bis", "--seit")) or None
         for zeit, art, text, wie, wer, orte, i in geschichte(name, bis, seit):
             print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
+    elif a[0] == "entfernung":
+        teile = " ".join(a[1:]).split(" -- ") if " -- " in " ".join(a[1:]) else a[1:3]
+        e = entfernung(teile[0], teile[1]) if len(teile) == 2 else None
+        if not e: print("keine Lage auf dem Stadtplan")
+        else: print(f"Luftlinie {e[0]} m nach {e[1]}; zu Fuß rund {round(e[0] * 1.3 / 80)} min, mit dem Auto rund {max(1, round(e[0] * 1.4 / 500))} min (Richtwerte)")
     elif a[0] == "wo":
         zeit = a[a.index("--zeit") + 1] if "--zeit" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit")
