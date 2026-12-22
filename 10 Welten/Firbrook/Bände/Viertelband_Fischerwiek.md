@@ -316,7 +316,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 
 ### In der Altwiek
 
-- **Räucherei Eriksson** in einem alten Netzschuppen an der Netzgasse; **Tjark Eriksson**, 36, räuchert Forellen und Saiblinge aus Firwater und Kranichsee über Buchen- und Erlenholz, wie die Fischer der Wiek seit Jahrhunderten. Donnerstag bis Samstag, freitags früh ausverkauft.
+- **Räucherei Eriksson** in einem alten Netzschuppen an der Netzgasse; **Tjark Eriksson**, 36, räuchert Forellen und Saiblinge aus Firwater und Kranichsee über Buchen- und Erlenholz, wie die Fischer der Wiek seit Jahrhunderten. Donnerstag 10 bis 18 Uhr, Freitag und Samstag 7 bis 13 Uhr, freitags früh ausverkauft.
 - **Gasthaus Zum Netz** am Steinarplatz, in einem der ältesten Fischerhäuser; Wirtin **Ronja Tierney**, 32, hat das Gasthaus von ihrer Mutter übernommen und kocht die alte Fischsuppe, Räucherfisch auf Brot und sonntags Braten, dazu eine kleine neue Karte mit Gerichten aus dem Tal; unter der Decke hängen alte Netze und ein Ruder von 1927. Es ist die einzige Gaststätte der Wiek, und gerade deshalb geht hier jeder hin: der Stammtisch der alten Fischerfamilien, die Lehrer nach der Konferenz, die Mittsommerfeier, wenn es regnet. Ab 11 Uhr, montags Ruhetag.
 - **Bootsbau Martensen** in einer Werkstatt hinter den Fischerhäusern; **Ubbo Martensen**, 48, baut Holzboote und Kanus für den Kranichsee und richtet die alten Boote aus den Netzschuppen wieder her. Werktags, im Winter auch Schlitten.
 

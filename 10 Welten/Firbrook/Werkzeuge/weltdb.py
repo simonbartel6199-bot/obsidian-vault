@@ -2102,21 +2102,21 @@ def _zeitraum(t):
 def oeffnung_regeln(text):
     """Satz → Regeln [(tage, von, bis, zeitraum)]; von/bis in Minuten. Ein Teil ohne Tage übernimmt die des vorigen,
     ein „bis 22 Uhr“ ohne Beginn den Beginn des vorigen Teils."""
-    regeln, tage, von, zr, erste = [], None, None, "", None
+    regeln, tage, von, zr, erste, imp = [], None, None, "", None, True   # imp: Tage nicht genannt, nur angenommen
     for teil in re.split(r";|,(?!\d)| sowie ", re.sub(r"\*\*", "", text)):
         t2 = _tage_aus(teil); z = _zeitraum(teil) or zr
         if _zeitraum(teil) and t2 is None and erste is not None: tage = erste   # „im Advent bis 20 Uhr“ gilt für die Haupttage
         zr = z
-        if t2 is not None: tage = t2
+        if t2 is not None: tage = t2; imp = False
         m = _SPANNE.search(teil)
         if m:
             von = int(m[1]) * 60 + int(m[2] or 0); bis = int(m[3]) * 60 + int(m[4] or 0)
-            regeln.append((tage if tage is not None else set(range(7)), von, bis, z))
+            regeln.append((tage if tage is not None else set(range(7)), von, bis, z, imp))   # letztes Feld: ohne Tagesangabe
             if erste is None: erste = regeln[-1][0]
             continue
         m = _NUR_BIS.search(teil)
         if m and von is not None:
-            regeln.append((t2 if t2 is not None else (tage if tage is not None else set(range(7))), von, int(m[1]) * 60 + int(m[2] or 0), z))
+            regeln.append((t2 if t2 is not None else (tage if tage is not None else set(range(7))), von, int(m[1]) * 60 + int(m[2] or 0), z, imp))
     return regeln
 
 
@@ -2146,7 +2146,8 @@ def oeffnung_lesen(aliase, dinge, eig, bez):
             h = re.match(r"^#{1,4} (.+)$", z)
             if h: anker = h[1].strip(); continue
             for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ*])", z):
-                if not OEFFNEN.search(s) or not (_SPANNE.search(s) or _NUR_BIS.search(s)): continue
+                wochentage = re.match(r"\s*" + _WR.replace("s?", "") + r"s?\b", s, re.I) and z.lstrip().startswith(("- **", "**"))
+                if not (OEFFNEN.search(s) or wochentage) or not (_SPANNE.search(s) or _NUR_BIS.search(s)): continue
                 if band.startswith("Vollprofil_") and not re.search(r"Öffnungszeit|Geöffnet ist", s): continue   # nur die feste Angabe, nicht der Alltag
                 regeln = oeffnung_regeln(s)
                 if not regeln: continue
@@ -2156,14 +2157,17 @@ def oeffnung_lesen(aliase, dinge, eig, bez):
                 i = name_in(klausel)
                 st = re.match(r"^((?:ST|DK|DV|BS)-\d+) · ", anker)
                 if not i and st and st[1] in dinge: i = st[1]   # Gebäudeführer: das Bauwerk des Abschnitts
+                if not i and wochentage: i = name_in(re.match(r"\s*-?\s*\*\*([^*]+)\*\*", z)[1] if re.match(r"\s*-?\s*\*\*([^*]+)\*\*", z) else "", eng)
                 if not i: i = name_in(anker, eng, True)
                 if not i and band.startswith("Vollprofil_"):
                     p = next((j for a, j in aliase if j.startswith("FB-P") and falte(a) == falte(band[11:].replace("_", " "))), None)
                     i = fuehrt.get(p)
+                fett = re.match(r"\s*-?\s*\*\*([^*]+)\*\*", z)
                 if i and i in dinge: name = dinge[i][2]
+                elif wochentage and fett: name = fett[1].strip()
                 elif subj and subj[-1] not in ("Markt",): name = f"{subj[-1]} ({band.replace('_', ' ')}, {re.sub(r'[*#]', '', anker).strip()})"
                 else: name = re.sub(r"\*", "", anker).strip()
-                out.append((i, name, json.dumps([(sorted(t), v, b, zr) for t, v, b, zr in regeln]), re.sub(r"\*\*", "", s.strip(" |"))[:300], band, anker))
+                out.append((i, name, json.dumps([(sorted(t), v, b, zr, imp) for t, v, b, zr, imp in regeln]), re.sub(r"\*\*", "", s.strip(" |"))[:300], band, anker))
     return out
 
 
@@ -2190,10 +2194,24 @@ BETRIEBSART = [
 LAEDEN = ("Bäckerei", "Metzgerei", "Supermarkt", "Apotheke", "Blumenladen", "Kiosk", "Hofladen", "Laden in den Gassen", "Laden an den Hauptstraßen")
 
 
+_ART_BAND = {}
+
+
 def betriebsart(name):
+    """Betriebsart aus dem Namen, sonst aus dem Band, das den Betrieb einführt („**Zum Kuppelblick**, die Bar …“)."""
     for art, rx in BETRIEBSART:
         if re.search(rx, name): return art
-    return None
+    if name not in _ART_BAND:
+        _ART_BAND[name] = None
+        try:
+            for (t,) in verbindung().execute("select text from abschnitt where text like ?", (f"%**{name}**%",)):
+                m = re.search(r"\*\*" + re.escape(name) + r"\*\*,?\s+(?:die|das|der|ein|eine)\s+([A-ZÄÖÜ][\wäöüß-]+)", t)
+                if m:
+                    _ART_BAND[name] = next((art for art, rx in BETRIEBSART if re.search(rx, m[1])), None)
+                    if _ART_BAND[name]: break
+        except Exception:
+            pass
+    return _ART_BAND[name]
 
 
 def _spannen(zelle):
@@ -2256,9 +2274,12 @@ def offen(name, zeit):
     db = verbindung()
     ids = finde(name) if not re.fullmatch(r"(FB-[A-Z]+-\d+|ST-\d+)", name) else [name]
     if not ids: ids = [i for _, i in im_text(name, OE_ARTEN)[:1]]
-    if not ids:   # ohne Ding: über den Namen der Angabe („Wiekmarkt (4 · Fischerwiek)“)
-        ids = ["name:" + n for (n,) in db.execute("select distinct name from oeffnung where id is null and lower(name) like ?", (f"%{name.lower()}%",))][:1]
-    if not ids and betriebsart(name): ids = ["art:" + name]
+    # ohne Ding mit Angabe: über den Namen der Angabe („Wiekmarkt“, „Der Weihnachtsmarkt am Ring“)
+    mit_angabe = [i for i in ids if db.execute("select 1 from oeffnung where id=?", (i,)).fetchone()]
+    nach_name = ["name:" + n for (n,) in db.execute("select distinct name from oeffnung where id is null and (lower(name) like ? or lower(name) like ? or lower(name) like ? or lower(name) like ?)",
+                     tuple(f"{art}{name.lower()}%" for art in ("", "der ", "die ", "das ")))][:1]
+    ids = mit_angabe + nach_name + [i for i in ids if i not in mit_angabe]
+    if betriebsart(name): ids.append("art:" + name)
     tag = zeit.date(); m = zeit.hour * 60 + zeit.minute; wt = zeit.weekday(); mon = zeit.month
     MON = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
     advent = _advent1(tag.year) <= tag <= dt.date(tag.year, 12, 24)
@@ -2273,8 +2294,11 @@ def offen(name, zeit):
         if ruhe and _WTAG.get(ruhe[0]) == wt: return False, f"Ruhetag {ruhe[0]}"
         if rows:
             passend = []
+            alle_r = [r for regeln, _, _ in rows for r in json.loads(regeln)]
+            genau = any(not r[4] for r in alle_r)   # gibt es Angaben mit Wochentagen, gelten Angaben ohne Tage nicht für fehlende Tage
             for regeln, text, band in rows:
-                for tage, von, bis, zr in json.loads(regeln):
+                for tage, von, bis, zr, imp in json.loads(regeln):
+                    if imp and genau: continue
                     if zr == "advent" and not advent: continue
                     if "-" in zr:
                         a_, b_ = (MON.index(x) + 1 for x in zr.split("-"))
