@@ -8,7 +8,7 @@
 
 **Gliederung:** nach Sachgebiet.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtbuch · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · TB WuA = Themenband Weihnachten und Advent · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes. **Abkürzungen der Fundstellen:** SB = Stadtbuch · NK = Natur- und Klimaband · OB Fw = Organisationsband Feuerwehr · OB RD = Organisationsband Rettungsdienst · FP Fw = Fuhrparkdokument Feuerwehr · TB NV = Themenband Nahverkehr · TB WuH = Themenband Wirtschaft und Handel · TB ST = Themenband Sehenswürdigkeiten und Tourismus · TB KuM = Themenband Kultur und Medien · TB LAF = Themenband Land-, Alm- und Forstwirtschaft · TB WuA = Themenband Weihnachten und Advent · TB GV = Themenband Gesundheitsversorgung · OB SV = Organisationsband Stadtverwaltung · GF = Gebäudeführer · BkV = Buch der kleinen Vereine · PB Fw = Personenband Feuerwehr · ZR = dieses Register (führt selbst).
 
 *Eintragsregeln: `Leitfaden Register und Chroniken.md`, Abschnitt 2 · `Leitfaden Worldbuilding.md`, Abschnitt 6 und 7.*
 
@@ -159,7 +159,7 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Besucher Burg / Kathedrale (Kirche) / Kathedrale (Turm) / Kloster | rund 220.000 / 900.000 / 120.000 / 150.000 | im Jahr | TB ST 3–5 |
 | Kurgäste / Übernachtungen der Kurgäste | rund 25.000 / 150.000 | im Jahr | TB ST 6 |
 | Fahrgäste Seilbahn | rund 350.000 | im Jahr | TB ST 7, OB Bergbahnen |
-| Skipass Tageskarte | 38 / Kinder 19 | € | TB ST 7, TB Nahverkehr |
+| Skipass Tageskarte | 38 / Kinder 19 | € | TB ST 7, TB NV 8 |
 | Fahrgäste Dampfzug | rund 12.000 | im Jahr | TB ST 9 |
 | Besucher Schaubergwerk Candlewick | rund 30.000 | im Jahr | TB ST 10 |
 | Übernachtungen Advent bis Dreikönig / Winter / Sommer / übrige Wochen | rund 90.000 / 200.000 / 290.000 / 70.000 | im Jahr | TB ST 11 |
