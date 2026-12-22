@@ -852,6 +852,41 @@ def nahverkehr(zeilen, zeitpunkt=None):
     return list(dict.fromkeys(out))
 
 
+OFFEN_SAGT = re.compile(r"(?i)\b(hat|ist|sind|haben)\b(?:\s+[\wäöüßÄÖÜéë'-]+){0,4}?\s+(geöffnet|offen)\b|\b(hat|haben)\s+auf\b|\böffnet\b|\bschließt\s+(?:gerade\s+)?auf\b")
+ZU_SAGT = re.compile(r"(?i)\b(hat|ist|sind|haben)\b(?:\s+[\wäöüßÄÖÜéë'-]+){0,4}?\s+(geschlossen|zu)\b|\bRuhetag\b")
+ORTSWORT = re.compile(r"\b(Laden|Läden|Café|Boutique|Geschäft|Markt|Bibliothek|Museum|Wirtshaus|Stube|Bäckerei|Praxis|Lokal|Restaurant)\b")
+BETRIEB_LAEUFT = re.compile(r"(?i)\b(bedient|kassiert|nimmt\s+\w+\s+Bestellung|verkauft\s+\w+\s+(?:an|einer|einem)|die ersten Kund\w+ kommen herein|steht an der Kasse)\b")
+
+
+def oeffnung(zeilen, ort, zeitpunkt=None):
+    """Öffnungszeiten: was der Text über offen oder zu sagt, gegen die Angaben der Bände zur Zeit des Strangs."""
+    out = []
+    if not hasattr(zeitpunkt, "hour"): return out
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        mit = {i for (i,) in db.execute("select distinct id from oeffnung where id is not null")} | \
+              {i for (i,) in db.execute("select id from eigenschaft where schluessel='ruhetag'")}
+    except Exception:
+        return out
+    ort_status = weltdb.offen(ort, zeitpunkt) if ort else (None, "")
+    for i, z in zeilen:
+        if not z.strip() or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in SATZ.split(z.lstrip("> ")):
+            erz = ohne_rede(satz)
+            if ANDERE_ZEIT.search(erz) and not re.search(r"\bjetzt\b", erz): continue
+            dinge = [d for n, d in weltdb.im_text(erz, weltdb.OE_ARTEN) if d in mit]
+            ziele = [(d, weltdb.offen(d, zeitpunkt), True) for d in dinge] or \
+                    ([(ort, ort_status, bool(ORTSWORT.search(erz)))] if ort_status[0] is not None else [])
+            for d, (ist, text), genannt in ziele:
+                name = weltdb.ding(d)["name"] if str(d).startswith(("FB-", "ST-")) else d
+                if ist is False and ((genannt and OFFEN_SAGT.search(erz)) or BETRIEB_LAEUFT.search(erz)):
+                    out.append((i, f"Öffnungszeiten: {name} im Text offen, um {zeitpunkt:%H:%M} laut Band zu – {text}"))
+                elif ist is True and genannt and ZU_SAGT.search(erz):
+                    out.append((i, f"Öffnungszeiten: {name} im Text zu, um {zeitpunkt:%H:%M} laut Band offen – {text}"))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -864,7 +899,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

@@ -18,6 +18,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
                                              # und ihre letzten Aufenthalte (Ort, von, bis, mit wem)
   python3 weltdb.py anwesend "JJJJ-MM-TT HH:MM"   # wer laut Erzählstand zu dieser Zeit wo ist (Stränge und Chronik)
   python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
+  python3 weltdb.py offen ["<Ort>"] ["JJJJ-MM-TT HH:MM"]   # Öffnungszeiten aus den Bänden; mit Zeit: offen, zu oder unbekannt
   python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
   python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
   python3 weltdb.py betrieb "JJJJ-MM-TT HH:MM"   # was zu dieser Zeit fährt: Straßenbahn, Linie E, RE, RB, Seilbahn
@@ -66,6 +67,8 @@ Tabellen
                                            per Chat …) ab ihrer ersten Zeile bis zum Ende des Strangs; ohne Chronik die sieben
                                            aus der Ereigniszeile (grund „ereigniszeile“)
   chronikzuordnung(geschehen, zeit, kapitel, strang)   Chronikzeile → Strang (Zeitfenster, Ort im Text, Strangname); None = ohne Strang
+  oeffnung(id, name, regeln, text, band, anker)   Öffnungszeiten aus Bänden und Vollprofilen (Regeln als JSON: Tage, von, bis,
+                                           Zeitraum wie advent oder april-oktober); dazu Eigenschaft ruhetag der Betriebe
   halt(name, linien, stadtteil, x, y, benannt, art)   Haltestellenregister (Straßenbahn mit Lage, Passbusse)
   linie(linie, verkehr, weg, laenge, fahrzeit, takt, fahrzeug)   Straßenbahn, Bus, Bahn aus dem Themenband Nahverkehr
   linienhalt(linie, nr, halt, km, minute)   Linienweg als kürzeste Kette der Haltestellen einer Linie, Minute geschätzt
@@ -191,6 +194,7 @@ def bauen(still=False):
     create table linie(linie text, verkehr text, weg text, laenge real, fahrzeit int, takt text, fahrzeug text);
     create table linienhalt(linie text, nr int, halt text, km real, minute real);
     create table takt(verkehr text, linie text, tage text, von int, bis int, minuten int, text text);
+    create table oeffnung(id text, name text, regeln text, text text, band text, anker text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -518,6 +522,9 @@ def bauen(still=False):
     c.executemany("insert into aufenthalt values (?,?,?,?,?,?,?,?)", au_)
     c.executemany("insert into chronikzuordnung values (?,?,?,?)", zu)
     # Nahverkehr: Haltestellen mit Lage und Linien, Linien mit Weg, Länge, Fahrzeit, Takt; Linienwege; Takte und Betriebszeiten
+    # Öffnungszeiten: Sätze mit „geöffnet/offen/Öffnungszeiten“ und Uhrzeiten, dem Ding im Satz, der Überschrift oder dem
+    # Betrieb der Person (Vollprofil) zugeordnet; Regeln als JSON [(Wochentage, von, bis, Zeitraum)]
+    c.executemany("insert into oeffnung values (?,?,?,?,?,?)", oeffnung_lesen(aliase, dinge, eig, bez))
     for t, rows in zip(("halt", "linie", "linienhalt", "takt"), nahverkehr_lesen()):
         if rows: c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows)
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
@@ -2031,6 +2038,17 @@ def fahrt(a, b, zeit=None):
     return res
 
 
+def oeffnung_pruefen():
+    """Ruhetag gegen eine Öffnungsangabe, die diesen Tag einschließt."""
+    db = verbindung(); out = []
+    for i, regeln, text, band in db.execute("select id, regeln, text, band from oeffnung where id is not null"):
+        for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='ruhetag'", (i,)):
+            if any(_WTAG.get(w) in t for t, *_ in json.loads(regeln)):
+                n = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
+                out.append(f"Öffnungszeiten: {n} ({i}) hat Ruhetag {w}, [[{band}]] nennt den Tag als geöffnet: „{text[:90]}“")
+    return out
+
+
 def nahverkehr_pruefen():
     """Haltestellenregister gegen den Themenband: Zahl der Haltestellen, Linien ohne Beschreibung, große Lücken im Linienweg."""
     db = verbindung(); out = []
@@ -2048,6 +2066,138 @@ def nahverkehr_pruefen():
             out.append(f"Nahverkehr: Linie {li} zwischen {prev[li][0]} und {halt} {km - prev[li][1]:.1f} km ohne Haltestelle (Themenband: außerhalb der Stadt höchstens rund 1000 m)")
         prev[li] = (halt, km)
     return out
+
+
+# ------------------------------------------------------------------ Öffnungszeiten
+
+_WTAG = {"montag": 0, "dienstag": 1, "mittwoch": 2, "donnerstag": 3, "freitag": 4, "samstag": 5, "sonntag": 6}
+_WR = r"(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)s?"
+OEFFNEN = re.compile(r"(?i)\b(geöffnet|Öffnungszeit\w*|offen|Was offen ist)\b")
+_SPANNE = re.compile(r"(?:von\s+)?(\d{1,2})(?:[:.](\d\d))?\s*(?:–|-|bis)\s*(\d{1,2})(?:[:.](\d\d))?\s*Uhr")
+_NUR_BIS = re.compile(r"\bbis\s+(\d{1,2})(?:[:.](\d\d))?\s*Uhr")
+OE_ARTEN = ("betrieb", "bauwerk", "platz", "fest", "veranstaltung", "organisation", "raum", "verein")
+
+
+def _tage_aus(t):
+    """Wochentage aus einem Satzteil: „dienstags bis sonntags“, „Montag bis Freitag“, „freitags und samstags“, „täglich“."""
+    t = t.lower()
+    m = re.search(_WR + r"\s+bis\s+" + _WR, t)
+    if m: return set(range(_WTAG[m[1]], _WTAG[m[2]] + 1))
+    tage = {_WTAG[d] for d in re.findall(_WR, t)}
+    if tage: return tage
+    if re.search(r"täglich|jeden tag|das ganze jahr", t): return set(range(7))
+    if "werktags" in t: return set(range(6))
+    if "wochenende" in t: return {5, 6}
+    return None
+
+
+def _zeitraum(t):
+    t = t.lower()
+    if "advent" in t: return "advent"
+    m = re.search(r"(januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember) bis (januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)", t)
+    if m: return f"{m[1]}-{m[2]}"
+    return ""
+
+
+def oeffnung_regeln(text):
+    """Satz → Regeln [(tage, von, bis, zeitraum)]; von/bis in Minuten. Ein Teil ohne Tage übernimmt die des vorigen,
+    ein „bis 22 Uhr“ ohne Beginn den Beginn des vorigen Teils."""
+    regeln, tage, von, zr, erste = [], None, None, "", None
+    for teil in re.split(r";|,(?!\d)| sowie ", re.sub(r"\*\*", "", text)):
+        t2 = _tage_aus(teil); z = _zeitraum(teil) or zr
+        if _zeitraum(teil) and t2 is None and erste is not None: tage = erste   # „im Advent bis 20 Uhr“ gilt für die Haupttage
+        zr = z
+        if t2 is not None: tage = t2
+        m = _SPANNE.search(teil)
+        if m:
+            von = int(m[1]) * 60 + int(m[2] or 0); bis = int(m[3]) * 60 + int(m[4] or 0)
+            regeln.append((tage if tage is not None else set(range(7)), von, bis, z))
+            if erste is None: erste = regeln[-1][0]
+            continue
+        m = _NUR_BIS.search(teil)
+        if m and von is not None:
+            regeln.append((t2 if t2 is not None else (tage if tage is not None else set(range(7))), von, int(m[1]) * 60 + int(m[2] or 0), z))
+    return regeln
+
+
+def oeffnung_lesen(aliase, dinge, eig, bez):
+    """Öffnungszeiten aus den Bänden und Vollprofilen: [(id, name, regeln_json, text, band, anker)]."""
+    namen = sorted(((a, i) for a, i in set(aliase) if dinge.get(i, (0, ""))[1] in OE_ARTEN and len(a) >= 5
+                    and not re.fullmatch(r"(fb|st|dk|dv|bs)-[a-z]*-?\d+", a)), key=lambda x: -len(x[0]))
+    eng = [(a, i) for a, i in namen if dinge[i][1] in ("betrieb", "fest", "veranstaltung", "raum", "verein")]
+    def name_in(t, liste=None, genau=False):
+        kl = t.lower(); best = None
+        for a, i in (liste or namen):
+            m = re.search(r"(?<![\w-])" + re.escape(a) + r"(?![\w])", kl)
+            # genau (Überschrift): „Weihnachtsmarkt am Ring“ ist nicht der Weihnachtsmarkt der Stadt
+            if m and genau and re.match(r"\s+(am|an der|an den|auf der|auf dem|im|in der|vom|von der|beim|bei der)\b", kl[m.end():]): continue
+            if m and (best is None or m.start() < best[0]): best = (m.start(), i)
+        return best[1] if best else None
+    fuehrt = {}
+    for v, art, z, q in bez:
+        if art == "fuehrt": fuehrt.setdefault(v, z)
+    falte = lambda t: t.lower().replace("ë", "e").replace("é", "e").replace("è", "e").replace("ç", "c")
+    out = []
+    for pfad in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(pfad)[:-3]
+        if band in ("Terminregister", "Ausnahmenregister", "Zahlenregister", "Vorbildband"): continue
+        anker = band
+        for z in _lies(pfad).split("\n"):
+            h = re.match(r"^#{1,4} (.+)$", z)
+            if h: anker = h[1].strip(); continue
+            for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ*])", z):
+                if not OEFFNEN.search(s) or not (_SPANNE.search(s) or _NUR_BIS.search(s)): continue
+                if band.startswith("Vollprofil_") and not re.search(r"Öffnungszeit|Geöffnet ist", s): continue   # nur die feste Angabe, nicht der Alltag
+                regeln = oeffnung_regeln(s)
+                if not regeln: continue
+                sp = _SPANNE.search(s) or _NUR_BIS.search(s)
+                klausel = re.split(r"[,;:|]|(?<=\.)\s", s[:sp.start()])[-1]   # der Satzteil vor der Uhrzeit
+                subj = re.findall(r"\b(?:[Dd]er|[Dd]ie|[Dd]as)\s+([A-ZÄÖÜ][\wäöüß-]+)", klausel) or re.findall(r"\b(?:[Dd]er|[Dd]ie|[Dd]as)\s+([A-ZÄÖÜ][\wäöüß-]+)", s[:sp.start()])
+                i = name_in(klausel)
+                st = re.match(r"^((?:ST|DK|DV|BS)-\d+) · ", anker)
+                if not i and st and st[1] in dinge: i = st[1]   # Gebäudeführer: das Bauwerk des Abschnitts
+                if not i: i = name_in(anker, eng, True)
+                if not i and band.startswith("Vollprofil_"):
+                    p = next((j for a, j in aliase if j.startswith("FB-P") and falte(a) == falte(band[11:].replace("_", " "))), None)
+                    i = fuehrt.get(p)
+                if i and i in dinge: name = dinge[i][2]
+                elif subj and subj[-1] not in ("Markt",): name = f"{subj[-1]} ({band.replace('_', ' ')}, {re.sub(r'[*#]', '', anker).strip()})"
+                else: name = re.sub(r"\*", "", anker).strip()
+                out.append((i, name, json.dumps([(sorted(t), v, b, zr) for t, v, b, zr in regeln]), re.sub(r"\*\*", "", s.strip(" |"))[:300], band, anker))
+    return out
+
+
+def offen(name, zeit):
+    """Hat ein Ort zur Zeit (datetime) offen? → (True/False/None, Text). None: keine Angabe in den Bänden."""
+    db = verbindung()
+    ids = finde(name) if not re.fullmatch(r"(FB-[A-Z]+-\d+|ST-\d+)", name) else [name]
+    if not ids: ids = [i for _, i in im_text(name, OE_ARTEN)[:1]]
+    if not ids:   # ohne Ding: über den Namen der Angabe („Wiekmarkt (4 · Fischerwiek)“)
+        ids = ["name:" + n for (n,) in db.execute("select distinct name from oeffnung where id is null and lower(name) like ?", (f"%{name.lower()}%",))][:1]
+    for i in ids:
+        rows = db.execute("select regeln, text, band from oeffnung where " + ("name=?" if i.startswith("name:") else "id=?"), (i[5:] if i.startswith("name:") else i,)).fetchall()
+        ruhe = [w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='ruhetag'", (i,))]
+        if ruhe and _WTAG.get(ruhe[0]) == zeit.weekday():
+            return False, f"Ruhetag {ruhe[0]}"
+        if not rows: continue
+        tag = zeit.date(); m = zeit.hour * 60 + zeit.minute; wt = zeit.weekday(); mon = zeit.month
+        MON = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
+        passend = []
+        for regeln, text, band in rows:
+            for tage, von, bis, zr in json.loads(regeln):
+                if zr == "advent" and not (_advent1(tag.year) <= tag <= dt.date(tag.year, 12, 24)): continue
+                if "-" in zr:
+                    a_, b_ = (MON.index(x) + 1 for x in zr.split("-"))
+                    if not (a_ <= mon <= b_ if a_ <= b_ else (mon >= a_ or mon <= b_)): continue
+                if wt in tage: passend.append((1 if zr else 0, von, bis, text, band))
+        alle = " · ".join(f"{t} ({b})" for _, t, b in rows)
+        if not passend: return False, f"an diesem Tag laut Band nicht geöffnet: {alle}"
+        rang = max(p[0] for p in passend)
+        oben = [p for p in passend if p[0] == rang]
+        von = min(p[1] for p in oben); bis = max(p[2] for p in oben)
+        txt = f"geöffnet {von // 60}:{von % 60:02d} bis {bis // 60}:{bis % 60:02d} Uhr ({oben[0][3][:120]}, {oben[0][4]})"
+        return (von <= m < bis), txt
+    return None, "keine Öffnungszeiten in den Bänden"
 
 
 SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
@@ -2452,6 +2602,8 @@ def pruefen():
     out += erzaehlstand_pruefen()
     # 16 Nahverkehr: Zahl der Haltestellen, Linien ohne Beschreibung, große Lücken im Linienweg
     out += nahverkehr_pruefen()
+    # 17 Öffnungszeiten: Ruhetag gegen Öffnungsangabe
+    out += oeffnung_pruefen()
     # Was eine Ausnahme deckt, ist kein Befund; es bleibt in GEDECKT sichtbar
     global GEDECKT
     GEDECKT = [(b, g) for b in out for g in [gedeckt(b)] if g]
@@ -2591,6 +2743,17 @@ if __name__ == "__main__":
                 tk, tx = betrieb(v, zeit, li)
                 print(f"{v}{' ' + li if li else ''}: " + (f"fährt, Takt {tk} Minuten ({tx})" if tk else f"keine Fahrt ({tx})"))
             print("Busse: Takte nur als Text im Themenband Nahverkehr, Kapitel 4")
+    elif a[0] == "offen":
+        if len(a) >= 3 and re.match(r"\d{4}-\d\d-\d\d", a[-1].split()[0]) or (len(a) >= 4 and re.match(r"\d{4}-\d\d-\d\d$", a[-2])):
+            zeit_t = " ".join(a[-2:]) if re.match(r"\d{4}-\d\d-\d\d$", a[-2]) else a[-1]
+            name = " ".join(a[1:len(a) - (2 if re.match(r"\d{4}-\d\d-\d\d$", a[-2]) else 1)])
+            ist, tx = offen(name, dt.datetime.fromisoformat(zeit_t))
+            print({True: "offen", False: "zu", None: "unbekannt"}[ist] + f" · {tx}")
+        else:
+            db = verbindung()
+            for i, n, t, b in db.execute("select id, name, text, band from oeffnung order by name"):
+                if len(a) > 1 and " ".join(a[1:]).lower() not in n.lower(): continue
+                print(f"{n}{' (' + i + ')' if i else ''} · {t[:140]} · {b}")
     elif a[0] == "straenge":
         db = verbindung(); kap = " ".join(a[1:])
         for r in db.execute("select kapitel, nr, ort, beginn, ende, namen, woerter, chronik from strang order by kapitel, nr"):

@@ -554,6 +554,16 @@ def wissen_teil(figs, t=None):
     return out or ["*Noch nichts erzählt.*"]
 
 
+def oeffnung_teil(t, ort):
+    """Der Ort zur Uhrzeit: offen, zu oder unbekannt, laut Öffnungszeiten und Ruhetag der Bände."""
+    try:
+        import weltdb, datetime as dt_
+        ist, tx = weltdb.offen(ort, dt_.datetime(t.year, t.month, t.day, t.hour, t.minute))
+        return [f"- {ort} um {t:%H:%M}: " + {True: "offen", False: "zu", None: "keine Angabe in den Bänden"}[ist] + (f" ({tx})" if ist is not None else "")]
+    except Exception as e:
+        return [f"*(Öffnungszeiten nicht gelesen: {e})*"]
+
+
 def nahverkehr_teil(t, ort):
     """Nächste Haltestellen am Ort, was zur Uhrzeit fährt (Straßenbahn, Linie E, RE, RB, Seilbahn)."""
     try:
@@ -586,6 +596,7 @@ def paket(zeit, ort, figuren):
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
     sp_z, _ = stellplaetze(ort); sp_z += hausbuch_teil(t, ort)
     teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "",
+             "## Geöffnet? (`weltdb.py offen`)", *oeffnung_teil(t, ort), "",
              "## Nahverkehr (Haltestellenregister, Themenband Nahverkehr; `weltdb.py fahrt` für Wege)", *nahverkehr_teil(t, ort), "",
              "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
