@@ -13,6 +13,7 @@ wo beide etwas Unvereinbares sagen:
   Beginn     „seit September“ ohne Jahr gegen ein früheres Jahr oder ein zweites/drittes Lehrjahr
   Alter      „ist neunzehn“, „(19)“, „19 Jahre“ bei einer Person gegen ihr Alter laut Datenbank
   Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
+  Dialog     Spitzname im falschen Mund; Sie zwischen Leuten, die sich duzen (Netz, Familie, Organisation)
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
   python3 faktenabgleich.py "<Kapitel.md>"          # eigenständig
@@ -270,6 +271,62 @@ def einrichtung(text, ort):
     return [f"Einrichtung laut Hausbuch, {' '.join(teil)}: " + " · ".join(teile) + f" ([[{hb}]])"]
 
 
+FORMELL = re.compile(r"(?<![.!?„]\s)(?<!^)(?<![.!?]\s\s)\b(Sie|Ihnen|Ihr|Ihre|Ihren|Ihrem|Ihrer)\b")
+
+
+def dialog(zeilen):
+    """Spitznamen im falschen Mund und Sie unter Leuten, die sich duzen (Beziehungsnetze, Organisationen, Familie)."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return out
+    vorn = {}
+    for n, i in BESETZUNG.items():
+        if " " not in n: vorn[n] = i
+    name = lambda i: (db.execute("select name from ding where id=?", (i,)).fetchone() or [i])[0]
+    familie = lambda i: {z for (z,) in db.execute("select zu from beziehung where von=? and art in ('elternteil_von','grosselternteil_von','geschwister_von','ehe_mit','partner_von','verwandt_mit')", (i,))} | \
+                        {v for (v,) in db.execute("select von from beziehung where zu=? and art in ('elternteil_von','grosselternteil_von','geschwister_von','ehe_mit','partner_von','verwandt_mit')", (i,))}
+    spitz = [(p, n, von, nicht) for p, n, von, nicht in db.execute("select person, name, von, nicht from spitzname") if len(n) <= 6 and " " not in n]
+    def erlaubt(p, von, sprecher):
+        if sprecher == p: return True
+        if re.search(r"(?i)familie", von) and sprecher in familie(p): return True
+        for t in re.split(r",| und |;", re.sub(r"„[^“]*“|\bnur\b|\bihre?\b|\bseine?\b", "", von)):
+            t = t.strip()
+            if not t: continue
+            if any(i == sprecher for i in weltdb.finde(t)) or (t.split()[0] in vorn and vorn[t.split()[0]] == sprecher): return True
+        return False
+    def du(a, b):
+        if b in familie(a): return True
+        if db.execute("select 1 from verbindung where (von=? and zu=?) or (von=? and zu=?)", (a, b, b, a)).fetchone(): return True
+        org = lambda x: {z for (z,) in db.execute("select zu from beziehung where von=? and art='mitglied_von'", (x,))}
+        return bool(org(a) & org(b))
+    sprecher_block = None
+    for i, z in zeilen:
+        m = re.match(r"^>\s*\*\*([^*]+)\*\*\s*·", z)
+        if m: sprecher_block = vorn.get(m[1].strip().split()[0]); continue
+        if z.startswith(">"):
+            reden = [(z[1:], sprecher_block, None)]
+        else:
+            sprecher_block = None
+            draussen = re.sub(r"„[^“]*“", " ", z)
+            genannt = [vorn[w] for w in dict.fromkeys(re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", draussen)) if w in vorn]
+            sv = re.search(r"\b(?:sagt|fragt|ruft|meint|antwortet|murmelt|flüstert|brummt|erwidert)\s+([A-ZÄÖÜ][\wäöüßéèëç'-]+)(?:\s+zu\s+([A-ZÄÖÜ][\wäöüßéèëç'-]+))?", draussen)
+            sp = vorn.get(sv[1]) if sv and sv[1] in vorn else (genannt[0] if len(genannt) == 1 else None)
+            an_ = vorn.get(sv[2]) if sv and sv[2] and sv[2] in vorn else None
+            andere = [g for g in dict.fromkeys(vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", z) if w in vorn) if g != sp]
+            reden = [(q, sp, an_ or (andere[0] if len(andere) == 1 else None)) for q in re.findall(r"„([^“]*)“", z)]
+        for q, sp, an in reden:
+            if not sp: continue
+            for p, n, von, nicht in spitz:
+                if re.search(r"(?<![\wäöüß])" + re.escape(n) + r"(?![\wäöüß])", q) and not erlaubt(p, von, sp):
+                    out.append((i, f"Spitzname „{n}“ für {name(p)}: hier sagt ihn {name(sp)}; laut Privatem Netz: {von[:80]}"))
+            if an and FORMELL.search(" " + q) and du(sp, an):
+                out.append((i, f"Anrede: {name(sp)} siezt {name(an)}? Die beiden duzen sich (Netz, Familie oder gemeinsame Organisation)"))
+    return out
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile. Rückgabe [(index, hinweis)]."""
     text = "\n".join(z for _, z in zeilen)
@@ -281,6 +338,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
+    out += dialog(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

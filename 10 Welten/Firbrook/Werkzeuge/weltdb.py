@@ -127,6 +127,9 @@ def bauen(still=False):
     create virtual table abschnitt_fts using fts5(text, content='abschnitt', content_rowid='nr', tokenize='unicode61 remove_diacritics 2');
     create table fundstelle(id text, band text, anker text, zeile int);
     create table meta(schluessel text primary key, wert text);
+    create table verbindung(von text, zu text, richtung text, stufe text, grund text, quelle text);
+    create table spitzname(person text, name text, von text, nicht text, quelle text);
+    create table gag(titel text, gruppe text, beteiligte text, text text, quelle text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -234,6 +237,13 @@ def bauen(still=False):
 
     # Geschichte: Chronik und Nachrichtenprotokoll mit Beteiligten (über die Besetzung des Kapitels), Orten und Strang
     geschichte_lesen(ding, aliase, eig, bez, dinge, K)
+
+    # Beziehungsnetze, Spitznamen, Running Gags, Ortsspitznamen
+    netz = netze_lesen(aliase, dinge)
+    c.executemany("insert into verbindung values (?,?,?,?,?,?)", netz["verbindung"])
+    c.executemany("insert into spitzname values (?,?,?,?,?)", netz["spitzname"])
+    c.executemany("insert into gag values (?,?,?,?,?)", netz["gag"])
+    aliase.extend(netz["ortsalias"])
 
     # Abschnitte und Volltext
     nr = 0; abschn = []
@@ -721,6 +731,84 @@ def geschichte(name=None, bis=None, seit=None):
         beteiligt = [nm(v) for v in wer] + ([f"an {', '.join(nm(z) for z in an)}"] if an else [])
         out.append((zeit, art, text, wie, beteiligt, orte, i))
     return sorted(out, key=lambda x: x[0])   # gleiche Minute: Reihenfolge der Chronik und des Protokolls
+
+
+SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
+
+
+def netze_lesen(aliase, dinge):
+    """Verbindungen (A ↔ B / A → B) aus Privatem Netz, Umfeld und Örtlichen Netzen; Spitznamen; Running Gags; Ortsspitznamen."""
+    personen = {}
+    for a_, i in aliase:
+        if i.startswith("FB-P") and " " in a_: personen.setdefault(a_, i)
+    sieben = {n.split()[0].lower(): personen.get(n.lower()) for n in SIEBEN}
+    vor = {}
+    for a_, i in personen.items(): vor.setdefault(a_.split()[0], set()).add(i)
+    def person(t, kontext=None):
+        t = re.sub(r"\*\*|\[\[[^|\]]*\||\]\]|\[\[|\(\d+\)|^(Dr\.|Prof\.)\s+", "", t).strip(" .,;:").lower()
+        if not t: return None
+        if t in personen: return personen[t]
+        if t in sieben and sieben[t]: return sieben[t]
+        if kontext and t.split()[0] == kontext.split()[0].lower(): return personen.get(kontext.lower())
+        if " " not in t and len(vor.get(t, ())) == 1: return next(iter(vor[t]))
+        return None
+    out = {"verbindung": [], "spitzname": [], "gag": [], "ortsalias": []}
+    dateien = [os.path.join(ERZ, "Privates_Netz_Firbrook.md"), os.path.join(ERZ, "Privates_Netz_Firbrook_Umfeld.md")] + \
+              sorted(glob.glob(os.path.join(B, "Oertliches_Netz_*.md")))
+    for datei in dateien:
+        band = os.path.basename(datei)[:-3]; eigner = None; kopf = ""
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^(#{2,4})\s+(.+?)\s*$", z)
+            if h:
+                kopf = h[2]; m = re.match(r"\d+ · (.+)$", h[2])
+                if m and person(m[1]): eigner = m[1]
+                continue
+            # Tabellenzeilen „A ↔ B | Grund“ oder Listen „- **A ↔ B** — Grund“ / „**A ↔ B.** Text“
+            m = re.match(r"^\|\s*(.+?)\s+(↔|→)\s+(.+?)\s*\|\s*(.*?)\s*\|(?:\s*(.*?)\s*\|)?\s*$", z) or \
+                re.match(r"^\s*-?\s*\*\*(.+?)\s+(↔|→)\s+(.+?)\.?\*\*\.?\s*[—–-]?\s*(.*)$", z)
+            if not m: continue
+            a_, b_ = person(m[1], eigner), person(m[3], eigner)
+            if not a_ or not b_: continue
+            stufe = m[4].strip() if len(m.groups()) >= 5 and m[5] is not None and m[4] in ("tragend", "vorhanden", "lose") else \
+                    ("tragend" if "Tragend" in kopf else "vorhanden" if "Vorhanden" in kopf else "lose" if "Lose" in kopf else "")
+            grund = (m[5] if len(m.groups()) >= 5 and m[5] is not None else m[4] or "").strip()[:300]
+            out["verbindung"].append((a_, b_, m[2], stufe, grund, f"{band}#{kopf}"))
+    # Spitznamen: Tabelle „Person | Wie sie genannt wird | Von wem | Wer nicht“
+    for z in _lies(os.path.join(ERZ, "Privates_Netz_Firbrook.md")).split("\n"):
+        c = _zellen(z) if z.startswith("|") else []
+        if len(c) >= 4:
+            p = person(c[0])
+            if not p: continue
+            for n in re.findall(r"„([^“]{1,20})“", c[1]):
+                if " " in n and not re.fullmatch(r"die \d+.*|der .*", n): pass
+                von = c[2].strip(); nicht = c[3].strip() if len(c) > 3 else ""
+                out["spitzname"].append((p, n, von, nicht, "Privates_Netz_Firbrook#6 · Spitznamen und Anreden"))
+    # Running Gags: Abschnitt „Laufende Späße und Rituale“ der Netze
+    for datei in dateien:
+        band = os.path.basename(datei)[:-3]; gruppe = None; drin = False
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^(#{2,4})\s+(.+?)\s*$", z)
+            if h:
+                if len(h[1]) == 2: drin = "Späße" in h[2] or "Rituale" in h[2] or "Running" in h[2]
+                gruppe = h[2]; continue
+            m = re.match(r"^\s*-\s+\*\*(.+?)\*\*\s*(.*)$", z)
+            if drin and m:
+                text = m[2]
+                wer = []
+                for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+(?: [A-ZÄÖÜ][\wäöüßéèëç'-]+)?", m[1] + " " + text):
+                    i = person(w) or person(w.split()[0]) if w.split()[0].lower() in sieben else person(w)
+                    if i and i not in wer: wer.append(i)
+                out["gag"].append((m[1].strip(" .“„"), gruppe, ",".join(wer), text[:400], f"{band}#{gruppe}"))
+    # Ortsspitznamen aus dem Projektblatt Dialog („der Acker“ = Stadion)
+    ziel = {a_: i for a_, i in aliase if not i.startswith(("FB-P", "FB-T"))}
+    for z in _lies(os.path.join(ERZ, "Projektblatt_Dialog_Firbrook.md")).split("\n"):
+        c = _zellen(z) if z.startswith("|") else []
+        if len(c) >= 2 and "[[" in c[0] and re.match(r"\*\*(der|die|das) ", c[1]):
+            ort = re.sub(r"\[\[([^|\]]+).*", r"\1", c[0]).strip("[ \\").lower()
+            if ort in ziel:
+                sp = c[1].strip("* ").lower()
+                out["ortsalias"] += [(sp, ziel[ort]), (re.sub(r"^(der|die|das) ", "", sp), ziel[ort])]
+    return out
 
 
 def _veraltet():
