@@ -9,7 +9,7 @@ oder Viertel, so wie er in den Bänden heißt. Ausgabe nach stdout oder --aus.
 
 Inhalt: Zeit und Licht am Ort · Wetter (heute, Vortag, Vorhersage) · Termine des Tages, laut Kalender jetzt, nächstes
 persönliches und allgemeines Ereignis · Sport des Tages · je Figur Stimme (Stimmenbuch), Alltag (Vollprofil XIV),
-Kleiderschrank kurz, Fahrzeuge, Wohnort und Wege · Beziehungen zwischen den Anwesenden und ihr Umfeld · der Ort in Bänden und
+Kleiderschrank kurz, Fahrzeuge, Wohnort und Wege · letzter Stand je Figur (wo zuletzt, mit wem, Weg hierher, Kleidung des Tages) · Beziehungen zwischen den Anwesenden und ihr Umfeld · der Ort in Bänden und
 Netzen · was die Figuren schon erlebt und geschrieben haben (Chroniken, Nachrichtenprotokoll) · Fundstellen zum
 gezielten Nachlesen · Nahverkehr am Ort: nächste Haltestellen, was zur Uhrzeit fährt. Liest nur."""
 import os, re, sys, json, glob, datetime as dt
@@ -595,6 +595,60 @@ def nahverkehr_teil(t, ort):
         return [f"*(Nahverkehr nicht gelesen: {e})*"]
 
 
+def stand_teil(figs, t, ort):
+    """Letzter Stand je Figur vor der Szene: wo zuletzt erzählt (mit wem, bis wann), Weg zum Ort der Szene, Kleidung des Tages
+    (Kleidungsstücke, die die Stränge des Tages bei ihr nennen, und die Angabe „kleidung“ der Kapitelnotiz)."""
+    out = []
+    try:
+        import weltdb, faktenabgleich as FA, math
+    except Exception as e:
+        return [f"*(Letzter Stand nicht gelesen: {e})*"]
+    bis = t.strftime("%Y-%m-%d %H:%M"); tag = t.strftime("%Y-%m-%d")
+    db = weltdb.verbindung()
+    kl_rx = re.compile(r"(?<![\wäöüß-])(" + "|".join(sorted(FA.KLEID, key=len, reverse=True)) + r")(?![a-zäöüß])")
+    for f in figs:
+        if f.get("id", "?") == "?": continue
+        au = [a for a in weltdb.aufenthalte(f["id"], bis) if a[0] < bis]
+        if not au:
+            out.append(f"- **{f['name']}:** in der Geschichte noch nicht erzählt"); continue
+        von, bis_, o, kap, nr, grund, mit = au[-1]
+        zeile = f"- **{f['name']}:** zuletzt {o}, {von[5:]}–{bis_[11:]} ({kap}, Strang {nr})" + (f", mit {', '.join(mit[:6])}" if mit else "")
+        if o.split(",")[0].strip().lower() != ort.split(",")[0].strip().lower():
+            oid = (db.execute("select ort_id from aufenthalt where person=? and kapitel=? and strang=?", (f["id"], kap, nr)).fetchone() or [None])[0]
+            pa = weltdb.lage(oid) if oid else None; pb = weltdb.lage(ort)
+            luecke = (t - dt.datetime.fromisoformat(bis_)).total_seconds() / 60
+            if pa and pb:
+                d = math.hypot(pa[0] - pb[0], pa[1] - pb[1])
+                zeile += f"; bis hierher {d / 1000:.1f} km Luftlinie, {luecke:.0f} min seit dem Strang"
+        out.append(zeile)
+        # Kleidung des Tages: Stränge dieses Tages, in denen sie anwesend war
+        schrank = [(n.lower(), n) for (n,) in db.execute("select d.name from beziehung r join ding d on d.id=r.zu where r.von=? and r.art='besitzt'", (f["id"],))]
+        gesehen = []
+        for kap_, nr_, zl in db.execute("""select s.kapitel, s.nr, s.zeile from strang s join aufenthalt a on a.kapitel=s.kapitel and a.strang=s.nr
+                                           where a.person=? and substr(s.beginn,1,10)=? and s.beginn<? order by s.beginn""", (f["id"], tag, bis)):
+            m = re.match(r"(.+), Kapitel (\d+)$", kap_)
+            pfad = os.path.join(WELT, "Geschichten", m[1], f"Kapitel {int(m[2]):03d}.md") if m else ""
+            if not os.path.exists(pfad): continue
+            zz = lies(pfad).split("\n")
+            kopf = re.search(r'^kleidung:\s*"?(.+?)"?\s*$', "\n".join(zz[:80]), re.M)
+            if kopf:
+                for teil in kopf[1].split("; "):
+                    if teil.startswith(vorname(f) + ":") and teil not in gesehen: gesehen.append(teil)
+            strang_z = []
+            for z in zz[zl:]:
+                if z.strip() == "---": break
+                strang_z.append(z)
+            andere = [n.split()[0] for n in weltdb.SIEBEN if n.split()[0] != vorname(f)]
+            for satz in FA.SATZ.split(FA.ohne_rede(" ".join(strang_z))):
+                if vorname(f) not in satz or any(re.search(r"\b" + a_ + r"\b", satz) for a_ in andere): continue   # nur Sätze, die allein sie nennen
+                for mk in kl_rx.finditer(satz):
+                    w = mk[1].lower(); treffer = [n for low, n in schrank if w in low or re.sub(r"(en|n|s|e)$", "", w) in low]
+                    eintrag = f"{mk[1]} ({kap_.split(',')[-1].strip()}, Strang {nr_})" + (f" → {treffer[0][:50]}" if len(treffer) == 1 else "")
+                    if eintrag not in gesehen: gesehen.append(eintrag)
+        if gesehen: out.append(f"  - Kleidung heute: " + " · ".join(gesehen[:8]))
+    return out
+
+
 def paket(zeit, ort, figuren):
     t = SG.zeitpunkt_lesen(zeit); figs = figuren_lesen(figuren)
     wh = wetter_teil(t); heute = next((w for w in wh if w.startswith("- heute")), "")
@@ -604,6 +658,8 @@ def paket(zeit, ort, figuren):
             "## Termine", *[f"- {x}" for x in termine_teil(t, figs)], ""]
     sp = sport_teil(t)
     if sp: teil += ["## Sport heute (Vorschlag, bis erzählt)", *sp, ""]
+    st = stand_teil(figs, t, ort)
+    if st: teil += ["## Letzter Stand (Erzählstand bis zur Szene)", *st, ""]
     teil += ["## Figuren"]
     for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", ""), ort) + [""]
     bz = beziehungen_teil(figs, ort)
