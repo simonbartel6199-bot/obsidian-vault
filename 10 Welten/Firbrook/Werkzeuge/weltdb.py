@@ -164,7 +164,7 @@ def bauen(still=False):
             for w in (v if isinstance(v, list) else [v]):
                 if w: eig.append((i, k, w))
     # Beziehungen aus den Feldern (Ziele über Notizname)
-    art_von = {"liegt_in": "liegt_in", "viertel": "wohnt_in_viertel", "organisation": "mitglied_von"}
+    art_von = {"liegt_in": "liegt_in", "viertel": "viertel_notiz", "organisation": "mitglied_von"}   # Wohnen gilt nach dem Buch der Menschen
     for pfad in glob.glob(os.path.join(STW, "**", "*.md"), recursive=True):
         text = _lies(pfad); fm = _frontmatter(text); name = os.path.basename(pfad)[:-3]
         i = notiz_id.get(name.lower())
@@ -323,18 +323,36 @@ def bauen(still=False):
     for i, k_, w in eig:
         if k_ == "adresse" and dinge.get(i, (0, ""))[1] == "betrieb": adresse_von.setdefault(i, w)
     gebiete = {a_: i for a_, i in aliase if dinge.get(i, (0, ""))[1] in ("viertel", "dorf", "teilgebiet", "zone")}
-    hat_viertel = {v for v, art, z, q in bez if art == "wohnt_in_viertel"}
+    hat_viertel = set()
     eintr = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?) \(\d+\)")
     wohn_betrieb = re.compile(r"\b(?:wohnt|Wohnung|lebt)\b[^.;]{0,60}?\b(?:über|unter dem Dach|hinter|im Haus|oberhalb)\b[^.;]{0,40}")
+    # Außengebiete: Himmelsrichtung als eigene Gebiete; die Lage eines Unterabschnitts aus dem Satz in den Bänden, der ihn „im Außengebiet …“ verortet
+    aussen = {}
+    for r in ("Nord", "Ost", "Süd", "West"):
+        j = K.hole("FB-G", f"außengebiet {r.lower()}"); ding(j, "zone", f"Außengebiet {r}"); aussen[r] = j
+        aliase.append((f"außengebiete {r.lower()}", j)); gebiete[f"außengebiet {r.lower()}"] = j
+    alle_saetze = [x for d_ in glob.glob(os.path.join(B, "*.md")) if not os.path.basename(d_).startswith("Vorbild")
+                   for x in re.split(r"(?<=[.;])\s+|\n", _lies(d_)) if "Außengebiet" in x]
+    def aussen_lage(kopf):
+        worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß-]{4,}", kopf) if w not in ("Tankstellen", "Gewerbegebiet")]
+        for x in alle_saetze:
+            m = re.search(r"Außengebiete? (Nord|Ost|Süd|West)", x)
+            if m and worte and any(w in x for w in worte): return aussen[m[1]]
+        return None
+    hoefe = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art == "hof" and not n.endswith("weg")}
+    bdm_personen = set()
     for datei in sorted(glob.glob(os.path.join(B, "Buch_der_Menschen*.md"))):
-        band = os.path.basename(datei)[:-3]; gebiet = None
+        band = os.path.basename(datei)[:-3]; gebiet = None; im_aussen = False; unter = None
         for z in _lies(datei).split("\n"):
             h = re.match(r"^##\s+(.+?)\s*$", z)
-            if h: gebiet = gebiete.get(h[1].strip().lower()); continue
+            if h: gebiet = gebiete.get(h[1].strip().lower()); im_aussen = h[1].strip() == "Außengebiete"; unter = None; continue
+            h3 = re.match(r"^###\s+(.+?)\s*$", z)
+            if h3 and im_aussen: unter = h3[1].strip(); continue
             e = eintr.match(z)
             if not e: continue
             wer = next((j for a_, j in personen_namen if a_ == e[1].strip().lower()), None)
             if not wer: continue
+            bdm_personen.add(wer)
             m = wohn_betrieb.search(z)
             if m and wer not in hat_wohnung:
                 kl = m[0].lower(); t = [i for n, i in betr if n in kl]
@@ -348,12 +366,26 @@ def bauen(still=False):
             if wer in hat_viertel: continue
             ziel = gebiet
             if not ziel:   # Abschnitt ohne Viertel (Stadtwerke, Einzelhöfe, Motorsport …): Ort aus dem Eintrag
-                w = re.search(r"\b(?:wohnt|lebt|wohnen|leben|aus|vom|von der)\b (?:in |im |auf |am |an der |auf dem |in der )?(.{0,50})", z[e.end():])
+                w = re.search(r"\b(?:wohnt|lebt|wohnen|leben)\b (?:in |im |auf |am |an der |auf dem |in der |bei \w+ \w+ in )?(.{0,50})", z[e.end():])
                 kl = (w[1] if w else "").lower()
                 treffer = sorted((kl.find(a_), -len(a_), i) for a_, i in list(gebiete.items()) + [(a2, i2) for a2, i2 in aliase if dinge.get(i2, (0, ""))[1] == "hof" and len(a2) >= 6] if a_ in kl)
                 ziel = treffer[0][2] if treffer else None
+            if not ziel and im_aussen:
+                kl = z.lower(); nn = e[1].strip().split()[-1].lower(); hof = None
+                if unter == "Einzelhöfe":
+                    verwandt = [x.lower() for x in re.findall(r"\b(?:Mutter|Vater|Tochter|Sohn|Frau|Mann|Großmutter|Großvater|Enkelin|Enkel|Schwester|Bruder) von \w+ ([A-ZÄÖÜ][\wäöüß'-]+)", z)]
+                    hof = next((i for n, i in hoefe.items() if n.startswith(nn + "-") or any(n.startswith(v + "-") for v in verwandt)), None) \
+                        or next((i for n, i in hoefe.items() if re.search(r"\b(führt|führen|auf) (?:den |dem )?" + re.escape(n), kl)), None)
+                    if not hof and "christbaumhof" in kl: hof = next((i for n, i in hoefe.items() if n.startswith("lindberg")), None)
+                alm = next((i for a2, i in aliase if dinge.get(i, (0, ""))[1] == "bauwerk" and "alm" in a2 and len(a2) >= 6 and a2.split(" (")[0] in kl), None)
+                ziel = hof or alm or (aussen_lage(unter) if unter else None)
             if ziel:
-                bez.append((wer, "wohnt_in" if dinge[ziel][1] == "hof" else "wohnt_in_viertel", ziel, band)); hat_viertel.add(wer)
+                bez.append((wer, "wohnt_in" if dinge[ziel][1] in ("hof", "bauwerk") else "wohnt_in_viertel", ziel, band)); hat_viertel.add(wer)
+    # Wer nicht im Buch der Menschen steht: Viertel der Stichwortnotiz als Wohnviertel (ohne Adresse)
+    hat_w = {v for v, art, z, q in bez if art in ("wohnt_in", "wohnt_in_viertel")}
+    for v, art, z, q in list(bez):
+        if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
+            bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
