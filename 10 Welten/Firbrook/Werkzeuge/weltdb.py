@@ -1987,6 +1987,27 @@ def alter_am(pid, tag):
     return {tag.year - int(j) - 1, tag.year - int(j)} if str(j).isdigit() else set()
 
 
+_AUSST = None
+
+
+def ausstattung():
+    """Ausstattung der sieben aus dem Vollprofil (Kapitel XII, Tabelle Gegenstand · Modell · Besonderheit · Standort):
+    [(person, gegenstand, modell, besonderheit, standort)]."""
+    global _AUSST
+    if _AUSST is not None: return _AUSST
+    _AUSST = []
+    for f in sorted(glob.glob(os.path.join(B, "Vollprofil_*.md"))):
+        t = _lies(f); kopf = re.match(r"#\s+Vollprofil\s+(.+)", t)
+        ids = [i for i in finde(kopf[1].strip()) if i.startswith("FB-P")] if kopf else []
+        if len(ids) != 1: continue
+        teil = re.search(r"^### XII\b.*?$(.*?)(?=^###? |\Z)", t, re.M | re.S)
+        for z in (teil[1] if teil else "").split("\n"):
+            if not z.startswith("| ") or z.startswith("| Gegenstand") or z.startswith("|---"): continue
+            c_ = [re.sub(r"\*\*", "", x).strip() for x in _zellen(z)]
+            if len(c_) >= 4: _AUSST.append((ids[0], c_[0], c_[1], c_[2], c_[3]))
+    return _AUSST
+
+
 def kennen(a, b):
     """Kennen sich zwei Personen laut Datenbank? → Grund (Netz, Familie, gemeinsame Organisation oder Arbeit) oder None."""
     db = verbindung()

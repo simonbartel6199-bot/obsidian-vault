@@ -1348,6 +1348,57 @@ def schlaf(zeilen, zeitpunkt=None):
     return out
 
 
+# Dinge der Figuren: Wort im Text → Gegenstände im Vollprofil, die dazu zählen
+DING_ART = {
+    r"Brille": r"^Brillen?$|runde Brille|Ray-Ban",
+    r"(?:Smartwatch|Armbanduhr|Sportuhr|Uhr)": r"Smartwatch|Sportuhr|Armbanduhr|^Uhr",
+    r"Kamera": r"Kamera",
+    r"(?:E-)?Gitarre": r"Gitarre",
+    r"(?:E-)?Bass": r"Bass",
+    r"Schlagzeug": r"Schlagzeug",
+    r"(?:Handy|Smartphone|Telefon)": r"Handy|Smartphone",
+    r"(?:Handtasche|Tasche|Schultertasche|Kettentasche)": r"Tasche|Handtasche",
+}
+MARKEN = ["Apple", "iPhone", "Samsung", "Galaxy", "Pixel", "Xiaomi", "Huawei", "Nokia", "Canon", "Nikon", "Fujifilm", "Leica", "Sony",
+          "Olympus", "Panasonic", "Fender", "Gibson", "Ibanez", "Jackson", "Gretsch", "PRS", "ESP", "Schecter", "Yamaha", "Tama", "Pearl",
+          "Sonor", "Rolex", "Omega", "Casio", "Seiko", "Garmin", "Polar", "Suunto", "Ray-Ban", "Oakley", "POC", "Scicon", "Michael Kors",
+          "Gucci", "Prada", "Louis Vuitton", "Saint Laurent", "Chanel", "Fossil", "Swatch", "Tissot"]
+KONTAKTLINSE = re.compile(r"\bKontaktlinsen?\b")
+
+
+def dinge(zeilen):
+    """Dinge der Figuren (Vollprofil, Kapitel XII): „Simons Kamera“, „ihre Gitarre“ mit einer Marke, die die Figur für diesen
+    Gegenstand nicht hat (Canon statt Sony); eine Brille bei einer der sieben, die laut Profil keine hat; Kontaktlinsen bei einer,
+    die Brille trägt. Nur Sätze, die genau eine der sieben beim Vornamen nennen; wörtliche Rede ausgenommen."""
+    try:
+        import weltdb
+        alle = weltdb.ausstattung()
+        vor = {n.split()[0]: weltdb.finde(n)[0] for n in weltdb.SIEBEN}
+    except Exception:
+        return []
+    if not alle: return []
+    marke_rx = re.compile(r"(?<![\w-])(" + "|".join(re.escape(m) for m in sorted(MARKEN, key=len, reverse=True)) + r")(?![\w])")
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            wer = [v for v in vor if re.search(r"\b" + v + r"s?\b", s)]
+            if len(wer) != 1: continue
+            pid = vor[wer[0]]; eigene = [a for a in alle if a[0] == pid]
+            besitz = r"(?:\b" + wer[0] + r"s|\b(?:sein|ihr)(?:e|en|em|er)?)\s+(?:[a-zäöüß]+(?:e|en|er|es|em)\s+)?"
+            for wort, ding_rx in DING_ART.items():
+                m = re.search(besitz + r"(?:[A-ZÄÖÜ][\w-]*\s+|[A-ZÄÖÜ][\w]*-)?(" + wort + r")\b", s)
+                if not m: continue
+                passend = [a for a in eigene if re.search(ding_rx, a[1] + " · " + a[2])]
+                fremd = [mk for mk in marke_rx.findall(s) if not any(mk.lower() in (a[1] + " " + a[2]).lower() for a in passend)]
+                if fremd and passend:
+                    out.append((i, f"Ding: {wer[0]}s {m[1]} ist laut Vollprofil {'; '.join(a[2][:50] for a in passend)}, im Text {', '.join(fremd)} ({_kurz(s, 80)})"))
+                if wort == "Brille" and not passend and "Sonnenbrille" not in s and "Sportbrille" not in s:
+                    out.append((i, f"Ding: {wer[0]} trägt laut Vollprofil keine Brille ({_kurz(s, 80)})"))
+            if KONTAKTLINSE.search(s) and any(re.search(DING_ART["Brille"], a[1] + " · " + a[2]) for a in eigene):
+                out.append((i, f"Ding: {wer[0]} trägt laut Vollprofil Brille, im Text Kontaktlinsen ({_kurz(s, 80)})"))
+    return out
+
+
 RAUMART = ["Balkon", "Dachterrasse", "Terrasse", "Loggia", "Wintergarten", "Garten", "Keller", "Kellerraum", "Dachboden", "Garage",
            "Carport", "Sauna", "Pool", "Whirlpool", "Gästezimmer", "Arbeitszimmer", "Esszimmer", "Waschküche", "Speisekammer",
            "Ankleide", "Kinderzimmer", "Hobbyraum", "Proberaum", "Werkstatt"]
@@ -1416,7 +1467,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen) + raeume(zeilen, ort)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen) + raeume(zeilen, ort) + dinge(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
