@@ -1029,6 +1029,34 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+def preise(zeilen, ort):
+    """Euro-Beträge im Text gegen die Preise der Bände: gleiches Hauptwort (Glühwein, Führung, Eintritt …) und, wo die Bände
+    einen Ort nennen, derselbe Ort (im Satz oder Ort des Strangs); der Betrag steht dort nicht."""
+    try:
+        import weltdb
+        alle = weltdb.preise()
+    except Exception:
+        return []
+    arten = ("bauwerk", "betrieb", "fest", "veranstaltung", "raum", "platz", "organisation", "verein")
+    o_ids = {i for _, i in weltdb.im_text(ort or "", arten)}
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(z):
+            m = weltdb.BETRAG.search(s)
+            if not m: continue
+            betrag = weltdb._betrag(m[1])
+            w = {x for x in re.findall(r"\b[A-ZÄÖÜ][a-zäöüß]{4,}", s)} - weltdb.PREIS_STOPP
+            d = {i_ for _, i_ in weltdb.im_text(s, arten)} | o_ids
+            d |= {z_ for i_ in list(d) for (z_,) in weltdb.verbindung().execute("select zu from beziehung where von=? and art='liegt_in'", (i_,))}
+            kand = [p for p in alle if w & p[3] and (not p[4] or p[4] & d)
+                    and any(0.2 * betrag <= x <= 5 * betrag for x in p[2])]   # gleiche Größenordnung (kein Jahresumsatz für einen Becher)
+            if not kand: continue
+            if any(betrag in p[2] or (len(p[2]) >= 2 and min(p[2]) <= betrag <= max(p[2]) and re.search(r"\bbis\b|–", p[1])) for p in kand): continue
+            p = max(kand, key=lambda p: (len(w & p[3]), len(p[4] & d)))
+            out.append((i, f"Preis: {m[0].strip()} im Text, laut {p[0]}: „{p[1][:110]}“"))
+    return out
+
+
 SONNE_DA = re.compile(r"\b(?:Sonne (?:scheint|steht|blendet|wärmt|brennt|fällt|liegt)|Sonnenlicht|Sonnenstrahl\w*|Sonnenschein|in der Sonne|"
                       r"im Sonnenlicht|die Sonne auf)\b")
 DUNKEL = re.compile(r"\b(?:stockdunkel|stockfinster|es ist (?:noch |schon )?(?:dunkel|finster)|draußen (?:ist es )?(?:noch |schon )?dunkel|"
@@ -1116,7 +1144,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

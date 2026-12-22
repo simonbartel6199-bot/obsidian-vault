@@ -1796,6 +1796,41 @@ def lage(name):
     return None
 
 
+BETRAG = re.compile(r"(?<![\d.,])(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?)(?:\s*(?:bis|–|-)\s*(\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?))?\s*(?:\*\*)?\s*(?:€|Euro\b)")
+PREIS_STOPP = {"Gästekarte", "Kinder", "Erwachsene", "Monat", "Woche", "Stunde", "Stunden", "Person", "Personen", "brutto", "netto", "warm", "kalt"}
+_PREISE = None
+
+
+def _betrag(s):
+    return float(s.replace(".", "").replace(",", "."))
+
+
+def preise():
+    """Preise der Bände: [(band, text, [beträge], {hauptwörter}, {dinge})]; je Satz oder Tabellenzeile mit Euro-Betrag."""
+    global _PREISE
+    if _PREISE is not None: return _PREISE
+    _PREISE = []
+    db = verbindung()
+    def mit_haus(ids):   # Räume und Betriebe zählen auch für das Haus, in dem sie liegen
+        return set(ids) | {z for i in ids for (z,) in db.execute("select zu from beziehung where von=? and art='liegt_in'", (i,))}
+    for f in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(f)[:-3]
+        haus = set()
+        if band.startswith("Bauwerksbuch_"):
+            haus = set(finde(band[len("Bauwerksbuch_"):].replace("_", " "))[:1])
+        for z in _lies(f).split("\n"):
+            h = re.match(r"^#{2,4} (ST-\d+|DK-\d+|DV-\d+|BS-\d+)\b", z)
+            if h and band == "Gebaeudefuehrer": haus = {h[1]}; continue
+            for s in (re.split(r"(?<=[.!?])\s+", z) if not z.startswith("|") else [z]):
+                if not BETRAG.search(s): continue
+                rein = re.sub(r"\*\*|\[\[[^|\]]*\||\]\]|\[\[", "", s)
+                b_ = [_betrag(m[1]) for m in BETRAG.finditer(rein)] + [_betrag(m[2]) for m in BETRAG.finditer(rein) if m[2]]
+                w = {x for x in re.findall(r"\b[A-ZÄÖÜ][a-zäöüß]{4,}", rein)} - PREIS_STOPP
+                d = mit_haus({i for _, i in im_text(rein, ("bauwerk", "betrieb", "fest", "veranstaltung", "raum", "platz", "organisation", "verein"))}) | haus
+                _PREISE.append((band, rein.strip(" |")[:240], b_, w, d))
+    return _PREISE
+
+
 FUNKRUF = re.compile(r"\b\d/\d{2}-\d\b")
 
 

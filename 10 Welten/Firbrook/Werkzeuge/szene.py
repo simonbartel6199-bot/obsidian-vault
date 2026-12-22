@@ -581,6 +581,16 @@ def oeffnung_teil(t, ort):
         return [f"*(Öffnungszeiten nicht gelesen: {e})*"]
 
 
+def preise_teil(ort):
+    """Preise der Bände für den Ort der Szene (und die Räume und Betriebe darin)."""
+    try:
+        import weltdb
+        ids = {i for _, i in weltdb.im_text(ort, ("bauwerk", "betrieb", "fest", "veranstaltung", "raum", "platz", "organisation", "verein"))}
+        return [f"- {p[1][:160]} ({p[0]})" for p in weltdb.preise() if p[4] & ids][:8]
+    except Exception:
+        return []
+
+
 def wehr_teil(t, ort):
     """Fahrzeuge der Wehr zur Uhrzeit (Einsatzchronik): laufende Einsätze mit Fahrzeugen; an einer Wache alle Stellplätze."""
     try:
@@ -722,6 +732,7 @@ def paket(zeit, ort, figuren):
              "## Geöffnet? (`weltdb.py offen`)", *oeffnung_teil(t, ort), "",
              "## Nahverkehr (Haltestellenregister, Themenband Nahverkehr; `weltdb.py fahrt` für Wege)", *nahverkehr_teil(t, ort), "",
              *(["## Wehr (Einsatzchronik)", *wehr_teil(t, ort), ""] if wehr_teil(t, ort) else []),
+             *(["## Preise am Ort (Bände)", *preise_teil(ort), ""] if preise_teil(ort) else []),
              "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 
