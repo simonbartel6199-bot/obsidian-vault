@@ -128,7 +128,7 @@ def main(pfad, abschnitt_tag=None):
             try:
                 import faktenabgleich as FA
                 if not FA.BESETZUNG: FA.BESETZUNG.update(FA.besetzung(roh))
-                for i, h in FA.strang(inhalt[2:-1], m2[1], s_beginn.date() if s_beginn else tag):
+                for i, h in FA.strang(inhalt[2:-1], m2[1], s_beginn or tag):
                     melde("H", nr(i), f"Strang {n}: {h}")
             except Exception as e:
                 melde("H", nr(i0), f"Strang {n}: Faktenabgleich nicht gelaufen ({e})")

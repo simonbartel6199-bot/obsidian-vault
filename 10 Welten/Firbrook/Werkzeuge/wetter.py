@@ -101,6 +101,7 @@ def tag_rechnen(tag, zustand, fest):
     d = dict(tag=tag, art=art, wolken=wolken, tmin=tmin, tmax=tmax, mm=mm, neu=neuschnee, nebel=nebel_bis,
              foehn=foehn, sturm=sturm, gewitter=gewitter and nass and art == "Regen", wind=wind, fest=[])
     # Festlegungen
+    temps = []   # Temperaturen zu einer Uhrzeit: alle zusammen erfüllen, nicht nur die letzte
     for f in fest.get(tag, []):
         d["fest"].append(f)
         for teil in [t.strip() for t in re.split(r";|\n", f["was"]) if t.strip()]:
@@ -113,9 +114,7 @@ def tag_rechnen(tag, zustand, fest):
             elif tl.startswith("tiefstwert") and wert is not None: d["tmax"] += wert - d["tmin"]; d["tmin"] = wert
             elif "°" in tl and wert is not None:
                 h = (f["uhrzeit"].hour + f["uhrzeit"].minute / 60) if f["uhrzeit"] else 14
-                anteil = 0.5 - 0.5 * math.cos(2 * math.pi * (h - 5) / 24) if 5 <= h <= 29 else 0
-                ist = d["tmin"] + (d["tmax"] - d["tmin"]) * max(0, min(1, (math.sin((h - 9) / 24 * 2 * math.pi) + 1) / 2))
-                d["tmin"] += wert - ist; d["tmax"] += wert - ist
+                temps.append((max(0, min(1, (math.sin((h - 9) / 24 * 2 * math.pi) + 1) / 2)), wert))
             elif "schneeregen" in tl: d["art"] = "Schneeregen"; d["mm"] = d["mm"] or 4.0; d["neu"] = d["neu"] or 1
             elif "schnee" in tl: d["art"] = "Schnee"; d["mm"] = d["mm"] or 6.0; d["neu"] = d["neu"] or 6; d["wolken"] = "bedeckt"
             elif "regen" in tl or "gewitter" in tl:
@@ -126,6 +125,17 @@ def tag_rechnen(tag, zustand, fest):
             elif "bewölkt" in tl or "bedeckt" in tl: d["wolken"] = "bedeckt"
             elif "föhn" in tl: d["foehn"] = True; d["wind"] = "Föhn aus Süd"; d["nebel"] = ""
             elif "sturm" in tl: d["sturm"] = True; d["wind"] = "Sturm aus West"
+    if temps:
+        a = [x for x, _ in temps]
+        if len(temps) >= 2 and max(a) - min(a) >= 0.15:
+            # Tiefstwert und Spanne so, dass alle festgelegten Temperaturen getroffen werden (kleinste Quadrate)
+            n = len(temps); sa = sum(a); sw = sum(w for _, w in temps); saa = sum(x * x for x in a); saw = sum(x * w for x, w in temps)
+            spanne = max(1.0, (n * saw - sa * sw) / (n * saa - sa * sa))
+            tmin = (sw - spanne * sa) / n
+            d["tmin"], d["tmax"] = tmin, tmin + spanne
+        else:
+            ist = sum(d["tmin"] + (d["tmax"] - d["tmin"]) * x for x in a) / len(a); soll = sum(w for _, w in temps) / len(temps)
+            d["tmin"] += soll - ist; d["tmax"] += soll - ist
     zustand["nass"] = d["mm"] > 0.2
     # Schneedecke Stadt: Setzen, Schmelze nach Gradtagen, Regen auf Schnee
     s = zustand["schnee"]

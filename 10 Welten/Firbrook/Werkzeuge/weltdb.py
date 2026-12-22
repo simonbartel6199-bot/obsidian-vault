@@ -19,6 +19,8 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
+  python3 weltdb.py wetter JJJJ-MM-TT [--uhr H:MM] [--ort "<Ort>"]   # Wetter des Tags aus der Wetterchronik (danach gerechnet),
+                                             # Temperatur zur Uhrzeit, Zone des Orts (Stadt, Vorland, Gebirge)
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
                                              # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
@@ -36,6 +38,8 @@ Tabellen
   Arten u. a. betrieb (FB-BT, aus Viertel-, Orts- und Themenbänden) und verein (FB-V, Buch der kleinen Vereine)
   abschnitt(nr, band, anker, ebene, von, bis, text) + abschnitt_fts (Volltext)
   fundstelle(id, band, anker, zeile)       wo ein Ding in den Bänden genannt wird
+  wetter(datum, wort, tmin, tmax, mm, neu, hoehe, hoehe_v, wind, nebel_bis, besonderes)   jeder Tag der Wetterchronik
+  wetter_fest(datum, uhrzeit, ort, was, kapitel)   Festlegungen aus der Geschichte (Kopf der Wetterchronik)
 """
 import datetime as dt, glob, json, os, re, sqlite3, sys
 
@@ -138,6 +142,8 @@ def bauen(still=False):
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
     create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
     create table tor(datum text, heim text, gast text, minute text, stand text, schuetze text, person text);
+    create table wetter(datum text primary key, wort text, tmin real, tmax real, mm real, neu int, hoehe int, hoehe_v int, wind text, nebel_bis text, besonderes text);
+    create table wetter_fest(datum text, uhrzeit text, ort text, was text, kapitel text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -437,6 +443,10 @@ def bauen(still=False):
     c.executemany("insert into tor values (?,?,?,?,?,?,?)", sp["tor"])
     # Termine als Daten (1. September 2026 bis 31. Dezember 2027), zwischengespeichert, solange die Kalender gleich bleiben
     c.executemany("insert into termin_tag values (?,?,?,?)", termin_tage(K))
+    # Wetter: jeder Tag der Wetterchronik, dazu die Festlegungen aus der Geschichte
+    wt, wf = wetter_lesen()
+    c.executemany("insert into wetter values (?,?,?,?,?,?,?,?,?,?,?)", wt)
+    c.executemany("insert into wetter_fest values (?,?,?,?,?)", wf)
     # Lage auf dem Stadtplan (1 Einheit = 1 m, Nullpunkt oben links, Norden oben); nach den Adressen
     c.executemany("insert into lage values (?,?,?,?)", karte_lesen(aliase, dinge))
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
@@ -1029,6 +1039,81 @@ def _mitte(tag):
     return None
 
 
+WMARKE = "<!-- ab hier erzeugt von Werkzeuge/wetter.py -->"
+
+
+def _grad(t):
+    m = re.search(r"([−-]?\d+(?:,\d+)?)\s*°", t or "")
+    return float(m[1].replace("−", "-").replace(",", ".")) if m else None
+
+
+def wetter_lesen():
+    """Wetterchronik: je Tag Wetterwort, Tiefst- und Höchstwert, Niederschlag, Neuschnee, Schneehöhe Stadt und Vorland, Wind, Nebel;
+    aus dem Kopf die Festlegungen aus der Geschichte."""
+    t = _lies(os.path.join(ERZ, "Wetterchronik_Firbrook.md"))
+    kopf, _, teil = t.partition(WMARKE)
+    tage, fest = [], []
+    for z in teil.split("\n"):
+        if not z.startswith("| ") or z.startswith("| Datum"): continue
+        c = [x.strip() for x in _zellen(z)]
+        d = _datum(c[0]) if c else None
+        if not d or len(c) < 8: continue
+        tmin, tmax = (_grad(x) for x in c[2].split("/"))
+        mm = float(re.sub(r"[^\d,]", "", c[3]).replace(",", ".") or 0)
+        neu = int(re.sub(r"\D", "", c[4]) or 0)
+        h = [int(x) for x in re.findall(r"\d+", c[5])] + [0, 0]
+        nb = re.search(r"Nebel im Kessel bis (\d{1,2}:\d{2})", c[7])
+        tage.append((d.isoformat(), c[1], tmin, tmax, mm, neu, h[0], h[1], c[6], nb[1] if nb else "", c[7]))
+    for z in kopf.split("\n"):
+        if not z.startswith("| ") or z.startswith("| Datum"): continue
+        c = [x.strip() for x in _zellen(z)]
+        d = _datum(c[0]) if c else None
+        if d and len(c) >= 5: fest.append((d.isoformat(), c[1], c[2], c[3], re.sub(r"\s*\*\(Entwurf\)\*", "", c[4])))
+    return tage, fest
+
+
+TALBODEN = (5500, 18700, 4200, 19200)   # Natur- und Klimaband, Kapitel 2.1: Kartenblatt x 5,5–18,7 km, y 4,2–19,2 km; südlich davon das Vorland
+
+
+def zone(ort):
+    """Klimazone eines Orts nach seiner Lage auf dem Stadtplan: 'Stadt' (Talboden), 'Vorland' oder 'Gebirge'; ohne Lage 'Stadt'."""
+    if not ort: return "Stadt"
+    p = lage(ort.split(",")[0].strip()) or (lage(ort) if "," in ort else None)
+    if not p: return "Stadt"
+    x, y = p
+    if y > TALBODEN[3]: return "Vorland"
+    if not (TALBODEN[0] <= x <= TALBODEN[1] and TALBODEN[2] <= y): return "Gebirge"
+    return "Stadt"
+
+
+def wetter_am(tag, uhr=None, ort=None):
+    """Wetter eines Tags (Datum oder 'JJJJ-MM-TT') aus der Wetterchronik, sonst aus wetter.py gerechnet (quelle 'gerechnet').
+    Mit uhr (datetime.time oder 'H:MM') die Temperatur zu dieser Zeit nach dem Tagesgang von wetter.py; mit ort die Zone
+    (Vorland ein bis zwei Grad wärmer, Schneehöhe Vorland, meist ohne Nebel)."""
+    tag = tag if isinstance(tag, dt.date) else dt.date.fromisoformat(str(tag)[:10])
+    r = verbindung().execute("select * from wetter where datum=?", (tag.isoformat(),)).fetchone()
+    if r:
+        d = dict(zip(["datum", "wort", "tmin", "tmax", "mm", "neu", "hoehe", "hoehe_v", "wind", "nebel_bis", "besonderes"], r)); d["quelle"] = "Wetterchronik"
+    else:
+        import wetter as W
+        w = W.rechnen(tag)[-1]
+        d = dict(datum=tag.isoformat(), wort=W.wetterwort(w), tmin=round(w["tmin"]), tmax=round(w["tmax"]), mm=w["mm"], neu=w["neu"],
+                 hoehe=w["hoehe"], hoehe_v=w["hoehe_v"], wind=w["wind"], nebel_bis=w["nebel"], besonderes="", quelle="gerechnet (noch nicht in der Wetterchronik)")
+    wo = d["wort"].lower()
+    d["art"] = "Schneeregen" if "schneeregen" in wo else "Schnee" if "schnee" in wo else "Regen" if ("regen" in wo or "gewitter" in wo) else "trocken"
+    d["wolken"] = "bedeckt" if d["art"] != "trocken" or "bedeckt" in wo else next((k for k in ("klar", "heiter", "wolkig") if k in wo), "bedeckt")
+    d["foehn"] = "föhn" in wo or "Föhn" in (d["wind"] or ""); d["sturm"] = "Sturm" in (d["wind"] or "") or "Sturm" in (d["besonderes"] or "")
+    d["zone"] = zone(ort) if ort else "Stadt"
+    if d["zone"] == "Vorland":
+        d["tmin"] += 1.5; d["tmax"] += 1.5; d["hoehe"] = d["hoehe_v"]; d["nebel_bis"] = ""
+    if uhr is not None:
+        if isinstance(uhr, str): hh, mi = uhr.split(":"); uhr = dt.time(int(hh), int(mi))
+        h = uhr.hour + uhr.minute / 60
+        import math
+        d["temp"] = round(d["tmin"] + (d["tmax"] - d["tmin"]) * max(0, min(1, (math.sin((h - 9) / 24 * 2 * math.pi) + 1) / 2)), 1)
+    return d
+
+
 def karte_lesen(aliase, dinge):
     """Punkte für Dinge: Kennungen und Namen in den Kommentaren, Adressen in den Kommentaren, eindeutige Beschriftungen."""
     svg = _lies(KARTE)
@@ -1242,6 +1327,32 @@ EINHEIT = (r"Einwohner(?:innen)?|Mitglieder|Betten|Sitzplätze|Stehplätze|Stell
            r"Meter hoch|m hoch|Meter lang|m lang|Höhenmeter|Zuschauer|Gäste")
 
 
+def wetter_pruefen():
+    """Wetterchronik gegen die Chronik der Geschichte: reicht sie bis zum letzten erzählten Tag, stimmen die Festlegungen."""
+    db = verbindung(); out = []
+    letzt = db.execute("select max(wert) from eigenschaft e join ding d on d.id=e.id where d.art='geschehen' and e.schluessel='datum'").fetchone()[0]
+    bis = db.execute("select max(datum) from wetter").fetchone()[0]
+    if letzt and (not bis or bis < letzt):
+        out.append(f"Wetterchronik reicht nur bis {bis}, die Chronik schon bis {letzt} (wetter.py chronik neu rechnen)")
+    for datum, uhr, ort, was, kap in db.execute("select * from wetter_fest").fetchall():
+        try: w = wetter_am(datum, uhr if re.fullmatch(r"\d{1,2}:\d{2}", uhr or "") else None)
+        except Exception: continue
+        if w["quelle"] != "Wetterchronik": continue
+        for teil in [x.strip().lower() for x in was.split(";") if x.strip()]:
+            v = _grad(teil); hz = re.search(r"(\d+)\s*cm", teil); falsch = None
+            if teil.startswith("schneehöhe") and hz and abs(w["hoehe"] - int(hz[1])) > 2: falsch = f"Schneehöhe {w['hoehe']} cm"
+            elif teil.startswith("neuschnee") and hz and abs(w["neu"] - int(hz[1])) > 1: falsch = f"Neuschnee {w['neu']} cm"
+            elif teil.startswith("höchstwert") and v is not None and abs(w["tmax"] - v) > 1: falsch = f"Höchstwert {w['tmax']:.0f} °C"
+            elif teil.startswith("tiefstwert") and v is not None and abs(w["tmin"] - v) > 1: falsch = f"Tiefstwert {w['tmin']:.0f} °C"
+            elif v is not None and "temp" in w and abs(w["temp"] - v) > 1.5: falsch = f"um {uhr} gerechnet {w['temp']:.0f} °C"
+            elif teil == "trocken" and w["art"] != "trocken": falsch = w["wort"]
+            elif teil in ("schnee", "regen") and w["art"].lower() != teil: falsch = w["wort"]
+            elif teil in ("klar", "sonnig") and w["wolken"] not in ("klar", "heiter"): falsch = w["wort"]
+            elif teil in ("bewölkt", "bedeckt") and w["wolken"] in ("klar", "heiter"): falsch = w["wort"]
+            if falsch: out.append(f"Wetterchronik {datum}: festgelegt „{teil}“ ({kap}), die Zeile zeigt {falsch} (wetter.py chronik neu rechnen)")
+    return out
+
+
 def pruefen():
     """Doppelt angelegte Personen und abweichende Zahlen zu demselben Ding. Ausgabe: Liste von Befunden (Text)."""
     db = verbindung(); out = []
@@ -1410,6 +1521,8 @@ def pruefen():
             if len(set().union(*orte.values())) == 1 and not set.intersection(*abschn.values()): continue
             name = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
             out.append(f"Zahl weicht ab: {name} ({i}), {einheit}: " + " · ".join(f"{z} in {', '.join(sorted(set(f))[:2])}" for z, f in w.items()))
+    # 11 Wetter: Wetterchronik bis zum letzten erzählten Tag, Festlegungen aus der Geschichte in den Tageszeilen
+    out += wetter_pruefen()
     return out
 
 
@@ -1464,6 +1577,15 @@ if __name__ == "__main__":
         bis = int(a[a.index("--bis") + 1]) if "--bis" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--von", "--bis") and a[k - 1] not in ("--von", "--bis")) or None
         for zeit, text in zeitleiste(von, bis, name): print(f"{zeit} · {text}")
+    elif a[0] == "wetter":
+        uhr = a[a.index("--uhr") + 1] if "--uhr" in a else None
+        ort = a[a.index("--ort") + 1] if "--ort" in a else None
+        w = wetter_am(a[1], uhr, ort)
+        g = lambda x: f"{round(x) + 0} °C".replace("-", "−")
+        print(f"{w['datum']} · {w['wort']} · {g(w['tmin'])} / {g(w['tmax'])}" + (f" · um {uhr} ca. {g(w['temp'])}" if uhr else "") +
+              (f" · Niederschlag {w['mm']:.0f} mm" if w['mm'] else "") + (f" · Neuschnee {w['neu']} cm" if w['neu'] else "") +
+              f" · Schneehöhe {w['hoehe']} cm · Wind {w['wind']}" + (f" · Nebel bis {w['nebel_bis']} Uhr" if w['nebel_bis'] else "") +
+              f" · Zone {w['zone']} · {w['quelle']}")
     elif a[0] == "wo":
         zeit = a[a.index("--zeit") + 1] if "--zeit" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit")

@@ -17,6 +17,8 @@ wo beide etwas Unvereinbares sagen:
   Wege       „zehn Minuten zu Fuß“, „2 km“ zwischen zwei Orten gegen die Luftlinie auf dem Stadtplan
   Kleidung   Kleidungsstück und Farbe bei einer Figur gegen ihren Kleiderschrank (verbindlich und vollständig); Jacke, Weste,
              Mütze, Mantel ohne Beschreibung reichen; Dienst- und Einsatzkleidung ausgenommen
+  Wetter     Schneefall, Regen, Neuschnee, Nebel, klarer oder bedeckter Himmel, Sonne, Sturm und Föhn, Temperaturen in Grad und
+             Schneehöhen gegen die Wetterchronik des Tags (Zone des Orts: Stadt, Vorland, Gebirge; Temperatur zur Uhrzeit des Strangs)
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
@@ -462,8 +464,110 @@ def kleidung(zeilen):
     return list(dict.fromkeys(out))
 
 
+W_SCHNEIT = re.compile(r"(?i)\b(es schneit|schneit es|schneite|schneien|Schneefall|Schneeflocken|Flocken (?:fallen|fielen|treiben|trieben|tanzen|tanzten|wirbeln|rieseln|sinken)|"
+                       r"fallende\w* Schnee|Schneetreiben|Schneegestöber)\b")
+W_NICHT_SCHNEIT = re.compile(r"(?i)vom Dach|von den (?:Ästen|Zweigen|Dächern)|vom (?:Ast|Baum|Zweig)|aufgewirbelt|wirbelt\w* \w* ?auf|Schneekanone|Schneekugel|Schneefräse|morgen|übermorgen|angesagt|soll\b|Vorhersage|Wetterbericht|letzte\w* (?:Winter|Woche)|gestern")
+W_NEU = re.compile(r"(?i)\b(Neuschnee|frisch gefallene\w* Schnee|frische\w* Schnee|über Nacht geschneit|in der Nacht geschneit|heute Nacht geschneit)\b")
+W_REGEN = re.compile(r"(?i)\b(es regnet|regnet es|regnete|Regentropfen|Nieselregen|nieselt\w*|Platzregen|Regenschauer|im Regen|der Regen|Regen prasselt|Regen trommelt)\b")
+W_KLAR = re.compile(r"(?i)(Sternenhimmel|sternklar\w*|wolkenlos\w*|klare\w* (?:Nacht)?himmel|blaue\w* Himmel|Himmel (?:ist|war|wird) (?:klar|blau|wolkenlos)|Milchstraße|Sterne (?:am|über|stehen|standen|funkeln|funkelten|glitzern))")
+W_BEDECKT = re.compile(r"(?i)(Himmel (?:ist |war )?(?:bedeckt|grau|verhangen|bleiern)|Wolkendecke|bewölkt\w*|graue\w* Himmel|tief hängende\w* Wolken|verhangene\w* Himmel|bleierne\w* Himmel)")
+W_NEBEL = re.compile(r"(?i)\b(Nebel\w*|neblig\w*|Hochnebel)\b")
+W_NICHT_NEBEL = re.compile(r"(?i)\bwie (?:ein\w* )?Nebel|Atem|Nebelmaschine|Nebelscheinwerfer|Nebelschlussleuchte|Bühnennebel|Trockennebel|Dampf|Kaffee|Tee\b|Dusche|Kamin|Rauch")
+W_SONNE = re.compile(r"(?i)\b(Sonnenschein|Sonnenlicht|die Sonne scheint|scheint die Sonne|schien die Sonne|in der Sonne|Sonne blendet|Sonnenstrahl\w*)\b")
+W_STURM = re.compile(r"(?i)\b(Sturm|stürm(?:t|isch\w*)|Orkan|Sturmböe\w*|Föhnwind|Föhnlage|Föhnsturm|Föhn (?:weht|bläst|drückt|setzt|fällt))\b")
+W_NICHT_STURM = re.compile(r"(?i)Sturmhaube|Sturmlampe|Sturmklingel|Sturmfeuerzeug|Ansturm|Sturm im Wasserglas|Sturm und Drang|stürmt (?:auf|in|hinaus|herein|los|davon)|stürmisch\w* (?:Beifall|Applaus|Begrüßung|Umarmung)")
+W_WINDSTILL = re.compile(r"(?i)\b(windstill\w*|kein Lüftchen|kein Wind|regungslos hängen die Fahnen)\b")
+W_GRAD = re.compile(r"(?i)(?<![\w,.])(minus |plus |−|-)?(\d{1,2}|" + "|".join(sorted([w for w in ZAHL if ZAHL[w] <= 40], key=len, reverse=True)) +
+                    r")\s*(?:Grad|°\s*C?)(?:\s+(unter|über) (?:null|Null))?")
+W_NICHT_GRAD = re.compile(r"(?i)Fieber|Körper|Wasser\b|Ofen|Sauna|Backofen|Kühl\w*|Gefrier\w*|Neigung|Steigung|Winkel|Kurve|Drehung|drinnen|im Raum|Zimmer|Halle|Thermostat|Heizung|Grad Celsius im|Kerntemperatur|Badewanne|Glühwein|Tee|Kaffee|Suppe|Milch")
+W_HOEHE = re.compile(r"(?i)(\d{1,3}|" + "|".join(sorted(ZAHL, key=len, reverse=True)) + r")\s*(?:Zentimeter|cm)\b")
+W_METER = re.compile(r"(?i)\b(einen|ein|anderthalb|eineinhalb|zwei|\d(?:,\d)?)\s*Meter (?:hoch|Schnee|tief)\b")
+W_KEIN_SCHNEE = re.compile(r"(?i)\b(kein Schnee|keinen Schnee|schneefrei\w*|aper\w*)\b")
+W_SCHNEE_LIEGT = re.compile(r"(?i)\b(Schnee liegt|Schnee lag|verschneit\w*|Schneedecke|Schneewehe\w*|tief im Schnee|knirscht\w* (?:der )?Schnee|Schnee knirscht\w*|im Schnee)\b")
+
+
+def wetter(zeilen, ort, zeitpunkt):
+    """Wetter im Erzähltext gegen die Wetterchronik des Tags (wörtliche Rede und Nachrichten ausgenommen)."""
+    out = []
+    if not zeitpunkt: return out
+    try:
+        import weltdb, datetime as dt
+    except Exception:
+        return out
+    tag = zeitpunkt.date() if hasattr(zeitpunkt, "date") else zeitpunkt
+    uhr = zeitpunkt.time() if hasattr(zeitpunkt, "time") else None
+    try:
+        w = weltdb.wetter_am(tag, uhr, ort)
+        vortag = weltdb.wetter_am(tag - dt.timedelta(days=1), None, ort)
+    except Exception:
+        return out
+    zone = w["zone"]; kurz = f"laut Wetterchronik {w['datum'][8:10]}.{w['datum'][5:7]}.: {w['wort']}"
+    h = (uhr.hour + uhr.minute / 60) if uhr else None
+    def nebel_ok():
+        if zone == "Vorland": return False
+        if w["nebel_bis"] and h is not None:
+            nb = int(w["nebel_bis"].split(":")[0]) + int(w["nebel_bis"].split(":")[1]) / 60
+            if h <= nb + 1: return True
+            if h >= 20:   # Nebel des nächsten Morgens bildet sich in der Nacht
+                try: return bool(weltdb.wetter_am(tag + dt.timedelta(days=1), None, ort)["nebel_bis"])
+                except Exception: return False
+            return False
+        return bool(w["nebel_bis"]) and h is None
+    for i, z in zeilen:
+        if not z.strip() or z.startswith(">"): continue
+        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+            if W_SCHNEIT.search(satz) and not W_NICHT_SCHNEIT.search(satz) and w["art"] not in ("Schnee", "Schneeregen"):
+                out.append((i, f"Wetter: Schneefall im Text – {kurz}"))
+            if W_NEU.search(satz) and not w["neu"] and not vortag["neu"]:
+                out.append((i, f"Wetter: Neuschnee im Text – laut Wetterchronik an diesem Tag und am Vortag kein Neuschnee"))
+            if W_REGEN.search(satz) and w["art"] not in ("Regen", "Schneeregen"):
+                out.append((i, f"Wetter: Regen im Text – {kurz}"))
+            if W_KLAR.search(satz) and w["wolken"] == "bedeckt":
+                out.append((i, f"Wetter: klarer Himmel im Text – {kurz}"))
+            if W_BEDECKT.search(satz) and w["wolken"] == "klar":
+                out.append((i, f"Wetter: bedeckter Himmel im Text – {kurz}"))
+            if W_SONNE.search(satz) and w["wolken"] == "bedeckt" and not re.search(r"(?i)Sonnenbrille|Sonnenfeuer|Sonnenfenster", satz):
+                out.append((i, f"Wetter: Sonne im Text – {kurz}"))
+            nm = W_NEBEL.search(satz)
+            if nm and not W_NICHT_NEBEL.search(satz[max(0, nm.start() - 40):nm.end() + 30]) and not nebel_ok():
+                out.append((i, f"Wetter: Nebel im Text – laut Wetterchronik " + (f"Nebel nur bis {w['nebel_bis']} Uhr" if w["nebel_bis"] and zone != "Vorland" else
+                                                                                   "im Vorland meist kein Nebel" if zone == "Vorland" else "an diesem Tag kein Nebel")))
+            if W_STURM.search(satz) and not W_NICHT_STURM.search(satz) and not (w["sturm"] or w["foehn"]):
+                out.append((i, f"Wetter: Sturm oder Föhn im Text – laut Wetterchronik Wind {w['wind']}"))
+            if W_WINDSTILL.search(satz) and (w["sturm"] or "mäßig" in (w["wind"] or "")):
+                out.append((i, f"Wetter: windstill im Text – laut Wetterchronik Wind {w['wind']}"))
+            if zone != "Gebirge" and "temp" in w:
+                for m in W_GRAD.finditer(satz):
+                    if W_NICHT_GRAD.search(satz[max(0, m.start() - 50):m.end() + 40]): continue
+                    v = m[2].lower(); v = int(v) if v.isdigit() else ZAHL.get(v)
+                    if v is None: continue
+                    neg = bool(m[1] and m[1].strip().lower() in ("minus", "−", "-")) or (m[3] or "").lower() == "unter"
+                    v = -v if neg else v
+                    tol = 3 if zone == "Stadt" else 4
+                    if abs(v - w["temp"]) > tol:
+                        out.append((i, f"Wetter: {m[0].strip()} im Text – laut Wetterchronik um {uhr:%H:%M} ca. {round(w['temp']):.0f} °C ({w['tmin']:.0f} bis {w['tmax']:.0f} °C, {zone})".replace("-", "−")))
+            if zone != "Gebirge" and re.search(r"(?i)Schnee", satz):
+                hoehen = []
+                for m in W_HOEHE.finditer(satz):
+                    v = m[1].lower(); hoehen.append(int(v) if v.isdigit() else ZAHL.get(v, 0))
+                for m in W_METER.finditer(satz):
+                    v = m[1].lower(); hoehen.append(int(150 if v in ("anderthalb", "eineinhalb") else 100 if v.startswith("ein") else 200 if v == "zwei" else float(v.replace(",", ".")) * 100))
+                neu = bool(re.search(r"(?i)Neuschnee|frisch|über Nacht|geschneit", satz))
+                for v in hoehen:
+                    soll = (w["neu"] + vortag["neu"]) if neu else w["hoehe"]
+                    if v and abs(v - soll) > max(10, soll * 0.25):
+                        out.append((i, f"Wetter: {v} cm {'Neuschnee' if neu else 'Schnee'} im Text – laut Wetterchronik " +
+                                    (f"Neuschnee {w['neu']} cm, am Vortag {vortag['neu']} cm" if neu else f"Schneehöhe {w['hoehe']} cm ({zone})")))
+            if W_KEIN_SCHNEE.search(satz) and w["hoehe"] > 10 and zone != "Gebirge":
+                out.append((i, f"Wetter: kein Schnee im Text – laut Wetterchronik Schneehöhe {w['hoehe']} cm ({zone})"))
+            if W_SCHNEE_LIEGT.search(satz) and w["hoehe"] < 2 and zone != "Gebirge":
+                out.append((i, f"Wetter: liegender Schnee im Text – laut Wetterchronik Schneehöhe {w['hoehe']} cm ({zone})"))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
-    """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile. Rückgabe [(index, hinweis)]."""
+    """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
+    Rückgabe [(index, hinweis)]."""
     text = "\n".join(z for _, z in zeilen)
     kanon = quellen(text, ort); ix = index(kanon)
     strangpers = sorted({w for w in TOK.findall(text) if w in {n.split()[0] for n in BESETZUNG}})
@@ -473,7 +577,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
@@ -486,13 +590,20 @@ if __name__ == "__main__":
     if len(sys.argv) < 2: print(__doc__); sys.exit()
     roh = open(sys.argv[1], encoding="utf-8").read(); BESETZUNG.update(besetzung(roh)); roh = roh.split("\n")
     STR = re.compile(r"^\*([^*]+?) · (?:[^*]*· )?(\d{1,2}):(\d{2}) Uhr\*\s*$")
-    ort, akt, alle = None, [], []
+    import datetime as dt
+    fm = re.search(r"^beginn:\s*(\d{4}-\d\d-\d\d)", "\n".join(roh), re.M)
+    tag0 = dt.date.fromisoformat(fm[1]) if fm else None
+    ort, akt, alle, zp = None, [], [], None
     def fertig():
-        if akt: alle.extend(strang(akt, ort))
+        if akt: alle.extend(strang(akt, ort, zp))
     for n, z in enumerate(roh, 1):
         m = STR.match(z.strip())
         if z.strip() == "---": fertig(); akt = []; ort = None; continue
-        if m: ort = m[1]; continue
+        if m:
+            ort = m[1]; dm = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", z)
+            t = dt.date(int(dm[3]), int(dm[2]), int(dm[1])) if dm else tag0
+            zp = dt.datetime.combine(t, dt.time(int(m[2]), int(m[3]))) if t else None
+            continue
         if z.startswith("*Öffentlich:"): continue
         akt.append((n, z))
     fertig()
