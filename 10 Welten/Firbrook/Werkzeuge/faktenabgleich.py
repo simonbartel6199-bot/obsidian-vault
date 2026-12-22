@@ -19,6 +19,8 @@ wo beide etwas Unvereinbares sagen:
              Mütze, Mantel ohne Beschreibung reichen; Dienst- und Einsatzkleidung ausgenommen
   Wetter     Schneefall, Regen, Neuschnee, Nebel, klarer oder bedeckter Himmel, Sonne, Sturm und Föhn, Temperaturen in Grad und
              Schneehöhen gegen die Wetterchronik des Tags (Zone des Orts: Stadt, Vorland, Gebirge; Temperatur zur Uhrzeit des Strangs)
+  Alltag     bei den sieben: Essen, das sie laut Vollprofil nie essen; Fahrzeuge, die sie nicht fahren; Kaffee mit Milch bei „schwarz“;
+             Mundart in der wörtlichen Rede: Marker bei „Hochdeutsch, ohne Dialekt“, Marker, die der Referenzsatz der Figur nicht hat
   Motorsport Startnummer, Team und Rennwagen einer Fahrerin oder eines Fahrers gegen die Starterfelder; Meister und Plätze der
              Vorsaison gegen die Motorsportchronik; Sieg, Pole und Platz gegen das letzte Ergebnis vor dem Strang (auch in wörtlicher Rede)
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
@@ -282,6 +284,29 @@ def einrichtung(text, ort):
 FORMELL = re.compile(r"(?<![.!?„]\s)(?<!^)(?<![.!?]\s\s)\b(Sie|Ihnen|Ihr|Ihre|Ihren|Ihrem|Ihrer)\b")
 
 
+def _reden(zeilen, vorn):
+    """Wörtliche Rede mit Sprecher und Angesprochenem: [(index, rede, sprecher, an)]. Sprecher aus „sagt X (zu Y)“, sonst die eine
+    genannte Figur der Zeile; Nachrichtenblöcke über ihren Kopf „> **Name** · …“."""
+    out = []
+    sprecher_block = None
+    for i, z in zeilen:
+        m = re.match(r"^>\s*\*\*([^*]+)\*\*\s*·", z)
+        if m: sprecher_block = vorn.get(m[1].strip().split()[0]); continue
+        if z.startswith(">"):
+            reden = [(z[1:], sprecher_block, None)]
+        else:
+            sprecher_block = None
+            draussen = re.sub(r"„[^“]*“", " ", z)
+            genannt = [vorn[w] for w in dict.fromkeys(re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", draussen)) if w in vorn]
+            sv = re.search(r"\b(?:sagt|fragt|ruft|meint|antwortet|murmelt|flüstert|brummt|erwidert)\s+([A-ZÄÖÜ][\wäöüßéèëç'-]+)(?:\s+zu\s+([A-ZÄÖÜ][\wäöüßéèëç'-]+))?", draussen)
+            sp = vorn.get(sv[1]) if sv and sv[1] in vorn else (genannt[0] if len(genannt) == 1 else None)
+            an_ = vorn.get(sv[2]) if sv and sv[2] and sv[2] in vorn else None
+            andere = [g for g in dict.fromkeys(vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", z) if w in vorn) if g != sp]
+            reden = [(q, sp, an_ or (andere[0] if len(andere) == 1 else None)) for q in re.findall(r"„([^“]*)“", z)]
+        out += [(i, q, sp, an) for q, sp, an in reden]
+    return out
+
+
 def dialog(zeilen):
     """Spitznamen im falschen Mund und Sie unter Leuten, die sich duzen (Beziehungsnetze, Organisationen, Familie)."""
     out = []
@@ -310,28 +335,13 @@ def dialog(zeilen):
         if db.execute("select 1 from verbindung where (von=? and zu=?) or (von=? and zu=?)", (a, b, b, a)).fetchone(): return True
         org = lambda x: {z for (z,) in db.execute("select zu from beziehung where von=? and art='mitglied_von'", (x,))}
         return bool(org(a) & org(b))
-    sprecher_block = None
-    for i, z in zeilen:
-        m = re.match(r"^>\s*\*\*([^*]+)\*\*\s*·", z)
-        if m: sprecher_block = vorn.get(m[1].strip().split()[0]); continue
-        if z.startswith(">"):
-            reden = [(z[1:], sprecher_block, None)]
-        else:
-            sprecher_block = None
-            draussen = re.sub(r"„[^“]*“", " ", z)
-            genannt = [vorn[w] for w in dict.fromkeys(re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", draussen)) if w in vorn]
-            sv = re.search(r"\b(?:sagt|fragt|ruft|meint|antwortet|murmelt|flüstert|brummt|erwidert)\s+([A-ZÄÖÜ][\wäöüßéèëç'-]+)(?:\s+zu\s+([A-ZÄÖÜ][\wäöüßéèëç'-]+))?", draussen)
-            sp = vorn.get(sv[1]) if sv and sv[1] in vorn else (genannt[0] if len(genannt) == 1 else None)
-            an_ = vorn.get(sv[2]) if sv and sv[2] and sv[2] in vorn else None
-            andere = [g for g in dict.fromkeys(vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", z) if w in vorn) if g != sp]
-            reden = [(q, sp, an_ or (andere[0] if len(andere) == 1 else None)) for q in re.findall(r"„([^“]*)“", z)]
-        for q, sp, an in reden:
-            if not sp: continue
-            for p, n, von, nicht in spitz:
-                if re.search(r"(?<![\wäöüß])" + re.escape(n) + r"(?![\wäöüß])", q) and not erlaubt(p, von, sp):
-                    out.append((i, f"Spitzname „{n}“ für {name(p)}: hier sagt ihn {name(sp)}; laut Privatem Netz: {von[:80]}"))
-            if an and FORMELL.search(" " + q) and du(sp, an):
-                out.append((i, f"Anrede: {name(sp)} siezt {name(an)}? Die beiden duzen sich (Netz, Familie oder gemeinsame Organisation)"))
+    for i, q, sp, an in _reden(zeilen, vorn):
+        if not sp: continue
+        for p, n, von, nicht in spitz:
+            if re.search(r"(?<![\wäöüß])" + re.escape(n) + r"(?![\wäöüß])", q) and not erlaubt(p, von, sp):
+                out.append((i, f"Spitzname „{n}“ für {name(p)}: hier sagt ihn {name(sp)}; laut Privatem Netz: {von[:80]}"))
+        if an and FORMELL.search(" " + q) and du(sp, an):
+            out.append((i, f"Anrede: {name(sp)} siezt {name(an)}? Die beiden duzen sich (Netz, Familie oder gemeinsame Organisation)"))
     return out
 
 
@@ -567,6 +577,63 @@ def wetter(zeilen, ort, zeitpunkt):
     return list(dict.fromkeys(out))
 
 
+ESSEN = re.compile(r"(?i)\b(isst|aß|essen|probiert\w*|beißt|biss|kaut\w*|nimmt sich|schiebt sich|lädt sich|bestellt\w*|nascht|futtert)\b")
+NEGATION = re.compile(r"(?i)\b(kein\w*|nicht|nie|statt|sortiert\w* .{0,30}aus|schiebt .{0,40} zu|lässt .{0,30} liegen|rührt .{0,20} nicht)\b")
+VOR_NEG = r"(?i)\b(?:kein\w*|nicht|nie|ohne|statt)\s+(?:\S+\s+){0,2}"   # direkt vor dem Gegenstand
+FLEISCH = r"Fleisch|Braten|Steak|Wurst|Würstchen|Bratwurst|Schnitzel|Burger|Speck|Hähnchen|Hühnchen|Schinken|Gulasch|Lamm|Rind\w*|Schwein\w*|Hack\w*"
+FAHREN = re.compile(r"(?i)\b(fährt|fuhr|radelt\w*|steigt auf|schwingt sich auf|tritt in die Pedale|schiebt)\b")
+MUNDART = ["nich", "dat", "wat", "mer", "e bissel", "gell", "lütt", "schnacken", "plietsch", "kiek", "ebbes", "ajo", "Grumbeere"]
+
+
+def alltag(zeilen):
+    """Essen, Fortbewegung, Kaffee und Mundart der sieben gegen ihr Vollprofil (Weltdatenbank, Tabelle profil)."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return out
+    eig = {}
+    for i, k, w in db.execute("select id, schluessel, wert from eigenschaft where schluessel in ('nie','tut_nicht','kaffee','marker','sprache')"):
+        eig.setdefault(i, {}).setdefault(k, []).append(w)
+    vorn = {n: i for n, i in BESETZUNG.items() if " " not in n and i in eig}
+    if not vorn: return out
+    name = lambda i: weltdb.ding(i)["name"]
+    def stamm(w):
+        w = w.strip(); return w[:-1] if w.endswith(("n", "e")) and len(w) > 4 else w
+    letzter = None
+    for i, z in zeilen:
+        if not z.strip() or z.startswith(">") or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+            namen = [vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", satz) if w in vorn]
+            if namen: letzter = namen[0] if len(set(namen)) == 1 else None
+            p = letzter
+            if not p: continue
+            e = eig[p]
+            if ESSEN.search(satz) and not NEGATION.search(satz):
+                for n in e.get("nie", []):
+                    rx = FLEISCH if n == "Fleisch" else re.escape(stamm(n)) + r"\w*"
+                    if re.search(r"(?i)(?<![\wäöüß])(" + rx + r")", satz) and not re.search(VOR_NEG + r"(?:" + rx + r")", satz):
+                        out.append((i, f"Alltag: {name(p)} isst „{re.search('(?i)(' + rx + ')', satz)[1]}“ – laut Vollprofil, Kapitel XI, nie: {n}"))
+            if FAHREN.search(satz) and not NEGATION.search(satz) and not re.search(r"(?i)\bohne\s+(?:\S+\s+){0,2}(?:Fahrrad|Rad|Motorrad)", satz):
+                for n in e.get("tut_nicht", []):
+                    if re.search(r"(?<![\wäöüß-])" + re.escape(n) + r"(?![a-zäöüß])", satz) and not (n == "Rad" and re.search(r"Motorrad|Fahrrad|Lenkrad", satz)):
+                        out.append((i, f"Alltag: {name(p)} und {n} – laut Vollprofil, Kapitel XIII, tut die Figur das nicht"))
+            if "schwarz" in e.get("kaffee", []) and re.search(r"(?i)Kaffee|Tasse", satz) and re.search(r"(?i)\b(mit Milch|Milchkaffee|Latte|Cappuccino|Zucker|Sahne|Hafermilch)\b", satz) and not NEGATION.search(satz):
+                out.append((i, f"Alltag: {name(p)} trinkt den Kaffee laut Vollprofil, Kapitel XI, schwarz"))
+    # Mundart in der wörtlichen Rede
+    for i, q, sp, an in _reden(zeilen, vorn):
+        if not sp or sp not in eig: continue
+        e = eig[sp]; ohne = "Hochdeutsch ohne Dialekt" in e.get("sprache", [])
+        if not ohne and "Firbrooker Einschlag" not in e.get("sprache", []): continue
+        for mk in MUNDART:
+            if re.search(r"(?i)(?<![\wäöüß])" + re.escape(mk) + r"(?![\wäöüß])", q):
+                if ohne: out.append((i, f"Stimme: „{mk}“ bei {name(sp)} – laut Vollprofil Hochdeutsch, ohne Dialekt"))
+                elif mk in ("nich", "dat", "wat", "mer") and mk not in e.get("marker", []):
+                    out.append((i, f"Stimme: „{mk}“ bei {name(sp)} – laut Referenzsatz nur: {', '.join(e.get('marker', [])) or 'keine Marker'}"))
+    return list(dict.fromkeys(out))
+
+
 MARKEN = ["Aston Martin", "BMW", "Porsche", "Audi", "Ferrari", "Mercedes", "Tatuus", "Cupra", "Hyundai", "Honda", "Lamborghini", "McLaren",
           "Ford", "Cadillac", "Toyota", "Peugeot", "Alpine", "Lexus", "Corvette", "Acura", "Alfa Romeo", "Ligier", "Oreca", "Lotus", "Opel", "VW", "Volkswagen"]
 RENNWORT = re.compile(r"(?i)\b(Renn\w*|Qualifying|Startnummer|Box\w*|am Ring|Ring\b|Strecke|Cockpit|Lauf\b|Läufe|Cup\b|Startaufstellung|Boxengasse|Saison|Pole|Podium)")
@@ -651,7 +718,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

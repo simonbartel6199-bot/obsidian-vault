@@ -21,6 +21,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
   python3 weltdb.py rennen ["<Serie, Fahrer oder Team>"] [--seit/--bis JJJJ-MM-TT]   # Sitzungen am Ring, Ergebnisse bis zur Zeit der Geschichte
   python3 weltdb.py starter "<Serie, Fahrer oder Team>"   # Starterfelder: Nummer, Wagen, Klasse, Team, Fahrer, Alter, Kennung
+  python3 weltdb.py alltag "<Name>" [XIV|Montag|Trinken …]   # Alltag, Essen, Fortbewegung, Eigenheiten, Stimme aus dem Vollprofil
   python3 weltdb.py wetter JJJJ-MM-TT [--uhr H:MM] [--ort "<Ort>"]   # Wetter des Tags aus der Wetterchronik (danach gerechnet),
                                              # Temperatur zur Uhrzeit, Zone des Orts (Stadt, Vorland, Gebirge)
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
@@ -46,6 +47,8 @@ Tabellen
   rennsitzung(serie, lauf, name, beginn, ende, art, klasse)   Qualifyings und Rennen aus dem Rennkalender
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
+  profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
+                                           dazu Eigenschaften nie, tut_nicht, kaffee, marker, sprache, spricht_nicht
 """
 import datetime as dt, glob, json, os, re, sqlite3, sys
 
@@ -154,6 +157,7 @@ def bauen(still=False):
     create table rennsitzung(serie text, lauf text, name text, beginn text, ende text, art text, klasse text);
     create table rennergebnis(beginn text, serie text, lauf text, name text, platz int, kp int, klasse text, nr text, fahrer text, person text, aus int);
     create table saisonplatz(jahr int, serie text, wertung text, platz int, name text, person text, team text);
+    create table profil(person text, kapitel text, schluessel text, text text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -457,6 +461,9 @@ def bauen(still=False):
     # der Geschichte, Meister und Platzierte der Vorsaison
     ms = motorsport_lesen(ding, aliase, eig, bez, dinge, K)
     for t, rows in ms.items(): c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows) if rows else None
+    # Alltag und Stimme der sieben (Vollprofile XI, XIII, XIV, XV): Absätze, Eigenheiten, Stimme; daraus nie (Essen), tut_nicht,
+    # marker (Mundart laut Referenzsatz), sprache
+    c.executemany("insert into profil values (?,?,?,?)", profil_lesen(aliase, eig))
     # Wetter: jeder Tag der Wetterchronik, dazu die Festlegungen aus der Geschichte
     wt, wf = wetter_lesen()
     c.executemany("insert into wetter values (?,?,?,?,?,?,?,?,?,?,?)", wt)
@@ -1130,6 +1137,50 @@ def motorsport_lesen(ding, aliase, eig, bez, dinge, K):
     return out
 
 
+MARKER = ["nich", "dat", "wat", "mer", "e bissel", "gell", "lütt", "schnacken", "plietsch", "kiek", "ebbes", "ajo", "Grumbeere"]   # Projektblatt Dialog 1.2
+
+
+def profil_lesen(aliase, eig):
+    """Vollprofile der sieben: Kapitel XI (Essen), XIII (Fortbewegung), XIV (Alltag), XV (Eigenheiten, Stimme) als Zeilen der Tabelle profil."""
+    personen = {a_: i for a_, i in aliase if i.startswith("FB-P") and " " in a_}
+    out = []
+    for f in sorted(glob.glob(os.path.join(B, "Vollprofil_*.md"))):
+        t = _lies(f); kopf = re.search(r"^# Vollprofil (.+)$", t, re.M)
+        p = personen.get(kopf[1].strip().lower()) if kopf else None
+        if not p: continue
+        for kap, rumpf in re.findall(r"^### (XI|XIII|XIV|XV) · [^\n]*\n(.*?)(?=^### |^---|\Z)", t, re.M | re.S):
+            gruppe = None
+            for z in rumpf.split("\n"):
+                z = z.strip()
+                m = re.match(r"^\*\*([^*]+?)\.\*\*\s*(.+)$", z)
+                if m: out.append((p, kap, m[1], m[2])); continue
+                m = re.match(r"^\*\*([^*]+)\*\*$", z)
+                if m: gruppe = m[1]; continue
+                if z.startswith("- ") and gruppe: out.append((p, kap, gruppe, z[2:])); continue
+                c_ = [x.strip() for x in _zellen(z)] if z.startswith("| **") else []
+                if len(c_) >= 2: out.append((p, kap, c_[0].strip("* "), c_[1]))
+        for _, kap, k, text in [r for r in out if r[0] == p]:
+            if k == "Was nie":
+                erst = re.sub(r"\([^)]*\)|„[^“]*“", "", text.split(".")[0])
+                for w in re.split(r",\s*|\s+und\s+", erst):
+                    w = re.sub(r"\b(in keiner Form|im Kuchen|auch nicht.*)$", "", w.strip()).strip()
+                    if w: eig.append((p, "nie", w))
+            elif k in ("Was sie nicht tut", "Was er nicht tut"):
+                for w in re.findall(r"\b(Fahrrad|Rad|Motorrad|Roller|E-Scooter|Ski|Snowboard)\b", text.split(".")[0]):
+                    eig.append((p, "tut_nicht", w))
+                eig.append((p, "tut_nicht_satz", text))
+            elif k == "Trinken" and re.search(r"(?i)Kaffee,? schwarz|schwarze[nr]? Kaffee", text):
+                eig.append((p, "kaffee", "schwarz"))
+            elif k == "Referenzsatz":
+                rest = text.split("—", 1)[1] if "—" in text else ""
+                for mk in MARKER:
+                    if re.search(r"(?<![\wäöüß])" + re.escape(mk) + r"(?![\wäöüß])", rest): eig.append((p, "marker", mk))
+            elif k == "Sprachmuster":
+                eig.append((p, "sprache", "Hochdeutsch ohne Dialekt" if re.search(r"Hochdeutsch, ohne Dialekt", text) else "Firbrooker Einschlag" if "Einschlag" in text else "offen"))
+                if re.search(r"spricht es aber nicht|spricht es nicht", text): eig.append((p, "spricht_nicht", "Gälisch"))
+    return out
+
+
 def rennen(name=None, seit=None, bis=None):
     """Sitzungen am Ring nach Zeit, mit Ergebnis, wenn sie vor der Zeit der Geschichte liegen: [(beginn, serie, lauf, name, [Plätze])].
     name: Serie, Fahrer oder Team (Teilwort)."""
@@ -1736,6 +1787,17 @@ if __name__ == "__main__":
         w = " ".join(a[1:]).lower()
         for r in verbindung().execute("select * from startplatz where lower(serie) like ? or lower(fahrer) like ? or lower(team) like ? order by serie, cast(nr as int)", (f"%{w}%",) * 3):
             print(f"{r['serie']} · #{r['nr']} · {r['wagen']}" + (f" · {r['klasse']}" if r['klasse'] else "") + f" · {r['team']} · {r['fahrer']}" + (f" ({r['alter_']})" if r['alter_'] else "") + (f" · {r['person']}" if r['person'] else ""))
+    elif a[0] == "alltag":
+        ids = finde(a[1]) if len(a) > 1 else []
+        if not ids and len(a) > 1:   # Vorname der sieben
+            ids = [i for (i,) in verbindung().execute("select distinct p.person from profil p join ding d on d.id=p.person where d.name like ?", (a[1] + " %",))]
+        k = a[2] if len(a) > 2 else None
+        for i in ids[:1]:
+            for kap, sch, text in verbindung().execute("select kapitel, schluessel, text from profil where person=?" + (" and (kapitel=? or schluessel like ?)" if k else ""),
+                                                       (i, k, f"%{k}%") if k else (i,)):
+                print(f"{kap} · {sch}: {text}")
+            for sch, w in verbindung().execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('nie','tut_nicht','kaffee','marker','sprache','spricht_nicht')", (i,)):
+                print(f"  {sch}: {w}")
     elif a[0] == "wetter":
         uhr = a[a.index("--uhr") + 1] if "--uhr" in a else None
         ort = a[a.index("--ort") + 1] if "--ort" in a else None
