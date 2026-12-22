@@ -527,10 +527,25 @@ def heute_am_ort(t, ort):
     return out
 
 
-def wissen_teil(figs):
+def wissen_teil(figs, t=None):
+    """Was schon geschehen ist: je Figur aus der Weltdatenbank (Chronik und Nachrichten, über die Kennung, bis zur Szene)."""
     out = []; alle = [vorname(f) for f in figs] + [f["name"] for f in figs]
-    for datei, titel in (("Chronik_Firbrook.md", "Chronik"), ("Nachrichtenprotokoll_Firbrook.md", "Nachrichten"),
-                         ("Einsatzchronik_Firbrook.md", "Einsätze")):
+    try:
+        import weltdb
+        bis = t.strftime("%Y-%m-%d %H:%M") if t else None
+        for f in figs:
+            g = weltdb.geschichte(f["id"], bis) if f.get("id", "?") != "?" else []
+            if not g: continue
+            out.append(f"**{f['name']}** (Chronik und Nachrichten bis zur Szene, letzte {min(10, len(g))} von {len(g)}):")
+            for zeit, art, text, wie, wer, orte, i in g[-10:]:
+                von = next((w for w in wer if not w.startswith("an ")), "")
+                out.append(f"- {zeit[5:]} · " + (f"Nachricht {von} {next((w for w in wer if w.startswith('an ')), '')}: {text[:110]}" if art == "nachricht"
+                                                  else f"[{wie}] {text[:150]}" + (f" · Ort: {', '.join(orte[:3])}" if orte else "")))
+        quellen = (("Einsatzchronik_Firbrook.md", "Einsätze"),)
+    except Exception as e:
+        out.append(f"*(Weltdatenbank nicht gelesen: {e}; Chronik und Nachrichten aus den Dateien)*")
+        quellen = (("Chronik_Firbrook.md", "Chronik"), ("Nachrichtenprotokoll_Firbrook.md", "Nachrichten"), ("Einsatzchronik_Firbrook.md", "Einsätze"))
+    for datei, titel in quellen:
         zeilen = [z for z in lies(os.path.join(E, datei)).split("\n") if z.startswith("| ") and not z.startswith("| Datum") and any(n in z for n in alle)]
         if zeilen: out += [f"**{titel}** (letzte {min(12, len(zeilen))}):", *zeilen[-12:]]
     for datei in ("Sportchronik_Firbrook.md", "Motorsportchronik_Firbrook.md", "Wetterchronik_Firbrook.md"):
@@ -556,7 +571,7 @@ def paket(zeit, ort, figuren):
     um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
     sp_z, _ = stellplaetze(ort); sp_z += hausbuch_teil(t, ort)
-    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "", "## Was schon geschehen ist", *wissen_teil(figs), ""]
+    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "", "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 
 

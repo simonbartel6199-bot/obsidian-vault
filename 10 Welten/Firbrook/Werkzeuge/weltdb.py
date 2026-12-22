@@ -13,6 +13,8 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py suche "<Wörter>" [--band B] [-n 10]   # Volltext über alle Abschnitte der Bände
   python3 weltdb.py wer "<Name>"             # alle Dinge, auf die ein Name passt (Mehrdeutigkeit sehen)
   python3 weltdb.py stand                    # Zahlen der Datenbank
+  python3 weltdb.py geschichte ["<Name>"] [--bis "JJJJ-MM-TT HH:MM"] [--seit …]   # Chronik und Nachrichten nach Zeit, je Person
+  python3 weltdb.py wo "<Name>" [--zeit "JJJJ-MM-TT HH:MM"]                      # was zuletzt mit der Person erzählt ist, mit Ort
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
                                              # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
@@ -25,7 +27,8 @@ Tabellen
   eigenschaft(id, schluessel, wert)        Felder der Stichwortnotizen und Register
   beziehung(von, art, zu, quelle)          liegt_in, mitglied_von, wohnt_in_viertel, liegt_an, steht_auf, verbunden_mit,
                                            fuehrt / arbeitet_bei (Person → Betrieb), elternteil_von, grosselternteil_von,
-                                           geschwister_von, ehe_mit, partner_von, verwandt_mit (Familie) …
+                                           geschwister_von, ehe_mit, partner_von, verwandt_mit (Familie), beteiligt_an,
+                                           geschah_an, sendet, an (Geschichte: Chronik und Nachrichtenprotokoll) …
   Arten u. a. betrieb (FB-BT, aus Viertel-, Orts- und Themenbänden) und verein (FB-V, Buch der kleinen Vereine)
   abschnitt(nr, band, anker, ebene, von, bis, text) + abschnitt_fts (Volltext)
   fundstelle(id, band, anker, zeile)       wo ein Ding in den Bänden genannt wird
@@ -43,7 +46,8 @@ DB = os.environ.get("FIRBROOK_WELTDB", os.path.join(HIER, "welt.db"))   # im Vau
 PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-S", "organisation": "FB-O",
            "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",
            "vereinsbrauch": "FB-F", "viertel": "FB-G", "teilgebiet": "FB-G", "dorf": "FB-G", "hof": "FB-G",
-           "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T", "betrieb": "FB-BT", "verein": "FB-V"}
+           "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T", "betrieb": "FB-BT", "verein": "FB-V",
+           "geschehen": "FB-C", "nachricht": "FB-NA"}
 NATUR = "FB-N"
 
 
@@ -227,6 +231,9 @@ def bauen(still=False):
 
     # Familie: Verwandtschaft aus Übersichtstabellen, Zuordnungszeilen, Personeneinträgen und Vollprofilen
     familie_lesen(aliase, bez, dinge)
+
+    # Geschichte: Chronik und Nachrichtenprotokoll mit Beteiligten (über die Besetzung des Kapitels), Orten und Strang
+    geschichte_lesen(ding, aliase, eig, bez, dinge, K)
 
     # Abschnitte und Volltext
     nr = 0; abschn = []
@@ -612,10 +619,115 @@ def familie_lesen(aliase, bez, dinge):
                 merke("ehemann", wer, person(m[1], [nachname(wer)]), q)
 
 
+GESCH = os.path.join(WELT, "Geschichten")
+WT_KURZ = {"Mo": 0, "Di": 1, "Mi": 2, "Do": 3, "Fr": 4, "Sa": 5, "So": 6}
+
+
+def _datum(z):
+    m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", z)
+    return dt.date(int(m[3]), int(m[2]), int(m[1])) if m else None
+
+
+def _kapitel_besetzung(kap):
+    """„Advent im Tal, Kapitel 1“ → {Name: ID} aus der Besetzung der Kapitelnotiz (Vor- und Vollname)."""
+    m = re.match(r"\s*(.+?),\s*Kapitel\s+(\d+)", re.sub(r"\*\([^)]*\)\*", "", kap or ""))
+    if not m: return {}
+    pfad = os.path.join(GESCH, m[1].strip(), f"Kapitel {int(m[2]):03d}.md")
+    out = {}; vor = {}
+    for i, name in re.findall(r"^\s*-\s*(FB-P-\d+)\s+(.+?)\s*$", _lies(pfad).split("\n## Text")[0], re.M):
+        n = re.sub(r"^(Dr\.|Prof\.)\s+", "", name).strip(); out[n.lower()] = i; out[name.lower()] = i
+        vor.setdefault(n.split()[0].lower(), set()).add(i)
+    for v, ids in vor.items():
+        if len(ids) == 1: out.setdefault(v, next(iter(ids)))
+    return out
+
+
+def geschichte_lesen(ding, aliase, eig, bez, dinge, K):
+    personen = {a: i for a, i in aliase if i.startswith("FB-P")}
+    orte = sorted(((a, i) for a, i in aliase if dinge.get(i, (0, ""))[1] in ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer")
+                   and len(a) >= 6 and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a)), key=lambda x: -len(x[0]))
+    def leute(text, bes, i=None):
+        out = []
+        for t in re.split(r",|;| und |\(", re.sub(r"\*\([^)]*\)\*|\)", "", text)):
+            t = t.strip().lower()
+            if not t: continue
+            j = bes.get(t) or personen.get(t) or bes.get(t.split()[0])
+            if j and j not in out: out.append(j)
+            elif not j and i and not re.search(r"chat|alle|niemand|^per |leitstelle|gäste|kinder|bewohner|kita|pipe band|zug\b|telefon|funk", t):
+                eig.append((i, "unaufgeloest", t))
+        return out
+    def orte_in(text):
+        kl = text.lower(); out = []; belegt = []
+        for a, i in orte:
+            for m in re.finditer(r"(?<![\w])" + re.escape(a) + r"(?![\w])", kl):
+                if any(x <= m.start() < y for x, y in belegt): continue
+                belegt.append((m.start(), m.end()))
+                if i not in out: out.append(i)
+                break
+        return out
+    # Chronik
+    for z in _lies(os.path.join(ERZ, "Chronik_Firbrook.md")).split("\n"):
+        if not z.startswith("| ") or z.startswith("| Datum"): continue
+        c = _zellen(z)
+        if len(c) < 7: continue
+        d = _datum(c[0])
+        if not d: continue
+        uhr = c[1].strip(); strang, was, wer, doks, kap = c[2].strip(), c[3].strip(), c[4], c[5], c[6].strip()
+        i = K.hole("FB-C", f"{d.isoformat()}|{uhr}|{was[:80]}")
+        ding(i, "geschehen", re.sub(r"\s*\*\(Entwurf\)\*", "", was)[:200], "Chronik_Firbrook")
+        eig.extend(((i, "datum", d.isoformat()), (i, "uhrzeit", uhr), (i, "strang", strang), (i, "kapitel", kap), (i, "quelle", "Chronik_Firbrook")))
+        if "*(Entwurf)*" in z: eig.append((i, "stand", "Entwurf"))
+        for p in leute(wer, _kapitel_besetzung(kap), i): bez.append((p, "beteiligt_an", i, "Chronik_Firbrook"))
+        for o in orte_in(was): bez.append((i, "geschah_an", o, "Chronik_Firbrook"))
+        for dok in re.split(r",\s*", doks):
+            if dok.strip(): eig.append((i, "dokument", dok.strip()))
+    # Nachrichtenprotokoll
+    for z in _lies(os.path.join(ERZ, "Nachrichtenprotokoll_Firbrook.md")).split("\n"):
+        if not z.startswith("| ") or z.startswith("| Datum"): continue
+        c = _zellen(z)
+        if len(c) < 7: continue
+        d = _datum(c[0])
+        if not d: continue
+        uhr, von, an, weg, inhalt, kap = (x.strip() for x in c[1:7])
+        i = K.hole("FB-NA", f"{d.isoformat()}|{uhr}|{von}|{inhalt[:60]}")
+        ding(i, "nachricht", re.sub(r"\s*\*\(Entwurf\)\*", "", inhalt)[:200], "Nachrichtenprotokoll_Firbrook")
+        eig.extend(((i, "datum", d.isoformat()), (i, "uhrzeit", uhr), (i, "weg", weg), (i, "kapitel", kap), (i, "quelle", "Nachrichtenprotokoll_Firbrook")))
+        bes = _kapitel_besetzung(kap)
+        for p in leute(von, bes, i): bez.append((p, "sendet", i, "Nachrichtenprotokoll_Firbrook"))
+        for p in leute(an, bes, i): bez.append((i, "an", p, "Nachrichtenprotokoll_Firbrook"))
+
+
+def geschichte(name=None, bis=None, seit=None):
+    """Was in der Geschichte geschehen ist, nach Zeit: [(datum, uhrzeit, art, text, strang/weg, beteiligte, orte)].
+    name: nur, woran die Person beteiligt war oder was sie geschickt/bekommen hat; bis/seit: „JJJJ-MM-TT[ HH:MM]“."""
+    db = verbindung(); ids = finde(name) if name else None
+    if name and not ids:   # Vorname: eindeutig unter den Personen der Geschichte
+        ids = list({v for (v, n) in db.execute("""select distinct b.von, d.name from beziehung b join ding d on d.id=b.von
+                    where b.art in ('beteiligt_an','sendet')""") if n.lower().replace("dr. ", "").split()[0] == name.lower().strip()})
+        if len(ids) != 1: return []
+    nm = lambda j: (db.execute("select name from ding where id=?", (j,)).fetchone() or [j])[0]
+    e = lambda i, k: (db.execute("select wert from eigenschaft where id=? and schluessel=?", (i, k)).fetchone() or [""])[0]
+    out = []
+    for i, art, text in db.execute("select id, art, name from ding where art in ('geschehen','nachricht') order by rowid"):
+        wer = [v for (v,) in db.execute("select von from beziehung where zu=? and art in ('beteiligt_an','sendet')", (i,))]
+        an = [z for (z,) in db.execute("select zu from beziehung where von=? and art='an'", (i,))]
+        if ids and not (set(ids) & set(wer + an)): continue
+        d, u = e(i, "datum"), e(i, "uhrzeit")
+        zeit = f"{d} {int(u.split(':')[0]):02d}:{u.split(':')[1]}" if re.match(r"\d{1,2}:\d\d", u) else d
+        if bis and zeit > bis: continue
+        if seit and zeit < seit: continue
+        orte = [nm(z) for (z,) in db.execute("select zu from beziehung where von=? and art='geschah_an'", (i,))]
+        wie = e(i, "strang") if art == "geschehen" else e(i, "weg")
+        beteiligt = [nm(v) for v in wer] + ([f"an {', '.join(nm(z) for z in an)}"] if an else [])
+        out.append((zeit, art, text, wie, beteiligt, orte, i))
+    return sorted(out, key=lambda x: x[0])   # gleiche Minute: Reihenfolge der Chronik und des Protokolls
+
+
 def _veraltet():
     if not os.path.exists(DB): return True
     t = os.path.getmtime(DB)
-    quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")]
+    quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
+              glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True)
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -815,6 +927,23 @@ def pruefen():
     for z, n, ps in db.execute("""select b.zu, d.name, group_concat(distinct p.name) from beziehung b join ding d on d.id=b.zu join ding p on p.id=b.von
                                   where b.art='elternteil_von' group by b.zu having count(distinct b.von) > 2"""):
         out.append(f"Mehr als zwei Eltern: {n} ({z}): {ps}")
+    # 8 Geschichte: Namen in Chronik oder Nachrichtenprotokoll ohne Zuordnung; Person zur selben Zeit an zwei Orten
+    for i, t, n in db.execute("select e.id, e.wert, d.name from eigenschaft e join ding d on d.id=e.id where e.schluessel='unaufgeloest'"):
+        out.append(f"Geschichte: „{t}“ keiner Person zugeordnet (nicht in der Besetzung des Kapitels?) – {n[:80]} ({i})")
+    zeitorte = {}
+    for p_, i in db.execute("select von, zu from beziehung where art='beteiligt_an'"):
+        d = dict(db.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('datum','uhrzeit')", (i,)).fetchall())
+        os_ = {z for (z,) in db.execute("select zu from beziehung where von=? and art='geschah_an'", (i,))}
+        if os_: zeitorte.setdefault((p_, d.get("datum"), d.get("uhrzeit")), []).append((i, os_))
+    def umfasst(a_, b_):
+        for x in a_:
+            for y in b_:
+                if x == y or db.execute("select 1 from beziehung where ((von=? and zu=?) or (von=? and zu=?)) and art in ('liegt_in','liegt_an','hat_adresse','geschah_an')", (x, y, y, x)).fetchone(): return True
+        return False
+    for (p_, d, u), ev in zeitorte.items():
+        if len(ev) > 1 and not all(umfasst(ev[0][1], o) for _, o in ev[1:]):
+            out.append(f"Geschichte: {db.execute('select name from ding where id=?', (p_,)).fetchone()[0]} am {d} um {u} an verschiedenen Orten? " +
+                       " · ".join(db.execute('select name from ding where id=?', (i,)).fetchone()[0][:60] for i, _ in ev))
     for (i, einheit), w in sorted(werte.items()):
         if len(w) > 1:
             # derselbe Band, jeder Wert in einem anderen Abschnitt: verschiedene Bezugsgrößen (z. B. ohne und mit SEG), kein Widerspruch
@@ -849,6 +978,20 @@ if __name__ == "__main__":
         n = int(a[a.index("-n") + 1]) if "-n" in a else 10
         w = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--band", "-n") and (k < 2 or a[k - 1] not in ("--band", "-n")))
         for b, anker, z, snip in suche(w, band, n): print(f"[[{b}#{anker}]] (Z. {z}): {snip.replace(chr(10), ' ')}")
+    elif a[0] == "geschichte":
+        bis = a[a.index("--bis") + 1] if "--bis" in a else None
+        seit = a[a.index("--seit") + 1] if "--seit" in a else None
+        name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit") and a[k - 1] not in ("--bis", "--seit")) or None
+        for zeit, art, text, wie, wer, orte, i in geschichte(name, bis, seit):
+            print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
+    elif a[0] == "wo":
+        zeit = a[a.index("--zeit") + 1] if "--zeit" in a else None
+        name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit")
+        g = [x for x in geschichte(name, zeit) if x[1] == "geschehen"]
+        if not g: print("nichts erzählt")
+        else:
+            zeit_, art, text, wie, wer, orte, i = g[-1]
+            print(f"zuletzt erzählt {zeit_} ({wie}): {text[:160]}" + (f" · Ort: {', '.join(orte)}" if orte else ""))
     else: print(__doc__)
 
 
