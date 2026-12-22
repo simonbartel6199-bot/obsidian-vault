@@ -2008,6 +2008,60 @@ def ausstattung():
     return _AUSST
 
 
+GAG_STOPP = {"ja", "nein", "bald", "doch", "gut", "okay"}
+
+
+def gag_anker(titel, text):
+    """Woran man einen laufenden Spaß im Text erkennt: Wendungen in „…“ aus seiner Beschreibung (ab 3 Zeichen) und der Titel ohne
+    Artikel (ab 6 Zeichen). Groß- und Kleinschreibung zählt („Doc“)."""
+    a_ = {("rede", x.strip(" .,!?")) for x in re.findall(r"„([^“]{3,60})“", re.sub(r"\[\[[^\]]*\]\]", "", text))}
+    t_ = re.sub(r"^(?:Der|Die|Das|Den|Dem)\s+", "", titel.strip(" „“"))
+    if len(t_) >= 6 and "“" not in titel and all(t_ != x for _, x in a_): a_.add(("titel", t_))
+    # einzelne kleingeschriebene Wörter („ihm“) und Allerweltswörter taugen nicht
+    return sorted((art, x) for art, x in a_ if len(x) >= 3 and x.lower() not in GAG_STOPP and (" " in x or x[0].isupper()))
+
+
+_GAGS = None
+
+
+def _gags():
+    """[(titel, anker, vornamen der Beteiligten, beschreibung)] aus der Tabelle gag."""
+    global _GAGS
+    if _GAGS is not None: return _GAGS
+    db = verbindung(); _GAGS = []
+    for titel, gruppe, wer, text, q in db.execute("select * from gag"):
+        vn = set()
+        for pid in [x for x in (wer or "").split(",") if x]:
+            n = (db.execute("select name from ding where id=?", (pid,)).fetchone() or [""])[0]
+            if n: vn.add(re.sub(r"^(Dr\.|Prof\.)\s+", "", n).split()[0])
+        vn |= {w for w in re.findall(r"[A-ZÄÖÜ][a-zäöüé]+", gruppe) if w in {x.split()[0] for x in SIEBEN}}
+        _GAGS.append((titel, gag_anker(titel, text), vn, text))
+    return _GAGS
+
+
+def gag_im_text(txt):
+    """Laufende Späße in einem Text: [(titel, wendung)]. Eine Wendung aus „…“ zählt in wörtlicher Rede, wenn eine beteiligte Person
+    (Vorname) im Text genannt ist; der Titel („Strichliste“) nur in einem Satz, der eine beteiligte Person nennt."""
+    out = []
+    rede = " ".join(re.findall(r"„[^“]*“", txt))
+    saetze_ = re.split(r"(?<=[.!?“])\s+", txt)
+    for titel, anker, vn, _ in _gags():
+        if vn and not any(re.search(r"\b" + re.escape(v) + r"\b", txt) for v in vn): continue
+        w = next((x for art, x in anker if (art == "rede" and re.search(r"(?<![\w])" + re.escape(x) + r"(?![\w])", rede)) or
+                  (art == "titel" and any(re.search(r"(?<![\w])" + re.escape(x) + r"(?![\w])", s_) and
+                                           (not vn or any(re.search(r"\b" + re.escape(v) + r"\b", s_) for v in vn)) for s_ in saetze_))), None)
+        if w: out.append((titel, w))
+    return out
+
+
+def gag_vorkommen(bis=None):
+    """Laufende Späße in der Erzählung: [(titel, strangbeginn, kapitel, strang, wendung)] (`gag_im_text` je Strang)."""
+    db = verbindung(); out = []
+    for kap, nr, beginn in db.execute("select kapitel, nr, beginn from strang order by beginn"):
+        if bis and beginn and beginn >= bis: continue
+        out += [(titel, beginn, kap, nr, w) for titel, w in gag_im_text(_strang_text(kap, nr))]
+    return out
+
 def kennen(a, b):
     """Kennen sich zwei Personen laut Datenbank? → Grund (Netz, Familie, gemeinsame Organisation oder Arbeit) oder None."""
     db = verbindung()

@@ -1399,6 +1399,39 @@ def dinge(zeilen):
     return out
 
 
+GAG_ABSTAND = 12   # Stunden: kommt derselbe laufende Spaß in kürzerem Abstand wieder, gibt es einen Hinweis
+
+
+def gags(zeilen, ort, zeitpunkt=None):
+    """Laufende Späße (Privates Netz, Abschnitt 8; `weltdb.gag_im_text`): derselbe Spaß kam schon weniger als zwölf Stunden vorher
+    in einem anderen Strang. Kein Hinweis, wenn der frühere Strang am selben Ort bis höchstens 30 Minuten vorher lief (dieselbe Szene)."""
+    if not zeitpunkt or not hasattr(zeitpunkt, "hour"): return []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return []
+    import datetime as _dt
+    text = "\n".join(z for _, z in zeilen)
+    hier = weltdb.gag_im_text(text)
+    if not hier: return []
+    jetzt = zeitpunkt.strftime("%Y-%m-%d %H:%M")
+    r0 = db.execute("select ort_id from strang where beginn=? and ort=?", (jetzt, ort or "")).fetchone()
+    ort_id = r0[0] if r0 and r0[0] else (weltdb.finde(re.split(r",", ort or "")[0].strip()) or [None])[0]
+    frueher = weltdb.gag_vorkommen(bis=jetzt)
+    erste = next((i for i, z in zeilen if z.strip()), 0); out = []
+    for titel, w in hier:
+        for t2, beginn, kap, nr, w2 in reversed(frueher):
+            if t2 != titel or not beginn: continue
+            r = db.execute("select ort_id, ende from strang where kapitel=? and nr=?", (kap, nr)).fetchone()
+            ende = _dt.datetime.fromisoformat(r[1]) if r and r[1] else _dt.datetime.fromisoformat(beginn)
+            if r and r[0] and ort_id and r[0] == ort_id and (zeitpunkt - ende) <= _dt.timedelta(minutes=30): break
+            if zeitpunkt - _dt.datetime.fromisoformat(beginn) < _dt.timedelta(hours=GAG_ABSTAND):
+                out.append((erste, f"Laufender Spaß „{titel}“ („{w}“) kam schon {beginn[8:10]}.{beginn[5:7]}. {beginn[11:]} ({kap}, Strang {nr}), weniger als {GAG_ABSTAND} Stunden vorher"))
+            break
+    return out
+
+
 RAUMART = ["Balkon", "Dachterrasse", "Terrasse", "Loggia", "Wintergarten", "Garten", "Keller", "Kellerraum", "Dachboden", "Garage",
            "Carport", "Sauna", "Pool", "Whirlpool", "Gästezimmer", "Arbeitszimmer", "Esszimmer", "Waschküche", "Speisekammer",
            "Ankleide", "Kinderzimmer", "Hobbyraum", "Proberaum", "Werkstatt"]
@@ -1467,7 +1500,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen) + raeume(zeilen, ort) + dinge(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen) + raeume(zeilen, ort) + dinge(zeilen) + gags(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

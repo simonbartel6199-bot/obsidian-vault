@@ -764,6 +764,28 @@ HANTIEREN = re.compile(r"\b(?:nimmt|legt|stellt|hängt|hält|faltet|reicht|büge
                        r"Haken|Ständer|Größe)\b")
 
 
+def gags_teil(figs, t):
+    """Laufende Späße der Anwesenden: wann zuletzt erzählt (`weltdb.gag_vorkommen`), mit Warnung unter zwölf Stunden."""
+    try:
+        import weltdb
+    except Exception:
+        return []
+    da = {vorname(f) for f in figs}
+    jetzt = t.strftime("%Y-%m-%d %H:%M"); vork = weltdb.gag_vorkommen(bis=jetzt); out = []
+    for titel, anker, vn, text in weltdb._gags():
+        if not anker or len(vn & da) < min(2, len(vn)): continue   # alle Beteiligten, höchstens zwei, müssen da sein
+        name = f"„{titel}“" if "“" in titel else titel
+        letzt = [v for v in vork if v[0] == titel]
+        if letzt:
+            _, b, kap, nr, w = letzt[-1]
+            h = (t - dt.datetime.fromisoformat(b)).total_seconds() / 3600
+            out.append(f"- **{name}**: zuletzt {b[8:10]}.{b[5:7]}. {b[11:]} ({kap}, Strang {nr}, „{w}“), {len(letzt)}× erzählt"
+                       + (f" · ⚠ erst vor {h:.0f} Stunden" if h < 12 else ""))
+        else:
+            out.append(f"- **{name}**: noch nicht erzählt")
+    return out
+
+
 def paket(zeit, ort, figuren):
     t = SG.zeitpunkt_lesen(zeit); figs = figuren_lesen(figuren)
     wh = wetter_teil(t); heute = next((w for w in wh if w.startswith("- heute")), "")
@@ -779,6 +801,8 @@ def paket(zeit, ort, figuren):
     for f in figs: teil += figur_teil(f, t, heute.replace("- heute: ", ""), ort) + [""]
     bz = beziehungen_teil(figs, ort)
     if bz: teil += ["## Zwischen den Anwesenden", *[x + "\n" for x in bz]]
+    gg = gags_teil(figs, t)
+    if gg: teil += ["## Laufende Späße der Anwesenden (zuletzt erzählt)", *gg, ""]
     ot = ort_teil(ort)
     um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
