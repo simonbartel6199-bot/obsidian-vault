@@ -18,6 +18,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
+  python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
                                              # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
@@ -50,7 +51,7 @@ PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-
            "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",
            "vereinsbrauch": "FB-F", "viertel": "FB-G", "teilgebiet": "FB-G", "dorf": "FB-G", "hof": "FB-G",
            "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T", "betrieb": "FB-BT", "verein": "FB-V",
-           "geschehen": "FB-C", "nachricht": "FB-NA", "einsatz": "FB-EZ", "kleidung": "FB-K"}
+           "geschehen": "FB-C", "nachricht": "FB-NA", "einsatz": "FB-EZ", "kleidung": "FB-K", "zeitleiste": "FB-H", "raum": "FB-R"}
 NATUR = "FB-N"
 
 
@@ -142,9 +143,10 @@ def bauen(still=False):
 
     def ding(i, art, name, notiz=""):
         if i not in dinge: dinge[i] = (i, art, name, notiz)
+        if art in ("zeitleiste", "geschehen", "nachricht", "einsatz"): return   # lange Texte sind keine Namen
         aliase.append((name.lower(), i))
         kurz = re.sub(r"\s*\([^)]*\)$", "", name).strip()   # „Rathaus (Glenhaven)“ heißt im Text „Rathaus“
-        if kurz != name and len(kurz) >= 6: aliase.append((kurz.lower(), i))
+        if kurz != name and len(kurz) >= 6 and art != "raum": aliase.append((kurz.lower(), i))
 
     # Personen: Kennungen aus personen_ids.json
     pid = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))
@@ -203,6 +205,14 @@ def bauen(still=False):
         if st not in dinge: ding(st, "bauwerk", name)
         aliases_st = [st.lower(), name.lower()]
         aliase.extend((a, st) for a in aliases_st)
+
+    # Kurzname eines Bauwerks („Kathedrale“ für „Kathedrale St. Nikolaus“), wenn das erste Wort nur ein Bauwerk anfängt und nichts anderes so heißt
+    vorhanden_a = {a_ for a_, _ in aliase}
+    erst = {}
+    for i, (_, art, n, _) in dinge.items():
+        if art == "bauwerk" and " " in n: erst.setdefault(n.split()[0].lower(), set()).add(i)
+    for w, ids in erst.items():
+        if len(ids) == 1 and len(w) >= 6 and w not in vorhanden_a and w[0].isalpha(): aliase.append((w, next(iter(ids))))
 
     # Fahrzeuge aus den Fuhrparkdokumenten: Funkrufname als Schlüssel, Stellplatz als Beziehung
     for datei in sorted(glob.glob(os.path.join(B, "Fuhrparkdokument_*.md"))):
@@ -418,6 +428,9 @@ def bauen(still=False):
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
             bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
+    # Zeitleiste des Geschichtsbuchs und Räume der Haus- und Wohnungsbücher
+    zeitleiste_lesen(ding, aliase, eig, bez, dinge, K)
+    raeume_lesen(ding, aliase, eig, bez, dinge, K)
     # Sport: alle Spiele der Saison, Spielverläufe der Vereine aus dem Tal mit Torschützen, Kader als Mitgliedschaft
     sp = sport_lesen(aliase, bez)
     c.executemany("insert into spiel values (?,?,?,?,?,?,?,?,?)", sp["spiel"])
@@ -933,6 +946,73 @@ def spiele(verein=None, bis=None, seit=None, person=None):
     return out
 
 
+def _jahre(t):
+    """„1253“, „um 1100“, „1914–1918“, „ab ca. 3500 v. Chr.“, „vor ca. 20.000 Jahren“ → (von, bis) als Jahreszahlen oder None."""
+    t = t.replace(".", "") if "Mio" not in t and "Jahren" not in t else t
+    m = re.search(r"vor ca\. ([\d.,]+)\s*(Mio\. )?Jahren", t)
+    if m:
+        n = float(m[1].replace(".", "").replace(",", ".")) * (1e6 if m[2] else 1); return (int(2026 - n), int(2026 - n))
+    vchr = "v Chr" in t.replace(".", "")
+    z = [int(x) for x in re.findall(r"\d{1,4}", t)]
+    if not z: return None
+    if vchr: z = [-x for x in z]
+    return (min(z), max(z))
+
+
+def zeitleiste_lesen(ding, aliase, eig, bez, dinge, K):
+    namen = sorted(((a_, i) for a_, i in aliase if len(a_) >= 6 and not i.startswith(("FB-T", "FB-A", "FB-C", "FB-NA", "FB-K"))
+                    and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a_)), key=lambda x: -len(x[0]))
+    drin = False
+    for z in _lies(os.path.join(B, "Geschichtsbuch.md")).split("\n"):
+        if z.startswith("## "): drin = z.startswith("## Zeitleiste"); continue
+        if not (drin and z.startswith("| ")): continue
+        c = _zellen(z)
+        if len(c) < 2 or c[0] == "Zeit" or set(z.replace("|", "").strip()) <= set("-: "): continue
+        zeit = c[0].replace("**", "").strip(); text = c[1].strip()
+        j = _jahre(zeit)
+        i = K.hole("FB-H", f"{zeit}|{text[:60]}")
+        ding(i, "zeitleiste", text[:200], "Geschichtsbuch")
+        eig.extend(((i, "zeit", zeit), (i, "quelle", "Geschichtsbuch#Zeitleiste")))
+        if j: eig.extend(((i, "jahr_von", str(j[0])), (i, "jahr_bis", str(j[1]))))
+        kl = re.sub(r"\*\*|\[\[|\]\]", "", text).lower(); belegt = []
+        for a_, d in namen:
+            k = kl.find(a_)
+            if k >= 0 and not any(x <= k < y for x, y in belegt) and re.search(r"(?<![\w])" + re.escape(a_) + r"(?![\w])", kl):
+                belegt.append((k, k + len(a_))); bez.append((i, "betrifft", d, "Geschichtsbuch#Zeitleiste"))
+
+
+def raeume_lesen(ding, aliase, eig, bez, dinge, K):
+    ziele = {a_: i for a_, i in aliase if not i.startswith(("FB-P", "FB-T", "FB-C", "FB-NA", "FB-K"))}
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
+        text = _lies(datei); band = os.path.basename(datei)[:-3]
+        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", text.split("\n", 1)[0]).split(",")[0].strip()
+        haus = ziele.get(titel.lower())
+        bereich = ""
+        for z in text.split("\n"):
+            h = re.match(r"^###\s+(.+?)\s*$", z)
+            if h: bereich = h[1]; continue
+            if z.startswith("## "): bereich = ""; continue
+            m = re.match(r"^\*\*([A-ZÄÖÜ][^*,]{2,60}), ([\d.,]+) m²\.\*\*\s*(.*)$", z)
+            if not m: continue
+            i = K.hole("FB-R", f"{band}|{bereich}|{m[1]}")
+            ding(i, "raum", f"{m[1]} ({titel})", band)
+            eig.extend(((i, "flaeche", m[2]), (i, "bereich", bereich), (i, "beschreibung", m[3][:500]), (i, "quelle", f"{band}#{bereich}")))
+            for e in dict.fromkeys(re.findall(r"\*\*([^*]{2,40})\*\*", m[3])): eig.append((i, "einrichtung", e))
+            if haus: bez.append((i, "liegt_in", haus, band))
+
+
+def zeitleiste(von=None, bis=None, name=None):
+    db = verbindung(); ids = set(finde(name)) if name else None; out = []
+    for i, text in db.execute("select id, name from ding where art='zeitleiste' order by rowid"):
+        e = dict(db.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('zeit','jahr_von','jahr_bis')", (i,)).fetchall())
+        jv, jb = int(e.get("jahr_von", -10**9)), int(e.get("jahr_bis", 10**9))
+        if von is not None and jb < von: continue
+        if bis is not None and jv > bis: continue
+        if ids is not None and not ids & {z for (z,) in db.execute("select zu from beziehung where von=? and art='betrifft'", (i,))}: continue
+        out.append((e.get("zeit", ""), text))
+    return out
+
+
 KARTE = os.path.join(WELT, "Plaene", "Stadtplan.svg")
 
 
@@ -1379,6 +1459,11 @@ if __name__ == "__main__":
         for d, z, liga, h, g, x, y, vm, tore in spiele(v, bis, seit, wer):
             erg = f"{x}:{y}" if x is not None else "–"
             print(f"{d} {z or ''} · {liga} · {h} – {g} {erg} {vm or ''}".rstrip() + (f" · {' · '.join(tore)}" if tore else ""))
+    elif a[0] == "zeitleiste":
+        von = int(a[a.index("--von") + 1]) if "--von" in a else None
+        bis = int(a[a.index("--bis") + 1]) if "--bis" in a else None
+        name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--von", "--bis") and a[k - 1] not in ("--von", "--bis")) or None
+        for zeit, text in zeitleiste(von, bis, name): print(f"{zeit} · {text}")
     elif a[0] == "wo":
         zeit = a[a.index("--zeit") + 1] if "--zeit" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit")
