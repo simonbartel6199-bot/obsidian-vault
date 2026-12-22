@@ -1,6 +1,6 @@
 {
  "saison": "2026/27",
- "bis": "2026-12-21T10:38",
+ "bis": "2026-12-21T22:20",
  "ligen": {
   "nfl": [
    {
@@ -11029,7 +11029,10 @@
     "tag": "Mo",
     "zeit": "19:30",
     "heim": "HV Lindwijk",
-    "gast": "Ravnsholm HK"
+    "gast": "Ravnsholm HK",
+    "x": 33,
+    "y": 21,
+    "note": ""
    },
    {
     "spieltag": 16,
@@ -17778,7 +17781,10 @@
     "tag": "Mo",
     "zeit": "19:30",
     "heim": "SG Altenhafen",
-    "gast": "US Saint-Aldric"
+    "gast": "US Saint-Aldric",
+    "x": 33,
+    "y": 26,
+    "note": ""
    },
    {
     "spieltag": 16,

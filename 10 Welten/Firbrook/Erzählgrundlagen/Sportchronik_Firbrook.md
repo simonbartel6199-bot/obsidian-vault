@@ -27,7 +27,7 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 # Saison 2026/27
 
-*Stand: alle Spiele bis Mo 21.12.2026, 10:38 Uhr.*
+*Stand: alle Spiele bis Mo 21.12.2026, 22:20 Uhr.*
 
 ---
 
@@ -423,7 +423,7 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 ## 3 · Handball · NHL, Frauen
 
-### Tabelle *(Stand Spieltag 14, Spieltag 15 noch nicht ganz gespielt)*
+### Tabelle *(Stand Spieltag 15)*
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
@@ -436,13 +436,13 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | 7 | Val d'Orsenne Handball | 15 | 7 | 2 | 6 | 426:443 | -17 | 16:14 |
 | 8 | TV Bergfeld 1885 | 15 | 7 | 1 | 7 | 422:408 | +14 | 15:15 |
 | 9 | Kilbrannan Handball Club | 15 | 7 | 0 | 8 | 426:411 | +15 | 14:16 |
-| 10 | Port Lismore Mariners | 15 | 7 | 0 | 8 | 433:447 | -14 | 14:16 |
-| 11 | HV Lindwijk | 14 | 6 | 0 | 8 | 381:395 | -14 | 12:16 |
+| 10 | HV Lindwijk | 15 | 7 | 0 | 8 | 414:416 | -2 | 14:16 |
+| 11 | Port Lismore Mariners | 15 | 7 | 0 | 8 | 433:447 | -14 | 14:16 |
 | 12 | US Saint-Aldric | 15 | 5 | 1 | 9 | 411:438 | -27 | 11:19 |
 | 13 | Tarnmouth Handball | 15 | 5 | 1 | 9 | 407:446 | -39 | 11:19 |
 | 14 | Glenrowan Wolves | 15 | 4 | 1 | 10 | 401:454 | -53 | 9:21 |
 | 15 | Stonehaven HC | 15 | 3 | 0 | 12 | 405:468 | -63 | 6:24 |
-| 16 | Ravnsholm HK | 14 | 1 | 1 | 12 | 355:431 | -76 | 3:25 |
+| 16 | Ravnsholm HK | 15 | 1 | 1 | 13 | 376:464 | -88 | 3:27 |
 
 ### Ergebnisse
 
@@ -567,6 +567,7 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | So 20.12.2026 | 15:00 | 15 | Kilbrannan Handball Club | US Saint-Aldric | 32:25 |
 | So 20.12.2026 | 15:00 | 15 | Tarnmouth Handball | Halbrook Harriers | 28:34 |
 | So 20.12.2026 | 17:00 | 15 | TV Bergfeld 1885 | IK Skarvik | 24:30 |
+| Mo 21.12.2026 | 19:30 | 15 | HV Lindwijk | Ravnsholm HK | 33:21 |
 
 ### Spielverläufe Firbrook HK
 
@@ -590,18 +591,18 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 
 ## 4 · Handball · NHL, Männer
 
-### Tabelle *(Stand Spieltag 14, Spieltag 15 noch nicht ganz gespielt)*
+### Tabelle *(Stand Spieltag 15)*
 
 | Platz | Verein | Sp. | S | U | N | Tore | Diff. | Punkte |
 |---|---|---|---|---|---|---|---|---|
 | 1 | HC Westerdiek | 15 | 14 | 0 | 1 | 475:398 | +77 | 28:2 |
 | 2 | HSG Hohenstein | 15 | 12 | 1 | 2 | 484:404 | +80 | 25:5 |
-| 3 | IK Skarvik | 15 | 10 | 3 | 2 | 451:392 | +59 | 23:7 |
-| 4 | TV Bergfeld 1885 | 15 | 11 | 0 | 4 | 450:415 | +35 | 22:8 |
-| 5 | SG Altenhafen | 14 | 10 | 1 | 3 | 430:356 | +74 | 21:7 |
+| 3 | SG Altenhafen | 15 | 11 | 1 | 3 | 463:382 | +81 | 23:7 |
+| 4 | IK Skarvik | 15 | 10 | 3 | 2 | 451:392 | +59 | 23:7 |
+| 5 | TV Bergfeld 1885 | 15 | 11 | 0 | 4 | 450:415 | +35 | 22:8 |
 | 6 | Glenrowan Wolves | 15 | 9 | 2 | 4 | 440:431 | +9 | 20:10 |
-| 7 | US Saint-Aldric | 14 | 7 | 1 | 6 | 401:409 | -8 | 15:13 |
-| 8 | Firbrook HK | 15 | 6 | 3 | 6 | 435:444 | -9 | 15:15 |
+| 7 | Firbrook HK | 15 | 6 | 3 | 6 | 435:444 | -9 | 15:15 |
+| 8 | US Saint-Aldric | 15 | 7 | 1 | 7 | 427:442 | -15 | 15:15 |
 | 9 | HV Lindwijk | 15 | 7 | 0 | 8 | 439:431 | +8 | 14:16 |
 | 10 | Halbrook Harriers | 15 | 5 | 2 | 8 | 448:442 | +6 | 12:18 |
 | 11 | Port Lismore Mariners | 15 | 4 | 0 | 11 | 397:435 | -38 | 8:22 |
@@ -734,6 +735,7 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 | So 20.12.2026 | 15:00 | 15 | Val d'Orsenne Handball | Ravnsholm HK | 24:35 |
 | So 20.12.2026 | 17:00 | 15 | Kilbrannan Handball Club | HC Westerdiek | 20:27 |
 | So 20.12.2026 | 17:00 | 15 | Tarnmouth Handball | TV Bergfeld 1885 | 22:32 |
+| Mo 21.12.2026 | 19:30 | 15 | SG Altenhafen | US Saint-Aldric | 33:26 |
 
 ### Spielverläufe Firbrook HK
 
