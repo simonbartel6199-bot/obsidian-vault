@@ -14,7 +14,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py wer "<Name>"             # alle Dinge, auf die ein Name passt (Mehrdeutigkeit sehen)
   python3 weltdb.py stand                    # Zahlen der Datenbank
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
-                                             # Adressen oder Ruhetagen (nur melden)
+                                             # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
 Im Code:  import weltdb; db = weltdb.verbindung()   # baut neu, wenn nötig
           weltdb.finde("Simon Bartel") -> [ID, ...]; weltdb.ding(ID) -> dict; weltdb.suche(...)
@@ -24,7 +24,8 @@ Tabellen
   alias(name, id)                          Namen, Kurznamen, Kennungen (ohne Groß/klein)
   eigenschaft(id, schluessel, wert)        Felder der Stichwortnotizen und Register
   beziehung(von, art, zu, quelle)          liegt_in, mitglied_von, wohnt_in_viertel, liegt_an, steht_auf, verbunden_mit,
-                                           fuehrt / arbeitet_bei (Person → Betrieb) …
+                                           fuehrt / arbeitet_bei (Person → Betrieb), elternteil_von, grosselternteil_von,
+                                           geschwister_von, ehe_mit, partner_von, verwandt_mit (Familie) …
   Arten u. a. betrieb (FB-BT, aus Viertel-, Orts- und Themenbänden) und verein (FB-V, Buch der kleinen Vereine)
   abschnitt(nr, band, anker, ebene, von, bis, text) + abschnitt_fts (Volltext)
   fundstelle(id, band, anker, zeile)       wo ein Ding in den Bänden genannt wird
@@ -223,6 +224,9 @@ def bauen(still=False):
 
     # Betriebe (Läden, Gasthäuser, Werkstätten …) aus den Viertel-, Orts- und Themenbänden, Vereine aus dem Buch der kleinen Vereine
     betriebe_lesen(ding, aliase, eig, bez, dinge, K)
+
+    # Familie: Verwandtschaft aus Übersichtstabellen, Zuordnungszeilen, Personeneinträgen und Vollprofilen
+    familie_lesen(aliase, bez, dinge)
 
     # Abschnitte und Volltext
     nr = 0; abschn = []
@@ -427,6 +431,115 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
             if pi: bez.append((pi, "mitglied_von", akt, band))
 
 
+VERWANDT = {"vater": "eltern", "mutter": "eltern", "sohn": "kind", "tochter": "kind", "großvater": "großeltern", "großmutter": "großeltern",
+            "enkel": "enkel", "enkelin": "enkel", "bruder": "geschwister", "schwester": "geschwister", "frau": "ehe", "mann": "ehe",
+            "ehefrau": "ehe", "ehemann": "ehe", "witwe": "ehe", "witwer": "ehe", "onkel": "verwandt", "tante": "verwandt",
+            "neffe": "verwandt", "nichte": "verwandt", "cousin": "verwandt", "cousine": "verwandt", "schwager": "verwandt",
+            "schwägerin": "verwandt", "schwiegertochter": "verwandt", "schwiegersohn": "verwandt", "schwiegervater": "verwandt",
+            "schwiegermutter": "verwandt", "partner": "partner", "partnerin": "partner", "lebensgefährte": "partner", "lebensgefährtin": "partner"}
+REL_RX = "|".join(sorted(VERWANDT, key=len, reverse=True))
+
+
+def familie_lesen(aliase, bez, dinge):
+    import unicodedata
+    falt = lambda x: unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+    personen = {}
+    for a_, i in aliase:
+        if i.startswith("FB-P") and " " in a_: personen.setdefault(a_, i)
+    pf = {falt(a_): i for a_, i in personen.items()}
+    vor = {}
+    for a_, i in personen.items(): vor.setdefault(a_.split()[0], set()).add(i)
+    nach_id = {}
+    for a_, i in personen.items(): nach_id.setdefault(i, a_)
+
+    def person(name, kontext=()):
+        n = re.sub(r"\*\*|\[\[|\]\]|\(\d+\)|, geb\..*$|^(Dr\.|Prof\.)\s+", "", name).split("|")[-1].strip(" .,;:").lower()
+        if not n: return None
+        if n in personen: return personen[n]
+        if falt(n) in pf: return pf[falt(n)]
+        w = n.split()
+        if len(w) == 1:
+            for nn in kontext:
+                if f"{w[0]} {nn}" in personen: return personen[f"{w[0]} {nn}"]
+            if len(vor.get(w[0], ())) == 1: return next(iter(vor[w[0]]))
+        return None
+
+    def nachname(i):
+        n = nach_id.get(i, ""); return n.split()[-1] if n else ""
+
+    def gruppe(text, kontext):
+        """„Simon und Esme Bartel“ → [IDs]; der letzte Nachname gilt für alle."""
+        teile = [t.strip() for t in re.split(r",| und | & ", text) if t.strip()]
+        nn = teile[-1].split()[-1].lower() if teile and len(teile[-1].split()) > 1 else None
+        out = []
+        for t in teile:
+            i = person(t, ([nn] if nn else []) + list(kontext))
+            if i: out.append(i)
+        return out
+
+    def merke(rel, a, b, quelle):
+        """a ist <rel> von b."""
+        if not a or not b or a == b: return
+        art = VERWANDT.get(rel.lower())
+        if art == "eltern": bez.append((a, "elternteil_von", b, quelle))
+        elif art == "kind": bez.append((b, "elternteil_von", a, quelle))
+        elif art == "großeltern": bez.append((a, "grosselternteil_von", b, quelle))
+        elif art == "enkel": bez.append((b, "grosselternteil_von", a, quelle))
+        elif art in ("geschwister", "ehe", "partner", "verwandt"):
+            k = {"geschwister": "geschwister_von", "ehe": "ehe_mit", "partner": "partner_von", "verwandt": "verwandt_mit"}[art]
+            bez.append((a, k, b, quelle)); bez.append((b, k, a, quelle))
+
+    zuordnung = re.compile(r"\b(" + REL_RX + r") (?:von|des|der) ((?:[A-ZÄÖÜ][\wäöüßéèçë'-]+)(?:(?:,| und) [A-ZÄÖÜ][\wäöüßéèçë'-]+)*(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)", re.I)
+    pron = re.compile(r"\b(?:sein|seine|seinem|seinen|seiner|ihr|ihre|ihrem|ihren|ihrer) (" + REL_RX + r") ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
+    ehe = re.compile(r"\bverheiratet mit ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
+    eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?(?:,[^*]*)?\*\*")
+    for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(datei)[:-3]
+        if band.startswith("Vorbild") or band in ("Geschichtsbuch",): continue
+        eigner = pf.get(falt(band[len("Vollprofil_"):].replace("_", " "))) if band.startswith("Vollprofil_") else None
+        kopf_person = None; tab_kopf = None
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^(#{2,3})\s+(.+?)\s*$", z)
+            if h:
+                if len(h[1]) == 2: kopf_person = person(h[2])
+                tab_kopf = None; continue
+            q = f"{band}"
+            if z.startswith("|"):
+                c = _zellen(z)
+                if tab_kopf is None: tab_kopf = [x.lower() for x in c]; continue
+                if set(z.replace("|", "").strip()) <= set("-: "): continue
+                if c and c[0].strip() == "**Zuordnung**" and kopf_person and len(c) > 1:
+                    for m in zuordnung.finditer(c[1]):
+                        for b_ in gruppe(m[2], [nachname(kopf_person)]): merke(m[1], kopf_person, b_, q)
+                    continue
+                if tab_kopf and tab_kopf[0].startswith("person") and len(c) >= 3:
+                    a_ = person(c[0])
+                    if not a_: continue
+                    for k, w in zip(tab_kopf[1:], c[1:]):
+                        if "zuordnung" in k:
+                            for m in zuordnung.finditer(w):
+                                for b_ in gruppe(m[2], [nachname(a_)]): merke(m[1], a_, b_, q)
+                        elif "verhältnis" in k and eigner:
+                            m = re.match(r"\s*(" + REL_RX + r")\b", w, re.I)
+                            if m: merke(m[1], a_, eigner, q)
+                continue
+            tab_kopf = None
+            # „**Großvater: Peadar MacPherson (86).**“ im Vollprofil
+            m = re.match(r"^\s*[-]?\s*\*\*(" + REL_RX + r"): ([^*(]+?)(?: \(\d+\))?\.?\*\*", z, re.I)
+            if m and eigner:
+                merke(m[1], person(m[2], [nachname(eigner)]), eigner, q); continue
+            e = eintrag.match(z)
+            wer = person(e[1]) if e else None
+            if not wer: continue
+            rest = z[e.end():]
+            for m in zuordnung.finditer(rest):
+                for b_ in gruppe(m[2], [nachname(wer)]): merke(m[1], wer, b_, q)
+            for m in pron.finditer(rest):
+                merke(m[1], person(m[2], [nachname(wer)]), wer, q)
+            for m in ehe.finditer(rest):
+                merke("ehemann", wer, person(m[1], [nachname(wer)]), q)
+
+
 def _veraltet():
     if not os.path.exists(DB): return True
     t = os.path.getmtime(DB)
@@ -603,6 +716,33 @@ def pruefen():
     for i, n, w in db.execute("""select p.id, p.name, group_concat(distinct d.name) from beziehung b join ding p on p.id=b.von join ding d on d.id=b.zu
                                  where b.art='fuehrt' and d.art='betrieb' group by p.id having count(distinct b.zu) > 1"""):
         out.append(f"Person führt mehrere Betriebe (gewollt?): {n} ({i}): {w}")
+    # 7 Familie: Altersabstand, Widersprüche zwischen Bänden, mehr als zwei Eltern
+    gj = {}
+    for i, k_, w in db.execute("select id, schluessel, wert from eigenschaft where schluessel in ('geburtsjahr','alter') and id like 'FB-P%'"):
+        if str(w).isdigit():
+            if k_ == "geburtsjahr": gj[i] = int(w)
+            else: gj.setdefault(i, 2026 - int(w))
+    nm = lambda j: db.execute("select name from ding where id=?", (j,)).fetchone()[0]
+    rel = {}
+    for v, art, z, q in db.execute("select von, art, zu, group_concat(distinct quelle) from beziehung where art in ('elternteil_von','grosselternteil_von','geschwister_von','ehe_mit') group by von, art, zu"):
+        rel.setdefault(frozenset((v, z)), set()).add((art, v, z, q))
+        if v in gj and z in gj:
+            d = gj[z] - gj[v]
+            if art == "elternteil_von" and not 14 <= d <= 60:
+                out.append(f"Altersabstand Eltern–Kind: {nm(v)} ({gj[v]}) und {nm(z)} ({gj[z]}): {d} Jahre ({q})")
+            if art == "grosselternteil_von" and d < 30:
+                out.append(f"Altersabstand Großeltern–Enkel: {nm(v)} ({gj[v]}) und {nm(z)} ({gj[z]}): {d} Jahre ({q})")
+    for paar, r in rel.items():
+        arten = {(a_, v) for a_, v, z, q in r}
+        nur = {a_ for a_, v in arten}
+        widerspruch = len(nur - {"ehe_mit"}) > 1 or ("ehe_mit" in nur and len(nur) > 1) or \
+            any(a_ == "elternteil_von" for a_, v in arten) and len({v for a_, v in arten if a_ == "elternteil_von"}) > 1
+        if widerspruch:
+            a_, b_ = sorted(paar)
+            out.append(f"Verwandtschaft widersprüchlich: {nm(a_)} / {nm(b_)}: " + " · ".join(sorted(f"{nm(v)} {a2.replace('_von','').replace('_mit','')} ({q})" for a2, v, z, q in r)))
+    for z, n, ps in db.execute("""select b.zu, d.name, group_concat(distinct p.name) from beziehung b join ding d on d.id=b.zu join ding p on p.id=b.von
+                                  where b.art='elternteil_von' group by b.zu having count(distinct b.von) > 2"""):
+        out.append(f"Mehr als zwei Eltern: {n} ({z}): {ps}")
     for (i, einheit), w in sorted(werte.items()):
         if len(w) > 1:
             # derselbe Band, jeder Wert in einem anderen Abschnitt: verschiedene Bezugsgrößen (z. B. ohne und mit SEG), kein Widerspruch
