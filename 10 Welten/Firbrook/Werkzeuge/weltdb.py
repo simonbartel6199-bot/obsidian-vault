@@ -16,6 +16,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py geschichte ["<Name>"] [--bis "JJJJ-MM-TT HH:MM"] [--seit …]   # Chronik und Nachrichten nach Zeit, je Person
   python3 weltdb.py wo "<Name>" [--zeit "JJJJ-MM-TT HH:MM"]                      # was zuletzt mit der Person erzählt ist, mit Ort
   python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
+  python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
                                              # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
 
@@ -132,6 +133,7 @@ def bauen(still=False):
     create table spitzname(person text, name text, von text, nicht text, quelle text);
     create table gag(titel text, gruppe text, beteiligte text, text text, quelle text);
     create table lage(id text, x real, y real, quelle text);
+    create table termin_tag(id text, datum text, uhrzeit text, ort text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -413,6 +415,8 @@ def bauen(still=False):
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
             bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
+    # Termine als Daten (1. September 2026 bis 31. Dezember 2027), zwischengespeichert, solange die Kalender gleich bleiben
+    c.executemany("insert into termin_tag values (?,?,?,?)", termin_tage(K))
     # Lage auf dem Stadtplan (1 Einheit = 1 m, Nullpunkt oben links, Norden oben); nach den Adressen
     c.executemany("insert into lage values (?,?,?,?)", karte_lesen(aliase, dinge))
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
@@ -830,6 +834,50 @@ def kleider_lesen(ding, aliase, eig, bez, dinge, K):
             eig.extend(((i, "nummer", nr), (i, "kategorie", kat), (i, "beschreibung", besch[:400]), (i, "quelle", band)))
             if not re.search(r"(?i)accessoire|schmuck|tasche", kat): eig.append((i, "waerme_geschaetzt", w))
             bez.append((p, "besitzt", i, band))
+
+
+TT_CACHE = os.path.join(HIER, "termin_tage.json")
+TT_VON, TT_BIS = dt.date(2026, 9, 1), dt.date(2027, 12, 31)
+
+
+def termin_tage(K):
+    kal = [os.path.join(ERZ, "Terminkalender.md"), os.path.join(ERZ, "Persoenliche_Terminkalender.md"), os.path.join(ERZ, "Projektblatt_Storytelling_Firbrook.md")]
+    stand = max(os.path.getmtime(x) for x in kal if os.path.exists(x))
+    if os.path.exists(TT_CACHE):
+        try:
+            c = json.load(open(TT_CACHE, encoding="utf-8"))
+            if c.get("stand") == stand: return [tuple(x) for x in c["zeilen"]]
+        except Exception:
+            pass
+    sys.path.insert(0, HIER); import termine
+    regeln = []
+    for datei in ("Terminkalender.md", "Persoenliche_Terminkalender.md"):
+        for abschnitt, regel, was, rest in termine.lesen(datei):
+            i = K.hole("FB-T", f"{datei}|{abschnitt}|{was[:80]}")
+            ort = rest.split("·")[1].strip() if rest.count("·") >= 1 else ""
+            beginn = r"\b(\d{1,2})(?::(\d\d))?(?=(?:\s*(?:bis|–|-)\s*(?:gegen\s*)?\d{1,2}(?::\d\d)?)?\s*Uhr)"
+            m = re.search(beginn, regel) or re.search(r"\b(?:ab|um|von)\s+" + beginn[2:], was) or re.search(beginn, was)
+            regeln.append((i, regel, f"{int(m[1])}:{m[2] or '00'}" if m else "", ort))
+    zeilen = []; d = TT_VON
+    while d <= TT_BIS:
+        for i, regel, uhr, ort in regeln:
+            try:
+                if termine.passt(regel, d): zeilen.append((i, d.isoformat(), uhr, ort))
+            except Exception:
+                pass
+        d += dt.timedelta(days=1)
+    json.dump({"stand": stand, "zeilen": zeilen}, open(TT_CACHE, "w", encoding="utf-8"))
+    return zeilen
+
+
+def termine_am(datum, ort=None, ab=None):
+    """Termine an einem Tag (JJJJ-MM-TT), optional an einem Ort (Teilwort) und ab einer Uhrzeit: [(uhrzeit, name, ort, id)]."""
+    db = verbindung(); out = []
+    for i, uhr, o, name in db.execute("select t.id, t.uhrzeit, t.ort, d.name from termin_tag t join ding d on d.id=t.id where t.datum=?", (datum,)):
+        if ort and ort.lower() not in (o or "").lower() and ort.lower() not in name.lower(): continue
+        if ab and uhr and tuple(map(int, uhr.split(":"))) < tuple(map(int, ab.split(":"))): continue
+        out.append((uhr, name, o, i))
+    return sorted(out, key=lambda x: (tuple(map(int, x[0].split(":"))) if x[0] else (99, 0), x[1]))
 
 
 KARTE = os.path.join(WELT, "Plaene", "Stadtplan.svg")
@@ -1265,6 +1313,10 @@ if __name__ == "__main__":
         e = entfernung(teile[0], teile[1]) if len(teile) == 2 else None
         if not e: print("keine Lage auf dem Stadtplan")
         else: print(f"Luftlinie {e[0]} m nach {e[1]}; zu Fuß rund {round(e[0] * 1.3 / 80)} min, mit dem Auto rund {max(1, round(e[0] * 1.4 / 500))} min (Richtwerte)")
+    elif a[0] == "termine":
+        ort = a[a.index("--ort") + 1] if "--ort" in a else None
+        ab = a[a.index("--ab") + 1] if "--ab" in a else None
+        for uhr, name, o, i in termine_am(a[1], ort, ab): print(f"{uhr or '—':>5} · {name[:110]}" + (f" · {o}" if o else ""))
     elif a[0] == "wo":
         zeit = a[a.index("--zeit") + 1] if "--zeit" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit")
