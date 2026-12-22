@@ -603,6 +603,18 @@ def geburtstage_teil(figs, t):
         return []
 
 
+def tiere_teil(figs, ort):
+    """Tiere der Anwesenden und des Orts (Bände, `weltdb.tiere`)."""
+    try:
+        import weltdb
+        ids = {f["id"] for f in figs if f.get("id", "?") != "?"} | {i for _, i in weltdb.im_text(ort, ("bauwerk", "hof", "betrieb", "platz"))}
+        db = weltdb.verbindung()
+        nm = lambda x: (db.execute("select name from ding where id=?", (x,)).fetchone() or [x])[0]
+        return [f"- {t[0]}: {t[1][:60]} · {t[2][:80]} · bei {nm(t[3])} ({t[4]})" for t in weltdb.tiere() if t[3] in ids]
+    except Exception:
+        return []
+
+
 def glocken_teil(t):
     """Was die Kathedrale eine halbe Stunde um die Szene läutet (Läuteordnung, `weltdb.gelaeut`)."""
     try:
@@ -778,6 +790,7 @@ def paket(zeit, ort, figuren):
              *(["## Preise am Ort (Bände)", *preise_teil(ort), ""] if preise_teil(ort) else []),
              *(["## Glocken der Kathedrale (± 30 Minuten)", *glocken_teil(t), ""] if glocken_teil(t) else []),
              *(["## Geburtstage in den nächsten 14 Tagen", *geburtstage_teil(figs, t), ""] if geburtstage_teil(figs, t) else []),
+             *(["## Tiere der Anwesenden und am Ort", *tiere_teil(figs, ort), ""] if tiere_teil(figs, ort) else []),
              "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 

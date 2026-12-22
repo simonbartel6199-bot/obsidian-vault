@@ -1981,6 +1981,41 @@ def kennen(a, b):
     return None
 
 
+TIERART = r"(?:Wallach|Stute|Hengst|Fohlen|Pony|Pferd|Kaltblüter|Esel|Hund|Hündin|Rüde|Welpe|Kater|Katze|Ziege|Kuh|Ochse|Schaf|Hahn|Henne|Kaninchen)"
+_TIERE = None
+
+
+def tiere():
+    """Tiere mit Namen aus den Bänden: [(name, art, beschreibung, halter_id, band)]. Quellen: Zeilen „| Hund | Siberian Husky,
+    Hündin, **Bran** | Aussehen |“ in Vollprofilen (Halter: die Figur des Profils) und Fließtext „Hündin Molly“, „der Wallach
+    **Bran**“, „Pferd namens Kevin“, „Malamute-Hündin Nuka“ (Halter: die Person des Eintrags oder das Haus des Bauwerksbuchs)."""
+    global _TIERE
+    if _TIERE is not None: return _TIERE
+    _TIERE = []
+    for f in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(f)[:-3]
+        profil = finde(band[len("Vollprofil_"):].replace("_", " ")) if band.startswith("Vollprofil_") else []
+        haus = finde(band[len("Bauwerksbuch_"):].replace("_", " "))[:1] if band.startswith("Bauwerksbuch_") else []
+        if band.startswith("Hausbuch_"): continue   # Hausbücher nennen die Tiere der Bewohner nur
+        for z in _lies(f).split("\n"):
+            c = [x.strip() for x in z.strip().strip("|").split("|")] if z.startswith("|") else []
+            if c and len(c) >= 3 and re.fullmatch(TIERART, c[0]) and profil:
+                n = re.search(r"\*\*([^*]+)\*\*|„([^“]+)“", c[1])
+                if n: _TIERE.append(((n[1] or n[2]).strip(), c[0] + ", " + re.sub(r"\*\*|„|“", "", c[1]), c[2] if len(c) > 2 else "", profil[0], band)); continue
+            wer = re.match(r"^\*\*([^*(]+?)\s*\(\d+\)", z) or (re.match(r"^\|\s*\*\*([^*]+)\*\*\s*\|", z) if c else None)
+            halter = ([i for i in finde(wer[1].strip()) if i.startswith("FB-P")][:1] if wer else []) or haus or profil
+            for m in re.finditer(r"(?:[\w-]*-)?" + TIERART + r"\s+(?:namens\s+)?(?:\*\*|„)?([A-ZÄÖÜ][a-zäöüß]{1,})(?:\*\*|“)?", z):
+                if m[1] in ("Der", "Die", "Das", "Mit", "Und", "Im", "Am", "Aus") or not halter: continue
+                art = re.search(TIERART, m[0])[0]
+                _TIERE.append((m[1], (m[0].split()[0] if "-" in m[0].split()[0] else art), z[max(0, m.start() - 60):m.end() + 80].strip(), halter[0], band))
+    seen = set(); out = []
+    for t_ in _TIERE:
+        k = (t_[0], t_[3])
+        if k not in seen: seen.add(k); out.append(t_)
+    _TIERE = out
+    return _TIERE
+
+
 _VG = None
 
 

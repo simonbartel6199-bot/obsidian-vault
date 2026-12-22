@@ -1034,6 +1034,52 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+TIERFAMILIE = {"Hund": "Hund", "Hündin": "Hund", "Rüde": "Hund", "Welpe": "Hund", "Husky": "Hund", "Malamute": "Hund",
+               "Wallach": "Pferd", "Stute": "Pferd", "Hengst": "Pferd", "Pferd": "Pferd", "Pony": "Pferd", "Fohlen": "Pferd", "Kaltblüter": "Pferd",
+               "Kater": "Katze", "Katze": "Katze", "Esel": "Esel", "Kuh": "Rind", "Ochse": "Rind", "Ziege": "Ziege", "Schaf": "Schaf"}
+WEIBLICH = {"Hündin", "Stute", "Katze", "Kuh", "Ziege", "Henne"}
+MAENNLICH = {"Rüde", "Wallach", "Hengst", "Kater", "Ochse", "Hahn"}
+FELL = re.compile(r"\b(?:schwarz|weiß|grau|braun|rot|rötlich|golden|blond|beige|gescheckt|gefleckt|getigert|cremefarben|silbern)\w*")
+
+
+def tiere(zeilen):
+    """Tiere mit Namen (Bände, `weltdb.tiere`): Art oder Geschlecht im Text passt zu keinem Tier dieses Namens; Fellfarbe nicht in
+    der Beschreibung; „Tristans Hund Bran“, obwohl Tristans Hund anders heißt."""
+    try:
+        import weltdb
+        alle = weltdb.tiere()
+    except Exception:
+        return []
+    if not alle: return []
+    namen = {t[0] for t in alle}
+    rx_art = re.compile(r"\b(" + "|".join(TIERFAMILIE) + r")\b")
+    fam = lambda s: next((TIERFAMILIE[w] for w in TIERFAMILIE if w in s), None)
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(z):
+            for n in namen:
+                if not re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", s): continue
+                kand = [t for t in alle if t[0] == n]
+                a = rx_art.search(s)
+                if a and not any(fam(t[1]) == TIERFAMILIE[a[1]] for t in kand) and re.search(re.escape(a[1]) + r"\W{0,3}(?:\*\*|„)?" + re.escape(n) + r"|" + re.escape(n) + r"\W{0,6}(?:\w+\s+){0,2}" + re.escape(a[1]), s):
+                    out.append((i, f"Tier: {n} ist im Text {a[1]}, laut Bänden " + " oder ".join(f"{t[1][:40]} ({t[4]})" for t in kand)))
+                if a and not any(fam(t[1]) != TIERFAMILIE[a[1]] for t in kand) and (a[1] in WEIBLICH and all(any(m in t[1] for m in MAENNLICH) for t in kand) or a[1] in MAENNLICH and all(any(w in t[1] for w in WEIBLICH) for t in kand)):
+                    out.append((i, f"Tier: {n} ist im Text {a[1]}, laut Bänden {kand[0][1][:40]}"))
+                fm = FELL.findall(s)
+                beschr = " ".join(t[2] + " " + t[1] for t in kand).lower()
+                if fm and FELL.search(beschr) and not any(f[:4].lower() in beschr for f in fm) and re.search(re.escape(n) + r"[^.]{0,40}(?:Fell|Schnauze|Ohren)|(?:Fell|Schnauze)[^.]{0,40}" + re.escape(n), s):
+                    out.append((i, f"Tier: Fell von {n} im Text {', '.join(fm)}, laut Bänden „{kand[0][2][:60]}“"))
+            for m in re.finditer(r"\b([A-ZÄÖÜ][\wäöüéèëç]+)s\s+(" + "|".join(TIERFAMILIE) + r")(?:\s+(?:\*\*|„)?([A-ZÄÖÜ][a-zäöüß]+))?", s):
+                pid = next((x for nn in weltdb.SIEBEN if nn.split()[0] == m[1] for x in weltdb.finde(nn)), None)
+                if not pid: continue
+                eigene = [t for t in alle if t[3] == pid and fam(t[1]) == TIERFAMILIE[m[2]]]
+                if m[3] and eigene and m[3] not in {t[0] for t in eigene}:
+                    out.append((i, f"Tier: {m[1]}s {m[2]} heißt laut Bänden {', '.join(t[0] for t in eigene)}, im Text {m[3]}"))
+                if not eigene and m[3] is None and not any(t[3] == pid for t in alle):
+                    out.append((i, f"Tier: {m[1]}s {m[2]} – {m[1]} hat laut Bänden kein Tier"))
+    return out
+
+
 LANGE_BEKANNT = re.compile(r"\b(?:kennt|kennen|kannte)\b[^.]{0,40}\b(?:seit Jahren|seit Ewigkeiten|seit der Schul\w*|seit Kindertagen|"
                            r"seit der Kindheit|ewig|schon immer|von früher)\b|\b(?:alte[rn]? Freund\w*|Jugendfreund\w*|Schulfreund\w*)\b")
 VORSTELLUNG = re.compile(r"„[^“]*\b(?:Ich bin (?:die |der )?[A-ZÄÖÜ]\w+|Ich heiße|Freut mich|Angenehm|Sehr erfreut)\b[^“]*“|\bstellt sich\b[^.]*\bvor\b")
@@ -1316,7 +1362,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen) + tiere(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
