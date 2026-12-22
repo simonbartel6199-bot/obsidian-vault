@@ -1965,6 +1965,22 @@ def alter_am(pid, tag):
     return {tag.year - int(j) - 1, tag.year - int(j)} if str(j).isdigit() else set()
 
 
+def kennen(a, b):
+    """Kennen sich zwei Personen laut Datenbank? → Grund (Netz, Familie, gemeinsame Organisation oder Arbeit) oder None."""
+    db = verbindung()
+    r = db.execute("select grund from verbindung where (von=? and zu=?) or (von=? and zu=?)", (a, b, b, a)).fetchone()
+    if r: return f"Netz: {r[0][:60]}"
+    r = db.execute("""select art from beziehung where ((von=? and zu=?) or (von=? and zu=?)) and art in
+                      ('elternteil_von','grosselternteil_von','geschwister_von','ehe_mit','partner_von','verwandt_mit')""", (a, b, b, a)).fetchone()
+    if r: return f"Familie ({r[0]})"
+    for art in ("mitglied_von", "arbeitet_bei", "fuehrt", "spielt_fuer"):
+        r = db.execute(f"""select d.name from beziehung x join beziehung y on x.zu=y.zu join ding d on d.id=x.zu
+                           where x.von=? and y.von=? and x.art in ('mitglied_von','arbeitet_bei','fuehrt','spielt_fuer')
+                           and y.art in ('mitglied_von','arbeitet_bei','fuehrt','spielt_fuer')""", (a, b)).fetchone()
+        if r: return f"gemeinsam: {r[0][:50]}"
+    return None
+
+
 _VG = None
 
 

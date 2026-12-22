@@ -1034,6 +1034,39 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+LANGE_BEKANNT = re.compile(r"\b(?:kennt|kennen|kannte)\b[^.]{0,40}\b(?:seit Jahren|seit Ewigkeiten|seit der Schul\w*|seit Kindertagen|"
+                           r"seit der Kindheit|ewig|schon immer|von früher)\b|\b(?:alte[rn]? Freund\w*|Jugendfreund\w*|Schulfreund\w*)\b")
+VORSTELLUNG = re.compile(r"„[^“]*\b(?:Ich bin (?:die |der )?[A-ZÄÖÜ]\w+|Ich heiße|Freut mich|Angenehm|Sehr erfreut)\b[^“]*“|\bstellt sich\b[^.]*\bvor\b")
+
+
+def bekannt(zeilen):
+    """Wer kennt wen: „kennt sie seit Jahren“, „alte Freundin“ zwischen zwei Personen, die laut Netz, Familie oder gemeinsamer
+    Organisation nichts verbindet; eine Vorstellung („Ich bin …“, „stellt sich vor“) zwischen Personen, die sich laut Datenbank
+    kennen."""
+    try:
+        import weltdb
+    except Exception:
+        return []
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(z):
+            lb, vs = LANGE_BEKANNT.search(s), VORSTELLUNG.search(s)
+            if not (lb or vs): continue
+            pers = []
+            for name, pid in weltdb.im_text(s, ["person"]):
+                if pid not in pers: pers.append(pid)
+            for n_ in re.findall(r"\b[A-ZÄÖÜ][\wäöüéèëç'-]+", s):   # Vornamen der Besetzung
+                pid = next((p_ for n, p_ in BESETZUNG.items() if n.split()[0] == n_), None) if isinstance(BESETZUNG, dict) else None
+                if pid and pid not in pers: pers.append(pid)
+            if len(pers) < 2: continue
+            a, b = pers[0], pers[1]
+            k = weltdb.kennen(a, b)
+            nm = lambda x: (weltdb.verbindung().execute("select name from ding where id=?", (x,)).fetchone() or [x])[0]
+            if lb and not k: out.append((i, f"Bekannt: „{lb[0]}“ zwischen {nm(a)} und {nm(b)}, ohne Verbindung in Netz, Verwandtschaft und Organisationen"))
+            if vs and k: out.append((i, f"Bekannt: Vorstellung zwischen {nm(a)} und {nm(b)}, die sich laut Datenbank kennen ({k})"))
+    return out
+
+
 GLOCKE = re.compile(r"(?i)glocke|geläut|glockenspiel|\bläuten|\bläutet|nikolausruf|angelus")
 SCHLAEGE = {"eins": 1, "ein": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7, "acht": 8, "neun": 9, "zehn": 10,
             "elf": 11, "zwölf": 12}
@@ -1283,7 +1316,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag) + bekannt(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
