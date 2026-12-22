@@ -10,7 +10,7 @@
 
 **Neue Geschichte, neue Chronik.** Jede Geschichte bekommt ihre eigene Chronik. Beginnt eine neue Geschichte, wird nachgefragt, was mit der Chronik der vorigen geschieht: Sie wird archiviert, oder sie läuft weiter, wenn beide Geschichten parallel laufen.
 
-**Eine Chronik wird nie umgeschrieben.** Was sich später anders darstellt, bekommt einen neuen Eintrag mit neuem Datum. Aufbau streng nach Datum, neueste Einträge zuletzt.
+**Fehler werden berichtigt, Entwicklungen nachgetragen.** Ein Eintrag, der dem erzählten Text oder dem Kanon widerspricht, wird an seiner Stelle berichtigt. Was sich in der Geschichte später anders darstellt, bekommt einen neuen Eintrag mit neuem Datum. Aufbau streng nach Datum, neueste Einträge zuletzt.
 
 **Stränge.** Die Spalte Strang nennt die Figur, deren Strang die Szene erzählt. Die Zeilen stehen nach Uhrzeit, damit man sieht, wo Stränge zusammenlaufen. Im Kapitel erzählt jeder Strang ein Stück am Stück; springt die Uhrzeit zwischen zwei Strängen zurück, ist das gewollt.
 

@@ -248,6 +248,7 @@
 - **Eine Zeile je Wissensstück.** „Wer beteiligt war“ nennt nur, wer es danach weiß; wer nur anwesend war, steht dort nicht. Was nicht alle im Strang erfahren, bekommt eine eigene Zeile.
 - Am Tagesende der Rückblick als Kapitelende (11).
 - Mitgeschrieben im Ordner Erzählgrundlagen: [[Chronik_Firbrook|Chronik]], [[Einsatzchronik_Firbrook|Einsatzchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]], [[Sportchronik_Firbrook|Sportchronik]].
+- Fehler in Chronik und Kapitelnotizen werden im Vault berichtigt; im Erzähl-Chat Geschriebenes bleibt. Vor dem Weiterschreiben gilt der Stand im Vault, nicht der Verlauf im Chat.
 
 ### Nachrichtenprotokoll
 

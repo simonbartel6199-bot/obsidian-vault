@@ -159,8 +159,10 @@ Nachrichtenprotokoll:
 
 **Eingetragen wird nur, was im Text steht.** Keine erfundene Zwischenkommunikation.
 
-**Eine Chronik wird nie umgeschrieben.** Was später anders erscheint, bekommt einen neuen
-Eintrag mit neuem Datum.
+**Fehler werden berichtigt, Entwicklungen nachgetragen.** Ein Eintrag, der dem erzählten
+Text oder dem Kanon widerspricht, wird an seiner Stelle berichtigt. Was sich in der
+Geschichte später anders darstellt, bekommt einen neuen Eintrag mit neuem Datum. Im
+Story-Chat bereits Geschriebenes wird nicht geändert.
 
 **Chroniken entstehen im Story-Chat** und werden dort fortgeschrieben.
 
