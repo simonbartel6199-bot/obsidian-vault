@@ -24,7 +24,7 @@ besetzung:
   - FB-P-01540 Justine Charbonneau
   - FB-P-01541 Didier Charbonneau
   - FB-P-00207 Alison MacPherson
-  - FB-P-00929 Valérie Côté
+  - FB-P-00354 Dr. Valérie Côté
   - FB-P-00777 Pilar Ortega
   - FB-P-00232 Aoife Murphy
   - FB-P-00248 Bao Tran
@@ -40,6 +40,12 @@ besetzung:
   - FB-P-01553 Peadar MacPherson
   - FB-P-01560 Catalina Madden
   - FB-P-01561 Josephine Laurent
+  - FB-P-00577 Kayleigh O'Brien
+  - FB-P-00876 Svea Johansson-Berg
+  - FB-P-00875 Svea Dahl
+  - FB-P-00683 Mathis Barbier
+  - FB-P-00830 Sandrine Collet
+  - FB-P-01566 Rania LeBlanc
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
