@@ -1513,6 +1513,7 @@ def ausnahmen_lesen(aliase, dinge):
     namen = sorted({a_ for a_, i in aliase if len(a_) >= 5 and dinge.get(i, (0, ""))[1] not in ("termin", "geschehen", "nachricht", "einsatz", "zeitleiste", "kleidung", "raum")
                     and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a_)}, key=len, reverse=True)
     abschnitt = ""; nr = 0
+    pers_w = {w for a_, i in aliase if i.startswith("FB-P") for w in a_.split() if len(w) >= 3}
     for z in t.split("\n"):
         m = re.match(r"^## (.+)$", z)
         if m: abschnitt = m[1].strip(); continue
@@ -1529,8 +1530,8 @@ def ausnahmen_lesen(aliase, dinge):
             a_[x.lower()] = "code"   # ST-07, 1/44-1, #66, WEC, HLF, 9X8
         for x in re.findall(r"[„*]([^“*]{3,40})[“*]", c_[0]):
             if len(x.strip()) >= 4: a_.setdefault(x.strip(" .").lower(), "wort")
-        for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]{5,}", el):
-            if w not in AU_STOPP: a_.setdefault(w.lower(), "wort")
+        for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]{5,}", el):   # Vor- und Nachnamen von Personen zählen als Name, nicht als Stichwort
+            if w not in AU_STOPP: a_.setdefault(w.lower(), "name" if w.lower() in pers_w else "wort")
         kp, st_ = re.findall(r"Kapitel (\d+)", c_[1]), re.findall(r"Strang (\d+)", c_[1])   # Ausnahmen in Geschichten
         for k_ in kp:
             if st_:   # Kapitel und Strang zusammen: deckt nur diesen Strang
@@ -1930,6 +1931,38 @@ def gelaeut(zeit, fenster=30):
                 t = dt.datetime.combine(d, dt.time(int(u.split(":")[0]), int(u.split(":")[1]))) - dt.timedelta(minutes=15)
                 out.append((t, f"Messglocken, 15 Minuten vor „{n[:40]}“"))
     return sorted((t, w) for t, w in out if von <= t <= bis)
+
+
+_GEB = None
+_MONATE = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "dezember"]
+
+
+def geburtstage():
+    """Geburtsdaten aus den Bänden („geboren 16. August 1978“ im Abschnitt einer Person): {person: date}."""
+    global _GEB
+    if _GEB is not None: return _GEB
+    _GEB = {}
+    for f in sorted(glob.glob(os.path.join(B, "*.md"))):
+        wer = None
+        for z in _lies(f).split("\n"):
+            h = re.match(r"^##\s+(.+?)\s*$", z)   # Abschnitt einer Person; Unterabschnitte (### I · Steckbrief) gehören dazu
+            if h:
+                ids = [i for i in finde(re.sub(r"\s*\(.*\)$", "", h[1]).strip()) if i.startswith("FB-P")]
+                wer = ids[0] if len(ids) == 1 else None
+                continue
+            m = re.search(r"geboren (?:am )?(\d{1,2})\. (" + "|".join(_MONATE) + r") (\d{4})", z, re.I)
+            if m and wer and wer not in _GEB:
+                _GEB[wer] = dt.date(int(m[3]), _MONATE.index(m[2].lower()) + 1, int(m[1]))
+    return _GEB
+
+
+def alter_am(pid, tag):
+    """Alter am Tag: genau aus dem Geburtsdatum, sonst aus dem Geburtsjahr zwei mögliche Werte. → set."""
+    if isinstance(tag, dt.datetime): tag = tag.date()
+    g = geburtstage().get(pid)
+    if g: return {tag.year - g.year - ((tag.month, tag.day) < (g.month, g.day))}
+    j = (verbindung().execute("select wert from eigenschaft where id=? and schluessel='geburtsjahr'", (pid,)).fetchone() or [""])[0]
+    return {tag.year - int(j) - 1, tag.year - int(j)} if str(j).isdigit() else set()
 
 
 _VG = None

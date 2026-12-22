@@ -581,6 +581,28 @@ def oeffnung_teil(t, ort):
         return [f"*(Öffnungszeiten nicht gelesen: {e})*"]
 
 
+def geburtstage_teil(figs, t):
+    """Geburtstage der Anwesenden und ihrer Familie und Freunde laut Netz in den nächsten 14 Tagen (Geburtsdaten der Bände)."""
+    try:
+        import weltdb
+        db = weltdb.verbindung(); geb = weltdb.geburtstage()
+        ids = {f["id"] for f in figs if f.get("id", "?") != "?"}
+        ids |= {v for i in list(ids) for (v,) in db.execute("select von from beziehung where zu=? and art in ('elternteil_von','grosselternteil_von')", (i,))}
+        ids |= {z for i in list(ids) for (z,) in db.execute("select zu from beziehung where von=? and art in ('verbunden_mit','verwandt_mit','elternteil_von','geschwister_von','partner_von','ehe_mit','grosselternteil_von')", (i,))}
+        out = []
+        for i in ids:
+            g = geb.get(i)
+            if not g: continue
+            n = dt.date(t.year, g.month, g.day)
+            if n < t.date(): n = dt.date(t.year + 1, g.month, g.day)
+            if (n - t.date()).days <= 14:
+                name = (db.execute("select name from ding where id=?", (i,)).fetchone() or [i])[0]
+                out.append(f"- {n:%d.%m.} {name} wird {n.year - g.year}" + (" (heute)" if n == t.date() else ""))
+        return sorted(out)
+    except Exception:
+        return []
+
+
 def glocken_teil(t):
     """Was die Kathedrale eine halbe Stunde um die Szene läutet (Läuteordnung, `weltdb.gelaeut`)."""
     try:
@@ -755,6 +777,7 @@ def paket(zeit, ort, figuren):
              *(["## Wehr (Einsatzchronik)", *wehr_teil(t, ort), ""] if wehr_teil(t, ort) else []),
              *(["## Preise am Ort (Bände)", *preise_teil(ort), ""] if preise_teil(ort) else []),
              *(["## Glocken der Kathedrale (± 30 Minuten)", *glocken_teil(t), ""] if glocken_teil(t) else []),
+             *(["## Geburtstage in den nächsten 14 Tagen", *geburtstage_teil(figs, t), ""] if geburtstage_teil(figs, t) else []),
              "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 

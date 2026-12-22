@@ -243,6 +243,9 @@ def vergleiche(satz, kanon, ix, personen_im_satz=()):
     return list(dict.fromkeys(out))
 
 
+ZEIT_DES_STRANGS = [None]
+
+
 def alter_pruefen(satz):
     out = []
     if not re.search(r"\(\d{1,2}\)|\b\d{1,2} Jahre alt|\b(ist|wird) (" + "|".join(sorted(ZAHL, key=len, reverse=True)) + r")\b", satz): return out
@@ -251,6 +254,8 @@ def alter_pruefen(satz):
         db = weltdb.verbindung()
         for name, i in weltdb.im_text(satz, ["person"]):
             a = [int(v) for (v,) in db.execute("select wert from eigenschaft where id=? and schluessel='alter'", (i,)) if str(v).isdigit()]
+            if ZEIT_DES_STRANGS[0] is not None:   # Alter am Tag der Geschichte (Geburtsdatum, sonst Geburtsjahr)
+                a = sorted(weltdb.alter_am(i, ZEIT_DES_STRANGS[0])) or a
             if not a: continue
             for m in re.finditer(r"\b(?:ist|wird|war)\s+(\w+)(?:\s+Jahre(?: alt)?)?(?=[\s,.;])|\((\d{1,2})\)|\b(\d{1,2}) Jahre alt", satz):
                 wort = m[1] or m[2] or m[3]
@@ -1268,6 +1273,8 @@ def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
     text = "\n".join(z for _, z in zeilen)
+    import datetime as _dt
+    ZEIT_DES_STRANGS[0] = tag if isinstance(tag, (_dt.datetime, _dt.date)) else None
     kanon = quellen(text, ort); ix = index(kanon)
     strangpers = sorted({w for w in TOK.findall(text) if w in {n.split()[0] for n in BESETZUNG}})
     out = []
