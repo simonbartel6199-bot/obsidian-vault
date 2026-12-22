@@ -326,6 +326,26 @@ def bauen(still=False):
             ant = re.match(r"^- \*\*(?:Antrieb|Fahrgestell und Motor|Motor):\*\* (.+)", z)
             if ant: eig.append((i, "antrieb", ant[1][:160]))
 
+        # Farbe ohne Ausführung im Fuhrparkdokument: aus dem Vollprofil der Halterin oder des Fahrers (Kapitel XII: Zeile des
+        # Fahrzeugs, beim Rennwagen der Absatz „**Rennwagen.**“ mit dem Design)
+        FARBW = r"(?:leuchtend |hell|dunkel)?(?:rot|royalblau|marineblau|blau|weiß|schwarz|gelb|grün|grau|silber\w*|creme\w*|rosa|altrosa|orange|beige|braun)"
+        hat_farbe = {x[0] for x in eig if x[1] == "ausfuehrung"}
+        for v, art_, f_, q in bez:
+            if q != "Fuhrparkdokument_Privatfahrzeuge" or f_ in hat_farbe: continue
+            pn = dinge.get(v, (0, "", ""))[2]
+            pfad = os.path.join(B, "Vollprofil_" + pn.replace(" ", "_").replace("ë", "e").replace("é", "e") + ".md")
+            if not os.path.exists(pfad): continue
+            vp = _lies(pfad); kurz = next((w for (i_, k_, w) in eig if i_ == f_ and k_ == "privat"), "")
+            if art_ == "faehrt_rennwagen":
+                absatz = re.search(r"\*\*Rennwagen\.\*\*([^\n]+)", vp)
+                stelle = absatz[1] if absatz else ""
+            else:
+                zeile = re.search(r"^\| " + re.escape(kurz) + r" \|([^\n]+)", vp, re.M)
+                stelle = zeile[1] if zeile else ""
+            farben = list(dict.fromkeys(m.lower() for m in re.findall(r"\b" + FARBW + r"\b", stelle, re.I)))
+            if farben:
+                eig.append((f_, "ausfuehrung", ", ".join(farben) + f" (Vollprofil {pn})")); hat_farbe.add(f_)
+
     # Termine aus den Kalendern (Regeln wie termine.py)
     try:
         sys.path.insert(0, HIER); import termine
