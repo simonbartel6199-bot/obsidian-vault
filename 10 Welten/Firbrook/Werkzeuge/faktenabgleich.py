@@ -1029,6 +1029,33 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+AUSGERUHT = re.compile(r"\b(?:ausgeschlafen|ausgeruht|erholt|frisch wie)\b")
+
+
+def schlaf(zeilen, zeitpunkt=None):
+    """Eine der sieben heißt ausgeschlafen oder ausgeruht, obwohl sie laut Erzählung in der Nacht davor geweckt wurde
+    (wach zwischen 23 und 6 Uhr, etwa durch den Melder)."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import weltdb
+    except Exception:
+        return []
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            if not AUSGERUHT.search(s) or re.search(r"\b(?:nicht|kein|wenig)\b", s): continue
+            for n in weltdb.SIEBEN:
+                if not re.search(r"\b" + re.escape(n.split()[0]) + r"\b", s): continue
+                pid = (weltdb.finde(n) or [None])[0]
+                if not pid: continue
+                nacht = [w for w in weltdb.schlaf_essen(pid, zeitpunkt.strftime("%Y-%m-%d %H:%M"))["wach"]
+                         if (zeitpunkt - dt.datetime.fromisoformat(w[0])) < dt.timedelta(hours=20) and (int(w[0][11:13]) >= 23 or int(w[0][11:13]) < 6)]
+                if nacht:
+                    out.append((i, f"Schlaf: {n} heißt ausgeruht, laut Erzählung in der Nacht geweckt ({nacht[-1][0][11:]}, {nacht[-1][2]})"))
+    return out
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -1041,7 +1068,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

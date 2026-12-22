@@ -661,14 +661,15 @@ def stand_teil(figs, t, ort):
             andere = [n.split()[0] for n in weltdb.SIEBEN if n.split()[0] != vorname(f)]
             vg = weltdb.vornamen_geschlecht(); ich = vorname(f); gs = vg.get(ich)
             pron = {"w": r"\b(?:[Ss]ie|ihr|ihre[mnrs]?)\b", "m": r"\b(?:[Ee]r|sein|seine[mnrs]?|ihm|ihn)\b"}.get(gs)
-            bezug = []   # wer zuletzt beim Namen genannt war
+            bezug = {"w": [], "m": []}   # wer zuletzt beim Namen genannt war, je Geschlecht
             for satz in FA.SATZ.split(FA.ohne_rede(" ".join(strang_z))):
                 genannt = [n for n in vg if n in satz and re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", satz)]
                 ueber = ""
                 if genannt:
-                    bezug = genannt
+                    for g_ in ("w", "m"):
+                        if any(vg.get(n) == g_ for n in genannt): bezug[g_] = [n for n in genannt if vg.get(n) == g_]
                     if ich not in genannt or any(re.search(r"\b" + a_ + r"\b", satz) for a_ in andere): continue   # nur Sätze, die allein sie nennen
-                elif (pron and bezug == [ich] and re.search(pron, satz) and not HANTIEREN.search(satz)
+                elif (pron and bezug.get(gs) == [ich] and re.search(pron, satz) and not HANTIEREN.search(satz)
                       and (TRAGEN.search(satz) or any(IN_KLEID.search(satz[:mk.start()]) for mk in kl_rx.finditer(satz)))):
                     ueber = ", über „" + ("sie" if gs == "w" else "er") + "“"   # Satz ohne Namen, Pronomen auf die zuletzt allein Genannte
                 else: continue
@@ -676,6 +677,12 @@ def stand_teil(figs, t, ort):
                     w = mk[1].lower(); treffer = [n for low, n in schrank if w in low or re.sub(r"(en|n|s|e)$", "", w) in low]
                     eintrag = f"{mk[1]} ({kap_.split(',')[-1].strip()}, Strang {nr_}{ueber})" + (f" → {treffer[0][:50]}" if len(treffer) == 1 else "")
                     if eintrag not in gesehen: gesehen.append(eintrag)
+        se = weltdb.schlaf_essen(f["id"], bis)
+        teile_ = []
+        if se["wach"]: teile_.append(f"zuletzt wach geworden {se['wach'][-1][0][5:]} ({se['wach'][-1][2]})")
+        if se["bett"]: teile_.append(f"zuletzt zu Bett {se['bett'][-1][0][5:]} ({se['bett'][-1][2]})")
+        if se["essen"]: teile_.append(f"zuletzt gegessen {se['essen'][-1][0][5:]} ({se['essen'][-1][2]}: {se['essen'][-1][1][:60]})")
+        if teile_: out.append("  - Schlaf und Essen laut Erzählung: " + " · ".join(teile_))
         for was, sort, sv, sb, _ in weltdb.kalender_soll(f["id"], t):   # Auskunft, kein Befund (Simon, 22.12.2026)
             out.append(f"  - Laut Terminkalender jetzt: {was} ({sv:%H:%M}–{sb:%H:%M}) · {sort}")
         kopf_ = [g for g in gesehen if g.startswith(vorname(f) + ":")]

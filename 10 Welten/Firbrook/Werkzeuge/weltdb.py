@@ -827,6 +827,46 @@ def _datum(z):
     return dt.date(int(m[3]), int(m[2]), int(m[1])) if m else None
 
 
+def figur_saetze(pid, bis=None):
+    """Sätze der Erzählung, die eine der sieben betreffen: [(strangbeginn, kapitel, strang, satz)] aus allen Strängen, in denen sie
+    anwesend ist; Sätze, die sie allein beim Vornamen nennen, und Sätze ohne Namen mit „sie“/„er“, wenn sie zuletzt allein
+    genannt war. Ohne wörtliche Rede."""
+    db = verbindung(); out = []
+    name = (db.execute("select name from ding where id=?", (pid,)).fetchone() or [""])[0]
+    ich = re.sub(r"^(Dr\.|Prof\.)\s+", "", name).split()[0] if name else ""
+    vg = vornamen_geschlecht(); gs = vg.get(ich)
+    pron = {"w": r"\b(?:[Ss]ie|ihr|ihre[mnrs]?)\b", "m": r"\b(?:[Ee]r|sein|seine[mnrs]?|ihm|ihn)\b"}.get(gs)
+    andere = [n.split()[0] for n in SIEBEN if n.split()[0] != ich]
+    for kap, nr, von in db.execute("select distinct kapitel, strang, von from aufenthalt where person=? order by von", (pid,)):
+        if bis and von > bis: continue
+        txt = re.sub(r"„[^“]*“|\"[^\"]*\"", " ", "\n".join(z for z in _strang_text(kap, nr).split("\n")[1:] if not z.lstrip().startswith((">", "*"))))
+        bezug = {"w": [], "m": []}   # zuletzt Genannte je Geschlecht: „er“ meint den zuletzt genannten Mann
+        for satz in re.split(r"(?<=[.!?])\s+", txt):
+            genannt = [n for n in vg if n in satz and re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", satz)]
+            if genannt:
+                for g_ in ("w", "m"):
+                    if any(vg[n] == g_ for n in genannt): bezug[g_] = [n for n in genannt if vg[n] == g_]
+                if ich in genannt and not any(re.search(r"\b" + a_ + r"\b", satz) for a_ in andere): out.append((von, kap, nr, satz.strip()))
+            elif pron and bezug.get(gs) == [ich] and re.search(pron, satz): out.append((von, kap, nr, satz.strip()))
+    return out
+
+
+SCHLAF_WACH = re.compile(r"\b(?:wacht\b|aufgewacht|wach\b|ist wach|Wecker klingelt|steht auf|aus dem Bett)")
+SCHLAF_EIN = re.compile(r"\b(?:schläft ein|eingeschlafen|ins Bett|legt sich hin|löscht das Licht|macht das Licht aus|Wecker\b[^.]*\bstellt)")
+ESSEN = re.compile(r"\b(?:isst|aß|gegessen|frühstückt|Frühstück|Mittagessen|Abendessen|Brot|Brötchen|Suppe|Teller|kaut|beißt)\b")
+
+
+def schlaf_essen(pid, bis):
+    """Schlaf und Essen einer der sieben bis zur Zeit aus der Erzählung: {wach: [(zeit, satz)], bett: […], essen: […]}."""
+    out = {"wach": [], "bett": [], "essen": []}
+    for von, kap, nr, satz in figur_saetze(pid, bis):
+        st = f"{kap.split(',')[-1].strip()}, Strang {nr}"
+        if SCHLAF_WACH.search(satz): out["wach"].append((von, satz[:90], st))
+        if SCHLAF_EIN.search(satz): out["bett"].append((von, satz[:90], st))
+        if ESSEN.search(satz) and not re.search(r"\b(?:verbietet|nicht|kein)\b", satz): out["essen"].append((von, satz[:90], st))
+    return out
+
+
 _REDE_VERB = r"(?:sagt|fragt|ruft|antwortet|meint|murmelt|flüstert|nickt|lacht|grinst|seufzt|winkt|brummt|erwidert)"
 _FERNE = re.compile(r"\b(?:denkt|dachte|erinnert|schreibt|schrieb|geschrieben|geschickt|Nachricht\w*|Telefon\w*|telefoniert|Chat\w*|Handy\w*|Display|anruf\w*|"
                     r"ruft\b[^.]*\ban\b|Funk\w*|nimmt\b[^.]*\bab\b|Leitung|"
