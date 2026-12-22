@@ -1195,7 +1195,7 @@ Am Fenster steht ein älterer Herr mit einem Rollkoffer und studiert die Tafel w
 
 Im kleineren der beiden Wohnhäuser brennt nur die Stehlampe neben dem Sessel, und das Licht liegt weich auf den Holzdielen und auf der Krippe, die Peadars Vater geschnitzt hat und die jeden Advent auf der Kommode steht. Im Kamin knackt das Feuer. Draußen hat der Stall seinen Abendatem, und über den Hof zieht der Duft von Heu bis an die Fensterbank.
 
-„Die Hochlandrinder“, sagt Peadar, „haben ihr Fell nicht für die Schönheit, mein Kind, sondern für den Winter, und die Mutter von der Roten dort im Laufstall hat schon den Winter 1987 so durchgestanden, wie die Rote ihn heute durchsteht, nämlich draußen, mit Heu und schlechter Laune.“
+„Die Hochlandrinder“, sagt Peadar, „haben ihr Fell nicht für die Schönheit, mein Kind, sondern für den Winter, und die Mutter von der Roten dort im Laufstall hat schon schlimmere Winter so durchgestanden, wie die Rote diesen hier durchsteht, nämlich draußen, mit Heu und schlechter Laune.“
 
 „Sie hat gute Laune“, sagt Rhiannon. Sie sitzt auf dem Teppich vor dem Ofen, mit dem Rücken am Sessel ihres Großvaters, Bran halb auf ihren Füßen, die Latzhose noch nach Stall riechend. „Sie hat bloß sehr ernste Laune.“
 
