@@ -1193,7 +1193,7 @@ Am Fenster steht ein älterer Herr mit einem Rollkoffer und studiert die Tafel w
 *MacPherson-Hof, Wohnhaus 2 · 19:05 Uhr*
 *Öffentlich: Dienstag 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Rhiannon: Mittwoch 5 Uhr Wochenmarkt · Cilian: Mittwoch 5 Uhr Wochenmarkt*
 
-Im kleineren der beiden Wohnhäuser brennt nur die Stehlampe neben dem Sessel, und das Licht liegt weich auf den Holzdielen, auf Nualas Spinnrad, auf der Krippe, die Peadars Vater geschnitzt hat und die jeden Advent auf der Kommode steht. Der Ofen knackt. Draußen hat der Stall seinen Abendatem, und über den Hof zieht der Duft von Heu bis an die Fensterbank.
+Im kleineren der beiden Wohnhäuser brennt nur die Stehlampe neben dem Sessel, und das Licht liegt weich auf den Holzdielen und auf der Krippe, die Peadars Vater geschnitzt hat und die jeden Advent auf der Kommode steht. Im Kamin knackt das Feuer. Draußen hat der Stall seinen Abendatem, und über den Hof zieht der Duft von Heu bis an die Fensterbank.
 
 „Die Hochlandrinder“, sagt Peadar, „haben ihr Fell nicht für die Schönheit, mein Kind, sondern für den Winter, und die Mutter von der Roten dort im Laufstall hat schon den Winter 1987 so durchgestanden, wie die Rote ihn heute durchsteht, nämlich draußen, mit Heu und schlechter Laune.“
 
@@ -1201,7 +1201,7 @@ Im kleineren der beiden Wohnhäuser brennt nur die Stehlampe neben dem Sessel, u
 
 „Das ist das Erbe der Mutter.“
 
-Auf dem Sofa spinnt Nuala, ohne hinzusehen. Der Faden läuft ihr durch die Finger, gleichmäßig, hell, und ihr Fuß tritt im Takt das Pedal. Auf dem Tisch dampft Tee in vier Bechern, daneben steht ein Teller mit dem Käse vom Sommer, an den Rändern schon etwas hart.
+In ihrem Ohrensessel strickt Nuala, ohne hinzusehen. Der Faden läuft ihr durch die Finger, gleichmäßig, hell, und die Nadeln klappern im Takt. Auf dem Tisch dampft Tee in vier Bechern, daneben steht ein Teller mit dem Käse vom Sommer, an den Rändern schon etwas hart.
 
 Die Tür geht auf, ein Schwall Kälte kommt herein, und Cilian steht mit Schnee auf den Schultern im Rahmen. In der Hand hält er einen Kugelschreiber und schwenkt ihn wie einen Siegeszug. „Der Kessel war nur der Anfang“, sagt er. „Der hier hatte einen Haarriss im Federhalter. Ich hab ihn mit einem Stück Draht aus der Werkstatt geflickt. Mama muss nur noch versprechen, ihn nicht zu verlieren.“
 
@@ -1209,7 +1209,7 @@ Die Tür geht auf, ein Schwall Kälte kommt herein, und Cilian steht mit Schnee 
 
 „Dann bau ich ihr einen für den Schlüsselbund.“
 
-Cilian lässt sich auf die Armlehne des Sofas fallen, streckt die Beine aus, nimmt sich ein Stück Käse. Peadar sieht ihn an, die weißen Brauen leicht gehoben. „Du siehst aus wie ein Junge, der zum Feuer will.“
+Cilian lässt sich auf die Armlehne von Nualas Sessel fallen, streckt die Beine aus, nimmt sich ein Stück Käse. Peadar sieht ihn an, die weißen Brauen leicht gehoben. „Du siehst aus wie ein Junge, der zum Feuer will.“
 
 „Ich will nicht zum Feuer, Opa. Ich will nur wissen, wer das Holz bringt.“
 
@@ -1217,7 +1217,7 @@ Cilian lässt sich auf die Armlehne des Sofas fallen, streckt die Beine aus, nim
 
 „*Dar fia*“, sagt Nuala leise. „Jetzt fängt er bei der anderen Geschichte an.“
 
-Rhiannon lacht, nimmt Bran die Pfote vom Fuß und zieht die Gitarre aus der Hülle, die hinter dem Sofa lehnt. Sie stimmt die Saiten, zupft ein paar Töne, dann ein langsames, einfaches Lied, das Nuala als Mädchen gesungen hat, und die Großmutter hebt den Kopf und beginnt, ohne das Spinnen zu unterbrechen, leise auf Gälisch mitzusummen.
+Rhiannon lacht, nimmt Bran die Pfote vom Fuß und zieht die Gitarre aus der Hülle, die an der Kommode lehnt. Sie stimmt die Saiten, zupft ein paar Töne, dann ein langsames, einfaches Lied, das Nuala als Mädchen gesungen hat, und die Großmutter hebt den Kopf und beginnt, ohne das Stricken zu unterbrechen, leise auf Gälisch mitzusummen.
 
 *19:21 Uhr.*
 
