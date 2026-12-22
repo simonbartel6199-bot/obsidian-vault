@@ -741,7 +741,7 @@ Der Überdrucklüfter steht auf der Treppe zum Obergeschoss Ost und brummt wie e
 
 Zuri streicht auf ihrer Mappe zwei Zeilen durch und trägt die Uhrzeit ein. „Rückzug elf Uhr acht“, sagt sie. „Fünfzehn Minuten Einsatzzeit. Beide Flaschen noch gut.“
 
-„Gut gelaufen“, sagt Linus und sieht kurz hinauf zum Dach, wo noch ein Hauch von Rauch steht. Dann kommt ein Kombi mit Blaulicht um die Ecke, der Ranger, der B-Dienst. Ivy Cormier steigt aus, im Helm, die Weste mit dem Leuchtstreifen über der Jacke, und geht ohne Eile auf den Hauptzugang zu.
+„Gut gelaufen“, sagt Linus und sieht kurz hinauf zum Dach, wo noch ein Hauch von Rauch steht. Dann kommt ein Pick-up mit Blaulicht um die Ecke, der Ford Ranger des B-Dienstes. Ivy Cormier steigt aus, im Helm, die Weste mit dem Leuchtstreifen über der Jacke, und geht ohne Eile auf den Hauptzugang zu.
 
 „Gebäudebrand Pflegeheim, Entstehungsbrand, gelöscht“, sagt Linus, bevor sie fragt. „Ursache vermutlich eine Kerze, Bett Zimmer 214. Alle Personen draußen oder im Westflügel, keine Verletzten, Steigleitung eingespeist, aber nicht gebraucht. Ich lasse jetzt entrauchen und gebe die Einsatzstelle zurück.“
 
