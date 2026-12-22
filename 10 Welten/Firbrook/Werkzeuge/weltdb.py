@@ -365,8 +365,17 @@ def bauen(still=False):
         eig.append(("_", "fehler_termine", str(e)))
     # Termin und gleichnamiges Fest, Brauch oder Veranstaltung verbinden (Kalenderzeile ↔ Stichwortnotiz)
     feste = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art in ("fest", "brauch", "veranstaltung", "vereinsbrauch")}
+    feste.update({a_: j for a_, j in aliase if j in dinge and dinge[j][1] in ("fest", "brauch", "veranstaltung", "vereinsbrauch") and len(a_) >= 6})
     for i, (_, art, n, _) in list(dinge.items()):
-        if art == "termin" and n.lower() in feste: bez.append((i, "termin_von", feste[n.lower()], "Name"))
+        if art != "termin": continue
+        nl = n.lower()
+        if nl in feste: bez.append((i, "termin_von", feste[nl], "Name")); continue
+        # „Winterturnier der Ritter, seit 1290; …“ → Winterturnier der Ritter (Kalenderzeile beginnt mit dem Namen)
+        k = next((k for k in sorted(feste, key=len, reverse=True) if nl.startswith(k) and nl[len(k):len(k) + 1] in (",", ";", " ", "(", ":")), None)
+        if k: bez.append((i, "termin_von", feste[k], "Name am Anfang")); continue
+        # „Herbstmarkt mit Käsepreis“ → Käsepreis (Name ab 8 Zeichen als ganzes Wort in der Kalenderzeile)
+        k = next((k for k in sorted(feste, key=len, reverse=True) if len(k) >= 8 and re.search(r"(?<![\wäöüß])" + re.escape(k) + r"(?![\wäöüß])", nl)), None)
+        if k: bez.append((i, "termin_von", feste[k], "Name in der Zeile"))
 
     # Betriebe (Läden, Gasthäuser, Werkstätten …) aus den Viertel-, Orts- und Themenbänden, Vereine aus dem Buch der kleinen Vereine
     betriebe_lesen(ding, aliase, eig, bez, dinge, K)
@@ -3588,10 +3597,195 @@ def pruefen():
 GEDECKT = []   # [(befund, [(nr, abschnitt, element)])] aus dem letzten pruefen()
 
 
+# ------------------------------------------------------------------ Datenbankprüfung (Selbstprüfung)
+
+LEER_ERLAUBT = {"rennergebnis": "erst gefüllt, wenn bis zur Zeit der Geschichte ein Rennen gelaufen ist"}
+FARBE_LEER = {"Reisemobil", "Enyaq", "Rafale", "Gimli", "Bonneville"}   # Simon, 22.12.2026: „Wir lasses es leer“
+FTS = ("abschnitt_fts",)
+
+
+def selbst():
+    """Datenbankprüfung: die Datenbank prüft sich selbst. → [(stufe, teil, text)], stufe F (Fehler) oder H (Hinweis).
+    Teile (Simon, 22.12.2026): 1 Links, 2 Werkzeuge (Fehler); 3 Verknüpfungen, 4 Vollständigkeit, 5 aus der Geschichte (Hinweise)."""
+    db = verbindung(); out = []
+    F = lambda teil, t: out.append(("F", teil, t)); H = lambda teil, t: out.append(("H", teil, t))
+    ids = {r[0] for r in db.execute("select id from ding")}
+    name = lambda i: (db.execute("select name from ding where id=?", (i,)).fetchone() or ["?"])[0]
+    vault_md = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(WELT, "**", "*.md"), recursive=True)}
+
+    # 1 · Links
+    T = "1 Links"
+    for von, art, zu in db.execute("select von, art, zu from beziehung"):
+        if von not in ids: F(T, f"Beziehung {art}: Ausgang {von} gibt es nicht (→ {zu})")
+        if zu not in ids: F(T, f"Beziehung {art}: Ziel {zu} gibt es nicht ({von} {name(von)})")
+    for tab in ("eigenschaft", "alias", "lage", "fundstelle"):
+        for (i,) in db.execute(f"select distinct id from {tab}"):
+            if i not in ids and i != "_": F(T, f"{tab}: Kennung {i} gibt es nicht")
+    for (b,) in db.execute("select distinct band from fundstelle"):
+        if b and b.split("#")[0] not in vault_md: F(T, f"Fundstelle nennt den Band „{b}“, den es nicht gibt")
+    abschn = {(b, a_) for b, a_ in db.execute("select band, anker from abschnitt")}
+    baende_mit_abschn = {b for b, _ in abschn}
+    fehlt = {}
+    for i, b, a_ in db.execute("select id, band, anker from fundstelle where anker != ''"):
+        if b in baende_mit_abschn and (b, a_) not in abschn: fehlt.setdefault((b, a_), i)
+    for (b, a_), i in sorted(fehlt.items()): F(T, f"Fundstelle [[{b}#{a_}]] ({name(i)}): Abschnitt gibt es nicht")
+    try:
+        wi = json.load(open(os.path.join(HIER, "welt_ids.json"), encoding="utf-8"))
+        flach = {}
+        def gehe(x, pfad=""):
+            if isinstance(x, dict):
+                for k, v in x.items(): gehe(v, f"{pfad}/{k}")
+            elif isinstance(x, str) and re.fullmatch(r"FB-[A-Z]+-\d+|ST-\d+|DK-\d+", x): flach.setdefault(x, []).append(pfad)
+        gehe(wi)
+        for k, v in flach.items():
+            if len(v) > 1: F(T, f"welt_ids.json: {k} doppelt vergeben ({', '.join(p_[-50:] for p_ in v[:3])})")
+    except Exception as e:
+        F(T, f"welt_ids.json nicht lesbar ({e})")
+    for (i,) in db.execute("select id from ding where name is null or trim(name)=''"): F(T, f"{i} hat keinen Namen")
+
+    # 2 · Werkzeuge
+    T = "2 Werkzeuge"
+    gelesen = {r[0].split("#")[0] for r in db.execute("select distinct band from fundstelle")} | {r[0] for r in db.execute("select distinct band from abschnitt")}
+    for (q,) in db.execute("select distinct quelle from beziehung union select distinct wert from eigenschaft where schluessel='quelle'"):
+        gelesen |= set(re.findall(r"[A-Za-zÄÖÜäöüß_0-9-]+", q or ""))
+    code = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(HIER, "*.py")))
+    for ordner in ("Bände", "Erzählgrundlagen"):
+        for p_ in sorted(glob.glob(os.path.join(WELT, ordner, "*.md"))):
+            b = os.path.basename(p_)[:-3]
+            if b not in gelesen and b not in code: F(T, f"{ordner}/{b}: kein Werkzeug liest den Band")
+    tabellen = [r[0] for r in db.execute("select name from sqlite_master where type='table'") if not r[0].startswith(FTS)]
+    for t_ in tabellen:
+        if db.execute(f'select count(*) from "{t_}"').fetchone()[0]: continue
+        if t_ == "rennergebnis":
+            bis = db.execute("select max(beginn) from strang").fetchone()[0] or ""
+            if not db.execute("select count(*) from rennsitzung where beginn <= ?", (bis,)).fetchone()[0]: continue
+        F(T, f"Tabelle {t_} ist leer" + (f" ({LEER_ERLAUBT[t_]})" if t_ in LEER_ERLAUBT else ""))
+    for (k, v) in db.execute("select schluessel, wert from eigenschaft where id='_' and schluessel like 'fehler%'"): F(T, f"Beim Bauen: {k} – {v[:120]}")
+    readme = _lies(os.path.join(HIER, "README.md"))
+    eigen = _lies(os.path.join(HIER, "weltdb.py"))
+    befehle_code = set(re.findall(r'a\[0\] == "(\w+)"', eigen)) | {x for g in re.findall(r'a\[0\] in \(([^)]*)\)', eigen) for x in re.findall(r'"(\w+)"', g)}
+    befehle_readme = set(re.findall(r"weltdb\.py (\w+)", readme))
+    for b in sorted(befehle_readme - befehle_code): F(T, f"README nennt `weltdb.py {b}`, den Befehl gibt es nicht")
+    for b in sorted(befehle_code - befehle_readme):
+        if not re.search(r"`(?:python3 weltdb\.py )?" + b + r"[` \"\[]", readme): F(T, f"Befehl `weltdb.py {b}` steht nicht in der README")
+    for fn in sorted(set(re.findall(r"`weltdb\.(\w+)\(", readme))):
+        if not re.search(r"^def " + fn + r"\(", eigen, re.M): F(T, f"README nennt `weltdb.{fn}()`, die Funktion gibt es nicht")
+
+    heute = "not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='zeit')"
+    # 3 · Verknüpfungen
+    T = "3 Verknüpfungen"
+    for (i, n) in db.execute(f"""select id, name from ding d where art='person' and {heute} and not exists(select 1 from beziehung b where
+                                (b.von=d.id or b.zu=d.id) and b.art not in ('verbunden_mit','viertel_notiz'))
+                                and not exists(select 1 from verbindung v where v.von=d.id or v.zu=d.id)"""):
+        H(T, f"Person {n} ({i}): keine Familie, Organisation, Arbeit, Mannschaft oder Netz")
+    for (i, n) in db.execute("select id, name from ding d where art='betrieb' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('hat_adresse','liegt_in','liegt_an'))"):
+        H(T, f"Betrieb {n}: kein Haus, keine Adresse und keine Straße")
+    for (i, n) in db.execute("select id, name from ding d where art='betrieb' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='fuehrt')"):
+        H(T, f"Betrieb {n}: niemand führt ihn")
+    for (i, n) in db.execute("select id, name from ding d where art='raum' and not exists(select 1 from beziehung b where b.von=d.id and b.art='liegt_in')"):
+        H(T, f"Raum {n}: in keinem Haus")
+    for (i, n) in db.execute("select id, name from ding d where art='verein' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='mitglied_von')"):
+        H(T, f"Verein {n}: kein Mitglied")
+    for (i, n, a_) in db.execute("""select id, name, art from ding d where art in ('fest','brauch','veranstaltung','vereinsbrauch')
+                                   and not exists(select 1 from beziehung b where b.zu=d.id and b.art='termin_von')"""):
+        H(T, f"{a_.capitalize()} {n}: keine Zeile im Terminkalender")
+    for (i, n) in db.execute("select id, name from ding d where art='termin' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='ort' and trim(e.wert)!='')"):
+        H(T, f"Termin {n[:60]}: kein Ort")
+    for titel, anker, vn, _ in _gags():
+        if not vn: H(T, f"Laufender Spaß „{titel.strip('„“')}“: keine beteiligte Person aufgelöst")
+
+    # 4 · Vollständigkeit
+    T = "4 Vollständigkeit"
+    for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('geburtsjahr','alter'))"):
+        H(T, f"Person {n}: kein Alter und kein Geburtsjahr")
+    for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='rolle' and trim(e.wert)!='')"):
+        H(T, f"Person {n}: keine Rolle")
+    for (i, n) in db.execute("""select distinct d.id, d.name from ding d join fundstelle f on f.id=d.id and f.band like 'Buch_der_Menschen%'
+                               where d.art='person' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('wohnt_in','wohnt_in_viertel'))
+                               and exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('alter','geburtsjahr'))"""):
+        H(T, f"Person {n} (Buch der Menschen): kein Wohnort")
+    for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from lage l where l.id=d.id)"):
+        H(T, f"Bauwerk {n}: kein Punkt auf dem Stadtplan")
+    for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('baujahre','zeit'))"):
+        H(T, f"Bauwerk {n}: kein Baujahr")
+    for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from beziehung b where b.von=d.id and b.art='liegt_in')"):
+        H(T, f"Bauwerk {n}: keine Lage (Viertel oder Ort)")
+    for (i, n) in db.execute("select id, name from ding d where art='betrieb'"):
+        try:
+            if offen(i, dt.datetime(2026, 12, 22, 11, 0))[0] is None and not betriebsart(n): H(T, f"Betrieb {n}: keine Öffnungszeit und keine Betriebsart")
+        except Exception:
+            pass
+    for (i, n, a_) in db.execute("select id, name, art from ding d where art in ('straße','platz') and not exists(select 1 from lage l where l.id=d.id)"):
+        H(T, f"{a_.capitalize()} {n}: kein Punkt auf dem Stadtplan")
+    for (i, n) in db.execute("select id, name from ding d where art='raum' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('masse','flaeche'))"):
+        H(T, f"Raum {n}: keine Maße und keine Fläche")
+    for (i, n) in db.execute("select id, name from ding d where art='termin' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='regel' and trim(e.wert)!='')"):
+        H(T, f"Termin {n[:60]}: keine Regel")
+    for (i, n) in db.execute("select id, name from ding d where art='fahrzeug'"):
+        e_ = {k for (k,) in db.execute("select schluessel from eigenschaft where id=?", (i,))}
+        for k in ("fahrzeugtyp", "baujahr", "stellplatz"):
+            if k not in e_: H(T, f"Fahrzeug {n}: {k} fehlt")
+        sp_ = " ".join(w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='spitzname'", (i,)))
+        if "privat" in e_ and "ausfuehrung" not in e_ and not any(x in n + " " + sp_ for x in FARBE_LEER): H(T, f"Fahrzeug {n}: keine Farbe")
+    for (i, n, a_) in db.execute("""select id, name, art from ding d where art in ('wald','gewässer','gipfel','wiese','hof','teilgebiet','schutzgebiet','landschaft','zone','pass','naturdenkmal','gebirge')
+                                   and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='liegt_in')"""):
+        H(T, f"{a_.capitalize()} {n}: keine Lage")
+    for (i, n) in db.execute("select id, name from ding d where art in ('zeitleiste','epoche','ereignis') and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('zeit','jahr_von','kapitel'))"):
+        H(T, f"{n[:60]}: keine Zeit")
+
+    # 5 · Aus der Geschichte
+    T = "5 Aus der Geschichte"
+    personen = {r[0] for r in db.execute("select a.name from alias a join ding d on d.id=a.id where d.art='person'")}
+    personen |= {r[0].lower() for r in db.execute("select name from ding where art='person'")}
+    vg = vornamen_geschlecht()
+    texte = [(os.path.relpath(p_, WELT), _lies(p_)) for p_ in sorted(glob.glob(os.path.join(WELT, "Geschichten", "*", "Kapitel *.md")))]
+    texte += [(f"Erzählgrundlagen/{b}.md", _lies(os.path.join(WELT, "Erzählgrundlagen", b + ".md"))) for b in
+              ("Chronik_Firbrook", "Nachrichtenprotokoll_Firbrook", "Einsatzchronik_Firbrook", "Sportchronik_Firbrook", "Motorsportchronik_Firbrook")]
+    nicht = re.compile(r"^(Uhr|Straße|Gasse|Platz|Kirche|Hof|Weg|Ring|Ufer|Brücke|Markt|Firbrook|Glenhaven|Neelville|Candlewick|Café|Blumen|Bartel)$")
+    nachnamen = _lies(os.path.join(B, "Namensregister_neutral.md"))   # nur Wörter, die das Namensregister als Namen kennt
+    gemeldet = set()
+    for wo, txt in texte:
+        for vn, nn in re.findall(r"(?<![\w'’-])([A-ZÄÖÜ][a-zäöüßéèëïçáàâ]+) ((?:O['’]|Mac|Mc)?[A-ZÄÖÜ][a-zäöüßéèëïç]+(?:-[A-ZÄÖÜ][a-zäöüßéèëïç]+)?)(?![\w'’-])", txt):
+            nm = f"{vn} {nn}"
+            if not re.search(r"(?<![\w-])" + re.escape(nn.split("-")[0]) + r"(?![\w])", nachnamen): continue
+            if vn in vg and nm.lower() not in personen and nm not in personen and not nicht.match(nn) and nm not in gemeldet:
+                gemeldet.add(nm); H(T, f"„{nm}“ ({wo}): Person in keinem Band (Rückspeisung: Buch der Menschen und Namensregister)")
+        for m in re.finditer(r"\b((?:Bäckerei|Metzgerei|Café|Wirtshaus|Gasthaus|Gasthof|Weinstube|Kneipe|Boutique|Buchhandlung|Werkstatt|Apotheke|Pension|Hotel|Kiosk|Restaurant|Imbiss)\s+(?:zu[mr]\s+)?[A-ZÄÖÜ][\wäöüßé'-]+(?:\s+[A-ZÄÖÜ][\wäöüßé'-]+)?)", txt):
+            nm = m[1]
+            if not finde(nm) and nm not in gemeldet:
+                gemeldet.add(nm); H(T, f"„{nm}“ ({wo}): Betrieb in keinem Band (Rückspeisung: zuständiger Viertel- oder Ortsband)")
+    for b in erzaehlstand_pruefen() if "erzaehlstand_pruefen" in globals() else []:
+        if "ohne Zuordnung" in b: H(T, b)
+    return out
+
+
+def selbst_bericht(pfad=None):
+    """Bericht der Datenbankprüfung als Markdown; mit pfad auch in die Datei."""
+    erg = selbst(); heute_ = dt.date.today().isoformat()
+    f_ = [x for x in erg if x[0] == "F"]; h_ = [x for x in erg if x[0] == "H"]
+    zeilen = ["---", "typ: pruefbericht", "welt: \"[[Firbrook]]\"", f"datum: {heute_}", "tags: [pruefbericht, datenbank]", "---",
+              f"# Datenbankprüfung Firbrook ({heute_})", "",
+              "*Erzeugt von `Werkzeuge/weltdb.py selbst`. Fehler: Links und Werkzeuge. Hinweise: Verknüpfungen, Vollständigkeit, Ergänzungen aus der Geschichte. Geändert wird nichts.*", "",
+              "| Teil | Fehler | Hinweise |", "|---|---|---|"]
+    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte"})
+    for t_ in teile: zeilen.append(f"| {t_} | {sum(1 for x in f_ if x[1] == t_)} | {sum(1 for x in h_ if x[1] == t_)} |")
+    for t_ in teile:
+        z_ = [x for x in erg if x[1] == t_]
+        if not z_: continue
+        zeilen += ["", f"## {t_}", ""] + [f"- {'**Fehler** · ' if s_ == 'F' else ''}{t}" for s_, _, t in sorted(z_, key=lambda x: (x[0] != "F", x[2]))]
+    txt = "\n".join(zeilen) + "\n"
+    if pfad: open(pfad, "w", encoding="utf-8").write(txt)
+    return txt, len(f_), len(h_)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: print(__doc__)
     elif a[0] == "bauen": bauen()
+    elif a[0] == "selbst":
+        pf = a[a.index("--bericht") + 1] if "--bericht" in a else None
+        txt, nf, nh = selbst_bericht(pf)
+        print(txt if not pf else f"geschrieben: {pf}"); print(f"{nf} Fehler, {nh} Hinweise")
     elif a[0] == "pruefen":
         bef = pruefen(); print(f"{len(bef)} Befunde"); print("\n".join("- " + x for x in bef))
         if GEDECKT:
