@@ -26,7 +26,7 @@ Den Namen gibt der Ort sich nach den Kerzen und Grubenlampen, mit denen die Rüc
 - Die Mettenschicht ist für sie die wichtigste Nacht des Jahres; beim Lichterzug zum Mundloch trägt sie die Grubenlampe ihres Großvaters ([[Ortsband_Candlewick|Ortsband Candlewick]]).
 
 ## Verbunden mit
-- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Kirchacker]] · [[Neujahrsgeläut]] · [[Luciafest in der Fischerwiek]]
+- [[Der Wassereinbruch im Bergwerk (1897)]] · [[Altes Bergwerk (Candlewick)]] · [[Candlewick]] · [[Megan Sutherland]] · [[Owain Hughes]] · [[Morag Cameron]] · [[Murray MacCrimmon]] · [[Kirchacker]] · [[Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Terminregister]]

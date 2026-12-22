@@ -34,7 +34,7 @@ F = [
  ('Sonnenfeuer', 'brauch', [r'Laternenzug zum Sonnenfeuer'], r'Sonnenfeuer', ['Laternenzug zum Sonnenfeuer'], ['Das Sonnenfeuer (539)', 'Der Frieden der längsten Nacht (858)', 'Burg (Unterstadt)', 'Burgweg']),
  ('Nikolaustag', 'fest', [r'Nikolaustag'], r'Nikolaustag', ['6. Dezember'], ['Kathedrale St. Nikolaus (Neustadt)']),
  ('Heilige Nacht', 'fest', [r'Heilige Nacht', r'Christmette', r'Lawinenglocke', r'Quellbock'], r'Heilige[n]? Nacht|Christmette|Christnacht', ['Christnacht', 'Christmette'], ['Kathedrale St. Nikolaus (Neustadt)', 'Die Lawine am Kloster (1094)', 'Abtei St. Johannes']),
- ('Neujahrsgeläut', 'brauch', [r'Neujahrsgeläut'], r'Neujahr', [], ['Kathedrale St. Nikolaus (Neustadt)']),
+ ('Neujahrsgeläut', 'brauch', [r'Neujahrsgeläut'], r'Neujahrsgeläut|läuten zu Neujahr', [], ['Kathedrale St. Nikolaus (Neustadt)']),
  ('Nikolausruf', 'brauch', [r'Glockenspiel: Nikolausruf', r'Glockenspiel mit Weihnachtsliedern'], r'Nikolausruf|Lied der Säumer', ['Glockenspiel der Kathedrale'], ['Kathedrale St. Nikolaus (Neustadt)']),
  ('Weihnachtsmarkt der Stadt', 'fest', [r'Weihnachtsmarkt der Stadt', r'Sanitätsdienst auf dem Weihnachtsmarkt'], r'Weihnachtsmarkt(?! im Fahrerlager)', ['Weihnachtsmarkt'], ['Hauptplatz']),
  ('Großer Weihnachtsbaum der Stadt', 'brauch', [r'Großer Weihnachtsbaum', r'Obelisk des Brunnens'], r'Großer Weihnachtsbaum|große Tanne|Obelisk', ['Weihnachtsbaum im Brunnen'], ['Hauptplatz', 'Kenny Ó Floinn']),

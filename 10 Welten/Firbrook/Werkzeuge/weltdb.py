@@ -553,6 +553,8 @@ def bauen(still=False):
     # Zeitleiste des Geschichtsbuchs und Räume der Haus- und Wohnungsbücher
     zeitleiste_lesen(ding, aliase, eig, bez, dinge, K)
     raeume_lesen(ding, aliase, eig, bez, dinge, K)
+    gf_raeume_lesen(ding, aliase, eig, bez, dinge, K)
+    namen_nachtragen(ding, aliase, eig, bez, dinge, K)
     # Sport: alle Spiele der Saison, Spielverläufe der Vereine aus dem Tal mit Torschützen, Kader als Mitgliedschaft
     sp = sport_lesen(aliase, bez)
     c.executemany("insert into spiel values (?,?,?,?,?,?,?,?,?)", sp["spiel"])
@@ -1154,6 +1156,68 @@ def raeume_lesen(ding, aliase, eig, bez, dinge, K):
             if haus: bez.append((i, "liegt_in", haus, band))
 
 
+def gf_raeume_lesen(ding, aliase, eig, bez, dinge, K):
+    """Räume aus den Raumtabellen des Gebäudeführers („| Raum | Lage | …“) als „Raum (Gebäude)“, liegt_in dem Gebäude.
+    Den kurzen Namen bekommt ein Raum nur, wenn er aus mehreren Wörtern besteht, nur in einem Gebäude vorkommt und
+    auch außerhalb des Gebäudeführers genannt ist („Café de la Gare“); „Halle“ oder „Bar“ bleiben ohne kurzen Namen."""
+    datei = os.path.join(B, "Gebaeudefuehrer.md"); text = _lies(datei)
+    if not text: return
+    rest = " ".join(_lies(f) for f in glob.glob(os.path.join(B, "*.md")) if not f.endswith("Gebaeudefuehrer.md"))
+    rest += " ".join(_lies(f) for f in glob.glob(os.path.join(WELT, "Geschichten", "*", "*.md")))
+    st = titel = None; in_t = False; zeilen = []
+    for z in text.split("\n"):
+        h = re.match(r"^#+ (ST-\d+) · (.+?) ·", z)
+        if h: st, titel = h[1], h[2].strip(); in_t = False; continue
+        if re.match(r"^\| Raum \|", z): in_t = True; continue
+        if in_t and z.startswith("|"):
+            c = [x.strip() for x in z.strip().strip("|").split("|")]
+            if c[0].startswith("---") or not st: continue
+            zeilen.append((st, titel, re.sub(r"\*\*", "", c[0]).strip(), c))
+        else: in_t = False
+    wo = {}
+    for st, _, n, _ in zeilen: wo.setdefault(n, set()).add(st)
+    vorhanden = {a for a, _ in aliase}
+    for st, titel, n, c in zeilen:
+        if st not in dinge or not n: continue
+        i = K.hole("FB-R", f"Gebaeudefuehrer|{st}|{n}")
+        ding(i, "raum", f"{n} ({titel})", "Gebaeudefuehrer")
+        eig.extend(((i, "lage_im_haus", c[1] if len(c) > 1 else ""), (i, "masse", c[2] if len(c) > 2 else ""),
+                    (i, "beschreibung", c[-1][:500]), (i, "quelle", f"Gebaeudefuehrer#{st}")))
+        bez.append((i, "liegt_in", st, "Gebaeudefuehrer"))
+        if (len(n.split()) >= 2 and len(wo[n]) == 1 and n.lower() not in vorhanden
+                and re.search(r"(?<![\w])" + re.escape(n) + r"(?![\w])", rest)):
+            aliase.append((n.lower(), i)); vorhanden.add(n.lower())
+
+
+# Namen, die in Geschichte und Bänden für ein Ding stehen, das die Bände anders oder gar nicht als eigenes Ding führen.
+# Jede Zeile mit ihrer Fundstelle; Werkzeugdaten, kein Kanon.
+NACHTRAG = [
+    # (Schlüssel, Art, Name, weitere Namen, liegt_in, adresse, Fundstelle)
+    ("ST-42", None, None, ["Hauptwache"], None, None, "Organisationsband_Feuerwehr#Standorte"),
+    ("MVZ", "bauwerk", "Medizinisches Versorgungszentrum", ["Versorgungszentrum", "MVZ"], "Kirchacker", "Aubry-Ring",
+     "Viertelband_Kirchacker"),
+    ("Praxis Côté", "betrieb", "Praxis Dr. Côté", ["Hausarztpraxis Dr. Valérie Côté", "Praxis von Dr. Côté"],
+     "Medizinisches Versorgungszentrum", None, "Kurzprofile_Praxis_Dr_Cote"),
+]
+
+
+def namen_nachtragen(ding, aliase, eig, bez, dinge, K):
+    for schl, art, name, weitere, liegt, adresse, quelle in NACHTRAG:
+        if art is None:
+            i = schl
+            if i not in dinge: continue
+        else:
+            i = K.hole(PRAEFIX[art], f"nachtrag|{schl}")
+            ding(i, art, name, quelle.split("#")[0]); eig.append((i, "quelle", quelle))
+        bekannt = {a for a, j in aliase if j == i}
+        for w in weitere:
+            if w.lower() not in bekannt: aliase.append((w.lower(), i))
+        for art_, ziel in (("liegt_in", liegt), ("liegt_an", adresse)):
+            if not ziel: continue
+            z = next((j for a, j in aliase if a == ziel.lower() and j != i and not j.startswith(("FB-P", "FB-T"))), None)
+            if z: bez.append((i, art_, z, quelle.split("#")[0]))
+
+
 def zeitleiste(von=None, bis=None, name=None):
     db = verbindung(); ids = set(finde(name)) if name else None; out = []
     for i, text in db.execute("select id, name from ding where art='zeitleiste' order by rowid"):
@@ -1369,6 +1433,8 @@ def ausnahmen_lesen(aliase, dinge):
             if len(x.strip()) >= 4: a_.setdefault(x.strip(" .").lower(), "wort")
         for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]{5,}", el):
             if w not in AU_STOPP: a_.setdefault(w.lower(), "wort")
+        for k_ in re.findall(r"Kapitel (\d+)", c_[1]): a_[f"kapitel {int(k_)}"] = "code"   # Ausnahmen in Geschichten: Kapitel und Strang
+        for k_ in re.findall(r"Strang (\d+)", c_[1]): a_[f"strang {int(k_)}"] = "code"
         anker += [(nr, x, art) for x, art in sorted(a_.items())]
     return out, anker
 
@@ -1653,6 +1719,11 @@ def lage(name):
         for j in [i] + [z for (z,) in db.execute("select zu from beziehung where von=? and art in ('hat_adresse','wohnt_in','liegt_an')", (i,))]:
             p = db.execute("select avg(x), avg(y), count(*) from lage where id=?", (j,)).fetchone()
             if p and p[2]: return (p[0], p[1])
+        # Räume und Betriebe ohne eigenen Punkt: der Punkt des Hauses, in dem sie liegen
+        if (db.execute("select art from ding where id=?", (i,)).fetchone() or [""])[0] in ("raum", "betrieb"):
+            for (j,) in db.execute("select zu from beziehung where von=? and art='liegt_in'", (i,)):
+                p = lage(j) if j != i else None
+                if p: return p
     return None
 
 

@@ -21,7 +21,7 @@ Karsee, ca. 7,3 ha · Osten, mit Candlewick am Nordufer
 - Lage: Osten, mit Candlewick am Nordufer
 
 ## Verbunden mit
-- [[Gebirge]] · [[Candlewick]] · [[Neujahrsgeläut]]
+- [[Gebirge]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]
