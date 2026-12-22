@@ -19,6 +19,8 @@ wo beide etwas Unvereinbares sagen:
              Mütze, Mantel ohne Beschreibung reichen; Dienst- und Einsatzkleidung ausgenommen
   Wetter     Schneefall, Regen, Neuschnee, Nebel, klarer oder bedeckter Himmel, Sonne, Sturm und Föhn, Temperaturen in Grad und
              Schneehöhen gegen die Wetterchronik des Tags (Zone des Orts: Stadt, Vorland, Gebirge; Temperatur zur Uhrzeit des Strangs)
+  Bauform    Stil und Baustoff eines Bauwerks oder Hauses (Fachwerk, gotisch, Backstein, Schiefer …) und Geschosszahl gegen Gebäudeführer,
+             Bauwerksbuch, Hausbuch und die Sätze der Bände zum Ort (Bauwerk oder Adresse im Satz, sonst der Ort des Strangs)
   Alltag     bei den sieben: Essen, das sie laut Vollprofil nie essen; Fahrzeuge, die sie nicht fahren; Kaffee mit Milch bei „schwarz“;
              Mundart in der wörtlichen Rede: Marker bei „Hochdeutsch, ohne Dialekt“, Marker, die der Referenzsatz der Figur nicht hat
   Motorsport Startnummer, Team und Rennwagen einer Fahrerin oder eines Fahrers gegen die Starterfelder; Meister und Plätze der
@@ -67,6 +69,9 @@ STOPP = set("""Der Die Das Den Dem Des Ein Eine Einen Einem Einer Er Sie Es Wir 
 def lies(p):
     try: return open(p, encoding="utf-8").read()
     except OSError: return ""
+
+
+SATZ = re.compile(r"(?<=[.!?])(?<!\bSt\.)(?<!\bDr\.)(?<!\bNr\.)(?<!\bca\.)(?<!\bbzw\.)(?<!\bz\.)(?<!\bSr\.)(?<!\bHl\.)\s+(?=[A-ZÄÖÜ„])")   # nicht nach „St.“, „Dr.“ …
 
 
 def saetze(text):
@@ -374,7 +379,7 @@ def feuerwehr(zeilen):
         return info[i]
     for i, z in zeilen:
         if not z.strip(): continue
-        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+        for satz in SATZ.split(ohne_rede(z)):
             tok = re.findall(r"[\wäöüßÄÖÜéèëç/'.-]+", satz)
             for k, w in enumerate(tok):
                 if w not in vorn: continue
@@ -402,7 +407,7 @@ def wege(zeilen, ort):
         return out
     arten = ["bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer"]
     for i, z in zeilen:
-        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
+        for satz in SATZ.split(z):
             zt = ZEIT_RX.search(satz); wg = WEG_RX.search(satz)
             if not (zt or wg): continue
             orte = [n for n, _ in weltdb.im_text(satz, arten)]
@@ -454,7 +459,7 @@ def kleidung(zeilen):
     letzter = None
     for i, z in zeilen:
         if not z.strip() or z.startswith(">") or z.startswith("*"): continue
-        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+        for satz in SATZ.split(ohne_rede(z)):
             namen = [vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", satz) if w in vorn]
             if namen: letzter = namen[0] if len(set(namen)) == 1 else None
             p = letzter
@@ -527,7 +532,7 @@ def wetter(zeilen, ort, zeitpunkt):
         return bool(w["nebel_bis"]) and h is None
     for i, z in zeilen:
         if not z.strip() or z.startswith(">"): continue
-        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+        for satz in SATZ.split(ohne_rede(z)):
             if W_SCHNEIT.search(satz) and not W_NICHT_SCHNEIT.search(satz) and w["art"] not in ("Schnee", "Schneeregen"):
                 out.append((i, f"Wetter: Schneefall im Text – {kurz}"))
             if W_NEU.search(satz) and not w["neu"] and not vortag["neu"]:
@@ -577,6 +582,65 @@ def wetter(zeilen, ort, zeitpunkt):
     return list(dict.fromkeys(out))
 
 
+STILWORT = [  # (Muster im Text, Muster im Kanontext, Anzeige)
+    (r"Fachwerk\w*", r"fachwerk", "Fachwerk"), (r"\b(?:[Gg]otisch\w*|\w*[Gg]otik)\b", r"goti", "gotisch"),
+    (r"\b(?:[Rr]omanisch\w*|Romanik)\b", r"romani", "romanisch"), (r"\b[Bb]arock\w*", r"barock", "barock"),
+    (r"\bRenaissance\b", r"renaissance", "Renaissance"), (r"\bJugendstil\w*", r"jugendstil", "Jugendstil"),
+    (r"\b(?:Gründerzeit\w*|gründerzeitlich\w*)", r"gründerzeit", "Gründerzeit"), (r"\b(?:[Kk]lassizis\w*)", r"klassizis", "klassizistisch"),
+    (r"\b(?:Backstein\w*|Klinker\w*|Ziegelbau\w*)", r"backstein|klinker|ziegelbau|ziegelmauer", "Backstein"),
+    (r"\bSandstein\w*", r"sandstein", "Sandstein"), (r"\bGranit\w*", r"granit", "Granit"), (r"\bSchiefer\w*", r"schiefer", "Schiefer"),
+    (r"\bReet\w*", r"reet", "Reet"), (r"\bBeton\w*", r"beton", "Beton"), (r"\bBlock(?:haus|bau)\w*", r"blockhaus|blockbau", "Blockbau"),
+    (r"\b(?:Bruchstein\w*|Feldstein\w*)", r"bruchstein|feldstein", "Bruchstein")]
+BAUNOMEN = re.compile(r"\b(Haus|Häuser\w*|Cottage|Villa|Scheune|Stall|Hütte|Kate|Gebäude|Fassade\w*|Giebel\w*|Mauer\w*|Wand|Wände|Dach|Dächer|Turm|Türme|Kirche|Halle|Fachwerk\w*|Bau\b|Front)\b")
+STOCK = re.compile(r"(?i)\b(\d{1,2}|ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf)(?:stöckig\w*|geschossig\w*|\s+(?:Stockwerke|Geschosse|Etagen))\b")
+
+
+def bauform(zeilen, ort):
+    """Stil, Baustoff und Geschosse im Text gegen den Kanontext des genannten Bauwerks oder des Orts des Strangs."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return out
+    texte = {}
+    def text(i):
+        if i not in texte:
+            n = weltdb.ding(i)["name"] if weltdb.ding(i) else ""
+            texte[i] = (weltdb.bautext(i) + "\n" + weltdb.umfeld_text(re.sub(r"\s*\([^)]*\)$", "", n))).lower()
+        return texte[i]
+    ort_ids = []
+    for teil in [x.strip() for x in (ort or "").split(",")]:
+        for i in weltdb.finde(teil):
+            if (weltdb.ding(i) or {}).get("art") in ("bauwerk", "adresse", "platz", "hof", "betrieb"): ort_ids.append(i)
+    arten = ["bauwerk", "adresse"]
+    for i, z in zeilen:
+        if not z.strip() or z.startswith(">") or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in SATZ.split(ohne_rede(z)):
+            treffer = [(m, k, anz) for m, k, anz in STILWORT if re.search(m, satz)]
+            stock = STOCK.search(satz)
+            if not treffer and not stock: continue
+            ids = [j for _, j in weltdb.im_text(satz, arten)]
+            if not ids and BAUNOMEN.search(satz): ids = ort_ids[:1]
+            for j in ids[:2]:
+                t = text(j); name = weltdb.ding(j)["name"]
+                if len(t) < 40: continue
+                for m, k, anz in treffer:
+                    if re.search(r"(?i)" + m, satz) and not re.search(k, t):
+                        stil = db.execute("select wert from eigenschaft where id=? and schluessel='baustil'", (j,)).fetchone()
+                        out.append((i, f"Bauform: „{re.search(m, satz)[0]}“ bei {name} – nicht im Kanon zu diesem Ort" + (f"; laut Gebäudeführer: {stil[0][:120]}" if stil else "")))
+                if stock:
+                    g = db.execute("select wert from eigenschaft where id=? and schluessel='geschosse'", (j,)).fetchone() or \
+                        db.execute("""select e.wert from eigenschaft e join eigenschaft b on b.wert=e.id where b.id=? and b.schluessel='gf_bauwerk'
+                                      and e.schluessel='geschosse'""", (j,)).fetchone()
+                    if g:
+                        w = stock[1].lower(); n_ = int(w) if w.isdigit() else ZAHL.get(w, 1 if w == "ein" else 0)
+                        lo, hi = (int(x) for x in (g[0].split("–") + g[0].split("–"))[:2])
+                        if n_ and not lo - 1 <= n_ <= hi + 1:
+                            out.append((i, f"Bauform: {stock[0]} bei {name} – laut Gebäudeführer {g[0]} Geschosse"))
+    return list(dict.fromkeys(out))
+
+
 ESSEN = re.compile(r"(?i)\b(isst|aß|essen|probiert\w*|beißt|biss|kaut\w*|nimmt sich|schiebt sich|lädt sich|bestellt\w*|nascht|futtert)\b")
 NEGATION = re.compile(r"(?i)\b(kein\w*|nicht|nie|statt|sortiert\w* .{0,30}aus|schiebt .{0,40} zu|lässt .{0,30} liegen|rührt .{0,20} nicht)\b")
 VOR_NEG = r"(?i)\b(?:kein\w*|nicht|nie|ohne|statt)\s+(?:\S+\s+){0,2}"   # direkt vor dem Gegenstand
@@ -604,7 +668,7 @@ def alltag(zeilen):
     letzter = None
     for i, z in zeilen:
         if not z.strip() or z.startswith(">") or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
-        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+        for satz in SATZ.split(ohne_rede(z)):
             namen = [vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", satz) if w in vorn]
             if namen: letzter = namen[0] if len(set(namen)) == 1 else None
             p = letzter
@@ -715,10 +779,10 @@ def strang(zeilen, ort, tag=None):
     out = []
     for i, z in zeilen:
         if not z.strip() or z.startswith(">") or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
-        for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
+        for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

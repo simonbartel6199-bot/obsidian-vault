@@ -21,6 +21,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
   python3 weltdb.py rennen ["<Serie, Fahrer oder Team>"] [--seit/--bis JJJJ-MM-TT]   # Sitzungen am Ring, Ergebnisse bis zur Zeit der Geschichte
   python3 weltdb.py starter "<Serie, Fahrer oder Team>"   # Starterfelder: Nummer, Wagen, Klasse, Team, Fahrer, Alter, Kennung
+  python3 weltdb.py bauform "<Bauwerk oder Adresse>"   # Baujahre, Baustil, Material, Dach, Geschosse aus dem Gebäudeführer
   python3 weltdb.py alltag "<Name>" [XIV|Montag|Trinken …]   # Alltag, Essen, Fortbewegung, Eigenheiten, Stimme aus dem Vollprofil
   python3 weltdb.py wetter JJJJ-MM-TT [--uhr H:MM] [--ort "<Ort>"]   # Wetter des Tags aus der Wetterchronik (danach gerechnet),
                                              # Temperatur zur Uhrzeit, Zone des Orts (Stadt, Vorland, Gebirge)
@@ -47,6 +48,8 @@ Tabellen
   rennsitzung(serie, lauf, name, beginn, ende, art, klasse)   Qualifyings und Rennen aus dem Rennkalender
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
+  Bauform: Eigenschaften gf_von/gf_bis, baujahre, baustil, lage_text, material, dach, geschosse je Bauwerk (Gebäudeführer),
+           baustil und gf_absatz je Adresse mit eigenem Absatz; bautext(id) liefert den Kanontext zur Gestalt
   profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
                                            dazu Eigenschaften nie, tut_nicht, kaffee, marker, sprache, spricht_nicht
 """
@@ -461,6 +464,8 @@ def bauen(still=False):
     # der Geschichte, Meister und Platzierte der Vorsaison
     ms = motorsport_lesen(ding, aliase, eig, bez, dinge, K)
     for t, rows in ms.items(): c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows) if rows else None
+    # Bauform aus dem Gebäudeführer: Baujahre, Baustil, Material, Dach, Geschosse je Bauwerk, Stil einzelner Häuser (Adressen)
+    bauform_lesen(aliase, eig, dinge)
     # Alltag und Stimme der sieben (Vollprofile XI, XIII, XIV, XV): Absätze, Eigenheiten, Stimme; daraus nie (Essen), tut_nicht,
     # marker (Mundart laut Referenzsatz), sprache
     c.executemany("insert into profil values (?,?,?,?)", profil_lesen(aliase, eig))
@@ -1137,6 +1142,78 @@ def motorsport_lesen(ding, aliase, eig, bez, dinge, K):
     return out
 
 
+BAUSTOFFE = ["Kalkstein", "Sandstein", "Granit", "Backstein", "Klinker", "Bruchstein", "Feldstein", "Basalt", "Marmor", "Tuff", "Beton",
+             "Fachwerk", "Schiefer", "Tonziegel", "Kupfer", "Zink", "Reet", "Schindel", "Lärche", "Blockbau", "Naturstein"]
+DACHFORM = ["Satteldach", "Walmdach", "Krüppelwalmdach", "Mansarddach", "Mansardwalmdach", "Flachdach", "Pultdach", "Zeltdach", "Kuppel",
+            "Tonnendach", "Haube", "Turmhelm", "Staffelgiebel", "Treppengiebel"]
+ZAHLWORT = {"ein": 1, "eins": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7, "acht": 8, "neun": 9, "zehn": 10, "elf": 11, "zwölf": 12}
+
+
+def bauform_lesen(aliase, eig, dinge):
+    """Je Bauwerk des Gebäudeführers: gf_von/gf_bis (Zeilen), baujahre, baustil, lage_text (Kopfzeile), material, dach, geschosse (von–bis);
+    je Haus mit eigenem Absatz („**Hauptplatz 6.** Ein Haus der Weserrenaissance.“) baustil an der Adresse."""
+    t = _lies(os.path.join(B, "Gebaeudefuehrer.md")).split("\n")
+    adr = {a_: i for a_, i in aliase if i.startswith("FB-A")}
+    kopf = [(n, m[1]) for n, z in enumerate(t) for m in [re.match(r"^### ((?:ST|DK)-\d+|FB-B-\d+) · ", z)] if m]
+    ende = [n for n, z in enumerate(t) if re.match(r"^#{2,3} ", z)] + [len(t)]
+    for n, st in kopf:
+        if st not in dinge: continue
+        bis = next(e for e in ende if e > n)
+        teil = t[n:bis]; text = "\n".join(teil)
+        eig.extend(((st, "gf_von", str(n + 1)), (st, "gf_bis", str(bis))))
+        kz = next((z for z in teil[1:6] if z.startswith("*") and not z.startswith("**")), "")
+        if kz:
+            stuecke = [x.strip(" *") for x in kz.strip("*").split(" · ")]
+            if stuecke: eig.append((st, "baujahre", stuecke[0].replace("Baujahre ", "").replace("Baujahr ", "")))
+            if len(stuecke) > 1: eig.append((st, "baustil", stuecke[1]))
+            if len(stuecke) > 2: eig.append((st, "lage_text", stuecke[2]))
+        for w in BAUSTOFFE:
+            if re.search(r"(?i)" + w.lower(), text): eig.append((st, "material", w))
+        for w in DACHFORM:
+            if re.search(r"(?i)" + w.lower(), text): eig.append((st, "dach", w))
+        werte = []
+        for m in re.finditer(r"\|\s*Geschosse\s*\|\s*\**(\d+)(?:\s*[–-]\s*(\d+))?", text): werte += [int(m[1]), int(m[2] or m[1])]
+        for m in re.finditer(r"(?i)\b(\d+|" + "|".join(ZAHLWORT) + r")\s*(?:Geschosse|Vollgeschosse|Stockwerke)\b|\b(" + "|".join(ZAHLWORT) + r")geschossig", text):
+            w = (m[1] or m[2]).lower(); werte.append(int(w) if w.isdigit() else ZAHLWORT[w])
+        if werte: eig.append((st, "geschosse", f"{min(werte)}–{max(werte)}" if min(werte) != max(werte) else str(min(werte))))
+        stile = [x.strip() for x in re.split(r",| und |;", kz.strip("*").split(" · ")[1])] if kz and " · " in kz else []
+        for m in re.finditer(r"^\*\*([A-ZÄÖÜ][^*]*? \d{1,3}[a-z]?)\.\*\*\s*(.+)$", text, re.M):
+            a_ = adr.get(m[1].lower())
+            if not a_: continue
+            stil = next((x for x in sorted(stile, key=len, reverse=True) if x and x.lower() in m[2].lower()), None)
+            if stil: eig.append((a_, "baustil", stil))
+            eig.extend(((a_, "gf_absatz", m[2][:400]), (a_, "gf_bauwerk", st)))
+
+
+def umfeld_text(name, breite=1):
+    """Sätze aller Bände, die den Namen nennen, mit je einem Satz davor und danach (für Orte ohne eigenen Abschnitt)."""
+    db = verbindung(); out = []; n = name.lower()
+    for (text,) in db.execute("select text from abschnitt where lower(text) like ?", (f"%{n}%",)):
+        s_ = re.split(r"(?<=[.!?|])\s+", text)
+        for k, x in enumerate(s_):
+            if n in x.lower(): out.append(" ".join(s_[max(0, k - breite):k + breite + 1]))
+    return "\n".join(out)
+
+
+def bautext(i):
+    """Kanontext zur Gestalt eines Bauwerks oder einer Adresse: Abschnitt im Gebäudeführer, eigenes Bauwerksbuch, Hausbuch der Adresse."""
+    db = verbindung(); out = []
+    st = i
+    if i.startswith("FB-A"):
+        r = db.execute("select wert from eigenschaft where id=? and schluessel='gf_bauwerk'", (i,)).fetchone()
+        g = db.execute("select von from beziehung where zu=? and art='hat_adresse'", (i,)).fetchone()
+        st = (r and r[0]) or (g and g[0]) or i
+    w = dict(db.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('gf_von','gf_bis')", (st,)).fetchall())
+    if w:
+        z = _lies(os.path.join(B, "Gebaeudefuehrer.md")).split("\n"); out.append("\n".join(z[int(w["gf_von"]) - 1:int(w["gf_bis"])]))
+    for (q,) in db.execute("select wert from eigenschaft where id=? and schluessel='quelle' and wert like 'Bauwerksbuch%'", (st,)):
+        out.append(_lies(os.path.join(B, q + ".md")))
+    name = ding(i)["name"] if ding(i) else ""
+    hb = os.path.join(B, "Hausbuch_" + re.sub(r"[^\w]+", "_", name.replace("ß", "ss").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue")).strip("_") + ".md")
+    if os.path.exists(hb): out.append(_lies(hb))
+    return "\n".join(out)
+
+
 MARKER = ["nich", "dat", "wat", "mer", "e bissel", "gell", "lütt", "schnacken", "plietsch", "kiek", "ebbes", "ajo", "Grumbeere"]   # Projektblatt Dialog 1.2
 
 
@@ -1438,7 +1515,7 @@ def im_text(text, arten=None):
     if arten: sql += " and d.art in (%s)" % ",".join("?" * len(arten))
     for name, i in sorted(db.execute(sql, list(arten or [])), key=lambda x: -len(x[0])):
         if re.fullmatch(r"fb-[a-z]+-\d+", name): continue
-        for m in re.finditer(r"(?<![\w])" + re.escape(name) + r"(?![\w])", klein):
+        for m in re.finditer(r"(?<![\w-])" + re.escape(name) + r"(?![\w])", klein):   # nicht als Ende eines Bindestrichworts („Aubry-Ring“)
             if any(a <= m.start() < b for a, b in belegt): continue
             belegt.append((m.start(), m.end())); out.append((name, i)); break
     return out
@@ -1787,6 +1864,11 @@ if __name__ == "__main__":
         w = " ".join(a[1:]).lower()
         for r in verbindung().execute("select * from startplatz where lower(serie) like ? or lower(fahrer) like ? or lower(team) like ? order by serie, cast(nr as int)", (f"%{w}%",) * 3):
             print(f"{r['serie']} · #{r['nr']} · {r['wagen']}" + (f" · {r['klasse']}" if r['klasse'] else "") + f" · {r['team']} · {r['fahrer']}" + (f" ({r['alter_']})" if r['alter_'] else "") + (f" · {r['person']}" if r['person'] else ""))
+    elif a[0] == "bauform":
+        for i in finde(" ".join(a[1:]))[:3]:
+            print(f"{i} · {ding(i)['name']}")
+            for sch, w in verbindung().execute("select schluessel, group_concat(wert, ' · ') from eigenschaft where id=? and schluessel in ('baujahre','baustil','material','dach','geschosse','gf_absatz') group by schluessel", (i,)):
+                print(f"  {sch}: {w}")
     elif a[0] == "alltag":
         ids = finde(a[1]) if len(a) > 1 else []
         if not ids and len(a) > 1:   # Vorname der sieben
