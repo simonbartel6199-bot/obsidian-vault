@@ -14,7 +14,8 @@ Strangüberschrift *Ort · Uhrzeit*, Uhrzeit-Vermerk am Ende, ≥ 300 Wörter, V
 oder Tageslicht vor der Dämmerung oder nach ihrem Ende) · Nachrichtenblöcke (Format; gegen das Nachrichtenprotokoll:
 gleiche Uhrzeit und Absender → gleicher Wortlaut) · Präteritum außerhalb wörtlicher Rede (Hinweis) · Nachrichten im
 Fließtext (Hinweis) · in einer Feuerwache: Sätze mit „daneben/neben“ und Fahrzeugtyp gegen die Stellplatzbelegung (Hinweis) · Namen mit Vor- und Nachname, die nicht im Personenregister stehen (Hinweis) · Faktenabgleich je Strang gegen Hausbuch des Orts, Profile der
-Personen und Fuhrpark: Richtung, Größe, Bauart, Beginn, Alter, Einrichtung (Hinweis; `faktenabgleich.py`)."""
+Personen und Fuhrpark: Richtung, Größe, Bauart, Beginn, Alter, Einrichtung (Hinweis; `faktenabgleich.py`) · Erzählstand gegen alle
+Stränge der Geschichten: eine Person zur gleichen Zeit an zwei Orten, Weg zu kurz, Strang ohne Chronikeintrag (Hinweis; `weltdb.py`)."""
 import os, re, sys, json, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sport_gemeinsam as SG, sonne
@@ -171,6 +172,18 @@ def main(pfad, abschnitt_tag=None):
                 block = None
             if i is not None and re.match(r"^>\s*\*[^*]", z) is None and re.match(r"^>\s*\*\*", z) and not re.match(r"^>\s*\*\*[^*]+\*\*\s*·\s*\d", z):
                 melde("F", nr(i), "Nachrichtenkopf nicht im Format **Absender** · H:MM")
+    # Erzählstand: zwei Orte zugleich, Weg zu kurz (gegen alle anderen Stränge der Geschichten); im Vault auch Chronik ↔ Strang
+    try:
+        import weltdb
+        mk = re.search(r"Geschichten/([^/]+)/Kapitel (\d+)\.md$", os.path.abspath(pfad).replace(os.sep, "/"))
+        if mk and not abschnitt_tag:
+            for b in weltdb.erzaehlstand_pruefen(kapitel=f"{mk[1]}, Kapitel {int(mk[2])}"): melde("H", 0, b.replace("Erzählstand: ", "Erzählstand · "))
+        else:
+            kap = f"{mk[1]}, Kapitel {int(mk[2])}" if mk else "(Entwurf)"
+            ex = weltdb.aufenthalte_aus_text(roh if m else "## Text\n" + roh, kap, dt.date.fromisoformat(abschnitt_tag) if abschnitt_tag else None)
+            for b in weltdb.erzaehlstand_pruefen(extra=ex): melde("H", 0, b.replace("Erzählstand: ", "Erzählstand · "))
+    except Exception as e:
+        melde("H", 0, f"Erzählstand nicht geprüft ({e})")
     # Namen
     try:
         reg = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))["personen"]

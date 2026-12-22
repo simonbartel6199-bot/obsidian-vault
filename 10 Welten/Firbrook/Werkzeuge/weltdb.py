@@ -14,7 +14,10 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py wer "<Name>"             # alle Dinge, auf die ein Name passt (Mehrdeutigkeit sehen)
   python3 weltdb.py stand                    # Zahlen der Datenbank
   python3 weltdb.py geschichte ["<Name>"] [--bis "JJJJ-MM-TT HH:MM"] [--seit …]   # Chronik und Nachrichten nach Zeit, je Person
-  python3 weltdb.py wo "<Name>" [--zeit "JJJJ-MM-TT HH:MM"]                      # was zuletzt mit der Person erzählt ist, mit Ort
+  python3 weltdb.py wo "<Name>" [--zeit "JJJJ-MM-TT HH:MM"]                      # was zuletzt mit der Person erzählt ist, mit Ort,
+                                             # und ihre letzten Aufenthalte (Ort, von, bis, mit wem)
+  python3 weltdb.py anwesend "JJJJ-MM-TT HH:MM"   # wer laut Erzählstand zu dieser Zeit wo ist (Stränge und Chronik)
+  python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
   python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
@@ -28,7 +31,8 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py wetter JJJJ-MM-TT [--uhr H:MM] [--ort "<Ort>"]   # Wetter des Tags aus der Wetterchronik (danach gerechnet),
                                              # Temperatur zur Uhrzeit, Zone des Orts (Stadt, Vorland, Gebirge)
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
-                                             # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche) (nur melden)
+                                             # Adressen oder Ruhetagen, Familie (Altersabstand, Widersprüche),
+                                             # Erzählstand (zwei Orte zugleich, Weg zu kurz, Strang ohne Chronik) (nur melden)
 
 Im Code:  import weltdb; db = weltdb.verbindung()   # baut neu, wenn nötig
           weltdb.finde("Simon Bartel") -> [ID, ...]; weltdb.ding(ID) -> dict; weltdb.suche(...)
@@ -54,6 +58,11 @@ Tabellen
   kennzahl(nr, abschnitt, gegenstand, wert_text, wert, ungefaehr, einheit, fundstelle, band, kern)   Zahlenregister
   Bauform: Eigenschaften gf_von/gf_bis, baujahre, baustil, lage_text, material, dach, geschosse je Bauwerk (Gebäudeführer),
            baustil und gf_absatz je Adresse mit eigenem Absatz; bautext(id) liefert den Kanontext zur Gestalt
+  strang(kapitel, nr, zeile, ort, ort_id, beginn, ende, namen, woerter, chronik)   jeder Strang der Kapitel aller Geschichten
+  aufenthalt(person, von, bis, ort, ort_id, kapitel, strang, grund)   wer wann wo war: Beteiligte der Chronik (nicht am Telefon,
+                                           per Chat …) ab ihrer ersten Zeile bis zum Ende des Strangs; ohne Chronik die sieben
+                                           aus der Ereigniszeile (grund „ereigniszeile“)
+  chronikzuordnung(geschehen, zeit, kapitel, strang)   Chronikzeile → Strang (Zeitfenster, Ort im Text, Strangname); None = ohne Strang
   profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
                                            dazu Eigenschaften nie, tut_nicht, kaffee, marker, sprache, spricht_nicht
 """
@@ -168,6 +177,9 @@ def bauen(still=False):
     create table ausnahme(nr int, abschnitt text, element text, dokument text, regel text, grund text, datum text);
     create table ausnahme_anker(nr int, anker text, art text);
     create table kennzahl(nr int, abschnitt text, gegenstand text, wert_text text, wert real, ungefaehr int, einheit text, fundstelle text, band text, kern text);
+    create table strang(kapitel text, nr int, zeile int, ort text, ort_id text, beginn text, ende text, namen text, woerter int, chronik int);
+    create table aufenthalt(person text, von text, bis text, ort text, ort_id text, kapitel text, strang int, grund text);
+    create table chronikzuordnung(geschehen text, zeit text, kapitel text, strang int);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -487,7 +499,13 @@ def bauen(still=False):
     c.executemany("insert into wetter values (?,?,?,?,?,?,?,?,?,?,?)", wt)
     c.executemany("insert into wetter_fest values (?,?,?,?,?)", wf)
     # Lage auf dem Stadtplan (1 Einheit = 1 m, Nullpunkt oben links, Norden oben); nach den Adressen
-    c.executemany("insert into lage values (?,?,?,?)", karte_lesen(aliase, dinge))
+    lz = karte_lesen(aliase, dinge)
+    c.executemany("insert into lage values (?,?,?,?)", lz)
+    # Erzählstand: Stränge der Kapitel (Ort, Beginn, Ende), wer wann wo war (Chronik, sonst Ereigniszeile), Chronik → Strang
+    st, au_, zu = erzaehlstand_lesen(aliase, dinge, lz, K)
+    c.executemany("insert into strang values (?,?,?,?,?,?,?,?,?,?)", st)
+    c.executemany("insert into aufenthalt values (?,?,?,?,?,?,?,?)", au_)
+    c.executemany("insert into chronikzuordnung values (?,?,?,?)", zu)
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
@@ -1563,6 +1581,259 @@ def entfernung(a, b):
     return round(math.hypot(dx, dy)), richtung
 
 
+# ------------------------------------------------------------------ Erzählstand: Stränge der Kapitel und wer wann wo war
+
+_WT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+_MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+_KOPF = re.compile(r"^#{1,3} (?:" + "|".join(_WT) + r"), (\d{1,2})\. (" + "|".join(_MON) + r") (\d{4}) · (\d{1,2}):(\d{2}) Uhr\s*$")
+_STRANG = re.compile(r"^\*([^*]+?) · (?:(?:" + "|".join(_WT) + r"), (\d{1,2})\. (" + "|".join(_MON) + r") (\d{4}) · )?(\d{1,2}):(\d{2}) Uhr\*\s*$")
+_VERMERK = re.compile(r"^\*(\d{1,2}):(\d{2}) Uhr\.\*\s*$")
+NICHT_DA = re.compile(r"\((?:am |per |über |via )?(?:telefon|chat|funk|video|nachricht|sms|anruf)[^)]*\)|\b(?:per|am|über) (?:telefon|chat|funk|video)\b", re.I)
+ORT_ERSATZ = {"hauptwache": "feuerwache (kirchacker)"}   # Name in der Geschichte → Name des Dings in der Datenbank
+
+
+def straenge_aus(text, tag=None):
+    """Stränge eines Kapiteltexts (Teil unter „## Text“): [{nr, zeile, ort, beginn, ende, namen, woerter}].
+    Beginn und Ende als datetime; Ende aus dem Vermerk *H:MM Uhr.* (fehlt er: None); namen = Vornamen der Ereigniszeile.
+    tag: Datum für einen einzelnen Abschnitt ohne Kapitelüberschrift."""
+    m = re.search(r"^## Text[ \t]*$", text, re.M)
+    start = text[:m.start()].count("\n") + 1 if m else 1
+    zeilen = (text[m.end():] if m else text).split("\n")
+    bloecke, akt = [], []
+    for i, z in enumerate(zeilen):
+        if z.strip() == "---": bloecke.append(akt); akt = []; continue
+        akt.append((i + start, z))
+    bloecke.append(akt)
+    out, kbeginn = [], None
+    for blk in bloecke:
+        inhalt = [(i, z.strip()) for i, z in blk if z.strip()]
+        while inhalt and _KOPF.match(inhalt[0][1]):
+            k = _KOPF.match(inhalt[0][1]); tag = dt.date(int(k[3]), _MON.index(k[2]) + 1, int(k[1]))
+            kbeginn = dt.datetime.combine(tag, dt.time(int(k[4]), int(k[5]))); inhalt = inhalt[1:]
+            if inhalt and inhalt[0][1].startswith(("*POV", "POV")): inhalt = inhalt[1:]
+        if not inhalt: continue
+        s = _STRANG.match(inhalt[0][1])
+        if not s or not tag: continue
+        t = dt.date(int(s[4]), _MON.index(s[3]) + 1, int(s[2])) if s[2] else tag
+        beginn = dt.datetime.combine(t, dt.time(int(s[5]), int(s[6])))
+        if not s[2] and kbeginn and kbeginn.hour >= 12 and beginn.hour < 6: beginn += dt.timedelta(days=1)
+        namen = []
+        if len(inhalt) > 1 and inhalt[1][1].startswith("*Öffentlich:"):
+            namen = [p.split(":")[0].strip() for p in inhalt[1][1].strip("*").split(" · ")[1:]
+                     if ":" in p and re.fullmatch(r"[A-ZÄÖÜ][\wÄÖÜäöüßéèëç'-]+", p.split(":")[0].strip())]
+        v = _VERMERK.match(inhalt[-1][1]); ende = None
+        if v:
+            ende = dt.datetime.combine(beginn.date(), dt.time(int(v[1]), int(v[2])))
+            if ende < beginn: ende += dt.timedelta(days=1)
+        rumpf = " ".join(z for _, z in inhalt[2:-1] if not z.startswith(">"))
+        out.append({"nr": len(out) + 1, "zeile": inhalt[0][0], "ort": s[1].strip(), "beginn": beginn, "ende": ende,
+                    "namen": namen, "woerter": len(re.findall(r"[\wÄÖÜäöüß'’-]+", rumpf))})
+    return out
+
+
+def _ort_aufloesen(ort, orte, lagen, einzel):
+    """Ort einer Strangüberschrift → (id, (x, y) oder None): der erste Name im Text, bevorzugt einer mit Lage."""
+    kl = ort.lower()
+    for a, b in ORT_ERSATZ.items(): kl = re.sub(r"(?<![\w-])" + re.escape(a) + r"(?![\w])", b, kl)
+    treffer = []
+    for a, i in orte:
+        mm = re.search(r"(?<![\w-])" + re.escape(a) + r"(?![\w])", kl)
+        if mm and not any(p <= mm.start() < q for p, q, _ in treffer): treffer.append((mm.start(), mm.end(), i))
+    treffer.sort()   # der erste Name ist der genaueste („Blandovikastraße 3, Glenhaven“ → die Adresse)
+    if treffer: return treffer[0][2], next((lagen[i] for _, _, i in treffer if lagen.get(i)), None)
+    return einzel.get(kl), None
+
+
+def _wer_da(zelle, bes, personen):
+    """Personen einer Chronikzelle „Wer beteiligt war“, ohne die nur am Telefon, per Chat usw. Beteiligten."""
+    out = []
+    for t in re.split(r",|;| und ", re.sub(r"\*\([^)]*\)\*", "", zelle)):
+        if NICHT_DA.search(t): continue
+        t = re.sub(r"\([^)]*\)", "", t).strip().lower()
+        if not t: continue
+        j = bes.get(t) or personen.get(t) or bes.get(t.split()[0])
+        if j and j not in out: out.append(j)
+    return out
+
+
+def erzaehlstand_lesen(aliase, dinge, lage_zeilen, K):
+    """Tabellen strang, aufenthalt, chronikzuordnung aus den Kapiteln aller Geschichten und der Chronik."""
+    personen = {a: i for a, i in aliase if i.startswith("FB-P")}
+    arten = ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer", "raum", "organisation")
+    orte = sorted(((a, i) for a, i in set(aliase) if dinge.get(i, (0, ""))[1] in arten and len(a) >= 4
+                   and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a)), key=lambda x: -len(x[0]))
+    einzel = {a: i for a, i in aliase}
+    summe = {}
+    for i, x, y, _ in lage_zeilen: summe.setdefault(i, []).append((x, y))
+    lagen = {i: (sum(p[0] for p in v) / len(v), sum(p[1] for p in v) / len(v)) for i, v in summe.items()}
+    st_rows, auf_rows, zu_rows = [], [], []
+    straenge = {}
+    for pfad in sorted(glob.glob(os.path.join(GESCH, "*", "Kapitel *.md"))):
+        mk = re.search(r"Kapitel (\d+)\.md$", pfad)
+        kap = f"{os.path.basename(os.path.dirname(pfad))}, Kapitel {int(mk[1])}"
+        ss = straenge_aus(_lies(pfad))
+        for s in ss:
+            s["ort_id"], s["lage"] = _ort_aufloesen(s["ort"], orte, lagen, einzel)
+            s["da"] = {}
+        straenge[kap] = ss
+    # Chronik: jede Zeile dem Strang zuordnen, dessen Zeitfenster sie trifft (Ort im Text, Strangname unter den Vornamen)
+    for z in _lies(os.path.join(ERZ, "Chronik_Firbrook.md")).split("\n"):
+        if not z.startswith("| ") or z.startswith("| Datum"): continue
+        c = _zellen(z)
+        if len(c) < 7: continue
+        d = _datum(c[0]); um = re.match(r"(\d{1,2}):(\d{2})", c[1].strip())
+        if not d or not um: continue
+        t = dt.datetime.combine(d, dt.time(int(um[1]), int(um[2])))
+        strang, was, wer, kap = c[2].strip(), c[3].strip(), c[4], re.sub(r"\s*\*\([^)]*\)\*", "", c[6]).strip()
+        gid = K.hole("FB-C", f"{d.isoformat()}|{c[1].strip()}|{was[:80]}")
+        kandidaten = []
+        for s in straenge.get(kap, []):
+            bis = s["ende"] or s["beginn"] + dt.timedelta(minutes=30)
+            if not (s["beginn"] - dt.timedelta(minutes=2) <= t <= bis + dt.timedelta(minutes=2)): continue
+            p = 0
+            teile = [x for x in re.split(r"[,\s]+", s["ort"]) if len(x) >= 4]
+            if any(x.lower() in was.lower() for x in teile): p += 2
+            if s["namen"] and all(n in s["namen"] for n in re.split(r" und |, ", strang)): p += 1
+            if s["beginn"] == t: p += 1
+            kandidaten.append((p, -s["nr"], s))
+        s = max(kandidaten, key=lambda x: (x[0], x[1]))[2] if kandidaten else None
+        zu_rows.append((gid, t.strftime("%Y-%m-%d %H:%M"), kap, s["nr"] if s else None))
+        if s:
+            s.setdefault("chronik", 0); s["chronik"] += 1
+            for p_ in _wer_da(wer, _kapitel_besetzung(kap), personen): s["da"].setdefault(p_, t)
+    vor = {n.split()[0]: i for n, i in personen.items() if i in {personen.get(x.lower()) for x in SIEBEN}}
+    for kap, ss in straenge.items():
+        for s in ss:
+            ende = s["ende"] or s["beginn"] + dt.timedelta(minutes=15)
+            st_rows.append((kap, s["nr"], s["zeile"], s["ort"], s["ort_id"], s["beginn"].strftime("%Y-%m-%d %H:%M"),
+                            ende.strftime("%Y-%m-%d %H:%M"), ", ".join(s["namen"]), s["woerter"], s.get("chronik", 0)))
+            da = dict(s["da"]); grund = "chronik"
+            if not da:   # noch kein Chronikeintrag: die Vornamen der Ereigniszeile
+                grund = "ereigniszeile"
+                for n in s["namen"]:
+                    if vor.get(n.lower()): da[vor[n.lower()]] = s["beginn"]
+            for p_, ab in da.items():
+                auf_rows.append((p_, ab.strftime("%Y-%m-%d %H:%M"), ende.strftime("%Y-%m-%d %H:%M"), s["ort"], s["ort_id"], kap, s["nr"], grund))
+    return st_rows, auf_rows, zu_rows
+
+
+def _gleicher_ort(a, b):
+    """a, b: (ort, ort_id, lage). Gleich, wenn dieselbe Kennung, derselbe erste Teil des Namens oder unter 250 m."""
+    if a[1] and a[1] == b[1]: return True
+    if a[0].split(",")[0].strip().lower() == b[0].split(",")[0].strip().lower(): return True
+    if a[2] and b[2]:
+        import math
+        return math.hypot(a[2][0] - b[2][0], a[2][1] - b[2][1]) < 250
+    return False
+
+
+PUNKTARTEN = ("bauwerk", "adresse", "betrieb", "platz", "hof", "raum")   # Orte mit einem Punkt; Straßen und Viertel sind zu ausgedehnt
+
+
+def _lage_id(db, i, punkt=False):
+    """Lage eines Orts aus dem Erzählstand über lage() (folgt Adresse und liegt_an). punkt: nur Orte mit einem Punkt."""
+    if not i: return None
+    if punkt and (db.execute("select art from ding where id=?", (i,)).fetchone() or [""])[0] not in PUNKTARTEN: return None
+    return lage(i)
+
+
+def erzaehlstand_pruefen(kapitel=None, extra=None):
+    """Befunde zum Erzählstand. kapitel: nur Befunde, die dieses Kapitel berühren. extra: zusätzliche Aufenthalte
+    [(person, von, bis, ort, ort_id, kapitel, strang, grund)] (ein Abschnitt vor dem Zeigen); dann nur Befunde zu diesen."""
+    import math
+    db = verbindung(); out = []
+    nm = lambda j: (db.execute("select name from ding where id=?", (j,)).fetchone() or [j])[0]
+    hm = lambda s: s[11:]
+    if extra is None:
+        for kap, nr, ort, b in db.execute("select kapitel, nr, ort, beginn from strang where chronik=0 order by kapitel, nr"):
+            if kapitel and kap != kapitel: continue
+            out.append(f"Erzählstand: Strang ohne Chronikeintrag: {kap}, Strang {nr} ({ort}, {hm(b)}) – Chronik nachtragen")
+        for gid, t, kap in db.execute("select geschehen, zeit, kapitel from chronikzuordnung where strang is null"):
+            if kapitel and kap != kapitel: continue
+            if not db.execute("select 1 from strang where kapitel=?", (kap,)).fetchone(): continue
+            out.append(f"Erzählstand: Chronikeintrag ohne Strang: {t} „{nm(gid)[:70]}“ ({kap}) – Uhrzeit oder Strang prüfen")
+    auf = [tuple(r) for r in db.execute("select * from aufenthalt order by person, von")]
+    if extra:
+        neu_kap = {e[5] for e in extra}
+        auf = [r for r in auf if r[5] not in neu_kap] + list(extra)
+    je = {}
+    for r in auf: je.setdefault(r[0], []).append(r)
+    gemeldet = set()
+    for p, rs in je.items():
+        rs.sort(key=lambda r: (r[1], r[2]))
+        for k, a in enumerate(rs):
+            for b in rs[k + 1:]:
+                if b[1] >= a[2]: break
+                if (a[5], a[6]) == (b[5], b[6]): continue
+                la, lb = _lage_id(db, a[4]), _lage_id(db, b[4])
+                if _gleicher_ort((a[3], a[4], la), (b[3], b[4], lb)): continue
+                if extra is not None and a not in extra and b not in extra: continue
+                if kapitel and kapitel not in (a[5], b[5]): continue
+                key = (p, a[5], a[6], b[5], b[6])
+                if key in gemeldet: continue
+                gemeldet.add(key)
+                out.append(f"Erzählstand: {nm(p)} zur gleichen Zeit an zwei Orten: {a[3]} {hm(a[1])}–{hm(a[2])} ({a[5]}, Strang {a[6]}) "
+                           f"und {b[3]} ab {hm(b[1])} ({b[5]}, Strang {b[6]})")
+        for a, b in zip(rs, rs[1:]):
+            if (a[5], a[6]) == (b[5], b[6]) or b[1] < a[2]: continue
+            la, lb = _lage_id(db, a[4], True), _lage_id(db, b[4], True)
+            if not la or not lb or _gleicher_ort((a[3], a[4], la), (b[3], b[4], lb)): continue
+            if extra is not None and a not in extra and b not in extra: continue
+            if kapitel and kapitel not in (a[5], b[5]): continue
+            d = math.hypot(la[0] - lb[0], la[1] - lb[1])
+            luecke = (dt.datetime.fromisoformat(b[1]) - dt.datetime.fromisoformat(a[2])).total_seconds() / 60
+            weg = d * 1.3   # Straße statt Luftlinie
+            if luecke < weg / 833:   # selbst mit 50 km/h im Schnitt nicht zu schaffen
+                out.append(f"Erzählstand: Weg zu kurz für {nm(p)}: {a[3]} bis {hm(a[2])} → {b[3]} ab {hm(b[1])}: {luecke:.0f} min für "
+                           f"Luftlinie {d:.0f} m (Weg etwa {weg / 1000:.1f} km); mit 50 km/h im Schnitt {weg / 833:.1f} min, mit 30 km/h "
+                           f"{weg / 500:.0f} min, zu Fuß {weg / 80:.0f} min ({b[5]}, Strang {b[6]})")
+    return out
+
+
+def aufenthalte_aus_text(text, kapitel, tag=None):
+    """Aufenthalte aus einem Kapiteltext, der (noch) nicht in der Datenbank steht: je Strang die sieben, deren Vorname in
+    der Ereigniszeile steht (vor dem Chronikeintrag gibt es keine andere Quelle für Anwesende)."""
+    db = verbindung(); out = []
+    vor = {n.split()[0].lower(): (finde(n) or [None])[0] for n in SIEBEN}
+    arten = ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer", "raum", "organisation")
+    for s_ in straenge_aus(text, tag):
+        kl = s_["ort"]
+        for a, b in ORT_ERSATZ.items(): kl = re.sub(r"(?i)(?<![\w-])" + re.escape(a) + r"(?![\w])", b, kl)
+        tr = sorted(((s_["ort"].lower().find(n) if n in s_["ort"].lower() else kl.lower().find(n), i) for n, i in im_text(kl, arten)))
+        oid = tr[0][1] if tr else None
+        ende = s_["ende"] or s_["beginn"] + dt.timedelta(minutes=15)
+        for n in s_["namen"]:
+            if vor.get(n.lower()):
+                out.append((vor[n.lower()], s_["beginn"].strftime("%Y-%m-%d %H:%M"), ende.strftime("%Y-%m-%d %H:%M"), s_["ort"], oid,
+                            kapitel, s_["nr"], "ereigniszeile"))
+    return out
+
+
+def anwesend(zeit):
+    """Wer laut Erzählstand zur Zeit „JJJJ-MM-TT HH:MM“ wo ist: {ort: [(name, von, bis, kapitel, strang, grund)]}."""
+    db = verbindung(); out = {}
+    for p, von, bis, ort, oid, kap, nr, grund in db.execute("select * from aufenthalt where von <= ? and bis >= ? order by ort, von", (zeit, zeit)):
+        n = (db.execute("select name from ding where id=?", (p,)).fetchone() or [p])[0]
+        out.setdefault(ort, []).append((n, von, bis, kap, nr, grund))
+    return out
+
+
+def aufenthalte(name, bis=None):
+    """Aufenthalte einer Person nach Zeit: [(von, bis, ort, kapitel, strang, grund, mit)]."""
+    db = verbindung(); ids = finde(name)
+    if not ids:
+        ids = list({p for (p,) in db.execute("select distinct person from aufenthalt")
+                    if (db.execute("select name from ding where id=?", (p,)).fetchone() or [""])[0].lower().replace("dr. ", "").split()[0] == name.lower().strip()})
+    out = []
+    for p in ids:
+        for von, bis_, ort, kap, nr, grund in db.execute("select von, bis, ort, kapitel, strang, grund from aufenthalt where person=? order by von", (p,)):
+            if bis and von > bis: continue
+            mit = [n for (n,) in db.execute("""select d.name from aufenthalt a join ding d on d.id=a.person
+                    where a.kapitel=? and a.strang=? and a.person<>? order by d.name""", (kap, nr, p))]
+            out.append((von, bis_, ort, kap, nr, grund, mit))
+    return sorted(out)
+
+
 SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
 
 
@@ -1961,6 +2232,8 @@ def pruefen():
     out += ausnahmen_pruefen()
     # 14 Zahlenregister: Kürzel der Fundstellen (Summen prüft die Nachtprüfung, Werte gegen die Bände die Kanonrevision S1)
     out += kennzahlen_pruefen()
+    # 15 Erzählstand: zwei Orte zugleich, Weg zu kurz, Strang ohne Chronik, Chronik ohne Strang
+    out += erzaehlstand_pruefen()
     # Was eine Ausnahme deckt, ist kein Befund; es bleibt in GEDECKT sichtbar
     global GEDECKT
     GEDECKT = [(b, g) for b in out for g in [gedeckt(b)] if g]
@@ -2074,6 +2347,23 @@ if __name__ == "__main__":
         else:
             zeit_, art, text, wie, wer, orte, i = g[-1]
             print(f"zuletzt erzählt {zeit_} ({wie}): {text[:160]}" + (f" · Ort: {', '.join(orte)}" if orte else ""))
+        au = aufenthalte(name, zeit)
+        if au:
+            print("Aufenthalte (Erzählstand):")
+            for von, bis, ort, kap, nr, grund, mit in au[-6:]:
+                print(f"- {von} bis {bis[11:]} · {ort} · {kap}, Strang {nr}" + (f" · mit {', '.join(mit)}" if mit else "")
+                      + (" · nur laut Ereigniszeile" if grund == "ereigniszeile" else ""))
+    elif a[0] == "anwesend":
+        zeit = " ".join(a[1:3]) if len(a) > 2 else a[1]
+        aw = anwesend(zeit)
+        if not aw: print("zu dieser Zeit ist niemand erzählt")
+        for ort, leute in aw.items():
+            print(f"{ort} ({leute[0][3]}, Strang {leute[0][4]}, {leute[0][1][11:]}–{leute[0][2][11:]}): " + ", ".join(x[0] for x in leute))
+    elif a[0] == "straenge":
+        db = verbindung(); kap = " ".join(a[1:])
+        for r in db.execute("select kapitel, nr, ort, beginn, ende, namen, woerter, chronik from strang order by kapitel, nr"):
+            if kap and kap not in r[0]: continue
+            print(f"{r[0]} · {r[1]:>2} · {r[3]}–{r[4][11:]} · {r[2]} · {r[5] or '–'} · {r[6]} Wörter · {r[7]} Chronikeinträge")
     else: print(__doc__)
 
 
