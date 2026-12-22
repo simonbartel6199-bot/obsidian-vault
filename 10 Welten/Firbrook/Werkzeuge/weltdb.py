@@ -26,7 +26,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
   python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
   python3 weltdb.py betrieb "JJJJ-MM-TT HH:MM"   # was zu dieser Zeit fährt: Straßenbahn, Linie E, RE, RB, Seilbahn
-  python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
+  python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Weg und Zeit zu Fuß und mit dem Auto auf dem Straßennetz
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
@@ -1434,8 +1434,11 @@ def ausnahmen_lesen(aliase, dinge):
             if len(x.strip()) >= 4: a_.setdefault(x.strip(" .").lower(), "wort")
         for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]{5,}", el):
             if w not in AU_STOPP: a_.setdefault(w.lower(), "wort")
-        for k_ in re.findall(r"Kapitel (\d+)", c_[1]): a_[f"kapitel {int(k_)}"] = "code"   # Ausnahmen in Geschichten: Kapitel und Strang
-        for k_ in re.findall(r"Strang (\d+)", c_[1]): a_[f"strang {int(k_)}"] = "code"
+        kp, st_ = re.findall(r"Kapitel (\d+)", c_[1]), re.findall(r"Strang (\d+)", c_[1])   # Ausnahmen in Geschichten
+        for k_ in kp:
+            if st_:   # Kapitel und Strang zusammen: deckt nur diesen Strang
+                for s__ in st_: a_[f"kapitel {int(k_)}, strang {int(s__)}"] = "code"
+            else: a_[f"kapitel {int(k_)}"] = "code"
         anker += [(nr, x, art) for x, art in sorted(a_.items())]
     return out, anker
 
@@ -1728,6 +1731,18 @@ def lage(name):
     return None
 
 
+def weg(a, b, art="auto"):
+    """Weg auf dem Straßennetz des Stadtplans (wege.py) zwischen zwei Dingen, Kennungen oder Punkten (x, y):
+    {weg_m, min, luft_m, anschluss_m} oder None. art "auto" (Tempo nach Straßenart, freie Fahrt) oder "fuss"."""
+    pa = a if isinstance(a, tuple) else lage(a); pb = b if isinstance(b, tuple) else lage(b)
+    if not pa or not pb: return None
+    try:
+        sys.path.insert(0, HIER); import wege
+        return wege.weg(pa, pb, art)
+    except Exception:
+        return None
+
+
 def entfernung(a, b):
     """Luftlinie in Metern und Himmelsrichtung von a nach b, oder None."""
     pa, pb = lage(a), lage(b)
@@ -1940,11 +1955,19 @@ def erzaehlstand_pruefen(kapitel=None, extra=None):
             if kapitel and kapitel not in (a[5], b[5]): continue
             d = math.hypot(la[0] - lb[0], la[1] - lb[1])
             luecke = (dt.datetime.fromisoformat(b[1]) - dt.datetime.fromisoformat(a[2])).total_seconds() / 60
-            weg = d * 1.3   # Straße statt Luftlinie
-            if luecke < weg / 833:   # selbst mit 50 km/h im Schnitt nicht zu schaffen
+            wa = weg(tuple(la), tuple(lb), "auto")
+            if wa:   # Straßennetz: schnellster Weg mit dem Auto bei freier Fahrt
+                if luecke + 1 < wa["min"]:   # Uhrzeiten der Geschichte sind auf die Minute gerundet
+                    wf = weg(tuple(la), tuple(lb), "fuss")
+                    out.append(f"Erzählstand: Weg zu kurz für {nm(p)}: {a[3]} bis {hm(a[2])} → {b[3]} ab {hm(b[1])}: {luecke:.0f} min; "
+                               f"Weg auf dem Stadtplan {wa['weg_m'] / 1000:.1f} km, mit dem Auto bei freier Fahrt {wa['min']:.0f} min"
+                               + (f", zu Fuß {wf['min']:.0f} min ({wf['weg_m'] / 1000:.1f} km)" if wf else "") + f" ({b[5]}, Strang {b[6]})")
+                continue
+            weg_ = d * 1.3   # ohne Netz: Straße statt Luftlinie
+            if luecke < weg_ / 833:   # selbst mit 50 km/h im Schnitt nicht zu schaffen
                 out.append(f"Erzählstand: Weg zu kurz für {nm(p)}: {a[3]} bis {hm(a[2])} → {b[3]} ab {hm(b[1])}: {luecke:.0f} min für "
-                           f"Luftlinie {d:.0f} m (Weg etwa {weg / 1000:.1f} km); mit 50 km/h im Schnitt {weg / 833:.1f} min, mit 30 km/h "
-                           f"{weg / 500:.0f} min, zu Fuß {weg / 80:.0f} min ({b[5]}, Strang {b[6]})")
+                           f"Luftlinie {d:.0f} m (Weg etwa {weg_ / 1000:.1f} km); mit 50 km/h im Schnitt {weg_ / 833:.1f} min, mit 30 km/h "
+                           f"{weg_ / 500:.0f} min, zu Fuß {weg_ / 80:.0f} min ({b[5]}, Strang {b[6]})")
     return out
 
 
@@ -2139,8 +2162,13 @@ def halte_bei(ort, n=2):
     if not p: return []
     db = verbindung(); out = []
     for name, ls, x, y in db.execute("select name, linien, x, y from halt where x is not null"):
-        d = math.hypot(x - p[0], y - p[1]); out.append((name, ls, round(d), round(d * 1.3 / 80)))
-    return sorted(out, key=lambda r: r[2])[:n]
+        d = math.hypot(x - p[0], y - p[1]); out.append((name, ls, round(d), round(d * 1.3 / 80), (x, y)))
+    out = sorted(out, key=lambda r: r[2])[:max(n + 2, 4)]
+    neu = []
+    for name, ls, d, mi, xy in out:   # Fußweg auf dem Straßennetz, wo es ihn gibt
+        w = weg(tuple(p), xy, "fuss")
+        neu.append((name, ls, d, max(1, round(w["min"])) if w else mi))
+    return sorted(neu, key=lambda r: (r[3], r[2]))[:n]
 
 
 def fahrt(a, b, zeit=None):
@@ -3027,7 +3055,11 @@ if __name__ == "__main__":
         teile = " ".join(a[1:]).split(" -- ") if " -- " in " ".join(a[1:]) else a[1:3]
         e = entfernung(teile[0], teile[1]) if len(teile) == 2 else None
         if not e: print("keine Lage auf dem Stadtplan")
-        else: print(f"Luftlinie {e[0]} m nach {e[1]}; zu Fuß rund {round(e[0] * 1.3 / 80)} min, mit dem Auto rund {max(1, round(e[0] * 1.4 / 500))} min (Richtwerte)")
+        else:
+            print(f"Luftlinie {e[0]} m nach {e[1]}")
+            for art, wort in (("fuss", "zu Fuß"), ("auto", "mit dem Auto bei freier Fahrt")):
+                w = weg(teile[0], teile[1], art)
+                print(f"{wort}: {w['weg_m'] / 1000:.1f} km, {w['min']:.0f} min (Straßennetz des Stadtplans)" if w else f"{wort}: keine Verbindung im Netz")
     elif a[0] == "termine":
         ort = a[a.index("--ort") + 1] if "--ort" in a else None
         ab = a[a.index("--ab") + 1] if "--ab" in a else None

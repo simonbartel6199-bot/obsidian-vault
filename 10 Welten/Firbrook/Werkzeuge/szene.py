@@ -619,7 +619,13 @@ def stand_teil(figs, t, ort):
             luecke = (t - dt.datetime.fromisoformat(bis_)).total_seconds() / 60
             if pa and pb:
                 d = math.hypot(pa[0] - pb[0], pa[1] - pb[1])
-                zeile += f"; bis hierher {d / 1000:.1f} km Luftlinie, {luecke:.0f} min seit dem Strang"
+                wf, wa = weltdb.weg(tuple(pa), tuple(pb), "fuss"), weltdb.weg(tuple(pa), tuple(pb), "auto")
+                if wf or wa:
+                    zeile += "; bis hierher " + ", ".join(x for x in (
+                        f"zu Fuß {wf['weg_m'] / 1000:.1f} km, {wf['min']:.0f} min" if wf else "",
+                        f"mit dem Auto {wa['min']:.0f} min" if wa else "") if x) + f"; {luecke:.0f} min seit dem Strang"
+                else:
+                    zeile += f"; bis hierher {d / 1000:.1f} km Luftlinie, {luecke:.0f} min seit dem Strang"
         out.append(zeile)
         # Kleidung des Tages: Stränge dieses Tages, in denen sie anwesend war
         schrank = [(n.lower(), n) for (n,) in db.execute("select d.name from beziehung r join ding d on d.id=r.zu where r.von=? and r.art='besitzt'", (f["id"],))]

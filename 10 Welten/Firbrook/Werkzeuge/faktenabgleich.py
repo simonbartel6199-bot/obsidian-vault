@@ -14,7 +14,7 @@ wo beide etwas Unvereinbares sagen:
   Alter      „ist neunzehn“, „(19)“, „19 Jahre“ bei einer Person gegen ihr Alter laut Datenbank
   Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
   Dialog     Spitzname im falschen Mund; Sie zwischen Leuten, die sich duzen (Netz, Familie, Organisation)
-  Wege       „zehn Minuten zu Fuß“, „2 km“ zwischen zwei Orten gegen die Luftlinie auf dem Stadtplan
+  Wege       „zehn Minuten zu Fuß“, „2 km“ zwischen zwei Orten gegen den Weg auf dem Straßennetz (wege.py), sonst die Luftlinie
   Kleidung   Kleidungsstück und Farbe bei einer Figur gegen ihren Kleiderschrank (verbindlich und vollständig); Jacke, Weste,
              Mütze, Mantel ohne Beschreibung reichen; Dienst- und Einsatzkleidung ausgenommen
   Wetter     Schneefall, Regen, Neuschnee, Nebel, klarer oder bedeckter Himmel, Sonne, Sturm und Föhn, Temperaturen in Grad und
@@ -418,15 +418,29 @@ def wege(zeilen, ort):
             e = weltdb.entfernung(orte[0], orte[1])
             if not e: continue
             luft, richtung = e
+            kl = satz.lower()
+            art = "fuss" if any(k in kl for k in ("zu fuß", "gehen", "läuft", "laufen", "spazier")) else (
+                "auto" if any(k in kl for k in ("mit dem auto", "fährt", "fahrt", "mit dem wagen")) else None)
+            netz = weltdb.weg(orte[0], orte[1], art) if art else None
+            if zt and netz:   # Straßennetz des Stadtplans: Fußweg 4,8 km/h, Auto bei freier Fahrt
+                w = zt[1].lower(); minuten = int(w) if w.isdigit() else ZAHL.get(w, 1 if w in ("ein", "eine") else 0)
+                if minuten and (minuten + 1 < netz["min"] * 0.75 or minuten > netz["min"] * 1.5 + 3):
+                    out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {minuten} min {'zu Fuß' if art == 'fuss' else 'mit dem Auto'}, "
+                                   f"auf dem Stadtplan {netz['weg_m'] / 1000:.1f} km, etwa {netz['min']:.0f} min"))
+                zt = None
             if zt:
                 w = zt[1].lower(); minuten = int(w) if w.isdigit() else ZAHL.get(w, 1 if w in ("ein", "eine") else 0)
-                kl = satz.lower(); tempo = next((v for k, v in TEMPO.items() if k in kl), None)
+                tempo = next((v for k, v in TEMPO.items() if k in kl), None)
                 if tempo and minuten and luft > tempo * minuten * 1.15:
                     out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {minuten} min, Luftlinie laut Stadtplan schon {luft} m (≈ {round(luft / tempo)} min oder mehr)"))
             if wg:
                 meter = float(wg[1].replace(",", ".")) * (1000 if wg[2] in ("km", "Kilometer") else 1)
+                wn = netz or weltdb.weg(orte[0], orte[1], "fuss")
                 if meter < luft * 0.85:
-                    out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {wg[0]}, Luftlinie laut Stadtplan {luft} m"))
+                    out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {wg[0]}, Luftlinie laut Stadtplan {luft} m"
+                                   + (f", Weg {wn['weg_m'] / 1000:.1f} km" if wn else "")))
+                elif wn and meter > 400 and abs(meter - wn["weg_m"]) > 0.4 * wn["weg_m"]:
+                    out.append((i, f"Weg {orte[0]} – {orte[1]}: Text {wg[0]}, auf dem Stadtplan {wn['weg_m'] / 1000:.1f} km"))
     return out
 
 
