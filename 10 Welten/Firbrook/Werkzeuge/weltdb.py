@@ -1987,6 +1987,84 @@ def erzaehlstand_pruefen(kapitel=None, extra=None):
     return out
 
 
+SPANNE = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s*(?:bis|–|-)\s*(\d{1,2})(?::(\d\d))?\s*Uhr")
+GRUND = re.compile(r"(?i)\b(?:Alarm\w*|alarmiert|Melder|Einsatz\w*|krank\w*|Fieber|Grippe|im Bett|frei\b|freie[nm]? (?:Tag|Nachmittag|Vormittag)|"
+                   r"Urlaub|Ferien|Auftrag|geschickt|schickt|vertritt|Vertretung|abgesagt|fällt aus|ausgefallen|Hausbesuch|Pause|Mittag\w*|"
+                   r"Feierabend|Schluss|zu(?:gemacht| hat)|geschlossen|Besorgung|unterwegs|Termin|Notfall|Ruhetag)\b")
+
+
+def kalender_soll(pid, zeit):
+    """Feste Termine einer Person zur Zeit (persönlicher Terminkalender, nur mit Uhrzeit von–bis):
+    [(was, ort, von, bis, regel)]."""
+    db = verbindung(); out = []
+    if isinstance(zeit, str): zeit = dt.datetime.fromisoformat(zeit)
+    tag = zeit.date().isoformat()
+    for i, was in db.execute("""select t.id, d.name from termin_tag t join beziehung b on b.von=t.id and b.art='termin_von' and b.zu=?
+                                join ding d on d.id=t.id where t.datum=?""", (pid, tag)):
+        e = {k: v for k, v in db.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('regel','ort')", (i,))}
+        m = SPANNE.search(e.get("regel", ""))
+        if not m: continue
+        von = dt.datetime.combine(zeit.date(), dt.time(int(m[1]), int(m[2] or 0)))
+        bh = int(m[3]); bis = dt.datetime.combine(zeit.date(), dt.time(bh % 24, int(m[4] or 0)))
+        if bis <= von: bis += dt.timedelta(days=1)
+        if von <= zeit < bis: out.append((was, e.get("ort", ""), von, bis, e.get("regel", "")))
+    return out
+
+
+def _ort_punkt(text):
+    """Lage des ersten Orts mit einem Punkt, der in einem Ortstext genannt ist („Boutique Maëlle, Untertorstraße 18“)."""
+    for n, i in im_text(text, PUNKTARTEN):
+        p = lage(i)
+        if p: return i, p
+    return None, None
+
+
+def _strang_text(kapitel, nr):
+    db = verbindung()
+    r = db.execute("select zeile from strang where kapitel=? and nr=?", (kapitel, nr)).fetchone()
+    m = re.match(r"(.+), Kapitel (\d+)$", kapitel or "")
+    if not r or not m: return ""
+    pfad = os.path.join(WELT, "Geschichten", m[1], f"Kapitel {int(m[2]):03d}.md")
+    zz = _lies(pfad).split("\n"); out = []
+    for z in zz[r[0] - 1:]:
+        if z.strip() == "---" and out: break
+        out.append(z)
+    return "\n".join(out)
+
+
+def kalender_pruefen(kapitel=None, extra=None, text=None):
+    """Hinweise: eine der sieben ist laut persönlichem Terminkalender zu einer festen Zeit (von–bis) an einem anderen Ort
+    erzählt, und weder der Strang noch die Chronik des Tages nennen einen Grund (Alarm, Einsatz, krank, frei, Auftrag …).
+    Keine Fehler: eine Abweichung mit Grund ist gewollt (Simon, 22.12.2026)."""
+    db = verbindung(); out = []
+    nm = lambda j: (db.execute("select name from ding where id=?", (j,)).fetchone() or [j])[0]
+    sieben = {i for n in SIEBEN for i in finde(n)}
+    auf = list(extra) if extra is not None else [tuple(r) for r in db.execute("select * from aufenthalt order by person, von")]
+    for p, von, bis, ort, oid, kap, nr, _ in auf:
+        if p not in sieben or (kapitel and kap != kapitel): continue
+        soll = kalender_soll(p, von)
+        if not soll: continue
+        pi = lage(oid) if oid else None
+        if text is not None:   # Abschnitt vor dem Zeigen: der Block des Strangs (Blöcke mit Strangüberschrift, in Folge)
+            bl = [b_ for b_ in re.split(r"\n---[ \t]*\n", text) if re.search(r"^\*[^*]+ · .*\d{1,2}:\d{2} Uhr\*\s*$", b_, re.M)]
+            st = bl[nr - 1] if 0 < nr <= len(bl) else text
+        else: st = _strang_text(kap, nr)
+        for was, sort, sv, sb, regel in soll:
+            si, sp = _ort_punkt(sort)
+            if not sp: continue   # „wechselnd“, „auf dem Dorfplatz“: kein Ort zum Vergleichen
+            if (si and si == oid) or (pi and _gleicher_ort((ort, oid, pi), (sort, si, sp))): continue
+            if ort.split(",")[0].strip().lower() in sort.lower(): continue
+            tag = von[:10]
+            chronik = " ".join(t_ for (t_,) in db.execute("""select distinct d.name from beziehung b join ding d on d.id=b.zu and b.art='beteiligt_an'
+                       join eigenschaft e on e.id=d.id and e.schluessel='datum' join eigenschaft u on u.id=d.id and u.schluessel='uhrzeit'
+                       where b.von=? and d.art='geschehen' and e.wert=? and printf('%05s', u.wert)<=?""", (p, tag, von[11:])))
+            g = GRUND.search(st) or GRUND.search(chronik)
+            if g: continue
+            out.append(f"Kalender: {nm(p)} laut Terminkalender {sv:%H:%M}–{sb:%H:%M} „{was[:50]}“ ({sort.split(',')[0]}), erzählt "
+                       f"{von[11:]} {ort} ({kap}, Strang {nr}); kein Grund im Strang oder in der Chronik des Tages – Hinweis, kein Fehler")
+    return out
+
+
 def aufenthalte_aus_text(text, kapitel, tag=None):
     """Aufenthalte aus einem Kapiteltext, der (noch) nicht in der Datenbank steht: je Strang die sieben, deren Vorname in
     der Ereigniszeile steht (vor dem Chronikeintrag gibt es keine andere Quelle für Anwesende)."""
@@ -3046,6 +3124,7 @@ def pruefen():
     out += kennzahlen_pruefen()
     # 15 Erzählstand: zwei Orte zugleich, Weg zu kurz, Strang ohne Chronik, Chronik ohne Strang
     out += erzaehlstand_pruefen()
+    out += kalender_pruefen()
     # 16 Nahverkehr: Zahl der Haltestellen, Linien ohne Beschreibung, große Lücken im Linienweg
     out += nahverkehr_pruefen()
     # 17 Öffnungszeiten: Ruhetag gegen Öffnungsangabe

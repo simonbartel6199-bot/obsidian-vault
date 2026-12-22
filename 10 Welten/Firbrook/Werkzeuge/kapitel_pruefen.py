@@ -177,13 +177,14 @@ def main(pfad, abschnitt_tag=None):
         import weltdb
         mk = re.search(r"Geschichten/([^/]+)/Kapitel (\d+)\.md$", os.path.abspath(pfad).replace(os.sep, "/"))
         if mk and not abschnitt_tag:
-            for b in weltdb.erzaehlstand_pruefen(kapitel=f"{mk[1]}, Kapitel {int(mk[2])}"):
+            for b in weltdb.erzaehlstand_pruefen(kapitel=f"{mk[1]}, Kapitel {int(mk[2])}") + weltdb.kalender_pruefen(kapitel=f"{mk[1]}, Kapitel {int(mk[2])}"):
                 g = weltdb.gedeckt(b)
                 melde("H", 0, b.replace("Erzählstand: ", "Erzählstand · ") + (f" · gedeckt: Ausnahmenregister {g[0][1]}" if g else ""))
         else:
             kap = f"{mk[1]}, Kapitel {int(mk[2])}" if mk else "(Entwurf)"
             ex = weltdb.aufenthalte_aus_text(roh if m else "## Text\n" + roh, kap, dt.date.fromisoformat(abschnitt_tag) if abschnitt_tag else None)
-            for b in weltdb.erzaehlstand_pruefen(extra=ex): melde("H", 0, b.replace("Erzählstand: ", "Erzählstand · "))
+            for b in weltdb.erzaehlstand_pruefen(extra=ex) + weltdb.kalender_pruefen(extra=ex, text=roh):
+                melde("H", 0, b.replace("Erzählstand: ", "Erzählstand · ").replace("Kalender: ", "Kalender · "))
     except Exception as e:
         melde("H", 0, f"Erzählstand nicht geprüft ({e})")
     # Namen

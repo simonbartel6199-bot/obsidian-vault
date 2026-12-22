@@ -662,6 +662,8 @@ def stand_teil(figs, t, ort):
                     w = mk[1].lower(); treffer = [n for low, n in schrank if w in low or re.sub(r"(en|n|s|e)$", "", w) in low]
                     eintrag = f"{mk[1]} ({kap_.split(',')[-1].strip()}, Strang {nr_}{ueber})" + (f" → {treffer[0][:50]}" if len(treffer) == 1 else "")
                     if eintrag not in gesehen: gesehen.append(eintrag)
+        for was, sort, sv, sb, _ in weltdb.kalender_soll(f["id"], t):   # Auskunft, kein Befund (Simon, 22.12.2026)
+            out.append(f"  - Laut Terminkalender jetzt: {was} ({sv:%H:%M}–{sb:%H:%M}) · {sort}")
         kopf_ = [g for g in gesehen if g.startswith(vorname(f) + ":")]
         rest_ = [g for g in gesehen if g not in kopf_]
         if gesehen: out.append(f"  - Kleidung heute: " + " · ".join(kopf_ + rest_[-10:]))
