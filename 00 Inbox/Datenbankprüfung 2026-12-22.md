@@ -12,22 +12,16 @@ tags: [pruefbericht, datenbank]
 |---|---|---|
 | 1 Links | 0 | 0 |
 | 2 Werkzeuge | 0 | 0 |
-| 3 Verknüpfungen | 0 | 10 |
+| 3 Verknüpfungen | 0 | 4 |
 | 4 Vollständigkeit | 0 | 179 |
 | 5 Aus der Geschichte | 0 | 0 |
 
 ## 3 Verknüpfungen
 
-- Brauch Großer Weihnachtsbaum der Stadt: keine Zeile im Terminkalender
 - Brauch Weihnachtsessen auf der Rettungswache: keine Zeile im Terminkalender
-- Fest Nikolaustag: keine Zeile im Terminkalender
 - Fest Weihnachtsessen der Stadtwerke: keine Zeile im Terminkalender
 - Fest Weihnachtsfeier der Polizeiinspektion: keine Zeile im Terminkalender
-- Veranstaltung Adventszirkus: keine Zeile im Terminkalender
-- Veranstaltung Laternenführung auf der Burg: keine Zeile im Terminkalender
-- Veranstaltung Rennen auf der Rennstrecke: keine Zeile im Terminkalender
 - Verein Firbrook Pipe Band: kein Mitglied
-- Vereinsbrauch Schweigeminute für die Toten von 1994: keine Zeile im Terminkalender
 
 ## 4 Vollständigkeit
 

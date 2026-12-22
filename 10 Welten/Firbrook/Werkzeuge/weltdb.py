@@ -355,7 +355,7 @@ def bauen(still=False):
             for abschnitt, regel, was, rest in termine.lesen(datei):
                 i = K.hole("FB-T", f"{datei}|{abschnitt}|{was[:80]}")
                 ding(i, "termin", was.split(":")[0][:120], datei)
-                eig.extend(((i, "regel", regel), (i, "abschnitt", abschnitt), (i, "kalender", quelle)))
+                eig.extend(((i, "regel", regel), (i, "abschnitt", abschnitt), (i, "kalender", quelle), (i, "text", was)))
                 if quelle == "persönlich":
                     p = [x for x in dinge.values() if x[1] == "person" and x[2] == abschnitt]
                     if p: bez.append((i, "termin_von", p[0][0], datei))
@@ -376,6 +376,19 @@ def bauen(still=False):
         # „Herbstmarkt mit Käsepreis“ → Käsepreis (Name ab 8 Zeichen als ganzes Wort in der Kalenderzeile)
         k = next((k for k in sorted(feste, key=len, reverse=True) if len(k) >= 8 and re.search(r"(?<![\wäöüß])" + re.escape(k) + r"(?![\wäöüß])", nl)), None)
         if k: bez.append((i, "termin_von", feste[k], "Name in der Zeile"))
+    # Was so noch ohne Termin ist: alle Wörter des Namens ab 5 Buchstaben (Wortanfang ohne Endung) in Text, Regel und Ort einer Kalenderzeile
+    # („Großer Weihnachtsbaum der Stadt“ ↔ „… stellt den großen Weihnachtsbaum der Stadt …“; „Adventszirkus“ ↔ „… dazu der Adventszirkus“)
+    verbunden = {z for _, a_, z, _ in bez if a_ == "termin_von"}
+    tt = {}
+    for j, k_, w in eig:
+        if j in dinge and dinge[j][1] == "termin" and k_ in ("text", "regel", "ort"): tt[j] = tt.get(j, "") + " " + w.lower()
+    for f_, (_, art, n, _) in list(dinge.items()):
+        if art not in ("fest", "brauch", "veranstaltung", "vereinsbrauch") or f_ in verbunden: continue
+        worte = [w.lower()[:max(5, len(w) - 2)] for w in re.findall(r"[\wäöüßÄÖÜ]{5,}", n)]   # Wortanfang ohne die letzten zwei Buchstaben (großer/großen)
+        if not worte or (len(worte) == 1 and len(n) < 8): continue
+        for j, txt in tt.items():
+            if all(re.search(r"(?<![\wäöüß])" + re.escape(w), txt) for w in worte):
+                bez.append((j, "termin_von", f_, "Wörter des Namens"))
 
     # Betriebe (Läden, Gasthäuser, Werkstätten …) aus den Viertel-, Orts- und Themenbänden, Vereine aus dem Buch der kleinen Vereine
     betriebe_lesen(ding, aliase, eig, bez, dinge, K)
