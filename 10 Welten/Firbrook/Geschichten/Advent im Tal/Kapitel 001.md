@@ -440,7 +440,7 @@ Die Patientin kommt herein, Mitte siebzig, ehemals Orgelbauerin, wie Simon weiß
 
 „Ich sag Ihnen gar nichts“, sagt Simon. „Ich erzähle Ihnen, was ich letzte Nacht gemacht habe. Dann kommt es von hinten.“
 
-Er krempelt die Ärmel bis zum Ellbogen hoch, wie vor jeder Arbeit am Patienten, und der kleine Leuchtturm auf dem Unterarm kommt zum Vorschein. Er tastet die Vene, die Haut ist kühl, die Hand der Frau liegt locker in seiner, und er fängt an zu erzählen, ruhig, mit den kurzen Sätzen, die er für solche Momente hat: dass nachts der Melder gepiept habe, wegen einer Mülltonne am Eannaplatz, und dass der Wirt dort im Hausschuh Tee angeboten habe.
+Er krempelt die Ärmel bis zum Ellbogen hoch, wie vor jeder Arbeit am Patienten, und der Leuchtturm-Sleeve auf dem rechten Arm kommt zum Vorschein. Er tastet die Vene, die Haut ist kühl, die Hand der Frau liegt locker in seiner, und er fängt an zu erzählen, ruhig, mit den kurzen Sätzen, die er für solche Momente hat: dass nachts der Melder gepiept habe, wegen einer Mülltonne am Eannaplatz, und dass der Wirt dort im Hausschuh Tee angeboten habe.
 
 „Im Hausschuh?“
 
