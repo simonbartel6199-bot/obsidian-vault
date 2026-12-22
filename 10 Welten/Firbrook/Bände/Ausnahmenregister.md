@@ -71,6 +71,7 @@
 | Peugeot TotalEnergies mit dem Peugeot 9X8 in der WEC 2027 | `Starterfelder.md`, Kapitel 7 | Realismus: Peugeot ist im November 2026 aus der WEC ausgestiegen | Peugeot bleibt in der Welt dabei (Auftraggeber) | 10.12.2026 |
 | Echte Serien, Hersteller, Teams und Fahrer der großen Serien (IMSA, WEC, GTWC, IGTC) | `Rennkalender.md`; `Starterfelder.md`, Kapitel 6–9 | reale Namen nur im Vorbildband | die großen Serien kommen so zum Ring, wie es sie gibt (Auftraggeber) | 10.12.2026 |
 | Ford Racing mit dem Ford GT41 (#66, #67) und McLaren United AS mit dem McLaren MCL-HY (#95) in der GTP-Klasse der IMSA 2027 | `Starterfelder.md`, Kapitel 6 | Realismus: beide Hypercars fahren 2027 nur in der WEC | mehr GTP-Wagen beim Lauf am Ring (Auftraggeber) | 10.12.2026 |
+| Jahreshauptübung 2027 am 2. Oktober statt am 4. Samstag im September (25.09.2027) | `Organisationsband_Feuerwehr.md`, Kapitel 14, Übungskalender | Formel in Kapitel 11: 4. Samstag im September | am 25. und 26.09.2027 ist das Saisonfinale der Tourenwagen am Ring, Simon Bartel fährt (Auftraggeber) | 22.12.2026 |
 
 ## 6 · Bände
 
@@ -99,7 +100,7 @@
 | Ob hinter der Kluft im tiefsten Stollen von Candlewick noch Silber liegt | `Oeffentliches_Netz.md` 3.3 und 5; `Geschichtsbuch.md`, Die Mettenschicht; `Ortsband_Candlewick.md` 2 | Lücken im Kanon werden geschlossen | die Sage lebt davon, dass es keiner weiß; **kein Befund** | 10.12.2026 |
 | Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt | `Oeffentliches_Netz.md` 2.3 und 5; `Themenband_Infrastruktur.md` | Lücken im Kanon werden geschlossen | die Frage entscheidet der Stadtrat bis 2038; **kein Befund** | 10.12.2026 |
 | Wem die Ruine *Caisteal Nèill* wirklich gehört; offiziell niemandem | `Oeffentliches_Netz.md` 3.2 und 5; `Ortsband_Neelville.md` 2 | Lücken im Kanon werden geschlossen | gewollt (Auftraggeber); die Ortsgemeinde lässt führen, Fitz-Néel bezahlt das Burgfest, wem sie gehört, bleibt offen; **kein Befund** | 10.12.2026 |
-| Objekt der Jahreshauptübung 2027; im Dienstplan steht „Objekt wird in der Geschichte festgelegt“ | `Organisationsband_Feuerwehr.md`, Dienstplan 2027, 25.09.2027 | Lücken im Kanon werden geschlossen; keine Arbeitsvermerke im Kanon | gewollt (Auftraggeber); das Objekt entsteht mit der Geschichte, der Satz steht so, damit es nicht als offener Punkt gilt; **kein Befund** | 13.12.2026 |
+| Objekt der Jahreshauptübung 2027; im Dienstplan steht „Objekt wird in der Geschichte festgelegt“ | `Organisationsband_Feuerwehr.md`, Dienstplan 2027, 02.10.2027 | Lücken im Kanon werden geschlossen; keine Arbeitsvermerke im Kanon | gewollt (Auftraggeber); das Objekt entsteht mit der Geschichte, der Satz steht so, damit es nicht als offener Punkt gilt; **kein Befund** | 13.12.2026 |
 
 ## 8 · Geschichten
 

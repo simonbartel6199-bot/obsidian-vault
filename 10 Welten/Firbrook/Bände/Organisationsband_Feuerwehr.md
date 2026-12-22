@@ -951,10 +951,10 @@ Was fehlt, wird bis zur Eröffnung behoben; die Wehrleitung geht am Eröffnungst
 | 07.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | GAMS und Grundlagen Gefahrstoffeinsatz |
 | 08.09.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | wechselnd | Begehung Kloster mit Hochschule, Roter Turm, Schulzentrum |
 | 14.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Fahrzeugkunde 5: GW-L und GW-Boot |
-| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung |
-| 25.09.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | Objekt wird in der Geschichte festgelegt |
-| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung |
-| 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 3 |
+| 21.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Gelände im Tal | Bewegungsfahrt 3 |
+| 28.09.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Vorbereitung Jahreshauptübung |
+| 02.10.2027 | Samstag | Jahreshauptübung | 14:00 | wechselndes Objekt | Objekt wird in der Geschichte festgelegt |
+| 05.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Nachbesprechung Jahreshauptübung |
 | 12.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Solaranlagen und Batteriespeicher, mit Fachberater |
 | 13.10.2027 | Mittwoch | Gemeinsame Übung beider Wachen | ab 19:30 | Fachwerkgassen | FwDV 3 und 10, Übung 4 |
 | 19.10.2027 | Dienstag | Übungsabend Hauptwache | ab 19:30 | Hauptwache | Schornsteinbrand und Brand im Fachwerk |
