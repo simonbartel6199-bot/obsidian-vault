@@ -1,11 +1,7 @@
 {
- "commit": "62ae5d9dd42bb26653829482d6d2d653818562f0",
- "datum": "2026-12-21",
+ "commit": "c57eb23e869cf9789a81e069c8c1fe4b9fd9dc43",
+ "datum": "2026-12-22",
  "befunde": [
-  "0721fefefca6",
-  "737a7f2d628a",
-  "77696b46e3e5",
-  "c2daaed4d73e",
-  "ef8f1a6bf548"
+  "c094739ca7f2"
  ]
 }
