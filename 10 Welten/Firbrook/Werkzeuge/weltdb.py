@@ -1905,6 +1905,33 @@ def fahrzeug_status(zeit):
     return out
 
 
+def gelaeut(zeit, fenster=30):
+    """Was die Kathedrale zwischen zeit−fenster und zeit+fenster Minuten läutet oder spielt (Bauwerksbuch Kathedrale,
+    Läuteordnung und Glockenspiel; Messen aus dem Terminkalender): [(datetime, was)]. Auslegung des Werkzeugs: Angelus
+    täglich 7, 12 und 18 Uhr; Stundenschlag der Nikolausglocke nach dem Nikolausruf zu jeder vollen Stunde."""
+    if isinstance(zeit, str): zeit = dt.datetime.fromisoformat(zeit)
+    von, bis = zeit - dt.timedelta(minutes=fenster), zeit + dt.timedelta(minutes=fenster)
+    out = []; db = verbindung()
+    tage = {von.date(), bis.date()}
+    for d in sorted(tage):
+        advent = _advent1(d.year) <= d <= dt.date(d.year, 12, 24)
+        for h in range(24):
+            t = dt.datetime.combine(d, dt.time(h))
+            out.append((t, f"Nikolausruf und Stundenschlag ({h % 12 or 12} Schläge)"))
+        for h in (7, 12, 18): out.append((dt.datetime.combine(d, dt.time(h)), "Angelus, vier Gebetsglocken im Nordturm"))
+        out.append((dt.datetime.combine(d, dt.time(12)), "Glockenspiel: Lied nach dem Kirchenjahr"))
+        if advent: out.append((dt.datetime.combine(d, dt.time(18)), "Glockenspiel: Weihnachtslieder, etwa 15 Minuten"))
+        if (d.month, d.day) == (12, 25): out.append((dt.datetime.combine(d, dt.time(0)), "Heilige Nacht: alle 16 Glocken, zehn Minuten"))
+        if (d.month, d.day) == (1, 1): out.append((dt.datetime.combine(d, dt.time(0)), "Neujahr: das ganze Hauptgeläut"))
+        if (d.month, d.day) == (5, 9): out.append((dt.datetime.combine(d, dt.time(12)), "Grundsteintag: die Iantumaraglocke allein"))
+        for n, u in db.execute("""select d.name, t.uhrzeit from termin_tag t join ding d on d.id=t.id where t.datum=? and t.ort like '%Kathedrale%'
+                                  and (d.name like '%esse%' or d.name like '%ochamt%' or d.name like '%ottesdienst%' or d.name like '%ette%')""", (d.isoformat(),)):
+            if re.match(r"\d{1,2}:\d\d", u or ""):
+                t = dt.datetime.combine(d, dt.time(int(u.split(":")[0]), int(u.split(":")[1]))) - dt.timedelta(minutes=15)
+                out.append((t, f"Messglocken, 15 Minuten vor „{n[:40]}“"))
+    return sorted((t, w) for t, w in out if von <= t <= bis)
+
+
 _VG = None
 
 

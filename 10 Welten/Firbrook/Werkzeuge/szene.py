@@ -581,6 +581,15 @@ def oeffnung_teil(t, ort):
         return [f"*(Öffnungszeiten nicht gelesen: {e})*"]
 
 
+def glocken_teil(t):
+    """Was die Kathedrale eine halbe Stunde um die Szene läutet (Läuteordnung, `weltdb.gelaeut`)."""
+    try:
+        import weltdb
+        return [f"- {x:%H:%M} {w}" for x, w in weltdb.gelaeut(t, 30)]
+    except Exception:
+        return []
+
+
 def preise_teil(ort):
     """Preise der Bände für den Ort der Szene (und die Räume und Betriebe darin)."""
     try:
@@ -745,6 +754,7 @@ def paket(zeit, ort, figuren):
              "## Nahverkehr (Haltestellenregister, Themenband Nahverkehr; `weltdb.py fahrt` für Wege)", *nahverkehr_teil(t, ort), "",
              *(["## Wehr (Einsatzchronik)", *wehr_teil(t, ort), ""] if wehr_teil(t, ort) else []),
              *(["## Preise am Ort (Bände)", *preise_teil(ort), ""] if preise_teil(ort) else []),
+             *(["## Glocken der Kathedrale (± 30 Minuten)", *glocken_teil(t), ""] if glocken_teil(t) else []),
              "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 

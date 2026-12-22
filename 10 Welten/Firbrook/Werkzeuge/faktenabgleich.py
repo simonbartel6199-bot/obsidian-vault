@@ -1029,6 +1029,38 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+GLOCKE = re.compile(r"(?i)glocke|geläut|glockenspiel|\bläuten|\bläutet|nikolausruf|angelus")
+SCHLAEGE = {"eins": 1, "ein": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7, "acht": 8, "neun": 9, "zehn": 10,
+            "elf": 11, "zwölf": 12}
+
+
+def glocken(zeilen, ort, zeitpunkt=None):
+    """Glocken im Text gegen die Läuteordnung der Kathedrale (`weltdb.gelaeut`): Glocken läuten oder schlagen, obwohl in den
+    15 Minuten um die Zeit des Strangs nichts läutet; „schlägt zwölf“ zur falschen Stunde. Nur Glocken der Stadt (Kathedrale
+    genannt oder keine andere Kirche); ohne wörtliche Rede und andere Zeiten."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import weltdb
+        nah = weltdb.gelaeut(zeitpunkt, 15)
+    except Exception:
+        return []
+    out = []
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            if not GLOCKE.search(s) or re.search(r"\b(?:Kloster|Blockkirche|Feldkirche|weiße[n]? Kirche|Rathaus|Uhrenturm|Kapelle|Schlitten|Tür|Laden|Fahrrad|"
+                                                  r"morgen|gestern|früher|wird|würde|erinnert|denkt|Melder|Telefon|Handy)\b", s): continue
+            m = re.search(r"\bschläg\w*\s+(?:die\s+)?(eins|ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf|\d{1,2})\b", s)
+            if m:
+                n_ = int(m[1]) if m[1].isdigit() else SCHLAEGE[m[1]]
+                if not any(t.minute == 0 and (t.hour % 12 or 12) == n_ % 12 or (n_ == 12 and t.hour % 12 == 0) for t, _ in weltdb.gelaeut(zeitpunkt, 40)):
+                    out.append((i, f"Glocken: schlägt {m[1]} im Text, um {zeitpunkt:%H:%M} schlägt die Nikolausglocke {', '.join(w for _, w in nah if 'Stundenschlag' in w) or 'nicht'}"))
+                continue
+            if re.search(r"\b(?:läuten|läutet|Geläut|klingen|schlagen|schlägt|spielt)\b", s) and not nah:
+                out.append((i, f"Glocken: läuten im Text, laut Läuteordnung der Kathedrale um {zeitpunkt:%H:%M} (±15 min) nichts"))
+    return out
+
+
 LUFTIG = re.compile(r"\b(?:T-Shirt|Shirt|Shorts|kurze[nr]? Hose|Sandalen|Flip-Flops|Tanktop|Top\b|Crop-\w*|Trägerkleid|Sommerkleid|barfuß|ärmellos|Badeanzug|Bikini)")
 WARM = re.compile(r"\b(?:Daunenjacke|Wintermantel|Wintermütze|Handschuhe|Fäustlinge|Thermo\w*|Pudelmütze|Schneehose|Skijacke)")
 DRAUSSEN = re.compile(r"\b(?:draußen|im Schnee|auf der Straße|über den Platz|auf dem Platz|vor die Tür|vor der Tür|hinaus|im Freien|unter freiem|"
@@ -1244,7 +1276,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag) + glocken(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
