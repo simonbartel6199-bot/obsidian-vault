@@ -244,6 +244,7 @@
 ### Chronik
 
 - Nach jedem Kapitel, mit Datum, Uhrzeit, Strang und Kapitel: was in der Geschichte passiert ist. **Strang** = die Figur, deren Strang die Szene erzählt (bei zwei Geschwistern beide, z. B. „Rhiannon und Cilian“). Zeilen nach Uhrzeit sortiert, nicht nach Strang. Rücksprünge der Uhrzeit zwischen Strängen im Kapitel sind gewollt. Grundlage dafür, was die Figuren später wissen können ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]).
+- **Eine Zeile je Wissensstück.** „Wer beteiligt war“ nennt nur, wer es danach weiß; wer nur anwesend war, steht dort nicht. Was nicht alle im Strang erfahren, bekommt eine eigene Zeile.
 - Am Tagesende der Rückblick als Kapitelende (11).
 - Mitgeschrieben im Ordner Erzählgrundlagen: [[Chronik_Firbrook|Chronik]], [[Einsatzchronik_Firbrook|Einsatzchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]], [[Sportchronik_Firbrook|Sportchronik]].
 

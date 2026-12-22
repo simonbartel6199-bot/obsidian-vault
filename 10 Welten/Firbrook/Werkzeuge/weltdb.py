@@ -2401,6 +2401,8 @@ def sprechstunden_lesen(dinge, eig):
             if von is None or bis is None: continue
             if bis < von: bis += 12
             satz = text[max(0, text.rfind(".", 0, m.start()) + 1):text.find(".", m.end()) + 1].strip()
+            zu_ = re.search(r"[^.]*\b(?:Wochenende|Heiligabend)\b[^.]*\bhat die Praxis zu\.", text)   # „Am Wochenende und an Heiligabend hat die Praxis zu.“
+            if zu_: satz = (satz + " " + zu_[0].strip())[:300]
             out.append((i, name, json.dumps([([0, 1, 2, 3, 4], von * 60, bis * 60, "", False)]), satz[:300], band, "Sprechstunde"))
             break
     return out
@@ -2627,6 +2629,8 @@ def offen(name, zeit):
             if any(re.search(r"Weihnachtstag und an Neujahr geschlossen", t) for _, t, _ in rows): return False, f"{ft}: geschlossen ({rows[0][2]})"
         ruhe = [w for (w,) in db.execute("select wert from eigenschaft where id=? and schluessel='ruhetag'", (i,))]
         if ruhe and _WTAG.get(ruhe[0]) == wt and not ft: return False, f"Ruhetag {ruhe[0]}"
+        if rows and tag.month == 12 and tag.day == 24 and any(re.search(r"Heiligabend\b[^.]*\b(?:zu|geschlossen)\b", t_) for _, t_, _ in rows):
+            return False, f"Heiligabend: geschlossen ({rows[0][2]})"
         if rows:
             passend = []
             alle_r = [r for regeln, _, _ in rows for r in json.loads(regeln)]

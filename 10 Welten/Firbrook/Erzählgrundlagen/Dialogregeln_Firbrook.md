@@ -56,6 +56,7 @@
 
 - Niemand spricht über etwas, bei dem er nicht dabei war, wenn er es nicht von irgendwoher wissen kann.
 - Drei Fragen vor jedem Satz, der Wissen voraussetzt: War sie dabei? Hat es ihr jemand erzählt oder geschrieben? Ist es öffentlich bekannt? Dreimal Nein → sie weiß es nicht.
+- Dabei gewesen heißt: in der Chronikzeile unter „Wer beteiligt war“. Im Strang anwesend zu sein reicht nicht.
 - Öffentlich bekannt ist, was in den Medien des Tals lief: Firbrook Herald, Firbrook Woche, Antenne Firwater, Kanal 9 ([[Projektblatt_Dialog_Firbrook#5 · Öffentliche Medien|Projektblatt Dialog, Kapitel 5]]).
 - Eigenes Viertel oder Dorf: weiß man. Ein Viertel oder Dorf weiter: erfährt man über jemanden; wer es erzählt hat, ist in der Szene oder davor erkennbar.
 - Wer wem was geschrieben hat: [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]]; was geschehen ist: [[Chronik_Firbrook|Chronik]] (beides für die Anwesenden im Szenenpaket).

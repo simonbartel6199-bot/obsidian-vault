@@ -63,7 +63,7 @@ Valérie ist Fachärztin für Allgemeinmedizin. Nach dem Abitur an den MacCorquo
 
 Ihr Tag: Um halb acht ist sie in der Praxis, von acht bis zwölf Sprechstunde, mittags eine halbe Stunde am Schreibtisch mit Brot und Briefen. Am Nachmittag, von zwei bis gegen fünf, fährt sie mit der Rollenden Praxis in ein Dorf: montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, montags bis donnerstags mit Simon, freitags allein. Donnerstags macht sie vor der Sprechstunde die Visite im Pflegeheim, dem Haus am Eannaplatz. Rezepte gehen an die Apotheke im Versorgungszentrum.
 
-Erreichbar ist sie in der Sprechstunde über den Empfang, nachmittags über das Telefon der Rollenden Praxis, abends nicht; für Notfälle in der Nacht gibt es den Rettungsdienst, und sie besteht darauf. Am Wochenende hat die Praxis zu. Einmal im Quartal steht die Rollende Praxis einen Nachmittag in der Werkstatt; dann fährt sie mit dem eigenen Auto ins Dorf und packt das Nötigste in zwei Taschen.
+Erreichbar ist sie in der Sprechstunde über den Empfang, nachmittags über das Telefon der Rollenden Praxis, abends nicht; für Notfälle in der Nacht gibt es den Rettungsdienst, und sie besteht darauf. Am Wochenende und an Heiligabend hat die Praxis zu. Einmal im Quartal steht die Rollende Praxis einen Nachmittag in der Werkstatt; dann fährt sie mit dem eigenen Auto ins Dorf und packt das Nötigste in zwei Taschen.
 
 ### V · Herkunft und Familie
 

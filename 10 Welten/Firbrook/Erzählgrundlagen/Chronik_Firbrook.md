@@ -14,6 +14,8 @@
 
 **Stränge.** Die Spalte Strang nennt die Figur, deren Strang die Szene erzählt. Die Zeilen stehen nach Uhrzeit, damit man sieht, wo Stränge zusammenlaufen. Im Kapitel erzählt jeder Strang ein Stück am Stück; springt die Uhrzeit zwischen zwei Strängen zurück, ist das gewollt.
 
+**Wer beteiligt war** nennt nur, wer danach weiß, was in der Zeile steht. Erfahren nicht alle Anwesenden dasselbe, bekommt jedes Wissensstück eine eigene Zeile.
+
 ---
 
 | Datum | Uhrzeit | Strang | Was geschehen ist | Wer beteiligt war | Berührte Dokumente | Kapitel |
