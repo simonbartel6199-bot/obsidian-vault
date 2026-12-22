@@ -211,6 +211,12 @@ def bauen(still=False):
 
     # Personen: Kennungen aus personen_ids.json
     pid = json.load(open(os.path.join(HIER, "personen_ids.json"), encoding="utf-8"))
+    try:
+        _pj = json.load(open(os.path.join(HIER, "personen.json"), encoding="utf-8"))
+        _pj = _pj.get("personen", _pj) if isinstance(_pj, dict) else _pj
+        text_von = {x["name"]: x.get("text", "") for x in _pj if isinstance(x, dict) and x.get("name")}
+    except Exception:
+        text_von = {}
     for p in pid["personen"]:
         if p.get("status") not in (None, "aktiv"): continue
         ding(p["id"], "person", p["name"], p.get("notiz", ""))
@@ -218,6 +224,8 @@ def bauen(still=False):
         if ohne != p["name"] and " " in ohne: aliase.append((ohne.lower(), p["id"]))
         if p.get("geburtsjahr"): eig.append((p["id"], "geburtsjahr", str(p["geburtsjahr"])))
         if p.get("rolle"): eig.append((p["id"], "rolle", p["rolle"]))
+        elif text_von.get(p["name"]):   # Eintrag ohne Rolle im Kopf („**Ronja Albrecht (28)** — ihre Freundin aus dem Studium, …“): erster Satzteil
+            eig.append((p["id"], "rolle", re.split(r"[,.;]", text_von[p["name"]], 1)[0].strip()[:80]))
         if p.get("zeit"): eig.append((p["id"], "zeit", p["zeit"]))
     person_nach_notiz = {p.get("notiz"): p["id"] for p in pid["personen"]}
 
@@ -532,6 +540,7 @@ def bauen(still=False):
     aussen = {}
     for r in ("Nord", "Ost", "Süd", "West"):
         j = K.hole("FB-G", f"außengebiet {r.lower()}"); ding(j, "zone", f"Außengebiet {r}"); aussen[r] = j
+        eig.append((j, "liegt_in", "[[Firbrook]]"))
         aliase.append((f"außengebiete {r.lower()}", j)); gebiete[f"außengebiet {r.lower()}"] = j
     alle_saetze = [x for d_ in glob.glob(os.path.join(B, "*.md")) if not os.path.basename(d_).startswith("Vorbild")
                    for x in re.split(r"(?<=[.;])\s+|\n", _lies(d_)) if "Außengebiet" in x]
@@ -773,7 +782,7 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
     # Mitglieder: fett genannte Personen im Abschnitt des Vereins
     akt = None
     for z in text.split("\n"):
-        h = re.match(r"^###\s+(.+?)\s*$", z)
+        h = re.match(r"^#{3,4}\s+(.+?)\s*$", z)   # auch Abteilungen („#### Firbrook Pipe Band“ unter der Gälischen Gesellschaft)
         if h: akt = vereine.get(h[1].strip()); continue
         if re.match(r"^##\s", z): akt = None; continue
         if not akt: continue
@@ -1405,6 +1414,8 @@ KARTE = os.path.join(WELT, "Plaene", "Stadtplan.svg")
 
 
 def _mitte(tag):
+    t = re.search(r'translate\(([\d.]+)[ ,]+([\d.]+)\)', tag)   # gedrehte Beschriftung: x="0" y="0", Lage im transform
+    if t: return float(t[1]), float(t[2])
     m = re.search(r'\bx="([\d.]+)"[^>]*\by="([\d.]+)"', tag)
     if m: return float(m[1]), float(m[2])
     m = re.search(r'\bcx="([\d.]+)"[^>]*\bcy="([\d.]+)"', tag)
@@ -1883,10 +1894,15 @@ def karte_lesen(aliase, dinge):
         if art in ("person", "termin", "geschehen", "nachricht", "einsatz", "fahrzeug", "") or len(a_) < 5: continue
         namen.setdefault(a_, set()).add(i)
     einzig = {a_: next(iter(ids)) for a_, ids in namen.items() if len(ids) == 1}
+    # Straßennamen, die auch ein Sammeleintrag des Gebäudeführers tragen („Diviciacosstraße“ = Straße und Häuserzeile): die Straße
+    strasse = {a_: [i for i in ids if dinge[i][1] in ("straße", "platz")][0] for a_, ids in namen.items()
+               if len(ids) > 1 and len([i for i in ids if dinge[i][1] in ("straße", "platz")]) == 1}
     rx_adr = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b")
-    out = []
+    out = []; beschr = {}
     for m in re.finditer(r"(<(?:path|rect|text|circle|ellipse|polygon|polyline|line)\b[^>]*>(?:([^<]{1,80})</text>)?)\s*(?:<!--\s*(.*?)\s*-->)?", svg):
         tag, label, kom = m[1], m[2], m[3]
+        import html as _html
+        label = _html.unescape(label) if label else label; kom = _html.unescape(kom) if kom else kom
         if not (label or kom): continue
         pt = _mitte(tag)
         if not pt: continue
@@ -1898,6 +1914,12 @@ def karte_lesen(aliase, dinge):
                 if i: out.append((i, pt[0], pt[1], "Adresse im Kommentar"))
             kl = kom.lower(); kopf = kl.split(":")[0].split(",")[0].strip()
             if kopf in einzig: out.append((einzig[kopf], pt[0], pt[1], "Kommentar"))
+            else:
+                k3 = re.sub(r"\s+\d+(?:[.,]\d+)?\s*m\b.*$|\s*\(.*$", "", kopf).strip()   # „Straße am Bahnhof 8 m (Süd)“
+                if k3 in einzig or k3 in strasse: out.append((einzig.get(k3) or strasse[k3], pt[0], pt[1], "Kommentar"))
+            if ":" in kl:   # „Hauptstraße der Altstadt 12 m: Diviciacosstraße (Südtor – Brücke – …)“
+                k4 = re.split(r"\s*[(,]", kl.split(":", 1)[1].strip(), 1)[0].strip()
+                if (k4 in einzig or k4 in strasse) and k4 != kopf: out.append((einzig.get(k4) or strasse[k4], pt[0], pt[1], "Kommentar"))
             # Der Stadtplan nennt die Dörfer noch mit Platzhaltern (Ortsnamenregister: Neelville im Vorland, Glenhaven im Osten des
             # Kessels, Candlewick die Bergsiedlung): „Feuerwehrhaus (1–2 Fahrzeuge) (Dorf im Vorland)“ → „Feuerwehrhaus (Neelville)“
             dm = re.search(r"\((Dorf im Vorland|Dorf im Kessel|Bergsiedlung)\)", kom)
@@ -1908,6 +1930,15 @@ def karte_lesen(aliase, dinge):
         if label:
             i = einzig.get(label.strip().lower())
             if i: out.append((i, pt[0], pt[1], "Beschriftung"))
+            beschr.setdefault(label.strip().lower(), []).append(pt)
+    # „Gervaiskai und Idriskai“: Mitte der beiden Beschriftungen
+    hat = {o[0] for o in out}
+    for a_, i in einzig.items():
+        if i in hat or " und " not in a_: continue
+        teile = [beschr.get(t_.strip()) for t_ in a_.split(" und ")]
+        if all(teile):
+            pts = [p_[0] for p_ in teile]
+            out.append((i, sum(p_[0] for p_ in pts) / len(pts), sum(p_[1] for p_ in pts) / len(pts), "Beschriftungen")); hat.add(i)
     return out
 
 
@@ -3676,6 +3707,7 @@ GEDECKT = []   # [(befund, [(nr, abschnitt, element)])] aus dem letzten pruefen(
 LEER_ERLAUBT = {"rennergebnis": "erst gefüllt, wenn bis zur Zeit der Geschichte ein Rennen gelaufen ist"}
 FARBE_LEER = {"Reisemobil", "Enyaq", "Rafale", "Gimli", "Bonneville"}   # Simon, 22.12.2026: „Wir lasses es leer“
 FTS = ("abschnitt_fts",)
+SAMMEL = re.compile(r"^(?:Wohngebiet\b|Die |Das |Der )|(?:hütten|häuser|gassen|höfe|almen|viertel|straße|gasse|weg)\b|\b(?:Candlewick|Neelville|Glenhaven)\b")
 ABSCHNITT_ARBEIT = ("Bei den Stadtwerken", "Motorsport")   # Abschnitte des Buchs der Menschen nach Arbeitsplatz: Wohnort nicht Pflicht
 
 
@@ -3782,11 +3814,16 @@ def selbst():
         if db.execute("select 1 from fundstelle where id=? and band like 'Buch_der_Menschen%' and anker in (" + ",".join("?" * len(ABSCHNITT_ARBEIT)) + ")",
                       (i, *ABSCHNITT_ARBEIT)).fetchone(): continue
         H(T, f"Person {n} (Buch der Menschen): kein Wohnort")
+    # Sammeleinträge (Wohngebiete, „Die Häuser am Wasser“, Almhütten, Straßenzüge, Dörfer) brauchen keinen Punkt; ein Baujahr ist nur
+    # Pflicht für Bauwerke im Gebäudeführer (Simon, 22.12.2026: „Regel 1 und 2 passen so“)
     for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from lage l where l.id=d.id)"):
+        if SAMMEL.search(re.sub(r"\s*\([^)]*\)$", "", n)): continue
         H(T, f"Bauwerk {n}: kein Punkt auf dem Stadtplan")
-    for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('baujahre','zeit'))"):
+    for (i, n) in db.execute("""select id, name from ding d where art='bauwerk' and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('baujahre','zeit'))
+                               and exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('gf_von','nummer'))"""):
         H(T, f"Bauwerk {n}: kein Baujahr")
-    for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from beziehung b where b.von=d.id and b.art='liegt_in')"):
+    for (i, n) in db.execute("""select id, name from ding d where art='bauwerk' and not exists(select 1 from beziehung b where b.von=d.id and b.art='liegt_in')
+                               and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='liegt_in' and trim(e.wert)!='')"""):
         H(T, f"Bauwerk {n}: keine Lage (Viertel oder Ort)")
     for (i, n) in db.execute("select id, name from ding d where art='betrieb'"):
         try:
