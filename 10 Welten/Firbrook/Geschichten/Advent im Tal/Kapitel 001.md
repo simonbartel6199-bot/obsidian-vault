@@ -1111,7 +1111,7 @@ Ilan rangiert den Wagen rückwärts in die Lücke, den Heckstoß auf dem festget
 ---
 
 *Vorburg, Burg · 18:10 Uhr*
-*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Simon: Sicherheitswache am Sonnenfeuer · Esme: 19:30 Uhr Training der zweiten Mannschaft*
+*Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg · Simon: Sicherheitswache am Sonnenfeuer · Esme: 19:30 Uhr Training der zweiten Mannschaft*
 
 Der Vorburghof ist voll. Unter den Kastanien stehen die Leute in Gruppen, Laternen auf den Pflastersteinen, Becher in den Händen, und aus der Schenke wehen Zimt und Nelken über den Hof. Sandrine Collet steht in der offenen Tür, ein Tuch um die Schultern, und gibt Würzwein aus, so schnell Mathis die Kannen nachträgt. Über allem steht das Brummen der Dudelsäcke, die jetzt eine Pause machen und lachend die Säcke absetzen.
 
