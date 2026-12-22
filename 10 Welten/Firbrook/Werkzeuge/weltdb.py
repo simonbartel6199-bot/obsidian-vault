@@ -21,6 +21,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
   python3 weltdb.py rennen ["<Serie, Fahrer oder Team>"] [--seit/--bis JJJJ-MM-TT]   # Sitzungen am Ring, Ergebnisse bis zur Zeit der Geschichte
   python3 weltdb.py starter "<Serie, Fahrer oder Team>"   # Starterfelder: Nummer, Wagen, Klasse, Team, Fahrer, Alter, Kennung
+  python3 weltdb.py zahl "<Wort>"            # Zahlen des Zahlenregisters zu einem Gegenstand, mit Fundstelle
   python3 weltdb.py gedeckt "<Text eines Befunds>"   # welche Zeile des Ausnahmenregisters ihn deckt
   python3 weltdb.py bauform "<Bauwerk oder Adresse>"   # Baujahre, Baustil, Material, Dach, Geschosse aus dem Gebäudeführer
   python3 weltdb.py alltag "<Name>" [XIV|Montag|Trinken …]   # Alltag, Essen, Fortbewegung, Eigenheiten, Stimme aus dem Vollprofil
@@ -50,6 +51,7 @@ Tabellen
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
   ausnahme(nr, abschnitt, element, dokument, regel, grund, datum), ausnahme_anker(nr, anker)   Ausnahmenregister; gedeckt(text)
+  kennzahl(nr, abschnitt, gegenstand, wert_text, wert, ungefaehr, einheit, fundstelle, band, kern)   Zahlenregister
   Bauform: Eigenschaften gf_von/gf_bis, baujahre, baustil, lage_text, material, dach, geschosse je Bauwerk (Gebäudeführer),
            baustil und gf_absatz je Adresse mit eigenem Absatz; bautext(id) liefert den Kanontext zur Gestalt
   profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
@@ -165,6 +167,7 @@ def bauen(still=False):
     create table profil(person text, kapitel text, schluessel text, text text);
     create table ausnahme(nr int, abschnitt text, element text, dokument text, regel text, grund text, datum text);
     create table ausnahme_anker(nr int, anker text, art text);
+    create table kennzahl(nr int, abschnitt text, gegenstand text, wert_text text, wert real, ungefaehr int, einheit text, fundstelle text, band text, kern text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -472,6 +475,8 @@ def bauen(still=False):
     au, an = ausnahmen_lesen(aliase, dinge)
     c.executemany("insert into ausnahme values (?,?,?,?,?,?,?)", au)
     c.executemany("insert into ausnahme_anker values (?,?,?)", an)
+    # Zahlenregister: jede Zahl mit Gegenstand, Einheit, Fundstelle (Band aufgelöst) und Kernwörtern; Zeilen mit „A / B / C“ geteilt
+    c.executemany("insert into kennzahl values (?,?,?,?,?,?,?,?,?,?)", kennzahlen_lesen())
     # Bauform aus dem Gebäudeführer: Baujahre, Baustil, Material, Dach, Geschosse je Bauwerk, Stil einzelner Häuser (Adressen)
     bauform_lesen(aliase, eig, dinge)
     # Alltag und Stimme der sieben (Vollprofile XI, XIII, XIV, XV): Absätze, Eigenheiten, Stimme; daraus nie (Essen), tut_nicht,
@@ -1155,6 +1160,83 @@ Geschichte Geschichten Stadt Zeile Zeilen Einzelhäuser Kanon Kanondokumente Auf
 Bände Bänden Bandes Organisationen Mehrere Satz Sätze Häuser Stichwortnotizen Stichwortnotiz Gestaltung Bauwerke Personen Person
 Gebäudeführer Bauwerksbuch Bauwerksbücher Bauwerksbüchern Vollprofil Vollprofile Vollprofilen Hausbuch Hausbücher Starterfelder Fuhrparkdokument
 Organisationsband Viertelband Viertelbänden Themenband Absätze Absatz Zeitleisten Zeitleiste Kurzprofilbänden Netzen Register""".split())
+
+
+KZ_STOPP = set("""rund etwa davon gesondert gezählt mit ohne außerhalb innerhalb im in am an der die das des dem den und oder je pro für bei nach vor über unter
+zusammen gesamt insgesamt alle allen einsätze einsatz personen person stück jahr jahre jahr tage tag stunden stunde minuten anzahl zahl""".split())
+
+
+def _zahl(t):
+    m = re.search(r"(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?", t or "")
+    return float(m[1].replace(".", "") + ("." + m[2] if m[2] else "")) if m else None
+
+
+def kennzahlen_lesen():
+    """Zahlenregister → [(nr, abschnitt, gegenstand, wert_text, wert, ungefähr, einheit, fundstelle, band, kern)]."""
+    t = _lies(os.path.join(B, "Zahlenregister.md")); out = []
+    kurz = {}
+    m = re.search(r"Abkürzungen der Fundstellen:\*\*(.+)", t)
+    if m:
+        for k, v in re.findall(r"([A-Za-zÄÖÜäöü]+(?: [A-Za-zÄÖÜäöü]+)?) = ([^·]+)", m[1]): kurz[k.strip()] = v.strip(" .")
+    baende = {os.path.basename(p)[:-3]: p for p in glob.glob(os.path.join(B, "*.md"))}
+    def band(f):
+        for k in sorted(kurz, key=len, reverse=True):
+            if f.startswith(k + " ") or f == k:
+                if k == "ZR": return "Zahlenregister"
+                name = re.sub(r"_+", "_", kurz[k].replace(",", "").replace("-", "").replace(" ", "_").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")).lower()
+                treffer = [b for b in baende if b.lower().replace("-", "") == name] or [b for b in baende if b.lower().startswith(name)]
+                return treffer[0] if len(treffer) == 1 else kurz[k]
+        w = f.split()[0] if f else ""
+        return next((b for b in baende if b.startswith(w)), "") if w else ""
+    abschnitt = ""; nr = 0
+    for z in t.split("\n"):
+        mm = re.match(r"^#{2,3} (.+)$", z)
+        if mm: abschnitt = mm[1].strip(); continue
+        if not z.startswith("| ") or re.match(r"^\| (Gegenstand|Angabe) \|", z): continue
+        c_ = [x.strip() for x in _zellen(z)]
+        if len(c_) < 4: continue
+        geg, wert, einh, fund = (re.sub(r"\*\*", "", x) for x in c_[:4])
+        teile_g = [x.strip() for x in re.split(r"\s*/\s*", geg.split(":", 1)[1])] if ":" in geg and " / " in geg else None
+        teile_w = [x.strip() for x in wert.split(" / ")]
+        teile_e = [x.strip() for x in einh.split(" / ")]
+        if teile_g and len(teile_g) == len(teile_w):
+            vorn = geg.split(":", 1)[0]
+            paare = [(f"{vorn}: {g}", w, teile_e[k] if len(teile_e) == len(teile_w) else einh) for k, (g, w) in enumerate(zip(teile_g, teile_w))]
+        else:
+            paare = [(geg, wert, einh)]
+        for g, w, e in paare:
+            nr += 1
+            kern = " ".join(x for x in re.findall(r"[A-Za-zÄÖÜäöüß][\wäöüß-]{3,}", re.sub(r"\([^)]*\)", "", g)) if x.lower() not in KZ_STOPP)
+            out.append((nr, abschnitt, g, w, _zahl(w), int(bool(re.search(r"(?i)\b(rund|ca\.|etwa|gut|knapp|über|fast)\b", w))), e, fund, band(fund), kern))
+    return out
+
+
+def kennzahlen_pruefen():
+    """Zahlenregister: Kürzel in den Fundstellen, die die Abkürzungsliste nicht führt; ausgeschriebene Bandnamen neben einem Kürzel."""
+    t = _lies(os.path.join(B, "Zahlenregister.md")); out = []
+    m = re.search(r"Abkürzungen der Fundstellen:\*\*(.+)", t)
+    kurz = {k.strip(): v.strip(" .") for k, v in re.findall(r"([A-Za-zÄÖÜäöü]+(?: [A-Za-zÄÖÜäöü]+)?) = ([^·]+)", m[1])} if m else {}
+    lang = {v.split()[-1].lower(): k for k, v in kurz.items()}
+    gesehen = set()
+    for f, g in verbindung().execute("select distinct fundstelle, gegenstand from kennzahl"):
+        for teil in re.split(r",\s*|;\s*", f):
+            mm = re.match(r"([A-Z][A-Za-zÄÖÜäöü]*(?: [A-Z][A-Za-zÄÖÜäöü]*)?)(?=\s|$)", teil.strip())
+            if not mm: continue
+            k = mm[1]
+            if k in kurz or k.split()[0] in ("ST", "DK") or k in ("Gesellschaftsstruktur",) or k in gesehen: continue
+            if k.split()[0] in ("OB", "TB") and len(k.split()) == 2 and len(k.split()[1]) > 4:
+                gleich = next((kk for kk, v in kurz.items() if v.endswith(k.split()[1])), None)
+                if gleich: out.append(f"Zahlenregister: Fundstelle „{k}“ ausgeschrieben, die Abkürzungsliste führt dafür „{gleich}“ ({g[:50]})"); gesehen.add(k)
+                continue
+            if re.fullmatch(r"[A-Z]{1,3}(?: [A-Z][A-Za-z]{0,3})?", k):
+                out.append(f"Zahlenregister: Kürzel „{k}“ in der Fundstelle ({g[:50]}), fehlt in der Abkürzungsliste"); gesehen.add(k)
+    return out
+
+
+def kennzahl(wort):
+    """Zahlen des Zahlenregisters, deren Gegenstand das Wort enthält: [(gegenstand, wert_text, einheit, fundstelle, band)]."""
+    return [tuple(r) for r in verbindung().execute("select gegenstand, wert_text, einheit, fundstelle, band from kennzahl where lower(gegenstand) like ? order by nr",
+                                                   (f"%{wort.lower()}%",))]
 
 
 def ausnahmen_lesen(aliase, dinge):
@@ -1877,6 +1959,8 @@ def pruefen():
     out += motorsport_pruefen()
     # 13 Ausnahmenregister: genannte Dateien, Datum, doppelte Zeilen
     out += ausnahmen_pruefen()
+    # 14 Zahlenregister: Kürzel der Fundstellen (Summen prüft die Nachtprüfung, Werte gegen die Bände die Kanonrevision S1)
+    out += kennzahlen_pruefen()
     # Was eine Ausnahme deckt, ist kein Befund; es bleibt in GEDECKT sichtbar
     global GEDECKT
     GEDECKT = [(b, g) for b in out for g in [gedeckt(b)] if g]
@@ -1952,6 +2036,8 @@ if __name__ == "__main__":
         w = " ".join(a[1:]).lower()
         for r in verbindung().execute("select * from startplatz where lower(serie) like ? or lower(fahrer) like ? or lower(team) like ? order by serie, cast(nr as int)", (f"%{w}%",) * 3):
             print(f"{r['serie']} · #{r['nr']} · {r['wagen']}" + (f" · {r['klasse']}" if r['klasse'] else "") + f" · {r['team']} · {r['fahrer']}" + (f" ({r['alter_']})" if r['alter_'] else "") + (f" · {r['person']}" if r['person'] else ""))
+    elif a[0] == "zahl":
+        for g, w, e, f, b in kennzahl(" ".join(a[1:])): print(f"{g}: {w} {e} · {f}" + (f" ({b})" if b and b not in f else ""))
     elif a[0] == "gedeckt":
         g = gedeckt(" ".join(a[1:]))
         print("\n".join(f"{ab}: {el}" for _, ab, el in g) if g else "keine Ausnahme deckt das")

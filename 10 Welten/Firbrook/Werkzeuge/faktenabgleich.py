@@ -21,6 +21,8 @@ wo beide etwas Unvereinbares sagen:
              Schneehöhen gegen die Wetterchronik des Tags (Zone des Orts: Stadt, Vorland, Gebirge; Temperatur zur Uhrzeit des Strangs)
   Bauform    Stil und Baustoff eines Bauwerks oder Hauses (Fachwerk, gotisch, Backstein, Schiefer …) und Geschosszahl gegen Gebäudeführer,
              Bauwerksbuch, Hausbuch und die Sätze der Bände zum Ort (Bauwerk oder Adresse im Satz, sonst der Ort des Strangs)
+  Zahlen     eine Zahl mit Bezugswort im Erzähltext („480 Einwohner“, „117 Aktive“) gegen das Zahlenregister, wenn die übrigen
+             Kernwörter des Gegenstands im Satz stehen („Glenhaven“, „Hauptwache“); bei „rund“ im Register rund 15 % Spielraum
   Alltag     bei den sieben: Essen, das sie laut Vollprofil nie essen; Fahrzeuge, die sie nicht fahren; Kaffee mit Milch bei „schwarz“;
              Mundart in der wörtlichen Rede: Marker bei „Hochdeutsch, ohne Dialekt“, Marker, die der Referenzsatz der Figur nicht hat
   Motorsport Startnummer, Team und Rennwagen einer Fahrerin oder eines Fahrers gegen die Starterfelder; Meister und Plätze der
@@ -641,6 +643,42 @@ def bauform(zeilen, ort):
     return list(dict.fromkeys(out))
 
 
+ZAHL_BEZUG = re.compile(r"(?<![\w.,])(\d{1,3}(?:\.\d{3})+|\d+(?:,\d+)?|" + "|".join(sorted(ZAHL, key=len, reverse=True)) + r")\s+([A-ZÄÖÜ][\wäöüß-]{2,})")
+
+
+def zahlen(zeilen):
+    """Zahlen im Erzähltext gegen das Zahlenregister (Einheit oder Kernwort direkt hinter der Zahl, übrige Kernwörter im Satz)."""
+    out = []
+    try:
+        import weltdb
+        rows = [dict(r) for r in weltdb.verbindung().execute("select * from kennzahl where wert is not null")]
+    except Exception:
+        return out
+    stamm = lambda w: re.sub(r"(en|n|e|s)$", "", w.lower())
+    for i, z in zeilen:
+        if not z.strip() or z.startswith(">") or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in SATZ.split(ohne_rede(z)):
+            for m in ZAHL_BEZUG.finditer(satz):
+                roh = m[1]; v = float(roh.replace(".", "").replace(",", ".")) if roh[0].isdigit() else float(ZAHL.get(roh.lower(), -1))
+                if v < 0 or (1900 <= v <= 2100 and roh.isdigit()): continue   # Jahreszahlen
+                bez = stamm(m[2]); sl = satz.lower(); beste = []
+                for r in rows:
+                    kern = [k for k in r["kern"].split() if len(k) >= 4]
+                    einh = [stamm(x) for x in re.findall(r"[\wäöüß]{4,}", r["einheit"] or "")]
+                    if bez not in [stamm(k) for k in kern] + einh: continue
+                    rest = [k for k in kern if stamm(k) != bez]
+                    if (not rest and (len(kern) != 1 or len(kern[0]) < 8)) or not all(stamm(k) in sl for k in rest): continue   # ein langes Wort wie „Gästebetten“ reicht
+                    if re.search(r"(?i)im jahr|je monat|je tag", r["einheit"] or "") and not re.search(r"(?i)\bjahr|\bjährlich|monat|täglich|am tag", satz): continue
+                    beste.append((len(rest), r))
+                if not beste: continue
+                beste.sort(key=lambda x: -x[0]); n, r = beste[0]
+                if len([b for b in beste if b[0] == n]) > 1: continue   # mehrdeutig
+                tol = 0.15 if r["ungefaehr"] else 0.0
+                if abs(v - r["wert"]) > max(tol * r["wert"], 0.001):
+                    out.append((i, f"Zahl: „{m[0]}“ – laut Zahlenregister {r['gegenstand'][:70]}: {r['wert_text']} {r['einheit']} ({r['fundstelle']})"))
+    return list(dict.fromkeys(out))
+
+
 ESSEN = re.compile(r"(?i)\b(isst|aß|essen|probiert\w*|beißt|biss|kaut\w*|nimmt sich|schiebt sich|lädt sich|bestellt\w*|nascht|futtert)\b")
 NEGATION = re.compile(r"(?i)\b(kein\w*|nicht|nie|statt|sortiert\w* .{0,30}aus|schiebt .{0,40} zu|lässt .{0,30} liegen|rührt .{0,20} nicht)\b")
 VOR_NEG = r"(?i)\b(?:kein\w*|nicht|nie|ohne|statt)\s+(?:\S+\s+){0,2}"   # direkt vor dem Gegenstand
@@ -782,7 +820,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
