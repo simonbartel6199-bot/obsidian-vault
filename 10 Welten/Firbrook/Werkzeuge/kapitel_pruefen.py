@@ -13,7 +13,8 @@ Geprüft: Kapitelüberschrift (Wochentag zum Datum, Format) · je Strang Strang�
 Strangüberschrift *Ort · Uhrzeit*, Uhrzeit-Vermerk am Ende, ≥ 300 Wörter, Vermerk nicht vor dem Beginn) · Licht (Sonne
 oder Tageslicht vor der Dämmerung oder nach ihrem Ende) · Nachrichtenblöcke (Format; gegen das Nachrichtenprotokoll:
 gleiche Uhrzeit und Absender → gleicher Wortlaut) · Präteritum außerhalb wörtlicher Rede (Hinweis) · Nachrichten im
-Fließtext (Hinweis) · in einer Feuerwache: Sätze mit „daneben/neben“ und Fahrzeugtyp gegen die Stellplatzbelegung (Hinweis) · Namen mit Vor- und Nachname, die nicht im Personenregister stehen (Hinweis)."""
+Fließtext (Hinweis) · in einer Feuerwache: Sätze mit „daneben/neben“ und Fahrzeugtyp gegen die Stellplatzbelegung (Hinweis) · Namen mit Vor- und Nachname, die nicht im Personenregister stehen (Hinweis) · Faktenabgleich je Strang gegen Hausbuch des Orts, Profile der
+Personen und Fuhrpark: Richtung, Größe, Bauart, Beginn, Alter, Einrichtung (Hinweis; `faktenabgleich.py`)."""
 import os, re, sys, json, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sport_gemeinsam as SG, sonne
@@ -122,6 +123,15 @@ def main(pfad, abschnitt_tag=None):
         if w < 300: melde("F", nr(inhalt[0][0]), f"Strang {n}: {w} Wörter, mindestens 300")
         elif w > 600: melde("F", nr(inhalt[0][0]), f"Strang {n}: {w} Wörter, Ziel rund 400 bis 550, höchstens 600 (Regeln 11)")
         s["beginn"] = s_beginn
+        # Faktenabgleich gegen Hausbuch, Profile und Fuhrpark (über die Weltdatenbank)
+        if m2:
+            try:
+                import faktenabgleich as FA
+                if not FA.BESETZUNG: FA.BESETZUNG.update(FA.besetzung(roh))
+                for i, h in FA.strang(inhalt[2:-1], m2[1], s_beginn.date() if s_beginn else tag):
+                    melde("H", nr(i), f"Strang {n}: {h}")
+            except Exception as e:
+                melde("H", nr(i0), f"Strang {n}: Faktenabgleich nicht gelaufen ({e})")
         # Licht
         if s_beginn:
             mi = sonne.tagesgang(s_beginn.date())["_min"]

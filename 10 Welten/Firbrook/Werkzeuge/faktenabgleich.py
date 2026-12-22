@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Faktenabgleich: Angaben im Erzähltext gegen die Bände (Arbeitswerkzeug für Claude, liest nur).
+
+Je Strang (Abschnitt) werden die zuständigen Kanonquellen gesammelt:
+  · Hausbuch oder Wohnungsbuch des Orts aus der Strangüberschrift (Teil wie „Wohnhaus 2“ eigens),
+  · Vollprofile und Kurzprofile der Personen, die im Strang vorkommen (über die Weltdatenbank),
+  · alle Fuhrparkdokumente.
+Dann wird jeder Satz des Strangs mit den Kanonsätzen verglichen, die dasselbe Hauptwort nennen, und gemeldet,
+wo beide etwas Unvereinbares sagen:
+  Richtung   Nord/Süd/Ost/West (Nordseite, westlich, nach Osten …)
+  Größe      klein/winzig gegen groß/Sleeve/„von der Schulter bis zum Handgelenk“
+  Bauart     Kombi, Pick-up, Transporter … (Modelle der Fuhrparkdokumente über eine kleine Liste)
+  Beginn     „seit September“ ohne Jahr gegen ein früheres Jahr oder ein zweites/drittes Lehrjahr
+  Alter      „ist neunzehn“, „(19)“, „19 Jahre“ bei einer Person gegen ihr Alter laut Datenbank
+  Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
+Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
+
+  python3 faktenabgleich.py "<Kapitel.md>"          # eigenständig
+  import faktenabgleich; faktenabgleich.strang(zeilen, ort, tag) -> [(index, text)]   # aus kapitel_pruefen
+"""
+import glob, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+B = os.path.join(HIER, "..", "Bände")
+WELTJAHR = 2026
+
+RICHTUNG = [("N", r"\bnord\w*|\bnördlich\w*|\bNord\w*|\bim Norden\b|nach Norden"),
+            ("S", r"\bsüd\w*|\bsüdlich\w*|\bSüd\w*|\bim Süden\b|nach Süden"),
+            ("O", r"\bost\w*|\böstlich\w*|\bOst\w*|\bim Osten\b|nach Osten"),
+            ("W", r"\bwest\w*|\bwestlich\w*|\bWest\w*|\bim Westen\b|nach Westen")]
+NICHT_RICHTUNG = re.compile(r"Ostern|Osterei|Ostsee|Westflügel|Ostflügel|Treppenhaus Ost|Westfalen|Nordsee|Süden?frankreich|Weste\b|Westen\b(?= mit)|Westernhagen", re.I)
+KLEIN = re.compile(r"\b(klein\w*|winzig\w*|zierlich\w*)\b", re.I)
+GROSS = re.compile(r"\b(groß\w*|großflächig\w*|Sleeve|Ärmel-Tattoo|von der Schulter bis|über den ganzen)\b", re.I)
+BAUART = {"Kombi": r"\bKombi\b|\bVariant\b|\bTouring\b|\bEstate\b",
+          "Pick-up": r"\bPick-?up\b|\bPritsche\w*\b",
+          "Transporter": r"\bTransporter\b|\bKastenwagen\b|\bKleinbus\b|\bBulli\b",
+          "Limousine": r"\bLimousine\b", "SUV": r"\bSUV\b|\bGeländewagen\b"}
+MODELL = {"Ranger": "Pick-up", "Hilux": "Pick-up", "Amarok": "Pick-up", "L200": "Pick-up", "Navara": "Pick-up",
+          "D-Max": "Pick-up", "Sprinter": "Transporter", "Crafter": "Transporter", "Transit": "Transporter",
+          "Vito": "Transporter", "Multivan": "Transporter", "California": "Transporter", "Ducato": "Transporter",
+          "Enyaq": "SUV", "XC60": "SUV", "XC90": "SUV", "EX30": "SUV", "Defender": "SUV", "Land Cruiser": "SUV",
+          "Tiguan": "SUV", "Kodiaq": "SUV", "V60": "Kombi", "V90": "Kombi", "Octavia Combi": "Kombi", "Passat Variant": "Kombi"}
+EINRICHTUNG = ["Sofa", "Couch", "Sessel", "Ohrensessel", "Schaukelstuhl", "Spinnrad", "Webstuhl", "Kamin", "Ofen",
+               "Kachelofen", "Holzofen", "Herd", "Klavier", "Flügel", "Fernseher", "Eckbank", "Kommode", "Truhe",
+               "Regal", "Bücherregal", "Schreibtisch", "Badewanne", "Kronleuchter", "Stehlampe", "Haspel", "Wiege"]
+ZAHL = {w: i for i, w in enumerate("null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn zwanzig".split())}
+for z, w in [(30, "dreißig"), (40, "vierzig"), (50, "fünfzig"), (60, "sechzig"), (70, "siebzig"), (80, "achtzig"), (90, "neunzig")]:
+    ZAHL[w] = z
+    for e, ew in enumerate(["ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"], 1): ZAHL[f"{ew}und{w}"] = z + e
+for e, ew in enumerate(["ein", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"], 1): ZAHL[f"{ew}undzwanzig"] = 20 + e
+MONATE = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember"
+STOPP = set("""Der Die Das Den Dem Des Ein Eine Einen Einem Einer Er Sie Es Wir Ihr Und Aber Dann Doch Noch Nur Auch Als Wie Wenn Was Wer Wo Im In Am An Auf Aus Bei Mit Nach Vor Von Zu Zum Zur Über Unter Hinter Neben Zwischen Durch Für Ohne Um So Da Hier Dort Jetzt Heute Morgen Abend Mittag Nacht Tag Uhr Mal Jahr Jahre Minuten Stunde Hand Hände Kopf Augen Stimme Moment Seite Weg Haus Tür Leute Simon Esme""".split())
+
+
+def lies(p):
+    try: return open(p, encoding="utf-8").read()
+    except OSError: return ""
+
+
+def saetze(text):
+    """Sätze eines Bandtexts mit der nächsthöheren Überschrift: [(überschrift, satz)]."""
+    out = []; kopf = ""
+    for z in text.split("\n"):
+        m = re.match(r"^#{1,4}\s+(.+?)\s*$", z)
+        if m: kopf = m[1]; continue
+        z = z.strip()
+        if not z: continue
+        if z.startswith("|"):
+            out.append((kopf, re.sub(r"\s*\|\s*", " · ", z.strip("|")))); continue
+        for s in re.split(r"(?<=[.!?;])\s+(?=[A-ZÄÖÜ„*])", z):
+            if len(s) > 8: out.append((kopf, s))
+    return out
+
+
+def richtungen(s):
+    s2 = NICHT_RICHTUNG.sub(" ", s)
+    return {k for k, rx in RICHTUNG if re.search(rx, s2)}
+
+
+def bauarten(s):
+    b = {k for k, rx in BAUART.items() if re.search(rx, s)}
+    b |= {v for m, v in MODELL.items() if re.search(r"(?<![\w-])" + re.escape(m) + r"(?![\w])", s)}
+    return b
+
+
+def hauptwoerter(s):
+    return {w for w in re.findall(r"(?<![\w-])([A-ZÄÖÜ][a-zäöüß]{3,}(?:-[A-ZÄÖÜa-zäöüß]+)?)", s) if w not in STOPP}
+
+
+def ohne_rede(z):
+    return re.sub(r"„[^“]*“", " ", z)
+
+
+# ------------------------------------------------------------------ Quellen je Strang
+
+_cache = {}
+def _band(name):
+    if name not in _cache: _cache[name] = saetze(lies(os.path.join(B, name + ".md")))
+    return _cache[name]
+
+
+def hausbuch(ort):
+    """(Bandname, Teilwörter) des Haus- oder Wohnungsbuchs, dessen Titel im Ort steht, sonst (None, [])."""
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
+        titel = lies(datei).split("\n", 1)[0]
+        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", titel).strip()
+        tok = re.findall(r"[\wäöüß]+", titel)
+        if tok and all(w.lower() in ort.lower() for w in tok):
+            rest = [w for w in re.findall(r"[\wäöüß]+", ort) if w not in tok and w.lower() not in {"am", "an", "der", "die", "das"}]
+            return os.path.basename(datei)[:-3], rest
+    return None, []
+
+
+def besetzung(roh):
+    """Besetzung aus dem Kopf einer Kapitelnotiz: {Name: ID} (auch Vorname allein, wenn eindeutig)."""
+    out = {}; vor = {}
+    for i, name in re.findall(r"^\s*-\s*(FB-P-\d+)\s+(.+?)\s*$", roh.split("\n## Text")[0], re.M):
+        name = re.sub(r"^(Dr\.|Prof\.)\s+", "", name); out[name] = i
+        vor.setdefault(name.split()[0], set()).add(i)
+    for v, ids in vor.items():
+        if len(ids) == 1 and v not in out: out[v] = next(iter(ids))
+    return out
+
+
+BESETZUNG = {}
+
+
+def quellen(text, ort):
+    """Kanonsätze für einen Strang: [(band, überschrift, satz)]."""
+    q = []
+    hb, _ = hausbuch(ort or "")
+    if hb: q += [(hb, k, s) for k, s in _band(hb)]
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        ids = {j for n, _ in weltdb.im_text(text, ["person"]) for j in weltdb.finde(n)}
+        ids |= {i for n, i in BESETZUNG.items() if re.search(r"(?<![\w])" + re.escape(n) + r"(?![\w])", text)}
+        baende = set()
+        for i in ids:
+            for band, anker in db.execute("select distinct band, anker from fundstelle where id=? and (band like 'Vollprofil%' or band like 'Kurzprofile%')", (i,)):
+                baende.add((band, None))
+        for band, anker in sorted(baende, key=lambda x: (x[0], x[1] or "")):
+            q += [(band, k, s) for k, s in _band(band) if anker is None or k == anker]
+    except Exception:
+        pass
+    for f in sorted(glob.glob(os.path.join(B, "Fuhrparkdokument_*.md"))):
+        n = os.path.basename(f)[:-3]; q += [(n, k, s) for k, s in _band(n)]
+    return list(dict.fromkeys(q))
+
+
+# ------------------------------------------------------------------ Vergleich
+
+def _kurz(s, n=160):
+    s = re.sub(r"\s+", " ", s).strip(); return s if len(s) <= n else s[:n] + "…"
+
+
+TOK = re.compile(r"[\wäöüßÄÖÜ]+(?:-[\wäöüßÄÖÜ]+)*")
+LAGE_REL = re.compile(r"\b(nördlich|südlich|östlich|westlich)\w* (vom|von|des|der|dem)\b|\b(Nord|Süd|Ost|West)seite\b|\bim (Norden|Süden|Osten|Westen) (des|der|vom)\b|\b(Nord|Süd|Ost|West)(ende|rand|ufer|hang|flanke)\b")
+
+
+def _fenster(s, w, breite):
+    """Textstücke um jedes Vorkommen von w (Wortgrenze, auch als Teil eines Bindestrichworts), breite Wörter je Seite."""
+    t = TOK.findall(s); out = []
+    for i, x in enumerate(t):
+        if x == w or x.startswith(w + "-") or x.endswith("-" + w):
+            out.append(" ".join(t[max(0, i - breite): i + breite + 1]))
+    return out
+
+
+def index(kanon):
+    ix = {}
+    for n, (b, k, s) in enumerate(kanon):
+        for w in set(TOK.findall(s)) | {p for x in TOK.findall(s) for p in x.split("-")}: ix.setdefault(w, []).append(n)
+        for w in set(TOK.findall(k)): ix.setdefault("§" + w, []).append(n)
+    return ix
+
+
+_namen = None
+def personennamen():
+    global _namen
+    if _namen is None:
+        try:
+            import weltdb
+            _namen = {w for (a,) in weltdb.verbindung().execute("select a.name from alias a join ding d on d.id=a.id where d.art='person'") for w in a.title().split()}
+            _namen |= {w for n in BESETZUNG for w in n.split()}
+        except Exception:
+            _namen = set()
+    return _namen
+
+
+def vergleiche(satz, kanon, ix, personen_im_satz=()):
+    """Unvereinbares zwischen einem Erzählsatz und den Kanonsätzen mit gleichem Hauptwort: [text]."""
+    out = []; nar = ohne_rede(satz)
+    hw = {w for w in hauptwoerter(nar) if w not in personennamen() and w.rstrip("s") not in personennamen()}
+    seit = re.search(r"\bseit (" + MONATE + r")\b(?! \d{4})", nar)
+    for w in sorted(hw):
+        fen = _fenster(nar, w, 5)
+        r1 = set().union(*[richtungen(m[0]) for f in fen for m in LAGE_REL.finditer(f)]) if fen else set()
+        k1 = any(KLEIN.search(f) for f in _fenster(nar, w, 2)); g1 = any(GROSS.search(f) for f in _fenster(nar, w, 2))
+        b1 = bauarten(re.sub(r"(?<![\w-])" + re.escape(w) + r"(?!\w)", " ", nar)) if w in MODELL else set()
+        # Bauart über das Modell, ohne Kanonsatz
+        if w in MODELL and b1 and MODELL[w] not in b1 and any(re.search(r"(?<![\w-])" + w + r"(?!\w)", s) for _, _, s in kanon):
+            out.append(f"Bauart „{w}“: Text {'/'.join(sorted(b1))}, laut Fuhrpark ein Modell der Bauart {MODELL[w]}")
+        if not (r1 or k1 or g1 or seit): continue
+        for n in sorted(set(ix.get(w, [])) | set(ix.get("§" + w, []))):
+            b, k, s = kanon[n]; ort = f"[[{b}#{k}]]" if k else f"[[{b}]]"
+            im_satz = w in s or any(x.startswith(w + "-") or x.endswith("-" + w) for x in TOK.findall(s))
+            if im_satz:
+                kf = _fenster(s, w, 7)
+                r2 = set().union(*[richtungen(m[0]) for f in kf for m in LAGE_REL.finditer(f)]) if kf else set()
+                g2 = any(GROSS.search(f) for f in _fenster(s, w, 3)); k2 = any(KLEIN.search(f) for f in _fenster(s, w, 3))
+            else:   # Hauptwort nur in der Überschrift: nur Lagesätze des Abschnitts
+                m = LAGE_REL.search(s); r2 = richtungen(m[0]) if m else set(); g2 = k2 = False
+            if r1 and r2 and not (r1 & r2):
+                out.append(f"Richtung „{w}“: Text {'/'.join(sorted(r1))}, Band {'/'.join(sorted(r2))} – „{_kurz(s)}“ {ort}")
+            nah = " ".join(_fenster(s, w, 6))
+            bezug = b.startswith(("Hausbuch", "Wohnungsbuch")) or any(p.split()[0] in b if b.startswith("Vollprofil") else (p in nah or p in k) for p in personen_im_satz)
+            if bezug and ((k1 and g2 and not k2) or (g1 and k2 and not g2)):
+                out.append(f"Größe „{w}“: Text {'klein' if k1 else 'groß'}, Band {'groß' if g2 else 'klein'} – „{_kurz(s)}“ {ort}")
+            if seit and im_satz and (not personen_im_satz or any(p in s for p in personen_im_satz)):
+                jahre = [int(j) for j in re.findall(r"\b(19\d\d|20\d\d)\b", s)]
+                if any(j < WELTJAHR for j in jahre) or re.search(r"\b(zweiten|dritten|vierten) (Lehrjahr|Ausbildungsjahr|Studienjahr)", s):
+                    out.append(f"Beginn „{w}“: Text „seit {seit[1]}“ (liest sich als {WELTJAHR}), Band – „{_kurz(s)}“ {ort}")
+    return list(dict.fromkeys(out))
+
+
+def alter_pruefen(satz):
+    out = []
+    if not re.search(r"\(\d{1,2}\)|\b\d{1,2} Jahre alt|\b(ist|wird) (" + "|".join(sorted(ZAHL, key=len, reverse=True)) + r")\b", satz): return out
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        for name, i in weltdb.im_text(satz, ["person"]):
+            a = [int(v) for (v,) in db.execute("select wert from eigenschaft where id=? and schluessel='alter'", (i,)) if str(v).isdigit()]
+            if not a: continue
+            for m in re.finditer(r"\b(?:ist|wird|war)\s+(\w+)(?:\s+Jahre(?: alt)?)?(?=[\s,.;])|\((\d{1,2})\)|\b(\d{1,2}) Jahre alt", satz):
+                wort = m[1] or m[2] or m[3]
+                z = ZAHL.get(wort.lower()) if not wort.isdigit() else int(wort)
+                if z is None or z < 3: continue
+                if m[1] and not (re.match(r"\s*Jahre", satz[m.end(1):]) or wort.lower() in ZAHL): continue
+                if all(abs(z - x) > 0 for x in a):
+                    out.append(f"Alter {name.title()}: Text {z}, Datenbank {a[0]}")
+    except Exception:
+        pass
+    return out
+
+
+def einrichtung(text, ort):
+    hb, teil = hausbuch(ort or "")
+    if not hb or not teil: return []
+    abschn = [(k, s) for k, s in _band(hb) if all(t in k for t in teil)]
+    if not abschn: return []
+    wo = {}
+    for w in EINRICHTUNG:
+        if not re.search(r"(?<![\wäöüß])" + w + r"(?![a-zäöüß])", ohne_rede(text)): continue
+        if any(re.search(r"(?<![\wäöüß])" + e + r"(?![a-zäöüß])", ohne_rede(text)) and e != w and e.endswith(w.lower()) for e in EINRICHTUNG): pass
+        wo[w] = sorted({k for k, s in abschn if w.lower() in s.lower()})
+    if not wo: return []
+    zahl = {}
+    for ks in wo.values():
+        for k in ks: zahl[k] = zahl.get(k, 0) + 1
+    haupt = max(zahl.values()) if zahl else 0
+    hauptraeume = {k for k, n in zahl.items() if n == haupt}
+    nicht = [w for w, ks in wo.items() if not ks]
+    anders = [f"{w} → {', '.join(k.replace(' '.join(teil), '').strip(' ·') or k for k in ks)}" for w, ks in wo.items() if ks and not (set(ks) & hauptraeume)]
+    if len(hauptraeume) > 1: anders = [f"{w} → {', '.join(k.replace(' '.join(teil), '').strip(' ·') or k for k in ks)}" for w, ks in wo.items() if ks and len(ks) < len(hauptraeume)]
+    if not (nicht or anders): return []
+    teile = (["steht anderswo: " + "; ".join(anders)] if anders else []) + (["nicht genannt: " + ", ".join(nicht)] if nicht else [])
+    return [f"Einrichtung laut Hausbuch, {' '.join(teil)}: " + " · ".join(teile) + f" ([[{hb}]])"]
+
+
+def strang(zeilen, ort, tag=None):
+    """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile. Rückgabe [(index, hinweis)]."""
+    text = "\n".join(z for _, z in zeilen)
+    kanon = quellen(text, ort); ix = index(kanon)
+    strangpers = sorted({w for w in TOK.findall(text) if w in {n.split()[0] for n in BESETZUNG}})
+    out = []
+    for i, z in zeilen:
+        if not z.strip() or z.startswith(">") or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
+            pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
+            for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
+    erste = next((i for i, z in zeilen if z.strip()), 0)
+    out += [(erste, h) for h in einrichtung(text, ort)]
+    gesehen = set(); res = []
+    for i, h in out:
+        if (i, h) not in gesehen: gesehen.add((i, h)); res.append((i, h))
+    return res
+
+
+if __name__ == "__main__":
+    if len(sys.argv) < 2: print(__doc__); sys.exit()
+    roh = open(sys.argv[1], encoding="utf-8").read(); BESETZUNG.update(besetzung(roh)); roh = roh.split("\n")
+    STR = re.compile(r"^\*([^*]+?) · (?:[^*]*· )?(\d{1,2}):(\d{2}) Uhr\*\s*$")
+    ort, akt, alle = None, [], []
+    def fertig():
+        if akt: alle.extend(strang(akt, ort))
+    for n, z in enumerate(roh, 1):
+        m = STR.match(z.strip())
+        if z.strip() == "---": fertig(); akt = []; ort = None; continue
+        if m: ort = m[1]; continue
+        if z.startswith("*Öffentlich:"): continue
+        akt.append((n, z))
+    fertig()
+    for n, h in alle: print(f"H · Zeile {n}: {h}")
+    print(f"\n{len(alle)} Hinweise.")
