@@ -316,6 +316,44 @@ def bauen(still=False):
             j = K.hole("FB-A", w.lower())
             if j not in dinge: ding(j, "adresse", w)
             bez.append((i, "hat_adresse", j, "Stichwortnotiz"))
+    # Wohnen nach dem Buch der Menschen: genaue Wohnung über einem benannten Betrieb → wohnt_in Betrieb (mit dessen Adresse);
+    # wer keinen genauen Wohnort hat, wohnt im Viertel oder Ort seines Abschnitts (## Viertel / ## Dorf), ohne Adresse
+    betr = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art == "betrieb"), key=lambda x: -len(x[0]))
+    adresse_von = {}
+    for i, k_, w in eig:
+        if k_ == "adresse" and dinge.get(i, (0, ""))[1] == "betrieb": adresse_von.setdefault(i, w)
+    gebiete = {a_: i for a_, i in aliase if dinge.get(i, (0, ""))[1] in ("viertel", "dorf", "teilgebiet", "zone")}
+    hat_viertel = {v for v, art, z, q in bez if art == "wohnt_in_viertel"}
+    eintr = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?) \(\d+\)")
+    wohn_betrieb = re.compile(r"\b(?:wohnt|Wohnung|lebt)\b[^.;]{0,60}?\b(?:über|unter dem Dach|hinter|im Haus|oberhalb)\b[^.;]{0,40}")
+    for datei in sorted(glob.glob(os.path.join(B, "Buch_der_Menschen*.md"))):
+        band = os.path.basename(datei)[:-3]; gebiet = None
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^##\s+(.+?)\s*$", z)
+            if h: gebiet = gebiete.get(h[1].strip().lower()); continue
+            e = eintr.match(z)
+            if not e: continue
+            wer = next((j for a_, j in personen_namen if a_ == e[1].strip().lower()), None)
+            if not wer: continue
+            m = wohn_betrieb.search(z)
+            if m and wer not in hat_wohnung:
+                kl = m[0].lower(); t = [i for n, i in betr if n in kl]
+                if t:
+                    bez.append((wer, "wohnt_in", t[0], f"{band}"))
+                    if t[0] in adresse_von:
+                        j = K.hole("FB-A", adresse_von[t[0]].lower())
+                        if j not in dinge: ding(j, "adresse", adresse_von[t[0]])
+                        bez.append((t[0], "hat_adresse", j, band))
+                    hat_wohnung.add(wer)
+            if wer in hat_viertel: continue
+            ziel = gebiet
+            if not ziel:   # Abschnitt ohne Viertel (Stadtwerke, Einzelhöfe, Motorsport …): Ort aus dem Eintrag
+                w = re.search(r"\b(?:wohnt|lebt|wohnen|leben|aus|vom|von der)\b (?:in |im |auf |am |an der |auf dem |in der )?(.{0,50})", z[e.end():])
+                kl = (w[1] if w else "").lower()
+                treffer = sorted((kl.find(a_), -len(a_), i) for a_, i in list(gebiete.items()) + [(a2, i2) for a2, i2 in aliase if dinge.get(i2, (0, ""))[1] == "hof" and len(a2) >= 6] if a_ in kl)
+                ziel = treffer[0][2] if treffer else None
+            if ziel:
+                bez.append((wer, "wohnt_in" if dinge[ziel][1] == "hof" else "wohnt_in_viertel", ziel, band)); hat_viertel.add(wer)
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
