@@ -1106,6 +1106,7 @@ def wetter_am(tag, uhr=None, ort=None):
     d["zone"] = zone(ort) if ort else "Stadt"
     if d["zone"] == "Vorland":
         d["tmin"] += 1.5; d["tmax"] += 1.5; d["hoehe"] = d["hoehe_v"]; d["nebel_bis"] = ""
+        d["neu"] = round(d["neu"] * (0.5 if (d["tmin"] + d["tmax"]) / 2 < 0.5 else 0.3))   # wie wetter.py: etwa halb so viel Neuschnee
     if uhr is not None:
         if isinstance(uhr, str): hh, mi = uhr.split(":"); uhr = dt.time(int(hh), int(mi))
         h = uhr.hour + uhr.minute / 60
