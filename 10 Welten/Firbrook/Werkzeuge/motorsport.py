@@ -50,8 +50,27 @@ def rng(*teile):
     return random.Random(int(hashlib.sha256("|".join(map(str, teile)).encode()).hexdigest()[:12], 16))
 
 
+ZEITEN = {}   # (Samstag, Serie) -> {Sitzungsname: "HH:MM"} für Wochenenden mit zwei Serien (Rennkalender, Spalten Rennen und Besonderes)
+
+
+def _zeiten(sa, serien, rennen, besonderes):
+    """„Tourenwagen Sa 13 Uhr, So 11 Uhr; Cuprennen Sa 14:30 Uhr, So 12:30 Uhr“ und „Qualifying 9:30–10:00 und 10:15–11:00 Uhr“."""
+    hm = lambda t: t if ":" in t else t + ":00"
+    for teil in rennen.split(";"):
+        serie = next((x for x in serien if teil.strip().startswith(x)), None)
+        if not serie: continue
+        m_sa = re.search(r"Sa (\d{1,2}(?::\d\d)?) Uhr", teil); m_so = re.search(r"So (\d{1,2}(?::\d\d)?) Uhr", teil)
+        z = ZEITEN.setdefault((sa, serie), {})
+        if m_sa: z["Rennen 1"] = hm(m_sa[1])
+        if m_so: z["Rennen 2"] = hm(m_so[1])
+    q = re.search(r"Qualifying ((?:\d{1,2}:\d\d–\d{1,2}:\d\d(?: und |, )?)+)", besonderes)
+    if q:
+        for serie, beginn in zip(serien, re.findall(r"(\d{1,2}:\d\d)–", q[1])):
+            ZEITEN.setdefault((sa, serie), {})["Qualifying"] = beginn
+
+
 def kalender():
-    """[(Samstag, Serie, Lauf-Text)] aus Kapitel 2 und 3 des Rennkalenders."""
+    """[(Samstag, Serie, Lauf-Text)] aus Kapitel 2 und 3 des Rennkalenders; eigene Zeiten bei zwei Serien an einem Wochenende in ZEITEN."""
     txt = open(os.path.join(BAENDE, "Rennkalender.md"), encoding="utf-8").read(); out = []
     for kopf, zeilen in SG.tabellen(txt):
         if not kopf or kopf[0] != "Wochenende": continue
@@ -64,9 +83,11 @@ def kalender():
             if len(zahlen) > 1 and zahlen[0][1] == "" and len(monate) == 1 and int(zahlen[1][0]) < tag: mon = monate[0] - 1
             sa = dt.date(jahr, mon, tag)
             if sa.weekday() != 5: sa += dt.timedelta(days=(5 - sa.weekday()) % 7)
+            serien = []
             for teil in re.split(r",?\s+und\s+", ver):
                 serie = next((s for s in KAPITEL if teil.startswith(s)), None)
-                if serie: out.append((sa, serie, teil.strip()))
+                if serie: out.append((sa, serie, teil.strip())); serien.append(serie)
+            if len(serien) > 1: _zeiten(sa, serien, z[3] if len(z) > 3 else "", z[4] if len(z) > 4 else "")
     return sorted(out)
 
 
@@ -119,8 +140,9 @@ def sitzungen():
     out = []
     for sa, serie, lauf in kalender():
         plan = SITZUNG.get(serie) or SITZUNG["club"]
+        eigen = ZEITEN.get((sa, serie), {})
         for name, tag, zeit, dauer, art, klasse in plan:
-            b = dt.datetime.combine(sa + dt.timedelta(days=tag), SG.zeit_lesen(zeit))
+            b = dt.datetime.combine(sa + dt.timedelta(days=tag), SG.zeit_lesen(eigen.get(name, zeit)))
             out.append(dict(serie=serie, lauf=lauf, name=name, beginn=b, ende=b + dt.timedelta(minutes=dauer),
                             art=art, klasse=klasse, sa=sa))
     return out
