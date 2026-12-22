@@ -461,7 +461,7 @@ Kurgäste, Wintergäste und die Besucher der Weihnachtsstadt gehören nicht zur 
 
 ### Am Rand
 
-**Wer am Rand lebt.** Eine alte Frau in der Neustadt, die nur noch der Briefträger besucht; er klingelt jeden Tag, mit Post und auch so. [[Erik Sinclair]], den alle beim Vornamen kennen: Im Winter schläft er im Kloster, im Sommer an der Firwater. Saisonkräfte, die im Advent zu sechst in einer Personalwohnung über dem Gasthaus wohnen. Und ein Bauer, der als Letzter seiner Familie den Hof führt.
+**Wer am Rand lebt.** Eine alte Frau in der Neustadt, die nur noch der Briefträger besucht; er klingelt jeden Tag, mit Post und auch so. [[Erik Sinclair]], den alle beim Vornamen kennen: Im Winter schläft er im Kloster, im Sommer an der Firwater. Saisonkräfte, die im Advent zu sechst in einer Personalwohnung über einem Gasthaus wohnen. Und ein Bauer, der als Letzter seiner Familie den Hof führt.
 
 **Was knapp ist.** Platz. In Gartenfeld findet man fast immer eine Wohnung, nur selten gleich die gewünschte; auf ein Haus in den alten Vierteln wartet man oft Jahre.
 

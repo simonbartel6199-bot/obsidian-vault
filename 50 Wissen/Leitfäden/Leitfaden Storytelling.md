@@ -448,6 +448,8 @@ dann Chronik.
 | neues Weltdetail — ein Tisch, eine Terrasse, ein Spitzname | zuständiges Kanondokument |
 | **Ereignis** | **Chronik** |
 
+**Stränge.** Eine Geschichte erzählt mehrere Figuren nebeneinander, jede in ihrem Strang, und jeder Strang wird ein Stück am Stück erzählt. Darum springt die Uhrzeit zwischen den Szenen verschiedener Stränge auch zurück. In der Chronik steht bei jedem Eintrag der Strang; die Einträge stehen nach Uhrzeit, damit sichtbar bleibt, wo Stränge zusammenlaufen.
+
 **Da hochgeladene Dateien im Chat nicht beschreibbar sind**, wird jede Rückspeisung im Chat
 gesammelt und am Sitzungsende ausgegeben (C6).
 
