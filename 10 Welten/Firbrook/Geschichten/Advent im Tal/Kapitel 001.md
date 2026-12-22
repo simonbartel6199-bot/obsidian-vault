@@ -1304,3 +1304,36 @@ Justine lacht, kurz und leise. Mira steigt herunter, stellt die Leiter beiseite 
 Dann zieht Mira das Handy aus der Schürzentasche, hält es über das Blech, das Justine eben hereingetragen hat, und filmt die Schnecken beim Dampfen. Die Glocke an der Tür schlägt ein zweites Mal an. Ein Mann im dicken Wintermantel tritt ein, die Hände tief in den Taschen, und noch ehe er den Tresen erreicht, steht sein Becher schon da.
 
 *8:14 Uhr.*
+
+---
+
+*Blumen Pendleton, Ó-Ceallaigh-Straße 30 · Dienstag, 22. Dezember 2026 · 8:00 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Esme: 8 Uhr Laden · Kira: 8 Uhr Laden*
+
+Die Lieferung steht seit sechs Uhr im Laden, und um acht sieht man ihr nur noch an, was sie angerichtet hat: Eimer mit Tannengrün in jeder Ecke, Christrosen auf der Theke, auf dem Boden eine Spur aus Nadeln und Wasser. Gegenüber leuchtet am Haupteingang des Krankenhauses der Baum mit seinen Lichtern, und vor dem Schaufenster hat der Frost einen Rand aus Eisblumen gezogen. Es sind sechs Grad unter null, der Himmel wird gerade hell, und aus dem Rohr an der Hauswand steigt Dampf.
+
+Esme steht am Arbeitstisch, in Leggings in Petrol, dem Cropped-Troyer und den Overknees, die Bikerjacke am Haken neben der Tür, die Creolen klimpern, wenn sie den Kopf bewegt. In der einen Hand hält sie die Reste eines Scones aus dem Café am Park, in der anderen ein Stück Draht, und mit beidem zusammen redet sie.
+
+„Und dann, Kira, ehrlich, hat Simon mich angesehen, als wäre ich ein Verkehrszeichen. Er stand da in seiner Warnweste und hat getan, als wäre das Feuer nur seinetwegen so groß, und ich sage dir, es war ein wunderschönes Feuer, und er hatte die Mütze in der Tasche, in der Tasche, Kira, bei diesem Wetter.“
+
+„Und dein Training?“
+
+„Gelbe Karte.“ Esme wickelt den Draht um ein Bündel Tannenzweige. „Ich fand die rote passender.“
+
+„Gelb steht dir.“ Kira ist hinter ihr aus dem Kühlraum gekommen, in der Lederschürze mit den vielen Taschen, die knallgelben Gummistiefel an den Füßen, den Dutt schon wieder halb gelöst. Sie sagt es ohne Lächeln und stellt einen Eimer mit Eukalyptus auf den Tisch, und Esme braucht einen Augenblick, bis sie merkt, dass es ein Scherz war.
+
+Am Kühlfach hängt der Zettel mit der Tagesliste, in Kiras eckiger Schrift: oben der Kranz für die Wochenstation, darunter die Friedhofsbestellung, unten rechts eine kleine Zeichnung, heute ein Fuchs mit zu langem Schwanz. Esme sieht ihn an, wie sie ihn jeden Morgen ansieht.
+
+„Was ist der Fuchs?“
+
+„Ein Fuchs.“
+
+„Das sagst du immer.“
+
+„Weil es immer stimmt.“ Kira schneidet das Band ab, mit einem einzigen Zug. „Der Kranz muss bis zehn fertig sein. Fang mit dem Grün an.“
+
+Esme legt den Scone auf den Tisch, wischt sich die Hände an der Hose ab, und es ist ihr nicht zu schwer anzumerken, dass sie müde ist. Sie nimmt den ersten Zweig, setzt ihn an den Ring und bindet ihn mit zwei Drehungen fest. Dann den nächsten, dann einen dritten, und die Worte kommen langsamer, bis sie ganz aufhören. Draußen geht die Sonne eben auf, ein flacher, oranger Streifen über den Dächern, und im Laden riecht es nach Harz und kaltem Wasser.
+
+Kira dreht das Schild an der Tür um. Ein Zweiglein aus dem Klostergarten liegt schon bereit, neben dem ersten Strauß für die Besucher.
+
+*8:12 Uhr.*
