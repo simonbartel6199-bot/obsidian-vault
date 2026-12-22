@@ -14,6 +14,7 @@ wo beide etwas Unvereinbares sagen:
   Alter      „ist neunzehn“, „(19)“, „19 Jahre“ bei einer Person gegen ihr Alter laut Datenbank
   Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
   Dialog     Spitzname im falschen Mund; Sie zwischen Leuten, die sich duzen (Netz, Familie, Organisation)
+  Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
   python3 faktenabgleich.py "<Kapitel.md>"          # eigenständig
@@ -327,6 +328,48 @@ def dialog(zeilen):
     return out
 
 
+FW_ROLLEN = [  # (Muster im Satz nahe dem Namen, was die Person dafür braucht, Prüffunktion über Funktion+Zusatz)
+    (r"\bMaschinist\w*|\bam Pumpenstand\b|\bfährt (?:das|den) (?:HLF|LF|TLF|DLK|ELW|RW|WLF|GW)", "Maschinist", lambda f: "maschinist" in f),
+    (r"\bTruppführer\w*", "Truppführer", lambda f: any(x in f for x in ("truppführer", "gruppenführer", "zugführer", "verbandsführer"))),
+    (r"\bGruppenführer\w*", "Gruppenführer", lambda f: any(x in f for x in ("gruppenführer", "zugführer", "verbandsführer"))),
+    (r"\bZugführer\w*|\bEinsatzleit\w*|\bC-Dienst\b", "Zugführer", lambda f: any(x in f for x in ("zugführer", "verbandsführer", "wehrleiter", "c-dienst", "b-dienst"))),
+    (r"\bBedienstand\b|\bKorb der Drehleiter\b|\bdie Leiter (?:aus|hoch|in Stellung)", "Maschinist Drehleiter", lambda f: "drehleiter" in f),
+    (r"\bKettensäge\b|\bMotorkettensäge\b", "Motorkettensäge", lambda f: "kettensäge" in f),
+    (r"\bBoot\b.{0,20}\b(fährt|steuert)|\bBootsführer\w*", "Bootsführer", lambda f: "boot" in f),
+    (r"\bDrohne\b", "Drohnenpilot", lambda f: "drohne" in f),
+]
+
+
+def feuerwehr(zeilen):
+    """Wer im Text eine Rolle übernimmt, für die ihm laut Organisationsband die Ausbildung fehlt (nur Wehrmitglieder)."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return out
+    vorn = {n: i for n, i in BESETZUNG.items() if " " not in n}
+    info = {}
+    def quali(i):
+        if i not in info:
+            e = db.execute("select group_concat(wert, ' · ') from eigenschaft where id=? and schluessel in ('fw_funktion','fw_zusatz')", (i,)).fetchone()[0]
+            info[i] = (e or "").lower() if e else None
+        return info[i]
+    for i, z in zeilen:
+        if not z.strip(): continue
+        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+            tok = re.findall(r"[\wäöüßÄÖÜéèëç/'.-]+", satz)
+            for k, w in enumerate(tok):
+                if w not in vorn: continue
+                p = vorn[w]; f = quali(p)
+                if f is None: continue
+                nah = " ".join(tok[max(0, k - 4): k + 6])
+                for rx, braucht, ok in FW_ROLLEN:
+                    if re.search(rx, nah) and not ok(f):
+                        out.append((i, f"Feuerwehr: {w} als {braucht}? Laut Organisationsband: {f}"))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile. Rückgabe [(index, hinweis)]."""
     text = "\n".join(z for _, z in zeilen)
@@ -338,7 +381,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

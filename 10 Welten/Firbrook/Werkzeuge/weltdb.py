@@ -47,7 +47,7 @@ PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-
            "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",
            "vereinsbrauch": "FB-F", "viertel": "FB-G", "teilgebiet": "FB-G", "dorf": "FB-G", "hof": "FB-G",
            "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T", "betrieb": "FB-BT", "verein": "FB-V",
-           "geschehen": "FB-C", "nachricht": "FB-NA"}
+           "geschehen": "FB-C", "nachricht": "FB-NA", "einsatz": "FB-EZ"}
 NATUR = "FB-N"
 
 
@@ -237,6 +237,9 @@ def bauen(still=False):
 
     # Geschichte: Chronik und Nachrichtenprotokoll mit Beteiligten (über die Besetzung des Kapitels), Orten und Strang
     geschichte_lesen(ding, aliase, eig, bez, dinge, K)
+
+    # Feuerwehr: Personal (Organisationsband Kap. 6, Personenband) und Einsätze (Einsatzchronik)
+    feuerwehr_lesen(ding, aliase, eig, bez, dinge, K)
 
     # Beziehungsnetze, Spitznamen, Running Gags, Ortsspitznamen
     netz = netze_lesen(aliase, dinge)
@@ -733,6 +736,64 @@ def geschichte(name=None, bis=None, seit=None):
     return sorted(out, key=lambda x: x[0])   # gleiche Minute: Reihenfolge der Chronik und des Protokolls
 
 
+def feuerwehr_lesen(ding, aliase, eig, bez, dinge, K):
+    personen = {}
+    for a_, i in aliase:
+        if i.startswith("FB-P") and " " in a_: personen.setdefault(a_, i)
+    wehr = next((i for a_, i in aliase if a_ == "freiwillige feuerwehr der stadt"), None)
+    # Organisationsband Kap. 6: Tabellen je Wache und Kern
+    wache = kern = None; drin = False
+    for z in _lies(os.path.join(B, "Organisationsband_Feuerwehr.md")).split("\n"):
+        h = re.match(r"^(#{2,3})\s+(.+?)\s*$", z)
+        if h:
+            if len(h[1]) == 2: drin = h[2].startswith("6 ·")
+            m = re.match(r"(Hauptwache|Wache Nordwest) · (.+)$", h[2])
+            wache, kern = (m[1], m[2]) if m else (None, None); continue
+        if not (drin and wache and z.startswith("| ")): continue
+        c = _zellen(z)
+        if len(c) < 6 or c[0] in ("Name",) or set(z.replace("|", "").strip()) <= set("-: "): continue
+        p = personen.get(re.sub(r"\*\*|\[\[[^|\]]*\||\]\]|\[\[|\\", "", c[0]).strip().lower())
+        if not p: continue
+        q = "Organisationsband_Feuerwehr#6 · Personal"
+        eig.extend(((p, "fw_wache", wache), (p, "fw_kern", kern), (p, "fw_dienstgrad", c[2].strip()), (p, "fw_funktion", c[3].strip())))
+        for zu in [x.strip() for x in re.split(r",|;", c[4]) if x.strip()]: eig.append((p, "fw_zusatz", zu))
+        if c[5].strip().lower() == "ja": eig.append((p, "fw_stufe1", "ja"))
+        if len(c) > 6 and c[6].strip(): eig.append((p, "fw_eingeschraenkt", c[6].strip()))
+        if wehr: bez.append((p, "mitglied_von", wehr, q))
+    # Personenband: „**Name (Alter)…. Seit JJJJ dabei, N Jahre, mit A …; Dienstgrad, Funktionen.**“ und Listenzeilen
+    rx = re.compile(r"^\s*-?\s*\*\*([^*(]+?) \((\d+)\)(?:, [^.*]*)?[.*]*\s*(?:\*\*,\s*)?[Ss]eit (\d{4})(?: dabei)?, (\d+) Jahre?(?:, mit (\d+))?")
+    for z in _lies(os.path.join(B, "Personenband_Feuerwehr.md")).split("\n"):
+        m = rx.match(z)
+        if not m: continue
+        p = personen.get(m[1].strip().lower())
+        if not p: continue
+        eig.extend(((p, "fw_seit", m[3]), (p, "fw_jahre", m[4]), (p, "fw_alter_pb", m[2])))
+        if m[5]: eig.append((p, "fw_eintrittsalter", m[5]))
+        if re.search(r"(?i)kein(?:e|)\s+Atemschutz|nicht Atemschutz|kein Atemschutzgeräteträger", z): eig.append((p, "fw_kein_atemschutz", "ja"))
+        if wehr: bez.append((p, "mitglied_von", wehr, "Personenband_Feuerwehr"))
+    # Einsatzchronik
+    fz = {}
+    for i, (_, art, n, _) in dinge.items():
+        if art == "fahrzeug":
+            for a_, j in aliase:
+                if j == i: fz[a_] = i
+    for z in _lies(os.path.join(ERZ, "Einsatzchronik_Firbrook.md")).split("\n"):
+        if not z.startswith("| ") or z.startswith("| Datum"): continue
+        c = _zellen(z)
+        d = _datum(c[0]) if c else None
+        if not d or len(c) < 9: continue
+        i = K.hole("FB-EZ", f"{d.isoformat()}|{c[1].strip()}|{c[2].strip()}")
+        ding(i, "einsatz", f"{c[2].strip()} · {c[3].strip()}", "Einsatzchronik_Firbrook")
+        eig.extend(((i, "datum", d.isoformat()), (i, "uhrzeit", c[1].strip()), (i, "stichwort", c[2].strip()), (i, "einsatzort", c[3].strip()),
+                    (i, "verlauf", c[5].strip()[:400]), (i, "ende", c[6].strip()), (i, "kapitel", c[8].strip()), (i, "quelle", "Einsatzchronik_Firbrook")))
+        for f in re.findall(r"\((\d/\d+-\d)\)", c[4]):
+            if f in fz: bez.append((fz[f], "rueckte_aus_zu", i, "Einsatzchronik_Firbrook"))
+        bes = _kapitel_besetzung(c[8])
+        for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+(?: [A-ZÄÖÜ][\wäöüßéèëç'-]+)?", c[4] + " " + c[5]):
+            p = bes.get(w.lower()) or bes.get(w.split()[0].lower())
+            if p: bez.append((p, "im_einsatz", i, "Einsatzchronik_Firbrook"))
+
+
 SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
 
 
@@ -1015,6 +1076,26 @@ def pruefen():
     for z, n, ps in db.execute("""select b.zu, d.name, group_concat(distinct p.name) from beziehung b join ding d on d.id=b.zu join ding p on p.id=b.von
                                   where b.art='elternteil_von' group by b.zu having count(distinct b.von) > 2"""):
         out.append(f"Mehr als zwei Eltern: {n} ({z}): {ps}")
+    # 9 Feuerwehr: „seit JJJJ, N Jahre, mit A“ rechnet; Alter im Personenband = Alter der Person
+    for i, n in db.execute("select id, name from ding where art='person' and id in (select id from eigenschaft where schluessel='fw_seit')"):
+        e = {k: w for k, w in db.execute("select schluessel, wert from eigenschaft where id=? and schluessel like 'fw_%' or (id=? and schluessel='alter')", (i, i))}
+        seit, jahre = int(e["fw_seit"]), int(e["fw_jahre"])
+        if 2026 - seit != jahre: out.append(f"Feuerwehr: {n} seit {seit}, aber {jahre} Jahre (2026 − {seit} = {2026 - seit}) [[Personenband_Feuerwehr]]")
+        alt = int(e.get("fw_alter_pb") or e.get("alter") or 0)
+        if e.get("fw_eintrittsalter") and alt and alt - jahre != int(e["fw_eintrittsalter"]):
+            out.append(f"Feuerwehr: {n} ({alt}) mit {e['fw_eintrittsalter']} eingetreten, aber {alt} − {jahre} = {alt - jahre} [[Personenband_Feuerwehr]]")
+        if e.get("alter") and e.get("fw_alter_pb") and e["alter"] != e["fw_alter_pb"]:
+            out.append(f"Feuerwehr: {n} im Personenband {e['fw_alter_pb']}, sonst {e['alter']} Jahre")
+    # 10 Alarm in der Chronik ohne Zeile in der Einsatzchronik
+    einsaetze = {(d, u) for d, u in db.execute("""select a.wert, b.wert from eigenschaft a join eigenschaft b on a.id=b.id
+                  where a.schluessel='datum' and b.schluessel='uhrzeit' and a.id like 'FB-EZ%'""")}
+    for i, n in db.execute("select id, name from ding where art='geschehen'"):
+        m = re.search(r"\b(?:Alarm|meldet|Melder)\b[^;]{0,40}?\b((?:B|TH|ABC|RD|W) ?\d?\s?[A-ZÄÖÜ][\wäöü-]*)", n)
+        if not m: continue
+        d = dict(db.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('datum','uhrzeit')", (i,)).fetchall())
+        if not any(dd == d.get("datum") and abs(int(uu.split(":")[0]) * 60 + int(uu.split(":")[1]) - int(d["uhrzeit"].split(":")[0]) * 60 - int(d["uhrzeit"].split(":")[1])) <= 15
+                   for dd, uu in einsaetze if re.match(r"\d{1,2}:\d\d", uu)):
+            out.append(f"Einsatzchronik: Alarm „{m[1]}“ am {d.get('datum')} um {d.get('uhrzeit')} (Chronik) hat keine Zeile in der Einsatzchronik")
     # 8 Geschichte: Namen in Chronik oder Nachrichtenprotokoll ohne Zuordnung; Person zur selben Zeit an zwei Orten
     for i, t, n in db.execute("select e.id, e.wert, d.name from eigenschaft e join ding d on d.id=e.id where e.schluessel='unaufgeloest'"):
         out.append(f"Geschichte: „{t}“ keiner Person zugeordnet (nicht in der Besetzung des Kapitels?) – {n[:80]} ({i})")
