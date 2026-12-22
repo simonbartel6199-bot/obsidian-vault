@@ -26,7 +26,7 @@ wo beide etwas Unvereinbares sagen:
   Motorsport Startnummer, Team und Rennwagen einer Fahrerin oder eines Fahrers gegen die Starterfelder; Meister und Plätze der
              Vorsaison gegen die Motorsportchronik; Sieg, Pole und Platz gegen das letzte Ergebnis vor dem Strang (auch in wörtlicher Rede)
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
-Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
+Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band. Deckt eine Zeile des Ausnahmenregisters einen Hinweis, steht das dahinter.
 
   python3 faktenabgleich.py "<Kapitel.md>"          # eigenständig
   import faktenabgleich; faktenabgleich.strang(zeilen, ort, tag) -> [(index, text)]   # aus kapitel_pruefen
@@ -788,6 +788,12 @@ def strang(zeilen, ort, tag=None):
     gesehen = set(); res = []
     for i, h in out:
         if (i, h) not in gesehen: gesehen.add((i, h)); res.append((i, h))
+    # Was das Ausnahmenregister deckt, bleibt sichtbar, ist aber gekennzeichnet
+    try:
+        import weltdb
+        res = [(i, h + (f" · gedeckt: Ausnahmenregister {g[0][1]}, „{g[0][2][:70]}“" if g else "")) for i, h in res for g in [weltdb.gedeckt(h)]]
+    except Exception:
+        pass
     return res
 
 

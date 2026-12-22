@@ -21,6 +21,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
   python3 weltdb.py rennen ["<Serie, Fahrer oder Team>"] [--seit/--bis JJJJ-MM-TT]   # Sitzungen am Ring, Ergebnisse bis zur Zeit der Geschichte
   python3 weltdb.py starter "<Serie, Fahrer oder Team>"   # Starterfelder: Nummer, Wagen, Klasse, Team, Fahrer, Alter, Kennung
+  python3 weltdb.py gedeckt "<Text eines Befunds>"   # welche Zeile des Ausnahmenregisters ihn deckt
   python3 weltdb.py bauform "<Bauwerk oder Adresse>"   # Baujahre, Baustil, Material, Dach, Geschosse aus dem Gebäudeführer
   python3 weltdb.py alltag "<Name>" [XIV|Montag|Trinken …]   # Alltag, Essen, Fortbewegung, Eigenheiten, Stimme aus dem Vollprofil
   python3 weltdb.py wetter JJJJ-MM-TT [--uhr H:MM] [--ort "<Ort>"]   # Wetter des Tags aus der Wetterchronik (danach gerechnet),
@@ -48,6 +49,7 @@ Tabellen
   rennsitzung(serie, lauf, name, beginn, ende, art, klasse)   Qualifyings und Rennen aus dem Rennkalender
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
+  ausnahme(nr, abschnitt, element, dokument, regel, grund, datum), ausnahme_anker(nr, anker)   Ausnahmenregister; gedeckt(text)
   Bauform: Eigenschaften gf_von/gf_bis, baujahre, baustil, lage_text, material, dach, geschosse je Bauwerk (Gebäudeführer),
            baustil und gf_absatz je Adresse mit eigenem Absatz; bautext(id) liefert den Kanontext zur Gestalt
   profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
@@ -161,6 +163,8 @@ def bauen(still=False):
     create table rennergebnis(beginn text, serie text, lauf text, name text, platz int, kp int, klasse text, nr text, fahrer text, person text, aus int);
     create table saisonplatz(jahr int, serie text, wertung text, platz int, name text, person text, team text);
     create table profil(person text, kapitel text, schluessel text, text text);
+    create table ausnahme(nr int, abschnitt text, element text, dokument text, regel text, grund text, datum text);
+    create table ausnahme_anker(nr int, anker text, art text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -464,6 +468,10 @@ def bauen(still=False):
     # der Geschichte, Meister und Platzierte der Vorsaison
     ms = motorsport_lesen(ding, aliase, eig, bez, dinge, K)
     for t, rows in ms.items(): c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows) if rows else None
+    # Ausnahmenregister: jede Zeile mit Ankern (Namen von Dingen, Kennungen, Funkrufnamen, Schlüsselwörter), damit Befunde als gedeckt gelten
+    au, an = ausnahmen_lesen(aliase, dinge)
+    c.executemany("insert into ausnahme values (?,?,?,?,?,?,?)", au)
+    c.executemany("insert into ausnahme_anker values (?,?,?)", an)
     # Bauform aus dem Gebäudeführer: Baujahre, Baustil, Material, Dach, Geschosse je Bauwerk, Stil einzelner Häuser (Adressen)
     bauform_lesen(aliase, eig, dinge)
     # Alltag und Stimme der sieben (Vollprofile XI, XIII, XIV, XV): Absätze, Eigenheiten, Stimme; daraus nie (Essen), tut_nicht,
@@ -1142,6 +1150,75 @@ def motorsport_lesen(ding, aliase, eig, bez, dinge, K):
     return out
 
 
+AU_STOPP = set("""Element Dokument Kapitel Abschnitt Satzanfang Derselbe Gleiche Gleicher Echte Reale Namen Name Notizen Notiz
+Geschichte Geschichten Stadt Zeile Zeilen Einzelhäuser Kanon Kanondokumente Auftraggeber Befund Prüfung Prüfskript Regel Realismus Welt
+Bände Bänden Bandes Organisationen Mehrere Satz Sätze Häuser Stichwortnotizen Stichwortnotiz Gestaltung Bauwerke Personen Person
+Gebäudeführer Bauwerksbuch Bauwerksbücher Bauwerksbüchern Vollprofil Vollprofile Vollprofilen Hausbuch Hausbücher Starterfelder Fuhrparkdokument
+Organisationsband Viertelband Viertelbänden Themenband Absätze Absatz Zeitleisten Zeitleiste Kurzprofilbänden Netzen Register""".split())
+
+
+def ausnahmen_lesen(aliase, dinge):
+    """Ausnahmenregister → [(nr, abschnitt, element, dokument, regel, grund, datum)] und [(nr, anker)].
+    Anker: Namen von Dingen im Element (ab 5 Zeichen), Kennungen (ST-07, 1/44-1, #66), fett, kursiv oder in Anführung Gesetztes,
+    großgeschriebene Wörter ab 6 Zeichen außer allgemeinen."""
+    t = _lies(os.path.join(B, "Ausnahmenregister.md")); out, anker = [], []
+    namen = sorted({a_ for a_, i in aliase if len(a_) >= 5 and dinge.get(i, (0, ""))[1] not in ("termin", "geschehen", "nachricht", "einsatz", "zeitleiste", "kleidung", "raum")
+                    and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a_)}, key=len, reverse=True)
+    abschnitt = ""; nr = 0
+    for z in t.split("\n"):
+        m = re.match(r"^## (.+)$", z)
+        if m: abschnitt = m[1].strip(); continue
+        if not z.startswith("| ") or z.startswith("| Element"): continue
+        c_ = [x.strip() for x in _zellen(z)]
+        if len(c_) < 5: continue
+        nr += 1
+        out.append((nr, abschnitt, *[re.sub(r"\*\*", "", x) for x in c_[:5]]))
+        el = re.sub(r"\*\*", "", c_[0]); kl = el.lower(); a_ = {}
+        woerter = set(re.findall(r"[\wäöüß'-]+", kl))
+        for n in namen:
+            if n.split()[0] in woerter and re.search(r"(?<![\w-])" + re.escape(n) + r"(?![\w])", kl): a_[n] = "name"
+        for x in re.findall(r"\b(?:ST|DK)-\d+\b|\b\d/\d{2}-\d\b|#\d+", el) + re.findall(r"\b(?=[A-Z0-9]*[A-Z])[A-Z0-9]{3,}\b", el):
+            a_[x.lower()] = "code"   # ST-07, 1/44-1, #66, WEC, HLF, 9X8
+        for x in re.findall(r"[„*]([^“*]{3,40})[“*]", c_[0]):
+            if len(x.strip()) >= 4: a_.setdefault(x.strip(" .").lower(), "wort")
+        for w in re.findall(r"\b[A-ZÄÖÜ][\wäöüß'-]{5,}", el):
+            if w not in AU_STOPP: a_.setdefault(w.lower(), "wort")
+        anker += [(nr, x, art) for x, art in sorted(a_.items())]
+    return out, anker
+
+
+def gedeckt(text):
+    """Ausnahmen, die einen Befund oder Hinweis decken: [(nr, abschnitt, element)]. Gedeckt ist, was zwei Anker einer Zeile an
+    verschiedenen Stellen nennt, davon mindestens ein Stichwort oder eine Kennung (ST-07, 1/44-1, WEC); Namen allein reichen nicht."""
+    db = verbindung(); kl = text.lower(); treffer = {}
+    for nr, a_, art in db.execute("select nr, anker, art from ausnahme_anker"):
+        m = re.search(r"(?<![\w-])" + re.escape(a_) + r"(?![\w])", kl)
+        if m: treffer.setdefault(nr, []).append((m.start(), m.end(), art))
+    out = []
+    for nr, spans in treffer.items():
+        spans = [s_ for s_ in spans if not any(o[0] <= s_[0] and s_[1] <= o[1] and o != s_ for o in spans)]   # „Bartel“ in „Simon Bartel“ zählt nicht extra
+        if len(spans) >= 2 and any(art != "name" for *_, art in spans):
+            r = db.execute("select abschnitt, element from ausnahme where nr=?", (nr,)).fetchone()
+            out.append((nr, r[0], r[1]))
+    return out
+
+
+def ausnahmen_pruefen():
+    """Ausnahmenregister selbst: genannte Dateien vorhanden, Datum lesbar, Element doppelt."""
+    db = verbindung(); out = []; vault = os.path.dirname(os.path.dirname(WELT))
+    dateien = {os.path.basename(p) for p in glob.glob(os.path.join(vault, "**", "*.*"), recursive=True) if "/Backup/" not in p}
+    gesehen = {}
+    for nr, ab, el, dok, regel, grund, datum in db.execute("select * from ausnahme"):
+        for d in re.findall(r"`([^`]+\.(?:md|py|svg))`", dok + " " + regel):
+            if "*" in d: continue
+            if os.path.basename(d) not in dateien: out.append(f"Ausnahmenregister {ab}: „{el[:60]}“ nennt `{d}`, die Datei gibt es nicht")
+        if not re.fullmatch(r"\d{2}\.\d{2}\.\d{4}", datum.strip()): out.append(f"Ausnahmenregister {ab}: „{el[:60]}“ ohne lesbares Datum („{datum[:20]}“)")
+        k = re.sub(r"\W+", " ", el.lower()).strip()
+        if k in gesehen: out.append(f"Ausnahmenregister: „{el[:60]}“ doppelt ({gesehen[k]} und {ab})")
+        gesehen[k] = ab
+    return out
+
+
 BAUSTOFFE = ["Kalkstein", "Sandstein", "Granit", "Backstein", "Klinker", "Bruchstein", "Feldstein", "Basalt", "Marmor", "Tuff", "Beton",
              "Fachwerk", "Schiefer", "Tonziegel", "Kupfer", "Zink", "Reet", "Schindel", "Lärche", "Blockbau", "Naturstein"]
 DACHFORM = ["Satteldach", "Walmdach", "Krüppelwalmdach", "Mansarddach", "Mansardwalmdach", "Flachdach", "Pultdach", "Zeltdach", "Kuppel",
@@ -1798,7 +1875,15 @@ def pruefen():
     out += wetter_pruefen()
     # 12 Motorsport: Startnummern, Fahrer und Alter in Starterfeldern und Vereinsbuch, Neulinge, Sitzungen zur selben Zeit
     out += motorsport_pruefen()
-    return out
+    # 13 Ausnahmenregister: genannte Dateien, Datum, doppelte Zeilen
+    out += ausnahmen_pruefen()
+    # Was eine Ausnahme deckt, ist kein Befund; es bleibt in GEDECKT sichtbar
+    global GEDECKT
+    GEDECKT = [(b, g) for b in out for g in [gedeckt(b)] if g]
+    return [b for b in out if not gedeckt(b)]
+
+
+GEDECKT = []   # [(befund, [(nr, abschnitt, element)])] aus dem letzten pruefen()
 
 
 if __name__ == "__main__":
@@ -1807,6 +1892,9 @@ if __name__ == "__main__":
     elif a[0] == "bauen": bauen()
     elif a[0] == "pruefen":
         bef = pruefen(); print(f"{len(bef)} Befunde"); print("\n".join("- " + x for x in bef))
+        if GEDECKT:
+            print(f"\n{len(GEDECKT)} durch das Ausnahmenregister gedeckt:")
+            for b, g in GEDECKT: print(f"- {b} · gedeckt: {g[0][1]}, „{g[0][2][:70]}“")
     elif a[0] == "stand":
         db = verbindung()
         for t in ("ding", "alias", "eigenschaft", "beziehung", "abschnitt", "fundstelle"):
@@ -1864,6 +1952,9 @@ if __name__ == "__main__":
         w = " ".join(a[1:]).lower()
         for r in verbindung().execute("select * from startplatz where lower(serie) like ? or lower(fahrer) like ? or lower(team) like ? order by serie, cast(nr as int)", (f"%{w}%",) * 3):
             print(f"{r['serie']} · #{r['nr']} · {r['wagen']}" + (f" · {r['klasse']}" if r['klasse'] else "") + f" · {r['team']} · {r['fahrer']}" + (f" ({r['alter_']})" if r['alter_'] else "") + (f" · {r['person']}" if r['person'] else ""))
+    elif a[0] == "gedeckt":
+        g = gedeckt(" ".join(a[1:]))
+        print("\n".join(f"{ab}: {el}" for _, ab, el in g) if g else "keine Ausnahme deckt das")
     elif a[0] == "bauform":
         for i in finde(" ".join(a[1:]))[:3]:
             print(f"{i} · {ding(i)['name']}")
