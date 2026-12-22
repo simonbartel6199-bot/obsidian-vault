@@ -211,6 +211,7 @@
 
 - Kann das Werkzeug nicht laufen: die Quellen, die es bündelt, für Figuren, Ort und Tag selbst lesen — vollständig in den Stellen, die für diesen Moment zählen.
 - Meldet das Paket einen Konflikt (Figur laut Kalender gerade anderswo), klären, bevor geschrieben wird: Die Vorgabe darf abweichen; Tätigkeiten richten sich nicht allein nach Kalender oder Vollprofil.
+- Welche Befehle wann laufen, steht kurz in der [[Kurzanleitung_Werkzeuge_Erzaehlen|Kurzanleitung Werkzeuge beim Erzählen]].
 
 ## 15 · Datum, Termine, Licht
 
