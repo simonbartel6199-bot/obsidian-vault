@@ -94,3 +94,5 @@ der Platz vor der Feldkirche
   - [[Vollprofil_Simon_Bartel#XI · Essen und Ernährung]]
   - [[Vollprofil_Simon_Bartel#XIII · Fortbewegung]]
   - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]
+- [[Wetterchronik_Firbrook]]
+  - [[Wetterchronik_Firbrook#Aus der Geschichte]]

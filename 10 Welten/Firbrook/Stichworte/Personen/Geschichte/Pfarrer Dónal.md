@@ -6,7 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1412 (Jahreszahlen in den Fundstellen)"
 organisation: []
-quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Privates_Netz_Firbrook", "Stimmenbuch_Firbrook", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Weihnachten_und_Advent", "Viertelband_Unterstadt"]
+quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Privates_Netz_Firbrook", "Stimmenbuch_Firbrook", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Kultur_und_Medien", "Themenband_Weihnachten_und_Advent", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---
 # Pfarrer Dónal
@@ -27,7 +27,7 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - Dónal der Unterstadt · *fest* · für alle
 - Organistin Nerys Bowen; Kirchenchor St. Dónal der Unterstadt (Buch der kleinen Vereine)
 - Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang, mit einem Zinnenturm, den man im ganzen Tal sieht.
-- … weitere 8 Stellen in den Fundstellen
+- … weitere 9 Stellen in den Fundstellen
 
 ## Verbunden mit
 - [[Fürstin Rhiannon]] · [[Unterstadt]] · [[Nerys Bowen]]
@@ -46,6 +46,7 @@ Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht, nimmt de
 - [[Terminregister#Frühling]]
 - [[Themenband_Kirchen_und_Glaube#Die Kirche der Unterstadt]]
 - [[Themenband_Kirchen_und_Glaube#Kirchenmusik]]
+- [[Themenband_Kultur_und_Medien#5 · Musik]]
 - [[Themenband_Weihnachten_und_Advent#9 · Bräuche]]
 - [[Themenband_Weihnachten_und_Advent#10 · Musik und Kirche]]
 - [[Viertelband_Unterstadt#1378–1412 · Die Kirche der Unterstadt]]

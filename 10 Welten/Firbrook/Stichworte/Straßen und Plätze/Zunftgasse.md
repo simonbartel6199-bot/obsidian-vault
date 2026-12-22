@@ -73,6 +73,8 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Vollprofil_Esme_Bartel#IX · Auftreten nach außen]]
   - [[Vollprofil_Esme_Bartel#X · Lieblingsorte und Hobbys]]
   - [[Vollprofil_Esme_Bartel#XIII · Fortbewegung]]
+- [[Wetterchronik_Firbrook]]
+  - [[Wetterchronik_Firbrook#Aus der Geschichte]]
 - [[Wohnungsbuch_Zunftgasse_14]]
   - [[Wohnungsbuch_Zunftgasse_14#Steckbrief]]
   - [[Wohnungsbuch_Zunftgasse_14#1 · Das Gebäude]]
