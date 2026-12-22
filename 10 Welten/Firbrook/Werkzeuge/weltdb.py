@@ -3747,7 +3747,11 @@ def selbst():
 
     # 4 · Vollständigkeit
     T = "4 Vollständigkeit"
+    # Alter nur Pflicht bei eigenem Eintrag („**Name (…“ oder „| **Name** |“); nur Erwähnte bekommen eines, wenn die Geschichte es braucht
+    # (Simon, 22.12.2026: „Machen wir so“)
+    alle_baende = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(B, "*.md")))
     for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('geburtsjahr','alter'))"):
+        if f"**{n} (" not in alle_baende and f"| **{n}** |" not in alle_baende: continue
         H(T, f"Person {n}: kein Alter und kein Geburtsjahr")
     for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='rolle' and trim(e.wert)!='')"):
         H(T, f"Person {n}: keine Rolle")

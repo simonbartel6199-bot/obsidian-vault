@@ -13,7 +13,7 @@ tags: [pruefbericht, datenbank]
 | 1 Links | 0 | 0 |
 | 2 Werkzeuge | 0 | 0 |
 | 3 Verknüpfungen | 0 | 1 |
-| 4 Vollständigkeit | 0 | 140 |
+| 4 Vollständigkeit | 0 | 82 |
 | 5 Aus der Geschichte | 0 | 0 |
 
 ## 3 Verknüpfungen
@@ -94,65 +94,7 @@ tags: [pruefbericht, datenbank]
 - Bauwerk Wohngebiet Klosterbrunn: kein Punkt auf dem Stadtplan
 - Bauwerk Wohngebiet Unterstadt: kein Punkt auf dem Stadtplan
 - Bauwerk Wohngebiet am Rand (Gartenfeld): kein Punkt auf dem Stadtplan
-- Person Abt Ciarán: kein Alter und kein Geburtsjahr
-- Person Achille Bouvier: kein Alter und kein Geburtsjahr
-- Person Aelis: kein Alter und kein Geburtsjahr
-- Person Ailsa Ramsden: kein Alter und kein Geburtsjahr
-- Person Alasdair Napier: kein Alter und kein Geburtsjahr
-- Person Alastair MacGlashan: kein Alter und kein Geburtsjahr
-- Person Alister Scott: kein Alter und kein Geburtsjahr
-- Person Arvid Bjarnason: kein Alter und kein Geburtsjahr
-- Person Augusta Powell: kein Alter und kein Geburtsjahr
-- Person Aymeric: kein Alter und kein Geburtsjahr
-- Person Bruce Anderson: kein Alter und kein Geburtsjahr
-- Person Bruder Daithí: kein Alter und kein Geburtsjahr
-- Person Bruder Diarmuid: kein Alter und kein Geburtsjahr
-- Person Bruder Fergan: kein Alter und kein Geburtsjahr
-- Person Caelan Powell: kein Alter und kein Geburtsjahr
-- Person Catriona Basset: kein Alter und kein Geburtsjahr
-- Person Cattavo: kein Alter und kein Geburtsjahr
-- Person Clarisse Parent: kein Alter und kein Geburtsjahr
-- Person Dagodubnos: kein Alter und kein Geburtsjahr
-- Person Dione De Smet: kein Alter und kein Geburtsjahr
-- Person Donalda Murray: kein Alter und kein Geburtsjahr
-- Person Florent: kein Alter und kein Geburtsjahr
-- Person Fürst Viridomaros: kein Alter und kein Geburtsjahr
-- Person Ghislaine de la Haye: kein Alter und kein Geburtsjahr
-- Person Hamish: kein Alter und kein Geburtsjahr
-- Person Hamon: kein Alter und kein Geburtsjahr
-- Person Henrik Strand: kein Alter und kein Geburtsjahr
-- Person Iain Ashby: kein Alter und kein Geburtsjahr
-- Person Ian Gordon: kein Alter und kein Geburtsjahr
-- Person Iestyn MacEachern: kein Alter und kein Geburtsjahr
-- Person Josce: kein Alter und kein Geburtsjahr
-- Person Laoghaire Ó Conchobhair: kein Alter und kein Geburtsjahr
-- Person Leopold Malet: kein Alter und kein Geburtsjahr
-- Person Lewis Hrafnsson: kein Alter und kein Geburtsjahr
-- Person Mairead Pryce: kein Alter und kein Geburtsjahr
-- Person Malvina Ó Dubhghaill: kein Alter und kein Geburtsjahr
-- Person Meister Barthélemy: kein Alter und kein Geburtsjahr
-- Person Meister Richer: kein Alter und kein Geburtsjahr
-- Person Meister Rotrou: kein Alter und kein Geburtsjahr
-- Person Muiris Ó Súilleabháin: kein Alter und kein Geburtsjahr
-- Person Murdo: kein Alter und kein Geburtsjahr
-- Person Mutter Hortense: kein Alter und kein Geburtsjahr
-- Person Myrddin Lewis: kein Alter und kein Geburtsjahr
-- Person Naoise Fitzgerald: kein Alter und kein Geburtsjahr
-- Person Normand Thibodeau: kein Alter und kein Geburtsjahr
-- Person Rian Edwards: kein Alter und kein Geburtsjahr
-- Person Ronald Baird: kein Alter und kein Geburtsjahr
 - Person Ronja Albrecht: keine Rolle
-- Person Ruaridh Munro: kein Alter und kein Geburtsjahr
-- Person Setanta Howell: kein Alter und kein Geburtsjahr
-- Person Sheila Giffard: kein Alter und kein Geburtsjahr
-- Person Steinmetz Cináed: kein Alter und kein Geburtsjahr
-- Person Säumerin Ríona: kein Alter und kein Geburtsjahr
-- Person Tasgetios: kein Alter und kein Geburtsjahr
-- Person Tudwal: kein Alter und kein Geburtsjahr
-- Person Vaughan Davis: kein Alter und kein Geburtsjahr
-- Person Waleran: kein Alter und kein Geburtsjahr
-- Person Wendel Gethin: kein Alter und kein Geburtsjahr
-- Person Winifred FitzHamon: kein Alter und kein Geburtsjahr
 - Straße Diviciacosstraße: kein Punkt auf dem Stadtplan
 - Straße Gervaiskai und Idriskai: kein Punkt auf dem Stadtplan
 - Straße Miners' Step: kein Punkt auf dem Stadtplan
