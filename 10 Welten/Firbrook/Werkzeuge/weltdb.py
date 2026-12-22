@@ -19,6 +19,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py anwesend "JJJJ-MM-TT HH:MM"   # wer laut Erzählstand zu dieser Zeit wo ist (Stränge und Chronik)
   python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
   python3 weltdb.py feiertage [JAHR]         # Feiertage nach der Rahmenfestlegung, mit Datum und Wochentag
+  python3 weltdb.py fahrzeuge ["<Name>"]     # Privatfahrzeuge und Rennwagen der sieben: Art, Farbe, Name, Stellplatz
   python3 weltdb.py offen ["<Ort>"] ["JJJJ-MM-TT HH:MM"]   # Öffnungszeiten aus den Bänden; mit Zeit: offen, zu oder unbekannt
   python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
   python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
@@ -283,6 +284,47 @@ def bauen(still=False):
             ding(i, "fahrzeug", f"{fr} {typ}", band)
             aliase.extend(((fr.lower(), i), (f"{fr} {typ}".lower(), i)))
             eig.extend(((i, "funkrufname", fr), (i, "fahrzeugtyp", typ), (i, "baujahr", bj), (i, "stellplatz", platz), (i, "quelle", band)))
+
+    # Privatfahrzeuge der sieben und Rennwagen: „#### Name · Typ · Baujahr · Stellplatz“ unter „### Person“ bzw. „## 4 · Rennwagen“
+    privat = os.path.join(B, "Fuhrparkdokument_Privatfahrzeuge.md")
+    if os.path.exists(privat):
+        pers = {a: j for a, j in aliase if j.startswith("FB-P")}
+        txt = _lies(privat); halter = None; i = None; uebers = {}
+        for z in txt.split("\n"):
+            if z.startswith("| ") and not z.startswith("| Fahrzeug") and not z.startswith("|---"):
+                cz = _zellen(z)
+                if len(cz) >= 8: uebers[(cz[0], cz[1])] = cz[2]
+        for z in txt.split("\n"):
+            h3 = re.match(r"^### (.+?)\s*$", z)
+            if h3: halter = pers.get(h3[1].strip().lower()); continue
+            if z.startswith("## 4"): halter = None
+            m = re.match(r"^#### ([^·]+?) · ([^·]+?) · ([^·]+?) · (.+?)\s*$", z)
+            if m:
+                name, typ, bj, platz = (x.strip() for x in m.groups())
+                i = K.hole("FB-FZ", f"Fuhrparkdokument_Privatfahrzeuge|{name}")
+                ding(i, "fahrzeug", f"{name} ({typ})", "Fuhrparkdokument_Privatfahrzeuge")
+                aliase.append((typ.lower(), i))
+                if name.lower() not in ("camper", "campervan", "reisemobil") and len(name) >= 4: aliase.append((name.lower(), i))
+                eig.extend(((i, "fahrzeugtyp", typ), (i, "baujahr", bj), (i, "stellplatz", platz), (i, "privat", name), (i, "quelle", "Fuhrparkdokument_Privatfahrzeuge")))
+                hn = next((v for (f, hh), v in uebers.items() if f == name and halter and pers.get(hh.lower()) == halter), "")
+                if hn: eig.append((i, "art", hn))
+                if halter: bez.append((halter, "haelt", i, "Fuhrparkdokument_Privatfahrzeuge"))
+                continue
+            if not i: continue
+            aus = re.match(r"^- \*\*Ausführung:\*\* ([^;]+)", z)
+            if aus: eig.append((i, "ausfuehrung", aus[1].strip()))
+            lack = re.search(r"Außen (?:\w+ )?in ([^.]+?) lackiert", z)
+            if lack: eig.append((i, "ausfuehrung", lack[1].strip()))
+            nm_ = re.match(r"^- \*\*Name:\*\* ([^.]+)\.", z)
+            if nm_: eig.append((i, "spitzname", nm_[1].strip())); aliase.append((nm_[1].strip().lower(), i))
+            sp_ = re.search(r"\bheißt ([A-ZÄÖÜ][\wäöüß]+(?: [A-ZÄÖÜ][\wäöüß]+)?)", z)
+            if sp_ and z.startswith("- **Besonderheiten:**"):
+                eig.append((i, "spitzname", sp_[1])); aliase.append((sp_[1].lower(), i))
+            fa = re.match(r"^- \*\*Team und Fahrer(?:in)?:\*\* ([^,]+), ([^,]+), Startnummer (\d+)", z)
+            if fa and pers.get(fa[2].strip().lower()):
+                bez.append((pers[fa[2].strip().lower()], "faehrt_rennwagen", i, "Fuhrparkdokument_Privatfahrzeuge")); eig.append((i, "team", fa[1].strip()))
+            ant = re.match(r"^- \*\*(?:Antrieb|Fahrgestell und Motor|Motor):\*\* (.+)", z)
+            if ant: eig.append((i, "antrieb", ant[1][:160]))
 
     # Termine aus den Kalendern (Regeln wie termine.py)
     try:
@@ -2937,6 +2979,14 @@ if __name__ == "__main__":
     elif a[0] == "feiertage":
         j = int(a[1]) if len(a) > 1 else 2027
         for d, n in sorted(feiertage(j).items()): print(f"{d:%d.%m.%Y} {['Mo','Di','Mi','Do','Fr','Sa','So'][d.weekday()]} · {n}")
+    elif a[0] == "fahrzeuge":
+        db = verbindung(); name = " ".join(a[1:])
+        for p, art, f in db.execute("select von, art, zu from beziehung where art in ('haelt','faehrt_rennwagen') order by von"):
+            pn = db.execute("select name from ding where id=?", (p,)).fetchone()[0]
+            if name and name.lower() not in pn.lower(): continue
+            e = ding(f)["eigenschaften"]
+            print(f"{pn} · {ding(f)['name']} · {e.get('art', [''])[0] or ('Rennwagen, ' + e.get('team', [''])[0])} · {e.get('ausfuehrung', [''])[0]}"
+                  + (f" · heißt {e['spitzname'][0]}" if e.get("spitzname") else "") + f" · {e.get('stellplatz', [''])[0]}")
     elif a[0] == "straenge":
         db = verbindung(); kap = " ".join(a[1:])
         for r in db.execute("select kapitel, nr, ort, beginn, ende, namen, woerter, chronik from strang order by kapitel, nr"):

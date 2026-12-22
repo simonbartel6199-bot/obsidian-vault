@@ -897,6 +897,60 @@ def oeffnung(zeilen, ort, zeitpunkt=None):
     return list(dict.fromkeys(out))
 
 
+FARBE = {"weiß": r"weiß|white|creme", "blau": r"blau|blue", "schwarz": r"schwarz|black", "grün": r"grün|green", "rot": r"rot\b|red|bordeaux",
+         "grau": r"grau|grey|gray", "silbern": r"silber|silver", "gelb": r"gelb|yellow", "rosa": r"rosa|rosé|rose"}
+FAHR_VERB = re.compile(r"(?i)\b(fährt|fahren|steigt|parkt|startet|stellt|lenkt|setzt sich (?:ans|hinters) Steuer|sein\w*|ihr\w*|lädt|tankt)\b")
+_FZ = {}
+
+
+def fahrzeuge(zeilen):
+    """Fahrzeuge der sieben im Text gegen das Fuhrparkdokument Privatfahrzeuge: Marke oder Modell, das die Figur nicht hat;
+    Farbe gegen die Ausführung; Tanken bei einem Elektroauto."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        if not _FZ:
+            for p, f in db.execute("select von, zu from beziehung where art in ('haelt','faehrt_rennwagen')"):
+                d = weltdb.ding(f); e = d["eigenschaften"]
+                worte = {w for w in re.findall(r"[A-Za-zÄÖÜäöüßŠšë0-9#-]{3,}", e.get("fahrzeugtyp", [""])[0]) if not re.fullmatch(r"\d{1,2}|[a-z].*", w)}
+                worte |= {x for x in e.get("privat", []) + e.get("spitzname", [])}
+                _FZ.setdefault(p, []).append({"name": d["name"], "worte": worte, "farbe": " ".join(e.get("ausfuehrung", [])),
+                                              "elektro": bool(re.search(r"Elektro", " ".join(e.get("art", []))))})
+            _FZ["_alle"] = {w: p for p, fz in _FZ.items() if p != "_alle" for f in fz for w in f["worte"]}
+            _FZ["_namen"] = {}
+            for p in [p for p in _FZ if p.startswith("FB-P")]:
+                n = weltdb.ding(p)["name"]; _FZ["_namen"][n] = p; _FZ["_namen"][n.split()[0]] = p
+    except Exception:
+        return out
+    alle = _FZ.get("_alle", {})
+    if not alle: return out
+    wrx = re.compile(r"(?<![\wÄÖÜäöüß#-])(" + "|".join(re.escape(w) for w in sorted(alle, key=len, reverse=True)) + r")(?![\wÄÖÜäöüß-])")
+    prx = re.compile(r"\b(" + "|".join(re.escape(n) for n in sorted(_FZ["_namen"], key=len, reverse=True)) + r")\b")
+    for i, z in zeilen:
+        if not z.strip() or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in SATZ.split(z.lstrip("> ")):
+            erz = ohne_rede(satz)
+            woerter = [m[1] for m in wrx.finditer(erz)]
+            if not woerter: continue
+            leute = list(dict.fromkeys(_FZ["_namen"][m[1]] for m in prx.finditer(erz)))
+            if len(leute) != 1 or not FAHR_VERB.search(erz): continue
+            p = leute[0]; eigene = _FZ.get(p, []); name = weltdb.ding(p)["name"]
+            for w in woerter:
+                treffer = [f for f in eigene if w in f["worte"]]
+                if not treffer:
+                    gehoert = weltdb.ding(alle[w])["name"] if alle.get(w) else "?"
+                    out.append((i, f"Fahrzeug: „{w}“ bei {name} – laut Fuhrparkdokument Privatfahrzeuge gehört es {gehoert}; {name} hat {', '.join(f['name'] for f in eigene) or 'kein Fahrzeug'}"))
+                    continue
+                f = treffer[0]
+                for farbe, rx in FARBE.items():
+                    if re.search(r"\b" + farbe[:4] + r"\w*\s+(?:\w+\s+)?" + re.escape(w), erz, re.I) and f["farbe"] and not re.search(rx, f["farbe"], re.I):
+                        out.append((i, f"Fahrzeug: {farbe} bei {f['name']} – Ausführung laut Fuhrparkdokument: {f['farbe']}"))
+                if f["elektro"] and re.search(r"(?i)\btankt\b|Tankstelle|Zapfsäule|Sprit|Benzin|Diesel", erz):
+                    out.append((i, f"Fahrzeug: {f['name']} ist ein Elektroauto – im Text getankt"))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -909,7 +963,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

@@ -9,7 +9,7 @@ oder Viertel, so wie er in den Bänden heißt. Ausgabe nach stdout oder --aus.
 
 Inhalt: Zeit und Licht am Ort · Wetter (heute, Vortag, Vorhersage) · Termine des Tages, laut Kalender jetzt, nächstes
 persönliches und allgemeines Ereignis · Sport des Tages · je Figur Stimme (Stimmenbuch), Alltag (Vollprofil XIV),
-Kleiderschrank kurz, Wohnort und Wege · Beziehungen zwischen den Anwesenden und ihr Umfeld · der Ort in Bänden und
+Kleiderschrank kurz, Fahrzeuge, Wohnort und Wege · Beziehungen zwischen den Anwesenden und ihr Umfeld · der Ort in Bänden und
 Netzen · was die Figuren schon erlebt und geschrieben haben (Chroniken, Nachrichtenprotokoll) · Fundstellen zum
 gezielten Nachlesen · Nahverkehr am Ort: nächste Haltestellen, was zur Uhrzeit fährt. Liest nur."""
 import os, re, sys, json, glob, datetime as dt
@@ -287,6 +287,16 @@ def figur_teil(f, t, wetter_heute, ort=""):
             if stuecke: teile.append(f"{titel}: " + ", ".join(s.strip("„“\"") for s in stuecke))
         out += ["", f"**Kleidung** (Wetter heute: {wetter_heute}) – Stil: {stil}", *[f"- {x}" for x in teile],
                 f"*Ganz: [[Kleiderschrank {f['name']}]] (Schuhe, Accessoires, Frisuren)*"]
+    try:   # Fahrzeuge aus dem Fuhrparkdokument Privatfahrzeuge (über die Weltdatenbank)
+        import weltdb
+        db = weltdb.verbindung(); fz = []
+        for (z,) in db.execute("select zu from beziehung where von=? and art in ('haelt','faehrt_rennwagen')", (f.get("id", ""),)):
+            d = weltdb.ding(z); e = d["eigenschaften"]
+            fz.append(f"{d['name']}" + (f", {e['ausfuehrung'][0]}" if e.get("ausfuehrung") else "") + (f", heißt {e['spitzname'][0]}" if e.get("spitzname") else "")
+                      + (f", {e['art'][0]}" if e.get("art") else "") + f", steht {e.get('stellplatz', ['?'])[0]}")
+        if fz: out += ["", "**Fahrzeuge** (Fuhrparkdokument Privatfahrzeuge):", *[f"- {x}" for x in fz]]
+    except Exception:
+        pass
     return out
 
 
