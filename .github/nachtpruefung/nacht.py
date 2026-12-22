@@ -371,7 +371,10 @@ def aenderungen(vault):
         if re.search(r'/Bände/[^/]+\.md$', pfad) and not re.search(r'Vorbildband', pfad) \
                 or (re.match(r'10 Welten/[^/]+/', pfad) and not re.search(r'/(Bände|Stichworte|Werkzeuge|Plaene|Erzählen|Handlung)/', pfad) and pfad.endswith('.md')):
             out.append({'datei': pfad, 'plus': plus, 'minus': minus})
-    return {'seit': seit, 'datum': st.get('datum'), 'dateien': out}
+    return {'seit': seit, 'datum': st.get('datum'), 'dateien': out,
+            'lesehinweise': ['Kapitel der Geschichten: Jeder Strang (Chronik, Spalte Strang) wird ein Stück am Stück erzählt; '
+                             'springt die Uhrzeit zwischen zwei Strängen zurück, ist das gewollt und kein Befund. '
+                             'Melden nur, wenn die Uhrzeit innerhalb desselben Strangs zurückspringt.']}
 
 
 def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=None):

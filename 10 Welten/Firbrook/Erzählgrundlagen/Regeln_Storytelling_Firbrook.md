@@ -126,7 +126,7 @@
 - **Je Antwort genau ein Abschnitt (ein Strang), dann endet die Antwort.** Der nächste Abschnitt kommt erst nach Simons nächster Eingabe, auch wenn das Kapitel mehrere Stränge hat oder die Vorgabe mehrere Szenen nennt.
 - Nach einem Kapitel nicht fragen, wie es weitergeht; das Fragen unterbricht den Fluss.
 - Der Tag endet je Figur: wenn sie schlafen geht oder die Vorgabe es sagt; für die anderen läuft er weiter (Esme schläft, Simon ist im Einsatz). Wer nicht erzählt wird, hat seinen Tag trotzdem; kommt sie wieder vor, passt das Inzwischen zu dem, was über sie feststeht und schon erzählt ist.
-- **Tagesende = Simons Ansage.** Dann ohne Abschnitt: Rückblick, kurzer Fließtext (ein bis zwei Absätze), wichtigste Ereignisse und Entwicklungen zwischen den Figuren, nur aus dem Erzählten (Chronik des Tages als Grundlage). Derselbe Text still in die Chronik unter die letzte Zeile des Tages: `**Rückblick Mo 21.12.2026** (Kapitel N): …`, darunter neuer Tabellenkopf.
+- **Tagesende = Simons Ansage.** Dann ohne Abschnitt: Rückblick, kurzer Fließtext (ein bis zwei Absätze), wichtigste Ereignisse und Entwicklungen zwischen den Figuren, nur aus dem Erzählten (Chronik des Tages als Grundlage). Derselbe Text still in die Chronik unter die letzte Zeile des Tages: `**Rückblick Mo 21.12.2026** (Kapitel N): …`, darunter neuer Tabellenkopf (mit Spalte Strang).
 - **Tagesbeginn:** Vor dem ersten Abschnitt eines neuen Tages, in derselben Antwort davor: `python3 Werkzeuge/termine.py tagesplan JJJJ-MM-TT` ausgeben (öffentliche Termine, Spiele, die sieben). Nur im Chat, nicht in den Vault. Dann der Abschnitt.
 
 | Eingabe | Folge |
@@ -243,7 +243,7 @@
 
 ### Chronik
 
-- Nach jedem Kapitel, mit Datum und Kapitel: was in der Geschichte passiert ist. Grundlage dafür, was die Figuren später wissen können ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]).
+- Nach jedem Kapitel, mit Datum, Uhrzeit, Strang und Kapitel: was in der Geschichte passiert ist. **Strang** = die Figur, deren Strang die Szene erzählt (bei zwei Geschwistern beide, z. B. „Rhiannon und Cilian“). Zeilen nach Uhrzeit sortiert, nicht nach Strang. Rücksprünge der Uhrzeit zwischen Strängen im Kapitel sind gewollt. Grundlage dafür, was die Figuren später wissen können ([[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]).
 - Am Tagesende der Rückblick als Kapitelende (11).
 - Mitgeschrieben im Ordner Erzählgrundlagen: [[Chronik_Firbrook|Chronik]], [[Einsatzchronik_Firbrook|Einsatzchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]], [[Sportchronik_Firbrook|Sportchronik]].
 
