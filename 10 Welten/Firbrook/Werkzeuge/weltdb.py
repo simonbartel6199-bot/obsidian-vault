@@ -646,6 +646,15 @@ def bauen(still=False):
     c.executemany("insert into wetter_fest values (?,?,?,?,?)", wf)
     # Lage auf dem Stadtplan (1 Einheit = 1 m, Nullpunkt oben links, Norden oben); nach den Adressen
     lz = karte_lesen(aliase, dinge)
+    # Koordinaten aus dem Ortsnamenregister („| **Adlerfels-Unterstand** | … | x 3.931 · y 12.420 | … |“) für Dinge ohne Punkt auf dem Plan
+    hat_p = {r[0] for r in lz}; al = {}
+    for a_, j in aliase: al.setdefault(a_, j)
+    for z in _lies(os.path.join(B, "Ortsnamenregister.md")).split("\n"):
+        m = re.match(r"^\|\s*\*\*(.+?)\*\*\s*\|.*?\bx ([\d.]+) · y ([\d.]+)", z)
+        if not m: continue
+        j = al.get(m[1].strip().lower())
+        if j and j not in hat_p:
+            lz.append((j, float(m[2].replace(".", "")), float(m[3].replace(".", "")), "Ortsnamenregister")); hat_p.add(j)
     c.executemany("insert into lage values (?,?,?,?)", lz)
     # Erzählstand: Stränge der Kapitel (Ort, Beginn, Ende), wer wann wo war (Chronik, sonst Ereigniszeile), Chronik → Strang
     st, au_, zu = erzaehlstand_lesen(aliase, dinge, lz, K)
@@ -1861,6 +1870,9 @@ def wetter_am(tag, uhr=None, ort=None):
     return d
 
 
+DORF_PLATZHALTER = {"Dorf im Vorland": "Neelville", "Dorf im Kessel": "Glenhaven", "Bergsiedlung": "Candlewick"}
+
+
 def karte_lesen(aliase, dinge):
     """Punkte für Dinge: Kennungen und Namen in den Kommentaren, Adressen in den Kommentaren, eindeutige Beschriftungen."""
     svg = _lies(KARTE)
@@ -1886,6 +1898,13 @@ def karte_lesen(aliase, dinge):
                 if i: out.append((i, pt[0], pt[1], "Adresse im Kommentar"))
             kl = kom.lower(); kopf = kl.split(":")[0].split(",")[0].strip()
             if kopf in einzig: out.append((einzig[kopf], pt[0], pt[1], "Kommentar"))
+            # Der Stadtplan nennt die Dörfer noch mit Platzhaltern (Ortsnamenregister: Neelville im Vorland, Glenhaven im Osten des
+            # Kessels, Candlewick die Bergsiedlung): „Feuerwehrhaus (1–2 Fahrzeuge) (Dorf im Vorland)“ → „Feuerwehrhaus (Neelville)“
+            dm = re.search(r"\((Dorf im Vorland|Dorf im Kessel|Bergsiedlung)\)", kom)
+            if dm:
+                basis = re.split(r"\s*[(,:]", kom, 1)[0].strip().lower()
+                k2 = f"{basis} ({DORF_PLATZHALTER[dm[1]].lower()})"
+                if k2 in einzig: out.append((einzig[k2], pt[0], pt[1], "Kommentar, Dorf"))
         if label:
             i = einzig.get(label.strip().lower())
             if i: out.append((i, pt[0], pt[1], "Beschriftung"))
