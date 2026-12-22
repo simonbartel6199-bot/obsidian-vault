@@ -100,3 +100,9 @@
 | Wie viel Holz das Tal nach dem Kohleausstieg von außen kauft und ob sich eine größere Geothermie lohnt | `Oeffentliches_Netz.md` 2.3 und 5; `Themenband_Infrastruktur.md` | Lücken im Kanon werden geschlossen | die Frage entscheidet der Stadtrat bis 2038; **kein Befund** | 10.12.2026 |
 | Wem die Ruine *Caisteal Nèill* wirklich gehört; offiziell niemandem | `Oeffentliches_Netz.md` 3.2 und 5; `Ortsband_Neelville.md` 2 | Lücken im Kanon werden geschlossen | gewollt (Auftraggeber); die Ortsgemeinde lässt führen, Fitz-Néel bezahlt das Burgfest, wem sie gehört, bleibt offen; **kein Befund** | 10.12.2026 |
 | Objekt der Jahreshauptübung 2027; im Dienstplan steht „Objekt wird in der Geschichte festgelegt“ | `Organisationsband_Feuerwehr.md`, Dienstplan 2027, 25.09.2027 | Lücken im Kanon werden geschlossen; keine Arbeitsvermerke im Kanon | gewollt (Auftraggeber); das Objekt entsteht mit der Geschichte, der Satz steht so, damit es nicht als offener Punkt gilt; **kein Befund** | 13.12.2026 |
+
+## 8 · Geschichten
+
+| Element | Dokument | verletzte Regel | Grund | Datum |
+|---|---|---|---|---|
+| Simon Bartels Fahrt vom Mönchsufer 54 zur Hauptwache in der Nacht zum 21.12.2026: ab 0:36, an 0:41 (etwa 4,6 km) | `Kapitel 001.md` (Advent im Tal), Strang 2; `Chronik_Firbrook.md` | Weg in der erzählten Zeit nicht zu schaffen | Kapitel 1 ist erzählt und wird nicht rückwärts geändert | 22.12.2026 |
