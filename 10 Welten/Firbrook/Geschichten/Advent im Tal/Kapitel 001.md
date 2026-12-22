@@ -432,7 +432,7 @@ Im Wartezimmer des Versorgungszentrums sitzen um 10:00 Uhr sechs Leute unter ein
 
 „Als Nächstes Blutabnahme, Frau aus der Unterstadt“, sagt Catalina vom Gang aus, im Vorbeilaufen, das Telefon am Ohr, auf der immer gleichen Strecke zwischen Empfang und Labor. „Nüchtern, Zehn-Uhr-Termin, Nadelangst.“ Dann, ins Telefon: „Nein, Herr Aksoy, der Befund ist noch nicht da.“
 
-Josephine steht neben der Liege, den Tupfer schon in der Hand, und sieht aus wie jemand, der die Reihenfolge der Handgriffe in Gedanken noch einmal abgeht. Sie ist neunzehn und seit September in der Ausbildung, und Simon hat ihr in der ersten Woche gesagt, dass man in diesem Beruf vor allem lernt, den Mund zu halten, wenn jemand sich konzentriert, und danach zu reden, damit er es nicht mehr tut.
+Josephine steht neben der Liege, den Tupfer schon in der Hand, und sieht aus wie jemand, der die Reihenfolge der Handgriffe in Gedanken noch einmal abgeht. Sie ist neunzehn und im zweiten Lehrjahr, und Simon hat ihr in der ersten Woche gesagt, dass man in diesem Beruf vor allem lernt, den Mund zu halten, wenn jemand sich konzentriert, und danach zu reden, damit er es nicht mehr tut.
 
 Die Patientin kommt herein, Mitte siebzig, ehemals Orgelbauerin, wie Simon weiß, mit einer Tasche voller Schals und einem Blick, der den Raum prüft wie eine Pfeife. Sie setzt sich, sieht die Kanüle und schließt die Augen.
 
