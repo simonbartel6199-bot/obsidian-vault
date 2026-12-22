@@ -2696,7 +2696,39 @@ def wissen(name, bis=None):
                 z = zeit(n)
                 if bis and z > bis: continue
                 out.append((z, "nachricht", n, db.execute("select name from ding where id=?", (n,)).fetchone()[0], art))
+    if ids and not _IM_GESPRAECH:
+        out += _gehoert(ids, bis, {x[2] for x in out})
     return sorted(set(out))
+
+
+_IM_GESPRAECH = []   # Schutz gegen Rekursion
+
+
+def _gehoert(ids, bis, bekannt):
+    """Stufe „im Gespräch“ (Simon, 22.12.2026): Wer im Strang mit jemandem zusammen ist, der eine frühere Chronikzeile weiß,
+    und in der wörtlichen Rede dieses Strangs fallen zwei Kennwörter der Zeile, weiß sie ab Beginn des Strangs.
+    Nur anwesend sein reicht nicht."""
+    db = verbindung(); ww = wissensworte(); out = []; _IM_GESPRAECH.append(1)
+    try:
+        strs = sorted({(v, k, s) for p in ids for v, k, s in db.execute("select von, kapitel, strang from aufenthalt where person=?", (p,))
+                       if not bis or v <= bis})
+        andere_w = {}
+        for von, kap, nr in strs:
+            andere = {q for (q,) in db.execute("select person from aufenthalt where kapitel=? and strang=?", (kap, nr)) if q not in ids}
+            if not andere: continue
+            rede = " ".join(re.findall(r"„([^“]+)“|\"([^\"]+)\"", _strang_text(kap, nr)) and
+                            [a or b for a, b in re.findall(r"„([^“]+)“|\"([^\"]+)\"", _strang_text(kap, nr))]).lower()
+            if not rede: continue
+            for q in andere:
+                if q not in andere_w: andere_w[q] = wissen(q)
+                for z, art, g, text, wie in andere_w[q]:
+                    if art != "geschehen" or g in bekannt or z >= von: continue
+                    kw = ww.get(g, set())
+                    if len([w for w in kw if w in rede]) >= 2:
+                        bekannt.add(g); out.append((von, "geschehen", g, text, f"im Gespräch ({kap}, Strang {nr})"))
+    finally:
+        _IM_GESPRAECH.pop()
+    return out
 
 
 def wissensworte():
