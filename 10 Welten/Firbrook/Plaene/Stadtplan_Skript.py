@@ -196,7 +196,7 @@ BURG_PH = np.array([[13736.2, 9535.8], [13726.8, 9528.0], [13721.5, 9516.6], [13
 # ---------------------------------------------------------------- Gemarkungen
 m_city = poly_mask(CITY); m_ren = poly_mask(RENN)
 m_lake_zone = ndimage.binary_dilation(lake_t, iterations=6)
-# Gemarkung Dorf Ost: Dorf + Ausläufer, schneidet die Rennstrecke
+# Gemarkung Glenhaven: Dorf + Ausläufer, schneidet die Rennstrecke
 dorfO_zone = poly_mask(np.array([(16300, 9300), (17500, 9000), (18100, 10000), (17700, 11300),
                                  (16900, 12700), (16700, 14700), (16000, 14600), (16100, 12600), (16500, 11200), (16100, 10200)]))
 dorfV_zone = poly_mask(np.array([(12200, 21300), (13600, 21200), (14600, 21900), (14500, 23200),
@@ -214,7 +214,7 @@ for _ in range(30):
 m_stadt = stadt_mask(L)
 m_dorfO = dorfO_zone & (hs < L + 150)
 m_dorfV = dorfV_zone & ~m_stadt
-bergS_zone = ((X - 20150) ** 2 + (Y - 12300) ** 2 < 440 ** 2)                          # Bergsiedlung am Karsee Ost: eigene Gemarkung, aus dem Nationalpark ausgenommen (Entwurf)
+bergS_zone = ((X - 20150) ** 2 + (Y - 12300) ** 2 < 440 ** 2)                          # Candlewick am Karsee Ost: eigene Gemarkung, aus dem Nationalpark ausgenommen (Entwurf)
 m_np = ~(m_stadt | m_dorfO | m_dorfV | bergS_zone | (vorland & (hs < 1150)))
 
 def dp(pts, eps):
@@ -274,7 +274,7 @@ def _dcity(p):
     return float(np.min(np.hypot(*(p - (a_ + ab * t[:, None])).T)))
 EINZELHOEFE = []
 _kand_h = []
-for _gi, _grp in enumerate(_fl_grp[:6]):                                 # ohne die Flur am Dorf im Vorland
+for _gi, _grp in enumerate(_fl_grp[:6]):                                 # ohne die Flur bei Neelville
     _pts = np.vstack(_grp); _cg = _pts.mean(0)
     _best = max(_pts, key=lambda p: _dcity(p))
     _kand_h.append((_dcity(_best), _gi, _best, _cg))
@@ -364,7 +364,7 @@ ring_pts = blob(12000, 10900, 720, 580, rot=-0.35, rough=0.06, n=48, seed=42)
 HAUPT = {
     "Rhiannonring": np.r_[ring_pts, ring_pts[:1]],
     "Südachse (Bundesstraße – Bahnhof – Altstadt)": np.array([B_END, (12500, 16000), (12450, 14800), (12250, 13600), (12050, 12950), (12000, 11480)]),
-    "Ostachse (Altstadt – Stadion – Dorf Ost)": np.array([(12700, 10950), (13600, 11050), (14300, 11150), (14850, 10500)]),
+    "Ostachse (Altstadt – Stadion – Glenhaven)": np.array([(12700, 10950), (13600, 11050), (14300, 11150), (14850, 10500)]),
     "Nordachse (Altstadt – Arena – Seilbahn)": np.array([(12050, 10320), (12250, 9750), (12300, 9320)]),
     "Südostachse (Bahnhof – Rennstrecke)": np.array([(12250, 13050), (13300, 12750), (14200, 12550), (14700, 12500)]),
     "Westachse (Altstadt – Fluss)": np.array([(11300, 10850), (10500, 10900), (9800, 11000), (8600, 11250), (7700, 11400)]),
@@ -443,7 +443,7 @@ PASS_S = route((14700, 12500), nearest(RING, (17500, 17500)), 0.12, lakes_all | 
 col_w = hs[60:400, 1]; pw_y = (60 + int(np.argmin(col_w))) * G
 PASS_W = route((7700, 11400), (60, pw_y), 0.12, lakes_all, climb_w=3.0, step=1)
 pw_z = zprof(PASS_W)
-# Bahn: Schleife am Dorf im Vorland (zweigt südlich ab, mündet nördlich wieder ein)
+# Bahn: Schleife bei Neelville (zweigt südlich ab, mündet nördlich wieder ein)
 def at_y(line, yv): return tuple(line[np.argmin(np.abs(line[:, 1] - yv))])
 dv = DORF_V.mean(axis=0)
 B_SUED = at_y(BAHN, dv[1] + 1350); B_NORD = at_y(BAHN, dv[1] - 2300)
@@ -668,7 +668,7 @@ for _q in _wr.uniform(_bb_[0], _bb_[1], (9000, 2)):
         w(f'<circle cx="{_q[0]:.0f}" cy="{_q[1]:.0f}" r="{_wr.uniform(4, 7):.1f}" fill="{P["gruen"]}" fill-opacity="0.8"/>'); _bz += 1
         if _bz >= 700: break
 print("WALLGARTEN", dict(ha=round((area(ring_pts) - area(ALTSTADT)) / 1e4, 1), promenade_km=round(length(np.r_[WALLPROMENADE, WALLPROMENADE[:1]]) / 1000, 2), baeume=_bz))
-for nm, d_ in (("Dorf Ost", DORF_O), ("Dorf Vorland", DORF_V)):
+for nm, d_ in (("Glenhaven", DORF_O), ("Neelville", DORF_V)):
     w(f'<path d="{poly_d(d_)}" fill="{P["ziegel_h"]}" fill-opacity="0.45" stroke="{P["ziegel_h"]}" stroke-width="10"/><!-- {nm} -->')
 w('<!-- Platzhalterflächen -->')
 for nm, r_ in (("Stadion", STADION), ("Arena", ARENA)):          # Rennstrecke: Grundriss ST-44 (Entwurf), kein Platzhalter mehr
@@ -676,7 +676,7 @@ for nm, r_ in (("Stadion", STADION), ("Arena", ARENA)):          # Rennstrecke: 
 w('<!-- Grenzen: Gemarkungen innen, Gemeindegebiete, Nationalpark -->')
 for g in GEM_INNER:
     w(f'<path d="{poly_d(g, False)}" fill="none" stroke="{P["schrift2"]}" stroke-width="8" stroke-dasharray="20 60"/>')
-for nm, g in (("Stadtgebiet", STADT), ("Gemarkung Dorf Ost", DORFO_G), ("Gemarkung Dorf Vorland", DORFV_G), ("Gemarkung Bergsiedlung (Entwurf)", BERGS_G)):
+for nm, g in (("Stadtgebiet", STADT), ("Gemarkung Glenhaven", DORFO_G), ("Gemarkung Neelville", DORFV_G), ("Gemarkung Candlewick (Entwurf)", BERGS_G)):
     w(f'<path d="{poly_d(g)}" fill="none" stroke="{P["kontur"]}" stroke-width="22" stroke-dasharray="160 50 30 50"/><!-- {nm}, {area(g)/1e6:.1f} km² -->')
 # Nationalpark: alles Gebirge außerhalb der Gemeindegebiete
 np_d = []
@@ -706,10 +706,10 @@ strasse(PASS_N, 5, P["weg"], kommentar="Passstraße Nord bis zur Ringstraße, 5 
 strasse(PASS_S, 5, P["weg"], kommentar="Passstraße Süd bis zur Ringstraße, 5 m")
 strasse(PASS_W, 6, P["weg"], kommentar=f"Passstraße West, 6 m, Passhöhe ca. {pw_z.max():.0f} m")
 w(f'<path d="{poly_d(BAHN_SCHLEIFE, False)}" fill="none" stroke="{P["kontur"]}" stroke-width="{8 * LS:.0f}" stroke-linejoin="round"/>')
-w(f'<path d="{poly_d(BAHN_SCHLEIFE, False)}" fill="none" stroke="{P["papier"]}" stroke-width="{3 * LS:.0f}" stroke-dasharray="{60 * LS:.0f} {60 * LS:.0f}"/><!-- Bahnschleife am Dorf im Vorland, eingleisig, Haltepunkt am Dorfrand -->')
+w(f'<path d="{poly_d(BAHN_SCHLEIFE, False)}" fill="none" stroke="{P["papier"]}" stroke-width="{3 * LS:.0f}" stroke-dasharray="{60 * LS:.0f} {60 * LS:.0f}"/><!-- Bahnschleife bei Neelville, eingleisig, Haltepunkt am Dorfrand -->')
 w(f'<rect x="{HP_DORF[0]-50*LS/2:.0f}" y="{HP_DORF[1]-50*LS/2:.0f}" width="{50*LS:.0f}" height="{50*LS:.0f}" fill="{P["rot"]}"/><!-- Haltepunkt Dorf (Vorland) -->')
 strasse(PASS, 6, P["weg"], kommentar=f"Passstraße 6 m, Passhöhe ca. {pass_z.max():.0f} m")
-strasse(LANDSTR_O, 7, P["weg"], kommentar="Landstraße zum Dorf Ost, 7 m")
+strasse(LANDSTR_O, 7, P["weg"], kommentar="Landstraße nach Glenhaven, 7 m")
 strasse(ZUF_RENN, 7, P["weg"], kommentar="Zufahrt Rennstrecke, 7 m")
 strasse(BUNDESSTR, 9, P["ziegel_h"], kommentar="Bundesstraße 9 m, endet an der Stadtgrenze")
 for nm, p in HAUPT.items():
@@ -1966,7 +1966,7 @@ Z_GS_N = _poly_m(GRUNDSCHULE_N) & N_M
 Z_N_WOHN = _Z_N_REST & ~ndimage.binary_dilation(Z_GS_N, iterations=1)
 # Wohnstraßen: leicht geschwungen, an der Nordachse ausgerichtet, Blöcke ca. 110 x 200 m
 N_WOHN = []
-_d_oa = _dist_m(_dicht(np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Dorf Ost)"], float), 5.0))
+_d_oa = _dist_m(_dicht(np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Glenhaven)"], float), 5.0))
 _ln_, _nln = ndimage.label(Z_N_WOHN | Z_N_HAUPT)
 _pu0, _pv0 = _frame(_NA_N, 200.0)[1:]
 for _iw in range(1, _nln + 1):
@@ -2083,7 +2083,7 @@ _labO, _ = ndimage.label(_mcity & ~_bar_o)
 O_M = _labO == _labO[int((11830 - _y0s) / _rs), int((13460 - _x0s) / _rs)]
 O_M = ndimage.binary_closing(O_M, iterations=2) & ~N_M & ~NW_M & ~WEST_M & ~SUED_M
 # Querachse Ost: von der Ostachse durch die Mitte von Ost zur Südostachse (10 m)
-_OA_ = _dicht(np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Dorf Ost)"], float), 5.0)
+_OA_ = _dicht(np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Glenhaven)"], float), 5.0)
 _SOA_ = _dicht(np.asarray(HAUPT["Südostachse (Bahnhof – Rennstrecke)"], float), 5.0)
 _qa0 = _OA_[np.argmin(np.hypot(*(_OA_ - np.array([13450.0, 11040.0])).T))]
 _qa1 = _SOA_[np.argmin(np.hypot(*(_SOA_ - np.array([13250.0, 12770.0])).T))]
@@ -2243,7 +2243,7 @@ def _vor_rand(pts, ab, l_, t_, seite):
     return _rechteck(p_, u_, v_, 0, l_, 14, 14 + t_), (p_, u_, v_)
 _wa_aus = np.array([p for p in _dicht(np.asarray(HAUPT["Westachse (Altstadt – Fluss)"], float), 5.0) if p[0] < 11000])
 WERTSTOFFHOF, (_wp, _wu, _wv) = _vor_rand(_wa_aus, 120.0, 80.0, 70.0, -1)          # Südseite der Westachse, wie der Supermarkt
-_oa_aus = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Dorf Ost)"], float), LANDSTR_O[1:]], 5.0)
+_oa_aus = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Glenhaven)"], float), LANDSTR_O[1:]], 5.0)
 _oa_aus = np.array([p for p in _oa_aus if p[0] > 13000])
 UMSPANNWERK, (_up, _uu, _uv) = _vor_rand(_oa_aus, 100.0, 120.0, 85.0, 1)           # Seite weg von der Stadt
 ANL_STR = [_dicht(np.array([_wp + _wv * 0, _wp + _wv * 14]), 4.0), _dicht(np.array([_up + _uu * 60, _up + _uu * 60 + _uv * 14]), 4.0)]   # Zufahrten von der Achse
@@ -2284,7 +2284,7 @@ _c_ = KATS_ZENTRUM.mean(0); txt(_c_[0], _c_[1] + 6, "Katastrophenschutz", 14, P[
 w(f'<path d="{poly_d(FORSTHAUS)}" fill="{P["bau"]}" fill-opacity="0.35" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- Forsthaus, Ategnatastraße 22, ca. {area(FORSTHAUS):.0f} m² (Entwurf) -->')
 _c_ = FORSTHAUS.mean(0); txt(_c_[0], _c_[1] + 6, "Forsthaus", 14, P["schrift"])
 print("FORSTHAUS", [round(float(x)) for x in FORSTHAUS.mean(0)])
-w('<!-- Stufe d (Entwurf): Umspannwerk an der Ostachse Richtung Dorf Ost und Wertstoffhof an der Westachse, beide außerhalb der bebauten Stadt -->')
+w('<!-- Stufe d (Entwurf): Umspannwerk an der Ostachse Richtung Glenhaven und Wertstoffhof an der Westachse, beide außerhalb der bebauten Stadt -->')
 for l_ in ANL_STR: strasse(l_, 8, P["papier"], kommentar="Zufahrt 8 m")
 for nm, poly, lab in (("Wertstoffhof", WERTSTOFFHOF, "Wertstoffhof"), ("Umspannwerk 110/20 kV", UMSPANNWERK, "Umspannwerk"), ("Heizkraftwerk mit Fernwärme (Entwurf)", HEIZKRAFTWERK, "Heizkraftwerk"), ("Wasserwerk (Entwurf)", WASSERWERK, "Wasserwerk"), ("Tierheim (Entwurf)", TIERHEIM, "Tierheim"), ("Kläranlage (Entwurf)", KLAERANLAGE, "Kläranlage")):
     w(f'<path d="{poly_d(poly)}" fill="{P["bau"]}" fill-opacity="{0.0 if lab == "Heizkraftwerk" else 0.35}" stroke="{P["kontur"]}" stroke-width="2" stroke-dasharray="8 5"/><!-- {nm}, ca. {area(poly):.0f} m² (vorgehaltene Fläche) -->')
@@ -3908,10 +3908,10 @@ _l1 = [_na, _bis(_dicht(ALT_HAUPT["Untertorstraße (Nordtor – Platz Nordecke)"
        _dicht(ALT_HAUPT["Diviciacosstraße (Südtor – Brücke – Platz Südostecke)"], 5.0)[::-1],
        _bis(_sa_d[::-1], np.array([12030.0, 12860.0])), _strassenweg(np.array([12030.0, 12860.0]), _BHF_O), _BHF_M[None]]
 LINIE_1 = np.concatenate(_l1)
-# Linie 2: Westachse am Stadtrand – Schulzentrum – Westtor – Hauptplatz – Osttor – Stadion – Dorf Ost
+# Linie 2: Westachse am Stadtrand – Schulzentrum – Westtor – Hauptplatz – Osttor – Stadion – Glenhaven
 _wa_ = _dicht(np.asarray(HAUPT["Westachse (Altstadt – Fluss)"], float), 5.0)
 _wa_ = _wa_[: [i for i, p in enumerate(_wa_) if p[0] < 11000 and not _cityP.contains_point(p)][0] + 1][::-1]
-_oa_ = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Dorf Ost)"], float), LANDSTR_O[1:]], 5.0)
+_oa_ = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Glenhaven)"], float), LANDSTR_O[1:]], 5.0)
 LINIE_2 = np.concatenate([_wa_, _bis(_dicht(ALT_HAUPT["Salzstraße (Westtor – Platz Westscheitel)"], 5.0), TRAM[0] + np.array([-12.0, -3.0])), TRAM,
                           _dicht(ALT_HAUPT["Pilgerstraße (Osttor – südlich der Kathedrale – Platz Südostecke)"], 5.0)[::-1], _oa_])
 # Linie 3: Ringlinie über den Bahnhof (Gleise verlassen den Ring im Bahnhofsviertel und führen über den Bahnhofsplatz)
@@ -3932,7 +3932,7 @@ _soa = _dicht(np.asarray(HAUPT["Südostachse (Bahnhof – Rennstrecke)"], float)
 LINIE_E = np.concatenate([_BHF_M[None], _BHF_O[None], _strassenweg(_BHF_O, _soa[0]), _soa, _dicht(ZUF_RENN, 5.0)])
 _bh = BETRIEB["strassenbahn_betriebshof"]
 BETRIEBSGLEIS = np.array([_bp + _bu * 110, _bp + _bu * 110 + _bv * 15, _bh.mean(0)])
-TRAM_LINIEN = {"Linie 1 (Seilbahn – Arena – Hauptplatz – Bahnhof)": LINIE_1, "Linie 2 (West – Hauptplatz – Stadion – Dorf Ost)": LINIE_2,
+TRAM_LINIEN = {"Linie 1 (Seilbahn – Arena – Hauptplatz – Bahnhof)": LINIE_1, "Linie 2 (West – Hauptplatz – Stadion – Glenhaven)": LINIE_2,
                "Linie 3 (Ringlinie über den Bahnhof)": LINIE_3, "Linie E (Bahnhof – Betriebshof – Rennstrecke, nur zu Veranstaltungen)": LINIE_E}
 # Haltestellen: rund alle 400 m je Linie, Endpunkte, Knoten; nahe beieinander liegende werden zusammengelegt
 _ls = cKDTree(np.concatenate([_dicht(l, 10.0) for l in TRAM_LINIEN.values()]))
@@ -3961,7 +3961,7 @@ for _p in _hs:
 # außerhalb der Stadt nur Haltestellen an Orten, höchstens rund 1000 m Abstand (Entwurf)
 _HS_WEG = [(13658, 8366), (14421, 8127), (15193, 7914), (15957, 7679), (15184, 10411), (15960, 10214)]
 HALTESTELLEN = [p for p in HALTESTELLEN if min(np.hypot(p[0] - q[0], p[1] - q[1]) for q in _HS_WEG) > 30]
-w('<!-- Stufe d (Entwurf): Straßenbahn, Meterspur, in der Stadt zweigleisig, zum Dorf Ost eingleisig mit Ausweichen; Knotenpunkt Bahnhofsplatz -->')
+w('<!-- Stufe d (Entwurf): Straßenbahn, Meterspur, in der Stadt zweigleisig, nach Glenhaven eingleisig mit Ausweichen; Knotenpunkt Bahnhofsplatz -->')
 for nm, l_ in TRAM_LINIEN.items():
     w(f'<path d="{poly_d(l_[::2], False)}" fill="none" stroke="{P["rot"]}" stroke-width="{5 * LS:.0f}" stroke-opacity="0.85" stroke-linejoin="round" stroke-linecap="round"/><!-- Straßenbahn {nm}, ca. {length(l_) / 1000:.1f} km (Entwurf) -->')
 w(f'<path d="{poly_d(BETRIEBSGLEIS, False)}" fill="none" stroke="{P["rot"]}" stroke-width="{4 * LS:.0f}" stroke-dasharray="{12 * LS:.0f} {8 * LS:.0f}"/><!-- Betriebsgleis zum Straßenbahn-Betriebshof (Entwurf) -->')
@@ -3977,7 +3977,7 @@ print("HALTESTELLEN_NAMEN", _hn, "von", len(HALTESTELLEN))
 _ue_hs = sum(np.hypot(*(np.array(_hs) - p).T).min() < 1 for p in HALTESTELLEN)
 print("TRAM", json.dumps(dict(linien_km={k.split(" (")[0]: round(length(v) / 1000, 2) for k, v in TRAM_LINIEN.items()},
                               netz_km=round(sum(length(l) for l in [_dicht(v, 10.0) for v in TRAM_LINIEN.values()]) / 1000, 1), haltestellen=len(HALTESTELLEN)), ensure_ascii=False))
-# ---- Dörfer (Entwurf): Dorf im Kessel als Bergdorf der Rocky Mountains (Straßendorf), Dorf im Vorland als alpines Bauerndorf (Haufendorf um einen Anger) ----
+# ---- Dörfer (Entwurf): Glenhaven als Bergdorf der Rocky Mountains (Straßendorf), Neelville als alpines Bauerndorf (Haufendorf um einen Anger) ----
 def _rr(p_, u_, v_, a0, a1, b0, b1): return np.array([p_ + u_ * a + v_ * b for a, b in ((a0, b0), (a1, b0), (a1, b1), (a0, b1))])
 def _auf_linie(line, s_):
     d_ = np.r_[0, np.cumsum(np.hypot(*np.diff(line, axis=0).T))]
@@ -4002,7 +4002,7 @@ def _hoefe(umriss, linien, anzahl, seed_):
         H.append(dict(gelaende=R, teile=[_rr(p_, u_, v_, -22, -8, -18, -6), _rr(p_, u_, v_, -4, 22, 2, 16), _rr(p_, u_, v_, -22, -6, 2, 16)], mitte=p_))
     return H
 DOERFER = {}
-# Dorf im Kessel: Hauptstraße von der Landstraße bis zum Beginn der Passstraße
+# Glenhaven: Hauptstraße von der Landstraße bis zum Beginn der Passstraße
 _ho = np.array([LANDSTR_O[-1], (17000.0, 10070.0), (17150.0, 10080.0), (17300.0, 10070.0), PASS[0]])
 _ho = _dicht(bogen(_ho, 40), 4.0)
 _PDO = _MP(DORF_O)
@@ -4045,9 +4045,9 @@ for art, s0, L_, T_, seite in (("Kirche mit Kirchhof", 140, 60, 45, "n"), ("Rath
     p_, u_, v_ = _sd(s_); vv = _vn if seite == "n" else _vs
     if np.dot(v_, vv) < 0: v_ = -v_
     _E_O.append((art, _rr(p_, u_, v_, -L_ / 2, L_ / 2, 7, 7 + T_)))
-DOERFER["Dorf im Kessel"] = dict(umriss=DORF_O, linien=_lin_do, platz=_DPLATZ_O, einr=_E_O, hoefe=_hoefe(DORF_O, _lin_do, 5, 0.05), hofladen=set(),
+DOERFER["Glenhaven"] = dict(umriss=DORF_O, linien=_lin_do, platz=_DPLATZ_O, einr=_E_O, hoefe=_hoefe(DORF_O, _lin_do, 5, 0.05), hofladen=set(),
     typen={"berg": dict(w=(9, 13), d=(10, 13), vor=(3, 6), abst=(8, 14), neben=((4, 6), (3, 4), (6, 12)), farbe="#a9825c", name="Blockhäuser und Holzcottages (Rocky Mountains)")}, typ="berg", seed=20261123)
-# Dorf im Vorland: Anger mit Ringstraße, Gassen nach außen, Anschluss an Bundesstraße und Haltepunkt
+# Neelville: Anger mit Ringstraße, Gassen nach außen, Anschluss an Bundesstraße und Haltepunkt
 _cv = DORF_V.mean(0); _PDV = _MP(DORF_V)
 _tt = np.linspace(0, 2 * np.pi, 60)
 ANGER = np.c_[_cv[0] + 75 * np.cos(_tt), _cv[1] + 32 * np.sin(_tt)]
@@ -4070,7 +4070,7 @@ for art, ang, L_, T_ in (("Kirche mit Kirchhof", 90, 60, 45), ("Rathaus", 0, 25,
     a0_ = -10.0 if art.startswith("Café") else -L_ / 2                                          # Café: Haus 20 m wie bisher, Gastgarten 12 m zur Kirche hin (Entwurf)
     _E_V.append((art, _rr(p_, u_, v_, a0_, a0_ + L_, 7, 7 + T_)))
 _hv = _hoefe(DORF_V, _lin_dv, 5, 0.12)
-DOERFER["Dorf im Vorland"] = dict(umriss=DORF_V, linien=_lin_dv, platz=ANGER, einr=_E_V, hoefe=_hv, hofladen={0, 2},
+DOERFER["Neelville"] = dict(umriss=DORF_V, linien=_lin_dv, platz=ANGER, einr=_E_V, hoefe=_hv, hofladen={0, 2},
     typen={"bauer": dict(w=(9, 12), d=(9, 12), vor=(4, 8), abst=(10, 16), neben=((5, 8), (4, 6), (8, 16)), farbe="#c08a5a", name="Bauern- und Wohnhäuser (alpin)")}, typ="bauer", seed=20261124)
 # ---- Burgruine Caisteal Nèill (Entwurf): Ruine der Ritterburg des Hauses des Néel, flach, dicht am Dorfrand von Neelville ----
 _ru_hind = [(BUNDESSTR, 30), (BAHN_SCHLEIFE, 40), (np.array([HP_DORF, np.array(HP_DORF) + 1.0]), 60)] + [(l_, 15) for l_, _ in _lin_dv]
@@ -4113,7 +4113,7 @@ for _a0, _a1 in ((-2.35, -1.95), (-1.6, -1.15), (-0.85, -0.45), (-0.2, 0.2)):
         _seg = _pts[_ok]; STEINWAELLE.append(_seg)
         w(f'<path d="{poly_d(_seg, close=False)}" fill="none" stroke="#8c8778" stroke-width="2" stroke-dasharray="5 2"/><!-- Rest der Steinwälle von 842-858, Trockenmauer, ca. {length(_seg):.0f} m (Entwurf) -->')
 print("STEINWAELLE", [round(length(s_)) for s_ in STEINWAELLE], "Abstand Dorfrand ca. 110 m")
-# Bergsiedlung am Karsee Ost (Entwurf): Straßendorf im Stil der amerikanischen Bergbaustadt, Main Street am Nordufer, Terrassen am Hang, Schaubergwerk darüber
+# Candlewick am Karsee Ost (Entwurf): Straßendorf im Stil der amerikanischen Bergbaustadt, Main Street am Nordufer, Terrassen am Hang, Schaubergwerk darüber
 BERGS = blob(20190, 12245, 150, 105, rot=-0.08, rough=0.1, n=36, seed=611)
 _PBS = _MP(BERGS)
 _jk = int(np.argmin(np.hypot(*(np.asarray(PASS, float) - np.array([20330.0, 12330.0])).T))); _J = np.asarray(PASS, float)[_jk]
@@ -4139,7 +4139,7 @@ BERGWERK = blob(*_MINE, 45, 32, rot=0.2, rough=0.08, n=20, seed=613)
 _bpd = _dicht(np.asarray(PASS, float), 5.0); _bpd = _bpd[np.hypot(*(_bpd - np.array([20150.0, 12300.0])).T) < 500]
 _pt_ = np.gradient(_bpd, axis=0); _pt_ /= np.maximum(np.hypot(*_pt_.T), 1e-9)[:, None]; _pn = np.c_[-_pt_[:, 1], _pt_[:, 0]]
 _pass_band = np.r_[_bpd + _pn * 20, (_bpd - _pn * 20)[::-1]]                                      # kein Haus und kein Spielplatz an der Passstraße
-DOERFER["Bergsiedlung"] = dict(umriss=BERGS, linien=_lin_bs, platz=_BPLATZ, einr=_E_B, hoefe=[], hofladen=set(),
+DOERFER["Candlewick"] = dict(umriss=BERGS, linien=_lin_bs, platz=_BPLATZ, einr=_E_B, hoefe=[], hofladen=set(),
     typen={"main": dict(w=(7.5, 15), d=(14, 20), vor=(0, 0.5), abst=(0, 0.6), farbe="#b0703c", name="Holzhäuser mit Scheinfassade und Backsteinhäuser (Main Street)"),
            "hang": dict(w=(8, 11), d=(8, 10), vor=(3, 5), abst=(12, 18), neben=((3, 5), (3, 4), (4, 8)), farbe="#c08a5a", name="Wohnhäuser aus Holz am Hang")},
     typ="hang", seed=20261123, typ_fn=lambda p: "main" if _dseg_pt(p, _ms) < 26 else "hang", sperr=[KS["Karsee Ost"], _pass_band])
@@ -4147,7 +4147,7 @@ DORF_STATS = {}
 for dn, D in DOERFER.items():
     w(f'<!-- Dorf (Entwurf): {dn} -->')
     for l_, b_ in sorted(D["linien"], key=lambda x: x[1]): strasse(l_, b_, P["papier"], kommentar=f"Dorfstraße {b_} m ({dn}, Entwurf)")
-    w(f'<path d="{poly_d(D["platz"])}" fill="{P["hgruen"] if dn.endswith("Vorland") else P["papier"]}" stroke="{P["kontur"]}" stroke-width="1.2"/><!-- {"Anger" if dn.endswith("Vorland") else "Dorfplatz"} ({dn}, Entwurf) -->')
+    w(f'<path d="{poly_d(D["platz"])}" fill="{P["hgruen"] if dn == "Neelville" else P["papier"]}" stroke="{P["kontur"]}" stroke-width="1.2"/><!-- {"Anger" if dn == "Neelville" else "Dorfplatz"} ({dn}, Entwurf) -->')
     for art, R in D["einr"]:
         w(f'<path d="{poly_d(R)}" fill="{P["papier"]}" fill-opacity="{0.9 if art == "Kita" else 0.0}" stroke="{P["kontur"]}" stroke-width="1" stroke-dasharray="4 3"/><!-- {art} ({dn}), ca. {area(R):.0f} m² (vorgehaltene Fläche, Entwurf) -->')
         c_ = R.mean(0); txt(c_[0], c_[1] + 2, {"Kirche mit Kirchhof": "Kirche", "Café und Restaurant": "Café", "Feuerwehrhaus (1–2 Fahrzeuge)": "Feuerwehr", "Tante-Emma-Laden": "Laden", "Gasthaus mit Frühstückspension": "Gasthaus"}.get(art, art), 4, P["schrift"])
@@ -4174,14 +4174,14 @@ for _k in range(1, 25):
     _ue.append(_q)
 _UFERW = _dicht(np.array(_ue), 3.0)
 strasse(_UFERW, 3, P["papier"], kommentar="Lakeshore Walk, Uferweg 3 m (Candlewick, Entwurf)")
-w(f'<path d="{poly_d(BERGWERK)}" fill="{P["fels"]}" fill-opacity="0.35" stroke="{P["kontur"]}" stroke-width="1" stroke-dasharray="4 3"/><!-- Altes Bergwerk, heute Schaubergwerk, mit Förderturm, Zechenhaus und Museum (Bergsiedlung, Entwurf) -->')
+w(f'<path d="{poly_d(BERGWERK)}" fill="{P["fels"]}" fill-opacity="0.35" stroke="{P["kontur"]}" stroke-width="1" stroke-dasharray="4 3"/><!-- Altes Bergwerk, heute Schaubergwerk, mit Förderturm, Zechenhaus und Museum (Candlewick, Entwurf) -->')
 txt(_MINE[0], _MINE[1] + 2, "Altes Bergwerk", 5, P["schrift"])
 w(f'<rect x="{_bh[0]-6:.1f}" y="{_bh[1]-2:.1f}" width="12" height="4" fill="{P["papier"]}" stroke="{P["kontur"]}" stroke-width="0.6"/><!-- Haltestelle Passbus Pilgrims Pass mit Wartehäuschen (Candlewick, Entwurf) -->')
 txt(BERGS.mean(0)[0], BERGS[:, 1].min() - 25, "Candlewick", 9, P["schrift"], "bold")
 _bi, _bj = int(round(_MINE[1] / G)), int(round(_MINE[0] / G))
-print("BERGSIEDLUNG", json.dumps(dict(haeuser=DORF_STATS.get("Bergsiedlung", {}).get("haeuser"), gemarkung_km2=round(area(BERGS_G) / 1e6, 2), main_street_m=round(length(_ms)), bergwerk_hoehe=int(hs[_bi, _bj]), ort_hoehe=int(hs[int(round(12260 / G)), int(round(20110 / G))]), see_abstand=round(float(min(np.hypot(*(KS["Karsee Ost"] - p_).T).min() for p_ in BERGS))))))
+print("BERGSIEDLUNG", json.dumps(dict(haeuser=DORF_STATS.get("Candlewick", {}).get("haeuser"), gemarkung_km2=round(area(BERGS_G) / 1e6, 2), main_street_m=round(length(_ms)), bergwerk_hoehe=int(hs[_bi, _bj]), ort_hoehe=int(hs[int(round(12260 / G)), int(round(20110 / G))]), see_abstand=round(float(min(np.hypot(*(KS["Karsee Ost"] - p_).T).min() for p_ in BERGS))))))
 print("DOERFER", json.dumps(DORF_STATS, ensure_ascii=False))
-# ---- Grundrisse der fertigen Bauwerke (Entwurf): Dörfer — Dorf im Kessel (DK-02 bis DK-07), Dorf im Vorland (DV-02 bis DV-05) ----
+# ---- Grundrisse der fertigen Bauwerke (Entwurf): Dörfer — Glenhaven (DK-02 bis DK-07), Neelville (DV-02 bis DV-05) ----
 w('<!-- Grundrisse der fertigen Bauwerke in den Dörfern (Gebäudeführer DK-02 bis DK-07, DV-02 bis DV-05), 1 Einheit = 1 m (Entwurf) -->')
 def _fr_(R):
     o = R[0]; u = (R[1] - R[0]) / np.hypot(*(R[1] - R[0])); v = (R[3] - R[0]) / np.hypot(*(R[3] - R[0]))
@@ -4196,8 +4196,8 @@ def _graeber(F, a0, a1, s0, s1, frei, dx=3.0, ds=3.0, kom="Grab"):
             if not any(x0 <= a <= x1 and y0 <= s <= y1 for x0, x1, y0, y1 in frei): _GG(_lq(F, a - 0.3, a + 0.3, s - 0.5, s + 0.5), P["fels"], kom, 1.0, 0.1)
 _DE = {(dn, art): R for dn, D in DOERFER.items() for art, R in D["einr"]}
 _DG = [(dn, art, R) for dn, D in DOERFER.items() for art, R in D["einr"]]
-# Dorf im Kessel
-F = _fr_(_DE[("Dorf im Kessel", "Kirche mit Kirchhof")]); L_, T_ = F[3], F[4]; c = L_ / 2
+# Glenhaven
+F = _fr_(_DE[("Glenhaven", "Kirche mit Kirchhof")]); L_, T_ = F[3], F[4]; c = L_ / 2
 _GL(np.r_[_lq(F, 0, L_, 0, T_), _lq(F, 0, L_, 0, T_)[:1]], P["fels"], 0.9, "DK-02 Mauer aus Feldstein (1,2 m) mit Abdeckung aus Holz um den Kirchhof")
 _GG(_lq(F, c - 3, c + 3, -0.5, 2.5), P["acker"], "DK-02 Tor mit Satteldach aus Schindeln auf Rundholzpfosten zur Straße", 1.0, 0.3)
 _GL(np.array([_lp(F, c, 0), _lp(F, c, 4)]), P["weg"], 2.0, "DK-02 Weg vom Tor zum Turm")
@@ -4210,37 +4210,37 @@ _GG(_lq(F, c + 4, c + 8, 31, 35), P["acker"], "DK-02 Sakristei 4 x 4 m am Chor",
 for s in (14, 20, 26):
     for sg in (-1, 1): _GG(_lq(F, c + sg * 5.5 - (1.0 if sg < 0 else 0), c + sg * 5.5 + (0 if sg < 0 else 1.0), s - 0.6, s + 0.6), P["fels"], "DK-02 Strebepfeiler aus Feldstein", 1.0, 0.2)
 GRUNDRISSE.append(("DK-02", "Kirche", _lq(F, c - 6.5, c + 8, 4, 37)))
-F = _fr_(_DE[("Dorf im Kessel", "Rathaus")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Glenhaven", "Rathaus")]); L_, T_ = F[3], F[4]
 _GG(_lq(F, 0, L_, 0, T_), P["fels"], "DK-03 Rathaus 25 x 15 m, Erdgeschoss aus Feldstein, Obergeschoss aus Rundstämmen", 1.0, 0.6)
 _GG(_lq(F, L_ / 2 - 3.5, L_ / 2 + 3.5, -3, 0), P["acker"], "DK-03 Vorbau auf vier Rundholzstützen mit Giebel und Balkon (Dach)", 0.5, 0.4, "1.5 1")
 _GG(_lq(F, L_, L_ + 1.5, T_ / 2 - 1.5, T_ / 2 + 1.5), P["fels"], "DK-03 Kamin aus Feldstein an der Giebelseite", 1.0, 0.3)
 _GG(_lq(F, L_ / 2 - 1.5, L_ / 2 + 1.5, T_ / 2 - 1.5, T_ / 2 + 1.5), P["papier"], "DK-03 Uhrtürmchen 3 x 3 m auf dem First (Dach)", 0.0, 0.4, "1 0.7")
 _pkt(_lp(F, L_ / 2 + 6, -2.5), 0.3, P["kontur"], "DK-03 Fahnenmast vor dem Haus")
 GRUNDRISSE.append(("DK-03", "Rathaus", _lq(F, 0, L_, -3, T_)))
-F = _fr_(_DE[("Dorf im Kessel", "Feuerwehrhaus (1–2 Fahrzeuge)")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Glenhaven", "Feuerwehrhaus (1–2 Fahrzeuge)")]); L_, T_ = F[3], F[4]
 _GG(_lq(F, L_ / 2 - 7, L_ / 2 + 7, 0, 12), P["weg"], "DK-04 gepflasterte Ausfahrt 12 m", 0.95, 0.3)
 _GG(_lq(F, L_ / 2 - 7, L_ / 2 + 7, 12, 30), P["fels"], "DK-04 Feuerwehrhaus 14 x 18 m, Erdgeschoss aus hellem Kalkstein, Obergeschosse aus rotem Backstein", 1.0, 0.6)
 for sg in (-1, 1): _GL(np.array([_lp(F, L_ / 2 + sg * 3.5 - 2, 12.2), _lp(F, L_ / 2 + sg * 3.5 + 2, 12.2)]), P["rot"], 0.5, "DK-04 rotes Falttor aus Holz, 4 m")
 GRUNDRISSE.append(("DK-04", "Feuerwehrhaus", _lq(F, L_ / 2 - 7, L_ / 2 + 7, 12, 30)))
-F = _fr_(_DE[("Dorf im Kessel", "Café und Restaurant")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Glenhaven", "Café und Restaurant")]); L_, T_ = F[3], F[4]
 _GG(np.r_[[_lp(F, -3, -3), _lp(F, L_, -3), _lp(F, L_, 0), _lp(F, 0, 0), _lp(F, 0, 4), _lp(F, -3, 4)]], P["acker"], "DK-05 Veranda 3 m an Straßen- und Platzseite auf Rundholzstützen (Dach)", 0.5, 0.4, "1.5 1")
 _GG(_lq(F, 0, L_, 0, T_), P["acker"], "DK-05 Café und Restaurant 20 x 15 m aus honigbraunen Rundstämmen auf Feldsteinsockel", 1.0, 0.6)
 _GG(_lq(F, -6, 0, 5, 13), P["wasser"], "DK-05 Wintergarten 6 x 8 m zum Dorfplatz, Pultdach aus Glas", 0.45, 0.4)
 _GG(_lq(F, L_, L_ + 1.5, T_ / 2 - 1.5, T_ / 2 + 1.5), P["fels"], "DK-05 Kamin aus Feldstein", 1.0, 0.3)
 GRUNDRISSE.append(("DK-05", "Café und Restaurant", _lq(F, -6, L_, -3, T_)))
-F = _fr_(_DE[("Dorf im Kessel", "Tante-Emma-Laden")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Glenhaven", "Tante-Emma-Laden")]); L_, T_ = F[3], F[4]
 _GG(_lq(F, 0, L_, -3, 0), P["acker"], "DK-06 Vordach 3 m über einem Gehweg aus Holzbohlen", 0.6, 0.4, "1.5 1")
 _GG(_lq(F, 0, L_, 0, T_), P["acker"], "DK-06 Tante-Emma-Laden 15 x 12 m mit Scheinfassade, Stülpschalung cremeweiß", 1.0, 0.6)
 _GG(_lq(F, L_, L_ + 1.2, T_ - 4, T_ - 2), P["fels"], "DK-06 Kamin aus Feldstein", 1.0, 0.3)
 GRUNDRISSE.append(("DK-06", "Tante-Emma-Laden", _lq(F, 0, L_, -3, T_)))
-for k_, R in enumerate([R for dn, art, R in _DG if dn == "Dorf im Kessel" and art.startswith("Gasthaus")]):
+for k_, R in enumerate([R for dn, art, R in _DG if dn == "Glenhaven" and art.startswith("Gasthaus")]):
     F = _fr_(R); L_, T_ = F[3], F[4]
     _GG(_lq(F, 0, L_, -3, 0), P["acker"], "DK-07 Veranda 3 m über zwei Geschosse auf Rundholzstützen (Dach)", 0.5, 0.4, "1.5 1")
     _GG(_lq(F, 0, L_, 0, T_), P["fels"], f"DK-07 Gasthaus {k_ + 1} mit Frühstückspension 25 x 18 m, Erdgeschoss aus Feldstein, Obergeschoss aus Rundstämmen", 1.0, 0.6)
     for a in (-1.5, L_): _GG(_lq(F, a, a + 1.5, T_ / 2 - 1.5, T_ / 2 + 1.5), P["fels"], "DK-07 Kamin aus Feldstein am Giebel", 1.0, 0.3)
     GRUNDRISSE.append(("DK-07", f"Gasthaus {k_ + 1}", _lq(F, -1.5, L_ + 1.5, -3, T_)))
-# Dorf im Vorland
-F = _fr_(_DE[("Dorf im Vorland", "Kirche mit Kirchhof")]); L_, T_ = F[3], F[4]; m = T_ / 2
+# Neelville
+F = _fr_(_DE[("Neelville", "Kirche mit Kirchhof")]); L_, T_ = F[3], F[4]; m = T_ / 2
 if F[1][0] < 0: F = (F[0] + F[1] * L_, -F[1], F[2], L_, T_)          # Chor nach Osten
 _nord = 1.0 if (_lp(F, 0, 1) - _lp(F, 0, 0))[1] < 0 else -1.0          # Richtung, in der s nach Norden zeigt
 _GL(np.r_[_lq(F, 0, L_, 0, T_), _lq(F, 0, L_, 0, T_)[:1]], P["papier"], 1.0, "DV-02 Mauer aus Bruchstein (1,8 m), weiß verputzt, mit Schindeldach")
@@ -4256,20 +4256,20 @@ _GG(_lpoly(F, [(34, m - 4.5), (39.4, m - 4.5), (43, m - 1.5), (43, m + 1.5), (39
 _GG(_lq(F, 35, 42, m + _nord * 4.5, m + _nord * 11.5), P["bau"], "DV-02 Turm 7 x 7 m an der Nordseite des Chors, doppelte Zwiebelhaube aus Kupfer, Kreuz auf ca. 46 m", 1.0, 0.6)
 _GG(_lq(F, 36, 41, m - _nord * 4.5, m - _nord * 8.5), P["papier"], "DV-02 Sakristei 5 x 4 m an der Südseite", 1.0, 0.6)
 GRUNDRISSE.append(("DV-02", "Kirche", _lq(F, 9, 43, m - 11.5, m + 11.5)))
-F = _fr_(_DE[("Dorf im Vorland", "Rathaus")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Neelville", "Rathaus")]); L_, T_ = F[3], F[4]
 _GG(_lq(F, 0, L_, 0, T_), P["papier"], "DV-03 Rathaus 25 x 15 m, weiß verputzt mit Lüftlmalerei, Zwerchgiebel mit Sonnenuhr", 1.0, 0.7)
 _GG(_lq(F, -1, 1.5, -1, 1.5), P["papier"], "DV-03 zweigeschossiger Eckerker 2,5 m mit Kupferhaube", 1.0, 0.5)
 _GG(_lq(F, L_ / 2 - 1.5, L_ / 2 + 1.5, -0.4, 0), P["fels"], "DV-03 Rundbogenportal aus Bruchstein, beiderseits eine Bank", 1.0, 0.2)
 _GG(_lq(F, -2, L_ + 2, -2, T_ + 2), P["papier"], "DV-03 Dachüberstand 2 m (Dach)", 0.0, 0.3, "1.5 1")
 GRUNDRISSE.append(("DV-03", "Rathaus", _lq(F, -1, L_, -1, T_)))
-F = _fr_(_DE[("Dorf im Vorland", "Feuerwehrhaus (1–2 Fahrzeuge)")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Neelville", "Feuerwehrhaus (1–2 Fahrzeuge)")]); L_, T_ = F[3], F[4]
 _GG(_lq(F, 1, 20, 0, 12), P["weg"], "DV-04 gepflasterte Ausfahrt 12 m zum Anger", 0.95, 0.3)
 _GG(_lq(F, 1, 20, 12, 26), P["papier"], "DV-04 Feuerwehrhaus 19 x 14 m, Erdgeschoss weiß verputzt, Obergeschoss aus Lärchenbohlen", 1.0, 0.7)
 for x in (3.5, 8.5): _GL(np.array([_lp(F, x, 12.2), _lp(F, x + 4, 12.2)]), P["rot"], 0.5, "DV-04 Korbbogentor 4 m, Rautenmuster rot-weiß")
 _GG(_lq(F, 20, 24, 12, 16), P["bau"], "DV-04 Schlauchturm 4 x 4 m mit Wandbild, Glockenlaube und Zwiebel aus Kupfer, ca. 22 m", 1.0, 0.5)
 _pkt(_lp(F, 2, 1), 0.3, P["kontur"], "DV-04 Fahnenmast an der Ausfahrt")
 GRUNDRISSE.append(("DV-04", "Feuerwehrhaus", _lq(F, 1, 24, 12, 26)))
-F = _fr_(_DE[("Dorf im Vorland", "Café und Restaurant")]); L_, T_ = F[3], F[4]
+F = _fr_(_DE[("Neelville", "Café und Restaurant")]); L_, T_ = F[3], F[4]
 _GG(_lq(F, 20, L_, 0, T_), P["weg"], "DV-05 Gastgarten 12 x 15 m mit Kies und Lattenzaun", 0.9, 0.3)
 _GL(np.array([_lp(F, 20, 0), _lp(F, L_, 0), _lp(F, L_, T_), _lp(F, 20, T_)]), P["acker"], 0.3, "DV-05 Lattenzaun")
 for a, s in ((23.5, 3.5), (28.5, 3.5), (23.5, 11.5), (28.5, 11.5)): _pkt(_lp(F, a, s), 2.5, P["gruen"], "DV-05 Kastanie im Gastgarten", 0.85)
@@ -4287,7 +4287,7 @@ def _erster_aussen(pts, ab_innen=True):
     return len(pts) - 1
 _wa_b = _dicht(np.asarray(HAUPT["Westachse (Altstadt – Fluss)"], float), 10.0)
 _kw_ = _erster_aussen(_wa_b)
-_oa_b = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Dorf Ost)"], float), LANDSTR_O[1:]], 10.0)
+_oa_b = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Glenhaven)"], float), LANDSTR_O[1:]], 10.0)
 _ko_ = [k_ for k_, p_ in enumerate(_oa_b) if p_[0] > 13000 and not _cityP.contains_point(p_)][0]
 _sa_b = _dicht(np.asarray(HAUPT["Südachse (Bundesstraße – Bahnhof – Altstadt)"], float), 10.0)[::-1]      # vom Bahnhof nach Süden
 _ks_ = int(np.argmin(np.hypot(*(_sa_b - np.array([12050.0, 12950.0])).T)))
@@ -4309,7 +4309,7 @@ _kb_ = int(np.argmin(np.hypot(*(_sa_n - np.array([12050.0, 12950.0])).T)))
 _ksr, _isr = _kreuz(_sa_n[_kb_:]); _ksr += _kb_
 _SA_RING = np.concatenate([_strassenweg(BUSBAHNHOF, _sa_n[_kb_]), _sa_n[_kb_:_ksr + 1]])
 _wa_o = _dicht(np.asarray(HAUPT["Westachse (Altstadt – Fluss)"], float), 10.0)
-_oa_o = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Dorf Ost)"], float), LANDSTR_O[1:]], 10.0)
+_oa_o = _dicht(np.r_[np.asarray(HAUPT["Ostachse (Altstadt – Stadion – Glenhaven)"], float), LANDSTR_O[1:]], 10.0)
 _na_o = _dicht(np.asarray(HAUPT["Nordachse (Altstadt – Arena – Seilbahn)"], float), 10.0)
 def _ueber_ring(ax):
     k_, i_ = _kreuz(ax); return np.concatenate([_SA_RING, _ringbogen(_isr, i_), ax[k_:]]), k_
@@ -4504,11 +4504,11 @@ L_OBJ = {}
 def _lobj(name, m): L_OBJ[name] = m
 _lobj("Passstraße Ost", rasterize_line(PASS, 50)); _lobj("Passstraße West", rasterize_line(PASS_W, 50))
 _lobj("Bundesstraße", rasterize_line(BUNDESSTR, 50)); _lobj("Bahn", rasterize_line(BAHN, 50) | rasterize_line(BAHN_SCHLEIFE, 50))
-_lobj("Landstraße Dorf Ost", rasterize_line(LANDSTR_O, 50))
+_lobj("Landstraße Glenhaven", rasterize_line(LANDSTR_O, 50))
 for _nm, _p in (("Talstation", TAL), ("Mittelstation", MITTE), ("Bergstation", BERG)): _lobj(_nm, np.hypot(X - _p[0], Y - _p[1]) <= 75)
 for _k, (_a, _p, _b, _t, _z) in enumerate(HUETTEN): _lobj(f"Hütte {_k + 1}: {_a}", np.hypot(X - _p[0], Y - _p[1]) <= 75)
-_lobj("Stadt", ndimage.binary_dilation(poly_mask(CITY), iterations=1)); _lobj("Dorf im Kessel", ndimage.binary_dilation(poly_mask(DORF_O), iterations=1))
-_lobj("Dorf im Vorland", ndimage.binary_dilation(poly_mask(DORF_V), iterations=1)); _lobj("Rennstrecke", poly_mask(RENN))
+_lobj("Stadt", ndimage.binary_dilation(poly_mask(CITY), iterations=1)); _lobj("Glenhaven", ndimage.binary_dilation(poly_mask(DORF_O), iterations=1))
+_lobj("Neelville", ndimage.binary_dilation(poly_mask(DORF_V), iterations=1)); _lobj("Rennstrecke", poly_mask(RENN))
 _anl = np.zeros_like(hs, bool)
 for _p in [WERTSTOFFHOF, UMSPANNWERK, HEIZKRAFTWERK, WASSERWERK, FORSTHAUS, GEWERBEGEBIET] + list(BETRIEB.values()): _anl |= poly_mask(_p)
 _lobj("Anlagen am Stadtrand", ndimage.binary_dilation(_anl, iterations=1))
@@ -4550,7 +4550,7 @@ L_CNT_F, L_HITS_F, _ = _lbahn(_ls_f)
 L_STURZ = (L_CNT.reshape(hs.shape) > 0) & ~L_ANRISS
 _lschutz_ids = set(range(len(L_OBJ)))
 # Stützverbau: Anrisszellen, deren Bahn einen Ort oder eine Seilbahnstation trifft (Straßen bekommen Galerien, Hütten einen Spaltkeil)
-_lpunkt = {k for k, nm in enumerate(_lnames) if nm in ("Talstation", "Mittelstation", "Bergstation", "Stadt", "Dorf im Kessel", "Dorf im Vorland", "Rennstrecke", "Anlagen am Stadtrand")}
+_lpunkt = {k for k, nm in enumerate(_lnames) if nm in ("Talstation", "Mittelstation", "Bergstation", "Stadt", "Glenhaven", "Neelville", "Rennstrecke", "Anlagen am Stadtrand")}
 L_VERBAU = np.zeros(hs.size, bool)
 for s0, ks in L_HITS.items():
     if ks & _lpunkt: L_VERBAU[s0] = True
@@ -4570,7 +4570,7 @@ for _t in (1, 10, 25, 50, 100):
         _d = _dicht(np.asarray(_line, float), 5.0)
         L_GAL_TEST[_t][_nm] = int(5 * sum(_m[int(np.clip(round(q[1] / G), 0, ny - 1)), int(np.clip(round(q[0] / G), 0, nx - 1))] for q in _d))
 GALERIEN = []
-for _nm, _line in (("Passstraße Ost", PASS), ("Passstraße West", PASS_W), ("Bundesstraße", BUNDESSTR), ("Bahn", BAHN), ("Bahn (Schleife)", BAHN_SCHLEIFE), ("Landstraße Dorf Ost", LANDSTR_O)):
+for _nm, _line in (("Passstraße Ost", PASS), ("Passstraße West", PASS_W), ("Bundesstraße", BUNDESSTR), ("Bahn", BAHN), ("Bahn (Schleife)", BAHN_SCHLEIFE), ("Landstraße Glenhaven", LANDSTR_O)):
     _d = _dicht(np.asarray(_line, float), 5.0)
     _in = np.array([_lsturz_all[int(np.clip(round(q[1] / G), 0, ny - 1)), int(np.clip(round(q[0] / G), 0, nx - 1))] for q in _d])
     _in = ndimage.binary_closing(_in, iterations=12) | _in           # Lücken unter 60 m schließen
@@ -4580,7 +4580,7 @@ for _nm, _line in (("Passstraße Ost", PASS), ("Passstraße West", PASS_W), ("Bu
         if (_k1 - _k0) * 5 >= 40: GALERIEN.append((_nm, _d[_k0:_k1 + 1]))
 # Dämme: wo Sturzbahnen in einen Ort oder an eine Anlage reichen, ein Damm quer zur Fallrichtung 40 m vor dem Eintritt
 DAEMME = []
-_lsied_ids = {k for k, nm in enumerate(_lnames) if nm in ("Stadt", "Dorf im Kessel", "Dorf im Vorland", "Rennstrecke", "Anlagen am Stadtrand")}
+_lsied_ids = {k for k, nm in enumerate(_lnames) if nm in ("Stadt", "Glenhaven", "Neelville", "Rennstrecke", "Anlagen am Stadtrand")}
 _lein = [(k, c, p) for k, c, p, s in L_EIN if k in _lsied_ids]
 if _lein:
     _pts = np.array([(_lX[c], _lY[c]) for k, c, p in _lein]); _dir = np.array([(_lX[c] - _lX[p], _lY[c] - _lY[p]) for k, c, p in _lein], float)
@@ -5143,7 +5143,7 @@ for _alt, _neu in _kan.items():
         _p = _l[int(len(_l) * _fr)]
         txt(float(_p[0]), float(_p[1]) - 12, _neu, 18, P["schrift"], italic=True)
         _kapos.setdefault(_neu, []).append([round(float(_p[0])), round(float(_p[1]))])
-for _hk, _neu, _frs in (("Ostachse (Altstadt – Stadion – Dorf Ost)", "Senovirastraße", (0.3, 0.6)), ("Südostachse (Bahnhof – Rennstrecke)", "Isabeaustraße", (0.35, 0.7))):
+for _hk, _neu, _frs in (("Ostachse (Altstadt – Stadion – Glenhaven)", "Senovirastraße", (0.3, 0.6)), ("Südostachse (Bahnhof – Rennstrecke)", "Isabeaustraße", (0.35, 0.7))):
     _ha = _dicht(np.asarray(HAUPT[_hk], float), 5.0)
     for _fr in _frs:
         _p = _ha[int(len(_ha) * _fr)]
@@ -5184,11 +5184,11 @@ for px, py, ph in peaks:
     hh = hs[int(py / G), int(px / G)]
     w(f'<path d="M{px-90},{py+60} L{px},{py-90} L{px+90},{py+60} Z" fill="{P["kontur"]}"/>')
     txt(px, py + 260, f"{hh:,.0f} m".replace(",", "."), 130, P["kontur"])
-# NKTW-Gebäude des Rettungsdienstes am Ortsrand von Dorf im Kessel und Bergsiedlung, je ca. 14 x 12 m (Entwurf)
-for _nk_, (_x0, _y0) in (("Dorf im Kessel, Ostrand an der Hauptstraße", (17453.75, 10031.25)), ("Bergsiedlung, Ostende der Main Street am See", (20302.5, 12338.0))):
+# NKTW-Gebäude des Rettungsdienstes am Ortsrand von Glenhaven und Candlewick, je ca. 14 x 12 m (Entwurf)
+for _nk_, (_x0, _y0) in (("Glenhaven, Ostrand an der Hauptstraße", (17453.75, 10031.25)), ("Candlewick, Ostende der Main Street am See", (20302.5, 12338.0))):
     _r_ = np.array([[_x0, _y0], [_x0 + 14, _y0], [_x0 + 14, _y0 + 12], [_x0, _y0 + 12]])
     w(f'<path d="{poly_d(_r_)}" fill="{P["papier"]}" fill-opacity="0.95" stroke="{P["kontur"]}" stroke-width="0.8"/><!-- NKTW-Gebäude Rettungsdienst ({_nk_}), Garage und Aufenthaltsraum, ca. 14 x 12 m (Entwurf) -->')
-strasse(np.array([[20309.5, 12338.0], [20309.5, 12321.0]]), 4, P["papier"], kommentar="Zufahrt 4 m zum NKTW-Gebäude (Bergsiedlung)")
+strasse(np.array([[20309.5, 12338.0], [20309.5, 12321.0]]), 4, P["papier"], kommentar="Zufahrt 4 m zum NKTW-Gebäude (Candlewick)")
 # Luftrettungsstation der DRF am Westrand von Nordwest, nördlich des Kanals, ca. 80 x 60 m (Entwurf)
 _rth_ = np.array([[9640.0, 10150.0], [9720.0, 10150.0], [9720.0, 10210.0], [9640.0, 10210.0]])
 strasse(np.array([[9720.0, 10180.0], [9830.0, 10180.0]]), 5, P["papier"], kommentar="Zufahrt 5 m zur Luftrettungsstation")
@@ -5856,7 +5856,7 @@ def _sonne(px, py, tag):
     f = lambda t: None if t is None else f"{int(t // 60)}:{int(t % 60):02d}"
     return dict(sonne_h=round(sonne / 60, 1), tag_h=round(frei / 60, 1), erste=f(erst), letzte=f(letzt), horizont_sued=round(float(hor[180]), 1))
 SONNE = {}
-for _nm, (_x, _y) in (("Hauptplatz", (X0 - 30, YC)), ("Dorf im Kessel", tuple(DORF_O.mean(0)))):
+for _nm, (_x, _y) in (("Hauptplatz", (X0 - 30, YC)), ("Glenhaven", tuple(DORF_O.mean(0)))):
     SONNE[_nm] = {_t: _sonne(_x, _y, _d) for _t, _d in (("21. Dezember", 355), ("20. März", 79), ("21. Juni", 172))}
 print("SONNE", json.dumps(SONNE, ensure_ascii=False))
 # ---------------------------------------------------------------- Lawinenkarte — eigene Datei Lawinenkarte.svg, der Stadtplan bleibt sonst unverändert

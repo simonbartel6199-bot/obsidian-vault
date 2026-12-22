@@ -1881,7 +1881,8 @@ def wetter_am(tag, uhr=None, ort=None):
     return d
 
 
-DORF_PLATZHALTER = {"Dorf im Vorland": "Neelville", "Dorf im Kessel": "Glenhaven", "Bergsiedlung": "Candlewick"}
+DORF_PLATZHALTER = {"Dorf im Vorland": "Neelville", "Dorf im Kessel": "Glenhaven", "Bergsiedlung": "Candlewick",
+                    "Neelville": "Neelville", "Glenhaven": "Glenhaven", "Candlewick": "Candlewick"}
 
 
 def karte_lesen(aliase, dinge):
@@ -1920,9 +1921,9 @@ def karte_lesen(aliase, dinge):
             if ":" in kl:   # „Hauptstraße der Altstadt 12 m: Diviciacosstraße (Südtor – Brücke – …)“
                 k4 = re.split(r"\s*[(,]", kl.split(":", 1)[1].strip(), 1)[0].strip()
                 if (k4 in einzig or k4 in strasse) and k4 != kopf: out.append((einzig.get(k4) or strasse[k4], pt[0], pt[1], "Kommentar"))
-            # Der Stadtplan nennt die Dörfer noch mit Platzhaltern (Ortsnamenregister: Neelville im Vorland, Glenhaven im Osten des
-            # Kessels, Candlewick die Bergsiedlung): „Feuerwehrhaus (1–2 Fahrzeuge) (Dorf im Vorland)“ → „Feuerwehrhaus (Neelville)“
-            dm = re.search(r"\((Dorf im Vorland|Dorf im Kessel|Bergsiedlung)\)", kom)
+            # Einrichtungen der Dörfer: „Feuerwehrhaus (1–2 Fahrzeuge) (Neelville)“ → „Feuerwehrhaus (Neelville)“; ältere Stände des
+            # Stadtplans nannten die Dörfer mit Platzhaltern (Dorf im Vorland, Dorf im Kessel, Bergsiedlung)
+            dm = re.search(r"\((Dorf im Vorland|Dorf im Kessel|Bergsiedlung|Neelville|Glenhaven|Candlewick)\)", kom)
             if dm:
                 basis = re.split(r"\s*[(,:]", kom, 1)[0].strip().lower()
                 k2 = f"{basis} ({DORF_PLATZHALTER[dm[1]].lower()})"
