@@ -19,6 +19,8 @@ wo beide etwas Unvereinbares sagen:
              Mütze, Mantel ohne Beschreibung reichen; Dienst- und Einsatzkleidung ausgenommen
   Wetter     Schneefall, Regen, Neuschnee, Nebel, klarer oder bedeckter Himmel, Sonne, Sturm und Föhn, Temperaturen in Grad und
              Schneehöhen gegen die Wetterchronik des Tags (Zone des Orts: Stadt, Vorland, Gebirge; Temperatur zur Uhrzeit des Strangs)
+  Motorsport Startnummer, Team und Rennwagen einer Fahrerin oder eines Fahrers gegen die Starterfelder; Meister und Plätze der
+             Vorsaison gegen die Motorsportchronik; Sieg, Pole und Platz gegen das letzte Ergebnis vor dem Strang (auch in wörtlicher Rede)
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
@@ -565,6 +567,78 @@ def wetter(zeilen, ort, zeitpunkt):
     return list(dict.fromkeys(out))
 
 
+MARKEN = ["Aston Martin", "BMW", "Porsche", "Audi", "Ferrari", "Mercedes", "Tatuus", "Cupra", "Hyundai", "Honda", "Lamborghini", "McLaren",
+          "Ford", "Cadillac", "Toyota", "Peugeot", "Alpine", "Lexus", "Corvette", "Acura", "Alfa Romeo", "Ligier", "Oreca", "Lotus", "Opel", "VW", "Volkswagen"]
+RENNWORT = re.compile(r"(?i)\b(Renn\w*|Qualifying|Startnummer|Box\w*|am Ring|Ring\b|Strecke|Cockpit|Lauf\b|Läufe|Cup\b|Startaufstellung|Boxengasse|Saison|Pole|Podium)")
+PLATZ_WORT = {"Meister": 1, "Meisterin": 1, "Vizemeister": 2, "Vizemeisterin": 2, "Siegerin": 1, "Sieger": 1, "Erste": 1, "Erster": 1,
+              "Zweite": 2, "Zweiter": 2, "Dritte": 3, "Dritter": 3, "Vierte": 4, "Vierter": 4, "Fünfte": 5, "Fünfter": 5,
+              "Sechste": 6, "Sechster": 6, "Siebte": 7, "Siebter": 7, "Achte": 8, "Achter": 8, "Neunte": 9, "Neunter": 9, "Zehnte": 10, "Zehnter": 10}
+VORSAISON = re.compile(r"(?i)letzte\w* (?:Saison|Jahr|Sommer)|Vorjahr|vergangene\w* (?:Saison|Sommer|Jahr)|\b2026\b|Meister(?:in)?\b|Vizemeister")
+
+
+def motorsport(zeilen, zeitpunkt=None):
+    """Motorsport im Text (auch in wörtlicher Rede) gegen Starterfelder, Motorsportchronik und Ergebnisse."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        rows = [dict(r) for r in db.execute("select * from startplatz where person is not null")]
+    except Exception:
+        return out
+    if not rows: return out
+    fahrer = {}
+    for r in rows: fahrer.setdefault(r["person"], []).append(r)
+    namen = {}
+    for r in rows: namen[r["fahrer"]] = r["person"]
+    for n, i in BESETZUNG.items():
+        if i in fahrer: namen.setdefault(n, i)
+    nrx = re.compile(r"(?<![\wäöüß])(" + "|".join(re.escape(n) for n in sorted(namen, key=len, reverse=True)) + r")(?![\wäöüß])")
+    teams = {nm.lower(): (i, nm) for i, nm in db.execute("select id, name from ding where art='team'")}
+    zp = zeitpunkt.isoformat(" ", "minutes") if hasattr(zeitpunkt, "hour") else (str(zeitpunkt) + " 23:59" if zeitpunkt else None)
+    for i, z in zeilen:
+        if not z.strip() or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in re.split(r"(?<=[.!?“])\s+(?=[A-ZÄÖÜ„])", z.lstrip("> ")):
+            wer = list(dict.fromkeys(namen[m[1]] for m in nrx.finditer(satz)))
+            if len(wer) != 1: continue
+            p = wer[0]; st = fahrer[p]; name = weltdb.ding(p)["name"]
+            nrs = {r["nr"] for r in st}
+            for m in re.finditer(r"(?:Startnummer|Nummer|#)\s*(\d{1,3})\b", satz):
+                if m[1] not in nrs: out.append((i, f"Motorsport: Startnummer {m[1]} bei {name} – laut Starterfeldern #{', #'.join(sorted(nrs, key=int))}"))
+            for tn, (ti, tname) in teams.items():
+                if re.search(r"(?<![\wäöüß])" + re.escape(tn) + r"(?![\wäöüß])", satz.lower()) and re.search(r"(?i)\b(für|bei|im Team|vom Team|von)\b", satz):
+                    if ti not in {r["team_id"] for r in st}:
+                        out.append((i, f"Motorsport: Team „{tname}“ bei {name} – laut Starterfeldern {'; '.join(sorted({r['team'] for r in st}))}"))
+            if RENNWORT.search(satz):
+                for mk in MARKEN:
+                    if re.search(r"(?<![\wäöüß])" + re.escape(mk) + r"(?![\wäöüß])", satz) and not any(mk.lower() in r["wagen"].lower() for r in st):
+                        out.append((i, f"Motorsport: {mk} als Rennwagen bei {name} – laut Starterfeldern {'; '.join(sorted({r['wagen'] for r in st}))}"))
+            # Plätze: Vorsaison gegen die Motorsportchronik, sonst gegen das letzte Ergebnis vor dem Strang
+            pl = None
+            m = re.search(r"(?i)\bPlatz\s*(\d{1,2})\b|\bP(\d{1,2})\b|\b(\d{1,2})\.\s*Platz\b", satz)
+            if m: pl = int(m[1] or m[2] or m[3])
+            else:
+                w = re.search(r"\b(" + "|".join(PLATZ_WORT) + r")\b", satz)
+                if w: pl = PLATZ_WORT[w[1]]
+                elif re.search(r"(?i)\b(gewinnt|gewann|gewonnen|siegt\w*|Sieg\b|Pole)", satz): pl = 1
+            if pl is None or not RENNWORT.search(satz): continue   # „Tempo, Meister“ ist eine Anrede, kein Titel
+            if VORSAISON.search(satz):
+                vs = db.execute("select platz, serie, wertung from saisonplatz where person=? order by jahr desc", (p,)).fetchall()
+                if vs and pl not in [r["platz"] for r in vs]:
+                    out.append((i, f"Motorsport: Platz {pl} der Vorsaison bei {name} – laut Motorsportchronik " + "; ".join(f"{r['serie']} {r['wertung']}: Platz {r['platz']}" for r in vs)))
+                elif not vs and pl <= 2 and re.search(r"Meister|Vizemeister", satz):
+                    out.append((i, f"Motorsport: Meistertitel bei {name} – nicht in der Motorsportchronik"))
+                continue
+            if not zp: continue
+            art = "q" if re.search(r"(?i)\bPole|Qualifying|Startplatz", satz) else "r"
+            letzt = db.execute("""select e.* from rennergebnis e join rennsitzung s on s.beginn=e.beginn and s.serie=e.serie and s.name=e.name
+                                  where e.person=? and s.ende<=? and s.art=? order by e.beginn desc limit 1""", (p, zp, art)).fetchone()
+            if not letzt: continue
+            ist = None if letzt["aus"] else (letzt["kp"] or letzt["platz"])
+            if ist != pl:
+                out.append((i, f"Motorsport: Platz {pl} bei {name} – laut Motorsportchronik {letzt['lauf']}, {letzt['name']}: " + ("Ausfall" if ist is None else f"Platz {ist}")))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -577,7 +651,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

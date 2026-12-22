@@ -89,10 +89,10 @@ def felder():
 
 
 def neulinge():
-    """{Jahr: [Namen]} aus den Zeilen „**Neulinge 2027:** …“ der Starterfelder."""
+    """{Jahr: [Namen]} aus den Zeilen „**Neulinge 2027:** Augustin Chadwick (#3), …“ der Starterfelder."""
     txt = open(os.path.join(BAENDE, "Starterfelder.md"), encoding="utf-8").read(); out = {}
     for j, liste in re.findall(r"\*\*Neulinge (\d{4}):\*\*\s*(.+)", txt):
-        out[int(j)] = [re.sub(r"\s*\(\d+\)", "", n).strip(" .") for n in liste.split(",")]
+        out[int(j)] = [re.sub(r"\s*\(#?\d+\)", "", n).strip(" .") for n in liste.split(",")]   # „Augustin Chadwick (#3)“
     return out
 
 

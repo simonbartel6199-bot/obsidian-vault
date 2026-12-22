@@ -19,6 +19,8 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
   python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]   # Zeitleiste des Geschichtsbuchs, je Ding oder Zeitraum
+  python3 weltdb.py rennen ["<Serie, Fahrer oder Team>"] [--seit/--bis JJJJ-MM-TT]   # Sitzungen am Ring, Ergebnisse bis zur Zeit der Geschichte
+  python3 weltdb.py starter "<Serie, Fahrer oder Team>"   # Starterfelder: Nummer, Wagen, Klasse, Team, Fahrer, Alter, Kennung
   python3 weltdb.py wetter JJJJ-MM-TT [--uhr H:MM] [--ort "<Ort>"]   # Wetter des Tags aus der Wetterchronik (danach gerechnet),
                                              # Temperatur zur Uhrzeit, Zone des Orts (Stadt, Vorland, Gebirge)
   python3 weltdb.py pruefen                  # doppelt angelegte Personen, abweichende Zahlen, Betriebe mit mehreren Führenden,
@@ -40,6 +42,10 @@ Tabellen
   fundstelle(id, band, anker, zeile)       wo ein Ding in den Bänden genannt wird
   wetter(datum, wort, tmin, tmax, mm, neu, hoehe, hoehe_v, wind, nebel_bis, besonderes)   jeder Tag der Wetterchronik
   wetter_fest(datum, uhrzeit, ort, was, kapitel)   Festlegungen aus der Geschichte (Kopf der Wetterchronik)
+  startplatz(serie, nr, wagen, klasse, team, team_id, fahrer, person, alter_)   Starterfelder (Teams als Ding „team“, FB-TM)
+  rennsitzung(serie, lauf, name, beginn, ende, art, klasse)   Qualifyings und Rennen aus dem Rennkalender
+  rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
+  saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
 """
 import datetime as dt, glob, json, os, re, sqlite3, sys
 
@@ -144,6 +150,10 @@ def bauen(still=False):
     create table tor(datum text, heim text, gast text, minute text, stand text, schuetze text, person text);
     create table wetter(datum text primary key, wort text, tmin real, tmax real, mm real, neu int, hoehe int, hoehe_v int, wind text, nebel_bis text, besonderes text);
     create table wetter_fest(datum text, uhrzeit text, ort text, was text, kapitel text);
+    create table startplatz(serie text, nr text, wagen text, klasse text, team text, team_id text, fahrer text, person text, alter_ int);
+    create table rennsitzung(serie text, lauf text, name text, beginn text, ende text, art text, klasse text);
+    create table rennergebnis(beginn text, serie text, lauf text, name text, platz int, kp int, klasse text, nr text, fahrer text, person text, aus int);
+    create table saisonplatz(jahr int, serie text, wertung text, platz int, name text, person text, team text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -443,6 +453,10 @@ def bauen(still=False):
     c.executemany("insert into tor values (?,?,?,?,?,?,?)", sp["tor"])
     # Termine als Daten (1. September 2026 bis 31. Dezember 2027), zwischengespeichert, solange die Kalender gleich bleiben
     c.executemany("insert into termin_tag values (?,?,?,?)", termin_tage(K))
+    # Motorsport: Starterfelder, Teams (FB-TM) mit Teamchefs und Fahrern, Sitzungen des Rennkalenders, Ergebnisse bis zur Zeit
+    # der Geschichte, Meister und Platzierte der Vorsaison
+    ms = motorsport_lesen(ding, aliase, eig, bez, dinge, K)
+    for t, rows in ms.items(): c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows) if rows else None
     # Wetter: jeder Tag der Wetterchronik, dazu die Festlegungen aus der Geschichte
     wt, wf = wetter_lesen()
     c.executemany("insert into wetter values (?,?,?,?,?,?,?,?,?,?,?)", wt)
@@ -1039,6 +1053,100 @@ def _mitte(tag):
     return None
 
 
+PLATZWORT = {"Meister": 1, "Meisterin": 1, "Zweite": 2, "Zweiter": 2, "Dritte": 3, "Dritter": 3, "Vierte": 4, "Vierter": 4,
+             "Fünfte": 5, "Fünfter": 5, "Sechste": 6, "Sechster": 6, "Siebte": 7, "Siebter": 7, "Achte": 8, "Achter": 8}
+
+
+def motorsport_lesen(ding, aliase, eig, bez, dinge, K):
+    """Starterfelder, Vereinsbuch Motorsport (Teams, Teamchefs), Rennkalender (Sitzungen), Motorsportchronik (Ergebnisse, Meister)."""
+    out = {"startplatz": [], "rennsitzung": [], "rennergebnis": [], "saisonplatz": []}
+    try:
+        sys.path.insert(0, HIER); import motorsport as M, sport_gemeinsam as SG
+    except Exception:
+        return out
+    personen = {a_: i for a_, i in aliase if i.startswith("FB-P") and " " in a_}
+    teams = {}
+    def team(name):
+        kurz = name.split(",")[0].strip()
+        if not kurz or kurz.lower().startswith("privatfahrer"): return None
+        if kurz.lower() not in teams:
+            i = K.hole("FB-TM", kurz); teams[kurz.lower()] = i
+            ding(i, "team", kurz, "Starterfelder")
+            if "," in name: eig.append((i, "sitz", name.split(",", 1)[1].strip()))
+        return teams[kurz.lower()]
+    F = M.felder()
+    txt = _lies(os.path.join(B, "Starterfelder.md"))
+    alter = {}
+    for n, a_ in re.findall(r"\|\s*([A-ZÄÖÜÉÈÁÍÓÚ][^|(]+?)\s*\((\d{1,2})\)\s*\|", txt): alter[n.strip()] = int(a_)
+    for serie, wagen in F.items():
+        for w in wagen:
+            ti = team(w["team"])
+            if ti: eig.append((ti, "serie", serie))
+            for f in [x.strip() for x in w["fahrer"].split(",") if x.strip()]:
+                p = personen.get(f.lower())
+                out["startplatz"].append((serie, w["nr"], w["wagen"], w["klasse"], w["team"], ti, f, p, alter.get(f)))
+                if p and ti: bez.append((p, "faehrt_fuer", ti, f"Starterfelder {serie} #{w['nr']}"))
+                if p: eig.append((p, "startnummer", f"{serie} #{w['nr']}"))
+    # Vereinsbuch: Teams mit Teamchef, Startnummern und Fahrern
+    vb = _lies(os.path.join(B, "Vereinsbuch_Motorsport.md"))
+    for kopf, rumpf in re.findall(r"^### \d+\.\d+ · (.+?)\n(.*?)(?=^### |^## |\Z)", vb, re.M | re.S):
+        felder = {}
+        for z in rumpf.split("\n"):
+            c_ = [x.strip() for x in _zellen(z)] if z.startswith("|") else []
+            if len(c_) >= 2 and c_[0].startswith("**"): felder[c_[0].strip("* ")] = c_[1]
+        chef = felder.get("Teamchefin") or felder.get("Teamchef")
+        if not chef: continue
+        ti = team(kopf)
+        eig.append((ti, "quelle", "Vereinsbuch_Motorsport"))
+        for k in ("Startnummern", "Fahrer", "Fahrerin", "Fahrerinnen", "Sitz", "Fahrzeuge"):
+            if k in felder: eig.append((ti, "vb_" + k.lower(), felder[k]))
+        for n in re.split(r",\s*|\s+und\s+", re.sub(r"\s*\(\d+\)", "", chef)):
+            p = personen.get(n.strip().lower())
+            if p: bez.append((p, "teamchef_von", ti, "Vereinsbuch_Motorsport"))
+    # Sitzungen und Ergebnisse bis zur Zeit der Geschichte
+    for s_ in M.sitzungen():
+        out["rennsitzung"].append((s_["serie"], s_["lauf"], s_["name"], s_["beginn"].isoformat(" ", "minutes"), s_["ende"].isoformat(" ", "minutes"), s_["art"], s_["klasse"]))
+    bis = SG.zeit_der_geschichte()
+    if bis:
+        alle, _ = M.rechnen(bis)
+        for s_ in alle:
+            if s_["ende"] > bis: continue
+            platz = 0
+            for w in s_["reihe"]:
+                if not w["aus"]: platz += 1
+                for f in [x.strip() for x in w["fahrer"].split(",") if x.strip()]:
+                    out["rennergebnis"].append((s_["beginn"].isoformat(" ", "minutes"), s_["serie"], s_["lauf"], s_["name"], None if w["aus"] else platz,
+                                                w.get("kp"), w["klasse"], w["nr"], f, personen.get(f.lower()), int(w["aus"])))
+    # Meister der Vorsaison und Platzierte aus dem Tal
+    chr_ = _lies(os.path.join(ERZ, "Motorsportchronik_Firbrook.md"))
+    for jahr, rumpf in re.findall(r"^## Meister (\d{4})\n(.*?)(?=^## |\Z)", chr_, re.M | re.S):
+        for z in rumpf.split("\n"):
+            c_ = [x.strip() for x in _zellen(z)] if z.startswith("| ") and not z.startswith("| Serie") else []
+            if len(c_) < 4: continue
+            serie, wertung, name, tm = c_[0], c_[1], c_[2], c_[3]
+            out["saisonplatz"].append((int(jahr), serie, wertung, 1, name, personen.get(name.lower()), tm))
+            for n, w_ in re.findall(r"([A-ZÄÖÜÉ][\wäöüéëï'-]+ [A-ZÄÖÜÉ][\wäöüéëï'-]+) (" + "|".join(PLATZWORT) + r")\b", c_[4] if len(c_) > 4 else ""):
+                out["saisonplatz"].append((int(jahr), serie, wertung, PLATZWORT[w_], n, personen.get(n.lower()), None))
+    return out
+
+
+def rennen(name=None, seit=None, bis=None):
+    """Sitzungen am Ring nach Zeit, mit Ergebnis, wenn sie vor der Zeit der Geschichte liegen: [(beginn, serie, lauf, name, [Plätze])].
+    name: Serie, Fahrer oder Team (Teilwort)."""
+    db = verbindung(); out = []
+    for serie, lauf, nm, b, e, art, kl in db.execute("select * from rennsitzung order by beginn"):
+        if seit and b < seit: continue
+        if bis and b > bis: continue
+        erg = db.execute("select platz, kp, klasse, nr, fahrer, aus from rennergebnis where beginn=? and serie=? and name=? order by aus, platz", (b, serie, nm)).fetchall()
+        if name:
+            nl = name.lower()
+            treffer = nl in serie.lower() or nl in lauf.lower() or any(nl in (f or "").lower() for *_, f, _a in erg) or \
+                      db.execute("select 1 from startplatz where serie=? and (lower(fahrer) like ? or lower(team) like ?)", (serie, f"%{nl}%", f"%{nl}%")).fetchone()
+            if not treffer: continue
+        out.append((b, serie, lauf, nm, erg))
+    return out
+
+
 WMARKE = "<!-- ab hier erzeugt von Werkzeuge/wetter.py -->"
 
 
@@ -1328,6 +1436,42 @@ EINHEIT = (r"Einwohner(?:innen)?|Mitglieder|Betten|Sitzplätze|Stehplätze|Stell
            r"Meter hoch|m hoch|Meter lang|m lang|Höhenmeter|Zuschauer|Gäste")
 
 
+def motorsport_pruefen():
+    """Starterfelder gegen sich selbst, Vereinsbuch Motorsport, Neulinge, Alter; Rennkalender: Sitzungen zur selben Zeit."""
+    db = verbindung(); out = []
+    q = lambda sql, *a: [tuple(r) for r in db.execute(sql, a).fetchall()]
+    for serie, nr, n in q("select serie, nr, count(distinct team || wagen) from startplatz group by serie, nr having count(distinct team || wagen) > 1"):
+        out.append(f"Starterfelder {serie}: Startnummer {nr} an {n} Wagen vergeben")
+    for serie, f, nrs in q("select serie, fahrer, group_concat(distinct nr) from startplatz group by serie, fahrer having count(distinct nr) > 1"):
+        out.append(f"Starterfelder {serie}: {f} in mehreren Wagen (#{nrs})")
+    for f, serie, a_, p in q("select fahrer, serie, alter_, person from startplatz where person is not null and alter_ is not null"):
+        w = db.execute("select wert from eigenschaft where id=? and schluessel='alter'", (p,)).fetchone()
+        if w and w[0].isdigit() and not 0 <= a_ - int(w[0]) <= 1:
+            out.append(f"Starterfelder {serie}: {f} ({a_}), laut Personeneintrag {w[0]} Jahre")
+    vb = _lies(os.path.join(B, "Vereinsbuch_Motorsport.md"))
+    for name, nr in re.findall(r"^\*\*([^*(]+?) \(\d+\), Fahrer(?:in)?, Startnummer (\d+)\*\*", vb, re.M):
+        nrs = [x for (x,) in q("select distinct nr from startplatz where fahrer=?", name.strip())]
+        if not nrs: out.append(f"Vereinsbuch Motorsport: {name.strip()} (Startnummer {nr}) steht in keinem Starterfeld")
+        elif nr not in nrs: out.append(f"Vereinsbuch Motorsport: {name.strip()} Startnummer {nr}, im Starterfeld #{', #'.join(nrs)}")
+    for i, tn in q("select id, name from ding where art='team'"):
+        for (nrs,) in q("select wert from eigenschaft where id=? and schluessel='vb_startnummern'", i):
+            soll = set(re.findall(r"\d+", nrs)); ist = {x for (x,) in q("select distinct nr from startplatz where team_id=?", i)}
+            if ist and soll != ist: out.append(f"Vereinsbuch Motorsport, {tn}: Startnummern {', '.join(sorted(soll, key=int))}, im Starterfeld {', '.join(sorted(ist, key=int))}")
+    try:
+        import motorsport as M
+        for jahr, namen in M.neulinge().items():
+            for n in namen:
+                if not q("select 1 from startplatz where serie='Formelserie' and fahrer=?", n): out.append(f"Starterfelder: Neuling {jahr} {n} nicht im Feld der Formelserie")
+    except Exception:
+        pass
+    rs = q("select serie, lauf, name, beginn, ende from rennsitzung order by beginn")
+    for k, a_ in enumerate(rs):
+        for b_ in rs[k + 1:]:
+            if b_[3] >= a_[4]: break
+            if b_[0] != a_[0]: out.append(f"Rennkalender: {a_[1]}, {a_[2]} ({a_[3][5:]}–{a_[4][11:]}) und {b_[1]}, {b_[2]} ({b_[3][11:]}–{b_[4][11:]}) zur selben Zeit auf der Strecke")
+    return out
+
+
 def wetter_pruefen():
     """Wetterchronik gegen die Chronik der Geschichte: reicht sie bis zum letzten erzählten Tag, stimmen die Festlegungen."""
     db = verbindung(); out = []
@@ -1524,6 +1668,8 @@ def pruefen():
             out.append(f"Zahl weicht ab: {name} ({i}), {einheit}: " + " · ".join(f"{z} in {', '.join(sorted(set(f))[:2])}" for z, f in w.items()))
     # 11 Wetter: Wetterchronik bis zum letzten erzählten Tag, Festlegungen aus der Geschichte in den Tageszeilen
     out += wetter_pruefen()
+    # 12 Motorsport: Startnummern, Fahrer und Alter in Starterfeldern und Vereinsbuch, Neulinge, Sitzungen zur selben Zeit
+    out += motorsport_pruefen()
     return out
 
 
@@ -1578,6 +1724,18 @@ if __name__ == "__main__":
         bis = int(a[a.index("--bis") + 1]) if "--bis" in a else None
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--von", "--bis") and a[k - 1] not in ("--von", "--bis")) or None
         for zeit, text in zeitleiste(von, bis, name): print(f"{zeit} · {text}")
+    elif a[0] == "rennen":
+        seit = a[a.index("--seit") + 1] if "--seit" in a else None
+        bis = a[a.index("--bis") + 1] if "--bis" in a else None
+        name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--seit", "--bis") and a[k - 1] not in ("--seit", "--bis")) or None
+        for b, serie, lauf, nm, erg in rennen(name, seit, bis):
+            fertig = [r for r in erg if not r["aus"]]
+            print(f"{b} · {lauf}, {nm}" + (" · " + " · ".join(f"{r['platz']}. {r['fahrer']} #{r['nr']}" + (f" ({r['klasse']} {r['kp']})" if r['klasse'] and serie in ('Cuprennen', 'IMSA', 'WEC', 'GTWC', 'IGTC') else "")
+                                                         for r in fertig[:3]) if fertig else " · noch nicht gefahren (Zeit der Geschichte)"))
+    elif a[0] == "starter":
+        w = " ".join(a[1:]).lower()
+        for r in verbindung().execute("select * from startplatz where lower(serie) like ? or lower(fahrer) like ? or lower(team) like ? order by serie, cast(nr as int)", (f"%{w}%",) * 3):
+            print(f"{r['serie']} · #{r['nr']} · {r['wagen']}" + (f" · {r['klasse']}" if r['klasse'] else "") + f" · {r['team']} · {r['fahrer']}" + (f" ({r['alter_']})" if r['alter_'] else "") + (f" · {r['person']}" if r['person'] else ""))
     elif a[0] == "wetter":
         uhr = a[a.index("--uhr") + 1] if "--uhr" in a else None
         ort = a[a.index("--ort") + 1] if "--ort" in a else None
