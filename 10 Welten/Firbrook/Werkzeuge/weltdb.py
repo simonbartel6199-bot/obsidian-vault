@@ -489,6 +489,10 @@ def pruefen():
                     out.append(f"Baujahr weicht ab: {name} ({i}) laut Gebäudeführer {z}; [[{band}#{anker}]] nennt {jahr}")
     for (i, einheit), w in sorted(werte.items()):
         if len(w) > 1:
+            # derselbe Band, jeder Wert in einem anderen Abschnitt: verschiedene Bezugsgrößen (z. B. ohne und mit SEG), kein Widerspruch
+            orte = {z: {x.split("#")[0] for x in f} for z, f in w.items()}
+            abschn = {z: set(f) for z, f in w.items()}
+            if len(set().union(*orte.values())) == 1 and not set.intersection(*abschn.values()): continue
             name = db.execute("select name from ding where id=?", (i,)).fetchone()[0]
             out.append(f"Zahl weicht ab: {name} ({i}), {einheit}: " + " · ".join(f"{z} in {', '.join(sorted(set(f))[:2])}" for z, f in w.items()))
     return out
