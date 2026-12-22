@@ -255,6 +255,13 @@ def figur_teil(f, t, wetter_heute, ort=""):
     if alltag:
         gew = [a for a in absaetze(alltag.split("\n", 1)[1]) if alltag_passt(a, t)]
         out += ["", "**Alltag heute (Vollprofil XIV, Auszug):**", *gew]
+        jetzt = alltag_jetzt([a for a in gew if not re.match(r"\*\*Erreichbar", a)], t)
+        try:
+            import weltdb
+            ft = weltdb.feiertage(t.year).get(t.date())
+        except Exception:
+            ft = None
+        if jetzt: out += ["", f"**Um {t.strftime('%H:%M')} laut Alltag** (Auskunft, keine Pflicht{'; heute ist Feiertag: ' + ft + ', der Alltag gilt dann meist nicht' if ft else ''}): " + " ".join(jetzt)]
     kap = re.findall(r"^### ([IVX]+ · .+)$", vp, re.M)
     if kap: out.append(f"*Vollprofil zum Nachlesen: [[{os.path.basename(vp_datei)[:-3]}]] – " + " · ".join(kap) + "*")
     w = wohnort(f["name"])
@@ -308,6 +315,42 @@ def weihnachtszeit(d):
     j = d.year if d.month >= 9 else d.year - 1
     weihn = dt.date(j, 12, 25); a1 = weihn - dt.timedelta(days=weihn.weekday() + 1 + 21)
     return a1 - dt.timedelta(days=1) <= d <= dt.date(j + 1, 1, 6)
+
+
+ZAHLW = {"eins": 1, "ein": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7, "acht": 8, "neun": 9, "zehn": 10, "elf": 11, "zwölf": 12}
+TAGESZEIT = [(r"\b(?:[Ff]rühmorgens|[Mm]orgens|[Aa]m Morgen|[Ff]rüh am Morgen|vor der Arbeit)\b", 5, 9),
+             (r"\b(?:[Vv]ormittags|[Aa]m Vormittag)\b", 9, 12), (r"\b(?:[Mm]ittags|[Aa]m Mittag|[Zz]ur Mittagszeit|[Mm]ittagspause)\b", 12, 14),
+             (r"\b(?:[Nn]achmittags|[Aa]m Nachmittag)\b", 13, 18), (r"\b(?:[Aa]bends|[Aa]m Abend|[Nn]ach Feierabend|[Ff]eierabend)\b", 18, 23),
+             (r"\b(?:[Nn]achts|[Ii]n der Nacht|[Nn]ach Mitternacht)\b", 23, 29)]
+
+
+def _stunden(satz):
+    """Stundenbereiche, die ein Satz nennt: Tageszeiten, „um 19:30 Uhr“, „7 bis 19 Uhr“, „halb sieben“, „gegen fünf“."""
+    b = [(a, e) for rx, a, e in TAGESZEIT if re.search(rx, satz)]
+    for v, bis in re.findall(r"\b(\d{1,2})(?::\d\d)?\s*(?:bis|–|-)\s*(\d{1,2})(?::\d\d)?\s*Uhr", satz): b.append((int(v), int(bis)))
+    for h in re.findall(r"(?<!bis )(?<!– )\b(\d{1,2})[:.](\d\d)\s*Uhr", satz): b.append((int(h[0]) + int(h[1]) / 60, int(h[0]) + int(h[1]) / 60 + 1.5))
+    for wort, z in re.findall(r"\b(halb|um|gegen|kurz nach|kurz vor|bis)\s+(eins|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|elf|zwölf)\b", satz):
+        h = ZAHLW[z] - (1 if wort == "halb" else 0)
+        if re.search(r"\b(?:[Aa]bends|[Nn]achmittags|[Aa]m Nachmittag|zurück)\b", satz) and h < 12 and h <= 9: h += 12
+        b.append((h, h + 1))
+    return b
+
+
+def alltag_jetzt(absaetze_, t):
+    """Sätze aus den heute passenden Absätzen von Vollprofil XIV, deren Tageszeit oder Uhrzeit die Stunde der Szene trifft (± 1 Stunde).
+    Sätze nach einem fett gesetzten Wochentag („**Dienstags** ist …“) gelten nur an diesem Tag."""
+    h = t.hour + t.minute / 60; out = []
+    for a in absaetze_:
+        a = re.sub(r"^\*\*[^*]+\*\*\s*", "", a)
+        tag_nur = None
+        for satz in re.split(r"(?<=[.!?])(?<!\bDr\.)(?<!\bSt\.)\s+", a):
+            m = re.match(r"\*\*(\w+?)s?\*\*", satz)
+            if m: tag_nur = next((i for i, w in enumerate(WTK) if m[1].lower().startswith(w[:5])), None)
+            if tag_nur is not None and tag_nur != t.weekday(): continue
+            for v, b in _stunden(satz):
+                if v - 1 <= h <= b + 1 or v - 1 <= h + 24 <= b + 1:
+                    out.append(re.sub(r"\*\*", "", satz)); break
+    return out
 
 
 def alltag_passt(absatz, t):
