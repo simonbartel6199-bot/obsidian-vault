@@ -827,6 +827,31 @@ def _datum(z):
     return dt.date(int(m[3]), int(m[2]), int(m[1])) if m else None
 
 
+_REDE_VERB = r"(?:sagt|fragt|ruft|antwortet|meint|murmelt|flüstert|nickt|lacht|grinst|seufzt|winkt|brummt|erwidert)"
+_FERNE = re.compile(r"\b(?:denkt|dachte|erinnert|schreibt|schrieb|geschrieben|geschickt|Nachricht\w*|Telefon\w*|telefoniert|Chat\w*|Handy\w*|Display|anruf\w*|"
+                    r"ruft\b[^.]*\ban\b|Funk\w*|nimmt\b[^.]*\bab\b|Leitung|"
+                    r"vermisst|früher|gestern|morgen|wird|würde|hätte|wäre)\b")
+
+
+def _im_strang_da(text, bes):
+    """Personen der Besetzung, die im Erzähltext eines Strangs selbst handeln: ein Satz der Erzählung (ohne wörtliche Rede und
+    Nachrichten) beginnt mit ihrem Namen und einem kleingeschriebenen Wort („Linus nickt“), oder „sagt Linus“; nicht in Sätzen
+    über Gedanken, Erinnerungen, Telefon, Chat, Funk oder andere Zeiten."""
+    if not text or not bes: return set()
+    erz = "\n".join(z for z in text.split("\n")[1:] if z.strip() and not z.lstrip().startswith((">", "*")))
+    erz = re.sub(r"„[^“]*“|\"[^\"]*\"", " ", erz)
+    out = set()
+    saetze = re.split(r"(?<=[.!?])\s+", erz)
+    for k, satz in enumerate(saetze):
+        if _FERNE.search(satz) or (k and _FERNE.search(saetze[k - 1])): continue   # auch der Satz davor („ruft die Praxis an. Kayleigh nimmt ab.“)
+        for name, pid in bes.items():
+            n = re.escape(" ".join(w.capitalize() if not w.startswith(("dr.", "ó")) else w for w in name.split()))
+            if re.match(r"^(?:Und |Dann |Jetzt )?" + n + r"\s+[a-zäöüß]", satz, re.I) and re.match(r"^(?:Und |Dann |Jetzt )?[A-ZÄÖÜ]", satz) \
+               or re.search(_REDE_VERB + r"\s+" + n + r"\b", satz, re.I):
+                if re.search(r"(?<![\w])" + n + r"(?![\w])", satz): out.add(pid)
+    return out
+
+
 def _kapitel_besetzung(kap):
     """„Advent im Tal, Kapitel 1“ → {Name: ID} aus der Besetzung der Kapitelnotiz (Vor- und Vollname)."""
     m = re.match(r"\s*(.+?),\s*Kapitel\s+(\d+)", re.sub(r"\*\([^)]*\)\*", "", kap or ""))
@@ -1902,10 +1927,16 @@ def erzaehlstand_lesen(aliase, dinge, lage_zeilen, K):
     for pfad in sorted(glob.glob(os.path.join(GESCH, "*", "Kapitel *.md"))):
         mk = re.search(r"Kapitel (\d+)\.md$", pfad)
         kap = f"{os.path.basename(os.path.dirname(pfad))}, Kapitel {int(mk[1])}"
-        ss = straenge_aus(_lies(pfad))
+        roh_ = _lies(pfad); zz_ = roh_.split("\n")
+        ss = straenge_aus(roh_)
         for s in ss:
             s["ort_id"], s["lage"] = _ort_aufloesen(s["ort"], orte, lagen, einzel)
             s["da"] = {}
+            blk = []
+            for z in zz_[s["zeile"]:]:
+                if z.strip() == "---": break
+                blk.append(z)
+            s["roh"] = "\n".join(blk)
         straenge[kap] = ss
     # Chronik: jede Zeile dem Strang zuordnen, dessen Zeitfenster sie trifft (Ort im Text, Strangname unter den Vornamen)
     for z in _lies(os.path.join(ERZ, "Chronik_Firbrook.md")).split("\n"):
@@ -1945,6 +1976,8 @@ def erzaehlstand_lesen(aliase, dinge, lage_zeilen, K):
                     if vor.get(n.lower()): da[vor[n.lower()]] = s["beginn"]
             for p_, ab in da.items():
                 auf_rows.append((p_, ab.strftime("%Y-%m-%d %H:%M"), ende.strftime("%Y-%m-%d %H:%M"), s["ort"], s["ort_id"], kap, s["nr"], grund))
+            for p_ in _im_strang_da(s.get("roh", ""), _kapitel_besetzung(kap)) - set(da):   # Nebenfiguren aus dem Text
+                auf_rows.append((p_, s["beginn"].strftime("%Y-%m-%d %H:%M"), ende.strftime("%Y-%m-%d %H:%M"), s["ort"], s["ort_id"], kap, s["nr"], "text"))
     return st_rows, auf_rows, zu_rows
 
 
@@ -2127,6 +2160,11 @@ def aufenthalte_aus_text(text, kapitel, tag=None):
     db = verbindung(); out = []
     vor = {n.split()[0].lower(): (finde(n) or [None])[0] for n in SIEBEN}
     arten = ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer", "raum", "organisation")
+    bes = {}
+    for i_, name in re.findall(r"^\s*-\s*(FB-P-\d+)\s+(.+?)\s*$", text.split("\n## Text")[0], re.M):
+        n_ = re.sub(r"^(Dr\.|Prof\.)\s+", "", name).strip(); bes[n_.lower()] = i_; bes.setdefault(n_.split()[0].lower(), i_)
+    bes = bes or _kapitel_besetzung(kapitel)
+    bl = [b_ for b_ in re.split(r"\n---[ \t]*\n", text) if re.search(r"^\*[^*]+ · .*\d{1,2}:\d{2} Uhr\*\s*$", b_, re.M)]
     for s_ in straenge_aus(text, tag):
         kl = s_["ort"]
         for a, b in ORT_ERSATZ.items(): kl = re.sub(r"(?i)(?<![\w-])" + re.escape(a) + r"(?![\w])", b, kl)
@@ -2137,6 +2175,11 @@ def aufenthalte_aus_text(text, kapitel, tag=None):
             if vor.get(n.lower()):
                 out.append((vor[n.lower()], s_["beginn"].strftime("%Y-%m-%d %H:%M"), ende.strftime("%Y-%m-%d %H:%M"), s_["ort"], oid,
                             kapitel, s_["nr"], "ereigniszeile"))
+        schon = {o[0] for o in out if o[6] == s_["nr"]}
+        blk = bl[s_["nr"] - 1] if 0 < s_["nr"] <= len(bl) else ""
+        blk = blk[re.search(r"^\*[^*]+ · .*\d{1,2}:\d{2} Uhr\*\s*$", blk, re.M).start():] if blk else ""
+        for p_ in _im_strang_da(blk, bes) - schon:
+            out.append((p_, s_["beginn"].strftime("%Y-%m-%d %H:%M"), ende.strftime("%Y-%m-%d %H:%M"), s_["ort"], oid, kapitel, s_["nr"], "text"))
     return out
 
 
