@@ -26,3 +26,4 @@
 | Mo 21.12.2026 | 21:50 | Esme Bartel | Simon Bartel | Chat | „ich verzeih dir weil ich dich oben gesehen hab“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
 | Mo 21.12.2026 | 21:51 | Esme Bartel | Simon Bartel | Chat | „schlaf gut meister 💅“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
 | Mo 21.12.2026 | 22:24 | Simon Bartel | Esme Bartel | Chat | „mütze war in der tasche 🙃“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Mo 21.12.2026 | 22:24 | Esme Bartel | Simon Bartel | Chat | 🧢🤨 (zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue) *(Entwurf)* | Advent im Tal, Kapitel 1 |
