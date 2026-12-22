@@ -12,6 +12,7 @@ Fälle:
   Kapitel 001        das erzählte Kapitel aus Geschichten/Advent im Tal, durch kapitel_pruefen.py
   gedeckt            Proben für das Ausnahmenregister (weltdb.gedeckt)
   datenbank          eingebaute Fehler müssen gemeldet werden (weltdb.selbst), die echte Datenbank ohne Befund
+Dateinamen beginnen mit testfall_, damit Obsidian sie nicht mit Notizen der Welt verwechselt.
 Erwartet: erwartet/<Fall>.txt. Ändern sich Bände oder Werkzeuge gewollt, nach dem Ansehen mit --neu übernehmen.
 Rückgabe 0, wenn alles gleich ist, sonst 1. Die Nachtprüfung ruft `lauf()` auf.
 """
@@ -59,9 +60,9 @@ def faelle():
             p = os.path.join(HIER, "faelle", f)
             out.append((f[:-3], lambda p=p: "## faktenabgleich\n" + _lauf(["faktenabgleich.py", p])
                         + "## kapitel_pruefen --abschnitt\n" + _lauf(["kapitel_pruefen.py", p, "--abschnitt", _tag(p)])))
-    out.append(("kapitel_001", lambda: _lauf(["kapitel_pruefen.py", KAPITEL])))
-    out.append(("gedeckt", _gedeckt))
-    out.append(("datenbank", _datenbank))
+    out.append(("testfall_kapitel_001", lambda: _lauf(["kapitel_pruefen.py", KAPITEL])))
+    out.append(("testfall_gedeckt", _gedeckt))
+    out.append(("testfall_datenbank", _datenbank))
     return out
 
 
