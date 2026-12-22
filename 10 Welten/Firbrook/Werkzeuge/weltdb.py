@@ -1938,12 +1938,19 @@ _MONATE = ["januar", "februar", "märz", "april", "mai", "juni", "juli", "august
 
 
 def geburtstage():
-    """Geburtsdaten aus den Bänden („geboren 16. August 1978“ im Abschnitt einer Person): {person: date}."""
+    """Geburtsdaten aus den Bänden (Steckbrief der Vollprofile „| **Geburtsdatum** | … |“; „geboren 16. August 1978“ im Abschnitt einer Person): {person: date}."""
     global _GEB
     if _GEB is not None: return _GEB
     _GEB = {}
     for f in sorted(glob.glob(os.path.join(B, "*.md"))):
         wer = None
+        band = os.path.basename(f)[:-3]
+        if band.startswith("Vollprofil_"):   # Steckbrief: „| **Geburtsdatum** | 9. Oktober 2000 (26) |“
+            kopf = re.match(r"#\s+Vollprofil\s+(.+)", _lies(f))   # Name mit Akzent aus der Überschrift (Maëlle)
+            ids = [i for i in finde(kopf[1].strip() if kopf else band[len("Vollprofil_"):].replace("_", " ")) if i.startswith("FB-P")]
+            m = re.search(r"\|\s*\*\*Geburtsdatum\*\*\s*\|\s*(\d{1,2})\. (" + "|".join(_MONATE) + r") (\d{4})", _lies(f), re.I)
+            if len(ids) == 1 and m:
+                _GEB[ids[0]] = dt.date(int(m[3]), [x.lower() for x in _MONATE].index(m[2].lower()) + 1, int(m[1]))
         for z in _lies(f).split("\n"):
             h = re.match(r"^##\s+(.+?)\s*$", z)   # Abschnitt einer Person; Unterabschnitte (### I · Steckbrief) gehören dazu
             if h:
