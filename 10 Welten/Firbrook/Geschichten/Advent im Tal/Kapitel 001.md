@@ -547,7 +547,7 @@ Die Tränke läuft wieder. Das Eis ist aus dem Rohr geklopft, ein kleiner Heizdr
 
 „Vier davon hab ich gewartet, bis du aufhörst zu reden.“
 
-Sie lacht und schiebt Bran vom Rand des Troges weg, die gerade prüft, ob das Wasser auch schmeckt. Über dem Hofplatz hängt die Kälte still, und aus der Käserei auf der Nordseite steigt ein Schwaden warmer Luft, der nach Milch und Rinde riecht.
+Sie lacht und schiebt Bran vom Rand des Troges weg, die gerade prüft, ob das Wasser auch schmeckt. Über dem Hofplatz hängt die Kälte still, und aus der Käserei an der Einfahrt steigt ein Schwaden warmer Luft, der nach Milch und Rinde riecht.
 
 Die Tür der Käserei geht auf, und Alison steht im Rahmen, in der weißen Arbeitskleidung, den Haarschutz noch auf dem Kopf, eine Hand am Türrahmen. Es ist Montag, ein Käsetag, und man sieht ihr an, dass sie seit sechs am Kessel steht.
 
