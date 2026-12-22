@@ -951,6 +951,36 @@ def fahrzeuge(zeilen):
     return list(dict.fromkeys(out))
 
 
+def wissensstand(zeilen, zeitpunkt=None):
+    """Wörtliche Rede und Nachrichten gegen den Wissensstand: Spricht eine Figur von etwas, das laut Chronik schon geschehen ist
+    (mindestens zwei Kennwörter der Chronikzeile), ohne dabei gewesen zu sein oder davon gehört zu haben, ist das ein Hinweis."""
+    out = []
+    if not hasattr(zeitpunkt, "hour"): return out
+    try:
+        import weltdb
+        ww = weltdb.wissensworte(); db = weltdb.verbindung()
+    except Exception:
+        return out
+    vorn = {n: i for n, i in BESETZUNG.items() if " " not in n}
+    bis = zeitpunkt.strftime("%Y-%m-%d %H:%M")
+    zeit = {}
+    for i in ww:
+        d = db.execute("select wert from eigenschaft where id=? and schluessel='datum'", (i,)).fetchone()
+        u = db.execute("select wert from eigenschaft where id=? and schluessel='uhrzeit'", (i,)).fetchone()
+        if d and u and re.match(r"\d{1,2}:\d\d", u[0]): zeit[i] = f"{d[0]} {int(u[0].split(':')[0]):02d}:{u[0].split(':')[1]}"
+    for idx, rede, sp, an in _reden(zeilen, vorn):
+        if not sp: continue
+        worte = set(re.findall(r"[a-zäöüß-]{6,}", rede.lower()))
+        for g, kw in ww.items():
+            if g not in zeit or zeit[g] >= bis: continue
+            treffer = worte & kw
+            if len(treffer) < 2 or sp in weltdb.wer_weiss(g): continue
+            name = weltdb.ding(sp)["name"]; text = weltdb.ding(g)["name"]
+            out.append((idx, f"Wissensstand: {name} spricht von „{', '.join(sorted(treffer))}“ – laut Chronik {zeit[g][11:]} am {zeit[g][8:10]}.{zeit[g][5:7]}. "
+                             f"({text[:90]}), {name} war nicht dabei und hat es nicht erfahren"))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -963,7 +993,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []

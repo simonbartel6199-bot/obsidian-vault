@@ -20,6 +20,8 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
   python3 weltdb.py feiertage [JAHR]         # Feiertage nach der Rahmenfestlegung, mit Datum und Wochentag
   python3 weltdb.py fahrzeuge ["<Name>"]     # Privatfahrzeuge und Rennwagen der sieben: Art, Farbe, Name, Stellplatz
+  python3 weltdb.py weiss "<Name>" [--bis "JJJJ-MM-TT HH:MM"]        # was die Person weiß: Chronik (dabei oder aus der Ferne), Nachrichten
+  python3 weltdb.py weiss_nicht "<Name>" [--bis "JJJJ-MM-TT HH:MM"]  # was schon geschehen ist, die Person aber nicht weiß
   python3 weltdb.py offen ["<Ort>"] ["JJJJ-MM-TT HH:MM"]   # Öffnungszeiten aus den Bänden; mit Zeit: offen, zu oder unbekannt
   python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
   python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
@@ -2442,6 +2444,68 @@ def offen(name, zeit):
     return None, "keine Öffnungszeiten in den Bänden"
 
 
+# ------------------------------------------------------------------ Wissensstand: wer was weiß (Chronik und Nachrichten)
+
+STOPP_WISSEN = set("""diese dieser dieses einem einen einer eines seine seiner seinem seinen ihren ihrer ihrem ihre dabei danach dann
+noch schon wieder gegen unter über durch zwischen neben hinter während bevor nachdem damit sodass zusammen ebenfalls heute
+morgen abends morgens mittags nachts später zuerst zurück hinauf hinunter herein heraus kommt kommen fährt fahren steht stehen
+sitzt sitzen bleibt bleiben macht machen nimmt nehmen trifft treffen gibt geben sagt sagen schreibt schreiben bringt bringen
+letzte letzten ersten erste zweite zweiten offen""".split())
+
+
+def wissen(name, bis=None):
+    """Was eine Person bis zur Zeit weiß: [(zeit, art, id, text, wie)]; wie = dabei, aus der Ferne (per Chat, am Telefon),
+    geschrieben, gelesen."""
+    db = verbindung(); ids = finde(name) if not re.fullmatch(r"FB-P-\d+", name) else [name]
+    if not ids:
+        ids = list({p for (p,) in db.execute("select distinct von from beziehung where art in ('beteiligt_an','sendet')")
+                    if (db.execute("select name from ding where id=?", (p,)).fetchone() or [""])[0].lower().replace("dr. ", "").split()[0] == name.lower().strip()})
+    out = []
+    e = lambda i, k: (db.execute("select wert from eigenschaft where id=? and schluessel=?", (i, k)).fetchone() or [""])[0]
+    def zeit(i):
+        d, u = e(i, "datum"), e(i, "uhrzeit")
+        return f"{d} {int(u.split(':')[0]):02d}:{u.split(':')[1]}" if re.match(r"\d{1,2}:\d\d", u) else d
+    for p in ids:
+        da = {(k, s) for k, s in db.execute("select kapitel, strang from aufenthalt where person=?", (p,))}
+        for (g,) in db.execute("select zu from beziehung where von=? and art='beteiligt_an'", (p,)):
+            z = zeit(g)
+            if bis and z > bis: continue
+            zu = db.execute("select kapitel, strang from chronikzuordnung where geschehen=?", (g,)).fetchone()
+            wie = "dabei" if zu and (zu[0], zu[1]) in da else "aus der Ferne"
+            out.append((z, "geschehen", g, db.execute("select name from ding where id=?", (g,)).fetchone()[0], wie))
+        for art, sql in (("geschrieben", "select zu from beziehung where von=? and art='sendet'"), ("gelesen", "select von from beziehung where zu=? and art='an'")):
+            for (n,) in db.execute(sql, (p,)):
+                z = zeit(n)
+                if bis and z > bis: continue
+                out.append((z, "nachricht", n, db.execute("select name from ding where id=?", (n,)).fetchone()[0], art))
+    return sorted(set(out))
+
+
+def wissensworte():
+    """Kennwörter je Chronikzeile: Hauptwörter ab 6 Buchstaben, ohne Namen und Füllwörter, die in höchstens zwei Zeilen stehen."""
+    global _WW
+    if _WW is not None: return _WW
+    db = verbindung()
+    namen = {w.lower() for (n,) in db.execute("select name from ding where art='person'") for w in n.split()}
+    je = {}
+    for i, t in db.execute("select id, name from ding where art='geschehen'"):
+        je[i] = {w.lower() for w in re.findall(r"(?<![.:!?] )\b[A-ZÄÖÜ][a-zäöüß-]{5,}", t)} - STOPP_WISSEN - namen   # Hauptwörter
+    zahl = {}
+    for ws in je.values():
+        for w in ws: zahl[w] = zahl.get(w, 0) + 1
+    _WW = {i: {w for w in ws if zahl[w] <= 2} for i, ws in je.items()}
+    return _WW
+
+
+_WW = None
+
+
+def wer_weiss(geschehen, bis=None):
+    """Personen, die von einer Chronikzeile wissen (beteiligt, auch aus der Ferne)."""
+    db = verbindung()
+    return {p for (p,) in db.execute("select von from beziehung where zu=? and art='beteiligt_an'", (geschehen,))}
+
+
 SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
 
 
@@ -3007,6 +3071,17 @@ if __name__ == "__main__":
             e = ding(f)["eigenschaften"]
             print(f"{pn} · {ding(f)['name']} · {e.get('art', [''])[0] or ('Rennwagen, ' + e.get('team', [''])[0])} · {e.get('ausfuehrung', [''])[0]}"
                   + (f" · heißt {e['spitzname'][0]}" if e.get("spitzname") else "") + f" · {e.get('stellplatz', [''])[0]}")
+    elif a[0] in ("weiss", "weiss_nicht"):
+        bis = a[a.index("--bis") + 1] if "--bis" in a else None
+        name = " ".join(x for k, x in enumerate(a[1:], 1) if x != "--bis" and a[k - 1] != "--bis")
+        w = wissen(name, bis)
+        if a[0] == "weiss":
+            for z, art, i, t, wie in w: print(f"{z} · {wie} · {t[:150]}")
+        else:
+            bekannt = {i for _, _, i, _, _ in w}
+            db = verbindung()
+            for zeit_, art, text, wie, wer, orte, i in geschichte(None, bis):
+                if art == "geschehen" and i not in bekannt: print(f"{zeit_} · [{wie}] {text[:140]} · wissen: {', '.join(wer)[:80]}")
     elif a[0] == "straenge":
         db = verbindung(); kap = " ".join(a[1:])
         for r in db.execute("select kapitel, nr, ort, beginn, ende, namen, woerter, chronik from strang order by kapitel, nr"):

@@ -551,6 +551,13 @@ def wissen_teil(figs, t=None):
                 von = next((w for w in wer if not w.startswith("an ")), "")
                 out.append(f"- {zeit[5:]} · " + (f"Nachricht {von} {next((w for w in wer if w.startswith('an ')), '')}: {text[:110]}" if art == "nachricht"
                                                   else f"[{wie}] {text[:150]}" + (f" · Ort: {', '.join(orte[:3])}" if orte else "")))
+        for f in figs:   # Wissensstand: was schon geschehen ist, die Figur aber nicht weiß (letzte sechs)
+            if f.get("id", "?") == "?": continue
+            bekannt = {i for _, _, i, _, _ in weltdb.wissen(f["id"], bis)}
+            fremd = [(z_, w_, tx) for z_, a_, tx, w_, _, _, i_ in weltdb.geschichte(None, bis) if a_ == "geschehen" and i_ not in bekannt]
+            if fremd:
+                out.append(f"**{f['name']} weiß noch nicht** (Chronik, nicht dabei und nicht erfahren; letzte {min(6, len(fremd))} von {len(fremd)}):")
+                out += [f"- {z_[5:]} · [{w_}] {tx[:130]}" for z_, w_, tx in fremd[-6:]]
         quellen = (("Einsatzchronik_Firbrook.md", "Einsätze"),)
     except Exception as e:
         out.append(f"*(Weltdatenbank nicht gelesen: {e}; Chronik und Nachrichten aus den Dateien)*")
