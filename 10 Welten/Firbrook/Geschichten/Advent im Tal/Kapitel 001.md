@@ -1257,3 +1257,50 @@ Die Treppe aus Eiche trägt ihn leise nach oben, nur die Stufe in der Mitte knac
 Er zieht die Decke bis ans Kinn und sieht noch einen Moment an die Decke, auf der kein Licht mehr wandert. Irgendwo über der Burg brennt das Feuer weiter, bis zum Morgen, so wie es seit dem Frieden brennt. Der Melder bleibt dunkel.
 
 *22:41 Uhr.*
+
+---
+
+*Café Justine, Litumaraplatz 4 · Dienstag, 22. Dezember 2026 · 8:00 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Justine: Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr · Mira: 8 bis 18 Uhr Café*
+
+Um acht Uhr steht Justine seit drei Stunden in der Backstube, und das ganze Haus riecht nach Butter und Zimt. Das Blech mit den Schnecken ist eben aus dem Ofen gekommen, die Croissants liegen in drei Reihen unter dem Tuch, am Spülbecken wartet die Layer-Kette in ihrer Schale, und auf der Fensterbank über der Spüle hat der Frost Blätter an die Scheibe gemalt. Draußen hat es sechs Grad unter null, der Himmel über dem Litumaraplatz ist klar und blass, und über dem Burghügel steht noch ein dünner Rauchfaden vom Sonnenfeuer.
+
+Vorne ist seit sieben aufgeschlossen. Die Lichterketten im Schaufenster brennen, die Vitrine ist halb gefüllt, und die Tür geht um zwei Minuten vor acht auf, mit der Glocke und einem Schwall Kälte.
+
+„Guten Morgen“, sagt Mira. Sie trägt den marineblauen Dufflecoat und die Baskenmütze, auf der noch ein paar Flocken liegen, und sieht zuerst nicht Justine an, sondern durch das Fenster in den Himmel. „Klar, windstill, minus sechs. Ein guter Tag für den Ring.“
+
+„Im Dezember?“
+
+„Auch im Dezember.“
+
+Justine kommt mit mehlbestäubten Unterarmen durch die Schwingtür und hält ihr einen Teller hin, auf dem eine Zimtschnecke dampft. „Nicht fragen, einfach essen.“
+
+„Ich hab gefrühstückt.“
+
+„Das war vor der Kälte.“ Mira nimmt die Schnecke, beißt ab und schließt für einen Moment die Augen, und Justine sieht es und sagt nichts. Dann schlüpft Mira in die rosa Schürze mit dem Schriftzug, den sie selbst gezeichnet hat, holt die Kreide aus der Schublade und stellt die Leiter vor die Tafel.
+
+„Was schreibst du heute?“
+
+„Erst, wenn die Kreide trocken ist.“
+
+„Das sagst du jeden Dienstag.“
+
+„Und jeden Dienstag wartest du.“ Mira steigt hinauf, das Gesicht ernst, den Kopf dicht an der Tafel, und die Kreide fängt an zu kratzen. Justine lehnt sich an den Tresen und sieht ihr zu, wie man einer Handschrift zusieht, die man selbst nie hinbekommt.
+
+Aus der Küche zieht der Duft herüber, und Justine fällt der Zettel an der Kasse ein. „Ich weiß nich, ob wir die Bestellungen für Heiligabend schaffen“, sagt sie, mehr zu sich selbst. „Zwei Bûches müssen vorher noch raus, und die Zimtstangen reichen gerade so.“
+
+„Laut Heft schon“, sagt Mira von der Leiter, ohne sich umzudrehen.
+
+„Dein rosa Heft?“
+
+„Das schaut nur auf Reels. Aber es sagt, dass Dienstage nach der Zimtschnecke gut laufen.“
+
+Justine lacht, kurz und leise. Mira steigt herunter, stellt die Leiter beiseite und tritt einen Schritt zurück, um die Tafel anzusehen: ein Datum, ein Satz, die Buchstaben schmal und gleichmäßig, darunter der Kuchen des Tages. Justine liest es erst, als die Kreide trocken ist.
+
+„Schöner, als ich es könnte“, sagt sie.
+
+„Ich weiß.“
+
+Dann zieht Mira das Handy aus der Schürzentasche, hält es über das Blech, das Justine eben hereingetragen hat, und filmt die Schnecken beim Dampfen. Die Glocke an der Tür schlägt ein zweites Mal an. Ein Mann im dicken Wintermantel tritt ein, die Hände tief in den Taschen, und noch ehe er den Tresen erreicht, steht sein Becher schon da.
+
+*8:14 Uhr.*
