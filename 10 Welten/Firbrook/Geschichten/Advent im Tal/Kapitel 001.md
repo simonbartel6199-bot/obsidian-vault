@@ -67,7 +67,7 @@ Draußen ist es still. Der Schnee vor dem Fenster gibt ein blasses Licht zurück
 
 In der Ankleide nebenan greift er, ohne Licht zu machen, nach dem, was oben liegt: die Slim-Fit-Jeans, den Hoodie mit dem Aufdruck von Shadow Of Intent, die Bikerjacke vom Haken. Der Einsatzanzug hängt ohnehin auf der Wache. Den Melder steckt er in die Jackentasche, wo er kurz gegen die Autoschlüssel klickt.
 
-Die Treppe aus Eiche trägt ihn leise hinunter, nur die Stufe in der Mitte knackt, wie jede Nacht. In der Diele sitzt er eine halbe Minute auf der Schuhbank, schnürt die Stiefel und sieht dabei zur Haustür hinüber, die salbeigrün im Dunkeln steht und ihm nichts nützt: Auf dieser Seite des Hauses liegt der Uferweg, und dort kommt kein Auto hin. Also geht er den anderen Weg, durch die Küche, in der er an der Kaffeemaschine vorbeigeht, ohne sie anzusehen, und durch den Esszimmer-Anbau bis zur Hintertür.
+Die Treppe aus Eiche trägt ihn leise hinunter, nur die Stufe in der Mitte knackt, wie jede Nacht. In der Diele sitzt er eine halbe Minute auf der Schuhbank, schnürt die Laufschuhe und sieht dabei zur Haustür hinüber, die salbeigrün im Dunkeln steht und ihm nichts nützt: Auf dieser Seite des Hauses liegt der Uferweg, und dort kommt kein Auto hin. Also geht er den anderen Weg, durch die Küche, in der er an der Kaffeemaschine vorbeigeht, ohne sie anzusehen, und durch den Esszimmer-Anbau bis zur Hintertür.
 
 Draußen schlägt ihm die Kälte ins Gesicht, trocken und windstill, um die fünf Grad unter null. Auf der Terrasse liegt der Schnee glatt und unberührt, nur der Plattenweg zum Kiesplatz ist geräumt, links und rechts steht der Rest bis fast zur Hüfte. Simon geht ihn mit schnellen, kurzen Schritten, und der Atem steht vor ihm wie eine kleine Wolke, die ihm nachläuft.
 
@@ -331,7 +331,7 @@ Maëlle lacht, kurz und trocken, nimmt das Gebäck aus der Tüte und legt das gr
 
 Auf dem Hofplatz liegt der Schnee fest und grau unter dem bedeckten Himmel, und über dem Laufstall im Süden steht dünner Dampf, der von den Rindern aufsteigt. Um 9:30 Uhr rangiert Cilian den Thaler aus Tor 4 der Maschinenhalle, die gelbe Rundumleuchte auf dem Kabinendach noch dunkel, und fährt ihn rückwärts an die Scheune.
 
-Rhiannon hat das Tor zum Heuboden schon aufgeschoben. Sie trägt die Latzhose aus Jeans und eine Strickjacke mit Rundhals, die Zöpfe sind unter eine Mütze gestopft, die Sonnenbrille hängt am Kragen, obwohl weit und breit keine Sonne in Sicht ist. Bran läuft in weiten Kreisen durch den Schnee, schwarz und weiß, und wirft sich einmal quer in einen Haufen, nur um zu sehen, wie er sich anfühlt.
+Rhiannon hat das Tor zum Heuboden schon aufgeschoben. Sie trägt die Latzhose aus Jeans und eine Strickjacke mit Rundhals, die Zöpfe sind unter eine Mütze gestopft, die Radbrille hängt am Kragen, obwohl weit und breit keine Sonne in Sicht ist. Bran läuft in weiten Kreisen durch den Schnee, schwarz und weiß, und wirft sich einmal quer in einen Haufen, nur um zu sehen, wie er sich anfühlt.
 
 „Zwanzig Ballen reichen für heute“, ruft Rhiannon. „Dat ist ein alter Spruch, den ich gerade erfunden hab.“
 
@@ -504,7 +504,7 @@ Dann hängt sie es zurück, strafft den Ärmel, und im Abstellraum rattert die M
 *Boutique Maëlle, Untertorstraße 18 · 10:20 Uhr*
 *Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer · Esme: 19:30 Uhr Training der zweiten Mannschaft · Maëlle: 9:30 Uhr Boutique, geöffnet von 10 bis 20 Uhr*
 
-Die Glocke über der Tür klingelt, und die Kälte kommt zuerst herein, dann Esme, in der schwarzen Bikerjacke, den Leggings in Taupe und den Overknees, mit einem Schal, der nach zwei Wegen durch die Neustadt schon schief sitzt. Sie hat den Laden noch nicht ganz betreten, da redet sie bereits.
+Die Glocke über der Tür klingelt, und die Kälte kommt zuerst herein, dann Esme, in der schwarzen Bikerjacke, den Leggings in Taupe und den Overknees, mit einem Dutt, der nach zwei Wegen durch die Neustadt schon schief sitzt. Sie hat den Laden noch nicht ganz betreten, da redet sie bereits.
 
 „Das Fenster! Habt ihr das Fenster gesehen, ich meine, habt ihr es gesehen, wie ihr es seht, wenn ihr davorsteht, oder nur wie es von innen aussieht? Weil von draußen ist es nämlich Weihnachten, und zwar die Sorte, bei der man stehen bleibt, und ich bin ehrlich stehen geblieben, mit einer Tüte Brötchen, die jetzt kalt ist.“
 
@@ -1115,7 +1115,7 @@ Ilan rangiert den Wagen rückwärts in die Lücke, den Heckstoß auf dem festget
 
 Der Vorburghof ist voll. Unter den Kastanien stehen die Leute in Gruppen, Laternen auf den Pflastersteinen, Becher in den Händen, und aus der Schenke wehen Zimt und Nelken über den Hof. Sandrine Collet steht in der offenen Tür, ein Tuch um die Schultern, und gibt Würzwein aus, so schnell Mathis die Kannen nachträgt. Über allem steht das Brummen der Dudelsäcke, die jetzt eine Pause machen und lachend die Säcke absetzen.
 
-Simon geht seine Runde. Das Feuer brennt auf der Kuppe oberhalb der Vorburg, eingefasst von einem Ring aus Steinen, die Scheite aufgeschichtet wie ein kleines Haus, und die Hitze ist noch zwanzig Meter entfernt auf dem Gesicht zu spüren. Links davon geht der Hang in den Wald über, schwarz und still unter der Schneedecke. Er bleibt am Rand der Absperrung stehen, tritt mit dem Stiefel in den Schnee und sieht, wie tief der Fuß einsinkt. Bis über den Knöchel, fast bis zum Schaft.
+Simon geht seine Runde. Das Feuer brennt auf der Kuppe oberhalb der Vorburg, eingefasst von einem Ring aus Steinen, die Scheite aufgeschichtet wie ein kleines Haus, und die Hitze ist noch zwanzig Meter entfernt auf dem Gesicht zu spüren. Links davon geht der Hang in den Wald über, schwarz und still unter der Schneedecke. Er bleibt am Rand der Absperrung stehen, tritt mit dem Einsatzstiefel in den Schnee und sieht, wie tief der Fuß einsinkt. Bis über den Knöchel, fast bis zum Schaft.
 
 „Vierundneunzig in der Stadt, hier oben bestimmt mehr“, sagt er zu Ilan, der neben ihn tritt. „Die Funken sterben im Flug, und wenn einer fällt, landet er im Schnee. Der Hangwald macht uns heute keine Sorgen.“
 
@@ -1228,7 +1228,7 @@ Rhiannon lacht, nimmt Bran die Pfote vom Fuß und zieht die Gitarre aus der Hül
 
 Der Kies auf dem Platz hinter dem Haus knirscht unter den Reifen, dann ist es still. Simon sitzt noch einen Moment im Wagen, den Motor aus, die Hände am Lenkrad, und hört dem Metall beim Abkühlen zu. Vom Kanal her kommt kein Laut. Über den Dächern von Klosterbrunn liegt, ganz fern, ein rötlicher Schein auf den Wolken, dort, wo die Burg ist.
 
-Die Hintertür, die Küche, die Kaffeemaschine, an der er heute zum zweiten Mal vorbeigeht, ohne sie anzusehen. Er stellt die Stiefel auf die Matte, hängt die Bikerjacke an den Haken und bleibt einen Atemzug lang im dunklen Flur stehen, in dem es noch nach Rauch riecht, nach Würzwein und nach der Kälte da draußen. Aus dem Wohnzimmer sieht ihn das Filmregal an, der Schaukelstuhl am Ofen steht leer, und auf dem Ofen steht die Tasse, die er heute früh nicht mehr geschafft hat. Er fischt das Handy heraus. Fünf Nachrichten, alle von Esme, die älteste von 21:48.
+Die Hintertür, die Küche, die Kaffeemaschine, an der er heute zum zweiten Mal vorbeigeht, ohne sie anzusehen. Er stellt die Laufschuhe auf die Matte, hängt die Bikerjacke an den Haken und bleibt einen Atemzug lang im dunklen Flur stehen, in dem es noch nach Rauch riecht, nach Würzwein und nach der Kälte da draußen. Aus dem Wohnzimmer sieht ihn das Filmregal an, der Schaukelstuhl am Ofen steht leer, und auf dem Ofen steht die Tasse, die er heute früh nicht mehr geschafft hat. Er fischt das Handy heraus. Fünf Nachrichten, alle von Esme, die älteste von 21:48.
 
 > **Esme** · 21:48
 > TRAINING VORBEI 😭 ich bin tot
