@@ -11,7 +11,7 @@ Inhalt: Zeit und Licht am Ort · Wetter (heute, Vortag, Vorhersage) · Termine d
 persönliches und allgemeines Ereignis · Sport des Tages · je Figur Stimme (Stimmenbuch), Alltag (Vollprofil XIV),
 Kleiderschrank kurz, Wohnort und Wege · Beziehungen zwischen den Anwesenden und ihr Umfeld · der Ort in Bänden und
 Netzen · was die Figuren schon erlebt und geschrieben haben (Chroniken, Nachrichtenprotokoll) · Fundstellen zum
-gezielten Nachlesen. Liest nur."""
+gezielten Nachlesen · Nahverkehr am Ort: nächste Haltestellen, was zur Uhrzeit fährt. Liest nur."""
 import os, re, sys, json, glob, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sport_gemeinsam as SG, wetter, sonne, termine, ligen
@@ -554,6 +554,20 @@ def wissen_teil(figs, t=None):
     return out or ["*Noch nichts erzählt.*"]
 
 
+def nahverkehr_teil(t, ort):
+    """Nächste Haltestellen am Ort, was zur Uhrzeit fährt (Straßenbahn, Linie E, RE, RB, Seilbahn)."""
+    try:
+        import weltdb, datetime as dt_
+        z = dt_.datetime(t.year, t.month, t.day, t.hour, t.minute)
+        out = [f"- {h}: Linie {', '.join(ls.split())}, {m} m Luftlinie, etwa {f} min zu Fuß" for h, ls, m, f in weltdb.halte_bei(ort, 2)]
+        for v, li in (("Straßenbahn", ""), ("Straßenbahn", "E"), ("Bahn", "RE"), ("Bahn", "RB"), ("Seilbahn", "")):
+            tk, tx = weltdb.betrieb(v, z, li)
+            out.append(f"- {v}{' ' + li if li else ''} um {z:%H:%M}: " + (f"fährt, Takt {tk} Minuten" if tk else f"keine Fahrt ({tx})"))
+        return out
+    except Exception as e:
+        return [f"*(Nahverkehr nicht gelesen: {e})*"]
+
+
 def paket(zeit, ort, figuren):
     t = SG.zeitpunkt_lesen(zeit); figs = figuren_lesen(figuren)
     wh = wetter_teil(t); heute = next((w for w in wh if w.startswith("- heute")), "")
@@ -571,7 +585,9 @@ def paket(zeit, ort, figuren):
     um = umfeld_teil(figs, ort, "\n".join(ot))
     if um: teil += ["## Umfeld der Anwesenden", *[x + "\n" for x in um]]
     sp_z, _ = stellplaetze(ort); sp_z += hausbuch_teil(t, ort)
-    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "", "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
+    teil += ["## Der Ort", *[f"- {x}" for x in heute_am_ort(t, ort)], *ot, *([""] + sp_z if sp_z else []), "",
+             "## Nahverkehr (Haltestellenregister, Themenband Nahverkehr; `weltdb.py fahrt` für Wege)", *nahverkehr_teil(t, ort), "",
+             "## Was schon geschehen ist", *wissen_teil(figs, t), ""]
     return "\n".join(teil)
 
 

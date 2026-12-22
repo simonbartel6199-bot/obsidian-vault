@@ -18,6 +18,9 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
                                              # und ihre letzten Aufenthalte (Ort, von, bis, mit wem)
   python3 weltdb.py anwesend "JJJJ-MM-TT HH:MM"   # wer laut Erzählstand zu dieser Zeit wo ist (Stränge und Chronik)
   python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
+  python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
+  python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
+  python3 weltdb.py betrieb "JJJJ-MM-TT HH:MM"   # was zu dieser Zeit fährt: Straßenbahn, Linie E, RE, RB, Seilbahn
   python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Richtwerte zu Fuß und mit dem Auto
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
@@ -63,6 +66,10 @@ Tabellen
                                            per Chat …) ab ihrer ersten Zeile bis zum Ende des Strangs; ohne Chronik die sieben
                                            aus der Ereigniszeile (grund „ereigniszeile“)
   chronikzuordnung(geschehen, zeit, kapitel, strang)   Chronikzeile → Strang (Zeitfenster, Ort im Text, Strangname); None = ohne Strang
+  halt(name, linien, stadtteil, x, y, benannt, art)   Haltestellenregister (Straßenbahn mit Lage, Passbusse)
+  linie(linie, verkehr, weg, laenge, fahrzeit, takt, fahrzeug)   Straßenbahn, Bus, Bahn aus dem Themenband Nahverkehr
+  linienhalt(linie, nr, halt, km, minute)   Linienweg als kürzeste Kette der Haltestellen einer Linie, Minute geschätzt
+  takt(verkehr, linie, tage, von, bis, minuten, text)   Takte (Minuten nach Mitternacht, tage 0 = Montag), Seilbahnzeiten als Text
   profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
                                            dazu Eigenschaften nie, tut_nicht, kaffee, marker, sprache, spricht_nicht
 """
@@ -180,6 +187,10 @@ def bauen(still=False):
     create table strang(kapitel text, nr int, zeile int, ort text, ort_id text, beginn text, ende text, namen text, woerter int, chronik int);
     create table aufenthalt(person text, von text, bis text, ort text, ort_id text, kapitel text, strang int, grund text);
     create table chronikzuordnung(geschehen text, zeit text, kapitel text, strang int);
+    create table halt(name text, linien text, stadtteil text, x real, y real, benannt text, art text);
+    create table linie(linie text, verkehr text, weg text, laenge real, fahrzeit int, takt text, fahrzeug text);
+    create table linienhalt(linie text, nr int, halt text, km real, minute real);
+    create table takt(verkehr text, linie text, tage text, von int, bis int, minuten int, text text);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -506,6 +517,9 @@ def bauen(still=False):
     c.executemany("insert into strang values (?,?,?,?,?,?,?,?,?,?)", st)
     c.executemany("insert into aufenthalt values (?,?,?,?,?,?,?,?)", au_)
     c.executemany("insert into chronikzuordnung values (?,?,?,?)", zu)
+    # Nahverkehr: Haltestellen mit Lage und Linien, Linien mit Weg, Länge, Fahrzeit, Takt; Linienwege; Takte und Betriebszeiten
+    for t, rows in zip(("halt", "linie", "linienhalt", "takt"), nahverkehr_lesen()):
+        if rows: c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows)
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
@@ -1834,6 +1848,208 @@ def aufenthalte(name, bis=None):
     return sorted(out)
 
 
+# ------------------------------------------------------------------ Nahverkehr: Haltestellen, Linien, Takte, Betriebszeiten
+
+NV = os.path.join(B, "Themenband_Nahverkehr.md")
+HR = os.path.join(B, "Haltestellenregister.md")
+_TAGE = {"montag": 0, "dienstag": 1, "mittwoch": 2, "donnerstag": 3, "freitag": 4, "samstag": 5, "sonntag": 6}
+
+
+def _tage(t):
+    """„Montag bis Samstag“, „Sonntag“, „Freitag und Samstag“ → Liste der Wochentage (0 = Montag); ohne Angabe alle."""
+    t = t.lower(); w = [d for d in _TAGE if d in t]
+    m = re.search(r"(montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag) bis (montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)", t)
+    if m: return list(range(_TAGE[m[1]], _TAGE[m[2]] + 1))
+    return [_TAGE[d] for d in w] or list(range(7))
+
+
+def _km(t):
+    m = re.search(r"(\d+(?:,\d+)?)\s*km", t)
+    return float(m[1].replace(",", ".")) if m else None
+
+
+def nahverkehr_lesen():
+    """(halt, linie, linienhalt, takt) aus Haltestellenregister und Themenband Nahverkehr.
+    takt(verkehr, linie, tage, von, bis, minuten, text): von/bis in Minuten nach Mitternacht; tage „0123456“."""
+    halte, linien, lh, takte = [], [], [], []
+    hr = _lies(HR); nv = _lies(NV)
+    # Haltestellen der Straßenbahn (Abschnitt 1) mit Lage; Passbusse (Abschnitt 2) ohne Lage
+    abschnitt, erst = None, {}
+    for z in hr.split("\n"):
+        mk = re.match(r"^### Linie (\w+)", z)
+        if mk: abschnitt = mk[1]; continue
+        if z.startswith("## 2"): abschnitt = "Passbus"; continue
+        if not z.startswith("| **"): continue
+        c = _zellen(z); name = re.sub(r"\*", "", c[0]).strip()
+        if abschnitt == "Passbus":
+            halte.append((name, c[1], "", None, None, c[2], "Passbus")); continue
+        lin = " ".join(x.strip() for x in c[1].split("·"))
+        xy = re.search(r"x ([\d.]+) · y ([\d.]+)", c[3])
+        x, y = (float(xy[1].replace(".", "")), float(xy[2].replace(".", ""))) if xy else (None, None)
+        halte.append((name, lin, c[2], x, y, c[4] if len(c) > 4 else "", "Straßenbahn"))
+        erst.setdefault(abschnitt, name)
+    # Linien: Straßenbahn, Bus, Bahn aus den Tabellen des Themenbands
+    teil = lambda n: (re.split(r"^## ", nv, flags=re.M) + [""])[n] if False else next((t for t in re.split(r"(?m)^## ", nv) if t.startswith(f"{n} ")), "")
+    fz = {m[1]: int(m[2]) for m in re.finditer(r"Linie (\w+) \*\*ca\. (\d+) Minuten\*\*", teil(3))}
+    for verkehr, t in (("Straßenbahn", teil(3)), ("Bus", teil(4)), ("Bahn", teil(5))):
+        kopf = None
+        for z in t.split("\n"):
+            if not z.startswith("|"): kopf = None; continue
+            c = _zellen(z)
+            if kopf is None: kopf = [x.lower() for x in c]; continue
+            if set(z.replace("|", "").strip()) <= set("-: ") or kopf[0] != "linie": continue
+            d = dict(zip(kopf, c)); li = re.sub(r"\*", "", d["linie"]).strip()
+            fahr = fz.get(li) if verkehr == "Straßenbahn" else (int(re.search(r"(\d+)", d.get("fahrzeit", "")).group(1)) if re.search(r"\d", d.get("fahrzeit", "")) else None)
+            linien.append((li, verkehr, re.sub(r"\*", "", d.get("weg", "")), _km(d.get("länge", "")), fahr,
+                           re.sub(r"\*", "", d.get("takt", "")), re.sub(r"\*", "", d.get("wagen", d.get("busse", d.get("züge", ""))))))
+            if verkehr in ("Bus", "Bahn"):
+                tt = re.sub(r"\*", "", d.get("takt", ""))
+                mm = re.search(r"stündlich, (\d{1,2}) bis (\d{1,2}) Uhr", tt)
+                if mm: takte.append((verkehr, li, "0123456", int(mm[1]) * 60, int(mm[2]) * 60, 60, tt))
+    # Takt der Straßenbahn
+    for z in teil(3).split("\n"):
+        if not z.startswith("| ") or "Takt" in z and "Wann" in z: continue
+        c = _zellen(z)
+        if len(c) != 2: continue
+        wann, takt = c[0], re.sub(r"\*", "", c[1])
+        mt = re.search(r"alle (\d+) Minuten", takt)
+        mz = re.search(r"(\d{1,2}) bis (\d{1,2}) Uhr", wann)
+        if mt and mz and not wann.startswith("Linie"):
+            takte.append(("Straßenbahn", "", "".join(map(str, _tage(wann))), int(mz[1]) * 60, int(mz[2]) * 60, int(mt[1]), f"{wann}: {takt}"))
+        elif "einmal in der Stunde" in takt and wann.startswith("Nächte"):
+            # Auslegung des Werkzeugs: die Nacht Freitag auf Samstag reicht bis zum Morgenbetrieb um 5 Uhr,
+            # Samstag auf Sonntag bis zum Sonntagsbetrieb um 7 Uhr
+            if "Freitag auf Samstag" in wann: takte.append(("Straßenbahn", "", "5", 0, 5 * 60, 60, f"{wann}: {takt}"))
+            if "Samstag auf Sonntag" in wann: takte.append(("Straßenbahn", "", "6", 0, 7 * 60, 60, f"{wann}: {takt}"))
+        elif mt and wann.startswith("Linie E"):
+            takte.append(("Straßenbahn", "E", "0123456", 0, 24 * 60, int(mt[1]), f"{wann}: {takt} (nur an Veranstaltungstagen)"))
+    # Seilbahn: Betriebszeiten
+    for z in teil(6).split("\n"):
+        c = _zellen(z) if z.startswith("| ") else []
+        if len(c) == 2 and re.search(r"\d{1,2}:\d\d|\bbis \d", c[1]):
+            takte.append(("Seilbahn", "", "0123456", 0, 0, 10, f"{c[0]}: {c[1]}"))
+    # Linienwege: Haltestellen einer Linie als kürzeste Kette (die Reihenfolge im Register gilt nur für die erste Linie einer Haltestelle)
+    import math
+    for li in sorted({l for _, ls, _, x, _, _, art in halte if art == "Straßenbahn" for l in ls.split()}):
+        pts = [(n, x, y) for n, ls, _, x, y, _, art in halte if art == "Straßenbahn" and li in ls.split() and x is not None]
+        if len(pts) < 2: continue
+        d = lambda a, b: math.hypot(a[1] - b[1], a[2] - b[2])
+        best = None
+        for s in pts:
+            kette, rest = [s], [p for p in pts if p is not s]
+            while rest:
+                nx = min(rest, key=lambda p: d(kette[-1], p)); kette.append(nx); rest.remove(nx)
+            lang = sum(d(a, b) for a, b in zip(kette, kette[1:]))
+            if best is None or lang < best[0]: best = (lang, kette)
+        lang, kette = best
+        fahr = next((l[4] for l in linien if l[0] == li and l[1] == "Straßenbahn"), None)
+        km = 0.0
+        for k, p in enumerate(kette):
+            if k: km += d(kette[k - 1], p) / 1000
+            minute = round(km / (lang / 1000) * fahr, 1) if fahr else round(km / 18 * 60, 1)
+            lh.append((li, k + 1, p[0], round(km, 2), minute))
+    return halte, linien, lh, takte
+
+
+def _ostern(j):
+    a, b, c = j % 19, j // 100, j % 100; d, e = b // 4, b % 4; f = (b + 8) // 25; g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30; i, k = c // 4, c % 4; l = (32 + 2 * e + 2 * i - h - k) % 7; m = (a + 11 * h + 22 * l) // 451
+    return dt.date(j, (h + l - 7 * m + 114) // 31, (h + l - 7 * m + 114) % 31 + 1)
+
+
+def _advent1(j):
+    w = dt.date(j, 12, 24); return w - dt.timedelta(days=(w.weekday() + 1) % 7 + 21)
+
+
+def betrieb(verkehr, zeit, linie=""):
+    """Fährt der Verkehr zur Zeit (datetime)? → (takt in Minuten oder None, Text). Straßenbahn und Bahn nach Takt,
+    Seilbahn nach Betriebszeiten (Winter Mitte Dezember bis Ostern, Sommer Mai bis Oktober, Advent Fr/Sa bis 21 Uhr)."""
+    db = verbindung(); m = zeit.hour * 60 + zeit.minute; wt = str(zeit.weekday())
+    if verkehr == "Seilbahn":
+        j = zeit.year; tag = zeit.date()
+        winter = tag >= dt.date(j, 12, 15) or tag <= _ostern(j)
+        sommer = 5 <= zeit.month <= 10
+        if not (winter or sommer): return None, "außerhalb der Saison (Winter Mitte Dezember bis Ostern, Sommer Mai bis Oktober)"
+        bis = 16 * 60 + 30 if winter else 17 * 60 + 30
+        if _advent1(j) <= tag <= dt.date(j, 12, 24) and zeit.weekday() in (4, 5): bis = 21 * 60
+        return (10, f"Betrieb 8:30 bis {bis // 60}:{bis % 60:02d} Uhr") if 8 * 60 + 30 <= m <= bis else (None, f"Betrieb nur 8:30 bis {bis // 60}:{bis % 60:02d} Uhr")
+    if verkehr == "Straßenbahn" and linie == "E":
+        j = zeit.year; tag = zeit.date()
+        advent = _advent1(j) <= tag <= dt.date(j, 12, 24) and zeit.weekday() in (5, 6)
+        rennen = db.execute("select 1 from rennsitzung where substr(beginn,1,10)=? limit 1", (tag.isoformat(),)).fetchone()
+        if not (advent or rennen):
+            return None, "Linie E nur zu Veranstaltungen und an den Adventswochenenden (Rennen laut Rennkalender geprüft, andere Veranstaltungen nicht)"
+    for v, li, tage, von, bis, takt, text in db.execute("select * from takt where verkehr=? and linie in ('', ?) order by linie desc", (verkehr, linie)):
+        if verkehr == "Straßenbahn" and li == "E" and linie != "E": continue
+        if wt in tage and von <= m < bis: return takt, text
+    return None, "laut Takt keine Fahrt"
+
+
+def halte_bei(ort, n=2):
+    """Die nächsten Straßenbahnhaltestellen an einem Ort: [(halt, linien, meter, minuten zu Fuß)]."""
+    import math
+    p = lage(ort)
+    if not p: return []
+    db = verbindung(); out = []
+    for name, ls, x, y in db.execute("select name, linien, x, y from halt where x is not null"):
+        d = math.hypot(x - p[0], y - p[1]); out.append((name, ls, round(d), round(d * 1.3 / 80)))
+    return sorted(out, key=lambda r: r[2])[:n]
+
+
+def fahrt(a, b, zeit=None):
+    """Mit der Straßenbahn von a nach b: [(text)] je Möglichkeit, direkt oder mit einem Umstieg; Zeiten geschätzt."""
+    db = verbindung(); out = []
+    ha, hb = halte_bei(a, 2), halte_bei(b, 2)
+    for ort, hs in ((a, ha), (b, hb)):   # heißt der Ort selbst wie eine Haltestelle, gehört sie dazu
+        r = db.execute("select name, linien from halt where lower(name)=lower(?) and x is not null", (ort.strip(),)).fetchone()
+        if r and r[0] not in [h[0] for h in hs]: hs.insert(0, (r[0], r[1], 0, 0))
+    if not ha or not hb: return ["Lage eines der Orte unbekannt"]
+    weg = {}
+    for li, nr, halt, km, minute in db.execute("select * from linienhalt"): weg.setdefault(li, {})[halt] = minute
+    rund = {li: db.execute("select fahrzeit from linie where linie=? and verkehr='Straßenbahn'", (li,)).fetchone() for li in weg}
+    def dauer(li, x, y):
+        d = abs(weg[li][y] - weg[li][x])
+        if li == "3" and rund[li] and rund[li][0]: d = min(d, rund[li][0] - d)   # Ringlinie in beiden Richtungen
+        return d
+    for x, lx, dx, fx in ha:
+        for y, ly, dy, fy in hb:
+            if x == y: out.append((fx + fy, f"zu Fuß: {a} → {b} über {x} ist nicht sinnvoll mit der Bahn")); continue
+            for li in set(lx.split()) & set(ly.split()):
+                if li in weg and x in weg[li] and y in weg[li]:
+                    t = dauer(li, x, y); out.append((fx + t + fy, f"Linie {li}: {fx} min zu Fuß zu {x}, {t:.0f} min Fahrt bis {y}, {fy} min zu Fuß"))
+            for l1 in lx.split():
+                for l2 in ly.split():
+                    if l1 == l2 or l1 not in weg or l2 not in weg: continue
+                    for u in set(weg[l1]) & set(weg[l2]):
+                        if x in weg[l1] and y in weg[l2] and u not in (x, y):
+                            t = dauer(l1, x, u) + dauer(l2, u, y)
+                            out.append((fx + t + fy + 5, f"Linie {l1} bis {u}, um in Linie {l2}: {fx} min zu Fuß zu {x}, {t:.0f} min Fahrt bis {y}, {fy} min zu Fuß, Umstieg"))
+    res = [t for _, t in sorted(set(out))[:4]]
+    if zeit:
+        tk, tx = betrieb("Straßenbahn", zeit)
+        res.append(f"um {zeit:%H:%M} am {['Mo','Di','Mi','Do','Fr','Sa','So'][zeit.weekday()]}: " + (f"Takt {tk} Minuten ({tx})" if tk else tx))
+    return res
+
+
+def nahverkehr_pruefen():
+    """Haltestellenregister gegen den Themenband: Zahl der Haltestellen, Linien ohne Beschreibung, große Lücken im Linienweg."""
+    db = verbindung(); out = []
+    n = db.execute("select count(*) from halt where art='Straßenbahn'").fetchone()[0]
+    for quelle, t in (("Haltestellenregister", _lies(HR)), ("Themenband_Nahverkehr", _lies(NV))):
+        m = re.search(r"\*\*(\d+)\*\* Haltestellen", t)
+        if m and int(m[1]) != n: out.append(f"Nahverkehr: [[{quelle}]] nennt {m[1]} Haltestellen, das Register führt {n}")
+    bekannt = {r[0] for r in db.execute("select linie from linie where verkehr='Straßenbahn'")}
+    for name, ls in db.execute("select name, linien from halt where art='Straßenbahn'"):
+        for li in ls.split():
+            if li not in bekannt: out.append(f"Nahverkehr: Haltestelle {name} auf Linie {li}, die der Themenband nicht führt")
+    prev = {}
+    for li, nr, halt, km in db.execute("select linie, nr, halt, km from linienhalt order by linie, nr"):
+        if li in prev and km - prev[li][1] > 1.6:
+            out.append(f"Nahverkehr: Linie {li} zwischen {prev[li][0]} und {halt} {km - prev[li][1]:.1f} km ohne Haltestelle (Themenband: außerhalb der Stadt höchstens rund 1000 m)")
+        prev[li] = (halt, km)
+    return out
+
+
 SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
 
 
@@ -2234,6 +2450,8 @@ def pruefen():
     out += kennzahlen_pruefen()
     # 15 Erzählstand: zwei Orte zugleich, Weg zu kurz, Strang ohne Chronik, Chronik ohne Strang
     out += erzaehlstand_pruefen()
+    # 16 Nahverkehr: Zahl der Haltestellen, Linien ohne Beschreibung, große Lücken im Linienweg
+    out += nahverkehr_pruefen()
     # Was eine Ausnahme deckt, ist kein Befund; es bleibt in GEDECKT sichtbar
     global GEDECKT
     GEDECKT = [(b, g) for b in out for g in [gedeckt(b)] if g]
@@ -2359,6 +2577,20 @@ if __name__ == "__main__":
         if not aw: print("zu dieser Zeit ist niemand erzählt")
         for ort, leute in aw.items():
             print(f"{ort} ({leute[0][3]}, Strang {leute[0][4]}, {leute[0][1][11:]}–{leute[0][2][11:]}): " + ", ".join(x[0] for x in leute))
+    elif a[0] in ("halt", "fahrt", "betrieb"):
+        zeit = dt.datetime.fromisoformat(a[a.index("--zeit") + 1]) if "--zeit" in a else None
+        rest = [x for k, x in enumerate(a[1:], 1) if x != "--zeit" and a[k - 1] != "--zeit"]
+        if a[0] == "halt":
+            for h, ls, m, f in halte_bei(" ".join(rest), 3): print(f"{h} · Linie {', '.join(ls.split())} · {m} m Luftlinie, etwa {f} min zu Fuß")
+            if zeit: tk, tx = betrieb("Straßenbahn", zeit); print(f"um {zeit:%H:%M}: " + (f"Takt {tk} Minuten" if tk else tx))
+        elif a[0] == "fahrt":
+            for x in fahrt(rest[0], rest[1], zeit): print("- " + x)
+        else:
+            zeit = dt.datetime.fromisoformat(" ".join(rest))
+            for v, li in (("Straßenbahn", ""), ("Straßenbahn", "E"), ("Bahn", "RE"), ("Bahn", "RB"), ("Seilbahn", "")):
+                tk, tx = betrieb(v, zeit, li)
+                print(f"{v}{' ' + li if li else ''}: " + (f"fährt, Takt {tk} Minuten ({tx})" if tk else f"keine Fahrt ({tx})"))
+            print("Busse: Takte nur als Text im Themenband Nahverkehr, Kapitel 4")
     elif a[0] == "straenge":
         db = verbindung(); kap = " ".join(a[1:])
         for r in db.execute("select kapitel, nr, ort, beginn, ende, namen, woerter, chronik from strang order by kapitel, nr"):

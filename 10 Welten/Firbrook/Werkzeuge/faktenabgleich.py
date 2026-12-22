@@ -808,6 +808,50 @@ def motorsport(zeilen, zeitpunkt=None):
     return list(dict.fromkeys(out))
 
 
+TRAM = re.compile(r"\b(Straßenbahn\w*|Tram\w*|GT8|ET12)\b|\bLinie ([123E])\b")
+SEIL = re.compile(r"\b(Seilbahn\w*|Gondel\w*)\b")
+ZUG = re.compile(r"\b(RE|RB|Regionalexpress|Regionalbahn)\b")
+LAEUFT = re.compile(r"(?i)\b(fährt|fahren|kommt|kommen|hält|halten|quietscht|rattert|klingelt|bimmelt|rollt|rollen|biegt|steig\w* (?:ein|aus|zu)|nimmt (?:die|den)|nehmen (?:die|den)|wartet auf die|schwebt|gleitet)\b")
+ANDERE_ZEIT = re.compile(r"(?i)\b(\d{1,2}(?::\d\d)? Uhr|morgen\w*|nachher|später|gestern|früher|sonst|tagsüber|wenn|nie|kein\w*|nicht mehr|erst wieder|ab \d)\b")
+
+
+def nahverkehr(zeilen, zeitpunkt=None):
+    """Straßenbahn, Seilbahn und Züge im Text gegen Haltestellenregister, Linienwege, Takt und Betriebszeiten."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+        halte = {n: ls.split() for n, ls in db.execute("select name, linien from halt where art='Straßenbahn'")}
+    except Exception:
+        return out
+    if not halte: return out
+    hrx = re.compile(r"(?<![\wäöüß-])(" + "|".join(re.escape(h) for h in sorted(halte, key=len, reverse=True)) + r")(?![\wäöüß])")
+    zp = zeitpunkt if hasattr(zeitpunkt, "hour") else None
+    for i, z in zeilen:
+        if not z.strip() or re.match(r"^\*[^*]+\*\s*$", z.strip()): continue
+        for satz in SATZ.split(z.lstrip("> ")):
+            erz = ohne_rede(satz)
+            # Linie und Haltestelle im selben Satz: liegt die Haltestelle an der Linie?
+            for m in re.finditer(r"\bLinie ([123E])\b", satz):
+                for h in hrx.findall(satz):
+                    if m[1] not in halte[h]:
+                        out.append((i, f"Nahverkehr: Linie {m[1]} an der Haltestelle {h} – dort halten laut Haltestellenregister Linie {', '.join(halte[h])}"))
+            # „Haltestelle X“, die es nicht gibt
+            for m in re.finditer(r"\bHaltestelle (?:am |an der |beim |vor dem |vor der )?([A-ZÄÖÜ][\wäöüß-]+(?: [A-ZÄÖÜ][\wäöüß-]+)?)", satz):
+                if not hrx.search(satz) and not re.match(r"(Straßenbahn|Bus|Linie)", m[1]):
+                    out.append((i, f"Nahverkehr: Haltestelle „{m[1]}“ steht nicht im Haltestellenregister"))
+            if not zp or ANDERE_ZEIT.search(erz) or not LAEUFT.search(erz): continue
+            for rx, verkehr in ((TRAM, "Straßenbahn"), (SEIL, "Seilbahn"), (ZUG, "Bahn")):
+                m = rx.search(erz)
+                if not m: continue
+                li = (m.group(2) if verkehr == "Straßenbahn" and m.lastindex and m.group(2) else "") if verkehr != "Bahn" else m[1].replace("Regionalexpress", "RE").replace("Regionalbahn", "RB")
+                takt, text = weltdb.betrieb(verkehr, zp, li)
+                if takt is None:
+                    out.append((i, f"Nahverkehr: {verkehr}{' Linie ' + li if li and verkehr == 'Straßenbahn' else ''} fährt im Text, "
+                                   f"um {zp:%H:%M} am {['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'][zp.weekday()]} aber {text}"))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile; tag: Datum oder Zeitpunkt des Strangbeginns.
     Rückgabe [(index, hinweis)]."""
@@ -820,7 +864,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
