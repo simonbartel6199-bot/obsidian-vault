@@ -5,7 +5,7 @@ id: FB-P-00230
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00230"]
 alter: 49
-viertel: ["[[Neustadt]]"]
+viertel: ["[[Lindberg-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-49 Jahre · Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Bauer · Wochenmarkt · Neustadt
+49 Jahre · Tannenhonig, Bienenwachskerzen, im Advent Christbäume · Bauer · Wochenmarkt · Lindberg-Hof
 
 ## Stichworte
 - Lindberg-Hof
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
-- [[Neustadt]] · [[Lindberg-Hof]]
+- [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

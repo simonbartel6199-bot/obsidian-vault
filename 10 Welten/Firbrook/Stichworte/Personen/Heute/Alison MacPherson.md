@@ -5,7 +5,7 @@ id: FB-P-00207
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00207"]
 alter: 58
-viertel: ["[[Neustadt]]"]
+viertel: ["[[MacPherson-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Käse und Weidefleisch · Bäuerin · Wochenmarkt · Neustadt
+58 Jahre · Käse und Weidefleisch · Bäuerin · Wochenmarkt · MacPherson-Hof
 
 ## Stichworte
 - MacPherson-Hof
@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht für den Hof auf dem Wochenmarkt; Mutter von Cilian und Rhiannon
 
 ## Verbunden mit
-- [[Neustadt]] · [[MacPherson-Hof]]
+- [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Stände des Wochenmarkts]]

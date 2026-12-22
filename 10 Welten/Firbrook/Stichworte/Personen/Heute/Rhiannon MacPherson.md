@@ -5,7 +5,7 @@ id: FB-P-01551
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01551"]
 alter: 23
-viertel: []
+viertel: ["[[MacPherson-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-23 Jahre · Landwirtin · MacPherson-Hof, Weidehof
+23 Jahre · Landwirtin · MacPherson-Hof, Weidehof · MacPherson-Hof
 
 ## Stichworte
 - Vollprofil

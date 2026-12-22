@@ -5,7 +5,7 @@ id: FB-P-01348
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01348"]
 alter: 16
-viertel: []
+viertel: ["[[Lindberg-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-16 Jahre · Schülerin
+16 Jahre · Schülerin · Lindberg-Hof
 
 ## Stichworte
 - hilft an den Adventswochenenden beim Selberschlagen und bindet die Bäume ins Netz, schneller als jeder Erwachsene
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- 
+- [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

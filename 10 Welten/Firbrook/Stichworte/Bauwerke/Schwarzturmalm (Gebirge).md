@@ -20,7 +20,7 @@ Almhütte mit Stall; nach der Ruine des Schwarzen Turms · Nordwesten, ca. 2.148
 - Lage und Höhe: Nordwesten, ca. 2.148 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Ruine des Schwarzen Turms (Gebirge)]]
+- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Ruine des Schwarzen Turms (Gebirge)]] · [[Bláithín Tessier]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

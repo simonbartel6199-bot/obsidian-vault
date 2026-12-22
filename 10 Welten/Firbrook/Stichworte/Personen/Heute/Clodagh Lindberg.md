@@ -5,7 +5,7 @@ id: FB-P-01347
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01347"]
 alter: 47
-viertel: []
+viertel: ["[[Lindberg-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-47 Jahre · Imkerin
+47 Jahre · Imkerin · Lindberg-Hof
 
 ## Stichworte
 - Frau von Antke Lindberg; hält die Bienen und zieht die Kerzen
@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- [[Antke Lindberg]]
+- [[Lindberg-Hof]] · [[Antke Lindberg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

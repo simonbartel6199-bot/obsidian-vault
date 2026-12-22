@@ -5,7 +5,7 @@ id: FB-P-01343
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01343"]
 alter: 7
-viertel: []
+viertel: ["[[Munro-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-7 Jahre · Schüler · Munro-Hof, Getreidehof mit Steinmühle
+7 Jahre · Schüler · Munro-Hof, Getreidehof mit Steinmühle · Munro-Hof
 
 ## Stichworte
 - Sohn von Fenella; sammelt die Steine, die beim Pflügen hochkommen, und legt sie in einer Reihe an den Feldweg

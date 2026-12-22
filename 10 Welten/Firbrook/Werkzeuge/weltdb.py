@@ -262,7 +262,7 @@ def bauen(still=False):
     adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b")
     personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: -len(x[0]))
     wohnwort = re.compile(r"\b(wohnt|wohnen|wohnte|lebt|leben|Wohnort|zur Miete|Cottage|Dachwohnung|Wohnung)\b")
-    eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?[,*]")
+    eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?[,.*]")
     for nr_, band, anker, ebene, von, bis, text in abschn:
         if band.startswith("Vorbild"): continue
         for k, zeile in enumerate(text.split("\n"), von + 1):
@@ -347,7 +347,9 @@ def bauen(still=False):
             h = re.match(r"^##\s+(.+?)\s*$", z)
             if h: gebiet = gebiete.get(h[1].strip().lower()); im_aussen = h[1].strip() == "Außengebiete"; unter = None; continue
             h3 = re.match(r"^###\s+(.+?)\s*$", z)
-            if h3 and im_aussen: unter = h3[1].strip(); continue
+            if h3:
+                if im_aussen: unter = h3[1].strip()
+                continue
             e = eintr.match(z)
             if not e: continue
             wer = next((j for a_, j in personen_namen if a_ == e[1].strip().lower()), None)
@@ -363,7 +365,7 @@ def bauen(still=False):
                         if j not in dinge: ding(j, "adresse", adresse_von[t[0]])
                         bez.append((t[0], "hat_adresse", j, band))
                     hat_wohnung.add(wer)
-            if wer in hat_viertel: continue
+            if wer in hat_viertel or wer in hat_wohnung: continue   # ausdrücklicher Wohnort im Text geht vor
             ziel = gebiet
             if not ziel:   # Abschnitt ohne Viertel (Stadtwerke, Einzelhöfe, Motorsport …): Ort aus dem Eintrag
                 w = re.search(r"\b(?:wohnt|lebt|wohnen|leben)\b (?:in |im |auf |am |an der |auf dem |in der |bei \w+ \w+ in )?(.{0,50})", z[e.end():])

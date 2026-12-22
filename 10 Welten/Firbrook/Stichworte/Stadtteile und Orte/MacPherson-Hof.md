@@ -24,7 +24,7 @@ Einzelhof im Südwesten jenseits der Firwater, Weidehof
 - Holt am MacPherson-Hof die Milch, die der Hof nicht selbst verkäst, hupt dort an der Einfahrt zweimal, und Bran rennt ihm jedes Mal bis zur Straße entgegen.
 
 ## Verbunden mit
-- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Loïc Buchanan]] · [[MacPherson-Hofweg]]
+- [[Tal]] · [[Firwater]] · [[Alison MacPherson]] · [[Finlay Grant]] · [[Munro-Hof]] · [[Marga Rine]] · [[Dónal MacPherson]] · [[Nuala MacPherson]] · [[Loïc Buchanan]] · [[Peadar MacPherson]] · [[MacPherson-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

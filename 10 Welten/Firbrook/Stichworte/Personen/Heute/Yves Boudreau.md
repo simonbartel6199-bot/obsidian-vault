@@ -5,7 +5,7 @@ id: FB-P-01344
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01344"]
 alter: 63
-viertel: []
+viertel: ["[[Boudreau-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-63 Jahre · Bauer
+63 Jahre · Bauer · Boudreau-Hof
 
 ## Stichworte
 - fährt den Kartoffelroder und kennt jede der alten Sorten am Geschmack, auch roh
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- 
+- [[Boudreau-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

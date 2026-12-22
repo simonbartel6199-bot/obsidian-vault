@@ -24,7 +24,7 @@ Einzelhof im Südsüdwesten, Christbaumhof
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 
 ## Verbunden mit
-- [[Tal]] · [[Antke Lindberg]] · [[Nuala]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Strohsterne am größten Bergahorn]] · [[Lindberg-Hofweg]]
+- [[Tal]] · [[Antke Lindberg]] · [[Nuala]] · [[Munro-Hof]] · [[Boudreau-Hof]] · [[Strohsterne am größten Bergahorn]] · [[Ailbhe Lindberg]] · [[Daire Lindberg]] · [[Lindberg-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

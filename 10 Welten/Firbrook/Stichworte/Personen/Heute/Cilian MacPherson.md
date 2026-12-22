@@ -5,7 +5,7 @@ id: FB-P-01556
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01556"]
 alter: 26
-viertel: []
+viertel: ["[[MacPherson-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Cilian_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-26 Jahre · Landwirt · MacPherson-Hof, Weidehof
+26 Jahre · Landwirt · MacPherson-Hof, Weidehof · MacPherson-Hof
 
 ## Stichworte
 - Vollprofil

@@ -21,7 +21,7 @@ Gipfel · Westen, ca. 2.715 m
 - Lage: Westen, ca. 2.715 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Yannick Bouffard]] · [[Eaglerock-Alm (Gebirge)]] · [[Adlerfels-Unterstand (Gebirge)]]
+- [[Gebirge]] · [[Yannick Bouffard]] · [[Adlerfels-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

@@ -5,7 +5,7 @@ id: FB-P-01346
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01346"]
 alter: 87
-viertel: []
+viertel: ["[[Boudreau-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-87 Jahre · Großmutter · Boudreau-Hof, Kartoffelhof
+87 Jahre · Großmutter · Boudreau-Hof, Kartoffelhof · Boudreau-Hof
 
 ## Stichworte
 - Mutter von Johanne Boudreau; schält jeden Abend die Kartoffeln für das Essen und sortiert dabei nach Sorte

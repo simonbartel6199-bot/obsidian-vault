@@ -5,7 +5,7 @@ id: FB-P-01554
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01554"]
 alter: 84
-viertel: []
+viertel: ["[[MacPherson-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-84 Jahre · Altbäuerin
+84 Jahre · Altbäuerin · MacPherson-Hof
 
 ## Stichworte
 - Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste
 - Kurzprofil: [[Kurzprofile_MacPherson_Hof#Nuala MacPherson|Kurzprofile MacPherson-Hof]]
 
 ## Verbunden mit
-- 
+- [[MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

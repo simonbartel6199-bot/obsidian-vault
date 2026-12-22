@@ -5,7 +5,7 @@ id: FB-P-01342
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01342"]
 alter: 36
-viertel: []
+viertel: ["[[Munro-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-36 Jahre · Müllerin · Munro-Hof, Getreidehof mit Steinmühle
+36 Jahre · Müllerin · Munro-Hof, Getreidehof mit Steinmühle · Munro-Hof
 
 ## Stichworte
 - hat das Müllerhandwerk gelernt und mahlt seit fünf Jahren selbst

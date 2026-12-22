@@ -5,7 +5,7 @@ id: FB-P-01363
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01363"]
 alter: 34
-viertel: []
+viertel: ["[[Schwarzturmalm (Gebirge)]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Hirtin auf der Schwarzturmalm · Schwarzturmalm · Hirtin
+34 Jahre · Hirtin auf der Schwarzturmalm · Schwarzturmalm · Hirtin · Schwarzturmalm (Gebirge)
 
 ## Stichworte
 - Pferdewirtin; im Winter bei Roxanne Leduc in Glenhaven
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Winter arbeitet sie bei Roxanne Leduc in Glenhaven und will einmal eigene Noriker züchten
 
 ## Verbunden mit
-- [[Roxanne Leduc]] · [[Glenhaven]] · [[Ruine des Schwarzen Turms (Gebirge)]]
+- [[Schwarzturmalm (Gebirge)]] · [[Gebirge]] · [[Roxanne Leduc]] · [[Glenhaven]] · [[Ruine des Schwarzen Turms (Gebirge)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

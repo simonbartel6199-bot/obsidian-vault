@@ -24,7 +24,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Ihr Wunsch für sich selbst: ein eigenes Bier aus der Gerste des Munro-Hofs, das in der Kneipe ausgeschenkt wird, in der die Band spielt.
 
 ## Verbunden mit
-- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Lachie Munro]] · [[Fenella Munro]] · [[Munro-Hofweg]]
+- [[Tal]] · [[Allan Munro]] · [[Imke Hinrichs]] · [[MacPherson-Hof]] · [[Margaux Munro]] · [[Lachie Munro]] · [[Fenella Munro]] · [[Munro-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

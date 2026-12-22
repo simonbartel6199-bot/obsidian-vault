@@ -5,7 +5,7 @@ id: FB-P-01364
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01364"]
 alter: 45
-viertel: []
+viertel: ["[[Eaglerock-Alm (Gebirge)]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · Hirte auf der Eaglerock-Alm · Eaglerock-Alm · Hirte
+45 Jahre · Hirte auf der Eaglerock-Alm · Eaglerock-Alm · Hirte · Eaglerock-Alm (Gebirge)
 
 ## Stichworte
 - Bergführer; führt sonntags Gäste von der Alm zum Gipfel
@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel
 
 ## Verbunden mit
-- [[Eaglerock]]
+- [[Eaglerock-Alm (Gebirge)]] · [[Gebirge]] · [[Eaglerock]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

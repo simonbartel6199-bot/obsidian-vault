@@ -20,7 +20,7 @@ Reste des Klosters am Hang, nach der Lawine von 1094 aufgegeben
 - Mauerreste des ersten Klosters
 
 ## Verbunden mit
-- [[Tal]] · [[Klosteralm (Gebirge)]]
+- [[Tal]]
 
 ## Fundstellen
 - [[Geschichtsbuch]]

@@ -5,7 +5,7 @@ id: FB-P-01552
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01552"]
 alter: 60
-viertel: []
+viertel: ["[[MacPherson-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-60 Jahre · Landwirt
+60 Jahre · Landwirt · MacPherson-Hof
 
 ## Stichworte
 - geboren als Dónal Ouellet, Sohn von Hamish Ouellet; hat in den Hof eingeheiratet und Alisons Namen angenommen; führt den Hof mit ihr
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kurzprofil: [[Kurzprofile_MacPherson_Hof#Dónal MacPherson|Kurzprofile MacPherson-Hof]]
 
 ## Verbunden mit
-- [[Hamish Ouellet]]
+- [[MacPherson-Hof]] · [[Hamish Ouellet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

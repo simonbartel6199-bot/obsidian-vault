@@ -12,6 +12,7 @@ from personen_ids import Register, WELTJAHR
 REG=Register()
 BANDORT={'Ortsband_Glenhaven':'Glenhaven','Ortsband_Neelville':'Neelville','Ortsband_Candlewick':'Candlewick','Viertelband_Neustadt':'Neustadt','Viertelband_Gartenfeld':'Gartenfeld','Viertelband_Unterstadt':'Unterstadt','Viertelband_Klosterbrunn':'Klosterbrunn','Viertelband_Kirchacker':'Kirchacker','Viertelband_Fischerwiek':'Fischerwiek'}
 ORTBAND={'Buch_der_Menschen_Firbrook','Buch_der_Menschen_Doerfer'}
+# Tabellenzeilen im Buch der Menschen (z. B. Stände des Wochenmarkts) geben keinen Wohnort an
 OHNE_VIERTEL={'Im Wald an der Passstraße West', 'Bei den Stadtwerken', 'Außengebiete', 'Ambulante Pflege', 'Motorsport'}   # Abschnitte, die für sich allein stehen und kein Viertel sind
 def clean(h): 
     h=re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',h); return h.replace('**','').replace('*','').strip()
@@ -58,6 +59,15 @@ def satz(t):
     parts=re.split(r'(?<=[.!?“])\s+(?=[A-ZÄÖÜ„])',t) if ' · ' not in t else t.split(' · ')
     zur=lambda x:re.sub(r'\x00(\d+)\x00',lambda m:links[int(m.group(1))],x)
     return [zur(x.strip().rstrip('.')) for x in parts if x.strip()]
+_STW={os.path.basename(x)[:-3] for x in __import__('glob').glob(os.path.join(HIER,'..','Stichworte','**','*.md'),recursive=True)}
+def aussen_ort(name):
+    """Außengebiete: Hof oder Alm laut Weltdatenbank, wenn es dafür eine Notiz gibt."""
+    try:
+        import weltdb
+        db=weltdb.verbindung(); ids=weltdb.finde(name)
+        return [n for i in ids for (n,) in db.execute("select d.name from beziehung b join ding d on d.id=b.zu where b.von=? and b.art='wohnt_in' and d.art in ('hof','bauwerk')",(i,)) if n in _STW]
+    except Exception:
+        return []
 ZWEI_PERSONEN={'Fiete Ahlers','Ilan Cohen','Femi Okafor','Ama Mensah'}  # von Simon bestätigt: je zwei Personen, eine wird umbenannt
 GILT_ALTER={'Lars Detlefsen':(47,'Ortsband_Neelville')}  # von Simon bestätigt: eine Person, Alter aus der Dorfwehr
 os.makedirs(OUT,exist_ok=True); n=0
@@ -66,13 +76,16 @@ for name,ps in by.items():
     if name in GILT_ALTER:
         falsch=[p for p in ps if p['alter']!=GILT_ALTER[name][0]]; alters=[GILT_ALTER[name][0]]
     viertel=[]; orgs=[]
+    bdm=[p for p in ps if p['band'] in ORTBAND]   # Wohnviertel nach dem Buch der Menschen (Simon, 22.12.2026); andere Bände nur ohne Eintrag dort
     for p in ps:
-        if p['band'] in ORTBAND and len(p['kopf'])>1 and clean(p['kopf'][1]) not in OHNE_VIERTEL: viertel.append(clean(p['kopf'][1]))
+        if p['band'] in ORTBAND and len(p['kopf'])>1 and clean(p['kopf'][1]) not in OHNE_VIERTEL and not band_lines(p['band'])[p['zeile']-1].lstrip().startswith('|'): viertel.append(clean(p['kopf'][1]))
         orgs+=orgs_von(p)
-        if p['band'] in BANDORT: viertel.append(BANDORT[p['band']])
+        if not bdm and p['band'] in BANDORT: viertel.append(BANDORT[p['band']])
     for p in ps:
         w=wohnt(p['text'])
         if w: viertel.append(w)
+    if bdm and any(len(p['kopf'])>1 and clean(p['kopf'][1])=='Außengebiete' for p in bdm):
+        viertel+=aussen_ort(name)
     viertel=list(dict.fromkeys(viertel)); orgs=list(dict.fromkeys(orgs))
     alias=[name.replace('Dr. ','')] if name.startswith('Dr. ') else []
     alias+=list(dict.fromkeys(p['titel']+' '+name for p in ps if p.get('titel')))

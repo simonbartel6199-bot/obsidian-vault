@@ -5,7 +5,7 @@ id: FB-P-01362
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01362"]
 alter: 58
-viertel: []
+viertel: ["[[Klosteralm (Gebirge)]]"]
 organisation: ["[[Abtei St. Johannes]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-58 Jahre · Hirte auf der Klosteralm · Klosteralm · Hirte · Abtei St. Johannes
+58 Jahre · Hirte auf der Klosteralm · Klosteralm · Hirte · Klosteralm (Gebirge), Abtei St. Johannes
 
 ## Stichworte
 - seit dreißig Sommern oben; im Winter Skilehrer am Hausberg
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat in der Stube ein Regal mit allem, was er zwischen den Mauern gefunden hat, und gibt nichts davon her
 
 ## Verbunden mit
-- [[Abtei St. Johannes]] · [[Mauerreste des ersten Klosters (Tal)]]
+- [[Klosteralm (Gebirge)]] · [[Abtei St. Johannes]] · [[Gebirge]] · [[Mauerreste des ersten Klosters (Tal)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]

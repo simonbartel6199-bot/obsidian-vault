@@ -20,7 +20,7 @@ Almhütte mit Stall · Westen, unter dem Eaglerock, ca. 2.197 m
 - Lage und Höhe: Westen, unter dem Eaglerock, ca. 2.197 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Eaglerock]]
+- [[Gebirge]] · [[Almhütten (Gebirge)]] · [[Eaglerock]] · [[Yannick Bouffard]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

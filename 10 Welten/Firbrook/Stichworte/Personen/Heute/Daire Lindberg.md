@@ -5,7 +5,7 @@ id: FB-P-01349
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01349"]
 alter: 12
-viertel: []
+viertel: ["[[Lindberg-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,14 +15,14 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-12 Jahre · Schüler
+12 Jahre · Schüler · Lindberg-Hof
 
 ## Stichworte
 - will Förster werden und hat jedem Baum auf dem Hof eine Nummer gegeben
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- 
+- [[Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]

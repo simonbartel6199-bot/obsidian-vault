@@ -5,7 +5,7 @@ id: FB-P-01345
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01345"]
 alter: 29
-viertel: []
+viertel: ["[[Boudreau-Hof]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Landwirt · Boudreau-Hof, Kartoffelhof
+29 Jahre · Landwirt · Boudreau-Hof, Kartoffelhof · Boudreau-Hof
 
 ## Stichworte
 - Sohn; hat Agrarwirtschaft studiert und bringt die Pflanzkartoffeln jedes Frühjahr selbst in die Kleingärten

@@ -5,7 +5,7 @@ id: FB-P-01361
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01361"]
 alter: 27
-viertel: []
+viertel: ["[[Edelweißalm (Gebirge)]]"]
 organisation: []
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Sennerin auf der Edelweißalm · Edelweißalm · Sennerin
+27 Jahre · Sennerin auf der Edelweißalm · Edelweißalm · Sennerin · Edelweißalm (Gebirge)
 
 ## Stichworte
 - macht oben den Ziegenkäse; im Winter in der Molkerei der Höfe
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt abends auf dem Balkon Geige, und die Ziegen kommen näher
 
 ## Verbunden mit
-- [[Edelweißkopf]] · [[Glenhaven]]
+- [[Edelweißalm (Gebirge)]] · [[Gebirge]] · [[Edelweißkopf]] · [[Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Almen]]
