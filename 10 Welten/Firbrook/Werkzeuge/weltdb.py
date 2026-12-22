@@ -591,7 +591,7 @@ def bauen(still=False):
     # Nahverkehr: Haltestellen mit Lage und Linien, Linien mit Weg, Länge, Fahrzeit, Takt; Linienwege; Takte und Betriebszeiten
     # Öffnungszeiten: Sätze mit „geöffnet/offen/Öffnungszeiten“ und Uhrzeiten, dem Ding im Satz, der Überschrift oder dem
     # Betrieb der Person (Vollprofil) zugeordnet; Regeln als JSON [(Wochentage, von, bis, Zeitraum)]
-    c.executemany("insert into oeffnung values (?,?,?,?,?,?)", oeffnung_lesen(aliase, dinge, eig, bez))
+    c.executemany("insert into oeffnung values (?,?,?,?,?,?)", oeffnung_lesen(aliase, dinge, eig, bez) + sprechstunden_lesen(dinge, eig))
     for t, rows in zip(("halt", "linie", "linienhalt", "takt"), nahverkehr_lesen()):
         if rows: c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows)
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
@@ -2302,6 +2302,30 @@ def oeffnung_regeln(text):
         if m and von is not None:
             regeln.append((t2 if t2 is not None else (tage if tage is not None else set(range(7))), von, int(m[1]) * 60 + int(m[2] or 0), z, imp))
     return regeln
+
+
+_ZW = {"sechs": 6, "sieben": 7, "acht": 8, "neun": 9, "zehn": 10, "elf": 11, "zwölf": 12, "eins": 13, "zwei": 14, "drei": 15,
+       "vier": 16, "fünf": 17}   # Uhrzeit in Worten; „zwei“ nach „zwölf“ ist 14 Uhr
+
+
+def sprechstunden_lesen(dinge, eig):
+    """Sprechstunde einer Praxis aus ihrem Band („von acht bis zwölf Sprechstunde“); werktags, „Am Wochenende hat die Praxis
+    zu“ bestätigt es. Betrieb über die Fundstelle (`quelle`) des Betriebs."""
+    out = []
+    for i, (_, art, name, _) in dinge.items():
+        if art != "betrieb" or "Praxis" not in name: continue
+        for band in {v.split("#")[0] for j, k, v in eig if j == i and k == "quelle"}:
+            text = _lies(os.path.join(B, band + ".md"))
+            m = re.search(r"von (\w+) bis (\w+)(?: Uhr)? Sprechstunde|Sprechstunde (?:ist )?von (\w+) bis (\w+)", text)
+            if not m: continue
+            a_, b_ = (m[1], m[2]) if m[1] else (m[3], m[4])
+            von = int(a_) if a_.isdigit() else _ZW.get(a_.lower()); bis = int(b_) if b_.isdigit() else _ZW.get(b_.lower())
+            if von is None or bis is None: continue
+            if bis < von: bis += 12
+            satz = text[max(0, text.rfind(".", 0, m.start()) + 1):text.find(".", m.end()) + 1].strip()
+            out.append((i, name, json.dumps([([0, 1, 2, 3, 4], von * 60, bis * 60, "", False)]), satz[:300], band, "Sprechstunde"))
+            break
+    return out
 
 
 def oeffnung_lesen(aliase, dinge, eig, bez):
