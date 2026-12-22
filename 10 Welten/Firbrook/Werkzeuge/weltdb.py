@@ -225,7 +225,7 @@ def bauen(still=False):
         if p.get("geburtsjahr"): eig.append((p["id"], "geburtsjahr", str(p["geburtsjahr"])))
         if p.get("rolle"): eig.append((p["id"], "rolle", p["rolle"]))
         elif text_von.get(p["name"]):   # Eintrag ohne Rolle im Kopf („**Ronja Albrecht (28)** — ihre Freundin aus dem Studium, …“): erster Satzteil
-            eig.append((p["id"], "rolle", re.split(r"[,.;]", text_von[p["name"]], 1)[0].strip()[:80]))
+            eig.append((p["id"], "rolle", re.split(r"[,.;]", text_von[p["name"]], maxsplit=1)[0].strip()[:80]))
         if p.get("zeit"): eig.append((p["id"], "zeit", p["zeit"]))
     person_nach_notiz = {p.get("notiz"): p["id"] for p in pid["personen"]}
 
@@ -1919,13 +1919,13 @@ def karte_lesen(aliase, dinge):
                 k3 = re.sub(r"\s+\d+(?:[.,]\d+)?\s*m\b.*$|\s*\(.*$", "", kopf).strip()   # „Straße am Bahnhof 8 m (Süd)“
                 if k3 in einzig or k3 in strasse: out.append((einzig.get(k3) or strasse[k3], pt[0], pt[1], "Kommentar"))
             if ":" in kl:   # „Hauptstraße der Altstadt 12 m: Diviciacosstraße (Südtor – Brücke – …)“
-                k4 = re.split(r"\s*[(,]", kl.split(":", 1)[1].strip(), 1)[0].strip()
+                k4 = re.split(r"\s*[(,]", kl.split(":", 1)[1].strip(), maxsplit=1)[0].strip()
                 if (k4 in einzig or k4 in strasse) and k4 != kopf: out.append((einzig.get(k4) or strasse[k4], pt[0], pt[1], "Kommentar"))
             # Einrichtungen der Dörfer: „Feuerwehrhaus (1–2 Fahrzeuge) (Neelville)“ → „Feuerwehrhaus (Neelville)“; ältere Stände des
             # Stadtplans nannten die Dörfer mit Platzhaltern (Dorf im Vorland, Dorf im Kessel, Bergsiedlung)
             dm = re.search(r"\((Dorf im Vorland|Dorf im Kessel|Bergsiedlung|Neelville|Glenhaven|Candlewick)\)", kom)
             if dm:
-                basis = re.split(r"\s*[(,:]", kom, 1)[0].strip().lower()
+                basis = re.split(r"\s*[(,:]", kom, maxsplit=1)[0].strip().lower()
                 k2 = f"{basis} ({DORF_PLATZHALTER[dm[1]].lower()})"
                 if k2 in einzig: out.append((einzig[k2], pt[0], pt[1], "Kommentar, Dorf"))
         if label:
