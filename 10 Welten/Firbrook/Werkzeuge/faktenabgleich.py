@@ -1029,6 +1029,83 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+LUFTIG = re.compile(r"\b(?:T-Shirt|Shirt|Shorts|kurze[nr]? Hose|Sandalen|Flip-Flops|Tanktop|Top\b|Crop-\w*|Trägerkleid|Sommerkleid|barfuß|ärmellos|Badeanzug|Bikini)")
+WARM = re.compile(r"\b(?:Daunenjacke|Wintermantel|Wintermütze|Handschuhe|Fäustlinge|Thermo\w*|Pudelmütze|Schneehose|Skijacke)")
+DRAUSSEN = re.compile(r"\b(?:draußen|im Schnee|auf der Straße|über den Platz|auf dem Platz|vor die Tür|vor der Tür|hinaus|im Freien|unter freiem|"
+                      r"auf dem Hof|im Hof|am Ufer|auf dem Weg|in der Kälte|im Regen)\b")
+DRIN = re.compile(r"\b(?:drinnen|Küche\w*|\w*zimmer\w*|\w*[Ss]tube|Laden|Café|Bett\w*|Bad\b|Halle|Wohnung|Flur|Diele|Kabine|Umkleide|Sauna|"
+                  r"Schwimmbad|Sofa|Couch|Tresen|Theke|Esstisch|Schreibtisch|Gaube)")
+
+
+def kleidung_wetter(zeilen, ort, zeitpunkt=None):
+    """Kleidung draußen gegen das Wetter zur Uhrzeit (Wetterchronik): Luftiges (T-Shirt, Shorts, Sandalen …) unter 8 °C,
+    Winterkleidung (Daunenjacke, Handschuhe …) über 20 °C. Nur Sätze, die draußen spielen, nicht drinnen; ohne wörtliche Rede."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import weltdb
+        w = weltdb.wetter_am(zeitpunkt.date().isoformat(), zeitpunkt.strftime("%H:%M"), (ort or "").split(",")[0] or None)
+    except Exception:
+        return []
+    if not w or w.get("temp") is None: return []
+    temp = w["temp"]; out = []
+    aussen_ort = False
+    try:
+        tr = weltdb.im_text(ort or "", ("platz", "gewässer"))   # Plätze und Ufer; eine Adresse ist meist ein Haus
+        aussen_ort = bool(tr) and not re.search(r"\d", ort or "")
+    except Exception:
+        pass
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            if DRIN.search(s) or not (DRAUSSEN.search(s) or aussen_ort): continue
+            if re.search(r"\b(?:morgen|gestern|im Sommer|früher|wird|würde|denkt|erinnert)\b", s): continue
+            m = LUFTIG.search(s)
+            if m and temp < 8: out.append((i, f"Kleidung und Wetter: {m[0]} draußen bei {temp:.0f} °C ({w.get('wort', '')})"))
+            m = WARM.search(s)
+            if m and temp > 20: out.append((i, f"Kleidung und Wetter: {m[0]} draußen bei {temp:.0f} °C"))
+    return out
+
+
+NACHRICHT_KOPF = re.compile(r"^>\s*\*\*([^*]+)\*\*\s*·\s*(\d{1,2}):(\d{2})")
+
+
+def nachrichten(zeilen, zeitpunkt=None):
+    """Nachrichten im Text („> **Esme** · 9:52“): Reihenfolge der Uhrzeiten im Strang; Eintrag im Nachrichtenprotokoll
+    (Absender, Datum, Uhrzeit), sobald das Protokoll für den Tag Einträge hat; Absender laut Erzählstand gerade im Einsatz."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return []
+    out = []; vorher = None
+    tag = zeitpunkt.date().isoformat()
+    prot = [(u, (db.execute("select d.name from beziehung b join ding d on d.id=b.von where b.zu=? and b.art='sendet'", (i,)).fetchone() or [""])[0])
+            for i, u in db.execute("""select d.id, u.wert from ding d join eigenschaft e on e.id=d.id and e.schluessel='datum'
+                                      join eigenschaft u on u.id=d.id and u.schluessel='uhrzeit' where d.art='nachricht' and e.wert=?""", (tag,))]
+    for i, z in zeilen:
+        m = NACHRICHT_KOPF.match(z.strip())
+        if not m: continue
+        wer, h, mi = m[1].strip(), int(m[2]), int(m[3])
+        t = dt.datetime.combine(zeitpunkt.date(), dt.time(h % 24, mi))
+        if t < zeitpunkt - dt.timedelta(hours=6): t += dt.timedelta(days=1)   # nach Mitternacht
+        if vorher and t < vorher:
+            out.append((i, f"Nachricht: {wer} · {h}:{mi:02d} steht nach einer Nachricht von {vorher:%H:%M} (Reihenfolge)"))
+        vorher = t
+        if prot and not any(u in (f"{h}:{mi:02d}", f"{h:02d}:{mi:02d}") and n.split()[0] == wer.split()[0] for u, n in prot):
+            out.append((i, f"Nachricht: {wer} · {h}:{mi:02d} fehlt im Nachrichtenprotokoll"))
+        pid = next((x for n in weltdb.SIEBEN if n.split()[0] == wer.split()[0] for x in weltdb.finde(n)), None)
+        if pid:
+            ts = t.strftime("%Y-%m-%d %H:%M")
+            for e in weltdb.einsaetze():
+                if not (e[2] <= t <= e[3]) or not e[5]: continue
+                k = e[5].split(",")[0].strip().lower()
+                if db.execute("select 1 from aufenthalt where person=? and von<=? and bis>=? and lower(ort) like ?", (pid, ts, ts, f"%{k}%")).fetchone():
+                    out.append((i, f"Nachricht: {wer} schreibt um {h}:{mi:02d}, laut Erzählstand an der Einsatzstelle ({e[1]})"))
+    return out
+
+
 def zustand(zeilen, zeitpunkt=None):
     """Ein Gegenstand, den eine der sieben laut Erzählung liegen gelassen oder verloren hat, ist im Text wieder bei ihr, ohne
     dass er zurückgekommen ist (Hinweis)."""
@@ -1167,7 +1244,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag) + nachrichten(zeilen, tag) + kleidung_wetter(zeilen, ort, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
