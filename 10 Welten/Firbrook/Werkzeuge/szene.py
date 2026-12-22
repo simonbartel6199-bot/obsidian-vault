@@ -687,6 +687,8 @@ def stand_teil(figs, t, ort):
                     w = mk[1].lower(); treffer = [n for low, n in schrank if w in low or re.sub(r"(en|n|s|e)$", "", w) in low]
                     eintrag = f"{mk[1]} ({kap_.split(',')[-1].strip()}, Strang {nr_}{ueber})" + (f" → {treffer[0][:50]}" if len(treffer) == 1 else "")
                     if eintrag not in gesehen: gesehen.append(eintrag)
+        offen_ = [z for z in weltdb.zustaende(f["id"], bis) if not z[5]]
+        if offen_: out.append("  - Noch offen laut Erzählung: " + " · ".join(f"{z[1]}: {z[2]} ({z[4]}: {z[3][:70]})" for z in offen_[-5:]))
         se = weltdb.schlaf_essen(f["id"], bis)
         teile_ = []
         if se["wach"]: teile_.append(f"zuletzt wach geworden {se['wach'][-1][0][5:]} ({se['wach'][-1][2]})")

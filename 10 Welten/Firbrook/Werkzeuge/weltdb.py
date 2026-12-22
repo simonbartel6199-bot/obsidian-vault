@@ -867,6 +867,38 @@ def schlaf_essen(pid, bis):
     return out
 
 
+ZUSTAND = [   # (Art, Muster für den Anfang, Muster für das Ende)
+    ("Verletzung", r"\b(?:Schnitt\w*|Pflaster|Verband|verbunden|Prellung|blaue[rnm]? Fleck|Bluterguss|Brandblase|verbrannt|verstaucht|"
+                   r"Kratzer|Schramme|aufgeschürft|humpelt|blutet|Beule|Splitter|geschwollen|Bandage|Schiene)\b",
+     r"\b(?:verheilt|abgeheilt|heilt|nimmt das Pflaster ab|Pflaster ab|ohne Pflaster|schwillt ab|nicht mehr weh)\b"),
+    ("liegen gelassen", r"\b(?:liegen ?gelassen|liegen ?lässt|vergessen|verloren|verlegt|nicht mehr da|weg ist|steckt noch in|hängt noch)\b",
+     r"\b(?:findet|gefunden|wieder da|holt\b[^.]*\bab|abgeholt|bringt\b[^.]*\bzurück|zurückgebracht|war in der|steckte in)\b"),
+    ("kaputt", r"\b(?:kaputt|gerissen|zerrissen|ein Loch|Riss|abgebrochen|gesprungen|zerbrochen|platt|leer\b(?= ist| war)|Fleck auf|verschmiert|durchnässt|nass bis)\b",
+     r"\b(?:repariert|geflickt|genäht|gewechselt|ersetzt|neue[nrs]?|gewaschen|trocken|geladen|aufgeladen)\b"),
+]
+KOERPER = re.compile(r"\b(?:Hand|Händen|Finger\w*|Daumen|Knie|Knöchel|Arm|Unterarm|Bein|Stirn|Lippe|Schulter|Fuß|Rücken|Handgelenk|Wange|Kinn)\b")
+DINGE = re.compile(r"\b(?:Handy|Telefon|Schlüssel\w*|Mütze|Schal|Handschuh\w*|Jacke|Mantel|Portemonnaie|Geldbörse|Tasche|Rucksack|Brille|"
+                   r"Melder|Hose|Ärmel|Stiefel|Schuh\w*|Akku|Reifen|Scheibe|Spiegel|Becher|Tasse|Thermoskanne|Laptop|Buch)\b")
+
+
+def zustaende(pid, bis=None):
+    """Was einer der sieben anhängt und noch nicht aufgelöst ist (Verletzung, liegen gelassen, kaputt): [(seit, art, gegenstand,
+    satz, stelle, aufgelöst)] aus den Sätzen der Erzählung über sie; aufgelöst, wenn ein späterer Satz denselben Gegenstand mit
+    einem Ende nennt („findet die Mütze“, „das Pflaster ab“)."""
+    out = []
+    saetze = figur_saetze(pid, bis)
+    for k, (von, kap, nr, satz) in enumerate(saetze):
+        if re.search(r"\b(?:nicht|kein|keine|ohne)\b[^.]{0,20}$", satz[:0]): pass
+        for art, anf, ende in ZUSTAND:
+            if not re.search(anf, satz) or re.search(ende, satz): continue
+            g = (KOERPER if art == "Verletzung" else DINGE).search(satz)
+            if not g: continue
+            auf = next((f"{s_[1].split(',')[-1].strip()}, Strang {s_[2]}" for s_ in saetze[k + 1:]
+                        if re.search(r"\b" + re.escape(g[0]) + r"\b", s_[3]) and re.search(ende, s_[3])), "")
+            out.append((von, art, g[0], satz[:110], f"{kap.split(',')[-1].strip()}, Strang {nr}", auf))
+    return out
+
+
 _REDE_VERB = r"(?:sagt|fragt|ruft|antwortet|meint|murmelt|flüstert|nickt|lacht|grinst|seufzt|winkt|brummt|erwidert)"
 _FERNE = re.compile(r"\b(?:denkt|dachte|erinnert|schreibt|schrieb|geschrieben|geschickt|Nachricht\w*|Telefon\w*|telefoniert|Chat\w*|Handy\w*|Display|anruf\w*|"
                     r"ruft\b[^.]*\ban\b|Funk\w*|nimmt\b[^.]*\bab\b|Leitung|"

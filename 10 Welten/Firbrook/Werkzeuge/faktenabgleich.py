@@ -1029,6 +1029,29 @@ def wehr(zeilen, ort, zeitpunkt=None):
     return out
 
 
+def zustand(zeilen, zeitpunkt=None):
+    """Ein Gegenstand, den eine der sieben laut Erzählung liegen gelassen oder verloren hat, ist im Text wieder bei ihr, ohne
+    dass er zurückgekommen ist (Hinweis)."""
+    import datetime as dt
+    if not isinstance(zeitpunkt, dt.datetime): return []
+    try:
+        import weltdb
+    except Exception:
+        return []
+    out = []; offen = {}
+    for i, z in zeilen:
+        for s in SATZ.split(ohne_rede(z)):
+            for n in weltdb.SIEBEN:
+                if not re.search(r"\b" + re.escape(n.split()[0]) + r"\b", s): continue
+                if n not in offen:
+                    pid = (weltdb.finde(n) or [None])[0]
+                    offen[n] = [x for x in weltdb.zustaende(pid, zeitpunkt.strftime("%Y-%m-%d %H:%M")) if x[1] == "liegen gelassen" and not x[5]] if pid else []
+                for x in offen[n]:
+                    if re.search(r"\b" + re.escape(x[2]) + r"\b", s) and not re.search(weltdb.ZUSTAND[1][2], s) and not re.search(weltdb.ZUSTAND[1][1], s):
+                        out.append((i, f"Zustand: {n} hat die {x[2]} laut Erzählung liegen gelassen ({x[4]}: {x[3][:60]}), im Text wieder dabei"))
+    return out
+
+
 def preise(zeilen, ort):
     """Euro-Beträge im Text gegen die Preise der Bände: gleiches Hauptwort (Glühwein, Führung, Eintritt …) und, wo die Bände
     einen Ort nennen, derselbe Ort (im Satz oder Ort des Strangs); der Betrag steht dort nicht."""
@@ -1144,7 +1167,7 @@ def strang(zeilen, ort, tag=None):
         for s in SATZ.split(z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen) + wetter(zeilen, ort, tag) + motorsport(zeilen, tag) + alltag(zeilen) + bauform(zeilen, ort) + zahlen(zeilen) + nahverkehr(zeilen, tag) + oeffnung(zeilen, ort, tag) + fahrzeuge(zeilen) + wissensstand(zeilen, tag) + wehr(zeilen, ort, tag) + schlaf(zeilen, tag) + licht(zeilen, ort, tag) + preise(zeilen, ort) + zustand(zeilen, tag)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
