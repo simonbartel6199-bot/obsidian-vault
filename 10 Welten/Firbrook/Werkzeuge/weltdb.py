@@ -48,7 +48,7 @@ PRAEFIX = {"person": "FB-P", "bauwerk": "FB-B", "straße": "FB-S", "platz": "FB-
            "ereignis": "FB-E", "epoche": "FB-E", "fest": "FB-F", "brauch": "FB-F", "veranstaltung": "FB-F",
            "vereinsbrauch": "FB-F", "viertel": "FB-G", "teilgebiet": "FB-G", "dorf": "FB-G", "hof": "FB-G",
            "zone": "FB-G", "fahrzeug": "FB-FZ", "termin": "FB-T", "betrieb": "FB-BT", "verein": "FB-V",
-           "geschehen": "FB-C", "nachricht": "FB-NA", "einsatz": "FB-EZ"}
+           "geschehen": "FB-C", "nachricht": "FB-NA", "einsatz": "FB-EZ", "kleidung": "FB-K"}
 NATUR = "FB-N"
 
 
@@ -242,6 +242,9 @@ def bauen(still=False):
 
     # Feuerwehr: Personal (Organisationsband Kap. 6, Personenband) und Einsätze (Einsatzchronik)
     feuerwehr_lesen(ding, aliase, eig, bez, dinge, K)
+
+    # Kleiderschränke: jedes Stück mit Kennung, Kategorie, Beschreibung, Wärme (geschätzt aus Kategorie und Beschreibung)
+    kleider_lesen(ding, aliase, eig, bez, dinge, K)
 
     # Beziehungsnetze, Spitznamen, Running Gags, Ortsspitznamen
     netz = netze_lesen(aliase, dinge)
@@ -798,6 +801,37 @@ def feuerwehr_lesen(ding, aliase, eig, bez, dinge, K):
             if p: bez.append((p, "im_einsatz", i, "Einsatzchronik_Firbrook"))
 
 
+GARDEROBE = os.path.join(WELT, "Garderobe")
+WARM = re.compile(r"(?i)daunen|gefüttert|\bwolle|wollmantel|fleece|lammfell|teddy|winterjacke|thermo|parka|mantel\b|strickpullover|grobstrick|schal\b|mütze|handschuh|stiefel|overknee|fellkragen")
+KALT = re.compile(r"(?i)bauchfrei|trägerlos|ärmellos|bandeau|crop|shorts|sandale|spaghetti|neckholder|bikini|leinen|tank-?top|minirock")
+
+
+def kleider_lesen(ding, aliase, eig, bez, dinge, K):
+    for datei in sorted(glob.glob(os.path.join(GARDEROBE, "Kleiderschrank *.md"))):
+        text = _lies(datei); fm = _frontmatter(text); p = fm.get("figur")
+        if not p: continue
+        band = os.path.basename(datei)[:-3]; kap = sub = ""; zeilen = text.split("\n")
+        for k, z in enumerate(zeilen):
+            h = re.match(r"^(#{2,3})\s+(.+?)\s*$", z)
+            if h:
+                if len(h[1]) == 2: kap = re.sub(r"^\d+ · ", "", h[2]); sub = ""
+                else: sub = re.sub(r"^[IVX]+ · ", "", h[2])
+                continue
+            m = re.match(r"^\*\*(\d+(?: · [IVX]+)? · [a-z]+) · (.+?)\*\*\s*$", z)
+            if not m: continue
+            nr, titel = m[1], m[2].strip()
+            if re.search(r"(?i)frisur|tattoo|farbpalette|stilbeschreibung", kap): continue
+            besch = next((x.strip() for x in zeilen[k + 1:k + 3] if x.strip()), "")
+            i = K.hole("FB-K", f"{p}|{nr}|{titel.lower()}")
+            name = titel.title() if titel.isupper() else titel
+            ding(i, "kleidung", name, band)
+            kat = sub or kap
+            w = "luftig" if KALT.search(titel + " " + besch.split(".")[0]) else "warm" if WARM.search(titel + " " + besch.split(".")[0]) else "mittel"
+            eig.extend(((i, "nummer", nr), (i, "kategorie", kat), (i, "beschreibung", besch[:400]), (i, "quelle", band)))
+            if not re.search(r"(?i)accessoire|schmuck|tasche", kat): eig.append((i, "waerme_geschaetzt", w))
+            bez.append((p, "besitzt", i, band))
+
+
 KARTE = os.path.join(WELT, "Plaene", "Stadtplan.svg")
 
 
@@ -949,7 +983,7 @@ def _veraltet():
     if not os.path.exists(DB): return True
     t = os.path.getmtime(DB)
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
-              glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True)
+              glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md"))
     return any(os.path.getmtime(q) > t for q in quellen)
 
 

@@ -15,6 +15,7 @@ wo beide etwas Unvereinbares sagen:
   Einrichtung  Möbel und Ausstattung im Strang gegen den Teil des Hausbuchs (nicht genannt / steht anderswo)
   Dialog     Spitzname im falschen Mund; Sie zwischen Leuten, die sich duzen (Netz, Familie, Organisation)
   Wege       „zehn Minuten zu Fuß“, „2 km“ zwischen zwei Orten gegen die Luftlinie auf dem Stadtplan
+  Kleidung   Kleidungsstück und Farbe bei einer Figur gegen ihren Kleiderschrank (Dienst- und Einsatzkleidung ausgenommen)
   Feuerwehr  Rolle im Text (Maschinist, Truppführer, Drehleiter, Kettensäge …) ohne die Ausbildung laut Organisationsband
 Alles sind Hinweise zum Nachlesen; was gilt, sagt der Band.
 
@@ -407,6 +408,55 @@ def wege(zeilen, ort):
     return out
 
 
+KLEID = ["Jeans", "Hose", "Leggings", "Shorts", "Minirock", "Rock", "Kleid", "Top", "Shirt", "Hemd", "Bluse", "Pullover", "Pulli",
+         "Strickjacke", "Cardigan", "Hoodie", "Sweatshirt", "Bikerjacke", "Lederjacke", "Jacke", "Mantel", "Parka", "Weste", "Mütze",
+         "Beanie", "Schal", "Handschuhe", "Stiefel", "Stiefeletten", "Overknees", "Boots", "Sneaker", "Turnschuhe", "Laufschuhe", "Gürtel",
+         "Kette", "Ohrringe", "Brille", "Sonnenbrille", "Strumpfhose", "Overall", "Latzhose", "Fleecejacke", "Daunenjacke", "Trenchcoat", "Troyer"]
+FARBE = ["Schwarz", "Weiß", "Weiss", "Cremeweiß", "Creme", "Grau", "Anthrazit", "Taupe", "Beige", "Braun", "Cognac", "Rot", "Bordeaux", "Rosa",
+         "Altrosa", "Pink", "Blau", "Jeansblau", "Dunkelblau", "Marine", "Navy", "Grün", "Oliv", "Olivgrün", "Flaschengrün", "Petrol",
+         "Gelb", "Senf", "Orange", "Mint", "Gold", "Silber", "Lila", "Violett", "Khaki"]
+DIENST = re.compile(r"(?i)einsatz|warnweste|helm|flammschutz|überhose|dienst|kasack|arbeitskleidung|haarschutz|umkleide|spind|vom haken|wäschesack")
+
+
+def kleidung(zeilen):
+    """Kleidung im Text gegen den Kleiderschrank der Figur: Stück vorhanden, Farbe passt."""
+    out = []
+    try:
+        import weltdb
+        db = weltdb.verbindung()
+    except Exception:
+        return out
+    vorn = {n: i for n, i in BESETZUNG.items() if " " not in n}
+    schrank = {}
+    def stuecke(p):
+        if p not in schrank:
+            schrank[p] = [(n + " " + (b or "")).lower() for n, b in db.execute("""select d.name, (select wert from eigenschaft where id=d.id and schluessel='beschreibung')
+                          from beziehung r join ding d on d.id=r.zu where r.von=? and r.art='besitzt'""", (p,))]
+        return schrank[p]
+    kl_rx = re.compile(r"(?<![\wäöüß-])(" + "|".join(sorted(KLEID, key=len, reverse=True)) + r")(?![a-zäöüß])")
+    fa_rx = re.compile(r"(?i)(?<![\wäöüß])(" + "|".join(sorted(FARBE, key=len, reverse=True)) + r")\w*")
+    letzter = None
+    for i, z in zeilen:
+        if not z.strip() or z.startswith(">") or z.startswith("*"): continue
+        for satz in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", ohne_rede(z)):
+            namen = [vorn[w] for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+", satz) if w in vorn]
+            if namen: letzter = namen[0] if len(set(namen)) == 1 else None
+            p = letzter
+            if not p or not stuecke(p) or DIENST.search(satz): continue
+            for m in kl_rx.finditer(satz):
+                n = m[1]; inhalt = stuecke(p)
+                stamm = re.sub(r"(en|n|s|e)$", "", n.lower()) if len(n) > 5 else n.lower()
+                if not any(n.lower() in x or stamm in x for x in inhalt):
+                    out.append((i, f"Kleidung: „{n}“ bei {weltdb.ding(p)['name']} – kein solches Stück im Kleiderschrank")); continue
+                vor_ = satz[:m.start()].split()[-2:]; nach_ = satz[m.end():].split()[:3]
+                fen = " ".join(vor_) + " " + n + " " + " ".join(nach_ if nach_[:1] and nach_[0] in ("in", "aus") else nach_[:0])
+                for f in fa_rx.findall(fen):
+                    passend = [x for x in inhalt if n.lower() in x or stamm in x]
+                    if passend and not any(f.lower()[:4] in x for x in passend):
+                        out.append((i, f"Kleidung: „{n}“ in {f} bei {weltdb.ding(p)['name']} – im Kleiderschrank nur: " + "; ".join(x.split(" ")[0] + " " + x.split(".")[0][len(x.split(" ")[0]):][:50] for x in passend[:3])))
+    return list(dict.fromkeys(out))
+
+
 def strang(zeilen, ort, tag=None):
     """zeilen: [(index, text)] eines Strangs ohne Überschrift und Ereigniszeile. Rückgabe [(index, hinweis)]."""
     text = "\n".join(z for _, z in zeilen)
@@ -418,7 +468,7 @@ def strang(zeilen, ort, tag=None):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-ZÄÖÜ„])", z):
             pers = [w for w in TOK.findall(z) if w in personennamen()] + strangpers
             for h in vergleiche(s, kanon, ix, pers) + alter_pruefen(s): out.append((i, h))
-    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort)
+    out += dialog(zeilen) + feuerwehr(zeilen) + wege(zeilen, ort) + kleidung(zeilen)
     erste = next((i for i, z in zeilen if z.strip()), 0)
     out += [(erste, h) for h in einrichtung(text, ort)]
     gesehen = set(); res = []
