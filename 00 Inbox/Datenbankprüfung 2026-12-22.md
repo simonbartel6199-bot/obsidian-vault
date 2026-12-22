@@ -13,7 +13,7 @@ tags: [pruefbericht, datenbank]
 | 1 Links | 0 | 0 |
 | 2 Werkzeuge | 0 | 0 |
 | 3 Verknüpfungen | 0 | 1 |
-| 4 Vollständigkeit | 0 | 179 |
+| 4 Vollständigkeit | 0 | 170 |
 | 5 Aus der Geschichte | 0 | 0 |
 
 ## 3 Verknüpfungen
@@ -103,13 +103,11 @@ tags: [pruefbericht, datenbank]
 - Person Alastair MacGlashan: kein Alter und kein Geburtsjahr
 - Person Alister Scott: kein Alter und kein Geburtsjahr
 - Person Aliza Le Meur (Buch der Menschen): kein Wohnort
-- Person Ardal Frey (Buch der Menschen): kein Wohnort
 - Person Arianwen Mahmoud (Buch der Menschen): kein Wohnort
 - Person Artie Sabbagh (Buch der Menschen): kein Wohnort
 - Person Arvid Bjarnason: kein Alter und kein Geburtsjahr
 - Person Augusta Powell: kein Alter und kein Geburtsjahr
 - Person Aymeric: kein Alter und kein Geburtsjahr
-- Person Bernardo Sutherland (Buch der Menschen): kein Wohnort
 - Person Bruce Anderson: kein Alter und kein Geburtsjahr
 - Person Bruder Daithí: kein Alter und kein Geburtsjahr
 - Person Bruder Diarmuid: kein Alter und kein Geburtsjahr
@@ -120,14 +118,12 @@ tags: [pruefbericht, datenbank]
 - Person Catriona Basset: kein Alter und kein Geburtsjahr
 - Person Cattavo: kein Alter und kein Geburtsjahr
 - Person Cedrik Laflamme (Buch der Menschen): kein Wohnort
-- Person Ciannait Cormier (Buch der Menschen): kein Wohnort
 - Person Ciara Ramos (Buch der Menschen): kein Wohnort
 - Person Clarisse Parent: kein Alter und kein Geburtsjahr
 - Person Coilín Wheeler (Buch der Menschen): kein Wohnort
 - Person Coralie Pengelly (Buch der Menschen): kein Wohnort
 - Person Cynwrig Laurentius (Buch der Menschen): kein Wohnort
 - Person Dagodubnos: kein Alter und kein Geburtsjahr
-- Person Damaris Desmarais (Buch der Menschen): kein Wohnort
 - Person Damhnait Spencer (Buch der Menschen): kein Wohnort
 - Person Dara Hunt (Buch der Menschen): kein Wohnort
 - Person Dione De Smet: kein Alter und kein Geburtsjahr
@@ -152,12 +148,10 @@ tags: [pruefbericht, datenbank]
 - Person Lewis Hrafnsson: kein Alter und kein Geburtsjahr
 - Person Mairead Pryce: kein Alter und kein Geburtsjahr
 - Person Malvina Ó Dubhghaill: kein Alter und kein Geburtsjahr
-- Person Marc Cook (Buch der Menschen): kein Wohnort
 - Person Meister Barthélemy: kein Alter und kein Geburtsjahr
 - Person Meister Richer: kein Alter und kein Geburtsjahr
 - Person Meister Rotrou: kein Alter und kein Geburtsjahr
 - Person Mona Berger (Buch der Menschen): kein Wohnort
-- Person Morag Gallagher (Buch der Menschen): kein Wohnort
 - Person Muiris Ó Súilleabháin: kein Alter und kein Geburtsjahr
 - Person Murdo: kein Alter und kein Geburtsjahr
 - Person Murron Soares (Buch der Menschen): kein Wohnort
@@ -166,16 +160,13 @@ tags: [pruefbericht, datenbank]
 - Person Naoise Fitzgerald: kein Alter und kein Geburtsjahr
 - Person Nikodemus Xenakis (Buch der Menschen): kein Wohnort
 - Person Normand Thibodeau: kein Alter und kein Geburtsjahr
-- Person Okke Feddersen (Buch der Menschen): kein Wohnort
 - Person Ornella Flanagan (Buch der Menschen): kein Wohnort
-- Person Peggy Dunbar (Buch der Menschen): kein Wohnort
 - Person Perrine Prieto (Buch der Menschen): kein Wohnort
 - Person Rian Edwards: kein Alter und kein Geburtsjahr
 - Person Ronald Baird: kein Alter und kein Geburtsjahr
 - Person Ronja Albrecht: keine Rolle
 - Person Ruadhar Pierre (Buch der Menschen): kein Wohnort
 - Person Ruaridh Munro: kein Alter und kein Geburtsjahr
-- Person Saoirse Lavoie (Buch der Menschen): kein Wohnort
 - Person Setanta Howell: kein Alter und kein Geburtsjahr
 - Person Shani Abendroth (Buch der Menschen): kein Wohnort
 - Person Sheila Giffard: kein Alter und kein Geburtsjahr

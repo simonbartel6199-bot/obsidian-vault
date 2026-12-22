@@ -572,6 +572,8 @@ def bauen(still=False):
             if not ziel:   # Abschnitt ohne Viertel (Stadtwerke, Einzelhöfe, Motorsport …): Ort aus dem Eintrag
                 w = re.search(r"\b(?:wohnt|lebt|wohnen|leben)\b (?:in |im |auf |am |an der |auf dem |in der |bei \w+ \w+ in )?(.{0,50})", z[e.end():])
                 kl = (w[1] if w else "").lower()
+                w2 = re.search(r"\b(?:in|im|durch|auf)\s+(?:der|die|den|dem|das)?\s*([A-ZÄÖÜ][\wäöüß -]{2,40}?),\s+wo (?:sie|er) (?:wohnt|lebt)", z[e.end():])
+                if w2: kl = w2[1].lower() + " " + kl   # „… durch die Unterstadt, wo sie wohnt“
                 treffer = sorted((kl.find(a_), -len(a_), i) for a_, i in list(gebiete.items()) + [(a2, i2) for a2, i2 in aliase if dinge.get(i2, (0, ""))[1] == "hof" and len(a2) >= 6] if a_ in kl)
                 ziel = treffer[0][2] if treffer else None
             if not ziel and im_aussen:
@@ -585,8 +587,25 @@ def bauen(still=False):
                 ziel = hof or alm or (aussen_lage(unter) if unter else None)
             if ziel:
                 bez.append((wer, "wohnt_in" if dinge[ziel][1] in ("hof", "bauwerk") else "wohnt_in_viertel", ziel, band)); hat_viertel.add(wer)
-    # Wer nicht im Buch der Menschen steht: Viertel der Stichwortnotiz als Wohnviertel (ohne Adresse)
+    # Kurzprofile: Zeile „| **Wohnort** | Wohnung im Kanalviertel, Gartenfeld; allein |“ im Steckbrief der Person, wenn sie noch keinen hat
     hat_w = {v for v, art, z, q in bez if art in ("wohnt_in", "wohnt_in_viertel")}
+    orte_kp = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art in ("teilgebiet", "viertel", "dorf", "hof")),
+                     key=lambda x: (dinge[x[1]][1] != "teilgebiet", dinge[x[1]][1] != "hof", -len(x[0])))
+    for datei in sorted(glob.glob(os.path.join(B, "Kurzprofile*.md"))):
+        band = os.path.basename(datei)[:-3]; wer = None
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^#{2,3}\s+(.+?)\s*$", z)
+            if h:
+                ids = [j for a_, j in aliase if a_ == re.sub(r"\s*\(.*\)$", "", h[1]).strip().lower() and j.startswith("FB-P")]
+                wer = ids[0] if len(set(ids)) == 1 else (wer if h[0].startswith("###") and not ids else None)
+                continue
+            m = re.match(r"^\|\s*\*\*Wohnort\*\*\s*\|\s*(.+?)\s*\|", z)
+            if not (m and wer) or wer in hat_w: continue
+            kl = m[1].lower()
+            ziel = next((i for n, i in orte_kp if re.search(r"(?<![\wäöüß])" + re.escape(n) + r"(?![\wäöüß])", kl)), None)
+            if ziel:
+                bez.append((wer, "wohnt_in" if dinge[ziel][1] == "hof" else "wohnt_in_viertel", ziel, band)); hat_w.add(wer)
+    # Wer nicht im Buch der Menschen steht: Viertel der Stichwortnotiz als Wohnviertel (ohne Adresse)
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
             bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
@@ -3726,9 +3745,10 @@ def selbst():
         H(T, f"Person {n}: kein Alter und kein Geburtsjahr")
     for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='rolle' and trim(e.wert)!='')"):
         H(T, f"Person {n}: keine Rolle")
+    bdm = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(B, "Buch_der_Menschen*.md")))   # nur Personen mit eigenem Eintrag
     for (i, n) in db.execute("""select distinct d.id, d.name from ding d join fundstelle f on f.id=d.id and f.band like 'Buch_der_Menschen%'
-                               where d.art='person' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('wohnt_in','wohnt_in_viertel'))
-                               and exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('alter','geburtsjahr'))"""):
+                               where d.art='person' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('wohnt_in','wohnt_in_viertel'))"""):
+        if f"**{n} (" not in bdm: continue
         H(T, f"Person {n} (Buch der Menschen): kein Wohnort")
     for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from lage l where l.id=d.id)"):
         H(T, f"Bauwerk {n}: kein Punkt auf dem Stadtplan")
