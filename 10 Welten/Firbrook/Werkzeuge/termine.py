@@ -276,12 +276,43 @@ def lesen(datei):
 ALLTAG = ("täglich", "stündlich", "zur vollen stunde", "werktags")
 
 
+_PLAN = None
+
+
+def uebungsplan():
+    """Einzeltermine aus dem Übungskalender (Organisationsband Feuerwehr, Kapitel 14): {Dienst: Daten}, Zeitraum des Plans.
+    Nur Dienste mit höchstens zwei Zeilen im Jahr (Jahreshauptübung), nicht die wöchentlichen Übungsabende."""
+    global _PLAN
+    if _PLAN is not None: return _PLAN
+    datei = os.path.join(HIER, "..", "Bände", "Organisationsband_Feuerwehr.md"); dienste = {}; alle = []
+    if os.path.exists(datei):
+        teil = open(datei, encoding="utf-8").read().split("\n## 14 ·", 1)
+        for z in (teil[1].split("\n## ", 1)[0].split("\n") if len(teil) > 1 else []):
+            m = re.match(r"^\| (\d{2})\.(\d{2})\.(\d{4}) \| [^|]+\| ([^|]+?) \|", z)
+            if not m: continue
+            d = dt.date(int(m[3]), int(m[2]), int(m[1])); alle.append(d)
+            dienste.setdefault(m[4].strip(), []).append(d)
+    einzel = {n: set(ds) for n, ds in dienste.items() if max(sum(1 for x in ds if x.year == j) for j in {x.year for x in ds}) <= 2}
+    _PLAN = (einzel, (min(alle), max(alle)) if alle else None)
+    return _PLAN
+
+
+def passt_termin(was, regel, d):
+    """Wie passt(), aber ein Einzeltermin des Übungskalenders gilt in dessen Zeitraum an seinem Datum dort, nicht nach der
+    Formel (Jahreshauptübung 2027 am 2. Oktober, Ausnahmenregister 5)."""
+    einzel, raum = uebungsplan()
+    if raum and raum[0] <= d <= raum[1]:
+        for n, tage in einzel.items():
+            if was.lower().startswith(n.lower()): return d in tage
+    return passt(regel, d)
+
+
 def am_tag(d, mit_alltag=False):
     out = []
     for quelle, datei in (("Stadt", "Terminkalender.md"), ("persönlich", "Persoenliche_Terminkalender.md")):
         for abschnitt, regel, was, rest in lesen(datei):
             if not mit_alltag and regel.lower().startswith(ALLTAG): continue
-            if passt(regel, d):
+            if passt_termin(was, regel, d):
                 ort = rest.split("·")[1].strip() if rest.count("·") >= 1 else ""
                 out.append(dict(quelle=quelle, abschnitt=abschnitt, regel=regel, was=was, ort=ort))
     return out

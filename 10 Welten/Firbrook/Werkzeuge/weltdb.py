@@ -1016,7 +1016,8 @@ TT_VON, TT_BIS = dt.date(2026, 9, 1), dt.date(2027, 12, 31)
 
 
 def termin_tage(K):
-    kal = [os.path.join(ERZ, "Terminkalender.md"), os.path.join(ERZ, "Persoenliche_Terminkalender.md"), os.path.join(ERZ, "Projektblatt_Storytelling_Firbrook.md")]
+    kal = [os.path.join(ERZ, "Terminkalender.md"), os.path.join(ERZ, "Persoenliche_Terminkalender.md"), os.path.join(ERZ, "Projektblatt_Storytelling_Firbrook.md"),
+           os.path.join(B, "Organisationsband_Feuerwehr.md")]
     stand = max(os.path.getmtime(x) for x in kal if os.path.exists(x))
     if os.path.exists(TT_CACHE):
         try:
@@ -1032,12 +1033,12 @@ def termin_tage(K):
             ort = rest.split("·")[1].strip() if rest.count("·") >= 1 else ""
             beginn = r"\b(\d{1,2})(?::(\d\d))?(?=(?:\s*(?:bis|–|-)\s*(?:gegen\s*)?\d{1,2}(?::\d\d)?)?\s*Uhr)"
             m = re.search(beginn, regel) or re.search(r"\b(?:ab|um|von)\s+" + beginn[2:], was) or re.search(beginn, was)
-            regeln.append((i, regel, f"{int(m[1])}:{m[2] or '00'}" if m else "", ort))
+            regeln.append((i, regel, f"{int(m[1])}:{m[2] or '00'}" if m else "", ort, was))
     zeilen = []; d = TT_VON
     while d <= TT_BIS:
-        for i, regel, uhr, ort in regeln:
+        for i, regel, uhr, ort, was in regeln:
             try:
-                if termine.passt(regel, d): zeilen.append((i, d.isoformat(), uhr, ort))
+                if termine.passt_termin(was, regel, d): zeilen.append((i, d.isoformat(), uhr, ort))
             except Exception:
                 pass
         d += dt.timedelta(days=1)
