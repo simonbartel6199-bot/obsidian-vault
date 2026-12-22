@@ -14,7 +14,7 @@
 
 | Datum | Wetter | Tiefst- / Höchstwert Stadt | Niederschlag | Neuschnee | Schneehöhe Stadt / Vorland | Wind | Besonderes |
 |---|---|---|---|---|---|---|---|
-| Mo 21.12.2026 | bedeckt, trocken | −5 °C / −1 °C | – | – | 94 cm / 23 cm | windstill |  |
+| Mo 21.12.2026 | bedeckt, trocken | −8 °C / −4 °C | – | – | 94 cm / 23 cm | windstill | aus der Geschichte: trocken; −5 °C; bewölkt; Schneehöhe 94 cm; −4 °C |
 | Di 22.12.2026 | klar | −11 °C / 2 °C | – | – | 89 cm / 20 cm | windstill | Nebel im Kessel bis 10:00 Uhr |
 | Mi 23.12.2026 | starker Schneefall | −3 °C / 1 °C | 10 mm | 17 cm | 103 cm / 26 cm | mäßig aus West |  |
 | Do 24.12.2026 | starker Schneefall | −7 °C / −2 °C | 8 mm | 15 cm | 115 cm / 33 cm | mäßig aus West |  |

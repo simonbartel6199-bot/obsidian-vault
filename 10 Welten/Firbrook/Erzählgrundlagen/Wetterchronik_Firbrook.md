@@ -18,6 +18,10 @@ Was die Geschichte über das Wetter erzählt, steht hier und gilt; die Tage dana
 
 | Datum | Uhrzeit | Ort | Was feststeht | Kapitel |
 |---|---|---|---|---|
+| Mo 21.12.2026 | 0:41 | Eannaplatz | trocken; −5 °C | Advent im Tal, Kapitel 1 *(Entwurf)* |
+| Mo 21.12.2026 | 9:30 | Zunftgasse 14 | bewölkt | Advent im Tal, Kapitel 1 *(Entwurf)* |
+| Mo 21.12.2026 | 11:34 | Hauptwache | Schneehöhe 94 cm | Advent im Tal, Kapitel 1 *(Entwurf)* |
+| Mo 21.12.2026 | 17:02 | Burgstraße | −4 °C | Advent im Tal, Kapitel 1 *(Entwurf)* |
 
 <!-- ab hier erzeugt von Werkzeuge/wetter.py -->
 
@@ -138,4 +142,4 @@ Was die Geschichte über das Wetter erzählt, steht hier und gilt; die Tage dana
 | Fr 18.12.2026 | klar | −9 °C / 5 °C | – | – | 104 cm / 27 cm | windstill |  |
 | Sa 19.12.2026 | klar | −15 °C / 2 °C | – | – | 100 cm / 24 cm | windstill |  |
 | So 20.12.2026 | bedeckt, trocken | −7 °C / −3 °C | – | – | 97 cm / 23 cm | windstill |  |
-| Mo 21.12.2026 | bedeckt, trocken | −5 °C / −1 °C | – | – | 94 cm / 23 cm | windstill |  |
+| Mo 21.12.2026 | bedeckt, trocken | −8 °C / −4 °C | – | – | 94 cm / 23 cm | windstill | aus der Geschichte: trocken; −5 °C; bewölkt; Schneehöhe 94 cm; −4 °C |
