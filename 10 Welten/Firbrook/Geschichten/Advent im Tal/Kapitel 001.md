@@ -1197,7 +1197,7 @@ Im kleineren der beiden Wohnhäuser brennt nur die Stehlampe neben dem Sessel, u
 
 „Die Hochlandrinder“, sagt Peadar, „haben ihr Fell nicht für die Schönheit, mein Kind, sondern für den Winter, und die Mutter von der Roten dort im Laufstall hat schon schlimmere Winter so durchgestanden, wie die Rote diesen hier durchsteht, nämlich draußen, mit Heu und schlechter Laune.“
 
-„Sie hat gute Laune“, sagt Rhiannon. Sie sitzt auf dem Teppich vor dem Ofen, mit dem Rücken am Sessel ihres Großvaters, Bran halb auf ihren Füßen, die Latzhose noch nach Stall riechend. „Sie hat bloß sehr ernste Laune.“
+„Sie hat gute Laune“, sagt Rhiannon. Sie sitzt auf dem Teppich vor dem Kamin, mit dem Rücken am Sessel ihres Großvaters, Bran halb auf ihren Füßen, die Latzhose noch nach Stall riechend. „Sie hat bloß sehr ernste Laune.“
 
 „Das ist das Erbe der Mutter.“
 
