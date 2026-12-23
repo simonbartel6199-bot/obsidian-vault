@@ -261,6 +261,7 @@ Die Sportstätten stehen mit Bau und Maßen im Gebäudeführer oder im Viertelba
 | **Karseehütte** | am Blauen Karsee | Bergsteigerverein Firbrook | GF ST-50 |
 | **Bootshaus des Ruderclubs** | Ostufer der Firwater, westlich der Fischerwiek | Ruderclub Firwater | Stadtplan |
 | **Kurparkteich** | Kurpark, Kurstraße 2 | in kalten Wintern Eislaufen und Curling | GF ST-58 |
+| **Studio am Kurpark** | Kurstraße 4, Klosterbrunn | Fitnessstudio mit Kursen und Physiotherapie; die Leute aus Klosterbrunn, Krankenhaus, Kurgäste mit Tageskarte | GF ST-70 |
 
 **Was das bedeutet:** Eine Halle teilen sich in Firbrook fast alle. Nur Athletic hat Stadion und Trainingsplätze für sich; Eishockey, Handball und Curling teilen sich die Arena und ihre Trainingshallen, die Breitensportler die Halle der Schulen.
 

@@ -994,6 +994,8 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 **Gary Langley (54), Gärtner im Kurpark** — pflanzt jedes Frühjahr die acht Beete im Parterre neu, jedes Jahr in anderen Farben, und schneidet die Linden der Mittelallee. Im Winter spritzt er den Teich, damit das Eis glatt wird.
 
+**Francine Royer (58), Inhaberin des Studios am Kurpark** — war zwanzig Jahre Physiotherapeutin im Badehaus, bis sie 2009 den alten Pavillon gegenüber dem Kurhotel übernahm. Leitet morgens um sieben selbst den Yogakurs unter der Laterne und erkennt an der Haltung, wer zu lange am Schreibtisch sitzt. Sagt es auch.
+
 **Tracey Marlow (50), Bademeisterin im Badehaus** — führt die Gäste durch die Wannen und Becken unter der Flachkuppel und erklärt jedem, warum das Wasser aus dem Berg so warm ist. Ist es nicht, sagt sie dann, aber man glaubt es.
 
 **Bérénice Fitz-Néel (34), Eigentümerin des Kurhotels** — Architektin; hat das Haus mit dreißig von ihrer Großtante geerbt und den Betrieb Amber Prescott gelassen, weil sie lieber die Kuppelhauben restauriert. Steht öfter auf dem Gerüst als im Büro. Über das Haus des Néel auch eine Nachfahrin des Hauses Richier.
@@ -1054,7 +1056,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar zwölf, an der Ategnatastraße mit der Bergretterin elf: 60, darunter 13 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf: 61, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

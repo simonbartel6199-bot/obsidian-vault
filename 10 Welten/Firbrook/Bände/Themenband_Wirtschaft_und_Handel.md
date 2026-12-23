@@ -354,6 +354,7 @@ Die meisten kommen aus dem Tal selbst: Studierende der Hochschule, Schülerinnen
 | Hotel, Pension | Empfang 7–22 Uhr | ebenso | ebenso |
 | Werkstatt ohne Laden (Bootsbau, Schmiede) | 7–16:30 Uhr | nach Absprache | zu |
 | Tankstelle | 6–22 Uhr | 6–22 Uhr | 6–22 Uhr |
+| Fitnessstudio | 6–22 Uhr | 8–20 Uhr | 8–20 Uhr |
 
 Im Advent haben die Läden samstags bis 20 Uhr offen. An Heiligabend schließen alle Läden um 14 Uhr, die Bäckereien um 12 Uhr. An Feiertagen gilt die Spalte Sonntag. Am ersten und zweiten Weihnachtstag und an Neujahr sind Einzelhandel und Handwerk zu; offen haben die Cafés, Gasthäuser, Bars und Kioske und die Apotheke im Notdienst.
 

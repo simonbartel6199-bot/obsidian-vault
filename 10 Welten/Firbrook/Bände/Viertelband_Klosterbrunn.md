@@ -407,6 +407,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 - **Kurhotel**, im Besitz der Familie Fitz-Néel, Eigentümerin **Bérénice Fitz-Néel**, 34, Architektin; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal. Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves.
 - **Pferdeomnibus**; Kutscher **Roy Crabtree**, 66, fährt von Mai bis September mit seinen zwei Kaltblütern vom Nordtor zum Kurpark und im Advent mit Decken und Laternen; die Pferde stehen in einer Scheune am Fionnánring.
+- **Studio am Kurpark**, Fitnessstudio mit Physiotherapie im Pavillon von 1905 gegenüber dem Kurhotel (ST-70): Laufbänder an den Bogenfenstern zur Kurstraße, Kurse unter der Laterne, Sauna unterm Dach. **Francine Royer**, 58, war zwanzig Jahre Physiotherapeutin im Badehaus und hat den Pavillon 2009 übernommen, als die Stadt ihn abgab; die Yogakurse am Morgen leitet sie selbst. Hier trainieren die Leute aus Klosterbrunn, Pflegekräfte und Ärztinnen vom Krankenhaus und Kurgäste mit Tageskarte.
 
 - **Am Kurpark**, eine helle Weinbar im Badehaus der Kuranlage, die Tische in der Loggia zum Park, im Sommer bis Mitternacht draußen. **Rodrigue Gingras**, 47, kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; im Winter schenkt er Eiswein aus Québec aus. Ab 16 Uhr.
 - **Isabeaus Bar** im Ostturm des Kurhotels, nach dem Silberpokal von Isabeau Fitz-Néel: still, mit Zeitungen und Whisky, für die, die reden wollen.
@@ -438,6 +439,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Die Buchecke | Islastraße 12 |
 | Am Mönchsufer | Mönchsufer 14 |
 | Am Kurpark | Kurstraße 3 (Badehaus) |
+| Studio am Kurpark (ST-70) | Kurstraße 4 |
 
 **Was lange bleibt und was wechselt.** Kloster, Brauerei, Klosterstube, Steinmetz und Friedhofsgärtnerei sind seit Generationen da und bleiben; das Café und der Blumenladen sind jünger, die Apotheke hat in zwanzig Jahren dreimal den Inhaber gewechselt.
 
@@ -611,6 +613,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Kurviertel | Roy Crabtree (66), Kutscher des Pferdeomnibus |
 | Kurviertel | Terence Pickering (63), Kapellmeister des Kurorchesters |
 | Kurviertel | Gary Langley (54), Gärtner im Kurpark |
+| Kurviertel | Francine Royer (58), Inhaberin des Studios am Kurpark |
 | Kurviertel | Tracey Marlow (50), Bademeisterin im Badehaus |
 | Kurviertel | Bérénice Fitz-Néel (34), Eigentümerin des Kurhotels |
 | Kurviertel | Amber Prescott (45), Direktorin des Kurhotels |
@@ -631,7 +634,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | An der Ategnatastraße | Stella Julien (26), Skilehrerin und Bergretterin |
 | An der Ategnatastraße | Reuben Barker (19), Lehrling in der Friedhofsgärtnerei |
 
-**Verteilung.** 60 Benannte, zwölf an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar zwölf, an der Ategnatastraße mit der Bergretterin elf, davon 13 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung.** 61 Benannte, zwölf an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf, davon 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ---
 

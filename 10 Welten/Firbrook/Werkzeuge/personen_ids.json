@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1580,
+ "naechste": 1581,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15827,6 +15827,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Wirtin des Uisge; Alte Unterstadt"
+  },
+  {
+   "id": "FB-P-01580",
+   "seit": "2026-12-23",
+   "name": "Francine Royer",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Francine Royer.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Inhaberin des Studios am Kurpark; Kurviertel"
   }
  ],
  "weltjahr": 2026,

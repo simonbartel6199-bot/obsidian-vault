@@ -20,18 +20,20 @@ hinter dem Kurhotel zum Nordtor des Kurparks
 - Name nach: bleibt
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]]
+- [[Klosterbrunn]] · [[Kuranlage (Klosterbrunn)]] · [[Kurhotel (Klosterbrunn)]] · [[Studio am Kurpark (Klosterbrunn)]]
 
 ## Fundstellen
 - [[Viertelband_Klosterbrunn]]
   - [[Viertelband_Klosterbrunn#1 · Überblick]]
   - [[Viertelband_Klosterbrunn#Die Straßen]]
   - [[Viertelband_Klosterbrunn#8 · Gefahrenabwehr]]
+  - [[Viertelband_Klosterbrunn#Am Kurpark]]
   - [[Viertelband_Klosterbrunn#Adressen]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-58 · Kurpark · B]]
   - [[Gebaeudefuehrer#ST-59 · Kuranlage · A]]
   - [[Gebaeudefuehrer#ST-60 · Kurhotel · A]]
+  - [[Gebaeudefuehrer#ST-70 · Studio am Kurpark · B]]
   - [[Gebaeudefuehrer#Lageplan_Kurpark.svg]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#9 · Die Kur an der Quelle]]
