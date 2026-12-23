@@ -26,6 +26,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
   python3 weltdb.py halt "<Ort>" [--zeit "JJJJ-MM-TT HH:MM"]   # nächste Straßenbahnhaltestellen mit Linien und Fußweg
   python3 weltdb.py fahrt "<A>" "<B>" [--zeit "JJJJ-MM-TT HH:MM"]   # mit der Straßenbahn: Linie, Fahrzeit, Fußwege, Umstieg, Takt
   python3 weltdb.py betrieb "JJJJ-MM-TT HH:MM"   # was zu dieser Zeit fährt: Straßenbahn, Linie E, RE, RB, Seilbahn
+  python3 weltdb.py zonen "<Ding>" | zonen X Y   # Gestein, Lawinen und Schutzstatus laut Themenkarten (Plaene/*karte.svg)
   python3 weltdb.py entfernung "<A>" "<B>"   # Luftlinie und Richtung laut Stadtplan, Weg und Zeit zu Fuß und mit dem Auto auf dem Straßennetz
   python3 weltdb.py termine JJJJ-MM-TT [--ort "<Teilwort>"] [--ab HH:MM]   # Termine an einem Tag (Sept. 2026 bis Dez. 2027)
   python3 weltdb.py spiele ["<Verein>"] [--seit/--bis JJJJ-MM-TT] [--tor "<Name>"]   # Spiele, Ergebnisse, Torschützen
@@ -183,6 +184,7 @@ def bauen(still=False):
     create table hausnummer(x real, y real, nummer text, strasse text);
     create table strassenverlauf(strasse text, quelle text, teil int, punkte text);
     create table beschriftung(x real, y real, text text);
+    create table zone(karte text, klasse text, farbe text, ring int, punkte text, xmin real, ymin real, xmax real, ymax real);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
     create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
     create table tor(datum text, heim text, gast text, minute text, stand text, schuetze text, person text);
@@ -688,6 +690,10 @@ def bauen(still=False):
         j = al.get(m[1].strip().lower())
         if j and j not in hat_p:
             lz.append((j, float(m[2].replace(".", "")), float(m[3].replace(".", "")), "Ortsnamenregister")); hat_p.add(j)
+    # Themenkarten: Flächen der Gesteins-, Lawinen- und Schutzgebietskarte (themenkarten.py; Simon, 23.12.2026: Punkt 4)
+    sys.path.insert(0, HIER); import themenkarten as _TK
+    c.executemany("insert into zone values (?,?,?,?,?,?,?,?,?)",
+                  [(k, kl, f, r, json.dumps(p), min(a for a, b in p), min(b for a, b in p), max(a for a, b in p), max(b for a, b in p)) for k, kl, f, r, p in _TK.lesen()])
     # Adressen ohne Punkt: Lage der Hausnummer an dieser Straße laut Straßenregister
     for i, (_, art, n, _) in dinge.items():
         if art != "adresse" or i in hat_p: continue
@@ -2310,6 +2316,26 @@ def weg(a, b, art="auto"):
         return None
 
 
+_ZONEN = None
+def zonen_an(x, y):
+    """Klassen der Themenkarten an einem Punkt: [(karte, klasse)] (Gestein, Lawinen, Schutz)."""
+    global _ZONEN
+    if _ZONEN is None:
+        _ZONEN = [(k, kl, json.loads(p), x0, y0, x1, y1) for k, kl, p, x0, y0, x1, y1 in
+                  verbindung().execute("select karte, klasse, punkte, xmin, ymin, xmax, ymax from zone")]
+    sys.path.insert(0, HIER); import themenkarten as _TK
+    return _TK.klassen_an(x, y, _ZONEN)
+
+
+def zonen(name):
+    """Gestein, Lawinen und Schutzstatus eines Dings (über seinen Punkt auf dem Stadtplan) als Text."""
+    p = lage(name)
+    if not p: return f"{name}: kein Punkt auf dem Stadtplan"
+    z = zonen_an(*p); je = {}
+    for k, kl in z: je.setdefault(k, []).append(kl)
+    return f"{name} (x {p[0]:.0f}, y {p[1]:.0f})\n" + "\n".join(f"  {k}: {', '.join(je.get(k, ['keine Fläche']))}" for k in ("Gestein", "Lawinen", "Schutz"))
+
+
 def entfernung(a, b):
     """Luftlinie in Metern und Himmelsrichtung von a nach b, oder None."""
     pa, pb = lage(a), lage(b)
@@ -3451,7 +3477,8 @@ def _veraltet():
     t = os.path.getmtime(DB)
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
               glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
-              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json")]
+              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json")] + \
+              [os.path.join(WELT, "Plaene", f) for f in ("Gesteinskarte.svg", "Lawinenkarte.svg", "Schutzgebietskarte.svg")]
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -3991,6 +4018,19 @@ def selbst():
             if math.hypot(g[0] - x_, g[1] - y_) > 40: H(T, f"{n}: Punkt laut {q_} {math.hypot(g[0] - x_, g[1] - y_):.0f} m von der Hausnummer der Karte entfernt")
     for st, hs in sorted(ohne_strasse.items()):
         H(T, f"„{st}“ ({', '.join(sorted(set(hs), key=lambda z: int(re.match(r'\d+', z)[0])))}): Straße oder Platz ohne Hausnummern im Straßenregister")
+
+    # 8 · Karten (Simon, 23.12.2026: Punkt 4): Orte in Lawinenstrichen und in der Kernzone des Nationalparks laut Themenkarten,
+    # wenn ihre Notiz und ihre Fundstellen das nicht ansprechen
+    T = "8 Karten"
+    PRUEF = (("Anrissgebiet", r"lawin|spaltkeil|anriss"), ("Sturzbahn", r"lawin|spaltkeil|sturzbahn"), ("Nationalpark, Kernzone", r"kernzone|nationalpark"))
+    for i, n, art, x_, y_ in db.execute("select d.id, d.name, d.art, avg(l.x), avg(l.y) from ding d join lage l on l.id=d.id "
+                                        "where d.art in ('bauwerk','hof','adresse','betrieb','dorf','platz','teilgebiet') group by d.id"):
+        treffer = [(kl, rx) for k_, kl in zonen_an(x_, y_) for w, rx in PRUEF if kl.startswith(w)]
+        if not treffer: continue
+        txt = " ".join(str(v) for (v,) in db.execute("select wert from eigenschaft where id=?", (i,))).lower()
+        txt += " " + " ".join(t or "" for (t,) in db.execute("select a.text from fundstelle f join abschnitt a on a.band=f.band and a.anker=f.anker where f.id=?", (i,))).lower()
+        for kl, rx in treffer:
+            if not re.search(rx, txt): H(T, f"{n}: liegt laut Themenkarte in „{kl.split(' (')[0]}“, die Bände sagen dazu nichts")
     return out
 
 
@@ -4002,7 +4042,7 @@ def selbst_bericht(pfad=None):
               f"# Datenbankprüfung Firbrook ({heute_})", "",
               "*Erzeugt von `Werkzeuge/weltdb.py selbst`. Fehler: Links und Werkzeuge. Hinweise: Verknüpfungen, Vollständigkeit, Ergänzungen aus der Geschichte. Geändert wird nichts.*", "",
               "| Teil | Fehler | Hinweise |", "|---|---|---|"]
-    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen", "7 Adressen"})
+    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen", "7 Adressen", "8 Karten"})
     for t_ in teile: zeilen.append(f"| {t_} | {sum(1 for x in f_ if x[1] == t_)} | {sum(1 for x in h_ if x[1] == t_)} |")
     for t_ in teile:
         z_ = [x for x in erg if x[1] == t_]
@@ -4049,6 +4089,9 @@ if __name__ == "__main__":
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit") and a[k - 1] not in ("--bis", "--seit")) or None
         for zeit, art, text, wie, wer, orte, i in geschichte(name, bis, seit):
             print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
+    elif a[0] == "zonen":
+        if len(a) == 3 and all(re.fullmatch(r"-?[\d.]+", v) for v in a[1:]): print(zonen_an(float(a[1]), float(a[2])) or "keine Fläche")
+        else: print(zonen(" ".join(a[1:])))
     elif a[0] == "entfernung":
         teile = " ".join(a[1:]).split(" -- ") if " -- " in " ".join(a[1:]) else a[1:3]
         e = entfernung(teile[0], teile[1]) if len(teile) == 2 else None
