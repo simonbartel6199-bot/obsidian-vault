@@ -184,6 +184,7 @@ def bauen(still=False):
     create table hausnummer(x real, y real, nummer text, strasse text);
     create table strassenverlauf(strasse text, quelle text, teil int, punkte text);
     create table beschriftung(x real, y real, text text);
+    create table planmass(ort text, band text, plan text, name text, a text, b text, text text);
     create table planraum(haus text, band text, plan text, gebaeude text, geschoss text, raum text, flaeche real, wohnflaeche real);
     create table zone(karte text, klasse text, farbe text, ring int, punkte text, xmin real, ymin real, xmax real, ymax real);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
@@ -700,6 +701,8 @@ def bauen(still=False):
     if os.path.exists(_pr):
         c.executemany("insert into planraum values (?,?,?,?,?,?,?,?)", [(r["haus"], r["band"], r["plan"], r["gebaeude"], r["geschoss"], r["raum"], r["flaeche"], r["wohnflaeche"])
                                                                          for r in json.load(open(_pr, encoding="utf-8"))["raeume"]])
+        c.executemany("insert into planmass values (?,?,?,?,?,?,?)", [(m["ort"], m["band"], m["plan"], m["name"], m["a"], m["b"], m["text"])
+                                                                      for m in json.load(open(_pr, encoding="utf-8")).get("masse", [])])
     # Adressen ohne Punkt: Lage der Hausnummer an dieser Straße laut Straßenregister
     for i, (_, art, n, _) in dinge.items():
         if art != "adresse" or i in hat_p: continue
@@ -4079,6 +4082,11 @@ def selbst():
         plan_n = [_rn(r) for _, _, r, _, _ in plan]
         for k_, n, anker, _ in buch:
             if n not in gefunden and not any(_gleich(k_, p_) for p_ in plan_n): H(T, f"{band}: {n} ({anker}) steht im Buch, der Plan hat keinen Raum dieses Namens")
+    # Maßangaben der Detailpläne (Burg, Rennstrecke) gegen ihr Bauwerksbuch
+    for band, plan, name, a_, b_, txt_ in db.execute("select band, plan, name, a, b, text from planmass where band is not null"):
+        btxt = " ".join(t for (t,) in db.execute("select text from abschnitt where band=?", (band,)))
+        if not re.search(re.escape(a_) + r"\s*[×x]\s*" + re.escape(b_), btxt) and not re.search(re.escape(b_) + r"\s*[×x]\s*" + re.escape(a_), btxt):
+            H(T, f"{band}: „{txt_[:80]}“ ({plan}) – dieses Maß steht nicht im Buch")
     return out
 
 

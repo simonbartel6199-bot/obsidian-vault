@@ -990,5 +990,466 @@
    "band": "Wohnungsbuch_Zunftgasse_14",
    "plan": "Zunftgasse_14_Grundriss.py"
   }
+ ],
+ "masse": [
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_01_Torhaus.svg",
+   "name": "Zugbrücke",
+   "a": "8",
+   "b": "4",
+   "text": "Zugbrücke 8 × 4 m, Eichenbohlen"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_01_Torhaus.svg",
+   "name": "Durchfahrt",
+   "a": "4,0",
+   "b": "12,0",
+   "text": "Durchfahrt 4,0 × 12,0 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_01_Torhaus.svg",
+   "name": "Torwächterstube",
+   "a": "8,4",
+   "b": "7,0",
+   "text": "Torwächterstube 8,4 × 7,0 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_01_Torhaus.svg",
+   "name": "Windenstube",
+   "a": "8,4",
+   "b": "12,2",
+   "text": "Windenstube 8,4 × 12,2 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_01_Torhaus.svg",
+   "name": "Wehrgeschoss",
+   "a": "8,4",
+   "b": "12,2",
+   "text": "Wehrgeschoss 8,4 × 12,2 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_03_Vorburgtor.svg",
+   "name": "Durchfahrt",
+   "a": "4,0",
+   "b": "12,0",
+   "text": "Durchfahrt 4,0 × 12,0 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_03_Vorburgtor.svg",
+   "name": "Torschreiberstube",
+   "a": "8,4",
+   "b": "5,0",
+   "text": "Torschreiberstube 8,4 × 5,0 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_03_Vorburgtor.svg",
+   "name": "Uhrstube",
+   "a": "8,4",
+   "b": "10,2",
+   "text": "Uhrstube 8,4 × 10,2 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_03_Vorburgtor.svg",
+   "name": "Türmerstube",
+   "a": "8,4",
+   "b": "10,2",
+   "text": "Türmerstube 8,4 × 10,2 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_04_Burgschenke.svg",
+   "name": "Gewölbekeller",
+   "a": "18,8",
+   "b": "9,6",
+   "text": "Gewölbekeller 18,8 × 9,6 m · Weinkeller und Kellerstube"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_04_Burgschenke.svg",
+   "name": "Gaststube",
+   "a": "19",
+   "b": "10",
+   "text": "Gaststube 19 × 10 m · ca. 120 Plätze"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_04_Burgschenke.svg",
+   "name": "Saal der Schenke",
+   "a": "19,6",
+   "b": "11,3",
+   "text": "Saal der Schenke 19,6 × 11,3 m · Feste bis 80 Gäste"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_05_Museumskasse.svg",
+   "name": "Laube · drei Joche Kreuzrippengewölbe ·",
+   "a": "12",
+   "b": "3",
+   "text": "Laube · drei Joche Kreuzrippengewölbe · 12 × 3 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_05_Museumskasse.svg",
+   "name": "Laden",
+   "a": "7,4",
+   "b": "9,0",
+   "text": "Laden 7,4 × 9,0 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_05_Museumskasse.svg",
+   "name": "Kassenhalle",
+   "a": "12",
+   "b": "5,4",
+   "text": "Kassenhalle 12 × 5,4 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_06_Marstall.svg",
+   "name": "Stall",
+   "a": "14",
+   "b": "9",
+   "text": "Stall 14 × 9 m · Kreuzgewölbe in sechs Jochen"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_06_Marstall.svg",
+   "name": "Heuboden",
+   "a": "14,4",
+   "b": "9,4",
+   "text": "Heuboden 14,4 × 9,4 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_07_Bergfried.svg",
+   "name": "Verlies",
+   "a": "7",
+   "b": "7",
+   "text": "Verlies 7 × 7 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_07_Bergfried.svg",
+   "name": "Wachstube",
+   "a": "8",
+   "b": "8",
+   "text": "Wachstube 8 × 8 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_07_Bergfried.svg",
+   "name": "Fundkammer",
+   "a": "9",
+   "b": "9",
+   "text": "Fundkammer 9 × 9 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_07_Bergfried.svg",
+   "name": "Prunkstube",
+   "a": "9",
+   "b": "9",
+   "text": "Prunkstube 9 × 9 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_07_Bergfried.svg",
+   "name": "Turmkapelle",
+   "a": "9",
+   "b": "9",
+   "text": "Turmkapelle 9 × 9 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_08_Wohnturm_1.svg",
+   "name": "Vorratsgewölbe",
+   "a": "10,8",
+   "b": "8,8",
+   "text": "Vorratsgewölbe 10,8 × 8,8 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_08_Wohnturm_1.svg",
+   "name": "Rittersaal",
+   "a": "10,8",
+   "b": "8,8",
+   "text": "Rittersaal 10,8 × 8,8 m · Netzgewölbe, 7 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_08_Wohnturm_1.svg",
+   "name": "Harnischkammer",
+   "a": "11,6",
+   "b": "9,6",
+   "text": "Harnischkammer 11,6 × 9,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_08_Wohnturm_1.svg",
+   "name": "Herrenkammer",
+   "a": "11,6",
+   "b": "9,6",
+   "text": "Herrenkammer 11,6 × 9,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_08_Wohnturm_1.svg",
+   "name": "Schreibstube",
+   "a": "11,6",
+   "b": "9,6",
+   "text": "Schreibstube 11,6 × 9,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_09_Wohnturm_2.svg",
+   "name": "Holz- und Vorratsgewölbe",
+   "a": "9,8",
+   "b": "7,8",
+   "text": "Holz- und Vorratsgewölbe 9,8 × 7,8 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_09_Wohnturm_2.svg",
+   "name": "Diele",
+   "a": "9,8",
+   "b": "7,8",
+   "text": "Diele 9,8 × 7,8 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_09_Wohnturm_2.svg",
+   "name": "Kemenate",
+   "a": "10,6",
+   "b": "8,6",
+   "text": "Kemenate 10,6 × 8,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_09_Wohnturm_2.svg",
+   "name": "Frauenzimmer",
+   "a": "10,6",
+   "b": "8,6",
+   "text": "Frauenzimmer 10,6 × 8,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_10_Wohnturm_3.svg",
+   "name": "Gewölbekeller",
+   "a": "9,2",
+   "b": "9,2",
+   "text": "Gewölbekeller 9,2 × 9,2 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_10_Wohnturm_3.svg",
+   "name": "Wohnstube",
+   "a": "9,6",
+   "b": "9,6",
+   "text": "Wohnstube 9,6 × 9,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_11_Wohnturm_4.svg",
+   "name": "Burgküche",
+   "a": "10,8",
+   "b": "7,8",
+   "text": "Burgküche 10,8 × 7,8 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_11_Wohnturm_4.svg",
+   "name": "Backstube",
+   "a": "10,8",
+   "b": "7,8",
+   "text": "Backstube 10,8 × 7,8 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_11_Wohnturm_4.svg",
+   "name": "Lehrküche",
+   "a": "11,6",
+   "b": "8,6",
+   "text": "Lehrküche 11,6 × 8,6 m"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_14_Hof.svg",
+   "name": "Hof",
+   "a": "30",
+   "b": "14",
+   "text": "Hof 30 × 14 m · Kalksteinpflaster im Fischgrät, Rand aus Granit,"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_15_Kapelle.svg",
+   "name": "Schiff",
+   "a": "8",
+   "b": "14",
+   "text": "Schiff 8 × 14 m · Netzgewölbe"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_16_Festsaal.svg",
+   "name": "Vorhalle",
+   "a": "19,2",
+   "b": "9,1",
+   "text": "Vorhalle 19,2 × 9,1 m · Kreuzrippengewölbe auf drei Säulen"
+  },
+  {
+   "ort": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "Burg_Detail_16_Festsaal.svg",
+   "name": "Saal",
+   "a": "19,6",
+   "b": "10,6",
+   "text": "Saal 19,6 × 10,6 m · offene Holztonne"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_02_Eingang_Clubhaus.svg",
+   "name": "zwei Pylonen",
+   "a": "6",
+   "b": "6",
+   "text": "zwei Pylonen 6 × 6 m, 18 m hoch; Durchgang 18 m"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_02_Eingang_Clubhaus.svg",
+   "name": "Vordach",
+   "a": "12",
+   "b": "18",
+   "text": "Vordach 12 × 18 m, 12 m hoch, Messing und Glas"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_04_Fahrerlager.svg",
+   "name": "5 von 13 Pavillons;",
+   "a": "15",
+   "b": "22",
+   "text": "5 von 13 Pavillons; 15 × 22 m, 8 m hoch"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_04_Fahrerlager.svg",
+   "name": "Parc fermé",
+   "a": "24",
+   "b": "26",
+   "text": "Parc fermé 24 × 26 m, Gitterzaun"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_05_Hotel.svg",
+   "name": "Zimmer",
+   "a": "5,7",
+   "b": "8",
+   "text": "Zimmer 5,7 × 8 m zur Strecke, Blick auf Kurve 12 und 13"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_06_Strecke.svg",
+   "name": "Hütte",
+   "a": "4",
+   "b": "3",
+   "text": "Hütte 4 × 3 m, Heizung, Dach mit gestufter Attika"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_06_Strecke.svg",
+   "name": "Portal",
+   "a": "10",
+   "b": "14",
+   "text": "Portal 10 × 14 m, Travertin, gestufte Rahmung"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_06_Strecke.svg",
+   "name": "Bergestation",
+   "a": "32",
+   "b": "16",
+   "text": "Bergestation 32 × 16 m: Abschlepp-, Kran-, Streckenfahrzeug"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_06_Strecke.svg",
+   "name": "Freilager",
+   "a": "80",
+   "b": "100",
+   "text": "Freilager 80 × 100 m"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_06_Strecke.svg",
+   "name": "Halle",
+   "a": "60",
+   "b": "30",
+   "text": "Halle 60 × 30 m, Tonnendach"
+  },
+  {
+   "ort": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "Rennstrecke_Detail_06_Strecke.svg",
+   "name": "Sanitärhaus",
+   "a": "20",
+   "b": "10",
+   "text": "Sanitärhaus 20 × 10 m, WC, Duschen, Spülküche"
+  }
  ]
 }
