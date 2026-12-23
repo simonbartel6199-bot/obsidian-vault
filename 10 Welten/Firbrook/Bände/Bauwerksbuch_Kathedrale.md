@@ -166,16 +166,16 @@ Nachts ist die Kathedrale nicht angestrahlt. Sie leuchtet von innen heraus durch
 |---|---|---|---|---|
 | 0 | 24 | Hauptpfeiler am Westbau | Bündelpfeiler | ja |
 | 1 | 29,4 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
-| 2 | 34,8 | Hauptpfeiler, rosa Stuckmarmor | Bündelpfeiler | ja |
+| 2 | 34,8 | Hauptpfeiler, ockerfarbener Stuckmarmor | Bündelpfeiler | ja |
 | 3 | 40,2 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
-| 4 | 45,6 | Hauptpfeiler, rosa Stuckmarmor | Bündelpfeiler | ja |
+| 4 | 45,6 | Hauptpfeiler, ockerfarbener Stuckmarmor | Bündelpfeiler | ja |
 | 5 | 51 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
 | 6 | 56,4 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
 | 7 | 61,8 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
 | 8 | 67,2 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
-| 9 | 72,6 | Hauptpfeiler, rosa Stuckmarmor | Bündelpfeiler | ja |
+| 9 | 72,6 | Hauptpfeiler, ockerfarbener Stuckmarmor | Bündelpfeiler | ja |
 | 10 | 78 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
-| 11 | 83,4 | Hauptpfeiler, rosa Stuckmarmor | Bündelpfeiler | ja |
+| 11 | 83,4 | Hauptpfeiler, ockerfarbener Stuckmarmor | Bündelpfeiler | ja |
 | 12 | 88,8 | Säule, cremefarbener Marmor | Bündelpfeiler | ja |
 | 13 | 94,2 | Hauptpfeiler an der Vierung | Bündelpfeiler | ja |
 
