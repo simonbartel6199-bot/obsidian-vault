@@ -299,6 +299,7 @@ Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine
 |---|---|
 | Winter, vom 1. Advent bis Ostern | 8:30–16:30 |
 | Sommer, Mai bis Oktober | 8:30–17:30 |
+| Zwischensaison, Ostern bis Ende April und Mitte November bis zum 1. Advent, außer in den Revisionen | 9:00–16:00 |
 | Advent | zusätzlich Freitag und Samstag abends bis 21 Uhr |
 | Revision | zwei Wochen im April, zwei Wochen Anfang November |
 

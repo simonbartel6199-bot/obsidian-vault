@@ -280,10 +280,12 @@
 | **Mitte Dezember** | Saisonbeginn der Pisten und Lifte, wenn Schnee liegt; Unterweisung aller Saisonkräfte vorher |
 | **Advent** | Sternfahrt freitags und samstags |
 | **Ostern** | Saisonende Winter; Talabfahrt meist schon ab Mitte März zu |
+| **Ostern bis Ende April** | Zwischensaison der Bahn, 9 bis 16 Uhr, außer in der Revision |
 | **April** | Revision, zwei Wochen Stillstand |
 | **Mai bis Oktober** | Sommerbetrieb |
 | **September** | Bergungsübung mit der Bergwacht |
 | **Anfang November** | Revision, zwei Wochen Stillstand |
+| **Mitte November bis 1. Advent** | Zwischensaison der Bahn, 9 bis 16 Uhr |
 
 > **Was das bedeutet:** Der Rhythmus der Bergbahnen ist der Rhythmus des Schnees: Er bestimmt, wann die Raupen fahren, wann die Lifte aufgehen und wann alle Ferien haben.
 
