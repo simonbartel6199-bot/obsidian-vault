@@ -4,6 +4,8 @@
 
 **Stand:** 21.12.2026, aus `Plaene/Stadtplan_Skript.py` (Hausnummern `_HN`, Straßenverläufe) und `Plaene/Stadtplan.svg` (Beschriftungen). Nach Änderungen an den Hausnummern der Karte: `python3 strassenregister_auffrischen.py` (übernimmt neue Zahlen an derselben Stelle, ordnet neue Nummern der nächsten Straße zu, meldet doppelte Adressen).
 
+**In der Weltdatenbank** (Simon, 23.12.2026): `weltdb.py` lädt `Strassenregister.json` in die Tabellen `hausnummer`, `strassenverlauf` und `beschriftung`; `strassenregister.py` fragt die Datenbank ab. Nach `strassenregister_auffrischen.py` baut sich die Datenbank beim nächsten Aufruf neu. Teil 7 der Datenbankprüfung vergleicht die Adressen der Bände mit den Hausnummern der Karte.
+
 ## Dateien
 
 | Datei | Inhalt |

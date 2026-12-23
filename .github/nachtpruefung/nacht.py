@@ -42,6 +42,7 @@ TITEL = {
     'zaehler_abweichend': ('Fehler', 'Zähler im Namensregister weicht ab'),
     'namensregister_veraltet': ('Fehler', 'Namensregister nicht auf dem Stand der Namensdatenbank'),
     'datenbank_namen': ('Hinweis', 'Datenbankprüfung: Namen'),
+    'datenbank_adressen': ('Hinweis', 'Datenbankprüfung: Adresse nicht auf der Karte'),
     'ohne_registereintrag': ('Fehler', 'vergebener Name ohne Registereintrag'),
     'gesperrt_oder_drueber': ('Fehler', 'Name über der Obergrenze'),
     'voller_name_doppelt': ('Dopplung', 'voller Name doppelt vergeben'),
@@ -474,7 +475,7 @@ def lauf(vault, werkzeuge):
                 spec.loader.exec_module(m); m.bauen(still=True)
                 for x in m.pruefen(): add(welt, 'weltdatenbank', x)
                 if hasattr(m, 'selbst'):   # Datenbankprüfung: die Datenbank prüft sich selbst (Simon, 22.12.2026)
-                    art = {'3': 'datenbank_verknuepfung', '4': 'datenbank_vollstaendig', '5': 'datenbank_geschichte', '6': 'datenbank_namen'}
+                    art = {'3': 'datenbank_verknuepfung', '4': 'datenbank_vollstaendig', '5': 'datenbank_geschichte', '6': 'datenbank_namen', '7': 'datenbank_adressen'}
                     for st, teil, text in m.selbst():
                         if teil.startswith('6') and text.startswith('Namensregister nicht auf dem Stand'):
                             add(welt, 'namensregister_veraltet', text); continue

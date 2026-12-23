@@ -82,7 +82,7 @@ Tabellen
   profil(person, kapitel, schluessel, text)   Vollprofile der sieben, Kapitel XI, XIII, XIV, XV (Absätze, Eigenheiten, Stimme);
                                            dazu Eigenschaften nie, tut_nicht, kaffee, marker, sprache, spricht_nicht
 """
-import datetime as dt, glob, json, os, re, sqlite3, sys
+import collections, datetime as dt, glob, json, math, os, re, sqlite3, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
@@ -180,6 +180,9 @@ def bauen(still=False):
     create table spitzname(person text, name text, von text, nicht text, quelle text);
     create table gag(titel text, gruppe text, beteiligte text, text text, quelle text);
     create table lage(id text, x real, y real, quelle text);
+    create table hausnummer(x real, y real, nummer text, strasse text);
+    create table strassenverlauf(strasse text, quelle text, teil int, punkte text);
+    create table beschriftung(x real, y real, text text);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
     create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
     create table tor(datum text, heim text, gast text, minute text, stand text, schuetze text, person text);
@@ -471,8 +474,24 @@ def bauen(still=False):
                     if a in klein and re.search(r"(?<![\w])" + re.escape(a) + r"(?![\w])", klein):
                         for i in namen[a]:
                             if i not in gesehen: gesehen.add(i); fund.append((i, band, anker, k))
+    # Straßenregister (Hausnummern und Straßenverläufe der Karte; Simon, 23.12.2026: Punkt 3)
+    SR = json.load(open(os.path.join(HIER, "Strassenregister.json"), encoding="utf-8"))
+    c.executemany("insert into hausnummer values (?,?,?,?)", [tuple(h) for h in SR["hausnummern"]])
+    c.executemany("insert into strassenverlauf values (?,?,?,?)", [(n, v.get("quelle"), k, json.dumps(t)) for n, v in SR["strassen"].items() for k, t in enumerate(v["verlauf"])])
+    c.executemany("insert into beschriftung values (?,?,?)", [tuple(b) for b in SR["beschriftungen"]])
+    sr_strassen = {n.lower() for n in SR["strassen"]}
+    sr_nummer = {}
+    for x_, y_, n_, s_ in SR["hausnummern"]:
+        if s_: sr_nummer.setdefault((s_.lower(), n_), (x_, y_))
     # Adressen (Straße + Hausnummer) als Dinge; „wohnt“ in derselben Zeile wie genau eine Person → wohnt_in
     strassen = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art in ("straße", "platz")}
+    # Nur echte Straßen: bekannt als Straße oder Platz, im Straßenregister oder mit sicherer Endung (straße, gasse, weg, allee);
+    # „Stellplatz 1“, „Fahrmotor 23“, „Behandlungsplatz 50“, „Laubengang 4“ sind keine Adressen (Simon, 23.12.2026)
+    adr_strassen = {re.sub(r"\s+\d+\s?[a-z]?$", "", n).lower() for i, (_, art, n, _) in dinge.items() if art == "adresse"}
+    def _echte_strasse(st, davor=""):
+        k_ = st.lower(); ohne_ = re.sub(r"^(am|an der|auf der|im|in der|zum|zur|unter der) ", "", k_)
+        return k_ in strassen or ohne_ in strassen or k_ in sr_strassen or k_ in adr_strassen or \
+            bool(re.search(r"(straße|gasse|weg|allee)$", k_)) or bool(re.search(r"Adresse:?\**:?\s*$", davor))
     adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b")
     personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: -len(x[0]))
     wohnwort = re.compile(r"\b(wohnt|wohnen|wohnte|lebt|leben|Wohnort|zur Miete|Cottage|Dachwohnung|Wohnung)\b")
@@ -482,6 +501,7 @@ def bauen(still=False):
         for k, zeile in enumerate(text.split("\n"), von + 1):
             for m in adr_rx.finditer(zeile):
                 st, hn = m[1].strip(), m[2]
+                if not _echte_strasse(st, zeile[:m.start()]): continue
                 sid = strassen.get(st.lower()) or strassen.get(re.sub(r"^(Am|An der|Auf der|Im|In der|Zum|Zur|Unter der) ", "", st).lower())
                 adr = f"{st} {hn}"
                 i = K.hole("FB-A", adr.lower())
@@ -668,6 +688,12 @@ def bauen(still=False):
         j = al.get(m[1].strip().lower())
         if j and j not in hat_p:
             lz.append((j, float(m[2].replace(".", "")), float(m[3].replace(".", "")), "Ortsnamenregister")); hat_p.add(j)
+    # Adressen ohne Punkt: Lage der Hausnummer an dieser Straße laut Straßenregister
+    for i, (_, art, n, _) in dinge.items():
+        if art != "adresse" or i in hat_p: continue
+        m = re.match(r"^(.*?)\s+(\d+\s?[a-z]?)$", n)
+        g = _sr_nummer(SR["strassen"], SR["hausnummern"], m[1], m[2].replace(" ", "")) if m else None
+        if g: lz.append((i, g[0], g[1], "Straßenregister")); hat_p.add(i)
     c.executemany("insert into lage values (?,?,?,?)", lz)
     # Erzählstand: Stränge der Kapitel (Ort, Beginn, Ende), wer wann wo war (Chronik, sonst Ereigniszeile), Chronik → Strang
     st, au_, zu = erzaehlstand_lesen(aliase, dinge, lz, K)
@@ -3402,12 +3428,30 @@ def netze_lesen(aliase, dinge):
     return out
 
 
+def _sr_nummer(strassen_sr, hausnummern, st, h, r=40):
+    """Lage der Hausnummer h an der Straße st nach dem Straßenregister: zuerst die zugeordnete Nummer, sonst eine Nummer h
+    ohne Zuordnung höchstens r m vom Straßenverlauf (die Ketten des Registers lassen 824 Nummern offen). None, wenn keine."""
+    k = st.lower()
+    for x, y, n, s_ in hausnummern:
+        if n == h and s_ and s_.lower() == k: return (x, y, "zugeordnet")
+    verl = next((v["verlauf"] for n, v in strassen_sr.items() if n.lower() == k), None)
+    if not verl: return None
+    best = None
+    for x, y, n, s_ in hausnummern:
+        if n != h or s_: continue
+        d = min(math.hypot(ax + (bx - ax) * t - x, ay + (by - ay) * t - y)
+                for p in verl for (ax, ay), (bx, by) in zip(p[:-1], p[1:])
+                for t in [max(0.0, min(1.0, ((x - ax) * (bx - ax) + (y - ay) * (by - ay)) / (((bx - ax) ** 2 + (by - ay) ** 2) or 1)))])
+        if d <= r and (best is None or d < best[0]): best = (d, x, y)
+    return (best[1], best[2], f"nach Lage, {best[0]:.0f} m von der Straße") if best else None
+
+
 def _veraltet():
     if not os.path.exists(DB): return True
     t = os.path.getmtime(DB)
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
               glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
-              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json")]
+              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json")]
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -3921,6 +3965,32 @@ def selbst():
         if na and na[0]: H(T, f"{na[0]} Namen mit Nachtrag ({na[1]} Träger ohne Personeneintrag in der Datenbank; `python3 namen.py nachtrag-liste`)")
     except Exception as e:
         F("2 Werkzeuge", f"Namen nicht geprüft ({e})")
+
+    # 7 · Adressen (Simon, 23.12.2026): Adressen der Bände gegen die Hausnummern der Karte (Straßenregister)
+    T = "7 Adressen"
+    st_sr = {}
+    for n_, q_, t_, pk in db.execute("select strasse, quelle, teil, punkte from strassenverlauf order by strasse, teil"):
+        st_sr.setdefault(n_, {"quelle": q_, "verlauf": []})["verlauf"].append(json.loads(pk))
+    hn_sr = list(db.execute("select x, y, nummer, strasse from hausnummer"))
+    sr_s = {n_.lower() for n_ in st_sr}
+    nr = collections.defaultdict(set)
+    for x_, y_, n_, s_ in hn_sr:
+        if s_: nr[s_.lower()].add(n_)
+    ohne_strasse = collections.defaultdict(list)
+    for i, n in db.execute("select id, name from ding where art='adresse' order by name"):
+        m = re.match(r"^(.*?)\s+(\d+\s?[a-z]?)$", n)
+        if not m: continue
+        st, h = m[1], m[2].replace(" ", ""); k_ = st.lower()
+        if k_ not in sr_s: ohne_strasse[st].append(h); continue
+        g = _sr_nummer(st_sr, hn_sr, st, h)
+        if not g:
+            vorh = sorted(nr[k_], key=lambda z: int(re.match(r"\d+", z)[0]) if re.match(r"\d+", z) else 0)
+            H(T, f"{n}: Nummer {h} steht auf der Karte nicht an „{st}“" + (f" (dort {vorh[0]}–{vorh[-1]}, {len(vorh)} Nummern)" if vorh else " (dort keine Nummern)"))
+            continue
+        for x_, y_, q_ in db.execute("select x, y, quelle from lage where id=? and quelle != 'Straßenregister'", (i,)):
+            if math.hypot(g[0] - x_, g[1] - y_) > 40: H(T, f"{n}: Punkt laut {q_} {math.hypot(g[0] - x_, g[1] - y_):.0f} m von der Hausnummer der Karte entfernt")
+    for st, hs in sorted(ohne_strasse.items()):
+        H(T, f"„{st}“ ({', '.join(sorted(set(hs), key=lambda z: int(re.match(r'\d+', z)[0])))}): Straße oder Platz ohne Hausnummern im Straßenregister")
     return out
 
 
@@ -3932,7 +4002,7 @@ def selbst_bericht(pfad=None):
               f"# Datenbankprüfung Firbrook ({heute_})", "",
               "*Erzeugt von `Werkzeuge/weltdb.py selbst`. Fehler: Links und Werkzeuge. Hinweise: Verknüpfungen, Vollständigkeit, Ergänzungen aus der Geschichte. Geändert wird nichts.*", "",
               "| Teil | Fehler | Hinweise |", "|---|---|---|"]
-    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen"})
+    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen", "7 Adressen"})
     for t_ in teile: zeilen.append(f"| {t_} | {sum(1 for x in f_ if x[1] == t_)} | {sum(1 for x in h_ if x[1] == t_)} |")
     for t_ in teile:
         z_ = [x for x in erg if x[1] == t_]

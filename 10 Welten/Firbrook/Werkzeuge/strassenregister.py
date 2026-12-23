@@ -13,8 +13,16 @@ die Lage auf der Karte. Darum nennt jede Abfrage auch die Nummern, die nur geome
 import json, math, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
-D = json.load(open(os.path.join(HIER, "Strassenregister.json"), encoding="utf-8"))
-HN = D["hausnummern"]; ST = D["strassen"]
+# Aus der Weltdatenbank (Tabellen hausnummer, strassenverlauf, beschriftung; Simon, 23.12.2026: Punkt 3);
+# die Datenbank lädt sie aus Strassenregister.json und baut sich neu, wenn die Datei neuer ist
+sys.path.insert(0, HIER); import weltdb
+_db = weltdb.verbindung()
+_z = lambda v: int(v) if isinstance(v, float) and v.is_integer() else v
+HN = [[_z(x), _z(y), n, s] for x, y, n, s in _db.execute("select x, y, nummer, strasse from hausnummer")]
+ST = {}
+for n, q, t, pk in _db.execute("select strasse, quelle, teil, punkte from strassenverlauf order by strasse, teil"):
+    ST.setdefault(n, {"quelle": q, "verlauf": []})["verlauf"].append(json.loads(pk))
+D = {"beschriftungen": [list(r) for r in _db.execute("select x, y, text from beschriftung")]}
 
 
 def segd(px, py, poly):
