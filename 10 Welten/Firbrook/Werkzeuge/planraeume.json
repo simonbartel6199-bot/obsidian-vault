@@ -1,0 +1,994 @@
+{
+ "raeume": [
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 15.1,
+   "wohnflaeche": 15.1,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Hauswirtschaft",
+   "flaeche": 4.3,
+   "wohnflaeche": 4.3,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "WC",
+   "flaeche": 5.4,
+   "wohnflaeche": 5.4,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele",
+   "flaeche": 15.2,
+   "wohnflaeche": 12.0,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Stube",
+   "flaeche": 24.8,
+   "wohnflaeche": 24.8,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 15.1,
+   "wohnflaeche": 14.3,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Kammer",
+   "flaeche": 9.7,
+   "wohnflaeche": 0.0,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 15.2,
+   "wohnflaeche": 10.1,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 12.4,
+   "wohnflaeche": 10.6,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Arbeitszimmer",
+   "flaeche": 12.4,
+   "wohnflaeche": 11.6,
+   "haus": "Blandovikastrasse_3",
+   "band": "Hausbuch_Blandovikastrasse_3",
+   "plan": "Blandovikastrasse_3_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Wohnzimmer",
+   "flaeche": 35.0,
+   "wohnflaeche": 30.6,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele",
+   "flaeche": 4.4,
+   "wohnflaeche": 4.4,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Hauswirtschaft",
+   "flaeche": 3.3,
+   "wohnflaeche": 3.3,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 16.8,
+   "wohnflaeche": 16.8,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Ankleide",
+   "flaeche": 6.6,
+   "wohnflaeche": 4.8,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 14.4,
+   "wohnflaeche": 12.6,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 14.0,
+   "wohnflaeche": 11.0,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Gästezimmer",
+   "flaeche": 12.2,
+   "wohnflaeche": 10.2,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 12.2,
+   "wohnflaeche": 10.2,
+   "haus": "Blandovikastrasse_4",
+   "band": "Hausbuch_Blandovikastrasse_4",
+   "plan": "Blandovikastrasse_4_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 16.0,
+   "wohnflaeche": 16.0,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Stube",
+   "flaeche": 25.6,
+   "wohnflaeche": 25.6,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Hauswirtschaft",
+   "flaeche": 11.2,
+   "wohnflaeche": 11.2,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Esszimmer",
+   "flaeche": 17.9,
+   "wohnflaeche": 17.9,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele",
+   "flaeche": 24.3,
+   "wohnflaeche": 22.5,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Ankleidezimmer",
+   "flaeche": 28.8,
+   "wohnflaeche": 24.8,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 25.6,
+   "wohnflaeche": 24.4,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Atelier",
+   "flaeche": 11.2,
+   "wohnflaeche": 9.8,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 9.2,
+   "wohnflaeche": 9.2,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Abstellraum",
+   "flaeche": 5.3,
+   "wohnflaeche": 0.0,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 13.2,
+   "wohnflaeche": 10.2,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Treppenloch",
+   "flaeche": 1.8,
+   "wohnflaeche": 0.0,
+   "haus": "Groppenstrasse_14",
+   "band": "Hausbuch_Groppenstrasse_14",
+   "plan": "Groppenstrasse_14_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele mit Treppe",
+   "flaeche": 30.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Stube",
+   "flaeche": 39.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Büro des Hofs",
+   "flaeche": 14.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Duschbad",
+   "flaeche": 12.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Speisekammer",
+   "flaeche": 10.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Stiefelraum",
+   "flaeche": 12.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 33.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Flur mit Treppe",
+   "flaeche": 30.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 20.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Wäsche",
+   "flaeche": 12.5,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Zimmer Rhiannon",
+   "flaeche": 30.2,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Zimmer Cilian",
+   "flaeche": 32.5,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Eltern",
+   "flaeche": 24.8,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Erdgeschoss",
+   "raum": "Wohnküche",
+   "flaeche": 31.5,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Erdgeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 11.2,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Erdgeschoss",
+   "raum": "Bad",
+   "flaeche": 9.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele mit Treppe",
+   "flaeche": 11.2,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 1 · Mähwerke",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 2 · Zetter",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 3 · Schwader",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 4 · Ladewagen",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 5 · Miststreuer",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 6 · Fass und Kipper",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 7 · Vieh und Ballen",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 8 · Bodengeräte",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Gerätehalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Feld 9 · Kleingerät",
+   "flaeche": 63.7,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Scheune",
+   "geschoss": "Erdgeschoss",
+   "raum": "Werkstatt",
+   "flaeche": 48.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Scheune",
+   "geschoss": "Erdgeschoss",
+   "raum": "Futterkammer",
+   "flaeche": 24.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Scheune",
+   "geschoss": "Erdgeschoss",
+   "raum": "Strohlager",
+   "flaeche": 132.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Scheune",
+   "geschoss": "Erdgeschoss",
+   "raum": "Tenne",
+   "flaeche": 102.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Scheune",
+   "geschoss": "Erdgeschoss",
+   "raum": "Heulager",
+   "flaeche": 187.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Maschinenhalle",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle",
+   "flaeche": 344.6,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Laufstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Abkalbebucht 1",
+   "flaeche": 36.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Laufstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Abkalbebucht 2",
+   "flaeche": 36.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Laufstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Krankenbucht",
+   "flaeche": 36.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Laufstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Futtertisch",
+   "flaeche": 178.2,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Laufstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Liegehalle",
+   "flaeche": 360.4,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Milchkammer",
+   "flaeche": 14.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Melkstand",
+   "flaeche": 28.4,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Futtergang",
+   "flaeche": 44.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Schafbucht",
+   "flaeche": 72.9,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Ablammbuchten",
+   "flaeche": 24.3,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Ziegenbucht",
+   "flaeche": 45.4,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Stall für Schafe und Ziegen",
+   "geschoss": "Erdgeschoss",
+   "raum": "Auslauf",
+   "flaeche": 151.2,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Laden",
+   "flaeche": 60.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Hygieneschleuse",
+   "flaeche": 8.8,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Kühlraum",
+   "flaeche": 10.5,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Milchannahme",
+   "flaeche": 8.8,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Käserei",
+   "flaeche": 52.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Blockheizkraftwerk",
+   "geschoss": "Erdgeschoss",
+   "raum": "Technikraum",
+   "flaeche": 32.6,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Wohnzimmer",
+   "flaeche": 29.9,
+   "wohnflaeche": 29.9,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Diele mit Treppe",
+   "flaeche": 13.0,
+   "wohnflaeche": 13.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 15.6,
+   "wohnflaeche": 15.6,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Flur mit Treppen",
+   "flaeche": 13.0,
+   "wohnflaeche": 13.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 21.6,
+   "wohnflaeche": 21.6,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Ankleide",
+   "flaeche": 8.3,
+   "wohnflaeche": 8.3,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 11.3,
+   "wohnflaeche": 11.3,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Hauswirtschaft",
+   "flaeche": 4.3,
+   "wohnflaeche": 4.3,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Dachzimmer",
+   "flaeche": 29.7,
+   "wohnflaeche": 27.4,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Dachboden",
+   "flaeche": 18.0,
+   "wohnflaeche": 0.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Abseite Nord",
+   "flaeche": 5.4,
+   "wohnflaeche": 0.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Abseite Süd",
+   "flaeche": 5.4,
+   "wohnflaeche": 0.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Treppenhaus",
+   "flaeche": 4.7,
+   "wohnflaeche": 0.0,
+   "haus": "Zunftgasse_14",
+   "band": "Wohnungsbuch_Zunftgasse_14",
+   "plan": "Zunftgasse_14_Grundriss.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 6.0,
+   "wohnflaeche": 3.0,
+   "haus": "Zunftgasse_14",
+   "band": "Wohnungsbuch_Zunftgasse_14",
+   "plan": "Zunftgasse_14_Grundriss.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 2.7,
+   "wohnflaeche": 2.7,
+   "haus": "Zunftgasse_14",
+   "band": "Wohnungsbuch_Zunftgasse_14",
+   "plan": "Zunftgasse_14_Grundriss.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafzimmer",
+   "flaeche": 23.0,
+   "wohnflaeche": 16.6,
+   "haus": "Zunftgasse_14",
+   "band": "Wohnungsbuch_Zunftgasse_14",
+   "plan": "Zunftgasse_14_Grundriss.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Wohnküche",
+   "flaeche": 32.4,
+   "wohnflaeche": 26.3,
+   "haus": "Zunftgasse_14",
+   "band": "Wohnungsbuch_Zunftgasse_14",
+   "plan": "Zunftgasse_14_Grundriss.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Dachgeschoss",
+   "raum": "Abstellraum",
+   "flaeche": 2.6,
+   "wohnflaeche": 0.0,
+   "haus": "Zunftgasse_14",
+   "band": "Wohnungsbuch_Zunftgasse_14",
+   "plan": "Zunftgasse_14_Grundriss.py"
+  }
+ ]
+}

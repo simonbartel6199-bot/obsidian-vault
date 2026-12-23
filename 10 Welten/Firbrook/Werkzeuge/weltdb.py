@@ -184,6 +184,7 @@ def bauen(still=False):
     create table hausnummer(x real, y real, nummer text, strasse text);
     create table strassenverlauf(strasse text, quelle text, teil int, punkte text);
     create table beschriftung(x real, y real, text text);
+    create table planraum(haus text, band text, plan text, gebaeude text, geschoss text, raum text, flaeche real, wohnflaeche real);
     create table zone(karte text, klasse text, farbe text, ring int, punkte text, xmin real, ymin real, xmax real, ymax real);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
     create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
@@ -694,6 +695,11 @@ def bauen(still=False):
     sys.path.insert(0, HIER); import themenkarten as _TK
     c.executemany("insert into zone values (?,?,?,?,?,?,?,?,?)",
                   [(k, kl, f, r, json.dumps(p), min(a for a, b in p), min(b for a, b in p), max(a for a, b in p), max(b for a, b in p)) for k, kl, f, r, p in _TK.lesen()])
+    # Räume der Grundrisspläne (planraeume.py, läuft in alle_notizen.sh; Simon, 23.12.2026: Punkt 4, Teil 2)
+    _pr = os.path.join(HIER, "planraeume.json")
+    if os.path.exists(_pr):
+        c.executemany("insert into planraum values (?,?,?,?,?,?,?,?)", [(r["haus"], r["band"], r["plan"], r["gebaeude"], r["geschoss"], r["raum"], r["flaeche"], r["wohnflaeche"])
+                                                                         for r in json.load(open(_pr, encoding="utf-8"))["raeume"]])
     # Adressen ohne Punkt: Lage der Hausnummer an dieser Straße laut Straßenregister
     for i, (_, art, n, _) in dinge.items():
         if art != "adresse" or i in hat_p: continue
@@ -3477,7 +3483,7 @@ def _veraltet():
     t = os.path.getmtime(DB)
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
               glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
-              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json")] + \
+              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json"), os.path.join(HIER, "planraeume.json")] + \
               [os.path.join(WELT, "Plaene", f) for f in ("Gesteinskarte.svg", "Lawinenkarte.svg", "Schutzgebietskarte.svg")]
     return any(os.path.getmtime(q) > t for q in quellen)
 
@@ -4031,6 +4037,48 @@ def selbst():
         txt += " " + " ".join(t or "" for (t,) in db.execute("select a.text from fundstelle f join abschnitt a on a.band=f.band and a.anker=f.anker where f.id=?", (i,))).lower()
         for kl, rx in treffer:
             if not re.search(rx, txt): H(T, f"{n}: liegt laut Themenkarte in „{kl.split(' (')[0]}“, die Bände sagen dazu nichts")
+
+    # 9 · Pläne (Simon, 23.12.2026: Punkt 4, Teil 2): Räume und Flächen der Grundrisse gegen die Haus- und Wohnungsbücher.
+    # Nach Leitfaden Pläne gilt bei Widerspruch der Plan; gemeldet wird, wo das Buch abweicht oder schweigt.
+    T = "9 Pläne"
+    def _rn(t): return re.sub(r"\s+mit\s+.*$|\s*\(.*\)$", "", t or "").strip().lower()
+    def _gleich(a_, b_):   # „Hauswirtschaft“ = „Hauswirtschaftsraum“, „Ankleide“ = „Ankleidezimmer“
+        k1, k2 = sorted((a_, b_), key=len)
+        return k1 == k2 or (len(k1) >= 5 and k2.startswith(k1) and len(k2) - len(k1) <= 6)
+    def _passt(anker, geb, gs):   # Abschnitt des Buchs passt zu Gebäude und Geschoss des Plans
+        a_ = (anker or "").lower(); g_ = (geb or "").lower()
+        ok_g = not g_ or (g_ in a_ if re.search(r"\d", g_) else (g_ in a_ and not re.search(re.escape(g_) + r"\s*\d", a_)) or g_ not in a_ and not re.search(r"wohnhaus|scheune|stall|halle|laden", a_))
+        return ok_g and (gs.lower() in a_ or not re.search(r"geschoss|keller|boden", a_))
+    for band, in db.execute("select distinct band from planraum where band is not null"):
+        plan = db.execute("select coalesce(gebaeude,''), geschoss, raum, flaeche, wohnflaeche from planraum where band=?", (band,)).fetchall()
+        buch = []
+        for i, n, q in db.execute("select d.id, d.name, e.wert from ding d join eigenschaft e on e.id=d.id where d.art='raum' and e.schluessel='quelle' and e.wert like ?", (band + "#%",)):
+            f_ = db.execute("select wert from eigenschaft where id=? and schluessel='flaeche'", (i,)).fetchone()
+            buch.append((_rn(n), n, q.split("#", 1)[1], float(f_[0].replace(",", ".")) if f_ and re.fullmatch(r"[\d.,]+", f_[0]) else None))
+        btxt = " ".join(t for (t,) in db.execute("select text from abschnitt where band=?", (band,))).lower()
+        fehlt_db, ohne = [], {}
+        gefunden = set()
+        for geb, gs, r, fl, wf in plan:
+            k_ = _rn(r); wo = f"{(geb + ', ') if geb else ''}{gs}"
+            kand = [b_ for b_ in buch if _gleich(k_, b_[0])]
+            if kand:
+                genau = [b_ for b_ in kand if _passt(b_[2], geb, gs)] or (kand if len(kand) == 1 else [])
+                for b_ in genau:
+                    gefunden.add(b_[1])
+                    bf = b_[3]
+                    if bf is not None and all(abs(bf - v) > 0.15 for v in (fl, wf) if v is not None):
+                        H(T, f"{band}: {r} ({wo}) im Plan {fl:.1f} m²".replace(".", ",") + (f" (Wohnfläche {wf:.1f} m²)".replace(".", ",") if wf is not None and wf != fl else "") + f", im Buch {bf:.1f} m²".replace(".", ","))
+                if not genau: gefunden.update(b_[1] for b_ in kand)
+            elif re.search(r"(?<![\wäöüß])" + re.escape(k_) + r"(?![\wäöüß])", btxt): fehlt_db.append(r)
+            else: ohne.setdefault(wo, []).append((r, fl))
+        for wo, rs in ohne.items():
+            if len(rs) > 3: H(T, f"{band}: {len(rs)} Räume im Plan ({wo}), die das Buch nicht einzeln nennt: {', '.join(r for r, _ in rs[:6])}{' …' if len(rs) > 6 else ''}")
+            else:
+                for r, fl in rs: H(T, f"{band}: {r} ({wo}, {fl:.1f} m²) steht im Plan, das Buch nennt den Raum nicht".replace(".", ",", 1))
+        if fehlt_db: H(T, f"{band}: {len(fehlt_db)} Räume des Plans stehen im Buch, die Datenbank kennt sie nicht als Raum ({', '.join(fehlt_db[:8])}{' …' if len(fehlt_db) > 8 else ''})")
+        plan_n = [_rn(r) for _, _, r, _, _ in plan]
+        for k_, n, anker, _ in buch:
+            if n not in gefunden and not any(_gleich(k_, p_) for p_ in plan_n): H(T, f"{band}: {n} ({anker}) steht im Buch, der Plan hat keinen Raum dieses Namens")
     return out
 
 
@@ -4042,7 +4090,7 @@ def selbst_bericht(pfad=None):
               f"# Datenbankprüfung Firbrook ({heute_})", "",
               "*Erzeugt von `Werkzeuge/weltdb.py selbst`. Fehler: Links und Werkzeuge. Hinweise: Verknüpfungen, Vollständigkeit, Ergänzungen aus der Geschichte. Geändert wird nichts.*", "",
               "| Teil | Fehler | Hinweise |", "|---|---|---|"]
-    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen", "7 Adressen", "8 Karten"})
+    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen", "7 Adressen", "8 Karten", "9 Pläne"})
     for t_ in teile: zeilen.append(f"| {t_} | {sum(1 for x in f_ if x[1] == t_)} | {sum(1 for x in h_ if x[1] == t_)} |")
     for t_ in teile:
         z_ = [x for x in erg if x[1] == t_]
