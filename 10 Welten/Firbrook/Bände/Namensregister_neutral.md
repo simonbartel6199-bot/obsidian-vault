@@ -49,20 +49,20 @@
 *nach 2000:* Maélie, Livia, Romane, Lexie, Béatrice, Noélie **(1)**, Malie, Maïka **(1)**, Ève, Élianne, Laurianne, Évangéline, Brooklyn, Hailey, Paisley, Kaylee **(1)**
 
 ### Schottisch
-*vor 1955:* Senga **(1)**, Seonag **(1)**, Donalda **(1)**, Donella, Malvina **(1)**, Minnie **(1)**, Rodina **(1)**, Ronna **(1)**, Skena, Ealasaid **(1)**, Bedelia
+*vor 1955:* Senga **(1)**, Seonag **(1)**, Donalda **(1)**, Donella, Malvina **(1)**, Minnie **(1)**, Rodina **(1)**, Ronna **(1)**, Skena, Ealasaid **(1)**, Bedelia, Oighrig, Peigi, Beathag, Sìleas, Teasag
 *1955–1970:* Alison **(1)**, Allison **(1)**, Lorna **(2)**, Shona **(2)**, Kirsty **(2)**, Kirstie **(1)**, Lindsay **(1)**, Lindsey, Catriona **(1)**, Bridget **(1)**, Elspeth **(1)**
 *1970–1985:* Davina **(1)**, Mairead **(3)**, Seonaid **(1)**, Morven **(2)**, Karis **(1)**, Màiri **(1)**
-*1985–2000:* Ailsa **(3)**, Ainsley **(1)**, Ainslie, Blair **(1)**, Caitlin **(2)**, Eilidh **(3)**, Iona **(3)**, Isobel **(1)**, Mhairi **(2)**, Mairi **(3)**, Mirren **(2)**, Fergie, Finola **(1)**, Eryn **(1)**, Kelsi, Jessica, Hannah **(1)**, Holly **(2)**, Sophie **(2)**, Nina **(1)**, Robyn **(2)**, Lucy **(1)**, Chloe, Fenella **(1)**, Rhona **(1)**
-*nach 2000:* Maisie **(1)**, Caitriona **(1)**, Caoimhe **(1)**, Darcey **(1)**, Sorcha **(2)**, Cailin, Fia **(2)**, Raelyn, Pixie, Grace, Emily, Millie, Lily, Ella **(2)**, Evie **(1)**, Hallie, Maya, Elsie **(1)**, Orla **(3)**, Aria, Daisy, Willow, Lottie, Ruby, Gracie, Poppy, Sienna **(1)**, Georgia, Mila **(2)**, Arabella, Layla, Remi, Phoebe, Ellie **(1)**, Lyla, Alice, Florence, Zara, Molly, Mabel, Sadie, Skye, Callie, Violet, Maeva, Summer, Fiadh **(2)**, Penelope, Eva **(1)**, Rose, Nova, Myla, Niamh **(1)**, Cora, Quinn, Romy, Clara, Lilly, Rosa **(1)**, Nora **(2)**, Eloise, Heidi, Matilda, Mollie, Flora, Annie, Hazel **(1)**, Darcy, Billie, Lilah
-*zeitlos:* Bonnie, Glenna **(1)**, Deenah, Ivera, Muira **(1)**, Mór, Muirne **(1)**, Murron **(1)**, Rowan **(1)**, Morag **(5)**, Rosie **(2)**, Margot **(2)**
+*1985–2000:* Ailsa **(3)**, Ainsley **(1)**, Ainslie, Blair **(1)**, Caitlin **(2)**, Eilidh **(3)**, Iona **(3)**, Isobel **(1)**, Mhairi **(2)**, Mairi **(3)**, Mirren **(2)**, Fergie, Finola **(1)**, Eryn **(1)**, Kelsi, Jessica, Hannah **(1)**, Holly **(2)**, Sophie **(2)**, Nina **(1)**, Robyn **(2)**, Lucy **(1)**, Chloe, Fenella **(1)**, Rhona **(1)**, Ciorstaidh
+*nach 2000:* Maisie **(1)**, Caitriona **(1)**, Caoimhe **(1)**, Darcey **(1)**, Sorcha **(2)**, Cailin, Fia **(2)**, Raelyn, Pixie, Grace, Emily, Millie, Lily, Ella **(2)**, Evie **(1)**, Hallie, Maya, Elsie **(1)**, Orla **(3)**, Aria, Daisy, Willow, Lottie, Ruby, Gracie, Poppy, Sienna **(1)**, Georgia, Mila **(2)**, Arabella, Layla, Remi, Phoebe, Ellie **(1)**, Lyla, Alice, Florence, Zara, Molly, Mabel, Sadie, Skye, Callie, Violet, Maeva, Summer, Fiadh **(2)**, Penelope, Eva **(1)**, Rose, Nova, Myla, Niamh **(1)**, Cora, Quinn, Romy, Clara, Lilly, Rosa **(1)**, Nora **(2)**, Eloise, Heidi, Matilda, Mollie, Flora, Annie, Hazel **(1)**, Darcy, Billie, Lilah, Marsaili, Eimhir, Deòiridh
+*zeitlos:* Bonnie, Glenna **(1)**, Deenah, Ivera, Muira **(1)**, Mór, Muirne **(1)**, Murron **(1)**, Rowan **(1)**, Morag **(5)**, Rosie **(2)**, Margot **(2)**, Iseabail, Muireall, Lileas, Liùsaidh
 
 ### Walisisch
-*vor 1955:* Blodwen, Gwladys **(1)**, Glenys **(2)**, Winifred **(1)**, Winnifred, Olwen **(1)**, Olwyn **(1)**, Nesta, Gwenfrewi
-*1955–1970:* Glenda, Glynis **(1)**, Gwyneth **(2)**, Carol, Margaret **(1)**, Mary, Patricia **(1)**, Susan, Helen, Elizabeth **(1)**
-*1970–1985:* Bronwen **(2)**, Bronwyn **(1)**, Rhian **(2)**, Sian **(2)**, Nerys **(3)**, Meriel, Claire **(2)**, Lisa, Sarah, Jennifer **(1)**, Jenny, Kathleen **(1)**
-*1985–2000:* Bethan **(1)**, Carys **(1)**, Cerys **(1)**, Ffion **(3)**, Megan **(3)**, Rhiannon **(3)**, Tegan **(2)**, Elin **(1)**, Catrin **(1)**, Delyth **(1)**
-*nach 2000:* Seren **(3)**, Mali, Alis, Soffi, Lowri **(2)**, Nia, Tilly, Maddison, Brooke, Delilah, Aderyn, Niya, Meggie, Meggy
-*zeitlos:* Gwendolyn **(1)**, Mari, Gwendolin, Angharad **(2)**, Arianwen **(2)**, Brynn **(1)**, Cady, Cari **(1)**, Cariad **(1)**, Caryl **(1)**, Ceridwen **(1)**, Ceris, Dee, Eirlys **(1)**, Endellion, Enfys **(1)**, Euron, Eurona, Ewynn, Glaw, Glesni, Glinda, Gwen **(1)**, Gwendolen, Gwendoline, Gwenhwyfar, Gwenna **(1)**, Gwion **(1)**, Gwyn, Gwyneira, Jenni, Kyndra, Larna, Llio, Luned, Meggan, Melyn, Morgana, Rhena **(1)**, Rhoslyn **(1)**, Rhosyn, Saeth, Senara, Sgarlad, Siana **(1)**, Talaith **(1)**, Tarian, Tigris **(1)**, Tirion, Venora, Ywen **(1)**, Owena, Awen, Awena, Alicyn, Aliza **(1)**, Anali, Anamae, Ariann, Arlais, Arwyn, Beli **(1)**, Blodeuwedd, Breven, Bricelyn, Brinley, Elen **(2)**, Elain **(1)**, Enid **(1)**
+*vor 1955:* Blodwen, Gwladys **(1)**, Glenys **(2)**, Winifred **(1)**, Winnifred, Olwen **(1)**, Olwyn **(1)**, Nesta, Gwenfrewi, Myfanwy, Dilys, Eirwen, Mairwen, Eurwen, Ceinwen
+*1955–1970:* Glenda, Glynis **(1)**, Gwyneth **(2)**, Carol, Margaret **(1)**, Mary, Patricia **(1)**, Susan, Helen, Elizabeth **(1)**, Gwenda, Tegwen, Heulwen
+*1970–1985:* Bronwen **(2)**, Bronwyn **(1)**, Rhian **(2)**, Sian **(2)**, Nerys **(3)**, Meriel, Claire **(2)**, Lisa, Sarah, Jennifer **(1)**, Jenny, Kathleen **(1)**, Llinos, Meinir, Sioned
+*1985–2000:* Bethan **(1)**, Carys **(1)**, Cerys **(1)**, Ffion **(3)**, Megan **(3)**, Rhiannon **(3)**, Tegan **(2)**, Elin **(1)**, Catrin **(1)**, Delyth **(1)**, Eleri, Siwan, Heledd, Mererid
+*nach 2000:* Seren **(3)**, Mali, Alis, Soffi, Lowri **(2)**, Nia, Tilly, Maddison, Brooke, Delilah, Aderyn, Niya, Meggie, Meggy, Briallen, Haf, Gwawr, Tesni, Fflur, Mallt, Lleucu, Mared
+*zeitlos:* Gwendolyn **(1)**, Mari, Gwendolin, Angharad **(2)**, Arianwen **(2)**, Brynn **(1)**, Cady, Cari **(1)**, Cariad **(1)**, Caryl **(1)**, Ceridwen **(1)**, Ceris, Dee, Eirlys **(1)**, Endellion, Enfys **(1)**, Euron, Eurona, Ewynn, Glaw, Glesni, Glinda, Gwen **(1)**, Gwendolen, Gwendoline, Gwenhwyfar, Gwenna **(1)**, Gwion **(1)**, Gwyn, Gwyneira, Jenni, Kyndra, Larna, Llio, Luned, Meggan, Melyn, Morgana, Rhena **(1)**, Rhoslyn **(1)**, Rhosyn, Saeth, Senara, Sgarlad, Siana **(1)**, Talaith **(1)**, Tarian, Tigris **(1)**, Tirion, Venora, Ywen **(1)**, Owena, Awen, Awena, Alicyn, Aliza **(1)**, Anali, Anamae, Ariann, Arlais, Arwyn, Beli **(1)**, Blodeuwedd, Breven, Bricelyn, Brinley, Elen **(2)**, Elain **(1)**, Enid **(1)**, Esyllt, Eluned, Gwenllian, Rhonwen, Nest, Betrys
 
 ### Französisch
 *vor 1955:* Georgette, Germaine, Ginette, Gisèle, Huguette, Lucienne, Marcelle, Marthe **(1)**, Micheline, Odette **(1)**, Paulette, Suzanne, Yvette **(1)**, Yvonne, Colette, Josette, Simone, Madeleine, Marguerite, Thérèse, Berthe **(1)**
@@ -81,12 +81,12 @@
 *zeitlos:* Bente **(3)**, Ylva **(4)**
 
 ### Keltisch und irisch
-*vor 1955:* Nuala **(2)**, Bríd **(1)**, Síle **(1)**, Treasa **(2)**, Bláthnaid **(1)**
-*1955–1970:* Deirdre **(2)**, Eileen **(1)**, Fionnuala **(2)**, Gráinne **(2)**
-*1970–1985:* Aisling **(2)**, Sinéad **(2)**, Clodagh **(3)**, Fiona **(2)**, Maeve **(2)**
-*1985–2000:* Aoife **(3)**, Orlaith **(1)**, Róisín **(1)**, Ciara **(2)**, Kayleigh **(1)**, Kendra **(1)**, Kyra, Lynn **(1)**, Oonagh **(1)**, Aideen **(1)**, Bláithín **(1)**
-*nach 2000:* Ailbhe **(2)**, Áine **(1)**, Éabha, Méabh **(1)**, Muireann **(1)**, Ríona **(1)**, Sadhbh, Aoibhinn **(1)**, Aoibheann, Caoilfhionn, Laoise, Finnja, Enya, Arwen, Alenja, Belana, Briana
-*zeitlos:* Anwen **(1)**, Branwen **(2)**, Eira **(1)**, Nimue, Epona, Sirona **(1)**, Ysolde, Lirien **(1)**, Fay **(1)**, Aleen, Arnemetia, Azilis, Boudicca, Daireann **(1)**, Eleyne, Grunja, Habren **(1)**, Hafren **(1)**, Jowna, Maledisant, Moja, Muirgheal, Rigani, Rigantona, Venia **(1)**, Vika **(1)**, Ceitidth, Isolde **(2)**, Clíodhna **(1)**, Dearbhla **(1)**, Éadaoin **(1)**, Étaín, Neasa **(1)**, Ciannait **(1)**, Damhnait **(1)**, Fionnghuala, Tuathla, Siobhan **(1)**, Saoirse **(5)**, Ida **(1)**, Merle **(1)**
+*vor 1955:* Nuala **(2)**, Bríd **(1)**, Síle **(1)**, Treasa **(2)**, Bláthnaid **(1)**, Bridie, Breda, Noreen, Maura, Josie, Nellie, Peig, Bairbre, Máible, Onóra, Nóinín, Seosaimhín
+*1955–1970:* Deirdre **(2)**, Eileen **(1)**, Fionnuala **(2)**, Gráinne **(2)**, Moira, Fidelma, Dervla, Bernadette, Geraldine, Carmel, Dymphna, Majella, Assumpta, Noeleen
+*1970–1985:* Aisling **(2)**, Sinéad **(2)**, Clodagh **(3)**, Fiona **(2)**, Maeve **(2)**, Eimear, Eilish, Bronagh, Edel, Pádraigín
+*1985–2000:* Aoife **(3)**, Orlaith **(1)**, Róisín **(1)**, Ciara **(2)**, Kayleigh **(1)**, Kendra **(1)**, Kyra, Lynn **(1)**, Oonagh **(1)**, Aideen **(1)**, Bláithín **(1)**, Síomha, Shauna, Caireann
+*nach 2000:* Ailbhe **(2)**, Áine **(1)**, Éabha, Méabh **(1)**, Muireann **(1)**, Ríona **(1)**, Sadhbh, Aoibhinn **(1)**, Aoibheann, Caoilfhionn, Laoise, Finnja, Enya, Arwen, Alenja, Belana, Briana, Aoibhe, Éala, Síofra, Saorlaith, Cadhla, Naomh, Bébhinn, Róise, Liadh, Lasairfhíona, Mealla, Sláine
+*zeitlos:* Anwen **(1)**, Branwen **(2)**, Eira **(1)**, Nimue, Epona, Sirona **(1)**, Ysolde, Lirien **(1)**, Fay **(1)**, Aleen, Arnemetia, Azilis, Boudicca, Daireann **(1)**, Eleyne, Grunja, Habren **(1)**, Hafren **(1)**, Jowna, Maledisant, Moja, Muirgheal, Rigani, Rigantona, Venia **(1)**, Vika **(1)**, Ceitidth, Isolde **(2)**, Clíodhna **(1)**, Dearbhla **(1)**, Éadaoin **(1)**, Étaín, Neasa **(1)**, Ciannait **(1)**, Damhnait **(1)**, Fionnghuala, Tuathla, Siobhan **(1)**, Saoirse **(5)**, Ida **(1)**, Merle **(1)**, Aifric, Líadan, Eithne, Deirbhile, Muirín, Íde, Úna, Saraid, Talulla, Máire, Míde, Ríonann, Caitrín, Síoda, Éile, Póilín
 
 ### Antik und mythologisch
 *nach 2000:* Calliope, Selene, Thalassa, Lyra, Elara, Cleo, Aurelia, Aurora, Theia, Talia
@@ -186,20 +186,20 @@
 *nach 2000:* Zacharie, Charles, Émeric, Mathys, Brayden, Hayden, Rhett **(1)**, Colton, Landon, Easton, Bryce, Jackson, Gage, Ryan **(1)**, Nolan **(1)**
 
 ### Schottisch
-*vor 1955:* Hamish **(3)**, Angus **(2)**, Archie **(2)**, Donald **(2)**, Ronald **(1)**, Malcolm **(2)**, Douglas **(1)**, Gordon **(3)**, Kenny **(1)**, Seumas **(2)**, Wallace, Rutherford
+*vor 1955:* Hamish **(3)**, Angus **(2)**, Archie **(2)**, Donald **(2)**, Ronald **(1)**, Malcolm **(2)**, Douglas **(1)**, Gordon **(3)**, Kenny **(1)**, Seumas **(2)**, Wallace, Rutherford, Gilleasbuig, Somhairle, Ùisdean, Torcuil, Eachann, Goraidh
 *1955–1970:* Alan **(1)**, Allan **(1)**, Allen **(1)**, Iain **(3)**, Ian **(1)**, Alastair **(1)**, Alistair **(1)**, Alister **(1)**, Alasdair **(3)**, Graham **(1)**, Keith **(1)**, Russell **(1)**, Russel, Roy **(1)**, Stuart **(1)**, Clyde **(1)**, Bruce **(1)**, Boyd, Craig **(1)**
 *1970–1985:* Euan **(1)**, Gavin **(3)**, Grant **(1)**, Scott **(1)**, Scotty **(1)**, Ross **(2)**, Fraser **(2)**, Duncan **(3)**, Murray **(1)**, Cameron **(1)**, Campbell **(2)**, Glenn **(2)**
 *1985–2000:* Callum **(4)**, Calum **(1)**, Lewis **(1)**, Jamie **(1)**, Ruairi **(2)**, Ruairidh **(1)**, Ruaridh **(2)**, Rory **(4)**, Lachlan **(4)**, Fergus **(3)**, Kerr **(1)**, Innes **(2)**, Struan **(3)**, Finlay **(3)**, Findlay **(1)**, Kyle **(1)**, Teàrlach **(1)**, Cole **(2)**
-*nach 2000:* Brody **(2)**, Brodie **(1)**, Alfie **(1)**, Arlo **(1)**, Harris **(1)**, Jude, Freddie, Oliver, Jack, Finn **(2)**, Oscar, Alexander, Max, Sonny, Harrison, Tommy, Lucas **(2)**, Albie, Harry, Roman **(1)**, Louie, Reuben **(1)**, Theodore, Kai **(1)**, Mason, Blake, Myles, Hudson, Caleb, George, Hunter, Ollie, Isaac, Ronan **(1)**, Cole, Grayson, Luke, Cody, Lochlan, Nico, Joey, Reggie, Cooper, Carter, Louis, Riley, Elliot, Oakley, Teddy, Austin **(1)**, Jax, Vinnie, Frankie, Robbie, Cillian **(1)**, Ellis, Luca, Muhammad, Mackenzie **(1)**, Logan, Lennox **(1)**, Carson, Kennedy, Keir, Keiran, Tevin, Zack, Lachie **(1)**
-*zeitlos:* Aodh **(1)**, Aodhán **(1)**, Aonghus **(1)**, Arran **(1)**, Artair, Bhreac, Blaan, Cailean **(1)**, Cináed **(1)**, Coinneach, Don, Dubhghlas, Eoghan **(2)**, Eoin **(2)**, Fearghas **(1)**, Fionnlagh, Gregor **(2)**, Irving **(1)**, Islay **(1)**, Lochlann, Maxwell, Padraig **(2)**, Reed, Reid, Seaghdh, Tadhg **(1)**, Argyle, Davie, Ivor **(1)**, Thomas, Daniel **(1)**, Jacob, Joseph, Samuel, Michael, Joshua, Matthew, Robert, Henry, David, Aaron, Leon **(1)**, Ewan **(4)**, Murdo **(1)**
+*nach 2000:* Brody **(2)**, Brodie **(1)**, Alfie **(1)**, Arlo **(1)**, Harris **(1)**, Jude, Freddie, Oliver, Jack, Finn **(2)**, Oscar, Alexander, Max, Sonny, Harrison, Tommy, Lucas **(2)**, Albie, Harry, Roman **(1)**, Louie, Reuben **(1)**, Theodore, Kai **(1)**, Mason, Blake, Myles, Hudson, Caleb, George, Hunter, Ollie, Isaac, Ronan **(1)**, Cole, Grayson, Luke, Cody, Lochlan, Nico, Joey, Reggie, Cooper, Carter, Louis, Riley, Elliot, Oakley, Teddy, Austin **(1)**, Jax, Vinnie, Frankie, Robbie, Cillian **(1)**, Ellis, Luca, Muhammad, Mackenzie **(1)**, Logan, Lennox **(1)**, Carson, Kennedy, Keir, Keiran, Tevin, Zack, Lachie **(1)**, Seòras, Ailpean
+*zeitlos:* Aodh **(1)**, Aodhán **(1)**, Aonghus **(1)**, Arran **(1)**, Artair, Bhreac, Blaan, Cailean **(1)**, Cináed **(1)**, Coinneach, Don, Dubhghlas, Eoghan **(2)**, Eoin **(2)**, Fearghas **(1)**, Fionnlagh, Gregor **(2)**, Irving **(1)**, Islay **(1)**, Lochlann, Maxwell, Padraig **(2)**, Reed, Reid, Seaghdh, Tadhg **(1)**, Argyle, Davie, Ivor **(1)**, Thomas, Daniel **(1)**, Jacob, Joseph, Samuel, Michael, Joshua, Matthew, Robert, Henry, David, Aaron, Leon **(1)**, Ewan **(4)**, Murdo **(1)**, Fearchar, Tasgall, Iagan, Tàmhas, Griogair
 
 ### Walisisch
-*vor 1955:* Emlyn **(1)**, Idris **(1)**, Glyn **(1)**, Glynn **(1)**, Dewi **(1)**, Merfyn **(1)**, Mervin
-*1955–1970:* Gareth **(1)**, Huw **(1)**, Alun **(1)**, Alwyn **(1)**, Trevor **(1)**, Barry, Selwyn **(1)**, Martyn, Andrew, John, Stephen, Iolo **(1)**
-*1970–1985:* Rhodri **(1)**, Iwan **(2)**, Aled **(1)**, Arwel **(1)**, Carwyn **(1)**, Dean, Lloyd
-*1985–2000:* Gwilym **(3)**, Gwilyn **(1)**, Iestyn **(1)**, Ieuan **(1)**, Ioan **(1)**, Owain **(3)**, Rhydian **(1)**, Tomos **(1)**, Dylan **(2)**, Evan **(1)**, Tyler **(1)**, Gethin **(2)**
-*nach 2000:* Cai, Harri, Iago, Osian **(2)**, Tomi **(1)**, Llwyd, Wyn, Gwil, Ianto, Luc **(1)**
-*zeitlos:* Adeon, Teagan **(1)**, Afon, Arawn, Brac, Brychan **(1)**, Cadel **(1)**, Cadoc **(1)**, Cynwrig **(2)**, Dalvin, Deri, Derwen **(1)**, Elisud **(1)**, Emrys **(2)**, Ened, Enian, Eurin, Gildas **(1)**, Gwalchgwyn, Hrys, Janto **(1)**, Kimball, Kynan **(1)**, Llewellyn **(1)**, Madoc **(1)**, Maredudd **(1)**, Marmaduke, Maxen **(1)**, Nye **(1)**, Padrig, Reece, Sadwyn **(1)**, Sath, Sion, Slevin, Tarrant, Treva **(1)**, Trevyn, Uther, Vaughan **(1)**, Yale, Yvain, Ywain **(1)**, Caeriw, Cynbel **(1)**, Kendal, Kendall, Aedan, Aedd **(1)**, Aeron, Amaethon, Aneira, Aneurin **(1)**, Anwell, Anwyll **(1)**, Arjan, Artie **(1)**, Awin, Beavan, Bedwyr **(1)**, Bevan, Blegywryd, Bobi, Brice **(1)**, Brinthan, Gawain, Taliesin **(1)**, Iolyn **(1)**, Madox, Cederic **(1)**, Floyd **(2)**, Tudor **(1)**, Rhys **(2)**, Tudwal **(1)**
+*vor 1955:* Emlyn **(1)**, Idris **(1)**, Glyn **(1)**, Glynn **(1)**, Dewi **(1)**, Merfyn **(1)**, Mervin, Idwal, Iorwerth, Brynmor, Cledwyn, Maldwyn, Islwyn, Emyr
+*1955–1970:* Gareth **(1)**, Huw **(1)**, Alun **(1)**, Alwyn **(1)**, Trevor **(1)**, Barry, Selwyn **(1)**, Martyn, Andrew, John, Stephen, Iolo **(1)**, Dilwyn, Berwyn, Gwynfor, Hywel, Talfryn
+*1970–1985:* Rhodri **(1)**, Iwan **(2)**, Aled **(1)**, Arwel **(1)**, Carwyn **(1)**, Dean, Lloyd, Geraint, Meirion, Gerallt, Rhisiart
+*1985–2000:* Gwilym **(3)**, Gwilyn **(1)**, Iestyn **(1)**, Ieuan **(1)**, Ioan **(1)**, Owain **(3)**, Rhydian **(1)**, Tomos **(1)**, Dylan **(2)**, Evan **(1)**, Tyler **(1)**, Gethin **(2)**, Steffan, Meurig, Guto, Hefin, Tegid, Deiniol
+*nach 2000:* Cai, Harri, Iago, Osian **(2)**, Tomi **(1)**, Llwyd, Wyn, Gwil, Ianto, Luc **(1)**, Cadeyrn, Llew
+*zeitlos:* Adeon, Teagan **(1)**, Afon, Arawn, Brac, Brychan **(1)**, Cadel **(1)**, Cadoc **(1)**, Cynwrig **(2)**, Dalvin, Deri, Derwen **(1)**, Elisud **(1)**, Emrys **(2)**, Ened, Enian, Eurin, Gildas **(1)**, Gwalchgwyn, Hrys, Janto **(1)**, Kimball, Kynan **(1)**, Llewellyn **(1)**, Madoc **(1)**, Maredudd **(1)**, Marmaduke, Maxen **(1)**, Nye **(1)**, Padrig, Reece, Sadwyn **(1)**, Sath, Sion, Slevin, Tarrant, Treva **(1)**, Trevyn, Uther, Vaughan **(1)**, Yale, Yvain, Ywain **(1)**, Caeriw, Cynbel **(1)**, Kendal, Kendall, Aedan, Aedd **(1)**, Aeron, Amaethon, Aneira, Aneurin **(1)**, Anwell, Anwyll **(1)**, Arjan, Artie **(1)**, Awin, Beavan, Bedwyr **(1)**, Bevan, Blegywryd, Bobi, Brice **(1)**, Brinthan, Gawain, Taliesin **(1)**, Iolyn **(1)**, Madox, Cederic **(1)**, Floyd **(2)**, Tudor **(1)**, Rhys **(2)**, Tudwal **(1)**, Bleddyn, Caradog, Cadfael, Cynog, Einion, Illtyd, Pryderi
 
 ### Französisch
 *vor 1955:* Achille **(1)**, Alphonse, Anatole **(1)**, Armand **(1)**, Edmond **(1)**, Fernand **(1)**, Firmin **(1)**, Gaston **(1)**, Honoré **(1)**, Isidore **(1)**, Lazare **(1)**, Marcellin **(1)**, Maurice, Octave **(1)**, Prosper **(1)**, Raoul, Raymond **(1)**, Roger, René **(1)**, Gustave, Hippolyte **(1)**, Léon, Léopold, Napoléon
@@ -218,12 +218,12 @@
 *zeitlos:* Henrik **(3)**, Lars **(3)**, Ivar **(3)**, Mikael **(1)**, Mads **(1)**, Anders **(1)**
 
 ### Keltisch und irisch
-*vor 1955:* Peadar **(1)**, Séamus **(1)**, Muiris **(1)**, Proinsias **(1)**, Turlough **(1)**, Laoghaire **(1)**
-*1955–1970:* Dónal **(2)**, Colm **(2)**, Cathal **(2)**, Éamonn **(1)**, Eamon **(1)**
-*1970–1985:* Ciarán **(3)**, Kieran **(1)**, Niall **(1)**, Brendan **(1)**, Breandán **(1)**, Conor **(2)**, Declan **(2)**, Fergal **(1)**, Fearghal **(2)**
-*1985–2000:* Cian **(2)**, Darragh **(2)**, Diarmuid **(1)**, Oisín **(1)**, Cormac **(2)**, Tiernan **(1)**, Shay **(2)**, Cilian **(1)**
-*nach 2000:* Caelan **(2)**, Lorcan **(2)**, Odhrán **(1)**, Senan **(1)**, Daithí **(1)**, Dáire, Fiachra **(1)**, Rian **(1)**, Riain, Setanta **(1)**, Naoise **(1)**, Fynn **(1)**, Kian **(1)**, Daire **(1)**
-*zeitlos:* Owyn **(1)**, Bran, Mael **(1)**, Torin **(3)**, Taran **(1)**, Devin **(1)**, Alpin **(1)**, Bedran **(1)**, Ceallach **(1)**, Domhnall **(2)**, Drystan **(1)**, Gráda, Haerviu, Maeron **(1)**, Merlin **(1)**, Morcant **(2)**, Myrddin **(1)**, Peredur **(1)**, Stean, Aidan **(1)**, Airell **(1)**, Arthur **(1)**, Cedric **(1)**, Colin **(1)**, Connor **(2)**, Debile, Gael, Glen **(2)**, Gwydion, Keylam **(1)**, Owen **(2)**, Pirmin, Ragnar, Ulik, Ultan **(1)**, Caoimhín, Donncha **(1)**, Enda **(1)**, Fiach, Tomás **(1)**, Conall **(1)**, Conán **(1)**, Eanna **(1)**, Fionnán **(1)**, Flann **(1)**, Lughaidh, Mánus, Aengus **(1)**, Ardal **(1)**, Barra, Bréanainn, Coilín **(1)**, Colmán **(2)**, Dara **(1)**, Seán **(1)**, Fionn **(2)**
+*vor 1955:* Peadar **(1)**, Séamus **(1)**, Muiris **(1)**, Proinsias **(1)**, Turlough **(1)**, Laoghaire **(1)**, Paddy, Jarlath, Toal, Murtagh, Mícheál, Cahir, Seosamh, Murrough, Labhrás, Séarlas, Risteárd
+*1955–1970:* Dónal **(2)**, Colm **(2)**, Cathal **(2)**, Éamonn **(1)**, Eamon **(1)**, Dermot, Desmond, Dessie, Finbar, Phelim, Conleth, Mannix, Pearse, Gearóid, Piaras
+*1970–1985:* Ciarán **(3)**, Kieran **(1)**, Niall **(1)**, Brendan **(1)**, Breandán **(1)**, Conor **(2)**, Declan **(2)**, Fergal **(1)**, Fearghal **(2)**, Fionntan, Conchúr, Stiofán, Aindriú, Mághnus, Raghnall
+*1985–2000:* Cian **(2)**, Darragh **(2)**, Diarmuid **(1)**, Oisín **(1)**, Cormac **(2)**, Tiernan **(1)**, Shay **(2)**, Cilian **(1)**, Darach, Iarlaith, Maitiú, Tadhgán, Éimhín, Séafra
+*nach 2000:* Caelan **(2)**, Lorcan **(2)**, Odhrán **(1)**, Senan **(1)**, Daithí **(1)**, Dáire, Fiachra **(1)**, Rian **(1)**, Riain, Setanta **(1)**, Naoise **(1)**, Fynn **(1)**, Kian **(1)**, Daire **(1)**, Faolán, Macdara, Naomhán, Caomh, Bearach, Ruadhán, Riagán, Meallán
+*zeitlos:* Owyn **(1)**, Bran, Mael **(1)**, Torin **(3)**, Taran **(1)**, Devin **(1)**, Alpin **(1)**, Bedran **(1)**, Ceallach **(1)**, Domhnall **(2)**, Drystan **(1)**, Gráda, Haerviu, Maeron **(1)**, Merlin **(1)**, Morcant **(2)**, Myrddin **(1)**, Peredur **(1)**, Stean, Aidan **(1)**, Airell **(1)**, Arthur **(1)**, Cedric **(1)**, Colin **(1)**, Connor **(2)**, Debile, Gael, Glen **(2)**, Gwydion, Keylam **(1)**, Owen **(2)**, Pirmin, Ragnar, Ulik, Ultan **(1)**, Caoimhín, Donncha **(1)**, Enda **(1)**, Fiach, Tomás **(1)**, Conall **(1)**, Conán **(1)**, Eanna **(1)**, Fionnán **(1)**, Flann **(1)**, Lughaidh, Mánus, Aengus **(1)**, Ardal **(1)**, Barra, Bréanainn, Coilín **(1)**, Colmán **(2)**, Dara **(1)**, Seán **(1)**, Fionn **(2)**, Cairbre, Fachtna, Dubhán, Ardghal, Brogán, Garbhán, Feidhlim, Flannán, Mainchín, Tiarnach, Lachtna, Comhghall, Gobán, Leachlainn, Mathúin, Uinseann, Gearalt
 
 ### Antik und mythologisch
 *nach 2000:* Cassian, Lucian, Silas, Timon, Elian
@@ -524,8 +524,8 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 
 | | Register | davon vergeben |
 |---|---|---|
-| Vornamen weiblich | 1423 | 566 |
-| Vornamen männlich | 1451 | 631 |
+| Vornamen weiblich | 1524 | 566 |
+| Vornamen männlich | 1553 | 631 |
 | Vornamen unisex | 129 | 4 |
 | Nachnamen (einfach) | 1491 | 890 |
 | Doppelvornamen und Doppelnachnamen | 565 | 17 |
