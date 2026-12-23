@@ -284,7 +284,7 @@
 | **Ende April** | Revision, die letzten zwei Wochen im April Stillstand |
 | **Mai bis Oktober** | Sommerbetrieb |
 | **September** | Bergungsübung mit der Bergwacht |
-| **Anfang November** | Revision, zwei Wochen Stillstand |
+| **1. bis 14. November** | Revision, zwei Wochen Stillstand |
 | **Mitte November bis 1. Advent** | Zwischensaison der Bahn, 9 bis 16 Uhr |
 
 > **Was das bedeutet:** Der Rhythmus der Bergbahnen ist der Rhythmus des Schnees: Er bestimmt, wann die Raupen fahren, wann die Lifte aufgehen und wann alle Ferien haben.
