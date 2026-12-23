@@ -4,8 +4,9 @@
 nach welchen Grundsätzen Namen vergeben werden und wie ein Name eingetragen wird.
 
 **Gegenstand:** der Vorrat aller Vor- und Nachnamen einer Welt, mit der Angabe, wie oft
-jeder bereits vergeben ist. Es ist ein sammelndes Register und **führt allein**: Erst wird
-eingetragen, dann verwendet.
+jeder bereits vergeben ist. **Vorrat und Zähler führt die Namensdatenbank der Welt**; das
+Register wird aus ihr erzeugt und nicht von Hand geändert. Ausgewählt, geprüft und gezählt
+wird mit der Datenbank, nicht mit dem Register.
 
 **Er regelt nicht:** alle übrigen Register (Leitfaden Register und Chroniken) und die
 Personen selbst (Personenleitfäden).
@@ -79,7 +80,7 @@ Ausnahmenregister vermerkt.
 
 | # | Abschnitt | Gliederung |
 |---|---|---|
-| — | **Kopf** | Zweck, Kurzfassung der sechs Grundsätze, Lesart des Zählers |
+| — | **Kopf** | Zweck mit dem Hinweis, dass das Register erzeugt wird, Kurzfassung der Grundsätze, Lesart des Zählers |
 | 1 | **Vornamen weiblich** | nach Jahrgangsgruppe |
 | 2 | **Vornamen männlich** | nach Jahrgangsgruppe |
 | 3 | **Nachnamen** | nach Herkunftsart |
@@ -111,65 +112,89 @@ Vornamen, bei Vornamen nach älteren und jüngeren Jahrgängen.
 
 ---
 
-## 3 · Der Zähler
+## 3 · Die Namensdatenbank und der Zähler
 
-**Hinter jedem vergebenen Namen steht fett in Klammern, wie oft er vergeben ist:**
+**Jede Welt hat ihre eigene Namensdatenbank.** Sie besteht aus dem Vorrat, also allen Namen
+mit Rolle, Herkunftsgruppe und Jahrgangsgruppe oder Epoche, dazu der Festlegung, welche
+Herkünfte in dieser Welt regional sind, und aus den Zählern, die aus den Personen der Welt
+berechnet werden. Das Register ist die lesbare Fassung dieser Datenbank.
 
-> Helle **(1)** · Hellen **(1)** · Insa **(3)** · Janne
+**Eine neue Welt mit anderen Namensherkünften baut ihre eigene Namensdatenbank**, bevor der
+erste Name vergeben wird: einen eigenen Vorrat aus ihren Herkünften, eine eigene Festlegung,
+was regional ist, eigene Jahrgangsgruppen und Epochen. Den Vorrat einer anderen Welt
+übernimmt sie nicht; übernommen werden darf nur das Werkzeug.
 
-**Namen ohne Zahl sind frei.**
+**Gezählt wird aus den Personen der Welt**, nicht von Hand: Jede Person mit Vor- und
+Nachnamen zählt bei ihrem Vornamen und bei ihrem Nachnamen; Vornamen und Nachnamen zählen
+getrennt. Dieselbe Person zählt einmal, auch wenn sie mehrfach genannt ist.
 
-**Der Zähler wird beim Eintragen erhöht**, im selben Zug wie die Person angelegt wird —
-nicht nachträglich.
+**Lebende und Personen der Geschichte zählen getrennt:**
 
-**Ein Name mit Zähler 5 ist gesperrt.**
+> Helle **(1)** · Olwen **(h1)** · Alasdair **(1 · h1)** · Janne
+
+Helle hat eine lebende Trägerin, Olwen eine in der Geschichte, Alasdair beides. Lebend ist,
+wer in der Gegenwart der Welt vorkommt; Geschichte, wer nur in der Vergangenheit vorkommt.
+**Namen ohne Zahl sind frei.** Die Obergrenze von fünf gilt für jeden der beiden Zähler; ein
+Name mit **(5)** ist für Lebende gesperrt, mit **(h5)** für die Geschichte.
+
+**Nachtrag:** Nennen die Bände einen Träger, der noch keine eigene Person in der Datenbank
+ist, zählt er als Nachtrag am Namen mit, damit kein vergebener Name frei erscheint. Ist die
+Person angelegt, entfällt der Nachtrag.
 
 ---
 
 ## 4 · So wird ein Name vergeben
 
-1. **Jahrgangsgruppe bestimmen** aus dem Geburtsjahr
-2. **Im Register nachsehen:** Ist der Name frei oder unter fünf?
-3. **Bezug prüfen:** Gibt es einen Träger im selben Ort, derselben Organisation,
-   derselben Gruppe, demselben Netz?
-4. **Ähnlichkeit prüfen:** Klingt ein Name im selben Umfeld zu nah?
-5. **Mischung prüfen:** Stimmt das Verhältnis regional zu überregional, und passt die
-   Kombination?
-6. **Eintragen:** Zähler erhöhen, dann die Person anlegen
+1. **Jahrgangsgruppe oder Epoche bestimmen** aus dem Geburtsjahr oder der Zeit
+2. **Vorschläge aus der Datenbank holen:** nur freie Namen oder solche unter fünf, passend
+   zu Jahrgang oder Epoche, regional oder überregional, ohne Träger und ohne klanglich nahen
+   Namen im selben Ort oder in derselben Organisation
+3. **Den gewählten Namen mit der Datenbank prüfen:** voller Name frei, kein Bezug, keine
+   Ähnlichkeit im Umfeld, Jahrgang passend
+4. **Mischung und Kombination prüfen:** Stimmt das Verhältnis regional zu überregional, und
+   passt die Kombination?
+5. **Person in den Bänden anlegen**
+6. **Datenbank neu bauen:** Zähler und Register folgen von selbst
 
-**Ein neuer Name, der noch nicht im Register steht**, wird zuerst in der passenden Gruppe
-ergänzt und dann vergeben.
+**Ein neuer Name, der noch nicht im Vorrat steht**, wird zuerst in der passenden Gruppe in
+den Vorrat aufgenommen und dann vergeben.
 
-**Gefunden wird mit dem Register, nicht mit dem Gedächtnis.** Auch wenn man sicher ist,
-dass ein Name frei ist.
+**Gefunden wird mit der Datenbank**, nicht mit dem Gedächtnis und nicht durch Blättern im
+Register.
+
+*Beispiel Firbrook:* Vorrat `Werkzeuge/namen_vorrat.json`, Werkzeug `Werkzeuge/namen.py`
+mit `vorschlagen`, `pruefen` und `neu`; das Register schreibt `alle_notizen.sh`.
 
 ---
 
 ## 5 · Die Zahlen
 
-**Am Ende des Registers eine Tabelle:**
+**Am Ende des Registers steht eine Tabelle:**
 
-| | Register | davon vergeben |
-|---|---|---|
-| Vornamen weiblich | | |
-| Vornamen männlich | | |
-| Nachnamen | | |
+| | Register | davon lebend vergeben | davon in der Geschichte vergeben |
+|---|---|---|---|
+| Vornamen weiblich | | | |
+| Vornamen männlich | | | |
+| Nachnamen | | | |
 
-**Sie wird bei jeder Vergabe mitgeführt** und zeigt, ob der Vorrat noch reicht.
+Dazu die gesperrten Namen und die über fünf. **Sie wird mit dem Register erzeugt**, nicht
+von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 
 ---
 
 ## 6 · Checkliste
 
+- [ ] Hat die Welt ihre eigene Namensdatenbank?
 - [ ] Trägt das Register die sechs Grundsätze als Kurzfassung im Kopf?
+- [ ] Wurde der Name mit der Datenbank vorgeschlagen und geprüft?
+- [ ] Stand ein neuer Name zuerst im Vorrat?
 - [ ] Passt der Vorname zum Geburtsjahr?
 - [ ] Ist der Name höchstens fünfmal vergeben?
 - [ ] Hat kein anderer Träger desselben Namens einen Bezug zu dieser Person?
 - [ ] Ist kein klanglich zu naher Name im selben Umfeld?
 - [ ] Ist ein gleicher Nachname ohne Verwandtschaft vermerkt?
 - [ ] Stimmt die Mischung regional zu überregional?
-- [ ] Wurde der Zähler im selben Zug erhöht?
-- [ ] Ist die Zahlentabelle nachgeführt?
+- [ ] Wurde das Register nach dem Anlegen neu erzeugt?
 
 ---
 
@@ -179,5 +204,6 @@ Der Leitfaden Namensregister regelt Aufbau und Vergabe aller Namen einer Welt �
 Grundsatz, dass die Welt besser sein darf als die Realität, die sechs Grundsätze Mischung,
 Jahrgang, Kombination, Ähnlichkeit, Obergrenze von fünf Vergaben und kein Bezug zwischen
 gleichnamigen Trägern, den Aufbau nach Geschlecht, Jahrgang, Herkunftsart und
-Sondergruppen, den Zähler mit Sperre bei fünf, den Vergabeweg in sechs Schritten, die
-Zahlentabelle und eine Checkliste.
+Sondergruppen, den Zähler aus der Namensdatenbank, getrennt für Lebende und Geschichte,
+mit Sperre bei fünf, die eigene Namensdatenbank jeder Welt, den Vergabeweg in sechs
+Schritten mit der Datenbank, die erzeugte Zahlentabelle und eine Checkliste.

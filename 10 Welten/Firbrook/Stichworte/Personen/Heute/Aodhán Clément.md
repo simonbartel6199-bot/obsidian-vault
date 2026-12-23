@@ -3,7 +3,7 @@ typ: person
 dokumentart: abgeleitet
 id: FB-P-01293
 welt: "[[Firbrook]]"
-aliases: ["FB-P-01293"]
+aliases: ["Geschäftsführer Aodhán Clément", "FB-P-01293"]
 alter: 52
 viertel: ["[[Gartenfeld]]"]
 organisation: []
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-52 Jahre · Geschäftsführer von Antenne Firwater · sonntags 10–13 Uhr · Herluinstraße und Bahnhofsviertel · Gartenfeld
+52 Jahre · Geschäftsführer von Antenne Firwater · Leitung · sonntags 10–13 Uhr · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - kam 1996 als Volontär zum Sender und kaufte 2010 die Mehrheit der GmbH
@@ -30,6 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
+- [[Themenband_Kultur_und_Medien#11 · Das Lokalradio]]
 - [[Themenband_Kultur_und_Medien#Das Programm]]
 - [[Themenband_Kultur_und_Medien#Sport live]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]

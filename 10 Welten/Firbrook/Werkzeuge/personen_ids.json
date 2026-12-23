@@ -3932,7 +3932,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ewan Kincaid.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "rolle": "Bergwerksführer; Bergbau und Stollen; Bergwerk",
+   "rolle": "Bergwerksführer; Verband; Bergbau und Stollen; Bergwerk",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4262,7 +4262,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fiona Landry.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "rolle": "Lodge mit den dunkelgrünen Läden; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
+   "rolle": "Lodge mit den dunkelgrünen Läden; Betrieb; Drei Gasthäuser mit Frühstückspension; Blandovikastraße",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -4992,7 +4992,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Hélène Dupuis.md",
    "geburtsjahr": 1973,
    "zeit": null,
-   "rolle": "40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien)",
+   "rolle": "40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien); Z",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -7364,7 +7364,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nicolas Garnier.md",
    "geburtsjahr": 1981,
    "zeit": null,
-   "rolle": "Amt; 80 Wirtschaft und Tourismus",
+   "rolle": "Amt; 80 Wirtschaft und Tourismus; Zuständig",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8394,7 +8394,7 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Seonaid Whitaker.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Geschäftsführerin",
+   "rolle": "Betrieb; Geschäftsführerin",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -10405,7 +10405,7 @@
    "geburtsjahr": 1972,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Leitung; Geschäftsführerin; Geschäftsführung"
+   "rolle": "Betrieb; Leitung; Geschäftsführerin; Geschäftsführung"
   },
   {
    "id": "FB-P-01040",
@@ -12473,8 +12473,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Jenna Maddox.md",
    "geburtsjahr": 1977,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betrieb; Leitung"
+   "status": "verwaist",
+   "rolle": "Betrieb; Leitung",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01246",
@@ -12484,7 +12485,7 @@
    "geburtsjahr": 1977,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Geschäftsführerin"
+   "rolle": "Betrieb; Leitung; Geschäftsführerin"
   },
   {
    "id": "FB-P-01247",
@@ -12704,7 +12705,7 @@
    "geburtsjahr": 1969,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Käsermeisterin der Molkerei der Höfe"
+   "rolle": "Käsermeisterin der Molkerei der Höfe; Betrieb und Verband; Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vor"
   },
   {
    "id": "FB-P-01269",
@@ -12783,8 +12784,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Käsermeisterin Caryl Patterson.md",
    "geburtsjahr": 1969,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betrieb und Verband; Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Ma"
+   "status": "verwaist",
+   "rolle": "Betrieb und Verband; Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Ma",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01277",
@@ -12793,8 +12795,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leitung Nicolas Garnier.md",
    "geburtsjahr": 1981,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Zuständig"
+   "status": "verwaist",
+   "rolle": "Zuständig",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01278",
@@ -12813,8 +12816,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leitung Hélène Dupuis.md",
    "geburtsjahr": 1973,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Zuständig"
+   "status": "verwaist",
+   "rolle": "Zuständig",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01280",
@@ -12844,7 +12848,7 @@
    "geburtsjahr": 1975,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Pächter des Lichtspielhauses; Pächter; Am Bahnhof"
+   "rolle": "Pächter des Lichtspielhauses; Betrieb; Pächter; Am Bahnhof"
   },
   {
    "id": "FB-P-01283",
@@ -12893,8 +12897,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pächter Islay Sonntag.md",
    "geburtsjahr": 1975,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betrieb"
+   "status": "verwaist",
+   "rolle": "Betrieb",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01288",
@@ -12954,7 +12959,7 @@
    "geburtsjahr": 1974,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Geschäftsführer von Antenne Firwater; sonntags 10–13 Uhr; Herluinstraße und Bahnhofsviertel"
+   "rolle": "Geschäftsführer von Antenne Firwater; Leitung; sonntags 10–13 Uhr; Herluinstraße und Bahnhofsviertel"
   },
   {
    "id": "FB-P-01294",
@@ -13093,8 +13098,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführer Aodhán Clément.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Leitung"
+   "status": "verwaist",
+   "rolle": "Leitung",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01308",
@@ -13674,8 +13680,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Försterin Wiebke Hansen-Feddersen.md",
    "geburtsjahr": 1991,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Stadtwald mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand"
+   "status": "verwaist",
+   "rolle": "Stadtwald mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01366",
@@ -13975,8 +13982,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Gwenaëlle McCarthy.md",
    "geburtsjahr": 1972,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betrieb"
+   "status": "verwaist",
+   "rolle": "Betrieb",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01396",
@@ -13985,8 +13993,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Geschäftsführerin Seonaid Whitaker.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betrieb"
+   "status": "verwaist",
+   "rolle": "Betrieb",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01397",
@@ -13995,8 +14004,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gasthäuser Fiona Landry.md",
    "geburtsjahr": 1978,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Betrieb"
+   "status": "verwaist",
+   "rolle": "Betrieb",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01398",
@@ -14005,8 +14015,9 @@
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nachfolger Ewan Kincaid.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "status": "aktiv",
-   "rolle": "Verband"
+   "status": "verwaist",
+   "rolle": "Verband",
+   "verwaist_seit": "2026-12-23"
   },
   {
    "id": "FB-P-01399",

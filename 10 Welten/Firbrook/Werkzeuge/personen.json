@@ -10248,7 +10248,7 @@
   "art": "zelle"
  },
  {
-  "name": "Geschäftsführerin Gwenaëlle McCarthy",
+  "name": "Gwenaëlle McCarthy",
   "alter": 54,
   "rolle": "Betrieb",
   "text": "zu 100 % der Stadt; der Stadtrat stellt den Wirtschaftsplan fest, Heizkraftwerk mit Kohlekessel und Bauhof",
@@ -10260,10 +10260,11 @@
    "2.1 · Die Akteure"
   ],
   "zeile": 78,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Geschäftsführerin"
  },
  {
-  "name": "Geschäftsführerin Seonaid Whitaker",
+  "name": "Seonaid Whitaker",
   "alter": 52,
   "rolle": "Betrieb",
   "text": "städtisch; Straßenbahn, Bus und Bergbahnen; verteidigt jedes Jahr die alten Wagen im Rat",
@@ -10275,10 +10276,11 @@
    "2.1 · Die Akteure"
   ],
   "zeile": 79,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Geschäftsführerin"
  },
  {
-  "name": "Geschäftsführerin Jenna Maddox",
+  "name": "Jenna Maddox",
   "alter": 49,
   "rolle": "Betrieb",
   "text": "Gesellschafter: Automobilclub Salzpass 51 %, Stadt 20 %, Ortsgemeinde Glenhaven 20 %, Höfe des Kessels 9 %",
@@ -10290,7 +10292,8 @@
    "2.1 · Die Akteure"
   ],
   "zeile": 81,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Geschäftsführerin"
  },
  {
   "name": "Tom Duffy",
@@ -10323,7 +10326,7 @@
   "art": "zelle"
  },
  {
-  "name": "Käsermeisterin Caryl Patterson",
+  "name": "Caryl Patterson",
   "alter": 57,
   "rolle": "Betrieb und Verband",
   "text": "Genossenschaft der Höfe von Kessel und Vorland",
@@ -10335,7 +10338,8 @@
    "2.1 · Die Akteure"
   ],
   "zeile": 84,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Käsermeisterin"
  },
  {
   "name": "Aisling Lapointe",
@@ -10428,7 +10432,7 @@
   "art": "zelle"
  },
  {
-  "name": "Gasthäuser Fiona Landry",
+  "name": "Fiona Landry",
   "alter": 48,
   "rolle": "Betrieb",
   "text": "drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht",
@@ -10440,7 +10444,8 @@
    "3.1 · Glenhaven"
   ],
   "zeile": 240,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Gasthäuser"
  },
  {
   "name": "Iain Doucet",
@@ -10623,7 +10628,7 @@
   "art": "zelle"
  },
  {
-  "name": "Nachfolger Ewan Kincaid",
+  "name": "Ewan Kincaid",
   "alter": 27,
   "rolle": "Verband",
   "text": "betreibt Schaubergwerk und Museum, rund 30.000 Besucher im Jahr; trägt jedes Jahr das Harmonium in den Stollen",
@@ -10635,7 +10640,8 @@
    "3.3 · Candlewick"
   ],
   "zeile": 365,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Nachfolger"
  },
  {
   "name": "Tegan Hynes",
@@ -13804,7 +13810,7 @@
   "art": "prosa"
  },
  {
-  "name": "Geschäftsführerin Jenna Maddox",
+  "name": "Jenna Maddox",
   "alter": 49,
   "rolle": "Leitung",
   "text": "",
@@ -13815,7 +13821,8 @@
    "1 · Überblick, Träger und Finanzierung"
   ],
   "zeile": 25,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Geschäftsführerin"
  },
  {
   "name": "Jenna Maddox",
@@ -25255,7 +25262,7 @@
   "art": "zelle"
  },
  {
-  "name": "Leitung Hélène Dupuis",
+  "name": "Hélène Dupuis",
   "alter": 53,
   "rolle": "Zuständig",
   "text": "",
@@ -25266,7 +25273,8 @@
    "1 · Überblick"
   ],
   "zeile": 18,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Leitung"
  },
  {
   "name": "Victorine Monti",
@@ -25297,7 +25305,7 @@
   "art": "prosa"
  },
  {
-  "name": "Pächter Islay Sonntag",
+  "name": "Islay Sonntag",
   "alter": 51,
   "rolle": "Betrieb",
   "text": "",
@@ -25308,7 +25316,8 @@
    "4 · Das Kino"
   ],
   "zeile": 82,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Pächter"
  },
  {
   "name": "Islay Sonntag",
@@ -25551,7 +25560,7 @@
   "art": "prosa"
  },
  {
-  "name": "Geschäftsführer Aodhán Clément",
+  "name": "Aodhán Clément",
   "alter": 52,
   "rolle": "Leitung",
   "text": "",
@@ -25562,7 +25571,8 @@
    "11 · Das Lokalradio"
   ],
   "zeile": 258,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Geschäftsführer"
  },
  {
   "name": "Tamsin Penrose",
@@ -27483,7 +27493,7 @@
   "art": "prosa"
  },
  {
-  "name": "Försterin Wiebke Hansen-Feddersen",
+  "name": "Wiebke Hansen-Feddersen",
   "alter": 35,
   "rolle": "Stadtwald mit Mönchsholz, Krähenholz, Schäfersholz und dem Wald am Talrand",
   "text": "rund 11 km² · der Stadt",
@@ -27494,7 +27504,8 @@
    "10 · Talwald, Holz und Jagd"
   ],
   "zeile": 304,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Försterin"
  },
  {
   "name": "Aoife Sheehan",
@@ -27791,7 +27802,7 @@
   "art": "prosa"
  },
  {
-  "name": "Leitung Nicolas Garnier",
+  "name": "Nicolas Garnier",
   "alter": 45,
   "rolle": "Zuständig",
   "text": "",
@@ -27802,7 +27813,8 @@
    "1 · Überblick"
   ],
   "zeile": 19,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Leitung"
  },
  {
   "name": "Eugen Allard",
@@ -28149,7 +28161,7 @@
   "art": "zelle"
  },
  {
-  "name": "Käsermeisterin Caryl Patterson",
+  "name": "Caryl Patterson",
   "alter": 57,
   "rolle": "Molkerei der Höfe, Genossenschaft der Höfe von Kessel und Vorland: Milch, Butter, Käse; dazu der Maschinenhof der Genossenschaft",
   "text": "Am Sägewerk 3 · rund 60",
@@ -28160,7 +28172,8 @@
    "8 · Außengebiete"
   ],
   "zeile": 225,
-  "art": "zelle"
+  "art": "zelle",
+  "titel": "Käsermeisterin"
  },
  {
   "name": "Yumi Vachon",

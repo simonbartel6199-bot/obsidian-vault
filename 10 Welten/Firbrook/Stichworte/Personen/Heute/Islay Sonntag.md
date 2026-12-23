@@ -3,7 +3,7 @@ typ: person
 dokumentart: abgeleitet
 id: FB-P-01282
 welt: "[[Firbrook]]"
-aliases: ["FB-P-01282"]
+aliases: ["Pächter Islay Sonntag", "FB-P-01282"]
 alter: 51
 viertel: ["[[Gartenfeld]]"]
 organisation: []
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-51 Jahre · Pächter des Lichtspielhauses · Pächter · Am Bahnhof · Gartenfeld
+51 Jahre · Pächter des Lichtspielhauses · Betrieb · Pächter · Am Bahnhof · Gartenfeld
 
 ## Stichworte
 - pachtet das Kino am Bahnhofsplatz seit 2014; ließ Fassade und Leuchtschild restaurieren und die Kinoorgel wieder spielbar machen
@@ -28,5 +28,6 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Am Bahnhof]]
+- [[Themenband_Kultur_und_Medien#4 · Das Kino]]
 - [[Themenband_Kultur_und_Medien#4 · Das Kino]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]

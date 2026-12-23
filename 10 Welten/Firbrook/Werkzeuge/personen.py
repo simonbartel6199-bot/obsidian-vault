@@ -64,6 +64,13 @@ for p in out:
     t=TITEL.match(p['name'])
     if t: p['titel']=t.group(0).strip(); p['name']=p['name'][t.end():]
 out=[p for p in out if p['name'] not in KEINE]
+# Rollenwort vor dem Namen („Leitung Hélène Dupuis (53)“, „Gasthäuser Fiona Landry (48)“): steht derselbe Name ohne das
+# erste Wort mit gleichem Alter auch sonst in den Bänden, ist das erste Wort keine Namensteil, sondern Rolle (Simon, 23.12.2026)
+_ohne={(p['name'],p['alter']) for p in out}
+for p in out:
+    w=p['name'].split(' ',1)
+    if len(w)==2 and w[0] not in ('Dr.','Prof.') and len(w[1].split())>=2 and (w[1],p['alter']) in _ohne:
+        p.setdefault('titel',w[0]); p['name']=w[1]
 # Titel „Dr.“: steht dieselbe Person einmal mit, einmal ohne Titel (gleiches Alter), gilt der Name mit Titel
 _dr={(p['name'][4:],p['alter']) for p in out if p['name'].startswith('Dr. ')}
 for p in out:

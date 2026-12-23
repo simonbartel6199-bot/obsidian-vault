@@ -406,12 +406,27 @@ def _lev(a, b):
     return p[-1]
 
 
+def _geruest(s):
+    """Mitlaute eines Namens in ihrer Folge (Jonas und Janis: j-n-s)."""
+    import unicodedata
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(ch))
+    return re.sub(r"[aeiouy]", "", s)
+
+
 def nah(a, b):
-    """Zu nah beim Lesen (Boyens/Boysen, Ketels/Ketelsen): gleiche Kölner Phonetik oder Abstand ≤ 2 bei ähnlicher Länge."""
-    if a == b or a[0].lower() != b[0].lower() or abs(len(a) - len(b)) > 2: return False
-    k = min(len(a), len(b))
-    if k >= 5 and koelner(a) == koelner(b): return True          # Heinrich/Henrik
-    return k >= 4 and _lev(a, b) <= (1 if k < 6 else 2)          # Mairi/Mhairi, Evan/Ewan, Boyens/Boysen, Ketels/Ketelsen
+    """Zu nah beim Lesen, was man verwechselt (Leitfaden: Boyens/Boysen, Ketels/Ketelsen). Doppelte Buchstaben zählen
+    einfach (Jannis wie Janis). Zu nah: ein Buchstabe anders (Mairi/Mhairi, Evan/Ewan, Soren/Seren); zwei Buchstaben anders
+    bei gleicher Länge ab fünf, wenn die ersten drei Buchstaben oder die Folge der Mitlaute gleich sind (Garnet/Gareth, Jonas/Jannis, Boyens/Boysen; nicht Megan/Milan, Thabo/Tiago); oder der eine Name ist der Anfang des
+    anderen (Ketels/Ketelsen). Nicht mehr: gleicher Klang nach Kölner Phonetik allein (Bjarne/Bryony, Heinrich/Henrik,
+    Kiana/Kenji) und zwei Buchstaben bei verschiedener Länge (Marcel/Marisol, Matti/Mateo) (Simon, 23.12.2026)."""
+    if a == b or a[0].lower() != b[0].lower(): return False
+    x, y = (re.sub(r"(.)\1", r"\1", s.lower()) for s in (a, b))
+    if x == y: return True
+    k = min(len(x), len(y))
+    if k < 4: return False
+    if _lev(x, y) <= 1: return True
+    if len(x) == len(y) and k >= 5 and _lev(x, y) <= 2 and (x[:3] == y[:3] or _geruest(x) == _geruest(y)): return True
+    return k >= 5 and abs(len(x) - len(y)) <= 3 and (x.startswith(y) or y.startswith(x))
 
 
 def _jg_gruppe(jahr):
