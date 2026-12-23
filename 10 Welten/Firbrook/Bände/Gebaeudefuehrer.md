@@ -2872,6 +2872,40 @@ Ein Rundtempel von Ø **8 m** auf **drei** Stufen, mit **acht** ionischen Säule
 **Vorfeld und Licht.** Zum Park die Terrasse mit Balustrade, einer Freitreppe von **12 m** zum Nordtor, **vier** Tischen unter Sonnenschirmen, Orangenbäumen in Kübeln und einem Brunnen mit Bronzefigur; am Risalit **zwei** bronzene Kandelaber, auf der Balustrade alle **10 m** eine Laterne. Zur Vorfahrt das Rondell mit einer Bronzefigur und **vier** Kandelabern. Abends sind Türme und Risalit angestrahlt, die Balkone beleuchtet. Licht warmweiß.
 
 
+### ST-70 · Studio am Kurpark · **B**
+
+*Baujahr 1905 · Pavillon der Belle Époque, heller Kalkstein, Kupferdach mit Laterne · Klosterbrunn, an der Kurstraße gegenüber dem Kurhotel · Kurstraße 4*
+
+**Adresse:** Kurstraße 4
+
+**Geschichte**
+- **1905 · Das Kurmittelhaus:** Die Kurdirektion baut gegenüber dem neuen Kurhotel einen Pavillon für Bäder, Massagen und Bewegungskuren.
+- **2009 · Das Studio:** Die Stadt gibt den Pavillon ab; seitdem ist er ein Fitnessstudio mit Physiotherapie.
+
+**Lage und Grundriss.** Ein Grundstück von **48 × 40 m** an der Nordseite der Kurstraße, östlich des Bannasteigs. Der Pavillon ist ein Rechteck von **26 × 16 m** mit der Langseite zur Straße, in der Mitte ein vorgezogener Eingang von **6 m** unter einem Giebel. Dahinter liegt nach Norden ein Garten mit Kieswegen und einer Liegewiese.
+
+**Aufbau.** Erdgeschoss mit Halle über die ganze Länge, **5 m** hoch, Traufe auf **6,5 m**; darüber ein Obergeschoss unter dem Mansarddach, in der Mitte eine achteckige Laterne mit Kupferhaube und vergoldeter Spitze bis **ca. 13 m**.
+
+**Fassade.** Heller Kalkstein über einem Sockel aus Granit; zur Straße **vier** hohe Bogenfenster von **3,8 m** zu beiden Seiten des Eingangs, zum Garten **fünf**, mit Schlusssteinen aus warmgelbem Sandstein; zwischen den Fenstern flache Pilaster mit Blattkapitellen. Über dem Eingang in Sandstein das Wappen der Kur mit der Quelle und die Jahreszahl 1905. Die Eingangstür aus Eiche mit Oberlicht in Bleiglas.
+
+**Dach.** Mansarddach aus Schiefer, im unteren Teil **drei** Gauben je Seite, die Laterne mit **acht** Fenstern, Kupfer grün patiniert.
+
+**Räume.** Der Eingang liegt in der Mitte der Südseite, zur Kurstraße.
+
+| Geschoss | Raum | Lage | Maß | Was dort ist |
+|---|---|---|---|---|
+| Erdgeschoss | Windfang und Empfang | Mitte, an der Südseite | **6 × 4 m** | Theke aus Eiche, Getränkekühlschrank, Bank, die Kurse an einer Kreidetafel |
+| Erdgeschoss | Halle | Mitte | **14 × 16 m**, **5 m** hoch | an den **vier** Bogenfenstern zur Straße **sechs** Laufbänder und **zwei** Crosstrainer; in der Mitte Geräte und Kabelzüge; an der Nordwand Matten, Bälle und eine Spiegelwand; gusseiserne Säulen, Stuckdecke, Eichendielen |
+| Erdgeschoss | Umkleiden Damen und Herren | Westende | je **6 × 6 m** | Spinde aus Holz, Duschen, Föhnplatz |
+| Erdgeschoss | Treppe | Westende, an der Nordwand | **6 × 4 m** | Holztreppe mit gusseisernem Geländer ins Obergeschoss |
+| Erdgeschoss | Physiotherapie | Ostende | **drei** Räume von je **6 × 4,5 m**, dazu ein Warteplatz | Liegen, Sprossenwand, eigener Zugang vom Garten |
+| Obergeschoss | Kursraum | Mitte, unter der Laterne | **12 × 12 m**, bis **6 m** offen | Holzboden, Matten und Blöcke im Wandschrank, Licht von oben durch die **acht** Fenster der Laterne |
+| Obergeschoss | Sauna und Ruheraum | Westende | Sauna **4 × 4 m**, Ruheraum **8 × 6 m** | Ruheraum mit Liegen an den Gauben zum Garten |
+| Obergeschoss | Büro und Lager | Ostende | **6 × 4 m** und **6 × 6 m** | Schreibtisch am Gaubenfenster mit Blick auf die Kuppelhauben gegenüber |
+
+**Licht und Advent.** Abends leuchten die Bogenfenster auf die Kurstraße; im Advent trägt die Laterne eine Lichterkrone wie die Kuppelhauben des Kurhotels gegenüber.
+
+
 ### ST-62 · Stadtverwaltung · **A**
 
 *Baujahre 1903–1906 · Belle Époque in ihrer prunkvollsten Form, an allen Seiten gleich reich, heller Kalkstein mit Zier aus warmgelbem Sandstein, Mansarddach aus Schiefer, Kuppel aus Kupfer · Klosterbrunn, an der Westseite der Ategnatastraße gleich hinter dem Rhiannonring, gegenüber der Polizeiinspektion (ST-37) · Ategnatastraße 5*
@@ -4459,7 +4493,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ## Abschluss Teil 1
 
-Stufe G: 5 · Stufe A: 17 · Stufe B: 15 · Stufe C: 13 · Stufe E: 19 · zusammen 69 Einträge.
+Stufe G: 5 · Stufe A: 17 · Stufe B: 16 · Stufe C: 13 · Stufe E: 19 · zusammen 70 Einträge.
 
 # Teil 2 · Glenhaven (Arbeitskürzel DK)
 
@@ -4992,6 +5026,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-67 | Lichtspielhaus | A | Stadt, Gartenfeld |
 | ST-68 | Sparkasse | B | Stadt, Neustadt |
 | ST-69 | Lager 9 | A | Stadt, Gartenfeld |
+| ST-70 | Studio am Kurpark | B | Stadt, Klosterbrunn |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |
