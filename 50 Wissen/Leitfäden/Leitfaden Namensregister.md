@@ -38,7 +38,7 @@ erlaubt, nur nicht als Grundton.
 
 | # | Grundsatz | Regel |
 |---|---|---|
-| 1 | **Mischung** | etwa ein Drittel regionale, zwei Drittel überregionale Namen |
+| 1 | **Mischung** | etwa zwei Drittel regionale, ein Drittel überregionale Namen |
 | 2 | **Jahrgang** | der Vorname passt zum Geburtsjahr |
 | 3 | **Kombination** | regionaler Vorname mit allgemeinem Nachnamen und umgekehrt ist der Normalfall |
 | 4 | **Ähnlichkeit** | auch klanglich zu nahe Namen werden gemieden, nicht nur identische |

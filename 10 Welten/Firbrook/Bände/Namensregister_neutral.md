@@ -1,12 +1,12 @@
 # Namensregister · neutral
 
-**Zweck:** der Vorrat aller Vor- und Nachnamen der Welt, mit der Angabe, wie oft jeder bereits vergeben ist. **Das Register wird erzeugt:** Vorrat und Zähler führt die Weltdatenbank, den Vorrat in `Werkzeuge/namen_vorrat.json`, die Zähler aus den Personen der Bände. Neue Namen werden mit `python3 namen.py vorschlagen` ausgewählt und geprüft und mit `python3 namen.py neu` in den Vorrat aufgenommen, nicht hier eingetragen; das Register schreibt `alle_notizen.sh` bei jedem Lauf neu. *(Entwurf)* Regeln: `Leitfaden Namensregister.md`.
+**Zweck:** der Vorrat aller Vor- und Nachnamen der Welt, mit der Angabe, wie oft jeder bereits vergeben ist. **Das Register wird erzeugt:** Vorrat und Zähler führt die Weltdatenbank, den Vorrat in `Werkzeuge/namen_vorrat.json`, die Zähler aus den Personen der Bände. Neue Namen werden mit `python3 namen.py vorschlagen` ausgewählt und geprüft und mit `python3 namen.py neu` in den Vorrat aufgenommen, nicht hier eingetragen; das Register schreibt `alle_notizen.sh` bei jedem Lauf neu. Regeln: `Leitfaden Namensregister.md`.
 
 **Die acht Grundsätze:**
 
 | # | Grundsatz | Regel |
 |---|---|---|
-| 1 | **Mischung** | etwa zwei Drittel regionale, ein Drittel überregionale Namen. Wer im Tal aufgewachsen ist, trägt möglichst Vor- und Nachnamen aus den Herkünften des Tals (gälisch, walisisch, normannisch-französisch, frankokanadisch); diese dürfen frei gemischt werden. Die frankokanadischen Namen kamen mit den Rückkehrern aus Übersee ab den 1870ern ins Tal. *(Entwurf)* Überregionale Namen vor allem bei Zugezogenen, bei Familien, die von außen kamen, und bei Gästen. |
+| 1 | **Mischung** | etwa zwei Drittel regionale, ein Drittel überregionale Namen. Wer im Tal aufgewachsen ist, trägt möglichst Vor- und Nachnamen aus den Herkünften des Tals (gälisch, walisisch, normannisch-französisch, frankokanadisch); diese dürfen frei gemischt werden. Die frankokanadischen Namen kamen mit den Rückkehrern aus Übersee ab den 1870ern ins Tal. Überregionale Namen vor allem bei Zugezogenen, bei Familien, die von außen kamen, und bei Gästen. |
 | 2 | **Jahrgang** | der Vorname passt zum Geburtsjahr |
 | 3 | **Kombination** | regionaler Vorname mit allgemeinem Nachnamen und umgekehrt ist der Normalfall |
 | 4 | **Ähnlichkeit** | auch klanglich zu nahe Namen werden gemieden — besonders innerhalb einer Organisation, Gruppe oder eines Teilgebiets |
@@ -15,9 +15,9 @@
 | 7 | **Ein Name je Zusammenhang** | ein Name möglichst nur einmal in seinem Zusammenhang: in der Geschichte einmal je Epoche, in der Gegenwart nur bei Personen, die nichts miteinander zu tun haben |
 | 8 | **Voller Name eindeutig** | Vor- und Nachname zusammen werden in der ganzen Welt nur einmal vergeben, für Gegenwart und Geschichte gemeinsam; Vor- und Nachnamen einzeln zählen weiter nach den Grundsätzen 4 bis 7. Geprüft wird mit den Personennotizen (`Stichworte/Personen`) oder `Werkzeuge/pruefen_personen.py`. Ausnahme: ein Name, den eine Familie über Generationen weitergibt — bei beiden Personen festgehalten, mit Unterscheidung („der Ältere“ oder die Lebensjahre), im Ausnahmenregister |
 
-**Lesart des Zählers:** Hinter jedem vergebenen Namen steht fett in Klammern, wie oft er vergeben ist: lebende Träger Hana **(1)**, Träger in der Geschichte Olwen **(h1)**, beides Alasdair **(1 · h1)**. Namen ohne Zahl sind frei. Lebende und Geschichte zählen getrennt; die Obergrenze von fünf (Grundsatz 5) gilt für jeden der beiden Zähler. Gezählt wird in der Weltdatenbank: jede Person der Bände mit Vor- und Nachnamen, lebend mit Alter oder Geburtsjahr, sonst Geschichte; Träger, die die Bände nennen, die aber noch keine eigene Person in der Datenbank sind, zählen als Nachtrag mit. *(Entwurf)*
+**Lesart des Zählers:** Hinter jedem vergebenen Namen steht fett in Klammern, wie oft er vergeben ist: lebende Träger Hana **(1)**, Träger in der Geschichte Olwen **(h1)**, beides Alasdair **(1 · h1)**. Namen ohne Zahl sind frei. Lebende und Geschichte zählen getrennt; die Obergrenze von fünf (Grundsatz 5) gilt für jeden der beiden Zähler. Gezählt wird in der Weltdatenbank: jede Person der Bände mit Vor- und Nachnamen, lebend mit Alter oder Geburtsjahr, sonst Geschichte; Träger, die die Bände nennen, die aber noch keine eigene Person in der Datenbank sind, zählen als Nachtrag mit.
 
-**Jahrgangsgruppen** nach Geburtsjahr, Alter im Jahr der Welt 2026 in Klammern: **vor 1955** (über 71) · **1955–1970** (56–71) · **1970–1985** (41–56) · **1985–2000** (26–41) · **nach 2000** (unter 26) · **zeitlos** (in allen Jahrgängen üblich). Innerhalb jeder Herkunft stehen die Vornamen nach Jahrgangsgruppe. Ein Name darf in mehreren Herkunfts- oder Jahrgangsgruppen stehen; der Zähler steht bei seinem ersten Vorkommen, für Vornamen und Nachnamen getrennt. *(Entwurf)*
+**Jahrgangsgruppen** nach Geburtsjahr, Alter im Jahr der Welt 2026 in Klammern: **vor 1955** (über 71) · **1955–1970** (56–71) · **1970–1985** (41–56) · **1985–2000** (26–41) · **nach 2000** (unter 26) · **zeitlos** (in allen Jahrgängen üblich). Innerhalb jeder Herkunft stehen die Vornamen nach Jahrgangsgruppe. Ein Name darf in mehreren Herkunfts- oder Jahrgangsgruppen stehen; der Zähler steht bei seinem ersten Vorkommen, für Vornamen und Nachnamen getrennt.
 
 ---
 
@@ -486,7 +486,7 @@ Agricola, Faber **(2)**, Fabricius, Mercator, Sartorius **(1)**, Textor, Molitor
 
 ### Schotten, Iren, Briten und Frankokanadier
 
-**Die Namen dieser Herkunftsgruppen in den Abschnitten 1 bis 4 passen geschichtlich zu Kelten, Nordmännern und Normannen** und dürfen auch für Personen der Geschichte vergeben werden; ihr Zähler zählt dann als **(h n)** mit. *(Entwurf)*
+**Die Namen dieser Herkunftsgruppen in den Abschnitten 1 bis 4 passen geschichtlich zu Kelten, Nordmännern und Normannen** und dürfen auch für Personen der Geschichte vergeben werden; ihr Zähler zählt dann als **(h n)** mit.
 
 ### Alte Familiennamen
 
@@ -506,7 +506,7 @@ der Jüngere **(h1)**, Breitschulter **(h1)**
 
 ### Spätere Epochen (ab etwa 1300)
 
-Ab etwa 1300 verschmelzen keltische und normannische Namen im Tal. Die Namen kommen dann aus den Abschnitten 1 bis 4 (schottisch, irisch, walisisch, britisch, französisch, ab den 1870ern mit den Rückkehrern auch frankokanadisch), in ihren älteren Formen; ihr Zähler zählt als **(h n)** mit. *(Entwurf)* Alte keltische und normannische Namen aus diesem Abschnitt tragen danach nur noch die alten Familien, etwa das Fürstenhaus des Eporedorix oder das Haus des Néel, um ihre Herkunft zu zeigen. Ab etwa 1850 kommen vereinzelt auch deutsche Namen hinzu; der Kern bleibt aber immer bei den Nachfahren der Völker des Tals (gilt für neue Einträge, nicht rückwirkend).
+Ab etwa 1300 verschmelzen keltische und normannische Namen im Tal. Die Namen kommen dann aus den Abschnitten 1 bis 4 (schottisch, irisch, walisisch, britisch, französisch, ab den 1870ern mit den Rückkehrern auch frankokanadisch), in ihren älteren Formen; ihr Zähler zählt als **(h n)** mit. Alte keltische und normannische Namen aus diesem Abschnitt tragen danach nur noch die alten Familien, etwa das Fürstenhaus des Eporedorix oder das Haus des Néel, um ihre Herkunft zu zeigen. Ab etwa 1850 kommen vereinzelt auch deutsche Namen hinzu; der Kern bleibt aber immer bei den Nachfahren der Völker des Tals (gilt für neue Einträge, nicht rückwirkend).
 
 ---
 
@@ -522,7 +522,7 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 
 ## 9 · Zahlen
 
-*Erzeugt aus dem Vorrat (`Werkzeuge/namen_vorrat.json`) und den Personen der Weltdatenbank; nicht von Hand ändern.* *(Entwurf)*
+*Erzeugt aus dem Vorrat (`Werkzeuge/namen_vorrat.json`) und den Personen der Weltdatenbank; nicht von Hand ändern.*
 
 | | Register | davon lebend vergeben | davon in der Geschichte vergeben |
 |---|---|---|---|
@@ -535,4 +535,4 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 | Alte Familiennamen | 76 | 15 | 43 |
 | Scherznamen | 54 | 42 | 0 |
 
-**Vergeben insgesamt:** 1310 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 23.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau. Über fünf: MacPherson (6), Bartel (6) (nur Familien nach Grundsatz 5).
+**Vergeben insgesamt:** 1310 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 24.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau. Über fünf: MacPherson (6), Bartel (6) (nur Familien nach Grundsatz 5).
