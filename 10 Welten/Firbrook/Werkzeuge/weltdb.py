@@ -4020,6 +4020,8 @@ def selbst():
     for i, n0 in db.execute("select id, name from ding where art='adresse' order by name"):
       ms = re.match(r"^(\D*?)\s+(\d.*)$", n0)
       if not ms: continue
+      # neutrale Beispiele in Leitfäden (Funkbeispiel „Krämerstraße 8“) sind keine Adressen der Welt (Simon, 24.12.2026)
+      if all(re.match(r"(Fach)?[Ll]eitfaden", b_) for (b_,) in db.execute("select band from fundstelle where id=?", (i,))): continue
       for h in re.findall(r"\d+\s?[a-z]?\b", ms[2]):   # „Blandovikastraße 24, 26 und 28“ je Nummer
         st = ms[1]; h = h.replace(" ", ""); k_ = st.lower(); n = f"{st} {h}"
         if k_ not in sr_s: ohne_strasse[st].append(h); continue
