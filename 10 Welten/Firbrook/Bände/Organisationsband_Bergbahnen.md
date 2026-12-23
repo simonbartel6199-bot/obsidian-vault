@@ -281,7 +281,7 @@
 | **Advent** | Sternfahrt freitags und samstags |
 | **Ostern** | Saisonende Winter; Talabfahrt meist schon ab Mitte März zu |
 | **Ostern bis Ende April** | Zwischensaison der Bahn, 9 bis 16 Uhr, außer in der Revision |
-| **April** | Revision, zwei Wochen Stillstand |
+| **Ende April** | Revision, die letzten zwei Wochen im April Stillstand |
 | **Mai bis Oktober** | Sommerbetrieb |
 | **September** | Bergungsübung mit der Bergwacht |
 | **Anfang November** | Revision, zwei Wochen Stillstand |

@@ -2766,7 +2766,8 @@ def betrieb(verkehr, zeit, linie=""):
         if not (winter or sommer):
             # Zwischensaison: Ostern bis Ende April und Mitte November bis zum 1. Advent, 9 bis 16 Uhr, außer in den Revisionen
             if zeit.month == 11 and tag.day <= 14: return None, "Revision (zwei Wochen Anfang November)"
-            zus = " (in der Revision steht sie zwei Wochen still; die Tage im April sind nicht festgelegt)" if zeit.month == 4 else ""
+            if zeit.month == 4 and tag.day >= 17: return None, "Revision (die letzten zwei Wochen im April)"
+            zus = ""
             return ((10, "Zwischensaison, Betrieb 9 bis 16 Uhr" + zus) if 9 * 60 <= m <= 16 * 60
                     else (None, "Zwischensaison, Betrieb nur 9 bis 16 Uhr" + zus))
         bis = 16 * 60 + 30 if winter else 17 * 60 + 30
