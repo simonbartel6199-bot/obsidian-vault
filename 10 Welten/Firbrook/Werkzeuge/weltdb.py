@@ -505,6 +505,10 @@ def bauen(still=False):
         for k, zeile in enumerate(text.split("\n"), von + 1):
             for m in adr_rx.finditer(zeile):
                 st, hn = m[1].strip(), m[2]
+                ohne_v = re.sub(r"^(Am|An der|Auf der|Im|In der|Zum|Zur|Unter der) ", "", st)
+                if ohne_v != st and not any(st.lower() in q for q in (strassen, sr_strassen, adr_strassen)) and \
+                        any(ohne_v.lower() in q for q in (strassen, sr_strassen, adr_strassen)):
+                    st = ohne_v   # „An der Salzstraße 7 öffnet …“: Präposition im Satz, die Straße heißt Salzstraße
                 if not _echte_strasse(st, zeile[:m.start()]): continue
                 sid = strassen.get(st.lower()) or strassen.get(re.sub(r"^(Am|An der|Auf der|Im|In der|Zum|Zur|Unter der) ", "", st).lower())
                 adr = f"{st} {hn}"
