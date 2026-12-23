@@ -5,7 +5,7 @@ HIER=os.path.dirname(os.path.abspath(__file__)); R=os.path.join(HIER,'..')
 B=os.path.join(R,'Bände'); DIRS=[os.path.join(R,'Stichworte','Personen',d) for d in ('Heute','Geschichte')]
 E=os.path.join(R,'Erzählgrundlagen')  # Erzählgrundlagen zählen wie Bände
 txt={f[:-3]:open(os.path.join(d,f),encoding='utf-8').read() for d in (B,E) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
-def norm(s): return re.sub(r'\s+',' ',s.replace('**','').replace('*',''))
+def norm(s): return re.sub(r'\s+',' ',s.replace('\\|','|').replace('**','').replace('*',''))   # geschützter Strich in Tabellenlinks (\|) gilt wie |
 ntxt={k:norm(v) for k,v in txt.items()}
 heads={k:{norm(re.sub(r'\s*\*\((?:Entwurf|offen)\)\*','',m)).strip() for m in re.findall(r'^#{1,6} (.*)$',v,re.M)} for k,v in txt.items()}
 notes={}

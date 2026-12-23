@@ -2,6 +2,15 @@
 
 Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt werden. Die Bände in `../Bände/` bleiben maßgeblich; die Dokumente in `../Erzählgrundlagen/` (alles, was beim Erzählen in jeder Szene gebraucht wird) werden wie die Bände mitgelesen; die Skripte lesen nur.
 
+**Weg der Daten** (Simon, 23.12.2026: „A“, so bleibt es):
+
+> Bände und Erzählgrundlagen → Erzeuger (`personen.py`, `*_notizen.py`, `hub_notiz.py`) → Stichwortnotizen und `personen.json`, `personen_ids.json`, `bauwerke.json` → **Weltdatenbank** (`weltdb.py`, `welt.db`) → Namensregister, Prüfungen, Szene und Kapitel
+
+- **Eine Lesart je Art:** Jede Art wird an genau einer Stelle aus den Bänden gelesen, Personen nur in `personen.py`, Bauwerke nur in `bauwerke_notizen.py` und so weiter. Die Datenbank baut sich aus deren Ergebnissen auf (Kennungen, Felder, Viertel, Organisationen, Verbindungen) und liest daneben nur, was keinen Erzeuger hat (Fuhrpark, Räume, Sport, Wetter, Termine, Stadtplan, Nahverkehr, Öffnungszeiten, Ausnahmen, Zahlen, Garderobe, Erzählstand).
+- **Wer eine Art anders lesen will, ändert ihren Erzeuger**, nicht die Datenbank; danach `alle_notizen.sh`, dann baut sich die Datenbank beim nächsten Aufruf neu.
+- **Von Hand gepflegte Notizen** (Tag `handgepflegt`, derzeit nur Fürstin Rhiannon) werden nicht überschrieben; was in ihnen steht, fließt ebenfalls in die Datenbank.
+- **`pruefen_personen.py` bleibt unabhängig von der Datenbank:** Es prüft die Notizen gegen die Bände, also das Abgeleitete gegen die Quelle.
+
 | Skript | Was es tut | Aufruf im Ordner `Werkzeuge` |
 |---|---|---|
 | `personen.py` | liest alle Personenzeilen mit Name und Alter aus den Bänden (Fließtext `**Name (Alter), Rolle** — …`, Paare `**Vorname (Alter) und Vorname Nachname (Alter), …**`, Listen `- **Name (Alter)**, … — …`, Tabellen mit den Spalten `Name` und `Alter` und Tabellenzellen wie `Wehrführer Name (Alter)`) und schreibt `personen.json`; meldet Namen, die in mehreren Bänden stehen, und Namen mit verschiedenem Alter | `python3 personen.py` |
