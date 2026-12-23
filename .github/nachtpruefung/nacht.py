@@ -7,7 +7,7 @@
   nacht.py abschluss <vault>            # Stand (Commit, Fingerabdrücke) für die nächste Nacht festhalten
 
 Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge/):
-  konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
+  konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk; nur für Welten ohne eigene Namensdatenbank) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
   form.py (Tabellen, Codeblöcke, Abschnittsnummern, Kennungen) · abgleich.py (Stichwortnotiz gegen Quelle, Wohnort gegen Hausbuch)
 Eigene Prüfungen: Summen im Zahlenregister, doppelte Termine im Terminregister, doppelte Personen im ID-Register,
 wörtlich doppelte Sätze in verschiedenen Bänden.
@@ -40,6 +40,8 @@ TITEL = {
     'mehrdeutige_namen': ('Dopplung', 'gleicher Dateiname in mehreren Ordnern'),
     'alias_kollisionen': ('Dopplung', 'Alias zugleich Name oder Alias einer anderen Notiz'),
     'zaehler_abweichend': ('Fehler', 'Zähler im Namensregister weicht ab'),
+    'namensregister_veraltet': ('Fehler', 'Namensregister nicht auf dem Stand der Namensdatenbank'),
+    'datenbank_namen': ('Hinweis', 'Datenbankprüfung: Namen'),
     'ohne_registereintrag': ('Fehler', 'vergebener Name ohne Registereintrag'),
     'gesperrt_oder_drueber': ('Fehler', 'Name über der Obergrenze'),
     'voller_name_doppelt': ('Dopplung', 'voller Name doppelt vergeben'),
@@ -437,7 +439,10 @@ def lauf(vault, werkzeuge):
                     for p, n in v.items(): umfang[(welt, p)] += n
                 else:
                     for x in v: add(welt, k, x)
-        if hat_baende and any(f.startswith('Namensregister') for f in os.listdir(baende)):
+        # Welten mit eigener Namensdatenbank (Werkzeuge/namen_vorrat.json): Zähler und Register prüft die Weltdatenbank
+        # (Teil 6 Namen); die Kopie von namen.py zählt nur für Welten ohne (Simon, 23.12.2026)
+        eigene_namen = os.path.exists(os.path.join(wp, 'Werkzeuge', 'namen_vorrat.json'))
+        if hat_baende and not eigene_namen and any(f.startswith('Namensregister') for f in os.listdir(baende)):
             d, err = lauf_json([W('namen.py'), 'stand', vault, rel])
             if err: stoerungen.append(f'{welt} namen: {err}')
             for k in ('zaehler_abweichend', 'ohne_registereintrag', 'gesperrt_oder_drueber', 'voller_name_doppelt'):
@@ -469,8 +474,10 @@ def lauf(vault, werkzeuge):
                 spec.loader.exec_module(m); m.bauen(still=True)
                 for x in m.pruefen(): add(welt, 'weltdatenbank', x)
                 if hasattr(m, 'selbst'):   # Datenbankprüfung: die Datenbank prüft sich selbst (Simon, 22.12.2026)
-                    art = {'3': 'datenbank_verknuepfung', '4': 'datenbank_vollstaendig', '5': 'datenbank_geschichte'}
+                    art = {'3': 'datenbank_verknuepfung', '4': 'datenbank_vollstaendig', '5': 'datenbank_geschichte', '6': 'datenbank_namen'}
                     for st, teil, text in m.selbst():
+                        if teil.startswith('6') and text.startswith('Namensregister nicht auf dem Stand'):
+                            add(welt, 'namensregister_veraltet', text); continue
                         add(welt, 'datenbank_fehler' if st == 'F' else art.get(teil[:1], 'datenbank_vollstaendig'), f'{teil} · {text}')
             except Exception as e:
                 stoerungen.append(f'{welt} weltdatenbank: {e}')

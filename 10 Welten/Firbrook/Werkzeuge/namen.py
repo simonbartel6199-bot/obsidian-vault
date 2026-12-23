@@ -336,6 +336,18 @@ def schreiben(probe=False):
         print("Namensregister unverändert")
 
 
+def stand(c):
+    """Ist das Register auf dem Stand der Namensdatenbank? Liste der Befunde (leer, wenn ja)."""
+    z = zaehler(c); soll = register_text(z) + "\n" + zahlen_text(c, z) + "\n"
+    ist = open(REGISTER, encoding="utf-8").read() if os.path.exists(REGISTER) else ""
+    if soll == ist: return []
+    a, b = ist.split("\n"), soll.split("\n")
+    import difflib
+    n = sum(1 for d in difflib.ndiff(a, b) if d[:2] in ("- ", "+ "))
+    return [f"Namensregister nicht auf dem Stand der Namensdatenbank ({n} Zeilen abweichend; von Hand geändert oder "
+            f"`alle_notizen.sh` nicht gelaufen; `python3 namen.py schreiben` schreibt es neu)"]
+
+
 # ------------------------------------------------------------------ Abfragen
 
 def _db():
@@ -595,5 +607,7 @@ if __name__ == "__main__":
         print("\n".join("- " + x for x in r) if r else "passt")
     elif a[0] == "neu":
         print(neu(a[1], _opt(a, "--rolle"), _opt(a, "--gruppe"), _opt(a, "--jahrgang")))
+    elif a[0] == "stand":
+        r = stand(_db()[1]); print("\n".join("- " + x for x in r) if r else "Namensregister auf dem Stand der Datenbank")
     elif a[0] == "befunde":
         bef = befunde(); print(f"{len(bef)} Befunde"); print("\n".join("- " + x for x in bef[:200]))

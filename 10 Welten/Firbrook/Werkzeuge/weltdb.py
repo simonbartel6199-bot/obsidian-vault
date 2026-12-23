@@ -3914,6 +3914,7 @@ def selbst():
     try:
         sys.path.insert(0, HIER); import namen as _N
         _N._VG_CACHE.clear(); _N.DOPPELT.clear()
+        for b in _N.stand(db): H(T, b)
         for b in _N.befunde(db): H(T, b.replace("Namen: ", ""))
         for a_, b_, n_ in _N.DOPPELT: H(T, f"{a_} und {b_} „{n_}“: dieselbe Person zweimal in der Datenbank (gezählt einmal)")
         na = db.execute("select count(*), sum(nachtrag_lebend + nachtrag_geschichte) from name where nachtrag_lebend + nachtrag_geschichte > 0").fetchone()
