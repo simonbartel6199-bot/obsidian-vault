@@ -20,13 +20,13 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
 - Im Winter darauf trägt er als erster Nordmann einen Klotz Holz auf den Burghügel zum Sonnenfeuer, und seitdem tun es alle.
 - 540 · Der Kornspeicher: Fürstin Litumara lässt neben der Halle den Kornspeicher mit den drei Schlüsseln bauen; im Winter davor brennt auf der Kuppe das erste Sonnenfeuer.
 - Heute: Burgherr ist Alwyn von Eporedor (*1962), Vorsitzender der Stiftung, der in der längsten Nacht das Sonnenfeuer entzündet; an Silvester steigt von den Wehrplatten das Feuerwerk der Stadt, mit seiner Frau Gwyneth (*1965), die die Geschäfte der Stiftung führt.
+- Abends hält Simon mit Ilan und Linus am Burgweg und in der Vorburg die Sicherheitswache für das Sonnenfeuer; Esme bringt ihm Punsch, bleibt bis zu ihrem Training an der Absperrung und schreibt ihm danach fünf Nachrichten, die er erst nachts mit „mütze war in der tasche“ beantwortet.
+- Rhiannon und Cilian bringen Heu an die Winterweide, Cilian taut die Tränke auf, repariert den Kessel in der Käserei und flickt abends Nualas Kugelschreiber, während Peadar das Winterfell der Hochlandrinder und die Herkunft des Sonnenfeuer-Holzes erklärt.
+- Justine macht an ihrem Ruhetag die Abrechnung, isst bei ihrem Vater Didier und verabredet mit ihm das Zuckerfenster für Montag nach Weihnachten, trinkt Kaffee bei Svea Dahl und lässt offen, ob sie zum Sonnenfeuer hinaufgeht.
 - Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
-- In der Wintersonnenwende 858 empfängt Fürst Litaviccos den Raben beim Sonnenfeuer, und für Ketil wird Wergeld gezahlt: ein Preis für ein Leben statt einer Rache.
-- Giles Coady (53), Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe — plant mit der Führungsgruppe jeden Einsatz, der mehr als eine Dienstgruppe braucht: das Derby der Pässe, den Weihnachtsmarkt, die Rennwochenenden und das Sonnenfeuer.
-- Olivier Hay (41), Polizeihauptkommissar, Einsatzplanung — rechnet für Giles Coady aus, wie viele Kräfte das Derby der Pässe, der Weihnachtsmarkt mit der Sperrung der Neustadt für Autos an den Adventswochenenden und das Sonnenfeuer brauchen, und fordert beim Präsidium an, was das Tal nicht selbst hat.
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Ketil]] · [[Giles Coady]] · [[Derby der Pässe]] · [[Olivier Hay]] · [[Neustadt]] · [[Winterturnier der Ritter]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Svea Dahl]] · [[Winterturnier der Ritter]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -68,8 +68,6 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
 - [[Stadtbuch]]
   - [[Stadtbuch#Entfernungen]]
   - [[Stadtbuch#Um 100 v. Chr. bis 1049 · Fürsten, Zoll und Nordmänner]]
-- [[Tagesblatt_Firbrook]]
-  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Dezember]]
 - [[Themenband_Kitas]]

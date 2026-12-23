@@ -73,6 +73,8 @@ Tabellen
   chronikzuordnung(geschehen, zeit, kapitel, strang)   Chronikzeile → Strang (Zeitfenster, Ort im Text, Strangname); None = ohne Strang
   oeffnung(id, name, regeln, text, band, anker)   Öffnungszeiten aus Bänden und Vollprofilen (Regeln als JSON: Tage, von, bis,
                                            Zeitraum wie advent oder april-oktober); dazu Eigenschaft ruhetag der Betriebe
+  name(name, rolle, klasse, herkunft, jahrgang, epoche, regional, nachtrag_lebend, nachtrag_geschichte)   Vorrat der Namen (namen_vorrat.json)
+  vergabe(person, name, klasse, lebend)   Vor- und Nachname jeder Person (namen.py), daraus die Zähler des Namensregisters
   halt(name, linien, stadtteil, x, y, benannt, art)   Haltestellenregister (Straßenbahn mit Lage, Passbusse)
   linie(linie, verkehr, weg, laenge, fahrzeit, takt, fahrzeug)   Straßenbahn, Bus, Bahn aus dem Themenband Nahverkehr
   linienhalt(linie, nr, halt, km, minute)   Linienweg als kürzeste Kette der Haltestellen einer Linie, Minute geschätzt
@@ -199,6 +201,8 @@ def bauen(still=False):
     create table linienhalt(linie text, nr int, halt text, km real, minute real);
     create table takt(verkehr text, linie text, tage text, von int, bis int, minuten int, text text);
     create table oeffnung(id text, name text, regeln text, text text, band text, anker text);
+    create table name(name text, rolle text, klasse text, herkunft text, jahrgang text, epoche text, regional int, nachtrag_lebend int, nachtrag_geschichte int);
+    create table vergabe(person text, name text, klasse text, lebend int);
     """)
     K = Kennungen(); dinge = {}; aliase = []; eig = []; bez = []
 
@@ -684,6 +688,21 @@ def bauen(still=False):
     c.executescript("""create index i_alias on alias(name); create index i_eig on eigenschaft(id);
                        create index i_bez_von on beziehung(von); create index i_bez_zu on beziehung(zu);
                        create index i_fund on fundstelle(id); create index i_ab on abschnitt(band, anker);""")
+    # Namen: Vorrat (namen_vorrat.json) und Vergabe je Person (namen.py; Simon, 23.12.2026: „Datenbank führt alles“)
+    try:
+        sys.path.insert(0, HIER); import namen as _N
+        _N._VG_CACHE.clear(); _N.DOPPELT.clear()
+        nt = []
+        for e in _N.eintraege():
+            na = next((x.get("nachtrag") for b in _N.vorrat()["bloecke"][e["block"]:e["block"] + 1] for x in b["namen"][e["pos"]:e["pos"] + 1]), None) or {}
+            nt.append((e["name"], e["rolle"], _N.klasse(e["rolle"]), e["herkunft"], e["jahrgang"], e["epoche"], int(e["regional"]),
+                       na.get("lebend", 0), na.get("historisch", 0)))
+        c.executemany("insert into name values (?,?,?,?,?,?,?,?,?)", nt)
+        vg, _ = _N.vergaben(c)
+        c.executemany("insert into vergabe values (?,?,?,?)", [(pid, t, kl, int(le)) for pid, n_, teil, t, kl, le in vg])
+        c.execute("create index i_vergabe on vergabe(name, klasse)"); c.execute("create index i_name on name(name)")
+    except Exception as e:
+        print(f"Namen nicht eingelesen: {e}")
     c.execute("insert into meta values ('gebaut', ?)", (dt.datetime.now().isoformat(timespec="seconds"),))
     c.commit(); c.close(); os.replace(tmp, DB); K.sichern()
     if not still:
@@ -2233,10 +2252,18 @@ _VG = None
 
 
 def vornamen_geschlecht():
-    """Vorname → "w" oder "m" aus dem Namensregister (Abschnitte „Vornamen weiblich“ und „Vornamen männlich“)."""
+    """Vorname → "w" oder "m" aus dem Vorrat der Namen (namen_vorrat.json; Rollen vorname_w, vorname_m),
+    sonst aus dem Namensregister (Abschnitte „Vornamen weiblich“ und „Vornamen männlich“)."""
     global _VG
     if _VG is not None: return _VG
     _VG = {}; art = None
+    try:
+        sys.path.insert(0, HIER); import namen as _N
+        for e in _N.eintraege():
+            if e["rolle"] in ("vorname_w", "vorname_m"): _VG.setdefault(e["name"], e["rolle"][-1])
+        if _VG: return _VG
+    except Exception:
+        pass
     for z in _lies(os.path.join(B, "Namensregister_neutral.md")).split("\n"):
         if z.startswith("## "): art = "w" if "Vornamen weiblich" in z else "m" if "Vornamen männlich" in z else None; continue
         if not art: continue
@@ -3380,7 +3407,7 @@ def _veraltet():
     t = os.path.getmtime(DB)
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
               glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
-              [os.path.join(HIER, "ergebnisse_2026_27.json")]
+              [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json")]
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -3722,7 +3749,8 @@ ABSCHNITT_ARBEIT = ("Bei den Stadtwerken", "Motorsport")   # Abschnitte des Buch
 
 def selbst():
     """Datenbankprüfung: die Datenbank prüft sich selbst. → [(stufe, teil, text)], stufe F (Fehler) oder H (Hinweis).
-    Teile (Simon, 22.12.2026): 1 Links, 2 Werkzeuge (Fehler); 3 Verknüpfungen, 4 Vollständigkeit, 5 aus der Geschichte (Hinweise)."""
+    Teile (Simon, 22.12.2026): 1 Links, 2 Werkzeuge (Fehler); 3 Verknüpfungen, 4 Vollständigkeit, 5 aus der Geschichte (Hinweise);
+    6 Namen (Simon, 23.12.2026; Hinweise aus namen.befunde)."""
     db = verbindung(); out = []
     F = lambda teil, t: out.append(("F", teil, t)); H = lambda teil, t: out.append(("H", teil, t))
     ids = {r[0] for r in db.execute("select id from ding")}
@@ -3880,6 +3908,18 @@ def selbst():
                 gemeldet.add(nm); H(T, f"„{nm}“ ({wo}): Betrieb in keinem Band (Rückspeisung: zuständiger Viertel- oder Ortsband)")
     for b in erzaehlstand_pruefen() if "erzaehlstand_pruefen" in globals() else []:
         if "ohne Zuordnung" in b: H(T, b)
+
+    # 6 · Namen (Simon, 23.12.2026): Namen der Personen gegen den Vorrat, Obergrenze, Nähe, doppelt angelegte Personen
+    T = "6 Namen"
+    try:
+        sys.path.insert(0, HIER); import namen as _N
+        _N._VG_CACHE.clear(); _N.DOPPELT.clear()
+        for b in _N.befunde(db): H(T, b.replace("Namen: ", ""))
+        for a_, b_, n_ in _N.DOPPELT: H(T, f"{a_} und {b_} „{n_}“: dieselbe Person zweimal in der Datenbank (gezählt einmal)")
+        na = db.execute("select count(*), sum(nachtrag_lebend + nachtrag_geschichte) from name where nachtrag_lebend + nachtrag_geschichte > 0").fetchone()
+        if na and na[0]: H(T, f"{na[0]} Namen mit Nachtrag ({na[1]} Träger ohne Personeneintrag in der Datenbank; `python3 namen.py nachtrag-liste`)")
+    except Exception as e:
+        F("2 Werkzeuge", f"Namen nicht geprüft ({e})")
     return out
 
 
@@ -3891,7 +3931,7 @@ def selbst_bericht(pfad=None):
               f"# Datenbankprüfung Firbrook ({heute_})", "",
               "*Erzeugt von `Werkzeuge/weltdb.py selbst`. Fehler: Links und Werkzeuge. Hinweise: Verknüpfungen, Vollständigkeit, Ergänzungen aus der Geschichte. Geändert wird nichts.*", "",
               "| Teil | Fehler | Hinweise |", "|---|---|---|"]
-    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte"})
+    teile = sorted({x[1] for x in erg} | {"1 Links", "2 Werkzeuge", "3 Verknüpfungen", "4 Vollständigkeit", "5 Aus der Geschichte", "6 Namen"})
     for t_ in teile: zeilen.append(f"| {t_} | {sum(1 for x in f_ if x[1] == t_)} | {sum(1 for x in h_ if x[1] == t_)} |")
     for t_ in teile:
         z_ = [x for x in erg if x[1] == t_]

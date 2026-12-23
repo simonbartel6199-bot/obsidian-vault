@@ -21,7 +21,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - Heute: Zweimal die Woche ist Markt rund um Grahams Brunnen.
 - Grundriss: Der Platz ist ein halbes Oval: an der Ostseite eine gerade Kante von 100 m vor der Westfassade der Kathedrale, nach Westen ein Bogen mit 70 m Tiefe; zusammen rund 5.500 m².
 - Belag: Die ganze Fläche ist mit Natursteinpflaster belegt: hellgraues Kleinpflaster aus Kalkstein in Segmentbögen, die vom Brunnen aus nach außen laufen.
-- Brunnen: Mitten auf dem Platz steht ein barocker Brunnen.
+- Brunnen: Mitten auf dem Platz, in der Achse der Kathedrale ca. 29 m vor der geraden Kante, steht ein barocker Brunnen.
 - Die vier Jahreszeiten: Jede Figur ist ca. 2,2 m hoch, aus warmgelbem Sandstein, Gewänder und Krüge leicht farbig gefasst und vergoldet:
 - Frühling: eine junge Frau mit einem Kranz aus Krokussen im Haar und einem Lamm an der Seite.
 - Sommer: eine Schnitterin mit einer Garbe Gerste im Arm und der Sichel am Gürtel.
