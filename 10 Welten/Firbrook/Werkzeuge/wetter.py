@@ -114,7 +114,7 @@ def tag_rechnen(tag, zustand, fest):
             elif tl.startswith("tiefstwert") and wert is not None: d["tmax"] += wert - d["tmin"]; d["tmin"] = wert
             elif "°" in tl and wert is not None:
                 h = (f["uhrzeit"].hour + f["uhrzeit"].minute / 60) if f["uhrzeit"] else 14
-                temps.append((max(0, min(1, (math.sin((h - 9) / 24 * 2 * math.pi) + 1) / 2)), wert))
+                temps.append((tagesgang_anteil(tag, h), wert))
             elif "schneeregen" in tl: d["art"] = "Schneeregen"; d["mm"] = d["mm"] or 4.0; d["neu"] = d["neu"] or 1
             elif "schnee" in tl: d["art"] = "Schnee"; d["mm"] = d["mm"] or 6.0; d["neu"] = d["neu"] or 6; d["wolken"] = "bedeckt"
             elif "regen" in tl or "gewitter" in tl:
@@ -153,6 +153,29 @@ def tag_rechnen(tag, zustand, fest):
     d["hoehe"] = round(s); d["hoehe_v"] = round(v)
     return d
 
+
+
+_GANG = {}
+def tagesgang_anteil(tag, h):
+    """Anteil 0…1 zwischen Tiefst- und Höchstwert zur Uhrzeit h (Stunden, MEZ/MESZ). Am kältesten ist es, wenn die Sonne
+    am Hauptplatz über die Grate kommt, am wärmsten etwa 2½ Stunden nach dem Sonnenhöchststand, spätestens eine Viertelstunde
+    bevor sie hinter den Graten verschwindet; dazwischen steigt und fällt die Temperatur in Kosinusbögen."""
+    if tag not in _GANG:
+        import sonne
+        st = lambda t: int(t.split(":")[0]) + int(t.split(":")[1]) / 60
+        g = sonne.tagesgang(tag)["_min"]
+        mittag = (g["aufgang_von"] + g["aufgang_bis"]) / 120
+        a, b = sonne.zeiten("Hauptplatz", tag)
+        tmin_h = st(a) if a else g["aufgang_von"] / 60 + 1
+        tmax_h = mittag + 2.5
+        if b: tmax_h = min(tmax_h, st(b) - 0.25)
+        if tmax_h <= tmin_h + 1: tmax_h = tmin_h + 1
+        _GANG[tag] = (tmin_h, tmax_h)
+    tmin_h, tmax_h = _GANG[tag]
+    if tmin_h <= h <= tmax_h:
+        return (1 - math.cos(math.pi * (h - tmin_h) / (tmax_h - tmin_h))) / 2
+    lang = 24 - (tmax_h - tmin_h)
+    return (1 + math.cos(math.pi * ((h - tmax_h) % 24) / lang)) / 2
 
 def rechnen(bis_tag, start=None):
     start = start or dt.date(bis_tag.year if bis_tag.month >= 9 else bis_tag.year - 1, 9, 1)

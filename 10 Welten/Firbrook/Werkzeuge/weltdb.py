@@ -1877,7 +1877,8 @@ def wetter_am(tag, uhr=None, ort=None):
         if isinstance(uhr, str): hh, mi = uhr.split(":"); uhr = dt.time(int(hh), int(mi))
         h = uhr.hour + uhr.minute / 60
         import math
-        d["temp"] = round(d["tmin"] + (d["tmax"] - d["tmin"]) * max(0, min(1, (math.sin((h - 9) / 24 * 2 * math.pi) + 1) / 2)), 1)
+        import wetter as W
+        d["temp"] = round(d["tmin"] + (d["tmax"] - d["tmin"]) * W.tagesgang_anteil(tag, h), 1)
     return d
 
 
