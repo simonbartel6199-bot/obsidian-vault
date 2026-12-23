@@ -1263,7 +1263,7 @@ Er zieht die Decke bis ans Kinn und sieht noch einen Moment an die Decke, auf de
 *Café Justine, Litumaraplatz 4 · Dienstag, 22. Dezember 2026 · 8:00 Uhr*
 *Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Justine: Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr · Mira: 8 bis 18 Uhr Café*
 
-Um acht Uhr steht Justine seit drei Stunden in der Backstube, und das ganze Haus riecht nach Butter und Zimt. Das Blech mit den Schnecken ist eben aus dem Ofen gekommen, die Croissants liegen in drei Reihen unter dem Tuch, am Spülbecken wartet die Layer-Kette in ihrer Schale, und auf der Fensterbank über der Spüle hat der Frost Blätter an die Scheibe gemalt. Draußen hat es sechs Grad unter null, der Himmel über dem Litumaraplatz ist klar und blass, und über dem Burghügel steht noch ein dünner Rauchfaden vom Sonnenfeuer.
+Um acht Uhr steht Justine seit drei Stunden in der Backstube, und das ganze Haus riecht nach Butter und Zimt. Das Blech mit den Schnecken ist eben aus dem Ofen gekommen, die Croissants liegen in drei Reihen unter dem Tuch, am Spülbecken wartet die Layer-Kette in ihrer Schale, und auf der Fensterbank über der Spüle hat der Frost Blätter an die Scheibe gemalt. Draußen hat es zehn Grad unter null, der Himmel über dem Litumaraplatz ist klar und blass, und über dem Burghügel steht noch ein dünner Rauchfaden vom Sonnenfeuer.
 
 Vorne ist seit sieben aufgeschlossen. Die Lichterketten im Schaufenster brennen, die Vitrine ist halb gefüllt, und die Tür geht um zwei Minuten vor acht auf, mit der Glocke und einem Schwall Kälte.
 
@@ -1310,7 +1310,7 @@ Dann zieht Mira das Handy aus der Schürzentasche, hält es über das Blech, das
 *Blumen Pendleton, Ó-Ceallaigh-Straße 30 · Dienstag, 22. Dezember 2026 · 8:00 Uhr*
 *Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Esme: 8 Uhr Laden · Kira: 8 Uhr Laden*
 
-Die Lieferung steht seit sechs Uhr im Laden, und um acht sieht man ihr nur noch an, was sie angerichtet hat: Eimer mit Tannengrün in jeder Ecke, Christrosen auf der Theke, auf dem Boden eine Spur aus Nadeln und Wasser. Gegenüber leuchtet am Haupteingang des Krankenhauses der Baum mit seinen Lichtern, und vor dem Schaufenster hat der Frost einen Rand aus Eisblumen gezogen. Es sind sechs Grad unter null, der Himmel wird gerade hell, und aus dem Rohr an der Hauswand steigt Dampf.
+Die Lieferung steht seit sechs Uhr im Laden, und um acht sieht man ihr nur noch an, was sie angerichtet hat: Eimer mit Tannengrün in jeder Ecke, Christrosen auf der Theke, auf dem Boden eine Spur aus Nadeln und Wasser. Gegenüber leuchtet am Haupteingang des Krankenhauses der Baum mit seinen Lichtern, und vor dem Schaufenster hat der Frost einen Rand aus Eisblumen gezogen. Es sind zehn Grad unter null, der Himmel wird gerade hell, und aus dem Rohr an der Hauswand steigt Dampf.
 
 Esme steht am Arbeitstisch, in Leggings in Petrol, dem Cropped-Troyer und den Overknees, die Bikerjacke am Haken neben der Tür, die Creolen klimpern, wenn sie den Kopf bewegt. In der einen Hand hält sie die Reste eines Scones aus dem Café am Park, in der anderen ein Stück Draht, und mit beidem zusammen redet sie.
 
@@ -1332,7 +1332,7 @@ Am Kühlfach hängt der Zettel mit der Tagesliste, in Kiras eckiger Schrift: obe
 
 „Weil es immer stimmt.“ Kira schneidet das Band ab, mit einem einzigen Zug. „Der Kranz muss bis zehn fertig sein. Fang mit dem Grün an.“
 
-Esme legt den Scone auf den Tisch, wischt sich die Hände an der Hose ab, und es ist ihr nicht zu schwer anzumerken, dass sie müde ist. Sie nimmt den ersten Zweig, setzt ihn an den Ring und bindet ihn mit zwei Drehungen fest. Dann den nächsten, dann einen dritten, und die Worte kommen langsamer, bis sie ganz aufhören. Draußen geht die Sonne eben auf, ein flacher, oranger Streifen über den Dächern, und im Laden riecht es nach Harz und kaltem Wasser.
+Esme legt den Scone auf den Tisch, wischt sich die Hände an der Hose ab, und es ist ihr nicht zu schwer anzumerken, dass sie müde ist. Sie nimmt den ersten Zweig, setzt ihn an den Ring und bindet ihn mit zwei Drehungen fest. Dann den nächsten, dann einen dritten, und die Worte kommen langsamer, bis sie ganz aufhören. Draußen färbt sich der Himmel über den Graten orange, die Sonne selbst kommt erst später, und im Laden riecht es nach Harz und kaltem Wasser.
 
 Kira dreht das Schild an der Tür um. Ein Zweiglein aus dem Klostergarten liegt schon bereit, neben dem ersten Strauß für die Besucher.
 
