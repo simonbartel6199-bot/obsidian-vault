@@ -386,6 +386,7 @@ Hausnummern wechselseitig, links ungerade, rechts gerade, vom Ende zur Altstadtm
 | Friseur Brandt | Diviciacosstraße 22 |
 | Apotheke | Diviciacosstraße 26 |
 | Hausarztpraxis Dr. Bradshaw | Diviciacosstraße 28 |
+| Sportstudio Diviciacos | Diviciacosstraße 18 |
 | Firbrook Herald, Verlag und Redaktion | Diviciacosstraße 14 |
 | Schnitzerei Sartorius | Pilgerstraße 30 |
 | Steinöl-Manufaktur Morrison | Ölsiedergasse 27 |

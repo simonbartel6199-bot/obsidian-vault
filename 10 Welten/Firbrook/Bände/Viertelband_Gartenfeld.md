@@ -429,6 +429,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Kneipe Zum Kran | Idriskai 68 |
 | Radwerkstatt Jenkins | Lagerhausstraße 4 |
 | Der Haken | Lagerhausstraße 5 |
+| Fitness im Speicher | Lagerhausstraße 9 |
 | Zimmerei Moreau | Am Güterbahnhof 22 |
 | Spedition Lavoie | Am Güterbahnhof 8 |
 | Christbaumschmuck-Manufaktur Halvorsen | Am Güterbahnhof 4 |

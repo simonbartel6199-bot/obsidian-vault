@@ -28,5 +28,7 @@ die Gewerbestraße zwischen den Lagerhäusern
   - [[Viertelband_Gartenfeld#Gewerbe an der Bahn]]
   - [[Viertelband_Gartenfeld#Adressen]]
   - [[Viertelband_Gartenfeld#Die Treffpunkte]]
+- [[Themenband_Vereine_und_Sport]]
+  - [[Themenband_Vereine_und_Sport#6 · Sportstätten]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#3 · Gartenfeld]]
