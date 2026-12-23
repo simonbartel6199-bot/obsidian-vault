@@ -496,7 +496,7 @@ def bauen(still=False):
         k_ = st.lower(); ohne_ = re.sub(r"^(am|an der|auf der|im|in der|zum|zur|unter der) ", "", k_)
         return k_ in strassen or ohne_ in strassen or k_ in sr_strassen or k_ in adr_strassen or \
             bool(re.search(r"(straße|gasse|weg|allee)$", k_)) or bool(re.search(r"Adresse:?\**:?\s*$", davor))
-    adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b")
+    adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b(?![,.]\d)(?!\s*(?:km|m²|ha|%))")
     personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: -len(x[0]))
     wohnwort = re.compile(r"\b(wohnt|wohnen|wohnte|lebt|leben|Wohnort|zur Miete|Cottage|Dachwohnung|Wohnung)\b")
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?[,.*]")
@@ -767,7 +767,7 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
     personen = {a: i for a, i in aliase if i.startswith("FB-P") and " " in a}
     strassen = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art in ("straße", "platz")}
     vorhanden = {a: i for a, i in aliase if not i.startswith(("FB-P", "FB-T", "FB-A"))}
-    adr_rx = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b")
+    adr_rx = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b(?![,.]\d)(?!\s*(?:km|m²|ha|%))")
     gefunden = {}
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(datei)[:-3]
@@ -1959,7 +1959,7 @@ def karte_lesen(aliase, dinge):
     # Straßennamen, die auch ein Sammeleintrag des Gebäudeführers tragen („Diviciacosstraße“ = Straße und Häuserzeile): die Straße
     strasse = {a_: [i for i in ids if dinge[i][1] in ("straße", "platz")][0] for a_, ids in namen.items()
                if len(ids) > 1 and len([i for i in ids if dinge[i][1] in ("straße", "platz")]) == 1}
-    rx_adr = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b")
+    rx_adr = re.compile(r"\b([A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|allee|zeile|stieg|reihe|graben|gang|wall)) (\d{1,3}[a-z]?)\b(?![,.]\d)(?!\s*(?:km|m²|ha|%))")
     out = []; beschr = {}
     for m in re.finditer(r"(<(?:path|rect|text|circle|ellipse|polygon|polyline|line)\b[^>]*>(?:([^<]{1,80})</text>)?)\s*(?:<!--\s*(.*?)\s*-->)?", svg):
         tag, label, kom = m[1], m[2], m[3]
@@ -4013,10 +4013,11 @@ def selbst():
     for x_, y_, n_, s_ in hn_sr:
         if s_: nr[s_.lower()].add(n_)
     ohne_strasse = collections.defaultdict(list)
-    for i, n in db.execute("select id, name from ding where art='adresse' order by name"):
-        m = re.match(r"^(.*?)\s+(\d+\s?[a-z]?)$", n)
-        if not m: continue
-        st, h = m[1], m[2].replace(" ", ""); k_ = st.lower()
+    for i, n0 in db.execute("select id, name from ding where art='adresse' order by name"):
+      ms = re.match(r"^(\D*?)\s+(\d.*)$", n0)
+      if not ms: continue
+      for h in re.findall(r"\d+\s?[a-z]?\b", ms[2]):   # „Blandovikastraße 24, 26 und 28“ je Nummer
+        st = ms[1]; h = h.replace(" ", ""); k_ = st.lower(); n = f"{st} {h}"
         if k_ not in sr_s: ohne_strasse[st].append(h); continue
         g = _sr_nummer(st_sr, hn_sr, st, h)
         if not g:
