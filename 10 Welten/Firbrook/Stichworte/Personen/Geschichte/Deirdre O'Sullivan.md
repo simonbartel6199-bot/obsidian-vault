@@ -19,11 +19,11 @@ tags: [firbrook, stichwort, person, geschichte, entwurf]
 ## Stichworte
 - 2008–2017 · Deirdre O'Sullivan: Die frühere Spielerin aus den Amateurjahren trainiert die Mannschaft, führt sie 2012 in die WFC und übergibt 2017 an Corinne Moreau.
 - Deirdre O'Sullivan wird Trainerin
-- Aufstieg in die WFC unter Deirdre O'Sullivan, Tor von Mairi Sutherland; Gründung des Fanclubs The Signal Box
+- Aufstieg in die WFC unter Deirdre O'Sullivan, Tor von Mererid Sutherland; Gründung des Fanclubs The Signal Box
 - Deirdre O'Sullivan
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900]] · [[Mairi]] · [[Corinne Moreau]] · [[Mairi Sutherland]]
+- [[Firbrook Athletic 1900]] · [[Corinne Moreau]] · [[Mererid Sutherland]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball#Geschichte]]

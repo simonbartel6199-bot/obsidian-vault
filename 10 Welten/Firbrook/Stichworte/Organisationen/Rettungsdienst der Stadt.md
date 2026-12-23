@@ -59,7 +59,7 @@ tags: [firbrook, stichwort, organisation, entwurf]
 - [[Ngaio Parata]] (22) · NotSan in Ausbildung
 - [[Kaylee Pardy]] (23) · RettSan
 - [[Joaquín Peña]] (23) · Rettungshelfer
-- [[Gareth Prosser]] (58) · NotSan
+- [[Gwynfor Prosser]] (58) · NotSan
 - [[Owain Pugh]] (33) · RettSan
 - [[Nadia Rahimi]] (28) · NotSan
 - [[Mairead Rankin]] (46) · Wachleitung

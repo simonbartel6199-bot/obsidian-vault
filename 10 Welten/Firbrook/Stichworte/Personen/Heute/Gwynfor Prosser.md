@@ -10,7 +10,7 @@ organisation: ["[[Rettungsdienst der Stadt]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Gareth Prosser
+# Gwynfor Prosser
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 

@@ -36,9 +36,9 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 | Fahrzeug | Wer | Zahl |
 |---|---|---|
-| **Drehleiter** (Maschinist Drehleiter) | Linus Haddad · Henrik Jacobsen · Ilan Cohen · Pilar Ortega · Jonas Kern · Piotr Nowak · Lucien Gauthier | 7 |
+| **Drehleiter** (Maschinist Drehleiter) | Linus Haddad · Henrik Jacobsen · Ilan Cohen · Pilar Ortega · Adrian Kern · Piotr Nowak · Lucien Gauthier | 7 |
 | **Wechsellader und Wechsellader mit Kran** (Führerschein CE) | Mateo Gallagher · Ivar Holm · Miriam Katz · Leilani Kahale · Bjarne Iversen · Tiago Gomes · Ines Tavares | 7 |
-| **Ladekran** des Wechselladers mit Kran | Ivar Holm · Leilani Kahale · Jonas Kern | 3 |
+| **Ladekran** des Wechselladers mit Kran | Ivar Holm · Leilani Kahale · Adrian Kern | 3 |
 | **Drohne** im ELW 1 (Drohnenpilot) | Bao Tran · Clémence Fournier · Takumi Suzuki · Yusuf Aydın · Mila Horvat · Ellie Thornton | 6 |
 | **Gerätewagen Boot** (Bootsführer) | Tomás Herrera · Svea Johansson-Berg · Rangi Tamihana · Anna-Lena Hoffmann-Busch · Ömer Asaf Kılıç · Liv Paulsen-Wiese | 6 |
 
@@ -167,7 +167,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 - **Sakura Watanabe (26)**, seit 2019, 7 Jahre, Stufe 1, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Gefahrstoffe — klein, schmales Gesicht, schwarzer Bob; Bauzeichnerin im Bauamt, spricht am Funk ruhiger als jeder andere
 - **Malik Khalil-Becker (31)**, seit 2021, 5 Jahre, AL·EX 019, Oberfeuerwehrmann, Truppmann 2, Motorkettensäge — kräftig, breites Gesicht, kurze schwarze Locken; Physiklehrer am Schulzentrum, erklärt Rauchgasdurchzündungen mit Kaffeetassen
 - **Émilie Tremblay (24)**, seit 2020, 6 Jahre, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge — groß, sommersprossig, langer blonder Zopf; studiert auf Lehramt und kommt in den Semesterferien fast täglich
-- **Jonas Kern (38)**, seit 2013, 13 Jahre, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter, Ladekran — untersetzt, rundes Gesicht, Glatze unter der Wollmütze; Kranführer auf dem Bau, parkt jedes Fahrzeug zentimetergenau
+- **Adrian Kern (38)**, seit 2013, 13 Jahre, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge, Drehleiter, Ladekran — untersetzt, rundes Gesicht, Glatze unter der Wollmütze; Kranführer auf dem Bau, parkt jedes Fahrzeug zentimetergenau
 - **Imani Okonkwo-Lang (27)**, seit 2022, 4 Jahre, AL·EX 015, Oberfeuerwehrfrau, Truppmann 2, Motorkettensäge — schlank, ovales Gesicht, kurze Afrohaare; Hebammenstudentin, kam über Morag MacLeod
 - **Piotr Nowak (42)**, seit 2010, 16 Jahre, AL·EX 019, Oberlöschmeister, Truppführer, Maschinist, Drehleiter, Motorkettensäge — groß, kantiges Kinn, graublonder Bürstenschnitt; Gerüstbauer, hat keine Angst vor Höhe und sagt das oft
 - **Maisie Campbell (23)**, seit 2021, 5 Jahre, Stufe 1, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge — klein, rundes Gesicht, braune Locken; Konditorin in Kirchacker, Kuchen für die verlorenen Wetten der Wehrleiterin kommen oft von ihr

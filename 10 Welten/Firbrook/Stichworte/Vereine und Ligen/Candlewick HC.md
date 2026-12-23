@@ -54,7 +54,7 @@ Eishockeyverein der Stadt, Mannschaft Candlewick Ospreys; gegründet von früher
 - [[Jordan Leclair]] (32) · Center, erste Reihe
 - [[Oskar Lindahl]] (31) · Flügel, 1. Reihe
 - [[Finlay MacAulay]] (22) · Center, 4. Reihe
-- [[Ewan MacInnis]] (38) · Co-Trainer Verteidigung
+- [[Séafra MacInnis]] (38) · Co-Trainer Verteidigung
 - [[Rory MacKinnon]] (20) · Flügel, 4. Reihe
 - [[Callum MacPhee]] (21) · aus dem Tal (Glenhaven)
 - [[Kelsey Marchand]] (41) · Cheftrainerin, seit Beginn dieser Saison

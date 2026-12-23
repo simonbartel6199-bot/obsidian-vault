@@ -10,7 +10,7 @@ organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Jonas Kern
+# Adrian Kern
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 

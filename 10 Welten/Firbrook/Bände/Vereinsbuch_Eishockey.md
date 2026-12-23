@@ -202,7 +202,7 @@ Der Verein folgt der **50+1-Regel** nach deutschem Vorbild: Die Profimannschaft 
 |---|---|---|---|---|
 | **Kelsey Marchand** | 41 | Cheftrainerin, seit Beginn dieser Saison | Kanada, spielte in der höchsten nordamerikanischen Profiliga der Frauen, später Co-Trainerin in Nordamerika | klar, fordernd, spricht Fehler sofort und offen an; holt die Mannschaft aus der Komfortzone und verlangt in den engen Spielen Mut statt Sicherheit |
 | **Luc Pelletier** | 41 | Co-Trainer Angriff | Kanada, früherer Center | locker, laut an der Bande, holt die Spieler aus dem Kopf zurück aufs Eis |
-| **Ewan MacInnis** | 38 | Co-Trainer Verteidigung | aus Glenhaven, früherer Verteidiger der Ospreys | ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung |
+| **Séafra MacInnis** | 38 | Co-Trainer Verteidigung | aus Glenhaven, früherer Verteidiger der Ospreys | ruhig, kennt jede Schwäche des Vereins aus eigener Erfahrung |
 | **Tomáš Novák** | 49 | Torwarttrainer | Tschechien, früherer Torhüter | geduldig, arbeitet am liebsten allein mit seinen Torhütern auf dem leeren Eis |
 | **Saskia Brandt** | 35 | Athletiktrainerin | Deutschland | streng, fröhlich, unerbittlich im Kraftraum |
 | **Owen Pike** | 29 | Videoanalyst | Kanada | nachtaktiv, schneidet jeden Gegner in Szenen, bevor der Bus losfährt |

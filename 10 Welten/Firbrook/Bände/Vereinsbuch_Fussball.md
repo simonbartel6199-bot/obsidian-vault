@@ -578,9 +578,9 @@ Weniger international als bei den Männern: die meisten aus dem Tal und den Nach
 | Nr. | Name | Position | Alter | Herkunft | Aufhänger |
 |---|---|---|---|---|---|
 | 6 | **Megan Hargreaves** | defensives Mittelfeld | 29 | Engländerin | Lehrerin; räumt vor der Abwehr ab |
-| 8 | **Mairi Sutherland** (VK) | zentrales Mittelfeld | 30 | aus Firbrook, Unterstadt | seit 2012 dabei, schoss mit 16 das Tor zum Aufstieg in die WFC; Försterin im Stadtwald, im Spiel unermüdlich |
+| 8 | **Mererid Sutherland** (VK) | zentrales Mittelfeld | 30 | aus Firbrook, Unterstadt | seit 2012 dabei, schoss mit 16 das Tor zum Aufstieg in die WFC; Försterin im Stadtwald, im Spiel unermüdlich |
 | 10 | **Sorcha Kavanagh** | Spielmacherin | 24 | Irin | beste Vorlagengeberin der WFC 2024 |
-| 14 | **Seren Gwynne** | offensives Mittelfeld | 22 | Waliserin | wechselte für das Studium ins Tal |
+| 14 | **Aderyn Gwynne** | offensives Mittelfeld | 22 | Waliserin | wechselte für das Studium ins Tal |
 | 16 | **Bryony Ashby** | linkes Mittelfeld | 27 | Engländerin | Bäckerin, bringt jeden Spieltag Bannocks in die Kabine |
 | 17 | **Clémence Roussel** | zentrales Mittelfeld | 26 | Französin | kam mit der Cheftrainerin aus Frankreich |
 | 18 | **Yui Tanaka** | rechtes Mittelfeld | 22 | Japanerin | schnellste Spielerin im Kader |
@@ -611,7 +611,7 @@ Weniger international als bei den Männern: die meisten aus dem Tal und den Nach
 | **WFC-Meisterschaft** | **2019** und **2024**; beide Male auf die Bewerbung um eine Lizenz der NFL Women verzichtet |
 | **Vizemeisterschaft WFC** | **6-mal** |
 | **Regionale Amateurligen** | **4** Titel vor 2012 |
-| **Rekordspielerin** | Mairi Sutherland, über **300** Pflichtspiele seit 2012 |
+| **Rekordspielerin** | Mererid Sutherland, über **300** Pflichtspiele seit 2012 |
 | **Rekordtorschützin** | Ama Owusu, Torschützenkönigin 2019 und 2024 |
 | **Zuschauerrekord** | **19.300** im Stadion, 2024 |
 | **Jüngste Spielerin** | Fiadh Nolan, Debüt mit 16 |
@@ -623,7 +623,7 @@ Weniger international als bei den Männern: die meisten aus dem Tal und den Nach
 | 1972 | Gründung der Frauenmannschaft durch Frauen von Bahnarbeitern |
 | 1970er–2000er | Amateurjahre auf dem Nebenplatz, vier regionale Titel |
 | 2008 | Deirdre O'Sullivan wird Trainerin |
-| 2012 | Aufstieg in die WFC unter Deirdre O'Sullivan, Tor von Mairi Sutherland; Gründung des Fanclubs The Signal Box |
+| 2012 | Aufstieg in die WFC unter Deirdre O'Sullivan, Tor von Mererid Sutherland; Gründung des Fanclubs The Signal Box |
 | 2013 | Mhairi McKinnon kommt in die Mannschaft |
 | 2017 | Corinne Moreau wird Cheftrainerin |
 | 2019 | erster Meistertitel der WFC; Mitgliederversammlung verzichtet auf die Bewerbung um die Lizenz |

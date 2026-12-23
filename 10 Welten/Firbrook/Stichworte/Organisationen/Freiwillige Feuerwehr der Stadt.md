@@ -79,7 +79,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - [[Miriam Katz]] (39) · Löschmeisterin
 - [[Seán Kavanagh]] (30) · Hauptfeuerwehrmann
 - [[Saoirse Kelly]] (22) · Oberfeuerwehrfrau
-- [[Jonas Kern]] (38) · Löschmeister
+- [[Adrian Kern]] (38) · Löschmeister
 - [[Malik Khalil-Becker]] (31) · Oberfeuerwehrmann
 - [[Soren Kjeldsen]] (37) · seit 2016, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge
 - [[Jarek Kowalczyk]] (25) · Hauptfeuerwehrmann

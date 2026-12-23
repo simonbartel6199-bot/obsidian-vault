@@ -53,7 +53,7 @@ Fußballverein der Stadt in der National Football League (NFL).
 - [[Eoin Gallagher]] (30) · linkes Mittelfeld
 - [[Thibault Garnier]] (31) · Franzose
 - [[Nathalie Gendron]] (47) · Vizepräsidentin, hauptamtlich, zuständig für die Finanzen des e. V
-- [[Seren Gwynne]] (22) · offensives Mittelfeld
+- [[Aderyn Gwynne]] (22) · offensives Mittelfeld
 - [[Megan Hargreaves]] (29) · defensives Mittelfeld
 - [[Gonzalo Herrera]] (48) · Cheftrainer
 - [[Lars Holm]] (30) · Linksverteidiger
@@ -92,7 +92,7 @@ Fußballverein der Stadt in der National Football League (NFL).
 - [[Haruto Sato]] (22) · offensives Mittelfeld
 - [[Fergus Shaw]] (44) · Vorstand Sport
 - [[Rory Sinclair]] (30) · Linksaußen
-- [[Mairi Sutherland]] (30) · zentrales Mittelfeld
+- [[Mererid Sutherland]] (30) · zentrales Mittelfeld
 - [[Ronan Sweeney]] (20) · aus Glenhaven
 - [[Yui Tanaka]] (22) · rechtes Mittelfeld
 - [[Georgina Thornton]] (31) · hängende Spitze

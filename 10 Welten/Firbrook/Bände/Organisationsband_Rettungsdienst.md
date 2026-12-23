@@ -215,7 +215,7 @@ Jede Kraft hat ihren eigenen **Dienstplan**, der Monat für Monat aufgestellt wi
 | Garnet Squires | 50 | NotSan |  | NKTW Candlewick |
 | Kaylee Pardy | 23 | RettSan |  | NKTW Candlewick |
 | Valentina Rinaldi | 31 | NotSan | MIC | Rettungswache |
-| Gareth Prosser | 58 | NotSan |  | Rettungswache |
+| Gwynfor Prosser | 58 | NotSan |  | Rettungswache |
 | Elin Strand | 28 | NotSan |  | Rettungswache |
 | Emeka Adeyemi | 39 | NotSan |  | Rettungswache |
 | Malte Rickmers | 34 | NotSan |  | Rettungswache |
@@ -285,7 +285,7 @@ Jede Kraft hat ihren eigenen **Dienstplan**, der Monat für Monat aufgestellt wi
 | Ausbildung | Wer |
 |---|---|
 | **Praxisanleitung** | Catrin Lockwood, Fiona Dalton, Emeka Adeyemi, Rozenn Le Gall |
-| **Organisatorischer Leiter** | Gwendolyn Harcourt, Ruben Oakley, Mairead Rankin, Hemi Ngata, Gareth Prosser |
+| **Organisatorischer Leiter** | Gwendolyn Harcourt, Ruben Oakley, Mairead Rankin, Hemi Ngata, Gwynfor Prosser |
 
 ### Fortbildung
 

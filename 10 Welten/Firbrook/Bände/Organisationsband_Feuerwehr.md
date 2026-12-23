@@ -377,7 +377,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Sakura Watanabe | 26 | Hauptfeuerwehrfrau | Truppführerin | Gefahrstoffe | ja |  |
 | Malik Khalil-Becker | 31 | Oberfeuerwehrmann | Truppmann 2 | Motorkettensäge |  |  |
 | Émilie Tremblay | 24 | Hauptfeuerwehrfrau | Truppführerin | Motorkettensäge |  | Studium, außerhalb der Semesterferien |
-| Jonas Kern | 38 | Löschmeister | Truppführer | Maschinist, Motorkettensäge, Drehleiter, Ladekran |  |  |
+| Adrian Kern | 38 | Löschmeister | Truppführer | Maschinist, Motorkettensäge, Drehleiter, Ladekran |  |  |
 | Imani Okonkwo-Lang | 27 | Oberfeuerwehrfrau | Truppmann 2 | Motorkettensäge |  |  |
 | Piotr Nowak | 42 | Oberlöschmeister | Truppführer | Maschinist, Drehleiter, Motorkettensäge |  |  |
 | Maisie Campbell | 23 | Hauptfeuerwehrfrau | Truppführerin | Motorkettensäge | ja |  |

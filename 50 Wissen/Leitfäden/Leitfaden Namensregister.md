@@ -44,6 +44,8 @@ erlaubt, nur nicht als Grundton.
 | 4 | **Ähnlichkeit** | auch klanglich zu nahe Namen werden gemieden, nicht nur identische |
 | 5 | **Obergrenze** | **höchstens fünf Vergaben je Name** im ganzen Projekt |
 | 6 | **Kein Bezug** | Träger desselben Namens stehen **in keiner Verbindung zueinander** |
+| 7 | **Ein Name je Zusammenhang** | ein Name möglichst nur einmal in seinem Zusammenhang: in der Geschichte einmal je Epoche, in der Gegenwart nur bei Personen, die nichts miteinander zu tun haben |
+| 8 | **Voller Name eindeutig** | Vor- und Nachname zusammen werden in der ganzen Welt **nur einmal** vergeben, für Gegenwart und Geschichte gemeinsam; Vor- und Nachnamen einzeln zählen weiter nach den Grundsätzen 4 bis 7. Ausnahme: ein Name, den eine Familie über Generationen weitergibt — bei beiden Personen festgehalten, mit Unterscheidung („der Ältere“ oder die Lebensjahre), im Ausnahmenregister |
 
 ### Zu Grundsatz 4 · Ähnlichkeit
 
@@ -185,7 +187,7 @@ von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 ## 6 · Checkliste
 
 - [ ] Hat die Welt ihre eigene Namensdatenbank?
-- [ ] Trägt das Register die sechs Grundsätze als Kurzfassung im Kopf?
+- [ ] Trägt das Register die acht Grundsätze als Kurzfassung im Kopf?
 - [ ] Wurde der Name mit der Datenbank vorgeschlagen und geprüft?
 - [ ] Stand ein neuer Name zuerst im Vorrat?
 - [ ] Passt der Vorname zum Geburtsjahr?
@@ -201,9 +203,9 @@ von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 ## Fertig
 
 Der Leitfaden Namensregister regelt Aufbau und Vergabe aller Namen einer Welt — den
-Grundsatz, dass die Welt besser sein darf als die Realität, die sechs Grundsätze Mischung,
-Jahrgang, Kombination, Ähnlichkeit, Obergrenze von fünf Vergaben und kein Bezug zwischen
-gleichnamigen Trägern, den Aufbau nach Geschlecht, Jahrgang, Herkunftsart und
+Grundsatz, dass die Welt besser sein darf als die Realität, die acht Grundsätze Mischung,
+Jahrgang, Kombination, Ähnlichkeit, Obergrenze von fünf Vergaben, kein Bezug zwischen
+gleichnamigen Trägern, ein Name je Zusammenhang und voller Name eindeutig, den Aufbau nach Geschlecht, Jahrgang, Herkunftsart und
 Sondergruppen, den Zähler aus der Namensdatenbank, getrennt für Lebende und Geschichte,
 mit Sperre bei fünf, die eigene Namensdatenbank jeder Welt, den Vergabeweg in sechs
 Schritten mit der Datenbank, die erzeugte Zahlentabelle und eine Checkliste.
