@@ -3471,8 +3471,12 @@ def _sr_nummer(strassen_sr, hausnummern, st, h, r=40):
     """Lage der Hausnummer h an der Straße st nach dem Straßenregister: zuerst die zugeordnete Nummer, sonst eine Nummer h
     ohne Zuordnung höchstens r m vom Straßenverlauf (die Ketten des Registers lassen 824 Nummern offen). None, wenn keine."""
     k = st.lower()
+    def gleich(n):   # Kartennummer „13–14“ deckt 13 und 14
+        if n == h: return True
+        r = re.match(r"^(\d+)[–-](\d+)$", str(n)); z = re.match(r"^\d+", h)
+        return bool(r and z and int(r[1]) <= int(z[0]) <= int(r[2]))
     for x, y, n, s_ in hausnummern:
-        if n == h and s_ and s_.lower() == k: return (x, y, "zugeordnet")
+        if gleich(n) and s_ and s_.lower() == k: return (x, y, "zugeordnet")
     verl = next((v["verlauf"] for n, v in strassen_sr.items() if n.lower() == k), None)
     if not verl: return None
     best = None
