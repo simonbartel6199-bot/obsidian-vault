@@ -11,6 +11,9 @@ Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge
   form.py (Tabellen, Codeblöcke, Abschnittsnummern, Kennungen) · abgleich.py (Stichwortnotiz gegen Quelle, Wohnort gegen Hausbuch)
 Eigene Prüfungen: Summen im Zahlenregister, doppelte Termine im Terminregister, doppelte Personen im ID-Register,
 wörtlich doppelte Sätze in verschiedenen Bänden.
+Aus der technischen Prüfung von ChatGPT übernommen (ersetzt sie, 23.12.2026): JSON-/Python-Dateien unter Werkzeuge lesbar,
+Personen-IDs eindeutig, Alter im Vollprofil gegen Geburtsdatum und Weltjahr, „Sa/So“-Daten sind Wochenenden, Massen im
+Fuhrpark (Leergewicht + Nutzlast nicht über der zulässigen Gesamtmasse). Wikilinks prüft verlinkung.py.
 Liest das Ausnahmenregister jeder Welt mit: Befunde, deren Kennzeichen (Funkrufname, Nummer, Name, Alias, typ,
 Satzanfang) oder Prüfungstitel dort in der Spalte Element steht – bei passendem Band in der Dokumentspalte –, gelten als
 gedeckt; sie stehen im Bericht in einem eigenen Abschnitt und zählen nicht als offen.
@@ -61,6 +64,12 @@ TITEL = {
     'datenbank_vollstaendig': ('Hinweis', 'Datenbankprüfung: unvollständiger Eintrag'),
     'datenbank_geschichte': ('Hinweis', 'Datenbankprüfung: Ergänzung aus der Geschichte'),
     'werkzeugtest': ('Hinweis', 'Werkzeugtests: Ergebnis weicht vom erwarteten ab'),
+    # aus der technischen Prüfung von ChatGPT übernommen (23.12.2026)
+    'syntax': ('Fehler', 'JSON- oder Python-Datei lässt sich nicht lesen'),
+    'person_id_doppelt': ('Dopplung', 'Personen-ID mehrfach vergeben'),
+    'vollprofil_alter': ('Widerspruch', 'Alter im Vollprofil passt nicht zum Geburtsdatum'),
+    'wochenende_datum': ('Fehler', 'Sa/So-Datum ist kein Wochenende'),
+    'masse_bilanz': ('Fehler', 'Massen im Fuhrpark gehen nicht auf'),
 }
 ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
 
@@ -173,6 +182,114 @@ def saetze_doppelt(baende):
             if len(s.split()) >= 18:
                 sitz[s].add(f[:-3])
     return [{'satz': s[:140] + '…', 'baende': sorted(b)} for s, b in sitz.items() if len(b) > 1]
+
+
+# ---------- aus der technischen Prüfung von ChatGPT übernommen (23.12.2026)
+def syntax(wp):
+    """JSON- und Python-Dateien unter Werkzeuge der Welt müssen sich lesen lassen."""
+    import ast
+    out, wz = [], os.path.join(wp, 'Werkzeuge')
+    for root, dirs, files in os.walk(wz):
+        dirs[:] = [d for d in dirs if d not in ('Backup', '__pycache__') and not d.startswith('.')]
+        for f in sorted(files):
+            if not f.endswith(('.json', '.py')):
+                continue
+            p = os.path.join(root, f)
+            try:
+                t = open(p, encoding='utf-8').read()
+                json.loads(t) if f.endswith('.json') else ast.parse(t)
+            except Exception as e:
+                out.append({'datei': os.path.relpath(p, wp), 'fehler': str(e)[:160]})
+    return out
+
+
+def person_ids(wp):
+    """Jede ID im Personenregister nur einmal."""
+    p = os.path.join(wp, 'Werkzeuge', 'personen_ids.json')
+    if not os.path.exists(p):
+        return []
+    c = collections.Counter(r.get('id') for r in json.load(open(p, encoding='utf-8')).get('personen', []))
+    return [{'nummer': k, 'eintraege': n} for k, n in c.items() if k and n > 1]
+
+
+def weltjahr(baende):
+    p = os.path.join(baende, 'Rahmenfestlegung.md')
+    m = re.search(r'Weltjahr\D{0,15}(\d{4})', lesen(p)) if os.path.exists(p) else None
+    return int(m.group(1)) if m else None
+
+
+def vollprofil_alter(baende):
+    """Zeile Geburtsdatum der Vollprofile: Alter gegen Weltjahr (Geburtstag im Jahr noch nicht gehabt: ein Jahr weniger)."""
+    jahr, out = weltjahr(baende), []
+    if not jahr:
+        return out
+    for f in sorted(os.listdir(baende)):
+        if not (f.startswith('Vollprofil_') and f.endswith('.md')):
+            continue
+        for i, z in enumerate(lesen(os.path.join(baende, f)).splitlines(), 1):
+            if 'Geburtsdatum' not in z:
+                continue
+            m = re.search(r'(\d{4})\s*(?:·\s*(\d{1,3})\s*Jahr|\(\s*(\d{1,3})\s*\))', z)   # „1999 · 27 Jahre“ oder „1998 (28)“
+            if m:
+                b, a = int(m.group(1)), int(m.group(2) or m.group(3))
+                if a not in (jahr - b, jahr - b - 1):
+                    out.append({'dokument': f[:-3], 'zeile': i, 'geburtsjahr': b, 'alter': a, 'weltjahr': jahr})
+            break
+    return out
+
+
+SASO = re.compile(r'Sa/So\s+(\d{1,2})\.(?:(\d{1,2})\.)?/(\d{1,2})\.(\d{1,2})\.(\d{4})')
+
+
+def wochenenden(wp):
+    """„Sa/So 25./26.09.2027“ (auch über den Monatswechsel, „Sa/So 30.09./01.10.2028“): Samstag und Sonntag danach."""
+    out = []
+    for ordner in ('Bände', 'Erzählgrundlagen'):
+        d = os.path.join(wp, ordner)
+        if not os.path.isdir(d):
+            continue
+        for f in sorted(os.listdir(d)):
+            if not f.endswith('.md') or f.startswith('Vorbildband'):
+                continue
+            for i, z in enumerate(lesen(os.path.join(d, f)).splitlines(), 1):
+                for m in SASO.finditer(z):
+                    t1, m1, t2, m2, j = m.groups()
+                    try:
+                        a = dt.date(int(j) - (1 if m1 and int(m1) > int(m2) else 0), int(m1 or m2), int(t1))
+                        ok = a.weekday() == 5 and dt.date(int(j), int(m2), int(t2)) - a == dt.timedelta(days=1)
+                    except ValueError:
+                        ok = False
+                    if not ok:
+                        out.append({'dokument': f[:-3], 'zeile': i, 'termin': m.group(0)})
+    return out
+
+
+def kg(s):
+    return int(re.sub(r'\D', '', s))
+
+
+def massen(baende):
+    """Fuhrpark: Leergewicht über der zulässigen Gesamtmasse, oder Leergewicht + Nutzlast darüber.
+    Weniger ist erlaubt (die Nutzlast kann unabhängig begrenzt sein); bei „bis“ zählt der obere Wert."""
+    out = []
+    for f in sorted(os.listdir(baende)):
+        if not (f.startswith('Fuhrparkdokument') and f.endswith('.md')):
+            continue
+        for i, z in enumerate(lesen(os.path.join(baende, f)).splitlines(), 1):
+            for teil in (z.split('|') if z.startswith('|') else [z]):
+                t = teil.replace('*', '')
+                g = re.search(r'zulässige Gesamtmasse\s*(?:rund\s*)?([\d.]{3,})\s*kg', t)
+                if not g:
+                    continue
+                l = re.search(r'Leergewicht[^,;.]*?([\d.]{3,})\s*kg|([\d.]{3,})\s*kg leer', t)
+                n = re.search(r'Nutzlast\s*(?:rund\s*)?([\d.]{3,})\s*kg|([\d.]{3,})\s*kg Nutzlast', t)
+                leer = kg(l.group(1) or l.group(2)) if l else None
+                last = kg(n.group(1) or n.group(2)) if n else 0
+                gm = kg(g.group(1))
+                if leer and leer + last > gm:
+                    out.append({'dokument': f[:-3], 'zeile': i, 'fahrzeug': t.strip()[:60],
+                                'befund': f'{leer} kg leer' + (f' + {last} kg Nutzlast' if last else '') + f' > zulässige Gesamtmasse {gm} kg'})
+    return out
 
 
 # ---------- Ausnahmenregister
@@ -337,7 +454,12 @@ def lauf(vault, werkzeuge):
             for x in zahlenregister(baende): add(welt, 'zahlenregister_summe', x)
             for x in terminregister(baende): add(welt, 'termin_doppelt', x)
             for x in saetze_doppelt(baende): add(welt, 'satz_doppelt', x)
+            for x in vollprofil_alter(baende): add(welt, 'vollprofil_alter', x)
+            for x in massen(baende): add(welt, 'masse_bilanz', x)
         for x in personenregister(wp): add(welt, 'person_doppelt', x)
+        for x in person_ids(wp): add(welt, 'person_id_doppelt', x)
+        for x in syntax(wp): add(welt, 'syntax', x)
+        for x in wochenenden(wp): add(welt, 'wochenende_datum', x)
         wdb = os.path.join(wp, 'Werkzeuge', 'weltdb.py')
         if os.path.exists(wdb):   # Weltdatenbank der Welt: doppelt angelegte Dinge, abweichende Zahlen
             try:

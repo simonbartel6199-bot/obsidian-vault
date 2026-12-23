@@ -1,9 +1,8 @@
 name: Firbrook ChatGPT technische Prüfung
+# Nachts nicht mehr geplant (23.12.2026): Die Regeln laufen in der Nachtprüfung von Claude
+# (.github/nachtpruefung/nacht.py). Von Hand bleibt der Lauf möglich.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 0 * * *'
-    - cron: '0 1 * * *'
 permissions:
   contents: write
 concurrency:

@@ -1,5 +1,7 @@
 # Hybridprüfung Firbrook – Option B
 
+> **Abgelöst am 23.12.2026.** Die Regeln dieser Prüfung laufen jetzt jede Nacht in der Nachtprüfung von Claude (`.github/nachtpruefung/nacht.py`: `syntax`, `person_id_doppelt`, `vollprofil_alter`, `wochenende_datum`, `masse_bilanz`; Wikilinks über `verlinkung.py`). Der Workflow ist nicht mehr geplant, lässt sich aber von Hand starten.
+
 Unabhängige technische Prüfung mit Python-Standardbibliothek, ohne KI-API. Workflow manuell oder täglich 02:00 Europe/Berlin (zwei UTC-Cron-Auslöser, Zeitzonenfilter; am Frühlingswechsel 01:00, am Herbstwechsel zweite 02:00). GitHub kann verzögern. Nur eigene technische Berichte werden geschrieben. Bei konkurrierenden Pushes schlägt der Push bewusst fehl; kein Force-Push. Claude bleibt unverändert.
 
 Start lokal aus Repository-Wurzel: python3 .github/chatgpt-kanonpruefung/pruefen.py --selftest und danach python3 .github/chatgpt-kanonpruefung/pruefen.py.
