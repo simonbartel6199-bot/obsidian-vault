@@ -184,7 +184,9 @@ def zerlege(name, idx=None):
 
 
 def lebend(c, pid):
-    """lebend: Alter oder Geburtsjahr in den Bänden; historisch: Zeitangabe oder keins von beiden."""
+    """lebend: Alter oder Geburtsjahr in den Bänden oder in der Liste `lebend` des Vorrats (Simons Festlegung);
+    historisch: Zeitangabe oder keins von beiden."""
+    if pid in vorrat().get("lebend", {}): return True
     return bool(c.execute("select 1 from eigenschaft where id=? and schluessel in ('alter','geburtsjahr') limit 1", (pid,)).fetchone())
 
 

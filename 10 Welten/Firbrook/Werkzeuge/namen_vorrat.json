@@ -25785,5 +25785,18 @@
   }
  ],
  "zahlen_text": "## 9 · Zahlen\n\n| | Register | davon vergeben |\n|---|---|---|\n| Vornamen weiblich | 1524 | 566 |\n| Vornamen männlich | 1553 | 631 |\n| Vornamen unisex | 129 | 4 |\n| Nachnamen (einfach) | 1491 | 890 |\n| Doppelvornamen und Doppelnachnamen | 565 | 17 |\n| Historische Namen | 191 | 105 |\n| Alte Familiennamen | 76 | 50 |\n\n**Vergeben insgesamt:** 1.309 lebende Personen (Stand 20.12.2026), gezählt über alle Bände, jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. Dazu vier Familien auf den Einzelhöfen (MacPherson, Munro, Boudreau, Lindberg), aus jeder eine Person auf dem Wochenmarkt benannt. Gesperrte Namen (Zähler 5): keine. Über fünf nur Familien nach Grundsatz 5: Bartel (6, Familie von Simon und Esme Bartel), MacPherson (6, Familie des MacPherson-Hofs), Thibodeau (7, davon vier in der Familie von Maëlle Thibodeau).\n",
- "entwurf": true
+ "entwurf": true,
+ "lebend": {
+  "FB-P-00046": "Catriona Basset · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00649": "Mairead Pryce · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00974": "Ruaridh Munro · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00013": "Ailsa Ramsden · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00110": "Henrik Strand · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00014": "Alasdair Napier · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00015": "Alastair MacGlashan · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-01286": "Augusta Powell · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00976": "Sheila Giffard · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-01067": "Clarisse Parent · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden",
+  "FB-P-00978": "Ronald Baird · Simon 23.12.2026: lebt heute, ohne Altersangabe in den Bänden"
+ }
 }
