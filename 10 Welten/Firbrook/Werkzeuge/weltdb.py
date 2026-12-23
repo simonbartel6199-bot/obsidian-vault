@@ -4008,7 +4008,7 @@ def selbst():
     for n_, q_, t_, pk in db.execute("select strasse, quelle, teil, punkte from strassenverlauf order by strasse, teil"):
         st_sr.setdefault(n_, {"quelle": q_, "verlauf": []})["verlauf"].append(json.loads(pk))
     hn_sr = list(db.execute("select x, y, nummer, strasse from hausnummer"))
-    sr_s = {n_.lower() for n_ in st_sr}
+    sr_s = {n_.lower() for n_ in st_sr} | {s_.lower() for *_, s_ in hn_sr if s_}   # auch Plätze ohne Verlauf, deren Nummern zugeordnet sind
     nr = collections.defaultdict(set)
     for x_, y_, n_, s_ in hn_sr:
         if s_: nr[s_.lower()].add(n_)
