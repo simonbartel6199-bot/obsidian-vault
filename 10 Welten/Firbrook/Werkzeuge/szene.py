@@ -147,6 +147,9 @@ def uhr(m):
     return f"{m // 60}:{m % 60:02d} Uhr" if m % 60 else f"{m // 60} Uhr"
 
 
+VARIANTEN = {}   # je Vorname: [ganze Angabe, was gerade läuft, nächster Termin] der letzten Ereigniszeile (für die Kapitelprüfung)
+
+
 def ereigniszeile(t, figs):
     """*Öffentlich: nächster öffentlicher Termin · Vorname: nächster Termin · …* – je Abschnitt, ab der Uhrzeit des Abschnitts.
     Öffentlich zählt nicht, was jeden Tag stattfindet (Glockenspiel, Laufendes); persönlich zählt nur, was eine Uhrzeit hat oder
@@ -166,7 +169,7 @@ def ereigniszeile(t, figs):
             mm = re.match(r"^\| (\d+) \|", z)
             if mm: fenster[int(mm[1])] = re.sub(r" \(ST-\d+\)", "", SG_zellen(z)[1].strip())
     namen = {f["name"]: vorname(f) for f in figs}
-    oeff = None; pers = {}
+    oeff = None; pers = {}; lauf = {}; lauf_was = {}; pers_was = {}
     for k, tg in enumerate(tage):
         tag = d + dt.timedelta(days=k)
         kand = []
@@ -181,9 +184,10 @@ def ereigniszeile(t, figs):
                 if not nx or nx["beginn"].date() != tag: continue
                 beg = nx["beginn"].hour * 60 + nx["beginn"].minute; x = dict(x, was=f"{nx['name']} ({nx['serie']})")
             if k == 0:
-                if beg is not None and beg < hm: continue   # was genau jetzt beginnt, zählt noch
+                laeuft = x["quelle"] != "Stadt" and beg is not None and z and z[1] > hm   # persönlicher Termin, der gerade läuft
+                if beg is not None and beg < hm and not laeuft: continue   # was genau jetzt beginnt, zählt noch
                 if beg is None and not (x["quelle"] == "Stadt" and (hm < 12 * 60 or "abend" in x["regel"].lower())): continue
-            kand.append((beg if beg is not None else 24 * 60, dict(x, _gegen=gegen)))
+            kand.append((beg if beg is not None else 24 * 60, dict(x, _gegen=gegen, _bis=z[1] if (k == 0 and beg is not None and beg < hm) else None)))
         for m, x in sorted(kand, key=lambda e: e[0]):
             vor = "" if k == 0 else WT[tag.weekday()] + " "
             was = re.split(r":\s|;", x["was"])[0].strip()   # nur am Doppelpunkt mit Leerzeichen kürzen, nicht in Uhrzeiten
@@ -193,16 +197,32 @@ def ereigniszeile(t, figs):
                 adv = next((y for y in tg if y is not x and y.get("abschnitt") == x.get("abschnitt") and "advent" in y["regel"].lower()
                             and y["was"].split()[0].rstrip(",") == erst), None)
                 if adv: was = re.split(r":\s|;", adv["was"])[0].strip()
+            # Zusätze für einen bestimmten Tag nur an diesem Tag zeigen
+            for wort, (mo, ta) in (("Heiligabend", (12, 24)), ("Silvester", (12, 31))):
+                if (tag.month, tag.day) != (mo, ta): was = re.sub(r",\s*(?:an|am|zu)\s+" + wort + r"[^,;]*", "", was)
             if was.startswith("Der lebendige Adventskalender") and tag.month == 12 and tag.day in fenster:
                 was = f"Adventsfenster: {fenster[tag.day]}"
             zeit = ("gegen " if x.get("_gegen") else "") + uhr(m) + " " if m < 24 * 60 and uhr(m).replace(" Uhr", "") not in was else ""
+            if x.get("_bis") is not None:   # läuft gerade: „Laden bis 18 Uhr“ statt der Anfangszeit
+                zeit = ""; was = re.sub(r"\s+geöffnet$", "", was)
+                if not re.search(r"\bbis\b", was): was = f"{was} bis {uhr(x['_bis'])}"
             text = f"{vor}{zeit}{was}".strip()
             if x["quelle"] == "Stadt":
                 woechentlich = re.match(r"(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|werktags|täglich)\b", x["regel"].lower())
                 if oeff is None and x["abschnitt"] != "Laufende Termine" and not woechentlich and (x["was"] not in taeglich or was.startswith("Adventsfenster")): oeff = text
+            elif x["abschnitt"] in namen and x.get("_bis") is not None:
+                if x["abschnitt"] not in lauf: lauf[x["abschnitt"]] = text; lauf_was[x["abschnitt"]] = x["was"]
             elif x["abschnitt"] in namen and x["abschnitt"] not in pers:
-                pers[x["abschnitt"]] = text
+                pers[x["abschnitt"]] = text; pers_was[x["abschnitt"]] = x["was"]
         if oeff and len(pers) == len(namen): break
+    # was gerade läuft, steht vor dem nächsten Termin: „Sprechstunde bis 12 Uhr, 14 Uhr Rollende Praxis“
+    VARIANTEN.clear()
+    for n in namen:
+        naechst = None if (n in lauf and pers_was.get(n) == lauf_was.get(n)) else pers.get(n)   # derselbe Termin am Folgetag zählt nicht
+        teile_n = [v for v in (lauf.get(n), naechst) if v]
+        if teile_n:
+            VARIANTEN[namen[n]] = [", ".join(teile_n)] + teile_n
+            pers[n] = ", ".join(teile_n)
     teile = [f"Öffentlich: {oeff or '–'}"] + [f"{namen[n]}: {pers[n]}" for n in namen if n in pers]
     return "*" + " · ".join(teile) + "*"
 

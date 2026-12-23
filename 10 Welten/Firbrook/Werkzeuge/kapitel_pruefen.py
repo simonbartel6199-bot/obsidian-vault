@@ -90,7 +90,8 @@ def main(pfad, abschnitt_tag=None):
                         fig = szene.figuren_lesen(name)
                         if fig and fig[0]["id"] != "?":
                             soll_p = szene.ereigniszeile(t2, fig).strip("*").split(" · ")[1:]
-                            if soll_p and soll_p[0] != teil.strip(): melde("H", nr(i1), f"Strang {n}: {name} laut Kalender „{soll_p[0]}“, im Text „{teil.strip()}“")
+                            erlaubt = [f"{name}: {v}" for v in szene.VARIANTEN.get(name, [])] or soll_p[:1]
+                            if soll_p and teil.strip() not in erlaubt: melde("H", nr(i1), f"Strang {n}: {name} laut Kalender „{soll_p[0]}“, im Text „{teil.strip()}“")
                 except Exception as e:
                     melde("H", nr(i1), f"Strang {n}: Ereigniszeile nicht gegen den Kalender geprüft ({e})")
         if m2:
