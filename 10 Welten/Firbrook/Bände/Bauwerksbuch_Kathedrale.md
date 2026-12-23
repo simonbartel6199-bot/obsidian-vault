@@ -76,7 +76,7 @@ Nachts ist die Kathedrale nicht angestrahlt. Sie leuchtet von innen heraus durch
 
 **Gliederung von West nach Ost.**
 - **Westbau:** **24 × 67 m**, nach außen eine Schauwand bis **ca. 56 m**, innen die Vorhalle von **ca. 63 × 22 m** in **drei** Jochen unter den Türmen.
-- **Langhaus:** **13** Joche zu **5,4 m**, **70,2 m** lang; das Mittelschiff (**18 m**) in Großjochen von **10,8 · 10,8 · 27 · 10,8 · 10,8 m**, je Seite **drei** Seitenschiffe von **7,5 m**.
+- **Langhaus:** **13** Joche zu **5,4 m**, **70,2 m** lang; das Mittelschiff (**18 m**) in Großjochen von **10,8 · 10,8 · 27 · 10,8 · 10,8 m**, je Seite **drei** Seitenschiffe von **7,5 m**; die mittleren und äußeren Seitenschiffe laufen neben der Vierung in einem Übergangsjoch von **4,5 m** bis an das Querhaus.
 - **Vierung:** **33 × 33 m**, so breit wie Mittelschiff und innere Seitenschiffe, an den Ecken abgeschrägt, darüber Tambour und Kuppel.
 - **Querhaus:** **24 m** breit, **99 m** lang, je Arm **drei** Joche, an den Enden Giebel mit Rosen.
 - **Chor:** gerader Chor **30 m**, Mittelraum **18 m**, je Seite ein Seitenschiff; daran das Chorhaupt (Radius **9 m**), der Umgang (**7,5 m**) und **fünf** halbrunde, offene Kapellen, in der Achse die Nikolauskapelle (**ca. 10 m**).
@@ -113,6 +113,7 @@ Nachts ist die Kathedrale nicht angestrahlt. Sie leuchtet von innen heraus durch
 | Langhaus, 13 Joche | 24–94,2 | −33,5 bis 33,5 | 70,2 × 67 |
 | Mittelschiff | 24–94,2 | −9 bis 9 | 18 |
 | Seitenschiffe innen / Mitte / außen | 24–94,2 | ±9 bis ±16,5 / ±16,5 bis ±24 / ±24 bis ±31,5 | je 7,5 |
+| Übergangsjoch der Seitenschiffe Mitte / außen | 94,2–98,7 | ±16,5 bis ±31,5 | je 4,5 × 15 |
 | Strebepfeiler des Langhauses | an jeder Jochgrenze | ±31,5 bis ±33,5 | je ca. 1,2 × 2 |
 | Vierung | 94,2–127,2 | −16,5 bis 16,5 | 33 × 33 |
 | Querhaus | 98,7–122,7 | −49,5 bis 49,5 | 24 × 99 |
