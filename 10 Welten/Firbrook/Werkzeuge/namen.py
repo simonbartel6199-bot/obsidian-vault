@@ -425,19 +425,38 @@ def _geruest(s):
     return re.sub(r"[aeiouy]", "", s)
 
 
+_KLANG = [set("aeiouyäöüéèàâêîôûëï"), set("vwf"), set("ckqg"), set("sz"), set("dt"), set("bp"), set("iy"), set("mn")]
+
+
+def _klangnah(p, q):
+    """Zwei Buchstaben, die beim Lesen leicht verwechselt werden: Vokal gegen Vokal, v/w/f, c/k/q/g, s/z, d/t, b/p, m/n."""
+    return p == q or any(p in g and q in g for g in _KLANG)
+
+
 def nah(a, b):
     """Zu nah beim Lesen, was man verwechselt (Leitfaden: Boyens/Boysen, Ketels/Ketelsen). Doppelte Buchstaben zählen
-    einfach (Jannis wie Janis). Zu nah: ein Buchstabe anders (Mairi/Mhairi, Evan/Ewan, Soren/Seren); zwei Buchstaben anders
-    bei gleicher Länge ab fünf, wenn die ersten drei Buchstaben oder die Folge der Mitlaute gleich sind (Garnet/Gareth, Jonas/Jannis, Boyens/Boysen; nicht Megan/Milan, Thabo/Tiago); oder der eine Name ist der Anfang des
-    anderen (Ketels/Ketelsen). Nicht mehr: gleicher Klang nach Kölner Phonetik allein (Bjarne/Bryony, Heinrich/Henrik,
-    Kiana/Kenji) und zwei Buchstaben bei verschiedener Länge (Marcel/Marisol, Matti/Mateo) (Simon, 23.12.2026)."""
+    einfach (Jannis wie Janis). Zu nah (Simon, 23.12.2026):
+    - ein Buchstabe mehr oder weniger (Mairi/Mhairi) oder ein Buchstabe getauscht, wenn beide ähnlich klingen
+      (Vokal gegen Vokal, v/w, s/z …: Evan/Ewan, Soren/Seren); nicht Iwan/Ilan;
+    - zwei Buchstaben anders bei gleicher Länge ab fünf, wenn sich die Namen nur in einem Buchstaben unterscheiden,
+      der Rest also nur umgestellt ist (Garnet/Gareth, Jonas/Jannis, Boyens/Boysen); nicht Aline/Aliza, Connor/Conall,
+      Megan/Milan, Thabo/Tiago;
+    - der eine Name ist der Anfang des anderen (Ketels/Ketelsen).
+    Nicht: gleicher Klang nach Kölner Phonetik allein (Bjarne/Bryony, Heinrich/Henrik, Kiana/Kenji) und zwei Buchstaben
+    bei verschiedener Länge (Marcel/Marisol, Matti/Mateo)."""
     if a == b or a[0].lower() != b[0].lower(): return False
     x, y = (re.sub(r"(.)\1", r"\1", s.lower()) for s in (a, b))
     if x == y: return True
     k = min(len(x), len(y))
     if k < 4: return False
-    if _lev(x, y) <= 1: return True
-    if len(x) == len(y) and k >= 5 and _lev(x, y) <= 2 and (x[:3] == y[:3] or _geruest(x) == _geruest(y)): return True
+    d = _lev(x, y)
+    if d == 1:
+        if len(x) != len(y): return True
+        p, q = next((p, q) for p, q in zip(x, y) if p != q)
+        return _klangnah(p, q)
+    if len(x) == len(y) and k >= 5 and d <= 2:
+        from collections import Counter
+        return sum((Counter(x) - Counter(y)).values()) <= 1
     return k >= 5 and abs(len(x) - len(y)) <= 3 and (x.startswith(y) or y.startswith(x))
 
 
