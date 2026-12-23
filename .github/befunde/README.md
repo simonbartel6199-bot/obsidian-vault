@@ -1,5 +1,7 @@
 # Befunde – gemeinsames Prüfsystem (Version 2.1)
 
+> **Abgeschaltet am 23.12.2026.** Die Nachtprüfung von Claude hat die technische Prüfung von ChatGPT übernommen; ein gemeinsamer Bericht wird nicht mehr gebraucht. Die geplante Aufgabe „Gemeinsamer Befundbericht“ ist ausgeschaltet, die Skripte bleiben liegen.
+
 Drei Ergebnisquellen aus zwei Prüfinstanzen prüfen denselben Kanon auf verschiedene Weise. Dieses
 Verzeichnis führt ihre Befunde in einem reproduzierbaren, nachvollziehbaren Bericht zusammen.
 Die unabhängigen Prüfungen bleiben unverändert: hier wird nur gelesen, nie korrigiert.
