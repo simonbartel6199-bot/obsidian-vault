@@ -297,7 +297,7 @@ Der Westbau ist der Eingang und die Schauseite der Kathedrale: ein Riegel von **
 
 ## Die übrigen Fassaden
 
-**Langhaus.** Es steigt in **vier** Stufen an: drei Seitenschiffe je Seite, darüber das Mittelschiff mit vierbahnigen Fenstern von **ca. 17 m** unter Wimpergen. An jedem der **13** Joche steht ein Strebepfeiler bis **ca. 32 m**, auf halbem Weg ein Zwischenpfeiler bis **ca. 34 m**; **drei** Strebebögen laufen von ihnen zum Mittelschiff. Jeder Pfeiler trägt eine Fiale und ein Tabernakel mit Figur. Die Seitenschiffe laufen bündig in den Westbau.
+**Langhaus.** Es steigt in **vier** Stufen an: drei Seitenschiffe je Seite, darüber das Mittelschiff mit vierbahnigen Fenstern von **ca. 13 m** unter Wimpergen. An jedem der **13** Joche steht ein Strebepfeiler bis **ca. 32 m**, auf halbem Weg ein Zwischenpfeiler bis **ca. 34 m**; **drei** Strebebögen laufen von ihnen zum Mittelschiff. Jeder Pfeiler trägt eine Fiale und ein Tabernakel mit Figur. Die Seitenschiffe laufen bündig in den Westbau.
 
 **Vierung und Kuppel.** An den **vier** Ecken der Vierung stehen schräg gestellte Strebetürme bis **ca. 72 m**, unten gotisch, oben mit barocken Voluten und Fialen; sie tragen den Schub der Kuppel. Darauf der Tambour (**52–77 m**), bis zu den Firsten ein geschlossener Unterbau, über den Dächern auf **ca. 62 m** die Attika mit ihren **24** Figuren, den Aposteln und Gestalten aus Prophetie und Weisheit, **24** Säulenpaaren, **24** Fenstern und Voluten mit Engeln. Die Kuppel aus grünem Kupfer (**ca. 36 m**) hat **24** vergoldete Rippen und **zwei** Reihen Gauben; die achteckige Laterne endet mit Kugel und Kreuz auf **106 m**.
 
