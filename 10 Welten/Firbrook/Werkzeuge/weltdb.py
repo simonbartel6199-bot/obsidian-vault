@@ -1386,18 +1386,32 @@ def raeume_lesen(ding, aliase, eig, bez, dinge, K):
         text = _lies(datei); band = os.path.basename(datei)[:-3]
         titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", text.split("\n", 1)[0]).split(",")[0].strip()
         haus = ziele.get(titel.lower())
-        bereich = ""
+        bereich = ""; kap = ""; gesehen = set(); tabelle = []   # tabelle: Räume der Flächentabellen (Kapitel 3)
+        def raum(name, fl, ber, besch=""):
+            i = K.hole("FB-R", f"{band}|{ber}|{name}")
+            ding(i, "raum", f"{name} ({titel})", band); gesehen.add(name.lower())
+            eig.extend(((i, "flaeche", fl), (i, "bereich", ber), (i, "beschreibung", besch[:500]), (i, "quelle", f"{band}#{ber}")))
+            for e in dict.fromkeys(re.findall(r"\*\*([^*]{2,40})\*\*", besch)): eig.append((i, "einrichtung", e))
+            if haus: bez.append((i, "liegt_in", haus, band))
         for z in text.split("\n"):
             h = re.match(r"^###\s+(.+?)\s*$", z)
             if h: bereich = h[1]; continue
-            if z.startswith("## "): bereich = ""; continue
-            m = re.match(r"^\*\*([A-ZÄÖÜ][^*,]{2,60}), ([\d.,]+) m²\.\*\*\s*(.*)$", z)
-            if not m: continue
-            i = K.hole("FB-R", f"{band}|{bereich}|{m[1]}")
-            ding(i, "raum", f"{m[1]} ({titel})", band)
-            eig.extend(((i, "flaeche", m[2]), (i, "bereich", bereich), (i, "beschreibung", m[3][:500]), (i, "quelle", f"{band}#{bereich}")))
-            for e in dict.fromkeys(re.findall(r"\*\*([^*]{2,40})\*\*", m[3])): eig.append((i, "einrichtung", e))
-            if haus: bez.append((i, "liegt_in", haus, band))
+            if z.startswith("## "): bereich = ""; kap = z; continue
+            # „**Diele, 12,0 m².**“ und „**Flur, 10,1 m²** (15,2 m² Grundfläche).“ (Simon, 24.12.2026: Befundliste Pläne)
+            m = re.match(r"^\*\*([A-ZÄÖÜ][^*,]{2,60}), (?:je )?([\d.,]+) m²\.?\*\*\s*(.*)$", z)
+            if m:
+                for n_ in re.split(r"\s+und\s+", m[1]) if " je " in z[:len(m[1]) + 12] else [m[1]]:
+                    raum(n_.strip(), m[2], bereich, m[3])
+                continue
+            # Flächentabellen in Kapitel 3: „| Hauswirtschaftsraum | 11,2 m² | …“; Raum ohne eigenen Absatz (Groppenstraße 14)
+            if z.startswith("| ") and kap.startswith(("## 3", "## 4", "## 5", "## 6")):
+                c_ = [x.strip() for x in z.strip().strip("|").split("|")]
+                n_ = re.sub(r"\s*\(.*?\)\s*$", "", re.sub(r"^\*[^*]+:\*\s*", "", c_[0])) if c_ else ""
+                fm = re.match(r"^([\d.,]+) m²", c_[1]) if len(c_) >= 2 else None
+                if fm and n_ and not c_[0].startswith("**") and n_ != "Raum" and "," not in n_ and n_[0].isupper():
+                    tabelle.append((n_, fm[1], bereich or kap[3:].strip()))
+        for n_, fl, ber in tabelle:
+            if n_.lower() not in gesehen: raum(n_, fl, ber)
 
 
 def gf_raeume_lesen(ding, aliase, eig, bez, dinge, K):
@@ -4076,6 +4090,7 @@ def selbst():
         fehlt_db, ohne = [], {}
         gefunden = set()
         for geb, gs, r, fl, wf in plan:
+            if r in ("Treppenloch", "Luftraum"): continue   # keine Räume
             k_ = _rn(r); wo = f"{(geb + ', ') if geb else ''}{gs}"
             kand = [b_ for b_ in buch if _gleich(k_, b_[0])]
             if kand:
@@ -4095,7 +4110,8 @@ def selbst():
         if fehlt_db: H(T, f"{band}: {len(fehlt_db)} Räume des Plans stehen im Buch, die Datenbank kennt sie nicht als Raum ({', '.join(fehlt_db[:8])}{' …' if len(fehlt_db) > 8 else ''})")
         plan_n = [_rn(r) for _, _, r, _, _ in plan]
         for k_, n, anker, _ in buch:
-            if n not in gefunden and not any(_gleich(k_, p_) for p_ in plan_n): H(T, f"{band}: {n} ({anker}) steht im Buch, der Plan hat keinen Raum dieses Namens")
+            mehrzahl = k_.endswith(("en", "n")) and any(p_.startswith(k_[:-2] if k_.endswith("en") else k_[:-1]) for p_ in plan_n)   # „Abkalbebuchten“ = „Abkalbebucht 1“, „Abkalbebucht 2“
+            if n not in gefunden and not mehrzahl and not any(_gleich(k_, p_) for p_ in plan_n): H(T, f"{band}: {n} ({anker}) steht im Buch, der Plan hat keinen Raum dieses Namens")
     # Maßangaben der Detailpläne (Burg, Rennstrecke) gegen ihr Bauwerksbuch
     for band, plan, name, a_, b_, txt_ in db.execute("select band, plan, name, a, b, text from planmass where band is not null"):
         btxt = " ".join(t for (t,) in db.execute("select text from abschnitt where band=?", (band,)))
