@@ -24,7 +24,7 @@
 |---|---|
 | **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
 | **Claude schlägt vor, als Entwurf** | Fahrgestell, Aufbau und Hersteller, wo der Organisationsband nur den Typ nennt; Ergänzungen der Beladung; Besonderheiten |
-| **Der Auftraggeber entscheidet** | die Freigabe; jede Änderung an Typ, Baujahr, Besatzung oder Beladung (sie beginnt im Organisationsband); ob Hersteller und Modell im Kanon stehen; ein Fahrzeug, das nicht in seinen Stellplatz passt |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Änderung an Typ, Baujahr, Besatzung oder Beladung (sie beginnt im Organisationsband); ein Fahrzeug, das nicht in seinen Stellplatz passt |
 
 ---
 
