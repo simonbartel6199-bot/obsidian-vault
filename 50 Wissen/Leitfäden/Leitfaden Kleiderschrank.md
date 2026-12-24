@@ -223,7 +223,7 @@ Dazu die Platzierungsübersicht als Tabelle: Sleeve → Arm links / Arm rechts �
 
 ---
 
-## 6a · In der Weltdatenbank *(Entwurf)*
+## 6a · In der Weltdatenbank
 
 **Jeder Kleiderschrank einer Welt wird von der Weltdatenbank gelesen** (Leitfaden
 Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
@@ -249,7 +249,7 @@ C6a).
 
 - Jedes Element in Teil 4 bis 8 hat Kennung, Titel und Beschreibung; Kleidung, Schuhe und Accessoires zusätzlich eine Markenzeile, sofern eine Marke erkannt wurde.
 - Die Kennung folgt dem Schema Kapitel · Kategorie · Eintrag.
-- Jedes Stück steht als fette Zeile mit Kennung und Titel, die Beschreibung darunter, und der Kopf nennt die Kennung der Figur (Abschnitt 6a). *(Entwurf)*
+- Jedes Stück steht als fette Zeile mit Kennung und Titel, die Beschreibung darunter, und der Kopf nennt die Kennung der Figur (Abschnitt 6a).
 - Jede Kategorie enthält mindestens zwei Einträge – sonst gehört das Stück in eine andere Gruppe.
 - Jede Farbe der Palette taucht mit ihrer Fundstelle in Teil 4, 5 oder 8 auf.
 - Die Farbpunkte im Titelblock entsprechen der Palette.

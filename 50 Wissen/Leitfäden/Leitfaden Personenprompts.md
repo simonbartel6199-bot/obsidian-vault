@@ -320,7 +320,7 @@ SCENE: [einmalige, aktive Szene]
 „pronounced" beschreiben exakt dieselben Proportionen wie die Quelle — nichts verstärkt,
 nichts abgeschwächt. Kein einziges steigerndes Adjektiv kommt vor.
 
-## 11a · In der Weltdatenbank *(Entwurf)*
+## 11a · In der Weltdatenbank
 
 **Prompts liest die Weltdatenbank nicht; ihre Grundlagen kommen aus ihr.** Die Figur wird
 über ihre Kennung bestimmt, die Körperbeschreibung aus Kapitel II ihres Vollprofils, das
@@ -339,7 +339,7 @@ sie führt. So beschreibt jeder Prompt dieselben Stücke, die auch in den Szenen
 - [ ] Jedes Detail bei dieser Perspektive, diesem Outfit und dieser Haltung tatsächlich sichtbar?
 - [ ] Kein verdecktes Tattoo, Piercing oder Schmuckstück erwähnt — auch nicht als verborgen?
 - [ ] OUTFIT im Wortlaut des Inventars?
-- [ ] Sind Figur und Stücke über ihre Kennungen aus der Datenbank bestimmt? *(Entwurf)*
+- [ ] Sind Figur und Stücke über ihre Kennungen aus der Datenbank bestimmt?
 - [ ] Keine Markennamen oder Logos?
 - [ ] SCENE aktiv, an den Alltag gebunden, im Set einmalig?
 - [ ] Haltung und Blick dynamisch, kein Posieren, kein Blick in die Kamera?
@@ -357,4 +357,4 @@ Figur selbst aber nicht geschönt wird, die sechs Bausteine in fester Reihenfolg
 wortwörtliche Körperbeschreibung mit angepassten veränderlichen Merkmalen und fester
 Merkmalsfolge, die Frisur aus dem Katalog, das Sichtbarkeitsprinzip, OUTFIT und SCENE,
 die Abschlusszeile, Sprache und Perspektive, Sonderregeln samt Nebenfiguren, Vorlage,
-Beispiel und Checkliste. Dazu kommt, was der Prompt aus der Weltdatenbank nimmt. *(Entwurf)*
+Beispiel und Checkliste. Dazu kommt, was der Prompt aus der Weltdatenbank nimmt.

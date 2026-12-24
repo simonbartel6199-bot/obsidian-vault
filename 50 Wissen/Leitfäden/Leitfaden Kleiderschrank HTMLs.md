@@ -153,7 +153,7 @@ Vor dem Ausliefern der Datei:
 
 ☐  Seite folgt der etablierten Projekt-Farbpalette und dem bestehenden Layout-Muster
 
-## 9a · In der Weltdatenbank *(Entwurf)*
+## 9a · In der Weltdatenbank
 
 **Die Seite liest die Weltdatenbank nicht; ihr Inventar kommt aus ihr.** Komplette und
 modulare Stücke werden mit Kennung und Titel aus dem Kleiderschrank der Figur genommen,
@@ -193,4 +193,4 @@ komplette und modulare Teile, die Paarungslogik ohne doppelte Kombination, die
 Kartenzahl, dynamische und einmalige Szenen ohne Kamerablick, die Verteilung von Frisuren,
 Schmuck und Schuhen nach dem Sichtbarkeitsprinzip, den Prompt je Karte nach dem Leitfaden
 Personenprompts, HTML und Design im Projektsystem mit eingebettetem JSON und
-Kopierfunktion, die Validierung und eine Kurzfassung des Ablaufs. Dazu kommt, woher das Inventar in der Weltdatenbank kommt. *(Entwurf)*
+Kopierfunktion, die Validierung und eine Kurzfassung des Ablaufs. Dazu kommt, woher das Inventar in der Weltdatenbank kommt.
