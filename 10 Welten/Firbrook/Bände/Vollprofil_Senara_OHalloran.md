@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Vollprofil von Senara O'Halloran (FB-P-01585) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** die Garderobe im Einzelnen (Kleiderschrank Senara O'Halloran), die Wechselwirkung mit anderen Figuren ([[Privates_Netz_Firbrook|Privates Netz]]), Familie und Freunde im Einzelnen ([[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]]) und das Haus im Einzelnen ([[Hausbuch_Kurstrasse_5|Hausbuch Kurstraße 5]]).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Senara OHalloran|Kleiderschrank Senara O'Halloran]]), die Wechselwirkung mit anderen Figuren ([[Privates_Netz_Firbrook|Privates Netz]]), Familie und Freunde im Einzelnen ([[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]]) und das Haus im Einzelnen ([[Hausbuch_Kurstrasse_5|Hausbuch Kurstraße 5]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
