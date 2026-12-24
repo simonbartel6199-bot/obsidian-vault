@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Buch der Villa in der Kurstraße 5 am Westende des Kurviertels: das Grundstück mit Remise und Garten, das Haus mit seinen Räumen.
 
-**Es regelt nicht:** die Bewohner selbst ([[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]], [[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]]), die Wagen in der Remise, die Senara fährt ([[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]) und die Firma O'Halloran · Bankett & Service *(offen)*.
+**Es regelt nicht:** die Bewohner selbst ([[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]], [[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]]), die Wagen in der Remise, die Senara fährt ([[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]) und die Firma ([[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn|O'Halloran · Bankett & Service]]).
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 

@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** die Kurzprofile der Menschen um Senara O'Halloran: ihre Eltern Mághnus und Bronagh O'Halloran, ihr Großvater Séarlas O'Halloran, ihr Freund Justin Bannerman und ihre Freunde Theodore Blackie, Ophélie Marchal, Shauna Molloy und Gaëtan Renaud.
 
-**Es regelt nicht:** Senara selbst ([[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]]), das Haus der Familie ([[Hausbuch_Kurstrasse_5|Hausbuch Kurstraße 5]]), die Firma O'Halloran · Bankett & Service *(offen)* und die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook|Privates Netz]]).
+**Es regelt nicht:** Senara selbst ([[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]]), das Haus der Familie ([[Hausbuch_Kurstrasse_5|Hausbuch Kurstraße 5]]), die Firma ([[Themenband_Wirtschaft_und_Handel#6 · Klosterbrunn|O'Halloran · Bankett & Service]]) und die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook|Privates Netz]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 

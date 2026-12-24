@@ -411,6 +411,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 - **Kurhotel**, im Besitz der Familie Fitz-Néel, Eigentümerin **Bérénice Fitz-Néel**, 34, Architektin; Direktorin **Amber Prescott**, 45, führt das Haus mit den Kuppelhauben gegenüber dem Nordtor des Parks, den Ballsaal und die Kurgäste, die Wochen bleiben; im Advent der Ball im großen Saal. Kurhaus, Badehaus und Trinkhalle leitet die Kurdirektorin Mirren Hargreaves.
 - **Pferdeomnibus**; Kutscher **Roy Crabtree**, 66, fährt von Mai bis September mit seinen zwei Kaltblütern vom Nordtor zum Kurpark und im Advent mit Decken und Laternen; die Pferde stehen in einer Scheune am Fionnánring.
 - **Studio am Kurpark**, Fitnessstudio mit Physiotherapie im Pavillon von 1905 gegenüber dem Kurhotel (ST-70): Laufbänder an den Bogenfenstern zur Kurstraße, Kurse unter der Laterne, Sauna unterm Dach. **Francine Royer**, 58, war zwanzig Jahre Physiotherapeutin im Badehaus und hat den Pavillon 2009 übernommen, als die Stadt ihn abgab; die Yogakurse am Morgen leitet sie selbst. Hier trainieren die Leute aus Klosterbrunn, Pflegekräfte und Ärztinnen vom Krankenhaus und Kurgäste mit Tageskarte.
+- **O'Halloran · Bankett & Service** in der Villa an der Kurstraße 5, seit 1900 der Bankettbetrieb der Kur: Bälle im Kurhaus, Konzertabende, Hochzeiten. **Mághnus O'Halloran**, 50, führt die Firma in vierter Generation, seine Frau **Bronagh**, 48, Küche und Personal. An Ballabenden rollen die Lieferwagen über den Lieferweg an der Remise, und vor der Festküche stehen die Aushilfen in Schwarz und Weiß.
 
 - **Am Kurpark**, eine helle Weinbar im Badehaus der Kuranlage, die Tische in der Loggia zum Park, im Sommer bis Mitternacht draußen. **Rodrigue Gingras**, 47, kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; im Winter schenkt er Eiswein aus Québec aus. Ab 16 Uhr.
 - **Isabeaus Bar** im Ostturm des Kurhotels, nach dem Silberpokal von Isabeau Fitz-Néel: still, mit Zeitungen und Whisky, für die, die reden wollen.
@@ -443,6 +444,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Am Mönchsufer | Mönchsufer 14 |
 | Am Kurpark | Kurstraße 3 (Badehaus) |
 | Studio am Kurpark (ST-70) | Kurstraße 4 |
+| O'Halloran · Bankett & Service | Kurstraße 5 |
 
 **Was lange bleibt und was wechselt.** Kloster, Brauerei, Klosterstube, Steinmetz und Friedhofsgärtnerei sind seit Generationen da und bleiben; das Café und der Blumenladen sind jünger, die Apotheke hat in zwanzig Jahren dreimal den Inhaber gewechselt.
 
@@ -460,6 +462,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | **Stadtverwaltung** | Ategnatastraße (ST-62) | rund **280** | gut vier Fünftel der 344 Stellen der Verwaltung; die übrigen in Rathaus, Bürgerbüro und auf den Betriebshöfen (Organisationsband Stadtverwaltung) |
 | **Rettungswache** | am Krankenhaus (ST-55) | rund **125** Köpfe | Organisationsband Rettungsdienst |
 | **Kur**: Kurhotel, Kurhaus, Badehaus, Trinkhalle | vor dem Westrand (ST-58 bis ST-60) | rund **120** | Hotel mit Ballsaal, Badebetrieb, Gastronomie, Gärtner des Parks |
+| **O'Halloran · Bankett & Service** | Kurstraße 5 | rund **10**, an großen Abenden bis zu rund 60 Aushilfen | Themenband Wirtschaft und Handel, Kapitel 6 |
 | **Kloster** | am Kanal (ST-30) | rund **60** Mönche, dazu rund **30** weltliche Kräfte in Laden, Café, Gästehaus, Brauhaus und Klosterstube | Bauwerksbuch Kloster |
 | **Pflegeheim** | am Krankenhaus | rund **70** | |
 | **Isla-Hochschule** | im Kloster | rund **40**: Dozentinnen und Dozenten, Bibliothek, Verwaltung | |
