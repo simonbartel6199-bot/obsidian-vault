@@ -222,10 +222,18 @@ Durchgang die Lücke und nimmt ihr die Wirkung.
 
 ## 9a · In der Weltdatenbank
 
-**Das öffentliche Netz liest die Weltdatenbank noch nicht.** Es schreibt in derselben
-Notation wie privates und örtliches Netz (`A ↔ B`, `A → B`), Personen mit vollem Namen wie
-in ihrer Personenzeile und Organisationen mit dem Namen ihres Bandes, damit es ohne
-Umschreiben gelesen werden kann, sobald es seinen Erzeuger bekommt.
+**Was die Weltdatenbank aus dem öffentlichen Netz liest** *(Entwurf)* (Leitfaden
+Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Fraktionen** | Tabelle `\| Fraktion \| Sitze \| Vorsitz \| Ausrichtung \|`, die Vorsitzenden mit Personenzeile | Fraktionen mit Sitzen, Ausrichtung und Vorsitz |
+| **Akteure** | Tabelle `\| Name \| Art \| Rolle im Netz \|` mit der Art des Akteurs (Mandat, Amt, Betrieb, Eigentum, Verband) | Art und Rolle im öffentlichen Netz an der Person, Organisation oder dem Betrieb |
+| **Achse** | Kopf fett `**G1 · Titel**`, dahinter auf Wunsch die Art kursiv `*(Versorgung)*`; darunter je Feld eine Zeile `- **Beteiligte:** …`, `- **Woran sie hängt:** …`, `- **Stabilität:** …`, `- **Wirkung:** …` | Achse mit fester Kennung, Ebene (die Überschrift darüber) und ihren Feldern |
+| **Beteiligte** | Personen, Fraktionen, Organisationen, Betriebe und Orte mit dem Namen, den die Datenbank kennt; Pfeile `A ↔ B`, `A → B` zwischen den Beteiligten, Teile getrennt durch `;` | Beteiligte der Achse und ihre Pfeile; die Pfeile gelten nicht als Duzen |
+| **Achsen zwischen den Ebenen** | Kopf `**Z1 · Stadt ↔ Ortsgemeinden**` mit Zeilen `- …` ohne Feldnamen | Beteiligte aus Kopf und Zeilen |
+
+**Wer als Beteiligter in der Datenbank fehlt,** bekommt seinen Eintrag in seinem Band (Betrieb im Orts- oder Themenband, Person mit Personenzeile); die Selbstprüfung meldet Achsen ohne zugeordnete Beteiligte.
 
 ---
 
@@ -245,6 +253,7 @@ Umschreiben gelesen werden kann, sobald es seinen Erzeuger bekommt.
 - [ ] Stehen „Zwischen den Ebenen" und „Bewusst offen gelassen" am Schluss?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Haben Personen und Organisationen ihre Namen wie in der Datenbank?
+- [ ] Hat jede Achse den Kopf mit Kennung und ihre Felder in der Form aus 9a? *(Entwurf)*
 
 ---
 
@@ -256,4 +265,4 @@ friedlich regiert werden darf, die Lesearbeit vor dem Schreiben, die Gliederung 
 Ebenen, den gemeinsamen Akteursblock mit markierten Doppelrollen, die in sich
 geschlossenen politischen Achsen, die wirtschaftlichen Achsen samt dem allgemeinen
 Abschnitt, wie Politik auf die Wirtschaft einer Ebene wirkt, den optionalen Ursprungsanker, die Verhältnisse
-zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommt, wie es für die Weltdatenbank geschrieben wird.
+zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das öffentliche Netz liest. *(Entwurf)*
