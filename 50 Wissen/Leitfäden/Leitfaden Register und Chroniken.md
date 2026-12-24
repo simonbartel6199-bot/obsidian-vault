@@ -14,20 +14,34 @@ Gebäudeführer samt Sammelliste (**Leitfaden Gebäudeführer**).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Worldbuilding, Abschnitt 6 (welche Register Pflicht sind); den Kopf des Registers, in das eingetragen wird |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `zahl "<Wort>"`, `termine JJJJ-MM-TT`, `geschichte "<Name>"`, `suche "<Wort>"`; vor jedem Eintrag prüfen, ob es ihn schon gibt |
+| **3 · Eintragen** | eine Zeile in der Form aus Abschnitt 6a, Spaltenköpfe und Reihenfolge unverändert; Chroniken nur mit dem, was im Text steht (Abschnitt 6) |
+| **4 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 7) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | neue Einträge in Zahlen-, Termin- und Ausnahmenregister; neue Register oder Chroniken mit ihrer Lesestelle |
+| **Claude trägt ohne Rückfrage ein** | Chronik- und Protokollzeilen zu bereits freigegebenem Text; Streichen von Erledigtem in den offenen Punkten |
+| **Der Auftraggeber entscheidet** | jede Ausnahme (Ausnahmenregister); jede Zahl, die eine Zahl in einem Band ändert; jede Formel eines Termins |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Register und Chroniken heißt das:** Der Kalender ist voll — Feste, Märkte,
 Konzerte, Vereinsabende, Saisonwechsel. Die Chronik hält fest, was gelingt, nicht nur,
 was schiefgeht.
-
-**Die drei Grenzen:** Konsistenz geht vor, aber nichts ist in Stein · fachliche
-Richtigkeit bleibt · Konflikt und Reibung bleiben erlaubt, nur nicht als Grundton.
 
 ---
 
@@ -55,7 +69,7 @@ Eintrag · keine Begründungen.
 | Register | Gegliedert nach | Je Eintrag |
 |---|---|---|
 | **Zahlenregister** | Sachgebiet | Wert · Einheit · Fundstelle im führenden Dokument |
-| **Terminregister** | Abschnitt 5 | Termin · Art · Formel oder Datum · Ort · Ausrichter |
+| **Terminregister** | Abschnitt 5 | Termin · Rahmen (Art und Formel oder Datum) · Ort · Ausrichter · Fundstelle |
 | **Ausnahmenregister** | Art der Ausnahme | Element · Dokument · verletzte Regel · Grund · Datum der Entscheidung |
 | **Dokumentverzeichnis** | Gruppe und Ebene | Dateiname · was es regelt · was nicht |
 | **Kennungsregister** | Organisation | Kennung · Fahrzeug oder Objekt · Standort |
@@ -167,6 +181,8 @@ Story-Chat bereits Geschriebenes wird nicht geändert.
 
 **Chroniken entstehen im Story-Chat** und werden dort fortgeschrieben.
 
+---
+
 ## 6a · In der Weltdatenbank
 
 **Jedes Register und jede Chronik wird von der Weltdatenbank gelesen** (Leitfaden
@@ -210,15 +226,12 @@ Lesestelle in der Datenbank.
 - [ ] Nennt jeder Chronikeintrag Datum, Beteiligte und berührte Dokumente?
 - [ ] Steht in der Chronik nur, was im Text steht?
 - [ ] Halten Spaltenköpfe, Datum, Uhrzeit und Kapitel die Form aus 6a ein?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Register und Chroniken regelt alle ordnenden Dokumente außer Namensregister
-und Gebäudeführer — den Grundsatz, dass die Welt besser sein darf als die Realität, die
-Eintragsregeln als Kurzfassung im Kopf jedes Registers, die sammelnden Register mit
-Gliederung nach Suchlogik und Feldern je Eintrag, die speisenden Register, die offenen
-Punkte mit Streichregel, das Terminregister mit vier Terminarten und der Formel als
-Normalfall, die Chroniken mit Pflichtverweis auf berührte Dokumente, die Formen, in denen die
-Weltdatenbank Register und Chroniken liest, und eine Checkliste.
+Ein Eintrag ist fertig, wenn er die Felder und die Form seines Registers hat, nichts
+begründet, was nicht hineingehört, und die Selbstprüfung der Weltdatenbank ohne Fehler
+läuft.

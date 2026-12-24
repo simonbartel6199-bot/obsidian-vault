@@ -16,21 +16,36 @@ Benennen niemand woanders nachschlagen muss.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden, vor allem die acht Grundsätze (Abschnitt 1) und den Vergabeweg (Abschnitt 4) |
+| **2 · Vorschlagen** | mit dem Namenswerkzeug der Welt, im Ordner `Werkzeuge/`: `python3 namen.py vorschlagen --geschlecht w\|m --jahr <Geburtsjahr> [--regional\|--ueberregional] [--ort "<Ort>"] [--organisation "<Org>"]`; Nachnamen mit `--nachname`, Personen der Geschichte mit `--historisch` |
+| **3 · Prüfen** | `python3 namen.py pruefen "<Vorname Nachname>" --jahr <Geburtsjahr> --ort "<Ort>"`; ohne Befund weiter |
+| **4 · Neuer Name** | steht er nicht im Vorrat: `python3 namen.py neu "<Name>" --rolle … --gruppe "<Gruppe>"`, erst dann vergeben |
+| **5 · Abschließen** | Person im Band anlegen, `sh alle_notizen.sh` (schreibt das Register neu), `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 6) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Namen aus dem Vorrat; neue Namen für den Vorrat |
+| **Der Auftraggeber entscheidet** | welcher Name vergeben wird; jede Ausnahme von den Grundsätzen (gleicher Nachname ohne Verwandtschaft, Doppelvorname gegen den Jahrgang, weitergegebener voller Name) |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Namen heißt das:** Die Welt ist vielfältig. Regionale Namen stehen neben
 zugezogenen, alte Namen neben neuen, und Herkunft zeigt sich in Namen, ohne zur
 Schublade zu werden.
 
-**Die drei Grenzen:** Konsistenz geht vor, aber nichts ist in Stein · fachliche
-Richtigkeit bleibt — Namen passen zu Jahrgang und Herkunft · Konflikt und Reibung bleiben
-erlaubt, nur nicht als Grundton.
+**Fachliche Richtigkeit bleibt:** Namen passen zu Jahrgang und Herkunft.
 
 ---
 
@@ -210,16 +225,12 @@ von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 - [ ] Stimmt die Mischung regional zu überregional?
 - [ ] Wurde das Register nach dem Anlegen neu erzeugt?
 - [ ] Trägt das erzeugte Register im Kopf `dokumentart: register`?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Namensregister regelt Aufbau und Vergabe aller Namen einer Welt — den
-Grundsatz, dass die Welt besser sein darf als die Realität, die acht Grundsätze Mischung,
-Jahrgang, Kombination, Ähnlichkeit, Obergrenze von fünf Vergaben, kein Bezug zwischen
-gleichnamigen Trägern, ein Name je Zusammenhang und voller Name eindeutig, den Aufbau nach Geschlecht, Jahrgang, Herkunftsart und
-Sondergruppen, den Zähler aus der Namensdatenbank, getrennt für Lebende und Geschichte,
-mit Sperre bei fünf, die eigene Namensdatenbank jeder Welt, den Vergabeweg in sechs
-Schritten mit der Datenbank, die erzeugte Zahlentabelle, Vorrat, Vergabe und Register in
-der Weltdatenbank und eine Checkliste.
+Ein Name ist vergeben, wenn er mit der Datenbank vorgeschlagen und geprüft ist, im
+Vorrat steht, die Person im Band angelegt ist, das Register neu erzeugt ist und die
+Selbstprüfung der Weltdatenbank ohne Fehler läuft.

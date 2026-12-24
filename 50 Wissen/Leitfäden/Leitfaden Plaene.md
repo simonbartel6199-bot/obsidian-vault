@@ -14,14 +14,30 @@ gilt der Plan.** Dieser Leitfaden sorgt dafür, dass der Plan das auch verdient.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz — und in jeder Zeichnung.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; den Text, zu dem der Plan gehört (Gebäudebuch, Gebietsband); Regelbuch, Abschnitte 2 und 5 (vor dem Schreiben, Zahlen und Maße) |
+| **2 · Rechnen** | in Metern anlegen, Möbel und Einbauten mit recherchierten realen Maßen, Flächen aus der Geometrie (Abschnitte 2 und 7) |
+| **3 · Zeichnen** | als Skript, Maßstab, Palette, Nordpfeil, Maßstabsleiste, Türen mit Schwenkbogen, jedes Element mit Kommentar (Abschnitte 2 bis 6 und 10) |
+| **4 · Prüfen** | rendern und ansehen; bei Grundrissen `--pruefen` ohne Befund (Abschnitt 9); Pläne untereinander abgleichen (Abschnitt 8); als Entwurf zeigen, erst nach Freigabe gilt der Plan |
+| **5 · Abschließen** | Kommentare und `--liste` für die Datenbank (Abschnitt 11a), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 12) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Zuschnitt, Raumaufteilung, Möblierung, Lage von Bäumen und Wegen, neue Farben für die Palette |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Änderung, die einen freigegebenen Text mitzieht; jede neue Farbe in der Palette dieses Leitfadens |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Pläne heißt das:** Straßen haben Bäume, Plätze haben Grün, Höfe sind begrünt statt
 zugepflastert, Ufer sind zugänglich, alte Bauten stehen noch, Gärten sind angelegt. Ein
@@ -29,14 +45,10 @@ Stadtplan zeigt eine Stadt, in der man gern unterwegs ist.
 
 **Im Zweifel die grünere, erhaltenere Variante.**
 
-**Die drei Grenzen:**
+**Fachliche Richtigkeit bleibt:** Maße, Durchgänge, Stellplätze und Erschließung
+funktionieren wie in der Wirklichkeit.
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Maße, Durchgänge, Stellplätze und Erschließung
-   funktionieren wie in der Wirklichkeit.
-3. **Konflikt und Reibung bleiben erlaubt** — eine Baulücke oder Brache darf es geben,
-   wenn sie einen Grund hat.
+**Reibung ist erlaubt, wenn sie einen Grund hat:** eine Baulücke oder Brache.
 
 ---
 
@@ -221,6 +233,19 @@ Dachschrägen, die zu niedrig sind.**
 **Durchgänge werden freigehalten** — mindestens so breit, dass ein Mensch hindurchpasst,
 und in Durchgangszimmern entlang des tatsächlichen Wegs.
 
+**Jedes Grundriss-Skript hat eine Prüfung `--pruefen`.** Sie rechnet die Regeln dieses
+Abschnitts an der möblierten Fassung nach und meldet jeden Verstoß:
+
+- Möbel ganz im Raum, nicht in Schwenkbögen, nicht in Schornstein, Kamin, Treppe,
+  Treppenauge oder Schacht
+- Durchgang vor jeder Tür frei
+- keine hohen Möbel vor Fenstern, keine Möbel unter zu niedrigen Dachschrägen
+- keine Überschneidungen zwischen Möbeln
+- je Raum ein freier Weg von mindestens **0,75 m** zwischen allen Türen, auch Außen- und
+  Balkontüren, und zu den Bettseiten
+
+**Die möblierte Fassung gilt erst, wenn `--pruefen` keinen Befund meldet.**
+
 ---
 
 ## 10 · Zeichnen, Prüfen, Überarbeiten
@@ -251,6 +276,8 @@ Ausschnitte der Detailpläne markiert und nummeriert sind.
 **Alle Pläne einer Serie haben denselben Maßstab**, außer wo ein Bereich ausdrücklich
 größer gezeigt werden muss — dann steht der abweichende Maßstab im Kommentar und an der
 Leiste.
+
+---
 
 ## 11a · In der Weltdatenbank
 
@@ -288,6 +315,7 @@ danach wird die Datenbank neu gebaut, und die Prüfung der Pläne läuft.
 - [ ] Folgen die Flächen aus der Geometrie und stimmen mit dem Gebäudebuch überein?
 - [ ] Stimmt das Gebäude mit Stadtplan und Lageplan überein?
 - [ ] Wurden möblierte und unmöblierte Fassung gemeinsam geändert?
+- [ ] Meldet `--pruefen` keinen Befund?
 - [ ] Wurde nach der Änderung gerendert und angesehen?
 - [ ] Wurden Artefakte geprüft statt übernommen?
 - [ ] Ist überall die grünere, erhaltenere Variante gewählt worden?
@@ -296,12 +324,9 @@ danach wird die Datenbank neu gebaut, und die Prüfung der Pläne läuft.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Pläne regelt Zeichnung, Beschriftung und Prüfung aller maßstäblichen Pläne —
-den Grundsatz, dass die Welt auch im Plan besser sein darf als die Realität, sechs
-Plangattungen, den doppelt geführten Maßstab mit Standardmaßstäben je Gattung, die
-Standardpalette mit Aufnahmeregel, Nordpfeil, Maßstabsleiste, Schriften und Legende,
-Türen mit Schwenkbogen, Geschosse und Dachschrägen, Flächen aus der Geometrie, den
-Abgleich zwischen Plänen, die gemeinsame Änderung beider Fassungen, das Rendern nach
-jeder Änderung, die Detailserien, die Formen, in denen die Weltdatenbank die Pläne liest, und eine Checkliste.
+Ein Plan ist fertig, wenn er freigegeben ist, gerendert und angesehen wurde, bei
+Grundrissen `--pruefen` keinen Befund meldet, er mit den anderen Plänen und dem Text
+übereinstimmt, die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank
+ohne Fehler läuft.

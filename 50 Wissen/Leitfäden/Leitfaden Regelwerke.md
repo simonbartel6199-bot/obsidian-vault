@@ -11,53 +11,30 @@ Angabe führt, ebenfalls.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
-
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
-
-**Sie ist kein Abbild.** Sie ist eine Welt, in der die guten Entscheidungen getroffen
-wurden: Der Altbau wurde saniert statt abgerissen, die Bahnstrecke wurde nie
-stillgelegt, der Platz wurde begrünt statt zugeparkt, das Handwerk gibt es noch, die
-Fassade ist gestrichen, das Rathaus hat seinen Turm behalten.
-
-**Im Zweifel die schönere Variante.** Wo zwei Fassungen gleich plausibel sind, wird die
-gewählt, die reicher, erhaltener und freundlicher ist. Das ist keine Beschönigung,
-sondern die Grundentscheidung des Projekts.
-
-**Was das konkret heißt:**
-
-| Statt | Besser |
+| Schritt | Was |
 |---|---|
-| Leerstand, Verfall, geschlossene Läden als Normalzustand | belebte Erdgeschosse, Betriebe in zweiter Generation |
-| abgerissen, überbaut, zugeschüttet | erhalten, saniert, umgenutzt |
-| Zweckbau, Beton, Asphalt | Material, Handwerk, Zierrat, gepflegtes Grün |
-| Verwaltung als Hindernis | Verwaltung, die funktioniert und Leute, die ihre Arbeit können |
-| Männer in allen Führungsrollen, Frauen am Rand | Frauen selbstverständlich in Leitung, Technik, Handwerk und Einsatz |
-| überaltert, wegziehend, resigniert | junge Leute, die bleiben oder zurückkommen |
-| stillgelegt, eingestellt, wegrationalisiert | Strecke fährt, Schule offen, Laden da |
-| grau in grau | Farbe, Licht, Jahreszeiten, Feste |
+| **1 · Lesen** | diesen Leitfaden; den Index `Leitfäden.md`; alle Leitfäden, die an den Gegenstand grenzen; alle Dokumente des Gegenstands vollständig (Abschnitt 10) |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `leitfaden "<Wörter>"` für Regeln, die es schon gibt, `formen "<Typ>"` für die Formen, die die Datenbank liest |
+| **3 · Schreiben** | Aufbau nach Abschnitt 3, jede Regel prüfbar (Abschnitte 4 bis 6), jede Regel an genau einer Stelle (Abschnitt 8); als Entwurf im Chat |
+| **4 · Abschließen** | nach Freigabe in den Vault, Index und angrenzende Leitfäden nachziehen, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 13) |
 
-**Die drei Grenzen dieses Grundsatzes:**
+**Wer entscheidet** (Regelbuch, Abschnitt 1):
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Schöner heißt nie widersprüchlich.
-   Fällt später eine hübschere Variante ein, wird sie nicht stillschweigend eingebaut und
-   auch nicht reflexhaft verworfen, sondern **geprüft**: Was zieht sie nach sich, welche
-   Dokumente, Pläne und Zahlen müssten mitlaufen, und **lohnt der Aufwand das Ergebnis?**
-   Die Antwort darf Ja sein. Sie wird vorgelegt und entschieden, nicht nebenbei
-   getroffen; wird geändert, läuft die ganze Kaskade mit.
-2. **Fachliche Richtigkeit bleibt.** Normen, Technik, Abläufe und Fachsprache werden
-   korrekt abgebildet. Schöner heißt nicht falsch.
-3. **Konflikt und Reibung bleiben erlaubt.** Eine freundliche Welt ist keine
-   konfliktfreie. Es gibt Streit, alte Rechnungen, Sorgen und Trauer — sie sind nur nicht
-   der Grundton, sondern das, was sich im Grundton abhebt.
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler, falsche Verweise auf Abschnitte oder Dateien; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | jeden neuen Leitfaden und jede Änderung an einem Leitfaden; das Auflösen von Widersprüchen und Abweichungen |
+| **Der Auftraggeber entscheidet** | jede Änderung an einem Leitfaden; Leitfäden werden nur nach seinem OK geändert |
 
-**Die Prüffrage nach jedem Kapitel:** Habe ich hier aus Gewohnheit die graue Variante
-geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht vollständig im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Jeder Leitfaden verweist darauf und sagt in einem
+Absatz, was er für seinen Dokumenttyp heißt (Abschnitt 3).
 
 ---
 
@@ -134,14 +111,22 @@ Jeder Leitfaden hat dieselbe Reihenfolge:
 1. **Titel** als einzige H1
 2. **Zweckabsatz** — zwei bis fünf Sätze: wofür er da ist, was er ausdrücklich nicht regelt
 3. **Grundlagenzeile**, wenn es externe Quellen gibt (Vorschriften, Normen, Vorbilder)
-4. **Nummerierte Abschnitte** im Muster `## 1 · Titel`, thematisch sortiert, nicht chronologisch
-5. **Glossar**, wenn der Leitfaden eigene Begriffe einführt
-6. **In der Weltdatenbank**, bei jedem Leitfaden eines Dokumenttyps: welche Formen die
+4. **`## 0 · Kurzablauf`** *(Entwurf)* — eine Tabelle der Schritte: lesen, in der Datenbank
+   fragen, schreiben, abschließen, jeweils mit Abschnitt und Befehl; darunter **Wer
+   entscheidet**: was Claude selbst berichtigt, was Claude als Entwurf vorschlägt, was der
+   Auftraggeber entscheidet
+5. **`## Grundsatz`** *(Entwurf)* — Verweis auf den Leitfaden Worldbuilding, dazu ein Absatz
+   „Für … heißt das“, die fachliche Grenze des Typs und, wo es sie gibt, die erlaubte
+   Reibung. Der volle Grundsatz steht nur im Leitfaden Worldbuilding
+6. **Nummerierte Abschnitte** im Muster `## 1 · Titel`, thematisch sortiert, nicht chronologisch
+7. **Glossar**, wenn der Leitfaden eigene Begriffe einführt
+8. **In der Weltdatenbank**, bei jedem Leitfaden eines Dokumenttyps: welche Formen die
    Datenbank liest und was sie daraus macht
-7. **Checkliste** am Ende, wenn er beim Schreiben laufend angewendet wird
-8. **`## Fertig`** mit einer Zusammenfassung dessen, was der Leitfaden abdeckt
+9. **Checkliste** am Ende, wenn er beim Schreiben laufend angewendet wird
+10. **`## Fertig`** *(Entwurf)* mit einem Satz, wann das Dokument fertig ist
 
-**Dateiname:** `Leitfaden_<Gegenstand>.md`, ohne Datum, ohne Versionsnummer.
+**Dateiname:** `Leitfaden <Gegenstand>.md`, ohne Datum, ohne Versionsnummer, Umlaute
+umschrieben (`Leitfaden Gebaeudefuehrer.md`).
 
 **Abschnittstiefe:** höchstens `###`. Was eine vierte Ebene bräuchte, ist ein eigener
 Abschnitt oder ein eigener Leitfaden.
@@ -226,7 +211,7 @@ fast aller Widersprüche.
 
 - Eine Regel gehört in den Leitfaden, dessen Gegenstand sie betrifft.
 - Andere Leitfäden verweisen darauf, statt sie zu wiederholen: „Namen nach
-  `Leitfaden_Namen_und_Zahlen.md`, Abschnitt 2."
+  `Leitfaden Namensregister.md`, Abschnitt 1."
 - **Kurzfassungen sind erlaubt**, wenn sie als solche erkennbar sind und die Quelle
   nennen. Sie enthalten nie eine Einzelheit, die in der Quelle fehlt.
 
@@ -301,6 +286,7 @@ formuliert** und wird überarbeitet, nicht wiederholt.
 ## 13 · Checkliste vor dem Fertigstellen
 
 - [ ] Steht im Zweckabsatz, was der Leitfaden **nicht** regelt?
+- [ ] Hat er einen Kurzablauf mit „Wer entscheidet“, und verweist der Grundsatz auf den Leitfaden Worldbuilding?
 - [ ] Ist jede Regel ein prüfbarer Satz mit erkennbarem Verstoß?
 - [ ] Hat jede missverständliche Regel ein Beispiel und ein Gegenbeispiel?
 - [ ] Steht jede Regel genau einmal im gesamten Regelwerk?
@@ -312,16 +298,12 @@ formuliert** und wird überarbeitet, nicht wiederholt.
 - [ ] Sind Schwellen beziffert, wo ein Wert bestimmbar ist?
 - [ ] Nennt der Leitfaden eines Dokumenttyps im Abschnitt „In der Weltdatenbank“ die Formen, die die Datenbank liest?
 - [ ] Hat jede Regel, deren Verstoß an den Daten erkennbar ist, eine Prüfung in der Datenbank?
-- [ ] Steht am Ende ein `## Fertig` mit einer Zusammenfassung des Inhalts?
+- [ ] Steht am Ende ein `## Fertig` mit dem Satz, wann das Dokument fertig ist?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden für Regelwerke ist vollständig — der Grundsatz, dass die Welt besser sein
-darf als die Realität, die Abgrenzung von Regelwerk, Kanon und
-Ablage, die Vorrangordnung aller Quellen und die Dokumentation bewusster Ausnahmen, der feste Aufbau eines Leitfadens, die
-Formulierung prüfbarer Regeln mit Beispielen und Gegenbeispielen, Prüfbarkeit und
-Selbstprüfung samt Prüfung durch die Weltdatenbank, das Verbot negativer Verweise und mitgeführter Historie, die Regel
-gegen Wiederholung, das Verfahren bei Widersprüchen, der siebenstufige Weg zu einem
-neuen Leitfaden, Sprache und Form, Pflege und eine Checkliste vor dem Fertigstellen.
+Ein Leitfaden ist fertig, wenn er nach Abschnitt 3 aufgebaut ist, jede Regel prüfbar ist
+und genau einmal steht, er freigegeben, im Index eingetragen und mit den angrenzenden
+Leitfäden abgeglichen ist und die Checkliste ganz erfüllt ist.
