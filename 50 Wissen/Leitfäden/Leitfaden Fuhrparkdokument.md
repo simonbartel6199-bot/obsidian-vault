@@ -117,7 +117,7 @@
 
 ---
 
-## 8a · In der Weltdatenbank *(Entwurf)*
+## 8a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Fuhrparkdokument liest** (Leitfaden Worldbuilding,
 Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -144,11 +144,11 @@ mit ihrer Gattung („sein Reisemobil Klaus“).
 - [ ] Hat jeder technische Wert eine Quelle, und steht keine Herkunft aus Datenblättern im Kanon?
 - [ ] Haben Nachbarorganisationen ohne eigenen Band ein eigenes Kapitel?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Hat jedes Fahrzeug die Überschrift aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
-- [ ] Heißen Funkrufnamen und Typen in den anderen Dokumenten genau wie hier? *(Entwurf)*
+- [ ] Hat jedes Fahrzeug die Überschrift aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Heißen Funkrufnamen und Typen in den anderen Dokumenten genau wie hier?
 
 ---
 
 ## Fertig
 
-Der Leitfaden Fuhrparkdokument regelt Aufbau und Tiefe des Dokuments über die Fahrzeuge einer Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität, die Datenblätter als Arbeitsmaterial ohne Herkunft im Kanon, die Übersicht mit Summenzeile, je Fahrzeug einen Abschnitt in fester Reihenfolge mit Prüfung gegen den Stellplatz, Behälter, Anhänger, Gerät und Tradition, eigene Kapitel für Nachbarorganisationen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Fuhrparkdokument liest. *(Entwurf)*
+Der Leitfaden Fuhrparkdokument regelt Aufbau und Tiefe des Dokuments über die Fahrzeuge einer Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität, die Datenblätter als Arbeitsmaterial ohne Herkunft im Kanon, die Übersicht mit Summenzeile, je Fahrzeug einen Abschnitt in fester Reihenfolge mit Prüfung gegen den Stellplatz, Behälter, Anhänger, Gerät und Tradition, eigene Kapitel für Nachbarorganisationen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Fuhrparkdokument liest.

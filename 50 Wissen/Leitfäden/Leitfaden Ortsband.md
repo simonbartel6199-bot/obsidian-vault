@@ -644,7 +644,7 @@ nur weil eine Schrift eine Lücke hat** — lieber ein Zeichen in Ersatzschrift 
 
 ---
 
-## 13a · In der Weltdatenbank *(Entwurf)*
+## 13a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Ortsband liest** (Leitfaden Worldbuilding, Abschnitt 3a;
 Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -692,8 +692,8 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 - [ ] Sind reale Vorbilder Werkzeug geblieben und nicht in den Kanontext gerutscht?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
-- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler? *(Entwurf)*
+- [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
@@ -705,4 +705,4 @@ Grundsatzentscheidungen über Größe, Politik und Ergänzungsdokumente, die Les
 dem Schreiben, Umfangsspannen und Kapitelfolge, je Kapitel Zweck, Umfang, Pflichtfragen,
 Form, Musterabsatz und häufige Fehler, die Zusatzkapitel im Hauptort, die Abgrenzung zu
 anderen Dokumenten, die laufenden Regeln von der Personenformel über die festen Labels
-und die Zahlen-Disziplin bis zur Arbeitsweise, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Ortsband liest. *(Entwurf)*
+und die Zahlen-Disziplin bis zur Arbeitsweise, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Ortsband liest.

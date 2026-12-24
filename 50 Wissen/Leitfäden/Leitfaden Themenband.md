@@ -188,7 +188,7 @@ benutzen.
 
 ---
 
-## 7a · In der Weltdatenbank *(Entwurf)*
+## 7a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Themenband liest** (Leitfaden Worldbuilding, Abschnitt 3a;
 Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -219,8 +219,8 @@ Lesestelle in der Datenbank, bevor er geschrieben wird.
 - [ ] Trägt das Alltagskapitel, falls vorhanden, einen themenbezogenen Namen?
 - [ ] Liegen alle Teile mindestens bei ihrer Untergrenze?
 - [ ] Ist überall die reichere plausible Variante gewählt worden?
-- [ ] Stehen Betriebe, Vereine, Linien, Takte und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
-- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler? *(Entwurf)*
+- [ ] Stehen Betriebe, Vereine, Linien, Takte und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
@@ -230,4 +230,4 @@ Der Leitfaden Themenband regelt die Tiefe eines Sachgebietsbands — den Grundsa
 die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreiben,
 Umfangsspannen als Untergrenzen, den Überblick mit Steckbrief, die Gegenstandskapitel mit
 Pflichtfragen je Sorte, das feste Schlusskapitel „Was quer liegt", das optionale
-Alltagskapitel mit themenbezogenem Namen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Themenband liest. *(Entwurf)*
+Alltagskapitel mit themenbezogenem Namen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Themenband liest.

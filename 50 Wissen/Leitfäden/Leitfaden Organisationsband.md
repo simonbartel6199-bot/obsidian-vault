@@ -423,7 +423,7 @@ mitbenutzt, wer bei Beschaffungen bevorzugt wird. Das knüpft an Kapitel 1 an.
 
 ---
 
-## 17a · In der Weltdatenbank *(Entwurf)*
+## 17a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Organisationsband liest** (Leitfaden Worldbuilding,
 Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -459,8 +459,8 @@ Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
 - [ ] Greift eine der beiden Auslagerungsschwellen für die Profile?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
-- [ ] Haben Personal, Standorte und Sprechstunden die Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
-- [ ] Hat die Organisation ihren Eintrag im Erzeuger der Organisationen? *(Entwurf)*
+- [ ] Haben Personal, Standorte und Sprechstunden die Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Hat die Organisation ihren Eintrag im Erzeuger der Organisationen?
 
 ---
 
@@ -471,4 +471,4 @@ dass die Welt besser sein darf als die Realität, die Abgrenzung zum Fachleitfad
 Lesearbeit vor dem Schreiben, drei Umfangsspannen, die Kapitelfolge von der Struktur über
 die Dinge und die Menschen zu den Regeln, je Kapitel Zweck, Umfang, Pflichtfragen und
 Form, die Dreiteilung der Fahrzeugangaben zwischen Band, Gebäudebuch und
-Fuhrparkdokument, die Auslagerungsschwelle für Profile und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Organisationsband liest. *(Entwurf)*
+Fuhrparkdokument, die Auslagerungsschwelle für Profile und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Organisationsband liest.

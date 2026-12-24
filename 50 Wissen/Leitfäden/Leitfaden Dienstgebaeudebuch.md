@@ -208,7 +208,7 @@ Platznot, eine Halle, die zu kurz ist, ein Raum, der zweimal umgewidmet wurde.
 
 ---
 
-## 9a · In der Weltdatenbank *(Entwurf)*
+## 9a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Dienstgebäudebuch liest** (Leitfaden Worldbuilding, Abschnitt 3a;
 Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -239,7 +239,7 @@ Fuhrparkdokument sie führt.
 - [ ] Stimmt die Stellplatzbelegung mit Organisationsband und Plan überein?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Stehen Räume, Maße, Personen und Stellplätze in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Stehen Räume, Maße, Personen und Stellplätze in der Form aus dem Abschnitt „In der Weltdatenbank“?
 
 ---
 
@@ -250,4 +250,4 @@ Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität
 Sichtbeton, den Kopf mit Zuschnitt und der Architekturteilung nach Bemerkenswertheit,
 den Einstieg über das Parken, den Alarmweg für Einsatzgebäude, die Beschreibung
 Gebäudeteil für Gebäudeteil mit sieben verbindlichen Raumetiketten, die bewusst doppelte
-Stellplatzbelegung mit dem Plan als Schiedsrichter, den Hof und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Dienstgebäudebuch liest. *(Entwurf)*
+Stellplatzbelegung mit dem Plan als Schiedsrichter, den Hof und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Dienstgebäudebuch liest.

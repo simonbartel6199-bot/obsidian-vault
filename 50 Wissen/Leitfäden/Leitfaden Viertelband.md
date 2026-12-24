@@ -473,7 +473,7 @@ amtlich nicht so ist. Wo beide zusammenfallen, genügt ein Satz.
 
 ---
 
-## 19a · In der Weltdatenbank *(Entwurf)*
+## 19a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Viertelband liest** (Leitfaden Worldbuilding, Abschnitt 3a;
 Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -511,8 +511,8 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 - [ ] Bleiben die Kapitelnummern erhalten, auch wenn ein optionales Kapitel entfällt?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
-- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler? *(Entwurf)*
+- [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
@@ -523,4 +523,4 @@ die Welt besser sein darf als die Realität, die Lesearbeit vor
 dem Schreiben, drei Umfangsspannen nach Ausstattung des Viertels, die Kapitelfolge von
 außen nach innen mit drei optionalen Kapiteln, je Kapitel Zweck, Umfang, Pflichtfragen
 und Form, dazu die Abgrenzung zu Stadtband, Gebäudebüchern und Organisationsbänden und
-eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Viertelband liest. *(Entwurf)*
+eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Viertelband liest.

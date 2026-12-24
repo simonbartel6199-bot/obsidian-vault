@@ -171,7 +171,7 @@ wird.
 
 ---
 
-## 7a · In der Weltdatenbank *(Entwurf)*
+## 7a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Gebäudeführer liest** (Leitfaden Worldbuilding,
 Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -206,8 +206,8 @@ Gebäudeführer selbst.
 - [ ] Stehen reale Vorbilder nur in Sammelliste oder Vorbildband?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die reichere plausible Variante gewählt worden?
-- [ ] Hat jeder Eintrag die Überschrift mit Nummer und die Kopfzeile aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
-- [ ] Steht dieselbe Nummer im Kommentar des Plans? *(Entwurf)*
+- [ ] Hat jeder Eintrag die Überschrift mit Nummer und die Kopfzeile aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Steht dieselbe Nummer im Kommentar des Plans?
 
 ---
 
@@ -218,4 +218,4 @@ die Welt besser sein darf als die Realität, das Aufnahmekriterium, die fünf St
 C, E und G mit der Arbeitsteilung zwischen Führer und Buch bei Stufe G, die Gliederung
 nach Geografie mit Teilabschlüssen und Gesamtübersicht, die dauerhafte Nummerierung mit
 Ortskürzel, den Eintrag mit Kopfzeile, Datenzeile und Umfang je Stufe, die Sammelliste
-als Vorlauf und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Gebäudeführer liest. *(Entwurf)*
+als Vorlauf und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Gebäudeführer liest.

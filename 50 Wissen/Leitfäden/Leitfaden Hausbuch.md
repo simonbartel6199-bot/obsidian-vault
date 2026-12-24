@@ -344,7 +344,7 @@ Teil des Hauses — und bekommt nur dann mehr Platz, wenn dort etwas passiert.
 
 ---
 
-## 17a · In der Weltdatenbank *(Entwurf)*
+## 17a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus Haus- und Wohnungsbuch liest** (Leitfaden Worldbuilding,
 Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -381,8 +381,8 @@ oder nur im Buch stehen, und Flächen, die abweichen.
 - [ ] Stehen Balkone bei den Räumen, Kellerabteile in der Lage im Haus?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Beginnt jeder Raum in Kapitel 4 mit `**Raum, Fläche.**`, und heißt er wie im Plan? *(Entwurf)*
-- [ ] Ist die Datenbank neu gebaut, und meldet die Prüfung der Pläne keine Abweichung? *(Entwurf)*
+- [ ] Beginnt jeder Raum in Kapitel 4 mit `**Raum, Fläche.**`, und heißt er wie im Plan?
+- [ ] Ist die Datenbank neu gebaut, und meldet die Prüfung der Pläne keine Abweichung?
 
 ---
 
@@ -396,4 +396,4 @@ Architektur von außen nach innen mit Eingang und optionaler Baugeschichte, die
 Flächentabelle mit Himmelsrichtung und Nebenflächen, die Erschließung, die Räume im
 Rundgang mit Gegenständen in zwei Ausschnitten, für das Wohnungsbuch Gebäude, Lage im
 Haus, Raumaufteilung, Räume und optionale Gemeinschaftsflächen mit der Regel, dass
-Alleingenutztes zur Wohnung und Geteiltes zum Haus gehört, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank Haus- und Wohnungsbücher liest. *(Entwurf)*
+Alleingenutztes zur Wohnung und Geteiltes zum Haus gehört, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank Haus- und Wohnungsbücher liest.

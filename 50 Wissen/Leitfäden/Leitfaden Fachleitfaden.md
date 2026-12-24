@@ -147,7 +147,7 @@ und auf den Fachleitfaden verweisen — sie sparen Wege.
 
 ---
 
-## 6a · In der Weltdatenbank *(Entwurf)*
+## 6a · In der Weltdatenbank
 
 **Die Projektfassung** trägt im Kopf `dokumentart: leitfaden` und wird von der
 Weltdatenbank als Leitfaden geführt, nicht als Kanon. Adressen, Namen und Lagen in ihren
@@ -174,8 +174,8 @@ eine Prüfung in der Datenbank, und die Projektfassung nennt sie.
 - [ ] Steht die Praxis neben der Norm, wo sie abweicht?
 - [ ] Ist der fachliche Kern der Projektfassung wortgleich mit der neutralen?
 - [ ] Sagt der Kopf der Projektfassung, worauf sie beruht?
-- [ ] Trägt die Projektfassung `dokumentart: leitfaden` im Kopf? *(Entwurf)*
-- [ ] Schreibt sie Funkrufnamen, Typen, Dienstgrade und Stichworte wie die Datenbank? *(Entwurf)*
+- [ ] Trägt die Projektfassung `dokumentart: leitfaden` im Kopf?
+- [ ] Schreibt sie Funkrufnamen, Typen, Dienstgrade und Stichworte wie die Datenbank?
 
 ---
 
@@ -185,4 +185,4 @@ Der Leitfaden Fachleitfaden regelt, wie ein Fachleitfaden entsteht — den Grund
 besonders strenger fachlicher Richtigkeit, die zwei Fassungen aus neutralem Leitfaden und
 Projektfassung mit wortgleichem Kern, die Quellenregeln, das Kapitelmuster mit zehn
 Kapiteln, die Regeln für den Text, das Einweben der Welt in die Projektfassung, das
-Verhältnis zu den übrigen Leitfäden und eine Checkliste. Dazu kommt, wie die Projektfassung in der Weltdatenbank geführt wird. *(Entwurf)*
+Verhältnis zu den übrigen Leitfäden und eine Checkliste. Dazu kommt, wie die Projektfassung in der Weltdatenbank geführt wird.

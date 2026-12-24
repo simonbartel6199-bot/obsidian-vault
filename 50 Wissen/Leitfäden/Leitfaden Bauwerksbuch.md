@@ -220,7 +220,7 @@ stehen zusätzlich im Ausnahmenregister.
 
 ---
 
-## 9a · In der Weltdatenbank *(Entwurf)*
+## 9a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Bauwerksbuch liest** (Leitfaden Worldbuilding, Abschnitt 3a;
 Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
@@ -250,7 +250,7 @@ Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
 - [ ] Ist der Grundriss selbst entworfen und nicht vom Vorbild übernommen?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die prächtigere plausible Variante gewählt worden?
-- [ ] Stehen Räume, Maße, Personen und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Stehen Räume, Maße, Personen und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
 
 ---
 
@@ -261,4 +261,4 @@ Bauwerk — den Grundsatz, dass die Welt besser sein darf als die Realität und 
 besonders prächtig und erhalten, den festen Rahmen aus Kopf mit Maßkette,
 Gesamteindruck, Grundriss und Maße, Nutzung heute und dem Bau in Etappen, die freie
 Mitte, die dem Bauwerk folgt, mit Rundgang, Besucherweg und Hausbuchregeln für bewohnte
-Teile, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Bauwerksbuch liest. *(Entwurf)*
+Teile, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Bauwerksbuch liest.
