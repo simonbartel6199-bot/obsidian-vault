@@ -4104,6 +4104,8 @@ def selbst():
                         H(T, f"{band}: {r} ({wo}) im Plan {fl:.1f} m²".replace(".", ",") + (f" (Wohnfläche {wf:.1f} m²)".replace(".", ",") if wf is not None and wf != fl else "") + f", im Buch {bf:.1f} m²".replace(".", ","))
                 if not genau: gefunden.update(b_[1] for b_ in kand)
             elif re.search(r"(?<![\wäöüß])" + re.escape(k_) + r"(?![\wäöüß])", btxt): fehlt_db.append(r)
+            elif re.match(r"feld \d", k_) and "| feld |" in btxt: pass   # Felder der Gerätehalle stehen im Buch als Tabelle „| Feld | Was dort steht |“
+            elif geb and sum(1 for g_, *_ in plan if g_ == geb) == 1 and geb.lower() in btxt: pass   # Bau mit nur einem Raum (Häuschen des Blockheizkraftwerks): das Buch beschreibt den Bau
             else: ohne.setdefault(wo, []).append((r, fl))
         for wo, rs in ohne.items():
             if len(rs) > 3: H(T, f"{band}: {len(rs)} Räume im Plan ({wo}), die das Buch nicht einzeln nennt: {', '.join(r for r, _ in rs[:6])}{' …' if len(rs) > 6 else ''}")
