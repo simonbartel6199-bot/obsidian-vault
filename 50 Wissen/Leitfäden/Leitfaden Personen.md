@@ -17,21 +17,32 @@ beantwortet sein muss und wie ein fertiger Absatz aussieht.
 Wechselwirkung zwischen Figuren (Leitfäden zu den Beziehungsnetzen), die Sprechweise
 (Leitfaden Dialogregeln) und die Garderobe im Einzelnen (Kleiderschrank).
 
-**Zur Nummerierung:** Die Abschnitte in Teil P und Teil V tragen die Nummern der
-früheren Einzelleitfäden — P 4 ist der frühere Abschnitt 4 des Leitfadens Personenband,
-V 10 der frühere Abschnitt 10 des Leitfadens Vollprofil. Alte Verweise bleiben so
-auffindbar.
+---
+
+## 0 · Kurzablauf *(Entwurf)*
+
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden, Teil A und Teil P; Leitfaden Dokumenttypen, Abschnitt 1.2 (Personenzeile) und 9.4 (wann ein Personenband entsteht); Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"`, `ding "<Ort oder Organisation>"`, `suche "<Rolle>"`; vor jeder neuen Person prüfen, ob es sie schon gibt |
+| **3 · Benennen** | Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4); Alter zum Bezugsjahr der Welt (A 2) |
+| **4 · Schreiben** | je Person die Personenzeile und zwei bis fünf Sätze mit Aufhänger (P 4), Gruppen als Sammelabschnitt (P 5); jede Person individuell und vielfältig, kein stereotyper Aufhänger; als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Abschließen** | Verteilung über den Band prüfen (A 4), Tabelle im Ortsband nachziehen (P 1), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (P 8) |
+
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | neue Personen mit Name, Alter, Rolle und Aufhänger; den Aufstieg in eine tiefere Stufe |
+| **Der Auftraggeber entscheidet** | welcher Name vergeben wird; wer ein Kurz- oder Vollprofil bekommt; jede Änderung an einer Person, die in anderen Bänden steht |
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
-
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für die Menschen eines Ortes heißt das:** Die Läden haben Inhaber, die Werkstätten
 laufen, die Handwerke gibt es noch, die Betriebe sind in zweiter oder dritter
@@ -46,14 +57,8 @@ Einsatz.
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-   Die Antwort darf Ja sein; entschieden wird vorgelegt, nicht nebenbei.
-2. **Fachliche Richtigkeit bleibt.**
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton. Eine Figur ohne
-   Bruchstelle ist keine Figur, sondern ein Werbeplakat.
+**Reibung ist erlaubt, nur nicht als Grundton:** Eine Figur ohne Bruchstelle ist keine
+Figur, sondern ein Werbeplakat.
 
 ---
 
@@ -75,8 +80,8 @@ auf.** Der Personenband wird dafür nicht dicker.
 
 ### A 2 · Namen, Titel und Alter
 
-**Jeder Name steht vor der Vergabe im Namensregister, mit Jahrgangsprüfung.**
-Schreibweise und Geburtsjahr kommen von dort.
+**Jeder Name wird vor der Vergabe mit der Namensdatenbank vorgeschlagen und geprüft**,
+mit Jahrgangsprüfung (Leitfaden Namensregister, Abschnitt 4).
 
 **Format, überall gleich:** „Vorname Nachname (Alter), Rolle." **Akademische Titel**
 werden berufsrealistisch eingesetzt — die Ärztin hat ihren Dr., der Bootsbauer keinen.
@@ -90,7 +95,7 @@ Stellen mit, an denen das Alter steht.
 Öffentlichkeit, deren Name beiläufig auf Rolle oder Beruf anspielt, ohne dass die
 Figuren es kommentieren (ein Bestatter namens „Jörg G. Stank", eine Ärztin namens
 „G. Sund"). Sie dürfen in jede Richtung gehen, bleiben aber ulkig und nehmen der Szene
-nicht ihren Ernst. Auch sie stehen im Namensregister.
+nicht ihren Ernst. Auch ihre Namen stehen im Vorrat der Namensdatenbank.
 
 ### A 3 · Der Aufhänger
 
@@ -271,6 +276,7 @@ zwischen zwei Personen mit Richtung und Gewicht gehört ins Netz.
 - [ ] Hat jede Person ihre Personenzeile, und ist die Datenbank danach neu gebaut?
 - [ ] Sind alle Namen mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Steht im Ortsband die Tabelle mit Verweis, mit denselben Altersangaben?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 
 ---
@@ -281,7 +287,7 @@ zwischen zwei Personen mit Richtung und Gewicht gehört ins Netz.
 
 | Quelle | Wofür |
 |---|---|
-| **Namensregister** | vor der Namensvergabe, mit Jahrgangsprüfung |
+| **Namensdatenbank** | Namen vorschlagen und prüfen, mit Jahrgang (Leitfaden Namensregister, Abschnitt 4) |
 | **Gebietsband des Wohnorts** | wo sie lebt, was es dort gibt |
 | **Personenband des Wohn- und Arbeitsorts** | wer dort schon lebt — Nachbarn, Kollegen, Ladeninhaber |
 | **Gebäudebuch der Wohnung** | wie sie wohnt |
@@ -650,12 +656,8 @@ Eigenschaft belegt** — dann beim Merkmal, nicht als Zitatsammlung.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Personen regelt, wie Menschen in den Welten beschrieben werden — den
-Grundsatz, dass die Welt besser sein darf als die Realität, die drei Tiefen vom Eintrag
-bis zum Vollprofil, gemeinsame Regeln für Namen, Titel, Alter, Aufhänger und
-Verteilung sowie die Formen, in denen die Weltdatenbank Personen liest; für den Personenband den Auslöser samt Tabelle im Ortsband, die Gliederung
-nach Teilgebieten, den Eintrag als kurzen Absatz, die Sammelabschnitte und die
-Verweiszeile auf das örtliche Beziehungsnetz; für das Vollprofil die Tiefe aller
-fünfzehn Kapitel bis zum Stimmenkasten — und je eine Checkliste.
+Ein Personenband ist fertig, wenn jeder Eintrag freigegeben ist, jede Person ihre
+Personenzeile und ihren geprüften Namen hat, die Tabelle im Ortsband stimmt, die
+Checklisten ganz erfüllt sind und die Selbstprüfung der Weltdatenbank ohne Fehler läuft.

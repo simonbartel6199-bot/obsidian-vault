@@ -8,19 +8,35 @@ ein Kurzprofil bekommt und wer eine Nennung oder ein Vollprofil, steht im **Leit
 Worldbuilding, Abschnitt 8**.
 
 **Er regelt nicht:** Hauptfiguren (Leitfaden Vollprofil), die Menschen eines Ortes
-(Leitfaden Personenband), die Wechselwirkung zwischen Figuren (Beziehungsnetze) und die
+(Leitfaden Personen, Teil P), die Wechselwirkung zwischen Figuren (Beziehungsnetze) und die
 Sprechweise (Dialogregeln).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; das Vollprofil der zugehörigen Hauptfigur; Leitfaden Personen, Teil A (Namen, Alter, Aufhänger); Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"`, `alltag "<Hauptfigur>"`, `geschichte "<Name>"`; dazu die Quellen aus Abschnitt 1 |
+| **3 · Zuschnitt und Stufe** | Gruppe des Bandes (Abschnitt 2), Übersichtstabelle mit Stufe je Person (Abschnitte 3 und 4) |
+| **4 · Schreiben** | Person für Person die sieben Kapitel (Abschnitt 5), bei Paaren der Block „Gemeinsam“ (Abschnitt 6); Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4); jede Person individuell und vielfältig, kein stereotyper Aufhänger; jede Person als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 8) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Personen, Stufen, Kapitelinhalte, den Block „Gemeinsam“ |
+| **Der Auftraggeber entscheidet** | die Freigabe jeder Person; die Stufe; Aussehen, wenn er Vorlagen liefert (die Vorlage liefert das Aussehen, das Alter kommt aus dem Kanon); jeden Widerspruch zum Vollprofil |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Nebenfiguren heißt das:** Sie sind keine Staffage und kein Problem, das die
 Hauptfigur lösen muss. Eltern, die ihr Leben im Griff haben, Nachbarn, die helfen,
@@ -28,13 +44,7 @@ Kolleginnen, die ihren Beruf können — das ist der Normalfall, nicht die Ausna
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt. Die
-   Antwort darf Ja sein; entschieden wird vorgelegt, nicht nebenbei.
-2. **Fachliche Richtigkeit bleibt.**
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton.
+**Reibung ist erlaubt, nur nicht als Grundton.**
 
 ---
 
@@ -43,7 +53,7 @@ Kolleginnen, die ihren Beruf können — das ist der Normalfall, nicht die Ausna
 | Quelle | Wofür |
 |---|---|
 | **Vollprofil der zugehörigen Hauptfigur** | Verhältnis, gemeinsame Geschichte, Widersprüche |
-| **Namensregister** | vor jeder Namensvergabe, mit Jahrgangsprüfung |
+| **Namensdatenbank** | Namen vorschlagen und prüfen, mit Jahrgang (Leitfaden Namensregister, Abschnitt 4) |
 | **Gebietsband des Wohnorts** | wo die Person lebt, was es dort gibt |
 | **Beziehungsnetze** | wer schon existiert und wie die Verhältnisse stehen |
 
@@ -250,14 +260,12 @@ Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Bündelt der Band eine Gruppe statt eines Alphabets?
 - [ ] Heißt jede Überschrift genau wie die Personenzeile der Person?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Kurzprofilband regelt Aufbau und Tiefe eines Sammelbands — den Grundsatz,
-dass die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreiben, den
-Zuschnitt nach Gruppen, die drei Tiefenstufen knapp, mittel und voll mit ihren Spannen,
-die Pflicht-Übersichtstabelle mit Stufenangabe, die sieben Kapitel je Person mit
-Umfangsspannen je Stufe, die inhaltsbezogene Trennung zwischen eigenen und gemeinsamen
-Kapiteln bei Paaren und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Kurzprofilband liest.
+Ein Kurzprofilband ist fertig, wenn jede Person freigegeben ist, ihre Stufe und ihren
+Umfang hat, Gemeinsames im Block „Gemeinsam“ steht, die Checkliste ganz erfüllt ist und
+die Selbstprüfung der Weltdatenbank ohne Fehler läuft.

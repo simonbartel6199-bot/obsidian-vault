@@ -14,14 +14,31 @@ die Garderobe im Einzelnen (Kleiderschrank).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Personen, Teil A (Namen, Alter, Aufhänger); die Quellen aus Abschnitt 1; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"`, `geschichte "<Name>"`, `wo "<Name>"`, `alltag "<Name>"`; dazu Beziehungsnetze und Kurzprofile |
+| **3 · Festlegen** | Name, Geburtsdatum, Wohnort, Beruf und die eine Eigenschaft (Abschnitt 1); Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4) |
+| **4 · Schreiben** | die fünfzehn Kapitel in fester Reihenfolge (Abschnitte 3 bis 17), Formen für die Datenbank (Abschnitt 18a); jede Person individuell und vielfältig, kein stereotyper Aufhänger; Kapitel für Kapitel als Entwurf im Chat, erst nach Freigabe ins Profil |
+| **5 · Abschließen** | Stimmenbuch mit dem Stimmenkasten abgleichen, Personenband mit Verweis, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 19) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Kapitelinhalte, Eigenheiten, Stimme, Ausstattung |
+| **Claude trägt nach Freigabe ein** | Rückspeisungen aus freigegebenen Kapiteln einer Geschichte (Abschnitt 1) |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels; jedes konkrete Produkt; Aussehen, wenn er Vorlagen liefert (das Alter kommt aus dem Kanon); jeden Widerspruch zu Kanon oder Geschichte |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Figuren heißt das:** Sie haben Freunde, die bleiben, Arbeit, die sie können, und
 ein Umfeld, das sie trägt. Frauen stehen selbstverständlich in Leitung, Technik,
@@ -29,14 +46,8 @@ Handwerk und Einsatz. Wer jung ist, hat eine Perspektive; wer alt ist, wird gebr
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-   Die Antwort darf Ja sein; entschieden wird vorgelegt, nicht nebenbei.
-2. **Fachliche Richtigkeit bleibt.**
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton. Eine Figur ohne
-   Bruchstelle ist keine Figur, sondern ein Werbeplakat.
+**Reibung ist erlaubt, nur nicht als Grundton:** Eine Figur ohne Bruchstelle ist keine
+Figur, sondern ein Werbeplakat.
 
 ---
 
@@ -44,7 +55,7 @@ Handwerk und Einsatz. Wer jung ist, hat eine Perspektive; wer alt ist, wird gebr
 
 | Quelle | Wofür |
 |---|---|
-| **Namensregister** | vor der Namensvergabe, mit Jahrgangsprüfung |
+| **Namensdatenbank** | Namen vorschlagen und prüfen, mit Jahrgang (Leitfaden Namensregister, Abschnitt 4) |
 | **Gebietsband des Wohnorts** | wo sie lebt, was es dort gibt |
 | **Gebäudebuch der Wohnung** | wie sie wohnt |
 | **Organisationsband des Arbeitgebers** | Rolle, Einheit, Dienstform |
@@ -425,16 +436,13 @@ Leitfaden Personen, A 5). Die Formen sind verbindlich.
 - [ ] Liegt das Profil zwischen 440 und 600 Zeilen, und wenn nicht, warum?
 - [ ] Heißt die Überschrift genau wie die Person in der Datenbank, und stehen Geburtsdatum und Wohnort im Steckbrief?
 - [ ] Haben die Kapitel XI bis XV die festen Stichworte und Formen aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Vollprofil regelt die Tiefe aller fünfzehn Kapitel — den Grundsatz, dass
-die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreiben, den
-Gesamtumfang mit Spannen je Kapitel, den verweisfreien Steckbrief, die vierteilige
-Beschreibung von Aussehen und Stil mit Markierung veränderlicher Merkmale, die sieben
-verbindlichen Persönlichkeitsblöcke samt „Verborgenes" mit Mitwisserangabe, die Verteilung
-von Geld, Wohnen und Freundschaft auf ihre führenden Dokumente, die kurzen Kapitel zu
-Essen, Ausstattung und Fortbewegung, den Alltag nach Tagestypen, die Eigenheiten als
-Kurzfassung fürs Schreiben und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Vollprofil liest.
+Ein Vollprofil ist fertig, wenn jedes Kapitel freigegeben ist, das Profil in seiner
+Umfangsspanne liegt oder die Abweichung begründet ist, Stimmenbuch und Personenband
+mitgezogen sind, die Checkliste ganz erfüllt ist und die Selbstprüfung der
+Weltdatenbank ohne Fehler läuft.
