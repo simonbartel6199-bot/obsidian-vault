@@ -11,10 +11,10 @@ tags: [firbrook, stichwort, brauch, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 40 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
+Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 30 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
 
 ## Stichworte
-- Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 40 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
+- Am Südwestgiebel zum Vorburghof, ca. 6 × 5,6 m unter den zwei Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für ca. 30 Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
 - Im Mai weiße Kerzen, im Herbst sammeln die Kinder Kastanien auf dem Pflaster; im Advent hängen Laternen an den Stämmen und darunter steht der Glühweinstand.
 - Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr, außer an Heiligabend — Glühweinstand · Weihnachtsmarkt · Freiwillige Feuerwehr · *beweglich* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 - Am Wochenende steht die Feuerwehr mit ihrem Glühweinstand am Markt, und man hört ihr Lachen über den ganzen Platz.
