@@ -16,7 +16,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 
 ## 2 · Vor dem Schreiben
 
-1. **Vor jedem Vorschlag wird geprüft, ob es schon anders festgelegt ist:** Gebäudeführer, Baujahre-Register, Gebäudeliste, Geschichte, Ausnahmenregister, Liste offener Gebäudenamen, Vorbildkatalog, Zahlenregister, die übrigen Register und die Pläne. Geprüft wird mit der Weltdatenbank (Ding, Name, Volltext), nicht aus der Erinnerung. *(Entwurf)*
+1. **Vor jedem Vorschlag wird geprüft, ob es schon anders festgelegt ist:** Gebäudeführer, Baujahre-Register, Gebäudeliste, Geschichte, Ausnahmenregister, Liste offener Gebäudenamen, Vorbildkatalog, Zahlenregister, die übrigen Register und die Pläne. Geprüft wird mit der Weltdatenbank (Ding, Name, Volltext), nicht aus der Erinnerung.
 2. **Vor dem Schreiben werden neu gelesen:** der passende Detail-Leitfaden, alle betroffenen Kanon-Dokumente und die Grundriss-Skripte. Es wird nie aus der Erinnerung geschrieben.
 3. **Vor jedem Entwurf steht eine Zusammenfassung**, was es für das Kapitel schon gibt.
 4. **Beispiele aus den Leitfäden** sind nur Hinweise auf Kategorien und werden nie übernommen.
@@ -33,14 +33,14 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 
    Darunter steht die Frage, ob es so passt. Beide Absätze kommen auch in den Protokolleintrag des Kapitels.
 4. **Erst nach der Freigabe („Ja“, „Passt“) wird in den Band geschrieben.**
-5. **Danach werden die Register nachgezogen** (Zahlen, Orts- und Personennamen, Historische Figuren, Geschichte, Gestaltungskatalog, Gebäudeführer, Vorhabenliste, Arbeitsstand). Erzeugte Register (Namensregister, Übersichten, Lesefassungen) werden nicht von Hand nachgezogen, sondern neu erzeugt; danach wird die Weltdatenbank neu gebaut. *(Entwurf)*
+5. **Danach werden die Register nachgezogen** (Zahlen, Orts- und Personennamen, Historische Figuren, Geschichte, Gestaltungskatalog, Gebäudeführer, Vorhabenliste, Arbeitsstand). Erzeugte Register (Namensregister, Übersichten, Lesefassungen) werden nicht von Hand nachgezogen, sondern neu erzeugt; danach wird die Weltdatenbank neu gebaut.
 6. **Jedes Kapitel wird nach dem Schreiben gegengelesen,** bevor es gemeldet wird. Das Kapitel und der bisherige Band werden geprüft:
    - Personen und Alter gegen das Namensregister und die Historischen Figuren
    - Zahlen gegen das Zahlenregister und den Plan
    - Aussagen gegen Gebäudeführer, Geschichte, Stadtband und die Nachbarbände
    - Verweise und Kapitel 1
    - Stil (überflüssige Verneinungen, Treffphrasen, Glocken) und innere Logik des Textes
-   - Selbstprüfung der Weltdatenbank: ohne Fehler, Hinweise geprüft *(Entwurf)*
+   - Selbstprüfung der Weltdatenbank: ohne Fehler, Hinweise geprüft
 
    Gefundene Fehler werden sofort behoben und mit Backup im Protokolleintrag vermerkt. Jede Änderung wird offengelegt.
 7. **Vor jeder Änderung an einer Datei wird eine Sicherung angelegt** (`<Datei>_pre_<Kürzel>`). Dauerhafte Sicherungen liegen im Backup-Ordner, nicht im Arbeitsverzeichnis der Sitzung.

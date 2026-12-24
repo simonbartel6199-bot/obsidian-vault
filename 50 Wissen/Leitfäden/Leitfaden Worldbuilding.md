@@ -209,7 +209,7 @@ optionale Bände, die erst bei einem Auslöser entstehen.
 
 | Ebene | Pflichtkern | Kommt hinzu bei Auslöser |
 |---|---|---|
-| **Projekt** | Rahmenfestlegung · Regelwerke · sechs sammelnde Register · zwei speisende Register (Abschnitt 6) · Weltdatenbank mit Kennungsregister (Abschnitt 3a) *(Entwurf)* | — |
+| **Projekt** | Rahmenfestlegung · Regelwerke · sechs sammelnde Register · zwei speisende Register (Abschnitt 6) · Weltdatenbank mit Kennungsregister (Abschnitt 3a) | — |
 | **Übergeordnete Einheit** | Überblicksband: Naturraum, Geschichte, Struktur, Verwaltung · Verzeichnis aller Orte | Themenbände (Wirtschaft, Verkehr, Bildung, Gesundheit, Medien, Kultur, Vereine, Natur, Überlieferung) · Netz aus Politik und Wirtschaft · Reiseführer |
 | **Hauptort** | Ortsband: Geschichte, Struktur, Teilgebiete, Verwaltung, Infrastruktur · Ortsplan | Alltagsband · Personenband · Gesellschaftsstruktur · Beziehungsnetz · Jahreskalender · Ortsführer |
 | **Nebenort** | ein Ortsband mit Kapiteln · Ortsplan | Auslagerung einzelner Kapitel bei Auslöser |
@@ -253,7 +253,7 @@ Schema ist eine Empfehlung, wird innerhalb eines Projekts aber durchgehalten.
 
 ---
 
-## 3a · Die Weltdatenbank *(Entwurf)*
+## 3a · Die Weltdatenbank
 
 **Jede Welt hat eine Weltdatenbank.** Mit ihr wird gesucht, gezählt, verknüpft und
 geprüft. Die Dokumente bleiben Prosa und Kanon; die Datenbank wird aus ihnen erzeugt,
@@ -411,7 +411,7 @@ nicht sofort.
 
 | Register | Inhalt | Führt |
 |---|---|---|
-| **Namensregister** | alle vergebenen Vor- und Nachnamen mit Zähler, nach Jahrgangsgruppen und Herkunftsart | allein; erzeugt aus der Namensdatenbank *(Entwurf)* |
+| **Namensregister** | alle vergebenen Vor- und Nachnamen mit Zähler, nach Jahrgangsgruppen und Herkunftsart | allein; erzeugt aus der Namensdatenbank |
 | **Zahlenregister** | Zahlen nach den Merkmalen aus Abschnitt 4, eine Zeile ohne Erklärung | zitiert das Fachdokument |
 | **Terminregister** | Feste, Märkte, Sitzungen, Saisonwechsel, wiederkehrende Abläufe | allein |
 | **Ausnahmenregister** | bewusste Regelverstöße mit Dokument, Regel, Grund, Datum | allein |
@@ -424,16 +424,16 @@ nicht sofort.
 dreißig Dokumenten weiß niemand mehr auswendig, wo etwas steht; dann entstehen
 Doppelungen, weil das zuständige Dokument nicht gefunden wurde.
 
-**Fünf Regeln für sammelnde Register:** *(Entwurf: fünfte Regel)*
+**Fünf Regeln für sammelnde Register:**
 
 1. **Ein Register erklärt nicht, es verweist.** Eine Zeile, ein Wert, eine Fundstelle.
 2. **Eintrag vor Verwendung.**
 3. **Register werden gelesen, nicht erinnert** — auch dann, wenn man sicher ist. Gelesen
-   wird über die Weltdatenbank (Abschnitt 3a). *(Entwurf)*
+   wird über die Weltdatenbank (Abschnitt 3a).
 4. **Kein Register führt Historie.** Ausgenommen das Ausnahmenregister, in dem die
    datierte Entscheidung der Inhalt ist.
 5. **Die Datenbank liest jedes Register.** Es hält die Form seines Leitfadens ein; ein
-   erzeugtes Register wird nicht von Hand geändert, sondern neu erzeugt. *(Entwurf)*
+   erzeugtes Register wird nicht von Hand geändert, sondern neu erzeugt.
 
 ### Speisende Register
 
@@ -672,17 +672,17 @@ Fehlerquelle.
 
 **Immer geprüft werden:** das zuständige Fachdokument, die betroffenen Register, der
 Plan bei Räumen, die Dokumente aus der „Zieht mit"-Liste. **Gesucht wird mit der
-Weltdatenbank** (Abschnitt 3a): Ding, Name und Volltext. *(Entwurf)*
+Weltdatenbank** (Abschnitt 3a): Ding, Name und Volltext.
 
 ### Danach
 
 | Schritt | Prüfung |
 |---|---|
 | **Gegen den Leitfaden** | Hält sich das Ergebnis an die Regeln des Typs? |
-| **Suchlauf nach dem alten Wert** | Steht die alte Zahl, der alte Name, die alte Angabe noch irgendwo? Gesucht wird mit der Volltextsuche der Datenbank. *(Entwurf)* |
+| **Suchlauf nach dem alten Wert** | Steht die alte Zahl, der alte Name, die alte Angabe noch irgendwo? Gesucht wird mit der Volltextsuche der Datenbank. |
 | **Verknüpfungsprüfung** | Sind alle Dokumente der Kette angepasst? |
 | **Sichtprüfung** | Bei Plänen: gerendert und angesehen |
-| **Datenbankprüfung** *(Entwurf)* | Datenbank neu gebaut, Selbstprüfung ohne Fehler, Hinweise geprüft |
+| **Datenbankprüfung** | Datenbank neu gebaut, Selbstprüfung ohne Fehler, Hinweise geprüft |
 
 **Gemeldet wird nur, was die Prüfung gefunden hat.**
 
@@ -789,7 +789,7 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 - [ ] Sind die sechs Startentscheidungen festgehalten?
 - [ ] Stehen Regelwerke, sechs sammelnde und zwei speisende Register bereit?
 - [ ] Ist das Namensschema für Dokumente festgelegt?
-- [ ] Ist die Weltdatenbank angelegt, mit Weltkürzel, Kennungsregister und Namensdatenbank? *(Entwurf)*
+- [ ] Ist die Weltdatenbank angelegt, mit Weltkürzel, Kennungsregister und Namensdatenbank?
 
 **Bei jedem neuen Dokument**
 
@@ -797,8 +797,8 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 - [ ] Ist es im Dokumentverzeichnis eingetragen?
 - [ ] Gibt es ein Dokument, das dasselbe schon regelt?
 - [ ] Hat es eine „Zieht mit"-Liste, falls seine Zahlen anderswo auftauchen?
-- [ ] Trägt es die Eigenschaft `dokumentart`? *(Entwurf)*
-- [ ] Hält es die Schreibweisen seines Typs ein, und liest die Datenbank es (neu gebaut, Selbstprüfung ohne Fehler)? *(Entwurf)*
+- [ ] Trägt es die Eigenschaft `dokumentart`?
+- [ ] Hält es die Schreibweisen seines Typs ein, und liest die Datenbank es (neu gebaut, Selbstprüfung ohne Fehler)?
 
 **Bei jedem neuen Themengebiet**
 
@@ -810,7 +810,7 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 
 - [ ] Braucht sie überhaupt einen Namen, oder genügt die Funktion?
 - [ ] Hat sie Wohnort, Tätigkeit und eine Verbindung?
-- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
+- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Stimmen Alters- und Geschlechterverteilung in ihrer Gruppe?
 
 **Bei jeder Zahl**
@@ -847,4 +847,4 @@ Tiefenstufen mit Namensschwelle und Verteilung, Bauwerke und Pläne in sechs Gat
 sieben Regeln, Realität als Quelle, die Verfahren der Konsistenzsicherung, der Anschluss
 an Geschichten mit drei Zeitschichten und Rückspeisepflicht, die bewussten Lücken und
 eine Checkliste über alle Arbeitsschritte; dazu die Weltdatenbank mit dem Weg der Daten,
-festen Kennungen und verbindlichen Schreibweisen *(Entwurf)*.
+festen Kennungen und verbindlichen Schreibweisen.

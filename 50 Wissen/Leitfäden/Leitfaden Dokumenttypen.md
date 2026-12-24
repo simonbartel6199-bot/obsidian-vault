@@ -10,7 +10,7 @@ des jeweiligen Typs**. Jeder Typ nennt ihn unten bei sich.
 
 **Die Arbeitsfolge ist damit:** hier nachschlagen, welcher Typ es wird — dann dessen
 Detailleitfaden lesen — dann schreiben — dann die Weltdatenbank neu bauen und prüfen
-(Abschnitt 1.7). *(Entwurf: letzter Schritt)*
+(Abschnitt 1.7).
 
 **Er regelt außerdem nicht:** welche Dokumente eine Welt überhaupt braucht und in
 welcher Reihenfolge sie entstehen (Leitfaden Worldbuilding), und die Form von Regelwerken
@@ -140,7 +140,7 @@ nicht benutzbar. Er passt in eine halbe Zeile.
 
 **Geführt wird das Geburtsjahr**, angezeigt das daraus abgeleitete Alter.
 
-**Die Form ist verbindlich, weil die Weltdatenbank sie liest.** *(Entwurf)* Erkannt werden
+**Die Form ist verbindlich, weil die Weltdatenbank sie liest.** Erkannt werden
 die Zeile oben, Paare `**Vorname (Alter) und Vorname Nachname (Alter), Rolle** — …`,
 Listen `- **Vorname Nachname (Alter)**, Rolle — …` und Tabellen mit den Spalten `Name`
 und `Alter`. Eine Person, die nur im Fließtext ohne diese Form steht, kennt die
@@ -184,7 +184,7 @@ Nachbarbände mit Dateiname.
 **Was anderswo ausführlich steht, wird hier zusammengefasst und verlinkt** — höchstens
 zwei Sätze, ohne eine Einzelheit, die in der Quelle fehlt.
 
-### 1.6 Kopf und Dokumentart *(Entwurf)*
+### 1.6 Kopf und Dokumentart
 
 **Jedes Dokument beginnt mit einem Kopf** (Eigenschaften zwischen zwei Zeilen `---`), der
 mindestens die Eigenschaft `dokumentart` trägt; darunter steht als erste Textzeile die
@@ -203,7 +203,7 @@ mindestens die Eigenschaft `dokumentart` trägt; darunter steht als erste Textze
 Erzeugte Dokumente bekommen ihre Art vom Erzeuger; von Hand wird sie nur bei Dokumenten
 gesetzt, die von Hand entstehen.
 
-### 1.7 In der Weltdatenbank *(Entwurf)*
+### 1.7 In der Weltdatenbank
 
 **Was die Weltdatenbank lesen soll, steht in ihrer Form** (Leitfaden Worldbuilding,
 Abschnitt 3a). Diese Formen gelten für alle Typen; was ein Typ zusätzlich einhält, nennt
@@ -847,7 +847,7 @@ neuen Eintrag mit neuem Datum.
 
 ## 12 · Checklisten
 
-### Alle Dokumente *(Entwurf)*
+### Alle Dokumente
 
 - [ ] Trägt der Kopf die Eigenschaft `dokumentart`, und ist die Überschrift die erste Textzeile?
 - [ ] Halten Personen, Gliederung, Adressen, Maße und Tabellen die Formen aus 1.2 und 1.7 ein?
@@ -921,7 +921,7 @@ Der Leitfaden Dokumenttypen ist der Wegweiser durch alle Typen: der Grundsatz, d
 Welt besser sein darf als die Realität, die Entscheidungstabelle
 in Abschnitt 0, die gemeinsamen Bausteine — Steckbrief,
 Personenzeile mit Aufhänger, Callout-Label, Reibung statt zwingender Konflikt und
-Verweisregeln, Kopf mit Dokumentart und die Formen für die Weltdatenbank *(Entwurf)* —
+Verweisregeln, Kopf mit Dokumentart und die Formen für die Weltdatenbank —
 sowie die Gebietsbände mit der Abgrenzung von Ort und Viertel, den
 Schwellen für einen eigenen Viertelband, dem Ortsband-Raster mit acht Kapiteln, dem
 Viertelband-Raster mit zehn Kapiteln und zwei auslöserabhängigen, der Liste dessen, was
