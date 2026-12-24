@@ -209,7 +209,7 @@ optionale Bände, die erst bei einem Auslöser entstehen.
 
 | Ebene | Pflichtkern | Kommt hinzu bei Auslöser |
 |---|---|---|
-| **Projekt** | Rahmenfestlegung · Regelwerke · sechs sammelnde Register · zwei speisende Register (Abschnitt 6) | — |
+| **Projekt** | Rahmenfestlegung · Regelwerke · sechs sammelnde Register · zwei speisende Register (Abschnitt 6) · Weltdatenbank mit Kennungsregister (Abschnitt 3a) *(Entwurf)* | — |
 | **Übergeordnete Einheit** | Überblicksband: Naturraum, Geschichte, Struktur, Verwaltung · Verzeichnis aller Orte | Themenbände (Wirtschaft, Verkehr, Bildung, Gesundheit, Medien, Kultur, Vereine, Natur, Überlieferung) · Netz aus Politik und Wirtschaft · Reiseführer |
 | **Hauptort** | Ortsband: Geschichte, Struktur, Teilgebiete, Verwaltung, Infrastruktur · Ortsplan | Alltagsband · Personenband · Gesellschaftsstruktur · Beziehungsnetz · Jahreskalender · Ortsführer |
 | **Nebenort** | ein Ortsband mit Kapiteln · Ortsplan | Auslagerung einzelner Kapitel bei Auslöser |
@@ -250,6 +250,59 @@ Nachbarbände.
 
 **Zweck ist die Sortierung:** Gleichartiges landet in der Dateiliste nebeneinander. Das
 Schema ist eine Empfehlung, wird innerhalb eines Projekts aber durchgehalten.
+
+---
+
+## 3a · Die Weltdatenbank *(Entwurf)*
+
+**Jede Welt hat eine Weltdatenbank.** Mit ihr wird gesucht, gezählt, verknüpft und
+geprüft. Die Dokumente bleiben Prosa und Kanon; die Datenbank wird aus ihnen erzeugt,
+nie von Hand gepflegt, und ist selbst kein Kanon.
+
+**Wo sie liegt:** im Ordner `Werkzeuge/` der Welt, zusammen mit ihren Erzeugern und
+Prüfungen: die Datenbankdatei `welt.db` (im Vault, aber nicht versioniert, weil sie bei
+jedem Bau neu entsteht), das Werkzeug `weltdb.py`, das Kennungsregister `welt_ids.json`
+und die Anleitung `README.md`. Sie baut sich neu, sobald eine Quelle neuer ist.
+
+**Weg der Daten:**
+
+> Kanondokumente, Register und Erzählgrundlagen → Erzeuger (je Art ein Skript) →
+> Stichwortnotizen und Datendateien → Weltdatenbank → erzeugte Register, Prüfungen,
+> Szenen und Kapitel
+
+| Regel | Inhalt |
+|---|---|
+| **Eine Lesart je Art** | Jede Art wird an genau einer Stelle aus den Dokumenten gelesen, Personen in einem Erzeuger, Bauwerke in einem anderen. Wer eine Art anders lesen will, ändert ihren Erzeuger, nicht die Datenbank. |
+| **Feste Kennungen** | Jedes Ding bekommt eine Kennung aus Weltkürzel, Art und Nummer, etwa `XX-P-00001` für eine Person. Sie wird nie geändert, gelöscht oder neu vergeben und steht nur in der Datenbank, im Kennungsregister und in den Stichwortnotizen, nie in einem Band. Ausgenommen sind die Nummern des Bauwerksverzeichnisses, die der Gebäudeführer selbst trägt. |
+| **Dokumentart** | Jedes Dokument trägt die Eigenschaft `dokumentart` (Regelbuch 4.10); die Datenbank führt jedes Dokument mit seiner Art. |
+| **Schreibweisen** | Die Datenbank liest feste Schreibweisen: Personenzeile, Überschriften mit Nummer, Tabellen mit festen Spaltenköpfen, Adressen, Raum- und Flächenzeilen. Jeder Detailleitfaden nennt im Abschnitt „In der Weltdatenbank“, welche Formen sein Typ einhält. Sie sind verbindlich. Braucht ein Dokument eine neue Form, wird zuerst der Erzeuger erweitert, dann geschrieben. |
+| **Erzeugte Register** | Was aus der Datenbank entsteht (Namensregister, Übersichten, Lesefassungen), wird nie von Hand geändert. Geändert wird die Quelle, dann wird neu erzeugt. |
+
+**Was sie führt:**
+
+| Bereich | Dinge und Tabellen | Quelle |
+|---|---|---|
+| **Personen** | Personen mit Alter, Rolle, Wohnort, Familie und Mitgliedschaften · Namensvorrat und Vergabe der Namen | Personenzeilen aller Bände, Profile, Namensdatenbank |
+| **Orte** | Gebiete, Teilgebiete, Höfe, Straßen und Plätze, Adressen · Natur: Gipfel, Pässe, Gewässer, Wälder, Schutzgebiete | Orts-, Viertel- und Themenbände, Ortsnamenregister |
+| **Bauwerke** | Bauwerke mit Bauform · Räume mit Flächen | Gebäudeführer, Gebäudebücher, Grundrisse |
+| **Organisationen** | Organisationen, Betriebe, Vereine, Mitglieder, Fahrzeuge, Einsätze | Organisations- und Themenbände, Fuhrparkdokumente |
+| **Zeit** | Zeitleiste, Ereignisse, Epochen, Feste und Bräuche, Termine je Tag, Öffnungszeiten, Wetter, Spiele und Rennen | Geschichte, Terminregister und Kalender, Bände, Chroniken |
+| **Pläne** | Hausnummern, Straßenverläufe, Lagen, Zonen der Themenkarten, Räume und Maße der Grundrisse | Pläne und ihre Skripte |
+| **Netze** | Verbindungen, Spitznamen, wiederkehrende Gags | Beziehungsnetze |
+| **Erzählen** | Geschehen, Nachrichten, Stränge, Aufenthalte, Kleidung, Profile der Hauptfiguren | Chronik, Nachrichtenprotokoll, Kapitel, Kleiderschränke, Vollprofile |
+| **Prüfen** | Abschnitte mit Volltextsuche, Fundstellen, Zahlen, Ausnahmen, Dokumente mit Dokumentart | alle Dokumente, Zahlen- und Ausnahmenregister |
+
+**Gearbeitet wird mit der Datenbank.** Ob ein Name, eine Zahl, eine Adresse oder ein
+Termin schon vergeben ist, wer zu einer Organisation gehört und wo etwas steht, wird mit
+ihr abgefragt (Ding, Name, Volltextsuche), nicht aus dem Gedächtnis und nicht durch
+Blättern. Nach jeder Änderung an einem Dokument wird sie neu gebaut, und ihre
+Selbstprüfung läuft: Fehler werden behoben, Hinweise geprüft.
+
+**Eine neue Welt bekommt ihre Datenbank vor dem ersten Band:** Weltkürzel für die
+Kennungen festlegen, die Werkzeuge einer bestehenden Welt mit Datenbank in den eigenen
+Ordner `Werkzeuge/` übernehmen und auf die eigenen Dokumente umstellen, die eigene
+Namensdatenbank anlegen (Leitfaden Namensregister). Jeder neue Dokumenttyp bekommt mit
+seinem ersten Band seinen Erzeuger.
 
 ---
 
@@ -358,7 +411,7 @@ nicht sofort.
 
 | Register | Inhalt | Führt |
 |---|---|---|
-| **Namensregister** | alle vergebenen Vor- und Nachnamen mit Zähler, nach Jahrgangsgruppen und Herkunftsart | allein |
+| **Namensregister** | alle vergebenen Vor- und Nachnamen mit Zähler, nach Jahrgangsgruppen und Herkunftsart | allein; erzeugt aus der Namensdatenbank *(Entwurf)* |
 | **Zahlenregister** | Zahlen nach den Merkmalen aus Abschnitt 4, eine Zeile ohne Erklärung | zitiert das Fachdokument |
 | **Terminregister** | Feste, Märkte, Sitzungen, Saisonwechsel, wiederkehrende Abläufe | allein |
 | **Ausnahmenregister** | bewusste Regelverstöße mit Dokument, Regel, Grund, Datum | allein |
@@ -371,13 +424,16 @@ nicht sofort.
 dreißig Dokumenten weiß niemand mehr auswendig, wo etwas steht; dann entstehen
 Doppelungen, weil das zuständige Dokument nicht gefunden wurde.
 
-**Vier Regeln für sammelnde Register:**
+**Fünf Regeln für sammelnde Register:** *(Entwurf: fünfte Regel)*
 
 1. **Ein Register erklärt nicht, es verweist.** Eine Zeile, ein Wert, eine Fundstelle.
 2. **Eintrag vor Verwendung.**
-3. **Register werden gelesen, nicht erinnert** — auch dann, wenn man sicher ist.
+3. **Register werden gelesen, nicht erinnert** — auch dann, wenn man sicher ist. Gelesen
+   wird über die Weltdatenbank (Abschnitt 3a). *(Entwurf)*
 4. **Kein Register führt Historie.** Ausgenommen das Ausnahmenregister, in dem die
    datierte Entscheidung der Inhalt ist.
+5. **Die Datenbank liest jedes Register.** Es hält die Form seines Leitfadens ein; ein
+   erzeugtes Register wird nicht von Hand geändert, sondern neu erzeugt. *(Entwurf)*
 
 ### Speisende Register
 
@@ -615,16 +671,18 @@ sondern der Abschnitt, in dem er steht. Die halbe Fundstelle ist die häufigste
 Fehlerquelle.
 
 **Immer geprüft werden:** das zuständige Fachdokument, die betroffenen Register, der
-Plan bei Räumen, die Dokumente aus der „Zieht mit"-Liste.
+Plan bei Räumen, die Dokumente aus der „Zieht mit"-Liste. **Gesucht wird mit der
+Weltdatenbank** (Abschnitt 3a): Ding, Name und Volltext. *(Entwurf)*
 
 ### Danach
 
 | Schritt | Prüfung |
 |---|---|
 | **Gegen den Leitfaden** | Hält sich das Ergebnis an die Regeln des Typs? |
-| **Suchlauf nach dem alten Wert** | Steht die alte Zahl, der alte Name, die alte Angabe noch irgendwo? |
+| **Suchlauf nach dem alten Wert** | Steht die alte Zahl, der alte Name, die alte Angabe noch irgendwo? Gesucht wird mit der Volltextsuche der Datenbank. *(Entwurf)* |
 | **Verknüpfungsprüfung** | Sind alle Dokumente der Kette angepasst? |
 | **Sichtprüfung** | Bei Plänen: gerendert und angesehen |
+| **Datenbankprüfung** *(Entwurf)* | Datenbank neu gebaut, Selbstprüfung ohne Fehler, Hinweise geprüft |
 
 **Gemeldet wird nur, was die Prüfung gefunden hat.**
 
@@ -731,6 +789,7 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 - [ ] Sind die sechs Startentscheidungen festgehalten?
 - [ ] Stehen Regelwerke, sechs sammelnde und zwei speisende Register bereit?
 - [ ] Ist das Namensschema für Dokumente festgelegt?
+- [ ] Ist die Weltdatenbank angelegt, mit Weltkürzel, Kennungsregister und Namensdatenbank? *(Entwurf)*
 
 **Bei jedem neuen Dokument**
 
@@ -738,6 +797,8 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 - [ ] Ist es im Dokumentverzeichnis eingetragen?
 - [ ] Gibt es ein Dokument, das dasselbe schon regelt?
 - [ ] Hat es eine „Zieht mit"-Liste, falls seine Zahlen anderswo auftauchen?
+- [ ] Trägt es die Eigenschaft `dokumentart`? *(Entwurf)*
+- [ ] Hält es die Schreibweisen seines Typs ein, und liest die Datenbank es (neu gebaut, Selbstprüfung ohne Fehler)? *(Entwurf)*
 
 **Bei jedem neuen Themengebiet**
 
@@ -749,7 +810,7 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 
 - [ ] Braucht sie überhaupt einen Namen, oder genügt die Funktion?
 - [ ] Hat sie Wohnort, Tätigkeit und eine Verbindung?
-- [ ] Ist der Name im Namensregister eingetragen?
+- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
 - [ ] Stimmen Alters- und Geschlechterverteilung in ihrer Gruppe?
 
 **Bei jeder Zahl**
@@ -785,4 +846,5 @@ Zahlen- und Summendisziplin mit Kaskade und Plausibilitätsmodell, Menschen in d
 Tiefenstufen mit Namensschwelle und Verteilung, Bauwerke und Pläne in sechs Gattungen mit
 sieben Regeln, Realität als Quelle, die Verfahren der Konsistenzsicherung, der Anschluss
 an Geschichten mit drei Zeitschichten und Rückspeisepflicht, die bewussten Lücken und
-eine Checkliste über alle Arbeitsschritte.
+eine Checkliste über alle Arbeitsschritte; dazu die Weltdatenbank mit dem Weg der Daten,
+festen Kennungen und verbindlichen Schreibweisen *(Entwurf)*.

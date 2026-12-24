@@ -9,7 +9,8 @@ beantwortet sein muss und wie ein fertiger Absatz aussieht, steht im **Detaillei
 des jeweiligen Typs**. Jeder Typ nennt ihn unten bei sich.
 
 **Die Arbeitsfolge ist damit:** hier nachschlagen, welcher Typ es wird — dann dessen
-Detailleitfaden lesen — dann schreiben.
+Detailleitfaden lesen — dann schreiben — dann die Weltdatenbank neu bauen und prüfen
+(Abschnitt 1.7). *(Entwurf: letzter Schritt)*
 
 **Er regelt außerdem nicht:** welche Dokumente eine Welt überhaupt braucht und in
 welcher Reihenfolge sie entstehen (Leitfaden Worldbuilding), und die Form von Regelwerken
@@ -139,6 +140,12 @@ nicht benutzbar. Er passt in eine halbe Zeile.
 
 **Geführt wird das Geburtsjahr**, angezeigt das daraus abgeleitete Alter.
 
+**Die Form ist verbindlich, weil die Weltdatenbank sie liest.** *(Entwurf)* Erkannt werden
+die Zeile oben, Paare `**Vorname (Alter) und Vorname Nachname (Alter), Rolle** — …`,
+Listen `- **Vorname Nachname (Alter)**, Rolle — …` und Tabellen mit den Spalten `Name`
+und `Alter`. Eine Person, die nur im Fließtext ohne diese Form steht, kennt die
+Datenbank nicht.
+
 ### 1.3 Callout-Label
 
 **Wiederkehrende Absatzarten bekommen ein festes, fett gesetztes Label**, immer
@@ -176,6 +183,44 @@ Nachbarbände mit Dateiname.
 
 **Was anderswo ausführlich steht, wird hier zusammengefasst und verlinkt** — höchstens
 zwei Sätze, ohne eine Einzelheit, die in der Quelle fehlt.
+
+### 1.6 Kopf und Dokumentart *(Entwurf)*
+
+**Jedes Dokument beginnt mit einem Kopf** (Eigenschaften zwischen zwei Zeilen `---`), der
+mindestens die Eigenschaft `dokumentart` trägt; darunter steht als erste Textzeile die
+Überschrift `# Titel`. Die sieben Arten (Regelbuch 4.10):
+
+| Art | Wofür |
+|---|---|
+| `kanon` | fertige Bände: was dort steht, gilt |
+| `entwurf` | Kanondokument als Ganzes noch im Entwurf |
+| `register` | Verzeichnisse zum Nachschlagen: Namen, Orte, Zahlen, Termine, Ausnahmen, Chroniken |
+| `leitfaden` | Regeln für Arbeit und Erzählen der Welt: Fachleitfaden, Dialogregeln, Projektblätter |
+| `abgeleitet` | aus dem Kanon erzeugt: Stichwortnotizen, Übersichten, Lesefassungen |
+| `arbeit` | Arbeitsstand: Sammlungen, Tagesblatt, Werkzeugdaten |
+| `vorbild` | reale Vorbilder, kein Kanon |
+
+Erzeugte Dokumente bekommen ihre Art vom Erzeuger; von Hand wird sie nur bei Dokumenten
+gesetzt, die von Hand entstehen.
+
+### 1.7 In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank lesen soll, steht in ihrer Form** (Leitfaden Worldbuilding,
+Abschnitt 3a). Diese Formen gelten für alle Typen; was ein Typ zusätzlich einhält, nennt
+sein Detailleitfaden im Abschnitt „In der Weltdatenbank“.
+
+| Gegenstand | Form |
+|---|---|
+| **Personen** | die Personenzeile aus 1.2 |
+| **Gliederung** | Kapitel `## n · Titel`, Abschnitte `### Titel`; ein Eintrag mit Nummer `### NR · Name`. Jede Fundstelle der Datenbank zeigt auf eine Überschrift |
+| **Adressen** | `Straße Hausnummer` mit dem Namen aus dem Ortsnamenregister; mehrere Häuser als `Straße 24, 26 und 28`. An jeder Adresse steht auf dem Plan ein Haus |
+| **Maße** | Zahl mit Einheit (`3,0 km`, `120 m²`), damit sie nicht als Hausnummer gelesen wird |
+| **Tabellen** | Spaltenköpfe so, wie der Detailleitfaden sie nennt |
+| **Eigennamen von Dingen** | Fahrzeuge, Tiere und Gegenstände mit Namen stehen mit ihrer Gattung („sein Reisemobil Klaus“), weil ein nackter Name als Person gelesen wird |
+| **Kennungen** | Personen- und Dingkennungen stehen nie im Text eines Bandes |
+
+**Neue Form, neuer Erzeuger:** Braucht ein Band eine Form, die die Datenbank noch nicht
+liest, wird zuerst der Erzeuger erweitert und dann geschrieben.
 
 ---
 
@@ -802,6 +847,13 @@ neuen Eintrag mit neuem Datum.
 
 ## 12 · Checklisten
 
+### Alle Dokumente *(Entwurf)*
+
+- [ ] Trägt der Kopf die Eigenschaft `dokumentart`, und ist die Überschrift die erste Textzeile?
+- [ ] Halten Personen, Gliederung, Adressen, Maße und Tabellen die Formen aus 1.2 und 1.7 ein?
+- [ ] Steht keine Kennung im Text?
+- [ ] Ist die Weltdatenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
+
 ### Gebietsbände
 
 - [ ] Steht der Steckbrief am Anfang, mit allen Zuständigkeitszeilen?
@@ -869,7 +921,8 @@ Der Leitfaden Dokumenttypen ist der Wegweiser durch alle Typen: der Grundsatz, d
 Welt besser sein darf als die Realität, die Entscheidungstabelle
 in Abschnitt 0, die gemeinsamen Bausteine — Steckbrief,
 Personenzeile mit Aufhänger, Callout-Label, Reibung statt zwingender Konflikt und
-Verweisregeln — sowie die Gebietsbände mit der Abgrenzung von Ort und Viertel, den
+Verweisregeln, Kopf mit Dokumentart und die Formen für die Weltdatenbank *(Entwurf)* —
+sowie die Gebietsbände mit der Abgrenzung von Ort und Viertel, den
 Schwellen für einen eigenen Viertelband, dem Ortsband-Raster mit acht Kapiteln, dem
 Viertelband-Raster mit zehn Kapiteln und zwei auslöserabhängigen, der Liste dessen, was
 in keinen dieser Bände gehört, und einer Checkliste.
