@@ -17,21 +17,34 @@ bleiben, weil andere Dokumente auf sie verweisen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Einmal je Projekt** | Teil A festlegen und ins Projektblatt Dialog: Referenzsatz und Varianten, Sprachvarianten, Anredetabelle, Fachdomänen, öffentliche Medien; Stimmenkasten in jedem Vollprofil, Stimmenbuch (Checkliste „Einmal je Projekt“) |
+| **2 · Vor jedem Dialog** | Stimme der Figur aus Vollprofil XV oder Stimmenbuch (`python3 weltdb.py alltag "<Name>" XV`); wer sich duzt und welche Spitznamen gelten (`wer "<Name>"`); was die Figur wissen kann (`weiss "<Name>"`, B1) |
+| **3 · Schreiben** | Teil B Regel für Regel; Darstellung nach B7 |
+| **4 · Prüfen** | Faktenabgleich (läuft in `kapitel_pruefen.py`) ohne offenen Befund zu Markern, Spitznamen, Anrede und Wissen; Checkliste „Je Szene“ |
+| **5 · Nachtragen** | neue Spitznamen, Ortsbezeichnungen, Gags und Nachrichten dort, wo die Datenbank sie liest (B9) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Referenzsatz-Varianten, Sprachmuster, Einträge im Stimmenbuch, neue Spitznamen und Gags |
+| **Der Autor entscheidet** | Teil A eines Projekts; jede Änderung am Stimmenkasten eines Vollprofils |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Dialoge heißt das:** Die Leute reden freundlich miteinander, auch wenn sie sich
 necken. Dialekt ist Farbe, nicht Makel. Wer etwas kann, redet sicher darüber. Streit
 gibt es — aber der Ton bleibt menschlich.
-
-**Die drei Grenzen:** Konsistenz geht vor, aber nichts ist in Stein · fachliche
-Richtigkeit bleibt · Konflikt und Reibung bleiben erlaubt, nur nicht als Grundton.
 
 ---
 
@@ -230,6 +243,8 @@ im Fachleitfaden.
 **Kein Zufallsprodukt.** Die etablierten stehen im privaten Beziehungsnetz — mit Ursprung,
 Beteiligten und Formeln. **Neue werden dort nachgetragen**, nicht nur im Kapitel belassen.
 
+---
+
 ## B9 · In der Weltdatenbank
 
 **Was die Weltdatenbank für Dialoge führt** (Leitfaden Worldbuilding, Abschnitt 3a); der
@@ -279,11 +294,7 @@ Faktenabgleich prüft jede Szene dagegen. Die Formen sind verbindlich.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Dialogregeln regelt, wie Figuren sprechen und schreiben — den Grundsatz,
-dass die Welt besser sein darf als die Realität, das Referenzsatz-System mit
-phonetischer Verschriftlichung und Wortersatz statt Satzverdrehung, die Grammatikprüfung,
-die Anrede nach Nähe, die Figurenstimme im Vollprofil mit dem Stimmenbuch als
-Kompaktfassung, die Prüfregeln zu Wissen, Erklärung, Subtext, Fachsprache, Rhythmus,
-Schriftlichem, Darstellung und Running Gags, und die Checklisten je Projekt und je Szene. Dazu kommt, was die Weltdatenbank für Dialoge führt und prüft.
+Ein Dialog ist fertig, wenn jede Zeile nur diese eine Figur sagen könnte, der
+Faktenabgleich nichts Offenes meldet und die Checkliste „Je Szene“ ganz erfüllt ist.

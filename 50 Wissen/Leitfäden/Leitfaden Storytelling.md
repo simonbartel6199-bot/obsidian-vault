@@ -18,19 +18,35 @@ und Kapitelüberschriften bleiben, weil andere Dokumente auf sie verweisen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Einmal je Sitzung lesen** | diesen Leitfaden, Leitfaden Dialogregeln, das Projektblatt Storytelling und das Projektblatt Dialog der Welt (C0) |
+| **2 · Vor dem Tag** | `python3 termine.py tagesplan JJJJ-MM-TT` — Übersicht der Termine des Tages, nur im Chat (B6) |
+| **3 · Vor jedem Abschnitt** | Szenenpaket `python3 szene.py --zeit "JJJJ-MM-TT HH:MM" --ort "<Ort>" --figuren "<Namen>"`: Ort, Besetzung, Termine, Öffnungszeiten, Wetter, Licht, Kleidung, Dinge, was jede Figur erlebt und weiß; dazu die Stellen, die das Paket nicht abdeckt (C0); bei mehreren Strängen die Zeitleiste (B7) |
+| **4 · Schreiben** | genau ein Abschnitt je Antwort, 400 bis 550 Wörter (B6), Überschrift, Strangüberschrift, Ereigniszeile und Uhrzeit-Vermerk in der Form aus B2, B7 und C6a; Handwerk nach Teil A |
+| **5 · Prüfen vor dem Zeigen** | `python3 kapitel_pruefen.py "<Kapitelnotiz>" --abschnitt …` (mit Faktenabgleich) ohne offenen Befund; Selbstcheck nach C5 |
+| **6 · Nach dem Kapitel** | Rückspeisungen (C3), Nachrichtenprotokoll (C4), Chronik; Datenbank neu bauen, ihre Prüfungen ohne Offenes; Checkliste (C7) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
 
-**Für Geschichten heißt das:** Abschnitt A7.
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schreibt ohne Rückfrage** | den Abschnitt nach der Vorgabe; die genaue Uhrzeit bei einer ungefähren Zeitangabe (B6); Chronik- und Protokollzeilen zum Erzählten |
+| **Claude fragt kurz nach** | bei einer Vorgabe ohne Zeitbezug; nach dem Ende des Tages einer Figur; Rückspeisungen, die eine Bestätigung brauchen, nur als Fragekarte (C3) |
+| **Der Autor entscheidet** | was passiert (nichts wird zugespitzt, was nicht bestellt ist, A7); wann der Erzähltag endet (B6); jede Rückspeisung, die Kanon ändert |
 
-**Die drei Grenzen:** Konsistenz geht vor, aber nichts ist in Stein · fachliche
-Richtigkeit bleibt · Konflikt und Reibung bleiben erlaubt, nur nicht als Grundton.
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
+
+**Für Geschichten heißt das:** Abschnitt A7 — die Welt ist freundlich, die Figuren sind
+fähig, Konflikte heben sich vom Grundton ab.
 
 ---
 
@@ -439,7 +455,7 @@ dann Chronik.
 
 | Was entsteht | Wohin |
 |---|---|
-| neue Person | Personenband des Ortes **und** Namensregister |
+| neue Person | Personenband des Ortes, Name mit der Namensdatenbank vorgeschlagen und geprüft (Leitfaden Namensregister, Abschnitt 4) |
 | neues Gebäude | Gebäudeführer, mit Stufe und Nummer |
 | neue Zahl | Zahlenregister und führendes Fachdokument |
 | neuer Termin | Terminregister oder Kalender |
@@ -569,12 +585,8 @@ geschlossen haben.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Storytelling regelt, wie aus einem Kanon Geschichte wird — den Grundsatz,
-dass die Welt besser sein darf als die Realität, das Erzählhandwerk mit Grundprinzip,
-Handwerk in Bewegung, Orten, Namen, Fachsprache, Zurückhaltung und Grundton, die
-Kapitel- und Zeitführung mit Standardperspektive, Überschrift und Ereigniszeile je Abschnitt,
-Einführung, Startpunkt, Startpaket, Fortsetzung, mehreren Strängen und Einsätzen samt
-Funk, und die Prüfregeln vom vollständigen Lesen über Termine, Licht, Rückspeisung,
-Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende. Dazu kommen die Formen, in denen die Weltdatenbank Kapitel und Stränge liest.
+Ein Abschnitt ist fertig, wenn er die Form aus B2, B7 und C6a hat, `kapitel_pruefen.py`
+nichts Offenes meldet, der Selbstcheck bestanden ist und Rückspeisungen, Nachrichten und
+Chronik eingetragen sind.
