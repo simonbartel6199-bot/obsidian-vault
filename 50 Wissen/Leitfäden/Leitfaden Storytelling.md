@@ -223,7 +223,7 @@ Ereignis, nicht die ganze Welt.
 **Nach Mitternacht gilt das Kalenderdatum.** Beginnt ein Kapitel nach Mitternacht, trägt
 seine Überschrift den neuen Tag. Läuft ein Strang über Mitternacht oder beginnt ein
 späterer Strang danach, nennt seine Strangüberschrift das Datum:
-`*Ort · Mittwoch, 7. Januar 2026 · 0:30 Uhr*`. *(Entwurf)* Ob der Tag einer Figur zu Ende ist, sagt
+`*Ort · Mittwoch, 7. Januar 2026 · 0:30 Uhr*`. Ob der Tag einer Figur zu Ende ist, sagt
 das Datum nicht (B6).
 
 ---
@@ -310,7 +310,7 @@ immer auch ein Strangwechsel und braucht die Entfernung als Realität.
 | Element | Regel |
 |---|---|
 | **Kapitelüberschrift** | einmal am Anfang, mit der Uhrzeit des **ersten** Strangs |
-| **Strangüberschrift** | vor jedem Strang, auch dem ersten, kursiv: `*Ort · Uhrzeit*` *(Entwurf)* |
+| **Strangüberschrift** | vor jedem Strang, auch dem ersten, kursiv: `*Ort · Uhrzeit*` |
 | **Ereigniszeile** | direkt darunter: nächster öffentlicher Termin · je vorkommende Figur ihr nächster Termin (B2) |
 | **Trenner** | Leerzeile, `---`, Leerzeile |
 | **Uhrzeit-Vermerk** | am Ende **jedes** Strangs, kursiv: `*7:12 Uhr.*` |
@@ -495,7 +495,7 @@ Chat verloren.
 
 ---
 
-## C6a · In der Weltdatenbank *(Entwurf)*
+## C6a · In der Weltdatenbank
 
 **Jedes Kapitel wird von der Weltdatenbank gelesen** (Leitfaden Worldbuilding,
 Abschnitt 3a). Aus ihm entstehen Stränge, Aufenthalte und das Wissen der Figuren; die
@@ -563,9 +563,9 @@ geschlossen haben.
 - [ ] Neue Details zurückgespeist, Ereignisse in die Chronik?
 - [ ] Nicht gefragt, wie es weitergeht?
 - [ ] Am Sitzungsende alles als Datei ausgegeben?
-- [ ] Hat die Kapitelnotiz Beginn und Besetzung mit jeder vorkommenden Person? *(Entwurf)*
-- [ ] Haben Kapitelüberschrift, Strangüberschriften, Ereigniszeilen und Vermerke die Form aus C6a? *(Entwurf)*
-- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und melden ihre Prüfungen nichts Offenes? *(Entwurf)*
+- [ ] Hat die Kapitelnotiz Beginn und Besetzung mit jeder vorkommenden Person?
+- [ ] Haben Kapitelüberschrift, Strangüberschriften, Ereigniszeilen und Vermerke die Form aus C6a?
+- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und melden ihre Prüfungen nichts Offenes?
 
 ---
 
@@ -577,4 +577,4 @@ Handwerk in Bewegung, Orten, Namen, Fachsprache, Zurückhaltung und Grundton, di
 Kapitel- und Zeitführung mit Standardperspektive, Überschrift und Ereigniszeile je Abschnitt,
 Einführung, Startpunkt, Startpaket, Fortsetzung, mehreren Strängen und Einsätzen samt
 Funk, und die Prüfregeln vom vollständigen Lesen über Termine, Licht, Rückspeisung,
-Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende. Dazu kommen die Formen, in denen die Weltdatenbank Kapitel und Stränge liest. *(Entwurf)*
+Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende. Dazu kommen die Formen, in denen die Weltdatenbank Kapitel und Stränge liest.

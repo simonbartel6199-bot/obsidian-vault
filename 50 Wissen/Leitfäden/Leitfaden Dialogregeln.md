@@ -230,7 +230,7 @@ im Fachleitfaden.
 **Kein Zufallsprodukt.** Die etablierten stehen im privaten Beziehungsnetz — mit Ursprung,
 Beteiligten und Formeln. **Neue werden dort nachgetragen**, nicht nur im Kapitel belassen.
 
-## B9 · In der Weltdatenbank *(Entwurf)*
+## B9 · In der Weltdatenbank
 
 **Was die Weltdatenbank für Dialoge führt** (Leitfaden Worldbuilding, Abschnitt 3a); der
 Faktenabgleich prüft jede Szene dagegen. Die Formen sind verbindlich.
@@ -275,7 +275,7 @@ Faktenabgleich prüft jede Szene dagegen. Die Formen sind verbindlich.
 - [ ] Funk kursiv eingerückt mit Anrede, Gedanken kursiv in Klammern?
 - [ ] Nachrichten wie getippt, im eigenen Stil?
 - [ ] Neue Running Gags ins Beziehungsnetz nachgetragen?
-- [ ] Stehen neue Spitznamen, Ortsbezeichnungen, Gags und Nachrichten dort, wo die Datenbank sie liest (B9)? *(Entwurf)*
+- [ ] Stehen neue Spitznamen, Ortsbezeichnungen, Gags und Nachrichten dort, wo die Datenbank sie liest (B9)?
 
 ---
 
@@ -286,4 +286,4 @@ dass die Welt besser sein darf als die Realität, das Referenzsatz-System mit
 phonetischer Verschriftlichung und Wortersatz statt Satzverdrehung, die Grammatikprüfung,
 die Anrede nach Nähe, die Figurenstimme im Vollprofil mit dem Stimmenbuch als
 Kompaktfassung, die Prüfregeln zu Wissen, Erklärung, Subtext, Fachsprache, Rhythmus,
-Schriftlichem, Darstellung und Running Gags, und die Checklisten je Projekt und je Szene. Dazu kommt, was die Weltdatenbank für Dialoge führt und prüft. *(Entwurf)*
+Schriftlichem, Darstellung und Running Gags, und die Checklisten je Projekt und je Szene. Dazu kommt, was die Weltdatenbank für Dialoge führt und prüft.
