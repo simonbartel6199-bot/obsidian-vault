@@ -171,6 +171,26 @@ wird.
 
 ---
 
+## 7a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Gebäudeführer liest** (Leitfaden Worldbuilding,
+Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Eintrag** | Überschrift `### NR · Name · …` mit der Nummer des Bauwerksverzeichnisses; die Nummer behält das Bauwerk für immer | Bauwerk mit fester Kennung |
+| **Kopfzeile** | direkt unter der Überschrift kursiv `*Baujahre … · Baustil · Lage*` | Baujahre, Baustil, Lage |
+| **Gestalt** | Baustoffe, Dach und Geschosse im Text; fett ausgezeichnete Punkte mit ihrem ersten Satz | Bauform des Bauwerks, Stichworte der Notiz |
+| **Räume** | Raumtabelle `\| Raum \| Lage \| Maße \| … \|` | Räume mit Lage im Haus und Maßen |
+| **Häuser einer Zeile** | Absatz je Haus, beginnend mit der Adresse fett: `**Hauptplatz 6.** Ein Haus der …` | Baustil an der Adresse |
+| **Öffnungszeiten** | ein Satz mit Wochentagen und Spanne im Eintrag | Öffnungszeiten des Bauwerks |
+| **Plan** | dieselbe Nummer im Kommentar des Plans (Leitfaden Pläne, 11a) | Lage des Bauwerks |
+
+**Die Sammelliste und die Stufe** liest die Datenbank nicht; maßgeblich für sie bleibt der
+Gebäudeführer selbst.
+
+---
+
 ## 8 · Checkliste
 
 - [ ] Erfüllt jedes Bauwerk das Aufnahmekriterium?
@@ -186,6 +206,8 @@ wird.
 - [ ] Stehen reale Vorbilder nur in Sammelliste oder Vorbildband?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die reichere plausible Variante gewählt worden?
+- [ ] Hat jeder Eintrag die Überschrift mit Nummer und die Kopfzeile aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Steht dieselbe Nummer im Kommentar des Plans? *(Entwurf)*
 
 ---
 
@@ -196,4 +218,4 @@ die Welt besser sein darf als die Realität, das Aufnahmekriterium, die fünf St
 C, E und G mit der Arbeitsteilung zwischen Führer und Buch bei Stufe G, die Gliederung
 nach Geografie mit Teilabschlüssen und Gesamtübersicht, die dauerhafte Nummerierung mit
 Ortskürzel, den Eintrag mit Kopfzeile, Datenzeile und Umfang je Stufe, die Sammelliste
-als Vorlauf und eine Checkliste.
+als Vorlauf und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Gebäudeführer liest. *(Entwurf)*

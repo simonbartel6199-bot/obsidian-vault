@@ -117,6 +117,23 @@
 
 ---
 
+## 8a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Fuhrparkdokument liest** (Leitfaden Worldbuilding,
+Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Fahrzeug einer Organisation** | Überschrift `### Funkrufname · Typ · Baujahr · Stellplatz` | Fahrzeug mit fester Kennung, Funkrufname als Schlüssel, Stellplatz |
+| **Fahrzeug einer Person** | `#### Name oder Typ · Typ · Baujahr · Stellplatz` unter der Überschrift der Halterin oder des Halters `### Vorname Nachname` | Fahrzeug, Halter |
+| **Farbe** | im Datenblatt des Fahrzeugs; fehlt sie dort, gilt das Vollprofil der Halterin oder des Halters | Farbe des Fahrzeugs |
+
+**Funkrufnamen und Typen** heißen in allen Bänden, Chroniken und Geschichten genau wie
+hier, damit jede Nennung dem Fahrzeug zugeordnet wird. Fahrzeuge mit Eigennamen stehen
+mit ihrer Gattung („sein Reisemobil Klaus“).
+
+---
+
 ## 9 · Checkliste
 
 - [ ] Steht der Zuschnitt mit „Zieht mit“-Zeile oben?
@@ -127,9 +144,11 @@
 - [ ] Hat jeder technische Wert eine Quelle, und steht keine Herkunft aus Datenblättern im Kanon?
 - [ ] Haben Nachbarorganisationen ohne eigenen Band ein eigenes Kapitel?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Hat jedes Fahrzeug die Überschrift aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Heißen Funkrufnamen und Typen in den anderen Dokumenten genau wie hier? *(Entwurf)*
 
 ---
 
 ## Fertig
 
-Der Leitfaden Fuhrparkdokument regelt Aufbau und Tiefe des Dokuments über die Fahrzeuge einer Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität, die Datenblätter als Arbeitsmaterial ohne Herkunft im Kanon, die Übersicht mit Summenzeile, je Fahrzeug einen Abschnitt in fester Reihenfolge mit Prüfung gegen den Stellplatz, Behälter, Anhänger, Gerät und Tradition, eigene Kapitel für Nachbarorganisationen und eine Checkliste.
+Der Leitfaden Fuhrparkdokument regelt Aufbau und Tiefe des Dokuments über die Fahrzeuge einer Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität, die Datenblätter als Arbeitsmaterial ohne Herkunft im Kanon, die Übersicht mit Summenzeile, je Fahrzeug einen Abschnitt in fester Reihenfolge mit Prüfung gegen den Stellplatz, Behälter, Anhänger, Gerät und Tradition, eigene Kapitel für Nachbarorganisationen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Fuhrparkdokument liest. *(Entwurf)*

@@ -147,6 +147,22 @@ und auf den Fachleitfaden verweisen — sie sparen Wege.
 
 ---
 
+## 6a · In der Weltdatenbank *(Entwurf)*
+
+**Die Projektfassung** trägt im Kopf `dokumentart: leitfaden` und wird von der
+Weltdatenbank als Leitfaden geführt, nicht als Kanon. Adressen, Namen und Lagen in ihren
+Beispielen prüft die Datenbank nicht gegen Plan und Register.
+
+**Begriffe wie in der Datenbank:** Funkrufnamen, Fahrzeugtypen, Dienstgrade, Funktionen
+und Stichworte schreibt die Projektfassung genau wie Fuhrparkdokument, Organisationsband
+und Chroniken, damit Szenen und Chroniken sie zuordnen.
+
+**Prüfungen:** Regeln der Projektfassung, deren Verstoß an den Daten erkennbar ist (etwa
+eine Rolle ohne die nötige Ausbildung oder ein Einsatz ohne passendes Fahrzeug), bekommen
+eine Prüfung in der Datenbank, und die Projektfassung nennt sie.
+
+---
+
 ## 7 · Checkliste
 
 - [ ] Stehen die Vorschriften mit Kurzbezeichnung und Titel oben?
@@ -158,6 +174,8 @@ und auf den Fachleitfaden verweisen — sie sparen Wege.
 - [ ] Steht die Praxis neben der Norm, wo sie abweicht?
 - [ ] Ist der fachliche Kern der Projektfassung wortgleich mit der neutralen?
 - [ ] Sagt der Kopf der Projektfassung, worauf sie beruht?
+- [ ] Trägt die Projektfassung `dokumentart: leitfaden` im Kopf? *(Entwurf)*
+- [ ] Schreibt sie Funkrufnamen, Typen, Dienstgrade und Stichworte wie die Datenbank? *(Entwurf)*
 
 ---
 
@@ -167,4 +185,4 @@ Der Leitfaden Fachleitfaden regelt, wie ein Fachleitfaden entsteht — den Grund
 besonders strenger fachlicher Richtigkeit, die zwei Fassungen aus neutralem Leitfaden und
 Projektfassung mit wortgleichem Kern, die Quellenregeln, das Kapitelmuster mit zehn
 Kapiteln, die Regeln für den Text, das Einweben der Welt in die Projektfassung, das
-Verhältnis zu den übrigen Leitfäden und eine Checkliste.
+Verhältnis zu den übrigen Leitfäden und eine Checkliste. Dazu kommt, wie die Projektfassung in der Weltdatenbank geführt wird. *(Entwurf)*

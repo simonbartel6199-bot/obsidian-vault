@@ -208,6 +208,24 @@ Platznot, eine Halle, die zu kurz ist, ein Raum, der zweimal umgewidmet wurde.
 
 ---
 
+## 9a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Dienstgebäudebuch liest** (Leitfaden Worldbuilding, Abschnitt 3a;
+Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Bauwerk** | Name und Nummer wie im Gebäudeführer | Fundstellen am Bauwerk |
+| **Räume** | aus den Grundrissen (Leitfaden Pläne, 11a), Planordner wie der Name des Buchs; die Raumtabelle im Text führt dieselben Raumnamen | Räume mit Flächen; die Prüfung vergleicht Plan und Buch |
+| **Maße** | Teilbereiche als `Vorhalle 19,2 × 9,1 m` | Maße der Teilbereiche |
+| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) | Personen mit Rolle und Bauwerk |
+| **Öffnungszeiten** | ein Satz mit dem Namen des Orts vor der Zeit: Wochentage, Spanne, Zeitraum | Öffnungszeiten |
+
+**Fahrzeuge** stehen im Fuhrparkdokument; das Buch nennt die Stellplätze so, wie das
+Fuhrparkdokument sie führt.
+
+---
+
 ## 10 · Checkliste
 
 - [ ] Sagt der Zuschnitt, ob die Außenarchitektur hier oder im Gebäudeführer steht?
@@ -221,6 +239,7 @@ Platznot, eine Halle, die zu kurz ist, ein Raum, der zweimal umgewidmet wurde.
 - [ ] Stimmt die Stellplatzbelegung mit Organisationsband und Plan überein?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Stehen Räume, Maße, Personen und Stellplätze in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
 
 ---
 
@@ -231,4 +250,4 @@ Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität
 Sichtbeton, den Kopf mit Zuschnitt und der Architekturteilung nach Bemerkenswertheit,
 den Einstieg über das Parken, den Alarmweg für Einsatzgebäude, die Beschreibung
 Gebäudeteil für Gebäudeteil mit sieben verbindlichen Raumetiketten, die bewusst doppelte
-Stellplatzbelegung mit dem Plan als Schiedsrichter, den Hof und eine Checkliste.
+Stellplatzbelegung mit dem Plan als Schiedsrichter, den Hof und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Dienstgebäudebuch liest. *(Entwurf)*

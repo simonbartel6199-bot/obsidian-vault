@@ -473,6 +473,26 @@ amtlich nicht so ist. Wo beide zusammenfallen, genügt ein Satz.
 
 ---
 
+## 19a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Viertelband liest** (Leitfaden Worldbuilding, Abschnitt 3a;
+Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) im Kapitel der Menschen, gegliedert nach Teilgebieten; der Wohnort als Adresse `Straße Hausnummer` oder mit „wohnt in …“ | Personen mit Viertel, Teilgebiet und Wohnort |
+| **Teilgebiete** | je Teilgebiet eine eigene Überschrift mit seinem Namen | Teilgebiete, liegen im Viertel |
+| **Straßen und Plätze** | die Straßentabelle in Kapitel 3 mit der Spalte `Benannt nach` | Straßen und Plätze mit Namensgeber und anliegenden Bauwerken |
+| **Betriebe** | Listenzeile `- **Name** — …` mit der Gattung im Namen (Bäckerei, Café, Gasthaus, Laden, Werkstatt …) unter der Überschrift ihrer Straße oder mit Adresse; wer ihn führt, steht fett im selben Eintrag oder hat ihn in der Rolle seiner Personenzeile; Angestellte mit ihrer Rolle (Aushilfe, Kellnerin, Auszubildender); der Ruhetag als „Ruhetag Montag“ oder „montags geschlossen“ | Betriebe mit Lage, Adresse, Ruhetag, wer führt und wer dort arbeitet |
+| **Öffnungszeiten** | ein Satz mit dem Namen des Orts vor der Zeit: Wochentage („Montag bis Samstag“), Spanne („von 8 bis 18 Uhr“, „8–18 Uhr“), Zeitraum („im Advent“) | Öffnungszeiten; Abfrage, ob ein Ort zu einer Zeit offen ist |
+| **Bauwerke** | Name oder Nummer wie im Gebäudeführer | Fundstellen am Bauwerk |
+
+**Jede Nennung zählt als Fundstelle** unter der Überschrift, in der sie steht. Nach jedem
+Kapitel wird die Datenbank neu gebaut; ihre Selbstprüfung meldet Adressen ohne Haus auf
+dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder Adressen.
+
+---
+
 ## 20 · Checkliste
 
 - [ ] Nennt der Steckbrief Grenzen, angrenzende Viertel, Namensherkunft und zuständige Wache?
@@ -491,6 +511,8 @@ amtlich nicht so ist. Wo beide zusammenfallen, genügt ein Satz.
 - [ ] Bleiben die Kapitelnummern erhalten, auch wenn ein optionales Kapitel entfällt?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler? *(Entwurf)*
 
 ---
 
@@ -501,4 +523,4 @@ die Welt besser sein darf als die Realität, die Lesearbeit vor
 dem Schreiben, drei Umfangsspannen nach Ausstattung des Viertels, die Kapitelfolge von
 außen nach innen mit drei optionalen Kapiteln, je Kapitel Zweck, Umfang, Pflichtfragen
 und Form, dazu die Abgrenzung zu Stadtband, Gebäudebüchern und Organisationsbänden und
-eine Checkliste.
+eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Viertelband liest. *(Entwurf)*

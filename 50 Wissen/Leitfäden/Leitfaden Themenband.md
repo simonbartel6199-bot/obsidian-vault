@@ -188,6 +188,25 @@ benutzen.
 
 ---
 
+## 7a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Themenband liest** (Leitfaden Worldbuilding, Abschnitt 3a;
+Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) beim Gegenstand, zu dem sie gehören | Personen mit Rolle und Zugehörigkeit |
+| **Betriebe** | Baustein Betrieb mit Listenzeile `- **Name** — …`, Gattung im Namen, Adresse `Straße Hausnummer`, wer ihn führt fett im selben Eintrag, Ruhetag als „Ruhetag Montag“ | Betriebe mit Adresse, Ruhetag, wer führt und wer dort arbeitet |
+| **Vereine** | Übersichtstabelle `\| Nr \| Verein \| Bereich \| Ort \|`; je Verein ein Abschnitt `### Vereinsname`, Abteilungen `#### Name`, die Mitglieder fett mit Alter | Vereine mit Bereich, Ort und Mitgliedern |
+| **Verkehr** | Linientabellen mit Weg, Länge, Fahrzeit, Takt und Fahrzeug; Takte als `\| Wann \| Takt \|` mit „6 bis 20 Uhr“ und „alle 10 Minuten“ | Linien, Linienwege und Takte; Abfragen, was zu einer Zeit fährt und wie man von A nach B kommt |
+| **Öffnungszeiten** | ein Satz mit dem Namen des Orts vor der Zeit: Wochentage, Spanne („von 8 bis 18 Uhr“), Zeitraum („im Advent“) | Öffnungszeiten |
+| **Liegenschaften** | Name oder Nummer wie im Gebäudeführer, Adresse in der Liegenschaftszeile | Fundstellen am Bauwerk, Lage |
+
+**Ein Themenband mit neuen Gegenständen** (etwa einer neuen Verkehrsart) bekommt seine
+Lesestelle in der Datenbank, bevor er geschrieben wird.
+
+---
+
 ## 8 · Checkliste
 
 - [ ] Hat der Überblick einen Steckbrief als Tabelle?
@@ -200,6 +219,8 @@ benutzen.
 - [ ] Trägt das Alltagskapitel, falls vorhanden, einen themenbezogenen Namen?
 - [ ] Liegen alle Teile mindestens bei ihrer Untergrenze?
 - [ ] Ist überall die reichere plausible Variante gewählt worden?
+- [ ] Stehen Betriebe, Vereine, Linien, Takte und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler? *(Entwurf)*
 
 ---
 
@@ -209,4 +230,4 @@ Der Leitfaden Themenband regelt die Tiefe eines Sachgebietsbands — den Grundsa
 die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreiben,
 Umfangsspannen als Untergrenzen, den Überblick mit Steckbrief, die Gegenstandskapitel mit
 Pflichtfragen je Sorte, das feste Schlusskapitel „Was quer liegt", das optionale
-Alltagskapitel mit themenbezogenem Namen und eine Checkliste.
+Alltagskapitel mit themenbezogenem Namen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Themenband liest. *(Entwurf)*

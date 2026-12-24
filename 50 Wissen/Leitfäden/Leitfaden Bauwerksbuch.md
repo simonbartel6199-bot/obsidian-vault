@@ -220,6 +220,21 @@ stehen zusätzlich im Ausnahmenregister.
 
 ---
 
+## 9a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Bauwerksbuch liest** (Leitfaden Worldbuilding, Abschnitt 3a;
+Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Bauwerk** | Name und Nummer wie im Gebäudeführer | Fundstellen am Bauwerk |
+| **Räume** | aus den Grundrissen (Leitfaden Pläne, 11a), Planordner wie der Name des Buchs; die Raumtabelle im Text führt dieselben Raumnamen | Räume mit Flächen; die Prüfung vergleicht Plan und Buch |
+| **Maße** | Teilbereiche als `Vorhalle 19,2 × 9,1 m` | Maße der Teilbereiche |
+| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) | Personen mit Rolle und Bauwerk |
+| **Öffnungszeiten** | ein Satz mit dem Namen des Orts vor der Zeit: Wochentage, Spanne, Zeitraum | Öffnungszeiten |
+
+---
+
 ## 10 · Checkliste
 
 - [ ] Hat der Kopf Bauwerksnummer, Grundriss mit Maßstab, Detailplantabelle, Maßkette und Steckbrief?
@@ -235,6 +250,7 @@ stehen zusätzlich im Ausnahmenregister.
 - [ ] Ist der Grundriss selbst entworfen und nicht vom Vorbild übernommen?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die prächtigere plausible Variante gewählt worden?
+- [ ] Stehen Räume, Maße, Personen und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
 
 ---
 
@@ -245,4 +261,4 @@ Bauwerk — den Grundsatz, dass die Welt besser sein darf als die Realität und 
 besonders prächtig und erhalten, den festen Rahmen aus Kopf mit Maßkette,
 Gesamteindruck, Grundriss und Maße, Nutzung heute und dem Bau in Etappen, die freie
 Mitte, die dem Bauwerk folgt, mit Rundgang, Besucherweg und Hausbuchregeln für bewohnte
-Teile, und eine Checkliste.
+Teile, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Bauwerksbuch liest. *(Entwurf)*

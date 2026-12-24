@@ -423,6 +423,26 @@ mitbenutzt, wer bei Beschaffungen bevorzugt wird. Das knüpft an Kapitel 1 an.
 
 ---
 
+## 17a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Organisationsband liest** (Leitfaden Worldbuilding,
+Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Organisation** | ein Band je Organisation; Name, Kurzbeschreibung, Stichworte und Verbindungen stehen im Erzeuger der Organisationen | Organisation mit Notiz und Verbindungen |
+| **Personal** | Personenzeile (Leitfaden Dokumenttypen, 1.2) oder Personaltabelle mit `Name` in der ersten Spalte, darunter Dienstgrad, Funktion, Zusatzausbildungen; Tabellen je Standort oder Einheit unter `### Standort · Einheit` | Mitglieder mit Standort, Dienstgrad, Funktion und Ausbildungen |
+| **Zugehörigkeit** | wer zur Organisation gehört, ergibt sich aus ganzem Band, Kapitel oder Rolle; die Regeln dafür stehen im Erzeuger der Organisationen | Beziehung „Mitglied von“ |
+| **Standorte** | Name oder Nummer wie im Gebäudeführer, Adresse `Straße Hausnummer` | Standorte mit Lage |
+| **Sprechstunden und Öffnungszeiten** | ein Satz mit dem Namen der Stelle vor der Zeit: Wochentage, Spanne, Zeitraum | Öffnungszeiten |
+| **Fahrzeuge** | stehen im Fuhrparkdokument; der Band nennt sie mit Funkrufnamen und Typ wie dort | Fahrzeuge mit Stellplatz |
+
+**Eine neue Organisation** bekommt mit ihrem Band ihren Eintrag im Erzeuger der
+Organisationen. Prüfungen der Datenbank, die aus dem Band folgen (etwa Dienstjahre oder
+Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
+
+---
+
 ## 18 · Checkliste
 
 - [ ] Steht der Zuschnitt-Kasten ganz oben, mit allen vier Angaben?
@@ -439,6 +459,8 @@ mitbenutzt, wer bei Beschaffungen bevorzugt wird. Das knüpft an Kapitel 1 an.
 - [ ] Greift eine der beiden Auslagerungsschwellen für die Profile?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
+- [ ] Haben Personal, Standorte und Sprechstunden die Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Hat die Organisation ihren Eintrag im Erzeuger der Organisationen? *(Entwurf)*
 
 ---
 
@@ -449,4 +471,4 @@ dass die Welt besser sein darf als die Realität, die Abgrenzung zum Fachleitfad
 Lesearbeit vor dem Schreiben, drei Umfangsspannen, die Kapitelfolge von der Struktur über
 die Dinge und die Menschen zu den Regeln, je Kapitel Zweck, Umfang, Pflichtfragen und
 Form, die Dreiteilung der Fahrzeugangaben zwischen Band, Gebäudebuch und
-Fuhrparkdokument, die Auslagerungsschwelle für Profile und eine Checkliste.
+Fuhrparkdokument, die Auslagerungsschwelle für Profile und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Organisationsband liest. *(Entwurf)*

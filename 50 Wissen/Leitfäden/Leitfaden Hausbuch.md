@@ -344,6 +344,25 @@ Teil des Hauses — und bekommt nur dann mehr Platz, wenn dort etwas passiert.
 
 ---
 
+## 17a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus Haus- und Wohnungsbuch liest** (Leitfaden Worldbuilding,
+Abschnitt 3a; Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Haus** | Überschrift `# Hausbuch <Adresse oder Name>` bzw. `# Wohnungsbuch …`; vor einem Komma steht der Name, unter dem das Haus in der Datenbank geführt wird | Haus, in dem die Räume liegen |
+| **Flächen** | Flächentabelle in Kapitel 3, erste Spalte der Raum, zweite die Fläche als `11,2 m²` | Räume mit Fläche |
+| **Räume** | in Kapitel 4 je Raum ein Absatz, beginnend mit `**Raum, 12,0 m².**`; zwei gleiche Räume als `**Abseite Nord und Abseite Süd, je 6,0 m².**`; Geschosse als `### Geschoss` | Räume mit Fläche, Geschoss und Beschreibung |
+| **Einrichtung** | Möbel und Stücke, die zählen, fett im Raumabsatz | Einrichtung je Raum |
+| **Plan** | Grundriss in `Plaene/<Name des Buchs>/`, Raumnamen wie im Buch (Leitfaden Pläne, 11a) | Abgleich Plan und Buch: Räume und Flächen |
+| **Bewohner** | Personenzeile; der Wohnort als Adresse des Hauses | wohnt in |
+
+**Bei Widerspruch gilt der Plan.** Die Prüfung der Pläne meldet Räume, die nur im Plan
+oder nur im Buch stehen, und Flächen, die abweichen.
+
+---
+
 ## 18 · Checkliste
 
 - [ ] Ist der Steckbrief eine Tabelle mit allen Pflichtfeldern?
@@ -362,6 +381,8 @@ Teil des Hauses — und bekommt nur dann mehr Platz, wenn dort etwas passiert.
 - [ ] Stehen Balkone bei den Räumen, Kellerabteile in der Lage im Haus?
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Beginnt jeder Raum in Kapitel 4 mit `**Raum, Fläche.**`, und heißt er wie im Plan? *(Entwurf)*
+- [ ] Ist die Datenbank neu gebaut, und meldet die Prüfung der Pläne keine Abweichung? *(Entwurf)*
 
 ---
 
@@ -375,4 +396,4 @@ Architektur von außen nach innen mit Eingang und optionaler Baugeschichte, die
 Flächentabelle mit Himmelsrichtung und Nebenflächen, die Erschließung, die Räume im
 Rundgang mit Gegenständen in zwei Ausschnitten, für das Wohnungsbuch Gebäude, Lage im
 Haus, Raumaufteilung, Räume und optionale Gemeinschaftsflächen mit der Regel, dass
-Alleingenutztes zur Wohnung und Geteiltes zum Haus gehört, und eine Checkliste.
+Alleingenutztes zur Wohnung und Geteiltes zum Haus gehört, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank Haus- und Wohnungsbücher liest. *(Entwurf)*

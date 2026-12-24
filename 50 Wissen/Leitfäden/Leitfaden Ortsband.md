@@ -644,6 +644,26 @@ nur weil eine Schrift eine Lücke hat** — lieber ein Zeichen in Ersatzschrift 
 
 ---
 
+## 13a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Ortsband liest** (Leitfaden Worldbuilding, Abschnitt 3a;
+Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) im Kapitel der Menschen, gegliedert nach Teilgebieten; der Wohnort als Adresse `Straße Hausnummer` oder mit „wohnt in …“ | Personen mit Ort, Teilgebiet und Wohnort |
+| **Teilgebiete** | je Teilgebiet eine eigene Überschrift mit seinem Namen | Teilgebiete, liegen im Ort |
+| **Straßen und Plätze** | die Straßentabelle in Kapitel 3 mit der Spalte `Benannt nach` | Straßen und Plätze mit Namensgeber und anliegenden Bauwerken |
+| **Betriebe** | Listenzeile `- **Name** — …` mit der Gattung im Namen (Bäckerei, Café, Gasthaus, Laden, Werkstatt …) unter der Überschrift ihrer Straße oder mit Adresse; wer ihn führt, steht fett im selben Eintrag oder hat ihn in der Rolle seiner Personenzeile; Angestellte mit ihrer Rolle (Aushilfe, Kellnerin, Auszubildender); der Ruhetag als „Ruhetag Montag“ oder „montags geschlossen“ | Betriebe mit Lage, Adresse, Ruhetag, wer führt und wer dort arbeitet |
+| **Öffnungszeiten** | ein Satz mit dem Namen des Orts vor der Zeit: Wochentage („Montag bis Samstag“), Spanne („von 8 bis 18 Uhr“, „8–18 Uhr“), Zeitraum („im Advent“) | Öffnungszeiten; Abfrage, ob ein Ort zu einer Zeit offen ist |
+| **Bauwerke** | Name oder Nummer wie im Gebäudeführer | Fundstellen am Bauwerk |
+
+**Jede Nennung zählt als Fundstelle** unter der Überschrift, in der sie steht. Nach jedem
+Kapitel wird die Datenbank neu gebaut; ihre Selbstprüfung meldet Adressen ohne Haus auf
+dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder Adressen.
+
+---
+
 ## 14 · Checkliste
 
 **Grundsatzentscheidungen**
@@ -672,6 +692,8 @@ nur weil eine Schrift eine Lücke hat** — lieber ein Zeichen in Ersatzschrift 
 - [ ] Sind reale Vorbilder Werkzeug geblieben und nicht in den Kanontext gerutscht?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler? *(Entwurf)*
 
 ---
 
@@ -683,4 +705,4 @@ Grundsatzentscheidungen über Größe, Politik und Ergänzungsdokumente, die Les
 dem Schreiben, Umfangsspannen und Kapitelfolge, je Kapitel Zweck, Umfang, Pflichtfragen,
 Form, Musterabsatz und häufige Fehler, die Zusatzkapitel im Hauptort, die Abgrenzung zu
 anderen Dokumenten, die laufenden Regeln von der Personenformel über die festen Labels
-und die Zahlen-Disziplin bis zur Arbeitsweise, und eine Checkliste.
+und die Zahlen-Disziplin bis zur Arbeitsweise, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Ortsband liest. *(Entwurf)*
