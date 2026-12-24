@@ -5,45 +5,6 @@ dokumentart: abgeleitet
 
 Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `Werkzeuge/Grafiken/persoenliche_kalender.py`. Kein Kanon; maßgeblich sind die persönlichen Terminkalender. Überschneidungen sind zulässig, die Geschichte entscheidet.
 
-**Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
-
-- neu: Cilian MacPherson: Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait C
-- neu: Cilian MacPherson: Letzter Samstag im Monat, 20 Uhr, außer vom 24. bis 26.12. — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · *formel
-- neu: Esme Bartel: Dienstag bis Freitag, 8 bis 18 Uhr, außer vom 24. bis 26.12. — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Cea
-- neu: Esme Bartel: Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firb
-- neu: Esme Bartel: Montag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook
-- neu: Esme Bartel: Samstag, 18 Uhr, in der Spielzeit — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) o
-- neu: Esme Bartel: Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12. — Laden · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
-- neu: Justine Charbonneau: Dienstag bis Sonntag, 5 bis 18 Uhr, außer am 25. und 26.12. — Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr, an Heiligabend nur von 8 b
-- neu: Maëlle Thibodeau: Advent, außer an Heiligabend — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr · Boutique Maëlle · *beweglich* ·
-- neu: Maëlle Thibodeau: Montag bis Freitag, 9:30 bis 18:30 Uhr, außer vom 24. bis 26.12. — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa · Bouti
-- neu: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr, außer an den Rennwochenenden des Cuprennens, außer vom 24. bis 26.12. — Boutique, geöffnet von 10 bis 16 Uhr · Bou
-- neu: Rhiannon MacPherson: Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Dienst am Stand des MacPherson-Hofs auf dem Weihnacht
-- neu: Simon Bartel: Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr, außer an Heiligabend — Glühweinstand · Weihnachtsmarkt · Freiwi
-- neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallan
-- neu: Simon Bartel: Montag bis Donnerstag, 14 bis 17 Uhr, außer vom 24. bis 26.12. — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mi
-- neu: Simon Bartel: Montag bis Donnerstag, 8 bis 12 Uhr, außer vom 24. bis 26.12. — Sprechstunde · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszen
-- neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
-- neu: Tristan Gallant: Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit im Homeoffice · Arbei
-- entfallen: Cilian MacPherson: Donnerstag ab 19:30 Uhr — Bandprobe, Bass · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier ·
-- entfallen: Cilian MacPherson: Letzter Samstag im Monat, 20 Uhr — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · *formelbasiert* · mit Ciannait Co
-- entfallen: Esme Bartel: Dienstag bis Freitag, 8 bis 18 Uhr — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterb
-- entfallen: Esme Bartel: Donnerstag ab 19:30 Uhr — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* 
-- entfallen: Esme Bartel: Montag ab 19:30 Uhr — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · *formelbasiert* ·
-- entfallen: Esme Bartel: Samstag, 18 Uhr — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Fir
-- entfallen: Esme Bartel: Samstag, 8 bis 14 Uhr — Laden · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
-- entfallen: Justine Charbonneau: Dienstag bis Sonntag, 5 bis 18 Uhr — Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr · Café Justine, Litumaraplatz 4, Neustadt · Café Jus
-- entfallen: Maëlle Thibodeau: Advent — Boutique geöffnet bis 20 Uhr, samstags bis 18 Uhr · Boutique Maëlle · *beweglich* ·
-- entfallen: Maëlle Thibodeau: Montag bis Freitag, 9:30 bis 18:30 Uhr — Boutique, geöffnet von 10 bis 18:30 Uhr; donnerstags schließt Léa · Boutique Maëlle, Untertorstraße
-- entfallen: Maëlle Thibodeau: Samstag, 9:30 bis 16 Uhr — Boutique, geöffnet von 10 bis 16 Uhr · Boutique Maëlle · *formelbasiert* · mit Léa Fortin
-- entfallen: Rhiannon MacPherson: Advent, an den Adventswochenenden, samstags 11 bis 22 Uhr und sonntags 11 bis 20 Uhr — Stand des MacPherson-Hofs auf dem Weihnachtsmarkt · H
-- entfallen: Simon Bartel: Advent, an den vier Adventswochenenden ab 15 Uhr, unter der Woche ab 17 Uhr — Glühweinstand · Weihnachtsmarkt · Freiwillige Feuerwehr · *bew
-- entfallen: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant ·
-- entfallen: Simon Bartel: Montag bis Donnerstag, 14 bis 17 Uhr — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mittwochs Candlewick · auf d
-- entfallen: Simon Bartel: Montag bis Donnerstag, 8 bis 12 Uhr — Sprechstunde · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszentrum am Aubry-Ring · Praxi
-- entfallen: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
-- entfallen: Tristan Gallant: Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr — Arbeit im Homeoffice · Arbeitszimmer unter dem Dach, B
-
 ## Simon Bartel
 
 Laufend:
@@ -134,3 +95,16 @@ Laufend:
 Jahreslauf:
 - Im Sommer — Auftritte auf verschiedenen Festen im Tal · wechselnd · die Band
 - Freitag vor dem 3. Advent, 19:30 Uhr — Auftritt der Band auf dem Weihnachtsmarkt · Bühne vor der Kathedrale, Hauptplatz · die Band · Terminkalender, Kap. 2
+
+## Senara O'Halloran
+
+Laufend:
+- Dienstag, 9 bis 12 Uhr — Einarbeitung in die Firmenführung bei ihrem Vater · Büro im Turm der Villa, Kurstraße 5 · O'Halloran · Bankett & Service · mit Mághnus O'Halloran · Vollprofil Senara, Kap. XIV
+- Mittwoch, 19 Uhr — Yogakurs · Studio am Kurpark, Kurstraße 4 · Studio am Kurpark · mit Ophélie Marchal · Vollprofil Senara, Kap. XIV
+- Donnerstag, 19:30 Uhr, außer vom 24. bis 26.12. — Chorprobe, Sopran · Kirche am Anger, Neelville, im Winter in der Sakristei · Kirchenchor Neelville · mit Gregor Janisch · Buch der kleinen Vereine
+- An Veranstaltungstagen, meist Freitag und Samstag, in der Ballsaison und im Advent fast täglich, ab 13 Uhr bis nach dem Abbau — Service im Saal: Aufbau, Runde mit den Aushilfen, Einlass bis zum letzten Gast, Abbau · wechselnd, vor allem Kurhaus · O'Halloran · Bankett & Service · mit Bronagh O'Halloran · Vollprofil Senara, Kap. IV
+
+Jahreslauf:
+- Karsamstag auf Ostersonntag — Osternacht mit dem Kirchenchor Neelville · Kirche am Anger · Kirchenchor Neelville · Terminkalender
+- 1. Sonntag im Oktober, Erntedank — Erntedankgottesdienst mit dem Kirchenchor · Gastgarten des Cafés und Restaurants am Anger · Kirchenchor Neelville · Terminkalender
+- 24. Dezember, 18 Uhr — Gottesdienst an Heiligabend mit dem Kirchenchor · Kirche am Anger · Kirchenchor Neelville · Terminkalender
