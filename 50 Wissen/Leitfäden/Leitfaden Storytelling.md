@@ -18,7 +18,7 @@ und Kapitelüberschriften bleiben, weil andere Dokumente auf sie verweisen.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -40,7 +40,7 @@ und Kapitelüberschriften bleiben, weil andere Dokumente auf sie verweisen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -273,10 +273,10 @@ des letzten Kapitels und läuft nur mit dem Erzählen weiter, nicht mit der wirk
 |---|---|
 | **Startpaket** — was bei jedem Satz aktiv sein muss: Storytelling, Dialogregeln, Beziehungsnetz der Gruppe, Stimmen, Kalender, Zahlenregister | hochgeladen |
 | **Alles Übrige** — Profile, Gebiets-, Gebäude-, Organisationsbände | per Suche, wenn gebraucht |
-| **Chroniken, Nachrichtenprotokoll, Rückspeisungen** | **entstehen im Chat** |
+| **Chroniken, Nachrichtenprotokoll, Rückspeisungen** | **direkt in ihre Dateien im Vault** (C6) |
 
-**Chroniken entstehen im Chat, weil hochgeladene Dateien dort nur lesbar sind.** Was
-fortgeschrieben wird, kann deshalb nicht in einem hochgeladenen Dokument stehen.
+**Was fortgeschrieben wird, steht im Vault, nicht in einem hochgeladenen Dokument.** Dort
+liest es die Weltdatenbank.
 
 **Die konkrete Dateiliste steht im Projektblatt.**
 
@@ -466,8 +466,7 @@ dann Chronik.
 
 **Stränge.** Eine Geschichte erzählt mehrere Figuren nebeneinander, jede in ihrem Strang, und jeder Strang wird ein Stück am Stück erzählt. Darum springt die Uhrzeit zwischen den Szenen verschiedener Stränge auch zurück. In der Chronik steht bei jedem Eintrag der Strang; die Einträge stehen nach Uhrzeit, damit sichtbar bleibt, wo Stränge zusammenlaufen.
 
-**Da hochgeladene Dateien im Chat nicht beschreibbar sind**, wird jede Rückspeisung im Chat
-gesammelt und am Sitzungsende ausgegeben (C6).
+**Jede Rückspeisung wird nach dem Kapitel direkt in ihre Datei im Vault geschrieben** (C6).
 
 **Rückspeisungen erscheinen nicht im Chattext.** Braucht ein Eintrag eine Bestätigung,
 wird höchstens als Q&A gefragt (Fragekarte), nicht unter dem Kapitel.
@@ -498,16 +497,19 @@ Lesefluss nicht gestört wird.
 **Im Chat steht nur die Geschichte.** Keine Rückversicherungen, kein Arbeitsstand, nicht,
 was gelesen wurde, um den Abschnitt zu schreiben. Außerhalb des Texts erscheint nur, was
 die Erzählgrundlagen in diesem Moment verlangen — eine Rückfrage, der Rückblick am Tagesende,
-die Übersicht der Termine am Tagesbeginn oder die Ausgabe am Sitzungsende —, und ein Fehler,
+die Übersicht der Termine am Tagesbeginn —, und ein Fehler,
 der auffällt.
 
 ---
 
-## C6 · Sitzungsende
+## C6 · In den Vault schreiben
 
-**Chroniken, Nachrichtenprotokoll und alle Rückspeisungen werden als Dateien
-ausgegeben**, damit sie in den Speicher übernommen werden können. Sonst sind sie mit dem
-Chat verloren.
+**Chronik, Nachrichtenprotokoll und alle Rückspeisungen werden nach jedem Kapitel direkt
+in ihre Dateien im Vault geschrieben** und gesichert.
+
+**Ist der Vault nicht erreichbar, wird es noch einmal versucht.** Geht es wieder nicht,
+wird gemeldet, warum, und das Problem wird behoben; danach wird geschrieben. Nichts bleibt
+nur im Chat.
 
 ---
 
@@ -550,7 +552,7 @@ geschlossen haben.
 **Überschrift und Zeit**
 - [ ] Wochentag, Datum und Uhrzeit geprüft?
 - [ ] Jeder Abschnitt mit Ereigniszeile: nächster öffentlicher Termin, je vorkommende Figur ihr nächster Termin?
-- [ ] Im Chat nur die Geschichte, außer Rückfrage, Sitzungsende oder gefundenem Fehler; Rückspeisungen höchstens als Q&A?
+- [ ] Im Chat nur die Geschichte, außer Rückfrage, Rückblick, Terminübersicht oder gefundenem Fehler; Rückspeisungen höchstens als Q&A?
 - [ ] Bei POV: Zusatz in der Überschrift?
 - [ ] Licht und Tageszeit gegen den Sonnenstand geprüft?
 - [ ] Jede Bewegung mit Verkehrsmittel und Zeit geprüft?
@@ -578,14 +580,14 @@ geschlossen haben.
 - [ ] Neuer Tag mit der Übersicht der Termine begonnen, beendeter Tag mit Rückblick (Chat und Chronik)?
 - [ ] Neue Details zurückgespeist, Ereignisse in die Chronik?
 - [ ] Nicht gefragt, wie es weitergeht?
-- [ ] Am Sitzungsende alles als Datei ausgegeben?
+- [ ] Chronik, Protokoll und Rückspeisungen im Vault geschrieben und gesichert (C6)?
 - [ ] Hat die Kapitelnotiz Beginn und Besetzung mit jeder vorkommenden Person?
 - [ ] Haben Kapitelüberschrift, Strangüberschriften, Ereigniszeilen und Vermerke die Form aus C6a?
 - [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und melden ihre Prüfungen nichts Offenes?
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Abschnitt ist fertig, wenn er die Form aus B2, B7 und C6a hat, `kapitel_pruefen.py`
 nichts Offenes meldet, der Selbstcheck bestanden ist und Rückspeisungen, Nachrichten und

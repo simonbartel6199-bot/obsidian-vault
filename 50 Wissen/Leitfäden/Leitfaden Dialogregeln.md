@@ -17,7 +17,7 @@ bleiben, weil andere Dokumente auf sie verweisen.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -37,7 +37,7 @@ bleiben, weil andere Dokumente auf sie verweisen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -294,7 +294,7 @@ Faktenabgleich prüft jede Szene dagegen. Die Formen sind verbindlich.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Dialog ist fertig, wenn jede Zeile nur diese eine Figur sagen könnte, der
 Faktenabgleich nichts Offenes meldet und die Checkliste „Je Szene“ ganz erfüllt ist.
