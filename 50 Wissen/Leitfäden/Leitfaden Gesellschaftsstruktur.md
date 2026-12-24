@@ -18,14 +18,30 @@ verweisen darauf.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.8 (Einordnung); Regelbuch, Abschnitte 2, 3 und 5 (vor dem Schreiben, Ablauf, Zahlen und Maße) |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `zahl "<Wort>"` für jeden Wert, `ding "<Teilgebiet>"`, `ding "<Arbeitgeber>"`; dazu die Quellen aus Abschnitt 1 |
+| **3 · Warten, bis die Quellen stehen** | der Band entsteht spät: Einwohnerzahl, Gliederung und Personalstärken der großen Arbeitgeber müssen feststehen (Abschnitt 1) |
+| **4 · Schreiben** | die sechs Kapitel in fester Folge (Abschnitt 3); jede Summe gerechnet, jede Tabelle mit Bestandteilen; jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Abschließen** | jede Zahl, die auch anderswo steht, mit Zeile im Zahlenregister; „Zieht mit“-Liste; `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 11) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | jede Zahl, die noch in keinem Register steht; Gruppen mit eigener Geschichte; Sondertabellen |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels; jede Zahl, die eine Zahl in einem anderen Band ändert; jeden Widerspruch zwischen Bänden |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für eine Bevölkerung heißt das:** Es gibt junge Leute, die bleiben, und solche, die
 zurückkommen. Wohnraum ist knapp, aber nicht aussichtslos. Zugezogene werden Teil des
@@ -34,12 +50,7 @@ wohnen mitten im Ort und nicht am Rand.
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Zahlen müssen zueinander passen und plausibel sein.
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton.
+**Fachliche Richtigkeit bleibt:** Zahlen müssen zueinander passen und plausibel sein.
 
 ---
 
@@ -62,6 +73,8 @@ zuerst schreibt, erfindet Zahlen, die später nicht passen.
 ---
 
 ## 2 · Umfang
+
+Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
 
 | Ort | Richtwert |
 |---|---|
@@ -228,6 +241,8 @@ Sorge oder Hoffnung auftaucht.
 | politische Verhältnisse | öffentliches Netz |
 | Ereignisse aus Geschichten | Chronik |
 
+---
+
 ## 10a · In der Weltdatenbank
 
 **Die Zahlen der Gesellschaftsstruktur kommen über das Zahlenregister in die Datenbank.**
@@ -255,15 +270,13 @@ zugeordnet wird.
 - [ ] Blickt Kapitel 6 tatsächlich in die Zeit?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Hat jede Zahl, die auch anderswo steht, ihre Zeile im Zahlenregister?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Gesellschaftsstruktur regelt Aufbau und Tiefe der Zahlenseite einer
-Bevölkerung — den Grundsatz, dass die Welt besser sein darf als die Realität, die
-Lesearbeit vor dem Schreiben und den späten Entstehungszeitpunkt, Umfangsrichtwerte, die
-sechs Kapitel von den Zahlen über Raum, Arbeit, Herkunft und Wohnen bis zu den
-Generationen, die Pflichttabellen mit Summenzeilen und Kaskadenpflicht, die eigenen
-Abschnitte für Gruppen mit eigener Geschichte, den Weg der Zahlen über das Zahlenregister
-in die Weltdatenbank und eine Checkliste.
+Die Gesellschaftsstruktur ist fertig, wenn jedes Kapitel freigegeben ist, jede Summe
+gerechnet ist, jede geteilte Zahl im Zahlenregister steht und mit den anderen Bänden
+übereinstimmt, die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank
+ohne Fehler läuft.

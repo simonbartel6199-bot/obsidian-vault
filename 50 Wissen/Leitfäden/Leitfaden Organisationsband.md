@@ -9,7 +9,7 @@ mit eigenem Personal. Wann eine Organisation einen eigenen Band bekommt, steht i
 
 **Er regelt nicht:** die Gebäude der Organisation (Leitfaden Dienstgebäudebuch), ihre
 Fahrzeugtechnik (Fuhrparkdokument), ihre Personenprofile ab der Auslagerungsschwelle
-(Leitfaden Personenband) und das fachliche Handwerk.
+(Leitfaden Personen, Teil P) und das fachliche Handwerk.
 
 **Zur Abgrenzung vom Fachleitfaden:** Der **Fachleitfaden** gilt einmal für die ganze
 Welt und beschreibt, **wie im Einsatz oder Betrieb gearbeitet wird** — Befehlsketten,
@@ -19,31 +19,41 @@ Organisationsband die Aufstellung.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitte 1 und 8.3 (gemeinsame Bausteine, wann eine Organisation einen Band bekommt); die Projektfassung des Fachleitfadens; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Organisation>"`, `wer "<Name>"`, Fahrzeuge mit `fahrzeuge "<Organisation>"`, Zahlen mit `zahl "<Wort>"`, Formen mit `formen "Organisationsband"`; dazu die Quellen aus Abschnitt 1 |
+| **3 · Grundlagen klären** | Träger, Zuständigkeitsgebiet, Standorte, Dienstform und das Rechenmodell der Personalstärke müssen feststehen (Abschnitt 1) |
+| **4 · Schreiben** | die dreizehn Kapitel in ihrer Folge (Abschnitt 3), Nachträge als Buchstabenkapitel; jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Mitziehen** | Stellplätze mit Dienstgebäudebuch und Plan, Fahrzeuge und Beladung mit dem Fuhrparkdokument, Personalstärken mit Gesellschaftsstruktur und Zahlenregister |
+| **6 · Abschließen** | Eintrag im Erzeuger der Organisationen, Register nachziehen (Regelbuch 3.5), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 18) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | alles Neue: Kapitelinhalte, Personal, Fahrzeuge, Zahlen, die noch in keinem Register stehen; das Rechenmodell der Personalstärke; das Auslagern der Profile in einen Personenband |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels; Träger, Dienstform und Zuschnitt; jeden Widerspruch zu Plan, Fuhrparkdokument oder Kanon; jede schönere Variante, die bestehenden Kanon ändert |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Organisationen heißt das:** Die Stellen sind besetzt, das Gerät ist gepflegt, die
 Ausbildung findet statt, die Werkstatt ist in Betrieb, die Leitung kann ihren Job, die
 Frauen sind in Führung, Technik und Einsatz selbstverständlich, der Nachwuchs kommt
 nach, und das alte Fahrzeug steht restauriert in der Halle statt verschrottet zu sein.
 
-**Im Zweifel die schönere Variante.** Wo zwei Fassungen gleich plausibel sind, wird die
-gewählt, die reicher, erhaltener und freundlicher ist.
+**Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird sie geprüft: Was zieht sie nach sich, und lohnt der Aufwand das
-   Ergebnis? Die Antwort darf Ja sein; entschieden wird vorgelegt, nicht nebenbei.
-2. **Fachliche Richtigkeit bleibt.** Normen, Technik, Abläufe und Fachsprache werden
-   korrekt abgebildet. Schöner heißt nicht falsch.
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton.
+**Fachliche Richtigkeit bleibt:** Normen, Technik, Abläufe und Fachsprache werden
+korrekt abgebildet.
 
 ---
 
@@ -64,6 +74,8 @@ das Rechenmodell der Personalstärke.
 ---
 
 ## 2 · Umfang des ganzen Bandes
+
+Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
 
 | Organisation | Richtwert |
 |---|---|
@@ -461,14 +473,13 @@ Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
 - [ ] Haben Personal, Standorte und Sprechstunden die Form aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Hat die Organisation ihren Eintrag im Erzeuger der Organisationen?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Organisationsband regelt die Tiefe aller dreizehn Kapitel — den Grundsatz,
-dass die Welt besser sein darf als die Realität, die Abgrenzung zum Fachleitfaden, die
-Lesearbeit vor dem Schreiben, drei Umfangsspannen, die Kapitelfolge von der Struktur über
-die Dinge und die Menschen zu den Regeln, je Kapitel Zweck, Umfang, Pflichtfragen und
-Form, die Dreiteilung der Fahrzeugangaben zwischen Band, Gebäudebuch und
-Fuhrparkdokument, die Auslagerungsschwelle für Profile und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Organisationsband liest.
+Der Organisationsband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in
+seiner Umfangsspanne liegt oder die Abweichung begründet ist, Dienstgebäudebuch,
+Fuhrparkdokument und Register mitgezogen sind, die Checkliste ganz erfüllt ist und die
+Selbstprüfung der Weltdatenbank ohne Fehler läuft.

@@ -8,17 +8,40 @@
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Organisationsband der Organisation, Kapitel 4, 5 und 12 (Standorte, Ausstattung, Kennzeichnung); Dienstgebäudebuch und Pläne; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `fahrzeuge "<Organisation>"`, `ding "<Funkrufname>"`, Bestände mit `zahl "<Wort>"`, Formen mit `formen "Fuhrparkdokument"` |
+| **3 · Werte beschaffen** | jede technische Angabe aus Datenblatt oder Herstellerangabe, recherchiert, nie aus dem Gedächtnis |
+| **4 · Schreiben** | Kapitel nach dem Aufbau (Abschnitt 2), je Fahrzeug die Felder in fester Reihenfolge (Abschnitt 5); Beladung wörtlich aus dem Organisationsband; jedes Fahrzeug gegen Tor und Stellplatz prüfen; als Entwurf im Chat, erst nach Freigabe ins Dokument |
+| **5 · Abschließen** | Summen mit Organisationsband und Zahlenregister abgleichen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 9) |
 
-**Für den Fuhrpark heißt das:** Die Fahrzeuge sind gepflegt, gut ausgestattet und passen zu ihrer Aufgabe. Ein altes Fahrzeug ist ein gepflegtes altes Fahrzeug; es bleibt regulär im Dienst, solange es seine Aufgabe erfüllt.
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
 
-**Die drei Grenzen:**
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Fahrgestell, Aufbau und Hersteller, wo der Organisationsband nur den Typ nennt; Ergänzungen der Beladung; Besonderheiten |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Änderung an Typ, Baujahr, Besatzung oder Beladung (sie beginnt im Organisationsband); ob Hersteller und Modell im Kanon stehen; ein Fahrzeug, das nicht in seinen Stellplatz passt |
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.**
-2. **Fachliche Richtigkeit bleibt.** Normen, Maße, Massen, Leistungen und Kennzahlen stimmen mit der Wirklichkeit überein; jede technische Angabe hat eine Quelle.
-3. **Konflikt und Reibung bleiben erlaubt** — ein Fahrzeug, das knapp durch ein Tor passt, eine Beschaffung, die auf sich warten lässt —, wenn es einen Grund hat.
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
+
+**Für den Fuhrpark heißt das:** Die Fahrzeuge sind gepflegt, gut ausgestattet und passen
+zu ihrer Aufgabe. Ein altes Fahrzeug ist ein gepflegtes altes Fahrzeug; es bleibt
+regulär im Dienst, solange es seine Aufgabe erfüllt.
+
+**Fachliche Richtigkeit bleibt:** Normen, Maße, Massen, Leistungen und Kennzahlen stimmen
+mit der Wirklichkeit überein; jede technische Angabe hat eine Quelle.
+
+**Reibung ist erlaubt, wenn sie einen Grund hat:** ein Fahrzeug, das knapp durch ein Tor
+passt, eine Beschaffung, die auf sich warten lässt.
 
 ---
 
@@ -146,9 +169,13 @@ mit ihrer Gattung („sein Reisemobil Klaus“).
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Hat jedes Fahrzeug die Überschrift aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Heißen Funkrufnamen und Typen in den anderen Dokumenten genau wie hier?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Fuhrparkdokument regelt Aufbau und Tiefe des Dokuments über die Fahrzeuge einer Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität, die Datenblätter als Arbeitsmaterial ohne Herkunft im Kanon, die Übersicht mit Summenzeile, je Fahrzeug einen Abschnitt in fester Reihenfolge mit Prüfung gegen den Stellplatz, Behälter, Anhänger, Gerät und Tradition, eigene Kapitel für Nachbarorganisationen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Fuhrparkdokument liest.
+Das Fuhrparkdokument ist fertig, wenn jedes Kapitel freigegeben ist, jedes Fahrzeug
+gegen seinen Stellplatz geprüft ist, die Summen mit Organisationsband und
+Zahlenregister übereinstimmen, die Checkliste ganz erfüllt ist und die Selbstprüfung
+der Weltdatenbank ohne Fehler läuft.

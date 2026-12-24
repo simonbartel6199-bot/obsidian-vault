@@ -14,13 +14,30 @@ Storytelling**, B8) und wie Fachleute sprechen (**Leitfaden Dialogregeln**, B4).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; die Vorschriften des Fachgebiets im Wortlaut, recherchiert und nie aus dem Gedächtnis; beim Projekt zusätzlich den neutralen Fachleitfaden |
+| **2 · Ablegen** | neutral als `Fachleitfaden_<Fachgebiet>.md` im Wissensordner des Fachgebiets, die Projektfassung als `Fachleitfaden_<Fachgebiet>_<Projekt>.md` in den Bänden der Welt (Abschnitt 1) |
+| **3 · Schreiben** | Vorschriften oben (Abschnitt 2), Kapitel nach dem Muster (Abschnitt 3), Text nach den Regeln (Abschnitt 4); als Entwurf im Chat, erst nach Freigabe in die Datei |
+| **4 · Projektfassung** | aus dem neutralen Text die Welt einweben (Abschnitt 5); kein fachlicher Satz ändert sich |
+| **5 · Abschließen** | `dokumentart: leitfaden` im Kopf, Begriffe wie in der Datenbank, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 7) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Auswahl und Verdichtung des Stoffs, Beispiele, die Festlegungen der Ebene in der Projektfassung (etwa Alarmstufen) |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Festlegung der Ebene, die die Vorschrift offenlässt; jede Kennzeichnung einer Verdichtung für Erzählungen |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Fachleitfäden gilt die zweite Grenze besonders streng: Fachliche Richtigkeit
 bleibt.** Ein Fachleitfaden beschönigt kein Verfahren und erfindet keine Regel. Schöner
@@ -179,10 +196,9 @@ eine Prüfung in der Datenbank, und die Projektfassung nennt sie.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Fachleitfaden regelt, wie ein Fachleitfaden entsteht — den Grundsatz mit
-besonders strenger fachlicher Richtigkeit, die zwei Fassungen aus neutralem Leitfaden und
-Projektfassung mit wortgleichem Kern, die Quellenregeln, das Kapitelmuster mit zehn
-Kapiteln, die Regeln für den Text, das Einweben der Welt in die Projektfassung, das
-Verhältnis zu den übrigen Leitfäden und eine Checkliste. Dazu kommt, wie die Projektfassung in der Weltdatenbank geführt wird.
+Ein Fachleitfaden ist fertig, wenn er freigegeben ist, jede Zahl und jeder Wortlaut
+mit der Vorschrift übereinstimmt, die Projektfassung im fachlichen Kern wortgleich mit
+der neutralen ist, die Checkliste ganz erfüllt ist und die Selbstprüfung der
+Weltdatenbank ohne Fehler läuft.
