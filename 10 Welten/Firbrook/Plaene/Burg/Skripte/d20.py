@@ -7,7 +7,7 @@ S=Sheet(W,H,'ST-34 Burg · D20 Überdachte Gänge · Grundrisse und Längsschnit
 X0=7.0
 def dline(pts,c=None,lw=0.7): S.line(pts,c=c or C['t3'],lw=lw,ls='--',z=9)
 def gang(y0,L,labA,labB,title,sub,steps=(),pillars=(),wall=None,lant=()):
-    S.at(X0,y0)
+    S.at(X0,y0); S.geschoss(title); S.raum('Gang',0,0.25,L,2.5)
     S.rect(-3.5,-0.5,3.5,4.0,C['stein'],a=0.5,lw=0.4,z=1); S.txt(-1.75,1.5,labA,6,C['t2'],rot=90)
     S.rect(L,-0.5,3.5,4.0,C['stein'],a=0.5,lw=0.4,z=1); S.txt(L+1.75,1.5,labB,6,C['t2'],rot=90)
     S.rect(0,0.25,L,2.5,C['holz'],a=0.35,lw=0,z=2)
@@ -17,8 +17,9 @@ def gang(y0,L,labA,labB,title,sub,steps=(),pillars=(),wall=None,lant=()):
     for x in np.arange(1.2,L-1.0,3.0):
         S.window(x,-0.02,1.4,0.29); S.window(x,2.73,1.4,0.29)
     S.door(0,0.9,1.1,90,-1); S.door(L,0.9,1.1,90,1)
-    for (xa,n,tr,lab) in steps:
+    for (xa,n,tr,lab) in steps:   # n Stufen = n−1 Auftritte zwischen den Podesten
         S.stairs(xa,0.45,2.1,(n-1)*tr,n-1,horiz=True); S.txt(xa+(n-1)*tr/2,2.55,lab,5)
+        S.feld['hind'].pop()   # die Treppe im Gang ist Teil des Weges, kein Hindernis für die Prüfung (Türflügel schwenkt über die tiefer liegende erste Stufe)
     for px in pillars:
         dline([(px-0.75,0.1),(px+0.75,0.1),(px+0.75,2.9),(px-0.75,2.9),(px-0.75,0.1)])
         S.txt(px,-0.9,'Pfeiler',5,C['t3'])
@@ -33,21 +34,22 @@ def gang(y0,L,labA,labB,title,sub,steps=(),pillars=(),wall=None,lant=()):
 L1=27.6
 gang(90,L1,'Wohnturm 3\n2. OG','Kapelle\nEmpore','Wohnturm 3 → Kapelle · Treppengang · ca. 28 m',
      'von ca. 1.095,9 m auf ca. 1.084,6 m · 60 Stufen von 18,8 cm auf 25 cm',
-     steps=((1.0,11,0.25,'10 Stufen ab'),(13.0,25,0.25,'24 Stufen ab'),(19.95,27,0.25,'26 Stufen ab')),
+     steps=((1.0,10,0.25,'10 Stufen ab'),(13.0,24,0.25,'24 Stufen ab'),(19.95,26,0.25,'26 Stufen ab')),   # Läufe 1,0–3,25 · 13,0–18,75 · 19,95–26,2 wie im Längsschnitt
      pillars=(6.0,17.5,23.0),wall=(10.05,12.55),lant=(0.5,5,8,11,15.5,19.3,27.0))
+S.mob('Bank in der Fensternische',18.8,2.3,1.1,0.4,C['holzd'],z=6)
 # Längsschnitt, Höhen über NN: y = 50 + (NN - 1078)
 S.at(X0,62)
 def Y(nn): return nn-1078
 # Gelände
-S.poly([(-3.5,Y(1086)),(10.05,Y(1086)),(10.05,Y(1081.5)),(27.6,Y(1079.6)),(31.1,Y(1079.6)),(31.1,0),(-3.5,0)],C['gruen'],a=0.35,lw=0.4,z=1)
+S.poly([(-3.5,Y(1086)),(10.05,Y(1086)),(10.05,Y(1082.7)),(27.6,Y(1079.6)),(31.1,Y(1079.6)),(31.1,0),(-3.5,0)],C['gruen'],a=0.35,lw=0.4,z=1)
 S.txt(3,Y(1086)-1.2,'Kernburg ca. 1.086 m',6,C['t2']); S.txt(20,Y(1080.4)-1.4,'Zwinger ca. 1.081–1.080 m',6,C['t2'])
 # Wohnturm 3 und Kapelle als Stümpfe
 S.rect(-3.5,Y(1086),3.5,14,C['stein'],a=0.6,lw=0.4,z=2); S.txt(-1.75,Y(1092),'Wohnturm 3',6,C['t2'],rot=90)
 S.rect(27.6,Y(1079.6),3.5,13,C['stein'],a=0.6,lw=0.4,z=2); S.txt(29.35,Y(1086),'Kapelle',6,C['t2'],rot=90)
 S.rect(27.6,Y(1084.6)-0.3,1.0,0.3,C['holzd'],z=4); S.txt(29.0,Y(1084.6)-0.8,'Empore 5 m',5)
 # innere Mauer mit Wehrgang auf der Kernburgseite
-S.rect(10.05,Y(1081.5),2.5,11,C['wand'],z=3); S.txt(11.3,Y(1086.5),'innere\nMauer',5,C['papier'])
-S.rect(8.25,Y(1090.1)-0.2,1.8,0.2,C['holz'],z=4); S.txt(8.0,Y(1090.1)+0.7,'Wehrgang 1.090,1',5)   # nach D21 und 3.3 (08.12.2026)
+S.rect(10.05,Y(1082.7),2.5,9.0,C['wand'],z=3);   # Fuß 1.082,7, Krone 1.091,7 (3.3) S.txt(11.3,Y(1086.5),'innere\nMauer',5,C['papier'])
+S.rect(9.75,Y(1090.1)-0.2,1.8,0.2,C['holz'],z=4); S.txt(8.6,Y(1090.1)+0.7,'Wehrgang 1.090,1',5)   # auf dem Absatz, 1,0–2,8 m von der Zwingerseite (D21)   # nach D21 und 3.3 (08.12.2026)
 # Gangboden
 P=[(0,1095.9),(1.0,1095.9),(3.25,1094.02),(13.0,1094.02),(18.75,1089.51),(19.95,1089.51),(26.2,1084.62),(27.6,1084.62)]
 S.line([(x,Y(z)) for x,z in P],c=C['holzd'],lw=1.6,z=6)
