@@ -273,7 +273,7 @@ Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|pri
 | Feld | |
 |---|---|
 | **Alter** | 33 (geboren 1993) |
-| **Wohnort** | Mietwohnung in Klosterbrunn *(offen)*; allein |
+| **Wohnort** | Klosterbrunn, **Lavendelweg 14**, ein gemietetes Cottage; allein |
 | **Zuordnung** | Senaras Freund |
 | **Beruf** | Assistent der Geschäftsführung bei O'Halloran · Bankett & Service seit 2025; Prokura für 2027 geplant |
 | **Körpergröße** | 1,82 m |

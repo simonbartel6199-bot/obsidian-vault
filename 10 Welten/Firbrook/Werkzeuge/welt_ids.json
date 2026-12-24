@@ -177,6 +177,7 @@
 "FB-A|laubengang 11": "FB-A-00006",
 "FB-A|laubengang 4": "FB-A-00005",
 "FB-A|laubengang 8": "FB-A-00007",
+"FB-A|lavendelweg 14": "FB-A-00235",
 "FB-A|litumaraplatz 2": "FB-A-00205",
 "FB-A|litumaraplatz 4": "FB-A-00207",
 "FB-A|litumaraplatz 6": "FB-A-00042",
@@ -2354,7 +2355,7 @@
 },
 "stand": "2026-12-24",
 "zaehler": {
-"FB-A": 234,
+"FB-A": 235,
 "FB-AC": 40,
 "FB-B": 53,
 "FB-BT": 86,
