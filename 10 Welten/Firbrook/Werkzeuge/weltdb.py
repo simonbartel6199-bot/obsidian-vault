@@ -64,6 +64,8 @@ Tabellen
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
   ausnahme(nr, abschnitt, element, dokument, regel, grund, datum), ausnahme_anker(nr, anker)   Ausnahmenregister; gedeckt(text)
+  achse_bezug(achse, von, zu, richtung, text, quelle)   Pfeile der Achsen des öffentlichen Netzes (Dinge „achse“ FB-AC mit
+           Feldern feld:…, Beteiligte als beteiligt_an; Fraktionen „fraktion“ FB-FK); achsen([name])
   dokument(pfad, name, ordner, dokumentart, quelle)   jedes Dokument der Welt mit seiner Dokumentart (Eigenschaft `dokumentart`;
            Pläne ohne Eigenschaft nach Regelbuch 4 als kanon über den Ordner); dokumentart(name)
   kennzahl(nr, abschnitt, gegenstand, wert_text, wert, ungefaehr, einheit, fundstelle, band, kern)   Zahlenregister
@@ -187,6 +189,7 @@ def bauen(still=False):
     create table verbindung(von text, zu text, richtung text, stufe text, grund text, quelle text);
     create table spitzname(person text, name text, von text, nicht text, quelle text);
     create table gag(titel text, gruppe text, beteiligte text, text text, quelle text);
+    create table achse_bezug(achse text, von text, zu text, richtung text, text text, quelle text);
     create table lage(id text, x real, y real, quelle text);
     create table hausnummer(x real, y real, nummer text, strasse text);
     create table strassenverlauf(strasse text, quelle text, teil int, punkte text);
@@ -450,11 +453,15 @@ def bauen(still=False):
     # Kleiderschränke: jedes Stück mit Kennung, Kategorie, Beschreibung, Wärme (geschätzt aus Kategorie und Beschreibung)
     kleider_lesen(ding, aliase, eig, bez, dinge, K)
 
+    # Öffentliches Netz: Fraktionen, Achsen mit Beteiligten und Pfeilen, Rollen der Akteure (Simon, 24.12.2026)
+    achse_rows = oeffentlich_lesen(ding, aliase, eig, bez, dinge, K)
+
     # Beziehungsnetze, Spitznamen, Running Gags, Ortsspitznamen
     netz = netze_lesen(aliase, dinge)
     c.executemany("insert into verbindung values (?,?,?,?,?,?)", netz["verbindung"])
     c.executemany("insert into spitzname values (?,?,?,?,?)", netz["spitzname"])
     c.executemany("insert into gag values (?,?,?,?,?)", netz["gag"])
+    c.executemany("insert into achse_bezug values (?,?,?,?,?,?)", achse_rows)
     aliase.extend(netz["ortsalias"])
 
     # Abschnitte und Volltext
@@ -1235,6 +1242,106 @@ def feuerwehr_lesen(ding, aliase, eig, bez, dinge, K):
 GARDEROBE = os.path.join(WELT, "Garderobe")
 WARM = re.compile(r"(?i)daunen|gefüttert|\bwolle|wollmantel|fleece|lammfell|teddy|winterjacke|thermo|parka|mantel\b|strickpullover|grobstrick|schal\b|mütze|handschuh|stiefel|overknee|fellkragen")
 KALT = re.compile(r"(?i)bauchfrei|trägerlos|ärmellos|bandeau|crop|shorts|sandale|spaghetti|neckholder|bikini|leinen|tank-?top|minirock")
+
+
+ON_ARTEN = ("person", "organisation", "betrieb", "bauwerk", "dorf", "viertel", "teilgebiet", "verein", "fraktion", "hof")
+def oeffentlich_lesen(ding, aliase, eig, bez, dinge, K):
+    """Öffentliches Netz (Simon, 24.12.2026: „Das öffentliche Netz muss dann auch noch in die Datenbank“):
+    Fraktionen des Stadtrats als Dinge „fraktion“ (FB-FK, Sitze, Ausrichtung, Vorsitz), jede Achse („**G1 · Titel** *(Art)*“
+    mit „- **Feld:** Text“) als Ding „achse“ (FB-AC) mit ihren Feldern, die Beteiligten als Beziehung beteiligt_an und die
+    Pfeile der Zeile Beteiligte als Zeilen von achse_bezug; die Rolle der Akteure aus den Akteurstabellen.
+    Die Pfeile gehen nicht in die Tabelle verbindung: eine öffentliche Achse heißt nicht, dass sich zwei duzen."""
+    datei = os.path.join(B, "Oeffentliches_Netz.md"); band = "Oeffentliches_Netz"
+    text = _lies(datei)
+    if not text: return []
+    zeilen = text.split("\n")
+    # Fraktionen: Tabelle „| Fraktion | Sitze | Vorsitz | Ausrichtung |“
+    drin = False
+    personen = {}
+    for a_, i in aliase:
+        if i.startswith("FB-P") and " " in a_: personen.setdefault(a_, i)
+    for z in zeilen:
+        if re.match(r"^\| Fraktion \| Sitze \|", z): drin = True; continue
+        if not z.startswith("|"): drin = False; continue
+        if not drin or z.startswith("|---"): continue
+        c = [re.sub(r"\*\*", "", x).strip() for x in _zellen(z)]
+        if len(c) < 4 or not c[1].isdigit() or c[0].lower() == "zusammen": continue
+        i = K.hole("FB-FK", c[0].lower())
+        ding(i, "fraktion", c[0], band); aliase.append((c[0].lower(), i))
+        eig.extend(((i, "sitze", c[1]), (i, "ausrichtung", c[3]), (i, "quelle", f"{band}#2.1 · Die Akteure")))
+        v = personen.get(re.sub(r"\s*\(\d+\)\s*$", "", c[2]).strip().lower())
+        if v:
+            bez.append((v, "vorsitz_von", i, band)); bez.append((v, "mitglied_von", i, band))
+    namen = sorted(((a_, i) for a_, i in set(aliase) if dinge.get(i, (0, ""))[1] in ON_ARTEN and len(a_) >= 4
+                    and not re.fullmatch(r"(fb|st|dk|dv)-[a-z]*-?\d+", a_)), key=lambda x: -len(x[0]))
+    def finden(t):
+        kl = re.sub(r"\*\*|\[\[[^|\]]*\||\]\]|\[\[", "", t).lower(); out = []; belegt = []
+        for a_, i in namen:
+            for m in re.finditer(r"(?<![\wäöüß])" + re.escape(a_) + r"(?![\wäöüß])", kl):
+                if any(m.start() < e and m.end() > b for b, e in belegt): continue
+                belegt.append((m.start(), m.end()))
+                if i not in [x for _, x in out]: out.append((m.start(), i))
+        return [i for _, i in sorted(out)]
+    bezuege = []; anker = band; achse = None; titel_von = {}; zeilen_von = {}; mit_feld = set()
+    for z in zeilen:
+        h = re.match(r"^#{2,4}\s+(.+?)\s*$", z)
+        if h: anker = h[1]; achse = None; continue
+        m = re.match(r"^\*\*([A-ZÄÖÜ]{1,4}\d+) · (.+?)\*\*\s*(?:\*\((.+?)\)\*)?\s*$", z)
+        if m:
+            kenn, titel = m[1], m[2].strip()
+            achse = K.hole("FB-AC", kenn)
+            ding(achse, "achse", f"{kenn} · {titel}", band)
+            aliase.append((kenn.lower(), achse))
+            eig.extend(((achse, "kennung", kenn), (achse, "titel", titel), (achse, "ebene", anker), (achse, "quelle", f"{band}#{anker}")))
+            if m[3]: eig.append((achse, "art", m[3]))
+            titel_von[achse] = (titel, anker); zeilen_von[achse] = []
+            continue
+        f = re.match(r"^- \*\*([^*:]+):\*\*\s*(.+)$", z)
+        if achse and f:
+            feld = f[1].strip(); wert = f[2].strip(); mit_feld.add(achse)
+            eig.append((achse, "feld:" + feld.lower(), wert[:600]))
+            if feld.lower() in ("beteiligte", "wer beteiligt ist", "wer beteiligt war"):
+                for i in finden(wert): bez.append((i, "beteiligt_an", achse, f"{band}#{anker}"))
+                for teil in re.split(r";\s*", wert):
+                    stuecke = re.split(r"\s+(↔|→)\s+", teil)
+                    for k in range(1, len(stuecke) - 1, 2):
+                        li, re_ = finden(stuecke[k - 1]), finden(stuecke[k + 1])
+                        if li and re_:
+                            bezuege.append((achse, li[-1], re_[0], stuecke[k], teil.strip()[:300], f"{band}#{anker}"))
+            continue
+        if not z.strip(): continue
+        if achse and z.startswith("- "): zeilen_von[achse].append(z[2:]); continue
+        if achse: achse = None
+        # Akteurstabellen „| Name | Art | Rolle im Netz |“
+        if z.startswith("| **"):
+            c = [x.strip() for x in _zellen(z)]
+            if len(c) >= 3 and re.search(r"Mandat|Amt|Betrieb|Eigentum|Verband", c[1]):
+                for i in finden(c[0])[:1]:
+                    eig.extend(((i, "oeffentlich_art", c[1]), (i, "oeffentlich_rolle", re.sub(r"\*\*", "", c[2])[:400]),
+                                (i, "oeffentlich_quelle", f"{band}#{anker}")))
+    # Achsen ohne Feld (Zwischen den Ebenen): Beteiligte aus Titel und Zeilen, Pfeile aus dem Titel
+    for a_, (titel, ank) in titel_von.items():
+        if a_ in mit_feld: continue
+        eig.append((a_, "feld:text", " ".join(zeilen_von[a_])[:600]))
+        for i in finden(titel + " " + " ".join(zeilen_von[a_])): bez.append((i, "beteiligt_an", a_, f"{band}#{ank}"))
+        st = re.split(r"\s+(↔|→)\s+", re.sub(r"\s*\(.*?\)", "", titel))
+        for k in range(1, len(st) - 1, 2):
+            li, re_ = finden(st[k - 1]), finden(st[k + 1])
+            if li and re_: bezuege.append((a_, li[-1], re_[0], st[k], titel, f"{band}#{ank}"))
+    return bezuege
+
+
+def achsen(name=None):
+    """Achsen des öffentlichen Netzes, auf Wunsch nur die, an denen ein Name beteiligt ist: [(kennung, titel, ebene, [beteiligte])]."""
+    db = verbindung(); ids = set(finde(name)) if name else None
+    out = []
+    for a, n in db.execute("select id, name from ding where art='achse' order by id"):
+        bet = [r[0] for r in db.execute("select d.name from beziehung b join ding d on d.id=b.von where b.art='beteiligt_an' and b.zu=?", (a,))]
+        bid = {r[0] for r in db.execute("select von from beziehung where art='beteiligt_an' and zu=?", (a,))}
+        if ids is not None and not (ids & bid): continue
+        e = dict(db.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('kennung','titel','ebene')", (a,)).fetchall())
+        out.append((e.get("kennung", ""), e.get("titel", n), e.get("ebene", ""), bet))
+    return out
 
 
 def kleider_lesen(ding, aliase, eig, bez, dinge, K):
@@ -3974,6 +4081,8 @@ def selbst():
 
     # 4 · Vollständigkeit
     T = "4 Vollständigkeit"
+    for (i, n) in db.execute("select id, name from ding d where art='achse' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='beteiligt_an')"):
+        H(T, f"Öffentliches Netz, Achse {n[:60]}: keine Beteiligten in der Datenbank")
     # Dokumentarten (Simon, 24.12.2026): jedes Dokument der Welt trägt `dokumentart` mit einer der sieben Arten
     for pfad, da in db.execute("select pfad, dokumentart from dokument where quelle != 'ordner' order by pfad"):
         if not da: H(T, f"Dokument {pfad}: ohne Eigenschaft dokumentart")
@@ -4220,6 +4329,9 @@ if __name__ == "__main__":
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit") and a[k - 1] not in ("--bis", "--seit")) or None
         for zeit, art, text, wie, wer, orte, i in geschichte(name, bis, seit):
             print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
+    elif a[0] == "achsen":
+        for kenn, titel, ebene, bet in achsen(" ".join(a[1:]) or None):
+            print(f"{kenn} · {titel} ({ebene}) · {', '.join(bet) or '–'}")
     elif a[0] == "dokumentart":
         if len(a) > 1: print(dokumentart(" ".join(a[1:])) or "unbekannt")
         else:
