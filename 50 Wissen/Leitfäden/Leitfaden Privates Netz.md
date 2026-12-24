@@ -17,14 +17,31 @@ Profil — **zwei Ausschnitte derselben Sache.**
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.6 (Einordnung); die Vollprofile der Beteiligten (Kapitel VII, VIII, „Verborgenes“); Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `wer "<Name>"` für jede Person der Gruppe (Verbindungen, Spitznamen, Familie), `geschichte "<Name>"`, `weiss "<Name>"` |
+| **3 · Zuschnitt** | wer zur Gruppe gehört, woher sie sich kennen, was sie zusammenhält (Abschnitt 1); Umfang nach Abschnitt 2 |
+| **4 · Schreiben** | die Abschnitte in der Folge aus Abschnitt 3, jedes Paar mit Stufe (Abschnitt 5), nur vorkommende Konstellationen (Abschnitt 6), Formen für die Datenbank (Abschnitt 8a); als Entwurf im Chat, erst nach Freigabe ins Netz |
+| **5 · Abschließen** | Vollprofile und Stimmenbuch abgleichen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 9) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Stufen der Paare, Konstellationen, Spitznamen, Späße; Aufstieg einer Verbindung |
+| **Claude trägt nach Freigabe ein** | Rückspeisungen aus freigegebenen Kapiteln einer Geschichte (neue Späße, geänderte Anreden) |
+| **Der Auftraggeber entscheidet** | die Freigabe; wer zur Gruppe gehört; jede Verbindung, die einem Vollprofil widerspricht |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für ein Freundesnetz heißt das:** Die Leute halten zusammen, melden sich, kommen
 wieder. Freundschaften überstehen Umzüge, Paare reden miteinander, Streit wird
@@ -32,13 +49,8 @@ beigelegt. Die Gruppe ist ein Ort, an dem man bleiben will.
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.**
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton. Eine Gruppe ohne
-   jede Spannung ist keine Gruppe, sondern ein Prospekt.
+**Reibung ist erlaubt, nur nicht als Grundton:** Eine Gruppe ohne jede Spannung ist keine
+Gruppe, sondern ein Prospekt.
 
 ---
 
@@ -252,14 +264,12 @@ Personenzeile in einem Band.
 - [ ] Ist bei jedem laufenden Spaß vermerkt, wer davon weiß?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Stehen Verbindungen, Spitznamen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Privates Beziehungsnetz regelt Aufbau und Tiefe des Netzes einer Gruppe —
-den Grundsatz, dass die Welt besser sein darf als die Realität, die Lesearbeit vor dem
-Schreiben, Zuschnitt und Umfang, die projektweit gleiche Notation, die drei Tiefenstufen
-für Paare bei vollständiger Nennung, die Konstellationen nach tatsächlichem Auftreten,
-Spitznamen als Beziehungsangabe, das Umfeld mit Verweisen, die laufenden Späße mit
-Mitwisserfrage und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das private Netz liest.
+Das private Netz ist fertig, wenn jeder Abschnitt freigegeben ist, jedes Paar mit Stufe
+erscheint, jede Person der Datenbank bekannt ist, die Checkliste ganz erfüllt ist und die
+Selbstprüfung der Weltdatenbank ohne Fehler läuft.

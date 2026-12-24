@@ -7,7 +7,7 @@ Menschen eines Ortes aufgebaut ist und wie eine Verbindung notiert wird.
 Verwandtschaften, Geschäftsbeziehungen, alte Geschichten, Feindschaften. Die Einordnung
 steht im **Leitfaden Dokumenttypen, Abschnitt 9.5**.
 
-**Er regelt nicht:** die Menschen selbst (Leitfaden Personenband), die Hauptfiguren
+**Er regelt nicht:** die Menschen selbst (Leitfaden Personen, Teil P), die Hauptfiguren
 untereinander (Leitfaden Privates Netz), Politik und Wirtschaft (Leitfaden Öffentliches
 Netz).
 
@@ -16,27 +16,36 @@ führt sie nicht mit — sonst driften beide auseinander.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.5 (Einordnung); den Personenband des Ortes; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"` je Person, `ding "<Teilgebiet>"`, `suche "<Betrieb oder Verein>"` |
+| **3 · Warten auf den Personenband** | das Netz entsteht nach dem Personenband und verbindet nur, was es gibt (Abschnitt 1) |
+| **4 · Schreiben** | Gliederung wie der Personenband (Abschnitt 3), je Verbindung eine Zeile mit Richtung und Grund (Abschnitt 5), Konstellationen am Ende (Abschnitt 6); als Entwurf im Chat, erst nach Freigabe ins Netz |
+| **5 · Abschließen** | Verweiszeilen im Personenband prüfen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 9) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Verbindungen mit Richtung und Grund, Konstellationen |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Verbindung, die einen Eintrag im Personenband ändert |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für ein Ortsnetz heißt das:** Die Leute kennen einander, helfen aus, liefern
 gegenseitig, halten Plätze frei. Nachbarschaft funktioniert. Alte Rechnungen gibt es,
 aber sie sind die Ausnahme und nicht der Grundton.
 
 **Im Zweifel die schönere Variante.**
-
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.**
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton.
 
 ---
 
@@ -47,7 +56,7 @@ aber sie sind die Ausnahme und nicht der Grundton.
 | **Personenband des Ortes** | wer benannt ist, mit Rolle und Teilgebiet |
 | **Ortsband** | Gliederung, Einrichtungen, Erwerbsstruktur |
 | **Themenbände** | Vereine, Betriebe, Einrichtungen, in denen Leute zusammenkommen |
-| **Namensregister** | Schreibweisen und Jahrgänge |
+| **Weltdatenbank** | `wer "<Name>"`: Schreibweise, Alter, Rolle, bestehende Verbindungen |
 
 **Was vorher feststehen muss:** die benannten Personen des Ortes. **Das Netz entsteht
 nach dem Personenband**, nicht davor — es verbindet, was es gibt.
@@ -201,14 +210,12 @@ Personenzeile in einem Band.
 - [ ] Verweist der Personenband je Teilgebiet hierher?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Stehen Verbindungen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Örtliches Beziehungsnetz regelt Aufbau und Tiefe des Netzes eines Ortes —
-den Grundsatz, dass die Welt besser sein darf als die Realität, die Lesearbeit vor dem
-Schreiben, Umfangsrichtwerte, den Aufbau nach Teilgebieten mit Abschnitten quer durch den
-Ort und nach außen, die projektweit gleiche Notation, die zweispaltige Verbindungstabelle
-mit Richtung und Grund, die Konstellationen als einzigen Fließtextteil, die Arbeitsteilung
-mit dem Personenband und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das örtliche Netz liest.
+Das örtliche Netz ist fertig, wenn es freigegeben ist, jede Person im Personenband
+steht, jede Zeile Richtung und Grund hat, die Checkliste ganz erfüllt ist und die
+Selbstprüfung der Weltdatenbank ohne Fehler läuft.

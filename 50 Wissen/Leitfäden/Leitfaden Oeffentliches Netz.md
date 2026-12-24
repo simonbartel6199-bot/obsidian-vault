@@ -17,14 +17,30 @@ immer zusammenhängen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.7 (Einordnung); Gebietsbände, Themenband Wirtschaft, Organisationsbände; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `achsen "<Name>"`, `wer "<Name>"`, `ding "<Betrieb oder Organisation>"`, Sitze und Beschäftigte mit `zahl "<Wort>"` |
+| **3 · Grundlagen klären** | Gremien mit Größe, die wichtigsten Betriebe und Verbände und wer sie führt (Abschnitt 1); fehlt ein Beteiligter in der Datenbank, bekommt er zuerst seinen Eintrag im Band |
+| **4 · Schreiben** | je Ebene Akteure, politische und wirtschaftliche Achsen (Abschnitte 2 bis 5), am Ende „Zwischen den Ebenen“ und „Bewusst offen gelassen“ (Abschnitte 7 und 8), Formen aus Abschnitt 9a; als Entwurf im Chat, erst nach Freigabe ins Netz |
+| **5 · Abschließen** | Sitze gegen Zahlenregister rechnen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Achse ohne Beteiligte, Checkliste (Abschnitt 10) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Achsen, Doppelrollen, Ursprungsanker, die Wirkung der Politik auf die Wirtschaft |
+| **Der Auftraggeber entscheidet** | die Freigabe; Sitzverteilung und Mehrheiten; was bewusst offen bleibt (mit Eintrag im Ausnahmenregister) |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Politik und Wirtschaft heißt das:** Es wird gestritten, aber sachlich. Verwaltungen
 arbeiten, Betriebe bilden aus, Beschlüsse werden umgesetzt. Frauen führen Fraktionen,
@@ -33,13 +49,8 @@ Ausnahme und brauchen einen Anlass.
 
 **Es darf auch friedlich regiert werden.** Nicht jede Ebene braucht eine Streitfrage.
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Zuständigkeiten, Verfahren und Gremien folgen dem,
-   wie so etwas wirklich funktioniert.
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton.
+**Fachliche Richtigkeit bleibt:** Zuständigkeiten, Verfahren und Gremien folgen dem, wie
+so etwas wirklich funktioniert.
 
 ---
 
@@ -254,15 +265,12 @@ Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Haben Personen und Organisationen ihre Namen wie in der Datenbank?
 - [ ] Hat jede Achse den Kopf mit Kennung und ihre Felder in der Form aus 9a?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Öffentliches Netz regelt Aufbau und Tiefe des Netzes aus Politik und
-Wirtschaft — den Grundsatz, dass die Welt besser sein darf als die Realität und auch
-friedlich regiert werden darf, die Lesearbeit vor dem Schreiben, die Gliederung nach
-Ebenen, den gemeinsamen Akteursblock mit markierten Doppelrollen, die in sich
-geschlossenen politischen Achsen, die wirtschaftlichen Achsen samt dem allgemeinen
-Abschnitt, wie Politik auf die Wirtschaft einer Ebene wirkt, den optionalen Ursprungsanker, die Verhältnisse
-zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das öffentliche Netz liest.
+Das öffentliche Netz ist fertig, wenn jede Ebene freigegeben ist, die Mehrheiten
+rechnen, jede Achse ihre Beteiligten in der Datenbank hat, die Checkliste ganz erfüllt
+ist und die Selbstprüfung der Weltdatenbank ohne Fehler läuft.
