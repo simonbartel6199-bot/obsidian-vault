@@ -1,7 +1,45 @@
-# DER LEITFADEN KLEIDERSCHRANK
+# Leitfaden Kleiderschrank
 
-**Anleitung & Vorlage für ein Stildokument**
-*Nach dem Vorbild von „Karolinas Kleiderschrank“ · Stilbeschreibung & Farbpalette*
+**Zweck dieses Dokuments:** *(Entwurf)* festlegen, wie aus Bildmaterial einer Figur ihr
+Kleiderschrank-Dokument entsteht — Stilbeschreibung, Farbpalette und das Inventar aller
+Stücke.
+
+**Gegenstand:** je Figur eine Markdown-Datei im Ordner `Garderobe/` der Welt.
+
+**Er regelt nicht:** das Aussehen der Figur (Leitfaden Vollprofil, Kapitel II), Bildprompts
+(Leitfaden Personenprompts) und die Prompt-Sammlung als Seite (Leitfaden
+Kleiderschrank HTMLs).
+
+---
+
+## 0 · Kurzablauf *(Entwurf)*
+
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Vollprofil der Figur, Kapitel II (Stil, veränderliche Merkmale) |
+| **2 · Sammeln und sortieren** | Bildmaterial des Auftraggebers zusammenziehen und aussortieren (Abschnitt 2, Schritte 01 und 02) |
+| **3 · Beschreiben** | jedes Element einzeln in der festen Reihenfolge seines Kapitels, Marken nur mit sichtbarem Beleg (Schritte 03 und 04, Abschnitt 3) |
+| **4 · Deuten** | Cluster, Gesamteindruck und Palette erst danach (Schritte 05 und 06) |
+| **5 · Ablegen** | Datei in der Form aus Abschnitt 4 und 6a: `Garderobe/Kleiderschrank <Vorname Nachname>.md`, Kopf mit `figur: <Kennung>` und `dokumentart`; als Entwurf im Chat, erst nach Freigabe in den Vault |
+| **6 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 7) |
+
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Kategorien, Beschreibungen, Cluster, Gesamteindruck, Palette |
+| **Der Auftraggeber entscheidet** | das Bildmaterial; die Freigabe; jedes Stück, das nicht im Bildmaterial steht |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt auch im Bild.
+
+**Für den Kleiderschrank heißt das:** beschrieben wird, was die Bilder zeigen. Wertungen
+stehen nur im Gesamteindruck (Abschnitt 3).
 
 ---
 
@@ -112,12 +150,12 @@ Am Ende steht, worauf das Dokument beruht: wie viele Bilder vorlagen, wie viele 
 *Das Ergebnis ist eine Markdown-Datei. Die Struktur trägt das Dokument, nicht das Layout.*
 
 **Datei**
-Eine einzelne `.md`-Datei in UTF-8, benannt nach dem Muster `<Name>_Kleiderschrank.md`. Kein HTML, keine eingebetteten Bilder, keine Links.
+Eine einzelne `.md`-Datei in UTF-8, benannt nach dem Muster `Kleiderschrank <Vorname Nachname>.md` im Ordner `Garderobe/` (Abschnitt 6a). Kein HTML, keine eingebetteten Bilder, keine Links im Text.
 
 **Überschriften**
 Drei Ebenen, mehr nicht:
 
-- `#` – die Titelzeile, Name in Versalien: `# MIRAS KLEIDERSCHRANK`
+- `#` – die Titelzeile: `# Kleiderschrank Vorname Nachname`
 - `##` – je Kapitel, mit arabischer Zahl: `## 4 · Schuhe`
 - `###` – je Kategorie, mit römischer Zahl: `### I · Oberteile`
 
@@ -158,7 +196,7 @@ Wird aus der Datei später ein A4-PDF gesetzt, gelten diese Vorgaben: Basisfarbe
 Name · Untertitel · zehn bis zwölf Farbpunkte mit Namen (identisch mit der Palette)
 
 **Datei**
-Dateiname: ……`_Kleiderschrank.md`
+Dateiname: `Kleiderschrank ……….md`
 
 **Grunddaten**
 Bilder gesamt: ……
@@ -247,34 +285,35 @@ C6a).
 
 **Vollständigkeit**
 
-- Jedes Element in Teil 4 bis 8 hat Kennung, Titel und Beschreibung; Kleidung, Schuhe und Accessoires zusätzlich eine Markenzeile, sofern eine Marke erkannt wurde.
-- Die Kennung folgt dem Schema Kapitel · Kategorie · Eintrag.
-- Jedes Stück steht als fette Zeile mit Kennung und Titel, die Beschreibung darunter, und der Kopf nennt die Kennung der Figur (Abschnitt 6a).
-- Jede Kategorie enthält mindestens zwei Einträge – sonst gehört das Stück in eine andere Gruppe.
-- Jede Farbe der Palette taucht mit ihrer Fundstelle in Teil 4, 5 oder 8 auf.
-- Die Farbpunkte im Titelblock entsprechen der Palette.
-- Das Frisurenkapitel beginnt mit dem Pflichthinweis im genauen Wortlaut.
-- Der Sleeve liegt auf einem ganzen Arm, die übrigen Tattoo-Stellen überschneiden sich nicht.
-- Die Fußnote nennt Bildzahl, ausgewertete Elemente je Kapitel und Ausschlüsse.
+- [ ] Jedes Element in Teil 4 bis 8 hat Kennung, Titel und Beschreibung; Kleidung, Schuhe und Accessoires zusätzlich eine Markenzeile, sofern eine Marke erkannt wurde.
+- [ ] Die Kennung folgt dem Schema Kapitel · Kategorie · Eintrag.
+- [ ] Jedes Stück steht als fette Zeile mit Kennung und Titel, die Beschreibung darunter, und der Kopf nennt die Kennung der Figur (Abschnitt 6a).
+- [ ] Jede Kategorie enthält mindestens zwei Einträge – sonst gehört das Stück in eine andere Gruppe.
+- [ ] Jede Farbe der Palette taucht mit ihrer Fundstelle in Teil 4, 5 oder 8 auf.
+- [ ] Die Farbpunkte im Titelblock entsprechen der Palette.
+- [ ] Das Frisurenkapitel beginnt mit dem Pflichthinweis im genauen Wortlaut.
+- [ ] Der Sleeve liegt auf einem ganzen Arm, die übrigen Tattoo-Stellen überschneiden sich nicht.
+- [ ] Die Fußnote nennt Bildzahl, ausgewertete Elemente je Kapitel und Ausschlüsse.
 
 **Form**
 
-- Die Datei ist reines Markdown: kein HTML, keine Bilder, keine Links.
-- Überschriften nur in drei Ebenen, Kapitel arabisch, Kategorien römisch.
-- Palette und Tattoo-Platzierung als Tabelle; Faustregel, Gesamteindruck und Kernpalette als Zitatblock.
-- Kennungs- und Beschreibungszeilen enden mit zwei Leerzeichen, Kapitel sind durch `---` getrennt.
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
+- [ ] Die Datei ist reines Markdown: kein HTML, keine Bilder, keine Links.
+- [ ] Überschriften nur in drei Ebenen, Kapitel arabisch, Kategorien römisch.
+- [ ] Palette und Tattoo-Platzierung als Tabelle; Faustregel, Gesamteindruck und Kernpalette als Zitatblock.
+- [ ] Kennungs- und Beschreibungszeilen enden mit zwei Leerzeichen, Kapitel sind durch `---` getrennt.
 
 **Stimmigkeit**
 
-- Jede Behauptung der Stilbeschreibung ist durch Einträge in Teil 4 bis 8 gedeckt.
-- Der Gesamteindruck nennt Rückgrat, Kontrapunkte und Abrundung; das Rückgrat kommt aus der Kleidung, nicht aus situativer Funktionskleidung.
-- Frisuren und Tattoos sind in der Stilbeschreibung berücksichtigt.
-- Ähnliche Farbtöne sind zu einer Farbe zusammengefasst; die Einträge behalten ihr genaues Farbwort.
-- Sportbekleidung ist nach Tragekontext zugeordnet, nicht pauschal.
-- Keine Marke ohne sichtbaren Beleg.
-- Keine Wertungen außerhalb des Gesamteindrucks.
+- [ ] Jede Behauptung der Stilbeschreibung ist durch Einträge in Teil 4 bis 8 gedeckt.
+- [ ] Der Gesamteindruck nennt Rückgrat, Kontrapunkte und Abrundung; das Rückgrat kommt aus der Kleidung, nicht aus situativer Funktionskleidung.
+- [ ] Frisuren und Tattoos sind in der Stilbeschreibung berücksichtigt.
+- [ ] Ähnliche Farbtöne sind zu einer Farbe zusammengefasst; die Einträge behalten ihr genaues Farbwort.
+- [ ] Sportbekleidung ist nach Tragekontext zugeordnet, nicht pauschal.
+- [ ] Keine Marke ohne sichtbaren Beleg.
+- [ ] Keine Wertungen außerhalb des Gesamteindrucks.
 
-**Typische Fehler**
+**Typische Fehler** (keine Prüffragen, sondern Warnungen)
 
 - Aufzählung statt Analyse – die Stilbeschreibung wiederholt nur die Einträge.
 - Erfundene Marken – ein Schnitt sieht nach einer Marke aus, das Logo fehlt aber.
@@ -285,3 +324,11 @@ C6a).
 
 > **Zum Schluss**
 > Ein gutes Kleiderschrank-Dokument liest sich in fünf Minuten und lässt sich in zehn Minuten überprüfen. Alles, was länger dauert, gehört gekürzt.
+
+---
+
+## Fertig *(Entwurf)*
+
+Ein Kleiderschrank ist fertig, wenn er freigegeben ist, jede Behauptung der
+Stilbeschreibung im Inventar belegt ist, die Checkliste ganz erfüllt ist und die
+Selbstprüfung der Weltdatenbank ohne Fehler läuft.

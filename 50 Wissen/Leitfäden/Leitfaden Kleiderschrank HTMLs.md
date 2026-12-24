@@ -6,26 +6,40 @@ Dieser Leitfaden beschreibt den Arbeitsablauf, um aus dem Kleiderschrank-Dokumen
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt auch im Bild.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Personenprompts (gilt für jede Karte); den Kleiderschrank der Figur und ihr Vollprofil, Kapitel II |
+| **2 · Inventar holen** | Stücke mit Kennung und Titel aus dem Kleiderschrank, wie die Datenbank ihn führt (Abschnitt 9a) |
+| **3 · Planen** | komplett und modular trennen, paaren, Kartenzahl rechnen, Szenen, Frisuren, Schmuck und Schuhe verteilen (Schritte 2 bis 6) |
+| **4 · Bauen** | Prompts per Skript als `cards.json`, Seite im Design-System des Projekts mit eingebettetem JSON und Kopierfunktion (Schritte 7 und 8) |
+| **5 · Abschließen** | Validierung (Schritt 9), dann ausliefern |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Paarung, Szenen, Verteilung der Frisuren; das Design-System, wenn es noch keines gibt |
+| **Der Auftraggeber entscheidet** | jede fehlende Kategorie, die neu entstehen soll (neue Kanon-Entscheidung); die Freigabe der Seite |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt auch im Bild.
 
 **Für die Prompt-Sammlung heißt das:** helle, lebendige Szenen an gepflegten Orten, Figuren
 mitten in ihrem Alltag. **Die Figur selbst wird nicht geschönt** — ihre Beschreibung
 bleibt exakt die aus dem Profil.
 
-**Das Kleiderschrank-Dokument selbst** entsteht vor dem Projekt und hat seinen eigenen
-Leitfaden außerhalb dieses Regelwerks.
-
 ---
 
 ## 1 · Schritt 1 — Quelle einlesen
 
-- Das Kleiderschrank-Dokument der Figur öffnen (Format: gezippte Seiten aus Bild + Text, siehe manifest.json im Archiv) und vollständig auswerten, nicht nur überfliegen.
+- Den Kleiderschrank der Figur öffnen (`Garderobe/Kleiderschrank <Vorname Nachname>.md`, Leitfaden Kleiderschrank) und vollständig auswerten, nicht nur überfliegen.
 
 - Alle im Dokument tatsächlich vorhandenen Kategorien erfassen. Welche das sind, hängt vom jeweiligen Projekt und der Figur ab — typisch sind etwa Kleider, Oberteile, Hosen/Röcke, Schuhe, Accessoires, Tätowierungen, Frisuren und eine Farbpalette; je nach Setting können weitere hinzukommen (z. B. traditionelle Trachtenkleidung) oder wegfallen.
 
@@ -153,6 +167,8 @@ Vor dem Ausliefern der Datei:
 
 ☐  Seite folgt der etablierten Projekt-Farbpalette und dem bestehenden Layout-Muster
 
+---
+
 ## 9a · In der Weltdatenbank
 
 **Die Seite liest die Weltdatenbank nicht; ihr Inventar kommt aus ihr.** Komplette und
@@ -164,7 +180,7 @@ Szenen dieselben Stücke meinen.
 
 ## 10 · Ablaufübersicht (Kurzfassung)
 
-1. Kleiderschrank-PDF vollständig auswerten
+1. Kleiderschrank der Figur vollständig auswerten
 
 2. Inventar in „komplett" und „modular" einsortieren
 
@@ -184,13 +200,7 @@ Szenen dieselben Stücke meinen.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Kleiderschrank-HTMLs regelt den Weg vom Kleiderschrank-Dokument zur
-interaktiven Prompt-Sammlung — den Grundsatz, dass die Welt im Bild besser sein darf als
-die Realität, das vollständige Einlesen ohne erfundene Kategorien, die Einteilung in
-komplette und modulare Teile, die Paarungslogik ohne doppelte Kombination, die
-Kartenzahl, dynamische und einmalige Szenen ohne Kamerablick, die Verteilung von Frisuren,
-Schmuck und Schuhen nach dem Sichtbarkeitsprinzip, den Prompt je Karte nach dem Leitfaden
-Personenprompts, HTML und Design im Projektsystem mit eingebettetem JSON und
-Kopierfunktion, die Validierung und eine Kurzfassung des Ablaufs. Dazu kommt, woher das Inventar in der Weltdatenbank kommt.
+Die Seite ist fertig, wenn jedes Stück in genau einer Karte steht, keine Kombination und
+keine Szene doppelt ist und die Validierung aus Schritt 9 ganz erfüllt ist.

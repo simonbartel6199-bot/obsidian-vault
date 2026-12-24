@@ -13,13 +13,29 @@ Vollprofil**, Kapitel II) und Kleiderschrank-Dokumente mit Frisuren und Inventar
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt auch im Bild.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Vollprofil der Figur, Kapitel II (Körperbeschreibung, veränderliche Merkmale); Kleiderschrank der Figur (Frisuren, Inventar) |
+| **2 · Figur und Stücke bestimmen** | über ihre Kennungen aus der Weltdatenbank (`wer "<Name>"`, Kleiderschrank wie die Datenbank ihn führt; Abschnitt 11a) |
+| **3 · Zusammensetzen** | die sechs Bausteine in fester Reihenfolge (Abschnitte 1 bis 7), auf Englisch (Abschnitt 8), Vorlage aus Abschnitt 10 |
+| **4 · Prüfen** | Checkliste (Abschnitt 12), vor allem Sichtbarkeit und keine verstärkenden Adjektive |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude setzt zusammen** | jeden Prompt nach den Bausteinen; Szene und Licht |
+| **Der Auftraggeber entscheidet** | jede Änderung an Körperbeschreibung, Tattoo-Motiven und -Positionen und festen Accessoires — sie läuft über das Profil (Kanon-Sperre, Abschnitt 9) |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt auch im Bild.
 
 **Für Bildprompts heißt das:** helle, lebendige Szenen, gepflegte und erhaltene Orte,
 Figuren, die etwas tun und dabei gut aussehen. **Sichtbeton kommt auch im Hintergrund
@@ -349,12 +365,7 @@ sie führt. So beschreibt jeder Prompt dieselben Stücke, die auch in den Szenen
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Personenprompts regelt den Aufbau von Bildprompts für wiederkehrende
-Figuren — den Grundsatz, dass die Welt im Bild besser sein darf als die Realität, die
-Figur selbst aber nicht geschönt wird, die sechs Bausteine in fester Reihenfolge, die
-wortwörtliche Körperbeschreibung mit angepassten veränderlichen Merkmalen und fester
-Merkmalsfolge, die Frisur aus dem Katalog, das Sichtbarkeitsprinzip, OUTFIT und SCENE,
-die Abschlusszeile, Sprache und Perspektive, Sonderregeln samt Nebenfiguren, Vorlage,
-Beispiel und Checkliste. Dazu kommt, was der Prompt aus der Weltdatenbank nimmt.
+Ein Prompt ist fertig, wenn er alle sechs Bausteine in fester Reihenfolge hat, nur
+Sichtbares nennt und die Checkliste ganz erfüllt.
