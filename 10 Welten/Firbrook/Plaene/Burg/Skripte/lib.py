@@ -48,7 +48,7 @@ class Sheet:
     def wall(s,x,y,w,h): s.rect(x,y,w,h,C['wand'],lw=0.6,z=5,rolle='waende')
     def circ(s,x,y,r,fc,ec=None,lw=0.8,z=4,rolle=None,**kw):
         s.ax.add_patch(Circle((x+s.ox,y+s.oy),r,fc=fc,ec=ec or C['kontur'],lw=lw,zorder=z))
-        if rolle is None and fc==C['wand']: rolle,kw='hind',dict(name='Säule')
+        if rolle is None and fc==C['wand'] and r<=1.0: rolle,kw='hind',dict(name='Säule')   # nur Säulen, keine Turmkörper
         if rolle: s._rec(rolle,_kpts(x+s.ox,y+s.oy,r),**kw)
     def line(s,pts,c=None,lw=0.8,z=6,ls='-'):
         p=np.array(s.P(pts)); s.ax.plot(p[:,0],p[:,1],color=c or C['kontur'],lw=lw,zorder=z,ls=ls)
@@ -83,10 +83,15 @@ class Sheet:
         s.rect(x,y,w,h,fc,ec=ec,z=z,a=a,lw=0.8,rolle='raeume',name=name)
     def raum_poly(s,name,pts,fc=None,a=1,z=2,ec='none'):
         s.poly(pts,fc,ec=ec,z=z,a=a,rolle='raeume',name=name)
-    def mob(s,name,x,y,w,h,fc=None,hoch=False,bett=0,art='m',ec=None,lw=0.8,z=3,a=1):
-        s.rect(x,y,w,h,C['holz'] if fc is None else fc,ec=ec,lw=lw,z=z,a=a,rolle='moebel',name=name,hoch=hoch,bett=bett,art=art)
+    def mob(s,name,x,y,w,h,fc=None,hoch=False,bett=0,art='m',ec=None,lw=0.8,z=3,a=1,zeichnen=True):
+        """zeichnen=False: nur für die Prüfung (z. B. Aufstandsfläche einer Maschine, die als Sinnbild gezeichnet ist)"""
+        s.rect(x,y,w,h,(C['holz'] if fc is None else fc) if zeichnen else None,ec=ec,lw=lw,z=z,a=a,rolle='moebel',name=name,hoch=hoch,bett=bett,art=art)
     def mob_rund(s,name,x,y,r,fc=None,hoch=False,z=4):
         s.circ(x,y,r,C['holz'] if fc is None else fc,z=z,rolle='moebel',name=name,hoch=hoch,bett=0,art='m')
+    def mob_dreh(s,name,cx,cy,l,b,ang,fc=None,hoch=False,z=8):
+        """Möbel als gedrehtes Rechteck: Mitte (cx,cy), Länge l in Richtung ang (Grad), Breite b"""
+        a=math.radians(ang); ux,uy=math.cos(a)*l/2,math.sin(a)*l/2; vx,vy=-math.sin(a)*b/2,math.cos(a)*b/2
+        s.poly([(cx-ux-vx,cy-uy-vy),(cx+ux-vx,cy+uy-vy),(cx+ux+vx,cy+uy+vy),(cx-ux+vx,cy-uy+vy)],C['holz'] if fc is None else fc,z=z,rolle='moebel',name=name,hoch=hoch,bett=0,art='m')
     def hind(s,name,x,y,w,h,fc=None,z=6,a=1):
         s.rect(x,y,w,h,fc,z=z,a=a,rolle='hind',name=name)
     def txt(s,x,y,t,size=9,c=None,rot=0,ha='center',bold=False):
@@ -177,7 +182,9 @@ def pruefe(S):
         hm=np.zeros(gx.shape,bool); hl=[]
         for o in F['hind']+[dict(o,name='Wand') for o in F['waende']]:
             if o.get('name') is None: continue
-            m=_maske(o['pts'],gx,gy); hl.append((o['name'],m)); hm|=m
+            m=_maske(o['pts'],gx,gy)
+            if o['name']=='Wand': m&=rid<0          # ein benannter Raum geht vor: Durchgänge durch dicke Mauern sind frei
+            hl.append((o['name'],m)); hm|=m
         # Möbel
         ML=[]
         for o in F['moebel']:
@@ -191,10 +198,15 @@ def pruefe(S):
             cx,cy=hx+w/2*math.cos(a),hy+w/2*math.sin(a); nx,ny=-math.sin(a),math.cos(a)
             seiten=[]
             for sg in (1,-1):
-                for d in np.arange(0.05,4.0,0.05):
+                for d in np.arange(0.15,4.0,0.05):     # ab 15 cm: Türen an gekrümmten Wänden
                     z=zelle(cx+sg*nx*d,cy+sg*ny*d)
                     if z and rid[z]>=0:
-                        dd=d+FREI/2+0.05; seiten.append((rid[z],(cx+sg*nx*dd,cy+sg*ny*dd))); break
+                        d0=d                                   # zurück bis zur Raumkante
+                        while d0>0.01:
+                            z0=zelle(cx+sg*nx*(d0-0.05),cy+sg*ny*(d0-0.05))
+                            if not z0 or rid[z0]!=rid[z]: break
+                            d0-=0.05
+                        dd=d0+FREI/2+0.05; seiten.append((rid[z],(cx+sg*nx*dd,cy+sg*ny*dd))); break
             if not seiten: meld.append(f"{gname}: Tür bei {_fmt(cx)}|{_fmt(cy)} führt in keinen benannten Raum")
             # Schwenkbereich als Viertelkreis
             ang=np.arctan2(gy-hy,gx-hx); rr=np.hypot(gx-hx,gy-hy)
@@ -254,6 +266,19 @@ def pruefe(S):
             ks={c for _,c in tz if c}
             if len(ks)>1: meld.append(f"{gname} · {rname(k)}: kein freier Weg von {_fmt(FREI)} m zwischen allen Türen ({len(ks)} getrennte Bereiche)")
             haupt=max(ks,key=lambda c:sum(1 for _,x in tz if x==c)) if ks else 0
+            # Treppen im Raum: ein Antritt muss mit 0,75 m erreichbar sein
+            for o in F['hind']:
+                if o.get('name') not in ('Treppe','Wendeltreppe'): continue
+                pts=np.array(o['pts']); c=pts.mean(0); z=zelle(*c)
+                if not z or rid[z]!=k: continue
+                d=FREI/2+0.05
+                if o['name']=='Wendeltreppe':
+                    r=np.hypot(*(pts[0]-c)); kand=[(c[0]+(r+d)*math.cos(math.radians(g)),c[1]+(r+d)*math.sin(math.radians(g))) for g in range(0,360,15)]
+                else:
+                    xa,ya=pts.min(0); xb,yb=pts.max(0)
+                    kand=[(xa-d,(ya+yb)/2),(xb+d,(ya+yb)/2)] if xb-xa>=yb-ya else [((xa+xb)/2,ya-d),((xa+xb)/2,yb+d)]
+                if not any(komp(p) and (komp(p)==haupt or not ks) for p in kand):
+                    meld.append(f"{gname} · {rname(k)}: {o['name']} bei {_fmt(c[0])}|{_fmt(c[1])} nicht mit {_fmt(FREI)} m erreichbar")
             for n,sp,need in [z for z in ziele if not isinstance(z[1],tuple)]:
                 erreicht=sum(1 for p in sp if komp(p) and (komp(p)==haupt or not ks))
                 if erreicht<need: meld.append(f"{gname} · {rname(k)}: {n} – {'Langseite' if need==1 else 'beide Langseiten'} nicht mit {_fmt(FREI)} m erreichbar")
