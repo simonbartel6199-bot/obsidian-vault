@@ -223,7 +223,7 @@ Ereignis, nicht die ganze Welt.
 **Nach Mitternacht gilt das Kalenderdatum.** Beginnt ein Kapitel nach Mitternacht, trägt
 seine Überschrift den neuen Tag. Läuft ein Strang über Mitternacht oder beginnt ein
 späterer Strang danach, nennt seine Strangüberschrift das Datum:
-`**Ort · Mittwoch, 7. Januar 2026 · 0:30 Uhr**`. Ob der Tag einer Figur zu Ende ist, sagt
+`*Ort · Mittwoch, 7. Januar 2026 · 0:30 Uhr*`. *(Entwurf)* Ob der Tag einer Figur zu Ende ist, sagt
 das Datum nicht (B6).
 
 ---
@@ -310,7 +310,7 @@ immer auch ein Strangwechsel und braucht die Entfernung als Realität.
 | Element | Regel |
 |---|---|
 | **Kapitelüberschrift** | einmal am Anfang, mit der Uhrzeit des **ersten** Strangs |
-| **Strangüberschrift** | vor jedem Strang, auch dem ersten: `**Ort · Uhrzeit**` |
+| **Strangüberschrift** | vor jedem Strang, auch dem ersten, kursiv: `*Ort · Uhrzeit*` *(Entwurf)* |
 | **Ereigniszeile** | direkt darunter: nächster öffentlicher Termin · je vorkommende Figur ihr nächster Termin (B2) |
 | **Trenner** | Leerzeile, `---`, Leerzeile |
 | **Uhrzeit-Vermerk** | am Ende **jedes** Strangs, kursiv: `*7:12 Uhr.*` |
@@ -495,6 +495,34 @@ Chat verloren.
 
 ---
 
+## C6a · In der Weltdatenbank *(Entwurf)*
+
+**Jedes Kapitel wird von der Weltdatenbank gelesen** (Leitfaden Worldbuilding,
+Abschnitt 3a). Aus ihm entstehen Stränge, Aufenthalte und das Wissen der Figuren; die
+Prüfungen der Geschichte laufen dagegen. Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Kapitelnotiz** | eine Datei je Kapitel `Kapitel 001.md` im Ordner der Geschichte; im Kopf `typ: kapitel`, `geschichte`, `kapitel`, `beginn: 2026-12-21 00:31`, `ort` und `besetzung` als Liste `- KENNUNG Vorname Nachname` mit jeder Person, die im Kapitel vorkommt | Kapitel mit Beginn und Besetzung; jeder Name im Text wird über die Besetzung seiner Kennung zugeordnet |
+| **Text** | unter der Überschrift `## Text` | Erzähltext |
+| **Kapitelüberschrift** | `## Montag, 21. Dezember 2026 · 0:31 Uhr` (B2) | Tag und Beginn des Kapitels |
+| **Strang** | Strangüberschrift kursiv `*Ort · 0:31 Uhr*`, an einem anderen Tag `*Ort · Dienstag, 22. Dezember 2026 · 7:10 Uhr*`; darunter die Ereigniszeile `*Öffentlich: … · Vorname: …*`; Stränge getrennt durch `---`; als letzte Zeile der Vermerk `*7:45 Uhr.*` (B7) | Stränge mit Ort, Beginn und Ende |
+| **Ort** | Name oder Adresse genau wie in der Datenbank | Lage des Strangs, Wege und Fahrzeiten |
+| **Wer da ist** | eine Figur ist anwesend, wenn sie im Erzähltext handelt: ein Satz beginnt mit ihrem Namen und einem Verb („Linus nickt“) oder „sagt Linus“; Gedanken, Erinnerungen, Telefon, Nachrichten und Funk zählen nicht | Aufenthalt der Figur am Ort des Strangs |
+| **Rückspeisungen** | Chronik, Nachrichtenprotokoll, Wetter-, Sport- und Einsatzchronik in ihrer Form (Leitfaden Register und Chroniken, 6a), das Kapitel als `<Geschichte>, Kapitel <n>` | Geschehen, Nachrichten und was wer weiß |
+
+**Vor jeder Szene** liefert die Datenbank, was C0 bis C2 brauchen: Ort und Lage,
+Besetzung, Termine und Öffnungszeiten, Wetter und Licht, Kleidung und Dinge der Figuren
+und was jede Figur bis dahin erlebt und erfahren hat.
+
+**Nach jedem Kapitel** wird die Datenbank neu gebaut, und ihre Prüfungen laufen: eine
+Figur zur selben Zeit an zwei Orten, eine Figur, die laut Kalender woanders sein müsste,
+Wissen, das eine Figur noch nicht haben kann, Kleidung und Dinge, die nicht zur Figur
+gehören, Wege, die in der Zeit nicht zu schaffen sind, und Orte, die zu der Zeit
+geschlossen haben.
+
+---
+
 ## C7 · Checkliste
 
 **Vor dem Schreiben**
@@ -535,6 +563,9 @@ Chat verloren.
 - [ ] Neue Details zurückgespeist, Ereignisse in die Chronik?
 - [ ] Nicht gefragt, wie es weitergeht?
 - [ ] Am Sitzungsende alles als Datei ausgegeben?
+- [ ] Hat die Kapitelnotiz Beginn und Besetzung mit jeder vorkommenden Person? *(Entwurf)*
+- [ ] Haben Kapitelüberschrift, Strangüberschriften, Ereigniszeilen und Vermerke die Form aus C6a? *(Entwurf)*
+- [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und melden ihre Prüfungen nichts Offenes? *(Entwurf)*
 
 ---
 
@@ -546,4 +577,4 @@ Handwerk in Bewegung, Orten, Namen, Fachsprache, Zurückhaltung und Grundton, di
 Kapitel- und Zeitführung mit Standardperspektive, Überschrift und Ereigniszeile je Abschnitt,
 Einführung, Startpunkt, Startpaket, Fortsetzung, mehreren Strängen und Einsätzen samt
 Funk, und die Prüfregeln vom vollständigen Lesen über Termine, Licht, Rückspeisung,
-Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende.
+Nachrichtenprotokoll und Selbstcheck bis zur Ausgabe am Sitzungsende. Dazu kommen die Formen, in denen die Weltdatenbank Kapitel und Stränge liest. *(Entwurf)*

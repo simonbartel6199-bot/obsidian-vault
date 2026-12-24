@@ -230,6 +230,21 @@ im Fachleitfaden.
 **Kein Zufallsprodukt.** Die etablierten stehen im privaten Beziehungsnetz — mit Ursprung,
 Beteiligten und Formeln. **Neue werden dort nachgetragen**, nicht nur im Kapitel belassen.
 
+## B9 · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank für Dialoge führt** (Leitfaden Worldbuilding, Abschnitt 3a); der
+Faktenabgleich prüft jede Szene dagegen. Die Formen sind verbindlich.
+
+| Gegenstand | Wo und wie | Prüfung |
+|---|---|---|
+| **Referenzsatz und Marker** | Varianten im Projektblatt Dialog der Welt; je Hauptfigur in Kapitel XV des Vollprofils die Stichworte „Referenzsatz“ (Satz nach `—`) und „Sprachmuster“ (Leitfaden Vollprofil, 18a); die Marker der Regionalfärbung stehen als Liste im Projektblatt, die Datenbank übernimmt sie | Marker im Mund einer Figur, die sie nicht spricht |
+| **Anrede und Spitznamen** | Spitznamen im privaten Netz (Leitfaden Privates Netz, 8a), wer sich duzt, aus den Netzen und dem Projektblatt | Spitzname im falschen Mund, „Sie“ unter Leuten, die sich duzen |
+| **Ortsbezeichnungen** | Tabelle im Projektblatt Dialog: erste Spalte der Ort als Link, zweite der Name fett mit Artikel (`**der Acker**`) | Ortsnamen im Gespräch werden dem Ort zugeordnet |
+| **Wer was wissen kann** | aus Chronik und Nachrichtenprotokoll: wer dabei war, wer eine Nachricht bekam (B1) | Wissen, das eine Figur zu der Zeit noch nicht haben kann |
+| **Schriftliche Kommunikation** | jede Nachricht im Nachrichtenprotokoll mit Absender, Empfänger und Uhrzeit (B6) | Nachrichten, die zu Zeit und Ort der Figuren nicht passen |
+| **Running Gags** | in den Netzen im Kapitel der Späße (B8) | wann ein Gag zuletzt vorkam |
+| **Fachsprache** | Funkrufnamen, Dienstgrade und Fahrzeugtypen wie in Fuhrparkdokument und Organisationsband (B4) | Zuordnung im Funkverkehr |
+
 ---
 
 ## C · Checklisten
@@ -260,6 +275,7 @@ Beteiligten und Formeln. **Neue werden dort nachgetragen**, nicht nur im Kapitel
 - [ ] Funk kursiv eingerückt mit Anrede, Gedanken kursiv in Klammern?
 - [ ] Nachrichten wie getippt, im eigenen Stil?
 - [ ] Neue Running Gags ins Beziehungsnetz nachgetragen?
+- [ ] Stehen neue Spitznamen, Ortsbezeichnungen, Gags und Nachrichten dort, wo die Datenbank sie liest (B9)? *(Entwurf)*
 
 ---
 
@@ -270,4 +286,4 @@ dass die Welt besser sein darf als die Realität, das Referenzsatz-System mit
 phonetischer Verschriftlichung und Wortersatz statt Satzverdrehung, die Grammatikprüfung,
 die Anrede nach Nähe, die Figurenstimme im Vollprofil mit dem Stimmenbuch als
 Kompaktfassung, die Prüfregeln zu Wissen, Erklärung, Subtext, Fachsprache, Rhythmus,
-Schriftlichem, Darstellung und Running Gags, und die Checklisten je Projekt und je Szene.
+Schriftlichem, Darstellung und Running Gags, und die Checklisten je Projekt und je Szene. Dazu kommt, was die Weltdatenbank für Dialoge führt und prüft. *(Entwurf)*
