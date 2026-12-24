@@ -6,7 +6,7 @@ from lib import *
 W,H=100,56
 S=Sheet(W,H,'ST-34 Burg · D12 Wohnturm 5 · Schatzkammer, Archiv, Bibliothek, Werkstatt · Grundrisse 1:50 (Entwurf)')
 L,B=12,11
-def lab(t,sub,x=6): S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
+def lab(t,sub,x=6): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
 def shell(t,fill=C['holz'],a=0.2,fw=False):
     c=C['holzd'] if fw else C['wand']
@@ -14,9 +14,9 @@ def shell(t,fill=C['holz'],a=0.2,fw=False):
     S.rect(t,t,L-2*t,B-2*t,fill,z=2,a=a)
     S.txt(L/2,-0.6,'Nordwest · innere Mauer',6,C['t2'])
     S.txt(-0.8,B/2-1,'Nordost · Wohnturm 4',6,C['t2'],rot=90); S.txt(L+0.7,B/2,'Südwest · Vorburg',6,C['t2'],rot=90)
-def spiral(): S.spiral(10.2,9.2,1.2,0); S.circ(10.2,9.2,1.35,'none',lw=1.3,z=5.8); S.txt(8.0,9.9,'Wendeltreppe',5)
+def spiral(): S.spiral(10.2,9.2,1.2,0); S.circ(10.2,9.2,1.35,'none',lw=1.3,z=5.8); S.txt(8.0,9.9,'Wendeltreppe',5); S.zugang('Wendeltreppe',9.03,8.03)
 def oak(t,up=True,n=23,l=5.5,lab_=''):
-    x0=L-t-1.05; y0=2.0; S.stairs(x0,y0,1.0,l,n,False,False)
+    x0=9.35; y0=2.35; S.stairs(x0,y0,1.0,l,n,False,False)   # in allen Geschossen an derselben Stelle, Antritt mit 0,75 m Podest
     a,b=(y0+0.2,y0+l-0.2) if up else (y0+l-0.2,y0+0.2)
     S.ax.annotate('',xy=(x0+0.5+S.ox,b+S.oy),xytext=(x0+0.5+S.ox,a+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
     S.txt(x0-0.4,y0+l/2,lab_,4.5,rot=90)
@@ -28,50 +28,52 @@ def win(face,pos,w,t):
     if face=='O': S.window(0,pos,w,t,False)
     if face=='W': S.window(L-t,pos,w,t,False)
 def wl(x,y,w,h): S.rect(x,y,w,h,C['wand'],lw=0.4,z=5.5)
-def vit(x,y,w,h): S.rect(x,y,w,h,C['holz'],z=6); S.rect(x+0.1,y+0.1,w-0.2,h-0.2,'#e8eef0',z=6.2)
+def vit(x,y,w,h,name='Vitrine aus Eiche',hoch=True): S.mob(name,x,y,w,h,hoch=hoch,z=6); S.rect(x+0.1,y+0.1,w-0.2,h-0.2,'#e8eef0',z=6.2)
 
 # ---------- 1 Erdgeschoss · Schatzkammer I ----------
-S.at(5,32); t=1.6; shell(t,C['stein'],0.4); spiral()
+S.at(5,32); t=1.6; shell(t,C['stein'],0.4); spiral(); S.raum('Schatzkammer I',1.6,1.6,5.4,7.8); S.raum('Vorraum',7.2,1.6,3.2,7.8)
 S.rect(6.6,B,2.6,1.8,C['stein'],z=4); S.stairs(6.6,B+0.2,1.4,2.6,6,True,False); S.txt(7.9,B+2.4,'Freitreppe',5)
 opening(7.4,B-t,1.4,t); S.door(7.4,B-t,1.4,0,-1); S.txt(8.1,8.6,'Portal',5)
-oak(t,True,25,5.6,'Eichentreppe ↑'); wl(7.0,1.6,0.2,7.8); S.rect(6.95,4.4,0.3,1.2,'#3a3a3a',z=6); S.txt(5.9,5.0,'Eisentür',4.5)
+oak(t,True,25,5.6,'Eichentreppe ↑'); wl(7.0,1.6,0.2,7.8); S.door(7.0,4.4,1.0,90,1); S.txt(5.9,5.0,'Eisentür',4.5)   # Eisentür mit drei Bändern, schlägt in die Schatzkammer auf
 S.line([(1.6,1.6),(7.0,9.4)],lw=0.4,ls='--'); S.line([(1.6,9.4),(7.0,1.6)],lw=0.4,ls='--')
-vit(2.2,2.0,4.2,0.9); vit(2.2,8.1,4.2,0.9); vit(3.4,4.6,2.0,1.6)
+vit(2.2,2.0,1.2,0.9); vit(4.4,2.0,2.0,0.9); vit(2.2,8.1,4.2,0.9); vit(3.4,4.6,2.0,1.6,'Tischvitrine mit dem Becher des Landfriedens',False)
 S.txt(4.3,7.3,'Schatzkammer I',6,bold=True); S.txt(4.3,3.4,'Gold und Silber',5)
 S.txt(8.6,4.0,'Vorraum',5,bold=True)
 for f,p in (('M',3.6),('O',4.6)): win(f,p,0.5,t)
 lab('Erdgeschoss','0–4,5 m · Station 11')
 
 # ---------- 2 1. OG · Schatzkammer II ----------
-S.at(25,32); shell(t,C['stein'],0.35); spiral(); erker(); oak(t,False,25,5.6,'Eichentreppe ↑')
-wl(7.0,1.6,0.2,7.8); S.rect(6.95,4.4,0.3,1.2,'#3a3a3a',z=6)
+S.at(25,32); shell(t,C['stein'],0.35); spiral(); erker(); oak(t,False,25,5.6,'Eichentreppe ↑'); S.raum('Schatzkammer II',1.6,1.6,5.4,7.8); S.raum('Vorraum',7.2,1.6,3.2,7.8)
+wl(7.0,1.6,0.2,7.8); S.door(7.0,4.4,1.0,90,1)
 S.line([(1.6,1.6),(7.0,9.4)],lw=0.4,ls='--'); S.line([(1.6,9.4),(7.0,1.6)],lw=0.4,ls='--')
-vit(2.2,2.0,4.2,0.9); vit(1.9,4.2,0.9,3.0); vit(3.6,4.6,2.4,1.4)
+vit(2.2,2.0,1.2,0.9); vit(4.5,2.0,1.9,0.9); vit(1.9,4.2,0.9,3.0,'Vitrine mit Gläsern am Fenster (das Licht fällt hindurch)',False); vit(3.6,4.6,2.4,1.4,'Vitrine mit dem Bildnis der Fürstin Rhiannon',False)
+S.mob('Münzschrank mit flachen Laden',4.6,8.4,1.8,0.6,C['holzd'],hoch=True,z=6)
 S.txt(4.3,7.4,'Schatzkammer II',6,bold=True); S.txt(4.3,3.4,'Schmuck, Siegel, Münzen, Glas',4.5)
 opening(9.2,B-t,2.6,t)
 for f,p in (('M',3.6),('O',4.6)): win(f,p,0.6,t)
 lab('1. Obergeschoss','4,5–9 m · Station 11 · Erker über Eck')
 
 # ---------- 3 2. OG · Archiv ----------
-S.at(45,32); t=1.2; shell(t,C['stein'],0.3); spiral(); erker(); oak(t,True,23,5.5,'Eichentreppe ↑')
+S.at(45,32); t=1.2; shell(t,C['stein'],0.3); spiral(); erker(); oak(t,True,23,5.5,'Eichentreppe ↑'); S.raum('Archiv der Burg',t,t,L-2*t,B-2*t)
 opening(9.2,B-t,2.6,t)
-for k in range(4): S.rect(1.5+k*1.9,1.5,1.5,0.6,C['holzd'],z=6)
-for k in range(3): S.rect(1.5,3.2+k*1.9,0.6,1.5,C['holzd'],z=6)
-S.rect(3.6,4.4,3.4,1.6,C['holz'],z=6); S.txt(5.3,5.2,'Planschrank',4.5,C['papier'])
-S.rect(3.4,7.4,1.6,0.9,C['holzd'],z=6); S.rect(5.4,7.4,1.6,0.9,C['holzd'],z=6); S.txt(5.2,8.7,'Urkundentruhen',4.5)
+for k in range(3): S.mob('Urkundenschrank mit Maßwerk',1.5+k*1.7,1.25,1.5,0.6,C['holzd'],hoch=True,z=6)
+for k in range(2): S.mob('Aktenschrank',1.25,2.6+k*1.7,0.6,1.5,C['holzd'],hoch=True,z=6)
+S.mob('Planschrank mit flachen Laden',3.6,4.4,3.4,1.6,z=6); S.txt(5.3,5.2,'Planschrank',4.5,C['papier'])
+S.mob('Urkundentruhe',3.4,7.4,1.6,0.9,C['holzd'],z=6); S.mob('Urkundentruhe',5.4,7.4,1.6,0.9,C['holzd'],z=6); S.txt(5.2,8.7,'Urkundentruhen',4.5)
 for f,p in (('M',8.0),('O',6.8),('H',4.6)): win(f,p,1.2,t)
 S.txt(5.6,3.0,'Archiv der Burg',6,bold=True)
 lab('2. Obergeschoss','9–13 m · Archiv · nicht öffentlich')
 
 # ---------- 4 3. OG · Bibliothekssaal ----------
-S.at(65,32); shell(t,C['holz'],0.18); spiral(); eckturm(); oak(t,False,23,5.5,'Eichentreppe ↑')
-for x0,y0,w0,h0 in ((1.25,1.25,7.9,0.5),(1.25,1.75,0.5,7.0)): S.rect(x0,y0,w0,h0,C['holzd'],z=6)
+S.at(65,32); shell(t,C['holz'],0.18); spiral(); eckturm(); oak(t,False,23,5.5,'Eichentreppe ↑'); S.raum('Bibliothek mit Lesesaal',t,t,L-2*t,B-2*t)
+for x0,y0,w0,h0 in ((1.25,1.25,5.5,0.5),(1.25,1.75,0.5,2.6),(1.25,6.8,0.5,1.95)): S.mob('Bücherschrank aus Eiche',x0,y0,w0,h0,C['holzd'],hoch=True,z=6)   # neben dem Fenster frei
 S.line([(1.2,2.2),(9.2,2.2)],lw=0.5,ls='--'); S.line([(2.2,2.2),(2.2,9.8)],lw=0.5,ls='--'); S.txt(5.4,2.7,'Galerie auf 17,5 m darüber',4.5)
 for k in range(2):
-    S.rect(3.4,3.8+k*2.6,4.4,1.2,C['holz'],z=6); S.txt(5.6,4.4+k*2.6,'Lesetisch',4.5,C['papier'])
-S.circ(2.9,8.6,0.6,C['holzd'],z=6); S.txt(2.9,8.6,'Globus',4)
+    S.mob('Lesetisch mit Lesepulten',3.4,3.8+k*2.6,4.4,1.2,z=6); S.txt(5.6,4.4+k*2.6,'Lesetisch',4.5,C['papier'])
+S.mob('Stühle',3.4,3.3,4.4,0.45,C['holzd'],a=0.6,z=6); S.mob('Stühle',3.4,7.65,4.4,0.45,C['holzd'],a=0.6,z=6)
+S.mob_rund('Erdglobus',2.9,8.9,0.5,C['holzd'],z=6); S.mob_rund('Himmelsglobus',4.3,8.9,0.5,C['holzd'],z=6); S.txt(3.6,9.6,'Globen',4)
 opening(-0.1,9.4,1.3,1.2);
-S.spiral(8.2,1.9,0.6,0)
+S.spiral(7.4,1.95,0.6,0)   # kleine Wendeltreppe aus Eiche zur Galerie
 for f,p in (('H',3.0),('H',5.6),('W',4.0),('O',5.0)): win(f,p,1.2,t)
 S.txt(5.6,9.2,'Bibliothek mit Lesesaal',6,bold=True)
 lab('3. Obergeschoss','13–22 m · Saal über zwei Geschosse')
@@ -81,25 +83,25 @@ S.at(85,32); shell(t,C['holz'],0.08); spiral(); eckturm()
 S.rect(1.2,1.2,8.0,1.0,C['holz'],a=0.6,z=3); S.rect(1.2,2.2,1.0,7.6,C['holz'],a=0.6,z=3)
 S.rect(1.25,1.25,7.9,0.4,C['holzd'],z=6); S.rect(1.25,1.65,0.4,8.1,C['holzd'],z=6)
 S.line([(2.2,2.2),(9.2,2.2)],lw=1.0); S.line([(2.2,2.2),(2.2,9.8)],lw=1.0)
-S.spiral(8.2,1.9,0.6,0); S.txt(5.4,5.8,'Luftraum über dem Lesesaal',6,C['t2'])
+S.spiral(7.4,1.95,0.6,0); S.txt(5.4,5.8,'Luftraum über dem Lesesaal',6,C['t2'])
 opening(-0.1,9.4,1.3,1.2)
 for f,p in (('H',3.0),('H',5.6),('W',4.0),('O',5.0)): win(f,p,1.2,t)
 S.txt(5.4,3.0,'Galerie mit Geländer aus Eiche',5)
 lab('Galerie','17,5–22 m · Bücherschränke, Lesekabinett im Ecktürmchen')
 
 # ---------- 6 Werkstatt Fachwerk ----------
-S.at(5,8); t=0.25; shell(t,C['holz'],0.15,True); spiral(); eckturm(); oak(1.2,True,17,4.1,'Eichentreppe ↑')
-for k in range(3): S.rect(1.0+k*2.8,1.0,2.4,1.0,C['holz'],z=6)
+S.at(5,8); t=0.25; shell(t,C['holz'],0.15,True); spiral(); eckturm(); oak(1.2,True,17,4.1,'Eichentreppe ↑'); S.raum('Restaurierungswerkstatt',t,t,L-2*t,B-2*t)
+for k,n_ in enumerate(('Werkbank für Holz','Werkbank für Metall','Werkbank')): S.mob(n_,1.0+k*2.8,1.0,2.4,1.0,z=6)
 S.txt(4.8,2.6,'Werkbänke am Fenster',5)
-S.rect(2.0,5.0,3.4,1.6,C['holz'],z=6); S.txt(3.7,5.8,'Papiertisch',4.5,C['papier'])
-S.rect(6.0,5.0,2.0,1.6,C['holzd'],z=6); S.txt(7.0,5.8,'Textil',4.5,C['papier'])
+S.mob('Papiertisch mit Buchbinderpresse',2.0,5.0,3.4,1.6,z=6); S.txt(3.7,5.8,'Papiertisch',4.5,C['papier'])
+S.mob('Textiltisch',6.0,5.0,2.0,1.6,C['holzd'],z=6); S.txt(7.0,5.8,'Textil',4.5,C['papier'])
 for f,p in (('M',1.0),('M',2.4),('M',3.8),('M',5.2),('M',6.6),('M',8.0),('H',1.6),('H',3.0),('H',5.4),('O',4.6),('W',8.6)): win(f,p,1.1,t)
 S.txt(5.0,8.6,'Restaurierungswerkstatt',6,bold=True)
 lab('6. Geschoss','22–25 m · Fachwerk · nicht öffentlich')
 
 # ---------- 7 Depot Fachwerk ----------
-S.at(25,8); shell(t,C['holz'],0.15,True); spiral(); eckturm(); oak(1.2,False,17,4.1,'Stiege ↑ Dach')
-for k in range(3): S.rect(1.2,1.4+k*2.4,6.8,0.7,C['holzd'],z=6)
+S.at(25,8); shell(t,C['holz'],0.15,True); spiral(); eckturm(); oak(1.2,False,17,4.1,'Stiege ↑ Dach'); S.raum('Depot',t,t,L-2*t,B-2*t)
+for k in range(3): S.mob('Regal aus Eiche',1.2,1.4+k*2.4,6.8,0.7,C['holzd'],hoch=True,z=6)
 S.txt(4.6,8.6,'Depot',6,bold=True)
 for f,p in (('M',2.4),('M',6.6),('H',1.6),('H',5.4),('O',4.6)): win(f,p,1.1,t)
 lab('7. Geschoss','25–28 m · Fachwerk · nicht öffentlich')
