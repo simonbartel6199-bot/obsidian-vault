@@ -159,7 +159,7 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 
 *Inhaberinnen:* **Tegan Hynes**, 39, General Store mit Post und Café, und **Megan Sutherland**, 51, Hotel mit Saloon-Bar *(Charakter im Buch der Menschen, Main Street)*.
 
-### Betriebe *(Entwurf)*
+### Betriebe
 
 - **Hotel Sutherland** — Hotel mit Saloon-Bar und Zimmern am Seeufer, Fenwick Square 3 (GF BS-04); führt **Megan Sutherland**.
 - **General Store Hynes** — General Store mit Post und Café, Fenwick Square 5 (GF BS-01), im Obergeschoss das Rathaus; führt **Tegan Hynes**.

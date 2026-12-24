@@ -173,7 +173,7 @@ Im trockenen Sommer wandert ein Waldbrand vom Osthang auf das Dorf zu. Wehrleite
 - **Pfarrerin Ylva Rousseau**, 41, seit acht Jahren an der Kirche am Anger. Hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist, und liest beim Gedenken am Stein neben dem Kirchhoftor die Namen derer, die der Rabe mitnahm, soweit sie überliefert sind.
 - **Jonna Garnier**, 37, Leiterin der Kita. Geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden, und hat erreicht, dass jedes Kind im Dorf weiß, woher seine Milch kommt.
 
-### Betriebe *(Entwurf)*
+### Betriebe
 
 - **Café Vidal** — Café und Restaurant mit Gastgarten am Anger, Matugenaplatz 8 (GF DV-05); führt **Mireille Vidal**.
 
