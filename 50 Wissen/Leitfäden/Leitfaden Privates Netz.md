@@ -17,7 +17,7 @@ Profil — **zwei Ausschnitte derselben Sache.**
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -38,7 +38,7 @@ Profil — **zwei Ausschnitte derselben Sache.**
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -268,7 +268,7 @@ Personenzeile in einem Band.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Das private Netz ist fertig, wenn jeder Abschnitt freigegeben ist, jedes Paar mit Stufe
 erscheint, jede Person der Datenbank bekannt ist, die Checkliste ganz erfüllt ist und die

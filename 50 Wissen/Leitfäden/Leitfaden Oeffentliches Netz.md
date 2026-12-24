@@ -17,7 +17,7 @@ immer zusammenhängen.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -37,7 +37,7 @@ immer zusammenhängen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -269,7 +269,7 @@ Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Das öffentliche Netz ist fertig, wenn jede Ebene freigegeben ist, die Mehrheiten
 rechnen, jede Achse ihre Beteiligten in der Datenbank hat, die Checkliste ganz erfüllt

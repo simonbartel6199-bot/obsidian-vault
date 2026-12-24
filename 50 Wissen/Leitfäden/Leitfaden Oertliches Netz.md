@@ -16,7 +16,7 @@ führt sie nicht mit — sonst driften beide auseinander.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -36,7 +36,7 @@ führt sie nicht mit — sonst driften beide auseinander.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -214,7 +214,7 @@ Personenzeile in einem Band.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Das örtliche Netz ist fertig, wenn es freigegeben ist, jede Person im Personenband
 steht, jede Zeile Richtung und Grund hat, die Checkliste ganz erfüllt ist und die
