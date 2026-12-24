@@ -223,6 +223,24 @@ Dazu die Platzierungsübersicht als Tabelle: Sleeve → Arm links / Arm rechts �
 
 ---
 
+## 6a · In der Weltdatenbank *(Entwurf)*
+
+**Jeder Kleiderschrank einer Welt wird von der Weltdatenbank gelesen** (Leitfaden
+Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Datei** | `Garderobe/Kleiderschrank <Vorname Nachname>.md` im Ordner der Welt; im Kopf `figur: KENNUNG` der Person und `dokumentart: kanon` | Kleiderschrank der Person |
+| **Gliederung** | Kapitel `## n · Kapitel`, Gruppen darin `### I · Gruppe` | Kategorie jedes Stücks |
+| **Stück** | je Stück eine fette Zeile mit Kennung und Titel `**4 · a · LAUFSCHUH SCHWARZ**`, in der nächsten Zeile die Beschreibung | Kleidungsstück mit Kennung, Kategorie und Beschreibung; Wärme geschätzt (luftig, mittel, warm) aus Titel und erstem Satz |
+| **Nicht als Stück** | Stilbeschreibung, Farbpalette, Frisuren und Tattoos | gelesen nur als Text |
+
+**In Szenen** prüft der Faktenabgleich jedes genannte Stück und seine Farbe gegen den
+Kleiderschrank der Figur, und ob es zu Wetter und Anlass passt (Leitfaden Storytelling,
+C6a).
+
+---
+
 ## 7 · Checkliste
 
 *Vor dem Abspeichern durchgehen. Wenn ein Punkt nicht erfüllt ist, fehlt dem Dokument entweder ein Beleg oder eine Aussage.*
@@ -231,6 +249,7 @@ Dazu die Platzierungsübersicht als Tabelle: Sleeve → Arm links / Arm rechts �
 
 - Jedes Element in Teil 4 bis 8 hat Kennung, Titel und Beschreibung; Kleidung, Schuhe und Accessoires zusätzlich eine Markenzeile, sofern eine Marke erkannt wurde.
 - Die Kennung folgt dem Schema Kapitel · Kategorie · Eintrag.
+- Jedes Stück steht als fette Zeile mit Kennung und Titel, die Beschreibung darunter, und der Kopf nennt die Kennung der Figur (Abschnitt 6a). *(Entwurf)*
 - Jede Kategorie enthält mindestens zwei Einträge – sonst gehört das Stück in eine andere Gruppe.
 - Jede Farbe der Palette taucht mit ihrer Fundstelle in Teil 4, 5 oder 8 auf.
 - Die Farbpunkte im Titelblock entsprechen der Palette.
