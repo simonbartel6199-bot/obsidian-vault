@@ -14,7 +14,7 @@ die Garderobe im Einzelnen (Kleiderschrank).
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -35,7 +35,7 @@ die Garderobe im Einzelnen (Kleiderschrank).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -68,6 +68,9 @@ Eigenschaft, aus der sich der Rest entwickelt.
 **Ein Vollprofil entsteht nicht auf einen Schlag.** Es wächst mit den Geschichten, in
 denen die Figur vorkommt — was beim Schreiben entsteht, kommt nach der Regel zur
 Rückspeisung sofort hierher zurück.
+
+**Die Hauptfigur steht auch im Personenband ihres Ortes**, mit Absatz und Verweis auf
+dieses Profil (Leitfaden Personen, A 1).
 
 ---
 
@@ -349,7 +352,9 @@ Dienstwoche.
 - Wann ist sie erreichbar, wann nicht?
 
 **Das Kapitel ist der Terminkalender der Figur** und beantwortet die Frage, die jede
-Szenenplanung zuerst stellt: Wo ist diese Person gerade?
+Szenenplanung zuerst stellt: Wo ist diese Person gerade? Im Personenband steht dieselbe
+Frage als Kurzform — die eine Angabe, an der man jemanden festmacht (Leitfaden
+Personen, P 4).
 
 ---
 
@@ -440,7 +445,7 @@ Leitfaden Personen, A 5). Die Formen sind verbindlich.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Vollprofil ist fertig, wenn jedes Kapitel freigegeben ist, das Profil in seiner
 Umfangsspanne liegt oder die Abweichung begründet ist, Stimmenbuch und Personenband

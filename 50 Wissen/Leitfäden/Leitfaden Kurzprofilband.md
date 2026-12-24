@@ -13,7 +13,7 @@ Sprechweise (Dialogregeln).
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -33,7 +33,7 @@ Sprechweise (Dialogregeln).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -264,7 +264,7 @@ Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Kurzprofilband ist fertig, wenn jede Person freigegeben ist, ihre Stufe und ihren
 Umfang hat, Gemeinsames im Block „Gemeinsam“ steht, die Checkliste ganz erfüllt ist und
