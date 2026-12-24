@@ -171,7 +171,7 @@ Teilgebiet mit einer Zeile auf den passenden Abschnitt dieses Netzes.
 
 ---
 
-## 8a · In der Weltdatenbank *(Entwurf)*
+## 8a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem örtlichen Netz liest** (Leitfaden Worldbuilding, Abschnitt 3a).
 Die Formen sind verbindlich.
@@ -200,7 +200,7 @@ Personenzeile in einem Band.
 - [ ] Ist jede Person des Netzes im Personenband vorhanden?
 - [ ] Verweist der Personenband je Teilgebiet hierher?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Stehen Verbindungen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Stehen Verbindungen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“?
 
 ---
 
@@ -211,4 +211,4 @@ den Grundsatz, dass die Welt besser sein darf als die Realität, die Lesearbeit 
 Schreiben, Umfangsrichtwerte, den Aufbau nach Teilgebieten mit Abschnitten quer durch den
 Ort und nach außen, die projektweit gleiche Notation, die zweispaltige Verbindungstabelle
 mit Richtung und Grund, die Konstellationen als einzigen Fließtextteil, die Arbeitsteilung
-mit dem Personenband und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das örtliche Netz liest. *(Entwurf)*
+mit dem Personenband und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das örtliche Netz liest.

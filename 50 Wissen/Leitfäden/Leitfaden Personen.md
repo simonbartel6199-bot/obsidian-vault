@@ -108,7 +108,7 @@ Die Prüffrage: *Gibt es hier ein Interesse, das mit jemand Bekanntem in Beziehu
 Eintrag — mit dem Grundsatz als Maßstab: jünger, weiblicher, gemischter als die
 Realität, wo das plausibel ist.
 
-### A 5 · In der Weltdatenbank *(Entwurf)*
+### A 5 · In der Weltdatenbank
 
 **Jede Person steht in der Weltdatenbank** (Leitfaden Worldbuilding, Abschnitt 3a). Sie
 bekommt beim ersten Eintrag eine feste Kennung, die nie im Band steht; Szenen und Kapitel
@@ -268,8 +268,8 @@ zwischen zwei Personen mit Richtung und Gewicht gehört ins Netz.
 - [ ] Sind Gruppen als Sammelabschnitt geführt statt als Einzelabsätze?
 - [ ] Gibt es zu jeder bespielten Einrichtung des Ortes jemanden?
 - [ ] Stimmen Alters- und Geschlechterverteilung über den ganzen Band?
-- [ ] Hat jede Person ihre Personenzeile, und ist die Datenbank danach neu gebaut? *(Entwurf)*
-- [ ] Sind alle Namen mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
+- [ ] Hat jede Person ihre Personenzeile, und ist die Datenbank danach neu gebaut?
+- [ ] Sind alle Namen mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Steht im Ortsband die Tabelle mit Verweis, mit denselben Altersangaben?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 
@@ -643,7 +643,7 @@ Eigenschaft belegt** — dann beim Merkmal, nicht als Zitatsammlung.
 - [ ] Enthält Kapitel XV nur Neues, keine Zusammenfassung?
 - [ ] Steht am Ende von Kapitel XV der Stimmenkasten mit allen vier Teilen?
 - [ ] Stimmt das Stimmenbuch mit dem Kasten überein?
-- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
+- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Steht die Figur auch im Personenband ihres Ortes, mit Verweis?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Liegt das Profil zwischen 440 und 600 Zeilen, und wenn nicht, warum?
@@ -655,7 +655,7 @@ Eigenschaft belegt** — dann beim Merkmal, nicht als Zitatsammlung.
 Der Leitfaden Personen regelt, wie Menschen in den Welten beschrieben werden — den
 Grundsatz, dass die Welt besser sein darf als die Realität, die drei Tiefen vom Eintrag
 bis zum Vollprofil, gemeinsame Regeln für Namen, Titel, Alter, Aufhänger und
-Verteilung sowie die Formen, in denen die Weltdatenbank Personen liest *(Entwurf)*; für den Personenband den Auslöser samt Tabelle im Ortsband, die Gliederung
+Verteilung sowie die Formen, in denen die Weltdatenbank Personen liest; für den Personenband den Auslöser samt Tabelle im Ortsband, die Gliederung
 nach Teilgebieten, den Eintrag als kurzen Absatz, die Sammelabschnitte und die
 Verweiszeile auf das örtliche Beziehungsnetz; für das Vollprofil die Tiefe aller
 fünfzehn Kapitel bis zum Stimmenkasten — und je eine Checkliste.

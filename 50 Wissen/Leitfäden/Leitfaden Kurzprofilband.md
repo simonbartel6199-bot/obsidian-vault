@@ -223,7 +223,7 @@ zweimal erzählt wird, beim zweiten Mal leicht anders.
 
 ---
 
-## 7a · In der Weltdatenbank *(Entwurf)*
+## 7a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Kurzprofilband liest** (Leitfaden Worldbuilding,
 Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
@@ -245,11 +245,11 @@ Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
 - [ ] Ist „Rolle im Gefüge" beantwortet — wozu gibt es diese Person?
 - [ ] Sind gemeinsame Inhalte im Block „Gemeinsam" statt zweimal einzeln?
 - [ ] Verweisen Beruf und Beziehungen auf ihre führenden Dokumente?
-- [ ] Ist jeder Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
+- [ ] Ist jeder Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Sind veränderliche Merkmale markiert?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Bündelt der Band eine Gruppe statt eines Alphabets?
-- [ ] Heißt jede Überschrift genau wie die Personenzeile der Person? *(Entwurf)*
+- [ ] Heißt jede Überschrift genau wie die Personenzeile der Person?
 
 ---
 
@@ -260,4 +260,4 @@ dass die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreib
 Zuschnitt nach Gruppen, die drei Tiefenstufen knapp, mittel und voll mit ihren Spannen,
 die Pflicht-Übersichtstabelle mit Stufenangabe, die sieben Kapitel je Person mit
 Umfangsspannen je Stufe, die inhaltsbezogene Trennung zwischen eigenen und gemeinsamen
-Kapiteln bei Paaren und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Kurzprofilband liest. *(Entwurf)*
+Kapiteln bei Paaren und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Kurzprofilband liest.

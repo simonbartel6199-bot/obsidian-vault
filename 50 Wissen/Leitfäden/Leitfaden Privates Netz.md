@@ -222,7 +222,7 @@ worüber nicht.
 
 ---
 
-## 8a · In der Weltdatenbank *(Entwurf)*
+## 8a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem privaten Netz liest** (Leitfaden Worldbuilding, Abschnitt 3a).
 Die Formen sind verbindlich.
@@ -251,7 +251,7 @@ Personenzeile in einem Band.
 - [ ] Hat jede Person im Umfeld einen Verweis und eine Verbindung in die Gruppe?
 - [ ] Ist bei jedem laufenden Spaß vermerkt, wer davon weiß?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Stehen Verbindungen, Spitznamen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Stehen Verbindungen, Spitznamen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“?
 
 ---
 
@@ -262,4 +262,4 @@ den Grundsatz, dass die Welt besser sein darf als die Realität, die Lesearbeit 
 Schreiben, Zuschnitt und Umfang, die projektweit gleiche Notation, die drei Tiefenstufen
 für Paare bei vollständiger Nennung, die Konstellationen nach tatsächlichem Auftreten,
 Spitznamen als Beziehungsangabe, das Umfeld mit Verweisen, die laufenden Späße mit
-Mitwisserfrage und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das private Netz liest. *(Entwurf)*
+Mitwisserfrage und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das private Netz liest.

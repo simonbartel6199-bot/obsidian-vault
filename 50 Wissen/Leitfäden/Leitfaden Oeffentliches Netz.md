@@ -220,7 +220,7 @@ Durchgang die Lücke und nimmt ihr die Wirkung.
 
 ---
 
-## 9a · In der Weltdatenbank *(Entwurf)*
+## 9a · In der Weltdatenbank
 
 **Das öffentliche Netz liest die Weltdatenbank noch nicht.** Es schreibt in derselben
 Notation wie privates und örtliches Netz (`A ↔ B`, `A → B`), Personen mit vollem Namen wie
@@ -244,7 +244,7 @@ Umschreiben gelesen werden kann, sobald es seinen Erzeuger bekommt.
 - [ ] Sind Ebenen ohne Streitfrage als solche beschrieben, statt eine erfundene zu bekommen?
 - [ ] Stehen „Zwischen den Ebenen" und „Bewusst offen gelassen" am Schluss?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Haben Personen und Organisationen ihre Namen wie in der Datenbank? *(Entwurf)*
+- [ ] Haben Personen und Organisationen ihre Namen wie in der Datenbank?
 
 ---
 
@@ -256,4 +256,4 @@ friedlich regiert werden darf, die Lesearbeit vor dem Schreiben, die Gliederung 
 Ebenen, den gemeinsamen Akteursblock mit markierten Doppelrollen, die in sich
 geschlossenen politischen Achsen, die wirtschaftlichen Achsen samt dem allgemeinen
 Abschnitt, wie Politik auf die Wirtschaft einer Ebene wirkt, den optionalen Ursprungsanker, die Verhältnisse
-zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommt, wie es für die Weltdatenbank geschrieben wird. *(Entwurf)*
+zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommt, wie es für die Weltdatenbank geschrieben wird.

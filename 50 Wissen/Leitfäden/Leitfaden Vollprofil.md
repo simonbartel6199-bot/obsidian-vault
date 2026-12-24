@@ -386,7 +386,7 @@ Eigenschaft belegt** — dann beim Merkmal, nicht als Zitatsammlung.
 
 ---
 
-## 18a · In der Weltdatenbank *(Entwurf)*
+## 18a · In der Weltdatenbank
 
 **Was die Weltdatenbank aus dem Vollprofil liest** (Leitfaden Worldbuilding, Abschnitt 3a;
 Leitfaden Personen, A 5). Die Formen sind verbindlich.
@@ -420,11 +420,11 @@ Leitfaden Personen, A 5). Die Formen sind verbindlich.
 - [ ] Enthält Kapitel XV nur Neues, keine Zusammenfassung?
 - [ ] Steht am Ende von Kapitel XV der Stimmenkasten mit allen vier Teilen?
 - [ ] Stimmt das Stimmenbuch mit dem Kasten überein?
-- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
+- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Liegt das Profil zwischen 440 und 600 Zeilen, und wenn nicht, warum?
-- [ ] Heißt die Überschrift genau wie die Person in der Datenbank, und stehen Geburtsdatum und Wohnort im Steckbrief? *(Entwurf)*
-- [ ] Haben die Kapitel XI bis XV die festen Stichworte und Formen aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
+- [ ] Heißt die Überschrift genau wie die Person in der Datenbank, und stehen Geburtsdatum und Wohnort im Steckbrief?
+- [ ] Haben die Kapitel XI bis XV die festen Stichworte und Formen aus dem Abschnitt „In der Weltdatenbank“?
 
 ---
 
@@ -437,4 +437,4 @@ Beschreibung von Aussehen und Stil mit Markierung veränderlicher Merkmale, die 
 verbindlichen Persönlichkeitsblöcke samt „Verborgenes" mit Mitwisserangabe, die Verteilung
 von Geld, Wohnen und Freundschaft auf ihre führenden Dokumente, die kurzen Kapitel zu
 Essen, Ausstattung und Fortbewegung, den Alltag nach Tagestypen, die Eigenheiten als
-Kurzfassung fürs Schreiben und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Vollprofil liest. *(Entwurf)*
+Kurzfassung fürs Schreiben und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Vollprofil liest.
