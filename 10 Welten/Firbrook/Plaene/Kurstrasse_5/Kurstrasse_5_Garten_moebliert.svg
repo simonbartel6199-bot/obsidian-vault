@@ -143,7 +143,7 @@
 <circle cx="22.2" cy="21.8" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
 <circle cx="29.8" cy="21.8" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
 <text x="26.0" y="23.3" font-family="Georgia, serif" font-size="0.9" text-anchor="middle" fill="#5a584f" font-style="italic">Grillplatz</text>
-<text x="28.5" y="37.0" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#5a584f" font-style="italic">Festwiese</text>
+<text x="28.5" y="37.0" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#5a584f" font-style="italic">Gartenwiese</text>
 <text x="21.0" y="52.0" font-family="Georgia, serif" font-size="0.8" text-anchor="start" fill="#5a584f" font-style="italic">Laubengang</text>
 <rect x="40.5" y="4.5" width="4.5" height="5.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04" /><!-- Vorplatz vor dem Geräteschuppen, gepflastert (Entwurf) -->
 <rect x="41.0" y="-1.5" width="4.0" height="6.0" fill="#5a6070" stroke="#2a2622" stroke-width="0.12" /><!-- Geräteschuppen 4 x 6 m, Kalkstein, Satteldach aus Schiefer (Entwurf) -->

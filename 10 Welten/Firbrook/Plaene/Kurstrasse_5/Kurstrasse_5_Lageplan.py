@@ -146,7 +146,7 @@ rect(27.4, 16.0, 2.4, 0.8, P["erde"], "gemauerter Grill aus Kalkstein und Ziegel
 rect(20.5, 18.2, 1.5, 1.2, P["weg"], "Kiesweg vom Weg zum Portikus zum Grillplatz", sw=0.03)
 for x, zz in ((22.2, 15.7), (29.8, 15.7), (22.2, 21.8), (29.8, 21.8)): kreis(x, zz, 0.12, P["kontur"], "Mast für die Lichterketten", sw=0)
 T(26.0, 23.3, "Grillplatz", 0.9, P["schrift2"], kursiv=True)
-T(28.5, 37.0, "Festwiese", 1.1, P["schrift2"], kursiv=True)
+T(28.5, 37.0, "Gartenwiese", 1.1, P["schrift2"], kursiv=True)
 T(21.0, 52.0, "Laubengang", 0.8, P["schrift2"], kursiv=True, anker="start")
 # Geräteschuppen östlich der Remise, 4 x 6 m, Kalkstein, Satteldach aus Schiefer, Zugang vom Vorplatz
 rect(40.5, 4.5, 4.5, 5.0, P["weg"], "Vorplatz vor dem Geräteschuppen, gepflastert (Entwurf)", sw=0.04)

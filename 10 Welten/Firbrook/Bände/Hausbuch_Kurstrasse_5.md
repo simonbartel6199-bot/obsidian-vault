@@ -720,7 +720,7 @@ Der Garten ist so alt wie das Haus und so angelegt, wie man 1908 einen großen G
 
 **Spazieren.** Ein **Rundweg** aus Kies, rund 260 m lang, führt am Küchengarten entlang und am Rand des Grundstücks durch den Gürtel aus Douglasien und Fichten hinauf zum Pavillon, an den Linden vorbei zum Teich und über den Kiesweg am Parterre zurück. Er kreuzt die beiden geschwungenen Wege, sodass man kleine und große Runden gehen kann. Abends brennen am Weg zum Pavillon niedrige **Laternen**.
 
-**Feiern.** Östlich des Parterres, hinter dem Laubengang und vor den Rosskastanien, liegt die **Festwiese**, rund 15 × 25 m. Hier steht bei den großen **Gartenfesten** der Firma ein weißes **Zelt**, 10 × 20 m, für bis zu 120 Gäste an Tischen. Der Empfang mit Champagner ist auf der Terrasse, gegessen wird im Zelt, getanzt auf dem Holzboden davor, und spät am Abend zieht man mit Laternen zum Pavillon. Ohne Zelt feiert die Familie hier ihre Geburtstage im Sommer, mit dem Grill nebenan.
+**Feiern.** Östlich des Parterres, hinter dem Laubengang und vor den Rosskastanien, liegt die **Gartenwiese**, rund 15 × 25 m. Hier steht bei den großen **Gartenfesten** der Firma ein weißes **Zelt**, 10 × 20 m, für bis zu 120 Gäste an Tischen. Der Empfang mit Champagner ist auf der Terrasse, gegessen wird im Zelt, getanzt auf dem Holzboden davor, und spät am Abend zieht man mit Laternen zum Pavillon. Ohne Zelt feiert die Familie hier ihre Geburtstage im Sommer, mit dem Grill nebenan.
 
 **Entspannen.** Unter der Blutbuche stehen im Sommer **Liegestühle** aus Teak mit Auflagen in Creme. Zwischen den Linden hängt eine **Hängematte** in einem Gestell aus Holz, daneben ein Tischchen für ein Glas und ein Buch. Am Teich stehen zwei **Liegen** am Schilf, wo es am stillsten ist. Und im Pavillon liegt an Sommermorgen die **Yogamatte** von Senara.
 
@@ -732,7 +732,7 @@ Der Garten ist so alt wie das Haus und so angelegt, wie man 1908 einen großen G
 
 **Wer sich kümmert.** Das Haus hat einen eigenen **Gärtner**. Er mäht, schneidet Hecken und Rosen, pflegt die Bäume, legt im Herbst die Laternen und Möbel in den Schuppen und streut im Winter die Wege. Den Küchengarten führt **Bronagh**; die schwere Arbeit dort macht er.
 
-**Über das Jahr.** Im Frühjahr blühen unter den Linden die Narzissen, und die Kübel kommen auf die Terrasse. Im Sommer lebt das Haus draußen: Frühstück im Laubengang, Abende am Grill, die Feste der Firma auf der Festwiese, mit Lichterketten in der Blutbuche und Laternen auf den Wegen bis zum Pavillon; die Speisen kommen aus der Festküche im Souterrain. Im Herbst färben sich die Ahorne, und im Küchengarten wird geerntet. Im Winter liegt Schnee auf dem Parterre, der Teich ist zu, und die Wege werden mit Splitt gestreut.
+**Über das Jahr.** Im Frühjahr blühen unter den Linden die Narzissen, und die Kübel kommen auf die Terrasse. Im Sommer lebt das Haus draußen: Frühstück im Laubengang, Abende am Grill, die Feste der Firma auf der Gartenwiese, mit Lichterketten in der Blutbuche und Laternen auf den Wegen bis zum Pavillon; die Speisen kommen aus der Festküche im Souterrain. Im Herbst färben sich die Ahorne, und im Küchengarten wird geerntet. Im Winter liegt Schnee auf dem Parterre, der Teich ist zu, und die Wege werden mit Splitt gestreut.
 
 **Advent.** Im Advent stehen vor dem Portikus zwei **Tannen** in Kübeln mit warmen Lichtern, in der Blutbuche hängen Lichterketten, und auf der Balustrade der Terrasse brennen **Laternen**.
 
