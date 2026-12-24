@@ -18,6 +18,7 @@ W,Hh=72,50   # Blatt in Metern bei 1:50 (1 m = 30 px)
 fig=plt.figure(figsize=(W*30/100,Hh*30/100),dpi=100); ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,W); ax.set_ylim(0,Hh); ax.set_aspect('equal'); ax.axis('off'); fig.patch.set_facecolor(C['papier'])
 ax.text(1,Hh-1.4,'ST-34 Burg · D14 Hof mit Brunnenhaus und Linde (Entwurf)',fontsize=20,color=C['text'],va='center',family='serif')
 OX,OY=24,24   # Lage des Hofmittelpunkts im Blatt
+def LW(m): return m*15*72/100   # Wegbreite in Metern (1:100) als Linienstärke in pt
 def T(p): return (OX+(p[0]-cx)*S1, OY-(p[1]-cy)*S1)
 def poly(pts,fc,ec=None,lw=0.8,z=2,a=1,ls='-'): ax.add_patch(Polygon([T(p) for p in pts],closed=True,fc=fc,ec=ec or C['kontur'],lw=lw,zorder=z,alpha=a,ls=ls))
 def txt(p,t,s=8,c=None,bold=False,rot=0): q=T(p); ax.text(q[0],q[1],t,fontsize=s,color=c or C['text'],ha='center',va='center',weight='bold' if bold else 'normal',rotation=rot,zorder=12)
@@ -31,15 +32,25 @@ poly(hof,C['stein'],z=2)
 # Randband aus Granit 0,6 m
 inner=[c+(np.array(p)-c)*np.array([1,1])*0.94 for p in hof]
 poly(inner,'none',ec=C['t3'],lw=0.6,z=3,ls='--')
-ax.text(49,15.0,'Hof 30 × 14 m · Kalksteinpflaster im Fischgrät, Rand aus Granit,\n   Rinne zur Mitte (gepunktet)',fontsize=6.5,color=C['t2'])
-# Rinne längs der Mitte zum Schacht
-a=c-u*13; b=c+u*13; ax.plot(*zip(T(a),T(b)),color=C['t3'],lw=0.8,ls=':',zorder=4)
+ax.text(49,15.0,'Hof 30 × 14 m · Kalksteinpflaster im Fischgrät, Rand aus Granit,\n   Rinne längs der Mitte nach Westsüdwest zum Einlauf (gepunktet)',fontsize=6.5,color=C['t2'])
+# Rinne längs der Mitte, Gefälle nach Westsüdwest zum Einlauf am Hofrand, vom Brunnen weg (Buch 3.8)
+a=c-u*14.4; b=c+u*2.6; ax.plot(*zip(T(a),T(b)),color=C['t3'],lw=0.8,ls=':',zorder=4)
+ax.add_patch(Rectangle((T(a)[0]-0.25,T(a)[1]-0.25),0.5,0.5,fc=C['kontur'],ec='none',zorder=5)); txt(a+v*1.6,'Einlauf',5,C['t2'])
+# Stern aus rotem Sandstein und Basalt mit dem Stadtwappen vor dem Brunnenhaus
+st=c+u*3.4; ax.add_patch(RegularPolygon(T(st),8,radius=1.0*S1,fc=C['rot'],ec=C['kontur'],lw=0.5,zorder=5,alpha=0.85))
+ax.add_patch(Circle(T(st),0.35*S1,fc=C['wand'],ec='none',zorder=5.5))
+# Bänke aus Eiche an den Längsseiten
+for sg in (-1,1):
+    for k in (-9,-3,3,9):
+        m0=c+u*k+v*sg*6.2; poly([m0-u*1.0-v*0.25,m0+u*1.0-v*0.25,m0+u*1.0+v*0.25,m0-u*1.0+v*0.25],C['holz'],z=5)
 # Linde mit Bank
 L=c-u*7.5; q=T(L)
 ax.add_patch(Circle(q,7*S1,fc=C['baum'],ec='none',alpha=0.30,zorder=5))
 ax.add_patch(RegularPolygon(q,8,radius=1.9*S1,fc=C['stein'],ec=C['kontur'],lw=0.6,zorder=6))
 ax.add_patch(Circle(q,0.6*S1,fc=C['holzd'],ec=C['kontur'],lw=0.6,zorder=7))
-ax.text(49,12.8,'Linde: Krone Ø ca. 14 m, achteckige Steinbank ringsum ·\n   Wege 3 m zu den Freitreppen',fontsize=6.5,color=C['t2'])
+for k in range(4):   # vier Säulen aus Sandstein unter den unteren Ästen (Tanzlinde)
+    sp=L+(u*math.cos(math.radians(45+90*k))+v*math.sin(math.radians(45+90*k)))*3.6; ax.add_patch(Circle(T(sp),0.25*S1*1.6,fc=C['stein'],ec=C['kontur'],lw=0.6,zorder=7))
+ax.text(49,12.8,'Linde: Krone Ø ca. 14 m, achteckige Steinbank ringsum, vier Säulen ·\n   Wege 3 m zu den Freitreppen, 4 m zur Vorburg · Bänke an den Längsseiten',fontsize=6.5,color=C['t2'])
 # Brunnenhaus
 Bp=c+u*7.0; q=T(Bp)
 ax.add_patch(RegularPolygon(q,6,radius=3.0*S1,orientation=math.radians(0),fc=C['papier'],ec=C['wand'],lw=1.4,zorder=6))
@@ -70,7 +81,7 @@ for i,p in enumerate(wt):
     for k in range(1,6): ax.plot(*zip(T(m-e*1.5+n*0.4*k),T(m+e*1.5+n*0.4*k)),color=C['kontur'],lw=0.4,zorder=8)
     # Weg zum Hofrand
     s=m+n*2.4
-    ax.plot(*zip(T(s),T(c+(s-c)*0.45)),color=C['stein'],lw=3*15/10*S1*2,solid_capstyle='butt',zorder=3,alpha=0.9)
+    ax.plot(*zip(T(s),T(c+(s-c)*0.45)),color=C['stein'],lw=LW(3),solid_capstyle='butt',zorder=3,alpha=0.9)
     if i in (0,1):  # Laubengang
         lb=[a_,b_,b_+n*2.2,a_+n*2.2]; poly(lb,C['holz'],z=6.5,a=0.8)
     if i==1: txt(m+n*4.2,'Freitreppe überdacht (Fachwerk)',5.5,C['t2'])
@@ -80,9 +91,9 @@ for i,p in enumerate(wt):
 # Laubengang-Beschriftung
 txt(np.mean(np.array(wt[0]),axis=0)+np.array([0,-9.5]),'Laubengang zum Hof, 2 Geschosse',5.5,C['t2'])
 # Weg Bergfried -> Hof (Hocheingang über den Gang von Wohnturm 6, unten Weg)
-d,a_,b_,m=nearest_edge(bf); s=m; ax.plot(*zip(T(s),T(c+(s-c)*0.45)),color=C['stein'],lw=4.5,solid_capstyle='butt',zorder=3,alpha=0.9)
+d,a_,b_,m=nearest_edge(bf); s=m; ax.plot(*zip(T(s),T(c+(s-c)*0.45)),color=C['stein'],lw=LW(3),solid_capstyle='butt',zorder=3,alpha=0.9)
 # Weg zur Vorburg nach Südwesten
-s=np.array([cx-30,cy+24]); ax.plot(*zip(T(s),T(c+(s-c)*0.3)),color=C['stein'],lw=6,solid_capstyle='butt',zorder=3,alpha=0.9)
+s=np.array([cx-30,cy+24]); ax.plot(*zip(T(s),T(c+(s-c)*0.3)),color=C['stein'],lw=LW(4),solid_capstyle='butt',zorder=3,alpha=0.9)
 txt(s+np.array([-1,3.5]),'zur Vorburg',6.5,C['t2'])
 txt(np.array([cx-24,cy-30]),'Rasen der Kernburg',7,C['t2']); txt(np.array([cx+8,cy+44]),'Wohnturm 6 mit Kapellenerker ca. 40 m südlich ↓',6.5,C['t2'])
 # Laternen auf Pfosten an den Hofecken
