@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Firbrook: Beziehungsnetz der sieben als SVG, HTML und Lesefassung. Python 3, Standardbibliothek.
+"""Firbrook: Beziehungsnetz der acht als SVG, HTML und Lesefassung. Python 3, Standardbibliothek.
 Liest bei jedem Lauf die Übersicht der Paare in `Erzählgrundlagen/Privates_Netz_Firbrook.md` neu ein (Stufe, Richtung, Woran es hängt).
 Die Beschreibungen der Paare, Tragenden Beziehungen und Nebenfiguren sind von Hand gesetzt (BASIS);
 weicht die Übersicht davon ab, steht oben „veraltet“. Vorlage: Firbrook_Beziehungsnetz.py von ChatGPT.
@@ -19,7 +19,8 @@ PEOPLE = [
  ('Justine','Justine Charbonneau',185,385,'Der Treffpunkt','#92652F'),
  ('Rhiannon','Rhiannon MacPherson',320,303,'Hof und Stadt','#356B53'),
  ('Tristan','Tristan Gallant',320,145,'Die Brücke','#345B83'),
- ('Cilian','Cilian MacPherson',320,445,'Am äußersten Rand','#356B53')]
+ ('Cilian','Cilian MacPherson',320,445,'Am äußersten Rand','#356B53'),
+ ('Senara',"Senara O'Halloran",57,445,'Kurhaus und Boutique','#9A5B2E')]
 KINDS=['Tragend','Vorhanden','Lose','Keine Verbindung']
 COLORS=['#C04450','#2679BC','#B58A29','#9299A4']
 BASIS=[
@@ -39,7 +40,10 @@ BASIS=[
 (1,5,2,'Über Simon','Sie kennen sich über Simon, ohne eigenes Verhältnis.',False),
 (0,4,2,'Vom Sehen','Keine weitergehende persönliche Dynamik.',False),
 (2,5,2,'Vom Sehen','Keine weitergehende persönliche Dynamik.',False),
-]+[(a,6,3,'Keine Verbindung','Im privaten Netz ausdrücklich ohne eigene Verbindung.',False) for a in [0,1,2,3,5]]
+]+[(a,6,3,'Keine Verbindung','Im privaten Netz ausdrücklich ohne eigene Verbindung.',False) for a in [0,1,2,3,5]]+[
+(0,7,2,'Vom Sehen','Simon kennt sie vom Sehen, von den Brandsicherheitswachen im Kurhaus.',False),
+(7,2,2,'Kundin → Boutique','Senara ist Kundin der Boutique. Die Beziehung ist von Senara zu Maëlle gerichtet.',True),
+]+[(a,7,3,'Keine Verbindung','Im privaten Netz ausdrücklich ohne eigene Verbindung.',False) for a in [1,3,4,5,6]]
 STUFE={'tragend':0,'vorhanden':1,'lose':2}
 def lese_tabelle():
     tx=QUELLE.read_text(encoding='utf-8'); tx=tx[tx.index('## Übersicht der Paare'):]
@@ -64,7 +68,7 @@ def baue():
     return edges,veraltet
 EDGES,VERALTET=baue()
 # Stand der Abschnitte 4 bis 9 (Paare im Einzelnen, Konstellationen, Anrede, Umfeld, Späße, Austausch), auf dem DEEP und SIDE beruhen
-BASIS_HASH='89dc062be6050c79'
+BASIS_HASH='e62dc2d91a6a4e63'
 def _hash():
     import hashlib; t=QUELLE.read_text(encoding='utf-8'); return hashlib.sha256(t[t.index('## 4 · Die Paare'):].encode()).hexdigest()[:16]
 if _hash()!=BASIS_HASH: VERALTET.append('Privates Netz ab Kapitel 4 geändert: Tragende Beziehungen und Nebenfiguren prüfen, dann BASIS_HASH neu setzen')
@@ -85,10 +89,10 @@ def line(x,y,x2,y2,c='#8492a6',w=1.7,extra=''):
 def path(d,c='#8492a6',w=1.7,extra=''):
  return f'<path d="{d}" stroke="{c}" stroke-width="{w}" fill="none" {extra}/>'
 def network():
- s='<defs><marker id="oneway" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#2679BC"/></marker></defs>'
+ s='<defs><marker id="oneway" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#2679BC"/></marker><marker id="oneway2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#B58A29"/></marker></defs>'
  for i,e in sorted(enumerate(EDGES),key=lambda q:-q[1][2]):
-  a,b,k,t,d,one=e; x,y=PEOPLE[a][2:4]; xx,yy=PEOPLE[b][2:4]; extra=f'data-edge="{i}" opacity="{.48 if k==3 else .9}"'; extra+= ' stroke-dasharray="2 6"' if k==3 else ' stroke-dasharray="6 4"' if k==2 else ''; extra+=' marker-end="url(#oneway)"' if one else ''
-  s+=line(x,y,xx,yy-28 if one else yy,COLORS[k],[4.5,2.7,1.6,1][k],extra)
+  a,b,k,t,d,one=e; x,y=PEOPLE[a][2:4]; xx,yy=PEOPLE[b][2:4]; extra=f'data-edge="{i}" opacity="{.48 if k==3 else .9}"'; extra+= ' stroke-dasharray="2 6"' if k==3 else ' stroke-dasharray="6 4"' if k==2 else ''; extra+=(' marker-end="url(#oneway2)"' if k==2 else ' marker-end="url(#oneway)"') if one else ''
+  s+=line(x,y,xx,(yy-28 if yy>y else yy+28) if one else yy,COLORS[k],[4.5,2.7,1.6,1][k],extra)
  for i,(n,full,x,y,role,c) in enumerate(PEOPLE):
   s+=f'<g data-person="{i}">'+rect(x-55,y-26,110,52,c,8)+txt(x,y-5,n,13,bold=True)+txt(x,y+9,full[len(n)+1:],9)+txt(x,y+20,role,8.5,extra='opacity=".8"')+'</g>'
  return svg(390,500,s)
@@ -96,12 +100,12 @@ def matrix():
  s=''
  for i,p in enumerate(PEOPLE):
   s+=txt(75,76+i*35,p[0],10,'currentColor',anchor='end')+txt(0,0,p[0],10,'currentColor',anchor='start',extra=f'transform="translate({98+i*38} 48) rotate(-55)"')
-  for j in range(7):
+  for j in range(len(PEOPLE)):
    x,y=82+j*38,59+i*35
    if i==j: s+=rect(x,y,32,30,'currentColor',4,'opacity=".08"')+txt(x+16,y+19,'—',12,'currentColor',extra='opacity=".4"'); continue
    a,b,k,t,d,one=next(e for e in EDGES if {e[0],e[1]}=={i,j})
    s+=rect(x,y,32,30,COLORS[k],4,f'opacity="{.28 if k==3 else .95}"')+txt(x+16,y+19,('→' if a==i else '←') if one else ['T','V','L','×'][k],12,'currentColor' if k==3 else 'white',True)
- return svg(360,330,s)
+ return svg(400,370,s)
 def deep_graph():
  s=path('M175 38 L76 110 M175 38 L274 110 M100 188 H250',COLORS[0],4)
  for x,y,n,c in [(175,38,'Simon','#773B50'),(76,110,'Esme','#773B50'),(274,110,'Tristan','#345B83'),(70,188,'Rhiannon','#356B53'),(280,188,'Cilian','#356B53')]: s+=rect(x-50,y-18,100,36,c,6)+txt(x,y+4,n,13,bold=True)
@@ -114,11 +118,11 @@ def asymmetry(a):
  return svg(350,105,s)
 def places():
  s=''
- groups=[('#2679BC','M43 48 L65 165 M89 48 L65 165 M225 48 L65 165'),('#A34E37','M43 48 L180 165 M89 48 L180 165 M135 48 L180 165'),('#735297','M43 48 L295 165 M180 48 L295 165'),('#356B53','M180 48 L65 310 M225 48 L65 310'),('#64748B','M135 48 L180 310 M180 48 L180 310 M225 48 L180 310 M317 48 L180 310'),('#B58A29','M89 48 L295 310 M271 48 L295 310')]
+ groups=[('#2679BC','M43 48 L65 165 M89 48 L65 165 M225 48 L65 165'),('#A34E37','M43 48 L180 165 M89 48 L180 165 M135 48 L180 165'),('#735297','M43 48 L295 165 M180 48 L295 165'),('#356B53','M180 48 L65 310 M225 48 L65 310'),('#64748B','M135 48 L180 310 M180 48 L180 310 M225 48 L180 310 M317 48 L180 310'),('#B58A29','M89 48 L295 310 M271 48 L295 310 M363 48 L295 310')]
  for c,d in groups:s+=path(d,c,1.7,'opacity=".75"')
- for i,n in enumerate(['Justine','Maëlle','Simon','Tristan','Rhiannon','Esme','Cilian']):s+=rect(21+i*45.7,14,44,34,'#334155',4)+txt(43+i*45.7,35,n,8.1,bold=True)
+ for i,n in enumerate(['Justine','Maëlle','Simon','Tristan','Rhiannon','Esme','Cilian','Senara']):s+=rect(21+i*45.7,14,44,34,'#334155',4)+txt(43+i*45.7,35,n,8.1,bold=True)
  for x,y,t,a,c in [(65,165,'Café Justine','Kaffee und Markt','#2679BC'),(180,165,'Glenhaven Ring','Rennsport','#A34E37'),(295,165,'Blandovikastraße','Nachbarschaft','#735297'),(65,310,'Feldwege','Hunde / Skijöring','#356B53'),(180,310,'Musik','Metal / Instrumente','#64748B'),(295,310,'Boutique Maëlle','Kundenkontakt','#B58A29')]:s+=rect(x-54,y-24,108,48,c,6)+txt(x,y-3,t,10.5,bold=True)+txt(x,y+12,a,9)
- return svg(360,385,s)
+ return svg(400,385,s)
 def side_graph(f):
  n,ps,d=f;s=''
  for i,p in enumerate(ps):
@@ -134,21 +138,21 @@ def main():
  for name,data in diagrams.items():(OUT/(name+'.svg')).write_text(data,encoding='utf-8')
  def legend():return ''.join(f'<span class="legend"><i style="background:{c}"></i>{k}</span>' for k,c in zip(KINDS,COLORS))
  def fig(key):return '<figure>'+diagrams[key]+'</figure>'
- body=('<div style="background:#fde68a;padding:12px;border-radius:8px"><b>Veraltet:</b> '+'<br>'.join(escape(v) for v in VERALTET)+'</div>' if VERALTET else '')+'<h1>Firbrook – Persönliches Beziehungsnetz</h1><p>Die sieben sind keine gemeinsame Clique. Die 21 Paarverhältnisse umfassen Familie, Freundschaft, Bekanntschaften und ausdrücklich fehlende Verbindungen.</p><div class="stats">'+''.join(f'<div><strong style="color:{c}">{sum(e[2]==i for e in EDGES)}</strong>{k}</div>' for i,(k,c) in enumerate(zip(KINDS,COLORS)))+'</div>'
- body+='<h2>1. Interaktives Gesamtbeziehungsnetz</h2><p>Beziehungsstufen ein- und ausblenden oder eine Hauptfigur auswählen.</p><section><div class="controls">'+''.join(f'<label><input type="checkbox" data-kind="{i}" checked><i style="background:{c}"></i>{k}</label>' for i,(k,c) in enumerate(zip(KINDS,COLORS)))+'</div><select id="person"><option value="all">Alle sieben Hauptfiguren</option>'+''.join(f'<option value="{i}">{escape(p[1])}</option>' for i,p in enumerate(PEOPLE))+'</select>'+fig('01_Gesamtbeziehungsnetz')+'<p id="count" class="muted"></p><p class="muted">Die Pfeilspitze bei Esme und Maëlle kennzeichnet die einzige ausdrücklich einseitig gerichtete Beziehung.</p><div id="relations"></div></section>'
+ body=('<div style="background:#fde68a;padding:12px;border-radius:8px"><b>Veraltet:</b> '+'<br>'.join(escape(v) for v in VERALTET)+'</div>' if VERALTET else '')+'<h1>Firbrook – Persönliches Beziehungsnetz</h1><p>Die acht sind keine gemeinsame Clique. Die 28 Paarverhältnisse umfassen Familie, Freundschaft, Bekanntschaften und ausdrücklich fehlende Verbindungen.</p><div class="stats">'+''.join(f'<div><strong style="color:{c}">{sum(e[2]==i for e in EDGES)}</strong>{k}</div>' for i,(k,c) in enumerate(zip(KINDS,COLORS)))+'</div>'
+ body+='<h2>1. Interaktives Gesamtbeziehungsnetz</h2><p>Beziehungsstufen ein- und ausblenden oder eine Hauptfigur auswählen.</p><section><div class="controls">'+''.join(f'<label><input type="checkbox" data-kind="{i}" checked><i style="background:{c}"></i>{k}</label>' for i,(k,c) in enumerate(zip(KINDS,COLORS)))+'</div><select id="person"><option value="all">Alle acht Hauptfiguren</option>'+''.join(f'<option value="{i}">{escape(p[1])}</option>' for i,p in enumerate(PEOPLE))+'</select>'+fig('01_Gesamtbeziehungsnetz')+'<p id="count" class="muted"></p><p class="muted">Die Pfeilspitzen bei Esme und Maëlle sowie bei Senara und Maëlle kennzeichnen die beiden ausdrücklich einseitig gerichteten Beziehungen.</p><div id="relations"></div></section>'
  body+='<h2>2. Vollständige Beziehungsmatrix</h2><p>Auch fehlende persönliche Verbindungen sind eindeutig abgebildet.</p><section>'+fig('02_Beziehungsmatrix')+legend()+'<p class="muted">T = tragend · V = vorhanden · L = lose · × = keine Verbindung · Pfeil = Richtung.</p></section>'
  body+='<h2>3. Die drei tragenden Beziehungen</h2><p>Diese Verbindungen besitzen eine eigene Geschichte, emotionale Tiefe, Rituale und individuelle Asymmetrien.</p><section>'+fig('03_Tragende_Beziehungen')
  for i,(title,a,w,r,g) in enumerate(DEEP,1):body+=f'<article><h3>{escape(title)}</h3><p class="muted">Asymmetrien innerhalb der gleich starken Bindung</p>'+fig(f'03_{i}_Asymmetrien')+f'<p><b>Bedürfnisse:</b> {escape(w)}</p><p><b>Reibung:</b> {escape(r)}</p><p><b>Unausgesprochenes:</b> {escape(g)}</p></article>'
  body+='</section><h2>4. Orte und verbindende Aktivitäten</h2><section>'+fig('04_Orte_und_Aktivitaeten')+'<p class="muted">Musik ist ein gemeinsames Interesse von vier Figuren, aber bisher keine gemeinsame musikalische Gruppe.</p></section><h2>5. Verbindende Nebenfiguren</h2><section>'
  for i,f in enumerate(SIDE,1):body+=fig(f'05_{i}_Nebenfigur')+f'<p class="muted center">{escape(f[2])}</p>'
- body+=f'</section><h2>Kanonische Grundlage</h2><p><a href="{SOURCE}">Privates Netz Firbrook – Originaldokument im Repository</a></p><p>Alle 21 Paarverhältnisse sind berücksichtigt. Die fünf ausdrücklich nicht vorhandenen Verbindungen sind separat gekennzeichnet, obwohl sie im Original unter „lose“ geführt werden. Die vorgemerkte Annäherung zwischen Simon und Justine bleibt eine vorhandene Beziehung, keine bestehende Romanze. Farben und Anordnung sind grafische Entscheidungen. Das Umfeld ist auf die vier verbindenden Nebenfiguren aus dem Kerndokument begrenzt.</p>'
+ body+=f'</section><h2>Kanonische Grundlage</h2><p><a href="{SOURCE}">Privates Netz Firbrook – Originaldokument im Repository</a></p><p>Alle 28 Paarverhältnisse sind berücksichtigt. Die zehn ausdrücklich nicht vorhandenen Verbindungen sind separat gekennzeichnet, obwohl sie im Original unter „lose“ geführt werden. Die vorgemerkte Annäherung zwischen Simon und Justine bleibt eine vorhandene Beziehung, keine bestehende Romanze. Farben und Anordnung sind grafische Entscheidungen. Das Umfeld ist auf die vier verbindenden Nebenfiguren aus dem Kerndokument begrenzt.</p>'
  css='''*{box-sizing:border-box}body{font-family:Arial,sans-serif;line-height:1.55;color:#263342;background:#fff;margin:0 auto;padding:24px;max-width:760px}h1{font-size:29px;line-height:1.2}h2{font-size:23px;margin-top:38px}h3{font-size:19px}section{border:1px solid #d5dbe2;border-radius:12px;padding:16px;margin:12px 0}figure{margin:12px auto;text-align:center}svg{max-width:100%;height:auto}figure svg{width:100%;max-width:500px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.stats div{padding:14px;border:1px solid #d5dbe2;border-radius:10px}.stats strong{display:block;font-size:30px}.controls{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}label,.legend{display:inline-flex;align-items:center;gap:6px;margin-right:12px;font-size:14px}i{display:inline-block;width:11px;height:11px;border-radius:50%}select{margin-top:12px;width:100%;padding:10px;font:inherit;border:1px solid #cbd5e1;border-radius:6px;background:white;color:#263342}.relation{border-left:4px solid;padding:4px 10px;margin:12px 0}.relation p{margin:2px 0}.muted{color:#657387;font-size:13px}.center{text-align:center}article{border-top:1px solid #e0e5ea;padding:12px 0}a{color:#2679bc} @media print{body{max-width:none}figure,article,.relation{break-inside:avoid}}'''
- js='''const people=DATA_P, edges=DATA_E, colors=DATA_C;function update(){const p=document.querySelector('#person').value;const ks=[...document.querySelectorAll('[data-kind]')].map(e=>e.checked);let visible=edges.map(e=>ks[e[2]]&&(p==='all'||e[0]===+p||e[1]===+p));document.querySelectorAll('[data-edge]').forEach(e=>e.style.display=visible[+e.dataset.edge]?'':'none');document.querySelectorAll('[data-person]').forEach(el=>{let i=+el.dataset.person;el.style.opacity=p==='all'||i===+p||edges.some((e,j)=>visible[j]&&(e[0]===i||e[1]===i))?1:.25;el.querySelector('rect').setAttribute('stroke',p!=='all'&&i===+p?'#E8B840':'none');el.querySelector('rect').setAttribute('stroke-width','3')});document.querySelector('#count').textContent=visible.filter(Boolean).length+' von 21 Paarverhältnissen eingeblendet.';const list=document.querySelector('#relations');list.replaceChildren();edges.forEach((e,i)=>{if(!visible[i])return;const el=document.createElement('div');el.className='relation';el.style.borderColor=colors[e[2]];const title=document.createElement('b');title.textContent=people[e[0]][0]+' '+(e[5]?'→':e[2]===3?'···':'↔')+' '+people[e[1]][0];const a=document.createElement('p');a.style.color=colors[e[2]];a.textContent=e[3];const d=document.createElement('p');d.className='muted';d.textContent=e[4];el.append(title,a,d);list.append(el)})}document.querySelectorAll('[data-kind],#person').forEach(e=>e.addEventListener('change',update));update();'''
+ js='''const people=DATA_P, edges=DATA_E, colors=DATA_C;function update(){const p=document.querySelector('#person').value;const ks=[...document.querySelectorAll('[data-kind]')].map(e=>e.checked);let visible=edges.map(e=>ks[e[2]]&&(p==='all'||e[0]===+p||e[1]===+p));document.querySelectorAll('[data-edge]').forEach(e=>e.style.display=visible[+e.dataset.edge]?'':'none');document.querySelectorAll('[data-person]').forEach(el=>{let i=+el.dataset.person;el.style.opacity=p==='all'||i===+p||edges.some((e,j)=>visible[j]&&(e[0]===i||e[1]===i))?1:.25;el.querySelector('rect').setAttribute('stroke',p!=='all'&&i===+p?'#E8B840':'none');el.querySelector('rect').setAttribute('stroke-width','3')});document.querySelector('#count').textContent=visible.filter(Boolean).length+' von 28 Paarverhältnissen eingeblendet.';const list=document.querySelector('#relations');list.replaceChildren();edges.forEach((e,i)=>{if(!visible[i])return;const el=document.createElement('div');el.className='relation';el.style.borderColor=colors[e[2]];const title=document.createElement('b');title.textContent=people[e[0]][0]+' '+(e[5]?'→':e[2]===3?'···':'↔')+' '+people[e[1]][0];const a=document.createElement('p');a.style.color=colors[e[2]];a.textContent=e[3];const d=document.createElement('p');d.className='muted';d.textContent=e[4];el.append(title,a,d);list.append(el)})}document.querySelectorAll('[data-kind],#person').forEach(e=>e.addEventListener('change',update));update();'''
  for key,val in [('DATA_P',PEOPLE),('DATA_E',EDGES),('DATA_C',COLORS)]:js=js.replace(key,json.dumps(val,ensure_ascii=False))
  html='<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Firbrook – Persönliches Beziehungsnetz</title><style>'+css+'</style></head><body>'+body+'<script>'+js+'</script></body></html>'
  (OUT/'Beziehungsnetz.html').write_text(html,encoding='utf-8')
  K=['tragend','vorhanden','lose','keine Verbindung']
- lf=['# Lesefassung · Beziehungsnetz der sieben','','Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_Netz_Firbrook.md` von `Werkzeuge/Grafiken/beziehungsnetz.py`. Kein Kanon; maßgeblich ist das Private Netz. Für Anrede, Rituale, Konstellationen und Unausgesprochenes das Private Netz lesen.','']
+ lf=['# Lesefassung · Beziehungsnetz der acht','','Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_Netz_Firbrook.md` von `Werkzeuge/Grafiken/beziehungsnetz.py`. Kein Kanon; maßgeblich ist das Private Netz. Für Anrede, Rituale, Konstellationen und Unausgesprochenes das Private Netz lesen.','']
  if VERALTET: lf+=['**Veraltet:** Beschreibungen beruhen auf einem älteren Stand:','']+['- '+v for v in VERALTET]+['']
  for k in range(4):
   lf+=[f'## {K[k]}','']+[f'- {PEOPLE[a][0]} {"→" if one else "↔"} {PEOPLE[b][0]}: {d}' for a,b,kk,t,d,one in EDGES if kk==k]+['']
@@ -156,7 +160,7 @@ def main():
  for title,asy,w,r,g in DEEP: lf+=[f'### {title}',f'- Asymmetrien: '+'; '.join(f'{l}: {x} stärker als {y}' for l,x,y in asy),f'- Bedürfnisse: {w}',f'- Reibung: {r}',f'- Unausgesprochenes: {g}','']
  lf+=['## Verbindende Nebenfiguren','']+[f'- {n} ({", ".join(ps)}): {d}' for n,ps,d in SIDE]
  (OUT.parent/'Lesefassung_Beziehungsnetz.md').write_text('---\ndokumentart: abgeleitet\n---\n' + '\n'.join(lf),encoding='utf-8')
- assert len(EDGES)==21 and len({frozenset(e[:2]) for e in EDGES})==21
+ assert len(EDGES)==28 and len({frozenset(e[:2]) for e in EDGES})==28
  import xml.etree.ElementTree as ET
  for data in diagrams.values():ET.fromstring(data)
  print(f'Beziehungsnetz: {len(diagrams)} SVG' + (f', VERALTET ({len(VERALTET)})' if VERALTET else ', aktuell') + '.')

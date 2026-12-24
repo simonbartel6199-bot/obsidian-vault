@@ -1,13 +1,9 @@
 ---
 dokumentart: abgeleitet
 ---
-# Lesefassung · Beziehungsnetz der sieben
+# Lesefassung · Beziehungsnetz der acht
 
 Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_Netz_Firbrook.md` von `Werkzeuge/Grafiken/beziehungsnetz.py`. Kein Kanon; maßgeblich ist das Private Netz. Für Anrede, Rituale, Konstellationen und Unausgesprochenes das Private Netz lesen.
-
-**Veraltet:** Beschreibungen beruhen auf einem älteren Stand:
-
-- Privates Netz ab Kapitel 4 geändert: Tragende Beziehungen und Nebenfiguren prüfen, dann BASIS_HASH neu setzen
 
 ## tragend
 
@@ -33,6 +29,8 @@ Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_
 - Esme ↔ Tristan: Sie kennen sich über Simon, ohne eigenes Verhältnis.
 - Simon ↔ Rhiannon: Keine weitergehende persönliche Dynamik.
 - Maëlle ↔ Tristan: Keine weitergehende persönliche Dynamik.
+- Simon ↔ Senara: Simon kennt sie vom Sehen, von den Brandsicherheitswachen im Kurhaus.
+- Senara → Maëlle: Senara ist Kundin der Boutique. Die Beziehung ist von Senara zu Maëlle gerichtet.
 
 ## keine Verbindung
 
@@ -41,6 +39,11 @@ Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_
 - Justine ↔ Cilian: Im privaten Netz ausdrücklich ohne eigene Verbindung.
 - Maëlle ↔ Cilian: Im privaten Netz ausdrücklich ohne eigene Verbindung.
 - Tristan ↔ Cilian: Im privaten Netz ausdrücklich ohne eigene Verbindung.
+- Esme ↔ Senara: Im privaten Netz ausdrücklich ohne eigene Verbindung.
+- Justine ↔ Senara: Im privaten Netz ausdrücklich ohne eigene Verbindung.
+- Tristan ↔ Senara: Im privaten Netz ausdrücklich ohne eigene Verbindung.
+- Rhiannon ↔ Senara: Im privaten Netz ausdrücklich ohne eigene Verbindung.
+- Cilian ↔ Senara: Im privaten Netz ausdrücklich ohne eigene Verbindung.
 
 ## Tragende Beziehungen im Einzelnen
 

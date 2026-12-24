@@ -4320,7 +4320,7 @@ def selbst():
     def _rn(t): return re.sub(r"\s+mit\s+.*$|\s*\(.*\)$", "", t or "").strip().lower()
     def _gleich(a_, b_):   # „Hauswirtschaft“ = „Hauswirtschaftsraum“, „Ankleide“ = „Ankleidezimmer“
         k1, k2 = sorted((a_, b_), key=len)
-        return k1 == k2 or (len(k1) >= 5 and k2.startswith(k1) and len(k2) - len(k1) <= 6)
+        return k1 == k2 or (len(k1) >= 5 and k2.startswith(k1) and len(k2) - len(k1) <= 6 and " " not in k2[len(k1):])   # „Vorraum“ ≠ „Vorraum Büro“
     def _passt(anker, geb, gs):   # Abschnitt des Buchs passt zu Gebäude und Geschoss des Plans
         a_ = (anker or "").lower(); g_ = (geb or "").lower()
         ok_g = not g_ or (g_ in a_ if re.search(r"\d", g_) else (g_ in a_ and not re.search(re.escape(g_) + r"\s*\d", a_)) or g_ not in a_ and not re.search(r"wohnhaus|scheune|stall|halle|laden", a_))
@@ -4338,6 +4338,7 @@ def selbst():
             if r in ("Treppenloch", "Luftraum"): continue   # keine Räume
             k_ = _rn(r); wo = f"{(geb + ', ') if geb else ''}{gs}"
             kand = [b_ for b_ in buch if _gleich(k_, b_[0])]; sammel = False
+            kand = [b_ for b_ in kand if b_[0] == k_] or kand   # genauer Name vor ähnlichem
             if not kand:   # „Abseite Nord“ und „Abseite Süd“ stehen im Buch zusammen als „Abseiten“ (Fläche ist die Summe)
                 kand = [b_ for b_ in buch if b_[0] in (k_.split()[0] + "n", k_.split()[0] + "en")]; sammel = bool(kand)
             if kand:
