@@ -1,5 +1,5 @@
 ---
-dokumentart: Arbeit
+dokumentart: arbeit
 status: Entwurf
 ---
 # Burg · Prüfung der Detailpläne (--pruefen) · Befunde und Änderungen (Entwurf)
