@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-62 -34 126 113" width="1260" height="1130">
-<!-- Maßstab 1 : 200, 1 m = 10 px. Villa Kurstraße 5, Lageplan mit Garten (Entwurf) -->
+<!-- Maßstab 1 : 200, 1 m = 10 px. Villa Kurstraße 5, Lageplan mit Garten -->
 <rect x="-62" y="-34" width="126" height="113" fill="#f4f1ea"/>
 <rect x="-62" y="-26" width="126" height="89" fill="#c9d6b0" stroke="#2a2622" stroke-width="0" /><!-- Wiese im Landschaftsschutzgebiet rund um das Grundstück -->
 <path d="M64,7.5 H52 A4,4 0 0 0 52,15.5 H64" fill="#e8e4da" stroke="#2a2622" stroke-width="0.12"/><!-- Kurstraße 8 m, Ende vor dem Tor (Stadtplan x 9680, y 9392) -->
@@ -115,8 +115,8 @@
 <rect x="25.0" y="-4.0" width="2.0" height="13.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Lieferweg an der Westseite der Remise, von der Zufahrt nach Norden -->
 <line x1="11" y1="-5" x2="14" y2="-5" stroke="#8fa87a" stroke-width="0.4"/><!-- Tor des Küchengartens, 3 m -->
 <text x="24.8" y="-12.5" font-family="Georgia, serif" font-size="1.1" text-anchor="start" fill="#5a584f" font-style="italic">Küchengarten</text>
-<polyline points="-8.00,22.00 -8.00,-4.00 0.60,-4.00 0.60,-20.40 -52.40,-20.40 -52.40,10.50 -50.60,13.00 -50.60,19.00 -52.40,21.50 -52.40,58.30 -30.00,58.60 -22.00,57.60 -14.00,58.30 -9.50,58.00 -8.50,57.00 -8.50,33.50 -8.00,31.00 -8.00,22.00" fill="none" stroke="#cbbfa2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><!-- Rundweg aus Kies 1,5 m, rund 263 m, am Rand des Grundstücks (Entwurf) -->
-<rect x="16.3" y="33.0" width="2.4" height="25.0" fill="none" stroke="#2a2622" stroke-width="0.12" /><!-- Laubengang aus Gusseisen 2,4 x 25 m über dem Kiesweg Ost, Blauregen und Kletterrosen (Entwurf) -->
+<polyline points="-8.00,22.00 -8.00,-4.00 0.60,-4.00 0.60,-20.40 -52.40,-20.40 -52.40,10.50 -50.60,13.00 -50.60,19.00 -52.40,21.50 -52.40,58.30 -30.00,58.60 -22.00,57.60 -14.00,58.30 -9.50,58.00 -8.50,57.00 -8.50,33.50 -8.00,31.00 -8.00,22.00" fill="none" stroke="#cbbfa2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><!-- Rundweg aus Kies 1,5 m, rund 263 m, am Rand des Grundstücks -->
+<rect x="16.3" y="33.0" width="2.4" height="25.0" fill="none" stroke="#2a2622" stroke-width="0.12" /><!-- Laubengang aus Gusseisen 2,4 x 25 m über dem Kiesweg Ost, Blauregen und Kletterrosen -->
 <line x1="16.3" y1="33.0" x2="18.7" y2="33.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
 <line x1="16.3" y1="35.5" x2="18.7" y2="35.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
 <line x1="16.3" y1="38.0" x2="18.7" y2="38.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
@@ -128,15 +128,15 @@
 <line x1="16.3" y1="53.0" x2="18.7" y2="53.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
 <line x1="16.3" y1="55.5" x2="18.7" y2="55.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
 <line x1="16.3" y1="58.0" x2="18.7" y2="58.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
-<rect x="19.0" y="33.5" width="0.8" height="3.8999999999999986" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf) -->
+<rect x="19.0" y="33.5" width="0.8" height="3.8999999999999986" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch -->
 <rect x="19.8" y="37.4" width="0.8" height="2.2" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hecke hinter der Nische -->
-<rect x="19.0" y="39.6" width="0.8" height="4.799999999999997" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf) -->
+<rect x="19.0" y="39.6" width="0.8" height="4.799999999999997" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch -->
 <rect x="19.8" y="44.4" width="0.8" height="2.2" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hecke hinter der Nische -->
-<rect x="19.0" y="46.6" width="0.8" height="4.799999999999997" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf) -->
+<rect x="19.0" y="46.6" width="0.8" height="4.799999999999997" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch -->
 <rect x="19.8" y="51.4" width="0.8" height="2.2" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hecke hinter der Nische -->
-<rect x="19.0" y="53.6" width="0.8" height="4.399999999999999" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten (Entwurf) -->
-<rect x="22.0" y="15.5" width="8.0" height="6.5" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05" /><!-- Grillplatz, Kalksteinpflaster 8 x 6,5 m (Entwurf) -->
-<rect x="27.4" y="16.0" width="2.4" height="0.8" fill="#5c5442" stroke="#2a2622" stroke-width="0.05" /><!-- gemauerter Grill aus Kalkstein und Ziegel mit Arbeitsplatte, 2,4 x 0,8 m (Entwurf) -->
+<rect x="19.0" y="53.6" width="0.8" height="4.399999999999999" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten -->
+<rect x="22.0" y="15.5" width="8.0" height="6.5" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05" /><!-- Grillplatz, Kalksteinpflaster 8 x 6,5 m -->
+<rect x="27.4" y="16.0" width="2.4" height="0.8" fill="#5c5442" stroke="#2a2622" stroke-width="0.05" /><!-- gemauerter Grill aus Kalkstein und Ziegel mit Arbeitsplatte, 2,4 x 0,8 m -->
 <rect x="20.5" y="18.2" width="1.5" height="1.2" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg vom Weg zum Portikus zum Grillplatz -->
 <circle cx="22.2" cy="15.7" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
 <circle cx="29.8" cy="15.7" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
@@ -145,8 +145,8 @@
 <text x="26.0" y="23.3" font-family="Georgia, serif" font-size="0.9" text-anchor="middle" fill="#5a584f" font-style="italic">Grillplatz</text>
 <text x="28.5" y="37.0" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#5a584f" font-style="italic">Gartenwiese</text>
 <text x="21.0" y="52.0" font-family="Georgia, serif" font-size="0.8" text-anchor="start" fill="#5a584f" font-style="italic">Laubengang</text>
-<rect x="40.5" y="4.5" width="4.5" height="5.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04" /><!-- Vorplatz vor dem Geräteschuppen, gepflastert (Entwurf) -->
-<rect x="41.0" y="-1.5" width="4.0" height="6.0" fill="#5a6070" stroke="#2a2622" stroke-width="0.12" /><!-- Geräteschuppen 4 x 6 m, Kalkstein, Satteldach aus Schiefer (Entwurf) -->
+<rect x="40.5" y="4.5" width="4.5" height="5.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04" /><!-- Vorplatz vor dem Geräteschuppen, gepflastert -->
+<rect x="41.0" y="-1.5" width="4.0" height="6.0" fill="#5a6070" stroke="#2a2622" stroke-width="0.12" /><!-- Geräteschuppen 4 x 6 m, Kalkstein, Satteldach aus Schiefer -->
 <line x1="43" y1="-1.5" x2="43" y2="4.5" stroke="#f4f1ea" stroke-width="0.06"/><!-- First des Satteldachs -->
 <rect x="42.3" y="4.35" width="1.4" height="0.3" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Tor des Schuppens 1,4 m -->
 <text x="43.0" y="-2.4" font-family="Georgia, serif" font-size="0.8" text-anchor="middle" fill="#5a584f" font-style="italic">Schuppen</text>
@@ -272,5 +272,5 @@
 <text x="-30" y="66.6" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#5a584f">Maßstab 1 : 200</text>
 <path d="M58 -31 l-1.5 4 l3 0 z" fill="#2a2622"/>
 <text x="58" y="-24.6" font-family="Georgia, serif" font-size="1.6" text-anchor="middle" fill="#1a1a1a" font-weight="bold">N</text>
-<text x="0" y="-28.5" font-family="Georgia, serif" font-size="2.6" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Villa Kurstraße 5 · Garten möbliert · Entwurf</text>
+<text x="0" y="-28.5" font-family="Georgia, serif" font-size="2.6" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Villa Kurstraße 5 · Garten möbliert</text>
 </svg>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Grundrisse der Villa Kurstraße 5, Klosterbrunn (Familie O'Halloran), unmöbliert und möbliert. *(Entwurf)*
+"""Grundrisse der Villa Kurstraße 5, Klosterbrunn (Familie O'Halloran), unmöbliert und möbliert.
 
 Maßstab 1 : 50 · 1 m = 30 px (Leitfaden Pläne). 1 Einheit im Quelltext = 1 m, Norden oben, Osten rechts.
 Nullpunkt: Innenecke Nordwest des Hauptbaus. Lichtmaß Hauptbau 16,0 x 21,0 m, Risalit Ost 0,5 m vor (z 8,5–14,5).
@@ -11,7 +11,7 @@ davor Abseiten (lichte Höhe 0,60 m an der Traufe bis 3,80 m an der Abseitenwand
 Böden: Souterrain −1,50 · Hochparterre +1,40 · Obergeschoss +5,80 · Mansarde +9,80 m.
 Flächen folgen aus der Geometrie (Raster 5 cm); Wohnfläche ohne Treppen, Abseiten, Speicher, Keller.
 Stand und Raumprogramm: 3D-Modell „Villa Kurstraße 5“ und Protokoll 15 (23.12.2026). Kein Zufall, nur Python 3.
-Möblierte Fassung (Entwurf 24.12.2026): Möbel nach Hausbuch Kapitel 4 in realen Maßen, geprüft mit --pruefen
+Möblierte Fassung (24.12.2026): Möbel nach Hausbuch Kapitel 4 in realen Maßen, geprüft mit --pruefen
 (Raum, Schwenkbereiche, Durchgänge vor Türen, Schornsteine und Treppen, hohe Möbel vor Fenstern, Überschneidungen).
 
 Aufruf:
@@ -324,7 +324,7 @@ def einbauten(g):
         o += treppe(6.55, 8.75, 1.2, 12 if g == 1 else 11, .30, 1, "Lauf B nach Süden, aufwärts")
     if g == 3:
         o.append(T(6.6, 10.4, "Treppenauge", 0.3, P["schrift3"], kursiv=True))
-    # Dienstbotentreppe: Wendeltreppe um eine Spindel (Entwurf 24.12.2026), Mitte (10,0|6,0), Ø 1,70 m,
+    # Dienstbotentreppe: Wendeltreppe um eine Spindel (24.12.2026), Mitte (10,0|6,0), Ø 1,70 m,
     # 16 Stufen je Umlauf; Souterrain–Hochparterre 15, Hochparterre–Obergeschoss 22, Obergeschoss–Mansarde 20 Steigungen;
     # Austritt in jedem Geschoss im Norden (z 3,6–5,15)
     import math
@@ -355,11 +355,11 @@ def einbauten(g):
         if g == 1:
             o.append(f'<rect x="{kx - 1.0}" y="{zz:.2f}" width="2.0" height="0.6" fill="{P["stein"]}" stroke="{P["kontur"]}" stroke-width="0.05"/><!-- Kamin, Marmor -->')
             o.append(f'<rect x="{kx - .55}" y="{zz + .25:.2f}" width="1.1" height="0.35" fill="{P["kontur"]}"/><!-- Feuerraum -->')
-    # Kleiner Kamin im Gästezimmer 1 (Obergeschoss), am Schornstein Nord, 1,40 m breit (Entwurf 24.12.2026)
+    # Kleiner Kamin im Gästezimmer 1 (Obergeschoss), am Schornstein Nord, 1,40 m breit (24.12.2026)
     if g == 2:
         o.append(f'<rect x="3.8" y="0" width="1.4" height="0.55" fill="{P["stein"]}" stroke="{P["kontur"]}" stroke-width="0.05"/><!-- Kamin Gästezimmer 1, weißer Marmor -->')
         o.append(f'<rect x="4.15" y="0.25" width="0.7" height="0.3" fill="{P["kontur"]}"/><!-- Feuerraum -->')
-        # Kamin im Schlafzimmer der Eltern, am Schornstein Süd bei x 3,8, 1,40 m breit (Entwurf 24.12.2026)
+        # Kamin im Schlafzimmer der Eltern, am Schornstein Süd bei x 3,8, 1,40 m breit (24.12.2026)
         o.append(f'<rect x="3.1" y="14.13" width="1.4" height="0.55" fill="{P["stein"]}" stroke="{P["kontur"]}" stroke-width="0.05"/><!-- Kamin Schlafzimmer Eltern, weißer Marmor -->')
         o.append(f'<rect x="3.45" y="14.38" width="0.7" height="0.3" fill="{P["kontur"]}"/><!-- Feuerraum -->')
     return o
@@ -396,7 +396,7 @@ def anbauten(g, W):
     return o
 
 # ------------------------------------------------------------------------------------------------
-# Möblierung (Entwurf 24.12.2026) nach Hausbuch Kapitel 4 und 5, reale Maße:
+# Möblierung (24.12.2026) nach Hausbuch Kapitel 4 und 5, reale Maße:
 # Produkte aus Protokoll 16 (LG OLED77C6, Smeg FAB28 601 × 728, Lowboard Enjoy 240 × 46, Shimla 220 × 80, Tina 240 × 86,
 # Feincord 112 × 85, Chenille 101 × 69, Novel Ø 73,5, Wanne Monreale 180 × 61, Schreibtisch Eiche 140 × 78), Flügel wie
 # Steinway B-211 (211 × 148), sonst Richtmaße (layoutr.app: Sofa 3-Sitzer 175–220 × 85–95, Bett mit Rahmen + 5–20 cm,
@@ -823,7 +823,7 @@ def pruefe_wege(frei_r=0.3):
 
 FARBE_M = {"m": "neben", "s": "neben", "n": "nass", "p": "gruen", "w": "stein"}
 def moebel_svg(g):
-    o = [f'<!-- Möblierung {GESCHOSSE[g][0]} (Entwurf 24.12.2026) -->']
+    o = [f'<!-- Möblierung {GESCHOSSE[g][0]} (24.12.2026) -->']
     for m in M:
         if m["g"] != g: continue
         pts = " ".join(f"{x:.3f},{z:.3f}" for x, z in m_poly(m))
@@ -881,7 +881,7 @@ def freier_platz(g, r, breite, hoehe=0.85):
 def blatt(moebliert):
     B, H = 70, 77
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {B} {H}" width="{B * PX}" height="{H * PX}">',
-         f'<!-- Maßstab 1 : 50, 1 m = {PX} px. Villa Kurstraße 5, Grundrisse {"möbliert" if moebliert else "unmöbliert"} (Entwurf) -->',
+         f'<!-- Maßstab 1 : 50, 1 m = {PX} px. Villa Kurstraße 5, Grundrisse {"möbliert" if moebliert else "unmöbliert"} -->',
          f'<rect width="{B}" height="{H}" fill="{P["papier"]}"/>']
     for g, (ox, oy) in LAGE.items():
         o.append(f'<g transform="translate({ox},{oy})">')
@@ -897,7 +897,7 @@ def blatt(moebliert):
         x, y = 14 + (k % 2) * 17, 70.4 + (k // 2) * 0.8
         o.append(f'<rect x="{x}" y="{y}" width="0.8" height="0.5" fill="{f}" stroke="{P["kontur"]}" stroke-width="0.04"/>' + T(x + 1.1, y + .42, s, 0.38, anker="start"))
     o.append(T(49, 71.0, "gestrichelt: Dachschräge 2,0 m (Mansarde), Schwenkbereich der Türen", 0.34, P["schrift2"], anker="start"))
-    o.append(T(35, 2.6, f'{TITEL} · {"möbliert" if moebliert else "unmöbliert"} · Entwurf', 1.0, fett=True))
+    o.append(T(35, 2.6, f'{TITEL} · {"möbliert" if moebliert else "unmöbliert"}', 1.0, fett=True))
     o.append('</svg>')
     return "\n".join(o)
 

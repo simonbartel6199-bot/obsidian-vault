@@ -1,5 +1,5 @@
 ---
-dokumentart: entwurf
+dokumentart: kanon
 ---
 # Hausbuch Kurstraße 5
 
@@ -158,7 +158,7 @@ dokumentart: entwurf
 
 ---
 
-## 4 · Räume im Detail *(Entwurf)*
+## 4 · Räume im Detail
 
 Unten empfängt das Haus noch wie 1908: Marmor, Stuck, Eiche, Messing und Kristall, dazu Türkis und Gold aus dem Majolikafries als Farben des Hauses. Je höher man steigt, desto mehr gehört es dem Heute; unter dem Dach wohnt Senara.
 
@@ -696,7 +696,7 @@ Unter dem Haus arbeitet die Firma. Die Räume liegen halb in der Erde, die Fenst
 
 ---
 
-## 5 · Terrasse und Garten *(Entwurf)*
+## 5 · Terrasse und Garten
 
 Der Garten ist so alt wie das Haus und so angelegt, wie man 1908 einen großen Garten anlegte: vor dem Salon streng und geometrisch, nach Westen frei wie eine Landschaft, im Norden nützlich. Er ist gepflegt, die Wege sind geharkt, die Hecken geschnitten.
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 77" width="2100" height="2310">
-<!-- Maßstab 1 : 50, 1 m = 30 px. Villa Kurstraße 5, Grundrisse unmöbliert (Entwurf) -->
+<!-- Maßstab 1 : 50, 1 m = 30 px. Villa Kurstraße 5, Grundrisse unmöbliert -->
 <rect width="70" height="77" fill="#f4f1ea"/>
 <g transform="translate(8,8)">
 <!-- ===== Souterrain, Fußboden -1.50 m, Außenwand 0.7 m ===== -->
@@ -787,5 +787,5 @@
 <rect x="14" y="72.80000000000001" width="0.8" height="0.5" fill="#c9a77c" stroke="#2a2622" stroke-width="0.04"/><text x="15.10" y="73.22" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Treppe, roter Pfeil aufwärts</text>
 <rect x="31" y="72.80000000000001" width="0.8" height="0.5" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><text x="32.10" y="73.22" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Schornstein, Speiseaufzug</text>
 <text x="49.00" y="71.00" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="start">gestrichelt: Dachschräge 2,0 m (Mansarde), Schwenkbereich der Türen</text>
-<text x="35.00" y="2.60" font-family="Georgia, serif" font-size="1.000" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Villa Kurstraße 5 · Grundrisse · unmöbliert · Entwurf</text>
+<text x="35.00" y="2.60" font-family="Georgia, serif" font-size="1.000" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Villa Kurstraße 5 · Grundrisse · unmöbliert</text>
 </svg>

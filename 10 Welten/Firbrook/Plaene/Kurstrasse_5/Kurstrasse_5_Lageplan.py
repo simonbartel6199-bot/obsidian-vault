@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lageplan der Villa Kurstraße 5, Klosterbrunn, mit Garten. *(Entwurf)*
+"""Lageplan der Villa Kurstraße 5, Klosterbrunn, mit Garten.
 
 Maßstab 1 : 200 · 1 m = 10 px (Leitfaden Pläne). 1 Einheit im Quelltext = 1 m, Norden oben, Osten rechts.
 Nullpunkt wie in den Grundrissen: Innenecke Nordwest des Hauptbaus.
@@ -13,7 +13,7 @@ Palette (Leitfaden Pläne, Standardpalette und Projektfarben):
   Papier #f4f1ea · Weg, Kies #cbbfa2 · Bau, Erde #5c5442 · Akzent Rot #8a1216
   Projekt: Gartenmöbel #e4ded0 (wie Nebenflächen der Grundrisse) · Kalkstein #d9cfb8 · Schiefer #5a6070 · Kupfer #5fa08a · Rosen #b8506a · Nadelbaum #2f5a3a · Blutbuche #5a2a35 · Glas #9fc3d9
 Kein Zufall, nur Python 3.  Aufruf: python3 Kurstrasse_5_Lageplan.py  (zwei SVG neben dem Skript: Lageplan unmöbliert,
-Garten möbliert = möblierte Gartenzeichnung nach Leitfaden Hausbuch 8; Möbel in realen Maßen, Entwurf 24.12.2026)
+Garten möbliert = möblierte Gartenzeichnung nach Leitfaden Hausbuch 8; Möbel in realen Maßen, 24.12.2026)
 """
 import os, math
 HIER = os.path.dirname(os.path.abspath(__file__))
@@ -49,7 +49,7 @@ def catmull(pts, n=12):
 X0, Z0, X1, Z1 = -54, -22, 46, 60
 VB = (-62, -34, 126, 113)
 w(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{VB[0]} {VB[1]} {VB[2]} {VB[3]}" width="{VB[2] * PX}" height="{VB[3] * PX}">')
-w(f'<!-- Maßstab 1 : 200, 1 m = {PX} px. Villa Kurstraße 5, Lageplan mit Garten (Entwurf) -->')
+w(f'<!-- Maßstab 1 : 200, 1 m = {PX} px. Villa Kurstraße 5, Lageplan mit Garten -->')
 w(f'<rect x="{VB[0]}" y="{VB[1]}" width="{VB[2]}" height="{VB[3]}" fill="{P["papier"]}"/>')
 rect(VB[0], -26, VB[2], 89, P["wiese"], "Wiese im Landschaftsschutzgebiet rund um das Grundstück", sw=0)
 # Kurstraße bis zum Tor
@@ -125,32 +125,32 @@ rect(5.0, -4.0, 22.0, 2.0, P["weg"], "Lieferweg 2 m vom Vorplatz der Remise an d
 rect(25.0, -4.0, 2.0, 13.5, P["weg"], "Lieferweg an der Westseite der Remise, von der Zufahrt nach Norden", sw=0.03)
 w(f'<line x1="11" y1="-5" x2="14" y2="-5" stroke="{P["rasen"]}" stroke-width="0.4"/><!-- Tor des Küchengartens, 3 m -->')
 T(24.8, -12.5, "Küchengarten", 1.1, P["schrift2"], kursiv=True, anker="start")
-# ---- Garten, feste Anlagen (Entwurf 24.12.2026, Hausbuch Kapitel 5) ----
+# ---- Garten, feste Anlagen (24.12.2026, Hausbuch Kapitel 5) ----
 # Rundweg aus Kies 1,5 m am Rand: Küchengarten, Gürtel aus Nadelbäumen, Pavillon, Linden, Teich, Kiesweg am Parterre
 RUNDWEG = [(-8.0, 22.0), (-8.0, -4.0), (0.6, -4.0), (0.6, -20.4), (-52.4, -20.4), (-52.4, 10.5), (-50.6, 13.0), (-50.6, 19.0),
            (-52.4, 21.5), (-52.4, 58.3), (-30.0, 58.6), (-22.0, 57.6), (-14.0, 58.3), (-9.5, 58.0), (-8.5, 57.0), (-8.5, 33.5), (-8.0, 31.0), (-8.0, 22.0)]
 RUNDWEG_LAENGE = sum(math.hypot(RUNDWEG[i + 1][0] - RUNDWEG[i][0], RUNDWEG[i + 1][1] - RUNDWEG[i][1]) for i in range(len(RUNDWEG) - 1))
-linie(RUNDWEG, P["weg"], 1.5, f"Rundweg aus Kies 1,5 m, rund {RUNDWEG_LAENGE:.0f} m, am Rand des Grundstücks (Entwurf)")
+linie(RUNDWEG, P["weg"], 1.5, f"Rundweg aus Kies 1,5 m, rund {RUNDWEG_LAENGE:.0f} m, am Rand des Grundstücks")
 # Laubengang aus Gusseisen über dem Kiesweg Ost, 25 m, Bögen alle 2,5 m, Blauregen und Kletterrosen
-rect(16.3, 33.0, 2.4, 25.0, "none", "Laubengang aus Gusseisen 2,4 x 25 m über dem Kiesweg Ost, Blauregen und Kletterrosen (Entwurf)", sw=0.12)
+rect(16.3, 33.0, 2.4, 25.0, "none", "Laubengang aus Gusseisen 2,4 x 25 m über dem Kiesweg Ost, Blauregen und Kletterrosen", sw=0.12)
 for i in range(11): w(f'<line x1="16.3" y1="{33 + i * 2.5}" x2="18.7" y2="{33 + i * 2.5}" stroke="{P["kontur"]}" stroke-width="0.08"/><!-- Bogen des Laubengangs -->')
 # Geschnittene Hainbuchenhecke östlich des Laubengangs mit drei Nischen für Bänke
 NISCHEN = (38.5, 45.5, 52.5)
 z = 33.5
 for zn in NISCHEN + (58.0,):
-    if zn < 58: rect(19.0, z, 0.8, zn - 1.1 - z, P["gruen"], "Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf)", sw=0.04); rect(19.8, zn - 1.1, 0.8, 2.2, P["gruen"], "Hecke hinter der Nische", sw=0.04); z = zn + 1.1
-    else: rect(19.0, z, 0.8, 58.0 - z, P["gruen"], "Hainbuchenhecke, geschnitten (Entwurf)", sw=0.04)
+    if zn < 58: rect(19.0, z, 0.8, zn - 1.1 - z, P["gruen"], "Hainbuchenhecke, geschnitten, 1,6 m hoch", sw=0.04); rect(19.8, zn - 1.1, 0.8, 2.2, P["gruen"], "Hecke hinter der Nische", sw=0.04); z = zn + 1.1
+    else: rect(19.0, z, 0.8, 58.0 - z, P["gruen"], "Hainbuchenhecke, geschnitten", sw=0.04)
 # Grillplatz östlich des Parterres an der Zufahrt: Kalksteinpflaster 8 x 6,5 m, gemauerter Grill
-rect(22.0, 15.5, 8.0, 6.5, P["kalk"], "Grillplatz, Kalksteinpflaster 8 x 6,5 m (Entwurf)", sw=0.05)
-rect(27.4, 16.0, 2.4, 0.8, P["erde"], "gemauerter Grill aus Kalkstein und Ziegel mit Arbeitsplatte, 2,4 x 0,8 m (Entwurf)", sw=0.05)
+rect(22.0, 15.5, 8.0, 6.5, P["kalk"], "Grillplatz, Kalksteinpflaster 8 x 6,5 m", sw=0.05)
+rect(27.4, 16.0, 2.4, 0.8, P["erde"], "gemauerter Grill aus Kalkstein und Ziegel mit Arbeitsplatte, 2,4 x 0,8 m", sw=0.05)
 rect(20.5, 18.2, 1.5, 1.2, P["weg"], "Kiesweg vom Weg zum Portikus zum Grillplatz", sw=0.03)
 for x, zz in ((22.2, 15.7), (29.8, 15.7), (22.2, 21.8), (29.8, 21.8)): kreis(x, zz, 0.12, P["kontur"], "Mast für die Lichterketten", sw=0)
 T(26.0, 23.3, "Grillplatz", 0.9, P["schrift2"], kursiv=True)
 T(28.5, 37.0, "Gartenwiese", 1.1, P["schrift2"], kursiv=True)
 T(21.0, 52.0, "Laubengang", 0.8, P["schrift2"], kursiv=True, anker="start")
 # Geräteschuppen östlich der Remise, 4 x 6 m, Kalkstein, Satteldach aus Schiefer, Zugang vom Vorplatz
-rect(40.5, 4.5, 4.5, 5.0, P["weg"], "Vorplatz vor dem Geräteschuppen, gepflastert (Entwurf)", sw=0.04)
-rect(41.0, -1.5, 4.0, 6.0, P["schiefer"], "Geräteschuppen 4 x 6 m, Kalkstein, Satteldach aus Schiefer (Entwurf)", sw=0.12)
+rect(40.5, 4.5, 4.5, 5.0, P["weg"], "Vorplatz vor dem Geräteschuppen, gepflastert", sw=0.04)
+rect(41.0, -1.5, 4.0, 6.0, P["schiefer"], "Geräteschuppen 4 x 6 m, Kalkstein, Satteldach aus Schiefer", sw=0.12)
 w(f'<line x1="43" y1="-1.5" x2="43" y2="4.5" stroke="{P["papier"]}" stroke-width="0.06"/><!-- First des Satteldachs -->')
 rect(42.3, 4.35, 1.4, 0.3, P["erde"], "Tor des Schuppens 1,4 m", sw=0.03)
 T(43.0, -2.4, "Schuppen", 0.8, P["schrift2"], kursiv=True)
@@ -168,7 +168,7 @@ for i, (x, z) in enumerate(((-14, 26), (-33, 8), (-18, -6), (-38, 30), (-30, 58)
 for x, z in ((-17, 54), (-27, 55.5), (-25, 46)): baum(x, z, 2.2, "#a9c46a", "Birke am Teich")
 T(-24, 41.8, "Blutbuche", 1.0, P["schrift2"], kursiv=True)
 T(-33.0, 45.0, "Linden", 1.0, P["schrift2"], kursiv=True, anker="start")
-# ---- Möblierte Gartenzeichnung (Entwurf 24.12.2026): Möbel in realen Maßen, nur in der möblierten Fassung ----
+# ---- Möblierte Gartenzeichnung (24.12.2026): Möbel in realen Maßen, nur in der möblierten Fassung ----
 MOEBEL_AB = len(o)
 M_FARBE = "#e4ded0"
 def mr(x0, z0, x1, z1, k, f=M_FARBE): rect(x0, z0, x1 - x0, z1 - z0, f, k, sw=0.04)
@@ -223,10 +223,10 @@ for i in range(0, 20, 10): w(f'<rect x="{-58 + i}" y="66" width="5" height="0.5"
 T(-58, 65.5, "0", 1.0); T(-38, 65.5, "20 m", 1.0); T(-30, 66.6, "Maßstab 1 : 200", 1.0, P["schrift2"], anker="start")
 w(f'<path d="M58 -31 l-1.5 4 l3 0 z" fill="{P["kontur"]}"/>'); T(58, -24.6, "N", 1.6, fett=True)
 TITEL_AT = len(o)
-T(0, -28.5, "Villa Kurstraße 5 · Lageplan und Garten · Entwurf", 2.6, fett=True)
+T(0, -28.5, "Villa Kurstraße 5 · Lageplan und Garten", 2.6, fett=True)
 w("</svg>")
 ziel = os.path.join(HIER, "Kurstrasse_5_Lageplan.svg")
 open(ziel, "w", encoding="utf-8").write("\n".join(o[:MOEBEL_AB] + o[MOEBEL_BIS:])); print(ziel)
-o[TITEL_AT] = o[TITEL_AT].replace("Lageplan und Garten · Entwurf", "Garten möbliert · Entwurf")
+o[TITEL_AT] = o[TITEL_AT].replace("Lageplan und Garten", "Garten möbliert")
 ziel = os.path.join(HIER, "Kurstrasse_5_Garten_moebliert.svg")
 open(ziel, "w", encoding="utf-8").write("\n".join(o)); print(ziel, f"Rundweg {RUNDWEG_LAENGE:.0f} m")
