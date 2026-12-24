@@ -222,7 +222,7 @@ Durchgang die Lücke und nimmt ihr die Wirkung.
 
 ## 9a · In der Weltdatenbank
 
-**Was die Weltdatenbank aus dem öffentlichen Netz liest** *(Entwurf)* (Leitfaden
+**Was die Weltdatenbank aus dem öffentlichen Netz liest** (Leitfaden
 Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
 
 | Gegenstand | Form | wird in der Datenbank zu |
@@ -253,7 +253,7 @@ Worldbuilding, Abschnitt 3a). Die Formen sind verbindlich.
 - [ ] Stehen „Zwischen den Ebenen" und „Bewusst offen gelassen" am Schluss?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Haben Personen und Organisationen ihre Namen wie in der Datenbank?
-- [ ] Hat jede Achse den Kopf mit Kennung und ihre Felder in der Form aus 9a? *(Entwurf)*
+- [ ] Hat jede Achse den Kopf mit Kennung und ihre Felder in der Form aus 9a?
 
 ---
 
@@ -265,4 +265,4 @@ friedlich regiert werden darf, die Lesearbeit vor dem Schreiben, die Gliederung 
 Ebenen, den gemeinsamen Akteursblock mit markierten Doppelrollen, die in sich
 geschlossenen politischen Achsen, die wirtschaftlichen Achsen samt dem allgemeinen
 Abschnitt, wie Politik auf die Wirtschaft einer Ebene wirkt, den optionalen Ursprungsanker, die Verhältnisse
-zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das öffentliche Netz liest. *(Entwurf)*
+zwischen den Ebenen, den Pflichtabschnitt für bewusst offene Fragen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das öffentliche Netz liest.
