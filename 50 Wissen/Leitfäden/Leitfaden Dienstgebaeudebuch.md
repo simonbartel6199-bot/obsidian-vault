@@ -19,7 +19,7 @@ Organisation stehen im Organisationsband, auch wenn sie hier sitzen.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -39,7 +39,7 @@ Organisation stehen im Organisationsband, auch wenn sie hier sitzen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -257,7 +257,7 @@ Fuhrparkdokument sie führt.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Das Dienstgebäudebuch ist fertig, wenn jeder Teil freigegeben ist, Plan, Buch,
 Organisationsband und Fuhrparkdokument bei den Stellplätzen übereinstimmen, die

@@ -17,7 +17,7 @@ setzt keine eigenen.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -37,7 +37,7 @@ setzt keine eigenen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -225,7 +225,7 @@ Gebäudeführer selbst.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Eintrag ist fertig, wenn er freigegeben ist, Nummer, Stufe und Umfang stimmen, die
 Nummer im Plan steht, Teilabschluss und Gesamtübersicht nachgezogen sind und die

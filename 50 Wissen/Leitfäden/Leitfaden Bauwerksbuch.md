@@ -15,7 +15,7 @@ Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -35,7 +35,7 @@ Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -268,7 +268,7 @@ Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Das Bauwerksbuch ist fertig, wenn jedes Kapitel freigegeben ist, die Maßkette aufgeht,
 Plan und Buch übereinstimmen, die Checkliste ganz erfüllt ist und die Selbstprüfung der
