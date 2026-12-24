@@ -43,6 +43,7 @@ Baujahre 1874–1895 · Bergbaustadt amerikanischer Art um 1880, viktorianische 
   - [[Ortsband_Candlewick#1878 — Die Ader]]
   - [[Ortsband_Candlewick#3 · Struktur]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
+  - [[Ortsband_Candlewick#Betriebe]]
 - [[Terminregister]]
   - [[Terminregister#Advent und Weihnachten]]
 - [[Themenband_Bildung]]

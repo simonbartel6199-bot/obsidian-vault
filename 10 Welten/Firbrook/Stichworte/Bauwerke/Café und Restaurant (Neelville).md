@@ -38,4 +38,5 @@ Baujahr 1761 · alpenländisches Gasthaus, gemauertes Erdgeschoss und Blockbau-O
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#3 · Struktur]]
   - [[Ortsband_Neelville#Was das Dorf selbst hat]]
+  - [[Ortsband_Neelville#Betriebe]]
   - [[Ortsband_Neelville#Adressen]]

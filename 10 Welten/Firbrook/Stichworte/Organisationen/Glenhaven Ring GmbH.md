@@ -20,7 +20,7 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
 - Geschäftsführerin **Jenna Maddox** (49)
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]] · [[Salzpass]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Glenhaven]] · [[Jenna Maddox]] · [[Vito McGrath]] · [[Salzpass]] · [[Rennen auf der Rennstrecke]]
 
 ## Personen (18)
 - [[Sadwyn Avril]] (45) · Streckendienst, Fahrer Safety Car 1
@@ -69,6 +69,8 @@ Betreibt die Rennstrecke mit Strecke, Veranstaltungen, Hotel und Restaurant im C
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#Übersicht]]
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#IV · Beruf und Alltag]]
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#V · Herkunft und Familie]]
+- [[Kurzprofile_Umfeld_Senara_OHalloran]]
+  - [[Kurzprofile_Umfeld_Senara_OHalloran#IV · Beruf und Alltag]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
   - [[Oeffentliches_Netz#2.4 · Die wirtschaftlichen Achsen]]

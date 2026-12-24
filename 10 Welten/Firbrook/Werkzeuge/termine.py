@@ -393,7 +393,7 @@ def tagesplan(d):
     aus += ["", "**Die sieben**"]
     for name, liste in pers.items():
         aus.append(f"- **{name.split()[0]}:** " + "; ".join(x for _, x in sorted(liste)))
-    ohne = [n for n in ("Simon Bartel", "Esme Bartel", "Maëlle Thibodeau", "Rhiannon MacPherson", "Tristan Gallant", "Justine Charbonneau", "Cilian MacPherson") if n not in pers]
+    ohne = [n for n in ("Simon Bartel", "Esme Bartel", "Maëlle Thibodeau", "Rhiannon MacPherson", "Tristan Gallant", "Justine Charbonneau", "Cilian MacPherson", "Senara O'Halloran") if n not in pers]
     if ohne: aus.append("- Ohne Termin: " + ", ".join(n.split()[0] for n in ohne))
     return aus
 

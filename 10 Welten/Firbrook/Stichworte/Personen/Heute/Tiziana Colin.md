@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rechnet jeden Antrag in Festmeter um und sagt dazu, wie viel Dach es gäbe
 
 ## Verbunden mit
-- [[Neustadt]]
+- [[Neustadt]] · [[Ophélie Marchal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]

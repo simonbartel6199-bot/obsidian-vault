@@ -96,6 +96,8 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Quentin Simard (36), Schichtarbeiter im Heizkraftwerk** — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.
 
+**Gaëtan Renaud (29), Mechaniker** — wohnt über einer Garage, ist an der Strecke aufgewachsen und fährt bei den Trackdays am Ring mit, wenn er einen Platz bekommt. Stellt den Shelby von Senara O'Halloran (Vollprofil) ein und wartet ihn. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Gaëtan Renaud|Kurzprofile Umfeld Senara O'Halloran]].
+
 
 ### Höfe
 
@@ -223,6 +225,8 @@ Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen s
 **Silvester Asselin (41), Busfahrer im Regionalverkehr** — fährt für Racing Neelville einen BMW M2 Racing in der Klasse BMW M2 Cup im Cuprennen und im Winter Curling (Vereinsbuch Motorsport). Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin|Kurzprofile Freundeskreis Justine und Maëlle]].
 
 **Llewellyn Mendel (45), Lehrer für Geschichte** — fährt beim historischen Rennen den Porsche 911 2.0 seines Großvaters, mit dessen Fahrtenbuch von 1965 im Handschuhfach (Vereinsbuch Motorsport).
+
+**Séarlas O'Halloran (77), Inhaber von O'Halloran bis 2010** — lebt seit 2021 allein in einem kleinen Haus mit Garten an einer der Gassen und zieht Dahlien, die nach Kurdirektorinnen und Kurdirektoren heißen. Donnerstags um neun steht Tee für seine Enkelin Senara O'Halloran (Vollprofil) auf dem Tisch, wenn sie von der Chorprobe kommt. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Séarlas O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].
 
 
 ### Höfe

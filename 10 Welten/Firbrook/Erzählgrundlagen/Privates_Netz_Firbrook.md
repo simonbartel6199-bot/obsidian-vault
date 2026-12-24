@@ -5,13 +5,13 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Die einzelnen Figuren: [[Vollprofile|Vollprofile]] · alle weiteren Verbindungen der sieben: [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]*
+*Die einzelnen Figuren: [[Vollprofile|Vollprofile]] · alle weiteren Verbindungen der acht: [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]*
 
-**Zweck:** das Netz zwischen den sieben Hauptfiguren: wer mit wem wie verbunden ist, wer was vom anderen will und wer davon weiß.
+**Zweck:** das Netz zwischen den acht Hauptfiguren: wer mit wem wie verbunden ist, wer was vom anderen will und wer davon weiß.
 
-**Es regelt nicht:** die einzelne Figur ([[Vollprofile|Vollprofile]]), die Verbindungen der sieben zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]), die Verhältnisse der Ortsbevölkerung ([[Oertliche_Netze|Örtliche Netze]]) und die Sprechweise (Stimmenbuch *(offen)*).
+**Es regelt nicht:** die einzelne Figur ([[Vollprofile|Vollprofile]]), die Verbindungen der acht zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]), die Verhältnisse der Ortsbevölkerung ([[Oertliche_Netze|Örtliche Netze]]) und die Sprechweise (Stimmenbuch *(offen)*).
 
-**Veränderlich.** Das Netz ist kein fester Stand. Es wird beim Erzählen mitgelesen, und was sich in einer Geschichte zwischen den sieben verändert, wird hier fortgeschrieben; eine Verbindung, die in Szenen wächst, steigt eine Stufe.
+**Veränderlich.** Das Netz ist kein fester Stand. Es wird beim Erzählen mitgelesen, und was sich in einer Geschichte zwischen den acht verändert, wird hier fortgeschrieben; eine Verbindung, die in Szenen wächst, steigt eine Stufe.
 
 ---
 
@@ -26,6 +26,7 @@ dokumentart: kanon
 | [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] (27) | FB-P-01544 | die Brücke nach Glenhaven: Simons Freund, Justines Nachbar, über die Hunde mit Rhiannon | Softwareentwickler, Malamute Nuka; Gitarre und Bass; meldet sich selten, dann lang |
 | [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] (23) | FB-P-01551 | vom Hof in die Stadt: nach dem Markt im Café, im Winter mit dem Husky auf denselben Wegen wie Tristan | Landwirtin, Husky Bran; schlagfertig, spitzbübisch; Gitarre, eigene Songs |
 | [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] (26) | FB-P-01556 | am äußersten Rand: mit der Gruppe nur über seine Schwester verbunden | Landwirt und Mechatroniker, Tüftler; trockener, später Humor; Bass |
+| [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] (25) | FB-P-01585 | am Rand, über zwei Orte: Simon kennt sie vom Sehen aus dem Kurhaus, Maëlle als Kundin der Boutique | Service bei O'Halloran, Shelby, Kirchenchor und Lager 9; schlagfertig, kokett, zeigt wenig von sich |
 
 ## 2 · Notation
 
@@ -39,18 +40,18 @@ dokumentart: kanon
 
 ## 3 · Was die Gruppe zusammenhält
 
-**Kein gemeinsamer Anker, sondern drei Orte und eine Sache.** Die sieben sind keine Clique. Sie begegnen sich ständig, aber tiefere Beziehungen gibt es bisher nur in der Familie und zwischen alten Schulfreunden.
+**Kein gemeinsamer Anker, sondern drei Orte und eine Sache.** Die acht sind keine Clique. Sie begegnen sich ständig, aber tiefere Beziehungen gibt es bisher nur in der Familie und zwischen alten Schulfreunden.
 
 - **Das Café Justine am Litumaraplatz.** Rhiannon trinkt dort nach dem Markt ihren Kaffee, Maëlle unterhält sich regelmäßig mit Justine; hier sehen sich die meisten, ohne sich zu verabreden.
 - **Der Ring.** Simon fährt für Firglen Racing in der Tourenwagen-Clubserie, Maëlle für Racing Neelville im BMW M2 Cup, Justine steht mit dem Kaffeewagen im Fahrerlager. Die beiden Serien fahren nicht unbedingt am selben Wochenende; Justine trifft jeden von beiden, die beiden einander nur, wenn die Termine zusammenfallen.
 - **Glenhaven, Blandovikastraße.** Tristan in Nr. 3, Justine in Nr. 4; Nachbarn über die Straße.
-- **Die Musik.** Simon, Tristan, Rhiannon und Cilian spielen ein Instrument und hören Metal; gespielt wird bisher getrennt: Simon und Tristan im Schuppen am Mönchsufer, Rhiannon allein, Cilian in einer Blues- und Countryband.
+- **Die Musik.** Simon, Tristan, Rhiannon und Cilian spielen ein Instrument und hören Metal; gespielt wird bisher getrennt: Simon und Tristan im Schuppen am Mönchsufer, Rhiannon allein, Cilian in einer Blues- und Countryband. Senara hört dieselbe Musik in der ersten Reihe im Lager 9 und singt im Kirchenchor Neelville.
 
 **Woher sie sich kennen.** Simon und Esme sind Geschwister, Rhiannon und Cilian auch. Simon und Tristan kennen sich seit der Schule (Abiturjahrgang 2018). Alle anderen Verbindungen sind über Orte entstanden: das Café, der Ring, die Straße in Glenhaven, die Hunde.
 
 **Institutionelle Verknüpfungen.** Keine gemeinsame Arbeit, kein gemeinsamer Verein. Simon und Maëlle fahren am selben Ring in verschiedenen Serien und Teams; Justine beliefert dort das Fahrerlager.
 
-**Wer über wen dazugekommen ist.** Esme über Simon; Rhiannon zu Tristan über Kyle Giguère und die Hunde; Cilian über Rhiannon.
+**Wer über wen dazugekommen ist.** Esme über Simon; Rhiannon zu Tristan über Kyle Giguère und die Hunde; Cilian über Rhiannon; Senara über niemanden, sie berührt die Gruppe nur im Kurhaus und in der Boutique.
 
 ## Übersicht der Paare
 
@@ -77,6 +78,13 @@ dokumentart: kanon
 | Justine ↔ Cilian | lose | keine Verbindung |
 | Maëlle ↔ Cilian | lose | keine Verbindung |
 | Tristan ↔ Cilian | lose | keine Verbindung |
+| Simon ↔ Senara | lose | vom Sehen, von den Brandsicherheitswachen im Kurhaus |
+| Senara → Maëlle | lose | Senara ist Kundin der Boutique |
+| Esme ↔ Senara | lose | keine Verbindung |
+| Justine ↔ Senara | lose | keine Verbindung |
+| Tristan ↔ Senara | lose | keine Verbindung |
+| Rhiannon ↔ Senara | lose | keine Verbindung |
+| Cilian ↔ Senara | lose | keine Verbindung |
 
 ## 4 · Die Paare
 
@@ -153,6 +161,9 @@ dokumentart: kanon
 - **Simon ↔ Rhiannon** — vom Sehen.
 - **Maëlle ↔ Tristan** — vom Sehen.
 - **Simon ↔ Cilian**, **Esme ↔ Cilian**, **Justine ↔ Cilian**, **Maëlle ↔ Cilian**, **Tristan ↔ Cilian** — keine Verbindung.
+- **Simon ↔ Senara** — vom Sehen: Er steht bei den Bällen im Kurhaus als Brandsicherheitswache an der Tür, sie leitet den Service im Saal.
+- **Senara → Maëlle** — Senara kauft in der Boutique ein; Maëlle kennt sie als Kundin.
+- **Esme ↔ Senara**, **Justine ↔ Senara**, **Tristan ↔ Senara**, **Rhiannon ↔ Senara**, **Cilian ↔ Senara** — keine Verbindung.
 
 ## 5 · Konstellationen
 
@@ -178,7 +189,7 @@ dokumentart: kanon
 
 ## 6 · Spitznamen und Anreden
 
-Untereinander nennen sich die sieben beim Vornamen. Was es darüber hinaus gibt:
+Untereinander nennen sich die acht beim Vornamen. Was es darüber hinaus gibt:
 
 | Person | Wie sie genannt wird | Von wem | Wer nicht |
 |---|---|---|---|
@@ -189,10 +200,11 @@ Untereinander nennen sich die sieben beim Vornamen. Was es darüber hinaus gibt:
 | Tristan Gallant | Tristan; in Glenhaven „Ethels Enkel“ und „der mit dem großen Hund“ | das Dorf | |
 | Rhiannon MacPherson | Rhiannon; „Rhi“ | ihre Familie, Ariane Dufour und Kyle Giguère | alle anderen; in der Gruppe sagt niemand „Rhi“ |
 | Cilian MacPherson | Cilian; „Cil“ | nur die Familie | alle außerhalb der Familie |
+| Senara O'Halloran | Senara; im Tal „die Tochter von O'Halloran“, im Lager 9 „die aus der ersten Reihe“ | die Gäste und das Tal; das Lager 9 | |
 
 ## 7 · Umfeld der Gruppe
 
-Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]**. Hier stehen nur die Menschen, die zwei oder mehr der sieben miteinander verbinden.
+Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]**. Hier stehen nur die Menschen, die zwei oder mehr der acht miteinander verbinden.
 
 - **Kyle Giguère (28)**, Hirte auf den Ranches von Glenhaven. Tristans Freund aus dem Dorf und Rhiannons Freund vom Vieh; über ihn haben sich Tristan und Rhiannon kennengelernt. Cilian kennt ihn über Rhiannon. (Örtliches Netz Glenhaven, Örtliches Netz Gartenfeld)
 - **Frédérique MacRae (25)**, Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
@@ -278,7 +290,15 @@ Alle weiteren Verbindungen der sieben führt das **[[Privates_Netz_Firbrook_Umfe
 
 ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]])
 
+### Senara
+
+- **Die Namen der Champagnertürme.** Senara gibt den Champagnertürmen auf den Bällen heimlich Namen nach Metalalben; nach jedem Ball fragt Shauna Molloy nur nach dem Namen und stößt darauf an. Senara macht ihn, Shauna kennt als Einzige die Liste. Läuft jeden Ball.
+- **Das schiefe Glas.** Vor jedem Ball geht Mághnus O'Halloran allein durch den leeren Saal und rückt an einem Tisch ein Glas zurecht. Senara lässt ihm jedes Mal eines schief stehen. Senara macht ihn, Mághnus rückt es gerade. Läuft vor jedem Ball.
+
+([[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]])
+
 ## 9 · Wo und wie man sich austauscht
 
 - **Der Familienchat der Bartels.** Simon, Esme und die Eltern sind drin; dort landen die Einparkfotos und die Kommentare zu den Outfits.
 - **Die Chats zwischen Simon und Tristan.** Simon schreibt Sticker, Tristan lange Antworten.
+- **Senaras Nachrichten.** Ein Wort, kein Gruß: „Lager?“ an Theodore Blackie, wenn eine Band spielt, und ein Wort an Ophélie Marchal, wenn sie reden muss. Sprachnachrichten schickt sie nie.

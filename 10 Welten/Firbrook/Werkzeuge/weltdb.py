@@ -421,7 +421,7 @@ def bauen(still=False):
         for v, art_, f_, q in bez:
             if q != "Fuhrparkdokument_Privatfahrzeuge" or f_ in hat_farbe: continue
             pn = dinge.get(v, (0, "", ""))[2]
-            pfad = os.path.join(B, "Vollprofil_" + pn.replace(" ", "_").replace("ë", "e").replace("é", "e") + ".md")
+            pfad = os.path.join(B, "Vollprofil_" + pn.replace(" ", "_").replace("ë", "e").replace("é", "e").replace("'", "") + ".md")
             if not os.path.exists(pfad): continue
             vp = _lies(pfad); kurz = next((w for (i_, k_, w) in eig if i_ == f_ and k_ == "privat"), "")
             if art_ == "faehrt_rennwagen":
@@ -601,7 +601,7 @@ def bauen(still=False):
                 if wohnwort.search(davor):
                     wer = []
                     if band.startswith("Vollprofil_") and re.match(r"^\|\s*\*\*Wohnort\*\*", zeile):
-                        eigner = band[len("Vollprofil_"):].replace("_", " ").lower()
+                        eigner = _vp_person(band).lower()
                         wer = [j for a_, j in personen_namen if a_ == eigner][:1]
                     elif not band.startswith("Vollprofil_"):
                         e = eintrag.match(zeile)
@@ -622,7 +622,7 @@ def bauen(still=False):
         for k, zeile in enumerate(text.split("\n"), von + 1):
             wer = None; rest = None
             if band.startswith("Vollprofil_") and re.match(r"^\|\s*\*\*Wohnort\*\*", zeile):
-                wer = pers_falt.get(falt(band[len("Vollprofil_"):].replace("_", " "))); rest = zeile
+                wer = pers_falt.get(falt(_vp_person(band))); rest = zeile
             else:
                 m = re.search(r"\bwohnt (?:auf|im|in|am) (.{0,60})", zeile)
                 e = eintrag.match(zeile)
@@ -1003,7 +1003,7 @@ def familie_lesen(aliase, bez, dinge):
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(datei)[:-3]
         if band.startswith("Vorbild") or band in ("Geschichtsbuch",): continue
-        eigner = pf.get(falt(band[len("Vollprofil_"):].replace("_", " "))) if band.startswith("Vollprofil_") else None
+        eigner = pf.get(falt(_vp_person(band))) if band.startswith("Vollprofil_") else None
         kopf_person = None; tab_kopf = None
         for z in _lies(datei).split("\n"):
             h = re.match(r"^(#{2,3})\s+(.+?)\s*$", z)
@@ -2383,7 +2383,7 @@ def geburtstage():
         band = os.path.basename(f)[:-3]
         if band.startswith("Vollprofil_"):   # Steckbrief: „| **Geburtsdatum** | 9. Oktober 2000 (26) |“
             kopf = re.search(r"^#\s+Vollprofil\s+(.+)", _lies(f), re.M)   # Name mit Akzent aus der Überschrift (Maëlle)
-            ids = [i for i in finde(kopf[1].strip() if kopf else band[len("Vollprofil_"):].replace("_", " ")) if i.startswith("FB-P")]
+            ids = [i for i in finde(kopf[1].strip() if kopf else _vp_person(band)) if i.startswith("FB-P")]
             m = re.search(r"\|\s*\*\*Geburtsdatum\*\*\s*\|\s*(\d{1,2})\. (" + "|".join(_MONATE) + r") (\d{4})", _lies(f), re.I)
             if len(ids) == 1 and m:
                 _GEB[ids[0]] = dt.date(int(m[3]), [x.lower() for x in _MONATE].index(m[2].lower()) + 1, int(m[1]))
@@ -2512,7 +2512,7 @@ def tiere():
     _TIERE = []
     for f in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(f)[:-3]
-        profil = finde(band[len("Vollprofil_"):].replace("_", " ")) if band.startswith("Vollprofil_") else []
+        profil = finde(_vp_person(band)) if band.startswith("Vollprofil_") else []
         haus = finde(band[len("Bauwerksbuch_"):].replace("_", " "))[:1] if band.startswith("Bauwerksbuch_") else []
         if band.startswith("Hausbuch_"): continue   # Hausbücher nennen die Tiere der Bewohner nur
         for z in _lies(f).split("\n"):
@@ -3630,7 +3630,14 @@ def wer_weiss(geschehen, bis=None):
     return {p for (p,) in db.execute("select von from beziehung where zu=? and art='beteiligt_an'", (geschehen,))}
 
 
-SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson"]
+SIEBEN = ["Simon Bartel", "Esme Bartel", "Justine Charbonneau", "Maëlle Thibodeau", "Tristan Gallant", "Rhiannon MacPherson", "Cilian MacPherson", "Senara O'Halloran"]
+
+
+def _vp_person(band):
+    """Name der Hauptfigur zu einem Band „Vollprofil_…“ (Dateiname ohne Akzente und Apostroph)."""
+    k = band[len("Vollprofil_"):].replace("_", " ")
+    norm = lambda t: t.replace("'", "").replace("’", "").replace("ë", "e").replace("é", "e").lower()
+    return next((n for n in SIEBEN if norm(n) == norm(k)), k)
 
 
 def netze_lesen(aliase, dinge):

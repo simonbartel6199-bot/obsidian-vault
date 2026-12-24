@@ -36,6 +36,7 @@ Eigene Freiwillige Feuerwehr des Dorfs Candlewick.
   - [[Ortsband_Candlewick#1 · Überblick]]
   - [[Ortsband_Candlewick#1893 — Das Haus aus Backstein]]
   - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Betriebe]]
   - [[Ortsband_Candlewick#Adressen]]
   - [[Ortsband_Candlewick#Die Dorfwehr]]
   - [[Ortsband_Candlewick#Wer die Wehr führt]]

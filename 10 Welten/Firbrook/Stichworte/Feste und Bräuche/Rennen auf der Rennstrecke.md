@@ -19,14 +19,14 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Gefahren werden Rallye- und Schneerennen auf der vollen Runde.
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
 - Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
+- Bei den Trackdays auf dem Glenhaven Ring fährt er mit, wenn er einen Platz bekommt.
 - Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.
 - Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät.
 - Bei Trackdays steht ein RTW an der Strecke.
 - Rennen des Clubs: Formelserie, Tourenwagen und Cuprennen mit je drei Läufen, dazu ein historisches Rennen; Rennleiter ist Vito McGrath.
-- Trackdays: an den Wochentagen zwischen den Rennwochenenden, nicht in den Wochen der großen Serien und des Festivals.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton]] · [[Mea Mathieu]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Vito McGrath]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton]] · [[Mea Mathieu]] · [[Gaëtan Renaud]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]] · [[Vito McGrath]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -47,6 +47,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
+- [[Kurzprofile_Umfeld_Senara_OHalloran]]
+  - [[Kurzprofile_Umfeld_Senara_OHalloran#IV · Beruf und Alltag]]
 - [[Motorsportchronik_Firbrook]]
   - [[Motorsportchronik_Firbrook#Meister 2026]]
 - [[Organisationsband_Polizei]]

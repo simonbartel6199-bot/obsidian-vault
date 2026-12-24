@@ -34,6 +34,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Cottages]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
-- [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
+- [[Privates_Netz_Firbrook_Umfeld#10 · Querverbindungen]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Vollprofil_Justine_Charbonneau#VII · Freunde]]

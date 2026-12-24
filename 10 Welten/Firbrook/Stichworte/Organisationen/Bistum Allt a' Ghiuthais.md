@@ -50,6 +50,8 @@ Bistum des Tals mit der Kathedrale St. Nikolaus als Bischofskirche.
   - [[Gebaeudefuehrer#ST-07 · Kathedrale St. Nikolaus · G]]
 - [[Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur#Konfessionen]]
+- [[Kurzprofile_Umfeld_Senara_OHalloran]]
+  - [[Kurzprofile_Umfeld_Senara_OHalloran#VII · Eigenheiten]]
 - [[Oeffentliches_Netz]]
   - [[Oeffentliches_Netz#2.1 · Die Akteure]]
 - [[Oertliches_Netz_Neustadt]]

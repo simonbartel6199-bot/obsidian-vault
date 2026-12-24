@@ -32,6 +32,6 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
-- [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
+- [[Privates_Netz_Firbrook_Umfeld#10 · Querverbindungen]]
 - [[Viertelband_Gartenfeld#13 · Menschen]]
 - [[Vollprofil_Esme_Bartel#VII · Freunde]]

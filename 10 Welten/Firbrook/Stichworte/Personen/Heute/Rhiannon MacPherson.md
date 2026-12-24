@@ -29,4 +29,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Einzelhöfe]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe]]
-- [[Vollprofil_Rhiannon_MacPherson]]
+- [[Vollprofil_Rhiannon_MacPherson|Vollprofil]]

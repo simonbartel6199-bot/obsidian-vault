@@ -5,9 +5,9 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Das Netz der sieben untereinander: [[Privates_Netz_Firbrook|Privates Netz Firbrook]] · die einzelnen Figuren: [[Vollprofile|Vollprofile]] · Personen im Einzelnen: [[Buch_der_Menschen_Firbrook|Buch der Menschen]], [[Organisationsbaende|Organisationsbände]], [[Oertliche_Netze|Örtliche Netze]]*
+*Das Netz der acht untereinander: [[Privates_Netz_Firbrook|Privates Netz Firbrook]] · die einzelnen Figuren: [[Vollprofile|Vollprofile]] · Personen im Einzelnen: [[Buch_der_Menschen_Firbrook|Buch der Menschen]], [[Organisationsbaende|Organisationsbände]], [[Oertliche_Netze|Örtliche Netze]]*
 
-**Zweck:** alle Verbindungen der sieben Hauptfiguren zu den Menschen außerhalb ihres Kreises: Familie, Partner, Freunde, Arbeit, Verein und Bekanntschaften, je Hauptfigur an einer Stelle.
+**Zweck:** alle Verbindungen der acht Hauptfiguren zu den Menschen außerhalb ihres Kreises: Familie, Partner, Freunde, Arbeit, Verein und Bekanntschaften, je Hauptfigur an einer Stelle.
 
 **Veränderlich.** Wie das Private Netz wird dieses Netz beim Erzählen mitgelesen und fortgeschrieben.
 
@@ -20,7 +20,7 @@ dokumentart: kanon
 | **A ↔ B** | beidseitig etwa gleich stark |
 | **A → B** | einseitig gerichtet |
 
-**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, Partner, Freunde, Arbeit und Verein, Bekanntschaften und Am Weg. Verbindungen der sieben untereinander stehen nur im [[Privates_Netz_Firbrook|Privaten Netz]]. Wer mehrere der sieben berührt, steht in Kapitel 9.
+**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, Partner, Freunde, Arbeit und Verein, Bekanntschaften und Am Weg. Verbindungen der acht untereinander stehen nur im [[Privates_Netz_Firbrook|Privaten Netz]]. Wer mehrere der acht berührt, steht in Kapitel 10.
 
 ---
 
@@ -191,9 +191,30 @@ dokumentart: kanon
 | Cilian ↔ Aron Rioux (39) | Autohaus Rioux; Cilian holt dort seine Ersatzteile, und Rioux verkauft ihm keins, ohne zu fragen, woran er gerade baut |
 | Cilian ↔ Johanne Boudreau (60) | Kartoffeln vom Wochenmarkt; gibt ihm jeden Samstag einen Sack für den Hof mit und will nie Geld dafür |
 
-## 9 · Querverbindungen
+## 9 · Senara O'Halloran
 
-Personen aus dem Umfeld, die mehrere der sieben berühren (ausgeführt im [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe|Privaten Netz, Abschnitt 7]]):
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Senara ↔ Mághnus O'Halloran (50) | Vater, Inhaber von O'Halloran; dienstagvormittags sitzt sie mit ihm im Büro, weil er ihr die Firma übergeben will; eine Liebe, die keiner von beiden ausdrücken kann |
+| Senara ↔ Bronagh O'Halloran (48) | Mutter, Bankett, Küche und Personal; die Musik verbindet sie, sie hat ihr das Singen beigebracht; ahnt, dass Senara spart |
+| Senara ↔ Séarlas O'Halloran (77) | Großvater in Neelville; donnerstags nach der Chorprobe Tee mit ihm; hat ihr 2019 den Shelby geschenkt; der Einzige, der ahnt, dass sie im Job nicht glücklich ist |
+| **Partner** | |
+| Senara ↔ Justin Bannerman (33) | seit dem Sommer 2025; Assistent der Geschäftsführung, vom Vater ausgesucht, ohne dass es einer ausspricht; sonntags Mittagessen bei den Eltern |
+| **Freunde** | |
+| Senara ↔ Theodore Blackie (25) | ältester Freund, aus der Oberstufe; seit 2017 zusammen auf Metalkonzerten, im Lager 9 in der ersten Reihe; nie bei ihr zu Hause |
+| Senara ↔ Ophélie Marchal (26) | vom Yoga mittwochabends im Studio am Kurpark; danach oft noch etwas trinken; die, der sie schreibt, wenn sie reden muss |
+| Senara ↔ Shauna Molloy (26) | Barkeeperin in Isabeaus Bar; nach den Bällen ein Gin Tonic bei ihr; gehen privat zusammen aus |
+| Senara ↔ Gaëtan Renaud (29) | Mechaniker, wartet den Shelby; „Bro“ und „Digga“; fragt jedes Jahr nach der Rennstrecke, sie sagt Nein |
+| **Arbeit und Verein** | |
+| Senara ↔ O'Halloran · Bankett & Service | Service im Saal seit der Prüfung 2023; leitet bei Veranstaltungen die Aushilfen |
+| Senara ↔ Kirchenchor Neelville | Sopran; Probe donnerstags um 19:30 Uhr bei Gregor Janisch |
+| Senara ↔ Studio am Kurpark | morgens auf dem Laufband, mittwochabends Yoga |
+| Senara → Lager 9 | erste Reihe, wenn eine Band spielt, die sie mag |
+
+## 10 · Querverbindungen
+
+Personen aus dem Umfeld, die mehrere der acht berühren (ausgeführt im [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe|Privaten Netz, Abschnitt 7]]):
 
 | Person | berührt |
 |---|---|

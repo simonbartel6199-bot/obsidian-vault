@@ -306,6 +306,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Silvester Asselin (41), Busfahrer im Regionalverkehr, Fahrer im Cuprennen |
 | Gassen | Llewellyn Mendel (45), Lehrer für Geschichte, Fahrer beim historischen Rennen |
 | Gassen | Enrico Marchetti (52), Wirt der Trattoria Marchetti im Vereinsheim |
+| Gassen | Séarlas O'Halloran (77), Inhaber von O'Halloran bis 2010 |
 | Höfe | Marit Ek (48), Hofladen Ek |
 | Höfe | Ole Ek (52), Bauer |
 | Höfe | Gunnar Ek (79), Altbauer |

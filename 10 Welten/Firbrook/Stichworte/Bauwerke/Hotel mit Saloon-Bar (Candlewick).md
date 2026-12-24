@@ -37,6 +37,7 @@ Baujahr 1880 · Hotel der Bergbaustädte, Holzbau mit Scheinfassade und umlaufen
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#1878 — Die Ader]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
+  - [[Ortsband_Candlewick#Betriebe]]
   - [[Ortsband_Candlewick#Adressen]]
 - [[Terminkalender]]
   - [[Terminkalender#Laufend]]

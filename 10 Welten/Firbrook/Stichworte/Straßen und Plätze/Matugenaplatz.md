@@ -24,6 +24,7 @@ der Anger in der Mitte
 ## Fundstellen
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#3 · Struktur]]
+  - [[Ortsband_Neelville#Betriebe]]
   - [[Ortsband_Neelville#Adressen]]
   - [[Ortsband_Neelville#Die Höfe]]
 - [[Gebaeudefuehrer]]

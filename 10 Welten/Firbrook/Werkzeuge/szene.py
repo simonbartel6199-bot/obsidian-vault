@@ -22,7 +22,8 @@ B = os.path.join(WELT, "Bände"); E = os.path.join(WELT, "Erzählgrundlagen"); G
 WT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 SIEBEN = {"Simon": "Simon Bartel", "Esme": "Esme Bartel", "Justine": "Justine Charbonneau", "Maëlle": "Maëlle Thibodeau",
-          "Tristan": "Tristan Gallant", "Rhiannon": "Rhiannon MacPherson", "Cilian": "Cilian MacPherson"}
+          "Tristan": "Tristan Gallant", "Rhiannon": "Rhiannon MacPherson", "Cilian": "Cilian MacPherson",
+          "Senara": "Senara O'Halloran"}
 _T = {}
 
 
@@ -48,7 +49,7 @@ def absaetze(text):
 
 
 def ascii_name(n):
-    return n.replace("ë", "e").replace("é", "e").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace(" ", "_")
+    return n.replace("ë", "e").replace("é", "e").replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace(" ", "_").replace("'", "")
 
 
 # ---------------- Figuren ----------------

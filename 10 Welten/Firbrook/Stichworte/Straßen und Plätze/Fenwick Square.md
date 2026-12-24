@@ -24,6 +24,7 @@ Platz in der Mitte der Main Street
 ## Fundstellen
 - [[Ortsband_Candlewick]]
   - [[Ortsband_Candlewick#3 · Struktur]]
+  - [[Ortsband_Candlewick#Betriebe]]
   - [[Ortsband_Candlewick#Adressen]]
   - [[Ortsband_Candlewick#Das Tal]]
 - [[Buch_der_Menschen_Doerfer]]

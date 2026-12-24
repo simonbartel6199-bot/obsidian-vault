@@ -625,6 +625,11 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Kurviertel | Flynn Stanley (34), Notfallsanitäter auf dem Hubschrauber |
 | Kurviertel | Noel Winterbottom (30), Portier im Kurhotel |
 | Kurviertel | Rodrigue Gingras (47), Wirt der Weinbar Am Kurpark |
+| Kurviertel | Senara O'Halloran (25), Servicekraft bei O'Halloran · Bankett & Service |
+| Kurviertel | Mághnus O'Halloran (50), Inhaber von O'Halloran · Bankett & Service |
+| Kurviertel | Bronagh O'Halloran (48), Bankett, Küche und Personal bei O'Halloran |
+| Kurviertel | Justin Bannerman (33), Assistent der Geschäftsführung bei O'Halloran |
+| Kurviertel | Shauna Molloy (26), Barkeeperin in Isabeaus Bar |
 | An der Ategnatastraße | Jayden Birch (24), Platzwart im Leichtathletikstadion |
 | An der Ategnatastraße | Alfie Eastwood (25), Hausmeister der Stadtverwaltung |
 | An der Ategnatastraße | Martin S. Horn (58), Fahrlehrer |

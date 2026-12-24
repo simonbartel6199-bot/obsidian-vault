@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Buch der Villa in der Kurstraße 5 am Westende des Kurviertels: das Grundstück mit Remise und Garten, das Haus mit seinen Räumen.
 
-**Es regelt nicht:** die Bewohner selbst (Vollprofil Senara O'Halloran *(Entwurf)*, Kurzprofile Mághnus und Bronagh O'Halloran *(offen)*), das Viertel ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]) und die Firma O'Halloran · Bankett & Service *(offen)*.
+**Es regelt nicht:** die Bewohner selbst ([[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]], [[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]]), die Wagen in der Remise ([[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Klosterbrunn|Viertelband Klosterbrunn]]) und die Firma O'Halloran · Bankett & Service *(offen)*.
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
@@ -41,7 +41,7 @@ dokumentart: kanon
 
 **Vorgarten.** Das Grundstück ist rundum eingefriedet mit einem **Sockel aus Kalkstein** und einem **schmiedeeisernen Gitter** darauf, rund 1,9 m hoch, mit Pfeilern alle 3 m. Das **Tor** sitzt mittig in der Ostgrenze, zwischen zwei Pfeilern mit Vasen. Vom Tor führt die **Zufahrt** aus Kies, 4 m breit und rund 25 m lang, schnurgerade nach Westen auf den Portikus zu; an ihrem Ende steigt die Freitreppe zwischen zwei Kandelabern zum Portal hinauf. Rechts der Zufahrt liegt der gepflasterte **Vorplatz der Remise**.
 
-**Nebengebäude.** Nördlich der Zufahrt steht die **Remise** von 1908, **13,5 × 7,5 m**, im Stil des Hauses mit Mansarddach. Früher stand hier die Kutsche des Bauherrn, heute ist sie die **Garage für vier Autos**: vier Bogentore zum Vorplatz, Stellplätze von je rund 3,25 × 7 m. Darin stehen der **Shelby GT500** von Senara, der **Audi RS 5** der Eltern und zwei weitere Wagen der Eltern *(offen)*. Im Dach liegt die alte **Kutscherwohnung** *(Nutzung offen)*.
+**Nebengebäude.** Nördlich der Zufahrt steht die **Remise** von 1908, **13,5 × 7,5 m**, im Stil des Hauses mit Mansarddach. Früher stand hier die Kutsche des Bauherrn, heute ist sie die **Garage für vier Autos**: vier Bogentore zum Vorplatz, Stellplätze von je rund 3,25 × 7 m. Darin stehen an Tor 4 der **Shelby GT500** von Senara, an Tor 3 der **Audi RS 5** der Eltern und zwei weitere Wagen der Eltern *(offen)*. Im Dach liegt die alte **Kutscherwohnung** *(Nutzung offen)*.
 
 **Rückwärtiger Bereich.** Vor der **Südseite** die Terrasse vor Wintergarten und Salon, darunter das **Rasenparterre** mit Rosenbeeten und Brunnen in der Achse des Salons. **Westlich** des Hauses der landschaftliche Teil des Gartens mit Blutbuche, Lindengruppe und Teich, am Westende der **Pavillon** auf einem kleinen Hügel. **Nördlich** des Hauses der ummauerte **Küchengarten**. Mehr dazu in Kapitel 5.
 

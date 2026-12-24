@@ -30,10 +30,10 @@ Hauptstraße am Nordufer, 8 m
   - [[Ortsband_Candlewick#Verkehr]]
   - [[Ortsband_Candlewick#Was das Dorf selbst hat]]
   - [[Ortsband_Candlewick#Wer die Einrichtungen führt]]
+  - [[Ortsband_Candlewick#Betriebe]]
   - [[Ortsband_Candlewick#Adressen]]
   - [[Ortsband_Candlewick#Die Dorfwehr]]
-  - [[Ortsband_Candlewick#Wer die Wehr führt]]
-  - … und 4 weitere Abschnitte
+  - … und 5 weitere Abschnitte
 - [[Buch_der_Menschen_Doerfer]]
   - [[Buch_der_Menschen_Doerfer#Candlewick]]
   - [[Buch_der_Menschen_Doerfer#Main Street]]

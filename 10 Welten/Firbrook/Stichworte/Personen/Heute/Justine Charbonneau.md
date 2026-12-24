@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
 - [[Ortsband_Glenhaven#7 · Menschen]]
-- [[Vollprofil_Justine_Charbonneau]]
+- [[Vollprofil_Justine_Charbonneau|Vollprofil]]

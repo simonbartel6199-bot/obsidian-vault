@@ -26,4 +26,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#In den Gassen]]
 - [[Viertelband_Neustadt#13 · Menschen]]
-- [[Vollprofil_Esme_Bartel]]
+- [[Vollprofil_Esme_Bartel|Vollprofil]]

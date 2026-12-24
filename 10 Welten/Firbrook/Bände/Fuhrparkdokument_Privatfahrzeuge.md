@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Fuhrparkdokument Privatfahrzeuge
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 **Gliederung:** 1 Zuschnitt · 2 Übersicht · 3 Fahrzeuge · 4 Rennwagen.
 
@@ -11,11 +11,11 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** die privaten Fahrzeuge der sieben Hauptfiguren, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, und die beiden Rennwagen, die Simon Bartel und Maëlle Thibodeau für ihre Teams fahren.
+**Es enthält:** die privaten Fahrzeuge der acht Hauptfiguren und den Wagen der Eltern O'Halloran, den Senara im Winter fährt, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, und die beiden Rennwagen, die Simon Bartel und Maëlle Thibodeau für ihre Teams fahren.
 
-**Es regelt nicht:** wie die sieben fahren und wohin (Vollprofile, Kapitel XIII), Besitz, Kauf und Wert (Vollprofile, Kapitel XII), die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs; die G-Klasse, die Cilian am meisten fährt, gehört dem Hof und steht im [[Fuhrparkdokument_MacPherson_Hof|Fuhrparkdokument MacPherson-Hof]].
+**Es regelt nicht:** wie die acht fahren und wohin (Vollprofile, Kapitel XIII), Besitz, Kauf und Wert (Vollprofile, Kapitel XII), die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs; die G-Klasse, die Cilian am meisten fährt, gehört dem Hof und steht im [[Fuhrparkdokument_MacPherson_Hof|Fuhrparkdokument MacPherson-Hof]].
 
-**Zieht mit:** [[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]] · [[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Vollprofil Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Vollprofil Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]] · [[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]] · [[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]] · [[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]] · [[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]] · [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]] · [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]].
+**Zieht mit:** [[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]] · [[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Vollprofil Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Vollprofil Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]] · [[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]] · [[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]] · [[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]] · [[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]] · [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]] · [[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]] · [[Hausbuch_Kurstrasse_5|Hausbuch Kurstraße 5]] · [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]].
 
 ---
 
@@ -34,8 +34,10 @@ dokumentart: kanon
 | Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2026 | Sunlight IBEX 604D auf VW Crafter 4MOTION | 5,99 × 2,04 × 2,72 m | fahrbereit rund 3.062 kg, zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
 | 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
 | Bonneville | Cilian MacPherson | Motorrad im Umbau zum Café-Racer | 1968 | Triumph Bonneville T120 | — | — | MacPherson-Hof, Werkstattecke der Scheune |
+| Shelby | Senara O'Halloran | Sportwagen, Oldtimer | 1967 | Shelby GT500 Fastback | 4,74 × 1,80 × 1,31 m | Leergewicht rund 1.490 kg | Kurstraße 5, Remise, Tor 4 |
+| RS 5 | Mághnus und Bronagh O'Halloran; im Winter fährt ihn Senara | Plug-in-Hybrid | 2026 | Audi RS 5 Limousine e-hybrid quattro | 4,90 × 1,95 × 1,43 m | Leergewicht 2.355 kg, zul. Gesamtmasse 2.905 kg | Kurstraße 5, Remise, Tor 3 |
 
-**Elf Fahrzeuge:** sechs Autos, drei Reisemobile und Camper, der Kaffeewagen und ein Motorrad im Aufbau; dazu die beiden Rennwagen in Kapitel 4, die den Teams gehören.
+**Dreizehn Fahrzeuge:** acht Autos, drei Reisemobile und Camper, der Kaffeewagen und ein Motorrad im Aufbau; dazu die beiden Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -141,6 +143,24 @@ dokumentart: kanon
 
 - **Motor:** luftgekühlter Zweizylinder-Reihenmotor mit 649 cm³, Viergang.
 - **Besonderheiten:** Peadars Motorrad, das er sich mit 28 gekauft hat; Cilian baut es auf dem alten Rahmen zum Café-Racer um. Es steht unter einer Plane in der Werkstattecke der Scheune und ist nicht zugelassen.
+
+### Senara O'Halloran
+
+#### Shelby · Shelby GT500 Fastback · 1967 · Kurstraße 5, Remise
+
+- **Antrieb:** V8 mit 428 cu in (7,0 l), „Police Interceptor“, zwei Vierfachvergaser von Holley, 355 PS (265 kW, SAE brutto) bei 5.400/min, 569 Nm bei 3.200/min; Viergang-Schaltgetriebe Top Loader, Hinterradantrieb, Achse 3,50 : 1.
+- **Maße und Massen:** 4.740 × 1.801 × 1.311 mm, Radstand 2.743 mm, Wendekreis rund 11,3 m; Leergewicht rund 1.490 kg; Tank rund 60 l.
+- **Ausführung:** Nightmist Blue, Innenraum Parchment mit Holzlenkrad und Holzdekor; vorn Scheiben-, hinten Trommelbremsen.
+- **Stellplatz:** Remise der Villa, Tor 4, der östliche Platz am nächsten zum Tor; Stellplatz rund 3,25 × 7 m, Bogentor 2,6 m breit.
+- **Besonderheiten:** Séarlas O'Halloran hat ihn 1967 mit achtzehn neu gekauft und Senara 2019 zum achtzehnten Geburtstag geschenkt. Er fährt mit H-Saisonkennzeichen von April bis Oktober; im Winter steht er abgedeckt in der Remise. Gaëtan Renaud stellt ihn ein und wartet ihn, jedes Frühjahr eine Woche lang. Gefahren wird er nur von Senara.
+
+#### RS 5 · Audi RS 5 Limousine e-hybrid quattro · 2026 · Kurstraße 5, Remise
+
+- **Antrieb:** 2,9-l-V6 mit Biturbo, 375 kW (510 PS) und 600 Nm, dazu ein Elektromotor im Achtgang-tiptronic mit 130 kW (177 PS); Systemleistung 470 kW (639 PS), 825 Nm; quattro; Batterie 25,9 kWh brutto (22,0 kWh netto), elektrisch 75 bis 84 km nach WLTP; 0–100 km/h in 3,6 s, Höchstgeschwindigkeit 250 km/h (abgeregelt).
+- **Maße und Massen:** 4.896 × 1.952 × rund 1.430 mm (mit Spiegeln 2.099 mm breit), Radstand 2.903 mm; Leergewicht 2.355 kg, zul. Gesamtmasse 2.905 kg.
+- **Ausführung:** Progressivrot Metallic, Leder Schwarz mit Expressrot.
+- **Stellplatz:** Remise der Villa, Tor 3, mit Wallbox an der Rückwand; mit Spiegeln bleiben im Bogentor rund 25 cm je Seite.
+- **Besonderheiten:** Wagen der Eltern; Mághnus fährt ihn ruhig und vorschriftsmäßig. Sobald es schneit, fährt ihn Senara und nennt ihn „die Familienkutsche“.
 
 ---
 

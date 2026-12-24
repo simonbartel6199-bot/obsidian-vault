@@ -29,5 +29,5 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Privates_Netz_Firbrook#7 · Umfeld der Gruppe]]
-- [[Privates_Netz_Firbrook_Umfeld#9 · Querverbindungen]]
+- [[Privates_Netz_Firbrook_Umfeld#10 · Querverbindungen]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]

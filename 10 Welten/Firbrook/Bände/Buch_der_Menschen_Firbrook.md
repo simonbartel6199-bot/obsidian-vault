@@ -189,6 +189,8 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.4.*
 
+**Ophélie Marchal (26), Gesellin der Zimmerei Colin** — lernte bis 2019 Zimmerin, ging drei Jahre und einen Tag auf die Walz und fing 2022 bei Tiziana Colin an; baut Dachstühle, Fachwerk und Blockbau. Wohnt in einer Dachwohnung über einer Werkstatt. Mittwochabends beim Yoga im Studio am Kurpark mit Senara O'Halloran (Vollprofil). Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Ophélie Marchal|Kurzprofile Umfeld Senara O'Halloran]].
+
 ### Am Speicherufer
 
 *Speicher mit Ladeluken, Ateliers, Cafés am Wasser*
@@ -391,6 +393,8 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Modell. Daly spielt auf der Brücke, die Russo malt. Lambert angelt vor der Kneipe von Desjardins. Rioux gießt die Blumen über Bairds Werkstatt, und Baird hat ihr den Stock für die Kanne gebaut.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.3.*
+
+**Theodore Blackie (25), Erzieher in der Kita am Feldrand** — lange Haare, Tattoos an Armen, Beinen und Bauch, schwarze Nägel und immer ein Bandshirt, dazu die fröhlichste Laune im Haus. Seit 2023 in der Kita, im Lager 9 im Thekendienst. Ältester Freund von Senara O'Halloran (Vollprofil). Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Theodore Blackie|Kurzprofile Umfeld Senara O'Halloran]].
 
 ### Im Wohngebiet am Rand
 
@@ -1022,6 +1026,16 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt. Pickering spielt im Pavillon, um den Langley die Beete pflanzt. Marlow schickt die Kurgäste nach dem Bad in die Trinkhalle. Worthington, Stanley und Arm bilden das Team am Westrand; Stanley läuft beim Kurpark-Lauf, den der TV Firbrook 1848 ausrichtet und bei dem Langley mit den Gärtnern hilft.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.4.*
+
+**Senara O'Halloran (25), Servicekraft bei O'Halloran · Bankett & Service** — Vollprofil.
+
+**Mághnus O'Halloran (50), Inhaber von O'Halloran · Bankett & Service** — führt die Firma seit 2010 in vierter Generation und richtet mit ihr die Bälle, Konzerte und Feste der Kur aus. Wohnt mit Bronagh und der Tochter Senara O'Halloran (Vollprofil) in der Villa an der Kurstraße 5 und zieht sonntags vor dem Mittagessen die Standuhr in der Halle auf. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].
+
+**Bronagh O'Halloran (48), Bankett, Küche und Personal bei O'Halloran** — aus Neelville, hat an der Isla-Hochschule Kirchenmusik studiert und trug als Studentin bei O'Halloran die Tabletts. Plant heute Menüs und Einkauf, führt die Küche und teilt die Leute ein; nach jedem großen Fest spielt sie eine halbe Stunde am Flügel im Salon der Villa. Mutter von Senara O'Halloran (Vollprofil). Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Bronagh O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].
+
+**Justin Bannerman (33), Assistent der Geschäftsführung bei O'Halloran** — kam Anfang 2025 aus dem Hotel Le Phare in die Firma, trägt auch sonntags eine Krawatte und läuft morgens seine Runden. Wohnt allein zur Miete in Klosterbrunn; seit dem Sommer 2025 mit Senara O'Halloran (Vollprofil) zusammen. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Justin Bannerman|Kurzprofile Umfeld Senara O'Halloran]].
+
+**Shauna Molloy (26), Barkeeperin in Isabeaus Bar** — steht seit 2021 hinter der Theke im Ostturm des Kurhotels und kennt jeden Whisky im Regal; ihr Lachen ist lauter als die Bar. Kommt aus einer Fischerfamilie der Fischerwiek. Nach den Bällen sitzt Senara O'Halloran (Vollprofil) noch kurz bei ihr. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy|Kurzprofile Umfeld Senara O'Halloran]].
 
 ### An der Ategnatastraße
 

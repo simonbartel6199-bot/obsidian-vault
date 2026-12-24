@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1581,
+ "naechste": 1590,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -1198,7 +1198,7 @@
    "name": "Isabeau Fitz-Néel",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Geschichte/Isabeau Fitz-Néel.md",
    "geburtsjahr": null,
-   "zeit": "1253–1934 (Jahreszahlen in den Fundstellen)",
+   "zeit": "1253–2021 (Jahreszahlen in den Fundstellen)",
    "rolle": "Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen, hat schon zwei Bergrennen gewonnen und ist die erste Fra",
    "status": "aktiv",
    "seit": "2026-12-03"
@@ -15837,6 +15837,96 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Inhaberin des Studios am Kurpark; Kurviertel"
+  },
+  {
+   "id": "FB-P-01581",
+   "seit": "2026-12-24",
+   "name": "Gaëtan Renaud",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gaëtan Renaud.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Mechaniker; Hintergassen"
+  },
+  {
+   "id": "FB-P-01582",
+   "seit": "2026-12-24",
+   "name": "Séarlas O'Halloran",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Séarlas O'Halloran.md",
+   "geburtsjahr": 1949,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Inhaber von O'Halloran bis 2010; Gassen"
+  },
+  {
+   "id": "FB-P-01583",
+   "seit": "2026-12-24",
+   "name": "Ophélie Marchal",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ophélie Marchal.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gesellin der Zimmerei Colin; In den Gassen"
+  },
+  {
+   "id": "FB-P-01584",
+   "seit": "2026-12-24",
+   "name": "Theodore Blackie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Theodore Blackie.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Erzieher in der Kita am Feldrand; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01585",
+   "seit": "2026-12-24",
+   "name": "Senara O'Halloran",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Senara O'Halloran.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Servicekraft bei O'Halloran · Bankett & Service; Kurviertel"
+  },
+  {
+   "id": "FB-P-01586",
+   "seit": "2026-12-24",
+   "name": "Mághnus O'Halloran",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mághnus O'Halloran.md",
+   "geburtsjahr": 1976,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Inhaber von O'Halloran · Bankett & Service; Kurviertel"
+  },
+  {
+   "id": "FB-P-01587",
+   "seit": "2026-12-24",
+   "name": "Bronagh O'Halloran",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bronagh O'Halloran.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bankett, Küche und Personal bei O'Halloran; Kurviertel"
+  },
+  {
+   "id": "FB-P-01588",
+   "seit": "2026-12-24",
+   "name": "Justin Bannerman",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Justin Bannerman.md",
+   "geburtsjahr": 1993,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Assistent der Geschäftsführung bei O'Halloran; Kurviertel"
+  },
+  {
+   "id": "FB-P-01589",
+   "seit": "2026-12-24",
+   "name": "Shauna Molloy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Shauna Molloy.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Barkeeperin in Isabeaus Bar; Kurviertel"
   }
  ],
  "weltjahr": 2026,
