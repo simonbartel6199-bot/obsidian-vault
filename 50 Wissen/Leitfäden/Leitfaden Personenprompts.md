@@ -13,7 +13,7 @@ Vollprofil**, Kapitel II) und Kleiderschrank-Dokumente mit Frisuren und Inventar
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -32,7 +32,7 @@ Vollprofil**, Kapitel II) und Kleiderschrank-Dokumente mit Frisuren und Inventar
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt auch im Bild.
@@ -365,7 +365,7 @@ sie führt. So beschreibt jeder Prompt dieselben Stücke, die auch in den Szenen
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Prompt ist fertig, wenn er alle sechs Bausteine in fester Reihenfolge hat, nur
 Sichtbares nennt und die Checkliste ganz erfüllt.

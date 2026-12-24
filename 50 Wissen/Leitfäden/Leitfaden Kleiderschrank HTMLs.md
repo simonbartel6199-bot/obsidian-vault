@@ -6,7 +6,7 @@ Dieser Leitfaden beschreibt den Arbeitsablauf, um aus dem Kleiderschrank-Dokumen
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -26,7 +26,7 @@ Dieser Leitfaden beschreibt den Arbeitsablauf, um aus dem Kleiderschrank-Dokumen
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt auch im Bild.
@@ -200,7 +200,7 @@ Szenen dieselben Stücke meinen.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Die Seite ist fertig, wenn jedes Stück in genau einer Karte steht, keine Kombination und
 keine Szene doppelt ist und die Validierung aus Schritt 9 ganz erfüllt ist.

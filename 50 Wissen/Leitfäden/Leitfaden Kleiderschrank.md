@@ -1,6 +1,6 @@
 # Leitfaden Kleiderschrank
 
-**Zweck dieses Dokuments:** *(Entwurf)* festlegen, wie aus Bildmaterial einer Figur ihr
+**Zweck dieses Dokuments:** festlegen, wie aus Bildmaterial einer Figur ihr
 Kleiderschrank-Dokument entsteht — Stilbeschreibung, Farbpalette und das Inventar aller
 Stücke.
 
@@ -12,7 +12,7 @@ Kleiderschrank HTMLs).
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -33,7 +33,7 @@ Kleiderschrank HTMLs).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt auch im Bild.
@@ -327,7 +327,7 @@ C6a).
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Kleiderschrank ist fertig, wenn er freigegeben ist, jede Behauptung der
 Stilbeschreibung im Inventar belegt ist, die Checkliste ganz erfüllt ist und die
