@@ -252,7 +252,7 @@ Ausschnitte der Detailpläne markiert und nummeriert sind.
 größer gezeigt werden muss — dann steht der abweichende Maßstab im Kommentar und an der
 Leiste.
 
-## 11a · In der Weltdatenbank *(Entwurf)*
+## 11a · In der Weltdatenbank
 
 **Die Weltdatenbank liest die Pläne über ihre Skripte und Quelltexte.** Der Plan bleibt
 maßgeblich; was die Datenbank daraus liest, ist eine Abschrift. Bei Widerspruch zwischen
@@ -291,8 +291,8 @@ danach wird die Datenbank neu gebaut, und die Prüfung der Pläne läuft.
 - [ ] Wurde nach der Änderung gerendert und angesehen?
 - [ ] Wurden Artefakte geprüft statt übernommen?
 - [ ] Ist überall die grünere, erhaltenere Variante gewählt worden?
-- [ ] Hat jedes Element mit Bedeutung seinen Kommentar, und gibt jedes Grundrissskript mit `--liste` seine Räume aus? *(Entwurf)*
-- [ ] Ist die Datenbank neu gebaut, und läuft die Prüfung der Pläne ohne Fehler? *(Entwurf)*
+- [ ] Hat jedes Element mit Bedeutung seinen Kommentar, und gibt jedes Grundrissskript mit `--liste` seine Räume aus?
+- [ ] Ist die Datenbank neu gebaut, und läuft die Prüfung der Pläne ohne Fehler?
 
 ---
 
@@ -304,5 +304,4 @@ Plangattungen, den doppelt geführten Maßstab mit Standardmaßstäben je Gattun
 Standardpalette mit Aufnahmeregel, Nordpfeil, Maßstabsleiste, Schriften und Legende,
 Türen mit Schwenkbogen, Geschosse und Dachschrägen, Flächen aus der Geometrie, den
 Abgleich zwischen Plänen, die gemeinsame Änderung beider Fassungen, das Rendern nach
-jeder Änderung, die Detailserien, die Formen, in denen die Weltdatenbank die Pläne liest
-*(Entwurf)*, und eine Checkliste.
+jeder Änderung, die Detailserien, die Formen, in denen die Weltdatenbank die Pläne liest, und eine Checkliste.

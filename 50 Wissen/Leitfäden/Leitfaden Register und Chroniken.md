@@ -153,8 +153,8 @@ Nachrichtenprotokoll:
 | Feld | |
 |---|---|
 | **Zeit** | wann gesendet, nicht wann gelesen |
-| **Absender** | wer sendet *(Entwurf)* |
-| **Empfänger** | Einzelverbindung oder Gruppe *(Entwurf: getrennt statt „Von → An“)* |
+| **Absender** | wer sendet |
+| **Empfänger** | Einzelverbindung oder Gruppe |
 | **Wo** | der Kanal |
 | **Inhalt** | eine Zeile, gekürzt — nicht der volle Wortlaut |
 
@@ -167,7 +167,7 @@ Story-Chat bereits Geschriebenes wird nicht geändert.
 
 **Chroniken entstehen im Story-Chat** und werden dort fortgeschrieben.
 
-## 6a · In der Weltdatenbank *(Entwurf)*
+## 6a · In der Weltdatenbank
 
 **Jedes Register und jede Chronik wird von der Weltdatenbank gelesen** (Leitfaden
 Worldbuilding, Abschnitt 3a). Gelesen werden die Tabellenzeilen unter der Kopfzeile;
@@ -209,7 +209,7 @@ Lesestelle in der Datenbank.
 - [ ] Hat jeder Termin eine der vier Arten, und ist die Formel der Normalfall?
 - [ ] Nennt jeder Chronikeintrag Datum, Beteiligte und berührte Dokumente?
 - [ ] Steht in der Chronik nur, was im Text steht?
-- [ ] Halten Spaltenköpfe, Datum, Uhrzeit und Kapitel die Form aus 6a ein? *(Entwurf)*
+- [ ] Halten Spaltenköpfe, Datum, Uhrzeit und Kapitel die Form aus 6a ein?
 
 ---
 
@@ -221,4 +221,4 @@ Eintragsregeln als Kurzfassung im Kopf jedes Registers, die sammelnden Register 
 Gliederung nach Suchlogik und Feldern je Eintrag, die speisenden Register, die offenen
 Punkte mit Streichregel, das Terminregister mit vier Terminarten und der Formel als
 Normalfall, die Chroniken mit Pflichtverweis auf berührte Dokumente, die Formen, in denen die
-Weltdatenbank Register und Chroniken liest *(Entwurf)*, und eine Checkliste.
+Weltdatenbank Register und Chroniken liest, und eine Checkliste.

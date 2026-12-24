@@ -228,7 +228,7 @@ Sorge oder Hoffnung auftaucht.
 | politische Verhältnisse | öffentliches Netz |
 | Ereignisse aus Geschichten | Chronik |
 
-## 10a · In der Weltdatenbank *(Entwurf)*
+## 10a · In der Weltdatenbank
 
 **Die Zahlen der Gesellschaftsstruktur kommen über das Zahlenregister in die Datenbank.**
 Jede Zahl aus den sechs Kapiteln, die auch anderswo steht, hat eine Zeile im
@@ -254,7 +254,7 @@ zugeordnet wird.
 - [ ] Sind Preise als Spannen angegeben?
 - [ ] Blickt Kapitel 6 tatsächlich in die Zeit?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Hat jede Zahl, die auch anderswo steht, ihre Zeile im Zahlenregister? *(Entwurf)*
+- [ ] Hat jede Zahl, die auch anderswo steht, ihre Zeile im Zahlenregister?
 
 ---
 
@@ -266,4 +266,4 @@ Lesearbeit vor dem Schreiben und den späten Entstehungszeitpunkt, Umfangsrichtw
 sechs Kapitel von den Zahlen über Raum, Arbeit, Herkunft und Wohnen bis zu den
 Generationen, die Pflichttabellen mit Summenzeilen und Kaskadenpflicht, die eigenen
 Abschnitte für Gruppen mit eigener Geschichte, den Weg der Zahlen über das Zahlenregister
-in die Weltdatenbank *(Entwurf)* und eine Checkliste.
+in die Weltdatenbank und eine Checkliste.

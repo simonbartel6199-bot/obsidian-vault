@@ -143,7 +143,7 @@ Name mit **(5)** ist für Lebende gesperrt, mit **(h5)** für die Geschichte.
 ist, zählt er als Nachtrag am Namen mit, damit kein vergebener Name frei erscheint. Ist die
 Person angelegt, entfällt der Nachtrag.
 
-### In der Weltdatenbank *(Entwurf)*
+### In der Weltdatenbank
 
 | Teil | Wo und wie |
 |---|---|
@@ -209,7 +209,7 @@ von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 - [ ] Ist ein gleicher Nachname ohne Verwandtschaft vermerkt?
 - [ ] Stimmt die Mischung regional zu überregional?
 - [ ] Wurde das Register nach dem Anlegen neu erzeugt?
-- [ ] Trägt das erzeugte Register im Kopf `dokumentart: register`? *(Entwurf)*
+- [ ] Trägt das erzeugte Register im Kopf `dokumentart: register`?
 
 ---
 
@@ -222,4 +222,4 @@ gleichnamigen Trägern, ein Name je Zusammenhang und voller Name eindeutig, den 
 Sondergruppen, den Zähler aus der Namensdatenbank, getrennt für Lebende und Geschichte,
 mit Sperre bei fünf, die eigene Namensdatenbank jeder Welt, den Vergabeweg in sechs
 Schritten mit der Datenbank, die erzeugte Zahlentabelle, Vorrat, Vergabe und Register in
-der Weltdatenbank *(Entwurf)* und eine Checkliste.
+der Weltdatenbank und eine Checkliste.

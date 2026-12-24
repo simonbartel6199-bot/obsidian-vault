@@ -63,7 +63,7 @@ geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
 
 ## 1 · Regelwerk und Kanon
 
-| Art | Beantwortet | Beispiele | `dokumentart` *(Entwurf)* |
+| Art | Beantwortet | Beispiele | `dokumentart` |
 |---|---|---|---|
 | **Regelwerk** | Wie wird etwas gemacht? | allgemeine Leitfäden (Worldbuilding, Dokumenttypen, Storytelling) und Fachleitfäden zu einzelnen Gegenständen | `leitfaden` (in einer Welt) |
 | **Kanon** | Wie ist die Welt? | Ortsbände, Organisationsbände, Personenprofile, Pläne, Register | `kanon`, `entwurf`; Register `register` |
@@ -137,7 +137,7 @@ Jeder Leitfaden hat dieselbe Reihenfolge:
 4. **Nummerierte Abschnitte** im Muster `## 1 · Titel`, thematisch sortiert, nicht chronologisch
 5. **Glossar**, wenn der Leitfaden eigene Begriffe einführt
 6. **In der Weltdatenbank**, bei jedem Leitfaden eines Dokumenttyps: welche Formen die
-   Datenbank liest und was sie daraus macht *(Entwurf)*
+   Datenbank liest und was sie daraus macht
 7. **Checkliste** am Ende, wenn er beim Schreiben laufend angewendet wird
 8. **`## Fertig`** mit einer Zusammenfassung dessen, was der Leitfaden abdeckt
 
@@ -200,7 +200,7 @@ oder Nein beantwortbar sind.
 gegen ihn gehalten. Gefundene Fehler werden benannt und behoben. Findet sich nichts,
 wird das Ergebnis der Prüfung nicht in den Chat geschrieben.
 
-**Prüfung durch die Datenbank:** *(Entwurf)* Lässt sich ein Verstoß an den Daten der Welt
+**Prüfung durch die Datenbank:** Lässt sich ein Verstoß an den Daten der Welt
 erkennen (Zahl, Name, Adresse, Zeit, Fläche), bekommt die Regel eine Prüfung in der
 Selbstprüfung der Weltdatenbank, und der Leitfaden nennt sie.
 
@@ -308,8 +308,8 @@ formuliert** und wird überarbeitet, nicht wiederholt.
 - [ ] Ist die Vorrangordnung eingehalten, oder widerspricht er einem höherrangigen Leitfaden?
 - [ ] Ist jede bewusste Ausnahme im Dokument vermerkt und im Ausnahmenregister eingetragen?
 - [ ] Sind Schwellen beziffert, wo ein Wert bestimmbar ist?
-- [ ] Nennt der Leitfaden eines Dokumenttyps im Abschnitt „In der Weltdatenbank“ die Formen, die die Datenbank liest? *(Entwurf)*
-- [ ] Hat jede Regel, deren Verstoß an den Daten erkennbar ist, eine Prüfung in der Datenbank? *(Entwurf)*
+- [ ] Nennt der Leitfaden eines Dokumenttyps im Abschnitt „In der Weltdatenbank“ die Formen, die die Datenbank liest?
+- [ ] Hat jede Regel, deren Verstoß an den Daten erkennbar ist, eine Prüfung in der Datenbank?
 - [ ] Steht am Ende ein `## Fertig` mit einer Zusammenfassung des Inhalts?
 
 ---
@@ -320,6 +320,6 @@ Der Leitfaden für Regelwerke ist vollständig — der Grundsatz, dass die Welt 
 darf als die Realität, die Abgrenzung von Regelwerk, Kanon und
 Ablage, die Vorrangordnung aller Quellen und die Dokumentation bewusster Ausnahmen, der feste Aufbau eines Leitfadens, die
 Formulierung prüfbarer Regeln mit Beispielen und Gegenbeispielen, Prüfbarkeit und
-Selbstprüfung samt Prüfung durch die Weltdatenbank *(Entwurf)*, das Verbot negativer Verweise und mitgeführter Historie, die Regel
+Selbstprüfung samt Prüfung durch die Weltdatenbank, das Verbot negativer Verweise und mitgeführter Historie, die Regel
 gegen Wiederholung, das Verfahren bei Widersprüchen, der siebenstufige Weg zu einem
 neuen Leitfaden, Sprache und Form, Pflege und eine Checkliste vor dem Fertigstellen.
