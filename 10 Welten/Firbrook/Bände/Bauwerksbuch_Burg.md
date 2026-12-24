@@ -595,15 +595,15 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Keller (−3,5–0 m · Kreuzgratgewölbe auf zwei Säulen) | Kellerhals | Mitte **33,5** | Mitte **10,3** |
 | Keller (−3,5–0 m · Kreuzgratgewölbe auf zwei Säulen) | Treppe, 20 Stufen | **10,1–11,3** | **4,1–9,5** |
 | Keller (−3,5–0 m · Kreuzgratgewölbe auf zwei Säulen) | Treppe, 9 Stufen | **32–35** | **8–9,6** |
-| Keller (−3,5–0 m · Kreuzgratgewölbe auf zwei Säulen) | Türen (Angel, Breite) | 12/4 (1) · 8,2/8 (1) · 8,2/3 (1) · 32/8 (1,4) | |
+| Keller (−3,5–0 m · Kreuzgratgewölbe auf zwei Säulen) | Türen (Angel, Breite) | 12/2,9 (1) · 8,2/8 (1) · 8,2/3 (1) · 32/8 (1,4) | |
 | Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Gaststube 19 × 10 m · ca. 120 Plätze | **12–31** | **1–11** |
 | Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Eingang vom Vorburghof | Mitte **16,4** | Mitte **12,6** |
 | Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Küche (modern) | **1–8,2** | **1–6** |
 | Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | WC Damen | **4,8–8,2** | **7,85–11** |
-| Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Lieferung | Mitte **−1,6** | Mitte **3,6** |
-| Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Terrasse unter den Kastanien | Mitte **−3** | Mitte **9,2** |
+| Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Lieferung | Mitte **−1,6** | Mitte **2,6** |
+| Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Terrasse unter den Kastanien | Mitte **−3** | Mitte **11,6** |
 | Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Treppe, 24 Stufen | **10,1–11,3** | **3–9,5** |
-| Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Türen (Angel, Breite) | 12/9,8 (1) · 12/1,2 (1) · 17,2/11 (1,6) · 8,5/3 (0,9) · 8,5/6,4 (1) · 7,4/7,6 (0,9) · 3,6/7,6 (0,9) · 1/3 (1,2) | |
+| Erdgeschoss (0–4,2 m · Gaststube, Küche, Toiletten) | Türen (Angel, Breite) | 12/10,6 (1) · 12/1,2 (1) · 17,2/11 (1,6) · 8,5/3 (0,9) · 8,5/6,4 (1) · 7,4/7,6 (0,9) · 3,6/7,6 (0,9) · 1/2 (1,2) | |
 | Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Saal der Schenke 19,6 × 11,3 m · Feste bis 80 Gäste | **12–31,65** | **0,35–11,65** |
 | Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Büro des Wirts | **0,35–8,2** | **0,35–5,85** |
 | Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Personal: Umkleide, Pausenraum | **0,35–8,2** | **6,2–11,65** |
@@ -611,7 +611,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Erker zum Vorburghof | Mitte **22** | Mitte **13,4** |
 | Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Treppe, 24 Stufen | **10,1–11,3** | **3–9,5** |
 | Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Treppe, 14 Stufen | **−1,2–0** | **6,6–11,2** |
-| Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Türen (Angel, Breite) | 12/9,6 (1) · 8,5/3 (0,9) · 8,5/9,4 (0,9) · 0,35/9 (1,2) | |
+| Obergeschoss (Fachwerk) (4,2–8,0 m · Saal, Büro, Personal) | Türen (Angel, Breite) | 12/10,6 (1) · 8,5/3 (0,9) · 8,5/9,4 (0,9) · 0,35/9 (1,2) | |
 | Dach (8–15 m · Dachboden, Lager) | Satteldach, Moselschiefer, ~49°, First 15 m | Mitte **16** | Mitte **6,6** |
 | Dach (8–15 m · Dachboden, Lager) | Schleppgauben | Mitte **16** | Mitte **10,6** |
 
@@ -627,7 +627,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Treppe | **1,2 m**, unter der Treppe des Erdgeschosses | Sandsteinstufen | Bruchstein | Tonne | Handlauf aus Eisen, Laternen |
 | Lager und Technik | **ca. 6,2 × 4,6 m**, Seite zum Vorburghof | Estrich | gekalkt | Tonne | modern: Heizung, Wasser, Regale |
 | Kühlräume | **ca. 6,2 × 4,6 m**, Seite zur Mauer | Fliesen | gekachelt | Tonne | modern: Kühlzellen für Küche und Schank |
-| Kellerhals | **1,5 m**, am Nordostgiebel | Sandsteinstufen | Quader | schräge Klappe aus Eiche | Anlieferung der Fässer, zweiter Rettungsweg |
+| Kellerhals | **1,6 m**, am Nordostgiebel | Sandsteinstufen | Quader | schräge Klappe aus Eiche | Anlieferung der Fässer, zweiter Rettungsweg |
 
 **Erdgeschoss, 0–4,2 m.**
 
@@ -653,7 +653,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 
 **Dach, 8–15 m.** Dachstuhl aus Eiche mit Kehlbalken und stehendem Stuhl, ein Lager für Tafeln, Bänke und Schmuck der Feste; **sechs** Schleppgauben, je **drei** auf jeder Seite. Nicht öffentlich.
 
-**Terrasse.** Am Südwestgiebel zum Vorburghof, **ca. 6 × 5,6 m** unter den **zwei** Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für **ca. 40** Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
+**Terrasse.** Am Südwestgiebel zum Vorburghof, **ca. 6 × 5,6 m** unter den **zwei** Kastanien: Kalksteinpflaster, Tische und Bänke aus Eiche für **ca. 30** Gäste, Laternen an den Stämmen; im Advent ein Glühweinstand.
 
 **Wege.** Gäste kommen vom Vorburghof durch das Portal direkt in die Gaststube; vom Flur gehen Treppe, Toiletten und Küche ab. Die Lieferung läuft über die Tür am Südwestgiebel in die Küche, die Fässer über den Kellerhals. Zweite Rettungswege: im Keller der Kellerhals, im Erdgeschoss Portal und Lieferungstür, im Obergeschoss die Außentreppe aus Eiche an der Südwestseite hinab zur Terrasse.
 
@@ -2346,7 +2346,7 @@ Burgschenke und Turmcafé haben eigene Zeiten; Zwinger, Hof und Kapelle sind tag
 | Betrieb | Ort | Umfang |
 |---|---|---|
 | Museum | Kernburg, Tore, Marstall, Kapelle, Festsaal | **14** Stationen (4.1), Laden in der Museumskasse |
-| Burgschenke | Vorburghof (3.5) | Gaststube **ca. 120**, Saal **80**, Weinkeller **ca. 40**, Terrasse **ca. 40** Plätze |
+| Burgschenke | Vorburghof (3.5) | Gaststube **ca. 120**, Saal **80**, Weinkeller **ca. 40**, Terrasse **ca. 30** Plätze |
 | Turmcafé | Wohnturm 6 (3.15) | **ca. 32** Plätze, eigene Konditorei |
 | Kochschule | Wohnturm 4 (3.13) | Backstube und Lehrküche für **16** |
 | Gästezimmer und Brautsuite | Wohnturm 4 (3.13) | **vier** Zimmer, Salon, Brautsuite |

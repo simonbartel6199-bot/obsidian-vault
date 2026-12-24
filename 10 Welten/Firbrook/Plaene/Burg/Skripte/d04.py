@@ -4,7 +4,7 @@
 # y = 0 zur inneren Mauer (Südosten), y = 12 zum Vorburghof (Nordwesten); x = 0 am Nordostgiebel (im Plan rechts).
 from lib import *
 W,H=88,46
-S=MSheet(W,H,'ST-34 Burg · D04 Burgschenke · Grundrisse aller Geschosse, möbliert (Entwurf)')
+S=MSheet(W,H,'ST-34 Burg · D04 Burgschenke · Grundrisse aller Geschosse, möbliert')
 def lab(t,sub,x=16): S.geschoss(t); S.txt(x,-1.4,t,12,bold=True); S.txt(x,-2.4,sub,8,C['t2'])
 def outer(t=1.0):
     S.wall(0,0,32,t); S.wall(0,12-t,32,t); S.wall(0,0,t,12); S.wall(32-t,0,t,12)
@@ -104,4 +104,4 @@ S.txt(16,6.6,'Satteldach, Moselschiefer, ~49°, First 15 m',8); S.txt(16,10.6,'S
 lab('Dach','8–15 m · Dachboden, Lager')
 S.at(52,6); S.north(85,42,31); S.scale(52,1.0)
 S.txt(3,1.1,'Lokale Achse: Langseite nach Nordnordosten (rechts), Vorburghof oben (Nordwesten)',8,C['t2'],ha='left')
-S.save('Burg_Detail_04_Burgschenke','ST-34 Burg, D04 Burgschenke, Keller, EG, OG, Dach, möbliert, 1:50, 1 m = 30 px (Entwurf). Palette Leitfaden Pläne.')
+S.save('Burg_Detail_04_Burgschenke','ST-34 Burg, D04 Burgschenke, Keller, EG, OG, Dach, möbliert, 1:50, 1 m = 30 px. Palette Leitfaden Pläne.')
