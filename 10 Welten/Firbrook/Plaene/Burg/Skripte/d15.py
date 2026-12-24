@@ -38,7 +38,7 @@ S.line([(1,3.5),(9,3.5)],lw=0.6,ls='--'); S.line([(3.0,3.5),(3.0,7.5)],lw=0.6,ls
 opening(4.0,0,2.0,1.0); S.door(4.0,1.0,1.0,0,1); S.door(6.0,1.0,1.0,180,-1); S.txt(5,-0.6,'Südportal mit Tympanon',6,C['t2'])
 opening(9,1.5,1.0,1.0); S.door(9,1.5,1.0,90,-1); S.txt(11.6,2.0,'Pforte',5)   # schlägt nach außen auf, sonst in die Wendelstiege
 S.circ(6.9,2.2,0.8,C['holz'],z=6,rolle='hind',name='Wendeltreppe'); S.zugang('Wendelstiege',7.9,3.1); S.txt(6.9,2.2,'Stiege',4)   # Südostecke, so weit von der Pforte, dass man vor ihr stehen kann
-win_lr((1.6,5.3,9.3),'W'); win_lr((1.6,5.3,9.3),'O'); turret(); opening(8.9,14.4,1.0,0.9)
+win_lr((1.6,5.3,9.3),'W'); win_lr((1.6,5.3,9.3),'O'); turret(); opening(8.0,15.6,1.2,0.6); S.zugang('Treppentürmchen',7.6,15.9)   # Zugang aus dem Chor (Simon 24.12.2026: das Sinnvollste)
 for p in ((-2.6,-1.4),(12.6,-1.4)): S.circ(p[0],p[1],1.2,C['baum'],z=3)
 S.txt(5,-1.5,'',5); S.txt(13.8,-1.4,'Eibe',5,ha='left')
 lab('Erdgeschoss','0–12 m · Schiff, Chor im Turm · Station 13')
@@ -69,7 +69,7 @@ lab('Turmkammer','12–16 m · Sakristei, nicht öffentlich')
 # ---------- 4 Glockenstube ----------
 S.at(63,9); ring(TR,3.2,C['holz']); turret(); S.raum_poly('Glockenstube',kreis(3.2)); S.zugang('Treppentürmchen',7.8,15.9)
 for a in (45,135,225,315): r=math.radians(a); S.ax.add_patch(Rectangle((TX+3.6*math.cos(r)-0.6+63,TY+3.6*math.sin(r)-0.6+9),1.2,1.2,fc=C['papier'],ec=C['kontur'],lw=0.5,zorder=6))
-S.mob('Glockenstuhl aus Eiche',3.0,14.4,4.0,2.2,C['holzd'],hoch=True,a=0.7,z=6); S.circ(4.1,15.5,0.4,'#b08a3a',z=6.5); S.circ(6.0,15.5,0.25,'#b08a3a',z=6.5);   # Glocken Ø 0,8 und 0,5 m S.txt(5,13.6,'Glockenstuhl, zwei Glocken',4.5)
+S.mob('Glockenstuhl aus Eiche',3.0,14.4,4.0,2.2,C['holzd'],hoch=True,a=0.7,z=6); S.circ(4.1,15.5,0.4,'#b08a3a',z=6.5); S.circ(6.0,15.5,0.25,'#b08a3a',z=6.5); S.txt(5,13.6,'Glockenstuhl, zwei Glocken',4.5)   # Glocken Ø 0,8 und 0,5 m
 lab('Glockenstube','16–22 m · Schallarkaden')
 
 # ---------- 5 Dach ----------

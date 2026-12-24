@@ -1,7 +1,7 @@
 # ST-34 Burg · Plan-Skript. Aufruf im Ordner Plaene/Burg/Skripte: python3 d05.py (braucht lib.py); schreibt SVG und PNG in denselben Ordner.
 from lib import *
 W,H=62,46
-S=Sheet(W,H,'ST-34 Burg · D05 Museumskasse · Grundrisse aller Geschosse, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D05 Museumskasse · Grundrisse aller Geschosse, möbliert')
 def lab(t,sub,x=11): S.geschoss(t); S.txt(x,-1.8,t,12,bold=True); S.txt(x,-2.8,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
 # ---------- Erdgeschoss ----------
@@ -26,7 +26,7 @@ S.mob('Zahltisch',6.0,7.8,1.9,0.8); S.txt(6.9,7.2,'Zahltisch',6)
 S.window(1.6,0,1.4,1.0); S.window(5.8,0,1.4,1.0); S.window(3.0,10,1.4,1.0); S.window(0,4.6,1.4,1.0,False)
 # Kassenhalle
 S.rect(9,4.6,12,5.4,C['holz'],z=2,a=0.18,ec='none'); S.raum_poly('Kassenhalle',[(9,4.6),(18.25,4.6),(18.25,7.75),(21,7.75),(21,10),(9,10)]); S.txt(16.2,8.1,'Kassenhalle 12 × 5,4 m',8,bold=True)
-S.mob('Kassentresen',10.4,5.9,0.8,2.7,C['holzd'])   # beidseits Durchgang zum Laden; S.txt(10.0,7.0,'Kasse',6,rot=90)
+S.mob('Kassentresen',10.4,5.9,0.8,2.7,C['holzd']); S.txt(10.0,7.0,'Kasse',6,rot=90)   # beidseits Durchgang zum Laden
 S.mob('Modell der Burg auf einem Tisch',12.8,5.8,3.0,1.6); S.txt(14.3,6.6,'Burgmodell',6,C['papier'])
 S.mob('Schließfächer im Wandschrank',9.2,9.4,3.4,0.6,hoch=True); S.txt(10.9,8.9,'Schließfächer',6)
 S.stairs(13.0,8.8,1.2,6.2,23,True); S.txt(20.0,9.5,'↑ OG',6)
@@ -72,4 +72,4 @@ lab('Dach','7–13 m · Dachboden, Lager')
 S.at(0,0)
 S.north(57,40,63); S.scale(33,6.0)
 S.txt(33,9.0,'Lokale Achse: Langseite nach Ostnordosten (rechts), Vorburghof unten (Südsüdosten)',8,C['t2'],ha='left')
-S.save('Burg_Detail_05_Museumskasse','ST-34 Burg, D05 Museumskasse, EG, OG, Dach, möbliert, 1:50, 1 m = 30 px (Entwurf). Palette Leitfaden Pläne.')
+S.save('Burg_Detail_05_Museumskasse','ST-34 Burg, D05 Museumskasse, EG, OG, Dach, möbliert, 1:50, 1 m = 30 px. Palette Leitfaden Pläne.')

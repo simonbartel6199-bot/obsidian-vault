@@ -1,7 +1,7 @@
 # ST-34 Burg · Plan-Skript. Aufruf im Ordner Plaene/Burg/Skripte: python3 d01.py (braucht lib.py); schreibt SVG und PNG in denselben Ordner.
 from lib import *
 W,H=82,27
-S=Sheet(W,H,'ST-34 Burg · D01 Torhaus mit Halsgraben und Zugbrücke · Grundrisse aller Geschosse, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D01 Torhaus mit Halsgraben und Zugbrücke · Grundrisse aller Geschosse, möbliert')
 def shell(upper=False):
     # Außenwände: Torwand W 1,8 · Ostwand 1,8 · Südwand 1,4 · Nordwand 2,4 (mit Mauertreppe)
     S.wall(0,0,1.8,16); S.wall(10.2,0,1.8,16); S.wall(1.8,0,8.4,1.4); S.wall(1.8,13.6,8.4,2.4)
@@ -89,4 +89,4 @@ labels('Dach','15,0–23,0 m · Dachboden, nicht öffentlich')
 # Nordpfeil, Maßstab, Legende
 S.north(78.5,22.5,104); S.scale(12,1.0)
 S.txt(30,1.1,'Lokale Achse: Durchfahrt in Fahrtrichtung zum Zwingertor (nach rechts) · Rot: Wehrtechnik · Fallgitter, Mordloch',8,C['t2'],ha='left')
-S.save('Burg_Detail_01_Torhaus','ST-34 Burg, D01 Torhaus, Grundrisse EG, 1. OG, 2. OG, Dach, möbliert, 1:50, 1 m = 30 px (Entwurf). Palette Leitfaden Pläne.')
+S.save('Burg_Detail_01_Torhaus','ST-34 Burg, D01 Torhaus, Grundrisse EG, 1. OG, 2. OG, Dach, möbliert, 1:50, 1 m = 30 px. Palette Leitfaden Pläne.')

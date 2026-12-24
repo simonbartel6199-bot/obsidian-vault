@@ -24,11 +24,11 @@ def tower(t,door=True,top=False):
     if door: opening(3.2,B-t-0.05,1.6,t+0.6); S.door(3.2,B-t,1.6,0,-1)   # Tür aus dem Treppenturm, schlägt in den Raum auf
     else: S.zugang('Treppenturm',4.0,B-t-0.45)
     S.txt(cx+3.2,cy+0.9,'Treppenturm',5,ha='left')
+LAEUFE=[(24,5.6),(24,5.6),(24,5.6),(22,5.2),(22,5.2),(24,5.6),(17,4.1),(17,4.1)]; _k=[0]
 def oak(t,up=True,n=24,l=5.6,lab_=''):
-    x0=t+0.05; y0=2.25; S.stairs(x0,y0,1.0,l,n,False,False)   # Antritt mit 0,75 m Podest
-    a,b=(y0+0.2,y0+l-0.2) if up else (y0+l-0.2,y0+0.2)
-    S.ax.annotate('',xy=(x0+0.5+S.ox,b+S.oy),xytext=(x0+0.5+S.ox,a+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
-    S.txt(x0+1.4,y0+l/2,lab_,4.5,rot=90)
+    """Eichentreppe in zwei Spuren (x 1,45 und 2,45), abwechselnd, damit kein Lauf über dem darunter liegt (Simon 24.12.2026)."""
+    k=_k[0]; _k[0]+=1; S.versetzt(k,LAEUFE,(1.45,2.45),2.25,erst_nord=False,lab=False)
+    S.txt(3.85,2.25+l/2,lab_,4.5,rot=90)
 def chimney(t,ofen=True):   # Schornstein am Nordnordostgiebel, davor der Kachelofen
     S.hind('Schornstein',L-t-0.8,7.0,0.8,2.2,C['stein'])
     if ofen: S.hind('Kachelofen',L-t-2.0,7.1,1.2,2.0,'#6f8f5f',z=6.5)
@@ -105,26 +105,26 @@ lab('2. Obergeschoss','9–13,5 m · Wohnstube, Gang zur Kapelle')
 
 # ---------- 3. OG Eltern ----------
 S.at(82,32); shell(t); tower(t); oak(t,False,22,5.2,'Eichentreppe ↑ 4. OG'); chimney(t); turret()
-wl(2.3,1.2,0.15,5.75); wl(2.45,6.8,4.75,0.15); wl(7.2,1.2,0.15,5.75)   # Bad neben dem Lauf der Eichentreppe
-modern(2.45,1.2,4.75,5.6,'Bad (modern)'); S.door(4.2,6.8,0.8,0,-1); S.raum('Bad',2.45,1.2,4.75,5.6)
-S.raum_poly('Schlafkammer der Eltern',[(1.2,1.2),(2.3,1.2),(2.3,6.95),(7.35,6.95),(7.35,1.2)]+turmpts(t)+[(L-t,B-t),(t,B-t)])
-for n_,x_,y_,w_,h_ in (('Badewanne',2.6,1.35,1.8,0.8),('Dusche',6.1,1.35,1.0,1.0),('Doppelwaschtisch',2.6,4.6,0.6,1.6),('WC',6.4,4.0,0.6,0.7)): S.mob(n_,x_,y_,w_,h_,'#c9d4da',z=6)
+wl(3.45,2.15,0.15,4.8); wl(3.6,6.8,3.6,0.15); wl(7.2,2.15,0.15,4.8); wl(3.45,2.15,3.9,0.15)   # Bad neben den beiden Läufen; davor ein Gang an der Südwand zum Antritt der Treppe
+modern(3.6,2.3,3.6,4.5,'Bad (modern)'); S.door(4.2,6.8,0.8,0,-1); S.raum('Bad',3.6,2.3,3.6,4.5)
+S.raum_poly('Schlafkammer der Eltern',[(1.2,1.2),(7.35,1.2)]+turmpts(t)+[(L-t,B-t),(1.2,B-t),(1.2,2.15),(3.45,2.15),(3.45,6.95),(7.35,6.95),(7.35,2.15),(1.2,2.15)])
+for n_,x_,y_,w_,h_ in (('Badewanne',3.75,2.45,1.8,0.8),('Dusche',6.1,2.45,1.0,1.0),('Doppelwaschtisch',3.65,4.4,0.5,1.6),('WC',6.4,4.0,0.6,0.7)): S.mob(n_,x_,y_,w_,h_,'#c9d4da',z=6)
 room(7.6,10.2,'Schlafkammer der Eltern',5); S.mob('Himmelbett',5.0,7.8,2.2,2.0,hoch=True,bett=2,z=6); S.txt(6.1,8.8,'Himmel-\nbett',4.5,C['papier'])
-S.mob('Truhe',2.6,7.3,1.4,0.6,C['holzd'],z=6); S.mob('Truhe',8.2,10.1,1.4,0.6,C['holzd'],z=6); S.txt(3.3,8.2,'Truhe',4.5)
+S.mob('Truhe',1.3,8.9,1.4,0.6,C['holzd'],z=6); S.mob('Truhe',8.2,10.1,1.4,0.6,C['holzd'],z=6); S.txt(2.0,9.8,'Truhe',4.5)
 S.mob('Kleiderschrank',10.2,9.4,0.6,1.4,C['holzd'],hoch=True,z=6); S.mob('Sessel (Lesenische)',11.3,0.0,0.7,0.7,C['rot'],z=6.7)
 for f,p in (('O',8.6),('W',8.2),('N',3.0),('S',3.4)): win(f,p,1.2,t)
 lab('3. Obergeschoss','13,5–17,5 m · Eltern, Bad')
 
 # ---------- 4. OG Kinder ----------
 S.at(4,8); shell(t); tower(t); oak(t,True,22,5.2,'Eichentreppe ↑ 5. OG'); chimney(t); turret()
-wl(6.1,1.2,0.15,9.6); wl(2.35,1.2,0.15,3.0); wl(2.5,4.2,3.6,0.15)   # Kinderbad neben dem Lauf der Eichentreppe
+wl(6.1,1.2,0.15,9.6); wl(3.45,1.2,0.15,3.0); wl(3.6,4.2,2.5,0.15)   # Kinderbad neben den Läufen der Eichentreppe
 room(4.2,9.8,'Spielstube',5); room(9.0,9.8,'Kinderkammer',5); room(9.0,3.6,'Kinderkammer',5)
-modern(2.5,1.2,3.6,3.0,'Kinderbad\n(modern)'); S.raum('Kinderbad',2.5,1.2,3.6,3.0)
-S.raum_poly('Spielstube',[(1.2,1.2),(2.35,1.2),(2.35,4.35),(6.1,4.35),(6.1,10.8),(1.2,10.8)])
+modern(3.6,1.2,2.5,3.0,'Kinderbad\n(modern)'); S.raum('Kinderbad',3.6,1.2,2.5,3.0)
+S.raum_poly('Spielstube',[(1.2,1.2),(3.45,1.2),(3.45,4.35),(6.1,4.35),(6.1,10.8),(1.2,10.8)])
 S.raum('Kinderkammer 1',6.25,5.75,4.55,5.05); S.raum_poly('Kinderkammer 2',[(6.25,1.2)]+turmpts(t)+[(L-t,5.6),(6.25,5.6)])
 S.mob('Kinderbett',6.5,6.1,2.0,0.9,bett=1,z=6); S.mob('Schrank',6.4,10.1,1.4,0.6,C['holzd'],hoch=True,z=6); S.mob('Schreibpult',9.2,9.6,1.2,0.7,z=6)
 S.mob('Kinderbett',6.5,1.4,2.0,0.9,bett=1,z=6); S.mob('Schrank',8.6,4.95,1.4,0.6,C['holzd'],hoch=True,z=6); S.mob('Schreibpult',6.5,3.2,1.2,0.7,z=6)
-S.mob('Spieltisch',3.4,6.6,1.6,0.7,z=6); S.mob('Kissen im Versteck',11.3,0.0,0.8,0.6,C['rot'],z=6.7)
+S.mob('Spieltisch',4.4,6.4,0.7,1.6,z=6); S.mob('Kissen im Versteck',11.3,0.0,0.8,0.6,C['rot'],z=6.7)
 wl(6.25,5.6,4.55,0.15)
 S.door(6.1,8.2,0.9,90,-1); S.door(6.1,4.5,0.9,90,-1); S.door(4.0,4.2,0.8,0,-1)
 for f,p in (('O',8.6),('W',8.4),('W',2.6),('N',3.0)): win(f,p,1.2,t)
@@ -138,7 +138,7 @@ room(8.6,9.6,'Studierstube',5)
 S.mob('Bücherregal bis unter die Decke',6.35,10.25,1.4,0.5,C['holzd'],hoch=True,z=6); S.mob('Bücherregal bis unter die Decke',10.25,4.9,0.55,1.9,C['holzd'],hoch=True,z=6)
 S.mob('Bücherregal bis unter die Decke',6.4,1.25,1.2,0.5,C['holzd'],hoch=True,z=6)
 S.mob('Lesetisch',7.6,5.4,2.2,1.2,z=6); S.txt(8.7,6.0,'Lesetisch',4.5,C['papier']); S.mob('Fernrohr',11.4,0.0,0.6,0.6,C['holzd'],z=6.7)
-room(3.8,9.6,'Gästekammer',5); S.mob('Bettstatt',2.6,6.0,2.0,2.4,bett=1,z=6); S.mob('Truhe',4.0,3.0,1.2,0.6,C['holzd'],z=6)
+room(3.8,9.6,'Gästekammer',5); S.mob('Bettstatt',1.25,8.1,1.7,2.4,bett=1,z=6); S.mob('Truhe',4.0,7.0,1.2,0.6,C['holzd'],z=6)
 S.door(6.1,8.4,0.9,90,1)
 for f,p in (('O',3.6),('O',8.6),('W',8.4),('N',3.0),('S',8.2)): win(f,p,1.2,t)
 lab('5. Obergeschoss','21,5–26 m · Studierstube, Gäste')

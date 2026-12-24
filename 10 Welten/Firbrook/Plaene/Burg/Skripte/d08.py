@@ -28,12 +28,11 @@ def win(face,pos,w,t):
     if face=='O': S.window(pos,0,w,t)
     if face=='S': S.window(0,pos,w,t,False)
     if face=='N': S.window(14-max(t,1.2),pos,w,max(t,1.2),False)
+LAEUFE=[(24,5.8),(24,5.8),(24,5.8),(17,4.1),(17,4.1)]; _k=[0]
 def oak(t,up_y,east=True,n=24,l=5.8,lab_=''):
-    S.stairs(2.2,up_y,1.0,l,n,True,False) if False else None
-    x0=14-max(t,1.2)-1.1; y0=3.6; S.stairs(x0,y0,1.0,l,n,False,False)   # Antritt 0,75 m frei von der Wendeltreppe
-    a,b=(y0+0.2,y0+l-0.2) if east else (y0+l-0.2,y0+0.2)
-    S.ax.annotate('',xy=(x0+0.5+S.ox,b+S.oy),xytext=(x0+0.5+S.ox,a+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
-    S.txt(x0-0.4,y0+l/2,lab_,4.5,rot=90)
+    """Eichentreppe in zwei Spuren (x 11,7 und 10,7), abwechselnd, damit kein Lauf über dem darunter liegt (Simon 24.12.2026)."""
+    k=_k[0]; _k[0]+=1; S.versetzt(k,LAEUFE,(11.7,10.7),3.6,lab=False)
+    S.txt((11.7,10.7)[k%2]-0.4,3.6+l/2,lab_,4.5,rot=90)
 def chimney(t,name='Schornstein'): S.hind(name,t,4.6,0.9,2.8,C['stein']); S.rect(t,4.9,0.45,2.2,C['rot'],a=0.6,z=7)   # Schornstein am Südsüdwestgiebel
 def turret(): S.circ(13.6,11.6,1.8,C['stein'],lw=1.2,z=6.5); S.circ(13.6,11.6,1.3,C['papier'],z=6.6); S.txt(13.6,11.6,'Erker-\ntürmchen',4.5)
 def gallery(level):
@@ -102,7 +101,7 @@ lab('3. Geschoss','11–15 m · Mauer 1,2 m · Gang und Laubengang')
 S.at(76,30); shell(t,C['holz'],0.25); turmraum('Herrenkammer',t)
 spiral(); chimney(t); oak(t,0,False,24,5.8,'Eichentreppe ↑ 19,5 m'); turret()
 S.mob('Himmelbett mit roten Vorhängen',4.6,7.6,2.6,3.0,hoch=True,bett=2,z=6); S.rect(4.6,10.0,2.6,0.6,C['holzd'],z=6.3); S.txt(5.9,8.8,'Himmel-\nbett',5,C['papier'])
-S.mob('Truhe',2.4,2.0,1.6,1.2,C['holzd'],z=6); S.mob('Truhe',9.6,9.9,1.6,0.8,C['holzd'],z=6); S.txt(3.2,3.6,'Truhen',5)
+S.mob('Truhe',2.4,2.0,1.6,1.2,C['holzd'],z=6); S.mob('Truhe',7.9,9.9,1.6,0.8,C['holzd'],z=6); S.txt(3.2,3.6,'Truhen',5)
 S.hind('Kachelofen',2.1,4.4,1.0,2.2,'#6f8f5f',z=6.5); S.txt(3.4,5.5,'Kachelofen',5,ha='left')
 S.mob('Tisch',6.6,2.2,2.4,1.4,z=6); S.mob('Faltstuhl',7.5,3.7,0.6,0.5,C['holzd'],z=6); S.txt(7.8,2.9,'Tisch',5,C['papier'])
 S.mob('Betstuhl',13.3,11.6,0.6,0.6,C['holzd'],z=6.7)                    # im Erkertürmchen

@@ -33,11 +33,11 @@ def win(face,pos,w,t):
     if face=='SO': S.window(pos,0,w,t)
     if face=='SW': S.window(0,pos,w,t,False)
     if face=='NO': S.window(L-t,pos,w,t,False)
+LAEUFE=[(23,5.5),(23,5.5),(23,5.5),(23,5.5),(23,5.5),(17,4.1),(17,4.1)]; _k=[0]
 def oak(t,up=True,n=23,l=5.5,lab_=''):
-    x0=L-t-1.05; y0=2.6; S.stairs(x0,y0,1.0,l,n,False,False)
-    a,b=(y0+0.2,y0+l-0.2) if up else (y0+l-0.2,y0+0.2)
-    S.ax.annotate('',xy=(x0+0.5+S.ox,b+S.oy),xytext=(x0+0.5+S.ox,a+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
-    S.txt(x0-0.4,y0+l/2,lab_,4.5,rot=90)
+    """Eichentreppe in zwei Spuren (x 10,75 und 9,75), abwechselnd, damit kein Lauf über dem darunter liegt (Simon 24.12.2026)."""
+    k=_k[0]; _k[0]+=1; S.versetzt(k,LAEUFE,(10.75,9.75),2.6,lab=False)
+    S.txt((10.75,9.75)[k%2]-0.4,2.6+l/2,lab_,4.5,rot=90)
 def chimney(t,ofen=True,name='Schornstein'):   # Schornstein an der Südostwand, davor der Kachelofen
     S.hind(name,5.4,t,2.2,0.8,C['stein'])
     if ofen: S.hind('Kachelofen',5.5,t+0.8,2.0,1.2,'#6f8f5f',z=6.5)
@@ -96,7 +96,7 @@ S.at(62.5,32); shell(t,C['holz'],0.18); raum('Frauenzimmer',t,erker=True); spira
 S.mob('Webstuhl mit begonnenem Tuch',2.2,5.0,2.0,2.4,hoch=True,z=6); S.txt(3.2,6.2,'Web-\nstuhl',5,C['papier'])
 S.mob_rund('Spinnrad',6.2,7.6,0.6,C['holzd'],z=6); S.txt(6.2,6.6,'Spinnrad',5)
 S.mob('Stickrahmen',7.6,4.2,1.6,1.2,z=6); S.txt(8.4,3.6,'Stickrahmen',5)
-S.mob('Truhe mit Stoffen und Garnen',8.8,2.0,1.4,0.7,C['holzd'],z=6)
+S.mob('Truhe mit Stoffen und Garnen',7.9,1.3,1.4,0.7,C['holzd'],z=6)
 S.mob('Bank im Kastenerker (Nähplatz)',4.8,11.2,3.4,0.45,C['holzd'],z=6.7)
 for f,p in (('SO',2.4),('SO',8.6),('NO',8.4),('SW',4.6)): win(f,p,1.4,t)
 S.txt(6.5,8.6,'Frauenzimmer 10,6 × 8,6 m',6,bold=True); S.txt(6.5,B+3.0,'Nordwest · Hof',6,C['t2'])
@@ -128,7 +128,7 @@ S.at(23.5,8); shell(t,C['holz'],0.18); raum('Kleider- und Wäschekammer',t,turm=
 for k in range(4): S.mob('Kleiderschrank aus Eiche',2.0+k*2.0,8.4,1.7,0.6,C['holzd'],hoch=True,z=6)
 S.txt(5.4,7.8,'Kleiderschränke',5)
 S.mob('Zuschneidetisch',3.0,4.6,3.0,1.2,z=6); S.txt(4.5,5.2,'Zuschneidetisch',5,C['papier'])
-for x0 in (7.2,8.8): S.mob('Truhe mit Leinen',x0,3.8,1.2,0.8,C['holzd'],z=6)
+for x0 in (6.4,7.9): S.mob('Truhe mit Leinen',x0,3.8,1.2,0.8,C['holzd'],z=6)
 S.mob('Wäschemangel',7.6,5.8,1.8,0.8,z=6); S.txt(8.5,5.45,'Mangel',4.5)
 for f,p in (('SO',2.4),('SO',8.6),('NW',2.6),('NW',8.0),('NO',8.4),('SW',4.6)): win(f,p,1.4,t)
 S.txt(6.5,6.9,'Kleider- und Wäschekammer',6,bold=True); S.txt(6.5,B+0.7,'Nordwest · Hof',6,C['t2'])

@@ -16,7 +16,7 @@ cx=sum(p[0] for p in hof)/4; cy=sum(p[1] for p in hof)/4
 S1=0.5   # 1:100 relativ zu 1:50
 W,Hh=72,50   # Blatt in Metern bei 1:50 (1 m = 30 px)
 fig=plt.figure(figsize=(W*30/100,Hh*30/100),dpi=100); ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,W); ax.set_ylim(0,Hh); ax.set_aspect('equal'); ax.axis('off'); fig.patch.set_facecolor(C['papier'])
-ax.text(1,Hh-1.4,'ST-34 Burg · D14 Hof mit Brunnenhaus und Linde (Entwurf)',fontsize=20,color=C['text'],va='center',family='serif')
+ax.text(1,Hh-1.4,'ST-34 Burg · D14 Hof mit Brunnenhaus und Linde',fontsize=20,color=C['text'],va='center',family='serif')
 OX,OY=24,24   # Lage des Hofmittelpunkts im Blatt
 def LW(m): return m*15*72/100   # Wegbreite in Metern (1:100) als Linienstärke in pt
 def T(p): return (OX+(p[0]-cx)*S1, OY-(p[1]-cy)*S1)
@@ -133,4 +133,4 @@ for k in range(5): ax.add_patch(Rectangle((BX-3+k,BY-9.5),1,0.25,fc=C['kontur'] 
 ax.text(BX-3,BY-8.9,'0',fontsize=7); ax.text(BX+2,BY-8.9,'5 m',fontsize=7,ha='center')
 fn='Burg_Detail_14_Hof'
 fig.savefig(fn+'.svg'); fig.savefig(fn+'.png',dpi=55)
-t=open(fn+'.svg').read().replace('<!DOCTYPE','<!-- ST-34 Burg, D14 Hof mit Brunnenhaus und Linde: Lage 1:100 (1 m = 15 px), Brunnenhaus 1:50 (1 m = 30 px), nordorientiert (Entwurf). Palette Leitfaden Pläne. -->\n<!DOCTYPE',1); open(fn+'.svg','w').write(t)
+t=open(fn+'.svg').read().replace('<!DOCTYPE','<!-- ST-34 Burg, D14 Hof mit Brunnenhaus und Linde: Lage 1:100 (1 m = 15 px), Brunnenhaus 1:50 (1 m = 30 px), nordorientiert. Palette Leitfaden Pläne. -->\n<!DOCTYPE',1); open(fn+'.svg','w').write(t)

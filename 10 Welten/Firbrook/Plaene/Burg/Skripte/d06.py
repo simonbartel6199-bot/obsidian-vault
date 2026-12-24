@@ -27,7 +27,7 @@ S.mob('Holzpferd im Prunkgeschirr',12.25,7.0,0.7,2.2,C['holz'],z=6)   # lebensgr
 # Sattelkammer mit Stiege
 S.txt(2.9,9.2,'Sattel- und\nGeschirrkammer',6,bold=True)
 S.rect(1,6.5,3.4,0.15,C['holzd'],z=6,rolle='waende'); opening(2.0,6.5,0.9,0.15); S.door(2.0,6.5,0.9,0,-1)
-S.stairs(1.1,7.4,0.9,2.6,10,False); S.txt(3.0,7.0,'Stiege ↑ Heuboden',5)   # Antritt im Süden mit 0,75 m Podest vor der Tür
+S.stairs(1.1,7.4,0.9,2.6,24,False); S.txt(3.0,7.0,'Stiege ↑ Heuboden',5)   # 24 Stufen von 20 cm, steil (Simon 24.12.2026: mehr Stufen)   # Antritt im Süden mit 0,75 m Podest vor der Tür
 S.mob('Sattelböcke',3.6,7.8,0.6,2.0,C['holz'],z=6)
 # Tränke
 S.mob('Tränke aus Sandstein',1.0,4.2,0.7,2.2,C['stein'],z=6); S.txt(2.6,5.3,'Tränke',6)   # Weg von der Pforte bleibt frei
@@ -45,7 +45,7 @@ lab('Erdgeschoss','0–4,8 m · Stall, Sattelkammer')
 S.at(31,22)
 S.wall(0,0,16,0.8); S.wall(0,10.2,16,0.8); S.wall(0,0,0.8,11); S.wall(15.2,0,0.8,11)
 S.raum('Heuboden',0.8,0.8,14.4,9.4,C['holz'],a=0.2); S.txt(8,6.2,'Heuboden 14,4 × 9,4 m',8,bold=True)
-S.stairs(1.1,7.4,0.9,2.6,10,False,arrow=False); S.txt(3.0,7.0,'Stiege',5)
+S.stairs(1.1,7.4,0.9,2.6,24,False,arrow=False); S.txt(3.0,7.0,'Stiege',5)
 for x0 in (4.0,8.0,12.0): S.hind('Stuhlsäule',x0-0.15,5.35,0.3,0.3,C['holzd'])   # drei Stuhlsäulen des Dachstuhls
 S.mob('Stroh und Heu',4.6,7.0,4.6,2.8,C['gruen'],a=0.35,z=3,hoch=True); S.txt(6.9,8.4,'Stroh und Heu',6)
 S.mob('Geschirr und Schmuck der Schlittenzüge',9.8,7.0,5.0,2.8,C['holzd'],a=0.25,z=3,hoch=True); S.txt(12.3,8.4,'Geschirr der\nSchlittenzüge',6)

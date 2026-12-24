@@ -15,11 +15,11 @@ def shell(t,fill=C['holz'],a=0.2,fw=False):
     S.txt(-0.8,B/2,'Westsüdwest · Stadt',6,C['t2'],rot=90); S.txt(L+0.7,B/2,'Ostnordost',6,C['t2'],rot=90)
 def spiral(): S.spiral(1.6,1.6,1.2,0); S.circ(1.6,1.6,1.35,'none',lw=1.3,z=5.8); S.txt(3.8,2.9,'Wendeltreppe',5); S.zugang('Wendeltreppe',2.7,2.7)
 def lift(t): S.hind('Aufzugsschacht',3.1,0.3,1.9,1.6,C['papier'],z=6.8); S.zugang('Aufzug',4.05,2.5); S.rect(3.0,1.9,2.1,0.15,C['holz'],z=6.9); S.line([(3.1,0.3),(5.0,1.9)],lw=0.4,z=7); S.line([(3.1,1.9),(5.0,0.3)],lw=0.4,z=7); S.txt(4.05,2.4,'Aufzug',4.5)
+LAEUFE=[(25,5.6),(25,5.6),(28,5.8),(20,4.4),(20,4.4),(17,4.1),(17,4.1)]; _k=[0]
 def oak(t,up=True,n=23,l=5.5,lab_=''):
-    x0=10.45; y0=2.4;   # in allen Geschossen an derselben Stelle (§6) S.stairs(x0,y0,1.0,l,n,False,False)
-    a,b=(y0+0.2,y0+l-0.2) if up else (y0+l-0.2,y0+0.2)
-    S.ax.annotate('',xy=(x0+0.5+S.ox,b+S.oy),xytext=(x0+0.5+S.ox,a+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
-    S.txt(x0-0.4,y0+l/2,lab_,4.5,rot=90)
+    """Eichentreppe in zwei Spuren (x 10,45 und 9,45), abwechselnd, damit kein Lauf über dem darunter liegt (Simon 24.12.2026)."""
+    k=_k[0]; _k[0]+=1; S.versetzt(k,LAEUFE,(10.45,9.45),2.4,lab=False)
+    S.txt((10.45,9.45)[k%2]-0.4,2.4+l/2,lab_,4.5,rot=90)
 def turret(): S.circ(0.3,10.7,1.8,C['stein'],lw=1.2,z=6.5); S.circ(0.3,10.7,1.3,C['papier'],z=6.6); S.txt(0.3,10.7,'Erker-\ntürmchen',4.5)
 def win(face,pos,w,t):
     if face=='N': S.window(pos,B-t,w,t)
@@ -47,7 +47,7 @@ lab('Erdgeschoss','0–4,5 m · Station 12 · Burgkrippe')
 # ---------- 2 1. OG ----------
 S.at(25,35); shell(t,C['stein'],0.3); spiral(); lift(t); oak(t,False,25,5.6,'Eichentreppe ↑ 9 m'); S.raum('Krippen aus mehreren Jahrhunderten',t,t,L-2*t,B-2*t)
 S.txt(L/2,B+0.6,'Nordnordwest · Bergfried',6,C['t2'])
-for x0,w0 in ((1.7,1.5),(3.4,1.5),(7.4,1.5),(8.95,1.4)): vit(x0,8.4,w0,1.0,'Vitrine mit Krippen')
+for x0,w0 in ((1.7,1.5),(3.4,1.5),(7.4,0.9)): vit(x0,8.4,w0,1.0,'Vitrine mit Krippen')
 vit(1.7,2.9,1.0,1.4,'Vitrine mit Krippen'); vit(1.7,6.8,1.0,1.4,'Vitrine mit Krippen'); vit(4.2,4.6,4.2,1.6,'Tischvitrine mit Krippen',False)
 S.txt(6.3,7.3,'Krippen aus mehreren Jahrhunderten',5.5,bold=True)
 for f,p in (('W',5.0),('N',5.6),('S',7.0)): win(f,p,1.2,t)
@@ -94,18 +94,20 @@ lab('4. Obergeschoss','17,5–21 m · Station 12')
 
 # ---------- 6 Fachwerk 21–24 · Küche und Konditorei ----------
 S.at(5,10); t=0.25; shell(t,C['holz'],0.15,True); spiral(); lift(t); oak(1.2,False,17,4.1,'↑ 24 m'); turret()
-S.raum('Küche, Konditorei und Flur',t,t,L-2*t,6.35); S.raum('Flur',5.0,6.6,L-t-5.0,B-t-6.6); S.raum('WC',t,6.75,2.25,B-t-6.75); S.raum('WC barrierefrei',2.6,6.75,2.25,B-t-6.75)
+S.raum('Küche, Konditorei und Flur',t,t,L-2*t,6.35); S.raum_poly('Flur',[(5.0,6.6),(L-t,6.6),(L-t,7.85),(7.85,7.85),(7.85,B-t),(5.0,B-t)]); S.raum('Personal und Lager',8.0,8.0,L-t-8.0,B-t-8.0); S.raum('WC',t,6.75,2.25,B-t-6.75); S.raum('WC barrierefrei',2.6,6.75,2.25,B-t-6.75)
 modern(4.6,0.4,5.6,3.4,'Küche und Konditorei (modern)')
 S.mob('Tortentisch aus Eiche',4.8,4.4,4.0,1.2,z=6); S.txt(6.8,5.0,'Tortentisch',4.5,C['papier'])
 wl(0.25,6.6,4.6,0.15); wl(4.85,6.6,0.15,4.15); wl(2.5,6.75,0.1,4.0)
-modern(0.4,6.8,2.1,3.9,'WC'); modern(2.6,6.8,2.2,3.9,'WC\nbarrierefrei'); S.door(1.5,6.6,0.8,0,1); S.door(3.2,6.6,0.8,0,1)
-S.mob('Schränke für Personal und Lager',5.0,7.0,0.7,2.8,C['holzd'],hoch=True,z=6); S.txt(6.6,8.8,'Personal, Lager',4.5,C['papier'])
+modern(0.4,6.8,2.1,3.9,'WC'); modern(2.6,6.8,2.2,3.9,'WC\nbarrierefrei'); S.door(1.5,6.6,0.8,0,1); S.door(3.2,6.6,0.9,0,1)   # barrierefrei: 0,9 m (Simon 24.12.2026)
+wl(7.85,7.85,4.9,0.15); wl(7.85,8.0,0.15,B-t-8.0); S.door(8.5,7.85,0.9,0,1)   # Raum für Personal und Lager (Simon 24.12.2026)
+S.mob('Spinde für das Personal',10.0,8.05,2.0,0.55,C['holzd'],hoch=True,z=6); S.mob('Tisch',10.2,9.3,1.2,0.8,z=6); S.mob('Regal für Vorräte',8.05,10.15,0.9,0.55,C['holzd'],z=6)
+S.txt(10.4,10.4,'Personal, Lager',4.5)
 for f,p in (('S',0.8),('S',10.6),('N',5.6),('N',7.0),('N',9.0),('W',3.4),('O',9.4)): win(f,p,1.1,t)
 lab('6. Geschoss','21–24 m · Fachwerk · Küche, Konditorei, WC')
 
 # ---------- 7 Fachwerk 24–27 · Turmcafé ----------
 S.at(25,10); shell(t,C['holz'],0.15,True); spiral(); lift(t); oak(1.2,True,17,4.1,'Stiege ↑ Dach'); turret(); S.raum('Turmcafé Zum Stern',t,t,L-2*t,B-2*t)
-for (x0,y0) in ((3.0,5.6),(5.6,5.6),(8.2,5.6),(3.0,8.4),(5.6,8.4),(8.2,8.4)):
+for (x0,y0) in ((2.6,5.6),(5.0,5.6),(7.4,5.6),(2.6,8.4),(5.0,8.4),(7.4,8.4)):
     S.mob_rund('Runder Tisch aus Eiche',x0+0.5,y0,0.55,z=6)
     for dx,dy in ((-0.9,0),(0.9,0),(0,-0.9),(0,0.9)): S.mob_rund('Stuhl',x0+0.5+dx,y0+dy,0.2,C['holzd'],z=6)
 S.mob_rund('Tisch für zwei im Erkertürmchen',1.0,10.0,0.35,z=6)

@@ -212,10 +212,10 @@ Von außen nach innen, jedes Gebäude Geschoss für Geschoss als Rundgang mit Fe
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Durchfahrt 4,0 × 12,0 m Kreuzrippengewölbe, Großpflaster | **0–12** | **9,6–13,6** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Fallgitter | Mitte **1,1** | Mitte **14,3** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Torwächterstube 8,4 × 7,0 m | **1,8–10,2** | **1,4–8,4** |
-| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Wendeltreppe Ø 2,6 | Mitte **8,9** | Mitte **4,4** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Mauertreppe 0,8 m, zweiter Rettungsweg | Mitte **6,4** | Mitte **15,6** |
 | Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Treppe, 28 Stufen | **2,6–10** | **14,4–15,2** |
-| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Türen (Angel, Breite) | 1,85/9,6 (2) · 1,85/13,6 (2) · 6,4/9,6 (1) · 2/13,6 (0,8) | |
+| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Wendeltreppe Ø **2,6 m** | Mitte **8,9** | Mitte **2,7** |
+| Erdgeschoss (0,0–6,0 m · Durchfahrt und Torwächterstube) | Türen (Angel, Breite) | 1,85/9,6 (2) · 1,85/13,6 (2) · 6,4/8,4 (1) · 2/13,6 (0,8) | |
 | 1. Obergeschoss (6,0–10,5 m · Windenstube) | Windenstube 8,4 × 12,2 m | **1,8–10,2** | **1,4–13,6** |
 | 1. Obergeschoss (6,0–10,5 m · Windenstube) | Haspel der Zugbrücke | Mitte **4,9** | Mitte **11,6** |
 | 1. Obergeschoss (6,0–10,5 m · Windenstube) | Fallgitterwinde | Mitte **7,2** | Mitte **11,3** |
@@ -233,7 +233,7 @@ Von außen nach innen, jedes Gebäude Geschoss für Geschoss als Rundgang mit Fe
 | 2. Obergeschoss (10,5–15,0 m · Wehrgeschoss mit Wurferker) | Mauertreppe ↓ 1. OG, Ankunft im Osten | Mitte **6,4** | Mitte **15,6** |
 | 2. Obergeschoss (10,5–15,0 m · Wehrgeschoss mit Wurferker) | Treppe, 26 Stufen | **2,6–10** | **14,4–15,2** |
 | 2. Obergeschoss (10,5–15,0 m · Wehrgeschoss mit Wurferker) | Wendeltreppe Ø **2,6 m** | Mitte **8,9** | Mitte **2,7** |
-| 2. Obergeschoss (10,5–15,0 m · Wehrgeschoss mit Wurferker) | Türen (Angel, Breite) | 1,8/0,7 (0,7) · 1,8/15,3 (0,7) · 9,4/13,6 (0,8) | |
+| 2. Obergeschoss (10,5–15,0 m · Wehrgeschoss mit Wurferker) | Türen (Angel, Breite) | 1,8/1,4 (0,7) · 1,8/13,6 (0,7) · 9,4/13,6 (0,8) | |
 | Dach (15,0–23,0 m · Dachboden, nicht öffentlich) | Walmdach Schiefer, ~53° First 23 m | Mitte **9** | Mitte **8** |
 
 **Burggarten am Burgweg.** Der Burgweg erreicht das Torhaus **ca. 55 m** vor der Zwingermauer im Nordosten, auf **ca. 1.069 m**. Zu beiden Seiten steht Hangwald aus Linden, Bergahorn und Eichen, am Wegrand alte Grenzsteine und **zwei** steinerne Bänke. Vor dem Graben weitet sich der Weg zu einem kleinen Platz aus Kalksteinpflaster mit einem Wegkreuz aus Sandstein; hier warten Lieferwagen, bis die Brücke frei ist.
@@ -259,7 +259,7 @@ Von außen nach innen, jedes Gebäude Geschoss für Geschoss als Rundgang mit Fe
 - **Boden:** breite Eichenbohlen, über der Durchfahrt das Mordloch mit Gitter, an der Torwand der Schlitz, in den das Fallgitter hochgezogen wird.
 - **Wände:** Kalkputz, an der Torwand gemalte Rankenbänder um die Kettenlöcher.
 - **Decke:** Balkendecke aus Eiche auf Kragsteinen, die Balken rot und grün bemalt mit Rosetten und Sternen.
-- **Einrichtung:** die Haspel der Zugbrücke mit **zwei** Speichenrädern aus Eiche, Ø **2,4 m**; die Fallgitterwinde mit einem Rad, Ø **1,8 m**; beide gehen noch. Dazu ein Modell der Mechanik auf einem Tisch, Kamin aus Sandstein in der Südwand.
+- **Einrichtung:** die Haspel der Zugbrücke mit **zwei** Speichenrädern aus Eiche, Ø **2,4 m**; die Fallgitterwinde mit einem Rad, Ø **1,8 m**; beide gehen noch. Dazu ein Modell der Mechanik auf einem Tisch, Kamin aus Sandstein in der Torwand.
 - **Fenster:** nach Süden **zwei**, nach Osten **zwei** Kreuzstockfenster mit Butzenscheiben, Sitznischen.
 - **Licht:** **zwei** Radleuchter aus Schmiedeeisen an Ketten.
 - **Treppen:** Die Wendeltreppe kommt in der Südostecke an, die Mauertreppe vom Erdgeschoss in der Nordostecke; der Lauf ins 2. Obergeschoss beginnt in der Nordwestecke.
@@ -269,7 +269,7 @@ Von außen nach innen, jedes Gebäude Geschoss für Geschoss als Rundgang mit Fe
 - **Wände:** Quader, die Nischen der Scharten mit gefasten Gewänden; eine Wandmalerei zeigt eine Belagerung der Burg mit Rittern, Leitern und Fahnen.
 - **Decke:** Balkendecke mit Bemalung in Rot und Ocker, die Luke zum Dachboden mit Leiter.
 - **Einrichtung:** Vitrinen aus Eiche mit Waffen und Rüstungen, ein Modell der Burg in der Belagerung; durch **zwei** Türen in die Scharwachttürmchen.
-- **Fenster:** zum Graben **zwei** Schlüsselscharten und der Wurferker, nach Norden und Süden je **zwei** Scharten, zum Zwingertor nach Osten **zwei** Kreuzstockfenster.
+- **Fenster:** zum Graben **zwei** Schlüsselscharten und der Wurferker, nach Süden **zwei** Scharten, nach Norden keine, weil dort die Mauertreppe in der Wand liegt; zum Zwingertor nach Osten **zwei** Kreuzstockfenster.
 - **Licht:** Laternen an Wandarmen.
 
 **Dach, 15–23 m.** Walmdach aus Schiefer in altdeutscher Deckung, **ca. 53°**, Dachstuhl aus Eiche mit Kehlbalken; **zwei** Spitzgauben. Der Dachboden ist nicht öffentlich.
@@ -297,7 +297,7 @@ Von außen nach innen, jedes Gebäude Geschoss für Geschoss als Rundgang mit Fe
 | Obergeschoss · 6,0–10,5 m · Geschützkammer, Wehrgänge | Tür zum Wehrgang | Mitte **9,52** | Mitte **4,44** |
 | Obergeschoss · 6,0–10,5 m · Geschützkammer, Wehrgänge | Tür zum Wehrgang | Mitte **−10,15** | Mitte **−3,69** |
 | Obergeschoss · 6,0–10,5 m · Geschützkammer, Wehrgänge | Wendeltreppe Ø **2,4 m** | Mitte **0** | Mitte **0** |
-| Obergeschoss · 6,0–10,5 m · Geschützkammer, Wehrgänge | Türen (Angel, Breite) | 1,4/−2,42 (0,9) · 5,23/3,14 (1) · −5,48/−2,67 (1) | |
+| Obergeschoss · 6,0–10,5 m · Geschützkammer, Wehrgänge | Türen (Angel, Breite) | 1,4/−2,42 (0,9) · 5,21/2,98 (1) · −5,45/−2,52 (1) | |
 
 **Das Rondell.** Das Zwingertor ist das größte Rondell der Burg, Ø **16 m**, **14 m** hoch bis zur Wehrplatte, darüber ein Kegeldach aus Schiefer bis **ca. 21 m** mit Dachreiter und vergoldeter Wetterfahne. Es sitzt an der Nordostspitze auf der Zwingermauer, die von Ostnordost und Westsüdwest an den Turm anschließt. Das Mauerwerk sind Quader mit Randschlag, unten mit einem Sockel mit Schräge. Unter den Zinnen läuft ein Spitzbogenfries auf Kragsteinen mit Köpfen.
 
@@ -348,15 +348,15 @@ Der Halbmesser an der Außenkante des Tunnels beträgt **6,8 m**; Lieferwagen ko
 |---|---|---|---|
 | Rondell · Erdgeschoss · 0–6,4 m | Wendeltreppe Ø **2,4 m** | Mitte **−2,4** | Mitte **2,2** |
 | Rondell · Erdgeschoss · 0–6,4 m | Türen (Angel, Breite) | −0,6/6,6 (1,2) | |
-| Rondell · Obergeschoss · 6,4–11 m | Treppe, 8 Stufen | **1,6–2,4** | **1–3,6** |
+| Rondell · Obergeschoss · 6,4–11 m | Treppe, 23 Stufen | **1,6–2,4** | **1–3,6** |
 | Rondell · Obergeschoss · 6,4–11 m | Wendeltreppe Ø **2,4 m** | Mitte **−2,4** | Mitte **2,2** |
 | Rondell · Obergeschoss · 6,4–11 m | Türen (Angel, Breite) | 3,08/3,94 (1) · −3,08/3,94 (1) | |
 | Rondell · Wehrplatte · 11–13 m | Wendeltreppe Ø **2 m** | Mitte **−2,4** | Mitte **2,2** |
-| Schalenturm · Erdgeschoss · 0–3,4 m | Treppe, 10 Stufen | **−2,6–−1,8** | **−1,6–1** |
-| Schalenturm · 1. Boden · 3,4–6,4 m | Treppe, 10 Stufen | **−2,6–−1,8** | **−1,6–1** |
-| Schalenturm · 1. Boden · 3,4–6,4 m | Treppe, 9 Stufen | **1,8–2,6** | **−1,6–1** |
-| Schalenturm · Wehrgangboden · 6,4–10 m | Treppe, 9 Stufen | **1,8–2,6** | **−1,6–1** |
-| Schalenturm · Wehrgangboden · 6,4–10 m | Treppe, 36 Stufen | **5,4–14,4** | **4,3–5,5** |
+| Schalenturm · Erdgeschoss · 0–3,4 m | Treppe, 19 Stufen | **−2,6–−1,8** | **−1,6–1** |
+| Schalenturm · 1. Boden · 3,4–6,4 m | Treppe, 19 Stufen | **−2,6–−1,8** | **−1,6–1** |
+| Schalenturm · 1. Boden · 3,4–6,4 m | Treppe, 17 Stufen | **1,8–2,6** | **−1,6–1** |
+| Schalenturm · Wehrgangboden · 6,4–10 m | Treppe, 17 Stufen | **1,8–2,6** | **−1,6–1** |
+| Schalenturm · Wehrgangboden · 6,4–10 m | Treppe, 35 Stufen | **5,4–14,15** | **3,1–4,3** |
 
 **Grundsatz.** Rondelle und Schalentürme stammen aus dem 15. Jahrhundert. Sie sind gebaut, wie man damals gegen die ersten Feuerwaffen baute: rund, damit Kugeln abgleiten, niedrig und dick, mit Maulscharten für Geschütze. Erhalten ist alles, auch die Holzböden, Türen und Dachstühle. Eingerichtet sind die Rondelle als Wehrkammern ihrer Zeit, die Schalentürme bleiben offen. Alle **sechs** Rondelle haben dieselbe Form, unterscheiden sich aber in Wappenstein, Kragsteinköpfen und Wetterfahne. Rhiannon setzt auf ihre neuen Rondelle die Wappen ihres eigenen Hauses, des Hauses, das die Burg erbaute, und der vier Burgmannen, die 1420 blieben:
 
@@ -433,7 +433,7 @@ Ebenso haben alle **sieben** Schalentürme dieselbe Form.
 | 1. Boden | **3,4–6,4 m** | Eichenbohlen auf Balken, **vier** Scharten, eine Hakenbüchse auf einem Bock; Stiegen nach unten (**19** Stufen von **18 cm**) und nach oben |
 | Wehrgangboden | **6,4–10 m** | auf Höhe des Wehrgangs, der durch den Turm läuft; **fünf** Schlüsselscharten; Stiege von unten (**17** Stufen von **18 cm**); darüber offen bis in den Dachstuhl |
 
-**Steintreppe.** Neben jedem Schalenturm führt eine Treppe aus Kalkstein vom Zwinger auf den Wehrgang: **36** Stufen von **18 cm** auf **25 cm**, **1,2 m** breit, an der Zwingerseite der Mauer.
+**Steintreppe.** Neben jedem Schalenturm führt eine Treppe aus Kalkstein vom Zwinger auf den Wehrgang: **35** Stufen von **18,3 cm** auf **25 cm**, **1,2 m** breit, an der Zwingerseite der Mauer.
 
 **Wege.** Die Wehrgänge, Rondelle und Schalentürme sind zu den Öffnungszeiten des Museums (4.2) für Besucher offen.
 - **Zugänge:** über die Steintreppen an den Schalentürmen und die Türen der Rondelle.
@@ -452,7 +452,7 @@ Ebenso haben alle **sieben** Schalentürme dieselbe Form.
 
 #### Grundriss mit Koordinaten
 
-**Wehrgang der Zwingermauer, Ausschnitt 40 m.** y von der Feldseite der Mauer (**0**) zum Zwinger: Brüstung und Zinnen **0–1,0**, Bohlengang **1,0–2,8**, Absatz der Mauer bis **2,2**, Traufe des Pultdachs bei **2,95**. Zinnen **1,2 m**, Lücken **0,8 m**, Schlüsselscharte in jeder zweiten Zinne, Pfosten des Pultdachs alle **4 m**. Die Steintreppe an der Zwingerseite liegt bei y **3,1–4,3**, **36** Stufen von x **6** bis **15**, dazu ein Podest von **1,5 m** bis x **16,5**, dort der Zugang zum Wehrgang.
+**Wehrgang der Zwingermauer, Ausschnitt 40 m.** y von der Feldseite der Mauer (**0**) zum Zwinger: Brüstung und Zinnen **0–1,0**, Bohlengang **1,0–2,8**, Absatz der Mauer bis **2,2**, Traufe des Pultdachs bei **3,2**. Zinnen **1,2 m**, Lücken **0,8 m**, Schlüsselscharte in jeder zweiten Zinne, Pfosten des Pultdachs alle **4 m**. Die Steintreppe an der Zwingerseite liegt bei y **3,1–4,3**, **36** Stufen von x **6** bis **15**, dazu ein Podest von **1,5 m** bis x **16,5**, dort der Zugang zum Wehrgang.
 
 **Grundsatz.** Zwei Ringe aus grauem Kalkbruchstein fassen den Berg: die Zwingermauer am Fuß, die innere Ringmauer um den Gipfel. Beide folgen dem Gelände, steigen und fallen mit dem Hang und tragen einen überdachten Wehrgang aus Eichenholz, den man heute ganz begehen kann. Erhalten ist alles: die Zinnen mit ihren Scharten, die Bohlen, die Dächer aus roten Biberschwänzen. Von Weitem sieht man zuerst die roten Dächer, die wie ein Band um den Hügel laufen, und darüber die Türme.
 
@@ -484,7 +484,7 @@ Ebenso haben alle **sieben** Schalentürme dieselbe Form.
 - **Licht:** an jeder Stütze eine Laterne aus Schmiedeeisen mit Kerzenlicht.
 
 **Steintreppen.**
-- **Zwingermauer:** neben jedem Schalenturm; an den Rondellen führt die Wendeltreppe zur Wehrkammer. **36** Stufen von **18 cm** auf **25 cm** (**6,48 m**), **1,2 m** breit, **9 m** lang, dann ein Podest von **1,5 m** mit dem Zugang zum Wehrgang.
+- **Zwingermauer:** neben jedem Schalenturm; an den Rondellen führt die Wendeltreppe zur Wehrkammer. **35** Stufen von **18,3 cm** auf **25 cm** (**6,4 m**), **1,2 m** breit, **8,75 m** lang, dann ein Podest von **1,5 m** mit dem Zugang zum Wehrgang.
 - **Innere Ringmauer:** **41** Stufen von **18 cm** (**7,38 m**), **10,25 m** lang; wo die Kernburg höher liegt, sind es weniger. Es sind **acht** Treppen an den Ecken der Mauer, im Abstand von **ca. 45–50 m**; mit dem Torturm und den beiden Türen am Festsaal sind es **elf** Ausgänge, sodass niemand mehr als **ca. 26 m** bis zum nächsten gehen muss.
 
 **Wehrgang und Gänge.** Drei Gänge führen über die innere Mauer hinweg, auf Pfeilern beiderseits der Mauer, über der Krone. Der Wehrgang läuft unter ihnen hindurch; sein Pultdach endet vor dem Gang, der Gang ist an dieser Stelle das Dach. Die lichte Höhe gilt vom Wehrgang zur Unterkante der Balkenlage des Gangs (**0,4 m** unter dem Gangboden).
@@ -522,10 +522,10 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Durchfahrt 4,0 × 12,0 m Kreuzrippengewölbe | **0–12** | **7,8–11,8** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Fallgitter | Mitte **1,1** | Mitte **12,4** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Torschreiberstube 8,4 × 5,0 m | **1,8–10,2** | **1,6–6,6** |
-| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Wendeltreppe Ø 2,4 | Mitte **8,9** | Mitte **4,5** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Mauertreppe, zweiter Rettungsweg | Mitte **6,4** | Mitte **13,5** |
 | Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Treppe, 26 Stufen | **2,6–10** | **12,5–13,3** |
-| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Türen (Angel, Breite) | 1,85/7,8 (2) · 1,85/11,8 (2) · 5,6/7,8 (1) · 2/11,8 (0,8) | |
+| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Wendeltreppe Ø **2,4 m** | Mitte **8,9** | Mitte **2,9** |
+| Erdgeschoss (0–5,5 m · Durchfahrt und Torschreiberstube) | Türen (Angel, Breite) | 1,85/7,8 (2) · 1,85/11,8 (2) · 5,6/6,6 (1) · 2/11,8 (0,8) | |
 | 1. Obergeschoss (5,5–9,5 m · Uhrstube) | Uhrstube 8,4 × 10,2 m | **1,8–10,2** | **1,6–11,8** |
 | 1. Obergeschoss (5,5–9,5 m · Uhrstube) | Uhrwerk im Eisengestell | Mitte **6** | Mitte **6,8** |
 | 1. Obergeschoss (5,5–9,5 m · Uhrstube) | Treppe, 26 Stufen | **2,6–10** | **12,5–13,3** |
@@ -534,11 +534,11 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Türmerstube 8,4 × 10,2 m | **1,8–10,2** | **1,6–11,8** |
 | 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Pechnase | Mitte **−1,6** | Mitte **6,5** |
 | 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Treppe, 26 Stufen | **2,6–10** | **12,5–13,3** |
-| 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Treppe, 8 Stufen | **7,6–8,6** | **6,6–8,6** |
+| 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Treppe, 20 Stufen | **7,6–8,6** | **6,6–8,6** |
 | 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Wendeltreppe Ø **2,4 m** | Mitte **8,9** | Mitte **2,9** |
 | 2. Obergeschoss (9,5–13,5 m · Türmerstube mit Pechnase) | Türen (Angel, Breite) | 9,4/11,8 (0,8) | |
 | Glockenstube (13,5–16 m, darüber Zeltdach bis 25 m) | Glockenstuhl aus Eiche, Glocke Ø 1,1 m | **1,2–10,8** | **1,2–12,8** |
-| Glockenstube (13,5–16 m, darüber Zeltdach bis 25 m) | Treppe, 8 Stufen | **7,6–8,6** | **6,6–8,6** |
+| Glockenstube (13,5–16 m, darüber Zeltdach bis 25 m) | Treppe, 20 Stufen | **7,6–8,6** | **6,6–8,6** |
 
 **Der Torturm.** **12 × 14 m**, **16 m** hoch bis zur Traufe, darüber ein Zeltdach aus Schiefer bis **ca. 25 m** mit vergoldetem Knauf und einem Wetterhahn. Er steht an der Spitze der Vorburg in der inneren Mauer, auf **ca. 1.080 m**, wo die Rampen enden.
 
@@ -569,7 +569,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 - **Boden:** breite Eichendielen.
 - **Wände:** eine Bohlenstube, ringsum mit Eiche vertäfelt, die Felder mit geschnitzten Faltwerkfüllungen, darüber ein gemalter Fries mit Wappen.
 - **Decke:** eine Bohlendecke mit geschnitzten Leisten und Rosetten.
-- **Einrichtung:** eine Bettstatt mit Himmel, ein grün glasierter Kachelofen mit Reliefkacheln (Jahreszeiten und Heilige), Tisch und Bank, das Signalhorn des Türmers und eine Laterne für das Nachtzeichen; eine steile Holztreppe zur Glockenstube.
+- **Einrichtung:** eine Bettstatt mit Himmel, ein grün glasierter Kachelofen mit Reliefkacheln (Jahreszeiten und Heilige), Tisch und Bank, das Signalhorn des Türmers und eine Laterne für das Nachtzeichen; eine steile Holztreppe mit **20** Stufen von **20 cm** zur Glockenstube, fast eine Leiter.
 - **Fenster:** **zwei** Kreuzstockfenster zum Vorburghof, **zwei** Scharten und die Pechnase zu den Rampen.
 
 **Glockenstube, 13,5–16 m.** Ein Raum von **9,6 × 11,6 m** unter dem offenen Dachstuhl.
@@ -735,10 +735,10 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 | Erdgeschoss (0–4,8 m · Stall, Sattelkammer) | Sattel- und Geschirrkammer | Mitte **2,9** | Mitte **9,2** |
 | Erdgeschoss (0–4,8 m · Stall, Sattelkammer) | Reisewagen | Mitte **8,5** | Mitte **2,55** |
 | Erdgeschoss (0–4,8 m · Stall, Sattelkammer) | Stalltor zum Vorburghof | Mitte **13,1** | Mitte **−0,6** |
-| Erdgeschoss (0–4,8 m · Stall, Sattelkammer) | Treppe, 10 Stufen | **1,1–2** | **6,8–9,4** |
+| Erdgeschoss (0–4,8 m · Stall, Sattelkammer) | Treppe, 24 Stufen | **1,1–2** | **7,4–10** |
 | Erdgeschoss (0–4,8 m · Stall, Sattelkammer) | Türen (Angel, Breite) | 2/6,5 (0,9) · 11,6/1 (1,5) · 14,6/1 (1,5) · 0/2 (1) | |
 | Heuboden (4,8–7,0 m (Kniestock), Dach bis 13 m) | Heuboden 14,4 × 9,4 m | **0,8–15,2** | **0,8–10,2** |
-| Heuboden (4,8–7,0 m (Kniestock), Dach bis 13 m) | Treppe, 10 Stufen | **1,1–2** | **6,8–9,4** |
+| Heuboden (4,8–7,0 m (Kniestock), Dach bis 13 m) | Treppe, 24 Stufen | **1,1–2** | **7,4–10** |
 | Dach (7–13 m) | Satteldach, Moselschiefer, ~47°, First 13 m | Mitte **8** | Mitte **6,1** |
 
 **Das Haus.** **16 × 11 m**, Traufe **7 m**, First **ca. 13 m**. Ein spätgotischer Stall aus grauem Kalkstein mit Ecken und Gewänden aus warmgelbem Sandstein, unter einem Satteldach aus Schiefer in altdeutscher Deckung, **ca. 47°**, mit **zwei** Schleppgauben zur Kernburg.
@@ -752,7 +752,7 @@ Der Gang von Wohnturm 4 zum Festsaal und der Gang vom Bergfried zu Wohnturm 6 qu
 |---|---|---|---|---|---|
 | Stall | **14 × 9 m**, **4,5 m** im Scheitel | Kopfsteinpflaster aus Kalkstein, in den Gassen Granitplatten, eine Rinne aus Sandstein längs der Boxen | Bruchstein, gekalkt, unter den Gewölben ein gemalter Fries mit Pferden, Hufeisen und Ranken in Ocker und Rot | Kreuzgewölbe in **sechs** Jochen von **ca. 4,7 × 4,5 m** auf **zwei** Säulen aus Sandstein; die Kapitelle mit Pferdeköpfen und Laubwerk, die Schlusssteine mit Hufeisen, Steigbügel, Sporn, Hirsch, Wappenlöwe und Stern | der Prunkschlitten, rot und golden bemalt, mit Schwanenhals, Schellengeläut und Pelzdecken; ein Reisewagen aus Eiche mit Lederverdeck; an den Wänden Laternen und Fackelhalter für Winterfahrten; Laternen an den Säulen |
 | Boxen 1–3 | je **3,5 × 3,5 m** | Eichenbohlen auf Lehm | unten Eichenbohlen, oben geschmiedete Gitter mit Kugelspitzen | Gewölbe | Krippen aus Sandstein, Raufen aus Eiche; in Box 3 ein lebensgroßes Holzpferd im Prunkgeschirr; Namenstafeln aus Eiche über den Türen: **Bran**, **Brigid** und am Holzpferd **Cadarn** („der Starke“) |
-| Sattel- und Geschirrkammer | **3,4 × 3,5 m** | Eichendielen | Vertäfelung aus Eiche mit Sattelböcken und Haken | Gewölbe | Sättel, Zaumzeug, Kumte, Schabracken mit Wappen, Sporen und Steigbügel; Stiege zum Heuboden; Kerzenleuchter |
+| Sattel- und Geschirrkammer | **3,4 × 3,5 m** | Eichendielen | Vertäfelung aus Eiche mit Sattelböcken und Haken | Gewölbe | Sättel, Zaumzeug, Kumte, Schabracken mit Wappen, Sporen und Steigbügel; steile Stiege zum Heuboden mit **24** Stufen von **20 cm**; Kerzenleuchter |
 | Tränke | **0,7 × 2,2 m** am Westnordwestgiebel | | | | Trog aus Sandstein mit einem Wasserspeier als Löwenkopf |
 
 **Fenster im Erdgeschoss.** Zum Vorburghof **zwei**, zur Kernburg **drei** kleine Stallfenster hoch über den Boxen, am Ostsüdostgiebel **eines**; alle mit Sandsteingewänden, Butzenscheiben und Gittern.
@@ -820,23 +820,28 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 | Verlies (0–14 m · Mauer 3,5 m · nur durch das Angstloch) | Treppe, 34 Stufen | **11,8–12,7** | **3,5–12** |
 | Verlies (0–14 m · Mauer 3,5 m · nur durch das Angstloch) | Treppe, 32 Stufen | **4–12,7** | **11,8–12,7** |
 | Verlies (0–14 m · Mauer 3,5 m · nur durch das Angstloch) | Türen (Angel, Breite) | 14/3,4 (0,9) | |
-| Strafe und Gericht (14–19 m · Mauer 3,0 m · Hocheingang) | Treppe, 25 Stufen | **4,4–10,65** | **12,05–12,95** |
+| Strafe und Gericht (14–19 m · Mauer 3,0 m · Hocheingang) | Treppe, 25 Stufen | **4,4–10,65** | **12,85–13,75** |
 | Strafe und Gericht (14–19 m · Mauer 3,0 m · Hocheingang) | Wendeltreppe Ø **2,4 m** | Mitte **1,9** | Mitte **12,1** |
-| Strafe und Gericht (14–19 m · Mauer 3,0 m · Hocheingang) | Türen (Angel, Breite) | 1,8/3 (1,6) | |
+| Strafe und Gericht (14–19 m · Mauer 3,0 m · Hocheingang) | Türen (Angel, Breite) | 3,35/11 (0,8) · 3/3 (1,6) | |
 | Wachstube (19–24 m · Biforien) | Wachstube 8 × 8 m | **3–11** | **3–11** |
-| Wachstube (19–24 m · Biforien) | Treppe, 25 Stufen | **4,4–10,65** | **12,05–12,95** |
+| Wachstube (19–24 m · Biforien) | Treppe, 25 Stufen | **4,4–10,65** | **11,75–12,65** |
 | Wachstube (19–24 m · Biforien) | Wendeltreppe Ø **2,4 m** | Mitte **1,9** | Mitte **12,1** |
+| Wachstube (19–24 m · Biforien) | Türen (Angel, Breite) | 10,2/11 (0,8) | |
 | Fundkammer (24–29 m · Mauer 2,5 m) | Fundkammer 9 × 9 m | **2,5–11,5** | **2,5–11,5** |
-| Fundkammer (24–29 m · Mauer 2,5 m) | Treppe, 25 Stufen | **4,4–10,65** | **12,3–13,2** |
+| Fundkammer (24–29 m · Mauer 2,5 m) | Treppe, 25 Stufen | **4,4–10,65** | **12,85–13,75** |
 | Fundkammer (24–29 m · Mauer 2,5 m) | Wendeltreppe Ø **2,4 m** | Mitte **1,9** | Mitte **12,1** |
+| Fundkammer (24–29 m · Mauer 2,5 m) | Türen (Angel, Breite) | 3,5/11,5 (0,8) | |
 | Prunkstube (29–34 m · Triforien mit Sitznischen) | Prunkstube 9 × 9 m | **2,5–11,5** | **2,5–11,5** |
-| Prunkstube (29–34 m · Triforien mit Sitznischen) | Treppe, 25 Stufen | **4,4–10,65** | **12,3–13,2** |
+| Prunkstube (29–34 m · Triforien mit Sitznischen) | Treppe, 25 Stufen | **4,4–10,65** | **11,75–12,65** |
 | Prunkstube (29–34 m · Triforien mit Sitznischen) | Wendeltreppe Ø **2,4 m** | Mitte **1,9** | Mitte **12,1** |
+| Prunkstube (29–34 m · Triforien mit Sitznischen) | Türen (Angel, Breite) | 10,65/11,5 (0,8) | |
 | Turmkapelle (34–39 m · Kreuzrippengewölbe) | Turmkapelle 9 × 9 m | **2,5–11,5** | **2,5–11,5** |
-| Turmkapelle (34–39 m · Kreuzrippengewölbe) | Treppe, 25 Stufen | **4,4–10,65** | **12,3–13,2** |
+| Turmkapelle (34–39 m · Kreuzrippengewölbe) | Treppe, 25 Stufen | **4,4–10,65** | **12,85–13,75** |
 | Turmkapelle (34–39 m · Kreuzrippengewölbe) | Wendeltreppe Ø **2,4 m** | Mitte **1,9** | Mitte **12,1** |
-| Trauzimmer (39–46 m · Mauer 2,0 m · Aufzug bis hier) | Treppe, 35 Stufen | **3,9–11,6** | **12,55–13,45** |
+| Turmkapelle (34–39 m · Kreuzrippengewölbe) | Türen (Angel, Breite) | 3,5/11,5 (0,8) | |
+| Trauzimmer (39–46 m · Mauer 2,0 m · Aufzug bis hier) | Treppe, 35 Stufen | **3,9–11** | **11,75–12,65** |
 | Trauzimmer (39–46 m · Mauer 2,0 m · Aufzug bis hier) | Wendeltreppe Ø **2,4 m** | Mitte **1,9** | Mitte **12,1** |
+| Trauzimmer (39–46 m · Mauer 2,0 m · Aufzug bis hier) | Türen (Angel, Breite) | 11,1/12 (0,8) | |
 | Wehrplatte (46–48 m · vier Ecktürmchen Ø 4,4 m) | Fuß des Helms 9,4 × 9,4 m | Mitte **7** | Mitte **7** |
 | Dach | Pyramidenhelm | Mitte **7** | Mitte **8,4** |
 | Dach | Helm 48–60 m · Ecktürmchen bis ca. 59 m | Mitte **7** | Mitte **−2,6** |
@@ -867,7 +872,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 
 **Treppen und Aufzug.**
 - **Wendeltreppe:** Ø **2,4 m**, aus Sandstein um eine Spindel, in der Westecke, vom Hocheingangsgeschoss (**14 m**) bis auf die Wehrplatte, dort endet sie im Westtürmchen. Laufbreite **ca. 1 m**, Stufen von **ca. 20 cm**, rund **160** Stufen. Wo die Mauer oben dünner wird, tritt die Spindel als runder Schaft in die Räume. Am Kern ein Seil als Handlauf, alle **ca. 3 m** eine Laterne in einer Nische.
-- **Mauertreppe:** **0,9 m** breit, in geraden Läufen in der Nordwestmauer, als zweite, unabhängige Treppe und zweiter Rettungsweg. Sie beginnt an einer Fußpforte an der Hofseite. Der unterste Lauf führt mit **ca. 66** Stufen von **ca. 21 cm** auf **25 cm** Auftritt in der Nordost- und der Nordwestmauer bis auf **14 m**. Darüber steigt je Geschoss ein Lauf von **25** Stufen von **20 cm** auf **25 cm** Auftritt, abwechselnd nach Nordost und nach Südwest; nur der letzte Lauf zur Wehrplatte hat **35** Stufen von **20 cm** auf **22 cm** Auftritt. An jedem Podest öffnet sich eine Tür aus Eiche in den Raum, Lichtschlitze geben Tageslicht.
+- **Mauertreppe:** **0,9 m** breit, in geraden Läufen in der Nordwestmauer, als zweite, unabhängige Treppe und zweiter Rettungsweg. Sie beginnt an einer Fußpforte an der Hofseite. Der unterste Lauf führt mit **ca. 66** Stufen von **ca. 21 cm** auf **25 cm** Auftritt in der Nordost- und der Nordwestmauer bis auf **14 m**. Darüber steigt je Geschoss ein Lauf von **25** Stufen von **20 cm** auf **25 cm** Auftritt, abwechselnd nach Nordost und nach Südwest und dabei abwechselnd in **zwei** Kanälen der Mauer, außen und innen, sodass nie ein Lauf über dem des Geschosses darunter liegt; wo der Lauf von unten ankommt und der nächste beginnt, liegt ein Podest über beide Kanäle. Nur der letzte Lauf zur Wehrplatte hat **35** Stufen von **20 cm** auf rund **20 cm** Auftritt. An jedem Podest öffnet sich eine Tür aus Eiche in den Raum, Lichtschlitze geben Tageslicht.
 - **Aufzug:** modern, für das Trauzimmer. Ein Schacht von **1,9 × 1,6 m** in der Südostmauer an der Ostecke, die Kabine **1,1 × 1,4 m** für **acht** Personen. **Sieben** Haltestellen: Fuß (Tür an der Hofseite), **14, 19, 24, 29, 34** und **39 m**. Die Kabine ist mit Eiche ausgekleidet, das Licht kommt aus Leuchten in Laternenform. Wo der Schacht in den Raum tritt, ist er mit Eichenvertäfelung verkleidet, die Türen sind Eichentüren mit Beschlägen.
 
 **Mauern.** **3,5 m** stark im Verlies, darüber springen sie innen zurück: **3,0 m** von **14 bis 24 m**, **2,5 m** von **24 bis 39 m**, **2,0 m** im Trauzimmer. Auf den Rücksprüngen liegen die Balkendecken.
@@ -974,21 +979,21 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 | Rittersaal (4–11 m · Station 8 · Netzgewölbe) | Türen (Angel, Breite) | 9,8/10,4 (1,6) | |
 | 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Laubengang 11 m | Mitte **5** | Mitte **13,6** |
 | 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Harnischkammer 11,6 × 9,6 m | **1,2–12,8** | **1,2–10,8** |
-| 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Treppe, 24 Stufen | **11,7–12,7** | **2,9–8,7** |
+| 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Treppe, 24 Stufen | **11,7–12,7** | **3,6–9,4** |
 | 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Treppe, 20 Stufen | **−2,3–−1,3** | **10,7–14,5** |
 | 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Treppe, 20 Stufen | **−1,2–−0,2** | **10,7–14,5** |
 | 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
 | 3. Geschoss (11–15 m · Mauer 1,2 m · Gang und Laubengang) | Türen (Angel, Breite) | 1,8/1,2 (1,6) · 9,8/10,8 (1,6) | |
 | 4. Geschoss (15–19,5 m · Erkertürmchen ab hier) | Herrenkammer 11,6 × 9,6 m | **1,2–12,8** | **1,2–10,8** |
-| 4. Geschoss (15–19,5 m · Erkertürmchen ab hier) | Treppe, 24 Stufen | **11,7–12,7** | **2,9–8,7** |
+| 4. Geschoss (15–19,5 m · Erkertürmchen ab hier) | Treppe, 24 Stufen | **10,7–11,7** | **3,6–9,4** |
 | 4. Geschoss (15–19,5 m · Erkertürmchen ab hier) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
 | 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Schreibstube 11,6 × 9,6 m | **1,2–12,8** | **1,2–10,8** |
-| 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Treppe, 24 Stufen | **11,7–12,7** | **2,9–8,7** |
+| 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Treppe, 24 Stufen | **11,7–12,7** | **3,6–9,4** |
 | 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
-| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Treppe, 17 Stufen | **11,7–12,7** | **2,9–7** |
+| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Treppe, 17 Stufen | **10,7–11,7** | **3,6–7,7** |
 | 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
 | 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Türen (Angel, Breite) | 4,85/4,4 (0,9) · 4,85/7,4 (0,9) · 8,4/4,4 (0,9) · 6,2/6 (0,9) | |
-| 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Treppe, 17 Stufen | **11,7–12,7** | **2,9–7** |
+| 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Treppe, 17 Stufen | **11,7–12,7** | **3,6–7,7** |
 | 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
 | 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Türen (Angel, Breite) | 2,4/6 (0,9) · 6,4/6 (0,9) | |
 |  | Wände dunkel · Steinflächen hell · Holz braun · Wendeltreppe und Eichentreppe als getrennte Rettungswege · Laubengänge mit Freitreppe und Stiege | Mitte **52** | Mitte **1,4** |
@@ -1011,7 +1016,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 
 **Treppen.**
 - **Wendeltreppe:** in der Ostecke, Ø **2,4 m**, aus Sandstein um eine Spindel, vom Erdgeschoss bis unter das Dach, rund **150** Stufen von **20 cm**. Sie steigt in einem runden Schacht aus Stein, der durch die Fachwerkgeschosse bis unter das Dach reicht. Seil als Handlauf, Laternen in Nischen.
-- **Eichentreppe:** gerade Läufe am Treppengiebel, vom **3. Geschoss** bis ins Dach. Je Geschoss **23–25** Stufen von **17,4–18 cm** auf **24 cm**, in den Fachwerkgeschossen **17** Stufen. Sie ist der zweite Rettungsweg der oberen Geschosse; das **3. Geschoss** hat seine Ausgänge über den Gang und den Laubengang.
+- **Eichentreppe:** gerade Läufe am Treppengiebel, abwechselnd in **zwei** Spuren nebeneinander, sodass nie ein Lauf über dem des Geschosses darunter liegt, vom **3. Geschoss** bis ins Dach. Je Geschoss **23–25** Stufen von **17,4–18 cm** auf **24 cm**, in den Fachwerkgeschossen **17** Stufen. Sie ist der zweite Rettungsweg der oberen Geschosse; das **3. Geschoss** hat seine Ausgänge über den Gang und den Laubengang.
 
 **Mauern.** **1,6 m** bis **11 m**, darüber **1,2 m** bis **24 m**, im Fachwerk **0,25 m**.
 
@@ -1150,16 +1155,16 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Kemenate (8–12 m · Station 9) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | Kemenate (8–12 m · Station 9) | Türen (Angel, Breite) | 1,8/9,8 (1,6) | |
 | Frauenzimmer (12–16 m · Kastenerker 1) | Frauenzimmer 10,6 × 8,6 m | **1,2–11,8** | **1,2–9,8** |
-| Frauenzimmer (12–16 m · Kastenerker 1) | Treppe, 23 Stufen | **10,75–11,75** | **2,6–8,1** |
+| Frauenzimmer (12–16 m · Kastenerker 1) | Treppe, 23 Stufen | **9,75–10,75** | **2,6–8,1** |
 | Frauenzimmer (12–16 m · Kastenerker 1) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | Schlafkammer (16–20 m · Kastenerker 2, Erkertürmchen) | Treppe, 23 Stufen | **10,75–11,75** | **2,6–8,1** |
 | Schlafkammer (16–20 m · Kastenerker 2, Erkertürmchen) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
-| Kinderkammer (20–24 m · Kastenerker 3) | Treppe, 23 Stufen | **10,75–11,75** | **2,6–8,1** |
+| Kinderkammer (20–24 m · Kastenerker 3) | Treppe, 23 Stufen | **9,75–10,75** | **2,6–8,1** |
 | Kinderkammer (20–24 m · Kastenerker 3) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
-| 7. Geschoss (24–28 m · Kleider und Wäsche) | Kleider- und Wäschekammer | **1,2–11,8** | **1,2–9,8** |
+| 7. Geschoss (24–28 m · Kleider und Wäsche) | Kleider- und Wäschekammer | **1,2–14** | **−1–9,8** |
 | 7. Geschoss (24–28 m · Kleider und Wäsche) | Treppe, 23 Stufen | **10,75–11,75** | **2,6–8,1** |
 | 7. Geschoss (24–28 m · Kleider und Wäsche) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
-| 8. Geschoss (28–31 m · Fachwerk · Mägde) | Treppe, 17 Stufen | **10,75–11,75** | **2,6–6,7** |
+| 8. Geschoss (28–31 m · Fachwerk · Mägde) | Treppe, 17 Stufen | **9,75–10,75** | **2,6–6,7** |
 | 8. Geschoss (28–31 m · Fachwerk · Mägde) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 8. Geschoss (28–31 m · Fachwerk · Mägde) | Türen (Angel, Breite) | 2,4/5,5 (0,9) · 6/5,5 (0,9) | |
 | 9. Geschoss (31–34 m · Fachwerk · nicht öffentlich) | Trockenboden und Lager | Mitte **6,5** | Mitte **6,2** |
@@ -1190,7 +1195,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 
 **Treppen.**
 - **Wendeltreppe:** in der Südecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **170** Stufen von **20 cm**, in einem Steinschacht bis unter das Dach.
-- **Eichentreppe:** gerade Läufe am Nordostgiebel, vom **3. Geschoss** (**8 m**) bis ins Dach. Je Steingeschoss **23** Stufen von **17,4 cm** auf **24 cm**, in den Fachwerkgeschossen **17** Stufen. Sie ist der zweite Rettungsweg der oberen Geschosse.
+- **Eichentreppe:** gerade Läufe am Nordostgiebel, abwechselnd in **zwei** Spuren nebeneinander, sodass nie ein Lauf über dem des Geschosses darunter liegt, vom **3. Geschoss** (**8 m**) bis ins Dach. Je Steingeschoss **23** Stufen von **17,4 cm** auf **24 cm**, in den Fachwerkgeschossen **17** Stufen. Sie ist der zweite Rettungsweg der oberen Geschosse.
 
 **Mauern.** **1,6 m** bis **8 m**, darüber **1,2 m** bis **28 m**, im Fachwerk **0,25 m**.
 
@@ -1282,40 +1287,40 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Keller (−3–0 m · nicht öffentlich) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Halle | **1,4–10,6** | **5,75–10,6** |
 | Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Kanzlei des Kastellans | **6,15–10,6** | **1,4–5,6** |
-| Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Treppe, 24 Stufen | **1,45–2,45** | **2–7,6** |
+| Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Treppe, 24 Stufen | **1,45–2,45** | **2,25–7,85** |
 | Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Treppe, 5 Stufen | **2,4–5,6** | **15,9–17,5** |
 | Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | Erdgeschoss (0–4,5 m · Halle, Kanzlei, WC) | Türen (Angel, Breite) | 3,2/10,6 (1,6) · 6/4 (0,9) · 4,6/5,6 (0,9) · 4/3,7 (0,8) | |
-| 1. Obergeschoss (4,5–9 m · Küche) | Speisekammer | **1,4–6** | **8,55–10,6** |
+| 1. Obergeschoss (4,5–9 m · Küche) | Speisekammer | **1,4–3,05** | **8,55–10,6** |
 | 1. Obergeschoss (4,5–9 m · Küche) | Wohnküche um 1900 | **1,4–10,6** | **1,4–10,6** |
-| 1. Obergeschoss (4,5–9 m · Küche) | Treppe, 24 Stufen | **1,45–2,45** | **2–7,6** |
+| 1. Obergeschoss (4,5–9 m · Küche) | Treppe, 24 Stufen | **2,45–3,45** | **2,25–7,85** |
 | 1. Obergeschoss (4,5–9 m · Küche) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
-| 1. Obergeschoss (4,5–9 m · Küche) | Türen (Angel, Breite) | 3,2/10,6 (1,6) · 3/8,4 (0,8) | |
+| 1. Obergeschoss (4,5–9 m · Küche) | Türen (Angel, Breite) | 3,2/10,6 (1,6) · 3,2/8,7 (0,8) | |
 | 2. Obergeschoss (9–13,5 m · Wohnstube, Gang zur Kapelle) | Wohnstube 9,6 × 9,6 m | **1,2–10,8** | **1,2–10,8** |
-| 2. Obergeschoss (9–13,5 m · Wohnstube, Gang zur Kapelle) | Treppe, 24 Stufen | **1,25–2,25** | **2–7,6** |
+| 2. Obergeschoss (9–13,5 m · Wohnstube, Gang zur Kapelle) | Treppe, 24 Stufen | **1,45–2,45** | **2,25–7,85** |
 | 2. Obergeschoss (9–13,5 m · Wohnstube, Gang zur Kapelle) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 2. Obergeschoss (9–13,5 m · Wohnstube, Gang zur Kapelle) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 9,4/1,2 (1,6) | |
-| 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Schlafkammer der Eltern | **1,2–10,8** | **1,2–10,8** |
-| 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Treppe, 22 Stufen | **1,25–2,25** | **2–7,2** |
+| 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Schlafkammer der Eltern | **1,2–13** | **−1–10,8** |
+| 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Treppe, 22 Stufen | **2,45–3,45** | **2,25–7,45** |
 | 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 4,2/6,8 (0,8) | |
-| 4. Obergeschoss (17,5–21,5 m · Kinder) | Spielstube | **1,2–6,1** | **7,55–10,8** |
+| 4. Obergeschoss (17,5–21,5 m · Kinder) | Spielstube | **1,2–6,1** | **1,2–10,8** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderkammer | **6,25–10,8** | **5,15–10,8** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderkammer | **6,25–10,8** | **1,2–5** |
-| 4. Obergeschoss (17,5–21,5 m · Kinder) | Treppe, 22 Stufen | **1,25–2,25** | **2–7,2** |
+| 4. Obergeschoss (17,5–21,5 m · Kinder) | Treppe, 22 Stufen | **1,45–2,45** | **2,25–7,45** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
-| 4. Obergeschoss (17,5–21,5 m · Kinder) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 6,1/8,2 (0,9) · 6,1/3 (0,9) · 4/7,4 (0,8) | |
-| 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Studierstube | **6,25–10,8** | **1,2–10,8** |
+| 4. Obergeschoss (17,5–21,5 m · Kinder) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 6,1/8,2 (0,9) · 6,1/4,5 (0,9) · 4/4,2 (0,8) | |
+| 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Studierstube | **6,25–13** | **−1–10,8** |
 | 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Gästekammer | **1,2–6,1** | **1,2–10,8** |
-| 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Treppe, 24 Stufen | **1,25–2,25** | **2–7,6** |
+| 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Treppe, 24 Stufen | **2,45–3,45** | **2,25–7,85** |
 | 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 5. Obergeschoss (21,5–26 m · Studierstube, Gäste) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 6,1/8,4 (0,9) | |
 | 6. Geschoss (26–29 m · Fachwerk) | Nähstube und Spielboden | Mitte **6,8** | Mitte **6** |
-| 6. Geschoss (26–29 m · Fachwerk) | Treppe, 17 Stufen | **1,25–2,25** | **2–6,1** |
+| 6. Geschoss (26–29 m · Fachwerk) | Treppe, 17 Stufen | **1,45–2,45** | **2,25–6,35** |
 | 6. Geschoss (26–29 m · Fachwerk) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 6. Geschoss (26–29 m · Fachwerk) | Türen (Angel, Breite) | 3,2/10,8 (1,6) | |
 | 7. Geschoss (29–32 m · Fachwerk) | Wäsche- und Trockenboden | Mitte **6,8** | Mitte **6** |
-| 7. Geschoss (29–32 m · Fachwerk) | Treppe, 17 Stufen | **1,25–2,25** | **2–6,1** |
+| 7. Geschoss (29–32 m · Fachwerk) | Treppe, 17 Stufen | **2,45–3,45** | **2,25–6,35** |
 | 7. Geschoss (29–32 m · Fachwerk) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 7. Geschoss (29–32 m · Fachwerk) | Türen (Angel, Breite) | 3,2/10,8 (1,6) | |
 |  | Wände dunkel · Steinflächen hell · Holz braun · modern nur Bad und WC (hellblau) · Wendeltreppe im Treppenturm und Eichentreppe als getrennte Rettungswege · Höhen ab Erdgeschoss, 0,9 m über dem Hof | Mitte **52** | Mitte **1,4** |
@@ -1335,7 +1340,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 - **Freitreppe:** davor, aus Kalkstein, **1,6 m** breit, **5** Stufen von **18 cm** auf **30 cm**. An ihrem Fuß ein Tor aus Schmiedeeisen mit Ranken, das die Wohnung vom Hof trennt; daneben eine Laterne und ein Briefkasten aus Messing.
 - **Wendeltreppe:** darin, Ø **3,0 m**, aus Sandstein, Laufbreite **ca. 1,3 m**, vom Keller bis unter das Dach, rund **185** Stufen von **19 cm**. Ein Handlauf aus Eiche an der Außenwand, Leuchten in Kerzenform in Nischen.
 
-**Eichentreppe.** Gerade Läufe am Südsüdwestgiebel, vom Erdgeschoss bis unter das Dach. Je Geschoss **22–24** Stufen von **18–19 cm** auf **23,5 cm**, in den Fachwerkgeschossen **17** Stufen. Sie ist der zweite Rettungsweg, der Treppenturm der erste. Aus der Wohnstube führt zudem der Gang zur Kapelle.
+**Eichentreppe.** Gerade Läufe am Südsüdwestgiebel, abwechselnd in **zwei** Spuren nebeneinander, sodass nie ein Lauf über dem des Geschosses darunter liegt, vom Erdgeschoss bis unter das Dach. Je Geschoss **22–24** Stufen von **18–19 cm** auf **23,5 cm**, in den Fachwerkgeschossen **17** Stufen. Sie ist der zweite Rettungsweg, der Treppenturm der erste. Aus der Wohnstube führt zudem der Gang zur Kapelle.
 
 **Mauern.** **1,4 m** bis **9 m**, darüber **1,2 m** bis **26 m**, im Fachwerk **0,25 m**.
 
@@ -1377,7 +1382,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 - **Schlafkammer:** Eichendielen, Vertäfelung, bemalte Balkendecke. Ein Himmelbett, Truhen, ein Kleiderschrank, ein Kachelofen. Das Erkertürmchen dient als Lesenische mit Sessel.
 - **Bad:** modern, mit Badewanne, Dusche, Doppelwaschtisch und WC; Feinsteinzeug in Sandsteinton, eine Tür aus Eiche.
 
-**4. Obergeschoss, 17,5–21,5 m · Kinder.** **Zwei** Kinderkammern mit Betten, Schränken und Schreibpulten, eine Spielstube mit Kachelofen, ein Kinderbad (modern). Bemalte Balkendecken mit Sternen, Eichendielen. Das Erkertürmchen ist ein Versteck mit Kissen.
+**4. Obergeschoss, 17,5–21,5 m · Kinder.** **Zwei** Kinderkammern mit Betten, Schränken und Schreibpulten, eine Spielstube, ein Kinderbad (modern); der Kachelofen steht in der ersten Kinderkammer am Schornstein. Bemalte Balkendecken mit Sternen, Eichendielen. Das Erkertürmchen ist ein Versteck mit Kissen.
 
 **5. Obergeschoss, 21,5–26 m · Studierstube und Gästekammer.** Die Studierstube mit Bücherregalen bis unter die Decke, einem Lesetisch und dem Kachelofen; das Erkertürmchen mit einem Fernrohr. Daneben eine Gästekammer mit Bettstatt und Truhe.
 
@@ -1403,34 +1408,35 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 |---|---|---|---|
 | Erdgeschoss (0–5 m · Burgküche · Station 10) | Vorratskammer | **1,6–6** | **1,6–3,2** |
 | Erdgeschoss (0–5 m · Burgküche · Station 10) | Burgküche 10,8 × 7,8 m | **1,6–12,4** | **1,6–9,4** |
-| Erdgeschoss (0–5 m · Burgküche · Station 10) | Treppe, 6 Stufen | **0,4–5,6** | **11,2–12,6** |
+| Erdgeschoss (0–5 m · Burgküche · Station 10) | Treppe, 6 Stufen | **0,4–5,6** | **12–13,8** |
 | Erdgeschoss (0–5 m · Burgküche · Station 10) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
-| Erdgeschoss (0–5 m · Burgküche · Station 10) | Türen (Angel, Breite) | 1/9,4 (1) · 3,6/9,4 (1,6) · 3,2/3,2 (0,9) | |
+| Erdgeschoss (0–5 m · Burgküche · Station 10) | Türen (Angel, Breite) | 1/11 (1) · 3,6/9,4 (1,6) · 3,2/3,2 (0,9) | |
 | 1. Obergeschoss (5–9 m · Backstube der Kochschule) | Backstube 10,8 × 7,8 m | **1,6–12,4** | **1,6–9,4** |
-| 1. Obergeschoss (5–9 m · Backstube der Kochschule) | Treppe, 23 Stufen | **1,65–2,65** | **2,35–7,35** |
+| 1. Obergeschoss (5–9 m · Backstube der Kochschule) | Treppe, 23 Stufen | **1,65–2,6** | **2,35–7,2** |
 | 1. Obergeschoss (5–9 m · Backstube der Kochschule) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 | 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Lehrküche 11,6 × 8,6 m | **1,2–12,8** | **1,2–9,8** |
-| 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Treppe, 23 Stufen | **1,25–2,25** | **2,35–7,85** |
+| 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Treppe, 23 Stufen | **4–8,85** | **8,9–9,8** |
 | 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
-| 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Türen (Angel, Breite) | 1,2/1,25 (1) | |
-| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Gästezimmer 1 | **3,15–7,6** | **1,2–5,4** |
+| 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Türen (Angel, Breite) | 1,2/1,25 (1) · 7,8/3,02 (0,8) | |
+| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Gästezimmer 1 | **3,55–7,6** | **1,2–7,9** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Gästezimmer 2 | **7,75–12,8** | **1,2–7,9** |
-| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Treppe, 23 Stufen | **1,25–2,25** | **2,35–7,85** |
+| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Treppe, 23 Stufen | **1,65–2,6** | **2,35–7,2** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
-| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Türen (Angel, Breite) | 6,5/7,9 (0,9) · 9,2/7,9 (0,9) | |
-| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Gästezimmer 3 | **3,15–7,6** | **1,2–5,4** |
+| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Türen (Angel, Breite) | 3,8/5,52 (0,8) · 8/5,52 (0,8) · 6,5/7,9 (0,9) · 11,2/7,9 (0,9) | |
+| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Gästezimmer 3 | **3,55–7,6** | **1,2–7,9** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Gästezimmer 4 | **7,75–12,8** | **1,2–7,9** |
-| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Treppe, 23 Stufen | **1,25–2,25** | **2,35–7,85** |
+| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Treppe, 23 Stufen | **4–8,85** | **8,9–9,8** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
-| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Türen (Angel, Breite) | 6,5/7,9 (0,9) · 9,2/7,9 (0,9) | |
-| 5. Obergeschoss (21–25 m · Salon und Frühstück) | Salon der Gäste | **1,2–12,8** | **1,2–9,8** |
-| 5. Obergeschoss (21–25 m · Salon und Frühstück) | Treppe, 23 Stufen | **1,25–2,25** | **2,35–7,85** |
+| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Türen (Angel, Breite) | 3,8/5,52 (0,8) · 8/5,52 (0,8) · 6,5/7,9 (0,9) · 11,2/7,9 (0,9) | |
+| 5. Obergeschoss (21–25 m · Salon und Frühstück) | Salon der Gäste | **1,2–15** | **1,2–12** |
+| 5. Obergeschoss (21–25 m · Salon und Frühstück) | Treppe, 23 Stufen | **1,65–2,6** | **2,35–7,2** |
 | 5. Obergeschoss (21–25 m · Salon und Frühstück) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 | 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Brautsuite: Schlafkammer | Mitte **5** | Mitte **8,6** |
-| 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Treppe, 17 Stufen | **1,25–2,25** | **2,8–6,9** |
+| 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Treppe, 17 Stufen | **4–8,1** | **8,9–9,8** |
 | 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
+| 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Türen (Angel, Breite) | 4/3,6 (0,8) | |
 | 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Brautsuite: Turmstube | Mitte **7** | Mitte **8,4** |
-| 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Treppe, 17 Stufen | **1,25–2,25** | **2,8–6,9** |
+| 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Treppe, 17 Stufen | **1,65–2,6** | **2,35–6,45** |
 | 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Küchentechnik, Bäder, WC (hellblau) · Höhen ab Erdgeschoss, 1,0 m über dem Hof | Mitte **50** | Mitte **1,4** |
 
@@ -1448,7 +1454,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 
 **Treppen.**
 - **Wendeltreppe:** in der Ostsüdostecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **155** Stufen von **20 cm**, in einem Steinschacht durch die Fachwerkgeschosse.
-- **Eichentreppe:** gerade Läufe am Ostnordostgiebel, vom **1. Obergeschoss** bis unter das Dach, **23** Stufen je Steingeschoss, **17** im Fachwerk. Sie ist der zweite Rettungsweg.
+- **Eichentreppe:** gerade Läufe, vom **1. Obergeschoss** bis unter das Dach, abwechselnd im Flur am Ostnordostgiebel und an der Hofwand, sodass nie ein Lauf über dem des Geschosses darunter liegt; **23** Stufen von **17,4 cm** auf **21 cm** je Steingeschoss, **17** im Fachwerk. Sie ist der zweite Rettungsweg.
 - **Backstube:** Ihr zweiter Weg führt über die Eichentreppe ins **2. Obergeschoss** und durch den Gang zum Festsaal.
 - **Burgküche:** Ihr zweiter Weg ist das Portal.
 
@@ -1538,27 +1544,28 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Erdgeschoss (0–4,5 m · Station 11) | Schatzkammer I | **1,6–7** | **1,6–9,4** |
 | Erdgeschoss (0–4,5 m · Station 11) | Vorraum | **7,2–10,4** | **1,6–9,4** |
 | Erdgeschoss (0–4,5 m · Station 11) | Treppe, 6 Stufen | **6,6–9,2** | **11,2–12,6** |
-| Erdgeschoss (0–4,5 m · Station 11) | Treppe, 25 Stufen | **9,35–10,35** | **2–7,6** |
-| Erdgeschoss (0–4,5 m · Station 11) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
-| Erdgeschoss (0–4,5 m · Station 11) | Türen (Angel, Breite) | 7,4/9,4 (1,4) | |
+| Erdgeschoss (0–4,5 m · Station 11) | Treppe, 25 Stufen | **8,25–9,25** | **2,35–7,95** |
+| Erdgeschoss (0–4,5 m · Station 11) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
+| Erdgeschoss (0–4,5 m · Station 11) | Türen (Angel, Breite) | 7,4/9,4 (1,4) · 7/8 (1) | |
 | 1. Obergeschoss (4,5–9 m · Station 11 · Erker über Eck) | Schatzkammer II | **1,6–7** | **1,6–9,4** |
-| 1. Obergeschoss (4,5–9 m · Station 11 · Erker über Eck) | Treppe, 25 Stufen | **9,35–10,35** | **2–7,6** |
-| 1. Obergeschoss (4,5–9 m · Station 11 · Erker über Eck) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
+| 1. Obergeschoss (4,5–9 m · Station 11 · Erker über Eck) | Treppe, 25 Stufen | **7,25–8,25** | **2,35–7,95** |
+| 1. Obergeschoss (4,5–9 m · Station 11 · Erker über Eck) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
+| 1. Obergeschoss (4,5–9 m · Station 11 · Erker über Eck) | Türen (Angel, Breite) | 7/8 (1) | |
 | 2. Obergeschoss (9–13 m · Archiv · nicht öffentlich) | Archiv der Burg | **1,2–10,8** | **1,2–9,8** |
-| 2. Obergeschoss (9–13 m · Archiv · nicht öffentlich) | Treppe, 23 Stufen | **9,75–10,75** | **2–7,5** |
-| 2. Obergeschoss (9–13 m · Archiv · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
+| 2. Obergeschoss (9–13 m · Archiv · nicht öffentlich) | Treppe, 23 Stufen | **8,25–9,25** | **2,35–7,85** |
+| 2. Obergeschoss (9–13 m · Archiv · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
 | 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Bibliothek mit Lesesaal | **1,2–10,8** | **1,2–9,8** |
-| 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Treppe, 23 Stufen | **9,75–10,75** | **2–7,5** |
-| 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
-| 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Wendeltreppe Ø **1,2 m** | Mitte **8,2** | Mitte **1,9** |
-| Galerie (17,5–22 m · Bücherschränke, Lesekabinett im Ecktürmchen) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
-| Galerie (17,5–22 m · Bücherschränke, Lesekabinett im Ecktürmchen) | Wendeltreppe Ø **1,2 m** | Mitte **8,2** | Mitte **1,9** |
+| 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Treppe, 23 Stufen | **7,25–8,25** | **2,35–7,85** |
+| 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
+| 3. Obergeschoss (13–22 m · Saal über zwei Geschosse) | Wendeltreppe Ø **1,2 m** | Mitte **5,7** | Mitte **1,95** |
+| Galerie (17,5–22 m · Bücherschränke, Lesekabinett im Ecktürmchen) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
+| Galerie (17,5–22 m · Bücherschränke, Lesekabinett im Ecktürmchen) | Wendeltreppe Ø **1,2 m** | Mitte **5,7** | Mitte **1,95** |
 | 6. Geschoss (22–25 m · Fachwerk · nicht öffentlich) | Restaurierungswerkstatt | Mitte **5** | Mitte **8,6** |
-| 6. Geschoss (22–25 m · Fachwerk · nicht öffentlich) | Treppe, 17 Stufen | **9,75–10,75** | **2–6,1** |
-| 6. Geschoss (22–25 m · Fachwerk · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
+| 6. Geschoss (22–25 m · Fachwerk · nicht öffentlich) | Treppe, 17 Stufen | **8,25–9,25** | **2,35–6,45** |
+| 6. Geschoss (22–25 m · Fachwerk · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
 | 7. Geschoss (25–28 m · Fachwerk · nicht öffentlich) | Depot | Mitte **4,6** | Mitte **8,6** |
-| 7. Geschoss (25–28 m · Fachwerk · nicht öffentlich) | Treppe, 17 Stufen | **9,75–10,75** | **2–6,1** |
-| 7. Geschoss (25–28 m · Fachwerk · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **10,2** | Mitte **9,2** |
+| 7. Geschoss (25–28 m · Fachwerk · nicht öffentlich) | Treppe, 17 Stufen | **7,25–8,25** | **2,35–6,45** |
+| 7. Geschoss (25–28 m · Fachwerk · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **10,5** | Mitte **1,7** |
 |  | Wände dunkel · Stein hell · Holz braun · Vitrinen hellblau gefüllt · Höhen ab Erdgeschoss, 1,0 m über dem Hof | Mitte **50** | Mitte **1,4** |
 
 **Der Turm.** **12 × 11 m**, Stein bis **22 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **28 m**, First **ca. 37 m**. Er ist der kleinste der Wohntürme und das Gedächtnis der Burg. Unten liegt der Schatz, darüber das Archiv. In der Mitte steht ein hoher Bibliothekssaal mit Galerie, unter dem Dach die Werkstatt, in der die Stücke der Burg gepflegt werden.
@@ -1571,8 +1578,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 **Zugang vom Hof.** Eine Freitreppe aus Kalkstein, **2,6 m** breit, **6** Stufen von **16,7 cm** auf **30 cm**, unter dem Erker über Eck. Das Portal ist ein Vorhangbogen aus Sandstein mit **zwei** Kehlen, darüber eine Inschrifttafel „CLAVIS · FIDES · MEMORIA · INGELRAM MCCCCXX“ (Schlüssel, Treue, Gedächtnis). Die Tür aus Eiche ist mit Eisenbändern im Rautenmuster beschlagen und hat ein Schloss mit **drei** Riegeln.
 
 **Treppen.**
-- **Wendeltreppe:** in der Südecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **140** Stufen von **20 cm**.
-- **Eichentreppe:** gerade Läufe am Südwestgiebel, vom Erdgeschoss bis unter das Dach, zweiter Rettungsweg. Je Geschoss **23–25** Stufen von **17,4–18 cm** auf **22–24 cm**; im Bibliothekssaal **zwei** Läufe mit einem Podest an der Galerie; im Fachwerk **17** Stufen.
+- **Wendeltreppe:** in der Westecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **140** Stufen von **20 cm**. Die Südecke gehört dem Erker über Eck.
+- **Eichentreppe:** gerade Läufe am Südwestgiebel, abwechselnd in **zwei** Spuren nebeneinander, sodass nie ein Lauf über dem des Geschosses darunter liegt, vom Erdgeschoss bis unter das Dach, zweiter Rettungsweg. Je Geschoss **23–25** Stufen von **17,4–18 cm** auf **22–24 cm**; im Bibliothekssaal **zwei** Läufe mit einem Podest an der Galerie; im Fachwerk **17** Stufen.
 - **Vorraum:** Beide Treppen liegen in einem Vorraum neben der Schatzkammer, der durch eine Eisentür von ihr getrennt ist.
 
 **Mauern.** **1,6 m** bis **9 m**, darüber **1,2 m** bis **22 m**, im Fachwerk **0,25 m**.
@@ -1650,24 +1657,24 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Erdgeschoss (0–4,5 m · Station 12 · Burgkrippe) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | Erdgeschoss (0–4,5 m · Station 12 · Burgkrippe) | Türen (Angel, Breite) | 6/1,5 (1,6) | |
 | 1. Obergeschoss (4,5–9 m · Station 12 · Krippen) | Krippen aus mehreren Jahrhunderten | **1,5–11,5** | **1,5–9,5** |
-| 1. Obergeschoss (4,5–9 m · Station 12 · Krippen) | Treppe, 25 Stufen | **10,45–11,45** | **2,4–8** |
+| 1. Obergeschoss (4,5–9 m · Station 12 · Krippen) | Treppe, 25 Stufen | **9,45–10,45** | **2,4–8** |
 | 1. Obergeschoss (4,5–9 m · Station 12 · Krippen) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Christbaumschmuck und Hauskapelle | **1,2–11,8** | **1,2–9,8** |
-| 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Treppe, 28 Stufen | **10,75–11,75** | **2,4–8,2** |
+| 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Treppe, 28 Stufen | **10,45–11,45** | **2,4–8,2** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Türen (Angel, Breite) | 8,4/1,2 (1) | |
 | 3. Obergeschoss (14–17,5 m · Station 12 · Gang zum Bergfried) | Weihnachtsstube um 1900 | **1,2–11,8** | **1,2–9,8** |
-| 3. Obergeschoss (14–17,5 m · Station 12 · Gang zum Bergfried) | Treppe, 20 Stufen | **10,75–11,75** | **2,4–6,8** |
+| 3. Obergeschoss (14–17,5 m · Station 12 · Gang zum Bergfried) | Treppe, 20 Stufen | **9,45–10,45** | **2,4–6,8** |
 | 3. Obergeschoss (14–17,5 m · Station 12 · Gang zum Bergfried) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 3. Obergeschoss (14–17,5 m · Station 12 · Gang zum Bergfried) | Türen (Angel, Breite) | 9,4/9,8 (1,4) | |
 | 4. Obergeschoss (17,5–21 m · Station 12) | Gebäck und Bräuche | **1,2–11,8** | **1,2–9,8** |
-| 4. Obergeschoss (17,5–21 m · Station 12) | Treppe, 20 Stufen | **10,75–11,75** | **2,4–6,8** |
+| 4. Obergeschoss (17,5–21 m · Station 12) | Treppe, 20 Stufen | **10,45–11,45** | **2,4–6,8** |
 | 4. Obergeschoss (17,5–21 m · Station 12) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
-| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Treppe, 17 Stufen | **10,75–11,75** | **2,4–6,5** |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Treppe, 17 Stufen | **9,45–10,45** | **2,4–6,5** |
 | 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
-| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Türen (Angel, Breite) | 2/6,6 (0,8) · 3,2/6,6 (0,8) | |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Türen (Angel, Breite) | 1,5/6,6 (0,8) · 3,2/6,6 (0,9) · 8,5/7,85 (0,9) | |
 | 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Turmcafé · ca. 32 Plätze | Mitte **6,5** | Mitte **3,6** |
-| 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Treppe, 17 Stufen | **10,75–11,75** | **2,4–6,5** |
+| 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Treppe, 17 Stufen | **10,45–11,45** | **2,4–6,5** |
 | 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Küche, WC und Aufzug (hellblau) · Höhen ab Erdgeschoss | Mitte **52** | Mitte **1,4** |
 
@@ -1685,7 +1692,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 
 **Treppen und Aufzug.**
 - **Wendeltreppe:** in der Südsüdwestecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **135** Stufen von **20 cm**. An jedem Podest eine Tür in die Ausstellung, die außerhalb der Öffnungszeiten geschlossen ist. So erreichen Cafégäste das Café auch ohne Eintrittskarte.
-- **Eichentreppe:** gerade Läufe am Ostnordostgiebel, vom Erdgeschoss bis unter das Dach, zweiter Rettungsweg. Je Geschoss **20–28** Stufen von **17,5–18 cm**, im Fachwerk **17** Stufen.
+- **Eichentreppe:** gerade Läufe am Ostnordostgiebel, abwechselnd in **zwei** Spuren nebeneinander, sodass nie ein Lauf über dem des Geschosses darunter liegt, vom Erdgeschoss bis unter das Dach, zweiter Rettungsweg. Je Geschoss **20–28** Stufen von **17,5–18 cm**, im Fachwerk **17** Stufen.
 - **Aufzug:** modern, für Besucher, Cafégäste und die Waren der Konditorei — Ausnahme vom historischen Bestand, bewusst so. Der Schacht von **1,9 × 1,6 m** liegt an der Südsüdostmauer neben der Wendeltreppe und tritt, wo die Mauer dünner wird, in die Räume; dort ist er mit Eiche verkleidet. Die Kabine misst **1,1 × 1,4 m**, für **acht** Personen, und ist mit Eiche ausgekleidet, mit Leuchten in Kerzenform. **Sieben** Haltestellen: **0, 4,5, 9, 14, 17,5, 21** und **24 m**. Damit sind Ausstellung, Café und auch der Gang zum Bergfried ohne Stufen erreichbar.
 
 **Mauern.** **1,5 m** bis **9 m**, darüber **1,2 m** bis **21 m**, im Fachwerk **0,25 m**.
@@ -1734,8 +1741,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 
 **6. Geschoss, 21–24 m · Küche und Konditorei, Fachwerk.**
 - **Küche und Konditorei:** modern, für das Turmcafé, mit einem Tortentisch aus Eiche.
-- **Gästetoiletten:** **zwei** WC (modern), eines barrierefrei.
-- **Personal:** ein Raum für das Personal und ein Lager.
+- **Gästetoiletten:** **zwei** WC (modern), eines barrierefrei mit einer Tür von **0,9 m**.
+- **Personal:** ein Raum für Personal und Lager am Flur, mit Spinden, einem Tisch und einem Regal für Vorräte.
 - **Aufzug:** Er bringt auch die Waren von unten herauf.
 
 **7. Geschoss, 24–27 m · Turmcafé, Fachwerk.**
@@ -1770,11 +1777,13 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Geschoss | Teil | x | y |
 |---|---|---|---|
 | Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Schiff 8 × 14 m · Netzgewölbe | Mitte **5** | Mitte **11** |
+| Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Wendeltreppe Ø **1,6 m** | Mitte **6,9** | Mitte **2,2** |
 | Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
 | Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Türen (Angel, Breite) | 4/1 (1) · 6/1 (1) · 9/1,5 (1) | |
 | Empore | 5 m · Herrschaftsempore, Gang, Kirchenschatz | Mitte **5** | Mitte **−3,4** |
+| Empore | Wendeltreppe Ø **1,6 m** | Mitte **6,9** | Mitte **2,2** |
 | Empore | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
-| Empore | Türen (Angel, Breite) | 1/6,5 (1,4) | |
+| Empore | Türen (Angel, Breite) | 1/6 (1,4) | |
 | Turmkammer (12–16 m · Sakristei, nicht öffentlich) | Sakristei | Mitte **5** | Mitte **15,5** |
 | Turmkammer (12–16 m · Sakristei, nicht öffentlich) | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
 | Glockenstube (16–22 m · Schallarkaden) | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
@@ -1787,9 +1796,9 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 - **Fenster:** **drei** hohe, zweibahnige Spitzbogenfenster je Langseite, **1,4 m** breit, von **3 bis 10 m**, mit Fischblasenmaßwerk. Das mittlere Fenster der Westseite sitzt höher, über dem Dach des Gangs. Im Südgiebel über dem Portal eine Maßwerkrose von Ø **2,4 m**.
 - **Glasfenster:** Sie erzählen die Weihnachtsgeschichte von der Verkündigung bis zur Flucht nach Ägypten, in Rubinrot, Kobaltblau, Smaragdgrün und Gold; in der Rose der Stern von Bethlehem.
 - **Südportal:** ein Spitzbogenportal mit **drei** Kehlen und Rundstäben, an den Gewänden Konsolen mit Engeln. Das Tympanon zeigt die Geburt Christi mit Ochs und Esel und darüber den Stern, farbig gefasst und vergoldet. Die Türflügel aus Eiche tragen geschmiedete Rankenbänder. Vor dem Portal stehen die **zwei** Eiben.
-- **Dach:** Satteldach aus Schiefer, **ca. 61°**, mit Firstkamm aus Blei; am Südgiebel ein Steinkreuz.
+- **Dach:** Satteldach aus Schiefer, **ca. 61°**, mit Firstkamm aus Blei; am Südgiebel ein Steinkreuz, auf dem First ein kleiner Dachreiter mit Knauf.
 - **Chorturm:** rund, Mauern **1,0 m**, außen Ø **8 m**. Unter der Traufe läuft ein Spitzbogenfries. Die Glockenstube hat **vier** spitzbogige Schallarkaden, darüber steht ein Kegelhelm aus Schiefer bis **ca. 32 m** mit Knauf, Kreuz und vergoldetem Hahn.
-- **Treppentürmchen:** In der Ecke zwischen Schiff und Turm im Nordosten steht ein Treppentürmchen von Ø **2,5 m** mit einer Wendeltreppe zu Turmkammer und Glockenstube, darüber ein kleiner Spitzhelm.
+- **Treppentürmchen:** In der Ecke zwischen Schiff und Turm im Nordosten steht ein Treppentürmchen von Ø **2,5 m** mit einer Wendeltreppe zu Turmkammer und Glockenstube, darüber ein kleiner Spitzhelm. Man betritt es aus dem Chor.
 
 **Erdgeschoss · Schiff und Chor.** Station 13.
 
@@ -1843,11 +1852,12 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Vorhalle (0–5 m) | Wendeltreppe Ø **2,4 m** | Mitte **19,3** | Mitte **2,7** |
 | Vorhalle (0–5 m) | Türen (Angel, Breite) | 10,2/1,4 (0,8) · 11,8/1,4 (0,8) · 14/6,4 (0,9) · 18/6,4 (0,9) · 20,6/7,4 (1,2) | |
 | Saal (5–13 m, Tonne bis ca. 17 m · Station 14) | Saal 19,6 × 10,6 m · offene Holztonne | **1,2–20,8** | **1,2–11,8** |
+| Saal (5–13 m, Tonne bis ca. 17 m · Station 14) | Wendeltreppe Ø **1,2 m** | Mitte **5** | Mitte **1,9** |
 | Saal (5–13 m, Tonne bis ca. 17 m · Station 14) | Wendeltreppe Ø **2,4 m** | Mitte **19,3** | Mitte **2,7** |
 | Musikantenempore | Musikanten- empore | **1,2–20,8** | **1,2–11,8** |
 | Musikantenempore | Luftraum des Saals | Mitte **13** | Mitte **6,5** |
 | Musikantenempore | ca. 9 m · Ankunft des Gangs | Mitte **11** | Mitte **−3,4** |
-| Musikantenempore | Wendeltreppe Ø **1,2 m** | Mitte **4** | Mitte **11** |
+| Musikantenempore | Wendeltreppe Ø **1,2 m** | Mitte **5** | Mitte **1,9** |
 | Musikantenempore | Wendeltreppe Ø **2,4 m** | Mitte **19,3** | Mitte **2,7** |
 | Musikantenempore | Türen (Angel, Breite) | 1,2/2,6 (1,4) | |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Anrichte, WC, Aufzug und Speiseaufzug · Höhen ab Boden der Vorhalle | Mitte **34** | Mitte **1,4** |
@@ -1912,28 +1922,29 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Geschoss | Teil | x | y |
 |---|---|---|---|
 | Erdgeschoss (0–4 m · Gewölbe erhalten) | Frühstücksraum | **5,75–10,5** | **4,75–12,5** |
-| Erdgeschoss (0–4 m · Gewölbe erhalten) | Treppe, 23 Stufen | **1,55–2,55** | **2–7,5** |
+| Erdgeschoss (0–4 m · Gewölbe erhalten) | Treppe, 23 Stufen | **2,45–3,4** | **2,3–7,8** |
 | Erdgeschoss (0–4 m · Gewölbe erhalten) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| Erdgeschoss (0–4 m · Gewölbe erhalten) | Türen (Angel, Breite) | 1,5/5,6 (1,6) · 5,6/10,6 (0,9) | |
+| Erdgeschoss (0–4 m · Gewölbe erhalten) | Türen (Angel, Breite) | 1,5/5,6 (1,6) · 5,8/4,75 (0,9) · 5,6/10,6 (0,9) | |
 | 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Aufenthaltsraum | **1,5–10,5** | **1,5–10** |
-| 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Treppe, 23 Stufen | **1,55–2,55** | **2–7,5** |
+| 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Treppe, 23 Stufen | **1,5–2,45** | **2,3–7,8** |
 | 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| 2. Obergeschoss (8–12 m · 16 Betten) | Treppe, 23 Stufen | **1,25–2,25** | **2–7,5** |
+| 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Türen (Angel, Breite) | 4,2/10,4 (0,8) · 8/10 (0,9) | |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Treppe, 23 Stufen | **2,45–3,4** | **2,3–7,8** |
 | 2. Obergeschoss (8–12 m · 16 Betten) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| 2. Obergeschoss (8–12 m · 16 Betten) | Türen (Angel, Breite) | 4,2/3,6 (0,9) · 4,2/7,45 (0,9) · 4,2/11,6 (0,9) | |
-| 3. Obergeschoss (12–16 m · 16 Betten · Gang) | Treppe, 23 Stufen | **1,25–2,25** | **2–7,5** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Türen (Angel, Breite) | 4,6/3,2 (0,8) · 4,2/3,6 (0,9) · 4,6/7,2 (0,8) · 4,2/7,45 (0,9) · 4,6/11,15 (0,8) · 4,2/11,6 (0,9) | |
+| 3. Obergeschoss (12–16 m · 16 Betten · Gang) | Treppe, 23 Stufen | **1,5–2,45** | **2,3–7,8** |
 | 3. Obergeschoss (12–16 m · 16 Betten · Gang) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| 3. Obergeschoss (12–16 m · 16 Betten · Gang) | Türen (Angel, Breite) | 4,2/3,6 (0,9) · 4,2/7,45 (0,9) · 4,2/11,6 (0,9) · 2,4/12,8 (1) | |
-| 4. Obergeschoss (16–20 m · 16 Betten) | Treppe, 23 Stufen | **1,25–2,25** | **2–7,5** |
+| 3. Obergeschoss (12–16 m · 16 Betten · Gang) | Türen (Angel, Breite) | 4,6/3,2 (0,8) · 4,2/3,6 (0,9) · 4,6/7,2 (0,8) · 4,2/7,45 (0,9) · 4,6/11,15 (0,8) · 4,2/11,6 (0,9) · 3,1/14 (1) | |
+| 4. Obergeschoss (16–20 m · 16 Betten) | Treppe, 23 Stufen | **2,45–3,4** | **2,3–7,8** |
 | 4. Obergeschoss (16–20 m · 16 Betten) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| 4. Obergeschoss (16–20 m · 16 Betten) | Türen (Angel, Breite) | 4,2/3,6 (0,9) · 4,2/7,45 (0,9) · 4,2/11,6 (0,9) | |
-| 5. Geschoss (20–23 m · Fachwerk · 12 Betten) | Treppe, 17 Stufen | **1,25–2,25** | **2–6,1** |
+| 4. Obergeschoss (16–20 m · 16 Betten) | Türen (Angel, Breite) | 4,6/3,2 (0,8) · 4,2/3,6 (0,9) · 4,6/7,2 (0,8) · 4,2/7,45 (0,9) · 4,6/11,15 (0,8) · 4,2/11,6 (0,9) | |
+| 5. Geschoss (20–23 m · Fachwerk · 12 Betten) | Treppe, 17 Stufen | **1,5–2,45** | **3,7–7,8** |
 | 5. Geschoss (20–23 m · Fachwerk · 12 Betten) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| 5. Geschoss (20–23 m · Fachwerk · 12 Betten) | Türen (Angel, Breite) | 4,2/2,85 (0,9) · 4,2/9,65 (0,9) | |
+| 5. Geschoss (20–23 m · Fachwerk · 12 Betten) | Türen (Angel, Breite) | 4,6/2,25 (0,8) · 4,2/2,85 (0,9) · 4,6/9,05 (0,8) · 4,2/9,65 (0,9) | |
 | 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Dachstube mit Teeküche | Mitte **8** | Mitte **10,8** |
-| 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Treppe, 17 Stufen | **1,25–2,25** | **2–6,1** |
+| 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Treppe, 17 Stufen | **2,45–3,4** | **3,7–7,8** |
 | 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
-| 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Türen (Angel, Breite) | 4,2/4,2 (0,9) · 8/4,2 (0,9) · 5/6,9 (0,9) | |
+| 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Türen (Angel, Breite) | 4,6/2,25 (0,8) · 8,4/2,25 (0,8) · 4,2/4,2 (0,9) · 9/6,9 (0,9) | |
 |  | Wände dunkel · Holz braun · modern (hellblau): Küche, Bäder, WC, Aufzug · Höhen ab Erdgeschoss | Mitte **70** | Mitte **3,4** |
 
 **Grundsatz.** Außen ist das Haus ganz original: Mauern, Fachwerk, Dach und Fenster. Innen wurde es **2024–2025** saniert. Dabei blieben die alten Wände, Gewölbe, bemalten Balkendecken, Steingewände und der Kachelofen erhalten. Technik und Einrichtung sind dagegen auf dem neuesten Stand: hell, klar und bequem, zwischen dem alten Stein und Holz.
@@ -1948,7 +1959,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 
 **Treppen und Aufzug.**
 - **Wendeltreppe:** in der Nordwestecke, Ø **2,4 m**, aus Sandstein, vom Erdgeschoss bis unter das Dach, rund **130** Stufen.
-- **Eichentreppe:** an der Westwand, gerade Läufe vom Erdgeschoss bis ins Dach, als zweiter Rettungsweg. Je Steingeschoss **23** Stufen von **17,4 cm** auf **24 cm**, im Fachwerk **17** Stufen.
+- **Eichentreppe:** an der Westwand, gerade Läufe vom Erdgeschoss bis ins Dach, abwechselnd in **zwei** Spuren nebeneinander, sodass nie ein Lauf über dem des Geschosses darunter liegt, als zweiter Rettungsweg; das Portal schlägt nach außen auf. Je Steingeschoss **23** Stufen von **17,4 cm** auf **24 cm**, im Fachwerk **17** Stufen.
 - **Aufzug:** modern, neben der Wendeltreppe, Kabine **1,1 × 1,4 m**, Haltestellen in allen Geschossen.
 - **Gang:** Im **3. Obergeschoss** kommt der Gang von Wohnturm 1 an.
 - **Sicherheit:** eine Brandmeldeanlage mit Meldern in allen Räumen, Sicherheitsbeleuchtung und Rauchschutztüren aus Eiche mit Glas an den Treppen.
@@ -2016,19 +2027,18 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Halle mit Ahnengalerie | **1–10** | **6,55–10,6** |
 | Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Esszimmer | **1–10** | **1–6,4** |
 | Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Küche | **1–8,45** | **10,75–15** |
-| Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Treppe, 12 Stufen | **1,1–2,3** | **6,6–9,8** |
-| Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Treppe, 12 Stufen | **2,4–3,6** | **6,6–9,8** |
-| Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Türen (Angel, Breite) | 11/7,8 (1,6) · 6/6,4 (0,9) · 6/10,6 (0,9) | |
+| Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Treppe, 12 Stufen | **1,75–4,95** | **7,6–8,6** |
+| Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Treppe, 12 Stufen | **1,75–4,95** | **8,65–9,65** |
+| Erdgeschoss (0–4,5 m · Halle, Esszimmer, Küche) | Türen (Angel, Breite) | 11/7,8 (1,6) · 6/6,4 (0,9) · 6/10,6 (0,9) · 8,75/10,6 (0,8) | |
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Diele | **1–10** | **7,55–10,6** |
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Salon | **1–10** | **1–7,4** |
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Bibliothek | **1–6,2** | **10,75–15** |
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Gäste | **6,35–10** | **10,75–15** |
-| Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Treppe, 12 Stufen | **1,1–2,3** | **6,6–9,8** |
-| Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Treppe, 12 Stufen | **2,4–3,6** | **6,6–9,8** |
-| Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Türen (Angel, Breite) | 11/4,2 (1,4) · 4,6/10,6 (0,9) · 7,4/10,6 (0,9) · 6/7,4 (0,9) | |
+| Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Treppe, 12 Stufen | **1,75–4,95** | **7,6–8,6** |
+| Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Treppe, 12 Stufen | **1,75–4,95** | **8,65–9,65** |
+| Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Türen (Angel, Breite) | 11/4,2 (1,4) · 6,6/13,5 (0,8) · 4,6/10,6 (0,9) · 7,4/10,6 (0,9) · 6/7,4 (0,9) | |
 | Dachgeschoss (9–13 m · Wohnung · Gang) | Burgherren | **1–6,6** | **1–6,4** |
-| Dachgeschoss (9–13 m · Wohnung · Gang) | Treppe, 12 Stufen | **1,1–2,3** | **6,6–9,8** |
-| Dachgeschoss (9–13 m · Wohnung · Gang) | Türen (Angel, Breite) | 1,6/15 (1,2) · 6/6,4 (0,9) · 3,4/10,6 (0,9) · 6,6/10,6 (0,9) | |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Türen (Angel, Breite) | 6,6/4,6 (0,9) · 7,3/7 (0,8) · 1,6/15 (1,2) · 6/6,4 (0,9) · 3,4/10,6 (0,9) · 6,6/10,6 (0,9) | |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Bäder und WC (hellblau) | Mitte **48** | Mitte **1,4** |
 
 **Grundsatz.** Hier wohnen die Burgherren, die Familie **von Eporedor**, Nachfahren des Fürstenhauses des Eporedorix: Alwyn, Gwyneth und ihre Tochter Bethan. Das Haus ist historisch, und die Burgherren erhalten so viel wie möglich: Mauern, Decken, Böden, Kamine, Malereien, Fenster und Türen sind aus der Bauzeit. Zeitgemäß sind nur Einrichtung und Möbel. Sie stammen aus den Jahren um **1996 bis 2001**, sind also nicht neu, aber auch nicht alt, solide und wohnlich. Bäder und WC sind modern.

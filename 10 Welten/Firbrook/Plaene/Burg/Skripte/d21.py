@@ -115,12 +115,12 @@ for k,x in enumerate(np.arange(0.4,L-1,4.0)):
 S.rect(0,1.0,L,1.8,C['holz'],a=0.5,lw=0.4,z=3)           # Bohlengang 1,8 m
 for x in np.arange(0.5,L,0.5): S.line([(x,1.0),(x,2.8)],c=C['holzd'],lw=0.15,z=3)
 for x in np.arange(2.0,L,4.0): S.circ(x,2.7,0.13,C['holzd'],z=8)
-S.line([(0,2.95),(L,2.95)],c=C['rot'],lw=0.7,ls='--',z=8); S.txt(L-9,3.35,'Traufe des Pultdachs',5.5,C['rot'])
-# Steintreppe an der Zwingerseite: 36 Stufen von 25 cm = 9 m, Podest 1,5 m
-S.stairs(6,3.1,1.2,9.0,36,horiz=True)
-S.rect(15,3.1,1.5,1.2,C['stein'],lw=0.5,z=6)
-S.ax.annotate('',xy=(16.4+S.ox,2.9+S.oy),xytext=(16.4+S.ox,3.2+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=9)
-S.txt(10.5,5.1,'Steintreppe 1,2 m breit\n36 Stufen 18/25 cm',6)
+S.line([(0,3.2),(L,3.2)],c=C['rot'],lw=0.7,ls='--',z=8); S.txt(L-9,3.6,'Traufe des Pultdachs',5.5,C['rot'])
+# Steintreppe an der Zwingerseite: 35 Stufen von 18,3 cm auf 25 cm = 8,75 m, Podest 1,5 m (Simon 24.12.2026)
+S.stairs(6,3.1,1.2,8.75,35,horiz=True)
+S.rect(14.75,3.1,1.5,1.2,C['stein'],lw=0.5,z=6)
+S.ax.annotate('',xy=(16.15+S.ox,2.9+S.oy),xytext=(16.15+S.ox,3.3+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=9)
+S.txt(10.5,5.1,'Steintreppe 1,2 m breit\n35 Stufen 18,3/25 cm',6)
 S.txt(16.5,1.3,'Zugang',5.5,C['t2'])
 dim(0,-0.5,4.0,-0.5,'4 m',size=6,tz=-0.9)
 S.txt(7.0,-0.9,'Pfosten alle 4 m',5.5,C['t3']);
@@ -146,15 +146,15 @@ for z in np.arange(WG+2.5,WG+3.4,0.3): S.line([(0,z),(L,z)],c=C['kontur'],lw=0.3
 S.txt(26,WG+3.9,'Pultdach, rote Biberschwänze',5.5,C['t2'])
 S.line([(0,0.0),(L,0.0)],lw=1.2,z=7)
 S.rect(0,-0.12,L,0.12,C['t3'],lw=0.4,z=4)                                         # Traufstreifen
-# Steintreppe, ansteigend von links nach rechts, 36 Stufen
-n=36; run=0.25; rise=0.18; x0=6.0
+# Steintreppe, ansteigend von links nach rechts, 35 Stufen
+n=35; run=0.25; rise=6.4/35; x0=6.0
 pts=[(x0,0)]
 for k in range(n): pts+= [(x0+k*run,(k+1)*rise),(x0+(k+1)*run,(k+1)*rise)]
 pts+= [(x0+n*run,0)]
 S.poly(pts,C['stein'],ec=C['kontur'],lw=0.6,z=8)
-S.line([(x0,0.9),(x0+n*run,6.48+0.9)],c=C['kontur'],lw=1.0,z=9)                    # Handlauf
-S.rect(x0+n*run,0,1.5,6.48,C['stein'],ec=C['kontur'],lw=0.6,z=8)
-S.txt(x0+4.2,5.2,'36 Stufen\n18 cm hoch',6)
+S.line([(x0,0.9),(x0+n*run,6.4+0.9)],c=C['kontur'],lw=1.0,z=9)                    # Handlauf
+S.rect(x0+n*run,0,1.5,6.4,C['stein'],ec=C['kontur'],lw=0.6,z=8)
+S.txt(x0+4.2,5.2,'35 Stufen\n18,3 cm hoch',6)
 S.txt(x0+n*run+0.75,3.2,'Podest\nund Zugang',5.5,C['t2'],rot=90)
 dim(-1.2,0,-1.2,WG,'',size=6); S.txt(-2.2,WG/2,'6,4 m',6,C['t2'],rot=90)
 dim(-1.2,WG,-1.2,8.0,'',size=6); S.txt(-2.2,7.2,'1,6',5.5,C['t2'],rot=90)

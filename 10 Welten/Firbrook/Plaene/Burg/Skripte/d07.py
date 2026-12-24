@@ -34,6 +34,22 @@ def flight(t,east,n=25,x0=4.4,x1=10.65,lab_=''):
     a,b=(x0+0.2,x1-0.2) if east else (x1-0.2,x0+0.2)
     S.ax.annotate('',xy=(b+S.ox,y+0.45+S.oy),xytext=(a+S.ox,y+0.45+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
     S.txt((x0+x1)/2,y-0.45,lab_,4.5)
+# Versetzte Mauertreppe (Simon 24.12.2026): die Läufe liegen abwechselnd in zwei Kanälen der Nordwestmauer,
+# außen y 12,85–13,75 (Läufe nach Nordost steigend) und innen y 11,75–12,65 (nach Südwest steigend). So liegt nie ein Lauf
+# über dem des Geschosses darunter. Am Ende, an dem der Lauf von unten ankommt und der nächste beginnt, ein Podest über beide Kanäle.
+KAN={0:12.85,1:11.75}
+def flight2(t,k,east,n=25,x0=4.4,x1=10.65,lab_=''):
+    y=KAN[k%2]; S.stairs(x0,y,0.9,x1-x0,n,True,False)
+    a,b=(x0+0.2,x1-0.2) if east else (x1-0.2,x0+0.2)
+    S.ax.annotate('',xy=(b+S.ox,y+0.45+S.oy),xytext=(a+S.ox,y+0.45+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
+    S.txt((x0+x1)/2,y-0.3 if k%2 else y+1.15,lab_,4.5)
+def von_unten(k,x0=4.4,x1=10.65,n=25):
+    y=KAN[k%2]; S.rect(x0,y,x1-x0,0.9,C['papier'],ec=C['t3'],lw=0.5,z=6)
+    for m in range(1,n): S.line([(x0+m*(x1-x0)/n,y+0.1),(x0+m*(x1-x0)/n,y+0.8)],c=C['t3'],lw=0.25,z=6.5)
+def landing2(t,x,dx=0):
+    S.rect(x,11.75,0.9,2.0,C['stein'],z=6)                       # Podest über beide Kanäle
+    S.poly([(x,11.75),(x+0.9,11.75),(x+0.9+dx,14-t-0.02),(x+dx,14-t-0.02)],C['papier'],z=5.6,ec='none') if 14-t<11.75 else None
+    S.door(x+0.05+dx,14-t,0.8,0,-1)          # Tür aus Eiche am Podest, schlägt in den Raum auf
 def landing(t,x,dx=0):
     S.rect(x,14-t/2-0.45,0.9,0.9,C['stein'],z=6)
     S.poly([(x,14-t/2-0.45),(x+0.9,14-t/2-0.45),(x+0.9+dx,14-t-0.02),(x+dx,14-t-0.02)],C['papier'],z=5.6,ec='none')   # Gang vom Podest in den Raum
@@ -64,7 +80,7 @@ lab('Verlies','0–14 m · Mauer 3,5 m · nur durch das Angstloch')
 S.at(21,30); t=3.0; shell(t,name='Strafe und Gericht')
 S.circ(7,7,0.4,C['papier'],z=6,rolle='hind',name='Angstloch'); S.txt(7,6.2,'Angstloch, Bronzegitter',5)
 spiral(t); lift(t)
-landing(t,3.3); flight(t,True,lab_='Mauertreppe ↑ 19 m · Podest vom Verlieslauf')
+landing2(t,3.3); flight2(t,0,True,lab_='Mauertreppe ↑ 19 m · Podest vom Verlieslauf')
 S.poly([(1.8,0),(3.4,0),(4.6,t+0.02),(3.0,t+0.02)],C['papier'],z=5.6,ec='none')   # Hocheingang: Gang schräg durch die Mauer, außen nahe der Südkante
 S.door(3.0,t,1.6,0,1)                          # Tür aus Eiche an der Innenseite
 S.txt(2.6,1.5,'Hoch-\neingang',5,C['papier'])
@@ -80,7 +96,7 @@ lab('Strafe und Gericht','14–19 m · Mauer 3,0 m · Hocheingang')
 
 # ---------- 3 Wachstube 19–24 m ----------
 S.at(39,30); shell(t,name='Wachstube'); spiral(t); lift(t)
-landing(t,10.75,-0.6); flight(t,False,lab_='Mauertreppe ↑ 24 m')
+landing2(t,10.75,-0.6); von_unten(0); flight2(t,1,False,lab_='Mauertreppe ↑ 24 m')
 S.hind('Kamin',3.0,5.0,0.8,3.0,C['stein']); S.rect(3.0,5.3,0.4,2.4,C['rot'],a=0.6,z=7); S.txt(4.0,4.6,'Kamin',6,ha='left')   # an der Südwestwand
 S.mob('Wachtisch',5.2,5.6,3.6,1.4,z=6); S.txt(7.0,6.3,'Wachtisch',6,C['papier'])
 S.mob('Bank',5.2,5.0,3.6,0.4,C['holzd'],z=6); S.mob('Bank',5.2,7.2,3.6,0.4,C['holzd'],z=6)
@@ -93,7 +109,7 @@ lab('Wachstube','19–24 m · Biforien')
 
 # ---------- 4 Fundkammer 24–29 m ----------
 S.at(57,30); t=2.5; shell(t,name='Fundkammer'); spiral(t); lift(t)
-landing(t,3.45); flight(t,True,lab_='Mauertreppe ↑ 29 m')
+landing2(t,3.45); von_unten(1); flight2(t,2,True,lab_='Mauertreppe ↑ 29 m')
 for x0,y0,w0,h0 in ((3.2,4.0,0.8,6.0),(10.0,5.2,0.8,5.0),(5.0,10.7,3.0,0.8)): S.mob('Wandvitrine aus Eiche',x0,y0,w0,h0,hoch=True,z=6)
 S.mob('Modell des Turms im Schnitt',5.8,8.8,1.4,1.4,C['holzd'],z=6); S.txt(6.5,8.45,'Turmmodell',5)
 S.mob('Tischvitrine',5.6,6.0,2.8,1.8,z=6); S.txt(7.0,6.9,'Tischvitrine',5,C['papier'])
@@ -103,7 +119,7 @@ lab('Fundkammer','24–29 m · Mauer 2,5 m')
 
 # ---------- 5 Prunkstube 29–34 m ----------
 S.at(75,30); shell(t,C['holz'],0.2,'Prunkstube'); spiral(t); lift(t)
-landing(t,10.75,-0.15); flight(t,False,lab_='Mauertreppe ↑ 34 m')
+landing2(t,10.75,-0.15); von_unten(2); flight2(t,3,False,lab_='Mauertreppe ↑ 34 m')
 S.hind('Prunkkamin',6.0,2.5,3.2,1.0,C['stein']); S.rect(6.3,2.5,2.6,0.5,C['rot'],a=0.6,z=7); S.txt(7.6,3.9,'Prunkkamin',6)   # an der Südostwand
 S.mob('Tafel aus Eiche',5.6,5.6,3.6,2.0,z=6); S.txt(7.4,6.6,'Tafel',6,C['papier'])
 S.mob('Faltstühle',5.6,5.0,3.6,0.5,C['holzd'],a=0.6,z=6); S.mob('Faltstühle',5.6,7.7,3.6,0.5,C['holzd'],a=0.6,z=6)
@@ -116,7 +132,7 @@ lab('Prunkstube','29–34 m · Triforien mit Sitznischen')
 # ---------- 6 Turmkapelle 34–39 m ----------
 S.at(3,9); shell(t,C['stein'],0.35); spiral(t); lift(t)
 S.raum_poly('Turmkapelle',[(2.5,2.5),(11.5,2.5),(11.5,5.8),(14,5.8),(14,5.4),(15.1,5.4),(15.8,6.2),(15.8,7.8),(15.1,8.6),(14,8.6),(14,8.2),(11.5,8.2),(11.5,11.5),(2.5,11.5)])   # mit Chorbogen und Erker
-landing(t,3.45); flight(t,True,lab_='Mauertreppe ↑ 39 m')
+landing2(t,3.45); von_unten(3); flight2(t,4,True,lab_='Mauertreppe ↑ 39 m')
 # Kapellenerker an der NO-Seite: Chorbogen 2,4 m, 5/8-Schluss
 opening(11.5,5.8,2.5,2.4)
 S.poly([(14,5.4),(15.1,5.4),(15.8,6.2),(15.8,7.8),(15.1,8.6),(14,8.6)],C['stein'],z=4)
@@ -133,7 +149,7 @@ lab('Turmkapelle','34–39 m · Kreuzrippengewölbe')
 S.at(21,9); t=2.0; shell(t,C['stein'],0.35,'Trauzimmer'); spiral(t);
 S.rect(9.4,0.5,1.9,2.1,C['papier'],z=6); S.hind('Aufzugsschacht, mit Eiche verkleidet',9.2,2.0,2.3,0.7,C['holz'],z=6.2); S.txt(10.35,1.3,'Aufzug',5)
 S.zugang('Aufzug',10.35,3.15)
-landing(t,11.65,-0.6); flight(t,False,n=35,x0=3.9,x1=11.6,lab_='Mauertreppe ↑ 46 m')
+landing2(t,11.05); von_unten(4); flight2(t,5,False,n=35,x0=3.9,x1=11.0,lab_='Mauertreppe ↑ 46 m')
 S.line([(2,2),(12,12)],lw=0.6,ls='--'); S.line([(2,12),(12,2)],lw=0.6,ls='--')
 S.line([(7,2),(7,12)],lw=0.4,ls=':'); S.line([(2,7),(12,7)],lw=0.4,ls=':')
 S.circ(7,7,0.45,C['rot'],z=6)

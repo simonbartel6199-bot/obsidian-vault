@@ -2,7 +2,7 @@
 from lib import *
 from matplotlib.patches import Wedge
 W,H=84,30
-S=Sheet(W,H,'ST-34 Burg · D02 Zwingertor mit Tunnel · Grundrisse aller Geschosse, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D02 Zwingertor mit Tunnel · Grundrisse aller Geschosse, möbliert')
 def ring(r0,r1,fc=C['wand'],t1=0,t2=360,z=5,ec=None):
     S.ax.add_patch(Wedge((S.ox,S.oy),r1,t1,t2,width=r1-r0,fc=fc,ec=ec or C['kontur'],lw=0.6,zorder=z))
 def pol(r,a): return (r*math.cos(math.radians(a)),r*math.sin(math.radians(a)))
@@ -79,4 +79,4 @@ for k in range(8): x,y=pol(5.2,k*45+22.5); S.circ(x,y,0.15,C['holzd'],z=8)
 S.txt(0,2.6,'Ständer des Kegeldachs',6); S.txt(0,-2.6,'Austritt der Treppe',6)
 S.txt(0,-12.5,'Wehrplatte · 10,5–14 m · Zinnen, Kegeldach bis 21 m',11,bold=True); S.geschoss('Wehrplatte')
 S.north(81,26,90); S.scale(2,1.2)
-S.save('Burg_Detail_02_Zwingertor','ST-34 Burg, D02 Zwingertor mit Tunnel, EG, OG, Wehrplatte, möbliert, 1:50, 1 m = 30 px (Entwurf). Norden oben. Palette Leitfaden Pläne.')
+S.save('Burg_Detail_02_Zwingertor','ST-34 Burg, D02 Zwingertor mit Tunnel, EG, OG, Wehrplatte, möbliert, 1:50, 1 m = 30 px. Norden oben. Palette Leitfaden Pläne.')

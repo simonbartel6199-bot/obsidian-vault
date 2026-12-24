@@ -29,7 +29,7 @@ class Sheet:
         s.ox=0; s.oy=0; s.felder=[]; s.feld=None; s.title=title
     # ---------- Aufzeichnung für --pruefen ----------
     def _neu(s):
-        s.feld=dict(name=None,raeume=[],moebel=[],hind=[],waende=[],tueren=[],fenster=[],zugaenge=[]); s.felder.append(s.feld)
+        s.feld=dict(name=None,o=(s.ox,s.oy),raeume=[],moebel=[],hind=[],waende=[],tueren=[],fenster=[],zugaenge=[]); s.felder.append(s.feld)
     def _rec(s,rolle,pts,**kw):
         if s.feld is None: s._neu()
         if rolle in s.feld: s.feld[rolle].append(dict(pts=pts,**kw))
@@ -72,12 +72,34 @@ class Sheet:
             a=math.radians(turn+k*30); s.line([(x+0.18*math.cos(a),y+0.18*math.sin(a)),(x+r*math.cos(a),y+r*math.sin(a))],lw=0.5,z=7)
     def stairs(s,x,y,w,l,n,horiz=True,arrow=True):
         if horiz:
-            s.rect(x,y,l,w,C['stein'],lw=0.5,z=6,rolle='hind',name='Treppe')
+            s.rect(x,y,l,w,C['stein'],lw=0.5,z=6,rolle='hind',name='Treppe',n=n)
             for k in range(1,n): s.line([(x+k*l/n,y),(x+k*l/n,y+w)],lw=0.4,z=7)
             if arrow: s.ax.annotate('',xy=(x+l-0.2+s.ox,y+w/2+s.oy),xytext=(x+0.2+s.ox,y+w/2+s.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
         else:
-            s.rect(x,y,w,l,C['stein'],lw=0.5,z=6,rolle='hind',name='Treppe')
+            s.rect(x,y,w,l,C['stein'],lw=0.5,z=6,rolle='hind',name='Treppe',n=n)
             for k in range(1,n): s.line([(x,y+k*l/n),(x+w,y+k*l/n)],lw=0.4,z=7)
+    # ---------- versetzte Treppenläufe (Simon 24.12.2026: Läufe nicht übereinander, sondern versetzt) ----------
+    def lauf(s,x,y,w,l,n,nach_oben_y=True):
+        """Gerader Lauf, senkrecht im Blatt: Antritt unten (nach_oben_y) bzw. oben, Pfeil vom Antritt zum Austritt."""
+        s.stairs(x,y,w,l,n,False,False)
+        a,b=(y+0.2,y+l-0.2) if nach_oben_y else (y+l-0.2,y+0.2)
+        s.ax.annotate('',xy=(s.X(x+w/2)+s.ox if hasattr(s,'X') else x+w/2+s.ox,b+s.oy),xytext=(s.X(x+w/2)+s.ox if hasattr(s,'X') else x+w/2+s.ox,a+s.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
+    def auge(s,x,y,w,l,n,ankunft_oben=True,name='Treppenauge'):
+        """Lauf aus dem Geschoss darunter: offenes Treppenauge mit Brüstung, Austritt mit Zugang (0,425 m vor dem Ende)."""
+        s.rect(x,y,w,l,C['papier'],ec=C['t3'],lw=0.6,z=6,rolle='hind',name=name)
+        for k in range(1,n): s.line([(x+0.08,y+k*l/n),(x+w-0.08,y+k*l/n)],c=C['t3'],lw=0.25,z=6.5)
+        s.line([(x,y),(x,y+l)],c=C['holzd'],lw=1.2,z=7); s.line([(x+w,y),(x+w,y+l)],c=C['holzd'],lw=1.2,z=7)
+        if ankunft_oben: s.line([(x,y),(x+w,y)],c=C['holzd'],lw=1.2,z=7); s.zugang('Austritt '+name,x+w/2,y+l+0.43)
+        else: s.line([(x,y+l),(x+w,y+l)],c=C['holzd'],lw=1.2,z=7); s.zugang('Austritt '+name,x+w/2,y-0.43)
+    def versetzt(s,k,laeufe,spuren,y0,w=1.0,erst_nord=True,lab=True):
+        """Gerade Treppe über mehrere Geschosse in zwei Spuren: Lauf aus Geschoss k liegt in spuren[k%2],
+        steigt abwechselnd nach +y und −y; der Lauf aus k−1 erscheint als Treppenauge. laeufe[k] = (Stufen, Länge) oder None."""
+        nord=lambda i: (i%2==0)==erst_nord
+        if k>0 and k-1<len(laeufe) and laeufe[k-1]:
+            n,l=laeufe[k-1]; s.auge(spuren[(k-1)%2],y0,w,l,n,nord(k-1),'Treppe von unten')
+        if k<len(laeufe) and laeufe[k]:
+            n,l=laeufe[k]; x=spuren[k%2]; s.lauf(x,y0,w,l,n,nord(k))
+            if lab: s.txt(x+w/2,y0+l+0.3 if nord(k) else y0-0.3,'↑',5)
     # ---------- benannte Räume, Möbel, Einbauten ----------
     def raum(s,name,x,y,w,h,fc=None,a=1,z=2,ec='none'):
         s.rect(x,y,w,h,fc,ec=ec,z=z,a=a,lw=0.8,rolle='raeume',name=name)
@@ -107,6 +129,15 @@ class Sheet:
         for k in range(5): s.ax.add_patch(Rectangle((x+k,y),1,0.25,fc=C['kontur'] if k%2==0 else C['papier'],ec=C['kontur'],lw=0.6,zorder=10))
         s.ax.text(x,y+0.6,'0',fontsize=8); s.ax.text(x+5,y+0.6,'5 m',fontsize=8,ha='center'); s.ax.text(x+6,y+0.12,'1 : 50 · 1 m = 30 px',fontsize=8,va='center')
     def save(s,fn,comment):
+        if '--liste' in sys.argv:   # Geschosse, Räume, Treppen, Wendeltreppen und Türen in Blattkoordinaten je Geschoss (für die Koordinatentabellen im Bauwerksbuch)
+            import json
+            out=[]
+            for F in s.felder:
+                ox,oy=F.get('o',(0,0)); L=lambda pts:[(round(x-ox,3),round(y-oy,3)) for x,y in pts]
+                out.append(dict(name=F['name'],raeume=[dict(name=r['name'],pts=L(r['pts'])) for r in F['raeume']],
+                    hind=[dict(name=h.get('name'),n=h.get('n'),pts=L(h['pts'])) for h in F['hind'] if h.get('name') in ('Treppe','Wendeltreppe')],
+                    tueren=[dict(h=L([d['h']])[0],w=d['w']) for d in F['tueren']]))
+            print(json.dumps(out,ensure_ascii=False)); return
         if PRUEFEN:
             m=pruefe(s); print("\n".join(m)); print(f"{len(m)} Befunde"); return
         s.fig.savefig(fn+'.svg'); s.fig.savefig(fn+'.png',dpi=55)

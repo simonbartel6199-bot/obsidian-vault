@@ -3,7 +3,7 @@
 # dazu der Längsschnitt des Treppengangs von Wohnturm 3 zur Kapelle. Höhen über NN nach Karte (Burghügel) und Bauwerksbuch.
 from lib import *
 W,H=50,100
-S=Sheet(W,H,'ST-34 Burg · D20 Überdachte Gänge · Grundrisse und Längsschnitt (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D20 Überdachte Gänge · Grundrisse und Längsschnitt')
 X0=7.0
 def dline(pts,c=None,lw=0.7): S.line(pts,c=c or C['t3'],lw=lw,ls='--',z=9)
 def gang(y0,L,labA,labB,title,sub,steps=(),pillars=(),wall=None,lant=()):
@@ -48,7 +48,7 @@ S.rect(-3.5,Y(1086),3.5,14,C['stein'],a=0.6,lw=0.4,z=2); S.txt(-1.75,Y(1092),'Wo
 S.rect(27.6,Y(1079.6),3.5,13,C['stein'],a=0.6,lw=0.4,z=2); S.txt(29.35,Y(1086),'Kapelle',6,C['t2'],rot=90)
 S.rect(27.6,Y(1084.6)-0.3,1.0,0.3,C['holzd'],z=4); S.txt(29.0,Y(1084.6)-0.8,'Empore 5 m',5)
 # innere Mauer mit Wehrgang auf der Kernburgseite
-S.rect(10.05,Y(1082.7),2.5,9.0,C['wand'],z=3);   # Fuß 1.082,7, Krone 1.091,7 (3.3) S.txt(11.3,Y(1086.5),'innere\nMauer',5,C['papier'])
+S.rect(10.05,Y(1082.7),2.5,9.0,C['wand'],z=3); S.txt(11.3,Y(1086.5),'innere\nMauer',5,C['papier'])   # Fuß 1.082,7, Krone 1.091,7 (3.3)
 S.rect(9.75,Y(1090.1)-0.2,1.8,0.2,C['holz'],z=4); S.txt(8.6,Y(1090.1)+0.7,'Wehrgang 1.090,1',5)   # auf dem Absatz, 1,0–2,8 m von der Zwingerseite (D21)   # nach D21 und 3.3 (08.12.2026)
 # Gangboden
 P=[(0,1095.9),(1.0,1095.9),(3.25,1094.02),(13.0,1094.02),(18.75,1089.51),(19.95,1089.51),(26.2,1084.62),(27.6,1084.62)]
@@ -90,4 +90,4 @@ S.at(0,0)
 S.txt(25,17.0,'Gänge von Fassade zu Fassade gemessen · Breite außen 3 m, innen 2,5 m · Fachwerk 0,25 m · Fenstergruppen alle 3 m · rote Punkte: Laternen',7,C['t3'])
 S.txt(25,15.8,'gestrichelt: Pfeiler unter dem Gang und innere Mauer · Pfeile der Treppen zeigen von der Kernburg weg, abwärts',7,C['t3'])
 S.scale(2,12.0)
-S.save('Burg_Detail_20_Gaenge','ST-34 Burg, D20 Überdachte Gänge, Grundrisse 1:50 und Längsschnitt Wohnturm 3 → Kapelle, 1 m = 30 px (Entwurf). Gänge gestreckt, ohne Himmelsrichtung. Palette Leitfaden Pläne.')
+S.save('Burg_Detail_20_Gaenge','ST-34 Burg, D20 Überdachte Gänge, Grundrisse 1:50 und Längsschnitt Wohnturm 3 → Kapelle, 1 m = 30 px. Gänge gestreckt, ohne Himmelsrichtung. Palette Leitfaden Pläne.')

@@ -19,12 +19,18 @@ def win(face,pos,w,t):
     if face=='O': S.window(L-t,pos,w,t,False)
 def wl(x,y,w,h): S.rect(x,y,w,h,C['wand'],lw=0.4,z=5.5)
 def modern(x,y,w,h,t,s=4.5): S.rect(x,y,w,h,'#dfe6ea',z=2.5); S.txt(x+w/2,y+h/2,t,s)
-def core(t,up=True,n=23,l=5.5):
+def core(t,k):
+    """Wendeltreppe, Aufzug und Eichentreppe. Die Läufe der Eichentreppe liegen versetzt in zwei Spuren
+    (A x 1,5–2,45 · B x 2,45–3,4), damit nie ein Lauf über dem Lauf des Geschosses darunter liegt (Simon 24.12.2026)."""
     S.spiral(1.75,12.25,1.2,0); S.circ(1.75,12.25,1.35,'none',lw=1.3,z=5.8); S.zugang('Wendeltreppe',3.3,11.6)
     S.hind('Aufzugsschacht',1.25,9.2,1.9,1.6,'#dfe6ea',z=6.8); S.zugang('Aufzug',2.2,8.6); S.line([(1.25,9.2),(3.15,10.8)],lw=0.4,z=7); S.line([(1.25,10.8),(3.15,9.2)],lw=0.4,z=7); S.txt(2.2,8.8,'Aufzug',4.5)
-    x0=1.55; y0=2.0;   # in allen Geschossen an derselben Stelle (§6) S.stairs(x0,y0,1.0,l,n,False,False)
-    a,b=(y0+0.2,y0+l-0.2) if up else (y0+l-0.2,y0+0.2)
-    S.ax.annotate('',xy=(x0+0.5+S.ox,b+S.oy),xytext=(x0+0.5+S.ox,a+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8,color=C['kontur']),zorder=8)
+    A,B,w=1.5,2.45,0.95
+    # Geschoss: (Auge: Spur, y, Länge, Stufen, Ankunft oben) · (Lauf: Spur, y, Länge, Stufen, nach Norden)
+    plan={0:(None,(B,2.3,5.5,23,True)),1:((B,2.3,5.5,23,True),(A,2.3,5.5,23,False)),2:((A,2.3,5.5,23,False),(B,2.3,5.5,23,True)),
+          3:((B,2.3,5.5,23,True),(A,2.3,5.5,23,False)),4:((A,2.3,5.5,23,False),(B,2.3,5.5,23,True)),
+          5:((B,2.3,5.5,23,True),(A,3.7,4.1,17,False)),6:((A,3.7,4.1,17,False),(B,3.7,4.1,17,True))}[k]
+    if plan[0]: x,y,l,n,ob=plan[0]; S.auge(x,y,w,l,n,ob,'Eichentreppe von unten')
+    x,y,l,n,no=plan[1]; S.lauf(x,y,w,l,n,no); S.txt(x+w/2,y+l+0.3 if no else y-0.3,'↑',5)
 def turret(): S.circ(11.7,13.7,1.8,C['stein'],lw=1.2,z=6.5); S.circ(11.7,13.7,1.3,C['papier'],z=6.6); S.txt(11.7,13.7,'Erker-\ntürmchen',4.5)
 def zimmer(y0,y1,xr,n,bar=False,name='Zimmer',dy=None):
     """Ein Gästezimmer zwischen Flurwand (x 4,35) und Außenwand (xr), y0..y1. Bad an der Flurseite, ein Etagenbett an der Südseite,
@@ -52,10 +58,10 @@ def rooms(t,beds=(6,6,4),label='',bar=False):
     S.txt(3.3,5.0,'Flur',5,rot=90)
 
 # ---------- 1 Erdgeschoss ----------
-S.at(4,32); t=1.5; shell(t,C['stein'],0.4); core(t,True,23,5.5)
+S.at(4,32); t=1.5; shell(t,C['stein'],0.4); core(t,0)
 opening(0,5.6,t,1.6); S.door(t,5.6,1.6,90,1); S.txt(-2.4,6.4,'Portal',6)   # Rettungsweg: schlägt nach außen auf
 S.raum('Windfang, Empfang und Ablage',t,t,5.6-t,B-2*t); S.raum('Küche',5.75,t,10.5-5.75,4.6-t); S.raum('Frühstücksraum',5.75,4.75,10.5-5.75,12.5-4.75)
-S.mob('Tresen aus Eiche mit Kalksteinplatte',3.0,4.4,2.2,0.8,z=6); S.txt(4.1,3.8,'Empfang',5)
+S.mob('Tresen aus Eiche mit Kalksteinplatte',3.6,4.4,1.9,0.8,z=6); S.txt(4.55,3.8,'Empfang',5)
 S.mob('Regal mit Schließfächern',4.95,7.6,0.6,1.8,C['holzd'],hoch=True,z=6); S.mob('Stiefelregal mit Trocknern',4.95,1.6,0.6,1.8,C['holzd'],hoch=True,z=6)
 wl(5.6,1.5,0.15,11.0); wl(5.75,4.6,4.75,0.15)
 modern(5.8,1.6,4.6,2.9,'Küche (modern)'); S.door(5.8,4.75,0.9,0,1)   # Küche – Frühstücksraum
@@ -68,7 +74,7 @@ for f,p in (('O',6.0),('O',9.4),('S',3.0),('W',2.4)): win(f,p,1.2,t)
 lab('Erdgeschoss','0–4 m · Gewölbe erhalten')
 
 # ---------- 2 1. OG ----------
-S.at(22,32); shell(t,C['holz'],0.2); core(t,False,23,5.5)
+S.at(22,32); shell(t,C['holz'],0.2); core(t,1)
 S.raum('Aufenthaltsraum',t,t,L-2*t,10.0-t); S.raum('Flur',t,10.15,4.2-t,B-t-10.15); S.raum('WC',4.35,10.15,2.65,B-t-10.15); S.raum('Spielraum',7.1,10.15,L-t-7.1,B-t-10.15)
 S.mob('Kachelofen, grün glasiert (original)',L-t-1.0,4.0,1.0,2.2,'#6f8f5f',hoch=True,z=6.5); S.mob('Ofenbank mit Kissen',L-t-1.45,4.0,0.45,2.2,C['holzd'],z=6.4); S.txt(L-t-1.8,5.1,'Kachelofen\n(original)',4.5,rot=90)
 S.mob('Teppich aus Wolle',6.9,3.3,2.0,3.6,'#b07a6a',art='t',a=0.4,z=5.9)
@@ -84,31 +90,31 @@ for f,p in (('O',2.0),('O',8.0),('S',5.0),('N',8.4)): win(f,p,1.2,t)
 lab('1. Obergeschoss','4–8 m · Aufenthaltsraum')
 
 # ---------- 3 2. OG ----------
-S.at(40,32); t=1.2; shell(t); core(t,True,23,5.5); rooms(t,(4,6,6),bar=True)
+S.at(40,32); t=1.2; shell(t); core(t,2); rooms(t,(4,6,6),bar=True)
 for f,p in (('O',1.75),('O',5.75),('O',9.7),('S',4.6),('N',4.6)): win(f,p,1.2,t)
 lab('2. Obergeschoss','8–12 m · 16 Betten')
 
 # ---------- 4 3. OG ----------
-S.at(58,32); shell(t); core(t,False,23,5.5); rooms(t,(6,6,4)); turret()
+S.at(58,32); shell(t); core(t,3); rooms(t,(6,6,4)); turret()
 opening(3.1,B-t,1.0,t); S.door(3.1,B,1.0,0,1)   # schlägt in den Gang auf (Rettungsweg); neben der Wendeltreppe
 S.poly([(3.1,B),(4.1,B),(2.5,B+3.0),(1.5,B+3.0)],C['holz'],a=0.5,z=1.5); S.txt(-0.6,B+3.6,'Gang von Wohnturm 1',4.5)
 for f,p in (('O',1.75),('O',5.75),('O',9.7),('S',4.6),('N',4.6)): win(f,p,1.2,t)
 lab('3. Obergeschoss','12–16 m · 16 Betten · Gang')
 
 # ---------- 5 4. OG ----------
-S.at(76,32); shell(t); core(t,True,23,5.5); rooms(t,(6,6,4)); turret()
+S.at(76,32); shell(t); core(t,4); rooms(t,(6,6,4)); turret()
 for f,p in (('O',1.75),('O',5.75),('O',9.7),('S',4.6),('N',4.6)): win(f,p,1.2,t)
 lab('4. Obergeschoss','16–20 m · 16 Betten')
 
 # ---------- 6 Fachwerk 20–23 ----------
-S.at(4,8); t=0.25; shell(t,C['holz'],0.12,True); core(1.2,False,17,4.1); turret()
+S.at(4,8); t=0.25; shell(t,C['holz'],0.12,True); core(1.2,5); turret()
 wl(4.2,0.25,0.15,13.5); wl(4.35,6.9,7.4,0.15); S.raum('Flur',t,t,4.2-t,B-2*t)
 for i,(y0,y1) in enumerate(((0.25,6.9),(7.05,13.75))): zimmer(y0,y1,L-t,6,dy=y0+2.6)
 for f,p in (('O',0.85),('O',2.05),('O',7.65),('O',8.85),('W',4.0),('S',4.6),('N',4.6)): win(f,p,1.1,t)
 lab('5. Geschoss','20–23 m · Fachwerk · 12 Betten')
 
 # ---------- 7 Fachwerk 23–26 ----------
-S.at(22,8); shell(t,C['holz'],0.12,True); core(1.2,True,17,4.1); turret()
+S.at(22,8); shell(t,C['holz'],0.12,True); core(1.2,6); turret()
 wl(4.2,0.25,0.15,6.65); wl(4.35,6.9,7.4,0.15); wl(8.0,0.25,0.15,6.65)
 S.raum('Flur',t,t,4.2-t,B-2*t); S.raum('Dachstube mit Teeküche',4.2,7.05,L-t-4.2,B-t-7.05)
 for i,(x0,x1) in enumerate(((4.35,8.0),(8.15,L-t))):

@@ -18,10 +18,18 @@ def win(face,pos,w,t=1.0):
     if face=='O': S.window(L-t,pos,w,t,False)
 def wl(x,y,w,h): S.rect(x,y,w,h,C['wand'],lw=0.4,z=5.5)
 def modern(x,y,w,h,t,s=4.5): S.rect(x,y,w,h,'#dfe6ea',z=2.5); S.txt(x+w/2,y+h/2,t,s)
-def stair(up=True):
-    S.stairs(1.1,6.6,1.2,3.2,12,False,False); S.stairs(2.4,6.6,1.2,3.2,12,False,False)
-    S.rect(1.1,9.8,2.5,0.65,C['holz'],z=6,rolle='hind',name='Podest')
-    S.ax.annotate('',xy=(1.7+S.ox,9.6+S.oy),xytext=(1.7+S.ox,6.8+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8),zorder=8)
+def stair(oben=False):
+    """Zweiläufige Eichentreppe, um 90° gedreht (Simon 24.12.2026): Läufe von Ost nach West, Podest an der Westwand,
+    Antritt und Austritt an der Ostseite. Unterer Lauf y 7,6–8,6 (steigt nach Westen), oberer Lauf y 8,65–9,65 (steigt nach Osten),
+    je 12 Stufen auf 3,2 m. In jedem Geschoss an derselben Stelle; Läufe gleicher Richtung liegen übereinander."""
+    if oben:   # Dachgeschoss: nur die Öffnung, Ankunft am Ostende des oberen Laufs
+        S.auge(1.0,7.6,3.95,2.05,1,True,'Treppenauge'); S.feld['zugaenge'].pop()
+        S.zugang('Austritt der Treppe',5.38,9.15); S.txt(3.0,8.6,'Treppe ↓',5)
+        return
+    S.stairs(1.75,7.6,1.0,3.2,12,True,False); S.stairs(1.75,8.65,1.0,3.2,12,True,False)
+    S.rect(1.0,7.6,0.75,2.05,C['holz'],z=6,rolle='hind',name='Podest')
+    S.ax.annotate('',xy=(1.95+S.ox,8.1+S.oy),xytext=(4.75+S.ox,8.1+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8),zorder=8)
+    S.ax.annotate('',xy=(4.75+S.ox,9.15+S.oy),xytext=(1.95+S.ox,9.15+S.oy),arrowprops=dict(arrowstyle='->',lw=0.8),zorder=8)
 def kamin(x,y,w=2.2,h=0.8): S.hind('Kamin',x,y,w,h,C['stein'],z=6); S.rect(x+0.3,y+0.1 if y>5 else y+0.35,w-0.6,0.4,C['rot'],a=0.6,z=6.5)
 
 # ---------- Erdgeschoss ----------
@@ -34,7 +42,7 @@ for k in range(5): S.rect(L+3.2,1.8+k*2.6,3.4,1.6,C['baum'],a=0.35,z=1.5)
 S.txt(L+4.9,15.6,'Kräutergarten',6,bold=True)
 wl(1.0,6.4,9.0,0.15); wl(1.0,10.6,9.0,0.15)
 S.raum('Esszimmer',1,1,9,5.4); S.raum('Halle mit Ahnengalerie',1,6.55,9,4.05); S.raum('Küche',1,10.75,7.45,4.25); S.raum('WC',8.6,10.75,1.4,2.1)
-stair(); S.txt(3.9,8.5,'Treppe ↑',5,ha='left')
+stair(); S.txt(5.2,8.1,'Treppe ↑',5,ha='left')
 S.mob('Garderobe aus Eiche',7.0,10.0,1.6,0.55,C['holzd'],hoch=True,z=6); S.mob('Truhenbank',7.0,6.6,1.6,0.45,C['holzd'],z=6); S.mob('Läufer aus Wolle',4.2,7.6,4.4,1.2,'#9a3b3b',art='t',a=0.4,z=5.9)
 opening(L-1.0,7.8,1.0,1.6); S.door(L,7.8,1.6,90,1); S.txt(L+1.3,10.2,'Portal',5,rot=90)
 S.txt(6.8,8.8,'Halle mit Ahnengalerie',5.5,bold=True); S.door(6.0,6.4,0.9,180,1); S.door(6.0,10.6,0.9,0,1)
@@ -73,7 +81,7 @@ S.line([(1.0,1.0),(1.0,15.0)],lw=0.4,ls=':'); S.txt(5.5,0.4,'',4)
 wl(1.0,6.4,9.0,0.15); wl(1.0,10.6,9.0,0.15); wl(5.5,10.75,0.15,4.25); wl(6.6,1.0,0.15,5.4)
 S.raum('Schlafzimmer der Burgherren',1,1,5.6,5.4); S.raum('Bad der Burgherren',6.75,1,3.25,5.4); S.raum_poly('Flur',[(1,6.55),(10,6.55),(10,6.55),(7.3,6.55),(7.3,9.35),(10,9.35),(10,10.6),(1,10.6)]); S.raum('Bad',7.4,6.55,2.6,2.65)
 S.raum('Zimmer von Bethan',1,10.75,4.5,4.25); S.raum('Zimmer für Ieuan und Gäste',5.65,10.75,4.35,4.25)
-S.stairs(1.1,6.6,1.2,3.2,12,False,False); S.txt(2.9,8.5,'Treppe',5,rot=90)
+stair(oben=True)
 S.mob('Doppelbett aus Eiche mit hohem Kopfteil',1.05,2.2,2.1,1.8,bett=2,z=6); S.txt(3.7,5.6,'Burgherren',5.5,bold=True)
 S.mob('Kleiderschrank',1.2,5.8,2.0,0.55,C['holzd'],hoch=True,z=6); S.mob('Kommode',5.9,1.05,0.65,1.2,C['holzd'],z=6); S.mob_rund('Sessel',4.6,2.0,0.4,'#6b3a22',z=6)
 S.door(6.6,4.6,0.9,90,-1)   # Tür ins Bad der Burgherren
