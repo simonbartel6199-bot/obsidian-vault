@@ -9163,7 +9163,7 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="11278" y="10498" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Am Mönchsufer</text>
 <circle cx="11932.0" cy="12612.0" r="1.2" fill="#8a1216"/><!-- Bar Der Haken: Rockkneipe, Lagerhausstraße 5 -->
 <text x="11934" y="12610" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Der Haken</text>
-<circle cx="9851.0" cy="9590.0" r="1.2" fill="#8a1216"/><!-- Bar Am Kurpark: Weinbar im Badehaus der Kuranlage, Tische in der Loggia, Kurstraße 3 -->
+<circle cx="9851.0" cy="9590.0" r="1.2" fill="#8a1216"/><!-- Bar Am Kurpark: Weinbar im Badehaus der Kuranlage, Tische in der Loggia -->
 <text x="9853" y="9588" font-family="Georgia, serif" font-size="4" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="0" paint-order="stroke">Am Kurpark</text>
 <text x="9900" y="9592" font-family="Georgia, serif" font-size="7" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Lovels Garten</text>
 <path d="M17300,8890 L17410,9000 L17300,9110 L17190,9000 Z" fill="#8a1216" stroke="#f4f1ea" stroke-width="24"/><!-- Benannter Ort: Witwenbühl, x 17300 m, y 9000 m -->

@@ -5249,7 +5249,7 @@ w(f'<rect x="{_kx + 176:.1f}" y="{_ky + 95:.1f}" width="11" height="30" fill="{P
 for _barx, _bary, _barn, _bark in ((11769, 10753, "Säumerstube", "Whiskybar, Salzstraße 13"), (11941, 10739, "Zum Kuppelblick", "Bar, Hauptplatz 6"),
                            (12922, 9397, "Uisge", "Whiskybar, Bláthnaidgasse 5"), (10691, 10092, "Die Buchecke", "Kneipe der Studierenden, Islastraße 12"),
                            (11276, 10500, "Am Mönchsufer", "Kneipe, Mönchsufer 14"), (11932, 12612, "Der Haken", "Rockkneipe, Lagerhausstraße 5"),
-                           (_kx + 151.0, _ky + 110.0, "Am Kurpark", "Weinbar im Badehaus der Kuranlage, Tische in der Loggia, Kurstraße 3")):
+                           (_kx + 151.0, _ky + 110.0, "Am Kurpark", "Weinbar im Badehaus der Kuranlage, Tische in der Loggia")):
     w(f'<circle cx="{_barx:.1f}" cy="{_bary:.1f}" r="1.2" fill="{P["rot"]}"/><!-- Bar {_barn}: {_bark} -->')
     txt(_barx + 2.0, _bary - 2.5, _barn, 4, P["schrift"], anchor="start", italic=True)
 txt(_kx + 200, _ky + 112, "Lovels Garten", 7, P["schrift"], anchor="start", italic=True)
