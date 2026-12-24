@@ -25,5 +25,7 @@ Gasse nach Südosten
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#3 · Struktur]]
   - [[Ortsband_Neelville#Adressen]]
+- [[Kurzprofile_Umfeld_Senara_OHalloran]]
+  - [[Kurzprofile_Umfeld_Senara_OHalloran#I · Steckbrief]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft#5 · Neelville]]

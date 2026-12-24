@@ -229,6 +229,7 @@
 "FB-A|seeufer 0": "FB-A-00086",
 "FB-A|senovirastraße 44": "FB-A-00088",
 "FB-A|sigríðgasse 12": "FB-A-00098",
+"FB-A|sigríðgasse 5": "FB-A-00234",
 "FB-A|sonnenblumenstraße 54": "FB-A-00119",
 "FB-A|spargelstraße 7": "FB-A-00123",
 "FB-A|speicherplatz 1": "FB-A-00214",
@@ -2353,7 +2354,7 @@
 },
 "stand": "2026-12-24",
 "zaehler": {
-"FB-A": 233,
+"FB-A": 234,
 "FB-AC": 40,
 "FB-B": 53,
 "FB-BT": 86,

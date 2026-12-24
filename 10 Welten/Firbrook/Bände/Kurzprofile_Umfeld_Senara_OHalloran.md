@@ -199,7 +199,7 @@ Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|pri
 | Feld | |
 |---|---|
 | **Alter** | 77 (geboren 1949) |
-| **Wohnort** | Neelville, ein kleines Haus mit Garten an einer der Gassen *(Adresse offen)*; allein |
+| **Wohnort** | Neelville, **Sigríðgasse 5**, ein kleines Haus mit Garten nach Süden; allein |
 | **Zuordnung** | Senaras Großvater; Vater von Mághnus O'Halloran |
 | **Beruf** | Inhaber von O'Halloran · Bankett & Service in dritter Generation bis 2010, seitdem im Ruhestand |
 | **Beziehungsstatus** | verwitwet seit 2019; verheiratet war er mit Maura O'Halloran (1951–2019) |
