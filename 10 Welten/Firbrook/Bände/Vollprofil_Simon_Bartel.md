@@ -212,7 +212,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank; Rennanzug und Helm in Kapite
 | Brille | Ray-Ban, runde Panto-Form | dünne schwarze Metallfassung, klare Gläser | auf der Nase, nachts auf dem Nachttisch |
 | Meldeempfänger | Piepser der Feuerwehr | geht immer mit, Stufe 1 | am Gürtel, nachts neben der Brille |
 | Kamera | Sony Alpha 7 IV mit Sigma 24-70 mm F2.8 DG DN II Art und Sigma 70-200 mm F2.8 DG DN OS Sports | Vollformat, beide Objektive lichtstark | im Sideboard im Wohnzimmer, unterwegs im Rucksack |
-| E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Proberaum, sonntags in der Kirche |
+| E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Proberaum |
 | E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Proberaum |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
 | Auto | Volvo EX30 P8 AWD, Core, Modelljahr 2027, geleast | Crystal White Metallic; 428 PS, Allrad, 69 kWh, bis 450 km (WLTP), 0–100 in 3,6 s | am Mönchsufer 54 |
@@ -256,7 +256,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Freitag.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. An diesem Tag ist er für die Feuerwehr nicht da und für alle anderen auch nicht. Danach fährt er nach Hause und schläft, außer an Rennwochenenden.
 
-**Wochenende ohne Rennen.** Samstags frühstückt er im Café am Park. Danach zieht er mit der Kamera los, in die Berge oder an den Kanal, oft mit Clémence Fournier. Am Nachmittag oder Abend ist er im Stadion in der Ostkurve oder in der Arena beim Handball. Sonntags um 10:30 Uhr ist Gottesdienst in der weißen Kirche, mit der Gibson in der Band. Am letzten Sonntag im Monat steht er danach mit Cailean Iwanow für den langen Tisch am Herd. Am Abend isst er bei den Eltern in Kirchacker.
+**Wochenende ohne Rennen.** Samstags frühstückt er im Café am Park. Danach zieht er mit der Kamera los, in die Berge oder an den Kanal, oft mit Clémence Fournier. Am Nachmittag oder Abend ist er im Stadion in der Ostkurve oder in der Arena beim Handball. Sonntags um 10:30 Uhr ist Gottesdienst in der weißen Kirche. Simon sitzt dort am Schlagzeug der Band. Wo ein Lied es trägt, baut er kurze Double-Bass-Passagen ein. Seine DW-Doppelfußmaschine bringt er dafür selbst mit, weil das Set der Gemeinde nur eine Bassdrum hat. Am letzten Sonntag im Monat steht er danach mit Cailean Iwanow für den langen Tisch am Herd. Am Abend isst er bei den Eltern in Kirchacker.
 
 **Rennwochenende, Juni bis September.** Freitagabend nach dem RTW-Dienst fährt er mit dem Reisemobil an den Ring und bleibt bis Sonntagabend. An den eigenen Wochenenden ist er im Fahrerlager bei Firglen Racing, an denen der großen Serien mit der Kamera an der Startbrücke. Gottesdienst und Sonntagsessen fallen dann aus.
 
