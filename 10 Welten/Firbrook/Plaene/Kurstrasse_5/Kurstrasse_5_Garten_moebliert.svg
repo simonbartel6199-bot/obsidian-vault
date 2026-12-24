@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-62 -34 126 113" width="1260" height="1130">
+<!-- Maßstab 1 : 200, 1 m = 10 px. Villa Kurstraße 5, Lageplan mit Garten (Entwurf) -->
+<rect x="-62" y="-34" width="126" height="113" fill="#f4f1ea"/>
+<rect x="-62" y="-26" width="126" height="89" fill="#c9d6b0" stroke="#2a2622" stroke-width="0" /><!-- Wiese im Landschaftsschutzgebiet rund um das Grundstück -->
+<path d="M64,7.5 H52 A4,4 0 0 0 52,15.5 H64" fill="#e8e4da" stroke="#2a2622" stroke-width="0.12"/><!-- Kurstraße 8 m, Ende vor dem Tor (Stadtplan x 9680, y 9392) -->
+<text x="57" y="12.0" font-family="Georgia, serif" font-size="1.6" text-anchor="middle" fill="#5a584f" font-style="italic">Kurstraße</text>
+<rect x="-54" y="-22" width="100" height="82" fill="#8fa87a" stroke="#2a2622" stroke-width="0" /><!-- Grundstück 100 x 82 m, ca. 0,82 ha -->
+<line x1="-54" y1="-22" x2="46" y2="-22" stroke="#2a2622" stroke-width="0.4"/><!-- Einfriedung: Kalksteinsockel 0,6 m, Eisengitter bis 1,9 m, Pfeiler alle 3 m -->
+<line x1="46" y1="-22" x2="46" y2="9.5" stroke="#2a2622" stroke-width="0.4"/><!-- Einfriedung: Kalksteinsockel 0,6 m, Eisengitter bis 1,9 m, Pfeiler alle 3 m -->
+<line x1="46" y1="13.5" x2="46" y2="60" stroke="#2a2622" stroke-width="0.4"/><!-- Einfriedung: Kalksteinsockel 0,6 m, Eisengitter bis 1,9 m, Pfeiler alle 3 m -->
+<line x1="46" y1="60" x2="-54" y2="60" stroke="#2a2622" stroke-width="0.4"/><!-- Einfriedung: Kalksteinsockel 0,6 m, Eisengitter bis 1,9 m, Pfeiler alle 3 m -->
+<line x1="-54" y1="60" x2="-54" y2="-22" stroke="#2a2622" stroke-width="0.4"/><!-- Einfriedung: Kalksteinsockel 0,6 m, Eisengitter bis 1,9 m, Pfeiler alle 3 m -->
+<rect x="45.5" y="8.7" width="1.0" height="0.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.08" /><!-- Torpfeiler mit Vase -->
+<rect x="45.5" y="13.5" width="1.0" height="0.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.08" /><!-- Torpfeiler mit Vase -->
+<text x="47.2" y="6.6" font-family="Georgia, serif" font-size="1.1" text-anchor="start" fill="#5a584f" font-style="italic">Tor</text>
+<rect x="21.3" y="9.5" width="24.7" height="4.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05" /><!-- Zufahrt, Kies, 4 m, vom Tor zum Portikus -->
+<rect x="27" y="5.5" width="13.5" height="4.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05" /><!-- Vorplatz der Remise, gepflastert -->
+<rect x="18.5" y="13.5" width="2.0" height="19.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04" /><!-- Kiesweg vom Portikus zum Parterre -->
+<rect x="27" y="-2" width="13.5" height="7.5" fill="#5a6070" stroke="#2a2622" stroke-width="0.15" /><!-- Remise von 1908, heute Garage für vier Autos, 13,5 x 7,5 m, Mansarddach aus Schiefer, oben Kutscherwohnung -->
+<rect x="27.4" y="5.1" width="2.6" height="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.08" /><!-- Bogentor 2,6 m -->
+<rect x="30.775" y="5.1" width="2.6" height="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.08" /><!-- Bogentor 2,6 m -->
+<rect x="34.15" y="5.1" width="2.6" height="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.08" /><!-- Bogentor 2,6 m -->
+<rect x="37.525" y="5.1" width="2.6" height="0.4" fill="#5c5442" stroke="#2a2622" stroke-width="0.08" /><!-- Bogentor 2,6 m -->
+<text x="33.75" y="2.4" font-family="Georgia, serif" font-size="1.4" text-anchor="middle" fill="#f4f1ea" font-weight="bold">Remise</text>
+<text x="33.75" y="4.0" font-family="Georgia, serif" font-size="0.9" text-anchor="middle" fill="#f4f1ea">Garage für 4 Autos</text>
+<polygon points="-0.6,-0.6 16.6,-0.6 16.6,8.5 17.1,8.5 17.1,14.5 16.6,14.5 16.6,21.6 -0.6,21.6" fill="#5a6070" stroke="#2a2622" stroke-width="0.15"/><!-- Villa, Hauptbau 17,2 x 22,2 m außen, Mansarddach aus Schiefer -->
+<polygon points="-0.6,15.2 -2.4,16.1 -2.4,18.9 -0.6,19.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.08"/><!-- Bow-Window, oben Balkon -->
+<circle cx="16" cy="21" r="3.2" fill="#5fa08a" stroke="#2a2622" stroke-width="0.15" /><!-- Eckturm Ø 6,4 m, Kupferkuppel bis +22,4 m -->
+<rect x="-4.2" y="6" width="3.6" height="8" fill="#5fa08a" stroke="#2a2622" stroke-width="0.08" /><!-- Veranda, Kupferdach auf Gusseisen -->
+<rect x="-4.5200000000000005" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-4.84" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-5.16" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-5.48" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-5.800000000000001" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-6.12" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-6.44" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="-6.76" y="8.6" width="0.32" height="2.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe -->
+<rect x="17.1" y="9.3" width="1.5" height="4.4" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.08" /><!-- Portikus mit Marquise aus Glas -->
+<rect x="18.6" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="18.92" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="19.240000000000002" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="19.560000000000002" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="19.880000000000003" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="20.200000000000003" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="20.520000000000003" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<rect x="20.840000000000003" y="9.6" width="0.32" height="3.8" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Freitreppe -->
+<circle cx="21.8" cy="9.4" r="0.35" fill="#5c5442" stroke="#2a2622" stroke-width="0.04" /><!-- Kandelaber an der Freitreppe -->
+<circle cx="21.8" cy="13.6" r="0.35" fill="#5c5442" stroke="#2a2622" stroke-width="0.04" /><!-- Kandelaber an der Freitreppe -->
+<rect x="1" y="21.6" width="7" height="4.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.08" /><!-- Wintergarten 7 x 5,5 m, Glasdach -->
+<rect x="4.05" y="-0.35" width="0.9" height="0.7" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Schornstein -->
+<rect x="3.3499999999999996" y="13.65" width="0.9" height="0.7" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Schornstein -->
+<rect x="12.05" y="13.65" width="0.9" height="0.7" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Schornstein -->
+<text x="7.8" y="8.2" font-family="Georgia, serif" font-size="2.2" text-anchor="middle" fill="#f4f1ea" font-weight="bold">Villa</text>
+<text x="7.8" y="10.6" font-family="Georgia, serif" font-size="1.2" text-anchor="middle" fill="#f4f1ea">Kurstraße 5</text>
+<polygon points="-4,21.6 1,21.6 1,26.5 8,26.5 8,21.6 12.4,21.6 12.4,26.5 13,26.5 13,31 -4,31" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.08"/><!-- Terrasse +1,0 m, Kalksteinplatten, Balustrade mit Vasen -->
+<rect x="2.0" y="31.0" width="5.0" height="0.4" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Terrassentreppe -->
+<rect x="1.85" y="31.4" width="5.3" height="0.4" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Terrassentreppe -->
+<rect x="1.7" y="31.8" width="5.6" height="0.4" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Terrassentreppe -->
+<rect x="1.55" y="32.2" width="5.9" height="0.4" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Terrassentreppe -->
+<rect x="1.4" y="32.6" width="6.2" height="0.4" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Terrassentreppe -->
+<text x="-1.6" y="29.4" font-family="Georgia, serif" font-size="1.0" text-anchor="middle" fill="#5a584f" font-style="italic">Terrasse</text>
+<rect x="-7.5" y="34" width="24" height="23" fill="#8fa87a" stroke="#2a2622" stroke-width="0.05" /><!-- Rasenparterre 24 x 23 m -->
+<rect x="3.5" y="33.0" width="2.0" height="24.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg in der Salonachse -->
+<rect x="-7.5" y="44.9" width="24" height="2.2" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg quer -->
+<rect x="-6.5" y="35" width="8.5" height="8.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- niedrige Hecke um das Rosenbeet -->
+<rect x="-6.1" y="35.4" width="7.7" height="7.7" fill="#b8506a" stroke="#2a2622" stroke-width="0.03" /><!-- Rosenbeet, winterharte Sorten -->
+<rect x="6.5" y="35" width="8.5" height="8.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- niedrige Hecke um das Rosenbeet -->
+<rect x="6.9" y="35.4" width="7.7" height="7.7" fill="#b8506a" stroke="#2a2622" stroke-width="0.03" /><!-- Rosenbeet, winterharte Sorten -->
+<rect x="-6.5" y="48" width="8.5" height="8.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- niedrige Hecke um das Rosenbeet -->
+<rect x="-6.1" y="48.4" width="7.7" height="7.7" fill="#b8506a" stroke="#2a2622" stroke-width="0.03" /><!-- Rosenbeet, winterharte Sorten -->
+<rect x="6.5" y="48" width="8.5" height="8.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- niedrige Hecke um das Rosenbeet -->
+<rect x="6.9" y="48.4" width="7.7" height="7.7" fill="#b8506a" stroke="#2a2622" stroke-width="0.03" /><!-- Rosenbeet, winterharte Sorten -->
+<circle cx="4.5" cy="46" r="3.1" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.08" /><!-- Brunnen Ø 6 m, Kalkstein, Schale mit Fontäne; im Winter leer -->
+<circle cx="4.5" cy="46" r="2.75" fill="#2f6b9e" stroke="#2a2622" stroke-width="0" /><!-- Wasserfläche -->
+<circle cx="4.5" cy="46" r="0.9" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Schale -->
+<text x="21.0" y="50.5" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#5a584f" font-style="italic">Rasenparterre</text>
+<rect x="-9.5" y="33" width="2" height="25" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg West -->
+<rect x="16.5" y="33" width="2" height="25" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg Ost -->
+<rect x="-9.5" y="57" width="28" height="2" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg Süd -->
+<polyline points="-9.50,45.00 -9.91,44.77 -10.43,44.51 -11.04,44.22 -11.72,43.89 -12.46,43.52 -13.25,43.12 -14.06,42.69 -14.89,42.22 -15.71,41.72 -16.51,41.18 -17.28,40.61 -18.00,40.00 -18.69,39.34 -19.39,38.60 -20.08,37.80 -20.78,36.96 -21.47,36.09 -22.16,35.19 -22.83,34.28 -23.50,33.37 -24.15,32.48 -24.79,31.61 -25.40,30.78 -26.00,30.00 -26.56,29.25 -27.09,28.50 -27.59,27.77 -28.07,27.04 -28.54,26.32 -29.00,25.62 -29.46,24.95 -29.93,24.30 -30.41,23.67 -30.91,23.08 -31.44,22.52 -32.00,22.00 -32.60,21.51 -33.24,21.06 -33.91,20.62 -34.59,20.22 -35.29,19.85 -36.00,19.50 -36.71,19.18 -37.41,18.89 -38.09,18.62 -38.76,18.39 -39.40,18.18 -40.00,18.00 -40.59,17.86 -41.19,17.77 -41.78,17.72 -42.37,17.70 -42.95,17.72 -43.50,17.75 -44.03,17.80 -44.52,17.85 -44.97,17.91 -45.37,17.95 -45.72,17.99 -46.00,18.00" fill="none" stroke="#cbbfa2" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/><!-- geschwungener Weg vom Parterre zum Pavillon, 2 m -->
+<polyline points="-4.00,21.00 -4.18,20.56 -4.39,20.01 -4.62,19.36 -4.89,18.63 -5.18,17.84 -5.50,17.00 -5.85,16.13 -6.22,15.26 -6.62,14.39 -7.06,13.55 -7.51,12.74 -8.00,12.00 -8.52,11.29 -9.08,10.59 -9.67,9.88 -10.30,9.19 -10.95,8.49 -11.62,7.81 -12.32,7.14 -13.04,6.48 -13.77,5.84 -14.50,5.21 -15.25,4.59 -16.00,4.00 -16.76,3.40 -17.53,2.79 -18.31,2.17 -19.11,1.56 -19.92,0.95 -20.75,0.38 -21.59,-0.17 -22.44,-0.67 -23.31,-1.11 -24.19,-1.49 -25.09,-1.79 -26.00,-2.00 -26.94,-2.15 -27.93,-2.27 -28.95,-2.34 -30.00,-2.37 -31.06,-2.34 -32.12,-2.25 -33.18,-2.09 -34.22,-1.85 -35.23,-1.53 -36.21,-1.12 -37.13,-0.61 -38.00,0.00 -38.83,0.79 -39.66,1.80 -40.47,2.98 -41.26,4.30 -42.02,5.69 -42.75,7.12 -43.44,8.55 -44.07,9.93 -44.66,11.20 -45.18,12.34 -45.63,13.29 -46.00,14.00" fill="none" stroke="#cbbfa2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><!-- geschwungener Weg von der Terrasse durch den Landschaftsteil zum Pavillon, 1,8 m -->
+<circle cx="-46" cy="16" r="9" fill="#a7bb8e" stroke="#2a2622" stroke-width="0.05" /><!-- kleiner Hügel, ca. 1,2 m hoch -->
+<polygon points="-42.85880958946163,17.301123670041306 -44.69887632995869,19.141190410538375 -47.30112367004131,19.141190410538375 -49.14119041053837,17.301123670041306 -49.14119041053838,14.698876329958695 -47.30112367004131,12.858809589461625 -44.69887632995869,12.858809589461625 -42.85880958946163,14.698876329958694" fill="#5fa08a" stroke="#2a2622" stroke-width="0.08"/><!-- Pavillon Ø 6,8 m, acht Säulen, Kupferdach -->
+<text x="-46" y="27.2" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#5a584f" font-style="italic">Pavillon</text>
+<ellipse cx="-22" cy="51" rx="5.3" ry="3.3" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.06"/><!-- Steinrand des Teichs -->
+<ellipse cx="-22" cy="51" rx="5.15" ry="3.15" fill="#2f6b9e"/><!-- Teich ca. 10 x 6 m -->
+<circle cx="-25.264752504271137" cy="53.16254511531249" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-25.678697563154905" cy="52.91568548370968" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.03973291451839" cy="52.64127306830124" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.342665884999025" cy="52.343254668298" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.583139471991622" cy="52.02591660137332" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.757695009232993" cy="51.693823054720546" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.86382191185909" cy="51.35175043958883" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.899993785464943" cy="51.004618693457815" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.865690379820656" cy="50.65742051791373" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.761405071489104" cy="50.315149569979" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.588637767724904" cy="49.9827286397001" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.349873333715877" cy="49.66493884699591" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-26.048545853442235" cy="49.366350876108925" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<circle cx="-25.688989238179747" cy="49.09125923669578" r="0.2" fill="#7f8f45" stroke="#2a2622" stroke-width="0" /><!-- Schilf -->
+<rect x="-23.2" y="55.2" width="2.4" height="0.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Bank am Teich -->
+<text x="-22" y="51.5" font-family="Georgia, serif" font-size="1.0" text-anchor="middle" fill="#f4f1ea" font-style="italic">Teich</text>
+<rect x="2" y="-20" width="22" height="15" fill="#d9ccb0" stroke="#2a2622" stroke-width="0.08" /><!-- Küchengarten 22 x 15 m, Kalksteinmauer 1,6 m, Tor zur Küche -->
+<rect x="3.2" y="-18.0" width="5.2" height="4.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Gemüsebeet -->
+<rect x="3.2" y="-12.2" width="5.2" height="4.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Gemüsebeet -->
+<rect x="10.2" y="-18.0" width="5.2" height="4.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Gemüsebeet -->
+<rect x="10.2" y="-12.2" width="5.2" height="4.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Gemüsebeet -->
+<rect x="17.2" y="-18.0" width="5.2" height="4.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Gemüsebeet -->
+<rect x="17.2" y="-12.2" width="5.2" height="4.6" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Gemüsebeet -->
+<rect x="3" y="-19.2" width="20" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.03" /><!-- Frühbeete an der Südseite der Nordmauer -->
+<rect x="3.2" y="-7.0" width="7.3" height="1.4" fill="#7a8f4a" stroke="#2a2622" stroke-width="0.03" /><!-- Kräuterbeet West, beiderseits des Tors -->
+<rect x="14.5" y="-7.0" width="7.9" height="1.4" fill="#7a8f4a" stroke="#2a2622" stroke-width="0.03" /><!-- Kräuterbeet Ost, beiderseits des Tors -->
+<rect x="5.0" y="-1.8" width="4.0" height="1.2" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05" /><!-- Kellertreppe 9 Stufen abwärts nach Osten zur Festküche im Souterrain, Gitterbrüstung -->
+<rect x="5.0" y="-4.0" width="22.0" height="2.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Lieferweg 2 m vom Vorplatz der Remise an der Nordseite entlang zur Kellertreppe -->
+<rect x="25.0" y="-4.0" width="2.0" height="13.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Lieferweg an der Westseite der Remise, von der Zufahrt nach Norden -->
+<line x1="11" y1="-5" x2="14" y2="-5" stroke="#8fa87a" stroke-width="0.4"/><!-- Tor des Küchengartens, 3 m -->
+<text x="24.8" y="-12.5" font-family="Georgia, serif" font-size="1.1" text-anchor="start" fill="#5a584f" font-style="italic">Küchengarten</text>
+<polyline points="-8.00,22.00 -8.00,-4.00 0.60,-4.00 0.60,-20.40 -52.40,-20.40 -52.40,10.50 -50.60,13.00 -50.60,19.00 -52.40,21.50 -52.40,58.30 -30.00,58.60 -22.00,57.60 -14.00,58.30 -9.50,58.00 -8.50,57.00 -8.50,33.50 -8.00,31.00 -8.00,22.00" fill="none" stroke="#cbbfa2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><!-- Rundweg aus Kies 1,5 m, rund 263 m, am Rand des Grundstücks (Entwurf) -->
+<rect x="16.3" y="33.0" width="2.4" height="25.0" fill="none" stroke="#2a2622" stroke-width="0.12" /><!-- Laubengang aus Gusseisen 2,4 x 25 m über dem Kiesweg Ost, Blauregen und Kletterrosen (Entwurf) -->
+<line x1="16.3" y1="33.0" x2="18.7" y2="33.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="35.5" x2="18.7" y2="35.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="38.0" x2="18.7" y2="38.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="40.5" x2="18.7" y2="40.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="43.0" x2="18.7" y2="43.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="45.5" x2="18.7" y2="45.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="48.0" x2="18.7" y2="48.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="50.5" x2="18.7" y2="50.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="53.0" x2="18.7" y2="53.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="55.5" x2="18.7" y2="55.5" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<line x1="16.3" y1="58.0" x2="18.7" y2="58.0" stroke="#2a2622" stroke-width="0.08"/><!-- Bogen des Laubengangs -->
+<rect x="19.0" y="33.5" width="0.8" height="3.8999999999999986" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf) -->
+<rect x="19.8" y="37.4" width="0.8" height="2.2" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hecke hinter der Nische -->
+<rect x="19.0" y="39.6" width="0.8" height="4.799999999999997" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf) -->
+<rect x="19.8" y="44.4" width="0.8" height="2.2" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hecke hinter der Nische -->
+<rect x="19.0" y="46.6" width="0.8" height="4.799999999999997" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten, 1,6 m hoch (Entwurf) -->
+<rect x="19.8" y="51.4" width="0.8" height="2.2" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hecke hinter der Nische -->
+<rect x="19.0" y="53.6" width="0.8" height="4.399999999999999" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Hainbuchenhecke, geschnitten (Entwurf) -->
+<rect x="22.0" y="15.5" width="8.0" height="6.5" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05" /><!-- Grillplatz, Kalksteinpflaster 8 x 6,5 m (Entwurf) -->
+<rect x="27.4" y="16.0" width="2.4" height="0.8" fill="#5c5442" stroke="#2a2622" stroke-width="0.05" /><!-- gemauerter Grill aus Kalkstein und Ziegel mit Arbeitsplatte, 2,4 x 0,8 m (Entwurf) -->
+<rect x="20.5" y="18.2" width="1.5" height="1.2" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Kiesweg vom Weg zum Portikus zum Grillplatz -->
+<circle cx="22.2" cy="15.7" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
+<circle cx="29.8" cy="15.7" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
+<circle cx="22.2" cy="21.8" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
+<circle cx="29.8" cy="21.8" r="0.12" fill="#2a2622" stroke="#2a2622" stroke-width="0" /><!-- Mast für die Lichterketten -->
+<text x="26.0" y="23.3" font-family="Georgia, serif" font-size="0.9" text-anchor="middle" fill="#5a584f" font-style="italic">Grillplatz</text>
+<text x="28.5" y="37.0" font-family="Georgia, serif" font-size="1.1" text-anchor="middle" fill="#5a584f" font-style="italic">Festwiese</text>
+<text x="21.0" y="52.0" font-family="Georgia, serif" font-size="0.8" text-anchor="start" fill="#5a584f" font-style="italic">Laubengang</text>
+<rect x="40.5" y="4.5" width="4.5" height="5.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04" /><!-- Vorplatz vor dem Geräteschuppen, gepflastert (Entwurf) -->
+<rect x="41.0" y="-1.5" width="4.0" height="6.0" fill="#5a6070" stroke="#2a2622" stroke-width="0.12" /><!-- Geräteschuppen 4 x 6 m, Kalkstein, Satteldach aus Schiefer (Entwurf) -->
+<line x1="43" y1="-1.5" x2="43" y2="4.5" stroke="#f4f1ea" stroke-width="0.06"/><!-- First des Satteldachs -->
+<rect x="42.3" y="4.35" width="1.4" height="0.3" fill="#5c5442" stroke="#2a2622" stroke-width="0.03" /><!-- Tor des Schuppens 1,4 m -->
+<text x="43.0" y="-2.4" font-family="Georgia, serif" font-size="0.8" text-anchor="middle" fill="#5a584f" font-style="italic">Schuppen</text>
+<circle cx="-24" cy="32" r="8" fill="#5a2a35" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Blutbuche, Solitär, um 1908 gepflanzt -->
+<circle cx="-44" cy="44" r="5.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Linde (Lindengruppe) -->
+<circle cx="-37" cy="51" r="5.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Linde (Lindengruppe) -->
+<circle cx="-47" cy="53" r="5.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Linde (Lindengruppe) -->
+<circle cx="-40" cy="38" r="5.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Linde (Lindengruppe) -->
+<circle cx="41" cy="26" r="4.5" fill="#4d7a3e" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Rosskastanie an der Ostgrenze -->
+<circle cx="41" cy="40" r="4.5" fill="#4d7a3e" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Rosskastanie an der Ostgrenze -->
+<circle cx="36" cy="54" r="4.5" fill="#4d7a3e" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Rosskastanie an der Ostgrenze -->
+<circle cx="-50" cy="-16" r="4.5" fill="#8f9a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Zucker-Ahorn -->
+<circle cx="-34" cy="-16" r="4.5" fill="#8f9a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Zucker-Ahorn -->
+<circle cx="-12" cy="56" r="4.5" fill="#8f9a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Zucker-Ahorn -->
+<circle cx="-20" cy="-14" r="3.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum -->
+<circle cx="-6" cy="58" r="3.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum -->
+<circle cx="42" cy="-16" r="3.5" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum -->
+<circle cx="-46" cy="-16" r="3.0" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Weiß-Fichte -->
+<circle cx="-28" cy="-17" r="3.6" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Douglasie -->
+<circle cx="-4" cy="-17" r="3.0" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Weiß-Fichte -->
+<circle cx="-51" cy="-2" r="3.6" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Douglasie -->
+<circle cx="-51" cy="8" r="3.0" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Weiß-Fichte -->
+<circle cx="-51" cy="30" r="3.6" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Douglasie -->
+<circle cx="-51" cy="40" r="3.0" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Weiß-Fichte -->
+<circle cx="-14" cy="26" r="3.0" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="-33" cy="8" r="3.6" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="-18" cy="-6" r="4.2" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="-38" cy="30" r="3.0" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="-30" cy="58" r="3.6" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="-14" cy="46" r="4.2" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="26" cy="57" r="3.0" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="44" cy="48" r="3.6" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="30" cy="-17" r="4.2" fill="#6f9a44" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Laubbaum im Landschaftsteil -->
+<circle cx="-17" cy="54" r="2.2" fill="#a9c46a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Birke am Teich -->
+<circle cx="-27" cy="55.5" r="2.2" fill="#a9c46a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Birke am Teich -->
+<circle cx="-25" cy="46" r="2.2" fill="#a9c46a" stroke="#2a2622" stroke-width="0.05" fill-opacity="0.85"/><!-- Birke am Teich -->
+<text x="-24" y="41.8" font-family="Georgia, serif" font-size="1.0" text-anchor="middle" fill="#5a584f" font-style="italic">Blutbuche</text>
+<text x="-33.0" y="45.0" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#5a584f" font-style="italic">Linden</text>
+<rect x="8.8" y="28.3" width="3.0" height="1.0" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Tafel aus Teak 3,0 x 1,0 m für zwölf -->
+<rect x="8.9" y="27.75" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="8.9" y="29.35" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="9.5" y="27.75" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="9.5" y="29.35" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="10.1" y="27.75" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="10.1" y="29.35" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="10.7" y="27.75" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="10.7" y="29.35" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="11.3" y="27.75" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="11.3" y="29.35" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl, Gusseisen, Kissen Türkis -->
+<rect x="8.25" y="28.55" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl an der Stirn -->
+<rect x="11.85" y="28.55" width="0.5" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl an der Stirn -->
+<circle cx="9.55" cy="28.8" r="1.5" fill="none" stroke="#7a766a" stroke-width="0.05" stroke-dasharray="0.3 0.2"/><!-- Sonnenschirm Ø 3 m, Creme, an heißen Tagen -->
+<circle cx="11.05" cy="28.8" r="1.5" fill="none" stroke="#7a766a" stroke-width="0.05" stroke-dasharray="0.3 0.2"/><!-- Sonnenschirm Ø 3 m, Creme, an heißen Tagen -->
+<rect x="-3.3" y="23.2" width="1.7999999999999998" height="0.8000000000000007" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Korbsofa 1,8 x 0,8 m -->
+<rect x="-2.9" y="24.5" width="1.0" height="0.6000000000000014" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- niedriger Tisch -->
+<rect x="-3.3" y="25.6" width="1.7999999999999998" height="0.7999999999999972" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Korbsofa 1,8 x 0,8 m -->
+<circle cx="-3.4" cy="30.4" r="0.35" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Kübel mit Zitrusbäumchen -->
+<circle cx="-1.4" cy="30.4" r="0.35" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Kübel mit Zitrusbäumchen -->
+<circle cx="0.6" cy="30.4" r="0.35" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Kübel mit Zitrusbäumchen -->
+<circle cx="7.9" cy="30.4" r="0.35" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Kübel mit Zitrusbäumchen -->
+<circle cx="12.5" cy="30.4" r="0.35" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Kübel mit Zitrusbäumchen -->
+<circle cx="12.5" cy="27.0" r="0.35" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Kübel mit Zitrusbäumchen -->
+<circle cx="15.3" cy="33.3" r="0.35" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- runder Tisch in der Morgensonne -->
+<circle cx="14.6" cy="33.3" r="0.225" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl -->
+<circle cx="16.0" cy="33.3" r="0.225" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Stuhl -->
+<rect x="19.15" y="37.7" width="0.5500000000000007" height="1.5999999999999943" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank in der Nische der Hainbuchenhecke, 1,6 m -->
+<rect x="19.15" y="44.7" width="0.5500000000000007" height="1.5999999999999943" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank in der Nische der Hainbuchenhecke, 1,6 m -->
+<rect x="19.15" y="51.7" width="0.5500000000000007" height="1.5999999999999943" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank in der Nische der Hainbuchenhecke, 1,6 m -->
+<rect x="-4.9" y="59.1" width="1.8000000000000003" height="0.5499999999999972" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank am Kiesweg Süd, 1,8 m -->
+<rect x="12.1" y="59.1" width="1.8000000000000007" height="0.5499999999999972" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank am Kiesweg Süd, 1,8 m -->
+<circle cx="-24" cy="32" r="1.25" fill="none" stroke="#f4f1ea" stroke-width="0.5"/><!-- Baumbank um den Stamm der Blutbuche, Ø außen 3,0 m -->
+<circle cx="-24" cy="32" r="1.25" fill="none" stroke="#2a2622" stroke-width="0.04"/>
+<rect x="-20.3" y="34.2" width="0.6000000000000014" height="1.6999999999999957" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl aus Teak, Auflage Creme -->
+<rect x="-19.3" y="34.2" width="0.6000000000000014" height="1.6999999999999957" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl aus Teak, Auflage Creme -->
+<rect x="-18.3" y="34.2" width="0.6000000000000014" height="1.6999999999999957" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Liegestuhl aus Teak, Auflage Creme -->
+<rect x="-44.0" y="46.0" width="4.0" height="1.2000000000000028" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Hängematte im Holzgestell 4,0 x 1,2 m -->
+<circle cx="-39.4" cy="47.8" r="0.25" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Tischchen -->
+<rect x="-30.2" y="49.9" width="0.6999999999999993" height="2.0" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Liege am Teich -->
+<rect x="-31.2" y="49.9" width="0.6999999999999993" height="2.0" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Liege am Teich -->
+<circle cx="-46" cy="16" r="2.75" fill="none" stroke="#f4f1ea" stroke-width="0.45"/><!-- runde Bank an der Brüstung des Pavillons -->
+<circle cx="-46" cy="16" r="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Tisch im Pavillon -->
+<rect x="23.0" y="18.3" width="3.0" height="0.8999999999999986" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Tafel aus Eiche 3,0 x 0,9 m für zehn -->
+<rect x="23.0" y="17.7" width="3.0" height="0.40000000000000213" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank -->
+<rect x="23.0" y="19.4" width="3.0" height="0.40000000000000213" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Bank -->
+<circle cx="28.5" cy="20.0" r="0.5" fill="#5c5442" stroke="#2a2622" stroke-width="0.04" /><!-- Feuerschale aus Eisen Ø 1,0 m -->
+<circle cx="29.8" cy="20.0" r="0.25" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Sitzstein -->
+<circle cx="28.5" cy="21.3" r="0.25" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Sitzstein -->
+<circle cx="27.2" cy="20.0" r="0.25" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Sitzstein -->
+<circle cx="28.5" cy="18.7" r="0.25" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Sitzstein -->
+<rect x="23.5" y="28.5" width="10" height="20" fill="none" stroke="#7a766a" stroke-width="0.12" stroke-dasharray="0.6 0.4"/><!-- Festzelt 10 x 20 m bei den Gartenfesten, bis 120 Gäste an Tischen -->
+<rect x="24.5" y="24.5" width="8" height="3.5" fill="none" stroke="#7a766a" stroke-width="0.08" stroke-dasharray="0.4 0.3"/><!-- Tanzboden aus Holz vor dem Zelt, bei Festen -->
+<text x="28.5" y="41.0" font-family="Georgia, serif" font-size="0.8" text-anchor="middle" fill="#7a766a" font-style="italic">Zelt bei Festen</text>
+<text x="28.5" y="26.7" font-family="Georgia, serif" font-size="0.7" text-anchor="middle" fill="#7a766a" font-style="italic">Tanzboden</text>
+<rect x="23" y="74.4" width="1.6" height="1.1" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="25.2" y="75.35" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Gartenmöbel; gestrichelt: Schirme, Zelt bei Festen</text>
+<rect x="-58" y="70.0" width="1.6" height="1.1" fill="#5a6070" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-55.8" y="70.95" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Dach Schiefer</text>
+<rect x="-31" y="70.0" width="1.6" height="1.1" fill="#5fa08a" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-28.8" y="70.95" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Kupfer: Turm, Veranda, Pavillon</text>
+<rect x="-4" y="70.0" width="1.6" height="1.1" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-1.7999999999999998" y="70.95" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Kalkstein: Terrasse, Stufen, Brunnen</text>
+<rect x="23" y="70.0" width="1.6" height="1.1" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="25.2" y="70.95" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Glas: Wintergarten, Marquise, Frühbeete</text>
+<rect x="-58" y="72.2" width="1.6" height="1.1" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-55.8" y="73.15" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Kies, Pflaster</text>
+<rect x="-31" y="72.2" width="1.6" height="1.1" fill="#8fa87a" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-28.8" y="73.15" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Rasen</text>
+<rect x="-4" y="72.2" width="1.6" height="1.1" fill="#b8506a" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-1.7999999999999998" y="73.15" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Rosen</text>
+<rect x="23" y="72.2" width="1.6" height="1.1" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="25.2" y="73.15" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Laubbäume, Hecken</text>
+<rect x="-58" y="74.4" width="1.6" height="1.1" fill="#2f5a3a" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-55.8" y="75.35000000000001" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Nadelbäume</text>
+<rect x="-31" y="74.4" width="1.6" height="1.1" fill="#2f6b9e" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-28.8" y="75.35000000000001" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Wasser</text>
+<rect x="-4" y="74.4" width="1.6" height="1.1" fill="#d9ccb0" stroke="#2a2622" stroke-width="0.04" /><!-- Legende -->
+<text x="-1.7999999999999998" y="75.35000000000001" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#1a1a1a">Küchengarten</text>
+<rect x="-58" y="66" width="20" height="0.5" fill="#2a2622"/><!-- Maßstabsleiste 20 m -->
+<rect x="-58" y="66" width="5" height="0.5" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.08"/>
+<rect x="-48" y="66" width="5" height="0.5" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.08"/>
+<text x="-58" y="65.5" font-family="Georgia, serif" font-size="1.0" text-anchor="middle" fill="#1a1a1a">0</text>
+<text x="-38" y="65.5" font-family="Georgia, serif" font-size="1.0" text-anchor="middle" fill="#1a1a1a">20 m</text>
+<text x="-30" y="66.6" font-family="Georgia, serif" font-size="1.0" text-anchor="start" fill="#5a584f">Maßstab 1 : 200</text>
+<path d="M58 -31 l-1.5 4 l3 0 z" fill="#2a2622"/>
+<text x="58" y="-24.6" font-family="Georgia, serif" font-size="1.6" text-anchor="middle" fill="#1a1a1a" font-weight="bold">N</text>
+<text x="0" y="-28.5" font-family="Georgia, serif" font-size="2.6" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Villa Kurstraße 5 · Garten möbliert · Entwurf</text>
+</svg>

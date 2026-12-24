@@ -311,6 +311,476 @@
    "plan": "Groppenstrasse_14_Grundrisse.py"
   },
   {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Festküche",
+   "flaeche": 60.6,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Spülküche mit Speiseaufzug",
+   "flaeche": 5.9,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Dienstbotentreppe",
+   "flaeche": 5.7,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Heizung und Technik",
+   "flaeche": 33.2,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Weinkeller",
+   "flaeche": 32.7,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Kellergang",
+   "flaeche": 38.8,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Vorräte",
+   "flaeche": 32.7,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Waschküche",
+   "flaeche": 42.8,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Souterrain",
+   "raum": "Lager der Firma mit Turmkeller",
+   "flaeche": 83.2,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Speisezimmer",
+   "flaeche": 60.6,
+   "wohnflaeche": 60.6,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Speisekammer",
+   "flaeche": 5.9,
+   "wohnflaeche": 5.9,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Dienstbotentreppe",
+   "flaeche": 5.7,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Familienküche",
+   "flaeche": 28.4,
+   "wohnflaeche": 28.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Flur",
+   "flaeche": 3.4,
+   "wohnflaeche": 3.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Gäste-WC",
+   "flaeche": 3.4,
+   "wohnflaeche": 3.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Garderobe",
+   "flaeche": 5.1,
+   "wohnflaeche": 5.1,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Vestibül",
+   "flaeche": 25.4,
+   "wohnflaeche": 25.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Halle mit Haupttreppe",
+   "flaeche": 38.8,
+   "wohnflaeche": 26.1,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Bibliothek",
+   "flaeche": 32.7,
+   "wohnflaeche": 32.7,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Salon",
+   "flaeche": 66.0,
+   "wohnflaeche": 66.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Hochparterre",
+   "raum": "Kaminzimmer mit Turm",
+   "flaeche": 65.2,
+   "wohnflaeche": 65.2,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Gästezimmer 1",
+   "flaeche": 36.6,
+   "wohnflaeche": 36.6,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Gästebad 1",
+   "flaeche": 10.9,
+   "wohnflaeche": 10.9,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Gästeflur",
+   "flaeche": 10.6,
+   "wohnflaeche": 10.6,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Wäsche",
+   "flaeche": 5.9,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Dienstbotentreppe",
+   "flaeche": 5.7,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Gästezimmer 2",
+   "flaeche": 28.4,
+   "wohnflaeche": 28.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Vorraum",
+   "flaeche": 3.4,
+   "wohnflaeche": 3.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Gästebad 2",
+   "flaeche": 9.2,
+   "wohnflaeche": 9.2,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Ankleide der Eltern",
+   "flaeche": 32.7,
+   "wohnflaeche": 32.7,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Galerie",
+   "flaeche": 38.8,
+   "wohnflaeche": 26.1,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Vorraum Büro",
+   "flaeche": 9.0,
+   "wohnflaeche": 9.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Salon Bronagh",
+   "flaeche": 15.0,
+   "wohnflaeche": 15.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Schlafzimmer der Eltern",
+   "flaeche": 59.2,
+   "wohnflaeche": 59.2,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Bad der Eltern",
+   "flaeche": 25.7,
+   "wohnflaeche": 25.7,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Obergeschoss",
+   "raum": "Büro Mághnus mit Turm",
+   "flaeche": 44.5,
+   "wohnflaeche": 44.5,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Speicher West",
+   "flaeche": 45.9,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Speicher Mitte",
+   "flaeche": 4.1,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Dienstbotentreppe",
+   "flaeche": 5.7,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Speicher Ost",
+   "flaeche": 22.5,
+   "wohnflaeche": 0.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Abendkleid-Kammer",
+   "flaeche": 26.0,
+   "wohnflaeche": 26.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Flur mit Treppe",
+   "flaeche": 38.8,
+   "wohnflaeche": 26.1,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Yoga- und Ruheraum",
+   "flaeche": 26.0,
+   "wohnflaeche": 26.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Ankleide Senara",
+   "flaeche": 19.6,
+   "wohnflaeche": 19.6,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Bad Senara",
+   "flaeche": 19.0,
+   "wohnflaeche": 19.0,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Wohnzimmer Senara",
+   "flaeche": 37.4,
+   "wohnflaeche": 37.4,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Mansarde",
+   "raum": "Turmzimmer: Schlafzimmer Senara",
+   "flaeche": 23.8,
+   "wohnflaeche": 23.8,
+   "haus": "Kurstrasse_5",
+   "band": "Hausbuch_Kurstrasse_5",
+   "plan": "Kurstrasse_5_Grundrisse.py"
+  },
+  {
    "gebaeude": "Wohnhaus",
    "geschoss": "Erdgeschoss",
    "raum": "Diele mit Treppe",

@@ -1,0 +1,791 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 77" width="2100" height="2310">
+<!-- Maßstab 1 : 50, 1 m = 30 px. Villa Kurstraße 5, Grundrisse unmöbliert (Entwurf) -->
+<rect width="70" height="77" fill="#f4f1ea"/>
+<g transform="translate(8,8)">
+<!-- ===== Souterrain, Fußboden -1.50 m, Außenwand 0.7 m ===== -->
+<path d="M-0.7,-0.7 H16.7 V8.5 H17.2 V14.5 H16.7 V21.7 H-0.7 Z" fill="#b9ad95"/><!-- Außenwand 0.7 m mit Risalit -->
+<path d="M0,0 H16 V8.5 H16.5 V14.5 H16 V21 H0 Z" fill="#fbf9f4"/>
+<path d="M16.0,18.025 A2.975,2.975 0 1 1 13.025,21.0" fill="none" stroke="#b9ad95" stroke-width="0.4500000000000002"/><!-- Turm, Mauer 0,45 m -->
+<path d="M16.0,18.25 A2.75,2.75 0 1 1 13.25,21.0 L16.0,21.0 Z" fill="#fbf9f4"/><!-- Turm innen -->
+<path d="M17.963,18.473 A3.2,3.2 0 0 1 18.527,19.037" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M19.175,20.601 A3.2,3.2 0 0 1 19.175,21.399" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M18.527,22.963 A3.2,3.2 0 0 1 17.963,23.527" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M16.399,24.175 A3.2,3.2 0 0 1 15.601,24.175" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M14.037,23.527 A3.2,3.2 0 0 1 13.473,22.963" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<rect x="15.9" y="8.5" width="0.6" height="6" fill="#e4ded0"/><!-- Risalitvorsprung -->
+<path d="M16.0,18.25 A2.75,2.75 0 1 1 13.25,21.0 L16.0,21.0 Z" fill="#e4ded0"/><!-- Turmkeller, Teil des Lagers -->
+<rect x="0" y="0" width="8.875" height="6.875" fill="#e4ded0"/><!-- Festküche, 60.6 m² -->
+<rect x="9.125" y="0" width="1.75" height="3.375" fill="#e4ded0"/><!-- Spülküche, Speiseaufzug, 5.9 m² -->
+<rect x="9.125" y="3.625" width="1.75" height="3.25" fill="#e4ded0"/><!-- Dienstbotentreppe, 5.7 m² -->
+<rect x="11.125" y="0" width="4.875" height="6.875" fill="#e4ded0"/><!-- Heizung, Technik, 33.2 m² -->
+<rect x="0" y="7.125" width="4.875" height="6.75" fill="#e4ded0"/><!-- Weinkeller, 32.7 m² -->
+<rect x="5.125" y="7.125" width="5.75" height="6.75" fill="#e4ded0"/><!-- Kellergang, 38.8 m² -->
+<rect x="11.125" y="7.125" width="4.875" height="6.75" fill="#e4ded0"/><!-- Vorräte, 32.7 m² -->
+<rect x="0" y="14.125" width="6.275" height="6.875" fill="#e4ded0"/><!-- Waschküche, 42.8 m² -->
+<rect x="6.525" y="14.125" width="9.475" height="6.875" fill="#e4ded0"/><!-- Lager der Firma, 83.2 m² -->
+<rect x="8.875" y="3.375" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="6.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="6.875" width="9.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="8.875" y="6.875" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="6.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="13.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="13.875" width="6.65" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="13.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="6.275" y="13.875" width="9.85" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="13.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="6.275" y="13.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="8.875" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="8.875" y="-0.125" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="8.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="-0.125" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="10.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="1.35" y="-0.7" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach N -->
+<rect x="6.75" y="-0.7" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach N -->
+<rect x="9.55" y="-0.7" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach N -->
+<rect x="11.950000000000001" y="-0.7" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach N -->
+<rect x="14.15" y="-0.7" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach N -->
+<rect x="16" y="1.35" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O1 -->
+<rect x="16" y="3.75" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O1 -->
+<rect x="16" y="7.05" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O1 -->
+<rect x="16.5" y="9.15" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach R -->
+<rect x="16.5" y="12.950000000000001" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach R -->
+<rect x="16" y="15.8" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach O2 -->
+<rect x="10.55" y="21" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach S -->
+<rect x="6.55" y="21" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach S -->
+<rect x="1.05" y="21" width="0.9" height="0.7" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach S -->
+<rect x="-0.7" y="7.05" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
+<rect x="-0.7" y="9.55" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
+<rect x="-0.7" y="12.05" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
+<rect x="-0.7" y="3.75" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
+<rect x="-0.7" y="1.35" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
+<rect x="16.5" y="11.05" width="0.7" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach R -->
+<rect x="7.999999999999999" y="-0.7" width="0.9" height="0.7" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><!-- Außentür nach Kellertreppe an der Nordseite (Lieferungen) 0.9 m nach N -->
+<rect x="8.86" y="1.35" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Festküche und Spülküche, Speiseaufzug -->
+<line x1="9" y1="1.35" x2="9.9" y2="1.35" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.9,1.35 A0.9,0.9 0 0 0 9,2.25" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.55" y="3.36" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Spülküche, Speiseaufzug und Dienstbotentreppe -->
+<line x1="9.55" y1="3.5" x2="9.55" y2="2.6" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.55,2.6 A0.9,0.9 0 0 0 10.450000000000001,3.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="6.4" y="6.86" width="1.2" height=".28" fill="#fbf9f4"/><!-- Tür 1.2 m zwischen Festküche und Kellergang -->
+<line x1="6.4" y1="7" x2="6.4" y2="5.8" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M6.4,5.8 A1.2,1.2 0 0 0 7.6000000000000005,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="4.86" y="10.05" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Weinkeller und Kellergang -->
+<line x1="5" y1="10.05" x2="4.1" y2="10.05" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M4.1,10.05 A0.9,0.9 0 0 1 5,10.950000000000001" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="10.86" y="10.05" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Kellergang und Vorräte -->
+<line x1="11" y1="10.05" x2="11.9" y2="10.05" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.9,10.05 A0.9,0.9 0 0 0 11,10.950000000000001" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="13.05" y="6.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Heizung, Technik und Vorräte -->
+<line x1="13.05" y1="7" x2="13.05" y2="7.9" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M13.05,7.9 A0.9,0.9 0 0 1 13.950000000000001,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="5.05" y="13.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Kellergang und Waschküche -->
+<line x1="5.05" y1="14" x2="5.05" y2="14.9" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M5.05,14.9 A0.9,0.9 0 0 1 5.95,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.4" y="13.86" width="1.2" height=".28" fill="#fbf9f4"/><!-- Tür 1.2 m zwischen Kellergang und Lager der Firma -->
+<line x1="9.4" y1="14" x2="9.4" y2="15.2" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.4,15.2 A1.2,1.2 0 0 1 10.6,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<circle cx="10.0" cy="6.0" r="0.85" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Dienstbotentreppe, Wendeltreppe Ø 1,70 m -->
+<line x1="10.000" y1="5.920" x2="10.000" y2="5.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="5.926" x2="10.325" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="5.943" x2="10.601" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="5.969" x2="10.785" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.080" y1="6.000" x2="10.850" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="6.031" x2="10.785" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="6.057" x2="10.601" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="6.074" x2="10.325" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.000" y1="6.080" x2="10.000" y2="6.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="6.074" x2="9.675" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="6.057" x2="9.399" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="6.031" x2="9.215" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.920" y1="6.000" x2="9.150" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="5.969" x2="9.215" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="5.943" x2="9.399" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="5.926" x2="9.675" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<circle cx="10.0" cy="6.0" r="0.08" fill="#2a2622"/><!-- Spindel -->
+<path d="M10.096,5.458 L10.188,5.483 L10.275,5.524 L10.354,5.579 L10.421,5.646 L10.476,5.725 L10.517,5.812 L10.542,5.904 L10.550,6.000 L10.542,6.096 L10.517,6.188 L10.476,6.275 L10.421,6.354 L10.354,6.421 L10.275,6.476 L10.188,6.517 L10.096,6.542 L10.000,6.550 L9.904,6.542 L9.812,6.517 L9.725,6.476 L9.646,6.421 L9.579,6.354 L9.524,6.275 L9.483,6.188 L9.458,6.096 L9.450,6.000 L9.458,5.904 L9.483,5.812" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<circle cx="9.483" cy="5.812" r="0.07" fill="#8a1216"/><!-- Pfeil aufwärts -->
+<rect x="9.3" y="0.3" width="0.7" height="0.7" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Speiseaufzug 0,7 x 0,7 m -->
+<path d="M9.3,0.3 L10,1 M10,0.3 L9.3,1" stroke="#f4f1ea" stroke-width="0.03"/>
+<rect x="4.05" y="0.00" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="3.3499999999999996" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="10.950000000000001" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="5.0" y="-1.9" width="4.0" height="1.2" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05"/><!-- Kellertreppe mit Podest vor der Tür, Brüstung mit Gitter -->
+<line x1="5.30" y1="-1.9" x2="5.30" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.60" y1="-1.9" x2="5.60" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.90" y1="-1.9" x2="5.90" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.20" y1="-1.9" x2="6.20" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.50" y1="-1.9" x2="6.50" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.80" y1="-1.9" x2="6.80" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="7.10" y1="-1.9" x2="7.10" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="7.40" y1="-1.9" x2="7.40" y2="-0.7" stroke="#2a2622" stroke-width="0.02"/>
+<path d="M5.2,-1.2999999999999998 H7.4 M7.15,-1.45 L7.4,-1.2999999999999998 L7.15,-1.15" fill="none" stroke="#8a1216" stroke-width="0.04"/><!-- Pfeil abwärts zur Tür -->
+<text x="7.00" y="-2.20" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle" font-style="italic">Kellertreppe</text>
+<text x="4.44" y="3.39" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Festküche</text>
+<text x="4.44" y="3.94" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">60,6 m²</text>
+<text x="10.00" y="1.64" font-family="Georgia, serif" font-size="0.115" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Spülküche, Speiseaufzug</text>
+<text x="10.00" y="2.19" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,9 m²</text>
+<text x="10.00" y="4.12" font-family="Georgia, serif" font-size="0.156" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dienstbotentreppe</text>
+<text x="10.00" y="4.67" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,7 m²</text>
+<text x="13.56" y="3.39" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Heizung, Technik</text>
+<text x="13.56" y="3.94" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">33,2 m²</text>
+<text x="2.44" y="10.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Weinkeller</text>
+<text x="2.44" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">32,7 m²</text>
+<text x="8.00" y="10.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Kellergang</text>
+<text x="8.00" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">38,8 m²</text>
+<text x="13.56" y="10.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Vorräte</text>
+<text x="13.56" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">32,7 m²</text>
+<text x="3.14" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Waschküche</text>
+<text x="3.14" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">42,8 m²</text>
+<text x="11.26" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Lager der Firma</text>
+<text x="11.26" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">83,2 m²</text>
+<text x="8.00" y="-3.20" font-family="Georgia, serif" font-size="0.750" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Souterrain · −1,50 m</text>
+</g>
+<g transform="translate(44,8)">
+<!-- ===== Hochparterre, Fußboden +1.40 m, Außenwand 0.6 m ===== -->
+<path d="M-0.6,-0.6 H16.6 V8.5 H17.1 V14.5 H16.6 V21.6 H-0.6 Z" fill="#d9cfb8"/><!-- Außenwand 0.6 m mit Risalit -->
+<path d="M0,0 H16 V8.5 H16.5 V14.5 H16 V21 H0 Z" fill="#fbf9f4"/>
+<polygon points="-0.6,15.2 -2.4,16.1 -2.4,18.9 -0.6,19.8" fill="#d9cfb8"/><!-- Bow-Window, Mauerwerk -->
+<polygon points="0,15.6 -1.8,16.4 -1.8,18.6 0,19.4" fill="#fbf9f4" stroke="none"/><!-- Bow-Window, Raum -->
+<circle cx="-1.15" cy="16.0" r="0.0"/>
+<circle cx="-2.05" cy="17.5" r="0.0"/>
+<circle cx="-1.15" cy="19.0" r="0.0"/>
+<line x1="-1.8" y1="16.6" x2="-1.8" y2="18.4" stroke="#9fc3d9" stroke-width="0.48"/><!-- Bow-Window, Fenster nach Westen -->
+<path d="M16.0,18.025 A2.975,2.975 0 1 1 13.025,21.0" fill="none" stroke="#d9cfb8" stroke-width="0.4500000000000002"/><!-- Turm, Mauer 0,45 m -->
+<path d="M16.0,18.25 A2.75,2.75 0 1 1 13.25,21.0 L16.0,21.0 Z" fill="#fbf9f4"/><!-- Turm innen -->
+<path d="M17.842,18.384 A3.2,3.2 0 0 1 18.616,19.158" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M19.153,20.453 A3.2,3.2 0 0 1 19.153,21.547" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M18.616,22.842 A3.2,3.2 0 0 1 17.842,23.616" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M16.547,24.153 A3.2,3.2 0 0 1 15.453,24.153" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M14.158,23.616 A3.2,3.2 0 0 1 13.384,22.842" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<rect x="15.9" y="8.5" width="0.6" height="6" fill="#fbf9f4"/><!-- Risalitvorsprung -->
+<rect x="0" y="0" width="8.875" height="6.875" fill="#fbf9f4"/><!-- Speisezimmer, 60.6 m² -->
+<rect x="9.125" y="0" width="1.75" height="3.375" fill="#fbf9f4"/><!-- Speisekammer, 5.9 m² -->
+<rect x="9.125" y="3.625" width="1.75" height="3.25" fill="#e4ded0"/><!-- Dienstbotentreppe, 5.7 m² -->
+<rect x="11.125" y="0" width="4.875" height="5.875" fill="#fbf9f4"/><!-- Familienküche, 28.4 m² -->
+<rect x="11.125" y="6.125" width="1.25" height="2.75" fill="#fbf9f4"/><!-- Flur, 3.4 m² -->
+<rect x="12.625" y="6.125" width="1.25" height="2.75" fill="#fbf9f4"/><!-- Gäste-WC, 3.4 m² -->
+<rect x="14.125" y="6.125" width="1.875" height="2.75" fill="#fbf9f4"/><!-- Garderobe, 5.1 m² -->
+<rect x="11.125" y="9.125" width="5.375" height="4.75" fill="#fbf9f4"/><!-- Vestibül, 25.4 m² -->
+<rect x="5.125" y="7.125" width="5.75" height="6.75" fill="#fbf9f4"/><!-- Halle mit Haupttreppe, 38.8 m² -->
+<rect x="0" y="7.125" width="4.875" height="6.75" fill="#fbf9f4"/><!-- Bibliothek, 32.7 m² -->
+<rect x="0" y="14.125" width="8.875" height="6.875" fill="#fbf9f4"/><!-- Salon, 66.0 m² -->
+<rect x="9.125" y="14.125" width="6.875" height="6.875" fill="#fbf9f4"/><!-- Kaminzimmer, 65.2 m² -->
+<rect x="8.875" y="3.375" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="5.875" width="1.75" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="5.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="12.375" y="5.875" width="1.75" height=".25" fill="#d9cfb8"/>
+<rect x="13.875" y="5.875" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="6.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="6.875" width="9.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="8.875" y="6.875" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="8.875" width="1.75" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="8.875" width="5.75" height=".25" fill="#d9cfb8"/>
+<rect x="12.375" y="8.875" width="1.75" height=".25" fill="#d9cfb8"/>
+<rect x="13.875" y="8.875" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="13.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="13.875" width="9.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="13.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="8.875" y="13.875" width="7.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="13.875" width="5.75" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="8.875" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="8.875" y="-0.125" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="8.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="8.875" y="13.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="10.875" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="-0.125" width=".25" height="6.25" fill="#d9cfb8"/>
+<rect x="10.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="5.875" width=".25" height="3.25" fill="#d9cfb8"/>
+<rect x="10.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="10.875" y="8.875" width=".25" height="5.25" fill="#d9cfb8"/>
+<rect x="12.375" y="5.875" width=".25" height="3.25" fill="#d9cfb8"/>
+<rect x="13.875" y="5.875" width=".25" height="3.25" fill="#d9cfb8"/>
+<rect x="1.15" y="-0.6" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach N -->
+<rect x="6.55" y="-0.6" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach N -->
+<rect x="9.35" y="-0.6" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach N -->
+<rect x="11.75" y="-0.6" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach N -->
+<rect x="13.95" y="-0.6" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach N -->
+<rect x="16" y="1.15" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach O1 -->
+<rect x="16" y="3.5500000000000003" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach O1 -->
+<rect x="16" y="6.85" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach O1 -->
+<rect x="16.5" y="8.95" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach R -->
+<rect x="16.5" y="12.75" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach R -->
+<rect x="16" y="15.6" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach O2 -->
+<rect x="10.35" y="21" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach S -->
+<rect x="6.35" y="21" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach S -->
+<rect x="0.85" y="21" width="1.3" height="0.6" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach S -->
+<rect x="-0.6" y="6.85" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach W -->
+<rect x="-0.6" y="11.85" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach W -->
+<rect x="-0.6" y="3.5500000000000003" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach W -->
+<rect x="-0.6" y="1.15" width="0.6" height="1.3" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.3 m nach W -->
+<rect x="16.5" y="10.7" width="0.6" height="1.6" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><!-- Außentür nach Portal, Portikus mit Freitreppe zur Zufahrt 1.6 m nach R -->
+<rect x="-0.6" y="9.3" width="0.6" height="1.4" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><!-- Außentür nach Veranda 1.4 m nach W -->
+<rect x="3.7" y="21" width="1.6" height="0.6" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><!-- Außentür nach Wintergarten 1.6 m nach S -->
+<rect x="10.86" y="10.7" width=".28" height="1.6" fill="#fbf9f4"/><!-- Tür 1.6 m zwischen Halle mit Haupttreppe und Vestibül -->
+<line x1="11" y1="10.7" x2="11.8" y2="10.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.8,10.7 A0.8,0.8 0 0 0 11,11.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="11" y1="12.3" x2="11.8" y2="12.3" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.8,12.3 A0.8,0.8 0 0 1 11,11.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="11.15" y="8.86" width="1.2" height=".28" fill="#fbf9f4"/><!-- Tür 1.2 m zwischen Flur und Vestibül -->
+<line x1="11.15" y1="9" x2="11.15" y2="10.2" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.15,10.2 A1.2,1.2 0 0 1 12.35,9" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="11.25" y="5.86" width="1.0" height=".28" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Familienküche und Flur -->
+<line x1="11.25" y1="6" x2="11.25" y2="5.0" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.25,5.0 A1.0,1.0 0 0 0 12.25,6" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="12.36" y="7.1" width=".28" height="0.8" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Flur und Gäste-WC -->
+<line x1="12.5" y1="7.1" x2="13.3" y2="7.1" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M13.3,7.1 A0.8,0.8 0 0 0 12.5,7.8999999999999995" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="14.3" y="8.86" width="1.4" height=".28" fill="#fbf9f4"/><!-- Tür 1.4 m zwischen Garderobe und Vestibül -->
+<line x1="14.3" y1="9" x2="14.3" y2="8.3" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M14.3,8.3 A0.7,0.7 0 0 0 15.0,9" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="15.7" y1="9" x2="15.7" y2="8.3" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M15.7,8.3 A0.7,0.7 0 0 1 15.0,9" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="4.86" y="12.5" width=".28" height="1.4" fill="#fbf9f4"/><!-- Tür 1.4 m zwischen Bibliothek und Halle mit Haupttreppe -->
+<line x1="5" y1="12.5" x2="4.3" y2="12.5" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M4.3,12.5 A0.7,0.7 0 0 1 5,13.2" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="5" y1="13.899999999999999" x2="4.3" y2="13.899999999999999" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M4.3,13.899999999999999 A0.7,0.7 0 0 0 5,13.2" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="7.85" y="6.86" width="1.0" height=".28" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Speisezimmer und Halle mit Haupttreppe -->
+<line x1="7.85" y1="7" x2="7.85" y2="6.0" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M7.85,6.0 A1.0,1.0 0 0 0 8.85,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="5.2" y="13.86" width="1.6" height=".28" fill="#fbf9f4"/><!-- Tür 1.6 m zwischen Halle mit Haupttreppe und Salon -->
+<line x1="5.2" y1="14" x2="5.2" y2="14.8" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M5.2,14.8 A0.8,0.8 0 0 1 6.0,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="6.8" y1="14" x2="6.8" y2="14.8" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M6.8,14.8 A0.8,0.8 0 0 0 6.0,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.3" y="13.86" width="1.4" height=".28" fill="#fbf9f4"/><!-- Tür 1.4 m zwischen Halle mit Haupttreppe und Kaminzimmer -->
+<line x1="9.3" y1="14" x2="9.3" y2="14.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.3,14.7 A0.7,0.7 0 0 1 10.0,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="10.7" y1="14" x2="10.7" y2="14.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M10.7,14.7 A0.7,0.7 0 0 0 10.0,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="10.86" y="1.35" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Speisekammer und Familienküche -->
+<line x1="11" y1="1.35" x2="11.9" y2="1.35" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.9,1.35 A0.9,0.9 0 0 0 11,2.25" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="8.86" y="1.3" width=".28" height="1.0" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Speisezimmer und Speisekammer -->
+<line x1="9" y1="1.3" x2="10.0" y2="1.3" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M10.0,1.3 A1.0,1.0 0 0 0 9,2.3" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.55" y="3.36" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Speisekammer und Dienstbotentreppe -->
+<line x1="9.55" y1="3.5" x2="9.55" y2="2.6" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.55,2.6 A0.9,0.9 0 0 0 10.450000000000001,3.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="1.8" y="6.86" width="1.4" height=".28" fill="#fbf9f4"/><!-- Tür 1.4 m zwischen Speisezimmer und Bibliothek -->
+<line x1="1.8" y1="7" x2="1.8" y2="7.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M1.8,7.7 A0.7,0.7 0 0 1 2.5,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="3.2" y1="7" x2="3.2" y2="7.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M3.2,7.7 A0.7,0.7 0 0 0 2.5,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="1.0" y="13.86" width="1.2" height=".28" fill="#fbf9f4"/><!-- Tür 1.2 m zwischen Bibliothek und Salon -->
+<line x1="1.0" y1="14" x2="1.0" y2="15.2" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M1.0,15.2 A1.2,1.2 0 0 1 2.2,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="8.86" y="16.6" width=".28" height="1.8" fill="#fbf9f4"/><!-- Tür 1.8 m zwischen Salon und Kaminzimmer -->
+<line x1="9" y1="16.6" x2="9.9" y2="16.6" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.9,16.6 A0.9,0.9 0 0 0 9,17.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="9" y1="18.4" x2="9.9" y2="18.4" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.9,18.4 A0.9,0.9 0 0 1 9,17.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="5.25" y="8.75" width="1.2" height="3.5999999999999996" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Treppenlauf 12 Stufen, Lauf A nach Norden, aufwärts -->
+<line x1="5.25" y1="9.050" x2="6.45" y2="9.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="9.350" x2="6.45" y2="9.350" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="9.650" x2="6.45" y2="9.650" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="9.950" x2="6.45" y2="9.950" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="10.250" x2="6.45" y2="10.250" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="10.550" x2="6.45" y2="10.550" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="10.850" x2="6.45" y2="10.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="11.150" x2="6.45" y2="11.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="11.450" x2="6.45" y2="11.450" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="11.750" x2="6.45" y2="11.750" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="12.050" x2="6.45" y2="12.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.85" y1="12.2" x2="5.85" y2="9.05" stroke="#8a1216" stroke-width="0.04"/>
+<path d="M5.699999999999999,9.3 L5.85,9.05 L6.0,9.3" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<rect x="5.25" y="7.25" width="2.5" height="1.5" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Podest -->
+<rect x="6.55" y="8.75" width="1.2" height="3.5999999999999996" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Treppenlauf 12 Stufen, Lauf B nach Süden, aufwärts -->
+<line x1="6.55" y1="9.050" x2="7.75" y2="9.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="9.350" x2="7.75" y2="9.350" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="9.650" x2="7.75" y2="9.650" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="9.950" x2="7.75" y2="9.950" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="10.250" x2="7.75" y2="10.250" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="10.550" x2="7.75" y2="10.550" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="10.850" x2="7.75" y2="10.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="11.150" x2="7.75" y2="11.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="11.450" x2="7.75" y2="11.450" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="11.750" x2="7.75" y2="11.750" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="12.050" x2="7.75" y2="12.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="7.1499999999999995" y1="8.9" x2="7.1499999999999995" y2="12.05" stroke="#8a1216" stroke-width="0.04"/>
+<path d="M6.999999999999999,11.8 L7.1499999999999995,12.05 L7.3,11.8" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<circle cx="10.0" cy="6.0" r="0.85" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Dienstbotentreppe, Wendeltreppe Ø 1,70 m -->
+<line x1="10.000" y1="5.920" x2="10.000" y2="5.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="5.926" x2="10.325" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="5.943" x2="10.601" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="5.969" x2="10.785" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.080" y1="6.000" x2="10.850" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="6.031" x2="10.785" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="6.057" x2="10.601" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="6.074" x2="10.325" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.000" y1="6.080" x2="10.000" y2="6.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="6.074" x2="9.675" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="6.057" x2="9.399" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="6.031" x2="9.215" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.920" y1="6.000" x2="9.150" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="5.969" x2="9.215" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="5.943" x2="9.399" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="5.926" x2="9.675" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<circle cx="10.0" cy="6.0" r="0.08" fill="#2a2622"/><!-- Spindel -->
+<path d="M10.096,5.458 L10.188,5.483 L10.275,5.524 L10.354,5.579 L10.421,5.646 L10.476,5.725 L10.517,5.812 L10.542,5.904 L10.550,6.000 L10.542,6.096 L10.517,6.188 L10.476,6.275 L10.421,6.354 L10.354,6.421 L10.275,6.476 L10.188,6.517 L10.096,6.542 L10.000,6.550 L9.904,6.542 L9.812,6.517 L9.725,6.476 L9.646,6.421 L9.579,6.354 L9.524,6.275 L9.483,6.188 L9.458,6.096 L9.450,6.000 L9.458,5.904 L9.483,5.812" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<circle cx="9.483" cy="5.812" r="0.07" fill="#8a1216"/><!-- Pfeil aufwärts -->
+<rect x="9.3" y="0.3" width="0.7" height="0.7" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Speiseaufzug 0,7 x 0,7 m -->
+<path d="M9.3,0.3 L10,1 M10,0.3 L9.3,1" stroke="#f4f1ea" stroke-width="0.03"/>
+<rect x="4.05" y="0.00" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="3.5" y="0.00" width="2.0" height="0.6" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05"/><!-- Kamin, Marmor -->
+<rect x="3.95" y="0.25" width="1.1" height="0.35" fill="#2a2622"/><!-- Feuerraum -->
+<rect x="3.3499999999999996" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="2.8" y="14.13" width="2.0" height="0.6" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05"/><!-- Kamin, Marmor -->
+<rect x="3.25" y="14.38" width="1.1" height="0.35" fill="#2a2622"/><!-- Feuerraum -->
+<rect x="10.950000000000001" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="11.0" y="14.13" width="2.0" height="0.6" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05"/><!-- Kamin, Marmor -->
+<rect x="11.45" y="14.38" width="1.1" height="0.35" fill="#2a2622"/><!-- Feuerraum -->
+<rect x="17.1" y="9.3" width="1.5000000000000013" height="4.4" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05"/><!-- Portikus, Podest +1,40 m, Marquise darüber -->
+<rect x="18.60" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="18.92" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="19.24" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="19.56" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="19.88" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="20.20" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="20.52" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="20.84" y="9.6" width="0.32" height="3.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<text x="19.90" y="8.90" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle" font-style="italic">Freitreppe</text>
+<circle cx="18.35" cy="9.55" r="0.22" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04"/><!-- Säule Portikus -->
+<circle cx="18.35" cy="13.45" r="0.22" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04"/><!-- Säule Portikus -->
+<rect x="-4.2" y="6" width="3.6" height="8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05"/><!-- Veranda +1,40 m, Gusseisen, Kupferdach -->
+<rect x="-4.52" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-4.84" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-5.16" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-5.48" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-5.80" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-6.12" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-6.44" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<rect x="-6.76" y="8.6" width="0.32" height="2.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.02"/>
+<text x="-2.40" y="10.20" font-family="Georgia, serif" font-size="0.400" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Veranda</text>
+<rect x="1" y="21.6" width="7" height="4.9" fill="#9fc3d9" fill-opacity="0.35" stroke="#2a2622" stroke-width="0.08"/><!-- Wintergarten 7 x 5,5 m, Gusseisen und Glas -->
+<text x="4.50" y="24.60" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Wintergarten</text>
+<text x="4.50" y="25.15" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">34,3 m²</text>
+<text x="4.44" y="3.39" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Speisezimmer</text>
+<text x="4.44" y="3.94" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">60,6 m²</text>
+<text x="10.00" y="1.64" font-family="Georgia, serif" font-size="0.221" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Speisekammer</text>
+<text x="10.00" y="2.19" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,9 m²</text>
+<text x="10.00" y="4.12" font-family="Georgia, serif" font-size="0.156" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dienstbotentreppe</text>
+<text x="10.00" y="4.67" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,7 m²</text>
+<text x="13.56" y="2.89" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Familienküche</text>
+<text x="13.56" y="3.44" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">28,4 m²</text>
+<text x="11.75" y="7.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Flur</text>
+<text x="11.75" y="8.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">3,4 m²</text>
+<text x="13.25" y="7.45" font-family="Georgia, serif" font-size="0.237" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Gäste-WC</text>
+<text x="13.25" y="8.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">3,4 m²</text>
+<text x="15.06" y="7.45" font-family="Georgia, serif" font-size="0.316" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Garderobe</text>
+<text x="15.06" y="8.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,1 m²</text>
+<text x="13.81" y="11.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Vestibül</text>
+<text x="13.81" y="12.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">25,4 m²</text>
+<text x="9.50" y="10.45" font-family="Georgia, serif" font-size="0.202" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Halle mit Haupttreppe</text>
+<text x="9.50" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">38,8 m²</text>
+<text x="2.44" y="10.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Bibliothek</text>
+<text x="2.44" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">32,7 m²</text>
+<text x="4.44" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Salon</text>
+<text x="4.44" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">66,0 m²</text>
+<text x="12.56" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Kaminzimmer</text>
+<text x="12.56" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">65,2 m²</text>
+<text x="8.00" y="-3.20" font-family="Georgia, serif" font-size="0.750" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Hochparterre · +1,40 m</text>
+</g>
+<g transform="translate(8,43)">
+<!-- ===== Obergeschoss, Fußboden +5.80 m, Außenwand 0.5 m ===== -->
+<path d="M-0.5,-0.5 H16.5 V8.5 H17.0 V14.5 H16.5 V21.5 H-0.5 Z" fill="#d9cfb8"/><!-- Außenwand 0.5 m mit Risalit -->
+<path d="M0,0 H16 V8.5 H16.5 V14.5 H16 V21 H0 Z" fill="#fbf9f4"/>
+<polygon points="-0.5,15.2 -2.3,16.1 -2.3,18.9 -0.5,19.8" fill="#d9cfb8"/><!-- Bow-Window, Mauerwerk -->
+<polygon points="0,15.6 -1.8,16.4 -1.8,18.6 0,19.4" fill="#fbf9f4" stroke="none"/><!-- Bow-Window, Raum -->
+<circle cx="-1.15" cy="16.0" r="0.0"/>
+<circle cx="-2.05" cy="17.5" r="0.0"/>
+<circle cx="-1.15" cy="19.0" r="0.0"/>
+<line x1="-1.8" y1="16.6" x2="-1.8" y2="18.4" stroke="#9fc3d9" stroke-width="0.4"/><!-- Bow-Window, Fenster nach Westen -->
+<path d="M16.0,18.025 A2.975,2.975 0 1 1 13.025,21.0" fill="none" stroke="#d9cfb8" stroke-width="0.4500000000000002"/><!-- Turm, Mauer 0,45 m -->
+<path d="M16.0,18.25 A2.75,2.75 0 1 1 13.25,21.0 L16.0,21.0 Z" fill="#fbf9f4"/><!-- Turm innen -->
+<path d="M17.883,18.413 A3.2,3.2 0 0 1 18.587,19.117" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M19.161,20.502 A3.2,3.2 0 0 1 19.161,21.498" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M18.587,22.883 A3.2,3.2 0 0 1 17.883,23.587" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M16.498,24.161 A3.2,3.2 0 0 1 15.502,24.161" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M14.117,23.587 A3.2,3.2 0 0 1 13.413,22.883" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<rect x="15.9" y="8.5" width="0.6" height="6" fill="#fbf9f4"/><!-- Risalitvorsprung -->
+<rect x="0" y="0" width="5.375" height="6.875" fill="#fbf9f4"/><!-- Gästezimmer 1, 36.6 m² -->
+<rect x="5.625" y="0" width="3.25" height="3.375" fill="#fbf9f4"/><!-- Gästebad 1, 10.9 m² -->
+<rect x="5.625" y="3.625" width="3.25" height="3.25" fill="#fbf9f4"/><!-- Gästeflur, 10.6 m² -->
+<rect x="9.125" y="0" width="1.75" height="3.375" fill="#e4ded0"/><!-- Wäsche, 5.9 m² -->
+<rect x="9.125" y="3.625" width="1.75" height="3.25" fill="#e4ded0"/><!-- Dienstbotentreppe, 5.7 m² -->
+<rect x="11.125" y="0" width="4.875" height="5.875" fill="#fbf9f4"/><!-- Gästezimmer 2, 28.4 m² -->
+<rect x="11.125" y="6.125" width="1.25" height="2.75" fill="#fbf9f4"/><!-- Vorraum, 3.4 m² -->
+<rect x="12.625" y="6.125" width="3.375" height="2.75" fill="#fbf9f4"/><!-- Gästebad 2, 9.2 m² -->
+<rect x="0" y="7.125" width="4.875" height="6.75" fill="#fbf9f4"/><!-- Ankleide Eltern, 32.7 m² -->
+<rect x="5.125" y="7.125" width="5.75" height="6.75" fill="#fbf9f4"/><!-- Galerie, 38.8 m² -->
+<rect x="11.125" y="9.125" width="1.9499999999999993" height="4.75" fill="#fbf9f4"/><!-- Vorraum Büro, 9.0 m² -->
+<rect x="13.325" y="9.125" width="3.1750000000000007" height="4.75" fill="#fbf9f4"/><!-- Salon Bronagh, 15.0 m² -->
+<rect x="0" y="14.125" width="7.875" height="6.875" fill="#fbf9f4"/><!-- Schlafzimmer Eltern, 59.2 m² -->
+<rect x="8.125" y="14.125" width="3.75" height="6.875" fill="#fbf9f4"/><!-- Bad Eltern, 25.7 m² -->
+<rect x="12.125" y="14.125" width="3.875" height="6.875" fill="#fbf9f4"/><!-- Büro Mághnus, 44.5 m² -->
+<rect x="5.375" y="3.375" width="3.75" height=".25" fill="#d9cfb8"/>
+<rect x="8.875" y="3.375" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="5.875" width="1.75" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="5.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="12.375" y="5.875" width="3.75" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="6.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="6.875" width="5.75" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="5.375" y="6.875" width="3.75" height=".25" fill="#d9cfb8"/>
+<rect x="8.875" y="6.875" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="8.875" width="1.75" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="8.875" width="2.4499999999999993" height=".25" fill="#d9cfb8"/>
+<rect x="12.375" y="8.875" width="3.75" height=".25" fill="#d9cfb8"/>
+<rect x="13.075" y="8.875" width="3.5500000000000007" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="13.875" width="5.25" height=".25" fill="#d9cfb8"/>
+<rect x="-0.125" y="13.875" width="8.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="13.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="7.875" y="13.875" width="4.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="13.875" width="2.4499999999999993" height=".25" fill="#d9cfb8"/>
+<rect x="11.875" y="13.875" width="4.25" height=".25" fill="#d9cfb8"/>
+<rect x="13.075" y="13.875" width="3.5500000000000007" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="5.375" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="5.375" y="-0.125" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="5.375" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="7.875" y="13.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="8.875" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="8.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="-0.125" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="-0.125" width=".25" height="6.25" fill="#d9cfb8"/>
+<rect x="10.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="5.875" width=".25" height="3.25" fill="#d9cfb8"/>
+<rect x="10.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="10.875" y="8.875" width=".25" height="5.25" fill="#d9cfb8"/>
+<rect x="11.875" y="13.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="12.375" y="5.875" width=".25" height="3.25" fill="#d9cfb8"/>
+<rect x="13.075" y="8.875" width=".25" height="5.25" fill="#d9cfb8"/>
+<rect x="5.12" y="7.12" width="2.75" height="5.36" fill="#fbf9f4"/><!-- Treppenauge, offen zur Galerie / zum Flur -->
+<path d="M7.8,7.25 V12.4 H5.25" fill="none" stroke="#2a2622" stroke-width="0.06"/><!-- Geländer am Treppenauge -->
+<rect x="1.2000000000000002" y="-0.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="6.6000000000000005" y="-0.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="9.4" y="-0.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="11.8" y="-0.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="14.0" y="-0.5" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach N -->
+<rect x="16" y="1.2000000000000002" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach O1 -->
+<rect x="16" y="3.6" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach O1 -->
+<rect x="16" y="6.9" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach O1 -->
+<rect x="16.5" y="9.0" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach R -->
+<rect x="16.5" y="12.8" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach R -->
+<rect x="16" y="15.65" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach O2 -->
+<rect x="10.4" y="21" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach S -->
+<rect x="6.4" y="21" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach S -->
+<rect x="0.9" y="21" width="1.2" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach S -->
+<rect x="-0.5" y="6.9" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach W -->
+<rect x="-0.5" y="9.4" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach W -->
+<rect x="-0.5" y="11.9" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach W -->
+<rect x="-0.5" y="3.6" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach W -->
+<rect x="-0.5" y="1.2000000000000002" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach W -->
+<rect x="16.5" y="10.7" width="0.5" height="1.6" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><!-- Außentür nach Balkon über dem Portal 1.6 m nach R -->
+<rect x="5.36" y="4.55" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Gästezimmer 1 und Gästeflur -->
+<line x1="5.5" y1="4.55" x2="4.6" y2="4.55" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M4.6,4.55 A0.9,0.9 0 0 1 5.5,5.45" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="6.6" y="3.36" width="0.8" height=".28" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Gästebad 1 und Gästeflur -->
+<line x1="6.6" y1="3.5" x2="6.6" y2="2.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M6.6,2.7 A0.8,0.8 0 0 0 7.3999999999999995,3.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="8.1" y="6.86" width="0.8" height=".28" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Gästeflur und Galerie -->
+<line x1="8.1" y1="7" x2="8.1" y2="7.8" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M8.1,7.8 A0.8,0.8 0 0 1 8.9,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.55" y="3.36" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Wäsche und Dienstbotentreppe -->
+<line x1="9.55" y1="3.5" x2="9.55" y2="2.6" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.55,2.6 A0.9,0.9 0 0 0 10.450000000000001,3.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="8.86" y="3.95" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Gästeflur und Dienstbotentreppe -->
+<line x1="9" y1="3.95" x2="9.9" y2="3.95" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.9,3.95 A0.9,0.9 0 0 0 9,4.8500000000000005" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="11.3" y="5.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Gästezimmer 2 und Vorraum -->
+<line x1="11.3" y1="6" x2="11.3" y2="5.1" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.3,5.1 A0.9,0.9 0 0 0 12.200000000000001,6" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="10.86" y="7.55" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Galerie und Vorraum -->
+<line x1="11" y1="7.55" x2="11.9" y2="7.55" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.9,7.55 A0.9,0.9 0 0 0 11,8.45" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="12.36" y="7.1" width=".28" height="0.8" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Vorraum und Gästebad 2 -->
+<line x1="12.5" y1="7.1" x2="13.3" y2="7.1" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M13.3,7.1 A0.8,0.8 0 0 0 12.5,7.8999999999999995" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="10.86" y="12.7" width=".28" height="1.0" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Galerie und Vorraum Büro -->
+<line x1="11" y1="12.7" x2="12.0" y2="12.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M12.0,12.7 A1.0,1.0 0 0 0 11,13.7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="4.86" y="12.7" width=".28" height="1.0" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Ankleide Eltern und Galerie -->
+<line x1="5" y1="12.7" x2="4.0" y2="12.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M4.0,12.7 A1.0,1.0 0 0 1 5,13.7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="2.05" y="13.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Ankleide Eltern und Schlafzimmer Eltern -->
+<line x1="2.05" y1="14" x2="2.05" y2="14.9" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M2.05,14.9 A0.9,0.9 0 0 1 2.9499999999999997,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="5.45" y="13.86" width="1.1" height=".28" fill="#fbf9f4"/><!-- Tür 1.1 m zwischen Galerie und Schlafzimmer Eltern -->
+<line x1="5.45" y1="14" x2="5.45" y2="15.1" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M5.45,15.1 A1.1,1.1 0 0 1 6.550000000000001,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="7.86" y="17.05" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Schlafzimmer Eltern und Bad Eltern -->
+<line x1="8" y1="17.05" x2="8.9" y2="17.05" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M8.9,17.05 A0.9,0.9 0 0 0 8,17.95" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="13.059999999999999" y="11.05" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Vorraum Büro und Salon Bronagh -->
+<line x1="13.2" y1="11.05" x2="14.1" y2="11.05" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M14.1,11.05 A0.9,0.9 0 0 0 13.2,11.950000000000001" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="12.25" y="13.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Vorraum Büro und Büro Mághnus -->
+<line x1="12.25" y1="14" x2="12.25" y2="14.9" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M12.25,14.9 A0.9,0.9 0 0 1 13.15,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="5.25" y="8.75" width="1.2" height="3.5999999999999996" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Treppenlauf 12 Stufen, Lauf A nach Norden, aufwärts -->
+<line x1="5.25" y1="9.050" x2="6.45" y2="9.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="9.350" x2="6.45" y2="9.350" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="9.650" x2="6.45" y2="9.650" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="9.950" x2="6.45" y2="9.950" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="10.250" x2="6.45" y2="10.250" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="10.550" x2="6.45" y2="10.550" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="10.850" x2="6.45" y2="10.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="11.150" x2="6.45" y2="11.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="11.450" x2="6.45" y2="11.450" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="11.750" x2="6.45" y2="11.750" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.25" y1="12.050" x2="6.45" y2="12.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="5.85" y1="12.2" x2="5.85" y2="9.05" stroke="#8a1216" stroke-width="0.04"/>
+<path d="M5.699999999999999,9.3 L5.85,9.05 L6.0,9.3" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<rect x="5.25" y="7.25" width="2.5" height="1.5" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Podest -->
+<rect x="6.55" y="8.75" width="1.2" height="3.3" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Treppenlauf 11 Stufen, Lauf B nach Süden, aufwärts -->
+<line x1="6.55" y1="9.050" x2="7.75" y2="9.050" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="9.350" x2="7.75" y2="9.350" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="9.650" x2="7.75" y2="9.650" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="9.950" x2="7.75" y2="9.950" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="10.250" x2="7.75" y2="10.250" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="10.550" x2="7.75" y2="10.550" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="10.850" x2="7.75" y2="10.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="11.150" x2="7.75" y2="11.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="11.450" x2="7.75" y2="11.450" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="6.55" y1="11.750" x2="7.75" y2="11.750" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="7.1499999999999995" y1="8.9" x2="7.1499999999999995" y2="11.75" stroke="#8a1216" stroke-width="0.04"/>
+<path d="M6.999999999999999,11.5 L7.1499999999999995,11.75 L7.3,11.5" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<circle cx="10.0" cy="6.0" r="0.85" fill="#c9a77c" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.04"/><!-- Dienstbotentreppe, Wendeltreppe Ø 1,70 m -->
+<line x1="10.000" y1="5.920" x2="10.000" y2="5.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="5.926" x2="10.325" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="5.943" x2="10.601" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="5.969" x2="10.785" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.080" y1="6.000" x2="10.850" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="6.031" x2="10.785" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="6.057" x2="10.601" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="6.074" x2="10.325" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.000" y1="6.080" x2="10.000" y2="6.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="6.074" x2="9.675" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="6.057" x2="9.399" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="6.031" x2="9.215" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.920" y1="6.000" x2="9.150" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="5.969" x2="9.215" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="5.943" x2="9.399" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="5.926" x2="9.675" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<circle cx="10.0" cy="6.0" r="0.08" fill="#2a2622"/><!-- Spindel -->
+<path d="M10.096,5.458 L10.188,5.483 L10.275,5.524 L10.354,5.579 L10.421,5.646 L10.476,5.725 L10.517,5.812 L10.542,5.904 L10.550,6.000 L10.542,6.096 L10.517,6.188 L10.476,6.275 L10.421,6.354 L10.354,6.421 L10.275,6.476 L10.188,6.517 L10.096,6.542 L10.000,6.550 L9.904,6.542 L9.812,6.517 L9.725,6.476 L9.646,6.421 L9.579,6.354 L9.524,6.275 L9.483,6.188 L9.458,6.096 L9.450,6.000 L9.458,5.904 L9.483,5.812" fill="none" stroke="#8a1216" stroke-width="0.04"/>
+<circle cx="9.483" cy="5.812" r="0.07" fill="#8a1216"/><!-- Pfeil aufwärts -->
+<rect x="4.05" y="0.00" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="3.3499999999999996" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="10.950000000000001" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="3.8" y="0" width="1.4" height="0.55" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05"/><!-- Kamin Gästezimmer 1, weißer Marmor -->
+<rect x="4.15" y="0.25" width="0.7" height="0.3" fill="#2a2622"/><!-- Feuerraum -->
+<rect x="3.1" y="14.13" width="1.4" height="0.55" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05"/><!-- Kamin Schlafzimmer Eltern, weißer Marmor -->
+<rect x="3.45" y="14.38" width="0.7" height="0.3" fill="#2a2622"/><!-- Feuerraum -->
+<rect x="17.0" y="9.6" width="1.6" height="3.8" fill="#e4ded0" stroke="#2a2622" stroke-width="0.05"/><!-- Balkon über dem Portal, Balustrade -->
+<text x="18.20" y="9.20" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle" font-style="italic">Balkon</text>
+<rect x="1" y="21.5" width="7" height="5.0" fill="none" stroke="#2a2622" stroke-width="0.04" stroke-dasharray="0.2 0.15"/><!-- Glasdach des Wintergartens darunter -->
+<text x="2.69" y="3.39" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Gästezimmer 1</text>
+<text x="2.69" y="3.94" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">36,6 m²</text>
+<text x="7.25" y="1.64" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Gästebad 1</text>
+<text x="7.25" y="2.19" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">10,9 m²</text>
+<text x="7.25" y="5.20" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Gästeflur</text>
+<text x="7.25" y="5.75" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">10,6 m²</text>
+<text x="10.00" y="1.64" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Wäsche</text>
+<text x="10.00" y="2.19" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,9 m²</text>
+<text x="10.00" y="4.12" font-family="Georgia, serif" font-size="0.156" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dienstbotentreppe</text>
+<text x="10.00" y="4.67" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,7 m²</text>
+<text x="13.56" y="2.89" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Gästezimmer 2</text>
+<text x="13.56" y="3.44" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">28,4 m²</text>
+<text x="11.75" y="7.45" font-family="Georgia, serif" font-size="0.271" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Vorraum</text>
+<text x="11.75" y="8.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">3,4 m²</text>
+<text x="14.31" y="7.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Gästebad 2</text>
+<text x="14.31" y="8.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">9,2 m²</text>
+<text x="2.44" y="10.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Ankleide Eltern</text>
+<text x="2.44" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">32,7 m²</text>
+<text x="9.50" y="10.45" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Galerie</text>
+<text x="9.50" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">38,8 m²</text>
+<text x="12.10" y="11.45" font-family="Georgia, serif" font-size="0.247" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Vorraum Büro</text>
+<text x="12.10" y="12.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">9,0 m²</text>
+<text x="14.91" y="11.45" font-family="Georgia, serif" font-size="0.371" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Salon Bronagh</text>
+<text x="14.91" y="12.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">15,0 m²</text>
+<text x="3.94" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Schlafzimmer Eltern</text>
+<text x="3.94" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">59,2 m²</text>
+<text x="10.00" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Bad Eltern</text>
+<text x="10.00" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">25,7 m²</text>
+<text x="14.06" y="17.51" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Büro Mághnus</text>
+<text x="14.06" y="18.06" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">44,5 m²</text>
+<text x="8.00" y="-3.20" font-family="Georgia, serif" font-size="0.750" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Obergeschoss · +5,80 m</text>
+</g>
+<g transform="translate(44,43)">
+<!-- ===== Mansarde, Fußboden +9.80 m, Außenwand 0.5 m ===== -->
+<rect x="-0.5" y="-0.5" width="17.0" height="22.0" fill="#d9cfb8"/><!-- Traufwand, Kniestock 0,60 m -->
+<rect x="0" y="0" width="16" height="21" fill="#e4ded0"/><!-- Abseiten -->
+<rect x="0.44" y="0.44" width="15.12" height="20.12" fill="none" stroke="#2a2622" stroke-width="0.04" stroke-dasharray="0.25 0.15"/><!-- Dachschräge: lichte Höhe 2,0 m -->
+<rect x="1" y="1" width="14" height="19" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.15"/><!-- Abseitenwand am Knick, 3,80 m hoch -->
+<text x="0.50" y="10.50" font-family="Georgia, serif" font-size="0.320" fill="#7a766a" text-anchor="middle" font-style="italic">Abseite</text>
+<path d="M16.0,18.025 A2.975,2.975 0 1 1 13.025,21.0" fill="none" stroke="#d9cfb8" stroke-width="0.4500000000000002"/><!-- Turm, Mauer 0,45 m -->
+<path d="M16.0,18.25 A2.75,2.75 0 1 1 13.25,21.0 L16.0,21.0 Z" fill="#fbf9f4"/><!-- Turm innen -->
+<circle cx="16.0" cy="21.0" r="2.75" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.12"/><!-- Turmzimmer, eigene Wand innen -->
+<path d="M17.903,18.427 A3.2,3.2 0 0 1 18.573,19.097" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M19.165,20.527 A3.2,3.2 0 0 1 19.165,21.473" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M18.573,22.903 A3.2,3.2 0 0 1 17.903,23.573" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M16.473,24.165 A3.2,3.2 0 0 1 15.527,24.165" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<path d="M14.097,23.573 A3.2,3.2 0 0 1 13.427,22.903" fill="none" stroke="#9fc3d9" stroke-width="0.4500000000000002"/><!-- Turmfenster -->
+<rect x="1" y="1" width="7.875" height="5.875" fill="#e4ded0"/><!-- Speicher West, 45.9 m² -->
+<rect x="9.125" y="1" width="1.75" height="2.375" fill="#e4ded0"/><!-- Speicher Mitte, 4.1 m² -->
+<rect x="9.125" y="3.625" width="1.75" height="3.25" fill="#e4ded0"/><!-- Dienstbotentreppe, 5.7 m² -->
+<rect x="11.125" y="1" width="3.875" height="5.875" fill="#e4ded0"/><!-- Speicher Ost, 22.5 m² -->
+<rect x="1" y="7.125" width="3.875" height="6.75" fill="#fbf9f4"/><!-- Abendkleid-Kammer, 26.0 m² -->
+<rect x="5.125" y="7.125" width="5.75" height="6.75" fill="#fbf9f4"/><!-- Flur mit Treppe, 38.8 m² -->
+<rect x="11.125" y="7.125" width="3.875" height="6.75" fill="#fbf9f4"/><!-- Yoga- und Ruheraum, 26.0 m² -->
+<rect x="1" y="14.125" width="3.375" height="5.875" fill="#fbf9f4"/><!-- Ankleide Senara, 19.6 m² -->
+<rect x="4.625" y="14.125" width="3.25" height="5.875" fill="#fbf9f4"/><!-- Bad Senara, 19.0 m² -->
+<rect x="8.125" y="14.125" width="6.875" height="5.875" fill="#fbf9f4"/><!-- Wohnzimmer Senara, 37.4 m² -->
+<rect x="8.875" y="3.375" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="0.875" y="6.875" width="4.25" height=".25" fill="#d9cfb8"/>
+<rect x="0.875" y="6.875" width="8.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="8.875" y="6.875" width="2.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="6.875" width="4.25" height=".25" fill="#d9cfb8"/>
+<rect x="0.875" y="13.875" width="3.75" height=".25" fill="#d9cfb8"/>
+<rect x="0.875" y="13.875" width="4.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.375" y="13.875" width="3.75" height=".25" fill="#d9cfb8"/>
+<rect x="4.875" y="13.875" width="6.25" height=".25" fill="#d9cfb8"/>
+<rect x="7.875" y="13.875" width="7.25" height=".25" fill="#d9cfb8"/>
+<rect x="10.875" y="13.875" width="4.25" height=".25" fill="#d9cfb8"/>
+<rect x="4.375" y="13.875" width=".25" height="6.25" fill="#d9cfb8"/>
+<rect x="4.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="7.875" y="13.875" width=".25" height="6.25" fill="#d9cfb8"/>
+<rect x="8.875" y="0.875" width=".25" height="2.75" fill="#d9cfb8"/>
+<rect x="8.875" y="0.875" width=".25" height="6.25" fill="#d9cfb8"/>
+<rect x="8.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="0.875" width=".25" height="2.75" fill="#d9cfb8"/>
+<rect x="10.875" y="0.875" width=".25" height="6.25" fill="#d9cfb8"/>
+<rect x="10.875" y="3.375" width=".25" height="3.75" fill="#d9cfb8"/>
+<rect x="10.875" y="6.875" width=".25" height="7.25" fill="#d9cfb8"/>
+<rect x="5.12" y="7.12" width="2.75" height="5.36" fill="#fbf9f4"/><!-- Treppenauge, offen zur Galerie / zum Flur -->
+<path d="M7.8,7.25 V12.4 H5.25" fill="none" stroke="#2a2622" stroke-width="0.06"/><!-- Geländer am Treppenauge -->
+<circle cx="16.0" cy="21.0" r="3.2" fill="#d9cfb8"/>
+<circle cx="16.0" cy="21.0" r="2.75" fill="#fbf9f4"/><!-- Turmzimmer -->
+<path d="M13.549,18.943 L13.893,19.232" stroke="#fbf9f4" stroke-width="1.1"/><!-- Durchgang 1,1 m Wohnzimmer – Turmzimmer -->
+<rect x="15" y="17.5" width="1.2" height="1.2" fill="#e4ded0"/>
+<rect x="1.1" y="-0.5" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="1.3" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach N -->
+<rect x="3.5" y="-0.5" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="3.7" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach N -->
+<rect x="7.05" y="-0.5" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="7.25" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach N -->
+<rect x="11.700000000000001" y="-0.5" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="11.9" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach N -->
+<rect x="13.9" y="-0.5" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="14.1" y="-0.5" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach N -->
+<rect x="15" y="1.1" width="1.5" height="1.4" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="16" y="1.3" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach O1 -->
+<rect x="15" y="3.5" width="1.5" height="1.4" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="16" y="3.7" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach O1 -->
+<rect x="15" y="6.8" width="1.5" height="1.4" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="16" y="7.0" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach O1 -->
+<rect x="10.3" y="20" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="10.5" y="21" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach S -->
+<rect x="6.3" y="20" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="6.5" y="21" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach S -->
+<rect x="0.8" y="20" width="1.4" height="1.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="1.0" y="21" width="1.0" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach S -->
+<rect x="-0.5" y="9.3" width="1.5" height="1.4" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="-0.5" y="9.5" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach W -->
+<rect x="-0.5" y="11.8" width="1.5" height="1.4" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="-0.5" y="12.0" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach W -->
+<rect x="-0.5" y="16.1" width="1.5" height="1.4" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.04"/><rect x="-0.5" y="16.3" width="0.5" height="1.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube, Tür von der Ankleide zum Balkon 1.0 m nach W -->
+<rect x="-0.5" y="3.5" width="1.5" height="1.4" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><rect x="-0.5" y="3.7" width="0.5" height="1.0" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Gaube 1.0 m nach W -->
+<rect x="15" y="10.8" width="1.5" height="1.4" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.04"/><rect x="16.5" y="10.9" width="0.5" height="1.2" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster im geschweiften Giebel des Risalits 1.2 m nach R -->
+<rect x="8.05" y="6.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Speicher West und Flur mit Treppe -->
+<line x1="8.05" y1="7" x2="8.05" y2="6.1" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M8.05,6.1 A0.9,0.9 0 0 0 8.950000000000001,7" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.6" y="3.36" width="0.8" height=".28" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Speicher Mitte und Dienstbotentreppe -->
+<line x1="9.6" y1="3.5" x2="9.6" y2="2.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.6,2.7 A0.8,0.8 0 0 0 10.4,3.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="10.86" y="4.0" width=".28" height="0.8" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Dienstbotentreppe und Speicher Ost -->
+<line x1="11" y1="4.0" x2="11.8" y2="4.0" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.8,4.0 A0.8,0.8 0 0 0 11,4.8" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="8.86" y="4.0" width=".28" height="0.8" fill="#fbf9f4"/><!-- Tür 0.8 m zwischen Speicher West und Dienstbotentreppe -->
+<line x1="9" y1="4.0" x2="8.2" y2="4.0" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M8.2,4.0 A0.8,0.8 0 0 1 9,4.8" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="4.86" y="12.75" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Abendkleid-Kammer und Flur mit Treppe -->
+<line x1="5" y1="12.75" x2="4.1" y2="12.75" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M4.1,12.75 A0.9,0.9 0 0 1 5,13.65" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="10.86" y="10.05" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Flur mit Treppe und Yoga- und Ruheraum -->
+<line x1="11" y1="10.05" x2="11.9" y2="10.05" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M11.9,10.05 A0.9,0.9 0 0 0 11,10.950000000000001" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="6.5" y="13.86" width="1.0" height=".28" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Flur mit Treppe und Bad Senara -->
+<line x1="6.5" y1="14" x2="6.5" y2="15.0" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M6.5,15.0 A1.0,1.0 0 0 1 7.5,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="9.3" y="13.86" width="1.4" height=".28" fill="#fbf9f4"/><!-- Tür 1.4 m zwischen Flur mit Treppe und Wohnzimmer Senara -->
+<line x1="9.3" y1="14" x2="9.3" y2="14.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.3,14.7 A0.7,0.7 0 0 1 10.0,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<line x1="10.7" y1="14" x2="10.7" y2="14.7" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M10.7,14.7 A0.7,0.7 0 0 0 10.0,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="7.86" y="16.5" width=".28" height="1.0" fill="#fbf9f4"/><!-- Tür 1.0 m zwischen Bad Senara und Wohnzimmer Senara -->
+<line x1="8" y1="16.5" x2="9.0" y2="16.5" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M9.0,16.5 A1.0,1.0 0 0 0 8,17.5" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="4.36" y="16.55" width=".28" height="0.9" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Ankleide Senara und Bad Senara -->
+<line x1="4.5" y1="16.55" x2="5.4" y2="16.55" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M5.4,16.55 A0.9,0.9 0 0 0 4.5,17.45" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<rect x="2.3" y="13.86" width="0.9" height=".28" fill="#fbf9f4"/><!-- Tür 0.9 m zwischen Abendkleid-Kammer und Ankleide Senara -->
+<line x1="2.3" y1="14" x2="2.3" y2="14.9" stroke="#2a2622" stroke-width="0.04"/>
+<path d="M2.3,14.9 A0.9,0.9 0 0 1 3.1999999999999997,14" fill="none" stroke="#2a2622" stroke-width="0.025" stroke-dasharray="0.08 0.06"/>
+<text x="6.60" y="10.40" font-family="Georgia, serif" font-size="0.300" fill="#7a766a" text-anchor="middle" font-style="italic">Treppenauge</text>
+<circle cx="10.0" cy="6.0" r="0.85" fill="#c9a77c" fill-opacity="0.3" stroke="#2a2622" stroke-width="0.04" stroke-dasharray="0.15 0.1"/><!-- Dienstbotentreppe, Wendeltreppe Ø 1,70 m -->
+<line x1="10.000" y1="5.920" x2="10.000" y2="5.150" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="5.926" x2="10.325" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="5.943" x2="10.601" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="5.969" x2="10.785" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.080" y1="6.000" x2="10.850" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.074" y1="6.031" x2="10.785" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.057" y1="6.057" x2="10.601" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.031" y1="6.074" x2="10.325" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="10.000" y1="6.080" x2="10.000" y2="6.850" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="6.074" x2="9.675" y2="6.785" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="6.057" x2="9.399" y2="6.601" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="6.031" x2="9.215" y2="6.325" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.920" y1="6.000" x2="9.150" y2="6.000" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.926" y1="5.969" x2="9.215" y2="5.675" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.943" y1="5.943" x2="9.399" y2="5.399" stroke="#2a2622" stroke-width="0.02"/>
+<line x1="9.969" y1="5.926" x2="9.675" y2="5.215" stroke="#2a2622" stroke-width="0.02"/>
+<circle cx="10.0" cy="6.0" r="0.08" fill="#2a2622"/><!-- Spindel -->
+<rect x="4.05" y="0.00" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="3.3499999999999996" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<rect x="10.950000000000001" y="14.13" width="0.9" height="0.6" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><!-- Schornstein -->
+<polygon points="0,15.2 -2.2,16.2 -2.2,18.8 0,19.8" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.05"/><!-- Balkon Senara auf dem Bow-Window, Balustrade -->
+<text x="-1.10" y="14.80" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle" font-style="italic">Balkon</text>
+<text x="4.94" y="3.89" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Speicher West</text>
+<text x="4.94" y="4.44" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">45,9 m²</text>
+<text x="10.00" y="2.14" font-family="Georgia, serif" font-size="0.190" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Speicher Mitte</text>
+<text x="10.00" y="2.69" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">4,1 m²</text>
+<text x="10.00" y="4.12" font-family="Georgia, serif" font-size="0.156" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Dienstbotentreppe</text>
+<text x="10.00" y="4.67" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">5,7 m²</text>
+<text x="13.06" y="3.89" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Speicher Ost</text>
+<text x="13.06" y="4.44" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">22,5 m²</text>
+<text x="2.94" y="10.45" font-family="Georgia, serif" font-size="0.346" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Abendkleid-Kammer</text>
+<text x="2.94" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">26,0 m²</text>
+<text x="9.50" y="10.45" font-family="Georgia, serif" font-size="0.283" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Flur mit Treppe</text>
+<text x="9.50" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">38,8 m²</text>
+<text x="13.06" y="10.45" font-family="Georgia, serif" font-size="0.327" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Yoga- und Ruheraum</text>
+<text x="13.06" y="11.00" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">26,0 m²</text>
+<text x="2.69" y="17.01" font-family="Georgia, serif" font-size="0.342" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Ankleide Senara</text>
+<text x="2.69" y="17.56" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">19,6 m²</text>
+<text x="6.25" y="17.01" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Bad Senara</text>
+<text x="6.25" y="17.56" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">19,0 m²</text>
+<text x="11.56" y="17.01" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Wohnzimmer Senara</text>
+<text x="11.56" y="17.56" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">37,4 m²</text>
+<text x="16.90" y="21.85" font-family="Georgia, serif" font-size="0.320" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Schlafzimmer Senara</text>
+<text x="16.90" y="22.40" font-family="Georgia, serif" font-size="0.320" fill="#5a584f" text-anchor="middle">23,8 m²</text>
+<text x="8.00" y="-3.20" font-family="Georgia, serif" font-size="0.750" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Mansarde · +9,80 m</text>
+</g>
+<path d="M66 1.2 l-0.6 1.6 l1.2 0 z" fill="#2a2622"/><text x="66.00" y="3.60" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">N</text>
+<rect x="4" y="71.0" width="5" height="0.2" fill="#2a2622"/><rect x="4" y="71.0" width="1" height="0.2" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.03"/><rect x="6" y="71.0" width="1" height="0.2" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.03"/><!-- Maßstabsleiste 5 m -->
+<text x="4.00" y="70.60" font-family="Georgia, serif" font-size="0.350" fill="#1a1a1a" text-anchor="middle">0</text><text x="9.00" y="70.60" font-family="Georgia, serif" font-size="0.350" fill="#1a1a1a" text-anchor="middle">5 m</text><text x="6.50" y="72.00" font-family="Georgia, serif" font-size="0.350" fill="#5a584f" text-anchor="middle">Maßstab 1 : 50</text>
+<rect x="14" y="70.4" width="0.8" height="0.5" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04"/><text x="15.10" y="70.82" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Mauerwerk, Kalkstein</text>
+<rect x="31" y="70.4" width="0.8" height="0.5" fill="#b9ad95" stroke="#2a2622" stroke-width="0.04"/><text x="32.10" y="70.82" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Souterrain, Granitsockel</text>
+<rect x="14" y="71.2" width="0.8" height="0.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.04"/><text x="15.10" y="71.62" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Wohnräume</text>
+<rect x="31" y="71.2" width="0.8" height="0.5" fill="#e4ded0" stroke="#2a2622" stroke-width="0.04"/><text x="32.10" y="71.62" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Neben- und Abstellflächen, Abseiten</text>
+<rect x="14" y="72.0" width="0.8" height="0.5" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><text x="15.10" y="72.42" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Fenster, Wintergarten</text>
+<rect x="31" y="72.0" width="0.8" height="0.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.04"/><text x="32.10" y="72.42" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Außentür, Portikus, Veranda, Balkon</text>
+<rect x="14" y="72.80000000000001" width="0.8" height="0.5" fill="#c9a77c" stroke="#2a2622" stroke-width="0.04"/><text x="15.10" y="73.22" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Treppe, roter Pfeil aufwärts</text>
+<rect x="31" y="72.80000000000001" width="0.8" height="0.5" fill="#8a7f70" stroke="#2a2622" stroke-width="0.04"/><text x="32.10" y="73.22" font-family="Georgia, serif" font-size="0.380" fill="#1a1a1a" text-anchor="start">Schornstein, Speiseaufzug</text>
+<text x="49.00" y="71.00" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="start">gestrichelt: Dachschräge 2,0 m (Mansarde), Schwenkbereich der Türen</text>
+<text x="35.00" y="2.60" font-family="Georgia, serif" font-size="1.000" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Villa Kurstraße 5 · Grundrisse · unmöbliert · Entwurf</text>
+</svg>
