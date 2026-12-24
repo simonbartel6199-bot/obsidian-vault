@@ -196,6 +196,22 @@ mit `vorschlagen`, `pruefen` und `neu`; das Register schreibt `alle_notizen.sh`.
 
 ---
 
+### Arbeitsnamen, Straßen und Haltestellen in großen Städten *(Entwurf)*
+
+**Große Stadt:** ab rund 100.000 Einwohnern, unabhängig von der Zahl der Viertel.
+
+- **Vorbildnamen bleiben im Kanon**, bis Orte und Gebäude ihre eigenen Namen haben; erlaubt
+  ist nur der Zusatz „(Arbeitsname)“. Offene Gebäudenamen führt eine eigene Liste.
+- **Beschriftungen in Plänen** behalten die Arbeitsnamen bis zum nächsten Planschritt;
+  Texte und Register werden sofort umbenannt.
+- **Straßennamen** werden erst vergeben, wenn alle Namen der Geschichte feststehen. Ein
+  Name, den ein Kapitel nennt, darf stehen bleiben, steht aber als **vorgemerkt** im
+  Ortsnamenregister (Herkunft, Plan-Lage, „tragende Straße, Stufe 1“).
+- **Haltestellen** bekommen Namen erst mit den Straßennamen. Bis zum Verkehrsband werden sie
+  nur erwähnt, wenn sie Zugang zu einer Einrichtung, einem Gebäude oder einem Platz geben.
+
+---
+
 ## 5 · Die Zahlen
 
 **Am Ende des Registers steht eine Tabelle:**

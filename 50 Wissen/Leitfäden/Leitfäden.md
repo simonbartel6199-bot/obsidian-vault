@@ -9,6 +9,11 @@ Zentrale Ablage aller Leitfäden für alle Welten. Projekte lesen die Leitfäden
 
 Ordner: `50 Wissen/Leitfäden/`
 
+**So sind die Leitfäden gebaut** *(Entwurf)*: Jeder beginnt mit `0 · Kurzablauf` und
+„Wer entscheidet“; der Grundsatz „Die Welt ist besser als die Realität“ steht vollständig
+nur im Leitfaden Worldbuilding (Leitfaden Regelwerke, Abschnitt 3). Was nur für große
+Städte ab rund 100.000 Einwohnern gilt, steht im Leitfaden Viertelband, Abschnitt 19b.
+
 ## Wegweiser und Arbeitsregeln
 - [[Leitfaden Dokumenttypen]] – Wegweiser durch alle Dokumenttypen einer Welt
 - [[Regelbuch]] – Arbeitsregeln für den Aufbau großer, zusammenhängender Welten

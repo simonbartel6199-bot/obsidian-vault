@@ -25,6 +25,14 @@ und Tabellen ist die `README.md` dieses Ordners.
 | **Bei einer Änderung am Werkzeug** | erst in einer Kopie des Vaults (Abschnitt 9), Stand vorher und nachher vergleichen, dann übernehmen |
 | **Bei einer neuen Welt** | Abschnitt 8, vor dem ersten Band |
 
+**Wer entscheidet** *(Entwurf)* (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude ändert selbst und nennt es** | Lesestellen des Werkzeugs, die eine verbindliche Form falsch oder gar nicht lesen; offensichtliche Schreib- und Rechenfehler; jeweils in einer Kopie geprüft (Abschnitt 9) |
+| **Claude schlägt vor, als Entwurf** | neue Arten, Tabellen und Prüfungen; jede Änderung an einem Dokument, damit die Datenbank es liest |
+| **Der Auftraggeber entscheidet** | welche Prüfungen gelten und was sie nicht prüfen; jede neue Form in einem Leitfaden |
+
 ---
 
 ## 1 · Grundsatz
@@ -255,12 +263,8 @@ selben Zug angeglichen.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Weltdatenbank regelt das Werkzeug, mit dem jede Welt gesucht, verknüpft und
-geprüft wird — den Kurzablauf vor, während und nach der Arbeit, den Grundsatz, dass die
-Datenbank Werkzeug und kein Kanon ist, die Dateien im Ordner der Werkzeuge und den Neubau von
-selbst, den Weg der Daten mit einer Lesart je Art, die festen Kennungen mit ihren Kürzeln, die
-Arten und Tabellen, die Abfragen mit ihren Befehlen, die Selbstprüfung in neun Teilen mit dem
-Umgang mit Befunden, das Einrichten einer neuen Welt, das Aufnehmen einer neuen Art oder Form
-samt typischer Lesefehler, was nicht in die Datenbank gehört, und eine Checkliste.
+Die Datenbank ist in Ordnung, wenn sie aus dem aktuellen Stand gebaut ist, ihre
+Selbstprüfung ohne Fehler läuft, jeder neue Hinweis geprüft ist und die Werkzeugtests wie
+vorher laufen.

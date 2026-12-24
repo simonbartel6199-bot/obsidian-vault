@@ -21,53 +21,31 @@ verweisen darauf, statt sie zu wiederholen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0a · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
-
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
-
-**Sie ist kein Abbild.** Sie ist eine Welt, in der die guten Entscheidungen getroffen
-wurden: Der Altbau wurde saniert statt abgerissen, die Bahnstrecke wurde nie
-stillgelegt, der Platz wurde begrünt statt zugeparkt, das Handwerk gibt es noch, die
-Fassade ist gestrichen, das Rathaus hat seinen Turm behalten.
-
-**Im Zweifel die schönere Variante.** Wo zwei Fassungen gleich plausibel sind, wird die
-gewählt, die reicher, erhaltener und freundlicher ist. Das ist keine Beschönigung,
-sondern die Grundentscheidung des Projekts.
-
-**Was das konkret heißt:**
-
-| Statt | Besser |
+| Schritt | Was |
 |---|---|
-| Leerstand, Verfall, geschlossene Läden als Normalzustand | belebte Erdgeschosse, Betriebe in zweiter Generation |
-| abgerissen, überbaut, zugeschüttet | erhalten, saniert, umgenutzt |
-| Zweckbau, Beton, Asphalt — **Sichtbeton kommt nie vor** | Material, Handwerk, Zierrat, gepflegtes Grün |
-| Verwaltung als Hindernis | Verwaltung, die funktioniert und Leute, die ihre Arbeit können |
-| Männer in allen Führungsrollen, Frauen am Rand | Frauen selbstverständlich in Leitung, Technik, Handwerk und Einsatz |
-| überaltert, wegziehend, resigniert | junge Leute, die bleiben oder zurückkommen |
-| stillgelegt, eingestellt, wegrationalisiert | Strecke fährt, Schule offen, Laden da |
-| grau in grau | Farbe, Licht, Jahreszeiten, Feste |
+| **1 · Typ finden** | im Wegweiser (Abschnitt 0); passt nichts, ist es ein Kapitel in einem bestehenden Band oder ein Fall für die Vorhabenliste |
+| **2 · Prüfen, ob es das schon gibt** | in der Weltdatenbank: `ding "<Name>"`, `suche "<Wörter>"`, `dokumentart "<Name>"` |
+| **3 · Detailleitfaden lesen** | den im Wegweiser genannten Leitfaden, dort zuerst seinen Kurzablauf |
+| **4 · Gemeinsame Bausteine** | Steckbrief, Personenzeile, Callout-Label, Verweise, Kopf mit `dokumentart` (Abschnitt 1) |
+| **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler (Abschnitt 1.7), Checkliste „Alle Dokumente“ (Abschnitt 12) |
 
-**Die drei Grenzen dieses Grundsatzes:**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Schöner heißt nie widersprüchlich.
-   Fällt später eine hübschere Variante ein, wird sie nicht stillschweigend eingebaut und
-   auch nicht reflexhaft verworfen, sondern **geprüft**: Was zieht sie nach sich, welche
-   Dokumente, Pläne und Zahlen müssten mitlaufen, und **lohnt der Aufwand das Ergebnis?**
-   Die Antwort darf Ja sein. Sie wird vorgelegt und entschieden, nicht nebenbei
-   getroffen; wird geändert, läuft die ganze Kaskade mit.
-2. **Fachliche Richtigkeit bleibt.** Normen, Technik, Abläufe und Fachsprache werden
-   korrekt abgebildet. Schöner heißt nicht falsch.
-3. **Konflikt und Reibung bleiben erlaubt.** Eine freundliche Welt ist keine
-   konfliktfreie. Es gibt Streit, alte Rechnungen, Sorgen und Trauer — sie sind nur nicht
-   der Grundton, sondern das, was sich im Grundton abhebt.
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | den Typ eines neuen Dokuments, seinen Namen und seine Ebene |
+| **Der Auftraggeber entscheidet** | jedes neue Dokument und jeden neuen Typ |
 
-**Die Prüffrage nach jedem Kapitel:** Habe ich hier aus Gewohnheit die graue Variante
-geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt für jeden Dokumenttyp; was er für einen
+Typ heißt, steht in dessen Detailleitfaden.
 
 ---
 
@@ -77,31 +55,34 @@ geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
 
 | Gegenstand | Typ | Abschnitt | Detailleitfaden |
 |---|---|---|---|
-| ein Ort — Stadt, Dorf, Insel, Hafen | Ortsband | 3 | `Leitfaden_Ortsband.md` |
-| ein Viertel einer Stadt | Viertelband | 4 | `Leitfaden_Viertelband.md` |
-| eine Behörde, ein Betrieb, ein Verband | Organisationsband | 5 | `Leitfaden_Organisationsband.md` |
-| ein Wohnhaus oder eine Wohnung darin | Hausbuch | 6.1 · 6.2 | `Leitfaden_Hausbuch.md` |
-| ein öffentliches Bauwerk | Bauwerksbuch | 6.3 | `Leitfaden_Bauwerksbuch.md` |
-| das Gebäude einer Organisation | Dienstgebäudebuch | 6.4 | `Leitfaden_Dienstgebaeudebuch.md` |
-| alle Bauwerke einer Ebene im Überblick | Gebäudeführer | 7 | `Leitfaden_Gebaeudefuehrer.md` |
-| ein Sachgebiet — Wirtschaft, Bildung, Vereine, Natur | Themenband | 8 | `Leitfaden_Themenband.md` |
-| eine Hauptfigur | Vollprofil | 9.2 | `Leitfaden_Vollprofil.md` |
-| Familie und Umfeld der Hauptfiguren | Kurzprofilband | 9.3 | `Leitfaden_Kurzprofilband.md` |
-| alle benannten Menschen eines Ortes | Personenband, oft *Buch der Menschen* | 9.4 | `Leitfaden_Personenband.md` |
-| wer im Ort mit wem verbunden ist | örtliches Beziehungsnetz | 9.5 | `Leitfaden_Oertliches_Netz.md` |
-| die Hauptfiguren untereinander | privates Beziehungsnetz | 9.6 | `Leitfaden_Privates_Netz.md` |
-| Politik und Wirtschaft einer Ebene | öffentliches Netz | 9.7 | `Leitfaden_Oeffentliches_Netz.md` |
-| die Zahlenseite einer Bevölkerung | Gesellschaftsstruktur | 9.8 | `Leitfaden_Gesellschaftsstruktur.md` |
-| wie die Hauptfiguren sprechen, kompakt | Stimmenbuch | 9.9 | `Leitfaden_Dialogregeln.md` |
-| Namen | Namensregister | 10.1 | `Leitfaden_Namensregister.md` |
-| Zahlen, Termine, Ausnahmen, Vorhaben | Register | 10.1 · 10.2 | `Leitfaden_Register_und_Chroniken.md` |
-| was als Nächstes ansteht | offene Punkte | 10.3 | `Leitfaden_Register_und_Chroniken.md` |
-| was in Geschichten geschehen ist | Chronik | 10.5 | `Leitfaden_Register_und_Chroniken.md` |
+| ein Ort — Stadt, Dorf, Insel, Hafen | Ortsband | 3 | `Leitfaden Ortsband.md` |
+| ein Viertel einer Stadt | Viertelband | 4 | `Leitfaden Viertelband.md` |
+| eine Behörde, ein Betrieb, ein Verband | Organisationsband | 5 | `Leitfaden Organisationsband.md` |
+| ein Wohnhaus oder eine Wohnung darin | Hausbuch | 6.1 · 6.2 | `Leitfaden Hausbuch.md` |
+| ein öffentliches Bauwerk | Bauwerksbuch | 6.3 | `Leitfaden Bauwerksbuch.md` |
+| das Gebäude einer Organisation | Dienstgebäudebuch | 6.4 | `Leitfaden Dienstgebaeudebuch.md` |
+| alle Bauwerke einer Ebene im Überblick | Gebäudeführer | 7 | `Leitfaden Gebaeudefuehrer.md` |
+| ein Sachgebiet — Wirtschaft, Bildung, Vereine, Natur | Themenband | 8 | `Leitfaden Themenband.md` |
+| eine Hauptfigur | Vollprofil | 9.2 | `Leitfaden Vollprofil.md` |
+| Familie und Umfeld der Hauptfiguren | Kurzprofilband | 9.3 | `Leitfaden Kurzprofilband.md` |
+| alle benannten Menschen eines Ortes | Personenband, oft *Buch der Menschen* | 9.4 | `Leitfaden Personen.md` (Teil P) |
+| wer im Ort mit wem verbunden ist | örtliches Beziehungsnetz | 9.5 | `Leitfaden Oertliches Netz.md` |
+| die Hauptfiguren untereinander | privates Beziehungsnetz | 9.6 | `Leitfaden Privates Netz.md` |
+| Politik und Wirtschaft einer Ebene | öffentliches Netz | 9.7 | `Leitfaden Oeffentliches Netz.md` |
+| die Zahlenseite einer Bevölkerung | Gesellschaftsstruktur | 9.8 | `Leitfaden Gesellschaftsstruktur.md` |
+| wie die Hauptfiguren sprechen, kompakt | Stimmenbuch | 9.9 | `Leitfaden Dialogregeln.md` |
+| Namen | Namensregister | 10.1 | `Leitfaden Namensregister.md` |
+| Zahlen, Termine, Ausnahmen, Vorhaben | Register | 10.1 · 10.2 | `Leitfaden Register und Chroniken.md` |
+| was als Nächstes ansteht | offene Punkte | 10.3 | `Leitfaden Register und Chroniken.md` |
+| was in Geschichten geschehen ist | Chronik | 10.5 | `Leitfaden Register und Chroniken.md` |
 
-**Neben den Dokumenttypen stehen die eigenständigen Leitfäden:** `Leitfaden_Plaene.md` für
-alle Zeichnungen, `Leitfaden_Storytelling.md` und `Leitfaden_Dialogregeln.md` fürs
-Schreiben, samt je einem Projektblatt pro Welt, `Leitfaden_Personenprompts.md` und
-`Leitfaden_Kleiderschrank_HTMLs.md` für Bildprompts.
+**Neben den Dokumenttypen stehen die eigenständigen Leitfäden:** `Leitfaden Plaene.md` für
+alle Zeichnungen, `Leitfaden Storytelling.md` und `Leitfaden Dialogregeln.md` fürs
+Schreiben, samt je einem Projektblatt pro Welt, `Leitfaden Personenprompts.md` und
+`Leitfaden Kleiderschrank HTMLs.md` für Bildprompts, `Leitfaden Kleiderschrank.md` für die
+Garderobe einer Figur, `Leitfaden Fuhrparkdokument.md` und `Leitfaden Fachleitfaden.md` für
+Fahrzeuge und Fachwissen einer Organisation, `Leitfaden Weltdatenbank.md` für die Datenbank
+jeder Welt.
 
 **Passt nichts davon**, ist es entweder ein Kapitel in einem bestehenden Band oder ein
 Fall für die Vorhabenliste — nicht für ein neues Dokument. Ein neuer Typ entsteht erst,
@@ -260,7 +241,7 @@ Angabe des betroffenen Bandes.
 
 ## 3 · Ortsband
 
-**Detailleitfaden:** `Leitfaden_Ortsband.md`
+**Detailleitfaden:** `Leitfaden Ortsband.md`
 
 | # | Kapitel | Inhalt |
 |---|---|---|
@@ -285,7 +266,7 @@ eigener Band, sobald die Zahl gleichzeitig laufender Konfliktachsen dafür zu gr
 
 ## 4 · Viertelband
 
-**Detailleitfaden:** `Leitfaden_Viertelband.md`
+**Detailleitfaden:** `Leitfaden Viertelband.md`
 
 | # | Kapitel | Pflicht | Inhalt |
 |---|---|---|---|
@@ -310,7 +291,7 @@ Schreiben zuerst dort nachgesehen wird.
 
 ## 5 · Organisationsband
 
-**Detailleitfaden:** `Leitfaden_Organisationsband.md`
+**Detailleitfaden:** `Leitfaden Organisationsband.md`
 
 **Für jede Organisation:** Behörde, Verband, Betrieb, Einrichtung mit eigenem Personal.
 
@@ -375,7 +356,7 @@ und Werdegang.
 
 ## 6 · Gebäudebücher
 
-**Detailleitfäden:** `Leitfaden_Hausbuch.md` (6.1 und 6.2) · `Leitfaden_Bauwerksbuch.md` (6.3) · `Leitfaden_Dienstgebaeudebuch.md` (6.4)
+**Detailleitfäden:** `Leitfaden Hausbuch.md` (6.1 und 6.2) · `Leitfaden Bauwerksbuch.md` (6.3) · `Leitfaden Dienstgebaeudebuch.md` (6.4)
 
 **Vier Typen, je nach Art des Gebäudes.** Alle beginnen mit einem Steckbrief und
 verweisen auf ihre Pläne mit Dateinamen.
@@ -450,7 +431,7 @@ Ausstattung der Organisation stehen im Organisationsband, auch wenn sie hier sit
 
 ## 7 · Der Gebäudeführer
 
-**Detailleitfaden:** `Leitfaden_Gebaeudefuehrer.md`
+**Detailleitfaden:** `Leitfaden Gebaeudefuehrer.md`
 
 **Ein eigener Dokumenttyp: das Verzeichnis aller Bauwerke einer Ebene**, mit je einem
 Eintrag und abgestufter Tiefe.
@@ -485,7 +466,7 @@ ausgearbeitet wird.
 
 ## 8 · Themenband
 
-**Detailleitfaden:** `Leitfaden_Themenband.md`
+**Detailleitfaden:** `Leitfaden Themenband.md`
 
 **Für ein Sachgebiet einer Ebene:** Wirtschaft, Bildung, Gesundheit, Verkehr, Medien,
 Kultur, Vereine, Natur.
@@ -757,7 +738,7 @@ Nachrichten. Am Ende die Anrede untereinander und der Verweis auf die Profile.
 
 ## 10 · Register und Chroniken
 
-**Detailleitfaden:** `Leitfaden_Register_und_Chroniken.md`
+**Detailleitfaden:** `Leitfaden Register und Chroniken.md`
 
 **Welche Register eine Welt führt, steht im Leitfaden Worldbuilding, Abschnitt 6.** Hier
 steht nur, wie sie aufgebaut sind.
@@ -915,14 +896,8 @@ neuen Eintrag mit neuem Datum.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Dokumenttypen ist der Wegweiser durch alle Typen: der Grundsatz, dass die
-Welt besser sein darf als die Realität, die Entscheidungstabelle
-in Abschnitt 0, die gemeinsamen Bausteine — Steckbrief,
-Personenzeile mit Aufhänger, Callout-Label, Reibung statt zwingender Konflikt und
-Verweisregeln, Kopf mit Dokumentart und die Formen für die Weltdatenbank —
-sowie die Gebietsbände mit der Abgrenzung von Ort und Viertel, den
-Schwellen für einen eigenen Viertelband, dem Ortsband-Raster mit acht Kapiteln, dem
-Viertelband-Raster mit zehn Kapiteln und zwei auslöserabhängigen, der Liste dessen, was
-in keinen dieser Bände gehört, und einer Checkliste.
+Ein Dokument ist richtig angelegt, wenn sein Typ aus dem Wegweiser stammt, es die
+gemeinsamen Bausteine trägt, sein Detailleitfaden befolgt ist und die Selbstprüfung der
+Weltdatenbank ohne Fehler läuft.

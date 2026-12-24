@@ -482,6 +482,75 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ---
 
+## 19b · Große Städte *(Entwurf)*
+
+**Große Stadt:** ab rund 100.000 Einwohnern, unabhängig von der Zahl der Viertel.
+
+**Begriffe.** In großen Städten heißt das Viertel **Stadtteil**, die Ebene darunter
+**Ortsteil**, der Band **Stadtteilband**. Es gilt dieser Leitfaden; „Viertel“ steht dann nur
+noch in Namen und als Bruchteil oder Zeitangabe.
+
+**Kapitelfolge.** Ein Stadtteilband hat 14 Kapitel: Kapitel 14 „Was sich gerade ändert“
+entfällt, weil Kapitel 11 „Wer hier wohnt“ den Wandel führt; „Verhältnis zu den
+Nachbarstadtteilen“ wird Kapitel 14.
+
+**Zeilenspannen je Kapitel** (nicht leere Zeilen):
+
+| Kapitel | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Zeilen | 25–40 | 30–60 | 50–90 | 20–40 | 20–40 | 25–45 | 25–45 | 30–60 | 30–60 | 25–50 | 30–50 | 30–55 | 25–45 | 20–40 |
+
+**Platzhalter.** Kapitel 8 (Gefahrenabwehr) wird mit den Organisationsbänden gefüllt und
+bleibt bis dahin Platzhalter. Kapitel 14 bleibt in allen Bänden Platzhalter, bis alle
+Stadtteile fertig sind; dann werden die Beziehungen gemeinsam aufgebaut und in die Bände
+nachgezogen.
+
+**Kapitel 9** setzt auf Konsistenz und Konstanz, nicht auf Fluktuation. Es beantwortet
+nicht, welche Betriebe ständig wechseln.
+
+**Kapitel 13 (Menschen):**
+- höchstens 20 benannte Personen je Stadtteil, jede mit mindestens einer kleinen Verbindung
+- Menschen, die den Alltag und den Stadtteil prägen, nicht möglichst viele Läden
+- Leitungen größerer Einrichtungen gehören nicht hinein; Museum, Bahnhofsmission und Klinik
+  dürfen eine Person ohne Leitung haben
+- die Verweiszeilen im Menschenkapitel sind Vormerkungen für das örtliche Beziehungsnetz
+
+**Betriebe** werden nicht einzeln benannt. Ein Betrieb bekommt einen Namen nur, wenn er mit
+einer Person aus der Gesellschaftsstruktur oder dem Stadtteilband verbunden ist, die dort
+arbeitet oder wohnt; er braucht dann eine feste Adresse (Gebäude oder Hof im Plan, im
+Gebäudeführer oder Ortsnamenregister verankert). **Inhaber** werden nur genannt, wenn der
+Laden inhabergeführt ist oder der Inhaber eine Rolle spielt, und erst im Menschenkapitel.
+
+**Eigener Satz.** Jeder Stadtteil bekommt seinen eigenen Satz; Sätze aus anderen
+Stadtteilen werden nicht übernommen. Eine Redensart bekommt nur ein Ort, wo sie prägnant
+ist.
+
+**Callout-Labels:** Konflikt · Aktueller Streitpunkt · Tradition · Fuhrpark · Was daraus
+folgt · Was das bedeutet · Überlieferung.
+
+**Verkehr und Versorgung, Richtwerte** (jede Welt kann eigene setzen):
+
+| Verkehrsmittel | Geschwindigkeit | je Minute |
+|---|---|---|
+| Stadtbus (einschließlich Halten) | rund 20 km/h | 0,33 km |
+| Expressbus (einschließlich Halten) | rund 30 km/h | 0,5 km |
+| Straßenbahn | rund 25 km/h | 0,41 km |
+| U-Bahn | | 0,42 km |
+| Ringbahn und S-Bahn | 36 km/h | 0,6 km |
+| Fußweg | 5 km/h | |
+
+- Bei engen Gassen, Steigungen, Staus, Kopfsteinpflaster oder eigenen Trassen werden die
+  Werte angepasst; die Anpassung steht in der Rechnung. Einsatzfahrten richten sich nach dem
+  Fachleitfaden.
+- Bei S-Bahn-Stationen steht im Stadtteilband nur die Zeit vom Hauptbahnhof; alle Stationen
+  mit Zeiten stehen im Zahlenregister, die Fahrpläne im Verkehrsband.
+- Feuerwehr-, Rettungs- und Polizeiwachen decken die Stadt praktisch vollständig ab (alle
+  Straßen unter 12 Minuten Fahrzeit). Die Stadtteilbände nennen zuständige und nächste
+  Wachen, prüfen aber nicht je Stadtteil, ob eine eigene Wache nötig wäre.
+- Praxen: 20 Beschäftigte je 1.000 Einwohner.
+
+---
+
 ## 20 · Checkliste
 
 - [ ] Nennt der Steckbrief Grenzen, angrenzende Viertel, Namensherkunft und zuständige Wache?

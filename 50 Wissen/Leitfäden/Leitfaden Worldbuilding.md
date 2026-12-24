@@ -7,10 +7,34 @@ entsteht das alles, und wie verhindert man Widersprüche.
 
 **Er regelt nicht:** den Aufbau einzelner Dokumenttypen im Detail (eigener Leitfaden),
 das Schreiben von Geschichten (eigener Leitfaden) und die Form von Regelwerken
-(`Leitfaden_Regelwerke.md`).
+(Leitfaden Regelwerke).
 
 **Er ist projektunabhängig.** Beispiele darin sind abstrahiert und nennen keine Namen
 aus bestehenden Projekten.
+
+---
+
+## 0a · Kurzablauf *(Entwurf)*
+
+| Schritt | Was |
+|---|---|
+| **1 · Neue Welt: festlegen** | die sechs Entscheidungen (Abschnitt 1) schriftlich in der Rahmenfestlegung; Ordner, Rahmenfestlegung, Ausnahmenregister, Vorbildband und Register anlegen |
+| **2 · Datenbank vor dem ersten Band** | Werkzeuge und Namensdatenbank einrichten (Abschnitt 3a; Leitfaden Weltdatenbank, Abschnitt 8) |
+| **3 · Aufbauen** | in der Reihenfolge aus Abschnitt 5; je Dokument den Typ im Leitfaden Dokumenttypen finden und seinen Detailleitfaden befolgen |
+| **4 · Jede Festlegung** | die vier Fragen aus Abschnitt 0 mit der Datenbank beantworten; Konsistenz sichern nach Abschnitt 11 |
+| **5 · Geschichten** | Anschluss nach Abschnitt 12 und Leitfaden Storytelling |
+| **6 · Prüfen** | Checkliste beim Aufbau (Abschnitt 14), `python3 weltdb.py selbst` ohne Fehler |
+
+**Wer entscheidet — für alle Leitfäden** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | alles, was die Welt festlegt: Inhalte, Namen, Zahlen, Gliederungen; jeder Entwurf vollständig im Chat |
+| **Der Auftraggeber entscheidet** | die Freigabe; jeden Widerspruch (Abschnitt 11); jede schönere Variante, die bestehenden Kanon ändert (Grundsatz, Grenze 1); jede Änderung an einem Leitfaden |
+
+**Der Kanon der Welt gehört dem Auftraggeber.** Claude schlägt vor, prüft und liefert
+Werkzeuge; Inhalte der Welt werden nicht eigenmächtig ausgebaut.
 
 ---
 
@@ -246,7 +270,7 @@ Nachbarbände.
 | Organisation | `<Organisation>_<Standort>.md` |
 | Bauwerk | `<Bauwerk>.md`, Pläne `<Bauwerk>_<Planart>.svg` |
 | Person | `Personenprofil_<Name>.md`, `Kurzprofile_<Gruppe>.md` |
-| Register und Regelwerke | `<Register>.md` · `Leitfaden_<Gegenstand>.md` |
+| Register und Regelwerke | `<Register>.md` · `Leitfaden <Gegenstand>.md` |
 
 **Zweck ist die Sortierung:** Gleichartiges landet in der Dateiliste nebeneinander. Das
 Schema ist eine Empfehlung, wird innerhalb eines Projekts aber durchgehalten.
@@ -837,17 +861,8 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Worldbuilding ist vollständig — der Grundsatz, dass die Welt besser sein
-darf als die Realität, Konsistenz als Leitmotiv mit drei
-Widerspruchsarten und vier Prüffragen, die sechs Startentscheidungen, das Wachsen der
-Welt mit vier Auslösern und Gleichtiefe, Ebenen und Skalentiefe, die Dokumentlandkarte
-mit Pflichtkern je Ebene und Namensschema, die Abgrenzung der Dokumente samt Führung von
-Zahlen und Namen, die zehnstufige Aufbaureihenfolge, sammelnde und speisende Register,
-Zahlen- und Summendisziplin mit Kaskade und Plausibilitätsmodell, Menschen in drei
-Tiefenstufen mit Namensschwelle und Verteilung, Bauwerke und Pläne in sechs Gattungen mit
-sieben Regeln, Realität als Quelle, die Verfahren der Konsistenzsicherung, der Anschluss
-an Geschichten mit drei Zeitschichten und Rückspeisepflicht, die bewussten Lücken und
-eine Checkliste über alle Arbeitsschritte; dazu die Weltdatenbank mit dem Weg der Daten,
-festen Kennungen und verbindlichen Schreibweisen.
+Eine Welt ist arbeitsfähig, wenn die sechs Entscheidungen festgehalten sind, Pflichtkern
+und Pflichtregister stehen, ihre Datenbank gebaut ist und ohne Fehler prüft und die
+Checkliste beim Aufbau (Abschnitt 14) erfüllt ist.

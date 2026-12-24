@@ -146,6 +146,9 @@ einnimmt.
 **So findet man beim Lesen des Ortsbands jemanden, ohne den Band zu wechseln**, und die
 Absätze stehen trotzdem nur einmal.
 
+**In großen Städten** *(Entwurf)* (ab rund 100.000 Einwohnern) gibt es keinen Personenband: Die
+Menschen stehen im Stadtteilband, Kapitel 13 (Leitfaden Viertelband, 19b).
+
 ---
 
 ### P 2 · Umfang

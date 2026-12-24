@@ -1,8 +1,19 @@
 # Regelbuch
 
-*Arbeitsregeln für den Aufbau einer großen, erfundenen Stadt mit vielen zusammenhängenden Dokumenten. Neutrale Fassung: ohne Orts-, Projekt- und Personennamen.*
+*Arbeitsregeln für den Aufbau einer erfundenen Welt mit vielen zusammenhängenden Dokumenten. Neutrale Fassung: ohne Orts-, Projekt- und Personennamen. Was nur für große Städte gilt, steht in den Leitfäden (Viertelband 19b, Gesellschaftsstruktur 10b, Personen P 1, Örtliches Netz 1, Namensregister 4).*
 
 Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen und nach jeder Entscheidung und jeder Dateiänderung sofort ergänzt.
+
+---
+
+## 0 · Kurzablauf *(Entwurf)*
+
+1. Prüfen, ob es schon festgelegt ist — mit der Weltdatenbank (2.1)
+2. Detailleitfaden und betroffene Dokumente neu lesen (2.2)
+3. Daten sammeln, am Plan messen (3.1)
+4. Entwurf vollständig im Chat, mit Anpassungen und der Frage, ob es passt (3.2, 3.3)
+5. Nach der Freigabe in den Band schreiben, Register nachziehen, Datenbank neu bauen (3.4, 3.5)
+6. Gegenlesen, Selbstprüfung ohne Fehler, Sicherung (3.6, 3.7)
 
 ---
 
@@ -20,7 +31,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 2. **Vor dem Schreiben werden neu gelesen:** der passende Detail-Leitfaden, alle betroffenen Kanon-Dokumente und die Grundriss-Skripte. Es wird nie aus der Erinnerung geschrieben.
 3. **Vor jedem Entwurf steht eine Zusammenfassung**, was es für das Kapitel schon gibt.
 4. **Beispiele aus den Leitfäden** sind nur Hinweise auf Kategorien und werden nie übernommen.
-5. **Alle Kapitel eines Bandes haben dieselbe Form**, die der Leitfaden des Bandtyps vorgibt. Andere Bände werden nur für Zahlen und Querverbindungen gelesen, nicht als Vorlage für die Gliederung. Vergleichswerte anderer Stadtteile werden vollständig im Register nachgeschlagen.
+5. **Alle Kapitel eines Bandes haben dieselbe Form**, die der Leitfaden des Bandtyps vorgibt. Andere Bände werden nur für Zahlen und Querverbindungen gelesen, nicht als Vorlage für die Gliederung. Vergleichswerte anderer Bände werden vollständig im Register nachgeschlagen.
 6. **Der Umfang jedes Kapitels richtet sich ausschließlich nach dem Leitfaden des Bandtyps**, nie nach der Länge desselben Kapitels in anderen Bänden. Gezählt werden die nicht leeren Zeilen des Kapitels.
 
 ## 3 · Ablauf je Kapitel
@@ -64,74 +75,15 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 2. **Messbares wird gemessen** und danach im Text korrigiert, ohne Rückfrage.
 3. **Messpunkt:** Entfernungen „vom Turm“ oder „vom Platz“ gelten ab dem Mittelpunkt des Platzes, nicht ab dem Ortsteilmittelpunkt.
 4. **Nicht eindeutige Maße:** Ist ein Maß nicht eindeutig (zum Beispiel ein Hektar Unterschied zwischen Legende und Messung), stehen beide Werte mit „ca.“ davor.
-5. **Fahrgeschwindigkeiten** gelten für alle Fahrzeitrechnungen und werden nicht neu festgelegt:
-
-   | Verkehrsmittel | Geschwindigkeit | je Minute |
-   |---|---|---|
-   | Stadtbus (einschließlich Halten) | rund 20 km/h | 0,33 km |
-   | Expressbus (einschließlich Halten) | rund 30 km/h | 0,5 km |
-   | Straßenbahn | 24,7 km/h (rund 25 km/h) | 0,41 km |
-   | U-Bahn | | 0,42 km |
-   | Ringbahn | | 0,6 km |
-   | S-Bahn (wie die Ringbahn, 36 km/h) | 36 km/h | 0,6 km |
-   | Fußweg | 5 km/h | |
-
-   Die Werte sind Richtwerte für den Normalfall. Bei entsprechenden Straßenverhältnissen (zum Beispiel enge historische Gassen, Steigungen, Staus, Kopfsteinpflaster, eigene Bahntrassen) müssen sie angepasst werden; die Anpassung wird in der Rechnung genannt.
-
-   Einsatzfahrten der Feuerwehr richten sich nach dem Feuerwehr-Dokument.
-6. **S-Bahn-Stationen:** In den Stadtteilbänden steht bei S-Bahn-Stationen nur die Zeit vom Hauptbahnhof zur Station. Alle Stationen mit Zeiten stehen im Zahlenregister, die Fahrpläne mit allen Halten im ÖPNV-Band.
-7. **Wachen:** Feuerwehr-, Rettungs- und Polizeiwachen sind über die Stadt verteilt und decken sie praktisch vollständig ab (alle Straßen unter 12 Minuten Fahrzeit). Die Stadtteilbände nennen zuständige und nächste Wachen, prüfen aber nicht je Stadtteil nach, ob eine eigene Wache nötig wäre.
-8. **Praxen:** 20 Beschäftigte je 1.000 Einwohner.
-9. **Verortung:** Innerhalb der Welt stehen genaue Entfernungen (Luftlinie, im Plan gemessen). Zu realen Städten stehen nur ungefähre Fahrzeiten mit Zweck.
+5. **Verortung:** Innerhalb der Welt stehen genaue Entfernungen (Luftlinie, im Plan gemessen). Zu realen Städten stehen nur ungefähre Fahrzeiten mit Zweck.
 
 ## 6 · Namen
 
 1. **Namen von Orten, Bauwerken, Einrichtungen, Stationen und Personen setzt der Assistent nie selbst.** Er macht Vorschläge, realistisch und mit Geschichte oder echter Anziehung, mit Herleitung, und wartet auf die Entscheidung. In Entwürfen steht bis dahin die Gattung („die Fachklinik“), nicht ein Name.
-2. **Namen erst ins Namensregister, dann verwenden.** Wer benannt werden kann und sollte, wird benannt. Für die Hauptfiguren der späteren Erzählung gilt „erst am Schluss“.
-3. **Vorbildnamen bleiben im Kanon,** bis die Orte und Gebäude ihre eigenen Namen haben (Stadtteil-Arbeitsnamen, Gebäude mit Arbeitsnamen). Erlaubt ist nur der Zusatz „(Arbeitsname)“. Offene Gebäudenamen führt eine eigene Liste.
-4. **Beschriftungen in Plänen** behalten die Arbeitsnamen bis zum nächsten Planschritt. Texte und Register werden sofort umbenannt.
-5. **Namensherkunft** stammt nur aus dem Kanon. Auf frühere Arbeitsnamen wird nicht hingewiesen.
-6. **Straßennamen** werden erst vergeben, wenn alle Namen der Geschichte feststehen. Bis dahin gibt es keine vergebenen Straßennamen. Ein Name, den ein Kapitel nennt, darf stehen bleiben, muss aber als **vorgemerkt** im Ortsnamenregister stehen (Herkunft, Plan-Lage, „tragende Straße, Stufe 1“).
-7. **Haltestellen** bekommen Namen erst mit den Straßennamen. Bis zum ÖPNV-Band werden sie nur erwähnt, wenn sie Zugang zu einer Einrichtung, einem Gebäude oder einem Platz geben.
-8. **Patrone** gibt es nur für katholische Kirchen. Pfarrerinnen gehören zu evangelischen Kirchen.
-9. **Betriebe** werden nicht einzeln benannt. Ein Betrieb bekommt einen Namen nur, wenn dort eine benannte Person arbeitet oder wohnt. Er braucht dann eine feste Adresse (Gebäude oder Hof im Plan, im Gebäudeführer oder Ortsnamenregister verankert).
-10. **Inhaber** werden weitgehend vermieden, sofern der Laden nicht inhabergeführt ist oder der Inhaber eine Rolle spielt. Inhabernamen stehen erst im Menschenkapitel.
+2. **Personennamen werden mit der Namensdatenbank vorgeschlagen und geprüft, dann verwendet** (Leitfaden Namensregister, Abschnitt 4). Wer benannt werden kann und sollte, wird benannt. Für die Hauptfiguren der späteren Erzählung gilt „erst am Schluss“.
+3. **Namensherkunft** stammt nur aus dem Kanon. Auf frühere Arbeitsnamen wird nicht hingewiesen.
 
-## 7 · Begriffe
-
-1. Die Einheiten der Stadt heißen **Stadtteile**, die Ebene darunter **Ortsteile**. „Viertel“ steht nur noch in Namen (zum Beispiel Sternviertel) und als Bruchteil oder Zeitangabe.
-2. Der Dokumenttyp heißt **Stadtteilband** (Dateien `Stadtteilband_*.md`, Leitfaden Stadtteilband, Checkliste Stadtteil, Karte `04_stadtteilplan`).
-3. Kapitel 14 der Bände heißt „Verhältnis zu den Nachbarstadtteilen“.
-4. **Callout-Labels:** Konflikt · Aktueller Streitpunkt · Tradition · Fuhrpark · Was daraus folgt · Was das bedeutet · Überlieferung.
-
-## 8 · Stil
+## 7 · Stil
 
 1. **Keine überflüssigen Verneinungen,** Festlegungen werden positiv formuliert. Es steht nichts, was nicht ist: Eine Aussage, die das Gegenteil schon festlegt, braucht keine Verneinung daneben. Eine charakteristische Tatsache bleibt auch dann, wenn sie verneinend gebaut ist („Kein Block gleicht dem anderen“ ist eine Eigenart, keine Verneinung).
 2. **Entwürfe vermeiden Verneinungen von vornherein.**
-3. **Jeder Stadtteil bekommt seinen eigenen Satz.** Sätze aus anderen Stadtteilen werden nicht übernommen. Nicht jedem Ort wird eine Redensart gegeben, nur wo sie prägnant ist.
-
-## 9 · Aufbau der Stadtteilbände
-
-1. **Kapitelfolge:** Jeder Band hat **14 Kapitel**. Das optionale Kapitel „Was sich gerade ändert“ entfällt in allen Bänden, weil Kapitel 11 „Wer hier wohnt“ den Wandel führt („Früher und Heute“, „Was sich verändert hat“). Das Kapitel „Verhältnis zu den Nachbarstadtteilen“ rückt dadurch auf Nr. 14.
-2. **Platzhalter:** Kapitel 8 (Gefahrenabwehr) wird mit den Organisationsbänden gefüllt und bleibt bis dahin Platzhalter. Kapitel 14 bleibt in allen Bänden Platzhalter, bis alle Stadtteile fertig sind. Dann werden die Beziehungen gemeinsam aufgebaut und in die Bände nachgezogen.
-3. **Zeilenspannen je Kapitel** (nicht leere Zeilen, nach dem Leitfaden):
-
-   | Kapitel | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-   | Zeilen | 25–40 | 30–60 | 50–90 | 20–40 | 20–40 | 25–45 | 25–45 | 30–60 | 30–60 | 25–50 | 30–50 | 30–55 | 25–45 | 20–40 |
-
-4. **Kapitel 9** setzt auf Konsistenz und Konstanz, nicht auf Fluktuation. Es beantwortet nicht, welche Betriebe ständig wechseln.
-5. **Kapitel 13 (Menschen):**
-   - Höchstens **20 benannte Personen** je Stadtteil, jede mit mindestens einer kleinen Verbindung.
-   - Das Kapitel zeigt Menschen, die den Alltag und den Stadtteil prägen, nicht möglichst viele Läden.
-   - Leitungen größerer Einrichtungen gehören nicht hinein. Museum, Bahnhofsmission und Klinik dürfen eine Person ohne Leitung haben.
-   - Die Personen kommen nach der Recherche direkt in den Entwurf.
-   - Die Verweiszeilen im Menschenkapitel sind Vormerkungen für das örtliche Beziehungsnetz.
-
-## 10 · Was es nicht gibt
-
-1. **Kein Personenband.** Die Figuren werden nur im jeweiligen Stadtteilband nachgeschlagen. Ein eigenes Dokument würde den Ablauf bremsen.
-2. **Keine Gesellschaftsstruktur je Stadtteil.** Die Zahlen stehen im Stadtteilband und im Zahlenregister. Ein allgemeines Dokument für die ganze Stadt entsteht, wenn es Sinn macht.
-3. **Das örtliche Beziehungsnetz entsteht erst ganz am Schluss,** stadtweit, primär mit Entscheidungsträgern und kirchlichen Organisationen, daneben kleinere Querverbindungen von Bürgern quer durch die Stadt.
-4. **Bauwerksbücher** gibt es nur für die vorgemerkten Bauwerke und erst nach allen Stadtteilen.
-5. Alle Ausnahmen dieser Art stehen im Ausnahmenregister.

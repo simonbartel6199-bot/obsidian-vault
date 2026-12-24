@@ -243,6 +243,17 @@ Sorge oder Hoffnung auftaucht.
 
 ---
 
+## 10b · Große Städte *(Entwurf)*
+
+**Große Stadt:** ab rund 100.000 Einwohnern, unabhängig von der Zahl der Viertel.
+
+**Jeder Stadtteil bekommt seine eigene Gesellschaftsstruktur** — ein Band für die ganze
+Stadt wäre zu groß und unübersichtlich. Ein allgemeines Dokument für die ganze Stadt
+entsteht, wenn es Sinn macht. Die benannten Betriebe eines Stadtteils hängen an Personen
+seiner Gesellschaftsstruktur (Leitfaden Viertelband, 19b).
+
+---
+
 ## 10a · In der Weltdatenbank
 
 **Die Zahlen der Gesellschaftsstruktur kommen über das Zahlenregister in die Datenbank.**
