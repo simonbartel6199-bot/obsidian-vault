@@ -8,7 +8,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 
 ## 1 · Zusammenarbeit
 
-1. **Erst Vorschlag, der Auftraggeber entscheidet, dann wird geschrieben.** Nichts wird allein festgelegt, auch keine „kleinen“ Korrekturen an Kanon-Texten.
+1. **Erst Vorschlag, der Auftraggeber entscheidet, dann wird geschrieben.** Nichts wird allein festgelegt, auch keine „kleinen“ Korrekturen an Kanon-Texten. **Ausnahme:** offensichtliche Schreib- und Rechenfehler werden jederzeit ohne Zustimmung berichtigt und die Berichtigung genannt; verschiebt die Berichtigung weitere Dinge, wird der Auftraggeber vorher über die Änderung informiert, berichtigt wird trotzdem.
 2. **Offene Punkte zu einem Kapitel werden sofort geklärt.** Was nur ein einzelnes Kapitel betrifft, wird im Chat mit einem Vorschlag entschieden und sofort ins Kapitel eingetragen. Die Vorhabenliste nimmt nur Punkte auf, die Pläne, Legenden oder mehrere Dokumente betreffen oder in ein späteres, noch nicht geschriebenes Kapitel gehören.
 3. **Entscheidungen werden sofort festgehalten**: im Projektgedächtnis (laufende Entscheidungen) und im Arbeitsstand-Dokument (Protokoll).
 4. **Ansprache und Sprache:** Der Auftraggeber wird geduzt. Sätze müssen sich gut lesen und dürfen nicht nach Formular klingen.

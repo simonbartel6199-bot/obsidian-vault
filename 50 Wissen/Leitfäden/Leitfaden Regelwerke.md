@@ -243,8 +243,10 @@ benannt**, nicht im Vorbeigehen entschieden.
 **Das Verfahren:** in der Antwort beide Seiten nennen, den Vorschlag zur Auflösung
 machen, entscheiden lassen. Erst danach wird geschrieben.
 
-**Ausnahme:** Offensichtliche Schreib- und Rechenfehler werden ohne Rückfrage
-korrigiert und die Korrektur in der Antwort genannt.
+**Ausnahme:** Offensichtliche Schreib- und Rechenfehler werden jederzeit ohne Zustimmung
+berichtigt und die Berichtigung genannt. Verschiebt die Berichtigung weitere Dinge,
+wird der Auftraggeber vorher über die Änderung informiert; berichtigt wird trotzdem,
+denn ein Fehler bleibt ein Fehler.
 
 ---
 

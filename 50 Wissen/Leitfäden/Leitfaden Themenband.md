@@ -14,7 +14,7 @@ Gebäude (Gebäudeleitfäden) und das Netz aus Politik und Wirtschaft (Leitfaden
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -29,11 +29,12 @@ Gebäude (Gebäudeleitfäden) und das Netz aus Politik und Wirtschaft (Leitfaden
 | Wer | Was |
 |---|---|
 | **Claude schlägt vor, als Entwurf** | alles Neue: Gegenstände, Namen, Personen, Zahlen, die noch in keinem Register stehen, das Gliederungsprinzip, das Auslagern eines Gegenstands in einen eigenen Band |
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
 | **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels, jeden Widerspruch zum Kanon, jede schönere Variante, die bestehenden Kanon ändert |
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -64,7 +65,8 @@ Vereinsrecht und Naturschutz folgen dem, wie es wirklich funktioniert.
 | **Personenbände** | wer die Einrichtungen leitet |
 
 **Der Themenband entsteht nach den Gebietsbänden.** Er fasst zusammen, was dort
-angelegt ist, und ergänzt, was mehrere Orte betrifft.
+angelegt ist, und ergänzt, was mehrere Orte betrifft. **Fehlt ein Gebietsband, wartet
+der Themenband**, bis er geschrieben ist.
 
 ---
 
@@ -99,8 +101,8 @@ Sachbereich werden länger, Bände nach Sache mit wenigen Einrichtungen kürzer.
   funktioniert anders als anderswo?
 - Welche Ebene trägt es — der Ort, die Region, jemand von außen?
 
-**Ein Absatz „Was das bedeutet" schließt den Überblick**, wenn das Feld eine
-Abhängigkeit oder Eigenart hat.
+**Ein Absatz „Was das bedeutet" schließt den Überblick**, außer das Feld funktioniert
+genau wie anderswo.
 
 ---
 
@@ -234,7 +236,7 @@ Lesestelle in der Datenbank, bevor er geschrieben wird.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Der Themenband ist fertig, wenn jedes Kapitel freigegeben ist, die Checkliste ganz
 erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler läuft.

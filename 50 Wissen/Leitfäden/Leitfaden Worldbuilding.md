@@ -690,8 +690,10 @@ Weltdatenbank** (Abschnitt 3a): Ding, Name und Volltext.
 ### Bei Widersprüchen
 
 **Melden, nicht nebenbei entscheiden.** Beide Seiten benennen, Vorschlag machen,
-entscheiden lassen. Offensichtliche Schreib- und Rechenfehler werden ohne Rückfrage
-korrigiert und die Korrektur genannt.
+entscheiden lassen. Offensichtliche Schreib- und Rechenfehler werden jederzeit ohne Zustimmung
+berichtigt und die Berichtigung genannt. Verschiebt die Berichtigung weitere Dinge,
+wird der Auftraggeber vorher über die Änderung informiert; berichtigt wird trotzdem,
+denn ein Fehler bleibt ein Fehler.
 
 **Ein aufgelöster Widerspruch wird geschlossen, nicht dokumentiert.** Bleibt er bewusst
 bestehen, gehört er ins Ausnahmenregister.
