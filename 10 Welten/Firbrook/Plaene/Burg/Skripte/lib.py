@@ -29,7 +29,7 @@ class Sheet:
         s.ox=0; s.oy=0; s.felder=[]; s.feld=None; s.title=title
     # ---------- Aufzeichnung für --pruefen ----------
     def _neu(s):
-        s.feld=dict(name=None,raeume=[],moebel=[],hind=[],waende=[],tueren=[],fenster=[]); s.felder.append(s.feld)
+        s.feld=dict(name=None,raeume=[],moebel=[],hind=[],waende=[],tueren=[],fenster=[],zugaenge=[]); s.felder.append(s.feld)
     def _rec(s,rolle,pts,**kw):
         if s.feld is None: s._neu()
         if rolle in s.feld: s.feld[rolle].append(dict(pts=pts,**kw))
@@ -92,6 +92,10 @@ class Sheet:
         """Möbel als gedrehtes Rechteck: Mitte (cx,cy), Länge l in Richtung ang (Grad), Breite b"""
         a=math.radians(ang); ux,uy=math.cos(a)*l/2,math.sin(a)*l/2; vx,vy=-math.sin(a)*b/2,math.cos(a)*b/2
         s.poly([(cx-ux-vx,cy-uy-vy),(cx+ux-vx,cy+uy-vy),(cx+ux+vx,cy+uy+vy),(cx-ux+vx,cy-uy+vy)],C['holz'] if fc is None else fc,z=z,rolle='moebel',name=name,hoch=hoch,bett=0,art='m')
+    def zugang(s,name,x,y):
+        """Zugang ohne Tür (Wendeltreppe, Aufzug, Durchgang): der Punkt im Raum muss mit 0,75 m erreichbar sein"""
+        if s.feld is None: s._neu()
+        s.feld['zugaenge'].append(dict(name=name,p=s.P([(x,y)])[0]))
     def hind(s,name,x,y,w,h,fc=None,z=6,a=1):
         s.rect(x,y,w,h,fc,z=z,a=a,rolle='hind',name=name)
     def txt(s,x,y,t,size=9,c=None,rot=0,ha='center',bold=False):
@@ -248,6 +252,9 @@ def pruefe(S):
             for t in TU:
                 for kk,p in t['seiten']:
                     if kk==k: ziele.append((f"Tür bei {_fmt(t['c'][0])}|{_fmt(t['c'][1])}",p,True))
+            for zg in F.get('zugaenge',[]):
+                z=zelle(*zg['p'])
+                if z and rid[z]==k: ziele.append((f"Zugang {zg['name']}",tuple(zg['p']),True))
             for o in mm:
                 if o['raum']!=k or not o['bett']: continue
                 pts=np.array(o['pts']); xa,ya=pts.min(0); xb,yb=pts.max(0); d=FREI/2+0.05
@@ -262,9 +269,9 @@ def pruefe(S):
                 return int(np.bincount(v).argmax()) if v.size else 0
             tz=[(n,komp(p)) for n,p,_ in ziele if isinstance(p,tuple)]
             for n,c in tz:
-                if c==0: meld.append(f"{gname} · {rname(k)}: vor der {n} kein Platz für {_fmt(FREI)} m")
+                if c==0: meld.append(f"{gname} · {rname(k)}: vor {'der ' if n.startswith('Tür') else 'dem '}{n} kein Platz für {_fmt(FREI)} m")
             ks={c for _,c in tz if c}
-            if len(ks)>1: meld.append(f"{gname} · {rname(k)}: kein freier Weg von {_fmt(FREI)} m zwischen allen Türen ({len(ks)} getrennte Bereiche)")
+            if len(ks)>1: meld.append(f"{gname} · {rname(k)}: kein freier Weg von {_fmt(FREI)} m zwischen allen Türen und Zugängen ({len(ks)} getrennte Bereiche: "+'; '.join(sorted({n for n,c in tz if c}))+')')
             haupt=max(ks,key=lambda c:sum(1 for _,x in tz if x==c)) if ks else 0
             # Treppen im Raum: ein Antritt muss mit 0,75 m erreichbar sein
             for o in F['hind']:
