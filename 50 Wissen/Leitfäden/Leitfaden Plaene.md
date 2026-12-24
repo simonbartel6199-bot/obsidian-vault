@@ -14,7 +14,7 @@ gilt der Plan.** Dieser Leitfaden sorgt dafür, dass der Plan das auch verdient.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -34,7 +34,7 @@ gilt der Plan.** Dieser Leitfaden sorgt dafür, dass der Plan das auch verdient.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -324,7 +324,7 @@ danach wird die Datenbank neu gebaut, und die Prüfung der Pläne läuft.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Plan ist fertig, wenn er freigegeben ist, gerendert und angesehen wurde, bei
 Grundrissen `--pruefen` keinen Befund meldet, er mit den anderen Plänen und dem Text

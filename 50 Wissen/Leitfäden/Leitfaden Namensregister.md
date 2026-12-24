@@ -16,7 +16,7 @@ Benennen niemand woanders nachschlagen muss.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -36,7 +36,7 @@ Benennen niemand woanders nachschlagen muss.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -191,7 +191,7 @@ den Vorrat aufgenommen und dann vergeben.
 **Gefunden wird mit der Datenbank**, nicht mit dem Gedächtnis und nicht durch Blättern im
 Register.
 
-*Beispiel Firbrook:* Vorrat `Werkzeuge/namen_vorrat.json`, Werkzeug `Werkzeuge/namen.py`
+*Beispiel:* Vorrat `Werkzeuge/namen_vorrat.json`, Werkzeug `Werkzeuge/namen.py`
 mit `vorschlagen`, `pruefen` und `neu`; das Register schreibt `alle_notizen.sh`.
 
 ---
@@ -229,7 +229,7 @@ von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Name ist vergeben, wenn er mit der Datenbank vorgeschlagen und geprüft ist, im
 Vorrat steht, die Person im Band angelegt ist, das Register neu erzeugt ist und die

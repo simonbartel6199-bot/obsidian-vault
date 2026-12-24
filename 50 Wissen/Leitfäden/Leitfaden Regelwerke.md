@@ -11,7 +11,7 @@ Angabe führt, ebenfalls.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -30,7 +30,7 @@ Angabe führt, ebenfalls.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht vollständig im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Jeder Leitfaden verweist darauf und sagt in einem
@@ -111,11 +111,11 @@ Jeder Leitfaden hat dieselbe Reihenfolge:
 1. **Titel** als einzige H1
 2. **Zweckabsatz** — zwei bis fünf Sätze: wofür er da ist, was er ausdrücklich nicht regelt
 3. **Grundlagenzeile**, wenn es externe Quellen gibt (Vorschriften, Normen, Vorbilder)
-4. **`## 0 · Kurzablauf`** *(Entwurf)* — eine Tabelle der Schritte: lesen, in der Datenbank
+4. **`## 0 · Kurzablauf`** — eine Tabelle der Schritte: lesen, in der Datenbank
    fragen, schreiben, abschließen, jeweils mit Abschnitt und Befehl; darunter **Wer
    entscheidet**: was Claude selbst berichtigt, was Claude als Entwurf vorschlägt, was der
    Auftraggeber entscheidet
-5. **`## Grundsatz`** *(Entwurf)* — Verweis auf den Leitfaden Worldbuilding, dazu ein Absatz
+5. **`## Grundsatz`** — Verweis auf den Leitfaden Worldbuilding, dazu ein Absatz
    „Für … heißt das“, die fachliche Grenze des Typs und, wo es sie gibt, die erlaubte
    Reibung. Der volle Grundsatz steht nur im Leitfaden Worldbuilding
 6. **Nummerierte Abschnitte** im Muster `## 1 · Titel`, thematisch sortiert, nicht chronologisch
@@ -123,7 +123,7 @@ Jeder Leitfaden hat dieselbe Reihenfolge:
 8. **In der Weltdatenbank**, bei jedem Leitfaden eines Dokumenttyps: welche Formen die
    Datenbank liest und was sie daraus macht
 9. **Checkliste** am Ende, wenn er beim Schreiben laufend angewendet wird
-10. **`## Fertig`** *(Entwurf)* mit einem Satz, wann das Dokument fertig ist
+10. **`## Fertig`** mit einem Satz, wann das Dokument fertig ist
 
 **Dateiname:** `Leitfaden <Gegenstand>.md`, ohne Datum, ohne Versionsnummer, Umlaute
 umschrieben (`Leitfaden Gebaeudefuehrer.md`).
@@ -302,7 +302,7 @@ formuliert** und wird überarbeitet, nicht wiederholt.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Leitfaden ist fertig, wenn er nach Abschnitt 3 aufgebaut ist, jede Regel prüfbar ist
 und genau einmal steht, er freigegeben, im Index eingetragen und mit den angrenzenden

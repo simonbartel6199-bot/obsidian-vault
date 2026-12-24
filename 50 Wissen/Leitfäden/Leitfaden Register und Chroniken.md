@@ -14,7 +14,7 @@ Gebäudeführer samt Sammelliste (**Leitfaden Gebäudeführer**).
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -34,7 +34,7 @@ Gebäudeführer samt Sammelliste (**Leitfaden Gebäudeführer**).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -230,7 +230,7 @@ Lesestelle in der Datenbank.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Eintrag ist fertig, wenn er die Felder und die Form seines Registers hat, nichts
 begründet, was nicht hineingehört, und die Selbstprüfung der Weltdatenbank ohne Fehler
