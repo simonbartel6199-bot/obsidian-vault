@@ -3,7 +3,7 @@
 # Planrahmen: oben = Nordnordost (Fachwerkgiebel, Gang von Wohnturm 6), rechts = Ostsüdost (Laube, Kräutergarten), unten = Südsüdwest (Fachwerkgiebel), links = Westnordwest (äußere Mauer). Nordpfeil 110°.
 from lib import *
 W,H=92,36
-S=Sheet(W,H,'ST-34 Burg · D18 Burgvogtei · Wohnhaus der Burgherren · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D18 Burgvogtei · Wohnhaus der Burgherren · Grundrisse 1:50, möbliert')
 L,B=11,16
 def lab(t,sub,x=5.5): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -107,4 +107,4 @@ lab('Dach','13–18 m · Spitzboden')
 
 S.at(0,0); S.north(88,30,110); S.scale(6,1.2)
 S.txt(48,1.4,'Wände dunkel · Stein hell · Holz braun · modern nur Bäder und WC (hellblau)',7,C['t2'])
-S.save('Burg_Detail_18_Burgvogtei','ST-34 Burg D18 Burgvogtei, Grundrisse 1:50, Entwurf, erzeugt von d18.py')
+S.save('Burg_Detail_18_Burgvogtei','ST-34 Burg D18 Burgvogtei, Grundrisse 1:50, erzeugt von d18.py')

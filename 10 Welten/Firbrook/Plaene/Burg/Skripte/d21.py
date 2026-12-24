@@ -4,7 +4,7 @@
 # Wehrgangseite (Innenseite) im Querschnitt immer links, Außenseite rechts. Höhen der Mauern gelten ab dem Boden des Zwingers.
 from lib import *
 W,H=100,46
-S=Sheet(W,H,'ST-34 Burg · D21 Mauern und Wehrgänge · Querschnitte, Grundriss, Ansicht (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D21 Mauern und Wehrgänge · Querschnitte, Grundriss, Ansicht')
 BIBER='#a0522d'
 
 def dim(x1,z1,x2,z2,t,tx=None,tz=None,size=6,rot=0,ha='center'):
@@ -165,4 +165,4 @@ S.at(0,0)
 S.txt(2,2.2,'Wehrgangseite im Querschnitt links · Höhen der Mauern ab Boden des Zwingers · Bohlengang 1,8 m auf Balkenlage und Kragbalken · Pfosten alle 4 m mit Kopfbändern',6.5,C['t3'],ha='left')
 S.txt(2,1.2,'Pultdach ca. 28°, Traufe 2,2 m, wandseitig 3,4 m über dem Bohlenboden · zwischen Zinnen und Dachkante eine Bohlenwand mit Klappläden über den Lücken · Boden und Kernburg nach der Karte des Burghügels',6.5,C['t3'],ha='left')
 S.scale(80,1.0)
-S.save('Burg_Detail_21_Mauern','ST-34 Burg, D21 Mauern und Wehrgänge, Querschnitte, Grundriss, Ansicht 1:50, 1 m = 30 px (Entwurf). Wehrgangseite links, Höhen ab Zwingerboden. Palette Leitfaden Pläne.')
+S.save('Burg_Detail_21_Mauern','ST-34 Burg, D21 Mauern und Wehrgänge, Querschnitte, Grundriss, Ansicht 1:50, 1 m = 30 px Wehrgangseite links, Höhen ab Zwingerboden. Palette Leitfaden Pläne.')

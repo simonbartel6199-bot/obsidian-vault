@@ -4,7 +4,7 @@
 # Ecken: oben links Ostsüdost (Wendeltreppe), oben rechts Südsüdwest (Erkertürmchen), unten rechts Westnordwest, unten links Nordnordost (Gang). Nordpfeil 245°.
 from lib import *
 W,H=104,56
-S=Sheet(W,H,'ST-34 Burg · D11 Wohnturm 4 · Burgküche, Kochschule, Gäste · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D11 Wohnturm 4 · Burgküche, Kochschule, Gäste · Grundrisse 1:50, möbliert')
 L,B=14,11
 def lab(t,sub,x=7): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -174,4 +174,4 @@ lab('Dach','31–41,5 m · nicht öffentlich')
 S.at(0,0)
 S.north(99,50,245); S.scale(5,1.2)
 S.txt(50,1.4,'Wände dunkel · Stein hell · Holz braun · modern nur Küchentechnik, Bäder, WC (hellblau) · Höhen ab Erdgeschoss, 1,0 m über dem Hof',7,C['t2'])
-S.save('Burg_Detail_11_Wohnturm_4','ST-34 Burg D11 Wohnturm 4, Grundrisse 1:50, Entwurf, erzeugt von d11.py')
+S.save('Burg_Detail_11_Wohnturm_4','ST-34 Burg D11 Wohnturm 4, Grundrisse 1:50, erzeugt von d11.py')

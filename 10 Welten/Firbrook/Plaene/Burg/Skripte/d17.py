@@ -3,7 +3,7 @@
 # Planrahmen: oben = Nord (Giebel, Gang von Wohnturm 1), rechts = Ost (Tal), unten = Süd (Giebel, Streuobst), links = West (innere Mauer, Portal). Nordpfeil 100°.
 from lib import *
 W,H=96,54
-S=Sheet(W,H,'ST-34 Burg · D17 Jugendherberge · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D17 Jugendherberge · Grundrisse 1:50, möbliert')
 L,B=12,14
 def lab(t,sub,x=6): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -141,4 +141,4 @@ lab('Dach','26–36,5 m · nicht öffentlich')
 
 S.at(0,0); S.north(92,48,100); S.scale(58,6.0)
 S.txt(70,3.4,'Wände dunkel · Holz braun · modern (hellblau): Küche, Bäder, WC, Aufzug · Höhen ab Erdgeschoss',7,C['t2'])
-S.save('Burg_Detail_17_Jugendherberge','ST-34 Burg D17 Jugendherberge, Grundrisse 1:50, Entwurf, erzeugt von d17.py')
+S.save('Burg_Detail_17_Jugendherberge','ST-34 Burg D17 Jugendherberge, Grundrisse 1:50, erzeugt von d17.py')

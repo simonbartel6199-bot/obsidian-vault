@@ -4,7 +4,7 @@
 # Ecken: oben links West, oben rechts Nord, unten rechts Ost, unten links Süd. Nordpfeil 51°.
 from lib import *
 W,H=106,52
-S=Sheet(W,H,'ST-34 Burg · D07 Bergfried · Grundrisse aller Ebenen 1:50, Ansicht Südwest 1:125 (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D07 Bergfried · Grundrisse aller Ebenen 1:50, Ansicht Südwest 1:125')
 def lab(t,sub,x=7): S.geschoss(t); S.txt(x,-1.6,t,12,bold=True); S.txt(x,-2.6,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
 def shell(t,fill=C['stein'],a=0.35,name=None):
@@ -227,4 +227,4 @@ S.txt(X0+2.8,Y0+64*f,'romanisch bis 14 m, darüber gotisch',5,C['t2'])
 
 S.north(100,44,51); S.scale(3,1.2)
 S.txt(52,1.6,'Wände dunkel · Steinflächen hell · Holz braun · Mauertreppe und Wendeltreppe als zweite Rettungswege · Aufzug in der Ostecke von 0 bis 39 m',7,C['t2'])
-S.save('Burg_Detail_07_Bergfried','ST-34 Burg D07 Bergfried, Grundrisse 1:50 und Ansicht 1:125, Entwurf, erzeugt von d07.py')
+S.save('Burg_Detail_07_Bergfried','ST-34 Burg D07 Bergfried, Grundrisse 1:50 und Ansicht 1:125, erzeugt von d07.py')

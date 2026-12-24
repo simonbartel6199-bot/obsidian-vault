@@ -4,7 +4,7 @@
 import math
 from lib import *
 W,H=96,36
-S=Sheet(W,H,'ST-34 Burg · D15 Kapelle mit Chorturm · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D15 Kapelle mit Chorturm · Grundrisse 1:50, möbliert')
 def lab(t,sub,x=5): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
 TX,TY,TR=5.0,15.5,4.0
@@ -83,4 +83,4 @@ lab('Dach','Schiff 12–21 m · Turm 22–32 m')
 
 S.at(0,0); S.north(92,30,95); S.scale(6,1.2)
 S.txt(48,1.4,'Wände dunkel · Stein hell · Holz braun · Höhen ab Kapellenboden',7,C['t2'])
-S.save('Burg_Detail_15_Kapelle','ST-34 Burg D15 Kapelle mit Chorturm, Grundrisse 1:50, Entwurf, erzeugt von d15.py')
+S.save('Burg_Detail_15_Kapelle','ST-34 Burg D15 Kapelle mit Chorturm, Grundrisse 1:50, erzeugt von d15.py')

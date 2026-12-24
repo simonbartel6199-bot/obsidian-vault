@@ -4,7 +4,7 @@
 # Ecken: oben links Westnordwest (Erkertürmchen), oben rechts Nordnordost, unten rechts Ostsüdost, unten links Südsüdwest (Wendeltreppe). Nordpfeil 70°.
 from lib import *
 W,H=104,60
-S=Sheet(W,H,'ST-34 Burg · D13 Wohnturm 6 · Weihnacht auf der Burg, Turmcafé · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D13 Wohnturm 6 · Weihnacht auf der Burg, Turmcafé · Grundrisse 1:50, möbliert')
 L,B=13,11
 def lab(t,sub,x=6.5): S.geschoss(t); S.txt(x,-2.6,t,12,bold=True); S.txt(x,-3.6,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -128,4 +128,4 @@ lab('Dach','27–37 m · nicht öffentlich')
 
 S.at(0,0); S.north(98,54,70); S.scale(5,1.2)
 S.txt(52,1.4,'Wände dunkel · Stein hell · Holz braun · modern nur Küche, WC und Aufzug (hellblau) · Höhen ab Erdgeschoss',7,C['t2'])
-S.save('Burg_Detail_13_Wohnturm_6','ST-34 Burg D13 Wohnturm 6, Grundrisse 1:50, Entwurf, erzeugt von d13.py')
+S.save('Burg_Detail_13_Wohnturm_6','ST-34 Burg D13 Wohnturm 6, Grundrisse 1:50, erzeugt von d13.py')

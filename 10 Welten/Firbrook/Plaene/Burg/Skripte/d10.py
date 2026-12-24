@@ -5,7 +5,7 @@
 import math
 from lib import *
 W,H=100,58
-S=Sheet(W,H,'ST-34 Burg · D10 Wohnturm 3 · Wohnung des Kastellans · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D10 Wohnturm 3 · Wohnung des Kastellans · Grundrisse 1:50, möbliert')
 L=B=12
 def lab(t,sub,x=6): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -174,4 +174,4 @@ lab('Dach','32–41 m · Treppenturm bis ca. 42 m')
 S.at(0,0)
 S.north(96,52,15); S.scale(4,1.2)
 S.txt(52,1.4,'Wände dunkel · Steinflächen hell · Holz braun · modern nur Bad und WC (hellblau) · Wendeltreppe im Treppenturm und Eichentreppe als getrennte Rettungswege · Höhen ab Erdgeschoss, 0,9 m über dem Hof',7,C['t2'])
-S.save('Burg_Detail_10_Wohnturm_3','ST-34 Burg D10 Wohnturm 3, Grundrisse 1:50, Entwurf, erzeugt von d10.py')
+S.save('Burg_Detail_10_Wohnturm_3','ST-34 Burg D10 Wohnturm 3, Grundrisse 1:50, erzeugt von d10.py')

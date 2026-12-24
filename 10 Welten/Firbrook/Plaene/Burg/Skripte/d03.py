@@ -1,7 +1,7 @@
 # ST-34 Burg · Plan-Skript. Aufruf im Ordner Plaene/Burg/Skripte: python3 d03.py (braucht lib.py); schreibt SVG und PNG in denselben Ordner.
 from lib import *
 W,H=80,26
-S=Sheet(W,H,'ST-34 Burg · D03 Vorburgtor mit Uhr und Glocke · Grundrisse aller Geschosse, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D03 Vorburgtor mit Uhr und Glocke · Grundrisse aller Geschosse, möbliert')
 def shell():
     S.wall(0,0,1.8,14); S.wall(10.2,0,1.8,14); S.wall(1.8,0,8.4,1.6); S.wall(1.8,11.8,8.4,2.2)
 def lab(t,sub): S.geschoss(t); S.txt(6,-1.2,t,12,bold=True); S.txt(6,-2.2,sub,8,C['t2'])
@@ -63,4 +63,4 @@ S.stairs(7.6,6.6,1.0,2.0,20,False,arrow=False)
 lab('Glockenstube','13,5–16 m, darüber Zeltdach bis 25 m')
 S.north(77,21.5,53); S.scale(8,1.0)
 S.txt(26,1.1,'Lokale Achse: Durchfahrt in Gehrichtung von den Rampen in den Vorburghof (nach rechts, Nordost)',8,C['t2'],ha='left')
-S.save('Burg_Detail_03_Vorburgtor','ST-34 Burg, D03 Vorburgtor, EG, 1. OG, 2. OG, Glockenstube, möbliert, 1:50, 1 m = 30 px (Entwurf). Palette Leitfaden Pläne.')
+S.save('Burg_Detail_03_Vorburgtor','ST-34 Burg, D03 Vorburgtor, EG, 1. OG, 2. OG, Glockenstube, möbliert, 1:50, 1 m = 30 px Palette Leitfaden Pläne.')

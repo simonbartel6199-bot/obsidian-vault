@@ -4,7 +4,7 @@
 # Ecken: oben links West, oben rechts Nord, unten rechts Ost (Erkertürmchen), unten links Süd (Wendeltreppe). Nordpfeil 53°.
 from lib import *
 W,H=100,58
-S=Sheet(W,H,'ST-34 Burg · D09 Wohnturm 2 · Grundrisse aller Geschosse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D09 Wohnturm 2 · Grundrisse aller Geschosse 1:50, möbliert')
 L,B=13,11
 def lab(t,sub,x=6.5): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -165,4 +165,4 @@ lab('Dach','34–44 m · Moselschiefer · nicht öffentlich')
 S.at(0,0)
 S.north(96,52,53); S.scale(4,1.2)
 S.txt(52,1.4,'Wände dunkel · Steinflächen hell · Holz braun · Wendeltreppe und Eichentreppe als getrennte Rettungswege · Laubengang mit Treppenhaus und Stiege',7,C['t2'])
-S.save('Burg_Detail_09_Wohnturm_2','ST-34 Burg D09 Wohnturm 2, Grundrisse 1:50, Entwurf, erzeugt von d09.py')
+S.save('Burg_Detail_09_Wohnturm_2','ST-34 Burg D09 Wohnturm 2, Grundrisse 1:50, erzeugt von d09.py')

@@ -4,7 +4,7 @@
 from lib import *
 from matplotlib.patches import Wedge
 W,H=100,44
-S=Sheet(W,H,'ST-34 Burg · D19 Rondell und Schalenturm (Regelform) · Grundrisse, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D19 Rondell und Schalenturm (Regelform) · Grundrisse, möbliert')
 def pol(r,a): return (r*math.cos(math.radians(a)),r*math.sin(math.radians(a)))
 def ring(r0,r1,t1=0,t2=360,fc=None,z=5):
     S.ax.add_patch(Wedge((S.ox,S.oy),r1,t1,t2,width=r1-r0,fc=fc or C['wand'],ec=C['kontur'],lw=0.6,zorder=z))
@@ -114,4 +114,4 @@ S.txt(0,-2.2,'Schlüsselscharten',5)
 S.at(0,0)
 S.txt(50,1.2,'Wände dunkel · Stein hell · Holz braun · Zwinger oben, Feldseite unten · Regelform für 6 Rondelle und 7 Schalentürme; das Zwingertor (D02) ist eigens gezeichnet',7,C['t3'])
 S.scale(2,2.2)
-S.save('Burg_Detail_19_Rondell_Schalenturm','ST-34 Burg, D19 Rondell und Schalenturm (Regelform), je drei Ebenen, möbliert, 1:50, 1 m = 30 px (Entwurf). Zwinger oben, Feldseite unten. Palette Leitfaden Pläne.')
+S.save('Burg_Detail_19_Rondell_Schalenturm','ST-34 Burg, D19 Rondell und Schalenturm (Regelform), je drei Ebenen, möbliert, 1:50, 1 m = 30 px Zwinger oben, Feldseite unten. Palette Leitfaden Pläne.')

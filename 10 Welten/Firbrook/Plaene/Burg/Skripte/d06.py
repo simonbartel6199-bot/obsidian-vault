@@ -1,7 +1,7 @@
 # ST-34 Burg · Plan-Skript. Aufruf im Ordner Plaene/Burg/Skripte: python3 d06.py (braucht lib.py); schreibt SVG und PNG in denselben Ordner.
 from lib import *
 W,H=56,40
-S=Sheet(W,H,'ST-34 Burg · D06 Marstall · Grundrisse aller Geschosse, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D06 Marstall · Grundrisse aller Geschosse, möbliert')
 def lab(t,sub,x=8): S.geschoss(t); S.txt(x,-1.8,t,12,bold=True); S.txt(x,-2.8,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
 # ---------- Erdgeschoss: Stall ----------
@@ -63,4 +63,4 @@ lab('Dach','7–13 m')
 S.at(0,0)
 S.north(52,35,117); S.scale(31,6.0)
 S.txt(31,9.0,'Lokale Achse: Langseite nach Ostsüdosten (rechts), Vorburghof unten (Südsüdwesten)',8,C['t2'],ha='left')
-S.save('Burg_Detail_06_Marstall','ST-34 Burg, D06 Marstall, EG, Heuboden, Dach, möbliert, 1:50, 1 m = 30 px (Entwurf). Palette Leitfaden Pläne.')
+S.save('Burg_Detail_06_Marstall','ST-34 Burg, D06 Marstall, EG, Heuboden, Dach, möbliert, 1:50, 1 m = 30 px Palette Leitfaden Pläne.')

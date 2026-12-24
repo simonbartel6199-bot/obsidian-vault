@@ -1,10 +1,10 @@
 ---
 dokumentart: arbeit
-status: Entwurf
+status: erledigt
 ---
-# Burg · Prüfung der Detailpläne (--pruefen) · Befunde und Änderungen (Entwurf)
+# Burg · Prüfung der Detailpläne (--pruefen) · Befunde und Änderungen
 
-## D01 Torhaus (Entwurf)
+## D01 Torhaus
 - berichtigt: Tür Durchfahrt → Stube schlägt in die Stube auf (Angel 6,4/9,6 → 6,4/8,4); Türen zu den Scharwachttürmchen lagen in der Mauer (1,8/0,7 → 1,8/1,4; 1,8/15,3 → 1,8/13,6), Gang durch die Mauer gezeichnet
 - berichtigt: Schlitz des Fallgitters im 1. OG lag 1 m neben dem Fallgitter im EG (jetzt senkrecht darüber, in der Torwand)
 - berichtigt: Haspel stand vor der Tür zur Mauertreppe → 0,9 m nach Osten (Beschriftung Mitte 4,9/11,6 → 4,1/8,4)
@@ -12,23 +12,23 @@ status: Entwurf
 - FRAGE: Kamin 1. OG – Buch „in der Südwand“, Plan in der Torwand (Westen)
 - FRAGE: Wehrgeschoss – Buch „nach Norden und Süden je zwei Scharten“, im Norden liegt die Mauertreppe, Plan hat keine Nordscharten
 
-## D02 Zwingertor (Entwurf)
+## D02 Zwingertor
 - berichtigt: Türen zum Kern (EG, OG) lagen quer zur Wand; Wehrgangtüren an die Innenseite der Mauer, Gang durch die Mauer gezeichnet (Angel 5,23/3,14 → 5,21/2,98; −5,48/−2,67 → −5,45/−2,52)
 - ergänzt nach Buch: Pulverfässer, Tafel zur Geschichte; Geschütze vor die Maulscharten (150°, 250°, 340°); Schlitz des 2. Fallgitters
 
-## D03 Vorburgtor (Entwurf)
+## D03 Vorburgtor
 - berichtigt: Tür Durchfahrt → Stube schlägt in die Stube auf (5,6/7,8 → 5,6/6,6); obere Mauertreppentüren schlagen in den Raum statt auf die oberste Stufe
 - gestrichen: leeres Kästchen in der Südwand (Altlast ohne Bedeutung)
 - ergänzt: Bank am Tisch der Türmerstube
 - FRAGE: Holztreppe zur Glockenstube 8 Stufen für 4 m = 50 cm je Stufe
 
-## D05 Museumskasse (Entwurf)
+## D05 Museumskasse
 - Wandschränke im Laden standen vor dem Giebelfenster und dem Fenster zur Mauer → um die Fenster geteilt
 - Kassentresen kürzer: Laden war von der Halle aus nur hinter dem Tresen erreichbar
 - Bodenluke vor den Türen von Lager und Büro → ans Westende des Flurs
 - ergänzt: Truhe im Büro
 
-## D06 Marstall (Entwurf)
+## D06 Marstall
 - Stiege in der Sattelkammer: Antritt stand 15 cm vor der Bohlenwand → 0,6 m nach Norden (Buch Treppe 6,8–9,4 → 7,4–10)
 - Tränke versperrte den Weg von der Pforte → 0,6 m nach Norden
 - ergänzt: Holzpferd in Box 3; Boxtüren sichtbar
@@ -37,7 +37,7 @@ status: Entwurf
 ## Sonst
 - Lageplan-Skript braucht /tmp/gen/burgweg.npy (nicht vorhanden)
 
-## D07 Bergfried (Entwurf)
+## D07 Bergfried
 - berichtigt: Ansicht Südwest beschriftet „Christophorus“, Buch sagt Raphael und Tobias → Beschriftung nach Buch
 - berichtigt: Hocheingang führte innen zu 1,2 m in die Südwestmauer → Gang schräg durch die Mauer, Tür an der Innenseite (Buch Tür 1,8/3 → 3/3)
 - berichtigt: Aufzugstür lag in Strafe und Wachstube zur Hälfte in der Nordostmauer, im Verlies ging sie ins Verlies → Schacht 1 m nach Westen, im Verlies keine Haltestelle
@@ -45,7 +45,7 @@ status: Entwurf
 - ergänzt nach Buch: Richterbank, Halsgeige; Bänke am Wachtisch, Truhe, Wasserfass; Turmmodell; Faltstühle, Kredenzschrank, Truhe mit Intarsien; Stühle des Brautpaars
 - umgestellt: Pranger von der Scharte weg; Waffenrechen an die Nordostwand; Wandvitrine von der Südost- an die Nordwestwand; Prunkkamin 1 m nach Westen (Aufzugstür frei); Bänke der Kapelle zum Altar gedreht; eine Stuhlreihe im Trauzimmer weniger (vor der Wendeltreppe frei, bleiben ca. 40)
 
-## D08 Wohnturm 1 (Entwurf)
+## D08 Wohnturm 1
 - berichtigt: Antritt der Eichentreppe stand an der Wendeltreppe (10 cm frei) → Lauf 0,7 m nach Nordnordost (Buch 2,9–8,7 → 3,6–9,4; Fachwerk 2,9–7 → 3,6–7,7)
 - berichtigt: im 7. Geschoss fehlte die Kammerwand bei x 8,4 (wie im 6. Geschoss), sonst lag die Wendeltreppe in einer Kammer
 - berichtigt: Aborterker lag als Kästchen im Raum statt in der Mauer
@@ -53,14 +53,14 @@ status: Entwurf
 - umgestellt: Prunkharnische 0,8 m von der Hofwand (sonst vor den Fenstern); Kredenz zwischen die Giebelfenster; Urkundenschränke etwas von den Fenstern; Bett in Gästekammer 3 aus dem Schwenkbereich
 - Erkertürmchen als Teil der Räume ab dem 4. Geschoss
 
-## D09 Wohnturm 2 (Entwurf)
+## D09 Wohnturm 2
 - berichtigt: Tür zum Hof im EG schlug ins oberste Fass, Portal der Diele in die Truhenbank, Portal der Kemenate in die Wandbank → Möbel umgestellt (Wandbank an die Südwestwand)
 - berichtigt: Bank des Nähplatzes stand im Raum statt im Kastenerker
 - berichtigt: im 8. Geschoss fehlte die Wand der zweiten Mägdekammer zum Flur (sonst offen zur Treppe)
 - ergänzt nach Buch: Truhen im EG; Ofenbank, Bänke am Tisch; Truhe im Frauenzimmer; Betstuhl im Türmchen, Bänke in den Kastenerkern; Truhen am Fußende der Kinderbetten; Wäschemangel
 - umgestellt: Kleiderhaken der Diele vom Fenster weg; Kastenerker und Erkertürmchen als Teil der Räume
 
-## D10 Wohnturm 3 (Entwurf)
+## D10 Wohnturm 3
 - berichtigt: Eichentreppe lief im 3. OG durchs Bad und im EG durch die Wand Halle/Flur → Bad und Kinderbad neben den Lauf, Wand mit Lücke für den Lauf; Antritt 0,25 m nach Norden (Podest 0,75 m)
 - berichtigt: Tür aus dem Treppenturm führte im 1. OG in die Speisekammer → Speisekammer in die Südecke (Buch 1,4–6 → 1,4–3,05; Tür 3/8,4 → 3,2/8,7)
 - berichtigt: zweite Kinderkammer war nur durchs Kinderbad erreichbar → Kinderbad kleiner, Spielstube reicht bis 4,35, Kinderkammern 5,75–10,8 und 1,2–5,6 (Türen 6,1/3 → 6,1/4,5; Kinderbad 4/7,4 → 4/4,2)
@@ -69,7 +69,7 @@ status: Entwurf
 - umgestellt: Küchenbuffet, Aktenschrank, Bücherschrank und Regale von den Fenstern; Wandbank aus dem Schwenkbereich; Himmelbett vom Kachelofen
 - FRAGE: Kachelofen der Kinder steht am Schornstein in Kinderkammer 1, das Buch nennt ihn in der Spielstube
 
-## D11 Wohnturm 4 (Entwurf)
+## D11 Wohnturm 4
 - berichtigt: Anrichtetisch stand unter der Säule → 2,1 m nach Hofseite
 - berichtigt: Freitreppe war längs der Wand gezeichnet (Stufen 0,87 m) → quer, 6 Stufen auf 30 cm, Podest 1 m davor wie im Buch; Pforte zur Wendeltreppe an der Außenseite (Buch 1/9,4 → 1/11)
 - berichtigt: Bad im 2. Gästezimmer je Geschoss lag im Schornstein, Bäder hatten keine Wand zum Zimmer und keine Tür; Flur neben der Eichentreppe zu schmal (0,75 m) → Bäder an die Flurseite mit Tür, Zimmer 1 ab x 3,35 (Buch 3,15 → 3,35), Tür Zimmer 2 9,2/7,9 → 11,2/7,9
@@ -171,3 +171,5 @@ status: Entwurf
 ## Übergreifend
 - FRAGE: Gerade Eichen- und Mauertreppen liegen in vielen Türmen Geschoss für Geschoss im selben Grundriss, nur die Laufrichtung wechselt. Dann fehlt über jedem Lauf die Kopfhöhe. Versetzen oder so lassen?
 - Nach Simons OK: Koordinatentabellen und Texte im Bauwerksbuch nach dieser Liste nachführen, „(Entwurf)“ aus den bestätigten Plänen nehmen, Weltdatenbank neu bauen.
+
+**Erledigt am 25.12.2026:** alle Entscheidungen umgesetzt, Bauwerksbuch nachgeführt, *(Entwurf)* aus allen 21 Plänen genommen (Simon: „Kannst Entwurf rausnehmen“).

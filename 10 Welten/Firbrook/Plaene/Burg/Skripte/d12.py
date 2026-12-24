@@ -4,7 +4,7 @@
 # Ecken: oben links Ost (Ecktürmchen mit Rautenhelm), oben rechts Süd (Erker über Eck, Wendeltreppe), unten rechts West, unten links Nord. Nordpfeil 219°.
 from lib import *
 W,H=100,56
-S=Sheet(W,H,'ST-34 Burg · D12 Wohnturm 5 · Schatzkammer, Archiv, Bibliothek, Werkstatt · Grundrisse 1:50 (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D12 Wohnturm 5 · Schatzkammer, Archiv, Bibliothek, Werkstatt · Grundrisse 1:50')
 L,B=12,11
 def lab(t,sub,x=6): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -120,4 +120,4 @@ lab('Dach','28–37 m · nicht öffentlich')
 S.at(0,0)
 S.north(95,50,219); S.scale(5,1.2)
 S.txt(50,1.4,'Wände dunkel · Stein hell · Holz braun · Vitrinen hellblau gefüllt · Höhen ab Erdgeschoss, 1,0 m über dem Hof',7,C['t2'])
-S.save('Burg_Detail_12_Wohnturm_5','ST-34 Burg D12 Wohnturm 5, Grundrisse 1:50, Entwurf, erzeugt von d12.py')
+S.save('Burg_Detail_12_Wohnturm_5','ST-34 Burg D12 Wohnturm 5, Grundrisse 1:50, erzeugt von d12.py')
