@@ -1848,7 +1848,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Geschoss | Teil | x | y |
 |---|---|---|---|
 | Vorhalle (0–5 m) | Vorhalle 19,2 × 9,1 m · Kreuzrippengewölbe auf drei Säulen | **1,4–20,6** | **1,4–10,5** |
-| Vorhalle (0–5 m) | Treppe, 29 Stufen | **1,6–4** | **1,6–10,3** |
+| Vorhalle (0–5 m) | Treppe, 29 Stufen | **1,6–4** | **2,18–10,3** |
 | Vorhalle (0–5 m) | Wendeltreppe Ø **2,4 m** | Mitte **19,3** | Mitte **2,7** |
 | Vorhalle (0–5 m) | Türen (Angel, Breite) | 10,2/1,4 (0,8) · 11,8/1,4 (0,8) · 14/6,4 (0,9) · 18/6,4 (0,9) · 20,6/7,4 (1,2) | |
 | Saal (5–13 m, Tonne bis ca. 17 m · Station 14) | Saal 19,6 × 10,6 m · offene Holztonne | **1,2–20,8** | **1,2–11,8** |
@@ -1883,7 +1883,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Boden | Kalkstein- und rote Sandsteinplatten im Schachbrett |
 | Wände | Kalkputz mit gemalten Quadern und Rankenfriesen |
 | Decke | Kreuzrippengewölbe in **acht** Jochen auf **drei** Säulen aus Sandstein, die Rippen farbig gefasst, die Schlusssteine bemalt |
-| Prachttreppe | an der Westwand, einläufig, aus Sandstein, **2,4 m** breit, **29** Stufen von **17,2 cm** auf **30 cm**, mit einer Brüstung mit Maßwerk; sie kommt im Saal unter der Empore an |
+| Prachttreppe | an der Westwand, einläufig, aus Sandstein, **2,4 m** breit, **29** Stufen von **17,2 cm** auf **28 cm**, davor **0,8 m** frei, mit einer Brüstung mit Maßwerk; sie kommt im Saal unter der Empore an |
 | Einrichtung | eine Garderobe aus Eiche am Portal; hinter Eichentüren die Anrichte (modern) mit Spülküche und Warmhalten, ein Speiseaufzug in den Saal, die Toiletten (modern) für Damen und Herren und ein barrierefreies WC |
 | Türen | das Portal, eine Tür für die Lieferung am Ostgiebel |
 | Licht | Laternen an den Säulen, Wandleuchter |

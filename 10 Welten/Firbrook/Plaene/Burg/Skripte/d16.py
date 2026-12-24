@@ -3,7 +3,7 @@
 # Planrahmen: oben = Nord (Tal, auf der inneren Mauer), rechts = Ost (Kamin), unten = Süd (Kernburg, Portal), links = West (Empore, Gang von Wohnturm 4). Nordpfeil 95°.
 from lib import *
 W,H=64,52
-S=Sheet(W,H,'ST-34 Burg · D16 Festsaal mit Vorhalle · Grundrisse 1:50, möbliert (Entwurf)')
+S=Sheet(W,H,'ST-34 Burg · D16 Festsaal mit Vorhalle · Grundrisse 1:50, möbliert')
 L,B=22,13
 def lab(t,sub,x=11): S.geschoss(t); S.txt(x,-2.4,t,12,bold=True); S.txt(x,-3.4,sub,8,C['t2'])
 def opening(x,y,w,h): S.rect(x,y,w,h,C['papier'],ec='none',z=5.6)
@@ -29,7 +29,7 @@ for x0 in (5.4,10.2,15.0): S.circ(x0,6.0,0.35,C['wand'],z=6)
 for xa in (1.4,5.4,10.2,15.0):
     xb={1.4:5.4,5.4:10.2,10.2:15.0,15.0:20.6}[xa]
     for ya,yb in ((1.4,6.0),(6.0,10.5)): S.line([(xa,ya),(xb,yb)],lw=0.35,ls='--'); S.line([(xa,yb),(xb,ya)],lw=0.35,ls='--')
-S.stairs(1.6,1.6,2.4,8.7,29,False,False); S.ax.annotate('',xy=(2.8+5,10.1+32),xytext=(2.8+5,2.0+32),arrowprops=dict(arrowstyle='->',lw=0.9),zorder=8)
+S.stairs(1.6,2.18,2.4,8.12,29,False,False); S.ax.annotate('',xy=(2.8+5,10.1+32),xytext=(2.8+5,2.5+32),arrowprops=dict(arrowstyle='->',lw=0.9),zorder=8)
 S.txt(4.6,6.0,'Prachttreppe ↑ Saal',5,rot=90)
 spiral(); lift(); plift()
 opening(10.2,0,1.6,t); S.door(10.2,t,0.8,0,1); S.door(11.8,t,0.8,180,-1); S.txt(11,-1.4,'Portal',6)
@@ -47,8 +47,8 @@ lab('Vorhalle','0–5 m')
 S.at(37,32); t=1.2
 S.wall(0,0,L,t); S.wall(0,B-t,L,t); S.wall(0,0,t,B); S.wall(L-t,0,t,B); S.rect(t,t,L-2*t,B-2*t,C['rot'],z=2,a=0.12); labels(); S.raum('Saal',t,t,L-2*t,B-2*t)
 S.rect(1.2,1.2,3.5,10.6,C['holz'],a=0.25,z=2.2); S.txt(2.95,11.2,'unter der Empore',4.5)
-S.rect(1.6,1.6,2.4,8.7,C['papier'],z=3,rolle='hind',name='Treppe'); S.txt(2.8,6.0,'Treppenauge',4.5,rot=90)
-S.line([(1.6,1.6),(4.0,1.6),(4.0,10.3)],c=C['holzd'],lw=1.4)   # Brüstung; die Prachttreppe kommt im Norden an
+S.rect(1.6,2.18,2.4,8.12,C['papier'],z=3,rolle='hind',name='Treppe');   # Auftritt 28 cm (Simon 25.12.2026: das Sinnvollste), davor 0,78 m frei S.txt(2.8,6.0,'Treppenauge',4.5,rot=90)
+S.line([(1.6,2.18),(4.0,2.18),(4.0,10.3)],c=C['holzd'],lw=1.4)   # Brüstung; die Prachttreppe kommt im Norden an
 S.zugang('Prachttreppe',2.8,10.8)
 S.spiral(5.0,1.9,0.6,0); S.txt(5.0,0.9,'Stiege ↑ Empore',4.5); S.zugang('Stiege zur Empore',5.9,2.9)
 S.hind('Kamin',L-1.2-1.4,4.0,1.4,5.0,C['stein'],z=6); S.rect(L-1.2-0.7,4.6,0.7,3.8,C['rot'],a=0.6,z=6.5); S.txt(L-3.6,6.5,'Kamin',6,rot=90)
@@ -90,4 +90,4 @@ lab('Dach','13–23 m · nicht öffentlich')
 
 S.at(0,0); S.north(60,47,95); S.scale(5,1.2)
 S.txt(34,1.4,'Wände dunkel · Stein hell · Holz braun · modern nur Anrichte, WC, Aufzug und Speiseaufzug · Höhen ab Boden der Vorhalle',7,C['t2'])
-S.save('Burg_Detail_16_Festsaal','ST-34 Burg D16 Festsaal, Grundrisse 1:50, Entwurf, erzeugt von d16.py')
+S.save('Burg_Detail_16_Festsaal','ST-34 Burg D16 Festsaal, Grundrisse 1:50, erzeugt von d16.py')
