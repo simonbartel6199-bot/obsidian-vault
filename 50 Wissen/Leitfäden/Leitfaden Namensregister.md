@@ -143,6 +143,18 @@ Name mit **(5)** ist für Lebende gesperrt, mit **(h5)** für die Geschichte.
 ist, zählt er als Nachtrag am Namen mit, damit kein vergebener Name frei erscheint. Ist die
 Person angelegt, entfällt der Nachtrag.
 
+### In der Weltdatenbank *(Entwurf)*
+
+| Teil | Wo und wie |
+|---|---|
+| **Vorrat** | eine Datendatei im Ordner `Werkzeuge/` der Welt: je Name Rolle, Herkunftsgruppe, Jahrgangsgruppe oder Epoche, regional ja oder nein; in der Datenbank die Tabelle der Namen |
+| **Vergabe** | aus den Personen der Welt gerechnet (Personenzeilen der Bände): Vor- und Nachname jeder Person, lebend oder Geschichte; in der Datenbank die Tabelle der Vergaben |
+| **Register** | vom Namenswerkzeug der Welt erzeugt, mit `dokumentart: register` im Kopf; nie von Hand geändert |
+| **Werkzeug** | schlägt freie Namen vor, prüft einen Namen gegen alle Grundsätze und nimmt einen neuen Namen in den Vorrat auf |
+
+**Ein neuer Name kommt zuerst in den Vorrat**, dann zur Person; danach wird die Datenbank
+neu gebaut und das Register neu erzeugt.
+
 ---
 
 ## 4 · So wird ein Name vergeben
@@ -197,6 +209,7 @@ von Hand geführt, und zeigt, ob der Vorrat noch reicht.
 - [ ] Ist ein gleicher Nachname ohne Verwandtschaft vermerkt?
 - [ ] Stimmt die Mischung regional zu überregional?
 - [ ] Wurde das Register nach dem Anlegen neu erzeugt?
+- [ ] Trägt das erzeugte Register im Kopf `dokumentart: register`? *(Entwurf)*
 
 ---
 
@@ -208,4 +221,5 @@ Jahrgang, Kombination, Ähnlichkeit, Obergrenze von fünf Vergaben, kein Bezug z
 gleichnamigen Trägern, ein Name je Zusammenhang und voller Name eindeutig, den Aufbau nach Geschlecht, Jahrgang, Herkunftsart und
 Sondergruppen, den Zähler aus der Namensdatenbank, getrennt für Lebende und Geschichte,
 mit Sperre bei fünf, die eigene Namensdatenbank jeder Welt, den Vergabeweg in sechs
-Schritten mit der Datenbank, die erzeugte Zahlentabelle und eine Checkliste.
+Schritten mit der Datenbank, die erzeugte Zahlentabelle, Vorrat, Vergabe und Register in
+der Weltdatenbank *(Entwurf)* und eine Checkliste.

@@ -252,6 +252,24 @@ Ausschnitte der Detailpläne markiert und nummeriert sind.
 größer gezeigt werden muss — dann steht der abweichende Maßstab im Kommentar und an der
 Leiste.
 
+## 11a · In der Weltdatenbank *(Entwurf)*
+
+**Die Weltdatenbank liest die Pläne über ihre Skripte und Quelltexte.** Der Plan bleibt
+maßgeblich; was die Datenbank daraus liest, ist eine Abschrift. Bei Widerspruch zwischen
+Plan und Band gilt der Plan (Abschnitt 8).
+
+| Plan | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Orts- oder Stadtplan** | jedes Element mit Bedeutung trägt direkt dahinter einen Kommentar: `<!-- ST-07 Name … -->` mit der Nummer aus dem Bauwerksverzeichnis oder `<!-- Name: … -->`; Gebäude mit Adresse nennen sie im Kommentar als `Straße Hausnummer`; Beschriftungen schreiben den Namen genau wie der Kanon | Lage jedes Dings in Metern, Entfernungen und Wege |
+| **Hausnummern** | werden vom Kartenskript gezeichnet und als Beschriftung ausgegeben; die Zuordnung zur Straße führt das Straßenregister der Welt (Datendatei in `Werkzeuge/`). Eine Nummer wird im Kartenskript geändert, nicht nur im Register | Hausnummern mit Straße und Lage; die Prüfung vergleicht die Adressen der Bände mit dem Plan |
+| **Straßenverläufe** | im Straßenregister je Straße als Linienzug | Straßen mit Verlauf; daraus Lage an der Straße |
+| **Themenkarten** | Flächen in der Farbe ihrer Klasse; in der Legende folgt auf jedes Farbfeld sein Text | Zonen mit Klasse; Abfrage, in welcher Zone ein Ort liegt |
+| **Geschossgrundrisse** | ein Skript je Bauwerk in `Plaene/<Bauwerk>/`, Ordner wie der Name des Buchs; mit `--liste` gibt es je Raum eine Zeile `Gebäude  Geschoss  Raum  15.1 m²  Wohnfläche  15.1 m²`, Nebenflächen mit `(Nebenfläche)`; Raumnamen wie im Buch | Räume mit Flächen; die Prüfung vergleicht sie mit Kapitel 3 und 4 des Buchs |
+| **Detailserien** | Maßangaben als `Vorhalle 19,2 × 9,1 m` | Maße der Teilbereiche |
+
+**Ein neuer Plan** bekommt mit seinem ersten Stand seine Lesestelle in der Datenbank;
+danach wird die Datenbank neu gebaut, und die Prüfung der Pläne läuft.
+
 ---
 
 ## 12 · Checkliste
@@ -273,6 +291,8 @@ Leiste.
 - [ ] Wurde nach der Änderung gerendert und angesehen?
 - [ ] Wurden Artefakte geprüft statt übernommen?
 - [ ] Ist überall die grünere, erhaltenere Variante gewählt worden?
+- [ ] Hat jedes Element mit Bedeutung seinen Kommentar, und gibt jedes Grundrissskript mit `--liste` seine Räume aus? *(Entwurf)*
+- [ ] Ist die Datenbank neu gebaut, und läuft die Prüfung der Pläne ohne Fehler? *(Entwurf)*
 
 ---
 
@@ -284,4 +304,5 @@ Plangattungen, den doppelt geführten Maßstab mit Standardmaßstäben je Gattun
 Standardpalette mit Aufnahmeregel, Nordpfeil, Maßstabsleiste, Schriften und Legende,
 Türen mit Schwenkbogen, Geschosse und Dachschrägen, Flächen aus der Geometrie, den
 Abgleich zwischen Plänen, die gemeinsame Änderung beider Fassungen, das Rendern nach
-jeder Änderung, die Detailserien und eine Checkliste.
+jeder Änderung, die Detailserien, die Formen, in denen die Weltdatenbank die Pläne liest
+*(Entwurf)*, und eine Checkliste.

@@ -228,6 +228,17 @@ Sorge oder Hoffnung auftaucht.
 | politische Verhältnisse | öffentliches Netz |
 | Ereignisse aus Geschichten | Chronik |
 
+## 10a · In der Weltdatenbank *(Entwurf)*
+
+**Die Zahlen der Gesellschaftsstruktur kommen über das Zahlenregister in die Datenbank.**
+Jede Zahl aus den sechs Kapiteln, die auch anderswo steht, hat eine Zeile im
+Zahlenregister mit der Fundstelle `Gesellschaftsstruktur <Kapitel>`. Die Datenbank meldet,
+wenn zum selben Gegenstand verschiedene Zahlen stehen.
+
+**Teilgebiete, Gruppen und Arbeitgeber heißen wie ihre Dinge in der Datenbank**, also mit
+dem Namen aus Gebiets-, Orts- und Organisationsbänden, damit jede Nennung als Fundstelle
+zugeordnet wird.
+
 ---
 
 ## 11 · Checkliste
@@ -243,6 +254,7 @@ Sorge oder Hoffnung auftaucht.
 - [ ] Sind Preise als Spannen angegeben?
 - [ ] Blickt Kapitel 6 tatsächlich in die Zeit?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Hat jede Zahl, die auch anderswo steht, ihre Zeile im Zahlenregister? *(Entwurf)*
 
 ---
 
@@ -253,4 +265,5 @@ Bevölkerung — den Grundsatz, dass die Welt besser sein darf als die Realität
 Lesearbeit vor dem Schreiben und den späten Entstehungszeitpunkt, Umfangsrichtwerte, die
 sechs Kapitel von den Zahlen über Raum, Arbeit, Herkunft und Wohnen bis zu den
 Generationen, die Pflichttabellen mit Summenzeilen und Kaskadenpflicht, die eigenen
-Abschnitte für Gruppen mit eigener Geschichte und eine Checkliste.
+Abschnitte für Gruppen mit eigener Geschichte, den Weg der Zahlen über das Zahlenregister
+in die Weltdatenbank *(Entwurf)* und eine Checkliste.

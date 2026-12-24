@@ -153,7 +153,8 @@ Nachrichtenprotokoll:
 | Feld | |
 |---|---|
 | **Zeit** | wann gesendet, nicht wann gelesen |
-| **Von → An** | Einzelverbindung oder Gruppe |
+| **Absender** | wer sendet *(Entwurf)* |
+| **Empfänger** | Einzelverbindung oder Gruppe *(Entwurf: getrennt statt „Von → An“)* |
 | **Wo** | der Kanal |
 | **Inhalt** | eine Zeile, gekürzt — nicht der volle Wortlaut |
 
@@ -165,6 +166,36 @@ Geschichte später anders darstellt, bekommt einen neuen Eintrag mit neuem Datum
 Story-Chat bereits Geschriebenes wird nicht geändert.
 
 **Chroniken entstehen im Story-Chat** und werden dort fortgeschrieben.
+
+## 6a · In der Weltdatenbank *(Entwurf)*
+
+**Jedes Register und jede Chronik wird von der Weltdatenbank gelesen** (Leitfaden
+Worldbuilding, Abschnitt 3a). Gelesen werden die Tabellenzeilen unter der Kopfzeile;
+deshalb sind Spaltenköpfe und Reihenfolge verbindlich. Eine Zeile, die nicht in diese Form
+passt, kennt die Datenbank nicht.
+
+| Dokument | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Zahlenregister** | Abschnitte `##` und `###`; Tabelle `\| Gegenstand \| Wert \| Einheit \| Fundstelle \|`; die Kürzel der Fundstellen stehen oben in der Zeile `**Abkürzungen der Fundstellen:**` als `Kürzel = Band · …` | Zahlen mit Wert, Einheit und Band; die Prüfung meldet Kürzel ohne Eintrag in der Abkürzungszeile und verschiedene Zahlen zum selben Gegenstand |
+| **Ausnahmenregister** | Abschnitte `##`; Tabelle `\| Element \| Dokument \| verletzte Regel \| Grund \| Datum \|` | Ausnahmen; ein Befund, den eine Zeile deckt, wird bei den Prüfungen als gedeckt gezeigt |
+| **Ortsnamenregister** | Name fett in der ersten Spalte; Lage auf dem Plan als `x 3.931 · y 12.420` (Meter) | Namen und Lage für Orte ohne eigenen Punkt auf dem Plan |
+| **Haltestellenregister** | Tabelle `\| Haltestelle \| Linien \| Stadtteil \| Lage auf der Karte \| benannt nach \|`, Name fett, Lage wie im Ortsnamenregister | Haltestellen mit Linien und Lage; daraus Fahrten und Fußwege |
+| **Terminregister** | Tabelle `\| Termin \| Rahmen \| Ort \| Ausrichter \| Fundstelle \|` | Termine, Feste und Bräuche |
+| **Kalender** | je Termin eine Zeile `**Regel — was** · wo · wer richtet aus · Art · wer kommt hin` | Termine je Tag, gerechnet aus der Regel |
+| **Chronik** | `\| Datum \| Uhrzeit \| Strang \| Was geschehen ist \| Wer beteiligt war \| Berührte Dokumente \| Kapitel \|` | Geschehen mit Zeit, Ort und Beteiligten; daraus, wer wann wo war und was wer weiß |
+| **Nachrichtenprotokoll** | `\| Datum \| Uhrzeit \| Absender \| Empfänger \| Weg \| Inhalt \| Kapitel \|` | Nachrichten mit Absender und Empfänger |
+| **Einsatzchronik** | `\| Datum \| Alarm \| Stichwort \| Einsatzort \| Alarmiert \| Verlauf \| Ende \| Berührte Dokumente \| Kapitel \|`; alarmierte Fahrzeuge mit Funkrufnamen in Klammern | Einsätze mit Fahrzeugen und Einsatzkräften |
+| **Wetterchronik** | oben die Festlegungen aus der Geschichte `\| Datum \| Uhrzeit \| Ort \| Was feststeht \| Kapitel \|`; darunter der vom Werkzeug erzeugte Teil, der nie von Hand geändert wird | Wetter je Tag und die festgelegten Momente |
+| **Sportchronik** | `\| Datum \| Uhrzeit \| Spiel oder Rennen \| Was feststeht \| Kapitel \|` | Spiele und Rennen der Geschichte |
+
+**Für alle Chroniken gilt:** das Datum als `Mo 21.12.2026`, die Uhrzeit als `0:31`, das
+Kapitel als `<Geschichte>, Kapitel <n>`. Die Beteiligten werden über die Besetzung des
+Kapitels zugeordnet; deshalb stehen sie mit dem Namen, den die Besetzung führt. Ein
+Vermerk *(Entwurf)* am Ende einer Zeile bleibt stehen und wird in der Datenbank als
+Stand Entwurf geführt.
+
+**Ein neues Register oder eine neue Chronik** bekommt vor dem ersten Eintrag ihre
+Lesestelle in der Datenbank.
 
 ---
 
@@ -178,6 +209,7 @@ Story-Chat bereits Geschriebenes wird nicht geändert.
 - [ ] Hat jeder Termin eine der vier Arten, und ist die Formel der Normalfall?
 - [ ] Nennt jeder Chronikeintrag Datum, Beteiligte und berührte Dokumente?
 - [ ] Steht in der Chronik nur, was im Text steht?
+- [ ] Halten Spaltenköpfe, Datum, Uhrzeit und Kapitel die Form aus 6a ein? *(Entwurf)*
 
 ---
 
@@ -188,4 +220,5 @@ und Gebäudeführer — den Grundsatz, dass die Welt besser sein darf als die Re
 Eintragsregeln als Kurzfassung im Kopf jedes Registers, die sammelnden Register mit
 Gliederung nach Suchlogik und Feldern je Eintrag, die speisenden Register, die offenen
 Punkte mit Streichregel, das Terminregister mit vier Terminarten und der Formel als
-Normalfall, die Chroniken mit Pflichtverweis auf berührte Dokumente und eine Checkliste.
+Normalfall, die Chroniken mit Pflichtverweis auf berührte Dokumente, die Formen, in denen die
+Weltdatenbank Register und Chroniken liest *(Entwurf)*, und eine Checkliste.
