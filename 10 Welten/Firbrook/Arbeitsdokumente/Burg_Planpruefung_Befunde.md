@@ -173,3 +173,5 @@ status: erledigt
 - Nach Simons OK: Koordinatentabellen und Texte im Bauwerksbuch nach dieser Liste nachführen, „(Entwurf)“ aus den bestätigten Plänen nehmen, Weltdatenbank neu bauen.
 
 **Erledigt am 25.12.2026:** alle Entscheidungen umgesetzt, Bauwerksbuch nachgeführt, *(Entwurf)* aus allen 21 Plänen genommen (Simon: „Kannst Entwurf rausnehmen“).
+
+**Nachtrag 25.12.2026:** Lageplan neu gezeichnet (Simon: „Zeichne ihn und leg ein dauerhaftes Skript an“). `Skripte/lageplan.py` liest Burg, Burgweg und Umrisse jetzt direkt aus `Stadtplan_Skript.py`, ohne Datei in /tmp; Ausgabe `Plaene/Burg_Lageplan.svg` *(Entwurf)*.
