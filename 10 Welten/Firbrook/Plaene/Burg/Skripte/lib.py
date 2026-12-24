@@ -211,7 +211,9 @@ def pruefe(S):
                             if not z0 or rid[z0]!=rid[z]: break
                             d0-=0.05
                         dd=d0+FREI/2+0.05; seiten.append((rid[z],(cx+sg*nx*dd,cy+sg*ny*dd))); break
-            if not seiten: meld.append(f"{gname}: Tür bei {_fmt(cx)}|{_fmt(cy)} führt in keinen benannten Raum")
+            if not seiten:
+                treppe=any(o.get('name') in ('Treppe','Wendeltreppe') and min(math.hypot(px-cx,py-cy) for px,py in o['pts'])<1.6 for o in F['hind'])
+                if not treppe: meld.append(f"{gname}: Tür bei {_fmt(cx)}|{_fmt(cy)} führt in keinen benannten Raum")   # Pforten direkt auf eine Treppe sind erlaubt
             # Schwenkbereich als Viertelkreis
             ang=np.arctan2(gy-hy,gx-hx); rr=np.hypot(gx-hx,gy-hy)
             d1=(ang-a)%(2*math.pi); d2=(b-a)%(2*math.pi)
