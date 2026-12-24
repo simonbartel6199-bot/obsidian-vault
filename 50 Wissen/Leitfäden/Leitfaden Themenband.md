@@ -14,14 +14,29 @@ Gebäude (Gebäudeleitfäden) und das Netz aus Politik und Wirtschaft (Leitfaden
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 8 (Kapitelfolge, Gliederungsprinzip, Bausteine, Auslöser für einen eigenen Band); Regelbuch, Abschnitte 2 und 3 (vor dem Schreiben, Ablauf je Kapitel) |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `suche "<Sachgebiet>"`, je Gegenstand `ding "<Name>"`, Zahlen mit `zahl "<Wort>"`, Formen mit `formen "Themenband"` |
+| **3 · Gliedern** | Gliederungsprinzip wählen (nach Sache, nach Ort, nach Sachbereich); Gegenstände mit eigenem Band nur als Kurzeintrag |
+| **4 · Schreiben** | Kapitel für Kapitel: Überblick (3), Gegenstände (4), „Was quer liegt“ (5), Alltagskapitel (6, optional); jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (8) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude schlägt vor, als Entwurf** | alles Neue: Gegenstände, Namen, Personen, Zahlen, die noch in keinem Register stehen, das Gliederungsprinzip, das Auslagern eines Gegenstands in einen eigenen Band |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels, jeden Widerspruch zum Kanon, jede schönere Variante, die bestehenden Kanon ändert |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Themenbände heißt das:** Die Schulen haben Lehrkräfte, die Busse fahren im Takt,
 die Vereine haben Nachwuchs, die Zeitung erscheint noch gedruckt, das Krankenhaus hat
@@ -32,13 +47,8 @@ geschlossen, eingestellt oder zusammengelegt wurde, gibt es das hier noch.
 
 **Im Zweifel die reichere Variante.**
 
-**Die drei Grenzen:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Schulformen, Versorgungsstufen, Tarifsysteme,
-   Vereinsrecht und Naturschutz folgen dem, wie es wirklich funktioniert.
-3. **Konflikt und Reibung bleiben erlaubt** — nur nicht als Grundton.
+**Fachliche Richtigkeit bleibt:** Schulformen, Versorgungsstufen, Tarifsysteme,
+Vereinsrecht und Naturschutz folgen dem, wie es wirklich funktioniert.
 
 ---
 
@@ -60,7 +70,7 @@ angelegt ist, und ergänzt, was mehrere Orte betrifft.
 
 ## 2 · Umfang
 
-**Die Spannen sind Untergrenzen.** Ein Band darf darüber hinausgehen, wenn das Thema es
+**Die Spannen sind Untergrenzen.** Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6). Ein Band darf darüber hinausgehen, wenn das Thema es
 trägt — **darunter bleiben darf er nicht.**
 
 | Teil | Umfang |
@@ -224,10 +234,7 @@ Lesestelle in der Datenbank, bevor er geschrieben wird.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Themenband regelt die Tiefe eines Sachgebietsbands — den Grundsatz, dass
-die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreiben,
-Umfangsspannen als Untergrenzen, den Überblick mit Steckbrief, die Gegenstandskapitel mit
-Pflichtfragen je Sorte, das feste Schlusskapitel „Was quer liegt", das optionale
-Alltagskapitel mit themenbezogenem Namen und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Themenband liest.
+Der Themenband ist fertig, wenn jedes Kapitel freigegeben ist, die Checkliste ganz
+erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler läuft.
