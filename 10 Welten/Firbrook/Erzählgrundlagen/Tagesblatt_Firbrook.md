@@ -1,6 +1,3 @@
----
-dokumentart: arbeit
----
 # Tagesblatt Firbrook
 
 **Kennzeichnung:** erzeugt; nicht von Hand ändern.

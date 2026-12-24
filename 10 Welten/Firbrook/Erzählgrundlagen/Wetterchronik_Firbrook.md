@@ -145,5 +145,5 @@ Was die Geschichte über das Wetter erzählt, steht hier und gilt; die Tage dana
 | Fr 18.12.2026 | klar | −9 °C / 5 °C | – | – | 104 cm / 27 cm | windstill |  |
 | Sa 19.12.2026 | klar | −15 °C / 2 °C | – | – | 100 cm / 24 cm | windstill |  |
 | So 20.12.2026 | bedeckt, trocken | −7 °C / −3 °C | – | – | 97 cm / 23 cm | windstill |  |
-| Mo 21.12.2026 | bedeckt, trocken | −5 °C / −4 °C | – | – | 94 cm / 23 cm | windstill | aus der Geschichte: trocken; −5 °C; bewölkt; Schneehöhe 94 cm; −4 °C |
+| Mo 21.12.2026 | bedeckt, trocken | −6 °C / −4 °C | – | – | 94 cm / 23 cm | windstill | aus der Geschichte: trocken; −5 °C; bewölkt; Schneehöhe 94 cm; −4 °C |
 | Di 22.12.2026 | klar | −11 °C / 2 °C | – | – | 89 cm / 20 cm | windstill | Nebel im Kessel bis 10:00 Uhr |

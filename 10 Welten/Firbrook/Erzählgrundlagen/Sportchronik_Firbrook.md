@@ -408,17 +408,17 @@ Was die Geschichte über ein Spiel erzählt, steht hier und gilt; die Werkzeuge 
 - **So 30.08.2026, 14:00 Uhr · Sporting Lamarelle – Firbrook Athletic 0:2** · Halbzeit 0:2 · 4. Gabrielle Thériault 0:1 · 27. Lowri Daly 0:2
 - **So 06.09.2026, 14:00 Uhr · Firbrook Athletic – VV Oosterveld 1:0** · Halbzeit 0:0 · 89. Ylva Berg 1:0
 - **So 13.09.2026, 14:00 Uhr · Ravnsholm BK – Firbrook Athletic 1:1** · Halbzeit 1:1 · 6. 1:0 · 19. Bryony Ashby 1:1
-- **So 20.09.2026, 14:00 Uhr · Firbrook Athletic – Kilbrannan Rovers 2:1** · Halbzeit 1:1 · 31. Sorcha Kavanagh 1:0 · 36. 1:1 · 81. Ailsa Drummond 2:1
-- **So 27.09.2026, 14:00 Uhr · Kilmara Shamrocks – Firbrook Athletic 1:6** · Halbzeit 0:3 · 13. Fiadh Nolan 0:1 · 36. Lowri Daly 0:2 · 39. Yui Tanaka 0:3 · 63. Ylva Berg 0:4 · 65. 1:4 · 72. Ama Owusu 1:5 · 75. Ama Owusu 1:6
+- **So 20.09.2026, 14:00 Uhr · Firbrook Athletic – Kilbrannan Rovers 2:1** · Halbzeit 1:1 · 31. Aderyn Gwynne 1:0 · 36. 1:1 · 81. Ailsa Drummond 2:1
+- **So 27.09.2026, 14:00 Uhr · Kilmara Shamrocks – Firbrook Athletic 1:6** · Halbzeit 0:3 · 13. Fiadh Nolan 0:1 · 36. Yui Tanaka 0:2 · 39. Clémence Roussel 0:3 · 63. Ama Owusu 0:4 · 65. 1:4 · 72. Ama Owusu 1:5 · 75. Ama Owusu 1:6
 - **So 04.10.2026, 14:00 Uhr · Firbrook Athletic – Ellingford Corinthians 0:1** · Halbzeit 0:0 · 89. 0:1
 - **So 18.10.2026, 14:00 Uhr · SC Westerdiek – Firbrook Athletic 1:1** · Halbzeit 1:1 · 39. Ama Owusu 0:1 · 45. 1:1
-- **So 25.10.2026, 14:00 Uhr · Firbrook Athletic – US Val-Brémont 2:1** · Halbzeit 1:1 · 23. 0:1 · 40. Yui Tanaka 1:1 · 87. Fiadh Nolan 2:1
+- **So 25.10.2026, 14:00 Uhr · Firbrook Athletic – US Val-Brémont 2:1** · Halbzeit 1:1 · 23. 0:1 · 40. Clémence Roussel 1:1 · 87. Fiadh Nolan 2:1
 - **So 01.11.2026, 14:00 Uhr · TSV Kaltenbrunn – Firbrook Athletic 0:0** · Halbzeit 0:0
 - **So 08.11.2026, 14:00 Uhr · Firbrook Athletic – Eintracht Brühlstedt 1:1** · Halbzeit 1:0 · 37. Fiadh Nolan 1:0 · 71. 1:1
-- **So 15.11.2026, 14:00 Uhr · Ardnish Saints – Firbrook Athletic 0:1** · Halbzeit 0:1 · 38. Ama Owusu 0:1
-- **Sa 21.11.2026, 14:00 Uhr · Firbrook Athletic – Lochgarry Harriers 4:0** · Halbzeit 2:0 · 1. Bryony Ashby 1:0 · 10. Ylva Berg 2:0 · 48. Ama Owusu 3:0 · 62. Ylva Berg 4:0
+- **So 15.11.2026, 14:00 Uhr · Ardnish Saints – Firbrook Athletic 0:1** · Halbzeit 0:1 · 38. Saoirse Keane 0:1
+- **Sa 21.11.2026, 14:00 Uhr · Firbrook Athletic – Lochgarry Harriers 4:0** · Halbzeit 2:0 · 1. Aderyn Gwynne 1:0 · 10. Ylva Berg 2:0 · 48. Ama Owusu 3:0 · 62. Ylva Berg 4:0
 - **So 29.11.2026, 14:00 Uhr · Dunmorie Albion – Firbrook Athletic 0:3** · Halbzeit 0:2 · 9. Fiadh Nolan 0:1 · 26. Fiadh Nolan 0:2 · 56. Fiadh Nolan 0:3
-- **So 06.12.2026, 14:00 Uhr · Firbrook Athletic – Corrbridge City 3:0** · Halbzeit 3:0 · 4. Fiadh Nolan 1:0 · 12. Ama Owusu 2:0 · 31. Fiadh Nolan 3:0
+- **So 06.12.2026, 14:00 Uhr · Firbrook Athletic – Corrbridge City 3:0** · Halbzeit 3:0 · 4. Fiadh Nolan 1:0 · 12. Ama Owusu 2:0 · 31. Ylva Berg 3:0
 - **Sa 12.12.2026, 14:00 Uhr · AS Belmaris – Firbrook Athletic 2:1** · Halbzeit 0:0 · 50. Saoirse Keane 0:1 · 57. 1:1 · 64. 2:1
 - **So 20.12.2026, 14:00 Uhr · Firbrook Athletic – Sporting Lamarelle 5:0** · Halbzeit 3:0 · 15. Ama Owusu 1:0 · 34. Saoirse Keane 2:0 · 42. Yui Tanaka 3:0 · 58. Lowri Daly 4:0 · 78. Fiadh Nolan 5:0
 
