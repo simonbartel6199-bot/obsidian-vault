@@ -481,6 +481,36 @@
    "plan": "MacPherson_Hof_Grundrisse.py"
   },
   {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Dachkammer",
+   "raum": "Spinnstube",
+   "flaeche": 41.4,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Dachkammer",
+   "raum": "Abseite Nord",
+   "flaeche": 10.8,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus 2",
+   "geschoss": "Dachkammer",
+   "raum": "Abseite Süd",
+   "flaeche": 10.8,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
    "gebaeude": "Gerätehalle",
    "geschoss": "Erdgeschoss",
    "raum": "Feld 1 · Mähwerke",
@@ -621,6 +651,16 @@
    "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
   },
   {
+   "gebaeude": "Scheune",
+   "geschoss": "Heuboden",
+   "raum": "Heuboden",
+   "flaeche": 493.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
    "gebaeude": "Maschinenhalle",
    "geschoss": "Erdgeschoss",
    "raum": "Halle",
@@ -655,6 +695,16 @@
    "geschoss": "Erdgeschoss",
    "raum": "Krankenbucht",
    "flaeche": 36.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Laufstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Einstreulager",
+   "flaeche": 129.6,
    "wohnflaeche": null,
    "haus": "MacPherson_Hof",
    "band": "Hausbuch_MacPherson_Hof",
@@ -801,6 +851,26 @@
    "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
   },
   {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Keller",
+   "raum": "Reifekeller",
+   "flaeche": 80.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
+   "gebaeude": "Hofladen mit Käserei",
+   "geschoss": "Keller",
+   "raum": "Kellerlager",
+   "flaeche": 60.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Wirtschaftsgebaeude.py"
+  },
+  {
    "gebaeude": "Blockheizkraftwerk",
    "geschoss": "Erdgeschoss",
    "raum": "Technikraum",
@@ -925,6 +995,26 @@
    "geschoss": "Dachgeschoss",
    "raum": "Abseite Süd",
    "flaeche": 5.4,
+   "wohnflaeche": 0.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Esszimmer",
+   "raum": "Esszimmer",
+   "flaeche": 18.0,
+   "wohnflaeche": 18.0,
+   "haus": "Moenchsufer_54",
+   "band": "Hausbuch_Moenchsufer_54",
+   "plan": "Moenchsufer_54_Grundrisse.py"
+  },
+  {
+   "gebaeude": null,
+   "geschoss": "Proberaum",
+   "raum": "Proberaum",
+   "flaeche": 13.4,
    "wohnflaeche": 0.0,
    "haus": "Moenchsufer_54",
    "band": "Hausbuch_Moenchsufer_54",

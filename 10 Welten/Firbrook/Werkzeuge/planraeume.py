@@ -29,13 +29,18 @@ def band_zu(ordner):
 
 def zeile(z):
     """„Erdgeschoss  Küche  15.1 m²   Wohnfläche  15.1 m²“ oder „Wohnhaus  Erdgeschoss  Stube  39.0 m²“"""
-    m = re.match(r"^(.*?)\s+(\d+(?:\.\d+)?) m²(?:\s+Wohnfläche\s+(\d+(?:\.\d+)?) m²)?\s*$", z)
+    m = re.match(r"^(.*?)\s+(\d+(?:\.\d+)?) m²(?:\s+Wohnfläche\s+(\d+(?:\.\d+)?) m²)?\s*(?:\(.*\))?\s*$", z)   # auch „(Nebenfläche)“
     if not m: return None
     g = re.search(r"\b(" + "|".join(GESCHOSSE) + r")\b", m[1])   # Geschoss steht vor dem Raum, Gebäude davor
-    if not g: return None
-    raum = m[1][g.end():].strip(); geb = m[1][:g.start()].strip()
-    if not raum: return None
-    return {"gebaeude": geb or None, "geschoss": g[1], "raum": re.sub(r"\s{2,}", " ", raum),
+    if g:
+        raum = m[1][g.end():].strip(); geb = m[1][:g.start()].strip(); gs = g[1]
+    else:   # eigene Ebenen der Skripte: „Keller“, „Heuboden“, „Dachkammer“, Anbau „Esszimmer“, Schuppen „Proberaum“ (24.12.2026)
+        sp = [x for x in re.split(r"\s{2,}", m[1].strip()) if x]
+        if len(sp) == 2: geb, gs, raum = "", sp[0], sp[1]
+        elif len(sp) == 3: geb, gs, raum = sp
+        else: return None
+    if not raum or raum.startswith("Wohnfläche"): return None
+    return {"gebaeude": geb or None, "geschoss": gs, "raum": re.sub(r"\s{2,}", " ", raum),
             "flaeche": float(m[2]), "wohnflaeche": float(m[3]) if m[3] else None}
 
 

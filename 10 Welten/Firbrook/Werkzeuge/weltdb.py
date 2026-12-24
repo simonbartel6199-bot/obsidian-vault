@@ -4092,13 +4092,15 @@ def selbst():
         for geb, gs, r, fl, wf in plan:
             if r in ("Treppenloch", "Luftraum"): continue   # keine Räume
             k_ = _rn(r); wo = f"{(geb + ', ') if geb else ''}{gs}"
-            kand = [b_ for b_ in buch if _gleich(k_, b_[0])]
+            kand = [b_ for b_ in buch if _gleich(k_, b_[0])]; sammel = False
+            if not kand:   # „Abseite Nord“ und „Abseite Süd“ stehen im Buch zusammen als „Abseiten“ (Fläche ist die Summe)
+                kand = [b_ for b_ in buch if b_[0] in (k_.split()[0] + "n", k_.split()[0] + "en")]; sammel = bool(kand)
             if kand:
                 genau = [b_ for b_ in kand if _passt(b_[2], geb, gs)] or (kand if len(kand) == 1 else [])
                 for b_ in genau:
                     gefunden.add(b_[1])
                     bf = b_[3]
-                    if bf is not None and all(abs(bf - v) > 0.15 for v in (fl, wf) if v is not None):
+                    if bf is not None and not sammel and all(abs(bf - v) > 0.15 for v in (fl, wf) if v is not None):
                         H(T, f"{band}: {r} ({wo}) im Plan {fl:.1f} m²".replace(".", ",") + (f" (Wohnfläche {wf:.1f} m²)".replace(".", ",") if wf is not None and wf != fl else "") + f", im Buch {bf:.1f} m²".replace(".", ","))
                 if not genau: gefunden.update(b_[1] for b_ in kand)
             elif re.search(r"(?<![\wäöüß])" + re.escape(k_) + r"(?![\wäöüß])", btxt): fehlt_db.append(r)
