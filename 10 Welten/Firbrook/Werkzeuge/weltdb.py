@@ -1966,7 +1966,23 @@ def bautext(i):
     return "\n".join(out)
 
 
-MARKER = ["nich", "dat", "wat", "mer", "e bissel", "gell", "lütt", "schnacken", "plietsch", "kiek", "ebbes", "ajo", "Grumbeere"]   # Projektblatt Dialog 1.2
+def marker():
+    """Marker der Mundart aus dem Projektblatt Dialog, Abschnitt 1.2, Tabelle „| Hochdeutsch | Mundart | … |“: das fette Wort der
+    zweiten Spalte, ohne Fragezeichen (Simon, 24.12.2026: aus dem Projektblatt lesen statt fest im Werkzeug)."""
+    global _MARKER
+    if _MARKER is not None: return _MARKER
+    _MARKER = []; drin = False
+    for z in _lies(os.path.join(ERZ, "Projektblatt_Dialog_Firbrook.md")).split("\n"):
+        if re.match(r"^\|\s*Hochdeutsch\s*\|\s*Mundart\s*\|", z): drin = True; continue
+        if not z.startswith("|"):
+            if drin and z.strip(): break
+            continue
+        if not drin or z.startswith("|---"): continue
+        c = _zellen(z)
+        m = re.search(r"\*\*([^*]+)\*\*", c[1]) if len(c) > 1 else None
+        if m: _MARKER.append(m[1].strip().rstrip("?").strip())
+    return _MARKER
+_MARKER = None
 
 
 def profil_lesen(aliase, eig):
@@ -2002,7 +2018,7 @@ def profil_lesen(aliase, eig):
                 eig.append((p, "kaffee", "schwarz"))
             elif k == "Referenzsatz":
                 rest = text.split("—", 1)[1] if "—" in text else ""
-                for mk in MARKER:
+                for mk in marker():
                     if re.search(r"(?<![\wäöüß])" + re.escape(mk) + r"(?![\wäöüß])", rest): eig.append((p, "marker", mk))
             elif k == "Sprachmuster":
                 eig.append((p, "sprache", "Hochdeutsch ohne Dialekt" if re.search(r"Hochdeutsch, ohne Dialekt", text) else "Firbrooker Einschlag" if "Einschlag" in text else "offen"))

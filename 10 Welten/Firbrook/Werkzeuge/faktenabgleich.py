@@ -704,7 +704,6 @@ NEGATION = re.compile(r"(?i)\b(kein\w*|nicht|nie|statt|sortiert\w* .{0,30}aus|sc
 VOR_NEG = r"(?i)\b(?:kein\w*|nicht|nie|ohne|statt)\s+(?:\S+\s+){0,2}"   # direkt vor dem Gegenstand
 FLEISCH = r"Fleisch|Braten|Steak|Wurst|Würstchen|Bratwurst|Schnitzel|Burger|Speck|Hähnchen|Hühnchen|Schinken|Gulasch|Lamm|Rind\w*|Schwein\w*|Hack\w*"
 FAHREN = re.compile(r"(?i)\b(fährt|fuhr|radelt\w*|steigt auf|schwingt sich auf|tritt in die Pedale|schiebt)\b")
-MUNDART = ["nich", "dat", "wat", "mer", "e bissel", "gell", "lütt", "schnacken", "plietsch", "kiek", "ebbes", "ajo", "Grumbeere"]
 
 
 def alltag(zeilen):
@@ -748,7 +747,8 @@ def alltag(zeilen):
         if not sp or sp not in eig: continue
         e = eig[sp]; ohne = "Hochdeutsch ohne Dialekt" in e.get("sprache", [])
         if not ohne and "Firbrooker Einschlag" not in e.get("sprache", []): continue
-        for mk in MUNDART:
+        import weltdb
+        for mk in weltdb.marker():
             if re.search(r"(?i)(?<![\wäöüß])" + re.escape(mk) + r"(?![\wäöüß])", q):
                 if ohne: out.append((i, f"Stimme: „{mk}“ bei {name(sp)} – laut Vollprofil Hochdeutsch, ohne Dialekt"))
                 elif mk in ("nich", "dat", "wat", "mer") and mk not in e.get("marker", []):
