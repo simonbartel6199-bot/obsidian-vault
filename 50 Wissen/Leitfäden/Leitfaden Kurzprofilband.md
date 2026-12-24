@@ -223,6 +223,20 @@ zweimal erzählt wird, beim zweiten Mal leicht anders.
 
 ---
 
+## 7a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Kurzprofilband liest** (Leitfaden Worldbuilding,
+Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Person** | je Person eine Überschrift `## Vorname Nachname` oder `### Vorname Nachname`, der Name genau wie in ihrer Personenzeile; ein Zusatz steht in Klammern dahinter | Zuordnung des Profils zur Person |
+| **Steckbrief** | Tabelle mit fetten Feldnamen in der ersten Spalte, etwa `\| **Wohnort** \| Wohnung im Kanalviertel; allein \|` | Wohnort, wenn ihn kein anderer Band nennt |
+| **Personen im Text** | Personenzeile (Leitfaden Dokumenttypen, 1.2) | Personen mit Rolle |
+| **Öffnungszeiten** | bei Praxis, Laden oder Betrieb ein Satz mit Wochentagen und Spanne | Öffnungszeiten |
+
+---
+
 ## 8 · Checkliste
 
 - [ ] Steht die Übersichtstabelle vorn, mit Tiefenstufe je Person?
@@ -231,10 +245,11 @@ zweimal erzählt wird, beim zweiten Mal leicht anders.
 - [ ] Ist „Rolle im Gefüge" beantwortet — wozu gibt es diese Person?
 - [ ] Sind gemeinsame Inhalte im Block „Gemeinsam" statt zweimal einzeln?
 - [ ] Verweisen Beruf und Beziehungen auf ihre führenden Dokumente?
-- [ ] Ist jeder Name im Namensregister eingetragen, jahrgangsgeprüft?
+- [ ] Ist jeder Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
 - [ ] Sind veränderliche Merkmale markiert?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Bündelt der Band eine Gruppe statt eines Alphabets?
+- [ ] Heißt jede Überschrift genau wie die Personenzeile der Person? *(Entwurf)*
 
 ---
 
@@ -245,4 +260,4 @@ dass die Welt besser sein darf als die Realität, die Lesearbeit vor dem Schreib
 Zuschnitt nach Gruppen, die drei Tiefenstufen knapp, mittel und voll mit ihren Spannen,
 die Pflicht-Übersichtstabelle mit Stufenangabe, die sieben Kapitel je Person mit
 Umfangsspannen je Stufe, die inhaltsbezogene Trennung zwischen eigenen und gemeinsamen
-Kapiteln bei Paaren und eine Checkliste.
+Kapiteln bei Paaren und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Kurzprofilband liest. *(Entwurf)*

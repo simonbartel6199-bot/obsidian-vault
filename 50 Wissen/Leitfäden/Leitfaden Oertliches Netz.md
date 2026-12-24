@@ -171,6 +171,23 @@ Teilgebiet mit einer Zeile auf den passenden Abschnitt dieses Netzes.
 
 ---
 
+## 8a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem örtlichen Netz liest** (Leitfaden Worldbuilding, Abschnitt 3a).
+Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Verbindung** | Tabellenzeile `\| A ↔ B \| Grund \|` oder mit Stufe `\| A ↔ B \| tragend \| Grund \|`; als Liste `- **A ↔ B** — Grund`; einseitig mit `→`. Die Stufe kann auch aus der Überschrift kommen (Tragend, Vorhanden, Lose) | Verbindung zwischen zwei Personen mit Richtung, Stufe und Grund |
+| **Personen** | mit vollem Namen wie in ihrer Personenzeile; unter der Überschrift `## n · Vorname Nachname` einer Person reicht in deren Abschnitt der Vorname | Zuordnung zur Person |
+| **Ortsbezeichnungen** | Spitznamen für Orte, die die Datenbank kennen soll, stehen im Projektblatt Dialog der Welt | Namen für Orte |
+| **Laufende Späße** | im Kapitel mit „Späße“ oder „Rituale“ im Titel je Spaß `- **Name des Spaßes** Text`, Beteiligte mit Namen im Text | wiederkehrende Gags mit Beteiligten; die Prüfung zählt, wann sie zuletzt vorkamen |
+
+**Gelesen werden nur Personen, die die Datenbank kennt.** Wer im Netz steht, hat seine
+Personenzeile in einem Band.
+
+---
+
 ## 9 · Checkliste
 
 - [ ] Steht die Notation oben, und ist sie die des Projekts?
@@ -183,6 +200,7 @@ Teilgebiet mit einer Zeile auf den passenden Abschnitt dieses Netzes.
 - [ ] Ist jede Person des Netzes im Personenband vorhanden?
 - [ ] Verweist der Personenband je Teilgebiet hierher?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Stehen Verbindungen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
 
 ---
 
@@ -193,4 +211,4 @@ den Grundsatz, dass die Welt besser sein darf als die Realität, die Lesearbeit 
 Schreiben, Umfangsrichtwerte, den Aufbau nach Teilgebieten mit Abschnitten quer durch den
 Ort und nach außen, die projektweit gleiche Notation, die zweispaltige Verbindungstabelle
 mit Richtung und Grund, die Konstellationen als einzigen Fließtextteil, die Arbeitsteilung
-mit dem Personenband und eine Checkliste.
+mit dem Personenband und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das örtliche Netz liest. *(Entwurf)*

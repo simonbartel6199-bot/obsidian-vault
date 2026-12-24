@@ -386,6 +386,25 @@ Eigenschaft belegt** — dann beim Merkmal, nicht als Zitatsammlung.
 
 ---
 
+## 18a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem Vollprofil liest** (Leitfaden Worldbuilding, Abschnitt 3a;
+Leitfaden Personen, A 5). Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Person** | Überschrift `# Vollprofil Vorname Nachname`, der Name genau wie in der Datenbank, mit allen Akzenten | Zuordnung des Profils zur Person |
+| **Steckbrief** | `\| **Geburtsdatum** \| 9. Oktober 2000 (26) \|`, `\| **Wohnort** \| … \|` | Geburtstag, Alter, Wohnort |
+| **Familie** | in Kapitel V je Angehöriger `**Großvater: Vorname Nachname (86).**` | Familie |
+| **Kapitel** | Überschriften `### I · …` bis `### XV · …` mit römischer Zahl | Fundstellen je Kapitel |
+| **Essen, Fortbewegung, Alltag, Eigenheiten** | in Kapitel XI, XIII, XIV und XV jeder Punkt als `**Stichwort.** Text`, als Gruppe `**Gruppe**` mit Liste `- …` oder als Tabelle `\| **Stichwort** \| Text \|`; feste Stichworte: „Was nie“ und „Trinken“ (XI), „Was sie nicht tut“ oder „Was er nicht tut“ (XIII), „Referenzsatz“ und „Sprachmuster“ (XV) | Profil der Figur; der Faktenabgleich prüft Szenen dagegen: was sie nie isst, was sie nicht fährt, ihre Sprache und ihre Marker |
+| **Ausstattung** | in Kapitel XII die Tabelle `\| Gegenstand \| Modell \| Besonderheit \| Standort \|` | Dinge der Figur mit Standort; Szenen werden dagegen geprüft |
+| **Öffnungszeiten** | nur als feste Angabe mit „Öffnungszeit“ oder „Geöffnet ist“ | Öffnungszeiten des Betriebs, den die Figur führt |
+
+**Kleidung** steht im Kleiderschrank der Figur, nicht im Profil (Leitfaden Kleiderschrank).
+
+---
+
 ## 19 · Checkliste
 
 - [ ] Sind alle fünfzehn Kapitel vorhanden, in fester Reihenfolge?
@@ -401,9 +420,11 @@ Eigenschaft belegt** — dann beim Merkmal, nicht als Zitatsammlung.
 - [ ] Enthält Kapitel XV nur Neues, keine Zusammenfassung?
 - [ ] Steht am Ende von Kapitel XV der Stimmenkasten mit allen vier Teilen?
 - [ ] Stimmt das Stimmenbuch mit dem Kasten überein?
-- [ ] Steht der Name im Namensregister, jahrgangsgeprüft?
+- [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft? *(Entwurf)*
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Liegt das Profil zwischen 440 und 600 Zeilen, und wenn nicht, warum?
+- [ ] Heißt die Überschrift genau wie die Person in der Datenbank, und stehen Geburtsdatum und Wohnort im Steckbrief? *(Entwurf)*
+- [ ] Haben die Kapitel XI bis XV die festen Stichworte und Formen aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
 
 ---
 
@@ -416,4 +437,4 @@ Beschreibung von Aussehen und Stil mit Markierung veränderlicher Merkmale, die 
 verbindlichen Persönlichkeitsblöcke samt „Verborgenes" mit Mitwisserangabe, die Verteilung
 von Geld, Wohnen und Freundschaft auf ihre führenden Dokumente, die kurzen Kapitel zu
 Essen, Ausstattung und Fortbewegung, den Alltag nach Tagestypen, die Eigenheiten als
-Kurzfassung fürs Schreiben und eine Checkliste.
+Kurzfassung fürs Schreiben und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Vollprofil liest. *(Entwurf)*

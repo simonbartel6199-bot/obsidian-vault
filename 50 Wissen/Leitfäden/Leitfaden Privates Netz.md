@@ -222,6 +222,23 @@ worüber nicht.
 
 ---
 
+## 8a · In der Weltdatenbank *(Entwurf)*
+
+**Was die Weltdatenbank aus dem privaten Netz liest** (Leitfaden Worldbuilding, Abschnitt 3a).
+Die Formen sind verbindlich.
+
+| Gegenstand | Form | wird in der Datenbank zu |
+|---|---|---|
+| **Verbindung** | Tabellenzeile `\| A ↔ B \| Grund \|` oder mit Stufe `\| A ↔ B \| tragend \| Grund \|`; als Liste `- **A ↔ B** — Grund`; einseitig mit `→`. Die Stufe kann auch aus der Überschrift kommen (Tragend, Vorhanden, Lose) | Verbindung zwischen zwei Personen mit Richtung, Stufe und Grund |
+| **Personen** | mit vollem Namen wie in ihrer Personenzeile; unter der Überschrift `## n · Vorname Nachname` einer Person reicht in deren Abschnitt der Vorname | Zuordnung zur Person |
+| **Spitznamen** | Tabelle `\| Person \| Wie sie genannt wird \| Von wem \| Wer nicht \|`, der Spitzname in „…“ | Spitznamen; der Faktenabgleich meldet einen Spitznamen im falschen Mund und „Sie“ unter Leuten, die sich duzen |
+| **Laufende Späße** | im Kapitel mit „Späße“ oder „Rituale“ im Titel je Spaß `- **Name des Spaßes** Text`, Beteiligte mit Namen im Text | wiederkehrende Gags mit Beteiligten; die Prüfung zählt, wann sie zuletzt vorkamen |
+
+**Gelesen werden nur Personen, die die Datenbank kennt.** Wer im Netz steht, hat seine
+Personenzeile in einem Band.
+
+---
+
 ## 9 · Checkliste
 
 - [ ] Steht die Notation oben, und ist sie die des Projekts?
@@ -234,6 +251,7 @@ worüber nicht.
 - [ ] Hat jede Person im Umfeld einen Verweis und eine Verbindung in die Gruppe?
 - [ ] Ist bei jedem laufenden Spaß vermerkt, wer davon weiß?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Stehen Verbindungen, Spitznamen und Späße in der Form aus dem Abschnitt „In der Weltdatenbank“? *(Entwurf)*
 
 ---
 
@@ -244,4 +262,4 @@ den Grundsatz, dass die Welt besser sein darf als die Realität, die Lesearbeit 
 Schreiben, Zuschnitt und Umfang, die projektweit gleiche Notation, die drei Tiefenstufen
 für Paare bei vollständiger Nennung, die Konstellationen nach tatsächlichem Auftreten,
 Spitznamen als Beziehungsangabe, das Umfeld mit Verweisen, die laufenden Späße mit
-Mitwisserfrage und eine Checkliste.
+Mitwisserfrage und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das private Netz liest. *(Entwurf)*
