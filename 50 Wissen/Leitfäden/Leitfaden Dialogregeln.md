@@ -238,7 +238,7 @@ Faktenabgleich prüft jede Szene dagegen. Die Formen sind verbindlich.
 | Gegenstand | Wo und wie | Prüfung |
 |---|---|---|
 | **Referenzsatz und Marker** | Varianten im Projektblatt Dialog der Welt; je Hauptfigur in Kapitel XV des Vollprofils die Stichworte „Referenzsatz“ (Satz nach `—`) und „Sprachmuster“ (Leitfaden Vollprofil, 18a); die Marker der Regionalfärbung stehen als Liste im Projektblatt, die Datenbank übernimmt sie | Marker im Mund einer Figur, die sie nicht spricht |
-| **Anrede und Spitznamen** | Spitznamen im privaten Netz (Leitfaden Privates Netz, 8a), wer sich duzt, aus den Netzen und dem Projektblatt | Spitzname im falschen Mund, „Sie“ unter Leuten, die sich duzen |
+| **Anrede und Spitznamen** | Spitznamen im privaten Netz (Leitfaden Privates Netz, 8a), wer sich duzt, folgt aus Netz, Familie und gemeinsamer Organisation | Spitzname im falschen Mund, „Sie“ unter Leuten, die sich duzen |
 | **Ortsbezeichnungen** | Tabelle im Projektblatt Dialog: erste Spalte der Ort als Link, zweite der Name fett mit Artikel (`**der Acker**`) | Ortsnamen im Gespräch werden dem Ort zugeordnet |
 | **Wer was wissen kann** | aus Chronik und Nachrichtenprotokoll: wer dabei war, wer eine Nachricht bekam (B1) | Wissen, das eine Figur zu der Zeit noch nicht haben kann |
 | **Schriftliche Kommunikation** | jede Nachricht im Nachrichtenprotokoll mit Absender, Empfänger und Uhrzeit (B6) | Nachrichten, die zu Zeit und Ort der Figuren nicht passen |
