@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Hausbuch Groppenstraße 14
 
 **Zweck:** das Buch des Hauses in der Groppenstraße 14 in der Bunten Reihe: das Grundstück, das Haus mit seinen Räumen, der Garten mit dem Nebenhaus.

@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Zahlenregister
 
 **Zweck:** sammelt die Zahlen der Welt, damit jede Zahl an einer Stelle geprüft werden kann und nichts doppelt oder widersprüchlich angelegt wird.

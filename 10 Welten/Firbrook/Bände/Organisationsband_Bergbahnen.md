@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Organisationsband Bergbahnen Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Buch der Menschen der Dörfer
 
 Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein gemeinsames Buch, weil die einzelnen Dörfer sonst zu klein werden.

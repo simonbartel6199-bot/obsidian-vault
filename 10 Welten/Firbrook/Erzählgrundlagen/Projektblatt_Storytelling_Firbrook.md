@@ -1,3 +1,6 @@
+---
+dokumentart: leitfaden
+---
 # Projektblatt Storytelling Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

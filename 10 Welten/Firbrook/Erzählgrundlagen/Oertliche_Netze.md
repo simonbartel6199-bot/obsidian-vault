@@ -1,3 +1,6 @@
+---
+dokumentart: abgeleitet
+---
 # Örtliche Netze
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

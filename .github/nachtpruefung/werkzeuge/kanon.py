@@ -8,6 +8,8 @@
 Regel: Ordner zuerst, dann Kennzeichnung.
   Welt mit Bände/:   Bände/Vorbildband → vorbild · Bände/* → kanon · Stichworte/**, *.base, Hub-Notiz → abgeleitet ·
                      Plaene/**, Erzählen/**, Handlung/** und alles Übrige → arbeit · Werkzeuge/ wird übergangen
+                     (im Übrigen, z. B. Erzählgrundlagen/, Garderobe/, Geschichten/, Grafiken/, entscheidet eine gesetzte
+                     Eigenschaft dokumentart; register und leitfaden verfeinern kanon in Bände/)
   Welt ohne Bände:   Handlung/**, Erzählen/** → arbeit · alles Übrige (Figuren, Orte, Lore, Hub …) → kanon
   00 Inbox → arbeit · Backup/, Werkzeuge/, 90 Vorlagen/ → nicht eingestuft
 Kennzeichnung: Tag `entwurf`, `status: entwurf` oder „*(Entwurf)*“ in der Überschrift macht ein Kanondokument zur
@@ -17,10 +19,14 @@ Eine vorhandene Eigenschaft `dokumentart`, die der Regel widerspricht, wird geme
 """
 import argparse, collections, datetime as dt, json, os, re, sys
 
-STUFEN = ('kanon', 'entwurf', 'abgeleitet', 'arbeit', 'vorbild')
+STUFEN = ('kanon', 'entwurf', 'register', 'leitfaden', 'abgeleitet', 'arbeit', 'vorbild')
+# register und leitfaden (Regelbuch § 4, 24.12.2026) erkennt keine Ordnerregel: im Ordner Bände/ verfeinern sie kanon
+VERFEINERT = {'kanon': ('register', 'leitfaden')}
 ERKLAERUNG = {
     'kanon': 'maßgeblich – was hier steht, gilt',
     'entwurf': 'Kanondokument im Entwurf – gilt, ist aber noch nicht freigegeben',
+    'register': 'Verzeichnis zum Nachschlagen (Namen, Termine, Chroniken) – gilt wie Kanon, wird fortgeschrieben',
+    'leitfaden': 'Regeln, wie gearbeitet und erzählt wird – gilt für die Arbeit, beschreibt nicht die Welt',
     'abgeleitet': 'aus dem Kanon erzeugt oder zusammengefasst – gilt nur, soweit die Quelle es sagt',
     'arbeit': 'Arbeitsstand: Pläne, Szenen, Entwürfe, Berichte, Werkzeugdaten – kein Kanon',
     'vorbild': 'reale Vorbilder zur Orientierung – ausdrücklich kein Kanon',
@@ -107,6 +113,12 @@ def einstufen_datei(pfad, entwurf_arbeit=False):
         d['stufe'], d['grund'] = 'entwurf', f"{grund}; {d['entwurf']}"
     elif d['entwurf']:
         d['entwurf_ignoriert'] = d['entwurf']; d['entwurf'] = None
+    # Ordner ohne eigene Regel (Auffangregel „alles Übrige → arbeit“): dort entscheidet die gesetzte Eigenschaft
+    # (Einordnung der Dokumentarten, von Simon bestätigt am 24.12.2026)
+    if d['eigenschaft'] in STUFEN and grund.startswith('Welt mit Bänden, Ordner '):
+        d['stufe'], d['grund'] = d['eigenschaft'], f"{grund}; Eigenschaft dokumentart: {d['eigenschaft']}"
+    if d['eigenschaft'] in VERFEINERT.get(stufe, ()):
+        d['stufe'], d['grund'] = d['eigenschaft'], f"{grund}; Eigenschaft dokumentart: {d['eigenschaft']}"
     if d['eigenschaft'] and d['eigenschaft'] != d['stufe']:
         d['widerspruch'] = f"Eigenschaft sagt {d['eigenschaft']}, Ordnerregel sagt {d['stufe']}"
     if d['eigenschaft'] and d['eigenschaft'] not in STUFEN:
@@ -137,11 +149,11 @@ def bericht(ds, bereich, entwurf_arbeit):
     for d in ds:
         p = d['pfad'].split('/')
         welten[p[1] if p[0] == '10 Welten' else p[0]].append(d)
-    z += ['## Übersicht', '', '| Bereich | Kanon | Entwurf | abgeleitet | Arbeit | Vorbild | ohne Eigenschaft | Widersprüche |',
-          '|---|---|---|---|---|---|---|---|']
+    z += ['## Übersicht', '', '| Bereich | Kanon | Entwurf | Register | Leitfaden | abgeleitet | Arbeit | Vorbild | ohne Eigenschaft | Widersprüche |',
+          '|---|---|---|---|---|---|---|---|---|---|']
     for w, xs in sorted(welten.items()):
         c = collections.Counter(x['stufe'] for x in xs)
-        z.append(f"| {w} | {c['kanon']} | {c['entwurf']} | {c['abgeleitet']} | {c['arbeit']} | {c['vorbild']} | "
+        z.append(f"| {w} | {c['kanon']} | {c['entwurf']} | {c['register']} | {c['leitfaden']} | {c['abgeleitet']} | {c['arbeit']} | {c['vorbild']} | "
                  f"{sum(1 for x in xs if x['md'] and not x['eigenschaft'])} | "
                  f"{sum(1 for x in xs if x['widerspruch'])} |")
     z += ['', '## Bedeutung', ''] + [f"- **{k}** – {v}" for k, v in ERKLAERUNG.items()]

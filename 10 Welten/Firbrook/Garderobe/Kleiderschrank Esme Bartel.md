@@ -4,6 +4,7 @@ figur: FB-P-01536
 welt: "[[Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
+dokumentart: kanon
 ---
 # Kleiderschrank Esme Bartel
 

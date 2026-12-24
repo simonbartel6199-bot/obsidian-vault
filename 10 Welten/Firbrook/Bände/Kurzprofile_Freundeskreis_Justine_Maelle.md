@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile Freundeskreis Justine und Maëlle
 
 **Zweck:** die Kurzprofile der Menschen um Justine Charbonneau und Maëlle Thibodeau, die nicht zur Familie gehören: Mira Babineau, Svea Dahl, Clémence Brion, Léa Fortin, Marcella Renault und Silvester Asselin.

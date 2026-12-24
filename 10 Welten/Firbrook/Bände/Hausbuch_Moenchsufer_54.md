@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Hausbuch Mönchsufer 54
 
 **Zweck:** das Buch des Cottages am Mönchsufer 54 in Klosterbrunn: das Grundstück mit dem Ufer, das Haus mit seinen Räumen, der Garten und der Schuppen mit dem Proberaum.

@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile Familie Bartel
 
 **Zweck:** die Kurzprofile der Familie von Simon und Esme Bartel: die Großeltern Gérald und Isabel, die Eltern Damien und Monique.

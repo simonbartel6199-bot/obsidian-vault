@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Gesellschaftsstruktur Firbrook
 
 **Zweck:** die Zahlenseite der Bevölkerung von Stadt und Tal: Einwohner, Alter, Haushalte, Pendeln, wer wo wohnt, wovon man lebt, Herkunft, Wohnen und Generationen.

@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Wirtschaft und Handel
 
 **Zweck:** der Band über das Arbeiten, Herstellen und Verkaufen im Tal: Läden, Handwerk und Manufakturen, Gastgewerbe als Branche, Dienstleistungen, das Gewerbe an der Bahn und an der Isabeaustraße, die Hofläden und die Betriebe der drei Ortsgemeinden. Gäste, Betten und Angebote für Gäste stehen im Themenband Sehenswürdigkeiten und Tourismus, Höfe und Almen im Themenband Land-, Alm- und Forstwirtschaft.

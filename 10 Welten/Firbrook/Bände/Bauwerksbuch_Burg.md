@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Bauwerksbuch · Burg (ST-34)
 
 **Zweck:** das Buch über die Burg auf dem Burghügel. Es greift die baulichen Fakten aus dem Gebäudeführer (ST-34) auf und vertieft sie: wie die Burg wirkt, jedes Gebäude, jedes Geschoss, jeder Raum mit Fenstern, Böden, Wänden, Decken, Einrichtung und Licht, wie man hindurchgeht, wie sie genutzt wird und wie sie entstand.

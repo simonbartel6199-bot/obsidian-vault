@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Bauwerksbuch · ST-07 · Kathedrale St. Nikolaus
 
 **Zweck:** das Buch über die Kathedrale am Hauptplatz. Es vertieft den Eintrag ST-07 im Gebäudeführer, der die baulichen Fakten führt. Bei Widerspruch gilt dieses Buch vor dem Stadtplan.

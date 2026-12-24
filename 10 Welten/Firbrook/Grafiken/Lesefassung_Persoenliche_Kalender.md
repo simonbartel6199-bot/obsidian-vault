@@ -1,3 +1,6 @@
+---
+dokumentart: abgeleitet
+---
 # Lesefassung · Persönliche Terminkalender
 
 Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `Werkzeuge/Grafiken/persoenliche_kalender.py`. Kein Kanon; maßgeblich sind die persönlichen Terminkalender. Überschneidungen sind zulässig, die Geschichte entscheidet.

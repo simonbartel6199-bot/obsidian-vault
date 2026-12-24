@@ -1,3 +1,6 @@
+---
+dokumentart: vorbild
+---
 # Vorbildband
 
 **Zweck:** Der Vorbildband hält zu jedem gestalteten Element der Stadt, das ein Vorbild hat, dieses reale Vorbild fest. Er ist die einzige Stelle, an der reale Orte, Bauwerke und Bräuche genannt werden; im Kanon steht die Stadt, nicht ihre Entstehung. Er ist ein speisendes Register: Er wird vor dem Bauen gelesen, darf Material enthalten, das nie in der Stadt landet, und ein Vorbild bleibt gültig, auch wenn sein Element fertig ist.

@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Organisationsband Bergwacht Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

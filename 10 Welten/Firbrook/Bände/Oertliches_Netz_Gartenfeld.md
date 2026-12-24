@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Örtliches Beziehungsnetz Gartenfeld
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

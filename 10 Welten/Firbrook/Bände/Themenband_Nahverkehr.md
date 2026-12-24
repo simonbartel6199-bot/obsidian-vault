@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Nahverkehr
 
 **Zweck:** der Band über den öffentlichen Nahverkehr der Stadt und ihres Tals — Straßenbahn, Bus, Bahn und Seilbahn, mit dem Verkehrsbetrieb, der alles fährt. Er regelt Netz, Fahrzeuge, Takt, Tarif und wie die Leute fahren. Er regelt nicht die Gebäude (Gebäudeführer: Bahnhof ST-23, Seilbahn ST-46, Betriebshof und Busdepot), nicht die Stadtwerke als Ganzes (Organisationsband Stadtwerke) und nicht das Personal im Einzelnen (Personenband der Stadt, vorgemerkt). Netz und Linienwege stehen im Stadtplan; bei Widerspruch gilt der Stadtplan.

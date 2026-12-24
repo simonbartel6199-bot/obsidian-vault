@@ -122,7 +122,7 @@ def main():
         html_graphics[name]=content
     (dest/'Firbrook_Feuerwehr_Organigramme.html').write_text(build_html(html_graphics),encoding='utf-8')
     lf=['# Lesefassung · Feuerwehr: Ausrückordnung','','Erzeugt von `Werkzeuge/Grafiken/feuerwehr_organigramme.py` (fester Stand, Quelle Fachleitfaden Feuerwehr Firbrook Kap. 2–7 und 13, Organisationsband Feuerwehr Kap. 3, 9 und 12). Kein Kanon. Organigramme in `Grafiken/Feuerwehr/`.','','| Art | Stichwort | Erster Abmarsch | Zweiter Abmarsch / Ergänzung | Führung |','|---|---|---|---|---|']+[f'| {a} | {b} | {c} | {d} | {e} |' for a,b,c,d,e in AAO]+['','LF = Löschfahrzeug nach Stadt- oder Landregelung (Stadt: HLF 20, zweiter Abmarsch LF 10 Ziegler; Land: LF 20 KatS, zweiter Abmarsch LF 10 Allrad). GF = Gruppenführer. Wache Nordwest: 18 Aktive, LF 16 / TLF-WB, Erstangriff im Westen.']
-    (dest.parent/'Lesefassung_Feuerwehr.md').write_text('\n'.join(lf),encoding='utf-8')
+    (dest.parent/'Lesefassung_Feuerwehr.md').write_text('---\ndokumentart: abgeleitet\n---\n' + '\n'.join(lf),encoding='utf-8')
     print('Feuerwehr: 7 SVG, fest.')
 
 if __name__=='__main__': main()

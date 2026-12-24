@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Terminkalender der Stadt Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

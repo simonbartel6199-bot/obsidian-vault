@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Einsatzchronik Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian
 
 **Zweck:** die Kurzprofile der Menschen um Tristan Gallant, Rhiannon und Cilian MacPherson, die nicht zur Familie gehören: Kyle Giguère, Ariane Dufour, Ciannait Cormier, Saoirse Lavoie und Wade Coombs.

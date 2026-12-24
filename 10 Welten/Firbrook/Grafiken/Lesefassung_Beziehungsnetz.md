@@ -1,3 +1,6 @@
+---
+dokumentart: abgeleitet
+---
 # Lesefassung · Beziehungsnetz der sieben
 
 Automatisch erzeugt aus der Übersicht der Paare in `Erzählgrundlagen/Privates_Netz_Firbrook.md` von `Werkzeuge/Grafiken/beziehungsnetz.py`. Kein Kanon; maßgeblich ist das Private Netz. Für Anrede, Rituale, Konstellationen und Unausgesprochenes das Private Netz lesen.

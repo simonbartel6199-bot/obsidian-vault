@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Hausbuch Blandovikastraße 3
 
 **Zweck:** das Buch des Blockhauses an der Blandovikastraße 3 in Glenhaven: das Grundstück, das Haus mit seinen Räumen, der Garten mit Schuppen und Unterstand.

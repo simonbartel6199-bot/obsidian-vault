@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Bauwerksbuch Kloster
 
 **Zweck:** das Buch über das Kloster in Klosterbrunn — Anlage, Kirche, Klausur, Hochschule, Abtshaus und Gärten. Es vertieft den Eintrag ST-30 im Gebäudeführer, der die baulichen Fakten führt.

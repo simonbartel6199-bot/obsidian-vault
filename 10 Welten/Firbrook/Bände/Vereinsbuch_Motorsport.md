@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vereinsbuch Motorsport · Automobilclub Salzpass
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

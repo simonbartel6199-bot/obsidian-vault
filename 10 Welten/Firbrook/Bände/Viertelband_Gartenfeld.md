@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Viertelband Gartenfeld
 
 **Zweck:** der Band über Gartenfeld: Baugeschichte, Straßen und Bebauung, Wahrzeichen, Grün, Verkehr, Einrichtungen, Arbeit, Bewohner, Treffpunkte, Menschen und Nachbarn.

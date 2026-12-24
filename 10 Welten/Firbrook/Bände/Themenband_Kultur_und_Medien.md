@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Kultur und Medien
 
 **Zweck:** der Band über Kultur und Medien im Tal: Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die übrigen kleinen Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen. Eintritt und Führungen für Gäste stehen im Themenband Sehenswürdigkeiten und Tourismus, Schulen im Themenband Bildung, die großen Vereine im Themenband Vereine und Sport.

@@ -49,6 +49,7 @@ besetzung:
 kleidung: "Simon: Slim-Fit-Jeans, Hoodie Shadow Of Intent, Bikerjacke; auf der Wache Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
+dokumentart: kanon
 ---
 # Kapitel 001
 

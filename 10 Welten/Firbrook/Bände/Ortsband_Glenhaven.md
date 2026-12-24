@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Ortsband Glenhaven
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

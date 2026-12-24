@@ -155,7 +155,7 @@ def main():
  lf+=['## Tragende Beziehungen im Einzelnen','']
  for title,asy,w,r,g in DEEP: lf+=[f'### {title}',f'- Asymmetrien: '+'; '.join(f'{l}: {x} stärker als {y}' for l,x,y in asy),f'- Bedürfnisse: {w}',f'- Reibung: {r}',f'- Unausgesprochenes: {g}','']
  lf+=['## Verbindende Nebenfiguren','']+[f'- {n} ({", ".join(ps)}): {d}' for n,ps,d in SIDE]
- (OUT.parent/'Lesefassung_Beziehungsnetz.md').write_text('\n'.join(lf),encoding='utf-8')
+ (OUT.parent/'Lesefassung_Beziehungsnetz.md').write_text('---\ndokumentart: abgeleitet\n---\n' + '\n'.join(lf),encoding='utf-8')
  assert len(EDGES)==21 and len({frozenset(e[:2]) for e in EDGES})==21
  import xml.etree.ElementTree as ET
  for data in diagrams.values():ET.fromstring(data)

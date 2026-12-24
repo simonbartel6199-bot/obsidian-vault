@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Viertelband Klosterbrunn
 
 **Zweck:** der Band über Klosterbrunn: Baugeschichte, Straßen und Bebauung, Wahrzeichen, Grün, Verkehr, Einrichtungen, Arbeit, Bewohner, Treffpunkte, Menschen und Nachbarn.

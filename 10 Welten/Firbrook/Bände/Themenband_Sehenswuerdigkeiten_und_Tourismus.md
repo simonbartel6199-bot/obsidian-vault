@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Sehenswürdigkeiten und Tourismus
 
 **Zweck:** der Band über die Gäste im Tal und das, was sie sehen: die großen Sehenswürdigkeiten, Kur, Gebirge, Ring und Bahn, die Dörfer, Betten und Übernachtungen, Gästebeitrag und Gästekarte, Tourist-Information und Führungen. Hotels und Gasthäuser als Betriebe mit ihren Beschäftigten stehen im Themenband Wirtschaft und Handel, der Weihnachtsmarkt im Themenband Weihnachten und Advent.

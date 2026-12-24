@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Fuhrparkdokument Stadtwerke
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

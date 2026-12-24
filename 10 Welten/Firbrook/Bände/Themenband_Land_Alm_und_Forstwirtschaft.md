@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Land-, Alm- und Forstwirtschaft
 
 **Zweck:** der Band über Höfe, Almen und Wald im Tal: die Höfe der Stadt, die Einzelhöfe, die Ranches von Glenhaven und die Höfe von Neelville; die acht Almen und ihre beiden Genossenschaften; Bergwald, Talwald, Holz und Jagd; Milch, Käse, Fleisch, Wolle, Acker und Garten. Hofläden und Läden stehen im Themenband Wirtschaft und Handel, Pflanzen, Tiere und Schutzgebiete im Natur- und Klimaband, die Forstreviere als Behörden im Themenband Behörden.

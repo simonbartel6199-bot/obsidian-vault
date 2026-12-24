@@ -69,8 +69,9 @@ STOPP = set("""Der Die Das Den Dem Des Ein Eine Einen Einem Einer Er Sie Es Wir 
 
 
 def lies(p):
-    try: return open(p, encoding="utf-8").read()
+    try: t = open(p, encoding="utf-8").read()
     except OSError: return ""
+    return re.sub(r"\A---\ndokumentart: \w+\n---\n", "\n\n\n", t)   # Kopf nur mit der Dokumentart als Leerzeilen (24.12.2026)
 
 
 SATZ = re.compile(r"(?<=[.!?])(?<!\bSt\.)(?<!\bDr\.)(?<!\bNr\.)(?<!\bca\.)(?<!\bbzw\.)(?<!\bz\.)(?<!\bSr\.)(?<!\bHl\.)\s+(?=[A-ZÄÖÜ„])")   # nicht nach „St.“, „Dr.“ …
@@ -121,7 +122,7 @@ def _band(name):
 def hausbuch(ort):
     """(Bandname, Teilwörter) des Haus- oder Wohnungsbuchs, dessen Titel im Ort steht, sonst (None, [])."""
     for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
-        titel = lies(datei).split("\n", 1)[0]
+        titel = next((z for z in lies(datei).split("\n") if z.startswith("# ")), "")
         titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", titel).strip()
         tok = re.findall(r"[\wäöüß]+", titel)
         if tok and all(w.lower() in ort.lower() for w in tok):
@@ -1445,7 +1446,7 @@ def _haus_band(ort):
     band = hausbuch(ort or "")[0]
     if band or not ort: return band
     for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
-        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", lies(datei).split("\n", 1)[0]).split(",")[0].strip()
+        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", next((z for z in lies(datei).split("\n") if z.startswith("# ")), "")).split(",")[0].strip()
         tok = re.findall(r"[\wäöüß]+", titel)
         if tok and all(w.lower() in ort.lower() for w in tok): return os.path.basename(datei)[:-3]
     return None

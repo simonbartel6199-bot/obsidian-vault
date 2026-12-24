@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Örtliches Beziehungsnetz Unterstadt
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

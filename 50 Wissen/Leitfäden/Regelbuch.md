@@ -46,7 +46,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 
 ## 4 · Dokumentarten
 
-1. **Kanon:** die verbindlichen Dokumente (Gebäudeführer, Ortsnamenregister, Geschichte, Stadtband, Pläne, fertige Bände).
+1. **Kanon:** die verbindlichen Dokumente (Gebäudeführer, Geschichte, Stadtbuch, Pläne, fertige Bände). *(Entwurf)*
 2. **Register:** sammelnde und speisende Dokumente (Zahlen, Namen, Orte, Baujahre, Termine, Vorbilder, Ausnahmen, Historische Figuren).
 3. **Arbeitsdokumente:** Sammellisten, Bedarfsprüfungen, Konzepte und Verteilungen. Sie sind nur für die Zusammenarbeit da.
 4. **Kanon verweist nur auf Kanon.** Arbeitsdokumente stehen in keiner Verweiszeile. Ein Verweis steht nur, wenn es ein Kanonziel gibt.
@@ -54,6 +54,8 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 6. **Nicht alles gehört in den Gebäudeführer.** Parks, Wiesen, Friedhöfe und Bäder ohne Bauwerkswert bekommen keinen Eintrag (Aufnahmekriterium im Leitfaden Gebäudeführer).
 7. **Keine Meta-Aussagen zur Entstehung** („eigener Entwurf“, „kein Vorbild“).
 8. **Verweise auf fehlende Gebäudeführer-Einträge:** Entweder es gibt einen Eintrag, dann wird verwiesen, oder es gibt keinen, dann steht nichts davon da. „ohne Gebäudeführer-Eintrag“ wird nicht geschrieben. Verweise auf Ortsnamenregister, Objektplan und Kapitel bleiben. Ausnahme: „noch kein Eintrag“, wenn der Eintrag kommt.
+9. **Leitfäden:** Dokumente mit Regeln für Arbeit und Erzählen (Leitfäden, Fachleitfaden, Dialogregeln, Projektblätter). Sie gelten für die Arbeit und beschreiben nicht die Welt. *(Entwurf)*
+10. **Eigenschaft `dokumentart`:** Jedes Dokument einer Welt trägt im Kopf die Eigenschaft `dokumentart` mit einer von sieben Arten: `kanon`, `entwurf`, `register`, `leitfaden`, `abgeleitet`, `arbeit`, `vorbild`. **Abgeleitet** heißt aus dem Kanon erzeugt (Stichwortnotizen, Übersichten, Lesefassungen); es gilt nur, soweit die Quelle es sagt. Die Weltdatenbank liest die Eigenschaft (Tabelle `dokument`). *(Entwurf)*
 
 ## 5 · Zahlen und Maße
 

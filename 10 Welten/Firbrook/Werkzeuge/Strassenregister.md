@@ -1,3 +1,6 @@
+---
+dokumentart: arbeit
+---
 # Straßenregister Firbrook (Arbeitsregister)
 
 **Zweck:** Arbeitsmittel für Claude, kein Kanon. Es soll Adressen nach der Karte bestimmen, ohne für jedes Gebäude das ganze Kartenskript (rund 7 Minuten) laufen zu lassen. Maßgeblich bleibt die Karte: Wo das Register und die Lage auf der Karte nicht übereinstimmen, gilt die Karte.

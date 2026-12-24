@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Starterfelder · Rennen am Glenhaven Ring
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

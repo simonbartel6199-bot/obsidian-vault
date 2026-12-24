@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Nachrichtenprotokoll Firbrook
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

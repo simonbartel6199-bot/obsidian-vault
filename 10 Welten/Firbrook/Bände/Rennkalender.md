@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Rennkalender
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

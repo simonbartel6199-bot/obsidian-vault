@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Örtliches Beziehungsnetz Neustadt
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

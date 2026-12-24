@@ -4,6 +4,7 @@ figur: FB-P-01551
 welt: "[[Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
+dokumentart: kanon
 ---
 # Kleiderschrank Rhiannon MacPherson
 

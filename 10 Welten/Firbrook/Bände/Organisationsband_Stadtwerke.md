@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Organisationsband Stadtwerke Firbrook
 
 **Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.

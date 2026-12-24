@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Ortsband Candlewick
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

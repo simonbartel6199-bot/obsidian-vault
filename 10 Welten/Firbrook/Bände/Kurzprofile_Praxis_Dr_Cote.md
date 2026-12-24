@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile Praxis Dr. Côté
 
 **Zweck:** die Kurzprofile der Menschen in der Hausarztpraxis von Dr. Valérie Côté im Medizinischen Versorgungszentrum am Aubry-Ring, mit denen Simon Bartel jeden Tag arbeitet: die Ärztin, die Erstkraft, der Empfang und die Auszubildende.

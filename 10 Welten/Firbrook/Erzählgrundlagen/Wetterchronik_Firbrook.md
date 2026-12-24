@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Wetterchronik Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

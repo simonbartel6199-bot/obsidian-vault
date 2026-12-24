@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Fuhrparkdokument MacPherson-Hof
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

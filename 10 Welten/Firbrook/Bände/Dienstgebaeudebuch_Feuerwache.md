@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Dienstgebäudebuch Feuerwache (Hauptwache)
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

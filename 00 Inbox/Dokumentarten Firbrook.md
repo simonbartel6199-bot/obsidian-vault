@@ -3,11 +3,14 @@ typ: arbeitsnotiz
 welt: "[[Firbrook]]"
 datum: 2026-12-24
 dokumentart: arbeit
-tags: [kanonstatus, vorschlag]
+tags: [kanonstatus]
 ---
-# Dokumentarten Firbrook – Vorschlag *(Entwurf)*
+# Dokumentarten Firbrook – bestätigt
 
 *Vorschlag zur Bestätigung durch Simon (Protokoll 16, 24.12.2026: „Die einsortierung passt“). Gesetzt wird die Eigenschaft `dokumentart` erst nach seinem OK. Arten: kanon, entwurf, register, arbeit, abgeleitet, vorbild, leitfaden.*
+
+
+**Bestätigt am 24.12.2026:** Einordnung wie unten; Gesellschaftsstruktur bleibt **kanon** („ist inhaltlich eigentlich Kanon“), Ortsnamenregister **register**; Regelbuch § 4 angepasst. Die Eigenschaft ist in allen 134 Dokumenten gesetzt.
 
 ## Bände (97)
 

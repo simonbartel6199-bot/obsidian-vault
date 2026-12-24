@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Viertelband Fischerwiek
 
 **Zweck:** der Band über die Fischerwiek: Baugeschichte, Straßen und Bebauung, Wahrzeichen, Grün, Verkehr, Einrichtungen, Arbeit, Bewohner, Treffpunkte, Menschen und Nachbarn.

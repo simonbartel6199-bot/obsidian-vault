@@ -4,6 +4,7 @@ figur: FB-P-01545
 welt: "[[Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
+dokumentart: kanon
 ---
 # Kleiderschrank Maëlle Thibodeau
 

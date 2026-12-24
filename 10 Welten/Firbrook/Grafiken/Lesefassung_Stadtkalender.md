@@ -1,3 +1,6 @@
+---
+dokumentart: abgeleitet
+---
 # Lesefassung · Terminkalender der Stadt
 
 Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Grafiken/stadtkalender.py`. Kein Kanon; maßgeblich ist der Terminkalender. Je Termin: Regel — was · Ort.

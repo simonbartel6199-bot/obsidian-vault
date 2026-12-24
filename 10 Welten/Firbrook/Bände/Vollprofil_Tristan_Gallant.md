@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Tristan Gallant
 
 **Zweck:** das Vollprofil von Tristan Gallant (FB-P-01544) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.

@@ -272,9 +272,12 @@ def _fmt(n, h):
     return ""
 
 
+KOPF = "---\ndokumentart: register\n---\n"   # Dokumentart (Simon, 24.12.2026: „definitiv Register“)
+
+
 def register_text(z, alt=False):
     """Register aus dem Vorrat; z = Zähler aus der Datenbank. alt=True: mit den alten Zählern (Probe der Migration)."""
-    zeilen = []; gesehen = set()
+    zeilen = [KOPF.rstrip("\n")]; gesehen = set()
     for b in vorrat()["bloecke"]:
         if "namen" not in b: zeilen.append(b["text"]); continue
         teile = []

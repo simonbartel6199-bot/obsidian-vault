@@ -5,6 +5,7 @@ geschichte: Advent im Tal
 kapitel: 0
 status: entwurf
 tags: [geschichte, einfuehrung]
+dokumentart: kanon
 ---
 # Einführung
 

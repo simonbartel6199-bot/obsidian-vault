@@ -1,3 +1,6 @@
+---
+dokumentart: leitfaden
+---
 # Projektblatt Dialog Firbrook
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

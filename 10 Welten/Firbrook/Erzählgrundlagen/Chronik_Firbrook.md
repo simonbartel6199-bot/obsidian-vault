@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Chronik Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

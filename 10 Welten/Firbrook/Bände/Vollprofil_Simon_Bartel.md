@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Simon Bartel
 
 **Zweck:** das Vollprofil von Simon Bartel (FB-P-00849) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.

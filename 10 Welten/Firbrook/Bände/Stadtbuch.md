@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Stadtbuch Firbrook
 
 **Zweck:** der Kanonband über die Stadt als oberste Ebene der Welt: Steckbrief, Geschichte in Kurzfassung, Struktur, Versorgung, Gefahrenabwehr, Erwerb, Menschen und Beziehungen, dazu die Kapitel des Hauptorts. Weil über der Stadt nichts steht, sind alle Steckbrieffelder Pflicht.

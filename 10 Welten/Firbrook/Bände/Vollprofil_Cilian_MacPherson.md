@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Cilian MacPherson
 
 **Zweck:** das Vollprofil von Cilian MacPherson (FB-P-01556) in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.

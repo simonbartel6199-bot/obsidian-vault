@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile Freundeskreis Simon und Esme
 
 **Zweck:** die Kurzprofile der Menschen um Simon und Esme Bartel, die nicht zur Familie gehören: Frédérique MacRae, Clémence Fournier, Cariad Leone, Cole Bobby, Cailean Iwanow, Kira Pendleton, Stella Julien, Ivi Janssens und Maïka Robin.

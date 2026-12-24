@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Fuhrparkdokument Privatfahrzeuge
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

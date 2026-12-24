@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Weihnachten und Advent
 
 **Zweck:** der Band über die Weihnachtszeit im Tal, vom Fällen der großen Bäume Ende November bis Dreikönig: woher die Bräuche kommen, die Weihnachtsmärkte mit allen Ständen, wie Stadt und Dörfer im Advent aussehen, Lichter, Bräuche, Musik und Kirche, Essen und Trinken, die Tage von Heiligabend bis Dreikönig. Gäste und Betten stehen im Themenband Sehenswürdigkeiten und Tourismus, Gottesdienste im Einzelnen im Themenband Kirchen und Glaube, das Winterturnier im Vereinsbuch.

@@ -1,3 +1,6 @@
+---
+dokumentart: leitfaden
+---
 # Dialogregeln Firbrook
 
 *Arbeitsregeln für Claude, von Claude für sich formuliert: dicht, eine Regel je Zeile. Zusammen mit den [[Regeln_Storytelling_Firbrook|Regeln Storytelling]] der Regelkern; einmal je Sitzung ganz gelesen. Die Werte je Figur und Paar liefert das Szenenpaket ([[Regeln_Storytelling_Firbrook#14 · Vor jeder Szene|Regeln Storytelling, Kapitel 14]]).*

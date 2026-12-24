@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Behörden
 
 **Zweck:** der Band über die Behörden, die für das Tal zuständig sind — die Leitstelle, Gericht, Finanzamt, Arbeit und Soziales, Land und Wald, Straßen und Pässe, Gesundheitsamt und Bund. Er regelt, welche Behörde im Tal sitzt und welche von außerhalb zuständig ist. Die Ämter der Stadt stehen im Organisationsband Stadtverwaltung, die Polizeiinspektion im Organisationsband Polizei.

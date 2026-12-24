@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Gebäudeführer
 
 **Kategorie:** Dokument in Arbeit · wartet auf: alle Einträge

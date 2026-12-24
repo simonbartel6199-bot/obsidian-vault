@@ -1,3 +1,6 @@
+---
+dokumentart: arbeit
+---
 # Stadtband
 
 **Zweck:** der Band über die Stadt als oberste Ebene der Welt — Steckbrief, Geschichte, Struktur, Umland und alles, was die ganze Stadt betrifft. Weil über der Stadt nichts steht, sind alle Steckbrieffelder Pflicht (Leitfaden Ortsband, Abschnitt 3).

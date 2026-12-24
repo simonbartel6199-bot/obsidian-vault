@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Örtliches Beziehungsnetz Glenhaven
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

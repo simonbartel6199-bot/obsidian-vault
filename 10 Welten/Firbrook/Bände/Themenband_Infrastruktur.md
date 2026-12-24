@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Infrastruktur
 
 **Zweck:** der Band über die Netze und Wege der Stadt und ihres Tals — Wasser, Strom, Fernwärme, Abwasser, Straßen, Brücken und Pässe, Güterverkehr, Telefon, Internet und Post. Er regelt, was im Boden, an den Masten und auf den Straßen liegt, wie es über das Jahr läuft und was es für die Leute bedeutet. Er regelt nicht die Stadtwerke als Unternehmen (Organisationsband Stadtwerke), nicht ihre Fahrzeuge (Fuhrparkdokument Stadtwerke), nicht die Ämter der Verwaltung (Organisationsband Stadtverwaltung), nicht den Nahverkehr (Themenband Nahverkehr) und nicht die Gebäude (Gebäudeführer).

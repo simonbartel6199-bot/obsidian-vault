@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Spielpläne
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

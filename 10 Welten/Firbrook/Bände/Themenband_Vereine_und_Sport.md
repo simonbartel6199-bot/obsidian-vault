@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Vereine und Sport
 
 **Zweck:** der Band über den Sport in Firbrook und den Dörfern: die drei Profivereine, die Sportvereine, die Sportstätten und das Sportjahr. Gegliedert nach Sachbereich.

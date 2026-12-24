@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Ortsband Neelville
 
 **Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.

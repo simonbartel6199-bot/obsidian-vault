@@ -64,6 +64,8 @@ Tabellen
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
   ausnahme(nr, abschnitt, element, dokument, regel, grund, datum), ausnahme_anker(nr, anker)   Ausnahmenregister; gedeckt(text)
+  dokument(pfad, name, ordner, dokumentart, quelle)   jedes Dokument der Welt mit seiner Dokumentart (Eigenschaft `dokumentart`;
+           Pläne ohne Eigenschaft nach Regelbuch 4 als kanon über den Ordner); dokumentart(name)
   kennzahl(nr, abschnitt, gegenstand, wert_text, wert, ungefaehr, einheit, fundstelle, band, kern)   Zahlenregister
   Bauform: Eigenschaften gf_von/gf_bis, baujahre, baustil, lage_text, material, dach, geschosse je Bauwerk (Gebäudeführer),
            baustil und gf_absatz je Adresse mit eigenem Absatz; bautext(id) liefert den Kanontext zur Gestalt
@@ -102,6 +104,11 @@ NATUR = "FB-N"
 
 
 def _lies(p):
+    with open(p, encoding="utf-8") as f: t = f.read()
+    return re.sub(r"\A---\ndokumentart: \w+\n---\n", "\n\n\n", t)   # Kopf nur mit der Dokumentart als Leerzeilen (24.12.2026)
+
+
+def _lies_roh(p):
     with open(p, encoding="utf-8") as f: return f.read()
 
 
@@ -186,6 +193,7 @@ def bauen(still=False):
     create table beschriftung(x real, y real, text text);
     create table planmass(ort text, band text, plan text, name text, a text, b text, text text);
     create table planraum(haus text, band text, plan text, gebaeude text, geschoss text, raum text, flaeche real, wohnflaeche real);
+    create table dokument(pfad text, name text, ordner text, dokumentart text, quelle text);
     create table zone(karte text, klasse text, farbe text, ring int, punkte text, xmin real, ymin real, xmax real, ymax real);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
     create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
@@ -703,6 +711,7 @@ def bauen(still=False):
     # Räume der Grundrisspläne (planraeume.py, läuft in alle_notizen.sh; Simon, 23.12.2026: Punkt 4, Teil 2)
     _pr = os.path.join(HIER, "planraeume.json")
     if os.path.exists(_pr):
+        c.executemany("insert into dokument values (?,?,?,?,?)", dokumente_lesen())
         c.executemany("insert into planraum values (?,?,?,?,?,?,?,?)", [(r["haus"], r["band"], r["plan"], r["gebaeude"], r["geschoss"], r["raum"], r["flaeche"], r["wohnflaeche"])
                                                                          for r in json.load(open(_pr, encoding="utf-8"))["raeume"]])
         c.executemany("insert into planmass values (?,?,?,?,?,?,?)", [(m["ort"], m["band"], m["plan"], m["name"], m["a"], m["b"], m["text"])
@@ -1380,11 +1389,39 @@ def zeitleiste_lesen(ding, aliase, eig, bez, dinge, K):
                 belegt.append((k, k + len(a_))); bez.append((i, "betrifft", d, "Geschichtsbuch#Zeitleiste"))
 
 
+ARTEN = ("kanon", "entwurf", "register", "arbeit", "abgeleitet", "vorbild", "leitfaden")
+
+
+def dokumente_lesen():
+    """Jedes Dokument der Welt mit seiner Dokumentart (Simon, 24.12.2026): Markdown mit der Eigenschaft `dokumentart`,
+    die Pläne (Skripte und Grafiken in Plaene/) nach Regelbuch Abschnitt 4 als kanon über den Ordner, Markdown in Werkzeuge/
+    ohne Eigenschaft (Anleitungen, Testfälle, Prüfberichte) als arbeit über den Ordner."""
+    out = []
+    for wurzel, ordner, dateien in os.walk(WELT):
+        rel = os.path.relpath(wurzel, WELT); oben = rel.split(os.sep)[0] if rel != "." else ""
+        if oben.startswith("."): continue
+        for f in dateien:
+            p = os.path.join(rel, f) if rel != "." else f
+            if f.endswith(".md"):
+                da = _frontmatter(_lies_roh(os.path.join(wurzel, f))).get("dokumentart")
+                if not da and oben == "Werkzeuge": out.append((p.replace(os.sep, "/"), f[:-3], oben, "arbeit", "ordner")); continue   # Anleitungen, Testfälle, Prüfberichte
+                out.append((p.replace(os.sep, "/"), f[:-3], oben, da, "eigenschaft" if da else "fehlt"))
+            elif oben == "Plaene" and f.endswith((".py", ".svg", ".png")):
+                out.append((p.replace(os.sep, "/"), os.path.splitext(f)[0], oben, "kanon", "ordner"))
+    return out
+
+
+def dokumentart(name):
+    """Dokumentart eines Dokuments nach Name oder Pfad, z. B. dokumentart("Zahlenregister") → "register"."""
+    r = verbindung().execute("select dokumentart from dokument where name=? or pfad=? or pfad like ?", (name, name, "%/" + name)).fetchone()
+    return r[0] if r else None
+
+
 def raeume_lesen(ding, aliase, eig, bez, dinge, K):
     ziele = {a_: i for a_, i in aliase if not i.startswith(("FB-P", "FB-T", "FB-C", "FB-NA", "FB-K"))}
     for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
         text = _lies(datei); band = os.path.basename(datei)[:-3]
-        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", text.split("\n", 1)[0]).split(",")[0].strip()
+        titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", next((z for z in text.split("\n") if z.startswith("# ")), "")).split(",")[0].strip()
         haus = ziele.get(titel.lower())
         bereich = ""; kap = ""; gesehen = set(); tabelle = []   # tabelle: Räume der Flächentabellen (Kapitel 3)
         def raum(name, fl, ber, besch=""):
@@ -2155,7 +2192,7 @@ def geburtstage():
         wer = None
         band = os.path.basename(f)[:-3]
         if band.startswith("Vollprofil_"):   # Steckbrief: „| **Geburtsdatum** | 9. Oktober 2000 (26) |“
-            kopf = re.match(r"#\s+Vollprofil\s+(.+)", _lies(f))   # Name mit Akzent aus der Überschrift (Maëlle)
+            kopf = re.search(r"^#\s+Vollprofil\s+(.+)", _lies(f), re.M)   # Name mit Akzent aus der Überschrift (Maëlle)
             ids = [i for i in finde(kopf[1].strip() if kopf else band[len("Vollprofil_"):].replace("_", " ")) if i.startswith("FB-P")]
             m = re.search(r"\|\s*\*\*Geburtsdatum\*\*\s*\|\s*(\d{1,2})\. (" + "|".join(_MONATE) + r") (\d{4})", _lies(f), re.I)
             if len(ids) == 1 and m:
@@ -2191,7 +2228,7 @@ def ausstattung():
     if _AUSST is not None: return _AUSST
     _AUSST = []
     for f in sorted(glob.glob(os.path.join(B, "Vollprofil_*.md"))):
-        t = _lies(f); kopf = re.match(r"#\s+Vollprofil\s+(.+)", t)
+        t = _lies(f); kopf = re.search(r"^#\s+Vollprofil\s+(.+)", t, re.M)
         ids = [i for i in finde(kopf[1].strip()) if i.startswith("FB-P")] if kopf else []
         if len(ids) != 1: continue
         teil = re.search(r"^### XII\b.*?$(.*?)(?=^###? |\Z)", t, re.M | re.S)
@@ -3937,6 +3974,10 @@ def selbst():
 
     # 4 · Vollständigkeit
     T = "4 Vollständigkeit"
+    # Dokumentarten (Simon, 24.12.2026): jedes Dokument der Welt trägt `dokumentart` mit einer der sieben Arten
+    for pfad, da in db.execute("select pfad, dokumentart from dokument where quelle != 'ordner' order by pfad"):
+        if not da: H(T, f"Dokument {pfad}: ohne Eigenschaft dokumentart")
+        elif da not in ARTEN: H(T, f"Dokument {pfad}: dokumentart „{da}“ ist keine der Arten {', '.join(ARTEN)}")
     # Alter nur Pflicht bei eigenem Eintrag („**Name (…“ oder „| **Name** |“); nur Erwähnte bekommen eines, wenn die Geschichte es braucht
     # (Simon, 22.12.2026: „Machen wir so“)
     alle_baende = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(B, "*.md")))
@@ -4179,6 +4220,10 @@ if __name__ == "__main__":
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit") and a[k - 1] not in ("--bis", "--seit")) or None
         for zeit, art, text, wie, wer, orte, i in geschichte(name, bis, seit):
             print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
+    elif a[0] == "dokumentart":
+        if len(a) > 1: print(dokumentart(" ".join(a[1:])) or "unbekannt")
+        else:
+            for da, n in verbindung().execute("select coalesce(dokumentart, '(ohne)'), count(*) from dokument group by 1 order by 2 desc"): print(f"{da}: {n}")
     elif a[0] == "zonen":
         if len(a) == 3 and all(re.fullmatch(r"-?[\d.]+", v) for v in a[1:]): print(zonen_an(float(a[1]), float(a[2])) or "keine Fläche")
         else: print(zonen(" ".join(a[1:])))

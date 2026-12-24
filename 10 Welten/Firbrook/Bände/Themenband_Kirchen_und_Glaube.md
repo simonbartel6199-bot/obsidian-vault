@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Kirchen und Glaube
 
 **Zweck:** der Band über die Kirchen, Gemeinden und die Seelsorge in Firbrook und den Dörfern Glenhaven, Neelville und Candlewick. Gegliedert nach Konfession.

@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Motorsportchronik Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

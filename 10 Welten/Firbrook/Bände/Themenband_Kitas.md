@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Kitas
 
 **Zweck:** der Band über die Kindertagesstätten im Tal — die Kitas der Stadt, die Kitas in den Dörfern und die Kitas der Kirchen. Er regelt, welche Kitas es gibt, wer sie trägt und leitet, wie viele Plätze sie haben, wie der Tag und das Jahr dort laufen und wie die Kinder hinkommen. Die Schulen stehen im Themenband Bildung, die Ämter im Organisationsband Stadtverwaltung, die Gemeinden im Themenband Kirchen und Glaube.

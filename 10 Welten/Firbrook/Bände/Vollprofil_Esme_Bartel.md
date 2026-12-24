@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Esme Bartel
 
 **Zweck:** das Vollprofil von Esme Bartel (FB-P-01536) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.

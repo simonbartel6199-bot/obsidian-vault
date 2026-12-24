@@ -4,6 +4,7 @@ figur: FB-P-01544
 welt: "[[Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
+dokumentart: kanon
 ---
 # Kleiderschrank Tristan Gallant
 

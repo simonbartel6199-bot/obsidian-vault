@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Ligaspielpläne 2026/27
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

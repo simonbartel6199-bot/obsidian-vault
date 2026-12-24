@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Stimmenbuch Firbrook
 
 *Die Stimme jeder Figur: [[Vollprofile|Vollprofile]], Kasten am Ende von Kapitel XV · Regeln: [[Dialogregeln_Firbrook|Dialogregeln]] · Sprachen, Referenzsatz und Anrede der Welt: [[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]] · Spitznamen: [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden|Privates Netz, Abschnitt 6]]*

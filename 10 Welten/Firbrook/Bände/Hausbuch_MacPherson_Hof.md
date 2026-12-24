@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Hausbuch MacPherson-Hof
 
 **Zweck:** das Buch der Hofstelle des MacPherson-Hofs: das Grundstück, die beiden Wohnhäuser mit ihren Räumen, Garten und Hofplatz, die Wirtschaftsgebäude und die Maschinen und Fahrzeuge des Hofs.

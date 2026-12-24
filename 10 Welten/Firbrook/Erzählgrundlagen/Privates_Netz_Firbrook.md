@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Privates Netz Firbrook
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

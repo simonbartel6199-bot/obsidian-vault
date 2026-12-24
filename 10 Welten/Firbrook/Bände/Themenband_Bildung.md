@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Themenband Bildung
 
 **Zweck:** der Band über das Lernen im Tal — Grundschulen und Dorfschule, die Agatha-MacCorquodale-Schulen, die berufliche Bildung, die Isla-Hochschule, die Volkshochschule und die Musikschule. Er regelt, welche Schulen es gibt, wer sie trägt und leitet, wie die Kinder und Erwachsenen dorthin kommen und wie das Schuljahr läuft. Die Kitas stehen im Themenband Kitas, die Bibliothek im Themenband Kultur und Medien, die Gebäude im Gebäudeführer und in den Bauwerksbüchern, die Ämter im Organisationsband Stadtverwaltung.

@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Maëlle Thibodeau
 
 **Zweck:** das Vollprofil von Maëlle Thibodeau (FB-P-01545) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.

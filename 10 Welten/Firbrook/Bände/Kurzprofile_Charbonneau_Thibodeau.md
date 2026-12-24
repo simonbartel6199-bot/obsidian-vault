@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile Familien Charbonneau und Thibodeau
 
 **Zweck:** die Kurzprofile der Familien von Justine Charbonneau und Maëlle Thibodeau: Justines Eltern Didier und Odile Charbonneau, Maëlles Eltern Christophe und Véronique Thibodeau und ihr Bruder Maxime Thibodeau.

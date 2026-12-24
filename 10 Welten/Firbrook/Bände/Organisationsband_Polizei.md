@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Organisationsband Polizeiinspektion Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

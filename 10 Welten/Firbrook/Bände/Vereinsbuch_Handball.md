@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vereinsbuch Firbrook HK
 
 ## Gliederung

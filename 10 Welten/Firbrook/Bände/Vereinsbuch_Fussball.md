@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vereinsbuch Firbrook Athletic 1900
 
 ## Gliederung

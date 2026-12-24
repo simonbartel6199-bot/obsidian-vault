@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Rahmenfestlegung
 
 **Zweck:** die sechs Startentscheidungen des Projekts. Sie stehen vor jedem anderen Dokument und berühren alle; eine Änderung hier läuft durch den ganzen Bestand.

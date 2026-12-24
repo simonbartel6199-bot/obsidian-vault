@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Öffentliches Netz Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

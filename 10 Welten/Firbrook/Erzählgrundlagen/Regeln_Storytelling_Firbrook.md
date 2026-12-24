@@ -1,3 +1,6 @@
+---
+dokumentart: leitfaden
+---
 # Regeln Storytelling Firbrook
 
 *Arbeitsregeln für Claude, von Claude für sich formuliert: dicht, eine Regel je Zeile. Zusammen mit den [[Dialogregeln_Firbrook|Dialogregeln]] der Regelkern; einmal je Sitzung ganz gelesen.*

@@ -1,3 +1,6 @@
+---
+dokumentart: abgeleitet
+---
 # Organisationsbände
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

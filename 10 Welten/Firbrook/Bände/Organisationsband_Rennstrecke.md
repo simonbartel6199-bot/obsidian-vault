@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Organisationsband Rennstrecke Firbrook
 
 **Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.

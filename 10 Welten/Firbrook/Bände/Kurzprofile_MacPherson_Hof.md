@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Kurzprofile MacPherson-Hof
 
 **Zweck:** die Kurzprofile der Menschen auf dem MacPherson-Hof um Rhiannon und Cilian MacPherson: die Großeltern Peadar und Nuala, die Eltern Alison und Dónal und Éléonore Lecomte aus dem Hofladen.

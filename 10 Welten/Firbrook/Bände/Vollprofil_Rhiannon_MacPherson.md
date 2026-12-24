@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Rhiannon MacPherson
 
 **Zweck:** das Vollprofil von Rhiannon MacPherson (FB-P-01551) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.

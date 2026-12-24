@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Viertelband Kirchacker
 
 **Zweck:** der Band über Kirchacker: Baugeschichte, Straßen und Bebauung, Wahrzeichen, Grün, Verkehr, Einrichtungen, Arbeit, Bewohner, Treffpunkte, Menschen und Nachbarn.

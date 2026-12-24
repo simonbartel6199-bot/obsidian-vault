@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Namensregister · neutral
 
 **Zweck:** der Vorrat aller Vor- und Nachnamen der Welt, mit der Angabe, wie oft jeder bereits vergeben ist. **Das Register wird erzeugt:** Vorrat und Zähler führt die Weltdatenbank, den Vorrat in `Werkzeuge/namen_vorrat.json`, die Zähler aus den Personen der Bände. Neue Namen werden mit `python3 namen.py vorschlagen` ausgewählt und geprüft und mit `python3 namen.py neu` in den Vorrat aufgenommen, nicht hier eingetragen; das Register schreibt `alle_notizen.sh` bei jedem Lauf neu. Regeln: `Leitfaden Namensregister.md`.

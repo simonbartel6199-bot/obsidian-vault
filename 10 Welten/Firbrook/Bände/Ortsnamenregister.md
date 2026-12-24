@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Ortsnamenregister
 
 **Zweck:** führt alle Ortsnamen der Welt an einer Stelle: Stadt, Dörfer, Weiler, Hütten, Gebirge, Gipfel, Pässe, Seen, Fluss und Bäche. Das Register **führt allein**: Erst wird eingetragen, dann verwendet. Die übrigen Dokumente benutzen die Namen und verweisen hierher.

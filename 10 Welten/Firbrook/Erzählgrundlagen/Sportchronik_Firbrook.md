@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Sportchronik Firbrook
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.

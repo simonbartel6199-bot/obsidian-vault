@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Vollprofil Justine Charbonneau
 
 **Zweck:** das Vollprofil von Justine Charbonneau (FB-P-01540) in fünfzehn Kapiteln: wer sie ist, wie sie lebt, arbeitet, liebt und spricht.

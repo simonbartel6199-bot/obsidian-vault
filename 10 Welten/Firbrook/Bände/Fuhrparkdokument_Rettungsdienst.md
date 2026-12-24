@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Fuhrparkdokument Rettungsdienst
 
 *Organisation: `Bände/Organisationsband_Rettungsdienst.md` · Gebäude: `Bände/Gebaeudefuehrer.md`, ST-55 Rettungswache, DV-04 Feuerwehrhaus Neelville · Folierung: Organisationsband, Kapitel 12*

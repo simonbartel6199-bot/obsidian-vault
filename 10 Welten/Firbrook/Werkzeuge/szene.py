@@ -27,7 +27,10 @@ _T = {}
 
 
 def lies(pfad):
-    if pfad not in _T: _T[pfad] = open(pfad, encoding="utf-8").read() if os.path.exists(pfad) else ""
+    if pfad not in _T:
+        t = open(pfad, encoding="utf-8").read() if os.path.exists(pfad) else ""
+        # Kopf nur mit der Dokumentart (24.12.2026) als Leerzeilen: Zeilennummern bleiben, Leser sehen keinen Kopf
+        _T[pfad] = re.sub(r"\A---\ndokumentart: \w+\n---\n", "\n\n\n", t)
     return _T[pfad]
 
 
@@ -545,7 +548,7 @@ def hausbuch_teil(t, ort):
     """Spielt die Szene in einem Haus mit Hausbuch: die Räume am Ort und was das Hausbuch zur Jahreszeit sagt."""
     out = []
     for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md"))):
-        txt = lies(datei); titel = txt.split("\n", 1)[0].replace("# Hausbuch ", "").strip()
+        txt = lies(datei); titel = next((z for z in txt.split("\n") if z.startswith("# ")), "").replace("# Hausbuch ", "").strip()
         tok = re.findall(r"[\wäöüß]+", titel)
         if not tok or not all(w.lower() in ort.lower() for w in tok): continue
         name = os.path.basename(datei)[:-3]

@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Persönliche Terminkalender
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

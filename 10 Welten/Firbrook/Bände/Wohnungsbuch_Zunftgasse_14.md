@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Wohnungsbuch Zunftgasse 14, Dachgeschoss
 
 **Zweck:** das Buch der Dachwohnung von Esme Bartel in der Zunftgasse 14: das Haus in knappen Zügen, die Lage der Wohnung darin, ihr Grundriss und ihre Räume.

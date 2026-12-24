@@ -1,3 +1,6 @@
+---
+dokumentart: abgeleitet
+---
 # Lesefassung · Feuerwehr: Ausrückordnung
 
 Erzeugt von `Werkzeuge/Grafiken/feuerwehr_organigramme.py` (fester Stand, Quelle Fachleitfaden Feuerwehr Firbrook Kap. 2–7 und 13, Organisationsband Feuerwehr Kap. 3, 9 und 12). Kein Kanon. Organigramme in `Grafiken/Feuerwehr/`.

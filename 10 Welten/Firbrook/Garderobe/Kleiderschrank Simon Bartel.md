@@ -4,6 +4,7 @@ figur: FB-P-00849
 welt: "[[Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
+dokumentart: kanon
 ---
 # Kleiderschrank Simon Bartel
 

@@ -1,3 +1,6 @@
+---
+dokumentart: register
+---
 # Ausnahmenregister
 
 **Zweck:** sammelt jede bewusste Ausnahme von einer Regel oder vom Realismus, damit spätere Durchgänge nicht erneut darüber stolpern. Der Grund ist hier der Inhalt.

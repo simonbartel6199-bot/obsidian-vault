@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Buch der Menschen Firbrooks
 
 Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.

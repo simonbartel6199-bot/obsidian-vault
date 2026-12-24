@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Hausbuch Blandovikastraße 4
 
 **Zweck:** das Buch des Holzcottages an der Blandovikastraße 4 in Glenhaven: das Grundstück, das Haus mit seinen Räumen, der Garten mit Schuppen und Carport.

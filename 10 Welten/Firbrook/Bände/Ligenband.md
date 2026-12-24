@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Ligenband
 
 Die drei Profiligen, in denen die Vereine aus Firbrook spielen: Fußball, Handball und Eishockey.

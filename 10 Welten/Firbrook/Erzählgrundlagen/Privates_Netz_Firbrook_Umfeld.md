@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Privates Netz Firbrook · Umfeld
 
 **Kennzeichnung:** *(offen)* für Ungeklärtes.

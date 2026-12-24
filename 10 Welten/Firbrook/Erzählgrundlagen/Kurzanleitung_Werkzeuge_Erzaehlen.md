@@ -2,6 +2,7 @@
 typ: arbeitsdokument
 welt: "[[Firbrook]]"
 tags: [erzaehlen, werkzeuge]
+dokumentart: leitfaden
 ---
 # Kurzanleitung Werkzeuge beim Erzählen
 

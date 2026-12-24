@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Natur- und Klimaband
 
 **Gebiet:** das ganze Kartenblatt des Stadtplans, 24 × 24 km, mit Firglen (*Gleann a' Ghiuthais*): Sommerweiden, Stadt, Graten, Nationalpark, Sonnenfenster und Warmem Land. Stadtgebiet und Gemarkungen der Dörfer werden in Kapitel 4 als Teilflächen mitgezählt; was jenseits des Blattrands liegt, ist „außerhalb des Kartenblatts“.

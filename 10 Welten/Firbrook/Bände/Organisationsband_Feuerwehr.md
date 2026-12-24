@@ -1,3 +1,6 @@
+---
+dokumentart: kanon
+---
 # Organisationsband Freiwillige Feuerwehr der Stadt
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
