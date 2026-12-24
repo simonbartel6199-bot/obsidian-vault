@@ -64,6 +64,8 @@ Tabellen
   rennergebnis(beginn, serie, lauf, name, platz, kp, klasse, nr, fahrer, person, aus)   bis zur Zeit der Geschichte (motorsport.py)
   saisonplatz(jahr, serie, wertung, platz, name, person, team)   Meister und Platzierte aus dem Tal (Motorsportchronik)
   ausnahme(nr, abschnitt, element, dokument, regel, grund, datum), ausnahme_anker(nr, anker)   Ausnahmenregister; gedeckt(text)
+  leitfaden(name, pfad, zweck, zeilen), leitfaden_abschnitt(…) + leitfaden_fts, leitfaden_form(leitfaden, abschnitt, gegenstand,
+           form, ergebnis), leitfaden_frage(leitfaden, gruppe, frage)   die Leitfäden des Vaults; leitfaden_suche, formen, checkliste
   achse_bezug(achse, von, zu, richtung, text, quelle)   Pfeile der Achsen des öffentlichen Netzes (Dinge „achse“ FB-AC mit
            Feldern feld:…, Beteiligte als beteiligt_an; Fraktionen „fraktion“ FB-FK); achsen([name])
   dokument(pfad, name, ordner, dokumentart, quelle)   jedes Dokument der Welt mit seiner Dokumentart (Eigenschaft `dokumentart`;
@@ -91,6 +93,7 @@ import collections, datetime as dt, glob, json, math, os, re, sqlite3, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
+LF = os.path.join(os.path.dirname(os.path.dirname(WELT)), "50 Wissen", "Leitfäden")   # Leitfäden des Vaults (Simon, 24.12.2026)
 B = os.path.join(WELT, "Bände")
 ERZ = os.path.join(WELT, "Erzählgrundlagen")
 STW = os.path.join(WELT, "Stichworte")
@@ -171,6 +174,54 @@ def _abschnitte(band, text):
     return out
 
 
+def leitfaeden_lesen():
+    """Leitfäden aus `50 Wissen/Leitfäden/`: (leitfaden, leitfaden_abschnitt, leitfaden_form, leitfaden_frage).
+    Formen: Tabellenzeilen mit drei Spalten in Abschnitten, deren Überschrift „Weltdatenbank“ enthält; Fragen: Zeilen „- [ ] …“
+    und „☐ …“ mit der Überschrift darüber als Gruppe."""
+    lf, la, lform, lfrage = [], [], [], []; nr = 0
+    for pfad in sorted(glob.glob(os.path.join(LF, "*.md"))):
+        name = os.path.basename(pfad)[:-3]; text = _lies_roh(pfad); z_ = text.split("\n")
+        zweck = next((re.sub(r"^\*\*Zweck[^*]*:\*\*\s*", "", z).strip() for z in z_ if z.startswith("**Zweck")), "")
+        lf.append((name, os.path.relpath(pfad, os.path.dirname(LF)), zweck[:500], len(z_)))
+        for a in _abschnitte(name, text):
+            nr += 1; la.append((nr,) + a)
+        kopf = name; db_teil = False
+        for z in z_:
+            h = re.match(r"^(#{2,4})\s+(.+?)\s*$", z)
+            if h:
+                kopf = h[2]
+                if len(h[1]) == 2 or "Weltdatenbank" in h[2]: db_teil = "Weltdatenbank" in h[2]
+                continue
+            if db_teil and z.startswith("|") and not z.startswith("|---"):
+                c = [x.strip() for x in _zellen(z)]; c[:1] = [re.sub(r"^\*\*(.+?)\*\*$", r"\1", c[0])] if c else []
+                if len(c) == 3 and c[0] not in ("Gegenstand", "Dokument", "Plan", "Teil", "Bereich", "Regel", "Art"):
+                    lform.append((name, kopf, c[0], c[1], c[2]))
+            m = re.match(r"^\s*(?:- \[ \]|☐)\s+(.+?)\s*$", z)
+            if m: lfrage.append((name, kopf, m[1]))
+    return lf, la, lform, lfrage
+
+
+def leitfaden_suche(woerter, n=10):
+    """Volltextsuche in den Leitfäden: [(leitfaden, anker, zeile, ausschnitt)]."""
+    q = " ".join(f'"{w}"' for w in re.findall(r"[\wÄÖÜäöüß-]+", woerter))
+    if not q: return []
+    return verbindung().execute("select a.leitfaden, a.anker, a.von, snippet(leitfaden_fts, 0, '»', '«', ' … ', 18) from leitfaden_fts f "
+                                "join leitfaden_abschnitt a on a.nr=f.rowid where leitfaden_fts match ? order by rank limit ?", (q, n)).fetchall()
+
+
+def formen(typ):
+    """Formen, in denen die Datenbank einen Dokumenttyp liest (Abschnitt „In der Weltdatenbank“ seines Leitfadens):
+    [(leitfaden, gegenstand, form, ergebnis)]."""
+    return verbindung().execute("select leitfaden, gegenstand, form, ergebnis from leitfaden_form where lower(leitfaden) like ? order by rowid",
+                                (f"%{typ.lower()}%",)).fetchall()
+
+
+def checkliste(typ):
+    """Fragen der Checklisten eines Leitfadens: [(leitfaden, gruppe, frage)]."""
+    return verbindung().execute("select leitfaden, gruppe, frage from leitfaden_frage where lower(leitfaden) like ? order by rowid",
+                                (f"%{typ.lower()}%",)).fetchall()
+
+
 def bauen(still=False):
     t0 = dt.datetime.now()
     os.makedirs(os.path.dirname(DB), exist_ok=True)
@@ -197,6 +248,11 @@ def bauen(still=False):
     create table planmass(ort text, band text, plan text, name text, a text, b text, text text);
     create table planraum(haus text, band text, plan text, gebaeude text, geschoss text, raum text, flaeche real, wohnflaeche real);
     create table dokument(pfad text, name text, ordner text, dokumentart text, quelle text);
+    create table leitfaden(name text, pfad text, zweck text, zeilen int);
+    create table leitfaden_abschnitt(nr integer primary key, leitfaden text, anker text, ebene int, von int, bis int, text text);
+    create virtual table leitfaden_fts using fts5(text, content='leitfaden_abschnitt', content_rowid='nr', tokenize='unicode61 remove_diacritics 2');
+    create table leitfaden_form(leitfaden text, abschnitt text, gegenstand text, form text, ergebnis text);
+    create table leitfaden_frage(leitfaden text, gruppe text, frage text);
     create table zone(karte text, klasse text, farbe text, ring int, punkte text, xmin real, ymin real, xmax real, ymax real);
     create table termin_tag(id text, datum text, uhrzeit text, ort text);
     create table spiel(liga text, spieltag int, datum text, zeit text, heim text, gast text, tore_heim int, tore_gast int, vermerk text);
@@ -473,6 +529,15 @@ def bauen(still=False):
             nr += 1; abschn.append((nr,) + a)
     c.executemany("insert into abschnitt values (?,?,?,?,?,?,?)", abschn)
     c.execute("insert into abschnitt_fts(abschnitt_fts) values('rebuild')")
+
+    # Leitfäden des Vaults (Simon, 24.12.2026: „Wir binden die Leitfäden in die Firbrooker Datenbank ein“): eigene Tabellen,
+    # damit ihre neutralen Beispiele nicht in die Prüfungen der Welt geraten
+    lf, la, lform, lfrage = leitfaeden_lesen()
+    c.executemany("insert into leitfaden values (?,?,?,?)", lf)
+    c.executemany("insert into leitfaden_abschnitt values (?,?,?,?,?,?,?)", la)
+    c.execute("insert into leitfaden_fts(leitfaden_fts) values('rebuild')")
+    c.executemany("insert into leitfaden_form values (?,?,?,?,?)", lform)
+    c.executemany("insert into leitfaden_frage values (?,?,?)", lfrage)
 
     # Fundstellen: Namen und mehrwortige Aliase in den Zeilen der Bände (nicht der Erzählgrundlagen)
     namen = {}
@@ -3669,7 +3734,8 @@ def _veraltet():
     quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
               glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
               [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json"), os.path.join(HIER, "planraeume.json")] + \
-              [os.path.join(WELT, "Plaene", f) for f in ("Gesteinskarte.svg", "Lawinenkarte.svg", "Schutzgebietskarte.svg")]
+              [os.path.join(WELT, "Plaene", f) for f in ("Gesteinskarte.svg", "Lawinenkarte.svg", "Schutzgebietskarte.svg")] + \
+              glob.glob(os.path.join(LF, "*.md"))
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -4004,7 +4070,7 @@ GEDECKT = []   # [(befund, [(nr, abschnitt, element)])] aus dem letzten pruefen(
 
 LEER_ERLAUBT = {"rennergebnis": "erst gefüllt, wenn bis zur Zeit der Geschichte ein Rennen gelaufen ist"}
 FARBE_LEER = {"Reisemobil", "Enyaq", "Rafale", "Gimli", "Bonneville"}   # Simon, 22.12.2026: „Wir lasses es leer“
-FTS = ("abschnitt_fts",)
+FTS = ("abschnitt_fts", "leitfaden_fts")
 SAMMEL = re.compile(r"^(?:Wohngebiet\b|Die |Das |Der )|(?:hütten|häuser|gassen|höfe|almen|viertel|straße|gasse|weg)\b|\b(?:Candlewick|Neelville|Glenhaven)\b")
 ABSCHNITT_ARBEIT = ("Bei den Stadtwerken", "Motorsport")   # Abschnitte des Buchs der Menschen nach Arbeitsplatz: Wohnort nicht Pflicht
 
@@ -4097,6 +4163,10 @@ def selbst():
 
     # 4 · Vollständigkeit
     T = "4 Vollständigkeit"
+    # Leitfäden: jeder Leitfaden eines Dokumenttyps hat einen Abschnitt zur Weltdatenbank (Regelwerke, Aufbau Punkt 6)
+    for (n,) in db.execute("select name from leitfaden l where name not in ('Leitfäden', 'Regelbuch', 'Leitfaden Regelwerke') and not exists("
+                           "select 1 from leitfaden_abschnitt a where a.leitfaden=l.name and a.anker like '%Weltdatenbank%')"):
+        H(T, f"{n}: kein Abschnitt zur Weltdatenbank")
     for (i, n) in db.execute("select id, name from ding d where art='achse' and not exists(select 1 from beziehung b where b.zu=d.id and b.art='beteiligt_an')"):
         H(T, f"Öffentliches Netz, Achse {n[:60]}: keine Beteiligten in der Datenbank")
     # Dokumentarten (Simon, 24.12.2026): jedes Dokument der Welt trägt `dokumentart` mit einer der sieben Arten
@@ -4345,6 +4415,12 @@ if __name__ == "__main__":
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--bis", "--seit") and a[k - 1] not in ("--bis", "--seit")) or None
         for zeit, art, text, wie, wer, orte, i in geschichte(name, bis, seit):
             print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
+    elif a[0] == "leitfaden":
+        for lf_, anker, z, snip in leitfaden_suche(" ".join(a[1:])): print(f"[[{lf_}#{anker}]] (Z. {z}): {snip.replace(chr(10), ' ')}")
+    elif a[0] == "formen":
+        for lf_, g, f_, e in formen(" ".join(a[1:])): print(f"{lf_} · {g}: {f_} → {e}")
+    elif a[0] == "checkliste":
+        for lf_, g, f_ in checkliste(" ".join(a[1:])): print(f"{lf_} · {g}: {f_}")
     elif a[0] == "achsen":
         for kenn, titel, ebene, bet in achsen(" ".join(a[1:]) or None):
             print(f"{kenn} · {titel} ({ebene}) · {', '.join(bet) or '–'}")
