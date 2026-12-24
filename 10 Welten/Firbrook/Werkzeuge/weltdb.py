@@ -4042,9 +4042,12 @@ def selbst():
     # 8 · Karten (Simon, 23.12.2026: Punkt 4): Orte in Lawinenstrichen und in der Kernzone des Nationalparks laut Themenkarten,
     # wenn ihre Notiz und ihre Fundstellen das nicht ansprechen
     T = "8 Karten"
+    try: BESTAETIGT = json.load(open(os.path.join(HIER, "karten_bestaetigt.json"), encoding="utf-8"))["orte"]
+    except Exception: BESTAETIGT = {}
     PRUEF = (("Anrissgebiet", r"lawin|spaltkeil|anriss"), ("Sturzbahn", r"lawin|spaltkeil|sturzbahn"), ("Nationalpark, Kernzone", r"kernzone|nationalpark"))
     for i, n, art, x_, y_ in db.execute("select d.id, d.name, d.art, avg(l.x), avg(l.y) from ding d join lage l on l.id=d.id "
                                         "where d.art in ('bauwerk','hof','adresse','betrieb','dorf','platz','teilgebiet') group by d.id"):
+        if n.split(" (")[0] in BESTAETIGT: continue   # Lage von Simon bestätigt (karten_bestaetigt.json)
         treffer = [(kl, rx) for k_, kl in zonen_an(x_, y_) for w, rx in PRUEF if kl.startswith(w)]
         if not treffer: continue
         txt = " ".join(str(v) for (v,) in db.execute("select wert from eigenschaft where id=?", (i,))).lower()
