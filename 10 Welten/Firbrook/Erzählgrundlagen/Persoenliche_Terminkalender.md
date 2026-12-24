@@ -41,7 +41,7 @@ dokumentart: register
 
 **Freitag, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich** · Rettungswache am Krankenhaus · Malteser Rettungsdienst · *formelbasiert* · [[Organisationsband_Rettungsdienst#4 · Standorte|Organisationsband Rettungsdienst, Kap. 4]]
 
-**Sonntag 10:30 Uhr — Gottesdienst, mit der Gibson in der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 **Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Simon kocht** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · mit Cailean Iwanow · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 

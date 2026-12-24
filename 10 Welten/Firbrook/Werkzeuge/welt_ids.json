@@ -1990,6 +1990,7 @@
 "FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Feuerwehrfest": "FB-T-00323",
 "FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Gemeinsame Übung beider Wachen": "FB-T-00317",
 "FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Glühweinstand": "FB-T-00328",
+"FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Gottesdienst, am Schlagzeug der Band": "FB-T-00369",
 "FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Gottesdienst, mit der Gibson in der Band": "FB-T-00320",
 "FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Jahreshauptversammlung": "FB-T-00327",
 "FB-T|Persoenliche_Terminkalender.md|Simon Bartel|Jahreshauptübung": "FB-T-00324",
@@ -2354,7 +2355,7 @@
 "FB-V|turmverein": "FB-V-00015",
 "FB-V|tv firbrook 1848": "FB-V-00001"
 },
-"stand": "2026-12-24",
+"stand": "2026-12-25",
 "zaehler": {
 "FB-A": 236,
 "FB-AC": 40,
@@ -2374,7 +2375,7 @@
 "FB-O": 17,
 "FB-R": 356,
 "FB-S": 137,
-"FB-T": 368,
+"FB-T": 369,
 "FB-TM": 129,
 "FB-V": 32
 }
