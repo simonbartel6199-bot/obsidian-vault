@@ -14,7 +14,7 @@ aus bestehenden Projekten.
 
 ---
 
-## 0a · Kurzablauf *(Entwurf)*
+## 0a · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -861,7 +861,7 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Eine Welt ist arbeitsfähig, wenn die sechs Entscheidungen festgehalten sind, Pflichtkern
 und Pflichtregister stehen, ihre Datenbank gebaut ist und ohne Fehler prüft und die

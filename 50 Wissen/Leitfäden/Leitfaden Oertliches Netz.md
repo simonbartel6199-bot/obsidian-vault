@@ -61,7 +61,7 @@ aber sie sind die Ausnahme und nicht der Grundton.
 **Was vorher feststehen muss:** die benannten Personen des Ortes. **Das Netz entsteht
 nach dem Personenband**, nicht davor — es verbindet, was es gibt.
 
-**In großen Städten** *(Entwurf)* (ab rund 100.000 Einwohnern) entsteht das örtliche Netz erst ganz
+**In großen Städten** (ab rund 100.000 Einwohnern) entsteht das örtliche Netz erst ganz
 am Schluss, für die ganze Stadt: vor allem Entscheidungsträger und kirchliche
 Organisationen, daneben kleinere Querverbindungen quer durch die Stadt. Die Verweiszeilen
 im Menschenkapitel der Stadtteilbände sind seine Vormerkungen.

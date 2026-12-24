@@ -482,7 +482,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ---
 
-## 19b · Große Städte *(Entwurf)*
+## 19b · Große Städte
 
 **Große Stadt:** ab rund 100.000 Einwohnern, unabhängig von der Zahl der Viertel.
 

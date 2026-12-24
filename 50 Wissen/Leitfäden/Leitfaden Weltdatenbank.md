@@ -25,7 +25,7 @@ und Tabellen ist die `README.md` dieses Ordners.
 | **Bei einer Änderung am Werkzeug** | erst in einer Kopie des Vaults (Abschnitt 9), Stand vorher und nachher vergleichen, dann übernehmen |
 | **Bei einer neuen Welt** | Abschnitt 8, vor dem ersten Band |
 
-**Wer entscheidet** *(Entwurf)* (Regelbuch, Abschnitte 1 und 3):
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
 
 | Wer | Was |
 |---|---|
@@ -263,7 +263,7 @@ selben Zug angeglichen.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Die Datenbank ist in Ordnung, wenn sie aus dem aktuellen Stand gebaut ist, ihre
 Selbstprüfung ohne Fehler läuft, jeder neue Hinweis geprüft ist und die Werkzeugtests wie

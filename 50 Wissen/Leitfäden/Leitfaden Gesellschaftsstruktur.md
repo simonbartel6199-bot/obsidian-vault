@@ -243,7 +243,7 @@ Sorge oder Hoffnung auftaucht.
 
 ---
 
-## 10b · Große Städte *(Entwurf)*
+## 10b · Große Städte
 
 **Große Stadt:** ab rund 100.000 Einwohnern, unabhängig von der Zahl der Viertel.
 

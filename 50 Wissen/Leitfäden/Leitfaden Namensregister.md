@@ -196,7 +196,7 @@ mit `vorschlagen`, `pruefen` und `neu`; das Register schreibt `alle_notizen.sh`.
 
 ---
 
-### Arbeitsnamen, Straßen und Haltestellen in großen Städten *(Entwurf)*
+### Arbeitsnamen, Straßen und Haltestellen in großen Städten
 
 **Große Stadt:** ab rund 100.000 Einwohnern, unabhängig von der Zahl der Viertel.
 

@@ -6,7 +6,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 1. Prüfen, ob es schon festgelegt ist — mit der Weltdatenbank (2.1)
 2. Detailleitfaden und betroffene Dokumente neu lesen (2.2)

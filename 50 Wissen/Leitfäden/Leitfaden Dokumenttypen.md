@@ -21,7 +21,7 @@ verweisen darauf, statt sie zu wiederholen.
 
 ---
 
-## 0a · Kurzablauf *(Entwurf)*
+## 0a · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -41,7 +41,7 @@ verweisen darauf, statt sie zu wiederholen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt für jeden Dokumenttyp; was er für einen
@@ -896,7 +896,7 @@ neuen Eintrag mit neuem Datum.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Dokument ist richtig angelegt, wenn sein Typ aus dem Wegweiser stammt, es die
 gemeinsamen Bausteine trägt, sein Detailleitfaden befolgt ist und die Selbstprüfung der
