@@ -15,7 +15,7 @@ Ordner: `50 Wissen/Leitfäden/`
 
 ## Aufbau der Welt
 - [[Leitfaden Worldbuilding]]
-- [[Leitfaden Weltdatenbank]] *(Entwurf)* – Aufbau, Bau, Abfragen und Prüfung der Weltdatenbank jeder Welt
+- [[Leitfaden Weltdatenbank]] – Aufbau, Bau, Abfragen und Prüfung der Weltdatenbank jeder Welt
 - [[Leitfaden Register und Chroniken]]
 - [[Leitfaden Namensregister]]
 - [[Leitfaden Regelwerke]]
