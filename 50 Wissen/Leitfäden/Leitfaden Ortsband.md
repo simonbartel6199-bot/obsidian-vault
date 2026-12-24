@@ -15,7 +15,7 @@ Organisationen (eigene Leitfäden), Personen (Leitfaden Personen) und die Pläne
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -36,7 +36,7 @@ Organisationen (eigene Leitfäden), Personen (Leitfaden Personen) und die Pläne
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -684,7 +684,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Der Ortsband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in seiner
 Umfangsspanne liegt oder die Abweichung begründet ist, die Register nachgezogen sind,

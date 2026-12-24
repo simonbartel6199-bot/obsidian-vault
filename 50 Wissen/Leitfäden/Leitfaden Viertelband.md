@@ -16,7 +16,7 @@ und Wandel.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -36,7 +36,7 @@ und Wandel.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -326,8 +326,9 @@ Geschäftsstraße bündelt oder verteilt.
 **Personen nur bei inhabergeführten Betrieben.** Der alteingesessene Bäcker bekommt einen
 Namen, die Filiale einer Kette nicht.
 
-**Öffnungszeiten in Stichworten**, nicht als Tabelle: „mittags zu", „sonntags geöffnet",
-„nach der Frühschicht voll".
+**Öffnungszeiten in der Form der Weltdatenbank** (Abschnitt 19a), nicht als Tabelle:
+Wochentage und Spanne, etwa „Montag bis Samstag von 7 bis 18 Uhr“. Stichworte wie
+„mittags zu“ oder „nach der Frühschicht voll“ kommen dazu.
 
 **Welche dieser Orte Treffpunkt sind, steht in Kapitel 12.**
 
@@ -504,7 +505,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Der Viertelband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in seiner
 Umfangsspanne liegt oder die Abweichung begründet ist, die Register nachgezogen sind,
