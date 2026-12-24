@@ -18,7 +18,7 @@ verweisen darauf.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -38,7 +38,7 @@ verweisen darauf.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -274,7 +274,7 @@ zugeordnet wird.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Die Gesellschaftsstruktur ist fertig, wenn jedes Kapitel freigegeben ist, jede Summe
 gerechnet ist, jede geteilte Zahl im Zahlenregister steht und mit den anderen Bänden

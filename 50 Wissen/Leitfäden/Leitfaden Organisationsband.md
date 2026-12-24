@@ -19,7 +19,7 @@ Organisationsband die Aufstellung.
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -40,7 +40,7 @@ Organisationsband die Aufstellung.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -253,7 +253,8 @@ Schwerpunkt · **typische Beladung in Stichworten**.
 Höhe, Industrie, Entfernungen, Sonderobjekte. Ohne diesen Absatz ist die Liste eine
 Behauptung.
 
-**Ab drei Standorten** wandert die Verteilung in ein eigenes Verteilungsdokument; hier
+**Ab drei Standorten** wandert die Verteilung in ein eigenes Verteilungsdokument, ein Register
+(Regelbuch 4.2); hier
 bleiben Summen und Verweis.
 
 ---
@@ -477,7 +478,7 @@ Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Der Organisationsband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in
 seiner Umfangsspanne liegt oder die Abweichung begründet ist, Dienstgebäudebuch,

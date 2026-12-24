@@ -48,8 +48,8 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 ## 4 · Dokumentarten
 
 1. **Kanon:** die verbindlichen Dokumente (Gebäudeführer, Geschichte, Stadtbuch, Pläne, fertige Bände).
-2. **Register:** sammelnde und speisende Dokumente (Zahlen, Namen, Orte, Baujahre, Termine, Vorbilder, Ausnahmen, Historische Figuren).
-3. **Arbeitsdokumente:** Sammellisten, Bedarfsprüfungen, Konzepte und Verteilungen. Sie sind nur für die Zusammenarbeit da.
+2. **Register:** sammelnde und speisende Dokumente (Zahlen, Namen, Orte, Baujahre, Termine, Vorbilder, Ausnahmen, Historische Figuren, die Verteilung der Ausstattung einer Organisation).
+3. **Arbeitsdokumente:** Sammellisten, Bedarfsprüfungen, Konzepte und Verteilungen, außer der Verteilung der Ausstattung (Register). Sie sind nur für die Zusammenarbeit da.
 4. **Kanon verweist nur auf Kanon.** Arbeitsdokumente stehen in keiner Verweiszeile. Ein Verweis steht nur, wenn es ein Kanonziel gibt.
 5. **Ausnahmen vom Kanon** stehen im Ausnahmenregister, einem Mittelding zwischen Arbeits- und Kanondokument. Workflow-Entscheidungen stehen nur im Regelbuch, nicht im Ausnahmenregister.
 6. **Nicht alles gehört in den Gebäudeführer.** Parks, Wiesen, Friedhöfe und Bäder ohne Bauwerkswert bekommen keinen Eintrag (Aufnahmekriterium im Leitfaden Gebäudeführer).

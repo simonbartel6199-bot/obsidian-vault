@@ -14,7 +14,7 @@ Storytelling**, B8) und wie Fachleute sprechen (**Leitfaden Dialogregeln**, B4).
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -34,7 +34,7 @@ Storytelling**, B8) und wie Fachleute sprechen (**Leitfaden Dialogregeln**, B4).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -196,7 +196,7 @@ eine Prüfung in der Datenbank, und die Projektfassung nennt sie.
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Ein Fachleitfaden ist fertig, wenn er freigegeben ist, jede Zahl und jeder Wortlaut
 mit der Vorschrift übereinstimmt, die Projektfassung im fachlichen Kern wortgleich mit

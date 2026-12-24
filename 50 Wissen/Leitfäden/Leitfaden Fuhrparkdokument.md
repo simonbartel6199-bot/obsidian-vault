@@ -1,4 +1,4 @@
-# Leitfaden Fuhrparkdokument *(Entwurf)*
+# Leitfaden Fuhrparkdokument
 
 **Zweck dieses Dokuments:** festlegen, wie das Dokument über die Fahrzeuge einer Organisation aufgebaut ist, was je Fahrzeug darin steht und wie es mit Organisationsband, Dienstgebäudebuch und Designdateien zusammenhängt.
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 0 · Kurzablauf *(Entwurf)*
+## 0 · Kurzablauf
 
 | Schritt | Was |
 |---|---|
@@ -28,7 +28,7 @@
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+## Grundsatz · Die Welt ist besser als die Realität
 
 **Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
 Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
@@ -38,7 +38,8 @@ zu ihrer Aufgabe. Ein altes Fahrzeug ist ein gepflegtes altes Fahrzeug; es bleib
 regulär im Dienst, solange es seine Aufgabe erfüllt.
 
 **Fachliche Richtigkeit bleibt:** Normen, Maße, Massen, Leistungen und Kennzahlen stimmen
-mit der Wirklichkeit überein; jede technische Angabe hat eine Quelle.
+mit der Wirklichkeit überein; jede technische Angabe stammt aus Herstellerdaten.
+Quellen werden nicht aufgeschrieben.
 
 **Reibung ist erlaubt, wenn sie einen Grund hat:** ein Fahrzeug, das knapp durch ein Tor
 passt, eine Beschaffung, die auf sich warten lässt.
@@ -164,7 +165,7 @@ mit ihrer Gattung („sein Reisemobil Klaus“).
 - [ ] Hat jedes Fahrzeug die zutreffenden Felder in fester Reihenfolge?
 - [ ] Ist die typische Beladung wörtlich aus dem Organisationsband übernommen?
 - [ ] Ist jedes Fahrzeug gegen Tor und Stellplatz geprüft?
-- [ ] Hat jeder technische Wert eine Quelle, und steht keine Herkunft aus Datenblättern im Kanon?
+- [ ] Stammt jeder technische Wert aus Herstellerdaten, und steht keine Herkunft und keine Quelle im Kanon?
 - [ ] Haben Nachbarorganisationen ohne eigenen Band ein eigenes Kapitel?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Hat jedes Fahrzeug die Überschrift aus dem Abschnitt „In der Weltdatenbank“?
@@ -173,7 +174,7 @@ mit ihrer Gattung („sein Reisemobil Klaus“).
 
 ---
 
-## Fertig *(Entwurf)*
+## Fertig
 
 Das Fuhrparkdokument ist fertig, wenn jedes Kapitel freigegeben ist, jedes Fahrzeug
 gegen seinen Stellplatz geprüft ist, die Summen mit Organisationsband und
