@@ -423,7 +423,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Hotel Lindenhof | Herluinstraße 122 |
 | Post | Herluinstraße 126 |
 | Bank | Herluinstraße 128 |
-| Frischemarkt Yılmaz | Thibodeaustraße 39 |
+| Frischemarkt Yılmaz | Thibodeaustraße 5 *(Entwurf)* |
 | Café an der Gracht | Gervaiskai 70 |
 | Lager 9 | Idriskai 13–14 |
 | Kneipe Zum Kran | Idriskai 68 |
