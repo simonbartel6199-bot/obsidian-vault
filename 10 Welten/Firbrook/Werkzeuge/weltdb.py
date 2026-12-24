@@ -838,7 +838,7 @@ def bauen(still=False):
 
 
 TYPWORT = re.compile(r"(?i)\b(Bäckerei|Backstube|Metzgerei|Konditorei|Confiserie|Café|Kaffeehaus|Rösterei|Gasthaus|Gasthof|Wirtshaus|Wirtsstube|Hotel|Pension|"
-                     r"Herberge|Bar|Kneipe|Pub|Weinstube|Brauerei|Brauhaus|Brennerei|Destille|Buchhandlung|Boutique|Laden|Kiosk|Apotheke|Drogerie|"
+                     r"Herberge|Bar|Kneipe|Pub|Weinstube|Brauerei|Brauhaus|Brennerei|Destille|Buchhandlung|Boutique|Laden|\w+laden|General Store|Molkerei|Kiosk|Apotheke|Drogerie|"
                      r"Manufaktur|Werkstatt|Schreinerei|Tischlerei|Schmiede|Glasbläserei|Töpferei|Goldschmiede|Uhrmacher\w*|Schneiderei|"
                      r"Schuhmacherei|Kerzenzieherei|Schnitzerei|Imbiss|Restaurant|Bistro|Stube|Käserei|Salon|Friseur\w*|Optiker|Sparkasse|"
                      r"Markt|Supermarkt|Fischhandel|Räucherei|Gärtnerei|Blumen\w*|Werft|Bootsbau\w*|Sägewerk|Mühle|Garage|Tankstelle|Hofladen|"
@@ -923,6 +923,8 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
             i = vorhanden.get(name.lower()) or K.hole("FB-V", name.lower())
             if i not in dinge: ding(i, "verein", name, band)
             vereine[name] = i
+            kurz = re.sub(r"\s+(Firbrook|Candlewick|Glenhaven|Neelville)$", "", name)   # „Grubenverein Candlewick“ heißt im Text auch „Grubenverein“
+            if kurz != name and len(kurz.split()) == 1 and kurz.lower() not in {a_ for a_, _ in aliase}: aliase.append((kurz.lower(), i))
             eig.extend(((i, "bereich", c[2].strip()), (i, "ort", c[3].strip()), (i, "quelle", band)))
     # Mitglieder: fett genannte Personen im Abschnitt des Vereins
     akt = None
@@ -3343,9 +3345,9 @@ BETRIEBSART = [
     ("Kneipe", r"Kneipe|\bBar\b|Pub\b|Säumerstube"),
     ("Hotel", r"Hotel|Pension|Herberge"),
     ("Tankstelle", r"Tankstelle"),
-    ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage"),
+    ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage|Schreinerei|Zimmerei|Tischlerei|Molkerei"),
     ("Laden in den Gassen", r"Goldschmiede|Uhrmacher|Schuhmacherei|Schneiderei|Töpferei|Glasbläserei|Schnitzerei|Kerzenzieherei|Manufaktur|Atelier|Galerie"),
-    ("Laden an den Hauptstraßen", r"Boutique|Buchhandlung|Optiker|Drogerie|Schuh|Mode|Laden"),
+    ("Laden an den Hauptstraßen", r"Boutique|Buchhandlung|Optiker|Drogerie|Schuh|Mode|Laden|\wladen\b|General Store"),
 ]
 LAEDEN = ("Bäckerei", "Metzgerei", "Supermarkt", "Apotheke", "Blumenladen", "Kiosk", "Hofladen", "Laden in den Gassen", "Laden an den Hauptstraßen")
 

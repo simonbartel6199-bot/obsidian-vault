@@ -159,6 +159,16 @@ Ruth MacEachern, Lehrerin an der kleinen Schule des Orts, räumt mit ein paar al
 
 *Inhaberinnen:* **Tegan Hynes**, 39, General Store mit Post und Café, und **Megan Sutherland**, 51, Hotel mit Saloon-Bar *(Charakter im Buch der Menschen, Main Street)*.
 
+### Betriebe *(Entwurf)*
+
+- **Hotel Sutherland** — Hotel mit Saloon-Bar und Zimmern am Seeufer, Fenwick Square 3 (GF BS-04); führt **Megan Sutherland**.
+- **General Store Hynes** — General Store mit Post und Café, Fenwick Square 5 (GF BS-01), im Obergeschoss das Rathaus; führt **Tegan Hynes**.
+- **Bäckerei Stollen** — Backstube hinter dem General Store mit Stollen, Plätzchen, Weihnachtsgebäck und Brot; führt **Chris T. Stollen**.
+- **Schnitzerei Pugh** — Werkstatt an der Main Street mit Grubenlampen, Bergleuten und Sternen aus Zirbe; führt **Emrys Pugh**.
+- **Mineralienladen Bevan** — an der Main Street, mit Steinen aus der alten Halde und Bergkristall aus dem Gebirge; führt **Nerys Bevan**.
+- **Schmiede Strachan** — Werkstatt an der Main Street, drei Häuser vom Feuerwehrhaus; führt **Callum Strachan**.
+- **Schreinerei Rowlands** — Werkstatt an der Main Street; repariert die Galerien und Scheinfassaden im Ort; führt **Gethin Rowlands**.
+
 ### Wofür man ins Tal fährt
 
 Kita in Glenhaven, weiterführende Schulen, Wiekmarkt, Ärzte außerhalb der Rollenden Praxis, Apotheke, Krankenhaus und die Ämter.
