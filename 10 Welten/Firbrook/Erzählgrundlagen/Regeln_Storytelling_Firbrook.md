@@ -233,7 +233,7 @@ dokumentart: leitfaden
 
 | Was entsteht | Wohin |
 |---|---|
-| neue Person | [[Buch_der_Menschen_Firbrook\|Buch der Menschen]] oder [[Buch_der_Menschen_Doerfer\|Buch der Menschen der Dörfer]] **und** [[Namensregister_neutral\|Namensregister]] |
+| neue Person | [[Buch_der_Menschen_Firbrook\|Buch der Menschen]] oder [[Buch_der_Menschen_Doerfer\|Buch der Menschen der Dörfer]] **und** Name mit der Namensdatenbank vorgeschlagen und geprüft (`namen.py`; das [[Namensregister_neutral\|Namensregister]] wird daraus erzeugt) *(Entwurf)* |
 | neue Zahl | [[Zahlenregister]] und das führende Fachdokument |
 | neuer Termin | [[Terminregister]] und [[Terminkalender]] oder [[Persoenliche_Terminkalender\|Persönliche Terminkalender]] |
 | neues Du, neuer Spitzname, neuer Running Gag | [[Privates_Netz_Firbrook\|Privates Netz]] |
