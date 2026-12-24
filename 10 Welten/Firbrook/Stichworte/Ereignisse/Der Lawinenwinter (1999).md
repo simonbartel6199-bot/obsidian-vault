@@ -42,7 +42,7 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
   - [[Ortsband_Glenhaven#Wofür man in die Stadt fährt]]
   - [[Ortsband_Glenhaven#Warum genau diese Ausstattung]]
 - [[Persoenliche_Terminkalender]]
-  - [[Persoenliche_Terminkalender#8 · Geburtstage]]
+  - [[Persoenliche_Terminkalender#9 · Geburtstage]]
 - [[Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr#4 · Hauptwache · Loser Kern]]
 - [[Projektblatt_Storytelling_Firbrook]]

@@ -3,7 +3,7 @@
 jedes Datum aus. Liest nur.
 
 Aufrufe im Ordner Werkzeuge:
-  python3 termine.py tag 2026-12-24            alle Termine an diesem Tag (öffentlich und die sieben)
+  python3 termine.py tag 2026-12-24            alle Termine an diesem Tag (öffentlich und die acht)
   python3 termine.py pruefen                   welche Regeln das Werkzeug nicht rechnen kann (zum Nachsehen)
 
 Regelformen: „24. Dezember“, „2. Samstag im Oktober“ (auch „und der Sonntag danach“), „Letzter Sonntag im Monat“,
@@ -327,7 +327,7 @@ def blatt(ab, tage=7):
         zeilen.append(f"- **{WT[d.weekday()]} {d.strftime('%d.%m.%Y')}**")
         if oeff: zeilen.append("  - Stadt und Dörfer: " + " · ".join(
             f"{t['was']} ({t['regel']}{', ' + t['abschnitt'] if t['abschnitt'] in ('Glenhaven', 'Neelville', 'Candlewick') else ''})" for t in oeff))
-        if pers: zeilen.append("  - Die sieben: " + " · ".join(f"{t['abschnitt']}: {t['was']} ({t['regel']})" for t in pers))
+        if pers: zeilen.append("  - Die acht: " + " · ".join(f"{t['abschnitt']}: {t['was']} ({t['regel']})" for t in pers))
     return zeilen
 
 
@@ -390,7 +390,7 @@ def tagesplan(d):
     if sport: aus += [f"- {re.sub(r'^\w\w \d\d\.\d\d\.\d{4}, ', '', x)}" for x in sport]
     if deko: aus.append("- Den ganzen Tag: " + " · ".join(deko))
     if laufend: aus.append("- Wie jeden Tag: " + " · ".join(laufend))
-    aus += ["", "**Die sieben**"]
+    aus += ["", "**Die acht**"]
     for name, liste in pers.items():
         aus.append(f"- **{name.split()[0]}:** " + "; ".join(x for _, x in sorted(liste)))
     ohne = [n for n in ("Simon Bartel", "Esme Bartel", "Maëlle Thibodeau", "Rhiannon MacPherson", "Tristan Gallant", "Justine Charbonneau", "Cilian MacPherson", "Senara O'Halloran") if n not in pers]

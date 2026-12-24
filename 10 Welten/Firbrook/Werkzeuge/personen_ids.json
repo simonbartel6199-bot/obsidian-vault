@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1590,
+ "naechste": 1591,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15846,7 +15846,7 @@
    "geburtsjahr": 1997,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Mechaniker; Hintergassen"
+   "rolle": "Mechaniker im Autohaus Webb; Hintergassen"
   },
   {
    "id": "FB-P-01582",
@@ -15927,6 +15927,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Barkeeperin in Isabeaus Bar; Kurviertel"
+  },
+  {
+   "id": "FB-P-01590",
+   "seit": "2026-12-24",
+   "name": "Marisol Webb",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Marisol Webb.md",
+   "geburtsjahr": 1987,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Inhaberin des Autohauses Webb; Autohaus Webb, Verkauf und Werkstatt für US-Autos, Oldtimer und Muscle Cars, eröffnet 202"
   }
  ],
  "weltjahr": 2026,

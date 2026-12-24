@@ -205,7 +205,7 @@ dokumentart: kanon
 | Senara ↔ Theodore Blackie (25) | ältester Freund, aus der Oberstufe; seit 2017 zusammen auf Metalkonzerten, im Lager 9 in der ersten Reihe; nie bei ihr zu Hause |
 | Senara ↔ Ophélie Marchal (26) | vom Yoga mittwochabends im Studio am Kurpark; danach oft noch etwas trinken; die, der sie schreibt, wenn sie reden muss |
 | Senara ↔ Shauna Molloy (26) | Barkeeperin in Isabeaus Bar; nach den Bällen ein Gin Tonic bei ihr; gehen privat zusammen aus |
-| Senara ↔ Gaëtan Renaud (29) | Mechaniker, wartet den Shelby; „Bro“ und „Digga“; fragt jedes Jahr nach der Rennstrecke, sie sagt Nein |
+| Senara ↔ Gaëtan Renaud (29) | Mechaniker im Autohaus Webb, wartet den Shelby; „Bro“ und „Digga“; fragt jedes Jahr nach der Rennstrecke, sie sagt Nein |
 | **Arbeit und Verein** | |
 | Senara ↔ O'Halloran · Bankett & Service | Service im Saal seit der Prüfung 2023; leitet bei Veranstaltungen die Aushilfen |
 | Senara ↔ Kirchenchor Neelville | Sopran; Probe donnerstags um 19:30 Uhr bei Gregor Janisch |

@@ -26,7 +26,7 @@ dokumentart: leitfaden
 
 - Mundart phonetisch, wie sie klingt; nicht angedeutet, nicht in Klammern erklärt. Wörter und Klang je Ort: [[Projektblatt_Dialog_Firbrook#1 · Sprachvarianten der Welt|Projektblatt Dialog, Kapitel 1]].
 - Marker ersetzen Wörter, nie die Satzstellung: „nich“ für „nicht“, „dat“ für „das“, „mer“ für „wir“. „ob mer dat heute noch schaffen“, nie „ob mer schaffen dat heute noch“.
-- Die sieben bleiben bei ihren Markern; Maßstab ist ihr Referenzsatz ([[Projektblatt_Dialog_Firbrook#2 · Referenzsatz und Varianten|Projektblatt Dialog, Kapitel 2]], im Szenenpaket je Figur). Nebenfiguren mit nur einer Szene dürfen einen ganzen Mundartsatz sagen.
+- Die acht bleiben bei ihren Markern; Maßstab ist ihr Referenzsatz ([[Projektblatt_Dialog_Firbrook#2 · Referenzsatz und Varianten|Projektblatt Dialog, Kapitel 2]], im Szenenpaket je Figur). Nebenfiguren mit nur einer Szene dürfen einen ganzen Mundartsatz sagen.
 - Gälisch und Nordisches: kursiv, ohne Übersetzung, wenn die Figuren im Gespräch es verstehen.
 
 ### Jeder Satz wird geprüft
@@ -49,9 +49,9 @@ dokumentart: leitfaden
 
 ## 4 · Stimme
 
-- Jede der sieben hat ihre Stimme im [[Vollprofile|Vollprofil]], Kasten am Ende von Kapitel XV: Sprachmuster, Referenzsatz, Beispielsätze, Nachrichtenstil. Das [[Stimmenbuch_Firbrook|Stimmenbuch]] ist die Kompaktfassung und steht im Szenenpaket.
+- Jede der acht hat ihre Stimme im [[Vollprofile|Vollprofil]], Kasten am Ende von Kapitel XV: Sprachmuster, Referenzsatz, Beispielsätze, Nachrichtenstil. Das [[Stimmenbuch_Firbrook|Stimmenbuch]] ist die Kompaktfassung und steht im Szenenpaket.
 - Prüffrage vor jedem Dialog: Könnte das nur diese eine Person sagen? Wenn nein → Stimmenbuch oder Vollprofil.
-- Sprachmarker wandern nicht: Wort, Floskel, Tick gehören einer Figur; niemand antwortet damit, keine andere benutzt ihn. *Dar fia!* sagt unter den sieben nur Rhiannon, „Doc“ zu Simon nur Esme.
+- Sprachmarker wandern nicht: Wort, Floskel, Tick gehören einer Figur; niemand antwortet damit, keine andere benutzt ihn. *Dar fia!* sagt unter den acht nur Rhiannon, „Doc“ zu Simon nur Esme.
 - Das Vollprofil führt, das Stimmenbuch spiegelt: Ändert sich der Kasten, läuft das Stimmenbuch mit.
 - Wiederkehrende Nebenfiguren, die oft sprechen, dürfen einen kürzeren eigenen Eintrag im Stimmenbuch bekommen.
 
@@ -124,7 +124,7 @@ dokumentart: leitfaden
 ## 11 · Prüfliste je Szene
 
 - [ ] Ton freundlich, Reibung menschlich? (1)
-- [ ] Mundart phonetisch, die sieben nur mit ihren Markern? (2)
+- [ ] Mundart phonetisch, die acht nur mit ihren Markern? (2)
 - [ ] Marker nur als Wortersatz, Satzstellung unverändert? (2)
 - [ ] Jeder Satz grammatikalisch, auch Tempus, Bild, Sache? (2)
 - [ ] Anrede nach Nähe, Spitznamen nur von Berechtigten? (3)

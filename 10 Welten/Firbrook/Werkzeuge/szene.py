@@ -4,7 +4,7 @@
 Aufruf im Ordner Werkzeuge:
   python3 szene.py --zeit "2026-12-21 07:30" --ort "Zunftgasse 14" --figuren "Esme, Simon" [--aus datei.md]
 
---figuren: Vor- oder volle Namen (die sieben und jede Person aus personen_ids.json). --ort: Adresse, Gebäude, Platz
+--figuren: Vor- oder volle Namen (die acht und jede Person aus personen_ids.json). --ort: Adresse, Gebäude, Platz
 oder Viertel, so wie er in den Bänden heißt. Ausgabe nach stdout oder --aus.
 
 Inhalt: Zeit und Licht am Ort · Wetter (heute, Vortag, Vorhersage) · Termine des Tages, laut Kalender jetzt, nächstes

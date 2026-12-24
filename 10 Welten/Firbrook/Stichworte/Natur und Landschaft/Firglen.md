@@ -75,7 +75,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - [[Privates_Netz_Firbrook_Umfeld]]
   - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
 - [[Projektblatt_Dialog_Firbrook]]
-  - [[Projektblatt_Dialog_Firbrook#4.1 · Die Domänen der sieben]]
+  - [[Projektblatt_Dialog_Firbrook#4.1 · Die Domänen der acht]]
 - [[Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook#2 · Hauptfiguren]]
 - [[Stadtbuch]]

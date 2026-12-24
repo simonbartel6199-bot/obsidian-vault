@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Mechaniker · Hintergassen · Glenhaven
+29 Jahre · Mechaniker im Autohaus Webb · Hintergassen · Glenhaven
 
 ## Stichworte
 - wohnt über einer Garage, ist an der Strecke aufgewachsen und fährt bei den Trackdays am Ring mit, wenn er einen Platz bekommt

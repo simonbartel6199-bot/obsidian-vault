@@ -119,7 +119,7 @@ Mehr zu allen steht in den [[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofilen Um
 - **Theodore Blackie** (25), Erzieher. Sie kennen sich aus der Oberstufe, seit 2017 fahren sie zusammen auf Metalkonzerte. Sie treffen sich auf Konzerten, im Lager 9 oder draußen, nie bei ihr zu Hause. Ihren Vater siezt er bis heute. Er ist ihr ältester Freund und der, mit dem sie am wenigsten reden muss, um verstanden zu werden.
 - **Ophélie Marchal** (26), Zimmerin. Die beiden haben sich mittwochabends beim Yoga im Studio am Kurpark kennengelernt und treffen sich seit längerem auch privat, einfach zum Quatschen. Sie verbindet, dass beide schlagfertig und tough sind. Wenn sie zusammensitzen, merkt man das am Tempo.
 - **Shauna Molloy** (26), Barkeeperin in Isabeaus Bar im Kurhotel. Kennengelernt haben sie sich bei der Arbeit an der Bar, sie haben sich unterhalten und gut verstanden. Inzwischen gehen sie auch privat zusammen aus.
-- **Gaëtan Renaud** (29), Mechaniker in der Werkstatt des Autohauses *(offen)*. Er stellt ihren Shelby ein und wartet ihn, und aus den Terminen in der Werkstatt ist eine Freundschaft geworden.
+- **Gaëtan Renaud** (29), Mechaniker in der Werkstatt des Autohauses Webb. Er stellt ihren Shelby ein und wartet ihn, und aus den Terminen in der Werkstatt ist eine Freundschaft geworden.
 
 Mehr zu den vieren steht in den [[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofilen Umfeld Senara O'Halloran]].
 

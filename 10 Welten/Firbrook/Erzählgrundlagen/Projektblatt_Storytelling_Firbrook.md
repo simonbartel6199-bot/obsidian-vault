@@ -30,7 +30,7 @@ dokumentart: leitfaden
 
 **Neue Geschichte, neue Chronik.** Wie mit den Chroniken einer früheren Geschichte verfahren wird, steht im Kopf jeder Chronik.
 
-**Alter.** Wer ein Geburtsdatum hat, wird mit dem Datum der Geschichte älter; das sind die sieben Hauptfiguren und alle mit Kurzprofil (Daten in den Kurzprofilbänden und in den [[Persoenliche_Terminkalender#8 · Geburtstage|Persönlichen Terminkalendern, Kapitel 8]]). Wer nur ein Alter hat, behält es.
+**Alter.** Wer ein Geburtsdatum hat, wird mit dem Datum der Geschichte älter; das sind die sieben Hauptfiguren und alle mit Kurzprofil (Daten in den Kurzprofilbänden und in den [[Persoenliche_Terminkalender#9 · Geburtstage|Persönlichen Terminkalendern, Kapitel 9]]). Wer nur ein Alter hat, behält es.
 
 ---
 
@@ -47,6 +47,7 @@ dokumentart: leitfaden
 | [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | 2. Oktober 1999 | Softwareentwickler im Homeoffice | die Brücke nach Glenhaven |
 | [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | 14. März 2003 | Landwirtin auf dem MacPherson-Hof | vom Hof in die Stadt |
 | [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | 9. Oktober 2000 | Landwirt auf dem MacPherson-Hof | am äußersten Rand |
+| [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] | 7. April 2001 | Service bei O'Halloran · Bankett & Service, Kirchenchor Neelville | am Rand, über zwei Orte |
 
 ---
 
@@ -61,12 +62,13 @@ dokumentart: leitfaden
 | Tristan Gallant | Blandovikastraße 3 | Glenhaven | [[Hausbuch_Blandovikastrasse_3\|Hausbuch Blandovikastraße 3]] |
 | Rhiannon MacPherson | MacPherson-Hof | Südwesten jenseits der Firwater | [[Hausbuch_MacPherson_Hof\|Hausbuch MacPherson-Hof]] |
 | Cilian MacPherson | MacPherson-Hof | Südwesten jenseits der Firwater | [[Hausbuch_MacPherson_Hof\|Hausbuch MacPherson-Hof]] |
+| Senara O'Halloran | Kurstraße 5, Mansarde | Klosterbrunn | [[Hausbuch_Kurstrasse_5\|Hausbuch Kurstraße 5]] |
 
 ---
 
 ## 4 · Wege
 
-*Die festen Wege der sieben nach den Vollprofilen, Kapitel XIII, auf dem Stadtplan gemessen; Richtwerte. Die Fahrzeuge im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]], die Entfernungen im [[Zahlenregister]].*
+*Die festen Wege der acht nach den Vollprofilen, Kapitel XIII, auf dem Stadtplan gemessen; Richtwerte. Die Fahrzeuge im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]], die Entfernungen im [[Zahlenregister]].*
 
 | Figur | Von → nach | Womit | Weg | Zeit |
 |---|---|---|---|---|
@@ -92,6 +94,11 @@ dokumentart: leitfaden
 | Rhiannon | Hof → Kyle in Glenhaven | Peugeot 208 | rund 13 km | |
 | Cilian | Hof → Werkstatt Coombs in Glenhaven | G-Klasse | rund 13 km | |
 | Cilian | Hof → Candlewick | G-Klasse, über die Passstraße | rund 17,5 km | gut eine halbe Stunde; bei Wintersperre nicht |
+| Senara | Kurstraße 5 → Kurhaus | Shelby, im Winter RS 5 | rund 900 m | wenige Minuten |
+| Senara | Kurstraße 5 → Studio am Kurpark, Kurstraße 4 | Shelby, im Winter RS 5 | rund 150 m | |
+| Senara | Kurstraße 5 → Kirche am Anger, Neelville, zur Chorprobe | Shelby, im Winter RS 5 | rund 15,2 km | knapp 25 Minuten |
+| Senara | Kurstraße 5 → Lager 9 | nie mit dem Shelby; zurück nach einem Konzert mit der Straßenbahn | rund 4,2 km | |
+| Senara | Kurstraße 5 → Autohaus Webb, Am Sägewerk 11 | Shelby | rund 6,7 km | eine Viertelstunde |
 
 ---
 

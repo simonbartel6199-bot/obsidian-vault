@@ -152,7 +152,7 @@ dokumentart: kanon
 - **Maße und Massen:** 4.740 × 1.801 × 1.311 mm, Radstand 2.743 mm, Wendekreis rund 11,3 m; Leergewicht rund 1.490 kg; Tank rund 60 l.
 - **Ausführung:** Nightmist Blue, Innenraum Parchment mit Holzlenkrad und Holzdekor; vorn Scheiben-, hinten Trommelbremsen.
 - **Stellplatz:** Remise der Villa, Tor 4, der östliche Platz am nächsten zum Tor; Stellplatz rund 3,25 × 7 m, Bogentor 2,6 m breit.
-- **Besonderheiten:** Séarlas O'Halloran hat ihn 1967 mit achtzehn neu gekauft und Senara 2019 zum achtzehnten Geburtstag geschenkt. Er fährt mit H-Saisonkennzeichen von April bis Oktober; im Winter steht er abgedeckt in der Remise. Gaëtan Renaud stellt ihn ein und wartet ihn, jedes Frühjahr eine Woche lang. Gefahren wird er nur von Senara.
+- **Besonderheiten:** Séarlas O'Halloran hat ihn 1967 mit achtzehn neu gekauft und Senara 2019 zum achtzehnten Geburtstag geschenkt. Er fährt mit H-Saisonkennzeichen von April bis Oktober; im Winter steht er abgedeckt in der Remise. Gaëtan Renaud stellt ihn in der Werkstatt des Autohauses Webb ein und wartet ihn, jedes Frühjahr eine Woche lang. Gefahren wird er nur von Senara.
 
 #### RS 5 · Audi RS 5 Limousine e-hybrid quattro · 2026 · Kurstraße 5, Remise
 

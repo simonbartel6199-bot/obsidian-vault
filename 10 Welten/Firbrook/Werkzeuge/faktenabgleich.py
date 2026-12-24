@@ -707,7 +707,7 @@ FAHREN = re.compile(r"(?i)\b(fährt|fuhr|radelt\w*|steigt auf|schwingt sich auf|
 
 
 def alltag(zeilen):
-    """Essen, Fortbewegung, Kaffee und Mundart der sieben gegen ihr Vollprofil (Weltdatenbank, Tabelle profil)."""
+    """Essen, Fortbewegung, Kaffee und Mundart der acht gegen ihr Vollprofil (Weltdatenbank, Tabelle profil)."""
     out = []
     try:
         import weltdb
@@ -924,7 +924,7 @@ _FZ = {}
 
 
 def fahrzeuge(zeilen):
-    """Fahrzeuge der sieben im Text gegen das Fuhrparkdokument Privatfahrzeuge: Marke oder Modell, das die Figur nicht hat;
+    """Fahrzeuge der acht im Text gegen das Fuhrparkdokument Privatfahrzeuge: Marke oder Modell, das die Figur nicht hat;
     Farbe gegen die Ausführung; Tanken bei einem Elektroauto."""
     out = []
     try:
@@ -1224,7 +1224,7 @@ def nachrichten(zeilen, zeitpunkt=None):
 
 
 def zustand(zeilen, zeitpunkt=None):
-    """Ein Gegenstand, den eine der sieben laut Erzählung liegen gelassen oder verloren hat, ist im Text wieder bei ihr, ohne
+    """Ein Gegenstand, den eine der acht laut Erzählung liegen gelassen oder verloren hat, ist im Text wieder bei ihr, ohne
     dass er zurückgekommen ist (Hinweis)."""
     import datetime as dt
     if not isinstance(zeitpunkt, dt.datetime): return []
@@ -1326,7 +1326,7 @@ AUSGERUHT = re.compile(r"\b(?:ausgeschlafen|ausgeruht|erholt|frisch wie)\b")
 
 
 def schlaf(zeilen, zeitpunkt=None):
-    """Eine der sieben heißt ausgeschlafen oder ausgeruht, obwohl sie laut Erzählung in der Nacht davor geweckt wurde
+    """Eine der acht heißt ausgeschlafen oder ausgeruht, obwohl sie laut Erzählung in der Nacht davor geweckt wurde
     (wach zwischen 23 und 6 Uhr, etwa durch den Melder)."""
     import datetime as dt
     if not isinstance(zeitpunkt, dt.datetime): return []
@@ -1369,8 +1369,8 @@ KONTAKTLINSE = re.compile(r"\bKontaktlinsen?\b")
 
 def dinge(zeilen):
     """Dinge der Figuren (Vollprofil, Kapitel XII): „Simons Kamera“, „ihre Gitarre“ mit einer Marke, die die Figur für diesen
-    Gegenstand nicht hat (Canon statt Sony); eine Brille bei einer der sieben, die laut Profil keine hat; Kontaktlinsen bei einer,
-    die Brille trägt. Nur Sätze, die genau eine der sieben beim Vornamen nennen; wörtliche Rede ausgenommen."""
+    Gegenstand nicht hat (Canon statt Sony); eine Brille bei einer der acht, die laut Profil keine hat; Kontaktlinsen bei einer,
+    die Brille trägt. Nur Sätze, die genau eine der acht beim Vornamen nennen; wörtliche Rede ausgenommen."""
     try:
         import weltdb
         alle = weltdb.ausstattung()

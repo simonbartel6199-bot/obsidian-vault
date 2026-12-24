@@ -7,7 +7,7 @@ dokumentart: register
 
 *Tagesablauf und Erreichbarkeit: [[Vollprofile|Vollprofile]], Kapitel XIV · öffentliche Termine: [[Terminkalender|Terminkalender der Stadt Firbrook]] · Rennwochenenden: [[Rennkalender]] · Spieltage: [[Spielplaene|Spielpläne]]*
 
-**Zweck:** die wiederkehrenden Termine der sieben, je Person an einer Stelle, und die Geburtstage aller mit Vollprofil oder Kurzprofil. Er beantwortet, wo jemand an einem beliebigen Tag gerade ist.
+**Zweck:** die wiederkehrenden Termine der acht, je Person an einer Stelle, und die Geburtstage aller mit Vollprofil oder Kurzprofil. Er beantwortet, wo jemand an einem beliebigen Tag gerade ist.
 
 **Aufnahmekriterium:** nur feststehende Termine — Arbeitszeiten, Dienste, Gottesdienste, Übungen, Rennen, Vereinstermine mit fester Regel. Private Gewohnheiten und regelmäßige Unternehmungen allein oder mit anderen stehen nicht hier ([[Vollprofile|Vollprofil]], Kapitel XIV). Einmalige Termine stehen in den Chroniken ([[Chronik_Firbrook|Chronik]], [[Einsatzchronik_Firbrook|Einsatzchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]], [[Sportchronik_Firbrook|Sportchronik]]).
 
@@ -21,7 +21,7 @@ dokumentart: register
 
 **Arten:** *formelbasiert* (der Normalfall, „jeden Dienstag“) · *fest* (immer gleiches Datum) · *beweglich* (Kirchenjahr) · *lose* (bewusst ohne festen Tag).
 
-**Gliederung:** 1 Simon Bartel · 2 Esme Bartel · 3 Justine Charbonneau · 4 Maëlle Thibodeau · 5 Tristan Gallant · 6 Rhiannon MacPherson · 7 Cilian MacPherson · 8 Geburtstage. Je Kapitel: Laufende Termine · Jahreslauf.
+**Gliederung:** 1 Simon Bartel · 2 Esme Bartel · 3 Justine Charbonneau · 4 Maëlle Thibodeau · 5 Tristan Gallant · 6 Rhiannon MacPherson · 7 Cilian MacPherson · 8 Senara O'Halloran · 9 Geburtstage. Je Kapitel: Laufende Termine · Jahreslauf.
 
 ---
 
@@ -200,7 +200,27 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Freitag vor dem 3. Advent, 19:30 Uhr — Auftritt der Band auf dem Weihnachtsmarkt** · Bühne vor der Kathedrale, Hauptplatz · die Band · *beweglich* · [[Terminkalender#2 · Der Jahreslauf der Stadt, Januar bis Dezember|Terminkalender, Kap. 2]]
 
-## 8 · Geburtstage
+## 8 · Senara O'Halloran
+
+### Laufende Termine
+
+**Dienstag, 9 bis 12 Uhr — Einarbeitung in die Firmenführung bei ihrem Vater** · Büro im Turm der Villa, Kurstraße 5 · O'Halloran · Bankett & Service · *formelbasiert* · mit Mághnus O'Halloran · [[Vollprofil_Senara_OHalloran#XIV · Typischer Alltag|Vollprofil Senara, Kap. XIV]]
+
+**Mittwoch, 19 Uhr — Yogakurs** · Studio am Kurpark, Kurstraße 4 · Studio am Kurpark · *formelbasiert* · mit Ophélie Marchal · [[Vollprofil_Senara_OHalloran#XIV · Typischer Alltag|Vollprofil Senara, Kap. XIV]]
+
+**Donnerstag, 19:30 Uhr, außer vom 24. bis 26.12. — Chorprobe, Sopran** · Kirche am Anger, Neelville, im Winter in der Sakristei · Kirchenchor Neelville · *formelbasiert* · mit Gregor Janisch · [[Buch_der_kleinen_Vereine#Kirchenchor Neelville|Buch der kleinen Vereine]]
+
+**An Veranstaltungstagen, meist Freitag und Samstag, in der Ballsaison und im Advent fast täglich, ab 13 Uhr bis nach dem Abbau — Service im Saal: Aufbau, Runde mit den Aushilfen, Einlass bis zum letzten Gast, Abbau** · wechselnd, vor allem Kurhaus · O'Halloran · Bankett & Service · *beweglich* · mit Bronagh O'Halloran · [[Vollprofil_Senara_OHalloran#IV · Beruf|Vollprofil Senara, Kap. IV]]
+
+### Jahreslauf
+
+**Karsamstag auf Ostersonntag — Osternacht mit dem Kirchenchor Neelville** · Kirche am Anger · Kirchenchor Neelville · *beweglich* · [[Terminkalender|Terminkalender]]
+
+**1. Sonntag im Oktober, Erntedank — Erntedankgottesdienst mit dem Kirchenchor** · Gastgarten des Cafés und Restaurants am Anger · Kirchenchor Neelville · *formelbasiert* · [[Terminkalender|Terminkalender]]
+
+**24. Dezember, 18 Uhr — Gottesdienst an Heiligabend mit dem Kirchenchor** · Kirche am Anger · Kirchenchor Neelville · *fest* · [[Terminkalender|Terminkalender]]
+
+## 9 · Geburtstage
 
 Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Projektblatt_Storytelling_Firbrook#1 · Startpunkt|Projektblatt Storytelling, Kap. 1]]).
 
@@ -216,10 +236,12 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 11. Februar | Didier Charbonneau (1966) | [[Kurzprofile_Charbonneau_Thibodeau#Didier Charbonneau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
 | 12. Februar | Ariane Dufour (2003) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ariane Dufour\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 25. Februar | Cariad Leone (2004) | [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone\|Kurzprofile Freundeskreis Simon und Esme]] |
+| 3. März | Mághnus O'Halloran (1976) | [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran\|Kurzprofile Umfeld Senara O'Halloran]] |
 | 14. März | Rhiannon MacPherson (2003) | [[Vollprofil_Rhiannon_MacPherson\|Vollprofil Rhiannon]] |
 | 22. März | Clémence Brion (1998) | [[Kurzprofile_Freundeskreis_Justine_Maelle#Clémence Brion\|Kurzprofile Freundeskreis Justine und Maëlle]] |
 | 24. März | Wade Coombs (1974) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Wade Coombs\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 3. April | Kyle Giguère (1998) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Kyle Giguère\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
+| 7. April | Senara O'Halloran (2001) | [[Vollprofil_Senara_OHalloran\|Vollprofil Senara]] |
 | 11. April | Josephine Laurent (2007) | [[Kurzprofile_Praxis_Dr_Cote#Josephine Laurent\|Kurzprofile Praxis Dr. Côté]] |
 | 18. April | Frédérique MacRae (2001) | [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae\|Kurzprofile Freundeskreis Simon und Esme]] |
 | 19. April | Véronique Thibodeau (1972) | [[Kurzprofile_Charbonneau_Thibodeau#Véronique Thibodeau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
@@ -241,6 +263,7 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 1. September | Clémence Fournier (1998) | [[Kurzprofile_Freundeskreis_Simon_Esme#Clémence Fournier\|Kurzprofile Freundeskreis Simon und Esme]] |
 | 8. September | Maxime Thibodeau (2002) | [[Kurzprofile_Charbonneau_Thibodeau#Maxime Thibodeau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
 | 19. September | Ciannait Cormier (1997) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ciannait Cormier\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
+| 19. September | Bronagh O'Halloran (1978) | [[Kurzprofile_Umfeld_Senara_OHalloran#Bronagh O'Halloran\|Kurzprofile Umfeld Senara O'Halloran]] |
 | 2. Oktober | Tristan Gallant (1999) | [[Vollprofil_Tristan_Gallant\|Vollprofil Tristan]] |
 | 9. Oktober | Cilian MacPherson (2000) | [[Vollprofil_Cilian_MacPherson\|Vollprofil Cilian]] |
 | 16. Oktober | Léa Fortin (2003) | [[Kurzprofile_Freundeskreis_Justine_Maelle#Léa Fortin\|Kurzprofile Freundeskreis Justine und Maëlle]] |

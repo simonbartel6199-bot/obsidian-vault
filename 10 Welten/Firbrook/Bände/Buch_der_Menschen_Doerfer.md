@@ -96,7 +96,7 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Quentin Simard (36), Schichtarbeiter im Heizkraftwerk** — geht morgens und nachmittags mit seinem Hund Brot zum Biberweiher. Brot und Tristan Gallants Nuka sind dicke Freunde; die beiden Männer kennen nach Jahren nur die Namen der Hunde.
 
-**Gaëtan Renaud (29), Mechaniker** — wohnt über einer Garage, ist an der Strecke aufgewachsen und fährt bei den Trackdays am Ring mit, wenn er einen Platz bekommt. Stellt den Shelby von Senara O'Halloran (Vollprofil) ein und wartet ihn. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Gaëtan Renaud|Kurzprofile Umfeld Senara O'Halloran]].
+**Gaëtan Renaud (29), Mechaniker im Autohaus Webb** — wohnt über einer Garage, ist an der Strecke aufgewachsen und fährt bei den Trackdays am Ring mit, wenn er einen Platz bekommt. Stellt den Shelby von Senara O'Halloran (Vollprofil) ein und wartet ihn. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Gaëtan Renaud|Kurzprofile Umfeld Senara O'Halloran]].
 
 
 ### Höfe

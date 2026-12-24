@@ -5,15 +5,15 @@ dokumentart: kanon
 
 *Die Stimme jeder Figur: [[Vollprofile|Vollprofile]], Kasten am Ende von Kapitel XV · Regeln: [[Dialogregeln_Firbrook|Dialogregeln]] · Sprachen, Referenzsatz und Anrede der Welt: [[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]] · Spitznamen: [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden|Privates Netz, Abschnitt 6]]*
 
-**Zweck:** die Stimmen der sieben und der Nebenfiguren, die oft sprechen, an einer Stelle, damit vor einem Dialog nicht jedes Profil einzeln aufgeschlagen werden muss.
+**Zweck:** die Stimmen der acht und der Nebenfiguren, die oft sprechen, an einer Stelle, damit vor einem Dialog nicht jedes Profil einzeln aufgeschlagen werden muss.
 
 **Das Vollprofil führt, das Stimmenbuch spiegelt.** Ändert sich der Stimmenkasten im Vollprofil, wird er hier gleich nachgezogen. Für die Nebenfiguren führt ihr Kurzprofil.
 
-**Gliederung:** 1 Die sieben · 2 Nebenfiguren · 3 Anrede untereinander.
+**Gliederung:** 1 Die acht · 2 Nebenfiguren · 3 Anrede untereinander.
 
 ---
 
-## 1 · Die sieben
+## 1 · Die acht
 
 ### Simon Bartel
 
@@ -155,6 +155,26 @@ dokumentart: kanon
 
 *Profil: [[Vollprofil_Cilian_MacPherson#XV · Eigenheiten auf einen Blick|Vollprofil Cilian, Kapitel XV]]*
 
+### Senara O'Halloran
+
+| Kerndaten | |
+|---|---|
+| **Geboren** | 7. April 2001 |
+| **Wohnort** | Kurstraße 5, Mansarde der Villa, Klosterbrunn |
+| **Im Tal** | Service bei O'Halloran · Bankett & Service, Kirchenchor Neelville, erste Reihe im Lager 9 |
+| **In der Gruppe** | am Rand, über zwei Orte |
+| **Sprache** | Hochdeutsch ohne Färbung; bei Gaëtan und Theodore, unter Stress und mit sich selbst *Bro*, *Digga*, *Bruder* |
+| **Genannt** | Senara; im Tal „die Tochter von O'Halloran“, im Lager 9 „die aus der ersten Reihe“ |
+
+| Stimme | |
+|---|---|
+| **Sprachmuster** | Helle, klare Stimme, schnelles Tempo, gern halbe Sätze und eine Pause an der richtigen Stelle. Kokett, ohne es darauf anzulegen. Sie spricht Hochdeutsch ohne Färbung, überall. So reden ihre Eltern und ihr Großvater, weil der Beruf es verlangt, und so ist sie aufgewachsen. Aus der Schulzeit sind ihr *Bro*, *Digga* und *Bruder* geblieben, dazu Halbsätze wie „Ich schwör.“, „Lass mal.“ und „Safe.“ Das hört man nur bei Gaëtan und Theodore, wenn sie unter Stress steht oder wenn sie mit sich selbst redet. Unter Druck bei der Arbeit wird sie leiser und knapper, unter Druck zu Hause glatt und freundlich („Passt schon“). |
+| **Referenzsatz** | sonst überall: „Ich weiß nicht, ob wir das heute noch schaffen.“ · bei Gaëtan und Theodore oder unter Stress: „Bro, ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch; *Bro*, *Digga*, *Bruder* |
+| **Beispielsätze** | (zu einem steifen Gast) „Der Champagner ist heute leider nur für Leute, die tanzen.“ · (zu einer neuen Aushilfe, der ein Glas heruntergefallen ist) „Eins. Ich hatte an meinem ersten Abend vier.“ · (zu Theodore vor dem Lager 9) „Digga, erste Reihe, oder ich geh allein.“ · (zu Gaëtan, als er die Rechnung für den Shelby hinlegt) „Bro. Ich schwör, du machst das mit Absicht.“ · (allein im Auto, im Stau) „Bruuuder.“ · (zu ihrem Vater beim Abendessen) „Passt schon, Papa.“ |
+| **Schriftliche Nachrichten** | Ein Wort, selten ein ganzer Satz, kein Gruß. Satzzeichen nur, wenn sie etwas bedeuten sollen. Ab und zu ein schwarzes Herz. Keine Sprachnachrichten. An Gaëtan und Theodore auch „Bro?“ oder „safe“. |
+
+*Profil: [[Vollprofil_Senara_OHalloran#XV · Eigenheiten auf einen Blick|Vollprofil Senara, Kapitel XV]]*
+
 ---
 
 ## 2 · Nebenfiguren
@@ -229,7 +249,7 @@ dokumentart: kanon
 
 ## 3 · Anrede untereinander
 
-**Die sieben** duzen sich und nennen sich beim Vornamen. Darüber hinaus:
+**Die acht** duzen sich und nennen sich beim Vornamen. Darüber hinaus:
 
 | Wer | Wie | Wer nicht |
 |---|---|---|
@@ -239,4 +259,4 @@ dokumentart: kanon
 
 **Wer wen wie anredet**, in den Organisationen, im Alltag und im Beruf, steht im [[Projektblatt_Dialog_Firbrook#3 · Anredetabelle|Projektblatt Dialog, Kapitel 3]]; Spitznamen und wer sie benutzt im [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden|Privaten Netz, Abschnitt 6]].
 
-**Die Profile:** [[Vollprofil_Simon_Bartel|Simon Bartel]] · [[Vollprofil_Esme_Bartel|Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]]
+**Die Profile:** [[Vollprofil_Simon_Bartel|Simon Bartel]] · [[Vollprofil_Esme_Bartel|Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Cilian MacPherson]] · [[Vollprofil_Senara_OHalloran|Senara O'Halloran]]

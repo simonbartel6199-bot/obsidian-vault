@@ -534,7 +534,7 @@ Aufgewachsen ist sie in der Fischerwiek, als Tochter einer Fischerfamilie. Ihr V
 | **Alter** | 29 (geboren 1997) |
 | **Wohnort** | Glenhaven, Wohnung über einer Garage |
 | **Zuordnung** | Senaras Freund |
-| **Beruf** | Mechaniker in der Werkstatt des Autohauses für US-Autos, Oldtimer und Muscle Cars *(offen)* |
+| **Beruf** | Mechaniker in der Werkstatt des Autohauses Webb, Am Sägewerk 11, seit der Eröffnung 2024 |
 | **Körpergröße** | 1,80 m |
 
 ### II · Erscheinung und Auftreten

@@ -1,0 +1,30 @@
+---
+typ: person
+dokumentart: abgeleitet
+id: FB-P-01590
+welt: "[[Firbrook]]"
+aliases: ["FB-P-01590"]
+alter: 39
+viertel: []
+organisation: []
+quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
+tags: [firbrook, stichwort, person, entwurf]
+---
+# Marisol Webb
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+39 Jahre · Inhaberin des Autohauses Webb · Autohaus Webb, Verkauf und Werkstatt für US-Autos, Oldtimer und Muscle Cars, eröffnet 2024
+
+## Stichworte
+- hat 2024 in einer der Lärchenhallen am Sägewerk ihr Autohaus für US-Autos, Oldtimer und Muscle Cars eröffnet; im Schauraum stehen nie mehr als vier Wagen, jeder mit seiner Geschichte auf einer Karte am Spiegel
+- Am Sägewerk 11
+- rund 8
+
+## Verbunden mit
+- 
+
+## Fundstellen
+- [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
+- [[Themenband_Wirtschaft_und_Handel#8 · Außengebiete]]

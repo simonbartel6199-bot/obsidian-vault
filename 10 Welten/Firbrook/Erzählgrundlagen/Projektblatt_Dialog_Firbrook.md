@@ -107,7 +107,7 @@ Grundlage: [[Gesellschaftsstruktur#Sprachen|Gesellschaftsstruktur, Sprachen]].
 
 Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_Firbrook#2 · Mundart und Grammatik|Dialogregeln, Kapitel 2]].
 
-### 1.7 · Die sieben
+### 1.7 · Die acht
 
 | Figur | Sprache laut [[Vollprofile\|Vollprofil]] |
 |---|---|
@@ -118,6 +118,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 | [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | Hochdeutsch mit Firbrooker Einschlag |
 | [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | Hochdeutsch mit Firbrooker Einschlag, dazu gälische Wörter von Nuala |
 | [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | Hochdeutsch mit Firbrooker Einschlag; versteht Gälisch, spricht es nicht |
+| [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] | Hochdeutsch ohne Färbung; bei Gaëtan und Theodore, unter Stress und mit sich selbst *Bro*, *Digga*, *Bruder* |
 
 **Welche Marker** jede Figur benutzt, legt Kapitel 2 mit dem Referenzsatz fest.
 
@@ -138,6 +139,7 @@ Jede Figur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen. Die Vari
 | [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] | „Ich weiß nich, ob mer das heute noch schaffen.“ | nich, mer |
 | [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] | „Ich weiß nich, ob wir dat heute noch schaffen. *Dar fia!*“ | nich, dat; gälischer Ausruf von Nuala |
 | [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] | „Weiß nich, ob wir dat heute noch schaffen.“ | ohne „Ich“, nich, dat |
+| [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] | sonst überall: „Ich weiß nicht, ob wir das heute noch schaffen.“ · bei Gaëtan und Theodore oder unter Stress: „Bro, ich weiß nicht, ob wir das heute noch schaffen.“ | nichts — Hochdeutsch; dort dazu *Bro*, *Digga*, *Bruder* |
 
 ---
 
@@ -145,7 +147,7 @@ Jede Figur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen. Die Vari
 
 **Du oder Sie folgt der Nähe**, nicht dem Rang oder dem Amt ([[Dialogregeln_Firbrook#3 · Anrede|Dialogregeln, Kapitel 3]]). Dieselbe Person kann von zwei Figuren verschieden angeredet werden, wenn sie verschieden nah dran sind.
 
-### 3.1 · Die sieben
+### 3.1 · Die acht
 
 Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden|Privates Netz, Abschnitt 6]].
 
@@ -173,11 +175,12 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 | Kinder und Jugendliche | Du; sie selbst siezen Erwachsene, die sie nicht kennen |
 | Ältere unter sich, die sich ein Leben lang kennen | Du, beim Nachnamen nur aus Spaß |
 
-### 3.4 · Die sieben im Beruf
+### 3.4 · Die acht im Beruf
 
 | Figur | Wem gegenüber | Anrede |
 |---|---|---|
 | [[Vollprofil_Simon_Bartel\|Simon Bartel]] | Patienten in der Sprechstunde, in der Rollenden Praxis und auf dem RTW | Sie |
+| [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] | Gäste auf den Bällen und Festen | Sie, mit Titel und Nachnamen |
 
 ---
 
@@ -185,7 +188,7 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 **Fachlich mitreden kann nur, wer die Domäne hat**, durch Beruf, Ausbildung oder Ehrenamt. Wer keine hat, kennt Begriffe aus dem Umfeld, benutzt sie aber nicht selbstverständlich und ordnet sie nicht ein; wer keinen Dienst macht, kennt keine Kennungen. Wer dieselbe Domäne anderswo ausübt, redet auf Augenhöhe mit ([[Dialogregeln_Firbrook#6 · Erklären, Subtext, Fachsprache|Dialogregeln, Kapitel 6]]). Das Fachliche selbst steht im Fachleitfaden.
 
-### 4.1 · Die Domänen der sieben
+### 4.1 · Die Domänen der acht
 
 | Figur | Domäne | woher | Fachleitfaden |
 |---|---|---|---|
@@ -209,6 +212,8 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 | | Land- und Baumaschinentechnik | Ausbildung zum Mechatroniker |  |
 | | Musik | Bass in einer Blues- und Countryband |  |
 | | Hunde | die Hütehunde des Hofs, Bran |  |
+| [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] | Gastronomie und Service | Beruf: Restaurantfachfrau, leitet bei O'Halloran · Bankett & Service den Service im Saal; kennt sich mit Wein aus |  |
+| | Musik | Sopran im Kirchenchor Neelville |  |
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
 
@@ -218,7 +223,8 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 | Landwirtschaft | Rhiannon, Cilian | derselbe Hof; sie die Weide und das Vieh, er die Maschinen |
 | Hunde | Tristan, Rhiannon, Cilian | Tristan mit dem Malamute, die beiden mit Bran und den Hütehunden des Hofs |
 | Skijöring | Tristan, Rhiannon | dieselben Feldwege im Winter, er mit dem Malamute, sie mit dem Husky ([[Privates_Netz_Firbrook\|Privates Netz]]) |
-| Musik | Simon, Tristan, Rhiannon, Cilian | jeder in seiner Musik; was die anderen spielen, wissen sie nur zum Teil ([[Privates_Netz_Firbrook\|Privates Netz]]) |
+| Gastronomie | Justine, Senara | dasselbe Handwerk an verschiedenen Orten: sie das Café, Senara der Saal beim Bankett |
+| Musik | Simon, Tristan, Rhiannon, Cilian, Senara | jeder in seiner Musik; was die anderen spielen, wissen sie nur zum Teil ([[Privates_Netz_Firbrook\|Privates Netz]]) |
 
 ### 4.3 · Die übrigen Domänen der Welt
 
@@ -244,4 +250,4 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 ### 5.2 · Was nicht in die Medien kommt
 
 - **Einsätze** stehen nur so im Herald, wie die Polizei sie meldet; wer mitgefahren ist, sagt nichts darüber.
-- **Was in den Familien und zwischen den sieben passiert**, steht in keinem Medium; davon weiß nur, wer dabei war oder wem es erzählt wurde ([[Privates_Netz_Firbrook|Privates Netz]]).
+- **Was in den Familien und zwischen den acht passiert**, steht in keinem Medium; davon weiß nur, wer dabei war oder wem es erzählt wurde ([[Privates_Netz_Firbrook|Privates Netz]]).

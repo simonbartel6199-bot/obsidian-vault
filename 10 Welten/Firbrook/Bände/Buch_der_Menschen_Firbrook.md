@@ -789,6 +789,8 @@ Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und
 
 **Aron Rioux (39), Autohaus Rioux** — Werkstatt und Abschleppdienst rund um die Uhr; an Renntagen stehen seine zwei Abschleppwagen an den Bergestationen des Rings.
 
+**Marisol Webb (39), Inhaberin des Autohauses Webb** — hat 2024 in einer der Lärchenhallen am Sägewerk ihr Autohaus für US-Autos, Oldtimer und Muscle Cars eröffnet; im Schauraum stehen nie mehr als vier Wagen, jeder mit seiner Geschichte auf einer Karte am Spiegel.
+
 **Damien Bartel (56), Haustechnik Bartel** — führt den Betrieb, den sein Vater aufgebaut hat, mit rund 60 Leuten für Heizung, Sanitär und Elektro; wohnt in Kirchacker. Fährt im Winter selbst noch Notdienst, wenn irgendwo eine Heizung ausfällt. Kurzprofil: [[Kurzprofile_Familie_Bartel#Damien Bartel|Kurzprofile Familie Bartel]].
 
 **Leanne Goulet (46), Tankstelle Herluinstraße** — an der Ausfallstraße hinter dem Güterbahnhof, wo alle tanken, die durch die Engstelle kommen.

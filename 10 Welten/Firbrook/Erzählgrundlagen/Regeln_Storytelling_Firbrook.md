@@ -175,7 +175,7 @@ dokumentart: leitfaden
 
 ## 13 · Einsätze
 
-- Rahmen und Detailgrad aus der Vorgabe: was, wer, Ausgang. Einsätze ohne eine der sieben: je ein Halbsatz; mit einer der sieben: ausgespielt.
+- Rahmen und Detailgrad aus der Vorgabe: was, wer, Ausgang. Einsätze ohne eine der acht: je ein Halbsatz; mit einer der acht: ausgespielt.
 - Erzählt aus Sicht der beteiligten Figur; was anderswo passiert, hört sie über Funk.
 - Eher gerafft als Echtzeit. Ein Einsatzkapitel gehört dem Einsatz; wer nicht vor Ort ist, höchstens mittelbar.
 
