@@ -17,14 +17,30 @@ setzt keine eigenen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 7 (Einordnung); Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Bauwerk oder Nummer>"`, `bauform "<Bauwerk>"`, `suche "<Name>"`; dazu Sammelliste, Plan und Vorbildband |
+| **3 · Aufnehmen und einstufen** | Aufnahmekriterium prüfen (Abschnitt 1), Stufe A, B, C, E oder G wählen (Abschnitt 2), nächste freie Nummer des Orts vergeben (Abschnitt 4) |
+| **4 · Schreiben** | Kopfzeile, kursive Zeile und Beschreibung nach Stufe (Abschnitt 5), Maße fett, reich nach Baustil und Epoche; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe in den Führer |
+| **5 · Abschließen** | dieselbe Nummer im Kommentar des Plans, Teilabschluss und Gesamtübersicht nachziehen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 8) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Aufnahme, Stufe, Beschreibung, Maße und Material; die nächste freie Nummer nach Abschnitt 4 |
+| **Der Auftraggeber entscheidet** | die Freigabe; jeden Wechsel der Stufe, auch zu G; jede Änderung an Maßen, die ein Gebäudebuch oder einen Plan mitzieht |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für den Gebäudeführer heißt das:** Die gebaute Welt ist reich. Zierrat ist erhalten,
 Fassaden sind gepflegt, Ensembles sind geschlossen, Baulücken sind die Ausnahme. Was
@@ -34,13 +50,10 @@ anderswo abgerissen wurde, steht hier noch.
 
 **Im Zweifel die reichere Variante.**
 
-**Die drei Grenzen:**
+**Fachliche Richtigkeit bleibt:** Stilmerkmale, Bauweisen und Maße sind stimmig.
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Stilmerkmale, Bauweisen und Maße sind stimmig.
-3. **Konflikt und Reibung bleiben erlaubt** — ein Kriegsschaden, eine Baulücke, eine
-   misslungene Sanierung, wenn es einen Grund hat.
+**Reibung ist erlaubt, wenn sie einen Grund hat:** ein Kriegsschaden, eine Baulücke, eine
+misslungene Sanierung.
 
 ---
 
@@ -208,14 +221,12 @@ Gebäudeführer selbst.
 - [ ] Ist überall die reichere plausible Variante gewählt worden?
 - [ ] Hat jeder Eintrag die Überschrift mit Nummer und die Kopfzeile aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Steht dieselbe Nummer im Kommentar des Plans?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Gebäudeführer regelt das Verzeichnis aller Bauwerke — den Grundsatz, dass
-die Welt besser sein darf als die Realität, das Aufnahmekriterium, die fünf Stufen A, B,
-C, E und G mit der Arbeitsteilung zwischen Führer und Buch bei Stufe G, die Gliederung
-nach Geografie mit Teilabschlüssen und Gesamtübersicht, die dauerhafte Nummerierung mit
-Ortskürzel, den Eintrag mit Kopfzeile, Datenzeile und Umfang je Stufe, die Sammelliste
-als Vorlauf und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Gebäudeführer liest.
+Ein Eintrag ist fertig, wenn er freigegeben ist, Nummer, Stufe und Umfang stimmen, die
+Nummer im Plan steht, Teilabschluss und Gesamtübersicht nachgezogen sind und die
+Selbstprüfung der Weltdatenbank ohne Fehler läuft.

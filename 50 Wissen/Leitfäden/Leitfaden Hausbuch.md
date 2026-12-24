@@ -15,14 +15,30 @@ Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden, Teil A für ein Haus, Teil B für eine Wohnung; Leitfaden Dokumenttypen, Abschnitt 6 (wann ein eigenes Buch); die Vollprofile der Bewohner; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Adresse>"`, `wer "<Bewohner>"`, Formen mit `formen "Hausbuch"`; dazu Gebäudeführer, Gebietsband und Vorbildband |
+| **3 · Plan zuerst** | Lageplan und Grundrisse entstehen vor oder mit dem Text (Leitfaden Pläne); möblierte Fassungen und Gartenzeichnung gehören dazu |
+| **4 · Schreiben** | Kapitel für Kapitel nach dem Aufbau (Abschnitt 2 oder 10), Räume im Rundgang, jeder Gegenstand am möblierten Plan geprüft; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe ins Buch |
+| **5 · Abschließen** | Grundriss-Skript mit `--pruefen` ohne Befund, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 18) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Räume, Einrichtung, Garten, Nebengebäude, Kanon-Grundsatz, Eigenheit des Hauses; Produkte nur, wo der Auftraggeber eines benannt hat |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels; jedes konkrete Produkt; jeden Widerspruch zu Plan, Vollprofil oder Kanon |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Häuser heißt das:** Die alte Substanz ist erhalten, Sanierungen sind sorgfältig,
 die Fassade ist gepflegt, der Garten angelegt. Wo modernisiert wurde, sieht man es an
@@ -33,14 +49,11 @@ einer Sanierung.
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
+**Fachliche Richtigkeit bleibt:** Maße, Durchgänge, Statik und Erschließung funktionieren
+wie in der Wirklichkeit.
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Maße, Durchgänge, Statik und Erschließung
-   funktionieren wie in der Wirklichkeit.
-3. **Konflikt und Reibung bleiben erlaubt** — ein Raum darf eng sein, eine Treppe steil,
-   ein Keller feucht, wenn es einen Grund hat.
+**Reibung ist erlaubt, wenn sie einen Grund hat:** ein Raum darf eng sein, eine Treppe
+steil, ein Keller feucht.
 
 ---
 
@@ -386,14 +399,9 @@ oder nur im Buch stehen, und Flächen, die abweichen.
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Hausbuch regelt Aufbau und Tiefe von Haus- und Wohnungsbüchern — den
-Grundsatz, dass die Welt besser sein darf als die Realität, ohne Sichtbeton, die
-Lesearbeit vor dem Schreiben mit Plan vor Text, für das Hausbuch den Steckbrief als
-Tabelle, den optionalen Kanon-Grundsatz, Grundstück und Garten mit klarer Trennung, die
-Architektur von außen nach innen mit Eingang und optionaler Baugeschichte, die
-Flächentabelle mit Himmelsrichtung und Nebenflächen, die Erschließung, die Räume im
-Rundgang mit Gegenständen in zwei Ausschnitten, für das Wohnungsbuch Gebäude, Lage im
-Haus, Raumaufteilung, Räume und optionale Gemeinschaftsflächen mit der Regel, dass
-Alleingenutztes zur Wohnung und Geteiltes zum Haus gehört, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank Haus- und Wohnungsbücher liest.
+Das Haus- oder Wohnungsbuch ist fertig, wenn jedes Kapitel freigegeben ist, Plan und
+Buch bei Räumen und Flächen übereinstimmen, die möblierten Fassungen ohne Befund geprüft
+sind, die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank ohne
+Fehler läuft.

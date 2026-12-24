@@ -6,7 +6,7 @@ Gebäudeführer und Plänen zusammenhängt.
 
 **Gegenstand:** Wache, Revier, Rettungswache, Betriebshof, Depot, Leitstelle — jedes
 Gebäude, in dem eine Organisation arbeitet. Wann es ein eigenes Buch bekommt, steht im
-**Leitfaden Dokumenttypen, Abschnitt 6.4** und im **Leitfaden Ortsband, Kapitel 5**.
+**Leitfaden Dokumenttypen, Abschnitt 6.4** und im **Leitfaden Ortsband, Abschnitt 7** (Gefahrenabwehr, Das Gerätehaus).
 
 **Er regelt nicht:** die Organisation selbst (Leitfaden Organisationsband), öffentliche
 Bauwerke (Leitfaden Bauwerksbuch), Wohnhäuser (Leitfaden Hausbuch) und die Zeichnung
@@ -19,14 +19,30 @@ Organisation stehen im Organisationsband, auch wenn sie hier sitzen.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 6.4 und Leitfaden Ortsband, Abschnitt 7 (wann ein eigenes Buch); den Organisationsband; die Projektfassung des Fachleitfadens; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Gebäude>"`, `fahrzeuge "<Organisation>"`, Formen mit `formen "Dienstgebäudebuch"`; dazu Pläne und Gebäudeführer |
+| **3 · Plan zuerst** | Stellplätze, Tore und Wege sind gerechnet, bevor ein Fahrzeug darin beschrieben wird (Abschnitt 1) |
+| **4 · Schreiben** | Kopf, dann die Abschnitte 1 bis 5 (Abschnitt 2), je Raum die sieben Etiketten; Außenarchitektur grob oder selbst nach dem Zuschnitt (Abschnitt 3); Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe ins Buch |
+| **5 · Abschließen** | Stellplätze mit Organisationsband und Fuhrparkdokument abgleichen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 10) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | Räume, Ausstattung, Wanddeko, Alarmweg, Parkplätze, Hof |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Änderung der Stellplatzbelegung (sie läuft in Organisationsband und Fuhrparkdokument mit); jedes Fahrzeug, das nicht in seinen Stellplatz passt |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für Dienstgebäude heißt das:** Die Wache ist sauber, die Technik funktioniert, die
 Räume sind hell, die Küche ist gut ausgestattet, der Hof ist aufgeräumt. Wer in einem
@@ -37,14 +53,11 @@ alle, getrennt und ausreichend groß.
 
 **Im Zweifel die schönere Variante.**
 
-**Die drei Grenzen:**
+**Fachliche Richtigkeit bleibt:** Hallenmaße, Torbreiten, Schwarz-Weiß-Trennung,
+Leitstellentechnik und Alarmwege funktionieren wie in der Wirklichkeit.
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Hallenmaße, Torbreiten, Schwarz-Weiß-Trennung,
-   Leitstellentechnik und Alarmwege funktionieren wie in der Wirklichkeit.
-3. **Konflikt und Reibung bleiben erlaubt** — ein Provisorium, eine zu enge Halle, ein
-   Anbau aus Not, wenn es einen Grund hat.
+**Reibung ist erlaubt, wenn sie einen Grund hat:** ein Provisorium, eine zu enge Halle,
+ein Anbau aus Not.
 
 ---
 
@@ -240,14 +253,12 @@ Fuhrparkdokument sie führt.
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Stehen Räume, Maße, Personen und Stellplätze in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Dienstgebäudebuch regelt Aufbau und Tiefe des Buchs über das Gebäude einer
-Organisation — den Grundsatz, dass die Welt besser sein darf als die Realität, ohne
-Sichtbeton, den Kopf mit Zuschnitt und der Architekturteilung nach Bemerkenswertheit,
-den Einstieg über das Parken, den Alarmweg für Einsatzgebäude, die Beschreibung
-Gebäudeteil für Gebäudeteil mit sieben verbindlichen Raumetiketten, die bewusst doppelte
-Stellplatzbelegung mit dem Plan als Schiedsrichter, den Hof und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Dienstgebäudebuch liest.
+Das Dienstgebäudebuch ist fertig, wenn jeder Teil freigegeben ist, Plan, Buch,
+Organisationsband und Fuhrparkdokument bei den Stellplätzen übereinstimmen, die
+Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler läuft.

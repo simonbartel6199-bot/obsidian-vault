@@ -15,14 +15,30 @@ Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitte 6.3 und 8.4 (wann ein eigenes Buch); den Eintrag im Gebäudeführer mit Stufe G; bei bewohnten Teilen den Leitfaden Hausbuch; Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Bauwerk>"`, `bauform "<Bauwerk>"`, Termine mit `termine JJJJ-MM-TT`, Formen mit `formen "Bauwerksbuch"`; dazu die Quellen aus Abschnitt 2 |
+| **3 · Plan zuerst** | Grundriss und Detailserie entstehen vor oder mit dem Text (Leitfaden Pläne); die Maßkette muss die Gesamtmaße ergeben |
+| **4 · Schreiben** | fester Rahmen und freie Mitte (Abschnitt 1), Maße aus dem Gebäudeführer, prächtig nach Baustil und Epoche; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe ins Buch |
+| **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 10) |
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | die Kapitel der freien Mitte, Ausstattung mit Herkunft, Nutzung, Bauetappen, der eigene Grundriss |
+| **Der Auftraggeber entscheidet** | die Freigabe; jede Abweichung von den Maßen des Gebäudeführers; gerahmte Lücken für das Ausnahmenregister |
+
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
 **Für öffentliche Bauwerke heißt das mehr als irgendwo sonst:** Die Türme stehen noch,
 die Fenster sind original oder sorgfältig ersetzt, die Ausstattung ist vollständig, der
@@ -33,14 +49,11 @@ abgerissen, verkauft oder zugemauert wurde, wurde hier erhalten.
 
 **Im Zweifel die prächtigere Variante.**
 
-**Die drei Grenzen:**
+**Fachliche Richtigkeit bleibt:** Bautypen, Konstruktion, Stilmerkmale und Liturgie,
+Museumsbetrieb oder Spielbetrieb werden korrekt abgebildet.
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Fällt später eine hübschere
-   Variante ein, wird geprüft, was sie nach sich zieht und ob der Aufwand sich lohnt.
-2. **Fachliche Richtigkeit bleibt.** Bautypen, Konstruktion, Stilmerkmale und
-   Liturgie, Museumsbetrieb oder Spielbetrieb werden korrekt abgebildet.
-3. **Konflikt und Reibung bleiben erlaubt** — ein Kriegsschaden, eine umstrittene
-   Restaurierung, ein fehlender Turm, wenn es einen Grund hat.
+**Reibung ist erlaubt, wenn sie einen Grund hat:** ein Kriegsschaden, eine umstrittene
+Restaurierung, ein fehlender Turm.
 
 ---
 
@@ -251,14 +264,12 @@ Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
 - [ ] Kommt kein Sichtbeton vor?
 - [ ] Ist überall die prächtigere plausible Variante gewählt worden?
 - [ ] Stehen Räume, Maße, Personen und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
+- [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Bauwerksbuch regelt Rahmen und Freiheit des Buchs über ein öffentliches
-Bauwerk — den Grundsatz, dass die Welt besser sein darf als die Realität und hier
-besonders prächtig und erhalten, den festen Rahmen aus Kopf mit Maßkette,
-Gesamteindruck, Grundriss und Maße, Nutzung heute und dem Bau in Etappen, die freie
-Mitte, die dem Bauwerk folgt, mit Rundgang, Besucherweg und Hausbuchregeln für bewohnte
-Teile, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank das Bauwerksbuch liest.
+Das Bauwerksbuch ist fertig, wenn jedes Kapitel freigegeben ist, die Maßkette aufgeht,
+Plan und Buch übereinstimmen, die Checkliste ganz erfüllt ist und die Selbstprüfung der
+Weltdatenbank ohne Fehler läuft.
