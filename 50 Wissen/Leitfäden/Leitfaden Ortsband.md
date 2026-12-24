@@ -6,66 +6,50 @@ wiederkehrenden Muster so explizit machen, dass sie sich auf jeden neuen Ort und
 neue Stadt übertragen lassen, ohne von vorne erfunden zu werden.
 
 **Gegenstand:** der Band über einen Ort — Stadt, Dorf, Insel, Hafen, Siedlung — innerhalb
-einer übergeordneten Einheit, und die **Stadt als oberste Ebene** (früher
-„Stadtkompendium"). Kapitelfolge und Abgrenzung zu anderen Dokumenttypen stehen im
+einer übergeordneten Einheit, und die **Stadt als oberste Ebene**. Kapitelfolge und Abgrenzung zu anderen Dokumenttypen stehen im
 **Leitfaden Dokumenttypen, Abschnitt 3**.
 
 **Er regelt nicht:** das Viertel einer Stadt (Leitfaden Viertelband), Gebäude und
 Organisationen (eigene Leitfäden), Personen (Leitfaden Personen) und die Pläne
 (Leitfaden Pläne).
 
-**Er ersetzt:** den Leitfaden Ortsband und den Leitfaden für Stadtkompendien. Die
-Abschnitte 1 bis 12 tragen die Nummern des früheren Leitfadens Ortsband.
+---
+
+## 0 · Kurzablauf *(Entwurf)*
+
+| Schritt | Was |
+|---|---|
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 3 (Kapitelfolge, Abgrenzung zu anderen Typen); Leitfaden Personen, Teil A (Personenzeile, Aufhänger); Regelbuch, Abschnitte 2 und 3 (vor dem Schreiben, Ablauf je Kapitel) |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Ort>"`, `suche "<Ort>"`, Zahlen mit `zahl "<Wort>"`, Entfernungen mit `entfernung "<A>" "<B>"`, Formen mit `formen "Ortsband"`; dazu die Quellen aus Abschnitt 1 |
+| **3 · Grundsatzentscheidungen vorlegen** | Größe, Politik und Ergänzungsdokumente (Teil A) als Vorschlag; ohne Einwohner, Fläche, Lage, Gliederung und Teil A beginnt kein Ortsband (Abschnitt 1) |
+| **4 · Plan mitführen** | der Ortsplan entsteht parallel (Leitfaden Pläne); was der Plan nicht hergibt, steht nicht im Text |
+| **5 · Schreiben** | Kapitel für Kapitel nach der Kapitelfolge (Abschnitt 2), je Kapitel Zweck, Umfang und Pflichtfragen, dazu die laufenden Regeln (Abschnitt 13); jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **6 · Abschließen** | Register nachziehen (Regelbuch 3.5), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 14) |
+
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
+
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | alles Neue: Kapitelinhalte, Namen, Personen, Zahlen, die noch in keinem Register stehen; die Grundsatzentscheidungen aus Teil A; Auslagerungen in eigene Dokumente; neue Labels |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels; Größe, Politik und Ergänzungsdokumente (Teil A), auch „dazwischen“ je Thema; ob Hersteller und Modell eines Fahrzeugs im Kanon stehen; jeden Widerspruch zum Kanon; jede schönere Variante, die bestehenden Kanon ändert; neue Labels in diesem Leitfaden |
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
 
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
+**Für Ortsbände heißt das:** Der Altbau wurde saniert statt abgerissen, die Bahnstrecke
+wurde nie stillgelegt, der Platz wurde begrünt statt zugeparkt, das Handwerk gibt es
+noch, die Fassade ist gestrichen, das Rathaus hat seinen Turm behalten. Die Erdgeschosse
+sind belebt, die Betriebe in zweiter Generation, junge Leute bleiben oder kommen zurück.
 
-**Sie ist kein Abbild.** Sie ist eine Welt, in der die guten Entscheidungen getroffen
-wurden: Der Altbau wurde saniert statt abgerissen, die Bahnstrecke wurde nie
-stillgelegt, der Platz wurde begrünt statt zugeparkt, das Handwerk gibt es noch, die
-Fassade ist gestrichen, das Rathaus hat seinen Turm behalten.
+**Im Zweifel die schönere Variante.**
 
-**Im Zweifel die schönere Variante.** Wo zwei Fassungen gleich plausibel sind, wird die
-gewählt, die reicher, erhaltener und freundlicher ist. Das ist keine Beschönigung,
-sondern die Grundentscheidung des Projekts.
-
-**Was das konkret heißt:**
-
-| Statt | Besser |
-|---|---|
-| Leerstand, Verfall, geschlossene Läden als Normalzustand | belebte Erdgeschosse, Betriebe in zweiter Generation |
-| abgerissen, überbaut, zugeschüttet | erhalten, saniert, umgenutzt |
-| Zweckbau, Beton, Asphalt | Material, Handwerk, Zierrat, gepflegtes Grün |
-| Verwaltung als Hindernis | Verwaltung, die funktioniert und Leute, die ihre Arbeit können |
-| Männer in allen Führungsrollen, Frauen am Rand | Frauen selbstverständlich in Leitung, Technik, Handwerk und Einsatz |
-| überaltert, wegziehend, resigniert | junge Leute, die bleiben oder zurückkommen |
-| stillgelegt, eingestellt, wegrationalisiert | Strecke fährt, Schule offen, Laden da |
-| grau in grau | Farbe, Licht, Jahreszeiten, Feste |
-
-**Die drei Grenzen dieses Grundsatzes:**
-
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Schöner heißt nie widersprüchlich.
-   Fällt später eine hübschere Variante ein, wird sie nicht stillschweigend eingebaut und
-   auch nicht reflexhaft verworfen, sondern **geprüft**: Was zieht sie nach sich, welche
-   Dokumente, Pläne und Zahlen müssten mitlaufen, und **lohnt der Aufwand das Ergebnis?**
-   Die Antwort darf Ja sein. Sie wird vorgelegt und entschieden, nicht nebenbei
-   getroffen; wird geändert, läuft die ganze Kaskade mit.
-2. **Fachliche Richtigkeit bleibt.** Normen, Technik, Abläufe und Fachsprache werden
-   korrekt abgebildet. Schöner heißt nicht falsch.
-3. **Konflikt und Reibung bleiben erlaubt.** Eine freundliche Welt ist keine
-   konfliktfreie. Es gibt Streit, alte Rechnungen, Sorgen und Trauer — sie sind nur nicht
-   der Grundton, sondern das, was sich im Grundton abhebt.
-
-**Die Prüffrage nach jedem Kapitel:** Habe ich hier aus Gewohnheit die graue Variante
-geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
+**Fachliche Richtigkeit bleibt:** Normen, Technik, Abläufe und Fachsprache werden
+korrekt abgebildet.
 
 ---
 
@@ -137,6 +121,8 @@ gezeichnet ist, beschreibt etwas, das sich beim Zeichnen als unmöglich herausst
 ---
 
 ## 2 · Umfang des ganzen Bandes
+
+Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
 
 | Ortsgröße | Richtwert |
 |---|---|
@@ -459,7 +445,7 @@ oder jemanden aus einer bestimmten Ecke des Orts.
 - Hat jede Person Name, Alter, Rolle und einen Aufhänger?
 - Gibt es zu jeder bespielten Einrichtung jemanden?
 - Stimmen Alters- und Geschlechterverteilung in der Gruppe?
-- Steht jeder Name im Namensregister?
+- Ist jeder Name mit der Namensdatenbank vorgeschlagen und geprüft?
 
 ### Funktionsträger stehen in zwei Kapiteln
 
@@ -639,7 +625,8 @@ nur weil eine Schrift eine Lücke hat** — lieber ein Zeichen in Ersatzschrift 
 - **Nach größeren Ergänzungen** einen eigenen Konsistenzdurchgang machen, nach Änderungen
   den automatischen Konsistenz-Check laufen lassen.
 - **Gefundene Ungereimtheiten werden benannt, nicht automatisch repariert** — die
-  Entscheidung liegt beim Autor.
+  Entscheidung liegt beim Autor. Offensichtliche Schreib- und Rechenfehler werden
+  sofort berichtigt und genannt (Regelbuch 1.1).
 - **Vor jeder Auslieferung** technisch prüfen: Links, Zeichen, Tabellen, Export.
 
 ---
@@ -682,7 +669,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 - [ ] Steht „Was das bedeutet" überall dort, wo eine Abhängigkeit von außen besteht?
 - [ ] Hat die Gefahrenabwehr ihren Begründungsabsatz?
 - [ ] Ist beim Gerätehaus die Schwelle zum eigenen Gebäudebuch geprüft?
-- [ ] Hat jede benannte Person einen Aufhänger, und steht sie im Namensregister?
+- [ ] Hat jede benannte Person einen Aufhänger, und ist ihr Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Ist ab zweistelliger Personenzahl der Personenband angelegt, mit Tabelle und Verweis hier?
 
 **Laufende Regeln**
@@ -697,12 +684,9 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Ortsband regelt Ortsbände vom kleinen Ort bis zur Stadt als oberster
-Ebene — den Grundsatz, dass die Welt besser sein darf als die Realität, die
-Grundsatzentscheidungen über Größe, Politik und Ergänzungsdokumente, die Lesearbeit vor
-dem Schreiben, Umfangsspannen und Kapitelfolge, je Kapitel Zweck, Umfang, Pflichtfragen,
-Form, Musterabsatz und häufige Fehler, die Zusatzkapitel im Hauptort, die Abgrenzung zu
-anderen Dokumenten, die laufenden Regeln von der Personenformel über die festen Labels
-und die Zahlen-Disziplin bis zur Arbeitsweise, und eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Ortsband liest.
+Der Ortsband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in seiner
+Umfangsspanne liegt oder die Abweichung begründet ist, die Register nachgezogen sind,
+die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler
+läuft.

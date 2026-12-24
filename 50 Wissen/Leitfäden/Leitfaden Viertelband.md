@@ -16,53 +16,39 @@ und Wandel.
 
 ---
 
-## Grundsatz · Die Welt ist besser als die Realität
+## 0 · Kurzablauf *(Entwurf)*
 
-**Dieser Grundsatz steht gleich hinter der Konsistenz und gilt in jedem Dokument, in
-jedem Kapitel, in jedem Satz.**
-
-**Die Welt darf und soll bunter, schöner, erhaltener, sauberer, verschnörkelter,
-ausführlicher, pompöser, detailreicher, fröhlicher, optimistischer, jünger,
-progressiver, weiblicher, grüner, historischer und intakter sein als die Realität.**
-
-**Sie ist kein Abbild.** Sie ist eine Welt, in der die guten Entscheidungen getroffen
-wurden: Der Altbau wurde saniert statt abgerissen, die Bahnstrecke wurde nie
-stillgelegt, der Platz wurde begrünt statt zugeparkt, das Handwerk gibt es noch, die
-Fassade ist gestrichen, das Rathaus hat seinen Turm behalten.
-
-**Im Zweifel die schönere Variante.** Wo zwei Fassungen gleich plausibel sind, wird die
-gewählt, die reicher, erhaltener und freundlicher ist. Das ist keine Beschönigung,
-sondern die Grundentscheidung des Projekts.
-
-**Was das konkret heißt:**
-
-| Statt | Besser |
+| Schritt | Was |
 |---|---|
-| Leerstand, Verfall, geschlossene Läden als Normalzustand | belebte Erdgeschosse, Betriebe in zweiter Generation |
-| abgerissen, überbaut, zugeschüttet | erhalten, saniert, umgenutzt |
-| Zweckbau, Beton, Asphalt — **Sichtbeton kommt nie vor** | Material, Handwerk, Zierrat, gepflegtes Grün |
-| Verwaltung als Hindernis | Verwaltung, die funktioniert und Leute, die ihre Arbeit können |
-| Männer in allen Führungsrollen, Frauen am Rand | Frauen selbstverständlich in Leitung, Technik, Handwerk und Einsatz |
-| überaltert, wegziehend, resigniert | junge Leute, die bleiben oder zurückkommen |
-| stillgelegt, eingestellt, wegrationalisiert | Strecke fährt, Schule offen, Laden da |
-| grau in grau | Farbe, Licht, Jahreszeiten, Feste |
+| **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitte 1 und 2 (gemeinsame Bausteine, wann ein Viertel einen Band bekommt); Leitfaden Ortsband, Abschnitt 13 (laufende Regeln, Personenformel); Regelbuch, Abschnitte 2 und 3 |
+| **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Viertel>"`, `suche "<Viertel>"`, Zahlen mit `zahl "<Wort>"`, Halte mit `halt "<Ort>"`, Formen mit `formen "Viertelband"`; dazu die Quellen aus Abschnitt 1 |
+| **3 · Grenzen klären** | Grenzen, Einwohner, Fläche, Bauzeit und Prägung müssen feststehen; die Grenzen stehen im Plan, bevor der Text sie beschreibt (Abschnitt 1) |
+| **4 · Schreiben** | die fünfzehn Kapitel in ihrer Folge (Abschnitt 3), Nummern bleiben auch bei fehlenden optionalen Kapiteln; jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Abschließen** | Register nachziehen (Regelbuch 3.5), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 20) |
 
-**Die drei Grenzen dieses Grundsatzes:**
+**Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
 
-1. **Konsistenz geht vor — aber nichts ist in Stein.** Schöner heißt nie widersprüchlich.
-   Fällt später eine hübschere Variante ein, wird sie nicht stillschweigend eingebaut und
-   auch nicht reflexhaft verworfen, sondern **geprüft**: Was zieht sie nach sich, welche
-   Dokumente, Pläne und Zahlen müssten mitlaufen, und **lohnt der Aufwand das Ergebnis?**
-   Die Antwort darf Ja sein. Sie wird vorgelegt und entschieden, nicht nebenbei
-   getroffen; wird geändert, läuft die ganze Kaskade mit.
-2. **Fachliche Richtigkeit bleibt.** Normen, Technik, Abläufe und Fachsprache werden
-   korrekt abgebildet. Schöner heißt nicht falsch.
-3. **Konflikt und Reibung bleiben erlaubt.** Eine freundliche Welt ist keine
-   konfliktfreie. Es gibt Streit, alte Rechnungen, Sorgen und Trauer — sie sind nur nicht
-   der Grundton, sondern das, was sich im Grundton abhebt.
+| Wer | Was |
+|---|---|
+| **Claude berichtigt selbst und nennt es** | offensichtliche Schreib- und Rechenfehler; verschiebt das weitere Dinge, vorher Bescheid geben |
+| **Claude schlägt vor, als Entwurf** | alles Neue: Kapitelinhalte, Namen, Personen, Betriebe, Zahlen, die noch in keinem Register stehen; ob ein optionales Kapitel entsteht |
+| **Der Auftraggeber entscheidet** | die Freigabe jedes Kapitels; jeden Widerspruch zum Kanon, zum Stadtband oder zu den Nachbarvierteln; jede schönere Variante, die bestehenden Kanon ändert |
 
-**Die Prüffrage nach jedem Kapitel:** Habe ich hier aus Gewohnheit die graue Variante
-geschrieben, obwohl die schönere genauso plausibel gewesen wäre?
+---
+
+## Grundsatz · Die Welt ist besser als die Realität *(Entwurf)*
+
+**Der Grundsatz mit seinen drei Grenzen und der Prüffrage steht im Leitfaden
+Worldbuilding, Abschnitt „Grundsatz“.** Er gilt in jedem Kapitel und jedem Satz.
+
+**Für Viertelbände heißt das:** belebte Erdgeschosse, Betriebe in zweiter Generation,
+Häuser erhalten, saniert oder umgenutzt statt abgerissen, Material, Handwerk, Zierrat und
+gepflegtes Grün. **Sichtbeton kommt nie vor.**
+
+**Im Zweifel die schönere Variante.**
+
+**Fachliche Richtigkeit bleibt:** Normen, Technik, Abläufe und Fachsprache werden
+korrekt abgebildet.
 
 ---
 
@@ -85,6 +71,8 @@ gezeichnet ist, lässt sich nicht gegen seine Nachbarn abgrenzen.
 ---
 
 ## 2 · Umfang des ganzen Bandes
+
+Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
 
 | Viertel | Richtwert |
 |---|---|
@@ -414,8 +402,8 @@ Personenband, hier bleibt die Tabelle mit Verweis.
 **Gliederung:** erst Funktionsträger, dann Bewohner **nach Straße oder Block** — das
 Viertel selbst ist schon das Teilgebiet.
 
-**Es gelten die Regeln des Ortsbands:** Personenzeile mit Aufhänger, Eintrag im
-Namensregister, geprüfte Verteilung nach Alter und Geschlecht, und die Zwei-Ausschnitte-
+**Es gelten die Regeln des Ortsbands:** Personenzeile mit Aufhänger, Name mit der
+Namensdatenbank vorgeschlagen und geprüft, geprüfte Verteilung nach Alter und Geschlecht, und die Zwei-Ausschnitte-
 Regel für Funktionsträger — das Menschenkapitel beantwortet, wer jemand ist, das
 Fachkapitel, was sein Amt bedeutet.
 
@@ -507,7 +495,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 - [ ] Haben inhabergeführte Betriebe einen Namen, Ketten nicht?
 - [ ] Arbeitet „Wer hier wohnt" mit Früher und Heute und verweist auf die Gesellschaftsstruktur?
 - [ ] Nennt der Tagesrhythmus nur auffällige Zeiten?
-- [ ] Hat jede benannte Person einen Aufhänger und einen Registereintrag?
+- [ ] Hat jede benannte Person einen Aufhänger, und ist ihr Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Bleiben die Kapitelnummern erhalten, auch wenn ein optionales Kapitel entfällt?
 - [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
@@ -516,11 +504,9 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ---
 
-## Fertig
+## Fertig *(Entwurf)*
 
-Der Leitfaden Viertelband regelt die Tiefe aller fünfzehn Kapitel — den Grundsatz, dass
-die Welt besser sein darf als die Realität, die Lesearbeit vor
-dem Schreiben, drei Umfangsspannen nach Ausstattung des Viertels, die Kapitelfolge von
-außen nach innen mit drei optionalen Kapiteln, je Kapitel Zweck, Umfang, Pflichtfragen
-und Form, dazu die Abgrenzung zu Stadtband, Gebäudebüchern und Organisationsbänden und
-eine Checkliste. Dazu kommen die Formen, in denen die Weltdatenbank den Viertelband liest.
+Der Viertelband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in seiner
+Umfangsspanne liegt oder die Abweichung begründet ist, die Register nachgezogen sind,
+die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler
+läuft.
