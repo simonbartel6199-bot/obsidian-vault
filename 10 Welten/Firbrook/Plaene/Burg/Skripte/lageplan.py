@@ -1,4 +1,4 @@
-# ST-34 Burg · Lageplan (Entwurf)
+# ST-34 Burg · Lageplan
 # Aufruf im Ordner Plaene/Burg/Skripte:  python3 lageplan.py   [--png  zusätzlich eine Vorschau Burg_Lageplan.png hier im Ordner]
 # Schreibt ../Plaene/Burg_Lageplan.svg.
 #
@@ -113,7 +113,7 @@ ax.legend(handles=[Patch(fc=c, ec='#2a2622', lw=0.6, label=s) for c, s in LEG], 
           facecolor='#f4f1ea', edgecolor='#2a2622', title='Legende', title_fontsize=14).set_zorder(11)
 
 # ---- Titel ----
-ax.text(x0 + 15, y1 - 12, 'ST-34 Burg · Lageplan · 1 : 200 · 1 m = 10 px (Entwurf)', fontsize=16, zorder=10)
+ax.text(x0 + 15, y1 - 12, 'ST-34 Burg · Lageplan · 1 : 200 · 1 m = 10 px', fontsize=16, zorder=10)
 ax.text(x0 + 15, y1 - 22, 'W1–W6 Wohntürme · Burg und Burgweg aus dem Stadtplan', fontsize=10, color='#5a584f', zorder=10)
 
 fig.savefig('../Plaene/Burg_Lageplan.svg')
