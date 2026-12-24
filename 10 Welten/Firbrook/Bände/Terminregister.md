@@ -377,3 +377,16 @@ dokumentart: register
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
+
+### Aus Kurzprofile Umfeld Senara OHalloran · 2026-12-24
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Chorprobe | donnerstags; im Winter | *(offen)* | *(offen)* | Kurzprofile Umfeld Senara OHalloran | Zeitangabe · Übung | Verbindungen. Zu Senara führt die engste Verbindung der Familie: Sie besucht ihn donnerstags nach der Chorprobe, und sie sitzen in seinem Garten oder, im Winter, in seiner Küche. |
+
+### Aus Vollprofil Senara OHalloran · 2026-12-24
+
+| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
+|---|---|---|---|---|---|---|
+| Firmenführung | dienstags | *(offen)* | *(offen)* | Vollprofil Senara OHalloran | Zeitangabe · Führung | Was nicht: Listen, Kalkulationen, Papier, auch wenn ihr Vater sie dienstags in die Firmenführung einarbeitet. |
+| Jubiläumsball | Anlass: bei jedem großen Fest | *(offen)* | *(offen)* | Vollprofil Senara OHalloran | Anlass · Fest | Die Geschichte, wie sich ihre Eltern auf dem Jubiläumsball kennengelernt haben, wird bei jedem großen Fest wieder erzählt. |
