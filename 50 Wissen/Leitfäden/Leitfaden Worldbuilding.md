@@ -291,7 +291,7 @@ und die Anleitung `README.md`. Sie baut sich neu, sobald eine Quelle neuer ist.
 | **Netze** | Verbindungen, Spitznamen, wiederkehrende Gags | Beziehungsnetze |
 | **Erzählen** | Geschehen, Nachrichten, Stränge, Aufenthalte, Kleidung, Profile der Hauptfiguren | Chronik, Nachrichtenprotokoll, Kapitel, Kleiderschränke, Vollprofile |
 | **Prüfen** | Abschnitte mit Volltextsuche, Fundstellen, Zahlen, Ausnahmen, Dokumente mit Dokumentart | alle Dokumente, Zahlen- und Ausnahmenregister |
-| **Regeln** *(Entwurf)* | Leitfäden mit Abschnitten und Volltextsuche, den Formen aus ihren Abschnitten „In der Weltdatenbank“ und den Fragen ihrer Checklisten, getrennt von den Abschnitten der Welt | Leitfäden des Vaults |
+| **Regeln** | Leitfäden mit Abschnitten und Volltextsuche, den Formen aus ihren Abschnitten „In der Weltdatenbank“ und den Fragen ihrer Checklisten, getrennt von den Abschnitten der Welt | Leitfäden des Vaults |
 
 **Gearbeitet wird mit der Datenbank.** Ob ein Name, eine Zahl, eine Adresse oder ein
 Termin schon vergeben ist, wer zu einer Organisation gehört und wo etwas steht, wird mit
