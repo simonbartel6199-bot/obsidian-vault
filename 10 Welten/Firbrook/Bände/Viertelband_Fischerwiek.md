@@ -311,7 +311,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 - **Metzgerei Boysen**; **Gunnar Boysen**, 72, steht noch jeden Samstag hinter der Theke, unter der Woche sein Sohn; Weidefleisch vom MacPherson-Hof und eigene Würste. Mittags zu.
 - **Buchhandlung Hammond**, schräg gegenüber dem Schulzentrum; **Ilona Hammond**, 60, führt Schulbücher für die ganze Stadt, dazu Jugendbücher und eine Ecke mit Büchern über das Tal. Im August vor Schulbeginn bis auf die Straße voll.
 - **Kiosk Strachan** an der Haltestelle Schulzentrum; **Ayla Strachan**, 45, verkauft Brötchen, Süßes, Zeitschriften und Fahrkarten, kennt jeden Schüler beim Vornamen. Ab 7 Uhr, in den Ferien kürzer.
-- **Imbiss Ieuans** neben dem Kiosk Strachan; **Ieuan von Eporedor**, 30, Sohn der Burgherren, kocht mittags für die Schüler und abends für die Wiek und wohnt über dem Laden. Dienstag bis Samstag 11 bis 20 Uhr, mittags die Schlange vom Schulzentrum. *(Entwurf)*
+- **Imbiss Ieuans** neben dem Kiosk Strachan; **Ieuan von Eporedor**, 30, Sohn der Burgherren, kocht mittags für die Schüler und abends für die Wiek und wohnt über dem Laden. Dienstag bis Samstag 11 bis 20 Uhr, mittags die Schlange vom Schulzentrum.
 - Drogerie, Blumenladen, Apotheke, Praxen und ein Friseur in den übrigen Erdgeschossen.
 
 ### Am Stadtrand
@@ -347,7 +347,7 @@ In der Fischerwiek liegt keine Wache; sie wird von der **Wache Nordwest** gleich
 | Buchhandlung Hammond | Sveinssonstraße 20 |
 | Kiosk Strachan | Sveinssonstraße 13 |
 | Café Karlsson | Sveinssonstraße 21 |
-| Imbiss Ieuans *(Entwurf)* | Sveinssonstraße 15 |
+| Imbiss Ieuans | Sveinssonstraße 15 |
 | Apotheke | Sveinssonstraße 26 |
 | Hausarztpraxis | Sveinssonstraße 24 |
 | Kinderarztpraxis Dr. Bancroft | Sveinssonstraße 28 |

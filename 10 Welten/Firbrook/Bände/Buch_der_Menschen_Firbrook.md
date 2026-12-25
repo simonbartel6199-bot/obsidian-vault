@@ -1157,11 +1157,11 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 **Bethan von Eporedor (34), Steinrestauratorin in der Dombauhütte** — arbeitet an den Mauern der Kathedrale und lernt dort, was sie später an der eigenen Burg braucht. Soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach.
 
-**Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans** — kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber *(Name und Adresse Entwurf)*. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.
+**Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans** — kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.
 
 **Aisling MacQuarrie (43), Lehrerin an der Grundschule Unterstadt** — Frau des Kastellans Conor MacQuarrie, wohnt mit ihm und den Kindern in Wohnturm 3. Geht morgens mit Senan über die Zugbrücke hinunter zur Schule.
 
-**Orla MacQuarrie (12), Schülerin am MacCorquodale-Gymnasium** — Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen.
+**Orla MacQuarrie (12), Schülerin am MacCorquodale-Gymnasium** — Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen, in denselben Fluren wie Orla Brunel (gleicher Vorname an derselben Schule, bewusst so; Ausnahmenregister 1).
 
 **Senan MacQuarrie (9), Schüler an der Grundschule Unterstadt** — Sohn von Conor und Aisling MacQuarrie; wartet unten, wenn sein Vater morgens die Zugbrücke einmal hoch- und herunterlässt.
 

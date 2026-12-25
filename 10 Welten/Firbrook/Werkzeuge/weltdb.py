@@ -4508,7 +4508,8 @@ def selbst():
         btxt = " ".join(t for (t,) in db.execute("select text from abschnitt where band=?", (band,)))
         if not re.search(re.escape(a_) + r"\s*[×x]\s*" + re.escape(b_), btxt) and not re.search(re.escape(b_) + r"\s*[×x]\s*" + re.escape(a_), btxt):
             H(T, f"{band}: „{txt_[:80]}“ ({plan}) – dieses Maß steht nicht im Buch")
-    return out
+    # Hinweise, die eine Zeile des Ausnahmenregisters deckt, entfallen (Simon, 25.12.2026: zwei Orlas, „Option 2“)
+    return [x for x in out if x[0] != "H" or not gedeckt(x[2])]
 
 
 def selbst_bericht(pfad=None):
