@@ -96,7 +96,7 @@ dokumentart: kanon
 
 **Bruder: Cilian MacPherson (26),** Landwirt (Vollprofil). Gut zwei Jahre älter als Rhiannon, lebt und arbeitet ebenfalls auf dem Hof.
 
-**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern in Wohnhaus 2. Dass Rhiannon den Hof einmal übernimmt, ist in der Familie ausgesprochen.
+**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern in Wohnhaus 2.
 
 ### VI · Wohnen
 
@@ -180,7 +180,7 @@ dokumentart: kanon
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
 | Auto | Peugeot 208 Hybrid, Kleinwagen, Frontantrieb, 4.055 mm lang | Lack Alvao Grün; 2026 neu gekauft und finanziert, die Rate läuft | auf der Hofstelle |
-| Hund | Siberian Husky, Hündin, **Bran** | jung, gut zwei Jahre; Fell schwarz-weiß; benannt nach dem Hund des Fionn mac Cumhaill | auf dem Hof und bei ihr im Zimmer |
+| Hund | Siberian Husky, Hündin, **Bran** | jung, geboren 2024; Fell schwarz-weiß; benannt nach dem Hund des Fionn mac Cumhaill | auf dem Hof und bei ihr im Zimmer |
 | E-Gitarre | Gibson Explorer DES, Ghost Burst, limitierte Serie von 2026 | Riegelahorndecke, ELEV8-Tonabnehmer, schwarze Hardware, ohne Schlagbrett; 2026 neu gekauft, von Erspartem | in ihrem Zimmer |
 | Verstärker | Röhrenverstärker mit Box | laut genug, dass man ihn im Stall hört, wenn das Fenster offen ist | in ihrem Zimmer |
 | Aufnahme | kleines Audio-Interface am Laptop | für die Aufnahmen auf dem Konto ohne Namen; der Laptop dient auch dem Studium | in ihrem Zimmer |
@@ -196,9 +196,9 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Auf dem Hof.** Zu Fuß, mit Bran, und auf dem Traktor; über die Weiden geht es querfeldein.
 
-**In die Stadt.** Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. In die Neustadt darf sie nach 9 Uhr nicht mehr hineinfahren; nach dem Markt stellt sie den Wagen vor dem Tor ab und geht zu Fuß zum Café Justine.
+**In die Stadt.** Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. In die Neustadt darf sie nach 9 Uhr nicht mehr hineinfahren.
 
-**Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf.
+**Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf. Rhiannon fährt im Hofwagen mit; nach dem Markt bringt sie ihn aus der Altstadt, stellt ihn vor dem Tor ab und geht zu Fuß ins Café Justine.
 
 **Zu den Freunden.** Zu Ariane an den Bahnhof sind es rund 8,3 km, zu Kyle nach Glenhaven rund 13 km; im Sommer fährt sie bis in den Ollersgrund und steigt mit Bran zu ihm auf die Ollersalm.
 
@@ -208,7 +208,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Ein gewöhnlicher Tag.** Um halb sechs aufstehen, der Espressokocher auf den Herd, dann mit Bran hinaus: im Winter in den Stall, im Sommer zu den Weiden, Tiere zählen, Wasser und Zäune prüfen. Um halb acht Frühstück, danach, was der Tag braucht: Weiden umstecken, Zäune flicken, Tiere umtreiben, Heu, Reparaturen, was gerade fehlt. Mittags essen alle sechs zusammen in der Küche, an manchen Tagen hat sie gekocht. Nachmittags wieder draußen, gegen sechs der Stall. Am Abend die Gitarre in ihrem Zimmer, im Winter vorher noch das Studium am Küchentisch.
 
-**Markttage, mittwochs und samstags.** Früher auf, um fünf Uhr laden, vor sieben am Hauptplatz rund um Grahams Brunnen. Bis mittags am Stand, mit Sprüchen für jeden; danach den Wagen vor das Tor und zu Fuß ins Café Justine auf einen Kaffee, bevor es zurück auf den Hof geht.
+**Markttage, mittwochs und samstags.** Früher auf, um fünf Uhr laden, vor sieben am Hauptplatz rund um Grahams Brunnen. Bis mittags am Stand, mit Sprüchen für jeden; danach den Hofwagen aus der Altstadt vor das Tor und zu Fuß ins Café Justine auf einen Kaffee, bevor es zurück auf den Hof geht.
 
 **Durch das Jahr.** Im Frühjahr Kalben und Lammen, oft nachts, manchmal mit Kyle im Stall; im Sommer Heu und Weide, an freien Tagen auf die Ollersalm; im Herbst Absetzen und Zäune vor dem Winter; im Winter bleibt das Vieh draußen auf der Winterweide am offenen Laufstall, jeden Tag wird Heu gefahren, und mit Bran geht es zum Skijöring auf die Feldwege. Das Studium lernt sie vor allem im Winter.
 
