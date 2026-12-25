@@ -11370,14 +11370,14 @@
 "FB-P-00588": {
 "art": "person",
 "f": {
-"alter": "29",
+"alter": "33",
 "arbeit": [
 "Blumen Pendleton"
 ],
 "fuehrt": [
 "Blumen Pendleton"
 ],
-"geburtstag": "1997-05-06",
+"geburtstag": "1993-05-06",
 "ort": [
 "Klosterbrunn"
 ],
@@ -29510,14 +29510,6 @@
 "regel": "Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12."
 },
 "name": "Laden"
-},
-"FB-T-00332": {
-"art": "termin",
-"f": {
-"ort": "Esmes Gaube, Zunftgasse 14",
-"regel": "Samstag, 15:30 bis 17 Uhr"
-},
-"name": "Vorbereitung des Kindergottesdienstes"
 },
 "FB-T-00333": {
 "art": "termin",

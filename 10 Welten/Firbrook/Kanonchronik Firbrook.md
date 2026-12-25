@@ -6,6 +6,16 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-25 · `7baf5798` Firbrook: Esme – eigenständig beschrieben, Woche gelockert, Meister offen; Kira Pendleton 33, Floristmeisterin
+
+**Personen** (1)
+
+- Kira Pendleton: Alter 29 → 33; Geburtstag 1997-05-06 → 1993-05-06
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- **entfallen:** Vorbereitung des Kindergottesdienstes (termin)
+
 ## 2026-12-25 · `dd8f54a7` Firbrook: MacPherson-Hof – Land Rover Defender 110 (2015) statt G 580
 
 **Fahrzeuge, Teams und Feste** (2)

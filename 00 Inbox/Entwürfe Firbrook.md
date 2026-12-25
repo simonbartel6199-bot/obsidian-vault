@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-25 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 8 offene Punkte in 10 Dateien.**
+**129 Entwürfe, 9 offene Punkte in 11 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -187,6 +187,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Adressen | 429 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
+
+## Bände/Vollprofil_Esme_Bartel.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| IV · Beruf | 94 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
 
