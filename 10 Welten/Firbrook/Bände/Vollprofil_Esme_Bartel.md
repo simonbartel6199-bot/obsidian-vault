@@ -205,7 +205,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 | Handy | Hülle mit Trockenblumen, selbst gemacht | Akku nie über 30 % | in der Hand |
 | Hallenschuhe | Kempa Wing Lite 2.0 Women, Weiß | Michelin-Sohle, Frauenleisten | in der Sporttasche |
 | Harz und Tape | Haftmittel, Tape | Finger tapet Ivi | in der Sporttasche |
-| Auto | Toyota Yaris Hybrid 130, GR Sport, als Jahreswagen geleast (Erstzulassung 2025) | M20 Juniper Blue Metallic, Dach Mysticschwarz; 1,5 l, drei Zylinder, 130 PS Systemleistung, stufenlose Automatik, Frontantrieb | bei Simon am Mönchsufer neben dem Volvo |
+| Auto | Toyota Yaris Hybrid 130, GR Sport, als Jahreswagen geleast (Erstzulassung 2025) | M20 Juniper Blue Metallic, Dach Mysticschwarz; 1,5 l, drei Zylinder, 130 PS Systemleistung, stufenlose Automatik, Frontantrieb | bei Simon am Mönchsufer neben dem Charger |
 
 
 ### XIII · Fortbewegung
@@ -214,7 +214,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Im Alltag.** Zu Fuß. Von der Zunftgasse bis zu Blumen Pendleton sind es auf ihrem Weg durch Höfe und Durchgänge rund 1,2 km, gut eine Viertelstunde quer durch die Neustadt und über die Brücke nach Klosterbrunn. Zur Dreifeldhalle sind es rund 650 m, keine zehn Minuten. Zur weißen Kirche am Steinarplatz braucht sie eine gute Viertelstunde. Bei Regen und Schnee nimmt sie die Straßenbahn, in Overknees auch bei trockenem Wetter. (Wege auf dem Stadtplan gemessen, Richtwerte.)
 
-**Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: samstags die Blumen ins Pflegeheim am Feldrainweg 27a, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Volvo mit.
+**Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: samstags die Blumen ins Pflegeheim am Feldrainweg 27a, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Charger mit.
 
 **Wie sie fährt.** Zügig, mit Musik laut und Fenster offen, aber ordentlich. Einparken ist ihre Schwäche. Am Mönchsufer stellt sie den Yaris so hin, dass Simon jedes Mal ein Foto davon in den Familienchat schickt.
 

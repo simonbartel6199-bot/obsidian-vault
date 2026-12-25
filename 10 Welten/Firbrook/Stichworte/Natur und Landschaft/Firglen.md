@@ -104,6 +104,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
   - [[Vollprofil_Simon_Bartel#VII · Freunde]]
   - [[Vollprofil_Simon_Bartel#IX · Auftreten nach außen]]
   - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Simon_Bartel#XII · Ausstattung]]
   - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]
 - [[Zahlenregister]]
   - [[Zahlenregister#5 · Wirtschaft und Arbeit]]

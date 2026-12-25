@@ -93,4 +93,4 @@ Im Advent bleibt das Schlafzimmer, wie es ist.
 
 ## Eigenheit der Wohnung
 
-**Die Haarklammern.** Esme steckt ihre Haare fast jeden Tag hoch, und die Haarklammern tauchen überall auf, nur nicht dort, wo sie sie sucht: in der Besteckschublade, zwischen den Sofakissen, im Schuhregal, auf dem Gaubentisch zwischen Draht und Bändern, in den Taschen des Trenchcoats und im Fußraum von Simons Volvo. Am Spiegel im Bad hängen Dutzende davon. Trotzdem sucht sie jeden Morgen eine.
+**Die Haarklammern.** Esme steckt ihre Haare fast jeden Tag hoch, und die Haarklammern tauchen überall auf, nur nicht dort, wo sie sie sucht: in der Besteckschublade, zwischen den Sofakissen, im Schuhregal, auf dem Gaubentisch zwischen Draht und Bändern, in den Taschen des Trenchcoats und im Fußraum von Simons Charger. Am Spiegel im Bad hängen Dutzende davon. Trotzdem sucht sie jeden Morgen eine.
