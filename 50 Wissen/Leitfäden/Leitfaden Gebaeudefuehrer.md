@@ -146,11 +146,16 @@ Grundriss, mit Dateinamen.
 
 | Stufe | Umfang | Inhalt |
 |---|---|---|
-| **A** | 40 bis 120 Zeilen | Grundriss und Maße, Höhen, Fassaden, Dach, Material, Belag, Besonderheiten — mit Tabellen |
-| **B** | 15 bis 40 Zeilen | Grundriss und Architektur in Absätzen, Maße im Text |
-| **C** | 5 bis 15 Zeilen | Stichpunkte zu Form, Material, Auffälligem |
-| **E** | 20 bis 60 Zeilen | das wiederkehrende Muster, dazu die Ausnahmen davon |
-| **G** | 40 bis 220 Zeilen | die vollständigen baulichen Fakten wie bei A, mit Tabellen |
+| **A** | 4.500 bis 21.000 Zeichen | Grundriss und Maße, Höhen, Fassaden, Dach, Material, Belag, Besonderheiten — mit Tabellen |
+| **B** | 3.000 bis 8.000 Zeichen | Grundriss und Architektur in Absätzen, Maße im Text |
+| **C** | 1.300 bis 4.500 Zeichen | Stichpunkte zu Form, Material, Auffälligem |
+| **E** | 1.800 bis 8.000 Zeichen | das wiederkehrende Muster, dazu die Ausnahmen davon |
+| **G** | 12.000 bis 45.000 Zeichen | die vollständigen baulichen Fakten wie bei A, mit Tabellen |
+
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften. **Die Spannen sind Richtwerte,
+keine Vorgabe.** Ein Eintrag, der alles beschreibt, was man sieht und misst, ist vollständig,
+auch wenn er darunter bleibt; er wird nicht gestreckt. Nach Baustil und Epoche reich
+beschrieben, darf er darüber liegen.
 
 **Maße werden fett gesetzt**, damit sie beim Überfliegen gefunden werden.
 
