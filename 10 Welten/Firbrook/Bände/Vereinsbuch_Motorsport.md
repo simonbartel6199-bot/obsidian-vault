@@ -16,6 +16,7 @@ dokumentart: kanon
 3. Tourenwagen
 4. Cuprennen
 5. Historisches Rennen
+6. Firestone GT Series
 
 ## Kapitel 1 · Steckbrief
 
@@ -29,7 +30,7 @@ dokumentart: kanon
 | **Strecke** | Glenhaven Ring – Circuit Isabeau Fitz-Néel, **5,8 km**; der Club trägt die Strecke und hält **51 %** der Glenhaven Ring GmbH |
 | **Präsidentin** | **Brynn Duval** (54) |
 | **Rennleiter** | **Vito McGrath** (51), bei allen Rennen des Clubs |
-| **Serien des Clubs** | Formelserie, Tourenwagen und Cuprennen mit je drei Läufen im Sommer, ein historisches Rennen, im Winter die Eis- und Schneerennen (Rennkalender) |
+| **Serien des Clubs** | Formelserie, Tourenwagen und Cuprennen mit je drei Läufen im Sommer, die Firestone GT Series mit vier Läufen, ein historisches Rennen, im Winter die Eis- und Schneerennen (Rennkalender) |
 | **Jugend** | rund **30** ab 12 Jahren, Kart auf der Kartbahn im Fahrerlager |
 
 ## Kapitel 2 · Formelserie
@@ -276,3 +277,43 @@ dokumentart: kanon
 **Elizabeth De Santis (58), Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4** — Ärztin für Innere Medizin; hat den Pantera von ihrer Tante geerbt und erst mit fünfzig fahren gelernt, wie man ihn fährt. Trägt einen Helm nach heutiger Norm, lackiert in den Farben des alten Helms ihrer Tante. Will, dass ihre Nichte den Wagen einmal am Ring fährt.
 
 **Massimiliano Maxwell (45), Fahrer, Startnummer 63, Jaguar E-Type** — Weinhändler; kauft und fährt nur Wagen, die er selbst schön findet, und hält die Rundenzeit für zweitrangig. Wird trotzdem jedes Jahr schneller. Will den E-Type einmal auf eigener Achse von Val d'Orsenne zum Ring und zurück fahren.
+
+## Kapitel 6 · Firestone GT Series
+
+### 6.1 · Die Serie
+
+| Feld | Angabe |
+|---|---|
+| **Fahrzeuge** | GT3 nach FIA-Reglement, mit Ausgleich der Leistung zwischen den Marken; im Feld Aston Martin Vantage AMR GT3 Evo, Audi R8 LMS GT3 Evo II, Bentley Continental GT3, BMW M4 GT3 Evo, Corvette Z06 GT3.R, Ferrari 296 GT3, Ford Mustang GT3 Evo, Lamborghini Temerario GT3, McLaren 720S GT3 Evo, Mercedes-AMG GT3 Evo, Porsche 911 GT3 R Evo und Toyota GR GT3 |
+| **Startfeld** | **24** Wagen, zwölf Teams mit je zwei |
+| **Fahrer** | einer je Wagen, ohne Fahrerwechsel; ab 18 Jahren, mit Rennlizenz |
+| **Läufe** | vier im Jahr am Ring, zwei eigene und zwei im Rahmen von IMSA und IGTC, je ein Rennen über **55 Runden** (319 km), rund zwei Stunden (Rennkalender) |
+| **Boxenstopps** | frei: kein Pflichtstopp, kein Zeitfenster, keine Mindeststandzeit; beim Stopp wird getankt und gewechselt |
+| **Reifen** | Firestone als Alleinausrüster und Namensgeber: drei Trockenmischungen (weich, mittel, hart) und Regenreifen; im Trockenen mindestens zwei Mischungen in jedem Rennen |
+| **Seit** | 2027, an Stelle der GTWC |
+
+### 6.2 · FBM Racing, Firbrook
+
+| Feld | Angabe |
+|---|---|
+| **Name** | FBM Racing, für Firbrook Motorsport |
+| **Gegründet** | 2026 |
+| **Sitz** | Halle Am Sägewerk 13, im Gewerbegebiet an der Isabeaustraße |
+| **Fahrzeuge** | zwei Corvette Z06 GT3.R, ein Lastwagen mit Auflieger |
+| **Startnummern** | 48 und 87 |
+| **Farben** | #87 weiß mit Blau und Rot, Valvoline; #48 blau mit Gelb und Rot, Sunoco |
+| **Sponsoren** | Valvoline, Sunoco, Visa, Loctite |
+| **Teamchefin** | Siwan Le Corre (34) |
+| **Fahrer** | Simon Bartel (27), Sadie Redmond (24) |
+| **Renningenieur #87** | Clayton Leblanc (38) |
+| **Renningenieurin #48** | Nuria Verbeke (26) |
+
+**Siwan Le Corre (34), Teamchefin** — In Glenhaven am Ring aufgewachsen. Mit sechzehn stand sie als Streckenpostin am Zaun, danach fuhr sie im Nachwuchsteam des Clubs in der Formelserie, bis mit zweiundzwanzig das Geld nicht mehr reichte. Bei einem Team der IGTC lernte sie Logistik, Budgets und Sponsoren. 2026 holte sie Valvoline für ein eigenes Team. Ein Rennwochenende plant sie auf die Minute, und trotzdem kommt sie zu jeder privaten Verabredung zu spät. Sie läuft Marathon, auch den der Stadt im September, und will einmal mit dem eigenen Team die 12 Stunden der IGTC am Ring fahren.
+
+**Simon Bartel (27), Fahrer, Startnummer 87** — fährt die weiße Valvoline-Corvette, 2027 seine erste GT3-Saison; daneben weiter Tourenwagen bei Firglen Racing; siehe Vollprofil Simon Bartel.
+
+**Clayton Leblanc (38), Renningenieur der Startnummer 87** — Er hat Fahrzeugtechnik studiert und Jahre bei einem Team der GTWC gearbeitet. Als die Serie 2026 zum letzten Mal am Ring fuhr, blieb er im Tal. Jede Abstimmung schreibt er zusätzlich von Hand in ein Notizbuch, und an der Box rechnet er alles nach, während er zu Hause nie nach Rezept kocht. In der Kartjugend des Clubs leitet er eine Technikgruppe, in der die Kinder lernen, ihre Karts selbst abzustimmen und Daten zu lesen. Er will den Flugschein machen.
+
+**Sadie Redmond (24), Fahrerin, Startnummer 48** — Die Redmonds leben seit Generationen im Tal, ihre Mutter ist eine Fitz-Néel und eine Tante von Bérénice Fitz-Néel. Sadie fährt auf eigene Rechnung und bezahlt ihren Platz im Wagen selbst. Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten. Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand. Gerade sucht sie sich ein neues Ehrenamt.
+
+**Nuria Verbeke (26), Renningenieurin der Startnummer 48** — Sie hat woanders studiert und dort ihre ersten Berufsjahre verbracht. Zurück ins Tal kam sie, weil ihr Vater Pflege braucht. Bei jeder Abstimmung fragt sie zuerst nach dem Warum. Sie trägt eine Uhr zum Aufziehen und führt ihren Kalender auf Papier. Abends baut sie Modelle von Rennwagen und will darin so gut werden, dass man ihre Modelle vom Vorbild nicht mehr unterscheiden kann.

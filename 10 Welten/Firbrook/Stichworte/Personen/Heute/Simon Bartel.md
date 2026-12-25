@@ -26,13 +26,14 @@ tags: [firbrook, stichwort, person, entwurf]
 - montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW
 - Alles Weitere im Vollprofil
 - fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel
+- fährt die weiße Valvoline-Corvette, 2027 seine erste GT3-Saison; daneben weiter Tourenwagen bei Firglen Racing; siehe Vollprofil Simon Bartel
 - (Vollprofil) ist sein engster Freund
 - Die beiden kennen sich seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen
 - Im Schuppen am Mönchsufer spielen sie Popsongs als Metal-Cover, Simon am Schlagzeug, Tristan an Gitarre oder Bass, und je kitschiger das Original, desto besser
 - Simon ist einer von zweien, die die Geschichte hinter den Tattoos am linken Arm kennen
 
 ## Verbunden mit
-- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Mönchsufer]]
+- [[Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt]] · [[Mönchsufer]] · [[Firglen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
@@ -40,6 +41,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
+- [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
+- [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Vollprofil_Tristan_Gallant#VII · Freunde]]
 - [[Vollprofil_Simon_Bartel|Vollprofil]]
