@@ -69,7 +69,7 @@ def pav_og(ox,oy):
     S.raum('Besprechung',0.3,9,0.3,6); S.raum('WC',13,14.4,0.6,2.8); S.raum('Lounge',0.3,14.7,6.2,21.7)
     S.window(0.3,21.7,14.4,0.3); S.window(0,6,10,0.3,horiz=False); S.window(14.7,6,10,0.3,horiz=False)
     iw(0.3,6,14.4,0.2); iw(9,0.3,0.2,5.7)
-    S.stairs(10,0.6,1.2,4.4,14,horiz=False,arrow=False); S.stairs(11.5,0.6,1.2,4.4,13,horiz=False); S.rect(13,0.6,1.4,2.2,KLIN,z=4)
+    S.stairs(10,0.6,1.2,4.4,14,horiz=False,arrow=False); S.stairs(11.5,0.6,1.2,4.4,13,horiz=False); S.rect(13,0.6,1.4,2.2,KLIN,z=4); sub(13.7,3.2,'WC')   # 25.12.2026
     lab(4.5,3.4,'Besprechung',7); S.rect(1.5,1.5,6,1.4,NUSS,z=4)
     for k in range(2): S.rect(1.5+k*6,9,4.5,1.8,LEDER,z=4)
     lab(7.5,15,'Lounge'); sub(7.5,14.2,'Sofas, Bildschirme mit Zeiten')

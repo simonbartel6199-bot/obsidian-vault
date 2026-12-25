@@ -224,7 +224,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden).
 
 **Tunnel.** **T** unter der Start-Ziel-Geraden ins Fahrerlager und weiter zum Hubschrauberlandeplatz, **T2** unter der Geraden zwischen Kurve 2 und 3 zum Campingplatz; beide **ca. 60 m** lang, **10 m** breit, **4,5 m** hoch. Die Portale von **10 × 14 m** sind mit Travertin verkleidet und in Stufen gerahmt, darüber der Name des Ziels in Messinglettern auf rennrotem Grund. Innen Wände mit Fliesen in Elfenbein und ein Band in Dunkelgrün, Leuchten aus Opalglas.
 
-**Eisbahn und Campingplatz.** Im Innenfeld liegt die Eisbahn (**ca. 0,8 km**, Kapitel „Im Winter“), daneben der Campingplatz mit **sechs** Sanitärhäusern von **20 × 10 m**: in Cremeweiß mit Fensterbändern, je eine Hälfte für Damen und Herren mit WC und Duschen, dazu eine Spülküche.
+**Eisbahn und Campingplatz.** Im Innenfeld liegt die Eisbahn (**ca. 0,8 km**, Kapitel „Im Winter“), daneben der Campingplatz mit **sechs** Sanitärhäusern von **20 × 10 m**: in Cremeweiß mit Fensterbändern, je eine Hälfte für Damen und Herren mit WC und Duschen, dazu in der Mitte der Rückseite eine Spülküche von **5 × 4,6 m** mit eigener Tür nach außen.
 
 **Im Advent.** Lichterketten an den Bögen und Brücken; die Streckenposten stellen am Fenster einen Stern auf.
 
@@ -257,6 +257,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden).
 | Box *n* (1–11) | **7 · (n − 1)** bis **7 · n**, also Box 1 **0–7** bis Box 11 **70–77** |
 | Rennleitung mit Zielturm B | **77–91**, y **−3 bis 15** (springt **3 m** ins Fahrerlager vor) |
 | Box *n* (12–40) | **7 · (n − 1) + 14** bis **7 · n + 14**, also Box 12 **91–98** bis Box 40 **287–294** |
+| Box 20 und Box 21, die Regelachse im Plan | **147–154** und **154–161** |
 
 **Box mit Treppenhaus** (Box 1, 21, 31 und 40), x ab ihrer Nordwand:
 
@@ -771,7 +772,8 @@ Zum Hubschrauberlandeplatz (**40 × 40 m**, Aufsetzkreis Ø **20 m**) jenseits d
 | Spa; Pool bei y **8–20**, Sauna bei y **30–34** | **0–10** | **0–36** |
 | Ballsaal für **400** | **10–42** | **0–15** |
 | Anrichte des Ballsaals | **42–50** | **0–15** |
-| Konferenz 1 und 2, zusammenlegbar | **50–60** | **0–10** |
+| Konferenz 1 | **50–60** | **0–5** |
+| Konferenz 2, mit Konferenz 1 zusammenlegbar | **50–60** | **5–10** |
 | Büro der Glenhaven Ring GmbH | **50–60** | **10–15** |
 | Verwaltung des Hotels: Direktor, Buchhaltung, Personal | **50–60** | **15–36** |
 | Luftraum der Lobby, mit Galerie | **16–44** | **21–34** |
@@ -782,19 +784,34 @@ Die Dachterrasse läuft ringsum auf dem Sockel, außerhalb des Schafts.
 
 | Zimmer | x | y |
 |---|---|---|
-| 1–7, zur Strecke, ab Südsüdwest | **10 + 5,7 · (n − 1)** bis **10 + 5,7 · n** | **6,35–14,35** |
-| 8–14, zur Vorfahrt, ab Südsüdwest | wie 1–7 | **21,65–29,65** |
-| 15, Stirnseite Südsüdwest | **10,35–16** | **14,35–21,65** |
-| 16, Stirnseite Nordnordost | **44–49,65** | **14,35–21,65** |
+| Zimmer 1, zur Strecke | **10–15,7** | **6,35–14,35** |
+| Zimmer 2, zur Strecke | **15,7–21,4** | **6,35–14,35** |
+| Zimmer 3, zur Strecke | **21,4–27,1** | **6,35–14,35** |
+| Zimmer 4, zur Strecke | **27,1–32,8** | **6,35–14,35** |
+| Zimmer 5, zur Strecke | **32,8–38,5** | **6,35–14,35** |
+| Zimmer 6, zur Strecke | **38,5–44,2** | **6,35–14,35** |
+| Zimmer 7, zur Strecke | **44,2–49,9** | **6,35–14,35** |
+| Zimmer 8, zur Vorfahrt | **10–15,7** | **21,65–29,65** |
+| Zimmer 9, zur Vorfahrt | **15,7–21,4** | **21,65–29,65** |
+| Zimmer 10, zur Vorfahrt | **21,4–27,1** | **21,65–29,65** |
+| Zimmer 11, zur Vorfahrt | **27,1–32,8** | **21,65–29,65** |
+| Zimmer 12, zur Vorfahrt | **32,8–38,5** | **21,65–29,65** |
+| Zimmer 13, zur Vorfahrt | **38,5–44,2** | **21,65–29,65** |
+| Zimmer 14, zur Vorfahrt | **44,2–49,9** | **21,65–29,65** |
+| Zimmer 15, Stirnseite Südsüdwest | **10,35–16** | **14,35–21,65** |
+| Zimmer 16, Stirnseite Nordnordost | **44–49,65** | **14,35–21,65** |
 | Flur, ringsum um den Kern | **16–44** | **14,35–21,65** |
 
 **Erste Staffel, Suiten 48–57 m.** Je **drei** Suiten zur Strecke (1–3) und zur Vorfahrt (4–6), jede **11 m** breit:
 
-| Suiten | x | y |
+| Suite | x | y |
 |---|---|---|
-| 1 / 4 | **13,5–24,5** | **8,7–15,9** / **20,2–27,3** |
-| 2 / 5 | **24,5–35,5** | wie oben |
-| 3 / 6 | **35,5–46,5** | wie oben |
+| Suite 1, zur Strecke | **13,5–24,5** | **8,7–15,9** |
+| Suite 2, zur Strecke | **24,5–35,5** | **8,7–15,9** |
+| Suite 3, zur Strecke | **35,5–46,5** | **8,7–15,9** |
+| Suite 4, zur Vorfahrt | **13,5–24,5** | **20,2–27,3** |
+| Suite 5, zur Vorfahrt | **24,5–35,5** | **20,2–27,3** |
+| Suite 6, zur Vorfahrt | **35,5–46,5** | **20,2–27,3** |
 
 In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terrassen auf dem Rücksprung: **3,5 m** an den Stirnseiten, **2,5 m** an den Langseiten.
 

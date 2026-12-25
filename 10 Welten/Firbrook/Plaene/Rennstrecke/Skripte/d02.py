@@ -108,6 +108,7 @@ def club_eg(ox,oy):
     iw(14,22,16,0.2); iw(30,0.4,0.2,23.8); iw(30,24,31,0.2); iw(44,24,0.2,15.6); iw(22,8,0.2,14); iw(22,8,8,0.2)
     iw(14,22,0.2,17.6); iw(0.4,20,13.6,0.2)
     core(); S.door(18,22,1.2,90,1)   # Tür Flur–Halle (08.12.2026)
+    sub(18,18,'Flur')   # 25.12.2026
     # Halle
     S.circ(22,31,2.2,MESS,z=3); S.circ(22,31,1.6,TERR,z=3); [S.line([(22+1.6*math.cos(a),31+1.6*math.sin(a)),(22+3.6*math.cos(a),31+3.6*math.sin(a))],c=MESS,lw=1.0,z=3) for a in np.linspace(0,2*np.pi,17)[:-1]]
     S.ax.add_patch(Arc((26.5+S.ox,26.5+S.oy),6,6,theta1=90,theta2=270,color=C['stein'],lw=14,zorder=4)); sub(25.6,26.6,'geschwungene Treppe')
@@ -148,6 +149,7 @@ def club_og(ox,oy):
     S.raum_poly('Saal',rr(30,0.4,60.6,24,[0.1,9.6,0.1,0.1])); S.raum('Salon',30,44,24,39.6); S.raum_poly('Anrichte',rr(44,24,60.6,39.6,[0.1,0.1,3.6,0.1]))
     iw(14,22,16,0.2); iw(30,0.4,0.2,23.8); iw(30,24,31,0.2); iw(44,24,0.2,15.6); iw(22,8,0.2,14); iw(22,8,8,0.2); iw(14,22,0.2,17.6); iw(0.4,20,13.6,0.2)
     core(); S.door(18,22,1.2,90,1)   # Tür Flur–Halle (08.12.2026)
+    sub(18,18,'Flur')   # 25.12.2026
     S.ax.add_patch(Arc((26.5+S.ox,26.5+S.oy),6,6,theta1=90,theta2=180,color=C['stein'],lw=14,zorder=4))
     lab(22,35,'Foyer'); sub(22,34.2,'Spiegel, gestufte Leuchte aus Opalglas')
     lab(7,31,'Bibliothek'); sub(7,30.2,'Clubbibliothek und Archiv')

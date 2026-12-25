@@ -101,10 +101,12 @@ def lager(ox,oy):
 # ---------------------------------------------------------------- Sanitärhaus 1 : 100
 def sanit(ox,oy):
     S.at(ox,oy); f=0.5; box(0,0,20*f,10*f,0.15)
-    S.feld('Erdgeschoss',f,gebaeude='Sanitärhaus Q'); S.raum('Damen',0.3,10,0.3,9.7); S.raum('Herren',10.24,19.7,0.3,9.7)
-    iw(10*f,0.15,0.12,10*f-0.3); iw(0.15,5*f,7*f,0.1); iw(13*f,5*f,6.85*f,0.1)
+    S.feld('Erdgeschoss',f,gebaeude='Sanitärhaus Q'); S.raum_poly('Damen',[(0.3,0.3),(10,0.3),(10,5.1),(7.5,5.1),(7.5,9.7),(0.3,9.7)]); S.raum_poly('Herren',[(10.24,0.3),(19.7,0.3),(19.7,9.7),(12.62,9.7),(12.62,5.1),(10.24,5.1)]); S.raum('Spülküche',7.62,12.5,5.2,9.7)
+    iw(10*f,0.15,0.12,5.1*f-0.15); iw(0.15,5*f,5.2*f,0.1); iw(14.5*f,5*f,5.35*f,0.1)   # Mittelwand nur bis zur Spülküche (25.12.2026)
+    iw(7.5*f,5.1*f,0.12,4.6*f); iw(12.5*f,5.1*f,0.12,4.6*f); iw(7.5*f,5.1*f,5*f,0.1)          # Spülküche 5 × 4,6 m in der Mitte
+    S.rect(7.8*f,5.4*f,0.8*f,3.8*f,'#c8cdd0',z=4); sub(10*f,7.0*f,'Spülküche',5); S.rect(9.5*f,10*f-0.15,1.0*f,0.15,C['papier'],ec='none',z=6); S.door(9.5*f,10*f-0.15,1.0*f,0,-1)
     for k in range(6): S.rect((0.5+k*1.5)*f,0.3*f,1.2*f,1.4*f,KLIN,z=4); S.rect((10.5+k*1.5)*f,0.3*f,1.2*f,1.4*f,KLIN,z=4)
-    for k in range(4): S.rect((0.5+k*1.6)*f,8.2*f,1.4*f,1.5*f,'#9cc6d6',z=4); S.rect((11+k*1.6)*f,8.2*f,1.4*f,1.5*f,'#9cc6d6',z=4)
+    for k in range(4): S.rect((0.5+k*1.6)*f,8.2*f,1.4*f,1.5*f,'#9cc6d6',z=4); S.rect((12.8+k*1.6)*f,8.2*f,1.4*f,1.5*f,'#9cc6d6',z=4)
     sub(5*f,4*f,'Damen',5); sub(15*f,4*f,'Herren',5); sub(10*f,-1.0,'Sanitärhaus 20 × 10 m, WC, Duschen, Spülküche',5)
 # ---------------------------------------------------------------- Querschnitt Auslauf 1 : 200 (Kurve 1)
 def auslauf(ox,oy):

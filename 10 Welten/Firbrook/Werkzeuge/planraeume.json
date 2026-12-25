@@ -4747,7 +4747,7 @@
    "gebaeude": "Sanitärhaus Q",
    "geschoss": "Erdgeschoss",
    "raum": "Damen",
-   "flaeche": 91.2,
+   "flaeche": 79.7,
    "wohnflaeche": null
   },
   {
@@ -4757,7 +4757,17 @@
    "gebaeude": "Sanitärhaus Q",
    "geschoss": "Erdgeschoss",
    "raum": "Herren",
-   "flaeche": 88.9,
+   "flaeche": 78.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d06.py",
+   "gebaeude": "Sanitärhaus Q",
+   "geschoss": "Erdgeschoss",
+   "raum": "Spülküche",
+   "flaeche": 22.0,
    "wohnflaeche": null
   }
  ],
