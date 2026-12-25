@@ -131,8 +131,10 @@ gehört, hat ein Profil oder einen Organisationsband.
 **Sie folgen verschiedenen Logiken:** Im Gremium wird öffentlich gestritten, in der
 Verwaltung nach Zuständigkeit und Dienstweg.
 
-**Je Achse 3 bis 10 Zeilen:** Beteiligte mit Notation · woran sie hängt · wie stabil sie
-ist · was sie blockiert oder ermöglicht.
+**Je Achse 250 bis 700 Zeichen:** Beteiligte mit Notation · woran sie hängt · wie stabil sie
+ist · was sie blockiert oder ermöglicht. Gezählt werden Zeichen mit Leerzeichen. **Die
+Spannen sind Richtwerte, keine Vorgabe;** eine Achse, die Beteiligte, Grund, Stabilität und
+Wirkung nennt, ist vollständig, auch wenn sie kürzer ist.
 
 **Eine Ebene ohne Streit ist eine gültige Ebene.** Dann steht dort, wie zusammengearbeitet
 wird und warum es funktioniert — das ist ebenso eine Information.
@@ -152,7 +154,7 @@ Baustelle, geänderte Öffnungszeiten, eine Gebühr, eine Flächenumwidmung — 
 alle Betriebe einer Ebene betroffen, ob sie politisch verbunden sind oder nicht.
 
 **Deshalb steht je Ebene ein Abschnitt „Wie Politik hier auf die Wirtschaft wirkt“** —
-zwei bis fünf Zeilen, allgemein und ohne Namen: welche Entscheidungen hier durchschlagen,
+200 bis 700 Zeichen, allgemein und ohne Namen: welche Entscheidungen hier durchschlagen,
 auf wen, und wie schnell. **Einzelne Betriebe müssen dafür nicht auftauchen.**
 
 **Benannte Verbindungen sind etwas anderes.** Sie entstehen dort, wo ein Akteur über eine
@@ -168,7 +170,7 @@ politisch verbunden; in einer großen Stadt wäre genau das unrealistisch.
 | **Ausbildung** | Kammer, Schule und Betriebe, die sich die Ausbildung teilen |
 | **politisch vermittelt** | ein Betrieb, dessen Anliegen über eine bestimmte Person in die Politik gelangt |
 
-**Je Achse 3 bis 10 Zeilen**, gleicher Aufbau wie bei den politischen.
+**Je Achse 300 bis 750 Zeichen**, gleicher Aufbau wie bei den politischen.
 
 ---
 
@@ -199,7 +201,7 @@ ist.
 Konkurrenz um Ansiedlungen, gemeinsame Einrichtungen, Lastenverteilung, alte
 Zuständigkeitsfragen.
 
-**Je Verhältnis 3 bis 8 Zeilen**, mit Notation.
+**Je Verhältnis 300 bis 800 Zeichen**, mit Notation.
 
 ---
 
