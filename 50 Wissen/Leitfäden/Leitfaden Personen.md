@@ -122,7 +122,7 @@ verbindlich:
 |---|---|---|
 | **Eintrag** | Personenzeile (Leitfaden Dokumenttypen, 1.2) in jedem Band, in dem die Person vorkommt | Person mit Geburtsjahr aus dem Alter, Rolle und Fundstellen |
 | **Verwandtschaft** | „Tochter von …“, „ihr Bruder …“, „verheiratet mit …“; im Vollprofil `**Großvater: Vorname Nachname (86).**` | Familie; die Prüfung meldet unplausible Altersabstände und Widersprüche |
-| **Wohnort** | Adresse `Straße Hausnummer` oder „wohnt in …“; im Gebietsband steht die Person unter ihrem Teilgebiet; im Kurzprofil `\| **Wohnort** \| … \|` | wohnt in, Viertel, Teilgebiet |
+| **Ort** | Jede Person hat einen Ort. Wer fest wohnt: Adresse `Straße Hausnummer` oder „wohnt in …“; im Gebietsband steht die Person unter ihrem Teilgebiet; im Steckbrief der Profile das Feld `\| **Wohnort** \| … \|`. Wer keinen festen Wohnort hat, gehört zu dem Ort, an dem seine Organisation, sein Verein oder sein Betrieb steht (Abschnitt des Bands, Ortszeile des Vereins, Rolle); wer nachweislich von außerhalb kommt (etwa Fahrer von Teams mit Sitz außerhalb), steht „außerhalb des Tals“ (Simon, 25.12.2026) | wohnt in, Viertel, Teilgebiet; sonst verortet bei; außerhalb des Tals |
 | **Geburtsdatum** | im Steckbrief `\| **Geburtsdatum** \| 9. Oktober 2000 (26) \|` oder „geboren 16. August 1978“ im Abschnitt der Person | Geburtstag und Alter an jedem Tag der Welt |
 | **Namen** | Vor- und Nachname einmalig (Leitfaden Namensregister); Titel stehen vor dem Namen und gehören nicht zum Namen | Namen und Vergabe |
 

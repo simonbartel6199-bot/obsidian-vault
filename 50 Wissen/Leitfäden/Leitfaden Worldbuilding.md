@@ -306,7 +306,7 @@ und die Anleitung `README.md`. Sie baut sich neu, sobald eine Quelle neuer ist.
 
 | Bereich | Dinge und Tabellen | Quelle |
 |---|---|---|
-| **Personen** | Personen mit Alter, Rolle, Wohnort, Familie und Mitgliedschaften · Namensvorrat und Vergabe der Namen | Personenzeilen aller Bände, Profile, Namensdatenbank |
+| **Personen** | Personen mit Alter, Rolle, Ort, Familie und Mitgliedschaften · Namensvorrat und Vergabe der Namen | Personenzeilen aller Bände, Profile, Namensdatenbank |
 | **Orte** | Gebiete, Teilgebiete, Höfe, Straßen und Plätze, Adressen · Natur: Gipfel, Pässe, Gewässer, Wälder, Schutzgebiete | Orts-, Viertel- und Themenbände, Ortsnamenregister |
 | **Bauwerke** | Bauwerke mit Bauform · Räume mit Flächen | Gebäudeführer, Gebäudebücher, Grundrisse |
 | **Organisationen** | Organisationen, Betriebe, Vereine, Mitglieder, Fahrzeuge, Einsätze | Organisations- und Themenbände, Fuhrparkdokumente |
@@ -403,7 +403,7 @@ Tätigkeit, ein Betrieb ein Gebäude, ein Gebäude eine Straße, eine Straße ei
 | **4 · Orte, groß nach klein** | Ortsbände mit Struktur, Teilgebieten, Infrastruktur, dazu Pläne | der größte Ort setzt den Maßstab |
 | **5 · Bauwerke** | Verzeichnis je Ort, eigene Bände für die wichtigen | füllen die Pläne und liefern Adressen |
 | **6 · Organisationen** | Verwaltung, Behörden, Betriebe, Vereine, Einrichtungen | liefern Struktur und Stellen, bevor es Personal gibt |
-| **7 · Menschen** | Personenbände, Kurzprofile, Vollprofile, Beziehungen | jede Person bekommt Wohnort, Tätigkeit und Umfeld, die es schon gibt |
+| **7 · Menschen** | Personenbände, Kurzprofile, Vollprofile, Beziehungen | jede Person bekommt Ort, Tätigkeit und Umfeld, die es schon gibt |
 | **8 · Themenbände** | Wirtschaft, Verkehr, Bildung, Gesundheit, Kultur, Überlieferung | fassen zusammen, was in den Orten steht |
 | **9 · Überblicksband** | der große Band der obersten Ebene | zuletzt, weil er alles überspannt |
 | **10 · Story-Rüstzeug** | Kalender, Netze, Stimmen, Schreibregeln | erst sinnvoll, wenn die Welt steht |
@@ -539,7 +539,7 @@ es in jeder Welt.
 
 | Stufe | Umfang | Wer |
 |---|---|---|
-| **Nennung** | Name, Alter, Rolle, Wohnort — eine Zeile | die große Mehrheit |
+| **Nennung** | Name, Alter, Rolle, Ort — eine Zeile | die große Mehrheit |
 | **Kurzprofil** | Absatz mit Aussehen, Wesen, Umfeld | Figuren, die selbst handeln oder sprechen und wiederkommen |
 | **Vollprofil** | eigenes Dokument mit Alltag, Geschichte, Beziehungen, Besitz | Hauptfiguren |
 
@@ -552,7 +552,7 @@ und die sich in einer Szene benutzen lässt — ein Handwerk, eine Zuständigkei
 Marotte, eine Herkunft, eine Verbindung. Das passt in eine halbe Zeile und ist der
 Unterschied zwischen einem Namen und einer Person.
 
-**Jede benannte Person hat drei Dinge:** Wohnort, Tätigkeit, mindestens eine Verbindung.
+**Jede benannte Person hat drei Dinge:** einen Ort, eine Tätigkeit, mindestens eine Verbindung. Der Ort ist die Wohnung oder das Viertel; ohne festen Wohnort der Ort ihrer Organisation, ihres Vereins oder Betriebs, bei Leuten von außerhalb „außerhalb des Tals“ (Leitfaden Personen).
 
 ### Namen oder Funktion
 
@@ -836,7 +836,7 @@ Antwort ergibt, hat das Mysterium aufgelöst, nur umständlicher.
 **Bei jeder Person**
 
 - [ ] Braucht sie überhaupt einen Namen, oder genügt die Funktion?
-- [ ] Hat sie Wohnort, Tätigkeit und eine Verbindung?
+- [ ] Hat sie Ort, Tätigkeit und eine Verbindung?
 - [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Stimmen Alters- und Geschlechterverteilung in ihrer Gruppe?
 

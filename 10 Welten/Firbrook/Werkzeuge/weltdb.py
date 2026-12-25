@@ -990,7 +990,7 @@ TYPWORT = re.compile(r"(?i)\b(Bäckerei|Backstube|Metzgerei|Konditorei|Confiseri
                      r"Markt|Supermarkt|Fischhandel|Räucherei|Gärtnerei|Blumen\w*|Werft|Bootsbau\w*|Sägewerk|Mühle|Garage|Tankstelle|Hofladen|"
                      r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering|Kita|Kindergarten|Zimmerei|Bauunternehmen|Getränkehandel|Baustoffe|Haustechnik|Druckerei)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
 BETRIEB_BAENDE = re.compile(r"^(Viertelband_|Ortsband_|Themenband_Wirtschaft|Themenband_Kultur|Themenband_Land|Themenband_Kitas|Buch_der_Menschen)")
-FUEHRT = re.compile(r"(?i)\b(Inhaber\w*|Wirt\b|Wirtin|Wirte|führt\w*|Chef\w*|Besitzer\w*|gehört|Leiter\w*|leitet|\w*[Mm]eister\w*)\b")   # auch „Käsermeisterin“, „Bäckermeister“
+FUEHRT = re.compile(r"(?i)\b(Inhaber\w*|Wirt\b|Wirtin|Wirte|führt\w*|übernomm\w*|übernahm|kaufte|gekauft|Chef\w*|Besitzer\w*|gehört|Leiter\w*|leitet|\w*[Mm]eister\w*)\b")   # auch „Käsermeisterin“, „Bäckermeister“
 RUHE = re.compile(r"(?i)\bRuhetag(?:e)? (?:ist )?(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)|\b(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags)(?:nachmittags?)? (?:zu|geschlossen)\b")
 
 
@@ -1011,10 +1011,10 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
                 if not z.startswith(("| **", "|---", "| ---")): kopf = z.split("|")[1].strip()   # Tabellenkopf
             else: kopf = None
             m = re.match(r"^\s*-\s+\*\*([^*]{3,60})\*\*(.*)$", z)
-            if not m and kopf in ("Betrieb", "Kita"): m = re.match(r"^\|\s*\*\*([^*]{3,60})\*\*(.*)$", z)   # Zeile einer Betriebs- oder Kita-Tabelle (25.12.2026)
+            if not m and kopf in ("Betrieb", "Kita"): m = re.match(r"^\|\s*\*\*([^*]{3,60})\*\*(.*)$", z)   # Zeile einer Betriebs- oder Kita-Tabelle (25.12.2026); Häuser mit „…, 8 Zimmer“ sind Beherbergungsbetriebe auch ohne Gattungswort (Lotsenstube, Brückenhaus)
             if not m: continue
             name = re.sub(r"\s+", " ", m[1]).strip(" ,.:;")
-            if name.lower() in personen or not TYPWORT.search(name) or re.match(r"(?i)^(Läden|Filialen|Wochenmarkt|Markt)$", name): continue
+            if name.lower() in personen or not (TYPWORT.search(name) or re.search(r"\b\d+\s+Zimmer\b", m[2][:60])) or re.match(r"(?i)^(Läden|Filialen|Wochenmarkt|Markt)$", name): continue
             if re.fullmatch(r"[A-ZÄÖÜ][\wäöüß-]+", name) and TYPWORT.fullmatch(name): continue   # nur die Gattung („Apotheke“, „Wirtshaus“)
             ort_ = re.sub(r"^(Am|Im|Zum|Zur|An der|In der) ", "", name).lower()
             if re.match(r"^(Am|Im|An der|In der) ", name): continue   # Lage- oder Zeitangaben („Am Nachmittag“, „Im Pflegeheim“)
@@ -3785,6 +3785,8 @@ def betriebsart(name):
                 if m:
                     _ART_BAND[name] = next((art for art, rx in BETRIEBSART if re.search(rx, m[1])), None)
                     if _ART_BAND[name]: break
+                if re.search(r"\*\*" + re.escape(name) + r"\*\*,[^,\n]{1,40},\s*\d+\s+Zimmer\b", t):   # „**Lotsenstube**, Lotsengasse, 8 Zimmer“
+                    _ART_BAND[name] = "Hotel"; break
         except Exception:
             pass
     return _ART_BAND[name]

@@ -44,6 +44,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Bauwerksbuch_Kloster#10 · Gärten und Kanaltor]]
   - [[Bauwerksbuch_Kloster#Der Bau in Etappen]]
 - [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Im Kanalviertel]]
   - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Kapitel 1 · Übersicht]]

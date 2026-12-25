@@ -469,7 +469,7 @@ Leitfaden Dokumenttypen, Abschnitt 1.7). Die Formen sind verbindlich.
 
 | Gegenstand | Form | wird in der Datenbank zu |
 |---|---|---|
-| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) im Kapitel der Menschen, gegliedert nach Teilgebieten; der Wohnort als Adresse `Straße Hausnummer` oder mit „wohnt in …“ | Personen mit Viertel, Teilgebiet und Wohnort |
+| **Personen** | Personenzeile (Leitfaden Dokumenttypen, 1.2) im Kapitel der Menschen, gegliedert nach Teilgebieten; der Wohnort als Adresse `Straße Hausnummer` oder mit „wohnt in …“ | Personen mit Viertel, Teilgebiet und Ort |
 | **Teilgebiete** | je Teilgebiet eine eigene Überschrift mit seinem Namen | Teilgebiete, liegen im Viertel |
 | **Straßen und Plätze** | die Straßentabelle in Kapitel 3 mit der Spalte `Benannt nach` | Straßen und Plätze mit Namensgeber und anliegenden Bauwerken |
 | **Betriebe** | Listenzeile `- **Name** — …` mit der Gattung im Namen (Bäckerei, Café, Gasthaus, Laden, Werkstatt …) unter der Überschrift ihrer Straße oder mit Adresse; wer ihn führt, steht fett im selben Eintrag oder hat ihn in der Rolle seiner Personenzeile; Angestellte mit ihrer Rolle (Aushilfe, Kellnerin, Auszubildender); der Ruhetag als „Ruhetag Montag“ oder „montags geschlossen“ | Betriebe mit Lage, Adresse, Ruhetag, wer führt und wer dort arbeitet |

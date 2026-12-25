@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1623,
+ "naechste": 1634,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -16257,6 +16257,116 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Mutter; Grundschullehrerin, lebt außerhalb des Tals"
+  },
+  {
+   "id": "FB-P-01623",
+   "seit": "2026-12-25",
+   "name": "Eleri Livingston",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Eleri Livingston.md",
+   "geburtsjahr": 1990,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Weinstube im Ratskeller; Am Hauptplatz"
+  },
+  {
+   "id": "FB-P-01624",
+   "seit": "2026-12-25",
+   "name": "Meryem Lichtenberg",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Meryem Lichtenberg.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Brückenhaus; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01625",
+   "seit": "2026-12-25",
+   "name": "Esther Novotný",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Esther Novotný.md",
+   "geburtsjahr": 1970,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pension Abendzug; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01626",
+   "seit": "2026-12-25",
+   "name": "Tegwen Carmichael",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Tegwen Carmichael.md",
+   "geburtsjahr": 1958,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pension Am Ring; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01627",
+   "seit": "2026-12-25",
+   "name": "Jun Almeida",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jun Almeida.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pension Zum Kandelaber; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "FB-P-01628",
+   "seit": "2026-12-25",
+   "name": "Pádraigín Kelleher",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Pádraigín Kelleher.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pension Zur Schleuse; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01629",
+   "seit": "2026-12-25",
+   "name": "Azenor Gilchrist",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Azenor Gilchrist.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lotsenstube; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01630",
+   "seit": "2026-12-25",
+   "name": "Piaras Theodorou",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Piaras Theodorou.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gästehaus Gervaiskai; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01631",
+   "seit": "2026-12-25",
+   "name": "Léopold Renard",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Léopold Renard.md",
+   "geburtsjahr": 1953,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pension Zur Lände; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01632",
+   "seit": "2026-12-25",
+   "name": "Fionntan Akın",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fionntan Akın.md",
+   "geburtsjahr": 1979,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Haus Prahmblick; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01633",
+   "seit": "2026-12-25",
+   "name": "Andrés Vargas",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Andrés Vargas.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pension Zum Fährmann; Im Kanalviertel"
   }
  ],
  "weltjahr": 2026,

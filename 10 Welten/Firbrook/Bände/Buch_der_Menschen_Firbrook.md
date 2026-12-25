@@ -49,7 +49,9 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Mirren Duncan (29), Wirtin von Zum Kuppelblick** — Dachdeckerin; hat den Altan auf Hauptplatz 6 mit ihrem Vater neu abgedichtet und kehrt im Advent morgens selbst den Schnee.
 
-*Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Café im Ratskeller, Schmuck- und Modeläden in den Bürgerhäusern.*
+**Eleri Livingston (36), Weinstube im Ratskeller** — führt unter den Gewölben des Rathauses tagsüber das Café und abends die Weinstube. Schreibt die Weinkarte mit Kreide an die Säulen und trinkt selbst keinen Wein; sie rieche ihn lieber, sagt sie. Weiß nach jeder Ratssitzung als Erste, wie abgestimmt wurde: an der Reihenfolge, in der die Ratsleute hereinkommen.
+
+*Kleine Geschäfte ohne eigene Personen: die übrigen Hotels am Platz, Schmuck- und Modeläden in den Bürgerhäusern.*
 
 **Elain Morris (70), Antiquarin und Altstadtführerin** — führt im Rat die Fraktion der Altstadtfreunde. Kennt die Hausnummern der Altstadt und die Namen ihrer Vorbesitzer.
 
@@ -249,7 +251,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) achtzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde und der Wirtin vom Kuppelblick fünfzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Maëlle und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 79, davon 44 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, der Fraktionsvorsitzenden der Bürgerliste und Esme Bartel (Vollprofil) achtzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde der Wirtin vom Kuppelblick und der Wirtin der Weinstube im Ratskeller sechzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Maëlle und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 80, davon 45 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -352,6 +354,14 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 **Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift; Esme Bartel (Vollprofil) war eine ihrer ersten Kundinnen. Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae|Kurzprofile Freundeskreis Simon und Esme]].
 
 
+**Meryem Lichtenberg (34), Brückenhaus** — führt das Haus an der Thibodeaustraße mit ihrer Frau. Fährt Rollstuhl und hat das Haus beim Kauf umbauen lassen; seitdem steigen bei ihr Gäste ab, die sonst nirgends am Bahnhof unterkommen. Kocht sonntags eine große Suppe für die Nachbarschaft, und wer gerade Gast ist, isst mit.
+
+**Esther Novotný (56), Pension Abendzug** — führt die Pension in der Ghislainestraße mit ihrer Schwester; beide kamen vom Hof der Eltern in die Stadt. Weckt die Gäste für den ersten Zug mit Tee vor der Tür und führt eine Liste derer, die trotzdem einen Zug verpasst haben: Es sind drei, und alle kamen wieder. Will im Sommer ein Hoffest aller Pensionen am Bahnhof ausrichten.
+
+**Tegwen Carmichael (68), Pension Am Ring** — fuhr fast vierzig Jahre Güterzüge und kaufte sich zur Rente die Pension in der Greenwoodstraße. Bei ihr konnte man im Viertel als Erstes online buchen, und trotzdem frühstückt sie mit dem Kursbuch statt dem Handy. Steht an Fahrtagen der 24 001 mit den Gästen am Zaun des Lokschuppens und erklärt jeden Handgriff auf dem Führerstand.
+
+**Jun Almeida (38), Pension Zum Kandelaber** — führt das Haus in der Lemairestraße mit seinen Eltern und seiner Schwester, drei Generationen unter einem Dach. Spricht am Empfang kaum mehr als nötig, erzählt beim Abendbrot ganze Abende lang. Putzt jeden Samstag den gusseisernen Kandelaber vor der Tür, nach dem die Pension heißt, obwohl er der Stadt gehört.
+
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Bank und Post an der Herluinstraße, zwei weitere Apotheken, Praxen und die Läden in jedem vierten Haus.*
 
 #### Leise Verbindungen
@@ -385,6 +395,18 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 **Théo Lambert (17), Schüler** — angelt nach der Schule am Idriskai und hat noch nie etwas gefangen. Sagt, darum gehe es nicht; Desjardins sagt, er habe ihn einmal mit einem Fisch gesehen, aber es sei ein Brötchen gewesen.
 
 **Marga Rine (39), Feinkost am Kai** — verkauft Butter vom MacPherson-Hof, Öle, Käse und Eingelegtes in einem Laden im Souterrain. Hat auf das Schild über der Tür groß „Nur echte Butter“ geschrieben und erklärt jedem, der lacht, dass das eine Haltung sei.
+
+**Pádraigín Kelleher (43), Pension Zur Schleuse** — führt die neun Zimmer in der Schleusengasse und repariert nebenher alte Uhren. In jedem Zimmer hängt eine, alle auf die Sekunde gleich gestellt; wer sich über das Ticken beschwert, bekommt das Dachzimmer, das als einziges keine hat. Will den Hof überdachen, damit die Gäste auch bei Regen draußen frühstücken.
+
+**Azenor Gilchrist (25), Lotsenstube** — hat die acht Zimmer in der Lotsengasse mit dreiundzwanzig von ihrer Großtante übernommen und alles gelassen, wie es war. Nur das WLAN-Passwort wechselt jede Woche: ein Wort für „Wasser“ in einer anderen Sprache, das sie den Gästen erklärt. Rudert vor dem Frühstück eine Runde auf dem Mühlkanal. Will unterm Dach ein neuntes Zimmer ausbauen.
+
+**Piaras Theodorou (64), Gästehaus Gervaiskai** — war dreißig Jahre Koch, führt jetzt das Gästehaus am Kai und gibt Frühstück bis 13 Uhr, weil Urlaub für ihn nicht vor zehn anfängt. Im Fenster zum Kai steht ein Schachbrett; er spielt gegen die Gäste, und Spaziergänger flüstern Züge durch die Scheibe.
+
+**Léopold Renard (73), Pension Zur Lände** — führt die Pension am Idriskai seit über dreißig Jahren und hat mit siebzig Japanisch gelernt, weil immer mehr Gäste von dort kamen. Bucht alles am Rechner, schreibt aber jedem Gast nach der Abreise eine Karte von Hand. Duzt jeden am zweiten Morgen.
+
+**Fionntan Akın (47), Haus Prahmblick** — führt das Haus in der Prahmgasse mit seiner Tochter. Baut im Hof seit sechs Jahren an einem kleinen Prahm und sagt jedes Frühjahr, dass er im Sommer zu Wasser geht. Repariert jede Heizung im Viertel und wird öfter gerufen als der Installateur.
+
+**Andrés Vargas (29), Pension Zum Fährmann** — hat die Pension in der Fährgasse vor zwei Jahren mit seinem Mann übernommen und macht abends den Meister im Hotelfach. Übt die Buchführung an der eigenen Pension, die seitdem die ordentlichste Kasse im Kanalviertel hat. Singt laut beim Frühstückmachen, und die Stammgäste wünschen sich Lieder.
 
 *Kleine Geschäfte ohne eigene Personen: weitere Ateliers, Werkstätten und kleine Läden in den Souterrains unter den Freitreppen.*
 
@@ -500,7 +522,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Elf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, je elf an der Herluinstraße mit der Tätowiererin und im Kanalviertel mit der Tierärztin und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 Am Güterbahnhof: 88, darunter 12 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 45 Frauen und 43 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Elf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, fünfzehn an der Herluinstraße mit der Tätowiererin und den Wirtsleuten von vier Pensionen, siebzehn im Kanalviertel mit der Tierärztin und den Wirtsleuten von sechs Pensionen und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 Am Güterbahnhof: 98, darunter 22 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 50 Frauen und 48 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek

@@ -357,16 +357,16 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Hotel Lindenhof** an der Herluinstraße, rund **60** Zimmer, die Zimmer nach vorn mit Blick in die Linden.
 - **Hotel Portal** an der De-la-Haye-Straße, in der Achse des Bahnhofsportals, rund **60** Zimmer.
 - Rund **zehn** Pensionen mit je **8–15** Zimmern im Bahnhofsviertel und an den Kais, zusammen rund **100** Zimmer mit je zwei Betten, also rund **200** Betten:
-  - **Pension Zur Schleuse**, Schleusengasse, 9 Zimmer
-  - **Lotsenstube**, Lotsengasse, 8 Zimmer
-  - **Gästehaus Gervaiskai**, Gervaiskai, 12 Zimmer
-  - **Pension Zur Lände**, Idriskai, 11 Zimmer
-  - **Haus Prahmblick**, Prahmgasse, 9 Zimmer
-  - **Pension Zum Fährmann**, Fährgasse, 10 Zimmer
-  - **Brückenhaus**, Thibodeaustraße, 12 Zimmer
-  - **Pension Abendzug**, Ghislainestraße, 9 Zimmer
-  - **Pension Am Ring**, Greenwoodstraße, 10 Zimmer
-  - **Pension Zum Kandelaber**, Lemairestraße, 10 Zimmer
+  - **Pension Zur Schleuse**, Schleusengasse, 9 Zimmer; **Pádraigín Kelleher**, 43
+  - **Lotsenstube**, Lotsengasse, 8 Zimmer; **Azenor Gilchrist**, 25
+  - **Gästehaus Gervaiskai**, Gervaiskai, 12 Zimmer; **Piaras Theodorou**, 64
+  - **Pension Zur Lände**, Idriskai, 11 Zimmer; **Léopold Renard**, 73
+  - **Haus Prahmblick**, Prahmgasse, 9 Zimmer; **Fionntan Akın**, 47
+  - **Pension Zum Fährmann**, Fährgasse, 10 Zimmer; **Andrés Vargas**, 29
+  - **Brückenhaus**, Thibodeaustraße, 12 Zimmer; **Meryem Lichtenberg**, 34
+  - **Pension Abendzug**, Ghislainestraße, 9 Zimmer; **Esther Novotný**, 56
+  - **Pension Am Ring**, Greenwoodstraße, 10 Zimmer; **Tegwen Carmichael**, 68
+  - **Pension Zum Kandelaber**, Lemairestraße, 10 Zimmer; **Jun Almeida**, 38
 
 - **Die Laterne** im Grand Hôtel: Abends wird die Aussichtsstube in der Laterne des Eckturms zur Cocktailbar für rund 20 Gäste, rund 31 m über dem Platz, ringsum Fenster über Gleise, Bahnhof und Stadt; man reserviert.
 
@@ -601,6 +601,10 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Herluinstraße und Bahnhofsviertel | Seren Comeau (22), Kommentatorin Handball |
 | Herluinstraße und Bahnhofsviertel | Frédérique MacRae (25), Tätowiererin |
 | Herluinstraße und Bahnhofsviertel | Shauna Molloy (26), Barkeeperin in Isabeaus Bar |
+| Herluinstraße und Bahnhofsviertel | Meryem Lichtenberg (34), Brückenhaus |
+| Herluinstraße und Bahnhofsviertel | Esther Novotný (56), Pension Abendzug |
+| Herluinstraße und Bahnhofsviertel | Tegwen Carmichael (68), Pension Am Ring |
+| Herluinstraße und Bahnhofsviertel | Jun Almeida (38), Pension Zum Kandelaber |
 | Im Kanalviertel | Ainsley Rees (31), Café an der Gracht |
 | Im Kanalviertel | Bertrand Desjardins (54), Kneipe Zum Kran |
 | Im Kanalviertel | Solveig Haas (60), Goldschmiedin |
@@ -613,6 +617,12 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Im Kanalviertel | Marga Rine (39), Feinkost am Kai |
 | Im Kanalviertel | Michal Giroux (36), Tierärztin |
 | Im Kanalviertel | Theodore Blackie (25), Erzieher in der Kita am Feldrand |
+| Im Kanalviertel | Pádraigín Kelleher (43), Pension Zur Schleuse |
+| Im Kanalviertel | Azenor Gilchrist (25), Lotsenstube |
+| Im Kanalviertel | Piaras Theodorou (64), Gästehaus Gervaiskai |
+| Im Kanalviertel | Léopold Renard (73), Pension Zur Lände |
+| Im Kanalviertel | Fionntan Akın (47), Haus Prahmblick |
+| Im Kanalviertel | Andrés Vargas (29), Pension Zum Fährmann |
 | Im Wohngebiet am Rand | Finola MacLean (36), Gärtnerei MacLean |
 | Im Wohngebiet am Rand | Clément Fontaine (37), Bäckerei Fontaine |
 | Im Wohngebiet am Rand | Lindsay Gray (62), Küsterin der Gärtnerkirche |

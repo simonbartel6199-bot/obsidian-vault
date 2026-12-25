@@ -313,7 +313,7 @@ In der Neustadt liegt keine Wache; sie wird von der Hauptwache in Kirchacker und
 - **Hotel am Markt** in Ealasaids Haus (ST-02); unten Restaurant und Café mit Tischen unter den Utluchten, im Advent bis spät voll.
 - **Buchhandlung Davies**, in einem Bürgerhaus am Westbogen hinter Bogenöffnungen in Steingewänden, seit 1871; Inhaberin **Bronwyn Davies**, 54, führt sie in vierter Generation. Bücher über das Tal und die Pässe neben allem anderen; samstags bis 18 Uhr, sonntags zu.
 - **Zum Kuppelblick**, die Bar im zweiten Obergeschoss des Hauses Hauptplatz 6, mit einem Altan auf der Utlucht und Blick auf die Kuppel der Kathedrale; Cocktails, im Advent beheizt, mit Decken und Blick auf den Markt. **Mirren Duncan**, 29, Dachdeckerin, hat den Altan mit ihrem Vater neu abgedichtet und kehrt im Advent morgens selbst den Schnee. Ab 17 Uhr.
-- **Weinstube im Ratskeller**: Tagsüber ist unter den Gewölben des Rathauses das Café, abends Wein an langen Tischen. Ab 18 Uhr, montags zu.
+- **Weinstube im Ratskeller**: Tagsüber ist unter den Gewölben des Rathauses das Café, abends Wein an langen Tischen. **Eleri Livingston**, 36, schreibt die Weinkarte mit Kreide an die Säulen. Ab 18 Uhr, montags zu.
 - **Wochenmarkt** mittwochs und samstags: die vier Einzelhöfe mit Käse, Fleisch, Brot, Kartoffeln und Tannenhonig, dazu die Höfe der Ortsgemeinden; morgens ab 7 Uhr, mittags vorbei.
 
 ### Untertorstraße
@@ -546,6 +546,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Hauptplatz | Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen |
 | Am Hauptplatz | Kyla Rhys (42), Vorstand der Sparkasse Firglen |
 | Am Hauptplatz | Mirren Duncan (29), Wirtin von Zum Kuppelblick |
+| Am Hauptplatz | Eleri Livingston (36), Weinstube im Ratskeller |
 | Am Hauptplatz | Elain Morris (70), Antiquarin und Altstadtführerin |
 | Untertorstraße und Salzstraße | Imke Hinrichs (47), Bäckerei Hinrichs |
 | Untertorstraße und Salzstraße | Emil Hinrichs (19), Bäckerlehrling |
@@ -612,7 +613,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Misty Toe (29), Floristin, Stand Blumen, im Advent Mistelzweige |
 | Lichter in der Stadt | Lars Krismes (38), Lichtertechniker der Stadtwerke |
 
-**79 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 44 Frauen und 35 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**80 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 45 Frauen und 35 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 
