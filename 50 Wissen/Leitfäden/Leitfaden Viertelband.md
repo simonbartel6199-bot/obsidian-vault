@@ -72,13 +72,17 @@ gezeichnet ist, lässt sich nicht gegen seine Nachbarn abgrenzen.
 
 ## 2 · Umfang des ganzen Bandes
 
-Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
 
 | Viertel | Richtwert |
 |---|---|
-| **kleines Wohnviertel ohne eigene Einrichtungen** | 250 bis 400 Zeilen |
-| **Viertel mit Geschäftsstraße, Schule, Praxen** | 400 bis 600 Zeilen |
-| **Viertel mit eigener Wache, Bahnhalt, großem Gewerbe** | 600 bis 800 Zeilen |
+| **kleines Wohnviertel ohne eigene Einrichtungen** | 30.000 bis 48.000 Zeichen |
+| **Viertel mit Geschäftsstraße, Schule, Praxen** | 48.000 bis 72.000 Zeichen |
+| **Viertel mit eigener Wache, Bahnhalt, großem Gewerbe** | 72.000 bis 96.000 Zeichen |
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet,
+ist vollständig, auch wenn es unter der Untergrenze bleibt. Es wird nicht gestreckt, um sie
+zu erreichen.
 
 **Was den Umfang treibt:** die Zahl eigener Einrichtungen, die Vielfalt der Bebauung und
 die Rolle des Viertels in den Geschichten.
@@ -113,7 +117,7 @@ wenn ein optionales Kapitel entfällt.
 
 ## 4 · Kapitel 1 · Überblick
 
-**Umfang:** 25 bis 40 Zeilen.
+**Umfang:** 2.300 bis 3.500 Zeichen.
 
 | Feld | |
 |---|---|
@@ -139,7 +143,7 @@ Szene, die quer durch die Stadt führt, sofort sieht, welcher Band als Nächstes
 
 ## 5 · Kapitel 2 · Entstehung und Baugeschichte
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 4.300 bis 7.700 Zeichen.
 
 **Form:** datierte Abschnitte, nach **jedem Bruch** ein Absatz „Was das bedeutet".
 
@@ -161,7 +165,7 @@ Stadtband; hier steht, was er **an dieser Stelle** bewirkt hat.
 
 ## 6 · Kapitel 3 · Straßen und Bebauung
 
-**Umfang:** 50 bis 90 Zeilen. Das längste Kapitel des Bandes.
+**Umfang:** 6.000 bis 8.300 Zeichen. Das längste Kapitel des Bandes.
 
 **Drei Teile:**
 
@@ -196,7 +200,7 @@ fünf Zeilen, um zu sagen, dass dort gewohnt wird.
 
 ## 7 · Kapitel 4 · Wahrzeichen und Orientierungspunkte
 
-**Umfang:** 20 bis 40 Zeilen.
+**Umfang:** 1.800 bis 3.200 Zeichen.
 
 **Zweck:** woran man erkennt, dass man hier ist — und wonach man sich richtet, wenn man
 jemandem den Weg beschreibt.
@@ -226,7 +230,7 @@ richten.
 
 ## 8 · Kapitel 5 · Grün und Freiflächen
 
-**Umfang:** 20 bis 40 Zeilen.
+**Umfang:** 2.600 bis 3.700 Zeichen.
 
 **Pflichtfragen:**
 - Welche öffentlichen Freiflächen gibt es — Park, Platz, Spielplatz, Ufer, Brache?
@@ -248,7 +252,7 @@ Kapitel 14 anschließen.
 
 ## 9 · Kapitel 6 · Verkehr im Viertel
 
-**Umfang:** 25 bis 45 Zeilen.
+**Umfang:** 2.200 bis 5.300 Zeichen.
 
 **Zweck:** wie man sich hier bewegt. **Die Anbindung von außen steht in Kapitel 7**,
 hier steht alles innerhalb der Grenzen.
@@ -269,7 +273,7 @@ findet, betritt eine Szene anders als wer vor der Tür hält.
 
 **Auslöser:** eigene Schule, Praxis, Nahversorgung, Verwaltungsstelle, eigener Bahnhalt.
 
-**Umfang:** 25 bis 45 Zeilen.
+**Umfang:** 2.000 bis 3.700 Zeichen.
 
 **Pflichtfragen:**
 - Was gibt es hier, was fehlt?
@@ -285,7 +289,7 @@ Zuständigkeitszeile im Steckbrief.
 
 **Auslöser:** Wache, Revier oder Rettungswache im Viertel.
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 2.100 bis 4.100 Zeichen.
 
 **Pflichtfragen:**
 - Welche Einheit sitzt hier, mit welcher **Spezialisierung**?
@@ -308,7 +312,7 @@ Ohne diesen Satz entsteht der Eindruck, jedes Viertel habe seine eigene Feuerweh
 
 ## 12 · Kapitel 9 · Was es hier gibt
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 3.400 bis 8.100 Zeichen.
 
 **Der Unterschied zu Kapitel 7:** Dort geht es darum, **ob die Versorgung gesichert ist**.
 Hier geht es darum, **wo man hingeht** — Läden, Kneipen, Bäcker, Kiosk, Imbiss, Friseur,
@@ -336,7 +340,7 @@ Wochentage und Spanne, etwa „Montag bis Samstag von 7 bis 18 Uhr“. Stichwort
 
 ## 13 · Kapitel 10 · Arbeiten im Viertel
 
-**Umfang:** 25 bis 50 Zeilen.
+**Umfang:** 2.400 bis 3.500 Zeichen.
 
 **Zweck:** wer hier arbeitet, ohne hier zu wohnen — und umgekehrt.
 
@@ -354,7 +358,7 @@ das prägt das Viertel stärker als seine Einwohnerzahl.
 
 ## 14 · Kapitel 11 · Wer hier wohnt
 
-**Umfang:** 30 bis 50 Zeilen.
+**Umfang:** 2.200 bis 3.000 Zeichen.
 
 **Pflichtfragen:**
 - Wer wohnte hier ursprünglich, wer wohnt heute hier?
@@ -379,7 +383,7 @@ schlechter als keiner.
 
 ## 15 · Kapitel 12 · Wo man sich trifft
 
-**Umfang:** 30 bis 55 Zeilen.
+**Umfang:** 3.700 bis 5.100 Zeichen.
 
 **Pflichtfragen:**
 - Welche Orte sind Treffpunkt — Platz, Kneipe, Bank, Spielplatz, Hauseingang?
@@ -397,7 +401,7 @@ einer Durchgangsstraße, Küchengerüche am Abend, Stille nach Feierabend.
 
 ## 16 · Kapitel 13 · Menschen
 
-**Umfang:** 25 bis 45 Zeilen. Ab zweistelliger Zahl benannter Personen eigener
+**Umfang:** 4.400 bis 8.000 Zeichen. Ab zweistelliger Zahl benannter Personen eigener
 Personenband, hier bleibt die Tabelle mit Verweis.
 
 **Gliederung:** erst Funktionsträger, dann Bewohner **nach Straße oder Block** — das
@@ -415,7 +419,7 @@ Fachkapitel, was sein Amt bedeutet.
 **Auslöser:** laufende Bauprojekte, Sanierungen, Leerstand, Verdrängung, ein Viertel im
 Umbruch.
 
-**Umfang:** 20 bis 40 Zeilen.
+**Umfang:** 2.400 bis 4.800 Zeichen.
 
 **Pflichtfragen:**
 - Was wird gerade gebaut, saniert oder abgerissen?
@@ -433,7 +437,7 @@ bleibt im Ausgangszustand.
 
 ## 18 · Kapitel 15 · Verhältnis zu den Nachbarvierteln
 
-**Umfang:** 20 bis 40 Zeilen.
+**Umfang:** 1.900 bis 3.000 Zeichen.
 
 **Form:** ein Abschnitt je Nachbarviertel, mit **wertender Überschrift** wie im Ortsband.
 
@@ -494,11 +498,11 @@ noch in Namen und als Bruchteil oder Zeitangabe.
 entfällt, weil Kapitel 11 „Wer hier wohnt“ den Wandel führt; „Verhältnis zu den
 Nachbarstadtteilen“ wird Kapitel 14.
 
-**Zeilenspannen je Kapitel** (nicht leere Zeilen):
+**Zeichenspannen je Kapitel** (mit Leerzeichen, ohne Überschriften):
 
 | Kapitel | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Zeilen | 25–40 | 30–60 | 50–90 | 20–40 | 20–40 | 25–45 | 25–45 | 30–60 | 30–60 | 25–50 | 30–50 | 30–55 | 25–45 | 20–40 |
+| Zeichen | 2.300–3.500 | 4.300–7.700 | 6.000–8.300 | 1.800–3.200 | 2.600–3.700 | 2.200–5.300 | 2.000–3.700 | 2.100–4.100 | 3.400–8.100 | 2.400–3.500 | 2.200–3.000 | 3.700–5.100 | 4.400–8.000 | 1.900–3.000 |
 
 **Platzhalter.** Kapitel 8 (Gefahrenabwehr) wird mit den Organisationsbänden gefüllt und
 bleibt bis dahin Platzhalter. Kapitel 14 bleibt in allen Bänden Platzhalter, bis alle
@@ -567,7 +571,7 @@ folgt · Was das bedeutet · Überlieferung.
 - [ ] Nennt der Tagesrhythmus nur auffällige Zeiten?
 - [ ] Hat jede benannte Person einen Aufhänger, und ist ihr Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Bleiben die Kapitelnummern erhalten, auch wenn ein optionales Kapitel entfällt?
-- [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
+- [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt ein Kapitel über seiner Spanne, gehört alles hinein?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
@@ -576,7 +580,7 @@ folgt · Was das bedeutet · Überlieferung.
 
 ## Fertig
 
-Der Viertelband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in seiner
-Umfangsspanne liegt oder die Abweichung begründet ist, die Register nachgezogen sind,
+Der Viertelband ist fertig, wenn jedes Kapitel freigegeben ist, jedes Kapitel seine
+Pflichtfragen beantwortet, die Register nachgezogen sind,
 die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler
 läuft.
