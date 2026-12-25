@@ -132,6 +132,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Starterfelder]]
   - [[Starterfelder#Kapitel 2 · Formelserie]]
   - [[Starterfelder#Kapitel 5 · Historisches Rennen]]
+- [[Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook#Simon Bartel]]
 - [[Terminkalender]]
   - [[Terminkalender#Mai]]
   - [[Terminkalender#Juni]]

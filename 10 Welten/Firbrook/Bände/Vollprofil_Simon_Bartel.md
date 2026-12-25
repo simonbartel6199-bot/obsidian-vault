@@ -18,7 +18,7 @@ dokumentart: kanon
 | **Name** | Simon Bartel |
 | **Geburtsdatum** | 6. Januar 1999 · 27 Jahre |
 | **Körpergröße** | 1,73 m |
-| **Wohnort** | Mönchsufer 54, Klosterbrunn ([[Hausbuch_Moenchsufer_54\|Hausbuch Mönchsufer 54]]) |
+| **Wohnort** | Mönchsufer 54, Klosterbrunn |
 | **Beruf und Arbeitgeber** | Fahrercoach beim Automobilclub Salzpass am Glenhaven Ring; Rennfahrer bei Firglen Racing (Tourenwagen) und FBM Racing (GT3) |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache · Malteser Rettungsdienst, ehrenamtlich auf dem RTW · Freie evangelische Gemeinde, Band · Automobilclub Salzpass, Firglen Racing, FBM Racing |
@@ -75,7 +75,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 
 **RTW.** Seit dem Ende der Ausbildung fährt er ehrenamtlich einen Tagdienst auf dem RTW der Malteser, mittwochs von 7 bis 19 Uhr (Organisationsband Rettungsdienst).
 
-**GT3.** Unabhängig von der Stelle beim Club holte ihn Siwan Le Corre für 2027 zu FBM Racing, in die Corvette mit der 87 (Vereinsbuch Motorsport, Kapitel 6). Das Team zahlt ihm eine Gage.
+**GT3.** Unabhängig von der Stelle beim Club holte ihn Siwan Le Corre für 2027 zu FBM Racing, in die Corvette mit der 87 (Vereinsbuch Motorsport, Kapitel 6). Das Team zahlt ihm eine Gage, seit den Testtagen im Oktober 2026.
 
 **Was er gut kann, was nicht.** Er ist gut in allem, was schnell gehen muss: Notfälle sortieren, Ruhe hineinbringen, improvisieren, wenn das Material nicht reicht. Ältere Patienten mögen ihn, weil er ihnen Zeit lässt und sie trotzdem zum Lachen bringt. Den Fahrern erklärt er eine Kurve mit einem Vergleich, den sie nicht mehr vergessen, und in ihren Daten sieht er, wo jemand zögert. Im Rennwagen ist er schnell und kompromisslos. Er bremst spät und lässt die Bremse nicht ganz los, während er schon wieder ans Gas geht; mit dem linken Fuß auf der Bremse spielt er Bremse und Gas durch die Kurve ineinander. Er dreht den Wagen schon beim Lösen der Bremse ein, mag eine spitze Front und ein Heck, das leicht wird, und fängt es mit kleinen, schnellen Lenkbewegungen ein, statt vom Gas zu gehen. So ist er früh wieder voll auf dem Gas. Seine eigentliche Stärke ist, dass er diese Runde nicht nur einmal fährt: Über einen ganzen Stint liegen seine Zeiten so dicht beieinander wie bei anderen im Qualifying, und wenn die Box ihn zum Angriff ruft, hat er noch Zehntel übrig. Im Regen ist er am stärksten. Er verlässt die trockene Ideallinie und sucht daneben den Asphalt, auf dem noch Grip liegt, und er spürt schneller als andere, wo der Wagen hält und wo nicht. Seine Rundenzeiten bleiben auch im Nassen eng beieinander, während die anderen mit jeder Runde unsicherer werden. Ein unruhiger Wagen macht ihm nichts aus; gerade wenn es nass ist, überholt er an Stellen, an denen sonst niemand überholt, und fährt von weit hinten nach vorn. Nach dem Fahren sitzt er lange mit seinem Ingenieur über den Daten, bis er weiß, wo die letzte Zehntel liegt, und die Mechaniker kennt er alle beim Vornamen. Im Zweikampf gibt er keinen Zentimeter her und lässt dem anderen gerade so viel Platz, wie er muss, manchmal ein bisschen weniger. Fährt einer vor ihm zu langsam oder nicht so, wie es sich gehört, flucht er am Funk auf Deutsch, aber nicht zu seinem Ingenieur, sondern zu dem Fahrer vor ihm, als könnte der ihn hören: „Fahr doch!“, „Junge, was machst du da?!“, „Alter …“, „Digga, ernsthaft?“, „Bro, die Lücke war meine.“ Schlecht ist er am Telefon. In der Praxis hat Kayleigh O'Brien ihn an jeden Rückruf erinnert. Am Ring tut das niemand, und man merkt es.
 
@@ -83,7 +83,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 
 **Feuerwehr.** Ehrenamtlich Brandmeister und Gruppenführer an der Hauptwache, seit 2015, mit 16 in die Einsatzabteilung, Helm und Atemschutzgerät AL·EX 015; Truppführer, Maschinist, Vorbeugender Brandschutz. Stufe 1. Tagsüber kommt er montags von zu Hause aus, rund 4,0 km. Dienstags, donnerstags und freitags ist er am Ring, rund 6,4 km von zu Hause, und mittwochs auf dem RTW (Organisationsband Feuerwehr Kap. 6; Personenband Feuerwehr).
 
-**Wirtschaftliche Lage.** Der Club zahlt ihm für drei Tage in der Woche rund **2.600 €** brutto im Monat. Dazu kommen ab 2027 eine Gage von FBM Racing von rund **40.000 €** im Jahr und Prämien. Weil das Haus am Mönchsufer ihm gehört, zahlt er keine Miete, nur die Nebenkosten und das, was ein Haus von 1850 laufend braucht. Er leistet sich Instrumente, Kamera, das gebrauchte Reisemobil, das ihm die Familie mitfinanziert hat, und den geleasten Charger. Den Rennsport tragen die Sponsoren. Was nicht sein muss, kauft er nicht.
+**Wirtschaftliche Lage.** Der Club zahlt ihm für drei Tage in der Woche rund **2.600 €** brutto im Monat. Dazu kommt seit den Testtagen im Oktober 2026 die Gage von FBM Racing, rund **40.000 €** im Jahr, ab 2027 mit Prämien; erst damit ging der Charger. Den M3 meldet er nur von April bis Oktober an, mit Saisonkennzeichen. Weil das Haus am Mönchsufer ihm gehört, zahlt er keine Miete, nur die Nebenkosten und das, was ein Haus von 1850 laufend braucht. Er leistet sich Instrumente, Kamera, das gebrauchte Reisemobil, das ihm die Familie mitfinanziert hat, und den geleasten Charger. Den Rennsport tragen die Sponsoren. Was nicht sein muss, kauft er nicht.
 
 ### V · Herkunft und Familie
 
@@ -169,7 +169,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 
 **Rennsport.** Simon fährt seit 2022 für Firglen Racing in der Tourenwagen-Clubserie am Glenhaven Ring, den Audi RS 3 LMS TCR „Tomcat“ mit der 87 (Vereinsbuch Motorsport, Kapitel 3; der Wagen in Kapitel XII, Anzug und Helm im Kleiderschrank, Kapitel 10). Die 87 ist die Nummer seiner Großmutter Isabel aus ihren Jahren beim Firbrook HK; Esme trägt sie in der zweiten Mannschaft. Die Saison läuft von Juni bis September (Rennkalender). Seit Oktober 2026 ist der Ring auch sein Arbeitsplatz, in der Werkstatt von Morcant Griffin in Candlewick ist er trotzdem nur selten, wenn vor einem Rennen etwas anzupassen ist. Seit 2025 fährt Cariad Leone im Team. Sein Renningenieur ist Cole Bobby, den er Goose nennt. Cole nennt Simon Maverick. Am Boxenfunk sprechen die beiden grundsätzlich Englisch; Simon beginnt jeden Funkspruch an Cole mit „Talk to me, Goose“. Bezahlt wird der Sport über die Sponsoren, Zeit kostet er reichlich.
 
-**GT3.** Ab 2027 fährt er zusätzlich die Firestone GT Series für FBM Racing, die weiße Corvette Z06 GT3.R mit Valvoline und wieder der 87 (Vereinsbuch Motorsport, Kapitel 6). Teamchefin ist Siwan Le Corre, sein Renningenieur Clayton Leblanc, und neben ihm fährt Sadie Redmond die 48. Fällt ein Lauf auf ein Tourenwagen-Wochenende wie beim Finale im September, fährt er beides.
+**GT3.** Ab 2027 fährt er zusätzlich die Firestone GT Series für FBM Racing, die weiße Corvette Z06 GT3.R mit Valvoline und wieder der 87 (Vereinsbuch Motorsport, Kapitel 6). Teamchefin ist Siwan Le Corre, sein Renningenieur Clayton Leblanc, und neben ihm fährt Sadie Redmond die 48. Fällt ein Lauf auf ein Tourenwagen-Wochenende, fährt er nur die Corvette; beim Finale im September fährt er beides.
 
 **Die großen Serien am Ring.** Bei fast jedem Rennen der großen Serien ist er an der Strecke, bei IMSA, WEC und Intercontinental GT, als Zuschauer mit Kamera und meistens mit Clémence Fournier. Sein Platz ist die Tribüne an der Startbrücke, beim Zwölfstundenrennen auch die Nacht hindurch. Ab 2027 fährt er bei IMSA und IGTC vorher selbst, im Rahmenprogramm.
 
@@ -222,9 +222,9 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 | E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Proberaum |
 | E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Proberaum |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
-| Auto | BMW M3 E46 Coupé, 2004, gebraucht gekauft 2021 | Imolarot; 343 PS, Sechsgang-Schaltgetriebe | Werkstatt Griffin, Candlewick |
+| Auto | BMW M3 E46 Coupé, 2004, gebraucht gekauft 2021 | Imolarot; 343 PS, Sechsgang-Schaltgetriebe; Saisonkennzeichen April bis Oktober | Werkstatt Griffin, Candlewick |
 | Auto | Dodge Charger SRT Hellcat, Modelljahr 2023, über das Autohaus Webb geleast | Weiß; 717 PS, Hinterradantrieb, Achtgang-Automatik | auf dem Kiesplatz am Mönchsufer 54 |
-| Reisemobil | Dethleffs Globebus Performance T 46 4×4, „Klaus“, Baujahr 2025, als Jahreswagen gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
+| Reisemobil | Dethleffs Globebus Performance 4x4 T 46, „Klaus“, Baujahr 2025, als Jahreswagen gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
 | Rennwagen | Audi RS 3 LMS TCR, „Tomcat“, Design „Axalta Audi #87“ | gehört dem Team | Werkstatt Griffin, Candlewick |
 | Rennwagen | Chevrolet Corvette Z06 GT3.R, #87, Design „Valvoline #87“, ab 2027 | gehört dem Team | FBM Racing, Am Sägewerk 13 |
 | Rennanzüge und Rennhelme | Firglen Racing (Audi) und FBM Racing (Corvette), Teamausrüstung | [[Kleiderschrank Simon Bartel|Kleiderschrank]], Kapitel 10 | beim jeweiligen Team |
@@ -272,6 +272,8 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Rennwochenende, Juni bis September.** Freitagabend bleibt er nach der Arbeit gleich am Ring, mit dem Reisemobil, bis Sonntagabend. An den Wochenenden der Clubserien ist er im Fahrerlager, als Coach an der Boxenmauer und als Fahrer bei Firglen Racing, ab 2027 auch bei FBM Racing, dann auch bei IMSA und IGTC. An den übrigen Wochenenden der großen Serien steht er mit der Kamera an der Startbrücke. Gottesdienst und Sonntagsessen fallen dann aus.
 
+**Winter.** An einigen Wochenenden im Winter steht er bei den Eis- und Schneerennen an der Strecke, mit den Fahrern der Formelserie und der Cuprennen. Die übrigen Winterwochenenden sind frei.
+
 **Erreichbar.** Für Alarme der Feuerwehr ist er montags erreichbar, abends, nachts und an freien Wochenenden. Nicht erreichbar ist er mittwochs auf dem RTW, dienstags, donnerstags und freitags tagsüber am Ring und an Rennwochenenden. Schriftlich erreicht man ihn fast immer, aber es dauert. Am Telefon erreicht man ihn kaum.
 
 ### XV · Eigenheiten auf einen Blick
@@ -315,9 +317,9 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 | Teil | Inhalt |
 |---|---|
-| **Sprachmuster** | Ruhig, eher leise, kurze Sätze. Lieber Fragen als Behauptungen. Die Pointe kommt am Ende und trocken, ohne Lachen. Im engen Kreis schneller, alberner und voller Wortspiele; unter Fremden sparsam. Unter Druck noch kürzer: klare Ansagen ohne Lautstärke, dazwischen ein einziger trockener Satz. Hochdeutsch, ohne Dialekt. |
+| **Sprachmuster** | Ruhig, eher leise, kurze Sätze. Lieber Fragen als Behauptungen. Die Pointe kommt am Ende und trocken, ohne Lachen. Im engen Kreis schneller, alberner und voller Wortspiele; unter Fremden sparsam. Unter Druck noch kürzer: klare Ansagen ohne Lautstärke, dazwischen ein einziger trockener Satz. Die Ausnahme ist der Funk im Rennen: Trödelt einer vor ihm, flucht er laut auf Deutsch, an den anderen Fahrer gerichtet, mit Digga, Bro, Junge und Alta. Hochdeutsch, ohne Dialekt. |
 | **Referenzsatz** | „Ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch |
-| **Beispielsätze** | (Patient am Boden) „Was machen Sie denn da?“ · (Trupp legt den Verteiler falsch) „Sicher, dass der da hingehört?“ · (Kollegin: „Das ist ja voll heiß!“, über den Kaffee) „Ach was. Ich dachte, die Maschine macht Eiskaffee.“ · (am Funk im Rennwagen, Dreher hinter ihm) „Talk to me, Goose. It's getting messy behind me. I'm carrying on.“ · (Esme fragt, ob er beim Umzug hilft) „Klar. Ich bring den Kaffee und die Kommentare.“ |
+| **Beispielsätze** | (Patient am Boden) „Was machen Sie denn da?“ · (Trupp legt den Verteiler falsch) „Sicher, dass der da hingehört?“ · (Kollegin: „Das ist ja voll heiß!“, über den Kaffee) „Ach was. Ich dachte, die Maschine macht Eiskaffee.“ · (am Funk im Rennwagen, Dreher hinter ihm) „Talk to me, Goose. It's getting messy behind me. I'm carrying on.“ · (am Funk, einer trödelt vor ihm) „Junge, fahr doch! Was machst du da?!“ · (Esme fragt, ob er beim Umzug hilft) „Klar. Ich bring den Kaffee und die Kommentare.“ |
 | **Schriftliche Nachrichten** | Kurz, meistens kleingeschrieben, selten ein Punkt am Ende. Statt Worten oft ein Sticker oder Meme. Emojis sparsam: 💀 und 🙃. Er antwortet spät, aber treffsicher. Sprachnachrichten nimmt er auf und löscht sie wieder. |
 
 **Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]

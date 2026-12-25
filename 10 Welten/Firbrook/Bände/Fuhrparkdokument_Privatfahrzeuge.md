@@ -57,7 +57,7 @@ dokumentart: kanon
 
 - **Antrieb:** 3,2-l-Reihensechszylinder S54, 252 kW (343 PS), Sechsgang-Schaltgetriebe, Hinterradantrieb.
 - **Maße und Massen:** 4.492 × 1.780 × 1.372 mm; Radstand 2.731 mm; Leergewicht rund 1.550 kg.
-- **Ausführung:** Imolarot, innen schwarzes Leder; gebraucht gekauft 2021, nach der Ausbildung, mit dem ersten richtigen Gehalt. Bis Oktober 2026 sein Alltagswagen.
+- **Ausführung:** Imolarot, innen schwarzes Leder; gebraucht gekauft 2021, nach der Ausbildung, mit dem ersten richtigen Gehalt. Bis Oktober 2026 sein Alltagswagen; seitdem mit Saisonkennzeichen von April bis Oktober.
 - **Stellplatz:** in der Werkstatt von Morcant Griffin in Candlewick, neben dem Audi. Im Sommer holt Simon ihn an freien Tagen und fährt über die Pässe.
 
 #### Reisemobil · Dethleffs Globebus Performance 4x4 T 46 · 2025 · Mönchsufer 54, Kiesplatz
