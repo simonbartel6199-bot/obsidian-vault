@@ -97,6 +97,11 @@ dem Tod belegt. **Wer gleichzeitig wo sein muss:** Termine der persönlichen Ter
 am selben Tag ab dem Erzählstand überschneiden („ab 19 Uhr“ = zwei Stunden; „läuft mit der Aushilfe“ u. Ä. zählt nicht; Termine aus dem „Jahreslauf“ – Feste, Stände, Absicherungen – zählen nicht, eigene Rennen, Spiele und der eigene Betrieb schon). `termine.py` kennt dafür „außer am 2. Mittwoch im Monat“. Was gewollt
 ist, kommt ins Ausnahmenregister; dann fällt der Hinweis weg (Ausnahmen zu Namen zählen dafür nicht).
 
+## geschichten_ruhend.json (25.12.2026)
+
+Geschichten, die nicht mehr nachgezogen werden („Advent im Tal“). Ihre Befunde zum Erzählstand (Weg zu kurz, zwei Orte
+zugleich, Chronik und Strang) zeigt `weltdb.py pruefen` nicht mehr; gelesen werden sie weiter, die Testfälle bleiben.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

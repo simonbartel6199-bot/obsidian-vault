@@ -4540,7 +4540,12 @@ def pruefen():
     # 14 Zahlenregister: Kürzel der Fundstellen (Summen prüft die Nachtprüfung, Werte gegen die Bände die Kanonrevision S1)
     out += kennzahlen_pruefen()
     # 15 Erzählstand: zwei Orte zugleich, Weg zu kurz, Strang ohne Chronik, Chronik ohne Strang
-    out += erzaehlstand_pruefen()
+    # Ruhende Geschichten (geschichten_ruhend.json; Simon, 25.12.2026): ihre Erzählstand-Befunde zählen nicht mehr
+    try:
+        _ruh = json.load(open(os.path.join(HIER, "geschichten_ruhend.json"), encoding="utf-8")).get("ruhend", [])
+    except Exception:
+        _ruh = []
+    out += [b_ for b_ in erzaehlstand_pruefen() if not any(f"({g}, Kapitel" in b_ or f"{g}, Kapitel" in b_ for g in _ruh)]
     out += kalender_pruefen()
     # 16 Nahverkehr: Zahl der Haltestellen, Linien ohne Beschreibung, große Lücken im Linienweg
     out += nahverkehr_pruefen()
