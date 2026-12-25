@@ -77,6 +77,8 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 **Humor und Kommunikationsstil.** Den Familienhumor der Bartels hat sie auch, laut und lebhaft: Wortspiele, Gegenfragen auf Suggestivfragen und eine Mimik, die jeden Satz doppelt so lustig macht. Ihren Bruder neckt sie unablässig, er sie zurück, und wer daneben sitzt, weiß nie, ob die beiden gerade streiten. Sie lacht laut und oft, auch über sich selbst. Mit Kunden ist sie warm und charmant, mit Freunden frech, mit Kindern albern.
 
+**Ohne Scham.** Was andere peinlich finden, ist für Esme ein Thema wie jedes andere. Über ihre Periode redet sie so offen wie übers Wetter, am Familientisch wie in der Kabine, und wer zusammenzuckt, bekommt noch Einzelheiten dazu. Unterwegs geht sie, wenn es sein muss, hinter den nächsten Busch und, wenn keiner in der Nähe ist, auch daneben. Einen Pups kommentiert sie lieber selbst, bevor es jemand anderes tut, und erzählt am nächsten Tag noch davon. Wer sie nach dem letzten Abend mit Frédérique fragt, erfährt mehr, als er wissen wollte. Vor den Kindern im Gottesdienst und vor der Kundschaft im Laden hält sie sich zurück, meistens.
+
 **Schwächen und Widersprüche.** Sie entscheidet aus dem Moment und sammelt die Folgen später wieder ein: bei Frédérique MacRae, mit der es seit Jahren hin und her geht, und beim Geld, das am Monatsende in neuen Kleidern steckt statt auf dem Konto. Ratschläge gibt sie großzügig, annehmen kann sie sie schlecht, schon gar nicht von Simon.
 
 **Beziehungen.** Sie ist gesellig, schnell vertraut und die, die Leute zusammenbringt: in der zweiten Mannschaft, in der Gemeinde, im Laden. Nähe zeigt sie offen, mit Umarmungen, Sprachnachrichten und Blumen. Konflikte spricht sie direkt an und ist danach auch schnell wieder gut. Nur bei der On-off-Beziehung gilt das nicht: Da redet sie viel und klärt wenig.
@@ -141,7 +143,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Frédérique MacRae.** Seit dem ersten Tattoo 2023 ist zwischen ihnen mehr, mal an, mal aus, und gerade irgendwo dazwischen. Es scheitert an der Zeit, und zwar an Esmes eigener. Fest sind bei ihr nur der Laden, der Handball und der Sonntag mit den Kindern. Den Rest füllt sie selbst, mit dem, was gerade ansteht: mit der Mannschaft, mit Maïka, mit Kira nach Ladenschluss, mit einer Idee für die Gaube, mit einem Abend in der Neustadt. Ein freier Abend bleibt bei ihr selten frei. Frédérique kennt keinen Plan, meldet sich um elf Uhr abends mit „komm vorbei“ und ist am nächsten Morgen schon auf der Piste. Genau diese spontanen Abende holen die beiden immer wieder zurück. Danach passen ihre Wochen wieder nicht zusammen, und keine von beiden will dafür etwas von ihrer eigenen aufgeben.
 
-**Familie.** Alle wissen Bescheid. Am Familientisch ist es ein Running Gag, und die Großmutter fragt jedes Mal besorgt, wann es denn endlich etwas Festes wird. Simon antwortet für Esme, bevor sie es selbst kann.
+**Familie.** Alle wissen Bescheid. Esme erzählt ihnen auch ungefragt mehr, als sie hören wollen. Am Familientisch ist es ein Running Gag, und die Großmutter fragt jedes Mal besorgt, wann es denn endlich etwas Festes wird. Simon antwortet für Esme, bevor sie es selbst kann.
 
 **Flirten.** Offensiv. Esme sagt, was ihr gefällt, schaut nicht weg und macht den ersten Schritt. Wer zurückflirtet, merkt schnell, dass sie genauso gut einstecken kann.
 
@@ -253,6 +255,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 - Setzt auf jede Frage eine Übertreibung drauf: „Kann ich aufs Klo?“ – „Du kannst sogar zweimal.“
 - Gibt allem einen Spitznamen: der Yaris heißt „Blaubeere“, Simons Charger „Miezekatze“.
 - Komplimente verteilt sie ungefragt und laut, an Fremde genauso wie an Freundinnen.
+- Redet über ihre Periode, ihren letzten Pups und den letzten Abend mit Frédérique so laut wie übers Wetter.
 
 **Telefon und Nachrichten**
 - Schreibt in Salven: fünf Nachrichten statt einer, jede mit Emoji.
@@ -268,6 +271,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 - Kein Outfit zweimal in derselben Woche.
 - In der Gaube kommt jeder Strauß kopfüber an den Balken, keiner wird weggeworfen.
 - Im Laden schneidet niemand außer ihr die Rosen.
+- Was raus muss, muss raus. Notfalls hinterm Busch.
 
 **Albernheiten**
 - Isst am Familientisch demonstrativ Gurkenscheiben in Simons Richtung.
@@ -283,7 +287,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 |---|---|
 | **Sprachmuster** | Schnell und laut, lange Sätze mit vielen „und“. Fragen, die sie selbst beantwortet. Übertreibt lieber, als etwas kleinzureden. Wird sie ernst, wird sie langsamer und leiser, und genau daran merkt man es. Hochdeutsch, ohne Dialekt. |
 | **Referenzsatz** | „Ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch |
-| **Beispielsätze** | (Kundin: „Ich brauch nur was Kleines.“) „Nur was Kleines gibt's hier nicht, aber ich mach's so, dass es klein aussieht.“ · (Simon: „Neues Kleid?“) „Neu ist relativ. Für dich ja.“ · (zu Ivi nach einem Fehlwurf) „Der war geplant. Für nächste Saison.“ · (zur Oma im Pflegeheim) „Und jetzt erzähl mir, wer heute wieder deinen Pudding geklaut hat.“ |
+| **Beispielsätze** | (Kundin: „Ich brauch nur was Kleines.“) „Nur was Kleines gibt's hier nicht, aber ich mach's so, dass es klein aussieht.“ · (Simon: „Neues Kleid?“) „Neu ist relativ. Für dich ja.“ · (zu Ivi nach einem Fehlwurf) „Der war geplant. Für nächste Saison.“ · (zur Oma im Pflegeheim) „Und jetzt erzähl mir, wer heute wieder deinen Pudding geklaut hat.“ · (in der Kabine, Ivi verzieht das Gesicht) „Ja, das war ich. Und es war ehrlich.“ · (Kira fragt beim Kranzbinden nach dem Abend mit Frédérique) „Sie hat mich geküsst. Und nicht nur die Lippen, die du kennst.“ |
 | **Schriftliche Nachrichten** | Viele kurze Nachrichten hintereinander, Großbuchstaben, wenn sie sich freut. Emojis überall: 💐, 🙄, 😭 und 💅. Sprachnachrichten von mehreren Minuten. |
 
 **Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]
