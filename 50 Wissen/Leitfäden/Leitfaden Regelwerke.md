@@ -131,7 +131,7 @@ umschrieben (`Leitfaden Gebaeudefuehrer.md`).
 **Abschnittstiefe:** höchstens `###`. Was eine vierte Ebene bräuchte, ist ein eigener
 Abschnitt oder ein eigener Leitfaden.
 
-**Umfang:** so lang wie nötig. Ab etwa 700 Zeilen wird geprüft, ob ein Teil ein eigener
+**Umfang:** so lang wie nötig. Ab etwa 45.000 Zeichen wird geprüft, ob ein Teil ein eigener
 Leitfaden ist.
 
 ---

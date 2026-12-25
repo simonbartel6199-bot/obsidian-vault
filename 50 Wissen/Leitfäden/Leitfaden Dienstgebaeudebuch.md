@@ -77,8 +77,12 @@ Tore und Wege müssen gerechnet sein, bevor ein Fahrzeug darin beschrieben wird.
 
 ## 2 · Umfang und Aufbau
 
-**Richtwert: 400 bis 700 Zeilen** für eine Wache mit mehreren Gebäudeteilen. Ein kleines
+**Richtwert: 30.000 bis 60.000 Zeichen** für eine Wache mit mehreren Gebäudeteilen. Ein kleines
 Dienstgebäude kommt mit einem Drittel aus.
+
+**Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften. Die Spannen sind Richtwerte,
+keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet, ist vollständig, auch wenn
+es darunter bleibt; es wird nicht gestreckt.
 
 | # | Teil | |
 |---|---|---|

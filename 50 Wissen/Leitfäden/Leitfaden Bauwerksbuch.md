@@ -72,8 +72,12 @@ einen **festen Rahmen** und eine **freie Mitte**.
 | **Der Bau in Etappen** | fest, immer zuletzt |
 
 **Das Buch bekommt den Umfang, den das Bauwerk braucht.** Es gibt keinen Richtwert für
-den ganzen Band — eine Dorfkirche kommt mit zweihundert Zeilen aus, ein Schloss mit
-bewohnten Flügeln, Museum und Garten braucht das Achtfache.
+den ganzen Band — eine Dorfkirche kommt mit rund 25.000 Zeichen aus, ein Schloss mit
+bewohnten Flügeln, Museum und Garten braucht mehr als das Zehnfache.
+
+**Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften. Die Spannen sind Richtwerte,
+keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet, ist vollständig, auch wenn
+es darunter bleibt; es wird nicht gestreckt.
 
 ---
 
@@ -115,7 +119,7 @@ nicht.
 
 ## 4 · Gesamteindruck
 
-**Umfang:** 15 bis 30 Zeilen.
+**Umfang:** 1.200 bis 5.500 Zeichen.
 
 **Was man zuerst sieht** — aus der Ferne, beim Näherkommen, am Eingang. Wirkung,
 Silhouette, Farbe, Material, Lage in der Umgebung.
@@ -127,7 +131,7 @@ Mal davorsteht.
 
 ## 5 · Grundriss und Maße
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 2.500 bis 4.000 Zeichen, ohne Koordinatentabellen.
 
 **Pflichtfragen:**
 - Welcher Bautyp — und was davon gehört zum Typ, was ist eigen?
@@ -183,7 +187,7 @@ gehört dazu, wo es bekannt ist.
 **Pflicht, vorletztes Kapitel.** Man betritt ein öffentliches Gebäude meistens, um etwas
 darin zu tun.
 
-**Umfang:** 25 bis 60 Zeilen.
+**Umfang:** 1.400 bis 12.000 Zeichen.
 
 **Pflichtfragen:**
 - Wofür wird das Bauwerk heute genutzt — Gottesdienst, Museum, Verwaltung, Spielbetrieb,
@@ -204,7 +208,7 @@ Baudenkmal ist die graue Variante und braucht einen Anlass.
 **Pflicht, immer zuletzt.** Man sucht beim Nachschlagen den heutigen Zustand, nicht die
 Chronologie.
 
-**Umfang:** 40 bis 70 Zeilen.
+**Umfang:** 2.500 bis 5.000 Zeichen.
 
 **Form:** datierte Abschnitte, nach jedem Bruch ein Absatz **„Was das bedeutet"** — was man
 heute davon sieht.
