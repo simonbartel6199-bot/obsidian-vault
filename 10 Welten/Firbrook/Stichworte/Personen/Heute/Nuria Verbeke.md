@@ -1,9 +1,9 @@
 ---
 typ: person
 dokumentart: abgeleitet
-id: FB-P-01594
+id: FB-P-01601
 welt: "[[Firbrook]]"
-aliases: ["FB-P-01594"]
+aliases: ["FB-P-01601"]
 alter: 26
 viertel: []
 organisation: []

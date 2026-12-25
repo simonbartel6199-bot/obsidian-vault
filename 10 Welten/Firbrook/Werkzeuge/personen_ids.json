@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1598,
+ "naechste": 1602,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -16007,6 +16007,46 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Schüler an der Grundschule Unterstadt; Familien der Burg"
+  },
+  {
+   "id": "FB-P-01598",
+   "seit": "2026-12-25",
+   "name": "Siwan Le Corre",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Siwan Le Corre.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Teamchefin"
+  },
+  {
+   "id": "FB-P-01599",
+   "seit": "2026-12-25",
+   "name": "Sadie Redmond",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sadie Redmond.md",
+   "geburtsjahr": 2002,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Fahrer; Fahrerin, Startnummer 48"
+  },
+  {
+   "id": "FB-P-01600",
+   "seit": "2026-12-25",
+   "name": "Clayton Leblanc",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Clayton Leblanc.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Renningenieur #87; Renningenieur der Startnummer 87"
+  },
+  {
+   "id": "FB-P-01601",
+   "seit": "2026-12-25",
+   "name": "Nuria Verbeke",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nuria Verbeke.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Renningenieurin #48; Renningenieurin der Startnummer 48"
   }
  ],
  "weltjahr": 2026,
