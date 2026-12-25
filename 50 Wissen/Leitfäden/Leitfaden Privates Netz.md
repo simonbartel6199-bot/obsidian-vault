@@ -73,10 +73,15 @@ zusammenhält.
 Gruppen, die sich kaum berühren, entstehen zwei Netze mit einem kurzen Abschnitt zu den
 Verbindungen dazwischen.
 
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
+
 | Gruppe | Richtwert |
 |---|---|
-| **vier bis sechs Personen** | 500 bis 750 Zeilen |
-| **sieben bis zehn Personen** | 750 bis 1.100 Zeilen |
+| **vier bis sechs Personen** | 15.000 bis 25.000 Zeichen |
+| **sieben bis zehn Personen** | 25.000 bis 40.000 Zeichen |
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Abschnitt, der seine Pflichtfragen beantwortet,
+ist vollständig, auch wenn er darunter bleibt; er wird nicht gestreckt.
 
 **Der Umfang wächst nicht quadratisch, weil die Tiefe gestuft ist** (Abschnitt 4).
 
@@ -135,8 +140,8 @@ Gruppe ohne diesen Anker? Wer ist über wen dazugekommen?
 
 | Stufe | Umfang | Wann |
 |---|---|---|
-| **tragend** | 12 bis 25 Zeilen | trägt Szenen, hat Geschichte und Asymmetrie |
-| **vorhanden** | 3 bis 6 Zeilen | man kennt sich, es gibt ein Verhältnis, aber keine eigene Dynamik |
+| **tragend** | 1.200 bis 2.500 Zeichen | trägt Szenen, hat Geschichte und Asymmetrie |
+| **vorhanden** | 200 bis 600 Zeichen | man kennt sich, es gibt ein Verhältnis, aber keine eigene Dynamik |
 | **lose** | eine Zeile | Bekanntschaft über Dritte, höflich, ohne eigenes Gewicht |
 
 **Die Stufe steht bei der Verbindung.** Damit bleibt die Vollständigkeit erhalten, ohne
@@ -167,7 +172,7 @@ der zu zweit redet; zu viert bilden sich Lager.
 alle rechnerisch möglichen. Bei sechs Personen gäbe es einundvierzig, bei zehn über
 fünfhundert.
 
-**Je Konstellation 8 bis 20 Zeilen:**
+**Je Konstellation 700 bis 2.000 Zeichen:**
 - Wer ist dabei, und bei welcher Gelegenheit?
 - Wer redet, wer schweigt, wer vermittelt?
 - Welche Zweierbeziehung verändert sich in dieser Runde?
@@ -193,7 +198,7 @@ als ein Absatz Beschreibung.
 **Personen, die dazugehören, ohne Teil der Kerngruppe zu sein:** Eltern, Geschwister,
 Partner von außerhalb, Nachbarn, Kollegen.
 
-**Je Person zwei bis vier Zeilen**, mit Verweis auf ihr Kurzprofil und der Angabe, **zu
+**Je Person 150 bis 400 Zeichen**, mit Verweis auf ihr Kurzprofil und der Angabe, **zu
 wem in der Gruppe sie Verbindung hat**.
 
 ### Laufende Späße und Rituale
