@@ -138,10 +138,10 @@ dokumentart: kanon
 | Wohnzimmer Senara | 37,4 m² | Süd (Gaube); Licht auch aus dem Turmzimmer |
 | Turmzimmer: Schlafzimmer Senara | 23,8 m² | rundum, Nordost bis Südwest |
 | **Wohnfläche Mansarde** | **177,8 m²** | |
-| Speicher West (Nebenfläche) *(Entwurf)* | 45,9 m² | Nord, West (Gauben) |
-| Speicher Mitte (Nebenfläche) *(Entwurf)* | 4,1 m² | Nord (Gaube) |
-| Speicher Ost (Nebenfläche) *(Entwurf)* | 22,5 m² | Nord, Ost (Gauben) |
-| Dienstbotentreppe, Treppenlauf (Nebenfläche) *(Entwurf)* | 18,4 m² | |
+| Speicher West (Nebenfläche) | 45,9 m² | Nord, West (Gauben) |
+| Speicher Mitte (Nebenfläche) | 4,1 m² | Nord (Gaube) |
+| Speicher Ost (Nebenfläche) | 22,5 m² | Nord, Ost (Gauben) |
+| Dienstbotentreppe, Treppenlauf (Nebenfläche) | 18,4 m² | |
 
 **Wohnfläche gesamt: rund 811 m².** Treppen, Treppenaugen und Speicher zählen nicht mit, ebenso die Abseiten der Mansarde hinter den Kniestöcken. Der **Wintergarten** (rund 34 m², Glas nach Süden, Osten und Westen) ist nur temperiert und steht außerhalb der Wohnfläche, ebenso die offene **Veranda**.
 

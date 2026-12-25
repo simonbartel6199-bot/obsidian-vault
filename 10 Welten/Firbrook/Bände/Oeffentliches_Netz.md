@@ -283,7 +283,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Wirkung:** ermöglicht Glenhaven ein eigenes Getränk an den eigenen Tischen.
 
 **GLW4 · Pendeln in die Stadt** *(rein wirtschaftlich)*
-- **Beteiligte:** rund zwei Drittel der Erwerbstätigen von Glenhaven → Arbeitsplätze in der Stadt, fast alle mit der Linie 2. *(Entwurf)*
+- **Beteiligte:** rund zwei Drittel der Erwerbstätigen von Glenhaven → Arbeitsplätze in der Stadt, fast alle mit der Linie 2.
 - **Woran sie hängt:** an der Linie 2 bis an den Dorfplatz und an der Landstraße.
 - **Stabilität:** stabil.
 - **Wirkung:** ermöglicht ein Dorf, das tagsüber ruhig ist und abends voll.
@@ -340,7 +340,7 @@ Jede Ortsgemeinde hat ihren Rat und ihre Ortsbürgermeisterin oder ihren Ortsbü
 - **Wirkung:** ermöglicht den berühmtesten Käse des Tals; auf dem Wochenmarkt stehen Ek und Ohse so weit auseinander wie möglich.
 
 **NVW2 · Die Höfe tragen das Dorf** *(rein wirtschaftlich)*
-- **Beteiligte:** fünf Höfe und die Familien mit Nebenerwerb → Neelville; Zimmerei, Lüftlmalerin, Hufschmied und Landmaschinenwerkstatt arbeiten für die Höfe. *(Entwurf)*
+- **Beteiligte:** fünf Höfe und die Familien mit Nebenerwerb → Neelville; Zimmerei, Lüftlmalerin, Hufschmied und Landmaschinenwerkstatt arbeiten für die Höfe.
 - **Woran sie hängt:** an der Weide des Vorlands; nur etwa ein Viertel der Erwerbstätigen pendelt mit RB und Regionalbus in die Stadt.
 - **Stabilität:** sehr stabil.
 - **Wirkung:** ermöglicht ein Dorf, das weniger von der Stadt abhängt als die anderen beiden.
