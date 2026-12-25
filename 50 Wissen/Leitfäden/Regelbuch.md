@@ -32,7 +32,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 3. **Vor jedem Entwurf steht eine Zusammenfassung**, was es für das Kapitel schon gibt.
 4. **Beispiele aus den Leitfäden** sind nur Hinweise auf Kategorien und werden nie übernommen.
 5. **Alle Kapitel eines Bandes haben dieselbe Form**, die der Leitfaden des Bandtyps vorgibt. Andere Bände werden nur für Zahlen und Querverbindungen gelesen, nicht als Vorlage für die Gliederung. Vergleichswerte anderer Bände werden vollständig im Register nachgeschlagen.
-6. **Der Umfang jedes Kapitels richtet sich ausschließlich nach dem Leitfaden des Bandtyps**, nie nach der Länge desselben Kapitels in anderen Bänden. Gezählt werden die nicht leeren Zeilen des Kapitels.
+6. **Der Umfang jedes Kapitels richtet sich ausschließlich nach dem Leitfaden des Bandtyps**, nie nach der Länge desselben Kapitels in anderen Bänden. Gezählt werden die Zeichen des Kapitels mit Leerzeichen, ohne Überschriften. **Die Spannen der Leitfäden sind Richtwerte, keine Vorgabe:** Ein Kapitel, das seine Pflichtfragen beantwortet, ist vollständig, auch wenn es unter der Untergrenze bleibt, und wird nicht gestreckt, um sie zu erreichen. Liegt es über der Obergrenze, wird geprüft, ob alles hineingehört.
 
 ## 3 · Ablauf je Kapitel
 
