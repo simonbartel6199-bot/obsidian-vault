@@ -86,6 +86,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Starterfelder#Kapitel 2 · Formelserie]]
 - [[Stimmenbuch_Firbrook]]
   - [[Stimmenbuch_Firbrook#Simon Bartel]]
+- [[Tagesblatt_Firbrook]]
+  - [[Tagesblatt_Firbrook#Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Juni]]
