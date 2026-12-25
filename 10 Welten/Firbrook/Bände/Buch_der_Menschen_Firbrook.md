@@ -961,7 +961,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Julian Farley (31), Assistenzarzt in der Inneren** — kam vor zwei Jahren für ein halbes Jahr ins Tal und ist geblieben, weil er im ersten Winter mit der Luftrettung auf dem Salzpass war. Joggt nach dem Dienst am Mönchsufer und kennt jede der sechs Brücken am Klang.
 
-**Kira Pendleton (29), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]].
+**Kira Pendleton (33), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Simon Bartel (27), Fahrercoach und Rennfahrer** — Vollprofil.
 

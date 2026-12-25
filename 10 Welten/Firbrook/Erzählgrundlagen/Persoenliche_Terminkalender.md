@@ -88,8 +88,6 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12. — Laden** · Blumen Pendleton · *formelbasiert* · mit Kira Pendleton
 
-**Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes** · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
-
 **Samstag, 18 Uhr, in der Spielzeit — Spiel der zweiten Mannschaft, zu Hause oder auswärts** · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK · *formelbasiert*
 
 **Sonntag 10:30 Uhr — Kindergottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · mit Maïka Robin · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
@@ -252,7 +250,7 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 11. April | Josephine Laurent (2007) | [[Kurzprofile_Praxis_Dr_Cote#Josephine Laurent\|Kurzprofile Praxis Dr. Côté]] |
 | 18. April | Frédérique MacRae (2001) | [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae\|Kurzprofile Freundeskreis Simon und Esme]] |
 | 19. April | Véronique Thibodeau (1972) | [[Kurzprofile_Charbonneau_Thibodeau#Véronique Thibodeau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
-| 6. Mai | Kira Pendleton (1997) | [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton\|Kurzprofile Freundeskreis Simon und Esme]] |
+| 6. Mai | Kira Pendleton (1993) | [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton\|Kurzprofile Freundeskreis Simon und Esme]] |
 | 14. Mai | Justine Charbonneau (2000) | [[Vollprofil_Justine_Charbonneau\|Vollprofil Justine]] |
 | 17. Mai | Maëlle Thibodeau (1998) | [[Vollprofil_Maelle_Thibodeau\|Vollprofil Maëlle]] |
 | 26. Mai | Cole Bobby (1996) | [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby\|Kurzprofile Freundeskreis Simon und Esme]] |

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf
 - Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Maïka Robin|Kurzprofile Freundeskreis Simon und Esme]]
 - Partnerin im Kindergottesdienst der FeG
-- Samstags sitzen sie in Esmes Gaube und bereiten den Sonntag vor, Maïka die Geschichte, Esme die Deko dazu
+- Wann sie in Esmes Gaube den Sonntag vorbereiten, verabreden sie jede Woche neu, Maïka die Geschichte, Esme die Deko dazu
 - Ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist
 
 ## Verbunden mit

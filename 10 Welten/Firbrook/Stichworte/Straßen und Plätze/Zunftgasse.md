@@ -36,8 +36,6 @@ von der Südwestecke des Platzes nach Südwesten, ca. 400 m
   - [[Kurzprofile_Freundeskreis_Simon_Esme#IV · Beruf und Alltag]]
 - [[Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr#Abnahme des Weihnachtsmarkts]]
-- [[Persoenliche_Terminkalender]]
-  - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Privates_Netz_Firbrook]]
   - [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden]]
 - [[Privates_Netz_Firbrook_Umfeld]]

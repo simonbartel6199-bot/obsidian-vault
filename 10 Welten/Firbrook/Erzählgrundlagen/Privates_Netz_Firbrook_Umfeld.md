@@ -66,15 +66,15 @@ dokumentart: kanon
 | Verbindung | Woran sie hängt |
 |---|---|
 | **Familie** | |
-| Esme ↔ Gérald und Isabel Bartel | Großeltern im Pflegeheim; jeden Samstag nach Ladenschluss ein kleiner Strauß, die Großmutter stellt ihn in den Gemeinschaftsraum |
+| Esme ↔ Gérald und Isabel Bartel | Großeltern im Pflegeheim; sooft sie es schafft, meist samstags nach Ladenschluss, ein kleiner Strauß, die Großmutter stellt ihn in den Gemeinschaftsraum |
 | Esme ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel; von ihm die Ansage, dass man fertig macht, was man anfängt |
 | Esme ↔ Monique Bartel (54) | Mutter; sonntagabends fährt Esme meist mit Simon im Charger zu den Eltern |
 | **Partnerin** | |
 | Esme ↔ Frédérique MacRae (25) | Tätowiererin; hat ihr 2023 das erste Tattoo gestochen; mit ihr geht es seit Jahren hin und her |
 | **Freunde** | |
 | Esme ↔ Ivi Janssens (23) | Mitspielerin in der zweiten Mannschaft, Rückraum links; die Einzige, die sagen darf, dass ein Outfit nicht geht |
-| Esme ↔ Maïka Robin (26) | Partnerin im Kindergottesdienst der Freien evangelischen Gemeinde; samstags Vorbereitung in Esmes Gaube |
-| Esme ↔ Kira Pendleton (29) | Chefin bei Blumen Pendleton, mehr Freundin als Vorgesetzte; Esme war ihre erste Auszubildende |
+| Esme ↔ Maïka Robin (26) | Partnerin im Kindergottesdienst der Freien evangelischen Gemeinde; Vorbereitung in Esmes Gaube, jede Woche neu verabredet |
+| Esme ↔ Kira Pendleton (33) | Chefin bei Blumen Pendleton, mehr Freundin als Vorgesetzte; Esme war ihre erste Auszubildende |
 | Esme ↔ Käthe MacDonald (85) | Vermieterin, ein Stockwerk tiefer; Kuchen gegen Blumen, jede Woche |
 | **Arbeit und Verein** | |
 | Esme ↔ Blumen Pendleton | Floristin seit der Gesellenprüfung 2022, Klosterbrunn gegenüber dem Krankenhaus |

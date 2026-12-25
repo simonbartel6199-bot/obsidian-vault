@@ -20,7 +20,7 @@ dokumentart: kanon
 | Cariad Leone | 22 | Simons Teamkollegin bei Firglen Racing | mittel |
 | Cole Bobby | 30 | Simons Renningenieur bei Firglen Racing | knapp |
 | Cailean Iwanow | 28 | Simons Freund aus der Freien evangelischen Gemeinde | mittel |
-| Kira Pendleton | 29 | Esmes Chefin bei Blumen Pendleton und Freundin | mittel |
+| Kira Pendleton | 33 | Esmes Chefin bei Blumen Pendleton und Freundin | mittel |
 | Stella Julien | 26 | Simons letzte Freundin; Bergwacht | knapp |
 | Ivi Janssens | 23 | Esmes Mitspielerin in der zweiten Mannschaft | knapp |
 | Maïka Robin | 26 | Esmes Partnerin im Kindergottesdienst | knapp |
@@ -301,10 +301,10 @@ Für Simon ist Cailean der Freund aus der Gemeinde, mit dem er ernst reden kann,
 
 | Feld | |
 |---|---|
-| **Alter** | 29 (geboren 6. Mai 1997) |
+| **Alter** | 33 (geboren 6. Mai 1993) |
 | **Wohnort** | Wohnung über dem Laden, Ó-Ceallaigh-Straße 30, Klosterbrunn; allein |
 | **Zuordnung** | Esmes Chefin und Freundin; hat Esme ausgebildet |
-| **Beruf** | Floristin, Inhaberin von Blumen Pendleton seit 2018 |
+| **Beruf** | Floristmeisterin, Inhaberin von Blumen Pendleton seit 2018 |
 | **Körpergröße** | 1,73 m |
 | **Beziehungsstatus** | Single |
 
@@ -326,7 +326,7 @@ Kira führt Blumen Pendleton in der Ó-Ceallaigh-Straße 30, gegenüber dem Kran
 
 ### V · Herkunft und Familie
 
-Kira ist 1997 in Klosterbrunn geboren und über dem Laden aufgewachsen. Ihre Großmutter hat Blumen Pendleton 1971 gegründet, als das Krankenhaus noch kleiner war, ihre Mutter kam als Studentin aus Malta ins Tal, ist heute Lehrerin für Englisch am MacCorquodale-Gymnasium und heiratete den Sohn des Hauses. Kira lernte nach der Realschule an den MacCorquodale-Schulen Floristin bei ihrer Großmutter, von 2013 bis 2016, machte 2018 den Ausbilderschein und übernahm im selben Jahr den Laden, als die Großmutter mit achtzig aufhörte. Esme war 2019 ihre erste Auszubildende. Die Großmutter lebt noch und kommt jeden Donnerstag in den Laden, um die Kränze zu prüfen; die Eltern wohnen am Mönchsufer.
+Kira ist 1993 in Klosterbrunn geboren und über dem Laden aufgewachsen. Ihre Großmutter hat Blumen Pendleton 1971 gegründet, als das Krankenhaus noch kleiner war, ihre Mutter kam als Studentin aus Malta ins Tal, ist heute Lehrerin für Englisch am MacCorquodale-Gymnasium und heiratete den Sohn des Hauses. Kira lernte nach der Realschule an den MacCorquodale-Schulen Floristin bei ihrer Großmutter, von 2009 bis 2012, legte 2017 die Meisterprüfung als Floristmeisterin ab und übernahm 2018 den Laden, als die Großmutter mit achtzig aufhörte. Esme war 2019 ihre erste Auszubildende. Die Großmutter lebt noch und kommt jeden Donnerstag in den Laden, um die Kränze zu prüfen; die Eltern wohnen am Mönchsufer.
 
 ### VI · Rolle im Gefüge
 
@@ -446,7 +446,7 @@ Maïka ist ruhig, geduldig und so ausgeglichen, dass Esme neben ihr zur Ruhe kom
 
 ### IV · Beruf und Alltag
 
-Maïka unterrichtet an der Grundschule Fischerwiek im Schulzentrum ([[Themenband_Bildung|Themenband Bildung]]), eine dritte Klasse, Deutsch, Religion und Musik. Samstags von halb vier bis fünf bereitet sie mit Esme in deren Gaube in der Zunftgasse 14 den Sonntag vor, sonntags um halb elf halten die beiden den Kindergottesdienst in der weißen Kirche am Steinarplatz. Im Dezember hilft sie beim Luciafest der Grundschule.
+Maïka unterrichtet an der Grundschule Fischerwiek im Schulzentrum ([[Themenband_Bildung|Themenband Bildung]]), eine dritte Klasse, Deutsch, Religion und Musik. Wann sie mit Esme in deren Gaube in der Zunftgasse 14 den Sonntag vorbereitet, verabreden die beiden jede Woche neu; sonntags um halb elf halten die beiden den Kindergottesdienst in der weißen Kirche am Steinarplatz. Im Dezember hilft sie beim Luciafest der Grundschule.
 
 ### V · Herkunft und Familie
 

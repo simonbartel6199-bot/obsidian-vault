@@ -87,7 +87,6 @@ der Uferweg am Kanal vom Rhiannonring bis an den Stadtrand, 5 m, ca. 1,7 km, mit
 - [[Vollprofil_Esme_Bartel]]
   - [[Vollprofil_Esme_Bartel#XII · Ausstattung]]
   - [[Vollprofil_Esme_Bartel#XIII · Fortbewegung]]
-  - [[Vollprofil_Esme_Bartel#XIV · Typischer Alltag]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#I · Steckbrief]]
   - [[Vollprofil_Simon_Bartel#IV · Beruf]]

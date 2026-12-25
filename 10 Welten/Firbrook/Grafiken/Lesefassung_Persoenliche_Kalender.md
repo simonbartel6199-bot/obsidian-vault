@@ -5,6 +5,10 @@ dokumentart: abgeleitet
 
 Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `Werkzeuge/Grafiken/persoenliche_kalender.py`. Kein Kanon; maßgeblich sind die persönlichen Terminkalender. Überschneidungen sind zulässig, die Geschichte entscheidet.
 
+**Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
+
+- entfallen: Esme Bartel: Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
+
 ## Simon Bartel
 
 Laufend:
@@ -33,7 +37,6 @@ Laufend:
 - Dienstag bis Freitag, 8 bis 18 Uhr, außer vom 24. bis 26.12. — Laden; dienstags ab 6 Uhr, wenn die Lieferung kommt · Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn · Blumen Pendleton · mit Kira Pendleton · Viertelband Klosterbrunn
 - Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Training der zweiten Mannschaft · Dreifeldhalle der MacCorquodale-Schulen (ST-27) · Firbrook HK · Vereinsbuch Handball, Kap. 4
 - Samstag, 8 bis 14 Uhr, außer vom 24. bis 26.12. — Laden · Blumen Pendleton · mit Kira Pendleton
-- Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · mit Maïka Robin
 - Samstag, 18 Uhr, in der Spielzeit — Spiel der zweiten Mannschaft, zu Hause oder auswärts · Dreifeldhalle der MacCorquodale-Schulen (ST-27) oder auswärts · Firbrook HK
 - Sonntag 10:30 Uhr — Kindergottesdienst · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · mit Maïka Robin · Terminkalender, Kap. 1
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Esme bringt das Dessert · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender, Kap. 1

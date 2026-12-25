@@ -4,11 +4,11 @@ dokumentart: abgeleitet
 id: FB-P-00588
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00588"]
-alter: 29
+alter: 33
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
 rolle: "Blumen Pendleton; Krankenhaus und Mönchsufer"
-geburtstag: 1997-05-06
+geburtstag: 1993-05-06
 ort: ["[[Klosterbrunn]]"]
 ort_art: "Viertel"
 arbeit: ["Blumen Pendleton"]
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-29 Jahre · Blumen Pendleton · Krankenhaus und Mönchsufer · Klosterbrunn
+33 Jahre · Blumen Pendleton · Krankenhaus und Mönchsufer · Klosterbrunn
 
 ## Stichworte
 - bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei

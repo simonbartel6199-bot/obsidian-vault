@@ -69,13 +69,13 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 ### III · Persönlichkeit
 
-**Kernwesen.** Esme sieht aus wie eine Mischung aus Blumenkleid und Bikerjacke und ist genau das. Sie macht Dinge schön: Sträuße, Altäre, Kinderaugen, Outfits. Dabei redet sie wie ihr Bruder, trocken, schnell und mit einer Pointe, die man von ihr nicht erwartet. Wer sie im rosa Dirndl sieht, rechnet nicht mit dem Satz, der gleich kommt. Wer sie in Leder und Overknees sieht, rechnet nicht damit, dass sie sonntags im Kindergottesdienst Papierblumen faltet. Beides ist sie, und sie sieht darin so wenig einen Widerspruch wie Simon in Kreuz und Metal.
+**Kernwesen.** Esme sieht aus wie eine Mischung aus Blumenkleid und Bikerjacke und ist genau das. Sie macht Dinge schön: Sträuße, Altäre, Kinderaugen, Outfits. Dabei redet sie schnell und trocken, mit einer Pointe, die man von ihr nicht erwartet. Wer sie im rosa Dirndl sieht, rechnet nicht mit dem Satz, der gleich kommt. Wer sie in Leder und Overknees sieht, rechnet nicht damit, dass sie sonntags im Kindergottesdienst Papierblumen faltet. Beides ist sie, und einen Widerspruch sieht sie darin nicht.
 
 **Werte und Antrieb.** Sie will, dass es um sie herum schön ist, und zwar für die anderen. Der Kranz, der genau passt, die Kirche, die zu Erntedank leuchtet, das Kind, das im Gottesdienst zum ersten Mal etwas vorliest: Das treibt sie an. Sie glaubt, ohne viel darüber zu reden, und zeigt es lieber mit den Händen. Familie ist ihr heilig, die Großmutter ihr Vorbild, und auf ihren Bruder lässt sie nichts kommen. Ihm selbst sagt sie trotzdem jede Schwäche ins Gesicht.
 
-**Unter Druck.** Sie wird schneller statt ruhiger. Wo Simon die Lage kleiner redet, packt Esme sie an: Am Hochzeitsmorgen mit zwanzig fehlenden Sträußen, in der letzten Minute beim Handball, wenn der Kindergottesdienst aus dem Ruder läuft. Sie verteilt Aufgaben, bindet mit, wirft, ruft. Laut wird sie dabei, aber nie gemein. Den Sarkasmus behält sie: „Super, dann binden wir die Rosen halt mit Vertrauen zusammen.“ Erst hinterher, wenn alles steht, setzt sie sich hin und merkt, dass ihre Hände zittern.
+**Unter Druck.** Sie wird schneller statt ruhiger. Wo andere erst abwarten, packt Esme an: Am Hochzeitsmorgen mit zwanzig fehlenden Sträußen, in der letzten Minute beim Handball, wenn der Kindergottesdienst aus dem Ruder läuft. Sie verteilt Aufgaben, bindet mit, wirft, ruft. Laut wird sie dabei, aber nie gemein. Den Sarkasmus behält sie: „Super, dann binden wir die Rosen halt mit Vertrauen zusammen.“ Erst hinterher, wenn alles steht, setzt sie sich hin und merkt, dass ihre Hände zittern.
 
-**Humor und Kommunikationsstil.** Familienhumor, nur lauter und lebhafter als bei Simon. Sie hat dieselben Wortspiele und dieselben Gegenfragen auf Suggestivfragen, dazu eine Mimik, die jeden Satz doppelt so lustig macht. Ihren Bruder neckt sie unablässig, er sie zurück, und wer daneben sitzt, weiß nie, ob die beiden gerade streiten. Sie lacht laut und oft, auch über sich selbst. Mit Kunden ist sie warm und charmant, mit Freunden frech, mit Kindern albern.
+**Humor und Kommunikationsstil.** Den Familienhumor der Bartels hat sie auch, laut und lebhaft: Wortspiele, Gegenfragen auf Suggestivfragen und eine Mimik, die jeden Satz doppelt so lustig macht. Ihren Bruder neckt sie unablässig, er sie zurück, und wer daneben sitzt, weiß nie, ob die beiden gerade streiten. Sie lacht laut und oft, auch über sich selbst. Mit Kunden ist sie warm und charmant, mit Freunden frech, mit Kindern albern.
 
 **Schwächen und Widersprüche.** Sie entscheidet aus dem Moment und sammelt die Folgen später wieder ein: bei Frédérique MacRae, mit der es seit Jahren hin und her geht, und beim Geld, das am Monatsende in neuen Kleidern steckt statt auf dem Konto. Ratschläge gibt sie großzügig, annehmen kann sie sie schlecht, schon gar nicht von Simon.
 
@@ -91,7 +91,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 **Was sie gut kann, was nicht.** Sie hat ein Auge für Farben, Brautsträuße sind ihre Spezialität, und mit Kundinnen und Kunden kann sie so gut, dass jeder mit mehr Blumen geht, als er wollte. Trauernde behandelt sie behutsam, ohne dass es aufgesetzt wirkt. Schlecht ist sie in allem, was mit Zahlen zu tun hat: Bestellungen, Kalkulation, Rechnungen. Das macht Kira.
 
-**Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Ihr Wunsch ist der Meisterkurs. Danach würde sie den Laden gern mit Kira zusammen führen.
+**Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann, ist *(offen)*. Danach würde sie den Laden gern mit Kira zusammen führen.
 
 **Wirtschaftliche Lage.** Sie verdient rund **2.600 €** brutto, also etwa 1.800 € netto. Davon gehen rund 650 € warm für die Dachwohnung in der Zunftgasse ab und grob 350 € für Leasingrate, Versicherung und Tanken des Yaris, den sie als Jahreswagen least (Kapitel XII). Was übrig bleibt, landet zu einem guten Teil im Kleiderschrank: Neue Kleider, Tops und Stiefel kauft sie gern und oft, und am Monatsende ist das Konto entsprechend leer. Sparen ist nicht ihre Stärke. Die Saint-Laurent-Tasche hat ihr die Großmutter zur Gesellenprüfung geschenkt. Esme nennt sie trotzdem „meine beste Investition“.
 
@@ -111,7 +111,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 **Was prägt.** Von der Großmutter hat sie den Handball. Schon als Kind stand sie mit ihr in der Halle, und heute spielt sie selbst im Verein, mit der 87. Von der Mutter hat sie den Blick für Menschen, die gerade etwas Schönes brauchen. Vom Vater hat sie die Ansage, dass man Dinge fertig macht, die man anfängt, und vom Bruder den Humor. Dass sie nicht in den Betrieb ging, war nie ein Thema. Die Mutter sagt gern, die Familie habe jetzt jemanden für die Heizung, jemanden für die Notfälle und jemanden für die Blumen.
 
-**Kontakt heute.** Sehr eng. Sonntagabends isst sie mit Simon bei den Eltern. Den Großeltern bringt sie jeden Samstag nach Ladenschluss einen kleinen Strauß ins Pflegeheim. Die Großmutter stellt ihn auf den Tisch im Gemeinschaftsraum, damit alle sehen, von wem er ist. Mit Simon schreibt sie täglich, meistens Spott, manchmal etwas Ernstes.
+**Kontakt heute.** Sehr eng. Sonntagabends isst sie mit Simon bei den Eltern. Den Großeltern bringt sie, sooft sie es schafft, einen kleinen Strauß ins Pflegeheim, meistens samstags nach Ladenschluss. Die Großmutter stellt ihn auf den Tisch im Gemeinschaftsraum, damit alle sehen, von wem er ist. Mit Simon schreibt sie täglich, meistens Spott, manchmal etwas Ernstes.
 
 ### VI · Wohnen
 
@@ -126,8 +126,8 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 ### VII · Freunde
 
 - **Ivi Janssens (23)** — Mitspielerin in der zweiten Mannschaft; Ivi Rückraum links, Esme Rückraum rechts, Rechts- und Linkshänderin, die von beiden Seiten auf dasselbe Tor werfen. Nach dem Training sitzen sie in der Kabine, Ivi tapet, Esme redet. Ivi ist die Einzige, die Esme sagen darf, dass ein Outfit nicht geht.
-- **Maïka Robin (26)** — Partnerin im Kindergottesdienst der FeG. Samstags sitzen sie in Esmes Gaube und bereiten den Sonntag vor, Maïka die Geschichte, Esme die Deko dazu. Ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist.
-- **Kira Pendleton (29)** — Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte. Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III).
+- **Maïka Robin (26)** — Partnerin im Kindergottesdienst der FeG. Wann sie in Esmes Gaube den Sonntag vorbereiten, verabreden sie jede Woche neu, Maïka die Geschichte, Esme die Deko dazu. Ruhiger als Esme und der Grund, warum Esme sonntags um zehn wach ist.
+- **Kira Pendleton (33)** — Chefin bei Blumen Pendleton und mehr Freundin als Vorgesetzte. Sie hat Esme ausgebildet und weiß als Einzige, was hinter „ich mach ja nur Blumen“ steckt (Kapitel III).
 - **Käthe MacDonald (85)** — Vermieterin, ein Stockwerk tiefer; Kuchen gegen Blumen, jede Woche (Kapitel VI).
 - **Frédérique MacRae (25)** — Tätowiererin; mehr dazu in Kapitel VIII.
 
@@ -139,7 +139,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Früher.** In der Realschule hatte sie zwei Jahre lang einen Freund, der genau wusste, wer sie sein sollte: was sie anzieht, mit wem sie sich trifft, was zu ihr passt und was nicht. Als es vorbei war, hat Esme beschlossen, dass sie niemand mehr in eine Schublade steckt, auch kein Wort. Daher kommen die Miniröcke und die Bikerjacke über dem Blumenkleid, und daher gibt sie sich kein Etikett.
 
-**Frédérique MacRae.** Seit dem ersten Tattoo 2023 ist zwischen ihnen mehr, mal an, mal aus, und gerade irgendwo dazwischen. Es scheitert an der Zeit. Esmes Woche ist voll: Laden von Dienstag bis Samstag, Training, samstags die Vorbereitung mit Maïka, sonntags der Kindergottesdienst und abends die Eltern. Frédérique kennt keinen Plan, meldet sich um elf Uhr abends mit „komm vorbei“ und ist am nächsten Morgen schon auf der Piste. Genau diese spontanen Abende holen die beiden immer wieder zurück. Danach passen ihre Wochen wieder nicht zusammen, und keine von beiden will dafür ihre eigene aufgeben.
+**Frédérique MacRae.** Seit dem ersten Tattoo 2023 ist zwischen ihnen mehr, mal an, mal aus, und gerade irgendwo dazwischen. Es scheitert an der Zeit, und zwar an Esmes eigener. Fest sind bei ihr nur der Laden, der Handball und der Sonntag mit den Kindern. Den Rest füllt sie selbst, mit dem, was gerade ansteht: mit der Mannschaft, mit Maïka, mit Kira nach Ladenschluss, mit einer Idee für die Gaube, mit einem Abend in der Neustadt. Ein freier Abend bleibt bei ihr selten frei. Frédérique kennt keinen Plan, meldet sich um elf Uhr abends mit „komm vorbei“ und ist am nächsten Morgen schon auf der Piste. Genau diese spontanen Abende holen die beiden immer wieder zurück. Danach passen ihre Wochen wieder nicht zusammen, und keine von beiden will dafür etwas von ihrer eigenen aufgeben.
 
 **Familie.** Alle wissen Bescheid. Am Familientisch ist es ein Running Gag, und die Großmutter fragt jedes Mal besorgt, wann es denn endlich etwas Festes wird. Simon antwortet für Esme, bevor sie es selbst kann.
 
@@ -185,7 +185,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 **Deko und Blumen.** Für die besonderen Gottesdienste der FeG baut sie die Deko in der weißen Kirche am Steinarplatz (ST-28), meist mit Resten aus dem Laden. Zu Hause trocknet sie Sträuße über dem Bett. Das kostet Zeit, aber kaum Geld.
 
 **Lieblingsorte.**
-- **Die Gaube in der Zunftgasse:** Outfits, Punsch im Advent, Samstage mit Maïka.
+- **Die Gaube in der Zunftgasse:** Outfits, Punsch im Advent, die Nachmittage mit Maïka.
 - **Die Dreifeldhalle:** Hier ist sie laut, ohne dass es jemanden stört.
 - **Der Weihnachtsmarkt:** Er zieht direkt unter ihrem Fenster vorbei.
 - **Die Bank von Käthe MacDonald unter den Linden am Litumaraplatz:** Esme setzt sich dazu und hört Geschichten, die sie schon kennt.
@@ -198,7 +198,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Was nie.** Oliven. Dafür isst sie Gurken mit Begeisterung, am liebsten vor Simon, und schiebt ihm am Familientisch jedes Stück zu, das er aus dem Salat sortiert.
 
-**Kochen.** Gut, wenn jemand zuschaut, sonst schnell. Gekocht wird für Instagram fast so sehr wie für den Hunger. Für den langen Tisch der Gemeinde macht sie keine Schmorgerichte wie Simon, sondern das Dessert und dekoriert es so, dass keiner es anschneiden will.
+**Kochen.** Gut, wenn jemand zuschaut, sonst schnell. Gekocht wird für Instagram fast so sehr wie für den Hunger. Für den langen Tisch der Gemeinde macht sie das Dessert und dekoriert es so, dass keiner es anschneiden will.
 
 **Auswärts.** Am letzten Sonntag im Monat isst sie mittags am langen Tisch in der weißen Kirche, abends bei den Eltern in Kirchacker. Nach Heimspielen geht sie mit der Mannschaft noch etwas essen. Im Advent gibt es auf dem Weihnachtsmarkt unter ihrem Fenster alles, was süß ist.
 
@@ -224,7 +224,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Im Alltag.** Zu Fuß. Von der Zunftgasse bis zu Blumen Pendleton sind es auf ihrem Weg durch Höfe und Durchgänge rund 1,2 km, gut eine Viertelstunde quer durch die Neustadt und über die Brücke nach Klosterbrunn. Zur Dreifeldhalle sind es rund 650 m, keine zehn Minuten. Zur weißen Kirche am Steinarplatz braucht sie eine gute Viertelstunde. Bei Regen und Schnee nimmt sie die Straßenbahn, in Overknees auch bei trockenem Wetter. (Wege auf dem Stadtplan gemessen, Richtwerte.)
 
-**Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: samstags die Blumen ins Pflegeheim am Feldrainweg 27a, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Charger mit.
+**Mit dem Auto.** Der Yaris steht bei Simon am Mönchsufer, rund 1,3 km von ihrer Wohnung und ein paar Minuten vom Laden. Sie holt ihn für alles, was zu schwer oder zu weit ist: die Blumen ins Pflegeheim am Feldrainweg 27a, Auswärtsspiele der zweiten Mannschaft, Einkäufe außerhalb des Tals und die Deko-Kisten für die Gemeinde. Sonntagabends zu den Eltern nach Kirchacker fährt sie meist mit Simon im Charger mit.
 
 **Wie sie fährt.** Zügig, mit Musik laut und Fenster offen, aber ordentlich. Einparken ist ihre Schwäche. Am Mönchsufer stellt sie den Yaris so hin, dass Simon jedes Mal ein Foto davon in den Familienchat schickt.
 
@@ -234,11 +234,11 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 ### XIV · Typischer Alltag
 
-**Ladentag, dienstags bis freitags.** Sie steht um halb sieben auf, dienstags, wenn die Lieferung kommt, schon um fünf, und das Outfit dauert länger als das Frühstück, das ausfällt. Kurz nach halb acht geht sie los und holt den Scone im Café am Park; dienstags geht sie schon vor sechs und holt ihn, sobald das Café aufmacht. Ab acht steht sie mit Kira Pendleton im Laden bis 18 Uhr: Sträuße für die Krankenhausbesucher, Kränze für den Friedhof, Bestellungen und Fotos fürs Konto. Mittags isst sie aus der Dose zwischen zwei Sträußen. Gegen halb sieben ist sie zu Hause. **Donnerstags** ist um 19:30 Uhr Training in der Dreifeldhalle, danach Nudeln. An den anderen Abenden: Outfits, Nachrichten an Simon, Serien. Und manchmal um elf ein „komm vorbei“ von Frédérique.
+**Ladentag, dienstags bis freitags.** Sie steht um halb sieben auf, dienstags, wenn die Lieferung kommt, schon um fünf, und das Outfit dauert länger als das Frühstück, das ausfällt. Kurz nach halb acht geht sie los und holt den Scone im Café am Park; dienstags geht sie schon vor sechs und holt ihn, sobald das Café aufmacht. Ab acht steht sie mit Kira Pendleton im Laden bis 18 Uhr: Sträuße für die Krankenhausbesucher, Kränze für den Friedhof, Bestellungen und Fotos fürs Konto. Mittags isst sie aus der Dose zwischen zwei Sträußen. Gegen halb sieben ist sie zu Hause. **Donnerstags** ist um 19:30 Uhr Training in der Dreifeldhalle, danach Nudeln. Die anderen Abende bleiben selten leer. Sie verabredet sich, geht mit der Mannschaft noch etwas trinken, sitzt mit Maïka über dem nächsten Sonntag oder zieht durch die Läden. Was es wird, entscheidet sich meistens erst am Nachmittag. Und manchmal um elf ein „komm vorbei“ von Frédérique.
 
-**Montag.** Der Laden ist zu. Sie schläft aus, wäscht, räumt die Kleiderstangen um und geht in der Neustadt einkaufen, meistens mehr als geplant. Abends um 19:30 Uhr ist Training.
+**Montag.** Der Laden ist zu. Sie schläft aus, wäscht und räumt die Kleiderstangen um, und was sonst aus dem Tag wird, ergibt sich. Abends um 19:30 Uhr ist Training.
 
-**Samstag.** Von acht bis zwei steht sie im Laden. Danach holt sie den Yaris am Mönchsufer und bringt einen kleinen Strauß aus den Resten ins Pflegeheim am Feldrainweg 27a. Am Nachmittag sitzt sie mit Maïka in der Gaube und bereitet den Sonntag vor. Abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts, danach geht sie mit der Mannschaft aus und kommt spät heim.
+**Samstag.** Von acht bis zwei steht sie im Laden, abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts. Danach geht sie mit der Mannschaft aus und kommt spät heim. Dazwischen bringt sie oft einen kleinen Strauß aus den Resten ins Pflegeheim.
 
 **Sonntag.** Gegen zehn ist sie in der weißen Kirche, um halb elf hält sie mit Maïka den Kindergottesdienst. Am letzten Sonntag im Monat sitzt sie danach am langen Tisch mit ihrem Dessert. Am Nachmittag ist sie bei Käthe MacDonald auf Kuchen oder liegt auf dem Sofa. Abends fährt sie mit Simon zu den Eltern nach Kirchacker. Vor Feiertagen steht sie stattdessen schon vormittags im Laden.
 
@@ -250,7 +250,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Sprache und Humor**
 - Redet schnell und viel und beantwortet ihre eigenen Fragen, bevor jemand anderes dazu kommt.
-- Hat denselben Familienhumor wie Simon, nur lauter. Wo er eine trockene Gegenfrage stellt, setzt sie eine Übertreibung drauf: „Kann ich aufs Klo?“ – „Du kannst sogar zweimal.“
+- Setzt auf jede Frage eine Übertreibung drauf: „Kann ich aufs Klo?“ – „Du kannst sogar zweimal.“
 - Gibt allem einen Spitznamen: der Yaris heißt „Blaubeere“, Simons Charger „Miezekatze“.
 - Komplimente verteilt sie ungefragt und laut, an Fremde genauso wie an Freundinnen.
 
@@ -281,7 +281,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 | Teil | Inhalt |
 |---|---|
-| **Sprachmuster** | Schnell und laut, lange Sätze mit vielen „und“. Fragen, die sie selbst beantwortet. Übertreibungen statt Untertreibungen, das Gegenstück zu Simon. Wird sie ernst, wird sie langsamer und leiser, und genau daran merkt man es. Hochdeutsch, ohne Dialekt. |
+| **Sprachmuster** | Schnell und laut, lange Sätze mit vielen „und“. Fragen, die sie selbst beantwortet. Übertreibt lieber, als etwas kleinzureden. Wird sie ernst, wird sie langsamer und leiser, und genau daran merkt man es. Hochdeutsch, ohne Dialekt. |
 | **Referenzsatz** | „Ich weiß nicht, ob wir das heute noch schaffen.“ — Hochdeutsch |
 | **Beispielsätze** | (Kundin: „Ich brauch nur was Kleines.“) „Nur was Kleines gibt's hier nicht, aber ich mach's so, dass es klein aussieht.“ · (Simon: „Neues Kleid?“) „Neu ist relativ. Für dich ja.“ · (zu Ivi nach einem Fehlwurf) „Der war geplant. Für nächste Saison.“ · (zur Oma im Pflegeheim) „Und jetzt erzähl mir, wer heute wieder deinen Pudding geklaut hat.“ |
 | **Schriftliche Nachrichten** | Viele kurze Nachrichten hintereinander, Großbuchstaben, wenn sie sich freut. Emojis überall: 💐, 🙄, 😭 und 💅. Sprachnachrichten von mehreren Minuten. |

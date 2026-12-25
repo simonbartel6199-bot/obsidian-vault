@@ -396,7 +396,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 ### Gegenüber dem Krankenhaus
 
 - **Apotheke am Park** an der Ó-Ceallaigh-Straße, gemeinsam geführt von **Hannah Sutherland** und **Kiana Saleh**, 33, aus der Wehr; Hannah Sutherland, 36, hat die Nachtdienste von halb Klosterbrunn im Kopf und mischt noch Salben mit Steinöl. Werktags, nachts Notdienst im Wechsel.
-- **Blumen Pendleton**; **Kira Pendleton**, 29, bindet die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, im Advent die Adventskränze für die Stationen. Ab 8 Uhr, sonntags vormittags.
+- **Blumen Pendleton**; **Kira Pendleton**, 33, bindet die Sträuße für die Besucher im Krankenhaus und die Kränze für den Friedhof, im Advent die Adventskränze für die Stationen. Ab 8 Uhr, sonntags vormittags.
 - **Café am Park**; **Harriet Moorhouse**, 34, backt Scones und Kuchen für Besucher, Pflegekräfte nach dem Nachtdienst und Studierende; im Fenster sieht man die Pavillons. Ab 6 Uhr, weil der Nachtdienst um sechs endet.
 
 - **Am Mönchsufer**, eine Kneipe in einem Steinhaus am Ufer: Gewölbe, lange Tische, im Sommer Bänke am Wasser; Studierende und die Pflegekräfte nach dem Spätdienst. **Yvon Lapointe**, 68, dreißig Jahre Krankenpfleger im Krankenhaus gegenüber, zapft den Pflegekräften das erste Bier ohne Frage. Ab 18 Uhr, nach 22 Uhr am vollsten.
@@ -598,7 +598,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Krankenhaus und Mönchsufer | Harriet Moorhouse (34), Café am Park |
 | Krankenhaus und Mönchsufer | Saga Rushworth (32), Hebamme |
 | Krankenhaus und Mönchsufer | Julian Farley (31), Assistenzarzt in der Inneren |
-| Krankenhaus und Mönchsufer | Kira Pendleton (29), Blumen Pendleton |
+| Krankenhaus und Mönchsufer | Kira Pendleton (33), Blumen Pendleton |
 | Krankenhaus und Mönchsufer | Simon Bartel (27), Fahrercoach und Rennfahrer, Vollprofil, wohnt am Mönchsufer 54 ([[Hausbuch_Moenchsufer_54\|Hausbuch Mönchsufer 54]]) |
 | Krankenhaus und Mönchsufer | Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn |
 | Krankenhaus und Mönchsufer | Yvon Lapointe (68), Wirt am Mönchsufer |
