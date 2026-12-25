@@ -4614,7 +4614,7 @@ if __name__ == "__main__":
         name = " ".join(x for k, x in enumerate(a[1:], 1) if x not in ("--seit", "--bis") and a[k - 1] not in ("--seit", "--bis")) or None
         for b, serie, lauf, nm, erg in rennen(name, seit, bis):
             fertig = [r for r in erg if not r["aus"]]
-            print(f"{b} · {lauf}, {nm}" + (" · " + " · ".join(f"{r['platz']}. {r['fahrer']} #{r['nr']}" + (f" ({r['klasse']} {r['kp']})" if r['klasse'] and serie in ('Cuprennen', 'IMSA', 'WEC', 'GTWC', 'IGTC') else "")
+            print(f"{b} · {lauf}, {nm}" + (" · " + " · ".join(f"{r['platz']}. {r['fahrer']} #{r['nr']}" + (f" ({r['klasse']} {r['kp']})" if r['klasse'] and serie in ('Cuprennen', 'IMSA', 'WEC', 'IGTC') else "")
                                                          for r in fertig[:3]) if fertig else " · noch nicht gefahren (Zeit der Geschichte)"))
     elif a[0] == "starter":
         w = " ".join(a[1:]).lower()

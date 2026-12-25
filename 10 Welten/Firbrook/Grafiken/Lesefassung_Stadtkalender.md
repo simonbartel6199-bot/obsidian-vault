@@ -167,7 +167,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Letzter Samstag im Juni — Hüttenöffnung der Karseehütte · Karseehütte (ST-50)
 - Letzter Samstag vor den Sommerferien, 17–23 Uhr (Juni oder Juli) — Bandabend der Bands aus dem Jugendzentrum · Festwiese
 - Nach dem Finale der Playoffs — NFL-Draft · außerhalb des Tals, am Sitz der Liga
-- Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, GTWC, IGTC, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays · Rennstrecke
+- Juni bis September, je Lauf nach dem Rennkalender — Rennen: lokale Formelserie, IMSA, WEC, IGTC, Firestone GT Series, Tourenwagen, Cuprennen, historische Rennen; dazwischen Trackdays · Rennstrecke
 - 1. Sonntag im Juni — Kräutermarkt · Vorplatz und Kräutergarten des Klosters
 - Samstag und Sonntag ab dem 12. Juni — Stadtfest zum Stadtgeburtstag; Bühnen auf Hauptplatz und Litumaraplatz, Stände in den Gassen · Neustadt
 - Fronleichnam (21. Mai bis 24. Juni), 9 Uhr — Pontifikalamt, danach Prozession durch die Neustadt · Kathedrale, Neustadt

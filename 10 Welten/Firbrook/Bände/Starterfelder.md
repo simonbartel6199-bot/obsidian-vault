@@ -18,7 +18,7 @@ dokumentart: register
 5. Historisches Rennen
 6. IMSA
 7. WEC
-8. GTWC
+8. Firestone GT Series
 9. IGTC
 
 ## Kapitel 1 · Rahmen
@@ -32,11 +32,11 @@ dokumentart: register
 |---|---|
 | Formelserie | **16** |
 | Tourenwagen | **18** |
-| Cuprennen | **40** |
+| Cuprennen | **35** |
 | Historisches Rennen | **40** |
 | IMSA | **57** |
 | WEC | **37** |
-| GTWC | **43** |
+| Firestone GT Series | **24** |
 | IGTC | **36** |
 
 ## Kapitel 2 · Formelserie
@@ -95,10 +95,6 @@ Mehrere Klassen in einem Rennen.
 
 | Nr. | Fahrzeug | Klasse | Team | Fahrer |
 |---|---|---|---|---|
-| 2 | BMW M4 GT3 | GT3 | Privatfahrer, Kilbrannan | Keylam Israel (50) |
-| 3 | Mercedes-AMG GT3 Evo | GT3 | Privatfahrerin, Stonehaven | Rita Stein (56) |
-| 4 | Audi R8 LMS GT3 Evo II | GT3 | Privatfahrerin, Halbrook | Klara Wolff (56) |
-| 8 | Porsche 911 GT3 R (992.2) | GT3 | Privatfahrer, Altenhafen | Neil Nicolas (50) |
 | 9 | BMW M2 Racing | BMW M2 Cup | Racing Neelville, Neelville | Maëlle Thibodeau (siehe Vollprofil) |
 | 14 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Saga Dvořák (30) |
 | 15 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Kilbrannan Cup Racing, Kilbrannan | Edvin Petrow (40) |
@@ -107,7 +103,6 @@ Mehrere Klassen in einem Rennen.
 | 22 | BMW M2 Racing | BMW M2 Cup | Privatfahrerin, Candlewick | Éadaoin Farouk (30) |
 | 24 | Audi R8 LMS GT4 | GT4 | Saint-Aldric GT4 Racing, Saint-Aldric | Rosalia Bartholomäi (42) |
 | 25 | Audi R8 LMS GT4 | GT4 | Saint-Aldric GT4 Racing, Saint-Aldric | Jeremia Gillis (34) |
-| 27 | Ferrari 296 GT3 | GT3 | Barre Motorsport, Stonehaven | Mordecai Guillaume (45) |
 | 28 | BMW M240i Racing | BMW M240i Racing | Barre Motorsport, Stonehaven | Rhena Valentin (28) |
 | 33 | Porsche 911 Cup (992.2) | Porsche 911 Cup | Privatfahrer, Firbrook | Dara Hunt (34) |
 | 37 | Porsche 718 Cayman GT4 RS Clubsport | Porsche 718 Cayman GT4 RS Clubsport | Halbrook Performance, Halbrook | Roxanne Boateng (42) |
@@ -291,55 +286,36 @@ Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18*
 | 91 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey | Klaus Bachler, Alex Malykhin, Joel Sturm |
 | 92 | Porsche 911 GT3 R (992.2) | LMGT3 | Manthey The Bend | Richard Lietz, Riccardo Pera, Yasser Shahin |
 
-## Kapitel 8 · GTWC
+## Kapitel 8 · Firestone GT Series
 
-Zwei Sprintrennen über je 60 Minuten, **43** Wagen in vier Klassen: Pro **14**, Gold Cup **8**, Silver Cup **11**, Bronze Cup **10**.
+Ein Rennen über 55 Runden, **24** Wagen, zwölf Teams mit je zwei; Serie und FBM Racing im Vereinsbuch Motorsport, Kapitel 6.
 
-| Nr. | Fahrzeug | Klasse | Team | Fahrer |
-|---|---|---|---|---|
-| 2 | Porsche 911 GT3 R (992.2) | Pro | Boutsen VDS | Dorian Boccolacci, Morris Schuring |
-| 10 | Porsche 911 GT3 R (992.2) | Gold Cup | Boutsen VDS | Robin Knutsson, Gilles Magnus |
-| 3 | Mercedes-AMG GT3 Evo | Pro | Mercedes-AMG Team Verstappen Racing | Daniel Juncadella, Chris Lulham |
-| 222 | Mercedes-AMG GT3 Evo | Bronze Cup | 2 Seas Motorsport | Charles Dawson, Kiern Jewiss |
-| 5 | McLaren 720S GT3 Evo | Silver Cup | Optimum Motorsport | Guilherme Oliveira, Mikey Porter |
-| 6 | Mercedes-AMG GT3 Evo | Silver Cup | GetSpeed Team Bartone Bros | Anthony Bartone, Aurélien Panis |
-| 12 | Mercedes-AMG GT3 Evo | Bronze Cup | GetSpeed Team Dubai | Gabriel Rindone, Fabian Schiller |
-| 7 | Aston Martin Vantage AMR GT3 Evo | Pro | Comtoyou Racing | Kobe Pauwels, Nicki Thiim |
-| 11 | Aston Martin Vantage AMR GT3 Evo | Bronze Cup | Comtoyou Racing | Felice Jelmini, Marcelo Tomasoni |
-| 21 | Aston Martin Vantage AMR GT3 Evo | Silver Cup | Comtoyou Racing | Arthur Dorison, Oliver Söderström |
-| 9 | Porsche 911 GT3 R (992.2) | Silver Cup | Pure Rxcing | Alex Malykhin, Mikkel O. Pedersen |
-| 14 | Ferrari 296 GT3 Evo | Pro | Emil Frey Racing | Matteo Cairoli, Konsta Lappalainen |
-| 69 | Ferrari 296 GT3 Evo | Pro | Emil Frey Racing | Ben Green, Thierry Vermeulen |
-| 27 | Ferrari 296 GT3 Evo | Bronze Cup | Kessel Racing | David Fumanelli, Marco Pulcini |
-| 74 | Ferrari 296 GT3 Evo | Bronze Cup | Kessel Racing | Dennis Marschall, Dustin Blattner |
-| 30 | BMW M4 GT3 Evo | Silver Cup | Team WRT | Matisse Lismont, Ignacio Montenegro |
-| 31 | BMW M4 GT3 Evo | Pro | Team WRT | Amaury Cordeel, Jordan Pepper |
-| 32 | BMW M4 GT3 Evo | Pro | Team WRT | Kelvin van der Linde, Charles Weerts |
-| 46 | BMW M4 GT3 Evo | Pro | Team WRT | Max Hesse, Valentino Rossi |
-| 34 | Aston Martin Vantage AMR GT3 Evo | Silver Cup | Walkenhorst Motorsport | Jamie Day, Mateo Villagómez |
-| 35 | Aston Martin Vantage AMR GT3 Evo | Silver Cup | Walkenhorst Motorsport | Maxime Robin, Gaspard Simon |
-| 48 | Mercedes-AMG GT3 Evo | Pro | Winward Racing | Lucas Auer, Maro Engel |
-| 87 | Mercedes-AMG GT3 Evo | Bronze Cup | Winward Racing | Marvin Dienst, Rinat Salikhov |
-| 50 | Ferrari 296 GT3 Evo | Pro | AF Corse | Arthur Leclerc, Thomas Neubauer |
-| 51 | Ferrari 296 GT3 Evo | Gold Cup | AF Corse | Tommaso Mosca, Matías Zagazeta |
-| 52 | Ferrari 296 GT3 Evo | Silver Cup | AF Corse | Jef Machiels, Gilles Stadsbader |
-| 71 | Ferrari 296 GT3 Evo | Silver Cup | AF Corse | Carl Bennett, Felix Hirsiger |
-| 54 | Porsche 911 GT3 R (992.2) | Silver Cup | Dinamic GT | Tanart Sathienthirakul, Mark Kastelic |
-| 55 | Porsche 911 GT3 R (992.2) | Bronze Cup | Dinamic GT | Loris Cabirou, Dmitry Gvazava |
-| 58 | McLaren 720S GT3 Evo | Gold Cup | Garage 59 | Tom Fleming, Louis Prette |
-| 59 | McLaren 720S GT3 Evo | Pro | Garage 59 | Dean MacDonald, Marvin Kirchhöfer |
-| 66 | Audi R8 LMS GT3 Evo II | Silver Cup | Tresor Attempto Racing | Andrea Frassineti, Ariel Levi |
-| 88 | Audi R8 LMS GT3 Evo II | Bronze Cup | Tresor Attempto Racing | Sebastian Øgaard, Carrie Schreiner |
-| 99 | Audi R8 LMS GT3 Evo II | Gold Cup | Tresor Attempto Racing | Alex Aka, Dylan Pereira |
-| 77 | BMW M4 GT3 Evo | Gold Cup | KPX Motorsport | David Pittard, Jop Rappange |
-| 80 | Porsche 911 GT3 R (992.2) | Pro | Lionspeed GP | Bastian Buus, Ricardo Feller |
-| 84 | Audi R8 LMS GT3 Evo II | Pro | Eastalent Racing | Christopher Haase, Simon Reicher |
-| 93 | Porsche 911 GT3 R (992.2) | Bronze Cup | Ziggo Sport – Tempesta Racing | Eddie Cheever III, Peter Dempsey |
-| 96 | Lamborghini Temerario GT3 | Pro | Rutronik Racing | Luca Engstler, Patric Niederhauser |
-| 111 | McLaren 720S GT3 Evo | Gold Cup | CSA Racing | James Kell, Arthur Rougier |
-| 555 | McLaren 720S GT3 Evo | Gold Cup | CSA Racing | Romain Andriolo, Simon Gachet |
-| 163 | Lamborghini Temerario GT3 | Gold Cup | VSR | Mattia Michelotto, Loris Spinelli |
-| 991 | BMW M4 GT3 Evo | Bronze Cup | Paradine Competition | Augusto Farfus, Darren Leung |
+| Nr. | Fahrzeug | Team | Fahrer |
+|---|---|---|---|
+| 2 | BMW M4 GT3 Evo | Tolmie Motorsport, Kilbrannan | Keylam Israel (50) |
+| 20 | BMW M4 GT3 Evo | Tolmie Motorsport, Kilbrannan | Éala Devlin (22) |
+| 3 | Mercedes-AMG GT3 Evo | Stonehaven GT, Stonehaven | Rita Stein (56) |
+| 30 | Mercedes-AMG GT3 Evo | Stonehaven GT, Stonehaven | Darach Prévost (38) |
+| 4 | Audi R8 LMS GT3 Evo II | Beynon Racing, Halbrook | Klara Wolff (56) |
+| 40 | Audi R8 LMS GT3 Evo II | Beynon Racing, Halbrook | Chloe MacLennan (28) |
+| 7 | Aston Martin Vantage AMR GT3 Evo | Écurie Legrand, Port Lismore | Séverine Legrand (51) |
+| 17 | Aston Martin Vantage AMR GT3 Evo | Écurie Legrand, Port Lismore | Meurig Cassidy (38) |
+| 8 | Porsche 911 GT3 R Evo | Altenhafen Motorsport, Altenhafen | Neil Nicolas (50) |
+| 80 | Porsche 911 GT3 R Evo | Altenhafen Motorsport, Altenhafen | Iarlaith Boyer (28) |
+| 15 | Bentley Continental GT3 | Farquharson Racing, Fort Bellamy | Gerallt Farquharson (51) |
+| 16 | Bentley Continental GT3 | Farquharson Racing, Fort Bellamy | Kyra O'Mahony (28) |
+| 27 | Ferrari 296 GT3 | Barre Motorsport, Stonehaven | Mordecai Guillaume (45) |
+| 72 | Ferrari 296 GT3 | Barre Motorsport, Stonehaven | Sioned Keating (51) |
+| 33 | Ford Mustang GT3 Evo | Glenrowan GT, Glenrowan | Nathaniel Sharp (41) |
+| 34 | Ford Mustang GT3 Evo | Glenrowan GT, Glenrowan | Malie Doherty (22) |
+| 48 | Corvette Z06 GT3.R | FBM Racing, Firbrook | Sadie Redmond (24) |
+| 87 | Corvette Z06 GT3.R | FBM Racing, Firbrook | Simon Bartel (siehe Vollprofil) |
+| 58 | McLaren 720S GT3 Evo | Protheroe Motorsport, Candlewick | Alexis Donovan (28) |
+| 59 | McLaren 720S GT3 Evo | Protheroe Motorsport, Candlewick | Fergie Protheroe (38) |
+| 63 | Lamborghini Temerario GT3 | Squadra Bellini, Hohenstein | Leire Bellini (41) |
+| 66 | Lamborghini Temerario GT3 | Squadra Bellini, Hohenstein | Sonny Cowan (22) |
+| 90 | Toyota GR GT3 | MacVicar Racing, Ellingford | Lochlan MacVicar (22) |
+| 91 | Toyota GR GT3 | MacVicar Racing, Ellingford | Abena Maher (41) |
 
 ## Kapitel 9 · IGTC
 

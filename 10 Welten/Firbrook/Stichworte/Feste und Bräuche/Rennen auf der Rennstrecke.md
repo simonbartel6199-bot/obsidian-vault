@@ -23,7 +23,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.
 - Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät.
 - Bei Trackdays steht ein RTW an der Strecke.
-- Rennen des Clubs: Formelserie, Tourenwagen und Cuprennen mit je drei Läufen, dazu ein historisches Rennen; Rennleiter ist Vito McGrath.
+- Rennen des Clubs: Formelserie, Tourenwagen und Cuprennen mit je drei Läufen, die Firestone GT Series mit vier Läufen, zwei eigenen und zwei im Rahmen von IMSA und IGTC, dazu ein historisches Rennen; als Rahmenserie stehen die Wagen der Firestone GT Series im Fahrerlager; Rennleiter ist Vito McGrath.
 
 ## Verbunden mit
 - [[Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton]] · [[Mea Mathieu]] · [[Gaëtan Renaud]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]] · [[Vito McGrath]]

@@ -22,7 +22,7 @@ Komtur Guillaume von der Kommende reitet zwischen den Linien hin und her, bis be
 - Säumer und Bürger belagern die Burg, bis Komtur Guillaume den Frieden vermittelt.
 - Mordecai Guillaume (45)
 - Mordecai Guillaume (45), Rhena Valentin (28)
-- Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3 — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück.
+- Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück.
 
 ## Verbunden mit
 - [[Polizeiinspektion]] · [[Mordecai Guillaume]] · [[Rhena Valentin]]
@@ -31,5 +31,5 @@ Komtur Guillaume von der Kommende reitet zwischen den Linien hin und her, bis be
 - [[Geschichtsbuch#Der Säumerkrieg (1312–1316)]]
 - [[Motorsportchronik_Firbrook#Meister 2026]]
 - [[Organisationsband_Polizei#1290 bis 1848 · Die Wache des Rats]]
-- [[Starterfelder#Kapitel 4 · Cuprennen]]
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]
 - [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]

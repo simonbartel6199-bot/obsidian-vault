@@ -15,11 +15,10 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-45 Jahre · 27 · Fahrer · Fahrer, Startnummer 27, Ferrari 296 GT3
+45 Jahre · 27 · Fahrer · Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series
 
 ## Stichworte
 - Ferrari 296 GT3
-- GT3
 - Barre Motorsport, Stonehaven
 - Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück
 - Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier
@@ -29,6 +28,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - 
 
 ## Fundstellen
-- [[Starterfelder#Kapitel 4 · Cuprennen]]
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]
 - [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]
 - [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]]

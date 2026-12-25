@@ -168,7 +168,7 @@ Mit einem Zehntel Reserve **rund 300** bei einem Rennen des Clubs; bei den groß
 
 **Summe: 20 Fahrzeuge.** Dazu die beiden Bergungsfahrzeuge von 1972 am Tor, restauriert und zugelassen; beim historischen Rennen fahren sie vorneweg. An Renntagen kommen **2 Abschleppwagen** und **3 Kranwagen** mit Fahrern dazu, die Abschleppwagen vom Autohaus Rioux, die Kranwagen von Baustoffe Ryan und Bauunternehmen Duffy aus dem Gewerbegebiet an der Isabeaustraße, damit alle fünf Bergestationen besetzt sind.
 
-**Die großen Serien** wie IMSA, IGTC, GTWC und andere dieser Größe bringen ihre eigenen Safety Cars und Medical Cars mit; die Wagen der Gesellschaft stehen dann als Ersatz in der Box.
+**Die großen Serien** wie IMSA, WEC, IGTC und andere dieser Größe bringen ihre eigenen Safety Cars und Medical Cars mit; die Wagen der Gesellschaft stehen dann als Ersatz in der Box.
 
 **Geräte an der Strecke.** Lichtpaneele nach FIA an allen 18 Posten, Zeitnahme mit Schleifen im Asphalt, Startbrücke mit LED-Anzeige, Funk aller Posten zur Rennleitung; an jedem Posten zwei Feuerlöscher und ein Flaggensatz.
 

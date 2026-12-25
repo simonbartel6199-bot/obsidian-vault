@@ -894,7 +894,7 @@ In der Staffel fahren zwei Gästeaufzüge und der Feuerwehraufzug weiter. Terras
 | lokale Formelserie | Formelwagen auf dem Niveau der Formel 4 |
 | IMSA | Lauf der amerikanischen Sportwagenserie |
 | WEC | Lauf der Langstrecken-Weltmeisterschaft, acht Stunden |
-| GTWC | zwei Sprintrennen der GT World Challenge |
+| Firestone GT Series | GT3-Serie des Clubs, vier Läufe, Rennen über zwei Stunden |
 | IGTC | Zwölfstundenrennen der Intercontinental GT Challenge |
 | Tourenwagenrennen | |
 | Cuprennen | kleinere Markenpokale |

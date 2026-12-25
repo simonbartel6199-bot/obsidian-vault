@@ -25,7 +25,7 @@ WT = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 TAL_ORTE = ("Firbrook", "Glenhaven", "Candlewick", "Neelville")
 PUNKTE = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1]
 KAPITEL = {"Formelserie": "Formelserie", "Tourenwagen": "Tourenwagen", "Cuprennen": "Cuprennen",
-           "Historisches Rennen": "Historisches Rennen", "IMSA": "IMSA", "WEC": "WEC", "GTWC": "GTWC", "IGTC": "IGTC"}
+           "Historisches Rennen": "Historisches Rennen", "IMSA": "IMSA", "WEC": "WEC", "Firestone GT Series": "Firestone GT Series", "IGTC": "IGTC"}
 # Klassen nach Tempo (Abstand in Stärke-Einheiten)
 TEMPO = {"GT3": 3.0, "Porsche 911 Cup": 2.4, "GT4": 1.6, "Porsche 718 Cayman GT4 RS Clubsport": 1.5, "BMW M2 Cup": 0.9,
          "BMW M240i Racing": 0.0, "GTP": 4.0, "LMP2": 3.0, "GTD Pro": 1.2, "GTD": 1.0, "Hypercar": 2.0, "LMGT3": 0.0,
@@ -40,10 +40,16 @@ SITZUNG = {
                             ("Rennen, Tourenwagen 1966–1990", 1, "11:00", 30, "r", "Tourenwagen 1966–1990")],
     "IMSA": [("Qualifying", 0, "14:00", 90, "q", None), ("Rennen", 1, "11:00", 360, "r", None)],
     "WEC": [("Qualifying und Hyperpole", -1, "15:00", 75, "q", None), ("Rennen", 0, "16:00", 480, "r", None)],
-    "GTWC": [("Qualifying", 0, "09:30", 40, "q", None), ("Rennen 1", 0, "14:00", 60, "r", None), ("Rennen 2", 1, "14:00", 60, "r", None)],
+    "Firestone GT Series": [("Qualifying", 0, "10:00", 30, "q", None), ("Rennen", 1, "14:00", 120, "r", None)],
     "IGTC": [("Qualifying und Superpole", -1, "15:00", 165, "q", None), ("Rennen", 0, "20:00", 720, "r", None)],
 }
 LANG = {"IMSA", "WEC", "IGTC"}
+# Firestone GT Series im Rahmen anderer Serien (Rennkalender 1.3): Zeiten nach der Serie am selben Wochenende
+RAHMEN = {"Firestone GT Series": {
+    "IMSA": [("Qualifying", -1, "17:00", 30, "q", None), ("Rennen", 0, "15:45", 120, "r", None)],
+    "IGTC": [("Qualifying", -1, "12:00", 30, "q", None), ("Rennen", 0, "14:00", 120, "r", None)],
+    "Tourenwagen": [("Qualifying", 0, "11:15", 30, "q", None), ("Rennen", 1, "14:30", 120, "r", None)]}}
+GEMEINSAM = {}   # Samstag -> Serien an diesem Wochenende
 
 
 def rng(*teile):
@@ -84,9 +90,10 @@ def kalender():
             sa = dt.date(jahr, mon, tag)
             if sa.weekday() != 5: sa += dt.timedelta(days=(5 - sa.weekday()) % 7)
             serien = []
-            for teil in re.split(r",?\s+und\s+", ver):
+            for teil in re.split(r";\s*|,?\s+und\s+|,\s+(?=[A-ZÄÖÜ][a-zäöü])", ver):
                 serie = next((s for s in KAPITEL if teil.startswith(s)), None)
                 if serie: out.append((sa, serie, teil.strip())); serien.append(serie)
+            GEMEINSAM[sa] = serien
             if len(serien) > 1: _zeiten(sa, serien, z[3] if len(z) > 3 else "", z[4] if len(z) > 4 else "")
     return sorted(out)
 
@@ -140,6 +147,8 @@ def sitzungen():
     out = []
     for sa, serie, lauf in kalender():
         plan = SITZUNG.get(serie) or SITZUNG["club"]
+        for andere, p in RAHMEN.get(serie, {}).items():
+            if andere in GEMEINSAM.get(sa, []): plan = p; break
         eigen = ZEITEN.get((sa, serie), {})
         for name, tag, zeit, dauer, art, klasse in plan:
             b = dt.datetime.combine(sa + dt.timedelta(days=tag), SG.zeit_lesen(eigen.get(name, zeit)))
@@ -266,7 +275,7 @@ def ergebnisse(bis):
     # Wertungen der Clubserien
     wert = {}
     for s in fertig:
-        if s["art"] != "r" or s["serie"] not in ("Formelserie", "Tourenwagen", "Cuprennen"): continue
+        if s["art"] != "r" or s["serie"] not in ("Formelserie", "Tourenwagen", "Cuprennen", "Firestone GT Series"): continue
         for w in s["reihe"]:
             if w["aus"]: continue
             k = (s["serie"], w["klasse"] if s["mehr"] else "")

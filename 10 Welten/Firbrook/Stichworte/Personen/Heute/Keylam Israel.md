@@ -18,12 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · 2
 
 ## Stichworte
-- BMW M4 GT3
-- GT3
-- Privatfahrer, Kilbrannan
+- BMW M4 GT3 Evo
+- Tolmie Motorsport, Kilbrannan
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Starterfelder#Kapitel 4 · Cuprennen]]
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]

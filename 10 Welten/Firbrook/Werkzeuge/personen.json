@@ -21515,62 +21515,6 @@
   "art": "zelle"
  },
  {
-  "name": "Keylam Israel",
-  "alter": 50,
-  "rolle": "2",
-  "text": "BMW M4 GT3 · GT3 · Privatfahrer, Kilbrannan",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring",
-   "Kapitel 4 · Cuprennen"
-  ],
-  "zeile": 98,
-  "art": "zelle"
- },
- {
-  "name": "Rita Stein",
-  "alter": 56,
-  "rolle": "3",
-  "text": "Mercedes-AMG GT3 Evo · GT3 · Privatfahrerin, Stonehaven",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring",
-   "Kapitel 4 · Cuprennen"
-  ],
-  "zeile": 99,
-  "art": "zelle"
- },
- {
-  "name": "Klara Wolff",
-  "alter": 56,
-  "rolle": "4",
-  "text": "Audi R8 LMS GT3 Evo II · GT3 · Privatfahrerin, Halbrook",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring",
-   "Kapitel 4 · Cuprennen"
-  ],
-  "zeile": 100,
-  "art": "zelle"
- },
- {
-  "name": "Neil Nicolas",
-  "alter": 50,
-  "rolle": "8",
-  "text": "Porsche 911 GT3 R (992.2) · GT3 · Privatfahrer, Altenhafen",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring",
-   "Kapitel 4 · Cuprennen"
-  ],
-  "zeile": 101,
-  "art": "zelle"
- },
- {
   "name": "Saga Dvořák",
   "alter": 30,
   "rolle": "14",
@@ -21581,7 +21525,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 103,
+  "zeile": 99,
   "art": "zelle"
  },
  {
@@ -21595,7 +21539,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 104,
+  "zeile": 100,
   "art": "zelle"
  },
  {
@@ -21609,7 +21553,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 105,
+  "zeile": 101,
   "art": "zelle"
  },
  {
@@ -21623,7 +21567,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 106,
+  "zeile": 102,
   "art": "zelle"
  },
  {
@@ -21637,7 +21581,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 107,
+  "zeile": 103,
   "art": "zelle"
  },
  {
@@ -21651,7 +21595,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 108,
+  "zeile": 104,
   "art": "zelle"
  },
  {
@@ -21665,21 +21609,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 109,
-  "art": "zelle"
- },
- {
-  "name": "Mordecai Guillaume",
-  "alter": 45,
-  "rolle": "27",
-  "text": "Ferrari 296 GT3 · GT3 · Barre Motorsport, Stonehaven",
-  "band": "Starterfelder",
-  "abschnitt": "Kapitel 4 · Cuprennen",
-  "kopf": [
-   "Starterfelder · Rennen am Glenhaven Ring",
-   "Kapitel 4 · Cuprennen"
-  ],
-  "zeile": 110,
+  "zeile": 105,
   "art": "zelle"
  },
  {
@@ -21693,7 +21623,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 111,
+  "zeile": 106,
   "art": "zelle"
  },
  {
@@ -21707,7 +21637,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 112,
+  "zeile": 107,
   "art": "zelle"
  },
  {
@@ -21721,7 +21651,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 113,
+  "zeile": 108,
   "art": "zelle"
  },
  {
@@ -21735,7 +21665,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 114,
+  "zeile": 109,
   "art": "zelle"
  },
  {
@@ -21749,7 +21679,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 115,
+  "zeile": 110,
   "art": "zelle"
  },
  {
@@ -21763,7 +21693,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 116,
+  "zeile": 111,
   "art": "zelle"
  },
  {
@@ -21777,7 +21707,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 117,
+  "zeile": 112,
   "art": "zelle"
  },
  {
@@ -21791,7 +21721,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 118,
+  "zeile": 113,
   "art": "zelle"
  },
  {
@@ -21805,7 +21735,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 119,
+  "zeile": 114,
   "art": "zelle"
  },
  {
@@ -21819,7 +21749,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 120,
+  "zeile": 115,
   "art": "zelle"
  },
  {
@@ -21833,7 +21763,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 121,
+  "zeile": 116,
   "art": "zelle"
  },
  {
@@ -21847,7 +21777,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 122,
+  "zeile": 117,
   "art": "zelle"
  },
  {
@@ -21861,7 +21791,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 123,
+  "zeile": 118,
   "art": "zelle"
  },
  {
@@ -21875,7 +21805,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 124,
+  "zeile": 119,
   "art": "zelle"
  },
  {
@@ -21889,7 +21819,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 125,
+  "zeile": 120,
   "art": "zelle"
  },
  {
@@ -21903,7 +21833,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 126,
+  "zeile": 121,
   "art": "zelle"
  },
  {
@@ -21917,7 +21847,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 127,
+  "zeile": 122,
   "art": "zelle"
  },
  {
@@ -21931,7 +21861,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 128,
+  "zeile": 123,
   "art": "zelle"
  },
  {
@@ -21945,7 +21875,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 129,
+  "zeile": 124,
   "art": "zelle"
  },
  {
@@ -21959,7 +21889,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 130,
+  "zeile": 125,
   "art": "zelle"
  },
  {
@@ -21973,7 +21903,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 131,
+  "zeile": 126,
   "art": "zelle"
  },
  {
@@ -21987,7 +21917,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 132,
+  "zeile": 127,
   "art": "zelle"
  },
  {
@@ -22001,7 +21931,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 133,
+  "zeile": 128,
   "art": "zelle"
  },
  {
@@ -22015,7 +21945,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 134,
+  "zeile": 129,
   "art": "zelle"
  },
  {
@@ -22029,7 +21959,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 135,
+  "zeile": 130,
   "art": "zelle"
  },
  {
@@ -22043,7 +21973,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 136,
+  "zeile": 131,
   "art": "zelle"
  },
  {
@@ -22057,7 +21987,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 4 · Cuprennen"
   ],
-  "zeile": 137,
+  "zeile": 132,
   "art": "zelle"
  },
  {
@@ -22071,7 +22001,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 145,
+  "zeile": 140,
   "art": "zelle"
  },
  {
@@ -22085,7 +22015,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 146,
+  "zeile": 141,
   "art": "zelle"
  },
  {
@@ -22099,7 +22029,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 147,
+  "zeile": 142,
   "art": "zelle"
  },
  {
@@ -22113,7 +22043,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 148,
+  "zeile": 143,
   "art": "zelle"
  },
  {
@@ -22127,7 +22057,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 149,
+  "zeile": 144,
   "art": "zelle"
  },
  {
@@ -22141,7 +22071,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 150,
+  "zeile": 145,
   "art": "zelle"
  },
  {
@@ -22155,7 +22085,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 151,
+  "zeile": 146,
   "art": "zelle"
  },
  {
@@ -22169,7 +22099,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 152,
+  "zeile": 147,
   "art": "zelle"
  },
  {
@@ -22183,7 +22113,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 153,
+  "zeile": 148,
   "art": "zelle"
  },
  {
@@ -22197,7 +22127,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 154,
+  "zeile": 149,
   "art": "zelle"
  },
  {
@@ -22211,7 +22141,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 155,
+  "zeile": 150,
   "art": "zelle"
  },
  {
@@ -22225,7 +22155,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 156,
+  "zeile": 151,
   "art": "zelle"
  },
  {
@@ -22239,7 +22169,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 157,
+  "zeile": 152,
   "art": "zelle"
  },
  {
@@ -22253,7 +22183,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 158,
+  "zeile": 153,
   "art": "zelle"
  },
  {
@@ -22267,7 +22197,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 159,
+  "zeile": 154,
   "art": "zelle"
  },
  {
@@ -22281,7 +22211,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 160,
+  "zeile": 155,
   "art": "zelle"
  },
  {
@@ -22295,7 +22225,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 161,
+  "zeile": 156,
   "art": "zelle"
  },
  {
@@ -22309,7 +22239,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 162,
+  "zeile": 157,
   "art": "zelle"
  },
  {
@@ -22323,7 +22253,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 163,
+  "zeile": 158,
   "art": "zelle"
  },
  {
@@ -22337,7 +22267,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 164,
+  "zeile": 159,
   "art": "zelle"
  },
  {
@@ -22351,7 +22281,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 165,
+  "zeile": 160,
   "art": "zelle"
  },
  {
@@ -22365,7 +22295,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 166,
+  "zeile": 161,
   "art": "zelle"
  },
  {
@@ -22379,7 +22309,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 167,
+  "zeile": 162,
   "art": "zelle"
  },
  {
@@ -22393,7 +22323,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 168,
+  "zeile": 163,
   "art": "zelle"
  },
  {
@@ -22407,7 +22337,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 169,
+  "zeile": 164,
   "art": "zelle"
  },
  {
@@ -22421,7 +22351,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 170,
+  "zeile": 165,
   "art": "zelle"
  },
  {
@@ -22435,7 +22365,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 171,
+  "zeile": 166,
   "art": "zelle"
  },
  {
@@ -22449,7 +22379,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 172,
+  "zeile": 167,
   "art": "zelle"
  },
  {
@@ -22463,7 +22393,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 173,
+  "zeile": 168,
   "art": "zelle"
  },
  {
@@ -22477,7 +22407,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 174,
+  "zeile": 169,
   "art": "zelle"
  },
  {
@@ -22491,7 +22421,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 175,
+  "zeile": 170,
   "art": "zelle"
  },
  {
@@ -22505,7 +22435,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 176,
+  "zeile": 171,
   "art": "zelle"
  },
  {
@@ -22519,7 +22449,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 177,
+  "zeile": 172,
   "art": "zelle"
  },
  {
@@ -22533,7 +22463,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 178,
+  "zeile": 173,
   "art": "zelle"
  },
  {
@@ -22547,7 +22477,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 179,
+  "zeile": 174,
   "art": "zelle"
  },
  {
@@ -22561,7 +22491,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 180,
+  "zeile": 175,
   "art": "zelle"
  },
  {
@@ -22575,7 +22505,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 181,
+  "zeile": 176,
   "art": "zelle"
  },
  {
@@ -22589,7 +22519,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 182,
+  "zeile": 177,
   "art": "zelle"
  },
  {
@@ -22603,7 +22533,7 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 183,
+  "zeile": 178,
   "art": "zelle"
  },
  {
@@ -22617,7 +22547,329 @@
    "Starterfelder · Rennen am Glenhaven Ring",
    "Kapitel 5 · Historisches Rennen"
   ],
-  "zeile": 184,
+  "zeile": 179,
+  "art": "zelle"
+ },
+ {
+  "name": "Keylam Israel",
+  "alter": 50,
+  "rolle": "2",
+  "text": "BMW M4 GT3 Evo · Tolmie Motorsport, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 295,
+  "art": "zelle"
+ },
+ {
+  "name": "Éala Devlin",
+  "alter": 22,
+  "rolle": "20",
+  "text": "BMW M4 GT3 Evo · Tolmie Motorsport, Kilbrannan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 296,
+  "art": "zelle"
+ },
+ {
+  "name": "Rita Stein",
+  "alter": 56,
+  "rolle": "3",
+  "text": "Mercedes-AMG GT3 Evo · Stonehaven GT, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 297,
+  "art": "zelle"
+ },
+ {
+  "name": "Darach Prévost",
+  "alter": 38,
+  "rolle": "30",
+  "text": "Mercedes-AMG GT3 Evo · Stonehaven GT, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 298,
+  "art": "zelle"
+ },
+ {
+  "name": "Klara Wolff",
+  "alter": 56,
+  "rolle": "4",
+  "text": "Audi R8 LMS GT3 Evo II · Beynon Racing, Halbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 299,
+  "art": "zelle"
+ },
+ {
+  "name": "Chloe MacLennan",
+  "alter": 28,
+  "rolle": "40",
+  "text": "Audi R8 LMS GT3 Evo II · Beynon Racing, Halbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 300,
+  "art": "zelle"
+ },
+ {
+  "name": "Séverine Legrand",
+  "alter": 51,
+  "rolle": "7",
+  "text": "Aston Martin Vantage AMR GT3 Evo · Écurie Legrand, Port Lismore",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 301,
+  "art": "zelle"
+ },
+ {
+  "name": "Meurig Cassidy",
+  "alter": 38,
+  "rolle": "17",
+  "text": "Aston Martin Vantage AMR GT3 Evo · Écurie Legrand, Port Lismore",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 302,
+  "art": "zelle"
+ },
+ {
+  "name": "Neil Nicolas",
+  "alter": 50,
+  "rolle": "8",
+  "text": "Porsche 911 GT3 R Evo · Altenhafen Motorsport, Altenhafen",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 303,
+  "art": "zelle"
+ },
+ {
+  "name": "Iarlaith Boyer",
+  "alter": 28,
+  "rolle": "80",
+  "text": "Porsche 911 GT3 R Evo · Altenhafen Motorsport, Altenhafen",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 304,
+  "art": "zelle"
+ },
+ {
+  "name": "Gerallt Farquharson",
+  "alter": 51,
+  "rolle": "15",
+  "text": "Bentley Continental GT3 · Farquharson Racing, Fort Bellamy",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 305,
+  "art": "zelle"
+ },
+ {
+  "name": "Kyra O'Mahony",
+  "alter": 28,
+  "rolle": "16",
+  "text": "Bentley Continental GT3 · Farquharson Racing, Fort Bellamy",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 306,
+  "art": "zelle"
+ },
+ {
+  "name": "Mordecai Guillaume",
+  "alter": 45,
+  "rolle": "27",
+  "text": "Ferrari 296 GT3 · Barre Motorsport, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 307,
+  "art": "zelle"
+ },
+ {
+  "name": "Sioned Keating",
+  "alter": 51,
+  "rolle": "72",
+  "text": "Ferrari 296 GT3 · Barre Motorsport, Stonehaven",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 308,
+  "art": "zelle"
+ },
+ {
+  "name": "Nathaniel Sharp",
+  "alter": 41,
+  "rolle": "33",
+  "text": "Ford Mustang GT3 Evo · Glenrowan GT, Glenrowan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 309,
+  "art": "zelle"
+ },
+ {
+  "name": "Malie Doherty",
+  "alter": 22,
+  "rolle": "34",
+  "text": "Ford Mustang GT3 Evo · Glenrowan GT, Glenrowan",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 310,
+  "art": "zelle"
+ },
+ {
+  "name": "Sadie Redmond",
+  "alter": 24,
+  "rolle": "48",
+  "text": "Corvette Z06 GT3.R · FBM Racing, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 311,
+  "art": "zelle"
+ },
+ {
+  "name": "Alexis Donovan",
+  "alter": 28,
+  "rolle": "58",
+  "text": "McLaren 720S GT3 Evo · Protheroe Motorsport, Candlewick",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 313,
+  "art": "zelle"
+ },
+ {
+  "name": "Fergie Protheroe",
+  "alter": 38,
+  "rolle": "59",
+  "text": "McLaren 720S GT3 Evo · Protheroe Motorsport, Candlewick",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 314,
+  "art": "zelle"
+ },
+ {
+  "name": "Leire Bellini",
+  "alter": 41,
+  "rolle": "63",
+  "text": "Lamborghini Temerario GT3 · Squadra Bellini, Hohenstein",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 315,
+  "art": "zelle"
+ },
+ {
+  "name": "Sonny Cowan",
+  "alter": 22,
+  "rolle": "66",
+  "text": "Lamborghini Temerario GT3 · Squadra Bellini, Hohenstein",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 316,
+  "art": "zelle"
+ },
+ {
+  "name": "Lochlan MacVicar",
+  "alter": 22,
+  "rolle": "90",
+  "text": "Toyota GR GT3 · MacVicar Racing, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 317,
+  "art": "zelle"
+ },
+ {
+  "name": "Abena Maher",
+  "alter": 41,
+  "rolle": "91",
+  "text": "Toyota GR GT3 · MacVicar Racing, Ellingford",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 318,
   "art": "zelle"
  },
  {
@@ -31810,7 +32062,7 @@
  {
   "name": "Mordecai Guillaume",
   "alter": 45,
-  "rolle": "Fahrer, Startnummer 27, Ferrari 296 GT3",
+  "rolle": "Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series",
   "text": "Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück. Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier. Will ein Rennen ohne einen einzigen Fehler fahren.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",

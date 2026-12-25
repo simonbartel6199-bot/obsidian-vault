@@ -160,8 +160,8 @@ dokumentart: kanon
 
 | Feld | Angabe |
 |---|---|
-| **Fahrzeuge** | mehrere Klassen in einem Rennen: GT3 privater Teams; GT4; Porsche 911 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing |
-| **Startfeld** | rund **40** Wagen, davon nur einzelne GT3 |
+| **Fahrzeuge** | mehrere Klassen in einem Rennen: GT4; Porsche 911 Cup; Porsche 718 Cayman GT4 RS Clubsport; BMW M2 Cup; BMW M240i Racing |
+| **Startfeld** | rund **35** Wagen |
 | **Fahrer** | ab 16 Jahren, mit Rennlizenz; Wertung in jeder Klasse |
 | **Läufe** | drei im Jahr am Ring, je zwei Rennen über **14 Runden** für die Führenden (Rennkalender) |
 
@@ -204,15 +204,15 @@ dokumentart: kanon
 | Feld | Angabe |
 |---|---|
 | **Sitz** | Stonehaven |
-| **Fahrzeuge** | ein Ferrari 296 GT3, ein BMW M240i Racing, ein Lastwagen mit Werkstattaufbau |
-| **Klassen** | GT3; BMW M240i Racing |
-| **Startnummern** | 27 und 28 |
+| **Fahrzeuge** | ein BMW M240i Racing; in der Firestone GT Series zwei Ferrari 296 GT3 (Kapitel 6, Starterfelder); ein Lastwagen mit Werkstattaufbau |
+| **Klassen** | BMW M240i Racing |
+| **Startnummern** | 28; in der Firestone GT Series 27 und 72 |
 | **Teamchefin** | Clio Barre (47) |
 | **Fahrer** | Mordecai Guillaume (45), Rhena Valentin (28) |
 
 **Clio Barre (47), Teamchefin** — führt ein Unternehmen für Hafenkräne in Stonehaven und das Team aus eigener Tasche; hat den Ferrari gekauft, ohne ihn selbst je zu fahren. Will beweisen, dass ein privates Team mit den großen mithalten kann.
 
-**Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3** — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück. Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier. Will ein Rennen ohne einen einzigen Fehler fahren.
+**Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series** — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück. Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier. Will ein Rennen ohne einen einzigen Fehler fahren.
 
 **Rhena Valentin (28), Fahrerin, Startnummer 28, BMW M240i Racing** — Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.
 

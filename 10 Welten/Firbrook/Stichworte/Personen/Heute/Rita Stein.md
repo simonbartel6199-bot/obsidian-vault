@@ -19,11 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Mercedes-AMG GT3 Evo
-- GT3
-- Privatfahrerin, Stonehaven
+- Stonehaven GT, Stonehaven
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Starterfelder#Kapitel 4 · Cuprennen]]
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]

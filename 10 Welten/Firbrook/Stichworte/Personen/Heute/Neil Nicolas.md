@@ -18,12 +18,11 @@ tags: [firbrook, stichwort, person, entwurf]
 50 Jahre · 8
 
 ## Stichworte
-- Porsche 911 GT3 R (992.2)
-- GT3
-- Privatfahrer, Altenhafen
+- Porsche 911 GT3 R Evo
+- Altenhafen Motorsport, Altenhafen
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Starterfelder#Kapitel 4 · Cuprennen]]
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]

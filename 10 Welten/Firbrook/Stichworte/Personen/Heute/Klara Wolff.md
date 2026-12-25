@@ -19,11 +19,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - Audi R8 LMS GT3 Evo II
-- GT3
-- Privatfahrerin, Halbrook
+- Beynon Racing, Halbrook
 
 ## Verbunden mit
 - 
 
 ## Fundstellen
-- [[Starterfelder#Kapitel 4 · Cuprennen]]
+- [[Starterfelder#Kapitel 8 · Firestone GT Series]]
