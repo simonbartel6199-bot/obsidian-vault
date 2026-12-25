@@ -165,7 +165,7 @@ Wie die beiden miteinander umgehen, steht im [[Privates_Netz_Firbrook_Umfeld|Pri
 
 **Kaltes Wasser.** Wenn ihr alles zu viel wird, fährt sie an die Firwater, an eine flache Stelle am Ufer westlich von Klosterbrunn, am liebsten früh am Morgen, wenn noch niemand da ist. Sie geht ins Wasser, zu jeder Jahreszeit, und bleibt ein paar Minuten in der Strömung. Im Winter liegt am Rand Eis, das Wasser in der Mitte fließt weiter. Ist sie ganz allein, geht sie nackt hinein. Ist irgendwo in der Nähe jemand, nimmt sie einen der Badeanzüge aus dem Auto, den weißen oder den braunen Bikini oder den schwarzen Badeanzug. Im Kofferraum liegt immer eine Kuscheldecke. In die wickelt sie sich danach, setzt sich ins Auto, dreht die Heizung voll auf und hört nichts. Mitgenommen hat sie dorthin noch nie jemanden.
 
-**Autos.** Sie mag Sportwagen und Klassiker für die Straße, Motorsport weniger. Den Shelby (Kapitel XII) fährt sie gern früh am Sonntag über die leeren Passstraßen. In der Werkstatt von Gaëtan schaut sie öfter vorbei, als der Wagen es braucht.
+**Autos.** Sie mag Sportwagen und Klassiker für die Straße, Motorsport weniger. Den Shelby (Kapitel XII) fährt sie gern früh am Sonntag über die leeren Passstraßen. In der Werkstatt von Gaëtan schaut sie öfter vorbei, als der Wagen es braucht. Dort hat sie einen weißen Charger Hellcat stehen sehen, den Bruder ihres Traumwagens; wem er gehört, weiß sie nicht.
 
 **Ihre Orte**
 - **Die flache Stelle an der Firwater** im ersten Licht, für den Kopf
@@ -206,7 +206,7 @@ Wie die beiden miteinander umgehen, steht im [[Privates_Netz_Firbrook_Umfeld|Pri
 
 ### XIII · Fortbewegung
 
-**Im Alltag** fährt Senara Auto, fast immer. Von April bis Oktober ist es der Shelby, auch zur Arbeit, zum Studio und zur Chorprobe nach Neelville. Sobald es schneit, steht der Shelby abgedeckt in der Garage, und sie nimmt den RS 5 ihrer Eltern. Den nennt sie „die Familienkutsche“, ohne die Miene zu verziehen. Straßenbahn fährt sie nur, wenn sie nach einem Konzert getrunken hat.
+**Im Alltag** fährt Senara Auto, fast immer. Von April bis Oktober ist es der Shelby, auch zur Arbeit, zum Studio und zur Chorprobe nach Neelville. Von November bis März steht der Shelby abgedeckt in der Remise, und sie nimmt den RS 5 ihrer Eltern. Den nennt sie „die Familienkutsche“, ohne die Miene zu verziehen. Straßenbahn fährt sie nur, wenn sie nach einem Konzert getrunken hat.
 
 **Wie sie fährt:** gern, schnell und mit Gefühl. Mit dem Shelby fährt sie wie jemand, der weiß, was für ein Auto das ist: Sie schaltet sauber, lässt den Motor warm werden und gibt auf der Passstraße erst Gas, wenn sie die Kurve sieht. Im Audi ist sie schneller, als ihrem Vater lieb wäre, und sie findet, dass das Auto selbst schuld ist.
 

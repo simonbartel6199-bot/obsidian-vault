@@ -161,7 +161,7 @@ dokumentart: kanon
 - **Simon ↔ Rhiannon** — vom Sehen.
 - **Maëlle ↔ Tristan** — vom Sehen.
 - **Simon ↔ Cilian**, **Esme ↔ Cilian**, **Justine ↔ Cilian**, **Maëlle ↔ Cilian**, **Tristan ↔ Cilian** — keine Verbindung.
-- **Simon ↔ Senara** — vom Sehen: Er steht bei den Bällen im Kurhaus als Brandsicherheitswache an der Tür, sie leitet den Service im Saal.
+- **Simon ↔ Senara** — vom Sehen: Er steht bei den Bällen im Kurhaus als Brandsicherheitswache an der Tür, sie leitet den Service im Saal. Seinen weißen Charger hat sie in Gaëtans Werkstatt gesehen, ohne zu wissen, dass er ihm gehört.
 - **Senara → Maëlle** — Senara kauft in der Boutique ein; Maëlle kennt sie als Kundin.
 - **Esme ↔ Senara**, **Justine ↔ Senara**, **Tristan ↔ Senara**, **Rhiannon ↔ Senara**, **Cilian ↔ Senara** — keine Verbindung.
 

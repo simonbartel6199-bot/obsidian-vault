@@ -555,7 +555,7 @@ Gaëtan ist gelassen, gründlich und trocken im Humor. Er arbeitet langsam und m
 
 ### IV · Beruf und Alltag
 
-Er stellt Senaras Shelby ein und wartet ihn; jedes Frühjahr, bevor sie ihn aus dem Winter holt, steht der Wagen eine Woche bei ihm. Bei den Trackdays auf dem Glenhaven Ring fährt er mit, wenn er einen Platz bekommt.
+Er stellt Senaras Shelby ein und wartet ihn; jedes Frühjahr, bevor sie ihn aus dem Winter holt, steht der Wagen eine Woche bei ihm. Den weißen Charger Hellcat, den das Autohaus an Simon Bartel verleast hat, wartet er auch. Bei den Trackdays auf dem Glenhaven Ring fährt er mit, wenn er einen Platz bekommt.
 
 ### V · Herkunft und Familie
 
