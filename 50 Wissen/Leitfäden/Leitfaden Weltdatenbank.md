@@ -66,6 +66,7 @@ nie im Text eines Bandes.
 | `karte_db.py` | leitet Kartenpunkte für Betriebe, Organisationen und Vereine aus Adresse, Ort oder Text ab (`lage.quelle` „abgeleitet über …“) und prüft Karte gegen Datenbank (Viertel, Hausnummern, Beschriftungen) | ja |
 | `inhalt_pruefen.py` | inhaltliche Prüfungen nach jedem Push: Beruf und Alter, Ämter in der Geschichte, Termine der Hauptfiguren zur selben Zeit; Liste in `00 Inbox/Inhalt Firbrook.md` | ja |
 | `werwo.py` | wer ist wann wo: Abfrage je Person oder für alle acht, Wochenraster `Erzählgrundlagen/Wochenraster_Firbrook.md` | ja |
+| `weltseite.py` | baut die Seite zum Durchklicken (Artifact auf claude.ai, Link in `weltseite/artifact.json`) mit Personen, Orten und Bauwerken, Fahrzeugen, Teams und Festen und der Karte; wird im Chat neu veröffentlicht, nicht von der Action | ja |
 | Datendateien (`*.json`) | Zwischenstände der Erzeuger, Daten der Pläne (Straßenregister, Räume, Vorrat der Namen) | ja |
 | `alle_notizen.sh` | alle Erzeuger in der richtigen Reihenfolge, danach die Grafiken und Lesefassungen | ja |
 | `tests/` | Werkzeugtests mit erwarteten Ergebnissen | ja |

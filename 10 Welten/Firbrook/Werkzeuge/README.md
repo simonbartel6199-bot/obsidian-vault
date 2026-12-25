@@ -109,6 +109,16 @@ Wer ist wann wo: `python3 werwo.py wo "Simon Bartel" 2027-01-13 19:45` · `pytho
 persönlichen Terminkalender (Jahreslauf als „kann“) · sonst nachts zu Hause, tagsüber frei. Das Raster (7 Tage ab der
 Zeit der Geschichte, Morgen bis Nacht) schreibt `pflege.py` nach jedem Push nach `Erzählgrundlagen/Wochenraster_Firbrook.md`.
 
+## weltseite.py (25.12.2026)
+
+Seite zum Durchklicken der Weltdatenbank als Artifact auf claude.ai (Kennung und Link in `weltseite/artifact.json`):
+Personen · Orte und Bauwerke · Fahrzeuge, Teams, Feste · Karte, Suchfeld über alles, Filter (Viertel, Organisation,
+Alter, Hauptfiguren; Art, Liegt in). `python3 weltseite.py` schreibt `index.html` (Vorlage `weltseite/index.html`),
+`daten.json` und `karte.webp` nach `~/.cache/firbrook/weltseite`; die Karte wird nur neu gezeichnet, wenn
+`Plaene/Stadtplan.svg` neuer ist (rund 4–5 Minuten, im Hintergrund laufen lassen). Die Action erneuert die Seite nicht:
+in einem Chat die drei Dateien in den Arbeitsordner kopieren, mit publish_files (slug, base_version aus artifact.json)
+neu veröffentlichen und die neue Version in `artifact.json` eintragen.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 
