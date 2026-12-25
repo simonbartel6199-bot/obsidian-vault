@@ -7686,8 +7686,8 @@
  {
   "name": "Bethan von Eporedor",
   "alter": 34,
-  "rolle": "künftige Burgherrin",
-  "text": "soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach. *(Beruf offen)*",
+  "rolle": "Steinrestauratorin in der Dombauhütte",
+  "text": "arbeitet an den Mauern der Kathedrale und lernt dort, was sie später an der eigenen Burg braucht. Soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Familien der Burg",
   "kopf": [
@@ -7701,8 +7701,8 @@
  {
   "name": "Ieuan von Eporedor",
   "alter": 30,
-  "rolle": "Sohn der Burgherren",
-  "text": "lebt in der Stadt; sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei. *(Wohnort und Beruf offen)*",
+  "rolle": "Koch im Imbiss Ieuans",
+  "text": "kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber *(Name und Adresse Entwurf)*. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Familien der Burg",
   "kopf": [
@@ -7731,8 +7731,8 @@
  {
   "name": "Orla MacQuarrie",
   "alter": 12,
-  "rolle": "Schülerin",
-  "text": "Tochter von Conor und Aisling MacQuarrie. *(Schule offen)*",
+  "rolle": "Schülerin am MacCorquodale-Gymnasium",
+  "text": "Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Familien der Burg",
   "kopf": [
@@ -32520,7 +32520,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 482,
+  "zeile": 484,
   "art": "zelle"
  },
  {
@@ -32534,7 +32534,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 483,
+  "zeile": 485,
   "art": "zelle"
  },
  {
@@ -32548,7 +32548,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 484,
+  "zeile": 486,
   "art": "zelle"
  },
  {
@@ -32562,7 +32562,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 485,
+  "zeile": 487,
   "art": "zelle"
  },
  {
@@ -32576,7 +32576,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 486,
+  "zeile": 488,
   "art": "zelle"
  },
  {
@@ -32590,7 +32590,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 487,
+  "zeile": 489,
   "art": "zelle"
  },
  {
@@ -32604,7 +32604,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 488,
+  "zeile": 490,
   "art": "zelle"
  },
  {
@@ -32618,7 +32618,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 489,
+  "zeile": 491,
   "art": "zelle"
  },
  {
@@ -32632,7 +32632,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 490,
+  "zeile": 492,
   "art": "zelle"
  },
  {
@@ -32646,7 +32646,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 491,
+  "zeile": 493,
   "art": "zelle"
  },
  {
@@ -32660,7 +32660,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 492,
+  "zeile": 494,
   "art": "zelle"
  },
  {
@@ -32674,7 +32674,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 493,
+  "zeile": 495,
   "art": "zelle"
  },
  {
@@ -32688,7 +32688,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 494,
+  "zeile": 496,
   "art": "zelle"
  },
  {
@@ -32702,7 +32702,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 495,
+  "zeile": 497,
   "art": "zelle"
  },
  {
@@ -32716,7 +32716,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 496,
+  "zeile": 498,
   "art": "zelle"
  },
  {
@@ -32730,7 +32730,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 497,
+  "zeile": 499,
   "art": "zelle"
  },
  {
@@ -32744,7 +32744,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 498,
+  "zeile": 500,
   "art": "zelle"
  },
  {
@@ -32758,7 +32758,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 500,
+  "zeile": 502,
   "art": "zelle"
  },
  {
@@ -32772,7 +32772,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 501,
+  "zeile": 503,
   "art": "zelle"
  },
  {
@@ -32786,7 +32786,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 502,
+  "zeile": 504,
   "art": "zelle"
  },
  {
@@ -32800,7 +32800,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 503,
+  "zeile": 505,
   "art": "zelle"
  },
  {
@@ -32814,7 +32814,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 504,
+  "zeile": 506,
   "art": "zelle"
  },
  {
@@ -32828,7 +32828,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 505,
+  "zeile": 507,
   "art": "zelle"
  },
  {
@@ -32842,7 +32842,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 506,
+  "zeile": 508,
   "art": "zelle"
  },
  {
@@ -32856,7 +32856,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 507,
+  "zeile": 509,
   "art": "zelle"
  },
  {
@@ -32870,7 +32870,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 508,
+  "zeile": 510,
   "art": "zelle"
  },
  {
@@ -32884,7 +32884,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 509,
+  "zeile": 511,
   "art": "zelle"
  },
  {
@@ -32898,7 +32898,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 510,
+  "zeile": 512,
   "art": "zelle"
  },
  {
@@ -32912,7 +32912,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 511,
+  "zeile": 513,
   "art": "zelle"
  },
  {
@@ -32926,7 +32926,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 512,
+  "zeile": 514,
   "art": "zelle"
  },
  {
@@ -32940,7 +32940,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 513,
+  "zeile": 515,
   "art": "zelle"
  },
  {
@@ -32954,7 +32954,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 514,
+  "zeile": 516,
   "art": "zelle"
  },
  {
@@ -32968,7 +32968,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 516,
+  "zeile": 518,
   "art": "zelle"
  },
  {
@@ -32982,7 +32982,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 517,
+  "zeile": 519,
   "art": "zelle"
  },
  {
@@ -32996,7 +32996,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 518,
+  "zeile": 520,
   "art": "zelle"
  },
  {
@@ -33010,7 +33010,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 519,
+  "zeile": 521,
   "art": "zelle"
  },
  {
@@ -33024,7 +33024,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 520,
+  "zeile": 522,
   "art": "zelle"
  },
  {
@@ -33038,7 +33038,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 521,
+  "zeile": 523,
   "art": "zelle"
  },
  {
@@ -33052,7 +33052,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 522,
+  "zeile": 524,
   "art": "zelle"
  },
  {
@@ -33066,7 +33066,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 523,
+  "zeile": 525,
   "art": "zelle"
  },
  {
@@ -33080,7 +33080,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 524,
+  "zeile": 526,
   "art": "zelle"
  },
  {
@@ -33094,7 +33094,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 525,
+  "zeile": 527,
   "art": "zelle"
  },
  {
@@ -33108,7 +33108,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 526,
+  "zeile": 528,
   "art": "zelle"
  },
  {
@@ -33122,7 +33122,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 527,
+  "zeile": 529,
   "art": "zelle"
  },
  {
@@ -33136,7 +33136,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 528,
+  "zeile": 530,
   "art": "zelle"
  },
  {
@@ -33150,7 +33150,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 529,
+  "zeile": 531,
   "art": "zelle"
  },
  {
@@ -33164,7 +33164,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 530,
+  "zeile": 532,
   "art": "zelle"
  },
  {
@@ -33178,7 +33178,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 531,
+  "zeile": 533,
   "art": "zelle"
  },
  {
@@ -33192,7 +33192,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 532,
+  "zeile": 534,
   "art": "zelle"
  },
  {
@@ -33206,7 +33206,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 533,
+  "zeile": 535,
   "art": "zelle"
  },
  {
@@ -33220,7 +33220,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 534,
+  "zeile": 536,
   "art": "zelle"
  },
  {
@@ -33234,7 +33234,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 535,
+  "zeile": 537,
   "art": "zelle"
  },
  {
@@ -33248,7 +33248,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 536,
+  "zeile": 538,
   "art": "zelle"
  },
  {
@@ -33262,7 +33262,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 537,
+  "zeile": 539,
   "art": "zelle"
  },
  {

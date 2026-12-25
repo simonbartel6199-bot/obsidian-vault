@@ -1155,19 +1155,19 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 **Gwyneth von Eporedor (61), Geschäftsführerin der Stiftung** — führt die Geschäfte, die die Burg erhalten. Steht an Silvester mit Alwyn auf den Wehrplatten, wenn das Feuerwerk der Stadt aufsteigt.
 
-**Bethan von Eporedor (34), künftige Burgherrin** — soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach. *(Beruf offen)*
+**Bethan von Eporedor (34), Steinrestauratorin in der Dombauhütte** — arbeitet an den Mauern der Kathedrale und lernt dort, was sie später an der eigenen Burg braucht. Soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach.
 
-**Ieuan von Eporedor (30), Sohn der Burgherren** — lebt in der Stadt; sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei. *(Wohnort und Beruf offen)*
+**Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans** — kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber *(Name und Adresse Entwurf)*. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.
 
 **Aisling MacQuarrie (43), Lehrerin an der Grundschule Unterstadt** — Frau des Kastellans Conor MacQuarrie, wohnt mit ihm und den Kindern in Wohnturm 3. Geht morgens mit Senan über die Zugbrücke hinunter zur Schule.
 
-**Orla MacQuarrie (12), Schülerin** — Tochter von Conor und Aisling MacQuarrie. *(Schule offen)*
+**Orla MacQuarrie (12), Schülerin am MacCorquodale-Gymnasium** — Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen.
 
 **Senan MacQuarrie (9), Schüler an der Grundschule Unterstadt** — Sohn von Conor und Aisling MacQuarrie; wartet unten, wenn sein Vater morgens die Zugbrücke einmal hoch- und herunterlässt.
 
 #### Leise Verbindungen
 
-Alwyn entzündet das Feuer, Gwyneth führt die Bücher, Bethan lernt die Burg, Ieuan kommt zu Besuch. Aisling und Senan gehen morgens hinunter, wenn Conor die Zugbrücke geprüft hat.
+Alwyn entzündet das Feuer, Gwyneth führt die Bücher, Bethan lernt die Burg an der Kathedrale, Ieuan kommt nach Ladenschluss zu Besuch. Aisling und Senan gehen morgens hinunter, wenn Conor die Zugbrücke geprüft hat.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.2.*
 

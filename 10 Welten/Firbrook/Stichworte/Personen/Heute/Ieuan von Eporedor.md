@@ -15,13 +15,15 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Sohn der Burgherren · Unterstadt
+30 Jahre · Koch im Imbiss Ieuans · Unterstadt
 
 ## Stichworte
-- lebt in der Stadt; sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei. *(Wohnort und Beruf offen)*
+- kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber *(Name und Adresse Entwurf)*
+- Mittags stehen die Schüler des Schulzentrums bei ihm an
+- Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei
 
 ## Verbunden mit
-- [[Unterstadt]]
+- [[Unterstadt]] · [[Sveinssonstraße]] · [[Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook#Die Familien der Burg]]

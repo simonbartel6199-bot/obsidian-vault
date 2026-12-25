@@ -43,6 +43,7 @@ dokumentart: register
 | Übungsabend Hauptwache | dienstags ab 19:30 Uhr | Hauptwache | Freiwillige Feuerwehr | OB Fw 11 |
 | Übungsabend Nordwest | donnerstags ab 19:30 Uhr | Wache Nordwest | Freiwillige Feuerwehr | OB Fw 11 |
 | Probe Blaskapelle Neelville | mittwochs ab 19:30 Uhr | Probenraum über der Schreinerei Tator am Anger | Blaskapelle Neelville | Buch der Menschen der Dörfer, Buch der kleinen Vereine |
+| ✓ Probe des Kirchenchors Neelville | donnerstags ab 19:30 Uhr, im Winter in der Sakristei | Kirche am Anger, Neelville | Kirchenchor Neelville | Buch der kleinen Vereine, Vollprofil Senara O'Halloran |
 | ✓ Rollende Praxis | montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, nachmittags | Dörfer | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker | Ortsband Glenhaven 4, Buch der Menschen (Kirchacker) |
 | ✓ Führung durchs Brauhaus des Klosters | samstags | Kloster, Brauhaus | Abtei St. Johannes | Viertelband Klosterbrunn 9 |
 | ✓ Fiddle im Saloon | freitags abends | Candlewick, Hotel mit Saloon-Bar | Alasdair Ross | Buch der Menschen der Dörfer (Candlewick) |
@@ -371,22 +372,9 @@ dokumentart: register
 
 ## 5 · Zur Klärung
 
-
 ---
 
 ## 6 · Neu gesammelt *(ungeprüft)*
 
 *Automatisch gesammelt (Plugin Terminsammler), sobald ein Band vom Entwurf zum Kanon wird. Prüfen, in die Abschnitte 1–4 übernehmen oder streichen und die Zeile hier löschen. Was hier steht, gilt noch nicht.*
 
-### Aus Kurzprofile Umfeld Senara OHalloran · 2026-12-24
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Chorprobe | donnerstags; im Winter | *(offen)* | *(offen)* | Kurzprofile Umfeld Senara OHalloran | Zeitangabe · Übung | Verbindungen. Zu Senara führt die engste Verbindung der Familie: Sie besucht ihn donnerstags nach der Chorprobe, und sie sitzen in seinem Garten oder, im Winter, in seiner Küche. |
-
-### Aus Vollprofil Senara OHalloran · 2026-12-24
-
-| Termin | Rahmen | Ort | Ausrichter | Fundstelle | Erkannt an | Fundsatz |
-|---|---|---|---|---|---|---|
-| Firmenführung | dienstags | *(offen)* | *(offen)* | Vollprofil Senara OHalloran | Zeitangabe · Führung | Was nicht: Listen, Kalkulationen, Papier, auch wenn ihr Vater sie dienstags in die Firmenführung einarbeitet. |
-| Jubiläumsball | Anlass: bei jedem großen Fest | *(offen)* | *(offen)* | Vollprofil Senara OHalloran | Anlass · Fest | Die Geschichte, wie sich ihre Eltern auf dem Jubiläumsball kennengelernt haben, wird bei jedem großen Fest wieder erzählt. |

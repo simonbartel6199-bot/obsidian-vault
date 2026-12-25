@@ -41,6 +41,7 @@ vom Westtor bis an den Stadtrand und weiter als Passstraße zum Salzpass, auf de
   - [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
   - [[Buch_der_Menschen_Firbrook#Am Stadtrand]]
   - [[Buch_der_Menschen_Firbrook#Gewerbegebiet an der Isabeaustraße und Tankstellen]]
+  - [[Buch_der_Menschen_Firbrook#Die Familien der Burg]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-26 · Wohngebiet Fischerwiek · E]]
   - [[Gebaeudefuehrer#ST-27 · Schulzentrum der Agatha-MacCorquodale-Schulen · C]]

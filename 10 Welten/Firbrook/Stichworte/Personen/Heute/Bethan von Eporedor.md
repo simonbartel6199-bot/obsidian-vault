@@ -15,10 +15,11 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · künftige Burgherrin · Unterstadt
+34 Jahre · Steinrestauratorin in der Dombauhütte · Unterstadt
 
 ## Stichworte
-- soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach. *(Beruf offen)*
+- arbeitet an den Mauern der Kathedrale und lernt dort, was sie später an der eigenen Burg braucht
+- Soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach
 
 ## Verbunden mit
 - [[Unterstadt]]
