@@ -24,6 +24,7 @@ dokumentart: kanon
 | Fahrzeug | Halterin oder Halter | Art | Baujahr | Hersteller und Typ | L × B × H | Masse | Stellplatz |
 |---|---|---|---|---|---|---|---|
 | Charger | Simon Bartel | Sportlimousine, geleast | 2023 | Dodge Charger SRT Hellcat | 5,10 × 1,91 × 1,48 m | Leergewicht rund 2.075 kg | Mönchsufer 54, Kiesplatz |
+| M3 | Simon Bartel | Sportcoupé, gebraucht gekauft | 2004 | BMW M3 E46 Coupé | 4,49 × 1,78 × 1,37 m | Leergewicht rund 1.550 kg | Werkstatt Griffin, Candlewick |
 | Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, Jahreswagen | 2025 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
 | Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
 | Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 × 1,62 m | Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
@@ -51,6 +52,13 @@ dokumentart: kanon
 - **Maße und Massen:** 5.100 × 1.905 × 1.478 mm; Radstand 3.058 mm; Leergewicht rund 2.075 kg; Kofferraum 456 l.
 - **Ausführung:** Weiß, innen Laguna-Leder in Schwarz; adaptive Dämpfung, Competition-Fahrwerk, Brembo-Sechskolbenbremsen vorn, 20-Zoll-Räder in Low-gloss Black, Harman Kardon mit 19 Lautsprechern; seit Oktober 2026 über das Autohaus Webb geleast; gewartet in der Werkstatt von Webb.
 - **Stellplatz:** 3,0 × 5,5 m auf dem Kiesplatz, Wallbox am Holzpfosten.
+
+#### M3 · BMW M3 E46 Coupé · 2004 · Werkstatt Griffin, Candlewick
+
+- **Antrieb:** 3,2-l-Reihensechszylinder S54, 252 kW (343 PS), Sechsgang-Schaltgetriebe, Hinterradantrieb.
+- **Maße und Massen:** 4.492 × 1.780 × 1.372 mm; Radstand 2.731 mm; Leergewicht rund 1.550 kg.
+- **Ausführung:** Imolarot, innen schwarzes Leder; gebraucht gekauft 2021, nach der Ausbildung, mit dem ersten richtigen Gehalt. Bis Oktober 2026 sein Alltagswagen.
+- **Stellplatz:** in der Werkstatt von Morcant Griffin in Candlewick, neben dem Audi. Im Sommer holt Simon ihn an freien Tagen und fährt über die Pässe.
 
 #### Reisemobil · Dethleffs Globebus Performance 4x4 T 46 · 2025 · Mönchsufer 54, Kiesplatz
 

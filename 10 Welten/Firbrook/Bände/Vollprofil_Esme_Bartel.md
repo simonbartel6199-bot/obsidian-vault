@@ -241,7 +241,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 **Sprache und Humor**
 - Redet schnell und viel und beantwortet ihre eigenen Fragen, bevor jemand anderes dazu kommt.
 - Hat denselben Familienhumor wie Simon, nur lauter. Wo er eine trockene Gegenfrage stellt, setzt sie eine Übertreibung drauf: „Kann ich aufs Klo?“ – „Du kannst sogar zweimal.“
-- Gibt allem einen Spitznamen: der Yaris heißt „Blaubeere“, Simons Volvo „der Kühlschrank“.
+- Gibt allem einen Spitznamen: der Yaris heißt „Blaubeere“, Simons Charger „Miezekatze“.
 - Komplimente verteilt sie ungefragt und laut, an Fremde genauso wie an Freundinnen.
 
 **Telefon und Nachrichten**

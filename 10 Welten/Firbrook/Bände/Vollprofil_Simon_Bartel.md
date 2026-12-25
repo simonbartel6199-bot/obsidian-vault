@@ -222,6 +222,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 | E-Gitarre | Gibson Custom Les Paul Axcess Custom, Ebony | Floyd Rose, Ebenholzgriffbrett, goldene Hardware | an der Wand im Proberaum |
 | E-Gitarre | Ibanez RG5121RET Prestige, Polar Lights | Evertune-Steg, aktive Fishman-Fluence-Tonabnehmer, 24 Edelstahlbünde | an der Wand im Proberaum |
 | Schlagzeug | Tama Starclassic Bubinga, White Pearl | zwei Bassdrums 22″, Toms 12″/13″/16″, Snare PL565 Bell Brass; Zildjian-Becken, DW-Pedale | Proberaum im Schuppen |
+| Auto | BMW M3 E46 Coupé, 2004, gebraucht gekauft 2021 | Imolarot; 343 PS, Sechsgang-Schaltgetriebe | Werkstatt Griffin, Candlewick |
 | Auto | Dodge Charger SRT Hellcat, Modelljahr 2023, über das Autohaus Webb geleast | Weiß; 717 PS, Hinterradantrieb, Achtgang-Automatik | auf dem Kiesplatz am Mönchsufer 54 |
 | Reisemobil | Dethleffs Globebus Performance T 46 4×4, „Klaus“, Baujahr 2025, als Jahreswagen gekauft, mit Hilfe der Familie | teilintegriert, VW Crafter 4Motion, 2,0 l TDI 163 PS, 6,85 × 2,20 × 2,88 m, zGG 3.880 kg, 2 Schlafplätze, beheizte Heckgarage | auf dem Kiesplatz hinter dem Haus am Mönchsufer 54 |
 | Rennwagen | Audi RS 3 LMS TCR, „Tomcat“, Design „Axalta Audi #87“ | gehört dem Team | Werkstatt Griffin, Candlewick |
@@ -249,7 +250,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Im Alltag.** Vom Mönchsufer bis zum Clubhaus an der Isabeaustraße sind es rund 6,4 km (auf dem Stadtplan gemessen). Er fährt sie mit dem Charger, morgens kurz vor acht, in einer guten Viertelstunde. Den Charger hat er im Oktober 2026 über das Autohaus Webb geleast, als er es sich leisten konnte, und dort wird er auch gewartet. Abends in der Stadt, zum Stadion, in die Arena oder zum Eannaplatz, nimmt er die Straßenbahn, damit er danach nicht mehr fahren muss.
 
-**Auf Strecke.** An Rennwochenenden fährt er mit dem Reisemobil an den Ring und bleibt dort. Zu Festivals und auf Touren über die Pässe geht es ebenfalls mit dem Reisemobil. Für alles, was schnell gehen muss, oder wenn er Leute mitnimmt, ist es der Charger.
+**Auf Strecke.** An Rennwochenenden fährt er mit dem Reisemobil an den Ring und bleibt dort. Zu Festivals und auf Touren über die Pässe geht es ebenfalls mit dem Reisemobil. Für alles, was schnell gehen muss, oder wenn er Leute mitnimmt, ist es der Charger. Den M3 holt er im Sommer an freien Tagen aus Candlewick und fährt damit über die Pässe.
 
 **Alarm.** Montags und nachts fährt er von zu Hause mit dem Charger zur Hauptwache, rund 4,0 km, wenige Minuten bei freien Straßen. Vom Ring aus ist er zu weit weg.
 
