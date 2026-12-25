@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1603,
+ "naechste": 1620,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -14327,7 +14327,7 @@
    "geburtsjahr": 1981,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "27; Fahrer; Fahrer, Startnummer 27, Ferrari 296 GT3"
+   "rolle": "27; Fahrer; Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series"
   },
   {
    "id": "FB-P-01430",
@@ -16026,7 +16026,7 @@
    "geburtsjahr": 2002,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Fahrer; Fahrerin, Startnummer 48"
+   "rolle": "48; Fahrer; Fahrerin, Startnummer 48"
   },
   {
    "id": "FB-P-01600",
@@ -16057,6 +16057,176 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Architektin; Stadion und Festwiese"
+  },
+  {
+   "id": "FB-P-01603",
+   "seit": "2026-12-25",
+   "name": "Éala Devlin",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Éala Devlin.md",
+   "geburtsjahr": 2004,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "20"
+  },
+  {
+   "id": "FB-P-01604",
+   "seit": "2026-12-25",
+   "name": "Darach Prévost",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Darach Prévost.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "30"
+  },
+  {
+   "id": "FB-P-01605",
+   "seit": "2026-12-25",
+   "name": "Chloe MacLennan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Chloe MacLennan.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "40"
+  },
+  {
+   "id": "FB-P-01606",
+   "seit": "2026-12-25",
+   "name": "Séverine Legrand",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Séverine Legrand.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "7"
+  },
+  {
+   "id": "FB-P-01607",
+   "seit": "2026-12-25",
+   "name": "Meurig Cassidy",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Meurig Cassidy.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "17"
+  },
+  {
+   "id": "FB-P-01608",
+   "seit": "2026-12-25",
+   "name": "Iarlaith Boyer",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Iarlaith Boyer.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "80"
+  },
+  {
+   "id": "FB-P-01609",
+   "seit": "2026-12-25",
+   "name": "Gerallt Farquharson",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gerallt Farquharson.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "15"
+  },
+  {
+   "id": "FB-P-01610",
+   "seit": "2026-12-25",
+   "name": "Kyra O'Mahony",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Kyra O'Mahony.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "16"
+  },
+  {
+   "id": "FB-P-01611",
+   "seit": "2026-12-25",
+   "name": "Sioned Keating",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sioned Keating.md",
+   "geburtsjahr": 1975,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "72"
+  },
+  {
+   "id": "FB-P-01612",
+   "seit": "2026-12-25",
+   "name": "Nathaniel Sharp",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Nathaniel Sharp.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "33"
+  },
+  {
+   "id": "FB-P-01613",
+   "seit": "2026-12-25",
+   "name": "Malie Doherty",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Malie Doherty.md",
+   "geburtsjahr": 2004,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "34"
+  },
+  {
+   "id": "FB-P-01614",
+   "seit": "2026-12-25",
+   "name": "Alexis Donovan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alexis Donovan.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "58"
+  },
+  {
+   "id": "FB-P-01615",
+   "seit": "2026-12-25",
+   "name": "Fergie Protheroe",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Fergie Protheroe.md",
+   "geburtsjahr": 1988,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "59"
+  },
+  {
+   "id": "FB-P-01616",
+   "seit": "2026-12-25",
+   "name": "Leire Bellini",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Leire Bellini.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "63"
+  },
+  {
+   "id": "FB-P-01617",
+   "seit": "2026-12-25",
+   "name": "Sonny Cowan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Sonny Cowan.md",
+   "geburtsjahr": 2004,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "66"
+  },
+  {
+   "id": "FB-P-01618",
+   "seit": "2026-12-25",
+   "name": "Lochlan MacVicar",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Lochlan MacVicar.md",
+   "geburtsjahr": 2004,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "90"
+  },
+  {
+   "id": "FB-P-01619",
+   "seit": "2026-12-25",
+   "name": "Abena Maher",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Abena Maher.md",
+   "geburtsjahr": 1985,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "91"
   }
  ],
  "weltjahr": 2026,
