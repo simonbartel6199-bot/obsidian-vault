@@ -40,7 +40,7 @@ def main(probe):
     for x, y, n in karte:
         c = nah((x, y))
         if c:
-            v = next((v for v in c if v[2] == n), c[0])
+            v = next((v for v in c if v[2] == n and v[3] not in (None, "?")), next((v for v in c if v[2] == n), c[0]))   # Eintrag mit Straße zuerst (Ategnatastraße 31 stand doppelt, einmal ohne Straße; 25.12.2026)
             z["gleich" if v[2] == n else "geaendert"] += 1
             neu_liste.append([x, y, n, v[3]])
         else:

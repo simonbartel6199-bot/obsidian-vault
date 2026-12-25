@@ -4469,6 +4469,7 @@ def selbst():
                 kand = [b_ for b_ in buch if b_[0] in (k_.split()[0] + "n", k_.split()[0] + "en")]; sammel = bool(kand)
             if kand:
                 genau = [b_ for b_ in kand if _passt(b_[2], geb, gs)] or (kand if len(kand) == 1 else [])
+                genau = [b_ for b_ in genau if gs.lower() in (b_[2] or "").lower()] or genau   # gleiches Geschoss zuerst („Flur“ im Hochparterre, „Flur mit Treppe“ in der Mansarde; 25.12.2026)
                 for b_ in genau:
                     gefunden.add(b_[1])
                     bf = b_[3]

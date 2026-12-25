@@ -9146,6 +9146,14 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <rect x="9721.5" y="9431.0" width="16" height="12" fill="#cfe0e6" fill-opacity="1" stroke="#2a2622" stroke-width="1"/><!-- ST-60 Wintergarten -->
 <text x="9788" y="9610" font-family="Georgia, serif" font-size="14" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="2" paint-order="stroke">Kurpark</text>
 <text x="9788" y="9430" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" font-weight="normal" text-anchor="middle" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Kurhotel</text>
+<path d="M9578,9358 L9678,9358 L9678,9440 L9578,9440 Z" fill="#5f8a4a" fill-opacity="0.55" stroke="#2a2622" stroke-width="0.6"/><!-- Kurstraße 5, Grundstück der Villa O'Halloran 100 x 82 m mit Garten, Einfriedung aus Kalkstein und Eisengitter -->
+<path d="M9631,9380 L9649,9380 L9649,9389 L9649,9389 L9649,9395 L9649,9395 L9649,9402 L9631,9402 Z" fill="#5c5442" stroke="#2a2622" stroke-width="1"/><!-- Kurstraße 5, Villa O'Halloran 1906–1908, Hauptbau 17,2 x 22,2 m, Mansarddach aus Schiefer -->
+<circle cx="9648.0" cy="9401.5" r="3.2" fill="#5c5442" stroke="#2a2622" stroke-width="1"/><!-- Kurstraße 5, Eckturm Ø 6,4 m mit Kupferkuppel -->
+<path d="M9659,9378 L9672,9378 L9672,9386 L9659,9386 Z" fill="#5c5442" stroke="#2a2622" stroke-width="0.8"/><!-- Kurstraße 5, Remise 1908, 13,5 x 7,5 m, Garage für vier Autos, oben die Gästewohnung -->
+<path d="M9673,9379 L9677,9379 L9677,9385 L9673,9385 Z" fill="#5c5442" stroke="#2a2622" stroke-width="0.6"/><!-- Kurstraße 5, Geräteschuppen 4 x 6 m -->
+<rect x="9792.0" y="9348.0" width="48" height="40" fill="#5f8a4a" fill-opacity="0.55" stroke="#2a2622" stroke-width="1"/><!-- ST-70 Grundstück des Studios am Kurpark 48 x 40 m mit Garten -->
+<rect x="9803.0" y="9366.0" width="26" height="16" fill="#cbbfa2" fill-opacity="0.95" stroke="#2a2622" stroke-width="1"/><!-- ST-70 Studio am Kurpark, Pavillon von 1905, 26 x 16 m, Mansarddach mit Laterne -->
+<rect x="9813.0" y="9382.0" width="6" height="2" fill="#cbbfa2" fill-opacity="0.95" stroke="#2a2622" stroke-width="1"/><!-- ST-70 Eingang des Studios, 6 m vorgezogen unter einem Giebel -->
 <path d="M9788,9388 L9784,9369 L9776,9332 L9765,9277 L9750,9202 L9732,9110 L9710,8998 L9684,8868 L9654,8720 L9620,8570 L9582,8418 L9540,8264 L9494,8108 L9444,7951 L9390,7792 L9331,7631 L9269,7469 L9208,7308 L9148,7148 L9091,6991 L9034,6834 L8980,6680 L8927,6527 L8875,6375 L8825,6225 L8782,6078 L8746,5935 L8717,5794 L8695,5657 L8680,5523 L8672,5393 L8671,5265 L8677,5141 L8682,5032 L8687,4939 L8690,4861 L8694,4799 L8696,4753 L8697,4722 L8698,4706" fill="none" stroke="#cbbfa2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="12 6"/><!-- Bannasteig, Fußweg 3 m, ca. 4849 m -->
 <circle cx="8700" cy="4700" r="4" fill="#cbbfa2" stroke="#2a2622" stroke-width="1"/><!-- ST-59 Brunnenhaus an der Quelle, Rundtempel Ø 8 m -->
 <text x="8712" y="4704" font-family="Georgia, serif" font-size="11" fill="#1a1a1a" font-weight="normal" text-anchor="start" font-style="italic" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Brunnenhaus</text>
@@ -25596,6 +25604,8 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <text x="15240" y="13331" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">33</text>
 <text x="20440" y="12129" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">1</text>
 <text x="12946" y="12932" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">78</text>
+<text x="9641" y="9392" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">5</text>
+<text x="9817" y="9375" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">4</text>
 <text x="12249" y="11580" font-size="3.2" fill="#1a1a1a" font-family="sans-serif" text-anchor="middle" opacity="0.85">13–14</text>
 <path d="M11913,10381 L11873,10393 L11862,10359 L11903,10346 Z" fill="#2a2622" fill-opacity="0.75"/><!-- ST-65 Spital der Nuala, Anlage ca. 42 x 36 m, vier Flügel um den Kreuzgang -->
 <path d="M11897,10371 L11880,10376 L11876,10363 L11893,10358 Z" fill="#8fa87a"/><!-- ST-65 Kreuzganghof mit Kräutergarten, ca. 18 x 14 m -->
