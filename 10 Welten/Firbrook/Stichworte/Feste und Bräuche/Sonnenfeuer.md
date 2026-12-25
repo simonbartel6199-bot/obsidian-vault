@@ -26,7 +26,7 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
 - Als eigene Gruppe nimmt man sie wahr, wenn es um die alten Rechte und Bräuche geht, etwa das Sonnenfeuer; im Alltag sind sie längst alle.
 
 ## Verbunden mit
-- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Svea Dahl]] · [[Winterturnier der Ritter]]
+- [[Das Sonnenfeuer (539)]] · [[Der Frieden der längsten Nacht (858)]] · [[Burg (Unterstadt)]] · [[Burgweg]] · [[Käthe MacDonald]] · [[Chris Tus]] · [[Sandrine Collet]] · [[Mathis Barbier]] · [[Alwyn von Eporedor]] · [[Litaviccos]] · [[Fürstin Litumara]] · [[Svea Dahl]] · [[Winterturnier der Ritter]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -42,6 +42,7 @@ Seitdem brennt in der längsten Nacht des Jahres ein Feuer auf dem Burghügel, d
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
   - [[Buch_der_Menschen_Firbrook#Alte Unterstadt]]
   - [[Buch_der_Menschen_Firbrook#Burg und Burgweg]]
+  - [[Buch_der_Menschen_Firbrook#Die Familien der Burg]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Gälische Gesellschaft Firbrook]]
 - [[Gebaeudefuehrer]]

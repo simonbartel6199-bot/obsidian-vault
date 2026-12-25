@@ -1147,6 +1147,30 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.2.*
 
+### Die Familien der Burg
+
+*die Burgherren in der Burgvogtei und die Familie des Kastellans in Wohnturm 3*
+
+**Alwyn von Eporedor (64), Burgherr und Vorsitzender der Stiftung** — wohnt mit seiner Frau in der Burgvogtei, deren Mauern und Kamine aus der Bauzeit stammen. Entzündet in der längsten Nacht das Sonnenfeuer. Bittet den Großmeister der Ritterschaft vom Burghügel jedes Jahr, beim Jahresbericht nicht vor ihm zu knien, jedes Jahr vergeblich. Onkel von Elen im Lesesaal.
+
+**Gwyneth von Eporedor (61), Geschäftsführerin der Stiftung** — führt die Geschäfte, die die Burg erhalten. Steht an Silvester mit Alwyn auf den Wehrplatten, wenn das Feuerwerk der Stadt aufsteigt.
+
+**Bethan von Eporedor (34), künftige Burgherrin** — soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach. *(Beruf offen)*
+
+**Ieuan von Eporedor (30), Sohn der Burgherren** — lebt in der Stadt; sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei. *(Wohnort und Beruf offen)*
+
+**Aisling MacQuarrie (43), Lehrerin an der Grundschule Unterstadt** — Frau des Kastellans Conor MacQuarrie, wohnt mit ihm und den Kindern in Wohnturm 3. Geht morgens mit Senan über die Zugbrücke hinunter zur Schule.
+
+**Orla MacQuarrie (12), Schülerin** — Tochter von Conor und Aisling MacQuarrie. *(Schule offen)*
+
+**Senan MacQuarrie (9), Schüler an der Grundschule Unterstadt** — Sohn von Conor und Aisling MacQuarrie; wartet unten, wenn sein Vater morgens die Zugbrücke einmal hoch- und herunterlässt.
+
+#### Leise Verbindungen
+
+Alwyn entzündet das Feuer, Gwyneth führt die Bücher, Bethan lernt die Burg, Ieuan kommt zu Besuch. Aisling und Senan gehen morgens hinunter, wenn Conor die Zugbrücke geprüft hat.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.2.*
+
 ### Steinhäuser im Wohngebiet
 
 *die grauen Häuser mit Scheunen zwischen Weiden und Wiesen, die Schmiede, die Grundschule an der Nualastraße und die Kitas*
@@ -1289,7 +1313,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 67 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, darunter 11 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 74 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sieben in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, darunter 11 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

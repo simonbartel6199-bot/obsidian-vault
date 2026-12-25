@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht seit 2021 hinter der Theke im Ostturm des Kurhotels und kennt jeden Whisky im Regal; ihr Lachen ist lauter als die Bar
 - Kommt aus einer Fischerfamilie der Fischerwiek und wohnt in Gartenfeld in einer Wohngemeinschaft mit zwei Studentinnen
 - Nach den Bällen sitzt Senara O'Halloran (Vollprofil) noch kurz bei ihr
-- Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy|Kurzprofile Umfeld Senara O'Halloran]]. *(Entwurf: Wohnort Gartenfeld statt Kurviertel)*
+- Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy|Kurzprofile Umfeld Senara O'Halloran]]
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Fischerwiek]] · [[Senara O'Halloran]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1591,
+ "naechste": 1598,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15937,6 +15937,76 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Inhaberin des Autohauses Webb; Autohaus Webb, Verkauf und Werkstatt für US-Autos, Oldtimer und Muscle Cars, eröffnet 202"
+  },
+  {
+   "id": "FB-P-01591",
+   "seit": "2026-12-25",
+   "name": "Alwyn von Eporedor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Alwyn von Eporedor.md",
+   "geburtsjahr": 1962,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Burgherr und Vorsitzender der Stiftung"
+  },
+  {
+   "id": "FB-P-01592",
+   "seit": "2026-12-25",
+   "name": "Gwyneth von Eporedor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Gwyneth von Eporedor.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Geschäftsführerin der Stiftung"
+  },
+  {
+   "id": "FB-P-01593",
+   "seit": "2026-12-25",
+   "name": "Bethan von Eporedor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Bethan von Eporedor.md",
+   "geburtsjahr": 1992,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "künftige Burgherrin"
+  },
+  {
+   "id": "FB-P-01594",
+   "seit": "2026-12-25",
+   "name": "Ieuan von Eporedor",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ieuan von Eporedor.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Sohn der Burgherren"
+  },
+  {
+   "id": "FB-P-01595",
+   "seit": "2026-12-25",
+   "name": "Aisling MacQuarrie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Aisling MacQuarrie.md",
+   "geburtsjahr": 1983,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Lehrerin an der Grundschule Unterstadt; Familien der Burg"
+  },
+  {
+   "id": "FB-P-01596",
+   "seit": "2026-12-25",
+   "name": "Orla MacQuarrie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Orla MacQuarrie.md",
+   "geburtsjahr": 2014,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schülerin; Familien der Burg"
+  },
+  {
+   "id": "FB-P-01597",
+   "seit": "2026-12-25",
+   "name": "Senan MacQuarrie",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Senan MacQuarrie.md",
+   "geburtsjahr": 2017,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schüler an der Grundschule Unterstadt; Familien der Burg"
   }
  ],
  "weltjahr": 2026,

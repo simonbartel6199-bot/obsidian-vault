@@ -584,6 +584,13 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Burg und Burgweg | Iona Palmer (29), Turmcafé |
 | Burg und Burgweg | Elen von Eporedor (26), Lesesaal der Burg |
 | Burg und Burgweg | Mathis Barbier (20), Koch in Ausbildung in der Burgschenke |
+| Familien der Burg | Alwyn von Eporedor (64), Burgherr und Vorsitzender der Stiftung |
+| Familien der Burg | Gwyneth von Eporedor (61), Geschäftsführerin der Stiftung |
+| Familien der Burg | Bethan von Eporedor (34), künftige Burgherrin |
+| Familien der Burg | Ieuan von Eporedor (30), Sohn der Burgherren |
+| Familien der Burg | Aisling MacQuarrie (43), Lehrerin an der Grundschule Unterstadt |
+| Familien der Burg | Orla MacQuarrie (12), Schülerin |
+| Familien der Burg | Senan MacQuarrie (9), Schüler an der Grundschule Unterstadt |
 | Steinhäuser | Gwyneth Morrison (66), Strickerin |
 | Steinhäuser | Leif Ketelsen (58), Schmiede am Ambigatosring |
 | Steinhäuser | Gerold Steiner (51), Getränkehandel Steiner |
@@ -631,7 +638,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 | Arena und Arenapark | Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH |
 
-**Verteilung.** 67 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, zwanzig an den Gehöften und sechs in der Arena, davon 11 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 74 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sieben in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, davon 11 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 
