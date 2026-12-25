@@ -3011,19 +3011,6 @@
 },
 "name": "Kaffeewagen (Citroën Typ H (HY))"
 },
-"FB-FZ-00038": {
-"art": "fahrzeug",
-"f": {
-"antrieb": "Elektromotor, Frontantrieb, 157 kW (210 PS), 345 Nm; Batterie 73 kWh netto, Gleichstromladen bis 160 kW; Höchstgeschwindigkeit 170 km/h.",
-"art": "Elektroauto",
-"ausfuehrung": "Obsession Blau Metallic, Panorama-i-Cockpit",
-"baujahr": "2024",
-"fahrzeugtyp": "Peugeot E-3008 Electric 210",
-"privat": "E-3008",
-"stellplatz": "Groppenstraße 14, Stellplatz"
-},
-"name": "E-3008 (Peugeot E-3008 Electric 210)"
-},
 "FB-FZ-00039": {
 "art": "fahrzeug",
 "f": {
@@ -3195,6 +3182,19 @@
 "stellplatz": "Blandovikastraße 4, Einfahrt"
 },
 "name": "Aygo (Toyota Aygo X Teamplayer 1.5 Hybrid)"
+},
+"FB-FZ-00053": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "Elektromotor an der Hinterachse, 170 kW (231 PS), 310 Nm; Batterie 79 kWh netto (84 kWh brutto), Laden mit Wechselstrom 11 kW, mit Gleichstrom bis 183 kW; 0–100",
+"art": "Elektroauto",
+"ausfuehrung": "Midnight Black, kupferfarbene Akzente an Rädern, Frontschürze und Schwellern",
+"baujahr": "2026",
+"fahrzeugtyp": "Cupra Born Endurance 170 kW 79 kWh",
+"privat": "Born",
+"stellplatz": "Groppenstraße 14, Stellplatz"
+},
+"name": "Born (Cupra Born Endurance 170 kW 79 kWh)"
 },
 "FB-G-00004": {
 "art": "dorf",

@@ -6,6 +6,13 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-25 · `d797b34b` Firbrook: Maëlle – Fahrstil, Liebesleben, Atelier, Geld, Woche gelockert; Cupra Born statt E-3008
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- **neu:** Born (Cupra Born Endurance 170 kW 79 kWh) (fahrzeug) – Typ Cupra Born Endurance 170 kW 79 kWh
+- **entfallen:** E-3008 (Peugeot E-3008 Electric 210) (fahrzeug)
+
 ## 2026-12-25 · `c586371f` Firbrook: Justine – Toyota Aygo X Teamplayer statt Enyaq
 
 **Fahrzeuge, Teams und Feste** (2)
