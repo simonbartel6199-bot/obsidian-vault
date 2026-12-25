@@ -72,7 +72,8 @@ ZWEI_PERSONEN={'Fiete Ahlers','Ilan Cohen','Femi Okafor','Ama Mensah'}  # von Si
 GILT_ALTER={'Lars Detlefsen':(47,'Ortsband_Neelville')}  # von Simon bestätigt: eine Person, Alter aus der Dorfwehr
 os.makedirs(OUT,exist_ok=True); n=0
 for name,ps in by.items():
-    alters=sorted({p['alter'] for p in ps})
+    tot=[p for p in ps if p.get('gestorben')]   # Verstorbene aus den Familientabellen der Vollprofile (25.12.2026)
+    alters=sorted({p['alter'] for p in ps if p['alter'] is not None}) or ([None] if tot else [])
     if name in GILT_ALTER:
         falsch=[p for p in ps if p['alter']!=GILT_ALTER[name][0]]; alters=[GILT_ALTER[name][0]]
     viertel=[]; orgs=[]
@@ -90,7 +91,7 @@ for name,ps in by.items():
     alias=[name.replace('Dr. ','')] if name.startswith('Dr. ') else []
     alias+=list(dict.fromkeys(p['titel']+' '+name for p in ps if p.get('titel')))
     fm=['---','typ: person','welt: "[[Firbrook]]"',f'aliases: {json.dumps(alias,ensure_ascii=False)}',
-        f'alter: {alters[0] if len(alters)==1 else json.dumps(alters)}',
+        (f"gestorben: {tot[0]['gestorben']}" if alters==[None] else f'alter: {alters[0] if len(alters)==1 else json.dumps(alters)}'),
         'viertel: '+json.dumps(['[['+v+']]' for v in viertel],ensure_ascii=False),
         'organisation: '+json.dumps(['[['+o+']]' for o in orgs],ensure_ascii=False),
         'quelle: '+json.dumps(list(dict.fromkeys([p['band'] for p in ps]+([VP] if (VP:='Vollprofil_'+name.replace(' ','_').replace('ë','e').replace('é','e').replace("'",'')) and os.path.exists(os.path.join(BAND,VP+'.md')) else []))),ensure_ascii=False),
@@ -106,7 +107,7 @@ for name,ps in by.items():
         else:
             body+=['> [!warning] Verschiedenes Alter *(offen)*','> In den Bänden stehen unter diesem Namen verschiedene Alter ('+liste+'). Offen ist, ob es eine Person mit einem Fehler im Alter ist oder zwei Personen mit demselben Namen.','']
     ort=', '.join(viertel+orgs)
-    body+=['## Kurz',' · '.join([f"{'/'.join(map(str,alters))} Jahre"]+[r for r in rolle.split('; ')]+([ort] if ort else [])),'','## Stichworte']
+    body+=['## Kurz',' · '.join([f"† {tot[0]['gestorben']} mit {tot[0]['gestorben']-tot[0]['geburtsjahr']} Jahren" if alters==[None] else f"{'/'.join(map(str,alters))} Jahre"]+[r for r in rolle.split('; ')]+([ort] if ort else [])),'','## Stichworte']
     for p in ps:
         for s in satz(p['text']):
             if VERWEIS.match(s): continue
@@ -121,7 +122,8 @@ for name,ps in by.items():
     if os.path.exists(os.path.join(BAND,'Vollprofil_'+name.replace(' ','_').replace('ë','e').replace('é','e').replace("'",'')+'.md')): body.append('- [[Vollprofil_'+name.replace(' ','_').replace('ë','e').replace('é','e').replace("'",'')+'|Vollprofil]]')
     fn=name.replace('/','-')+'.md'
     ziel=os.path.join(OUT,fn)
-    pid=REG.id_fuer(name,ziel,geburtsjahr=WELTJAHR-alters[0] if len(alters)==1 else None,rolle=rolle)
+    pid=REG.id_fuer(name,ziel,geburtsjahr=WELTJAHR-alters[0] if len(alters)==1 and alters[0] is not None else None,rolle=rolle,
+                    **({'zeit':f"{tot[0]['geburtsjahr']}–{tot[0]['gestorben']}"} if alters==[None] else {}))
     fm.insert(2,f'id: {pid}')
     fm[fm.index(next(x for x in fm if x.startswith('aliases: ')))]=f'aliases: {json.dumps(alias+[pid],ensure_ascii=False)}'
     if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue

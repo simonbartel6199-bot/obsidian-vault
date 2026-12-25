@@ -305,6 +305,9 @@ def bauen(still=False):
         elif text_von.get(p["name"]):   # Eintrag ohne Rolle im Kopf („**Ronja Albrecht (28)** — ihre Freundin aus dem Studium, …“): erster Satzteil
             eig.append((p["id"], "rolle", re.split(r"[,.;]", text_von[p["name"]], maxsplit=1)[0].strip()[:80]))
         if p.get("zeit"): eig.append((p["id"], "zeit", p["zeit"]))
+        # wer außerhalb des Tals lebt (Tristans Eltern, Ronja Albrecht), zählt im Namensregister nicht (Simon, 25.12.2026; Ausnahmenregister 1)
+        if re.search(r"lebt[^.;]{0,30} außerhalb des Tals", (p.get("rolle") or "") + " " + text_von.get(p["name"], "")):
+            eig.append((p["id"], "wohnt_ausserhalb", "außerhalb des Tals"))
     person_nach_notiz = {p.get("notiz"): p["id"] for p in pid["personen"]}
 
     # Stichwortnotizen: alles andere bekommt eine feste Kennung, Felder werden Eigenschaften und Beziehungen

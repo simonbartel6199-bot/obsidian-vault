@@ -7701,8 +7701,8 @@
  {
   "name": "Ieuan von Eporedor",
   "alter": 30,
-  "rolle": "Koch im Imbiss Ieuans",
-  "text": "kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber *(Name und Adresse Entwurf)*. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.",
+  "rolle": "Inhaber und Koch des Imbiss Ieuans",
+  "text": "kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Familien der Burg",
   "kopf": [
@@ -7732,7 +7732,7 @@
   "name": "Orla MacQuarrie",
   "alter": 12,
   "rolle": "Schülerin am MacCorquodale-Gymnasium",
-  "text": "Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen.",
+  "text": "Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen, in denselben Fluren wie Orla Brunel (gleicher Vorname an derselben Schule, bewusst so; Ausnahmenregister 1).",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Die Familien der Burg",
   "kopf": [
@@ -38682,6 +38682,50 @@
   ],
   "zeile": 120,
   "art": "prosa"
+ },
+ {
+  "name": "Ethel MacAulay",
+  "alter": null,
+  "gestorben": 2023,
+  "geburtsjahr": 1946,
+  "rolle": "Großmutter mütterlicherseits; bei ihr wuchs er ab zwölf auf",
+  "text": "",
+  "band": "Vollprofil_Tristan_Gallant",
+  "abschnitt": "V · Herkunft und Familie",
+  "kopf": [
+   "Vollprofil Tristan Gallant",
+   "V · Herkunft und Familie"
+  ],
+  "zeile": 93,
+  "art": "tabelle"
+ },
+ {
+  "name": "Denis Gallant",
+  "alter": 55,
+  "rolle": "Vater; Bauingenieur, lebt mit der Mutter außerhalb des Tals",
+  "text": "",
+  "band": "Vollprofil_Tristan_Gallant",
+  "abschnitt": "V · Herkunft und Familie",
+  "kopf": [
+   "Vollprofil Tristan Gallant",
+   "V · Herkunft und Familie"
+  ],
+  "zeile": 94,
+  "art": "tabelle"
+ },
+ {
+  "name": "Catriona Gallant",
+  "alter": 54,
+  "rolle": "Mutter; Grundschullehrerin, lebt außerhalb des Tals",
+  "text": "",
+  "band": "Vollprofil_Tristan_Gallant",
+  "abschnitt": "V · Herkunft und Familie",
+  "kopf": [
+   "Vollprofil Tristan Gallant",
+   "V · Herkunft und Familie"
+  ],
+  "zeile": 95,
+  "art": "tabelle"
  },
  {
   "name": "Simon Bartel",

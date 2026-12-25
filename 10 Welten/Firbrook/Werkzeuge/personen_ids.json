@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1620,
+ "naechste": 1623,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -15976,7 +15976,7 @@
    "geburtsjahr": 1996,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Koch im Imbiss Ieuans"
+   "rolle": "Inhaber und Koch des Imbiss Ieuans"
   },
   {
    "id": "FB-P-01595",
@@ -16227,6 +16227,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "91"
+  },
+  {
+   "id": "FB-P-01620",
+   "seit": "2026-12-25",
+   "name": "Ethel MacAulay",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Ethel MacAulay.md",
+   "geburtsjahr": null,
+   "zeit": "1946–2023",
+   "status": "aktiv",
+   "rolle": "Großmutter mütterlicherseits; bei ihr wuchs er ab zwölf auf"
+  },
+  {
+   "id": "FB-P-01621",
+   "seit": "2026-12-25",
+   "name": "Denis Gallant",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Denis Gallant.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Vater; Bauingenieur, lebt mit der Mutter außerhalb des Tals"
+  },
+  {
+   "id": "FB-P-01622",
+   "seit": "2026-12-25",
+   "name": "Catriona Gallant",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Catriona Gallant.md",
+   "geburtsjahr": 1972,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Mutter; Grundschullehrerin, lebt außerhalb des Tals"
   }
  ],
  "weltjahr": 2026,

@@ -19,6 +19,7 @@ DATEIEN=sorted([(fn,D) for fn in os.listdir(D)]+([(fn,ERZ) for fn in os.listdir(
 for fn,DD in DATEIEN:
     if not fn.endswith('.md'): continue
     band=fn[:-3]; heads={}; cur=[None]*7; header=None
+    if band=='Ausnahmenregister': continue   # nennt Personen nur als Beleg einer Ausnahme
     for i,l in enumerate(open(os.path.join(DD,fn),encoding='utf-8')):
         l=l.rstrip('\n')
         m=re.match(r'^(#{1,6}) (.*)',l)
@@ -28,10 +29,16 @@ for fn,DD in DATEIEN:
         if l.startswith('|'):
             cells=[c.strip() for c in _zellen(l.strip('|'))]
             if 'Name' in cells and 'Alter' in cells: header=cells; continue
+            if band.startswith('Vollprofil_') and cells[:3]==['Person','Alter','Verhältnis']: header=['Name']+cells[1:]; continue   # Familientabelle im Vollprofil (Simon, 25.12.2026)
             if set(l)<=set('|-: '): continue
             if header and len(cells)==len(header):
                 ni=header.index('Name'); ai=header.index('Alter')
-                mm=re.match(r'^\*{0,2}([A-ZÄÖÜÁÉÍÓÚ][^*|()]+?)\*{0,2}(?:\s*\([^)]*\))?$',cells[ni])
+                mm=re.match(r'^\*{0,2}([A-ZÄÖÜÁÉÍÓÚ][^*|()]+?)\*{0,2}(?:\s*\([^)]*\))?$',re.sub(r',\s*geb\.\s.*$','',cells[ni]))
+                tot=re.match(r'^†\s*(\d{4}) mit (\d{1,3})$',cells[ai])   # „† 2023 mit 77“: gestorben, Geburtsjahr gerechnet
+                if mm and tot:
+                    rest=[c for j,c in enumerate(cells) if j not in (ni,ai) and c]
+                    out.append(dict(name=mm.group(1).strip(),alter=None,gestorben=int(tot[1]),geburtsjahr=int(tot[1])-int(tot[2]),rolle=rest[0] if rest else '',text=' · '.join(rest[1:]),band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='tabelle'))
+                    continue
                 if mm and re.match(r'^\d{1,3}$',cells[ai]):
                     rest=[c for j,c in enumerate(cells) if j not in (ni,ai) and header[j] not in ('Nr.','Nr') and c]
                     out.append(dict(name=mm.group(1).strip(),alter=int(cells[ai]),rolle=rest[0] if rest else '',text=' · '.join(rest[1:]),band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='tabelle'))
@@ -64,6 +71,9 @@ for p in out:
     t=TITEL.match(p['name'])
     if t: p['titel']=t.group(0).strip(); p['name']=p['name'][t.end():]
 out=[p for p in out if p['name'] not in KEINE]
+# Familientabellen der Vollprofile nur für Menschen, die sonst nirgends eine Personenzeile haben (Tristans Eltern und Großmutter)
+_sonst={p['name'] for p in out if not (p.get('art')=='tabelle' and p['band'].startswith('Vollprofil_'))}
+out=[p for p in out if not (p.get('art')=='tabelle' and p['band'].startswith('Vollprofil_') and p['name'] in _sonst)]
 # Rollenwort vor dem Namen („Leitung Hélène Dupuis (53)“, „Gasthäuser Fiona Landry (48)“): steht derselbe Name ohne das
 # erste Wort mit gleichem Alter auch sonst in den Bänden, ist das erste Wort keine Namensteil, sondern Rolle (Simon, 23.12.2026)
 _ohne={(p['name'],p['alter']) for p in out}

@@ -196,7 +196,9 @@ def vergaben(c):
     Dieselbe Person zweimal in der Datenbank (gleicher voller Name ohne Titel, Grundsatz 8) zählt einmal."""
     if id(c) in _VG_CACHE: return _VG_CACHE[id(c)]
     idx = _index(); out = []; unbekannt = []; gesehen = {}
+    aussen = {i for (i,) in c.execute("select id from eigenschaft where schluessel='wohnt_ausserhalb'")}
     for pid, n in c.execute("select id, name from ding where art='person' and name is not null order by id"):
+        if pid in aussen: continue   # lebt außerhalb des Tals: zählt nicht (Simon, 25.12.2026)
         le = lebend(c, pid)
         vt, nt, sz, unb = zerlege(n, idx)
         schl = (sz or " ".join(x for x in (vt, nt) if x) or n, le)
@@ -212,6 +214,7 @@ def vergaben(c):
     # Geburtsnamen zählen als Nachnamen mit (Simon, 25.12.2026)
     try:
         for pid, g in c.execute("select id, wert from eigenschaft where schluessel='geburtsname'"):
+            if pid in aussen: continue
             n = c.execute("select name from ding where id=?", (pid,)).fetchone()
             if n and any(klasse(e["rolle"]) == "nachname" for e in idx.get(g, [])):
                 out.append((pid, n[0], "nachname", g, "nachname", lebend(c, pid)))
@@ -323,12 +326,13 @@ def zahlen_text(c, z):
     for lab, p in reihen:
         a, v, h = bestand(p); t.append(f"| {lab} | {a} | {v} | {h} |")
     vergaben(c); doppelt = {b for a_, b, n_ in DOPPELT}
-    pers = [p for (p,) in c.execute("select id from ding where art='person'") if p not in doppelt]
+    aussen = {i for (i,) in c.execute("select id from eigenschaft where schluessel='wohnt_ausserhalb'")}
+    pers = [p for (p,) in c.execute("select id from ding where art='person'") if p not in doppelt and p not in aussen]
     le = sum(1 for p in pers if lebend(c, p))
     ueber = sorted(((k[0], v[0]) for k, v in z.items() if v[0] > 5 and k[1] == "nachname"), key=lambda x: -x[1])
     gesperrt = sorted(k[0] for k, v in z.items() if v[0] == 5)
     t += ["", f"**Vergeben insgesamt:** {le} lebende Personen und {len(pers) - le} Personen der Geschichte in der Weltdatenbank "
-              f"(Stand {dt.date.today().strftime('%d.%m.%Y')}), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt. "
+              f"(Stand {dt.date.today().strftime('%d.%m.%Y')}), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt, ebenso wer außerhalb des Tals lebt. "
               f"Gesperrte Namen (Zähler 5): {', '.join(gesperrt) if gesperrt else 'keine'}. "
               f"Über fünf: {', '.join(f'{n} ({k})' for n, k in ueber) if ueber else 'keine'} (nur Familien nach Grundsatz 5)."]
     return "\n".join(t)
