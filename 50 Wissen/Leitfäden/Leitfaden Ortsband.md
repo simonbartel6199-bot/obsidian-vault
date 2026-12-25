@@ -122,13 +122,17 @@ gezeichnet ist, beschreibt etwas, das sich beim Zeichnen als unmöglich herausst
 
 ## 2 · Umfang des ganzen Bandes
 
-Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
 
 | Ortsgröße | Richtwert |
 |---|---|
-| **kleiner Ort ohne eigene Viertel** | 280 bis 450 Zeilen |
-| **Ort mit mehreren Teilgebieten oder Sonderthema** | 400 bis 550 Zeilen |
-| **Hauptort mit Vierteln und eigener Verwaltung** | 1.000 bis 1.300 Zeilen |
+| **kleiner Ort ohne eigene Viertel** | 20.000 bis 35.000 Zeichen |
+| **Ort mit mehreren Teilgebieten oder Sonderthema** | 35.000 bis 55.000 Zeichen |
+| **Hauptort mit Vierteln und eigener Verwaltung** | 55.000 bis 90.000 Zeichen |
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet,
+ist vollständig, auch wenn es unter der Untergrenze bleibt. Es wird nicht gestreckt, um sie
+zu erreichen.
 
 **Was den Umfang treibt**, ist nicht die Einwohnerzahl, sondern die Zahl der
 Teilgebiete, die Zahl eigener Einrichtungen und die Rolle des Orts in den Geschichten.
@@ -168,7 +172,7 @@ wird, bleibt darunter — dann prüfen, ob er statt eines Bandes ein Kapitel im
 **Zweck:** die Fakten, die man beim Nachschlagen zuerst sucht, und der Ort in wenigen
 Sätzen.
 
-**Umfang:** 30 bis 50 Zeilen.
+**Umfang:** 1.700 bis 2.500 Zeichen im kleinen Ort, bis 5.000 im Hauptort.
 
 **Der Steckbrief ist der Ankerpunkt des Bandes.** Eine kompakte Faktentabelle am Anfang,
 auf die spätere Absätze verweisen, ohne die Zahlen zu wiederholen. Dasselbe gilt im
@@ -252,7 +256,7 @@ bleibt austauschbar · Entfernungen ohne Zweck oder ohne Bezugspunkt.
 
 **Zweck:** warum der Ort da ist, wo er ist, und warum er so aussieht.
 
-**Umfang:** 25 bis 40 Zeilen im kleinen Ort, 70 bis 150 im Hauptort und in der Stadt.
+**Umfang:** 3.000 bis 4.500 Zeichen im kleinen Ort, bis 7.000 im Hauptort und in der Stadt.
 **Was ihn treibt, ist die Zahl der Brüche**, nicht das Alter des Orts.
 
 **Als eigenes Kapitel nur bei eigener Gründungs- oder Sondergeschichte** — planmäßige
@@ -285,7 +289,7 @@ wertvoller als die Aktenlage**, weil die Figuren die falsche Version erzählen.
 
 **Zweck:** wie der Ort räumlich gebaut ist.
 
-**Umfang:** 35 bis 80 Zeilen für den Kern, je weiterem Teilgebiet 35 bis 65 Zeilen.
+**Umfang:** 3.000 bis 4.000 Zeichen für den Kern, je weiterem Teilgebiet 3.500 bis 6.500 Zeichen.
 
 **Die sieben Gegenstände des Kapitels:**
 
@@ -323,7 +327,7 @@ Beschreibungen, die der Plan nicht hergibt · Teilgebiete, die sich nicht unters
 
 **Zweck:** was der Ort selbst hat und wofür man wegfahren muss.
 
-**Umfang:** 30 bis 45 Zeilen im kleinen Ort, 70 bis 90 im Hauptort.
+**Umfang:** 3.300 bis 4.500 Zeichen.
 
 | Gegenstand | Kleiner Ort | Hauptort und Stadt |
 |---|---|---|
@@ -344,8 +348,8 @@ Personenformel (Abschnitt 13). Ohne Namen bleibt die Zeile eine Behauptung.
 
 **Zweck:** wer kommt, wenn etwas passiert, und wie schnell.
 
-**Umfang:** 45 bis 85 Zeilen. **In kleinen Orten oft das längste Kapitel des Bandes**,
-weil es Personal, Fahrzeuge, Ausstattung und Begründung zugleich trägt.
+**Umfang:** 3.000 bis 4.000 Zeichen. Es trägt Personal, Fahrzeuge, Ausstattung und
+Begründung zugleich.
 
 **Pflichtfragen:**
 - Welche Einheit sitzt hier, mit wie vielen Aktiven?
@@ -405,7 +409,7 @@ Ausbildungswege. Das steht im Organisationsband, auf den dieses Kapitel verweist
 
 **Zweck:** die wirtschaftliche Grundlage des Orts.
 
-**Umfang:** 30 bis 50 Zeilen.
+**Umfang:** 1.000 bis 2.100 Zeichen im kleinen Ort, bis 3.500 im Hauptort.
 
 **Form:** ein Abschnitt je Erwerbszweig, nach Gewicht sortiert, Betriebe mit dem Baustein
 aus dem Leitfaden Dokumenttypen. Am Ende der Absatz **„Was das bedeutet"**.
@@ -429,7 +433,7 @@ klein sind: Werkstatt am Haus, Vermietung, Homeoffice, Saisonarbeit.
 
 **Zweck:** wer hier benannt ist, und was man mit ihnen anfangen kann.
 
-**Umfang:** 30 bis 45 Zeilen im kleinen Ort, bis 65 im Hauptort. **Ab einer zweistelligen
+**Umfang:** 1.400 bis 3.400 Zeichen. **Ab einer zweistelligen
 Zahl benannter Personen** wandert das Kapitel in einen eigenen Personenband
 (**Leitfaden Personen, Teil P**); hier bleibt die Tabelle mit Name, Alter, Rolle und
 Teilgebiet und der Verweis mit Dateinamen.
@@ -476,7 +480,7 @@ Eintrag im Personenband —, laufen bei einer Änderung alle Stellen mit.
 **Entfällt bei der Stadt als oberster Ebene**; ihre Beziehungen nach außen stehen dann
 im Überblick und in den Viertelbänden.
 
-**Umfang:** 25 bis 35 Zeilen im kleinen Ort, bis 65 im Hauptort.
+**Umfang:** 1.100 bis 2.100 Zeichen im kleinen Ort, bis 2.700 im Hauptort.
 
 **Form:** ein Abschnitt je Nachbarort, dann die Ebene. **Die Überschriften bewerten mit** —
 „zu A: alles", „zu C: wenig", „zur Geest: am engsten". So sieht man schon am
@@ -508,13 +512,13 @@ zeigt:
 
 | Kapitel | Umfang | Beantwortet zwingend |
 |---|---|---|
-| **Das Zentrum** | 65 bis 80 Zeilen | Was ist der Mittelpunkt, wem gehört er tagsüber, wem abends? |
-| **Je Viertel** | 40 bis 60 Zeilen, solange kein eigener Band | Prägung, Bebauung, Bewohner, Abgrenzung zum Nachbarviertel |
-| **Umland** | 45 bis 160 Zeilen | Was gehört zum Ort, ohne in ihm zu liegen — Höfe, Weiler, Anlagen? |
-| **Ortsweite Einrichtungen** | 95 bis 135 Zeilen | Was für den ganzen Ort da ist — Bildung, Gesundheit, Kultur, Verwaltung —, mit Leitung und Verweis |
-| **Textur** | 120 bis 160 Zeilen | Wie klingt, riecht und schmeckt der Ort zu verschiedenen Tageszeiten, und welche Kleinode findet man nur, wenn man dort ist? |
-| **Gesellschaftsebenen** | 55 bis 65 Zeilen | Wer gehört wozu, wo trifft man sich — Vereine, Stammtische, Gemeinden —, und wer redet mit wem nicht? |
-| **Politisches Geflecht** | 60 bis 70 Zeilen | Welche Achsen laufen, wer sitzt wo, woran hängt es? |
+| **Das Zentrum** | 2.500 bis 4.000 Zeichen | Was ist der Mittelpunkt, wem gehört er tagsüber, wem abends? |
+| **Je Viertel** | 5.500 bis 8.000 Zeichen, solange kein eigener Band | Prägung, Bebauung, Bewohner, Abgrenzung zum Nachbarviertel |
+| **Umland** | 3.000 bis 8.000 Zeichen | Was gehört zum Ort, ohne in ihm zu liegen — Höfe, Weiler, Anlagen? |
+| **Ortsweite Einrichtungen** | 4.500 bis 7.000 Zeichen | Was für den ganzen Ort da ist — Bildung, Gesundheit, Kultur, Verwaltung —, mit Leitung und Verweis |
+| **Textur** | 8.000 bis 12.000 Zeichen | Wie klingt, riecht und schmeckt der Ort zu verschiedenen Tageszeiten, und welche Kleinode findet man nur, wenn man dort ist? |
+| **Gesellschaftsebenen** | 3.000 bis 4.500 Zeichen | Wer gehört wozu, wo trifft man sich — Vereine, Stammtische, Gemeinden —, und wer redet mit wem nicht? |
+| **Politisches Geflecht** | 2.500 bis 4.000 Zeichen | Welche Achsen laufen, wer sitzt wo, woran hängt es? |
 
 **Das Zentrum gibt es nur, wenn es einen symbolischen Kern gibt.** Ein Ort ohne Mitte
 bekommt kein erfundenes Zentrum.
@@ -677,7 +681,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 - [ ] Ist Reibung dort eingesetzt, wo sie passt, aber nicht zwanghaft zum Konflikt hochgezogen?
 - [ ] Sind Zahlen nur im Steckbrief genannt und sonst verwiesen, mit Abgleich über den ganzen Band?
 - [ ] Sind reale Vorbilder Werkzeug geblieben und nicht in den Kanontext gerutscht?
-- [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
+- [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt ein Kapitel über seiner Spanne, gehört alles hinein?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
 - [ ] Stehen Personen, Teilgebiete, Straßentabelle, Betriebe und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Ist die Datenbank nach dem Kapitel neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
@@ -686,7 +690,7 @@ dem Plan, doppelt angelegte Personen und Betriebe mit mehreren Führenden oder A
 
 ## Fertig
 
-Der Ortsband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in seiner
-Umfangsspanne liegt oder die Abweichung begründet ist, die Register nachgezogen sind,
+Der Ortsband ist fertig, wenn jedes Kapitel freigegeben ist, jedes Kapitel seine
+Pflichtfragen beantwortet, die Register nachgezogen sind,
 die Checkliste ganz erfüllt ist und die Selbstprüfung der Weltdatenbank ohne Fehler
 läuft.
