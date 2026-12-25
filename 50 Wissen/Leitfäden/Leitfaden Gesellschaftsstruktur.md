@@ -74,13 +74,17 @@ zuerst schreibt, erfindet Zahlen, die später nicht passen.
 
 ## 2 · Umfang
 
-Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
 
 | Ort | Richtwert |
 |---|---|
 | **kleiner Ort** | Kapitel im Gebietsband, kein eigener Band |
-| **Hauptort mit Vierteln** | 280 bis 400 Zeilen |
-| **Stadt als oberste Ebene** | 400 bis 600 Zeilen |
+| **Hauptort mit Vierteln** | 15.000 bis 25.000 Zeichen |
+| **Stadt als oberste Ebene** | 20.000 bis 40.000 Zeichen |
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet,
+ist vollständig, auch wenn es unter der Untergrenze bleibt. Es wird nicht gestreckt, um sie
+zu erreichen.
 
 ---
 
@@ -102,7 +106,7 @@ Zeit.
 
 ## 4 · Kapitel 1 · Zahlen
 
-**Umfang:** 50 bis 80 Zeilen. **Das Kapitel mit der höchsten Kaskadendichte im ganzen
+**Umfang:** 3.500 bis 6.000 Zeichen. **Das Kapitel mit der höchsten Kaskadendichte im ganzen
 Kanon.**
 
 **Pflichttabellen:**
@@ -128,7 +132,7 @@ im Gebietsband, im Zahlenregister, in Arbeitgeberlisten, in Organisationsbänden
 
 ## 5 · Kapitel 2 · Wer wo wohnt
 
-**Umfang:** je Teilgebiet 10 bis 20 Zeilen.
+**Umfang:** je Teilgebiet 300 bis 600 Zeichen, dazu der Vergleich.
 
 **Pflichtfragen je Teilgebiet:**
 - Wer wohnt hier — Alter, Haushaltsform, Erwerbslage?
@@ -147,7 +151,7 @@ wenig; nebeneinander zeigt sie, wie eine Stadt funktioniert.
 
 ## 6 · Kapitel 3 · Wovon man lebt
 
-**Umfang:** 60 bis 110 Zeilen.
+**Umfang:** 3.000 bis 5.500 Zeichen.
 
 **Drei Teile:**
 
@@ -172,7 +176,7 @@ Aussage.
 
 ## 7 · Kapitel 4 · Herkunft und Zugehörigkeit
 
-**Umfang:** 40 bis 90 Zeilen.
+**Umfang:** 3.500 bis 6.000 Zeichen.
 
 **Pflichtfragen:**
 - Woher stammen die Menschen — alteingesessen, zugezogen, aus welcher Richtung?
@@ -198,7 +202,7 @@ Ausgrenzung ist die Ausnahme und braucht einen Anlass.
 
 ## 8 · Kapitel 5 · Wohnen und Mieten
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 2.000 bis 4.000 Zeichen.
 
 **Pflichtfragen:**
 - Wie verteilt sich Eigentum und Miete?
@@ -213,7 +217,7 @@ Ausgrenzung ist die Ausnahme und braucht einen Anlass.
 
 ## 9 · Kapitel 6 · Generationen
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 2.000 bis 4.000 Zeichen.
 
 **Pflichtfragen:**
 - Wer bleibt nach der Schule, wer geht?
