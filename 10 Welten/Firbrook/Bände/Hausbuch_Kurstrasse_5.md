@@ -144,7 +144,7 @@ dokumentart: kanon
 
 ### Remise
 
-*Entwurf: aus den Maßen in Kapitel 1 (Remise 13,5 × 7,5 m, vier Stellplätze von rund 3,25 × 7 m).*
+*Aus den Maßen in Kapitel 1 (Remise 13,5 × 7,5 m, vier Stellplätze von rund 3,25 × 7 m).*
 
 | Raum | Fläche | Himmelsrichtung |
 |---|---|---|
@@ -156,7 +156,7 @@ dokumentart: kanon
 
 ### Gästewohnung
 
-*Entwurf: die rund 55 m² aus Kapitel 1 aufgeteilt; Zugang über die Außentreppe an der Nordgiebelseite.*
+*Die rund 55 m² aus Kapitel 1; Zugang über die Außentreppe an der Nordgiebelseite.*
 
 | Raum | Fläche | Himmelsrichtung |
 |---|---|---|

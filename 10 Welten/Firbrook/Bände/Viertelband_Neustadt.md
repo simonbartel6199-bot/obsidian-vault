@@ -356,7 +356,7 @@ Etwa jedes fünfte Haus hat einen Betrieb: Werkstätten, kleine Läden, Cafés. 
 - **Schneiderei Perrin** in der Pilgerstraße; **Neasa Perrin**, 38, näht Trachten und Festkleidung; vor dem Advent Wochen im Voraus ausgebucht.
 - **Schuhmacherei MacPhee** in der Untertorstraße; **Mats MacPhee**, 47, besohlt Bergschuhe und näht Stiefel nach Maß.
 - **Töpferei Laflamme** in der Isobelgasse; **Leah Laflamme**, 43, dreht Geschirr in den Farben des Tals.
-- **Zimmerei Colin** in der Zimmermanngasse 21, die Werkstatt und der Abbund im Hof hinter dem Haus; **Tiziana Colin**, 58, Zimmermeisterin, mit ihrer Gesellin **Ophélie Marchal**, 26. Baut Dachstühle, Fachwerk und Blockbau für die ganze Stadt. *(Entwurf)*
+- **Zimmerei Colin** in der Zimmermanngasse 21, die Werkstatt und der Abbund im Hof hinter dem Haus; **Tiziana Colin**, 58, Zimmermeisterin, mit ihrer Gesellin **Ophélie Marchal**, 26. Baut Dachstühle, Fachwerk und Blockbau für die ganze Stadt.
 
 ### Am Speicherufer
 
