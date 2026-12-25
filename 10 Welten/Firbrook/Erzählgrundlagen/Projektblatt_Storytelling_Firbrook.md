@@ -83,9 +83,9 @@ dokumentart: leitfaden
 | Justine | Blandovikastraße 4 → Litumaraplatz | Aygo | rund 5,4 km | zehn Minuten |
 | Justine | Blandovikastraße 4 → Fahrerlager | Citroën | rund 5,4 km | |
 | Maëlle | Groppenstraße 14 → Boutique | zu Fuß, bei Regen Linie 2 bis zum Westtor | rund 1,9 km | knapp 25 Minuten |
-| Maëlle | Groppenstraße 14 → Fahrerlager | E-3008 | rund 4,9 km | gut zehn Minuten |
-| Maëlle | Groppenstraße 14 → Neelville | E-3008 | rund 12,7 km | 20 Minuten |
-| Maëlle | Groppenstraße 14 → Arena | E-3008 | rund 3,8 km | |
+| Maëlle | Groppenstraße 14 → Fahrerlager | Born | rund 4,9 km | gut zehn Minuten |
+| Maëlle | Groppenstraße 14 → Neelville | Born | rund 12,7 km | 20 Minuten |
+| Maëlle | Groppenstraße 14 → Arena | Born | rund 3,8 km | |
 | Tristan | Blandovikastraße 3 → Mönchsufer 54 | Rafale | rund 6,6 km | eine knappe Viertelstunde |
 | Tristan | Glenhaven → Firma | Linie 2 zum Bahnhof, dann Zug | | |
 | Rhiannon, Cilian | Hof → Hauptplatz, über den Hofweg (rund 1,7 km) | Peugeot 208, Defender | rund 7,5 km | eine Viertelstunde |

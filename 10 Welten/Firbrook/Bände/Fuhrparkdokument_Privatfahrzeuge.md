@@ -30,7 +30,7 @@ dokumentart: kanon
 | Aygo | Justine Charbonneau | Kleinwagen, Vollhybrid, geleast | 2026 | Toyota Aygo X Teamplayer 1.5 Hybrid | 3,78 × 1,74 × 1,53 m | Leergewicht rund 1.090 kg, zul. Gesamtmasse 1.510 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
 | Camper | Justine Charbonneau | Kastenwagen, Vorführwagen | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | fahrbereit rund 2.820 kg, zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
 | Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
-| E-3008 | Maëlle Thibodeau | Elektroauto | 2024 | Peugeot E-3008 Electric 210 | 4,54 × 1,90 × 1,64 m | Leergewicht 2.183 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
+| Born | Maëlle Thibodeau | Elektroauto | 2026 | Cupra Born Endurance 170 kW 79 kWh | 4,34 × 1,81 × 1,54 m | Leergewicht 1.964 kg mit Fahrer, zul. Gesamtmasse 2.420 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
 | Rafale | Tristan Gallant | Plug-in-Hybrid, Jahreswagen | 2025 | Renault Rafale E-Tech 4x4 300 | 4,71 × 1,87 × 1,61 m | Leergewicht 2.009 kg, zul. Gesamtmasse 2.440 kg | Blandovikastraße 3, Unterstand vorn |
 | Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2026 | Sunlight IBEX 604D auf VW Crafter 4MOTION | 5,99 × 2,04 × 2,72 m | fahrbereit rund 3.062 kg, zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
 | 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
@@ -107,11 +107,11 @@ dokumentart: kanon
 
 ### Maëlle Thibodeau
 
-#### E-3008 · Peugeot E-3008 Electric 210 · 2024 · Groppenstraße 14, Stellplatz
+#### Born · Cupra Born Endurance 170 kW 79 kWh · 2026 · Groppenstraße 14, Stellplatz
 
-- **Antrieb:** Elektromotor, Frontantrieb, 157 kW (210 PS), 345 Nm; Batterie 73 kWh netto, Gleichstromladen bis 160 kW; Höchstgeschwindigkeit 170 km/h.
-- **Maße und Massen:** 4.542 × 1.895 × 1.641 mm; Leergewicht 2.183 kg.
-- **Ausführung:** Obsession Blau Metallic, Panorama-i-Cockpit; 2024 neu gekauft, abbezahlt.
+- **Antrieb:** Elektromotor an der Hinterachse, 170 kW (231 PS), 310 Nm; Batterie 79 kWh netto (84 kWh brutto), Laden mit Wechselstrom 11 kW, mit Gleichstrom bis 183 kW; 0–100 km/h in 7,0 s, Höchstgeschwindigkeit 160 km/h.
+- **Maße und Massen:** 4.336 × 1.809 × 1.543 mm (mit Spiegeln 2.070 mm breit), Radstand 2.766 mm; Leergewicht 1.964 kg mit Fahrer, zul. Gesamtmasse 2.420 kg.
+- **Ausführung:** Midnight Black, kupferfarbene Akzente an Rädern, Frontschürze und Schwellern; 2026 neu gekauft, finanziert, die Rate läuft.
 - **Stellplatz:** gepflasterter Stellplatz von rund 3 × 6 m am Ostgiebel, Wallbox vorn am Giebel.
 
 ### Tristan Gallant

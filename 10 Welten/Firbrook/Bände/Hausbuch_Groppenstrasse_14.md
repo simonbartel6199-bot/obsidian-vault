@@ -39,7 +39,7 @@ dokumentart: kanon
 
 **Vorgarten.** Rund 4 m zwischen Straße und Hauswand, zur Straße hin von einer **niedrigen, streng geschnittenen Buchshecke** abgegrenzt. Ein gerader Weg aus hellen Kalksteinplatten führt von einer Lücke in der Hecke zur Haustür unter dem kleinen Vordach; links und rechts davon die ersten Rosen der Besitzerin.
 
-**Stellplatz.** Östlich neben dem Haus ein gepflasterter **Stellplatz**, rund 3 × 6 m, zwischen Hauswand und der Grenze zur Nr. 12. Der **Peugeot E-3008** steht längs am Ostgiebel, an dem vorn die **Wallbox** hängt; die Besitzerin hat sie 2023 erlaubt; der Wagen im Einzelnen steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]. Vom Stellplatz führt ein schmaler Weg am Giebel entlang in den Garten.
+**Stellplatz.** Östlich neben dem Haus ein gepflasterter **Stellplatz**, rund 3 × 6 m, zwischen Hauswand und der Grenze zur Nr. 12. Der **Cupra Born** steht längs am Ostgiebel, an dem vorn die **Wallbox** hängt; die Besitzerin hat sie 2023 erlaubt; der Wagen im Einzelnen steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]]. Vom Stellplatz führt ein schmaler Weg am Giebel entlang in den Garten.
 
 **Nebengebäude.** Rund 12 m hinter dem Haus, etwas nach Westen gerückt, das **Nebenhaus**, rund 5 × 4 m, im selben Rosa wie das Haus. Darin Laufschuhe, Fahrrad, die Winterreifen, die Kiste mit allem, was vom Rennwochenende übrig bleibt, und an der Rückwand die **Gartengeräte der Besitzerin** für die Rosen.
 
@@ -232,7 +232,7 @@ Eingerichtet ist das Haus wie Maëlle selbst: zeitlos elegant, hell in Creme, Sa
 
 **Geheim.** Die Tür zum Atelier ist immer zu. Wer zu Besuch ist, hält den Raum für eine Abstellkammer.
 
-**Zeichentisch.** Am Ostfenster ein **alter Architektentisch**, schräg stellbar, mit einem Hocker davor und einer **Gelenklampe aus Messing**. Hier zeichnet Maëlle, wenn sie es zu Hause tut.
+**Zeichentisch.** Am Ostfenster ein **alter Architektentisch**, schräg stellbar, mit einem Hocker davor und einer **Gelenklampe aus Messing**. Hier zeichnet Maëlle; auf dem Tisch liegt das Skizzenbuch.
 
 **Nähmaschine.** An der Westwand auf einem schmalen Tisch die **Nähmaschine aus dem Studium**. Darüber eine **Pinnwand** mit Stoffproben und Seiten aus Modejournalen.
 

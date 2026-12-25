@@ -611,6 +611,7 @@
 "FB-FZ|Fuhrparkdokument_Privatfahrzeuge|Aygo": "FB-FZ-00052",
 "FB-FZ|Fuhrparkdokument_Privatfahrzeuge|BMW #9": "FB-FZ-00044",
 "FB-FZ|Fuhrparkdokument_Privatfahrzeuge|Bonneville": "FB-FZ-00042",
+"FB-FZ|Fuhrparkdokument_Privatfahrzeuge|Born": "FB-FZ-00053",
 "FB-FZ|Fuhrparkdokument_Privatfahrzeuge|Camper": "FB-FZ-00036",
 "FB-FZ|Fuhrparkdokument_Privatfahrzeuge|Campervan": "FB-FZ-00040",
 "FB-FZ|Fuhrparkdokument_Privatfahrzeuge|Charger": "FB-FZ-00049",
@@ -2749,7 +2750,7 @@
 "FB-V|turmverein": "FB-V-00015",
 "FB-V|tv firbrook 1848": "FB-V-00001"
 },
-"stand": "2026-12-25",
+"stand": "2026-12-26",
 "zaehler": {
 "FB-A": 238,
 "FB-AC": 40,
@@ -2760,7 +2761,7 @@
 "FB-EZ": 2,
 "FB-F": 56,
 "FB-FK": 9,
-"FB-FZ": 52,
+"FB-FZ": 53,
 "FB-G": 34,
 "FB-H": 158,
 "FB-K": 408,

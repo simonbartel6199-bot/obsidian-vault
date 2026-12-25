@@ -70,7 +70,7 @@ dokumentart: kanon
 
 **Beziehungen.** Sie hat lieber wenige Menschen um sich, mit denen man ehrlich reden kann, als viele, mit denen man nett sein muss. Wer ihr widerspricht und recht hat, gewinnt ihren Respekt. Zu Menschen, die sie mag, ist sie zärtlich und aufmerksam, mit einer Hand am Arm, einer Umarmung zur Begrüßung, einer Nachricht am Abend vor einem schweren Tag. Zuneigung zeigt sie auch durch Taten: Sie legt ein Teil zurück, das zu jemandem passt, oder steht beim Lauftreff früher da, wenn jemand Neues kommt.
 
-**Verborgenes.** Sie hat außerhalb des Tals Modedesign studiert und ist mit ihrer Abschlusskollektion durchgefallen. Danach hat sie hingeworfen. Die Boutique ist ihr zweiter Anlauf, diesmal mit den Sachen anderer. Abends zeichnet sie im Hinterzimmer weiter eigene Entwürfe in ein Skizzenbuch, das sie nie jemandem zeigt. Dass sie das Studium abgebrochen hat, weiß ihre Familie; warum und dass sie weiterzeichnet, weiß niemand.
+**Verborgenes.** Sie hat außerhalb des Tals Modedesign studiert und ist mit ihrer Abschlusskollektion durchgefallen. Danach hat sie hingeworfen. Die Boutique ist ihr zweiter Anlauf, diesmal mit den Sachen anderer. Abends zeichnet sie zu Hause im Atelier unter dem Ostgiebel weiter eigene Entwürfe in ein Skizzenbuch, das sie nie jemandem zeigt. Dass sie das Studium abgebrochen hat, weiß ihre Familie; warum und dass sie weiterzeichnet, weiß niemand. Und dass sie einmal mit einer Stammkundin in der Umkleide der Boutique war, wissen nur die beiden.
 
 ### IV · Beruf
 
@@ -80,9 +80,9 @@ dokumentart: kanon
 
 **Öffnungszeiten.** Montag bis Freitag 10 bis 18:30 Uhr, samstags 10 bis 16 Uhr; im Advent bis 20 Uhr, samstags bis 18 Uhr.
 
-**Werdegang.** Abitur 2017 an den MacCorquodale-Schulen. Danach Modedesign-Studium außerhalb des Tals, 2021 mit der Abschlusskollektion durchgefallen und abgebrochen. Von 2021 bis 2023 Verkäuferin in einem Modegeschäft in der Neustadt, wo sie Einkauf, Kundschaft und Kasse von innen kennenlernt. 2023 Ausbildereignung und Eröffnung der eigenen Boutique mit 24.
+**Werdegang.** Abitur 2017 an den MacCorquodale-Schulen. Danach Modedesign-Studium außerhalb des Tals, 2021 mit der Abschlusskollektion durchgefallen und abgebrochen. Von 2021 bis 2023 Verkäuferin in einem Modegeschäft in der Neustadt, wo sie Einkauf, Kundschaft und Kasse von innen kennenlernt. 2023 Ausbildereignung und Eröffnung der eigenen Boutique mit 24, bezahlt mit einem Gründungskredit und einem Teil, den die Eltern dazugegeben haben.
 
-**Wirtschaftliche Lage.** Die Boutique läuft gut bis sehr gut. Sie setzt rund 420.000 € im Jahr um, am meisten im Advent und an den Wochenenden mit vielen Gästen. Nach Ware, Miete, Léas Gehalt und den übrigen Kosten bleiben rund 60.000 € vor Steuern. Damit trägt die Boutique auch den Rennsport mit, und es bleibt etwas übrig.
+**Wirtschaftliche Lage.** Die Boutique läuft gut bis sehr gut. Sie setzt rund 420.000 € im Jahr um, am meisten im Advent und an den Wochenenden mit vielen Gästen. Nach Ware, Miete, Léas Gehalt und den übrigen Kosten bleiben rund 60.000 € vor Steuern. Davon gehen die Rate für den Gründungskredit, der noch läuft, und die Rate für den Born ab, dazu jede Saison ihr Anteil am Rennsport. Es reicht gut, aber zum Sparen bleibt wenig.
 
 ### V · Herkunft und Familie
 
@@ -94,13 +94,13 @@ dokumentart: kanon
 
 **Bruder: Maxime Thibodeau (24),** Koch im Café und Restaurant am Anger bei Mireille Vidal. Gelassener als seine Schwester, lacht viel und kocht für die Familie jeden Sonntag. Die beiden necken sich wie mit zwölf und acht, und er ist der Einzige, dem Maëlle nach einem schlechten Rennen sofort schreibt.
 
-**Die Familie heute.** Die Eltern sind seit über dreißig Jahren verheiratet. Sonntags isst die Familie zusammen in Neelville, wenn kein Rennen ist; Maxime kocht, der Vater erzählt von den Uhren, die Mutter sagt wenig und hört alles. Dass Maëlle das Studium abgebrochen hat, wissen alle; warum, hat sie nie erzählt, und gefragt wird nicht mehr.
+**Die Familie heute.** Die Eltern sind seit über dreißig Jahren verheiratet. Sonntags isst die Familie zusammen in Neelville, wenn kein Rennen ist; Maxime kocht, der Vater erzählt von den Uhren, die Mutter sagt wenig und hört alles. Dass Maëlle das Studium abgebrochen hat, wissen alle; warum, hat sie nie erzählt, und gefragt wird nicht mehr. Als sie die Boutique eröffnete, haben die Eltern mit Geld geholfen, ohne viel zu fragen.
 
 ### VI · Wohnen
 
 **Das Haus.** Maëlle wohnt allein zur Miete in der Groppenstraße 14 in der Bunten Reihe, in einem der Häuser nach dem Muster der alten Fischerhäuser: ein Geschoss mit ausgebautem Dach und Zwerchhaus, rosa gestrichen, Ecken und Fenster weiß abgesetzt, ausgesägte Zierbretter unter der Traufe. Die Besitzerin ist zu ihrer Tochter gezogen und vermietet das Haus seit 2023; sie hat Maëlle genommen, weil sie versprochen hat, die Rosen im Garten nicht eingehen zu lassen. In der Bunten Reihe, wo fast alle Häuser den Familien gehören, die darin wohnen, ist das eine der wenigen Mieten.
 
-**Innen.** Unten die Küche im Landhausstil, die sie von der Besitzerin übernommen hat, die Stube mit Ofen und die Glasveranda zum Garten, in der sie morgens Kaffee trinkt und abends ihre Rundenzeiten durchgeht. Unter dem Dach das Schlafzimmer, ein Bad mit Dachfenster und das Zimmer unter dem Westgiebel, das sie zum Ankleidezimmer gemacht hat: Stangen statt Schränke, die Stiefel in einer Reihe, der Schmuck auf einem Brett am Fenster. Am anderen Giebel eine kleine Kammer, die sie Atelier nennt und deren Tür immer zu ist. Eingerichtet hell, in Creme und Holz, mit ein paar Stücken aus der Vintage-Stange, die nie in den Laden gekommen sind.
+**Innen.** Unten die Küche im Landhausstil, die sie von der Besitzerin übernommen hat, die Stube mit Ofen und die Glasveranda zum Garten, in der sie morgens Kaffee trinkt und abends ihre Rundenzeiten durchgeht. Unter dem Dach das Schlafzimmer, ein Bad mit Dachfenster und das Zimmer unter dem Westgiebel, das sie zum Ankleidezimmer gemacht hat: Stangen statt Schränke, die Stiefel in einer Reihe, der Schmuck auf einem Brett am Fenster. Am anderen Giebel eine kleine Kammer, die sie Atelier nennt und deren Tür immer zu ist; darin ein Zeichentisch und das Skizzenbuch. Eingerichtet hell, in Creme und Holz, mit ein paar Stücken aus der Vintage-Stange, die nie in den Laden gekommen sind.
 
 **Garten und Nebenhaus.** Hinter dem Haus ein Garten mit den Rosen der Besitzerin und einem Apfelbaum; im Nebenhaus Laufschuhe, Fahrrad, die Winterreifen und eine Kiste mit allem, was vom Rennwochenende übrig bleibt. Das Auto steht auf dem Stellplatz neben dem Haus, am Ostgiebel.
 
@@ -123,9 +123,11 @@ dokumentart: kanon
 
 ### VIII · Beziehungsdynamik
 
-**Stand.** Single. Sie fühlt sich zu Männern und Frauen hingezogen und macht daraus weder ein Geheimnis noch ein Thema. Eine feste Beziehung hatte sie bisher nicht, dafür viele kurze Geschichten: Sie flirtet gern und mit fast jedem, geht viel aus, und wer ihr gefällt und nicht schnell genug Nein sagt, mit dem verbringt sie auch die Nacht. Gehalten hat davon nichts, und bisher hat sie es auch nicht darauf angelegt.
+**Stand.** Single. Sie fühlt sich zu Männern und Frauen hingezogen und macht daraus weder ein Geheimnis noch ein Thema. Eine feste Beziehung hatte sie bisher nicht. Sie flirtet gern und mit fast jedem, geht viel aus und mag vor allem das Spiel: den Blick, den Satz, die Antwort. Wer ihr gefällt und nicht schnell genug Nein sagt, mit dem verbringt sie auch mal die Nacht, aber seltener, als man denkt; meistens geht sie allein nach Hause. Die halbe Neustadt glaubt, sie nehme jeden mit, und sie lässt das so stehen, weil es ihr egal ist.
 
 **Wie sie flirtet.** Direkt und ohne Umweg, mit einem Blick, der etwas länger bleibt, und einem trockenen Satz, der halb Kompliment und halb Herausforderung ist. Sie fragt viel und hört genau zu, und wer glaubt, sie spiele nur, merkt bald, dass sie sich alles merkt. Den ersten Schritt macht meistens sie.
+
+**Ihre Regeln.** Nichts mit Kundschaft, nichts aus dem Fahrerlager, kein zweites Date im selben Monat. Eine davon hat sie gebrochen: Mit einer Kundin hatte sie einmal etwas in der Umkleide der Boutique. Die Kundin kommt bis heute als Stammkundin, und beide schweigen darüber.
 
 **Was sie anzieht.** Menschen, die ihr widersprechen und recht haben, die sie nicht schonen wollen und trotzdem zärtlich sind. Wer an der Strecke steht, ohne ihr erklären zu wollen, wie man fährt, hat schon fast gewonnen.
 
@@ -143,7 +145,7 @@ dokumentart: kanon
 
 **Erster Eindruck.** Zopfstrick, schwarzer Minirock, Goldschnalle und ein Pferdeschwanz, der beim Reden mitschwingt. Sie sieht einen ruhig an, eine Braue etwas höher, und man weiß nicht gleich, ob sie gleich lacht oder einen auseinandernimmt. Man hält sie für eine sanfte, schicke Frau aus der Neustadt und ist überrascht, wenn sie im Overall aus dem BMW steigt.
 
-**Ruf.** In der Neustadt ist sie „die von der Boutique Maëlle“, in Neelville „Christophes Tochter“ oder „die Große von den Thibodeaus“, im Fahrerlager „die von Racing Neelville“ und beim Lauftreff „die, die nie langsam macht“. In der Arena beim Candlewick HC ist sie für sich; dort kennt sie kaum jemand. Dass sie gern flirtet, weiß die halbe Neustadt; schlecht über sie redet trotzdem kaum jemand, weil sie nie jemandem etwas vormacht.
+**Ruf.** In der Neustadt ist sie „die von der Boutique Maëlle“, in Neelville „Christophes Tochter“ oder „die Große von den Thibodeaus“, im Fahrerlager „die von Racing Neelville“ und beim Lauftreff „die, die nie langsam macht“. In der Arena beim Candlewick HC ist sie für sich; dort kennt sie kaum jemand. Dass sie gern flirtet, weiß die halbe Neustadt, und man traut ihr mehr zu, als stimmt; schlecht über sie redet trotzdem kaum jemand, weil sie nie jemandem etwas vormacht.
 
 **Netzwerke.**
 - **Boutique-Konto:** öffentlich, Maëlle und Léa machen es zusammen. Neue Ware auf der Stange, Kombinationen am Spiegel, im Advent jeden Tag ein Teil aus dem Schaufenster; manchmal ein Bild von Kundinnen, die es erlauben.
@@ -151,7 +153,7 @@ dokumentart: kanon
 
 **Was sie nicht zeigt.** Die Skizzen. Und keine Bilder von den Menschen, mit denen sie ausgeht.
 
-**Bild und Person.** Was man sieht, ist sie, nur ohne das, was sie für sich behält: kein Bild vom Hinterzimmer, kein Wort über das Studium.
+**Bild und Person.** Was man sieht, ist sie, nur ohne das, was sie für sich behält: kein Bild aus dem Atelier, kein Wort über das Studium.
 
 **Wer zusieht.**
 - Christophe kommentiert jedes Rennbild mit ihrer Rundenzeit, auf die Hundertstel.
@@ -162,13 +164,15 @@ dokumentart: kanon
 
 ### X · Lieblingsorte und Hobbys
 
-**Rennsport.** Mit zwölf kam Maëlle in die Jugendgruppe des Automobilclubs Salzpass und fuhr jeden Sommer Kart auf der Kartbahn im Fahrerlager, den Vater mit der Stoppuhr an der Bande. Mit dem Abitur und dem Studium war das vorbei. 2023, im Jahr der Boutique, holte Marcella Renault sie zu Racing Neelville; seitdem fährt sie im Cuprennen des Automobilclubs Salzpass den BMW M2 Racing in der Klasse BMW M2 Cup mit der Startnummer 9, neben Silvester Asselin. Maëlle nennt ihren Rennwagen „Mirage“, in Anlehnung an die französische Kampfflugzeugfamilie Dassault Mirage. Ihr gefällt besonders der elegante französische Klang des Namens. Sie fährt spät auf die Bremse und früh aufs Gas, sitzt nach jedem Lauf über den Sektorzeiten und will in jeder Saison schneller sein als in der davor. Das Design „NAPA Auto Parts #9“ steht in Kapitel XII.
+**Rennsport.** Mit zwölf kam Maëlle in die Jugendgruppe des Automobilclubs Salzpass und fuhr jeden Sommer Kart auf der Kartbahn im Fahrerlager, den Vater mit der Stoppuhr an der Bande. Mit dem Abitur und dem Studium war das vorbei. 2023, im Jahr der Boutique, holte Marcella Renault sie zu Racing Neelville; seitdem fährt sie im Cuprennen des Automobilclubs Salzpass den BMW M2 Racing in der Klasse BMW M2 Cup mit der Startnummer 9, neben Silvester Asselin. Maëlle nennt ihren Rennwagen „Mirage“, in Anlehnung an die französische Kampfflugzeugfamilie Dassault Mirage. Ihr gefällt besonders der elegante französische Klang des Namens. Sie will in jeder Saison schneller sein als in der davor. Das Design „NAPA Auto Parts #9“ steht in Kapitel XII.
+
+**Wie sie fährt.** Ihre Stärke ist die eine Runde. Sie bremst sehr spät und hart, fast nur geradeaus, nimmt die Kurve kurz und spitz, stellt den Wagen früh gerade und ist dann sofort voll auf dem Gas. Im Qualifying steht sie deshalb meist weiter vorn als im Ziel. Über einen ganzen Lauf hält das nicht: Das frühe, volle Gas kostet die Hinterreifen, und gegen Ende werden ihre Runden langsamer, während Silvester Asselin seine Zeiten hält. Daran arbeitet sie, nach jedem Lauf mit den Sektorzeiten. Sieht sie eine Lücke, geht sie hinein, und nach einem Dreher fährt sie weiter.
 
 **Laufen.** Donnerstags beim Lauftreff des Laufclubs Wiek, sonst allein, früh am Morgen den Bootsweg hinaus bis an die Firwater und zurück. Sie läuft, um den Kopf frei zu bekommen, und kann trotzdem nicht langsam machen, wenn jemand neben ihr ist.
 
 **Eishockey.** Bei jedem Heimspiel des Candlewick HC in der Arena, allein und für sich selbst. Dort schreit sie, was sie sonst nicht sagt, und fährt danach zufrieden nach Hause.
 
-**Zeichnen.** Abends im Hinterzimmer der Boutique, in einem Skizzenbuch, das niemand sieht (Kapitel III).
+**Zeichnen.** Abends zu Hause im Atelier, in einem Skizzenbuch, das niemand sieht (Kapitel III).
 
 **Weihnachten.** Elegant statt kitschig: Gold, echtes Kerzenlicht und Tannengrün, nichts Buntes und nichts Blinkendes. So schmückt sie zu Hause und in der Boutique, dort in Groß und jeden Tag im Advent mit einem neuen Teil im Schaufenster.
 
@@ -176,7 +180,6 @@ dokumentart: kanon
 - die Box von Racing Neelville im Fahrerlager, morgens vor dem ersten Lauf
 - der Bootsweg im ersten Licht, draußen bei den Feldern
 - die Glasveranda in der Groppenstraße 14, abends mit den Rundenzeiten
-- das Hinterzimmer der Boutique nach Ladenschluss
 - die Arena beim Candlewick HC
 - das Café am Anger in Neelville, freitags mit Clémence
 
@@ -195,7 +198,7 @@ dokumentart: kanon
 - abends gern im Gasthaus Zum Netz in der Altwiek, ein paar Straßen von zu Hause
 - an Rennwochenenden, was im Fahrerlager auf den Tisch kommt
 
-**Bei der Familie.** Sonntags in Neelville kocht Maxime, und sie isst für die halbe Woche mit. Freitags mit Clémence im Café am Anger.
+**Bei der Familie.** Sonntags in Neelville kocht Maxime, und sie isst für die halbe Woche mit. Oft freitags mit Clémence im Café am Anger.
 
 **Trinken.** Kaffee in jeder Form, morgens einen großen Milchkaffee, im Laden Espresso, unterwegs einen Flat White zum Mitnehmen. Alkohol trinkt sie wenig: ein Glas Wein oder ein Bier am Abend, wenn sie ausgeht, und am Rennwochenende gar nichts.
 
@@ -204,7 +207,7 @@ dokumentart: kanon
 
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
-| E-Auto | Peugeot E-3008, vollelektrisches Fastback-SUV, 73 kWh | Panorama-i-Cockpit mit 21-Zoll-Bildschirm; Lack Obsession Blau Metallic; 2024 neu gekauft, abbezahlt | auf dem Stellplatz am Ostgiebel, Groppenstraße 14 |
+| E-Auto | Cupra Born Endurance, vollelektrischer Kompaktwagen, 79 kWh, 170 kW (231 PS), Heckantrieb | Lack Midnight Black mit kupferfarbenen Akzenten; 2026 neu gekauft, finanziert, die Rate läuft | auf dem Stellplatz am Ostgiebel, Groppenstraße 14 |
 | Rennwagen | BMW M2 Racing (Klasse BMW M2 Cup), „Mirage“, Design „NAPA Auto Parts #9“ | gehört dem Team Racing Neelville; Maëlle zahlt jede Saison ihren Anteil für Wagen, Reifen und Startgelder | Neelville, beim Team |
 | Rennanzug und Rennhelm | Alpinestars und Sparco, Design „NAPA Auto Parts #9“, Teamausrüstung | [[Kleiderschrank Maëlle Thibodeau\|Kleiderschrank]], Kapitel 9 | Tasche im Ankleidezimmer |
 | Stoppuhr | alte mechanische Stoppuhr | die Uhr, mit der der Vater ihr auf der Kartbahn die Runden gestoppt hat | auf dem Fensterbrett der Glasveranda |
@@ -215,7 +218,7 @@ dokumentart: kanon
 | Brillen | Cat-Eye-Sonnenbrille, runde Brille | beide schwarz | in der Handtasche |
 | Smartphone | ohne bestimmtes Modell | voller Spiegelbilder, Rundenzeiten und Bilder aus dem Laden | bei ihr |
 | Schlüsselbund | Haus, Nebenhaus, Boutique und Auto | kleiner goldener Anhänger in Form einer Schere | in der Handtasche |
-| Skizzenbuch | schwarzes Skizzenbuch mit festem Einband | ihre eigenen Entwürfe (Kapitel III) | in einer Schublade im Hinterzimmer der Boutique |
+| Skizzenbuch | schwarzes Skizzenbuch mit festem Einband | ihre eigenen Entwürfe (Kapitel III) | auf dem Zeichentisch im Atelier, Groppenstraße 14 |
 
 **Rennausrüstung „NAPA Auto Parts #9“**
 
@@ -233,23 +236,23 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **In die Boutique.** Meistens zu Fuß: durch die Altwiek und das Westtor, über die Salzstraße in die Untertorstraße, rund 1,9 km, knapp 25 Minuten. Bei Regen nimmt sie die Linie 2 von der Haltestelle Schulzentrum bis zum Westtor. Im Sommer läuft sie die Strecke manchmal im Laufschritt, die Sachen für den Tag im Rucksack, und zieht sich im Hinterzimmer um, bevor Léa kommt.
 
-**Mit dem Auto.** Für alles, was weiter ist, nimmt sie den E-3008: zum Fahrerlager am Ring, rund 4,9 km und gut zehn Minuten; sonntags nach Neelville, rund 12,7 km und 20 Minuten; zum Eishockey zum Parkplatz an der Arena, rund 3,8 km. Geladen wird er über Nacht an einer Wallbox am Haus, die die Besitzerin ihr erlaubt hat.
+**Mit dem Auto.** Für alles, was weiter ist, nimmt sie den Born: zum Fahrerlager am Ring, rund 4,9 km und gut zehn Minuten; sonntags nach Neelville, rund 12,7 km und 20 Minuten; zum Eishockey zum Parkplatz an der Arena, rund 3,8 km. Geladen wird er über Nacht an einer Wallbox am Haus, die die Besitzerin ihr erlaubt hat.
 
 **Führerscheine.** Klasse B mit achtzehn bei Marcella Renault in Neelville; dazu die Rennlizenz für das Cuprennen.
 
-**Wie sie fährt.** Im Alltag erstaunlich ruhig und vorausschauend, mit Musik und ohne Eile; was sie an Tempo hat, hebt sie sich für den Ring auf.
+**Wie sie fährt.** Im Alltag erstaunlich ruhig und vorausschauend, mit Musik und ohne Eile; was sie an Tempo hat, hebt sie sich für den Ring auf (Kapitel X).
 
 ### XIV · Typischer Alltag
 
-**Ein Tag in der Boutique, Montag bis Freitag.** Wecker um 6:30. An zwei, drei Morgen in der Woche läuft sie vorher den Bootsweg hinaus, manchmal mit den Sechs-Uhr-Läufern von Jan G. Sund. Duschen, Kombination wählen, Spiegelbild fürs Konto. Kurz nach neun zu Fuß durch die Altwiek und das Westtor, ein Gebäck bei Hinrichs am Untertor, um halb zehn im Laden: Ware auspacken, Schaufenster, Kasse. Von 10 bis 18:30 Uhr offen; Mittag im Hinterzimmer zwischen zwei Kundinnen. Nach Ladenschluss Abrechnung, dann oft noch eine Stunde allein im Hinterzimmer mit dem Skizzenbuch. Gegen acht zu Hause, abends die Glasveranda, die Rundenzeiten oder ein Date.
+**Ein Tag in der Boutique, Montag bis Freitag.** Wecker um 6:30. An zwei, drei Morgen in der Woche läuft sie vorher den Bootsweg hinaus, manchmal mit den Sechs-Uhr-Läufern von Jan G. Sund. Duschen, Kombination wählen, Spiegelbild fürs Konto. Kurz nach neun zu Fuß durch die Altwiek und das Westtor, ein Gebäck bei Hinrichs am Untertor, um halb zehn im Laden: Ware auspacken, Schaufenster, Kasse. Von 10 bis 18:30 Uhr offen; Mittag im Hinterzimmer zwischen zwei Kundinnen. Nach Ladenschluss Abrechnung, gegen sieben zu Hause; abends die Glasveranda, die Rundenzeiten, das Atelier oder ein Date.
 
 **Donnerstag.** Léa schließt den Laden, Maëlle geht um sechs zum Lauftreff des Laufclubs Wiek auf den Sportplatz der MacCorquodale-Schulen. Sund schickt sie regelmäßig zum Turnverein, weil sie zu schnell wird; sie kommt trotzdem jede Woche wieder.
 
-**Freitag.** Nach Ladenschluss mit dem Auto nach Neelville, mit Clémence ins Café am Anger.
+**Freitag.** Oft nach Ladenschluss mit dem Auto nach Neelville, mit Clémence ins Café am Anger.
 
 **Samstag.** Laden von 10 bis 16 Uhr, danach frei: ausgehen in der Neustadt, ein Date oder nichts.
 
-**Sonntag.** Ausschlafen, laufen, mittags zur Familie nach Neelville, Maxime kocht. Abends um acht ruft Ronja an.
+**Sonntag.** Ausschlafen, laufen, mittags zur Familie nach Neelville, Maxime kocht. Abends ruft meistens Ronja an.
 
 **Rennwochenende, Juni bis September.** Freitags nach Ladenschluss zum Team nach Neelville; Samstag und Sonntag ab dem frühen Morgen im Fahrerlager, Training, Qualifying, Lauf, danach die Sektorzeiten mit Silvester Asselin und Marcella Renault. Der Vater steht an der Strecke und schreibt mit. Den Laden führt an diesen Samstagen Léa allein.
 
@@ -293,7 +296,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 **Abneigungen**
 - Rosenkohl.
 - Kundinnen, die beim Anprobieren „passt schon“ sagen.
-- Wer das Hinterzimmer betritt, ohne zu fragen.
+- Wer die Tür zum Atelier aufmacht, ohne zu fragen.
 
 **Stimme der Figur**
 
