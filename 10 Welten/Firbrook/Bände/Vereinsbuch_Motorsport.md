@@ -30,7 +30,7 @@ dokumentart: kanon
 | **Strecke** | Glenhaven Ring – Circuit Isabeau Fitz-Néel, **5,8 km**; der Club trägt die Strecke und hält **51 %** der Glenhaven Ring GmbH |
 | **Präsidentin** | **Brynn Duval** (54) |
 | **Rennleiter** | **Vito McGrath** (51), bei allen Rennen des Clubs |
-| **Fahrercoach** | **Simon Bartel** (27), für Formelserie und Cuprennen, seit Oktober 2026 |
+| **Fahrercoach** | **Simon Bartel** (27), für Formelserie und Cuprennen, für alle, die es in Anspruch nehmen wollen, seit Oktober 2026 |
 | **Serien des Clubs** | Formelserie, Tourenwagen und Cuprennen mit je drei Läufen im Sommer, die Firestone GT Series mit vier Läufen, ein historisches Rennen, im Winter die Eis- und Schneerennen (Rennkalender) |
 | **Jugend** | rund **30** ab 12 Jahren, Kart auf der Kartbahn im Fahrerlager |
 

@@ -16,10 +16,9 @@ dokumentart: kanon
 | Feld | Angabe |
 |---|---|
 | **Name** | Maëlle Thibodeau |
-| **Rufname** | Maëlle |
 | **Geburtsdatum** | 17. Mai 1998 (28) |
 | **Körpergröße** | 1,70 m |
-| **Wohnort** | Fischerwiek, Groppenstraße 14 (Bunte Reihe), zur Miete ([[Hausbuch_Groppenstrasse_14\|Hausbuch Groppenstraße 14]]) |
+| **Wohnort** | Fischerwiek, Groppenstraße 14 (Bunte Reihe), zur Miete |
 | **Beruf und Arbeitgeber** | Inhaberin der Boutique Maëlle, Untertorstraße 18, Neustadt |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | fährt im Cuprennen des Automobilclubs Salzpass einen BMW M2 Racing in der Klasse BMW M2 Cup für Racing Neelville, Startnummer 9; Fan des Candlewick HC; läuft donnerstags beim Lauftreff des Laufclubs Wiek mit |
@@ -116,6 +115,7 @@ dokumentart: kanon
 **Bekanntschaften**
 - **Marcella Renault (58)**, Teamchefin von Racing Neelville und ihre frühere Fahrlehrerin, bei der sie mit achtzehn den Führerschein gemacht hat
 - **Silvester Asselin (41)**, ihr Teamkollege; sie vergleichen nach jedem Lauf die Rundenzeiten, und meistens ist er gleichmäßiger und sie schneller
+- **Simon Bartel (27)**, Fahrercoach des Clubs; sie kennt ihn von der Boxenmauer, sein Coaching nimmt sie nicht in Anspruch
 - **Jan G. Sund**, der den Lauftreff des Laufclubs Wiek donnerstags anführt
 - **Léa Fortin (23)**, ihre Angestellte
 
@@ -206,8 +206,7 @@ dokumentart: kanon
 |---|---|---|---|
 | E-Auto | Peugeot E-3008, vollelektrisches Fastback-SUV, 73 kWh | Panorama-i-Cockpit mit 21-Zoll-Bildschirm; Lack Obsession Blau Metallic; 2024 neu gekauft, abbezahlt | auf dem Stellplatz am Ostgiebel, Groppenstraße 14 |
 | Rennwagen | BMW M2 Racing (Klasse BMW M2 Cup), „Mirage“, Design „NAPA Auto Parts #9“ | gehört dem Team Racing Neelville; Maëlle zahlt jede Saison ihren Anteil für Wagen, Reifen und Startgelder | Neelville, beim Team |
-| Rennanzug | Alpinestars, Design „NAPA Auto Parts #9“, taillierter Schnitt | Royalblau, Weiß und Gelb; dazu Handschuhe und Rennschuhe von Alpinestars | in einer Tasche im Ankleidezimmer |
-| Rennhelm | Sparco, Integralhelm mit Carbonschale, Design „NAPA Auto Parts #9“ | Blau, Weiß, Gelb | in der Helmtasche neben dem Rennanzug |
+| Rennanzug und Rennhelm | Alpinestars und Sparco, Design „NAPA Auto Parts #9“, Teamausrüstung | [[Kleiderschrank Maëlle Thibodeau\|Kleiderschrank]], Kapitel 9 | Tasche im Ankleidezimmer |
 | Stoppuhr | alte mechanische Stoppuhr | die Uhr, mit der der Vater ihr auf der Kartbahn die Runden gestoppt hat | auf dem Fensterbrett der Glasveranda |
 | Sportuhr | Garmin, Gehäuse in Sand, Armband mit fliederfarbener Innenseite | zeichnet jeden Lauf auf | am Handgelenk |
 | Laufschuh | Asics, türkis | | im Nebenhaus |
@@ -226,9 +225,7 @@ Bilder und Skripte: Vault, `99 Anhänge/Firbrook/Figuren/Maëlle Thibodeau/Renna
 
 **Rennwagen.** BMW M2 Coupé „Mirage“ in Rennausführung mit Frontsplitter aus Carbon, großen Lufteinlässen, schwarzer Doppelniere, Heckflügel auf Schwanenhalsstützen und Dachantenne. Grundfarbe Weiß. Motorhaube, Dach und ein breites Band über die ganze Flanke royalblau, das Band oben und unten von gelben Streifen eingefasst; ein zweites blaues Band mit gelber Kante läuft knapp über dem Schweller. Auf der Tür das große NAPA-Sechseck, daneben die Startnummer **9** in Blau mit gelber und weißer Kontur; die 9 auch auf dem Dach. Auf der Motorhaube das NAPA-Sechseck in voller Breite. Am hinteren Seitenteil „AUTO PARTS“ in Blau, darunter auf einem dunklen Feld LLumar, Coca-Cola und prime (Amazon), am Schweller BMW-Emblem mit „M Motorsport“. BMW-Emblem an der C-Säule, Goodyear auf dem vorderen Kotflügel, Sunoco unten am vorderen Stoßfänger. Schwarze Felgen mit roten Bremssätteln, Goodyear-Eagle-Slicks mit gelber Flankenschrift.
 
-**Rennanzug.** Einteiliger Overall von Alpinestars, tailliert geschnitten (Sternlogo auf beiden Schulterpassen, auf dem Gürtel, auf Handschuhen und Schuhen). Oberkörper und Außenseiten royalblau, Brustmitte, Flanken und die Vorderseite der Beine weiß, getrennt durch gelbe Bögen, die von den Schultern bis zu den Knöcheln laufen. Schulterpassen weiß mit gelbem Rand. Auf der Brust das große NAPA-Sechseck, darunter „AUTO PARTS“ in Weiß; links BMW-Emblem und „M Motorsport“, rechts LLumar, Coca-Cola und prime. Marineblauer Gürtel mit Alpinestars-Stern und gelber **9**. Auf beiden Ärmeln von oben nach unten NAPA, LLumar, Coca-Cola, prime, Goodyear, Sunoco. Auf beiden Unterschenkeln „AUTO PARTS“ senkrecht in Weiß und das NAPA-Sechseck über dem Knöchel. Rücken (Designkonzept): BMW-Emblem im Nacken, „M Motorsport“, großes NAPA-Sechseck, „AUTO PARTS“ und die 9 in Gelb. Handschuhe royalblau mit weißen Fingern und Stulpen, Rennschuhe royalblau mit weißer Ferse.
-
-**Rennhelm.** Sparco-Integralhelm mit blauer Carbonstruktur unter dem Klarlack und Belüftungsschlitzen oben. Grundton Royalblau, darüber geschwungene weiße und gelbe Bänder, die wie Pfeile von vorn nach hinten laufen; Kinnteil gelb. BMW-Emblem auf der Stirn, darunter „sparco“ in Weiß. Auf der schwarzen Visierblende die drei M-Streifen mit „M Motorsport“. An der Seite das NAPA-Sechseck, „AUTO PARTS“ und die **9** in Blau mit gelber Kontur; hinten NAPA, „AUTO PARTS“ und die 9. Visier dunkel getönt, auf dem Fahrerbild rot-violett verspiegelt.
+Rennanzug und Rennhelm: [[Kleiderschrank Maëlle Thibodeau|Kleiderschrank]], Kapitel 9.
 
 ### XIII · Fortbewegung
 

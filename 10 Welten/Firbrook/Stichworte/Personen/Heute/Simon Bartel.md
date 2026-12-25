@@ -16,7 +16,7 @@ team: ["FBM Racing", "Firglen Racing"]
 eltern: ["[[Monique Bartel]]", "[[Damien Bartel]]"]
 geschwister: ["[[Esme Bartel]]"]
 grosseltern: ["[[Gérald Bartel]]", "[[Isabel Bartel]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Klosterbrunn", "Vollprofil_Tristan_Gallant", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Klosterbrunn", "Vollprofil_Maelle_Thibodeau", "Vollprofil_Tristan_Gallant", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -36,6 +36,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alles Weitere im Vollprofil
 - fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel
 - fährt die weiße Valvoline-Corvette, 2027 seine erste GT3-Saison; daneben weiter Tourenwagen bei Firglen Racing; siehe Vollprofil Simon Bartel
+- Fahrercoach des Clubs; sie kennt ihn von der Boxenmauer, sein Coaching nimmt sie nicht in Anspruch
 - (Vollprofil) ist sein engster Freund
 - Die beiden kennen sich seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen
 - Im Schuppen am Mönchsufer spielen sie Popsongs als Metal-Cover, Simon am Schlagzeug, Tristan an Gitarre oder Bass, und je kitschiger das Original, desto besser
@@ -54,5 +55,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
 - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]
+- [[Vollprofil_Maelle_Thibodeau#VII · Freunde]]
 - [[Vollprofil_Tristan_Gallant#VII · Freunde]]
 - [[Vollprofil_Simon_Bartel|Vollprofil]]

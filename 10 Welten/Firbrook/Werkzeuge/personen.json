@@ -38887,7 +38887,7 @@
    "Vollprofil Maëlle Thibodeau",
    "VII · Freunde"
   ],
-  "zeile": 112,
+  "zeile": 111,
   "art": "prosa"
  },
  {
@@ -38901,7 +38901,7 @@
    "Vollprofil Maëlle Thibodeau",
    "VII · Freunde"
   ],
-  "zeile": 114,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -38915,7 +38915,7 @@
    "Vollprofil Maëlle Thibodeau",
    "VII · Freunde"
   ],
-  "zeile": 117,
+  "zeile": 116,
   "art": "prosa"
  },
  {
@@ -38923,6 +38923,20 @@
   "alter": 41,
   "rolle": "",
   "text": "ihr Teamkollege; sie vergleichen nach jedem Lauf die Rundenzeiten, und meistens ist er gleichmäßiger und sie schneller",
+  "band": "Vollprofil_Maelle_Thibodeau",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Maëlle Thibodeau",
+   "VII · Freunde"
+  ],
+  "zeile": 117,
+  "art": "prosa"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "",
+  "text": "Fahrercoach des Clubs; sie kennt ihn von der Boxenmauer, sein Coaching nimmt sie nicht in Anspruch",
   "band": "Vollprofil_Maelle_Thibodeau",
   "abschnitt": "VII · Freunde",
   "kopf": [

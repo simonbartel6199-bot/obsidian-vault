@@ -65,7 +65,7 @@ dokumentart: kanon
 | Justine ↔ Tristan | vorhanden | Nachbarn, Gartentor, Nuka |
 | Tristan ↔ Rhiannon | vorhanden | die Hunde, Skijöring, Kyle |
 | Esme → Maëlle | vorhanden | Esme kauft in der Boutique ein |
-| Simon ↔ Maëlle | lose | beide fahren am Ring, aber in verschiedenen Serien und nicht unbedingt am selben Wochenende |
+| Simon ↔ Maëlle | lose | beide am Ring; Simon steht als Coach an der Boxenmauer der Cuprennen, Maëlle nimmt sein Coaching nicht in Anspruch |
 | Justine ↔ Rhiannon | lose | Bekanntschaft aus dem Café |
 | Maëlle ↔ Rhiannon | lose | sehen sich im Café |
 | Esme ↔ Rhiannon | lose | leise über Frédérique MacRae |
@@ -152,7 +152,7 @@ dokumentart: kanon
 
 ### Lose
 
-- **Simon ↔ Maëlle** — beide fahren am Ring, in verschiedenen Serien; man kennt sich vom Fahrerlager, wenn die Termine zusammenfallen.
+- **Simon ↔ Maëlle** — beide fahren am Ring, in verschiedenen Serien; an den Wochenenden der Cuprennen steht Simon als Coach an der Boxenmauer. Maëlle nimmt sein Coaching nicht in Anspruch, ihre Sektoren nimmt sie selbst auseinander; man grüßt sich im Fahrerlager.
 - **Justine ↔ Rhiannon** — Rhiannon trinkt nach dem Markt ihren Kaffee im Café Justine; man kennt sich von der Theke.
 - **Maëlle ↔ Rhiannon** — sehen sich im Café Justine, ein Nicken, manchmal ein Satz.
 - **Esme ↔ Rhiannon** — leise über Frédérique MacRae, die beide tätowiert hat; dass Esme und Frédérique etwas miteinander haben, weiß Rhiannon vom Hörensagen.

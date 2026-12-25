@@ -357,6 +357,18 @@ Weiß mit schwarzem Unterbrustband, Bustier mit gekreuzten dünnen Trägern. Kle
 **8 · VII · q · SPORT-CROPTOP WEISS**  
 Weiß, kurzes figurnahes Top mit Rundhals und Ringerrücken, Funktionsstoff. Kleines Logo in Orange auf der Brust.
 
+## 9 · Rennausrüstung
+
+*Teamausrüstung von Racing Neelville. Sie liegt bei Maëlle zu Hause; Bilder und Skripte: `99 Anhänge/Firbrook/Figuren/Maëlle Thibodeau/Rennausruestung/`.*
+
+**9 · a · RENNANZUG RACING NEELVILLE #9**
+Einteiliger Overall von Alpinestars, tailliert geschnitten (Sternlogo auf beiden Schulterpassen, auf dem Gürtel, auf Handschuhen und Schuhen). Oberkörper und Außenseiten royalblau, Brustmitte, Flanken und die Vorderseite der Beine weiß, getrennt durch gelbe Bögen, die von den Schultern bis zu den Knöcheln laufen. Schulterpassen weiß mit gelbem Rand. Auf der Brust das große NAPA-Sechseck, darunter „AUTO PARTS“ in Weiß; links BMW-Emblem und „M Motorsport“, rechts LLumar, Coca-Cola und prime. Marineblauer Gürtel mit Alpinestars-Stern und gelber **9**. Auf beiden Ärmeln von oben nach unten NAPA, LLumar, Coca-Cola, prime, Goodyear, Sunoco. Auf beiden Unterschenkeln „AUTO PARTS“ senkrecht in Weiß und das NAPA-Sechseck über dem Knöchel. Rücken (Designkonzept): BMW-Emblem im Nacken, „M Motorsport“, großes NAPA-Sechseck, „AUTO PARTS“ und die 9 in Gelb. Handschuhe royalblau mit weißen Fingern und Stulpen, Rennschuhe royalblau mit weißer Ferse.
+*Marke: Alpinestars · in einer Tasche im Ankleidezimmer, Groppenstraße 14*
+
+**9 · b · RENNHELM RACING NEELVILLE #9**
+Sparco-Integralhelm mit blauer Carbonstruktur unter dem Klarlack und Belüftungsschlitzen oben. Grundton Royalblau, darüber geschwungene weiße und gelbe Bänder, die wie Pfeile von vorn nach hinten laufen; Kinnteil gelb. BMW-Emblem auf der Stirn, darunter „sparco“ in Weiß. Auf der schwarzen Visierblende die drei M-Streifen mit „M Motorsport“. An der Seite das NAPA-Sechseck, „AUTO PARTS“ und die **9** in Blau mit gelber Kontur; hinten NAPA, „AUTO PARTS“ und die 9. Visier dunkel getönt, auf dem Fahrerbild rot-violett verspiegelt.
+*Marke: Sparco · in der Helmtasche neben dem Rennanzug*
+
 ---
 
 *Grundlage: 71 Bilder (davon 20 zum Laufen, 14.12.2026). Ausgewertet wurden 45 Kleidungsstücke, 6 Paar Schuhe, 11 Accessoires, 7 Frisuren und 2 Tattoos. Nicht mitgezählt: die mitabgebildete Kleidung und die Accessoires der Models, etwa das gestreifte Oberteil im Frisuren-Tutorial, die Fußkettchen am Sneaker, die Sonnenbrille und die Ohrringe beim lockeren Pferdeschwanz; bei den Laufsachen die Oberteile, Socken und Schuhe der Models und die Handys in den Taschen. Die Platzierung der Tattoos ist aus den Bildern nicht ablesbar und wurde festgelegt.*
