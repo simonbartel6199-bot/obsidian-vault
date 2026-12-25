@@ -112,6 +112,11 @@ Verhältnis nach außen.**
 | 11 | Kultur und Traditionen | Pflicht |
 | 12 | Kennzeichnung und Erscheinungsbild | Pflicht |
 | 13 | Verhältnis zu anderen Organisationen | Pflicht |
+| 14 | Übungskalender | Zusatz, wenn die Organisation regelmäßig übt |
+
+**Kapitel 14 ist ein Zusatz.** Es gehört in den Band, wenn die Organisation feste Übungs- oder
+Ausbildungsdienste hat (Feuerwehr, Rettungsdienst, Bergwacht, Technisches Hilfswerk). Weil es
+am Ende steht, verschiebt es keine Verweise.
 
 **Nachträge werden als Buchstabenkapitel eingeschoben** — 5a hinter 5 —, damit bestehende
 Verweise gültig bleiben.
@@ -426,6 +431,38 @@ mitbenutzt, wer bei Beschaffungen bevorzugt wird. Das knüpft an Kapitel 1 an.
 
 ---
 
+## 16a · Kapitel 14 · Übungskalender *(Zusatz)*
+
+**Umfang:** 5.000 bis 10.000 Zeichen.
+
+**Zweck:** jeder Übungsdienst eines Zeitraums mit Tag, Zeit, Ort und Inhalt, damit eine
+Geschichte weiß, was an einem bestimmten Abend auf der Wache los ist.
+
+**Pflichtfragen:**
+- Für welchen Zeitraum gilt der Kalender?
+- Nach welchen Formeln liegen die Dienste? (Die Formeln stehen in Kapitel 11, der Kalender wendet sie an.)
+- Was gilt an Feiertagen und in den Ferien?
+- Wer leitet eine Übung, und woran entscheidet sich das?
+- Was wird an jedem Termin geübt, und wo?
+
+**Der Kopf** ist ein Absatz mit dem Zeitraum, dem Verweis auf die Formeln in Kapitel 11, der
+Feiertagsregel und der Regel, wer leitet.
+
+**Die Tabelle** hat je Dienst eine Zeile: Datum · Tag · Dienst · Zeit · Ort · Übung. Den Ort
+schreibt man so, wie er im Gebäudeführer oder im Gebietsband heißt. Bei Übungen mit
+Fachberatern steht der Fachberater mit in der Spalte Übung.
+
+**Abweichungen von der Formel**, etwa eine Jahreshauptübung an einem anderen Samstag, stehen
+mit Grund im Ausnahmenregister.
+
+**Der Zeitraum** reicht vom Erzählstand bis zum Ende des folgenden Kalenderjahrs. Bevor die
+Geschichte ihn erreicht, wird der Kalender fortgeschrieben.
+
+**Ins Terminregister** kommt nur der Rahmen mit Verweis auf dieses Kapitel, nicht jeder
+einzelne Abend.
+
+---
+
 ## 17 · Was nicht in den Organisationsband gehört
 
 | Nicht hier | Sondern |
@@ -437,6 +474,7 @@ mitbenutzt, wer bei Beschaffungen bevorzugt wird. Das knüpft an Kapitel 1 an.
 | Beschreibung des Ortes, in dem die Organisation liegt | Gebietsband |
 | Einsatz- und Fallzahlen | Zahlenregister |
 | Ereignisse aus Geschichten | Chronik |
+| Ablauf einer einzelnen Übung als Szene | Geschichte und Chronik |
 
 ---
 
@@ -475,6 +513,7 @@ Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
 - [ ] Ist beschrieben, woran man Funktionen erkennt?
 - [ ] Greift eine der beiden Auslagerungsschwellen für die Profile?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
+- [ ] Gibt es feste Übungsdienste? Wenn ja: Hat der Übungskalender Zeitraum, Formeln aus Kapitel 11, Feiertagsregel und Leitung, und stehen Abweichungen im Ausnahmenregister?
 - [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt ein Kapitel über seiner Spanne, gehört alles hinein?
 - [ ] Haben Personal, Standorte und Sprechstunden die Form aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Hat die Organisation ihren Eintrag im Erzeuger der Organisationen?
