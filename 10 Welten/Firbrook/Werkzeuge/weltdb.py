@@ -606,7 +606,7 @@ def bauen(still=False):
         return k_ in strassen or ohne_ in strassen or k_ in sr_strassen or k_ in adr_strassen or \
             bool(re.search(r"(straße|gasse|weg|allee)$", k_)) or bool(re.search(r"Adresse:?\**:?\s*$", davor))
     adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b(?![,.]\d)(?!\s*(?:km|m\b|m²|ha|%))")
-    personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: -len(x[0]))
+    personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: (-len(x[0]), x))
     wohnwort = re.compile(r"\b(wohnt|wohnen|wohnte|lebt|leben|Wohnort|zur Miete|Cottage|Dachwohnung|Wohnung)\b")
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?[,.*]")
     for nr_, band, anker, ebene, von, bis, text in abschn:
@@ -644,7 +644,7 @@ def bauen(still=False):
     import unicodedata
     falt = lambda x: unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
     orte = sorted(((a_, i) for a_, i in aliase if dinge.get(i, (0, ""))[1] in ("hof", "dorf", "teilgebiet", "viertel", "bauwerk") and len(a_) >= 6),
-                  key=lambda x: -len(x[0]))
+                  key=lambda x: (-len(x[0]), x))
     pers_falt = {falt(a_): j for a_, j in personen_namen}
     hat_wohnung = {v for v, art, z, q in bez if art == "wohnt_in"}
     for nr_, band, anker, ebene, von, bis, text in abschn:
@@ -669,7 +669,7 @@ def bauen(still=False):
             bez.append((i, "hat_adresse", j, "Stichwortnotiz"))
     # Wohnen nach dem Buch der Menschen: genaue Wohnung über einem benannten Betrieb → wohnt_in Betrieb (mit dessen Adresse);
     # wer keinen genauen Wohnort hat, wohnt im Viertel oder Ort seines Abschnitts (## Viertel / ## Dorf), ohne Adresse
-    betr = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art == "betrieb"), key=lambda x: -len(x[0]))
+    betr = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art == "betrieb"), key=lambda x: (-len(x[0]), x))
     adresse_von = {}
     for i, k_, w in eig:
         if k_ == "adresse" and dinge.get(i, (0, ""))[1] == "betrieb": adresse_von.setdefault(i, w)
@@ -762,7 +762,7 @@ def bauen(still=False):
                 bez.append((wer, "wohnt_in" if dinge[ziel][1] == "hof" else "wohnt_in_viertel", ziel, band)); hat_w.add(wer)
     # Kurzprofile, Steckbrief (Simon, 25.12.2026): Adresse im Wohnort („Villa Kurstraße 5“, „**Lavendelweg 9**“) → wohnt_in;
     # Zuordnung („Senaras Vater“, „Sohn von Séarlas O'Halloran“, „Ehefrau von …“) → Familie; Beziehungsstatus „mit X zusammen“ → Partner
-    adressen = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art == "adresse"), key=lambda x: -len(x[0]))
+    adressen = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art == "adresse"), key=lambda x: (-len(x[0]), x))
     hat_adr = {v for v, art, z, q in bez if art == "wohnt_in"}
     schon_f = {(v, art, z) for v, art, z, q in bez}
     REL = {"vater": "eltern", "mutter": "eltern", "großvater": "großeltern", "großmutter": "großeltern", "sohn": "kind", "tochter": "kind",
@@ -987,7 +987,7 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
                 angestellt = re.search(r"(?i)angestellt|mitarbeit|kellner|aushilf|lehrling|azubi|auszubild|verkäufer|bedienung|gesell", vor[-30:])
                 bez.append((pi, "arbeitet_bei" if angestellt else "fuehrt" if FUEHRT.search(vor) or rest.find("**" + pn) < 25 else "arbeitet_bei", i, band))
     # Personeneinträge „**Name (Alter), Rolle**“: Rolle nennt einen Betrieb → arbeitet_bei / fuehrt
-    namen = sorted(gefunden.items(), key=lambda x: -len(x[0])); fest_angestellt = set()
+    namen = sorted(gefunden.items(), key=lambda x: (-len(x[0]), x)); fest_angestellt = set()
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?) \(\d+\),\s*([^*]+)\*\*")
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(datei)[:-3]
@@ -1287,7 +1287,7 @@ def _kapitel_besetzung(kap):
 def geschichte_lesen(ding, aliase, eig, bez, dinge, K):
     personen = {a: i for a, i in aliase if i.startswith("FB-P")}
     orte = sorted(((a, i) for a, i in aliase if dinge.get(i, (0, ""))[1] in ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer")
-                   and len(a) >= 6 and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a)), key=lambda x: -len(x[0]))
+                   and len(a) >= 6 and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a)), key=lambda x: (-len(x[0]), x))
     def leute(text, bes, i=None):
         out = []
         for t in re.split(r",|;| und |\(", re.sub(r"\*\([^)]*\)\*|\)", "", text)):
@@ -1457,10 +1457,23 @@ def oeffentlich_lesen(ding, aliase, eig, bez, dinge, K):
         if v:
             bez.append((v, "vorsitz_von", i, band)); bez.append((v, "mitglied_von", i, band))
     namen = sorted(((a_, i) for a_, i in set(aliase) if dinge.get(i, (0, ""))[1] in ON_ARTEN and len(a_) >= 4
-                    and not re.fullmatch(r"(fb|st|dk|dv)-[a-z]*-?\d+", a_)), key=lambda x: -len(x[0]))
-    def finden(t):
+                    and not re.fullmatch(r"(fb|st|dk|dv)-[a-z]*-?\d+", a_)), key=lambda x: (-len(x[0]), x[0], x[1]))
+    # Ein Name für mehrere Dinge („Rathaus“ in Glenhaven und Neelville): das Ding, dessen Name den Ort des Abschnitts trägt
+    # (Abschnitt „3.2 · Neelville“ → „Rathaus (Neelville)“), sonst das erste; feste Reihenfolge (25.12.2026)
+    _mehr = {}
+    for a_, i in namen: _mehr.setdefault(a_, []).append(i)
+    def _wahl(a_, i, wo):
+        ids = _mehr[a_]
+        if len(ids) < 2: return i
+        ort = [i_ for i_ in ids if wo and any(w.lower() in dinge[i_][2].lower() for w in re.findall(r"[A-ZÄÖÜ][\wäöüß'-]{3,}", wo))]
+        return (ort or ids)[0]
+    def finden(t, wo=None):
+        wo = wo or anker
         kl = re.sub(r"\*\*|\[\[[^|\]]*\||\]\]|\[\[", "", t).lower(); out = []; belegt = []
         for a_, i in namen:
+            if i != _mehr[a_][0]: continue
+            i = _wahl(a_, i, wo)
+            if a_ not in kl: continue   # schneller Vorfilter, Ergebnis gleich
             for m in re.finditer(r"(?<![\wäöüß])" + re.escape(a_) + r"(?![\wäöüß])", kl):
                 if any(m.start() < e and m.end() > b for b, e in belegt): continue
                 belegt.append((m.start(), m.end()))
@@ -1507,10 +1520,10 @@ def oeffentlich_lesen(ding, aliase, eig, bez, dinge, K):
     for a_, (titel, ank) in titel_von.items():
         if a_ in mit_feld: continue
         eig.append((a_, "feld:text", " ".join(zeilen_von[a_])[:600]))
-        for i in finden(titel + " " + " ".join(zeilen_von[a_])): bez.append((i, "beteiligt_an", a_, f"{band}#{ank}"))
+        for i in finden(titel + " " + " ".join(zeilen_von[a_]), ank): bez.append((i, "beteiligt_an", a_, f"{band}#{ank}"))
         st = re.split(r"\s+(↔|→)\s+", re.sub(r"\s*\(.*?\)", "", titel))
         for k in range(1, len(st) - 1, 2):
-            li, re_ = finden(st[k - 1]), finden(st[k + 1])
+            li, re_ = finden(st[k - 1], ank), finden(st[k + 1], ank)
             if li and re_: bezuege.append((a_, li[-1], re_[0], st[k], titel, f"{band}#{ank}"))
     return bezuege
 
@@ -1660,7 +1673,7 @@ def _jahre(t):
 
 def zeitleiste_lesen(ding, aliase, eig, bez, dinge, K):
     namen = sorted(((a_, i) for a_, i in aliase if len(a_) >= 6 and not i.startswith(("FB-T", "FB-A", "FB-C", "FB-NA", "FB-K"))
-                    and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a_)), key=lambda x: -len(x[0]))
+                    and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a_)), key=lambda x: (-len(x[0]), x))
     drin = False
     for z in _lies(os.path.join(B, "Geschichtsbuch.md")).split("\n"):
         if z.startswith("## "): drin = z.startswith("## Zeitleiste"); continue
@@ -2796,6 +2809,7 @@ def _ort_aufloesen(ort, orte, lagen, einzel):
     for a, b in ORT_ERSATZ.items(): kl = re.sub(r"(?<![\w-])" + re.escape(a) + r"(?![\w])", b, kl)
     treffer = []
     for a, i in orte:
+        if a not in kl: continue   # Vorfilter, gleiches Ergebnis
         mm = re.search(r"(?<![\w-])" + re.escape(a) + r"(?![\w])", kl)
         if mm and not any(p <= mm.start() < q for p, q, _ in treffer): treffer.append((mm.start(), mm.end(), i))
     treffer.sort()   # der erste Name ist der genaueste („Blandovikastraße 3, Glenhaven“ → die Adresse)
@@ -2820,7 +2834,7 @@ def erzaehlstand_lesen(aliase, dinge, lage_zeilen, K):
     personen = {a: i for a, i in aliase if i.startswith("FB-P")}
     arten = ("bauwerk", "straße", "platz", "viertel", "teilgebiet", "dorf", "hof", "betrieb", "adresse", "gewässer", "raum", "organisation")
     orte = sorted(((a, i) for a, i in set(aliase) if dinge.get(i, (0, ""))[1] in arten and len(a) >= 4
-                   and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a)), key=lambda x: -len(x[0]))
+                   and not re.fullmatch(r"(fb|st|dk)-[a-z]*-?\d+", a)), key=lambda x: (-len(x[0]), x))
     einzel = {a: i for a, i in aliase}
     summe = {}
     for i, x, y, _ in lage_zeilen: summe.setdefault(i, []).append((x, y))
@@ -3420,11 +3434,12 @@ def sprechstunden_lesen(dinge, eig):
 def oeffnung_lesen(aliase, dinge, eig, bez):
     """Öffnungszeiten aus den Bänden und Vollprofilen: [(id, name, regeln_json, text, band, anker)]."""
     namen = sorted(((a, i) for a, i in set(aliase) if dinge.get(i, (0, ""))[1] in OE_ARTEN and len(a) >= 5
-                    and not re.fullmatch(r"(fb|st|dk|dv|bs)-[a-z]*-?\d+", a)), key=lambda x: -len(x[0]))
+                    and not re.fullmatch(r"(fb|st|dk|dv|bs)-[a-z]*-?\d+", a)), key=lambda x: (-len(x[0]), x))
     eng = [(a, i) for a, i in namen if dinge[i][1] in ("betrieb", "fest", "veranstaltung", "raum", "verein")]
     def name_in(t, liste=None, genau=False):
         kl = t.lower(); best = None
         for a, i in (liste or namen):
+            if a not in kl: continue   # Vorfilter, gleiches Ergebnis
             m = re.search(r"(?<![\w-])" + re.escape(a) + r"(?![\w])", kl)
             # genau (Überschrift): „Weihnachtsmarkt am Ring“ ist nicht der Weihnachtsmarkt der Stadt
             if m and genau and re.match(r"\s+(am|an der|an den|auf der|auf dem|im|in der|vom|von der|beim|bei der)\b", kl[m.end():]): continue
@@ -3865,7 +3880,7 @@ def _sr_nummer(strassen_sr, hausnummern, st, h, r=40):
         r = re.match(r"^(\d+)[–-](\d+)$", str(n)); z = re.match(r"^\d+", h)
         return bool(r and z and int(r[1]) <= int(z[0]) <= int(r[2]))
     for x, y, n, s_ in hausnummern:
-        if gleich(n) and s_ and s_.lower() == k: return (x, y, "zugeordnet")
+        if s_ and s_.lower() == k and gleich(n): return (x, y, "zugeordnet")   # Straße zuerst prüfen (schneller, gleiches Ergebnis)
     verl = next((v["verlauf"] for n, v in strassen_sr.items() if n.lower() == k), None)
     if not verl: return None
     best = None
@@ -3911,8 +3926,9 @@ def im_text(text, arten=None):
     db = verbindung(); klein = text.lower(); out = []; belegt = []
     sql = "select a.name, a.id from alias a join ding d on d.id=a.id where length(a.name) >= 4"
     if arten: sql += " and d.art in (%s)" % ",".join("?" * len(arten))
-    for name, i in sorted(db.execute(sql, list(arten or [])), key=lambda x: -len(x[0])):
+    for name, i in sorted((tuple(r) for r in db.execute(sql, list(arten or []))), key=lambda x: (-len(x[0]), x)):
         if re.fullmatch(r"fb-[a-z]+-\d+", name): continue
+        if name not in klein: continue   # Vorfilter, gleiches Ergebnis
         for m in re.finditer(r"(?<![\w-])" + re.escape(name) + r"(?![\w])", klein):   # nicht als Ende eines Bindestrichworts („Aubry-Ring“)
             if any(a <= m.start() < b for a, b in belegt): continue
             belegt.append((m.start(), m.end())); out.append((name, i)); break
@@ -4408,6 +4424,8 @@ def selbst():
         # nur lebende Nachträge melden; historische Träger ohne Personenband bleiben gezählt (Simon, 25.12.2026)
         na = db.execute("select group_concat(name, ', '), sum(nachtrag_lebend) from name where nachtrag_lebend > 0").fetchone()
         if na and na[1]: H(T, f"{na[1]} lebende Träger ohne Personeneintrag in der Datenbank ({na[0]}; `python3 namen.py nachtrag-liste`)")
+        # Menschen mit Alter im Text („Denis Gallant (55)“), die die Datenbank nicht als Person kennt (Simon, 25.12.2026)
+        for n_, wo_ in personen_ohne_eintrag(db): H(T, f"„{n_}“ steht mit Alter in {wo_}, die Datenbank kennt keine Person dieses Namens")
     except Exception as e:
         F("2 Werkzeuge", f"Namen nicht geprüft ({e})")
 
@@ -4513,6 +4531,28 @@ def selbst():
             H(T, f"{band}: „{txt_[:80]}“ ({plan}) – dieses Maß steht nicht im Buch")
     # Hinweise, die eine Zeile des Ausnahmenregisters deckt, entfallen (Simon, 25.12.2026: zwei Orlas, „Option 2“)
     return [x for x in out if x[0] != "H" or not gedeckt(x[2])]
+
+
+def personen_ohne_eintrag(db=None):
+    """Namen der Form „Vorname Nachname (Alter)“ in Bänden und Erzählgrundlagen, die keine Person der Datenbank sind:
+    [(Name, Bände)]. Vor dem Namen stehende Wörter („Wehrführer Leif Ohrt“) werden abgestreift; gemeldet wird nur, was mit
+    einem Vornamen des Namensvorrats beginnt (Mannschaften wie „IK Skarvik“ nicht)."""
+    db = db or verbindung()
+    pers = {n.lower() for (n,) in db.execute("select name from ding where art='person'")} | \
+           {a.lower() for (a,) in db.execute("select a.name from alias a join ding d on d.id=a.id where d.art='person'")}
+    vor = {n for (n,) in db.execute("select name from name where rolle like 'vorname%' or rolle like 'doppelvorname%'")}
+    rx = re.compile(r"(?<![\w])((?:[A-ZÄÖÜÉ][\wäöüéèáíóúñçÁÉÍÓÚ'’-]+ ){1,4}[A-ZÄÖÜÉ][\wäöüéèáíóúñç'’-]+) \((\d{1,3}|\*\d{4})\)")
+    fund = {}
+    for f in sorted(glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md"))):
+        band = os.path.basename(f)[:-3]
+        if band.startswith(("Vorbild", "Namensregister", "Ausnahmenregister")): continue
+        for m in rx.finditer(_lies(f).replace("**", "")):
+            w = m[1].split()
+            kand = [" ".join(w[k:]) for k in range(len(w) - 1)]   # längster zuerst, mindestens zwei Wörter
+            if any(k.lower() in pers or re.sub(r"^(Dr|Prof)\. ", "", k).lower() in pers for k in kand): continue
+            name = next((k for k in kand if k.split()[0] in vor), None)
+            if name: fund.setdefault(name, []).append(band)
+    return [(n, ", ".join(sorted(set(b)))) for n, b in sorted(fund.items())]
 
 
 def selbst_bericht(pfad=None):

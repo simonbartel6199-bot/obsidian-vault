@@ -93,9 +93,14 @@ def _datenbank():
 def lauf(nur=None, neu=False):
     """→ [(name, 'gleich' | 'neu geschrieben' | 'ABWEICHUNG' | 'ohne Erwartung', diff)]"""
     erg = []
-    for name, fn in faelle():
-        if nur and nur not in name: continue
-        ist = fn(); ziel = os.path.join(HIER, "erwartet", name + ".txt")
+    alle = [(n_, f_) for n_, f_ in faelle() if not nur or nur in n_]
+    # Fälle mit eigenem Prozess laufen nebeneinander (so viele wie Kerne), die übrigen danach; Ergebnis gleich (25.12.2026)
+    from concurrent.futures import ThreadPoolExecutor
+    getrennt = [x for x in alle if x[0] not in ("testfall_gedeckt", "testfall_datenbank")]
+    with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
+        fertig = dict(zip([n_ for n_, _ in getrennt], ex.map(lambda x: x[1](), getrennt)))
+    for name, fn in alle:
+        ist = fertig[name] if name in fertig else fn(); ziel = os.path.join(HIER, "erwartet", name + ".txt")
         if neu:
             open(ziel, "w", encoding="utf-8").write(ist); erg.append((name, "neu geschrieben", "")); continue
         if not os.path.exists(ziel):
