@@ -45,6 +45,15 @@ Notizen mit dem Tag `handgepflegt` überschreibt das Skript nicht.
 
 **Personen-IDs:** `personen_ids.json` nie von Hand umnummerieren und keine Einträge löschen; eine ID gehört für immer zu ihrer Person.
 
+## Pflege von selbst (25.12.2026)
+
+Simon: „Alles neue und alles was sich ändert soll automatisch angepasst werden in der Datenbank“.
+
+- **`pflege.py`** – ein Befehl für alles nach einer Änderung: `menschen.py schreiben`, `alle_notizen.sh`, `weltdb.py bauen`, `selbst`, `pruefen`, `entwuerfe.py liste`; Bericht `00 Inbox/Datenbank Firbrook.md` (was angepasst wurde, was anzusehen ist; wird gelöscht, wenn nichts anzusehen ist). Läuft als **GitHub Action** `.github/workflows/weltdatenbank.yml` nach jedem Push, der etwas in Firbrook ändert (außer Stichworten, Hub, Grafiken), und committet das Ergebnis; ein Konflikt mit einem neueren Push wird beim nächsten Lauf nachgeholt.
+- **`menschen.py`** (`pruefen`, `schreiben`, `stand`) – hält Viertel- und Ortsbände mit den Büchern der Menschen im Gleichschritt: neue Person → Zeile in der Personentabelle des Kapitels Menschen (mit der Teilgebietsbezeichnung des Bands); gestrichene Person → Zeile fällt weg; Alter in Tabelle und Kapitel 9 („; **Name**, 43“) wie im Buch. Zählzeilen nach Simons eigener Zählung: nur die Änderung seit dem letzten Lauf (`menschen_stand.json`) wird nachgerechnet – Summe („: 98,“, „74 Benannte“, „**80 Benannte**“), Frauen und Männer (Vorname im Namensvorrat), Zahlwort des Teilgebiets („siebzehn im Kanalviertel“); „je elf …“ und Vornamen ohne Geschlecht kommen in den Bericht. Lücken von früher (Person im Buch, nicht in der Tabelle) werden gemeldet, nicht gefüllt.
+- **`person.py neu "Name" --alter --rolle --ort --teilgebiet --text [--betrieb] [--probe] [--trotzdem]`** – freigegebene Person in einem Schritt: Name prüfen (bricht ab, wenn er nicht passt), Eintrag im Buch der Menschen vor „*Kleine Geschäfte …*“ des Teilgebiets, mit `--betrieb` „; **Name**, Alter“ am Listenpunkt des Betriebs im Viertel- oder Ortsband, dann `menschen.py schreiben`, `alle_notizen.sh`, Selbstprüfung.
+- **`entwuerfe.py liste`** – Übersicht aller *(Entwurf)*- und *(… offen)*-Vermerke in Bänden, Erzählgrundlagen, Plänen (in Skripten nur Kommentarzeilen) und Garderobe nach `00 Inbox/Entwürfe Firbrook.md`; Zeilen, die die Kennzeichnung erklären, zählen nicht. **`entwuerfe.py freigeben <Datei> [--abschnitt "…"] [--probe]`** nimmt nach Simons Freigabe die Vermerke heraus.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

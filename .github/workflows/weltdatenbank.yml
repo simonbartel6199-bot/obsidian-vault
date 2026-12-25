@@ -1,0 +1,52 @@
+# Pflege der Weltdatenbank Firbrook nach jedem Push (Simon, 25.12.2026: „Alles neue und alles was sich ändert soll
+# automatisch angepasst werden in der Datenbank“).
+# Läuft, sobald sich etwas in Firbrook ändert (außer den erzeugten Notizen). Führt Werkzeuge/pflege.py aus:
+# Personentabellen und Zählzeilen nach den Büchern der Menschen, alle Stichwortnotizen, Namensregister, Kennungen,
+# Weltdatenbank, Selbstprüfung, Prüfung des Kanons, Übersicht der Entwürfe; Bericht in „00 Inbox/Datenbank Firbrook.md“.
+# Commits dieser Action lösen keine weitere Action aus (GITHUB_TOKEN).
+name: Weltdatenbank
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '10 Welten/Firbrook/**'
+      - '!10 Welten/Firbrook/Stichworte/**'
+      - '!10 Welten/Firbrook/Firbrook.md'
+      - '!10 Welten/Firbrook/Grafiken/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weltdatenbank
+  cancel-in-progress: false
+
+jobs:
+  pflegen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Pflege
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 "10 Welten/Firbrook/Werkzeuge/pflege.py"
+      - name: Ergebnis committen
+        run: |
+          git config user.name "Weltdatenbank"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -- '10 Welten/Firbrook/Werkzeuge/__pycache__' 2>/dev/null || true
+          git add -A -- '10 Welten/Firbrook' '00 Inbox'
+          if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+          git commit -m "Weltdatenbank: nach dem letzten Push nachgeführt"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main; then git push origin HEAD:main && exit 0
+            else git rebase --abort; echo "Konflikt mit einem neueren Push – der nächste Lauf holt es nach."; exit 0; fi
+            sleep 10
+          done
+          exit 1

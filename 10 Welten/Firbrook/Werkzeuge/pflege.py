@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Pflege nach jeder Änderung (Simon, 25.12.2026: „Alles neue und alles was sich ändert soll automatisch angepasst werden
+in der Datenbank“). Läuft nach jedem Push als GitHub Action (.github/workflows/weltdatenbank.yml) und von Hand mit
+`python3 pflege.py` im Ordner Werkzeuge.
+
+Reihenfolge:
+  1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
+  2. alle_notizen.sh         – Stichwortnotizen, Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
+  3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
+  4. entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox
+  5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde und was Simon ansehen sollte;
+     gibt es nichts anzusehen, wird der Bericht gelöscht.
+
+Geändert wird nur, was sich aus dem Kanon ableitet (Tabellen, Zahlen, Notizen, Register). Inhalte schreibt das Werkzeug
+nie; Widersprüche und Lücken stehen im Bericht.
+"""
+import datetime, os, re, subprocess, sys
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+VAULT = os.path.normpath(os.path.join(HIER, "..", "..", ".."))
+BERICHT = os.path.join(VAULT, "00 Inbox", "Datenbank Firbrook.md")
+
+
+def lauf(*cmd):
+    r = subprocess.run(list(cmd), cwd=HIER, capture_output=True, text=True)
+    return r.returncode, r.stdout + (("\n" + r.stderr) if r.returncode else "")
+
+
+def main():
+    py = sys.executable
+    _, m = lauf(py, "menschen.py", "schreiben")
+    geaendert = [z[len("geändert: "):] for z in m.split("\n") if z.startswith("geändert: ")]
+    offen_m = [z[len("offen: "):] for z in m.split("\n") if z.startswith("offen: ")]
+    rc, an = lauf("sh", "alle_notizen.sh")
+    fehler_lauf = [] if rc == 0 else ["alle_notizen.sh brach ab: " + an.strip().split("\n")[-1][:300]]
+    lauf(py, "weltdb.py", "bauen")
+    _, s = lauf(py, "weltdb.py", "selbst")
+    summe = next((z for z in s.split("\n") if re.match(r"^\d+ Fehler, \d+ Hinweise", z)), "")
+    befunde_s = [z[2:] for z in s.split("\n") if z.startswith("- ")]
+    _, p = lauf(py, "weltdb.py", "pruefen")
+    befunde_p = [z[2:] for z in p.split("\n") if z.startswith("- ")]
+    _, e = lauf(py, "entwuerfe.py", "liste")
+    print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
+    print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip())
+    ansehen = fehler_lauf + befunde_s + befunde_p + offen_m
+    if not ansehen and not geaendert:
+        if os.path.exists(BERICHT): os.remove(BERICHT)
+        return 0
+    z = ["---", "dokumentart: arbeit", "---", "# Datenbank Firbrook", "",
+         f"*Stand {datetime.date.today().isoformat()}. Erzeugt von `Werkzeuge/pflege.py` nach dem letzten Push. Arbeitsliste, kein Kanon. "
+         "Verschwindet von selbst, wenn nichts mehr anzusehen ist.*", "", f"**Selbstprüfung:** {summe or '—'} · **Prüfung des Kanons:** {len(befunde_p)} Befunde · "
+         f"**Entwürfe:** [[Entwürfe Firbrook]]", ""]
+    if ansehen:
+        z += ["## Bitte ansehen", ""] + [f"- {x}" for x in ansehen] + [""]
+    if geaendert:
+        z += ["## Automatisch angepasst", ""] + [f"- {x}" for x in geaendert] + [""]
+    neu = "\n".join(z) + "\n"
+    alt = open(BERICHT, encoding="utf-8").read() if os.path.exists(BERICHT) else ""
+    if re.sub(r"\*Stand \S+", "", alt) != re.sub(r"\*Stand \S+", "", neu) or geaendert:
+        os.makedirs(os.path.dirname(BERICHT), exist_ok=True)
+        with open(BERICHT, "w", encoding="utf-8") as f: f.write(neu)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
