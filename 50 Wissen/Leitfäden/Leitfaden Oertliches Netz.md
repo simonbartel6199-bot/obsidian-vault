@@ -70,10 +70,15 @@ im Menschenkapitel der Stadtteilbände sind seine Vormerkungen.
 
 ## 2 · Umfang
 
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
+
 | Ort | Richtwert |
 |---|---|
-| **kleiner Ort, zehn bis zwanzig Personen** | 50 bis 90 Zeilen |
-| **Hauptort, dreißig bis fünfzig Personen** | 110 bis 180 Zeilen |
+| **kleiner Ort, zehn bis zwanzig Personen** | 8.000 bis 12.000 Zeichen |
+| **Hauptort, dreißig bis fünfzig Personen** | 10.000 bis 18.000 Zeichen |
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Netz, das seine Verbindungen vollständig
+führt, ist fertig, auch wenn es darunter bleibt; es wird nicht gestreckt.
 
 **Richtwert: eine Zeile je Verbindung**, dazu die Konstellationen am Ende.
 
@@ -145,7 +150,7 @@ lässt sich suchen. Genau das geht in einem Fließtext verloren.
 Zeilen fassen lassen — eine Erbengemeinschaft, drei Betriebe an einer Straße, eine
 Familie über mehrere Teilgebiete, ein Streit mit mehreren Beteiligten.
 
-**Je Konstellation 5 bis 15 Zeilen:**
+**Je Konstellation 300 bis 1.100 Zeichen:**
 - Wer ist beteiligt?
 - Woran hängt es?
 - Wer weiß davon, wer nicht?
