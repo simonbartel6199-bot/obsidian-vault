@@ -1006,7 +1006,7 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 | 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Türen (Angel, Breite) | 2,4/6 (0,9) · 6,4/6 (0,9) | |
 |  | Wände dunkel · Steinflächen hell · Holz braun · Wendeltreppe und Eichentreppe als getrennte Rettungswege · Laubengänge mit Freitreppe und Stiege | Mitte **52** | Mitte **1,4** |
 
-*Räume im 6. und 7. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im 6. und 7. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Der Turm.** **14 × 12 m**, Stein bis **24 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **30 m**, First **ca. 40,5 m**. Ein spätgotischer Wohnturm, das Haus des Osbern, mit dem Rittersaal als ihrem Festraum.
 - **Stein:** grauer Kalkbruchstein in Lagen, die Ecken aus Quadern mit Randschlag. Gewände, Gesimse und Kragsteine aus warmgelbem Sandstein, ocker und rot gefasst, die Fugen mit weißem Fugenstrich. Über dem Rittersaal läuft ein Gurtgesims mit Kehle.
@@ -1185,7 +1185,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 9. Geschoss (31–34 m · Fachwerk · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 |  | Wände dunkel · Steinflächen hell · Holz braun · Wendeltreppe und Eichentreppe als getrennte Rettungswege · Laubengang mit Treppenhaus und Stiege | Mitte **52** | Mitte **1,4** |
 
-*Räume im 8. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im 8. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Der Turm.** **13 × 11 m**, Stein bis **28 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **34 m**, First **ca. 44 m**. Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen. Über dem Hof zeigt er drei Erker übereinander, dazu zwei bunte Fachwerkgiebel.
 - **Stein:** grauer Kalkbruchstein in Lagen mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Über jedem zweiten Geschoss ein Gurtgesims.
@@ -1341,7 +1341,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 7. Geschoss (29–32 m · Fachwerk) | Türen (Angel, Breite) | 3,2/10,8 (1,6) | |
 |  | Wände dunkel · Steinflächen hell · Holz braun · modern nur Bad und WC (hellblau) · Wendeltreppe im Treppenturm und Eichentreppe als getrennte Rettungswege · Höhen ab Erdgeschoss, 0,9 m über dem Hof | Mitte **52** | Mitte **1,4** |
 
-*Räume im 4. Obergeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im 4. Obergeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Der Turm.** **12 × 12 m**, Stein bis **26 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **32 m**, First **ca. 41 m**. Hier wohnt der Kastellan, der Verwalter der Burg, mit seiner Familie: Conor MacQuarrie (*1981), ein Urenkel des Kastellans Gordon MacQuarrie, seine Frau Aisling (*1983), Lehrerin an der Grundschule Unterstadt, und ihre Kinder Orla (*2014) und Senan (*2017). Die Wohnung reicht über alle Geschosse. Die Räume sind historisch eingerichtet; die Küche hat den Stand um 1900, nur Bad und WC sind modern.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst.
@@ -1465,7 +1465,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Küchentechnik, Bäder, WC (hellblau) · Höhen ab Erdgeschoss, 1,0 m über dem Hof | Mitte **50** | Mitte **1,4** |
 
-*Räume im 3. und 4. Obergeschoss und im 6. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im 3. und 4. Obergeschoss und im 6. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Der Turm.** **14 × 11 m**, Stein bis **25 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **31 m**, First **ca. 41,5 m**. Unten liegt die alte Burgküche, das Herz der Burg, darüber die Backstube und die Kochschule. Höher liegen **vier** Gästezimmer, ein Salon und unter dem Dach die Brautsuite, über den Gang nahe an Festsaal und Trauzimmer.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Am Westsüdwestgiebel tritt der breite Schornsteinzug der Küche als Mauervorlage aus Quadern bis über den First.
@@ -1711,7 +1711,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Küche, WC und Aufzug (hellblau) · Höhen ab Erdgeschoss | Mitte **52** | Mitte **1,4** |
 
-*Räume im 2. Obergeschoss und im 6. und 7. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im 2. Obergeschoss und im 6. und 7. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Der Turm.** **13 × 11 m**, Stein bis **21 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **27 m**, First **ca. 37 m**. Er ist der Weihnachtsturm der Burg: In **fünf** Steingeschossen zeigt er Weihnacht auf der Burg, je Geschoss ein Thema. Ganz oben liegt ein Turmcafé mit Blick über die Stadt und auf den Bergfried.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst.
@@ -1780,7 +1780,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 - **Personal:** ein Raum für Personal und Lager am Flur, mit Spinden, einem Tisch und einem Regal für Vorräte.
 - **Aufzug:** Er bringt auch die Waren von unten herauf.
 
-**7. Geschoss, 24–27 m · Turmcafé Zum Stern, Fachwerk.** *(Name aus dem Plan, Entwurf)*
+**7. Geschoss, 24–27 m · Turmcafé Zum Stern, Fachwerk.**
 
 | Bauteil | Ausführung |
 |---|---|
@@ -1826,7 +1826,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Dach | Schiff 12–21 m · Turm 22–32 m | Mitte **5** | Mitte **−3,4** |
 |  | Wände dunkel · Stein hell · Holz braun · Höhen ab Kapellenboden | Mitte **48** | Mitte **1,4** |
 
-*Räume auf der Empore mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume auf der Empore mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Der Bau.** Ein spätgotischer Saal von **16 × 10 m** mit einem runden Chorturm von Ø **8 m** im Norden; der Turm steht zur Hälfte im Schiff und birgt den Chor in seinem Erdgeschoss. Zusammen ist die Kapelle **ca. 19,5 m** lang. Traufe **12 m**, First **ca. 21 m**, der Turm mit seinem Kegelhelm **ca. 32 m**. Sie ist der Raum für Gottesdienste der Burg, für kirchliche Trauungen und Taufen, und zeigt auf der Empore den Kirchenschatz.
 - **Mauerwerk:** grauer Kalkbruchstein mit Eckquadern, alle Gewände, Gesimse, Strebepfeiler und das Maßwerk aus warmgelbem Sandstein.
@@ -1994,7 +1994,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Türen (Angel, Breite) | 4,6/2,25 (0,8) · 8,4/2,25 (0,8) · 4,2/4,2 (0,9) · 9/6,9 (0,9) | |
 |  | Wände dunkel · Holz braun · modern (hellblau): Küche, Bäder, WC, Aufzug · Höhen ab Erdgeschoss | Mitte **70** | Mitte **3,4** |
 
-*Räume im Erdgeschoss und 2. Obergeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im Erdgeschoss und 2. Obergeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Grundsatz.** Außen ist das Haus ganz original: Mauern, Fachwerk, Dach und Fenster. Innen wurde es **2024–2025** saniert. Dabei blieben die alten Wände, Gewölbe, bemalten Balkendecken, Steingewände und der Kachelofen erhalten. Technik und Einrichtung sind dagegen auf dem neuesten Stand: hell, klar und bequem, zwischen dem alten Stein und Holz.
 
@@ -2095,7 +2095,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Dachgeschoss (9–13 m · Wohnung · Gang) | Türen (Angel, Breite) | 6,6/4,6 (0,9) · 7,3/7 (0,8) · 1,6/15 (1,2) · 6/6,4 (0,9) · 3,4/10,6 (0,9) · 6,6/10,6 (0,9) | |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Bäder und WC (hellblau) | Mitte **48** | Mitte **1,4** |
 
-*Räume im Dachgeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
+*Räume im Dachgeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026).*
 
 **Grundsatz.** Hier wohnen die Burgherren, die Familie **von Eporedor**, Nachfahren des Fürstenhauses des Eporedorix: Alwyn, Gwyneth und ihre Tochter Bethan. Das Haus ist historisch, und die Burgherren erhalten so viel wie möglich: Mauern, Decken, Böden, Kamine, Malereien, Fenster und Türen sind aus der Bauzeit. Zeitgemäß sind nur Einrichtung und Möbel. Sie stammen aus den Jahren um **1996 bis 2001**, sind also nicht neu, aber auch nicht alt, solide und wohnlich. Bäder und WC sind modern.
 
