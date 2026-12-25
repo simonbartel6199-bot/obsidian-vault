@@ -2825,6 +2825,38 @@ def geburtstage():
     return _GEB
 
 
+def welttag():
+    """Erzählstand der Welt: der späteste Tag aus Chronik und Kapitelüberschriften der Geschichten, mindestens heute."""
+    tage = [dt.date.today()]
+    for f in sorted(glob.glob(os.path.join(WELT, "Erzählgrundlagen", "Chronik_*.md"))) + sorted(glob.glob(os.path.join(WELT, "Geschichten", "*", "Kapitel *.md"))):
+        for m in re.finditer(r"(?:^\| \w\w |^## \w+, )(\d{1,2})\.(?:(\d{1,2})\.| (" + "|".join(_MONATE) + r") )(\d{4})", _lies(f), re.M | re.I):
+            mon = int(m[2]) if m[2] else [x.lower() for x in _MONATE].index(m[3].lower()) + 1
+            try: tage.append(dt.date(int(m[4]), mon, int(m[1])))
+            except ValueError: pass
+    return max(tage)
+
+
+def geburtstage_bald(von=None, tage=42):
+    """Feste Geburtstage im Zeitraum (Simon, 25.12.2026: „ein Werkzeug, dass diese ankündigt, damit nicht jemand
+    stillschweigend Geburtstag hat, der relevant in der Geschichte vorkommt“). → [(datum, pid, name, wird, relevant)];
+    relevant: Vollprofil, Kurzprofil, Erzählgrundlagen oder Geschichten nennen die Person."""
+    von = von or welttag(); bis = von + dt.timedelta(days=tage); db = verbindung(); out = []
+    for pid, g in geburtstage().items():
+        for j in (von.year, von.year + 1):
+            try: d = g.replace(year=j)
+            except ValueError: d = dt.date(j, 3, 1)   # 29. Februar
+            if von <= d <= bis:
+                n = db.execute("select name from ding where id=?", (pid,)).fetchone()[0]
+                rel = db.execute("select 1 from fundstelle where id=? and (band like 'Vollprofil%' or band like 'Kurzprofil%' or band like 'Geschichte%' "
+                                 "or band like 'Kapitel%' or band in ('Privates_Netz_Firbrook','Privates_Netz_Firbrook_Umfeld','Chronik_Firbrook','Stimmenbuch_Firbrook'))", (pid,)).fetchone()
+                out.append((d, pid, n, d.year - g.year, bool(rel) or os.path.exists(os.path.join(B, f"Vollprofil_{_ascii(n)}.md"))))
+    return sorted(out)
+
+
+def _ascii(n):
+    return re.sub(r"[^A-Za-z_]", "", unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().replace(" ", "_").replace("'", ""))
+
+
 def alter_am(pid, tag):
     """Alter am Tag: genau aus dem Geburtsdatum, sonst aus dem Geburtsjahr zwei mögliche Werte. → set."""
     if isinstance(tag, dt.datetime): tag = tag.date()
@@ -5016,6 +5048,12 @@ if __name__ == "__main__":
             for i, n, t, b in db.execute("select id, name, text, band from oeffnung order by name"):
                 if len(a) > 1 and " ".join(a[1:]).lower() not in n.lower(): continue
                 print(f"{n}{' (' + i + ')' if i else ''} · {t[:140]} · {b}")
+    elif a[0] == "geburtstage":   # python3 weltdb.py geburtstage [--von JJJJ-MM-TT] [--tage 42]
+        von = dt.date.fromisoformat(a[a.index("--von") + 1]) if "--von" in a else None
+        tg = int(a[a.index("--tage") + 1]) if "--tage" in a else 42
+        print(f"Erzählstand {(von or welttag()):%d.%m.%Y}, nächste {tg} Tage:")
+        for d, pid, n, wird, rel in geburtstage_bald(von, tg):
+            print(f"{d:%d.%m.%Y} {['Mo','Di','Mi','Do','Fr','Sa','So'][d.weekday()]} · {n} wird {wird}" + (" · kommt in der Geschichte vor" if rel else ""))
     elif a[0] == "feiertage":
         j = int(a[1]) if len(a) > 1 else 2027
         for d, n in sorted(feiertage(j).items()): print(f"{d:%d.%m.%Y} {['Mo','Di','Mi','Do','Fr','Sa','So'][d.weekday()]} · {n}")

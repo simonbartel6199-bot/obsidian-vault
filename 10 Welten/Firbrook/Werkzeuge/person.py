@@ -6,7 +6,7 @@ erst Entwurf im Chat, nach Freigabe in den Band).
           --ort Gartenfeld --teilgebiet "Im Kanalviertel" --text "verleiht …" [--betrieb "Bootsverleih Kai"] [--probe]
 
 Was geschieht:
-  1. Name prüfen (namen.py pruefen, Bezugsjahr 2026); passt er nicht, bricht der Befehl ab (--trotzdem übergeht das).
+  1. Name prüfen (namen.py pruefen, Bezugsjahr aus welt_jahr.json); passt er nicht, bricht der Befehl ab (--trotzdem übergeht das).
   2. Eintrag „**Name (Alter), Rolle** — Text“ im Buch der Menschen (Firbrook oder Dörfer, je nach Ort) unter
      „## Ort“ / „### Teilgebiet“, vor der Zeile „*Kleine Geschäfte ohne eigene Personen …*“ oder am Ende des Teilgebiets.
   3. Mit --betrieb: im Viertel- oder Ortsband die Zeile „**Betrieb**, …“ um „; **Name**, Alter“ ergänzt (wenn dort noch
@@ -18,7 +18,8 @@ import os, re, subprocess, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HIER, "..", "Bände")
-BEZUGSJAHR = 2026
+import json
+BEZUGSJAHR = json.load(open(os.path.join(HIER, "welt_jahr.json"), encoding="utf-8"))["bezugsjahr"]   # jahreswechsel.py setzt es
 
 
 def opt(a, k, d=None):

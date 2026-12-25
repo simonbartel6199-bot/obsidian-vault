@@ -8,7 +8,8 @@ Reihenfolge:
   2. alle_notizen.sh         – Stichwortnotizen, Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
   4. entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
-  5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde und was Simon ansehen sollte;
+  5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde, was Simon ansehen sollte und welche festen
+     Geburtstage in den nächsten sechs Wochen der Welt anstehen (weltdb.py geburtstage);
      gibt es nichts anzusehen, wird der Bericht gelöscht.
 
 Geändert wird nur, was sich aus dem Kanon ableitet (Tabellen, Zahlen, Notizen, Register). Inhalte schreibt das Werkzeug
@@ -47,10 +48,12 @@ def main():
     tests = [f"Testfall {z.split()[-1]} weicht ab (Werkzeuge/tests/tests.py zeigt die Zeilen; gewollt → --neu)"
              for z in t.split("\n") if z.startswith("ABWEICHUNG") or z.startswith("ohne Erwartung")]
     zahl = next((z for z in t.split("\n") if re.match(r"^\d+ Fälle", z)), "")
+    _, gb = lauf(py, "weltdb.py", "geburtstage", "--tage", "42")
+    geburtstage = [z for z in gb.split("\n")[1:] if z.strip()]
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
     print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
     ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m
-    if not ansehen and not geaendert:
+    if not ansehen and not geaendert and not geburtstage:
         if os.path.exists(BERICHT): os.remove(BERICHT)
         return 0
     z = ["---", "dokumentart: arbeit", "---", "# Datenbank Firbrook", "",
@@ -59,6 +62,8 @@ def main():
          f"**Tests:** {zahl or '—'} · **Entwürfe:** [[Entwürfe Firbrook]]", ""]
     if ansehen:
         z += ["## Bitte ansehen", ""] + [f"- {x}" for x in ansehen] + [""]
+    if geburtstage:   # feste Geburtstage in den nächsten sechs Wochen der Welt (weltdb.py geburtstage)
+        z += ["## Geburtstage bald", "", f"*{gb.split(chr(10))[0]}*", ""] + [f"- {x}" for x in geburtstage] + [""]
     if geaendert:
         z += ["## Automatisch angepasst", ""] + [f"- {x}" for x in geaendert] + [""]
     neu = "\n".join(z) + "\n"

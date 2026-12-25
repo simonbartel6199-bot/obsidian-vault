@@ -31,6 +31,9 @@ PRAET = re.compile(r"\b(war|waren|hatte|hatten|ging|gingen|kam|kamen|sagte|sagte
 befunde = []
 
 
+GEB_GEMELDET = set()
+
+
 def melde(art, zeile, text): befunde.append((art, zeile, text))
 
 
@@ -113,6 +116,18 @@ def main(pfad, abschnitt_tag=None):
                 if s_beginn.hour < 6 and not m2[2] and beginn and beginn.hour >= 12:
                     melde("H", nr(i0), f"Strang {n}: Uhrzeit nach Mitternacht ohne Datum in der Strangüberschrift (Regeln 9)")
                 if beginn and s_beginn < beginn: melde("H", nr(i0), f"Strang {n} beginnt vor der Kapitelüberschrift ({s_beginn:%H:%M} < {beginn:%H:%M})")
+                try:   # fester Geburtstag am Tag des Strangs (Simon, 25.12.2026: nicht stillschweigend Geburtstag haben)
+                    import weltdb
+                    strang_text = " ".join(z for _, z in inhalt)
+                    for pid, g in weltdb.geburtstage().items():
+                        if (g.month, g.day) != (t2.month, t2.day): continue
+                        nm = weltdb.ding(pid)["name"]
+                        if re.search(r"\b" + re.escape(nm.split()[0]) + r"\b", strang_text):   # Vor- oder ganzer Name im Strang
+                            if "Geburtstag" not in strang_text and (pid, t2) not in GEB_GEMELDET:   # einmal je Person und Tag
+                                GEB_GEMELDET.add((pid, t2))
+                                melde("H", nr(i0), f"Strang {n}: {nm} hat am {t2:%d.%m.%Y} Geburtstag (wird {t2.year - g.year}) – im Text nicht erwähnt")
+                except Exception as e:
+                    melde("H", nr(i0), f"Strang {n}: Geburtstage nicht geprüft ({e})")
         il, zl = inhalt[-1]; v = VERMERK.match(zl.strip())
         if not v: melde("F", nr(il), f"Strang {n}: Uhrzeit-Vermerk *H:MM Uhr.* am Ende fehlt")
         elif s_beginn:
