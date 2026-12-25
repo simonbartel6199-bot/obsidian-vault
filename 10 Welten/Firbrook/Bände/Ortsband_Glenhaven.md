@@ -276,6 +276,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Blandovikastraße | Cillian Hiscock (10), Schüler |
 | Blandovikastraße | Hazel Le Bris (19), Zeitungsbotin |
 | Blandovikastraße | Lucien Gagnon (42), Pflegedienstleitung der Malteser |
+| Blandovikastraße | Keith Ulfsson (91), Förster im Ruhestand |
 | Blandovikastraße | Justine Charbonneau (26), Café Justine, Vollprofil, wohnt in der Blandovikastraße 4 ([[Hausbuch_Blandovikastrasse_4\|Hausbuch Blandovikastraße 4]]) |
 | Blandovikastraße | Tristan Gallant (27), Softwareentwickler, Vollprofil, wohnt in der Blandovikastraße 3 ([[Hausbuch_Blandovikastrasse_3\|Hausbuch Blandovikastraße 3]]) |
 | Hintergassen | Rurik Olsen (17), Schüler am MacCorquodale-Gymnasium |
