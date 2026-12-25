@@ -92,7 +92,10 @@ def main():
         ordner = 'Personen' if name == 'Personen' else name
         b = ['filters:', '  and:', f'    - file.inFolder("{PFAD}/Stichworte/{ordner}")',
              'views:', '  - type: table', f'    name: {name}', '    order:'] + [f'      - {s}' for s in spalten]
-        open(os.path.join(WELT, name + '.base'), 'w', encoding='utf-8').write('\n'.join(b) + '\n')
+        vorlage = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ansichten', name + '.base')
+        # Übersichten mit mehreren Ansichten (Personen, 25.12.2026) stehen als Vorlage in Werkzeuge/ansichten/
+        text = open(vorlage, encoding='utf-8').read() if os.path.exists(vorlage) else '\n'.join(b) + '\n'
+        open(os.path.join(WELT, name + '.base'), 'w', encoding='utf-8').write(text)
     print('Firbrook.md und', len(BASES), 'Übersichten geschrieben')
 
 

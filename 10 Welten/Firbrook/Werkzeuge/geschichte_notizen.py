@@ -84,7 +84,7 @@ for name,alias,such in personen:
     kern=re.sub(TITEL,'',name)
     ordner='Heute' if name in HEUTE or any(re.search(r'(?<!\w\s)(?<!\w)(?<!-)'+re.escape(kern)+r' \(\d{1,3}\)',t) for _,_,t in treffer) else 'Geschichte'
     ziel=os.path.join(ST,ordner,name+'.md')
-    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400):
+    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read().split('---')[1]:
         REG.id_fuer(name,ziel,zeit=f'{jahrtext(min(jahre))}–{jahrtext(max(jahre))} (Jahreszahlen in den Fundstellen)' if jahre else None); continue
     if ordner=='Heute' and os.path.exists(ziel): os.utime(ziel); print('SCHON DA',name); continue  # Zeitstempel für das Aufräumen
     st=[]; fund=[]

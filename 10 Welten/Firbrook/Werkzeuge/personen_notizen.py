@@ -126,7 +126,7 @@ for name,ps in by.items():
                     **({'zeit':f"{tot[0]['geburtsjahr']}–{tot[0]['gestorben']}"} if alters==[None] else {}))
     fm.insert(2,f'id: {pid}')
     fm[fm.index(next(x for x in fm if x.startswith('aliases: ')))]=f'aliases: {json.dumps(alias+[pid],ensure_ascii=False)}'
-    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read(400): continue
+    if os.path.exists(ziel) and 'handgepflegt' in open(ziel,encoding='utf-8').read().split('---')[1]: continue
     open(os.path.join(OUT,fn),'w',encoding='utf-8').write('\n'.join(fm+body)+'\n'); n+=1
 REG.speichern()
 print(n,'Notizen')

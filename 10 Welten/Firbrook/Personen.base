@@ -1,6 +1,11 @@
 filters:
   and:
     - file.inFolder("10 Welten/Firbrook/Stichworte/Personen")
+formulas:
+  geburtstag_im_jahr: 'if(file.hasProperty("geburtstag"), geburtstag.toString().slice(5, 10), "")'
+properties:
+  formula.geburtstag_im_jahr:
+    displayName: Tag im Jahr
 views:
   - type: table
     name: Personen
@@ -8,5 +13,73 @@ views:
       - file.name
       - aliases
       - alter
+      - rolle
+      - ort
+      - arbeit
       - viertel
       - organisation
+  - type: table
+    name: Nach Ort
+    filters:
+      and:
+        - file.hasProperty("ort_art")
+    groupBy:
+      property: ort_art
+      direction: ASC
+    order:
+      - file.name
+      - ort
+      - alter
+      - rolle
+      - arbeit
+    sort:
+      - property: ort
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Geburtstage
+    filters:
+      and:
+        - file.hasProperty("geburtstag")
+    order:
+      - file.name
+      - formula.geburtstag_im_jahr
+      - geburtstag
+      - alter
+      - ort
+    sort:
+      - property: formula.geburtstag_im_jahr
+        direction: ASC
+  - type: table
+    name: Familien
+    filters:
+      or:
+        - file.hasProperty("eltern")
+        - file.hasProperty("kinder")
+        - file.hasProperty("partner")
+    order:
+      - file.name
+      - alter
+      - partner
+      - eltern
+      - kinder
+      - geschwister
+      - grosseltern
+      - enkel
+      - verwandt
+      - ort
+  - type: table
+    name: Außerhalb des Tals
+    filters:
+      and:
+        - 'ort_art == "außerhalb des Tals"'
+    order:
+      - file.name
+      - ort
+      - team
+      - rolle
+      - alter
+    sort:
+      - property: file.name
+        direction: ASC

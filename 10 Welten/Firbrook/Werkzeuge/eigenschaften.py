@@ -89,6 +89,7 @@ def schreiben(probe=False):
         t = open(p, encoding="utf-8").read()
         if not t.startswith("---"): continue
         kopf, rest = t[3:].split("\n---", 1)
+        if "handgepflegt" in kopf: continue      # von Hand gepflegte Notizen bleiben, wie Simon sie geschrieben hat
         zeilen = [z for z in kopf.strip("\n").split("\n") if not re.match(r"^(" + "|".join(FELDER) + r"):", z)]
         f = felder(db, pid, geb)
         # vor „quelle“ bzw. „tags“ einfügen, damit die Kennfelder oben bleiben

@@ -65,7 +65,7 @@ außerhalb des Tals), `wohnort` (nur wer fest wohnt), `arbeit`, `fuehrt`, `team`
 `geschwister`, `grosseltern`, `enkel`, `verwandt`. Ziele mit eigener Notiz als Link. Läuft in `alle_notizen.sh` und damit
 nach jedem Push. `weltdb.py` liest diese Felder nicht zurück (`ABGELEITETE_FELDER`). Probe: `python3 eigenschaften.py --probe`.
 
-Ansichten in `Personen.base`: Personen · Nach Ort · Geburtstage · Familien · Außerhalb des Tals.
+Ansichten in `Personen.base`: Personen · Nach Ort · Geburtstage · Familien · Außerhalb des Tals. Die Vorlage steht in `Werkzeuge/ansichten/Personen.base`; `hub_notiz.py` schreibt sie, also dort ändern, nicht in der Base. Von Hand gepflegte Notizen (Tag `handgepflegt`) lässt `eigenschaften.py` aus.
 
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
