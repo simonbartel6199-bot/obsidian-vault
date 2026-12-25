@@ -223,6 +223,18 @@ def checkliste(typ):
                                 (f"%{typ.lower()}%",)).fetchall()
 
 
+STW_REIHE = ["Organisationen", "Feste und Bräuche", "Natur und Landschaft", "Personen", "Ereignisse", "Vereine und Ligen",
+             "Stadtteile und Orte", "Straßen und Plätze", "Bauwerke"]   # feste Reihenfolge der Ordner: bei gleichem Namen gewinnt der frühere
+                                                                     # (Organisation vor Bauwerk, wie die Datenbank es bisher las), auf jedem Rechner gleich
+
+
+def _stw_dateien():
+    def k(p):
+        teil = os.path.relpath(p, STW).split(os.sep)[0]
+        return (STW_REIHE.index(teil) if teil in STW_REIHE else len(STW_REIHE), teil, p)
+    return sorted(glob.glob(os.path.join(STW, "**", "*.md"), recursive=True), key=k)
+
+
 def bauen(still=False):
     t0 = dt.datetime.now()
     os.makedirs(os.path.dirname(DB), exist_ok=True)
@@ -313,7 +325,7 @@ def bauen(still=False):
 
     # Stichwortnotizen: alles andere bekommt eine feste Kennung, Felder werden Eigenschaften und Beziehungen
     notiz_id = {}
-    for pfad in glob.glob(os.path.join(STW, "**", "*.md"), recursive=True):
+    for pfad in _stw_dateien():
         fm = _frontmatter(_lies(pfad)); typ = fm.get("typ", "")
         name = os.path.basename(pfad)[:-3]; rel = os.path.relpath(pfad, os.path.dirname(os.path.dirname(WELT)))
         if typ == "person":
@@ -332,7 +344,7 @@ def bauen(still=False):
                 if w: eig.append((i, k, w))
     # Beziehungen aus den Feldern (Ziele über Notizname)
     art_von = {"liegt_in": "liegt_in", "viertel": "viertel_notiz", "organisation": "mitglied_von"}   # Wohnen gilt nach dem Buch der Menschen
-    for pfad in glob.glob(os.path.join(STW, "**", "*.md"), recursive=True):
+    for pfad in _stw_dateien():
         text = _lies(pfad); fm = _frontmatter(text); name = os.path.basename(pfad)[:-3]
         i = notiz_id.get(name.lower())
         if not i: continue
@@ -552,7 +564,7 @@ def bauen(still=False):
 
     # Abschnitte und Volltext
     nr = 0; abschn = []
-    for datei in sorted(glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md"))):
+    for datei in sorted(glob.glob(os.path.join(B, "*.md")) + sorted(glob.glob(os.path.join(ERZ, "*.md")))):
         band = os.path.basename(datei)[:-3]
         if band == "Vorbildband": continue
         for a in _abschnitte(band, _lies(datei)):
@@ -585,7 +597,7 @@ def bauen(still=False):
     einnamen = [(n_, i) for n_, i in einnamen if " " not in n_ and len(n_) >= 3]
     vornamen_anderer = {n.split()[0] for i, (_, art, n, _) in dinge.items() if art == "person" and n and len(n.split()) > 1}
     for nr_, band, anker, ebene, von, bis, text in abschn:
-        if band not in {os.path.basename(x)[:-3] for x in glob.glob(os.path.join(B, "*.md"))}: continue
+        if band not in {os.path.basename(x)[:-3] for x in sorted(glob.glob(os.path.join(B, "*.md")))}: continue
         for k, zeile in enumerate(text.split("\n"), von + 1):
             klein = zeile.lower(); gesehen = set()
             for w in set(re.findall(r"[\wäöüßéèêàâçëïîôûùœ'’/-]+", klein)) | set(re.findall(r"[\wäöüßéèêàâçëïîôûùœ'’-]+", klein)):
@@ -699,7 +711,7 @@ def bauen(still=False):
         j = K.hole("FB-G", f"außengebiet {r.lower()}"); ding(j, "zone", f"Außengebiet {r}"); aussen[r] = j
         eig.append((j, "liegt_in", "[[Firbrook]]"))
         aliase.append((f"außengebiete {r.lower()}", j)); gebiete[f"außengebiet {r.lower()}"] = j
-    alle_saetze = [x for d_ in glob.glob(os.path.join(B, "*.md")) if not os.path.basename(d_).startswith("Vorbild")
+    alle_saetze = [x for d_ in sorted(glob.glob(os.path.join(B, "*.md"))) if not os.path.basename(d_).startswith("Vorbild")
                    for x in re.split(r"(?<=[.;])\s+|\n", _lies(d_)) if "Außengebiet" in x]
     def aussen_lage(kopf):
         worte = [w for w in re.findall(r"[A-ZÄÖÜ][\wäöüß-]{4,}", kopf) if w not in ("Tankstellen", "Gewerbegebiet")]
@@ -943,7 +955,7 @@ def bauen(still=False):
     # „**Vorname Nachname (Alter), …** — geborene X“ → Eigenschaft geburtsname; das Namensregister zählt sie als Nachnamen
     _pers = {n_.lower(): i for i, (_, art, n_, _) in dinge.items() if art == "person" and n_}
     _gb = set()
-    for datei in glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")):
+    for datei in sorted(glob.glob(os.path.join(B, "*.md"))) + sorted(glob.glob(os.path.join(ERZ, "*.md"))):
         if os.path.basename(datei).startswith(("Vorbild", "Namensregister")): continue
         t_ = open(datei, encoding="utf-8").read()
         for m in re.finditer(r"([A-ZÄÖÜ][\w'’-]+(?: [A-ZÄÖÜ][\w'’-]+)+)(?: \(\d+\))?,? geb\. ([A-ZÄÖÜ][\w'’-]+)"
@@ -1751,10 +1763,10 @@ def dokumente_lesen():
     die Pläne (Skripte und Grafiken in Plaene/) nach Regelbuch Abschnitt 4 als kanon über den Ordner, Markdown in Werkzeuge/
     ohne Eigenschaft (Anleitungen, Testfälle, Prüfberichte) als arbeit über den Ordner."""
     out = []
-    for wurzel, ordner, dateien in os.walk(WELT):
+    for wurzel, ordner, dateien in sorted(os.walk(WELT)):
         rel = os.path.relpath(wurzel, WELT); oben = rel.split(os.sep)[0] if rel != "." else ""
         if oben.startswith("."): continue
-        for f in dateien:
+        for f in sorted(dateien):
             p = os.path.join(rel, f) if rel != "." else f
             if f.endswith(".md"):
                 da = _frontmatter(_lies_roh(os.path.join(wurzel, f))).get("dokumentart")
@@ -1773,7 +1785,7 @@ def dokumentart(name):
 
 def raeume_lesen(ding, aliase, eig, bez, dinge, K):
     ziele = {a_: i for a_, i in aliase if not i.startswith(("FB-P", "FB-T", "FB-C", "FB-NA", "FB-K"))}
-    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + sorted(glob.glob(os.path.join(B, "Wohnungsbuch_*.md")))):
         text = _lies(datei); band = os.path.basename(datei)[:-3]
         titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", next((z for z in text.split("\n") if z.startswith("# ")), "")).split(",")[0].strip()
         haus = ziele.get(titel.lower())
@@ -1833,8 +1845,8 @@ def gf_raeume_lesen(ding, aliase, eig, bez, dinge, K):
     auch außerhalb des Gebäudeführers genannt ist („Café de la Gare“); „Halle“ oder „Bar“ bleiben ohne kurzen Namen."""
     datei = os.path.join(B, "Gebaeudefuehrer.md"); text = _lies(datei)
     if not text: return
-    rest = " ".join(_lies(f) for f in glob.glob(os.path.join(B, "*.md")) if not f.endswith("Gebaeudefuehrer.md"))
-    rest += " ".join(_lies(f) for f in glob.glob(os.path.join(WELT, "Geschichten", "*", "*.md")))
+    rest = " ".join(_lies(f) for f in sorted(glob.glob(os.path.join(B, "*.md"))) if not f.endswith("Gebaeudefuehrer.md"))
+    rest += " ".join(_lies(f) for f in sorted(glob.glob(os.path.join(WELT, "Geschichten", "*", "*.md"))))
     st = titel = None; in_t = False; zeilen = []
     for z in text.split("\n"):
         h = re.match(r"^#+ (ST-\d+) · (.+?) ·", z)
@@ -2231,7 +2243,7 @@ def kennzahlen_lesen():
     m = re.search(r"Abkürzungen der Fundstellen:\*\*(.+)", t)
     if m:
         for k, v in re.findall(r"([A-Za-zÄÖÜäöü]+(?: [A-Za-zÄÖÜäöü]+)?) = ([^·]+)", m[1]): kurz[k.strip()] = v.strip(" .")
-    baende = {os.path.basename(p)[:-3]: p for p in glob.glob(os.path.join(B, "*.md"))}
+    baende = {os.path.basename(p)[:-3]: p for p in sorted(glob.glob(os.path.join(B, "*.md")))}
     def band(f):
         for k in sorted(kurz, key=len, reverse=True):
             if f.startswith(k + " ") or f == k:
@@ -2331,7 +2343,7 @@ def ausnahmen_lesen(aliase, dinge):
             else: a_[f"kapitel {int(k_)}"] = "code"
         anker += [(nr, x, art) for x, art in sorted(a_.items())]
     # Allgemeine Wörter (in mindestens 15 % der Bände: Familie, Eltern, heute, Straße …) decken nichts
-    texte = [_lies(f).lower() for f in glob.glob(os.path.join(B, "*.md"))]
+    texte = [_lies(f).lower() for f in sorted(glob.glob(os.path.join(B, "*.md")))]
     grenze = max(3, int(len(texte) * 0.15)); haeufig = {}
     for i, (nr, x, art) in enumerate(anker):
         if art != "wort": continue
@@ -2362,7 +2374,7 @@ def gedeckt(text):
 def ausnahmen_pruefen():
     """Ausnahmenregister selbst: genannte Dateien vorhanden, Datum lesbar, Element doppelt."""
     db = verbindung(); out = []; vault = os.path.dirname(os.path.dirname(WELT))
-    dateien = {os.path.basename(p) for p in glob.glob(os.path.join(vault, "**", "*.*"), recursive=True) if "/Backup/" not in p}
+    dateien = {os.path.basename(p) for p in sorted(glob.glob(os.path.join(vault, "**", "*.*"), recursive=True)) if "/Backup/" not in p}
     gesehen = {}
     for nr, ab, el, dok, regel, grund, datum in db.execute("select * from ausnahme"):
         for d in re.findall(r"`([^`]+\.(?:md|py|svg))`", dok + " " + regel):
@@ -4160,11 +4172,11 @@ def _sr_nummer(strassen_sr, hausnummern, st, h, r=40):
 def _veraltet():
     if not os.path.exists(DB): return True
     t = os.path.getmtime(DB)
-    quellen = glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")) + [os.path.join(HIER, "personen_ids.json")] + \
-              glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True) + glob.glob(os.path.join(WELT, "Garderobe", "*.md")) + \
+    quellen = sorted(glob.glob(os.path.join(B, "*.md"))) + sorted(glob.glob(os.path.join(ERZ, "*.md"))) + [os.path.join(HIER, "personen_ids.json")] + \
+              sorted(glob.glob(os.path.join(WELT, "Geschichten", "**", "*.md"), recursive=True)) + sorted(glob.glob(os.path.join(WELT, "Garderobe", "*.md"))) + \
               [os.path.join(HIER, "ergebnisse_2026_27.json"), os.path.join(HIER, "namen_vorrat.json"), os.path.join(HIER, "Strassenregister.json"), os.path.join(HIER, "planraeume.json")] + \
               [os.path.join(WELT, "Plaene", f) for f in ("Gesteinskarte.svg", "Lawinenkarte.svg", "Schutzgebietskarte.svg")] + \
-              glob.glob(os.path.join(LF, "*.md"))
+              sorted(glob.glob(os.path.join(LF, "*.md")))
     return any(os.path.getmtime(q) > t for q in quellen)
 
 
@@ -4513,7 +4525,7 @@ def selbst():
     F = lambda teil, t: out.append(("F", teil, t)); H = lambda teil, t: out.append(("H", teil, t))
     ids = {r[0] for r in db.execute("select id from ding")}
     name = lambda i: (db.execute("select name from ding where id=?", (i,)).fetchone() or ["?"])[0]
-    vault_md = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(WELT, "**", "*.md"), recursive=True)}
+    vault_md = {os.path.basename(p)[:-3] for p in sorted(glob.glob(os.path.join(WELT, "**", "*.md"), recursive=True))}
 
     # 1 · Links
     T = "1 Links"
@@ -4550,7 +4562,7 @@ def selbst():
     gelesen = {r[0].split("#")[0] for r in db.execute("select distinct band from fundstelle")} | {r[0] for r in db.execute("select distinct band from abschnitt")}
     for (q,) in db.execute("select distinct quelle from beziehung union select distinct wert from eigenschaft where schluessel='quelle'"):
         gelesen |= set(re.findall(r"[A-Za-zÄÖÜäöüß_0-9-]+", q or ""))
-    code = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(HIER, "*.py")))
+    code = " ".join(_lies(p_) for p_ in sorted(glob.glob(os.path.join(HIER, "*.py"))))
     for ordner in ("Bände", "Erzählgrundlagen"):
         for p_ in sorted(glob.glob(os.path.join(WELT, ordner, "*.md"))):
             b = os.path.basename(p_)[:-3]
@@ -4605,7 +4617,7 @@ def selbst():
         elif da not in ARTEN: H(T, f"Dokument {pfad}: dokumentart „{da}“ ist keine der Arten {', '.join(ARTEN)}")
     # Alter nur Pflicht bei eigenem Eintrag („**Name (…“ oder „| **Name** |“); nur Erwähnte bekommen eines, wenn die Geschichte es braucht
     # (Simon, 22.12.2026: „Machen wir so“)
-    alle_baende = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(B, "*.md")))
+    alle_baende = " ".join(_lies(p_) for p_ in sorted(glob.glob(os.path.join(B, "*.md"))))
     for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('geburtsjahr','alter'))"):
         if f"**{n} (" not in alle_baende and f"| **{n}** |" not in alle_baende: continue
         H(T, f"Person {n}: kein Alter und kein Geburtsjahr")
@@ -4808,7 +4820,7 @@ def personen_ohne_eintrag(db=None):
     vor = {n for (n,) in db.execute("select name from name where rolle like 'vorname%' or rolle like 'doppelvorname%'")}
     rx = re.compile(r"(?<![\w])((?:[A-ZÄÖÜÉ][\wäöüéèáíóúñçÁÉÍÓÚ'’-]+ ){1,4}[A-ZÄÖÜÉ][\wäöüéèáíóúñç'’-]+) \((\d{1,3}|\*\d{4})\)")
     fund = {}
-    for f in sorted(glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md"))):
+    for f in sorted(glob.glob(os.path.join(B, "*.md")) + sorted(glob.glob(os.path.join(ERZ, "*.md")))):
         band = os.path.basename(f)[:-3]
         if band.startswith(("Vorbild", "Namensregister", "Ausnahmenregister")): continue
         for m in rx.finditer(_lies(f).replace("**", "")):

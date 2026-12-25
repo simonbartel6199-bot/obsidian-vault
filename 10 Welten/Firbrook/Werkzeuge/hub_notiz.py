@@ -48,8 +48,8 @@ def main():
     for l in sb.split('\n'):
         m = re.match(r'^\| \*\*([^*]+)\*\* \| (.+) \|$', l)
         if m and m.group(1) not in feld: feld[m.group(1)] = plain(m.group(2))
-    baende = {f[:-3] for f in os.listdir(BAND) if f.endswith('.md')}
-    zahl = {d: len(glob.glob(os.path.join(STICH, d, '**', '*.md'), recursive=True)) for d in sorted(os.listdir(STICH))}
+    baende = {f[:-3] for f in sorted(os.listdir(BAND)) if f.endswith('.md')}
+    zahl = {d: len(sorted(glob.glob(os.path.join(STICH, d, '**', '*.md'), recursive=True))) for d in sorted(os.listdir(STICH))}
     epochen = sorted(glob.glob(os.path.join(STICH, 'Ereignisse', '*(Epoche).md')),
                      key=lambda f: int(re.search(r'^kapitel: (\d+)', open(f, encoding='utf-8').read(), re.M).group(1)))
     z = ['---', 'typ: welt', 'dokumentart: abgeleitet', "aliases: [\"Allt a' Ghiuthais\", Weihnachtsstadt, Weihnachtstadt]", 'tags: [welt, firbrook]', '---',
@@ -67,7 +67,7 @@ def main():
     z += [f'{i}. [[{os.path.basename(f)[:-3]}]]' for i, f in enumerate(epochen, 1)]
     z += ['', '## Organisationen und Vereine']
     for d in ('Organisationen', 'Vereine und Ligen'):
-        n = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(STICH, d, '*.md')))
+        n = sorted(os.path.basename(f)[:-3] for f in sorted(glob.glob(os.path.join(STICH, d, '*.md'))))
         z.append(f'- **{d}:** ' + ' · '.join(f'[[{x}]]' for x in n))
     z += ['', '## Stichwortnotizen', '| Ordner | Notizen | Übersicht |', '|---|---|---|']
     for d, n in zahl.items():
@@ -79,11 +79,11 @@ def main():
         if da: z.append(f'- **{titel}:** ' + ' · '.join(f'[[{b}]]' for b in da))
     rest = sorted(baende - {b for _, l in GRUPPEN for b in l})
     if rest: z.append('- **Weitere:** ' + ' · '.join(f'[[{b}]]' for b in rest))
-    erz = sorted(f[:-3] for f in os.listdir(ERZ) if f.endswith('.md')) if os.path.isdir(ERZ) else []
+    erz = sorted(f[:-3] for f in sorted(os.listdir(ERZ)) if f.endswith('.md')) if os.path.isdir(ERZ) else []
     if erz: z += ['', '## Erzählgrundlagen', '- ' + ' · '.join(f'[[{b}]]' for b in erz)]
-    arbeit = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(WELT, 'Arbeitsdokumente', '*.md')))
+    arbeit = sorted(os.path.basename(f)[:-3] for f in sorted(glob.glob(os.path.join(WELT, 'Arbeitsdokumente', '*.md'))))
     if arbeit: z += ['', '## Arbeitsdokumente'] + ['- ' + ' · '.join(f'[[{a}]]' for a in arbeit)]
-    plaene = sorted(os.path.basename(f) for f in glob.glob(os.path.join(WELT, 'Plaene', '*.svg')))
+    plaene = sorted(os.path.basename(f) for f in sorted(glob.glob(os.path.join(WELT, 'Plaene', '*.svg'))))
     z += ['', '## Pläne'] + [f'- [[{PFAD}/Plaene/{p}|{p[:-4]}]]' for p in plaene]
     z += ['- Burg und Rennstrecke: `Plaene/Burg/`, `Plaene/Rennstrecke/`', '',
           '## Werkzeuge', f'- [[{PFAD}/Werkzeuge/README|README der Werkzeuge und Reihenfolge der Skripte]]', '']

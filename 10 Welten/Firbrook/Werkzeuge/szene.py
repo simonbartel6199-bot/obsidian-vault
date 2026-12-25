@@ -259,7 +259,7 @@ def figur_teil(f, t, wetter_heute, ort=""):
     if not f["sieben"]:
         sb = abschnitt(lies(os.path.join(E, "Stimmenbuch_Firbrook.md")), re.escape(f["name"]))
         if sb: out.append(sb.split("\n", 1)[1].strip())
-        for datei in glob.glob(os.path.join(B, "Buch_der_Menschen_*.md")):
+        for datei in sorted(glob.glob(os.path.join(B, "Buch_der_Menschen_*.md"))):
             for l in lies(datei).split("\n"):
                 if l.startswith(f"**{f['name']} ("): out.append(f"- {l[:400]} ([[{os.path.basename(datei)[:-3]}]])")
         for datei in sorted(glob.glob(os.path.join(B, "Kurzprofil*.md"))):

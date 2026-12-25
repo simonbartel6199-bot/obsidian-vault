@@ -35,7 +35,7 @@ volle={n for n,_,_ in personen}|{s for _,_,ss in personen for s in ss if ' ' in 
 # Sätze aller Bände mit Abschnitt
 saetze=[]; TEXT={}
 ERZ=os.path.join(HIER,'..','Erzählgrundlagen')  # Erzählgrundlagen werden wie die Bände gelesen
-for fn,DD in sorted([(f,BAND) for f in os.listdir(BAND)]+([(f,ERZ) for f in os.listdir(ERZ)] if os.path.isdir(ERZ) else [])):
+for fn,DD in sorted([(f,BAND) for f in sorted(os.listdir(BAND))]+([(f,ERZ) for f in sorted(os.listdir(ERZ))] if os.path.isdir(ERZ) else [])):
     if not fn.endswith('.md'): continue
     b=fn[:-3]; kopf=[None]*7
     TEXT[b]=open(os.path.join(DD,fn),encoding='utf-8').read()

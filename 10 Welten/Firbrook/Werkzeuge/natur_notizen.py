@@ -103,7 +103,7 @@ def schreibe(name, typ, alias, liegt, quelle, kurz, stw, verb, fund, reihen, koo
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     os.makedirs(ZIEL, exist_ok=True); n = 0
     # Register
     reg = []

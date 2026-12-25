@@ -95,8 +95,8 @@ F = [
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
-    vorhanden = {os.path.basename(f)[:-3] for f in glob.glob(os.path.join(STICH, '**', '*.md'), recursive=True)} | {x[0] for x in F}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
+    vorhanden = {os.path.basename(f)[:-3] for f in sorted(glob.glob(os.path.join(STICH, '**', '*.md'), recursive=True))} | {x[0] for x in F}
     # Zeilen des Terminregisters mit Kopf und Abschnitt
     rows = []; kopf = None; h = None
     for l in alle[TR].split('\n'):

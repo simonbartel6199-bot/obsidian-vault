@@ -268,7 +268,7 @@ def treffer(muster, nur=None):
     if isinstance(muster, dict):
         nur = list(muster)
     out = {}
-    for f in sorted(os.listdir(BAND) + (os.listdir(ERZ) if os.path.isdir(ERZ) else [])):
+    for f in sorted(os.listdir(BAND) + (sorted(os.listdir(ERZ)) if os.path.isdir(ERZ) else [])):
         b = f[:-3]
         if not f.endswith('.md') or (nur and b not in nur) or b.startswith('Namensregister'):
             continue

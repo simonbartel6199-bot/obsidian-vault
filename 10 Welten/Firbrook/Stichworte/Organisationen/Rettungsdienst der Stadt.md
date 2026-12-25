@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, organisation, entwurf]
 - „Johannes Firbrook“
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook]] · [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Gwendolyn Harcourt]] · [[Dr. Corinne Lafrance]] · [[Weihnachtsessen auf der Rettungswache]] · [[Nikolausaktion der Malteser]] · [[Johannifeier der Malteser]]
+- [[Stadtverwaltung Firbrook]] · [[Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn]] · [[Glenhaven]] · [[Neelville]] · [[Candlewick]] · [[Gwendolyn Harcourt]] · [[Dr. Corinne Lafrance]] · [[Johannifeier der Malteser]] · [[Nikolausaktion der Malteser]] · [[Weihnachtsessen auf der Rettungswache]]
 
 ## Personen (42)
 - [[Emeka Adeyemi]] (39) · NotSan

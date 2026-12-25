@@ -95,7 +95,7 @@ E = [
 
 def main():
     gb = open(os.path.join(BAND, GB + '.md'), encoding='utf-8').read()
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     z = gb.split('\n')
     # Abschnitte: Überschrift -> (Kapitel, Zeilen)
     sek = {}; kap = None; cur = None
@@ -113,7 +113,7 @@ def main():
         if m: zl.setdefault(m.group(1).strip(), plain(m.group(2)).strip())
     # Personen je Abschnitt
     pers_ab = {}
-    for f in glob.glob(os.path.join(STICH, 'Personen', '*', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Personen', '*', '*.md'))):
         for h in re.findall(r'\[\[' + GB + r'#([^\]]+)\]\]', open(f, encoding='utf-8').read()):
             pers_ab.setdefault(h, set()).add(os.path.basename(f)[:-3])
     os.makedirs(ZIEL, exist_ok=True)

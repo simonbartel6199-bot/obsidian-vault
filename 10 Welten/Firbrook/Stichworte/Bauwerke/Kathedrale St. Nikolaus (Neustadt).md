@@ -35,7 +35,7 @@ Baujahre 1248–1486, Kuppel 1618–1626, barocke Ausstattung 1715–1748 · au�
 - 1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms, den ersten im Tal.
 
 ## Verbunden mit
-- [[Neustadt]] · [[Bistum Allt a' Ghiuthais]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]] · [[Hauptplatz]] · [[Nikolausruf]] · [[Adventskonzerte]] · [[Neujahrsgeläut]] · [[Grundsteintag der Kathedrale]] · [[Heilige Nacht]]
+- [[Neustadt]] · [[Bistum Allt a' Ghiuthais]] · [[Baumeister Lorcan]] · [[Bischof Aled]] · [[Bischof Camulogenos]] · [[Bischof Cormac]] · [[Catriona Basset]] · [[Cattavo]] · [[Céleste]] · [[Dombaumeister Maredudd]] · [[Dombaumeister Tomos]] · [[Eirlys MacGillivray]] · [[Fürstin Rhiannon]] · [[Glockengießer Madoc]] · [[Iantumara]] · [[Meister Gwilyn]] · [[Meister Peredur]] · [[Orgelbauer Ivor]] · [[Uxela]] · [[Vepotalos]] · [[Évrard]] · [[Hauptplatz]] · [[Adventskonzerte]] · [[Grundsteintag der Kathedrale]] · [[Heilige Nacht]] · [[Neujahrsgeläut]] · [[Nikolausruf]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

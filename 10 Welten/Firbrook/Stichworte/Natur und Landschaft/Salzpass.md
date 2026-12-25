@@ -21,7 +21,7 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - Zwei Lawinengalerien schützen die Passstraßen, eine am Salzpass (ca. 200 m lang, auf ca. 1.740 m) und eine am Pilgrims Pass (ca. 210 m, auf ca. 1.260 m).
 
 ## Verbunden mit
-- [[Gebirge]] · [[Pilgrims Pass]] · [[Naoise Fitzgerald]] · [[Linh Kenny]] · [[Eoin Rivière]]
+- [[Gebirge]] · [[Pilgrims Pass]] · [[Naoise Fitzgerald]] · [[Eoin Rivière]] · [[Linh Kenny]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

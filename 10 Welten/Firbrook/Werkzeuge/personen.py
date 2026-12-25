@@ -15,7 +15,7 @@ ROLLEN=r'(?:Ortsbürgermeister(?:in)?|Pfarrer(?:in)?|Pastor(?:in)?|Lehrer(?:in)?
 ZELLE=re.compile(r"(?:^|, )("+ROLLEN+r" )?(?:Dr\. )?([A-ZÄÖÜÁÉÍÓÚ][\w'’-]+(?: (?:Ó |Ní |Mac|de |la )?[A-ZÄÖÜÁÉÍÓÚ][\w'’-]+){1,2}) \((\d{1,3})\)")
 PAAR=re.compile(r"^\*\*([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\) und ([A-ZÄÖÜ][\w'’-]+) ([A-ZÄÖÜ][\w'’-]+) \((\d{1,3})\),\s*(.*?)\*\*\s*—\s*(.*)$")
 ERZ=os.path.join(HIER,'..','Erzählgrundlagen')  # Erzählgrundlagen werden wie die Bände gelesen
-DATEIEN=sorted([(fn,D) for fn in os.listdir(D)]+([(fn,ERZ) for fn in os.listdir(ERZ)] if len(sys.argv)<=1 and os.path.isdir(ERZ) else []))
+DATEIEN=sorted([(fn,D) for fn in sorted(os.listdir(D))]+([(fn,ERZ) for fn in sorted(os.listdir(ERZ))] if len(sys.argv)<=1 and os.path.isdir(ERZ) else []))
 for fn,DD in DATEIEN:
     if not fn.endswith('.md'): continue
     band=fn[:-3]; heads={}; cur=[None]*7; header=None

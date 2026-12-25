@@ -256,7 +256,7 @@ def nachtrag_anlegen():
         for nm in b.get("namen", []): nm.pop("nachtrag", None)
     z = zaehler(c)
     txt = ""
-    for f in glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(WELT, "Erzählgrundlagen", "*.md")):
+    for f in sorted(glob.glob(os.path.join(B, "*.md"))) + sorted(glob.glob(os.path.join(WELT, "Erzählgrundlagen", "*.md"))):
         if "Namensregister" not in f: txt += open(f, encoding="utf-8").read() + "\n"
     gesehen = set(); liste = []
     for b in V["bloecke"]:

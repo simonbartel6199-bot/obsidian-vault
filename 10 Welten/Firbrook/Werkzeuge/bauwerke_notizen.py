@@ -98,7 +98,7 @@ def notizname(e, ort):
 def personen_namen():
     """Notizname -> Suchbegriffe (Name und Aliasse aus dem Kopf der Notiz)."""
     namen = {}
-    for f in glob.glob(os.path.join(STICH, 'Personen', '*', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Personen', '*', '*.md'))):
         n = os.path.basename(f)[:-3]
         such = [n]
         m = re.search(r'^aliases: (\[.*\])$', open(f, encoding='utf-8').read(), re.M)
@@ -118,7 +118,7 @@ def main():
         tabelle[e['nr']] = notizname(e, ort) if e['nr'] not in PLAETZE else None
     json.dump({k: v for k, v in tabelle.items() if v}, open(os.path.join(HIER, 'bauwerke.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, indent=1)
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     os.makedirs(ZIEL, exist_ok=True); n = 0; fehler = 0
     for e in E:
         if e['nr'] in PLAETZE: continue

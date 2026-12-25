@@ -60,21 +60,21 @@ def frontmatter(f):
 
 def main():
     personen = {}
-    for f in glob.glob(os.path.join(STICH, 'Personen', '*', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Personen', '*', '*.md'))):
         m = re.search(r'^viertel: (.*)$', frontmatter(f), re.M)
         if m:
             for o in re.findall(r'\[\[([^\]]+)\]\]', m.group(1)):
                 personen.setdefault(o, []).append(os.path.basename(f)[:-3])
     bauwerke, orgs = {}, {}
-    for f in glob.glob(os.path.join(STICH, 'Bauwerke', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Bauwerke', '*.md'))):
         m = re.search(r'^liegt_in: "\[\[([^\]]+)\]\]"', frontmatter(f), re.M)
         if m: bauwerke.setdefault(m.group(1), []).append(os.path.basename(f)[:-3])
-    for f in glob.glob(os.path.join(STICH, 'Organisationen', '*.md')) + glob.glob(os.path.join(STICH, 'Vereine und Ligen', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Organisationen', '*.md'))) + sorted(glob.glob(os.path.join(STICH, 'Vereine und Ligen', '*.md'))):
         n = os.path.basename(f)[:-3]; t = open(f, encoding='utf-8').read()
         v = re.search(r'## Verbunden mit\n- (.*)', t)
         for o in NAMEN:
             if v and f'[[{o}]]' in v.group(1): orgs.setdefault(o, []).append(n)
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     os.makedirs(ZIEL, exist_ok=True); fehler = 0
     for name, band, typ in ORTE:
         t = alle[band]; z = t.split('\n')
@@ -105,7 +105,7 @@ def main():
         tg = json.load(open(os.path.join(HIER, 'teilgebiete.json'), encoding='utf-8')) if os.path.exists(os.path.join(HIER, 'teilgebiete.json')) else {}
         teile = tg.get('teilgebiete', {}).get(name, []) + tg.get('ensembles', {}).get(name, [])
         if teile: verb.append('Teilgebiete: ' + ' · '.join(f'[[{x}]]' for x in teile))
-        strassen = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(STICH, 'Straßen und Plätze', '*.md'))
+        strassen = sorted(os.path.basename(f)[:-3] for f in sorted(glob.glob(os.path.join(STICH, 'Straßen und Plätze', '*.md')))
                           if f'"[[{name}]]"' in (re.search(r'^liegt_in: (.*)$', frontmatter(f), re.M) or [''])[0])
         if strassen: verb.append('Straßen und Plätze: ' + ' · '.join(f'[[{x}]]' for x in strassen))
         if orgs.get(name): verb.append('Organisationen: ' + ' · '.join(f'[[{o}]]' for o in sorted(orgs[name])))

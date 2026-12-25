@@ -60,19 +60,19 @@ def tabellen(band, text):
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     # Personen (Name + Aliasse), Bauwerke (Adresse)
     personen = {}
-    for f in glob.glob(os.path.join(STICH, 'Personen', '*', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Personen', '*', '*.md'))):
         n = os.path.basename(f)[:-3]; such = [n]
         m = re.search(r'^aliases: (\[.*\])$', frontmatter(f), re.M)
         if m: such += [a.strip().strip('"\'') for a in m.group(1)[1:-1].split(',') if len(a.strip().strip('"\'')) >= 5]
         personen[n] = such
     adressen = {}
-    for f in glob.glob(os.path.join(STICH, 'Bauwerke', '*.md')):
+    for f in sorted(glob.glob(os.path.join(STICH, 'Bauwerke', '*.md'))):
         m = re.search(r'^adresse: "([^"]+)"', frontmatter(f), re.M)
         if m: adressen[os.path.basename(f)[:-3]] = m.group(1)
-    bauwerknamen = [os.path.basename(f)[:-3] for f in glob.glob(os.path.join(STICH, 'Bauwerke', '*.md'))]
+    bauwerknamen = [os.path.basename(f)[:-3] for f in sorted(glob.glob(os.path.join(STICH, 'Bauwerke', '*.md')))]
 
     S = {}   # Name -> {orte, zeilen, alias}
     for band, ort in BAENDE.items():

@@ -121,7 +121,7 @@ def _band(name):
 
 def hausbuch(ort):
     """(Bandname, Teilwörter) des Haus- oder Wohnungsbuchs, dessen Titel im Ort steht, sonst (None, [])."""
-    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + sorted(glob.glob(os.path.join(B, "Wohnungsbuch_*.md")))):
         titel = next((z for z in lies(datei).split("\n") if z.startswith("# ")), "")
         titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", titel).strip()
         tok = re.findall(r"[\wäöüß]+", titel)
@@ -1445,7 +1445,7 @@ def _haus_band(ort):
     """Haus- oder Wohnungsbuch zum Ort; beim Titel zählt nur der Teil vor dem Komma („Zunftgasse 14, Dachgeschoss“)."""
     band = hausbuch(ort or "")[0]
     if band or not ort: return band
-    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + glob.glob(os.path.join(B, "Wohnungsbuch_*.md"))):
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md")) + sorted(glob.glob(os.path.join(B, "Wohnungsbuch_*.md")))):
         titel = re.sub(r"^#\s*(Hausbuch|Wohnungsbuch)\s*", "", next((z for z in lies(datei).split("\n") if z.startswith("# ")), "")).split(",")[0].strip()
         tok = re.findall(r"[\wäöüß]+", titel)
         if tok and all(w.lower() in ort.lower() for w in tok): return os.path.basename(datei)[:-3]

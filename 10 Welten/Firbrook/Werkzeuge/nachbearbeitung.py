@@ -36,8 +36,8 @@ def liste(wert):
 geloescht = []
 if os.path.exists(MARKE):
     grenze = os.path.getmtime(MARKE)
-    for root, _, fs in os.walk(ST):
-        for f in fs:
+    for root, _, fs in sorted(os.walk(ST)):
+        for f in sorted(fs):
             if not f.endswith('.md'):
                 continue
             p = os.path.join(root, f)
@@ -49,8 +49,8 @@ print('Aufgeräumt:', len(geloescht), geloescht[:20])
 
 # ---- Bestand einlesen ----
 notizen = {}
-for root, _, fs in os.walk(ST):
-    for f in fs:
+for root, _, fs in sorted(os.walk(ST)):
+    for f in sorted(fs):
         if f.endswith('.md'):
             p = os.path.join(root, f)
             t = lesen(p); fm = frontmatter(t)
@@ -156,8 +156,8 @@ for d in notizen.values():
 # Stichwortnotizen sind aus den Bänden abgeleitet: Eigenschaft `dokumentart: abgeleitet` direkt unter `typ`.
 # Notizen mit Tag `handgepflegt` bleiben unberührt (dort setzt das Plugin Kanonstatus die Eigenschaft nach OK).
 gesetzt = 0
-for root, _, fs in os.walk(ST):
-    for f in fs:
+for root, _, fs in sorted(os.walk(ST)):
+    for f in sorted(fs):
         if not f.endswith('.md'):
             continue
         p = os.path.join(root, f)

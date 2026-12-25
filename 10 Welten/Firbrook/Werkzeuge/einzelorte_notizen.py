@@ -54,10 +54,10 @@ def zeilen(text, abschnitt):
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     reg = alle['Ortsnamenregister']; n = 0
-    vorhanden = {os.path.basename(f)[:-3] for d in os.listdir(STICH) for f in
-                 [os.path.join(STICH, d, x) for x in os.listdir(os.path.join(STICH, d))] if f.endswith('.md')}
+    vorhanden = {os.path.basename(f)[:-3] for d in sorted(os.listdir(STICH)) for f in
+                 [os.path.join(STICH, d, x) for x in sorted(os.listdir(os.path.join(STICH, d)))] if f.endswith('.md')}
     # Höfe
     NN.ZIEL = os.path.join(STICH, 'Stadtteile und Orte')
     for name, art, fs in zeilen(reg, '5 '):

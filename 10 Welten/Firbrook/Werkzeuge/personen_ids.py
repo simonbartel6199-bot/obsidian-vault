@@ -73,7 +73,7 @@ class Register:
 def abschluss():
     reg = Register()
     da = set()
-    for f in glob.glob(os.path.join(WELT, 'Stichworte', '**', '*.md'), recursive=True):
+    for f in sorted(glob.glob(os.path.join(WELT, 'Stichworte', '**', '*.md'), recursive=True)):
         with open(f, encoding='utf-8') as fh:
             kopf = fh.read(600)
         if re.search(r'^typ:\s*person\b', kopf, re.M):

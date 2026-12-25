@@ -78,7 +78,7 @@ def saetze(text):
 
 
 def main():
-    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in os.listdir(d) if f.endswith('.md')}
+    alle = {f[:-3]: open(os.path.join(d, f), encoding='utf-8').read() for d in (BAND, ERZ) if os.path.isdir(d) for f in sorted(os.listdir(d)) if f.endswith('.md')}
     anhang = {}
     for z in alle['Geschichtsbuch'].split('\n'):
         m = re.match(r'^\| ([^|]+?) \| ([^|]+) \| ([^|]+) \| ([^|]+) \|$', z)
