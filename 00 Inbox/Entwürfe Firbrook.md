@@ -192,7 +192,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| IV · Beruf | 94 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
+| IV · Beruf | 96 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
 
