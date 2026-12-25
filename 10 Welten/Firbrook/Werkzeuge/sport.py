@@ -36,7 +36,7 @@ def main():
         print("Keine Zeit der Geschichte (Chronik leer); nichts zu rechnen."); return
     print("Zeit der Geschichte:", bis.strftime("%d.%m.%Y %H:%M"))
     saison = saison_fuer(bis.date())
-    blatt = ["# Tagesblatt Firbrook\n",
+    blatt = ["---\ndokumentart: arbeit\n---\n", "# Tagesblatt Firbrook\n",   # erzeugt, nur Vorschlag (Simon, 25.12.2026)
              "**Kennzeichnung:** erzeugt; nicht von Hand ändern.\n",
              "*Wie es war: [[Wetterchronik_Firbrook|Wetterchronik]], [[Sportchronik_Firbrook|Sportchronik]], [[Motorsportchronik_Firbrook|Motorsportchronik]] · "
              "Spiele aller Vereine: [[Spielplaene|Spielpläne]], [[Rennkalender]] · wie festgelegt wird: "

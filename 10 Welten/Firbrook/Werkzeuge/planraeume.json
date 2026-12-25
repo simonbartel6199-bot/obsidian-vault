@@ -1549,6 +1549,2116 @@
    "haus": "Zunftgasse_14",
    "band": "Wohnungsbuch_Zunftgasse_14",
    "plan": "Zunftgasse_14_Grundriss.py"
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d01.py",
+   "gebaeude": "Torhaus mit Halsgraben und Zugbrücke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Durchfahrt",
+   "flaeche": 48.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d01.py",
+   "gebaeude": "Torhaus mit Halsgraben und Zugbrücke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Torwächterstube",
+   "flaeche": 58.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d01.py",
+   "gebaeude": "Torhaus mit Halsgraben und Zugbrücke",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Windenstube",
+   "flaeche": 102.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d01.py",
+   "gebaeude": "Torhaus mit Halsgraben und Zugbrücke",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Wehrgeschoss",
+   "flaeche": 102.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d02.py",
+   "gebaeude": "Zwingertor mit Tunnel",
+   "geschoss": "Erdgeschoss",
+   "raum": "Tunnel",
+   "flaeche": 26.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d02.py",
+   "gebaeude": "Zwingertor mit Tunnel",
+   "geschoss": "Erdgeschoss",
+   "raum": "Tunnel",
+   "flaeche": 26.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d02.py",
+   "gebaeude": "Zwingertor mit Tunnel",
+   "geschoss": "Erdgeschoss",
+   "raum": "Tunnel",
+   "flaeche": 48.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d02.py",
+   "gebaeude": "Zwingertor mit Tunnel",
+   "geschoss": "Obergeschoss",
+   "raum": "Geschützkammer",
+   "flaeche": 88.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d03.py",
+   "gebaeude": "Vorburgtor mit Uhr und Glocke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Durchfahrt",
+   "flaeche": 48.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d03.py",
+   "gebaeude": "Vorburgtor mit Uhr und Glocke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Torschreiberstube",
+   "flaeche": 42.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d03.py",
+   "gebaeude": "Vorburgtor mit Uhr und Glocke",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Uhrstube",
+   "flaeche": 85.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d03.py",
+   "gebaeude": "Vorburgtor mit Uhr und Glocke",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Türmerstube",
+   "flaeche": 85.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d03.py",
+   "gebaeude": "Vorburgtor mit Uhr und Glocke",
+   "geschoss": "Glockenstube",
+   "raum": "Glockenstube",
+   "flaeche": 111.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Keller",
+   "raum": "Gewölbekeller, Weinkeller und Kellerstube",
+   "flaeche": 180.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Keller",
+   "raum": "Treppe",
+   "flaeche": 28.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Keller",
+   "raum": "Kühlräume",
+   "flaeche": 28.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Keller",
+   "raum": "Lager und Technik",
+   "flaeche": 28.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Keller",
+   "raum": "Kellerhals",
+   "flaeche": 4.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Gaststube",
+   "flaeche": 190.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Flur und Treppe",
+   "flaeche": 30.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 36.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Vorraum",
+   "flaeche": 9.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC Damen",
+   "flaeche": 10.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC Herren und barrierefrei",
+   "flaeche": 11.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Erdgeschoss",
+   "raum": "Terrasse",
+   "flaeche": 33.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Obergeschoss (Fachwerk)",
+   "raum": "Saal der Schenke",
+   "flaeche": 227.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Obergeschoss (Fachwerk)",
+   "raum": "Flur und Treppe",
+   "flaeche": 36.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Obergeschoss (Fachwerk)",
+   "raum": "Büro des Wirts",
+   "flaeche": 43.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d04.py",
+   "gebaeude": "Burgschenke",
+   "geschoss": "Obergeschoss (Fachwerk)",
+   "raum": "Personal: Umkleide, Pausenraum",
+   "flaeche": 42.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Erdgeschoss",
+   "raum": "Laube",
+   "flaeche": 36.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Erdgeschoss",
+   "raum": "Laden",
+   "flaeche": 66.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Erdgeschoss",
+   "raum": "Kassenhalle",
+   "flaeche": 56.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC, barrierefrei",
+   "flaeche": 7.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 31.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Obergeschoss",
+   "raum": "Lager und Archiv",
+   "flaeche": 77.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Obergeschoss",
+   "raum": "Büro der Museumsleitung",
+   "flaeche": 31.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d05.py",
+   "gebaeude": "Museumskasse",
+   "geschoss": "Obergeschoss",
+   "raum": "Führerstube",
+   "flaeche": 41.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d06.py",
+   "gebaeude": "Marstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Stall",
+   "flaeche": 77.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d06.py",
+   "gebaeude": "Marstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Box 1",
+   "flaeche": 11.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d06.py",
+   "gebaeude": "Marstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Box 2",
+   "flaeche": 11.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d06.py",
+   "gebaeude": "Marstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Box 3",
+   "flaeche": 11.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d06.py",
+   "gebaeude": "Marstall",
+   "geschoss": "Erdgeschoss",
+   "raum": "Sattel- und Geschirrkammer",
+   "flaeche": 11.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d06.py",
+   "gebaeude": "Marstall",
+   "geschoss": "Heuboden",
+   "raum": "Heuboden",
+   "flaeche": 135.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Verlies",
+   "raum": "Verlies",
+   "flaeche": 49.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Verlies",
+   "raum": "Fußpforte",
+   "flaeche": 1.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Strafe und Gericht",
+   "raum": "Strafe und Gericht",
+   "flaeche": 64.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Wachstube",
+   "raum": "Wachstube",
+   "flaeche": 64.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Fundkammer",
+   "raum": "Fundkammer",
+   "flaeche": 81.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Prunkstube",
+   "raum": "Prunkstube",
+   "flaeche": 81.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Turmkapelle",
+   "raum": "Turmkapelle",
+   "flaeche": 92.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d07.py",
+   "gebaeude": "Bergfried",
+   "geschoss": "Trauzimmer",
+   "raum": "Trauzimmer",
+   "flaeche": 100.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "Erdgeschoss",
+   "raum": "Vorratsgewölbe",
+   "flaeche": 95.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "Rittersaal",
+   "raum": "Rittersaal",
+   "flaeche": 95.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "3. Geschoss",
+   "raum": "Harnischkammer",
+   "flaeche": 111.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "4. Geschoss",
+   "raum": "Herrenkammer",
+   "flaeche": 116.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "5. Geschoss",
+   "raum": "Schreibstube",
+   "flaeche": 116.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "6. Geschoss",
+   "raum": "Gästekammer 1",
+   "flaeche": 26.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "6. Geschoss",
+   "raum": "Gästekammer 2",
+   "flaeche": 25.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "6. Geschoss",
+   "raum": "Gästekammer 3",
+   "flaeche": 19.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "6. Geschoss",
+   "raum": "Flur",
+   "flaeche": 19.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "6. Geschoss",
+   "raum": "Treppenflur",
+   "flaeche": 53.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "7. Geschoss",
+   "raum": "Kammer 1",
+   "flaeche": 26.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "7. Geschoss",
+   "raum": "Kammer 2",
+   "flaeche": 19.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d08.py",
+   "gebaeude": "Wohnturm 1",
+   "geschoss": "7. Geschoss",
+   "raum": "Gesindestube",
+   "flaeche": 100.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "Erdgeschoss",
+   "raum": "Holz- und Vorratsgewölbe",
+   "flaeche": 76.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "Diele",
+   "raum": "Diele",
+   "flaeche": 76.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "Kemenate",
+   "raum": "Kemenate",
+   "flaeche": 91.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "Frauenzimmer",
+   "raum": "Frauenzimmer",
+   "flaeche": 98.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "Schlafkammer",
+   "raum": "Schlafkammer",
+   "flaeche": 103.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "Kinderkammer",
+   "raum": "Kinderkammer",
+   "flaeche": 103.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "7. Geschoss",
+   "raum": "Kleider- und Wäschekammer",
+   "flaeche": 96.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "8. Geschoss",
+   "raum": "Mägdekammer 1",
+   "flaeche": 21.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "8. Geschoss",
+   "raum": "Mägdekammer 2",
+   "flaeche": 19.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "8. Geschoss",
+   "raum": "Flur",
+   "flaeche": 91.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d09.py",
+   "gebaeude": "Wohnturm 2",
+   "geschoss": "9. Geschoss",
+   "raum": "Trockenboden und Lager",
+   "flaeche": 135.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "Keller",
+   "raum": "Gewölbekeller",
+   "flaeche": 84.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle",
+   "flaeche": 44.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "Erdgeschoss",
+   "raum": "Kanzlei des Kastellans",
+   "flaeche": 18.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC",
+   "flaeche": 5.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "Erdgeschoss",
+   "raum": "Flur",
+   "flaeche": 13.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Speisekammer",
+   "flaeche": 3.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Wohnküche",
+   "flaeche": 80.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Wohnstube",
+   "flaeche": 92.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 16.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Schlafkammer der Eltern",
+   "flaeche": 78.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Kinderbad",
+   "flaeche": 7.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Spielstube",
+   "flaeche": 38.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Kinderkammer 1",
+   "flaeche": 23.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Kinderkammer 2",
+   "flaeche": 25.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "5. Obergeschoss",
+   "raum": "Gästekammer",
+   "flaeche": 47.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "5. Obergeschoss",
+   "raum": "Studierstube",
+   "flaeche": 49.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "6. Geschoss",
+   "raum": "Nähstube und Spielboden",
+   "flaeche": 136.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d10.py",
+   "gebaeude": "Wohnturm 3",
+   "geschoss": "7. Geschoss",
+   "raum": "Wäsche- und Trockenboden",
+   "flaeche": 136.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "Erdgeschoss",
+   "raum": "Burgküche",
+   "flaeche": 76.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "Erdgeschoss",
+   "raum": "Vorratskammer",
+   "flaeche": 7.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Backstube",
+   "flaeche": 84.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Lehrküche",
+   "flaeche": 95.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "2. Obergeschoss",
+   "raum": "WC",
+   "flaeche": 3.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bad Gästezimmer 1",
+   "flaeche": 4.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bad Gästezimmer 2",
+   "flaeche": 4.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Gästezimmer 1",
+   "flaeche": 22.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Gästezimmer 2",
+   "flaeche": 28.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 40.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Bad Gästezimmer 3",
+   "flaeche": 4.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Bad Gästezimmer 4",
+   "flaeche": 4.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Gästezimmer 3",
+   "flaeche": 22.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Gästezimmer 4",
+   "flaeche": 28.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 40.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "5. Obergeschoss",
+   "raum": "Salon der Gäste",
+   "flaeche": 105.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "6. Geschoss",
+   "raum": "Bad der Brautsuite",
+   "flaeche": 13.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "6. Geschoss",
+   "raum": "Brautsuite: Schlafkammer",
+   "flaeche": 130.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d11.py",
+   "gebaeude": "Wohnturm 4",
+   "geschoss": "7. Geschoss",
+   "raum": "Brautsuite: Turmstube",
+   "flaeche": 145.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "Erdgeschoss",
+   "raum": "Schatzkammer I",
+   "flaeche": 42.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "Erdgeschoss",
+   "raum": "Vorraum",
+   "flaeche": 25.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Schatzkammer II",
+   "flaeche": 42.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Vorraum",
+   "flaeche": 25.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Erker über Eck",
+   "flaeche": 6.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Archiv der Burg",
+   "flaeche": 82.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Erker über Eck",
+   "flaeche": 4.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bibliothek mit Lesesaal",
+   "flaeche": 82.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "6. Geschoss",
+   "raum": "Restaurierungswerkstatt",
+   "flaeche": 120.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d12.py",
+   "gebaeude": "Wohnturm 5",
+   "geschoss": "7. Geschoss",
+   "raum": "Depot",
+   "flaeche": 120.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle der Krippen",
+   "flaeche": 80.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Krippen aus mehreren Jahrhunderten",
+   "flaeche": 80.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Christbaumschmuck und Hauskapelle",
+   "flaeche": 91.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Hauskapelle im Kapellenerker",
+   "flaeche": 7.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Weihnachtsstube um 1900",
+   "flaeche": 91.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Gebäck und Bräuche",
+   "flaeche": 91.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "6. Geschoss",
+   "raum": "Küche, Konditorei und Flur",
+   "flaeche": 79.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "6. Geschoss",
+   "raum": "Flur",
+   "flaeche": 18.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "6. Geschoss",
+   "raum": "Personal und Lager",
+   "flaeche": 13.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "6. Geschoss",
+   "raum": "WC",
+   "flaeche": 9.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "6. Geschoss",
+   "raum": "WC barrierefrei",
+   "flaeche": 9.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d13.py",
+   "gebaeude": "Wohnturm 6",
+   "geschoss": "7. Geschoss",
+   "raum": "Turmcafé Zum Stern",
+   "flaeche": 131.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Erdgeschoss",
+   "raum": "Schiff",
+   "flaeche": 84.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Erdgeschoss",
+   "raum": "Chorbogen",
+   "flaeche": 4.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Erdgeschoss",
+   "raum": "Chor",
+   "flaeche": 28.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Empore",
+   "raum": "Herrschaftsempore",
+   "flaeche": 20.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Empore",
+   "raum": "Empore an der Westwand",
+   "flaeche": 8.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Turmkammer",
+   "raum": "Sakristei",
+   "flaeche": 28.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d15.py",
+   "gebaeude": "Kapelle mit Chorturm",
+   "geschoss": "Glockenstube",
+   "raum": "Glockenstube",
+   "flaeche": 32.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d16.py",
+   "gebaeude": "Festsaal mit Vorhalle",
+   "geschoss": "Vorhalle",
+   "raum": "Vorhalle",
+   "flaeche": 142.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d16.py",
+   "gebaeude": "Festsaal mit Vorhalle",
+   "geschoss": "Vorhalle",
+   "raum": "Toiletten",
+   "flaeche": 14.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d16.py",
+   "gebaeude": "Festsaal mit Vorhalle",
+   "geschoss": "Vorhalle",
+   "raum": "Anrichte mit Spülküche",
+   "flaeche": 15.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d16.py",
+   "gebaeude": "Festsaal mit Vorhalle",
+   "geschoss": "Saal",
+   "raum": "Saal",
+   "flaeche": 207.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d16.py",
+   "gebaeude": "Festsaal mit Vorhalle",
+   "geschoss": "Musikantenempore",
+   "raum": "Musikantenempore",
+   "flaeche": 37.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "Erdgeschoss",
+   "raum": "Windfang, Empfang und Ablage",
+   "flaeche": 45.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 14.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "Erdgeschoss",
+   "raum": "Frühstücksraum",
+   "flaeche": 36.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Aufenthaltsraum",
+   "flaeche": 76.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 6.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "1. Obergeschoss",
+   "raum": "WC",
+   "flaeche": 6.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Spielraum",
+   "flaeche": 8.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 34.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Zimmer · barrierefrei",
+   "flaeche": 20.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 20.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 19.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 34.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 20.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 20.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 19.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "3. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 34.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 20.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 20.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Zimmer",
+   "flaeche": 19.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "4. Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "5. Geschoss",
+   "raum": "Flur",
+   "flaeche": 53.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "5. Geschoss",
+   "raum": "Zimmer",
+   "flaeche": 45.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "5. Geschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "5. Geschoss",
+   "raum": "Zimmer",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "5. Geschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "6. Geschoss",
+   "raum": "Flur",
+   "flaeche": 53.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "6. Geschoss",
+   "raum": "Dachstube mit Teeküche",
+   "flaeche": 50.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "6. Geschoss",
+   "raum": "Betreuerzimmer",
+   "flaeche": 20.3,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "6. Geschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "6. Geschoss",
+   "raum": "Betreuerzimmer",
+   "flaeche": 19.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d17.py",
+   "gebaeude": "Jugendherberge",
+   "geschoss": "6. Geschoss",
+   "raum": "Bad",
+   "flaeche": 3.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Esszimmer",
+   "flaeche": 48.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle mit Ahnengalerie",
+   "flaeche": 36.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 31.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC",
+   "flaeche": 2.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Obergeschoss",
+   "raum": "Salon",
+   "flaeche": 57.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Obergeschoss",
+   "raum": "Diele",
+   "flaeche": 27.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Obergeschoss",
+   "raum": "Bibliothek",
+   "flaeche": 22.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Obergeschoss",
+   "raum": "Gästezimmer",
+   "flaeche": 12.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Obergeschoss",
+   "raum": "Bad",
+   "flaeche": 3.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Dachgeschoss",
+   "raum": "Schlafzimmer der Burgherren",
+   "flaeche": 30.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad der Burgherren",
+   "flaeche": 17.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Dachgeschoss",
+   "raum": "Flur",
+   "flaeche": 28.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Dachgeschoss",
+   "raum": "Bad",
+   "flaeche": 6.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Dachgeschoss",
+   "raum": "Zimmer von Bethan",
+   "flaeche": 19.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d18.py",
+   "gebaeude": "Burgvogtei",
+   "geschoss": "Dachgeschoss",
+   "raum": "Zimmer für Ieuan und Gäste",
+   "flaeche": 18.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d19.py",
+   "gebaeude": "Rondell und Schalenturm (Regelform)",
+   "geschoss": "Rondell · Erdgeschoss",
+   "raum": "Geschützkammer",
+   "flaeche": 66.5,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d19.py",
+   "gebaeude": "Rondell und Schalenturm (Regelform)",
+   "geschoss": "Rondell · Obergeschoss",
+   "raum": "Wehrkammer",
+   "flaeche": 78.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d19.py",
+   "gebaeude": "Rondell und Schalenturm (Regelform)",
+   "geschoss": "Rondell · Wehrplatte",
+   "raum": "Wehrplatte",
+   "flaeche": 120.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d19.py",
+   "gebaeude": "Rondell und Schalenturm (Regelform)",
+   "geschoss": "Schalenturm · Erdgeschoss",
+   "raum": "Schalenturm",
+   "flaeche": 29.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d19.py",
+   "gebaeude": "Rondell und Schalenturm (Regelform)",
+   "geschoss": "Schalenturm · 1. Boden",
+   "raum": "Schalenturm",
+   "flaeche": 29.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d19.py",
+   "gebaeude": "Rondell und Schalenturm (Regelform)",
+   "geschoss": "Schalenturm · Wehrgangboden",
+   "raum": "Schalenturm",
+   "flaeche": 29.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d20.py",
+   "gebaeude": "Überdachte Gänge",
+   "geschoss": "Wohnturm 3 → Kapelle · Treppengang · ca. 28 m",
+   "raum": "Gang",
+   "flaeche": 69.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d20.py",
+   "gebaeude": "Überdachte Gänge",
+   "geschoss": "Wohnturm 6 → Burgvogtei · ca. 23 m",
+   "raum": "Gang",
+   "flaeche": 58.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d20.py",
+   "gebaeude": "Überdachte Gänge",
+   "geschoss": "Wohnturm 1 → Jugendherberge · ca. 18 m",
+   "raum": "Gang",
+   "flaeche": 43.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d20.py",
+   "gebaeude": "Überdachte Gänge",
+   "geschoss": "Wohnturm 4 → Festsaal · ca. 10 m",
+   "raum": "Gang",
+   "flaeche": 25.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Burg",
+   "band": "Bauwerksbuch_Burg",
+   "plan": "d20.py",
+   "gebaeude": "Überdachte Gänge",
+   "geschoss": "Bergfried → Wohnturm 6 · ca. 7 m",
+   "raum": "Gang",
+   "flaeche": 17.5,
+   "wohnflaeche": null
   }
  ],
  "masse": [

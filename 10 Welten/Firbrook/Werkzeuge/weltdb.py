@@ -739,6 +739,7 @@ def bauen(still=False):
     zeitleiste_lesen(ding, aliase, eig, bez, dinge, K)
     raeume_lesen(ding, aliase, eig, bez, dinge, K)
     gf_raeume_lesen(ding, aliase, eig, bez, dinge, K)
+    plan_raeume_lesen(ding, eig, bez, dinge, K)
     namen_nachtragen(ding, aliase, eig, bez, dinge, K)
     # Sport: alle Spiele der Saison, Spielverläufe der Vereine aus dem Tal mit Torschützen, Kader als Mitgliedschaft
     sp = sport_lesen(aliase, bez)
@@ -1623,6 +1624,28 @@ def raeume_lesen(ding, aliase, eig, bez, dinge, K):
                     tabelle.append((n_, fm[1], bereich or kap[3:].strip()))
         for n_, fl, ber in tabelle:
             if n_.lower() not in gesehen: raum(n_, fl, ber)
+
+
+def plan_raeume_lesen(ding, eig, bez, dinge, K):
+    """Räume der Detailserien in Bauwerksbüchern (Burg) aus den Plänen (planraeume.json; Simon, 25.12.2026): das Buch nennt
+    die Räume nur im Text und in Koordinatentabellen, maßgeblich ist der Plan (Leitfaden Pläne, Abschnitt 8). Als
+    „Raum (Gebäude, Bauwerk)“ mit Fläche aus der Geometrie, Gebäude und Geschoss, liegt_in dem Bauwerk; Quelle „plan:…“,
+    damit die Prüfung der Pläne (Teil 9) sie nicht als Räume des Buchs zählt."""
+    pr = os.path.join(HIER, "planraeume.json")
+    if not os.path.exists(pr): return
+    zaehl = {}
+    for r in json.load(open(pr, encoding="utf-8"))["raeume"]:
+        band = r.get("band") or ""
+        if not band.startswith("Bauwerksbuch_"): continue
+        kopf = _lies(os.path.join(B, band + ".md"))[:4000]
+        st = re.search(r"\bST-\d+\b", kopf); st = st[0] if st and st[0] in dinge else None
+        bau = re.sub(r"\s*\(.*\)$", "", dinge[st][2]) if st else band.split("_", 1)[1]
+        k_ = (band, r["gebaeude"], r["geschoss"], r["raum"]); zaehl[k_] = zaehl.get(k_, 0) + 1
+        i = K.hole("FB-R", "plan|" + "|".join(str(x) for x in k_) + (f"|{zaehl[k_]}" if zaehl[k_] > 1 else ""))
+        ding(i, "raum", f"{r['raum']} ({r['gebaeude']}, {bau})", band)
+        eig.extend(((i, "flaeche", f"{r['flaeche']:.1f}".replace(".", ",")), (i, "bereich", f"{r['gebaeude']} · {r['geschoss']}"),
+                    (i, "gebaeude", r["gebaeude"]), (i, "geschoss", r["geschoss"]), (i, "quelle", f"plan:{r['plan']}")))
+        if st: bez.append((i, "liegt_in", st, band))
 
 
 def gf_raeume_lesen(ding, aliase, eig, bez, dinge, K):
@@ -4358,7 +4381,7 @@ def selbst():
             if len(rs) > 3: H(T, f"{band}: {len(rs)} Räume im Plan ({wo}), die das Buch nicht einzeln nennt: {', '.join(r for r, _ in rs[:6])}{' …' if len(rs) > 6 else ''}")
             else:
                 for r, fl in rs: H(T, f"{band}: {r} ({wo}, {fl:.1f} m²) steht im Plan, das Buch nennt den Raum nicht".replace(".", ",", 1))
-        if fehlt_db: H(T, f"{band}: {len(fehlt_db)} Räume des Plans stehen im Buch, die Datenbank kennt sie nicht als Raum ({', '.join(fehlt_db[:8])}{' …' if len(fehlt_db) > 8 else ''})")
+        if fehlt_db and buch: H(T, f"{band}: {len(fehlt_db)} Räume des Plans stehen im Buch, die Datenbank kennt sie nicht als Raum ({', '.join(fehlt_db[:8])}{' …' if len(fehlt_db) > 8 else ''})")
         plan_n = [_rn(r) for _, _, r, _, _ in plan]
         for k_, n, anker, _ in buch:
             mehrzahl = k_.endswith(("en", "n")) and any(p_.startswith(k_[:-2] if k_.endswith("en") else k_[:-1]) for p_ in plan_n)   # „Abkalbebuchten“ = „Abkalbebucht 1“, „Abkalbebucht 2“
