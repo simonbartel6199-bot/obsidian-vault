@@ -66,9 +66,9 @@ Figur, sondern ein Werbeplakat.
 
 | Tiefe | Wer | Umfang je Person | Wo geregelt |
 |---|---|---|---|
-| **Eintrag im Personenband** | alle benannten Menschen eines Ortes oder einer Organisation | zwei bis fünf Sätze, sechs bis zehn Zeilen | Teil P |
+| **Eintrag im Personenband** | alle benannten Menschen eines Ortes oder einer Organisation | zwei bis fünf Sätze, 150 bis 600 Zeichen | Teil P |
 | **Kurzprofil** | Familie und Umfeld der Hauptfiguren, Nebenfiguren mit eigenen Szenen | — | Leitfaden Kurzprofilband |
-| **Vollprofil** | Hauptfiguren | 440 bis 600 Zeilen | Leitfaden Vollprofil |
+| **Vollprofil** | Hauptfiguren | 25.000 bis 50.000 Zeichen | Leitfaden Vollprofil |
 
 **Wer ein tieferes Profil hat, steht in der flacheren Stufe trotzdem** — mit Absatz und
 Verweis, damit der Personenband vollständig bleibt.
@@ -153,13 +153,16 @@ Menschen stehen im Stadtteilband, Kapitel 13 (Leitfaden Viertelband, 19b).
 
 ### P 2 · Umfang
 
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
+
 | Ort | Richtwert |
 |---|---|
-| **kleiner Ort, zehn bis zwanzig Personen** | 120 bis 220 Zeilen |
-| **Hauptort, dreißig bis fünfzig Personen** | 280 bis 450 Zeilen |
+| **kleiner Ort, zehn bis zwanzig Personen** | 8.000 bis 18.000 Zeichen |
+| **Hauptort, dreißig bis fünfzig Personen** | 18.000 bis 35.000 Zeichen |
 
-**Richtwert je Person: sechs bis zehn Zeilen.** Gezählt werden die nicht leeren Zeilen
-(Regelbuch 2.6).
+**Richtwert je Person: 150 bis 600 Zeichen**, zwei bis fünf Sätze. **Die Spannen sind
+Richtwerte, keine Vorgabe;** ein Eintrag, der sagt, wer die Person ist, was sie tut und woran
+man sie festmacht, ist vollständig, auch wenn er kürzer ist.
 
 ---
 
