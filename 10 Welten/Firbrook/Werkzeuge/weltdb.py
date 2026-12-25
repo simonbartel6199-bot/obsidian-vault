@@ -373,6 +373,32 @@ def bauen(still=False):
             aliase.extend(((fr.lower(), i), (f"{fr} {typ}".lower(), i)))
             eig.extend(((i, "funkrufname", fr), (i, "fahrzeugtyp", typ), (i, "baujahr", bj), (i, "stellplatz", platz), (i, "quelle", band)))
 
+    # Wagen, die nur in einem Hausbuch stehen (Simon, 25.12.2026: Autos der Eltern in der Remise der Kurstraße 5): „an Tor N ein
+    # **Name** … in Farbe“ im Absatz „**Nebengebäude.**“; wer sie fährt, aus „Die zwei Elektrowagen fahren A und B“. Wagen aus dem
+    # Fuhrparkdokument (Shelby, Audi RS 5) werden dort gelesen und hier übergangen.
+    fz_fp = set()
+    fp_txt = _lies(os.path.join(B, "Fuhrparkdokument_Privatfahrzeuge.md")) if os.path.exists(os.path.join(B, "Fuhrparkdokument_Privatfahrzeuge.md")) else ""
+    for m_ in re.finditer(r"^#### ([^·]+?) · ([^·]+?) ·", fp_txt, re.M): fz_fp.update((m_[1].strip().lower(), m_[2].strip().lower()))
+    pers_v = {a.split()[0]: j for a, j in aliase if j.startswith("FB-P") and " " in a}
+    for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md"))):
+        band = os.path.basename(datei)[:-3]
+        absatz = next((z for z in _lies(datei).split("\n") if z.startswith("**Nebengebäude.**")), "")
+        fahrer = re.search(r"Die (?:zwei|beiden) \w+ fahren ([A-ZÄÖÜ][\wäöüßáéíóú]+) und ([A-ZÄÖÜ][\wäöüßáéíóú]+)", absatz)
+        fahrer = [pers_v.get(x.lower()) for x in fahrer.groups()] if fahrer else []
+        bj = re.search(r"beide von (\d{4})", absatz)
+        for m_ in re.finditer(r"an Tor (\d) (?:der|die|das|ein|eine) \*\*([^*]+)\*\*([^,.]*?)(?= und an Tor|[,.])", absatz):
+            name = m_[2].strip()
+            if any(name.lower() in x or x in name.lower() for x in fz_fp): continue
+            i = K.hole("FB-FZ", f"{band}|{name}")
+            ding(i, "fahrzeug", name, band); aliase.append((name.lower(), i))
+            farbe = re.search(r"\bin (.+)$", m_[3].strip())
+            eig.extend(((i, "stellplatz", f"Remise, Tor {m_[1]}"), (i, "quelle", band), (i, "privat", name)))
+            if farbe: eig.append((i, "ausfuehrung", farbe[1].strip()))
+            eig.append((i, "fahrzeugtyp", (name + " " + re.sub(r"\s*\bin .+$", "", m_[3].strip())).strip()))
+            if bj: eig.append((i, "baujahr", bj[1]))
+            for f_ in fahrer:
+                if f_: bez.append((f_, "faehrt", i, band))
+
     # Privatfahrzeuge der sieben und Rennwagen: „#### Name · Typ · Baujahr · Stellplatz“ unter „### Person“ bzw. „## 4 · Rennwagen“
     privat = os.path.join(B, "Fuhrparkdokument_Privatfahrzeuge.md")
     if os.path.exists(privat):
@@ -731,6 +757,60 @@ def bauen(still=False):
             ziel = next((i for n, i in orte_kp if re.search(r"(?<![\wäöüß])" + re.escape(n) + r"(?![\wäöüß])", kl)), None)
             if ziel:
                 bez.append((wer, "wohnt_in" if dinge[ziel][1] == "hof" else "wohnt_in_viertel", ziel, band)); hat_w.add(wer)
+    # Kurzprofile, Steckbrief (Simon, 25.12.2026): Adresse im Wohnort („Villa Kurstraße 5“, „**Lavendelweg 9**“) → wohnt_in;
+    # Zuordnung („Senaras Vater“, „Sohn von Séarlas O'Halloran“, „Ehefrau von …“) → Familie; Beziehungsstatus „mit X zusammen“ → Partner
+    adressen = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art == "adresse"), key=lambda x: -len(x[0]))
+    hat_adr = {v for v, art, z, q in bez if art == "wohnt_in"}
+    schon_f = {(v, art, z) for v, art, z, q in bez}
+    REL = {"vater": "eltern", "mutter": "eltern", "großvater": "großeltern", "großmutter": "großeltern", "sohn": "kind", "tochter": "kind",
+           "ehemann": "ehe", "ehefrau": "ehe", "enkel": "enkel", "enkelin": "enkel"}
+    def neu_bez(a, art, b, q):
+        if a and b and a != b and (a, art, b) not in schon_f and (b, art, a) not in schon_f or art in ("elternteil_von", "grosselternteil_von") and a and b and (a, art, b) not in schon_f:
+            bez.append((a, art, b, q)); schon_f.add((a, art, b))
+    for datei in sorted(glob.glob(os.path.join(B, "Kurzprofile*.md"))):
+        band = os.path.basename(datei)[:-3]; text = _lies(datei)
+        im_band = {}
+        haupt = re.match(r"Kurzprofile_Umfeld_(.+)$", band)
+        for h in re.findall(r"^##\s+(.+?)\s*$", text, re.M):
+            ids = {j for a_, j in aliase if a_ == h.strip().lower() and j.startswith("FB-P")}
+            if len(ids) == 1: im_band[h.split()[0].lower()] = next(iter(ids))
+        if haupt:
+            hn = falt(haupt[1].replace("_", " ").split()[0])
+            for a_, j in aliase:
+                if j.startswith("FB-P") and " " in a_ and falt(a_.split()[0]) == hn: im_band.setdefault(a_.split()[0], j)
+        def wen(t):
+            t = t.strip()
+            ids = {j for a_, j in aliase if a_ == t.lower() and j.startswith("FB-P")}
+            if len(ids) == 1: return next(iter(ids))
+            return im_band.get(t.split()[0].lower()) if t else None
+        wer = None
+        for z in text.split("\n"):
+            h = re.match(r"^##\s+(.+?)\s*$", z)
+            if h: wer = im_band.get(h[1].split()[0].lower()) if wen(h[1]) else None; continue
+            if not wer: continue
+            m = re.match(r"^\|\s*\*\*(Wohnort|Zuordnung|Beziehungsstatus)\*\*\s*\|\s*(.+?)\s*\|", z)
+            if not m: continue
+            feld, wert = m[1], re.sub(r"\*\*", "", m[2])
+            if feld == "Wohnort" and wer not in hat_adr:
+                kl = wert.lower()
+                ziel = next((i for n, i in adressen if re.search(r"(?<![\wäöüß])" + re.escape(n) + r"(?![\d\w])", kl)), None)
+                if ziel: bez.append((wer, "wohnt_in", ziel, band)); hat_adr.add(wer)
+            elif feld == "Zuordnung":
+                for teil in re.split(r";\s*", wert):
+                    a = re.match(r"^([A-ZÄÖÜ][\wäöüßáéíóú']+)s (Vater|Mutter|Großvater|Großmutter|Sohn|Tochter|Enkel|Enkelin)$", teil.strip())
+                    b = re.match(r"^(Vater|Mutter|Großvater|Großmutter|Sohn|Tochter|Ehemann|Ehefrau|Enkel|Enkelin) von (.+)$", teil.strip())
+                    if a: rel, x = a[2].lower(), wen(a[1])
+                    elif b: rel, x = b[1].lower(), wen(b[2])
+                    else: continue
+                    r_ = REL[rel]
+                    if r_ == "eltern": neu_bez(wer, "elternteil_von", x, band)
+                    elif r_ == "kind": neu_bez(x, "elternteil_von", wer, band)
+                    elif r_ == "großeltern": neu_bez(wer, "grosselternteil_von", x, band)
+                    elif r_ == "enkel": neu_bez(x, "grosselternteil_von", wer, band)
+                    elif r_ == "ehe": neu_bez(wer, "ehe_mit", x, band)
+            elif feld == "Beziehungsstatus":
+                p_ = re.search(r"\bmit (.+?) zusammen\b", wert)
+                if p_: neu_bez(wer, "partner_von", wen(p_[1]), band)
     # Wer nicht im Buch der Menschen steht: Viertel der Stichwortnotiz als Wohnviertel (ohne Adresse)
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
@@ -843,8 +923,8 @@ TYPWORT = re.compile(r"(?i)\b(Bäckerei|Backstube|Metzgerei|Konditorei|Confiseri
                      r"Manufaktur|Werkstatt|Schreinerei|Tischlerei|Schmiede|Glasbläserei|Töpferei|Goldschmiede|Uhrmacher\w*|Schneiderei|"
                      r"Schuhmacherei|Kerzenzieherei|Schnitzerei|Imbiss|Restaurant|Bistro|Stube|Käserei|Salon|Friseur\w*|Optiker|Sparkasse|"
                      r"Markt|Supermarkt|Fischhandel|Räucherei|Gärtnerei|Blumen\w*|Werft|Bootsbau\w*|Sägewerk|Mühle|Garage|Tankstelle|Hofladen|"
-                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
-BETRIEB_BAENDE = re.compile(r"^(Viertelband_|Ortsband_|Themenband_Wirtschaft|Themenband_Kultur|Themenband_Land|Buch_der_Menschen)")
+                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering|Kita|Kindergarten|Zimmerei|Bauunternehmen|Getränkehandel|Baustoffe|Haustechnik|Druckerei)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
+BETRIEB_BAENDE = re.compile(r"^(Viertelband_|Ortsband_|Themenband_Wirtschaft|Themenband_Kultur|Themenband_Land|Themenband_Kitas|Buch_der_Menschen)")
 FUEHRT = re.compile(r"(?i)\b(Inhaber\w*|Wirt\b|Wirtin|Wirte|führt\w*|Chef\w*|Besitzer\w*|gehört|Leiter\w*|leitet|\w*[Mm]eister\w*)\b")   # auch „Käsermeisterin“, „Bäckermeister“
 RUHE = re.compile(r"(?i)\bRuhetag(?:e)? (?:ist )?(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)|\b(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags)(?:nachmittags?)? (?:zu|geschlossen)\b")
 
@@ -858,11 +938,15 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(datei)[:-3]
         if not BETRIEB_BAENDE.match(band): continue
-        strasse = None
+        strasse = None; kopf = None
         for z in _lies(datei).split("\n"):
             h = re.match(r"^#{2,4}\s+(.+?)\s*$", z)
             if h: strasse = strassen.get(re.sub(r"^\d+[.\d]* · ", "", h[1]).strip().lower()); continue
+            if z.startswith("|"):
+                if not z.startswith(("| **", "|---", "| ---")): kopf = z.split("|")[1].strip()   # Tabellenkopf
+            else: kopf = None
             m = re.match(r"^\s*-\s+\*\*([^*]{3,60})\*\*(.*)$", z)
+            if not m and kopf in ("Betrieb", "Kita"): m = re.match(r"^\|\s*\*\*([^*]{3,60})\*\*(.*)$", z)   # Zeile einer Betriebs- oder Kita-Tabelle (25.12.2026)
             if not m: continue
             name = re.sub(r"\s+", " ", m[1]).strip(" ,.:;")
             if name.lower() in personen or not TYPWORT.search(name) or re.match(r"(?i)^(Läden|Filialen|Wochenmarkt|Markt)$", name): continue
@@ -885,10 +969,10 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
                 pi = personen.get(re.sub(r"^(Dr\.|Prof\.)\s+", "", pn.strip()).lower()) or personen.get(pn.strip().lower())
                 if not pi: continue
                 vor = rest[:rest.find("**" + pn)][-60:]
-                angestellt = re.search(r"(?i)angestellt|mitarbeit|kellner|aushilf|lehrling|azubi|auszubild|verkäufer|bedienung", vor[-30:])
+                angestellt = re.search(r"(?i)angestellt|mitarbeit|kellner|aushilf|lehrling|azubi|auszubild|verkäufer|bedienung|gesell", vor[-30:])
                 bez.append((pi, "arbeitet_bei" if angestellt else "fuehrt" if FUEHRT.search(vor) or rest.find("**" + pn) < 25 else "arbeitet_bei", i, band))
     # Personeneinträge „**Name (Alter), Rolle**“: Rolle nennt einen Betrieb → arbeitet_bei / fuehrt
-    namen = sorted(gefunden.items(), key=lambda x: -len(x[0]))
+    namen = sorted(gefunden.items(), key=lambda x: -len(x[0])); fest_angestellt = set()
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?) \(\d+\),\s*([^*]+)\*\*")
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(datei)[:-3]
@@ -901,16 +985,33 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
             for n, i in namen:
                 if n in rolle:
                     danach = z[e.end():e.end() + 90]
-                    angestellt = re.search(r"(?i)angestellt|kellner|aushilf|lehrling|auszubild|bedienung", rolle + " " + danach)
+                    angestellt = re.search(r"(?i)angestellt|kellner|aushilf|lehrling|auszubild|bedienung|servicekraft|assistent|gesell|mechaniker|erzieher|barkeeper", rolle + " " + danach)
+                    if angestellt: fest_angestellt.add((pi, i))
                     bez.append((pi, "fuehrt" if not angestellt and (FUEHRT.search(rolle) or FUEHRT.search(danach)) else "arbeitet_bei", i, band)); break
+    # Kurzprofile: „| **Beruf** | … bei <Betrieb> …“ im Steckbrief (Simon, 25.12.2026); führt nur, wer Inhaber oder Geschäftsführer ist;
+    # wer im Ruhestand ist, arbeitet nicht mehr dort
+    for datei in sorted(glob.glob(os.path.join(B, "Kurzprofile*.md"))):
+        band = os.path.basename(datei)[:-3]; wer = None
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"^##\s+(.+?)\s*$", z)
+            if h: wer = personen.get(h[1].strip().lower()); continue
+            m = re.match(r"^\|\s*\*\*Beruf\*\*\s*\|\s*(.+?)\s*\|", z)
+            if not (m and wer) or re.search(r"(?i)ruhestand", m[1]): continue
+            t = m[1].lower()
+            for n, i in namen:
+                if n in t:
+                    if re.match(r"(?i)(inhaber\w*|geschäftsführer\w*)\b", m[1]): bez.append((wer, "fuehrt", i, band))
+                    else: bez.append((wer, "arbeitet_bei", i, band)); fest_angestellt.add((wer, i))
+                    break
     # Bereinigen: Nachname im Betriebsnamen → führt; wer einen Betrieb führt, arbeitet dort nicht zusätzlich
     pname = {i: n for n, i in personen.items()}
     bname = {i: n for n, i in gefunden.items()}
-    neu = []
+    neu = []; schon = set()
     for v, art, zu, q in bez:
-        if art == "arbeitet_bei" and v in pname and zu in bname and pname[v].split()[-1] in bname[zu].split():
+        if art == "arbeitet_bei" and v in pname and zu in bname and pname[v].split()[-1] in bname[zu].split() and (v, zu) not in fest_angestellt:
             art = "fuehrt"
-        neu.append((v, art, zu, q))
+        if (v, art, zu) in schon: continue   # doppelt
+        schon.add((v, art, zu)); neu.append((v, art, zu, q))
     fuehrt = {(v, zu) for v, art, zu, q in neu if art == "fuehrt"}
     bez[:] = [x for x in neu if not (x[1] == "arbeitet_bei" and (x[0], x[2]) in fuehrt)]
     # Vereine: Übersichtstabelle des Buchs der kleinen Vereine
@@ -3369,7 +3470,8 @@ BETRIEBSART = [
     ("Hotel", r"Hotel|Pension|Herberge"),
     ("Tankstelle", r"Tankstelle"),
     ("Bankett und Service", r"Bankett|Catering"),   # arbeitet auf Bestellung, ohne Öffnungszeit
-    ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage|Schreinerei|Zimmerei|Tischlerei|Molkerei"),
+    ("Kita", r"\bKita\b|Kindergarten"),   # Öffnungszeiten nennt der Themenband Kitas nicht (25.12.2026)
+    ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage|Schreinerei|Zimmerei|Tischlerei|Molkerei|Autohaus|Bauunternehmen|Baustoffe|Haustechnik|Getränkehandel"),
     ("Laden in den Gassen", r"Goldschmiede|Uhrmacher|Schuhmacherei|Schneiderei|Töpferei|Glasbläserei|Schnitzerei|Kerzenzieherei|Manufaktur|Atelier|Galerie"),
     ("Laden an den Hauptstraßen", r"Boutique|Buchhandlung|Optiker|Drogerie|Schuh|Mode|Laden|\wladen\b|General Store"),
 ]
@@ -4385,6 +4487,7 @@ def selbst():
         plan_n = [_rn(r) for _, _, r, _, _ in plan]
         for k_, n, anker, _ in buch:
             mehrzahl = k_.endswith(("en", "n")) and any(p_.startswith(k_[:-2] if k_.endswith("en") else k_[:-1]) for p_ in plan_n)   # „Abkalbebuchten“ = „Abkalbebucht 1“, „Abkalbebucht 2“
+            if not any(gs_.lower() in (anker or "").lower() or (g_ and g_.lower() in (anker or "").lower()) for g_, gs_, *_ in plan): continue   # Bau oder Geschoss, das der Plan nicht zeichnet (Remise und Gästewohnung der Kurstraße 5; 25.12.2026)
             if n not in gefunden and not mehrzahl and not any(_gleich(k_, p_) for p_ in plan_n): H(T, f"{band}: {n} ({anker}) steht im Buch, der Plan hat keinen Raum dieses Namens")
     # Maßangaben der Detailpläne (Burg, Rennstrecke) gegen ihr Bauwerksbuch
     for band, plan, name, a_, b_, txt_ in db.execute("select band, plan, name, a, b, text from planmass where band is not null"):

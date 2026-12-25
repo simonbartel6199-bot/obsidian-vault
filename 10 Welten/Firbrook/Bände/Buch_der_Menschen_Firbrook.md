@@ -360,6 +360,8 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.2.*
 
+**Shauna Molloy (26), Barkeeperin in Isabeaus Bar** — steht seit 2021 hinter der Theke im Ostturm des Kurhotels und kennt jeden Whisky im Regal; ihr Lachen ist lauter als die Bar. Kommt aus einer Fischerfamilie der Fischerwiek und wohnt in Gartenfeld in einer Wohngemeinschaft mit zwei Studentinnen. Nach den Bällen sitzt Senara O'Halloran (Vollprofil) noch kurz bei ihr. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy|Kurzprofile Umfeld Senara O'Halloran]]. *(Entwurf: Wohnort Gartenfeld statt Kurviertel)*
+
 ### Im Kanalviertel
 
 *Gervaiskai und Idriskai, die Grachten, die Souterrains und die Ringbrücke*
@@ -1036,8 +1038,6 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 **Bronagh O'Halloran (48), Bankett, Küche und Personal bei O'Halloran** — aus Neelville, hat an der Isla-Hochschule Kirchenmusik studiert und trug als Studentin bei O'Halloran die Tabletts. Plant heute Menüs und Einkauf, führt die Küche und teilt die Leute ein; nach jedem großen Fest spielt sie eine halbe Stunde am Flügel im Salon der Villa. Mutter von Senara O'Halloran (Vollprofil). Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Bronagh O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].
 
 **Justin Bannerman (33), Assistent der Geschäftsführung bei O'Halloran** — kam Anfang 2025 aus dem Hotel Le Phare in die Firma, trägt auch sonntags eine Krawatte und läuft morgens seine Runden. Wohnt allein zur Miete in Klosterbrunn; seit dem Sommer 2025 mit Senara O'Halloran (Vollprofil) zusammen. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Justin Bannerman|Kurzprofile Umfeld Senara O'Halloran]].
-
-**Shauna Molloy (26), Barkeeperin in Isabeaus Bar** — steht seit 2021 hinter der Theke im Ostturm des Kurhotels und kennt jeden Whisky im Regal; ihr Lachen ist lauter als die Bar. Kommt aus einer Fischerfamilie der Fischerwiek. Nach den Bällen sitzt Senara O'Halloran (Vollprofil) noch kurz bei ihr. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy|Kurzprofile Umfeld Senara O'Halloran]].
 
 ### An der Ategnatastraße
 

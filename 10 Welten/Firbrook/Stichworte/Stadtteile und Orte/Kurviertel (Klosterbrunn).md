@@ -26,6 +26,7 @@ Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 - [[Bauwerksbuch_Burg]]
   - [[Bauwerksbuch_Burg#Die Häuser der Burgmannen]]
 - [[Buch_der_Menschen_Firbrook]]
+  - [[Buch_der_Menschen_Firbrook#Herluinstraße und Bahnhofsviertel]]
   - [[Buch_der_Menschen_Firbrook#Kurviertel]]
   - [[Buch_der_Menschen_Firbrook#An der Ategnatastraße]]
 - [[Hausbuch_Kurstrasse_5]]

@@ -142,6 +142,29 @@ dokumentart: kanon
 
 **Wohnfläche gesamt: rund 811 m².** Treppen, Treppenaugen und Speicher zählen nicht mit, ebenso die Abseiten der Mansarde hinter den Kniestöcken. Der **Wintergarten** (rund 34 m², Glas nach Süden, Osten und Westen) ist nur temperiert und steht außerhalb der Wohnfläche, ebenso die offene **Veranda**.
 
+### Remise
+
+*Entwurf: aus den Maßen in Kapitel 1 (Remise 13,5 × 7,5 m, vier Stellplätze von rund 3,25 × 7 m).*
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Stellplatz Tor 1 | 22,8 m² | Tor zum Vorplatz; Porsche Cayenne |
+| Stellplatz Tor 2 | 22,8 m² | Tor zum Vorplatz; Polestar 2 |
+| Stellplatz Tor 3 | 22,8 m² | Tor zum Vorplatz; Audi RS 5 |
+| Stellplatz Tor 4 | 22,8 m² | Tor zum Vorplatz; Shelby GT500 |
+| **Nutzfläche Remise** | **91,0 m²** | zählt nicht zur Wohnfläche des Hauses |
+
+### Gästewohnung
+
+*Entwurf: die rund 55 m² aus Kapitel 1 aufgeteilt; Zugang über die Außentreppe an der Nordgiebelseite.*
+
+| Raum | Fläche | Himmelsrichtung |
+|---|---|---|
+| Wohnstube mit Kochnische | 30,5 m² | Vorplatz (Gaube); Tür zur Außentreppe |
+| Schlafzimmer | 17,0 m² | Vorplatz (Gaube) |
+| Duschbad | 7,5 m² | Giebel |
+| **Wohnfläche Gästewohnung** | **55,0 m²** | zählt nicht zur Wohnfläche des Hauses |
+
 ### Erschließung
 
 **Souterrain.** Von außen führt die **Kellertreppe** an der Nordseite in die **Festküche**. Aus ihr geht es nach Osten in die **Spülküche** mit dem Speiseaufzug und nach Süden in den **Kellergang**. Vom Gang erreicht man den **Weinkeller** im Westen, die **Vorräte** im Osten, die **Waschküche** und das **Lager der Firma** im Süden. Die **Heizung** liegt hinter den Vorräten. Die **Dienstbotentreppe** ist von der Spülküche aus zu erreichen. Die Haupttreppe reicht nicht ins Souterrain.

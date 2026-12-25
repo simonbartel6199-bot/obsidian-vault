@@ -600,6 +600,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Herluinstraße und Bahnhofsviertel | Muireann Lafrance (25), Kommentatorin Handball |
 | Herluinstraße und Bahnhofsviertel | Seren Comeau (22), Kommentatorin Handball |
 | Herluinstraße und Bahnhofsviertel | Frédérique MacRae (25), Tätowiererin |
+| Herluinstraße und Bahnhofsviertel | Shauna Molloy (26), Barkeeperin in Isabeaus Bar *(Entwurf)* |
 | Im Kanalviertel | Ainsley Rees (31), Café an der Gracht |
 | Im Kanalviertel | Bertrand Desjardins (54), Kneipe Zum Kran |
 | Im Kanalviertel | Solveig Haas (60), Goldschmiedin |
