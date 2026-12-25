@@ -2984,18 +2984,6 @@
 },
 "name": "Yaris (Toyota Yaris Hybrid 130 GR Sport)"
 },
-"FB-FZ-00035": {
-"art": "fahrzeug",
-"f": {
-"antrieb": "Elektromotor an der Hinterachse, 210 kW (286 PS), 545 Nm; Batterie 77 kWh netto, Reichweite bis rund 590 km nach WLTP; 0–100 km/h in 6,7 s, Höchstgeschwindigkei",
-"art": "Elektroauto, geleast",
-"baujahr": "2025",
-"fahrzeugtyp": "Škoda Enyaq Coupé 85",
-"privat": "Enyaq",
-"stellplatz": "Blandovikastraße 4, Einfahrt"
-},
-"name": "Enyaq (Škoda Enyaq Coupé 85)"
-},
 "FB-FZ-00036": {
 "art": "fahrzeug",
 "f": {
@@ -3194,6 +3182,19 @@
 "stellplatz": "Carport"
 },
 "name": "Defender Land Rover Defender 110 Station Wagon 2.2 TD4"
+},
+"FB-FZ-00052": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "1,5-Liter-Dreizylinder mit Elektromotor, Vollhybrid, Systemleistung 85 kW (116 PS); stufenlose Automatik, Frontantrieb.",
+"art": "Kleinwagen, Vollhybrid, geleast",
+"ausfuehrung": "Lavender Purple Metallic mit schwarzem Dach",
+"baujahr": "2026",
+"fahrzeugtyp": "Toyota Aygo X Teamplayer 1.5 Hybrid",
+"privat": "Aygo",
+"stellplatz": "Blandovikastraße 4, Einfahrt"
+},
+"name": "Aygo (Toyota Aygo X Teamplayer 1.5 Hybrid)"
 },
 "FB-G-00004": {
 "art": "dorf",

@@ -6,6 +6,13 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-25 · `c586371f` Firbrook: Justine – Toyota Aygo X Teamplayer statt Enyaq
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- **neu:** Aygo (Toyota Aygo X Teamplayer 1.5 Hybrid) (fahrzeug) – Typ Toyota Aygo X Teamplayer 1.5 Hybrid
+- **entfallen:** Enyaq (Škoda Enyaq Coupé 85) (fahrzeug)
+
 ## 2026-12-25 · `6fd213d9` Firbrook: Justine – Tattoos von Frédérique, Woche gelockert, Rennwochenende, Camper finanziert
 
 **Fahrzeuge, Teams und Feste** (1)
