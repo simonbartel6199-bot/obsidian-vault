@@ -997,7 +997,7 @@ def betriebe_lesen(ding, aliase, eig, bez, dinge, K):
             for n, i in namen:
                 if n in rolle:
                     danach = z[e.end():e.end() + 90]
-                    angestellt = re.search(r"(?i)angestellt|kellner|aushilf|lehrling|auszubild|bedienung|servicekraft|assistent|gesell|mechaniker|erzieher|barkeeper", rolle + " " + danach)
+                    angestellt = re.search(r"(?i)angestellt|kellner|aushilf|lehrling|auszubild|bedienung|servicekraft|assistent|gesell|mechaniker|erzieher|barkeeper|stellvertret|hausmeister|köchin", rolle + " " + danach)   # Stellvertretung und Hausmeister führen nicht (25.12.2026)
                     if angestellt: fest_angestellt.add((pi, i))
                     bez.append((pi, "fuehrt" if not angestellt and (FUEHRT.search(rolle) or FUEHRT.search(danach)) else "arbeitet_bei", i, band)); break
     # Kurzprofile: „| **Beruf** | … bei <Betrieb> …“ im Steckbrief (Simon, 25.12.2026); führt nur, wer Inhaber oder Geschäftsführer ist;
