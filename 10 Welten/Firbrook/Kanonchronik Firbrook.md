@@ -6,6 +6,13 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-25 · `509a866a` Firbrook: Probe fällt am 2. Mittwoch für die gemeinsame Übung aus (Entwurf, Persönliche Terminkalender Simon und Tristan); termine.py kennt „außer am 2. Mittwoch im Monat“; Terminprüfung ab Erzählstand, ohne Feste und Stände aus dem Jahreslauf
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Probe, Metal-Cover: Regel Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. → Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12.
+- Probe, Metal-Cover: Regel Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. → Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12.
+
 ## 2026-12-25 · `7baf5798` Firbrook: Esme – eigenständig beschrieben, Woche gelockert, Meister offen; Kira Pendleton 33, Floristmeisterin
 
 **Personen** (1)

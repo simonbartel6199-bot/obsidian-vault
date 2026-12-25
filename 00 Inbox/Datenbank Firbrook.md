@@ -10,7 +10,6 @@ dokumentart: arbeit
 ## Bitte ansehen
 
 - Erzählstand: Weg zu kurz für Simon Bartel: Mönchsufer 54 bis 00:36 → Hauptwache ab 00:41: 5 min; Weg auf dem Stadtplan 4.7 km, mit dem Auto bei freier Fahrt 7 min, zu Fuß 49 min (3.9 km) (Advent im Tal, Kapitel 1, Strang 2) · gedeckt: 8 · Geschichten, „Simon Bartels Fahrt vom Mönchsufer 54 zur Hauptwache in der Nacht zum “
-- Inhalt: 0 Beruf und Alter, 0 Ämter in der Geschichte, 4 Termine zur selben Zeit → [[Inhalt Firbrook]]
 
 ## Geburtstage bald
 
