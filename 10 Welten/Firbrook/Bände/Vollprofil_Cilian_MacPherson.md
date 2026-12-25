@@ -164,7 +164,7 @@ dokumentart: kanon
 
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
-| Auto (des Hofs) | Mercedes-Benz G 580 mit EQ Technologie, vollelektrische G-Klasse, vier Elektromotoren, 432 kW, Allrad, 4.624 mm lang | 2025 neu gekauft; gehört dem Hof, Cilian fährt ihn am meisten; geladen mit dem Strom der Biogasanlage; Lack Obsidianschwarz metallic | auf der Hofstelle |
+| Auto (des Hofs) | Land Rover Defender 110 Station Wagon 2.2 TD4, Vierzylinder-Diesel, 90 kW, Sechsgang-Schaltgetriebe, permanenter Allrad, 4.639 mm lang | Baujahr 2015, damals neu gekauft; gehört dem Hof, Cilian fährt ihn am meisten; Lack Corris Grey metallic, auf dem man Matsch kaum sieht | auf der Hofstelle |
 | Motorrad im Aufbau | Triumph Bonneville T120, 650 cm³, Zweizylinder, Baujahr 1968 | Peadars Motorrad, das er sich mit 28 gekauft hat; Cilian baut es auf dem alten Rahmen zum Café-Racer um | unter einer Plane in der Werkstattecke der Scheune |
 | E-Bass | Jackson JS Series Concert Bass JS3VQ, Transparent Red Burst | fünfsaitig, Riegelahorndecke, aktive Elektronik, 35"-Mensur, Haifischflossen-Einlagen | in seinem Zimmer, zu Proben im Koffer |
 | Verstärker | Bass-Combo mit 15-Zoll-Lautsprecher | einmal selbst neu verlötet, seitdem lauter als vorher | in seinem Zimmer |
@@ -180,7 +180,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Auf dem Hof.** Zu Fuß und auf dem Traktor; über die Weiden geht es querfeldein.
 
-**In die Stadt.** Mit der G-Klasse über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. Auf dem Weg läuft Metal.
+**In die Stadt.** Mit dem Defender über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. Auf dem Weg läuft Metal.
 
 **Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf.
 

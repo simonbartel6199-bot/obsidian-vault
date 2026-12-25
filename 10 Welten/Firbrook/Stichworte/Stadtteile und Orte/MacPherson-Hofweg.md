@@ -17,7 +17,7 @@ Feldweg 4 m zum MacPherson-Hof, ca. 1,7 km
 ## Stichworte
 - Art: Feldweg 4 m zum MacPherson-Hof, ca. 1,7 km
 - Man erreicht ihn über den MacPherson-Hofweg, einen Feldweg von 4 m Breite und rund 1,7 km, der an der Passstraße West abzweigt und von Nordwesten auf den Hof zuläuft; bis zum Hauptplatz sind es rund 7,5 km.
-- Mit der G-Klasse über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde.
+- Mit dem Defender über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde.
 - Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde.
 
 ## Verbunden mit

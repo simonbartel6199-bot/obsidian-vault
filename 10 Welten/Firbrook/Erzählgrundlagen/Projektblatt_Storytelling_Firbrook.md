@@ -88,11 +88,11 @@ dokumentart: leitfaden
 | Maëlle | Groppenstraße 14 → Arena | E-3008 | rund 3,8 km | |
 | Tristan | Blandovikastraße 3 → Mönchsufer 54 | Rafale | rund 6,6 km | eine knappe Viertelstunde |
 | Tristan | Glenhaven → Firma | Linie 2 zum Bahnhof, dann Zug | | |
-| Rhiannon, Cilian | Hof → Hauptplatz, über den Hofweg (rund 1,7 km) | Peugeot 208, G-Klasse | rund 7,5 km | eine Viertelstunde |
+| Rhiannon, Cilian | Hof → Hauptplatz, über den Hofweg (rund 1,7 km) | Peugeot 208, Defender | rund 7,5 km | eine Viertelstunde |
 | Rhiannon | Hof → Ariane am Bahnhof | Peugeot 208 | rund 8,3 km | |
 | Rhiannon | Hof → Kyle in Glenhaven | Peugeot 208 | rund 13 km | |
-| Cilian | Hof → Werkstatt Coombs in Glenhaven | G-Klasse | rund 13 km | |
-| Cilian | Hof → Candlewick | G-Klasse, über die Passstraße | rund 17,5 km | gut eine halbe Stunde; bei Wintersperre nicht |
+| Cilian | Hof → Werkstatt Coombs in Glenhaven | Defender | rund 13 km | |
+| Cilian | Hof → Candlewick | Defender, über die Passstraße | rund 17,5 km | gut eine halbe Stunde; bei Wintersperre nicht |
 | Senara | Kurstraße 5 → Kurhaus | Shelby, im Winter RS 5 | rund 900 m | wenige Minuten |
 | Senara | Kurstraße 5 → Studio am Kurpark, Kurstraße 4 | Shelby, im Winter RS 5 | rund 150 m | |
 | Senara | Kurstraße 5 → Kirche am Anger, Neelville, zur Chorprobe | Shelby, im Winter RS 5 | rund 15,2 km | knapp 25 Minuten |

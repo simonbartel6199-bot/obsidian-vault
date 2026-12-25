@@ -414,7 +414,7 @@ Die Fahrzeuge des Hofs mit ihrem Stellplatz. Was sie im Einzelnen sind, mit Maß
 | Iveco Daily 72C21 mit Kofferaufbau Spier Athlet | Lkw, 7,2 t, 210 PS, für den Warentransport | 2022 | Maschinenhalle, Tor 4 |
 | Marktmobil, Fiat Ducato 130 Multijet | Verkaufswagen mit Kühlung, für die Märkte | 2012 | Unterstand am Hofladen |
 | Toyota Hilux 2.8 D-4D | Pick-up, 204 PS, für Zäune, Weiden und den Anhänger | 2021 | Carport |
-| Mercedes-Benz G 580 mit EQ Technologie | Auto des Hofs, elektrisch; Cilian fährt ihn am meisten | 2025 | Carport |
+| Land Rover Defender 110 2.2 TD4 | Auto des Hofs, Station Wagon; Cilian fährt ihn am meisten | 2015 | Carport |
 
 **Anhänger und Geräte** stehen in den neun Feldern der Gerätehalle (Kapitel 6).
 

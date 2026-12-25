@@ -17,7 +17,7 @@ dokumentart: kanon
 
 **Stellplätze:** Maschinenhalle mit vier Toren von 5 m Breite und 4,2 m Höhe, Tor 1 im Westen, Gerätehalle mit neun offenen Feldern von gut 6 m Breite und 10,3 m Tiefe, Unterstand für das Marktmobil (4 × 10 m) und Carport (12 × 6 m, vier Stellplätze); Lage und Maße im Hausbuch, Kapitel 6.
 
-**Zieht mit:** [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]], Kapitel 6 und 7 · [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe|Themenband Land-, Alm- und Forstwirtschaft, Kapitel 3]] · [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]] (G 580, Werkstatt, „Peadar der Zweite“) · [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]].
+**Zieht mit:** [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]], Kapitel 6 und 7 · [[Themenband_Land_Alm_und_Forstwirtschaft#3 · Die Einzelhöfe|Themenband Land-, Alm- und Forstwirtschaft, Kapitel 3]] · [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]] (Defender, Werkstatt, „Peadar der Zweite“) · [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]].
 
 ---
 
@@ -35,7 +35,7 @@ dokumentart: kanon
 | Lkw | Lkw mit Koffer | 2022 | Iveco Daily 72C21, Radstand 5.100 mm | Spier Athlet, Koffer innen 6,05 × 2,50 × 2,37 m | rund 8,3 × 2,55 × 3,38 m | zul. Gesamtmasse 7.200 kg | Maschinenhalle, Tor 4 |
 | Marktmobil | Verkaufswagen mit Kühlung | 2012 | Fiat Ducato Maxi 35 130 Multijet, Fahrgestell mit Einzelkabine, Radstand 4.035 mm | Verkaufsaufbau, rund 5 m | rund 7,3 × 2,30 × 3,00 m | zul. Gesamtmasse 3.500 kg | Unterstand am Hofladen |
 | Hilux | Pick-up | 2021 | Toyota Hilux 2.8 D-4D, Doppelkabine | Pritsche | 5,33 × 1,86 × 1,82 m | zul. Gesamtmasse 3.210 kg | Carport |
-| G-Klasse | Auto des Hofs, elektrisch | 2025 | Mercedes-Benz G 580 mit EQ Technologie | — | 4,62 × 1,93 × 1,99 m | zul. Gesamtmasse 3.500 kg | Carport |
+| Defender | Auto des Hofs | 2015 | Land Rover Defender 110 Station Wagon 2.2 TD4 | — | 4,64 × 1,79 × 2,06 m | zul. Gesamtmasse 3.050 kg | Carport |
 | **Fahrzeuge des Hofs** | **11** | | **fünf Traktoren, davon einer als Reserve, zwei Lader, ein Lkw, ein Verkaufswagen, ein Pick-up, ein Auto** | | | | |
 
 **Gegen die Stellplätze geprüft:** Alle Fahrzeuge der Maschinenhalle sind niedriger als die Tore (höchste: Iveco mit 3,38 m und Vario mit 3,33 m bei 4,2 m Torhöhe). Vario und Favorit haben je ein Tor, der Farmer 5 S steht als Reserve hinter dem Favorit und kommt erst hinaus, wenn dieser draußen ist; im dritten Tor stehen MB-trac und Farmer 308 mit zusammen 4,38 m, das ist knapp; im vierten Iveco und Kramer mit zusammen 4,15 m nebeneinander, der Thaler hinter dem Kramer; die Halle ist 14,6 m tief, der Iveco als längstes Fahrzeug rund 8,3 m. Im Carport hat jeder Stellplatz 3 × 6 m; der Hilux ist mit 5,33 m das längste Auto.
@@ -154,13 +154,15 @@ Nach Stellplatz: erst die Maschinenhalle von Tor 1 im Westen bis Tor 4, dann der
 
 **Besonderheiten.** Das Arbeitsauto für die Weiden: Zaunpfähle, Draht und Weidezaungeräte auf der Pritsche. Den Viehanhänger zieht er nicht: Der ist beladen bis 5.860 kg schwer und gehört hinter den Farmer 308.
 
-### G-Klasse · Mercedes-Benz G 580 mit EQ Technologie · 2025 · Carport
+### Defender · Land Rover Defender 110 Station Wagon 2.2 TD4 · 2015 · Carport
 
-**Fahrgestell und Motor.** Geländewagen mit Leiterrahmen, **vollelektrisch**: vier Elektromotoren, einer an jedem Rad, zusammen **432 kW**; Batterie mit 116 kWh nutzbarem Inhalt. Höchstgeschwindigkeit 180 km/h.
+**Fahrgestell und Motor.** Geländewagen mit Leiterrahmen, Vierzylinder-Diesel mit 2.198 cm³, **90 kW (122 PS)**, größtes Drehmoment **360 Nm**. Sechsgang-Schaltgetriebe, permanenter Allradantrieb mit Geländeuntersetzung und sperrbarem Mitteldifferenzial. Höchstgeschwindigkeit 145 km/h, Tank 75 l Diesel.
 
-**Maße und Massen.** **4,62 m** lang, **1,93 m** breit, **1,99 m** hoch, Radstand 2,89 m, Wattiefe 0,85 m. Leergewicht 3.085 kg, zulässige Gesamtmasse **3.500 kg**.
+**Maße und Massen.** **4,64 m** lang, **1,79 m** breit, **2,06 m** hoch, Radstand 2,79 m. Leergewicht 2.062 kg, zulässige Gesamtmasse **3.050 kg**, Anhängelast gebremst 3.500 kg.
 
-**Besonderheiten.** Gehört dem Hof, 2025 neu gekauft; Cilian fährt ihn am meisten ([[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]]).
+**Kabine.** Station Wagon mit fünf Türen und Sitzbank in der zweiten Reihe.
+
+**Besonderheiten.** Gehört dem Hof, 2015 neu gekauft; Lack Corris Grey metallic. Cilian fährt ihn am meisten ([[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]]).
 
 ---
 
