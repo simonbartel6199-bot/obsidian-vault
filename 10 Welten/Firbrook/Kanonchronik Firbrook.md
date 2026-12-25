@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-25 · `6fd213d9` Firbrook: Justine – Tattoos von Frédérique, Woche gelockert, Rennwochenende, Camper finanziert
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Kaffeewagen im Fahrerlager; das Café läuft mit der zweiten Aushilfe: Regel Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch → Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfstundenrennen die Nacht hindurch
+
 ## 2026-12-25 · `509a866a` Firbrook: Probe fällt am 2. Mittwoch für die gemeinsame Übung aus (Entwurf, Persönliche Terminkalender Simon und Tristan); termine.py kennt „außer am 2. Mittwoch im Monat“; Terminprüfung ab Erzählstand, ohne Feste und Stände aus dem Jahreslauf
 
 **Fahrzeuge, Teams und Feste** (2)
