@@ -86,6 +86,17 @@ bekommen einen aus dem Kanon – über Adresse, Straße oder Haus; Vereine über
 laut Band (Neustadt: innerhalb des Rhiannonrings; sonst nächste Straße des Viertels über 120 m und über 150 m weiter als die nächste Straße) · Hausnummer nicht auf dem Plan (außer das Haus hat einen eigenen Punkt) · Beschriftung, die im Kanon nicht vorkommt. Adressen ohne Punkt übernehmen den Punkt ihres Hauses.
 Liste mit allen abgeleiteten Punkten in `00 Inbox/Karte Firbrook.md`, Zahlen im Bericht.
 
+## inhalt_pruefen.py (25.12.2026)
+
+Inhaltliche Prüfungen nach jedem Push (in `pflege.py`), nur Hinweise, Liste in `00 Inbox/Inhalt Firbrook.md`, Zahlen im
+Bericht. **Beruf und Alter:** Alter unter dem frühesten Alter des Berufs nach deutscher Ausbildung (Arzt 25, Facharzt in
+leitender Stellung 33, Apotheke 23, Lehramt 25, Pfarramt 26, Jura 25, Polizeikommissar 21, Notfallsanitäter 20,
+Pflegefachkraft 19, Meister im Handwerk 20; „in Ausbildung“ zählt nicht). **Ämter in der Geschichte:** aus den datierten
+Zeilen der Bände; zwei Inhaber im selben Jahr, Inhaber nach dem Nachfolger wieder belegt, über 60 Jahre belegt, nach
+dem Tod belegt. **Wer gleichzeitig wo sein muss:** Termine der persönlichen Terminkalender der Hauptfiguren, die sich
+am selben Tag überschneiden („ab 19 Uhr“ = zwei Stunden; „läuft mit der Aushilfe“ u. Ä. zählt nicht). Was gewollt
+ist, kommt ins Ausnahmenregister; dann fällt der Hinweis weg (Ausnahmen zu Namen zählen dafür nicht).
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

@@ -9,6 +9,7 @@ Reihenfolge:
   2. alle_notizen.sh         – Stichwortnotizen (mit eigenschaften.py: Ort, Arbeit, Familie, Geburtstag), Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
   4. karte_db.py pruefen    – Punkte auf dem Stadtplan, Viertel, Hausnummern, Beschriftungen („00 Inbox/Karte Firbrook.md“)
+     inhalt_pruefen.py      – Beruf und Alter, Ämter in der Geschichte, Termine zur selben Zeit („00 Inbox/Inhalt Firbrook.md“)
      kanonchronik.py        – Änderungen am Kanon seit dem letzten Lauf in „Kanonchronik Firbrook.md“
      entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
   5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde, was Simon ansehen sollte und welche festen
@@ -70,11 +71,17 @@ def main():
     if km and any(int(x) for x in km.groups()[1:]):
         karte = [f"Karte: {km[2]} Punkte außerhalb des Viertels laut Band, {km[3]} Hausnummern nicht auf dem Plan, "
                  f"{km[4]} Beschriftungen, die im Kanon fehlen, {km[1]} ohne Punkt → [[Karte Firbrook]]"]
+    # Inhaltliche Prüfungen (Punkt 7, 25.12.2026): Beruf und Alter, Ämter in der Geschichte, Termine zur selben Zeit
+    _, it = lauf(py, "inhalt_pruefen.py", "--schreiben")
+    im = re.search(r"beruf (\d+), aemter (\d+), gleichzeitig (\d+)", it)
+    inhalt = []
+    if im and any(int(x) for x in im.groups()):
+        inhalt = [f"Inhalt: {im[1]} Beruf und Alter, {im[2]} Ämter in der Geschichte, {im[3]} Termine zur selben Zeit → [[Inhalt Firbrook]]"]
     # Kanonchronik (Punkt 5, 25.12.2026): was sich am Kanon geändert hat, in „Kanonchronik Firbrook.md“
     _, kc = lauf(py, "kanonchronik.py"); print(kc.strip().split("\n")[-1] if kc.strip() else "Kanonchronik: –")
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
     print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
-    ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m + karte
+    ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m + karte + inhalt
     geaendert = wechsel + geaendert
     if not ansehen and not geaendert and not geburtstage:
         if os.path.exists(BERICHT): os.remove(BERICHT)
