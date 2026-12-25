@@ -67,7 +67,7 @@ und die Tiefenstufe.
 **Ein Band bündelt eine Gruppe**, nicht ein Alphabet: eine Familie, ein Freundeskreis,
 ein Haushalt, ein Umfeld.
 
-**Richtwert:** 500 bis 800 Zeilen bei sechs bis acht Personen.
+**Richtwert:** 30.000 bis 65.000 Zeichen bei sechs bis zehn Personen.
 
 **Wird ein Band zum Sammelbecken, wird er geteilt** — nach Gruppe, nicht nach Größe.
 
@@ -80,9 +80,11 @@ Tiefe eine Entscheidung und kein Zufall.
 
 | Stufe | Umfang | Wer |
 |---|---|---|
-| **knapp** | 40 bis 60 Zeilen | kommt vor, spricht selten, wird vor allem erwähnt |
-| **mittel** | 70 bis 110 Zeilen | taucht regelmäßig auf, hat eigene Szenen |
-| **voll** | 110 bis 160 Zeilen | trägt Szenen mit, steht kurz vor einem eigenen Vollprofil |
+| **knapp** | 2.000 bis 5.000 Zeichen | kommt vor, spricht selten, wird vor allem erwähnt |
+| **mittel** | 5.000 bis 8.000 Zeichen | taucht regelmäßig auf, hat eigene Szenen |
+| **voll** | 8.500 bis 12.500 Zeichen | trägt Szenen mit, steht kurz vor einem eigenen Vollprofil |
+
+**Gezählt wird mit Leerzeichen, ohne Überschriften. Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kurzprofil, das in jedem Kapitel die Pflichtfragen beantwortet, ist vollständig, auch wenn es unter der Untergrenze seiner Stufe bleibt. Es wird nicht gestreckt, um sie zu erreichen.
 
 **Alle sieben Kapitel stehen in jeder Stufe.** Die Stufe bestimmt, wie ausführlich sie
 ausfallen, nicht welche es gibt. Ein Kapitel darf in der Stufe „knapp" aus zwei Sätzen
@@ -120,6 +122,8 @@ zwei Haushalte miteinander verbindet.
 
 ### Kapitel I · Steckbrief
 
+**In jeder Stufe 250 bis 600 Zeichen.**
+
 **Die kurze Fassung des Vollprofil-Steckbriefs**, als Tabelle, ohne Verweise:
 
 | Feld | |
@@ -134,7 +138,7 @@ zwei Haushalte miteinander verbindet.
 
 ### Kapitel II · Erscheinung und Auftreten
 
-**Knapp 8 bis 15, mittel 15 bis 30, voll 30 bis 50 Zeilen.**
+**Knapp 300 bis 2.000, mittel 900 bis 2.400, voll 1.500 bis 3.400 Zeichen.**
 
 **Pflichtfragen:** Wie sieht die Person aus — Statur, Gesicht, Haare, Kleidung? Was
 merkt man zuerst an ihr? Wie bewegt und wie spricht sie, für andere sichtbar?
@@ -146,7 +150,7 @@ der die Person erkennbar macht.
 
 ### Kapitel III · Wesen
 
-**Knapp 8 bis 15, mittel 15 bis 30, voll 30 bis 45 Zeilen.**
+**Knapp 250 bis 700, mittel 750 bis 1.400, voll 1.600 bis 2.300 Zeichen.**
 
 **Pflichtfragen:** Was ist der Grundzug? Wie reagiert die Person, wenn es eng wird?
 Welchen Widerspruch trägt sie? Was zeigt sie nicht?
@@ -156,21 +160,21 @@ mit diesen vier Antworten darin.
 
 ### Kapitel IV · Beruf und Alltag
 
-**Knapp 5 bis 10, mittel 10 bis 20, voll 20 bis 35 Zeilen.**
+**Knapp 200 bis 750, mittel 500 bis 1.400, voll 1.300 bis 1.700 Zeichen.**
 
 **Pflichtfragen:** Was macht die Person beruflich, wo? Wie sieht ihr Tag aus? Wann ist
 sie erreichbar, wann nicht? **Verweis auf den Organisationsband**, wenn sie dort vorkommt.
 
 ### Kapitel V · Herkunft und Familie
 
-**Knapp 5 bis 10, mittel 10 bis 20, voll 20 bis 35 Zeilen.**
+**Knapp 150 bis 550, mittel 300 bis 900, voll 750 bis 1.600 Zeichen.**
 
 **Pflichtfragen:** Wo ist sie aufgewachsen? Wer gehört zu ihrer Familie? Was prägt bis
 heute?
 
 ### Kapitel VI · Rolle im Gefüge
 
-**Knapp 8 bis 15, mittel 15 bis 30, voll 30 bis 50 Zeilen.**
+**Knapp 500 bis 950, mittel 850 bis 1.350, voll 1.200 bis 2.300 Zeichen.**
 
 **Das ist das Kapitel, das ein Kurzprofil vom Vollprofil unterscheidet.** Es beantwortet
 nicht, wer die Person ist, sondern **wozu es sie in der Welt gibt**.
@@ -186,7 +190,7 @@ dort die Wechselwirkung.
 
 ### Kapitel VII · Eigenheiten
 
-**Knapp 5 bis 10, mittel 10 bis 20, voll 20 bis 35 Zeilen.**
+**Knapp 200 bis 550, mittel 300 bis 1.400, voll 750 bis 2.900 Zeichen.**
 
 **Das Kleinteilige fürs Schreiben:** Reflexe, Marotten, Gesten, Vorlieben, Abneigungen,
 kleine Regeln.
@@ -251,7 +255,7 @@ Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
 
 - [ ] Steht die Übersichtstabelle vorn, mit Tiefenstufe je Person?
 - [ ] Hat jede Person alle sieben Kapitel, auch in der Stufe „knapp"?
-- [ ] Passt der Umfang jeder Person zu ihrer Stufe?
+- [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt eine Person über der Spanne ihrer Stufe, gehört alles hinein?
 - [ ] Ist „Rolle im Gefüge" beantwortet — wozu gibt es diese Person?
 - [ ] Sind gemeinsame Inhalte im Block „Gemeinsam" statt zweimal einzeln?
 - [ ] Verweisen Beruf und Beziehungen auf ihre führenden Dokumente?
@@ -266,6 +270,6 @@ Abschnitt 3a; Leitfaden Personen, A 5). Die Formen sind verbindlich.
 
 ## Fertig
 
-Ein Kurzprofilband ist fertig, wenn jede Person freigegeben ist, ihre Stufe und ihren
-Umfang hat, Gemeinsames im Block „Gemeinsam“ steht, die Checkliste ganz erfüllt ist und
+Ein Kurzprofilband ist fertig, wenn jede Person freigegeben ist, ihre Stufe hat, jedes
+Kapitel seine Pflichtfragen beantwortet, Gemeinsames im Block „Gemeinsam“ steht, die Checkliste ganz erfüllt ist und
 die Selbstprüfung der Weltdatenbank ohne Fehler läuft.
