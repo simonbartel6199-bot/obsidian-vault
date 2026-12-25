@@ -1477,6 +1477,8 @@ Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den 
 
 **Alan Crawford (69), Stadionführer** — hat dreißig Jahre für den Verein gespielt und gearbeitet und führt jetzt die Gäste bis zum oberen Umgang. Erzählt von jedem Spiel, als sei er dabei gewesen, und meistens war er es.
 
+**Una Wallace (61), Architektin** — hat das Trainingszentrum von Firbrook Athletic gebaut, so dass es aussieht wie das Atrium des Stadions und man sieht, wohin es gehört. Sitzt bei Heimspielen auf der Haupttribüne und schaut öfter auf ihre Arkaden als aufs Spielfeld.
+
 **Dale Gallant (60), Platzwart** — pflegt den Rasen im Stadion und die Festwiese und schimpft nach jedem Volksfest über die Spuren der Fahrgeschäfte. Weiß als Erster, ob gespielt werden kann, wenn es geschneit hat.
 
 **Lisette Bouvier (58), Schaustellerin** — kommt mit ihrer Familie zu den Volksfesten, zum Zirkus und zum Adventsmarkt auf die Festwiese und hat dort ihren festen Platz neben dem Monument. Überwintert im Advent in ihrem Wagen am Rand der Wiese.
@@ -1505,7 +1507,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher elf: 67, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
+**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher zwölf: 68, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
 
 ## Motorsport
 

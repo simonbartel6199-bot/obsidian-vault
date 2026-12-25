@@ -33,7 +33,7 @@ Baujahre 2000er, mit dem Nachrücken in die National Football League · Neugotik
 - Licht und Farben: Die Fenster leuchten abends warmweiß; über dem Tor brennen die Laternen.
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Firbrook Athletic 1900]] · [[Stadion (Kirchacker)]]
+- [[Unterstadt]] · [[Firbrook Athletic 1900]] · [[Una Wallace]] · [[Stadion (Kirchacker)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

@@ -4390,8 +4390,9 @@ def selbst():
         for b in _N.stand(db): H(T, b)
         for b in _N.befunde(db): H(T, b.replace("Namen: ", ""))
         for a_, b_, n_ in _N.DOPPELT: H(T, f"{a_} und {b_} „{n_}“: dieselbe Person zweimal in der Datenbank (gezählt einmal)")
-        na = db.execute("select count(*), sum(nachtrag_lebend + nachtrag_geschichte) from name where nachtrag_lebend + nachtrag_geschichte > 0").fetchone()
-        if na and na[0]: H(T, f"{na[0]} Namen mit Nachtrag ({na[1]} Träger ohne Personeneintrag in der Datenbank; `python3 namen.py nachtrag-liste`)")
+        # nur lebende Nachträge melden; historische Träger ohne Personenband bleiben gezählt (Simon, 25.12.2026)
+        na = db.execute("select group_concat(name, ', '), sum(nachtrag_lebend) from name where nachtrag_lebend > 0").fetchone()
+        if na and na[1]: H(T, f"{na[1]} lebende Träger ohne Personeneintrag in der Datenbank ({na[0]}; `python3 namen.py nachtrag-liste`)")
     except Exception as e:
         F("2 Werkzeuge", f"Namen nicht geprüft ({e})")
 

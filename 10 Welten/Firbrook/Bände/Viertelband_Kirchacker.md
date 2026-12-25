@@ -608,6 +608,7 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Holzhäuser und Höfe | Iolo Asselin (57), Schäfer und Hundeführer |
 | Holzhäuser und Höfe | Eoghan Morin (44), Betriebshelfer |
 | Stadion und Festwiese | Alan Crawford (69), Stadionführer |
+| Stadion und Festwiese | Una Wallace (61), Architektin |
 | Stadion und Festwiese | Dale Gallant (60), Platzwart |
 | Stadion und Festwiese | Lisette Bouvier (58), Schaustellerin |
 | Stadion und Festwiese | Jeff Trainer (51), Jugendtrainer |

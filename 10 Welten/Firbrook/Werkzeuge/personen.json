@@ -9304,6 +9304,21 @@
   "art": "prosa"
  },
  {
+  "name": "Una Wallace",
+  "alter": 61,
+  "rolle": "Architektin",
+  "text": "hat das Trainingszentrum von Firbrook Athletic gebaut, so dass es aussieht wie das Atrium des Stadions und man sieht, wohin es gehört. Sitzt bei Heimspielen auf der Haupttribüne und schaut öfter auf ihre Arkaden als aufs Spielfeld.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Stadion und Festwiese",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Kirchacker",
+   "Stadion und Festwiese"
+  ],
+  "zeile": 1480,
+  "art": "prosa"
+ },
+ {
   "name": "Dale Gallant",
   "alter": 60,
   "rolle": "Platzwart",
@@ -9315,7 +9330,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1480,
+  "zeile": 1482,
   "art": "prosa"
  },
  {
@@ -9330,7 +9345,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1482,
+  "zeile": 1484,
   "art": "prosa"
  },
  {
@@ -9345,7 +9360,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1484,
+  "zeile": 1486,
   "art": "prosa"
  },
  {
@@ -9360,7 +9375,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1486,
+  "zeile": 1488,
   "art": "prosa"
  },
  {
@@ -9375,7 +9390,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1488,
+  "zeile": 1490,
   "art": "prosa"
  },
  {
@@ -9390,7 +9405,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1490,
+  "zeile": 1492,
   "art": "prosa"
  },
  {
@@ -9405,7 +9420,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1492,
+  "zeile": 1494,
   "art": "prosa"
  },
  {
@@ -9420,7 +9435,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1494,
+  "zeile": 1496,
   "art": "prosa"
  },
  {
@@ -9435,7 +9450,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1496,
+  "zeile": 1498,
   "art": "prosa"
  },
  {
@@ -9450,7 +9465,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1498,
+  "zeile": 1500,
   "art": "prosa"
  },
  {
@@ -9464,7 +9479,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1512,
+  "zeile": 1514,
   "art": "prosa"
  },
  {
@@ -9478,7 +9493,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1514,
+  "zeile": 1516,
   "art": "prosa"
  },
  {
@@ -9492,7 +9507,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1516,
+  "zeile": 1518,
   "art": "prosa"
  },
  {
@@ -9506,7 +9521,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1518,
+  "zeile": 1520,
   "art": "prosa"
  },
  {
@@ -9520,7 +9535,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1520,
+  "zeile": 1522,
   "art": "prosa"
  },
  {
@@ -9534,7 +9549,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1522,
+  "zeile": 1524,
   "art": "prosa"
  },
  {
@@ -9548,7 +9563,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1524,
+  "zeile": 1526,
   "art": "prosa"
  },
  {
@@ -9562,7 +9577,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1526,
+  "zeile": 1528,
   "art": "prosa"
  },
  {
@@ -35057,6 +35072,20 @@
   "art": "zelle"
  },
  {
+  "name": "Una Wallace",
+  "alter": 61,
+  "rolle": "Stadion und Festwiese",
+  "text": "",
+  "band": "Viertelband_Kirchacker",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker",
+   "13 · Menschen"
+  ],
+  "zeile": 611,
+  "art": "zelle"
+ },
+ {
   "name": "Dale Gallant",
   "alter": 60,
   "rolle": "Stadion und Festwiese",
@@ -35067,7 +35096,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 611,
+  "zeile": 612,
   "art": "zelle"
  },
  {
@@ -35081,7 +35110,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 612,
+  "zeile": 613,
   "art": "zelle"
  },
  {
@@ -35095,7 +35124,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 613,
+  "zeile": 614,
   "art": "zelle"
  },
  {
@@ -35109,7 +35138,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 614,
+  "zeile": 615,
   "art": "zelle"
  },
  {
@@ -35123,7 +35152,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 615,
+  "zeile": 616,
   "art": "zelle"
  },
  {
@@ -35137,7 +35166,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 616,
+  "zeile": 617,
   "art": "zelle"
  },
  {
@@ -35151,7 +35180,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 617,
+  "zeile": 618,
   "art": "zelle"
  },
  {
@@ -35165,7 +35194,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 618,
+  "zeile": 619,
   "art": "zelle"
  },
  {
@@ -35179,7 +35208,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 619,
+  "zeile": 620,
   "art": "zelle"
  },
  {
@@ -35193,7 +35222,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 620,
+  "zeile": 621,
   "art": "zelle"
  },
  {

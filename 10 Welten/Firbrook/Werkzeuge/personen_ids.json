@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1602,
+ "naechste": 1603,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -16047,6 +16047,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Renningenieurin #48; Renningenieurin der Startnummer 48"
+  },
+  {
+   "id": "FB-P-01602",
+   "seit": "2026-12-25",
+   "name": "Una Wallace",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Una Wallace.md",
+   "geburtsjahr": 1965,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Architektin; Stadion und Festwiese"
   }
  ],
  "weltjahr": 2026,

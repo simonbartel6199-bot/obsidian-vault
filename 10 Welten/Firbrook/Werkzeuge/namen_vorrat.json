@@ -6993,11 +6993,7 @@
     },
     {
      "name": "Una",
-     "alt": 1,
-     "nachtrag": {
-      "lebend": 1,
-      "grund": "Zähler aus dem Register vom 23.12.2026, Träger ohne Personeneintrag in der Datenbank"
-     }
+     "alt": 1
     },
     {
      "name": "Vesper",
@@ -17010,11 +17006,7 @@
     },
     {
      "name": "Wallace",
-     "alt": 3,
-     "nachtrag": {
-      "lebend": 1,
-      "grund": "Zähler aus dem Register vom 23.12.2026, Träger ohne Personeneintrag in der Datenbank"
-     }
+     "alt": 3
     },
     {
      "name": "Urquhart",
