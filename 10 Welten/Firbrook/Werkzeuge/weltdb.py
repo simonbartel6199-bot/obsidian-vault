@@ -887,6 +887,18 @@ def bauen(still=False):
     c.executemany("insert into oeffnung values (?,?,?,?,?,?)", oeffnung_lesen(aliase, dinge, eig, bez) + sprechstunden_lesen(dinge, eig))
     for t, rows in zip(("halt", "linie", "linienhalt", "takt"), nahverkehr_lesen()):
         if rows: c.executemany(f"insert into {t} values ({','.join('?' * len(rows[0]))})", rows)
+    # Geburtsnamen (Simon, 25.12.2026: „Zählen wir Geburtsnamen mit“): „Vorname Nachname, geb. X“ und
+    # „**Vorname Nachname (Alter), …** — geborene X“ → Eigenschaft geburtsname; das Namensregister zählt sie als Nachnamen
+    _pers = {n_.lower(): i for i, (_, art, n_, _) in dinge.items() if art == "person" and n_}
+    _gb = set()
+    for datei in glob.glob(os.path.join(B, "*.md")) + glob.glob(os.path.join(ERZ, "*.md")):
+        if os.path.basename(datei).startswith(("Vorbild", "Namensregister")): continue
+        t_ = open(datei, encoding="utf-8").read()
+        for m in re.finditer(r"([A-ZÄÖÜ][\w'’-]+(?: [A-ZÄÖÜ][\w'’-]+)+)(?: \(\d+\))?,? geb\. ([A-ZÄÖÜ][\w'’-]+)"
+                             r"|\*\*([A-ZÄÖÜ][\w'’-]+(?: [A-ZÄÖÜ][\w'’-]+)+) \(\d+\)[^*\n]*\*\* — geborene ([A-ZÄÖÜ][\w'’-]+)", t_):
+            n_, g_ = (m[1], m[2]) if m[1] else (m[3], m[4])
+            i = _pers.get(n_.lower())
+            if i and (i, g_) not in _gb: _gb.add((i, g_)); eig.append((i, "geburtsname", g_))
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)

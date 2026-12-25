@@ -209,6 +209,13 @@ def vergaben(c):
         if vt: out.append((pid, n, "vorname", vt, "vorname", le))
         if nt: out.append((pid, n, "nachname", nt, "nachname", le))
         for u in unb: unbekannt.append((pid, n, u, le))
+    # Geburtsnamen zählen als Nachnamen mit (Simon, 25.12.2026)
+    try:
+        for pid, g in c.execute("select id, wert from eigenschaft where schluessel='geburtsname'"):
+            n = c.execute("select name from ding where id=?", (pid,)).fetchone()
+            if n and any(klasse(e["rolle"]) == "nachname" for e in idx.get(g, [])):
+                out.append((pid, n[0], "nachname", g, "nachname", lebend(c, pid)))
+    except Exception: pass
     _VG_CACHE[id(c)] = (out, unbekannt)
     return out, unbekannt
 
