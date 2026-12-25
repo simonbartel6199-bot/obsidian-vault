@@ -275,6 +275,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Albernheiten**
 - Isst am Familientisch demonstrativ Gurkenscheiben in Simons Richtung.
+- Erzählt am Sonntagstisch bei den Eltern Dinge, bei denen der Vater aus dem Fenster schaut und die Mutter „Esme. Wir essen.“ sagt.
 - Stellt zu jedem Heimspiel der Profis einen Mini-Strauß in Vereinsblau auf den Sitz der Großmutter neben sich, auch wenn die Oma zu Hause am Radio sitzt.
 
 **Abneigungen**

@@ -226,6 +226,7 @@ Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld
 ### Die Familie Bartel
 
 - **„Meister“ und „Nummer 87“.** Will Isabel Gérald ärgern, nennt sie ihn „Meister“; er antwortet mit „Nummer 87“, ihrer Rückennummer beim Firbrook HK, die Simon heute am Ring fährt. Die ganze Familie kennt es; dass die 87 am Audi daher kommt, wissen am Ring die wenigsten. Läuft seit Jahrzehnten. ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]])
+- **„Esme. Wir essen.“** Wird Esme am Sonntagstisch in Kirchacker zu offen, von der Periode bis zur Farbe ihres Urins, legt Damien die Gabel hin und sieht aus dem Fenster, und Monique sagt nur: „Esme. Wir essen.“ Dass ausgerechnet Monique so etwas als Pflegefachfrau jeden Tag hört, macht es für Esme nur lustiger; Monique sagt, bei der Arbeit sei das etwas anderes. Simon isst ungerührt weiter. Esme macht ihn, die Eltern ertragen ihn, die ganze Familie kennt ihn. Läuft.
 
 ### Simon und Tristan
 
