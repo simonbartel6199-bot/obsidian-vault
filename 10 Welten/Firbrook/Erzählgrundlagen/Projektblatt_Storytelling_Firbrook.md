@@ -80,7 +80,7 @@ dokumentart: leitfaden
 | Esme | Zunftgasse → Dreifeldhalle | zu Fuß | rund 650 m | keine zehn Minuten |
 | Esme | Zunftgasse → weiße Kirche am Steinarplatz | zu Fuß | | eine gute Viertelstunde |
 | Esme | Zunftgasse → Mönchsufer 54, zum Yaris | zu Fuß | rund 1,3 km | |
-| Justine | Blandovikastraße 4 → Litumaraplatz | Enyaq | rund 5,4 km | zehn Minuten |
+| Justine | Blandovikastraße 4 → Litumaraplatz | Aygo | rund 5,4 km | zehn Minuten |
 | Justine | Blandovikastraße 4 → Fahrerlager | Citroën | rund 5,4 km | |
 | Maëlle | Groppenstraße 14 → Boutique | zu Fuß, bei Regen Linie 2 bis zum Westtor | rund 1,9 km | knapp 25 Minuten |
 | Maëlle | Groppenstraße 14 → Fahrerlager | E-3008 | rund 4,9 km | gut zehn Minuten |

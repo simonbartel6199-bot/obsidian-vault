@@ -27,7 +27,7 @@ dokumentart: kanon
 | M3 | Simon Bartel | Sportcoupé, gebraucht gekauft | 2004 | BMW M3 E46 Coupé | 4,49 × 1,78 × 1,37 m | Leergewicht rund 1.550 kg | Werkstatt Griffin, Candlewick |
 | Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, Jahreswagen | 2025 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
 | Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
-| Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 × 1,62 m | Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
+| Aygo | Justine Charbonneau | Kleinwagen, Vollhybrid, geleast | 2026 | Toyota Aygo X Teamplayer 1.5 Hybrid | 3,78 × 1,74 × 1,53 m | Leergewicht rund 1.090 kg, zul. Gesamtmasse 1.510 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
 | Camper | Justine Charbonneau | Kastenwagen, Vorführwagen | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | fahrbereit rund 2.820 kg, zul. Gesamtmasse 3.500 kg (auf Wunsch 4.000 kg) | Blandovikastraße 4, Straßenrand |
 | Kaffeewagen | Justine Charbonneau | Kastenwagen, umgebaut zum Kaffeemobil | 1968 | Citroën Typ H (HY) | 4,26 × 2,00 × 2,30 m | Leergewicht rund 1.400 kg | Blandovikastraße 4, Carport; an Rennwochenenden im Fahrerlager |
 | E-3008 | Maëlle Thibodeau | Elektroauto | 2024 | Peugeot E-3008 Electric 210 | 4,54 × 1,90 × 1,64 m | Leergewicht 2.183 kg | Groppenstraße 14, Stellplatz am Ostgiebel |
@@ -81,11 +81,12 @@ dokumentart: kanon
 
 ### Justine Charbonneau
 
-#### Enyaq · Škoda Enyaq Coupé 85 · 2025 · Blandovikastraße 4, Einfahrt
+#### Aygo · Toyota Aygo X Teamplayer 1.5 Hybrid · 2026 · Blandovikastraße 4, Einfahrt
 
-- **Antrieb:** Elektromotor an der Hinterachse, 210 kW (286 PS), 545 Nm; Batterie 77 kWh netto, Reichweite bis rund 590 km nach WLTP; 0–100 km/h in 6,7 s, Höchstgeschwindigkeit 180 km/h.
-- **Maße und Massen:** 4.658 × 1.879 × 1.623 mm (mit Spiegeln 2.148 mm breit); Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg.
-- **Stellplatz:** nachts in der Einfahrt vor dem Carport an der Wallbox, tagsüber auf dem gemieteten Stellplatz vor dem Nordtor.
+- **Antrieb:** 1,5-Liter-Dreizylinder mit Elektromotor, Vollhybrid, Systemleistung 85 kW (116 PS); stufenlose Automatik, Frontantrieb.
+- **Maße und Massen:** 3.776 × 1.740 × 1.525 mm; Leergewicht rund 1.090 kg, zul. Gesamtmasse 1.510 kg.
+- **Ausführung:** Lavender Purple Metallic mit schwarzem Dach; 2026 neu geleast.
+- **Stellplatz:** nachts in der Einfahrt vor dem Carport, tagsüber auf dem gemieteten Stellplatz vor dem Nordtor.
 
 #### Camper · Ahorn Camp CV 560 · 2026 · Blandovikastraße 4, Straßenrand
 

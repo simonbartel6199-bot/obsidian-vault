@@ -85,7 +85,7 @@ dokumentart: kanon
 
 **Wie sie zu ihrer Arbeit steht.** Das Café ist das, was sie immer wollte, und zugleich das, was sie hält. Sie liebt es, und an manchen Morgen beneidet sie die Gäste, die nach dem Kaffee einfach weiterfahren.
 
-**Wirtschaftliche Lage.** Das Café setzt mit dem Kaffeewagen rund **260.000 €** im Jahr um. Nach Miete, Ware, Personal, Kredit und Abgaben bleiben ihr rund **30.000 €** vor Steuern, also grob **1.800 €** netto im Monat. Davon zahlt sie das Haus in Glenhaven und das Leasing für den Enyaq. Den Camper hat sie im Frühjahr 2026 gekauft, einen Vorführwagen. Dafür gab sie den alten Camper in Zahlung, den sie 2022 gebraucht gekauft hatte, legte das Ersparte und einen Zuschuss vom Vater dazu und finanzierte den Rest; die Rate läuft. Es reicht, aber knapp: Am Monatsende muss sie manchmal rechnen, und für große Sprünge reicht es nicht. Die vermisst sie selten.
+**Wirtschaftliche Lage.** Das Café setzt mit dem Kaffeewagen rund **260.000 €** im Jahr um. Nach Miete, Ware, Personal, Kredit und Abgaben bleiben ihr rund **30.000 €** vor Steuern, also grob **1.800 €** netto im Monat. Davon zahlt sie das Haus in Glenhaven und das Leasing für den Aygo. Den Camper hat sie im Frühjahr 2026 gekauft, einen Vorführwagen. Dafür gab sie den alten Camper in Zahlung, den sie 2022 gebraucht gekauft hatte, legte das Ersparte und einen Zuschuss vom Vater dazu und finanzierte den Rest; die Rate läuft. Es reicht, aber knapp: Am Monatsende muss sie manchmal rechnen, und für große Sprünge reicht es nicht. Die vermisst sie selten.
 
 ### V · Herkunft und Familie
 
@@ -212,7 +212,7 @@ dokumentart: kanon
 
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
-| E-Auto | Škoda Enyaq Coupé | vollelektrisches SUV-Coupé, 4.658 mm lang; geleast | tagsüber auf einem gemieteten Stellplatz vor dem Nordtor, nachts vor dem Haus an der Blandovikastraße 4 |
+| Auto | Toyota Aygo X Teamplayer, Vollhybrid, 85 kW, stufenlose Automatik, 3.776 mm lang | Lavender Purple Metallic mit schwarzem Dach; 2026 neu geleast | tagsüber auf einem gemieteten Stellplatz vor dem Nordtor, nachts vor dem Haus an der Blandovikastraße 4 |
 | Camper | Ahorn Camp CV 560, „Petit Four“, Kastenwagen auf Renault Master, Baujahr 2026 | 5,68 × 2,08 × 2,60 m, zGG 3.500 kg; Heckbett 190 × 134 cm, hochklappbar, darunter großer Heckstauraum; Küche mit 2-Flammen-Kochfeld, Kühlschrank 70 l; Bad mit Kassettentoilette; Truma Combi 4; 2026 als Vorführwagen gekauft, finanziert, die Rate läuft | vor dem Haus, Blandovikastraße 4 |
 | Kaffeewagen | Citroën Typ H (HY), Wellblech-Kastenwagen, umgebaut zum Kaffeemobil | rund 4,26 m lang, 2,30 m hoch; Verkaufsklappe an der Seite, Siebträger und Vitrine im Laderaum, Creme und Rosa lackiert | außerhalb der Saison unter dem Carport neben dem Haus in Glenhaven; an Rennwochenenden im Fahrerlager |
 | Siebträgermaschine | zwei Gruppen | für sie läuft noch der Kredit (Kapitel IV) | im Café hinter dem Tresen |
@@ -230,11 +230,11 @@ dokumentart: kanon
 
 Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
 
-**Im Alltag.** Morgens um kurz vor fünf fährt sie mit dem Enyaq von Glenhaven in die Stadt, rund 5,4 km, zehn Minuten auf leeren Straßen. Am Litumaraplatz lädt sie aus, was sie von zu Hause mitbringt, und stellt den Wagen dann auf ihren Stellplatz vor dem Nordtor; in der Neustadt geht sie zu Fuß. Nach späten Schichten fährt sie Mira heim nach Klosterbrunn, montags ins Kanalviertel zum Vater und oft danach zu Svea ans Café de la Gare.
+**Im Alltag.** Morgens um kurz vor fünf fährt sie mit dem Aygo von Glenhaven in die Stadt, rund 5,4 km, zehn Minuten auf leeren Straßen. Am Litumaraplatz lädt sie aus, was sie von zu Hause mitbringt, und stellt den Wagen dann auf ihren Stellplatz vor dem Nordtor; in der Neustadt geht sie zu Fuß. Nach späten Schichten fährt sie Mira heim nach Klosterbrunn, montags ins Kanalviertel zum Vater und oft danach zu Svea ans Café de la Gare.
 
 **Auf Strecke.** Mit dem Camper geht es auf die Sonntagstouren und in den Betriebsferien weit weg. Zu den Rennwochenenden fährt sie den Citroën selbst ins Fahrerlager, laut Karte rund 5,4 km von ihrem Haus; Mira kommt nach.
 
-**Wie sie fährt.** Im Enyaq ruhig und vorausschauend, die Musik laut, und sie singt mit wie in der Backstube. Den Camper fährt sie gelassen und langsam; wer hinter ihr hängt, bekommt im Rückspiegel ein Lächeln. Den Citroën lässt sie mit 60 tuckern, schaltet mit Zwischengas und redet ihm gut zu, wenn er an der Steigung zum Ring hustet.
+**Wie sie fährt.** Im Aygo ruhig und vorausschauend, die Musik laut, und sie singt mit wie in der Backstube. Den Camper fährt sie gelassen und langsam; wer hinter ihr hängt, bekommt im Rückspiegel ein Lächeln. Den Citroën lässt sie mit 60 tuckern, schaltet mit Zwischengas und redet ihm gut zu, wenn er an der Steigung zum Ring hustet.
 
 **Führerschein.** Klasse B. Sie reicht für alle drei: Der Camper hat 3.500 kg zulässiges Gesamtgewicht, der Citroën bleibt darunter.
 
@@ -242,7 +242,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 ### XIV · Typischer Alltag
 
-**Café-Tag, dienstags bis samstags.** Der Wecker klingelt um Viertel nach vier, Crème Brûlée bekommt ihr Frühstück vor Justine. Kurz vor fünf fährt sie los, lädt am Litumaraplatz aus, stellt den Enyaq vor das Nordtor und steht um fünf in der Backstube, mit Overnight Oats, Musik und Mehl. Um sieben schließt sie auf, um acht kommen die ersten Gäste. Mittags isst sie eine Suppe aus der eigenen Küche im Stehen, nachmittags backt sie nach, was ausgeht. Um sechs ist Schluss, gegen halb sieben ist sie zu Hause. Abends kocht sie, sitzt auf der Veranda und liegt um halb zehn im Bett. Manchmal geht sie nach Ladenschluss noch in die Taverne Stavrou.
+**Café-Tag, dienstags bis samstags.** Der Wecker klingelt um Viertel nach vier, Crème Brûlée bekommt ihr Frühstück vor Justine. Kurz vor fünf fährt sie los, lädt am Litumaraplatz aus, stellt den Aygo vor das Nordtor und steht um fünf in der Backstube, mit Overnight Oats, Musik und Mehl. Um sieben schließt sie auf, um acht kommen die ersten Gäste. Mittags isst sie eine Suppe aus der eigenen Küche im Stehen, nachmittags backt sie nach, was ausgeht. Um sechs ist Schluss, gegen halb sieben ist sie zu Hause. Abends kocht sie, sitzt auf der Veranda und liegt um halb zehn im Bett. Manchmal geht sie nach Ladenschluss noch in die Taverne Stavrou.
 
 **Sonntag.** Café wie an den anderen Tagen, von acht bis sechs; nachmittags kommt manchmal Odile unter die Linden. Danach fährt sie mit dem Camper los, wenn ihr danach ist, oder probiert in der Küche Rezepte aus und trägt die Probestücke zu Bryony.
 
@@ -259,7 +259,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 **Sprache und Humor**
 - Lacht über einen guten Witz auch beim zweiten Mal, und wieder als Erste.
 - Nennt Stammgäste nach ihrer Bestellung, wenn ihr der Name entfällt: „der doppelte Milchkaffee“, „die Tarte mit extra Sahne“.
-- Gibt ihren Fahrzeugen Namen: Der Citroën heißt „Madame Mirabelle“, der Camper „Petit Four“. Nur der Enyaq heißt Enyaq.
+- Gibt ihren Fahrzeugen Namen: Der Citroën heißt „Madame Mirabelle“, der Camper „Petit Four“. Nur der Aygo heißt Aygo.
 
 **Telefon und Nachrichten**
 - Antwortet morgens mit Mehlfingern: ein Tippfehler, ein Herz, eine Minute später die Korrektur.

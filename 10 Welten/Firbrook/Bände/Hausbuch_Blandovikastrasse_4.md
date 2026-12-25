@@ -43,7 +43,7 @@ dokumentart: kanon
 
 **Fahrzeuge.**
 - der **Citroën Typ H**, der Kaffeewagen, unter dem Carport;
-- der **Škoda Enyaq** nachts in der Einfahrt vor dem Carport, an der **Wallbox**, die am Carportpfosten hängt;
+- der **Toyota Aygo X** nachts in der Einfahrt vor dem Carport; am Carportpfosten hängt eine **Wallbox**, die sie nicht braucht;
 - der **Camper** Ahorn Camp CV 560 am Straßenrand vor dem Haus.
 
 Was sie im Einzelnen sind, steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
