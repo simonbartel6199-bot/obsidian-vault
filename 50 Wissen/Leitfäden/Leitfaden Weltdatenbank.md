@@ -63,6 +63,7 @@ nie im Text eines Bandes.
 | Erzeuger (`personen.py`, `*_notizen.py` …) | lesen je eine Art und schreiben Notizen und Datendateien | ja |
 | `eigenschaften.py` | schreibt Felder aus der Datenbank in die Personennotizen (Ämter, Geburtstag, Ort, Wohnort, Arbeit, Familie) für die Ansichten in `Personen.base`; `weltdb.py` liest sie nicht zurück | ja |
 | `kanonchronik.py` | vergleicht nach jedem Push die Datenbank mit `kanonstand.json` und schreibt die Änderungen am Kanon (neu, entfallen, umbenannt, geänderte Eigenschaften) oben in `Kanonchronik Firbrook.md` | ja |
+| `karte_db.py` | leitet Kartenpunkte für Betriebe, Organisationen und Vereine aus Adresse, Ort oder Text ab (`lage.quelle` „abgeleitet über …“) und prüft Karte gegen Datenbank (Viertel, Hausnummern, Beschriftungen) | ja |
 | Datendateien (`*.json`) | Zwischenstände der Erzeuger, Daten der Pläne (Straßenregister, Räume, Vorrat der Namen) | ja |
 | `alle_notizen.sh` | alle Erzeuger in der richtigen Reihenfolge, danach die Grafiken und Lesefassungen | ja |
 | `tests/` | Werkzeugtests mit erwarteten Ergebnissen | ja |

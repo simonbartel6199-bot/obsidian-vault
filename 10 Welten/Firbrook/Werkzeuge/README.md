@@ -76,6 +76,16 @@ Teams und Feste (Räume, Kleidung und Kartenzonen nicht). Ohne Änderung kein Ab
 Begonnen am 25.12.2026 mit dem Ausgangsstand, nicht rückwirkend. `python3 kanonchronik.py --probe` zeigt den nächsten
 Abschnitt, ohne zu schreiben. Ändert ein Werkzeug die Lesart, erscheinen die Folgen ebenfalls in der Chronik.
 
+## karte_db.py (25.12.2026)
+
+**Lücken füllen** (`ableiten`, am Ende von `weltdb.py bauen`): Betriebe, Organisationen und Vereine ohne eigenen Punkt
+bekommen einen aus dem Kanon – über Adresse, Straße oder Haus; Vereine über das Feld „Ort“; sonst aus dem Satz im Band
+(„am Litumaraplatz“, „**Pension Am Ring**, Greenwoodstraße“, eine Adresse mit Hausnummer). `lage.quelle` sagt
+„abgeleitet über <Art>, <Name>“; „Straße“ ist die Mitte des Verlaufs, „Viertel“ und „Dorf“ sind grob.
+**Prüfung** (`python3 karte_db.py pruefen [--schreiben]`, in `pflege.py`): ohne Punkt · Punkt außerhalb des Viertels
+laut Band (kein Straßenstück des Viertels in 120 m) · Hausnummer nicht auf dem Plan · Beschriftung ohne Gegenstück.
+Liste mit allen abgeleiteten Punkten in `00 Inbox/Karte Firbrook.md`, Zahlen im Bericht.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

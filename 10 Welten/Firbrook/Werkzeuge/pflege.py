@@ -8,7 +8,8 @@ Reihenfolge:
   1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
   2. alle_notizen.sh         – Stichwortnotizen (mit eigenschaften.py: Ort, Arbeit, Familie, Geburtstag), Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
-  4. kanonchronik.py        – Änderungen am Kanon seit dem letzten Lauf in „Kanonchronik Firbrook.md“
+  4. karte_db.py pruefen    – Punkte auf dem Stadtplan, Viertel, Hausnummern, Beschriftungen („00 Inbox/Karte Firbrook.md“)
+     kanonchronik.py        – Änderungen am Kanon seit dem letzten Lauf in „Kanonchronik Firbrook.md“
      entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
   5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde, was Simon ansehen sollte und welche festen
      Geburtstage in den nächsten sechs Wochen der Welt anstehen (weltdb.py geburtstage);
@@ -62,11 +63,18 @@ def main():
     zahl = next((z for z in t.split("\n") if re.match(r"^\d+ Fälle", z)), "")
     _, gb = lauf(py, "weltdb.py", "geburtstage", "--tage", "42")
     geburtstage = [z for z in gb.split("\n")[1:] if z.strip()]
+    # Karte und Datenbank (Punkt 6, 25.12.2026): Liste in „00 Inbox/Karte Firbrook.md“, Zahlen im Bericht
+    _, kt = lauf(py, "karte_db.py", "pruefen", "--schreiben")
+    km = re.search(r"ohne (\d+), viertel (\d+), nummer (\d+), beschriftung (\d+)", kt)
+    karte = []
+    if km and any(int(x) for x in km.groups()[1:]):
+        karte = [f"Karte: {km[2]} Punkte außerhalb des Viertels laut Band, {km[3]} Hausnummern nicht auf dem Plan, "
+                 f"{km[4]} Beschriftungen ohne Gegenstück, {km[1]} ohne Punkt → [[Karte Firbrook]]"]
     # Kanonchronik (Punkt 5, 25.12.2026): was sich am Kanon geändert hat, in „Kanonchronik Firbrook.md“
     _, kc = lauf(py, "kanonchronik.py"); print(kc.strip().split("\n")[-1] if kc.strip() else "Kanonchronik: –")
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
     print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
-    ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m
+    ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m + karte
     geaendert = wechsel + geaendert
     if not ansehen and not geaendert and not geburtstage:
         if os.path.exists(BERICHT): os.remove(BERICHT)

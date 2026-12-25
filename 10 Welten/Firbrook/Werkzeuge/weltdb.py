@@ -992,6 +992,12 @@ def bauen(still=False):
         c.execute("create index i_vergabe on vergabe(name, klasse)"); c.execute("create index i_name on name(name)")
     except Exception as e:
         print(f"Namen nicht eingelesen: {e}")
+    # Karte und Datenbank (Punkt 6, 25.12.2026): Punkte für Betriebe, Organisationen und Vereine aus Adresse, Ort oder Text
+    try:
+        sys.path.insert(0, HIER); import karte_db as _KD
+        _KD.ableiten(c)
+    except Exception as e:
+        print(f"Kartenpunkte nicht abgeleitet: {e}")
     c.execute("insert into meta values ('gebaut', ?)", (dt.datetime.now().isoformat(timespec="seconds"),))
     c.commit(); c.close(); os.replace(tmp, DB); K.sichern()
     if not still:
@@ -3215,7 +3221,10 @@ def _gleicher_ort(a, b):
     if a[0].split(",")[0].strip().lower() == b[0].split(",")[0].strip().lower(): return True
     if a[2] and b[2]:
         import math
-        return math.hypot(a[2][0] - b[2][0], a[2][1] - b[2][1]) < 250
+        # zwei verschiedene Orte mit eigener Kennung (Betrieb, Adresse, Bauwerk): nur dasselbe Haus zählt (unter 50 m);
+        # sonst 250 m für ungefähre Orte (25.12.2026, seit Betriebe genaue Punkte haben)
+        grenze = 50 if a[1] and b[1] else 250
+        return math.hypot(a[2][0] - b[2][0], a[2][1] - b[2][1]) < grenze
     return False
 
 
