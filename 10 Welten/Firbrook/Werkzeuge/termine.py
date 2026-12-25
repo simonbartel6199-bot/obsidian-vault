@@ -111,6 +111,11 @@ def passt(regel, d):
         if d.month in (7, 8) or (d.month == 12 and d.day >= 24) or d < f and d.month <= 2: return False
         if o - dt.timedelta(days=2) <= d <= o + dt.timedelta(days=1) or o + dt.timedelta(days=48) <= d <= o + dt.timedelta(days=50): return False
         r = r.replace("in der spielzeit", " ")
+    # „außer am 2. Mittwoch im Monat“ (25.12.2026: Probe fällt für die gemeinsame Übung aus); „… und vom 24. bis 26.12.“ bleibt
+    m = re.search(r"außer am (\d)\. (montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag) im monat( und)?", r)
+    if m:
+        if d.weekday() == wt_von(m[2]) and (d.day - 1) // 7 + 1 == int(m[1]): return False
+        r = r.replace(m[0], "außer" if m[3] else " ")
     m = re.search(r"außer (?:vom|am) (\d+)\. (bis|und) (\d+)\.12\.?", r)
     if m:
         a_, b_ = int(m[1]), int(m[3])

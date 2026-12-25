@@ -94,7 +94,7 @@ leitender Stellung 33, Apotheke 23, Lehramt 25, Pfarramt 26, Jura 25, Polizeikom
 Pflegefachkraft 19, Meister im Handwerk 20; „in Ausbildung“ zählt nicht). **Ämter in der Geschichte:** aus den datierten
 Zeilen der Bände; zwei Inhaber im selben Jahr, Inhaber nach dem Nachfolger wieder belegt, über 60 Jahre belegt, nach
 dem Tod belegt. **Wer gleichzeitig wo sein muss:** Termine der persönlichen Terminkalender der Hauptfiguren, die sich
-am selben Tag überschneiden („ab 19 Uhr“ = zwei Stunden; „läuft mit der Aushilfe“ u. Ä. zählt nicht). Was gewollt
+am selben Tag ab dem Erzählstand überschneiden („ab 19 Uhr“ = zwei Stunden; „läuft mit der Aushilfe“ u. Ä. zählt nicht; Termine aus dem „Jahreslauf“ – Feste, Stände, Absicherungen – zählen nicht, eigene Rennen, Spiele und der eigene Betrieb schon). `termine.py` kennt dafür „außer am 2. Mittwoch im Monat“. Was gewollt
 ist, kommt ins Ausnahmenregister; dann fällt der Hinweis weg (Ausnahmen zu Namen zählen dafür nicht).
 
 ## nachbearbeitung.py

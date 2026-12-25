@@ -35,7 +35,7 @@ dokumentart: register
 
 **2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen** · wechselnd · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 
-**Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag|Vollprofil Tristan, Kap. XIV]]
+**Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover** *(Entwurf: am 2. Mittwoch fällt die Probe für die gemeinsame Übung beider Wachen aus)* · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag|Vollprofil Tristan, Kap. XIV]]
 
 **Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich** · Rettungswache am Krankenhaus · Malteser Rettungsdienst · *formelbasiert* · [[Organisationsband_Rettungsdienst#4 · Standorte|Organisationsband Rettungsdienst, Kap. 4]]
 
@@ -165,7 +165,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 **Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit im Homeoffice** · Arbeitszimmer unter dem Dach, Blandovikastraße 3, Glenhaven · Softwarehaus außerhalb des Tals · *formelbasiert* · [[Vollprofil_Tristan_Gallant#IV · Beruf|Vollprofil Tristan, Kap. IV]]
 
-**Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel · [[Persoenliche_Terminkalender#1 · Simon Bartel|Kapitel 1]]
+**Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover** *(Entwurf: am 2. Mittwoch fällt die Probe für die gemeinsame Übung beider Wachen aus)* · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel · [[Persoenliche_Terminkalender#1 · Simon Bartel|Kapitel 1]]
 
 **Sonntag, 10 Uhr — Messe, in der Bank der Großmutter** · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender#3 · Glenhaven|Terminkalender, Kap. 3]]
 

@@ -12,8 +12,9 @@ sein muss“). Nur Hinweise; geändert wird nichts. Was das Ausnahmenregister de
    Belege „Titel Name“ (Fürst, Abt, Bischof, Bürgermeister, Komtur, Prior, Kastellan). Hinweis, wenn zwei verschiedene
    Inhaber desselben Amts im selben Jahr belegt sind, wenn ein Inhaber nach seinem Nachfolger wieder belegt ist, wenn
    einer über mehr als 60 Jahre belegt ist oder nach seinem Tod („X stirbt“, „Tod des X“) noch belegt ist.
-3. Wer gleichzeitig wo sein muss: persönliche Terminkalender der Hauptfiguren (termin_tag); zwei Termine mit Uhrzeit am
-   selben Tag, die sich überschneiden. „ab 19 Uhr“ ohne Ende gilt als zwei Stunden. Steht im Termin schon, wer ihn
+3. Wer gleichzeitig wo sein muss: persönliche Terminkalender der Hauptfiguren (termin_tag); zwei laufende Termine mit
+   Uhrzeit am selben Tag ab dem Erzählstand, die sich überschneiden. Termine aus dem „Jahreslauf“ (Feste, Stände,
+   Absicherungen; nicht eigene Rennen, Spiele oder der eigene Betrieb) zählen nicht: Dort macht man mit, wird aber nicht gebraucht (Simon, 25.12.2026). „ab 19 Uhr“ ohne Ende gilt als zwei Stunden. Steht im Termin schon, wer ihn
    übernimmt („läuft mit“, „Aushilfe“, „Vertretung“, „übernimmt“), zählt er nicht.
 
 Aufruf im Ordner Werkzeuge: python3 inhalt_pruefen.py [--schreiben]   (schreibt „00 Inbox/Inhalt Firbrook.md“)
@@ -123,8 +124,28 @@ def _spanne(regel, d):
     return von, von + dt.timedelta(hours=2), offen
 
 
+EIGEN = re.compile(r"(?i)Rennen|Training|Qualifying|geöffnet|Betriebsferien|Spielzeit")   # eigene Rennen, eigener Betrieb, eigene Spiele bleiben Pflicht
+
+
+def _jahreslauf():
+    """Texte der Termine unter „### Jahreslauf“ je Person im Register der persönlichen Terminkalender. Das sind Feste,
+    Stände und Veranstaltungen, bei denen die Person mitmacht, aber nicht gebraucht wird (Simon, 25.12.2026: „muss ja
+    nicht jedes Mitglied der Feuerwehr anwesend sein“, „sie ist nicht die einzige vom Hof, die die Stände betreuen kann“)."""
+    p = os.path.join(HIER, "..", "Erzählgrundlagen", "Persoenliche_Terminkalender.md")
+    out = set(); im = False
+    for z in open(p, encoding="utf-8"):
+        if z.startswith("### "): im = z.strip() == "### Jahreslauf"; continue
+        if z.startswith("## "): im = False; continue
+        m = re.match(r"^\*\*.*? — (.+?)\*\*", z)
+        if im and m and not EIGEN.search(m[1]): out.add(m[1].strip())
+    return out
+
+
 def gleichzeitig(c):
+    """Nur ab dem Erzählstand (Vergangenes ist erzählt oder vorbei) und nur zwischen festen, laufenden Pflichten."""
     out = []
+    ab = weltdb.welttag().isoformat() if hasattr(weltdb.welttag(), "isoformat") else str(weltdb.welttag())[:10]
+    jl = _jahreslauf()
     for pn in weltdb.SIEBEN:
         ids = weltdb.finde(pn)
         if not ids: continue
@@ -132,6 +153,7 @@ def gleichzeitig(c):
         for i, datum, was in c.execute("""select t.id, t.datum, d.name from termin_tag t join beziehung b on b.von=t.id and b.art='termin_von'
                                           and b.zu=? join ding d on d.id=t.id order by t.datum, t.id""", (ids[0],)):
             e = {k: v for k, v in c.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('regel','ort','text')", (i,))}
+            if datum < ab or e.get("text", was) in jl or was in jl: continue
             s = _spanne(e.get("regel", ""), dt.date.fromisoformat(datum))
             if s: tage[datum].append((s[0], s[1], s[2], e.get("text", was), e.get("ort", ""), e.get("regel", "")))
         paare = collections.defaultdict(list)
