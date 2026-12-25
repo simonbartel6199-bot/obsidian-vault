@@ -110,7 +110,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Jahreslauf
 
-**Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlager; das Café läuft mit der zweiten Aushilfe** · Glenhaven Ring, Fahrerlager · Café Justine · *fest* (je Sommer gesetzt) · mit Mira Babineau · [[Organisationsband_Rennstrecke#13 · Verhältnis zu anderen Organisationen|Organisationsband Rennstrecke, Kap. 13]]
+**Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlager; das Café läuft mit der zweiten Aushilfe** · Glenhaven Ring, Fahrerlager · Café Justine · *fest* (je Sommer gesetzt) · mit Mira Babineau · [[Organisationsband_Rennstrecke#13 · Verhältnis zu anderen Organisationen|Organisationsband Rennstrecke, Kap. 13]]
 
 | Sommer 2027 | Sommer 2028 |
 |---|---|

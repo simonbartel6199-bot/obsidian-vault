@@ -7,9 +7,11 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 
 **Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
 
+- neu: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfst
 - neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
 - neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
 - entfallen: Esme Bartel: Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
+- entfallen: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlag
 - entfallen: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallan
 - entfallen: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
 
@@ -56,7 +58,7 @@ Laufend:
 - Montag — Ruhetag des Cafés · Café Justine
 
 Jahreslauf:
-- Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlager; das Café läuft mit der zweiten Aushilfe · Glenhaven Ring, Fahrerlager · Café Justine (je Sommer gesetzt) · mit Mira Babineau · Organisationsband Rennstrecke, Kap. 13
+- Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlager; das Café läuft mit der zweiten Aushilfe · Glenhaven Ring, Fahrerlager · Café Justine (je Sommer gesetzt) · mit Mira Babineau · Organisationsband Rennstrecke, Kap. 13
 - Die zwei Wochen nach Dreikönig, 7. bis 20. Januar — Betriebsferien, das Café ist zu · Café Justine
 
 ## Maëlle Thibodeau

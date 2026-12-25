@@ -68,7 +68,7 @@ def baue():
     return edges,veraltet
 EDGES,VERALTET=baue()
 # Stand der Abschnitte 4 bis 9 (Paare im Einzelnen, Konstellationen, Anrede, Umfeld, Späße, Austausch), auf dem DEEP und SIDE beruhen
-BASIS_HASH='d47f130e26242fda'
+BASIS_HASH='46bc0136bf0b95a1'
 def _hash():
     import hashlib; t=QUELLE.read_text(encoding='utf-8'); return hashlib.sha256(t[t.index('## 4 · Die Paare'):].encode()).hexdigest()[:16]
 if _hash()!=BASIS_HASH: VERALTET.append('Privates Netz ab Kapitel 4 geändert: Tragende Beziehungen und Nebenfiguren prüfen, dann BASIS_HASH neu setzen')

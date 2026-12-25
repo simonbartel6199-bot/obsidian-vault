@@ -45,7 +45,7 @@ dokumentart: kanon
 
 **Ergänzungen**
 - **Frisuren** *(veränderlich)*: nach dem Kleiderschrank (6 · a–h); die Frisuren gelten nur für die Form, nicht für die Haarfarbe.
-- **Tattoos** ([[Kleiderschrank Justine Charbonneau#7 · Tattoos|Kleiderschrank 7]]): Blumenranke am linken Schulterblatt; Zeltplatz mit Mond am linken Unterarm innen; Katze am Zelt am rechten Oberarm innen; Avocado-Pärchen am rechten Handgelenk innen, alle in Fineline.
+- **Tattoos** ([[Kleiderschrank Justine Charbonneau#7 · Tattoos|Kleiderschrank 7]]): Blumenranke am linken Schulterblatt; Zeltplatz mit Mond am linken Unterarm innen; Katze am Zelt am rechten Oberarm innen; Avocado-Pärchen am rechten Handgelenk innen, alle in Fineline, gestochen von Frédérique MacRae.
 - **Piercings:** goldener runder Nasenring rechts; Bauchnabelpiercing aus Gold mit Zirkoniakugel und einem Hänger aus zwei runden Zirkonia und einem Tropfen; Ohrschmuck in mehreren Löchern ([[Kleiderschrank Justine Charbonneau#5 · Accessoires|Kleiderschrank 5]]).
 - **Brille:** runde Pantobrille, cremeweiß transparent mit goldenen Bügeln ([[Kleiderschrank Justine Charbonneau#5 · Accessoires|Kleiderschrank 5]]). Sie trägt sie nicht immer, nur bei der Abrechnung und wenn sie zum Outfit passt.
 - **Veränderlich:** Haarlänge und Frisur, Nägel, Bräune, Gewicht.
@@ -79,13 +79,13 @@ dokumentart: kanon
 
 **Inhaberin des Café Justine.** Justine führt seit Frühjahr 2023 das Café Justine am Litumaraplatz 4 in der Neustadt: Erdgeschoss eines Fachwerkhauses, rund 30 Plätze drinnen und im Sommer sechs Tische unter den Linden des Platzes. Nach der Realschule lernte sie von 2016 bis 2019 Konditorin bei Harriet Moorhouse im Café am Park. Danach arbeitete sie drei Jahre außerhalb des Tals in Cafés und Röstereien, bis sie zurückkam und mit 22 den Mietvertrag am Litumaraplatz unterschrieb.
 
-**Ein Arbeitstag.** Um sieben schließt sie auf, um fünf ist sie schon in der Backstube hinter dem Tresen. Geöffnet ist dienstags bis sonntags von 8 bis 18 Uhr, montags ist Ruhetag. Alles, was im Café auf dem Teller liegt, backt sie selbst: Croissants, Pain au chocolat, Tartes, im Advent Bûche de Noël. Zwei Teilzeitkräfte stehen mit ihr hinter dem Tresen, eine davon ist Mira Babineau (Kapitel VII). An den Rennwochenenden von Juni bis September steht sie mit Mira am Kaffeewagen im Fahrerlager des Glenhaven Ring, und das Café läuft dann ohne sie.
+**Ein Arbeitstag.** Um sieben schließt sie auf, um fünf ist sie schon in der Backstube hinter dem Tresen. Geöffnet ist dienstags bis sonntags von 8 bis 18 Uhr, montags ist Ruhetag. Alles, was im Café auf dem Teller liegt, backt sie selbst: Croissants, Pain au chocolat, Tartes, im Advent Bûche de Noël. Zwei Teilzeitkräfte stehen mit ihr hinter dem Tresen, eine davon ist Mira Babineau (Kapitel VII). An den Rennwochenenden von Juni bis September backt sie freitagabends vor, was sich hält, steht samstags und sonntags um vier in der Backstube und backt für beide Orte. Dann fährt sie mit dem Kaffeewagen ins Fahrerlager des Glenhaven Ring, und das Café läuft mit der zweiten Aushilfe und einer kleineren Auswahl.
 
 **Was sie gut kann, was nicht.** Backen und Gastgeben kann sie, und sie hat ein Gedächtnis für Gesichter und Bestellungen. Mit Behörden, Formularen und Steuerberater tut sie sich schwer. Das macht sie montags früh am Küchentisch, bevor sie zum Vater fährt, und schiebt es manchmal eine Woche vor sich her.
 
 **Wie sie zu ihrer Arbeit steht.** Das Café ist das, was sie immer wollte, und zugleich das, was sie hält. Sie liebt es, und an manchen Morgen beneidet sie die Gäste, die nach dem Kaffee einfach weiterfahren.
 
-**Wirtschaftliche Lage.** Das Café setzt mit dem Kaffeewagen rund **260.000 €** im Jahr um. Nach Miete, Ware, Personal, Kredit und Abgaben bleiben ihr rund **30.000 €** vor Steuern, also grob **1.800 €** netto im Monat. Davon zahlt sie das Haus in Glenhaven und das Leasing für den Enyaq. Den Camper hat sie im Frühjahr 2026 gekauft, einen Vorführwagen. Dafür gab sie den alten Camper in Zahlung, den sie 2022 gebraucht gekauft hatte, legte das Ersparte dazu und bekam einen Zuschuss vom Vater. Er ist bezahlt. Es läuft gut. Für große Sprünge reicht es nicht, aber die vermisst sie selten.
+**Wirtschaftliche Lage.** Das Café setzt mit dem Kaffeewagen rund **260.000 €** im Jahr um. Nach Miete, Ware, Personal, Kredit und Abgaben bleiben ihr rund **30.000 €** vor Steuern, also grob **1.800 €** netto im Monat. Davon zahlt sie das Haus in Glenhaven und das Leasing für den Enyaq. Den Camper hat sie im Frühjahr 2026 gekauft, einen Vorführwagen. Dafür gab sie den alten Camper in Zahlung, den sie 2022 gebraucht gekauft hatte, legte das Ersparte und einen Zuschuss vom Vater dazu und finanzierte den Rest; die Rate läuft. Es reicht, aber knapp: Am Monatsende muss sie manchmal rechnen, und für große Sprünge reicht es nicht. Die vermisst sie selten.
 
 ### V · Herkunft und Familie
 
@@ -116,9 +116,11 @@ dokumentart: kanon
 
 ### VII · Freunde
 
-- **Svea Dahl (27)**, Barista im Café de la Gare, ist ihre engste Freundin. Kennengelernt haben sie sich im Advent 2022, kurz nach Justines Rückkehr, als sie ihren Vater im Hotel besuchte; Svea malte ihr einen Zug in den Milchschaum, mit Waggon, obwohl Justine noch kein Trinkgeld gegeben hatte. Seitdem kommt Justine montags nach dem Essen beim Vater auf einen Kaffee vorbei. Die beiden reden über Gäste, über Fernweh und darüber, wer von ihnen die schönere Abfahrtstafel hätte, wenn sie eine hätte. Svea ist die Einzige, die einen Kuchen von Justine schlecht nennen darf.
+- **Svea Dahl (27)**, Barista im Café de la Gare, ist ihre engste Freundin. Kennengelernt haben sie sich im Advent 2022, kurz nach Justines Rückkehr, als sie ihren Vater im Hotel besuchte; Svea malte ihr einen Zug in den Milchschaum, mit Waggon, obwohl Justine noch kein Trinkgeld gegeben hatte. Seitdem kommt Justine oft montags nach dem Essen beim Vater auf einen Kaffee vorbei. Die beiden reden über Gäste, über Fernweh und darüber, wer von ihnen die schönere Abfahrtstafel hätte, wenn sie eine hätte. Svea ist die Einzige, die einen Kuchen von Justine schlecht nennen darf.
 - **Mira Babineau (21)**, Studentin der Geschichte an der Isla-Hochschule, ist ihre Aushilfe und irgendwo zwischen Kollegin und kleiner Schwester. Sie arbeitet drei Tage die Woche im Café und schreibt morgens die Kuchentafel, schöner, als Justine es je könnte. An jedem Rennwochenende steht sie mit am Kaffeewagen im Fahrerlager; inzwischen erkennt sie die Stammfahrer an der Bestellung, und ihre Abschlussarbeit soll von der Geschichte des Rings handeln. Justine fährt sie nach späten Schichten heim nach Klosterbrunn, auch wenn das ein Umweg ist.
-- **Bryony Mercer (36)**, Lodge mit den tannenblauen Läden, ist ihre Nachbarin an der Blandovikastraße, eine gute Bekannte. Sonntagabends trägt Justine ihr die Probestücke aus ihrer Küche hinüber, und am Montag essen die Wanderer sie zum Frühstück. Dafür schaut Bryony nach dem Camper, wenn der zu lange steht, und fragt, wann es endlich wieder losgeht.
+- **Bryony Mercer (36)**, Lodge mit den tannenblauen Läden, ist ihre Nachbarin an der Blandovikastraße, eine gute Bekannte. Wenn Justine sonntags Rezepte ausprobiert, trägt sie ihr abends die Probestücke hinüber, und am Montag essen die Wanderer sie zum Frühstück. Dafür schaut Bryony nach dem Camper, wenn der zu lange steht, und fragt, wann es endlich wieder losgeht.
+
+**Bekanntschaften.** Frédérique MacRae hat ihr die Tattoos gestochen. Die Blumenranke und das Avocado-Pärchen stammen aus Frédériques Vorlagen, und dieselben trägt Esme Bartel, die Justine nur vom Sehen kennt.
 
 **Kontakt.** Justine meldet sich fast immer zuerst, meistens mit einem Foto: ein Blech aus der Backstube, die Veranda im Schnee, Crème Brûlée auf dem falschen Stuhl.
 
@@ -169,7 +171,7 @@ dokumentart: kanon
 
 ### X · Lieblingsorte und Hobbys
 
-**Unterwegs mit dem Camper.** Jeden zweiten Sonntag fährt sie los, sobald um sechs der Schlüssel umgedreht ist; an den anderen probiert sie in der Küche Rezepte aus. Die Fahrt geht an einen See hinter den Bergen oder an einen ihrer beiden Stammplätze: ans Ufer des Kranichsees, dort, wo die Firwater aus dem See fließt, oder hinauf auf den Pilgrims Pass, auf den Vorplatz des Pilgerhauses, mit dem Blick zurück über Glenhaven ins Tal. Angekommen hängt sie zuerst die Lichterkette an die Markise, dann zieht sie die Spitzengardinen zu, und erst danach setzt sie das Wasser für den Kaffee auf. Sie kocht auf dem Zweiflammer, schläft mit offener Schiebetür, solange es geht, und ist Montagmittag zurück, rechtzeitig zum Essen beim Vater; die Abrechnung wartet in diesen Wochen bis Dienstagabend. Richtig weg kommt sie einmal im Jahr: Nach Dreikönig hat das Café zwei Wochen Betriebsferien, und dann fährt sie so weit, wie die zwei Wochen reichen. Von jeder Reise bringt sie ein Rezept mit, das im Frühjahr in der Vitrine steht.
+**Unterwegs mit dem Camper.** Wenn ihr danach ist, fährt sie sonntags los, sobald um sechs der Schlüssel umgedreht ist; sonst probiert sie in der Küche Rezepte aus. Die Fahrt geht an einen See hinter den Bergen oder an einen ihrer beiden Stammplätze: ans Ufer des Kranichsees, dort, wo die Firwater aus dem See fließt, oder hinauf auf den Pilgrims Pass, auf den Vorplatz des Pilgerhauses, mit dem Blick zurück über Glenhaven ins Tal. Angekommen hängt sie zuerst die Lichterkette an die Markise, dann zieht sie die Spitzengardinen zu, und erst danach setzt sie das Wasser für den Kaffee auf. Sie kocht auf dem Zweiflammer, schläft mit offener Schiebetür, solange es geht, und ist Montagmittag zurück, rechtzeitig zum Essen beim Vater; die Abrechnung wartet in diesen Wochen bis Dienstagabend. Richtig weg kommt sie einmal im Jahr: Nach Dreikönig hat das Café zwei Wochen Betriebsferien, und dann fährt sie so weit, wie die zwei Wochen reichen. Von jeder Reise bringt sie ein Rezept mit, das im Frühjahr in der Vitrine steht.
 
 **Die Taufe.** Ende April 2026, am Abend bevor sie den alten Camper beim Händler abgibt, fährt Justine mit ihm ein letztes Mal hinauf zum Pilgerhaus. Neben dem Vorplatz liegt noch hoher Schnee. Im Gepäck hat sie zwei Petits Fours aus der Backstube, rosa glasiert, jedes mit einem Zuckerveilchen. Das eine isst sie dort oben, in eine Decke gewickelt auf der Feldsteinmauer, und sagt dem alten Camper laut Danke, obwohl niemand zuhört. Das andere fährt am nächsten Tag in einer kleinen Schachtel auf dem Beifahrersitz mit zum Händler und von dort im neuen Camper an den Kranichsee. Dort stellt sie es bei Sonnenuntergang aufs Armaturenbrett, macht mit der Leica ein Foto und tauft den neuen Camper, wie den alten: Petit Four. Beide Fotos hängen heute nebeneinander in kleinen Rahmen über dem Bett.
 
@@ -202,7 +204,7 @@ dokumentart: kanon
 
 **Kochen.** Einfach und französisch: Ratatouille, Omelette, Croque Monsieur, eine Quiche mit dem, was der Kühlschrank hergibt. Im Camper gibt es Crêpes vom Zweiflammer, süß zum Frühstück, herzhaft am Abend.
 
-**Auswärts.** Montags im Café de la Gare bei Svea, samstags nach Ladenschluss in der Taverne Stavrou in Glenhaven, und ab und zu im Café am Park bei Harriet, „zum Spionieren“, wie beide sagen.
+**Auswärts.** Oft montags im Café de la Gare bei Svea, manchmal nach Ladenschluss in der Taverne Stavrou in Glenhaven, und ab und zu im Café am Park bei Harriet, „zum Spionieren“, wie beide sagen.
 
 **Trinken.** Morgens Milchkaffee aus der Schale, wie in Frankreich. Tagsüber Wasser mit Zitrone. Abends ein Glas Rotwein oder Cidre auf der Veranda, im Advent Glühwein auf dem Markt.
 
@@ -211,7 +213,7 @@ dokumentart: kanon
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
 | E-Auto | Škoda Enyaq Coupé | vollelektrisches SUV-Coupé, 4.658 mm lang; geleast | tagsüber auf einem gemieteten Stellplatz vor dem Nordtor, nachts vor dem Haus an der Blandovikastraße 4 |
-| Camper | Ahorn Camp CV 560, „Petit Four“, Kastenwagen auf Renault Master, Baujahr 2026 | 5,68 × 2,08 × 2,60 m, zGG 3.500 kg; Heckbett 190 × 134 cm, hochklappbar, darunter großer Heckstauraum; Küche mit 2-Flammen-Kochfeld, Kühlschrank 70 l; Bad mit Kassettentoilette; Truma Combi 4; 2026 als Vorführwagen gekauft, bezahlt | vor dem Haus, Blandovikastraße 4 |
+| Camper | Ahorn Camp CV 560, „Petit Four“, Kastenwagen auf Renault Master, Baujahr 2026 | 5,68 × 2,08 × 2,60 m, zGG 3.500 kg; Heckbett 190 × 134 cm, hochklappbar, darunter großer Heckstauraum; Küche mit 2-Flammen-Kochfeld, Kühlschrank 70 l; Bad mit Kassettentoilette; Truma Combi 4; 2026 als Vorführwagen gekauft, finanziert, die Rate läuft | vor dem Haus, Blandovikastraße 4 |
 | Kaffeewagen | Citroën Typ H (HY), Wellblech-Kastenwagen, umgebaut zum Kaffeemobil | rund 4,26 m lang, 2,30 m hoch; Verkaufsklappe an der Seite, Siebträger und Vitrine im Laderaum, Creme und Rosa lackiert | außerhalb der Saison unter dem Carport neben dem Haus in Glenhaven; an Rennwochenenden im Fahrerlager |
 | Siebträgermaschine | zwei Gruppen | für sie läuft noch der Kredit (Kapitel IV) | im Café hinter dem Tresen |
 | Küchenmaschine | KitchenAid Artisan 5KSM175PSEBK, Gusseisen Schwarz | Rührschüsseln aus Edelstahl, 4,8 l und 3 l; für die Teige fürs Wochenende | Küche zu Hause, Blandovikastraße 4 ([[Hausbuch_Blandovikastrasse_4\|Hausbuch Blandovikastraße 4]]) |
@@ -228,9 +230,9 @@ dokumentart: kanon
 
 Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].
 
-**Im Alltag.** Morgens um kurz vor fünf fährt sie mit dem Enyaq von Glenhaven in die Stadt, rund 5,4 km, zehn Minuten auf leeren Straßen. Am Litumaraplatz lädt sie aus, was sie von zu Hause mitbringt, und stellt den Wagen dann auf ihren Stellplatz vor dem Nordtor; in der Neustadt geht sie zu Fuß. Nach späten Schichten fährt sie Mira heim nach Klosterbrunn, montags ins Kanalviertel zum Vater und danach zu Svea ans Café de la Gare.
+**Im Alltag.** Morgens um kurz vor fünf fährt sie mit dem Enyaq von Glenhaven in die Stadt, rund 5,4 km, zehn Minuten auf leeren Straßen. Am Litumaraplatz lädt sie aus, was sie von zu Hause mitbringt, und stellt den Wagen dann auf ihren Stellplatz vor dem Nordtor; in der Neustadt geht sie zu Fuß. Nach späten Schichten fährt sie Mira heim nach Klosterbrunn, montags ins Kanalviertel zum Vater und oft danach zu Svea ans Café de la Gare.
 
-**Auf Strecke.** Mit dem Camper geht es auf die Sonntagstouren und in den Betriebsferien weit weg. Zu den Rennwochenenden fährt sie den Citroën selbst ins Fahrerlager, laut Karte rund 5,4 km von ihrem Haus; Mira kommt im Enyaq nach.
+**Auf Strecke.** Mit dem Camper geht es auf die Sonntagstouren und in den Betriebsferien weit weg. Zu den Rennwochenenden fährt sie den Citroën selbst ins Fahrerlager, laut Karte rund 5,4 km von ihrem Haus; Mira kommt nach.
 
 **Wie sie fährt.** Im Enyaq ruhig und vorausschauend, die Musik laut, und sie singt mit wie in der Backstube. Den Camper fährt sie gelassen und langsam; wer hinter ihr hängt, bekommt im Rückspiegel ein Lächeln. Den Citroën lässt sie mit 60 tuckern, schaltet mit Zwischengas und redet ihm gut zu, wenn er an der Steigung zum Ring hustet.
 
@@ -240,13 +242,13 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 ### XIV · Typischer Alltag
 
-**Café-Tag, dienstags bis samstags.** Der Wecker klingelt um Viertel nach vier, Crème Brûlée bekommt ihr Frühstück vor Justine. Kurz vor fünf fährt sie los, lädt am Litumaraplatz aus, stellt den Enyaq vor das Nordtor und steht um fünf in der Backstube, mit Overnight Oats, Musik und Mehl. Um sieben schließt sie auf, um acht kommen die ersten Gäste. Mittags isst sie eine Suppe aus der eigenen Küche im Stehen, nachmittags backt sie nach, was ausgeht. Um sechs ist Schluss, gegen halb sieben ist sie zu Hause. Abends kocht sie, sitzt auf der Veranda und liegt um halb zehn im Bett. Samstags geht sie nach Ladenschluss in die Taverne Stavrou.
+**Café-Tag, dienstags bis samstags.** Der Wecker klingelt um Viertel nach vier, Crème Brûlée bekommt ihr Frühstück vor Justine. Kurz vor fünf fährt sie los, lädt am Litumaraplatz aus, stellt den Enyaq vor das Nordtor und steht um fünf in der Backstube, mit Overnight Oats, Musik und Mehl. Um sieben schließt sie auf, um acht kommen die ersten Gäste. Mittags isst sie eine Suppe aus der eigenen Küche im Stehen, nachmittags backt sie nach, was ausgeht. Um sechs ist Schluss, gegen halb sieben ist sie zu Hause. Abends kocht sie, sitzt auf der Veranda und liegt um halb zehn im Bett. Manchmal geht sie nach Ladenschluss noch in die Taverne Stavrou.
 
-**Sonntag.** Café wie an den anderen Tagen, von acht bis sechs; nachmittags kommt manchmal Odile unter die Linden. Danach im Wechsel: Jeden zweiten Sonntag fährt sie mit dem Camper los, an den anderen probiert sie in der Küche Rezepte aus und trägt die Probestücke zu Bryony.
+**Sonntag.** Café wie an den anderen Tagen, von acht bis sechs; nachmittags kommt manchmal Odile unter die Linden. Danach fährt sie mit dem Camper los, wenn ihr danach ist, oder probiert in der Küche Rezepte aus und trägt die Probestücke zu Bryony.
 
-**Montag, Ruhetag.** Morgens früh die Abrechnung am Küchentisch, in Camper-Wochen erst am Dienstagabend. Mittags isst sie beim Vater im Kanalviertel, danach Kaffee bei Svea im Café de la Gare. Am Nachmittag geht sie lange spazieren oder erledigt, was liegen geblieben ist.
+**Montag, Ruhetag.** Morgens früh die Abrechnung am Küchentisch, in Camper-Wochen erst am Dienstagabend. Mittags isst sie beim Vater im Kanalviertel. Was danach kommt, ergibt sich: ein Kaffee bei Svea, ein langer Spaziergang oder das, was liegen geblieben ist.
 
-**Rennwochenende, Juni bis September.** Samstag und Sonntag steht sie mit Mira am Kaffeewagen im Fahrerlager, das Café läuft mit der zweiten Aushilfe. Beim Zwölfstundenrennen bleibt sie die ganze Nacht.
+**Rennwochenende, Juni bis September.** Freitagabends backt sie vor. Samstag und Sonntag steht sie um vier in der Backstube, backt für Café und Kaffeewagen, fährt mit den Blechen zurück nach Glenhaven und mit Madame Mirabelle ins Fahrerlager. Mira steht mit ihr am Wagen, das Café läuft mit der zweiten Aushilfe. Beim Zwölfstundenrennen bleibt sie die ganze Nacht.
 
 **Advent und Betriebsferien.** Im Advent ist das Café voller, die Deko kitschiger und die Nächte kürzer; einmal fährt sie mit dem Dampfzug nach Neelville. Nach Dreikönig hat das Café zwei Wochen zu, und sie ist mit dem Camper weit weg.
 

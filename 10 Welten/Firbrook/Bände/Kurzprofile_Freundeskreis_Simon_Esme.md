@@ -83,6 +83,8 @@ Nach dem Abitur an den MacCorquodale-Schulen 2020 studierte sie zwei Semester Il
 
 Für Esme ist Frédérique die, mit der es seit dem ersten Tattoo 2023 hin und her geht: Sie hat ihr die Blumenranke am Schulterblatt gestochen, die Rankenblumen am Arm und das Avocado-Pärchen am Handgelenk. Die Abende, an denen sie um elf schreibt, holen die beiden immer wieder zusammen; die Wochen danach passen wieder nicht. Am Familientisch der Bartels ist sie ein Running Gag, ohne je dabei gewesen zu sein: Die Großmutter fragt, wann es endlich etwas Festes wird, und Simon antwortet für Esme. Für Rhiannon MacPherson hat sie den Blumen-Sleeve mit dem Vogel gestochen und den Espressokocher innen am Arm; über sie reden Esme und Rhiannon leise, wenn sie sich treffen. Simon hat sie zweimal getroffen und beide Male zuerst nach ihrer Hygiene gefragt; seitdem nennt sie ihn „den Sanitäter“, und er sie „die mit der Nadel“. Stella Julien kennt sie von den Skitouren und hat sie zweimal von einem Hang zurückgerufen, der nicht hielt; Frédérique hat beide Male gehört.
 
+Justine Charbonneau ist Kundin; ihr hat sie dieselbe Blumenranke und dasselbe Avocado-Pärchen gestochen wie Esme.
+
 Man begegnet ihr im Schaufenster an der Thibodeaustraße beim Zeichnen, an der Talstation in Klosterbrunn vor der ersten Bahn, in der orangen Jacke auf den Hängen und spät am Abend in ihrer Wohnung über dem Studio. Bei Esmes Spielen samstagabends in der Dreifeldhalle der MacCorquodale-Schulen sitzt sie manchmal ganz oben, wo Esme sie nicht sieht, und geht vor dem Abpfiff.
 
 Sie weiß, was auf der Haut der halben jungen Stadt steht und was darunter verborgen bleiben soll, und erzählt davon nichts. Sie weiß auch, welche Hänge über Klosterbrunn nach Neuschnee halten und welche nicht.

@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kurzprofil: [[Kurzprofile_Freundeskreis_Justine_Maelle#Svea Dahl|Kurzprofile Freundeskreis Justine und Maëlle]]
 - Barista im Café de la Gare, ist ihre engste Freundin
 - Kennengelernt haben sie sich im Advent 2022, kurz nach Justines Rückkehr, als sie ihren Vater im Hotel besuchte; Svea malte ihr einen Zug in den Milchschaum, mit Waggon, obwohl Justine noch kein Trinkgeld gegeben hatte
-- Seitdem kommt Justine montags nach dem Essen beim Vater auf einen Kaffee vorbei
+- Seitdem kommt Justine oft montags nach dem Essen beim Vater auf einen Kaffee vorbei
 - Die beiden reden über Gäste, über Fernweh und darüber, wer von ihnen die schönere Abfahrtstafel hätte, wenn sie eine hätte
 - Svea ist die Einzige, die einen Kuchen von Justine schlecht nennen darf
 

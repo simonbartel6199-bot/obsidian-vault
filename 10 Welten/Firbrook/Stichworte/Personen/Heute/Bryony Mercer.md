@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - drei Gasthäuser mit Frühstückspension; an Rennwochenenden ausgebucht
 - Blandovikastraße (GF DK-07)
 - Lodge mit den tannenblauen Läden, ist ihre Nachbarin an der Blandovikastraße, eine gute Bekannte
-- Sonntagabends trägt Justine ihr die Probestücke aus ihrer Küche hinüber, und am Montag essen die Wanderer sie zum Frühstück
+- Wenn Justine sonntags Rezepte ausprobiert, trägt sie ihr abends die Probestücke hinüber, und am Montag essen die Wanderer sie zum Frühstück
 - Dafür schaut Bryony nach dem Camper, wenn der zu lange steht, und fragt, wann es endlich wieder losgeht
 
 ## Verbunden mit

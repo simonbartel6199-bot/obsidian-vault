@@ -69,7 +69,7 @@ dokumentart: kanon
 | Justine ↔ Rhiannon | lose | Bekanntschaft aus dem Café |
 | Maëlle ↔ Rhiannon | lose | sehen sich im Café |
 | Esme ↔ Rhiannon | lose | leise über Frédérique MacRae |
-| Esme ↔ Justine | lose | vom Sehen |
+| Esme ↔ Justine | lose | vom Sehen; tragen dieselben Tattoos von Frédérique MacRae (Blumenranke, Avocado-Pärchen) |
 | Esme ↔ Tristan | lose | über Simon |
 | Simon ↔ Rhiannon | lose | vom Sehen |
 | Maëlle ↔ Tristan | lose | vom Sehen |
@@ -156,7 +156,7 @@ dokumentart: kanon
 - **Justine ↔ Rhiannon** — Rhiannon trinkt nach dem Markt ihren Kaffee im Café Justine; man kennt sich von der Theke.
 - **Maëlle ↔ Rhiannon** — sehen sich im Café Justine, ein Nicken, manchmal ein Satz.
 - **Esme ↔ Rhiannon** — leise über Frédérique MacRae, die beide tätowiert hat; dass Esme und Frédérique etwas miteinander haben, weiß Rhiannon vom Hörensagen.
-- **Esme ↔ Justine** — vom Sehen.
+- **Esme ↔ Justine** — vom Sehen; beide tragen dieselbe Blumenranke und dasselbe Avocado-Pärchen aus Frédérique MacRaes Vorlagen.
 - **Esme ↔ Tristan** — kennen sich über Simon, ohne eigenes Verhältnis.
 - **Simon ↔ Rhiannon** — vom Sehen.
 - **Maëlle ↔ Tristan** — vom Sehen.

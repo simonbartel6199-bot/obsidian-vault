@@ -93,9 +93,10 @@ dokumentart: kanon
 | Justine ↔ Didier Charbonneau (60) | Vater, Konditor im Grand Hôtel de la Gare; montags, am Ruhetag, isst sie mittags bei ihm im Kanalviertel; er sagt ihr dann, was er anders gebacken hätte |
 | Justine → Odile Charbonneau (58) | Mutter, Empfangschefin im Grand Hôtel; seit 2011 vom Vater geschieden; Kontakt seltener und vorsichtiger, sie kommt manchmal sonntags ins Café |
 | **Freunde** | |
-| Justine ↔ Svea Dahl (27) | Barista im Café de la Gare, engste Freundin seit Advent 2022; montags Kaffee nach dem Essen beim Vater; die Einzige, die einen Kuchen von Justine schlecht nennen darf |
+| Justine ↔ Svea Dahl (27) | Barista im Café de la Gare, engste Freundin seit Advent 2022; oft montags Kaffee nach dem Essen beim Vater; die Einzige, die einen Kuchen von Justine schlecht nennen darf |
 | Justine ↔ Mira Babineau (21) | Aushilfe im Café und am Kaffeewagen, zwischen Kollegin und kleiner Schwester; Studentin der Geschichte; Justine fährt sie nach späten Schichten heim nach Klosterbrunn |
-| Justine ↔ Bryony Mercer (36) | Nachbarin an der Blandovikastraße, Lodge mit den tannenblauen Läden; sonntags Probestücke gegen ein Auge auf den Camper |
+| Justine ↔ Bryony Mercer (36) | Nachbarin an der Blandovikastraße, Lodge mit den tannenblauen Läden; Probestücke, wenn Justine sonntags ausprobiert, gegen ein Auge auf den Camper |
+| Justine ↔ Frédérique MacRae (25) | Tätowiererin; hat ihr alle vier Tattoos gestochen |
 | **Arbeit** | |
 | Justine → Harriet Moorhouse | ihre Lehrmeisterin, Konditorlehre 2016–2019 im Café am Park; heute ab und zu ein Besuch „zum Spionieren“ |
 | Justine ↔ Café Justine | Inhaberin seit Frühjahr 2023, Litumaraplatz 4; zwei Teilzeitkräfte, eine davon Mira |

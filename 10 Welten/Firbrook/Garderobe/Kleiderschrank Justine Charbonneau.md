@@ -149,7 +149,7 @@ Lang, hoher Pferdeschwanz mit toupiertem Oberkopf. Ohne Scheitel. Längen in gro
 
 ## 7 · Tattoos
 
-*Vier kleine Motive in Fineline – Camping, Blumen und ein Avocado-Pärchen.*
+*Vier kleine Motive in Fineline – Camping, Blumen und ein Avocado-Pärchen, gestochen von Frédérique MacRae.*
 
 **7 · a · BLUMENRANKE**  
 Mehrere Blüten mit Blättern und Knospen in lockerer Ranke. Fineline mit feiner Schattierung. Schwarz-grau. Linkes Schulterblatt.
