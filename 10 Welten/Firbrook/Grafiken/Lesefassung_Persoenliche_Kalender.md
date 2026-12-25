@@ -7,8 +7,8 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 
 **Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
 
-- neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover *(Entwurf: am 2. Mittwoch fällt die
-- neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover *(Entwurf: am 2. Mittwoch fällt die
+- neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
+- neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
 - entfallen: Esme Bartel: Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
 - entfallen: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallan
 - entfallen: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
@@ -19,7 +19,7 @@ Laufend:
 - Dienstag, Donnerstag und Freitag, 8 bis 17 Uhr, außer vom 24. bis 26.12. — Fahrercoach für Formelserie und Cuprennen · Clubhaus und Strecke, Glenhaven Ring · Automobilclub Salzpass · Vollprofil Simon, Kap. IV
 - Dienstag ab 19:30 Uhr — Übungsabend · Hauptwache · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - 2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen · wechselnd · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
-- Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover *(Entwurf: am 2. Mittwoch fällt die Probe für die gemeinsame Übung beider Wachen aus)* · Schuppen am Mönchsufer · mit Tristan Gallant · Vollprofil Tristan, Kap. XIV
+- Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · mit Tristan Gallant · Vollprofil Tristan, Kap. XIV
 - Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich · Rettungswache am Krankenhaus · Malteser Rettungsdienst · Organisationsband Rettungsdienst, Kap. 4
 - Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender, Kap. 1
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Simon kocht · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · mit Cailean Iwanow · Terminkalender, Kap. 1
@@ -75,7 +75,7 @@ Jahreslauf:
 
 Laufend:
 - Montag bis Freitag, Kernzeit 9 bis 15 Uhr, Besprechungen per Video von 9 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit im Homeoffice · Arbeitszimmer unter dem Dach, Blandovikastraße 3, Glenhaven · Softwarehaus außerhalb des Tals · Vollprofil Tristan, Kap. IV
-- Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover *(Entwurf: am 2. Mittwoch fällt die Probe für die gemeinsame Übung beider Wachen aus)* · Schuppen am Mönchsufer · mit Simon Bartel · Kapitel 1
+- Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · mit Simon Bartel · Kapitel 1
 - Sonntag, 10 Uhr — Messe, in der Bank der Großmutter · Blockkirche, Blandovikastraße 9 (GF DK-02) · Pfarrei Glenhaven · Terminkalender, Kap. 3
 - Einmal im Monat — ein Tag in der Firma, mit der Linie 2 zum Bahnhof und weiter mit dem Zug; den Hund nimmt Kyle oder Justine · Softwarehaus außerhalb des Tals
 - Ein paarmal im Jahr — zwei, drei Tage in der Firma, mit dem Zug; den Hund nimmt Kyle oder Justine · Softwarehaus außerhalb des Tals
