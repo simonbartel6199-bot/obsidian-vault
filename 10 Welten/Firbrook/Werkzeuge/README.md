@@ -67,6 +67,15 @@ nach jedem Push. `weltdb.py` liest diese Felder nicht zurück (`ABGELEITETE_FELD
 
 Ansichten in `Personen.base`: Personen · Nach Ort · Geburtstage · Familien · Außerhalb des Tals. Die Vorlage steht in `Werkzeuge/ansichten/Personen.base`; `hub_notiz.py` schreibt sie, also dort ändern, nicht in der Base. Von Hand gepflegte Notizen (Tag `handgepflegt`) lässt `eigenschaften.py` aus.
 
+## kanonchronik.py (25.12.2026)
+
+Nach jedem Push (in `pflege.py`): vergleicht die Weltdatenbank mit dem letzten Stand `kanonstand.json` und schreibt
+oben in `Kanonchronik Firbrook.md` einen Abschnitt mit Datum, Commit und Commit-Zeile: neue Dinge, entfallene Dinge,
+Umbenennungen (gleiche Kennung) und geänderte Eigenschaften, getrennt nach Personen · Orte und Bauwerke · Fahrzeuge,
+Teams und Feste (Räume, Kleidung und Kartenzonen nicht). Ohne Änderung kein Abschnitt; ab 40 Zeilen eingeklappt.
+Begonnen am 25.12.2026 mit dem Ausgangsstand, nicht rückwirkend. `python3 kanonchronik.py --probe` zeigt den nächsten
+Abschnitt, ohne zu schreiben. Ändert ein Werkzeug die Lesart, erscheinen die Folgen ebenfalls in der Chronik.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

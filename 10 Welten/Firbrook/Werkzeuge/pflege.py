@@ -8,7 +8,8 @@ Reihenfolge:
   1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
   2. alle_notizen.sh         – Stichwortnotizen (mit eigenschaften.py: Ort, Arbeit, Familie, Geburtstag), Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
-  4. entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
+  4. kanonchronik.py        – Änderungen am Kanon seit dem letzten Lauf in „Kanonchronik Firbrook.md“
+     entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
   5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde, was Simon ansehen sollte und welche festen
      Geburtstage in den nächsten sechs Wochen der Welt anstehen (weltdb.py geburtstage);
      gibt es nichts anzusehen, wird der Bericht gelöscht.
@@ -61,6 +62,8 @@ def main():
     zahl = next((z for z in t.split("\n") if re.match(r"^\d+ Fälle", z)), "")
     _, gb = lauf(py, "weltdb.py", "geburtstage", "--tage", "42")
     geburtstage = [z for z in gb.split("\n")[1:] if z.strip()]
+    # Kanonchronik (Punkt 5, 25.12.2026): was sich am Kanon geändert hat, in „Kanonchronik Firbrook.md“
+    _, kc = lauf(py, "kanonchronik.py"); print(kc.strip().split("\n")[-1] if kc.strip() else "Kanonchronik: –")
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
     print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
     ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m
