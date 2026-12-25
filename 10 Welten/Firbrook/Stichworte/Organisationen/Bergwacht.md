@@ -24,7 +24,7 @@ Eigene Organisation für die Rettung im Gebirge, gegründet nach dem Lawinenwint
 - Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot, Medikamenten und Heizöl
 
 ## Verbunden mit
-- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Setanta Howell]] · [[Naoise Fitzgerald]] · [[Bruce Anderson]] · [[Seumas Gunn]] · [[Bruder Diarmuid]] · [[Caelan Powell]] · [[Bruder Daithí]] · [[Olwyn Meredith]] · [[Allison Gwilliam]] · [[Martial Champagne]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Rory MacAskill]] · [[Alastair MacGlashan]] · [[Rettungsdienst der Stadt]] · [[Freiwillige Feuerwehr der Stadt]] · [[Glenhaven]] · [[Gebirge]] · [[Morgenfeuerhütte (Gebirge)]] · [[Sturmkappenhütte (Gebirge)]] · [[Bruce Anderson]] · [[Seumas Gunn]] · [[Bruder Diarmuid]] · [[Bruder Daithí]] · [[Olwyn Meredith]] · [[Naoise Fitzgerald]] · [[Allison Gwilliam]] · [[Caelan Powell]] · [[Setanta Howell]] · [[Martial Champagne]]
 
 ## Personen (28)
 - [[Virginie Archambault]] (43) · Ärztin
