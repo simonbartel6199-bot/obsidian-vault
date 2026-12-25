@@ -990,13 +990,23 @@ Mitte in Koordinaten der Gesamtkarte (Meter, x nach Osten, y nach Süden): Burgh
 | 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Schreibstube 11,6 × 9,6 m | **1,2–12,8** | **1,2–10,8** |
 | 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Treppe, 24 Stufen | **11,7–12,7** | **3,6–9,4** |
 | 5. Geschoss (19,5–24 m · Schreibstube und Archiv) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
+| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Gästekammer 1 | **0,25–4,85** | **0,25–6** |
+| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Gästekammer 2 | **0,25–4,85** | **6,15–11,75** |
+| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Gästekammer 3 | **5–8,4** | **6,15–11,75** |
+| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Flur | **5–8,4** | **0,25–6** |
+| 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Treppenflur | **8,55–14,9** | **0,25–12,9** |
 | 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Treppe, 17 Stufen | **10,7–11,7** | **3,6–7,7** |
 | 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
 | 6. Geschoss (24–27 m · Fachwerk · Gästekammern) | Türen (Angel, Breite) | 4,85/4,4 (0,9) · 4,85/7,4 (0,9) · 8,4/4,4 (0,9) · 6,2/6 (0,9) | |
+| 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Kammer 1 | **0,25–4,85** | **0,25–6** |
+| 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Kammer 2 | **5–8,4** | **0,25–6** |
+| 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Gesindestube | **0,25–14,9** | **0,25–12,9** |
 | 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Treppe, 17 Stufen | **11,7–12,7** | **3,6–7,7** |
 | 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Wendeltreppe Ø **2,4 m** | Mitte **12,4** | Mitte **1,6** |
 | 7. Geschoss (27–30 m · Fachwerk · Gesinde) | Türen (Angel, Breite) | 2,4/6 (0,9) · 6,4/6 (0,9) | |
 |  | Wände dunkel · Steinflächen hell · Holz braun · Wendeltreppe und Eichentreppe als getrennte Rettungswege · Laubengänge mit Freitreppe und Stiege | Mitte **52** | Mitte **1,4** |
+
+*Räume im 6. und 7. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Der Turm.** **14 × 12 m**, Stein bis **24 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **30 m**, First **ca. 40,5 m**. Ein spätgotischer Wohnturm, das Haus des Osbern, mit dem Rittersaal als ihrem Festraum.
 - **Stein:** grauer Kalkbruchstein in Lagen, die Ecken aus Quadern mit Randschlag. Gewände, Gesimse und Kragsteine aus warmgelbem Sandstein, ocker und rot gefasst, die Fugen mit weißem Fugenstrich. Über dem Rittersaal läuft ein Gurtgesims mit Kehle.
@@ -1164,6 +1174,9 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 7. Geschoss (24–28 m · Kleider und Wäsche) | Kleider- und Wäschekammer | **1,2–14** | **−1–9,8** |
 | 7. Geschoss (24–28 m · Kleider und Wäsche) | Treppe, 23 Stufen | **10,75–11,75** | **2,6–8,1** |
 | 7. Geschoss (24–28 m · Kleider und Wäsche) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
+| 8. Geschoss (28–31 m · Fachwerk · Mägde) | Mägdekammer 1 | **0,25–4,4** | **5,65–10,75** |
+| 8. Geschoss (28–31 m · Fachwerk · Mägde) | Mägdekammer 2 | **4,55–8,4** | **5,65–10,75** |
+| 8. Geschoss (28–31 m · Fachwerk · Mägde) | Flur | **0,25–14** | **−1–10,75** |
 | 8. Geschoss (28–31 m · Fachwerk · Mägde) | Treppe, 17 Stufen | **9,75–10,75** | **2,6–6,7** |
 | 8. Geschoss (28–31 m · Fachwerk · Mägde) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 8. Geschoss (28–31 m · Fachwerk · Mägde) | Türen (Angel, Breite) | 2,4/5,5 (0,9) · 6/5,5 (0,9) | |
@@ -1171,6 +1184,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 9. Geschoss (31–34 m · Fachwerk · nicht öffentlich) | Treppe, 17 Stufen | **10,75–11,75** | **2,6–6,7** |
 | 9. Geschoss (31–34 m · Fachwerk · nicht öffentlich) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 |  | Wände dunkel · Steinflächen hell · Holz braun · Wendeltreppe und Eichentreppe als getrennte Rettungswege · Laubengang mit Treppenhaus und Stiege | Mitte **52** | Mitte **1,4** |
+
+*Räume im 8. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Der Turm.** **13 × 11 m**, Stein bis **28 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **34 m**, First **ca. 44 m**. Er ist der höchste und schlankste der Wohntürme, das Haus des Geoffroi mit Frauen- und Kinderräumen. Über dem Hof zeigt er drei Erker übereinander, dazu zwei bunte Fachwerkgiebel.
 - **Stein:** grauer Kalkbruchstein in Lagen mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Über jedem zweiten Geschoss ein Gurtgesims.
@@ -1304,9 +1319,10 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Treppe, 22 Stufen | **2,45–3,45** | **2,25–7,45** |
 | 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 3. Obergeschoss (13,5–17,5 m · Eltern, Bad) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 4,2/6,8 (0,8) | |
+| 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderbad | **3,6–6,1** | **1,2–4,2** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Spielstube | **1,2–6,1** | **1,2–10,8** |
-| 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderkammer | **6,25–10,8** | **5,15–10,8** |
-| 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderkammer | **6,25–10,8** | **1,2–5** |
+| 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderkammer 1 | **6,25–10,8** | **5,75–10,8** |
+| 4. Obergeschoss (17,5–21,5 m · Kinder) | Kinderkammer 2 | **6,25–13** | **−1–5,6** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Treppe, 22 Stufen | **1,45–2,45** | **2,25–7,45** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 4. Obergeschoss (17,5–21,5 m · Kinder) | Türen (Angel, Breite) | 3,2/10,8 (1,6) · 6,1/8,2 (0,9) · 6,1/4,5 (0,9) · 4/4,2 (0,8) | |
@@ -1324,6 +1340,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 7. Geschoss (29–32 m · Fachwerk) | Wendeltreppe Ø **3 m** | Mitte **4** | Mitte **13,6** |
 | 7. Geschoss (29–32 m · Fachwerk) | Türen (Angel, Breite) | 3,2/10,8 (1,6) | |
 |  | Wände dunkel · Steinflächen hell · Holz braun · modern nur Bad und WC (hellblau) · Wendeltreppe im Treppenturm und Eichentreppe als getrennte Rettungswege · Höhen ab Erdgeschoss, 0,9 m über dem Hof | Mitte **52** | Mitte **1,4** |
+
+*Räume im 4. Obergeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Der Turm.** **12 × 12 m**, Stein bis **26 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **32 m**, First **ca. 41 m**. Hier wohnt der Kastellan, der Verwalter der Burg, mit seiner Familie: Conor MacQuarrie (*1981), ein Urenkel des Kastellans Gordon MacQuarrie, seine Frau Aisling (*1983), Lehrerin an der Grundschule Unterstadt, und ihre Kinder Orla (*2014) und Senan (*2017). Die Wohnung reicht über alle Geschosse. Die Räume sind historisch eingerichtet; die Küche hat den Stand um 1900, nur Bad und WC sind modern.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst.
@@ -1418,20 +1436,27 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Treppe, 23 Stufen | **4–8,85** | **8,9–9,8** |
 | 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 | 2. Obergeschoss (9–13 m · Kochschule, Gang zum Festsaal) | Türen (Angel, Breite) | 1,2/1,25 (1) · 7,8/3,02 (0,8) | |
+| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Bad Gästezimmer 1 | **3,55–5,4** | **5,52–7,9** |
+| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Bad Gästezimmer 2 | **7,75–9,8** | **5,52–7,9** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Gästezimmer 1 | **3,55–7,6** | **1,2–7,9** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Gästezimmer 2 | **7,75–12,8** | **1,2–7,9** |
+| 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Flur | **1,2–15** | **1,2–12** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Treppe, 23 Stufen | **1,65–2,6** | **2,35–7,2** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 | 3. Obergeschoss (13–17 m · Gästezimmer 1 und 2) | Türen (Angel, Breite) | 3,8/5,52 (0,8) · 8/5,52 (0,8) · 6,5/7,9 (0,9) · 11,2/7,9 (0,9) | |
+| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Bad Gästezimmer 3 | **3,55–5,4** | **5,52–7,9** |
+| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Bad Gästezimmer 4 | **7,75–9,8** | **5,52–7,9** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Gästezimmer 3 | **3,55–7,6** | **1,2–7,9** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Gästezimmer 4 | **7,75–12,8** | **1,2–7,9** |
+| 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Flur | **1,2–15** | **1,2–12** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Treppe, 23 Stufen | **4–8,85** | **8,9–9,8** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 | 4. Obergeschoss (17–21 m · Gästezimmer 3 und 4) | Türen (Angel, Breite) | 3,8/5,52 (0,8) · 8/5,52 (0,8) · 6,5/7,9 (0,9) · 11,2/7,9 (0,9) | |
 | 5. Obergeschoss (21–25 m · Salon und Frühstück) | Salon der Gäste | **1,2–15** | **1,2–12** |
 | 5. Obergeschoss (21–25 m · Salon und Frühstück) | Treppe, 23 Stufen | **1,65–2,6** | **2,35–7,2** |
 | 5. Obergeschoss (21–25 m · Salon und Frühstück) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
-| 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Brautsuite: Schlafkammer | Mitte **5** | Mitte **8,6** |
+| 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Bad der Brautsuite | **2,8–6,85** | **0,25–3,6** |
+| 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Brautsuite: Schlafkammer | **0,25–15** | **0,25–12** |
 | 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Treppe, 17 Stufen | **4–8,1** | **8,9–9,8** |
 | 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 | 6. Geschoss (25–28 m · Fachwerk · Brautsuite) | Türen (Angel, Breite) | 4/3,6 (0,8) | |
@@ -1439,6 +1464,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Treppe, 17 Stufen | **1,65–2,6** | **2,35–6,45** |
 | 7. Geschoss (28–31 m · Fachwerk · Brautsuite) | Wendeltreppe Ø **2,4 m** | Mitte **1,7** | Mitte **9,3** |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Küchentechnik, Bäder, WC (hellblau) · Höhen ab Erdgeschoss, 1,0 m über dem Hof | Mitte **50** | Mitte **1,4** |
+
+*Räume im 3. und 4. Obergeschoss und im 6. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Der Turm.** **14 × 11 m**, Stein bis **25 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **31 m**, First **ca. 41,5 m**. Unten liegt die alte Burgküche, das Herz der Burg, darüber die Backstube und die Kochschule. Höher liegen **vier** Gästezimmer, ein Salon und unter dem Dach die Brautsuite, über den Gang nahe an Festsaal und Trauzimmer.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst. Am Westsüdwestgiebel tritt der breite Schornsteinzug der Küche als Mauervorlage aus Quadern bis über den First.
@@ -1660,6 +1687,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 1. Obergeschoss (4,5–9 m · Station 12 · Krippen) | Treppe, 25 Stufen | **9,45–10,45** | **2,4–8** |
 | 1. Obergeschoss (4,5–9 m · Station 12 · Krippen) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Christbaumschmuck und Hauskapelle | **1,2–11,8** | **1,2–9,8** |
+| 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Hauskapelle im Kapellenerker | **2,6–5,7** | **9,8–12,5** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Treppe, 28 Stufen | **10,45–11,45** | **2,4–8,2** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 2. Obergeschoss (9–14 m · Station 12 · Gang zur Burgvogtei) | Türen (Angel, Breite) | 8,4/1,2 (1) | |
@@ -1670,13 +1698,20 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 4. Obergeschoss (17,5–21 m · Station 12) | Gebäck und Bräuche | **1,2–11,8** | **1,2–9,8** |
 | 4. Obergeschoss (17,5–21 m · Station 12) | Treppe, 20 Stufen | **10,45–11,45** | **2,4–6,8** |
 | 4. Obergeschoss (17,5–21 m · Station 12) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Küche, Konditorei und Flur | **0,25–12,75** | **0,25–6,6** |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Flur | **5–12,75** | **6,6–10,75** |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Personal und Lager | **8–12,75** | **8–10,75** |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | WC | **0,25–2,5** | **6,75–10,75** |
+| 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | WC barrierefrei | **2,6–4,85** | **6,75–10,75** |
 | 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Treppe, 17 Stufen | **9,45–10,45** | **2,4–6,5** |
 | 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 | 6. Geschoss (21–24 m · Fachwerk · Küche, Konditorei, WC) | Türen (Angel, Breite) | 1,5/6,6 (0,8) · 3,2/6,6 (0,9) · 8,5/7,85 (0,9) | |
-| 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Turmcafé · ca. 32 Plätze | Mitte **6,5** | Mitte **3,6** |
+| 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Turmcafé Zum Stern | **0,25–12,75** | **0,25–10,75** |
 | 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Treppe, 17 Stufen | **10,45–11,45** | **2,4–6,5** |
 | 7. Geschoss (24–27 m · Fachwerk · Turmcafé bis unter die Kehlbalken) | Wendeltreppe Ø **2,4 m** | Mitte **1,6** | Mitte **1,6** |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Küche, WC und Aufzug (hellblau) · Höhen ab Erdgeschoss | Mitte **52** | Mitte **1,4** |
+
+*Räume im 2. Obergeschoss und im 6. und 7. Geschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Der Turm.** **13 × 11 m**, Stein bis **21 m**, darüber **zwei** Geschosse Fachwerk bis zur Traufe auf **27 m**, First **ca. 37 m**. Er ist der Weihnachtsturm der Burg: In **fünf** Steingeschossen zeigt er Weihnacht auf der Burg, je Geschoss ein Thema. Ganz oben liegt ein Turmcafé mit Blick über die Stadt und auf den Bergfried.
 - **Stein:** grauer Kalkbruchstein mit Eckquadern, Gewände und Gesimse aus warmgelbem Sandstein, ocker und rot gefasst.
@@ -1745,7 +1780,7 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 - **Personal:** ein Raum für Personal und Lager am Flur, mit Spinden, einem Tisch und einem Regal für Vorräte.
 - **Aufzug:** Er bringt auch die Waren von unten herauf.
 
-**7. Geschoss, 24–27 m · Turmcafé, Fachwerk.**
+**7. Geschoss, 24–27 m · Turmcafé Zum Stern, Fachwerk.** *(Name aus dem Plan, Entwurf)*
 
 | Bauteil | Ausführung |
 |---|---|
@@ -1780,7 +1815,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Wendeltreppe Ø **1,6 m** | Mitte **6,9** | Mitte **2,2** |
 | Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
 | Erdgeschoss (0–12 m · Schiff, Chor im Turm · Station 13) | Türen (Angel, Breite) | 4/1 (1) · 6/1 (1) · 9/1,5 (1) | |
-| Empore | 5 m · Herrschaftsempore, Gang, Kirchenschatz | Mitte **5** | Mitte **−3,4** |
+| Empore | Herrschaftsempore | **1–9** | **1–3,5** |
+| Empore | Empore an der Westwand | **1–3** | **3,5–7,5** |
 | Empore | Wendeltreppe Ø **1,6 m** | Mitte **6,9** | Mitte **2,2** |
 | Empore | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
 | Empore | Türen (Angel, Breite) | 1/6 (1,4) | |
@@ -1789,6 +1825,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Glockenstube (16–22 m · Schallarkaden) | Wendeltreppe Ø **1,9 m** | Mitte **10** | Mitte **15,9** |
 | Dach | Schiff 12–21 m · Turm 22–32 m | Mitte **5** | Mitte **−3,4** |
 |  | Wände dunkel · Stein hell · Holz braun · Höhen ab Kapellenboden | Mitte **48** | Mitte **1,4** |
+
+*Räume auf der Empore mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Der Bau.** Ein spätgotischer Saal von **16 × 10 m** mit einem runden Chorturm von Ø **8 m** im Norden; der Turm steht zur Hälfte im Schiff und birgt den Chor in seinem Erdgeschoss. Zusammen ist die Kapelle **ca. 19,5 m** lang. Traufe **12 m**, First **ca. 21 m**, der Turm mit seinem Kegelhelm **ca. 32 m**. Sie ist der Raum für Gottesdienste der Burg, für kirchliche Trauungen und Taufen, und zeigt auf der Empore den Kirchenschatz.
 - **Mauerwerk:** grauer Kalkbruchstein mit Eckquadern, alle Gewände, Gesimse, Strebepfeiler und das Maßwerk aus warmgelbem Sandstein.
@@ -1921,6 +1959,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 
 | Geschoss | Teil | x | y |
 |---|---|---|---|
+| Erdgeschoss (0–4 m · Gewölbe erhalten) | Windfang, Empfang und Ablage | **1,5–5,6** | **1,5–12,5** |
+| Erdgeschoss (0–4 m · Gewölbe erhalten) | Küche | **5,75–10,5** | **1,5–4,6** |
 | Erdgeschoss (0–4 m · Gewölbe erhalten) | Frühstücksraum | **5,75–10,5** | **4,75–12,5** |
 | Erdgeschoss (0–4 m · Gewölbe erhalten) | Treppe, 23 Stufen | **2,45–3,4** | **2,3–7,8** |
 | Erdgeschoss (0–4 m · Gewölbe erhalten) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
@@ -1929,6 +1969,13 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Treppe, 23 Stufen | **1,5–2,45** | **2,3–7,8** |
 | 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
 | 1. Obergeschoss (4–8 m · Aufenthaltsraum) | Türen (Angel, Breite) | 4,2/10,4 (0,8) · 8/10 (0,9) | |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Flur | **1,2–4,2** | **1,2–12,8** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Zimmer · barrierefrei | **4,35–10,8** | **1,2–5,05** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Bad | **4,35–6,15** | **1,2–3,2** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Zimmer | **4,35–10,8** | **5,2–9** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Bad | **4,35–6,15** | **5,2–7,2** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Zimmer | **4,35–10,8** | **9,15–12,8** |
+| 2. Obergeschoss (8–12 m · 16 Betten) | Bad | **4,35–6,15** | **9,15–11,15** |
 | 2. Obergeschoss (8–12 m · 16 Betten) | Treppe, 23 Stufen | **2,45–3,4** | **2,3–7,8** |
 | 2. Obergeschoss (8–12 m · 16 Betten) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
 | 2. Obergeschoss (8–12 m · 16 Betten) | Türen (Angel, Breite) | 4,6/3,2 (0,8) · 4,2/3,6 (0,9) · 4,6/7,2 (0,8) · 4,2/7,45 (0,9) · 4,6/11,15 (0,8) · 4,2/11,6 (0,9) | |
@@ -1946,6 +1993,8 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Wendeltreppe Ø **2,4 m** | Mitte **1,75** | Mitte **12,25** |
 | 6. Geschoss (23–26 m · Fachwerk · Betreuer, Dachstube) | Türen (Angel, Breite) | 4,6/2,25 (0,8) · 8,4/2,25 (0,8) · 4,2/4,2 (0,9) · 9/6,9 (0,9) | |
 |  | Wände dunkel · Holz braun · modern (hellblau): Küche, Bäder, WC, Aufzug · Höhen ab Erdgeschoss | Mitte **70** | Mitte **3,4** |
+
+*Räume im Erdgeschoss und 2. Obergeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Grundsatz.** Außen ist das Haus ganz original: Mauern, Fachwerk, Dach und Fenster. Innen wurde es **2024–2025** saniert. Dabei blieben die alten Wände, Gewölbe, bemalten Balkendecken, Steingewände und der Kachelofen erhalten. Technik und Einrichtung sind dagegen auf dem neuesten Stand: hell, klar und bequem, zwischen dem alten Stein und Holz.
 
@@ -2037,9 +2086,16 @@ Die Rüstung des Hauptmanns der Burgmannen, der 1253 geschlagen und gefangen wur
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Treppe, 12 Stufen | **1,75–4,95** | **7,6–8,6** |
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Treppe, 12 Stufen | **1,75–4,95** | **8,65–9,65** |
 | Obergeschoss (4,5–9 m · Salon, Bibliothek, Gäste) | Türen (Angel, Breite) | 11/4,2 (1,4) · 6,6/13,5 (0,8) · 4,6/10,6 (0,9) · 7,4/10,6 (0,9) · 6/7,4 (0,9) | |
-| Dachgeschoss (9–13 m · Wohnung · Gang) | Burgherren | **1–6,6** | **1–6,4** |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Schlafzimmer der Burgherren | **1–6,6** | **1–6,4** |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Bad der Burgherren | **6,75–10** | **1–6,4** |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Flur | **1–10** | **6,55–10,6** |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Bad | **7,4–10** | **6,55–9,2** |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Zimmer von Bethan | **1–5,5** | **10,75–15** |
+| Dachgeschoss (9–13 m · Wohnung · Gang) | Zimmer für Ieuan und Gäste | **5,65–10** | **10,75–15** |
 | Dachgeschoss (9–13 m · Wohnung · Gang) | Türen (Angel, Breite) | 6,6/4,6 (0,9) · 7,3/7 (0,8) · 1,6/15 (1,2) · 6/6,4 (0,9) · 3,4/10,6 (0,9) · 6,6/10,6 (0,9) | |
 |  | Wände dunkel · Stein hell · Holz braun · modern nur Bäder und WC (hellblau) | Mitte **48** | Mitte **1,4** |
+
+*Räume im Dachgeschoss mit den Namen und Maßen des Plans übernommen (Simon, 25.12.2026) (Entwurf).*
 
 **Grundsatz.** Hier wohnen die Burgherren, die Familie **von Eporedor**, Nachfahren des Fürstenhauses des Eporedorix: Alwyn, Gwyneth und ihre Tochter Bethan. Das Haus ist historisch, und die Burgherren erhalten so viel wie möglich: Mauern, Decken, Böden, Kamine, Malereien, Fenster und Türen sind aus der Bauzeit. Zeitgemäß sind nur Einrichtung und Möbel. Sie stammen aus den Jahren um **1996 bis 2001**, sind also nicht neu, aber auch nicht alt, solide und wohnlich. Bäder und WC sind modern.
 
