@@ -75,13 +75,17 @@ das Rechenmodell der Personalstärke.
 
 ## 2 · Umfang des ganzen Bandes
 
-Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6).
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
 
 | Organisation | Richtwert |
 |---|---|
-| **kleine Einheit, ein Standort, wenige Fahrzeuge** | 250 bis 400 Zeilen |
-| **mittlere Organisation mit Abteilungen** | 500 bis 800 Zeilen |
-| **große Organisation, mehrere Standorte, Profile ausgelagert** | 800 bis 1.200 Zeilen |
+| **kleine Einheit, ein Standort, wenige Fahrzeuge** | 25.000 bis 40.000 Zeichen |
+| **mittlere Organisation mit Abteilungen** | 40.000 bis 55.000 Zeichen |
+| **große Organisation, mehrere Standorte, Profile ausgelagert** | 55.000 bis 100.000 Zeichen |
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet,
+ist vollständig, auch wenn es unter der Untergrenze bleibt. Es wird nicht gestreckt, um sie
+zu erreichen.
 
 **Was den Umfang treibt:** die Zahl der Standorte, die Zahl der Einheiten und die Frage,
 ob die Personenprofile noch im Band stehen.
@@ -116,7 +120,7 @@ Verweise gültig bleiben.
 
 ## 4 · Kapitel 1 · Überblick, Träger und Finanzierung
 
-**Umfang:** 30 bis 50 Zeilen.
+**Umfang:** 2.000 bis 4.500 Zeichen.
 
 ### Der Zuschnitt-Kasten — Pflicht, ganz oben
 
@@ -158,7 +162,7 @@ erscheinen sie nur, wenn sie etwas erklären.
 
 ## 5 · Kapitel 2 · Geschichte
 
-**Umfang:** 25 bis 60 Zeilen.
+**Umfang:** 1.500 bis 8.700 Zeichen.
 
 **Zweck:** Fast alles, was eine Organisation eigenartig macht, hat einen historischen
 Grund. Das Kapitel liefert ihn.
@@ -178,7 +182,7 @@ restauriert in der Halle und wird zu Umzügen gefahren, statt verschrottet zu se
 
 ## 6 · Kapitel 3 · Struktur
 
-**Umfang:** 50 bis 90 Zeilen.
+**Umfang:** 3.200 bis 10.000 Zeichen.
 
 **Vier Teile:**
 
@@ -218,7 +222,7 @@ Band, mit seinen Annahmen:
 
 ## 7 · Kapitel 4 · Standorte
 
-**Umfang:** je Standort 15 bis 30 Zeilen.
+**Umfang:** 1.700 bis 3.500 Zeichen für das ganze Kapitel.
 
 **Je Standort:** Lage, Art des Gebäudes, Baujahr, was hier stationiert ist, wer hier
 Dienst tut — dann **der Verweis auf das Gebäudebuch und seine Pläne, mit Dateinamen**.
@@ -236,7 +240,7 @@ Doppelung: Hier ist wichtig, **welches Fahrzeug wo steht**; im Gebäudebuch ist 
 
 ## 8 · Kapitel 5 · Ausstattung
 
-**Umfang:** 40 bis 120 Zeilen, je nach Fuhrparkgröße.
+**Umfang:** 1.800 bis 12.300 Zeichen, je nach Fuhrparkgröße.
 
 **Je Fahrzeug oder Gerät eine Zeile:** Kennung · Typ · Baujahr · Aufbau · Besatzung ·
 Schwerpunkt · **typische Beladung in Stichworten**.
@@ -261,7 +265,7 @@ bleiben Summen und Verweis.
 
 ## 9 · Kapitel 6 · Personal
 
-**Umfang:** 40 bis 80 Zeilen ohne Profile, je Profil 6 bis 12 Zeilen.
+**Umfang:** 3.400 bis 11.600 Zeichen mit der Aufstellung, je Profil im Band rund 600 bis 1.200 Zeichen.
 
 **Aufstellung und Profile werden getrennt.** Die Aufstellung ist eine Tabelle, die
 Profile stehen darunter — oder ab der Schwelle im eigenen Personenband.
@@ -290,7 +294,7 @@ Baustein aus dem Leitfaden Dokumenttypen.
 
 ## 10 · Kapitel 7 · Qualifikationen und Ausbildungswege
 
-**Umfang:** 25 bis 50 Zeilen.
+**Umfang:** 2.000 bis 5.400 Zeichen.
 
 **Der Grundqualifikationssatz nennt immer seine Ausnahme.** „Jede Kraft hat X" ist falsch,
 sobald jemand im Lehrgang ist. Richtig: „Jede Kraft hat nach abgeschlossener Ausbildung X
@@ -305,7 +309,7 @@ Lehrgänge in welcher Reihenfolge, wie lange das dauert, wer sie ausbildet.
 
 ## 11 · Kapitel 8 · Nachwuchs
 
-**Umfang:** 20 bis 45 Zeilen.
+**Umfang:** 1.200 bis 2.500 Zeichen.
 
 **Pflichtfragen:**
 - Gibt es eine Jugend- oder Nachwuchsabteilung, ab welchem Alter, mit wie vielen?
@@ -323,7 +327,7 @@ Jugendabteilung ist die graue Variante; sie braucht einen Anlass, nicht die Gewo
 
 ## 12 · Kapitel 9 · Abläufe
 
-**Umfang:** 40 bis 90 Zeilen.
+**Umfang:** 2.500 bis 7.000 Zeichen.
 
 **Form:** Tabelle **nach Anlass**, nicht nach Einheit — man sucht beim Schreiben den
 Anlass, nicht das Fahrzeug.
@@ -345,7 +349,7 @@ Wiederholung der Regel.
 
 ## 13 · Kapitel 10 · Belastung und Nachsorge
 
-**Umfang:** 20 bis 40 Zeilen.
+**Umfang:** 1.200 bis 3.100 Zeichen.
 
 **Pflichtfragen:**
 - Wie geht die Organisation mit schweren Einsätzen oder Vorfällen um?
@@ -363,7 +367,7 @@ und niemand wird dafür schief angesehen.
 
 ## 14 · Kapitel 11 · Kultur und Traditionen
 
-**Umfang:** 25 bis 50 Zeilen.
+**Umfang:** 1.300 bis 6.400 Zeichen.
 
 **Zweck:** die Ebene, auf der Szenen in einer Organisation tatsächlich spielen.
 
@@ -382,7 +386,7 @@ einer Wache.
 
 ## 15 · Kapitel 12 · Kennzeichnung und Erscheinungsbild
 
-**Umfang:** 30 bis 60 Zeilen.
+**Umfang:** 1.400 bis 9.300 Zeichen.
 
 **Vier Teile:**
 
@@ -405,7 +409,7 @@ dafür Beschriftungsschema und Farbordnung der Organisation.
 
 ## 16 · Kapitel 13 · Verhältnis zu anderen Organisationen
 
-**Umfang:** 25 bis 50 Zeilen.
+**Umfang:** 1.600 bis 5.000 Zeichen.
 
 **Pflichtfragen:**
 - Mit wem arbeitet die Organisation regelmäßig zusammen, und woran?
@@ -471,7 +475,7 @@ Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
 - [ ] Ist beschrieben, woran man Funktionen erkennt?
 - [ ] Greift eine der beiden Auslagerungsschwellen für die Profile?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Liegt der Band in seiner Umfangsspanne, und wenn nicht, warum?
+- [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt ein Kapitel über seiner Spanne, gehört alles hinein?
 - [ ] Haben Personal, Standorte und Sprechstunden die Form aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Hat die Organisation ihren Eintrag im Erzeuger der Organisationen?
 - [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
@@ -480,7 +484,7 @@ Rollen ohne Ausbildung), nennt die Projektfassung des Fachleitfadens.
 
 ## Fertig
 
-Der Organisationsband ist fertig, wenn jedes Kapitel freigegeben ist, der Band in
-seiner Umfangsspanne liegt oder die Abweichung begründet ist, Dienstgebäudebuch,
+Der Organisationsband ist fertig, wenn jedes Kapitel freigegeben ist, jedes Kapitel
+seine Pflichtfragen beantwortet, Dienstgebäudebuch,
 Fuhrparkdokument und Register mitgezogen sind, die Checkliste ganz erfüllt ist und die
 Selbstprüfung der Weltdatenbank ohne Fehler läuft.
