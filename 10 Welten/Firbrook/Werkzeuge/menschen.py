@@ -57,7 +57,7 @@ def buch(datei):
     for z in lies(os.path.join(B, datei)).split("\n"):
         if z.startswith("## "): ort = z[3:].strip(); tg = None; continue
         if z.startswith("### "): tg = z[4:].strip(); continue
-        m = re.match(r"^\*\*(.+?) \((\d+)\), (.+?)\*\*\s+—", z)
+        m = re.match(r"^\*\*([^(*]+?) \((\d+)\), (.+?)\*\*\s+—", z)   # Paare („**Markus (45) und Stéphanie …**“) zählen nicht einzeln
         if m and ort: out.setdefault(ort, []).append((tg, m[1].strip(), int(m[2]), m[3].strip()))
     return out
 
@@ -90,7 +90,7 @@ def bandpfad(prefix, ort):
     return p if os.path.exists(p) else None
 
 
-ZEILE = re.compile(r"^\| ([^|]+?) \| (.+?) \((\d+)\), ([^|]+?) \|$")
+ZEILE = re.compile(r"^\| ([^|]+?) \| ([^|(]+?) \((\d+)\), ((?:[^|\\]|\\.)+?) \|$")   # „\|“ in Links ([[Hausbuch_…\|…]]) gehört zur Zelle
 
 
 def tabelle_abgleichen(text, liste, entfernt, log, dazu=None, offen=None, ort=""):
