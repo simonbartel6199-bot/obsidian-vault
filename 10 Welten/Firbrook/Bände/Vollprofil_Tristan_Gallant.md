@@ -18,7 +18,7 @@ dokumentart: kanon
 | **Name** | Tristan Gallant |
 | **Geburtsdatum** | 2. Oktober 1999 · 27 Jahre |
 | **Körpergröße** | 1,83 m |
-| **Wohnort** | Blandovikastraße 3, Glenhaven, am Westende beim Esunertosplatz, eigenes Haus ([[Hausbuch_Blandovikastrasse_3\|Hausbuch Blandovikastraße 3]]) |
+| **Wohnort** | Blandovikastraße 3, Glenhaven, am Westende beim Esunertosplatz, eigenes Haus |
 | **Beruf und Arbeitgeber** | Softwareentwickler bei einem Softwarehaus außerhalb des Tals, im Homeoffice |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | katholische Pfarrgemeinde Glenhaven, Blockkirche · spielt mit Simon Bartel Metal-Cover im Schuppen am Mönchsufer |
@@ -68,11 +68,11 @@ dokumentart: kanon
 
 **Beziehungen.** Er hat wenige Freunde, aber die behält er. Nähe zeigt er durch Zeit und Taten: Er repariert Justines Gartentor, ohne gefragt zu werden, und steht um elf Uhr nachts noch im Schuppen, wenn Simon eine Idee hat. Streit geht er an, aber ruhig und erst, wenn er weiß, was er sagen will.
 
-**Verborgenes.** Bei seiner Großmutter ist er zu großen Teilen aufgewachsen, und von ihr hat er den Glauben. Sie starb vor drei Jahren; das Haus an der Blandovikastraße 3 war ihres. Das weinende Gesicht, die Dornen und die Uhr am linken Arm sind für sie, und die Uhr zeigt ihre Sterbestunde. Er trauert nicht laut. Er hat ihre Küche so gelassen, wie sie war, und abends, wenn der Hund schläft, redet er manchmal mit ihr. **Wer davon weiß:** Pfarrer Conor Lessard und Simon Bartel kennen die Geschichte hinter den Tattoos; dass er abends mit ihr redet, weiß niemand.
+**Verborgenes.** Bei seiner Großmutter ist er zu großen Teilen aufgewachsen, und von ihr hat er den Glauben. Sie starb 2023; das Haus an der Blandovikastraße 3 war ihres. Das weinende Gesicht, die Dornen und die Uhr am linken Arm sind für sie, und die Uhr zeigt ihre Sterbestunde. Er trauert nicht laut. Er hat ihre Küche so gelassen, wie sie war, und abends, wenn der Hund schläft, redet er manchmal mit ihr. **Wer davon weiß:** Pfarrer Conor Lessard und Simon Bartel kennen die Geschichte hinter den Tattoos; dass er abends mit ihr redet, weiß niemand.
 
 ### IV · Beruf
 
-**Softwareentwickler im Homeoffice.** Tristan arbeitet seit 2022 als Softwareentwickler bei einem Softwarehaus außerhalb des Tals. Er baut Webanwendungen und die Schnittstellen dahinter, für Kunden aus ganz verschiedenen Branchen; was er gerade programmiert, wechselt mit dem Projekt. Nach dem Abitur 2018 an den MacCorquodale-Schulen, im selben Jahrgang wie Simon Bartel, studierte er außerhalb des Tals Informatik. Nach dem Studium zog er 2022 zurück zu ihr an die Blandovikastraße; seit ihrem Tod 2023 gehört ihm das Haus, und er arbeitet von dort aus.
+**Softwareentwickler im Homeoffice.** Tristan arbeitet seit 2022 als Softwareentwickler bei einem Softwarehaus außerhalb des Tals. Er baut Webanwendungen und die Schnittstellen dahinter, für Kunden aus ganz verschiedenen Branchen; was er gerade programmiert, wechselt mit dem Projekt. Nach dem Abitur 2018 an den MacCorquodale-Schulen, im selben Jahrgang wie Simon Bartel, studierte er außerhalb des Tals Informatik. Nach dem Studium zog er 2022 zurück zur Großmutter an die Blandovikastraße; seit ihrem Tod 2023 gehört ihm das Haus, und er arbeitet von dort aus.
 
 **Ein Arbeitstag.** Montags bis freitags, Kernzeit von neun bis drei, der Rest ist frei einteilbar. Der Schreibtisch steht im Zimmer unter dem Dach mit Blick auf die Straße, der Hund liegt darunter. Vormittags Besprechungen per Video, nachmittags die ruhigen Stunden, in denen er am meisten schafft. Einmal im Monat fährt er mit dem Zug für einen Tag zur Firma, ein paarmal im Jahr für zwei, drei Tage.
 
@@ -142,7 +142,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Erster Eindruck.** Groß, blond, Anchorbart, schwarzes Bandshirt und dazu ein großer Malamute an der Leine. Man hält ihn zuerst für einen, der ein bisschen zu cool ist, bis er lächelt und fragt, wie man heißt. Die Tattoos sieht man im Sommer, und wer genauer hinsieht, merkt, dass es Engel sind und kein Totenkopf.
 
-**Ruf im Dorf.** In Glenhaven ist er „Ethels Enkel“, auch drei Jahre nach ihrem Tod, und „der mit dem großen Hund“. Die Älteren rufen ihn, wenn der Fernseher nicht geht; in der Blockkirche sitzt er in der Bank, in der früher die Großmutter saß.
+**Ruf im Dorf.** In Glenhaven ist er „Ethels Enkel“, auch Jahre nach ihrem Tod, und „der mit dem großen Hund“. Die Älteren rufen ihn, wenn der Fernseher nicht geht; in der Blockkirche sitzt er in der Bank, in der früher die Großmutter saß.
 
 **Netzwerke.** Er hat ein Konto, auf dem er fast nichts zeigt: alle paar Wochen ein Bild vom Hund im Schnee, vom Campervan an einem See, von einer Gitarre auf dem Sofa. Keine Bildunterschriften, nur Ort und Datum. Mehr ist er in Foren und in Chats mit Simon unterwegs, wo er lange, sorgfältige Antworten schreibt.
 
@@ -192,7 +192,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 | Gegenstand | Modell oder Machart | Besonderheit | Standort |
 |---|---|---|---|
-| Hund | Alaskan Malamute, Hündin „Nuka“, 4 Jahre | grau-weiß in Wolfsfärbung, rund 34 kg; FCI-Gruppe 5, Herkunft USA; zieht im Winter am Zuggeschirr | überall, wo er ist; nachts im Flur vor der Schlafzimmertür |
+| Hund | Alaskan Malamute, Hündin „Nuka“, geboren 2022 | grau-weiß in Wolfsfärbung, rund 34 kg; FCI-Gruppe 5, Herkunft USA; zieht im Winter am Zuggeschirr | überall, wo er ist; nachts im Flur vor der Schlafzimmertür |
 | Auto | Renault Rafale Hyper Hybrid E-Tech 4x4, Plug-in-Hybrid | SUV-Coupé, 4.710 mm lang, 300 PS, 22 kWh, bis 105 km elektrisch, Allradlenkung 4Control; als Jahreswagen gebraucht gekauft | in der Einfahrt, an der Wallbox |
 | Campervan | Sunlight IBEX 604D auf VW Crafter 4MOTION „Gimli“ | Baujahr 2026; 2,0 l, 163 PS, 8-Gang-Automatik, Allrad; 5,99 m lang, zGG 3,5 t; vier Sitzplätze, zwei reguläre Schlafplätze, optionaler dritter Schlafplatz; Stehhöhe 1,98 m; Heckquerbett, Dieselheizung; 2026 neu gekauft, finanziert, der Kredit läuft noch | hinter dem Rafale unter dem Unterstand neben dem Haus |
 | E-Gitarre | Ibanez RG5320R Prestige, Cosmic Shadow | African Mahogany, Lo-Pro-Edge-Steg, 2 × DiMarzio Fusion Edge, 24 Edelstahlbünde | an der Wand im Arbeitszimmer; zum Proben im Koffer im Rafale |
