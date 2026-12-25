@@ -20,6 +20,9 @@ def bar(x,y,f,lab_):
 # ---------------------------------------------------------------- Block 4, Halle 1 : 50
 def block4_halle(ox,oy):
     S.at(ox,oy)
+    S.feld('Halle unter Block 4',1,gebaeude='Haupttribüne E')   # Räume nach dem Bauwerksbuch, x ab Blockanfang
+    S.raum('Sanitätsstation',0.3,10,7.8,25.4); S.raum('WC Damen',10.2,15,7.8,17); S.raum('WC Herren',15,20,7.8,17); S.raum('Vorraum der WC',10.2,20,17.2,25.4)
+    S.raum('Kiosk mit Küche',20,28,7.8,25.4); S.raum('Fanartikel',28,36.7,7.8,25.4)
     S.rect(0,0,37,7.5,'#d8d2c2',z=1,lw=0.3); sub(18.5,4.6,'unter den vorderen Reihen: Erdreich und Stützmauer',6)
     S.rect(0,7.5,37,18.2,TERR,z=1); iw(0,25.4,37,0.3); iw(0,7.5,37,0.3); iw(0,7.5,0.3,18.2); iw(36.7,7.5,0.3,18.2)
     for x in np.arange(3.7,37,3.7): S.rect(x-0.3,25.7,0.6,0.35,ELF,z=6)          # Lisenen der Rückwand
@@ -62,6 +65,7 @@ def block4_rang(ox,oy):
 # ---------------------------------------------------------------- Museum, Block 1 und 2, 1 : 100
 def museum(ox,oy):
     S.at(ox,oy); f=0.5
+    S.feld('Halle unter Block 1 und 2',f,0,7.5,gebaeude='Haupttribüne E'); S.raum('Museum',0,62,7.5,25.7); S.raum('WC und Kiosk',62,74,7.5,25.7)
     S.rect(0,0,74*f,18.2*f,TERR,z=1); iw(0,0,74*f,0.15); iw(0,18.05*f,74*f,0.15); iw(0,0,0.15,18.2*f); iw(74*f-0.15,0,0.15,18.2*f)
     iw(62*f,0,0.1,18.2*f); sub(68*f,9*f,'WC und Kiosk',6)
     for k in range(6):

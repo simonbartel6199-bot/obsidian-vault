@@ -55,6 +55,7 @@ bar(OX,OY-1.3,1.0,'250 m','1 : 5000'); S.north(OX+F*(X1-X0)-2,OY+F*(Y1-Y0)-4,90)
 # ---------------------------------------------------------------- Streckenposten 1 : 50
 def posten(ox,oy):
     S.at(ox,oy)
+    S.feld('Erdgeschoss',1,gebaeude='Streckenposten'); S.raum('Hütte',0.2,3.8,0.2,2.8)   # Räume nach dem Bauwerksbuch
     S.rect(-1,-3.2,8,0.25,'#999',z=3); S.rect(-1,-3.6,8,0.25,'#999',z=3); sub(3,-4.4,'Leitplanke doppelt, Fangzaun')
     S.rect(-0.5,-2.6,7,2.4,'#ddd3bd',z=1); sub(3,-1.4,'Plattform, überdacht, Lichtpaneel nach FIA')
     S.rect(5.6,-2.4,0.9,0.7,ROT,z=4)
@@ -88,6 +89,7 @@ def berg(ox,oy):
     sub(16*f,-1.0,'Bergestation 32 × 16 m: Abschlepp-, Kran-, Streckenfahrzeug',5)
 def lager(ox,oy):
     S.at(ox,oy); f=0.25
+    S.feld('Erdgeschoss',f,gebaeude='Lager W'); S.raum('Halle',10.15,69.85,10.15,39.85)
     S.rect(0,0,80*f,100*f,'#d9d3c3',z=1); sub(40*f,95*f,'Freilager 80 × 100 m',5)
     for k in range(6): S.rect((5+k*12)*f,70*f,8*f,15*f,'#333',z=3)
     sub(40*f,66*f,'Reifenstapel, Leitplanken, Barrieren, Kies',5)
@@ -99,6 +101,7 @@ def lager(ox,oy):
 # ---------------------------------------------------------------- Sanitärhaus 1 : 100
 def sanit(ox,oy):
     S.at(ox,oy); f=0.5; box(0,0,20*f,10*f,0.15)
+    S.feld('Erdgeschoss',f,gebaeude='Sanitärhaus Q'); S.raum('Damen',0.3,10,0.3,9.7); S.raum('Herren',10.24,19.7,0.3,9.7)
     iw(10*f,0.15,0.12,10*f-0.3); iw(0.15,5*f,7*f,0.1); iw(13*f,5*f,6.85*f,0.1)
     for k in range(6): S.rect((0.5+k*1.5)*f,0.3*f,1.2*f,1.4*f,KLIN,z=4); S.rect((10.5+k*1.5)*f,0.3*f,1.2*f,1.4*f,KLIN,z=4)
     for k in range(4): S.rect((0.5+k*1.6)*f,8.2*f,1.4*f,1.5*f,'#9cc6d6',z=4); S.rect((11+k*1.6)*f,8.2*f,1.4*f,1.5*f,'#9cc6d6',z=4)

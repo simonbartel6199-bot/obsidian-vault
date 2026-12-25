@@ -1,5 +1,5 @@
 # ST-44 Rennstrecke · Zeichenbibliothek der Detailpläne (1 m = 30 px, Palette Leitfaden Pläne); gleiche Bibliothek wie Plaene/Burg/Skripte/lib.py.
-import math, numpy as np
+import math, json, sys, numpy as np
 import matplotlib; matplotlib.use('svg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle, Circle, Arc, Wedge, FancyArrow
@@ -9,7 +9,7 @@ class Sheet:
         s.fig=plt.figure(figsize=(w*30/100,h*30/100),dpi=100); s.ax=s.fig.add_axes([0,0,1,1])
         s.ax.set_xlim(0,w); s.ax.set_ylim(0,h); s.ax.set_aspect('equal'); s.ax.axis('off'); s.fig.patch.set_facecolor(C['papier'])
         s.ax.text(1,h-1.4,title,fontsize=20,color=C['text'],va='center',family='serif')
-        s.ox=0; s.oy=0
+        s.ox=0; s.oy=0; s.felder=[]; s.texte=[]
     def at(s,ox,oy): s.ox,s.oy=ox,oy
     def P(s,pts): return [(x+s.ox,y+s.oy) for x,y in pts]
     def rect(s,x,y,w,h,fc,ec=None,lw=0.8,z=2,a=1,hatch=None):
@@ -46,6 +46,7 @@ class Sheet:
             s.rect(x,y,w,l,C['stein'],lw=0.5,z=6)
             for k in range(1,n): s.line([(x,y+k*l/n),(x+w,y+k*l/n)],lw=0.4,z=7)
     def txt(s,x,y,t,size=9,c=None,rot=0,ha='center',bold=False):
+        s.texte.append((x+s.ox,y+s.oy,t))
         s.ax.text(x+s.ox,y+s.oy,t,fontsize=size,color=c or C['text'],ha=ha,va='center',rotation=rot,zorder=10,weight='bold' if bold else 'normal')
     def north(s,x,y,ang):
         a=math.radians(ang); s.ax.add_patch(FancyArrow(x,y,1.8*math.cos(a),1.8*math.sin(a),width=0.12,head_width=0.6,head_length=0.7,color=C['kontur'],zorder=10))
@@ -53,7 +54,32 @@ class Sheet:
     def scale(s,x,y):
         for k in range(5): s.ax.add_patch(Rectangle((x+k,y),1,0.25,fc=C['kontur'] if k%2==0 else C['papier'],ec=C['kontur'],lw=0.6,zorder=10))
         s.ax.text(x,y+0.6,'0',fontsize=8); s.ax.text(x+5,y+0.6,'5 m',fontsize=8,ha='center'); s.ax.text(x+6,y+0.12,'1 : 50 · 1 m = 30 px',fontsize=8,va='center')
+    # ---- Raumliste (Simon, 25.12.2026): Räume der Felder für die Weltdatenbank; zeichnet nichts ----
+    def feld(s,name,f=1,dx=0,dy=0,gebaeude=None):
+        """Neues Feld nach S.at(): name = Geschoss, f = Maßstab des Felds (1 bei 1 : 50, 0,5 bei 1 : 100 …),
+        dx, dy = Ursprung der Koordinaten des Bauwerksbuchs im Feld (Meter des Baus); gebaeude = Bau, sonst aus dem Blatttitel."""
+        s.felder.append(dict(name=name,gebaeude=gebaeude,f=f,dx=dx,dy=dy,ox=s.ox,oy=s.oy,raeume=[]))
+    def raum(s,name,x0,x1,y0,y1):
+        """Raum als Rechteck in Metern des Baus (wie die Koordinatentabelle im Bauwerksbuch)."""
+        s.raum_poly(name,[(x0,y0),(x1,y0),(x1,y1),(x0,y1)])
+    def raum_poly(s,name,pts):
+        s.felder[-1]['raeume'].append(dict(name=name,pts=[(float(x),float(y)) for x,y in pts]))
+    def _blatt(s,F,x,y): return (F['ox']+F['f']*(x-F['dx']),F['oy']+F['f']*(y-F['dy']))
+    def _pruefen(s):
+        """Jeder Raum braucht eine Beschriftung im Plan innerhalb seiner Fläche (sonst stimmen Lage oder Feld nicht)."""
+        from matplotlib.path import Path
+        b=0
+        for F in s.felder:
+            for r in F['raeume']:
+                Q=[s._blatt(F,x,y) for x,y in r['pts']]; P=Path(Q); tol=0.6   # Beschriftung darf 0,6 Blatteinheiten neben der Fläche stehen
+                x0,x1=min(q[0] for q in Q)-tol,max(q[0] for q in Q)+tol; y0,y1=min(q[1] for q in Q)-tol,max(q[1] for q in Q)+tol
+                if not any(P.contains_point((x,y)) or (x0<=x<=x1 and y0<=y<=y1 and P.contains_point((x,y),radius=2*tol)) for x,y,_ in s.texte):
+                    b+=1; print(f"Befund {F['name']}: {r['name']} – keine Beschriftung des Plans in der Fläche")
+        print(f"{b} Befunde, {sum(len(F['raeume']) for F in s.felder)} Räume in {len(s.felder)} Feldern")
     def save(s,fn,comment):
+        if '--liste' in sys.argv:
+            print(json.dumps([dict(name=F['name'],gebaeude=F['gebaeude'],raeume=F['raeume'],hind=[],tueren=[]) for F in s.felder],ensure_ascii=False)); return
+        if '--pruefen' in sys.argv: s._pruefen(); return
         s.fig.savefig(fn+'.svg'); s.fig.savefig(fn+'.png',dpi=55)
         t=open(fn+'.svg').read().replace('<!DOCTYPE','<!-- '+comment+' -->\n<!DOCTYPE',1); open(fn+'.svg','w').write(t)
 

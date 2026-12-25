@@ -54,6 +54,8 @@ S.north(OX+F*(X1-X0)-3,OY+4,164)
 # ---------------------------------------------------------------- Eingangstor H 1 : 50
 def tor(ox,oy):
     S.at(ox,oy)
+    S.feld('Erdgeschoss',1,gebaeude='Eingangstor H')   # Räume nach dem Bauwerksbuch
+    S.raum('Erste Hilfe und Ordnungsdienst',12.5,17.5,0.5,5.5); S.raum('Information und Fundbüro',12.5,17.5,24.5,29.5)
     S.rect(-2,-1,34,32,'#ddd6c6',z=1); [S.line([(-2,y),(32,y)],c='#cfc6b2',lw=0.3,z=1) for y in np.arange(0,31,1.5)]
     S.rect(9,6,12,18,'#e9e2cf',z=1,lw=0.4); S.line([(9,6),(9,24)],ls='--',lw=0.6); S.line([(21,6),(21,24)],ls='--',lw=0.6)
     sub(15,25.0,'Vordach 12 × 18 m, 12 m hoch, Messing und Glas')
@@ -94,6 +96,11 @@ def core():
     S.door(18,0.4,1.4,90,1); sub(18.7,-0.6,'Ausgang')
 def club_eg(ox,oy):
     S.at(ox,oy); shell()
+    S.feld('Erdgeschoss',1,gebaeude='Clubhaus G')   # Räume nach dem Bauwerksbuch
+    S.raum_poly('Clubraum',rr(0.4,0.4,14,20,[3.6,0.1,0.1,0.1])); S.raum_poly('Kaminzimmer',rr(0.4,20,14,39.6,[0.1,0.1,0.1,3.6]))
+    S.raum('Nebentreppenhaus',14,22,0.4,14); S.raum('Flur',14,22,14,22)
+    S.raum('Halle',14,30,22,39.6); S.raum('WC Damen und Herren',22,30,8,22); S.raum('Garderobe',22,30,0.4,8)
+    S.raum_poly('Restaurant',rr(30,0.4,60.6,24,[0.1,9.6,0.1,0.1])); S.raum('Bar',30,44,24,39.6); S.raum_poly('Küche',rr(44,24,60.6,39.6,[0.1,0.1,3.6,0.1]))
     tp=[(30,0),(51,0)]+[(51+10*math.cos(math.radians(t)),10+10*math.sin(math.radians(t))) for t in np.linspace(270,360,12)]+[(61,24),(66,24)]+[(51+15*math.cos(math.radians(t)),10+15*math.sin(math.radians(t))) for t in np.linspace(360,270,12)]+[(30,-5)]
     S.poly(tp,'#ddd3bd',z=1,lw=0.3)
     sub(40,-3.0,'Terrasse des Restaurants, unter Markisen')
@@ -134,6 +141,11 @@ def club_eg(ox,oy):
     sub(30.5,-1.2,'Glasfront')
 def club_og(ox,oy):
     S.at(ox,oy); shell()
+    S.feld('Obergeschoss',1,gebaeude='Clubhaus G')
+    S.raum_poly('Büro des Clubs',rr(0.4,0.4,14,20,[3.6,0.1,0.1,0.1])); S.raum_poly('Bibliothek und Archiv',rr(0.4,20,14,39.6,[0.1,0.1,0.1,3.6]))
+    S.raum('Nebentreppenhaus',14,22,0.4,14); S.raum('Flur',14,22,14,22)
+    S.raum('Foyer',14,30,22,39.6); S.raum('WC',22,30,8,22); S.raum('Stuhllager',22,30,0.4,8)
+    S.raum_poly('Saal',rr(30,0.4,60.6,24,[0.1,9.6,0.1,0.1])); S.raum('Salon',30,44,24,39.6); S.raum_poly('Anrichte',rr(44,24,60.6,39.6,[0.1,0.1,3.6,0.1]))
     iw(14,22,16,0.2); iw(30,0.4,0.2,23.8); iw(30,24,31,0.2); iw(44,24,0.2,15.6); iw(22,8,0.2,14); iw(22,8,8,0.2); iw(14,22,0.2,17.6); iw(0.4,20,13.6,0.2)
     core(); S.door(18,22,1.2,90,1)   # Tür Flur–Halle (08.12.2026)
     S.ax.add_patch(Arc((26.5+S.ox,26.5+S.oy),6,6,theta1=90,theta2=180,color=C['stein'],lw=14,zorder=4))

@@ -3659,6 +3659,1106 @@
    "raum": "Gang",
    "flaeche": 17.5,
    "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Erdgeschoss (Boxen 20 und 21)",
+   "raum": "Box 20",
+   "flaeche": 94.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Erdgeschoss (Boxen 20 und 21)",
+   "raum": "Box 21",
+   "flaeche": 57.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Erdgeschoss (Boxen 20 und 21)",
+   "raum": "Treppenhaus",
+   "flaeche": 36.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Erdgeschoss (Boxen 20 und 21)",
+   "raum": "WC",
+   "flaeche": 4.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Obergeschoss (Team-Einheit 10)",
+   "raum": "Fahrerraum",
+   "flaeche": 23.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Obergeschoss (Team-Einheit 10)",
+   "raum": "Dusche und WC",
+   "flaeche": 13.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Obergeschoss (Team-Einheit 10)",
+   "raum": "Treppenhaus",
+   "flaeche": 36.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Obergeschoss (Team-Einheit 10)",
+   "raum": "Flur",
+   "flaeche": 30.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Obergeschoss (Team-Einheit 10)",
+   "raum": "Besprechung",
+   "flaeche": 50.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Boxengebäude A",
+   "geschoss": "Obergeschoss (Team-Einheit 10)",
+   "raum": "Ingenieure",
+   "flaeche": 37.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle",
+   "flaeche": 138.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "Erdgeschoss",
+   "raum": "Fahrerbesprechung",
+   "flaeche": 85.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Funkzentrale und Zeitnahme der Serien",
+   "flaeche": 75.9,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Rennleiter",
+   "flaeche": 33.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 30.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "1. Obergeschoss",
+   "raum": "Saal der Rennleitung",
+   "flaeche": 85.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "2. Obergeschoss",
+   "raum": "WC",
+   "flaeche": 1.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Presse und Siegerzimmer",
+   "flaeche": 42.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "2. Obergeschoss",
+   "raum": "Sportkommissare",
+   "flaeche": 85.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "Erste Staffel · 14–19 m",
+   "raum": "Zeitnahme",
+   "flaeche": 108.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "Erste Staffel · 19–24 m",
+   "raum": "Kommentar",
+   "flaeche": 108.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d01.py",
+   "gebaeude": "Rennleitung mit Zielturm B",
+   "geschoss": "Zweite Staffel",
+   "raum": "Uhrenstube",
+   "flaeche": 47.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Eingangstor H",
+   "geschoss": "Erdgeschoss",
+   "raum": "Erste Hilfe und Ordnungsdienst",
+   "flaeche": 25.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Eingangstor H",
+   "geschoss": "Erdgeschoss",
+   "raum": "Information und Fundbüro",
+   "flaeche": 25.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Clubraum",
+   "flaeche": 263.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Kaminzimmer",
+   "flaeche": 263.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Nebentreppenhaus",
+   "flaeche": 108.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Flur",
+   "flaeche": 64.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle",
+   "flaeche": 281.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC Damen und Herren",
+   "flaeche": 112.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Garderobe",
+   "flaeche": 60.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Restaurant",
+   "flaeche": 702.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Bar",
+   "flaeche": 218.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 256.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Büro des Clubs",
+   "flaeche": 263.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Bibliothek und Archiv",
+   "flaeche": 263.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Nebentreppenhaus",
+   "flaeche": 108.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Flur",
+   "flaeche": 64.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Foyer",
+   "flaeche": 281.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "WC",
+   "flaeche": 112.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Stuhllager",
+   "flaeche": 60.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Saal",
+   "flaeche": 702.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Salon",
+   "flaeche": 218.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d02.py",
+   "gebaeude": "Clubhaus G",
+   "geschoss": "Obergeschoss",
+   "raum": "Anrichte",
+   "flaeche": 256.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 4",
+   "raum": "Sanitätsstation",
+   "flaeche": 170.7,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 4",
+   "raum": "WC Damen",
+   "flaeche": 44.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 4",
+   "raum": "WC Herren",
+   "flaeche": 46.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 4",
+   "raum": "Vorraum der WC",
+   "flaeche": 80.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 4",
+   "raum": "Kiosk mit Küche",
+   "flaeche": 140.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 4",
+   "raum": "Fanartikel",
+   "flaeche": 153.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 1 und 2",
+   "raum": "Museum",
+   "flaeche": 1128.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d03.py",
+   "gebaeude": "Haupttribüne E",
+   "geschoss": "Halle unter Block 1 und 2",
+   "raum": "WC und Kiosk",
+   "flaeche": 218.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Hospitality-Pavillon P1",
+   "geschoss": "Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 49.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Hospitality-Pavillon P1",
+   "geschoss": "Erdgeschoss",
+   "raum": "WC",
+   "flaeche": 3.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Hospitality-Pavillon P1",
+   "geschoss": "Erdgeschoss",
+   "raum": "Gastraum",
+   "flaeche": 223.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Hospitality-Pavillon P1",
+   "geschoss": "Obergeschoss",
+   "raum": "Besprechung",
+   "flaeche": 49.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Hospitality-Pavillon P1",
+   "geschoss": "Obergeschoss",
+   "raum": "WC",
+   "flaeche": 3.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Hospitality-Pavillon P1",
+   "geschoss": "Obergeschoss",
+   "raum": "Lounge",
+   "flaeche": 223.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Fan-Pavillon mit Café",
+   "geschoss": "Erdgeschoss",
+   "raum": "Café",
+   "flaeche": 319.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Reanimation 1",
+   "flaeche": 147.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Röntgen",
+   "flaeche": 115.8,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Flur",
+   "flaeche": 28.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Reanimation 2",
+   "flaeche": 147.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Behandlung",
+   "flaeche": 145.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Verbrennungen",
+   "flaeche": 99.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Ärzte",
+   "flaeche": 99.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Sanitätszentrum D",
+   "geschoss": "Erdgeschoss",
+   "raum": "Lager",
+   "flaeche": 95.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d04.py",
+   "gebaeude": "Abnahmehalle P6",
+   "geschoss": "Halle",
+   "raum": "Büro der Kommissare und Raum für Proben",
+   "flaeche": 108.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Erdgeschoss",
+   "raum": "Küche",
+   "flaeche": 180.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Erdgeschoss",
+   "raum": "Bar",
+   "flaeche": 180.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Erdgeschoss",
+   "raum": "Ballsaal-Foyer",
+   "flaeche": 640.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Erdgeschoss",
+   "raum": "Lobby",
+   "flaeche": 640.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Erdgeschoss",
+   "raum": "Restaurant",
+   "flaeche": 360.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Spa",
+   "flaeche": 360.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Ballsaal",
+   "flaeche": 480.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Anrichte des Ballsaals",
+   "flaeche": 120.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Konferenz 1",
+   "flaeche": 50.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Konferenz 2",
+   "flaeche": 50.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Büro der Glenhaven Ring GmbH",
+   "flaeche": 50.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Sockel · Obergeschoss",
+   "raum": "Verwaltung des Hotels",
+   "flaeche": 210.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 1",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 8",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 2",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 9",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 3",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 10",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 4",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 11",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 5",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 12",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 6",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 13",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 7",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 14",
+   "flaeche": 45.6,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 15",
+   "flaeche": 41.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Zimmer 16",
+   "flaeche": 41.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Flur",
+   "flaeche": 49.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Schaft · Regelgeschoss",
+   "raum": "Flur",
+   "flaeche": 49.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Erste Staffel · Suitengeschoss",
+   "raum": "Suite 1",
+   "flaeche": 79.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Erste Staffel · Suitengeschoss",
+   "raum": "Suite 4",
+   "flaeche": 78.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Erste Staffel · Suitengeschoss",
+   "raum": "Suite 2",
+   "flaeche": 79.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Erste Staffel · Suitengeschoss",
+   "raum": "Suite 5",
+   "flaeche": 78.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Erste Staffel · Suitengeschoss",
+   "raum": "Suite 3",
+   "flaeche": 79.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Erste Staffel · Suitengeschoss",
+   "raum": "Suite 6",
+   "flaeche": 78.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Zweite Staffel · 57 m",
+   "raum": "Restaurant",
+   "flaeche": 312.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d05.py",
+   "gebaeude": "Hotel",
+   "geschoss": "Zweite Staffel · 60 m",
+   "raum": "Bar",
+   "flaeche": 312.0,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d06.py",
+   "gebaeude": "Streckenposten",
+   "geschoss": "Erdgeschoss",
+   "raum": "Hütte",
+   "flaeche": 9.4,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d06.py",
+   "gebaeude": "Lager W",
+   "geschoss": "Erdgeschoss",
+   "raum": "Halle",
+   "flaeche": 1773.1,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d06.py",
+   "gebaeude": "Sanitärhaus Q",
+   "geschoss": "Erdgeschoss",
+   "raum": "Damen",
+   "flaeche": 91.2,
+   "wohnflaeche": null
+  },
+  {
+   "haus": "Rennstrecke",
+   "band": "Bauwerksbuch_Rennstrecke",
+   "plan": "d06.py",
+   "gebaeude": "Sanitärhaus Q",
+   "geschoss": "Erdgeschoss",
+   "raum": "Herren",
+   "flaeche": 88.9,
+   "wohnflaeche": null
   }
  ],
  "masse": [

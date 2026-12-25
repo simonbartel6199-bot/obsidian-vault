@@ -43,6 +43,8 @@ S.at(0,0); bar(6,43.5,1.0,'50 m','1 : 500')
 # ---------------------------------------------------------------- Sockel 1 : 100 (60 × 36 m)
 def sockel_eg(ox,oy):
     S.at(ox,oy); f=0.5; box(0,0,60*f,36*f,0.2)
+    S.feld('Sockel · Erdgeschoss',f)   # Räume nach dem Bauwerksbuch, Koordinaten des Sockels
+    S.raum('Küche',0,10,0,18); S.raum('Bar',0,10,18,36); S.raum('Ballsaal-Foyer',10,50,0,16); S.raum('Lobby',10,50,20,36); S.raum('Restaurant',50,60,0,36)
     S.rect(10*f,6*f,40*f,24*f,'none',z=6,lw=0.4) ; sub(30*f,30.6*f,'Schaft darüber',5)
     kern(f,16,16.1)
     iw(0.2,18*f,10*f,0.15); iw(50*f,0.2,0.15,36*f-0.4); iw(10*f,0.2,0.15,16*f)
@@ -58,6 +60,9 @@ def sockel_eg(ox,oy):
     lab(30*f,5*f,'Ballsaal-Foyer, Treppe',6)
 def sockel_og(ox,oy):
     S.at(ox,oy); f=0.5; box(0,0,60*f,36*f,0.2)
+    S.feld('Sockel · Obergeschoss',f)
+    S.raum('Spa',0,10,0,36); S.raum('Ballsaal',10,42,0,15); S.raum('Anrichte des Ballsaals',42,50,0,15)
+    S.raum('Konferenz 1',50,60,0,5); S.raum('Konferenz 2',50,60,5,10); S.raum('Büro der Glenhaven Ring GmbH',50,60,10,15); S.raum('Verwaltung des Hotels',50,60,15,36)
     kern(f,16,16.1); iw(10*f,0.2,0.15,36*f-0.4); iw(42*f,0.2,0.15,15*f); iw(10*f,15*f,40*f,0.15)
     S.rect(16*f,21*f,28*f,13*f,'none',z=6,lw=0.6); sub(30*f,27.5*f,'Luftraum der Lobby',5)
     lab(26*f,8*f,'Ballsaal'); sub(26*f,6.4*f,'400 Gäste, Spiegel, Kronleuchter',5)
@@ -72,6 +77,10 @@ S.at(0,0); head(68,59.5,'Sockel · Obergeschoss 5–10 m · 1 : 100'); sockel_og
 # ---------------------------------------------------------------- Regelgeschoss des Schafts 1 : 50 (40 × 24 m, 16 Zimmer)
 def regel(ox,oy):
     S.at(ox,oy); box(0,0,40,24,0.35)
+    S.feld('Schaft · Regelgeschoss',1,10,6)   # Koordinaten des Sockels; der Schaft beginnt bei x 10, y 6
+    for n in range(1,8): S.raum(f'Zimmer {n}',10+5.7*(n-1),10+5.7*n,6.35,14.35); S.raum(f'Zimmer {n+7}',10+5.7*(n-1),10+5.7*n,21.65,29.65)
+    S.raum('Zimmer 15',10.35,16,14.35,21.65); S.raum('Zimmer 16',44,49.65,14.35,21.65)
+    S.raum('Flur',16,44,14.35,16.1); S.raum('Flur',16,44,19.9,21.65)
     S.rect(0.35,8.35,39.3,7.3,'#efe8d6',z=1)
     kern(1,6,10.1)
     iw(0.35,8.35,39.3,0.15); iw(0.35,15.5,39.3,0.15)
@@ -98,6 +107,8 @@ S.at(0,0); head(4,33.5,'Schaft · Regelgeschoss 10–48 m · 1 : 50','12 Geschos
 # ---------------------------------------------------------------- erste Staffel, Suiten 1 : 100 (33 × 19 m)
 def suiten(ox,oy):
     S.at(ox,oy); f=0.5
+    S.feld('Erste Staffel · Suitengeschoss',f,13.5,8.5)
+    for k,x in enumerate((13.5,24.5,35.5)): S.raum(f'Suite {k+1}',x,x+11,8.7,15.9); S.raum(f'Suite {k+4}',x,x+11,20.2,27.3)
     S.rect(-3.5*f,-2.5*f,40*f,24*f,'#ddd3bd',z=1,lw=0.3); sub(16.5*f,-1.9,'Terrassen auf dem Rücksprung 3,5 / 2,5 m',5)
     box(0,0,33*f,19*f,0.2)
     kern(f,2.5,7.6,False)
@@ -107,6 +118,8 @@ def suiten(ox,oy):
     sub(16.5*f,20.6*f,'6 Suiten je Geschoss, 3 Geschosse = 18 Suiten',5)
 def staffel2(ox,oy):
     S.at(ox,oy); f=0.5
+    S.feld('Zweite Staffel · 57 m',f,18,11.5); S.raum('Restaurant',18,42,11.5,24.5)
+    S.feld('Zweite Staffel · 60 m',f,18,11.5); S.raum('Bar',18,42,11.5,24.5)
     S.rect(-4.5*f,-3*f,33*f,19*f,'#ddd3bd',z=1,lw=0.3)
     box(0,0,24*f,13*f,0.2); S.rect(0,0,24*f,0.2,'#d9e8ec',z=6); S.rect(0,13*f-0.2,24*f,0.2,'#d9e8ec',z=6)
     S.rect(5*f,5.5*f,14*f,2*f,'#d9d2c0',z=4); sub(12*f,6.5*f,'Aufzüge, Treppe',5)

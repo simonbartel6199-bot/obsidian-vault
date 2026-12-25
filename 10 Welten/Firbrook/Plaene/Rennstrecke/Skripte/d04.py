@@ -50,6 +50,8 @@ S.north(OX+F*(X1-X0)-2,OY+F*(Y1-Y0)-5,90)
 # ---------------------------------------------------------------- Hospitality-Pavillon, eingerichtet, 1 : 50 (15 × 22 m)
 def pav_eg(ox,oy):
     S.at(ox,oy); box(0,0,15,22)
+    S.feld('Erdgeschoss',1,gebaeude='Hospitality-Pavillon P1')   # Räume nach dem Bauwerksbuch
+    S.raum('Küche',0.3,9,0.3,6); S.raum('WC',13,14.4,0.6,2.8); S.raum('Gastraum',0.3,14.7,6.2,21.7)
     S.window(0.3,21.7,14.4,0.3); S.window(0,6,10,0.3,horiz=False); S.window(14.7,6,10,0.3,horiz=False)
     iw(0.3,6,14.4,0.2); iw(9,0.3,0.2,5.7)
     S.stairs(10,0.6,1.2,4.4,14,horiz=False); S.stairs(11.5,0.6,1.2,4.4,13,horiz=False,arrow=False); sub(12.2,5.4,'Treppe')
@@ -63,6 +65,8 @@ def pav_eg(ox,oy):
     S.door(9.2,0.3,1.0,90,1)
 def pav_og(ox,oy):
     S.at(ox,oy); box(0,0,15,22)
+    S.feld('Obergeschoss',1,gebaeude='Hospitality-Pavillon P1')
+    S.raum('Besprechung',0.3,9,0.3,6); S.raum('WC',13,14.4,0.6,2.8); S.raum('Lounge',0.3,14.7,6.2,21.7)
     S.window(0.3,21.7,14.4,0.3); S.window(0,6,10,0.3,horiz=False); S.window(14.7,6,10,0.3,horiz=False)
     iw(0.3,6,14.4,0.2); iw(9,0.3,0.2,5.7)
     S.stairs(10,0.6,1.2,4.4,14,horiz=False,arrow=False); S.stairs(11.5,0.6,1.2,4.4,13,horiz=False); S.rect(13,0.6,1.4,2.2,KLIN,z=4)
@@ -80,6 +84,9 @@ def pav_leer(ox,oy):
 # ---------------------------------------------------------------- Sanitätszentrum D 1 : 50 (36 × 26 m)
 def med(ox,oy):
     S.at(ox,oy); box(0,0,36,26,0.35)
+    S.feld('Erdgeschoss',1,gebaeude='Sanitätszentrum D')   # Räume nach dem Bauwerksbuch
+    S.raum('Reanimation 1',0.35,12,0.35,13); S.raum('Röntgen',12,24,0.35,10); S.raum('Flur',13,23,10,12.8); S.raum('Reanimation 2',24,35.65,0.35,13)
+    S.raum('Behandlung',0.35,12,13.2,25.65); S.raum('Verbrennungen',12,20,13.2,25.65); S.raum('Ärzte',20,28,13.2,25.65); S.raum('Lager',28,35.65,13.2,25.65)
     iw(0.35,13,35.3,0.2); iw(12,0.35,0.2,12.65); iw(24,0.35,0.2,12.65); iw(12,13.2,0.2,12.45); iw(20,13.2,0.2,12.45); iw(28,13.2,0.2,12.45)
     S.rect(13,10.0,10,2.8,'#efe8d6',z=2); sub(18,11.4,'Flur')
     lab(6,8,'Reanimation 1'); lab(30,8,'Reanimation 2')
@@ -98,6 +105,7 @@ def med(ox,oy):
 # ---------------------------------------------------------------- Abnahmehalle P6 mit Parc fermé 1 : 100
 def abn(ox,oy):
     S.at(ox,oy); f=0.5
+    S.feld('Halle',f,gebaeude='Abnahmehalle P6'); S.raum('Büro der Kommissare und Raum für Proben',36,48,2,11)
     box(0,0,50*f,30*f,0.2,fill='#e9e4d6')
     for x in np.arange(5,50,5): S.line([(x*f,0.2),(x*f,30*f-0.2)],c='#cfc6b2',lw=0.4,z=2)
     for k in range(4): S.rect((3+k*11)*f,16*f,8*f,5*f,'#bfc4c6',z=3); sub((7+k*11)*f,18.5*f,'Prüfplatz %d'%(k+1),5)
@@ -112,6 +120,7 @@ def abn(ox,oy):
 # ---------------------------------------------------------------- Fan-Pavillons am Besucherplatz 1 : 100
 def fan(ox,oy):
     S.at(ox,oy); f=0.5
+    S.feld('Erdgeschoss',f,-18,gebaeude='Fan-Pavillon mit Café'); S.raum('Café',0.15,14.85,0.15,21.85)   # zweiter Pavillon, bei x 18 gezeichnet
     box(0,0,15*f,22*f,0.15); S.rect(1*f,16*f,13*f,5*f,NUSS,z=3); sub(7.5*f,18.5*f,'Bühne',5)
     for r in range(5):
         for c in range(6): S.rect((1.5+c*2)*f,(3+r*2.2)*f,0.8*f,0.8*f,GRUEN,z=3)

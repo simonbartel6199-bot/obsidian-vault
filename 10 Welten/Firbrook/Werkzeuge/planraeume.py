@@ -65,14 +65,15 @@ def _flaeche(pts):
 def detailserien():
     """Räume der Detailserien mit Raumliste als JSON (`../Plaene/<Ort>/Skripte/*.py --liste`, z. B. die Burg über lib.py;
     Simon, 25.12.2026): je Feld (Geschoss) die Räume als Vieleck; die Fläche folgt aus der Geometrie. Gebäude aus dem
-    Blatttitel „ST-34 Burg · D08 Wohnturm 1 · …“, Geschoss aus dem Feldnamen."""
+    Blatttitel „ST-34 Burg · D08 Wohnturm 1 · …“ oder aus dem Feld (Rennstrecke: `S.feld(…, gebaeude=…)`),
+    Geschoss aus dem Feldnamen."""
     out, fehler = [], []
     for skript in sorted(glob.glob(os.path.join(PLAENE, "*", "Skripte", "*.py"))):
         ordner = os.path.basename(os.path.dirname(os.path.dirname(skript)))
         txt = open(skript, encoding="utf-8").read()
         lib = os.path.join(os.path.dirname(skript), "lib.py")   # nur Serien, deren lib.py die Raumliste kennt (sonst zeichnet das Skript)
         if not os.path.exists(lib) or "'--liste' in sys.argv" not in open(lib, encoding="utf-8").read(): continue
-        m = re.search(r"Sheet\(\s*W\s*,\s*H\s*,\s*'[^']*?·\s*D\d+\s+([^·']+?)\s*·", txt)
+        m = re.search(r"Sheet\(\s*W\s*,\s*H\s*,\s*'[^']*?·\s*D\d+\s+([^·']+?)\s*[·']", txt)
         if not m: continue   # lib.py, Lageplan, Skripte ohne Raumliste
         r = subprocess.run([sys.executable, os.path.basename(skript), "--liste"], cwd=os.path.dirname(skript),
                            capture_output=True, text=True, timeout=300)
@@ -82,7 +83,7 @@ def detailserien():
         plan = os.path.basename(skript)
         for feld in json.loads(r.stdout):
             for rm in feld["raeume"]:
-                out.append({"haus": ordner, "band": band_zu(ordner), "plan": plan, "gebaeude": m[1].strip(), "geschoss": feld["name"],
+                out.append({"haus": ordner, "band": band_zu(ordner), "plan": plan, "gebaeude": feld.get("gebaeude") or m[1].strip(), "geschoss": feld["name"],
                             "raum": rm["name"], "flaeche": round(_flaeche([tuple(p) for p in rm["pts"]]), 1), "wohnflaeche": None})
     return out, fehler
 

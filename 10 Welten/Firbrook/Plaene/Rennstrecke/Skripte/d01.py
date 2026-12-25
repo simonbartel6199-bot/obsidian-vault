@@ -98,6 +98,8 @@ def core_eg(x0):            # Treppenhaus in Box 21 hinten: Treppe 2 Läufe, Auf
     S.txt(x0+3.6,0.0,'Treppenhaus',6,C['t2'])
 def unit_eg(ox,oy):
     S.at(ox,oy); S.rect(0,0,14,15,TERR,z=1); wallbox(0,0,14,15)
+    S.feld('Erdgeschoss (Boxen 20 und 21)',1,gebaeude='Boxengebäude A')   # Räume nach dem Bauwerksbuch, x ab der Nordwand von Box 20
+    S.raum('Box 20',0.3,6.875,0.3,14.7); S.raum('Box 21',7.125,13.7,6.0,14.7); S.raum('Treppenhaus',7.15,13.85,0.3,5.8); S.raum('WC',9.2,11.2,3.4,5.6)
     for x in (0,7,14): S.rect(x-0.25,15,0.5,0.35,ELF,z=6)          # Lisenen zur Gasse
     S.wall(6.875,0.3,0.25,14.4)
     for b in (0,7):
@@ -115,6 +117,9 @@ def unit_eg(ox,oy):
     S.txt(7,15.9,'Boxengasse · Falttore 5,6 m',7,C['t2']); S.txt(7,-0.9,'Fahrerlager · Trucks am Heck',7,C['t2'])
 def unit_og(ox,oy):
     S.at(ox,oy); S.rect(0,0,14,15,TERR,z=1); wallbox(0,0,14,15)
+    S.feld('Obergeschoss (Team-Einheit 10)',1,gebaeude='Boxengebäude A')
+    S.raum('Fahrerraum',0.3,4.5,0.3,5.8); S.raum('Dusche und WC',4.5,6.9,0.3,5.8); S.raum('Treppenhaus',7.15,13.85,0.3,5.8); S.raum('Flur',0,14,5.8,8.0)
+    S.raum('Besprechung',0.3,8.0,8.1,14.7); S.raum('Ingenieure',8.0,13.7,8.1,14.7)
     S.rect(0.3,5.8,13.4,2.2,'#efe8d6',z=2); S.wall(0.3,5.8,13.4,0.15); S.wall(0.3,7.95,13.4,0.15)
     S.txt(3.5,6.9,'Flur über die ganze Reihe',6,C['t2'])
     S.wall(8.0,8.1,0.15,6.6); S.wall(4.5,0.3,0.15,5.5); S.wall(6.875,0.3,0.25,5.5)
@@ -157,6 +162,8 @@ def tower_base(ox,oy,lvl):
     S.spiral(9.1,9.0,0.95)
 def rl_eg(ox,oy):
     tower_base(ox,oy,0)
+    S.feld('Erdgeschoss',1,gebaeude='Rennleitung mit Zielturm B')   # Räume nach dem Bauwerksbuch, x ab der Nordwand des Turms
+    S.raum('Halle',0.4,13.6,-2.6,7.9); S.raum('Fahrerbesprechung',0.4,13.6,8.1,14.6)
     gap(5.5,-3,3.0,0.4); S.rect(4.5,-4.6,5.0,1.4,ELF,z=1); S.txt(7,-4.0,'Vordach, Portal',6)
     S.door(5.5,-2.6,1.5,90,-1); S.door(8.5,-2.6,1.5,90,1)
     S.txt(7,-1.3,'Halle',9,bold=True); S.circ(7,-0.2,0.5,MESS,z=3)
@@ -171,6 +178,8 @@ def rl_eg(ox,oy):
     S.txt(7,15.8,'zur Boxengasse',7,C['t2']); S.txt(7,-5.2,'vom Fahrerlager',7,C['t2'])
 def rl_1(ox,oy):
     tower_base(ox,oy,1)
+    S.feld('1. Obergeschoss',1,gebaeude='Rennleitung mit Zielturm B')
+    S.raum('Funkzentrale und Zeitnahme der Serien',0.4,9.6,-2.6,5.65); S.raum('Rennleiter',9.6,13.6,-2.6,5.65); S.raum('Flur',0,14,5.8,8.0); S.raum('Saal der Rennleitung',0.4,13.6,8.15,14.6)
     S.rect(0.4,5.8,13.2,2.2,'#efe8d6',z=2); gap(0,5.9,0.4,2.0); gap(13.6,5.9,0.4,2.0); S.txt(4.0,6.9,'Flur zu den Boxen',6,C['t2'])
     S.wall(0.4,8.0,13.2,0.15); S.wall(0.4,5.65,13.2,0.15); S.door(5.0,8.15,1.2,90,1); S.door(11.0,8.15,1.0,90,-1)
     S.wall(9.6,-2.6,0.15,8.25); S.wall(0.4,0.0,1.5,0.15)
@@ -183,6 +192,8 @@ def rl_1(ox,oy):
     S.txt(7,10.0,'Saal der Rennleitung',8,bold=True); S.txt(7,9.3,'Bildschirmwände an den Stirnseiten',6,C['t2'])
 def rl_2(ox,oy):
     tower_base(ox,oy,2)
+    S.feld('2. Obergeschoss',1,gebaeude='Rennleitung mit Zielturm B')
+    S.raum('WC',0.6,1.6,-2.4,-1.2); S.raum('Presse und Siegerzimmer',9.6,13.6,-2.6,8.0); S.raum('Sportkommissare',0.4,13.6,8.15,14.6)
     S.wall(0.4,8.0,13.2,0.15); S.door(5.0,8.15,1.2,90,1); S.wall(9.6,-2.6,0.15,10.6)
     gap(0,0.5,0.4,1.2); gap(13.6,0.5,0.4,1.2); S.txt(-0.8,1.1,'Terrasse',5,rot=90); S.txt(14.8,1.1,'Terrasse',5,rot=90)  # Türen auf die Terrasse über den Boxen (08.12.2026)
     S.txt(11.7,1.5,'Presse',8,bold=True); S.txt(11.7,0.8,'und Siegerzimmer',6,C['t2'])
@@ -196,6 +207,7 @@ def rl_2(ox,oy):
     S.txt(10.8,16.4,'Siegerbalkon über der Gasse',6,C['t2'])
 def rl_st(ox,oy,t1,t2):
     S.at(ox,oy); S.rect(1.5,1.5,11,11,TERR,z=1); wallbox(1.5,1.5,11,11,0.3)
+    S.feld('Erste Staffel · '+('14–19 m' if t1=='Zeitnahme' else '19–24 m'),1,gebaeude='Rennleitung mit Zielturm B'); S.raum(t1,1.8,12.2,1.8,12.2)
     S.rect(1.9,1.9,5.4,2.7,'#ece6d6',z=2)
     if t1=='Zeitnahme':
         S.stairs(1.9,1.9,1.25,4.05,15); S.stairs(1.9,3.35,1.25,4.05,14,arrow=False)
@@ -208,6 +220,7 @@ def rl_st(ox,oy,t1,t2):
     S.txt(7,7.4,t1,8,bold=True); S.txt(7,6.7,t2,6,C['t2'])
 def rl_uhr(ox,oy):
     S.at(ox,oy); S.rect(3.5,2.5,7,8,TERR,z=1); wallbox(3.5,2.5,7,8,0.3)
+    S.feld('Zweite Staffel',1,gebaeude='Rennleitung mit Zielturm B'); S.raum('Uhrenstube',3.8,10.2,2.8,10.2)
     S.spiral(9.1,9.0,0.95)
     S.rect(3.8,10.0,6.4,0.4,'#f7f3e6',z=6); S.txt(7,11.0,'Zifferblatt Ø 6,4 m, Opalglas',6,C['t2'])
     S.rect(5.6,6.0,2.8,1.6,'#666',z=4); S.txt(7,6.8,'Uhrwerk',6,c='white')
