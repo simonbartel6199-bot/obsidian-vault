@@ -102,6 +102,13 @@ ist, kommt ins Ausnahmenregister; dann fällt der Hinweis weg (Ausnahmen zu Name
 Geschichten, die nicht mehr nachgezogen werden („Advent im Tal“). Ihre Befunde zum Erzählstand (Weg zu kurz, zwei Orte
 zugleich, Chronik und Strang) zeigt `weltdb.py pruefen` nicht mehr; gelesen werden sie weiter, die Testfälle bleiben.
 
+## werwo.py (25.12.2026)
+
+Wer ist wann wo: `python3 werwo.py wo "Simon Bartel" 2027-01-13 19:45` · `python3 werwo.py alle 2027-01-13 19:45` ·
+`python3 werwo.py raster [--schreiben]`. Reihenfolge: erzählt (Erzählstand, ohne ruhende Geschichten) · Termin aus dem
+persönlichen Terminkalender (Jahreslauf als „kann“) · sonst nachts zu Hause, tagsüber frei. Das Raster (7 Tage ab der
+Zeit der Geschichte, Morgen bis Nacht) schreibt `pflege.py` nach jedem Push nach `Erzählgrundlagen/Wochenraster_Firbrook.md`.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 
