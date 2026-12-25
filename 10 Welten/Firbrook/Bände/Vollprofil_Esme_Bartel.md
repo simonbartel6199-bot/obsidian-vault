@@ -18,7 +18,7 @@ dokumentart: kanon
 | **Name** | Esme Bartel |
 | **Geburtsdatum** | 23. August 2002 · 24 Jahre |
 | **Körpergröße** | 1,64 m |
-| **Wohnort** | Zunftgasse 14, Dachgeschoss, Neustadt (zur Miete) ([[Wohnungsbuch_Zunftgasse_14\|Wohnungsbuch Zunftgasse 14]]) |
+| **Wohnort** | Zunftgasse 14, Dachgeschoss, Neustadt (zur Miete) |
 | **Beruf und Arbeitgeber** | Floristin bei Blumen Pendleton, Ó-Ceallaigh-Straße 30, Klosterbrunn |
 | **Beziehungsstatus** | On-off mit Frédérique MacRae, Tätowiererin |
 | **Zugehörigkeiten** | Freie evangelische Gemeinde, Kindergottesdienst und Dekoration · Firbrook HK, zweite Mannschaft der Frauen, Rückraum rechts, Nummer 87 |
@@ -145,6 +145,16 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Flirten.** Offensiv. Esme sagt, was ihr gefällt, schaut nicht weg und macht den ersten Schritt. Wer zurückflirtet, merkt schnell, dass sie genauso gut einstecken kann.
 
+**In einer Beziehung.** Sie ist ganz da oder gar nicht. Wenn es läuft, schreibt sie den ganzen Tag, bringt Blumen mit, die eigentlich für den Laden waren, und nimmt die andere mit: in die Halle, an den langen Tisch, zu Käthe auf den Kuchen. Was sie nicht aushält, ist, dass jemand festlegt, wer sie sein soll.
+
+**Was sie braucht.** Jemanden, der mit ihrem Tempo mithält und es nicht bremsen will. Der ihr die Outfits lässt, ihr Etiketten erspart und trotzdem merkt, wenn hinter dem Lachen „Ich mach ja nur Blumen“ steckt.
+
+**Was sie gibt.** Wärme, laut und sofort. Sie merkt, was jemand braucht, bevor es gesagt ist, und macht es schön: den Abend, die Wohnung, den Tag nach einem schlechten.
+
+**Konfliktmuster.** Sonst spricht sie alles direkt an. In der Liebe redet sie viel und klärt wenig: Sie erzählt Ivi und Kira lange, was sie Frédérique sagen will, und sagt es ihr dann nicht. Statt zu klären, geht sie noch einmal hin, wenn um elf die Nachricht kommt.
+
+**Wie sie Zuneigung zeigt.** Mit Blumen, aber nie mit einem fertigen Strauß aus dem Laden, sondern mit einem, den sie extra bindet. Mit Sprachnachrichten von drei Minuten. Mit Komplimenten, laut und vor anderen. Und mit Spott, genau wie Simon: Wen sie neckt, den mag sie.
+
 ### IX · Auftreten nach außen
 
 **Erster Eindruck.** Wer sie nicht kennt, sieht zuerst das Outfit: Blumenkleid unter der Bikerjacke, Overknees, Goldschmuck, den Dutt hochgesteckt. Kaum ist sie im Raum, redet sie auch schon. Man hält sie für laut und verspielt. Dass sie Rückraum rechts spielt und beim Siebenmeter nicht zuckt, merkt man erst in der Halle.
@@ -168,7 +178,7 @@ Das Verhältnis zueinander führt das private Beziehungsnetz.
 
 **Handball.** Esme spielt in der zweiten Mannschaft der Frauen von Firbrook HK, im Rückraum rechts und als Linkshänderin, mit der 87. Das war die Nummer ihrer Großmutter Isabel, die von 1968 bis 1989 für den Verein spielte; auch Simon fährt sie am Ring. Training ist montags und donnerstags um 19:30 Uhr in der Dreifeldhalle der MacCorquodale-Schulen (ST-27). Der Montag passt, weil dann der Laden zu ist. Gespielt wird samstags am Abend, nach Ladenschluss. Ihr Wurf kommt hart und flach aus dem Rückraum, ihre Schwäche ist die Abwehr. Sie stürmt zu früh raus, und Malte Ketelsens 3-2-1 bringt sie regelmäßig zur Verzweiflung, wenn sie zum Training der Großen zuschaut. Handball kostet Zeit und Kraft. Die Kosten trägt der Verein, bis auf Schuhe und Harz (Kapitel XII).
 
-**Die Profis.** Zu den Heimspielen der Frauen in der Arena geht sie mit Simon, Block hinter der Bank. Danach erzählen beide der Großmutter im Pflegeheim alles, was sie am Radio schon gehört hat.
+**Die Profis.** Zu den Heimspielen der Frauen in der Arena geht sie, so oft es geht, Block hinter der Bank. Simon kommt mit, wenn sie ihn fragt, und meistens fragt sie. Danach erzählen beide der Großmutter im Pflegeheim alles, was sie am Radio schon gehört hat.
 
 **Kleidung.** Ihr teuerstes Hobby. Esme kauft neu statt gebraucht, stöbert in den Läden der Neustadt und bestellt zu viel im Netz. Aussortiert wird selten, deshalb sind die Kleiderstangen in der Gaube voll (Kapitel VI, [[Kleiderschrank Esme Bartel|Kleiderschrank]]).
 
@@ -228,7 +238,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Montag.** Der Laden ist zu. Sie schläft aus, wäscht, räumt die Kleiderstangen um und geht in der Neustadt einkaufen, meistens mehr als geplant. Abends um 19:30 Uhr ist Training.
 
-**Samstag.** Von acht bis zwei steht sie im Laden. Danach holt sie den Yaris am Mönchsufer und bringt die übrig gebliebenen Blumen ins Pflegeheim am Feldrainweg 27a. Am Nachmittag sitzt sie mit Maïka in der Gaube und bereitet den Sonntag vor. Abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts, danach geht sie mit der Mannschaft aus und kommt spät heim.
+**Samstag.** Von acht bis zwei steht sie im Laden. Danach holt sie den Yaris am Mönchsufer und bringt einen kleinen Strauß aus den Resten ins Pflegeheim am Feldrainweg 27a. Am Nachmittag sitzt sie mit Maïka in der Gaube und bereitet den Sonntag vor. Abends ist Spiel, zu Hause in der Dreifeldhalle oder auswärts, danach geht sie mit der Mannschaft aus und kommt spät heim.
 
 **Sonntag.** Gegen zehn ist sie in der weißen Kirche, um halb elf hält sie mit Maïka den Kindergottesdienst. Am letzten Sonntag im Monat sitzt sie danach am langen Tisch mit ihrem Dessert. Am Nachmittag ist sie bei Käthe MacDonald auf Kuchen oder liegt auf dem Sofa. Abends fährt sie mit Simon zu den Eltern nach Kirchacker. Vor Feiertagen steht sie stattdessen schon vormittags im Laden.
 
