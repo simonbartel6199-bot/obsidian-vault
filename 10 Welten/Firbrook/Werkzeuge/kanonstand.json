@@ -2948,16 +2948,6 @@
 },
 "name": "Hilux Toyota Hilux 2.8 D-4D"
 },
-"FB-FZ-00030": {
-"art": "fahrzeug",
-"f": {
-"baujahr": "2025",
-"fahrzeugtyp": "Mercedes-Benz G 580 mit EQ Technologie",
-"funkrufname": "G-Klasse",
-"stellplatz": "Carport"
-},
-"name": "G-Klasse Mercedes-Benz G 580 mit EQ Technologie"
-},
 "FB-FZ-00031": {
 "art": "fahrzeug",
 "f": {
@@ -3194,6 +3184,16 @@
 "stellplatz": "Werkstatt Griffin, Candlewick"
 },
 "name": "M3 (BMW M3 E46 Coupé)"
+},
+"FB-FZ-00051": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "2015",
+"fahrzeugtyp": "Land Rover Defender 110 Station Wagon 2.2 TD4",
+"funkrufname": "Defender",
+"stellplatz": "Carport"
+},
+"name": "Defender Land Rover Defender 110 Station Wagon 2.2 TD4"
 },
 "FB-G-00004": {
 "art": "dorf",
