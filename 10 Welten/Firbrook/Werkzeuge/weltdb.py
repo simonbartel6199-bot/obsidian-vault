@@ -951,6 +951,7 @@ def bauen(still=False):
             n_, g_ = (m[1], m[2]) if m[1] else (m[3], m[4])
             i = _pers.get(n_.lower())
             if i and (i, g_) not in _gb: _gb.add((i, g_)); eig.append((i, "geburtsname", g_))
+    verorten(dinge, aliase, eig, bez, ms.get("startplatz", []))
     c.executemany("insert into ding values (?,?,?,?)", dinge.values())
     c.executemany("insert into alias values (?,?)", sorted(set(aliase)))
     c.executemany("insert into eigenschaft values (?,?,?)", eig)
@@ -1894,6 +1895,124 @@ def praxen_verknuepfen(dinge, bez):
                         bez.append((pi, "arbeitet_bei", i, band))
     inhaber = {(v, z) for v, a, z, q in bez if a == "fuehrt"}
     bez[:] = [b_ for b_ in bez if not (b_[1] == "arbeitet_bei" and (b_[0], b_[2]) in inhaber)]
+
+
+# Verortung ohne Wohnort (Simon, 25.12.2026): „Wohnort keiner. Wer aber aus dem Tal kommt wird dort geführt wo seine Organisation
+# im Tal ist. Wer nachweislich von außerhalb kommt (Fahrer von Teams mit Sitz außerhalb des Tals) kommt in die Kategorie
+# ‚außerhalb des Tals‘.“ → Beziehung verortet_bei (Person → Bauwerk, Adresse, Viertel oder Dorf der Organisation), kein Wohnort.
+TAL_ORTE = ("firbrook", "glenhaven", "neelville", "candlewick")
+VERORT_KOPF = [   # (Band oder None, Muster in den Überschriften des Eintrags, Name des Orts) – Werkzeugdaten nach den Bänden
+    (None, r"Hauptwache", "Feuerwache (Kirchacker)"), (None, r"Wache Nordwest", "Wache Nordwest (Klosterbrunn)"),
+    (None, r"Außenposten Candlewick", "Candlewick"), (None, r"Agatha-MacCorquodale", "Agatha-MacCorquodale-Schulen"),
+    (None, r"Isla-Hochschule", "Isla-Hochschule"), (None, r"Volkshochschule", "Volkshochschule (Neustadt)"),
+    (None, r"Musikschule", "Musikschule (Neustadt)"), (None, r"Krankenhaus", "Krankenhaus (Klosterbrunn)"),
+    (None, r"Bistum und die Kathedrale", "Kathedrale St. Nikolaus (Neustadt)"),
+    (None, r"\bin Kirchacker\b", "Kirchacker"), (None, r"\bin Gartenfeld\b", "Gartenfeld"), (None, r"\bin Candlewick\b", "Candlewick"),
+    (None, r"\bin Neelville\b", "Neelville"), (None, r"\bin Glenhaven\b", "Glenhaven"),
+    ("Vereinsbuch_Handball", r"Die Männer", "Agatha-MacCorquodale-Schulen"), ("Vereinsbuch_Handball", r"", "Arena (Unterstadt)"),
+    ("Vereinsbuch_Eishockey", r"", "Arena (Unterstadt)"), ("Vereinsbuch_Fussball", r"", "Stadion (Kirchacker)"),
+    ("Themenband_Nahverkehr", r"Die Bahn", "Bahnhof mit Bahnhofsplatz (Gartenfeld)"), ("Themenband_Nahverkehr", r"Verkehrsbetriebe", "Am Betriebshof 5"),
+    ("Organisationsband_Stadtwerke", r"", "Am Betriebshof 4"), ("Buch_der_Menschen_Firbrook", r"Bei den Stadtwerken", "Am Betriebshof 4"),
+    ("Organisationsband_Bergbahnen", r"", "Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)"),
+    ("Organisationsband_Bergwacht", r"", "Bergrettungswache (Firbrook)"), ("Organisationsband_Rettungsdienst", r"", "Rettungswache (Klosterbrunn)"),
+    ("Organisationsband_Polizei", r"", "Polizeiinspektion"), ("Organisationsband_Stadtverwaltung", r"", "Rathaus (Neustadt)"),
+    ("Organisationsband_Rennstrecke", r"", "Rennstrecke mit ihren Bauten (Tal)"), ("Organisationsband_Feuerwehr", r"", "Feuerwache (Kirchacker)"),
+    ("Personenband_Feuerwehr", r"", "Feuerwache (Kirchacker)"),
+]
+VERORT_ORG = {   # Organisation → Ort im Tal, wenn die Überschrift nichts sagt
+    "freiwillige feuerwehr der stadt": "Feuerwache (Kirchacker)", "rettungsdienst der stadt": "Rettungswache (Klosterbrunn)",
+    "polizeiinspektion": "Polizeiinspektion", "stadtverwaltung firbrook": "Rathaus (Neustadt)", "firbrook athletic 1900": "Stadion (Kirchacker)",
+    "firbrook hk": "Arena (Unterstadt)", "candlewick hc": "Arena (Unterstadt)", "stadtwerke": "Am Betriebshof 4",
+    "bergwacht": "Bergrettungswache (Firbrook)", "firbrooker verkehrsbetriebe": "Am Betriebshof 5", "glenhaven ring gmbh": "Rennstrecke mit ihren Bauten (Tal)",
+}
+
+
+def verorten(dinge, aliase, eig, bez, startplatz=()):
+    name_id = {}
+    for i, (_, art, n, _) in dinge.items():
+        if n: name_id.setdefault(n.lower(), i)
+    def ort(n): return name_id.get(n.lower())
+    hat = {v for v, a, z, q in bez if a in ("wohnt_in", "wohnt_in_viertel")}
+    aussen = {i for i, k, w in eig if k == "wohnt_ausserhalb"}
+    lebend = {i for i, k, w in eig if k in ("alter", "geburtsjahr")}
+    sitz = {i: w for i, k, w in eig if k == "sitz"}
+    team = {}
+    for v, a, z, q in bez:
+        if a in ("faehrt_fuer", "teamchef_von") and z in sitz: team.setdefault(v, z)
+    orgs = {}
+    for v, a, z, q in bez:
+        if a in ("mitglied_von", "arbeitet_bei", "spielt_fuer", "fuehrt") and dinge.get(z, (0, ""))[1] in ("organisation", "betrieb", "verein"):
+            orgs.setdefault(v, []).append(z)
+    try:
+        pj = json.load(open(os.path.join(HIER, "personen.json"), encoding="utf-8"))
+    except Exception:
+        pj = []
+    eintraege = {}
+    for p in pj: eintraege.setdefault(p.get("name", "").lower(), []).append(p)
+    ort_text = {i: w for i, k, w in eig if k == "ort"}
+    for i, (_, art, n, _) in sorted(dinge.items()):
+        if art != "person" or i in hat or i in aussen or i not in lebend: continue
+        # 1 · Teams und Privatfahrer der Starterfelder („Privatfahrerin, Hohenstein“): Ort außerhalb des Tals → außerhalb;
+        #     im Tal → das Dorf; „Firbrook“ allein nennt kein Viertel und bleibt offen
+        sp = next((r for r in startplatz if r[7] == i), None)
+        if sp and i not in team and "," in (sp[4] or ""):
+            s_ = sp[4].rsplit(",", 1)[1].strip()
+            if not any(t in s_.lower() for t in TAL_ORTE):
+                eig.append((i, "wohnt_ausserhalb", f"außerhalb des Tals ({sp[4]})")); continue
+            z = ort(s_) if s_.lower() != "firbrook" else None
+            if z: bez.append((i, "verortet_bei", z, f"Starterfelder ({sp[4]})")); continue
+        if i in team:
+            s_ = sitz[team[i]]
+            if not any(t in s_.lower() for t in TAL_ORTE):
+                eig.append((i, "wohnt_ausserhalb", f"außerhalb des Tals (Team mit Sitz in {s_})")); continue
+            z = ort(s_.split(",")[0].strip()) if s_.split(",")[0].strip().lower() != "firbrook" else None
+            if z: bez.append((i, "verortet_bei", z, f"Team {dinge[team[i]][2]}")); continue
+        ziel = None; quelle = None
+        # 2 · Überschriften des Eintrags („Hauptwache · erweiterter Kern“, „Die Gärtnerkirche in Gartenfeld“)
+        for p in eintraege.get(n.lower(), []):
+            kopf = " > ".join(p.get("kopf", [])[1:])
+            for band, muster, zn in VERORT_KOPF:
+                if band and p.get("band") != band: continue
+                if muster and not re.search(muster, kopf): continue
+                if not band and not muster: continue
+                z = ort(zn)
+                if z: ziel, quelle = z, f"{p.get('band')}#{(p.get('kopf') or [''])[-1]}"; break
+            if ziel: break
+            # Verein im Buch der kleinen Vereine oder Themenband: dessen Ort
+            if not ziel and len(p.get("kopf", [])) > 2:
+                v_ = ort(p["kopf"][-1])
+                if v_ and v_ in ort_text:
+                    for kand in sorted(name_id, key=len, reverse=True):
+                        if len(kand) >= 5 and kand in ort_text[v_].lower() and dinge[name_id[kand]][1] in ("bauwerk", "viertel", "dorf", "zone", "adresse", "organisation"):
+                            ziel, quelle = name_id[kand], f"{p.get('band')}#{p['kopf'][-1]}"; break
+            if ziel: break
+        # 2b · Überschrift ist selbst ein Bauwerk („Lager 9“ → „Lager 9 (Gartenfeld)“), oder die Rolle nennt Viertel oder Dorf
+        #      („Lehrerin an der Grundschule Unterstadt“), oder ein Team trägt den Ort im Namen („Kirchacker Motorsport“)
+        if not ziel:
+            kurz = {re.sub(r"\s*\(.*\)$", "", n_).lower(): j for n_, j in name_id.items() if dinge[j][1] in ("bauwerk",)}
+            gebiet = {n_: j for n_, j in name_id.items() if dinge[j][1] in ("viertel", "dorf")}
+            for p in eintraege.get(n.lower(), []):
+                k_ = (p.get("kopf") or [""])[-1].lower()
+                if k_ in kurz: ziel, quelle = kurz[k_], f"{p.get('band')}#{p['kopf'][-1]}"; break
+                ro = (p.get("rolle") or "").lower()
+                for g_, j in sorted(list(kurz.items()) + list(gebiet.items()), key=lambda x: (-len(x[0]), x)):
+                    if len(g_) >= 6 and re.search(r"(?<![\wäöüß])" + re.escape(g_) + r"(?![\wäöüß])", ro):
+                        ziel, quelle = j, f"{p.get('band')} (Rolle)"; break
+                if ziel: break
+            if not ziel and i in team:
+                for g_, j in gebiet.items():
+                    if g_ in dinge[team[i]][2].lower(): ziel, quelle = j, f"Team {dinge[team[i]][2]}"; break
+            if not ziel and any(r[7] == i for r in startplatz):
+                tn = next(r[4] for r in startplatz if r[7] == i).lower()
+                for g_, j in gebiet.items():
+                    if g_ in tn: ziel, quelle = j, f"Starterfelder ({tn})"; break
+        # 3 · Organisation, Kita oder Betrieb mit Ort
+        if not ziel:
+            for o in orgs.get(i, []):
+                zn = VERORT_ORG.get(dinge[o][2].lower())
+                if zn and ort(zn): ziel, quelle = ort(zn), dinge[o][2]; break
+                if dinge[o][1] in ("betrieb",) or o.startswith("ST-"): ziel, quelle = o, dinge[o][2]; break
+        if ziel: bez.append((i, "verortet_bei", ziel, quelle))
 
 
 def namen_nachtragen(ding, aliase, eig, bez, dinge, K):
