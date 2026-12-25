@@ -8,6 +8,6 @@ beginn: 2026-12-22 09:30
 *Zunftgasse 14 · 9:30 Uhr*
 *Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe*
 
-Esme steigt in ihren roten Yaris. Simon fährt mit dem Enyaq zur Praxis. Simon tankt den Volvo an der Tankstelle. Justine parkt Petit Four am Straßenrand. Esme fährt den blauen Yaris vor.
+Esme steigt in ihren roten Yaris. Simon fährt mit dem Aygo zur Praxis. Simon tankt den Volvo an der Tankstelle. Justine parkt Petit Four am Straßenrand. Esme fährt den blauen Yaris vor.
 
 *9:40 Uhr.*
