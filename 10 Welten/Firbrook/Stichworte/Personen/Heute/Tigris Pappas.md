@@ -7,6 +7,10 @@ aliases: ["FB-P-01393"]
 alter: 40
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Fuhrhalterin; Schlittenfreunde; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+fuehrt: ["Schlittenfreunde"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

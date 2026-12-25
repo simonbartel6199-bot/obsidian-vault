@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Serlo", "FB-P-00007"]
 zeit: "1230–1230 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Um 1230 lässt Abt Serlo das Refektorium neu bauen, im neuen, hohen Stil mit spitzen Fenstern und steilem Dach …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dewi", "FB-P-00077"]
 zeit: "1632–1871 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Im Frühjahr 1848 sitzt auf der Burg Fürst Dewi aus dem Haus des Eporedorix"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

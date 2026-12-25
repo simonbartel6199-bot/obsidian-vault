@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00074"]
 zeit: "1253–1253 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Fouque aus dem Haus des Néel beruft sich auf das Blut der Eroberer"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

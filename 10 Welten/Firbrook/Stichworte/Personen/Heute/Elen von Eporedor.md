@@ -7,6 +7,9 @@ aliases: ["FB-P-00371"]
 alter: 26
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Lesesaal der Burg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

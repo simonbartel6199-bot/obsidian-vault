@@ -7,6 +7,9 @@ aliases: ["FB-P-01205"]
 alter: 43
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Hundestaffel; Tierärztin für Hunde, auch die Hütehunde"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

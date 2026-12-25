@@ -7,6 +7,9 @@ aliases: ["FB-P-00254"]
 alter: 58
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Vorsitzende"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

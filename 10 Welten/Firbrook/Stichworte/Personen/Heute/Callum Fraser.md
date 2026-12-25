@@ -7,6 +7,10 @@ aliases: ["FB-P-00284"]
 alter: 33
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeister;"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Fischerwiek]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

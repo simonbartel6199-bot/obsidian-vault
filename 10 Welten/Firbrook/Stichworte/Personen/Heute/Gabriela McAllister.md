@@ -7,6 +7,9 @@ aliases: ["FB-P-01222"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "Innere Medizin"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

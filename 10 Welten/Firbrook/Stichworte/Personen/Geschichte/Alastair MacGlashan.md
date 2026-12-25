@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00015"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Alastair MacGlashan, der Leiter der Bergwacht, versorgt es mit seinen Leuten zu Fuß und mit dem Hubschrauber mit Brot …"
 quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

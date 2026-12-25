@@ -7,6 +7,9 @@ aliases: ["Nachfolger Ewan Kincaid", "FB-P-00393"]
 alter: 27
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Bergwerksführer; Verband; Bergbau und Stollen; Bergwerk"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Organisationsband_Feuerwehr", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

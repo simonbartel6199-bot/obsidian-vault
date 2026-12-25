@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00046"]
 zeit:
 organisation: []
+rolle: "Heute: Bischof ist Fearghal, Dombaumeisterin Catriona Basset leitet die Dombauhütte"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

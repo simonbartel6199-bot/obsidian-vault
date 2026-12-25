@@ -7,6 +7,9 @@ aliases: ["FB-P-00856"]
 alter: 69
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Witwe; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

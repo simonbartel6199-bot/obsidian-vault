@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Eudes", "FB-P-00080"]
 zeit: "1203–1203 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Im Jahr 1203 braucht Fürst Eudes Geld, und die Händler am Markt haben welches"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

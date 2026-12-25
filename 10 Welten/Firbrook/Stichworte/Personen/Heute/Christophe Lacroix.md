@@ -7,6 +7,11 @@ aliases: ["FB-P-00299"]
 alter: 47
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Bäckerei im Speicher; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Bäckerei im Speicher"]
+kinder: ["[[Fia Lacroix]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

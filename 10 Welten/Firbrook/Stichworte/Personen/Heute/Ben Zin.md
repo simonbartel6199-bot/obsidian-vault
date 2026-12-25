@@ -7,6 +7,9 @@ aliases: ["FB-P-00251"]
 alter: 47
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Tankstelle an der Bundesstraße; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

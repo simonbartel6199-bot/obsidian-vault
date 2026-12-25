@@ -7,6 +7,9 @@ aliases: ["FB-P-01072"]
 alter: 47
 viertel: []
 organisation: []
+rolle: "Rektorin der Grundschule Fischerwiek"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

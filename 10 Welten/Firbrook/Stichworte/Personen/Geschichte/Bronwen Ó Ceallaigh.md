@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00034"]
 zeit: "1908–1912 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Die Ärztin Bronwen Ó Ceallaigh, eine der ersten Frauen, die im Land ein Ärztediplom erworben haben …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

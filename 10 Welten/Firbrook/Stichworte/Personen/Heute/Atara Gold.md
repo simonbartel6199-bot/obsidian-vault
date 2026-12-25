@@ -7,6 +7,9 @@ aliases: ["FB-P-01513"]
 alter: 71
 viertel: []
 organisation: []
+rolle: "17"
+ort: ["außerhalb des Tals (Privatfahrerin, Halbrook)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

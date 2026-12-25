@@ -7,6 +7,9 @@ aliases: ["FB-P-01260"]
 alter: 30
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Abschnittsleiter 3, Kurve 10 bis 13 mit Start und Ziel; Abschnittsleiter 3"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

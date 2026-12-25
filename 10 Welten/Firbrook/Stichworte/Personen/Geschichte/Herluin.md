@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00111"]
 zeit: "1253–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Zum ersten Mal ziehen Ritter aus allen drei Lagern gemeinsam aus: Kesselritter, Ritter aus dem Haus des Néel …"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

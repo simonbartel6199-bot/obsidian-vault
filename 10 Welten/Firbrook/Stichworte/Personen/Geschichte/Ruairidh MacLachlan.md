@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00171"]
 zeit: "1871–1900 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Um 1900 gründet der Bahnarbeiter Ruairidh MacLachlan mit Kollegen aus dem Bahnbetriebswerk …"
 quelle: ["Geschichtsbuch", "Themenband_Vereine_und_Sport", "Vereinsbuch_Fussball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

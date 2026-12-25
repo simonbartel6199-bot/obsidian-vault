@@ -7,6 +7,13 @@ aliases: ["FB-P-01551"]
 alter: 23
 viertel: ["[[MacPherson-Hof]]"]
 organisation: []
+rolle: "Landwirtin; MacPherson-Hof, Weidehof"
+geburtstag: 2003-03-14
+ort: ["[[MacPherson-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[MacPherson-Hof]]"]
+eltern: ["[[Alison MacPherson]]", "[[Dónal MacPherson]]"]
+grosseltern: ["[[Peadar MacPherson]]", "[[Nuala MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00138"]
 zeit:
 organisation: []
+rolle: "Bürgermeisterin Malvina Ó Dubhghaill lässt Rathaus, Café und drei Lodges im Rustikalstil bauen"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

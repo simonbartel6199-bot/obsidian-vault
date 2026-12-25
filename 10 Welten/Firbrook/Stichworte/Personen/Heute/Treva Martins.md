@@ -7,6 +7,10 @@ aliases: ["FB-P-01435"]
 alter: 35
 viertel: []
 organisation: []
+rolle: "88; Fahrer; Fahrer, Startnummer 88, BMW M3 (E30)"
+ort: ["außerhalb des Tals (Team mit Sitz in Altenhafen)"]
+ort_art: "außerhalb des Tals"
+team: ["Altenhafen Classic"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

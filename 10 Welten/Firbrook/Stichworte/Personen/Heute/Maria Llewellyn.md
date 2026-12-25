@@ -7,6 +7,9 @@ aliases: ["FB-P-01225"]
 alter: 40
 viertel: []
 organisation: []
+rolle: "Kinder- und Jugendmedizin"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

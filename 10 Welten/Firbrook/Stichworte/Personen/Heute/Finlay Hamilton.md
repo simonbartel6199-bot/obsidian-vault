@@ -7,6 +7,10 @@ aliases: ["FB-P-00420"]
 alter: 28
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Schafscherer; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Morag Hamilton]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

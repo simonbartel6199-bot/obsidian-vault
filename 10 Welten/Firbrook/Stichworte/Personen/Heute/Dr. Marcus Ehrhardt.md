@@ -7,6 +7,9 @@ aliases: ["Marcus Ehrhardt", "FB-P-00351"]
 alter: 44
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Kinderarzt; Versorgungszentrum und Pflegeheim"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

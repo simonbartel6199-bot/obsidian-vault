@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Richer", "FB-P-00146"]
 zeit:
 organisation: []
+rolle: "Baumeister ist Meister Richer; sein Zeichen steht in einem Kapitell des Kapitelsaals"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

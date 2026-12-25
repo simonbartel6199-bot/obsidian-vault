@@ -7,6 +7,11 @@ aliases: ["FB-P-01416"]
 alter: 22
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Physiotherapeutin in der Kuranlage; Hang; 11; Fahrer; Fahrerin, Startnummer 11"
+geburtstag: 2004-02-25
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+team: ["Firglen Racing"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

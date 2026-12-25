@@ -7,6 +7,10 @@ aliases: ["FB-P-00539"]
 alter: 35
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Brandmeister; Gruppenführer"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
+kinder: ["[[Fiete Brodersen]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

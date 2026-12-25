@@ -7,6 +7,9 @@ aliases: ["FB-P-00951"]
 alter: 26
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau;"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

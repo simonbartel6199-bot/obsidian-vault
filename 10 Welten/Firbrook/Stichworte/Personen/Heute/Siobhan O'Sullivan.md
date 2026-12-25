@@ -7,6 +7,10 @@ aliases: ["FB-P-00853"]
 alter: 16
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Tochter von Ruairi O'Sullivan"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+eltern: ["[[Ruairi O'Sullivan]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

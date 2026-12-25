@@ -7,6 +7,9 @@ aliases: ["FB-P-00999"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "Vorsitz; Laienbühne Firbrook"
+ort: ["[[Unterstadt]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

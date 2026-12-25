@@ -7,6 +7,9 @@ aliases: ["FB-P-00583"]
 alter: 19
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Lehrling in der Zimmerei von Leif Ohrt; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

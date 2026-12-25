@@ -7,6 +7,10 @@ aliases: ["FB-P-01559"]
 alter: 25
 viertel: []
 organisation: []
+rolle: "Gesellin bei Wade Coombs"
+geburtstag: 2001-06-07
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Vollprofil_Cilian_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

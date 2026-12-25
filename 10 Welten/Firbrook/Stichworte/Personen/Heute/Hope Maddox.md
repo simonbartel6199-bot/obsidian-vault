@@ -7,6 +7,11 @@ aliases: ["FB-P-01101"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Kita Spargelstraße, Spargelstraße 7; Leiterin der Kita Spargelstraße"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Spargelstraße"]
+fuehrt: ["Kita Spargelstraße"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

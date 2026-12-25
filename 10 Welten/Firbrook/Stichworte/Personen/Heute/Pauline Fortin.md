@@ -7,6 +7,9 @@ aliases: ["FB-P-00992"]
 alter: 40
 viertel: []
 organisation: []
+rolle: "Vorsitz; Lehrerin am Gymnasium"
+ort: ["Außengebiet West"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Bildung", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

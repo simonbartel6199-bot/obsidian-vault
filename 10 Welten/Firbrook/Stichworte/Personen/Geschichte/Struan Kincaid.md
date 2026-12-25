@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00181"]
 zeit: "1898–1903 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1894–1898 · Der Park: Für die neue Trinkhalle und das Kurhaus gestaltet Gärtnermeister Struan Kincaid den ganzen Park …"
 quelle: ["Gebaeudefuehrer", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

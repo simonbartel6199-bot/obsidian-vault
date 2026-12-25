@@ -7,6 +7,9 @@ aliases: ["FB-P-00282"]
 alter: 22
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Isla-Hochschule]]"]
+rolle: "Studentin der Handschriftenkunde; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

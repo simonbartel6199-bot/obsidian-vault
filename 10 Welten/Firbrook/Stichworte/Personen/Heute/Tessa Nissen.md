@@ -7,6 +7,9 @@ aliases: ["FB-P-00891"]
 alter: 30
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Enkelin des letzten Fischers mit eigenem Boot; Vorsitz; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

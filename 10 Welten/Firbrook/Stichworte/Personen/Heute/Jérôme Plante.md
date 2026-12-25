@@ -7,6 +7,9 @@ aliases: ["FB-P-01156"]
 alter: 56
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Bezirksbeamter für die Altstadt"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

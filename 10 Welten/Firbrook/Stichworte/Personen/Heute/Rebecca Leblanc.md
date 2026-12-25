@@ -7,6 +7,9 @@ aliases: ["FB-P-01215"]
 alter: 17
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Jugend"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

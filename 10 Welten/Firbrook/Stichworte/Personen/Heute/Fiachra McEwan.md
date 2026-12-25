@@ -7,6 +7,9 @@ aliases: ["FB-P-01200"]
 alter: 57
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+rolle: "Stellvertreter des technischen Betriebsleiters; Technik; Einsatzkraft"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

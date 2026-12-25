@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Cináed", "FB-P-00180"]
 zeit:
 organisation: []
+rolle: "Steinmetz Cináed baut die ersten Häuser mit Staffelgiebeln und Closes"
 quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

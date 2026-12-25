@@ -7,6 +7,10 @@ aliases: ["FB-P-01121"]
 alter: 25
 viertel: []
 organisation: []
+rolle: "Kita im Süden, Ó-Riain-Straße 4; Auszubildende in der Kita im Süden"
+ort: ["[[Unterstadt]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Süden"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

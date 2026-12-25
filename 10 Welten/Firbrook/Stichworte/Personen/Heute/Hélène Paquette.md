@@ -7,6 +7,10 @@ aliases: ["FB-P-01373"]
 alter: 55
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "stellvertretende Leitung der Sozialstation, Wundexpertin; stellvertretende Leitung, Wundexpertin"
+ort: ["[[Neustadt]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Neustadt]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

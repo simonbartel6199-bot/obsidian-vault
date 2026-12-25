@@ -57,6 +57,16 @@ Simon: „Alles neue und alles was sich ändert soll automatisch angepasst werde
 - **`jahreswechsel.py`** – Jahreswechsel am festen Stichtag **1. Juli** (Simon, 25.12.2026: „Irgendwo im Jahr werden automatisch alle ohne festes Geburtsdatum automatisch älter“, Stichtag „1. Juli“; `welt_jahr.json`: `bezugsjahr`, `stichtag` „07-01“). `pflege.py` ruft es von selbst auf, sobald der Erzählstand (`weltdb.welttag()`, mindestens heute) den 1. Juli nach dem Bezugsjahr erreicht: ohne festes Geburtsdatum Alter + 1, mit Geburtsdatum genaues Alter am Stichtag; ändert „Name (27)“, „**Name**, 27“, „**Name** (27)“, Tabellenzellen „| **Name** | 27 |“, Paare („Markus (45) und Stéphanie Morgenstern (43)“), „| **Alter** |“ und „| **Geburtsdatum** |“ im eigenen Profilabschnitt und Dienstjahre „Seit 2019 dabei, 7 Jahre“; Geschichten, Chroniken, Geschichtsbuch und Verstorbene bleiben. Bericht `00 Inbox/Jahreswechsel Firbrook.md` (Dateien; von Hand: Mediane, Altersspannen der Verteilungen, Klassen); im Datenbankbericht unter „Automatisch angepasst“. Von Hand nur `--stichtag JJJJ-07-01` ohne `--schreiben` zum Ansehen. `weltdb.py` rechnet mit `BEZUGSJAHR` aus `welt_jahr.json`; die Prüfung des Eintrittsalters der Feuerwehr lässt bei festem Geburtstag ein Jahr Spielraum. Erprobt auf einem Klon mit Erzählstand 2.7.2027: 1.331 Personen, Selbstprüfung 0 Fehler, 0 Hinweise, Tests 26 Fälle, 0 abweichend.
 - **`entwuerfe.py liste`** – Übersicht aller *(Entwurf)*- und *(… offen)*-Vermerke in Bänden, Erzählgrundlagen, Plänen (in Skripten nur Kommentarzeilen) und Garderobe nach `00 Inbox/Entwürfe Firbrook.md`; Zeilen, die die Kennzeichnung erklären, zählen nicht. **`entwuerfe.py freigeben <Datei> [--abschnitt "…"] [--probe]`** nimmt nach Simons Freigabe die Vermerke heraus.
 
+## eigenschaften.py (25.12.2026)
+
+Schreibt in den Kopf jeder Personennotiz Felder aus der Weltdatenbank, damit `Personen.base` filtern und sortieren kann:
+`rolle` (nur die Ämter, bis zum ersten Satzende), `geburtstag`, `ort` und `ort_art` (Wohnung · Viertel · Organisation ·
+außerhalb des Tals), `wohnort` (nur wer fest wohnt), `arbeit`, `fuehrt`, `team`, `eltern`, `kinder`, `partner`,
+`geschwister`, `grosseltern`, `enkel`, `verwandt`. Ziele mit eigener Notiz als Link. Läuft in `alle_notizen.sh` und damit
+nach jedem Push. `weltdb.py` liest diese Felder nicht zurück (`ABGELEITETE_FELDER`). Probe: `python3 eigenschaften.py --probe`.
+
+Ansichten in `Personen.base`: Personen · Nach Ort · Geburtstage · Familien · Außerhalb des Tals.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

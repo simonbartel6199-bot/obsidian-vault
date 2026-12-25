@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00176"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Die Bittschrift schreibt Seren Ó Riain, Lehrerin an der Mädchenschule der Isla, in klaren Sätzen …"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

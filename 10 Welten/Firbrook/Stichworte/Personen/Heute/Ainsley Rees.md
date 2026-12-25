@@ -7,6 +7,10 @@ aliases: ["FB-P-00200"]
 alter: 31
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Café an der Gracht; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Café an der Gracht"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

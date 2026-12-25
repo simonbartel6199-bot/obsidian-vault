@@ -7,6 +7,9 @@ aliases: ["FB-P-00605"]
 alter: 17
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schüler am MacCorquodale-Gymnasium; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

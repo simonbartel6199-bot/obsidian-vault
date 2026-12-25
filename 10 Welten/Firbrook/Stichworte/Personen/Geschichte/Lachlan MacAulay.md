@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00128"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Der Anwalt Lachlan MacAulay führt die Bürger"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

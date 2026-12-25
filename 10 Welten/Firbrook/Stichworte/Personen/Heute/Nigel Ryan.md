@@ -7,6 +7,11 @@ aliases: ["FB-P-01270"]
 alter: 67
 viertel: []
 organisation: []
+rolle: "Baustoffe Ryan; Baustoffe Ryan, mit Kranwagen"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Baustoffe Ryan"]
+fuehrt: ["Baustoffe Ryan"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

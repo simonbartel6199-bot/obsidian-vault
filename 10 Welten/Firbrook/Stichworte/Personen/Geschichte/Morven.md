@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00149"]
 zeit: "1597–1909 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Die Zwölfte ist Morven, eine Hebamme aus dem Kessel, die halb Vorland und Kessel auf die Welt geholt hat …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

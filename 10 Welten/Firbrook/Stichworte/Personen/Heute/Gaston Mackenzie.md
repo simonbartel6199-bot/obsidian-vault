@@ -7,6 +7,9 @@ aliases: ["FB-P-01314"]
 alter: 68
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Moderator von Herzlich gratuliert! und Erzähl mal!; 12:30–14 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

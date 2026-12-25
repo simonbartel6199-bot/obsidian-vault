@@ -7,6 +7,9 @@ aliases: ["FB-P-00238"]
 alter: 35
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Athletiktrainerin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

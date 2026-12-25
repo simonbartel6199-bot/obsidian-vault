@@ -7,6 +7,9 @@ aliases: ["FB-P-00490"]
 alter: 89
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Bewohnerin des Pflegeheims; Versorgungszentrum und Pflegeheim"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

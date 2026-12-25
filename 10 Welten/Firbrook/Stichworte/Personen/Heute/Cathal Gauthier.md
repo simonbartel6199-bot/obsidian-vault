@@ -7,6 +7,9 @@ aliases: ["FB-P-01321"]
 alter: 58
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Chefredakteur des Firbrook Herald; Chefredakteur; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

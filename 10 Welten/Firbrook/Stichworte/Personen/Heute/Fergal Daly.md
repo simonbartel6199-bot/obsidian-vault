@@ -7,6 +7,11 @@ aliases: ["FB-P-00407"]
 alter: 48
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Wirtshaus am Dónalsplatz; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Wirtshaus am Dónalsplatz"]
+fuehrt: ["Wirtshaus am Dónalsplatz"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

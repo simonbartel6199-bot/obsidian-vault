@@ -7,6 +7,9 @@ aliases: ["FB-P-00563"]
 alter: 25
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bibliothekarin; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

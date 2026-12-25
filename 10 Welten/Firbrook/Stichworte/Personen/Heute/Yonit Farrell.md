@@ -7,6 +7,9 @@ aliases: ["FB-P-01168"]
 alter: 50
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Angestellte, Geschäftszimmer der Leitung"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

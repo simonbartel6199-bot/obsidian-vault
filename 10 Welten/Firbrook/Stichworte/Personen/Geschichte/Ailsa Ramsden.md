@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00013"]
 zeit:
 organisation: []
+rolle: "Der Rat bringt die Vereine an einen Tisch, die Architektin Ailsa Ramsden plant die Schüssel im Boden"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

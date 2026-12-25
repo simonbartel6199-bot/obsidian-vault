@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Blaise", "FB-P-00157"]
 zeit: "1529–1529 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Sie spielt nach beiden Seiten …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

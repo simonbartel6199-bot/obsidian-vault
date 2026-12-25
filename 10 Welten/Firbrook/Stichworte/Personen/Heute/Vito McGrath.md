@@ -7,6 +7,9 @@ aliases: ["FB-P-01132"]
 alter: 51
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Motorsport; Rennleiter bei den Rennen des Clubs am Glenhaven Ring"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rennstrecke", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

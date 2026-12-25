@@ -7,6 +7,9 @@ aliases: ["FB-P-00630"]
 alter: 8
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Tochter von Jule Ehlers; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

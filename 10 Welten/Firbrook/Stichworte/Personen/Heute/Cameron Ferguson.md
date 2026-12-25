@@ -7,6 +7,9 @@ aliases: ["FB-P-00288"]
 alter: 49
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Bahnhofsrestaurant; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

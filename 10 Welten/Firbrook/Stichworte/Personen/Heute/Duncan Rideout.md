@@ -7,6 +7,9 @@ aliases: ["FB-P-00358"]
 alter: 46
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]
+rolle: "Amt und Betrieb; Wehrführer"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

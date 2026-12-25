@@ -7,6 +7,11 @@ aliases: ["FB-P-00909"]
 alter: 36
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Räucherei Eriksson; 3; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Räucherei Eriksson"]
+fuehrt: ["Räucherei Eriksson"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

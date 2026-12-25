@@ -7,6 +7,10 @@ aliases: ["FB-P-00585"]
 alter: 7
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Schüler an der Grundschule Unterstadt; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Benno Volkmann]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-00459"]
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Vorsitz; Hauptlöschmeisterin;"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
+verwandt: ["[[Annunziata Rossi]]"]
 quelle: ["Buch_der_kleinen_Vereine", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

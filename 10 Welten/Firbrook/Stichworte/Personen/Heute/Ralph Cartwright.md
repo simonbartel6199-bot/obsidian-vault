@@ -7,6 +7,9 @@ aliases: ["FB-P-00785"]
 alter: 60
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Uhrmacher; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

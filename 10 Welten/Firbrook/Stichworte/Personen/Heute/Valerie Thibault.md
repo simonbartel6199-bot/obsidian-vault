@@ -7,6 +7,9 @@ aliases: ["FB-P-01093"]
 alter: 39
 viertel: []
 organisation: []
+rolle: "Programmplanerin"
+ort: ["[[Volkshochschule (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

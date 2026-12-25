@@ -7,6 +7,11 @@ aliases: ["FB-P-01343"]
 alter: 7
 viertel: ["[[Munro-Hof]]"]
 organisation: []
+rolle: "Schüler; Munro-Hof, Getreidehof mit Steinmühle"
+ort: ["[[Munro-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Munro-Hof]]"]
+eltern: ["[[Fenella Munro]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

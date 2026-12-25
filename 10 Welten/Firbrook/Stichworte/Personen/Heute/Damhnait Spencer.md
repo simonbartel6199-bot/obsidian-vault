@@ -7,6 +7,9 @@ aliases: ["FB-P-01057"]
 alter: 43
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Unimog-Fahrerin im Bauhof der Stadtwerke; Bauhof"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

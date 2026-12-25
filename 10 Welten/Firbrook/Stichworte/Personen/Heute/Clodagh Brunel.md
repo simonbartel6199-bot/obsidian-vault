@@ -7,6 +7,10 @@ aliases: ["FB-P-00308"]
 alter: 47
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Lehrerin an der Grundschule Unterstadt; Grundschule Unterstadt; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Orla Brunel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

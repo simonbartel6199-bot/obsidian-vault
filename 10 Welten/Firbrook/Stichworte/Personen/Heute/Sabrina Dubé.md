@@ -7,6 +7,9 @@ aliases: ["FB-P-01255"]
 alter: 48
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Empfangschefin, Vertreterin MacLean; Empfangschefin"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

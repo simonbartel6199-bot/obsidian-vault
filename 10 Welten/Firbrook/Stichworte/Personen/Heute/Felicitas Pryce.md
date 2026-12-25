@@ -7,6 +7,9 @@ aliases: ["FB-P-01233"]
 alter: 62
 viertel: []
 organisation: []
+rolle: "Frauenheilkunde und Geburtshilfe"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

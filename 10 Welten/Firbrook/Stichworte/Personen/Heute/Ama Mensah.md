@@ -7,6 +7,10 @@ aliases: ["FB-P-00210"]
 alter: 13
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Tochter von Kwame Mensah"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+eltern: ["[[Kwame Mensah]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

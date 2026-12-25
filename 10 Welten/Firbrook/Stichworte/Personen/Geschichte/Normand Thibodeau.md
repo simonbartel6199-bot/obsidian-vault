@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00153"]
 zeit:
 organisation: []
+rolle: "Der Bauunternehmer Normand Thibodeau baut fast die Hälfte der Häuser"
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

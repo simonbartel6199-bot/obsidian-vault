@@ -7,6 +7,9 @@ aliases: ["FB-P-00680"]
 alter: 58
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Fahrlehrer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

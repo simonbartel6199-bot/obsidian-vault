@@ -7,6 +7,9 @@ aliases: ["FB-P-01251"]
 alter: 56
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Werkstattmeister, Vertreter Lachance; Werkstattmeister"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

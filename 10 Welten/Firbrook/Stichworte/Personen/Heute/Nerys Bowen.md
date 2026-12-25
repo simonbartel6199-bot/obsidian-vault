@@ -7,6 +7,9 @@ aliases: ["FB-P-00731"]
 alter: 50
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Organistin; Chorleiterin; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

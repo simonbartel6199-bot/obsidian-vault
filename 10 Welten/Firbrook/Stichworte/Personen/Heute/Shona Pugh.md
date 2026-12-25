@@ -7,6 +7,9 @@ aliases: ["FB-P-00845"]
 alter: 61
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Taxifahrerin; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

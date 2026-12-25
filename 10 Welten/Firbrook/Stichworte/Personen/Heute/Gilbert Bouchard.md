@@ -7,6 +7,9 @@ aliases: ["FB-P-00456"]
 alter: 68
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bewohner; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

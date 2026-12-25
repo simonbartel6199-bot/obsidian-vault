@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00117"]
 zeit:
 organisation: []
+rolle: "Der Architekt Iain Ashby baut alle drei Häuser aus Rundholz auf Feldstein: das Berggasthaus Salzpass …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01361"]
 alter: 27
 viertel: ["[[Edelweißalm (Gebirge)]]"]
 organisation: []
+rolle: "Sennerin auf der Edelweißalm; Edelweißalm; Sennerin"
+ort: ["[[Edelweißalm (Gebirge)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Edelweißalm (Gebirge)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

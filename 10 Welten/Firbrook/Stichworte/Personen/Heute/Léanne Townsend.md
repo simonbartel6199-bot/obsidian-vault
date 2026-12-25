@@ -7,6 +7,9 @@ aliases: ["FB-P-01227"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "Zentrale Notaufnahme"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

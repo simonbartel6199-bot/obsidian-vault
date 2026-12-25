@@ -7,6 +7,11 @@ aliases: ["FB-P-00577"]
 alter: 29
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Medizinische Fachangestellte; Versorgungszentrum und Pflegeheim"
+geburtstag: 1997-01-26
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+arbeit: ["Praxis Dr. Côté"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

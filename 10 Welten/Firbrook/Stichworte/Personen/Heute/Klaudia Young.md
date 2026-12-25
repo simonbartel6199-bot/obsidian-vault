@@ -7,6 +7,9 @@ aliases: ["FB-P-01021"]
 alter: 66
 viertel: []
 organisation: []
+rolle: "Älteste, Kasse und Gebäude"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

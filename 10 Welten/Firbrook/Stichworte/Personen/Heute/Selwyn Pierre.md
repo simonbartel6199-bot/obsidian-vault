@@ -7,6 +7,9 @@ aliases: ["FB-P-01077"]
 alter: 56
 viertel: []
 organisation: []
+rolle: "Direktor der MacCorquodale-Realschule"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01402"]
 alter: 42
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Vorsitzende der SG Glenhaven-Candlewick; Vorsitz; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

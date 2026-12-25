@@ -7,6 +7,9 @@ aliases: ["FB-P-00498"]
 alter: 38
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrmann; seit 2017, 9 Jahre, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

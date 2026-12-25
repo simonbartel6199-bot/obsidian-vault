@@ -7,6 +7,9 @@ aliases: ["FB-P-00625"]
 alter: 20
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Auszubildende in der Pflege; Versorgungszentrum und Pflegeheim"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

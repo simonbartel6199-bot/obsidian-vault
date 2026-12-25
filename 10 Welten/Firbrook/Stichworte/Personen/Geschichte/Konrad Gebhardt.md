@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00127"]
 zeit: "1885–1902 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Um 1885 legt der Baumeister Konrad Gebhardt im Osten neue Straßen an, über die Felder hinweg …"
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

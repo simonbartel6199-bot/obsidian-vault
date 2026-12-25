@@ -7,6 +7,10 @@ aliases: ["FB-P-00519"]
 alter: 31
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Norwegerin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

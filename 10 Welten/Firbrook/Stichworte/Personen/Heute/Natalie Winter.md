@@ -7,6 +7,9 @@ aliases: ["FB-P-00725"]
 alter: 49
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Apothekerin; Neustadt; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

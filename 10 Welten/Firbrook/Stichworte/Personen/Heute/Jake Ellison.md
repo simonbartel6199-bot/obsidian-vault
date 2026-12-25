@@ -7,6 +7,9 @@ aliases: ["FB-P-00534"]
 alter: 28
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Fanladen; Stadion und Festwiese"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

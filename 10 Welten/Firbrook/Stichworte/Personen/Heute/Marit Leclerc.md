@@ -7,6 +7,9 @@ aliases: ["FB-P-00677"]
 alter: 37
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Restaurant in der Arena; Arena und Arenapark"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

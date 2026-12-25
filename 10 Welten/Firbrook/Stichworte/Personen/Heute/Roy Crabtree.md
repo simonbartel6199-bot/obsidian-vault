@@ -7,6 +7,9 @@ aliases: ["FB-P-00815"]
 alter: 66
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Kutscher des Pferdeomnibus; 17; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

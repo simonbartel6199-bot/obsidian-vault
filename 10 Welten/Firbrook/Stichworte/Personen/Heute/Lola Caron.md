@@ -7,6 +7,9 @@ aliases: ["FB-P-01288"]
 alter: 33
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Organistin im Lichtspielhaus; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

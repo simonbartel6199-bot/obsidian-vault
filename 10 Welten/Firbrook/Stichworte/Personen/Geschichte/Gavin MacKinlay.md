@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00094"]
 zeit: "1864–1864 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Stadtwerke]]"]
+rolle: "Noch im selben Jahr gründet der Turnwart Gavin MacKinlay mit Bürgern und den Männern des Turnvereins die Freiwillige …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

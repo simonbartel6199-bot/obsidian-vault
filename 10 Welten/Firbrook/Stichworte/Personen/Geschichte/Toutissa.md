@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00184"]
 zeit: "1274–1274 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Winter 1274 bricht in der Backstube der Toutissa in einer Gasse hinter dem Markt ein Feuer aus"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

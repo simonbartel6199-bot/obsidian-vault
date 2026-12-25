@@ -7,6 +7,10 @@ aliases: ["FB-P-01477"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "55"
+ort: ["außerhalb des Tals (Team mit Sitz in Hohenstein)"]
+ort_art: "außerhalb des Tals"
+team: ["Hohenstein Cup Team"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

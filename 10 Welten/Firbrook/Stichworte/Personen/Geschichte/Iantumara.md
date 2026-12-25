@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00118"]
 zeit: "1220–1336 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "In der Unterstadt sammelt Iantumara die Kelten um sich, die Tochter eines Gerbers mit einer Stimme …"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kirchen_und_Glaube", "Viertelband_Neustadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

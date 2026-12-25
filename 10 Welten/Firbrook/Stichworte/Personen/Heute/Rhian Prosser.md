@@ -7,6 +7,9 @@ aliases: ["FB-P-00794"]
 alter: 44
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Pastorin; Pastorin an der Holzkirche"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

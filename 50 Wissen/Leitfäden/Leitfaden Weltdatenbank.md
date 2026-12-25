@@ -61,6 +61,7 @@ nie im Text eines Bandes.
 | `welt_ids.json` | Kennungsregister aller Dinge | ja, nur vom Werkzeug geschrieben |
 | `personen_ids.json` | Kennungsregister der Personen | ja, nur vom Werkzeug geschrieben |
 | Erzeuger (`personen.py`, `*_notizen.py` …) | lesen je eine Art und schreiben Notizen und Datendateien | ja |
+| `eigenschaften.py` | schreibt Felder aus der Datenbank in die Personennotizen (Ämter, Geburtstag, Ort, Wohnort, Arbeit, Familie) für die Ansichten in `Personen.base`; `weltdb.py` liest sie nicht zurück | ja |
 | Datendateien (`*.json`) | Zwischenstände der Erzeuger, Daten der Pläne (Straßenregister, Räume, Vorrat der Namen) | ja |
 | `alle_notizen.sh` | alle Erzeuger in der richtigen Reihenfolge, danach die Grafiken und Lesefassungen | ja |
 | `tests/` | Werkzeugtests mit erwarteten Ergebnissen | ja |

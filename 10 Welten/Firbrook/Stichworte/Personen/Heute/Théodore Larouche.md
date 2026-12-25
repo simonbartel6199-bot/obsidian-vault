@@ -7,6 +7,9 @@ aliases: ["FB-P-01256"]
 alter: 35
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Sous-Chef, Vertreter Shaw; Sous-Chef"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

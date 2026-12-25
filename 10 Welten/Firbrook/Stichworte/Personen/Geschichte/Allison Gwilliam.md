@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01189"]
 zeit: "1975–1975 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
+rolle: "1975 · Die erste Bergführerin der Bergwacht"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

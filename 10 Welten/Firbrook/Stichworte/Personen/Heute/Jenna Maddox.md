@@ -7,6 +7,9 @@ aliases: ["Geschäftsführerin Jenna Maddox", "FB-P-01246"]
 alter: 49
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Betrieb; Leitung; Geschäftsführerin"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

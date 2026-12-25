@@ -7,6 +7,9 @@ aliases: ["FB-P-01254"]
 alter: 41
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Buchhaltung, Vertreterin Lapointe; Buchhaltung"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

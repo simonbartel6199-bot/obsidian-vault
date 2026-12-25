@@ -7,6 +7,15 @@ aliases: ["FB-P-00849"]
 alter: 27
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Fahrercoach und Rennfahrer; Brandmeister; Gruppenführer"
+geburtstag: 1999-01-06
+ort: ["Mönchsufer 54"]
+ort_art: "Wohnung"
+wohnort: ["Mönchsufer 54"]
+team: ["FBM Racing", "Firglen Racing"]
+eltern: ["[[Monique Bartel]]", "[[Damien Bartel]]"]
+geschwister: ["[[Esme Bartel]]"]
+grosseltern: ["[[Gérald Bartel]]", "[[Isabel Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Klosterbrunn", "Vollprofil_Tristan_Gallant", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

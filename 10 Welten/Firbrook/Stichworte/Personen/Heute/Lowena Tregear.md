@@ -7,6 +7,9 @@ aliases: ["FB-P-00636"]
 alter: 23
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Heizerin in Ausbildung"
+ort: ["[[Bahnhof mit Bahnhofsplatz (Gartenfeld)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00294"]
 alter: 24
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Deutsche"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

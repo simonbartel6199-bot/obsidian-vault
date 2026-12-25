@@ -7,6 +7,9 @@ aliases: ["FB-P-00778"]
 alter: 42
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberlöschmeister"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

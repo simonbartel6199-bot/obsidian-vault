@@ -7,6 +7,11 @@ aliases: ["FB-P-01423"]
 alter: 58
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Fahrlehrerin, Teamchefin von Racing Neelville; Anger; Teamchefin"
+geburtstag: 1968-08-09
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+fuehrt: ["Racing Neelville"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Vereinsbuch_Motorsport", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

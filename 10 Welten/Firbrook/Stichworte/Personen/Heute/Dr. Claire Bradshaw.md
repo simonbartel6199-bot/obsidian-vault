@@ -7,6 +7,9 @@ aliases: ["Claire Bradshaw", "FB-P-00347"]
 alter: 52
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Hausärztin; Neustadt; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

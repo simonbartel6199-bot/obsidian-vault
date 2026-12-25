@@ -7,6 +7,9 @@ aliases: ["FB-P-00800"]
 alter: 30
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Leichtathletiktrainerin; An der Ategnatastraße"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

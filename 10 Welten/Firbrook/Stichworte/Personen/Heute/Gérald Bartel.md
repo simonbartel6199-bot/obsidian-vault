@@ -7,6 +7,14 @@ aliases: ["FB-P-01532"]
 alter: 78
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Bewohner des Pflegeheims; Versorgungszentrum und Pflegeheim"
+geburtstag: 1948-01-30
+ort: ["Feldrainweg 27a"]
+ort_art: "Wohnung"
+wohnort: ["Feldrainweg 27a"]
+kinder: ["[[Damien Bartel]]"]
+enkel: ["[[Simon Bartel]]", "[[Esme Bartel]]"]
+verwandt: ["[[Monique Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

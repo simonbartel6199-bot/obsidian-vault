@@ -7,6 +7,9 @@ aliases: ["FB-P-00852"]
 alter: 44
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Pflegerin im Krankenhaus; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

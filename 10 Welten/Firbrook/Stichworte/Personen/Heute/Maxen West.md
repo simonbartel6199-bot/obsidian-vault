@@ -7,6 +7,10 @@ aliases: ["FB-P-01122"]
 alter: 27
 viertel: []
 organisation: []
+rolle: "Kita im Westen, Fenchelweg 26; Erzieher in der Kita im Westen"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Westen"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

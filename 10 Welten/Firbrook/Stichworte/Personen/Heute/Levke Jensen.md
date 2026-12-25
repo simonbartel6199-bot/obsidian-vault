@@ -7,6 +7,9 @@ aliases: ["FB-P-00624"]
 alter: 29
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Kellnerin im Hotel am Markt; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

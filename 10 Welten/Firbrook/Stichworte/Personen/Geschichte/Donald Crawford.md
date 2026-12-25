@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00061"]
 zeit: "1944–1979 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "1979 gewonnen, 2:1 als Regionalligist gegen den NFL-Verein VfB Altenhafen, Siegtor Donald Crawford"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01332"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Bauer; Hof MacRae; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01566"]
 alter: 28
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Café La Brioche; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Café La Brioche"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

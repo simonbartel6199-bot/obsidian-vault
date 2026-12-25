@@ -7,6 +7,9 @@ aliases: ["FB-P-01130"]
 alter: 46
 viertel: []
 organisation: []
+rolle: "Solaranlagen und Batteriespeicher; Elektromeister mit Solarbetrieb"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

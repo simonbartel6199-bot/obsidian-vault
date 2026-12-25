@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00072"]
 zeit: "960–1020 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Er heißt Fionnán, ist der erste Christ im Tal, ein Mönch aus dem Westen, und er bleibt"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Natur-und-Klimaband", "Ortsnamenregister", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

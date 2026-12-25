@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00969"]
 zeit:
 organisation: []
+rolle: "Kommandant Muiris Ó Súilleabháin setzt für die Dorfwehr ein Haus aus Kalkstein und Backstein durch"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

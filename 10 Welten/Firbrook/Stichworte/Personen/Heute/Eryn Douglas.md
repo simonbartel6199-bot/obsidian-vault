@@ -7,6 +7,10 @@ aliases: ["FB-P-00386"]
 alter: 33
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Hebamme; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+kinder: ["[[Fiadh Douglas]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

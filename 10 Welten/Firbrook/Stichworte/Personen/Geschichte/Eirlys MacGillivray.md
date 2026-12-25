@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00066"]
 zeit: "1887–1887 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1887 · Der Mädchenchor: Eirlys MacGillivray, Lehrerin an der Klosterschule, gründet den Mädchenchor des Doms …"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

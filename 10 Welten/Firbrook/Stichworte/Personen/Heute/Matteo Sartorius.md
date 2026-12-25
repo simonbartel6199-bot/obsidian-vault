@@ -7,6 +7,11 @@ aliases: ["FB-P-00687"]
 alter: 35
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Schnitzerei Sartorius; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Schnitzerei Sartorius"]
+fuehrt: ["Schnitzerei Sartorius"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

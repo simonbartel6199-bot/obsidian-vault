@@ -7,6 +7,9 @@ aliases: ["FB-P-01157"]
 alter: 43
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Bezirksbeamtin für Gartenfeld und Fischerwiek"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

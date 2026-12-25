@@ -7,6 +7,10 @@ aliases: ["FB-P-01614"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "58"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
+team: ["Protheroe Motorsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00123"]
 zeit:
 organisation: []
+rolle: "Josce aus dem Haus des Néel antwortet, im Kessel könne man Käse und Ziegen ohnehin nicht unterscheiden"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

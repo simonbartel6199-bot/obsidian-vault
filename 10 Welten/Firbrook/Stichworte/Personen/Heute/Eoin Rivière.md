@@ -7,6 +7,9 @@ aliases: ["FB-P-01275"]
 alter: 67
 viertel: []
 organisation: []
+rolle: "Tankstelle auf dem Salzpass"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

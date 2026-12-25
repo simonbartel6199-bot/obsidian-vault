@@ -7,6 +7,9 @@ aliases: ["FB-P-00432"]
 alter: 36
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Rancher; Höfe; Ranch Ohse"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

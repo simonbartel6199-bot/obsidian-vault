@@ -7,6 +7,10 @@ aliases: ["FB-P-01486"]
 alter: 56
 viertel: []
 organisation: []
+rolle: "47"
+ort: ["[[Glenhaven]]"]
+ort_art: "Organisation"
+team: ["Blandovika Motorsport"]
 quelle: ["Buch_der_Menschen_Doerfer", "Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

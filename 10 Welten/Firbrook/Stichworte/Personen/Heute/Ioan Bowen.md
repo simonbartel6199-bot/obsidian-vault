@@ -7,6 +7,9 @@ aliases: ["FB-P-00520"]
 alter: 36
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Lokführer"
+ort: ["[[Bahnhof mit Bahnhofsplatz (Gartenfeld)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01623"]
 alter: 36
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Weinstube im Ratskeller; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Weinstube im Ratskeller"]
+fuehrt: ["Weinstube im Ratskeller"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

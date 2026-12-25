@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00154"]
 zeit: "1349–1909 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle und Kreuzgang"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Klosterbrunn", "Organisationsband_Stadtverwaltung", "Privates_Netz_Firbrook", "Projektblatt_Dialog_Firbrook", "Stimmenbuch_Firbrook", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Themenband_Kultur_und_Medien", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Klosterbrunn", "Viertelband_Neustadt", "Viertelband_Unterstadt", "Zahlenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

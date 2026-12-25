@@ -7,6 +7,9 @@ aliases: ["FB-P-00822"]
 alter: 68
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Vorsitzende des Grubenvereins; Vorsitz; Vorsitzende; Bergwerk; Grubenverein Candlewick"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine", "Oeffentliches_Netz", "Ortsband_Candlewick", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

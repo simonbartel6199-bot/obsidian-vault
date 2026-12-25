@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01283"]
 zeit: "1927–1927 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1926–1927 · Das Lichtspielhaus: Héctor Chauvin, Kaufmann aus dem Bahnhofsviertel …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

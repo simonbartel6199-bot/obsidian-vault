@@ -7,6 +7,10 @@ aliases: ["FB-P-00932"]
 alter: 52
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Freiwillige Feuerwehr Glenhaven]]"]
+rolle: "Gerätewart; Landmaschinen"
+geburtstag: 1974-03-24
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

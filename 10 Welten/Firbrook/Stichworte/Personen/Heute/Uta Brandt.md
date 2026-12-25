@@ -7,6 +7,9 @@ aliases: ["FB-P-00927"]
 alter: 59
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Verwaltungsangestellte in der Polizeiinspektion; Verwaltungsangestellte; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

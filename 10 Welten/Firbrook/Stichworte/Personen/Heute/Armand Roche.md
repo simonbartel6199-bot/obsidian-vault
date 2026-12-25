@@ -7,6 +7,10 @@ aliases: ["FB-P-01354"]
 alter: 74
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Altbauer; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Estelle Roche]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

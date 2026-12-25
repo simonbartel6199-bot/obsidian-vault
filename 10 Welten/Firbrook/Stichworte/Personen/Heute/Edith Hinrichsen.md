@@ -7,6 +7,9 @@ aliases: ["FB-P-00364"]
 alter: 79
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bewohnerin; Bunte Reihe"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

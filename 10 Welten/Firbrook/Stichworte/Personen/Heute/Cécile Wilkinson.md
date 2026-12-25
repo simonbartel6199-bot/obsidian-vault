@@ -7,6 +7,9 @@ aliases: ["FB-P-01085"]
 alter: 55
 viertel: []
 organisation: []
+rolle: "Küchenleiterin der Mensa"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00018"]
 zeit: "1506–1506 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Der Händler Ambroise und drei Helfer strecken es mit Pech und Tran und verkaufen es als echtes Steinöl über die Pässe"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

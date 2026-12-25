@@ -7,6 +7,9 @@ aliases: ["FB-P-01247"]
 alter: 54
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Strecke und Technik; Leiter Strecke und Technik; Leiter, Prokurist"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

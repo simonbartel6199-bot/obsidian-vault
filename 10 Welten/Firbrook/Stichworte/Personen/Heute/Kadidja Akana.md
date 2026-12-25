@@ -7,6 +7,9 @@ aliases: ["FB-P-01461"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "88"
+ort: ["außerhalb des Tals (Privatfahrer, Tarnmouth)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

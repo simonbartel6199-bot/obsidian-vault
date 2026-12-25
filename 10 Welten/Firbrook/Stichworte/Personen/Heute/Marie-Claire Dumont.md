@@ -7,6 +7,9 @@ aliases: ["FB-P-00671"]
 alter: 31
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau;"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00174"]
 zeit: "1236–1236 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Aelis, die Tochter des Waleran aus dem Haus des Néel, wird mit Segovesos verheiratet, einem Ritter aus dem Kessel"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

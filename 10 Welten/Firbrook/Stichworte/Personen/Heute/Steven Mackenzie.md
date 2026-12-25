@@ -7,6 +7,10 @@ aliases: ["FB-P-00867"]
 alter: 42
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Stadtwerke]]"]
+rolle: "Elektriker bei den Stadtwerken; Netze; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+kinder: ["[[Ella Mackenzie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

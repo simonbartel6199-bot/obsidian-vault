@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00003"]
 zeit:
 organisation: []
+rolle: "Über ihr steht ein Erker über zwei Geschosse mit dem Wappen des Abtes Ciarán: geviert …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Oertliches_Netz_Klosterbrunn", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

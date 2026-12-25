@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00160"]
 zeit: "1834–1834 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Jahr 1834 baut der Badearzt Osian Lovel an der Quelle das erste Badehaus mit Wannen, Trinkhalle und einem Garten"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

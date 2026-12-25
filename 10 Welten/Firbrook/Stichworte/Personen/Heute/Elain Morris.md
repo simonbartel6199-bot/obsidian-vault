@@ -7,6 +7,10 @@ aliases: ["FB-P-01390"]
 alter: 70
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Antiquarin und Altstadtführerin; Altstadtfreunde; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+fuehrt: ["Altstadtfreunde"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

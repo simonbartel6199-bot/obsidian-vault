@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00981"]
 zeit: "1983–1983 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Candlewick HC]]"]
+rolle: "Réjean Thibodeau (Stürmer, Kanada; 1983–1999), 512 Tore"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

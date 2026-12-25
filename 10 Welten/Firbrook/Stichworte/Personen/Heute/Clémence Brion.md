@@ -7,6 +7,10 @@ aliases: ["FB-P-00309"]
 alter: 28
 viertel: ["[[Neelville]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Lehrerin am MacCorquodale-Gymnasium; Gassen; Lehrerin am Gymnasium"
+geburtstag: 1998-03-22
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Bildung", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

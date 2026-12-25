@@ -7,6 +7,9 @@ aliases: ["FB-P-00776"]
 alter: 33
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Tourist-Information; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

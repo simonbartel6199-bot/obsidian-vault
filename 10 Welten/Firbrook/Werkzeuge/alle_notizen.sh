@@ -12,5 +12,6 @@ done
 echo "== planraeume.py (Räume der Grundrisspläne)"; python3 planraeume.py
 echo "== namen.py schreiben (Namensregister aus Vorrat und Weltdatenbank)"; python3 namen.py schreiben
 echo "== personen_ids.py abschluss"; python3 personen_ids.py abschluss
+echo "== eigenschaften.py (Ort, Arbeit, Familie, Geburtstag in die Personennotizen)"; python3 eigenschaften.py
 echo "== pruefen_personen.py"; python3 pruefen_personen.py | tail -8
 echo "== Grafiken"; sh Grafiken/alle_grafiken.sh

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Aubry", "FB-P-00064"]
 zeit: "1906–1908 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Bürgermeister Edmond Aubry will kein weiteres Hinterhaus, sondern ein Haus, das zeigt …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

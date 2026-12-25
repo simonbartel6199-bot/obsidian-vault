@@ -7,6 +7,10 @@ aliases: ["FB-P-01420"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "Teamchef"
+ort: ["außerhalb des Tals (Team mit Sitz in Port Lismore)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Écurie François"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

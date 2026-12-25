@@ -7,6 +7,9 @@ aliases: ["FB-P-00724"]
 alter: 45
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Führerin an der Burgruine; Amt; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

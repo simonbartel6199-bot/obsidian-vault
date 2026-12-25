@@ -7,6 +7,9 @@ aliases: ["FB-P-00647"]
 alter: 50
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; 20 Kämmerei"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

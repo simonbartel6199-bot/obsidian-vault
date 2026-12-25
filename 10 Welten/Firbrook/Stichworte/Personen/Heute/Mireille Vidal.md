@@ -7,6 +7,11 @@ aliases: ["FB-P-00713"]
 alter: 60
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Café und Restaurant am Anger; Betrieb; Café und Restaurant mit Gastgarten; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+arbeit: ["Café Vidal"]
+fuehrt: ["Café Vidal"]
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

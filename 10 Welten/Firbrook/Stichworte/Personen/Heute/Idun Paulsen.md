@@ -7,6 +7,9 @@ aliases: ["FB-P-00504"]
 alter: 9
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Schülerin; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

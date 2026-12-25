@@ -7,6 +7,9 @@ aliases: ["FB-P-00265"]
 alter: 61
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Postamt; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

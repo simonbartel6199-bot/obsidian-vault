@@ -7,6 +7,11 @@ aliases: ["FB-P-00286"]
 alter: 52
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Freiwillige Feuerwehr Candlewick]]"]
+rolle: "Amt und Betrieb; Wehrführer"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["Schmiede Strachan"]
+fuehrt: ["Schmiede Strachan"]
 quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

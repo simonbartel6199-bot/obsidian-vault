@@ -7,6 +7,9 @@ aliases: ["FB-P-00681"]
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Taxifahrer am Bahnhofsplatz; Vorsitz; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

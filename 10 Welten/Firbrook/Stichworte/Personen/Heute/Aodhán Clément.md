@@ -7,6 +7,9 @@ aliases: ["Geschäftsführer Aodhán Clément", "FB-P-01293"]
 alter: 52
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Geschäftsführer von Antenne Firwater; Leitung; sonntags 10–13 Uhr; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

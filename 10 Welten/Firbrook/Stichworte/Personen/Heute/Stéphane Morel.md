@@ -7,6 +7,9 @@ aliases: ["FB-P-00871"]
 alter: 50
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Kriminalbeamter; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

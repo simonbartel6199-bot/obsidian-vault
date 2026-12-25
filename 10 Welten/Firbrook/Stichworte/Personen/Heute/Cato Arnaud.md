@@ -7,6 +7,10 @@ aliases: ["FB-P-01374"]
 alter: 30
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Altenpfleger der Sozialstation; Altenpfleger"
+ort: ["[[Neustadt]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Neustadt]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

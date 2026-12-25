@@ -7,6 +7,9 @@ aliases: ["FB-P-01335"]
 alter: 60
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Schafhalter; Hof Dumont; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

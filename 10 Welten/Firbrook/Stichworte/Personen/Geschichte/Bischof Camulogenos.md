@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Camulogenos", "FB-P-00030"]
 zeit: "1248–1336 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Er heißt Camulogenos"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

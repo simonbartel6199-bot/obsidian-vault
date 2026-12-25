@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01291"]
 zeit: "1815–1815 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Geschichte"
 quelle: ["Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

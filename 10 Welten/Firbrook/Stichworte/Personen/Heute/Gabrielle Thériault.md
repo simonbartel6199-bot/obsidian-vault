@@ -7,6 +7,10 @@ aliases: ["FB-P-00438"]
 alter: 26
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Rechtsverteidigerin"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

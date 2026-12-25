@@ -7,6 +7,9 @@ aliases: ["FB-P-01036"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Leiter der Band der Freien evangelischen Gemeinde"
+ort: ["[[Kirche (Fischerwiek)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00982"]
 zeit: "1988–1988 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Candlewick HC]]"]
+rolle: "Bjarne Ekholm (Torhüter, Schweden; 1988–2004), 61 Shutouts"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

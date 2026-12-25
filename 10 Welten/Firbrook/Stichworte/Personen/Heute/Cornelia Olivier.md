@@ -7,6 +7,9 @@ aliases: ["FB-P-01034"]
 alter: 68
 viertel: []
 organisation: []
+rolle: "Organistin der Gärtnerkirche"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

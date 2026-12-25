@@ -7,6 +7,11 @@ aliases: ["FB-P-01626"]
 alter: 68
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pension Am Ring; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Pension Am Ring"]
+fuehrt: ["Pension Am Ring"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

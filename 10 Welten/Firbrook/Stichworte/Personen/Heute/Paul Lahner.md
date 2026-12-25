@@ -7,6 +7,9 @@ aliases: ["FB-P-00770"]
 alter: 42
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Hausbrauerei hinter der Lodge von Iain Doucet; Betrieb; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

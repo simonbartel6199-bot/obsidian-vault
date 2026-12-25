@@ -7,6 +7,9 @@ aliases: ["FB-P-00841"]
 alter: 39
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Zimmermann; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

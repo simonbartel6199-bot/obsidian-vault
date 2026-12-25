@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Moritasgos", "FB-P-00084"]
 zeit: "3500 v. Chr.–2027 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Almstreit: Vorland und Kessel streiten um die Weiden unterhalb der Quelle; Hirten werden erschlagen, Hütten verbrannt"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Terminkalender", "Terminregister", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00898"]
 alter: 42
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Hausmeister der Grundschule; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

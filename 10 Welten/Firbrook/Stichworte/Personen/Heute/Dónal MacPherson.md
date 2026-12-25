@@ -7,6 +7,14 @@ aliases: ["FB-P-01552"]
 alter: 60
 viertel: ["[[MacPherson-Hof]]"]
 organisation: []
+rolle: "Landwirt"
+geburtstag: 1966-07-01
+ort: ["[[MacPherson-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[MacPherson-Hof]]"]
+eltern: ["[[Hamish Ouellet]]"]
+kinder: ["[[Rhiannon MacPherson]]", "[[Cilian MacPherson]]"]
+verwandt: ["[[Nuala MacPherson]]", "[[Peadar MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

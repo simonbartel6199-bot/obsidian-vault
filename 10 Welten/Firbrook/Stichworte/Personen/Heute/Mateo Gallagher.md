@@ -7,6 +7,11 @@ aliases: ["FB-P-00682"]
 alter: 55
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberbrandmeister; Zugführer"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
+eltern: ["[[Patrick Gallagher]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

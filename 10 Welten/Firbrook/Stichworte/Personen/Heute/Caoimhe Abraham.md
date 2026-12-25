@@ -7,6 +7,10 @@ aliases: ["FB-P-01375"]
 alter: 26
 viertel: []
 organisation: []
+rolle: "Pflegefachfrau der Sozialstation; Pflegefachfrau"
+ort: ["[[Bahnhofsviertel (Gartenfeld)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Bahnhofsviertel (Gartenfeld)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

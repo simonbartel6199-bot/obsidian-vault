@@ -7,6 +7,10 @@ aliases: ["FB-P-00223"]
 alter: 34
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeisterin;"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

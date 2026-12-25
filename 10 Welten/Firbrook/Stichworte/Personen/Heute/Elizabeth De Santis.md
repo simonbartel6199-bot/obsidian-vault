@@ -7,6 +7,10 @@ aliases: ["FB-P-01438"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "8; Fahrer; Fahrerin, Startnummer 8, De Tomaso Pantera Gruppe 4"
+ort: ["außerhalb des Tals (Team mit Sitz in Val d'Orsenne)"]
+ort_art: "außerhalb des Tals"
+team: ["Écurie Val d'Orsenne Historique"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

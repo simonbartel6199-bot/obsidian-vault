@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00099"]
 zeit: "1274–1274 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Baumeister Gobannitios stammt aus einer Schmiedefamilie der Unterstadt"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Neustadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

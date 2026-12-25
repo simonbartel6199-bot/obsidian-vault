@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dumnorix", "FB-P-00078"]
 zeit: "1049–1049 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Streit um den verdreifachten Zoll"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

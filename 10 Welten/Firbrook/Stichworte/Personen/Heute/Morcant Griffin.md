@@ -7,6 +7,10 @@ aliases: ["FB-P-01415"]
 alter: 54
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Karosseriebauermeister, Teamchef von Firglen Racing; Main Street; Teamchef"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+fuehrt: ["Firglen Racing"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

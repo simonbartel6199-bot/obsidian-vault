@@ -7,6 +7,9 @@ aliases: ["FB-P-01076"]
 alter: 59
 viertel: []
 organisation: []
+rolle: "Direktorin des MacCorquodale-Gymnasiums"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

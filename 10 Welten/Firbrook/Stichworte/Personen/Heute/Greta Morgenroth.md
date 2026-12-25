@@ -7,6 +7,9 @@ aliases: ["FB-P-00470"]
 alter: 49
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2008, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

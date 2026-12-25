@@ -7,6 +7,9 @@ aliases: ["FB-P-00890"]
 alter: 63
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Kapellmeister des Kurorchesters; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

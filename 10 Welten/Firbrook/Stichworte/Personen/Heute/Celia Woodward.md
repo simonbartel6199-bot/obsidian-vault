@@ -7,6 +7,9 @@ aliases: ["FB-P-01216"]
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Wirtin der Crooked Lantern; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

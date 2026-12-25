@@ -7,6 +7,9 @@ aliases: ["FB-P-00708"]
 alter: 8
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Schülerin; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

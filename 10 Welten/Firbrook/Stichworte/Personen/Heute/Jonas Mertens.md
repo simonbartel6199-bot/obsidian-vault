@@ -7,6 +7,10 @@ aliases: ["FB-P-00555"]
 alter: 24
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Deutschland"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

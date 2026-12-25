@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Hauptmann Tudwal", "FB-P-01136"]
 zeit:
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Hauptmann Tudwal lässt die Tore schließen und hält mit der Stadtwache zwei Tage lang die Mauer …"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

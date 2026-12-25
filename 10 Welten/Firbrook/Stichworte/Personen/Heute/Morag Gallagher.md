@@ -7,6 +7,9 @@ aliases: ["FB-P-01369"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "Leiterin der Sozialstation St"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

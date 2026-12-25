@@ -7,6 +7,11 @@ aliases: ["FB-P-01100"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Kita Rhabarberweg, Rhabarberweg 5; Leiterin der Kita Rhabarberweg"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Rhabarberweg"]
+fuehrt: ["Kita Rhabarberweg"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

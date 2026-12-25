@@ -7,6 +7,9 @@ aliases: ["FB-P-01236"]
 alter: 53
 viertel: []
 organisation: []
+rolle: "Radiologie"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

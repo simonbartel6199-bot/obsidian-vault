@@ -7,6 +7,9 @@ aliases: ["FB-P-00454"]
 alter: 47
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Marktleiterin des Wiekmarkts; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

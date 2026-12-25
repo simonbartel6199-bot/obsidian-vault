@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Gwilyn", "FB-P-00144"]
 zeit: "1612–1612 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1612, Gwilyn in Madocs Gießhütte"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

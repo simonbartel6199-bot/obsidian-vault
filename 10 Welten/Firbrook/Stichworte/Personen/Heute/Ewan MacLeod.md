@@ -7,6 +7,10 @@ aliases: ["FB-P-00395"]
 alter: 15
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Sohn von Morag MacLeod"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+eltern: ["[[Morag MacLeod]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

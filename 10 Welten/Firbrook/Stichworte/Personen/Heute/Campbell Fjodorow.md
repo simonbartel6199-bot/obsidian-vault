@@ -7,6 +7,10 @@ aliases: ["FB-P-01493"]
 alter: 40
 viertel: []
 organisation: []
+rolle: "58"
+ort: ["außerhalb des Tals (Team mit Sitz in Ellingford)"]
+ort_art: "außerhalb des Tals"
+team: ["Ellingford GT4 Team"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

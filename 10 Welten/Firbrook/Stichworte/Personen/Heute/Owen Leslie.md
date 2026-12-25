@@ -7,6 +7,9 @@ aliases: ["FB-P-01035"]
 alter: 36
 viertel: []
 organisation: []
+rolle: "Organist der Feldkirche"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

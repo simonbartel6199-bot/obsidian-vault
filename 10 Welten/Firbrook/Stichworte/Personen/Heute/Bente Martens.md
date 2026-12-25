@@ -7,6 +7,9 @@ aliases: ["FB-P-00255"]
 alter: 42
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Pflegerin im Krankenhaus; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00390"]
 alter: 38
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Isla-Hochschule]]"]
+rolle: "Dozentin für Neues Testament an der Isla-Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

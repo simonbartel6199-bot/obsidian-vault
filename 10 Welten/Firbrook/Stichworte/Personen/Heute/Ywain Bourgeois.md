@@ -7,6 +7,9 @@ aliases: ["FB-P-01023"]
 alter: 70
 viertel: []
 organisation: []
+rolle: "Ältester, Vorsitz des Gemeinderats"
+ort: ["[[Neelville]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

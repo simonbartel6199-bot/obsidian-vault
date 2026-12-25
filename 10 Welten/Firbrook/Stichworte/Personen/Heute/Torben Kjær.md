@@ -7,6 +7,9 @@ aliases: ["FB-P-00916"]
 alter: 49
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Cheftrainer"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

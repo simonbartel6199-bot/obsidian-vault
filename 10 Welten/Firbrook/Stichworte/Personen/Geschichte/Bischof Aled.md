@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Aled", "FB-P-00029"]
 zeit: "1336–1748 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Bischof Aled will eine Kirche, die so leuchtet wie ihre Kuppel von außen"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

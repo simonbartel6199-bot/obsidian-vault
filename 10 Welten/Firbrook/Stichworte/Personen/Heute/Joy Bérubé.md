@@ -7,6 +7,11 @@ aliases: ["FB-P-01109"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Kita im Westen, Fenchelweg 26; Leiterin der Kita im Westen"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Westen"]
+fuehrt: ["Kita im Westen"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00948"]
 alter: 41
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Pfarrerin; Pfarrerin an der Kirche am Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Ortsband_Neelville", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

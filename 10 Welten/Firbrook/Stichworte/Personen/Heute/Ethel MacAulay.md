@@ -7,6 +7,8 @@ aliases: ["FB-P-01620"]
 gestorben: 2023
 viertel: []
 organisation: []
+rolle: "Großmutter mütterlicherseits; bei ihr wuchs er ab zwölf auf"
+enkel: ["[[Tristan Gallant]]"]
 quelle: ["Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,13 @@ aliases: ["FB-P-00207"]
 alter: 58
 viertel: ["[[MacPherson-Hof]]"]
 organisation: []
+rolle: "Käse und Weidefleisch; Bäuerin; Wochenmarkt"
+geburtstag: 1968-10-28
+ort: ["[[MacPherson-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[MacPherson-Hof]]"]
+eltern: ["[[Peadar MacPherson]]", "[[Nuala MacPherson]]"]
+kinder: ["[[Rhiannon MacPherson]]", "[[Cilian MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

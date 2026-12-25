@@ -7,6 +7,9 @@ aliases: ["FB-P-01142"]
 alter: 53
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Erster Polizeihauptkommissar, Stellvertreter und Leiter der Führungsgruppe"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01080"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "Lehrerin für Deutsch an der Realschule"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

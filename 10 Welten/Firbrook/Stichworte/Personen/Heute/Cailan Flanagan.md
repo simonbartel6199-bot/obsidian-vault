@@ -7,6 +7,9 @@ aliases: ["FB-P-01223"]
 alter: 43
 viertel: []
 organisation: []
+rolle: "Allgemein- und Unfallchirurgie"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

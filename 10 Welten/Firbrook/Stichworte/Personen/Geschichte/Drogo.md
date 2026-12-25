@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Drogo le Noir", "FB-P-00062"]
 zeit: "1261–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Der Raubritter vom Salzpass: Der Raubritter Drogo le Noir überfällt vom Schwarzen Turm am Salzpass aus Reisende und …"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

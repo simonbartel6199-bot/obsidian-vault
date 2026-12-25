@@ -7,6 +7,10 @@ aliases: ["FB-P-01120"]
 alter: 44
 viertel: []
 organisation: []
+rolle: "Kita Äschenweg, Äschenweg 28; Hausmeister der Kita Äschenweg"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Äschenweg"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

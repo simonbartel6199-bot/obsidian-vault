@@ -7,6 +7,9 @@ aliases: ["FB-P-01095"]
 alter: 36
 viertel: []
 organisation: []
+rolle: "Lehrer für Geige"
+ort: ["[[Musikschule (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

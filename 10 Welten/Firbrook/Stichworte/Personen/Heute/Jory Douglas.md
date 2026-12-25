@@ -7,6 +7,9 @@ aliases: ["FB-P-01040"]
 alter: 58
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Leitung des kaufmännischen Bereichs und Stellvertretung der Geschäftsführung; Kaufmännischer Bereich"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

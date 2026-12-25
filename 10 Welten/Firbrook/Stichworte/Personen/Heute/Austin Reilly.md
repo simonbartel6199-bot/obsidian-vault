@@ -7,6 +7,10 @@ aliases: ["FB-P-00243"]
 alter: 25
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Flügel, 2"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00266"]
 alter: 43
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Stadtwerke]]"]
+rolle: "Elektriker bei den Stadtwerken; Netze; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+kinder: ["[[Ailbhe Rowe]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Organisationsband_Stadtwerke", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

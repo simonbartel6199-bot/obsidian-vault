@@ -7,6 +7,14 @@ aliases: ["FB-P-01556"]
 alter: 26
 viertel: ["[[MacPherson-Hof]]"]
 organisation: []
+rolle: "Landwirt; MacPherson-Hof, Weidehof"
+geburtstag: 2000-10-09
+ort: ["[[MacPherson-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[MacPherson-Hof]]"]
+eltern: ["[[Alison MacPherson]]", "[[Dónal MacPherson]]"]
+partner: ["[[Éléonore Lecomte]]"]
+grosseltern: ["[[Peadar MacPherson]]", "[[Nuala MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Cilian_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

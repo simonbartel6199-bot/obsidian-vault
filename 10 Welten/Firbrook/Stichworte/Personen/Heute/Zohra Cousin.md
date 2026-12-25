@@ -7,6 +7,10 @@ aliases: ["FB-P-01414"]
 alter: 17
 viertel: []
 organisation: []
+rolle: "4; Fahrer; Fahrerin, Startnummer 4"
+ort: ["außerhalb des Tals (Team mit Sitz in Saint-Aldric)"]
+ort_art: "außerhalb des Tals"
+team: ["Écurie De Backer"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

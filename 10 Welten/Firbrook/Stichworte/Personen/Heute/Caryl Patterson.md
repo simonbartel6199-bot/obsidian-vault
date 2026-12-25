@@ -7,6 +7,11 @@ aliases: ["Käsermeisterin Caryl Patterson", "FB-P-01268"]
 alter: 57
 viertel: []
 organisation: []
+rolle: "Käsermeisterin der Molkerei der Höfe; Betrieb und Verband"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Molkerei der Höfe"]
+fuehrt: ["Molkerei der Höfe"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

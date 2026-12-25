@@ -7,6 +7,11 @@ aliases: ["FB-P-01261"]
 alter: 54
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Goldschmiede Beaton; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Goldschmiede Beaton"]
+fuehrt: ["Goldschmiede Beaton"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

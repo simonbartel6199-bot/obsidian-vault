@@ -7,6 +7,10 @@ aliases: ["FB-P-01372"]
 alter: 39
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Leiterin Ambulante Pflege und Hausnotruf der Malteser; Malteser Ambulante Pflege und Hausnotruf"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Fischerwiek]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

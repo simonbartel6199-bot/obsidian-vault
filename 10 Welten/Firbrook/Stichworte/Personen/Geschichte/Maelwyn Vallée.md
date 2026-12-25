@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01069"]
 zeit: "1952–1952 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
+rolle: "Dann übernehmen die Werke die Abfuhr und beauftragen den 26-jährigen Fuhrhalter Maelwyn Vallée …"
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

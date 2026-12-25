@@ -7,6 +7,10 @@ aliases: ["FB-P-00893"]
 alter: 20
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "aus Klosterbrunn"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

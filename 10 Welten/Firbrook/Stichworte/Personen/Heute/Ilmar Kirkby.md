@@ -7,6 +7,9 @@ aliases: ["FB-P-00511"]
 alter: 23
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Isla-Hochschule]]"]
+rolle: "Student der Theologie; Kloster und Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

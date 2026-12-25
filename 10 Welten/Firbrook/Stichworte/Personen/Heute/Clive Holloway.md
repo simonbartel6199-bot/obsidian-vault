@@ -7,6 +7,9 @@ aliases: ["FB-P-00307"]
 alter: 60
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; Erster Beigeordneter, Dezernat II, allgemeiner Vertreter; Erster Beigeordneter, Dezernat II; Erster Beigeordneter"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

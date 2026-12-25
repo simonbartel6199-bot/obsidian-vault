@@ -7,6 +7,10 @@ aliases: ["FB-P-00293"]
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Café am Steg; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Café am Steg"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

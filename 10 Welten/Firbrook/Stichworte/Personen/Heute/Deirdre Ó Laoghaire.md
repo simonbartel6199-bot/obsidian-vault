@@ -7,6 +7,9 @@ aliases: ["FB-P-00334"]
 alter: 82
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Altbäuerin; Eigentum; Höfe"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01432"]
 alter: 45
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Lehrer für Geschichte; Gassen; 56; Fahrer; Fahrer, Startnummer 56, Porsche 911 2.0"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+team: ["Abteilung historische Fahrzeuge des Automobilclubs Salzpass"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

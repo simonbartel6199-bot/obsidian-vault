@@ -7,6 +7,10 @@ aliases: ["FB-P-01364"]
 alter: 45
 viertel: ["[[Eaglerock-Alm (Gebirge)]]"]
 organisation: []
+rolle: "Hirte auf der Eaglerock-Alm; Eaglerock-Alm; Hirte"
+ort: ["[[Eaglerock-Alm (Gebirge)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Eaglerock-Alm (Gebirge)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

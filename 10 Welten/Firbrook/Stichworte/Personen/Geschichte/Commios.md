@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00052"]
 zeit: "1219–1219 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Jahr 1219 gewinnt der Käse aus dem Vorland, und Commios, ein Ritter aus dem Kessel, erklärt öffentlich …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

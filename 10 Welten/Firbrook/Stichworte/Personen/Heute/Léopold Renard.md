@@ -7,6 +7,11 @@ aliases: ["FB-P-01631"]
 alter: 73
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pension Zur Lände; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Pension Zur Lände"]
+fuehrt: ["Pension Zur Lände"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00054"]
 zeit: "1889–1889 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Ingenieur Cyril Marmion baut sie neu, passend zu den Häusern der Diviciacosstraße, in Backstein und Haustein"
 quelle: ["Gebaeudefuehrer", "Themenband_Infrastruktur"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

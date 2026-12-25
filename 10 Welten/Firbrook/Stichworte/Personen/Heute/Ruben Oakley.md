@@ -7,6 +7,10 @@ aliases: ["FB-P-00819"]
 alter: 38
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "stellvertretende Leitung Rettungsdienst; stellvertretende Leitung Rettungsdienst"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

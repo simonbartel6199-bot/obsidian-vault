@@ -7,6 +7,9 @@ aliases: ["FB-P-00437"]
 alter: 38
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Lehrerin an einer Grundschule in der Stadt; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

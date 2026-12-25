@@ -7,6 +7,9 @@ aliases: ["FB-P-00279"]
 alter: 76
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Musikerin; 15; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

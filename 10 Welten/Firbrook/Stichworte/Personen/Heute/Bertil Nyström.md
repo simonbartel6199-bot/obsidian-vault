@@ -7,6 +7,10 @@ aliases: ["FB-P-00258"]
 alter: 77
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Schwiegervater von Kaja Nyström, Oberlöschmeister a"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+verwandt: ["[[Kaja Nyström]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

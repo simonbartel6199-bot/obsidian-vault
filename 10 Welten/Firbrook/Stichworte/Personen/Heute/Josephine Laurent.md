@@ -7,6 +7,11 @@ aliases: ["FB-P-01561"]
 alter: 19
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Auszubildende zur Medizinischen Fachangestellten; Versorgungszentrum und Pflegeheim"
+geburtstag: 2007-04-11
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+arbeit: ["Praxis Dr. Côté"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

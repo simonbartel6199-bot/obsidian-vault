@@ -7,6 +7,9 @@ aliases: ["FB-P-00523"]
 alter: 29
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Turmcafé; Burg und Burgweg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

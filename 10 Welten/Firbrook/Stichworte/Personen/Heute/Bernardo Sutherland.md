@@ -7,6 +7,9 @@ aliases: ["FB-P-01212"]
 alter: 60
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Einsatzleiter"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

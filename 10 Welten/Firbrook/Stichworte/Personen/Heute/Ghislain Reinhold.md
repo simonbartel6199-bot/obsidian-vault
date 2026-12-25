@@ -7,6 +7,10 @@ aliases: ["FB-P-01388"]
 alter: 64
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bergführer; Bergwald; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+fuehrt: ["Bergwald"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

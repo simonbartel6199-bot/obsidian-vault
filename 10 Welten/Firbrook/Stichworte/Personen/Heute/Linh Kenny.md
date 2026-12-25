@@ -7,6 +7,9 @@ aliases: ["FB-P-01274"]
 alter: 49
 viertel: []
 organisation: []
+rolle: "Tankstelle Ategnatastraße"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

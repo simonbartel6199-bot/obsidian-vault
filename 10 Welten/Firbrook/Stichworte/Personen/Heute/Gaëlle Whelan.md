@@ -7,6 +7,11 @@ aliases: ["FB-P-01097"]
 alter: 33
 viertel: []
 organisation: []
+rolle: "Kita Sonnenblumenstraße, Sonnenblumenstraße 54; Leiterin der Kita Sonnenblumenstraße"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Sonnenblumenstraße"]
+fuehrt: ["Kita Sonnenblumenstraße"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Declan", "FB-P-00004"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Noch im selben Frühjahr öffnet Abt Declan die Klosterstube: Jeden Mittag gibt es Suppe und Brot, für jeden, der kommt …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00796"]
 alter: 45
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Stadtwerke]]"]
+rolle: "Hauptbrandmeister; Erzeugung; stellvertretender Wehrleiter"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+verwandt: ["[[Femi Okafor]]"]
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke", "Personenband_Feuerwehr", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00957"]
 alter: 20
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Kellner im Café; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

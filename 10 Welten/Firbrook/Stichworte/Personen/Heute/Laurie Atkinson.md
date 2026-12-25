@@ -7,6 +7,9 @@ aliases: ["FB-P-00613"]
 alter: 33
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Friseur; Eannaplatz und Feldkirche"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

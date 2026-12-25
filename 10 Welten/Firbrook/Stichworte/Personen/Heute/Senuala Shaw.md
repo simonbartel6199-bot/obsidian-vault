@@ -7,6 +7,9 @@ aliases: ["FB-P-01250"]
 alter: 46
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Clubhaus; Küchenchefin im Clubhaus; Küchenchefin"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

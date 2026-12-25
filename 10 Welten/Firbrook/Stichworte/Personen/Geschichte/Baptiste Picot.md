@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00023"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Der Kornhändler Baptiste Picot hat seinen Speicher am Mühlkanal voll, aber er verkauft nicht"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00946"]
 alter: 29
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Mittelstürmerin"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

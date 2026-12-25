@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01186"]
 zeit: "1962–1962 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+rolle: "1962 · Pistendienst und Raupe"
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

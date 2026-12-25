@@ -7,6 +7,9 @@ aliases: ["FB-P-00826"]
 alter: 32
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Hebamme; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

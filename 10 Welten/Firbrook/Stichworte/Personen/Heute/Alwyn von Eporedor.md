@@ -7,6 +7,9 @@ aliases: ["FB-P-01591"]
 alter: 64
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Burgherr und Vorsitzender der Stiftung"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

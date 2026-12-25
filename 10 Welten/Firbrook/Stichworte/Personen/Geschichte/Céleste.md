@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00055"]
 zeit: "1712–1748 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Die Fresken malt Céleste, die Tochter eines Vergolders aus einer alten Familie der Stadt"
 quelle: ["Bauwerksbuch_Burg", "Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

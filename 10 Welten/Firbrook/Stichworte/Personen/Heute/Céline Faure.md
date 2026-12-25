@@ -7,6 +7,9 @@ aliases: ["FB-P-00321"]
 alter: 47
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Gemeindesekretärin im Rathaus; Amt; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

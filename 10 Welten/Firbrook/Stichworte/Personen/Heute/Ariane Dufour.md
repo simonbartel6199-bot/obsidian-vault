@@ -7,6 +7,10 @@ aliases: ["FB-P-01555"]
 alter: 23
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Lokführerin; Rhiannon, Cilian; Am Bahnhof"
+geburtstag: 2003-02-12
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Gartenfeld", "Vollprofil_Rhiannon_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

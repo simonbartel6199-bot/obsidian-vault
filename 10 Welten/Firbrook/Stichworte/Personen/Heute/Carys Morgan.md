@@ -7,6 +7,9 @@ aliases: ["FB-P-00290"]
 alter: 40
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "51 Jugendamt"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

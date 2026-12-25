@@ -7,6 +7,9 @@ aliases: ["FB-P-01600"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "Renningenieur #87; Renningenieur der Startnummer 87"
+ort: ["Außengebiet Ost"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

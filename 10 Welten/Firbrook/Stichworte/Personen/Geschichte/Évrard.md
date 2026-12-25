@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00193"]
 zeit: "1715–1748 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Kanzel (1731, Évrard): am Hauptpfeiler bei x 45,6 auf der Nordseite, zum Mitteljoch"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

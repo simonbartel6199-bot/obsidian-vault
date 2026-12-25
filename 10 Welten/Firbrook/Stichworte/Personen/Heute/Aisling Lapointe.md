@@ -7,6 +7,9 @@ aliases: ["FB-P-00201"]
 alter: 49
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Mandat und Betrieb; Verwaltung; Leiterin; Ortsbürgermeisterin"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Rennstrecke", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

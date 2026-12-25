@@ -7,6 +7,9 @@ aliases: ["FB-P-00881"]
 alter: 28
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeister; seit 2018, 8 Jahre, AL·EX 019, Löschmeister, Truppführer, Absturzsicherung, Drohnenpilot, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01410"]
 alter: 17
 viertel: []
 organisation: []
+rolle: "21; Fahrer; Fahrer, Startnummer 21"
+ort: ["außerhalb des Tals (Team mit Sitz in Halbrook)"]
+ort_art: "außerhalb des Tals"
+team: ["Takahashi Motorsport"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

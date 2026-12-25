@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00065"]
 zeit: "1763–1763 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Erste Rektorin ist Professorin Eilidh MacFie, eine Nachfahrin aus Islas Familie"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

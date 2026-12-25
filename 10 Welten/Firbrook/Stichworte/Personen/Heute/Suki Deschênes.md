@@ -7,6 +7,9 @@ aliases: ["FB-P-01244"]
 alter: 54
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Kasse; Kassiererin an der Mittelstation"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

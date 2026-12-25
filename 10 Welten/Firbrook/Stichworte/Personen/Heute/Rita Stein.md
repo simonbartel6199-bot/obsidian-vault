@@ -7,6 +7,10 @@ aliases: ["FB-P-01466"]
 alter: 56
 viertel: []
 organisation: []
+rolle: "3"
+ort: ["außerhalb des Tals (Team mit Sitz in Stonehaven)"]
+ort_art: "außerhalb des Tals"
+team: ["Stonehaven GT"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

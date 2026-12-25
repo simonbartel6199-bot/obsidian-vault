@@ -7,6 +7,10 @@ aliases: ["FB-P-00310"]
 alter: 28
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberfeuerwehrfrau;"
+geburtstag: 1998-09-01
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

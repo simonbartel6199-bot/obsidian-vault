@@ -7,6 +7,10 @@ aliases: ["FB-P-01376"]
 alter: 56
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pflegedienstleitung der Diakoniestation; Pflegedienstleitung"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01238"]
 alter: 52
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Pistenchef; Pisten"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

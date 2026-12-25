@@ -7,6 +7,9 @@ aliases: ["FB-P-00543"]
 alter: 29
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Lehrer für Geschichte am MacCorquodale-Gymnasium; Lehrer für Geschichte am Gymnasium; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

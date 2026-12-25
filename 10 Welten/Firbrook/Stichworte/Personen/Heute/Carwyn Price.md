@@ -7,6 +7,9 @@ aliases: ["FB-P-00289"]
 alter: 55
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; Denkmal und Kulturgut; 63 Bauordnung und Denkmalschutz; 63 Bauordnung und Denkmalschutz"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Feuerwehr", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

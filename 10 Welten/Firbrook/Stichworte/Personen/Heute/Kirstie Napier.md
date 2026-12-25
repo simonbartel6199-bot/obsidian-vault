@@ -7,6 +7,9 @@ aliases: ["FB-P-00589"]
 alter: 57
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "33 Bürgerbüro und 34 Standesamt"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

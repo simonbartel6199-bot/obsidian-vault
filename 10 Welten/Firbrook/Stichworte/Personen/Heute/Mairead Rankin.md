@@ -7,6 +7,10 @@ aliases: ["FB-P-00650"]
 alter: 46
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Wachleitung; Wachleitung"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

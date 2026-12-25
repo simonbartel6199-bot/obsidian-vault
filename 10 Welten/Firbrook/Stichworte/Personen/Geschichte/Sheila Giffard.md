@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00976"]
 zeit:
 organisation: []
+rolle: "Die junge Lehrerin Sheila Giffard sammelt Unterschriften in den Gassen, und der Abriss wird gestoppt"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01094"]
 alter: 56
 viertel: []
 organisation: []
+rolle: "Leiterin der Musikschule"
+ort: ["[[Musikschule (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

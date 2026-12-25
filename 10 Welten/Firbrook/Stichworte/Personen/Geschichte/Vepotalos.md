@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00189"]
 zeit: "1248–1259 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Baumeister Vepotalos hat Kathedralen im Westen gesehen und zeichnet eine Kirche …"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

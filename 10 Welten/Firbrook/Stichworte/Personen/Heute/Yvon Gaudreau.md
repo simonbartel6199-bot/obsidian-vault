@@ -5,6 +5,7 @@ id: FB-P-00983
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00983"]
 zeit: "1979–2019 (Jahreszahlen in den Fundstellen)"
+rolle: "Yvon Gaudreau"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

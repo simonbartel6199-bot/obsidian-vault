@@ -7,6 +7,10 @@ aliases: ["FB-P-01480"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "71"
+ort: ["außerhalb des Tals (Team mit Sitz in Port Lismore)"]
+ort_art: "außerhalb des Tals"
+team: ["Port Lismore Racing"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

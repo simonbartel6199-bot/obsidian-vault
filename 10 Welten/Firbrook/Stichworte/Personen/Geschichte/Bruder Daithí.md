@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Daithí", "FB-P-01175"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Bruder Daithí geht mit zwei Maultieren zwischen den Fronten hinauf und trägt die Verwundeten beider Seiten ins Hospiz …"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

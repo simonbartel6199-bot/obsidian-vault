@@ -7,6 +7,10 @@ aliases: ["FB-P-00954"]
 alter: 24
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeisterin;"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

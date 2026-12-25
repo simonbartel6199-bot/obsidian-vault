@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00076"]
 zeit: "1938–1938 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Im Jahr 1938 baut der Ingenieur Friedrich Lindemann eine Seilbahn auf den breitesten Gipfel über der Stadt …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergbahnen", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

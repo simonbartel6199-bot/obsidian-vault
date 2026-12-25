@@ -7,6 +7,9 @@ aliases: ["FB-P-01014"]
 alter: 55
 viertel: []
 organisation: []
+rolle: "Domkapellmeister"
+ort: ["[[Kathedrale St. Nikolaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

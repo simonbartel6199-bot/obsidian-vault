@@ -7,6 +7,9 @@ aliases: ["FB-P-00988"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

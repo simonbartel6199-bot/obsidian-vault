@@ -7,6 +7,9 @@ aliases: ["FB-P-01207"]
 alter: 29
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Drohne"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

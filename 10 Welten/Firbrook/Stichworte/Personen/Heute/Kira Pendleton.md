@@ -7,6 +7,12 @@ aliases: ["FB-P-00588"]
 alter: 29
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Blumen Pendleton; Krankenhaus und Mönchsufer"
+geburtstag: 1997-05-06
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+arbeit: ["Blumen Pendleton"]
+fuehrt: ["Blumen Pendleton"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

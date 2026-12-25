@@ -7,6 +7,9 @@ aliases: ["FB-P-01571"]
 alter: 46
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["[[Lager 9 (Gartenfeld)]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

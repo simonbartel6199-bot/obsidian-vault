@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00130"]
 zeit:
 organisation: []
+rolle: "Der Brennmeister Lewis Hrafnsson löscht das Feuer unter dem letzten Kessel selbst"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

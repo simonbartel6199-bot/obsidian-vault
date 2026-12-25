@@ -7,6 +7,9 @@ aliases: ["FB-P-01252"]
 alter: 38
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Elektrik und Zeitnahme"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00894"]
 alter: 30
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau; seit 2019, 7 Jahre, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

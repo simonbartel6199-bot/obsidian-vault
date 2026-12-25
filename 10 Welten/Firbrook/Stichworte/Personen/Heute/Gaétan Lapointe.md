@@ -7,6 +7,9 @@ aliases: ["FB-P-00445"]
 alter: 64
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Straßenbahn; Betriebsleiter Straßenbahn"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

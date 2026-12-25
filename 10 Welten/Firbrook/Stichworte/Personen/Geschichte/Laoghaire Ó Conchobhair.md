@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00966"]
 zeit:
 organisation: []
+rolle: "Kommandant Laoghaire Ó Conchobhair baut ihr ein Haus am Anger in der Art der Höfe ringsum"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

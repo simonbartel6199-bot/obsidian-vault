@@ -7,6 +7,11 @@ aliases: ["FB-P-01594"]
 alter: 30
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Inhaber und Koch des Imbiss Ieuans"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Imbiss Ieuans"]
+fuehrt: ["Imbiss Ieuans"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01627"]
 alter: 38
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pension Zum Kandelaber; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Pension Zum Kandelaber"]
+fuehrt: ["Pension Zum Kandelaber"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

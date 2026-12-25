@@ -7,6 +7,9 @@ aliases: ["FB-P-00272"]
 alter: 48
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Abtei St. Johannes]]"]
+rolle: "Braumeister; Kloster und Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

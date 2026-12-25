@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00186"]
 zeit: "1388–1388 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Turold aus dem Haus des Néel hat nicht vergessen, dass seine Familie einmal nach der Burg greifen wollte"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Hector", "FB-P-00043"]
 zeit: "1612–1622 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Bürgermeister Hector, Kaufmann aus einer alten normannischen Familie, will, dass man auch den Bürgern ansieht …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

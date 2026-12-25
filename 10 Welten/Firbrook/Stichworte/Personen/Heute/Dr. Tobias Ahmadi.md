@@ -7,6 +7,9 @@ aliases: ["Tobias Ahmadi", "FB-P-00353"]
 alter: 44
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "stellvertretende Ärztliche Leitung; stellvertretende Ärztliche Leitung"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

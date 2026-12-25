@@ -7,6 +7,9 @@ aliases: ["FB-P-01273"]
 alter: 39
 viertel: []
 organisation: []
+rolle: "Tankstelle Sveinssonstraße"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01158"]
 alter: 47
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Kriminalhauptkommissar, Spurensicherung"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00167"]
 zeit: "1866–1866 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Rhoslyn MacIain, Witwe eines Kaufmanns, sammelt Unterschriften und Geld, und die Mauer bleibt"
 quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

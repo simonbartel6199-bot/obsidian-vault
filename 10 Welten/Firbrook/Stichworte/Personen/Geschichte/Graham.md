@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Bürgermeister Graham", "FB-P-00101"]
 zeit: "1724–1730 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]", "[[Stadtverwaltung Firbrook]]"]
+rolle: "Im Jahr 1724 kauft ihm Bürgermeister Graham im Namen der Stadt den Zoll an beiden Pässen vollständig ab"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Organisationsband_Stadtverwaltung", "Starterfelder", "Themenband_Kitas"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

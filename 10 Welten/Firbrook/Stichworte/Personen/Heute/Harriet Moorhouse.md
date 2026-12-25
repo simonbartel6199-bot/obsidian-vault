@@ -7,6 +7,11 @@ aliases: ["FB-P-00484"]
 alter: 34
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Café am Park; Justine (Lehrmeisterin), Simon (am Weg), Esme (am Weg); Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+arbeit: ["Café am Park"]
+fuehrt: ["Café am Park"]
 quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

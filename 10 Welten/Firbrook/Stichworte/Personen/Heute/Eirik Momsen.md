@@ -7,6 +7,9 @@ aliases: ["FB-P-00370"]
 alter: 42
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Pastor der Freien evangelischen Gemeinde; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kirchen_und_Glaube", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01073"]
 alter: 60
 viertel: []
 organisation: []
+rolle: "Rektorin der Grundschule Klosterbrunn"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00709"]
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bewohner über der Metzgerei; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

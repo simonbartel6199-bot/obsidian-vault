@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00183"]
 zeit:
 organisation: []
+rolle: "Tasgetios, ein Ritter aus dem Kessel, behält ihn: Was auf seinem Land weidet, gehöre ihm"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

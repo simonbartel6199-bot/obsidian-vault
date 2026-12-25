@@ -7,6 +7,9 @@ aliases: ["FB-P-01380"]
 alter: 25
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Pflegefachmann beim Pflegedienst Arsenault; Hang; Pflegefachmann"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

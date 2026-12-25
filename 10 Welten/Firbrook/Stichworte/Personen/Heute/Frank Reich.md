@@ -7,6 +7,11 @@ aliases: ["FB-P-00431"]
 alter: 36
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Hotel Portal; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Hotel Portal"]
+fuehrt: ["Hotel Portal"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

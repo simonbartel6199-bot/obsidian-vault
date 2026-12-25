@@ -7,6 +7,9 @@ aliases: ["FB-P-01289"]
 alter: 60
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Leiter der Stadtbibliothek; Leitung; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

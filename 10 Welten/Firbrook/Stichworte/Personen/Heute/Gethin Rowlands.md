@@ -7,6 +7,11 @@ aliases: ["FB-P-00455"]
 alter: 58
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Mandat und Betrieb; Ortsbürgermeister"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["Schreinerei Rowlands"]
+fuehrt: ["Schreinerei Rowlands"]
 quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

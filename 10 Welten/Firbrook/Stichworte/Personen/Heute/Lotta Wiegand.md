@@ -7,6 +7,10 @@ aliases: ["FB-P-00634"]
 alter: 5
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Kitakind; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Lorenz Wiegand]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

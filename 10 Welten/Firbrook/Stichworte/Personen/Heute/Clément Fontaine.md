@@ -7,6 +7,11 @@ aliases: ["FB-P-00312"]
 alter: 37
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Bäckerei Fontaine; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Bäckerei Fontaine"]
+fuehrt: ["Bäckerei Fontaine"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

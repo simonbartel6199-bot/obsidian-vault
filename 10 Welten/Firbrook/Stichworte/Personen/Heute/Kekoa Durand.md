@@ -7,6 +7,10 @@ aliases: ["FB-P-01425"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "Teamchef"
+ort: ["außerhalb des Tals (Team mit Sitz in Fort Bellamy)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Durand Cup Racing"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

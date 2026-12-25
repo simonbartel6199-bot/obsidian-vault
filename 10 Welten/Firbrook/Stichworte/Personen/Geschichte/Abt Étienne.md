@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Étienne", "FB-P-00008"]
 zeit: "1480–1530 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Abt Étienne, Sohn einer alten normannischen Familie, will das nicht länger hinnehmen"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

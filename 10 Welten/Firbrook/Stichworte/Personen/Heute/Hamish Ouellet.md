@@ -7,6 +7,10 @@ aliases: ["FB-P-01323"]
 alter: 81
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Leserbriefschreiber; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Dónal MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

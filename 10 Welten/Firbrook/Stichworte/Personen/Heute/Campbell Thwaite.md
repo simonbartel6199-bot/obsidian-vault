@@ -7,6 +7,9 @@ aliases: ["FB-P-01084"]
 alter: 44
 viertel: []
 organisation: []
+rolle: "Schulsozialarbeiter an der Realschule"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

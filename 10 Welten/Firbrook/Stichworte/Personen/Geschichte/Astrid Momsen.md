@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00022"]
 zeit: "1931–1931 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrook HK]]"]
+rolle: "1931 von der Sportlehrerin Astrid Momsen als Fischerwiek Håndboldklub, im Gasthaus Zum Netz"
 quelle: ["Themenband_Vereine_und_Sport", "Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

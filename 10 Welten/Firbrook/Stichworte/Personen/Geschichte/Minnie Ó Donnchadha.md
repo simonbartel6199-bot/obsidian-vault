@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00148"]
 zeit: "1879–1879 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Maeve Ó Donnchadha (51), Tante-Emma-Laden — Urenkelin der Krämerin Minnie Ó Donnchadha, die den Laden 1879 eröffnete"
 quelle: ["Buch_der_Menschen_Doerfer", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

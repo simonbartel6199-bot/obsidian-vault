@@ -7,6 +7,9 @@ aliases: ["FB-P-00737"]
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Zeitungs- und Tabakladen im Grand Hôtel; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00219"]
 alter: 30
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Erzieherin in der Kita; Kita im Fachwerk, Atepomarosstraße 44; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

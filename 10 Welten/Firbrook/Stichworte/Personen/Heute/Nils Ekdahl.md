@@ -7,6 +7,10 @@ aliases: ["FB-P-00739"]
 alter: 28
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Schweden"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

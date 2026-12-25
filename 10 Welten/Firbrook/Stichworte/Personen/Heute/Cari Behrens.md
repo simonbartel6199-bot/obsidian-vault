@@ -7,6 +7,9 @@ aliases: ["FB-P-01029"]
 alter: 60
 viertel: []
 organisation: []
+rolle: "Älteste, Vorsitz der Gemeindeleitung"
+ort: ["[[Kirche (Fischerwiek)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

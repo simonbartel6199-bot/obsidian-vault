@@ -7,6 +7,9 @@ aliases: ["FB-P-00568"]
 alter: 19
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Lehrling in der Bäckerei; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

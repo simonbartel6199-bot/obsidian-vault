@@ -7,6 +7,10 @@ aliases: ["FB-P-00567"]
 alter: 50
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberbrandmeisterin; Wachleiterin Nordwest"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
+verwandt: ["[[Bertil Nyström]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

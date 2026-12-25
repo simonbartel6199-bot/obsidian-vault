@@ -7,6 +7,12 @@ aliases: ["FB-P-00553"]
 alter: 60
 viertel: ["[[Boudreau-Hof]]"]
 organisation: []
+rolle: "Alte Kartoffelsorten; Bäuerin; Wochenmarkt"
+ort: ["[[Boudreau-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Boudreau-Hof]]"]
+eltern: ["[[Berthe Fréchette]]"]
+partner: ["[[Yves Boudreau]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

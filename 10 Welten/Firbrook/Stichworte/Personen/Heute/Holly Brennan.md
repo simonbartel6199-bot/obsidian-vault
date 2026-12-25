@@ -7,6 +7,11 @@ aliases: ["FB-P-00496"]
 alter: 34
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Kita; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse; Leiterin der Kita Glenhaven"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+arbeit: ["Kita Glenhaven"]
+fuehrt: ["Kita Glenhaven"]
 quelle: ["Ortsband_Glenhaven", "Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

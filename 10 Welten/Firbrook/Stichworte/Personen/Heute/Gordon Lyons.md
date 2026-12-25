@@ -7,6 +7,10 @@ aliases: ["FB-P-00466"]
 alter: 73
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Altbauer; Höfe"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+kinder: ["[[Struan Lyons]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01037"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "Vorsitz; Präsidentin"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

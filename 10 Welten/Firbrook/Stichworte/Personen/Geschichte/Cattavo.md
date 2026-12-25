@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00047"]
 zeit:
 organisation: []
+rolle: "Cattavo, der erste Steinmetz der Hütte, ein Mann aus der Unterstadt …"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

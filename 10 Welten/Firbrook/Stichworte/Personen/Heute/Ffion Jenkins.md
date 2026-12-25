@@ -7,6 +7,9 @@ aliases: ["FB-P-00410"]
 alter: 25
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Studentin; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

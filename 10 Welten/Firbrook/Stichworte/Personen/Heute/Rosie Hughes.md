@@ -7,6 +7,9 @@ aliases: ["FB-P-00810"]
 alter: 24
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2023, AL·EX 019, Feuerwehrfrau, Truppmann 2"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

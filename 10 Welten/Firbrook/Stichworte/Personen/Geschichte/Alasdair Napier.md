@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00014"]
 zeit:
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Alasdair Napier"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

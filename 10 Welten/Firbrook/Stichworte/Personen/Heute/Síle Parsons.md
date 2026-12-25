@@ -7,6 +7,9 @@ aliases: ["FB-P-00879"]
 alter: 79
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Bewohnerin am Dorfplatz; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00039"]
 zeit:
 organisation: []
+rolle: "Den neuen Stil bringt Bruder Fergan aus der Unterstadt mit, der erste keltische Bruder …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

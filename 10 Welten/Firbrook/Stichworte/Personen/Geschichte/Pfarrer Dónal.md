@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Dónal", "FB-P-00161"]
 zeit: "1372–1412 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Als im Sommer 1412 Pfarrer Dónal die neue Kirche der Unterstadt weiht …"
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Privates_Netz_Firbrook", "Stimmenbuch_Firbrook", "Terminkalender", "Terminregister", "Themenband_Kirchen_und_Glaube", "Themenband_Kultur_und_Medien", "Themenband_Weihnachten_und_Advent", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

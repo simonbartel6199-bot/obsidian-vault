@@ -7,6 +7,9 @@ aliases: ["FB-P-00236"]
 alter: 25
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2022, AL·EX 015, Oberfeuerwehrmann, Truppmann 2"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

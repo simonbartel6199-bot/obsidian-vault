@@ -7,6 +7,10 @@ aliases: ["FB-P-01596"]
 alter: 12
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schülerin am MacCorquodale-Gymnasium; Familien der Burg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Conor MacQuarrie]]", "[[Aisling MacQuarrie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

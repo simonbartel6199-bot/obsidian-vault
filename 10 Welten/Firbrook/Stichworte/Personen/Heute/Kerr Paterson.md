@@ -7,6 +7,10 @@ aliases: ["FB-P-00584"]
 alter: 34
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Bauer; Hof Paterson; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+eltern: ["[[Stuart Paterson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

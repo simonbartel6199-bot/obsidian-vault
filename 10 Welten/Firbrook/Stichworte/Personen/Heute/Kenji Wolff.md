@@ -7,6 +7,10 @@ aliases: ["FB-P-00580"]
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
+rolle: "Rettungssanitäter und stellvertretender Wachleiter Nordwest; Brandmeister; RettSan; Rettungssanitäter"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Klosterbrunn]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

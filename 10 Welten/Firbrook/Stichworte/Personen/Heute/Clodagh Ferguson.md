@@ -7,6 +7,9 @@ aliases: ["FB-P-01576"]
 alter: 44
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Wirtin der Buchecke; Kloster und Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

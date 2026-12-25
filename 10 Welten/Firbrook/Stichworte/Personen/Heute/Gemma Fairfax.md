@@ -7,6 +7,11 @@ aliases: ["FB-P-00447"]
 alter: 42
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Ärztin in der Notaufnahme; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Nora Fairfax]]"]
+partner: ["[[Owain Fairfax]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

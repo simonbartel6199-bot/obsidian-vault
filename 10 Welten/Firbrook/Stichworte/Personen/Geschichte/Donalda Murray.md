@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01182"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Bei ihm sind Donalda Murray, Bäuerin aus dem Kessel, die mit der Sonde jeden Hang ihres Hofs kennt, und Ian Gordon …"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

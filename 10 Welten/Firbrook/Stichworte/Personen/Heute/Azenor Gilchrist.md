@@ -7,6 +7,11 @@ aliases: ["FB-P-01629"]
 alter: 25
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Lotsenstube; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Lotsenstube"]
+fuehrt: ["Lotsenstube"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

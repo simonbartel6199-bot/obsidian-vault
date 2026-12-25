@@ -7,6 +7,9 @@ aliases: ["FB-P-00617"]
 alter: 58
 viertel: ["[[Neelville]]"]
 organisation: ["[[Freiwillige Feuerwehr Neelville]]"]
+rolle: "Amt und Betrieb; Wehrführer"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

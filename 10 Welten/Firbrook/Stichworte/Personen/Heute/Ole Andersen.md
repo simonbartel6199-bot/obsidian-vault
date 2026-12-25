@@ -7,6 +7,11 @@ aliases: ["FB-P-00753"]
 alter: 60
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bäckerei Andersen; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Bäckerei Andersen"]
+fuehrt: ["Bäckerei Andersen"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

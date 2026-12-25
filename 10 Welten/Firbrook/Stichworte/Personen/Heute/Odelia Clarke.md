@@ -7,6 +7,10 @@ aliases: ["FB-P-01482"]
 alter: 24
 viertel: []
 organisation: []
+rolle: "81"
+ort: ["außerhalb des Tals (Team mit Sitz in Glenrowan)"]
+ort_art: "außerhalb des Tals"
+team: ["Glenrowan Clubsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

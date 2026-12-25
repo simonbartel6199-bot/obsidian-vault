@@ -7,6 +7,10 @@ aliases: ["FB-P-00847"]
 alter: 30
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Dänin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

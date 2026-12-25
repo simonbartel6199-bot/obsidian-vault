@@ -7,6 +7,11 @@ aliases: ["FB-P-00895"]
 alter: 33
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Gärtnerei Blanchard; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Gärtnerei Blanchard"]
+fuehrt: ["Gärtnerei Blanchard"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

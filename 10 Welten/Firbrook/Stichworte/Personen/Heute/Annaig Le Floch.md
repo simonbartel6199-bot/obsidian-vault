@@ -7,6 +7,9 @@ aliases: ["FB-P-00224"]
 alter: 51
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Imkerin; Vorsitz; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

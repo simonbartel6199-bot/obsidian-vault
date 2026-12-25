@@ -7,6 +7,9 @@ aliases: ["FB-P-00262"]
 alter: 51
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Eismeister der Arena; Arena und Arenapark"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

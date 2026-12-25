@@ -7,6 +7,9 @@ aliases: ["FB-P-00317"]
 alter: 46
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Cheftrainerin"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

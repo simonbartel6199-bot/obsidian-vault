@@ -7,6 +7,9 @@ aliases: ["FB-P-00843"]
 alter: 30
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrmann;"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

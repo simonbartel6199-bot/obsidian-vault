@@ -7,6 +7,9 @@ aliases: ["FB-P-00720"]
 alter: 29
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Postfiliale im Wiekmarkt; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

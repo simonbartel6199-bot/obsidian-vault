@@ -7,6 +7,9 @@ aliases: ["FB-P-00846"]
 alter: 25
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Floristin; Oberfeuerwehrfrau; seit 2022, 4 Jahre, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

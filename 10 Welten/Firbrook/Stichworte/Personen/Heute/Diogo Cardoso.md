@@ -7,6 +7,10 @@ aliases: ["FB-P-00339"]
 alter: 33
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "RettSan; Rettungssanitäter"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

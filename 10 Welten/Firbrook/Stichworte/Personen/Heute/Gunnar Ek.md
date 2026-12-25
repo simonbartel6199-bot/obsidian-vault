@@ -7,6 +7,10 @@ aliases: ["FB-P-00472"]
 alter: 79
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Altbauer; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Ole Ek]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

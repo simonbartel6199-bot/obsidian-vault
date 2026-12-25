@@ -7,6 +7,9 @@ aliases: ["FB-P-01126"]
 alter: 69
 viertel: []
 organisation: []
+rolle: "Schiedsmann"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Behoerden"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

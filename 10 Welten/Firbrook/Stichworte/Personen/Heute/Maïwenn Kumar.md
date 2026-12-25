@@ -7,6 +7,10 @@ aliases: ["FB-P-01470"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "17"
+ort: ["außerhalb des Tals (Team mit Sitz in Val d'Orsenne)"]
+ort_art: "außerhalb des Tals"
+team: ["Val d'Orsenne Compétition"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01190"]
 zeit: "1988–1988 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
+rolle: "1988 · Die erste Leiterin"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

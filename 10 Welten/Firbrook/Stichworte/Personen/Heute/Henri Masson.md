@@ -7,6 +7,10 @@ aliases: ["FB-P-00493"]
 alter: 16
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Schüler; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Florent Masson]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

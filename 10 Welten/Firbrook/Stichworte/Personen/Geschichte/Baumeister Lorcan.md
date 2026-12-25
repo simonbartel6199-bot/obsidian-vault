@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Lorcan", "FB-P-00026"]
 zeit: "1259–1626 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Ab 1618 ersetzt Baumeister Lorcan die gerissene Vierung durch etwas, das im Tal niemand je gesehen hat: eine Kuppel …"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

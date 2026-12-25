@@ -7,6 +7,10 @@ aliases: ["FB-P-00803"]
 alter: 20
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "aus Glenhaven"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

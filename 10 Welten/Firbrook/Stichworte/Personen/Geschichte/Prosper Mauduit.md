@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00164"]
 zeit: "1886–1886 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Architekt Prosper Mauduit baut die Diviciacosstraße fast ganz neu, in Backstein und Haustein"
 quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

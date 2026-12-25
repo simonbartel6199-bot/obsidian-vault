@@ -7,6 +7,11 @@ aliases: ["FB-P-00556"]
 alter: 37
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Kita; Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse; Leiterin der Kita Neelville"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+arbeit: ["Kita Neelville"]
+fuehrt: ["Kita Neelville"]
 quelle: ["Ortsband_Neelville", "Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

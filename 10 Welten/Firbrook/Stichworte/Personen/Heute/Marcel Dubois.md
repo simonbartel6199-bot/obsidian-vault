@@ -7,6 +7,9 @@ aliases: ["FB-P-00660"]
 alter: 33
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2019, AL·EX 015, Oberfeuerwehrmann, Truppmann 2, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

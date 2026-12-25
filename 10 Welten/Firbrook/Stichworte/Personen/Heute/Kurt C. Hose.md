@@ -7,6 +7,9 @@ aliases: ["FB-P-00599"]
 alter: 61
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Herrenausstatter"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

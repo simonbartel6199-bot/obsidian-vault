@@ -7,6 +7,9 @@ aliases: ["FB-P-01030"]
 alter: 44
 viertel: []
 organisation: []
+rolle: "Ältester, Kasse und Gebäude"
+ort: ["[[Kirche (Fischerwiek)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

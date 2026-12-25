@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01181"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Mhairi Galbraith baut mit Rian Edwards und Freunden die Hütte am Karsee und führt Gäste auf den Gletscher"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

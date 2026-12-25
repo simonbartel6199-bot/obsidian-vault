@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00116"]
 zeit: "1517–1517 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Glöckner Huw bemerkt den Rauch als Erster"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

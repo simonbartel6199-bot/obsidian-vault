@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00960"]
 zeit: "1868–1868 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
+rolle: "1868 · Die Turmwärter: In die Wärterwohnung im Turmfuß zieht Archie MacGillebride mit seiner Frau Senga"
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

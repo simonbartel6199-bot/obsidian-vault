@@ -7,6 +7,9 @@ aliases: ["FB-P-00448"]
 alter: 34
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Archivarin der Stadt; An der Ategnatastraße"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

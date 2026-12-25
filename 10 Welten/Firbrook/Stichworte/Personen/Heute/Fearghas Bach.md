@@ -7,6 +7,9 @@ aliases: ["FB-P-01194"]
 alter: 52
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Ausbildung"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01280"]
 alter: 46
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Museumsleiterin bei Amt 40; Leitung der städtischen Museen; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

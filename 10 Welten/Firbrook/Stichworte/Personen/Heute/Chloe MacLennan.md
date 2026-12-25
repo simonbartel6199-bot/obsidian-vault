@@ -7,6 +7,10 @@ aliases: ["FB-P-01605"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "40"
+ort: ["außerhalb des Tals (Team mit Sitz in Halbrook)"]
+ort_art: "außerhalb des Tals"
+team: ["Beynon Racing"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

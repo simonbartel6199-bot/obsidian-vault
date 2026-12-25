@@ -7,6 +7,9 @@ aliases: ["FB-P-01149"]
 alter: 60
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeihauptkommissar, Leiter der Verkehrspolizei"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

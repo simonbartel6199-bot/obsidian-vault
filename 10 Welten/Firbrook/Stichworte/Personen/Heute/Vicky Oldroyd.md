@@ -7,6 +7,11 @@ aliases: ["FB-P-00930"]
 alter: 47
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Erzieherin in der Kita im Norden; Kita im Norden, Étiennestraße 76; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+arbeit: ["Kita im Norden"]
+kinder: ["[[Harris Oldroyd]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01431"]
 alter: 64
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge im Automobilclub Salzpass; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

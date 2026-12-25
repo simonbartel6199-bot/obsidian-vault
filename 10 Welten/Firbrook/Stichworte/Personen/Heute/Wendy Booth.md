@@ -7,6 +7,9 @@ aliases: ["FB-P-00933"]
 alter: 66
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Isla-Hochschule]]"]
+rolle: "Pförtnerin der Hochschule; Kloster und Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

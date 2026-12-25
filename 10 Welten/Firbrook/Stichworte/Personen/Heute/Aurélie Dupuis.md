@@ -7,6 +7,9 @@ aliases: ["FB-P-00242"]
 alter: 44
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Lüftlmalerin; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

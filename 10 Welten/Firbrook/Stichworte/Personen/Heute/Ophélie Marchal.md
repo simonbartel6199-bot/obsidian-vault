@@ -7,6 +7,10 @@ aliases: ["FB-P-01583"]
 alter: 26
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Gesellin der Zimmerei Colin; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Zimmerei Colin"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

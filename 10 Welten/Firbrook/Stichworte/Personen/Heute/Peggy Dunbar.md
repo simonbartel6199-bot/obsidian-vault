@@ -7,6 +7,9 @@ aliases: ["FB-P-00771"]
 alter: 81
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Wirtin der Crooked Lantern bis 2009"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

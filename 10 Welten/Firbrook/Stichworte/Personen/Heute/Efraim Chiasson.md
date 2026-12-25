@@ -7,6 +7,9 @@ aliases: ["FB-P-01208"]
 alter: 41
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+rolle: "Pisten; Drohne"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

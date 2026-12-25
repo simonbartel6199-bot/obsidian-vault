@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Rhodri", "FB-P-00087"]
 zeit: "1316–1316 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Fürst Rhodri braucht Geld für seine Burg und verdoppelt den Zoll an den Pässen"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

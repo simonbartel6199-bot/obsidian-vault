@@ -225,6 +225,9 @@ def checkliste(typ):
                                 (f"%{typ.lower()}%",)).fetchall()
 
 
+ABGELEITETE_FELDER = {"geburtstag", "rolle", "ort", "ort_art", "wohnort", "arbeit", "fuehrt", "team", "eltern", "kinder", "partner",
+                      "geschwister", "grosseltern", "enkel", "verwandt"}   # schreibt eigenschaften.py aus der Datenbank; nicht zurücklesen
+
 STW_REIHE = ["Organisationen", "Feste und Bräuche", "Natur und Landschaft", "Personen", "Ereignisse", "Vereine und Ligen",
              "Stadtteile und Orte", "Straßen und Plätze", "Bauwerke"]   # feste Reihenfolge der Ordner: bei gleichem Namen gewinnt der frühere
                                                                      # (Organisation vor Bauwerk, wie die Datenbank es bisher las), auf jedem Rechner gleich
@@ -341,7 +344,7 @@ def bauen(still=False):
         for a in fm.get("aliases", []) if isinstance(fm.get("aliases"), list) else []:
             aliase.append((a.lower(), i))
         for k, v in fm.items():
-            if k in ("aliases", "tags", "welt", "dokumentart", "typ"): continue
+            if k in ("aliases", "tags", "welt", "dokumentart", "typ") or (typ == "person" and k in ABGELEITETE_FELDER): continue
             for w in (v if isinstance(v, list) else [v]):
                 if w: eig.append((i, k, w))
     # Beziehungen aus den Feldern (Ziele über Notizname)

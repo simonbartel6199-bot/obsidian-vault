@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00100"]
 zeit: "1927–1981 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Hier wohnt der Kastellan, der Verwalter der Burg, mit seiner Familie: Conor MacQuarrie (*1981) …"
 quelle: ["Bauwerksbuch_Burg", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

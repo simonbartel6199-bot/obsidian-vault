@@ -7,6 +7,12 @@ aliases: ["FB-P-01582"]
 alter: 77
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Inhaber von O'Halloran bis 2010; Gassen"
+ort: ["Sigríðgasse 5"]
+ort_art: "Wohnung"
+wohnort: ["Sigríðgasse 5"]
+kinder: ["[[Mághnus O'Halloran]]"]
+enkel: ["[[Senara O'Halloran]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

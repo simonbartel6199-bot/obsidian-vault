@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00036"]
 zeit: "1478–1478 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
+rolle: "Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus"
 quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht", "Starterfelder"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

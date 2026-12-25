@@ -7,6 +7,10 @@ aliases: ["FB-P-00485"]
 alter: 15
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schüler am MacCorquodale-Gymnasium; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+eltern: ["[[Darren Oldroyd]]", "[[Vicky Oldroyd]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

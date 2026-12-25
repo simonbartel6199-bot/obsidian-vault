@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00042"]
 zeit: "1566–1566 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Bruder Ludger, der Infirmar, richtet dafür das Refektorium als Krankensaal ein und stirbt im Herbst an der Seuche"
 quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

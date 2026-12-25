@@ -7,6 +7,9 @@ aliases: ["FB-P-01290"]
 alter: 49
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Verlegerin des Firbrook Herald; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

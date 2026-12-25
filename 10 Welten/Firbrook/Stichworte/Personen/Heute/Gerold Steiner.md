@@ -7,6 +7,9 @@ aliases: ["FB-P-00453"]
 alter: 51
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Getränkehandel Steiner; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

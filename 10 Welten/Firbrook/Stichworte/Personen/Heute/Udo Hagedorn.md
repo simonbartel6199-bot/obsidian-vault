@@ -7,6 +7,9 @@ aliases: ["FB-P-00926"]
 alter: 64
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Hausmeister des Rathauses; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00135"]
 zeit: "1150–1150 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Tancrède nimmt Mahaut, die mit ihm über den Pass gekommen ist, zur Frau und nennt sich Fürst"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

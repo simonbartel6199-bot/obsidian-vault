@@ -7,6 +7,10 @@ aliases: ["FB-P-01409"]
 alter: 60
 viertel: []
 organisation: []
+rolle: "Teamchef"
+ort: ["außerhalb des Tals (Team mit Sitz in Halbrook)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Takahashi Motorsport"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

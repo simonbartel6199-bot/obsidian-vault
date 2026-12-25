@@ -7,6 +7,10 @@ aliases: ["FB-P-01378"]
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Betreuung und Hauswirtschaft der Diakoniestation; Betreuung und Hauswirtschaft"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

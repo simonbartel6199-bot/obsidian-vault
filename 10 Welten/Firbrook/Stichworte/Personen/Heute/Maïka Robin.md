@@ -7,6 +7,10 @@ aliases: ["FB-P-01538"]
 alter: 26
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Lehrerin an der Grundschule Fischerwiek; Altwiek"
+geburtstag: 2000-11-11
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

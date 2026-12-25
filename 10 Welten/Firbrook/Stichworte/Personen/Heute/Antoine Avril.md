@@ -7,6 +7,9 @@ aliases: ["FB-P-00231"]
 alter: 36
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Galerie am Speicherufer; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

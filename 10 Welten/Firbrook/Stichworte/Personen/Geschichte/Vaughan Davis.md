@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01139"]
 zeit:
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Aus der Stadtwache wird die Polizeiinspektion des Landes"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

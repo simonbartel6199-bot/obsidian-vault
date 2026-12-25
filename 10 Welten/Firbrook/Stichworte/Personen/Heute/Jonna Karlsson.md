@@ -7,6 +7,11 @@ aliases: ["FB-P-00557"]
 alter: 31
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Café Karlsson; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Café Karlsson"]
+fuehrt: ["Café Karlsson"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

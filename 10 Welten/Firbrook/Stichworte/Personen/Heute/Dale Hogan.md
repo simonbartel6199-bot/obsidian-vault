@@ -7,6 +7,9 @@ aliases: ["FB-P-00325"]
 alter: 49
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Briefträger; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

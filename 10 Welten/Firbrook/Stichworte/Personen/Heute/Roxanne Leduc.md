@@ -7,6 +7,12 @@ aliases: ["FB-P-00814"]
 alter: 44
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Pferdezüchterin; Höfe; Ranch Leduc"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+eltern: ["[[Odette Leduc]]"]
+kinder: ["[[Ysaline Cyr]]"]
+partner: ["[[Fearghal Cyr]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

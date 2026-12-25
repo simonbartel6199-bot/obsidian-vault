@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00068"]
 zeit: "1051–1053 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Angeführt wird er von Esunertos aus dem Kessel"
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

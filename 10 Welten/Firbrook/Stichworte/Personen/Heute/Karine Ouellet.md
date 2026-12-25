@@ -7,6 +7,9 @@ aliases: ["FB-P-00571"]
 alter: 47
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Schäferin; Lärchenalm; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

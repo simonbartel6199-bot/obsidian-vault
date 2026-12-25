@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00152"]
 zeit: "1799–1799 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Kessel sammelt der Bauer Niall die Männer der Höfe …"
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

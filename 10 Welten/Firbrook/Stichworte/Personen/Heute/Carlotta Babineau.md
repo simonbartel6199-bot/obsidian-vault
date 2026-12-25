@@ -7,6 +7,9 @@ aliases: ["FB-P-01065"]
 alter: 58
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Kundenservice der Stadtwerke; Kaufmännischer Bereich"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

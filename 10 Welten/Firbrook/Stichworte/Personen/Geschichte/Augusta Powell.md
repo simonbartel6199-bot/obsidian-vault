@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01286"]
 zeit:
 organisation: []
+rolle: "Die Lehrerin Augusta Powell sammelt vor dem Kino 6.000 Unterschriften …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01152"]
 alter: 29
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeikommissarin in der Dienstgruppe A"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

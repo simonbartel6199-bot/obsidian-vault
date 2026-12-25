@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00051"]
 zeit: "1994–1994 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]", "[[Polizeiinspektion]]"]
+rolle: "Sechs Menschen sterben, unter ihnen der Gondelbegleiter Colm Ó Maolagáin, der seit dreißig Jahren mit der Bahn fuhr"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergbahnen", "Organisationsband_Bergwacht", "Organisationsband_Polizei", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

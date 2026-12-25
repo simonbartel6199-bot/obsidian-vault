@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00032"]
 zeit: "858–858 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Kessel hält Blandovika, die Frau des Fürsten, die Häuser mit den Hirten"
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Starterfelder"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

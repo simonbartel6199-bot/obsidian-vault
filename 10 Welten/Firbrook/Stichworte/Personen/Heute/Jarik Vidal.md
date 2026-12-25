@@ -7,6 +7,9 @@ aliases: ["FB-P-01501"]
 alter: 68
 viertel: []
 organisation: []
+rolle: "1"
+ort: ["außerhalb des Tals (Privatfahrer, Stonehaven)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

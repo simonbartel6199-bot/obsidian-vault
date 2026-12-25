@@ -7,6 +7,9 @@ aliases: ["FB-P-00938"]
 alter: 72
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Mitglied, früherer Kapitän der Regionalligazeit"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00443"]
 alter: 46
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Bergwacht]]"]
+rolle: "Schwimmmeister im Hallenbad; Wasserrettung und Tauchen; Eis und Wasserrettung; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Organisationsband_Feuerwehr", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

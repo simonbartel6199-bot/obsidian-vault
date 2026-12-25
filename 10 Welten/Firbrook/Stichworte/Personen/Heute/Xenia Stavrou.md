@@ -7,6 +7,9 @@ aliases: ["FB-P-01404"]
 alter: 48
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Taverne Stavrou im Vereinsheim der SG; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

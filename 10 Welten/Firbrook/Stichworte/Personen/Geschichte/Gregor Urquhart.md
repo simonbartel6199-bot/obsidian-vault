@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00102"]
 zeit: "1848–1848 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Sieben Menschen sterben vor dem Tor: der Schmied Roderick Lamont, die Weberin Bridget Maxwell …"
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Unterstadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

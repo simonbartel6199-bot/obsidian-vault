@@ -7,6 +7,9 @@ aliases: ["FB-P-00324"]
 alter: 60
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Platzwart; Stadion und Festwiese"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

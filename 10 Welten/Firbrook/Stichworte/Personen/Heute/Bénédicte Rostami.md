@@ -7,6 +7,10 @@ aliases: ["FB-P-01433"]
 alter: 58
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Restauratorin für Gemälde; Hang; 34; Fahrer; Fahrerin, Startnummer 34, Porsche 911 Carrera RSR 2.8"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+team: ["Abteilung historische Fahrzeuge des Automobilclubs Salzpass"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00436"]
 alter: 35
 viertel: ["[[Neelville]]"]
 organisation: ["[[Freiwillige Feuerwehr Neelville]]"]
+rolle: "Stellvertreterin"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Tjorben Wiese]]"]
 quelle: ["Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

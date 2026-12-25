@@ -7,6 +7,10 @@ aliases: ["FB-P-00692"]
 alter: 26
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Stadtwerke]]"]
+rolle: "Brandmeisterin; Netze; Gruppenführerin"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

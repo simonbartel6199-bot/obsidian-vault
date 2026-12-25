@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Emrys", "FB-P-00079"]
 zeit: "1501–1501 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Fürst Emrys zieht mit den Kesselrittern und den Burgmannen an die Passhöhe"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00275"]
 alter: 53
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Abtei St. Johannes]]"]
+rolle: "Gästepater; Kloster und Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

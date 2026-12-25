@@ -7,6 +7,10 @@ aliases: ["FB-P-00675"]
 alter: 48
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Hofladen Ek; Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+partner: ["[[Ole Ek]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

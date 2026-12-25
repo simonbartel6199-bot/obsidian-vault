@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00048"]
 zeit: "1848–1891 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "1891 · Das Amtshaus: Kommandant Clermont Mostyn bekommt ein eigenes Haus an der Ategnatastraße, mit Hof und Ställen"
 quelle: ["Gebaeudefuehrer", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

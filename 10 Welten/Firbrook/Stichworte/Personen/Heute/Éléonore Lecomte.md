@@ -7,6 +7,11 @@ aliases: ["FB-P-01557"]
 alter: 26
 viertel: []
 organisation: []
+rolle: "Hofladen des MacPherson-Hofs"
+geburtstag: 2000-02-04
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+partner: ["[[Cilian MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

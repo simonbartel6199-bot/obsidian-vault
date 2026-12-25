@@ -7,6 +7,9 @@ aliases: ["FB-P-00423"]
 alter: 16
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Schüler; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00791"]
 alter: 19
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Lehrling in der Friedhofsgärtnerei; Gärtnerin / Gärtner; An der Ategnatastraße"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

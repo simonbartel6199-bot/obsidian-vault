@@ -7,6 +7,9 @@ aliases: ["FB-P-01240"]
 alter: 43
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Seilbahn; Schichtführerin der Seilbahn"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

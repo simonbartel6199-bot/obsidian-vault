@@ -7,6 +7,11 @@ aliases: ["FB-P-01292"]
 alter: 57
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Bäcker"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["Bäckerei Stollen"]
+fuehrt: ["Bäckerei Stollen"]
 quelle: ["Buch_der_Menschen_Doerfer"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

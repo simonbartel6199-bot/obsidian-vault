@@ -7,6 +7,9 @@ aliases: ["FB-P-00734"]
 alter: 24
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Pflegerin im Krankenhaus; Hintergassen; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

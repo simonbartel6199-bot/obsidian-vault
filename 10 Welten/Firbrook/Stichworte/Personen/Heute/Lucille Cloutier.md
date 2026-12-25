@@ -7,6 +7,9 @@ aliases: ["FB-P-01170"]
 alter: 50
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Rektorin der Grundschule Gartenfeld Nord; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

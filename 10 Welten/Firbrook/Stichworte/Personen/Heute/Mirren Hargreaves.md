@@ -7,6 +7,9 @@ aliases: ["FB-P-01221"]
 alter: 47
 viertel: []
 organisation: []
+rolle: "Kurdirektorin"
+ort: ["[[Kurviertel (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

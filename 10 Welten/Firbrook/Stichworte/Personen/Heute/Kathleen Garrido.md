@@ -7,6 +7,9 @@ aliases: ["FB-P-01127"]
 alter: 49
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Chemie und Gefahrstoffe; Chemikerin; Erzeugung"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

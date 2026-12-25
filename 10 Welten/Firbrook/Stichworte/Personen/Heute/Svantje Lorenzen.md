@@ -7,6 +7,9 @@ aliases: ["FB-P-00995"]
 alter: 51
 viertel: []
 organisation: []
+rolle: "Vorsitz; Norden-Verein Wiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

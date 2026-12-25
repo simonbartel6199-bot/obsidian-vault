@@ -7,6 +7,9 @@ aliases: ["FB-P-01070"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "Rektorin der Grundschule Gartenfeld Ost"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

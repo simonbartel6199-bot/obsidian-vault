@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00125"]
 zeit: "1903–1904 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1903 · Der Weihnachtsbaum: Feuerwehrkommandant Kenny Ó Floinn kommt auf die Idee …"
 quelle: ["Gebaeudefuehrer", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

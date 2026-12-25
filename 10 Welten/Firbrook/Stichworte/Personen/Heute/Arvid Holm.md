@@ -7,6 +7,9 @@ aliases: ["FB-P-00239"]
 alter: 78
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Bewohner am Anger; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01165"]
 alter: 35
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeioberkommissarin, Lage und Pressearbeit"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

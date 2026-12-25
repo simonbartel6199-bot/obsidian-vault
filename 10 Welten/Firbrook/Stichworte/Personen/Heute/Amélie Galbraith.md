@@ -7,6 +7,9 @@ aliases: ["FB-P-01318"]
 alter: 37
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Meteorologin, Gipfelwetter; 19:45–20:15 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

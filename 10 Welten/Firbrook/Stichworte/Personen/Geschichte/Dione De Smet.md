@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01284"]
 zeit:
 organisation: []
+rolle: "Architektin ist Dione De Smet aus dem Norden, die zuvor Kinos in großen Städten gebaut hat"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

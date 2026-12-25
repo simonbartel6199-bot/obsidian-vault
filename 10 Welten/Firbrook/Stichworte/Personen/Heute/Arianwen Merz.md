@@ -7,6 +7,10 @@ aliases: ["FB-P-01387"]
 alter: 57
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Pflegefachkraft am Klinikum Firbrook; Gemeinsam fürs Tal; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+fuehrt: ["Gemeinsam fürs Tal"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

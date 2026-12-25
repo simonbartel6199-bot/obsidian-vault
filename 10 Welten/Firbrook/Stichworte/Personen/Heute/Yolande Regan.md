@@ -7,6 +7,9 @@ aliases: ["FB-P-01204"]
 alter: 36
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Luftrettung"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

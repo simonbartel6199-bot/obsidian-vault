@@ -7,6 +7,11 @@ aliases: ["FB-P-01266"]
 alter: 52
 viertel: []
 organisation: []
+rolle: "Bauunternehmen Duffy; Betrieb; Bauunternehmen Duffy, Hoch- und Tiefbau, Winterdienst für die Pässe im Auftrag der Stadt"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Bauunternehmen Duffy"]
+fuehrt: ["Bauunternehmen Duffy"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

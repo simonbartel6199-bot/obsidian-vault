@@ -7,6 +7,10 @@ aliases: ["FB-P-01394"]
 alter: 36
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Tierärztin mit eigener Praxis; Freunde des Murmeltiers; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+fuehrt: ["Freunde des Murmeltiers"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00758"]
 alter: 38
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Leitung; Betriebsleiterin der Bergbahnen; Betriebsleitung; Seilbahn; Betriebsleiterin Bergbahnen"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Feuerwehr", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

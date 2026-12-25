@@ -7,6 +7,11 @@ aliases: ["FB-P-00631"]
 alter: 36
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Friseur Brandt; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Friseur Brandt"]
+fuehrt: ["Friseur Brandt"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

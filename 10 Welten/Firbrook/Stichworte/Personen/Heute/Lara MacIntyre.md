@@ -7,6 +7,11 @@ aliases: ["FB-P-01105"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "Kita Äschenweg, Äschenweg 28; Leiterin der Kita Äschenweg"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Äschenweg"]
+fuehrt: ["Kita Äschenweg"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

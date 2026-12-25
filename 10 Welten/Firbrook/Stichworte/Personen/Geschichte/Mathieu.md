@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00140"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Richter Mathieu, aus einer normannischen Familie des Vorlands, findet ihn in den Frauen, die Kräuter kennen …"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Glenhaven", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

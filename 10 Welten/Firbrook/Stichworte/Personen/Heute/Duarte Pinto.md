@@ -7,6 +7,9 @@ aliases: ["FB-P-00355"]
 alter: 22
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Feuerwehrmann; seit 2023, 3 Jahre, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

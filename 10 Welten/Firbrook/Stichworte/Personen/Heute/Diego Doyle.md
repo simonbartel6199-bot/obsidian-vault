@@ -7,6 +7,9 @@ aliases: ["FB-P-01153"]
 alter: 32
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeioberkommissar in der Dienstgruppe D"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

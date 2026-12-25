@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00019"]
 zeit: "1315–1316 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Ihr Anführer ist Angus, ein Säumer mit vierzig Maultieren, der jeden Pfad zwischen Pilgrims Pass und Salzpass kennt"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Themenband_Land_Alm_und_Forstwirtschaft", "Themenband_Weihnachten_und_Advent"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

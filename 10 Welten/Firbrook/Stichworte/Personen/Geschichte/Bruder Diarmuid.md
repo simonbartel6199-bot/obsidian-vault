@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01179"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Bruder Diarmuid hält dort zwei große Hunde, Barra und Cù, die Verschüttete im Schnee finden"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-00573"]
 alter: 39
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Glasbläserei Faber; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Glasbläserei Faber"]
+fuehrt: ["Glasbläserei Faber"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

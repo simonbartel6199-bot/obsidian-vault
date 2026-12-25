@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00115"]
 zeit: "1905–1933 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Hugues Fitz-Néel, Erbe des alten Hauses Néel, das seit den Fehden ein Vermögen mit Holz und Grund gemacht hat …"
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Rennstrecke", "Themenband_Vereine_und_Sport", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01632"]
 alter: 47
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Haus Prahmblick; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Haus Prahmblick"]
+fuehrt: ["Haus Prahmblick"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

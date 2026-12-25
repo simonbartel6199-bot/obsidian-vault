@@ -7,6 +7,9 @@ aliases: ["FB-P-00761"]
 alter: 22
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Student; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

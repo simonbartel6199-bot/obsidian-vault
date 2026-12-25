@@ -7,6 +7,10 @@ aliases: ["FB-P-01341"]
 alter: 62
 viertel: ["[[Munro-Hof]]"]
 organisation: []
+rolle: "Bäuerin"
+ort: ["[[Munro-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Munro-Hof]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

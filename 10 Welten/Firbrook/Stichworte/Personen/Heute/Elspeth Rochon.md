@@ -7,6 +7,9 @@ aliases: ["FB-P-01331"]
 alter: 67
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Bäuerin; Hof Rochon; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

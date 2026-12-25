@@ -7,6 +7,9 @@ aliases: ["Geschäftsführerin Gwenaëlle McCarthy", "FB-P-01039"]
 alter: 54
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Betrieb; Leitung; Geschäftsführerin; Geschäftsführung"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

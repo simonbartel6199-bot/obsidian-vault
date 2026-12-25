@@ -7,6 +7,9 @@ aliases: ["FB-P-01382"]
 alter: 42
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Pflegedienstleitung der Malteser; Blandovikastraße; Pflegedienstleitung"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

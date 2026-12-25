@@ -7,6 +7,9 @@ aliases: ["FB-P-01278"]
 alter: 51
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Leiter der Tourist-Information; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

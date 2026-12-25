@@ -7,6 +7,10 @@ aliases: ["FB-P-00748"]
 alter: 74
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Kiosk am Untertor; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Kiosk am Untertor"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

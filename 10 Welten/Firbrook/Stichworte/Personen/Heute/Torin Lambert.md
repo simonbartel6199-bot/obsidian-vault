@@ -7,6 +7,11 @@ aliases: ["FB-P-00918"]
 alter: 38
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Bauer und Pferdezüchter; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Elouan Lambert]]"]
+partner: ["[[Aideen Lambert]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00378"]
 alter: 4
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Kitakind; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+eltern: ["[[Kit Midgley]]", "[[Tegan Midgley]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

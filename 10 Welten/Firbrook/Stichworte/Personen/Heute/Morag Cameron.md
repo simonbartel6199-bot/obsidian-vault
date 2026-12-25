@@ -7,6 +7,9 @@ aliases: ["FB-P-00715"]
 alter: 72
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Witwe; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00365"]
 alter: 24
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Helfer"
+ort: ["[[Rettungswache (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

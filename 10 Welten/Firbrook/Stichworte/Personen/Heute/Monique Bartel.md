@@ -7,6 +7,13 @@ aliases: ["FB-P-01530"]
 alter: 54
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Pflegefachfrau der Diakoniestation"
+geburtstag: 1972-10-26
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
+kinder: ["[[Simon Bartel]]", "[[Esme Bartel]]"]
+verwandt: ["[[Gérald Bartel]]", "[[Isabel Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

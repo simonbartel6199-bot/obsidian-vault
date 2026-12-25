@@ -7,6 +7,11 @@ aliases: ["FB-P-01424"]
 alter: 41
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Busfahrer im Regionalverkehr; Gassen; 62; Fahrer; Fahrer, Startnummer 62"
+geburtstag: 1985-06-13
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+team: ["Racing Neelville"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01008"]
 alter: 55
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Betrieb; Geschäftsführerin und Glasbläsermeisterin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+arbeit: ["Christbaumschmuck-Manufaktur Halvorsen"]
+fuehrt: ["Christbaumschmuck-Manufaktur Halvorsen"]
 quelle: ["Oeffentliches_Netz", "Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

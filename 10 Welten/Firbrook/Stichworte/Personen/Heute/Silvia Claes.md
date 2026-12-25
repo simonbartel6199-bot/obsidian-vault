@@ -7,6 +7,9 @@ aliases: ["FB-P-00848"]
 alter: 53
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Goldschmiedin; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

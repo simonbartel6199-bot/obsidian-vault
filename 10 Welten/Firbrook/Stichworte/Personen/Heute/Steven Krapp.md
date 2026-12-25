@@ -7,6 +7,9 @@ aliases: ["FB-P-01009"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Einsiedler"
+ort: ["Außengebiet West"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

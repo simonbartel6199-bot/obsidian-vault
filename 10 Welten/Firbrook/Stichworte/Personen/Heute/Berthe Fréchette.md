@@ -7,6 +7,11 @@ aliases: ["FB-P-01346"]
 alter: 87
 viertel: ["[[Boudreau-Hof]]"]
 organisation: []
+rolle: "Großmutter; Boudreau-Hof, Kartoffelhof"
+ort: ["[[Boudreau-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Boudreau-Hof]]"]
+kinder: ["[[Johanne Boudreau]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00416"]
 alter: 11
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Sohn von Jannis Brodersen aus Nordwest"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+eltern: ["[[Jannis Brodersen]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

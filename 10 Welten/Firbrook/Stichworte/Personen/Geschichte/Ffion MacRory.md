@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00071"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Ffion MacRory, eine Wäscherin aus der Unterstadt mit fünf Kindern …"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

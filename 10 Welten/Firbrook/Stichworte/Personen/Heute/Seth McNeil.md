@@ -7,6 +7,9 @@ aliases: ["FB-P-01068"]
 alter: 81
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "im Ruhestand"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

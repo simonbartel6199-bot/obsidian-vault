@@ -7,6 +7,9 @@ aliases: ["FB-P-01242"]
 alter: 22
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Lifte; Saisonkraft am Sessellift Nordalm"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

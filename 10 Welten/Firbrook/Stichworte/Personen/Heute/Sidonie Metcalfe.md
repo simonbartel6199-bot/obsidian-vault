@@ -7,6 +7,9 @@ aliases: ["FB-P-01002"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["Gasthaus Zum Netz"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

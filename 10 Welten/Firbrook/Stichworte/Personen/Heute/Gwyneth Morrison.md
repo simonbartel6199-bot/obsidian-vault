@@ -7,6 +7,9 @@ aliases: ["FB-P-00476"]
 alter: 66
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Strickerin; 7; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

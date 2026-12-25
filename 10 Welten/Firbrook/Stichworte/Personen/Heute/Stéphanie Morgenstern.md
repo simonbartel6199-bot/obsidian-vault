@@ -7,6 +7,9 @@ aliases: ["FB-P-00873"]
 alter: 43
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Andenkenladen mit zwei Kindern"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

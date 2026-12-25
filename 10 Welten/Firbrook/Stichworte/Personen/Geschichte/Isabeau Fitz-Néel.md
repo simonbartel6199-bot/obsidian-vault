@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Isabeau", "FB-P-00120"]
 zeit: "1253–2021 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Isabeau Fitz-Néel, die Tochter des Hugues, fährt selbst Rennen …"
 quelle: ["Bauwerksbuch_Rennstrecke", "Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Geschichtsbuch", "Kurzprofile_Umfeld_Senara_OHalloran", "Organisationsband_Rennstrecke", "Rennkalender", "Starterfelder", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

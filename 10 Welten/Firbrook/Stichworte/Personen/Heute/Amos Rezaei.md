@@ -7,6 +7,9 @@ aliases: ["FB-P-01301"]
 alter: 39
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Kommentator Fußball; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

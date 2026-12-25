@@ -7,6 +7,10 @@ aliases: ["FB-P-01123"]
 alter: 25
 viertel: []
 organisation: []
+rolle: "Kita Bjarnasonweg, Bjarnasonweg 39; Erzieherin in der Kita Bjarnasonweg"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Bjarnasonweg"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01541"]
 alter: 60
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Konditor im Grand Hôtel de la Gare; Am Bahnhof"
+geburtstag: 1966-02-11
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+kinder: ["[[Justine Charbonneau]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

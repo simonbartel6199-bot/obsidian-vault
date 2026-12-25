@@ -7,6 +7,10 @@ aliases: ["FB-P-00832"]
 alter: 25
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Niederländerin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

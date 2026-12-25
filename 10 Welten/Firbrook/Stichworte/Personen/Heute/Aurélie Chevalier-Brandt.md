@@ -7,6 +7,9 @@ aliases: ["FB-P-00241"]
 alter: 44
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeisterin; seit 2011, 15 Jahre, AL·EX 019, Löschmeisterin, Truppführerin, Sanitätsdienst, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

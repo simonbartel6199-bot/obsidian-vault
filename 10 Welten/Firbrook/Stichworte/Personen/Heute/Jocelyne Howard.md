@@ -7,6 +7,9 @@ aliases: ["FB-P-01525"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "42"
+ort: ["außerhalb des Tals (Privatfahrerin, Saint-Aldric)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

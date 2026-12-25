@@ -7,6 +7,9 @@ aliases: ["FB-P-00610"]
 alter: 44
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Physiotherapeutin; Neustadt; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

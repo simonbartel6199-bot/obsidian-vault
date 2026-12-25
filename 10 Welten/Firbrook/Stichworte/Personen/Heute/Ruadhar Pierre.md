@@ -7,6 +7,9 @@ aliases: ["FB-P-01064"]
 alter: 51
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Schichtleiter im Heizkraftwerk der Stadtwerke; Erzeugung"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

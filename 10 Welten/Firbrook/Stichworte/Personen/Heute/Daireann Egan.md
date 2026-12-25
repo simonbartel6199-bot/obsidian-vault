@@ -7,6 +7,9 @@ aliases: ["FB-P-01090"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "Rektorin der Isla-Hochschule"
+ort: ["[[Abtei St. Johannes]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

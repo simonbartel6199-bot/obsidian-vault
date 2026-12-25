@@ -7,6 +7,9 @@ aliases: ["FB-P-00253"]
 alter: 42
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pendler; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

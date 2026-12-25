@@ -7,6 +7,9 @@ aliases: ["FB-P-00934"]
 alter: 54
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Bezirksbeamter der Polizeiinspektion; Bezirksbeamter"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

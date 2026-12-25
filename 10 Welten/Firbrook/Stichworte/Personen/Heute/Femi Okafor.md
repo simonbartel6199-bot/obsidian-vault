@@ -7,6 +7,10 @@ aliases: ["FB-P-00404"]
 alter: 20
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2024, AL·EX 019, Feuerwehrmann-Anwärter, in der Grundausbildung, Truppmann 1 im Frühjahr"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+verwandt: ["[[Rhys Okafor]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

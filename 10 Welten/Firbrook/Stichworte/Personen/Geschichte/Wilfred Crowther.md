@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00191"]
 zeit: "1927–1927 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Hochwassermarke von 1927 an der Südwand des Hauses, eingehauen von Wilfred Crowther"
 quelle: ["Hausbuch_Moenchsufer_54", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

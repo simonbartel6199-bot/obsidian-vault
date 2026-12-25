@@ -7,6 +7,9 @@ aliases: ["FB-P-01442"]
 alter: 18
 viertel: []
 organisation: []
+rolle: "17"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

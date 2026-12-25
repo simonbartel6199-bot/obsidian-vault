@@ -7,6 +7,9 @@ aliases: ["FB-P-01079"]
 alter: 45
 viertel: []
 organisation: []
+rolle: "Lehrer für Technik an der Realschule"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

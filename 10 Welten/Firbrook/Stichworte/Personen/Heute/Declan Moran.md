@@ -7,6 +7,9 @@ aliases: ["FB-P-01575"]
 alter: 52
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Wirt im Haken; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

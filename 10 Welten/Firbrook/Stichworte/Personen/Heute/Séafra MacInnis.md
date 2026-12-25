@@ -7,6 +7,9 @@ aliases: ["FB-P-00394"]
 alter: 38
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Co-Trainer Verteidigung"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

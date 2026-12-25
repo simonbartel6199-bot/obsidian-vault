@@ -7,6 +7,11 @@ aliases: ["FB-P-01624"]
 alter: 34
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Brückenhaus; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Brückenhaus"]
+fuehrt: ["Brückenhaus"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

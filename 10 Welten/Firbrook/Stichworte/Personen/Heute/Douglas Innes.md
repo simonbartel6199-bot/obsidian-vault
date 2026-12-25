@@ -7,6 +7,9 @@ aliases: ["FB-P-00346"]
 alter: 78
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Schreiner im Ruhestand"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

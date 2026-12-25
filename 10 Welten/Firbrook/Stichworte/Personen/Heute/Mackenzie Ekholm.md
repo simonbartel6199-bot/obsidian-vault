@@ -7,6 +7,9 @@ aliases: ["FB-P-01214"]
 alter: 18
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]", "[[Bergwacht]]"]
+rolle: "Werkstatt; Anwärter"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

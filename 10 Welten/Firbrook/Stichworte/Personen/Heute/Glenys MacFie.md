@@ -7,6 +7,9 @@ aliases: ["FB-P-00461"]
 alter: 74
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Witwe; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

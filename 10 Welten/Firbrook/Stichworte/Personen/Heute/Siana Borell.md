@@ -7,6 +7,10 @@ aliases: ["FB-P-01113"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "Kita am kleinen Platz; Erzieherin in der Kita am kleinen Platz"
+ort: ["Kita am kleinen Platz"]
+ort_art: "Organisation"
+arbeit: ["Kita am kleinen Platz"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

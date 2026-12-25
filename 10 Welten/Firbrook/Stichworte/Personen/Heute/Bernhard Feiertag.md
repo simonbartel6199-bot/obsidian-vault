@@ -7,6 +7,10 @@ aliases: ["FB-P-00257"]
 alter: 61
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Leitung der Schnelleinsatzgruppen; Leitung der Schnelleinsatzgruppen"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

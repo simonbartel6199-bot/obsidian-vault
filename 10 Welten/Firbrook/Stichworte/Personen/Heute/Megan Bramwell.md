@@ -7,6 +7,10 @@ aliases: ["FB-P-00695"]
 alter: 39
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Bereichsleitung Frauenheilkunde und Geburtshilfe; Frauenheilkunde und Geburtshilfe; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+kinder: ["[[Tilda Bramwell]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

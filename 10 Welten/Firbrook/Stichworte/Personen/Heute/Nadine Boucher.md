@@ -7,6 +7,9 @@ aliases: ["FB-P-00722"]
 alter: 42
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Finanzen und Vermarktung"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

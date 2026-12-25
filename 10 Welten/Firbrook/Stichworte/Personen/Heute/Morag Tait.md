@@ -7,6 +7,9 @@ aliases: ["FB-P-00997"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "Leitung; Musiklehrerin und Pipe Major der Firbrook Pipe Band; Firbrook Pipe Band"
+ort: ["[[Musikschule (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Bildung", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

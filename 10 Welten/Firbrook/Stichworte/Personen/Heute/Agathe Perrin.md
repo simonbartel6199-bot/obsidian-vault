@@ -7,6 +7,9 @@ aliases: ["FB-P-00195"]
 alter: 23
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Käserin auf dem Hof Ek; Höfe; Nordalm"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

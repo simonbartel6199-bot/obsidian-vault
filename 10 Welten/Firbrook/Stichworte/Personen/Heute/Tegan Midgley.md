@@ -7,6 +7,10 @@ aliases: ["FB-P-00888"]
 alter: 33
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Physiotherapeutin im Krankenhaus; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+kinder: ["[[Elsie Midgley]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

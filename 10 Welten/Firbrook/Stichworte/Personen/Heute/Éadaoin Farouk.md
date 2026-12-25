@@ -7,6 +7,9 @@ aliases: ["FB-P-01462"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "22"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Doerfer", "Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

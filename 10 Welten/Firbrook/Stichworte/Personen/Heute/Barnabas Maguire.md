@@ -7,6 +7,9 @@ aliases: ["FB-P-01032"]
 alter: 52
 viertel: []
 organisation: []
+rolle: "Diakon an der Kathedrale, Leitung der Notfallseelsorge"
+ort: ["[[Kathedrale St. Nikolaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

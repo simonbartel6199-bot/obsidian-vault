@@ -7,6 +7,9 @@ aliases: ["FB-P-00949"]
 alter: 12
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schülerin an der MacCorquodale-Realschule; Bunte Reihe"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01124"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "Kita Neelville, Néelring 11, nördlich des Matugenaplatzes an der Ecke zur Burggasse; Erzieherin in der Kita Neelville"
+ort: ["[[Neelville]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Neelville"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

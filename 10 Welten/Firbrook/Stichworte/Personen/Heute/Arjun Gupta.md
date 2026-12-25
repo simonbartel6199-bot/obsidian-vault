@@ -7,6 +7,9 @@ aliases: ["FB-P-00235"]
 alter: 35
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeister; seit 2017, 9 Jahre, AL·EX 015, Löschmeister, Truppführer, Gefahrstoffe; Unterstadt"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

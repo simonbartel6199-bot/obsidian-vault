@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Rhydian", "FB-P-00088"]
 zeit: "1632–1724 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Fürst Rhydian liebt Feste, Jagden und neue Säle"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

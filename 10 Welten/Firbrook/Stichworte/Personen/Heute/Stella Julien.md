@@ -7,6 +7,10 @@ aliases: ["FB-P-01535"]
 alter: 26
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Bergwacht]]"]
+rolle: "Skilehrerin und Bergretterin; Einsatzkraft; An der Ategnatastraße"
+geburtstag: 2000-07-29
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

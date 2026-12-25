@@ -7,6 +7,9 @@ aliases: ["FB-P-01133"]
 alter: 47
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "69 Nationalpark"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

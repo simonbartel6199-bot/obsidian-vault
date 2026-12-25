@@ -7,6 +7,12 @@ aliases: ["FB-P-00716"]
 alter: 63
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Hofladen Hamilton; Hof Hamilton; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Hofladen Hamilton"]
+fuehrt: ["Hofladen Hamilton"]
+kinder: ["[[Finlay Hamilton]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

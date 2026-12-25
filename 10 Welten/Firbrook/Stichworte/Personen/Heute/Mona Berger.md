@@ -7,6 +7,9 @@ aliases: ["FB-P-01063"]
 alter: 43
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Fachkraft in der Kläranlage der Stadtwerke; Abwasser"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

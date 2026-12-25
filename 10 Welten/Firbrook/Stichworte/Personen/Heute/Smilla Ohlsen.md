@@ -7,6 +7,9 @@ aliases: ["FB-P-00854"]
 alter: 17
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schülerin am MacCorquodale-Gymnasium; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

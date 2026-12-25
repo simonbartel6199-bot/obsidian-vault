@@ -7,6 +7,9 @@ aliases: ["FB-P-00199"]
 alter: 32
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeikommissarin im Streifendienst; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

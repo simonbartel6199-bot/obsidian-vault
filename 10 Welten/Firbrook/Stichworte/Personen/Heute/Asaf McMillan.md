@@ -7,6 +7,11 @@ aliases: ["FB-P-01103"]
 alter: 35
 viertel: []
 organisation: []
+rolle: "Kita am Feldrand, Kartoffelstraße 86; Leiter der Kita am Feldrand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita am Feldrand"]
+fuehrt: ["Kita am Feldrand"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

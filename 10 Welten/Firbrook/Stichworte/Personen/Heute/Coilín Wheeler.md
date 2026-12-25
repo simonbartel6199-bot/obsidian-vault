@@ -7,6 +7,9 @@ aliases: ["FB-P-01051"]
 alter: 36
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Müllwerker der Stadtwerke; Entsorgung"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

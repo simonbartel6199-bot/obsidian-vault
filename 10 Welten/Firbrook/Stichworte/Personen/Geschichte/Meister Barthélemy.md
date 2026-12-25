@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Barthélemy", "FB-P-00143"]
 zeit:
 organisation: []
+rolle: "Baumeister ist Meister Barthélemy, der mit den Mönchen aus dem Westen kommt und bis zu seinem Tod bleibt"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

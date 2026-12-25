@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00971"]
 zeit: "1936–1936 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1936 · Der Höhenweg: Kurdirektor Neville Hartley legt für die Kurgäste den Höhenweg zwischen Edelweißsee und Miner's …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

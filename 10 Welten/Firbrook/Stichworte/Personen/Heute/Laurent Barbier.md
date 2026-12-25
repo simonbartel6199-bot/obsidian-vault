@@ -7,6 +7,9 @@ aliases: ["FB-P-00611"]
 alter: 50
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Friseur Barbier; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

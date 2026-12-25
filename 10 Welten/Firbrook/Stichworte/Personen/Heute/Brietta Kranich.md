@@ -7,6 +7,9 @@ aliases: ["FB-P-01006"]
 alter: 44
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["[[Neelville]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

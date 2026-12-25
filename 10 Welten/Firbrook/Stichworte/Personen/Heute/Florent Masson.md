@@ -7,6 +7,10 @@ aliases: ["FB-P-00429"]
 alter: 41
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Hofladen Masson; Eigentum und Betrieb; Zwei Hofläden mit Käse, Milch, Eiern, Fleisch und Obst; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Henri Masson]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

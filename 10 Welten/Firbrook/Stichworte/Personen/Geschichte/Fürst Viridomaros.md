@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Viridomaros", "FB-P-00089"]
 zeit:
 organisation: []
+rolle: "Fürst Viridomaros, der letzte aus dem Haus des Cintugnatos, ruft die Männer des Tals zusammen"
 quelle: ["Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

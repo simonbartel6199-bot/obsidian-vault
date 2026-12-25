@@ -7,6 +7,9 @@ aliases: ["FB-P-01401"]
 alter: 47
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Geschäftsführerin der Arena GmbH; Arena und Arenapark"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

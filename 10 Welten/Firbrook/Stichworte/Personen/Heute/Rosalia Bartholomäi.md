@@ -7,6 +7,10 @@ aliases: ["FB-P-01490"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "24"
+ort: ["außerhalb des Tals (Team mit Sitz in Saint-Aldric)"]
+ort_art: "außerhalb des Tals"
+team: ["Saint-Aldric GT4 Racing"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

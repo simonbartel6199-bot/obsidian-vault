@@ -7,6 +7,9 @@ aliases: ["FB-P-00738"]
 alter: 21
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Feuerwehrmann;"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

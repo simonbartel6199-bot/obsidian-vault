@@ -7,6 +7,9 @@ aliases: ["FB-P-00587"]
 alter: 48
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bergsportladen beim Roten Turm; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

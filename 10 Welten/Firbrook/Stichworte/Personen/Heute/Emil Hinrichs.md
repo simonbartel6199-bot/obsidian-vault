@@ -7,6 +7,9 @@ aliases: ["FB-P-00380"]
 alter: 19
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bäckerlehrling; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

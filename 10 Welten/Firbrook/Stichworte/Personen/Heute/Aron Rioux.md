@@ -7,6 +7,11 @@ aliases: ["FB-P-01271"]
 alter: 39
 viertel: []
 organisation: []
+rolle: "Autohaus Rioux; Autohaus Rioux mit Werkstatt und Abschleppdienst rund um die Uhr"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Autohaus Rioux"]
+fuehrt: ["Autohaus Rioux"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

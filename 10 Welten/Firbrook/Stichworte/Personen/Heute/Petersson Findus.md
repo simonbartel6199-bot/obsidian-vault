@@ -7,6 +7,9 @@ aliases: ["FB-P-00775"]
 alter: 55
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Ehrenamtlicher im Tierheim; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

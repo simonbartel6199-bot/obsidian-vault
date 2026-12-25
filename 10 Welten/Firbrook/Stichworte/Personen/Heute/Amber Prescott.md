@@ -7,6 +7,9 @@ aliases: ["FB-P-00215"]
 alter: 45
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Direktorin des Kurhotels; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

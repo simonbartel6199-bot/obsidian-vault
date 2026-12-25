@@ -7,6 +7,11 @@ aliases: ["FB-P-01633"]
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pension Zum Fährmann; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Pension Zum Fährmann"]
+fuehrt: ["Pension Zum Fährmann"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

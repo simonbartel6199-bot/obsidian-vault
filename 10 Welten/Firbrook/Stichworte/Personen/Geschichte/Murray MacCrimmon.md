@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00150"]
 zeit: "1897–1897 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Obersteiger Murray MacCrimmon geht noch einmal hinunter, um die Letzten zu holen, und kommt nicht wieder"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

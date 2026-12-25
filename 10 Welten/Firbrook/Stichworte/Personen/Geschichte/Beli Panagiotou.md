@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01285"]
 zeit: "1958–1958 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1927–1958 · Die Organistin: Beli Panagiotou spielt die Kinoorgel zu jedem Stummfilm, nach 1930 in den Pausen, bis 1958"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00768"]
 alter: 51
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Leiterin des Pflegeheims; Leiterin des Hauses am Eannaplatz; Versorgungszentrum und Pflegeheim"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

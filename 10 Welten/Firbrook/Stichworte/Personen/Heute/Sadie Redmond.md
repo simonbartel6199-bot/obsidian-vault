@@ -7,6 +7,11 @@ aliases: ["FB-P-01599"]
 alter: 24
 viertel: []
 organisation: []
+rolle: "48; Fahrer; Fahrerin, Startnummer 48"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+team: ["FBM Racing"]
+verwandt: ["[[Bérénice Fitz-Néel]]"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

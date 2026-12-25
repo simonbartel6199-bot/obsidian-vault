@@ -7,6 +7,9 @@ aliases: ["FB-P-01366"]
 alter: 29
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Betriebshelferin der Genossenschaft der Höfe; Höfe; Betriebshelferin"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

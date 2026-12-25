@@ -7,6 +7,10 @@ aliases: ["FB-P-01411"]
 alter: 18
 viertel: []
 organisation: []
+rolle: "22; Fahrer; Fahrerin, Startnummer 22"
+ort: ["außerhalb des Tals (Team mit Sitz in Halbrook)"]
+ort_art: "außerhalb des Tals"
+team: ["Takahashi Motorsport"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

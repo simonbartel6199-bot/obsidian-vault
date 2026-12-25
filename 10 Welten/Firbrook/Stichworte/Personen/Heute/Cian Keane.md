@@ -7,6 +7,10 @@ aliases: ["FB-P-00301"]
 alter: 41
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Kneipe Zum Säumer; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Kneipe Zum Säumer"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

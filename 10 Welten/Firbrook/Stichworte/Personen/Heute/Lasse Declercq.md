@@ -7,6 +7,10 @@ aliases: ["FB-P-01427"]
 alter: 41
 viertel: []
 organisation: []
+rolle: "92; Fahrer; Fahrer, Startnummer 92, Porsche 718 Cayman GT4 RS Clubsport"
+ort: ["außerhalb des Tals (Team mit Sitz in Fort Bellamy)"]
+ort_art: "außerhalb des Tals"
+team: ["Durand Cup Racing"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

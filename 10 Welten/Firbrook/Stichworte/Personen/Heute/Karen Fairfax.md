@@ -7,6 +7,9 @@ aliases: ["FB-P-00570"]
 alter: 59
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; 10 Hauptamt"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

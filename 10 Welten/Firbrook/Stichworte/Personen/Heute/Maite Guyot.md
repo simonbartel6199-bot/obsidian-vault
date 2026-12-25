@@ -7,6 +7,10 @@ aliases: ["FB-P-01406"]
 alter: 42
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Kfz-Meisterin, Teamchefin des Nachwuchsteams im Automobilclub Salzpass; Blandovikastraße; Teamchefin"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+fuehrt: ["Nachwuchsteam des Automobilclubs Salzpass"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

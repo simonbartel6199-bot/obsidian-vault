@@ -7,6 +7,10 @@ aliases: ["FB-P-00502"]
 alter: 30
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "aus dem Tal (Candlewick-Familie)"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Candlewick HC]]"]
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

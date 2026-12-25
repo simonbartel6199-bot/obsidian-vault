@@ -7,6 +7,9 @@ aliases: ["FB-P-01326"]
 alter: 29
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Pferdewirtin; Hof Larivière; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

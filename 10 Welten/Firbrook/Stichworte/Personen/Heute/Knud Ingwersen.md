@@ -7,6 +7,10 @@ aliases: ["FB-P-00595"]
 alter: 78
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Stammtisch im Gasthaus Zum Netz; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Gasthaus Zum Netz"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

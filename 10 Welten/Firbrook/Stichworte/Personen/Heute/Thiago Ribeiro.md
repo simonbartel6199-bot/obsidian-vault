@@ -7,6 +7,10 @@ aliases: ["FB-P-00896"]
 alter: 24
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Rechtsaußen"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook Athletic 1900]]"]
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

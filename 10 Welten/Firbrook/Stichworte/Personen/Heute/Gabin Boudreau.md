@@ -7,6 +7,10 @@ aliases: ["FB-P-01345"]
 alter: 29
 viertel: ["[[Boudreau-Hof]]"]
 organisation: []
+rolle: "Landwirt; Boudreau-Hof, Kartoffelhof"
+ort: ["[[Boudreau-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Boudreau-Hof]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

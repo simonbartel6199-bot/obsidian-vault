@@ -7,6 +7,9 @@ aliases: ["FB-P-01001"]
 alter: 66
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

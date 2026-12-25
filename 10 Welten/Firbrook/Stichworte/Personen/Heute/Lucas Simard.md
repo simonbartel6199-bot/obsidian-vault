@@ -7,6 +7,9 @@ aliases: ["FB-P-00641"]
 alter: 19
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Ordner; Stadion und Festwiese"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Polizei", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

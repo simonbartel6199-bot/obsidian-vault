@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00177"]
 zeit: "1918–1920 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Oberschwester Shona MacPhail hält das Krankenhaus zwei Winter lang am Laufen …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00363"]
 alter: 37
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Schulsozialarbeiterin; Schulzentrum"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

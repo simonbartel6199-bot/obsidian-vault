@@ -7,6 +7,12 @@ aliases: ["FB-P-01542"]
 alter: 21
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Studentin der Geschichte, Aushilfe im Café Justine; Justine, Simon (am Kaffeewagen); Cottages"
+geburtstag: 2005-02-02
+ort: ["[[Cottages (Klosterbrunn)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Cottages (Klosterbrunn)]]"]
+arbeit: ["Café Justine"]
 quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Klosterbrunn", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

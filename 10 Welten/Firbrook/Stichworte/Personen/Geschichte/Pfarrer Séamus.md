@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Séamus", "FB-P-00163"]
 zeit: "1852–1852 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Pfarrer Séamus lässt eine neue aus Rundholz auf Feldstein bauen, mit spitzen Fenstern"
 quelle: ["Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

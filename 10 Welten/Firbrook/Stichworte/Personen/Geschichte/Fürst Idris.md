@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Idris", "FB-P-00082"]
 zeit: "1520–1662 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Fürst Idris lässt ab 1520 oberhalb der Stadt einen Seitenarm abzweigen und als Mühlkanal durch die Stadt führen"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

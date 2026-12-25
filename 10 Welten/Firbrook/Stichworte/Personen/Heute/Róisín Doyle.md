@@ -7,6 +7,11 @@ aliases: ["FB-P-00824"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Gasthaus an der Salzbrücke; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Gasthaus an der Salzbrücke"]
+fuehrt: ["Gasthaus an der Salzbrücke"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00735"]
 alter: 61
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Rentner; 6; Eannaplatz und Feldkirche"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

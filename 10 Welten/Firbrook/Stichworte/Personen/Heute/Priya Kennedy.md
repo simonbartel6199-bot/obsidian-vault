@@ -7,6 +7,9 @@ aliases: ["FB-P-00782"]
 alter: 38
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Hausärztin; Gartenfeld; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

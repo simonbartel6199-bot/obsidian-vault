@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Tancrède le Roux", "FB-P-00182"]
 zeit: "1000–1712 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten aus dem Haus des Tancrède siegt der …"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Themenband_Kultur_und_Medien", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

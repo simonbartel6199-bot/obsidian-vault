@@ -7,6 +7,9 @@ aliases: ["FB-P-00712"]
 alter: 30
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Videoanalyst"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

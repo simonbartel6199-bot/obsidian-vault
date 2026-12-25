@@ -7,6 +7,9 @@ aliases: ["FB-P-01521"]
 alter: 41
 viertel: []
 organisation: []
+rolle: "30"
+ort: ["außerhalb des Tals (Privatfahrerin, Ellingford)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

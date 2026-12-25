@@ -7,6 +7,9 @@ aliases: ["FB-P-00330"]
 alter: 31
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Pfleger im Krankenhaus; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

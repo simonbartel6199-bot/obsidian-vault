@@ -7,6 +7,9 @@ aliases: ["FB-P-01160"]
 alter: 43
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Kriminalhauptkommissarin, Gewalt und Todesermittlungen"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

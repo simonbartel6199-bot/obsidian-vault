@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: [Rhiannon]
 liegt_in: "[[Burg (Unterstadt)|Burg]]"
 zeit: "um 1403–1470 (1420 siebzehn, 1470 siebenundsechzig Jahre alt), Fürstin 1420–1470"
+rolle: "Herrscht 1420–1470 aus eigenem Recht über das Tal, die erste große Frau der Stadt"
 quelle: Geschichtsbuch
 tags: [firbrook, stichwort, person, geschichte, entwurf, handgepflegt]
 ---

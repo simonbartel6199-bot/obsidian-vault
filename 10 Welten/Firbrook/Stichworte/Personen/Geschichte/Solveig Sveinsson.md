@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00179"]
 zeit: "1895–1931 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Edith Hinrichsen (79), Bewohnerin — wohnt im Haus, das Solveig Sveinsson 1931 für ihre Eltern baute …"
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Oertliches_Netz_Fischerwiek", "Themenband_Weihnachten_und_Advent", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

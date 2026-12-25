@@ -7,6 +7,11 @@ aliases: ["FB-P-01265"]
 alter: 43
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Töpferei Laflamme; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Töpferei Laflamme"]
+fuehrt: ["Töpferei Laflamme"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

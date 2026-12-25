@@ -7,6 +7,11 @@ aliases: ["FB-P-01546"]
 alter: 23
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Boutique Maëlle; Untertorstraße und Salzstraße"
+geburtstag: 2003-10-16
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Boutique Maëlle"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

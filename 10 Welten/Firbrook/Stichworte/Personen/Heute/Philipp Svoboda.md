@@ -7,6 +7,10 @@ aliases: ["FB-P-01458"]
 alter: 25
 viertel: []
 organisation: []
+rolle: "41"
+ort: ["außerhalb des Tals (Team mit Sitz in Corrbridge)"]
+ort_art: "außerhalb des Tals"
+team: ["Corrbridge Tourenwagen-Team"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

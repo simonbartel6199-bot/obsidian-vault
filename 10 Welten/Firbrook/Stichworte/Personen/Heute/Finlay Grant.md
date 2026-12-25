@@ -7,6 +7,11 @@ aliases: ["FB-P-00419"]
 alter: 40
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Metzgerei Grant; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Metzgerei Grant"]
+fuehrt: ["Metzgerei Grant"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

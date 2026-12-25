@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Maredudd", "FB-P-00059"]
 zeit: "1259–1462 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Gräber der Dombaumeister im Gang zur Sakristei: Vepotalos, Maredudd, Tomos und Lorcan …"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

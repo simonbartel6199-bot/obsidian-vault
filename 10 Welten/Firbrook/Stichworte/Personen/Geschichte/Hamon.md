@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00108"]
 zeit:
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Hamon, der Sohn des Néel, besitzt den größten Stier im Tal, ein schwarzes Tier, das man bis zum Kessel brüllen hört"
 quelle: ["Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

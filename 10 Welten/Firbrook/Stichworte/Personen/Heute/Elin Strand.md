@@ -7,6 +7,9 @@ aliases: ["FB-P-00373"]
 alter: 28
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "NotSan"
+ort: ["[[Rettungswache (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

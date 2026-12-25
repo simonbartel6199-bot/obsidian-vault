@@ -7,6 +7,9 @@ aliases: ["FB-P-01235"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "Geriatrie"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00908"]
 alter: 46
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Organist an der Kathedrale; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Pilgerstraße (Neustadt)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Pilgerstraße (Neustadt)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,7 +6,7 @@ in der Datenbank“). Läuft nach jedem Push als GitHub Action (.github/workflow
 Reihenfolge:
   0. jahreswechsel.py        – am Stichtag 1. Juli nach dem Bezugsjahr: alle ohne festes Geburtsdatum ein Jahr älter, die übrigen genau
   1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
-  2. alle_notizen.sh         – Stichwortnotizen, Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
+  2. alle_notizen.sh         – Stichwortnotizen (mit eigenschaften.py: Ort, Arbeit, Familie, Geburtstag), Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
   4. entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
   5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde, was Simon ansehen sollte und welche festen

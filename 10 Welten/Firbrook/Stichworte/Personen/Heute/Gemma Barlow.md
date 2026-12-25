@@ -7,6 +7,9 @@ aliases: ["FB-P-00446"]
 alter: 42
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Betreuung, stellvertretende Leitung der Schnelleinsatzgruppen"
+ort: ["[[Rettungswache (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

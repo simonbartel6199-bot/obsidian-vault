@@ -7,6 +7,9 @@ aliases: ["Beigeordnete Sandrine Morel", "FB-P-00831"]
 alter: 48
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; III · Soziales, Jugend und Bildung; Beigeordnete, Dezernat III; Beigeordnete, Soziales, Jugend und Bildung"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

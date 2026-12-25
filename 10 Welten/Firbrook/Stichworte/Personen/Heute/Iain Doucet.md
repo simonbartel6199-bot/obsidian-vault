@@ -7,6 +7,9 @@ aliases: ["FB-P-00501"]
 alter: 60
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Lodge mit den ochsenblutroten Läden; Betrieb; Drei Gasthäuser mit Frühstückspension; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

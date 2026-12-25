@@ -7,6 +7,11 @@ aliases: ["FB-P-01104"]
 alter: 33
 viertel: []
 organisation: []
+rolle: "Kita der Freien evangelischen Gemeinde, Groppenstraße 81; Leiterin der Kita der Freien evangelischen Gemeinde; Leitung"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Organisation"
+arbeit: ["Kita der Freien evangelischen Gemeinde"]
+fuehrt: ["Kita der Freien evangelischen Gemeinde"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00974"]
 zeit:
 organisation: []
+rolle: "Pferdepfleger Ruaridh Munro versorgt sie und fährt an den Adventssonntagen den Schlittenzug"
 quelle: ["Bauwerksbuch_Burg"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

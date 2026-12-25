@@ -7,6 +7,10 @@ aliases: ["FB-P-00259"]
 alter: 54
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Kneipe Zum Kran; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Kneipe Zum Kran"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

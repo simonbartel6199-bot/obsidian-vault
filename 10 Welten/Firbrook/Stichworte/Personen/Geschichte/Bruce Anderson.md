@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01188"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Bruce Anderson, Fernmelder bei der Post, baut auf der Bergstation einen Umsetzer …"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

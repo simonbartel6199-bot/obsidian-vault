@@ -7,6 +7,10 @@ aliases: ["FB-P-00627"]
 alter: 34
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberbrandmeister; Zugführer"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+geschwister: ["[[Yara Haddad]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

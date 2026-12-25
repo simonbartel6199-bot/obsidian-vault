@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00103"]
 zeit: "1316–1316 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Komtur Guillaume von der Kommende reitet zwischen den Linien hin und her …"
 quelle: ["Geschichtsbuch", "Motorsportchronik_Firbrook", "Organisationsband_Polizei", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

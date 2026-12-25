@@ -7,6 +7,9 @@ aliases: ["FB-P-01524"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "40"
+ort: ["außerhalb des Tals (Privatfahrer, Glenrowan)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

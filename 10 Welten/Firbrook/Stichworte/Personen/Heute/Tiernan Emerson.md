@@ -7,6 +7,9 @@ aliases: ["FB-P-01058"]
 alter: 25
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Winterdienst im Bauhof der Stadtwerke; Bauhof"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

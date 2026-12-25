@@ -7,6 +7,10 @@ aliases: ["FB-P-01363"]
 alter: 34
 viertel: ["[[Schwarzturmalm (Gebirge)]]"]
 organisation: []
+rolle: "Hirtin auf der Schwarzturmalm; Schwarzturmalm; Hirtin"
+ort: ["[[Schwarzturmalm (Gebirge)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Schwarzturmalm (Gebirge)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

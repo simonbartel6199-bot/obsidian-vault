@@ -7,6 +7,9 @@ aliases: ["Beigeordneter Iwan Lowther", "FB-P-00532"]
 alter: 49
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; IV · Bauen und Umwelt; Beigeordneter, Dezernat IV; Beigeordneter, Bauen und Umwelt"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

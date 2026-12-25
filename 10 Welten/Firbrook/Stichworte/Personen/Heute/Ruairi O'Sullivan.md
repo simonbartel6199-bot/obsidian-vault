@@ -7,6 +7,11 @@ aliases: ["FB-P-00818"]
 alter: 41
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Brandmeister; Gruppenführer"
+ort: ["[[Unterstadt]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Unterstadt]]"]
+kinder: ["[[Siobhan O'Sullivan]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

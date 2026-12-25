@@ -7,6 +7,9 @@ aliases: ["FB-P-01024"]
 alter: 48
 viertel: []
 organisation: []
+rolle: "Ältester, Kasse und Gebäude"
+ort: ["[[Neelville]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

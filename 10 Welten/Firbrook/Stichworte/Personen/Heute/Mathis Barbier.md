@@ -7,6 +7,9 @@ aliases: ["FB-P-00683"]
 alter: 20
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Koch in Ausbildung in der Burgschenke; Burg und Burgweg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

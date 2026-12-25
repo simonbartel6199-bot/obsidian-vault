@@ -7,6 +7,9 @@ aliases: ["FB-P-01308"]
 alter: 58
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Geschäftsführerin und Programmchefin von Kanal 9; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

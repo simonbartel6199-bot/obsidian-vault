@@ -7,6 +7,11 @@ aliases: ["FB-P-01106"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Kita im Süden, Ó-Riain-Straße 4; Leiterin der Kita im Süden"
+ort: ["[[Unterstadt]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Süden"]
+fuehrt: ["Kita im Süden"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

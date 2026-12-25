@@ -7,6 +7,11 @@ aliases: ["FB-P-01589"]
 alter: 26
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Barkeeperin in Isabeaus Bar; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
+arbeit: ["Isabeaus Bar"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

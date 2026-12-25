@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00045"]
 zeit: "1878–1878 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Cathal MacEachern, ein Enkel des Iestyn, bringt den Korb mit der Erde zurück …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

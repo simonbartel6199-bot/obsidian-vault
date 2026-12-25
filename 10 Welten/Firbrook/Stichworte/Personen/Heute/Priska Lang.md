@@ -7,6 +7,9 @@ aliases: ["FB-P-01081"]
 alter: 30
 viertel: []
 organisation: []
+rolle: "Integrationshelferin am Gymnasium"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

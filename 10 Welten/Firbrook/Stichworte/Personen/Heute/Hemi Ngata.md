@@ -7,6 +7,10 @@ aliases: ["FB-P-00492"]
 alter: 43
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "stellvertretende Wachleitung; stellvertretende Wachleitung"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Fischerwiek]]"]
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

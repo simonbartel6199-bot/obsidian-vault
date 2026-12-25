@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00132"]
 zeit: "1914–1930 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1912–1930 · Die jüngeren Pavillons: Die Architektin Lorna Ogilvy baut sachlicher weiter"
 quelle: ["Gebaeudefuehrer", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

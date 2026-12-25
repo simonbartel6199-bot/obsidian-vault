@@ -7,6 +7,9 @@ aliases: ["FB-P-00798"]
 alter: 38
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Mechaniker bei den Verkehrsbetrieben; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

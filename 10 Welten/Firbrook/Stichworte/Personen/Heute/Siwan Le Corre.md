@@ -7,6 +7,10 @@ aliases: ["FB-P-01598"]
 alter: 34
 viertel: []
 organisation: []
+rolle: "Teamchefin"
+ort: ["Außengebiet Ost"]
+ort_art: "Organisation"
+fuehrt: ["FBM Racing"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

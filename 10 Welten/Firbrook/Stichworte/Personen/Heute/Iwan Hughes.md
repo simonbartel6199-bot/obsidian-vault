@@ -7,6 +7,9 @@ aliases: ["FB-P-00531"]
 alter: 44
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Co-Trainer"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

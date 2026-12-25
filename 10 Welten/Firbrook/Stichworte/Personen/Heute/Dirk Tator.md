@@ -7,6 +7,9 @@ aliases: ["FB-P-00341"]
 alter: 55
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Dirigent der Blaskapelle; Dirigent; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

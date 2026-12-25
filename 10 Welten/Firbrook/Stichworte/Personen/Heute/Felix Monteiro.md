@@ -7,6 +7,9 @@ aliases: ["FB-P-00401"]
 alter: 31
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrmann; seit 2018, 8 Jahre, AL·EX 015, Hauptfeuerwehrmann, Truppführer, Motorkettensäge"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

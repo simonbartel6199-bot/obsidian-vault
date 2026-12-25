@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Baudouin", "FB-P-00024"]
 zeit: "1601–1601 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Baumeister ist Baudouin, ein Meister aus dem Nordwesten …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

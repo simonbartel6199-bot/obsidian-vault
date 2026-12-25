@@ -7,6 +7,9 @@ aliases: ["FB-P-00825"]
 alter: 49
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Restauratorin in der Handschriftenwerkstatt; Kloster und Hochschule"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

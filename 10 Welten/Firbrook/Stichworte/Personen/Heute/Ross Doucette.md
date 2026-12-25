@@ -7,6 +7,9 @@ aliases: ["FB-P-00812"]
 alter: 69
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Mitglied, früherer Zeugwart"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

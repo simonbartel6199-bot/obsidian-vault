@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00136"]
 zeit: "1566–1909 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Mairi, die Meisterin des Spitals der Nuala, holt die alten Regeln der Nuala aus der Truhe: Kranke vor die Mauer …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

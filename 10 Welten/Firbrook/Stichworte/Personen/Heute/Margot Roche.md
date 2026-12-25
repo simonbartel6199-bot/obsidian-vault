@@ -7,6 +7,10 @@ aliases: ["FB-P-01355"]
 alter: 19
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Auszubildende; Höfe; Tierwirtin, Fachrichtung Schäferei"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Estelle Roche]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

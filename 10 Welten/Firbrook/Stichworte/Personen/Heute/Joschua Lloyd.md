@@ -7,6 +7,9 @@ aliases: ["FB-P-01075"]
 alter: 45
 viertel: []
 organisation: []
+rolle: "Rektor der Grundschule Kirchacker"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

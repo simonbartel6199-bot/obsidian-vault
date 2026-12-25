@@ -7,6 +7,10 @@ aliases: ["FB-P-01450"]
 alter: 32
 viertel: []
 organisation: []
+rolle: "5"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
+team: ["Team Firwater"]
 quelle: ["Buch_der_Menschen_Firbrook", "Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

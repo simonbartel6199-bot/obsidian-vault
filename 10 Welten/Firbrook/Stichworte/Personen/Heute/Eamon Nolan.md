@@ -7,6 +7,11 @@ aliases: ["FB-P-00362"]
 alter: 60
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Hotel Lindenhof; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Hotel Lindenhof"]
+fuehrt: ["Hotel Lindenhof"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01262"]
 alter: 65
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Uhrmacher; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Uhrmacher Wynn"]
+fuehrt: ["Uhrmacher Wynn"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

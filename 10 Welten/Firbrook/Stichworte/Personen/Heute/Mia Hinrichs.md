@@ -7,6 +7,10 @@ aliases: ["FB-P-00704"]
 alter: 21
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "aus Gartenfeld"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

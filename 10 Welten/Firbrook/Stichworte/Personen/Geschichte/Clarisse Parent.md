@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01067"]
 zeit:
 organisation: ["[[Stadtwerke]]"]
+rolle: "Die Ingenieurin Clarisse Parent baut flussabwärts der Stadt die Kläranlage im Außengebiet Süd, rund 200 × 150 m groß …"
 quelle: ["Organisationsband_Stadtwerke", "Themenband_Infrastruktur"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

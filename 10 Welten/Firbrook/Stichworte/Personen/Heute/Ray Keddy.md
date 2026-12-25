@@ -5,6 +5,7 @@ id: FB-P-00986
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00986"]
 zeit: "1979–2019 (Jahreszahlen in den Fundstellen)"
+rolle: "Frühere Cheftrainer: Yvon Gaudreau (1979–1990), Glen Rafuse (1990–2003), Anders Wiklund (2003–2011) …"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

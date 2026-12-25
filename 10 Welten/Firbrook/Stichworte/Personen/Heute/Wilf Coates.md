@@ -7,6 +7,9 @@ aliases: ["FB-P-00936"]
 alter: 81
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Bewohner am Hang; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

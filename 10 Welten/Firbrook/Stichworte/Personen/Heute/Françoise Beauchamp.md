@@ -7,6 +7,9 @@ aliases: ["FB-P-01017"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "Älteste, Vorsitz des Gemeinderats"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00998"]
 alter: 44
 viertel: []
 organisation: []
+rolle: "Vorsitz; Ritterschaft vom Burghügel"
+ort: ["[[Unterstadt]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

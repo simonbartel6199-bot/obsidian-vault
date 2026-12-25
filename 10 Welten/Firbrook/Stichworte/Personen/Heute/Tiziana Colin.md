@@ -7,6 +7,11 @@ aliases: ["FB-P-01386"]
 alter: 58
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Zimmermeisterin; Bürgerliste Firbrook; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Zimmerei Colin"]
+fuehrt: ["Bürgerliste Firbrook", "Zimmerei Colin"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

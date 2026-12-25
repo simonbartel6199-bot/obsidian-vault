@@ -7,6 +7,12 @@ aliases: ["FB-P-01548"]
 alter: 56
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Uhrmacher; Uhrmacherwerkstatt; Gassen"
+geburtstag: 1970-11-04
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Maëlle Thibodeau]]", "[[Maxime Thibodeau]]"]
+partner: ["[[Véronique Thibodeau]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

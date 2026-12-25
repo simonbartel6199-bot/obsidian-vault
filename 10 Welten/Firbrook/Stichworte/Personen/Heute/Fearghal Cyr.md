@@ -7,6 +7,10 @@ aliases: ["FB-P-01351"]
 alter: 47
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Hufschmied; Höfe; Ranch Leduc"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+partner: ["[[Roxanne Leduc]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

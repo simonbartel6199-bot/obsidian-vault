@@ -7,6 +7,9 @@ aliases: ["FB-P-01504"]
 alter: 71
 viertel: []
 organisation: []
+rolle: "4"
+ort: ["außerhalb des Tals (Privatfahrerin, Val d'Orsenne)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

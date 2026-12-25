@@ -7,6 +7,11 @@ aliases: ["FB-P-00723"]
 alter: 48
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Markt Lemieux; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Markt Lemieux"]
+fuehrt: ["Markt Lemieux"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

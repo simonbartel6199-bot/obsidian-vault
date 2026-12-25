@@ -7,6 +7,11 @@ aliases: ["FB-P-00514"]
 alter: 47
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bäckerei Hinrichs; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Bäckerei Hinrichs"]
+fuehrt: ["Bäckerei Hinrichs"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

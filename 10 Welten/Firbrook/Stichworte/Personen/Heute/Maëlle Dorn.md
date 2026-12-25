@@ -7,6 +7,10 @@ aliases: ["FB-P-01383"]
 alter: 46
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Hausnotruf der Malteser; Hausnotruf"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

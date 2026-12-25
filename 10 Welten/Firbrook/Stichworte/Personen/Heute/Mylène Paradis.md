@@ -7,6 +7,10 @@ aliases: ["FB-P-00719"]
 alter: 46
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Rancherin; Höfe; Ranch Paradis, am Biberweiher"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+kinder: ["[[Rowan Paradis]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

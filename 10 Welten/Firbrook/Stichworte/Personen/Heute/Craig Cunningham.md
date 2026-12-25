@@ -7,6 +7,9 @@ aliases: ["FB-P-00318"]
 alter: 64
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Hausmeister des Schulzentrums; Schulzentrum"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

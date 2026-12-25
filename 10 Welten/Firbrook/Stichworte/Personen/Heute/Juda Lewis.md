@@ -7,6 +7,10 @@ aliases: ["FB-P-01391"]
 alter: 50
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Landwirt; Die Dörfer in der Stadt; Hof Paterson; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+fuehrt: ["Die Dörfer in der Stadt"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

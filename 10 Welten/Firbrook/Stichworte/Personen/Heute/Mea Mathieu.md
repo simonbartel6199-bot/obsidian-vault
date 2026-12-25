@@ -7,6 +7,10 @@ aliases: ["FB-P-01407"]
 alter: 17
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schülerin am MacCorquodale-Gymnasium; Hintergassen; 7; Fahrer; Fahrerin, Startnummer 7"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+team: ["Nachwuchsteam des Automobilclubs Salzpass"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

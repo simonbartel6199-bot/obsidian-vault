@@ -7,6 +7,13 @@ aliases: ["FB-P-01544"]
 alter: 27
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Softwareentwickler; Blandovikastraße"
+geburtstag: 1999-10-02
+ort: ["Blandovikastraße 3"]
+ort_art: "Wohnung"
+wohnort: ["Blandovikastraße 3"]
+eltern: ["[[Denis Gallant]]", "[[Catriona Gallant]]"]
+grosseltern: ["[[Ethel MacAulay]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vollprofil_Simon_Bartel", "Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

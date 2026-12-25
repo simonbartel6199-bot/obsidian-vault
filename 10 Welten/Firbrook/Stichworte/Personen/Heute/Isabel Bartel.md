@@ -7,6 +7,13 @@ aliases: ["FB-P-01533"]
 alter: 75
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Firbrook HK]]"]
+rolle: "Bewohnerin des Pflegeheims; Die 87; Versorgungszentrum und Pflegeheim"
+geburtstag: 1951-06-21
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+kinder: ["[[Damien Bartel]]"]
+enkel: ["[[Simon Bartel]]", "[[Esme Bartel]]"]
+verwandt: ["[[Monique Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Vereinsbuch_Handball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

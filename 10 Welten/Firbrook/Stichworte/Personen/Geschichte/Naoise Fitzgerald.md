@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01176"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Der Säumer Naoise Fitzgerald versucht es im März auf Schneeschuhen über den Salzpass und kommt nicht zurück"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

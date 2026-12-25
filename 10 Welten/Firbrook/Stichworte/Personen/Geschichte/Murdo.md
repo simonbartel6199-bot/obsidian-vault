@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Zolleinnehmer Murdo", "FB-P-01137"]
 zeit:
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Die Zöllner der Stadt unter dem Zolleinnehmer Murdo ziehen in die Ratswaage"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

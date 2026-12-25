@@ -7,6 +7,10 @@ aliases: ["FB-P-01281"]
 alter: 34
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Eigentümerin des Kurhotels; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+verwandt: ["[[Sadie Redmond]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

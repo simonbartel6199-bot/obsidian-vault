@@ -7,6 +7,9 @@ aliases: ["FB-P-00618"]
 alter: 61
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "66 Tiefbau"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

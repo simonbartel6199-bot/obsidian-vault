@@ -7,6 +7,10 @@ aliases: ["FB-P-01459"]
 alter: 23
 viertel: []
 organisation: []
+rolle: "70"
+ort: ["außerhalb des Tals (Team mit Sitz in Ellingford)"]
+ort_art: "außerhalb des Tals"
+team: ["Ellingford Racing"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

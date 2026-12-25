@@ -7,6 +7,9 @@ aliases: ["FB-P-00740"]
 alter: 41
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Fahrradwerkstatt am Bjarnasonweg; Vorsitz; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01495"]
 alter: 26
 viertel: []
 organisation: []
+rolle: "87"
+ort: ["außerhalb des Tals (Privatfahrer, Corrbridge)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

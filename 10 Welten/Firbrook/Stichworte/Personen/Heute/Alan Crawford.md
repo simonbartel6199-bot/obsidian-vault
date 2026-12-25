@@ -7,6 +7,9 @@ aliases: ["FB-P-00203"]
 alter: 69
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Stadionführer; Stadion und Festwiese"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Rotrou", "FB-P-00147"]
 zeit:
 organisation: []
+rolle: "Baumeister ist Meister Rotrou, der den Bergfried aus Buckelquadern und den Hocheingang mit den Löwen baut"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

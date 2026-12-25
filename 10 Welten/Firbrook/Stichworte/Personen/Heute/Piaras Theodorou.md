@@ -7,6 +7,11 @@ aliases: ["FB-P-01630"]
 alter: 64
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Gästehaus Gervaiskai; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Gästehaus Gervaiskai"]
+fuehrt: ["Gästehaus Gervaiskai"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

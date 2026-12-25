@@ -7,6 +7,9 @@ aliases: ["FB-P-01249"]
 alter: 58
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Hotel; Direktor des Hotels; Direktor"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

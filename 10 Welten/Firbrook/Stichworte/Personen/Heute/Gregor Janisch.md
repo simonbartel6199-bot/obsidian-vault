@@ -7,6 +7,9 @@ aliases: ["FB-P-00469"]
 alter: 52
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Organist und Chorleiter; Chorleiter; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_kleinen_Vereine", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

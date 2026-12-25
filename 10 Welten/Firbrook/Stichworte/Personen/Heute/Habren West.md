@@ -7,6 +7,10 @@ aliases: ["FB-P-01434"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "Teamchefin"
+ort: ["außerhalb des Tals (Team mit Sitz in Altenhafen)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Altenhafen Classic"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

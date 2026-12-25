@@ -7,6 +7,10 @@ aliases: ["FB-P-00769"]
 alter: 81
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Vater von Mateo Gallagher, Hauptlöschmeister a"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+kinder: ["[[Mateo Gallagher]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

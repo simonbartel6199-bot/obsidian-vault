@@ -7,6 +7,9 @@ aliases: ["FB-P-01257"]
 alter: 51
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "stellvertretende Rennleiterin, Rennleiterin Stufe A; stellvertretende Rennleiterin"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

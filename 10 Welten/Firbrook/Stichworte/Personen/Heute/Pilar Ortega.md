@@ -7,6 +7,9 @@ aliases: ["FB-P-00777"]
 alter: 26
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeisterin;"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

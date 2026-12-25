@@ -7,6 +7,11 @@ aliases: ["FB-P-00382"]
 alter: 63
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Schnitzer; Betrieb; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["Schnitzerei Pugh"]
+fuehrt: ["Schnitzerei Pugh"]
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

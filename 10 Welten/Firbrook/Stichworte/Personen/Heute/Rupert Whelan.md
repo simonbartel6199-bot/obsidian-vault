@@ -7,6 +7,9 @@ aliases: ["FB-P-01172"]
 alter: 56
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Hausmeister der Grundschule Gartenfeld Nord; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

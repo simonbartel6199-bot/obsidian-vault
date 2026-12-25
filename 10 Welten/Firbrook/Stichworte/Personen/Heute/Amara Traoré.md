@@ -7,6 +7,9 @@ aliases: ["FB-P-00213"]
 alter: 24
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Erzieherin; Kita am Feldrand, Kartoffelstraße 86; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

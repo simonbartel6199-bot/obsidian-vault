@@ -7,6 +7,9 @@ aliases: ["FB-P-01088"]
 alter: 41
 viertel: []
 organisation: []
+rolle: "Pflegepädagoge"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

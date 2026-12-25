@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00169"]
 zeit: "1909–1911 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Gavin Hartley (46), Schwimmmeister im Hallenbad — hat in dem Bad von 1911 schwimmen gelernt, in dem er heute aufpasst …"
 quelle: ["Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

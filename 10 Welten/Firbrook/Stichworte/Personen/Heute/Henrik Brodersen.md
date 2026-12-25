@@ -7,6 +7,9 @@ aliases: ["FB-P-00494"]
 alter: 54
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Mandat und Betrieb; Ortsbürgermeister; *im Nebenerwerb*"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

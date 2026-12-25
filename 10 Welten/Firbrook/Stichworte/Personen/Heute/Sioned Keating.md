@@ -7,6 +7,10 @@ aliases: ["FB-P-01611"]
 alter: 51
 viertel: []
 organisation: []
+rolle: "72"
+ort: ["außerhalb des Tals (Team mit Sitz in Stonehaven)"]
+ort_art: "außerhalb des Tals"
+team: ["Barre Motorsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

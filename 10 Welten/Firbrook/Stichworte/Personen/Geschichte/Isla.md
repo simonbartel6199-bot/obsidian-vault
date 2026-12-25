@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00121"]
 zeit: "1763–1923 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
+rolle: "Isla, die Tochter eines Tuchhändlers, hat bei einem Mönch heimlich lesen gelernt"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht", "Themenband_Bildung", "Viertelband_Klosterbrunn", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

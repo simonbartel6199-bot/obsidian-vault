@@ -7,6 +7,11 @@ aliases: ["FB-P-00887"]
 alter: 39
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "General Store mit Post und Café; Betrieb und Eigentum; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["General Store Hynes"]
+fuehrt: ["General Store Hynes"]
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

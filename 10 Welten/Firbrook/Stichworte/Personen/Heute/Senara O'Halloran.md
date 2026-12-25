@@ -7,6 +7,15 @@ aliases: ["FB-P-01585"]
 alter: 25
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Servicekraft bei O'Halloran · Bankett & Service; Kurviertel"
+geburtstag: 2001-04-07
+ort: ["Kurstraße 5"]
+ort_art: "Wohnung"
+wohnort: ["Kurstraße 5"]
+arbeit: ["O'Halloran · Bankett & Service"]
+eltern: ["[[Mághnus O'Halloran]]", "[[Bronagh O'Halloran]]"]
+partner: ["[[Justin Bannerman]]"]
+grosseltern: ["[[Séarlas O'Halloran]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn", "Vollprofil_Senara_OHalloran"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01618"]
 alter: 22
 viertel: []
 organisation: []
+rolle: "90"
+ort: ["außerhalb des Tals (Team mit Sitz in Ellingford)"]
+ort_art: "außerhalb des Tals"
+team: ["MacVicar Racing"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

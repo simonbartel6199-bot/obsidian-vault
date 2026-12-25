@@ -7,6 +7,9 @@ aliases: ["FB-P-00214"]
 alter: 63
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Bewohner des größten Hauses am Anger; Eigentum; Anger"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

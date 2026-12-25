@@ -7,6 +7,11 @@ aliases: ["FB-P-01099"]
 alter: 35
 viertel: []
 organisation: []
+rolle: "Kita der Gärtnerkirche, Möhrenstraße 144; Leiter der Kita der Gärtnerkirche; Leitung"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita der Gärtnerkirche"]
+fuehrt: ["Kita der Gärtnerkirche"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

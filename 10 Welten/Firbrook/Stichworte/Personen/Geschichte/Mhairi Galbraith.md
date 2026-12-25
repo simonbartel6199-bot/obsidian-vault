@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00967"]
 zeit: "1934–1934 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
+rolle: "1934, von Mhairi Galbraith und den Freunden, mit denen sie die Karseehütte baute"
 quelle: ["Buch_der_kleinen_Vereine", "Gebaeudefuehrer", "Organisationsband_Bergwacht", "Themenband_Vereine_und_Sport"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00943"]
 alter: 21
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Feuerwehrfrau; seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrfrau, Truppmann 2"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+geschwister: ["[[Linus Haddad]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

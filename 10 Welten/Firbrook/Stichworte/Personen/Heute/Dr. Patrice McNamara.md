@@ -7,6 +7,9 @@ aliases: ["Patrice McNamara", "FB-P-01218"]
 alter: 57
 viertel: []
 organisation: []
+rolle: "Ärztlicher Direktor, Chefarzt der Inneren Medizin; Innere Medizin"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

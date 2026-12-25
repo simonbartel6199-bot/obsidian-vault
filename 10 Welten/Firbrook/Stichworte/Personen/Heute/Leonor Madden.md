@@ -7,6 +7,11 @@ aliases: ["FB-P-01102"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "Kita Erdbeerstraße, Erdbeerstraße 135; Leiterin der Kita Erdbeerstraße"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Erdbeerstraße"]
+fuehrt: ["Kita Erdbeerstraße"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

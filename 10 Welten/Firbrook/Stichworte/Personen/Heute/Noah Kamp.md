@@ -7,6 +7,9 @@ aliases: ["FB-P-00743"]
 alter: 28
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Zimmerergeselle bei Moreau; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

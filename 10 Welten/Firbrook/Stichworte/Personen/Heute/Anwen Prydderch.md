@@ -7,6 +7,9 @@ aliases: ["FB-P-01028"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "Älteste, Kinder, Jugend und Familien"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

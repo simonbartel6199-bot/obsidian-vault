@@ -7,6 +7,9 @@ aliases: ["FB-P-00396"]
 alter: 45
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Schreiner im Nebenhaus; Bunte Reihe"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

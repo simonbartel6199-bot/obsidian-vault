@@ -7,6 +7,9 @@ aliases: ["FB-P-00480"]
 alter: 73
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Bewohner; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

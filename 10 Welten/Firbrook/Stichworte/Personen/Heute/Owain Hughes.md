@@ -7,6 +7,9 @@ aliases: ["FB-P-00763"]
 alter: 29
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Koch im Hotel; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

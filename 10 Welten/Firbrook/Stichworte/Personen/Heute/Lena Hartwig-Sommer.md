@@ -7,6 +7,9 @@ aliases: ["FB-P-00621"]
 alter: 29
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau; seit 2020, 6 Jahre, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Maschinistin, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

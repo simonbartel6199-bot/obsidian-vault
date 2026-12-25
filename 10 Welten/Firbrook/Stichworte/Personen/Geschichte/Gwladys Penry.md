@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00106"]
 zeit: "1968–1968 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
+rolle: "Die Ingenieurin Gwladys Penry baut die Anlage zum Heizkraftwerk mit Fernwärme für die Stadt um"
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Themenband_Infrastruktur"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

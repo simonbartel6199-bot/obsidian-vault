@@ -7,6 +7,9 @@ aliases: ["FB-P-00441"]
 alter: 61
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Freiwillige Feuerwehr Candlewick]]"]
+rolle: "Gerätewart"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

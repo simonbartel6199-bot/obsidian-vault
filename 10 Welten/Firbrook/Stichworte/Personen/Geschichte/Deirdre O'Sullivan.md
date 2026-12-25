@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00057"]
 zeit: "2017–2017 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "2008–2017 · Deirdre O'Sullivan: Die frühere Spielerin aus den Amateurjahren trainiert die Mannschaft …"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

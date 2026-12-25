@@ -7,6 +7,9 @@ aliases: ["FB-P-00418"]
 alter: 38
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Betreuer im Jugendzentrum; Schulzentrum"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00474"]
 alter: 52
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Leitung Rettungsdienst; Leitung Rettungsdienst"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Klosterbrunn]]"]
 quelle: ["Organisationsband_Rettungsdienst", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

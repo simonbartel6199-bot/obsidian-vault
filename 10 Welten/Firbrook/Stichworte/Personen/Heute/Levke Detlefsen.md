@@ -7,6 +7,9 @@ aliases: ["FB-P-00623"]
 alter: 33
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Physiotherapeutin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

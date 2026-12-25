@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01187"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Glynn Watkins, Skilehrer an der Talstation …"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Branwen", "FB-P-00172"]
 zeit: "1499–1499 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Seine Schwester Branwen übernimmt die Führung, bis sein Sohn alt genug ist"
 quelle: ["Bauwerksbuch_Burg", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

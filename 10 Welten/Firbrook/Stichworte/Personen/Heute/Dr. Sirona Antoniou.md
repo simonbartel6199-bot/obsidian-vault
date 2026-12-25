@@ -7,6 +7,9 @@ aliases: ["Sirona Antoniou", "FB-P-01125"]
 alter: 54
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "53 Gesundheitsamt; 53 Gesundheitsamt, Amtsärztin"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

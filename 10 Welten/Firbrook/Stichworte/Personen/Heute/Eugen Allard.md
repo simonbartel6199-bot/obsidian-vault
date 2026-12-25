@@ -7,6 +7,9 @@ aliases: ["FB-P-00389"]
 alter: 76
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Stadtführer; Ehrenamtliche Führung; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

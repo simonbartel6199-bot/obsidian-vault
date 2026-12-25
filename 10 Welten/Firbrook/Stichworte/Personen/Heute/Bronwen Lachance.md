@@ -7,6 +7,9 @@ aliases: ["FB-P-01311"]
 alter: 39
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Sprecherin der Mittagspost; 12–12:30 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

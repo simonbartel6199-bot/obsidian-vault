@@ -7,6 +7,9 @@ aliases: ["FB-P-00902"]
 alter: 36
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2014, AL·EX 015, Löschmeister, Truppführer, Maschinist, Motorkettensäge, Wechsellader"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

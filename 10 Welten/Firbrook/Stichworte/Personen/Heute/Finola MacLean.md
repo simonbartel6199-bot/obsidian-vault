@@ -7,6 +7,11 @@ aliases: ["FB-P-00424"]
 alter: 36
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Gärtnerei MacLean; 4; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Gärtnerei MacLean"]
+fuehrt: ["Gärtnerei MacLean"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-00697"]
 alter: 51
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Hotel mit Saloon-Bar; Betrieb; Hotel mit Saloon-Bar und Zimmern; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["Hotel Sutherland"]
+fuehrt: ["Hotel Sutherland"]
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00141"]
 zeit: "1920–1920 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtverwaltung Firbrook]]", "[[Firbrook Athletic 1900]]"]
+rolle: "Maud Rennie wird die erste Bürgermeisterin der Stadt"
 quelle: ["Geschichtsbuch", "Organisationsband_Stadtverwaltung", "Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

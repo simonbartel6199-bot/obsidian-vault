@@ -7,6 +7,9 @@ aliases: ["FB-P-01243"]
 alter: 36
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Werkstatt; Elektriker"
+ort: ["[[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

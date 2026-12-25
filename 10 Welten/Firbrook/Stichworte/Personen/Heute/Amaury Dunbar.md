@@ -7,6 +7,9 @@ aliases: ["FB-P-01151"]
 alter: 36
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeioberkommissar im Außenposten Candlewick"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

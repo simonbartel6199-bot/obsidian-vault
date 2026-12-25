@@ -7,6 +7,10 @@ aliases: ["FB-P-00910"]
 alter: 10
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Schüler; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Freya Wiese]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

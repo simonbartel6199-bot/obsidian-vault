@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Tomos", "FB-P-00060"]
 zeit: "1259–1486 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im selben Jahrzehnt vollendet Dombaumeister Tomos die Westtürme der Kathedrale"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

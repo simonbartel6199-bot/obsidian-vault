@@ -7,6 +7,9 @@ aliases: ["FB-P-01253"]
 alter: 45
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Streckendienst, Fahrer Safety Car 1; Streckendienst und Safety Car"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

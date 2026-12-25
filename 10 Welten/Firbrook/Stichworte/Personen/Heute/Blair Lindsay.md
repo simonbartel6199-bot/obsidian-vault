@@ -7,6 +7,9 @@ aliases: ["FB-P-00264"]
 alter: 31
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Malerin; 14; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

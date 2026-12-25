@@ -7,6 +7,11 @@ aliases: ["FB-P-00730"]
 alter: 46
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Mineralienladen; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
+arbeit: ["Mineralienladen Bevan"]
+fuehrt: ["Mineralienladen Bevan"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["Corinne Lafrance", "FB-P-00348"]
 alter: 49
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Ärztliche Leitung Rettungsdienst; Ärztliche Leitung Rettungsdienst"
+ort: ["[[Rettungswache (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rettungsdienst", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

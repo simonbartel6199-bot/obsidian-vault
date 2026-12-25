@@ -7,6 +7,9 @@ aliases: ["FB-P-00450"]
 alter: 62
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Küster der Kathedrale; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

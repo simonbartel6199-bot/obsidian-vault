@@ -7,6 +7,9 @@ aliases: ["FB-P-01015"]
 alter: 34
 viertel: []
 organisation: []
+rolle: "Kaplan an der Kathedrale"
+ort: ["[[Kathedrale St. Nikolaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01042"]
 alter: 44
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Fernwärme und Heizkraftwerk; Leitung Erzeugung; Erzeugung"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

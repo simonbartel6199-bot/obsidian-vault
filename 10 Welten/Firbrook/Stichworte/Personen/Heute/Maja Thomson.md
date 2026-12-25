@@ -7,6 +7,9 @@ aliases: ["FB-P-00654"]
 alter: 26
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Aushilfe und Studentin; Stadion und Festwiese"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

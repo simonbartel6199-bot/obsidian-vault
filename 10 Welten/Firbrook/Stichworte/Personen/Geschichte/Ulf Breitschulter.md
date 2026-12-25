@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00187"]
 zeit: "900–900 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Önund, Sohn des Ulf Breitschulter, heiratet Ebureta, Enkelin der Ingunn"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Gesellschaftsstruktur", "Ortsband_Neelville", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

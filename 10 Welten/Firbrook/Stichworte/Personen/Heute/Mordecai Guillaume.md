@@ -7,6 +7,10 @@ aliases: ["FB-P-01429"]
 alter: 45
 viertel: []
 organisation: []
+rolle: "27; Fahrer; Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series"
+ort: ["außerhalb des Tals (Team mit Sitz in Stonehaven)"]
+ort_art: "außerhalb des Tals"
+team: ["Barre Motorsport"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

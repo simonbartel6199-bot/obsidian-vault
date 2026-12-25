@@ -7,6 +7,16 @@ aliases: ["FB-P-01545"]
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Boutique Maëlle; Fahrer; Fahrerin, Startnummer 9; Bunte Reihe"
+geburtstag: 1998-05-17
+ort: ["Groppenstraße 14"]
+ort_art: "Wohnung"
+wohnort: ["Groppenstraße 14"]
+arbeit: ["Boutique Maëlle"]
+fuehrt: ["Boutique Maëlle"]
+team: ["Racing Neelville"]
+eltern: ["[[Christophe Thibodeau]]", "[[Véronique Thibodeau]]"]
+geschwister: ["[[Maxime Thibodeau]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Vereinsbuch_Motorsport", "Viertelband_Fischerwiek", "Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

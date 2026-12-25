@@ -7,6 +7,9 @@ aliases: ["FB-P-01198"]
 alter: 67
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Hütten"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

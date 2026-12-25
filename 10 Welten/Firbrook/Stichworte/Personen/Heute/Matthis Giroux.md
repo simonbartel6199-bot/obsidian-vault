@@ -7,6 +7,9 @@ aliases: ["FB-P-01128"]
 alter: 46
 viertel: []
 organisation: []
+rolle: "Bau und Statik; Tragwerksplaner"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

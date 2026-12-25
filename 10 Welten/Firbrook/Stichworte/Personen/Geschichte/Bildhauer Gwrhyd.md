@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Gwrhyd", "FB-P-00028"]
 zeit: "1428–1428 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "um 1465 · Das Standbild: Rat und Bürger stiften es gegen Ende ihrer Regentschaft"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

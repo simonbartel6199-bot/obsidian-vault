@@ -7,6 +7,9 @@ aliases: ["FB-P-00751"]
 alter: 27
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberfeuerwehrmann; seit 2020, 6 Jahre, AL·EX 015, Oberfeuerwehrmann, Truppmann 2, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

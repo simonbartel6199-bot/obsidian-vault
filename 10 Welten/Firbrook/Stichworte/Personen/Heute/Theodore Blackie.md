@@ -7,6 +7,10 @@ aliases: ["FB-P-01584"]
 alter: 25
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Erzieher in der Kita am Feldrand; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Kita am Feldrand"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

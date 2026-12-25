@@ -7,6 +7,9 @@ aliases: ["FB-P-00415"]
 alter: 18
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Auszubildender in der Landwirtschaft; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

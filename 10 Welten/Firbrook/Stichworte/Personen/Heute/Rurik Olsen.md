@@ -7,6 +7,9 @@ aliases: ["FB-P-00821"]
 alter: 17
 viertel: ["[[Glenhaven]]", "[[Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schüler am MacCorquodale-Gymnasium; Schüler am Gymnasium; Hintergassen; Schulzentrum"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Buch_der_Menschen_Firbrook", "Ortsband_Glenhaven", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00109"]
 zeit: "1880–1880 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Megan Sutherland (51), Hotel mit Saloon-Bar — führt das Hotel am Seeufer, das Hattie Fenwick 1880 eröffnete …"
 quelle: ["Buch_der_Menschen_Doerfer", "Gebaeudefuehrer", "Oertliches_Netz_Candlewick", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00170"]
 zeit: "1951–1953 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]"]
+rolle: "Der Bergführer Rory MacAskill zieht mit Freiwilligen …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

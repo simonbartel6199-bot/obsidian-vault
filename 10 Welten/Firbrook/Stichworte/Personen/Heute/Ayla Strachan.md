@@ -7,6 +7,11 @@ aliases: ["FB-P-00247"]
 alter: 45
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Kiosk Strachan; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Kiosk Strachan"]
+fuehrt: ["Kiosk Strachan"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

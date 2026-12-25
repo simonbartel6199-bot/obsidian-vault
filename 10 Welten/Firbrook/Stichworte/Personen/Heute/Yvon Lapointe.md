@@ -7,6 +7,9 @@ aliases: ["FB-P-01577"]
 alter: 68
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Abtei St. Johannes]]"]
+rolle: "Wirt am Mönchsufer; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

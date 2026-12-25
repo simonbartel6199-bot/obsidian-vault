@@ -7,6 +7,11 @@ aliases: ["FB-P-00217"]
 alter: 39
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Kerzenzieherei Aubert; 1; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Kerzenzieherei Aubert"]
+fuehrt: ["Kerzenzieherei Aubert"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

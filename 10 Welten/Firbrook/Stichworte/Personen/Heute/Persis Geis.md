@@ -7,6 +7,9 @@ aliases: ["FB-P-01025"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "Älteste, Kinder, Jugend und Familien"
+ort: ["[[Neelville]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

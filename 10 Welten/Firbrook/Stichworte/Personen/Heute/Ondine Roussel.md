@@ -7,6 +7,9 @@ aliases: ["FB-P-00755"]
 alter: 47
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 2006, AL·EX 019, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

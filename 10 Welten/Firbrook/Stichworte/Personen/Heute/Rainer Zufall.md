@@ -7,6 +7,9 @@ aliases: ["FB-P-00784"]
 alter: 55
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Ranger im Nationalpark; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

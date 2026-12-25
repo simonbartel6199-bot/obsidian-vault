@@ -7,6 +7,11 @@ aliases: ["FB-P-01269"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "Getränkehandel Vachon"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Getränkehandel Vachon"]
+fuehrt: ["Getränkehandel Vachon"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

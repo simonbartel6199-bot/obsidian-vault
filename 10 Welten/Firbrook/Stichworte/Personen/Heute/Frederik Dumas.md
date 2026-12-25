@@ -7,6 +7,9 @@ aliases: ["FB-P-01074"]
 alter: 51
 viertel: []
 organisation: []
+rolle: "Rektor der Grundschule Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

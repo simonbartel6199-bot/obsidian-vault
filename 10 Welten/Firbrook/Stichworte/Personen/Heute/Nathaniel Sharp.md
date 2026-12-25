@@ -7,6 +7,10 @@ aliases: ["FB-P-01612"]
 alter: 41
 viertel: []
 organisation: []
+rolle: "33"
+ort: ["außerhalb des Tals (Team mit Sitz in Glenrowan)"]
+ort_art: "außerhalb des Tals"
+team: ["Glenrowan GT"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

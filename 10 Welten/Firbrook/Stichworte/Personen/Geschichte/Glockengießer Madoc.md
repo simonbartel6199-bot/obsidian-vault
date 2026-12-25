@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Madoc", "FB-P-00098"]
 zeit: "1520–1612 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Namensregister: Scherznamen (Abschnitt 8), Beinamen …"
 quelle: ["Ausnahmenregister", "Bauwerksbuch_Kathedrale", "Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

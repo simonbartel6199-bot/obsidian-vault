@@ -7,6 +7,9 @@ aliases: ["FB-P-00651"]
 alter: 38
 viertel: ["[[Candlewick]]"]
 organisation: ["[[Freiwillige Feuerwehr Candlewick]]"]
+rolle: "Amt und Betrieb; Stellvertreterin"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

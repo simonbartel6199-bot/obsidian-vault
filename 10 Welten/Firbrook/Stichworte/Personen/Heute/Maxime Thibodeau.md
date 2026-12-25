@@ -7,6 +7,12 @@ aliases: ["FB-P-01547"]
 alter: 24
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Koch im Café; Anger"
+geburtstag: 2002-09-08
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Christophe Thibodeau]]", "[[Véronique Thibodeau]]"]
+geschwister: ["[[Maëlle Thibodeau]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

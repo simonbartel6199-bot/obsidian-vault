@@ -7,6 +7,9 @@ aliases: ["FB-P-00906"]
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Ruderbootverleih; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

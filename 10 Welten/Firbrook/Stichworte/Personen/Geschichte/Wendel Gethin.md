@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01138"]
 zeit:
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Wachtmeister Wendel Gethin sucht danach Zeugen gegen Ffion und findet keinen; sie wird freigesprochen"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

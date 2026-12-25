@@ -7,6 +7,10 @@ aliases: ["FB-P-01621"]
 alter: 55
 viertel: []
 organisation: []
+rolle: "Vater; Bauingenieur, lebt mit der Mutter außerhalb des Tals"
+ort: ["außerhalb des Tals"]
+ort_art: "außerhalb des Tals"
+kinder: ["[[Tristan Gallant]]"]
 quelle: ["Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

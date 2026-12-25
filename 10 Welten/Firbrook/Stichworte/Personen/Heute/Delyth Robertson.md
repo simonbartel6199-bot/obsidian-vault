@@ -7,6 +7,9 @@ aliases: ["FB-P-00336"]
 alter: 36
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Hofladen am Gebhardtring; Hof Robertson; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

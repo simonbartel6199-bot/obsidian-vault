@@ -7,6 +7,10 @@ aliases: ["FB-P-00875"]
 alter: 27
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Barista im Café de la Gare; Am Bahnhof"
+geburtstag: 1999-11-28
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

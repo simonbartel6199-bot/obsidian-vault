@@ -7,6 +7,10 @@ aliases: ["FB-P-00596"]
 alter: 52
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Stadtverwaltung Firbrook]]", "[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "37 Brand- und Katastrophenschutz; Brandoberinspektor, A-Dienst; Brandoberinspektor, Amt 37"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Organisationsband_Stadtverwaltung", "Personenband_Feuerwehr", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

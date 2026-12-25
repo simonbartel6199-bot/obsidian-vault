@@ -7,6 +7,9 @@ aliases: ["FB-P-01550"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "ihre Freundin aus dem Studium"
+ort: ["außerhalb des Tals"]
+ort_art: "außerhalb des Tals"
 quelle: ["Vollprofil_Maelle_Thibodeau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

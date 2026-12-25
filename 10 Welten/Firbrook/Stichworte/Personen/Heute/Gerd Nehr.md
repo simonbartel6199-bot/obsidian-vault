@@ -7,6 +7,9 @@ aliases: ["FB-P-00451"]
 alter: 66
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Hobbygärtner; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00134"]
 zeit: "1969–1972 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]", "[[Glenhaven Ring GmbH]]"]
+rolle: "Im Jahr 1969 will der Club unter seinem Präsidenten, dem Unternehmer Ludwig Hartmann …"
 quelle: ["Bauwerksbuch_Rennstrecke", "Geschichtsbuch", "Oeffentliches_Netz", "Organisationsband_Polizei", "Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

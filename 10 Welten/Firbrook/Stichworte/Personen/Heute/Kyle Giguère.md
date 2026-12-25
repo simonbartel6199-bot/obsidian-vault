@@ -7,6 +7,10 @@ aliases: ["FB-P-00602"]
 alter: 28
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Hirte; Höfe; Tristan, Rhiannon, Cilian; Ollersalm"
+geburtstag: 1998-04-03
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Themenband_Land_Alm_und_Forstwirtschaft", "Vollprofil_Rhiannon_MacPherson", "Vollprofil_Tristan_Gallant"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

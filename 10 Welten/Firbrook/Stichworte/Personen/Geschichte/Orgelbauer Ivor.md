@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ivor", "FB-P-00158"]
 zeit: "1742–1742 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Erbaut 1742 von Orgelbauer Ivor; man nennt sie die Ivor-Orgel"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

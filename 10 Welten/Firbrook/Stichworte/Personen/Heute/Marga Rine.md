@@ -7,6 +7,9 @@ aliases: ["FB-P-00665"]
 alter: 39
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Feinkost am Kai; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00579"]
 alter: 33
 viertel: ["[[Glenhaven]]"]
 organisation: ["[[Glenhaven Ring GmbH]]", "[[Freiwillige Feuerwehr Glenhaven]]"]
+rolle: "Amt und Betrieb; Koordination der Streckenposten; Stellvertreterin"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Rennstrecke", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

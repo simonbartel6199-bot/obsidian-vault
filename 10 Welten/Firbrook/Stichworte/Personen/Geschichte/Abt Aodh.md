@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Aodh", "FB-P-00002"]
 zeit: "1923–1923 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Jahr 1923 gründet Abt Aodh daraus am Kloster eine Hochschule mit eigenem Gebäude um einen Hof"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

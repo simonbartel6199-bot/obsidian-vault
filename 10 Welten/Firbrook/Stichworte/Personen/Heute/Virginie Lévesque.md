@@ -7,6 +7,9 @@ aliases: ["FB-P-01162"]
 alter: 50
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeihauptkommissarin, Unfallaufnahme"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

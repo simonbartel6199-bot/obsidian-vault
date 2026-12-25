@@ -7,6 +7,9 @@ aliases: ["FB-P-00412"]
 alter: 12
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Schülerin; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

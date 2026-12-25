@@ -7,6 +7,11 @@ aliases: ["FB-P-00271"]
 alter: 54
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Buchhandlung Davies; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Buchhandlung Davies"]
+fuehrt: ["Buchhandlung Davies"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

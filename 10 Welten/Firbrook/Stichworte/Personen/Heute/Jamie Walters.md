@@ -7,6 +7,9 @@ aliases: ["FB-P-01202"]
 alter: 58
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Bergwacht]]"]
+rolle: "Pilot und Stationsleiter der Luftrettungsstation; Verbindung zur Luftrettung; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Bergwacht", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

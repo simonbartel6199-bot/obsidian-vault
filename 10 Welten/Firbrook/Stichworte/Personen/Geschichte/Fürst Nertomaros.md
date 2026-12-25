@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Nertomaros", "FB-P-00085"]
 zeit: "1290–1320 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Fürst Nertomaros, ein Enkel des Eporedorix, ruft die Ritter des Vorlands …"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

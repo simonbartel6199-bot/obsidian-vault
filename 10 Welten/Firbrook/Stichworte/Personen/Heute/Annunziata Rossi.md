@@ -7,6 +7,10 @@ aliases: ["FB-P-00228"]
 alter: 74
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Schwiegermutter von Giulia Rossi, Löschmeisterin a"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
+verwandt: ["[[Giulia Rossi]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

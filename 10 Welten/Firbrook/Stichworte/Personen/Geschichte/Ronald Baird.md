@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00978"]
 zeit:
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Ronald Baird bestreitet 512 Pflichtspiele, Vereinsrekord"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

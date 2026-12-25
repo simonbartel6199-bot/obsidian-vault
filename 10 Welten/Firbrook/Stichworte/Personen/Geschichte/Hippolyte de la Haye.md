@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00112"]
 zeit: "1900–1900 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Architekt Hippolyte de la Haye baut den Kopfbahnhof mit Kuppelhalle …"
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

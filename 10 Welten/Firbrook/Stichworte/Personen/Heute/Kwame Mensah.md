@@ -7,6 +7,10 @@ aliases: ["FB-P-00601"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Brandmeister; Gruppenführer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Ama Mensah]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

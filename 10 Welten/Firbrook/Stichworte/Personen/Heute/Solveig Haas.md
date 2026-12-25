@@ -7,6 +7,9 @@ aliases: ["FB-P-00855"]
 alter: 60
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Goldschmiedin; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

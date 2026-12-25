@@ -7,6 +7,9 @@ aliases: ["FB-P-01220"]
 alter: 46
 viertel: []
 organisation: []
+rolle: "Leiterin des Hauses MacPhail"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

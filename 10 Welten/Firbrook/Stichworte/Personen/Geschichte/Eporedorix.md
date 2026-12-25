@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00067"]
 zeit: "180–1848 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Schlacht auf den Totenmatten: Im Thronstreit nach dem Tod des letzten Fürsten aus dem Haus des Tancrède siegt der …"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01108"]
 alter: 36
 viertel: []
 organisation: []
+rolle: "Kita im Norden, Étiennestraße 76; Leiterin der Kita im Norden"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Norden"]
+fuehrt: ["Kita im Norden"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,12 @@ aliases: ["FB-P-01549"]
 alter: 54
 viertel: ["[[Neelville]]"]
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Kriminalhauptkommissarin; Kriminalhauptkommissarin, Eigentumsdelikte; Gassen"
+geburtstag: 1972-04-19
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Maëlle Thibodeau]]", "[[Maxime Thibodeau]]"]
+partner: ["[[Christophe Thibodeau]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Organisationsband_Polizei", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

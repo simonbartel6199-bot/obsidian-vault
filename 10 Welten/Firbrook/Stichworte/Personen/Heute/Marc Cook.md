@@ -7,6 +7,9 @@ aliases: ["FB-P-01092"]
 alter: 55
 viertel: []
 organisation: []
+rolle: "Leiter der Volkshochschule"
+ort: ["[[Volkshochschule (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

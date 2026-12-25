@@ -7,6 +7,9 @@ aliases: ["FB-P-00942"]
 alter: 47
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Koch der Mensa; Schulzentrum"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

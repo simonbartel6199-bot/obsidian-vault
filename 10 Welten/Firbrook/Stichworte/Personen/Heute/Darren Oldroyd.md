@@ -7,6 +7,10 @@ aliases: ["FB-P-00331"]
 alter: 49
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Sachbearbeiter in der Stadtverwaltung; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+kinder: ["[[Harris Oldroyd]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

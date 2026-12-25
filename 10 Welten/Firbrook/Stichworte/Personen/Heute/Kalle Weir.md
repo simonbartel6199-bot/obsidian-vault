@@ -7,6 +7,9 @@ aliases: ["FB-P-00569"]
 alter: 24
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Radwerkstatt Weir; Bunte Reihe"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

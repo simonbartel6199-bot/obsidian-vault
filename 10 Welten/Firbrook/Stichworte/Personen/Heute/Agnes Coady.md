@@ -7,6 +7,9 @@ aliases: ["FB-P-00196"]
 alter: 78
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Vorsitzende"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

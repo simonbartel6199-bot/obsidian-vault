@@ -7,6 +7,9 @@ aliases: ["FB-P-01022"]
 alter: 34
 viertel: []
 organisation: []
+rolle: "Ältester, Kinder, Jugend und Familien"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

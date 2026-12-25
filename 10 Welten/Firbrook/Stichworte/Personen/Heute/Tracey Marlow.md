@@ -7,6 +7,9 @@ aliases: ["FB-P-00919"]
 alter: 50
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Bademeisterin im Badehaus; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

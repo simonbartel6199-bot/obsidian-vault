@@ -7,6 +7,9 @@ aliases: ["FB-P-01159"]
 alter: 35
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Kriminaloberkommissarin, Betrug und Internet"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

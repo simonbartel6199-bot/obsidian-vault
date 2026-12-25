@@ -7,6 +7,9 @@ aliases: ["FB-P-01593"]
 alter: 34
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Steinrestauratorin in der Dombauhütte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

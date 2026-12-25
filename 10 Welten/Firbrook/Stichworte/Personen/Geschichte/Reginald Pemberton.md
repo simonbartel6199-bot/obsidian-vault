@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00165"]
 zeit: "1834–1834 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Baumeister Reginald Pemberton baut zwischen Kloster und Mühlkanal Cottages zum Mieten …"
 quelle: ["Gebaeudefuehrer", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

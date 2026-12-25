@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00119"]
 zeit:
 organisation: []
+rolle: "Unter ihnen ist die Familie des Iestyn MacEachern aus dem Kessel …"
 quelle: ["Geschichtsbuch", "Ortsband_Candlewick", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

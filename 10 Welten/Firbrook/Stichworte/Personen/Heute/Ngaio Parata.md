@@ -7,6 +7,10 @@ aliases: ["FB-P-00733"]
 alter: 22
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau; NotSan in Ausbildung; Notfallsanitäterin in Ausbildung"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

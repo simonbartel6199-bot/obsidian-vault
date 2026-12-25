@@ -7,6 +7,9 @@ aliases: ["FB-P-01224"]
 alter: 44
 viertel: []
 organisation: []
+rolle: "Anästhesie und Intensivmedizin"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

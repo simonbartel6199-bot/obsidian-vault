@@ -7,6 +7,9 @@ aliases: ["FB-P-00457"]
 alter: 44
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Café und Restaurant am Dorfplatz; Café und Restaurant; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

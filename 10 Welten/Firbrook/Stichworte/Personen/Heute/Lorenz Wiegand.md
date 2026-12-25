@@ -7,6 +7,13 @@ aliases: ["FB-P-00632"]
 alter: 34
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Hofladen Wiegand; Gildenmeister; Landwirtschaft; Hof Wiegand; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Hofladen Wiegand"]
+fuehrt: ["Hofladen Wiegand"]
+eltern: ["[[Dorothea Wiegand]]"]
+kinder: ["[[Lotta Wiegand]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Organisationsband_Feuerwehr", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

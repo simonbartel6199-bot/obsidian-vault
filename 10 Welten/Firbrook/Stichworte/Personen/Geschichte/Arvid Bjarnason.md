@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00021"]
 zeit:
 organisation: []
+rolle: "1920er–1970er · Die Holzhäuser: Hinter dem Aubry-Ring baut Zimmermeister Arvid Bjarnason …"
 quelle: ["Gebaeudefuehrer", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

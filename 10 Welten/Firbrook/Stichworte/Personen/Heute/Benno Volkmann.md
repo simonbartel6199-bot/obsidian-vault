@@ -7,6 +7,10 @@ aliases: ["FB-P-00252"]
 alter: 38
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Sattler; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Kian Volkmann]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00564"]
 alter: 42
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "65 Hochbau und Liegenschaften"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

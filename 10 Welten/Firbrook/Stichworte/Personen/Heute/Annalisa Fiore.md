@@ -7,6 +7,9 @@ aliases: ["FB-P-00225"]
 alter: 49
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Vorständin Finanzen"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

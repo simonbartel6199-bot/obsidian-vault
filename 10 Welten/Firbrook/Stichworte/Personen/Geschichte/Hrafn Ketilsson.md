@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00114"]
 zeit: "842–842 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Der Rabe: Hrafn Ketilsson überfällt das Tal Winter für Winter, am schwersten das Vorland"
 quelle: ["Geschichtsbuch", "Namensregister_neutral", "Organisationsband_Polizei", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

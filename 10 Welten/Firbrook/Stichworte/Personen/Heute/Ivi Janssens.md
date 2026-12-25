@@ -7,6 +7,10 @@ aliases: ["FB-P-01539"]
 alter: 23
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Physiotherapeutin in Ausbildung; Schulzentrum"
+geburtstag: 2003-01-20
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

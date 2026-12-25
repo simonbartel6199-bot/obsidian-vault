@@ -7,6 +7,11 @@ aliases: ["FB-P-00512"]
 alter: 60
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Buchhandlung Hammond; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Buchhandlung Hammond"]
+fuehrt: ["Buchhandlung Hammond"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

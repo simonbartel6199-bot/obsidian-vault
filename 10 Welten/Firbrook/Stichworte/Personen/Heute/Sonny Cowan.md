@@ -7,6 +7,10 @@ aliases: ["FB-P-01617"]
 alter: 22
 viertel: []
 organisation: []
+rolle: "66"
+ort: ["außerhalb des Tals (Team mit Sitz in Hohenstein)"]
+ort_art: "außerhalb des Tals"
+team: ["Squadra Bellini"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00673"]
 alter: 38
 viertel: ["[[Klosterbrunn]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Brandmeisterin; Gruppenführerin"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Klosterbrunn]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

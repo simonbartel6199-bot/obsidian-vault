@@ -7,6 +7,9 @@ aliases: ["FB-P-00789"]
 alter: 43
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeister; seit 2013, 13 Jahre, AL·EX 015, Löschmeister, Truppführer, Gerätewart Funk"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00747"]
 alter: 22
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Isla-Hochschule]]"]
+rolle: "Studentin an der Isla-Hochschule; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

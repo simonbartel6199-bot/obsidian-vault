@@ -7,6 +7,11 @@ aliases: ["FB-P-01107"]
 alter: 31
 viertel: []
 organisation: []
+rolle: "Kita im Osten, Gobannitiosstraße 58; Leiter der Kita im Osten"
+ort: ["[[Unterstadt]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Osten"]
+fuehrt: ["Kita im Osten"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

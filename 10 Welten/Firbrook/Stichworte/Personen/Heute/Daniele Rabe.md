@@ -7,6 +7,10 @@ aliases: ["FB-P-01473"]
 alter: 34
 viertel: []
 organisation: []
+rolle: "38"
+ort: ["außerhalb des Tals (Team mit Sitz in Halbrook)"]
+ort_art: "außerhalb des Tals"
+team: ["Halbrook Performance"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

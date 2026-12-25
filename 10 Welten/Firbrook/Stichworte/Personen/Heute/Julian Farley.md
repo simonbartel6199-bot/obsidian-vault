@@ -7,6 +7,9 @@ aliases: ["FB-P-00562"]
 alter: 31
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Assistenzarzt in der Inneren; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

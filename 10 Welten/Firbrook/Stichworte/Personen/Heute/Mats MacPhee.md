@@ -7,6 +7,11 @@ aliases: ["FB-P-01264"]
 alter: 47
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Schuhmacherei MacPhee; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Schuhmacherei MacPhee"]
+fuehrt: ["Schuhmacherei MacPhee"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

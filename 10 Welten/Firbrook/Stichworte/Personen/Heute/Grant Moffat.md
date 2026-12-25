@@ -7,6 +7,9 @@ aliases: ["FB-P-00468"]
 alter: 47
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Heizer"
+ort: ["[[Bahnhof mit Bahnhofsplatz (Gartenfeld)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

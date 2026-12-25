@@ -7,6 +7,9 @@ aliases: ["FB-P-01071"]
 alter: 58
 viertel: []
 organisation: []
+rolle: "Rektor der Grundschule Gartenfeld West"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

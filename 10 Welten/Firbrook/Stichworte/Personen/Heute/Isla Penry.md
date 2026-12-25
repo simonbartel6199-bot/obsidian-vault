@@ -7,6 +7,9 @@ aliases: ["FB-P-00525"]
 alter: 8
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Schülerin; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

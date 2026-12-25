@@ -7,6 +7,9 @@ aliases: ["FB-P-00820"]
 alter: 68
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Rentner; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

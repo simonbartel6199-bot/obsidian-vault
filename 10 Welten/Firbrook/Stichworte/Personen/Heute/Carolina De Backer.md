@@ -7,6 +7,10 @@ aliases: ["FB-P-01412"]
 alter: 46
 viertel: []
 organisation: []
+rolle: "Teamchefin"
+ort: ["außerhalb des Tals (Team mit Sitz in Saint-Aldric)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Écurie De Backer"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

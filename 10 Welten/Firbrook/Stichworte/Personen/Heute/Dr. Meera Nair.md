@@ -7,6 +7,9 @@ aliases: ["Meera Nair", "FB-P-00352"]
 alter: 35
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Zahnärztin; Versorgungszentrum und Pflegeheim"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

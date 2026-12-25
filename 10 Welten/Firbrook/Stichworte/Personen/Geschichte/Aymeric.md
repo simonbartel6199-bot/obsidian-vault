@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Hauptmann Aymeric", "FB-P-01135"]
 zeit:
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Ihr Hauptmann Aymeric hält drei Tage lang den Markt; vierzehn Menschen sterben"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

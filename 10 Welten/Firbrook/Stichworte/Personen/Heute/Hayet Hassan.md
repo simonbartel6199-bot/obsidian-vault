@@ -7,6 +7,9 @@ aliases: ["FB-P-01520"]
 alter: 71
 viertel: []
 organisation: []
+rolle: "29"
+ort: ["außerhalb des Tals (Privatfahrerin, Port Lismore)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

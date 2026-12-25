@@ -7,6 +7,10 @@ aliases: ["FB-P-00892"]
 alter: 29
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrmann;"
+ort: ["[[Unterstadt]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Unterstadt]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

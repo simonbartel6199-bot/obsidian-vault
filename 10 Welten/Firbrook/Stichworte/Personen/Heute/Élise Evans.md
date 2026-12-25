@@ -7,6 +7,9 @@ aliases: ["FB-P-01248"]
 alter: 42
 viertel: []
 organisation: ["[[Glenhaven Ring GmbH]]"]
+rolle: "Veranstaltungen und Verkauf; Leiterin Veranstaltungen und Verkauf; Leiterin"
+ort: ["[[Rennstrecke mit ihren Bauten (Tal)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rennstrecke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-00387"]
 alter: 46
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Bäuerin; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Armand Roche]]"]
+kinder: ["[[Margot Roche]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01527"]
 alter: 61
 viertel: []
 organisation: []
+rolle: "50"
+ort: ["außerhalb des Tals (Privatfahrer, Fort Bellamy)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01592"]
 alter: 61
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Geschäftsführerin der Stiftung"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

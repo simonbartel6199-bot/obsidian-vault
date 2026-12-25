@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Proinsias", "FB-P-00162"]
 zeit: "1470–1470 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1452–1470 · Die Kirche der Gärtner: Die Gärtner vor der Stadt bauen sich eine eigene Kirche"
 quelle: ["Gebaeudefuehrer", "Themenband_Kirchen_und_Glaube", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

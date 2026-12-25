@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ritter Néel", "FB-P-00155"]
 zeit: "1150–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der erste und bekannteste von ihnen ist Néel, der ein Lehen im Vorland erhält und dort einen festen Hof baut"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Oeffentliches_Netz", "Ortsband_Neelville", "Ortsnamenregister", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

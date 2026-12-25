@@ -7,6 +7,10 @@ aliases: ["FB-P-00757"]
 alter: 14
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen]]"]
+rolle: "Schülerin am MacCorquodale-Gymnasium; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Clodagh Brunel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

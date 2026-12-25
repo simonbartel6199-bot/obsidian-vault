@@ -7,6 +7,11 @@ aliases: ["FB-P-00762"]
 alter: 40
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Sachbearbeiter in der Stadtverwaltung; Vorsitz; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Nora Fairfax]]"]
+partner: ["[[Gemma Fairfax]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

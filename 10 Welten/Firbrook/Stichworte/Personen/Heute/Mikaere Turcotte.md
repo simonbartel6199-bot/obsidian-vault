@@ -7,6 +7,9 @@ aliases: ["FB-P-01517"]
 alter: 68
 viertel: []
 organisation: []
+rolle: "23"
+ort: ["außerhalb des Tals (Privatfahrer, Kilbrannan)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

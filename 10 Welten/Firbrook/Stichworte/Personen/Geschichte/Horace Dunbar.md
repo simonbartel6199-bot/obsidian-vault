@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00113"]
 zeit: "1881–1881 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1881 · Die Holzkirche: Pastor Horace Dunbar baut sie mit den Bergleuten über der Main Street"
 quelle: ["Gebaeudefuehrer", "Ortsband_Candlewick", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

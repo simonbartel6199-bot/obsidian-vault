@@ -7,6 +7,9 @@ aliases: ["FB-P-01154"]
 alter: 52
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeihauptmeister in der Dienstgruppe B"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

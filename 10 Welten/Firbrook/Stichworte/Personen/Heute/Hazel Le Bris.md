@@ -7,6 +7,9 @@ aliases: ["FB-P-01564"]
 alter: 19
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Zeitungsbotin; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

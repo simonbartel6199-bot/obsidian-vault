@@ -7,6 +7,9 @@ aliases: ["FB-P-01574"]
 alter: 34
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Wirt der Säumerstube; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

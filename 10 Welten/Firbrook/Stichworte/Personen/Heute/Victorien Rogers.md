@@ -7,6 +7,10 @@ aliases: ["FB-P-01445"]
 alter: 17
 viertel: []
 organisation: []
+rolle: "34"
+ort: ["außerhalb des Tals (Team mit Sitz in Hohenstein)"]
+ort_art: "außerhalb des Tals"
+team: ["Hohenstein Formelsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

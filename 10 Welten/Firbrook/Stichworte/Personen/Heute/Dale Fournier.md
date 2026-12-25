@@ -5,6 +5,7 @@ id: FB-P-00987
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00987"]
 zeit: "2019–2026 (Jahreszahlen in den Fundstellen)"
+rolle: "Hauptrundensieger 2025/26, Aus im Halbfinale gegen den späteren Meister"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

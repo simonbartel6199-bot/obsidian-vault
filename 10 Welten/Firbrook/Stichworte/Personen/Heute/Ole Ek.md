@@ -7,6 +7,11 @@ aliases: ["FB-P-00754"]
 alter: 52
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Bauer; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Gunnar Ek]]"]
+partner: ["[[Marit Ek]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

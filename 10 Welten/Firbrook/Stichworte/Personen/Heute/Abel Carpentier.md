@@ -7,6 +7,9 @@ aliases: ["FB-P-01043"]
 alter: 46
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Leitung Entsorgung; Entsorgung"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

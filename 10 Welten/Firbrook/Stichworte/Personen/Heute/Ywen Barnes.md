@@ -7,6 +7,10 @@ aliases: ["FB-P-01116"]
 alter: 48
 viertel: []
 organisation: []
+rolle: "Kita der Gärtnerkirche, Möhrenstraße 144; Erzieherin in der Kita der Gärtnerkirche; Benannt"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita der Gärtnerkirche"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

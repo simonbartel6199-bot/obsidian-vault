@@ -7,6 +7,9 @@ aliases: ["FB-P-01562"]
 alter: 46
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Restauratorin; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

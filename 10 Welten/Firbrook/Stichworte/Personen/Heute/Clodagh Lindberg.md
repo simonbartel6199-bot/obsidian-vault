@@ -7,6 +7,11 @@ aliases: ["FB-P-01347"]
 alter: 47
 viertel: ["[[Lindberg-Hof]]"]
 organisation: []
+rolle: "Imkerin"
+ort: ["[[Lindberg-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Lindberg-Hof]]"]
+partner: ["[[Antke Lindberg]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

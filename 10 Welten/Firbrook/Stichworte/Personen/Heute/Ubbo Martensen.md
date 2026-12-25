@@ -7,6 +7,11 @@ aliases: ["FB-P-00925"]
 alter: 48
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bootsbau Martensen; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Bootsbau Martensen"]
+fuehrt: ["Bootsbau Martensen"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

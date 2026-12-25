@@ -5,6 +5,7 @@ id: FB-P-00649
 welt: "[[Firbrook]]"
 aliases: []
 zeit:
+rolle: "Pflege"
 quelle: ["Bauwerksbuch_Burg"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01325"]
 alter: 52
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Bauer; Hof Fournel; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

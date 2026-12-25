@@ -7,6 +7,10 @@ aliases: ["FB-P-01362"]
 alter: 58
 viertel: ["[[Klosteralm (Gebirge)]]"]
 organisation: ["[[Abtei St. Johannes]]"]
+rolle: "Hirte auf der Klosteralm; Klosteralm; Hirte"
+ort: ["[[Klosteralm (Gebirge)]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Klosteralm (Gebirge)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01192"]
 alter: 61
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Vorsitzende des Vereins"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

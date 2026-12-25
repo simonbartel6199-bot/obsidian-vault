@@ -7,6 +7,9 @@ aliases: ["Bürgermeisterin Davina Ó Néill", "FB-P-00332"]
 alter: 44
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Mandat und Amt; I · Verwaltung und Finanzen; Bürgermeisterin, Dezernat I; Bürgermeisterin"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

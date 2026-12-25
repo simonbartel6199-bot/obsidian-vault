@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00129"]
 zeit:
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "In den 1920er-Jahren baut der Baumeister Leopold Malet, Sohn einer alten normannischen Familie und selbst Anteilseigner …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Vereinsbuch_Fussball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

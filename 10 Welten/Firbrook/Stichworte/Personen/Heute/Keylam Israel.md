@@ -7,6 +7,10 @@ aliases: ["FB-P-01488"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "2"
+ort: ["außerhalb des Tals (Team mit Sitz in Kilbrannan)"]
+ort_art: "außerhalb des Tals"
+team: ["Tolmie Motorsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

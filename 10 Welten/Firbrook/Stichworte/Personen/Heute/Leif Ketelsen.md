@@ -7,6 +7,11 @@ aliases: ["FB-P-00616"]
 alter: 58
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Schmiede am Ambigatosring; Hufschmiede; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Schmiede am Ambigatosring"]
+fuehrt: ["Schmiede am Ambigatosring"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

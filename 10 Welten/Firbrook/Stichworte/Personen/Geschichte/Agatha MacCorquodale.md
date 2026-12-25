@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00011"]
 zeit: "1908–1912 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Direktorin Agatha MacCorquodale setzt im Rat ein Gymnasium und eine Realschule für Jungen und Mädchen durch und wird …"
 quelle: ["Gebaeudefuehrer", "Themenband_Bildung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

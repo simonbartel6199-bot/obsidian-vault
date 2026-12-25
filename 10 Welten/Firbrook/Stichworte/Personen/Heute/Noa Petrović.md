@@ -7,6 +7,10 @@ aliases: ["FB-P-00742"]
 alter: 37
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberbrandmeisterin; Zugführerin"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Fischerwiek]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

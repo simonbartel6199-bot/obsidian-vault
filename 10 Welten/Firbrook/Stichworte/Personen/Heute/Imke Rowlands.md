@@ -7,6 +7,10 @@ aliases: ["FB-P-00516"]
 alter: 42
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Erzieherin in der Kita im Osten; Kita im Osten, Gobannitiosstraße 58; Steinhäuser"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Kita im Osten"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

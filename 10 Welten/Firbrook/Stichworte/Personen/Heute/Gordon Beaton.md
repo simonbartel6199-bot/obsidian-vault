@@ -7,6 +7,9 @@ aliases: ["FB-P-00465"]
 alter: 55
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Schatzmeister"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

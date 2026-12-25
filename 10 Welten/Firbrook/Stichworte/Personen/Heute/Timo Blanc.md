@@ -7,6 +7,10 @@ aliases: ["FB-P-01392"]
 alter: 47
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Fahrer im Winterdienst bei Bau Duffy; Weiße Weihnacht; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+fuehrt: ["Weiße Weihnacht"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

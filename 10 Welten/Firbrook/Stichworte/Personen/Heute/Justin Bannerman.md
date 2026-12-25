@@ -7,6 +7,12 @@ aliases: ["FB-P-01588"]
 alter: 33
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Assistent der Geschäftsführung bei O'Halloran; Kurviertel"
+ort: ["Lavendelweg 9"]
+ort_art: "Wohnung"
+wohnort: ["Lavendelweg 9"]
+arbeit: ["O'Halloran · Bankett & Service"]
+partner: ["[[Senara O'Halloran]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

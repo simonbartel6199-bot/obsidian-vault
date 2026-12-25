@@ -7,6 +7,11 @@ aliases: ["FB-P-00667"]
 alter: 62
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Dorfladen am Dónalsplatz; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+arbeit: ["Dorfladen am Dónalsplatz"]
+fuehrt: ["Dorfladen am Dónalsplatz"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

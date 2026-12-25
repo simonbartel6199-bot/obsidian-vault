@@ -7,6 +7,9 @@ aliases: ["FB-P-01007"]
 alter: 74
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["Gasthaus an der Salzbrücke"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

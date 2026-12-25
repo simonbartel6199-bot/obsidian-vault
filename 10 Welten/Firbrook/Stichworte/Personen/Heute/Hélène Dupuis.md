@@ -7,6 +7,9 @@ aliases: ["Leitung Hélène Dupuis", "FB-P-00499"]
 alter: 53
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

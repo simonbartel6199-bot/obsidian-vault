@@ -7,6 +7,9 @@ aliases: ["FB-P-00861"]
 alter: 22
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Kellnerin im Café; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

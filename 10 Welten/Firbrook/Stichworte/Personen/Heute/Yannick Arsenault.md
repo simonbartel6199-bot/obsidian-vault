@@ -7,6 +7,10 @@ aliases: ["FB-P-01371"]
 alter: 45
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Inhaber des Pflegedienstes Arsenault; Pflegedienst Arsenault; Inhaber"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

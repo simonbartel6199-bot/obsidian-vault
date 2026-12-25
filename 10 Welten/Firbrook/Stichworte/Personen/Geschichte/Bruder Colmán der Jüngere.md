@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Colmán der Jüngere", "FB-P-00037"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1597: Abt Ignace rettet die Hebamme Morven vor dem Hexengericht"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

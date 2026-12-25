@@ -7,6 +7,9 @@ aliases: ["FB-P-01219"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "Pflegedirektorin"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

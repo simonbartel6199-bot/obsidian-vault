@@ -7,6 +7,10 @@ aliases: ["FB-P-01436"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "72; Fahrer; Fahrer, Startnummer 72, Ford Escort RS1600"
+ort: ["außerhalb des Tals (Team mit Sitz in Altenhafen)"]
+ort_art: "außerhalb des Tals"
+team: ["Altenhafen Classic"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

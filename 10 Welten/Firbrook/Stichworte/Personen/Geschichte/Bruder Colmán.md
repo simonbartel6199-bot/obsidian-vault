@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Colmán", "FB-P-00038"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Gegen den Willen des Rats lässt sie vor den Mauern Hütten bauen …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

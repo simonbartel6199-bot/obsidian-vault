@@ -7,6 +7,10 @@ aliases: ["FB-P-01437"]
 alter: 41
 viertel: []
 organisation: []
+rolle: "Teamchef"
+ort: ["außerhalb des Tals (Team mit Sitz in Val d'Orsenne)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Écurie Val d'Orsenne Historique"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

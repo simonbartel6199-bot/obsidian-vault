@@ -7,6 +7,12 @@ aliases: ["Valérie Côté", "FB-P-00354"]
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Hausärztin; Versorgungszentrum und Pflegeheim"
+geburtstag: 1978-08-16
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+arbeit: ["Praxis Dr. Côté"]
+fuehrt: ["Praxis Dr. Côté"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

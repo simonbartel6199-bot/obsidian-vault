@@ -7,6 +7,9 @@ aliases: ["FB-P-01199"]
 alter: 66
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Fördermitglied"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

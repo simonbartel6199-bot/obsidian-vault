@@ -7,6 +7,9 @@ aliases: ["FB-P-00915"]
 alter: 49
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Torwarttrainer"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

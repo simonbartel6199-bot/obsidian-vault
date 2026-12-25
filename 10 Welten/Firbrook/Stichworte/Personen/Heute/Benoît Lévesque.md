@@ -7,6 +7,9 @@ aliases: ["FB-P-01370"]
 alter: 54
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Leiter der Diakoniestation im Tal; Gassen; Diakoniestation im Tal; Leiter der Diakoniestation"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

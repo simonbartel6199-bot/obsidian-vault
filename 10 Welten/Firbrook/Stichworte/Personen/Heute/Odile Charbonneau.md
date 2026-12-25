@@ -7,6 +7,11 @@ aliases: ["FB-P-00750"]
 alter: 58
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Empfangschefin im Grand Hôtel de la Gare; Am Bahnhof"
+geburtstag: 1968-07-27
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+kinder: ["[[Justine Charbonneau]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

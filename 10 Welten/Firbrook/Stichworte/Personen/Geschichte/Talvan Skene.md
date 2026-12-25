@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01140"]
 zeit: "1971–1971 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Inspektionsleiter Talvan Skene ermittelt einen Winter lang im Kessel; wer das Feuer gelegt hat, wird nie herausgefunden"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

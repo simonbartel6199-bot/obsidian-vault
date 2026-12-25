@@ -7,6 +7,11 @@ aliases: ["FB-P-00804"]
 alter: 32
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Wirtin des Gasthauses Zum Netz; Altwiek"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Gasthaus Zum Netz"]
+fuehrt: ["Gasthaus Zum Netz"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

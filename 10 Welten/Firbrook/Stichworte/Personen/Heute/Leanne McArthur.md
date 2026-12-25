@@ -7,6 +7,9 @@ aliases: ["FB-P-00615"]
 alter: 48
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Pflegerin im Krankenhaus über dem Kanal; Bunte Reihe"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

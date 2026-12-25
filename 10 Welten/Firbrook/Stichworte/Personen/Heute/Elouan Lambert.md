@@ -7,6 +7,10 @@ aliases: ["FB-P-01357"]
 alter: 6
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Kitakind; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+eltern: ["[[Torin Lambert]]", "[[Aideen Lambert]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00521"]
 alter: 38
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "67 Grünflächen und Friedhöfe"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

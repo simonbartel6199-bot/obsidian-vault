@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ilbert", "FB-P-00006"]
 zeit: "1094–1130 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Abt Ilbert gehört zu den Überlebenden"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

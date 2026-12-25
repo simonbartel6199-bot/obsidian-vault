@@ -7,6 +7,9 @@ aliases: ["FB-P-00277"]
 alter: 36
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Lodge mit den tannenblauen Läden; Betrieb; Drei Gasthäuser mit Frühstückspension; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Glenhaven", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

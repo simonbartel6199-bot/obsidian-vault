@@ -7,6 +7,9 @@ aliases: ["FB-P-00591"]
 alter: 34
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Barkeeperin im Saloon; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

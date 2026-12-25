@@ -7,6 +7,9 @@ aliases: ["FB-P-00510"]
 alter: 46
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Lehrerin an der Grundschule Kirchacker; Grundschule Kirchacker; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Litumara", "FB-P-00091"]
 zeit: "536–1049 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Das Hagelkorn: Ein Sturm aus Hagel und Schnee knickt das letzte Korn"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Stadtbuch", "Themenband_Weihnachten_und_Advent", "Viertelband_Neustadt", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

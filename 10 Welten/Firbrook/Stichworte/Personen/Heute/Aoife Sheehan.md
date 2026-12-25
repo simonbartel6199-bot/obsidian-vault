@@ -7,6 +7,9 @@ aliases: ["FB-P-00233"]
 alter: 39
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Tierärztin für Großvieh; Tiere; Tierärztin für Großvieh im Kessel; Gehöfte"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

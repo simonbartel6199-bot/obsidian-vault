@@ -7,6 +7,9 @@ aliases: ["FB-P-00836"]
 alter: 35
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Athletiktrainerin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

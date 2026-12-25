@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00980"]
 zeit: "1980–1980 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Candlewick HC]]"]
+rolle: "Lorne Chisholm (Verteidiger, aus dem Tal; 1980–2001), 1.247 Spiele"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

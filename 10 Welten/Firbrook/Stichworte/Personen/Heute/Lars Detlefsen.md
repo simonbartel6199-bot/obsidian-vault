@@ -7,6 +7,9 @@ aliases: ["FB-P-00606"]
 alter: 47
 viertel: ["[[Neelville]]"]
 organisation: ["[[Freiwillige Feuerwehr Neelville]]"]
+rolle: "Gerätewart"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

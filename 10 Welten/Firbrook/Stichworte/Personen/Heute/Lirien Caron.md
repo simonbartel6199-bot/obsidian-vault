@@ -7,6 +7,9 @@ aliases: ["FB-P-01514"]
 alter: 48
 viertel: []
 organisation: []
+rolle: "18"
+ort: ["außerhalb des Tals (Privatfahrerin, Altenhafen)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

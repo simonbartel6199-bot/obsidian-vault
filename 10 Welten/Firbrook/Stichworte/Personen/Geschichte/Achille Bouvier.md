@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00009"]
 zeit:
 organisation: []
+rolle: "1880er · Die Läden: Der Kaufmann Achille Bouvier holt die Ladenfronten mit großen Schaufenstern aus der Fremde"
 quelle: ["Gebaeudefuehrer", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

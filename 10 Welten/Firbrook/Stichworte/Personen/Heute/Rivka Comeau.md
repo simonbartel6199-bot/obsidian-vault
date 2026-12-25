@@ -7,6 +7,11 @@ aliases: ["FB-P-01098"]
 alter: 33
 viertel: []
 organisation: []
+rolle: "Kita Kartoffelstraße, Kartoffelstraße 36; Leiterin der Kita Kartoffelstraße"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Kartoffelstraße"]
+fuehrt: ["Kita Kartoffelstraße"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

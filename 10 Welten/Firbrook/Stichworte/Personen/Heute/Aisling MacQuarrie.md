@@ -7,6 +7,10 @@ aliases: ["FB-P-01595"]
 alter: 43
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Lehrerin an der Grundschule Unterstadt; Familien der Burg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Orla MacQuarrie]]", "[[Senan MacQuarrie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

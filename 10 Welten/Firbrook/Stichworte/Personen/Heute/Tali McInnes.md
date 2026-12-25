@@ -7,6 +7,9 @@ aliases: ["FB-P-01053"]
 alter: 31
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Fahrerin bei der Müllabfuhr der Stadtwerke; Entsorgung"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

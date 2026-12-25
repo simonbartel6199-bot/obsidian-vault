@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00056"]
 zeit:
 organisation: []
+rolle: "Dagodubnos, der Jüngere, hat die Hirten hinter sich, denn er ist mit ihnen jeden Sommer zur Quelle gezogen"
 quelle: ["Geschichtsbuch", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01324"]
 alter: 30
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Reporterin des Herald, „Gefragt am Untertor“; Reporterin, Gefragt am Untertor; Diviciacosstraße und Pilgerstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

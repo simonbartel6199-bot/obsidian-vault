@@ -7,6 +7,9 @@ aliases: ["FB-P-00732"]
 alter: 48
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Alternative Antriebe; Betriebsleiterin Bus"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

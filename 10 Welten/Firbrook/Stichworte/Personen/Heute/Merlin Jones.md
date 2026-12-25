@@ -7,6 +7,9 @@ aliases: ["FB-P-01027"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "Ältester, Kasse und Gebäude"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

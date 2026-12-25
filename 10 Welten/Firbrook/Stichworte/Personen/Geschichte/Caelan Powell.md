@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01185"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Den Stein setzt der Maurer Caelan Powell, der jeden Sack Kalk selbst hinaufträgt"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

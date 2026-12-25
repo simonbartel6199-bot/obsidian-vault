@@ -7,6 +7,9 @@ aliases: ["FB-P-01131"]
 alter: 42
 viertel: []
 organisation: []
+rolle: "Fels, Hang und Steinschlag; Geologin"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

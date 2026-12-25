@@ -7,6 +7,9 @@ aliases: ["FB-P-00877"]
 alter: 33
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Athletiktrainerin, zugleich Physiotherapeutin"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

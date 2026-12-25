@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ignace", "FB-P-00005"]
 zeit: "1597–1597 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Als sie im Winter 1597 in den Kerker kommt …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

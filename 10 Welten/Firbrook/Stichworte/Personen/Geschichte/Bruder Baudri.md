@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Baudri", "FB-P-00035"]
 zeit: "1170–1261 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Bergwacht]]", "[[Polizeiinspektion]]"]
+rolle: "Um 1170 kommt Bruder Baudri über den Pilgrims Pass, ein Ritter des Ordens des heiligen Johannes …"
 quelle: ["Geschichtsbuch", "Organisationsband_Bergwacht", "Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

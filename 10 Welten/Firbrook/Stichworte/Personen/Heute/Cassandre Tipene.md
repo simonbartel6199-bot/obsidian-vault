@@ -7,6 +7,9 @@ aliases: ["FB-P-01503"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "3"
+ort: ["außerhalb des Tals (Privatfahrerin, Hohenstein)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

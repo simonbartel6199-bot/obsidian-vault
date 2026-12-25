@@ -7,6 +7,9 @@ aliases: ["FB-P-00204"]
 alter: 50
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Holzfäller; Hang"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

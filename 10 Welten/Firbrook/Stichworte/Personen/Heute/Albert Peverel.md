@@ -7,6 +7,9 @@ aliases: ["FB-P-01368"]
 alter: 76
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Bürgermeister a"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

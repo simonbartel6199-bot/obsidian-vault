@@ -7,6 +7,9 @@ aliases: ["FB-P-00194"]
 alter: 78
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bewohnerin; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

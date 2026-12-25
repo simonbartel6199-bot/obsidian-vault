@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00963"]
 zeit: "1968–1968 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
+rolle: "Donald MacGillebride, Archies Enkel, schließt die Schieber zum letzten Mal"
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

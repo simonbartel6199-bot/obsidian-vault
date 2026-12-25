@@ -7,6 +7,10 @@ aliases: ["FB-P-01384"]
 alter: 37
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pflegefachmann der Malteser, Bereitschaft Hausnotruf; Pflegefachmann, Bereitschaft Hausnotruf"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Gartenfeld]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

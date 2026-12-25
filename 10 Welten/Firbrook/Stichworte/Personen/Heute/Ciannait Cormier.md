@@ -7,6 +7,10 @@ aliases: ["FB-P-01558"]
 alter: 29
 viertel: []
 organisation: []
+rolle: "Brauerin"
+geburtstag: 1997-09-19
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Vollprofil_Cilian_MacPherson"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

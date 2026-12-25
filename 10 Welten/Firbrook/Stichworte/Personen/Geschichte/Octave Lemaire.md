@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00156"]
 zeit: "1901–1901 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1901 · Der Schuppen: Mit dem neuen Bahnhof baut der Bahnbaumeister Octave Lemaire den Lokschuppen für die Dampfloks …"
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

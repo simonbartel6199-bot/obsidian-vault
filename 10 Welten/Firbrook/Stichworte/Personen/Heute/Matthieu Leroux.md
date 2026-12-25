@@ -7,6 +7,9 @@ aliases: ["FB-P-00688"]
 alter: 33
 viertel: ["[[Neelville]]"]
 organisation: ["[[Stadtwerke]]"]
+rolle: "Ingenieur bei den Stadtwerken; Strom und Energie; Netze; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

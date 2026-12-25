@@ -7,6 +7,9 @@ aliases: ["FB-P-01087"]
 alter: 52
 viertel: []
 organisation: []
+rolle: "Leiterin der Pflegeschule"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00686"]
 alter: 27
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bäckergeselle bei Andersen"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

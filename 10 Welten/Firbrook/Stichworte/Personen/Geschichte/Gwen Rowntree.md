@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00105"]
 zeit: "1975–1975 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1975 eröffnet am Westrand die Luftrettungsstation"
 quelle: ["Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

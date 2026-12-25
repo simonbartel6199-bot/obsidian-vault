@@ -7,6 +7,10 @@ aliases: ["FB-P-01464"]
 alter: 50
 viertel: []
 organisation: []
+rolle: "64"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
+team: ["Kirchacker Motorsport"]
 quelle: ["Buch_der_Menschen_Firbrook", "Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

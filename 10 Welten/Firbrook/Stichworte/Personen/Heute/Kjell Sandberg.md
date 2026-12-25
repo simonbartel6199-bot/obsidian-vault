@@ -7,6 +7,9 @@ aliases: ["FB-P-00594"]
 alter: 47
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Geschäftsführer"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

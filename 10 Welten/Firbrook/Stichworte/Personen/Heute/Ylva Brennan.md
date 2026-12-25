@@ -7,6 +7,9 @@ aliases: ["FB-P-00947"]
 alter: 41
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberbrandmeisterin; Zugführerin"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

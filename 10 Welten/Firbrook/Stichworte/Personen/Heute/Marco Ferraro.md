@@ -7,6 +7,9 @@ aliases: ["FB-P-00661"]
 alter: 47
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "36 Straßenverkehr, Zulassung und Führerscheine"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

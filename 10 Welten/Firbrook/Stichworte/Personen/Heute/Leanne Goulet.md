@@ -7,6 +7,9 @@ aliases: ["FB-P-01272"]
 alter: 46
 viertel: []
 organisation: []
+rolle: "Tankstelle Herluinstraße"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

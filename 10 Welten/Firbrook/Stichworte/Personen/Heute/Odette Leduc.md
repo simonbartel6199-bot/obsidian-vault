@@ -7,6 +7,10 @@ aliases: ["FB-P-01353"]
 alter: 80
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Großmutter; Höfe; Ranch Leduc"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+kinder: ["[[Roxanne Leduc]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

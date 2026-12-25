@@ -7,6 +7,9 @@ aliases: ["FB-P-01060"]
 alter: 58
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Gärtnerin im Bauhof der Stadtwerke; Bauhof"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

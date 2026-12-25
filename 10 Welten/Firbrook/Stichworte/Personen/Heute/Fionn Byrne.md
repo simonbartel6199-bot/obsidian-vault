@@ -7,6 +7,9 @@ aliases: ["FB-P-00427"]
 alter: 21
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Stadtwerke]]"]
+rolle: "Feuerwehrmann; Netze; seit 2023, 3 Jahre, Stufe 1, AL·EX 015, Feuerwehrmann, Truppmann 2, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

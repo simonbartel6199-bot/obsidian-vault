@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01229"]
 zeit: "1934–1934 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Glen Jacobs (1934–2015), erster Raupenfahrer — Holzfäller aus dem Wald unter der Mittelstation, der die Raupe fuhr …"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

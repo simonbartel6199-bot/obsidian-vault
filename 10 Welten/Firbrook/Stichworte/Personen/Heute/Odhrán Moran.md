@@ -7,6 +7,9 @@ aliases: ["FB-P-00749"]
 alter: 16
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Schüler; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

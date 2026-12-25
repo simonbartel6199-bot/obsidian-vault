@@ -7,6 +7,10 @@ aliases: ["FB-P-00316"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Kastellan der Burg; Burg und Burgweg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+kinder: ["[[Orla MacQuarrie]]", "[[Senan MacQuarrie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

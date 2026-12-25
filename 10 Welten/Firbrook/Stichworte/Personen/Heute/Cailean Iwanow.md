@@ -7,6 +7,11 @@ aliases: ["FB-P-01534"]
 alter: 28
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Erzieher in der Kita der Freien evangelischen Gemeinde; Bunte Reihe"
+geburtstag: 1998-12-10
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Kita der Freien evangelischen Gemeinde"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

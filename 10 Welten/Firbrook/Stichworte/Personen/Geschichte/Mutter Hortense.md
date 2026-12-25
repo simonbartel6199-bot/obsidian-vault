@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00151"]
 zeit:
 organisation: []
+rolle: "Islas Mutter Hortense, Witwe eines Tuchhändlers, zahlt aus ihrem Erbe einen neuen Saal im ersten Obergeschoss"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01417"]
 alter: 51
 viertel: []
 organisation: []
+rolle: "Teamchefin"
+ort: ["außerhalb des Tals (Team mit Sitz in Kilbrannan)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Wallace Racing"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

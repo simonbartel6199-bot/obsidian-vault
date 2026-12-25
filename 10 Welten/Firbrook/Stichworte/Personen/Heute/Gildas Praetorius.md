@@ -7,6 +7,9 @@ aliases: ["FB-P-01000"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "Vorsitz; Turmverein"
+ort: ["[[Roter Turm (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

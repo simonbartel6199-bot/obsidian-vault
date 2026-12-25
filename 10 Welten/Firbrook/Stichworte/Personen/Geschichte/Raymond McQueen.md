@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01228"]
 zeit: "1908–1949 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "1949 · Der erste Lift"
 quelle: ["Organisationsband_Bergbahnen"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

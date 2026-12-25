@@ -7,6 +7,9 @@ aliases: ["FB-P-01195"]
 alter: 46
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Bereitschaftsärztin"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

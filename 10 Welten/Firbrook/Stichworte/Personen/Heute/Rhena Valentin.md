@@ -7,6 +7,10 @@ aliases: ["FB-P-01430"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "28; Fahrer; Fahrerin, Startnummer 28, BMW M240i Racing"
+ort: ["außerhalb des Tals (Team mit Sitz in Stonehaven)"]
+ort_art: "außerhalb des Tals"
+team: ["Barre Motorsport"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

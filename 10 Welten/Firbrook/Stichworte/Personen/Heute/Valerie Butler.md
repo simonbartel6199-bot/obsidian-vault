@@ -7,6 +7,9 @@ aliases: ["FB-P-01003"]
 alter: 41
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["[[Vorland]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

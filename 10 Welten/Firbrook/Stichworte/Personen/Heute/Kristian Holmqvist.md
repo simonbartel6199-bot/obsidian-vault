@@ -7,6 +7,9 @@ aliases: ["FB-P-00598"]
 alter: 46
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Sport"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

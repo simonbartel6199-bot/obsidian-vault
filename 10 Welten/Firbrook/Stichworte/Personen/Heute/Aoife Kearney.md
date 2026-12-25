@@ -7,6 +7,10 @@ aliases: ["FB-P-01379"]
 alter: 38
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Pflegedienstleitung bei Arsenault; Pflegedienstleitung"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Klosterbrunn]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

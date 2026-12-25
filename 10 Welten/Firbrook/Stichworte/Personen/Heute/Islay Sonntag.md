@@ -7,6 +7,9 @@ aliases: ["Pächter Islay Sonntag", "FB-P-01282"]
 alter: 51
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pächter des Lichtspielhauses; Betrieb; Pächter; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["Leitung Nicolas Garnier", "FB-P-00736"]
 alter: 45
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "Amt; 80 Wirtschaft und Tourismus; Zuständig"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Organisationsband_Stadtverwaltung", "Themenband_Sehenswuerdigkeiten_und_Tourismus"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

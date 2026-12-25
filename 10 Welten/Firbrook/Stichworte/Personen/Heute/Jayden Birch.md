@@ -7,6 +7,9 @@ aliases: ["FB-P-00546"]
 alter: 24
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Platzwart im Leichtathletikstadion; An der Ategnatastraße"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

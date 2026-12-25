@@ -7,6 +7,9 @@ aliases: ["FB-P-01568"]
 alter: 52
 viertel: []
 organisation: []
+rolle: "Fahrer des Milchsammelwagens"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

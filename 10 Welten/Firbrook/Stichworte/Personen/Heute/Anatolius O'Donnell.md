@@ -7,6 +7,9 @@ aliases: ["FB-P-01013"]
 alter: 63
 viertel: []
 organisation: []
+rolle: "Dompropst"
+ort: ["[[Kathedrale St. Nikolaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

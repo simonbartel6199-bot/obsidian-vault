@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Glyn", "FB-P-00025"]
 zeit: "1470–1470 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1420–1470 · Rhiannon: Baumeister Glyn, Sohn eines Steinmetzen aus dem Kessel …"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

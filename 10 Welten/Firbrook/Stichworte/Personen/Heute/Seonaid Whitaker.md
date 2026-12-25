@@ -7,6 +7,9 @@ aliases: ["Geschäftsführerin Seonaid Whitaker", "FB-P-00839"]
 alter: 52
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Betrieb; Geschäftsführerin"
+ort: ["Am Betriebshof 5"]
+ort_art: "Organisation"
 quelle: ["Oeffentliches_Netz", "Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

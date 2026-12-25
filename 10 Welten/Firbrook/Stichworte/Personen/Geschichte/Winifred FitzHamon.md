@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00192"]
 zeit:
 organisation: []
+rolle: "Stadtbaurätin Winifred FitzHamon schreibt vor, dass alle Häuser in der Art der alten Gärtnerhöfe gebaut werden"
 quelle: ["Gebaeudefuehrer", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

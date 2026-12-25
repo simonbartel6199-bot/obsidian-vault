@@ -7,6 +7,9 @@ aliases: ["FB-P-00773"]
 alter: 62
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "14 Rechnungsprüfung"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

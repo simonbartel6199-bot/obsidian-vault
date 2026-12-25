@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00075"]
 zeit: "1817–1817 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Bauer Fraser MacIver aus dem Kessel bekränzt seinen ersten Erntewagen mit Ähren …"
 quelle: ["Geschichtsbuch", "Ortsband_Glenhaven", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

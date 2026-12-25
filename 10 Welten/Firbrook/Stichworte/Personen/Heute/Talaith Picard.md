@@ -7,6 +7,9 @@ aliases: ["FB-P-01078"]
 alter: 35
 viertel: []
 organisation: []
+rolle: "Lehrerin für Physik am Gymnasium"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00315"]
 alter: 47
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Pfarrer; Pfarrer in Glenhaven"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Ortsband_Glenhaven", "Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

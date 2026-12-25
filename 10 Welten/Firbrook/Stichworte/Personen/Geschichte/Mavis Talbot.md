@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00142"]
 zeit: "1906–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1906 · Der Backsteinsteg: Die Architektin Mavis Talbot, Großmutter der späteren Kurdirektorin Gillian Talbot …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

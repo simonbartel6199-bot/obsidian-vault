@@ -7,6 +7,9 @@ aliases: ["FB-P-00880"]
 alter: 37
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Pfarrerin der Feldkirche; Eannaplatz und Feldkirche"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kirchen_und_Glaube", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01306"]
 alter: 54
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Stadionsprecher von Firbrook Athletic; Stadion und Festwiese"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

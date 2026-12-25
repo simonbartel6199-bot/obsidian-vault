@@ -7,6 +7,9 @@ aliases: ["Kelly Bancroft", "FB-P-00350"]
 alter: 44
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Kinderärztin; Fischerwiek; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

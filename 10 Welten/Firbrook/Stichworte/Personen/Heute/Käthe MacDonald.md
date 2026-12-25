@@ -7,6 +7,9 @@ aliases: ["FB-P-00603"]
 alter: 85
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Bewohnerin; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

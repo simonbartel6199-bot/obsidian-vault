@@ -7,6 +7,9 @@ aliases: ["FB-P-00489"]
 alter: 44
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Tierpflegerin im Tierheim; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

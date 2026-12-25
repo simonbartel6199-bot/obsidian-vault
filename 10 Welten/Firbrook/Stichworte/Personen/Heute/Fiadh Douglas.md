@@ -7,6 +7,10 @@ aliases: ["FB-P-00413"]
 alter: 11
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Schülerin; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+eltern: ["[[Eryn Douglas]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

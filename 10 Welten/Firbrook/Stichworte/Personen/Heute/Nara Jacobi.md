@@ -7,6 +7,10 @@ aliases: ["FB-P-01446"]
 alter: 15
 viertel: []
 organisation: []
+rolle: "44"
+ort: ["außerhalb des Tals (Team mit Sitz in Corrbridge)"]
+ort_art: "außerhalb des Tals"
+team: ["Rennschule Corrbridge"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00185"]
 zeit: "30–30 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Toutorix, der Ältere, sitzt am Zoll und hat die Säumer hinter sich"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

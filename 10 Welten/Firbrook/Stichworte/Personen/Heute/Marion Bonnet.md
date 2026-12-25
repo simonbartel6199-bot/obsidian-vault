@@ -7,6 +7,9 @@ aliases: ["FB-P-00672"]
 alter: 27
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Grafikerin; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

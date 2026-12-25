@@ -7,6 +7,9 @@ aliases: ["FB-P-01045"]
 alter: 54
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Lawinen; Leitung Bauhof; Bauhof"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

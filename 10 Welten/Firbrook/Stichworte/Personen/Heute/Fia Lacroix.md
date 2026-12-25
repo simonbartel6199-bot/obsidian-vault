@@ -7,6 +7,10 @@ aliases: ["FB-P-00411"]
 alter: 8
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Schülerin an der Grundschule Unterstadt; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Christophe Lacroix]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

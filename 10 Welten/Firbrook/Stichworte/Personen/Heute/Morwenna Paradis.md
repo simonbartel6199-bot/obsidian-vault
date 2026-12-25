@@ -7,6 +7,9 @@ aliases: ["FB-P-01316"]
 alter: 46
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Quizmeisterin von Kanal 9; 16–17 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

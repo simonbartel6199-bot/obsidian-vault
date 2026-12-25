@@ -7,6 +7,9 @@ aliases: ["FB-P-00302"]
 alter: 29
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Lokführerin und Leiterin der Dampfmannschaft, Vorsitzende der Eisenbahnfreunde; Vorsitz; Eisenbahnfreunde Firbrook"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Buch_der_kleinen_Vereine", "Themenband_Kultur_und_Medien", "Themenband_Nahverkehr", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

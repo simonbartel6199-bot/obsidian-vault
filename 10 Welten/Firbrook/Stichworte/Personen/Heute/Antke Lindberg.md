@@ -7,6 +7,11 @@ aliases: ["FB-P-00230"]
 alter: 49
 viertel: ["[[Lindberg-Hof]]"]
 organisation: []
+rolle: "Tannenhonig, Bienenwachskerzen, im Advent Christbäume; Bauer; Wochenmarkt"
+ort: ["[[Lindberg-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Lindberg-Hof]]"]
+partner: ["[[Clodagh Lindberg]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

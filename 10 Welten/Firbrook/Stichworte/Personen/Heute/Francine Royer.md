@@ -7,6 +7,10 @@ aliases: ["FB-P-01580"]
 alter: 58
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Inhaberin des Studios am Kurpark; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+arbeit: ["[[Studio am Kurpark (Klosterbrunn)]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

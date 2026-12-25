@@ -7,6 +7,10 @@ aliases: ["FB-P-01469"]
 alter: 40
 viertel: []
 organisation: []
+rolle: "15"
+ort: ["außerhalb des Tals (Team mit Sitz in Kilbrannan)"]
+ort_art: "außerhalb des Tals"
+team: ["Kilbrannan Cup Racing"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01147"]
 alter: 46
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Dienstgruppenleiterin E"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

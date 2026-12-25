@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00097"]
 zeit: "1866–1899 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Stadtwerke]]"]
+rolle: "1866–1868 · Der Bau: Ingenieurin des Turms ist Glenys Paynel, die erste Frau im Bauamt des Tals"
 quelle: ["Gebaeudefuehrer", "Organisationsband_Stadtwerke", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

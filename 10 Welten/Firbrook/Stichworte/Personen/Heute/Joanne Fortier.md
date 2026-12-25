@@ -7,6 +7,9 @@ aliases: ["FB-P-00550"]
 alter: 48
 viertel: []
 organisation: ["[[Candlewick HC]]"]
+rolle: "Vizepräsidentin, Nachwuchs"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

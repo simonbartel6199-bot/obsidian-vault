@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00073"]
 zeit:
 organisation: []
+rolle: "Der letzte Komtur, Florent …"
 quelle: ["Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

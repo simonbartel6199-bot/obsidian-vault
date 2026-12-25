@@ -7,6 +7,9 @@ aliases: ["FB-P-01011"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Stadtwerke]]"]
+rolle: "Lichtertechniker der Stadtwerke; Netze; Lichter in der Stadt"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

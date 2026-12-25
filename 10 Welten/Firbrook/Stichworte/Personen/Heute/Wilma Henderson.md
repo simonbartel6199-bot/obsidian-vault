@@ -7,6 +7,9 @@ aliases: ["FB-P-00939"]
 alter: 76
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Bewohnerin über der Buchhandlung; Sveinssonstraße"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

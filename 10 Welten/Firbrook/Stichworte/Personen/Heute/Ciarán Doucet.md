@@ -7,6 +7,9 @@ aliases: ["FB-P-01320"]
 alter: 30
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Sportreporter am Spielfeldrand; Freitag; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

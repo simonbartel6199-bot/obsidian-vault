@@ -7,6 +7,9 @@ aliases: ["FB-P-01091"]
 alter: 64
 viertel: []
 organisation: []
+rolle: "Spiritual der Isla-Hochschule"
+ort: ["[[Abtei St. Johannes]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

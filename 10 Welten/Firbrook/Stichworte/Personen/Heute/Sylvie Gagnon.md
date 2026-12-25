@@ -7,6 +7,9 @@ aliases: ["FB-P-00878"]
 alter: 67
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Führerin im Museum im Roten Turm; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

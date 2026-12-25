@@ -7,6 +7,9 @@ aliases: ["FB-P-00319"]
 alter: 44
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Eisdiele Costa; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

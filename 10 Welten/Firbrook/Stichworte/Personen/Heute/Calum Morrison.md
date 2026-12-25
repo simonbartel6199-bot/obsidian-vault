@@ -7,6 +7,11 @@ aliases: ["FB-P-00287"]
 alter: 41
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Steinöl-Manufaktur Morrison; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Steinöl-Manufaktur Morrison"]
+fuehrt: ["Steinöl-Manufaktur Morrison"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

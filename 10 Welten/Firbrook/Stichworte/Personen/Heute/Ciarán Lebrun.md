@@ -7,6 +7,9 @@ aliases: ["FB-P-00303"]
 alter: 45
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Pfarrer der Kirche der Unterstadt; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kirchen_und_Glaube", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

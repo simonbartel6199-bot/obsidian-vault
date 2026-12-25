@@ -7,6 +7,9 @@ aliases: ["FB-P-00858"]
 alter: 35
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Apothekerin an der Herluinstraße; Gartenfeld; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

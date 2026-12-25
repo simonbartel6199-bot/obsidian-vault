@@ -7,6 +7,9 @@ aliases: ["FB-P-00721"]
 alter: 28
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]", "[[Rettungsdienst der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau; NotSan; Notfallsanitäterin"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Rettungsdienst", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

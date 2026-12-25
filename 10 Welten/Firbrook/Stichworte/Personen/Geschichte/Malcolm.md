@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00137"]
 zeit: "1820–1820 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Der Straßenbaumeister Malcolm verbringt dreißig Sommer an den Hängen"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

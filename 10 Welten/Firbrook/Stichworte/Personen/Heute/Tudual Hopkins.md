@@ -7,6 +7,9 @@ aliases: ["FB-P-00994"]
 alter: 48
 viertel: []
 organisation: []
+rolle: "Vorsitz"
+ort: ["[[Gebirge]]"]
+ort_art: "Organisation"
 quelle: ["Buch_der_kleinen_Vereine"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

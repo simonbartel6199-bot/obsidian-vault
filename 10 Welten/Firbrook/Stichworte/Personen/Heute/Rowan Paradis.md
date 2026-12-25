@@ -7,6 +7,10 @@ aliases: ["FB-P-00813"]
 alter: 12
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Schülerin; Höfe"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+eltern: ["[[Mylène Paradis]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

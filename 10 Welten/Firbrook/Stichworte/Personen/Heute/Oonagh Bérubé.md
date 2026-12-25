@@ -7,6 +7,9 @@ aliases: ["FB-P-01336"]
 alter: 38
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Holzrückerin; Hof Bérubé; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

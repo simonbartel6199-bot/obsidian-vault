@@ -7,6 +7,10 @@ aliases: ["FB-P-01377"]
 alter: 48
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Pflegefachmann der Diakoniestation; Pflegefachmann"
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

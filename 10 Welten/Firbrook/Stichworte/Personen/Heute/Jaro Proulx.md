@@ -7,6 +7,10 @@ aliases: ["FB-P-01408"]
 alter: 16
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Auszubildender zum Land- und Baumaschinenmechatroniker; Gassen; 8; Fahrer; Fahrer, Startnummer 8"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+team: ["Nachwuchsteam des Automobilclubs Salzpass"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

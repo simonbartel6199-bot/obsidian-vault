@@ -7,6 +7,9 @@ aliases: ["FB-P-01523"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "36"
+ort: ["außerhalb des Tals (Privatfahrer, Halbrook)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

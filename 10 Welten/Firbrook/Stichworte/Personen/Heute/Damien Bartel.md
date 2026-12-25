@@ -7,6 +7,15 @@ aliases: ["FB-P-01531"]
 alter: 56
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Haustechnik Bartel; Haustechnik Bartel, Heizung, Sanitär und Elektro"
+geburtstag: 1970-07-03
+ort: ["[[Kirchacker]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Kirchacker]]"]
+arbeit: ["Haustechnik Bartel"]
+fuehrt: ["Haustechnik Bartel"]
+eltern: ["[[Gérald Bartel]]", "[[Isabel Bartel]]"]
+kinder: ["[[Simon Bartel]]", "[[Esme Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

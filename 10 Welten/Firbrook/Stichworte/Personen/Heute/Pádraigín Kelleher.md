@@ -7,6 +7,11 @@ aliases: ["FB-P-01628"]
 alter: 43
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Pension Zur Schleuse; Im Kanalviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Pension Zur Schleuse"]
+fuehrt: ["Pension Zur Schleuse"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

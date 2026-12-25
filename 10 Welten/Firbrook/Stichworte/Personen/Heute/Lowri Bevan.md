@@ -7,6 +7,9 @@ aliases: ["FB-P-00637"]
 alter: 21
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "Rettungshelferin"
+ort: ["[[Rettungswache (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

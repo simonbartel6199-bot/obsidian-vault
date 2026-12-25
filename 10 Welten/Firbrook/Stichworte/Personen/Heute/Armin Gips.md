@@ -7,6 +7,9 @@ aliases: ["FB-P-00237"]
 alter: 53
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Unfallchirurg; Versorgungszentrum und Pflegeheim"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

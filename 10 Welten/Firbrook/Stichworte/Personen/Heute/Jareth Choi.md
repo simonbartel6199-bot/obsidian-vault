@@ -7,6 +7,10 @@ aliases: ["FB-P-01475"]
 alter: 26
 viertel: []
 organisation: []
+rolle: "42"
+ort: ["außerhalb des Tals (Team mit Sitz in Tarnmouth)"]
+ort_art: "außerhalb des Tals"
+team: ["Tarnmouth Motorsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

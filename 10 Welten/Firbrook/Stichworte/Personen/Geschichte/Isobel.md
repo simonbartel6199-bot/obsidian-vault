@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00122"]
 zeit: "1463–1463 (Jahreszahlen in den Fundstellen)"
 organisation: ["[[Polizeiinspektion]]", "[[Stadtverwaltung Firbrook]]"]
+rolle: "Angeführt werden sie von Gautier, einem Kaufmann aus einer alten normannischen Familie, und Isobel …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Organisationsband_Polizei", "Organisationsband_Stadtverwaltung", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

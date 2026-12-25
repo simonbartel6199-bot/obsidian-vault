@@ -7,6 +7,10 @@ aliases: ["FB-P-01563"]
 alter: 30
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Fahrzeugingenieur; Main Street; Renningenieur #87; Renningenieur der Startnummer 87"
+geburtstag: 1996-05-26
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

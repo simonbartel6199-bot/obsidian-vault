@@ -7,6 +7,9 @@ aliases: ["FB-P-00711"]
 alter: 77
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Bewohnerin; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00041"]
 zeit: "1094–1094 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Bruder Ithel, der Bibliothekar, rettet die Bücher aus den Trümmern, unter ihnen die Chronik des Mael"
 quelle: ["Bauwerksbuch_Kloster", "Buch_der_Menschen_Firbrook", "Gebaeudefuehrer", "Geschichtsbuch", "Oertliches_Netz_Klosterbrunn", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

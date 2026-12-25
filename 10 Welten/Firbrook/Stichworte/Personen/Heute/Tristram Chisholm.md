@@ -7,6 +7,9 @@ aliases: ["FB-P-01173"]
 alter: 48
 viertel: []
 organisation: ["[[Bergwacht]]"]
+rolle: "Leitung; Bereitschaftsleiter"
+ort: ["[[Bergrettungswache (Firbrook)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

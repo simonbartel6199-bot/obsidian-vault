@@ -7,6 +7,9 @@ aliases: ["FB-P-00561"]
 alter: 34
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Kleingärtnerin; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

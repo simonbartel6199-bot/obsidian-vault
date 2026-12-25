@@ -7,6 +7,9 @@ aliases: ["FB-P-01055"]
 alter: 43
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Wertstoffhof der Stadtwerke; Entsorgung"
+ort: ["Am Betriebshof 4"]
+ort_art: "Organisation"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

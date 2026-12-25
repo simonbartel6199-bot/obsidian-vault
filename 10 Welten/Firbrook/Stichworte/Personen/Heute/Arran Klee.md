@@ -7,6 +7,11 @@ aliases: ["FB-P-01110"]
 alter: 31
 viertel: []
 organisation: []
+rolle: "Kita Bjarnasonweg, Bjarnasonweg 39; Leiter der Kita Bjarnasonweg"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
+arbeit: ["Kita Bjarnasonweg"]
+fuehrt: ["Kita Bjarnasonweg"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01597"]
 alter: 9
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Schüler an der Grundschule Unterstadt; Familien der Burg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
+eltern: ["[[Conor MacQuarrie]]", "[[Aisling MacQuarrie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

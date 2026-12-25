@@ -7,6 +7,11 @@ aliases: ["FB-P-01590"]
 alter: 39
 viertel: []
 organisation: []
+rolle: "Inhaberin des Autohauses Webb"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Autohaus Webb"]
+fuehrt: ["Autohaus Webb"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

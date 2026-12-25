@@ -7,6 +7,9 @@ aliases: ["FB-P-00670"]
 alter: 52
 viertel: []
 organisation: ["[[Rettungsdienst der Stadt]]"]
+rolle: "RettSan"
+ort: ["[[Rettungswache (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Rettungsdienst"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

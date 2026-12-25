@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00107"]
 zeit:
 organisation: []
+rolle: "Kornmeister Hamish öffnet die Speicher der Stadt nach dem alten Speicherbrauch …"
 quelle: ["Geschichtsbuch", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

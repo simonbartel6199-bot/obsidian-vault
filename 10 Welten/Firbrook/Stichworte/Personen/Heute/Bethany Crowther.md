@@ -7,6 +7,9 @@ aliases: ["FB-P-00260"]
 alter: 46
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Lehrerin an der Grundschule Klosterbrunn; Grundschule Klosterbrunn; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Bildung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

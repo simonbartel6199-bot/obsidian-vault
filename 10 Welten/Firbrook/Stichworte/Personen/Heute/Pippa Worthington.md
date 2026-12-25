@@ -7,6 +7,9 @@ aliases: ["FB-P-00781"]
 alter: 37
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Pilotin des Rettungshubschraubers; Kurviertel"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

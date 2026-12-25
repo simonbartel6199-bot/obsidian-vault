@@ -7,6 +7,9 @@ aliases: ["FB-P-00811"]
 alter: 52
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
+rolle: "32 Ordnungsamt"
+ort: ["[[Rathaus (Neustadt)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

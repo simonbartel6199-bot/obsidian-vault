@@ -7,6 +7,9 @@ aliases: ["FB-P-00503"]
 alter: 42
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Löschmeisterin; seit 2010, 16 Jahre, AL·EX 019, Löschmeisterin, Truppführerin, Sanitätsdienst, Motorkettensäge"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

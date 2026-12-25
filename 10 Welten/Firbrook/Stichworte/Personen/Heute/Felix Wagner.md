@@ -7,6 +7,10 @@ aliases: ["FB-P-00402"]
 alter: 28
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Tor"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

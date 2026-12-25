@@ -7,6 +7,9 @@ aliases: ["FB-P-00864"]
 alter: 37
 viertel: ["[[Neustadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hotel am Markt; seit 2016, AL·EX 019, Hauptfeuerwehrmann, Truppführer, Motorkettensäge; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Personenband_Feuerwehr", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

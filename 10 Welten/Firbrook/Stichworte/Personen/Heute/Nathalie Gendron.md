@@ -7,6 +7,9 @@ aliases: ["FB-P-00726"]
 alter: 47
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Vizepräsidentin, hauptamtlich, zuständig für die Finanzen des e"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

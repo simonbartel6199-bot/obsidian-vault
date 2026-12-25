@@ -7,6 +7,9 @@ aliases: ["FB-P-01339"]
 alter: 58
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Ziegenhalterin; Hof Turcotte; 13; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Themenband_Weihnachten_und_Advent", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

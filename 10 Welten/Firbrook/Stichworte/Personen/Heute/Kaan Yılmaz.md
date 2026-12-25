@@ -7,6 +7,9 @@ aliases: ["FB-P-00565"]
 alter: 33
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Frischemarkt Yılmaz; Herluinstraße und Bahnhofsviertel"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

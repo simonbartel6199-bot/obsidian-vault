@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00020"]
 zeit: "1908–1908 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Im Kanalviertel lässt er ihn auf den Uferstraßen der Grachten führen, statt Häuser abzureißen"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

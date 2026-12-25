@@ -7,6 +7,11 @@ aliases: ["FB-P-01096"]
 alter: 36
 viertel: []
 organisation: []
+rolle: "Kita am kleinen Platz; Leiterin der Kita am kleinen Platz"
+ort: ["Kita am kleinen Platz"]
+ort_art: "Organisation"
+arbeit: ["Kita am kleinen Platz"]
+fuehrt: ["Kita am kleinen Platz"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

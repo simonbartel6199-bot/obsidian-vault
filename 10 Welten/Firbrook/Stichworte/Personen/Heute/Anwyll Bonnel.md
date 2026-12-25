@@ -7,6 +7,10 @@ aliases: ["FB-P-01381"]
 alter: 60
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Pflegehelfer bei Arsenault; Pflegehelfer"
+ort: ["[[Unterstadt]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Unterstadt]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

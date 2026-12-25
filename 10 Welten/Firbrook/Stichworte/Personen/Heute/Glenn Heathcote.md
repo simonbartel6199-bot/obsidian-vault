@@ -7,6 +7,9 @@ aliases: ["FB-P-00460"]
 alter: 52
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Bezirksschornsteinfeger; 11; Cottages"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Weihnachten_und_Advent", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01421"]
 alter: 27
 viertel: []
 organisation: []
+rolle: "51; Fahrer; Fahrer, Startnummer 51"
+ort: ["außerhalb des Tals (Team mit Sitz in Port Lismore)"]
+ort_art: "außerhalb des Tals"
+team: ["Écurie François"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01026"]
 alter: 72
 viertel: []
 organisation: []
+rolle: "Ältester, Vorsitz des Gemeinderats"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

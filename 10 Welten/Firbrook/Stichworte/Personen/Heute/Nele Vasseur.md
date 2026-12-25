@@ -7,6 +7,10 @@ aliases: ["FB-P-00729"]
 alter: 35
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Erzieherin in der Kita der Freien evangelischen Gemeinde; Kita der Freien evangelischen Gemeinde, Groppenstraße 81"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
+arbeit: ["Kita der Freien evangelischen Gemeinde"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kitas", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

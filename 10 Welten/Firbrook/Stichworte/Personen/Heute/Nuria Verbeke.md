@@ -7,6 +7,9 @@ aliases: ["FB-P-01601"]
 alter: 26
 viertel: []
 organisation: []
+rolle: "Renningenieurin #48; Renningenieurin der Startnummer 48"
+ort: ["Außengebiet Ost"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

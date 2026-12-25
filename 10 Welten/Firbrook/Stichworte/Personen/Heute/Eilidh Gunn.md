@@ -7,6 +7,9 @@ aliases: ["FB-P-00367"]
 alter: 36
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Lehrerin; Dorfschule Candlewick"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Ortsband_Candlewick", "Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

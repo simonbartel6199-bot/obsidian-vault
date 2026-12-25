@@ -7,6 +7,9 @@ aliases: ["FB-P-00478"]
 alter: 60
 viertel: []
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Werkstattmeister Straßenbahn"
+ort: ["Am Betriebshof 5"]
+ort_art: "Organisation"
 quelle: ["Themenband_Nahverkehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01150"]
 alter: 60
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeihauptmeister, Leiter des Außenpostens Candlewick"
+ort: ["[[Candlewick]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

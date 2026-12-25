@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00188"]
 zeit: "1290–1290 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "tieffarbig, um 1290, Uxela"
 quelle: ["Bauwerksbuch_Kathedrale", "Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

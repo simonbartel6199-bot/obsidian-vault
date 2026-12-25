@@ -7,6 +7,10 @@ aliases: ["FB-P-01426"]
 alter: 33
 viertel: []
 organisation: []
+rolle: "91; Fahrer; Fahrerin, Startnummer 91, Porsche 911 Cup (992.2)"
+ort: ["außerhalb des Tals (Team mit Sitz in Fort Bellamy)"]
+ort_art: "außerhalb des Tals"
+team: ["Durand Cup Racing"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

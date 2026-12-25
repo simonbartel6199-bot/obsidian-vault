@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00965"]
 zeit: "1902–1902 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1892–1902 · Die Belle Époque: Kurdirektorin Henriette Gebhardt, die Tochter des Baumeisters Konrad Gebhardt …"
 quelle: ["Gebaeudefuehrer"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

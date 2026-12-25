@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00049"]
 zeit: "1893–1893 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "1893 · Das Feuerwehrhaus: In einer Siedlung aus Holz fürchtet man das Feuer"
 quelle: ["Gebaeudefuehrer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00911"]
 alter: 27
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Rückraum links"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
+team: ["[[Firbrook HK]]"]
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

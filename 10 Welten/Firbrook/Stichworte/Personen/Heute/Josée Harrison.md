@@ -7,6 +7,9 @@ aliases: ["FB-P-01134"]
 alter: 57
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Leitung; Leiterin der Polizeiinspektion"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

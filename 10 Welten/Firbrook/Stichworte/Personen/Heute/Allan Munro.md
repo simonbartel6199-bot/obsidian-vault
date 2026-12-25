@@ -7,6 +7,10 @@ aliases: ["FB-P-00209"]
 alter: 64
 viertel: ["[[Munro-Hof]]"]
 organisation: []
+rolle: "Mehl, Haferflocken und Brot; Bauer und Müller; Wochenmarkt"
+ort: ["[[Munro-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Munro-Hof]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

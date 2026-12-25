@@ -7,6 +7,9 @@ aliases: ["FB-P-01155"]
 alter: 54
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Bezirksbeamtin für Glenhaven und Neelville"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

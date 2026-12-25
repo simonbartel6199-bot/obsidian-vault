@@ -7,6 +7,9 @@ aliases: ["FB-P-01083"]
 alter: 38
 viertel: []
 organisation: []
+rolle: "Schulsozialarbeiterin am Gymnasium"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00473"]
 alter: 58
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 1990, AL·EX 019, Hauptlöschmeister, Truppführer, Maschinist, Motorkettensäge"
+ort: ["[[Wache Nordwest (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

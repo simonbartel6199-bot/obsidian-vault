@@ -7,6 +7,9 @@ aliases: ["FB-P-01400"]
 alter: 42
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Vorstand der Sparkasse Firglen; Am Hauptplatz"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

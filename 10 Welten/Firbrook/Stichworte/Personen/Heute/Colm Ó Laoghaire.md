@@ -7,6 +7,9 @@ aliases: ["FB-P-00314"]
 alter: 57
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Rancher; Eigentum; Höfe; Ranch Ó Laoghaire"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Oeffentliches_Netz", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

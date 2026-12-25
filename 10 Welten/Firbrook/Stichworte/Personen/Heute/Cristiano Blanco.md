@@ -7,6 +7,10 @@ aliases: ["FB-P-01456"]
 alter: 47
 viertel: []
 organisation: []
+rolle: "24"
+ort: ["außerhalb des Tals (Team mit Sitz in Altenhafen)"]
+ort_art: "außerhalb des Tals"
+team: ["Altenhafen Motorsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

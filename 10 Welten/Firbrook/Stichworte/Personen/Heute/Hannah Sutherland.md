@@ -7,6 +7,10 @@ aliases: ["FB-P-00482"]
 alter: 36
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Apotheke am Park; Klosterbrunn; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+arbeit: ["Apotheke am Park"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Gesundheitsversorgung", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01449"]
 alter: 18
 viertel: []
 organisation: []
+rolle: "62"
+ort: ["außerhalb des Tals (Team mit Sitz in Glenrowan)"]
+ort_art: "außerhalb des Tals"
+team: ["Glenrowan Motorsport"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01129"]
 alter: 51
 viertel: []
 organisation: []
+rolle: "Revierförster im Revier Bergwald; Forst und Wald; Revierförster des Landes"
+ort: ["Außengebiet Nord"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

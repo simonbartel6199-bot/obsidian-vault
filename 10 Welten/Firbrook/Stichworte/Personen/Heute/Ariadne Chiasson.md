@@ -7,6 +7,10 @@ aliases: ["FB-P-01389"]
 alter: 43
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Wirtin; Tal und Gast; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+fuehrt: ["Tal und Gast"]
 quelle: ["Buch_der_Menschen_Firbrook", "Oeffentliches_Netz", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-01344"]
 alter: 63
 viertel: ["[[Boudreau-Hof]]"]
 organisation: []
+rolle: "Bauer"
+ort: ["[[Boudreau-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Boudreau-Hof]]"]
+partner: ["[[Johanne Boudreau]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01166"]
 alter: 47
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeihauptkommissar, Technik und Funk"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

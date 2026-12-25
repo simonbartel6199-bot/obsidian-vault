@@ -7,6 +7,9 @@ aliases: ["FB-P-01041"]
 alter: 50
 viertel: []
 organisation: ["[[Stadtwerke]]"]
+rolle: "Wasser und Hochwasser; Leitung Netze; Netze"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

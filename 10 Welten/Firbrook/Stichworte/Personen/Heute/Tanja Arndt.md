@@ -7,6 +7,9 @@ aliases: ["FB-P-00885"]
 alter: 52
 viertel: ["[[Kirchacker]]"]
 organisation: ["[[Stadtwerke]]"]
+rolle: "Fahrerin beim Bauhof; Bauhof; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

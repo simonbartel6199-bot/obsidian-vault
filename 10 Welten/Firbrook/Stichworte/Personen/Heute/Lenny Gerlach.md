@@ -7,6 +7,9 @@ aliases: ["FB-P-00622"]
 alter: 31
 viertel: ["[[Fischerwiek]]"]
 organisation: ["[[Stadtwerke]]"]
+rolle: "Elektriker bei den Stadtwerken; Netze; Bunte Reihe"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Stadtwerke", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

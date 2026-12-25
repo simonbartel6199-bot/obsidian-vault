@@ -7,6 +7,10 @@ aliases: ["FB-P-00903"]
 alter: 8
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Schülerin an der Grundschule Klosterbrunn; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
+eltern: ["[[Megan Bramwell]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

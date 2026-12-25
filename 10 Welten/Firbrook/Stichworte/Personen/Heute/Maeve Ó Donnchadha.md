@@ -7,6 +7,9 @@ aliases: ["FB-P-00648"]
 alter: 51
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Tante-Emma-Laden; Tante-Emma-Laden für den täglichen Bedarf; Blandovikastraße"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

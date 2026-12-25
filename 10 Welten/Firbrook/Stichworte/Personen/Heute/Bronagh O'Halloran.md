@@ -7,6 +7,14 @@ aliases: ["FB-P-01587"]
 alter: 48
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Bankett, Küche und Personal bei O'Halloran; Kurviertel"
+geburtstag: 1978-09-19
+ort: ["Kurstraße 5"]
+ort_art: "Wohnung"
+wohnort: ["Kurstraße 5"]
+arbeit: ["O'Halloran · Bankett & Service"]
+kinder: ["[[Senara O'Halloran]]"]
+partner: ["[[Mághnus O'Halloran]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

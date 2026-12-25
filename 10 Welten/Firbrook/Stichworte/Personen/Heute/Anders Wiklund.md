@@ -5,6 +5,7 @@ id: FB-P-00985
 welt: "[[Firbrook]]"
 aliases: ["FB-P-00985"]
 zeit: "1979–2019 (Jahreszahlen in den Fundstellen)"
+rolle: "Anders Wiklund"
 quelle: ["Vereinsbuch_Eishockey"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00829"]
 alter: 62
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Kassiererin im Wiekmarkt; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

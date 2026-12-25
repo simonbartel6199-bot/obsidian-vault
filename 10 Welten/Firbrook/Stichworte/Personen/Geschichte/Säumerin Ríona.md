@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Ríona", "FB-P-01174"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Bruder Brendan gräbt die ganze Nacht und holt elf Menschen lebend heraus, als Erste die Säumerin Ríona …"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

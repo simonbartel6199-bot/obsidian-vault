@@ -7,6 +7,9 @@ aliases: ["FB-P-01405"]
 alter: 52
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Trattoria Marchetti im Vereinsheim des SV; Gassen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01312"]
 alter: 49
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Sprecher von Abendschau und Nachtausgabe; 18–18:30 Uhr; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Kultur_und_Medien", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

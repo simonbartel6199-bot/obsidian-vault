@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00964"]
 zeit:
 organisation: []
+rolle: "Ghislaine de la Haye, die den Tierkreis in die Kuppel malte"
 quelle: ["Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

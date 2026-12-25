@@ -7,6 +7,9 @@ aliases: ["FB-P-01579"]
 alter: 61
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Wirtin des Uisge; Alte Unterstadt"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

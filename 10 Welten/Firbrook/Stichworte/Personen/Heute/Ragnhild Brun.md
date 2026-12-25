@@ -7,6 +7,10 @@ aliases: ["FB-P-01359"]
 alter: 82
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Großmutter; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+enkel: ["[[Ivar Brun]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

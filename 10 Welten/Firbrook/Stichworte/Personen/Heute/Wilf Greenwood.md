@@ -7,6 +7,9 @@ aliases: ["FB-P-00937"]
 alter: 76
 viertel: ["[[Gartenfeld]]"]
 organisation: ["[[Firbrooker Verkehrsbetriebe]]"]
+rolle: "Lokführer im Ehrenamt, Ehrenvorsitzender der Eisenbahnfreunde; Lokführer im Ehrenamt; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Nahverkehr", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

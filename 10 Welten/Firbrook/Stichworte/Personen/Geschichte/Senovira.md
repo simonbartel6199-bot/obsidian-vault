@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00175"]
 zeit: "280–1969 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Gründung von *Caladh a' Ghlinne* …"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Ortsband_Glenhaven", "Ortsnamenregister", "Viertelband_Kirchacker", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

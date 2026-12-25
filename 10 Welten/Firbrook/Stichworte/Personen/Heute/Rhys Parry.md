@@ -7,6 +7,9 @@ aliases: ["FB-P-00797"]
 alter: 31
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Portier des Grand Hôtel; Am Bahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

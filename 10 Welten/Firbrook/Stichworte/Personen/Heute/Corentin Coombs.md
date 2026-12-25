@@ -7,6 +7,9 @@ aliases: ["FB-P-01169"]
 alter: 27
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Angestellter, Fahrzeuge und Gerät"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00626"]
 alter: 62
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Küsterin der Gärtnerkirche; Im Wohngebiet am Rand"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

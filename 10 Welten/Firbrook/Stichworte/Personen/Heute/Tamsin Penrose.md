@@ -7,6 +7,9 @@ aliases: ["FB-P-00883"]
 alter: 29
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberfeuerwehrfrau; seit 2021, 5 Jahre, AL·EX 019, Oberfeuerwehrfrau, Truppmann 2; 5–9 Uhr"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Themenband_Kultur_und_Medien"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

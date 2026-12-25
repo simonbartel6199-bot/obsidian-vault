@@ -7,6 +7,14 @@ aliases: ["FB-P-01553"]
 alter: 86
 viertel: ["[[MacPherson-Hof]]"]
 organisation: []
+rolle: "Altbauer"
+geburtstag: 1940-10-17
+ort: ["[[MacPherson-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[MacPherson-Hof]]"]
+kinder: ["[[Alison MacPherson]]"]
+enkel: ["[[Rhiannon MacPherson]]", "[[Cilian MacPherson]]"]
+verwandt: ["[[Dónal MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

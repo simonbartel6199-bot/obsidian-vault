@@ -7,6 +7,10 @@ aliases: ["FB-P-01419"]
 alter: 32
 viertel: []
 organisation: []
+rolle: "32; Fahrer; Fahrer, Startnummer 32"
+ort: ["außerhalb des Tals (Team mit Sitz in Kilbrannan)"]
+ort_art: "außerhalb des Tals"
+team: ["Wallace Racing"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

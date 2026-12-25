@@ -7,6 +7,9 @@ aliases: ["FB-P-00385"]
 alter: 45
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Torwarttrainer"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

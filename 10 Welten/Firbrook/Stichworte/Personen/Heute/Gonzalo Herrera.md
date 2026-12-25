@@ -7,6 +7,9 @@ aliases: ["FB-P-00463"]
 alter: 48
 viertel: []
 organisation: ["[[Firbrook Athletic 1900]]"]
+rolle: "Cheftrainer"
+ort: ["[[Stadion (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Fussball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

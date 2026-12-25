@@ -7,6 +7,10 @@ aliases: ["FB-P-01606"]
 alter: 51
 viertel: []
 organisation: []
+rolle: "7"
+ort: ["außerhalb des Tals (Team mit Sitz in Port Lismore)"]
+ort_art: "außerhalb des Tals"
+team: ["Écurie Legrand"]
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

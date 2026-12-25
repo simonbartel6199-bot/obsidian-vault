@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00104"]
 zeit: "960–960 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Ihre Tochter ist Gunnhild"
 quelle: ["Geschichtsbuch", "Ortsnamenregister"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

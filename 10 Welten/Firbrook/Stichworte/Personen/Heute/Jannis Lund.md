@@ -7,6 +7,9 @@ aliases: ["FB-P-00540"]
 alter: 26
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Student; An der Ategnatastraße"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,11 @@ aliases: ["FB-P-00837"]
 alter: 45
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Zimmerei Moreau; Gewerbe an der Bahn und Güterbahnhof"
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
+arbeit: ["Zimmerei Moreau"]
+fuehrt: ["Zimmerei Moreau"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

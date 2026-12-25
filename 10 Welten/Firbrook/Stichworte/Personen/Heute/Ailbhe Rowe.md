@@ -7,6 +7,10 @@ aliases: ["FB-P-00197"]
 alter: 8
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Schülerin; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+eltern: ["[[Brett Rowe]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

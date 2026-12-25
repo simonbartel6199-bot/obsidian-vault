@@ -7,6 +7,11 @@ aliases: ["FB-P-01356"]
 alter: 36
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Tierärztin; Höfe; Tierärztin im Warmen Land und auf den Almen"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+kinder: ["[[Elouan Lambert]]"]
+partner: ["[[Torin Lambert]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

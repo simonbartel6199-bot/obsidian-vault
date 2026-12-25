@@ -7,6 +7,10 @@ aliases: ["FB-P-01349"]
 alter: 12
 viertel: ["[[Lindberg-Hof]]"]
 organisation: []
+rolle: "Schüler"
+ort: ["[[Lindberg-Hof]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Lindberg-Hof]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

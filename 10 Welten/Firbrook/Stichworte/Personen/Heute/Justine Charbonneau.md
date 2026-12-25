@@ -7,6 +7,14 @@ aliases: ["FB-P-01540"]
 alter: 26
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Café Justine; Blandovikastraße"
+geburtstag: 2000-05-14
+ort: ["Blandovikastraße 4"]
+ort_art: "Wohnung"
+wohnort: ["Blandovikastraße 4"]
+arbeit: ["Café Justine"]
+fuehrt: ["Café Justine"]
+eltern: ["[[Odile Charbonneau]]", "[[Didier Charbonneau]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Vollprofil_Justine_Charbonneau"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

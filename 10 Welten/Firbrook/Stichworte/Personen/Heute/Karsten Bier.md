@@ -7,6 +7,10 @@ aliases: ["FB-P-00572"]
 alter: 52
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Zapfer im Gasthaus an der Salzbrücke; Untertorstraße und Salzstraße"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Gasthaus an der Salzbrücke"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

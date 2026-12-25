@@ -7,6 +7,11 @@ aliases: ["FB-P-01267"]
 alter: 60
 viertel: []
 organisation: []
+rolle: "Sägewerk Le Goff; Sägewerk Le Goff mit Holzlagerplatz am Anschlussgleis, Holz aus dem Talwald"
+ort: ["Außengebiet Ost"]
+ort_art: "Viertel"
+arbeit: ["Sägewerk Le Goff"]
+fuehrt: ["Sägewerk Le Goff"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

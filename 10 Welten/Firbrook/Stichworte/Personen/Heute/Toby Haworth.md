@@ -7,6 +7,9 @@ aliases: ["FB-P-00913"]
 alter: 33
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Steinmetz Haworth; An der Ategnatastraße"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-00844"]
 alter: 31
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Koch in der Lodge von Iain Doucet; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

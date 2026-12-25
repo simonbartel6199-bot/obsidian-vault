@@ -7,6 +7,11 @@ aliases: ["FB-P-01111"]
 alter: 28
 viertel: []
 organisation: []
+rolle: "Kita im Fachwerk, Atepomarosstraße 44; Leiterin der Kita im Fachwerk"
+ort: ["[[Kirchacker]]"]
+ort_art: "Organisation"
+arbeit: ["Kita im Fachwerk"]
+fuehrt: ["Kita im Fachwerk"]
 quelle: ["Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00374"]
 alter: 9
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Schülerin an der Grundschule Kirchacker; Fachwerkviertel"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
+eltern: ["[[Steven Mackenzie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

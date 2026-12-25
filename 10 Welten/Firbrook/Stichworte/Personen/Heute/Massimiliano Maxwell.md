@@ -7,6 +7,10 @@ aliases: ["FB-P-01439"]
 alter: 45
 viertel: []
 organisation: []
+rolle: "63; Fahrer; Fahrer, Startnummer 63, Jaguar E-Type"
+ort: ["außerhalb des Tals (Team mit Sitz in Val d'Orsenne)"]
+ort_art: "außerhalb des Tals"
+team: ["Écurie Val d'Orsenne Historique"]
 quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

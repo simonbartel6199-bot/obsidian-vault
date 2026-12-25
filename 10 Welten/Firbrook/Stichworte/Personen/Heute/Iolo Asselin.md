@@ -7,6 +7,9 @@ aliases: ["FB-P-01340"]
 alter: 57
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Schäfer und Hundeführer; Hof Asselin; Holzhäuser und Höfe"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

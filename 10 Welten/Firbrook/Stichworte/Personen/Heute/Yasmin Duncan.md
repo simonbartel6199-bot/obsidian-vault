@@ -7,6 +7,9 @@ aliases: ["FB-P-01217"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "Geschäftsführerin der Klinikum Firbrook gGmbH"
+ort: ["[[Krankenhaus (Klosterbrunn)]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

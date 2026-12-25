@@ -7,6 +7,10 @@ aliases: ["FB-P-01358"]
 alter: 29
 viertel: ["[[Neelville]]"]
 organisation: []
+rolle: "Obstbäuerin; Höfe"
+ort: ["[[Neelville]]"]
+ort_art: "Viertel"
+partner: ["[[Ivar Brun]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

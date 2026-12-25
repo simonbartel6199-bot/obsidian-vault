@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-01180"]
 zeit:
 organisation: ["[[Bergwacht]]"]
+rolle: "Der Bergführer Setanta Howell seilt sich mit zwei Säumern ab und zieht den Fahrer an einem Pferdegeschirr herauf"
 quelle: ["Organisationsband_Bergwacht"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

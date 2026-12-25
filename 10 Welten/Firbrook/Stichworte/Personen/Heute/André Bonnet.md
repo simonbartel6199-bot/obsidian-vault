@@ -7,6 +7,9 @@ aliases: ["FB-P-01516"]
 alter: 54
 viertel: []
 organisation: []
+rolle: "21"
+ort: ["außerhalb des Tals (Privatfahrer, Val d'Orsenne)"]
+ort_art: "außerhalb des Tals"
 quelle: ["Starterfelder"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

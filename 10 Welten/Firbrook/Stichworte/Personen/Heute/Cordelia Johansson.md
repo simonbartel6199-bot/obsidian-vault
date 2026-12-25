@@ -7,6 +7,9 @@ aliases: ["FB-P-01031"]
 alter: 34
 viertel: []
 organisation: []
+rolle: "Älteste, Kinder, Jugend und Familien; Kita der Freien evangelischen Gemeinde, Groppenstraße 81"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Kirchen_und_Glaube", "Themenband_Kitas"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

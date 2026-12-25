@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Merfyn", "FB-P-00083"]
 zeit: "1353–1353 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Fürst Merfyn lässt zum hundertsten Jahrestag der Schlacht das Monument der Totenmatten auf der Wiese vor der Stadt …"
 quelle: ["Bauwerksbuch_Burg", "Gebaeudefuehrer", "Geschichtsbuch", "Ortsnamenregister", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

@@ -7,6 +7,9 @@ aliases: ["FB-P-01148"]
 alter: 57
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Kriminalhauptkommissarin, Leiterin der Kriminalpolizei"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

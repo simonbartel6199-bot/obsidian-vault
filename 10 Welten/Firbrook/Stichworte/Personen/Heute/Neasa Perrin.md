@@ -7,6 +7,11 @@ aliases: ["FB-P-01263"]
 alter: 38
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Schneiderei Perrin; In den Gassen"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
+arbeit: ["Schneiderei Perrin"]
+fuehrt: ["Schneiderei Perrin"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

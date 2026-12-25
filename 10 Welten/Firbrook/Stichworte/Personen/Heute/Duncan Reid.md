@@ -7,6 +7,9 @@ aliases: ["FB-P-00357"]
 alter: 52
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "seit 1999, AL·EX 019, Oberlöschmeister, Truppführer, Maschinist, Motorkettensäge"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

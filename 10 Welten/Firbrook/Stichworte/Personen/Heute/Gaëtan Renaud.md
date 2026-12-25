@@ -7,6 +7,10 @@ aliases: ["FB-P-01581"]
 alter: 29
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Mechaniker im Autohaus Webb; Hintergassen"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+arbeit: ["Autohaus Webb"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

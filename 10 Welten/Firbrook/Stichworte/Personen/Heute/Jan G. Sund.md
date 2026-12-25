@@ -7,6 +7,9 @@ aliases: ["FB-P-00537"]
 alter: 40
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Lauftrainer"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

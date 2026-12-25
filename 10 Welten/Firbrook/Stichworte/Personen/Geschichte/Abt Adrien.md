@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["Adrien", "FB-P-00001"]
 zeit: "1763–1763 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Abt Adrien gründet 1763 am Kloster eine Schule für die Söhne der Stadt, in der Lesen, Rechnen …"
 quelle: ["Bauwerksbuch_Kloster", "Gebaeudefuehrer", "Geschichtsbuch", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

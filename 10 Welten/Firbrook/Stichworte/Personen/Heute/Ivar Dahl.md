@@ -7,6 +7,9 @@ aliases: ["FB-P-00527"]
 alter: 71
 viertel: ["[[Unterstadt]]"]
 organisation: []
+rolle: "Laternenwärter am Burgweg; Burg und Burgweg"
+ort: ["[[Unterstadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

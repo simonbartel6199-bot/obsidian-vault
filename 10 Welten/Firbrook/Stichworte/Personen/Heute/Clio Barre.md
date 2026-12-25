@@ -7,6 +7,10 @@ aliases: ["FB-P-01428"]
 alter: 47
 viertel: []
 organisation: []
+rolle: "Teamchefin"
+ort: ["außerhalb des Tals (Team mit Sitz in Stonehaven)"]
+ort_art: "außerhalb des Tals"
+fuehrt: ["Barre Motorsport"]
 quelle: ["Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

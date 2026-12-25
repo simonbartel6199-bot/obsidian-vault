@@ -7,6 +7,9 @@ aliases: ["FB-P-00220"]
 alter: 77
 viertel: ["[[Candlewick]]"]
 organisation: []
+rolle: "Bewohner an der Main Street; Main Street"
+ort: ["[[Candlewick]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

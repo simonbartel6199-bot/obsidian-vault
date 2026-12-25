@@ -7,6 +7,9 @@ aliases: ["FB-P-01038"]
 alter: 66
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Legende"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

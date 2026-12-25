@@ -7,6 +7,9 @@ aliases: ["FB-P-00397"]
 alter: 47
 viertel: ["[[Kirchacker]]"]
 organisation: []
+rolle: "Bäckerei mit Café; Eannaplatz und Feldkirche"
+ort: ["[[Kirchacker]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

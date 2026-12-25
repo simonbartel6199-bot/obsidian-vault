@@ -7,6 +7,9 @@ aliases: ["FB-P-00361"]
 alter: 29
 viertel: ["[[Neustadt]]"]
 organisation: []
+rolle: "Fotograf; Am Speicherufer"
+ort: ["[[Neustadt]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

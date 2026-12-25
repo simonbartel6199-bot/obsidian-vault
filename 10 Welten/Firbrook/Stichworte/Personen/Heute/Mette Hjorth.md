@@ -7,6 +7,9 @@ aliases: ["FB-P-00702"]
 alter: 52
 viertel: []
 organisation: ["[[Firbrook HK]]"]
+rolle: "Cheftrainerin"
+ort: ["[[Arena (Unterstadt)]]"]
+ort_art: "Organisation"
 quelle: ["Vereinsbuch_Handball"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

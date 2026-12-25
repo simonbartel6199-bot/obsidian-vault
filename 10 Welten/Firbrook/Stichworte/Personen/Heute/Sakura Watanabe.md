@@ -7,6 +7,9 @@ aliases: ["FB-P-00827"]
 alter: 26
 viertel: []
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Hauptfeuerwehrfrau; seit 2019, 7 Jahre, Stufe 1, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Gefahrstoffe"
+ort: ["[[Feuerwache (Kirchacker)]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-01537"]
 alter: 25
 viertel: ["[[Gartenfeld]]"]
 organisation: []
+rolle: "Tätowiererin; Esme, Rhiannon; Herluinstraße und Bahnhofsviertel"
+geburtstag: 2001-04-18
+ort: ["[[Gartenfeld]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Privates_Netz_Firbrook", "Privates_Netz_Firbrook_Umfeld", "Viertelband_Gartenfeld", "Vollprofil_Esme_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

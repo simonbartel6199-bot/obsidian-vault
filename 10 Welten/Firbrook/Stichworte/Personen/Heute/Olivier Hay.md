@@ -7,6 +7,9 @@ aliases: ["FB-P-01164"]
 alter: 41
 viertel: []
 organisation: ["[[Polizeiinspektion]]"]
+rolle: "Polizeihauptkommissar, Einsatzplanung"
+ort: ["[[Polizeiinspektion]]"]
+ort_art: "Organisation"
 quelle: ["Organisationsband_Polizei"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

@@ -7,6 +7,10 @@ aliases: ["FB-P-00322"]
 alter: 46
 viertel: ["[[Unterstadt]]"]
 organisation: ["[[Freiwillige Feuerwehr der Stadt]]"]
+rolle: "Oberbrandmeisterin; Zugführerin"
+ort: ["[[Unterstadt]]"]
+ort_art: "Wohnung"
+wohnort: ["[[Unterstadt]]"]
 quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

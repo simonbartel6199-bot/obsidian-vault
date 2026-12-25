@@ -7,6 +7,9 @@ aliases: ["FB-P-01086"]
 alter: 48
 viertel: []
 organisation: []
+rolle: "Sekretärin der Realschule"
+ort: ["[[Agatha-MacCorquodale-Schulen]]"]
+ort_art: "Organisation"
 quelle: ["Themenband_Bildung"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

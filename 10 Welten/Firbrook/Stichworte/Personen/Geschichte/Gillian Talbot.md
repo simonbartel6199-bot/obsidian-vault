@@ -6,6 +6,7 @@ welt: "[[Firbrook]]"
 aliases: ["FB-P-00096"]
 zeit: "1906–1906 (Jahreszahlen in den Fundstellen)"
 organisation: []
+rolle: "Die Kurdirektorin Gillian Talbot erkennt das als Erste"
 quelle: ["Gebaeudefuehrer", "Geschichtsbuch", "Themenband_Gesundheitsversorgung"]
 tags: [firbrook, stichwort, person, geschichte, entwurf]
 ---

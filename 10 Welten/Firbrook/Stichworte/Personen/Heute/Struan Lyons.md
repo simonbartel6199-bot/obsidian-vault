@@ -7,6 +7,10 @@ aliases: ["FB-P-00868"]
 alter: 39
 viertel: ["[[Glenhaven]]"]
 organisation: []
+rolle: "Rancher; Höfe; Ranch Lyons"
+ort: ["[[Glenhaven]]"]
+ort_art: "Viertel"
+eltern: ["[[Gordon Lyons]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven", "Themenband_Land_Alm_und_Forstwirtschaft"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

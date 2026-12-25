@@ -7,6 +7,9 @@ aliases: ["FB-P-00222"]
 alter: 35
 viertel: ["[[Klosterbrunn]]"]
 organisation: []
+rolle: "Ärztin in der Notaufnahme; Krankenhaus und Mönchsufer"
+ort: ["[[Klosterbrunn]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

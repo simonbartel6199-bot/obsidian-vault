@@ -7,6 +7,9 @@ aliases: ["FB-P-00263"]
 alter: 49
 viertel: ["[[Fischerwiek]]"]
 organisation: []
+rolle: "Platzwart am Wertstoffhof; Am Stadtrand"
+ort: ["[[Fischerwiek]]"]
+ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
