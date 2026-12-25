@@ -18,7 +18,7 @@ dokumentart: kanon
 | **Name** | Justine Charbonneau |
 | **Geburtsdatum** | 14. Mai 2000 · 26 Jahre |
 | **Körpergröße** | 1,68 m |
-| **Wohnort** | Blandovikastraße 4, Glenhaven, am Westende beim Esunertosplatz, zur Miete ([[Hausbuch_Blandovikastrasse_4\|Hausbuch Blandovikastraße 4]]) |
+| **Wohnort** | Blandovikastraße 4, Glenhaven, am Westende beim Esunertosplatz, zur Miete |
 | **Beruf und Arbeitgeber** | Inhaberin des Café Justine, Litumaraplatz 4, Neustadt; an Rennwochenenden mit einem Kaffeewagen am Glenhaven Ring |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Eisenbahnfreunde Firbrook, Fördermitglied |
@@ -74,8 +74,6 @@ dokumentart: kanon
 **Beziehungen.** Sie macht es Menschen leicht, sich zu öffnen, weil sie selbst offen ist. Freundschaften pflegt sie mit Zeit und Aufmerksamkeit: Postkarten von unterwegs, Kuchen zu Geburtstagen. Leute, die wenig sagen, schrecken sie nicht ab; sie hört gut zu und wartet. In der Liebe glaubt sie an das große Gefühl, will aber umworben werden und nicht überredet. Distanz hält sie schlecht aus: Meldet sich jemand länger nicht, schickt sie ein Foto, ohne zu fragen, warum.
 
 **Verborgenes.** Zwei Dinge. Das Café läuft gut, aber für große Sprünge reicht es nicht, und vor einer größeren Anschaffung wird sie kurz still und überschlägt im Kopf. Und sie hat eine Seite, die nur ihr gehört. In der untersten Schublade der Frisierkommode im Schlafzimmer liegen, in Seidenpapier, Spitze in Rot, Königsblau und Schwarz, Strapse und ein Negligé aus Satin. Sie trägt das nicht für jemanden, sondern für sich: an einem freien Abend nach einem Bad in der Wanne mit den Löwenfüßen, mit Kerze und einer Platte aus den Fünfzigern, manchmal einfach nur, um sich im Spiegel anzusehen und sich schön zu finden. Dieselbe Frau, die tagsüber Puderzucker auf Croissants siebt, weiß dann sehr genau, wie sie aussieht, und genießt es ohne Publikum. Im Camper reist immer ein Set mit, auch wenn es niemand sieht. Sie schämt sich dafür nicht; sie findet nur, dass es niemanden etwas angeht, bis jemand da ist, der lange genug geblieben ist, um es sehen zu dürfen. **Wer davon weiß:** vom Geld ihr Vater, vom Rest niemand.
-
-**Fotografie.** Mit der Leica Q3 43 fotografiert sie Menschen und Augenblicke: Gäste im Café, Hände an Tassen, Abende am Camper, Straßen auf Reisen.
 
 ### IV · Beruf
 
@@ -153,7 +151,7 @@ dokumentart: kanon
 
 **Erster Eindruck.** Blumenkleid unter der Schürze, Sommersprossen und ein geflochtener Zopf. Sie lächelt schon, bevor man bestellt hat, und das ist echt. Man hält sie für herzlich und ein bisschen verträumt, und damit liegt man richtig.
 
-**Ruf.** In der Neustadt ist sie „die vom Café Justine“, in Glenhaven „die mit dem Camper“, im Fahrerlager „die Kaffeefrau“. In Gartenfeld kennt man sie als „Didiers Tochter“, im Grand Hôtel als „die Kleine von Odile“, auch wenn sie längst sechsundzwanzig ist.
+**Ruf.** In der Neustadt ist sie „die vom Café Justine“, in Glenhaven „die mit dem Camper“, im Fahrerlager „die Kaffeefrau“. In Gartenfeld kennt man sie als „Didiers Tochter“, im Grand Hôtel als „die Kleine von Odile“, auch wenn sie längst erwachsen ist.
 
 **Netzwerke.**
 - **Café-Konto:** öffentlich, Justine macht es selbst. Es gibt Reels vom Backen mit Händen im Teig und Blechen, die aus dem Ofen kommen, und Fotos vom Gebäck in der Vitrine. Dazwischen stehen die Bilder, die sie mit der Leica im Café aufnimmt: Licht auf den Tischen, Gäste von hinten, Dampf über einer Tasse, die Linden vor dem Fenster. Mira filmt manchmal, wenn Justine beide Hände im Teig hat.
@@ -183,7 +181,7 @@ dokumentart: kanon
 
 **Der Ring.** Die Rennen selbst interessieren sie wenig. Was sie mag, ist der Trubel drumherum: Fans mit Kühlboxen, Fahrerinnen und Fahrer im offenen Rennanzug, Mechaniker mit schwarzen Händen, Teamleute mit Funkgeräten, und dass das Fahrerlager zu jeder Tageszeit anders klingt. Morgens ist es verschlafen und riecht nach Kaffee, mittags laut und heiß, abends wird gegrillt. Beim Zwölfstundenrennen bleibt der Kaffeewagen bis zum Morgen offen, und die Nacht dort ist für sie die schönste im ganzen Jahr.
 
-**Züge.** Wann immer die Eisenbahnfreunde eine Ausflugsfahrt mit dem Edelweiß-Express ausschreiben, sitzt sie darin, am liebsten im Aussichtswagen unter der Glaskuppel, mit einem Glas Sekt aus dem Barwagen. Im Advent fährt sie mindestens einmal mit dem Dampfzug über die Bahnschleife nach Neelville und zurück. Wenn die 24 001 am Bahnhof vorbeizieht, winkt sie, auch mit 26 noch.
+**Züge.** Wann immer die Eisenbahnfreunde eine Ausflugsfahrt mit dem Edelweiß-Express ausschreiben, sitzt sie darin, am liebsten im Aussichtswagen unter der Glaskuppel, mit einem Glas Sekt aus dem Barwagen. Im Advent fährt sie mindestens einmal mit dem Dampfzug über die Bahnschleife nach Neelville und zurück. Wenn die 24 001 am Bahnhof vorbeizieht, winkt sie, bis heute.
 
 **Weihnachten.** Im Advent geht sie völlig auf und wird richtig kitschig. Im Café hängen Lichterketten an jedem Balken, Tannengirlanden über dem Tresen und Kugeln in Rosa und Gold im Fenster, dazu ein Lebkuchenhaus nach dem Vorbild des Vaters. Zu Hause steht ein Baum, der kaum durch die Tür passt, die Veranda leuchtet bis zur Straße, der Camper bekommt eine Lichterkette und Crème Brûlée eine Schleife, die sie jedes Jahr nach einer Stunde wieder abhat.
 
