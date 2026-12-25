@@ -74,7 +74,7 @@ tags: [welt, firbrook]
 - [[Chronik_Firbrook]] · [[Dialogregeln_Firbrook]] · [[Einsatzchronik_Firbrook]] · [[Kurzanleitung_Werkzeuge_Erzaehlen]] · [[Motorsportchronik_Firbrook]] · [[Nachrichtenprotokoll_Firbrook]] · [[Oertliche_Netze]] · [[Organisationsbaende]] · [[Persoenliche_Terminkalender]] · [[Privates_Netz_Firbrook]] · [[Privates_Netz_Firbrook_Umfeld]] · [[Projektblatt_Dialog_Firbrook]] · [[Projektblatt_Storytelling_Firbrook]] · [[Regeln_Storytelling_Firbrook]] · [[Sportchronik_Firbrook]] · [[Stimmenbuch_Firbrook]] · [[Tagesblatt_Firbrook]] · [[Terminkalender]] · [[Vollprofile]] · [[Wetterchronik_Firbrook]]
 
 ## Arbeitsdokumente
-- [[Burg_Planpruefung_Befunde]] · [[Gestaltungskatalog]] · [[Personen_ohne_Wohnort]] · [[Stadtband]]
+- [[Burg_Planpruefung_Befunde]] · [[Gestaltungskatalog]] · [[Stadtband]]
 
 ## Pläne
 - [[10 Welten/Firbrook/Plaene/Gesteinskarte.svg|Gesteinskarte]]

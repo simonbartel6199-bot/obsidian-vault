@@ -1983,18 +1983,23 @@ def verorten(dinge, aliase, eig, bez, startplatz=()):
                 v_ = ort(p["kopf"][-1])
                 if v_ and v_ in ort_text:
                     for kand in sorted(name_id, key=len, reverse=True):
-                        if len(kand) >= 5 and kand in ort_text[v_].lower() and dinge[name_id[kand]][1] in ("bauwerk", "viertel", "dorf", "zone", "adresse", "organisation"):
+                        if len(kand) >= 5 and kand in ort_text[v_].lower() and dinge[name_id[kand]][1] in ("bauwerk", "viertel", "dorf", "zone", "adresse", "organisation", "betrieb"):
                             ziel, quelle = name_id[kand], f"{p.get('band')}#{p['kopf'][-1]}"; break
             if ziel: break
         # 2b · Überschrift ist selbst ein Bauwerk („Lager 9“ → „Lager 9 (Gartenfeld)“), oder die Rolle nennt Viertel oder Dorf
         #      („Lehrerin an der Grundschule Unterstadt“), oder ein Team trägt den Ort im Namen („Kirchacker Motorsport“)
         if not ziel:
             kurz = {re.sub(r"\s*\(.*\)$", "", n_).lower(): j for n_, j in name_id.items() if dinge[j][1] in ("bauwerk",)}
-            gebiet = {n_: j for n_, j in name_id.items() if dinge[j][1] in ("viertel", "dorf")}
+            for al, j in aliase:
+                if j.startswith("ST-") and len(al) >= 6 and not al.startswith("st-"): kurz.setdefault(al, j)
+            gebiet = {n_: j for n_, j in name_id.items() if dinge[j][1] in ("viertel", "dorf", "zone", "teilgebiet")}
             for p in eintraege.get(n.lower(), []):
                 k_ = (p.get("kopf") or [""])[-1].lower()
                 if k_ in kurz: ziel, quelle = kurz[k_], f"{p.get('band')}#{p['kopf'][-1]}"; break
                 ro = (p.get("rolle") or "").lower()
+                if p.get("art") == "zelle" and p.get("zeile"):   # Tabellenzelle („| **Vorsitz** | **Valerie Butler** (41), Bäuerin … im Vorland |“)
+                    try: ro += " " + _lies(os.path.join(B, p["band"] + ".md")).split("\n")[p["zeile"] - 1].lower()
+                    except Exception: pass
                 for g_, j in sorted(list(kurz.items()) + list(gebiet.items()), key=lambda x: (-len(x[0]), x)):
                     if len(g_) >= 6 and re.search(r"(?<![\wäöüß])" + re.escape(g_) + r"(?![\wäöüß])", ro):
                         ziel, quelle = j, f"{p.get('band')} (Rolle)"; break
@@ -2006,13 +2011,77 @@ def verorten(dinge, aliase, eig, bez, startplatz=()):
                 tn = next(r[4] for r in startplatz if r[7] == i).lower()
                 for g_, j in gebiet.items():
                     if g_ in tn: ziel, quelle = j, f"Starterfelder ({tn})"; break
+        # 2c · Rolle nach Werkzeugregel (VERORT_ROLLE), Kirche „in Viertel“ aus einer Überschrift der Bände, oder der
+        #      Abschnitt (bzw. ein Abschnitt, den die Rolle nennt) hat eine Zeile „| **Ort/Kirche/Sitz** | … (GF ST-28)“
+        if not ziel:
+            st_ab, in_ab = _verort_abschnitte(aliase)
+            for p in eintraege.get(n.lower(), []):
+                ro = (p.get("rolle") or "")
+                for muster, zn in VERORT_ROLLE:
+                    if re.search(muster, ro) and ort(zn): ziel, quelle = ort(zn), f"{p.get('band')} (Rolle)"; break
+                if ziel: break
+                for kn, zn in in_ab.items():
+                    if kn in ro.lower() and ort(zn): ziel, quelle = ort(zn), f"{p.get('band')} (Rolle: {kn})"; break
+                if ziel: break
+                k_ = (p.get("kopf") or [""])[-1]
+                if (p.get("band"), k_) in st_ab: ziel, quelle = st_ab[(p.get("band"), k_)], f"{p.get('band')}#{k_}"; break
+                for (bd, kp), j in st_ab.items():
+                    w_ = [w[:-2].lower() for w in re.findall(r"[A-Za-zÄÖÜäöüß]{5,}", re.sub(r"^[\d.]+ · ", "", kp))]
+                    if w_ and all(w in ro.lower() for w in w_): ziel, quelle = j, f"{bd}#{kp} (Rolle)"; break
+                if ziel: break
         # 3 · Organisation, Kita oder Betrieb mit Ort
         if not ziel:
             for o in orgs.get(i, []):
                 zn = VERORT_ORG.get(dinge[o][2].lower())
                 if zn and ort(zn): ziel, quelle = ort(zn), dinge[o][2]; break
                 if dinge[o][1] in ("betrieb",) or o.startswith("ST-"): ziel, quelle = o, dinge[o][2]; break
+        # 4 · Motorsport: Team mit Halle im Tal („Halle Am Sägewerk 13“), sonst die Rennstrecke, an der sie fahren
+        if not ziel and (i in team or any(r[7] == i for r in startplatz) or any("Motorsport" in " ".join(p.get("kopf", [])) for p in eintraege.get(n.lower(), []))):
+            tm = team.get(i)
+            if not tm:   # Personal eines Teams unter dessen Überschrift („6.2 · FBM Racing, Firbrook“)
+                for p in eintraege.get(n.lower(), []):
+                    k_ = (p.get("kopf") or [""])[-1]
+                    tm = next((j for j, (_, a_, nm, _) in sorted(dinge.items()) if a_ == "team" and nm and nm in k_), None)
+                    if tm: break
+            vs = next((w for j, k, w in eig if tm and j == tm and k == "vb_sitz"), "")
+            m_ = re.search(r"([A-ZÄÖÜ][\wäöüß-]*(?: [\wäöüß-]+)*? \d+[a-z]?)\b", vs)
+            if m_ and ort(m_[1]): ziel, quelle = ort(m_[1]), f"Team {dinge[tm][2]} ({vs})"
+            elif "Gewerbegebiet an der Isabeaustraße" in vs and ort("Außengebiet Ost"): ziel, quelle = ort("Außengebiet Ost"), f"Team {dinge[tm][2]} ({vs})"
+            elif ort("Rennstrecke mit ihren Bauten (Tal)"): ziel, quelle = ort("Rennstrecke mit ihren Bauten (Tal)"), "Starterfelder (Firbrook)"
         if ziel: bez.append((i, "verortet_bei", ziel, quelle))
+
+
+VERORT_ROLLE = [   # Rolle → Ort (Werkzeugdaten nach den Bänden)
+    (r"Pflegeschule|Pflegepädagog", "Krankenhaus (Klosterbrunn)"),       # Themenband Bildung: Pflegeschule am Krankenhaus
+    (r"Kurdirekt", "Kurviertel (Klosterbrunn)"),                         # Themenband Gesundheitsversorgung 9
+    (r"Schiedsm|Schiedsperson|Schiedsfrau", "Rathaus (Neustadt)"),        # Themenband Behörden 3: Sprechstunde im Rathaus
+]
+_VA = None
+
+
+def _verort_abschnitte(aliase):
+    """(Band, Überschrift) → Bauwerk aus „| **Ort/Kirche/Sitz** | … ST-28 …“; „Die Gärtnerkirche in Gartenfeld“ → {gärtnerkirche: Gartenfeld}."""
+    global _VA
+    if _VA is not None: return _VA
+    al = {a: j for a, j in aliase}
+    st, inn = {}, {}
+    for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
+        band = os.path.basename(datei)[:-3]; kopf = None
+        for z in _lies(datei).split("\n"):
+            h = re.match(r"#{2,5} (.+)", z)
+            if h:
+                kopf = h[1].strip()
+                m = re.match(r"(?:Die |Der |Das )?(.+?) in (Neustadt|Unterstadt|Gartenfeld|Kirchacker|Klosterbrunn|Fischerwiek|Glenhaven|Neelville|Candlewick)$", kopf)
+                if m and len(m[1]) >= 6: inn.setdefault(m[1].lower(), m[2])
+                continue
+            if kopf and (band, kopf) not in st and re.match(r"\|\s*\*\*(Ort|Kirche|Sitz)\*\*\s*\|", z):
+                m = re.search(r"\bST-(\d+)\b", z)
+                if m and al.get(f"st-{m[1]}"): st[(band, kopf)] = al[f"st-{m[1]}"]
+                else:   # ohne Kennung: ein Betrieb oder Bauwerk, das die Zeile nennt („Treffen im Gasthaus Zum Netz“)
+                    for kand in sorted((a_ for a_ in al if len(a_) >= 8 and al[a_].startswith(("ST-", "FB-BT"))), key=lambda x: (-len(x), x)):
+                        if kand in z.lower(): st[(band, kopf)] = al[kand]; break
+    _VA = (st, inn)
+    return _VA
 
 
 def namen_nachtragen(ding, aliase, eig, bez, dinge, K):
@@ -4431,7 +4500,7 @@ LEER_ERLAUBT = {"rennergebnis": "erst gefüllt, wenn bis zur Zeit der Geschichte
 FARBE_LEER = {"Reisemobil", "Enyaq", "Rafale", "Gimli", "Bonneville"}   # Simon, 22.12.2026: „Wir lasses es leer“
 FTS = ("abschnitt_fts", "leitfaden_fts")
 SAMMEL = re.compile(r"^(?:Wohngebiet\b|Die |Das |Der )|(?:hütten|häuser|gassen|höfe|almen|viertel|straße|gasse|weg)\b|\b(?:Candlewick|Neelville|Glenhaven)\b")
-ABSCHNITT_ARBEIT = ("Bei den Stadtwerken", "Motorsport")   # Abschnitte des Buchs der Menschen nach Arbeitsplatz: Wohnort nicht Pflicht
+ABSCHNITT_ARBEIT = ("Bei den Stadtwerken", "Motorsport")   # Abschnitte des Buchs der Menschen nach Arbeitsplatz (Ort über verorten())
 
 
 def selbst():
@@ -4540,14 +4609,15 @@ def selbst():
         H(T, f"Person {n}: kein Alter und kein Geburtsjahr")
     for (i, n) in db.execute(f"select id, name from ding d where art='person' and {heute} and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='rolle' and trim(e.wert)!='')"):
         H(T, f"Person {n}: keine Rolle")
-    bdm = " ".join(_lies(p_) for p_ in glob.glob(os.path.join(B, "Buch_der_Menschen*.md")))   # nur Personen mit eigenem Eintrag
-    # Wer unter seinem Arbeitsplatz steht, braucht keinen Wohnort; er bekommt einen, wenn die Geschichte ihn braucht (Simon, 22.12.2026: „Option A“)
-    for (i, n) in db.execute("""select distinct d.id, d.name from ding d join fundstelle f on f.id=d.id and f.band like 'Buch_der_Menschen%'
-                               where d.art='person' and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('wohnt_in','wohnt_in_viertel'))"""):
-        if f"**{n} (" not in bdm: continue
-        if db.execute("select 1 from fundstelle where id=? and band like 'Buch_der_Menschen%' and anker in (" + ",".join("?" * len(ABSCHNITT_ARBEIT)) + ")",
-                      (i, *ABSCHNITT_ARBEIT)).fetchone(): continue
-        H(T, f"Person {n} (Buch der Menschen): kein Wohnort")
+    # Ort statt Wohnort (Simon, 25.12.2026: „Wir sollten uns vom Wort Wohnort verabschieden … dass Leute ohne festen Wohnort dem Ort
+    # zugeordnet sind, in dem die Organisation oder Betrieb oder Ähnliches verortet ist“): jede lebende Person mit eigenem Eintrag
+    # („**Name (Alter)“ oder „| **Name** |“ in einem Band) hat einen Ort – wohnt_in, wohnt_in_viertel, verortet_bei oder außerhalb des Tals
+    for (i, n) in db.execute(f"""select d.id, d.name from ding d where d.art='person' and {heute}
+                               and exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel in ('alter','geburtsjahr'))
+                               and not exists(select 1 from eigenschaft e where e.id=d.id and e.schluessel='wohnt_ausserhalb')
+                               and not exists(select 1 from beziehung b where b.von=d.id and b.art in ('wohnt_in','wohnt_in_viertel','verortet_bei'))"""):
+        if f"**{n} (" not in alle_baende and f"| **{n}** |" not in alle_baende: continue
+        H(T, f"Person {n}: kein Ort (weder Wohnung noch Viertel noch Ort der Organisation)")
     # Sammeleinträge (Wohngebiete, „Die Häuser am Wasser“, Almhütten, Straßenzüge, Dörfer) brauchen keinen Punkt; ein Baujahr ist nur
     # Pflicht für Bauwerke im Gebäudeführer (Simon, 22.12.2026: „Regel 1 und 2 passen so“)
     for (i, n) in db.execute("select id, name from ding d where art='bauwerk' and not exists(select 1 from lage l where l.id=d.id)"):
