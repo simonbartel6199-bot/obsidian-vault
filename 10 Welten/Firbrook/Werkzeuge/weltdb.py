@@ -834,6 +834,30 @@ def bauen(still=False):
     for v, art, z, q in list(bez):
         if art == "viertel_notiz" and v.startswith("FB-P") and v not in hat_w and v not in bdm_personen:
             bez.append((v, "wohnt_in_viertel", z, "Stichwortnotiz")); hat_w.add(v)
+    # Personenzeilen aller Bände: „wohnt bei den Eltern in Kirchacker“, „lebt mit ihrer Partnerin im Viertel“ (Viertelband:
+    # dessen Viertel) → wohnt_in_viertel, für wen noch kein Wohnort feststeht (Simon, 25.12.2026)
+    try:
+        _pj = json.load(open(os.path.join(HIER, "personen.json"), encoding="utf-8"))
+    except Exception:
+        _pj = []
+    gebiete_w = sorted(((n.lower(), i) for i, (_, art, n, _) in dinge.items() if art in ("viertel", "teilgebiet", "dorf")),
+                       key=lambda x: (-len(x[0]), x))
+    viertel_von_band = {}
+    for i, (_, art, n, _) in dinge.items():
+        if art in ("viertel", "dorf"): viertel_von_band["viertelband_" + falt(n).replace(" ", "_")] = i; viertel_von_band["ortsband_" + falt(n).replace(" ", "_")] = i
+    p_id = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art == "person" and n}
+    for p in _pj:
+        wer = p_id.get(p.get("name", "").lower())
+        if not wer or wer in hat_w: continue
+        t = (p.get("rolle", "") + " · " + p.get("text", ""))
+        w = re.search(r"\b(?:wohnt|lebt|wohnen|leben)\b([^.;·]{0,60})", t)
+        if not w: continue
+        kl = w[1].lower(); ziel = None
+        for n, i in gebiete_w:
+            if re.search(r"\b(?:in|im|in der|am)\s+" + re.escape(n) + r"(?![\wäöüß])", kl): ziel = i; break
+        if not ziel and re.search(r"\bim viertel\b|\bim ort\b|\bim dorf\b", kl):
+            ziel = viertel_von_band.get(falt(p.get("band", "")).lower())
+        if ziel: bez.append((wer, "wohnt_in_viertel", ziel, p.get("band", ""))); hat_w.add(wer)
     # Zeitleiste des Geschichtsbuchs und Räume der Haus- und Wohnungsbücher
     zeitleiste_lesen(ding, aliase, eig, bez, dinge, K)
     raeume_lesen(ding, aliase, eig, bez, dinge, K)
