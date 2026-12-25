@@ -25,7 +25,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - Unter allen Tal- und Auenböden liegt Kies und Schotter der Gletscher und der Firwater, darunter der Kalk der unteren Bank.
 
 ## Verbunden mit
-- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Mittsommer in der Fischerwiek]] · [[Enda Poulin]] · [[Coralie Pengelly]]
+- [[Tal]] · [[Vorland]] · [[Kranichsee]] · [[Mönchsholz]] · [[Haselhag]] · [[Krähenholz]] · [[Birkenhag]] · [[Hofholz]] · [[Ellernbusch]] · [[Schäfersholz]] · [[Erlenau]] · [[Weidenau]] · [[Mühlkanal]] · [[Neelville]] · [[Mittsommer in der Fischerwiek]] · [[Coralie Pengelly]] · [[Enda Poulin]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

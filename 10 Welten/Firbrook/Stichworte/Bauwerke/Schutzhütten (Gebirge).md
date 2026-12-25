@@ -29,7 +29,7 @@ Baujahre 1952–1953 · alpine Schutzhütte aus Stein · außerhalb der Ortslage
 - Morgenfeuerhütte (ca. 2.380 m): ein kleiner Anbau aus Holz als Holzlager an der Leeseite.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Bergwacht]] · [[Rory MacAskill]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Gebirge]] · [[Bergwacht]] · [[Rory MacAskill]] · [[Morgenfeuerhütte (Gebirge)]] · [[Sturmkappenhütte (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

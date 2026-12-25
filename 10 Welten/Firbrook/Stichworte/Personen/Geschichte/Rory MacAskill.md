@@ -25,7 +25,7 @@ Der Bergführer Rory MacAskill zieht mit Freiwilligen, Sonden und Schaufeln von 
 - Der Bergführer Rory MacAskill zieht mit Freiwilligen von Hang zu Hang und holt dreiundzwanzig Menschen lebend aus dem Schnee.
 
 ## Verbunden mit
-- [[Bergwacht]] · [[Sturmkappenhütte (Gebirge)]] · [[Morgenfeuerhütte (Gebirge)]]
+- [[Bergwacht]] · [[Morgenfeuerhütte (Gebirge)]] · [[Sturmkappenhütte (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer#ST-66 · Bergrettungswache · C]]
