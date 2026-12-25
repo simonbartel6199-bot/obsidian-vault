@@ -72,18 +72,20 @@ der Themenband**, bis er geschrieben ist.
 
 ## 2 · Umfang
 
-**Die Spannen sind Untergrenzen.** Gezählt werden die nicht leeren Zeilen (Regelbuch 2.6). Ein Band darf darüber hinausgehen, wenn das Thema es
-trägt — **darunter bleiben darf er nicht.**
+Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften. **Die Spannen sind Richtwerte,
+keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen beantwortet, ist vollständig, auch wenn
+es darunter bleibt; es wird nicht gestreckt. Ein Band darf darüber hinausgehen, wenn das
+Thema es trägt.
 
 | Teil | Umfang |
 |---|---|
-| **Überblick** | ab 20 Zeilen, üblich bis 45 |
-| **Gegenstandskapitel — Betrieb oder Einrichtung** | ab 15 Zeilen, üblich bis 50 |
-| **Gegenstandskapitel — Verein** | ab 10 Zeilen, üblich bis 30 |
-| **Gegenstandskapitel — Sachbereich** | ab 40 Zeilen, üblich bis 90 |
-| **Was quer liegt** | ab 15 Zeilen, üblich bis 50 |
-| **Themenbezogenes Alltagskapitel** | ab 20 Zeilen, üblich bis 50 |
-| **ganzer Band** | ab 130 Zeilen, üblich bis 650 |
+| **Überblick** | 1.000 bis 3.800 Zeichen |
+| **Gegenstandskapitel — Betrieb oder Einrichtung** | 500 bis 9.500 Zeichen |
+| **Gegenstandskapitel — Verein** | 1.400 bis 4.400 Zeichen |
+| **Gegenstandskapitel — Sachbereich** | 1.500 bis 7.200 Zeichen |
+| **Was quer liegt** | 900 bis 2.900 Zeichen |
+| **Themenbezogenes Alltagskapitel** | 800 bis 3.600 Zeichen |
+| **ganzer Band** | 11.000 bis 65.000 Zeichen |
 
 **Was den Umfang treibt**, ist das Gliederungsprinzip: Bände nach Ort und nach
 Sachbereich werden länger, Bände nach Sache mit wenigen Einrichtungen kürzer.
@@ -229,7 +231,7 @@ Lesestelle in der Datenbank, bevor er geschrieben wird.
 - [ ] Stammen alle Zahlen aus Register oder Fachdokument?
 - [ ] Steht „Was quer liegt" als vorletztes Kapitel, auch wenn es nur ein Satz ist?
 - [ ] Trägt das Alltagskapitel, falls vorhanden, einen themenbezogenen Namen?
-- [ ] Liegen alle Teile mindestens bei ihrer Untergrenze?
+- [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt ein Teil über seiner Spanne, gehört alles hinein?
 - [ ] Ist überall die reichere plausible Variante gewählt worden?
 - [ ] Stehen Betriebe, Vereine, Linien, Takte und Öffnungszeiten in der Form aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
