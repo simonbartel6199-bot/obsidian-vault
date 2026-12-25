@@ -264,7 +264,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **Am Ring, dienstags, donnerstags und freitags.** Er steht um halb sieben auf und trinkt zwei Tassen Kaffee, bevor er spricht. Kurz vor acht fährt er mit dem Charger hinaus an den Ring. Der Tag gehört den Fahrern: Daten, Videos, die Strecke zu Fuß, an Trackdays mit ihnen draußen. Gegen fünf ist er zurück. Dienstags ist um 19:30 Uhr Übungsabend an der Hauptwache, danach sitzt er im Wirtshaus am Eannaplatz.
 
-**Mittwoch.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. Abends kommt Tristan Gallant zur Probe in den Schuppen, wenn Simon noch die Kraft hat, und meistens hat er sie.
+**Mittwoch.** Von 7 bis 19 Uhr Tagdienst auf dem RTW der Malteser. Abends kommt Tristan Gallant zur Probe in den Schuppen, wenn Simon noch die Kraft hat, und meistens hat er sie; am zweiten Mittwoch im Monat fällt sie für die gemeinsame Übung beider Wachen aus.
 
 **Freie Tage.** Der Montag und die Wochenenden außerhalb der Saison haben keinen Plan. Mal schläft er aus, mal steht er trotzdem um halb sieben auf. Er zieht mit der Kamera los, allein oder mit Clémence Fournier, fährt mit dem Reisemobil für eine Nacht an den See hinter den Bergen oder unter den Eaglerock, sitzt lange bei den Großeltern, schraubt im Schuppen oder macht gar nichts. Samstags frühstückt er vielleicht im Café am Park, vielleicht nicht. Ab und zu steht er in der Ostkurve oder sitzt beim Handball in der Arena, wenn ihm danach ist oder Esme fragt.
 
