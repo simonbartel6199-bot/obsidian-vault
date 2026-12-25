@@ -81,7 +81,7 @@ dokumentart: kanon
 
 **Schwester: Rhiannon MacPherson (23),** Landwirtin (Vollprofil). Gut zwei Jahre jünger, lebt und arbeitet ebenfalls auf dem Hof und wird ihn einmal übernehmen. Sie redet mehr, er wartet länger; gestritten wird zwischen den beiden kaum, geneckt umso mehr.
 
-**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern in Wohnhaus 2. Dass Rhiannon den Hof einmal übernimmt und Cilian ihn mit ihr führt, ist in der Familie ausgesprochen.
+**Die Familie heute.** Gegessen wird mittags zusammen in der großen Küche des Wohnhauses, alle sechs an einem Tisch. Wer abends noch Zeit hat, sitzt bei den Großeltern in Wohnhaus 2.
 
 ### VI · Wohnen
 
@@ -107,7 +107,7 @@ dokumentart: kanon
 
 **Stand.** In einer Beziehung mit Éléonore Lecomte (26). Er fühlt sich zu Frauen hingezogen. Die beiden kennen sich aus der Schule: Sie saßen im selben Jahrgang an den MacCorquodale-Schulen, sie aus Candlewick, er vom Hof, und sind seit dem Herbst 2016 zusammen, ohne Pause; damals waren beide sechzehn. Heute arbeitet Éléonore im Hofladen des MacPherson-Hofs und wohnt weiter bei ihren Eltern in Candlewick.
 
-**Wie er flirtet.** Leise und spät, wie sein Humor. Damals in der Schule hat er ihr erst ein Fahrradschloss repariert und eine Woche später gefragt, ob sie mit zum Weihnachtsmarkt kommt. Nach zehn Jahren flirtet er immer noch so: ein trockener Satz über die Theke, wenn sie es am wenigsten erwartet.
+**Wie er flirtet.** Leise und spät, wie sein Humor. Damals in der Schule hat er ihr erst ein Fahrradschloss repariert und eine Woche später gefragt, ob sie mit zum Weihnachtsmarkt kommt. Bis heute flirtet er so: ein trockener Satz über die Theke, wenn sie es am wenigsten erwartet.
 
 **Was ihn anzieht.** Wer sagt, was er denkt, und ihn nicht drängt. Wer lachen kann, auch über ihn. Wer zupackt, ohne viel darüber zu reden.
 
