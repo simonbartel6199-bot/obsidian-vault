@@ -7,7 +7,7 @@ aliases: ["FB-P-01012"]
 alter: 91
 viertel: ["[[Glenhaven]]"]
 organisation: []
-quelle: ["Buch_der_Menschen_Doerfer"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Glenhaven"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Keith Ulfsson
@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-91 Jahre · Förster im Ruhestand · Glenhaven
+91 Jahre · Förster im Ruhestand · Blandovikastraße · Glenhaven
 
 ## Stichworte
 - hat sein Leben in den Wäldern über dem Tal verbracht und zehn Jahre lang für den Nationalpark von 1984 geworben
@@ -23,7 +23,8 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bei der Feier des Nationalparks hält er jedes Jahr dieselbe kurze Rede
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Nationalpark]] · [[Blandovikastraße]]
+- [[Glenhaven]] · [[Blandovikastraße]] · [[Nationalpark]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Blandovikastraße]]
+- [[Ortsband_Glenhaven#7 · Menschen]]
