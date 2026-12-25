@@ -76,28 +76,33 @@ dieses Profil (Leitfaden Personen, A 1).
 
 ## 2 · Umfang des ganzen Profils
 
-**Richtwert: 440 bis 600 Zeilen.**
+**Richtwert: 25.000 bis 50.000 Zeichen**, gezählt mit Leerzeichen, ohne Überschriften.
+
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kapitel, das alle Pflichtfragen
+beantwortet, ist vollständig, auch wenn es unter der Untergrenze bleibt. Es wird nicht
+gestreckt, um sie zu erreichen. Die Obergrenze zeigt, wo ein Kapitel ins Nebensächliche
+abzurutschen droht; liegt es darüber, wird geprüft, ob alles hineingehört.
 
 **Die Kapitel schwanken stark, das Ganze kaum.** Hat eine Figur wenig Hobbys, hat sie
-meist mehr Innenleben — die Summe bleibt erstaunlich stabil.
+meist mehr Innenleben.
 
-| Kapitel | Umfang |
+| Kapitel | Umfang in Zeichen |
 |---|---|
-| I · Steckbrief | 12–20 |
-| II · Aussehen und Stil | 40–80 |
-| III · Persönlichkeit | 40–90 |
-| IV · Beruf | 15–50 |
-| V · Herkunft und Familie | 12–35 |
-| VI · Wohnen | 15–32 |
-| VII · Freunde | 15–30 |
-| VIII · Beziehungsdynamik | 35–71 |
-| IX · Auftreten nach außen | 18–25 |
-| X · Lieblingsorte und Hobbys | 33–82 |
-| XI · Essen und Ernährung | 12–18 |
-| XII · Ausstattung | 13–23 |
-| XIII · Fortbewegung | 11–19 |
-| XIV · Typischer Alltag | 13–24 |
-| XV · Eigenheiten auf einen Blick | 50–70 |
+| I · Steckbrief | 500–800 |
+| II · Aussehen und Stil | 2.800–6.000 |
+| III · Persönlichkeit | 2.300–5.700 |
+| IV · Beruf | 1.200–5.600 |
+| V · Herkunft und Familie | 1.300–2.200 |
+| VI · Wohnen | 800–2.400 |
+| VII · Freunde | 1.000–2.200 |
+| VIII · Beziehungsdynamik | 1.400–3.000 |
+| IX · Auftreten nach außen | 1.200–2.100 |
+| X · Lieblingsorte und Hobbys | 1.300–7.500 |
+| XI · Essen und Ernährung | 1.000–1.700 |
+| XII · Ausstattung | 1.200–4.800 |
+| XIII · Fortbewegung | 900–1.900 |
+| XIV · Typischer Alltag | 1.500–2.700 |
+| XV · Eigenheiten auf einen Blick | 2.300–4.200 |
 
 **Alle fünfzehn Kapitel sind verbindlich, in dieser Reihenfolge.** Hat ein Kapitel in
 einer Welt keine Entsprechung, bleibt es mit einer Zeile stehen, die das festhält. Die
@@ -107,7 +112,7 @@ Nummerierung ändert sich nie, damit Profile vergleichbar bleiben.
 
 ## 3 · Kapitel I · Steckbrief
 
-**Umfang:** 12 bis 20 Zeilen. **Tabelle, keine Sätze, keine Verweise.**
+**Umfang:** 500 bis 800 Zeichen. **Tabelle, keine Sätze, keine Verweise.**
 
 | Feld | |
 |---|---|
@@ -132,7 +137,7 @@ verschiebt sich das Alter, das Datum nicht.
 
 ## 4 · Kapitel II · Aussehen und Stil
 
-**Umfang:** 40 bis 80 Zeilen. **Vier Teile in dieser Reihenfolge:**
+**Umfang:** 2.800 bis 6.000 Zeichen. **Vier Teile in dieser Reihenfolge:**
 
 | Teil | Inhalt |
 |---|---|
@@ -155,7 +160,7 @@ diese Markierung widerspricht jede Winterszene dem Profil.
 
 ## 5 · Kapitel III · Persönlichkeit
 
-**Umfang:** 40 bis 90 Zeilen. **Sieben Blöcke, alle verbindlich, in dieser Reihenfolge:**
+**Umfang:** 2.300 bis 5.700 Zeichen. **Sieben Blöcke, alle verbindlich, in dieser Reihenfolge:**
 
 | Block | Beantwortet |
 |---|---|
@@ -185,7 +190,7 @@ jemand mitbekommt, in „Verborgenes" oder in „Schwächen und Widersprüche".
 
 ## 6 · Kapitel IV · Beruf
 
-**Umfang:** 15 bis 50 Zeilen.
+**Umfang:** 1.200 bis 5.600 Zeichen.
 
 **Pflichtfragen:**
 - Was macht sie beruflich, wo, seit wann, mit welcher Ausbildung?
@@ -206,7 +211,7 @@ Betrieb bedeutet.
 
 ## 7 · Kapitel V · Herkunft und Familie
 
-**Umfang:** 12 bis 35 Zeilen.
+**Umfang:** 1.300 bis 2.200 Zeichen.
 
 **Pflichtfragen:**
 - Wo ist sie aufgewachsen, in welchen Verhältnissen?
@@ -221,7 +226,7 @@ Betrieb bedeutet.
 
 ## 8 · Kapitel VI · Wohnen
 
-**Umfang:** 15 bis 32 Zeilen.
+**Umfang:** 800 bis 2.400 Zeichen.
 
 **Pflichtfragen:**
 - Wo wohnt sie, mit wem, seit wann?
@@ -236,7 +241,7 @@ die Figur damit zu tun hat**.
 
 ## 9 · Kapitel VII · Freunde
 
-**Umfang:** 15 bis 30 Zeilen.
+**Umfang:** 1.000 bis 2.200 Zeichen.
 
 **Pflichtfragen:**
 - Wer gehört zum engen Kreis, seit wann, woher?
@@ -250,7 +255,7 @@ Seite, dort die Wechselwirkung.**
 
 ## 10 · Kapitel VIII · Beziehungsdynamik
 
-**Umfang:** 35 bis 71 Zeilen.
+**Umfang:** 1.400 bis 3.000 Zeichen.
 
 **Pflichtfragen:**
 - Wie verhält sie sich in einer Beziehung?
@@ -266,7 +271,7 @@ Seite, dort die Wechselwirkung.**
 
 ## 11 · Kapitel IX · Auftreten nach außen
 
-**Umfang:** 18 bis 25 Zeilen.
+**Umfang:** 1.200 bis 2.100 Zeichen.
 
 **Das Kapitel umfasst, was die Figur öffentlich von sich zeigt.** In modernen Welten sind
 das die Netzwerke; in anderen Ruf, Auftreten und das, was man über sie erzählt.
@@ -281,7 +286,7 @@ das die Netzwerke; in anderen Ruf, Auftreten und das, was man über sie erzählt
 
 ## 12 · Kapitel X · Lieblingsorte und Hobbys
 
-**Umfang:** 33 bis 82 Zeilen — das Kapitel mit der weitesten Spanne, weil manche Figuren
+**Umfang:** 1.300 bis 7.500 Zeichen — das Kapitel mit der weitesten Spanne, weil manche Figuren
 ein Hobby haben und andere fünf.
 
 **Pflichtfragen:**
@@ -297,7 +302,7 @@ ein Hobby haben und andere fünf.
 
 ## 13 · Kapitel XI · Essen und Ernährung
 
-**Umfang:** 12 bis 18 Zeilen.
+**Umfang:** 1.000 bis 1.700 Zeichen.
 
 **Pflichtfragen:**
 - Was isst sie regelmäßig, was nie?
@@ -312,7 +317,7 @@ einem Becher in der Hand.
 
 ## 14 · Kapitel XII · Ausstattung
 
-**Umfang:** 13 bis 23 Zeilen.
+**Umfang:** 1.200 bis 4.800 Zeichen.
 
 **Je Gegenstand eine Zeile:** was es ist · Modell oder Machart · Besonderheit · **wo es
 steht**.
@@ -330,7 +335,7 @@ Figur sagt.
 
 ## 15 · Kapitel XIII · Fortbewegung
 
-**Umfang:** 11 bis 19 Zeilen.
+**Umfang:** 900 bis 1.900 Zeichen.
 
 **Pflichtfragen:**
 - Womit bewegt sie sich im Alltag, womit auf Strecke?
@@ -341,7 +346,7 @@ Figur sagt.
 
 ## 16 · Kapitel XIV · Typischer Alltag
 
-**Umfang:** 13 bis 24 Zeilen.
+**Umfang:** 1.500 bis 2.700 Zeichen.
 
 **Aufbau: ein Absatz je wiederkehrendem Tagestyp** — Arbeitstag, freier Tag, Wochenende,
 Dienstwoche.
@@ -360,7 +365,7 @@ Personen, P 4).
 
 ## 17 · Kapitel XV · Eigenheiten auf einen Blick
 
-**Umfang:** 50 bis 70 Zeilen. **Das Kapitel mit der engsten Spanne über alle Profile.**
+**Umfang:** 2.300 bis 4.200 Zeichen.
 
 **Es ist die Kurzfassung fürs Schreiben** — das meistgelesene Kapitel, weil man es vor
 einer Szene überfliegt.
@@ -438,7 +443,7 @@ Leitfaden Personen, A 5). Die Formen sind verbindlich.
 - [ ] Stimmt das Stimmenbuch mit dem Kasten überein?
 - [ ] Ist der Name mit der Namensdatenbank vorgeschlagen und geprüft?
 - [ ] Ist überall die schönere plausible Variante gewählt worden?
-- [ ] Liegt das Profil zwischen 440 und 600 Zeilen, und wenn nicht, warum?
+- [ ] Beantwortet jedes Kapitel seine Pflichtfragen? Liegt ein Kapitel über seiner Spanne, gehört alles hinein?
 - [ ] Heißt die Überschrift genau wie die Person in der Datenbank, und stehen Geburtsdatum und Wohnort im Steckbrief?
 - [ ] Haben die Kapitel XI bis XV die festen Stichworte und Formen aus dem Abschnitt „In der Weltdatenbank“?
 - [ ] Ist die Datenbank neu gebaut, und läuft ihre Selbstprüfung ohne Fehler?
@@ -447,7 +452,7 @@ Leitfaden Personen, A 5). Die Formen sind verbindlich.
 
 ## Fertig
 
-Ein Vollprofil ist fertig, wenn jedes Kapitel freigegeben ist, das Profil in seiner
-Umfangsspanne liegt oder die Abweichung begründet ist, Stimmenbuch und Personenband
+Ein Vollprofil ist fertig, wenn jedes Kapitel freigegeben ist, jedes Kapitel
+seine Pflichtfragen beantwortet, Stimmenbuch und Personenband
 mitgezogen sind, die Checkliste ganz erfüllt ist und die Selbstprüfung der
 Weltdatenbank ohne Fehler läuft.
