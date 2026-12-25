@@ -2,21 +2,22 @@
 """Jahreswechsel per Knopf (Simon, 25.12.2026: „Den Jahreswechsel würde ich irgendwann mitten im Jahr machen, nicht am 1.1.
 wenn die Leute kein festen Geburtstag haben“).
 
-Die Bände nennen Alter im Bezugsjahr (welt_jahr.json, jetzt 2026). Der Wechsel geschieht an einem Stichtag, den Simon wählt
-(mitten im Jahr). Dann gilt:
+Die Bände nennen Alter im Bezugsjahr (welt_jahr.json, jetzt 2026). Der Wechsel geschieht jedes Jahr am Stichtag 1. Juli
+(Simon, 25.12.2026: „Irgendwo im Jahr werden automatisch alle ohne festes Geburtsdatum automatisch älter“, Stichtag „1. Juli“):
+pflege.py ruft das Werkzeug von selbst auf, sobald der Erzählstand der Welt den 1. Juli nach dem Bezugsjahr erreicht. Dann gilt:
   - Personen ohne festes Geburtsdatum: Alter + 1 (je Jahr Abstand), weil ihr Geburtstag irgendwann im Jahr liegt.
   - Personen mit festem Geburtsdatum (Vollprofil, Kurzprofil, „geboren 16. August 1978“): genaues Alter am Stichtag.
   - Verstorbene, historische Personen, Geschichten (erzählte Kapitel) und Chroniken bleiben, wie sie sind: sie erzählen
     Vergangenes.
 
-Geändert werden, je Person mit ganzem Namen: „Name (27)“ (auch „**Name (27), …**“ und Tabellenzeilen), „**Name**, 27“,
+Geändert werden, je Person mit ganzem Namen: „Name (27)“ (auch „**Name (27), …**“ und Tabellenzeilen), „**Name**, 27“, „**Name** (27)“,
 „| Name | 27 |“ (Familientabellen der Vollprofile), im eigenen Abschnitt der Profile „| **Alter** | 27 (geboren …)“ und
-„| **Geburtsdatum** | 6. Januar 1999 (27) |“ bzw. „· 27 Jahre“. Was das Werkzeug nicht sicher ändern kann (Altersspannen und
+„| **Geburtsdatum** | 6. Januar 1999 (27) |“ bzw. „· 27 Jahre“, dazu Dienstjahre „Seit 2019 dabei, 7 Jahre“. Was das Werkzeug nicht sicher ändern kann (Altersspannen und
 Median der Verteilungen, Schulklassen, „seit 30 Jahren“, Jahreszahlen der Werkzeuge), steht im Bericht zum Ansehen.
 
   python3 jahreswechsel.py --stichtag 2027-07-01            zeigt, was sich ändern würde (Bericht in 00 Inbox)
   python3 jahreswechsel.py --stichtag 2027-07-01 --schreiben ändert die Bände und setzt das Bezugsjahr
-Danach pflege.py (Notizen, Datenbank, Tests). Nur auf Simons Wort.
+Von Hand nur zum Ansehen (ohne --schreiben); geschrieben wird es von pflege.py am Stichtag.
 """
 import datetime as dt, glob, json, os, re, sys
 
@@ -27,6 +28,19 @@ JAHR_DATEI = os.path.join(HIER, "welt_jahr.json")
 ORDNER = ("Bände", "Erzählgrundlagen", "Garderobe")
 NICHT = re.compile(r"^(Chronik_|Nachrichtenprotokoll_|Wetterchronik_|Einsatzchronik_|Vorbildband|Geschichtsbuch|Gesellschaftsstruktur)")
 BERICHT = os.path.join(VAULT, "00 Inbox", "Jahreswechsel Firbrook.md")
+
+
+def stichtag_im_jahr():
+    """Der feste Stichtag (Simon, 25.12.2026: 1. Juli) als (Monat, Tag)."""
+    try: m, t = json.load(open(JAHR_DATEI, encoding="utf-8")).get("stichtag", "07-01").split("-")
+    except Exception: m, t = "07", "01"
+    return int(m), int(t)
+
+
+def faellig(heute):
+    """Der nächste Stichtag nach dem Bezugsjahr, wenn er erreicht ist, sonst None."""
+    m, t = stichtag_im_jahr(); st = dt.date(bezugsjahr() + 1, m, t)
+    return st if heute >= st else None
 
 
 def bezugsjahr():
@@ -82,7 +96,11 @@ def lauf(stichtag, schreiben=False):
                     return m[0]
                 z = re.sub(r"(?P<n>" + rx_namen + r") \((?P<a>\d{1,3})\)", lambda m: ers(m, "n", "a"), z)
                 z = re.sub(r"\*\*(?P<n>" + rx_namen + r")\*\*, (?P<a>\d{1,3})\b", lambda m: ers(m, "n", "a"), z)
-                z = re.sub(r"^\| (?P<n>" + rx_namen + r") \| (?P<a>\d{1,3}) \|", lambda m: ers(m, "n", "a"), z)
+                z = re.sub(r"\*\*(?P<n>" + rx_namen + r")\*\* \((?P<a>\d{1,3})\)", lambda m: ers(m, "n", "a"), z)   # „**Ewan Kincaid** (27)“
+                # Dienstjahre: „Seit 2019 dabei, 7 Jahre“ → Jahre bis zum neuen Bezugsjahr
+                z = re.sub(r"([Ss]eit (\d{4})(?: dabei)?, )(\d{1,2})( Jahre)",
+                           lambda m: f"{m[1]}{stichtag.year - int(m[2])}{m[4]}" if int(m[3]) == alt_jahr - int(m[2]) else m[0], z)
+                z = re.sub(r"^\| (?:\*\*)?(?P<n>" + rx_namen + r")(?:\*\*)? \| (?P<a>\d{1,3}) \|", lambda m: ers(m, "n", "a"), z)
                 if wer and wer in P and neu[wer] != P[wer][1]:
                     z = re.sub(r"^(\|\s*\*\*Alter\*\*\s*\|\s*)" + str(P[wer][1]) + r"\b", lambda m: m[1] + str(neu[wer]), z)
                     z = re.sub(r"^(\|\s*\*\*Geburtsdatum\*\*\s*\|[^|]*?\()" + str(P[wer][1]) + r"\)", lambda m: m[1] + str(neu[wer]) + ")", z)
@@ -97,10 +115,15 @@ def lauf(stichtag, schreiben=False):
     werkzeuge = []
     for f in sorted(glob.glob(os.path.join(HIER, "*.py"))):
         for i, z in enumerate(open(f, encoding="utf-8").read().split("\n"), 1):
-            if re.search(r"\b" + str(alt_jahr) + r"\s*-\s*|-\s*" + str(alt_jahr) + r"\b|BEZUGSJAHR\s*=\s*" + str(alt_jahr), z) and not z.lstrip().startswith("#"):
+            if re.search(r"\b" + str(alt_jahr) + r"\s+[-−]\s+|\s[-−]\s+" + str(alt_jahr) + r"\b|BEZUGSJAHR\s*=\s*" + str(alt_jahr), z) and not z.lstrip().startswith("#"):
                 werkzeuge.append(f"Werkzeuge/{os.path.basename(f)}, Zeile {i}: {z.strip()[:140]}")
     if schreiben:
-        json.dump({"bezugsjahr": stichtag.year, "stichtag": stichtag.isoformat(), "vorher": alt_jahr}, open(JAHR_DATEI, "w", encoding="utf-8"), indent=1)
+        d = {}
+        try: d = json.load(open(JAHR_DATEI, encoding="utf-8"))
+        except Exception: pass
+        d.update({"bezugsjahr": stichtag.year, "letzter_wechsel": stichtag.isoformat(), "vorher": alt_jahr})
+        d.setdefault("stichtag", "07-01")
+        json.dump(d, open(JAHR_DATEI, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     mit_geb = sorted(n for n, (_, a, g) in P.items() if g and neu[n] != a + jahre)
     z = ["---", "dokumentart: arbeit", "---", f"# Jahreswechsel Firbrook {alt_jahr} → {stichtag.year}", "",
          f"*Stichtag {stichtag:%d.%m.%Y}. {'Geschrieben' if schreiben else 'Probe, nichts geändert'}. Erzeugt von `Werkzeuge/jahreswechsel.py`.*", "",

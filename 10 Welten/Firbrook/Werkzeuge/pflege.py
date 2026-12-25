@@ -4,6 +4,7 @@ in der Datenbank“). Läuft nach jedem Push als GitHub Action (.github/workflow
 `python3 pflege.py` im Ordner Werkzeuge.
 
 Reihenfolge:
+  0. jahreswechsel.py        – am Stichtag 1. Juli nach dem Bezugsjahr: alle ohne festes Geburtsdatum ein Jahr älter, die übrigen genau
   1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
   2. alle_notizen.sh         – Stichwortnotizen, Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
@@ -29,6 +30,16 @@ def lauf(*cmd):
 
 def main():
     py = sys.executable
+    # Jahreswechsel am Stichtag (1. Juli; Simon, 25.12.2026): von selbst, sobald der Erzählstand ihn erreicht
+    wechsel = []
+    sys.path.insert(0, HIER)
+    import jahreswechsel, weltdb
+    st = jahreswechsel.faellig(weltdb.welttag())
+    while st:
+        P, neu, g, an, wz = jahreswechsel.lauf(st, schreiben=True)
+        wechsel.append(f"Jahreswechsel {st.year - 1} → {st.year} am {st:%d.%m.%Y}: {sum(1 for n in P if neu[n] != P[n][1])} Personen älter, "
+                       f"{sum(g.values())} Zeilen in {len(g)} Dateien; von Hand ansehen: [[Jahreswechsel Firbrook]]")
+        st = jahreswechsel.faellig(weltdb.welttag())
     _, m = lauf(py, "menschen.py", "schreiben")
     geaendert = [z[len("geändert: "):] for z in m.split("\n") if z.startswith("geändert: ")]
     offen_m = [z[len("offen: "):] for z in m.split("\n") if z.startswith("offen: ")]
@@ -53,6 +64,7 @@ def main():
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
     print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
     ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m
+    geaendert = wechsel + geaendert
     if not ansehen and not geaendert and not geburtstage:
         if os.path.exists(BERICHT): os.remove(BERICHT)
         return 0

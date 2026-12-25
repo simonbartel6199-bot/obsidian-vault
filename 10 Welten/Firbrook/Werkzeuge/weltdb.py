@@ -96,6 +96,8 @@ HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
 LF = os.path.join(os.path.dirname(os.path.dirname(WELT)), "50 Wissen", "Leitfäden")   # Leitfäden des Vaults (Simon, 24.12.2026)
 B = os.path.join(WELT, "Bände")
+try: BEZUGSJAHR = json.load(open(os.path.join(HIER, "welt_jahr.json"), encoding="utf-8"))["bezugsjahr"]   # jahreswechsel.py setzt es
+except Exception: BEZUGSJAHR = 2026
 ERZ = os.path.join(WELT, "Erzählgrundlagen")
 STW = os.path.join(WELT, "Stichworte")
 IDS = os.path.join(HIER, "welt_ids.json")
@@ -1725,7 +1727,7 @@ def _jahre(t):
     t = t.replace(".", "") if "Mio" not in t and "Jahren" not in t else t
     m = re.search(r"vor ca\. ([\d.,]+)\s*(Mio\. )?Jahren", t)
     if m:
-        n = float(m[1].replace(".", "").replace(",", ".")) * (1e6 if m[2] else 1); return (int(2026 - n), int(2026 - n))
+        n = float(m[1].replace(".", "").replace(",", ".")) * (1e6 if m[2] else 1); return (int(BEZUGSJAHR - n), int(BEZUGSJAHR - n))
     vchr = "v Chr" in t.replace(".", "")
     z = [int(x) for x in re.findall(r"\d{1,4}", t)]
     if not z: return None
@@ -4449,7 +4451,7 @@ def pruefen():
     for i, k_, w in db.execute("select id, schluessel, wert from eigenschaft where schluessel in ('geburtsjahr','alter') and id like 'FB-P%'"):
         if str(w).isdigit():
             if k_ == "geburtsjahr": gj[i] = int(w)
-            else: gj.setdefault(i, 2026 - int(w))
+            else: gj.setdefault(i, BEZUGSJAHR - int(w))
     nm = lambda j: db.execute("select name from ding where id=?", (j,)).fetchone()[0]
     rel = {}
     for v, art, z, q in db.execute("select von, art, zu, group_concat(distinct quelle) from beziehung where art in ('elternteil_von','grosselternteil_von','geschwister_von','ehe_mit') group by von, art, zu"):
@@ -4475,9 +4477,10 @@ def pruefen():
     for i, n in db.execute("select id, name from ding where art='person' and id in (select id from eigenschaft where schluessel='fw_seit')"):
         e = {k: w for k, w in db.execute("select schluessel, wert from eigenschaft where id=? and schluessel like 'fw_%' or (id=? and schluessel='alter')", (i, i))}
         seit, jahre = int(e["fw_seit"]), int(e["fw_jahre"])
-        if 2026 - seit != jahre: out.append(f"Feuerwehr: {n} seit {seit}, aber {jahre} Jahre (2026 − {seit} = {2026 - seit}) [[Personenband_Feuerwehr]]")
+        if BEZUGSJAHR - seit != jahre: out.append(f"Feuerwehr: {n} seit {seit}, aber {jahre} Jahre ({BEZUGSJAHR} − {seit} = {BEZUGSJAHR - seit}) [[Personenband_Feuerwehr]]")
         alt = int(e.get("fw_alter_pb") or e.get("alter") or 0)
-        if e.get("fw_eintrittsalter") and alt and alt - jahre != int(e["fw_eintrittsalter"]):
+        # mit festem Geburtstag darf das Eintrittsalter um ein Jahr abweichen (Alter am Stichtag, Eintritt irgendwann im Jahr)
+        if e.get("fw_eintrittsalter") and alt and abs(alt - jahre - int(e["fw_eintrittsalter"])) > (1 if i in geburtstage() else 0):
             out.append(f"Feuerwehr: {n} ({alt}) mit {e['fw_eintrittsalter']} eingetreten, aber {alt} − {jahre} = {alt - jahre} [[Personenband_Feuerwehr]]")
         if e.get("alter") and e.get("fw_alter_pb") and e["alter"] != e["fw_alter_pb"]:
             out.append(f"Feuerwehr: {n} im Personenband {e['fw_alter_pb']}, sonst {e['alter']} Jahre")
