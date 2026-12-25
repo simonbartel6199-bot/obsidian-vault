@@ -69,7 +69,7 @@ def main():
     karte = []
     if km and any(int(x) for x in km.groups()[1:]):
         karte = [f"Karte: {km[2]} Punkte außerhalb des Viertels laut Band, {km[3]} Hausnummern nicht auf dem Plan, "
-                 f"{km[4]} Beschriftungen ohne Gegenstück, {km[1]} ohne Punkt → [[Karte Firbrook]]"]
+                 f"{km[4]} Beschriftungen, die im Kanon fehlen, {km[1]} ohne Punkt → [[Karte Firbrook]]"]
     # Kanonchronik (Punkt 5, 25.12.2026): was sich am Kanon geändert hat, in „Kanonchronik Firbrook.md“
     _, kc = lauf(py, "kanonchronik.py"); print(kc.strip().split("\n")[-1] if kc.strip() else "Kanonchronik: –")
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")

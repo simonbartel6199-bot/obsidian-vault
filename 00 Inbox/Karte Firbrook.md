@@ -5,14 +5,11 @@ dokumentart: arbeit
 
 *Stand 2026-12-25. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
-**Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 51
+**Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 54
 
-## Ohne Punkt auf dem Stadtplan (83)
+## Ohne Punkt auf dem Stadtplan (80)
 
-- Blandovikastraße 24, 26 und 28 (adresse)
-- Idriskai 13–14 (adresse)
 - Krämerstraße 8 (adresse)
-- Ó-Ceallaigh-Straße 7 (adresse)
 - Almhütten (Gebirge) (bauwerk)
 - Berggasthäuser (Gebirge) (bauwerk)
 - Candlewick am Miner's Lake (bauwerk)
@@ -93,29 +90,22 @@ dokumentart: arbeit
 - SV Neelville (verein) · grob über Dorf, Neelville
 - TV Firbrook 1848 (verein) · grob über Viertel, Fischerwiek
 
-## Punkt außerhalb des Viertels laut Band (2)
+## Punkt außerhalb des Viertels laut Band (0)
 
-- Trainingszentrum Firbrook Athletic (Unterstadt) (bauwerk): laut Band in Unterstadt, auf dem Plan bei Klosterbrunn
-- Spital der Nuala (Neustadt) (bauwerk): laut Band in Neustadt, auf dem Plan bei Klosterbrunn
 
-## Hausnummer nicht auf dem Plan (1)
+## Hausnummer nicht auf dem Plan (0)
 
-- Ó-Ceallaigh-Straße 7: Hausnummer 7 steht nicht an der Ó-Ceallaigh-Straße auf dem Plan
 
-## Beschriftung des Plans ohne Gegenstück in der Datenbank (7)
+## Beschriftung des Plans, die im Kanon nicht vorkommt (0)
 
-- Alte Kommende
-- Am Betriebshof
-- Gervaiskai
-- Güterbahnhof
-- Idriskai
-- Rhiannonring
-- Wallgarten
 
-## Abgeleitete Punkte (51)
+## Abgeleitete Punkte (54)
 
 *Aus Adresse, Haus, Ort oder Text der Bände; „Straße“ heißt Mitte des Verlaufs, „Viertel“ und „Dorf“ nur grob.*
 
+- Blandovikastraße 24, 26 und 28 (adresse) · Haus, Gasthäuser mit Frühstückspension (Glenhaven)
+- Idriskai 13–14 (adresse) · Haus, Lager 9 (Gartenfeld)
+- Ó-Ceallaigh-Straße 7 (adresse) · Haus, Krankenhaus (Klosterbrunn)
 - Apotheke am Park (betrieb) · Hausnummer, Ó-Ceallaigh-Straße 32
 - Blumen Pendleton (betrieb) · Hausnummer, Ó-Ceallaigh-Straße 30
 - Bootsbau Martensen (betrieb) · Hausnummer, Räucherweg 27

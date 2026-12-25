@@ -13,7 +13,8 @@
    `lage`, sondern in `lage_grob`: Wege, Kalender und Erzählstand rechnen nur mit genauen Punkten.
 2. Prüfung – `pruefen()`: (a) Dinge ohne Punkt; (b) Punkt außerhalb des Viertels oder Dorfs, das der Band nennt (kein
    Straßenstück dieses Viertels in 120 m); (c) Adressen, deren Hausnummer der Plan an dieser Straße nicht kennt;
-   (d) Beschriftungen des Stadtplans ohne Gegenstück in der Datenbank.
+   (d) Beschriftungen des Stadtplans, die im Kanon nicht vorkommen.
+   Neustadt ist die Altstadt innerhalb des Rhiannonrings (Stadtband): dort entscheidet der Ring, nicht die Straßen.
    `python3 karte_db.py pruefen [--schreiben]` schreibt die Liste nach „00 Inbox/Karte Firbrook.md“; pflege.py nennt
    die Zahlen im Bericht.
 """
@@ -132,6 +133,13 @@ def ableiten(c):
                 if p: q = "abgeleitet über " + art_q
         if zuvor and (not p or q.startswith(grob_)): p, q = zuvor
         if p: neu.append((i, p[0], p[1], q))
+    # Adressen ohne Punkt: der Punkt des Hauses, das diese Adresse hat (Krankenhaus → Ó-Ceallaigh-Straße 7)
+    for i, (art, n) in sorted(ding.items()):
+        if art != "adresse" or i in hat: continue
+        for (j,) in c.execute("select von from beziehung where zu=? and art='hat_adresse' order by von", (i,)):
+            p = _punkt(c, j)
+            if p and ding.get(j, ("",))[0] == "bauwerk":
+                neu.append((i, p[0], p[1], f"abgeleitet über Haus, {ding[j][1]}")); break
     # Grob (nur Straße, Viertel oder Dorf bekannt) kommt nicht in lage: Wege, Kalender und Erzählstand rechnen mit Punkten,
     # und eine Straßenmitte täuscht Nähe vor. Diese stehen in lage_grob, für die Karte und die Liste.
     grob = ("über Straße", "über Viertel", "über Dorf")
@@ -160,6 +168,22 @@ def _abstand(p, punkte):
     return best
 
 
+def _innen(p, poly):
+    x, y = p; innen = False
+    for (x1, y1), (x2, y2) in zip(poly, poly[1:] + poly[:1]):
+        if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1: innen = not innen
+    return innen
+
+
+def _ring():
+    """Neustadt ist die Altstadt innerhalb des Rhiannonrings (Stadtband, Gliederung); der Ring als Vieleck."""
+    try:
+        v = json.load(open(os.path.join(HIER, "Strassenregister.json"), encoding="utf-8"))["strassen"]["Rhiannonring"]["verlauf"]
+        return v[0] if len(v) == 1 and v[0][0] == v[0][-1] else None
+    except Exception:
+        return None
+
+
 def pruefen():
     import weltdb
     c = weltdb.verbindung()
@@ -174,15 +198,22 @@ def pruefen():
             g = c.execute("select quelle from lage_grob where id=?", (i,)).fetchone()
             f["ohne"].append(f"{n} ({art})" + (f" · grob {g[0][len('abgeleitet '):]}" if g else ""))
     # (b) Punkt außerhalb des genannten Viertels
-    vs = _viertel_der_strassen(c); bekannt = {v for v, _ in vs}
+    vs = _viertel_der_strassen(c); bekannt = {v for v, _ in vs}; ring_ = _ring()
     for i, v, vn in c.execute("select b.von, b.zu, z.name from beziehung b join ding z on z.id=b.zu where b.art='liegt_in' "
                               "and z.art in ('viertel','dorf','teilgebiet') order by b.von"):
         if ding.get(i, ("",))[0] not in ("bauwerk", "betrieb", "adresse", "platz", "organisation", "verein") or v not in bekannt: continue
         p = _punkt(c, i)
         if not p: continue
-        if not any(_abstand(p, pk) <= 120 for vv, pk in vs if vv == v):
-            naechst = min(((_abstand(p, pk), vv) for vv, pk in vs), default=(0, None))
-            if naechst[1] == v: continue          # großes Gelände: nächste Straße ist doch aus diesem Viertel
+        ring = ring_ if ring_ and (vn == "Neustadt" or _innen(p, ring_)) else None
+        if ring:   # Neustadt: drinnen gehört dazu, draußen nicht
+            if (vn == "Neustadt") == _innen(p, ring): continue
+            f["viertel"].append(f"{ding[i][1]} ({ding[i][0]}): laut Band in {vn}, auf dem Plan "
+                                + ("innerhalb" if _innen(p, ring) else "außerhalb") + " des Rhiannonrings"); continue
+        d_v = min((_abstand(p, pk) for vv, pk in vs if vv == v), default=1e18)
+        naechst = min(((_abstand(p, pk), vv) for vv, pk in vs), default=(0, None))
+        # Grenzlage: Die nächste Straße des genannten Viertels ist höchstens 150 m weiter als die nächste überhaupt
+        # (Trainingszentrum: Unterstadt 219 m, Klosterbrunn 191 m – am Rand, kein Widerspruch)
+        if d_v > 120 and d_v - naechst[0] > 150:
             f["viertel"].append(f"{ding[i][1]} ({ding[i][0]}): laut Band in {vn}, auf dem Plan bei {ding.get(naechst[1], ('', '?'))[1]}")
     # (c) Hausnummer, die der Plan an dieser Straße nicht kennt
     for i, n in c.execute("select id, name from ding where art='adresse' order by name"):
@@ -192,12 +223,16 @@ def pruefen():
         da = c.execute("select 1 from hausnummer where lower(strasse)=lower(?) and (nummer=? or nummer like ? or nummer like ?)",
                        (m[1], nr, nr + "–%", "%–" + nr)).fetchone()
         quelle = [q for (q,) in c.execute("select quelle from lage where id=?", (i,))]
-        if not da and "Straßenregister" not in quelle:
+        if not da and "Straßenregister" not in quelle and not any(q.startswith("abgeleitet über Haus") for q in quelle):   # Haus mit eigenem Punkt
             f["nummer"].append(f"{n}: Hausnummer {nr} steht nicht an der {m[1]} auf dem Plan")
     # (d) Beschriftungen ohne Gegenstück
+    # Beschriftungen, die im Kanon nicht vorkommen (weder als Ding noch im Text eines Bands oder einer Erzählgrundlage)
     al = {a.lower() for (a,) in c.execute("select name from alias")} | {n.lower() for _, n in ding.values()}
+    import glob
+    kanon = " ".join(open(x, encoding="utf-8").read() for x in sorted(glob.glob(os.path.join(B, "*.md")))
+                     + sorted(glob.glob(os.path.join(HIER, "..", "Erzählgrundlagen", "*.md")))).lower()
     for (t,) in c.execute("select distinct text from beschriftung order by text"):
-        if t.lower() not in al: f["beschriftung"].append(t)
+        if t.lower() not in al and t.lower() not in kanon: f["beschriftung"].append(t)
     zahl = {a: sum(1 for i in ding if ding[i][0] == a) for a in ARTEN}
     mit = {a: sum(1 for i in hat if ding.get(i, ("",))[0] == a) for a in ARTEN}
     abg = {q: n for q, n in c.execute("select quelle, count(*) from lage where quelle like 'abgeleitet über%' group by quelle")}
@@ -211,7 +246,7 @@ def schreiben(f, zahl, mit, abg):
          "**Punkte auf dem Stadtplan:** " + " · ".join(f"{a.capitalize()} {mit[a]} von {zahl[a]}" for a in ARTEN)
          + (" · davon abgeleitet " + str(sum(abg.values())) if abg else ""), ""]
     titel = {"ohne": "Ohne Punkt auf dem Stadtplan", "viertel": "Punkt außerhalb des Viertels laut Band",
-             "nummer": "Hausnummer nicht auf dem Plan", "beschriftung": "Beschriftung des Plans ohne Gegenstück in der Datenbank"}
+             "nummer": "Hausnummer nicht auf dem Plan", "beschriftung": "Beschriftung des Plans, die im Kanon nicht vorkommt"}
     for k, t in titel.items():
         z += [f"## {t} ({len(f[k])})", ""] + [f"- {x}" for x in f[k]] + [""]
     import weltdb

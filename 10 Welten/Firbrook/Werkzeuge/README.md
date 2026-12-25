@@ -83,7 +83,7 @@ bekommen einen aus dem Kanon – über Adresse, Straße oder Haus; Vereine über
 („am Litumaraplatz“, „**Pension Am Ring**, Greenwoodstraße“, eine Adresse mit Hausnummer). `lage.quelle` sagt
 „abgeleitet über <Art>, <Name>“; „Straße“ ist die Mitte des Verlaufs, „Viertel“ und „Dorf“ sind grob.
 **Prüfung** (`python3 karte_db.py pruefen [--schreiben]`, in `pflege.py`): ohne Punkt · Punkt außerhalb des Viertels
-laut Band (kein Straßenstück des Viertels in 120 m) · Hausnummer nicht auf dem Plan · Beschriftung ohne Gegenstück.
+laut Band (Neustadt: innerhalb des Rhiannonrings; sonst nächste Straße des Viertels über 120 m und über 150 m weiter als die nächste Straße) · Hausnummer nicht auf dem Plan (außer das Haus hat einen eigenen Punkt) · Beschriftung, die im Kanon nicht vorkommt. Adressen ohne Punkt übernehmen den Punkt ihres Hauses.
 Liste mit allen abgeleiteten Punkten in `00 Inbox/Karte Firbrook.md`, Zahlen im Bericht.
 
 ## nachbearbeitung.py
