@@ -2,6 +2,7 @@
 Sucht jeden Namen in allen Bänden, sammelt die Sätze, in denen er vorkommt, mit Abschnitt.
 Aufruf im Ordner Werkzeuge: python3 geschichte_notizen.py"""
 import os, re, json, collections
+re._MAXCACHE = 100_000   # viele dynamische Suchmuster: nicht ständig neu übersetzen (Tempo, Ergebnis gleich; 25.12.2026)
 import sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from personen_ids import Register
@@ -53,7 +54,7 @@ JAHR=re.compile(r'(\d{1,2}\.\d{3}|\d{1,4})(?:–\d{1,4})? v\. Chr\.'          # 
                r'|(?:\b(?:um|ca\.|im Jahr|seit|ab|bis|nach|vor|gegen|Winter|Sommer|Frühjahr|Herbst)\s+|\*\*|(?<=\| ))(\d{2,3})(?:–\d{2,4})?(?![\d.,]| ?(?:m|km|Jahre|Jahren|Mann|Männer|Leute|Schritt|Fuß|Stufen)\b)')
 # Vornamen, die in einem Band zu einer heutigen Person gehören (voller Name steht dort):
 # dort zählt der Vorname allein nicht als Nennung der historischen Person (z. B. Nuala, Dónal MacPherson).
-HEUTIG={b:{v.split()[0] for v in LEBEND0 if ' ' in v and re.search(r'(?<![\w-])'+re.escape(v)+r'(?![\w-])',tx)} for b,tx in TEXT.items()}
+HEUTIG={b:{v.split()[0] for v in LEBEND0 if ' ' in v and v in tx and re.search(r'(?<![\w-])'+re.escape(v)+r'(?![\w-])',tx)} for b,tx in TEXT.items()}
 def jahr_am_namen(t,such):
     """Jahreszahl der Fundstelle, die dem Namen am nächsten steht; v. Chr. negativ."""
     pos=[m.start() for s in such for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t)]
@@ -71,6 +72,7 @@ for name,alias,such in personen:
     for b,ab,t in saetze:
         for s in such:
             if ' ' not in s and (b in MODERN or s in HEUTIG.get(b,())): continue
+            if s not in t: continue   # Vorfilter, gleiches Ergebnis
             for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t):
                 rest=t[m.end():m.end()+40]; nach=re.match(r' ([A-ZÄÖÜÓ][\w’\'-]+(?: [A-ZÄÖÜ][\w’\'-]+)?)',rest)
                 if ' ' not in s and nach and any((s+' '+nach.group(1)).startswith(v) for v in volle if v!=name and not v.endswith(s)): continue
@@ -106,7 +108,7 @@ for name,alias,such in personen:
     andere=list(orgs)
     for n2,_,ss2 in personen:
         if n2==name or n2 in LEBEND: continue
-        if any(re.search(r'(?<![\w-])'+re.escape(x)+r'(?![\w-])',t) for x in ss2 for t in st): andere.append(n2)
+        if any(x in t and re.search(r'(?<![\w-])'+re.escape(x)+r'(?![\w-])',t) for x in ss2 for t in st): andere.append(n2)
     body+=['','## Verbunden mit','- '+' · '.join(f'[[{a}]]' for a in andere),'','## Fundstellen']+['- '+f for f in fund]
     os.makedirs(os.path.dirname(ziel),exist_ok=True)
     open(ziel,'w',encoding='utf-8').write('\n'.join(fm+body)+'\n'); n+=1

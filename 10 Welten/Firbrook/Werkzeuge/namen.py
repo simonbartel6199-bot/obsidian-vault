@@ -18,6 +18,7 @@ Aufruf (im Ordner Werkzeuge):
   python3 namen.py befunde               Namen der Personen ohne Eintrag im Vorrat, Obergrenze, Nähe, gleiche Nachnamen
 """
 import json, os, re, sys, collections, datetime as dt
+re._MAXCACHE = 100_000   # viele dynamische Suchmuster: nicht ständig neu übersetzen (Tempo, Ergebnis gleich; 25.12.2026)
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)

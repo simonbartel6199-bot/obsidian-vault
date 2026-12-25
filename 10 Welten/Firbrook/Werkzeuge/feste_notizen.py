@@ -11,6 +11,7 @@ dafür eine Notiz gibt, dazu das Ereignis, aus dem der Brauch kommt.
 Aufruf: python3 feste_notizen.py   (nach den übrigen Notizskripten)
 """
 import json, os, re, sys, glob
+re._MAXCACHE = 100_000   # viele dynamische Suchmuster: nicht ständig neu übersetzen (Tempo, Ergebnis gleich; 25.12.2026)
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)

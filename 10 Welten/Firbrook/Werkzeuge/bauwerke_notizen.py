@@ -12,6 +12,7 @@ Notizen mit dem Tag `handgepflegt` werden nicht überschrieben.
 Aufruf: python3 bauwerke_notizen.py
 """
 import json, os, re, sys, glob
+re._MAXCACHE = 100_000   # viele dynamische Suchmuster: nicht ständig neu übersetzen (Tempo, Ergebnis gleich; 25.12.2026)
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)

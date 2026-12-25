@@ -90,6 +90,7 @@ Tabellen
                                            dazu Eigenschaften nie, tut_nicht, kaffee, marker, sprache, spricht_nicht
 """
 import collections, datetime as dt, glob, json, math, os, re, sqlite3, sys
+re._MAXCACHE = 100_000   # viele dynamische Suchmuster: nicht ständig neu übersetzen (Tempo, Ergebnis gleich; 25.12.2026)
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 WELT = os.path.dirname(HIER)
@@ -578,6 +579,11 @@ def bauen(still=False):
     for a in namen: erstes.setdefault(a.split(" ")[0], []).append(a)
     for k in erstes: erstes[k].sort(key=len, reverse=True)
     fund = []
+    einnamen = sorted({(re.sub(r"^\S+ ", "", n) if re.match(r"^(Säumer|Säumerin|Abt|Äbtissin|Bruder|Schwester|Pater|Fürst|Fürstin|Ritter) ", n) else n, i)
+                       for i, (_, art, n, _) in dinge.items() if art == "person" and n and len(re.sub(r"^\S+ ", "", n).split()) == 1
+                       and i not in {x for x, *_ in []}})
+    einnamen = [(n_, i) for n_, i in einnamen if " " not in n_ and len(n_) >= 3]
+    vornamen_anderer = {n.split()[0] for i, (_, art, n, _) in dinge.items() if art == "person" and n and len(n.split()) > 1}
     for nr_, band, anker, ebene, von, bis, text in abschn:
         if band not in {os.path.basename(x)[:-3] for x in glob.glob(os.path.join(B, "*.md"))}: continue
         for k, zeile in enumerate(text.split("\n"), von + 1):
@@ -587,6 +593,16 @@ def bauen(still=False):
                     if a in klein and re.search(r"(?<![\w])" + re.escape(a) + r"(?![\w])", klein):
                         for i in namen[a]:
                             if i not in gesehen: gesehen.add(i); fund.append((i, band, anker, k))
+            # Personen mit nur einem Namen (Nuala, Angus, Ríona): genau so geschrieben, nicht Teil eines längeren Namens
+            # („Mairi Lowther“ ist nicht Mairi; 25.12.2026)
+            for n_, i in einnamen:
+                if n_ not in zeile or band.startswith("Namensregister"): continue
+                # Vorname auch einer anderen Person (Nuala MacPherson): nur Zeilen mit einer Jahreszahl vor 1950
+                if n_ in vornamen_anderer and not re.search(r"\b(1[0-8]\d\d|19[0-4]\d)\b", zeile): continue
+                for m in re.finditer(r"(?<![\w-])" + re.escape(n_) + r"(?![\w-])", zeile):
+                    if re.match(r" [A-ZÄÖÜ][a-zäöüßéè]", zeile[m.end():]) or re.search(r"[A-ZÄÖÜ][a-zäöüßéè]+ $", zeile[:m.start()]): continue
+                    if i not in gesehen: gesehen.add(i); fund.append((i, band, anker, k))
+                    break
     # Straßenregister (Hausnummern und Straßenverläufe der Karte; Simon, 23.12.2026: Punkt 3)
     SR = json.load(open(os.path.join(HIER, "Strassenregister.json"), encoding="utf-8"))
     c.executemany("insert into hausnummer values (?,?,?,?)", [tuple(h) for h in SR["hausnummern"]])
@@ -824,6 +840,7 @@ def bauen(still=False):
     gf_raeume_lesen(ding, aliase, eig, bez, dinge, K)
     plan_raeume_lesen(ding, eig, bez, dinge, K)
     namen_nachtragen(ding, aliase, eig, bez, dinge, K)
+    praxen_verknuepfen(dinge, bez)
     # Sport: alle Spiele der Saison, Spielverläufe der Vereine aus dem Tal mit Torschützen, Kader als Mitgliedschaft
     sp = sport_lesen(aliase, bez)
     c.executemany("insert into spiel values (?,?,?,?,?,?,?,?,?)", sp["spiel"])
@@ -878,6 +895,14 @@ def bauen(still=False):
         m = re.match(r"^(.*?)\s+(\d+\s?[a-z]?)$", n)
         g = _sr_nummer(SR["strassen"], SR["hausnummern"], m[1], m[2].replace(" ", "")) if m else None
         if g: lz.append((i, g[0], g[1], "Straßenregister")); hat_p.add(i)
+    # Betriebe und Bauwerke ohne Punkt, aber mit Adresse: Lage der Hausnummer laut Straßenregister (25.12.2026)
+    adr_von = {}
+    for i, k_, w in eig:
+        if k_ == "adresse" and i not in hat_p and dinge.get(i, (0, ""))[1] in ("betrieb", "bauwerk"): adr_von.setdefault(i, w)
+    for i, w in sorted(adr_von.items()):
+        m = re.match(r"^(.*?)\s+(\d+\s?[a-z]?)$", w.strip())
+        g = _sr_nummer(SR["strassen"], SR["hausnummern"], m[1], m[2].replace(" ", "")) if m else None
+        if g: lz.append((i, g[0], g[1], "Straßenregister über die Adresse")); hat_p.add(i)
     c.executemany("insert into lage values (?,?,?,?)", lz)
     # Erzählstand: Stränge der Kapitel (Ort, Beginn, Ende), wer wann wo war (Chronik, sonst Ereigniszeile), Chronik → Strang
     st, au_, zu = erzaehlstand_lesen(aliase, dinge, lz, K)
@@ -1820,6 +1845,31 @@ NACHTRAG = [
     ("Praxis Côté", "betrieb", "Praxis Dr. Côté", ["Hausarztpraxis Dr. Valérie Côté", "Praxis von Dr. Côté"],
      "Medizinisches Versorgungszentrum", None, "Kurzprofile_Praxis_Dr_Cote"),
 ]
+
+
+def praxen_verknuepfen(dinge, bez):
+    """„Praxis von Dr. Côté“ im Personeneintrag → arbeitet_bei, „ihre Praxis“ bei der Ärztin selbst → fuehrt (25.12.2026)."""
+    personen = {n.lower(): i for i, (_, art, n, _) in dinge.items() if art == "person" and n}
+    personen.update({re.sub(r"^(dr|prof)\. ", "", k): v for k, v in list(personen.items())})
+    eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?) \(\d+\),\s*([^*]+)\*\*")
+    praxen = {re.sub(r"^praxis dr\. ", "", n.lower()): i for i, (_, art, n, _) in dinge.items() if art == "betrieb" and n.lower().startswith("praxis dr. ")}
+    if praxen:
+        for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
+            band = os.path.basename(datei)[:-3]
+            for z in _lies(datei).split("\n"):
+                e = eintrag.match(z)
+                if not e: continue
+                pi = personen.get(e[1].strip().lower())
+                if not pi: continue
+                nn = e[1].strip().split()[-1].lower()
+                z = re.sub(r"\[\[[^\]]*\]\]", "", z)   # Verweise („Kurzprofile Praxis Dr. Côté“) zählen nicht
+                for arzt, i in praxen.items():
+                    if nn == arzt:   # die Ärztin selbst führt ihre Praxis
+                        if re.search(r"(?i)\b(ihre|seine) (eigene )?praxis\b|\bihre eigene\b", z): bez.append((pi, "fuehrt", i, band))
+                    elif re.search(r"(?i)praxis (?:von |bei )?dr\. " + re.escape(arzt), z):
+                        bez.append((pi, "arbeitet_bei", i, band))
+    inhaber = {(v, z) for v, a, z, q in bez if a == "fuehrt"}
+    bez[:] = [b_ for b_ in bez if not (b_[1] == "arbeitet_bei" and (b_[0], b_[2]) in inhaber)]
 
 
 def namen_nachtragen(ding, aliase, eig, bez, dinge, K):
