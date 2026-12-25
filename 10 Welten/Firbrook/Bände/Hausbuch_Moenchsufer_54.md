@@ -47,8 +47,8 @@ Im Westen grenzt es an Nr. 56, im Osten an Nr. 52, im Norden an die Gärten am F
 **Vorgarten.** Rund **7 m tief** zwischen Hauswand und Gartenmauer. Die Mauer aus Kalkbruchstein ist 0,8 m hoch und mit Moos und Mauerpfeffer bewachsen; in ihrer Mitte sitzt ein hölzernes **Gartentor** in Salbeigrün wie die Haustür. Vom Tor führt ein gerader **Plattenweg** aus Kalkstein zur Haustür, links und rechts Rosen und Stockrosen. In der Westecke steht eine **Magnolie**, an derselben Stelle wie gegenüber am Ufer der Apfelbaum; im April blüht sie weiß und rosa über die Mauer. Autos kommen nicht ans Mönchsufer; der Uferweg ist nur für Fuß- und Radverkehr.
 
 **Nebengebäude.** Der **steinerne Schuppen**, außen 5 × 4 m, aus demselben Kalkbruchstein wie das Haus und mit Steinplatten gedeckt, steht hinter dem Haus im nördlichen Garten; Simon hat ihn mit Großvater Gérald gedämmt, darin ist der **Proberaum**. Eine Garage gibt es nicht. Direkt hinter dem Kiesplatz, schon im Garten, steht ein kleiner **Gartenschuppen** aus naturbelassener, grau verwitterter Lärche, 3 × 2,5 m, für die Gartengeräte und den Feuerkorb. Im Nordosten liegt der **Kiesplatz**, 11,5 × 10 m, mit drei Stellplätzen:
-- für den **Volvo EX30**, 3,0 × 5,5 m, mit einer Wallbox an einem Holzpfosten;
-- für den **Toyota Yaris** von Esme, 2,8 × 5,0 m, westlich neben dem Volvo;
+- für den **Dodge Charger**, 3,0 × 5,5 m, mit einer Wallbox an einem Holzpfosten;
+- für den **Toyota Yaris** von Esme, 2,8 × 5,0 m, westlich neben dem Charger;
 - für das **Reisemobil**, 3,5 × 8,5 m, für den Dethleffs Globebus mit seinen 6,85 m.
 
 Was sie im Einzelnen sind, steht im [[Fuhrparkdokument_Privatfahrzeuge|Fuhrparkdokument Privatfahrzeuge]].

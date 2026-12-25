@@ -8,17 +8,17 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 ## Simon Bartel
 
 Laufend:
-- Montag bis Donnerstag, 8 bis 12 Uhr, außer vom 24. bis 26.12. — Sprechstunde · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszentrum am Aubry-Ring · Praxis Dr. Côté · Themenband Gesundheitsversorgung, Kap. 3
-- Montag bis Donnerstag, 14 bis 17 Uhr, außer vom 24. bis 26.12. — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mittwochs Candlewick · auf dem Dorfplatz · Praxis Dr. Côté · Terminkalender, Kap. 3, Kap. 4, Kap. 5; Themenband Gesundheitsversorgung, Kap. 7
+- Dienstag, Donnerstag und Freitag, 8 bis 17 Uhr, außer vom 24. bis 26.12. — Fahrercoach für Formelserie und Cuprennen · Clubhaus und Strecke, Glenhaven Ring · Automobilclub Salzpass · Vollprofil Simon, Kap. IV
 - Dienstag ab 19:30 Uhr — Übungsabend · Hauptwache · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - 2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen · wechselnd · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · mit Tristan Gallant · Vollprofil Tristan, Kap. XIV
-- Freitag, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich · Rettungswache am Krankenhaus · Malteser Rettungsdienst · Organisationsband Rettungsdienst, Kap. 4
+- Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich · Rettungswache am Krankenhaus · Malteser Rettungsdienst · Organisationsband Rettungsdienst, Kap. 4
 - Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender, Kap. 1
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Simon kocht · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · mit Cailean Iwanow · Terminkalender, Kap. 1
 
 Jahreslauf:
 - Rennwochenenden der Tourenwagen, je Samstag und Sonntag — Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr; Sonntag Rennen 2 um 11 Uhr; Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr · Glenhaven Ring · Automobilclub Salzpass, Firglen Racing (je Sommer gesetzt) · Rennkalender, Kap. 1
+- Rennwochenenden der Firestone GT Series, ab 2027 — Zeiten je Wochenende nach dem Rennkalender, Kap. 1.3; Rennen über 55 Runden · Glenhaven Ring · Automobilclub Salzpass, FBM Racing (je Sommer gesetzt) · mit Sadie Redmond · Rennkalender, Kap. 1
 - 2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest · Marktplatz · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - 4. Samstag im September, 14 Uhr — Jahreshauptübung · wechselndes Objekt · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - 1. Sonntag im Oktober, 10 bis 17 Uhr — Tag der offenen Tür · Hauptwache · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11

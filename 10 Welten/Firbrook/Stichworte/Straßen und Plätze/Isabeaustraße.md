@@ -114,6 +114,8 @@ Grenze zu Gartenfeld, vom Bahnhof an den Betriebshöfen vorbei zur Rennstrecke, 
   - [[Viertelband_Gartenfeld#6 · Verkehr im Viertel]]
   - [[Viertelband_Gartenfeld#8 · Gefahrenabwehr]]
   - [[Viertelband_Gartenfeld#Zu Kirchacker: die Feuerwehr und die Rennstrecke]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#XIII · Fortbewegung]]
 - [[Vorbildband]]
   - [[Vorbildband#4 · Bauwerke]]
 - [[Zahlenregister]]

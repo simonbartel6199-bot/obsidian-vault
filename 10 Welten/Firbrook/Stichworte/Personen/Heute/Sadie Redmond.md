@@ -7,7 +7,7 @@ aliases: ["FB-P-01599"]
 alter: 24
 viertel: []
 organisation: []
-quelle: ["Starterfelder", "Vereinsbuch_Motorsport"]
+quelle: ["Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Sadie Redmond
@@ -25,6 +25,11 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten
 - Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand
 - Gerade sucht sie sich ein neues Ehrenamt
+- Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Sadie Redmond|Kurzprofile Freundeskreis Simon und Esme]]
+- seine Teamkollegin bei FBM Racing ([[Kurzprofile_Freundeskreis_Simon_Esme#Sadie Redmond|Kurzprofile Freundeskreis Simon und Esme]])
+- Seit den Testtagen im Herbst 2026 sitzen die beiden nach der Arbeit über den Daten
+- Sie lacht am lautesten über seine Wortwitze und schreibt ihm Karten von Hand, er antwortet mit Stickern
+- Daraus wird gerade eine Freundschaft
 
 ## Verbunden mit
 - [[Bérénice Fitz-Néel]]
@@ -33,3 +38,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Starterfelder#Kapitel 8 · Firestone GT Series]]
 - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
 - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
+- [[Vollprofil_Simon_Bartel#VII · Freunde]]

@@ -30,6 +30,7 @@ dokumentart: kanon
 | **Strecke** | Glenhaven Ring – Circuit Isabeau Fitz-Néel, **5,8 km**; der Club trägt die Strecke und hält **51 %** der Glenhaven Ring GmbH |
 | **Präsidentin** | **Brynn Duval** (54) |
 | **Rennleiter** | **Vito McGrath** (51), bei allen Rennen des Clubs |
+| **Fahrercoach** | **Simon Bartel** (27), für Formelserie und Cuprennen, seit Oktober 2026 |
 | **Serien des Clubs** | Formelserie, Tourenwagen und Cuprennen mit je drei Läufen im Sommer, die Firestone GT Series mit vier Läufen, ein historisches Rennen, im Winter die Eis- und Schneerennen (Rennkalender) |
 | **Jugend** | rund **30** ab 12 Jahren, Kart auf der Kartbahn im Fahrerlager |
 
@@ -314,6 +315,6 @@ dokumentart: kanon
 
 **Clayton Leblanc (38), Renningenieur der Startnummer 87** — Er hat Fahrzeugtechnik studiert und Jahre bei einem Team der GTWC gearbeitet. Als die Serie 2026 zum letzten Mal am Ring fuhr, blieb er im Tal. Jede Abstimmung schreibt er zusätzlich von Hand in ein Notizbuch, und an der Box rechnet er alles nach, während er zu Hause nie nach Rezept kocht. In der Kartjugend des Clubs leitet er eine Technikgruppe, in der die Kinder lernen, ihre Karts selbst abzustimmen und Daten zu lesen. Er will den Flugschein machen.
 
-**Sadie Redmond (24), Fahrerin, Startnummer 48** — Die Redmonds leben seit Generationen im Tal, ihre Mutter ist eine Fitz-Néel und eine Tante von Bérénice Fitz-Néel. Sadie fährt auf eigene Rechnung und bezahlt ihren Platz im Wagen selbst. Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten. Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand. Gerade sucht sie sich ein neues Ehrenamt.
+**Sadie Redmond (24), Fahrerin, Startnummer 48** — Die Redmonds leben seit Generationen im Tal, ihre Mutter ist eine Fitz-Néel und eine Tante von Bérénice Fitz-Néel. Sadie fährt auf eigene Rechnung und bezahlt ihren Platz im Wagen selbst. Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten. Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand. Gerade sucht sie sich ein neues Ehrenamt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Sadie Redmond|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Nuria Verbeke (26), Renningenieurin der Startnummer 48** — Sie hat woanders studiert und dort ihre ersten Berufsjahre verbracht. Zurück ins Tal kam sie, weil ihr Vater Pflege braucht. Bei jeder Abstimmung fragt sie zuerst nach dem Warum. Sie trägt eine Uhr zum Aufziehen und führt ihren Kalender auf Papier. Abends baut sie Modelle von Rennwagen und will darin so gut werden, dass man ihre Modelle vom Vorbild nicht mehr unterscheiden kann.

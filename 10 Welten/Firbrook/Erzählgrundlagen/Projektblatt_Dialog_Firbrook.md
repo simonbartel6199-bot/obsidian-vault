@@ -179,7 +179,7 @@ Untereinander **Du und Vorname**; Spitznamen nach [[Privates_Netz_Firbrook#6 · 
 
 | Figur | Wem gegenüber | Anrede |
 |---|---|---|
-| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | Patienten in der Sprechstunde, in der Rollenden Praxis und auf dem RTW | Sie |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | Patienten auf dem RTW | Sie |
 | [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] | Gäste auf den Bällen und Festen | Sie, mit Titel und Nachnamen |
 
 ---

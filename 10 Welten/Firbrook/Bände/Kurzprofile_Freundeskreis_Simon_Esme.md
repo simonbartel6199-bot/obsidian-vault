@@ -24,6 +24,7 @@ dokumentart: kanon
 | Stella Julien | 26 | Simons letzte Freundin; Bergwacht | knapp |
 | Ivi Janssens | 23 | Esmes Mitspielerin in der zweiten Mannschaft | knapp |
 | Maïka Robin | 26 | Esmes Partnerin im Kindergottesdienst | knapp |
+| Sadie Redmond | 24 | Simons Teamkollegin bei FBM Racing | mittel |
 
 **Zwei Kreise, eine Gemeinde.** Simons Freunde kommen aus der Feuerwehr, vom Ring und aus der Gemeinde, Esmes aus dem Laden, der Halle und dem Kindergottesdienst. Wo sich die Kreise berühren, ist es meistens die Freie evangelische Gemeinde: Cailean kocht mit Simon für den langen Tisch, Maïka hält mit Esme den Kindergottesdienst, und alle vier sitzen sonntags um halb elf in der weißen Kirche am Steinarplatz.
 
@@ -461,3 +462,50 @@ Für Esme ist Maïka die Partnerin am Sonntag: Maïka erzählt die Geschichte, E
 - Spielt die Ukulele nicht besonders gut und sagt, den Kindern falle das nicht auf.
 - Schickt Esme sonntags um neun eine Sprachnachricht in der Stimme der Figur, um die es heute geht.
 - Hat auf dem Handy einen Ordner „Esme sagt“ mit Fotos von Esmes Deko-Skizzen, zurück bis zum ersten Sonntag.
+
+---
+
+## Sadie Redmond
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 24 (geboren 2002) |
+| **Wohnort** | das große Haus der Familie Redmond, Klosterbrunn |
+| **Zuordnung** | Simons Teamkollegin bei FBM Racing |
+| **Beruf** | verwaltet mit ihrer Mutter den Besitz der Familie; Imkerin; Rennfahrerin auf eigene Rechnung |
+| **Körpergröße** | 1,69 m |
+| **Beziehungsstatus** | Single |
+| **Zugehörigkeiten** | FBM Racing, Startnummer 48; Automobilclub Salzpass |
+
+### II · Erscheinung und Auftreten
+
+Sadie ist 1,69 m groß. Ihr Oberkörper ist annähernd rechteckig geformt, Schultern und Brustkorb sind etwa gleich breit. Die Brüste sind groß und rund, mit sehr weichem Gewebe, in natürlicher, hängender Form, mit deutlicher Projektion nach vorne, geringer Ausladung zu den Seiten und weichen Übergängen zum Brustkorb. Die Taille ist gerade und nur leicht definiert, die Hüfte breiter. Das Gesäß ist groß und weich, mit deutlichem Volumen, mit seitlicher Ausladung, die von vorne und hinten klar sichtbar ist, und deutlicher Projektion nach hinten. Das Gewebe ist sehr weich, mit natürlichen Hautfalten und weichen Konturen, die Gesäßfalte auffällig ausgeprägt und die Gesäßspalte breit und vertikal, natürlich geformt, ohne sportlich straffe Erscheinung. Ihre Konturen sind weich und feminin, mit fließenden Übergängen von der Hüfte über die Oberschenkel bis zu den Waden. Die Beine sind proportional, ungefähr so lang wie der Oberkörper. Das Gesicht hat weiche Züge mit fließenden Übergängen, die Augen sind dunkelbraun, Nase und Wangen voller Sommersprossen. Die Haut ist sonnengebräunt, mit natürlicher Struktur und vielen unterschiedlich großen Muttermalen über den ganzen Körper. Insgesamt wirkt sie natürlich, weich und harmonisch proportioniert, weniger durch scharfe Linien als durch sanfte Übergänge geprägt. Ihr Haar ist lang, von Natur aus gewellt und haselnussbraun mit Karamellsträhnen *(veränderlich)*. Sie trägt es halb offen, die Seiten zurückgedreht und hinten zusammengesteckt, darunter lange, weiche Wellen; oder romantisch hochgesteckt aus Locken und Schlaufen, mit Ziernadeln und einzelnen gelockten Strähnen am Gesicht; oder als hohen, lockigen Dutt mit losen Strähnen an Stirn und Nacken, auch unter dem Helm.
+
+Im Alltag trägt sie figurbetonte Strickkleider oder hoch geschnittene, enge Jeans mit einem kurzen Wildlederblouson und weiße Sneaker. An der Strecke trägt sie den blauen Sunoco-Rennanzug, oben offen und um die Hüfte geknotet, darunter ein enges Shirt. Zuerst hört man sie, bevor man sie sieht: Ihr Lachen kommt laut und von Herzen und geht durch die ganze Box. Sie bewegt sich ohne Eile und redet mit allen gleich, mit dem Mechaniker wie mit dem Sponsor.
+
+### III · Wesen
+
+Sadie ist warm, neugierig und großzügig, ohne es zur Schau zu stellen. Dass ihre Familie Geld hat, weiß im Fahrerlager jeder. Sie redet nicht darüber, sondern bezahlt ihren Platz im Wagen und packt beim Reifenschleppen mit an. Wird es eng, ein Dreher im Test oder eine Runde, die nicht kommt, setzt sie sich mit Nuria Verbeke vor die Daten und hört erst auf, wenn sie verstanden hat, was passiert ist. Ihr Widerspruch: Sie liest Telemetrie wie andere Romane und kann nachts nicht aufhören. Jeden Dank aber schreibt sie mit Füller auf Karten, an Sponsoren, Mechaniker und Streckenposten. Was sie nicht zeigt: Vor dem ersten Rennen 2027 hat sie Respekt, weil sie im Feld die mit der wenigsten Erfahrung im GT3 ist. Sie sucht sich gerade ein neues Ehrenamt und hat noch keins gefunden, das passt.
+
+### IV · Beruf und Alltag
+
+Mit ihrer Mutter verwaltet sie den Besitz der Familie: Wald, verpachtete Höfe und Beteiligungen. Zwei, drei Vormittage in der Woche sitzt sie dafür im Büro im Haus. Am Hang hinter dem Haus stehen ihre Bienenvölker, und im Sommer verkauft sie den Honig auf dem Wochenmarkt. Rennen fährt sie auf eigene Rechnung. Im Herbst und Winter 2026 testet sie mit FBM Racing am Ring, ab Juni 2027 fährt sie die Firestone GT Series ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]], Kapitel 6). Erreichbar ist sie fast immer, nur nicht bei den Bienen und nicht im Wagen.
+
+Im Rennwagen fährt sie rund und geduldig. Sie bremst früher als die meisten und lässt die Bremse lange und weich nachlaufen, nimmt einen weiten Bogen und trägt viel Tempo durch die Kurvenmitte. Ihr Wagen ist auf ein ruhiges Heck abgestimmt, lieber etwas träge vorn als nervös hinten. Weil sie die Reifen schont, ist sie am Ende eines Stints schneller als am Anfang und fährt Runde um Runde fast dieselbe Zeit. Im Zweikampf lässt sie Platz und überholt lieber mit Geduld als mit dem Ellenbogen, oft erst nach dem Boxenstopp. Im Regen ist sie vorsichtig und verliert dort Zeit. Am Funk sagt sie wenig, und wenn, dann zu Nuria: „Copy“ und ein Lachen.
+
+### V · Herkunft und Familie
+
+Sadie ist 2002 in Klosterbrunn geboren und im großen Haus der Redmonds aufgewachsen, in dem bis heute drei Generationen leben: die Großeltern, die Eltern und sie mit ihren Geschwistern. Die Redmonds leben seit Generationen im Tal. Ihre Mutter ist eine Fitz-Néel, eine Tante von Bérénice Fitz-Néel, der Eigentümerin des Kurhotels, und über diese Seite der Familie kommt das Geld. Zum Rennsport kam sie spät: Mit achtzehn fuhr sie die ersten Trackdays am Ring, danach Lehrgänge, 2026 machte sie die Rennlizenz. Die Bienen hat ihr der Großvater gezeigt.
+
+### VI · Rolle im Gefüge
+
+Für Simon ist Sadie die Teamkollegin in der 48, und zwischen den beiden bahnt sich eine Freundschaft an. Seit den ersten Testtagen im Herbst 2026 sitzen sie nach der Arbeit noch über den Daten. Sie fragt, er erklärt mit seinen Vergleichen, und sie lacht über seine Wortwitze am lautesten von allen. Nach dem ersten Test schrieb sie ihm eine Karte von Hand, er antwortete mit einem Sticker, und seitdem geht es so hin und her. Für Siwan Le Corre ist sie die Fahrerin, die ihren Platz bezahlt und trotzdem arbeitet wie eine Angestellte. Mit Nuria Verbeke bildet sie das Paar an der 48, das am längsten in der Box sitzt. Man begegnet ihr in der Halle Am Sägewerk, im Fahrerlager am Ring, auf dem Wochenmarkt am Honigstand und im Kurhotel bei ihrer Cousine. Fehlt sie, fährt die 48 nicht. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]].
+
+### VII · Eigenheiten
+
+- Schreibt jeden Dank mit Füller auf Karten, die sie in Klosterbrunn drucken lässt, mit einer Biene in der Ecke.
+- Lacht so laut, dass man in der Nachbarbox weiß, dass Simon gerade einen Witz gemacht hat.
+- Bringt zu jedem Test ein Glas Honig für die Mechaniker mit.
+- Steckt sich vor dem Einsteigen das Haar neu hoch, immer zweimal.

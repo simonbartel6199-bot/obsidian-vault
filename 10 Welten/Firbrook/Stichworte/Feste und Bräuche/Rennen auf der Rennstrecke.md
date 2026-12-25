@@ -19,14 +19,14 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Gefahren werden Rallye- und Schneerennen auf der vollen Runde.
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
 - Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
+- Zum Rennsport kam sie spät: Mit achtzehn fuhr sie die ersten Trackdays am Ring, danach Lehrgänge, 2026 machte sie die Rennlizenz.
 - Bei den Trackdays auf dem Glenhaven Ring fährt er mit, wenn er einen Platz bekommt.
 - Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.
 - Der Winter mit Schneerennen auf festgewalzter Decke und einer Natureisbahn braucht eigenes Gerät.
 - Bei Trackdays steht ein RTW an der Strecke.
-- Rennen des Clubs: Formelserie, Tourenwagen und Cuprennen mit je drei Läufen, die Firestone GT Series mit vier Läufen, zwei eigenen und zwei im Rahmen von IMSA und IGTC, dazu ein historisches Rennen; als Rahmenserie stehen die Wagen der Firestone GT Series im Fahrerlager; Rennleiter ist Vito McGrath.
 
 ## Verbunden mit
-- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton]] · [[Mea Mathieu]] · [[Gaëtan Renaud]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]] · [[Vito McGrath]]
+- [[Rennstrecke mit ihren Bauten (Tal)]] · [[Enid Breton]] · [[Mea Mathieu]] · [[Gaëtan Renaud]] · [[Jaro Proulx]] · [[Weihnachtsmarkt im Fahrerlager]] · [[Glenhaven Ring GmbH]]
 
 ## Fundstellen
 - [[Terminregister]]
@@ -47,6 +47,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Buch_der_kleinen_Vereine#Automobilclub Salzpass]]
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-44 · Rennstrecke mit ihren Bauten · G]]
+- [[Kurzprofile_Freundeskreis_Simon_Esme]]
+  - [[Kurzprofile_Freundeskreis_Simon_Esme#V · Herkunft und Familie]]
 - [[Kurzprofile_Umfeld_Senara_OHalloran]]
   - [[Kurzprofile_Umfeld_Senara_OHalloran#IV · Beruf und Alltag]]
 - [[Motorsportchronik_Firbrook]]
@@ -66,6 +68,12 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Ortsband_Glenhaven#7 · Menschen]]
 - [[Ortsband_Neelville]]
   - [[Ortsband_Neelville#7 · Menschen]]
+- [[Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender#Laufende Termine]]
+- [[Privates_Netz_Firbrook]]
+  - [[Privates_Netz_Firbrook#6 · Spitznamen und Anreden]]
+- [[Privates_Netz_Firbrook_Umfeld]]
+  - [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]
 - [[Rennkalender]]
   - [[Rennkalender#1.1 · Allgemeines]]
   - [[Rennkalender#1.2 · Serien und Klassen]]
@@ -76,6 +84,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Starterfelder#Gliederung]]
   - [[Starterfelder#Kapitel 1 · Rahmen]]
   - [[Starterfelder#Kapitel 2 · Formelserie]]
+- [[Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook#Simon Bartel]]
 - [[Terminkalender]]
   - [[Terminkalender#Januar]]
   - [[Terminkalender#Juni]]
@@ -92,3 +102,8 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Vereinsbuch_Motorsport#2.4 · Écurie De Backer, Saint-Aldric]]
   - [[Vereinsbuch_Motorsport#4.3 · Durand Cup Racing, Fort Bellamy]]
   - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
+- [[Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel#III · Persönlichkeit]]
+  - [[Vollprofil_Simon_Bartel#IV · Beruf]]
+  - [[Vollprofil_Simon_Bartel#IX · Auftreten nach außen]]
+  - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]

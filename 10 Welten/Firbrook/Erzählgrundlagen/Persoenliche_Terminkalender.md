@@ -29,9 +29,7 @@ dokumentart: register
 
 ### Laufende Termine
 
-**Montag bis Donnerstag, 8 bis 12 Uhr, außer vom 24. bis 26.12. — Sprechstunde** · Hausarztpraxis Dr. Valérie Côté, Medizinisches Versorgungszentrum am Aubry-Ring · Praxis Dr. Côté · *formelbasiert* · [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum|Themenband Gesundheitsversorgung, Kap. 3]]
-
-**Montag bis Donnerstag, 14 bis 17 Uhr, außer vom 24. bis 26.12. — Rollende Praxis: montags und donnerstags Glenhaven, dienstags Neelville, mittwochs Candlewick** · auf dem Dorfplatz · Praxis Dr. Côté · *fest* · [[Terminkalender#3 · Glenhaven|Terminkalender, Kap. 3]], [[Terminkalender#4 · Neelville|Kap. 4]], [[Terminkalender#5 · Candlewick|Kap. 5]]; [[Themenband_Gesundheitsversorgung#7 · Die Dörfer und die Rollende Praxis|Themenband Gesundheitsversorgung, Kap. 7]]
+**Dienstag, Donnerstag und Freitag, 8 bis 17 Uhr, außer vom 24. bis 26.12. — Fahrercoach für Formelserie und Cuprennen** · Clubhaus und Strecke, Glenhaven Ring · Automobilclub Salzpass · *formelbasiert* · [[Vollprofil_Simon_Bartel#IV · Beruf|Vollprofil Simon, Kap. IV]]
 
 **Dienstag ab 19:30 Uhr — Übungsabend** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 
@@ -39,7 +37,7 @@ dokumentart: register
 
 **Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover** · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallant · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag|Vollprofil Tristan, Kap. XIV]]
 
-**Freitag, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich** · Rettungswache am Krankenhaus · Malteser Rettungsdienst · *formelbasiert* · [[Organisationsband_Rettungsdienst#4 · Standorte|Organisationsband Rettungsdienst, Kap. 4]]
+**Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich** · Rettungswache am Krankenhaus · Malteser Rettungsdienst · *formelbasiert* · [[Organisationsband_Rettungsdienst#4 · Standorte|Organisationsband Rettungsdienst, Kap. 4]]
 
 **Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
@@ -56,6 +54,15 @@ dokumentart: register
 | 3. Lauf, Saisonfinale | Sa/So 25./26.09.2027 | Sa/So 30.09./01.10.2028 |
 
 Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender#Kapitel 3 · Sommer 2028|Kap. 3]].
+
+**Rennwochenenden der Firestone GT Series, ab 2027 — Zeiten je Wochenende nach dem Rennkalender, Kap. 1.3; Rennen über 55 Runden** · Glenhaven Ring · Automobilclub Salzpass, FBM Racing · *fest* (je Sommer gesetzt) · mit Sadie Redmond · [[Rennkalender#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+| Lauf | Sommer 2027 | Sommer 2028 |
+|---|---|---|
+| 1. Lauf, bei der IMSA | Sa 19.06.2027, 15:45 Uhr | Sa 17.06.2028, 15:45 Uhr |
+| 2. Lauf | So 11.07.2027, 14 Uhr | So 09.07.2028, 14 Uhr |
+| 3. Lauf, bei der IGTC | Sa 21.08.2027, 14 Uhr | Sa 19.08.2028, 14 Uhr |
+| 4. Lauf, Saisonfinale | So 26.09.2027, 14:30 Uhr | So 01.10.2028, 14:30 Uhr |
 
 **2. Wochenende im Juli, Samstag und Sonntag ab 11 Uhr — Feuerwehrfest** · Marktplatz · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr#11 · Kultur und Traditionen|Organisationsband Feuerwehr, Kap. 11]]
 

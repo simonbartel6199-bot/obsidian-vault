@@ -23,7 +23,7 @@ dokumentart: leitfaden
 |---|---|
 | **Datum und Uhrzeit** | der Moment, in dem die Geschichte begonnen wird |
 | **Figur** | [[Vollprofil_Simon_Bartel\|Simon Bartel]] |
-| **Ort** | wo Simon zu dieser Zeit ist: nach seinem Eintrag in den [[Persoenliche_Terminkalender\|Persönlichen Terminkalendern]] und dem Tagesablauf im Vollprofil, Kapitel XIV (Praxis, Wache, zu Hause, Ring) |
+| **Ort** | wo Simon zu dieser Zeit ist: nach seinem Eintrag in den [[Persoenliche_Terminkalender\|Persönlichen Terminkalendern]] und dem Tagesablauf im Vollprofil, Kapitel XIV (Ring, RTW, Wache, zu Hause) |
 | **Tag davor** | aus den Persönlichen Terminkalendern und dem [[Terminkalender]]; gibt es schon Einträge in der [[Chronik_Firbrook\|Chronik]], von dort |
 | **Was als Nächstes ansteht** | die nächsten Termine aus denselben Kalendern |
 | **Stand der Welt** | die Chroniken: was zuletzt passiert ist, die letzten Einsätze, Rennen und Spiele |
@@ -40,7 +40,7 @@ dokumentart: leitfaden
 
 | Figur | Geburtsdatum | Rolle im Tal | Rolle in der Gruppe |
 |---|---|---|---|
-| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | 6. Januar 1999 | Notfallsanitäter in der Praxis Dr. Côté, Feuerwehr, Tourenwagen für Firglen Racing | der Knoten |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] | 6. Januar 1999 | Fahrercoach beim Automobilclub Salzpass, RTW ehrenamtlich, Feuerwehr, Tourenwagen für Firglen Racing und GT3 für FBM Racing | der Knoten |
 | [[Vollprofil_Esme_Bartel\|Esme Bartel]] | 23. August 2002 | Floristin bei Blumen Pendleton, Handball, Kinderkirche | über ihren Bruder dabei |
 | [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] | 14. Mai 2000 | Inhaberin des Café Justine, Kaffeewagen im Fahrerlager | der Treffpunkt |
 | [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] | 17. Mai 1998 | Inhaberin der Boutique Maëlle, Cuprennen für Racing Neelville | am Rand, im Café und am Ring |
@@ -72,9 +72,8 @@ dokumentart: leitfaden
 
 | Figur | Von → nach | Womit | Weg | Zeit |
 |---|---|---|---|---|
-| Simon | Mönchsufer 54 → Versorgungszentrum am Aubry-Ring | Volvo | rund 4,0 km | wenige Minuten |
-| Simon | Praxis → Hauptwache | zu Fuß | rund 150 m | zwei Minuten |
-| Simon | Mönchsufer 54 → Hauptwache, nachts | Volvo | rund 4,0 km | wenige Minuten |
+| Simon | Mönchsufer 54 → Clubhaus am Glenhaven Ring | Charger | rund 6,4 km | eine gute Viertelstunde |
+| Simon | Mönchsufer 54 → Hauptwache, nachts | Charger | rund 4,0 km | wenige Minuten |
 | Simon | abends zum Stadion, in die Arena, zum Eannaplatz | Straßenbahn | | |
 | Simon | an Rennwochenenden an den Ring | Reisemobil | | |
 | Esme | Zunftgasse → Blumen Pendleton | zu Fuß, durch Höfe und Durchgänge, bei Regen und Schnee Straßenbahn | rund 1,2 km | gut eine Viertelstunde |

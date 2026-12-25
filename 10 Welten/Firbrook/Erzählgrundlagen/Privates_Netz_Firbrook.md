@@ -19,7 +19,7 @@ dokumentart: kanon
 
 | Person | ID | Rolle in der Gruppe | Kernmerkmale |
 |---|---|---|---|
-| [[Vollprofil_Simon_Bartel\|Simon Bartel]] (27) | FB-P-00849 | der Knoten: durch Schwester, Schulfreund und Ring mit den meisten verbunden | Notfallsanitäter, Feuerwehr, Tourenwagen; sarkastisch, Wortwitz; Schlagzeug |
+| [[Vollprofil_Simon_Bartel\|Simon Bartel]] (27) | FB-P-00849 | der Knoten: durch Schwester, Schulfreund und Ring mit den meisten verbunden | Fahrercoach am Ring, RTW ehrenamtlich, Feuerwehr, Tourenwagen und GT3; sarkastisch, Wortwitz; Schlagzeug |
 | [[Vollprofil_Esme_Bartel\|Esme Bartel]] (24) | FB-P-01536 | über ihren Bruder dabei; Kundin bei Maëlle | Floristin, Handball, Kinderkirche; laut, herzlich, redet zuerst |
 | [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] (26) | FB-P-01540 | der Treffpunkt: ihr Café und ihr Kaffeewagen sind die Orte, an denen sich die meisten über den Weg laufen | Café Justine, Kaffeewagen im Fahrerlager, Camper; meldet sich zuerst, mit einem Foto |
 | [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] (28) | FB-P-01545 | am Rand, an zwei Orten dabei: im Café und am Ring | Boutique, Cuprennen für Racing Neelville; schnell, offen, flirtet gern |
@@ -193,7 +193,7 @@ Untereinander nennen sich die acht beim Vornamen. Was es darüber hinaus gibt:
 
 | Person | Wie sie genannt wird | Von wem | Wer nicht |
 |---|---|---|---|
-| Simon Bartel | Simon; „Doc“, ironisch, weil er eben kein Arzt ist, und er korrigiert sie jedes Mal; am Ring „die 87 von Firglen Racing“, in den Dörfern „der von der Rollenden Praxis“ | „Doc“ nur Esme; die anderen Namen die Leute am Ring und in den Dörfern | „Doc“ alle außer Esme; wer es versucht, bekommt einen trockenen Satz von Simon |
+| Simon Bartel | Simon; „Doc“, ironisch, weil er eben kein Arzt ist, und er korrigiert sie jedes Mal; am Ring „die 87“ und für die Jungen der Formelserie „der Coach“, in den Dörfern noch „der von der Rollenden Praxis“ | „Doc“ nur Esme; die anderen Namen die Leute am Ring und in den Dörfern | „Doc“ alle außer Esme; wer es versucht, bekommt einen trockenen Satz von Simon |
 | Esme Bartel | Esme; in der Neustadt „die mit den Blumen“ | die Kundschaft und die Nachbarn in der Zunftgasse | |
 | Justine Charbonneau | Justine; im Fahrerlager „die Kaffeefrau“, in Gartenfeld „Didiers Tochter“, im Grand Hôtel „die Kleine von Odile“ | das Fahrerlager, Gartenfeld, das Grand Hôtel | |
 | Maëlle Thibodeau | Maëlle; in Neelville „Christophes Tochter“ oder „die Große von den Thibodeaus“ | Neelville | |
@@ -257,8 +257,8 @@ Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld
 ### Simon und die Praxis
 
 - **„Er ist süß.“** Kayleigh O'Brien erzählt in jeder Pause von „ihm“ und schreibt ihm in jeder freien Minute, mit Herzen und Seufzern; wie er heißt oder aussieht, weiß in der Praxis niemand, und wer fragt, bekommt nur „Er ist süß.“ Kayleigh trägt ihn, Simon, Catalina Madden und Josephine Laurent kennen ihn. Läuft täglich.
-- **„Du darfst messen, aber nicht lenken.“** Dr. Valérie Côté lässt Simon nie ans Steuer der Rollenden Praxis, obwohl er Rennfahrer ist. Sie sagt den Satz, er erträgt ihn; die ganze Praxis kennt ihn. Läuft bei jeder Tour.
-- **Der Handrücken.** Kayleigh O'Brien schreibt Simon die Rückrufe, die er aufschiebt, mit Kugelschreiber auf den Handrücken, damit er sie nicht verlegen kann. Kayleigh macht ihn, Simon hält still; Catalina Madden und Josephine Laurent sehen es jeden Tag. Läuft.
+- **„Du darfst messen, aber nicht lenken.“** Dr. Valérie Côté hat Simon nie ans Steuer der Rollenden Praxis gelassen, obwohl er Rennfahrer ist. Sie sagte den Satz, er ertrug ihn; die ganze Praxis kennt ihn. Lief fünf Jahre lang bei jeder Tour; seit Simon weg ist, ruht er.
+- **Der Handrücken.** Kayleigh O'Brien hat Simon die Rückrufe, die er aufschiebt, mit Kugelschreiber auf den Handrücken geschrieben, damit er sie nicht verlegen kann. Kayleigh machte ihn, Simon hielt still; Catalina Madden und Josephine Laurent sahen es jeden Tag. Ruht, seit Simon weg ist.
 
 ([[Kurzprofile_Praxis_Dr_Cote|Kurzprofile Praxis Dr. Côté]])
 

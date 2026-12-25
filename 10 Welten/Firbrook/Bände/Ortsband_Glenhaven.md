@@ -151,7 +151,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | Café und Restaurant | Dorfplatz (GF DK-05) | Gilles Arsenault (44) |
 | Drei Gasthäuser mit Frühstückspension | Blandovikastraße (GF DK-07) | Fiona Landry (48), Iain Doucet (60), Bryony Mercer (36) |
 | Sportplatz der SG Glenhaven-Candlewick mit Vereinsheim und Taverne Stavrou | vor dem Dorf an der Blandovikastraße | SG: Keren Gauvin (42); Taverne: Xenia Stavrou (48) |
-| Rollende Praxis von Dr. Valérie Côté, mit Simon Bartel (Vollprofil) | montags und donnerstags nachmittags | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker |
+| Rollende Praxis von Dr. Valérie Côté, mit Catalina Madden | montags und donnerstags nachmittags | Dr. Valérie Côté, Hausärztin im Versorgungszentrum Kirchacker |
 
 ### Wer die Einrichtungen führt
 

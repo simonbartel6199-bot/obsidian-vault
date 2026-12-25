@@ -107,7 +107,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 | Isabel Bartel | 75 | Großmutter; Firbrook HK 1968–1989, Nationalspielerin, Meisterin 1989; trug die 87 |
 | Damien Bartel | 56 | Vater; führt Haustechnik Bartel |
 | Monique Bartel, geb. Houde | 54 | Mutter; Pflegefachfrau der Diakoniestation |
-| Simon Bartel | 27 | Bruder; Notfallsanitäter (Vollprofil) |
+| Simon Bartel | 27 | Bruder; Fahrercoach und Rennfahrer (Vollprofil) |
 
 **Was prägt.** Von der Großmutter hat sie den Handball. Schon als Kind stand sie mit ihr in der Halle, und heute spielt sie selbst im Verein, mit der 87. Von der Mutter hat sie den Blick für Menschen, die gerade etwas Schönes brauchen. Vom Vater hat sie die Ansage, dass man Dinge fertig macht, die man anfängt, und vom Bruder den Humor. Dass sie nicht in den Betrieb ging, war nie ein Thema. Die Mutter sagt gern, die Familie habe jetzt jemanden für die Heizung, jemanden für die Notfälle und jemanden für die Blumen.
 

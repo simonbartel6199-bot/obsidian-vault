@@ -38,15 +38,19 @@ dokumentart: kanon
 | **Freunde** | |
 | Simon ↔ Clémence Fournier (28) | kam 2022 zum Fotografieren zur Hauptwache und blieb; mit der Kamera in den Bergen, am Kanal und bei fast jedem großen Rennen an der Strecke; kritisiert die Brennweiten |
 | Simon ↔ Cariad Leone (22) | Teamkollegin bei Firglen Racing; morgens Kaffee aus seinem Reisemobil; teilt die Rennbilder schneller als er selbst |
+| Simon ↔ Sadie Redmond (24) | Teamkollegin bei FBM Racing, die 48; seit den Testtagen im Herbst 2026 abends zusammen über den Daten; sie lacht am lautesten über seine Wortwitze und schreibt ihm Karten von Hand, er antwortet mit Stickern; eine Freundschaft bahnt sich an |
 | Simon ↔ Cole Bobby (30) | sein Renningenieur bei Firglen Racing; vertrauensvolle Zusammenarbeit an der Rennstrecke, trockener Humor; Goose und Maverick, Boxenfunk grundsätzlich auf Englisch |
 | Simon ↔ Cailean Iwanow (28) | aus der Freien evangelischen Gemeinde; kochen am letzten Sonntag im Monat zusammen für den langen Tisch; manchmal mit auf einer Tour im Reisemobil |
 | **Arbeit und Ehrenamt** | |
-| Simon → Dr. Valérie Côté | Praxisinhaberin, MVZ am Aubry-Ring; er ist ihr Notfallsanitäter, nachmittags mit ihr in der Rollenden Praxis |
-| Simon ↔ Kayleigh O'Brien | Empfang der Praxis; erinnert ihn an die Rückrufe, die er aufschiebt |
-| Simon ↔ Catalina Madden | Erstkraft der Praxis; sagt ihm, wo das Material liegt, und trägt ihm mit Kayleigh die Rückrufe nach |
-| Simon ↔ Josephine Laurent | Auszubildende der Praxis; er zeigt ihr, was man im Notfall zuerst tut |
-| Simon → Ngaio Parata | er war ihr Praxisanleiter auf dem RTW der Malteser |
-| Simon ↔ Malteser Rettungsdienst | ehrenamtlich ein Tagdienst in der Woche auf dem RTW, meistens freitags von 7 bis 19 Uhr |
+| Simon → Dr. Valérie Côté | Praxisinhaberin, MVZ am Aubry-Ring; von 2021 bis September 2026 war er ihr Notfallsanitäter, nachmittags mit ihr in der Rollenden Praxis; montags schaut er auf einen Kaffee herein |
+| Simon ↔ Kayleigh O'Brien | Empfang der Praxis; hat ihn fünf Jahre lang an die Rückrufe erinnert, die er aufschiebt; reden montags über das Handballspiel |
+| Simon ↔ Catalina Madden | Erstkraft der Praxis; hat ihm fünf Jahre lang gesagt, wo das Material liegt; fährt seit Oktober 2026 an seiner Stelle auf der Rollenden Praxis |
+| Simon ↔ Josephine Laurent | Auszubildende der Praxis; er hat ihr bis zu seinem Weggang gezeigt, was man im Notfall zuerst tut |
+| Simon ↔ Ngaio Parata | kennen sich von der Hauptwache; sitzen mittwochs manchmal zusammen auf dem RTW der Malteser |
+| Simon ↔ Malteser Rettungsdienst | ehrenamtlich ein Tagdienst in der Woche auf dem RTW, mittwochs von 7 bis 19 Uhr |
+| Simon ↔ Automobilclub Salzpass | seit Oktober 2026 Fahrercoach für Formelserie und Cuprennen, dienstags, donnerstags und freitags am Ring |
+| Simon ↔ Siwan Le Corre (34) | Teamchefin von FBM Racing; hat ihn für 2027 in die 87 geholt |
+| Simon ↔ Clayton Leblanc (38) | sein Renningenieur bei FBM Racing |
 | Simon ↔ die Hauptwache | Brandmeister und Gruppenführer der Freiwilligen Feuerwehr seit 2015 |
 | Simon ↔ die Band der Gemeinde | spielt in der Band der Freien evangelischen Gemeinde unter Florin Karlsson |
 | Simon ↔ Firglen Racing | fährt seit 2022 die 87 in der Tourenwagen-Clubserie am Glenhaven Ring |
@@ -64,7 +68,7 @@ dokumentart: kanon
 | **Familie** | |
 | Esme ↔ Gérald und Isabel Bartel | Großeltern im Pflegeheim; jeden Samstag nach Ladenschluss ein kleiner Strauß, die Großmutter stellt ihn in den Gemeinschaftsraum |
 | Esme ↔ Damien Bartel (56) | Vater; führt Haustechnik Bartel; von ihm die Ansage, dass man fertig macht, was man anfängt |
-| Esme ↔ Monique Bartel (54) | Mutter; sonntagabends fährt Esme meist mit Simon im Volvo zu den Eltern |
+| Esme ↔ Monique Bartel (54) | Mutter; sonntagabends fährt Esme meist mit Simon im Charger zu den Eltern |
 | **Partnerin** | |
 | Esme ↔ Frédérique MacRae (25) | Tätowiererin; hat ihr 2023 das erste Tattoo gestochen; mit ihr geht es seit Jahren hin und her |
 | **Freunde** | |

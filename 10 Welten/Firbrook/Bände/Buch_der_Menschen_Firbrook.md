@@ -941,7 +941,7 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Kira Pendleton (29), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]].
 
-**Simon Bartel (27), Notfallsanitäter** — Vollprofil.
+**Simon Bartel (27), Fahrercoach und Rennfahrer** — Vollprofil.
 
 **Tilda Bramwell (8), Schülerin an der Grundschule Klosterbrunn** — die Tochter von Megan Bramwell, geht in die Klasse von Bethany Crowther und darf im Advent beim Singen auf den Stationen die Kerze tragen. Zählt jeden Hubschrauber, der landet, und hat eine Liste an der Kühlschranktür.
 
@@ -1363,7 +1363,7 @@ Kearney läutet, Pfarrerin Reinhardt predigt, und nach dem Gottesdienst gehen al
 
 **Pascale Robichaud (51), Leiterin des Pflegeheims** — führt das Haus mit rund 80 Plätzen und kennt jeden Bewohner beim Vornamen. Hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht.
 
-**Juliana Baron (43), Empfang des Pflegeheims** — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.
+**Juliana Baron (43), Empfang des Pflegeheims** — sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel montags, was der Großvater in der Woche über die Heizkörper gesagt hat.
 
 **Isabelle Bertrand (50), Apotheke im Versorgungszentrum** — versorgt die Praxen, das Pflegeheim und die halbe Stadt. Kennt die Rezepte ihrer Stammkunden besser als die Ärzte und ruft an, wenn etwas nicht zusammenpasst.
 

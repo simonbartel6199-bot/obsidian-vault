@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - sitzt am Empfang und führt das Besucherbuch
-- Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat
+- Sagt Simon Bartel montags, was der Großvater in der Woche über die Heizkörper gesagt hat
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Simon Bartel]]

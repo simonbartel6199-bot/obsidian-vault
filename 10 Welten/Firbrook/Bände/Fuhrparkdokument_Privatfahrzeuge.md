@@ -23,7 +23,7 @@ dokumentart: kanon
 
 | Fahrzeug | Halterin oder Halter | Art | Baujahr | Hersteller und Typ | L × B × H | Masse | Stellplatz |
 |---|---|---|---|---|---|---|---|
-| Volvo | Simon Bartel | Elektroauto, geleast | 2026 (Modelljahr 2027) | Volvo EX30 P8 AWD | 4,23 × 1,84 × 1,55 m | Leergewicht 1.960 kg, zul. Gesamtmasse 2.335 kg | Mönchsufer 54, Kiesplatz |
+| Charger | Simon Bartel | Sportlimousine, geleast | 2023 | Dodge Charger SRT Hellcat | 5,10 × 1,91 × 1,48 m | Leergewicht rund 2.075 kg | Mönchsufer 54, Kiesplatz |
 | Reisemobil | Simon Bartel | Teilintegriertes Reisemobil, Jahreswagen | 2025 | Dethleffs Globebus Performance 4x4 T 46 auf VW Crafter 4MOTION | 6,85 × 2,20 × 2,88 m | fahrbereit 3.261 kg, zul. Gesamtmasse 3.880 kg | Mönchsufer 54, Kiesplatz |
 | Yaris | Esme Bartel | Hybrid-Kleinwagen, Jahreswagen geleast | 2025 | Toyota Yaris Hybrid 130 GR Sport | 3,94 × 1,70 × 1,50 m | Leergewicht rund 1.180 kg, zul. Gesamtmasse 1.615 kg | Mönchsufer 54, Kiesplatz |
 | Enyaq | Justine Charbonneau | Elektroauto, geleast | 2025 | Škoda Enyaq Coupé 85 | 4,66 × 1,88 × 1,62 m | Leergewicht rund 2.140 kg, zul. Gesamtmasse 2.650 kg | Blandovikastraße 4, Einfahrt; tagsüber vor dem Nordtor |
@@ -45,11 +45,11 @@ dokumentart: kanon
 
 ### Simon Bartel
 
-#### Volvo · Volvo EX30 P8 AWD · 2026 · Mönchsufer 54, Kiesplatz
+#### Charger · Dodge Charger SRT Hellcat · 2023 · Mönchsufer 54, Kiesplatz
 
-- **Antrieb:** zwei Elektromotoren, Allrad, zusammen 315 kW (428 PS) und 543 Nm; Batterie 69 kWh, Reichweite bis 450 km nach WLTP; 0–100 km/h in 3,6 s, Höchstgeschwindigkeit 180 km/h.
-- **Maße und Massen:** 4.233 × 1.838 × 1.550 mm; Wendekreis 11,2 m; Leergewicht 1.960 kg, zul. Gesamtmasse 2.335 kg.
-- **Ausführung:** Core, Crystal White Metallic; geleast.
+- **Antrieb:** 6,2-l-HEMI-V8 mit Kompressor, 527 kW (717 PS) und 881 Nm; TorqueFlite-Achtgang-Automatik, Hinterradantrieb; Verbrauch 19,9 l/100 km kombiniert.
+- **Maße und Massen:** 5.100 × 1.905 × 1.478 mm; Radstand 3.058 mm; Leergewicht rund 2.075 kg; Kofferraum 456 l.
+- **Ausführung:** Weiß, innen Laguna-Leder in Schwarz; adaptive Dämpfung, Competition-Fahrwerk, Brembo-Sechskolbenbremsen vorn, 20-Zoll-Räder in Low-gloss Black, Harman Kardon mit 19 Lautsprechern; seit Oktober 2026 über das Autohaus Webb geleast; gewartet in der Werkstatt von Webb.
 - **Stellplatz:** 3,0 × 5,5 m auf dem Kiesplatz, Wallbox am Holzpfosten.
 
 #### Reisemobil · Dethleffs Globebus Performance 4x4 T 46 · 2025 · Mönchsufer 54, Kiesplatz
@@ -68,7 +68,7 @@ dokumentart: kanon
 - **Antrieb:** 1,5-l-Dreizylinder mit 92 PS und Elektromotor mit 80 PS, Systemleistung 96 kW (130 PS), 185 Nm; stufenlose Automatik, Frontantrieb; 0–100 km/h in 9,2 s, Höchstgeschwindigkeit 175 km/h.
 - **Maße und Massen:** 3.940 × 1.695 × 1.500 mm (mit Spiegeln 1.745 mm breit), Radstand 2.560 mm, Wendekreis 10,4 m; Leergewicht 1.175–1.180 kg, zul. Gesamtmasse 1.615 kg.
 - **Ausführung:** Juniper Blue Metallic, Dach Mysticschwarz; als Jahreswagen geleast.
-- **Stellplatz:** 2,8 × 5,0 m auf dem Kiesplatz, westlich neben dem Volvo.
+- **Stellplatz:** 2,8 × 5,0 m auf dem Kiesplatz, westlich neben dem Charger.
 - **Besonderheiten:** Wie er dort steht, zeigt das Einparkfoto im Familienchat.
 
 ### Justine Charbonneau

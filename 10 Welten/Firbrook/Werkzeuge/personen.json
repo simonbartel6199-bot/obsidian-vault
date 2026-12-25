@@ -6677,7 +6677,7 @@
  {
   "name": "Simon Bartel",
   "alter": 27,
-  "rolle": "Notfallsanitäter",
+  "rolle": "Fahrercoach und Rennfahrer",
   "text": "Vollprofil.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Krankenhaus und Mönchsufer",
@@ -8677,7 +8677,7 @@
   "name": "Juliana Baron",
   "alter": 43,
   "rolle": "Empfang des Pflegeheims",
-  "text": "sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat.",
+  "text": "sitzt am Empfang und führt das Besucherbuch. Sagt Simon Bartel montags, was der Großvater in der Woche über die Heizkörper gesagt hat.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Am Aubry-Ring: Versorgungszentrum und Pflegeheim",
   "kopf": [
@@ -12324,7 +12324,7 @@
   "name": "Simon Bartel",
   "alter": 27,
   "rolle": "Brandmeister",
-  "text": "Gruppenführer · Truppführer · Maschinist, Vorbeugender Brandschutz · ja · montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW",
+  "text": "Gruppenführer · Truppführer · Maschinist, Vorbeugender Brandschutz · ja · dienstags, donnerstags und freitags tagsüber als Coach am Ring, mittwochs Tagdienst auf dem RTW",
   "band": "Organisationsband_Feuerwehr",
   "abschnitt": "Hauptwache · harter Kern",
   "kopf": [
@@ -20867,7 +20867,7 @@
    "Privates Netz Firbrook · Umfeld",
    "10 · Querverbindungen"
   ],
-  "zeile": 221,
+  "zeile": 225,
   "art": "zelle"
  },
  {
@@ -20881,7 +20881,7 @@
    "Privates Netz Firbrook · Umfeld",
    "10 · Querverbindungen"
   ],
-  "zeile": 222,
+  "zeile": 226,
   "art": "zelle"
  },
  {
@@ -20895,7 +20895,7 @@
    "Privates Netz Firbrook · Umfeld",
    "10 · Querverbindungen"
   ],
-  "zeile": 223,
+  "zeile": 227,
   "art": "zelle"
  },
  {
@@ -20909,7 +20909,7 @@
    "Privates Netz Firbrook · Umfeld",
    "10 · Querverbindungen"
   ],
-  "zeile": 224,
+  "zeile": 228,
   "art": "zelle"
  },
  {
@@ -20923,7 +20923,7 @@
    "Privates Netz Firbrook · Umfeld",
    "10 · Querverbindungen"
   ],
-  "zeile": 225,
+  "zeile": 229,
   "art": "zelle"
  },
  {
@@ -31250,6 +31250,20 @@
   "art": "zelle"
  },
  {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Fahrercoach",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "Kapitel 1 · Steckbrief",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 1 · Steckbrief"
+  ],
+  "zeile": 33,
+  "art": "zelle"
+ },
+ {
   "name": "Maite Guyot",
   "alter": 42,
   "rolle": "Teamchefin",
@@ -31261,7 +31275,7 @@
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
-  "zeile": 54,
+  "zeile": 55,
   "art": "zelle"
  },
  {
@@ -31276,7 +31290,7 @@
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
-  "zeile": 55,
+  "zeile": 56,
   "art": "zelle"
  },
  {
@@ -31291,7 +31305,7 @@
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
-  "zeile": 55,
+  "zeile": 56,
   "art": "zelle"
  },
  {
@@ -31306,7 +31320,7 @@
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
-  "zeile": 57,
+  "zeile": 58,
   "art": "prosa"
  },
  {
@@ -31321,7 +31335,7 @@
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
-  "zeile": 59,
+  "zeile": 60,
   "art": "prosa"
  },
  {
@@ -31336,7 +31350,7 @@
    "Kapitel 2 · Formelserie",
    "2.2 · Nachwuchsteam des Automobilclubs Salzpass, Glenhaven"
   ],
-  "zeile": 61,
+  "zeile": 62,
   "art": "prosa"
  },
  {
@@ -31351,7 +31365,7 @@
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
-  "zeile": 70,
+  "zeile": 71,
   "art": "zelle"
  },
  {
@@ -31366,7 +31380,7 @@
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
-  "zeile": 71,
+  "zeile": 72,
   "art": "zelle"
  },
  {
@@ -31381,7 +31395,7 @@
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
-  "zeile": 71,
+  "zeile": 72,
   "art": "zelle"
  },
  {
@@ -31396,7 +31410,7 @@
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
-  "zeile": 73,
+  "zeile": 74,
   "art": "prosa"
  },
  {
@@ -31411,7 +31425,7 @@
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
-  "zeile": 75,
+  "zeile": 76,
   "art": "prosa"
  },
  {
@@ -31426,7 +31440,7 @@
    "Kapitel 2 · Formelserie",
    "2.3 · Takahashi Motorsport, Halbrook"
   ],
-  "zeile": 77,
+  "zeile": 78,
   "art": "prosa"
  },
  {
@@ -31441,7 +31455,7 @@
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
-  "zeile": 86,
+  "zeile": 87,
   "art": "zelle"
  },
  {
@@ -31456,7 +31470,7 @@
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
-  "zeile": 87,
+  "zeile": 88,
   "art": "zelle"
  },
  {
@@ -31471,7 +31485,7 @@
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
-  "zeile": 87,
+  "zeile": 88,
   "art": "zelle"
  },
  {
@@ -31486,7 +31500,7 @@
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
-  "zeile": 89,
+  "zeile": 90,
   "art": "prosa"
  },
  {
@@ -31501,7 +31515,7 @@
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
-  "zeile": 91,
+  "zeile": 92,
   "art": "prosa"
  },
  {
@@ -31516,7 +31530,7 @@
    "Kapitel 2 · Formelserie",
    "2.4 · Écurie De Backer, Saint-Aldric"
   ],
-  "zeile": 93,
+  "zeile": 94,
   "art": "prosa"
  },
  {
@@ -31531,7 +31545,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 113,
+  "zeile": 114,
   "art": "zelle"
  },
  {
@@ -31546,7 +31560,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 114,
+  "zeile": 115,
   "art": "zelle"
  },
  {
@@ -31561,7 +31575,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 114,
+  "zeile": 115,
   "art": "zelle"
  },
  {
@@ -31576,7 +31590,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 115,
+  "zeile": 116,
   "art": "zelle"
  },
  {
@@ -31591,7 +31605,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 117,
+  "zeile": 118,
   "art": "prosa"
  },
  {
@@ -31606,7 +31620,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 119,
+  "zeile": 120,
   "art": "prosa"
  },
  {
@@ -31621,7 +31635,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 121,
+  "zeile": 122,
   "art": "prosa"
  },
  {
@@ -31636,7 +31650,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 123,
+  "zeile": 124,
   "art": "prosa"
  },
  {
@@ -31651,7 +31665,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 132,
+  "zeile": 133,
   "art": "zelle"
  },
  {
@@ -31666,7 +31680,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 133,
+  "zeile": 134,
   "art": "zelle"
  },
  {
@@ -31681,7 +31695,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 133,
+  "zeile": 134,
   "art": "zelle"
  },
  {
@@ -31696,7 +31710,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 135,
+  "zeile": 136,
   "art": "prosa"
  },
  {
@@ -31711,7 +31725,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 137,
+  "zeile": 138,
   "art": "prosa"
  },
  {
@@ -31726,7 +31740,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 139,
+  "zeile": 140,
   "art": "prosa"
  },
  {
@@ -31741,7 +31755,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 148,
+  "zeile": 149,
   "art": "zelle"
  },
  {
@@ -31756,7 +31770,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 149,
+  "zeile": 150,
   "art": "zelle"
  },
  {
@@ -31771,7 +31785,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 149,
+  "zeile": 150,
   "art": "zelle"
  },
  {
@@ -31786,7 +31800,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 151,
+  "zeile": 152,
   "art": "prosa"
  },
  {
@@ -31801,7 +31815,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 153,
+  "zeile": 154,
   "art": "prosa"
  },
  {
@@ -31816,7 +31830,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 155,
+  "zeile": 156,
   "art": "prosa"
  },
  {
@@ -31831,7 +31845,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 176,
+  "zeile": 177,
   "art": "zelle"
  },
  {
@@ -31846,7 +31860,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 177,
+  "zeile": 178,
   "art": "zelle"
  },
  {
@@ -31861,7 +31875,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 177,
+  "zeile": 178,
   "art": "zelle"
  },
  {
@@ -31876,7 +31890,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 179,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -31891,7 +31905,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 181,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -31906,7 +31920,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 183,
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -31921,7 +31935,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 193,
+  "zeile": 194,
   "art": "zelle"
  },
  {
@@ -31936,7 +31950,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 194,
+  "zeile": 195,
   "art": "zelle"
  },
  {
@@ -31951,7 +31965,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 194,
+  "zeile": 195,
   "art": "zelle"
  },
  {
@@ -31966,7 +31980,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 196,
+  "zeile": 197,
   "art": "prosa"
  },
  {
@@ -31981,7 +31995,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 198,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -31996,7 +32010,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 200,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -32011,7 +32025,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 210,
+  "zeile": 211,
   "art": "zelle"
  },
  {
@@ -32026,7 +32040,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 211,
+  "zeile": 212,
   "art": "zelle"
  },
  {
@@ -32041,7 +32055,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 211,
+  "zeile": 212,
   "art": "zelle"
  },
  {
@@ -32056,7 +32070,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 213,
+  "zeile": 214,
   "art": "prosa"
  },
  {
@@ -32071,7 +32085,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 215,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -32086,7 +32100,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 217,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -32101,7 +32115,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 238,
+  "zeile": 239,
   "art": "zelle"
  },
  {
@@ -32116,7 +32130,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 239,
+  "zeile": 240,
   "art": "zelle"
  },
  {
@@ -32131,7 +32145,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 239,
+  "zeile": 240,
   "art": "zelle"
  },
  {
@@ -32146,7 +32160,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 241,
+  "zeile": 242,
   "art": "prosa"
  },
  {
@@ -32161,7 +32175,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 243,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -32176,7 +32190,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 245,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -32191,7 +32205,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 255,
+  "zeile": 256,
   "art": "zelle"
  },
  {
@@ -32206,7 +32220,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 256,
+  "zeile": 257,
   "art": "zelle"
  },
  {
@@ -32221,7 +32235,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 256,
+  "zeile": 257,
   "art": "zelle"
  },
  {
@@ -32236,7 +32250,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 258,
+  "zeile": 259,
   "art": "prosa"
  },
  {
@@ -32251,7 +32265,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 260,
+  "zeile": 261,
   "art": "prosa"
  },
  {
@@ -32266,7 +32280,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 262,
+  "zeile": 263,
   "art": "prosa"
  },
  {
@@ -32281,7 +32295,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 272,
+  "zeile": 273,
   "art": "zelle"
  },
  {
@@ -32296,7 +32310,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 273,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -32311,7 +32325,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 273,
+  "zeile": 274,
   "art": "zelle"
  },
  {
@@ -32326,7 +32340,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 275,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -32341,7 +32355,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 277,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -32356,7 +32370,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 279,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -32371,7 +32385,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 306,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -32386,7 +32400,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -32401,7 +32415,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -32416,7 +32430,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 308,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -32431,7 +32445,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 309,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -32446,7 +32460,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 311,
+  "zeile": 312,
   "art": "prosa"
  },
  {
@@ -32461,7 +32475,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 313,
+  "zeile": 314,
   "art": "prosa"
  },
  {
@@ -32476,14 +32490,14 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 315,
+  "zeile": 316,
   "art": "prosa"
  },
  {
   "name": "Sadie Redmond",
   "alter": 24,
   "rolle": "Fahrerin, Startnummer 48",
-  "text": "Die Redmonds leben seit Generationen im Tal, ihre Mutter ist eine Fitz-Néel und eine Tante von Bérénice Fitz-Néel. Sadie fährt auf eigene Rechnung und bezahlt ihren Platz im Wagen selbst. Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten. Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand. Gerade sucht sie sich ein neues Ehrenamt.",
+  "text": "Die Redmonds leben seit Generationen im Tal, ihre Mutter ist eine Fitz-Néel und eine Tante von Bérénice Fitz-Néel. Sadie fährt auf eigene Rechnung und bezahlt ihren Platz im Wagen selbst. Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten. Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand. Gerade sucht sie sich ein neues Ehrenamt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Sadie Redmond|Kurzprofile Freundeskreis Simon und Esme]].",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "6.2 · FBM Racing, Firbrook",
   "kopf": [
@@ -32491,7 +32505,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 317,
+  "zeile": 318,
   "art": "prosa"
  },
  {
@@ -32506,7 +32520,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 319,
+  "zeile": 320,
   "art": "prosa"
  },
  {
@@ -38638,7 +38652,7 @@
    "Vollprofil Simon Bartel",
    "VII · Freunde"
   ],
-  "zeile": 117,
+  "zeile": 121,
   "art": "prosa"
  },
  {
@@ -38652,7 +38666,7 @@
    "Vollprofil Simon Bartel",
    "VII · Freunde"
   ],
-  "zeile": 118,
+  "zeile": 122,
   "art": "prosa"
  },
  {
@@ -38666,7 +38680,7 @@
    "Vollprofil Simon Bartel",
    "VII · Freunde"
   ],
-  "zeile": 119,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -38680,7 +38694,21 @@
    "Vollprofil Simon Bartel",
    "VII · Freunde"
   ],
-  "zeile": 120,
+  "zeile": 124,
+  "art": "prosa"
+ },
+ {
+  "name": "Sadie Redmond",
+  "alter": 24,
+  "rolle": "",
+  "text": "seine Teamkollegin bei FBM Racing ([[Kurzprofile_Freundeskreis_Simon_Esme#Sadie Redmond|Kurzprofile Freundeskreis Simon und Esme]]). Seit den Testtagen im Herbst 2026 sitzen die beiden nach der Arbeit über den Daten. Sie lacht am lautesten über seine Wortwitze und schreibt ihm Karten von Hand, er antwortet mit Stickern. Daraus wird gerade eine Freundschaft.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 125,
   "art": "prosa"
  },
  {

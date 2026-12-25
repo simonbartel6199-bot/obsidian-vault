@@ -46,5 +46,6 @@ Gipfel · Westen, ca. 2.715 m
   - [[Themenband_Land_Alm_und_Forstwirtschaft#8 · Vom Auftrieb bis zum Abtrieb]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Simon_Bartel#XIV · Typischer Alltag]]
 - [[Zahlenregister]]
   - [[Zahlenregister#8 · Land-, Alm- und Forstwirtschaft]]

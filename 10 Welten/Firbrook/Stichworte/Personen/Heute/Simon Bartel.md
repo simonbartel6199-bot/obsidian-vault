@@ -15,7 +15,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-27 Jahre · Notfallsanitäter · Brandmeister · Gruppenführer. Seit 2015 dabei, 11 Jahre, mit 16 in die Einsatzabteilung, Stufe 1, AL·EX 015 · Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz · Fahrer · Fahrer, Startnummer 87 · Krankenhaus und Mönchsufer · Klosterbrunn, Freiwillige Feuerwehr der Stadt
+27 Jahre · Fahrercoach und Rennfahrer · Brandmeister · Gruppenführer. Seit 2015 dabei, 11 Jahre, mit 16 in die Einsatzabteilung, Stufe 1, AL·EX 015 · Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz · Fahrercoach · Fahrer · Fahrer, Startnummer 87 · Krankenhaus und Mönchsufer · Klosterbrunn, Freiwillige Feuerwehr der Stadt
 
 ## Stichworte
 - Vollprofil
@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Truppführer
 - Maschinist, Vorbeugender Brandschutz
 - ja
-- montags bis donnerstags nachmittags mit der Rollenden Praxis in den Dörfern, freitags Tagdienst auf dem RTW
+- dienstags, donnerstags und freitags tagsüber als Coach am Ring, mittwochs Tagdienst auf dem RTW
 - Alles Weitere im Vollprofil
 - fährt den Audi RS 3 LMS TCR „Tomcat“; siehe Vollprofil Simon Bartel
 - fährt die weiße Valvoline-Corvette, 2027 seine erste GT3-Saison; daneben weiter Tourenwagen bei Firglen Racing; siehe Vollprofil Simon Bartel
@@ -39,6 +39,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Buch_der_Menschen_Firbrook#Krankenhaus und Mönchsufer]]
 - [[Organisationsband_Feuerwehr#Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr#Gruppenführerinnen und Gruppenführer]]
+- [[Vereinsbuch_Motorsport#Kapitel 1 · Steckbrief]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]

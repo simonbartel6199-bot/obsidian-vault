@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Kurzprofile Praxis Dr. Côté
 
-**Zweck:** die Kurzprofile der Menschen in der Hausarztpraxis von Dr. Valérie Côté im Medizinischen Versorgungszentrum am Aubry-Ring, mit denen Simon Bartel jeden Tag arbeitet: die Ärztin, die Erstkraft, der Empfang und die Auszubildende.
+**Zweck:** die Kurzprofile der Menschen in der Hausarztpraxis von Dr. Valérie Côté im Medizinischen Versorgungszentrum am Aubry-Ring, mit denen Simon Bartel bis September 2026 gearbeitet hat: die Ärztin, die Erstkraft, der Empfang und die Auszubildende.
 
 **Es regelt nicht:** Simon Bartel selbst ([[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]], [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]]), das Versorgungszentrum, die Rollende Praxis und die Versorgung der Dörfer ([[Themenband_Gesundheitsversorgung|Themenband Gesundheitsversorgung]]).
 
@@ -15,12 +15,12 @@ dokumentart: kanon
 
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
-| Dr. Valérie Côté | 48 | Hausärztin; Simons Chefin | voll |
+| Dr. Valérie Côté | 48 | Hausärztin; Simons frühere Chefin | voll |
 | Catalina Madden | 35 | Medizinische Fachangestellte, Erstkraft der Praxis | mittel |
 | Kayleigh O'Brien | 29 | Medizinische Fachangestellte am Empfang | mittel |
 | Josephine Laurent | 19 | Auszubildende zur Medizinischen Fachangestellten | mittel |
 
-**Eine junge Praxis.** Außer der Ärztin ist niemand über vierzig: Catalina 35, Kayleigh 29, Simon 27, Josephine 19. Vormittags von acht bis zwölf ist Sprechstunde, und alle sind da. Nachmittags fährt Dr. Côté mit Simon in der Rollenden Praxis in eines der Dörfer, und in der Praxis halten Catalina, Kayleigh und Josephine Telefon, Labor und Abrechnung.
+**Eine junge Praxis.** Außer der Ärztin ist niemand über vierzig: Catalina 35, Kayleigh 29, Josephine 19; bis September 2026 war Simon mit 27 dabei. Vormittags von acht bis zwölf ist Sprechstunde, und alle sind da. Nachmittags fährt Dr. Côté mit Catalina in der Rollenden Praxis in eines der Dörfer, und in der Praxis halten Kayleigh und Josephine Telefon, Labor und Abrechnung.
 
 ---
 
@@ -32,7 +32,7 @@ dokumentart: kanon
 |---|---|
 | **Alter** | 48 (geboren 16. August 1978) |
 | **Wohnort** | Fachwerkhaus in Kirchacker, wenige Minuten zu Fuß vom Versorgungszentrum |
-| **Zuordnung** | Simons Chefin; Inhaberin der Praxis und der Rollenden Praxis |
+| **Zuordnung** | Simons frühere Chefin; Inhaberin der Praxis und der Rollenden Praxis |
 | **Beruf** | Fachärztin für Allgemeinmedizin, Hausärztin im Medizinischen Versorgungszentrum am Aubry-Ring |
 | **Körpergröße** | 1,67 m |
 | **Beziehungsstatus** | verheiratet mit Hélène Tétreault; eine Tochter, 15 |
@@ -54,17 +54,17 @@ Valérie ist eine Ärztin, die zu den Leuten fährt. Ihr Grundzug ist eine ruhig
 
 Wird es eng, ein Notfall im vollen Wartezimmer, ein Kind mit Fieberkrampf auf dem Dorfplatz von Glenhaven, wird sie noch leiser und noch langsamer im Sprechen, und genau das macht den Raum ruhig. Sie gibt kurze, klare Anweisungen, verteilt die Arbeit, und erst wenn alles vorbei ist, merkt man ihr an, dass ihre Hände kalt geworden sind. Sie weiß, was sie nicht kann, und ruft dann an, im Krankenhaus, bei Isabelle Bertrand, bei Armin Gips nebenan, ohne sich dafür zu entschuldigen.
 
-Ihr Widerspruch: Sie ist die geduldigste Zuhörerin der Stadt und die ungeduldigste Autofahrerin des Tals. Wer sie auf der Passstraße nach Candlewick überholen will, muss früh aufstehen, und Simon, der Rennen fährt, lässt sie trotzdem nicht ans Steuer. Mit Formularen, Kassen und Abrechnungsziffern hat sie keine Geduld; das überlässt sie Catalina und sagt es offen.
+Ihr Widerspruch: Sie ist die geduldigste Zuhörerin der Stadt und die ungeduldigste Autofahrerin des Tals. Wer sie auf der Passstraße nach Candlewick überholen will, muss früh aufstehen, und Simon, der Rennen fährt, hat sie in fünf Jahren kein einziges Mal ans Steuer gelassen. Mit Formularen, Kassen und Abrechnungsziffern hat sie keine Geduld; das überlässt sie Catalina und sagt es offen.
 
-Sie hat Humor, trocken und leise, und sie lacht über sich selbst eher als über andere. Sie ist großzügig mit Zeit und Lob und streng mit Schlamperei: Wer eine Blutprobe falsch beschriftet, bekommt keinen Vortrag, sondern einen Blick, und der reicht. Stirbt jemand, den sie lange begleitet hat, geht sie zur Beerdigung, setzt sich in die letzte Reihe und geht vor dem Kaffee wieder; darüber spricht sie nicht, aber Simon weiß, dass es an solchen Nachmittagen keine Zitronenbonbons gibt.
+Sie hat Humor, trocken und leise, und sie lacht über sich selbst eher als über andere. Sie ist großzügig mit Zeit und Lob und streng mit Schlamperei: Wer eine Blutprobe falsch beschriftet, bekommt keinen Vortrag, sondern einen Blick, und der reicht. Stirbt jemand, den sie lange begleitet hat, geht sie zur Beerdigung, setzt sich in die letzte Reihe und geht vor dem Kaffee wieder; darüber spricht sie nicht, aber Simon wusste, und Catalina weiß inzwischen, dass es an solchen Nachmittagen keine Zitronenbonbons gibt.
 
-Was sie nicht zeigt: dass sie Simon nicht nur wegen der Notfälle eingestellt hat, sondern weil sie jemanden braucht, mit dem die Rollende Praxis weiterfährt, wenn sie einmal ausfällt. Und dass sie die Abende, an denen sie aus Candlewick zurückkommt und das Licht im eigenen Küchenfenster sieht, für das Beste an ihrem Beruf hält.
+Was sie nicht zeigt: dass sie Simon damals nicht nur wegen der Notfälle eingestellt hat, sondern weil sie jemanden brauchte, mit dem die Rollende Praxis weiterfährt, wenn sie einmal ausfällt. Und dass sie die Abende, an denen sie aus Candlewick zurückkommt und das Licht im eigenen Küchenfenster sieht, für das Beste an ihrem Beruf hält.
 
 ### IV · Beruf und Alltag
 
 Valérie ist Fachärztin für Allgemeinmedizin. Nach dem Abitur an den MacCorquodale-Schulen studierte sie außerhalb des Tals Medizin, machte dort die ersten Jahre der Weiterbildung und kam 2008 zurück, in die Innere Medizin und die Notaufnahme des Krankenhauses in Klosterbrunn. 2012 eröffnete sie ihre eigene Praxis, die erste links im Versorgungszentrum am Aubry-Ring in Kirchacker; die Räume mietet sie vom Versorgungszentrum ([[Themenband_Gesundheitsversorgung|Themenband Gesundheitsversorgung]]). 2016 kaufte sie das Fahrzeug für die Rollende Praxis und baute es mit Sprechzimmer, Liege, Labor für das Nötigste und Kühlschrank aus.
 
-Ihr Tag: Um halb acht ist sie in der Praxis, von acht bis zwölf Sprechstunde, mittags eine halbe Stunde am Schreibtisch mit Brot und Briefen. Am Nachmittag, von zwei bis gegen fünf, fährt sie mit der Rollenden Praxis in ein Dorf: montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, montags bis donnerstags mit Simon, freitags allein. Donnerstags macht sie vor der Sprechstunde die Visite im Pflegeheim, dem Haus am Eannaplatz. Rezepte gehen an die Apotheke im Versorgungszentrum.
+Ihr Tag: Um halb acht ist sie in der Praxis, von acht bis zwölf Sprechstunde, mittags eine halbe Stunde am Schreibtisch mit Brot und Briefen. Am Nachmittag, von zwei bis gegen fünf, fährt sie mit der Rollenden Praxis in ein Dorf: montags und donnerstags Glenhaven, dienstags und freitags Neelville, mittwochs Candlewick, montags bis donnerstags mit Catalina Madden, freitags allein. Donnerstags macht sie vor der Sprechstunde die Visite im Pflegeheim, dem Haus am Eannaplatz. Rezepte gehen an die Apotheke im Versorgungszentrum.
 
 Erreichbar ist sie in der Sprechstunde über den Empfang, nachmittags über das Telefon der Rollenden Praxis, abends nicht; für Notfälle in der Nacht gibt es den Rettungsdienst, und sie besteht darauf. Am Wochenende und an Heiligabend hat die Praxis zu. Einmal im Quartal steht die Rollende Praxis einen Nachmittag in der Werkstatt; dann fährt sie mit dem eigenen Auto ins Dorf und packt das Nötigste in zwei Taschen.
 
@@ -76,22 +76,22 @@ Verheiratet ist sie mit Hélène Tétreault, Restauratorin, die in den Kirchen d
 
 ### VI · Rolle im Gefüge
 
-Valérie ist Simons Chefin und die Ärztin, die ihn aus dem Schichtdienst des Rettungsdienstes in die Praxis geholt hat. Sie traut ihm die Notfälle im Wartezimmer zu, damit sie weiter Sprechstunde halten kann, und nachmittags ist sie mit ihm unterwegs, auf der Fahrt hinaus, auf dem Dorfplatz und auf der Fahrt zurück; in diesen drei Stunden reden sie mehr miteinander als die meisten Kollegen in einem Jahr. Am Steuer sitzt immer sie.
+Valérie war fünf Jahre lang Simons Chefin; sie hat ihn 2021 direkt nach der Ausbildung in die Praxis geholt. Sie traute ihm die Notfälle im Wartezimmer zu, damit sie weiter Sprechstunde halten konnte, und nachmittags war sie mit ihm unterwegs, auf der Fahrt hinaus, auf dem Dorfplatz und auf der Fahrt zurück; in diesen drei Stunden redeten sie mehr miteinander als die meisten Kollegen in einem Jahr. Am Steuer saß immer sie. Seit Oktober 2026 fährt Catalina mit, und Simon schaut montags, wenn er bei den Großeltern ist, auf einen Kaffee herein.
 
 Über die Visite im Haus am Eannaplatz ist sie auch die Ärztin von Simons Großeltern Gérald und Isabel Bartel, und sie erzählt ihm nichts darüber, was die beiden ihm nicht selbst erzählen. Für Catalina Madden ist sie die Chefin, die ihr die Praxis anvertraut; für Kayleigh O'Brien die Ärztin, die sie an den Montagen nach dem Handball zuerst nach den blauen Flecken fragt; für Josephine Laurent die Ausbilderin.
 
 Mit Isabelle Bertrand in der Apotheke arbeitet sie Hand in Hand: Sie schreibt die Rezepte, Bertrand prüft sie und ruft an, wenn etwas nicht zusammenpasst. Mit Pascale Robichaud bespricht sie donnerstags das Heim, mit Armin Gips nebenan, wer zu ihm muss. In Candlewick bringt Amaury Dunbar im Winter mit dem Schneemobil die Medikamente hinauf, die sie verschrieben hat.
 
-Mit den Besatzungen der Notfall-Krankentransportwagen in den Dörfern spricht sie sich ab, wer am Nachmittag wen gesehen hat, und sie ruft lieber einmal zu oft beim Rettungsdienst an als einmal zu wenig; seit Simon dabei ist, ruft meistens er an. Man begegnet ihr in der Praxis, auf den Dorfplätzen von Glenhaven, Neelville und Candlewick, auf der Passstraße hinter dem Steuer und donnerstags früh im Pflegeheim. Sie weiß, wer im Tal welche Krankheit hat, wer allein lebt und wer im Winter nicht mehr hinunterkommt; sie weiß auch, wessen Enkel gerade das Abitur macht, und welche Familie im Herbst nicht mehr bezahlen kann, was die Kasse nicht zahlt. Fehlt sie, haben die Dörfer keine Ärztin mehr, die zu ihnen kommt, und die Älteren in Kirchacker niemanden, der zuerst nach den Enkeln fragt. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
+Mit den Besatzungen der Notfall-Krankentransportwagen in den Dörfern spricht sie sich ab, wer am Nachmittag wen gesehen hat, und sie ruft lieber einmal zu oft beim Rettungsdienst an als einmal zu wenig; fünf Jahre lang rief meistens Simon an, seit Oktober 2026 Catalina. Man begegnet ihr in der Praxis, auf den Dorfplätzen von Glenhaven, Neelville und Candlewick, auf der Passstraße hinter dem Steuer und donnerstags früh im Pflegeheim. Sie weiß, wer im Tal welche Krankheit hat, wer allein lebt und wer im Winter nicht mehr hinunterkommt; sie weiß auch, wessen Enkel gerade das Abitur macht, und welche Familie im Herbst nicht mehr bezahlen kann, was die Kasse nicht zahlt. Fehlt sie, haben die Dörfer keine Ärztin mehr, die zu ihnen kommt, und die Älteren in Kirchacker niemanden, der zuerst nach den Enkeln fragt. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
-- Lässt Simon nie ans Steuer der Rollenden Praxis, obwohl er Rennfahrer ist: „Du darfst messen, aber nicht lenken.“
+- Hat Simon nie ans Steuer der Rollenden Praxis gelassen, obwohl er Rennfahrer ist: „Du darfst messen, aber nicht lenken.“
 - Fragt nur einmal, wie viel jemand raucht, und schaut dann so lange, bis die Zahl stimmt.
 - Lernt seit zwei Wintern an der Volkshochschule Gälisch, damit sie in Glenhaven und Candlewick mit den Ältesten in ihrer Sprache reden kann; die erste Frage, die sie gelernt hat, war, wo es wehtut.
 - Nimmt den Goldreif am Handgelenk nie ab und wäscht ihn beim Händewaschen mit.
 - Trägt jeden Morgen dasselbe Parfum auf; in Neelville sagen die Leute, die Rollende Praxis rieche nach Vanille, und meinen sie.
-- Hat im Handschuhfach der Rollenden Praxis eine Tüte mit Zitronenbonbons für Kinder, die keine Spritze wollen, und für Simon nach einem langen Tag.
+- Hat im Handschuhfach der Rollenden Praxis eine Tüte mit Zitronenbonbons für Kinder, die keine Spritze wollen, und für Catalina nach einem langen Tag, wie früher für Simon.
 - Sagt am Ende jedes Gesprächs „Und sonst?“ und wartet; danach kommt meistens das Eigentliche.
 - Stellt die Rollende Praxis auf jedem Dorfplatz exakt auf denselben Fleck; in Glenhaven hat ihr jemand dort Markierungen auf das Pflaster gemalt.
 - Hält sich beim Lachen die Hand vor den Mund, und wer sie zum Lachen bringt, hat bei ihr für eine Woche gewonnen.
@@ -106,7 +106,7 @@ Mit den Besatzungen der Notfall-Krankentransportwagen in den Dörfern spricht si
 |---|---|
 | **Alter** | 35 (geboren 9. Juni 1991) |
 | **Wohnort** | Reihenhaus am Feldrand von Gartenfeld, mit ihrem Mann und ihrem Sohn (4) |
-| **Zuordnung** | Erstkraft der Praxis Dr. Côté; Simons Kollegin |
+| **Zuordnung** | Erstkraft der Praxis Dr. Côté; Simons frühere Kollegin |
 | **Beruf** | Medizinische Fachangestellte, Erstkraft und Versorgungsassistentin in der Hausarztpraxis; führt Abrechnung, Dienstplan und Ausbildung |
 | **Körpergröße** | 1,71 m |
 | **Beziehungsstatus** | verheiratet |
@@ -120,13 +120,13 @@ In der Praxis trägt sie die dunkelblaue Praxiskleidung, Kasack und Hose, die si
 
 ### III · Wesen
 
-Catalina ist die Ruhe in der Praxis, die alles zusammenhält. Sie denkt zwei Schritte voraus, wie auf dem Eis: Wer heute anruft, wer morgen nüchtern zur Blutabnahme kommt, welches Formular Valérie am Freitag noch unterschreiben muss. Wird es eng, ein Notfall im Wartezimmer, das Labor, das nicht abholt, ein Drucker, der aufgibt, wird sie nicht hektisch, sondern verteilt: Simon zum Notfall, Kayleigh ans Telefon, Josephine zu den Patienten im Wartezimmer, sie selbst an das, was sonst liegen bliebe. Ihr Widerspruch: Im Alltag ist sie die Ruhigste im Haus, auf dem Eis die Lauteste; beim Curling schreit sie ihren Leuten die Kommandos über die ganze Bahn, und am nächsten Morgen ist sie heiser und ruhiger als je zuvor. Sie lobt genau und kritisiert unter vier Augen, und wer bei ihr etwas gelernt hat, kann es danach richtig. Was sie nicht zeigt: dass ihr die Hausbesuche lieber sind als alles am Schreibtisch, und dass sie nach manchem Besuch noch zehn Minuten im Auto sitzt, bevor sie zurückfährt. Sie mag Ordnung, aber keine Regeln um ihrer selbst willen; eine Vorschrift, die niemandem hilft, schreibt sie so lange um, bis sie hilft. Mit Formularen ist sie so gut, wie Valérie schlecht damit ist, und beide wissen, dass die Praxis genau deshalb funktioniert.
+Catalina ist die Ruhe in der Praxis, die alles zusammenhält. Sie denkt zwei Schritte voraus, wie auf dem Eis: Wer heute anruft, wer morgen nüchtern zur Blutabnahme kommt, welches Formular Valérie am Freitag noch unterschreiben muss. Wird es eng, ein Notfall im Wartezimmer, das Labor, das nicht abholt, ein Drucker, der aufgibt, wird sie nicht hektisch, sondern verteilt: Valérie zum Notfall, Kayleigh ans Telefon, Josephine zu den Patienten im Wartezimmer, sie selbst an das, was sonst liegen bliebe. Ihr Widerspruch: Im Alltag ist sie die Ruhigste im Haus, auf dem Eis die Lauteste; beim Curling schreit sie ihren Leuten die Kommandos über die ganze Bahn, und am nächsten Morgen ist sie heiser und ruhiger als je zuvor. Sie lobt genau und kritisiert unter vier Augen, und wer bei ihr etwas gelernt hat, kann es danach richtig. Was sie nicht zeigt: dass ihr die Hausbesuche lieber sind als alles am Schreibtisch, und dass sie nach manchem Besuch noch zehn Minuten im Auto sitzt, bevor sie zurückfährt. Sie mag Ordnung, aber keine Regeln um ihrer selbst willen; eine Vorschrift, die niemandem hilft, schreibt sie so lange um, bis sie hilft. Mit Formularen ist sie so gut, wie Valérie schlecht damit ist, und beide wissen, dass die Praxis genau deshalb funktioniert.
 
 ### IV · Beruf und Alltag
 
-Catalina hat nach der Realschule an den MacCorquodale-Schulen Medizinische Fachangestellte gelernt, von 2007 bis 2010, in einer Hausarztpraxis im Bahnhofsviertel; danach war sie vier Jahre in der Notaufnahme des Krankenhauses in Klosterbrunn. 2014 holte Valérie sie in die Praxis, seit 2019 ist sie Erstkraft. Sie hat die Weiterbildung zur Versorgungsassistentin in der Hausarztpraxis und macht an den Nachmittagen, an denen Valérie mit der Rollenden Praxis in den Dörfern ist, die Hausbesuche in Kirchacker: Blutdruck, Verbände, Medikamentenpläne, nachsehen, ob jemand allein zurechtkommt ([[Themenband_Gesundheitsversorgung|Themenband Gesundheitsversorgung]]). Sie macht die Abrechnung, den Dienstplan und die Bestellungen und leitet Josephine in der Ausbildung an.
+Catalina hat nach der Realschule an den MacCorquodale-Schulen Medizinische Fachangestellte gelernt, von 2007 bis 2010, in einer Hausarztpraxis im Bahnhofsviertel; danach war sie vier Jahre in der Notaufnahme des Krankenhauses in Klosterbrunn. 2014 holte Valérie sie in die Praxis, seit 2019 ist sie Erstkraft. Sie hat die Weiterbildung zur Versorgungsassistentin in der Hausarztpraxis und fährt seit Oktober 2026 montags bis donnerstags nachmittags mit Valérie auf der Rollenden Praxis in die Dörfer, wie vorher Simon. Die Hausbesuche in Kirchacker, Blutdruck, Verbände, Medikamentenpläne, nachsehen, ob jemand allein zurechtkommt, macht sie seitdem freitags, wenn Valérie allein unterwegs ist ([[Themenband_Gesundheitsversorgung|Themenband Gesundheitsversorgung]]). Sie macht die Abrechnung, den Dienstplan und die Bestellungen und leitet Josephine in der Ausbildung an.
 
-Ihr Tag: um sieben in der Praxis, Labor vorbereiten, Post sichten; Sprechstunde von acht bis zwölf, mittags die Abrechnung, nachmittags Hausbesuche oder Büro, um halb fünf holt sie ihren Sohn aus der Kita. Dienstags und donnerstags abends ist Curling in der Trainingshalle an der Arena ([[Buch_der_kleinen_Vereine|Buch der kleinen Vereine]]). Erreichbar ist sie in der Praxis immer, abends nur für Valérie.
+Ihr Tag: um sieben in der Praxis, Labor vorbereiten, Post sichten; Sprechstunde von acht bis zwölf, mittags die Abrechnung, montags bis donnerstags nachmittags die Rollende Praxis, freitags Hausbesuche. Um halb fünf holt sie ihren Sohn aus der Kita, an den Tagen in den Dörfern holen ihn ihre Eltern. Dienstags und donnerstags abends ist Curling in der Trainingshalle an der Arena ([[Buch_der_kleinen_Vereine|Buch der kleinen Vereine]]). Erreichbar ist sie in der Praxis immer, abends nur für Valérie.
 
 ### V · Herkunft und Familie
 
@@ -134,7 +134,7 @@ Catalina ist 1991 in Gartenfeld geboren und im Bahnhofsviertel aufgewachsen. Ihr
 
 ### VI · Rolle im Gefüge
 
-Catalina ist die Person, an der in der Praxis alles vorbeigeht. Für Valérie ist sie die rechte Hand: Sie hält ihr die Formulare vom Leib und sagt ihr, wann sie zu lange mit einem Patienten über die Enkel redet. Für Simon ist sie die, die ihm sagt, wo das Material liegt, und die ihm die Rückrufe zusammen mit Kayleigh nachträgt. Kayleigh und sie sind ein eingespieltes Paar am Empfang und im Labor; Josephine lernt bei ihr alles, was man in keinem Lehrbuch findet. In Kirchacker kennen die Älteren sie von den Hausbesuchen und reden mit ihr über das, was sie der Ärztin nicht sagen. Mit Isabelle Bertrand in der Apotheke klärt sie jeden Morgen die Rezepte, bei denen etwas fehlt, meistens eine Unterschrift. Man begegnet ihr am Empfang, im Labor, auf den Hausbesuchen mit der grünen Tasche und dienstags und donnerstags auf dem Eis an der Arena. Sie weiß, wer in der Praxis was kann, wer zu Hause zurechtkommt und wer nicht, und wann Valérie müde ist, bevor Valérie es weiß. Fehlt sie, läuft die Sprechstunde, aber am Monatsende stimmt nichts. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
+Catalina ist die Person, an der in der Praxis alles vorbeigeht. Für Valérie ist sie die rechte Hand: Sie hält ihr die Formulare vom Leib und sagt ihr, wann sie zu lange mit einem Patienten über die Enkel redet. Für Simon war sie fünf Jahre lang die, die ihm sagte, wo das Material liegt; seit Oktober 2026 sitzt sie an seinem Platz auf der Rollenden Praxis. Kayleigh und sie sind ein eingespieltes Paar am Empfang und im Labor; Josephine lernt bei ihr alles, was man in keinem Lehrbuch findet. In Kirchacker kennen die Älteren sie von den Hausbesuchen und reden mit ihr über das, was sie der Ärztin nicht sagen. Mit Isabelle Bertrand in der Apotheke klärt sie jeden Morgen die Rezepte, bei denen etwas fehlt, meistens eine Unterschrift. Man begegnet ihr am Empfang, im Labor, auf den Dorfplätzen, auf den Hausbesuchen mit der grünen Tasche und dienstags und donnerstags auf dem Eis an der Arena. Sie weiß, wer in der Praxis was kann, wer zu Hause zurechtkommt und wer nicht, und wann Valérie müde ist, bevor Valérie es weiß. Fehlt sie, läuft die Sprechstunde, aber am Monatsende stimmt nichts. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
@@ -154,7 +154,7 @@ Catalina ist die Person, an der in der Praxis alles vorbeigeht. Für Valérie is
 |---|---|
 | **Alter** | 29 (geboren 26. Januar 1997) |
 | **Wohnort** | Dachwohnung in der Altwiek, Fischerwiek |
-| **Zuordnung** | Empfang der Praxis Dr. Côté; Simons Kollegin |
+| **Zuordnung** | Empfang der Praxis Dr. Côté; Simons frühere Kollegin |
 | **Beruf** | Medizinische Fachangestellte am Empfang: Telefon, Termine, Rückrufe, Aufnahme |
 | **Körpergröße** | 1,67 m |
 | **Beziehungsstatus** | in einer Beziehung mit einem Mann, dessen Namen in der Praxis niemand kennt |
@@ -170,7 +170,7 @@ Unter der Kleidung trägt sie immer Lingerie aus Spitze, einen Balconette-BH und
 
 ### III · Wesen
 
-Kayleigh ist warm, witzig und unverschämt gut gelaunt. Sie mag Menschen, und die Menschen merken das am Telefon schon nach dem ersten Satz. Sie flirtet mit dem Leben, weiß, wie sie wirkt, und hat ihren Spaß daran; verliebt ist sie in einen Mann, von dem sie ständig erzählt und den keiner kennt. Am Empfang ist sie die Erste, die jemand sieht, und sie sorgt dafür, dass niemand ängstlich ins Wartezimmer geht: Einen Witz für die Nervösen, einen Stuhl für die Älteren, einen festen Blick für die, die meinen, sie kämen sofort dran. Wird es eng, ein Notfall vor der Theke, ein Wartezimmer voller Grippe, wird sie nicht leiser, sondern klarer; sie ruft Simon, schickt die Leute zur Seite und hat dabei noch einen Satz übrig, der den Raum lachen lässt. Ihr Widerspruch: Vor der Theke ist sie die Leichteste in der Praxis, hinter der Theke die Gründlichste; kein Rückruf geht verloren, keine Überweisung bleibt liegen, und Simon weiß das, weil sie ihn daran erinnert. Was sie nicht zeigt: dass sie sich jeden Namen, den sie am Telefon hört, auch merkt, und dass sie weiß, wer seit Wochen nicht mehr angerufen hat. Sie ist nie gemein, auch nicht im Spaß; wer über jemanden im Wartezimmer lacht, lacht bei ihr allein.
+Kayleigh ist warm, witzig und unverschämt gut gelaunt. Sie mag Menschen, und die Menschen merken das am Telefon schon nach dem ersten Satz. Sie flirtet mit dem Leben, weiß, wie sie wirkt, und hat ihren Spaß daran; verliebt ist sie in einen Mann, von dem sie ständig erzählt und den keiner kennt. Am Empfang ist sie die Erste, die jemand sieht, und sie sorgt dafür, dass niemand ängstlich ins Wartezimmer geht: Einen Witz für die Nervösen, einen Stuhl für die Älteren, einen festen Blick für die, die meinen, sie kämen sofort dran. Wird es eng, ein Notfall vor der Theke, ein Wartezimmer voller Grippe, wird sie nicht leiser, sondern klarer; sie ruft Valérie, schickt die Leute zur Seite und hat dabei noch einen Satz übrig, der den Raum lachen lässt. Ihr Widerspruch: Vor der Theke ist sie die Leichteste in der Praxis, hinter der Theke die Gründlichste; kein Rückruf geht verloren, keine Überweisung bleibt liegen, und Simon wusste das, weil sie ihn fünf Jahre lang daran erinnert hat. Was sie nicht zeigt: dass sie sich jeden Namen, den sie am Telefon hört, auch merkt, und dass sie weiß, wer seit Wochen nicht mehr angerufen hat. Sie ist nie gemein, auch nicht im Spaß; wer über jemanden im Wartezimmer lacht, lacht bei ihr allein.
 
 ### IV · Beruf und Alltag
 
@@ -182,11 +182,11 @@ Kayleigh ist 1997 in der Altwiek geboren, als älteste von drei Schwestern; ihr 
 
 ### VI · Rolle im Gefüge
 
-Kayleigh ist die Stimme der Praxis. Wer anruft, hat sie am Telefon; wer kommt, sieht sie zuerst. Für Simon ist sie die Kollegin, die ihn an die Rückrufe erinnert, die er aufschiebt, und die ihm dabei einen Spruch mitgibt; mit ihm redet sie am Montag über das Handballspiel vom Wochenende. Mit Catalina ist sie ein eingespieltes Paar am Empfang und im Labor, Josephine bringt sie das Telefon bei. Valérie fragt sie montags zuerst nach den blauen Flecken. In der Halle kennt sie Esme Bartel aus der zweiten Mannschaft; die beiden tauschen nach den Spielen Harz und Neuigkeiten, und so weiß Kayleigh manchmal Dinge über Simon, bevor er sie ihr erzählt. Die Älteren aus Kirchacker rufen manchmal nur an, um mit ihr zu reden, und sie hat dafür immer zwei Minuten. Man begegnet ihr am Empfang, sonntags in der Halle und abends in der Altwiek. Sie weiß, wer wann zuletzt angerufen hat, wer am Telefon anders klingt als sonst und wessen Stimme man ernst nehmen muss, auch wenn sie sagt, es sei nichts. Fehlt sie, klingelt das Telefon in der Praxis länger, und das Wartezimmer ist stiller. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
+Kayleigh ist die Stimme der Praxis. Wer anruft, hat sie am Telefon; wer kommt, sieht sie zuerst. Für Simon war sie fünf Jahre lang die Kollegin, die ihn an die Rückrufe erinnert hat, die er aufschiebt, mit einem Spruch dazu; wenn er montags hereinschaut, reden sie immer noch über das Handballspiel vom Wochenende. Mit Catalina ist sie ein eingespieltes Paar am Empfang und im Labor, Josephine bringt sie das Telefon bei. Valérie fragt sie montags zuerst nach den blauen Flecken. In der Halle kennt sie Esme Bartel aus der zweiten Mannschaft; die beiden tauschen nach den Spielen Harz und Neuigkeiten, und so weiß Kayleigh manchmal Dinge über Simon, bevor er sie ihr erzählt. Die Älteren aus Kirchacker rufen manchmal nur an, um mit ihr zu reden, und sie hat dafür immer zwei Minuten. Man begegnet ihr am Empfang, sonntags in der Halle und abends in der Altwiek. Sie weiß, wer wann zuletzt angerufen hat, wer am Telefon anders klingt als sonst und wessen Stimme man ernst nehmen muss, auch wenn sie sagt, es sei nichts. Fehlt sie, klingelt das Telefon in der Praxis länger, und das Wartezimmer ist stiller. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
-- Schreibt Simon die Rückrufe, die er aufschiebt, mit Kugelschreiber auf den Handrücken, damit er sie nicht verlegen kann.
+- Schreibt Rückrufe, die jemand aufschiebt, mit Kugelschreiber auf den Handrücken, damit er sie nicht verlegen kann; bei Simon hat sie es fünf Jahre lang gemacht.
 - Erkennt jeden Anrufer an der Stimme und kann die halbe Stadt nachmachen; in der Mittagspause gibt sie Valéries „Und sonst?“ so gut, dass Catalina sich verschluckt.
 - Kommt montags mit blauen Flecken vom Handball und gibt ihnen beim Kaffee Noten nach Farbe.
 - Erzählt bei jeder Gelegenheit von „ihm“ und schreibt ihm in jeder freien Minute, mit Herzen, Seufzern und einem Lächeln, das bis zum Wartezimmer reicht; wie er heißt oder aussieht, weiß in der Praxis niemand, und wer fragt, bekommt nur: „Er ist süß.“
@@ -203,7 +203,7 @@ Kayleigh ist die Stimme der Praxis. Wer anruft, hat sie am Telefon; wer kommt, s
 |---|---|
 | **Alter** | 19 (geboren 11. April 2007) |
 | **Wohnort** | bei ihren Eltern in Klosterbrunn |
-| **Zuordnung** | Auszubildende der Praxis Dr. Côté; Simons Kollegin |
+| **Zuordnung** | Auszubildende der Praxis Dr. Côté; Simons frühere Kollegin |
 | **Beruf** | Auszubildende zur Medizinischen Fachangestellten, zweites Lehrjahr |
 | **Körpergröße** | 1,65 m |
 | **Beziehungsstatus** | Single |
@@ -228,7 +228,7 @@ Josephine ist 2007 in Klosterbrunn geboren und wohnt noch bei ihren Eltern, mit 
 
 ### VI · Rolle im Gefüge
 
-Josephine ist die Jüngste in der Praxis und die, über die sich alle am meisten freuen, wenn sie morgens hereinkommt. Catalina leitet sie an, Kayleigh hat ihr das Telefon beigebracht, Simon zeigt ihr, was man im Notfall zuerst tut, und Valérie ist ihre Ausbilderin. Valérie hat sie aus über zwanzig Bewerbungen genommen, weil sie im Vorstellungsgespräch als Einzige nach den Patienten gefragt hat. Donnerstags darf sie Valérie zur Visite ins Haus am Eannaplatz begleiten, und Isabel Bartel hat sie dort schon zweimal nach ihren Kleidern gefragt. Die Rezepte bringt sie zu Isabelle Bertrand in die Apotheke hinüber und kommt jedes Mal mit einem Bonbon zurück. Die Kinder im Wartezimmer wollen von ihr gestochen werden, die Älteren erzählen ihr von ihren eigenen Kleidern von früher. Man begegnet ihr am Empfang, im Labor und in den Blockwochen auf dem Bahnsteig mit einem Rucksack voller Ordner. Sie weiß, welche Patientin welche Farbe mag und wer sich über ein Kompliment freut, und sie macht es. Fehlt sie, ist es in der Praxis etwas grauer. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
+Josephine ist die Jüngste in der Praxis und die, über die sich alle am meisten freuen, wenn sie morgens hereinkommt. Catalina leitet sie an, Kayleigh hat ihr das Telefon beigebracht, Simon hat ihr bis zu seinem Weggang gezeigt, was man im Notfall zuerst tut, und Valérie ist ihre Ausbilderin. Valérie hat sie aus über zwanzig Bewerbungen genommen, weil sie im Vorstellungsgespräch als Einzige nach den Patienten gefragt hat. Donnerstags darf sie Valérie zur Visite ins Haus am Eannaplatz begleiten, und Isabel Bartel hat sie dort schon zweimal nach ihren Kleidern gefragt. Die Rezepte bringt sie zu Isabelle Bertrand in die Apotheke hinüber und kommt jedes Mal mit einem Bonbon zurück. Die Kinder im Wartezimmer wollen von ihr gestochen werden, die Älteren erzählen ihr von ihren eigenen Kleidern von früher. Man begegnet ihr am Empfang, im Labor und in den Blockwochen auf dem Bahnsteig mit einem Rucksack voller Ordner. Sie weiß, welche Patientin welche Farbe mag und wer sich über ein Kompliment freut, und sie macht es. Fehlt sie, ist es in der Praxis etwas grauer. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Kirchacker|Örtliches Netz Kirchacker]].
 
 ### VII · Eigenheiten
 
