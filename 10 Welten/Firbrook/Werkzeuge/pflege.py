@@ -7,7 +7,7 @@ Reihenfolge:
   1. menschen.py schreiben   – Personentabellen, Alter und Zählzeilen der Viertel- und Ortsbände nach den Büchern der Menschen
   2. alle_notizen.sh         – Stichwortnotizen, Hub, Räume der Pläne, Namensregister, Personenkennungen, Grafiken
   3. weltdb.py bauen, selbst, pruefen – Weltdatenbank neu, Selbstprüfung und Prüfung des Kanons
-  4. entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox
+  4. entwuerfe.py liste      – Übersicht der offenen Entwürfe in 00 Inbox; tests/tests.py – die Testfälle der Werkzeuge
   5. Bericht „00 Inbox/Datenbank Firbrook.md“: was automatisch angepasst wurde und was Simon ansehen sollte;
      gibt es nichts anzusehen, wird der Bericht gelöscht.
 
@@ -41,16 +41,22 @@ def main():
     _, p = lauf(py, "weltdb.py", "pruefen")
     befunde_p = [z[2:] for z in p.split("\n") if z.startswith("- ")]
     _, e = lauf(py, "entwuerfe.py", "liste")
+    # 26 Testfälle der Werkzeuge (Simon, 25.12.2026: Tests auch nach jedem Push); eine Abweichung kommt in den Bericht.
+    # Gewollte Abweichungen (der Kanon hat sich geändert) übernimmt Claude nach dem Ansehen mit tests/tests.py --neu.
+    _, t = lauf(py, os.path.join("tests", "tests.py"))
+    tests = [f"Testfall {z.split()[-1]} weicht ab (Werkzeuge/tests/tests.py zeigt die Zeilen; gewollt → --neu)"
+             for z in t.split("\n") if z.startswith("ABWEICHUNG") or z.startswith("ohne Erwartung")]
+    zahl = next((z for z in t.split("\n") if re.match(r"^\d+ Fälle", z)), "")
     print("menschen:", len(geaendert), "Änderungen,", len(offen_m), "offen")
-    print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip())
-    ansehen = fehler_lauf + befunde_s + befunde_p + offen_m
+    print("Selbstprüfung:", summe); print("pruefen:", len(befunde_p), "Befunde"); print(e.strip()); print("Tests:", zahl)
+    ansehen = fehler_lauf + befunde_s + befunde_p + tests + offen_m
     if not ansehen and not geaendert:
         if os.path.exists(BERICHT): os.remove(BERICHT)
         return 0
     z = ["---", "dokumentart: arbeit", "---", "# Datenbank Firbrook", "",
          f"*Stand {datetime.date.today().isoformat()}. Erzeugt von `Werkzeuge/pflege.py` nach dem letzten Push. Arbeitsliste, kein Kanon. "
          "Verschwindet von selbst, wenn nichts mehr anzusehen ist.*", "", f"**Selbstprüfung:** {summe or '—'} · **Prüfung des Kanons:** {len(befunde_p)} Befunde · "
-         f"**Entwürfe:** [[Entwürfe Firbrook]]", ""]
+         f"**Tests:** {zahl or '—'} · **Entwürfe:** [[Entwürfe Firbrook]]", ""]
     if ansehen:
         z += ["## Bitte ansehen", ""] + [f"- {x}" for x in ansehen] + [""]
     if geaendert:
