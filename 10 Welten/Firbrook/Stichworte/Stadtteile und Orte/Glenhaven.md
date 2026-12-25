@@ -26,7 +26,7 @@ Wer über den Pass will oder von ihm herunterkommt, kommt durch Glenhaven.
 - Anlageform: Straßendorf entlang der Hauptstraße
 
 ## Verbunden mit
-- Straßen und Plätze: [[Blandovikastraße]] · [[Esunertosplatz]] · [[Hirtengasse]] · [[MacIvergasse]] · [[Morvengasse]] · [[Niallgasse]] · [[Schindelgasse]] · [[Steinwallgasse]] · [[Pilgrims Pass]] · [[Biberweiher]] · [[Teapot Brook]] · [[Senovira]] · [[Lawinengalerien an den Passstraßen West und Ost (Gebirge)]] · [[Arianwen Mahmoud]] · [[Cynwrig Laurentius]] · [[Siwan Le Corre]] · [[Aoibhinn Larochelle]] · [[Caelan Mondschein]] · [[Bláithín Tessier]] · [[Saoirse Lavoie]]
+- Straßen und Plätze: [[Blandovikastraße]] · [[Esunertosplatz]] · [[Hirtengasse]] · [[MacIvergasse]] · [[Morvengasse]] · [[Niallgasse]] · [[Schindelgasse]] · [[Steinwallgasse]] · [[Pilgrims Pass]] · [[Biberweiher]] · [[Teapot Brook]] · [[Senovira]] · [[Caelan Mondschein]] · [[Siwan Le Corre]] · [[Aoibhinn Larochelle]] · [[Arianwen Mahmoud]] · [[Bláithín Tessier]] · [[Cynwrig Laurentius]] · [[Saoirse Lavoie]] · [[Lawinengalerien an den Passstraßen West und Ost (Gebirge)]]
 - Organisationen: [[Bergwacht]] · [[Candlewick HC]] · [[Freiwillige Feuerwehr Glenhaven]] · [[Glenhaven Ring GmbH]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Café und Restaurant (Glenhaven)]] · [[Das Bergdorf mit seinen Bauernhöfen (Glenhaven)]] · [[Feuerwehrhaus (Glenhaven)]] · [[Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Kirche mit Kirchhof (Glenhaven)]] · [[Rathaus (Glenhaven)]] · [[Tante-Emma-Laden (Glenhaven)]]
 

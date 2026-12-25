@@ -31,7 +31,7 @@ Baujahre 1750–1850, auf älteren Grundmauern · alpine Almhütte, Blockbau auf
 - Die Hütte am nächsten zur Ringstraße: etwas größer, mit Sitzplatz unter einem Vordach am Weg.
 
 ## Verbunden mit
-- [[Gebirge]] · [[Fürst Moritasgos]] · [[Vorland]] · [[Ollersalm (Gebirge)]] · [[Nordalm (Gebirge)]] · [[Gletscheralm (Gebirge)]] · [[Lärchenalm (Gebirge)]]
+- [[Gebirge]] · [[Fürst Moritasgos]] · [[Vorland]] · [[Nordalm (Gebirge)]] · [[Gletscheralm (Gebirge)]] · [[Lärchenalm (Gebirge)]] · [[Ollersalm (Gebirge)]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer]]

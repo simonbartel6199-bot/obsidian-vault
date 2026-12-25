@@ -24,7 +24,7 @@ Im Kessel hält Blandovika, die Frau des Fürsten, die Häuser mit den Hirten.
 - Blandovika Motorsport, Glenhaven
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Arianwen Mahmoud]] · [[Caelan Mondschein]]
+- [[Glenhaven]] · [[Caelan Mondschein]] · [[Arianwen Mahmoud]]
 
 ## Fundstellen
 - [[Geschichtsbuch#Der Rabe]]

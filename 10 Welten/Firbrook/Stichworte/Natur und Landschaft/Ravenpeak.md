@@ -21,7 +21,7 @@ Gipfel · Nordwesten, ca. 2.934 m
 - Lage: Nordwesten, ca. 2.934 m
 
 ## Verbunden mit
-- [[Gebirge]] · [[Ravenpeak-Biwak (Gebirge)]] · [[Raven-Unterstand (Gebirge)]]
+- [[Gebirge]] · [[Raven-Unterstand (Gebirge)]] · [[Ravenpeak-Biwak (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister]]

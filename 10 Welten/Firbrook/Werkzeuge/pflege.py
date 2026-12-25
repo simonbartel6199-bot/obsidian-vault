@@ -33,6 +33,7 @@ def main():
     offen_m = [z[len("offen: "):] for z in m.split("\n") if z.startswith("offen: ")]
     rc, an = lauf("sh", "alle_notizen.sh")
     fehler_lauf = [] if rc == 0 else ["alle_notizen.sh brach ab: " + an.strip().split("\n")[-1][:300]]
+    fehler_lauf += [z.strip()[:300] for z in an.split("\n") if z.startswith("FEHLER")]
     lauf(py, "weltdb.py", "bauen")
     _, s = lauf(py, "weltdb.py", "selbst")
     summe = next((z for z in s.split("\n") if re.match(r"^\d+ Fehler, \d+ Hinweise", z)), "")

@@ -26,7 +26,7 @@ Am Nikolaustag 1336 weiht ihn Bischof Cormac.
 - Am Nikolaustag fährt der Nikolaus mit und verteilt in jedem Wagen Äpfel und Nüsse.
 
 ## Verbunden mit
-- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausruf]] · [[Nikolausaktion der Malteser]] · [[Heilige Nacht]]
+- [[Kathedrale St. Nikolaus (Neustadt)]] · [[Bischof Cormac]] · [[Nikolausaktion der Malteser]] · [[Heilige Nacht]] · [[Nikolausruf]]
 
 ## Fundstellen
 - [[Terminregister]]

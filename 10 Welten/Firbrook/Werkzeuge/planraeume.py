@@ -110,6 +110,8 @@ if __name__ == "__main__":
     for x in f: print("FEHLER", x)
     if "--zeigen" in sys.argv:
         for x in r: print(x)
+    elif f and os.path.exists(ZIEL):   # ein Skript lief nicht (etwa ohne numpy/matplotlib): alte Liste behalten statt Räume zu verlieren
+        print(f"FEHLER planraeume.json nicht neu geschrieben ({len(f)} Skripte ohne Raumliste)")
     else:
         ms = masse()
         json.dump({"raeume": r, "masse": ms}, open(ZIEL, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

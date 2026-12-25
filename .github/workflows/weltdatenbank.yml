@@ -32,6 +32,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+          cache: pip
+          cache-dependency-path: .github/workflows/weltdatenbank.yml
+      - name: Pakete für die Planskripte
+        run: pip install numpy scipy matplotlib
       - name: Pflege
         env:
           PYTHONDONTWRITEBYTECODE: '1'
