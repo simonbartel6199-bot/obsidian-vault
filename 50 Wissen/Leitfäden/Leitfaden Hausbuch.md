@@ -77,18 +77,22 @@ herausstellt.
 
 ## 2 · Umfang und Aufbau
 
-**Richtwert: 250 bis 450 Zeilen.** Die Räume machen etwa die Hälfte aus; ihr Umfang folgt
-der Zahl der Räume, nicht der Hausgröße.
+**Richtwert: 15.000 bis 45.000 Zeichen**, gezählt mit Leerzeichen, ohne Überschriften.
+Häuser mit vielen Räumen wie Villen und Höfe liegen darüber. Die Räume machen etwa die
+Hälfte aus; ihr Umfang folgt der Zahl der Räume, nicht der Hausgröße.
 
-| # | Teil | Umfang | |
+**Die Spannen sind Richtwerte, keine Vorgabe.** Ein Kapitel, das seine Pflichtfragen
+beantwortet, ist vollständig, auch wenn es darunter bleibt; es wird nicht gestreckt.
+
+| # | Teil | Umfang in Zeichen | |
 |---|---|---|---|
-| — | **Kopf** — Steckbrief, Kanon-Grundsatz | 10–20 | Steckbrief Pflicht, Grundsatz optional |
-| 1 | **Grundstück** | 30–40 | Pflicht |
-| 2 | **Architektur** | 35–50 | Pflicht |
-| 3 | **Grundriss und Flächenübersicht** | 30–45 | Pflicht |
-| 4 | **Räume im Detail** | je Raum 1–25 | Pflicht |
-| 5 | **Terrasse und Garten** | 30–60 | Pflicht |
-| — | **Eigenheit des Hauses** | 5–15 | optional |
+| — | **Kopf** — Steckbrief, Kanon-Grundsatz | 1.800–3.000 | Steckbrief Pflicht, Grundsatz optional |
+| 1 | **Grundstück** | 1.500–4.700 | Pflicht |
+| 2 | **Architektur** | 1.800–5.300 | Pflicht |
+| 3 | **Grundriss und Flächenübersicht** | 1.800–7.000 | Pflicht |
+| 4 | **Räume im Detail** | je Raum von einem Satz bis rund 2.500 | Pflicht |
+| 5 | **Terrasse und Garten** | 1.500–7.200 | Pflicht |
+| — | **Eigenheit des Hauses** | 250–700 | optional |
 
 ---
 
@@ -210,7 +214,7 @@ so wie man durch das Haus geht, nicht wie in der Tabelle.
 
 **Umfang je Raum nach seiner Einrichtung:** Ein leeres Treppenhaus bekommt eine Zeile,
 ein Gäste-WC mit auffälliger Ausstattung einen Absatz, ein Wohnzimmer mit Geschichte
-fünfundzwanzig Zeilen.
+rund 2.500 Zeichen.
 
 **Die Beschreibung passt zur möblierten Fassung.** Wer einen Gegenstand aufstellt, prüft
 am Plan, ob dort Platz ist — unter einer Dachschräge steht kein Schrank, vor einer Tür
@@ -258,20 +262,20 @@ Abschnitt.
 
 ## 10 · Umfang und Aufbau
 
-**Richtwert: 100 bis 220 Zeilen.**
+**Richtwert: 8.000 bis 20.000 Zeichen.**
 
 **Eine Wohnung hat keine eigene Architektur.** Sie erbt sie vom Haus, und ihr Zuschnitt
 folgt der Lage darin.
 
-| # | Teil | Umfang | |
+| # | Teil | Umfang in Zeichen | |
 |---|---|---|---|
-| — | **Kopf** — Steckbrief, Kanon-Grundsatz | 8–15 | Steckbrief Pflicht, Grundsatz optional |
-| 1 | **Das Gebäude** | 10–25 | Pflicht |
-| 2 | **Lage im Haus** | 10–30 | Pflicht |
-| 3 | **Grundriss und Raumaufteilung** | 20–35 | Pflicht |
-| 4 | **Räume im Detail** | je Raum 1–25 | Pflicht |
-| 5 | **Gemeinschaftsflächen** | 15–40 | optional |
-| — | **Eigenheit der Wohnung** | 5–15 | optional |
+| — | **Kopf** — Steckbrief, Kanon-Grundsatz | 1.200–2.500 | Steckbrief Pflicht, Grundsatz optional |
+| 1 | **Das Gebäude** | 500–1.500 | Pflicht |
+| 2 | **Lage im Haus** | 800–2.500 | Pflicht |
+| 3 | **Grundriss und Raumaufteilung** | 1.200–2.500 | Pflicht |
+| 4 | **Räume im Detail** | je Raum von einem Satz bis rund 2.500 | Pflicht |
+| 5 | **Gemeinschaftsflächen** | 1.500–4.000 | optional |
+| — | **Eigenheit der Wohnung** | 250–700 | optional |
 
 ---
 

@@ -160,6 +160,10 @@ Gezählt werden Zeichen mit Leerzeichen, ohne Überschriften.
 | **kleiner Ort, zehn bis zwanzig Personen** | 8.000 bis 18.000 Zeichen |
 | **Hauptort, dreißig bis fünfzig Personen** | 18.000 bis 35.000 Zeichen |
 
+**Die Personenzahlen gelten für den Anfang.** Mit der Zeit darf die Zahl steigen, wenn Personen
+aus anderen Bänden, Geschichten oder Netzen hinzukommen; der Band wächst dann mit, ohne dass
+etwas erzwungen wird.
+
 **Richtwert je Person: 150 bis 600 Zeichen**, zwei bis fünf Sätze. **Die Spannen sind
 Richtwerte, keine Vorgabe;** ein Eintrag, der sagt, wer die Person ist, was sie tut und woran
 man sie festmacht, ist vollständig, auch wenn er kürzer ist.
