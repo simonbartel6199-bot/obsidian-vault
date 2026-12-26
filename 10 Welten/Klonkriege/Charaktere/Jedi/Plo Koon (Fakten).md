@@ -21,9 +21,7 @@ tags:
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** Dorin  
 > **Gestorben:** 19 VSY, Cato Neimoidia  
-> **Größe:** 1,88 m  
-> **Meister:** Tyvokka  
-> **Schüler:** Bultar Swan
+> **Größe:** 1,88 m
 
 ## Aussehen
 Orangefarbene Haut, das Gesicht hinter Atemmaske und Schutzbrille verborgen.

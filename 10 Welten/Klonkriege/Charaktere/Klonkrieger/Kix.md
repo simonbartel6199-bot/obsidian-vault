@@ -9,7 +9,7 @@ fraktion:
 gruppe: "Klonkrieger"
 spezies: "Mensch (Klon)"
 heimat: "[[Kamino]]"
-status: "überlebt den Krieg im Kälteschlaf"
+status: "überlebt den Krieg"
 tags:
   - "figur"
   - "charakterbogen"
@@ -37,7 +37,7 @@ Fürsorglich. In Gesundheitsfragen fühlt er sich ranghöher als jeder Offizier.
 Ausgebildeter Sanitäter.
 
 ## Hintergrund
-Versorgt Rex auf [[Saleucami]]. Kommt der Verschwörung um die Chips auf die Spur, wird von den Separatisten entführt und eingefroren.
+Versorgt Rex auf [[Saleucami]]. Kämpft auf [[Umbara]].
 
 ## Beziehungen
 - [[Jesse]]: enger Freund

@@ -14,7 +14,7 @@ tags:
 ---
 # Regalia-Station
 
-Gut geschütztes Lager der [[Republikanische Flotte|Flotte]]. Orson Krennic leitete Entwurf und Bau.
+Gut geschütztes Lager der [[Republikanische Flotte|Flotte]].
 
 | Merkmal | Angabe |
 |---|---|

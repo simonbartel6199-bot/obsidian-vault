@@ -21,8 +21,7 @@ tags:
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** Iktotch  
 > **Gestorben:** 19 VSY, Coruscant  
-> **Größe:** 1,93 m  
-> **Meister:** Omo Bouri
+> **Größe:** 1,93 m
 
 ## Aussehen
 Helle bis orangefarbene Haut, gelbe Augen.

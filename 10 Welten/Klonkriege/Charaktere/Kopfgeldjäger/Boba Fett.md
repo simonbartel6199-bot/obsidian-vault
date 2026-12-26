@@ -23,7 +23,7 @@ tags:
 > **Zugehörigkeit:** [[Kopfgeldjäger]]  
 > **Heimat:** [[Kamino]]  
 > **Geboren:** 32 VSY  
-> **Lehrmeister:** [[Jango Fett]], [[Aurra Sing]], [[Bossk]], [[Cad Bane]]
+> **Lehrmeister:** [[Jango Fett]], [[Aurra Sing]], [[Bossk]]
 
 ## Aussehen
 Dunkelbraunes Haar, braune Augen, gebräunte Haut.

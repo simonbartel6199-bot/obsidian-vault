@@ -25,12 +25,12 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - **Mandalorianer:** [[Almec]] · [[Bo-Katan Kryze]] · [[Gar Saxon]] · [[Pre Vizsla]] · [[Satine Kryze]]
 - **Kopfgeldjäger:** [[Aurra Sing]] · [[Boba Fett]] · [[Bossk]] · [[Cad Bane]] · [[Dengar]] · [[Embo]] · [[Jango Fett]]
 - **Hutten:** [[Gardulla]] · [[Jabba]] · [[Ziro]]
-- **Wookiees:** [[Chewbacca]] · [[Merumeru]] · [[Tarfful]] · [[Wullffwarro]]
+- **Wookiees:** [[Chewbacca]] · [[Merumeru]] · [[Tarfful]]
 - **Republik und Senat:** [[Bail Organa]] · [[Breha Organa]] · [[Captain Typho]] · [[Finis Valorum]] · [[Jar Jar Binks]] · [[Königin Apailana]] · [[Königin Neeyutnee]] · [[Mas Amedda]] · [[Meebur Gascon]] · [[Mon Mothma]] · [[Onaconda Farr]] · [[Orn Free Taa]] · [[Padmé Amidala]] · [[Riyo Chuchi]] · [[Roos Tarpals]] · [[Rush Clovis]] · [[Sly Moore]] · [[Tarkin]] · [[Yularen]]
 - **Separatisten:** [[Grievous]] · [[Kalani]] · [[Königin Karina]] · [[Lok Durd]] · [[Lott Dod]] · [[Mina Bonteri]] · [[Nute Gunray]] · [[Passel Argente]] · [[Poggle]] · [[Riff Tamson]] · [[San Hill]] · [[Shu Mai]] · [[Trench]] · [[Wat Tambor]] · [[Whorm Loathsom]]
 - **Syndikate und Piraten:** [[Hondo Ohnaka]] · [[Lom Pyke]] · [[Sy Snootles]] · [[Ziton Moj]]
 - **Widerstand:** [[Cham Syndulla]] · [[Lux Bonteri]] · [[Numa]] · [[Saw Gerrera]] · [[Steela Gerrera]]
-- **Ohne feste Gruppe:** [[Ackbar]] · [[Beru Whitesun]] · [[C-3PO]] · [[Cut Lawquane]] · [[Der Sohn]] · [[Der Vater]] · [[Dexter Jettster]] · [[Die Tochter]] · [[Galen Erso]] · [[Katuunko]] · [[Königin Julia]] · [[Lama Su]] · [[Lee-Char]] · [[Letta Turmond]] · [[Miraj Scintel]] · [[Nala Se]] · [[Nossor Ri]] · [[Omega]] · [[Orson Krennic]] · [[Owen Lars]] · [[Papanoida]] · [[R2-D2]] · [[Rafa Martez]] · [[Suu Lawquane]] · [[Taun We]] · [[Tee Watt Kaa]] · [[Thrawn]] · [[Tion Medon]] · [[Trace Martez]]
+- **Ohne feste Gruppe:** [[Ackbar]] · [[Beru Whitesun]] · [[C-3PO]] · [[Cut Lawquane]] · [[Der Sohn]] · [[Der Vater]] · [[Dexter Jettster]] · [[Die Tochter]] · [[Katuunko]] · [[Königin Julia]] · [[Lama Su]] · [[Lee-Char]] · [[Letta Turmond]] · [[Miraj Scintel]] · [[Nala Se]] · [[Nossor Ri]] · [[Omega]] · [[Owen Lars]] · [[Papanoida]] · [[R2-D2]] · [[Rafa Martez]] · [[Suu Lawquane]] · [[Taun We]] · [[Tee Watt Kaa]] · [[Tion Medon]] · [[Trace Martez]]
 
 ## Gruppen
 [[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Kopfgeldjägergilde]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]
@@ -65,6 +65,7 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - ![[Raumschiffe Klonkriege.base]]
 
 ## Hinweise
+- **Kanon für Personen:** Episode 2 und 3, „The Clone Wars“ und die Begleitserien („The Bad Batch“, „Tales of the …“). Personen aus Romanen und Comics gehören nicht dazu, und jede Person muss in den Klonkriegen wirklich vorgekommen sein.
 - **VSY** heißt „vor der Schlacht von Yavin“.
 - Stand der Recherche: 26.12.2026, Hauptquelle Wookieepedia (Kanon). Die Links stehen unten in jeder Notiz.
 - Der Zusatz „(Fakten)“ steht bei Namen, die es in einer anderen Welt schon gibt, zum Beispiel [[Naboo (Fakten)]].

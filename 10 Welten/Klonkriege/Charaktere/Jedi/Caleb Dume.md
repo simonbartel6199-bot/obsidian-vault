@@ -23,7 +23,6 @@ tags:
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** [[Coruscant (Fakten)|Coruscant]]  
 > **Geboren:** 33 VSY  
-> **Gestorben:** 1 VSY, Lothal  
 > **Größe:** 1,40 m (19 VSY)  
 > **Meister:** [[Depa Billaba]]
 

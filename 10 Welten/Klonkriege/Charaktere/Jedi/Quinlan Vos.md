@@ -21,7 +21,6 @@ tags:
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** Kiffu  
 > **Größe:** 1,91 m  
-> **Meister:** Tholme  
 > **Schüler:** [[Aayla Secura]]
 
 ## Aussehen
@@ -37,7 +36,7 @@ Eigensinnig, sarkastisch und locker. Biegt gern die Regeln.
 Sieht die Erinnerungen anderer, wenn er Gegenstände berührt. Hervorragender Fährtensucher.
 
 ## Hintergrund
-Jagt mit Obi-Wan den entflohenen [[Ziro]]. Soll später Count Dooku töten, verbündet sich dafür mit [[Asajj Ventress]] und verfällt zeitweise der dunklen Seite.
+Jagt mit Obi-Wan den entflohenen [[Ziro]]. Liebt [[Asajj Ventress]] und bestattet sie nach ihrem Tod auf [[Dathomir]].
 
 ## Beziehungen
 - [[Asajj Ventress]]: Partnerin und Liebe

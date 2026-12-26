@@ -17,7 +17,7 @@ tags:
 
 > [!info] Steckbrief
 > **Spezies:** Twi’lek  
-> **Rolle:** Kind aus Nabat, später Widerstandskämpferin  
+> **Rolle:** Kind aus Nabat  
 > **Zugehörigkeit:** [[Twi’lek-Widerstand]]  
 > **Heimat:** [[Ryloth]]  
 > **Geboren:** 26 VSY  
@@ -36,7 +36,7 @@ Temperamentvoll und mutig.
 Versteckt sich allein in der besetzten Stadt Nabat, bis die Klone Waxer und Boil sie finden. Hilft ihnen und schließt Freundschaft mit beiden.
 
 ## Beziehungen
-- [[Cham Syndulla]]: kämpft später an seiner Seite
+- [[Obi-Wan Kenobi]]: befreit mit seinen Klonen ihre Stadt
 
 ## Quellen
 - [Wookieepedia: Numa](https://starwars.fandom.com/wiki/Numa)

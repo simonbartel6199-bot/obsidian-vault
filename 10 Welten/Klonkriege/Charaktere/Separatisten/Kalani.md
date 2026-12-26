@@ -36,7 +36,7 @@ Logisch und nüchtern. Rechnet jede Lage durch.
 Sehr fähiger Stratege.
 
 ## Hintergrund
-Hilft dem König von [[Onderon]] gegen die Rebellen und zieht ab, als sich der Kampf nicht mehr lohnt. Hält nach Kriegsende auf [[Agamar]] weiter die Stellung.
+Hilft dem König von [[Onderon]] gegen die Rebellen und zieht ab, als sich der Kampf nicht mehr lohnt.
 
 ## Beziehungen
 - [[Steela Gerrera]]: Gegnerin auf Onderon

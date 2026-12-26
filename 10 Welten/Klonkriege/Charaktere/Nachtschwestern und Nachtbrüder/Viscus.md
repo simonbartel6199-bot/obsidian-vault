@@ -22,7 +22,6 @@ tags:
 > **Rolle:** Anführer eines Clans der Nachtbrüder  
 > **Zugehörigkeit:** [[Nachtbrüder]]  
 > **Heimat:** [[Dathomir]]  
-> **Gestorben:** vor 14 VSY, Dathomir  
 > **Größe:** 1,88 m
 
 ## Aussehen
@@ -38,12 +37,11 @@ Angesehen bei seinen Leuten, den Nachtschwestern gehorsam.
 Wendiger Kämpfer mit vielen Kampfkünsten.
 
 ## Hintergrund
-Führt Ventress die Krieger vor, aus denen sie Savage auswählt. Hilft später Talzin und Maul gegen die Sith.
+Führt Ventress die Krieger vor, aus denen sie Savage auswählt.
 
 ## Beziehungen
 - [[Mutter Talzin]]: Herrin
 - [[Savage Opress]]: Krieger aus seinem Clan
-- [[Darth Maul]]: unterstützt ihn
 
 ## Quellen
 - [Wookieepedia: Viscus](https://starwars.fandom.com/wiki/Viscus)

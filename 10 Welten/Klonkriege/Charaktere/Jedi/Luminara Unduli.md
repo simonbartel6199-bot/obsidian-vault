@@ -7,7 +7,7 @@ fraktion:
 gruppe: "Jedi"
 spezies: "Mirialanerin"
 heimat: "Mirial"
-status: "nach Kriegsende hingerichtet"
+status: "überlebt den Krieg"
 tags:
   - "figur"
   - "charakterbogen"
@@ -20,7 +20,6 @@ tags:
 > **Rolle:** Jedi-Meisterin, Generalin des 41. Elitekorps  
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** Mirial  
-> **Gestorben:** 19 oder 18 VSY  
 > **Größe:** 1,76 m  
 > **Schüler:** [[Barriss Offee]]
 
@@ -37,7 +36,7 @@ Geduldig, beherrscht und streng. Lebt die Lehre vom Loslassen vorbildlich.
 Hervorragende Schwertkämpferin, auch waffenlos stark.
 
 ## Hintergrund
-Kämpft unter anderem auf [[Geonosis]] und [[Kashyyyk (Fakten)|Kashyyyk]]. Der Verrat ihres Padawans erschüttert sie. Wird nach der Order 66 gefangen und hingerichtet.
+Kämpft unter anderem auf [[Geonosis]] und [[Kashyyyk (Fakten)|Kashyyyk]]. Der Verrat ihres Padawans erschüttert sie.
 
 ## Beziehungen
 - [[Barriss Offee]]: Padawan

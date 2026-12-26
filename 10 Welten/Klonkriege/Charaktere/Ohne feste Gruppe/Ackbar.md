@@ -20,7 +20,6 @@ tags:
 > **Spezies:** Mon Calamari  
 > **Rolle:** Hauptmann der Mon-Calamari-Garde  
 > **Heimat:** [[Mon Cala]]  
-> **Gestorben:** 34 NSY  
 > **Größe:** 1,80 m
 
 ## Aussehen

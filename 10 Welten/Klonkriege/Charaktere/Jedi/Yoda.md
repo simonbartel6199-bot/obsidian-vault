@@ -7,7 +7,7 @@ aliases:
 fraktion:
   - "[[Jedi-Orden]]"
 gruppe: "Jedi"
-status: "tot 4 NSY"
+status: "überlebt den Krieg"
 tags:
   - "figur"
   - "charakterbogen"
@@ -19,7 +19,6 @@ tags:
 > **Rolle:** Großmeister des Jedi-Ordens, Mitglied des Hohen Rates  
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Geboren:** 896 VSY  
-> **Gestorben:** 4 NSY, Dagobah  
 > **Größe:** 0,66 m  
 > **Schüler:** Generationen von Jedi, darunter [[Count Dooku (Fakten)|Count Dooku]]
 

@@ -23,7 +23,6 @@ tags:
 > **Geboren:** 72 VSY  
 > **Gestorben:** 19 VSY, Coruscant  
 > **Größe:** 1,92 m  
-> **Meister:** Cyslin Myr  
 > **Schüler:** Depa Billaba
 
 ## Aussehen

@@ -23,10 +23,7 @@ tags:
 > **Zugehörigkeit:** [[Kopfgeldjäger]]  
 > **Heimat:** Duro  
 > **Geboren:** um 62 VSY  
-> **Gestorben:** 9 NSY, Tatooine  
-> **Größe:** 1,85 m  
-> **Lehrmeister:** [[Jango Fett]]  
-> **Schüler:** [[Boba Fett]]
+> **Größe:** 1,85 m
 
 ## Aussehen
 Blaue Haut, rote Augen, breitkrempiger Hut, Atemschläuche an den Wangen.

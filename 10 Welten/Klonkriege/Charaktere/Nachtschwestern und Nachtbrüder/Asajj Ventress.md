@@ -8,7 +8,7 @@ fraktion:
 gruppe: "Nachtschwestern und Nachtbrüder"
 spezies: "Dathomirianische Zabrak"
 heimat: "[[Dathomir]]"
-status: "tot 19 VSY"
+status: "stirbt 19 VSY, wird wiederbelebt"
 tags:
   - "figur"
   - "charakterbogen"

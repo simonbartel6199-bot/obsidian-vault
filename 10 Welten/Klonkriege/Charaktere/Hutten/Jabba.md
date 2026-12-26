@@ -23,7 +23,6 @@ tags:
 > **Zugehörigkeit:** [[Hutten]]  
 > **Heimat:** [[Nal Hutta]]  
 > **Geboren:** 600 VSY  
-> **Gestorben:** 4 NSY, Tatooine  
 > **Größe:** 3,90 m lang
 
 ## Aussehen

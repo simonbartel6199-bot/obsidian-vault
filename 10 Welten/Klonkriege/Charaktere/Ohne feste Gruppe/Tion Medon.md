@@ -26,7 +26,7 @@ Hager und knochig, graue zerfurchte Haut, schwarze Augen mit roter Umrandung, sp
 Gehstock der Hafenmeister.
 
 ## Hintergrund
-Wird mit seinem Volk von den Separatisten als Geisel gehalten. Baut heimlich Widerstand auf und verrät Obi-Wan, wo sich Grievous versteckt. Wird nach der Schlacht vom Imperium verhaftet.
+Wird mit seinem Volk von den Separatisten als Geisel gehalten. Empfängt Obi-Wan nach außen ahnungslos und flüstert ihm zu, dass Grievous mit seiner Armee auf der zehnten Ebene sitzt.
 
 ## Beziehungen
 - [[Obi-Wan Kenobi]]: bittet ihn um Hilfe

@@ -24,8 +24,7 @@ tags:
 > **Geboren:** 66 VSY  
 > **Gestorben:** 22 VSY, Geonosis  
 > **Größe:** 1,83 m  
-> **Lehrmeister:** Jaster  
-> **Schüler:** [[Boba Fett]], [[Cad Bane]]
+> **Schüler:** [[Boba Fett]]
 
 ## Aussehen
 Gebräunte Haut, schwarzes Haar, braune Augen, mehrere Narben im Gesicht.

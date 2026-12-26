@@ -20,8 +20,7 @@ tags:
 > **Rolle:** Jedi-Meister, Mitglied des Hohen Rates  
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** Thisspias  
-> **Größe:** 1,38 m  
-> **Meister:** Yaddle
+> **Größe:** 1,38 m
 
 ## Aussehen
 Schlangenkörper, vier Arme, weißes Haar, blaue Augen, gelbgrüne Haut.

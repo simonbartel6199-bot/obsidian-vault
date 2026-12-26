@@ -10,7 +10,7 @@ fraktion:
 gruppe: "Klonkrieger"
 spezies: "Mensch (Klon)"
 heimat: "[[Kamino]]"
-status: "tot 19 VSY"
+status: "überlebt den Krieg"
 tags:
   - "figur"
   - "charakterbogen"
@@ -23,7 +23,6 @@ tags:
 > **Rolle:** Commander der Coruscant-Garde  
 > **Zugehörigkeit:** [[Klonkrieger]]  
 > **Heimat:** [[Kamino]]  
-> **Gestorben:** 19 VSY, Coruscant  
 > **Größe:** 1,83 m
 
 ## Aussehen

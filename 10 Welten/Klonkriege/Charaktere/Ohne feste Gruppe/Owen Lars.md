@@ -17,7 +17,6 @@ tags:
 > **Spezies:** Mensch  
 > **Rolle:** Feuchtfarmer  
 > **Heimat:** [[Tatooine (Fakten)|Tatooine]]  
-> **Gestorben:** 1 VSY, Tatooine  
 > **Größe:** 1,70 m
 
 ## Aussehen

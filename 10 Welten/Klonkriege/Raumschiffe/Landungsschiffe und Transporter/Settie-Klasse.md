@@ -21,7 +21,7 @@ Absetzschiff der Separatistenflotte.
 | Typ | Absetzschiff |
 
 ## Einsatz
-- **21 VSY:** Ein Exemplar steht auf Vallt, als Orson Krennic dort den Wissenschaftler Galen Erso und seine Familie befreit.
+- **21 VSY:** Ein Exemplar steht auf Vallt.
 
 ## Quellen
 - [Wookieepedia: Settie-class drop ship](https://starwars.fandom.com/wiki/Settie-class_drop_ship)

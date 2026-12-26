@@ -20,7 +20,6 @@ tags:
 > **Rolle:** Jedi-Meister und Ermittler  
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** Cosia  
-> **Gestorben:** vor 9 VSY  
 > **Größe:** 1,83 m
 
 ## Aussehen

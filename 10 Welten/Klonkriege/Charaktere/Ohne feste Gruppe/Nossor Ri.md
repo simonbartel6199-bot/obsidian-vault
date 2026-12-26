@@ -17,7 +17,6 @@ tags:
 > **Spezies:** Quarren  
 > **Rolle:** Häuptling der Quarren  
 > **Heimat:** [[Mon Cala]]  
-> **Gestorben:** 34 NSY  
 > **Größe:** 1,92 m
 
 ## Aussehen

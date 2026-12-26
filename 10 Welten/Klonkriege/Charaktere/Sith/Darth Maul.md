@@ -24,7 +24,6 @@ tags:
 > **Zugehörigkeit:** [[Schattenkollektiv]], [[Nachtbrüder]]  
 > **Heimat:** [[Dathomir]]  
 > **Geboren:** 54 VSY  
-> **Gestorben:** 2 VSY, Tatooine  
 > **Größe:** 1,94 m (mit künstlichen Beinen)  
 > **Meister:** [[Darth Sidious]]  
 > **Schüler:** [[Savage Opress]]
@@ -46,7 +45,7 @@ Wird 32 VSY auf Naboo von Obi-Wan zerteilt und überlebt nur durch seinen Hass. 
 
 ## Beziehungen
 - [[Savage Opress]]: Bruder und Schüler
-- [[Mutter Talzin]]: Mutter
+- [[Mutter Talzin]]: heilt seinen Verstand
 - [[Obi-Wan Kenobi]]: Todfeind
 - [[Satine Kryze]]: ermordet sie, um Obi-Wan zu treffen
 - [[Darth Sidious]]: früherer Meister, jetzt Feind

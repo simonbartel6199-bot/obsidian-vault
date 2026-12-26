@@ -32,7 +32,7 @@ Klein, braune Augen, helle Haut mit der Schminke der Königinnen.
 Violett-goldenes Trauerkleid und Kopfschmuck.
 
 ## Hintergrund
-Wird mit zwölf Jahren gewählt. Nimmt an Padmés Beerdigung teil und glaubt nicht, dass Jedi sie getötet haben.
+Wird mit zwölf Jahren gewählt. Nimmt an Padmés Beerdigung teil.
 
 ## Beziehungen
 - [[Padmé Amidala]]: unterstützte ihre Wahl

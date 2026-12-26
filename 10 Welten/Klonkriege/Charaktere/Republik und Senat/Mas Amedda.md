@@ -35,7 +35,7 @@ Machtbewusst, streng und dem Kanzler ergeben.
 Kennt jeden Trick im Senat, laute Stimme.
 
 ## Hintergrund
-Leitet die Sitzungen und sorgt dafür, dass der Kanzler Notstandsvollmachten bekommt. Weiß, wer Palpatine wirklich ist.
+Leitet die Sitzungen und sorgt dafür, dass der Kanzler Notstandsvollmachten bekommt.
 
 ## Beziehungen
 - [[Darth Sidious]]: Herr und Vertrauter

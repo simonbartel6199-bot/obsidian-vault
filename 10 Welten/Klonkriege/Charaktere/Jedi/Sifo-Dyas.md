@@ -22,8 +22,7 @@ tags:
 > **Heimat:** Minashee  
 > **Geboren:** 102 VSY  
 > **Gestorben:** 32 VSY, über einem Mond von Oba Diah  
-> **Größe:** 1,80 m  
-> **Meister:** Lene Kostana
+> **Größe:** 1,80 m
 
 ## Aussehen
 Gebräunte Haut, schwarzes Haar, braune Augen.

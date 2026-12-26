@@ -31,7 +31,7 @@ Herzlich und hilfsbereit, nimmt es mit dem Gesetz nicht immer genau.
 Kennt sich in der Galaxis aus. Kann mit vier Blastern zugleich schießen.
 
 ## Hintergrund
-Erkennt kurz vor dem Krieg einen Giftpfeil und weist Obi-Wan so den Weg nach [[Kamino]]. Im Krieg fehlen ihm Zutaten, er muss Gerichte streichen und verdient weniger.
+Erkennt kurz vor dem Krieg einen Giftpfeil und weist Obi-Wan so den Weg nach [[Kamino]].
 
 ## Beziehungen
 - [[Obi-Wan Kenobi]]: alter Freund

@@ -22,7 +22,6 @@ tags:
 > **Rolle:** Mitglied des Großen Rates  
 > **Zugehörigkeit:** [[Hutten]]  
 > **Heimat:** [[Nal Hutta]]  
-> **Gestorben:** 34 NSY, Tatooine  
 > **Größe:** 3,70 m lang
 
 ## Aussehen

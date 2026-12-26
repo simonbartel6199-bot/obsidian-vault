@@ -38,7 +38,7 @@ Weise und spirituell, mit lockerem Humor.
 Herausragend in Form III.
 
 ## Hintergrund
-Gewinnt um 19 VSY auf [[Mygeeto]]. Stirbt auf Kaller bei der Order 66, damit ihr Padawan fliehen kann.
+Kämpft gegen Kriegsende auf Kaller. Stirbt dort bei der Order 66, damit ihr Padawan fliehen kann.
 
 ## Beziehungen
 - [[Mace Windu]]: früherer Meister

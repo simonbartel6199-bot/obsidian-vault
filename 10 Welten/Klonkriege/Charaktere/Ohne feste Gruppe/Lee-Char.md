@@ -19,7 +19,6 @@ tags:
 > **Spezies:** Mon Calamari  
 > **Rolle:** Prinz, dann König von Mon Cala  
 > **Heimat:** [[Mon Cala]]  
-> **Gestorben:** 1 NSY  
 > **Größe:** 1,70 m
 
 ## Aussehen

@@ -38,7 +38,7 @@ Unterschreibt auf [[Geonosis]] bei einem geheimen Treffen einen Vertrag mit Dook
 
 ## Beziehungen
 - [[Count Dooku (Fakten)|Count Dooku]]: Verbündeter
-- [[Grievous]]: arbeitete früher für den Clan, Hill wollte ihn töten lassen
+- [[Grievous]]: arbeitete früher für den Clan
 
 ## Quellen
 - [Wookieepedia: San Hill](https://starwars.fandom.com/wiki/San_Hill)

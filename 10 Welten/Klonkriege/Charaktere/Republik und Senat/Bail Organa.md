@@ -22,7 +22,6 @@ tags:
 > **Rolle:** Senator und Vizekönig von Alderaan  
 > **Zugehörigkeit:** [[Republik und Senat]]  
 > **Heimat:** [[Alderaan]]  
-> **Gestorben:** 1 VSY, Alderaan  
 > **Größe:** 1,91 m
 
 ## Aussehen

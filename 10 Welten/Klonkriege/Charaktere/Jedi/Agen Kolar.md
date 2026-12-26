@@ -21,8 +21,7 @@ tags:
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** [[Coruscant (Fakten)|Coruscant]]  
 > **Gestorben:** 19 VSY, Coruscant  
-> **Größe:** 1,90 m  
-> **Schüler:** Tan Yuster
+> **Größe:** 1,90 m
 
 ## Aussehen
 Dunkle Haut, schwarzes Haar, braune Augen.
@@ -37,11 +36,10 @@ Impulsiv, schlägt zuerst zu und fragt später.
 Gefeierter Schwertkämpfer.
 
 ## Hintergrund
-Übernimmt im Rat den Platz von Eeth Koth. Stirbt beim Versuch, den Kanzler zu verhaften.
+Stirbt beim Versuch, den Kanzler zu verhaften.
 
 ## Beziehungen
 - [[Mace Windu]]: schätzt sein Können
-- [[Eeth Koth]]: Vorgänger im Rat
 - [[Darth Sidious]]: tötet ihn
 
 ## Quellen

@@ -31,15 +31,12 @@ Langer umbaranischer Schattenmantel mit hohem Kragen.
 ## Persönlichkeit
 Schweigsam und dem Kanzler blind ergeben.
 
-## Fähigkeiten und Kampfstil
-Machtempfänglich, beeinflusst den Geist anderer.
-
 ## Hintergrund
-Weicht dem Kanzler kaum von der Seite und weiß, dass er ein Sith-Lord ist.
+Weicht dem Kanzler kaum von der Seite.
 
 ## Beziehungen
-- [[Darth Sidious]]: Herr, dessen Geheimnis sie hütet
-- [[Mas Amedda]]: ebenfalls eingeweiht
+- [[Darth Sidious]]: Vorgesetzter
+- [[Mas Amedda]]: steht mit ihr an der Seite des Kanzlers
 
 ## Quellen
 - [Wookieepedia: Sly Moore](https://starwars.fandom.com/wiki/Sly_Moore)

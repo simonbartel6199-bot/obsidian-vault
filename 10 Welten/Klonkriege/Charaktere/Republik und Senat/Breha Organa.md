@@ -21,17 +21,13 @@ tags:
 > **Spezies:** Mensch  
 > **Rolle:** Königin von Alderaan  
 > **Zugehörigkeit:** [[Republik und Senat]]  
-> **Heimat:** [[Alderaan]]  
-> **Gestorben:** 1 VSY, Alderaan
+> **Heimat:** [[Alderaan]]
 
 ## Aussehen
-Schwarzes Haar, braune Augen, gebräunte Haut. Künstliche Lungen leuchten durch ihre Brust.
+Schwarzes Haar, braune Augen, gebräunte Haut.
 
 ## Kleidung und Ausrüstung
 Lange Gewänder, darunter eines in Blau und Bronze.
-
-## Fähigkeiten und Kampfstil
-Beherrscht mehrere Arten des Nahkampfs.
 
 ## Hintergrund
 Regiert [[Alderaan]] durch den ganzen Krieg. Nimmt danach mit Bail die neugeborene Leia als Tochter auf.

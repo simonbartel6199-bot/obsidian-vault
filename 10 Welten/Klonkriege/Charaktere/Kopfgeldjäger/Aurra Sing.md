@@ -23,7 +23,6 @@ tags:
 > **Zugehörigkeit:** [[Kopfgeldjäger]]  
 > **Heimat:** [[Nar Shaddaa (Fakten)|Nar Shaddaa]]  
 > **Geboren:** 51 VSY  
-> **Gestorben:** um 13 VSY  
 > **Größe:** 1,83 m  
 > **Schüler:** [[Boba Fett]]
 
@@ -37,10 +36,10 @@ Scharfschützengewehr, zwei Pistolen und ein Computer im Schädel, der ihr beim 
 Grausam und treulos. Nur bei Boba zeigt sie manchmal Wärme.
 
 ## Fähigkeiten und Kampfstil
-Machtempfänglich, hervorragende Scharfschützin.
+Hervorragende Scharfschützin.
 
 ## Hintergrund
-War früher im Jedi-Orden. Hilft Boba bei seiner Rache und lässt ihn dann im Stich. Versucht später, [[Padmé Amidala]] zu töten.
+Hilft Boba bei seiner Rache und lässt ihn dann im Stich. Versucht später, [[Padmé Amidala]] zu töten.
 
 ## Beziehungen
 - [[Boba Fett]]: Schüler

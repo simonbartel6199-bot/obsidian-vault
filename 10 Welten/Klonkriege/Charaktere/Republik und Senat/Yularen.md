@@ -23,7 +23,6 @@ tags:
 > **Rolle:** Admiral der Republikanischen Flotte  
 > **Zugehörigkeit:** [[Republikanische Flotte]]  
 > **Heimat:** [[Coruscant (Fakten)|Coruscant]]  
-> **Gestorben:** Schlacht von Yavin, erster Todesstern  
 > **Größe:** 1,81 m
 
 ## Aussehen

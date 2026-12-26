@@ -20,7 +20,6 @@ tags:
 > **Rolle:** Mitanführer der Rebellen auf Onderon  
 > **Zugehörigkeit:** [[Onderon-Rebellen]]  
 > **Heimat:** [[Onderon]]  
-> **Gestorben:** 1 VSY, Jedha  
 > **Größe:** 1,87 m  
 > **Lehrmeister:** [[Rex]], [[Anakin Skywalker]]
 

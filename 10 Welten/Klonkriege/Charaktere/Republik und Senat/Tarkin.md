@@ -23,7 +23,6 @@ tags:
 > **Zugehörigkeit:** [[Republikanische Flotte]]  
 > **Heimat:** Eriadu  
 > **Geboren:** 64 VSY  
-> **Gestorben:** Schlacht von Yavin, erster Todesstern  
 > **Größe:** 1,85 m
 
 ## Aussehen

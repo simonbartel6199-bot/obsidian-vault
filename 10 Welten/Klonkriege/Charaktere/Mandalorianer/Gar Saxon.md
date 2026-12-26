@@ -21,7 +21,6 @@ tags:
 > **Rolle:** Kommandant der Superkommandos  
 > **Zugehörigkeit:** [[Mandalorianer]], [[Schattenkollektiv]]  
 > **Heimat:** [[Mandalore (Fakten)|Mandalore]]  
-> **Gestorben:** 2 VSY, Krownest  
 > **Größe:** 1,89 m
 
 ## Aussehen
@@ -37,7 +36,7 @@ Brutal, ehrgeizig und Maul ergeben.
 Gefürchteter Nahkämpfer und Schütze.
 
 ## Hintergrund
-Befreit Maul aus dem Gefängnis auf Stygeon Prime und führt dessen Truppen bei der Belagerung von [[Mandalore (Fakten)|Mandalore]].
+Führt Mauls Truppen bei der Belagerung von [[Mandalore (Fakten)|Mandalore]].
 
 ## Beziehungen
 - [[Darth Maul]]: Anführer

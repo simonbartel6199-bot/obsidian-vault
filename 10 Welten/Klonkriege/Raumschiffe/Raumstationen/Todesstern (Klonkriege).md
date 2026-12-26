@@ -27,7 +27,7 @@ Mondgroße Kampfstation, in den Klonkriegen nur ein geheimes Bauprojekt. Der Ent
 
 ## Einsatz
 - **22 VSY:** Poggle übergibt Count Dooku die Pläne. Sie landen bei Darth Sidious.
-- **21 VSY:** Nach der Zweiten Schlacht von [[Geonosis]] beginnt die Republik mit dem Bau. Zuständig ist Orson Krennic, die Jedi wissen nichts davon.
+- **21 VSY:** Nach der Zweiten Schlacht von [[Geonosis]] beginnt die Republik mit dem Bau. Die Jedi wissen nichts davon.
 - Bei Kriegsende 19 VSY ist die Station unfertig, das Imperium baut weiter.
 
 ## Quellen

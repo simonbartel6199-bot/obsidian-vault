@@ -25,7 +25,6 @@ tags:
 > **Zugehörigkeit:** [[Jedi-Orden]]  
 > **Heimat:** [[Tatooine (Fakten)|Tatooine]]  
 > **Geboren:** 41 VSY  
-> **Gestorben:** 4 NSY, zweiter Todesstern  
 > **Größe:** 1,88 m  
 > **Meister:** [[Obi-Wan Kenobi]]  
 > **Schüler:** [[Ahsoka Tano]]

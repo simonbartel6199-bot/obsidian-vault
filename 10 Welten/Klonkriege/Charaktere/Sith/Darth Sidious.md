@@ -25,7 +25,6 @@ tags:
 > **Zugehörigkeit:** [[Sith-Orden]], [[Republik und Senat]]  
 > **Heimat:** [[Naboo (Fakten)|Naboo]]  
 > **Geboren:** 84 VSY  
-> **Gestorben:** 4 NSY, zweiter Todesstern  
 > **Größe:** 1,73 bis 1,78 m  
 > **Meister:** Darth Plagueis  
 > **Schüler:** [[Darth Maul]], [[Count Dooku (Fakten)|Count Dooku]], [[Anakin Skywalker]]
@@ -49,7 +48,6 @@ Löst über die Handelsföderation die Naboo-Krise aus und wird dadurch Kanzler.
 - [[Count Dooku (Fakten)|Count Dooku]]: Schüler, den er opfert
 - [[Anakin Skywalker]]: gewünschter Nachfolger
 - [[Darth Maul]]: verstoßener Schüler
-- [[Mutter Talzin]]: früher Partnerin, dann Feindin
 - [[Mas Amedda]]: treuer Helfer
 
 ## Quellen

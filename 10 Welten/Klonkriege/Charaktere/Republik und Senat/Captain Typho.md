@@ -22,7 +22,6 @@ tags:
 > **Rolle:** Sicherheitschef von Padmé Amidala  
 > **Zugehörigkeit:** [[Republik und Senat]]  
 > **Heimat:** [[Naboo (Fakten)|Naboo]]  
-> **Gestorben:** 3 NSY, Naboo  
 > **Größe:** 1,85 m
 
 ## Aussehen
