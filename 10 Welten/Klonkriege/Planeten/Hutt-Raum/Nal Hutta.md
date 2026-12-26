@@ -21,7 +21,7 @@ Heimatwelt der Hutten und Sitz ihres Großen Rates. Wird auch einfach „Hutta�
 | Sektor | keiner |
 | System | Y’Toub |
 | Rasterfeld | S-12 |
-| Monde | 1 ([[Nar Shaddaa (Fakten)]]) |
+| Monde | 1 |
 | Klima | heiß, feucht |
 | Gelände | Sümpfe und Moore |
 | Einheimische / Bewohner | [[Hutten]] |

@@ -4,7 +4,6 @@ dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases:
   - "Koorivar"
-sitz: "Murkhana"
 seite: "Separatisten"
 tags:
   - "fraktion"
@@ -19,9 +18,7 @@ Handelskonzern, an dessen Spitze ein Koorivar steht. Diese Notiz beschreibt die 
 - **Die Koorivar:** Ihre Ursprungswelt ist verloren. Später lassen sie sich auf einem Planeten nieder, den sie Kooriva nennen.
 
 ## Wo sie leben
-- **Murkhana:** Hauptsitz des Konzerns im Outer Rim, vor dem Krieg ein beliebtes Reiseziel. Die Republik zerstört im Krieg große Teile aus dem Orbit.
 - **Kooriva:** Heimat der Koorivar, im Krieg bei den Separatisten.
-- **Antar 4:** Zuflucht für Koorivar, die der Republik treu bleiben.
 
 ## Wie sie leben
 - Koorivar siedeln seit jeher auf vielen Welten und passen sich an.
@@ -29,7 +26,6 @@ Handelskonzern, an dessen Spitze ein Koorivar steht. Diese Notiz beschreibt die 
 
 ## Besonderheiten
 - **Aussehen:** groß und menschenähnlich, mit schuppiger Haut und einem spiralförmigen Horn, umgeben von kleineren.
-- **Gespaltenes Volk:** Ein Teil der Koorivar kämpft auf Antar 4 im Widerstand gegen die Separatisten.
 - **Anpassung:** Nach Kriegsende sagt sich der Konzern sofort von den Separatisten los und darf deshalb weiterbestehen.
 
 ## Verhältnis zu anderen Gruppen
@@ -47,5 +43,4 @@ Handelskonzern, an dessen Spitze ein Koorivar steht. Diese Notiz beschreibt die 
 ## Quellen
 - [Wookieepedia: Corporate Alliance](https://starwars.fandom.com/wiki/Corporate_Alliance)
 - [Wookieepedia: Koorivar](https://starwars.fandom.com/wiki/Koorivar)
-- [Wookieepedia: Murkhana](https://starwars.fandom.com/wiki/Murkhana)
 - [Wookieepedia: NR-N99 Persuader-class droid enforcer](https://starwars.fandom.com/wiki/NR-N99_Persuader-class_droid_enforcer)

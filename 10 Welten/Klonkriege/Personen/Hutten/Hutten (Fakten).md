@@ -20,7 +20,6 @@ Schneckenartige Spezies, deren Clans große Teile der Unterwelt beherrschen. Die
 
 ## Wo sie leben
 - **[[Nal Hutta]]:** heiße, neblige Sumpfwelt mit fettigem Dauerregen. Hier stehen ihre Paläste und tagt der Große Rat.
-- **[[Nar Shaddaa (Fakten)|Nar Shaddaa]]:** Auf dem Mond wickeln sie die Geschäfte mit Fremden ab.
 - **Weitere Welten:** Sie herrschen im ganzen Hutt-Raum und unterhalten Paläste im Outer Rim, zum Beispiel auf [[Tatooine (Fakten)|Tatooine]].
 
 ## Wie sie leben

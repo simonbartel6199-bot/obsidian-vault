@@ -30,7 +30,6 @@ Kristallwelt am Corellianischen Run.
 
 ## In den Klonkriegen
 - **Schlacht von Christophsis (22 VSY):** General Whorm Loathsom besetzt den Planeten. Obi-Wan, Anakin und Admiral Yularen befreien ihn.
-- Später kommt es zu einer zweiten Schlacht.
 
 ## Quellen
 - [Wookieepedia: Christophsis](https://starwars.fandom.com/wiki/Christophsis)

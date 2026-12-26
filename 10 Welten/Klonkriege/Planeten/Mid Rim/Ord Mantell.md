@@ -28,10 +28,7 @@ Um 12.000 VSY von Corellianern besiedelt.
 | Gelände | Bergketten, Tafelberge, Ebenen, Inseln |
 | Einheimische / Bewohner | Mantellianische Savrip; rund 4 Mrd. Einwohner |
 | Hauptstadt | Ord Mantell City und Worlport (beide genannt) |
-| Zugehörigkeit im Krieg | [[Galaktische Republik]], [[Schwarze Sonne]] |
-
-## In den Klonkriegen
-- In Ord Mantell City unterhält die [[Schwarze Sonne]] einen Stützpunkt.
+| Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
 ## Quellen
 - [Wookieepedia: Ord Mantell](https://starwars.fandom.com/wiki/Ord_Mantell)

@@ -30,7 +30,6 @@ Gepanzertes Vielzweckschiff, das fast jeder nutzt: Separatisten, [[Intergalaktis
 
 ## Einsatz
 - Die Separatisten fliegen eine eigene Kampfvariante als Geleitschutz. Um 20 VSY gehören mindestens acht zu einer ihrer Flotten.
-- Eine schnellere Variante ist der [[C-ROC]].
 
 ## Quellen
 - [Wookieepedia: Gozanti-class cruiser](https://starwars.fandom.com/wiki/Gozanti-class_cruiser)

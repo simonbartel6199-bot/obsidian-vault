@@ -89,7 +89,7 @@ Gezüchtete Soldaten und Kern der [[Große Armee der Republik|Großen Armee der 
 ## Bewaffnung
 - **Gewehre:** Blastergewehr DC-15A für große Entfernungen, dazu der leichtere Karabiner DC-15A.
 - **Pistole:** DC-17, vor allem für Offiziere, Fahrzeugbesatzungen und Waffentrupps.
-- **Spezialwaffen:** Scharfschützengewehr DC-15x, umbaubares Gewehr DC-17m der Klonkommandos, Rotationsblaster Z-6 und Raketenwerfer RPS-6.
+- **Spezialwaffen:** umbaubares Gewehr DC-17m der Klonkommandos, Rotationsblaster Z-6 und Raketenwerfer RPS-6.
 - **Granaten:** Thermaldetonatoren und EMP-Granaten, die Droiden lahmlegen.
 - **Rüstung Phase I:** 20 weiße Plastoidplatten über einem schwarzen Anzug, der kurze Zeit sogar im Weltraum schützt. Beim Sitzen und auf Dauer ist sie unbequem.
 - **Rüstung Phase II:** leichter, stabiler und mit besserer Sicht. Sie ersetzt Phase I im Lauf des Krieges. Direkte Blastertreffer halten beide nur schlecht aus.
@@ -114,7 +114,6 @@ Gezüchtete Soldaten und Kern der [[Große Armee der Republik|Großen Armee der 
 - [Wookieepedia: Phase II clone trooper armor](https://starwars.fandom.com/wiki/Phase_II_clone_trooper_armor)
 - [Wookieepedia: DC-15A blaster rifle](https://starwars.fandom.com/wiki/DC-15A_blaster_rifle)
 - [Wookieepedia: DC-17 repeater hand blaster](https://starwars.fandom.com/wiki/DC-17_repeater_hand_blaster)
-- [Wookieepedia: DC-15x sniper rifle](https://starwars.fandom.com/wiki/DC-15x_sniper_rifle)
 - [Wookieepedia: DC-17m Interchangeable Weapon System](https://starwars.fandom.com/wiki/DC-17m_Interchangeable_Weapon_System)
 - [Wookieepedia: Z-6 rotary blaster cannon](https://starwars.fandom.com/wiki/Z-6_rotary_blaster_cannon)
 - [Wookieepedia: RPS-6 rocket launcher](https://starwars.fandom.com/wiki/RPS-6_rocket_launcher)

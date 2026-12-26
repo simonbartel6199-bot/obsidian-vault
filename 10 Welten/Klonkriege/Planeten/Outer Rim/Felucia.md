@@ -35,7 +35,7 @@ Bunte Dschungelwelt und Hauptsitz der [[Handelsgilde]]. Baut die wertvolle Pflan
 ## In den Klonkriegen
 - **Erste Schlacht (21 VSY):** Sieg der Separatisten, die Republik zieht sich zurück.
 - **Zweite Schlacht (20 VSY):** Sieg der Republik. Garnacs Jägergilde entführt Ahsoka Tano.
-- **Dritte Schlacht:** Sieg der Republik.
+- **Dritte Schlacht (19 VSY):** Aayla Secura führt das 327. Sternenkorps und wird bei der Order 66 von ihren Klonen erschossen.
 
 ## Quellen
 - [Wookieepedia: Felucia](https://starwars.fandom.com/wiki/Felucia)

@@ -21,7 +21,6 @@ Einer der größten Geldkonzerne der Galaxis, geführt von den Muuns. Diese Noti
 
 ## Wo sie leben
 - **[[Scipio]]:** Eiswelt mit dem Haupttresor und Sitz der Führung.
-- **Muunilinst:** Heimatwelt und Finanzzentrum hoch in verschneiten Bergen.
 - **[[Mygeeto]]:** weitere Tresorwelt mit Festungen.
 
 ## Wie sie leben
@@ -53,7 +52,6 @@ Einer der größten Geldkonzerne der Galaxis, geführt von den Muuns. Diese Noti
 - [Wookieepedia: Muun](https://starwars.fandom.com/wiki/Muun)
 - [Wookieepedia: Core Five](https://starwars.fandom.com/wiki/Core_Five)
 - [Wookieepedia: Scipio](https://starwars.fandom.com/wiki/Scipio)
-- [Wookieepedia: Muunilinst](https://starwars.fandom.com/wiki/Muunilinst)
 - [Wookieepedia: Iotran Guard](https://starwars.fandom.com/wiki/Iotran_Guard)
 - [Wookieepedia: IG-227 Hailfire-class droid tank](https://starwars.fandom.com/wiki/IG-227_Hailfire-class_droid_tank)
 - [Wookieepedia: IG-100 MagnaGuard](https://starwars.fandom.com/wiki/IG-100_MagnaGuard)

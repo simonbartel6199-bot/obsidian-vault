@@ -24,7 +24,7 @@ Orden von Hütern, die die helle Seite der Macht nutzen. Diese Notiz beschreibt 
 ## Wo sie leben
 - **Jedi-Tempel auf [[Coruscant (Fakten)|Coruscant]]:** Kloster, Schule und Hauptquartier in einem. Es ist ein riesiger Stufenbau mit fünf Türmen, errichtet um einen Berg, in dem die Macht besonders stark ist.
 - **Im Tempel:** Schlafsäle und eigene Zimmer, Klassenräume, Übungsräume, Archiv, Holocron-Tresor, Krankenstation, Werkstätten, Hangars, Meditationsräume und der Raum der Tausend Quellen.
-- **Außerhalb:** alte Tempel auf mehreren Welten, zum Beispiel auf Lothal, Devaron und [[Ilum (Fakten)|Ilum]]. Viele Außenposten hat der Orden schon vor dem Krieg geschlossen.
+- **Außerhalb:** alte Tempel auf mehreren Welten, zum Beispiel auf Devaron und [[Ilum (Fakten)|Ilum]]. Viele Außenposten hat der Orden schon vor dem Krieg geschlossen.
 - **Im Krieg:** Als Generäle ziehen sie mit ihren Truppen an die Front, oft auf Schiffen der [[Venator-Klasse]].
 
 ## Wie sie leben

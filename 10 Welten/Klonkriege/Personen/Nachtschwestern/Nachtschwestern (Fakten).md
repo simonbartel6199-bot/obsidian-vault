@@ -16,8 +16,6 @@ Clan von Hexen, der auf [[Dathomir]] mit dunkler Magie arbeitet. Diese Notiz bes
 
 ## Herkunft
 - **Volk:** Die meisten sind Dathomirianerinnen, eine Unterart der Zabrak. Vereinzelt gehören auch Frauen anderer Spezies dazu.
-- **Ursprung:** Ihre Vorfahren kommen von Peridea, einer Welt in einer fernen Galaxis.
-- **Ankunft:** Auf [[Dathomir]] vertreiben sie zusammen mit den Rancors die einheimischen Fromprath.
 - **Einigung:** Früher gab es mehrere Clans. Inzwischen sind sie unter einer Clanmutter vereint.
 
 ## Wo sie leben
@@ -42,7 +40,7 @@ Clan von Hexen, der auf [[Dathomir]] mit dunkler Magie arbeitet. Diese Notiz bes
 | Gruppe | Verhältnis |
 |---|---|
 | [[Nachtbrüder]] | Untergebene, die ihnen dienen müssen. |
-| [[Sith-Orden]] | Früher Partner beim Austausch von Wissen, dann verraten und am Ende vernichtet. |
+| [[Sith-Orden]] | Verraten eine ihrer Schwestern und lassen am Ende den Clan auslöschen. |
 | [[Separatisten]] | Zeitweise verbündet, später Todfeinde. |
 | [[Jedi (Fakten)]] | Abneigung seit alter Zeit, sie steht sogar in ihren Schriften. |
 

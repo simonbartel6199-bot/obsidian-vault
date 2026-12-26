@@ -18,12 +18,11 @@ Rund 1,7 m groß, leben in turmartigen Stöcken mit einem Schwarmbewusstsein. Me
 | Art | geflügelte, insektenartige Spezies |
 | Führung | Erzherzog Poggle der Geringere; Königin Karina |
 | Sitz | [[Geonosis]] |
-| Ende | nach dem Krieg fast ausgelöscht |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen
 - Bauen Kampfdroiden und verteidigen ihren Planeten mehrfach.
-- Arbeiten am Todesstern mit. Danach löscht das Imperium sie fast vollständig aus.
+- Entwerfen den [[Todesstern (Klonkriege)|Todesstern]].
 - Jäger: [[Nantex-Klasse]].
 
 ## Quellen

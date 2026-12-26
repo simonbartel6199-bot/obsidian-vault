@@ -35,7 +35,6 @@ Regierung, Politiker und Beamte der [[Galaktische Republik|Galaktischen Republik
 ## Besonderheiten
 - **Kein Heer:** Rund tausend Jahre lang hat die Republik keine Armee. Erst 22 VSY bekommt der Kanzler Notstandsvollmachten und stellt die Klonarmee auf.
 - **Machtverlust:** Mit jedem Kriegsjahr verliert der Senat Einfluss an den Kanzler.
-- **Propaganda:** Die Bewegung COMPOR wirbt mit Plakaten für den Krieg.
 - **Ende (19 VSY):** Unter Beifall vieler Senatoren wird aus der Republik das Imperium.
 
 ## Verhältnis zu anderen Gruppen
@@ -67,4 +66,3 @@ Regierung, Politiker und Beamte der [[Galaktische Republik|Galaktischen Republik
 - [Wookieepedia: Senate Guard](https://starwars.fandom.com/wiki/Senate_Guard)
 - [Wookieepedia: Senate Commando](https://starwars.fandom.com/wiki/Senate_Commando)
 - [Wookieepedia: Coruscant Security Force](https://starwars.fandom.com/wiki/Coruscant_Security_Force)
-- [Wookieepedia: Commission for the Protection of the Republic](https://starwars.fandom.com/wiki/Commission_for_the_Protection_of_the_Republic)

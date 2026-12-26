@@ -27,7 +27,6 @@ Von der [[Techno-Union]] gebauter Frachter, vor allem als Schiff mooganischer Sc
 
 ## Einsatz
 - Ein Ring aus mooganischen und gotalischen Schmugglern beliefert damit [[Mandalore (Fakten)|Mandalore]].
-- Schon vor dem Krieg kapern Maul, Cad Bane und Aurra Sing ein Exemplar. Es stürzt ab.
 
 ## Quellen
 - [Wookieepedia: Shekelesh-class freight gunship](https://starwars.fandom.com/wiki/Shekelesh-class_freight_gunship)

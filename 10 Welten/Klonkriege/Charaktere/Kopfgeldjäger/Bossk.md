@@ -32,7 +32,7 @@ Grüne Schuppenhaut, orangefarbene Augen, scharfe Zähne und Krallen.
 Granatwerfer Relby-v10, gelber Fluganzug.
 
 ## Persönlichkeit
-Launisch und ernst, hält sich aber streng an den Kodex der Gilde.
+Launisch und ernst, hält aber sein Wort.
 
 ## Fähigkeiten und Kampfstil
 Kräftig, geduldiger Jäger.

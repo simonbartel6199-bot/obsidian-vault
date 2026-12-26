@@ -22,7 +22,6 @@ Zabrak-Krieger von Dathomir, die den Nachtschwestern dienen.
 
 ## In den Klonkriegen
 - Aus ihren Reihen stammen Maul und sein Bruder Savage Opress.
-- Ihr Dorf wird im Krieg zerstört, sie ziehen in ein anderes um.
 
 ## Quellen
 - [Wookieepedia: Nightbrothers](https://starwars.fandom.com/wiki/Nightbrothers)

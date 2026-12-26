@@ -33,7 +33,7 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - **Ohne feste Gruppe:** [[Ackbar]] · [[Beru Whitesun]] · [[C-3PO]] · [[Cut Lawquane]] · [[Der Sohn]] · [[Der Vater]] · [[Dexter Jettster]] · [[Die Tochter]] · [[Katuunko]] · [[Königin Julia]] · [[Lama Su]] · [[Lee-Char]] · [[Letta Turmond]] · [[Miraj Scintel]] · [[Nala Se]] · [[Nossor Ri]] · [[Omega]] · [[Owen Lars]] · [[Papanoida]] · [[R2-D2]] · [[Rafa Martez]] · [[Suu Lawquane]] · [[Taun We]] · [[Tee Watt Kaa]] · [[Tion Medon]] · [[Trace Martez]]
 
 ## Gruppen
-[[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Kopfgeldjägergilde]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]
+[[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]
 
 ## Planeten
 - **Kernwelten:** [[Alderaan]] · [[Corellia]] · [[Coruscant (Fakten)|Coruscant]] · [[Kuat]]
@@ -42,7 +42,7 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - **Expansionsregion:** [[Umbara]]
 - **Mid Rim:** [[Bracca]] · [[Kashyyyk (Fakten)|Kashyyyk]] · [[Malastare]] · [[Naboo (Fakten)|Naboo]] · [[Ord Mantell]] · [[Ringo Vinda]]
 - **Outer Rim:** [[Abafar]] · [[Agamar]] · [[Anaxes]] · [[Christophsis]] · [[Concordia]] · [[Dantooine]] · [[Dathomir]] · [[Felucia]] · [[Florrum]] · [[Geonosis]] · [[Lola Sayu]] · [[Mandalore (Fakten)|Mandalore]] · [[Maridun]] · [[Mon Cala]] · [[Moraband]] · [[Mustafar (Fakten)|Mustafar]] · [[Mygeeto]] · [[Orto Plutonia]] · [[Pantora]] · [[Raxus Secundus]] · [[Rishi-Mond]] · [[Rodia]] · [[Ryloth]] · [[Saleucami]] · [[Scipio]] · [[Serenno]] · [[Tatooine (Fakten)|Tatooine]] · [[Utapau]] · [[Yerbana]] · [[Zygerria]]
-- **Hutt-Raum:** [[Nal Hutta]] · [[Nar Shaddaa (Fakten)|Nar Shaddaa]] · [[Toydaria]]
+- **Hutt-Raum:** [[Nal Hutta]] · [[Toydaria]]
 - **Wilder Raum:** [[Kamino]] · [[Mortis]] · [[Teth]]
 - **Unbekannte Regionen:** [[Ilum (Fakten)|Ilum]]
 
@@ -52,11 +52,11 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - **Fregatten:** [[Charger c70]] · [[Munificent-Klasse]] · [[Pelta-Klasse]]
 - **Kreuzer:** [[Acclamator-Klasse]] · [[Arquitens-Klasse]] · [[Consular-Klasse]] · [[Diamond-Klasse]] · [[Subjugator-Klasse]] · [[Venator-Klasse]]
 - **Schlachtschiffe:** [[Lucrehulk-Klasse]] · [[Providence-Klasse]] · [[Recusant-Klasse]]
-- **Kanonenboote:** [[DP20-Kanonenboot]] · [[HMP-Droidenkanonenboot]] · [[LAAT-c]] · [[LAAT-i]] · [[LAAT-le]]
-- **Landungsschiffe und Transporter:** [[C-9979]] · [[CSS-1]] · [[Coronet]] · [[Droch-Klasse]] · [[HAET-221]] · [[Hardcell-Klasse]] · [[Kom’rk-Klasse]] · [[Settie-Klasse]] · [[Trident-Klasse]]
+- **Kanonenboote:** [[HMP-Droidenkanonenboot]] · [[LAAT-c]] · [[LAAT-i]] · [[LAAT-le]]
+- **Landungsschiffe und Transporter:** [[C-9979]] · [[Coronet]] · [[Droch-Klasse]] · [[HAET-221]] · [[Hardcell-Klasse]] · [[Kom’rk-Klasse]] · [[Trident-Klasse]]
 - **Shuttles:** [[Eta-Klasse]] · [[Flarestar-Klasse]] · [[H-2-Shuttle]] · [[Maxillipede-Shuttle]] · [[Nu-Klasse]] · [[Nubische Jacht Typ H]] · [[Punworcca 116]] · [[Rho-Klasse]] · [[Sheathipede-Klasse]] · [[T-6-Shuttle]] · [[Theta-Klasse]]
-- **Frachter:** [[C-ROC]] · [[G9 Rigger]] · [[Gozanti-Klasse]] · [[HWK-290]] · [[Lucrehulk LH-3210]] · [[Shekelesh-Klasse]] · [[Twilight]] · [[YT-1300]] · [[YV-865 Aurore]]
-- **Raumstationen:** [[Cybloc-Station]] · [[FireStar II]] · [[Geierdroiden-Station]] · [[Golan I]] · [[Haven-Klasse]] · [[Kaliida Shoals]] · [[Lazarettstation Felucia]] · [[Lazarettstation Ord Cestus]] · [[Regalia-Station]] · [[Ringo-Vinda-Station]] · [[Skytop-Station]] · [[Todesstern (Klonkriege)]] · [[Valor-Station]]
+- **Frachter:** [[G9 Rigger]] · [[Gozanti-Klasse]] · [[Lucrehulk LH-3210]] · [[Shekelesh-Klasse]] · [[Twilight]] · [[YT-1300]] · [[YV-865 Aurore]]
+- **Raumstationen:** [[Cybloc-Station]] · [[Geierdroiden-Station]] · [[Haven-Klasse]] · [[Kaliida Shoals]] · [[Lazarettstation Felucia]] · [[Lazarettstation Ord Cestus]] · [[Ringo-Vinda-Station]] · [[Skytop-Station]] · [[Todesstern (Klonkriege)]] · [[Valor-Station]]
 
 ## Übersichten
 - ![[Charaktere Klonkriege.base]]
@@ -65,6 +65,7 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - ![[Raumschiffe Klonkriege.base]]
 
 ## Hinweise
+- **Kanon für Orte, Schiffe und Gruppen:** Sie müssen in denselben Filmen und Serien zu sehen sein oder dort genannt werden. Technische Daten und Hintergründe stammen auch aus Nachschlagewerken.
 - **Kanon für Personen:** Episode 2 und 3, „The Clone Wars“ und die Begleitserien („The Bad Batch“, „Tales of the …“). Personen aus Romanen und Comics gehören nicht dazu, und jede Person muss in den Klonkriegen wirklich vorgekommen sein.
 - **VSY** heißt „vor der Schlacht von Yavin“.
 - Stand der Recherche: 26.12.2026, Hauptquelle Wookieepedia (Kanon). Die Links stehen unten in jeder Notiz.

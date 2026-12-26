@@ -3,7 +3,6 @@ typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases: []
-sitz: "Murkhana City, Murkhana"
 seite: "Separatisten"
 tags:
   - "fraktion"
@@ -17,7 +16,6 @@ Vertreten im Rat und im Senat der Separatisten. Mehr zur Lebensweise und Bewaffn
 |---|---|
 | Art | Handelskonzern |
 | Führung | Magistrat Passel Argente |
-| Sitz | Murkhana City, Murkhana |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen

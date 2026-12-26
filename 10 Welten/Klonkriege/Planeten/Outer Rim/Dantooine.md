@@ -31,8 +31,7 @@ Ländliche Welt, überwiegend Grasland.
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
 ## In den Klonkriegen
-- **Schlacht von Dantooine (22 VSY):** Eine kleine Einheit der Republik besiegt eine riesige Droidenarmee.
+- **21 VSY:** Mace Windu hält die Stellung unter hohen Verlusten und wartet auf Nachschub.
 
 ## Quellen
 - [Wookieepedia: Dantooine](https://starwars.fandom.com/wiki/Dantooine)
-- [Wookieepedia: Battle of Dantooine (Clone Wars)](https://starwars.fandom.com/wiki/Battle_of_Dantooine_(Clone_Wars))

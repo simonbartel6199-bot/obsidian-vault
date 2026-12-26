@@ -8,7 +8,6 @@ fraktion:
   - "[[Kopfgeldjäger]]"
 gruppe: "Kopfgeldjäger"
 spezies: "Palliduvanerin"
-heimat: "[[Nar Shaddaa (Fakten)|Nar Shaddaa]]"
 status: "überlebt den Krieg"
 tags:
   - "figur"
@@ -21,7 +20,6 @@ tags:
 > **Spezies:** Palliduvanerin  
 > **Rolle:** Kopfgeldjägerin und Attentäterin  
 > **Zugehörigkeit:** [[Kopfgeldjäger]]  
-> **Heimat:** [[Nar Shaddaa (Fakten)|Nar Shaddaa]]  
 > **Geboren:** 51 VSY  
 > **Größe:** 1,83 m  
 > **Schüler:** [[Boba Fett]]

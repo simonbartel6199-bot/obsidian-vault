@@ -11,7 +11,7 @@ tags:
 ---
 # Schwarze Sonne
 
-Viele Mitglieder sind Falleen. Weiterer Stützpunkt auf [[Ord Mantell]].
+Viele Mitglieder sind Falleen.
 
 | Merkmal | Angabe |
 |---|---|

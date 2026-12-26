@@ -26,7 +26,6 @@ Uralter Orden der dunklen Seite der Macht und Erzfeind der Jedi. Diese Notiz bes
 - **Heute:** Es gibt keinen offenen Sitz. Die beiden Sith leben unter falscher Identität mitten in der Gesellschaft, der eine in der Führung der [[Galaktische Republik|Republik]], der andere an der Spitze der [[Separatisten]].
 - **Treffpunkt:** ein Industriegebiet auf [[Coruscant (Fakten)|Coruscant]], genannt „The Works“.
 - **[[Moraband]]:** die alte Heimat mit Tempeln und Gräbern im Tal der Dunklen Lords. Sie ist verlassen.
-- **Alte Stätten:** Tempel auf Malachor, eine Zitadelle auf Exegol und ein vergessener Schrein unter dem Jedi-Tempel auf Coruscant.
 
 ## Wie sie leben
 ### Regel der Zwei
@@ -65,7 +64,7 @@ Uralter Orden der dunklen Seite der Macht und Erzfeind der Jedi. Diese Notiz bes
 | [[Klonkrieger]] | Heimliche Waffe. Über den Chip im Gehirn lösen sie die Order 66 aus. |
 | [[Handelsföderation]] | Schon vor dem Krieg benutzt, etwa für die Invasion von [[Naboo (Fakten)]]. |
 | [[Geonosianer]] | Bauen Droiden und entwerfen den Todesstern, dessen Pläne an die Sith gehen. |
-| [[Nachtschwestern]] | Früher verbündet. Im Krieg lassen die Sith den Clan fast völlig auslöschen. |
+| [[Nachtschwestern]] | Im Krieg lassen die Sith den Clan fast völlig auslöschen. |
 | [[Nachtbrüder]] | Aus ihren Reihen holen sie sich Kämpfer. |
 | [[Pyke-Syndikat]] | Führt für sie den Mord aus, durch den sie an die Klonarmee kommen. |
 | [[Schattenkollektiv]] | Rivale. Ein verstoßener früherer Schüler führt es an. |

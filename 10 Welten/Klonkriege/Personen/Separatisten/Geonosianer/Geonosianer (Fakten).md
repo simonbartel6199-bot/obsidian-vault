@@ -16,7 +16,6 @@ Geflügeltes Insektenvolk und wichtigste Waffenschmiede der Separatisten. Diese 
 
 ## Herkunft
 - **[[Geonosis]]:** Früher lebten sie an der Oberfläche. Meteoriteneinschläge und Strahlenstürme trieben sie unter die Erde.
-- **Kolonien:** Es gibt weitere Stöcke auf Foundry und Hypori.
 
 ## Wo sie leben
 - **Stöcke:** turmartige Bauten aus Steinstaub und Tierdung mit einem riesigen Netz aus Gängen darunter.
@@ -41,7 +40,7 @@ Geflügeltes Insektenvolk und wichtigste Waffenschmiede der Separatisten. Diese 
 | Gruppe | Verhältnis |
 |---|---|
 | [[Separatisten]] | Bauen Droiden, Fahrzeuge und Waffen. Zu Beginn ist ihr Planet das geheime Hauptquartier. |
-| [[Galaktische Republik]] | Kriegsgegner. Nach der zweiten Schlacht sollen sie für die Republik bauen. |
+| [[Galaktische Republik]] | Kriegsgegner. |
 | [[Handelsföderation (Fakten)]] | Langjähriger Kunde für Fabriken und Droiden. |
 | [[Sith-Orden]] | Halfen dem Erzherzog an die Macht. |
 | [[Kopfgeldjäger]] | Misstrauen, mit Ausnahmen. |

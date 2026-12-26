@@ -30,9 +30,7 @@ Eisige Kristallwelt und Hochburg des Bankenclans.
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Intergalaktischer Bankenclan]] |
 
 ## In den Klonkriegen
-- **Dritte Schlacht von Mygeeto (um 19 VSY):** Depa Billaba siegt mit ihrem Bataillon, Grievous entkommt.
-- Während der Belagerungen im Outer Rim greift die Republik erneut an.
+- **19 VSY:** Während der Belagerungen im Outer Rim greift die Republik unter Ki-Adi-Mundi an. Bei der Order 66 erschießen ihn seine eigenen Klone.
 
 ## Quellen
 - [Wookieepedia: Mygeeto](https://starwars.fandom.com/wiki/Mygeeto)
-- [Wookieepedia: Third Battle of Mygeeto](https://starwars.fandom.com/wiki/Third_Battle_of_Mygeeto)
