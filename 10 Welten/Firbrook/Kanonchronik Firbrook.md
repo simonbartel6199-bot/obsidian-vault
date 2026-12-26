@@ -6,6 +6,18 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `e5346a2d` Nachtprüfung Gruppe A: Zählzeilen Klosterbrunn und Glenhaven, Kurviertel, Tristan Alltag, Pizzaofen, Dialogregeln, Geburtstage, Markttermine, Kleiderschrank Cilian, Simon nicht mehr im MVZ, Gérald montags, frühere Kollegin, Firestone GT Series, Fuhrpark mit Corvette, Frédérique und Justine, Umfeld Senara, Kurstraße, Hausbuch Kurstraße 5
+
+**Personen** (1)
+
+- Frédérique MacRae: Ämter Tätowiererin; Esme, Rhiannon; Herluinstraße und Bahnhofsviertel → Tätowiererin; Esme, Rhiannon, Justine; Herluinstraße und Bahnhofsviertel
+
+**Fahrzeuge, Teams und Feste** (3)
+
+- **neu:** Corvette #87 (Chevrolet Corvette Z06 GT3.R) (fahrzeug) – Typ Chevrolet Corvette Z06 GT3.R
+- **entfallen:** Wochenmarkt (termin)
+- **neu:** Wochenmarkt (termin) – Ort Hauptplatz, rund um Grahams Brunnen; Regel Mittwoch und Samstag, 5 bis 13 Uhr
+
 ## 2026-12-26 · `99fe3f3a` Cilian: Triumph Bonneville T40 bestellt (Lieferung Frühjahr 2027), Motorradausrüstung Kleiderschrank Kapitel 9
 
 **Fahrzeuge, Teams und Feste** (1)
