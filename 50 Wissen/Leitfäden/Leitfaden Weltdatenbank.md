@@ -192,7 +192,8 @@ nichts.
 
 **Weitere Prüfungen:** `pruefen`, Faktenabgleich und Kapitelprüfung laufen gegen Szenen und
 Kapitel (Leitfaden Storytelling, C6a); die Werkzeugtests mit `python3 tests/tests.py`; die
-Nachtprüfung führt alles über jede Welt zusammen und schreibt ihren Bericht in die Inbox.
+Nachtprüfung der Welt führt alles zusammen und schreibt ihren Bericht in die Inbox. Jede Welt hat
+ihre eigene Nachtprüfung mit eigenem Bericht und eigenem Stand; sie sieht nur ihre Welt.
 
 ---
 
@@ -210,6 +211,8 @@ Nachtprüfung führt alles über jede Welt zusammen und schreibt ihren Bericht i
 5. **Leere Kennungsregister** anlegen und `python3 weltdb.py bauen`.
 6. **`selbst`** muss ohne Dokumente fehlerfrei laufen.
 7. **Je neuem Dokumenttyp** vor dem ersten Band seine Lesestelle prüfen oder bauen (Abschnitt 9).
+8. **Automatik und eigene Nachtprüfung** einrichten: Nachführen der Datenbank nach jedem Push und
+   eine Nachtprüfung nur für diese Welt.
 
 ---
 

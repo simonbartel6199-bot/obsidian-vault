@@ -16,6 +16,7 @@ Weltdatenbank der Welt Klonkriege nach dem Leitfaden Weltdatenbank. Sie ist ein 
 | `welt_ids.json` | Kennungen aller Dinge außer Personen, nur vom Werkzeug geschrieben |
 | `personen_ids.json` | Kennungen der Personen, nur vom Werkzeug geschrieben |
 | `alle_notizen.sh` | Prüflauf nach jeder Änderung: bauen, `selbst`, `pruefen`, Tests |
+| `pflege.py` | führt die Datenbank nach jedem Push nach (Action „Weltdatenbank Klonkriege“); Bericht in `00 Inbox/Datenbank Klonkriege.md`, nur wenn etwas anzusehen ist |
 | `tests/tests.py` | Werkzeugtests mit erwarteten Ergebnissen in `tests/erwartet/` |
 
 ## Befehle
@@ -42,6 +43,8 @@ Weltdatenbank der Welt Klonkriege nach dem Leitfaden Weltdatenbank. Sie ist ein 
 | `python3 weltdb.py stand` | Zahlen der Datenbank |
 
 Von der Selbstprüfung laufen die Teile 1, 2, 3, 4 und 6. Die Teile 5, 7, 8 und 9 brauchen Kapitel, Adressen, Karten und Pläne, die es in dieser Welt nicht gibt.
+
+Die Nachtprüfung dieser Welt läuft getrennt von den anderen Welten: `python3 -I .github/nachtpruefung/nacht.py lauf . --welt Klonkriege` im Hauptordner des Vaults.
 
 ## Was gelesen wird
 

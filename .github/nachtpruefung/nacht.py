@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Nachtprüfung: prüft den ganzen Kanon aller Welten mechanisch und schreibt den Bericht in 00 Inbox.
+"""Nachtprüfung: prüft den ganzen Kanon einer Welt mechanisch und schreibt den Bericht in 00 Inbox.
 
-  nacht.py lauf <vault> [--datum JJJJ-MM-TT] [--werkzeuge <ordner>] [--ohne-stand]
-  nacht.py aenderungen <vault>          # seit der letzten Nacht geänderte Kanondokumente (für Claudes Lesung)
+Jede Welt hat ihre eigene Prüfung mit eigenem Bericht und eigenem Stand (Simon, 26.12.2026). Ein Lauf sieht nur seine Welt;
+ohne --welt ist es Firbrook. Berichtsname: „Nachtprüfung <Welt> <Datum>.md“.
+
+  nacht.py lauf <vault> [--welt <Name>] [--datum JJJJ-MM-TT] [--werkzeuge <ordner>]
+  nacht.py aenderungen <vault> [--welt <Name>]   # seit der letzten Nacht geänderte Kanondokumente (für Claudes Lesung)
   nacht.py inhalt <vault> <bericht.md> <befunde.md>   # Claudes inhaltliche Befunde in den Bericht einsetzen
-  nacht.py abschluss <vault>            # Stand (Commit, Fingerabdrücke) für die nächste Nacht festhalten
+  nacht.py abschluss <vault> [--welt <Name>]     # Stand (Commit, Fingerabdrücke) für die nächste Nacht festhalten
 
 Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge/):
   konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk; nur für Welten ohne eigene Namensdatenbank) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
@@ -17,12 +20,13 @@ Fuhrpark (Leergewicht + Nutzlast nicht über der zulässigen Gesamtmasse). Wikil
 Liest das Ausnahmenregister jeder Welt mit: Befunde, deren Kennzeichen (Funkrufname, Nummer, Name, Alias, typ,
 Satzanfang) oder Prüfungstitel dort in der Spalte Element steht – bei passendem Band in der Dokumentspalte –, gelten als
 gedeckt; sie stehen im Bericht in einem eigenen Abschnitt und zählen nicht als offen.
-Liest den Vault; schreibt nur den Bericht und .github/nachtpruefung/stand.json.
+Liest den Vault; schreibt nur den Bericht und den Stand der Welt (.github/nachtpruefung/stand.json für Firbrook,
+sonst stand_<Welt>.json).
 """
 import argparse, collections, datetime as dt, fnmatch, hashlib, json, os, re, subprocess, sys, tempfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
-STAND = os.path.join('.github', 'nachtpruefung', 'stand.json')
+STANDARD = 'Firbrook'
 MARKE = '<!-- INHALT -->'
 
 TITEL = {
@@ -108,6 +112,19 @@ def lauf_json(cmd):
 def welten(vault):
     wd = os.path.join(vault, '10 Welten')
     return sorted(d for d in os.listdir(wd) if os.path.isdir(os.path.join(wd, d)) and not d.startswith('.'))
+
+
+def stand_pfad(welt):
+    return os.path.join('.github', 'nachtpruefung', 'stand.json' if welt == STANDARD else f'stand_{welt}.json')
+
+
+def nur_diese_welt(welt, eintrag):
+    """Doppelte Namen zählen nur, wenn mindestens zwei der Notizen in dieser Welt liegen; None, wenn nicht."""
+    n = eintrag.get('notizen') if isinstance(eintrag, dict) else None
+    if not isinstance(n, list) or not all(isinstance(x, str) for x in n):
+        return eintrag
+    eigene = [x for x in n if not x.startswith('10 Welten/') or x.startswith(f'10 Welten/{welt}/')]
+    return dict(eintrag, notizen=eigene) if len(eigene) > 1 else None
 
 
 def lesen(p):
@@ -399,7 +416,7 @@ def wort_in(k, text):
 
 
 # ---------- Lauf
-def lauf(vault, werkzeuge):
+def lauf(vault, werkzeuge, welt):
     befunde, stoerungen, gedeckt, umfang = [], [], [], collections.Counter()
     regs = {}
 
@@ -418,7 +435,7 @@ def lauf(vault, werkzeuge):
             befunde.append(b)
 
     W = lambda n: os.path.join(werkzeuge, n)
-    for welt in welten(vault):
+    for welt in [welt]:
         rel = f'10 Welten/{welt}'
         wp = os.path.join(vault, rel)
         baende = os.path.join(wp, 'Bände')
@@ -433,7 +450,9 @@ def lauf(vault, werkzeuge):
         d, err = lauf_json(cmd)
         if err: stoerungen.append(f'{welt} verlinkung: {err}')
         for k in ('links_ohne_ziel', 'abschnitt_fehlt', 'mehrdeutige_namen', 'alias_kollisionen'):
-            for x in (d or {}).get(k, []): add(welt, k, x)
+            for x in (d or {}).get(k, []):
+                x = nur_diese_welt(welt, x)
+                if x: add(welt, k, x)
         for skript in ('form.py', 'abgleich.py'):
             d, err = lauf_json([W(skript), vault, rel])
             if err: stoerungen.append(f'{welt} {skript[:-3]}: {err}')
@@ -503,8 +522,8 @@ def lauf(vault, werkzeuge):
     return befunde, stoerungen, gedeckt, umfang
 
 
-def stand_lesen(vault):
-    p = os.path.join(vault, STAND)
+def stand_lesen(vault, welt=STANDARD):
+    p = os.path.join(vault, stand_pfad(welt))
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
 
 
@@ -512,13 +531,13 @@ def git(vault, *a):
     return subprocess.run(['git', '-c', 'core.quotepath=off', '-C', vault, *a], capture_output=True, text=True).stdout
 
 
-def aenderungen(vault):
-    st = stand_lesen(vault)
+def aenderungen(vault, welt=STANDARD):
+    st = stand_lesen(vault, welt)
     seit = st.get('commit')
     if not seit:
         return {'seit': None, 'dateien': [], 'hinweis': 'erste Nacht – keine Vergleichsbasis'}
     out = []
-    for z in git(vault, 'diff', '--numstat', seit, 'HEAD', '--', '10 Welten').splitlines():
+    for z in git(vault, 'diff', '--numstat', seit, 'HEAD', '--', f'10 Welten/{welt}').splitlines():
         plus, minus, pfad = z.split('\t', 2)
         if re.search(r'/Bände/[^/]+\.md$', pfad) and not re.search(r'Vorbildband', pfad) \
                 or (re.match(r'10 Welten/[^/]+/', pfad) and not re.search(r'/(Bände|Stichworte|Werkzeuge|Plaene|Erzählen|Handlung)/', pfad) and pfad.endswith('.md')):
@@ -529,15 +548,15 @@ def aenderungen(vault):
                              'Melden nur, wenn die Uhrzeit innerhalb desselben Strangs zurückspringt.']}
 
 
-def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=None):
+def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=None, welt=STANDARD):
     alt = set(vorher.get('befunde', []))
     bekannt = 'befunde' in vorher  # ein leerer Stand ist ein Stand, nicht die erste Nacht
     jetzt = {b['fp'] for b in befunde}
     neu = [b for b in befunde if b['fp'] not in alt] if bekannt else []
     erledigt = len(alt - jetzt)
     z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'tags: [bericht, nachtpruefung]', '---',
-         f'# Nachtprüfung {datum}', '',
-         f"*Ganzer Kanon aller Welten, automatisch in der Nacht geprüft. {len(befunde)} Befunde offen"
+         f'# Nachtprüfung {welt} {datum}', '',
+         f"*Ganzer Kanon der Welt {welt}, automatisch in der Nacht geprüft. {len(befunde)} Befunde offen"
          + (f", **{len(neu)} neu**, {erledigt} seit der letzten Nacht erledigt" if bekannt else ' (erste Nacht, alles gilt als Bestand)')
          + (f'; {len(gedeckt)} weitere sind durch das Ausnahmenregister gedeckt' if gedeckt else '')
          + '. Geändert wird nichts – Korrekturen nur nach deinem OK.*', '']
@@ -582,35 +601,41 @@ def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest='cmd', required=True)
-    a = sub.add_parser('lauf'); a.add_argument('vault'); a.add_argument('--datum'); a.add_argument('--werkzeuge')
-    a = sub.add_parser('aenderungen'); a.add_argument('vault')
+    a = sub.add_parser('lauf'); a.add_argument('vault'); a.add_argument('--datum'); a.add_argument('--werkzeuge'); a.add_argument('--welt', default=STANDARD)
+    a = sub.add_parser('aenderungen'); a.add_argument('vault'); a.add_argument('--welt', default=STANDARD)
     a = sub.add_parser('inhalt'); a.add_argument('vault'); a.add_argument('bericht'); a.add_argument('befunde')
-    a = sub.add_parser('abschluss'); a.add_argument('vault')
+    a = sub.add_parser('abschluss'); a.add_argument('vault'); a.add_argument('--welt', default=STANDARD)
     args = ap.parse_args()
     v = os.path.abspath(args.vault)
+    welt = getattr(args, 'welt', STANDARD)
+    if welt not in welten(v):
+        sys.exit(f'Welt „{welt}“ gibt es nicht. Vorhanden: ' + ', '.join(welten(v)))
     if args.cmd == 'lauf':
         datum = args.datum or dt.date.today().isoformat()
         wz = args.werkzeuge or os.path.join(v, '.github', 'nachtpruefung', 'werkzeuge')
-        befunde, stoer, gedeckt, umfang = lauf(v, wz)
-        vorher = stand_lesen(v)
-        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v), gedeckt, umfang)
-        ziel = os.path.join('00 Inbox', f'Nachtprüfung {datum}.md')
+        befunde, stoer, gedeckt, umfang = lauf(v, wz, welt)
+        vorher = stand_lesen(v, welt)
+        text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v, welt), gedeckt, umfang, welt)
+        ziel = os.path.join('00 Inbox', f'Nachtprüfung {welt} {datum}.md')
         open(os.path.join(v, ziel), 'w', encoding='utf-8').write(text)
-        json.dump({'befunde': befunde, 'gedeckt': gedeckt}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        json.dump({'welt': welt, 'befunde': befunde, 'gedeckt': gedeckt}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)
         c = collections.Counter(b['stufe'] for b in befunde)
         print(f"{len(befunde)} Befunde (" + ', '.join(f'{k} {c[k]}' for k in ORDNUNG if c[k]) + f"), neu {len(neu)}, durch Ausnahmenregister gedeckt {len(gedeckt)}, Störungen {len(stoer)}")
         print(f'Bericht: {ziel}')
     elif args.cmd == 'aenderungen':
-        print(json.dumps(aenderungen(v), ensure_ascii=False, indent=1))
+        print(json.dumps(aenderungen(v, welt), ensure_ascii=False, indent=1))
     elif args.cmd == 'inhalt':
         p = os.path.join(v, args.bericht)
         t = lesen(p); b = lesen(args.befunde).strip() or 'Keine inhaltlichen Widersprüche gefunden.'
         open(p, 'w', encoding='utf-8').write(t.replace(MARKE, b, 1))
     elif args.cmd == 'abschluss':
-        bf = json.load(open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), encoding='utf-8'))['befunde']
+        bf = json.load(open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), encoding='utf-8'))
+        if bf['welt'] != welt:
+            sys.exit(f"Der letzte Lauf war {bf['welt']}, nicht {welt}. Stand nicht gespeichert.")
+        bf = bf['befunde']
         os.makedirs(os.path.join(v, '.github', 'nachtpruefung'), exist_ok=True)
         json.dump({'commit': git(v, 'rev-parse', 'HEAD').strip(), 'datum': dt.date.today().isoformat(),
-                   'befunde': sorted({b['fp'] for b in bf})}, open(os.path.join(v, STAND), 'w', encoding='utf-8'), indent=1)
+                   'befunde': sorted({b['fp'] for b in bf})}, open(os.path.join(v, stand_pfad(welt)), 'w', encoding='utf-8'), indent=1)
         print('Stand gespeichert.')
 
 

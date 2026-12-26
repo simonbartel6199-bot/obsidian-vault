@@ -11,7 +11,7 @@ liegt (Europe/Berlin). Am 17.12. bleiben also die Berichte vom 15., 16. und 17. 
 Bericht jeder Art bleibt immer stehen, auch wenn er älter ist.
 
 Nur diese Arten werden angefasst (alles andere, auch einmalige Berichte in 00 Inbox, bleibt):
-  00 Inbox/Nachtprüfung JJJJ-MM-TT.md                         Claude, Nachtprüfung
+  00 Inbox/Nachtprüfung [<Welt> ]JJJJ-MM-TT.md                Claude, Nachtprüfung (je Welt)
   00 Inbox/Befundbericht JJJJ-MM-TT.md                        gemeinsamer Befundbericht
   .github/befunde/berichte/JJJJ-MM-TT-rN.md                   Archiv des Befundberichts
   .github/befunde/stand/JJJJ-MM-TT.json                       Tagesstand des Befundberichts
@@ -29,7 +29,7 @@ import re
 import sys
 
 ARTEN = [
-    ('Nachtprüfung', '00 Inbox/Nachtprüfung *.md', r'Nachtprüfung (\d{4})-(\d{2})-(\d{2})\.md$'),
+    ('Nachtprüfung', '00 Inbox/Nachtprüfung *.md', r'Nachtprüfung (?:[^/\d][^/]*? )?(\d{4})-(\d{2})-(\d{2})\.md$'),
     ('Befundbericht', '00 Inbox/Befundbericht *.md', r'Befundbericht (\d{4})-(\d{2})-(\d{2})\.md$'),
     ('Befundbericht-Archiv', '.github/befunde/berichte/*.md', r'(\d{4})-(\d{2})-(\d{2})-r\d+\.md$'),
     ('Befundbericht-Stand', '.github/befunde/stand/*.json', r'(\d{4})-(\d{2})-(\d{2})\.json$'),
@@ -47,6 +47,12 @@ def heute_berlin():
         return datetime.date.today()
 
 
+def welt_im_namen(pfad):
+    """Welt im Namen einer Nachtprüfung; Berichte ohne Welt (bis 26.12.2026) gehören zu Firbrook."""
+    m = re.match(r'Nachtprüfung (?:([^\d].*?) )?\d{4}-', os.path.basename(pfad))
+    return (m[1] or 'Firbrook') if m else ''
+
+
 def kandidaten(vault, grenze):
     """Gibt je Art die zu löschenden Dateien zurück; der neueste Bericht jeder Art bleibt."""
     weg = []
@@ -61,7 +67,7 @@ def kandidaten(vault, grenze):
             except ValueError:
                 continue
             # je Welt bzw. Ordner getrennt, damit jede Welt ihren neuesten Bericht behält
-            gruppen.setdefault(os.path.dirname(pfad), []).append((datum, pfad))
+            gruppen.setdefault((os.path.dirname(pfad), welt_im_namen(pfad)), []).append((datum, pfad))
         for liste in gruppen.values():
             liste.sort()
             neuester = liste[-1][1]
