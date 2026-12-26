@@ -6,6 +6,19 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `976fef6b` Motorsport: Protheroe Motorsport (Candlewick) im Vereinsbuch, Sioned Keating bei Barre, Starterfelder Kapitel 1 nach dem Muster der Clubserien (Entwurf)
+
+**Personen** (3)
+
+- Alexis Donovan: Ort (Art) Organisation → Viertel; Ämter 58 → Karosseriebauer, Fahrer bei Protheroe Motorsport; Main Street; 58; Fahrer; Fahrer, Startnummer 58
+- Fergie Protheroe: führt – → Protheroe Motorsport; Ort (Art) Organisation → Viertel; Ämter 59 → Teamchefin und Fahrerin von Protheroe Motorsport; Hang; 59; Teamchefin; Fahrer; Teamchefin und Fahrerin, Startnummer 59
+- Sioned Keating: Ämter 72 → 72; Fahrer; Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Barre Motorsport: vb_fahrer Mordecai Guillaume (45), Rhena Valentin (28) → Mordecai Guillaume (45), Sioned Keating (51), Rhena Valentin (28)
+- Protheroe Motorsport: vb_fahrer – → Fergie Protheroe (38), Alexis Donovan (28); vb_fahrzeuge – → zwei McLaren 720S GT3 Evo, ein Lastwagen mit Auflieger; vb_sitz – → Halle hinter dem Haus der Protheroes am Hang in Candlewick *(offen)*; vb_startnummern – → 58 und 59
+
 ## 2026-12-26 · `7e672f52` Band der weißen Kirche: Probe am ersten Donnerstag im Monat, Durchlauf sonntags vor dem Gottesdienst; Simon (Entwurf)
 
 **Fahrzeuge, Teams und Feste** (3)

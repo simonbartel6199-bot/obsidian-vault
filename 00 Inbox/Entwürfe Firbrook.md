@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**134 Entwürfe, 12 offene Punkte in 17 Dateien.**
+**138 Entwürfe, 13 offene Punkte in 19 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -161,6 +161,21 @@ dokumentart: arbeit
 | 1862 · Gründung nach dem Brand | 37 | offen | Bis 1862 löscht die Stadt mit einer Pflichtfeuerwehr: Jeder Hausbesitzer stellt Eimer und Mann, geführt vom Rat. Im Frühjahr 1862 brennt ein Speicher am Mühlkan |
 | Sonderfälle | 596 | offen | - **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang *(je Obj |
 | Wer sich kümmert | 622 | offen | / **Notfallseelsorge der Kirche** / kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an  |
+
+## Bände/Vereinsbuch_Motorsport.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 4.4 · Barre Motorsport, Stonehaven | 220 | Entwurf | **Sioned Keating (51), Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series** — Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne di |
+| 6.3 · Protheroe Motorsport, Candlewick *(Entwurf)* | 324 | Entwurf | ### 6.3 · Protheroe Motorsport, Candlewick *(Entwurf)* |
+| 6.3 · Protheroe Motorsport, Candlewick *(Entwurf)* | 329 | offen | / **Sitz** / Halle hinter dem Haus der Protheroes am Hang in Candlewick *(offen)* / |
+
+## Bände/Buch_der_Menschen_Doerfer.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Leise Verbindungen | 330 | Entwurf | **Alexis Donovan (28), Karosseriebauer, Fahrer bei Protheroe Motorsport** — arbeitet in der Werkstatt von Morcant Griffin und fährt in der Firestone GT Series d |
+| Leise Verbindungen | 369 | Entwurf | **Fergie Protheroe (38), Teamchefin und Fahrerin von Protheroe Motorsport** — kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone |
 
 ## Bände/Gebaeudefuehrer.md (2)
 

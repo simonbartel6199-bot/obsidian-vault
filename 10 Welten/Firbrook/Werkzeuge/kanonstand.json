@@ -25292,7 +25292,7 @@
 "außerhalb des Tals (Team mit Sitz in Stonehaven)"
 ],
 "ort_art": "außerhalb des Tals",
-"rolle": "72",
+"rolle": "72; Fahrer; Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series",
 "startnummer": "Firestone GT Series #72",
 "team": [
 "Barre Motorsport"
@@ -25339,8 +25339,8 @@
 "ort": [
 "Candlewick"
 ],
-"ort_art": "Organisation",
-"rolle": "58",
+"ort_art": "Viertel",
+"rolle": "Karosseriebauer, Fahrer bei Protheroe Motorsport; Main Street; 58; Fahrer; Fahrer, Startnummer 58",
 "startnummer": "Firestone GT Series #58",
 "team": [
 "Protheroe Motorsport"
@@ -25352,11 +25352,14 @@
 "art": "person",
 "f": {
 "alter": "38",
+"fuehrt": [
+"Protheroe Motorsport"
+],
 "ort": [
 "Candlewick"
 ],
-"ort_art": "Organisation",
-"rolle": "59",
+"ort_art": "Viertel",
+"rolle": "Teamchefin und Fahrerin von Protheroe Motorsport; Hang; 59; Teamchefin; Fahrer; Teamchefin und Fahrerin, Startnummer 59",
 "startnummer": "Firestone GT Series #59",
 "team": [
 "Protheroe Motorsport"
@@ -30140,7 +30143,7 @@
 "Firestone GT Series"
 ],
 "sitz": "Stonehaven",
-"vb_fahrer": "Mordecai Guillaume (45), Rhena Valentin (28)",
+"vb_fahrer": "Mordecai Guillaume (45), Sioned Keating (51), Rhena Valentin (28)",
 "vb_fahrzeuge": "ein BMW M240i Racing; in der Firestone GT Series zwei Ferrari 296 GT3 (Kapitel 6, Starterfelder); ein Lastwagen mit Werkstattaufbau",
 "vb_sitz": "Stonehaven",
 "vb_startnummern": "28; in der Firestone GT Series 27 und 72"
@@ -30957,7 +30960,11 @@
 "art": "team",
 "f": {
 "serie": "Firestone GT Series",
-"sitz": "Candlewick"
+"sitz": "Candlewick",
+"vb_fahrer": "Fergie Protheroe (38), Alexis Donovan (28)",
+"vb_fahrzeuge": "zwei McLaren 720S GT3 Evo, ein Lastwagen mit Auflieger",
+"vb_sitz": "Halle hinter dem Haus der Protheroes am Hang in Candlewick *(offen)*",
+"vb_startnummern": "58 und 59"
 },
 "name": "Protheroe Motorsport"
 },
