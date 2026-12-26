@@ -193,7 +193,7 @@ Alles andere ist kleinteilig: rund 13.850 Arbeitsplätze, die meisten in Betrieb
 | Versorgung und Verkehr | rund 550 | 3 % | Stadtwerke, Verkehrsbetriebe |
 | Sport und Rennstrecke | rund 300 | 2 % | Glenhaven Ring GmbH mit rund 140, Spielbetrieb der drei Profivereine mit rund 160 (Vereinsbücher) |
 | Land-, Alm- und Forstwirtschaft | rund 175 | 1 % | Themenband Land-, Alm- und Forstwirtschaft 14; Molkerei und Maschinenhof zählen beim Gewerbegebiet, die Forstreviere bei Verwaltung und Sicherheit |
-| Medien und Kultur | rund 220 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
+| Medien und Kultur | rund 230 | 1 % | Herald, Woche, Antenne, Kanal 9, Lichtspielhaus, Museen, Bibliothek |
 | **zusammen** | **rund 16.900** | **100 %** | |
 
 **Was daraus folgt.** Kein Arbeitgeber trägt die Stadt allein; der größte, das Krankenhaus, hat weniger als jeden zwanzigsten Arbeitsplatz. Die öffentliche Hand mit Krankenhaus, Verwaltung, Schulen, Kitas, Stadtwerken und Verkehrsbetrieben ist zusammen der breiteste Pfeiler und hält auch in schlechten Wintern. Am meisten hängt an den Gästen: Ein verregneter Advent oder ein schneearmer Winter trifft Gasthäuser, Läden und Handwerk gemeinsam, und weil viele Familien ein zweites Standbein haben, fängt das Tal es meist selbst auf. Rund 2.600 pendeln aus der Stadt hinaus, rund 700 herein, davon rund 400 von außerhalb des Tals; wer bleibt, findet fast in jedem Beruf Arbeit, nur nicht in der Industrie.

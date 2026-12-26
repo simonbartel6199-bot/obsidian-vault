@@ -1962,7 +1962,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **Saal 12 · Die Almen:** Murmeltier, Birkhuhn und Auerhuhn. In den Murmeltierbau kriecht man hinein, und es pfeift; die Almblumen darf man anfassen. „Wie verhalte ich mich?“ handelt von Herden, Hunden und Wanderern.
 - **Saal 13 · Wände und Grate:** Gämse, Steinbock, Dickhornschaf, Schneeziege, Schneehuhn und Mauerläufer. An den Hörnern des Steinbocks zählt man die Jahresringe, auf der Höhenleiter steigt man Stufe um Stufe zum Grat. Die Frage am Ende: „Wohin sollen die Tiere der Grate, wenn es wärmer wird?“
 - **Saal 14 · Hören und Forschen:** der Hörgang mit den Stimmen der Tiere zum Raten, der Spurenboden, in dem man Abdrücke gießt, und Schubladen mit Fellen und Federn zum Fühlen.
-- **Saal 15 · Forscherzimmer:** Lupen, Mikroskope und Bestimmungsbücher, der „Fund der Woche“, Stempel und Ausweis.
+- **Saal 15 · Forscherzimmer:** Lupen, Mikroskope und Bestimmungsbücher, Stempel und Ausweis. In der Mitte steht auf einem gedrechselten Sockel die Vitrine mit dem „Fund der Woche“ *(Entwurf)*, roter Samt unter Glas und ein Messingschild.
 
 **Der Museumsgarten.** Hinter dem Bau ein Garten von **ca. 78 × 62 m**, mit Wegen aus Kies und alten Linden an den Rändern. Darin ein Gesteinsgarten mit großen Blöcken der Gesteine des Tals in der Reihenfolge, in der sie im Berg liegen: unten Kalk und Dolomit der unteren Bank, darüber der dunkle Schiefer, darüber Kalk und Dolomit der oberen Bank, davor ein Findling aus der Moräne und ein Haufen Talschotter. Daneben ein Teich von **ca. 18 × 10 m** mit Schilf und einem Steg, eine Wiese mit den Blumen der Almen und ein Bienenhaus aus Holz. An der Lauchgasse liegt der Wirtschaftshof von **ca. 20 × 14 m** mit Zufahrt.
 

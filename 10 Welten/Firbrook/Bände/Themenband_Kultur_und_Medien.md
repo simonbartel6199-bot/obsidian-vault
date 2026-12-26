@@ -19,8 +19,8 @@ dokumentart: kanon
 |---|---|
 | **Was dazugehört** | Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen |
 | **Zuständig** | Amt 40 Schule, Kultur und Sport, Leitung Hélène Dupuis (53); die Medien sind private Häuser |
-| **Kulturhaushalt der Stadt** | rund **3,3 Mio. €** im Jahr, rund **86 €** je Einwohner *(Entwurf)*; davon rund die Hälfte für Bibliothek, Musikschule und Volkshochschule |
-| **Arbeitsplätze** | rund **220** in Kultur und Medien, davon rund 110 bei den Medien |
+| **Kulturhaushalt der Stadt** | rund **4 Mio. €** im Jahr, rund **105 €** je Einwohner; davon gut ein Drittel für Bibliothek, Musikschule und Volkshochschule |
+| **Arbeitsplätze** | rund **230** in Kultur und Medien, davon rund 110 bei den Medien |
 | **Ehrenamt** | rund **1.500** in den Vereinen der Kultur, Chören, Kapellen und Bühnen |
 | **Was es nicht gibt** | kein Theater mit eigenem Haus und Ensemble; Gastspiele kommen in die Arena und ins Kurhaus |
 
@@ -39,26 +39,26 @@ Was die Stadt selbst trägt, ist schlicht und solide: vier Museen, die Bibliothe
 | **Ausstellung zur Wasserversorgung**, Wasserturm (ST-11) | Stadt | Behälter, Schieber, die Wärterwohnung der MacGillebrides, der Brand von 1924 | rund **8.000** |
 | **Burgmuseum** (Bauwerksbuch Burg) | Burgherren | 14 Stationen, Harnischkammer, Schatzkammern, Rittersaal | in den 220.000 der Burg |
 | **Schatzkammer der Kathedrale** | Domkapitel | Reliquiare, Gewänder, Gerät | in den 900.000 der Kathedrale |
-| **Naturkundemuseum**, Herluinstraße 2–12 (ST-71) *(Entwurf)* | Stadt, aus dem Vermächtnis von Alphonse und Madeleine Le Goff | die Tiere des Tals vom Talboden bis zu den Graten, die Erdgeschichte vom warmen Meer bis heute, die Tierwelt vom Höhlenbären bis zu den Rückkehrern; Museumsgarten mit Gesteinsgarten und Teich | rund **45.000** |
+| **Naturkundemuseum**, Herluinstraße 2–12 (ST-71) | Stadt, aus dem Vermächtnis von Alphonse und Madeleine Le Goff | die Tiere des Tals vom Talboden bis zu den Graten, die Erdgeschichte vom warmen Meer bis heute, die Tierwelt vom Höhlenbären bis zu den Rückkehrern; Museumsgarten mit Gesteinsgarten und Teich | rund **45.000** |
 | **Museum im Zechenhaus**, Candlewick (BS-02) | Grubenverein | das Silber, die elf Namen, der Korb mit der Erde des Tals | in den 30.000 des Schaubergwerks |
 
 | Feld | Angabe |
 |---|---|
 | **Leitung der städtischen Museen** | **Victorine Monti** (46), Museumsleiterin bei Amt 40 |
-| **Personal** | rund **16** in den vier städtischen Museen (Kasse, Aufsicht, Haustechnik, eine Restauratorin, eine Präparatorin, eine Museumspädagogin) *(Entwurf)*, dazu rund **30** Ehrenamtliche, die meisten vom Turmverein |
+| **Personal** | rund **24** in den vier städtischen Museen, davon **14** im Naturkundemuseum (Kasse, Aufsicht, Haustechnik, eine Restauratorin, eine Präparatorin, eine Museumspädagogin), dazu rund **30** Ehrenamtliche, die meisten vom Turmverein |
 | **Sonderausstellungen** | eine im Jahr, im Sommer im Spital der Nuala; im Advent im Roten Turm „Weihnachten im alten Tal“ |
-| **Gemeinsame Karte** | Museumskarte für alle vier städtischen Museen **12 €**, mit Gästekarte **9 €** *(Entwurf)*; im Naturkundemuseum haben Kinder freien Eintritt |
+| **Gemeinsame Karte** | Museumskarte für alle vier städtischen Museen **12 €**, mit Gästekarte **9 €**; im Naturkundemuseum haben Kinder freien Eintritt |
 
 Die Museen der Stadt liegen nah beieinander: der Rote Turm in der Neustadt, das Spital vor dem Untertor, der Wasserturm in den Fachwerkgassen und vor dem Südtor das Naturkundemuseum. Die drei kleinen schafft man an einem Tag; im Naturkundemuseum bleiben Familien meist einen halben. Die großen Sammlungen liegen auf der Burg und in der Kathedrale, bei ihren eigenen Herren.
 
 **Victorine Monti (46), Museumsleiterin bei Amt 40** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt.
 
-**Das Naturkundemuseum** *(Entwurf)*. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen darf. Unten führt der Rundgang vom warmen Meer bis in die Höhle der ersten Menschen, oben vom Ende des Eises bis zu den Tieren, die heute an den Graten leben. Die Säle beschreibt der Gebäudeführer (ST-71).
+**Das Naturkundemuseum**. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen darf. Unten führt der Rundgang vom warmen Meer bis in die Höhle der ersten Menschen, oben vom Ende des Eises bis zu den Tieren, die heute an den Graten leben. Die Säle beschreibt der Gebäudeführer (ST-71).
 
 - **Für Kinder:** freier Eintritt, wie es im Vermächtnis steht, dazu das Forscherheft. Wer in allen Sälen einen Stempel geholt hat, bekommt den Forscherausweis, und manche Eltern tragen ihren noch im Geldbeutel.
 - **Für Schulen:** Führungen und Stunden in den beiden Werkräumen mit der Museumspädagogin; im Sommer wird am Teich gekeschert.
 - **Für Familien:** an den Wochenenden Führungen durch das Haus.
-- **Für alle, die es genau wissen wollen:** freitags „Frag die Präparatorin“ am Fenster der Werkstatt und jeden Tag der Bestimmungstisch, an den man seinen eigenen Fund bringt. Der schönste liegt als „Fund der Woche“ im Forscherzimmer, mit dem Namen dessen, der ihn gefunden hat.
+- **Für alle, die es genau wissen wollen:** freitags „Frag die Präparatorin“ am Fenster der Werkstatt und jeden Tag der Bestimmungstisch, an den man seinen eigenen Fund bringt. *(Entwurf)* Was sein Finder für eine Sensation hält, wird „Fund der Woche“: Es liegt sieben Tage lang im Forscherzimmer auf rotem Samt unter Glas, auf dem Messingschild der Name und die Deutung des Finders, darunter mit demselben Ernst der Befund des Museums. Bisher war es noch nie eine Sensation.
 - **Im Festsaal:** Von November bis März erzählen die Ranger vom Amt 69 einmal im Monat abends, was sie in den Bergen gesehen haben.
 - **Im Advent:** Man geht abends mit Laternen durch den Garten.
 
@@ -439,11 +439,11 @@ Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten ge
 | Posten | Betrag im Jahr |
 |---|---|
 | Stadtbibliothek, Musikschule, Volkshochschule | rund **1,5 Mio. €** |
-| vier Museen | rund **1,0 Mio. €** *(Entwurf)* |
+| vier Museen | rund **1,7 Mio. €** |
 | Zuschüsse an Vereine und Projekte | rund **0,3 Mio. €** |
 | Saalmieten und Veranstaltungen der Stadt, darunter der Neujahrsempfang | rund **0,3 Mio. €** |
 | Lichtspielhaus, Rücklage für Orgel und Schild | rund **0,2 Mio. €** |
-| **zusammen** | rund **3,3 Mio. €** *(Entwurf)* |
+| **zusammen** | rund **4 Mio. €** |
 
 Was die Stadt bezahlt, ist das Gerüst: die Häuser, in denen gelernt, gelesen und ausgestellt wird. Alles, was darüber hinaus klingt und leuchtet, tragen andere, die Kur, die Kirchen, die Vereine und drei Medienhäuser, die von ihren Lesern, Hörern und Zuschauern leben.
 

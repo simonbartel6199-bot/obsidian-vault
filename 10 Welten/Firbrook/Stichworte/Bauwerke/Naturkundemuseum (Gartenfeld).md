@@ -40,6 +40,10 @@ Baujahre 1906–1909, Umbau 2015–2017 · neoflämische Renaissance des Bahnhof
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · A]]
+- [[Organisationsband_Stadtverwaltung]]
+  - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
+- [[Privates_Netz_Firbrook]]
+  - [[Privates_Netz_Firbrook#Im Naturkundemuseum]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#2 · Museen]]
 - [[Viertelband_Gartenfeld]]

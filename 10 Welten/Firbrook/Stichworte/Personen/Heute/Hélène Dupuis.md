@@ -7,7 +7,7 @@ aliases: ["Leitung Hélène Dupuis", "FB-P-00499"]
 alter: 53
 viertel: []
 organisation: ["[[Stadtverwaltung Firbrook]]"]
-rolle: "40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio"
+rolle: "40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 4 Mio"
 ort: ["[[Rathaus (Neustadt)]]"]
 ort_art: "Organisation"
 quelle: ["Organisationsband_Stadtverwaltung", "Themenband_Kultur_und_Medien"]
@@ -18,7 +18,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-53 Jahre · 40 Schule, Kultur und Sport · 40 Schule, Kultur und Sport · Kulturhaushalt rund 3 Mio. € (Themenband Kultur und Medien) · Zuständig · Stadtverwaltung Firbrook
+53 Jahre · 40 Schule, Kultur und Sport · 40 Schule, Kultur und Sport · Kulturhaushalt rund 4 Mio. € (Themenband Kultur und Medien) · Zuständig · Stadtverwaltung Firbrook
 
 ## Stichworte
 - kämpft um jede Turnhalle und jede Bühne; sitzt in mehr Vereinen, als sie zählen kann
