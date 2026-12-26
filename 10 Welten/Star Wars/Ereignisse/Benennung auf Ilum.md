@@ -2,6 +2,7 @@
 typ: "ereignis"
 dokumentart: kanon
 welt: "[[Star Wars]]"
+aliases: []
 zeitpunkt: "Seyna 17 J."
 ort: "[[Ilum]]"
 beteiligte:

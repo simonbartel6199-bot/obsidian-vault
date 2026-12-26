@@ -6,7 +6,12 @@ tags: [welt]
 ---
 # Star Wars – Originalgeschichte
 
-Eigene Geschichte im Star-Wars-Universum mit eigenen Figuren aus Sith- und Jedi-Tradition. Visueller Stil der Hauptfiguren: fotorealistisch, Live-Action.
+Eigene Geschichte im Star-Wars-Universum nach Episode 6, mit eigenen Figuren aus Sith- und Jedi-Tradition. Visueller Stil der Hauptfiguren: fotorealistisch, Live-Action.
+
+## Die Geschichte
+- **[[Die Asche von Vael'Koth]]**: der erste Bogen in 15 Kapiteln, dazu alle offenen Handlungsstränge
+- [[Suche nach dem Holocron]]
+- [[Zeitleiste Star Wars]]
 
 ## Hauptfiguren
 **Sith**
@@ -19,7 +24,8 @@ Eigene Geschichte im Star-Wars-Universum mit eigenen Figuren aus Sith- und Jedi-
 - [[Dara Mell]]
 
 **Weitere**
-- [[Uralter Krieger]] (unbenannter Antagonist)
+- [[Leia Organa]] · [[Luke Skywalker]] · [[Ress]] · [[Doktor Arev Naas]]
+- [[Schwerer Wächter]] · [[Tempel-Wächter]]
 
 ## Fraktionen und Kulturen
 - [[Sith]] · [[Jedi]] · [[Inquisitoren]]
@@ -28,19 +34,26 @@ Eigene Geschichte im Star-Wars-Universum mit eigenen Figuren aus Sith- und Jedi-
 ## Orte
 - [[Vael'Koth]] im [[Koth-System]]
   - [[Drak'Thal]] · [[Vael'Nok]] · [[Tempel der Stille]] · [[Monolith von Vael'Koth]]
-- [[Korriban]] · [[Mustafar]] · [[Ilum]] · [[Kashyyyk]] · [[Naboo]]
+- [[Kashyyyk]] mit dem [[Koth'Vari-Tempel auf Kashyyyk]]
+- [[Coruscant]] mit dem [[Jedi-Tempel auf Coruscant]]
+- [[Korriban]] mit der [[Korriban-Akademie]]
+- [[Yavin 4]] · [[Ahch-To]] · [[Ilum]] · [[Naboo]] · [[Carida]] · [[Mustafar]]
+- [[Nar Shaddaa]] · [[Tatooine]] · [[Mandalore]] · [[Malachor]] · [[Jedha]]
 
 ## Schiffe und Objekte
-- [[Vhar'Keth]]
-- [[Dara (Schiff)]]
-- [[Holocron der Koth'Vari]]
+- [[Vhar'Keth]] · [[Dara (Schiff)]] · [[Y-Flügler auf Yavin 4]]
+- [[Objekt aus Kashyyyk]] · [[Holocron der Koth'Vari]] · [[Kette von Dara Mell]]
 
 ## Lore
-- [[Regel der Zwei]]
+- [[Regel der Zwei]] · [[Koth'Vari-Schrift]]
 
-## Handlung
-- [[Suche nach dem Holocron]]
-- [[Zeitleiste Star Wars]]
+## Weitere Geschichten
+Eigenständig und **kein Kanon** für diese Geschichte, auch wenn ein Tolan Vesk vorkommt:
+- [[Neue Geschichte (Dooku-Zeit)]]
+- [[Lyra und Mael (Sequel-Ära)]]
+
+## Quellen und Vorrang
+Bei Widerspruch gilt (Festlegung vom 26.12.2026): [[Die Asche von VaelKoth Chronik.pdf]], dann [[Star Wars Charakterbibel.docx]], dann ältere Notizen im Vault.
 
 ## Übersichten
 - ![[Figuren.base]]

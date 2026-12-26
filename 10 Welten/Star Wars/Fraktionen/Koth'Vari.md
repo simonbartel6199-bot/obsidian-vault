@@ -2,8 +2,8 @@
 typ: "fraktion"
 dokumentart: kanon
 welt: "[[Star Wars]]"
-sitz: "[[Vael'Nok]]"
 aliases: []
+sitz: "[[Vael'Nok]]"
 tags:
   - "fraktion"
   - "kultur"
@@ -11,12 +11,20 @@ tags:
 
 # Koth'Vari
 
-Untergegangene Kultur auf [[Vael'Koth]].
+Vollständig vergessene Zivilisation auf [[Vael'Koth]], die die Macht als dritten Weg verstand: weder Jedi noch Sith.
 
 ## Spuren
 - [[Vael'Nok]], ihre frühere Hauptstadt, heute zum Großteil im Sand versunken
-- Inschriften am [[Tempel der Stille]]
-- [[Holocron der Koth'Vari]]
+- [[Tempel der Stille]] und [[Monolith von Vael'Koth]]
+- [[Koth'Vari-Tempel auf Kashyyyk]], von derselben Hand gebaut
+- [[Koth'Vari-Schrift]], nur in Fragmenten erhalten und unübersetzt
+- [[Schwerer Wächter]] und [[Tempel-Wächter]], hohle Rüstungen mit gespeichertem Willen
+- [[Objekt aus Kashyyyk]]
+- [[Holocron der Koth'Vari]], bisher nicht gefunden
+
+## Wer nach ihnen sucht
+- [[Darth Morvaan]] seit seinem 25. Lebensjahr
+- [[Tolan Vesk]] und [[Dara Mell]]
 
 ## Nachfahren
 > [!warning]- Spoiler
@@ -24,4 +32,4 @@ Untergegangene Kultur auf [[Vael'Koth]].
 
 ## Offene Fragen
 - Verhältnis zu den [[Vael'Khari]]?
-- Sind sie die untergegangene Machtkultur des [[Uralter Krieger|uralten Kriegers]]?
+- Warum steht einer ihrer Tempel auf Kashyyyk?

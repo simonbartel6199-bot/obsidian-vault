@@ -2,8 +2,8 @@
 typ: "fraktion"
 dokumentart: kanon
 welt: "[[Star Wars]]"
-sitz: "[[Drak'Thal]]"
 aliases: []
+sitz: "[[Drak'Thal]]"
 tags:
   - "fraktion"
   - "kultur"

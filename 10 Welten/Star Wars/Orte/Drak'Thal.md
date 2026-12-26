@@ -1,10 +1,10 @@
 ---
 typ: "ort"
 dokumentart: kanon
-ortstyp: "Stadt"
 welt: "[[Star Wars]]"
-liegt_in: "[[Vael'Koth]]"
 aliases: []
+ortstyp: "Stadt"
+liegt_in: "[[Vael'Koth]]"
 tags:
   - "ort"
   - "stadt"
@@ -12,4 +12,4 @@ tags:
 
 # Drak'Thal
 
-Unterirdische Höhlenstadt und einzige Siedlung auf [[Vael'Koth]]. Heimat der [[Vael'Khari]].
+Unterirdische Höhlenstadt und einzige Siedlung auf [[Vael'Koth]]. Heimat der [[Vael'Khari]] und Herkunftsort von [[Darth Morvaan]].

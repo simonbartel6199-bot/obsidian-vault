@@ -1,10 +1,10 @@
 ---
 typ: "ort"
 dokumentart: kanon
-ortstyp: "Planet"
 welt: "[[Star Wars]]"
-liegt_in: 
 aliases: []
+ortstyp: "Planet"
+liegt_in:
 tags:
   - "ort"
   - "planet"
@@ -15,4 +15,9 @@ tags:
 
 Kanon-Ort. Bezüge zur eigenen Geschichte:
 
-Hier sucht [[Tolan Vesk]] das [[Holocron der Koth'Vari]]. [[Dara Mell]] ist auf dem Weg hierher.
+Schauplatz der Kapitel 1 bis 9 von [[Die Asche von Vael'Koth]]. [[Tolan Vesk]] suchte hier das [[Holocron der Koth'Vari]].
+
+## Wichtige Orte
+- **Rwookrrorro:** Hauptstadt. Tolan fragt hier die Wookiees nach Hinweisen, versteht aber kein Shyriiwook. Der älteste Wookiee wird vorsichtig, als er die Runen sieht.
+- **Shadowlands:** der Unterwald. Hier verlor Tolan seinen Übersetzer.
+- [[Koth'Vari-Tempel auf Kashyyyk]]: tief in den Shadowlands

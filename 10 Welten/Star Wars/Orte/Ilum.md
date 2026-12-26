@@ -1,10 +1,10 @@
 ---
 typ: "ort"
 dokumentart: kanon
-ortstyp: "Planet"
 welt: "[[Star Wars]]"
-liegt_in: 
 aliases: []
+ortstyp: "Planet"
+liegt_in:
 tags:
   - "ort"
   - "planet"
@@ -15,4 +15,5 @@ tags:
 
 Kanon-Ort. Bezüge zur eigenen Geschichte:
 
-Hier wurde [[Darth Vaelith]] mit 17 benannt → [[Benennung auf Ilum]].
+- [[Darth Vaelith]] erhielt hier mit 17 ihren Namen → [[Benennung auf Ilum]]
+- [[Tolan Vesk]] fand hier nach dem [[Absturz]] seinen grünen Kyberkristall

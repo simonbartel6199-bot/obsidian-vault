@@ -1,12 +1,12 @@
 ---
 typ: "objekt"
 dokumentart: kanon
-objekttyp: "Holocron"
 welt: "[[Star Wars]]"
-besitzer: 
 aliases:
   - "Koth'Vari-Holocron"
   - "Holocron"
+objekttyp: "Holocron"
+besitzer:
 tags:
   - "objekt"
   - "artefakt"
@@ -14,9 +14,9 @@ tags:
 
 # Holocron der Koth'Vari
 
-Artefakt der [[Koth'Vari]]. [[Tolan Vesk]] sucht es auf [[Kashyyyk]].
+Vermutetes Artefakt der [[Koth'Vari]]. [[Tolan Vesk]] entdeckte seine Spur in alten Archiven im [[Jedi-Tempel auf Coruscant]] und suchte es auf [[Kashyyyk]]. Dort fand sich statt des Holocrons das [[Objekt aus Kashyyyk]].
 
 ## Offene Fragen
+- Gibt es das Holocron überhaupt, und wo ist es?
 - Was steht darin?
-- Warum liegt es auf Kashyyyk?
-- Weiß [[Darth Morvaan]] davon?
+- [[Darth Morvaan]] und [[Darth Vaelith]] wussten auf Kashyyyk nichts davon. Wissen sie es jetzt?

@@ -2,6 +2,7 @@
 typ: "ereignis"
 dokumentart: kanon
 welt: "[[Star Wars]]"
+aliases: []
 zeitpunkt: "Morvaan 14 J."
 ort: "[[Tempel der Stille]]"
 beteiligte:
@@ -12,7 +13,7 @@ tags:
 
 # Ereignis am Tempel der Stille
 
-Ein entscheidendes Ereignis im Leben des 14-jährigen Kael Drenthas.
+Der Tempel öffnet sich dem 14-jährigen Kael Drenthas. Nach drei Tagen kommt er verändert wieder heraus. Später beschreibt er den Moment so: „Als würde jemand den Namen aussprechen, den man sein ganzes Leben hatte, ohne ihn je gehört zu haben.“
 
 ## Offene Fragen
-- Was genau passiert?
+- Was geschah in den drei Tagen?

@@ -2,8 +2,8 @@
 typ: "fraktion"
 dokumentart: kanon
 welt: "[[Star Wars]]"
-sitz: 
 aliases: []
+sitz:
 tags:
   - "fraktion"
 ---
@@ -11,7 +11,7 @@ tags:
 # Sith
 
 ## Mitglieder
-- [[Darth Sevreth]]
+- [[Darth Sevreth]] (Schicksal unbekannt)
 - [[Darth Morvaan]]
 - [[Darth Vaelith]]
 
@@ -19,4 +19,7 @@ tags:
 - [[Regel der Zwei]], von Darth Sevreth wieder eingesetzt
 
 ## Orte
-- [[Korriban]]
+- [[Korriban]] mit der [[Korriban-Akademie]]
+
+## Stand der Dinge
+Bis zum Treffen auf Kashyyyk wussten Jedi und Sith nicht, dass von der jeweils anderen Seite noch jemand existiert ([[Kapitel 05 Eine brüchige Allianz]]).

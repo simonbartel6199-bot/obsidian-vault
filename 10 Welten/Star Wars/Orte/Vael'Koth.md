@@ -1,10 +1,10 @@
 ---
 typ: "ort"
 dokumentart: kanon
-ortstyp: "Planet"
 welt: "[[Star Wars]]"
-liegt_in: "[[Koth-System]]"
 aliases: []
+ortstyp: "Planet"
+liegt_in: "[[Koth-System]]"
 tags:
   - "ort"
   - "planet"
@@ -12,10 +12,12 @@ tags:
 
 # Vael'Koth
 
-Heimatwelt von [[Darth Morvaan]]. Liegt im Outer Rim im [[Koth-System]] und umkreist zwei kalte Sonnen.
+![[VaelKoth.jpg|500]]
+
+Heimatwelt von [[Darth Morvaan]]. Liegt im Outer Rim im [[Koth-System]] und umkreist zwei blasse, kalte Sonnen.
 
 ## Geografie und Klima
-Tiefrote Sandwüste, dunkle Basaltformationen, violettgrauer Himmel.
+Tiefrote Sandwüste, dunkle Basaltformationen, violettgrauer Himmel. Die Sonnen werfen Schatten, ohne zu wärmen. Die Stille des Planeten wirkt wie eine eigene Präsenz, nicht nur wie das Fehlen von Klang.
 
 ## Bewohner
 - [[Vael'Khari]]
@@ -25,3 +27,8 @@ Tiefrote Sandwüste, dunkle Basaltformationen, violettgrauer Himmel.
 - [[Vael'Nok]]
 - [[Tempel der Stille]]
 - [[Monolith von Vael'Koth]]
+
+## Ereignisse hier
+- [[Verschwinden der Mutter]]
+- [[Ereignis am Tempel der Stille]]
+- [[Kapitel 11 Vael'Koth – das Warten]]
