@@ -2,7 +2,8 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases: []
+aliases:
+  - "Hutte"
 sitz: "Nal Hutta"
 seite: "neutral, im Krieg mit der Republik verbündet"
 tags:

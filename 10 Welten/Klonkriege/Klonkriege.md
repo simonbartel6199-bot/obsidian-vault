@@ -6,7 +6,10 @@ tags: [welt]
 ---
 # Klonkriege
 
-Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, Raumschiffe, Gruppen und Charaktere enthalten recherchierte Fakten aus dem offiziellen Star-Wars-Kanon.
+Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, Raumschiffe, Völker, Gruppen und Charaktere enthalten recherchierte Fakten aus dem offiziellen Star-Wars-Kanon.
+
+## Kriegschronik
+[[Kriegschronik]]: der Verlauf des Krieges von Geonosis bis zum Imperium, Jahr für Jahr.
 
 ## Personen
 Nur Beschreibungen der Gruppen. Einzelne Personen stehen unter Charaktere.
@@ -31,6 +34,13 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - **Syndikate und Piraten:** [[Hondo Ohnaka]] · [[Lom Pyke]] · [[Sy Snootles]] · [[Ziton Moj]]
 - **Widerstand:** [[Cham Syndulla]] · [[Lux Bonteri]] · [[Numa]] · [[Saw Gerrera]] · [[Steela Gerrera]]
 - **Ohne feste Gruppe:** [[Ackbar]] · [[Beru Whitesun]] · [[C-3PO]] · [[Cut Lawquane]] · [[Der Sohn]] · [[Der Vater]] · [[Dexter Jettster]] · [[Die Tochter]] · [[Katuunko]] · [[Königin Julia]] · [[Lama Su]] · [[Lee-Char]] · [[Letta Turmond]] · [[Miraj Scintel]] · [[Nala Se]] · [[Nossor Ri]] · [[Omega]] · [[Owen Lars]] · [[Papanoida]] · [[R2-D2]] · [[Rafa Martez]] · [[Suu Lawquane]] · [[Taun We]] · [[Tee Watt Kaa]] · [[Tion Medon]] · [[Trace Martez]]
+
+## Völker
+Herkunft, Körper, Lebensweise und Rolle im Krieg.
+
+[[Amani]] · [[Aqualishaner]] · [[Bardottaner]] · [[Besalisken]] · [[Bith]] · [[Cereaner]] · [[Chagrianer]] · [[Clawditen]] · [[Cosianer]] · [[Dathomirianer]] · [[Dugs]] · [[Duros]] · [[Falleen]] · [[Felucianer]] · [[Gossam]] · [[Gran]] · [[Gungans]] · [[Harch]] · [[Iktotchi]] · [[Ithorianer]] · [[Jawas]] · [[Kaleesh]] · [[Kaminoaner]] · [[Karkarodon]] · [[Kel Dor]] · [[Kerkoiden]] · [[Kiffar]] · [[Klatooinianer]] · [[Koorivar]] · [[Kyuzo]] · [[Lannik]] · [[Lurmen]] · [[Menschen]] · [[Mikkianer]] · [[Mirialaner]] · [[Mon Calamari]] · [[Mustafarianer]] · [[Muuns]] · [[Nautolaner]] · [[Neimoidianer]] · [[Nikto]] · [[Palliduvaner]] · [[Pantoraner]] · [[Parwaner]] · [[Patrolianer]] · [[Pau’aner]] · [[Pa’lowick]] · [[Phindianer]] · [[Pykes]] · [[Quarren]] · [[Rodianer]] · [[Selkath]] · [[Skakoaner]] · [[Snivvianer]] · [[Talz]] · [[Terrelian Jango Jumper]] · [[Theelin]] · [[Thisspiasianer]] · [[Tholothianer]] · [[Togruta]] · [[Toydarianer]] · [[Trandoshaner]] · [[Tusken-Räuber]] · [[Twi’leks]] · [[Ugnaughts]] · [[Umbaraner (Fakten)|Umbaraner]] · [[Utai]] · [[Weequay]] · [[Zabrak]] · [[Zilkin]] · [[Zygerrianer]]
+
+Schon unter Personen beschrieben: [[Geonosianer (Fakten)|Geonosianer]] · [[Hutten (Fakten)|Hutten]] · [[Wookiees]]
 
 ## Gruppen
 [[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]
@@ -63,9 +73,10 @@ Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 - ![[Gruppen Klonkriege.base]]
 - ![[Planeten Klonkriege.base]]
 - ![[Raumschiffe Klonkriege.base]]
+- ![[Völker Klonkriege.base]]
 
 ## Hinweise
-- **Kanon für Orte, Schiffe und Gruppen:** Sie müssen in denselben Filmen und Serien zu sehen sein oder dort genannt werden. Technische Daten und Hintergründe stammen auch aus Nachschlagewerken.
+- **Kanon für Orte, Schiffe, Völker und Gruppen:** Sie müssen in denselben Filmen und Serien zu sehen sein oder dort genannt werden. Technische Daten und Hintergründe stammen auch aus Nachschlagewerken.
 - **Kanon für Personen:** Episode 2 und 3, „The Clone Wars“ und die Begleitserien („The Bad Batch“, „Tales of the …“). Personen aus Romanen und Comics gehören nicht dazu, und jede Person muss in den Klonkriegen wirklich vorgekommen sein.
 - **VSY** heißt „vor der Schlacht von Yavin“.
 - Stand der Recherche: 26.12.2026, Hauptquelle Wookieepedia (Kanon). Die Links stehen unten in jeder Notiz.

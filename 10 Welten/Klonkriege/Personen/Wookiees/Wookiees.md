@@ -2,6 +2,8 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases:
+  - "Wookiee"
 sitz: "Kashyyyk"
 seite: "Republik"
 tags:
@@ -45,7 +47,7 @@ Großes, behaartes Waldvolk und einer der treuesten Verbündeten der Republik. D
 | [[Jedi (Fakten)]] | Gute Beziehungen. Sie helfen ihnen nach der Order 66 bei der Flucht. |
 | [[Klonkrieger]] | Erst Waffenbrüder. Nach der Order 66 töten die Klone viele Wookiees. |
 | [[Separatisten]] | Feinde, die ihre Heimat erobern wollen. |
-| Trandoshaner | Verhasste Erzfeinde, die Wookiees jagen. |
+| [[Trandoshaner]] | Verhasste Erzfeinde, die Wookiees jagen. |
 
 ## Bewaffnung
 - **Bogenspanner:** die typische Waffe, von Hand gebaut.

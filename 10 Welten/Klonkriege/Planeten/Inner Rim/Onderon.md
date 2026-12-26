@@ -32,7 +32,7 @@ Dschungelwelt mit einer Monarchie. Im Senat der Separatisten sitzen erst Mina Bo
 | Zugehörigkeit im Krieg | erst [[Separatisten]], dann [[Galaktische Republik]] |
 
 ## In den Klonkriegen
-- **Bürgerkrieg von Onderon:** Die [[Onderon-Rebellen]] stürzen mit Hilfe der Jedi König Sanjay Rash. König Ramsis Dendup kehrt auf den Thron zurück, die Separatisten ziehen ab.
+- **Bürgerkrieg von Onderon (20 VSY):** Die [[Onderon-Rebellen]] stürzen mit Hilfe der Jedi König Sanjay Rash. König Ramsis Dendup kehrt auf den Thron zurück, die Separatisten ziehen ab.
 
 ## Quellen
 - [Wookieepedia: Onderon](https://starwars.fandom.com/wiki/Onderon)

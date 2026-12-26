@@ -14,8 +14,10 @@ def person(n, x, st, bez): return K.format(t="figur", n=n, x=x) + "> [!info] Ste
 
 
 WELT = {
-    "Klonkriege.md": '---\ntyp: welt\ndokumentart: kanon\n---\n# Klonkriege\n[[Testa Eins]] · [[Testo Zwei]] · [[Testbund]] · [[Testplanet (Fakten)]] · [[Testkreuzer]] · [[Teststation]] · [[Testbund (Fakten)]]\n',
-    "Charaktere/Testbund/Testa Eins.md": person("Testa Eins", 'aliases: ["Falke"]\nfraktion:\n  - "[[Testbund]]"\ngruppe: Testbund\nheimat: "[[Testplanet (Fakten)]]"\nstatus: "tot 19 VSY"\n',
+    "Klonkriege.md": '---\ntyp: welt\ndokumentart: kanon\n---\n# Klonkriege\n[[Testa Eins]] · [[Testo Zwei]] · [[Testbund]] · [[Testplanet (Fakten)]] · [[Testkreuzer]] · [[Teststation]] · [[Testbund (Fakten)]] · [[Testaner]] · [[Kriegschronik]]\n',
+    "Völker/Testaner.md": K.format(t="volk", n="Testaner", x='aliases: ["Testanerin"]\nheimat: "[[Testplanet (Fakten)]]"\n') + "| Merkmal | Angabe |\n|---|---|\n| Heimat | [[Testplanet (Fakten)]] |\n" + Q,
+    "Kriegschronik.md": K.format(t="zeitleiste", n="Kriegschronik", x="") + "## 20 VSY\nEin Satz.\n\n- **Schlacht von Testplanet:** Falke siegt.\n- **Fest danach:** Alle feiern.\n" + Q,
+    "Charaktere/Testbund/Testa Eins.md": person("Testa Eins", 'aliases: ["Falke"]\nfraktion:\n  - "[[Testbund]]"\ngruppe: Testbund\nspezies: "Testanerin (Klon)"\nheimat: "[[Testplanet (Fakten)]]"\nstatus: "tot 19 VSY"\n',
         [("Geboren", "40 VSY"), ("Gestorben", "19 VSY"), ("Schüler", "[[Testo Zwei]]")], "- [[Testo Zwei]]: Schüler\n"),
     "Charaktere/Testbund/Testo Zwei.md": person("Testo Zwei", 'fraktion: ["[[Testbund (Fakten)]]"]\ngruppe: Testbund\nstatus: "überlebt den Krieg"\n', [("Geboren", "20 VSY")], "- [[Testa Eins]]: Meisterin\n"),
     "Gruppen/Testbund.md": K.format(t="fraktion", n="Testbund", x="") + "| Merkmal | Angabe |\n|---|---|\n| Führung | Testa Eins |\n| Sitz | [[Testplanet (Fakten)]] |\n\n- **Schlacht von Testplanet (20 VSY):** kämpft mit.\n\nWie sie leben, steht in [[Testbund (Fakten)]].\n" + Q,
@@ -46,7 +48,7 @@ class Welt:
 
 def abfragen(w):
     return "".join(w(*a) for a in (["ding", "Falke"], ["ding", "Schlacht von Testplanet"], ["mitglieder", "Testbund"], ["verbindung", "Testa Eins", "Testo Zwei"], ["liste", "station"],
-                                   ["liste", "planet", "--region", "Mid"], ["zeitleiste", "--von", "22", "--bis", "19"], ["lebt", "19"], ["lebt", "19", "Testbund"], ["lebt", "30"], ["name", "Testo Drei"],
+                                   ["liste", "planet", "--region", "Mid"], ["zeitleiste", "--von", "22", "--bis", "19"], ["chronik"], ["chronik", "Fest"], ["ding", "Testaner"], ["lebt", "19"], ["lebt", "19", "Testbund"], ["lebt", "30"], ["name", "Testo Drei"],
                                    ["suche", "siegt"], ["dokumentart"], ["pruefen"], ["selbst"]))
 
 
@@ -57,6 +59,7 @@ def fehler(w):
     w.ersetze("Raumschiffe/Kreuzer/Testkreuzer.md", "| Länge | 100 m |", "| Länge | 120 m |")
     w.ersetze("Gruppen/Testbund.md", "(20 VSY)", "(21 VSY)")
     w.ersetze("Raumschiffe/Raumstationen/Teststation.md", "dokumentart: kanon\n", "")
+    w.ersetze("Kriegschronik.md", "## 20 VSY", "## 21 VSY"); w.ersetze("Charaktere/Testbund/Testa Eins.md", "Testanerin (Klon)", "Fremde")
     w.schreib("Lore/Ohne Lesestelle.md", K.format(t="lore", n="Ohne Lesestelle", x=""))
     return w("pruefen") + w("selbst")
 

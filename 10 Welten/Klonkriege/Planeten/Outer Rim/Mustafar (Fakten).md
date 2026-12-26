@@ -28,7 +28,7 @@ Vulkanwelt. Die Techno-Union baut in der Lava Mineralien ab. Auch die [[Schwarze
 | Durchmesser | 4.200 km |
 | Klima | heiß, Atemmaske empfohlen |
 | Gelände | Lavameere, Vulkane, Obsidianberge |
-| Einheimische / Bewohner | Mustafarianer; rund 15.000 bis 20.000 |
+| Einheimische / Bewohner | [[Mustafarianer]]; rund 15.000 bis 20.000 |
 | Hauptstadt | Fralideja |
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Techno-Union]] |
 

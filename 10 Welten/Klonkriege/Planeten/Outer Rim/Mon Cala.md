@@ -25,7 +25,7 @@ Wasserwelt, bekannt für ihren Schiffbau. Der König soll den Frieden zwischen d
 | Monde | 1 |
 | Klima | gemäßigt |
 | Gelände | Ozeane |
-| Einheimische / Bewohner | Mon Calamari und Quarren |
+| Einheimische / Bewohner | [[Mon Calamari]] und [[Quarren]] |
 | Hauptstadt | Mon Cala City |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]], kurz [[Separatisten]] |
 

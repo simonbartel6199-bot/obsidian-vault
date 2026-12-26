@@ -25,7 +25,7 @@ Heimat der Zygerrianer und Zentrum ihres Sklavenhandels.
 | Monde | 1 |
 | Klima | gemäßigt |
 | Gelände | Ebenen, Tafelberge, Hochland |
-| Einheimische / Bewohner | Zygerrianer |
+| Einheimische / Bewohner | [[Zygerrianer]] |
 | Zugehörigkeit im Krieg | [[Zygerrianisches Sklavenimperium]], [[Separatisten]] |
 
 ## In den Klonkriegen

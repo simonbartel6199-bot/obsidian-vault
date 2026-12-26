@@ -28,7 +28,7 @@ Windige Welt über einem unterirdischen Ozean. Die Städte liegen in tiefen Doli
 | Durchmesser | 12.900 km |
 | Klima | gemäßigt |
 | Gelände | Wüste, Grasebenen, riesige Dolinen |
-| Einheimische / Bewohner | Pau’aner und Utai; rund 95 Mio. |
+| Einheimische / Bewohner | [[Pau’aner]] und [[Utai]]; rund 95 Mio. |
 | Hauptstadt | Pau City |
 | Zugehörigkeit im Krieg | neutral, dann von den Separatisten besetzt |
 

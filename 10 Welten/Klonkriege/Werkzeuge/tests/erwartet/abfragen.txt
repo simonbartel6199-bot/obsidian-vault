@@ -9,17 +9,18 @@ KK-P-00001 · person · Testa Eins
   → fuehrt: Testbund (KK-O-00001)
   → mitglied_von: Testbund (KK-O-00001)
   → stammt_von: Testplanet (Fakten) (KK-G-00001)
+  → vom_volk: Testaner (KK-O-00003)
   ← schueler_von: Testo Zwei (KK-P-00002)
   Testa Eins ⇒ Testo Zwei: Schüler
   Testo Zwei ⇒ Testa Eins: Meisterin
-  Fundstellen: 4 in 4 Notizen: Klonkriege (1) · Testbund (1) · Testo Zwei (1) · Testplanet (Fakten) (1)
+  Fundstellen: 5 in 5 Notizen: Klonkriege (1) · Kriegschronik (1) · Testbund (1) · Testo Zwei (1) · Testplanet (Fakten) (1)
 $ ding Schlacht von Testplanet
 KK-E-00001 · ereignis · Schlacht von Testplanet · Notiz [[Testplanet (Fakten)]]
   zeit: 20 VSY
   text: Falke siegt.
   → geschah_an: Testplanet (Fakten) (KK-G-00001)
   ← beteiligt_an: Testbund (KK-O-00001)
-  Fundstellen: 1 in 1 Notizen: Testbund (1)
+  Fundstellen: 2 in 2 Notizen: Kriegschronik (1) · Testbund (1)
 $ mitglieder Testbund
 Testbund / Testbund (Fakten), führt (1): Testa Eins
 Testbund / Testbund (Fakten), gehört dazu (2): Testa Eins, Testo Zwei
@@ -33,6 +34,18 @@ KK-G-00001 · Testplanet (Fakten) · region: Mid Rim
 $ zeitleiste --von 22 --bis 19
 20 VSY · Schlacht von Testplanet (20 VSY): kämpft mit. [[Testbund]]
 20 VSY · Schlacht (20 VSY): Falke siegt. [[Testplanet (Fakten)]]
+$ chronik
+1. 20 VSY · Schlacht von Testplanet: Falke siegt.
+2. 20 VSY · Fest danach: Alle feiern.
+$ chronik Fest
+2. 20 VSY · Fest danach: Alle feiern.
+$ ding Testaner
+KK-O-00003 · volk · Testaner
+  Namen: testanerin
+  heimat: Testplanet (Fakten)
+  → stammt_von: Testplanet (Fakten) (KK-G-00001)
+  ← vom_volk: Testa Eins (KK-P-00001)
+  Fundstellen: 2 in 2 Notizen: Klonkriege (1) · Testa Eins (1)
 $ lebt 19
 Testa Eins ·  · stirbt in diesem Jahr
 Testo Zwei · 
@@ -49,8 +62,9 @@ vergeben: Testo – Testo Zwei
 ähnlich zu Testo: Testa
 $ suche siegt
 [[Testplanet (Fakten)#In den Klonkriegen]] (Z. 13): - **Schlacht (20 VSY):** Falke »siegt«. 
+[[Kriegschronik#20 VSY]] (Z. 8): Ein Satz.  - **Schlacht von Testplanet:** Falke »siegt«. - **Fest danach:** Alle feiern. 
 $ dokumentart
-kanon: 8
+kanon: 10
 $ pruefen
 0 Befunde
 

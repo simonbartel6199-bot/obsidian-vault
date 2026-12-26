@@ -25,7 +25,7 @@ Eiswelt, die lange als unbewohnt galt und als Schutzgebiet von Pantora geführt 
 | Monde | 1 ([[Pantora]]) |
 | Klima | eisig |
 | Gelände | Eisebenen, Schluchten |
-| Einheimische / Bewohner | Talz |
+| Einheimische / Bewohner | [[Talz]] |
 | Zugehörigkeit im Krieg | Talz |
 
 ## In den Klonkriegen

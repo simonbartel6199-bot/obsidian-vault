@@ -27,7 +27,7 @@ Reich an einem giftigen Treibstoff, den es nur hier gibt. Im Senat vertreten die
 | Jahreslänge | 201 Ortstage |
 | Klima | gemäßigt |
 | Gelände | Wälder, Fels |
-| Einheimische / Bewohner | Dugs |
+| Einheimische / Bewohner | [[Dugs]] |
 | Hauptstadt | Pixelito |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

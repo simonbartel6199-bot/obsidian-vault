@@ -24,7 +24,7 @@ Abgelegene Wasserwelt, manchmal als außerhalb der Galaxis eingestuft. Hier wird
 | Jahreslänge | 463 Tage |
 | Durchmesser | 19.270 km |
 | Gelände | ein einziger Ozean (100 % Wasser) |
-| Einheimische / Bewohner | Kaminoaner; rund 1 Mrd. |
+| Einheimische / Bewohner | [[Kaminoaner]]; rund 1 Mrd. |
 | Hauptstadt | Tipoca City |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

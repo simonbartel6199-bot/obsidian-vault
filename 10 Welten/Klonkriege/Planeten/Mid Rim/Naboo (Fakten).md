@@ -28,7 +28,7 @@ Wahlmonarchie mit rund 4,5 Mrd. Einwohnern, davon 72 % Gungans. Heimat von Sheev
 | Durchmesser | 12.120 km |
 | Klima | gemäßigt |
 | Gelände | Sümpfe, Hügel, Ebenen, Berge |
-| Einheimische / Bewohner | Gungans; dazu Menschen |
+| Einheimische / Bewohner | [[Gungans]]; dazu [[Menschen]] |
 | Hauptstadt | Theed (Menschen), Otoh Gunga (Gungans) |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

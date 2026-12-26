@@ -28,7 +28,7 @@ Bunte Dschungelwelt und Hauptsitz der [[Handelsgilde]]. Baut die wertvolle Pflan
 | Durchmesser | 9.100 km |
 | Klima | heiß, feucht |
 | Gelände | Dschungel, Sümpfe |
-| Einheimische / Bewohner | Felucianer; rund 425 Mio. Einwohner |
+| Einheimische / Bewohner | [[Felucianer]]; rund 425 Mio. Einwohner |
 | Hauptstadt | Kway Teow |
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Handelsgilde]] |
 

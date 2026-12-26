@@ -28,7 +28,7 @@ Bekannt für seine Piloten und seine großen Werften.
 | Durchmesser | 11.000 km |
 | Klima | gemäßigt |
 | Gelände | Wälder, Dschungel, Meere, Industriestädte |
-| Einheimische / Bewohner | Menschen |
+| Einheimische / Bewohner | [[Menschen]] |
 | Hauptstadt | Coronet City |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

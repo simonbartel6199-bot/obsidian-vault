@@ -28,12 +28,12 @@ Wegen der Raubtiere und des Geländes leben viele Twi’leks in Höhlen.
 | Durchmesser | 10.600 km |
 | Klima | heiß, feucht |
 | Gelände | Wüsten, Dschungel, Tafelberge, Vulkane |
-| Einheimische / Bewohner | Twi’leks; rund 1,5 Mrd. |
+| Einheimische / Bewohner | [[Twi’leks]]; rund 1,5 Mrd. |
 | Hauptstadt | Lessu |
 | Zugehörigkeit im Krieg | umkämpft |
 
 ## In den Klonkriegen
-- **Schlacht von Ryloth (22 VSY):** Die Separatisten besetzen den Planeten unter Führung der [[Techno-Union]]. Die Republik befreit ihn zusammen mit dem [[Twi’lek-Widerstand]] von Cham Syndulla.
+- **Schlacht von Ryloth (22 bis 21 VSY):** Die Separatisten besetzen den Planeten unter Führung der [[Techno-Union]]. Die Republik befreit ihn zusammen mit dem [[Twi’lek-Widerstand]] von Cham Syndulla.
 
 ## Quellen
 - [Wookieepedia: Ryloth](https://starwars.fandom.com/wiki/Ryloth)

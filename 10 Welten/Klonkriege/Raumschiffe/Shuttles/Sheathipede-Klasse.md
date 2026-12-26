@@ -32,7 +32,7 @@ Käferförmiges Kurzstreckenshuttle der [[Handelsföderation]]. Es gibt bewaffne
 ## Einsatz
 - Nute Gunray flieht damit 22 VSY von [[Geonosis]].
 - Anakin und Obi-Wan stehlen eines, um Count Dooku zu verfolgen, und schießen ihn über Vanqor ab.
-- **[[Ryloth]] (22 VSY):** soll Wat Tambor abholen. Der Droide TA-175 fliegt ohne ihn los.
+- **[[Ryloth]] (21 VSY):** soll Wat Tambor abholen. Der Droide TA-175 fliegt ohne ihn los.
 
 ## Quellen
 - [Wookieepedia: Sheathipede-class transport shuttle](https://starwars.fandom.com/wiki/Sheathipede-class_transport_shuttle)

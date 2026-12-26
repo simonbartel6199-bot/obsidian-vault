@@ -23,7 +23,7 @@ tags:
 | Rasterfeld | O-7 |
 | Klima | gemäßigt |
 | Gelände | Wälder, Berge |
-| Einheimische / Bewohner | Menschen; rund 412.000 |
+| Einheimische / Bewohner | [[Menschen]]; rund 412.000 |
 | Zugehörigkeit im Krieg | [[Neue Mandalorianer]], heimlich [[Todeswache]] |
 
 ## In den Klonkriegen

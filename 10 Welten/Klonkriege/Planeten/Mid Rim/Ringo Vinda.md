@@ -21,7 +21,7 @@ Liegt an der Perlemianischen Handelsroute. Ein riesiges ziviles Dock umschließt
 | Sektor | Eucer |
 | System | Ringo Vinda |
 | Rasterfeld | R-7 |
-| Einheimische / Bewohner | Menschen (Ringo Vindaner) |
+| Einheimische / Bewohner | [[Menschen]] (Ringo Vindaner) |
 | Zugehörigkeit im Krieg | umkämpft |
 
 ## In den Klonkriegen

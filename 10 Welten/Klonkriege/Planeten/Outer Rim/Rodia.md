@@ -28,7 +28,7 @@ Sumpfige Dschungelwelt. Kuppelschilde schützen die Städte.
 | Durchmesser | 7.548 km |
 | Klima | heiß, feucht |
 | Gelände | Dschungel, Sümpfe, Meere |
-| Einheimische / Bewohner | Rodianer; rund 1,3 Mrd. |
+| Einheimische / Bewohner | [[Rodianer]]; rund 1,3 Mrd. |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]], kurz [[Separatisten]] |
 
 ## In den Klonkriegen

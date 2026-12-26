@@ -22,7 +22,7 @@ Freiheitskämpfer gegen die Besetzung von Ryloth.
 | Seite im Krieg | Republik |
 
 ## In den Klonkriegen
-- Befreit Ryloth 22 VSY zusammen mit der Republik.
+- Befreit Ryloth 21 VSY zusammen mit der Republik.
 
 ## Quellen
 - [Wookieepedia: Twi'lek Resistance](https://starwars.fandom.com/wiki/Twi'lek_Resistance)

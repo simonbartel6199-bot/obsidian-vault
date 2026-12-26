@@ -1,7 +1,8 @@
 $ pruefen
-3 Befunde
+4 Befunde
 - Testa Eins: Status „tot 21 VSY“, Steckbrief gestorben 19 VSY
 - Schlacht von Testplanet: verschiedene Jahre – 21 VSY (Testbund), 20 VSY (Testplanet (Fakten))
+- Schlacht von Testplanet: Kriegschronik 21 VSY, Planetennotiz 20 VSY
 - Testkreuzer: Länge im Kopf „100 m“, im Text „120 m“
 $ selbst
 ---
@@ -17,7 +18,7 @@ tags: [pruefbericht, datenbank]
 |---|---|---|
 | 1 Links | 1 | 0 |
 | 2 Werkzeuge | 1 | 0 |
-| 3 Verknüpfungen | 0 | 0 |
+| 3 Verknüpfungen | 0 | 1 |
 | 4 Vollständigkeit | 0 | 2 |
 | 6 Namen | 0 | 0 |
 
@@ -29,9 +30,13 @@ tags: [pruefbericht, datenbank]
 
 - **Fehler** · Lore/Ohne Lesestelle.md: keine Lesestelle liest die Notiz
 
+## 3 Verknüpfungen
+
+- Person Testa Eins: Spezies „Fremde“ hat keine Notiz unter Völker
+
 ## 4 Vollständigkeit
 
 - Dokument Raumschiffe/Raumstationen/Teststation.md: ohne Eigenschaft dokumentart
 - [[Ohne Lesestelle]] fehlt auf der Startseite
 
-2 Fehler, 2 Hinweise
+2 Fehler, 3 Hinweise

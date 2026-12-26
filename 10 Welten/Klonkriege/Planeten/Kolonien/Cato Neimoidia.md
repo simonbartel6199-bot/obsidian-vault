@@ -26,7 +26,7 @@ Hauptsitz der [[Handelsföderation]]. Die Brückenstädte hängen an riesigen Fe
 | Tageslänge | 25 Std. |
 | Jahreslänge | 278 Ortstage |
 | Gelände | saure Meere, Schluchten, Felsbögen, Wälder |
-| Einheimische / Bewohner | Welt der Neimoidianer |
+| Einheimische / Bewohner | Welt der [[Neimoidianer]] |
 | Hauptstadt | Zarra |
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Handelsföderation]] |
 

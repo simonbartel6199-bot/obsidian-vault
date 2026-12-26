@@ -24,7 +24,7 @@ Kristallwelt am Corellianischen Run.
 | Sonnen | 1 |
 | Monde | 1 (Leesis) |
 | Gelände | Kristallformationen |
-| Einheimische / Bewohner | Menschen (Christophsianer) |
+| Einheimische / Bewohner | [[Menschen]] (Christophsianer) |
 | Hauptstadt | Chaleydonia |
 | Zugehörigkeit im Krieg | umkämpft |
 

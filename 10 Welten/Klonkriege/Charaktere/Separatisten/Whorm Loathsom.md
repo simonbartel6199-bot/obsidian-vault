@@ -7,7 +7,7 @@ aliases:
 fraktion:
   - "[[Separatisten]]"
 gruppe: "Separatisten"
-spezies: "Kerkoidianer"
+spezies: "Kerkoide"
 heimat: "Kerkoidia"
 status: "gefangen"
 tags:
@@ -18,7 +18,7 @@ tags:
 # Whorm Loathsom
 
 > [!info] Steckbrief
-> **Spezies:** Kerkoidianer  
+> **Spezies:** Kerkoide  
 > **Rolle:** General bei Christophsis  
 > **Zugehörigkeit:** [[Separatisten]]  
 > **Heimat:** Kerkoidia  

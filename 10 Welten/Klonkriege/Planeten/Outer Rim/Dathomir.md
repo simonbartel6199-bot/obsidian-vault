@@ -28,7 +28,7 @@ Blutrotes Licht und eine starke dunkle Seite der Macht. Heimat der [[Nachtschwes
 | Durchmesser | 10.460 km |
 | Klima | gemäßigt |
 | Gelände | Fels, Sümpfe, Wälder |
-| Einheimische / Bewohner | Dathomirianer |
+| Einheimische / Bewohner | [[Dathomirianer]] |
 | Zugehörigkeit im Krieg | neutral |
 
 ## In den Klonkriegen

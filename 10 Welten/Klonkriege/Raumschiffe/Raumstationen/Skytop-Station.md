@@ -24,7 +24,7 @@ Umgebautes Kernschiff (Kampfsphäre) der [[Handelsföderation]]. General Grievou
 | Typ | Horchposten |
 | Länge | 696 m |
 | Höhe | 914 m |
-| Besatzung | Aqualish-Techniker, zahlreiche Kampfdroiden |
+| Besatzung | Techniker der [[Aqualishaner]], zahlreiche Kampfdroiden |
 | Beladung und Vorräte | [[Geierdroide]]n, Jäger der [[Rogue-Klasse P-38]] |
 
 ## Einsatz

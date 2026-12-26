@@ -26,7 +26,7 @@ Feudale Monarchie unter König Katuunko.
 | Jahreslänge | 184 Tage |
 | Klima | gemäßigt, neblig |
 | Gelände | Wälder, Berge, Sümpfe |
-| Einheimische / Bewohner | Toydarianer; rund 11 Mio. Einwohner |
+| Einheimische / Bewohner | [[Toydarianer]]; rund 11 Mio. Einwohner |
 | Zugehörigkeit im Krieg | erst neutral, dann [[Galaktische Republik]] |
 
 ## In den Klonkriegen

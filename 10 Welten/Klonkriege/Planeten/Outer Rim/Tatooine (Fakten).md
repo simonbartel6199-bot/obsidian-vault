@@ -28,7 +28,7 @@ Dünn besiedelte Wüstenwelt unter Kontrolle der Hutten. Wasser gewinnt man mit 
 | Durchmesser | 10.465 km |
 | Klima | heiß, trocken |
 | Gelände | Wüste, Schluchten, Felsen |
-| Einheimische / Bewohner | Jawas und Tusken; rund 200.000 Einwohner |
+| Einheimische / Bewohner | [[Jawas]] und [[Tusken-Räuber]]; rund 200.000 Einwohner |
 | Hauptstadt | Bestine (faktisch Mos Espa) |
 | Zugehörigkeit im Krieg | [[Hutten]] |
 

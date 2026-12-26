@@ -27,7 +27,7 @@ Monarchie unter Königin Breha Organa. Im Senat vertritt ihr Mann Bail Organa de
 | Jahreslänge | 364 Tage |
 | Durchmesser | 12.500 km |
 | Gelände | Wälder, Berge, Ebenen |
-| Einheimische / Bewohner | 95 % Menschen; rund 2 Mrd. Einwohner |
+| Einheimische / Bewohner | 95 % [[Menschen]]; rund 2 Mrd. Einwohner |
 | Hauptstadt | Aldera |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

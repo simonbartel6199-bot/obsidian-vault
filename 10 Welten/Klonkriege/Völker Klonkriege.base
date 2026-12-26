@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.hasTag("volk")
+    - file.inFolder("10 Welten/Klonkriege/Völker")
+views:
+  - type: table
+    name: Völker
+    order:
+      - file.name
+      - heimat
+      - region

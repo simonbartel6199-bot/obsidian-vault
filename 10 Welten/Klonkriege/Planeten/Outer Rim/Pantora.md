@@ -22,7 +22,7 @@ tags:
 | System | Pantora |
 | Rasterfeld | P-19 |
 | Gelände | Marschland |
-| Einheimische / Bewohner | Pantoraner |
+| Einheimische / Bewohner | [[Pantoraner]] |
 | Hauptstadt | Pantoran City |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

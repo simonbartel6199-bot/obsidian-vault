@@ -28,7 +28,7 @@ Waldwelt mit gewaltigen Wroshyr-Bäumen.
 | Durchmesser | 12.765 km |
 | Klima | gemäßigt |
 | Gelände | Wroshyr-Wälder, Berge, Meere, Sümpfe |
-| Einheimische / Bewohner | Wookiees; rund 56 Mio. |
+| Einheimische / Bewohner | [[Wookiees]]; rund 56 Mio. |
 | Hauptstadt | Kachirho |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

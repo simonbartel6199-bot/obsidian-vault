@@ -27,9 +27,10 @@ Tabellen
   alias(name, id)                       Namen, Kurznamen, Kennungen (klein geschrieben)
   eigenschaft(id, schluessel, wert)     Felder aus Kopf, Steckbrief und Merkmaltabelle
   beziehung(von, art, zu, quelle)       mitglied_von, fuehrt, stammt_von, schueler_von, liegt_in, gehoert_zu, sitz_in,
-                                        beschrieben_in, geschah_an, beteiligt_an, bewohnt
+                                        beschrieben_in, geschah_an, beteiligt_an, bewohnt, vom_volk
   verbindung(von, zu, grund, quelle)    Abschnitte „Beziehungen“ und „Verhältnis zu anderen Gruppen“
   zeitleiste(id, jahr, text, notiz, anker, zeile, ereignis)   jeder datierte Listenpunkt (19 VSY = -19)
+  chronik(id, nr, jahr, name, text, ereignis)   Kriegschronik in ihrer Reihenfolge; ereignis = Kennung aus der Planetennotiz
   vergabe(person, name)                 Namensteile der Personen
   abschnitt(nr, band, anker, ebene, von, bis, text) + abschnitt_fts   alle Abschnitte (band = Name der Notiz)
   fundstelle(id, band, anker, zeile)    wo ein Ding genannt wird
@@ -45,10 +46,10 @@ CODE = os.path.dirname(os.path.abspath(__file__))
 LF = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(CODE))), "50 Wissen", "Leitfäden")
 IDS, PIDS = os.path.join(HIER, "welt_ids.json"), os.path.join(HIER, "personen_ids.json")
 DB = os.environ.get("KLONKRIEGE_WELTDB", os.path.join(HIER, "welt.db"))
-HUB = "Klonkriege"
+HUB, CHRONIK = "Klonkriege", "Kriegschronik"
 KZ = "KK"
-# Art → Kürzel nach Leitfaden Weltdatenbank, Abschnitt 4 (keine neuen Kürzel)
-PRAEFIX = {"person": "P", "organisation": "O", "region": "G", "planet": "G", "schiff": "FZ", "station": "B", "ereignis": "E", "zeitleiste": "H"}
+# Art → Kürzel nach Leitfaden Weltdatenbank, Abschnitt 4 (keine neuen Kürzel). Völker zählen wie die Gruppen unter O.
+PRAEFIX = {"person": "P", "organisation": "O", "volk": "O", "geschehen": "C", "region": "G", "planet": "G", "schiff": "FZ", "station": "B", "ereignis": "E", "zeitleiste": "H"}
 ARTEN = ("kanon", "entwurf", "register", "arbeit", "abgeleitet", "vorbild", "leitfaden")
 FTS = ("abschnitt_fts", "leitfaden_fts", "sqlite_")
 TITEL = {"der", "die", "das", "count", "captain", "königin", "könig", "mutter", "darth", "commander", "general", "admiral", "bruder", "mas", "san",
@@ -174,7 +175,7 @@ def person_lesen(n, S):
     for k, v in st.items(): S["eig"](i, k.lower(), _klar(v))
     for k in ("gruppe", "status"): S["eig"](i, k, n["fm"].get(k))
     for f in n["fm"].get("fraktion") or []: S["bez"](i, "mitglied_von", f, n)
-    S["bez"](i, "stammt_von", n["fm"].get("heimat"), n)
+    S["bez"](i, "stammt_von", n["fm"].get("heimat"), n); S["spezies"].append((i, _klar(n["fm"].get("spezies")), n))
     for k in ("Meister", "Lehrmeister"): S["bez"](i, "schueler_von", st.get(k), n)
     S["schueler"].append((i, st.get("Schüler"), n))
     _verbindungen(i, n, "Beziehungen", r"^- \[\[([^\]|]+)[^\]]*\]\]:\s*(.+)$", S)
@@ -196,6 +197,20 @@ def _merkmale(n, i, S):
         if z.startswith("## "): break
         if len(c) == 2 and c[0] not in ("Merkmal",) and not c[0].startswith("---"): m[c[0]] = c[1]; S["eig"](i, c[0].lower(), _klar(c[1]))
     return m
+
+
+def volk_lesen(n, S):
+    """Völker/: Merkmaltabelle, Heimat aus dem Kopf. Personen kommen über ihre „spezies“ dazu (Name oder Alias des Volkes)."""
+    i = S["K"].hole("volk", n["name"]); S["ding"](i, "volk", n); _merkmale(n, i, S); S["bez"](i, "stammt_von", n["fm"].get("heimat"), n)
+
+
+def chronik_lesen(n, S):
+    """Kriegschronik: „## 22 VSY“, darunter „- **Ereignis:** Text“ in der Reihenfolge des Krieges."""
+    nr = 0
+    for band, anker, _, von, _, text in n["abschnitte"]:
+        j = _jahr(anker)
+        for m in re.finditer(r"^- \*\*(.+?):\*\*\s*(.+)$", text, re.M) if j else ():
+            nr += 1; S["chronik"].append((S["K"].hole("geschehen", _klar(m[1])), nr, j, _klar(m[1]), _klar(m[2])))
 
 
 def planet_lesen(n, S):
@@ -224,7 +239,8 @@ def gruppe_lesen(n, S):
         _verbindungen(i, n, "Verhältnis zu anderen Gruppen", r"^\| \[\[([^\]|]+)[^\]]*\]\] \|\s*(.+)$", S)
 
 
-LESEN = {"Charaktere": person_lesen, "Planeten": planet_lesen, "Raumschiffe": schiff_lesen, "Gruppen": gruppe_lesen, "Personen": gruppe_lesen}
+LESEN = {"Charaktere": person_lesen, "Planeten": planet_lesen, "Raumschiffe": schiff_lesen, "Gruppen": gruppe_lesen, "Personen": gruppe_lesen, "Völker": volk_lesen}
+OHNE_VOLK = re.compile(r"droide|Machtwesen", re.I)   # Spezies, die kein Volk sind
 
 
 def _ereignisname(label, n):
@@ -298,7 +314,7 @@ def bauen(still=False):
     notizen = [dict(pfad=p, name=n, ordner=o, text=t, fm=_frontmatter(t), abschnitte=_abschnitte(n, t), id=None) for p, n, o, t in _notizen()]
     nach_name = {n["name"]: n for n in notizen}
     K = Kennungen(); dinge, eig, bez_roh, bez, fehler, tot = {}, [], [], set(), [], []
-    S = {"K": K, "verb": [], "zeit": [], "schueler": [], "fuehrung": []}
+    S = {"K": K, "verb": [], "zeit": [], "schueler": [], "fuehrung": [], "spezies": [], "chronik": []}
 
     def ding(i, art, n, name=None):
         if i not in dinge: dinge[i] = (i, art, name or n["name"], n["name"])
@@ -310,7 +326,7 @@ def bauen(still=False):
     S["bez"] = lambda i, art, roh, n, um=False: bez_roh.append((i, art, roh, n["name"], um)) if roh else None
     S["bez_id"] = lambda a, art, b, n: bez.add((a, art, b, n["name"]))
     for n in notizen:
-        f = LESEN.get(n["ordner"])
+        f = chronik_lesen if n["name"] == CHRONIK and not n["ordner"] else LESEN.get(n["ordner"])
         if not f: continue
         try: f(n, S)
         except Exception as x: fehler.append(f"{n['pfad']}: {type(x).__name__} {x}")
@@ -324,6 +340,18 @@ def bauen(still=False):
     for i, roh, n in S["schueler"]:
         for l in _links(roh):
             if l in ziel: bez.add((ziel[l], "schueler_von", i, n["name"]))
+
+    # Volk einer Person: „spezies“ ohne Klammer gegen Namen und Aliase in Völker/ und Personen/
+    volk = {}
+    for n in notizen:
+        if n["id"] and n["ordner"] in ("Personen", "Völker"):
+            al = n["fm"].get("aliases") or []
+            for x in [_kurz(n["name"]), *([al] if isinstance(al, str) else al)]: volk[x.lower()] = n["id"]
+    ohne_volk = []
+    for i, sp, n in S["spezies"]:
+        x = re.sub(r"\s*\([^)]*\)$", "", sp)
+        if x.lower() in volk: bez.add((i, "vom_volk", volk[x.lower()], n["name"]))
+        elif x and not OHNE_VOLK.search(x): ohne_volk.append((n["name"], x))
 
     # Namen: voller Name, Aliase, eindeutige Kurznamen
     kand = {}
@@ -385,6 +413,7 @@ def bauen(still=False):
     create table beziehung(von text, art text, zu text, quelle text);
     create table verbindung(von text, zu text, grund text, quelle text);
     create table zeitleiste(id text, jahr int, text text, notiz text, anker text, zeile int, ereignis text);
+    create table chronik(id text, nr int, jahr int, name text, text text, ereignis text);
     create table vergabe(person text, name text);
     create table abschnitt(nr integer primary key, band text, anker text, ebene int, von int, bis int, text text);
     create virtual table abschnitt_fts using fts5(text, content='abschnitt', content_rowid='nr', tokenize='unicode61 remove_diacritics 0');
@@ -401,11 +430,12 @@ def bauen(still=False):
         if zeilen: db.executemany(f"insert into {tab} values({','.join('?' * len(zeilen[0]))})", zeilen)
     rein("ding", sorted(dinge.values())); rein("alias", sorted(alias)); rein("eigenschaft", eig); rein("beziehung", sorted(bez)); rein("verbindung", verb)
     rein("zeitleiste", sorted(S["zeit"], key=lambda x: (x[1], x[3], x[5]))); rein("vergabe", sorted(vergabe))
+    ev = {n.lower(): i for i, a, n, _ in dinge.values() if a == "ereignis"}; rein("chronik", [(*c, ev.get(c[3].lower())) for c in S["chronik"]])
     rein("abschnitt", [(k,) + a for k, a in enumerate((a for n in notizen for a in n["abschnitte"]), 1)]); rein("fundstelle", sorted(fund)); rein("dokument", doks)
     lf, la, lform, lfrage = leitfaeden_lesen(); rein("leitfaden", lf); rein("leitfaden_abschnitt", la); rein("leitfaden_form", lform); rein("leitfaden_frage", lfrage)
     db.execute("insert into abschnitt_fts(abschnitt_fts) values('rebuild')"); db.execute("insert into leitfaden_fts(leitfaden_fts) values('rebuild')")
     rein("meta", [("gebaut", dt.datetime.now().isoformat(timespec="seconds")), ("quellen", str(len(_quellen()))),
-                  ("fehler", json.dumps(fehler, ensure_ascii=False)), ("tote_links", json.dumps(sorted(set(tot)), ensure_ascii=False))])
+                  ("fehler", json.dumps(fehler, ensure_ascii=False)), ("ohne_volk", json.dumps(sorted(ohne_volk), ensure_ascii=False)), ("tote_links", json.dumps(sorted(set(tot)), ensure_ascii=False))])
     db.execute("create index i_al on alias(name)"); db.execute("create index i_ei on eigenschaft(id)"); db.commit(); db.close(); os.replace(neu, DB)
     if not still: print(f"gebaut: {len(dinge)} Dinge, {len(bez)} Beziehungen, {len(verb)} Verbindungen, {len(S['zeit'])} Einträge der Zeitleiste, {len(fund)} Fundstellen")
 
@@ -478,6 +508,13 @@ def zeitleiste(name=None, von=None, bis=None):
             if (von is None or j >= -von) and (bis is None or j <= -bis) and (not name or n in notizen or (n, z) in wo or e in ids)]
 
 
+def chronik(wort=None):
+    """Kriegschronik in ihrer Reihenfolge: [(nr, jahr, name, text)], nach Jahr („20“) oder Wort gefiltert."""
+    j = re.fullmatch(r"(\d+)(?:\s*VSY)?", wort or "")
+    return [tuple(r) for r in verbindung().execute("select nr, jahr, name, text from chronik order by nr")
+            if not wort or (r[1] == -int(j[1]) if j else wort.lower() in f"{r[2]} {r[3]}".lower())]
+
+
 def lebt(jahr, gr=None):
     """Personen im Jahr <jahr> VSY: [(name, rolle, vermerk)]. Ohne Geburtsjahr gilt jemand als schon geboren."""
     db = verbindung(); g = {v for i in (gruppe(gr) if gr else []) for (v,) in db.execute("select von from beziehung where art='mitglied_von' and zu=?", (i,))}
@@ -538,11 +575,15 @@ def pruefen():
             jahre.setdefault(v, {}).setdefault(j, set()).add(nz)
     for k, v in sorted(jahre.items()):
         if len(v) > 1: out.append(f"{k}: verschiedene Jahre – " + ", ".join(f"{_zeit(j)} ({', '.join(sorted(q))})" for j, q in sorted(v.items())))
+    for n, j, i in db.execute("select name, jahr, ereignis from chronik where ereignis is not null order by nr").fetchall():
+        z = _jahr((ding(i)["eigenschaften"].get("zeit") or [""])[0])
+        if z is not None and z != j: out.append(f"{n}: Kriegschronik {_zeit(j)}, Planetennotiz {_zeit(z)}")
     for pfad, name, ordner, text in _notizen():
         fm = _frontmatter(text); fs = lambda k: _klar(fm.get(k) if isinstance(fm.get(k), str) else "")
         paare = [("spezies", "Spezies", r"^> \*\*Spezies:\*\*\s*(.*?)\s*$"), ("heimat", "Heimat", r"^> \*\*Heimat:\*\*\s*(.*?)\s*$")] if ordner == "Charaktere" else \
                 [("region", "Region", r"^\| Region \| (.*?) \|$"), ("hauptstadt", "Hauptstadt", r"^\| Hauptstadt \| (.*?) \|$")] if ordner == "Planeten" else \
-                [("laenge", "Länge", r"^\| Länge \| (.*?) \|$")] if ordner == "Raumschiffe" else []
+                [("laenge", "Länge", r"^\| Länge \| (.*?) \|$")] if ordner == "Raumschiffe" else \
+                [("heimat", "Heimat", r"^\| Heimat \| (.*?) \|$"), ("region", "Region", r"^\| Region \| (.*?) \|$")] if ordner == "Völker" else []
         for k, was, mu in paare:
             m = re.search(mu, text, re.M); a, b = fs(k), _klar(m[1]) if m else ""
             if a and b and _kurz(a) != _kurz(b): out.append(f"{name}: {was} im Kopf „{a}“, im Text „{b}“")
@@ -571,7 +612,7 @@ def selbst():
     for x in json.loads(meta["fehler"]): F(T, f"Beim Bauen: {x}")
     gelesen = {r[0] for r in db.execute("select notiz from ding where art not in ('region','ereignis')")}
     for pfad, name, ordner, _ in _notizen():
-        if name not in gelesen and name != HUB: F(T, f"{pfad}: keine Lesestelle liest die Notiz")
+        if name not in gelesen and name not in (HUB, CHRONIK): F(T, f"{pfad}: keine Lesestelle liest die Notiz")
     for t, in db.execute("select name from sqlite_master where type='table'").fetchall():
         if not t.startswith(FTS) and not db.execute(f'select count(*) from "{t}"').fetchone()[0]: F(T, f"Tabelle {t} ist leer")
     readme, code = _lies(os.path.join(CODE, "README.md")), _lies(os.path.abspath(__file__))
@@ -583,6 +624,9 @@ def selbst():
     T = "3 Verknüpfungen"
     for i, n in db.execute("select id, name from ding d where art='person' and not exists(select 1 from verbindung v where v.von=d.id)"): H(T, f"Person {n}: keine Beziehung gelesen")
     for i, n in db.execute("select id, name from ding d where art='ereignis' and not exists(select 1 from beziehung b where b.von=d.id and b.art='geschah_an')"): H(T, f"Ereignis {n}: kein Ort")
+    for n, x in json.loads(meta["ohne_volk"]): H(T, f"Person {n}: Spezies „{x}“ hat keine Notiz unter Völker")
+    if db.execute("select 1 from chronik").fetchone():
+        for n, in db.execute("select name from ding where art='ereignis' and id not in (select ereignis from chronik where ereignis is not null) order by name"): H(T, f"Ereignis {n}: fehlt in der [[{CHRONIK}]]")
     T = "4 Vollständigkeit"
     hub = set(_links(next((t for _, n, _, t in _notizen() if n == HUB), "")))
     for pfad, name, ordner, text in _notizen():
@@ -660,6 +704,8 @@ def haupt(a):
         for v, z, g in verbindungen(*rest[:2]) or [(None,) * 3]: print(f"{v} ⇒ {z}: {g}" if v else "keine Beziehung eingetragen")
     elif b == "zeitleiste":
         for j, t, n in zeitleiste(wort or None, zahl("von"), zahl("bis")): print(f"{_zeit(j)} · {t} [[{n}]]")
+    elif b == "chronik":
+        for nr, j, n, t in chronik(wort or None): print(f"{nr}. {_zeit(j)} · {n}: {t}")
     elif b == "lebt":
         x = lebt(int(re.search(r"\d+", rest[0])[0]), " ".join(r for r in rest[1:] if r != "VSY") or None)
         for n, r, v in x: print(f"{n} · {r}" + (f" · {v}" if v else ""))

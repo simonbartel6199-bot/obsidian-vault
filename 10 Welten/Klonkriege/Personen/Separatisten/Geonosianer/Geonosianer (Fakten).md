@@ -2,7 +2,8 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases: []
+aliases:
+  - "Geonosianerin"
 sitz: "Geonosis"
 seite: "Separatisten"
 tags:

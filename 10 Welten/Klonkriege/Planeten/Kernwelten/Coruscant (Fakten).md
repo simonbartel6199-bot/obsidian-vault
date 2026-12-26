@@ -28,7 +28,7 @@ Hauptwelt der Galaktischen Republik und Sitz des Senats. Die ganze Oberfläche i
 | Durchmesser | 12.240 km |
 | Klima | gemäßigt, künstlich geregelt |
 | Gelände | planetenweite Stadt |
-| Einheimische / Bewohner | vermutlich Menschen; früher Taung und Zhell |
+| Einheimische / Bewohner | vermutlich [[Menschen]]; früher Taung und Zhell |
 | Hauptstadt | Galactic City |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 

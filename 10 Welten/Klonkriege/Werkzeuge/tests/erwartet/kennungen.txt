@@ -14,6 +14,6 @@ KK-FZ-00001 · schiff · Testkreuzer
 $ umbenennen person Testo Zwei Testo Neu
 übertragen
 $ bauen
-gebaut: 10 Dinge, 12 Beziehungen, 1 Verbindungen, 2 Einträge der Zeitleiste, 22 Fundstellen
+gebaut: 11 Dinge, 14 Beziehungen, 1 Verbindungen, 2 Einträge der Zeitleiste, 28 Fundstellen
 $ wer Testo Neu
 KK-P-00002 · person · Testo Neu

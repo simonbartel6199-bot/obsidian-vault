@@ -26,7 +26,7 @@ Eisige Kristallwelt und Hochburg des Bankenclans.
 | Durchmesser | 10.088 km |
 | Klima | eisig |
 | Gelände | Kristall |
-| Einheimische / Bewohner | Lurmen |
+| Einheimische / Bewohner | [[Lurmen]] |
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Intergalaktischer Bankenclan]] |
 
 ## In den Klonkriegen

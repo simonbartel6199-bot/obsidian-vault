@@ -24,7 +24,7 @@ Grüne Graslandwelt mit gefährlichen Raubtieren.
 | Sonnen | 1 |
 | Klima | gemäßigt |
 | Gelände | Ebenen, Savannen |
-| Einheimische / Bewohner | Amani; dazu Lurmen |
+| Einheimische / Bewohner | [[Amani]]; dazu [[Lurmen]] |
 | Zugehörigkeit im Krieg | neutral |
 
 ## In den Klonkriegen
