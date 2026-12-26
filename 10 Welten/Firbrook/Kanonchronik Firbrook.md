@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `ecd2898a` Holly Brennan im Buch der Menschen Dörfer und im Ortsband Glenhaven (Hintergassen); Verteilung Glenhaven 51
+
+**Personen** (1)
+
+- Holly Brennan: Ämter Kita; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse; Leiterin der Kita Glenhaven → Leiterin der Kita Glenhaven; Kita; Hintergassen; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse
+
 ## 2026-12-26 · `e5346a2d` Nachtprüfung Gruppe A: Zählzeilen Klosterbrunn und Glenhaven, Kurviertel, Tristan Alltag, Pizzaofen, Dialogregeln, Geburtstage, Markttermine, Kleiderschrank Cilian, Simon nicht mehr im MVZ, Gérald montags, frühere Kollegin, Firestone GT Series, Fuhrpark mit Corvette, Frédérique und Justine, Umfeld Senara, Kurstraße, Hausbuch Kurstraße 5
 
 **Personen** (1)
