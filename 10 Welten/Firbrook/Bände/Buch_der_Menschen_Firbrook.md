@@ -1501,7 +1501,7 @@ Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den 
 
 **Alan Crawford (69), Stadionführer** — hat dreißig Jahre für den Verein gespielt und gearbeitet und führt jetzt die Gäste bis zum oberen Umgang. Erzählt von jedem Spiel, als sei er dabei gewesen, und meistens war er es.
 
-**Una Wallace (61), Architektin** — hat das Trainingszentrum von Firbrook Athletic gebaut, so dass es aussieht wie das Atrium des Stadions und man sieht, wohin es gehört. Sitzt bei Heimspielen auf der Haupttribüne und schaut öfter auf ihre Arkaden als aufs Spielfeld.
+**Una Wallace (61), Architektin** — hat das Trainingszentrum von Firbrook Athletic gebaut, so dass es aussieht wie das Atrium des Stadions und man sieht, wohin es gehört. Sitzt bei Heimspielen auf der Haupttribüne und schaut öfter auf Malets Arkaden als aufs Spielfeld.
 
 **Dale Gallant (60), Platzwart** — pflegt den Rasen im Stadion und die Festwiese und schimpft nach jedem Volksfest über die Spuren der Fahrgeschäfte. Weiß als Erster, ob gespielt werden kann, wenn es geschneit hat.
 

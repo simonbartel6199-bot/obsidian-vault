@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - hat das Trainingszentrum von Firbrook Athletic gebaut, so dass es aussieht wie das Atrium des Stadions und man sieht, wohin es gehört
-- Sitzt bei Heimspielen auf der Haupttribüne und schaut öfter auf ihre Arkaden als aufs Spielfeld
+- Sitzt bei Heimspielen auf der Haupttribüne und schaut öfter auf Malets Arkaden als aufs Spielfeld
 
 ## Verbunden mit
 - [[Kirchacker]] · [[Firbrook Athletic 1900]]
