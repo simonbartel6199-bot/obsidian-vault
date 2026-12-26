@@ -1099,7 +1099,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf: 62, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf: 63, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

@@ -36308,6 +36308,20 @@
   "art": "zelle"
  },
  {
+  "name": "Darach Feldmann",
+  "alter": 30,
+  "rolle": "Krankenhaus und Mönchsufer",
+  "text": "",
+  "band": "Viertelband_Klosterbrunn",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Klosterbrunn",
+   "13 · Menschen"
+  ],
+  "zeile": 606,
+  "art": "zelle"
+ },
+ {
   "name": "Mildred Redfern",
   "alter": 77,
   "rolle": "Cottages",
@@ -36318,7 +36332,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 606,
+  "zeile": 607,
   "art": "zelle"
  },
  {
@@ -36332,7 +36346,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 607,
+  "zeile": 608,
   "art": "zelle"
  },
  {
@@ -36346,7 +36360,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 608,
+  "zeile": 609,
   "art": "zelle"
  },
  {
@@ -36360,7 +36374,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 609,
+  "zeile": 610,
   "art": "zelle"
  },
  {
@@ -36374,7 +36388,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 610,
+  "zeile": 611,
   "art": "zelle"
  },
  {
@@ -36388,7 +36402,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 611,
+  "zeile": 612,
   "art": "zelle"
  },
  {
@@ -36402,7 +36416,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 612,
+  "zeile": 613,
   "art": "zelle"
  },
  {
@@ -36416,7 +36430,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 613,
+  "zeile": 614,
   "art": "zelle"
  },
  {
@@ -36430,7 +36444,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 614,
+  "zeile": 615,
   "art": "zelle"
  },
  {
@@ -36444,7 +36458,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 615,
+  "zeile": 616,
   "art": "zelle"
  },
  {
@@ -36458,7 +36472,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 616,
+  "zeile": 617,
   "art": "zelle"
  },
  {
@@ -36472,7 +36486,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 617,
+  "zeile": 618,
   "art": "zelle"
  },
  {
@@ -36486,7 +36500,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 618,
+  "zeile": 619,
   "art": "zelle"
  },
  {
@@ -36500,7 +36514,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 619,
+  "zeile": 620,
   "art": "zelle"
  },
  {
@@ -36514,7 +36528,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 620,
+  "zeile": 621,
   "art": "zelle"
  },
  {
@@ -36528,7 +36542,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 621,
+  "zeile": 622,
   "art": "zelle"
  },
  {
@@ -36542,7 +36556,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 622,
+  "zeile": 623,
   "art": "zelle"
  },
  {
@@ -36556,7 +36570,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 623,
+  "zeile": 624,
   "art": "zelle"
  },
  {
@@ -36570,7 +36584,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 624,
+  "zeile": 625,
   "art": "zelle"
  },
  {
@@ -36584,7 +36598,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 625,
+  "zeile": 626,
   "art": "zelle"
  },
  {
@@ -36598,7 +36612,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 626,
+  "zeile": 627,
   "art": "zelle"
  },
  {
@@ -36612,7 +36626,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 627,
+  "zeile": 628,
   "art": "zelle"
  },
  {
@@ -36626,7 +36640,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 628,
+  "zeile": 629,
   "art": "zelle"
  },
  {
@@ -36640,7 +36654,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 629,
+  "zeile": 630,
   "art": "zelle"
  },
  {
@@ -36654,7 +36668,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 630,
+  "zeile": 631,
   "art": "zelle"
  },
  {
@@ -36668,7 +36682,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 631,
+  "zeile": 632,
   "art": "zelle"
  },
  {
@@ -36682,7 +36696,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 632,
+  "zeile": 633,
   "art": "zelle"
  },
  {
@@ -36696,7 +36710,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 633,
+  "zeile": 634,
   "art": "zelle"
  },
  {
@@ -36710,7 +36724,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 634,
+  "zeile": 635,
   "art": "zelle"
  },
  {
@@ -36724,7 +36738,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 635,
+  "zeile": 636,
   "art": "zelle"
  },
  {
@@ -36738,7 +36752,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 636,
+  "zeile": 637,
   "art": "zelle"
  },
  {
@@ -36752,7 +36766,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 638,
+  "zeile": 639,
   "art": "zelle"
  },
  {
@@ -36766,7 +36780,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 639,
+  "zeile": 640,
   "art": "zelle"
  },
  {
@@ -36780,7 +36794,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 640,
+  "zeile": 641,
   "art": "zelle"
  },
  {
@@ -36794,7 +36808,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 641,
+  "zeile": 642,
   "art": "zelle"
  },
  {
@@ -36808,7 +36822,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 642,
+  "zeile": 643,
   "art": "zelle"
  },
  {
@@ -36822,7 +36836,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 643,
+  "zeile": 644,
   "art": "zelle"
  },
  {
@@ -36836,7 +36850,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 644,
+  "zeile": 645,
   "art": "zelle"
  },
  {
@@ -36850,7 +36864,7 @@
    "Viertelband Klosterbrunn",
    "13 · Menschen"
   ],
-  "zeile": 645,
+  "zeile": 646,
   "art": "zelle"
  },
  {

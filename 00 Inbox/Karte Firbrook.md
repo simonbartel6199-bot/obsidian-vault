@@ -3,7 +3,7 @@ dokumentart: arbeit
 ---
 # Karte Firbrook
 
-*Stand 2026-12-25. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
+*Stand 2026-12-26. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
 **Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 54
 

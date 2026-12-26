@@ -9980,6 +9980,7 @@
 "fuehrt": [
 "Kita Glenhaven"
 ],
+"geburtstag": "1992-03-09",
 "ort": [
 "Glenhaven"
 ],
@@ -25643,6 +25644,74 @@
 "rolle": "Pension Zum Fährmann; Im Kanalviertel"
 },
 "name": "Andrés Vargas"
+},
+"FB-P-01634": {
+"art": "person",
+"f": {
+"alter": "27",
+"geburtstag": "1999-11-04",
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Viertel",
+"rolle": "Organistin der Blockkirche; Blandovikastraße"
+},
+"name": "Naomi Corcoran"
+},
+"FB-P-01635": {
+"art": "person",
+"f": {
+"alter": "28",
+"arbeit": [
+"Gärtnerei MacLean"
+],
+"geburtstag": "1998-12-12",
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Viertel",
+"rolle": "Gärtner in der Gärtnerei MacLean; Blandovikastraße"
+},
+"name": "Chinedu MacNair"
+},
+"FB-P-01636": {
+"art": "person",
+"f": {
+"alter": "29",
+"geburtstag": "1997-06-21",
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Viertel",
+"rolle": "Präparatorin am Naturkundemuseum; Hintergassen"
+},
+"name": "Síomha Wells"
+},
+"FB-P-01637": {
+"art": "person",
+"f": {
+"alter": "26",
+"geburtstag": "2000-02-17",
+"ort": [
+"Glenhaven"
+],
+"ort_art": "Viertel",
+"rolle": "Hufbeschlagschmiedin bei Fearghal Cyr; Höfe"
+},
+"name": "Mélodie Sousa"
+},
+"FB-P-01638": {
+"art": "person",
+"f": {
+"alter": "30",
+"geburtstag": "1996-08-08",
+"ort": [
+"Klosterbrunn"
+],
+"ort_art": "Viertel",
+"rolle": "Pflegefachmann in der Inneren; Krankenhaus und Mönchsufer"
+},
+"name": "Darach Feldmann"
 },
 "FB-S-00001": {
 "art": "straße",

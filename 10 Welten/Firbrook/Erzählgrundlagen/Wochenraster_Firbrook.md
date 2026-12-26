@@ -8,19 +8,6 @@ dokumentart: arbeit
 
 *Wo die acht laut [[Persoenliche_Terminkalender|persönlichem Terminkalender]] sein müssten, sieben Tage ab der Zeit der Geschichte; daneben das [[Tagesblatt_Firbrook|Tagesblatt]]. Vorschlag: Was erzählt wird, gilt. „kann“ = Fest oder Stand aus dem Jahreslauf, man ist dabei, wird aber nicht gebraucht. Leer = kein Termin; nachts zu Hause. Erzeugt von `Werkzeuge/werwo.py`.*
 
-## Fr 25.12.2026
-
-| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
-|---|---|---|---|---|---|---|
-| **Simon** |  |  |  |  |  | zu Hause |
-| **Esme** |  |  |  |  |  | zu Hause |
-| **Justine** |  |  |  |  |  | zu Hause |
-| **Maëlle** |  |  |  |  |  | zu Hause |
-| **Tristan** |  |  |  |  |  | zu Hause |
-| **Rhiannon** |  |  |  |  |  | zu Hause |
-| **Cilian** |  |  |  |  |  | zu Hause |
-| **Senara** |  |  |  |  |  | zu Hause |
-
 ## Sa 26.12.2026
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
@@ -97,4 +84,17 @@ dokumentart: arbeit
 | **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
 | **Rhiannon** |  |  |  |  |  | zu Hause |
 | **Cilian** |  |  |  |  | Bandprobe (19:30–21:30) | zu Hause |
+| **Senara** |  |  |  |  |  | zu Hause |
+
+## Fr 01.01.2027
+
+| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
+|---|---|---|---|---|---|---|
+| **Simon** | Fahrercoach für Formelserie und Cuprenne (08:00–17:00) | … | … | … |  | zu Hause |
+| **Esme** | Laden (08:00–18:00) | … | … | … |  | zu Hause |
+| **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
+| **Maëlle** |  | Boutique (09:30–18:30) | … | … | … | zu Hause |
+| **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
+| **Rhiannon** |  |  |  |  |  | zu Hause |
+| **Cilian** |  |  |  |  |  | zu Hause |
 | **Senara** |  |  |  |  |  | zu Hause |

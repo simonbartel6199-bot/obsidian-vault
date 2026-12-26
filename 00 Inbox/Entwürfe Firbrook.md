@@ -3,9 +3,9 @@ dokumentart: arbeit
 ---
 # Entwürfe Firbrook
 
-*Erzeugt am 2026-12-25 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 9 offene Punkte in 11 Dateien.**
+**129 Entwürfe, 11 offene Punkte in 12 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -168,6 +168,13 @@ dokumentart: arbeit
 |---|---|---|---|
 | Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
 | ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
+
+## Bände/Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| I · Steckbrief | 456 | offen | / **Beruf** / Präparatorin am Naturkundemuseum *(offen)* / |
+| IV · Beruf und Alltag | 482 | offen | Síomha ist biologische Präparatorin, ausgebildet an einer Fachschule außerhalb des Tals, und arbeitet am Naturkundemuseum *(offen)*. Sie bereitet Tiere für die  |
 
 ## Erzählgrundlagen/Einsatzchronik_Firbrook.md (2)
 

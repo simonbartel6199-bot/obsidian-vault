@@ -6,6 +6,17 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `757c6c10` Firbrook: Runde aus der Blockkirche – Kurzprofile Holly Brennan, Síomha Wells, Naomi Corcoran, Mélodie Sousa, Darach Feldmann, Chinedu MacNair; Personenzeilen und Netze
+
+**Personen** (6)
+
+- **neu:** Chinedu MacNair (person) – Alter 28; Ämter Gärtner in der Gärtnerei MacLean; Blandovikastraße; Ort Glenhaven
+- **neu:** Darach Feldmann (person) – Alter 30; Ämter Pflegefachmann in der Inneren; Krankenhaus und Mönchsufer; Ort Klosterbrunn
+- Holly Brennan: Geburtstag – → 1992-03-09
+- **neu:** Mélodie Sousa (person) – Alter 26; Ämter Hufbeschlagschmiedin bei Fearghal Cyr; Höfe; Ort Glenhaven
+- **neu:** Naomi Corcoran (person) – Alter 27; Ämter Organistin der Blockkirche; Blandovikastraße; Ort Glenhaven
+- **neu:** Síomha Wells (person) – Alter 29; Ämter Präparatorin am Naturkundemuseum; Hintergassen; Ort Glenhaven
+
 ## 2026-12-25 · `d797b34b` Firbrook: Maëlle – Fahrstil, Liebesleben, Atelier, Geld, Woche gelockert; Cupra Born statt E-3008
 
 **Fahrzeuge, Teams und Feste** (2)
