@@ -12,7 +12,7 @@ tags:
 ---
 # Mandalorianer
 
-Eine Kultur, keine Spezies: verbunden durch Kodex, Sprache (Mando’a) und Clans. Kennzeichen ist die Rüstung, oft aus Beskar. Berühmt als Söldner und Kopfgeldjäger.
+Eine Kultur, keine Spezies: verbunden durch Kodex, Sprache (Mando’a) und Clans. Kennzeichen ist die Rüstung, oft aus Beskar. Berühmt als Söldner und Kopfgeldjäger. Wie sie leben und kämpfen, steht in [[Mandalorianer (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|
