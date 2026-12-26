@@ -45,7 +45,7 @@ dokumentart: kanon
 - **Das Café Justine am Litumaraplatz.** Rhiannon trinkt dort nach dem Markt ihren Kaffee, Maëlle unterhält sich regelmäßig mit Justine; hier sehen sich die meisten, ohne sich zu verabreden.
 - **Der Ring.** Simon fährt für Firglen Racing in der Tourenwagen-Clubserie, Maëlle für Racing Neelville im BMW M2 Cup, Justine steht mit dem Kaffeewagen im Fahrerlager. Die beiden Serien fahren nicht unbedingt am selben Wochenende; Justine trifft jeden von beiden, die beiden einander nur, wenn die Termine zusammenfallen.
 - **Glenhaven, Blandovikastraße.** Tristan in Nr. 3, Justine in Nr. 4; Nachbarn über die Straße.
-- **Die Musik.** Simon, Tristan, Rhiannon und Cilian spielen ein Instrument und hören Metal; gespielt wird bisher getrennt: Simon und Tristan im Schuppen am Mönchsufer, Rhiannon allein, Cilian in einer Blues- und Countryband. Senara hört dieselbe Musik in der ersten Reihe im Lager 9 und singt im Kirchenchor Neelville. Simon, Tristan und Senara folgen unabhängig voneinander dem Konto ohne Namen, auf dem Rhiannon ihre Songs hochlädt. Keiner weiß, dass es ihres ist, keiner weiß von den anderen beiden, und Rhiannon weiß nicht, wer ihr folgt.
+- **Die Musik.** Simon, Tristan, Rhiannon und Cilian spielen ein Instrument und hören Metal; gespielt wird bisher getrennt: Simon und Tristan im Schuppen am Mönchsufer, Rhiannon allein, Cilian in einer Blues- und Countryband. Senara hört dieselbe Musik in der ersten Reihe im Lager 9 und singt im Kirchenchor Neelville. Simon, Tristan und Senara folgen unabhängig voneinander dem Konto ohne Namen, auf dem Rhiannon ihre Songs hochlädt. Keiner weiß, dass es ihres ist, keiner weiß von den anderen beiden, und Rhiannon weiß nicht, wer ihr folgt. Simon trägt die Idee einer eigenen Band mit sich herum, Cilian würde lieber Metal spielen als Blues und Country. Keiner weiß vom anderen, und bisher verbindet die beiden nichts.
 
 **Woher sie sich kennen.** Simon und Esme sind Geschwister, Rhiannon und Cilian auch. Simon und Tristan kennen sich seit der Schule (Abiturjahrgang 2018). Alle anderen Verbindungen sind über Orte entstanden: das Café, der Ring, die Straße in Glenhaven, die Hunde.
 
@@ -287,7 +287,7 @@ Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld
 ### Cilian
 
 - **Die Takte nach der Probe.** Am Ende jeder Probe, wenn die anderen gegangen sind, spielt Ciannait Cormier ein paar Takte, die mit Blues nichts zu tun haben, und wartet, ob Cilian einsteigt. Nur die beiden wissen davon; eingestiegen ist er bisher nie. Läuft jeden Donnerstag.
-- **Der beste Lehrling.** Wade Coombs erzählt jedem, dass Cilian sein bester Lehrling war, auch wenn Saoirse Lavoie danebensteht; Saoirse sagt Cilian nie, wie gut er ist, aber erzählt es Wade. Wade macht ihn, Saoirse trägt ihn mit, Cilian hört nur Wades Hälfte. Läuft.
+- **Der beste Lehrling.** Wade Coombs erzählt jedem, dass Cilian sein bester Lehrling war, auch wenn Saoirse Lavoie danebensteht; Saoirse sagt Cilian nie, wie gut er ist, aber erzählt es Wade. Wade macht ihn, Saoirse trägt ihn mit, Cilian hört nur Wades Hälfte. Dass Wade übertreibt, wissen alle außer Wade. Läuft.
 
 ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]])
 

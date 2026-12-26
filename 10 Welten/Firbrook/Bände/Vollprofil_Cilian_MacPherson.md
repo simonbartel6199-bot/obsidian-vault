@@ -51,7 +51,7 @@ dokumentart: kanon
 
 **Humor und Kommunikationsstil.** Trocken, und er kommt spät: Oft fällt Cilian der beste Satz erst ein, wenn alle anderen schon weitergeredet haben, und er sagt ihn trotzdem. Er erklärt gern, wie etwas funktioniert, wenn jemand fragt, und merkt erst am Blick seines Gegenübers, dass er zu weit ausgeholt hat.
 
-**Schwächen und Widersprüche.** Er fängt mehr an, als er fertig macht; in der Scheune stehen drei halbe Projekte neben dem einen, das gerade dran ist. Wenn er an etwas tüftelt, vergisst er die Uhr, und Éléonore wartet dann am Hofladen mit verschränkten Armen. Seine Geduld mit Maschinen und Tieren ist groß, mit sich selbst klein.
+**Schwächen und Widersprüche.** Er macht alles fertig, aber nie schnell genug, weil er nichts aus der Hand gibt, das nicht ganz richtig ist. Was die Scheune verlässt, hält; bis dahin dauert es. Deshalb baut er seit Jahren am Café-Racer, und „fertig“ hat ihn noch niemand sagen hören. Dazu kann er nicht Nein sagen: Die umliegenden Höfe bringen ihm ihre Pumpen und Steuerungen, die Familie legt ihm hin, was kaputt ist, und er nimmt alles an. Seine eigenen Sachen warten dann. Wenn er an etwas tüftelt, vergisst er die Uhr, und Éléonore wartet dann am Hofladen mit verschränkten Armen. Seine Geduld mit Maschinen und Tieren ist groß, mit sich selbst klein.
 
 **Beziehungen.** Er hat weniger Leute um sich als Rhiannon, aber die, die er hat, behält er. Mit der Band verbindet ihn die Musik, mit den Männern und Frauen aus den Werkstätten des Tals das Schrauben. Mit seinem Vater teilt er das Werkzeug und das stille Einverständnis, dass man eine Maschine erst versteht, bevor man sie anfasst.
 
@@ -123,17 +123,17 @@ dokumentart: kanon
 
 **Erster Eindruck.** Groß, rotblond, mit Schifferkrause und Bandshirt unter der Lederjacke; wer ihn zum ersten Mal sieht, hält ihn eher für einen Musiker als für einen Bauern und liegt damit halb richtig. Er sagt erst wenig, hört zu und gibt dann eine Antwort, die zeigt, dass er alles mitbekommen hat. Am Marktstand ist er der, der die Kasse wieder zum Laufen bringt.
 
-**Ruf.** Im Tal heißt er Cilian; „Cil“ sagt nur die Familie. Bei den Bauern gilt er als der, den man anruft, wenn eine Maschine nicht will und die Werkstatt erst nächste Woche Zeit hat, und Wade Coombs erzählt jedem, dass er der beste Lehrling war, den er je hatte. In der Band ist er der Ruhige am Bass, auf den sich alle verlassen.
+**Ruf.** Im Tal heißt er Cilian; „Cil“ sagt nur die Familie. Bei den Bauern der umliegenden Höfe gilt er als der, den man anruft, wenn eine Maschine nicht will und die Werkstatt erst nächste Woche Zeit hat. Wade Coombs erzählt jedem, dass er der beste Lehrling war, den er je hatte; das ist übertrieben, Saoirse war mindestens so gut, aber Wade bleibt dabei. In der Band ist er der Ruhige am Bass, auf den sich alle verlassen.
 
 **Online.** Gar nicht. Sein Telefon ist zum Telefonieren da; die Konten des Hofs führt Rhiannon.
 
 **Was er nicht zeigt.** Den Café-Racer in der Scheune und was daraus werden soll. Dass er lieber Metal spielen würde als Blues und Country. Wie sehr er sich über ein Lob freut.
 
-**Wer zusieht.** Seine Eltern und die Großeltern, die jeden Tag sehen, was er auf dem Hof repariert; Éléonore, die ihn seit der Schule kennt; Ciannait Cormier, die ahnt, was er eigentlich spielen will, ohne dass er es je gesagt hat; Saoirse Lavoie, die weiß, wie gut er wirklich ist.
+**Wer zusieht.** Seine Eltern und die Großeltern, die jeden Tag sehen, was er auf dem Hof repariert; Éléonore, die ihn seit der Schule kennt; Ciannait Cormier, die ahnt, was er eigentlich spielen will, ohne dass er es je gesagt hat; Saoirse Lavoie, die weiß, was er kann und was nicht.
 
 ### X · Lieblingsorte und Hobbys
 
-**Schrauben.** Was andere Feierabend nennen, verbringt er oft in der Werkstattecke der Scheune: am Café-Racer, an einem halben Projekt, an etwas, das jemand aus dem Tal vorbeigebracht hat. Dabei läuft Metal, laut genug, dass man es bis zum Wohnhaus hört.
+**Schrauben.** Was andere Feierabend nennen, verbringt er oft in der Werkstattecke der Scheune: am Café-Racer, an einer Pumpe vom Nachbarhof, an etwas, das ihm die Familie hingelegt hat. Dabei läuft Metal, laut genug, dass man es bis zum Wohnhaus hört.
 
 **Musik.** Den Bass spielt er in der Band, Blues und Country, und abends in seinem Zimmer für sich. Metal hört er in der Scheune und im Auto auf dem Weg in die Stadt; gespielt hat er ihn noch mit niemandem.
 
@@ -190,9 +190,9 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 ### XIV · Typischer Alltag
 
-**Ein gewöhnlicher Tag.** Um halb sechs aufstehen, ein schwarzer Kaffee, dann hinaus: im Winter in den Stall, im Sommer zu den Weiden, und auf dem Rückweg ein Blick auf die Biogasanlage, ob alles läuft. Um halb acht Frühstück, danach, was der Tag braucht: Heu, Zäune, Tiere umtreiben und vor allem das, was gerade nicht funktioniert. Mittags essen alle sechs zusammen in der Küche. Nachmittags wieder draußen oder an einer Maschine, gegen sechs der Stall. Wenn Éléonore abends nach Candlewick fährt, wartet er, bis ihr Auto verschwunden ist; danach die Werkstattecke in der Scheune oder der Bass in seinem Zimmer.
+**Ein gewöhnlicher Tag.** Früh auf, wie früh, bestimmen die Tiere und die Jahreszeit. Ein schwarzer Kaffee, dann hinaus: im Winter in den Stall, im Sommer zu den Weiden, und auf dem Rückweg ein Blick auf die Biogasanlage, ob alles läuft. Danach Frühstück und, was der Tag braucht: Heu, Zäune, Tiere umtreiben und vor allem das, was gerade nicht funktioniert. Mittags essen alle sechs zusammen in der Küche. Nachmittags wieder draußen oder an einer Maschine, abends noch einmal der Stall. Wenn Éléonore abends nach Candlewick fährt, wartet er, bis ihr Auto verschwunden ist; danach die Werkstattecke in der Scheune oder der Bass in seinem Zimmer.
 
-**Markttage, mittwochs und samstags.** Früher auf, um fünf Uhr laden, vor sieben am Hauptplatz. Er baut den Stand auf, bringt die Waage und die Kasse zum Laufen und hilft beim Verkaufen, bis es ruhiger wird.
+**Markttage, mittwochs und samstags.** Meistens fährt er mit, nicht immer: Liegt auf dem Hof eine Maschine still, bleibt er dort. Dann früher auf, laden, vor sieben am Hauptplatz. Er baut den Stand auf, bringt die Waage und die Kasse zum Laufen und hilft beim Verkaufen, bis es ruhiger wird.
 
 **Die Band.** Geprobt wird donnerstags ab 19:30 Uhr; er fährt nach dem Stall los und kommt als einer der Letzten zurück. Einmal im Monat spielt die Band samstags in einer Kneipe in der Stadt, im Sommer auf Festen im Tal und im Advent auf dem Weihnachtsmarkt.
 

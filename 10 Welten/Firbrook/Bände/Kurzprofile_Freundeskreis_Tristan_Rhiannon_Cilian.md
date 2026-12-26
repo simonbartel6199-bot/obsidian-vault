@@ -355,7 +355,7 @@ Er wirkt ruhig und ein wenig spöttisch und redet mit Maschinen freundlicher als
 
 ### III · Wesen
 
-Wade ist genau, sparsam mit Worten und stolz auf das, was in seiner Werkstatt gelernt wird. Er lobt selten und dann vor allen anderen: Dass Cilian der beste Lehrling war, den er je hatte, erzählt er jedem, auch wenn Saoirse daneben steht. Ihr sagt er es nicht, er ruft sie nur zuerst an.
+Wade ist genau, sparsam mit Worten und stolz auf das, was in seiner Werkstatt gelernt wird. Er lobt selten und dann vor allen anderen: Dass Cilian der beste Lehrling war, den er je hatte, erzählt er jedem, auch wenn Saoirse daneben steht; dass sie mindestens so gut war, weiß er. Ihr sagt er es nicht, er ruft sie nur zuerst an.
 
 Sein Widerspruch: Er verkauft jedes Jahr neue Traktoren voller Elektronik, die er selbst nicht mehr ganz versteht, und hinten in der Werkstatt restauriert er seit zwanzig Jahren einen Glühkopf-Bulldog, der einmal im Jahr anspringt. Sein Wunsch für sich selbst: mit dem Bulldog einmal beim Almabtrieb hinter dem Vieh durchs Dorf fahren, ohne dass er stehen bleibt.
 
