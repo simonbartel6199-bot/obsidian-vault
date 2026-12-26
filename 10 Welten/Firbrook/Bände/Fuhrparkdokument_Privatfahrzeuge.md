@@ -177,7 +177,7 @@ dokumentart: kanon
 - **Maße und Massen:** 4.896 × 1.952 × rund 1.430 mm (mit Spiegeln 2.099 mm breit), Radstand 2.903 mm; Leergewicht 2.355 kg, zul. Gesamtmasse 2.905 kg.
 - **Ausführung:** Progressivrot Metallic, Leder Schwarz mit Expressrot.
 - **Stellplatz:** Remise der Villa, Tor 3, mit Wallbox an der Rückwand; mit Spiegeln bleiben im Bogentor rund 25 cm je Seite.
-- **Besonderheiten:** Wagen der Eltern; Mághnus fährt ihn ruhig und vorschriftsmäßig. Sobald es schneit, fährt ihn Senara und nennt ihn „die Familienkutsche“.
+- **Besonderheiten:** Wagen der Eltern; Mághnus und Bronagh fahren ihn wie die beiden Elektrowagen in der Remise, wie es sich ergibt, Mághnus am ruhigsten und vorschriftsmäßigsten. Sobald es schneit, fährt ihn Senara und nennt ihn „die Familienkutsche“.
 
 ---
 

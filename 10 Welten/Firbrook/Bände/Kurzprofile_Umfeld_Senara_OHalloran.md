@@ -98,7 +98,7 @@ Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umf
 - Vor jedem Ball geht er allein durch den leeren Saal und rückt an einem Tisch ein Glas zurecht, egal wie gut gedeckt ist. Senara weiß das und lässt ihm jedes Mal eines schief stehen.
 - Er führt das **Kellerbuch** im Weinkeller selbst, mit Füller, und trinkt auf den eigenen Bällen keinen Schluck, wie seine Tochter.
 - Wenn im Haus etwas nicht läuft, steht er zuerst im Heizungsraum, bevor er den Heizungsbauer ruft. Meistens ruft er ihn dann doch.
-- Er fährt den **Audi RS 5** der Familie ruhig und vorschriftsmäßig und ärgert sich über die Kilometer, die Senara im Winter damit macht.
+- Von den drei Wagen in der Remise nimmt er, was gerade dasteht, wie Bronagh auch; den **Audi RS 5** fährt er ruhiger und vorschriftsmäßiger als jeder andere in der Familie und ärgert sich über die Kilometer, die Senara im Winter damit macht.
 - Er mag: den ersten Abend der Ballsaison, wenn die Kronleuchter im Kurhaus zum ersten Mal brennen; eine gute Zigarre im Kaminzimmer an Silvester, die einzige im Jahr; alte Fotos der Firma.
 - Er mag nicht: wenn jemand die Aushilfen herumkommandiert, Verspätungen und das Wort „Event“.
 
