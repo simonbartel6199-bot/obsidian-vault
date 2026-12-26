@@ -23,7 +23,7 @@ dokumentart: kanon
 | [[Vollprofil_Esme_Bartel\|Esme Bartel]] (24) | FB-P-01536 | über ihren Bruder dabei; Kundin bei Maëlle | Floristin, Handball, Kinderkirche; laut, herzlich, redet zuerst |
 | [[Vollprofil_Justine_Charbonneau\|Justine Charbonneau]] (26) | FB-P-01540 | der Treffpunkt: ihr Café und ihr Kaffeewagen sind die Orte, an denen sich die meisten über den Weg laufen | Café Justine, Kaffeewagen im Fahrerlager, Camper; meldet sich zuerst, mit einem Foto |
 | [[Vollprofil_Maelle_Thibodeau\|Maëlle Thibodeau]] (28) | FB-P-01545 | am Rand, an zwei Orten dabei: im Café und am Ring | Boutique, Cuprennen für Racing Neelville; schnell, offen, flirtet gern |
-| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] (27) | FB-P-01544 | die Brücke nach Glenhaven: Simons Freund, Justines Nachbar, über die Hunde mit Rhiannon | Softwareentwickler, Malamute Nuka; Gitarre und Bass; meldet sich selten, dann lang |
+| [[Vollprofil_Tristan_Gallant\|Tristan Gallant]] (27) | FB-P-01544 | die Brücke nach Glenhaven: Simons Freund, Justines Nachbar, über die Hunde mit Rhiannon | Softwareentwickler, Malamute Nuka; Gitarre und Bass; lädt ständig ein, schickt Sprachnachrichten |
 | [[Vollprofil_Rhiannon_MacPherson\|Rhiannon MacPherson]] (23) | FB-P-01551 | vom Hof in die Stadt: nach dem Markt im Café, im Winter mit dem Husky auf denselben Wegen wie Tristan | Landwirtin, Husky Bran; schlagfertig, spitzbübisch; Gitarre, eigene Songs |
 | [[Vollprofil_Cilian_MacPherson\|Cilian MacPherson]] (26) | FB-P-01556 | am äußersten Rand: mit der Gruppe nur über seine Schwester verbunden | Landwirt und Mechatroniker, Tüftler; trockener, später Humor; Bass |
 | [[Vollprofil_Senara_OHalloran\|Senara O'Halloran]] (25) | FB-P-01585 | am Rand, über zwei Orte: Simon kennt sie vom Sehen aus dem Kurhaus, Maëlle als Kundin der Boutique | Service bei O'Halloran, Shelby, Kirchenchor und Lager 9; schlagfertig, kokett, zeigt wenig von sich |
@@ -108,15 +108,15 @@ dokumentart: kanon
 
 #### Simon ↔ Tristan
 
-**Simon ↔ Tristan**, beidseitig gleich stark; *Tristan stärker als Simon* im Zuhören, Simon im Reden.
+**Simon ↔ Tristan**, beidseitig gleich stark; beide reden gern, Tristan lauter.
 
 **Ursprung.** Seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen. Als Tristans Eltern 2011 aus dem Tal zogen, blieb er, auch wegen Simon.
 
 **Was Simon will.** Einen, mit dem er laut sein kann, ohne etwas erklären zu müssen: Popsongs als Metal-Cover im Schuppen am Mönchsufer, je kitschiger das Original, desto besser, und Festivals außerhalb des Tals.
 
-**Was Tristan will.** Einen, der bleibt. Tristan hat wenige Freunde und behält sie; Simon ist der, für den er um elf Uhr nachts noch im Schuppen steht und der seine Pointen versteht, bevor sie fertig sind.
+**Was Tristan will.** Einen, der bleibt. Tristan hat viele Freunde, aber nur einen Simon; Simon ist der, für den er um elf Uhr nachts noch im Schuppen steht und der seine Pointen versteht, bevor sie fertig sind.
 
-**Wo es reibt.** Kaum. Simon schreibt Sticker, Tristan lange, sorgfältige Nachrichten, und jeder findet die Art des anderen ein bisschen absurd. Unausgesprochen bleibt Simons Bandidee: Ausgerechnet Tristan, mit dem er seit Jahren spielt, hat er davon nichts gesagt.
+**Wo es reibt.** Kaum. Simon schreibt Sticker, Tristan Sprachnachrichten, und jeder findet die Art des anderen ein bisschen absurd. Unausgesprochen bleibt Simons Bandidee: Ausgerechnet Tristan, mit dem er seit Jahren spielt, hat er davon nichts gesagt.
 
 **Wer wovon weiß.** Simon ist einer von zweien, die die Geschichte hinter den Tattoos an Tristans linkem Arm kennen. Von Simons Bandidee weiß Tristan nichts. Dass Tristan nachts in der Küche der Großmutter sitzt, weiß Simon, ohne dass sie darüber reden.
 
@@ -301,5 +301,5 @@ Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld
 ## 9 · Wo und wie man sich austauscht
 
 - **Der Familienchat der Bartels.** Simon, Esme und die Eltern sind drin; dort landen die Einparkfotos und die Kommentare zu den Outfits.
-- **Die Chats zwischen Simon und Tristan.** Simon schreibt Sticker, Tristan lange Antworten.
+- **Die Chats zwischen Simon und Tristan.** Simon schreibt Sticker, Tristan Sprachnachrichten.
 - **Senaras Nachrichten.** Ein Wort, kein Gruß: „Lager?“ an Theodore Blackie, wenn eine Band spielt, und ein Wort an Ophélie Marchal, wenn sie reden muss. Sprachnachrichten schickt sie nie.

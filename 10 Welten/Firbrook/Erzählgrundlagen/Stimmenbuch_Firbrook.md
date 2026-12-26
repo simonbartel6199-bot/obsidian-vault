@@ -102,16 +102,16 @@ dokumentart: kanon
 | **Geboren** | 2. Oktober 1999 |
 | **Wohnort** | Blandovikastraße 3, Glenhaven |
 | **Im Tal** | Softwareentwickler im Homeoffice |
-| **In der Gruppe** | die Brücke nach Glenhaven |
+| **In der Gruppe** | die Brücke nach Glenhaven, der mit der vollen Veranda |
 | **Sprache** | Hochdeutsch mit Firbrooker Einschlag |
 | **Genannt** | Tristan; in Glenhaven „Ethels Enkel“ und „der mit dem großen Hund“ |
 
 | Stimme | |
 |---|---|
-| **Sprachmuster** | Ruhig und langsam, mit kurzen Pausen, bevor er antwortet. Ganze Sätze, wenig Füllwörter. Sein Humor ist freundlich und ein bisschen nerdig, oft ein Vergleich. Unter Druck wird er noch ruhiger, kürzer und sachlich. Hochdeutsch mit Firbrooker Einschlag. |
+| **Sprachmuster** | Laut, schnell und warm, mit vielen Händen. Lange Sätze, die in Geschichten übergehen, gern ein Vergleich aus Mittelerde. Unter Druck erst noch ein Witz, dann kurz und ernst. Hochdeutsch mit Firbrooker Einschlag. |
 | **Referenzsatz** | „Ich weiß nich, ob mer das heute noch schaffen.“ — nich, mer |
-| **Beispielsätze** | (Simon schlägt einen neuen Song vor) „Wie schnell? Nein, ernsthaft, wie schnell.“ · (eine Nachbarin bringt den kaputten Toaster) „Lass ihn da. Ich sag dir morgen, was er hatte.“ · (im Videocall, der Fehler ist gefunden) „Ich glaube, es ist nicht der Server. Ich glaube, es ist Montag.“ · (zu Nuka, die beim Spielen heult) „Ja, ich weiß. Zu tief gestimmt.“ |
-| **Schriftliche Nachrichten** | Lang, mit Absätzen und sauberer Zeichensetzung, selten ein Emoji. Er antwortet spät, aber gründlich, und beantwortet jede Frage einzeln. |
+| **Beispielsätze** | (Simon schlägt einen neuen Song vor) „Ja! Ja. Wie schnell? Egal, ja.“ · (eine Nachbarin bringt den kaputten Toaster) „Lass ihn da. Ich sag dir morgen, was er hatte. Kaffee?“ · (im Videocall, der Fehler ist gefunden) „Ich glaube, es ist nicht der Server. Ich glaube, es ist Montag.“ · (sonntags, die Veranda ist voll) „Wer will noch eine? Die nächste wird besser, versprochen.“ |
+| **Schriftliche Nachrichten** | Kurz, voller Ausrufezeichen und Emojis, oder gleich Sprachnachrichten; Einladungen in die Gruppe, meistens für denselben Abend. |
 
 *Profil: [[Vollprofil_Tristan_Gallant#XV · Eigenheiten auf einen Blick|Vollprofil Tristan, Kapitel XV]]*
 

@@ -56,19 +56,19 @@ dokumentart: kanon
 
 ### III · Persönlichkeit
 
-**Kernwesen.** Tristan ist der Ruhige, der sich für alles interessiert. Er hört lange zu, fragt dann genau eine Frage, und die trifft. Er baut gern Dinge, die funktionieren, im Code, im Haus und in seinem Leben, und er hat Geduld dafür. Wer ihn kennenlernt, hält ihn für gelassen; wer ihn länger kennt, merkt, dass hinter der Gelassenheit ein Kopf arbeitet, der nie ganz abschaltet.
+**Kernwesen.** Tristan ist laut, warm und für fast alles zu begeistern. Er lacht viel, zuerst über seine eigenen Witze, und erzählt lange Geschichten, ausgeschmückt und nicht immer ganz wahr. Für jede neue Idee brennt er zwei Wochen lang: ein Brettspiel, ein Rezept, eine Gitarrenstimmung, ein Plan für die Veranda. Danach kommt die nächste. Wer ihn kennenlernt, hält ihn für einen, den nichts aus der Ruhe bringt; wer ihn länger kennt, weiß, dass er nur selten still sitzt.
 
-**Werte und Antrieb.** Sein Glaube ist ihm wichtig, aber er trägt ihn leise. Er geht sonntags in die Blockkirche und redet selten darüber, außer jemand fragt ehrlich. Er will, dass Dinge gut gemacht sind, nicht schnell, und dass man sich auf sein Wort verlassen kann. Sein Haus hat er nicht gekauft, um anzukommen, sondern um zu bleiben.
+**Werte und Antrieb.** Sein Glaube ist ihm wichtig, und er feiert ihn, statt ihn zu verstecken: Sonntags geht er in die Blockkirche, und danach ist sein Haus offen. Ein Haus muss voll sein, findet er, und wer kommt, bekommt etwas zu essen. Sein Haus hat er nicht gekauft, um anzukommen, sondern um zu bleiben.
 
-**Unter Druck.** Er wird nicht hektisch, sondern still und gründlich. Er zerlegt ein Problem in kleine Teile und arbeitet sie der Reihe nach ab, beim Server, der nachts ausfällt, genauso wie beim Rohr, das im Januar friert. Laut wird er nie. Wenn er sehr müde ist, wird er einsilbig, und dann weiß jeder, dass man ihn lassen sollte.
+**Unter Druck.** Er macht einen Witz. Wird es ernst, macht er noch einen, und erst, wenn das nicht mehr hilft, wird er still. Ernst ist er nur bei dreien: bei der Großmutter, bei Nuka und bei Simon. Wenn er sehr müde ist, wird er albern statt einsilbig, und das merken alle.
 
-**Humor und Kommunikationsstil.** Er redet wenig, aber wenn, dann ehrlich. Sein Humor ist freundlich und ein bisschen nerdig: Er erklärt Witze nicht, und wenn keiner lacht, lacht er allein. Neben Simon ist er der, der die Pointe nicht trocken setzt, sondern sich über Simons Pointen am meisten freut. Er schreibt lange, sorgfältige Nachrichten und antwortet erst, wenn er nachgedacht hat.
+**Humor und Kommunikationsstil.** Er redet viel, schnell und mit den Händen. Sein Humor ist albern und ein bisschen nerdig: Herr der Ringe, Zwergenwitze, Wortspiele über Code. Er schickt lieber Sprachnachrichten als Texte, gern drei hintereinander, die dritte mit „Ach so, und …“.
 
-**Schwächen und Widersprüche.** Er verliert sich in Projekten und vergisst die Uhrzeit: ein Skript, ein Möbelstück, ein Riff. Er sagt manchmal geradeheraus, was er denkt, und merkt zu spät, dass es zu direkt war. Und er hilft lieber, als dass er sich helfen lässt; um Hilfe zu bitten fällt ihm schwerer als alles andere.
+**Schwächen und Widersprüche.** Er hält Stille nicht aus und ist selten allein, damit die Trauer nicht kommt. Er sagt mehr zu, als er schafft, und zu Hause wird selten etwas fertig; im Schuppen stehen drei halbe Möbel und ein Radio ohne Rückwand. Er hilft lieber, als dass er sich helfen lässt. Und er merkt nicht, wenn jemand in ihn verliebt ist, auch nicht, wenn es ihm jemand sagt.
 
-**Beziehungen.** Er hat wenige Freunde, aber die behält er. Nähe zeigt er durch Zeit und Taten: Er repariert Justines Gartentor, ohne gefragt zu werden, und steht um elf Uhr nachts noch im Schuppen, wenn Simon eine Idee hat. Streit geht er an, aber ruhig und erst, wenn er weiß, was er sagen will.
+**Beziehungen.** Er hat viele Freunde und hält sie zusammen. Nähe zeigt er, indem er einlädt: Wer einmal bei ihm auf der Veranda gesessen hat, sitzt dort wieder. Streit geht er mit einem Witz an und klärt ihn dann doch ernst, meistens am selben Abend.
 
-**Verborgenes.** Bei seiner Großmutter ist er zu großen Teilen aufgewachsen, und von ihr hat er den Glauben. Sie starb 2023; das Haus an der Blandovikastraße 3 war ihres. Das weinende Gesicht, die Dornen und die Uhr am linken Arm sind für sie, und die Uhr zeigt ihre Sterbestunde. Er trauert nicht laut. Er hat ihre Küche so gelassen, wie sie war, und abends, wenn der Hund schläft, redet er manchmal mit ihr. **Wer davon weiß:** Pfarrer Conor Lessard und Simon Bartel kennen die Geschichte hinter den Tattoos; dass er abends mit ihr redet, weiß niemand.
+**Verborgenes.** Bei seiner Großmutter ist er zu großen Teilen aufgewachsen, und von ihr hat er den Glauben. Sie starb 2023; das Haus an der Blandovikastraße 3 war ihres. Das weinende Gesicht, die Dornen und die Uhr am linken Arm sind für sie, und die Uhr zeigt ihre Sterbestunde. Seit sie tot ist, ist sein Haus voll. Ihre Küche hat er so gelassen, wie sie war, und abends, wenn die Letzten gegangen sind und der Hund schläft, redet er manchmal mit ihr. **Wer davon weiß:** Pfarrer Conor Lessard und Simon Bartel kennen die Geschichte hinter den Tattoos; dass er abends mit ihr redet, weiß niemand.
 
 ### IV · Beruf
 
@@ -76,7 +76,7 @@ dokumentart: kanon
 
 **Ein Arbeitstag.** Montags bis freitags, Kernzeit von neun bis drei, der Rest ist frei einteilbar. Der Schreibtisch steht im Zimmer unter dem Dach mit Blick auf die Straße, der Hund liegt darunter. Vormittags Besprechungen per Video, nachmittags die ruhigen Stunden, in denen er am meisten schafft. Einmal im Monat fährt er mit dem Zug für einen Tag zur Firma, ein paarmal im Jahr für zwei, drei Tage.
 
-**Was er gut kann, was nicht.** Er findet Fehler, die andere übersehen, weil er geduldig ist und ein Problem so lange zerlegt, bis es klein genug ist. Seine Kolleginnen und Kollegen schätzen, dass er Dinge zu Ende bringt. Schlecht ist er darin, Schluss zu machen: Wenn ihn etwas packt, sitzt er abends noch daran. Und Präsentationen vor vielen Leuten mag er nicht.
+**Was er gut kann, was nicht.** Bei der Arbeit bringt er Dinge zu Ende, weil andere darauf warten, und er findet Fehler, die andere übersehen, weil er Probleme so lange dreht, bis sie ihm Spaß machen. Seine Kolleginnen und Kollegen mögen, dass es in jeder Besprechung einmal etwas zu lachen gibt. Schlecht ist er darin, Schluss zu machen, und Präsentationen hält er zu lang, weil er zwischendurch eine Geschichte erzählt.
 
 **Wie er zu seiner Arbeit steht.** Er mag sie, aber sie ist nicht sein Leben. Dass er sie von überall machen kann, ist für ihn das Wichtigste daran: Sie hat ihm erlaubt, ins Haus der Großmutter zu ziehen und im Dorf zu bleiben.
 
@@ -114,14 +114,15 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 - **Simon Bartel (27)** (Vollprofil) ist sein engster Freund. Die beiden kennen sich seit der Schule, Abiturjahrgang 2018 an den MacCorquodale-Schulen. Im Schuppen am Mönchsufer spielen sie Popsongs als Metal-Cover, Simon am Schlagzeug, Tristan an Gitarre oder Bass, und je kitschiger das Original, desto besser. Simon ist einer von zweien, die die Geschichte hinter den Tattoos am linken Arm kennen.
 - **Kyle Giguère (28)**, Hirte auf den Ranches von Glenhaven, ist sein Freund aus dem Dorf. Die beiden sind zusammen im Dorf groß geworden. Im Sommer fährt Tristan mit dem Campervan bis in den Ollersgrund, steigt mit dem Malamute zu ihm auf die Ollersalm hinauf und hilft beim Zäunen. Und jedes Frühjahr richtet er Kyle das Telefon wieder ein, das der über den Winter verstellt hat.
+- **Die Runde aus der Blockkirche** ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]): Holly Brennan, Síomha Wells, Darach Feldmann und Chinedu MacNair kennt er seit der Messdienerzeit, Mélodie Sousa seit der Kindheit im Dorf, Naomi Corcoran seit sie 2023 Organistin wurde. Nach der Sonntagsmesse sitzen die meisten bei ihm auf der Veranda, Mélodie am Pizzaofen und Chinedu an der Musik.
 
 **Bekanntschaften.** Justine Charbonneau (Vollprofil) wohnt gegenüber; er hat ihr das Gartentor repariert, ohne gefragt zu werden, mehr ist da nicht. Pfarrer Conor Lessard und die Küsterin Eileen Cloutier aus der Blockkirche. Brett Rowe, der im Advent auch an seiner Veranda die Lichterketten aufhängt. Rhiannon MacPherson kennt er über die Hunde.
 
-**Kontakt.** Er meldet sich selten zuerst, aber wenn, dann mit einer langen, sorgfältigen Nachricht. Wer ihn braucht, bekommt ihn, auch um elf Uhr nachts. Das Verhältnis zueinander führt das Private Netz.
+**Kontakt.** Er meldet sich oft und zuerst, meistens mit einer Sprachnachricht oder einer Einladung. Wer ihn braucht, bekommt ihn, auch um elf Uhr nachts. Das Verhältnis zueinander führt das Private Netz.
 
 ### VIII · Beziehungsdynamik
 
-**Stand.** Single, nicht auf der Suche, aber auch nicht verschlossen. Er fühlt sich zu Frauen hingezogen.
+**Stand.** Single. Er fühlt sich zu Frauen hingezogen. Drei Frauen aus seiner Runde sind in ihn verliebt, Síomha, Naomi und Mélodie, und er merkt es bei keiner. Für Síomha ist er seit Kindertagen da, „wie eine Schwester“. Naomis Duette macht er zu Festen für alle, und er hat ihr Chinedu empfohlen. Zu Mélodies Essen zu zweit kommt er mit Nuka und fragt, ob Simon auch darf. Als Holly ihm einmal sagte, dass Síomha ihn mag, lachte er: „Natürlich, wir kennen uns seit der Messdienerzeit.“
 
 **Frühere Beziehungen.** Im Studium eine Beziehung über gut zwei Jahre. Sie endete, als er zurück ins Tal wollte und sie nicht; ohne Streit, mit einem langen letzten Abend und ohne Kontakt danach. Seitdem nichts Ernstes.
 
@@ -144,11 +145,11 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Ruf im Dorf.** In Glenhaven ist er „Ethels Enkel“, auch Jahre nach ihrem Tod, und „der mit dem großen Hund“. Die Älteren rufen ihn, wenn der Fernseher nicht geht; in der Blockkirche sitzt er in der Bank, in der früher die Großmutter saß.
 
-**Netzwerke.** Er hat ein Konto, auf dem er fast nichts zeigt: alle paar Wochen ein Bild vom Hund im Schnee, vom Campervan an einem See, von einer Gitarre auf dem Sofa. Keine Bildunterschriften, nur Ort und Datum. Mehr ist er in Foren und in Chats mit Simon unterwegs, wo er lange, sorgfältige Antworten schreibt.
+**Netzwerke.** Er postet viel und gern: den Hund im Schnee, den Campervan an einem See, die Veranda voller Leute mit Pizza. Unter jedem Bild steht ein Witz. Daneben ist er in Foren und in Chats mit Simon unterwegs.
 
 **Was er nicht zeigt.** Das Haus von innen, die Küche der Großmutter, die Eltern und sich selbst. Gesichter zeigt er nur mit Erlaubnis.
 
-**Bild und Person.** Online wirkt er wie einer, der viel draußen ist und wenig redet, und das stimmt. Dass er gut erklären kann und ziemlich lustig ist, merkt man erst, wenn man mit ihm schreibt.
+**Bild und Person.** Online wirkt er wie einer, der immer Leute um sich hat, und das stimmt. Dass er abends allein in der Küche der Großmutter sitzt, sieht man auf keinem Bild.
 
 **Wer zusieht.**
 - Simon kommentiert jedes Hundebild mit einem trockenen Satz.
@@ -165,7 +166,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Die Gefährten im Schnee.** Im Spätherbst 2026 waren Simon und Tristan gemeinsam mit dem Campervan unterwegs. Den Abend verbrachten sie mit Metal, langen Gesprächen und schlechten Herr-der-Ringe-Witzen. Über Nacht fiel so viel Schnee, dass sie am nächsten Morgen eingeschneit waren. Statt sich gleich um die Weiterfahrt zu kümmern, zogen sie ihre Winterjacken an und gingen mit Nuka durch die verschneite Landschaft spazieren. Die Hündin tobte durch den Tiefschnee, während die beiden darüber witzelten, dass die Gemeinschaft des Rings offenbar am Caradhras angekommen sei. Bis heute erzählen sie gern von diesem Spaziergang.
 
-**Reparieren.** Das alte Blockhaus hält ihn beschäftigt: Fensterrahmen, Schindeln, der Holzofen. Im Schuppen hinter dem Haus richtet er alte Möbel her und repariert, was die Nachbarn ihm bringen, vom Radio bis zum Toaster.
+**Reparieren.** Das alte Blockhaus hält ihn beschäftigt: Fensterrahmen, Schindeln, der Holzofen. Im Schuppen hinter dem Haus fängt er alte Möbel an und repariert, was die Nachbarn ihm bringen, vom Radio bis zum Toaster. Was andere bringen, wird fertig; was ihm selbst gehört, steht halb fertig daneben, bis ihn die nächste Idee packt.
 
 **Lieblingsorte.**
 - die Küche der Großmutter am Abend (Kapitel VI)
@@ -244,24 +245,24 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 ### XV · Eigenheiten auf einen Blick
 
 **Sprache und Humor**
-- Fragt nach, bevor er antwortet: „Wie meinst du das genau?“
-- Lacht über Simons Pointen als Erster und über seine eigenen nie.
-- Erklärt Technik mit Vergleichen aus dem Haus: „Das ist wie ein Ofenrohr, das nicht zieht.“
+- Erzählt Geschichten so, dass sie bei jedem Mal etwas größer werden.
+- Lacht über seine eigenen Witze zuerst und über Simons am lautesten.
+- Erklärt Technik mit Vergleichen aus Mittelerde: „Das ist wie Moria. Rein kommt jeder.“
 - Redet mit Nuka wie mit einem Menschen: Er erzählt ihr vom Tag, fragt sie, was sie von einer Lösung hält, und entschuldigt sich, wenn er ihr auf die Pfote tritt.
 
 **Telefon und Nachrichten**
-- Schreibt lange Nachrichten mit Absätzen und sauberer Zeichensetzung.
-- Antwortet erst, wenn er nachgedacht hat, manchmal Stunden später, dann ausführlich.
-- Ruft nur an, wenn etwas brennt.
+- Schickt Sprachnachrichten, gern drei hintereinander.
+- Lädt per Gruppennachricht ein, meistens für denselben Abend.
+- Ruft an, wenn ihm etwas Lustiges passiert ist.
 
 **Körper und Gesten**
 - Streicht beim Nachdenken mit Daumen und Zeigefinger den Kinnbart glatt.
 - Krault Nuka hinter dem Ohr, ohne hinzusehen.
-- Streicht sich das Haar nach hinten, bevor er etwas Wichtiges sagt.
+- Erzählt mit beiden Händen und stößt dabei manchmal ein Glas um.
 
 **Kleine Regeln**
 - Die Küche der Großmutter bleibt, wie sie ist.
-- Kein Laptop am Küchentisch.
+- Wer kommt, bekommt etwas zu essen.
 - Wer ihm etwas zum Reparieren bringt, bekommt es mit einer Erklärung zurück.
 - Jeden Sonntag eine Kerze in der Blockkirche für die Großmutter.
 
@@ -271,19 +272,21 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 - Am Schlüssel seines Campervans hängt eine kleine Zwergenaxt.
 - Bezeichnet Simon und sich bei gemeinsamen Campingausflügen gelegentlich als die Gemeinschaft des Rings.
 - Sobald der Campervan steht, macht es sich Nuka auf dem Fahrersitz bequem. Tristan hat sich damit abgefunden.
+- Hat jedes Jahr ein neues Lieblingsprojekt, verkündet es auf der Veranda und hat es im Februar vergessen.
+- Baut seit Jahren an einem eigenen Videospiel und kommt dabei kein Stück voran.
 
 **Abneigungen**
 - Leute, die sagen „das ist doch nur Computer“.
-- Hektik vor der Messe.
+- Ein leeres Haus am Sonntagabend.
 
 **Stimme der Figur**
 
 | Teil | Inhalt |
 |---|---|
-| **Sprachmuster** | Ruhig und langsam, mit kurzen Pausen, bevor er antwortet. Ganze Sätze, wenig Füllwörter. Sein Humor ist freundlich und ein bisschen nerdig, oft ein Vergleich. Unter Druck wird er noch ruhiger, kürzer und sachlich. Hochdeutsch mit Firbrooker Einschlag. |
+| **Sprachmuster** | Laut, schnell und warm, mit vielen Händen. Lange Sätze, die in Geschichten übergehen, gern ein Vergleich aus Mittelerde. Unter Druck erst noch ein Witz, dann kurz und ernst. Hochdeutsch mit Firbrooker Einschlag. |
 | **Referenzsatz** | „Ich weiß nich, ob mer das heute noch schaffen.“ — nich, mer |
-| **Beispielsätze** | (Simon schlägt einen neuen Song vor) „Wie schnell? Nein, ernsthaft, wie schnell.“ · (eine Nachbarin bringt den kaputten Toaster) „Lass ihn da. Ich sag dir morgen, was er hatte.“ · (im Videocall, der Fehler ist gefunden) „Ich glaube, es ist nicht der Server. Ich glaube, es ist Montag.“ · (zu Nuka, die beim Spielen heult) „Ja, ich weiß. Zu tief gestimmt.“ |
-| **Schriftliche Nachrichten** | Lang, mit Absätzen und sauberer Zeichensetzung, selten ein Emoji. Er antwortet spät, aber gründlich, und beantwortet jede Frage einzeln. |
+| **Beispielsätze** | (Simon schlägt einen neuen Song vor) „Ja! Ja. Wie schnell? Egal, ja.“ · (eine Nachbarin bringt den kaputten Toaster) „Lass ihn da. Ich sag dir morgen, was er hatte. Kaffee?“ · (im Videocall, der Fehler ist gefunden) „Ich glaube, es ist nicht der Server. Ich glaube, es ist Montag.“ · (sonntags, die Veranda ist voll) „Wer will noch eine? Die nächste wird besser, versprochen.“ |
+| **Schriftliche Nachrichten** | Kurz, voller Ausrufezeichen und Emojis, oder gleich Sprachnachrichten; Einladungen in die Gruppe, meistens für denselben Abend. |
 
 **Zieht mit:** [[Stimmenbuch_Firbrook|Stimmenbuch]]
 
