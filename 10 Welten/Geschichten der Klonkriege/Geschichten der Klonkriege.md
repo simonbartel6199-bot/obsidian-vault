@@ -1,7 +1,7 @@
 ---
 typ: welt
 dokumentart: kanon
-aliases: ["Klonkriege"]
+aliases: []
 tags: [welt]
 ---
 # Geschichten der Klonkriege

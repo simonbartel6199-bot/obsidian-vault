@@ -8,6 +8,7 @@ tags: [start]
 - [[Firbrook]] (aktuelles Projekt)
 - [[Star Wars]] (Originalgeschichte)
 - [[Geschichten der Klonkriege]] (Star Wars)
+- [[Klonkriege]] (Star Wars, noch leer)
 
 ## Struktur
 - **00 Inbox** für schnelle Notizen und Ideen → [[Inbox]]
