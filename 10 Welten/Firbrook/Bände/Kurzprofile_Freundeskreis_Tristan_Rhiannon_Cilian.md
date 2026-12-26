@@ -423,7 +423,7 @@ Ihr Tag beginnt früh in der Kita und endet am Nachmittag mit Papierkram, den si
 
 ### V · Herkunft und Familie
 
-Holly ist in Glenhaven aufgewachsen und war als Jugendliche Messdienerin in der Blockkirche. Mit sechzehn übernahm sie die Leitung der Messdiener und hatte bis zu ihrer Ausbildung eine Gruppe, in der der zwölfjährige Tristan Gallant, Síomha Wells, Darach Feldmann und Chinedu MacNair standen. Ausgebildet wurde sie in der Stadt, danach kam sie heim. Die Eltern wohnen noch im Dorf. Ihre Cousine Niamh Snook ist Pflegerin im Krankenhaus.
+Holly ist in Glenhaven aufgewachsen und war als Jugendliche Messdienerin in der Blockkirche. Mit sechzehn übernahm sie die Leitung der Messdiener und hatte bis zu ihrer Ausbildung eine Gruppe, in der der neunjährige Tristan Gallant, Síomha Wells, Darach Feldmann und Chinedu MacNair standen. Ausgebildet wurde sie in der Stadt, danach kam sie heim. Die Eltern wohnen noch im Dorf. Ihre Cousine Niamh Snook ist Pflegerin im Krankenhaus.
 
 Was sie bis heute prägt: die Jahre als Messdienerleiterin. Damals hat sie gelernt, dass man eine Gruppe nicht mit Lautstärke führt, sondern damit, dass man jeden einzeln kennt.
 
