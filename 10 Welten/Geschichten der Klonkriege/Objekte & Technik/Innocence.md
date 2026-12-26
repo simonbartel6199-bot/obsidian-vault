@@ -1,21 +1,16 @@
 ---
 typ: "objekt"
-dokumentart: arbeit
-welt: "[[Star Wars]]"
+dokumentart: entwurf
+welt: "[[Geschichten der Klonkriege]]"
 aliases: []
-geschichte: "[[Neue Geschichte (Dooku-Zeit)]]"
 objekttyp: "Raumschiff"
 besitzer: "[[Nara Arell]]"
 tags:
   - "objekt"
   - "schiff"
-  - "weitere-geschichte"
 ---
 
 # Innocence
-
-> [!note] Eigene Geschichte
-> Gehört zu [[Neue Geschichte (Dooku-Zeit)]], nicht zur Geschichte um die Koth'Vari.
 
 Schiff und Zuhause von [[Nara Arell]]: ein stark umgebautes Shuttle der Aka'jor-Klasse. Alles, was sie mit 16 hatte, und alles, was sie seitdem aufgebaut hat.
 

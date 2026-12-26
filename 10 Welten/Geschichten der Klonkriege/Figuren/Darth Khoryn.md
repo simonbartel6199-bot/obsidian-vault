@@ -1,33 +1,29 @@
 ---
 typ: "figur"
-dokumentart: arbeit
-welt: "[[Star Wars]]"
+dokumentart: entwurf
+welt: "[[Geschichten der Klonkriege]]"
 aliases:
   - "Khoryn"
-geschichte: "[[Neue Geschichte (Dooku-Zeit)]]"
 fraktion:
-  - "[[Sith]]"
+  - "[[Sith (Klonkriege)]]"
+heimat: "[[Nar Shaddaa (Klonkriege)]]"
 status: "lebendig"
 tags:
   - "figur"
   - "sith"
-  - "weitere-geschichte"
 ---
 
 # Darth Khoryn
-
-> [!note] Eigene Geschichte
-> Gehört zu [[Neue Geschichte (Dooku-Zeit)]], nicht zur Geschichte um die Koth'Vari.
 
 > [!info] Steckbrief
 > **Bürgerlicher Name:** Vaelith
 > **Alter:** 28
 > **Größe:** 1,68 m
-> **Rolle:** Sith-Schülerin von Count Dooku, Bedrohung im Hintergrund
-> **Herkunft:** [[Nar Shaddaa]]
+> **Rolle:** Sith-Schülerin von [[Count Dooku]], Bedrohung im Hintergrund
+> **Herkunft:** [[Nar Shaddaa (Klonkriege)]]
 
 ## Aussehen
-Fast mit [[Darth Vaelith]] aus der Hauptgeschichte zu verwechseln: olivfarbene Haut, Sommersprossen, weiches ovales Gesicht, mandelförmige Augen in Sith-Bernstein, bronzefarbener Lidschatten. Schulterlanges, offenes, welliges Haar mit Mittelscheitel, links blond, rechts schwarz, scharfe Trennung. Kurvig-athletisch, wirkt jünger als 28.
+Fast mit [[Darth Vaelith]] aus der Welt [[Star Wars]] zu verwechseln: olivfarbene Haut, Sommersprossen, weiches ovales Gesicht, mandelförmige Augen in Sith-Bernstein, bronzefarbener Lidschatten. Schulterlanges, offenes, welliges Haar mit Mittelscheitel, links blond, rechts schwarz, scharfe Trennung. Kurvig-athletisch, wirkt jünger als 28.
 
 ## Kleidung und Ausrüstung
 Schwarzes, fließendes Top mit tiefem V-Ausschnitt und kurzen, weiten Ärmeln, rote Nähte; der Ausschnitt ist ein bewusstes, stilles Zitat ihrer Herkunft. Enge schwarze Kampfhose, schmaler Gürtel mit roter Schnalle, knöchelhohe Stiefel. Keine Robe.
@@ -43,13 +39,13 @@ Nach außen kalt, präzise und geduldig. Die Instabilität sitzt tiefer und bric
 | 0 | geboren auf Nar Shaddaa, Tochter einer Prostituierten, Vater unbekannt |
 | 12 | von der Mutter in die Eigenständigkeit entlassen, um ihr denselben Weg zu ersparen |
 | 15 | gerät trotzdem in die Prostitution; nach knapp zwei Jahren kommt sie heraus. Wie, behält sie für sich. |
-| 17 | kämpft Seite an Seite mit dem Padawan Tolan. Keine Namen, keine Erklärungen. Ihre Machtsensitivität ist ihr nicht bewusst. |
-| 19 | Count Dooku findet sie, sie wird Darth Khoryn |
+| 17 | [[Begegnung auf Nar Shaddaa]]: kämpft Seite an Seite mit dem Padawan Tolan. Keine Namen, keine Erklärungen. Ihre Machtsensitivität ist ihr nicht bewusst. |
+| 19 | [[Count Dooku]] findet sie, sie wird Darth Khoryn |
 | 28 | heute |
 
 ## Beziehungen
-- Count Dooku: Meister, der Einzige, dem sie je eine Form von Loyalität entgegenbrachte
-- [[Tolan Vesk (Dooku-Zeit)]]: Sie weiß, wer er ist. Er weiß nicht, wer sie ist.
+- [[Count Dooku]]: Meister, der Einzige, dem sie je eine Form von Loyalität entgegenbrachte
+- [[Tolan Vesk (Klonkriege)]]: Sie weiß, wer er ist. Er weiß nicht, wer sie ist.
 
 ## Offene Fragen
 - Was bedeutet ihr die Begegnung mit Tolan?

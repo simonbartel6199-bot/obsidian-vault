@@ -1,20 +1,15 @@
 ---
 typ: "figur"
-dokumentart: arbeit
-welt: "[[Star Wars]]"
+dokumentart: entwurf
+welt: "[[Geschichten der Klonkriege]]"
 aliases: []
-geschichte: "[[Neue Geschichte (Dooku-Zeit)]]"
 fraktion: []
 status: "lebendig"
 tags:
   - "figur"
-  - "weitere-geschichte"
 ---
 
 # Nara Arell
-
-> [!note] Eigene Geschichte
-> Gehört zu [[Neue Geschichte (Dooku-Zeit)]], nicht zur Geschichte um die Koth'Vari.
 
 > [!info] Steckbrief
 > **Alter:** 20

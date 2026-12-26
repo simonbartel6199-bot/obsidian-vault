@@ -49,8 +49,9 @@ Eigene Geschichte im Star-Wars-Universum nach Episode 6, mit eigenen Figuren aus
 
 ## Weitere Geschichten
 Eigenständig und **kein Kanon** für diese Geschichte, auch wenn ein Tolan Vesk vorkommt:
-- [[Neue Geschichte (Dooku-Zeit)]]
 - [[Lyra und Mael (Sequel-Ära)]]
+
+Eigene Welt: [[Geschichten der Klonkriege]]
 
 ## Quellen und Vorrang
 Bei Widerspruch gilt (Festlegung vom 26.12.2026): [[Die Asche von VaelKoth Chronik.pdf]], dann [[Star Wars Charakterbibel.docx]], dann ältere Notizen im Vault.

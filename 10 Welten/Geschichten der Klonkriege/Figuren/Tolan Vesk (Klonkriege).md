@@ -1,29 +1,24 @@
 ---
 typ: "figur"
-dokumentart: arbeit
-welt: "[[Star Wars]]"
+dokumentart: entwurf
+welt: "[[Geschichten der Klonkriege]]"
 aliases: []
-geschichte: "[[Neue Geschichte (Dooku-Zeit)]]"
 fraktion:
-  - "[[Jedi]]"
+  - "[[Jedi-Orden (Klonkriege)]]"
 status: "lebendig"
 tags:
   - "figur"
   - "jedi"
-  - "weitere-geschichte"
 ---
 
-# Tolan Vesk (Dooku-Zeit)
-
-> [!note] Eigene Geschichte
-> Gehört zu [[Neue Geschichte (Dooku-Zeit)]], nicht zur Geschichte um die Koth'Vari.
+# Tolan Vesk (Klonkriege)
 
 > [!info] Steckbrief
 > **Alter:** 27
 > **Rolle:** Jedi-Meister, inoffizieller Mentor von [[Maëlle Solène]]
-> **Ehemaliger Meister:** Plo Koon
-> **Schiff:** Delta-7B Aethersprite, mattschwarz mit Rot
-> **Astromech:** Nero (R7-Einheit), der Name stammt von Tolan
+> **Ehemaliger Meister:** [[Plo Koon]]
+> **Schiff:** [[Tolans Delta-7B]]
+> **Astromech:** [[Nero]]
 
 ## Aussehen
 Europäisch, helle Haut, mittlere athletische Statur. Weiches Gesicht mit markanten Wangenknochen, 3 mm Vollbart, mittellanges braunes Haar nach hinten gestylt, warme braune Augen.
@@ -41,7 +36,7 @@ Begnadeter Pilot. Kann nahezu jedes Schiff reparieren.
 
 ## Beziehungen
 - [[Maëlle Solène]]: jahrelanges gemeinsames Reisen, blindes Vertrauen
-- [[Darth Khoryn]]: Als Padawan kämpfte er auf [[Nar Shaddaa]] neben einem unbekannten Mädchen. Er weiß nicht, dass sie es war.
+- [[Darth Khoryn]]: Als Padawan kämpfte er neben einem unbekannten Mädchen ([[Begegnung auf Nar Shaddaa]]). Er weiß nicht, dass sie es war.
 
 ## Offene Fragen
 - Bedeutung der zweiten Kette

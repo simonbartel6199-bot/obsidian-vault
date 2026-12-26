@@ -1,30 +1,26 @@
 ---
 typ: "figur"
-dokumentart: arbeit
-welt: "[[Star Wars]]"
+dokumentart: entwurf
+welt: "[[Geschichten der Klonkriege]]"
 aliases: []
-geschichte: "[[Neue Geschichte (Dooku-Zeit)]]"
 fraktion:
-  - "[[Jedi]]"
+  - "[[Jedi-Orden (Klonkriege)]]"
+heimat: "[[Ghorman]]"
 status: "lebendig"
 tags:
   - "figur"
   - "jedi"
-  - "weitere-geschichte"
 ---
 
 # Maëlle Solène
 
-> [!note] Eigene Geschichte
-> Gehört zu [[Neue Geschichte (Dooku-Zeit)]], nicht zur Geschichte um die Koth'Vari.
-
 > [!info] Steckbrief
 > **Alter:** 19
 > **Größe:** 1,65 m
-> **Rolle:** Padawan, Schülerin von Shaak Ti seit dem vierten Lebensjahr
-> **Herkunft:** Ghorman, Herrscherfamilie Solène
+> **Rolle:** Padawan, Schülerin von [[Shaak Ti]] seit dem vierten Lebensjahr
+> **Herkunft:** [[Ghorman]], Herrscherfamilie Solène
 > **Eltern:** Mara und Khal
-> **Schiff:** Delta-7B Aethersprite, weiß-silber mit Gold, unverändert, R4-Einheit ohne eigenen Namen
+> **Schiff:** [[Maëlles Delta-7B]]
 
 ## Aussehen
 Goldblond, lässig halb hochgesteckt, grüne Augen, helle Haut mit Sommersprossen, schlank. Jugendlich weiches Gesicht mit selbstbewusstem Blick, blau lackierte Nägel.
@@ -40,8 +36,8 @@ Beige Robe mit V-Ausschnitt, beige Hose, weißer Umhang.
 Warm, mutig, loyal, empathisch. Ihr Mut kommt aus Überzeugung, nicht aus Risikofreude. Schlagfertig und trocken sarkastisch, vor allem mit Tolan.
 
 ## Beziehungen
-- Shaak Ti: einzige und konstante Meisterin
-- [[Tolan Vesk (Dooku-Zeit)]]: inoffizieller Mentor
+- [[Shaak Ti]]: einzige und konstante Meisterin
+- [[Tolan Vesk (Klonkriege)]]: inoffizieller Mentor
 - [[Nara Arell]]: beste Freundin
 
 ## Offene Fragen
