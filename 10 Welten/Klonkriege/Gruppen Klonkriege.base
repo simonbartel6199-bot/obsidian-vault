@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.hasTag("fraktion")
+    - file.inFolder("10 Welten/Klonkriege/Gruppen")
+views:
+  - type: table
+    name: Gruppen
+    order:
+      - file.name
+      - seite
+      - sitz

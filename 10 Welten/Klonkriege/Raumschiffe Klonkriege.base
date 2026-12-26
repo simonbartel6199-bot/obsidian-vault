@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.hasTag("schiff")
+    - file.inFolder("10 Welten/Klonkriege/Raumschiffe")
+views:
+  - type: table
+    name: Raumschiffe
+    order:
+      - file.name
+      - seite
+      - objekttyp
+      - laenge

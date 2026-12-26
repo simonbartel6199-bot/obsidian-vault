@@ -1,0 +1,33 @@
+---
+typ: fraktion
+dokumentart: entwurf
+welt: "[[Klonkriege]]"
+aliases:
+  - "Bankenclan"
+  - "IGBC"
+  - "Intergalaktischer Bankenverband"
+sitz: "Haupttresor auf [[Scipio]]"
+seite: "Geschäfte mit beiden Seiten"
+tags:
+  - "fraktion"
+  - "starwars-kanon"
+---
+# Intergalaktischer Bankenclan
+
+Einer der mächtigsten Konzerne der Galaxis.
+
+| Merkmal | Angabe |
+|---|---|
+| Art | Bankenkonzern |
+| Führung | die Kern-Fünf; kurz Rush Clovis |
+| Sitz | Haupttresor auf [[Scipio]] |
+| Seite im Krieg | Geschäfte mit beiden Seiten |
+
+## In den Klonkriegen
+- Finanziert Kampfdroiden der Separatisten.
+- **19 VSY:** Nach der Krise um Rush Clovis geht die Kontrolle an das Büro des Kanzlers.
+- Schiff: [[Munificent-Klasse]].
+
+## Quellen
+- [Wookieepedia: InterGalactic Banking Clan](https://starwars.fandom.com/wiki/InterGalactic_Banking_Clan)
+- [Wookieepedia: Invasion of Scipio](https://starwars.fandom.com/wiki/Invasion_of_Scipio)

@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.hasTag("ort")
+    - file.inFolder("10 Welten/Klonkriege/Planeten")
+views:
+  - type: table
+    name: Planeten
+    order:
+      - file.name
+      - region
+      - ortstyp
+      - hauptstadt
