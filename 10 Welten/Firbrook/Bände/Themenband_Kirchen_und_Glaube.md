@@ -251,7 +251,7 @@ Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihe
 
 **Owen Leslie (36), Organist der Feldkirche** — Musiklehrer; lässt nach dem Gottesdienst die Kinder auf der kleinen Orgel ausprobieren, welcher Ton zu welcher Pfeife gehört.
 
-**Florin Karlsson (30), Leiter der Band der Freien evangelischen Gemeinde** — probt donnerstags mit der Band in der Kirche bei offener Tür; wer vorbeikommt, darf mitsingen.
+**Florin Karlsson (30), Leiter der Band der Freien evangelischen Gemeinde** — probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen. Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch. *(Entwurf)*
 
 ### Das Kirchenjahr in der Stadt
 
@@ -292,7 +292,7 @@ Die Termine im Einzelnen stehen im Terminregister; hier steht, wie sich das Jahr
 
 **Nach dem Gottesdienst.** Jede Gemeinde hat ihre Gewohnheit. In der Unterstadt geht man ins Wirtshaus am Dónalsplatz und erfährt dort, wie die Predigt war; in Gartenfeld holt man bei Fontaine das Sonntagsbrot; in der Fischerwiek lädt Cari Behrens am letzten Sonntag im Monat zum langen Tisch, dem gemeinsamen Essen der Freien evangelischen Gemeinde; in Candlewick gibt es Kirchenkaffee mit dem, was die Kinder bei Anwen Prydderch gebacken haben. Wer neu in Candlewick ist, hat bis dahin schon einen Brief von Zebedee Martin im Briefkasten.
 
-**Unter der Woche.** Die Kirchen sind offen. Morgens beten im Kloster Gäste mit, die ein paar Tage Stille suchen, mittags gibt es in der Klosterstube Suppe für jeden, der kommt. Donnerstags probt die Band der weißen Kirche bei offener Tür, dienstags übt Nerys Bowen an der Orgel der Unterstadt, und der Dónalsplatz hört zu. Freitags ist in der Fischerwiek Familienabend.
+**Unter der Woche.** Die Kirchen sind offen. Morgens beten im Kloster Gäste mit, die ein paar Tage Stille suchen, mittags gibt es in der Klosterstube Suppe für jeden, der kommt. Am ersten Donnerstag im Monat probt die Band der weißen Kirche bei offener Tür, dienstags übt Nerys Bowen an der Orgel der Unterstadt, und der Dónalsplatz hört zu. Freitags ist in der Fischerwiek Familienabend.
 
 **Im Advent** wird aus dem Alltag ein Fest. Jeden Abend um sechs spielt das Glockenspiel der Kathedrale Weihnachtslieder über den Hauptplatz, und die Leute bleiben auf dem Weihnachtsmarkt stehen, bis das Lied der Säumer verklungen ist. In der Kathedrale wächst die Krippe Szene um Szene, im Kloster brennen bei den Rorate-Messen nur Kerzen, und in Candlewick schnitzt Merlin Jones eine neue Figur, von der bis zum ersten Advent niemand weiß, wessen Gesicht sie trägt. In der Heiligen Nacht läuten um Mitternacht alle sechzehn Glocken der Kathedrale zehn Minuten lang, und wer zu Hause geblieben ist, öffnet das Fenster.
 

@@ -48,6 +48,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - 1. Samstag im Monat, 11 Uhr — Turmführung auf den Vierungsturm des Klosters · Kloster, Vierungsturm
 - 1. Samstag im Monat, Oktober bis März, 20 Uhr — Ceilidh · Saal der Stadtpfeifer, Musikschule (ST-18)
 - 1. Samstag im Monat, April bis Oktober, 8–14 Uhr — Flohmarkt · Speicherufer
+- 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen · weiße Kirche, Steinarplatz (ST-28)
 - 2. Donnerstag im Monat, Oktober bis März, 19:30 Uhr — Lesung · Lesesaal der Stadtbibliothek (ST-17)
 - Letzter Freitag im Monat, außer in den Ferien, 18 Uhr — Vorspiel der Musikschule · Saal der Stadtpfeifer, Musikschule (ST-18)
 - Letzter Samstag im Monat, außer im Dezember, 20:15 Uhr — Samstag im Kurhaus, Spielshow live · großer Saal im Kurhaus (ST-59)

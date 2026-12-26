@@ -10,7 +10,9 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 - neu: Cilian MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird; meistens dab
 - neu: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfst
 - neu: Rhiannon MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens dabei, nicht immer: wenn auf dem Hof etwa
+- neu: Simon Bartel: 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemein
 - neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
+- neu: Simon Bartel: Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde ·
 - neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
 - entfallen: Cilian MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz,
 - entfallen: Esme Bartel: Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
@@ -27,6 +29,8 @@ Laufend:
 - 2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen · wechselnd · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · mit Tristan Gallant · Vollprofil Tristan, Kap. XIV
 - Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich · Rettungswache am Krankenhaus · Malteser Rettungsdienst · Organisationsband Rettungsdienst, Kap. 4
+- 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender *(Entwurf)*
+- Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde *(Entwurf)*
 - Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender, Kap. 1
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Simon kocht · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · mit Cailean Iwanow · Terminkalender, Kap. 1
 

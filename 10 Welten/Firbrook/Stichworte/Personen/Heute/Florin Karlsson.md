@@ -21,7 +21,8 @@ tags: [firbrook, stichwort, person, entwurf]
 30 Jahre · Leiter der Band der Freien evangelischen Gemeinde
 
 ## Stichworte
-- probt donnerstags mit der Band in der Kirche bei offener Tür; wer vorbeikommt, darf mitsingen
+- probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen
+- Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch. *(Entwurf)*
 
 ## Verbunden mit
 - 

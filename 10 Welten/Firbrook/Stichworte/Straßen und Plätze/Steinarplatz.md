@@ -52,6 +52,7 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#Monatlich]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]
   - [[Terminkalender#Juni]]
   - [[Terminkalender#August]]

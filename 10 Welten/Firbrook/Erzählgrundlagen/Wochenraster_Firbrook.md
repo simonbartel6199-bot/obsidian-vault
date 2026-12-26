@@ -12,7 +12,7 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Simon** |  | Durchlauf der Lieder des Gottesdienstes mit der Band (09:30–11:30)<br>Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Esme** |  | Kindergottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Justine** |  |  |  |  |  | zu Hause |
 | **Maëlle** |  |  |  |  |  | zu Hause |
@@ -25,7 +25,7 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** |  | Gottesdienst (10:30–12:30) | …<br>der lange Tisch (12:00–14:00) |  |  | zu Hause |
+| **Simon** |  | Durchlauf der Lieder des Gottesdienstes mit der Band (09:30–11:30)<br>Gottesdienst (10:30–12:30) | …<br>der lange Tisch (12:00–14:00) |  |  | zu Hause |
 | **Esme** |  | Kindergottesdienst (10:30–12:30) | …<br>der lange Tisch (12:00–14:00) |  |  | zu Hause |
 | **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
 | **Maëlle** |  |  |  |  |  | zu Hause |
@@ -90,7 +90,7 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Simon** |  | Durchlauf der Lieder des Gottesdienstes mit der Band (09:30–11:30)<br>Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Esme** |  | Kindergottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
 | **Maëlle** |  |  |  |  |  | zu Hause |

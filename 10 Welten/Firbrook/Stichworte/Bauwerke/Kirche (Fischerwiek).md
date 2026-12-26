@@ -42,6 +42,7 @@ Baujahre um 1170 · weiß gekalkte Landkirche mit Treppengiebeln, passend zu den
   - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Terminkalender]]
   - [[Terminkalender#Wöchentlich]]
+  - [[Terminkalender#Monatlich]]
   - [[Terminkalender#Gottesdienste und Gebetszeiten]]
   - [[Terminkalender#Juni]]
   - [[Terminkalender#Dezember]]
