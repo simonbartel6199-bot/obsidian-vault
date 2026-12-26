@@ -3459,7 +3459,11 @@
     },
     {
      "name": "Maura",
-     "alt": 0
+     "alt": 0,
+     "nachtrag": {
+      "historisch": 1,
+      "grund": "Träger in den Bänden ohne Personeneintrag in der Datenbank: Cahir O'Halloran (Gründer, Hausbuch Kurstraße 5) und Maura O'Halloran (1951–2019, Kurzprofile Umfeld Senara); Lesart des Zählers (26.12.2026)"
+     }
     },
     {
      "name": "Josie",
@@ -10665,7 +10669,11 @@
     },
     {
      "name": "Cahir",
-     "alt": 0
+     "alt": 0,
+     "nachtrag": {
+      "historisch": 1,
+      "grund": "Träger in den Bänden ohne Personeneintrag in der Datenbank: Cahir O'Halloran (Gründer, Hausbuch Kurstraße 5) und Maura O'Halloran (1951–2019, Kurzprofile Umfeld Senara); Lesart des Zählers (26.12.2026)"
+     }
     },
     {
      "name": "Seosamh",
@@ -19072,7 +19080,11 @@
     },
     {
      "name": "O'Halloran",
-     "alt": 0
+     "alt": 0,
+     "nachtrag": {
+      "historisch": 2,
+      "grund": "Träger in den Bänden ohne Personeneintrag in der Datenbank: Cahir O'Halloran (Gründer, Hausbuch Kurstraße 5) und Maura O'Halloran (1951–2019, Kurzprofile Umfeld Senara); Lesart des Zählers (26.12.2026)"
+     }
     },
     {
      "name": "O'Hara",

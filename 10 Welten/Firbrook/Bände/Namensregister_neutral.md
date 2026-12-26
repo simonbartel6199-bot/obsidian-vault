@@ -84,7 +84,7 @@ dokumentart: register
 *zeitlos:* Bente **(3)**, Ylva **(4)**
 
 ### Keltisch und irisch
-*vor 1955:* Nuala **(1 · h1)**, Bríd **(1)**, Síle **(1)**, Treasa **(1 · h1)**, Bláthnaid **(h1)**, Bridie, Breda, Noreen, Maura, Josie, Nellie, Peig, Bairbre, Máible, Onóra, Nóinín, Seosaimhín
+*vor 1955:* Nuala **(1 · h1)**, Bríd **(1)**, Síle **(1)**, Treasa **(1 · h1)**, Bláthnaid **(h1)**, Bridie, Breda, Noreen, Maura **(h1)**, Josie, Nellie, Peig, Bairbre, Máible, Onóra, Nóinín, Seosaimhín
 *1955–1970:* Deirdre **(1 · h1)**, Eileen **(1)**, Fionnuala **(2)**, Gráinne **(1 · h1)**, Moira, Fidelma, Dervla, Bernadette, Geraldine, Carmel, Dymphna, Majella, Assumpta, Noeleen
 *1970–1985:* Aisling **(2)**, Sinéad **(2)**, Clodagh **(3)**, Fiona **(2)**, Maeve **(2)**, Eimear, Eilish, Bronagh **(1)**, Edel, Pádraigín **(1)**
 *1985–2000:* Aoife **(3)**, Orlaith **(1)**, Róisín **(1)**, Ciara **(2)**, Kayleigh **(1)**, Kendra **(1)**, Kyra, Lynn **(1)**, Oonagh **(1)**, Aideen **(1)**, Bláithín **(1)**, Síomha **(1)**, Shauna **(1)**, Caireann
@@ -221,7 +221,7 @@ dokumentart: register
 *zeitlos:* Henrik **(3)**, Lars **(3)**, Ivar **(3)**, Mikael **(1)**, Mads **(1)**, Anders **(h1)**
 
 ### Keltisch und irisch
-*vor 1955:* Peadar **(1)**, Séamus **(h1)**, Muiris **(h1)**, Proinsias **(h1)**, Turlough **(h1)**, Laoghaire **(h1)**, Paddy, Jarlath, Toal, Murtagh, Mícheál, Cahir, Seosamh, Murrough, Labhrás, Séarlas **(1)**, Risteárd
+*vor 1955:* Peadar **(1)**, Séamus **(h1)**, Muiris **(h1)**, Proinsias **(h1)**, Turlough **(h1)**, Laoghaire **(h1)**, Paddy, Jarlath, Toal, Murtagh, Mícheál, Cahir **(h1)**, Seosamh, Murrough, Labhrás, Séarlas **(1)**, Risteárd
 *1955–1970:* Dónal **(1 · h1)**, Colm **(1 · h1)**, Cathal **(1 · h1)**, Éamonn **(1)**, Eamon **(1)**, Dermot, Desmond, Dessie, Finbar, Phelim, Conleth, Mannix, Pearse, Gearóid, Piaras **(1)**
 *1970–1985:* Ciarán **(2 · h1)**, Kieran **(1)**, Niall **(h1)**, Brendan **(h1)**, Breandán **(h1)**, Conor **(2)**, Declan **(1 · h1)**, Fergal **(1)**, Fearghal **(1 · h1)**, Fionntan **(1)**, Conchúr, Stiofán, Aindriú, Mághnus **(1)**, Raghnall
 *1985–2000:* Cian **(2)**, Darragh **(2)**, Diarmuid **(h1)**, Oisín **(1)**, Cormac **(1 · h1)**, Tiernan **(1)**, Shay **(1)**, Cilian **(1)**, Darach **(1)**, Iarlaith, Maitiú, Tadhgán, Éimhín, Séafra **(1)**
@@ -351,7 +351,7 @@ Claes **(1)**, De Backer, De Bruyne, De Smet **(h1)**, Declercq, Delattre **(h1)
 Jensen **(2)**, Hansen **(1)**, Petersen **(2)**, Andersen **(1)**, Nielsen, Christiansen, Thomsen **(2)**, Ketelsen **(2)**, Janssen, Hinrichs **(3)**, Behrens **(3)**, Lorenzen **(3)**, Carstens **(3)**, Ohlsen **(1)**, Paulsen **(3)**, Lund **(3)**, Lindqvist **(1)**, Berg **(3)**, Holm **(4)**, Halvorsen **(1)**, Dahl **(3)**, Strand **(2)**, Nyström **(3)**, Larsen **(1)**, Olsen **(1)**, Johansson **(1)**, Karlsson **(2)**, Nilsson **(1)**, Eriksson **(3)**, Lindberg **(4)**, Sandberg **(2)**, Ahlers **(2)**, Brodersen **(3)**, Detlefsen **(2)**, Ehlers **(1)**, Feddersen **(2)**, Ingwersen **(2)**, Jacobsen **(1)**, Martensen **(1)**, Nissen **(2)**, Ohrt **(2)**, Rickmers **(2)**, Sönnichsen **(2)**, Tadsen **(1)**, Wiese **(3)**, Boysen **(2)**, Hinrichsen **(1)**, Iversen **(3)**, Momsen **(1 · h1)**, Nommensen **(2)**, Kristiansen **(1)**, Kjeldsen **(2)**, Hjorth **(1)**, Kjær **(1)**, Sørensen **(1)**, Bakken **(1)**, Lindholm **(1)**, Holst **(1)**, Solberg **(2)**, Lindgren **(1)**, Ek **(4)**, Laine **(1)**, Holmqvist **(1)**, Aasen **(1)**, Sundqvist **(1)**, Ekdahl **(1)**, Lindahl **(2)**, Kragh **(1)**, Ekholm **(1 · h1)**, Wiklund **(h1)**
 
 ### Irisch
-Murphy **(1)**, Kelly **(1)**, O'Brien **(1)**, Byrne **(1)**, Ryan **(1)**, O'Sullivan **(2 · h1)**, Walsh **(1)**, McCarthy **(1)**, Doyle **(3)**, Gallagher **(4)**, Kennedy **(2)**, Lynch **(1)**, Quinn **(2)**, Brennan **(3)**, Fitzgerald **(h1)**, Donnelly **(2)**, Flanagan **(2)**, Kavanagh **(3)**, Keane **(2)**, Nolan **(2)**, Duffy **(2)**, Farrell **(2)**, O'Connor **(1)**, Moran **(2)**, Reilly **(1)**, Brady **(2)**, Daly **(3)**, Kearney **(4)**, Maguire **(1)**, Callaghan **(1)**, Carroll **(1)**, Connolly **(1)**, Cullen **(1)**, Dunne **(h1)**, Egan **(1)**, Fitzpatrick **(h1)**, Hayes **(1)**, Hogan **(2)**, Kenny **(2)**, Lyons **(3)**, Madden **(2)**, McGrath **(1)**, McNamara **(1)**, Mulligan **(1)**, Noonan **(1)**, O'Donnell **(1)**, O'Neill **(1)**, O'Reilly **(1)**, Power **(1)**, Regan **(2)**, Sheehan **(1)**, Sweeney **(1 · h1)**, Tierney **(2)**, Whelan **(2)**, Coady **(2)**, Aherne, Breen, Buckley, Cahill, Cassidy, Clancy, Cleary, Conlon, Corcoran **(1)**, Costello, Coughlan, Cronin, Crowley, Curran, Delaney, Dempsey, Devlin, Dillon, Doherty, Donovan **(1)**, Driscoll, Duggan, Foley, Hegarty, Hennessy, Hickey, Hurley, Keating, Kelleher **(1)**, Keogh, Kiely, MacGovern, Maher, Malone, Meehan, Molloy **(1)**, Moloney, Monaghan, Mooney, O'Halloran **(4)**, O'Hara, O'Keeffe, O'Mahony, O'Rourke, O'Shea, O'Toole, Quigley, Redmond **(1)**, Riordan, Rooney, Sheridan, Tobin
+Murphy **(1)**, Kelly **(1)**, O'Brien **(1)**, Byrne **(1)**, Ryan **(1)**, O'Sullivan **(2 · h1)**, Walsh **(1)**, McCarthy **(1)**, Doyle **(3)**, Gallagher **(4)**, Kennedy **(2)**, Lynch **(1)**, Quinn **(2)**, Brennan **(3)**, Fitzgerald **(h1)**, Donnelly **(2)**, Flanagan **(2)**, Kavanagh **(3)**, Keane **(2)**, Nolan **(2)**, Duffy **(2)**, Farrell **(2)**, O'Connor **(1)**, Moran **(2)**, Reilly **(1)**, Brady **(2)**, Daly **(3)**, Kearney **(4)**, Maguire **(1)**, Callaghan **(1)**, Carroll **(1)**, Connolly **(1)**, Cullen **(1)**, Dunne **(h1)**, Egan **(1)**, Fitzpatrick **(h1)**, Hayes **(1)**, Hogan **(2)**, Kenny **(2)**, Lyons **(3)**, Madden **(2)**, McGrath **(1)**, McNamara **(1)**, Mulligan **(1)**, Noonan **(1)**, O'Donnell **(1)**, O'Neill **(1)**, O'Reilly **(1)**, Power **(1)**, Regan **(2)**, Sheehan **(1)**, Sweeney **(1 · h1)**, Tierney **(2)**, Whelan **(2)**, Coady **(2)**, Aherne, Breen, Buckley, Cahill, Cassidy, Clancy, Cleary, Conlon, Corcoran **(1)**, Costello, Coughlan, Cronin, Crowley, Curran, Delaney, Dempsey, Devlin, Dillon, Doherty, Donovan **(1)**, Driscoll, Duggan, Foley, Hegarty, Hennessy, Hickey, Hurley, Keating, Kelleher **(1)**, Keogh, Kiely, MacGovern, Maher, Malone, Meehan, Molloy **(1)**, Moloney, Monaghan, Mooney, O'Halloran **(4 · h2)**, O'Hara, O'Keeffe, O'Mahony, O'Rourke, O'Shea, O'Toole, Quigley, Redmond **(1)**, Riordan, Rooney, Sheridan, Tobin
 
 ### Griechisch
 Papadopoulos, Georgiou, Nikolaidis, Dimitriou, Konstantinou **(1)**, Alexiou **(1)**, Karagiannis, Vlachos, Christodoulou, Papageorgiou, Antoniou **(1)**, Stavrou **(1)**, Makris, Pappas **(1)**, Oikonomou, Angelopoulos, Athanasiou, Chatzis, Galanis, Ioannou, Kanellopoulos, Kostopoulos, Lambrou, Michailidis, Nikolaou, Panagiotou **(h1)**, Petridis, Stathopoulos, Theodorou **(1)**, Vasileiou **(1)**, Xenakis **(1)**, Zervas
@@ -529,10 +529,10 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 
 | | Register | davon lebend vergeben | davon in der Geschichte vergeben |
 |---|---|---|---|
-| Vornamen weiblich | 1524 | 502 | 62 |
-| Vornamen männlich | 1553 | 469 | 173 |
+| Vornamen weiblich | 1524 | 502 | 63 |
+| Vornamen männlich | 1553 | 469 | 174 |
 | Vornamen unisex | 129 | 7 | 1 |
-| Nachnamen (einfach) | 1491 | 793 | 67 |
+| Nachnamen (einfach) | 1491 | 793 | 68 |
 | Doppelvornamen und Doppelnachnamen | 565 | 17 | 0 |
 | Historische Namen | 193 | 4 | 108 |
 | Alte Familiennamen | 76 | 15 | 43 |
