@@ -35,16 +35,39 @@ def _zuhause(c, pid):
     return w[0] if w else None
 
 
+TAGE = ("montags", "dienstags", "mittwochs", "donnerstags", "freitags", "samstags", "sonntags")
+
+
+def _beginn(regel, uhr, d):
+    """Termin nur mit Anfangszeit („Sonntag 10:30 Uhr“, „Donnerstag, 18 Uhr“) oder im Anschluss an den Gottesdienst:
+    zwei Stunden ab dem Beginn. „nach dem Gottesdienst“ und „nach der Messe“ beginnen um 12 Uhr."""
+    m = re.search(r"\b(\d{1,2})(?::(\d\d))?\s*Uhr", regel) or (re.fullmatch(r"(\d{1,2}):(\d\d)", uhr or "") if uhr else None)
+    if not m and re.search(r"nach (?:dem Gottesdienst|der Messe)", regel): m = ("12:00", "12", "00")
+    if not m: return None
+    von = dt.datetime.combine(d, dt.time(int(m[1]), int(m[2] or 0)))
+    return von, von + dt.timedelta(hours=2), True
+
+
+def _frueher(text, s, d):
+    """„dienstags ab 6 Uhr, wenn die Lieferung kommt“ im Text: an diesem Wochentag beginnt der Termin früher."""
+    m = re.search(r"\b(" + "|".join(TAGE) + r") ab (\d{1,2})(?::(\d\d))? Uhr", text)
+    if m and TAGE.index(m[1]) == d.weekday():
+        von = dt.datetime.combine(d, dt.time(int(m[2]), int(m[3] or 0)))
+        if von < s[0]: return (von,) + tuple(s[1:])
+    return s
+
+
 def termine(c, pid, tag, jl):
     """[(von, bis, was, ort, kann)] der Person an einem Tag (auch Termine vom Vortag, die über Mitternacht gehen)."""
     out = []
     for d in (tag - dt.timedelta(days=1), tag):
-        for i, was in c.execute("""select t.id, d.name from termin_tag t join beziehung b on b.von=t.id and b.art='termin_von' and b.zu=?
+        for i, was, uhr in c.execute("""select t.id, d.name, t.uhrzeit from termin_tag t join beziehung b on b.von=t.id and b.art='termin_von' and b.zu=?
                                    join ding d on d.id=t.id where t.datum=? order by t.id""", (pid, d.isoformat())):
             e = {k: v for k, v in c.execute("select schluessel, wert from eigenschaft where id=? and schluessel in ('regel','ort','text')", (i,))}
-            s = IP._spanne(e.get("regel", ""), d)
-            if not s: continue
             text = e.get("text", was)
+            s = IP._spanne(e.get("regel", ""), d) or _beginn(e.get("regel", ""), uhr, d)
+            if not s: continue
+            s = _frueher(text, s, d)
             out.append((s[0], s[1], text, e.get("ort", ""), text in jl or was in jl))
     return sorted(set(out))
 
@@ -94,7 +117,8 @@ def raster(c):
                 s0 = dt.datetime.combine(tag, dt.time(0)) + dt.timedelta(hours=a); s1 = dt.datetime.combine(tag, dt.time(0)) + dt.timedelta(hours=b)
                 drin = [t for t in ts if t[0] < s1 and s0 < t[1]]
                 def kurz(t):   # beim Beginn mit Zeitspanne, danach nur „…“
-                    w = re.split(r"[;,]", t[2])[0].strip()[:40]
+                    w = re.split(r"[;,]", t[2])[0].strip()
+                    if len(w) > 60: w = w[:60].rsplit(" ", 1)[0] + " …"
                     if s0 <= t[0] < s1 or (t[0] < s0 and a == ZEITEN[0][1]): return f"{'*kann:* ' if t[4] else ''}{w} ({t[0]:%H:%M}–{t[1]:%H:%M})"
                     return "…"
                 zellen.append("<br>".join(kurz(t) for t in drin) or ("zu Hause" if n == "Nacht" else ""))
