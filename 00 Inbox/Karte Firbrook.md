@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Stand 2026-12-26. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
-**Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 54
+**Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 55
 
 ## Ohne Punkt auf dem Stadtplan (80)
 
@@ -99,11 +99,12 @@ dokumentart: arbeit
 ## Beschriftung des Plans, die im Kanon nicht vorkommt (0)
 
 
-## Abgeleitete Punkte (54)
+## Abgeleitete Punkte (55)
 
 *Aus Adresse, Haus, Ort oder Text der Bände; „Straße“ heißt Mitte des Verlaufs, „Viertel“ und „Dorf“ nur grob.*
 
 - Blandovikastraße 24, 26 und 28 (adresse) · Haus, Gasthäuser mit Frühstückspension (Glenhaven)
+- Herluinstraße 2–12 (adresse) · Haus, Naturkundemuseum (Gartenfeld)
 - Idriskai 13–14 (adresse) · Haus, Lager 9 (Gartenfeld)
 - Ó-Ceallaigh-Straße 7 (adresse) · Haus, Krankenhaus (Klosterbrunn)
 - Apotheke am Park (betrieb) · Hausnummer, Ó-Ceallaigh-Straße 32

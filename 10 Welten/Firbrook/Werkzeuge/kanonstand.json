@@ -85,8 +85,8 @@
 "Satteldach"
 ],
 "geschosse": "1–2",
-"gf_bis": "4551",
-"gf_von": "4505",
+"gf_bis": "4624",
+"gf_von": "4578",
 "liegt_in": [
 "Glenhaven"
 ],
@@ -109,8 +109,8 @@
 "baujahre": "1852",
 "baustil": "Blockkirche mit Anklängen an die Neugotik, Rundholz auf Feldstein",
 "dach": "Satteldach",
-"gf_bis": "4570",
-"gf_von": "4552",
+"gf_bis": "4643",
+"gf_von": "4625",
 "hat_adresse": [
 "Blandovikastraße 9"
 ],
@@ -135,8 +135,8 @@
 "baustil": "Rustikalstil, Feldstein und Rundholz",
 "dach": "Satteldach",
 "geschosse": "2",
-"gf_bis": "4588",
-"gf_von": "4571",
+"gf_bis": "4661",
+"gf_von": "4644",
 "hat_adresse": [
 "Blandovikastraße 13"
 ],
@@ -159,8 +159,8 @@
 "adresse": "Esunertosplatz 4",
 "baujahre": "1902",
 "baustil": "Beaux-Arts der amerikanischen Feuerwachen um 1900, heller Kalkstein und roter Backstein",
-"gf_bis": "4607",
-"gf_von": "4589",
+"gf_bis": "4680",
+"gf_von": "4662",
 "hat_adresse": [
 "Esunertosplatz 4"
 ],
@@ -189,8 +189,8 @@
 "Pultdach",
 "Satteldach"
 ],
-"gf_bis": "4626",
-"gf_von": "4608",
+"gf_bis": "4699",
+"gf_von": "4681",
 "hat_adresse": [
 "Esunertosplatz 1"
 ],
@@ -214,8 +214,8 @@
 "baujahre": "1879",
 "baustil": "Gemischtwarenladen mit Scheinfassade, Holz auf Feldstein",
 "dach": "Satteldach",
-"gf_bis": "4645",
-"gf_von": "4627",
+"gf_bis": "4718",
+"gf_von": "4700",
 "hat_adresse": [
 "Esunertosplatz 3"
 ],
@@ -240,8 +240,8 @@
 "baustil": "Lodges im Rustikalstil, Feldstein und Rundholz",
 "dach": "Satteldach",
 "geschosse": "2",
-"gf_bis": "4664",
-"gf_von": "4646",
+"gf_bis": "4737",
+"gf_von": "4719",
 "hat_adresse": [
 "Blandovikastraße 24, 26 und 28"
 ],
@@ -1381,6 +1381,16 @@
 "art": "adresse",
 "f": {},
 "name": "Sveinssonstraße 15"
+},
+"FB-A-00239": {
+"art": "adresse",
+"f": {},
+"name": "Herluinstraße 2"
+},
+"FB-A-00240": {
+"art": "adresse",
+"f": {},
+"name": "Herluinstraße 2–12"
 },
 "FB-B-00001": {
 "art": "bauwerk",
@@ -31901,8 +31911,8 @@
 "baustil": "südschwedische Straßen- und Fischerhäuser",
 "dach": "Satteldach",
 "geschosse": "1",
-"gf_bis": "1876",
-"gf_von": "1830",
+"gf_bis": "1949",
+"gf_von": "1903",
 "liegt_in": [
 "Fischerwiek"
 ],
@@ -31928,8 +31938,8 @@
 "Satteldach"
 ],
 "geschosse": "2–3",
-"gf_bis": "1902",
-"gf_von": "1877",
+"gf_bis": "1975",
+"gf_von": "1950",
 "hat_adresse": [
 "Sveinssonstraße 7"
 ],
@@ -31960,8 +31970,8 @@
 "Satteldach",
 "Treppengiebel"
 ],
-"gf_bis": "1922",
-"gf_von": "1903",
+"gf_bis": "1995",
+"gf_von": "1976",
 "hat_adresse": [
 "Steinarplatz 1"
 ],
@@ -31984,8 +31994,8 @@
 "baujahre": "1840–1960",
 "baustil": "englische Steincottages aus Kalkbruchstein",
 "geschosse": "1–2",
-"gf_bis": "1961",
-"gf_von": "1925",
+"gf_bis": "2034",
+"gf_von": "1998",
 "liegt_in": [
 "Klosterbrunn"
 ],
@@ -32015,8 +32025,8 @@
 "Walmdach"
 ],
 "geschosse": "2–3",
-"gf_bis": "2301",
-"gf_von": "1962",
+"gf_bis": "2374",
+"gf_von": "2035",
 "hat_adresse": [
 "Islastraße 1"
 ],
@@ -32050,8 +32060,8 @@
 "Treppengiebel"
 ],
 "geschosse": "1–2",
-"gf_bis": "2385",
-"gf_von": "2302",
+"gf_bis": "2458",
+"gf_von": "2375",
 "hat_adresse": [
 "Ó-Ceallaigh-Straße 7"
 ],
@@ -32077,8 +32087,8 @@
 "adresse": "Haworthstraße 2",
 "baujahre": "1872",
 "baustil": "neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend zu den Steincottages von Klosterbrunn",
-"gf_bis": "2404",
-"gf_von": "2386",
+"gf_bis": "2477",
+"gf_von": "2459",
 "hat_adresse": [
 "Haworthstraße 2"
 ],
@@ -32101,8 +32111,8 @@
 "baujahre": "16. bis 19. Jahrhundert, im Kern älter",
 "baustil": "englische Steinhäuser aus grauem Kalkstein",
 "geschosse": "2",
-"gf_bis": "3082",
-"gf_von": "3038",
+"gf_bis": "3155",
+"gf_von": "3111",
 "liegt_in": [
 "Unterstadt"
 ],
@@ -32133,8 +32143,8 @@
 "Zeltdach"
 ],
 "geschosse": "2",
-"gf_bis": "3260",
-"gf_von": "3083",
+"gf_bis": "3333",
+"gf_von": "3156",
 "hat_adresse": [
 "Burgweg 2"
 ],
@@ -32162,8 +32172,8 @@
 "adresse": "MacIlwraithstraße 1",
 "baujahre": "2022–2025",
 "baustil": "zeitgenössischer Bau; Außenhaut aus gebogenen Metallpaneelen in Bändern aus Tannengrün, Kerzenrot und Lärchengold, Längsseiten mit LED-Fassade, Glasfronten zum Schieben an den Rundungen, die ganze Schüssel im Boden, freistehendes Dach aus klaren ETFE-Folienkissen auf einem Seilnetz über eigenen Stützen",
-"gf_bis": "3358",
-"gf_von": "3261",
+"gf_bis": "3431",
+"gf_von": "3334",
 "hat_adresse": [
 "MacIlwraithstraße 1"
 ],
@@ -32193,8 +32203,8 @@
 "Tonnendach"
 ],
 "geschosse": "3",
-"gf_bis": "3462",
-"gf_von": "3422",
+"gf_bis": "3535",
+"gf_von": "3495",
 "hat_adresse": [
 "MacIlwraithstraße 3"
 ],
@@ -32221,8 +32231,8 @@
 "baujahre": "1891",
 "baustil": "Amtsbau aus grauem Kalkstein, passend zu den Steinhäusern der Unterstadt",
 "geschosse": "1–2",
-"gf_bis": "3483",
-"gf_von": "3463",
+"gf_bis": "3556",
+"gf_von": "3536",
 "hat_adresse": [
 "Ategnatastraße 2"
 ],
@@ -32251,8 +32261,8 @@
 "baustil": "englische Pfarrkirche aus grauem Kalkstein mit Zinnenturm, passend zu den Steinhäusern der Unterstadt",
 "dach": "Pultdach",
 "geschosse": "4",
-"gf_bis": "3502",
-"gf_von": "3484",
+"gf_bis": "3575",
+"gf_von": "3557",
 "hat_adresse": [
 "Dónalsplatz 1"
 ],
@@ -32276,8 +32286,8 @@
 "baujahre": "um 1885–1910",
 "baustil": "rot-weißes Fachwerk über Bruchstein, Schieferdächer",
 "dach": "Satteldach",
-"gf_bis": "3545",
-"gf_von": "3505",
+"gf_bis": "3618",
+"gf_von": "3578",
 "liegt_in": [
 "Kirchacker"
 ],
@@ -32299,8 +32309,8 @@
 "baujahre": "1920er–1970er",
 "baustil": "norwegische Holzhäuser",
 "dach": "Satteldach",
-"gf_bis": "3588",
-"gf_von": "3546",
+"gf_bis": "3661",
+"gf_von": "3619",
 "liegt_in": [
 "Kirchacker"
 ],
@@ -32321,8 +32331,8 @@
 "baujahre": "1920er, Ausbau 2000er",
 "baustil": "Bau in Form eines Rechtecks mit gerundeten Ecken mit neoklassizistischer Fassade aus hohen Rundbogenarkaden in hellem Kalkstein über Stahlbeton; eine steile Schüssel bis zu einem schmalen Umgang am oberen Rand, dahinter im Süden der Pressebau, im Norden die Logen unter der Fassadenkante, denen der Umgang als Terrasse dient; rundes Atrium in rotem Sandstein, neogotisch, mit einer Pforte aus zwei Pfeilern als Haupteingang; vier freistehende Tragmasten; über den Rängen ein schwebendes, durchsichtiges und beleuchtbares Hängedach aus ETFE an den Spitzen der Masten",
 "dach": "Zeltdach",
-"gf_bis": "3708",
-"gf_von": "3589",
+"gf_bis": "3781",
+"gf_von": "3662",
 "hat_adresse": [
 "Maletstraße 2"
 ],
@@ -32356,8 +32366,8 @@
 "Turmhelm"
 ],
 "geschosse": "1",
-"gf_bis": "3818",
-"gf_von": "3709",
+"gf_bis": "3891",
+"gf_von": "3782",
 "hat_adresse": [
 "Aubry-Ring 337"
 ],
@@ -32386,8 +32396,8 @@
 "Kuppel",
 "Pultdach"
 ],
-"gf_bis": "3868",
-"gf_von": "3819",
+"gf_bis": "3941",
+"gf_von": "3892",
 "hat_adresse": [
 "Eannaplatz 1"
 ],
@@ -32417,8 +32427,8 @@
 "Tonnendach"
 ],
 "geschosse": "1",
-"gf_bis": "4204",
-"gf_von": "3945",
+"gf_bis": "4277",
+"gf_von": "4018",
 "hat_adresse": [
 "Isabeaustraße 33"
 ],
@@ -32449,8 +32459,8 @@
 "Zeltdach"
 ],
 "geschosse": "2",
-"gf_bis": "4234",
-"gf_von": "4205",
+"gf_bis": "4307",
+"gf_von": "4278",
 "hat_adresse": [
 "Isabeaustraße 31"
 ],
@@ -32474,8 +32484,8 @@
 "baujahre": "1938, erneuert 1994–1996",
 "baustil": "Pendelbahn mit Stationen im Rustikalstil der Nationalparkbauten, Feldstein und Rundholz",
 "dach": "Satteldach",
-"gf_bis": "4255",
-"gf_von": "4235",
+"gf_bis": "4328",
+"gf_von": "4308",
 "hat_adresse": [
 "Ategnatastraße 37"
 ],
@@ -32500,8 +32510,8 @@
 "baujahre": "1790–1820, verlängert und verstärkt nach 1951",
 "baustil": "gewölbte Schutzgalerien aus Bruchstein nach Art der Passgalerien des 19. Jahrhunderts",
 "dach": "Treppengiebel",
-"gf_bis": "4326",
-"gf_von": "4309",
+"gf_bis": "4399",
+"gf_von": "4382",
 "liegt_in": [
 "Gebirge"
 ],
@@ -32524,8 +32534,8 @@
 "baujahre": "1750–1850, auf älteren Grundmauern",
 "baustil": "alpine Almhütte, Blockbau auf Bruchstein",
 "dach": "Satteldach",
-"gf_bis": "4364",
-"gf_von": "4327",
+"gf_bis": "4437",
+"gf_von": "4400",
 "liegt_in": [
 "Gebirge"
 ],
@@ -32549,8 +32559,8 @@
 "baustil": "Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein",
 "dach": "Satteldach",
 "geschosse": "1",
-"gf_bis": "4402",
-"gf_von": "4365",
+"gf_bis": "4475",
+"gf_von": "4438",
 "liegt_in": [
 "Gebirge"
 ],
@@ -32573,8 +32583,8 @@
 "baustil": "Rustikalstil der Nationalparkbauten, Rundholz auf Feldstein",
 "dach": "Pultdach",
 "geschosse": "1–2",
-"gf_bis": "4433",
-"gf_von": "4403",
+"gf_bis": "4506",
+"gf_von": "4476",
 "liegt_in": [
 "Gebirge"
 ],
@@ -32594,8 +32604,8 @@
 "baujahre": "1936",
 "baustil": "Rustikalstil der Nationalparkbauten",
 "geschosse": "1–2",
-"gf_bis": "4460",
-"gf_von": "4434",
+"gf_bis": "4533",
+"gf_von": "4507",
 "liegt_in": [
 "Gebirge"
 ],
@@ -32616,8 +32626,8 @@
 "baujahre": "1952–1953",
 "baustil": "alpine Schutzhütte aus Stein",
 "dach": "Satteldach",
-"gf_bis": "4496",
-"gf_von": "4461",
+"gf_bis": "4569",
+"gf_von": "4534",
 "liegt_in": [
 "Gebirge"
 ],
@@ -32641,8 +32651,8 @@
 "baustil": "englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels",
 "dach": "Haube",
 "geschosse": "2",
-"gf_bis": "2472",
-"gf_von": "2405",
+"gf_bis": "2545",
+"gf_von": "2478",
 "hat_adresse": [
 "Aubry-Ring 140"
 ],
@@ -32701,8 +32711,8 @@
 "Mansarddach"
 ],
 "geschosse": "2",
-"gf_bis": "2534",
-"gf_von": "2473",
+"gf_bis": "2607",
+"gf_von": "2546",
 "hat_adresse": [
 "Ó-Ceallaigh-Straße 1"
 ],
@@ -32726,8 +32736,8 @@
 "adresse": "Maletstraße 1",
 "baujahre": "1353",
 "baustil": "hochgotisches Siegesdenkmal, ein offener achteckiger Turm mit Reiterstandbild, heller Kalkstein mit Bändern aus rotem Sandstein, farbig gefasst und vergoldet",
-"gf_bis": "3942",
-"gf_von": "3869",
+"gf_bis": "4015",
+"gf_von": "3942",
 "hat_adresse": [
 "Maletstraße 1"
 ],
@@ -32755,8 +32765,8 @@
 "Haube",
 "Kuppel"
 ],
-"gf_bis": "2607",
-"gf_von": "2535",
+"gf_bis": "2680",
+"gf_von": "2608",
 "liegt_in": [
 "Klosterbrunn"
 ],
@@ -32785,8 +32795,8 @@
 "Mansarddach",
 "Satteldach"
 ],
-"gf_bis": "2784",
-"gf_von": "2608",
+"gf_bis": "2857",
+"gf_von": "2681",
 "hat_adresse": [
 "Kurstraße 3"
 ],
@@ -32820,8 +32830,8 @@
 "Tonnendach"
 ],
 "geschosse": "3",
-"gf_bis": "2877",
-"gf_von": "2785",
+"gf_bis": "2950",
+"gf_von": "2858",
 "hat_adresse": [
 "Kurstraße 1"
 ],
@@ -32886,8 +32896,8 @@
 "Kuppel",
 "Mansarddach"
 ],
-"gf_bis": "3035",
-"gf_von": "2912",
+"gf_bis": "3108",
+"gf_von": "2985",
 "hat_adresse": [
 "Ategnatastraße 5"
 ],
@@ -32949,8 +32959,8 @@
 "baujahre": "2000er, mit dem Nachrücken in die National Football League",
 "baustil": "Neugotik in rotem Sandstein, im Stil des Atriums am Stadion (ST-41), in ruhigen, sparsam verzierten Formen mit Strebepfeilern, Spitzbogenfenstern, Maßwerk und Spitzbogenfries; die Trainingshalle mit einem sichtbaren Dachwerk aus Stahl und Glas",
 "dach": "Satteldach",
-"gf_bis": "3421",
-"gf_von": "3359",
+"gf_bis": "3494",
+"gf_von": "3432",
 "hat_adresse": [
 "Eisenbahnerweg 1"
 ],
@@ -33007,8 +33017,8 @@
 "baujahre": "2006",
 "baustil": "Rustikalstil der Nationalparkbauten wie die Talstation; Feldstein, Rundholz und Zedernschindeln",
 "dach": "Satteldach",
-"gf_bis": "4308",
-"gf_von": "4256",
+"gf_bis": "4381",
+"gf_von": "4329",
 "hat_adresse": [
 "Ategnatastraße 39"
 ],
@@ -33120,8 +33130,8 @@
 "Kuppel",
 "Mansarddach"
 ],
-"gf_bis": "2911",
-"gf_von": "2878",
+"gf_bis": "2984",
+"gf_von": "2951",
 "hat_adresse": [
 "Kurstraße 4"
 ],
@@ -33140,5 +33150,34 @@
 "zeit": "1905"
 },
 "name": "Studio am Kurpark (Klosterbrunn)"
+},
+"ST-71": {
+"art": "bauwerk",
+"f": {
+"adresse": "Herluinstraße 2–12",
+"baujahre": "1906–1909, Umbau 2015–2017",
+"baustil": "neoflämische Renaissance des Bahnhofsviertels, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer",
+"dach": "Satteldach",
+"geschosse": "2",
+"gf_bis": "1900",
+"gf_von": "1828",
+"hat_adresse": [
+"Herluinstraße 2–12"
+],
+"liegt_in": [
+"Gartenfeld"
+],
+"material": [
+"Backstein",
+"Kalkstein",
+"Lärche",
+"Sandstein",
+"Schiefer"
+],
+"nummer": "ST-71",
+"stufe": "A",
+"zeit": "1906–1909, Umbau 2015–2017"
+},
+"name": "Naturkundemuseum (Gartenfeld)"
 }
 }

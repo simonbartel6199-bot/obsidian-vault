@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 12 offene Punkte in 13 Dateien.**
+**140 Entwürfe, 13 offene Punkte in 16 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -46,46 +46,46 @@ dokumentart: arbeit
 |  | 2769 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Altstadt — Zeichnung nach dem Gebäudeführer ---- |
 |  | 2949 | offen | # ST-10 Stadtmauer (offen): Mauer 2 m, 36 Mauertürme im Wechsel halbrund und viereckig, vier Torburgen 22 x 22 m, zwei Wassertore |
 |  | 3261 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Süd ---- |
-|  | 3309 | Entwurf | # ---- Stufe e (Entwurf): Häuser in West — Trelleborg aufgelockert ---- |
-|  | 3325 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nordwest — Cottages nach Bibury auf großen Grundstücken ---- |
-|  | 3349 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nord — Steinhäuser nach Corfe Castle und Castleton ---- |
-|  | 3374 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Ost — innen Fachwerk nach Monreal, außen verstreute Holzhäuser nach Undredal ---- |
-|  | 3412 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Süd — Bahnhof mit Bahnhofsplatz (ST-23), Kirche (ST-24), Brücke des Aubry-Rings (ST-25) ---- |
-|  | 3420 | Entwurf | # ST-63 Grand Hôtel de la Gare (Entwurf): Nordseite des Bahnhofsplatzes, Westecke der Bahnhofstraße (De-la-Haye-Straße), U-Form 60 x 40 m, Flügel 13 m, Lichthof |
-|  | 3541 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): West — Schulzentrum (ST-27), Kirche (ST-28) ---- |
-|  | 3594 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Nordwest — Krankenhaus (ST-31), Friedhofskapelle (ST-32) ---- |
-|  | 3659 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Nord — Arena (ST-35), Hallenbad (ST-36), Polizeiinspektion (ST-37), Kirche mit Kirchhof (ST-38) ---- |
-|  | 3781 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Ost — Stadion (ST-41), Kirche mit Kirchhof (ST-43) ---- |
-|  | 3869 | Entwurf | # ---- Stufe d (Entwurf): Straßenbahn — Meterspur, drei Linien, Ringlinie, Sonderlinie; Knotenpunkt Bahnhof ---- |
-|  | 3961 | Entwurf | # außerhalb der Stadt nur Haltestellen an Orten, höchstens rund 1000 m Abstand (Entwurf) |
-|  | 3980 | Entwurf | # ---- Dörfer (Entwurf): Glenhaven als Bergdorf der Rocky Mountains (Straßendorf), Neelville als alpines Bauerndorf (Haufendorf um einen Anger) ---- |
-|  | 4075 | Entwurf | # ---- Burgruine Caisteal Nèill (Entwurf): Ruine der Ritterburg des Hauses des Néel, flach, dicht am Dorfrand von Neelville ---- |
-|  | 4116 | Entwurf | # Candlewick am Karsee Ost (Entwurf): Straßendorf im Stil der amerikanischen Bergbaustadt, Main Street am Nordufer, Terrassen am Hang, Schaubergwerk darüber |
-|  | 4184 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Dörfer — Glenhaven (DK-02 bis DK-07), Neelville (DV-02 bis DV-05) ---- |
-|  | 4281 | Entwurf | # ---- Busnetz (Entwurf): alle Linien ab dem Busbahnhof am Bahnhofsplatz ---- |
-|  | 4411 | Entwurf | # Rodelweg des SC Firbrook: Mittelstation – Talstation, Gefälle höchstens 18 % (Entwurf) |
-|  | 4621 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): außerhalb der Ortslage — Heizkraftwerk (ST-45), Seilbahnstationen (ST-46), Lawinengalerien (ST-47) ---- |
-|  | 4788 | Entwurf | # ---- Grundriss ST-44 Rennstrecke mit ihren Bauten (Entwurf): Strecke 5,8 km im Uhrzeigersinn, Bauten im Art déco, Fahrerlager, Eisbahn, Camping, Hotel, Parkwi |
-|  | 4796 | Entwurf | # Auslaufzonen (Entwurf): RO = VR Leitplankenlinien rechts/links (Grünstreifen bis dorthin), G Kiesbetten, LANES Boxenein- und -ausfahrt, L Linien, KB Randstein |
-|  | 4815 | Entwurf | # Technische Infrastruktur (Entwurf): Reifenstapel und SAFER-Barrieren, Serviceweg, Streckenposten, Startbrücke mit LED-Anzeige, Bögen mit Werbung, Bogen mit Uh |
-|  | 4836 | Entwurf | # ---- Grundriss ST-34 Burg (Entwurf): Zwinger mit Rondellen, innere Mauer, Bergfried, Wohntürme um einen schiefen Hof, Bauten im Zwinger mit überdachten Wehrgä |
-|  | 4847 | Entwurf | # ST-34: Schalentürme zwischen den Rondellen und Bäume in Zwinger, Hof und Vorburg (Entwurf) |
-|  | 4900 | Entwurf | # ---- Namen der Gewässer und Hütten nach dem Ortsnamenregister (Entwurf) ---- |
-|  | 4930 | Entwurf | # ---- Namen der Hauptgassen und Plätze der Neustadt (Entwurf): Wege durch das Gassennetz zwischen festen Punkten ---- |
-|  | 4963 | Entwurf | # ---- Güterbahnhof Gartenfeld (Entwurf): östlich der Hauptstrecke, südlich des Bahnhofs; Anschluss Gewerbe an der Bahn und Heizkraftwerk ---- |
-|  | 5061 | Entwurf | # Bootsweg (Entwurf): von der Altwiek über die Wohnstraßen nach Westen, dann als Feldweg 4 m über die Felder an die Firwater, wo die Bucht der Fischer gewesen s |
-|  | 5187 | Entwurf | # NKTW-Gebäude des Rettungsdienstes am Ortsrand von Glenhaven und Candlewick, je ca. 14 x 12 m (Entwurf) |
-|  | 5192 | Entwurf | # Luftrettungsstation der DRF am Westrand von Nordwest, nördlich des Kanals, ca. 80 x 60 m (Entwurf) |
-|  | 5268 | Entwurf | # Benannte Orte der Geschichte (Geschichtsbuch, Anhang „Benannte Orte“) (Entwurf) |
-|  | 5276 | Entwurf | # ---- Straßennamen Glenhaven (Entwurf): zuletzt gezeichnet, über den Häusern; Quergassen von West nach Ost, senkrecht ---- |
-|  | 5288 | Entwurf | # ---- Straßennamen Neelville (Entwurf): zuletzt gezeichnet, über den Häusern ---- |
-|  | 5307 | Entwurf | # ---- Straßennamen Candlewick (Entwurf) ---- |
-|  | 5315 | Entwurf | # Wohnstraßen: Namen (Entwurf), Ketten aus geraden Fortsetzungen, Anker = Mitte des längsten Stücks |
-|  | 5379 | Entwurf | # ---- Hausnummern (Entwurf): festgeschrieben nach der Bestätigung der Adressen, wechselseitig, an Plätzen fortlaufend ---- |
-|  | 5382 | Entwurf | # Geändert 24.12.2026 (Entwurf): Thibodeaustraße in Gartenfeld (Querstraße Bahnhofsplatz–Herluinstraße, nur Nordseite bebaut) vom Bahnhofsplatz aus neu gezählt, |
-|  | 5383 | Entwurf | # Geändert 24.12.2026 (Entwurf): Haus 13098,12296 am Eannaplatz 12 -> 5 (Dorfladen Eannaplatz 5; im Straßenregister vorher Kiebitzweg 12) |
-|  | 5427 | Entwurf | # ---- ST-64 Trainingszentrum Firbrook Athletic, Eisenbahnerweg 1 (Entwurf) ---- |
-|  | 5502 | Entwurf | # Hütte von Steven Krapp: genau 10 x 10 m an der Passstraße West, im Bergwald, ohne Beschriftung (Entwurf) |
+|  | 3333 | Entwurf | # ---- Stufe e (Entwurf): Häuser in West — Trelleborg aufgelockert ---- |
+|  | 3349 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nordwest — Cottages nach Bibury auf großen Grundstücken ---- |
+|  | 3373 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nord — Steinhäuser nach Corfe Castle und Castleton ---- |
+|  | 3398 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Ost — innen Fachwerk nach Monreal, außen verstreute Holzhäuser nach Undredal ---- |
+|  | 3436 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Süd — Bahnhof mit Bahnhofsplatz (ST-23), Kirche (ST-24), Brücke des Aubry-Rings (ST-25) ---- |
+|  | 3444 | Entwurf | # ST-63 Grand Hôtel de la Gare (Entwurf): Nordseite des Bahnhofsplatzes, Westecke der Bahnhofstraße (De-la-Haye-Straße), U-Form 60 x 40 m, Flügel 13 m, Lichthof |
+|  | 3572 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): West — Schulzentrum (ST-27), Kirche (ST-28) ---- |
+|  | 3625 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Nordwest — Krankenhaus (ST-31), Friedhofskapelle (ST-32) ---- |
+|  | 3690 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Nord — Arena (ST-35), Hallenbad (ST-36), Polizeiinspektion (ST-37), Kirche mit Kirchhof (ST-38) ---- |
+|  | 3812 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Ost — Stadion (ST-41), Kirche mit Kirchhof (ST-43) ---- |
+|  | 3900 | Entwurf | # ---- Stufe d (Entwurf): Straßenbahn — Meterspur, drei Linien, Ringlinie, Sonderlinie; Knotenpunkt Bahnhof ---- |
+|  | 3992 | Entwurf | # außerhalb der Stadt nur Haltestellen an Orten, höchstens rund 1000 m Abstand (Entwurf) |
+|  | 4011 | Entwurf | # ---- Dörfer (Entwurf): Glenhaven als Bergdorf der Rocky Mountains (Straßendorf), Neelville als alpines Bauerndorf (Haufendorf um einen Anger) ---- |
+|  | 4106 | Entwurf | # ---- Burgruine Caisteal Nèill (Entwurf): Ruine der Ritterburg des Hauses des Néel, flach, dicht am Dorfrand von Neelville ---- |
+|  | 4147 | Entwurf | # Candlewick am Karsee Ost (Entwurf): Straßendorf im Stil der amerikanischen Bergbaustadt, Main Street am Nordufer, Terrassen am Hang, Schaubergwerk darüber |
+|  | 4215 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Dörfer — Glenhaven (DK-02 bis DK-07), Neelville (DV-02 bis DV-05) ---- |
+|  | 4312 | Entwurf | # ---- Busnetz (Entwurf): alle Linien ab dem Busbahnhof am Bahnhofsplatz ---- |
+|  | 4442 | Entwurf | # Rodelweg des SC Firbrook: Mittelstation – Talstation, Gefälle höchstens 18 % (Entwurf) |
+|  | 4652 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): außerhalb der Ortslage — Heizkraftwerk (ST-45), Seilbahnstationen (ST-46), Lawinengalerien (ST-47) ---- |
+|  | 4819 | Entwurf | # ---- Grundriss ST-44 Rennstrecke mit ihren Bauten (Entwurf): Strecke 5,8 km im Uhrzeigersinn, Bauten im Art déco, Fahrerlager, Eisbahn, Camping, Hotel, Parkwi |
+|  | 4827 | Entwurf | # Auslaufzonen (Entwurf): RO = VR Leitplankenlinien rechts/links (Grünstreifen bis dorthin), G Kiesbetten, LANES Boxenein- und -ausfahrt, L Linien, KB Randstein |
+|  | 4846 | Entwurf | # Technische Infrastruktur (Entwurf): Reifenstapel und SAFER-Barrieren, Serviceweg, Streckenposten, Startbrücke mit LED-Anzeige, Bögen mit Werbung, Bogen mit Uh |
+|  | 4867 | Entwurf | # ---- Grundriss ST-34 Burg (Entwurf): Zwinger mit Rondellen, innere Mauer, Bergfried, Wohntürme um einen schiefen Hof, Bauten im Zwinger mit überdachten Wehrgä |
+|  | 4878 | Entwurf | # ST-34: Schalentürme zwischen den Rondellen und Bäume in Zwinger, Hof und Vorburg (Entwurf) |
+|  | 4931 | Entwurf | # ---- Namen der Gewässer und Hütten nach dem Ortsnamenregister (Entwurf) ---- |
+|  | 4961 | Entwurf | # ---- Namen der Hauptgassen und Plätze der Neustadt (Entwurf): Wege durch das Gassennetz zwischen festen Punkten ---- |
+|  | 4994 | Entwurf | # ---- Güterbahnhof Gartenfeld (Entwurf): östlich der Hauptstrecke, südlich des Bahnhofs; Anschluss Gewerbe an der Bahn und Heizkraftwerk ---- |
+|  | 5092 | Entwurf | # Bootsweg (Entwurf): von der Altwiek über die Wohnstraßen nach Westen, dann als Feldweg 4 m über die Felder an die Firwater, wo die Bucht der Fischer gewesen s |
+|  | 5218 | Entwurf | # NKTW-Gebäude des Rettungsdienstes am Ortsrand von Glenhaven und Candlewick, je ca. 14 x 12 m (Entwurf) |
+|  | 5223 | Entwurf | # Luftrettungsstation der DRF am Westrand von Nordwest, nördlich des Kanals, ca. 80 x 60 m (Entwurf) |
+|  | 5299 | Entwurf | # Benannte Orte der Geschichte (Geschichtsbuch, Anhang „Benannte Orte“) (Entwurf) |
+|  | 5307 | Entwurf | # ---- Straßennamen Glenhaven (Entwurf): zuletzt gezeichnet, über den Häusern; Quergassen von West nach Ost, senkrecht ---- |
+|  | 5319 | Entwurf | # ---- Straßennamen Neelville (Entwurf): zuletzt gezeichnet, über den Häusern ---- |
+|  | 5338 | Entwurf | # ---- Straßennamen Candlewick (Entwurf) ---- |
+|  | 5346 | Entwurf | # Wohnstraßen: Namen (Entwurf), Ketten aus geraden Fortsetzungen, Anker = Mitte des längsten Stücks |
+|  | 5410 | Entwurf | # ---- Hausnummern (Entwurf): festgeschrieben nach der Bestätigung der Adressen, wechselseitig, an Plätzen fortlaufend ---- |
+|  | 5413 | Entwurf | # Geändert 24.12.2026 (Entwurf): Thibodeaustraße in Gartenfeld (Querstraße Bahnhofsplatz–Herluinstraße, nur Nordseite bebaut) vom Bahnhofsplatz aus neu gezählt, |
+|  | 5414 | Entwurf | # Geändert 24.12.2026 (Entwurf): Haus 13098,12296 am Eannaplatz 12 -> 5 (Dorfladen Eannaplatz 5; im Straßenregister vorher Kiebitzweg 12) |
+|  | 5461 | Entwurf | # ---- ST-64 Trainingszentrum Firbrook Athletic, Eisenbahnerweg 1 (Entwurf) ---- |
+|  | 5536 | Entwurf | # Hütte von Steven Krapp: genau 10 x 10 m an der Passstraße West, im Bergwald, ohne Beschriftung (Entwurf) |
 
 ## Erzählgrundlagen/Chronik_Firbrook.md (35)
 
@@ -145,6 +145,27 @@ dokumentart: arbeit
 | Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Mo 21.12.2026 / 22:24 / Simon Bartel / Esme Bartel / Chat / „mütze war in der tasche 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 | Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Mo 21.12.2026 / 22:24 / Esme Bartel / Simon Bartel / Chat / zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 
+## Bände/Themenband_Kultur_und_Medien.md (7)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Überblick | 22 | Entwurf | / **Kulturhaushalt der Stadt** / rund **3,3 Mio. €** im Jahr, rund **86 €** je Einwohner *(Entwurf)*; davon rund die Hälfte für Bibliothek, Musikschule und Volk |
+| 2 · Museen | 42 | Entwurf | / **Naturkundemuseum**, Herluinstraße 2–12 (ST-71) *(Entwurf)* / Stadt, aus dem Vermächtnis von Alphonse und Madeleine Le Goff / die Tiere des Tals vom Talboden |
+| 2 · Museen | 48 | Entwurf | / **Personal** / rund **16** in den vier städtischen Museen (Kasse, Aufsicht, Haustechnik, eine Restauratorin, eine Präparatorin, eine Museumspädagogin) *(Entwu |
+| 2 · Museen | 50 | Entwurf | / **Gemeinsame Karte** / Museumskarte für alle vier städtischen Museen **12 €**, mit Gästekarte **9 €** *(Entwurf)*; im Naturkundemuseum haben Kinder freien Ein |
+| 2 · Museen | 56 | Entwurf | **Das Naturkundemuseum** *(Entwurf)*. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen |
+| 13 · Wer trägt und bezahlt | 441 | Entwurf | / vier Museen / rund **1,0 Mio. €** *(Entwurf)* / |
+| 13 · Wer trägt und bezahlt | 445 | Entwurf | / **zusammen** / rund **3,3 Mio. €** *(Entwurf)* / |
+
+## Bände/Gebaeudefuehrer.md (4)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
+| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
+| ST-71 · Naturkundemuseum · **A** | 1834 | Entwurf | **Bedeutung.** *(Entwurf)* Das Museum der Tiere, der Steine und der Erdgeschichte des Tals, gestiftet von **Alphonse und Madeleine Le Goff** aus den Sammlungen, |
+| ST-71 · Naturkundemuseum · **A** | 1877 | offen | **Die Front zum Ring.** **15** Fensterachsen: in der Mitte der Risalit mit **drei** Achsen, **14 m** breit und **0,8 m** vorgezogen, links und rechts je **sechs |
+
 ## Erzählgrundlagen/Wetterchronik_Firbrook.md (4)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -162,19 +183,19 @@ dokumentart: arbeit
 | Sonderfälle | 596 | offen | - **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang *(je Obj |
 | Wer sich kümmert | 622 | offen | / **Notfallseelsorge der Kirche** / kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an  |
 
-## Bände/Gebaeudefuehrer.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
-| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
-
 ## Bände/Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | I · Steckbrief | 456 | offen | / **Beruf** / Präparatorin am Naturkundemuseum *(offen)* / |
 | IV · Beruf und Alltag | 482 | offen | Síomha ist biologische Präparatorin, ausgebildet an einer Fachschule außerhalb des Tals, und arbeitet am Naturkundemuseum *(offen)*. Sie bereitet Tiere für die  |
+
+## Bände/Viertelband_Gartenfeld.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Das Naturkundemuseum *(Entwurf)* | 205 | Entwurf | ### Das Naturkundemuseum *(Entwurf)* |
+| Adressen | 434 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
 
 ## Erzählgrundlagen/Einsatzchronik_Firbrook.md (2)
 
@@ -195,17 +216,23 @@ dokumentart: arbeit
 |---|---|---|---|
 | Feste und Jahrestage | 541 | offen | / **Tag der offenen Tür der Polizeiinspektion** / *(Termin offen)* / Kapitel 8 / |
 
-## Bände/Viertelband_Gartenfeld.md (1)
+## Bände/Themenband_Sehenswuerdigkeiten_und_Tourismus.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Adressen | 429 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
+| 2 · Die Altstadt | 43 | Entwurf | / **Eintritt** / Altstadt, Plätze, Wehrgang und Stege frei; Museen 4 €, mit Gästekarte 3 €; Museumskarte für alle vier 12 €, mit Gästekarte 9 € *(Entwurf)*; im  |
 
 ## Bände/Vollprofil_Esme_Bartel.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | IV · Beruf | 96 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
+
+## Bände/Zahlenregister.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 7 · Kultur und Medien | 188 | Entwurf | / Museumskarte / 12 (Gästekarte 9) *(Entwurf)* / € / TB KuM 2, TB ST 2 / |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
 
