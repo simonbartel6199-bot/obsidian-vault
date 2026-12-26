@@ -16,7 +16,7 @@ Relative Zeitangaben, bis feste Jahre (z. B. NSY) festgelegt sind. Die Geschicht
 | 16 | von einem Inquisitor mitgenommen, Aufnahme an der [[Korriban-Akademie]] |
 | 25 | [[Hinterhalt auf Mustafar]], wird Darth Morvaan |
 | 25 bis 35 | Suche nach den [[Koth'Vari]] |
-| 35 oder 36 | rettet Seyna und nimmt sie auf → [[Seynas Flucht]] |
+| 35 | rettet Seyna und nimmt sie auf → [[Seynas Flucht]] |
 
 ## Darth Vaelith
 | Alter | Ereignis |
@@ -32,10 +32,10 @@ Relative Zeitangaben, bis feste Jahre (z. B. NSY) festgelegt sind. Die Geschicht
 | 3 (Tolan) | vor 24 Jahren | Luke nimmt Tolan auf |
 | 6 (Dara) | vor 21 Jahren | Leia entdeckt Dara auf [[Naboo]] |
 | 18 | vor 9 Jahren | [[Absturz]] |
+| 18 (Tolan) | zwei Monate danach | findet auf [[Ilum]] den grünen Kristall |
 | 18 bis 20 (Dara) | in den ersten zwei Jahren danach | Dara auf dem namenlosen Waldplaneten |
 | 20 (Tolan) | vor 7 Jahren | Tolan wird Jedi-Ritter |
 | 27 | jetzt | [[Die Asche von Vael'Koth]] |
 
 > [!question] Zu klären
-> - Morvaan war 35 oder 36, als Seyna 16 war, und Seyna ist jetzt Anfang bis Mitte 20. Dann ist Morvaan über 40, wirkt aber wie Anfang bis Mitte 30.
-> - Tolans grüner Kristall: laut Chronik vor sechs Jahren gefunden, zugleich zwei Monate nach dem Absturz, der neun Jahre her ist.
+> - Morvaan war 35, als Seyna 16 war, und Seyna ist jetzt Anfang bis Mitte 20. Dann ist Morvaan etwa 40 bis 45, wirkt aber wie Anfang bis Mitte 30.

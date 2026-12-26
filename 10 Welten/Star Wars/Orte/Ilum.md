@@ -16,4 +16,4 @@ tags:
 Kanon-Ort. Bezüge zur eigenen Geschichte:
 
 - [[Darth Vaelith]] erhielt hier mit 17 ihren Namen → [[Benennung auf Ilum]]
-- [[Tolan Vesk]] fand hier nach dem [[Absturz]] seinen grünen Kyberkristall
+- [[Tolan Vesk]] fand hier zwei Monate nach dem [[Absturz]], also vor knapp neun Jahren, seinen grünen Kyberkristall

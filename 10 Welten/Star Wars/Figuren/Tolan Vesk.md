@@ -49,7 +49,7 @@ Sarkastisch und zynisch, herzlich, wortgewandt, diplomatisch. Der Sarkasmus ist 
 - Mit 3 von Luke entdeckt und aufgenommen, die Eltern stimmten freiwillig zu. Seitdem seltener, aber beständiger Hologramm-Kontakt; persönlich hat er sie nicht mehr gesehen.
 - Gemeinsame Missionen mit [[Dara Mell]] gegen Reste des Imperiums und Inquisitoren, unter anderem auf [[Malachor]], [[Nar Shaddaa]] und [[Jedha]]
 - Mit 18: [[Absturz]]. Der Freizeitflug war seine Idee. Leia sprach ihn von jeder Schuld frei; er hat es rational angenommen, die Wunde bleibt.
-- Suchte Dara sechs Monate lang, drei Systeme weit
+- Suchte Dara sechs Monate lang, drei Systeme weit. Zwei Monate nach dem Absturz fand er dabei auf [[Ilum]] den grünen Kyberkristall und baute ihn knapp neun Jahre lang nicht ein.
 - Mit 20 zum Jedi-Ritter ernannt
 
 ## Ziele
@@ -65,9 +65,6 @@ Sarkastisch und zynisch, herzlich, wortgewandt, diplomatisch. Der Sarkasmus ist 
 
 ## Auftritte
 [[Die Asche von Vael'Koth]], Kapitel 1 bis 15
-
-## Offene Fragen
-- Wann fand er den grünen Kristall? Die Chronik sagt „sechs Jahre zuvor … zwei Monate nach Daras Absturz“. Der Absturz liegt aber neun Jahre zurück. Im alten Chat nennt Leia ebenfalls „zwei Monate nach Daras Absturz“; die „sechs Jahre“ stehen nur in der Chronik. Vorschlag: knapp neun Jahre.
 
 ## Quellen
 [[Star Wars Charakterbibel.docx]] · [[Die Asche von VaelKoth Chronik.pdf]] · Bildprompt: [[Tolan Vesk Charakterprompt.pdf]]

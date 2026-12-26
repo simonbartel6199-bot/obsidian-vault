@@ -49,7 +49,7 @@ An Makashi angelehnter, präziser Duellant, selten defensiv. Wirkt behäbig, ist
 - Mit 16: von einem [[Inquisitoren|Inquisitor]] mitgenommen, von [[Darth Sevreth]] an der [[Korriban-Akademie]] aufgenommen
 - Mit 25: [[Hinterhalt auf Mustafar]], Bruch mit Sevreth, wird zu Darth Morvaan
 - Mit 25 bis 35: Suche nach den [[Koth'Vari]] und Erforschung ihrer Macht
-- Mit 35 oder 36: rettet Seyna Arath und nimmt sie auf → [[Seynas Flucht]]
+- Mit 35: rettet Seyna Arath und nimmt sie auf → [[Seynas Flucht]]
 
 ## Ziele
 Vollkommene Beherrschung der Macht jenseits der Trennung von Hell und Dunkel. Er glaubt, die Koth'Vari kannten dieses Geheimnis. Zugleich will er verstehen, was er selbst ist: „Was ich bin, ist dort drin.“
@@ -72,8 +72,7 @@ Vollkommene Beherrschung der Macht jenseits der Trennung von Hell und Dunkel. Er
 [[Die Asche von Vael'Koth]], Kapitel 1 bis 3, 5 bis 9 und 11
 
 ## Offene Fragen
-- War er 35 oder 36, als er Seyna fand? Die Charakterbibel nennt beides (35 bei der Entdeckung, 36 bei der Aufnahme).
-- Seyna war bei der Aufnahme 16 und ist jetzt Anfang bis Mitte 20. Dann ist er heute über 40, wirkt aber wie Anfang bis Mitte 30. Absicht?
+- Er war 35, als er Seyna mit 16 aufnahm. Sie ist jetzt Anfang bis Mitte 20. Dann ist er heute etwa 40 bis 45, wirkt aber wie Anfang bis Mitte 30. Absicht?
 
 ## Quellen
 [[Star Wars Charakterbibel.docx]] · [[Die Asche von VaelKoth Chronik.pdf]] · Bildprompt: [[Darth Morvaan Charakterprompt.pdf]]

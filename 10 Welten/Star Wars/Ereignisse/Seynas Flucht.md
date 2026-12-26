@@ -3,7 +3,7 @@ typ: "ereignis"
 dokumentart: kanon
 welt: "[[Star Wars]]"
 aliases: []
-zeitpunkt: "Seyna 16 J. / Morvaan 35 oder 36 J."
+zeitpunkt: "Seyna 16 J. / Morvaan 35 J."
 ort:
 beteiligte:
   - "[[Darth Vaelith]]"
@@ -20,5 +20,4 @@ Mit 14 hört Seyna erstmals Gerüchte über einen „Schatten“, der regelmäß
 - [[Benennung auf Ilum]]
 
 ## Offene Fragen
-- War Morvaan 35 oder 36? Die Charakterbibel nennt beides.
 - War der „Schatten“ Morvaans Schiff, die [[Vhar'Keth]]?
