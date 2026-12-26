@@ -1,0 +1,40 @@
+# Räumt die Berichte der Nachtprüfung auf, sobald sich einer ändert (Simon, 26.12.2026): abgearbeitete Berichte löschen,
+# mehrere Berichte einer Welt im neuesten zusammenfassen. Skript: .github/nachtpruefung/berichte.py
+name: Nachtberichte
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '00 Inbox/Nachtpr*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nachtberichte
+  cancel-in-progress: false
+
+jobs:
+  aufraeumen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Aufräumen und sichern
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config --global user.name 'Nachtberichte'
+          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for i in 1 2 3; do
+            rm -rf vault
+            git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" vault
+            python3 -I vault/.github/nachtpruefung/berichte.py fertig vault
+            git -C vault add -A -- '00 Inbox'
+            if git -C vault diff --cached --quiet; then echo 'Nichts zu tun.'; exit 0; fi
+            git -C vault commit -q -m 'Nachtprüfung: abgearbeitete Berichte gelöscht oder zusammengefasst'
+            git -C vault push -q origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

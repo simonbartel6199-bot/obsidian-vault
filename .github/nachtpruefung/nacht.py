@@ -20,12 +20,16 @@ Fuhrpark (Leergewicht + Nutzlast nicht über der zulässigen Gesamtmasse). Wikil
 Liest das Ausnahmenregister jeder Welt mit: Befunde, deren Kennzeichen (Funkrufname, Nummer, Name, Alias, typ,
 Satzanfang) oder Prüfungstitel dort in der Spalte Element steht – bei passendem Band in der Dokumentspalte –, gelten als
 gedeckt; sie stehen im Bericht in einem eigenen Abschnitt und zählen nicht als offen.
+Neue Befunde und Claudes Befunde stehen als Kästchen „- [ ]“ im Bericht. berichte.py löscht abgearbeitete Berichte und
+fasst liegen gebliebene zusammen. Skriptbefunde früherer Berichte, die nicht mehr auftreten, hakt „lauf“ selbst ab.
 Liest den Vault; schreibt nur den Bericht und den Stand der Welt (.github/nachtpruefung/stand.json für Firbrook,
 sonst stand_<Welt>.json).
 """
 import argparse, collections, datetime as dt, fnmatch, hashlib, json, os, re, subprocess, sys, tempfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HIER)
+import berichte as ablage  # noqa: E402  löschen und zusammenfassen
 STANDARD = 'Firbrook'
 MARKE = '<!-- INHALT -->'
 
@@ -554,12 +558,13 @@ def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=
     jetzt = {b['fp'] for b in befunde}
     neu = [b for b in befunde if b['fp'] not in alt] if bekannt else []
     erledigt = len(alt - jetzt)
-    z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'tags: [bericht, nachtpruefung]', '---',
+    z = ['---', 'typ: bericht', 'dokumentart: arbeit', 'abarbeiten: true', 'tags: [bericht, nachtpruefung]', '---',
          f'# Nachtprüfung {welt} {datum}', '',
          f"*Ganzer Kanon der Welt {welt}, automatisch in der Nacht geprüft. {len(befunde)} Befunde offen"
          + (f", **{len(neu)} neu**, {erledigt} seit der letzten Nacht erledigt" if bekannt else ' (erste Nacht, alles gilt als Bestand)')
          + (f'; {len(gedeckt)} weitere sind durch das Ausnahmenregister gedeckt' if gedeckt else '')
-         + '. Geändert wird nichts – Korrekturen nur nach deinem OK.*', '']
+         + '. Geändert wird nichts – Korrekturen nur nach deinem OK.*', '',
+         '*Erledigte Punkte abhaken. Sind alle abgehakt, verschwindet der Bericht von selbst; bleibt etwas offen, kommt es in den nächsten Bericht.*', '']
     if stoerungen:
         z += ['> [!warning] Nicht alle Prüfungen liefen', ''] + [f'> - {s}' for s in stoerungen] + ['']
     z += ['## Inhaltlich (Claude)', '', MARKE, '']
@@ -571,9 +576,7 @@ def bericht(vault, datum, befunde, stoerungen, vorher, aend, gedeckt=(), umfang=
             xs = [b for b in neu if b['stufe'] == st]
             if xs:
                 z += [f'### {st} ({len(xs)})', '']
-                z += [f"- **{b['welt']}** · {b['titel']}: {b['text']}" for b in xs[:60]]
-                if len(xs) > 60:
-                    z.append(f'- … und {len(xs) - 60} weitere')
+                z += [f"- [ ] {b['titel']}: {' '.join(b['text'].split())} %%fp:{b['fp']}%%" for b in xs]
                 z.append('')
     z += ['## Gesamtstand', '', '| Welt | Prüfung | Art | Anzahl |', '|---|---|---|---|']
     c = collections.Counter((b['welt'], b['titel'], b['stufe']) for b in befunde)
@@ -617,17 +620,20 @@ def main():
         vorher = stand_lesen(v, welt)
         text, neu = bericht(v, datum, befunde, stoer, vorher, aenderungen(v, welt), gedeckt, umfang, welt)
         ziel = os.path.join('00 Inbox', f'Nachtprüfung {welt} {datum}.md')
+        geloest = ablage.geloeste_abhaken(v, welt, {b['fp'] for b in befunde})
+        if os.path.exists(os.path.join(v, ziel)):   # zweiter Lauf am selben Tag: offene Punkte behalten
+            text = ablage.einfuegen(text, [(h, k, b) for o, h, k, b in ablage.punkte(lesen(os.path.join(v, ziel)), datum) if o])
         open(os.path.join(v, ziel), 'w', encoding='utf-8').write(text)
         json.dump({'welt': welt, 'befunde': befunde, 'gedeckt': gedeckt}, open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), 'w', encoding='utf-8'), ensure_ascii=False)
         c = collections.Counter(b['stufe'] for b in befunde)
         print(f"{len(befunde)} Befunde (" + ', '.join(f'{k} {c[k]}' for k in ORDNUNG if c[k]) + f"), neu {len(neu)}, durch Ausnahmenregister gedeckt {len(gedeckt)}, Störungen {len(stoer)}")
-        print(f'Bericht: {ziel}')
+        print(f'Bericht: {ziel}' + (f' · {geloest} ältere Skriptbefunde erledigt' if geloest else ''))
     elif args.cmd == 'aenderungen':
         print(json.dumps(aenderungen(v, welt), ensure_ascii=False, indent=1))
     elif args.cmd == 'inhalt':
         p = os.path.join(v, args.bericht)
         t = lesen(p); b = lesen(args.befunde).strip() or 'Keine inhaltlichen Widersprüche gefunden.'
-        open(p, 'w', encoding='utf-8').write(t.replace(MARKE, b, 1))
+        open(p, 'w', encoding='utf-8').write(t.replace(MARKE, ablage.als_kaestchen(b), 1))
     elif args.cmd == 'abschluss':
         bf = json.load(open(os.path.join(tempfile.gettempdir(), 'nacht_befunde.json'), encoding='utf-8'))
         if bf['welt'] != welt:

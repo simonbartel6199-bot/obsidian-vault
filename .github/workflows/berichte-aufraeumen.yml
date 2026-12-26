@@ -1,6 +1,6 @@
 name: Alte Prüfberichte löschen
 # Löscht jeden Morgen wiederkehrende Prüfberichte, die älter als zwei Tage sind
-# (Nachtprüfung, Befundbericht, ChatGPT-Prüfberichte). Der neueste jeder Art bleibt immer.
+# (Befundbericht, ChatGPT-Prüfberichte; die Nachtprüfung räumt nachtberichte.yml auf). Der neueste jeder Art bleibt immer.
 # Was gelöscht wird, steht in .github/aufraeumen/berichte.py.
 on:
   workflow_dispatch:

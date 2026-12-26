@@ -15,10 +15,11 @@ Gelöscht werden nur diese Arten:
 
 | Art | Pfad |
 |---|---|
-| Nachtprüfung (Claude) | `00 Inbox/Nachtprüfung <Welt> JJJJ-MM-TT.md`, je Welt bleibt der neueste |
 | Befundbericht | `00 Inbox/Befundbericht JJJJ-MM-TT.md`, `.github/befunde/berichte/`, `.github/befunde/stand/JJJJ-MM-TT.json`, `.github/befunde/alt/` |
 | ChatGPT inhaltlich | `10 Welten/<Welt>/Werkzeuge/ChatGPT/Prüfberichte/JJJJ-MM-TT-*.md` |
 | ChatGPT technisch | `10 Welten/<Welt>/Werkzeuge/ChatGPT/Technische_Pruefung/JJJJMMTTT*.json` |
+
+Berichte der Nachtprüfung löscht nicht das Alter, sondern das Abarbeiten: `.github/nachtpruefung/berichte.py`.
 
 Einmalige Berichte (Figurenbestand, Terminkandidaten, Kanonstatus, Prüfberichte in `00 Inbox`, alles unter
 `00 Inbox/Kanonrevision/`) bleiben unberührt.
