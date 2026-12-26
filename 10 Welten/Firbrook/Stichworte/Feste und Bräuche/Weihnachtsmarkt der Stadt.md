@@ -201,6 +201,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Vollprofil_Rhiannon_MacPherson#X · Lieblingsorte und Hobbys]]
   - [[Vollprofil_Rhiannon_MacPherson#XI · Essen und Ernährung]]
   - [[Vollprofil_Rhiannon_MacPherson#XIV · Typischer Alltag]]
+- [[Vollprofil_Senara_OHalloran]]
+  - [[Vollprofil_Senara_OHalloran#VII · Freunde]]
 - [[Wohnungsbuch_Zunftgasse_14]]
   - [[Wohnungsbuch_Zunftgasse_14#2 · Lage im Haus]]
   - [[Wohnungsbuch_Zunftgasse_14#4 · Räume im Detail]]

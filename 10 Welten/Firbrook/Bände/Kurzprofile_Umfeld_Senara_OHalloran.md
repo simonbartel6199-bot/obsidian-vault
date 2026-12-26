@@ -135,7 +135,7 @@ Bronagh ist eine, die anpackt. Ihr Grundzug ist Wärme mit Ordnung: Sie will, da
 
 **Ihr Widerspruch:** Sie hat sich mit zweiundzwanzig für ein anderes Leben entschieden als das, für das sie studiert hat, und sie ist glücklich damit. Aber sie sieht in Senara manchmal das Mädchen, das sie selbst war, bevor sie sich entschieden hat, und sie schaut dann schnell wieder weg. Denn wenn Senara in der Firma nicht glücklich ist, müsste sie sich fragen, ob sie selbst damals wirklich frei gewählt hat. Deshalb fragt sie Senara lieber, ob sie noch eine Schicht übernehmen kann, als wie es ihr geht.
 
-**Was sie nicht zeigt:** dass sie ahnt, dass Senara spart. Sie hat es gemerkt, irgendwann zwischen zwei Bällen, als Senara das Trinkgeld nie ausgab. Sie hat nichts gesagt, nicht zu Senara und nicht zu Mághnus, und sie wird es auch nicht. Es ist das Einzige, was sie ihrem Mann verschweigt, und sie findet, dass es richtig so ist.
+**Was sie nicht zeigt:** dass sie weiß, dass Senara spart. Sie hat es gemerkt, irgendwann zwischen zwei Bällen, als Senara das Trinkgeld nie ausgab, und hat einmal gefragt, wofür. Senara hat es ihr gesagt. Zu Mághnus sagt sie nichts, und sie wird es auch nicht. Es ist das Einzige, was sie ihrem Mann verschweigt, und sie findet, dass es richtig so ist.
 
 Mit Metal und schnellen Autos kann sie nichts anfangen. Sie hat es versucht, einmal, und ist nach drei Liedern gegangen. Aber sie hat jedes Bandshirt gewaschen, das Senara je nach Hause gebracht hat, und keines davon ist je eingelaufen.
 

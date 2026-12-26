@@ -211,10 +211,10 @@ dokumentart: kanon
 |---|---|
 | **Familie** | |
 | Senara ↔ Mághnus O'Halloran (50) | Vater, Inhaber von O'Halloran; dienstagvormittags sitzt sie mit ihm im Büro, weil er ihr die Firma übergeben will; eine Liebe, die keiner von beiden ausdrücken kann |
-| Senara ↔ Bronagh O'Halloran (48) | Mutter, Bankett, Küche und Personal; die Musik verbindet sie, sie hat ihr das Singen beigebracht; ahnt, dass Senara spart |
+| Senara ↔ Bronagh O'Halloran (48) | Mutter, Bankett, Küche und Personal; die Musik verbindet sie, sie hat ihr das Singen beigebracht; weiß, dass Senara spart, und wofür |
 | Senara ↔ Séarlas O'Halloran (77) | Großvater in Neelville; donnerstags nach der Chorprobe Tee mit ihm; hat ihr 2019 den Shelby geschenkt; der Einzige, der ahnt, dass sie im Job nicht glücklich ist |
 | **Partner** | |
-| Senara ↔ Justin Bannerman (33) | seit dem Sommer 2025; Assistent der Geschäftsführung, vom Vater ausgesucht, ohne dass es einer ausspricht; sonntags Mittagessen bei den Eltern |
+| Senara ↔ Justin Bannerman (33) | seit dem Sommer 2025; Assistent der Geschäftsführung, vom Vater ausgesucht, ohne dass es einer ausspricht; sonntags Mittagessen bei den Eltern; seit dem Herbst fährt sie danach allein an die Firwater, er hat es nicht bemerkt |
 | **Freunde** | |
 | Senara ↔ Theodore Blackie (25) | ältester Freund, aus der Oberstufe; seit 2017 zusammen auf Metalkonzerten, im Lager 9 in der ersten Reihe; nie bei ihr zu Hause |
 | Senara ↔ Ophélie Marchal (26) | vom Yoga mittwochabends im Studio am Kurpark; danach oft noch etwas trinken; die, der sie schreibt, wenn sie reden muss |

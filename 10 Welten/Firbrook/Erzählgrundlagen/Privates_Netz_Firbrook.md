@@ -78,7 +78,7 @@ dokumentart: kanon
 | Justine ↔ Cilian | lose | keine Verbindung |
 | Maëlle ↔ Cilian | lose | keine Verbindung |
 | Tristan ↔ Cilian | lose | keine Verbindung |
-| Simon ↔ Senara | lose | vom Sehen, von den Brandsicherheitswachen im Kurhaus |
+| Simon ↔ Senara | lose | vom Sehen, von den Brandsicherheitswachen im Kurhaus und vom Glühweinstand; einseitig: sie findet ihn interessant, ohne seinen Namen zu kennen |
 | Senara → Maëlle | lose | Senara ist Kundin der Boutique |
 | Esme ↔ Senara | lose | keine Verbindung |
 | Justine ↔ Senara | lose | keine Verbindung |
@@ -161,7 +161,7 @@ dokumentart: kanon
 - **Simon ↔ Rhiannon** — vom Sehen.
 - **Maëlle ↔ Tristan** — vom Sehen.
 - **Simon ↔ Cilian**, **Esme ↔ Cilian**, **Justine ↔ Cilian**, **Maëlle ↔ Cilian**, **Tristan ↔ Cilian** — keine Verbindung.
-- **Simon ↔ Senara** — vom Sehen: Er steht bei den Bällen im Kurhaus als Brandsicherheitswache an der Tür, sie leitet den Service im Saal. Seinen weißen Charger hat sie in Gaëtans Werkstatt gesehen, ohne zu wissen, dass er ihm gehört.
+- **Simon ↔ Senara** — vom Sehen: Er steht bei den Bällen im Kurhaus als Brandsicherheitswache an der Tür, sie leitet den Service im Saal. Seinen weißen Charger hat sie in Gaëtans Werkstatt gesehen, ohne zu wissen, dass er ihm gehört. Einseitig: Senara ist er aufgefallen, an der Tür im Kurhaus und am Glühweinstand. Sie findet ihn interessant, ohne seinen Namen zu kennen. Simon kennt sie vom Sehen, mehr nicht.
 - **Senara → Maëlle** — Senara kauft in der Boutique ein; Maëlle kennt sie als Kundin.
 - **Esme ↔ Senara**, **Justine ↔ Senara**, **Tristan ↔ Senara**, **Rhiannon ↔ Senara**, **Cilian ↔ Senara** — keine Verbindung.
 
