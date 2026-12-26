@@ -1,0 +1,1416 @@
+{
+ "kuerzel": "KK",
+ "naechste": 142,
+ "personen": [
+  {
+   "id": "KK-P-00001",
+   "name": "Gardulla",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Hutten/Gardulla.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Mitglied des Großen Rates",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00002",
+   "name": "Jabba",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Hutten/Jabba.md",
+   "geburtsjahr": -600,
+   "zeit": "600 VSY",
+   "rolle": "Verbrecherfürst auf Tatooine, Mitglied des Großen Rates",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00003",
+   "name": "Ziro",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Hutten/Ziro.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Verbrecherfürst auf Coruscant",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00004",
+   "name": "Aayla Secura",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Aayla Secura.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meisterin, Generalin des 327. Sternenkorps",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00005",
+   "name": "Adi Gallia",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Adi Gallia.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meisterin, Mitglied des Hohen Rates, Diplomatin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00006",
+   "name": "Agen Kolar",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Agen Kolar.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00007",
+   "name": "Ahsoka Tano",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Ahsoka Tano.md",
+   "geburtsjahr": -36,
+   "zeit": "36 VSY",
+   "rolle": "Padawan und Kommandantin, verlässt 19 VSY den Orden",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00008",
+   "name": "Anakin Skywalker",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Anakin Skywalker.md",
+   "geburtsjahr": -41,
+   "zeit": "41 VSY",
+   "rolle": "Jedi-Ritter, General der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00009",
+   "name": "Barriss Offee",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Barriss Offee.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Padawan und Heilerin, verrät den Orden",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00010",
+   "name": "Caleb Dume",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Caleb Dume.md",
+   "geburtsjahr": -33,
+   "zeit": "33 VSY",
+   "rolle": "Padawan",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00011",
+   "name": "Cin Drallig",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Cin Drallig.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Kampfmeister und Sicherheitschef des Tempels",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00012",
+   "name": "Depa Billaba",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Depa Billaba.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meisterin, Mitglied des Hohen Rates, Generalin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00013",
+   "name": "Eeth Koth",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Eeth Koth.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, zeitweise Mitglied des Hohen Rates",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00014",
+   "name": "Even Piell",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Even Piell.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00015",
+   "name": "Gungi",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Gungi.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jüngling, später Padawan",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00016",
+   "name": "Jocasta Nu",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Jocasta Nu.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Leiterin des Jedi-Archivs",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00017",
+   "name": "Ki-Adi-Mundi",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Ki-Adi-Mundi.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00018",
+   "name": "Kit Fisto",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Kit Fisto.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00019",
+   "name": "Luminara Unduli",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Luminara Unduli.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meisterin, Generalin des 41. Elitekorps",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00020",
+   "name": "Mace Windu",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Mace Windu.md",
+   "geburtsjahr": -72,
+   "zeit": "72 VSY",
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00021",
+   "name": "Obi-Wan Kenobi",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Obi-Wan Kenobi.md",
+   "geburtsjahr": -57,
+   "zeit": "57 VSY",
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00022",
+   "name": "Oppo Rancisis",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Oppo Rancisis.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00023",
+   "name": "Plo Koon (Fakten)",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Plo Koon (Fakten).md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00024",
+   "name": "Pong Krell",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Pong Krell.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister und General, heimlicher Verräter",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00025",
+   "name": "Quinlan Vos",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Quinlan Vos.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Spurensucher in der Unterwelt",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00026",
+   "name": "Saesee Tiin",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Saesee Tiin.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister, Mitglied des Hohen Rates, General",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00027",
+   "name": "Shaak Ti (Fakten)",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Shaak Ti (Fakten).md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meisterin, Mitglied des Hohen Rates, Aufsicht über die Klonausbildung",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00028",
+   "name": "Sifo-Dyas",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Sifo-Dyas.md",
+   "geburtsjahr": -102,
+   "zeit": "102 VSY",
+   "rolle": "Jedi-Meister, Auftraggeber der Klonarmee",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00029",
+   "name": "Stass Allie",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Stass Allie.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meisterin, Mitglied des Hohen Rates, Generalin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00030",
+   "name": "Tera Sinube",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Tera Sinube.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Jedi-Meister und Ermittler",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00031",
+   "name": "Yoda",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Jedi/Yoda.md",
+   "geburtsjahr": -896,
+   "zeit": "896 VSY",
+   "rolle": "Großmeister des Jedi-Ordens, Mitglied des Hohen Rates",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00032",
+   "name": "99",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/99.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Wartungsklon auf Kamino",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00033",
+   "name": "Appo",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Appo.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Sergeant, später Commander der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00034",
+   "name": "Bacara",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Bacara.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Marshal Commander des 21. Nova-Korps",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00035",
+   "name": "Bly",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Bly.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Marshal Commander des 327. Sternenkorps",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00036",
+   "name": "Cody",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Cody.md",
+   "geburtsjahr": -32,
+   "zeit": "32 VSY",
+   "rolle": "Marshal Commander, 212. Angriffsbataillon",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00037",
+   "name": "Crosshair",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Crosshair.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Scharfschütze der Klon-Einheit 99",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00038",
+   "name": "Echo",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Echo.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "ARC-Trooper, später Klon-Einheit 99",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00039",
+   "name": "Fives",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Fives.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "ARC-Trooper der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00040",
+   "name": "Fox",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Fox.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Commander der Coruscant-Garde",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00041",
+   "name": "Gree",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Gree.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Commander des 41. Elitekorps",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00042",
+   "name": "Hunter",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Hunter.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Sergeant, Anführer der Klon-Einheit 99",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00043",
+   "name": "Jesse",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Jesse.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "ARC-Trooper und Lieutenant der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00044",
+   "name": "Kix",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Kix.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Sanitäter der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00045",
+   "name": "Neyo",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Neyo.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Marshal Commander des 91. Aufklärungskorps",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00046",
+   "name": "Rex",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Rex.md",
+   "geburtsjahr": -32,
+   "zeit": "32 VSY",
+   "rolle": "Captain, später Commander der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00047",
+   "name": "Tech",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Tech.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Technikexperte der Klon-Einheit 99",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00048",
+   "name": "Tup",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Tup.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Soldat der 501. Legion",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00049",
+   "name": "Wolffe",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Wolffe.md",
+   "geburtsjahr": -32,
+   "zeit": "32 VSY",
+   "rolle": "Commander des 104. Bataillons, Anführer des Wolfsrudels",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00050",
+   "name": "Wrecker",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Klonkrieger/Wrecker.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Mann fürs Grobe in der Klon-Einheit 99",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00051",
+   "name": "Aurra Sing",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Aurra Sing.md",
+   "geburtsjahr": -51,
+   "zeit": "51 VSY",
+   "rolle": "Kopfgeldjägerin und Attentäterin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00052",
+   "name": "Boba Fett",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Boba Fett.md",
+   "geburtsjahr": -32,
+   "zeit": "32 VSY",
+   "rolle": "Junger Kopfgeldjäger, Anführer von Krayt’s Claw",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00053",
+   "name": "Bossk",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Bossk.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Kopfgeldjäger und Wookiee-Jäger",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00054",
+   "name": "Cad Bane",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Cad Bane.md",
+   "geburtsjahr": -62,
+   "zeit": "um 62 VSY",
+   "rolle": "Kopfgeldjäger",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00055",
+   "name": "Dengar",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Dengar.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Kopfgeldjäger, Mitglied von Krayt’s Claw",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00056",
+   "name": "Embo",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Embo.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Kopfgeldjäger",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00057",
+   "name": "Jango Fett",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Kopfgeldjäger/Jango Fett.md",
+   "geburtsjahr": -66,
+   "zeit": "66 VSY",
+   "rolle": "Kopfgeldjäger, Vorlage der Klonarmee",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00058",
+   "name": "Almec",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Mandalorianer/Almec.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Premierminister von Mandalore",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00059",
+   "name": "Bo-Katan Kryze",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Mandalorianer/Bo-Katan Kryze.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführerin der Nachteulen, später des Widerstands",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00060",
+   "name": "Gar Saxon",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Mandalorianer/Gar Saxon.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Kommandant der Superkommandos",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00061",
+   "name": "Pre Vizsla",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Mandalorianer/Pre Vizsla.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Gouverneur von Concordia und Anführer der Todeswache",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00062",
+   "name": "Satine Kryze",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Mandalorianer/Satine Kryze.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Herzogin von Mandalore, Anführerin der neutralen Systeme",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00063",
+   "name": "Asajj Ventress",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Nachtschwestern und Nachtbrüder/Asajj Ventress.md",
+   "geburtsjahr": -50,
+   "zeit": "50 VSY",
+   "rolle": "Dunkle Akolythin, später Nachtschwester und Kopfgeldjägerin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00064",
+   "name": "Mutter Talzin",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Nachtschwestern und Nachtbrüder/Mutter Talzin.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Clanmutter der Nachtschwestern",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00065",
+   "name": "Savage Opress",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Nachtschwestern und Nachtbrüder/Savage Opress.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Krieger der Nachtbrüder, Schüler Dookus, dann Mauls",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00066",
+   "name": "Viscus",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Nachtschwestern und Nachtbrüder/Viscus.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführer eines Clans der Nachtbrüder",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00067",
+   "name": "Ackbar",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Ackbar.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Hauptmann der Mon-Calamari-Garde",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00068",
+   "name": "Beru Whitesun",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Beru Whitesun.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Feuchtfarmerin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00069",
+   "name": "C-3PO",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/C-3PO.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Protokolldroide von Padmé Amidala",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00070",
+   "name": "Cut Lawquane",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Cut Lawquane.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Desertierter Klonkrieger, Farmer",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00071",
+   "name": "Der Sohn",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Der Sohn.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Verkörperung der dunklen Seite der Macht",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00072",
+   "name": "Der Vater",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Der Vater.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Hüter des Gleichgewichts auf Mortis",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00073",
+   "name": "Dexter Jettster",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Dexter Jettster.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Wirt von Dex’s Diner auf Coruscant, früher Prospektor",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00074",
+   "name": "Die Tochter",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Die Tochter.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Verkörperung der hellen Seite der Macht",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00075",
+   "name": "Katuunko",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Katuunko.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "König von Toydaria",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00076",
+   "name": "Königin Julia",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Königin Julia.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Königin von Bardotta",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00077",
+   "name": "Lama Su",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Lama Su.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Premierminister von Kamino",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00078",
+   "name": "Lee-Char",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Lee-Char.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Prinz, dann König von Mon Cala",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00079",
+   "name": "Letta Turmond",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Letta Turmond.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Aktivistin gegen die Jedi",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00080",
+   "name": "Miraj Scintel",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Miraj Scintel.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Königin von Zygerria",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00081",
+   "name": "Nala Se",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Nala Se.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Leitende Ärztin und Wissenschaftlerin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00082",
+   "name": "Nossor Ri",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Nossor Ri.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Häuptling der Quarren",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00083",
+   "name": "Omega",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Omega.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Medizinische Assistentin auf Kamino",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00084",
+   "name": "Owen Lars",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Owen Lars.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Feuchtfarmer",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00085",
+   "name": "Papanoida",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Papanoida.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Vorsitzender von Pantora",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00086",
+   "name": "R2-D2",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/R2-D2.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Astromech von Anakin Skywalker",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00087",
+   "name": "Rafa Martez",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Rafa Martez.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Wäschereibesitzerin und Schmugglerin auf Ebene 1313",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00088",
+   "name": "Suu Lawquane",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Suu Lawquane.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Farmerin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00089",
+   "name": "Taun We",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Taun We.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Assistentin des Premierministers",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00090",
+   "name": "Tee Watt Kaa",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Tee Watt Kaa.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Gründer und Anführer der Lurmen-Kolonie",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00091",
+   "name": "Tion Medon",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Tion Medon.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Hafenverwalter von Pau City",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00092",
+   "name": "Trace Martez",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Ohne feste Gruppe/Trace Martez.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Mechanikerin und Pilotin auf Ebene 1313",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00093",
+   "name": "Bail Organa",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Bail Organa.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senator und Vizekönig von Alderaan",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00094",
+   "name": "Breha Organa",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Breha Organa.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Königin von Alderaan",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00095",
+   "name": "Captain Typho",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Captain Typho.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Sicherheitschef von Padmé Amidala",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00096",
+   "name": "Finis Valorum",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Finis Valorum.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Früherer Oberster Kanzler",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00097",
+   "name": "Jar Jar Binks",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Jar Jar Binks.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Juniorabgeordneter von Naboo",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00098",
+   "name": "Königin Apailana",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Königin Apailana.md",
+   "geburtsjahr": -32,
+   "zeit": "um 32 VSY",
+   "rolle": "Königin von Naboo gegen Kriegsende",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00099",
+   "name": "Königin Neeyutnee",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Königin Neeyutnee.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Königin von Naboo während des größten Teils des Krieges",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00100",
+   "name": "Mas Amedda",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Mas Amedda.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Vizekanzler der Republik",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00101",
+   "name": "Meebur Gascon",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Meebur Gascon.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Oberst, später Brigadegeneral",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00102",
+   "name": "Mon Mothma",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Mon Mothma.md",
+   "geburtsjahr": -48,
+   "zeit": "um 48 VSY",
+   "rolle": "Senatorin von Chandrila",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00103",
+   "name": "Onaconda Farr",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Onaconda Farr.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senator von Rodia",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00104",
+   "name": "Orn Free Taa",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Orn Free Taa.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senator von Ryloth",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00105",
+   "name": "Padmé Amidala",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Padmé Amidala.md",
+   "geburtsjahr": -46,
+   "zeit": "46 VSY",
+   "rolle": "Senatorin von Naboo, frühere Königin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00106",
+   "name": "Riyo Chuchi",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Riyo Chuchi.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senatorin von Pantora",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00107",
+   "name": "Roos Tarpals",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Roos Tarpals.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "General der Großen Armee der Gungans",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00108",
+   "name": "Rush Clovis",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Rush Clovis.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senator und später Chef des Bankenclans",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00109",
+   "name": "Sly Moore",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Sly Moore.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Stabschefin des Obersten Kanzlers",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00110",
+   "name": "Tarkin",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Tarkin.md",
+   "geburtsjahr": -64,
+   "zeit": "64 VSY",
+   "rolle": "Captain, später Admiral der Republik",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00111",
+   "name": "Yularen",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Republik und Senat/Yularen.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Admiral der Republikanischen Flotte",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00112",
+   "name": "Grievous",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Grievous.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Oberbefehlshaber der Droidenarmee",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00113",
+   "name": "Kalani",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Kalani.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "General der Droidenarmee",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00114",
+   "name": "Königin Karina",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Königin Karina.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Königin des Stalgasin-Stocks",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00115",
+   "name": "Lok Durd",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Lok Durd.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "General und Waffenentwickler",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00116",
+   "name": "Lott Dod",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Lott Dod.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senator der Handelsföderation in der Republik",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00117",
+   "name": "Mina Bonteri",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Mina Bonteri.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Senatorin im Parlament der Separatisten",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00118",
+   "name": "Nute Gunray",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Nute Gunray.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Vizekönig der Handelsföderation, Mitglied im Rat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00119",
+   "name": "Passel Argente",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Passel Argente.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Magistrat der Handelsallianz, Mitglied im Rat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00120",
+   "name": "Poggle",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Poggle.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Erzherzog von Geonosis, Mitglied im Rat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00121",
+   "name": "Riff Tamson",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Riff Tamson.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Kommandant bei Mon Cala",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00122",
+   "name": "San Hill",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/San Hill.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Vorsitzender des Bankenclans, Mitglied im Rat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00123",
+   "name": "Shu Mai",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Shu Mai.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Präsidentin der Handelsgilde, Mitglied im Rat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00124",
+   "name": "Trench",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Trench.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Admiral der Separatistenflotte",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00125",
+   "name": "Wat Tambor",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Wat Tambor.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Vorsteher der Techno-Union, Mitglied im Rat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00126",
+   "name": "Whorm Loathsom",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Separatisten/Whorm Loathsom.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "General bei Christophsis",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00127",
+   "name": "Count Dooku (Fakten)",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Sith/Count Dooku (Fakten).md",
+   "geburtsjahr": -102,
+   "zeit": "102 VSY",
+   "rolle": "Staatsoberhaupt der Separatisten und Sith-Schüler",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00128",
+   "name": "Darth Maul",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Sith/Darth Maul.md",
+   "geburtsjahr": -54,
+   "zeit": "54 VSY",
+   "rolle": "Früherer Sith-Schüler, Anführer des Schattenkollektivs",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00129",
+   "name": "Darth Sidious",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Sith/Darth Sidious.md",
+   "geburtsjahr": -84,
+   "zeit": "84 VSY",
+   "rolle": "Dunkler Lord der Sith und zugleich Oberster Kanzler der Republik",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00130",
+   "name": "Hondo Ohnaka",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Syndikate und Piraten/Hondo Ohnaka.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführer der Ohnaka-Bande",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00131",
+   "name": "Lom Pyke",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Syndikate und Piraten/Lom Pyke.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführer des Pyke-Syndikats",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00132",
+   "name": "Sy Snootles",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Syndikate und Piraten/Sy Snootles.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Sängerin und gelegentliche Kopfgeldjägerin",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00133",
+   "name": "Ziton Moj",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Syndikate und Piraten/Ziton Moj.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführer der Schwarzen Sonne",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00134",
+   "name": "Cham Syndulla",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Widerstand/Cham Syndulla.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführer des Widerstands auf Ryloth",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00135",
+   "name": "Lux Bonteri",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Widerstand/Lux Bonteri.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Rebell und später Senator von Onderon",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00136",
+   "name": "Numa",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Widerstand/Numa.md",
+   "geburtsjahr": -26,
+   "zeit": "26 VSY",
+   "rolle": "Kind aus Nabat",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00137",
+   "name": "Saw Gerrera",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Widerstand/Saw Gerrera.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Mitanführer der Rebellen auf Onderon",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00138",
+   "name": "Steela Gerrera",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Widerstand/Steela Gerrera.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Anführerin der Rebellen auf Onderon",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00139",
+   "name": "Chewbacca",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Wookiees/Chewbacca.md",
+   "geburtsjahr": -200,
+   "zeit": "200 VSY",
+   "rolle": "Krieger und militärischer Anführer",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00140",
+   "name": "Merumeru",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Wookiees/Merumeru.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Häuptling und Hauptmann",
+   "status": "aktiv"
+  },
+  {
+   "id": "KK-P-00141",
+   "name": "Tarfful",
+   "seit": "2026-12-26",
+   "notiz": "Charaktere/Wookiees/Tarfful.md",
+   "geburtsjahr": null,
+   "zeit": null,
+   "rolle": "Häuptling und General der Wookiees",
+   "status": "aktiv"
+  }
+ ]
+}

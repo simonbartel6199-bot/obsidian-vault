@@ -7,7 +7,6 @@ fraktion:
 gruppe: "Separatisten"
 spezies: "Neimoidianer"
 heimat: "[[Cato Neimoidia]]"
-status: "tot 19 VSY"
 tags:
   - "figur"
   - "charakterbogen"

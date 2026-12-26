@@ -1,0 +1,71 @@
+$ ding Falke
+KK-P-00001 · person · Testa Eins
+  Namen: eins, falke, testa
+  geboren: 40 VSY
+  gestorben: 19 VSY
+  schüler: Testo Zwei
+  gruppe: Testbund
+  status: tot 19 VSY
+  → fuehrt: Testbund (KK-O-00001)
+  → mitglied_von: Testbund (KK-O-00001)
+  → stammt_von: Testplanet (Fakten) (KK-G-00001)
+  ← schueler_von: Testo Zwei (KK-P-00002)
+  Testa Eins ⇒ Testo Zwei: Schüler
+  Testo Zwei ⇒ Testa Eins: Meisterin
+  Fundstellen: 4 in 4 Notizen: Klonkriege (1) · Testbund (1) · Testo Zwei (1) · Testplanet (Fakten) (1)
+$ ding Schlacht von Testplanet
+KK-E-00001 · ereignis · Schlacht von Testplanet · Notiz [[Testplanet (Fakten)]]
+  zeit: 20 VSY
+  text: Falke siegt.
+  → geschah_an: Testplanet (Fakten) (KK-G-00001)
+  ← beteiligt_an: Testbund (KK-O-00001)
+  Fundstellen: 1 in 1 Notizen: Testbund (1)
+$ mitglieder Testbund
+Testbund, führt (1): Testa Eins
+Testbund, gehört dazu (2): Testa Eins, Testo Zwei
+$ verbindung Testa Eins Testo Zwei
+Testa Eins ⇒ Testo Zwei: Schüler
+Testo Zwei ⇒ Testa Eins: Meisterin
+$ liste station
+KK-B-00001 · Teststation
+$ liste planet --region Mid
+KK-G-00001 · Testplanet (Fakten) · region: Mid Rim
+$ zeitleiste --von 22 --bis 19
+20 VSY · Schlacht von Testplanet (20 VSY): kämpft mit. [[Testbund]]
+20 VSY · Schlacht (20 VSY): Falke siegt. [[Testplanet (Fakten)]]
+$ lebt 19
+Testa Eins ·  · stirbt in diesem Jahr
+Testo Zwei · 
+2 Personen
+$ lebt 30
+Testa Eins · 
+1 Personen
+$ name Testo Drei
+vergeben: Testo – Testo Zwei
+ähnlich zu Testo: Testa
+$ suche siegt
+[[Testplanet (Fakten)#In den Klonkriegen]] (Z. 13): - **Schlacht (20 VSY):** Falke »siegt«. 
+$ dokumentart
+kanon: 7
+$ pruefen
+0 Befunde
+
+$ selbst
+---
+typ: pruefbericht
+dokumentart: arbeit
+welt: "[[Klonkriege]]"
+datum: DATUM
+tags: [pruefbericht, datenbank]
+---
+# Datenbankprüfung Klonkriege (DATUM)
+
+| Teil | Fehler | Hinweise |
+|---|---|---|
+| 1 Links | 0 | 0 |
+| 2 Werkzeuge | 0 | 0 |
+| 3 Verknüpfungen | 0 | 0 |
+| 4 Vollständigkeit | 0 | 0 |
+| 6 Namen | 0 | 0 |
+
+0 Fehler, 0 Hinweise

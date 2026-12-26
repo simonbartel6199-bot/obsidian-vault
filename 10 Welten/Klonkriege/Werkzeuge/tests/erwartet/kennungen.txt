@@ -1,0 +1,19 @@
+$ wer Testkreuzer
+KK-FZ-00001 · schiff · Testkreuzer
+$ wer Testo Zwei
+KK-P-00002 · person · Testo Zwei
+Notiz gelöscht
+$ wer Testkreuzer
+nichts gefunden
+neue Notiz
+$ wer Anderer
+KK-FZ-00002 · schiff · Anderer
+Notiz wieder da
+$ wer Testkreuzer
+KK-FZ-00001 · schiff · Testkreuzer
+$ umbenennen person Testo Zwei Testo Neu
+übertragen
+$ bauen
+gebaut: 9 Dinge, 11 Beziehungen, 1 Verbindungen, 2 Einträge der Zeitleiste, 20 Fundstellen
+$ wer Testo Neu
+KK-P-00002 · person · Testo Neu

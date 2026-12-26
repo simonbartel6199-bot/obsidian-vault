@@ -1,0 +1,11 @@
+$ bauen
+gebaut: 0 Dinge, 0 Beziehungen, 0 Verbindungen, 0 Einträge der Zeitleiste, 0 Fundstellen
+$ stand
+ding 0
+alias 0
+eigenschaft 0
+beziehung 0
+verbindung 0
+zeitleiste 0
+abschnitt 2
+fundstelle 0
