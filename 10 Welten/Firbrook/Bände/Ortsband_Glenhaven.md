@@ -299,6 +299,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Glenys MacFie (74), Witwe |
 | Hintergassen | Gaëtan Renaud (29), Mechaniker im Autohaus Webb |
 | Hintergassen | Síomha Wells (29), Präparatorin am Naturkundemuseum |
+| Hintergassen | Holly Brennan (34), Leiterin der Kita Glenhaven |
 | Höfe | Deirdre Ó Laoghaire (82), Altbäuerin |
 | Höfe | Colm Ó Laoghaire (57), Rancher |
 | Höfe | Áine Ó Laoghaire (23), Reitlehrerin |

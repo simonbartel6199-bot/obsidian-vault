@@ -532,6 +532,22 @@
   "art": "prosa"
  },
  {
+  "name": "Holly Brennan",
+  "alter": 34,
+  "rolle": "Leiterin der Kita Glenhaven",
+  "text": "ist in Glenhaven aufgewachsen, in der Stadt ausgebildet und wieder heimgekommen; wohnt allein in einem Blockhaus in den Hintergassen. Geht jeden Herbst mit den Kindern an die Steinwälle im Wald und erzählt vom Raben, so, dass sich keiner fürchtet und alle zuhören. Sonntags sitzt sie in der Blockkirche zwei Bänke hinter Tristan Gallant und danach in der Runde auf seiner Veranda (Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian).",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Glenhaven",
+   "Hintergassen",
+   "Leise Verbindungen"
+  ],
+  "zeile": 107,
+  "art": "prosa"
+ },
+ {
   "name": "Deirdre Ó Laoghaire",
   "alter": 82,
   "rolle": "Altbäuerin",
@@ -543,7 +559,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 112,
+  "zeile": 114,
   "art": "prosa"
  },
  {
@@ -558,7 +574,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 114,
+  "zeile": 116,
   "art": "prosa"
  },
  {
@@ -573,7 +589,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 116,
+  "zeile": 118,
   "art": "prosa"
  },
  {
@@ -588,7 +604,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 118,
+  "zeile": 120,
   "art": "prosa"
  },
  {
@@ -603,7 +619,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 120,
+  "zeile": 122,
   "art": "prosa"
  },
  {
@@ -618,7 +634,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 122,
+  "zeile": 124,
   "art": "prosa"
  },
  {
@@ -633,7 +649,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 124,
+  "zeile": 126,
   "art": "prosa"
  },
  {
@@ -648,7 +664,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 126,
+  "zeile": 128,
   "art": "prosa"
  },
  {
@@ -663,7 +679,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 128,
+  "zeile": 130,
   "art": "prosa"
  },
  {
@@ -678,7 +694,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 130,
+  "zeile": 132,
   "art": "prosa"
  },
  {
@@ -693,7 +709,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 132,
+  "zeile": 134,
   "art": "prosa"
  },
  {
@@ -708,7 +724,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 134,
+  "zeile": 136,
   "art": "prosa"
  },
  {
@@ -723,7 +739,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 136,
+  "zeile": 138,
   "art": "prosa"
  },
  {
@@ -738,7 +754,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 138,
+  "zeile": 140,
   "art": "prosa"
  },
  {
@@ -753,7 +769,7 @@
    "Glenhaven",
    "Höfe"
   ],
-  "zeile": 140,
+  "zeile": 142,
   "art": "prosa"
  },
  {
@@ -768,7 +784,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 160,
+  "zeile": 162,
   "art": "prosa"
  },
  {
@@ -783,7 +799,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 162,
+  "zeile": 164,
   "art": "prosa"
  },
  {
@@ -798,7 +814,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 164,
+  "zeile": 166,
   "art": "prosa"
  },
  {
@@ -813,7 +829,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 166,
+  "zeile": 168,
   "art": "prosa"
  },
  {
@@ -828,7 +844,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 168,
+  "zeile": 170,
   "art": "prosa"
  },
  {
@@ -843,7 +859,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 170,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -858,7 +874,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 172,
+  "zeile": 174,
   "art": "prosa"
  },
  {
@@ -873,7 +889,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 174,
+  "zeile": 176,
   "art": "prosa"
  },
  {
@@ -888,7 +904,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 176,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -903,7 +919,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 178,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -918,7 +934,7 @@
    "Neelville",
    "Anger"
   ],
-  "zeile": 180,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -934,7 +950,7 @@
    "Anger",
    "Leise Verbindungen"
   ],
-  "zeile": 188,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -949,7 +965,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 195,
+  "zeile": 197,
   "art": "prosa"
  },
  {
@@ -964,7 +980,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 197,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -979,7 +995,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 199,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -994,7 +1010,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 201,
+  "zeile": 203,
   "art": "prosa"
  },
  {
@@ -1009,7 +1025,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 203,
+  "zeile": 205,
   "art": "prosa"
  },
  {
@@ -1024,7 +1040,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 205,
+  "zeile": 207,
   "art": "prosa"
  },
  {
@@ -1039,7 +1055,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 207,
+  "zeile": 209,
   "art": "prosa"
  },
  {
@@ -1054,7 +1070,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 209,
+  "zeile": 211,
   "art": "prosa"
  },
  {
@@ -1069,7 +1085,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 211,
+  "zeile": 213,
   "art": "prosa"
  },
  {
@@ -1084,7 +1100,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 213,
+  "zeile": 215,
   "art": "prosa"
  },
  {
@@ -1099,7 +1115,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 215,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -1114,7 +1130,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 217,
+  "zeile": 219,
   "art": "prosa"
  },
  {
@@ -1129,7 +1145,7 @@
    "Neelville",
    "Gassen"
   ],
-  "zeile": 219,
+  "zeile": 221,
   "art": "prosa"
  },
  {
@@ -1145,7 +1161,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 227,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -1161,7 +1177,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 229,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -1177,7 +1193,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 231,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -1193,7 +1209,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 233,
+  "zeile": 235,
   "art": "prosa"
  },
  {
@@ -1209,7 +1225,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 235,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -1225,7 +1241,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 237,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -1240,7 +1256,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 244,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -1255,7 +1271,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 246,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -1270,7 +1286,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 248,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -1285,7 +1301,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 250,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -1300,7 +1316,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 252,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -1315,7 +1331,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 254,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -1330,7 +1346,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 256,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -1345,7 +1361,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 258,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -1360,7 +1376,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 260,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -1375,7 +1391,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 262,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -1390,7 +1406,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 264,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -1405,7 +1421,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 266,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1420,7 +1436,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 268,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1435,7 +1451,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 270,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -1450,7 +1466,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 272,
+  "zeile": 274,
   "art": "prosa"
  },
  {
@@ -1465,7 +1481,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 274,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -1480,7 +1496,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 276,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1495,7 +1511,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 297,
+  "zeile": 299,
   "art": "prosa"
  },
  {
@@ -1510,7 +1526,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 299,
+  "zeile": 301,
   "art": "prosa"
  },
  {
@@ -1525,7 +1541,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 301,
+  "zeile": 303,
   "art": "prosa"
  },
  {
@@ -1540,7 +1556,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 303,
+  "zeile": 305,
   "art": "prosa"
  },
  {
@@ -1555,7 +1571,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 305,
+  "zeile": 307,
   "art": "prosa"
  },
  {
@@ -1570,7 +1586,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 307,
+  "zeile": 309,
   "art": "prosa"
  },
  {
@@ -1585,7 +1601,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 309,
+  "zeile": 311,
   "art": "prosa"
  },
  {
@@ -1600,7 +1616,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 311,
+  "zeile": 313,
   "art": "prosa"
  },
  {
@@ -1615,7 +1631,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 313,
+  "zeile": 315,
   "art": "prosa"
  },
  {
@@ -1630,7 +1646,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 315,
+  "zeile": 317,
   "art": "prosa"
  },
  {
@@ -1646,7 +1662,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 323,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -1662,7 +1678,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 325,
+  "zeile": 327,
   "art": "prosa"
  },
  {
@@ -1677,7 +1693,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 332,
+  "zeile": 334,
   "art": "prosa"
  },
  {
@@ -1692,7 +1708,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 334,
+  "zeile": 336,
   "art": "prosa"
  },
  {
@@ -1707,7 +1723,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 336,
+  "zeile": 338,
   "art": "prosa"
  },
  {
@@ -1722,7 +1738,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 338,
+  "zeile": 340,
   "art": "prosa"
  },
  {
@@ -1737,7 +1753,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 340,
+  "zeile": 342,
   "art": "prosa"
  },
  {
@@ -1752,7 +1768,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 342,
+  "zeile": 344,
   "art": "prosa"
  },
  {
@@ -1767,7 +1783,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 344,
+  "zeile": 346,
   "art": "prosa"
  },
  {
@@ -1782,7 +1798,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 346,
+  "zeile": 348,
   "art": "prosa"
  },
  {
@@ -1797,7 +1813,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 348,
+  "zeile": 350,
   "art": "prosa"
  },
  {
@@ -1812,7 +1828,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 350,
+  "zeile": 352,
   "art": "prosa"
  },
  {
@@ -1827,7 +1843,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 352,
+  "zeile": 354,
   "art": "prosa"
  },
  {
@@ -1843,7 +1859,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 360,
+  "zeile": 362,
   "art": "prosa"
  },
  {
@@ -1859,7 +1875,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 362,
+  "zeile": 364,
   "art": "prosa"
  },
  {
@@ -1874,7 +1890,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 369,
+  "zeile": 371,
   "art": "prosa"
  },
  {
@@ -1889,7 +1905,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 371,
+  "zeile": 373,
   "art": "prosa"
  },
  {
@@ -1904,7 +1920,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 373,
+  "zeile": 375,
   "art": "prosa"
  },
  {
@@ -1918,7 +1934,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 387,
+  "zeile": 389,
   "art": "prosa"
  },
  {
@@ -1932,7 +1948,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 389,
+  "zeile": 391,
   "art": "prosa"
  },
  {
@@ -1946,7 +1962,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 391,
+  "zeile": 393,
   "art": "prosa"
  },
  {
@@ -1960,7 +1976,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 393,
+  "zeile": 395,
   "art": "prosa"
  },
  {
@@ -1974,7 +1990,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 395,
+  "zeile": 397,
   "art": "prosa"
  },
  {
@@ -1988,7 +2004,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 397,
+  "zeile": 399,
   "art": "prosa"
  },
  {
@@ -18209,6 +18225,20 @@
   "art": "zelle"
  },
  {
+  "name": "Holly Brennan",
+  "alter": 34,
+  "rolle": "Hintergassen",
+  "text": "",
+  "band": "Ortsband_Glenhaven",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Glenhaven",
+   "7 · Menschen"
+  ],
+  "zeile": 302,
+  "art": "zelle"
+ },
+ {
   "name": "Deirdre Ó Laoghaire",
   "alter": 82,
   "rolle": "Höfe",
@@ -18219,7 +18249,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -18233,7 +18263,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -18247,7 +18277,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 305,
   "art": "zelle"
  },
  {
@@ -18261,7 +18291,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 305,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -18275,7 +18305,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 306,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -18289,7 +18319,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -18303,7 +18333,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 308,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -18317,7 +18347,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 309,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -18331,7 +18361,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 310,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -18345,7 +18375,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 311,
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -18359,7 +18389,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 312,
+  "zeile": 313,
   "art": "zelle"
  },
  {
@@ -18373,7 +18403,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 313,
+  "zeile": 314,
   "art": "zelle"
  },
  {
@@ -18387,7 +18417,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 314,
+  "zeile": 315,
   "art": "zelle"
  },
  {
@@ -18401,7 +18431,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 315,
+  "zeile": 316,
   "art": "zelle"
  },
  {
@@ -18415,7 +18445,7 @@
    "Ortsband Glenhaven",
    "7 · Menschen"
   ],
-  "zeile": 316,
+  "zeile": 317,
   "art": "zelle"
  },
  {

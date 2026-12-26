@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ortsgemeinde Glenhaven
 
 ## Verbunden mit
-- [[Glenhaven]] · [[Blandovikastraße]] · [[Morvengasse]] · [[Holly Brennan]] · [[Candlewick]]
+- [[Glenhaven]] · [[Holly Brennan]] · [[Blandovikastraße]] · [[Morvengasse]] · [[Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Hintergassen]]
