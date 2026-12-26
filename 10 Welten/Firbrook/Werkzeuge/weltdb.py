@@ -18,6 +18,7 @@ personen_ids.json, Bauwerke ihre ST-Kennung).
                                              # und ihre letzten Aufenthalte (Ort, von, bis, mit wem)
   python3 weltdb.py anwesend "JJJJ-MM-TT HH:MM"   # wer laut Erzählstand zu dieser Zeit wo ist (Stränge und Chronik)
   python3 weltdb.py straenge ["<Geschichte oder Kapitel>"]   # alle Stränge: Ort, Beginn, Ende, Figuren, Wörter, Chronikeinträge
+  python3 weltdb.py nachsehen "<Stichworte>" [-n 5]  # vor jeder Rückfrage: Dinge, Regeln/Leitfäden, Bände, Nachtprüfung
   python3 weltdb.py feiertage [JAHR]         # Feiertage nach der Rahmenfestlegung, mit Datum und Wochentag
   python3 weltdb.py fahrzeuge ["<Name>"]     # Privatfahrzeuge und Rennwagen der sieben: Art, Farbe, Name, Stellplatz
   python3 weltdb.py weiss "<Name>" [--bis "JJJJ-MM-TT HH:MM"]        # was die Person weiß: Chronik (dabei oder aus der Ferne), Nachrichten
@@ -4943,6 +4944,28 @@ if __name__ == "__main__":
             print(f"{zeit} · {'Nachricht' if art == 'nachricht' else wie} · {text[:140]}" + (f" · {', '.join(wer)}" if wer else "") + (f" · Ort: {', '.join(orte)}" if orte else ""))
     elif a[0] == "leitfaden":
         for lf_, anker, z, snip in leitfaden_suche(" ".join(a[1:])): print(f"[[{lf_}#{anker}]] (Z. {z}): {snip.replace(chr(10), ' ')}")
+    elif a[0] == "nachsehen":
+        # Regel 1.13 (26.12.2026): ein Aufruf statt Lesen – Dinge mit Kennung, Regeln und Leitfäden, Bände, Nachtprüfung
+        w = " ".join(x for x in a[1:] if not x.startswith("-"))
+        n = int(a[a.index("-n") + 1]) if "-n" in a else 5
+        db = verbindung(); wl = [x for x in re.findall(r"[\wÄÖÜäöüß-]+", w) if len(x) >= 3]
+        ids = finde(w) or [r[0] for r in db.execute("select distinct id from alias where " + " and ".join(["name like ?"] * len(wl)) + " limit ?",
+                                                     [f"%{x.lower()}%" for x in wl] + [n])] if wl else []
+        ids = ids[:n]
+        if ids: print("Dinge:"); [print(f"  {i} · {ding(i)['art']} · {ding(i)['name']}") for i in ids]
+        q = " ".join(f'"{x}"*' for x in wl)   # Wortanfang: „Feiertag“ findet „Feiertagen“
+        lf = db.execute("select a.leitfaden, a.anker, a.von, snippet(leitfaden_fts, 0, '»', '«', ' … ', 18) from leitfaden_fts f "
+                        "join leitfaden_abschnitt a on a.nr=f.rowid where leitfaden_fts match ? order by rank limit ?", (q, n)).fetchall() if q else []
+        if lf: print("Regeln und Leitfäden:"); [print(f"  [[{x[0]}#{x[1]}]] (Z. {x[2]}): {x[3].replace(chr(10), ' ')}") for x in lf]
+        bd = db.execute("select a.band, a.anker, a.von, snippet(abschnitt_fts, 0, '»', '«', ' … ', 18) from abschnitt_fts f "
+                        "join abschnitt a on a.nr=f.rowid where abschnitt_fts match ? order by rank limit ?", (q, n)).fetchall() if q else []
+        if bd: print("Bände und Erzählgrundlagen:"); [print(f"  [[{x[0]}#{x[1]}]] (Z. {x[2]}): {x[3].replace(chr(10), ' ')}") for x in bd]
+        abl = os.path.join(HIER, "..", "..", "..", ".github", "nachtpruefung", "ABLAUF.md")
+        if os.path.exists(abl):
+            ws = [x.lower() for x in re.findall(r"[\wÄÖÜäöüß-]{4,}", w)]
+            for k, z in enumerate(open(abl, encoding="utf-8").read().split("\n"), 1):
+                if ws and all(x in z.lower() for x in ws): print(f"Nachtprüfung ABLAUF.md (Z. {k}): {z[:200]}")
+        if not (ids or lf or bd): print("nichts gefunden")
     elif a[0] == "formen":
         for lf_, g, f_, e in formen(" ".join(a[1:])): print(f"{lf_} · {g}: {f_} → {e}")
     elif a[0] == "checkliste":
