@@ -35,6 +35,7 @@ dokumentart: kanon
 | Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2026 | Sunlight IBEX 604D auf VW Crafter 4MOTION | 5,99 × 2,04 × 2,72 m | fahrbereit rund 3.062 kg, zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
 | 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
 | Bonneville | Cilian MacPherson | Motorrad im Umbau zum Café-Racer | 1968 | Triumph Bonneville T120 | — | — | MacPherson-Hof, Werkstattecke der Scheune |
+| T40 | Cilian MacPherson | Motorrad, bestellt, Lieferung Frühjahr 2027 | 2027 | Triumph Bonneville T40 | Länge *(offen)* × 0,82 × 1,08 m | fahrfertig 191 kg | MacPherson-Hof, Scheune |
 | Shelby | Senara O'Halloran | Sportwagen, Oldtimer | 1967 | Shelby GT500 Fastback | 4,74 × 1,80 × 1,31 m | Leergewicht rund 1.490 kg | Kurstraße 5, Remise, Tor 4 |
 | RS 5 | Mághnus und Bronagh O'Halloran; im Winter fährt ihn Senara | Plug-in-Hybrid | 2026 | Audi RS 5 Limousine e-hybrid quattro | 4,90 × 1,95 × 1,43 m | Leergewicht 2.355 kg, zul. Gesamtmasse 2.905 kg | Kurstraße 5, Remise, Tor 3 |
 
@@ -152,6 +153,13 @@ dokumentart: kanon
 
 - **Motor:** luftgekühlter Zweizylinder-Reihenmotor mit 649 cm³, Viergang.
 - **Besonderheiten:** Peadars Motorrad, das er sich mit 28 gekauft hat; Cilian baut es auf dem alten Rahmen zum Café-Racer um. Es steht unter einer Plane in der Werkstattecke der Scheune und ist nicht zugelassen.
+
+#### T40 · Triumph Bonneville T40 · 2027 · MacPherson-Hof, Scheune
+
+- **Motor:** flüssigkeitsgekühlter Einzylinder mit 398 cm³ und vier Ventilen, 22,8 kW (32 PS) bei 7.000/min, 36 Nm bei 5.000/min, Sechsgang, Anti-Hopping-Kupplung, Kette; A2-tauglich.
+- **Fahrwerk und Maße:** Speichenräder 18 Zoll vorn und 17 Zoll hinten, Breite 818 mm, Höhe 1.081 mm, Radstand 1.418 mm, Sitzhöhe 790 mm, Tank 14,5 l, fahrfertig 191 kg.
+- **Ausstattung:** runder 4-Zoll-Farbbildschirm mit Bluetooth, Kurven-ABS, Kurven-Traktionskontrolle, fünf Fahrmodi, Tempomat.
+- **Besonderheiten:** Fusion White mit Phantom Black, handgemalte Zierlinien, Kniepads aus Gummi am Tank. Im Herbst 2026 bestellt, Lieferung im Frühjahr 2027; Saisonkennzeichen April bis Oktober. Ab 6.595 €, bezahlt aus Erspartem.
 
 ### Senara O'Halloran
 

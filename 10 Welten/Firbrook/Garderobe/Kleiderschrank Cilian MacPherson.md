@@ -149,6 +149,26 @@ Mittelblau mit leichter Waschung, Slim Fit mit schmal zulaufendem Bein, Stretch-
 **8 · IV · b · DESTROYED-JEANS**  
 Mittelblau mit kräftigen Aufhellungen an Oberschenkel und Knie, gerade, leicht konisch zulaufende Passform, Denim. Destroyed-Stellen an beiden Beinen, Knopfleiste, Ziernähte in Ocker.
 
+## 9 · Motorradausrüstung
+
+*Für die T40. Dazu trägt er die Vintage-Lederjacke (8 · III · a).*
+
+**9 · a · INTEGRALHELM**  
+Mattschwarz, schlichte Schale ohne Dekor, nur der Markenschriftzug auf der Stirn. Klares Visier, darunter eine einklappbare getönte Sonnenblende mit Schieber an der Seite; Lüftungsschlitze an Stirn und Kinn, Vorbereitung für ein Kommunikationssystem an der linken Seite.  
+*Marke: Schuberth (S3), ECE 22.06, rund 1.600 g · in der Werkstattecke der Scheune*
+
+**9 · b · HANDSCHUHE**  
+Schwarz, kurzer Schnitt mit Klettverschluss am Handgelenk. Handrücken aus Mesh, Innenhand und Finger aus Leder, Hartschalen-Knöchelschutz mit Lüftungsöffnungen, Protektoren an den Fingergliedern, graue Reflexstreifen an Zeige- und Mittelfinger.  
+*Marke: Vanucci · in der Helmtasche*
+
+**9 · c · SCHNÜRSTIEFEL**  
+Schwarz, knöchelhoch und darüber, Schaft aus Leder und schwarzem Cordura, Schnürung mit Ösen und Haken, gepolsterter Rand, kräftige Profilsohle.  
+*in der Werkstattecke neben der Werkbank*
+
+**9 · d · LEDERHOSE**  
+Schwarzes Rindleder mit schwarzen Stretcheinsätzen an Schritt, Knien und Waden. Gerippte Ziehharmonika-Partien über den Knien, Knieprotektoren in Taschen, Reißverschlusstaschen vorn, Verbindungsreißverschluss am Bund. Ein grauer Reflexstreifen an der Außenseite des Oberschenkels.  
+*in der Werkstattecke, über der Helmtasche*
+
 ---
 
 *Grundlage: 14 Bilder. Ausgewertet wurden 10 Kleidungsstücke, 1 Paar Schuhe, 1 Accessoire, keine Frisur und 1 Tattoo. Nicht mitgezählt: ein Duplikat (zweites Bild der Slim-Fit-Jeans) sowie die mitabgebildete Kleidung und die Accessoires der Models, etwa das weiße T-Shirt unter dem Flanellhemd, Rollkragenpullover, Lederschuhe sowie Uhr und Sonnenbrille zur Bikerjacke. Die Platzierung des Tattoos ist aus dem Bild nicht ablesbar und wurde festgelegt.*

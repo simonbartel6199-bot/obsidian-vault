@@ -166,6 +166,8 @@ dokumentart: kanon
 |---|---|---|---|
 | Auto (des Hofs) | Land Rover Defender 110 Station Wagon 2.2 TD4, Vierzylinder-Diesel, 90 kW, Sechsgang-Schaltgetriebe, permanenter Allrad, 4.639 mm lang | Baujahr 2015, damals neu gekauft; gehört dem Hof, Cilian fährt ihn am meisten; Lack Corris Grey metallic, auf dem man Matsch kaum sieht | auf der Hofstelle |
 | Motorrad im Aufbau | Triumph Bonneville T120, 650 cm³, Zweizylinder, Baujahr 1968 | Peadars Motorrad, das er sich mit 28 gekauft hat; Cilian baut es auf dem alten Rahmen zum Café-Racer um | unter einer Plane in der Werkstattecke der Scheune |
+| Motorrad (bestellt) | Triumph Bonneville T40, flüssigkeitsgekühlter Einzylinder, 398 cm³, 22,8 kW (32 PS), 36 Nm, Sechsgang, Speichenräder 18/17 Zoll | im Herbst 2026 beim Händler außerhalb des Tals bestellt, Lieferung im Frühjahr 2027; Fusion White mit Phantom Black, handgemalte Zierlinien; Saisonkennzeichen April bis Oktober; bezahlt aus Erspartem | ab Frühjahr 2027 in der Scheune, neben dem Café-Racer |
+| Motorradausrüstung | Vintage-Lederjacke, Lederhose, Integralhelm, Handschuhe, Schnürstiefel | [[Kleiderschrank Cilian MacPherson\|Kleiderschrank]], Kapitel 9 und 8 · III · a | Werkstattecke in der Scheune |
 | E-Bass | Jackson JS Series Concert Bass JS3VQ, Transparent Red Burst | fünfsaitig, Riegelahorndecke, aktive Elektronik, 35"-Mensur, Haifischflossen-Einlagen | in seinem Zimmer, zu Proben im Koffer |
 | Verstärker | Bass-Combo mit 15-Zoll-Lautsprecher | einmal selbst neu verlötet, seitdem lauter als vorher | in seinem Zimmer |
 | Werkzeug | Werkbank, Schraubstock, Werkzeugwagen, Regale mit beschrifteten Schachteln | die Schachteln voller Schrauben, Lager und Dichtungen, die „irgendwann noch passen“ | Werkstattecke in der Scheune |
@@ -185,6 +187,8 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 **Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf.
 
 **Zur Werkstatt und zu Éléonore.** Zu Wade Coombs und Saoirse nach Glenhaven sind es rund 13 km. Nach Candlewick zu Éléonore rund 17,5 km über die Passstraße, im Alltag gut eine halbe Stunde; bei Wintersperre gar nicht.
+
+**Mit dem Motorrad.** Ab dem Frühjahr 2027 fährt er die T40, von April bis Oktober; im Winter steht sie abgemeldet in der Scheune. Bis sie kommt, fährt er Defender.
 
 **Führerschein.** Klasse T mit sechzehn für den Traktor, Klasse B und Klasse A2 mit achtzehn, zwei Jahre später den Aufstieg auf Klasse A, dazu Klasse C1 für den Lkw des Hofs.
 
@@ -227,6 +231,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 - Er gibt Maschinen Namen; der alte Traktor heißt „Peadar der Zweite“, und Peadar der Erste tut jedes Mal beleidigt.
 - Trommelt die Basslinie des Songs, der gerade läuft, auch beim Mittagessen.
 - Grillt auch im Schnee, mit Mütze und Schaufel neben dem Grill.
+- Ruft seit dem Herbst jede Woche beim Händler an, ob die T40 schon da ist. Peadar fragt ihn im selben Atemzug, wie weit der Café-Racer ist.
 
 **Abneigungen**
 - Wegwerfware, die man nicht aufschrauben kann.
