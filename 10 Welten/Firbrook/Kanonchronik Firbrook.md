@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `38bc1b91` Firbrook: Museen mit 24 Leuten, Kulturhaushalt 4 Mio. €; Fund der Woche als Running Gag (Entwurf)
+
+**Personen** (1)
+
+- Hélène Dupuis: Ämter 40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 3 Mio → 40 Schule, Kultur und Sport; 40 Schule, Kultur und Sport; Kulturhaushalt rund 4 Mio
+
 ## 2026-12-26 · `68d2ab10` Firbrook: Naturkundemuseum ST-71 – reiche Architektur, Raumaufteilung und Ausstellung, Innenausstattung (Entwurf), Stadtplan
 
 **Orte und Bauwerke** (45)
