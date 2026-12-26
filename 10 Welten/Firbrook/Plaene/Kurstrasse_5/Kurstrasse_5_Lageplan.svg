@@ -113,6 +113,26 @@
 <rect x="5.0" y="-1.8" width="4.0" height="1.2" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.05" /><!-- Kellertreppe 9 Stufen abwärts nach Osten zur Festküche im Souterrain, Gitterbrüstung -->
 <rect x="5.0" y="-4.0" width="22.0" height="2.0" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Lieferweg 2 m vom Vorplatz der Remise an der Nordseite entlang zur Kellertreppe -->
 <rect x="25.0" y="-4.0" width="2.0" height="13.5" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.03" /><!-- Lieferweg an der Westseite der Remise, von der Zufahrt nach Norden -->
+<rect x="26.0" y="3.6799999999999997" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="3.4" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="3.12" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="2.84" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="2.5599999999999996" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="2.28" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="1.9999999999999998" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="1.7199999999999998" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="1.4399999999999995" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="1.1599999999999997" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="0.8799999999999999" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="0.5999999999999996" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="0.3199999999999994" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="0.03999999999999959" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="-0.2400000000000002" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="-0.5200000000000005" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="-0.8000000000000007" width="1.0" height="0.28" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.02" /><!-- Stufe der Außentreppe zur Gästewohnung -->
+<rect x="26.0" y="-2.0" width="1.0" height="1.2" fill="#d9cfb8" stroke="#2a2622" stroke-width="0.04" /><!-- Podest der Außentreppe vor der Tür im Westgiebel, 1,0 x 1,2 m -->
+<line x1="26.5" y1="3.7" x2="26.5" y2="-0.9" stroke="#8a1216" stroke-width="0.08"/><!-- Laufrichtung der Außentreppe -->
+<polygon points="26.3,-0.9 26.7,-0.9 26.5,-1.4" fill="#8a1216" stroke="#2a2622" stroke-width="0"/><!-- Pfeil aufwärts nach Norden -->
 <line x1="11" y1="-5" x2="14" y2="-5" stroke="#8fa87a" stroke-width="0.4"/><!-- Tor des Küchengartens, 3 m -->
 <text x="24.8" y="-12.5" font-family="Georgia, serif" font-size="1.1" text-anchor="start" fill="#5a584f" font-style="italic">Küchengarten</text>
 <polyline points="-8.00,22.00 -8.00,-4.00 0.60,-4.00 0.60,-20.40 -52.40,-20.40 -52.40,10.50 -50.60,13.00 -50.60,19.00 -52.40,21.50 -52.40,58.30 -30.00,58.60 -22.00,57.60 -14.00,58.30 -9.50,58.00 -8.50,57.00 -8.50,33.50 -8.00,31.00 -8.00,22.00" fill="none" stroke="#cbbfa2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><!-- Rundweg aus Kies 1,5 m, rund 263 m, am Rand des Grundstücks -->

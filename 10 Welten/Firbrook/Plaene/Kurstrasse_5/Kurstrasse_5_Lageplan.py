@@ -123,6 +123,13 @@ rect(3.2, -7.0, 7.3, 1.4, "#7a8f4a", "Kräuterbeet West, beiderseits des Tors", 
 rect(5.0, -1.8, 4.0, 1.2, P["kalk"], "Kellertreppe 9 Stufen abwärts nach Osten zur Festküche im Souterrain, Gitterbrüstung", sw=0.05)
 rect(5.0, -4.0, 22.0, 2.0, P["weg"], "Lieferweg 2 m vom Vorplatz der Remise an der Nordseite entlang zur Kellertreppe", sw=0.03)
 rect(25.0, -4.0, 2.0, 13.5, P["weg"], "Lieferweg an der Westseite der Remise, von der Zufahrt nach Norden", sw=0.03)
+# Außentreppe zur Gästewohnung an der Westgiebelseite (Hausbuch Kapitel 1, 26.12.2026): Kalkstein mit Eisengeländer, 1,0 m breit,
+# 18 Steigungen zu rund 17,8 cm auf rund 3,2 m, 17 Auftritte zu 28 cm = 4,76 m, von Süden nach Norden steigend; oben Podest 1,0 x 1,2 m
+# vor der Tür im Westgiebel. Der Lieferweg bleibt daneben 1,0 m breit.
+for i in range(17): rect(26.0, 3.96 - (i + 1) * 0.28, 1.0, 0.28, P["kalk"], "Stufe der Außentreppe zur Gästewohnung", sw=0.02)
+rect(26.0, -2.0, 1.0, 1.2, P["kalk"], "Podest der Außentreppe vor der Tür im Westgiebel, 1,0 x 1,2 m", sw=0.04)
+w('<line x1="26.5" y1="3.7" x2="26.5" y2="-0.9" stroke="#8a1216" stroke-width="0.08"/><!-- Laufrichtung der Außentreppe -->')
+poly([(26.3, -0.9), (26.7, -0.9), (26.5, -1.4)], "#8a1216", "Pfeil aufwärts nach Norden", sw=0)
 w(f'<line x1="11" y1="-5" x2="14" y2="-5" stroke="{P["rasen"]}" stroke-width="0.4"/><!-- Tor des Küchengartens, 3 m -->')
 T(24.8, -12.5, "Küchengarten", 1.1, P["schrift2"], kursiv=True, anker="start")
 # ---- Garten, feste Anlagen (24.12.2026, Hausbuch Kapitel 5) ----
