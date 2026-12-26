@@ -126,17 +126,17 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Frühere Beziehungen.** Im Studium eine Beziehung über gut zwei Jahre. Sie endete, als er zurück ins Tal wollte und sie nicht; ohne Streit, mit einem langen letzten Abend und ohne Kontakt danach. Seitdem nichts Ernstes.
 
-**In einer Beziehung** wäre er verlässlich, aufmerksam und ruhig. Er merkt sich, was jemand braucht, und erledigt es, bevor darum gebeten wird: Er wechselt die Glühbirne, richtet das Telefon ein, kocht, wenn der andere spät heimkommt. Große Worte macht er nicht, aber er schreibt lange Nachrichten, in denen mehr steht, als er sagen würde.
+**In einer Beziehung** wäre er verlässlich, aufmerksam und laut. Er merkt sich, was jemand braucht, und erledigt es, bevor darum gebeten wird: Er wechselt die Glühbirne, richtet das Telefon ein, kocht, wenn der andere spät heimkommt. Große Worte macht er viele, aber die wichtigen sagt er nur, wenn es still ist.
 
 **Was er gibt:** Ruhe, Zeit und Taten. Und ein Haus, in dem immer ein Platz frei ist.
 
 **Was er braucht:** Jemanden, der ihn nicht drängt und trotzdem merkt, wann er einen Schubs braucht. Jemanden, der den Hund mag und das Dorf, und der versteht, dass die Küche der Großmutter bleibt, wie sie ist.
 
-**Konfliktmuster.** Er geht Streit an, aber erst, wenn er weiß, was er sagen will; bis dahin wird er still, und das kann zu lange dauern. Dann sagt er es ruhig und klar und manchmal zu direkt.
+**Konfliktmuster.** Er geht Streit mit einem Witz an. Hilft der nicht, wird er ernst und sagt es klar, manchmal zu direkt, meistens noch am selben Abend.
 
 **Wie er Zuneigung zeigt.**
 - Er repariert Dinge, die man ihm nie gezeigt hat.
-- Er schreibt eine lange Nachricht spät am Abend.
+- Er lädt jemanden ein und hebt ihm das beste Stück Pizza auf.
 - Er spielt jemandem einen Song auf der Gitarre, den er sonst nie spielen würde.
 
 ### IX · Auftreten nach außen
@@ -162,7 +162,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Mit dem Hund.** Jeden Tag eine lange Runde, morgens vor der Arbeit und nach drei Uhr noch einmal. Im Winter spannt er den Malamute ins Zuggeschirr und lässt sich auf Langlaufski über die Feldwege um Glenhaven ziehen; der Hund liebt es, und Tristan fällt jedes Jahr mindestens einmal in den Schnee.
 
-**Unterwegs mit dem Campervan.** An freien Wochenenden fährt Tristan mit seinem Campervan Gimli über den Pilgrims Pass oder an einen See hinter den Bergen, mit Nuka, Gitarre und Laptop. Im Sommer fährt er zu den Eltern und zu Kyle in den Ollersgrund, für Festivals außerhalb des Tals manchmal zusammen mit Simon. Einer seiner liebsten Plätze ist der Biberweiher bei Glenhaven. Wenn er irgendwo ankommt, geht er zuerst eine Runde mit Nuka, macht sich anschließend einen Kaffee und setzt sich vor den Campervan. Ein paar Minuten genießt er die Stille, erst dann macht er Musik an.
+**Unterwegs mit dem Campervan.** An freien Wochenenden fährt Tristan mit seinem Campervan Gimli über den Pilgrims Pass oder an einen See hinter den Bergen, mit Nuka, Gitarre und Laptop. Im Sommer fährt er zu den Eltern und zu Kyle in den Ollersgrund, für Festivals außerhalb des Tals manchmal zusammen mit Simon. Einer seiner liebsten Plätze ist der Biberweiher bei Glenhaven. Wenn er irgendwo ankommt, geht er zuerst eine Runde mit Nuka, macht sich anschließend einen Kaffee und setzt sich vor den Campervan. Ein paar Minuten genießt er die Stille, die einzige, die er gern hat, erst dann macht er Musik an.
 
 **Die Gefährten im Schnee.** Im Spätherbst 2026 waren Simon und Tristan gemeinsam mit dem Campervan unterwegs. Den Abend verbrachten sie mit Metal, langen Gesprächen und schlechten Herr-der-Ringe-Witzen. Über Nacht fiel so viel Schnee, dass sie am nächsten Morgen eingeschneit waren. Statt sich gleich um die Weiterfahrt zu kümmern, zogen sie ihre Winterjacken an und gingen mit Nuka durch die verschneite Landschaft spazieren. Die Hündin tobte durch den Tiefschnee, während die beiden darüber witzelten, dass die Gemeinschaft des Rings offenbar am Caradhras angekommen sei. Bis heute erzählen sie gern von diesem Spaziergang.
 
