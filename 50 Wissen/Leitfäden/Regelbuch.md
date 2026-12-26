@@ -24,6 +24,13 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 3. **Entscheidungen werden sofort festgehalten**: im Projektgedächtnis (laufende Entscheidungen) und im Arbeitsstand-Dokument (Protokoll).
 4. **Ansprache und Sprache:** Der Auftraggeber wird geduzt. Sätze müssen sich gut lesen und dürfen nicht nach Formular klingen.
 5. **Entwürfe werden immer vollständig in den Chat geschrieben**, nicht nur als Datei geschickt, damit der Auftraggeber sie direkt freigeben oder anpassen kann.
+6. **Weitergehen heißt bestätigt.** Geht der Auftraggeber nach einem Entwurf ohne Einwand zum Nächsten über, gilt der Entwurf als freigegeben; die Vermerke werden entfernt. *(Entwurf)*
+7. **Ohne Entwurf, direkt eingetragen** wird: was in Arbeitsdokumenten geändert wird; vom Auftraggeber bestätigte Befunde aus Prüfungen; das Angleichen betroffener Stellen in anderen Bänden (Bezeichnungen, Zahlen, Verweise). Vermerke wie „(vorgemerkt)“ auf noch fehlende Bände bleiben stehen. *(Entwurf)*
+8. **Technik entscheidet der Assistent.** Wie Werkzeuge rechnen, ablegen und prüfen, entscheidet er selbst und sagt, was er gewählt hat. Inhalte der Welt entscheidet immer der Auftraggeber. *(Entwurf)*
+9. **Rückfragen kurz und mit Auswahl.** Mehrere offene Punkte werden nummeriert vorgelegt, jeweils mit einem Vorschlag. Selbstverständliches (Winterreifen im Winter) wird vorausgesetzt, nicht erfragt. *(Entwurf)*
+10. **Bestätigtes bleibt.** Lange feststehende Setzungen und bestätigte Zeilen anderer Personen werden nicht umgeschrieben, um einen Widerspruch aufzulösen; erst fragen. *(Entwurf)*
+11. **Der Auftraggeber trägt nichts selbst ein.** Register, Zähler, Tabellen und Verweise zieht der Assistent im selben Zug nach, in dem er etwas anlegt. *(Entwurf)*
+12. **Sparsam arbeiten.** Gezielt lesen statt ganzer Dokumente, wo ein Werkzeug oder eine Lesefassung reicht; das Protokoll wird am Ende eines Arbeitsblocks nachgeführt. Fertige Bände werden nicht zusätzlich als Datei geschickt. *(Entwurf)*
 
 ## 2 · Vor dem Schreiben
 
@@ -33,6 +40,9 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 4. **Beispiele aus den Leitfäden** sind nur Hinweise auf Kategorien und werden nie übernommen.
 5. **Alle Kapitel eines Bandes haben dieselbe Form**, die der Leitfaden des Bandtyps vorgibt. Andere Bände werden nur für Zahlen und Querverbindungen gelesen, nicht als Vorlage für die Gliederung. Vergleichswerte anderer Bände werden vollständig im Register nachgeschlagen.
 6. **Der Umfang jedes Kapitels richtet sich ausschließlich nach dem Leitfaden des Bandtyps**, nie nach der Länge desselben Kapitels in anderen Bänden. Gezählt werden die Zeichen des Kapitels mit Leerzeichen, ohne Überschriften. **Die Spannen der Leitfäden sind Richtwerte, keine Vorgabe:** Ein Kapitel, das seine Pflichtfragen beantwortet, ist vollständig, auch wenn es unter der Untergrenze bleibt, und wird nicht gestreckt, um sie zu erreichen. Liegt es über der Obergrenze, wird geprüft, ob alles hineingehört.
+7. **Nur vorschlagen, was es gibt.** Beruf, Arbeitsort, Einrichtung, Verein: vorher in Kanon und Weltdatenbank prüfen. Was es in der Welt nicht gibt, wird nicht vorausgesetzt. Offene Stellen, die von einem noch nicht geschriebenen Band abhängen, bleiben offen und werden nicht vorab gefüllt. *(Entwurf)*
+8. **Realität recherchieren, nicht erfinden.** Wie etwas in der Wirklichkeit geregelt ist (Recht, Zuständigkeit, Technik, Normen), wird nachgeschlagen. Zahlen sind plausibel und dürfen besser als reale Kennzahlen sein; Normen werden auf Existenz, Gültigkeit und Inhalt geprüft. *(Entwurf)*
+9. **Leitfäden sind nicht starr.** Regeln und Schwellen werden nicht so streng angewandt, dass Inhalt verloren geht (keine Namen streichen, um eine Zahl einzuhalten). *(Entwurf)*
 
 ## 3 · Ablauf je Kapitel
 
@@ -54,7 +64,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
    - Selbstprüfung der Weltdatenbank: ohne Fehler, Hinweise geprüft
 
    Gefundene Fehler werden sofort behoben und mit Backup im Protokolleintrag vermerkt. Jede Änderung wird offengelegt.
-7. **Vor jeder Änderung an einer Datei wird eine Sicherung angelegt** (`<Datei>_pre_<Kürzel>`). Dauerhafte Sicherungen liegen im Backup-Ordner, nicht im Arbeitsverzeichnis der Sitzung.
+7. **Gesichert wird über die Versionsgeschichte des Vaults.** Jede Änderung wird im selben Schritt committet und gepusht; danach wird der Lauf der Pflege geprüft (Abschnitt 10). Vor größeren Umbauten liegt zusätzlich eine Arbeitskopie in der Sitzung. *(Entwurf)*
 
 ## 4 · Dokumentarten
 
@@ -68,6 +78,11 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 8. **Verweise auf fehlende Gebäudeführer-Einträge:** Entweder es gibt einen Eintrag, dann wird verwiesen, oder es gibt keinen, dann steht nichts davon da. „ohne Gebäudeführer-Eintrag“ wird nicht geschrieben. Verweise auf Ortsnamenregister, Objektplan und Kapitel bleiben. Ausnahme: „noch kein Eintrag“, wenn der Eintrag kommt.
 9. **Leitfäden:** Dokumente mit Regeln für Arbeit und Erzählen (Leitfäden, Fachleitfaden, Dialogregeln, Projektblätter). Sie gelten für die Arbeit und beschreiben nicht die Welt.
 10. **Eigenschaft `dokumentart`:** Jedes Dokument einer Welt trägt im Kopf die Eigenschaft `dokumentart` mit einer von sieben Arten: `kanon`, `entwurf`, `register`, `leitfaden`, `abgeleitet`, `arbeit`, `vorbild`. **Abgeleitet** heißt aus dem Kanon erzeugt (Stichwortnotizen, Übersichten, Lesefassungen); es gilt nur, soweit die Quelle es sagt. Die Weltdatenbank liest die Eigenschaft (Tabelle `dokument`).
+11. **Im Kanon steht nur Kanon.** Keine Sätze, die nur auf dem Chat beruhen, keine Erklärungen, nach denen ohne den Satz niemand fragen würde, keine Hinweise auf die Absprache. Verweise aufs Erzählen dürfen stehen, wenn sie fürs Erzählen gebraucht werden. *(Entwurf)*
+12. **Kanon verweist nicht auf Leitfäden und nicht auf Grafiken oder Detailpläne**, sondern auf die weltbezogenen Dokumente; Ausnahme ist die Gesamtkarte. Jede Nennung eines vorhandenen Dokuments ist verlinkt. *(Entwurf)*
+13. **Ausdrücklich statt indirekt.** Was der Kanon nur voraussetzt und ein Mensch versteht, ein Werkzeug aber nicht, wird ausdrücklich hineingeschrieben. *(Entwurf)*
+14. **Sammelnde Arbeitsdokumente** (Vorbildband, Sammellisten) werden nicht rückwirkend aus dem fertigen Kanon gefüllt; ihre offenen Stellen bleiben offen. *(Entwurf)*
+15. **Erzähltes bleibt.** Was im Erzähl-Chat geschrieben ist, wird dort nicht geändert; Fehler werden im Vault berichtigt, und vor dem Weiterschreiben gilt der Stand im Vault. *(Entwurf)*
 
 ## 5 · Zahlen und Maße
 
@@ -82,8 +97,35 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 1. **Namen von Orten, Bauwerken, Einrichtungen, Stationen und Personen setzt der Assistent nie selbst.** Er macht Vorschläge, realistisch und mit Geschichte oder echter Anziehung, mit Herleitung, und wartet auf die Entscheidung. In Entwürfen steht bis dahin die Gattung („die Fachklinik“), nicht ein Name.
 2. **Personennamen werden mit der Namensdatenbank vorgeschlagen und geprüft, dann verwendet** (Leitfaden Namensregister, Abschnitt 4). Wer benannt werden kann und sollte, wird benannt. Für die Hauptfiguren der späteren Erzählung gilt „erst am Schluss“.
 3. **Namensherkunft** stammt nur aus dem Kanon. Auf frühere Arbeitsnamen wird nicht hingewiesen.
+4. **Mehrere Vorschläge unterscheiden sich deutlich** in Klang und Herkunft, Vor- und Nachname. Vor Namen für Bauwerke, Strecken oder Teams wird recherchiert, wie Ähnliches weltweit heißt; nichts liegt nah an einem realen Namen. *(Entwurf)*
+5. **Keine erfundenen Spitznamen** für Orte, Einrichtungen oder Sender. Fahrzeugnamen stehen nie allein, sondern mit Gattung („sein Reisemobil …“). *(Entwurf)*
 
 ## 7 · Stil
 
 1. **Keine überflüssigen Verneinungen,** Festlegungen werden positiv formuliert. Es steht nichts, was nicht ist: Eine Aussage, die das Gegenteil schon festlegt, braucht keine Verneinung daneben. Eine charakteristische Tatsache bleibt auch dann, wenn sie verneinend gebaut ist („Kein Block gleicht dem anderen“ ist eine Eigenart, keine Verneinung).
 2. **Entwürfe vermeiden Verneinungen von vornherein.**
+
+## 8 · Personen *(Entwurf)*
+
+1. **Jede neue Person kommt mit Aufhänger**, drei bis vier Sätze wie im Buch der Menschen, nie als reiner Name. Vorausgesetzte Orte, Vereine und Einrichtungen werden gegen den Kanon geprüft.
+2. **Zur Wahl** stehen drei fertig ausgearbeitete Personen mit eigenem Aufhänger; bei mehreren Posten auf einmal je Posten eine.
+3. **Vielfältig, ohne Klischee:** Rolle legt weder Geschlecht noch Alter, Statur oder Temperament fest; Aufhänger folgen keinem Muster und bauen nicht auf Streit; Gags und Herkünfte wiederholen sich nicht.
+4. **Nichts konstruieren:** keine Verluste, Trennungen oder Distanzen, nur weil jemand noch nicht benannt ist; keine Details, nur um etwas festzulegen; niemand ist ohne Grund „der Einzige“; keine Verbindungen zwischen Hauptfiguren erzwingen.
+5. **Ort statt Wohnort:** Wer fest wohnt, hat seinen Wohnort; alle anderen den Ort ihrer Organisation, ihres Vereins oder Betriebs. Nach dem Wohnort wird nicht gefragt.
+6. **Vorlagen:** Das Alter kommt aus dem Kanon, das Aussehen aus der Vorlage. Körperbeschreibungen aus Figurenbögen werden wörtlich übernommen; Frisuren im Kleiderschrank gelten für die Form, nicht für die Farbe. Bilder aus Vorlagen kommen nicht in den Vault.
+7. **Personenzeile überall:** Eine Person steht mit Personenzeile in jedem Buch, in dem sie vorkommt; das Buch der Menschen sammelt.
+8. **Profile:** in persönlicher, natürlicher Prosa aus dem Leben der Figur; freie Tage frei, nur wenig fest terminiert; Essen und Alltag nach dem tatsächlichen Dienstplan; Kleidung von Frauen modern und figurbetont, nicht altbacken.
+
+## 9 · Bauwerke, Häuser und Räume *(Entwurf)*
+
+1. **Gebäudeführer nur mit Anlass** (Aufnahmekriterium des Leitfadens). Läden und Einrichtungen in bestehenden Häusern bekommen eine Adresse im Viertel- oder Ortsband; private Wohnhäuser von Figuren bekommen ein Hausbuch. Neue Bauten kommen zuerst in die Sammelliste.
+2. **Gepflegt, nicht verwittert:** Häuser, Fassaden und Einrichtung werden erhalten und gepflegt beschrieben.
+3. **Einrichten Raum für Raum gemeinsam:** Kein Raum ist vorab möbliert; je Raum werden Möbel, Deko und Advent abgefragt. Ausstattung ist persönlich und verschieden je Figur, aus ihrem Vollprofil und ihrer Farbpalette, ohne wiederkehrende Standardvorschläge.
+4. **Vor jedem Vorschlag zu einem Bau** wird sein Eintrag im Gebäudeführer oder Bauwerksbuch gelesen; alles passt zu Stil, Geschichte und Eintrag. Gebäudeführer und Bauwerksbücher gehen bei Bauten und Ausstattung vor.
+
+## 10 · Vault, Werkzeuge und Pflege *(Entwurf)*
+
+1. **Nach jeder Änderung an einem Band:** Notizen erzeugen (`alle_notizen.sh`, keine neuen Fehler), committen und pushen im selben Schritt. Danach den Lauf der Pflege nach dem Push prüfen und ihren Bericht in der Inbox lesen; Befunde klären oder dem Auftraggeber nennen.
+2. **Kennungen der Weltdatenbank stehen nie in Bänden.** Erzeugte Register, Tabellen und Notizen werden nie von Hand geändert, sondern neu erzeugt.
+3. **Mehrere Sitzungen arbeiten parallel** im selben Vault: vor dem Push holen, bei Konflikt neu aufsetzen, fremde Änderungen nie überschreiben.
+
