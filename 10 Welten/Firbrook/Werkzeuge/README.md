@@ -119,6 +119,21 @@ Alter, Hauptfiguren; Art, Liegt in). `python3 weltseite.py` schreibt `index.html
 in einem Chat die drei Dateien in den Arbeitsordner kopieren, mit publish_files (slug, base_version aus artifact.json)
 neu veröffentlichen und die neue Version in `artifact.json` eintragen.
 
+## gebaeude_pruefen.py (27.12.2026)
+
+Prüft Grundrisse und Beschreibungen von Gebäuden und Räumen auf Plausibilität und architektonische Richtigkeit.
+Läuft nur auf Abruf (wenn ein Gebäude gebaut wird oder Simon es will), nicht in der Action; ändert nichts.
+`python3 gebaeude_pruefen.py` listet die Gebäude mit Plan; `… "Groppenstrasse_14"` prüft eines (Ordner unter `Plaene/`),
+`… "Rathaus"` ein Bauwerk ohne Plan nur im Text, `… alle --bericht` alles mit Bericht `00 Inbox/Gebäudeprüfung <Name>.md`.
+Teil A Grundriss: Türen (Zielraum an der Wand, Außentür an der Außenwand, Aufschläge), Fenster (Außenwand, nicht von
+hohen Möbeln verstellt), Treppen (an einer Wand, Gegenstück im Geschoss darüber, Steigungsverhältnis), Möbel (über
+`pruefe()` des Plans), Erreichbarkeit jedes Raums von außen, Nutzung (Aufenthaltsraum mit Fenster, Breite, Fläche),
+Nassräume übereinander. Kurstraße 5, Burg, Rennstrecke und Wirtschaftsgebäude über ihr eigenes `--pruefen`.
+Teil B Text: Maße gegen Fläche, Geschosse gegen Traufhöhe, Stil gegen Baujahr, als ursprünglich beschriebene Dinge, die
+es zur Bauzeit nicht gab, Stufen gegen Höhe. Teil C: Raumflächen des Plans gegen die Bücher (`planraeume.json`, Datenbank).
+Normen nach Baujahr: vor 1950 keine heutigen Normen (historische Treppen ohne DIN), danach LBauO RLP § 43 und DIN 18065.
+Ausgabe getrennt in Fehler und Hinweise; bei Widerspruch gilt der Plan.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 
