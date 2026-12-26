@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Pykes"
+aliases: []
 sitz: "Oba Diah"
 seite: "[[Schattenkollektiv]]"
 tags:

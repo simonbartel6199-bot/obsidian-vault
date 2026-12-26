@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Skakoaner"
+aliases: []
 sitz: "Purkoll, Skako Minor"
 seite: "Separatisten"
 tags:

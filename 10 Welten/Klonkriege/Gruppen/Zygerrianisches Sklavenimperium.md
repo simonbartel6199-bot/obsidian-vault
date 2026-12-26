@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Zygerrianer"
+aliases: []
 sitz: "[[Zygerria]]"
 seite: "Separatisten"
 tags:

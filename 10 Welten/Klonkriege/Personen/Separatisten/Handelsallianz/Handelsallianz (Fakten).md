@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Koorivar"
+aliases: []
 seite: "Separatisten"
 tags:
   - "fraktion"

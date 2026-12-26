@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Muuns"
+aliases: []
 sitz: "Scipio"
 seite: "beide Seiten, bevorzugt Separatisten"
 tags:

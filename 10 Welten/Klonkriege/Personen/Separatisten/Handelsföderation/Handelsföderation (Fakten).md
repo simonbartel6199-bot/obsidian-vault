@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Neimoidianer"
+aliases: []
 sitz: "Cato Neimoidia"
 seite: "Separatisten"
 tags:

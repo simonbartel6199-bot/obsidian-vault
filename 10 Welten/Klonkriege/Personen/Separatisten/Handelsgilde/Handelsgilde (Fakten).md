@@ -2,8 +2,7 @@
 typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
-aliases:
-  - "Gossam"
+aliases: []
 sitz: "Felucia"
 seite: "Separatisten, offiziell neutral"
 tags:
