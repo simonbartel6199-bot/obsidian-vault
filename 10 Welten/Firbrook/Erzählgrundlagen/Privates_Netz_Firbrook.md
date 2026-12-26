@@ -298,22 +298,6 @@ Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld
 
 ([[Kurzprofile_Umfeld_Senara_OHalloran|Kurzprofile Umfeld Senara O'Halloran]])
 
-### Im Naturkundemuseum *(Entwurf)*
-
-- **Der Fund der Woche.** Im Forscherzimmer liegt jede Woche etwas anderes auf rotem Samt, das sein Finder für eine Sensation hält. Es ist immer wertlos oder im Museum völlig fehl am Platz, und das Schild behandelt es mit vollem Ernst: erst die Deutung des Finders, dann der Befund des Museums. Die Befunde schreibt Síomha Wells, knapp und ohne eine Miene zu verziehen. Entstanden am Bestimmungstisch; gemeint für die Leserschaft. Die Figuren kommen daran vorbei, ohne einen Witz daraus zu machen. Kein Fund kommt zweimal, und nie ist einer echt. Läuft jede Woche. ([[Gebaeudefuehrer#ST-71 · Naturkundemuseum · **A**|Gebäudeführer ST-71]])
-  - „Ei eines Flugsauriers.“ Befund: Boulekugel.
-  - „Säbelzahn, linker Oberkiefer.“ Befund: Croissant, etwa drei Wochen alt.
-  - „Unbekannte Schlangenart, sehr zutraulich.“ Befund: Fahrradschlauch, geflickt.
-  - „Faustkeil der ersten Menschen.“ Befund: Eiskratzer, Autohaus Webb.
-  - „Meteorit, bei der Bergung noch warm.“ Befund: Grillkohle.
-  - „Ausgestorbenes Nagetier, vollständig erhalten.“ Befund: Toupet. Der Besitzer darf sich melden.
-  - „Kiefer eines Höhlenmenschen.“ Befund: Gebiss, oben. Der Besitzer hat sich gemeldet.
-  - „Versteinerte Bienenwabe von ungewöhnlicher Regelmäßigkeit.“ Befund: Waffeleisen.
-  - „Fußspur eines Riesen, auf Wunsch mit Umgebung.“ Befund: Gehwegplatte, Gummistiefel Größe 46. Das Tiefbauamt bittet um Rückgabe.
-  - „Kartoffel, vermutlich Jura.“ Befund: Kartoffel.
-  - „Fell eines Schneemenschen.“ Befund: Badvorleger, waschbar bei 40 Grad.
-  - „Einbauküche, Epoche unklar.“ Befund: Einbauküche. Wir bitten, von weiteren Teilen abzusehen.
-
 ## 9 · Wo und wie man sich austauscht
 
 - **Der Familienchat der Bartels.** Simon, Esme und die Eltern sind drin; dort landen die Einparkfotos und die Kommentare zu den Outfits.

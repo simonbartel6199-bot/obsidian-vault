@@ -58,7 +58,7 @@ Die Museen der Stadt liegen nah beieinander: der Rote Turm in der Neustadt, das 
 - **Für Kinder:** freier Eintritt, wie es im Vermächtnis steht, dazu das Forscherheft. Wer in allen Sälen einen Stempel geholt hat, bekommt den Forscherausweis, und manche Eltern tragen ihren noch im Geldbeutel.
 - **Für Schulen:** Führungen und Stunden in den beiden Werkräumen mit der Museumspädagogin; im Sommer wird am Teich gekeschert.
 - **Für Familien:** an den Wochenenden Führungen durch das Haus.
-- **Für alle, die es genau wissen wollen:** freitags „Frag die Präparatorin“ am Fenster der Werkstatt und jeden Tag der Bestimmungstisch, an den man seinen eigenen Fund bringt. *(Entwurf)* Was sein Finder für eine Sensation hält, wird „Fund der Woche“: Es liegt sieben Tage lang im Forscherzimmer auf rotem Samt unter Glas, auf dem Messingschild der Name und die Deutung des Finders, darunter mit demselben Ernst der Befund des Museums. Bisher war es noch nie eine Sensation.
+- **Für alle, die es genau wissen wollen:** freitags „Frag die Präparatorin“ am Fenster der Werkstatt und jeden Tag der Bestimmungstisch, an den man seinen eigenen Fund bringt. Was sein Finder für eine Sensation hält, wird „Fund der Woche“: Es liegt sieben Tage lang im Forscherzimmer auf rotem Samt unter Glas, auf dem Messingschild der Name und die Deutung des Finders, darunter mit demselben Ernst der Befund des Museums. Bisher war es noch nie eine Sensation.
 - **Im Festsaal:** Von November bis März erzählen die Ranger vom Amt 69 einmal im Monat abends, was sie in den Bergen gesehen haben.
 - **Im Advent:** Man geht abends mit Laternen durch den Garten.
 

@@ -120,6 +120,7 @@ dokumentart: leitfaden
 - Running Gags sind kein Zufall. Die bestehenden mit Ursprung, Beteiligten und Formel: [[Privates_Netz_Firbrook#8 · Laufende Späße und Rituale|Privates Netz, Abschnitt 8]] (für die Anwesenden im Szenenpaket). Wann der Café-Racer fertig ist, beantwortet Cilian seit Jahren mit „bald“.
 - Ein Running Gag gehört denen, die ihn tragen; andere spielen ihn nur nach, wenn das Private Netz sagt, dass sie ihn kennen und mittragen.
 - Neue Running Gags ins [[Privates_Netz_Firbrook|Private Netz]], nicht nur im Kapitel lassen.
+- Gags für die Leserschaft, die keiner Figur gehören: [[Running_Gags_Firbrook|Running Gags]]. Die Figuren bemerken sie nicht als Witz.
 
 ## 11 · Prüfliste je Szene
 

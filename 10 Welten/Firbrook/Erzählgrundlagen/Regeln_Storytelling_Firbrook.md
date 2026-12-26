@@ -210,7 +210,7 @@ dokumentart: leitfaden
 1. **Regelkern** — diese Regeln und die [[Dialogregeln_Firbrook|Dialogregeln]]: einmal je Sitzung ganz gelesen; neu nur, wenn sie sich geändert haben.
 2. **Szenenpaket** — je Szene oder Strang `python3 Werkzeuge/szene.py --zeit "JJJJ-MM-TT HH:MM" --ort "<Ort>" --figuren "<Namen>"` und das Ergebnis ganz lesen. Es bündelt für diesen Moment: Wochentag, Licht und Sonne am Ort, Wetter mit Vorhersage ([[Wetterchronik_Firbrook|Wetterchronik]]), Termine des Tages, laut Kalender gerade laufende und nächste Ereignisse ([[Terminkalender]], [[Persoenliche_Terminkalender|Persönliche Terminkalender]]), Spiele und Rennen des Tages, je Figur Stimme ([[Stimmenbuch_Firbrook|Stimmenbuch]]), Alltag des Tages (Vollprofil XIV), Wohnort, Wege und Kleidung, Paare, Konstellationen, Spitznamen und Running Gags unter den Anwesenden ([[Privates_Netz_Firbrook|Privates Netz]]), ihr Umfeld, soweit es die Szene berührt, die übrigen Verbindungen als Namen ([[Privates_Netz_Firbrook_Umfeld|Umfeld]]), Leute und Abschnitte am Ort, was die Figuren schon erlebt und geschrieben haben ([[Chronik_Firbrook|Chronik]], [[Nachrichtenprotokoll_Firbrook|Nachrichtenprotokoll]], [[Einsatzchronik_Firbrook|Einsatzchronik]]) und die Festlegungen aus der Geschichte.
 3. **Fundstellen** — was das Paket verlinkt und die Szene berührt, ganz lesen: den Abschnitt, nicht nur den Absatz. Vollprofile und Kleiderschränke (Ordner `Garderobe`) nur in den Teilen, die Szene oder Tag berühren (die Kapitelliste steht im Paket).
-4. **Bei Bedarf nachschlagen, nie aus dem Gedächtnis:** [[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]] (Marker, Anrede, Domänen, Medien), [[Zahlenregister]], Viertel-, Orts-, Gebäude- und [[Organisationsbaende|Organisationsbände]], Fachleitfäden.
+4. **Bei Bedarf nachschlagen, nie aus dem Gedächtnis:** [[Projektblatt_Dialog_Firbrook|Projektblatt Dialog]] (Marker, Anrede, Domänen, Medien), [[Running_Gags_Firbrook|Running Gags]] (Gags für die Leserschaft), [[Zahlenregister]], Viertel-, Orts-, Gebäude- und [[Organisationsbaende|Organisationsbände]], Fachleitfäden.
 
 - Kann das Werkzeug nicht laufen: die Quellen, die es bündelt, für Figuren, Ort und Tag selbst lesen — vollständig in den Stellen, die für diesen Moment zählen.
 - Meldet das Paket einen Konflikt (Figur laut Kalender gerade anderswo), klären, bevor geschrieben wird: Die Vorgabe darf abweichen; Tätigkeiten richten sich nicht allein nach Kalender oder Vollprofil.
@@ -236,7 +236,8 @@ dokumentart: leitfaden
 | neue Person | [[Buch_der_Menschen_Firbrook\|Buch der Menschen]] oder [[Buch_der_Menschen_Doerfer\|Buch der Menschen der Dörfer]] **und** Name mit der Namensdatenbank vorgeschlagen und geprüft (`namen.py`; das [[Namensregister_neutral\|Namensregister]] wird daraus erzeugt) |
 | neue Zahl | [[Zahlenregister]] und das führende Fachdokument |
 | neuer Termin | [[Terminregister]] und [[Terminkalender]] oder [[Persoenliche_Terminkalender\|Persönliche Terminkalender]] |
-| neues Du, neuer Spitzname, neuer Running Gag | [[Privates_Netz_Firbrook\|Privates Netz]] |
+| neues Du, neuer Spitzname, neuer Running Gag zwischen Figuren | [[Privates_Netz_Firbrook\|Privates Netz]] |
+| erzählter oder neuer Gag für die Leserschaft | [[Running_Gags_Firbrook\|Running Gags]] |
 | neues Fahrzeug | [[Organisationsbaende\|Organisationsband]] und Fuhrparkdokument |
 | Wetter eines Tages | „Aus der Geschichte“ in der [[Wetterchronik_Firbrook\|Wetterchronik]] |
 | Stand, Tor, Ergebnis oder Platz eines Spiels oder Rennens | „Aus der Geschichte“ in der [[Sportchronik_Firbrook\|Sportchronik]] oder [[Motorsportchronik_Firbrook\|Motorsportchronik]] |

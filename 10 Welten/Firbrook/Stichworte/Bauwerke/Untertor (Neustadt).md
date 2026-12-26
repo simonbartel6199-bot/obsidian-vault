@@ -70,6 +70,8 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Persoenliche_Terminkalender#Laufende Termine]]
 - [[Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook#5.1 · Die Medien des Tals]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#5 · Gefragt am Untertor]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Wie man hinkommt]]
   - [[Stadtbuch#Verwaltung und Ordnung]]
