@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Aussehen wie die übrigen Klone.
+Gebräunte Haut, Gesicht wie alle Klone.
 
 ## Kleidung und Ausrüstung
-Rüstung mit roter Bemalung der Garde, Blasterpistolen.
+- **Kleidung:** Rüstung mit der roten Bemalung der Coruscant-Garde, Kama und angepasster Helm ähnlich dem von [[Cody]].
+- **Ausrüstung:** Blasterpistolen.
 
 ## Persönlichkeit
 Furchtlos, pflichtbewusst und dem Kanzler treu.

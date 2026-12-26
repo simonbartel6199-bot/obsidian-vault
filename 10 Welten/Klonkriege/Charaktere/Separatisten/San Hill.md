@@ -25,7 +25,10 @@ tags:
 > **Größe:** 1,91 m
 
 ## Aussehen
-Sehr dünn, blass, langer kahler Schädel, gelbe Augen.
+Groß und sehr dünn, blass, langer kahler Schädel, gelbe Augen, flache Nase.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Dunkle, eng anliegende Kleidung mit grünem Rollkragen und Weste mit weit abstehenden Schultern.
 
 ## Persönlichkeit
 Kühl rechnend, zieht lieber hinter verschlossenen Türen die Fäden.

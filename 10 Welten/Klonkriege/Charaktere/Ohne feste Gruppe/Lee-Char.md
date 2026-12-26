@@ -22,10 +22,11 @@ tags:
 > **Größe:** 1,70 m
 
 ## Aussehen
-Goldene Haut, blaue Augen.
+Goldgelbe Haut mit orangefarbenen Flecken, blaue Augen. Die Barteln am Kinn sind mit Ringen geschmückt.
 
 ## Kleidung und Ausrüstung
-Blasterspeer und Muschelhorn.
+- **Kleidung:** Dunkelblaue Uniform mit goldenen Schulterstücken, heller Schärpe quer über der Brust, Abzeichen und schmalem Stirnband.
+- **Ausrüstung:** Blasterspeer und Muschelhorn.
 
 ## Persönlichkeit
 Zuerst ängstlich und unsicher, dann mutig.

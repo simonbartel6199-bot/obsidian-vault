@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,69 m
 
 ## Aussehen
-Dünn, weißes Haar zum Knoten gebunden, blaue Augen, blaue Narbe auf der Wange.
+Dünn und gebrechlich, weißes Haar zum ordentlichen Knoten gebunden, blaue Augen, blaue Narbe auf der Wange.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge, das sie selten benutzt.
+- **Kleidung:** Bräunliche Robe mit aufgestickten Zeichen, darunter schwarze Kleidung.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge, das sie selten benutzt.
 
 ## Hintergrund
 Hütet Archiv und Holocrons. Kann den Diebstahl eines Holocrons durch Cad Bane nicht verhindern.

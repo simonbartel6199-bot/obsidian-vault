@@ -29,10 +29,11 @@ tags:
 > **Schüler:** [[Savage Opress]]
 
 ## Aussehen
-Rote Haut mit schwarzen Tätowierungen, Hörner, gelb-rote Augen. Der Unterkörper ist künstlich.
+Rote Haut mit schwarzen Tätowierungen, Kranz aus Hörnern, gelb-rote Augen. Der Unterkörper ist künstlich, anfangs mit sechs Spinnenbeinen, dann mit zwei Metallbeinen.
 
 ## Kleidung und Ausrüstung
-Rotes Lichtschwert, früher mit Doppelklinge, später dazu der Darksaber.
+- **Kleidung:** Nach der Rückkehr freier Oberkörper mit breitem Halskragen aus Metall, Armschienen und Handschuhe.
+- **Ausrüstung:** Rotes Lichtschwert, früher mit Doppelklinge, später dazu der Darksaber.
 
 ## Persönlichkeit
 Besessen von Rache, klug und unerbittlich.

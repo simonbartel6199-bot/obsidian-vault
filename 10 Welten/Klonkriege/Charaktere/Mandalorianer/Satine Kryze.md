@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,77 m
 
 ## Aussehen
-Schlank, blondes schulterlanges Haar, blaue Augen, blasse Haut.
+Schlank, mit feinen Zügen, blondes schulterlanges Haar, blaue Augen, blasse Haut.
 
 ## Kleidung und Ausrüstung
-Elegante Gewänder in ruhigen Farben und Haarschmuck. Trägt nur selten eine Betäubungswaffe.
+- **Kleidung:** Aufwendiges Kleid in Blau und Violett mit Blumenmustern und großem Kopfschmuck. Es soll an die Wälder und Seen des alten Mandalore erinnern. Auf Reisen rosafarbene Jacke, schwarze Hose und hohe Stiefel, im Senat ein rotes Kleid mit goldenen Streifen.
+- **Ausrüstung:** Selten eine Betäubungswaffe.
 
 ## Persönlichkeit
 Willensstark, stolz und überzeugte Pazifistin.

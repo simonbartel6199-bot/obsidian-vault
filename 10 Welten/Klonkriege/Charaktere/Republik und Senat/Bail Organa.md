@@ -28,7 +28,8 @@ tags:
 Groß, gebräunte Haut, schwarzes Haar, Kinnbart, braune Augen.
 
 ## Kleidung und Ausrüstung
-Graublaue Kleidung mit langem Mantel, Zielblaster.
+- **Kleidung:** Grauer Anzug seiner Heimat und dunkelblauer Mantel.
+- **Ausrüstung:** Zielblaster.
 
 ## Persönlichkeit
 Ehrlich, gerecht und besonnen. Selbst Gegner achten ihn.

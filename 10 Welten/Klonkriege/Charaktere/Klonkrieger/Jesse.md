@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Kahl rasiert, das Wappen der Republik als Tätowierung im Gesicht.
+Gebräunte Haut, braune Augen, kahl rasiert. Das Wappen der Republik als große Tätowierung im Gesicht.
 
 ## Kleidung und Ausrüstung
-Rüstung mit blauer Bemalung, das Wappen auch auf dem Helm.
+- **Kleidung:** Rüstung mit blauer Bemalung, das Wappen auch auf dem Helm. Später Rüstung der ARC-Trooper.
+- **Ausrüstung:** Fernglas am Helm.
 
 ## Persönlichkeit
 Patriotisch und stolz auf seinen Dienst.

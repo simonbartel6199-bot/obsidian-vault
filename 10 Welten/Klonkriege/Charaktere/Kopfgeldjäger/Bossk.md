@@ -26,10 +26,11 @@ tags:
 > **Schüler:** [[Boba Fett]]
 
 ## Aussehen
-Grüne Schuppenhaut, orangefarbene Augen, scharfe Zähne und Krallen.
+Grüne Schuppenhaut, orangefarbene Augen, scharfe Zähne. Läuft barfuß, damit er seine Krallen als Waffe nutzen kann.
 
 ## Kleidung und Ausrüstung
-Granatwerfer Relby-v10, gelber Fluganzug.
+- **Kleidung:** Gelber Druckanzug und weiße Schutzweste, die ihm mehr Bewegung lassen als eine Rüstung.
+- **Ausrüstung:** Granatwerfer Relby-v10.
 
 ## Persönlichkeit
 Launisch und ernst, hält aber sein Wort.

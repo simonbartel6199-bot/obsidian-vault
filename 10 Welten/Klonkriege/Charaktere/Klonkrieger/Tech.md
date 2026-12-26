@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,82 m
 
 ## Aussehen
-Schlanker als andere Klone, braunes Haar, Brille.
+Schlanker, jünger wirkend und hellhäutiger als andere Klone. Braunes Haar und braune Augen, Brille.
 
 ## Kleidung und Ausrüstung
-Katarn-Rüstung mit Computervisier, das auch übersetzt.
+- **Kleidung:** Stark umgebaute Katarn-Rüstung mit eigenem Helm.
+- **Ausrüstung:** Visier, das als Computer dient und Sprachen übersetzt.
 
 ## Persönlichkeit
 Redselig, sachlich und sehr genau.

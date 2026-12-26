@@ -24,10 +24,10 @@ tags:
 > **Größe:** 1,94 m
 
 ## Aussehen
-Schwer gepanzerter Droide mit breitem Kopf.
+Großer Droide mit breitem Kopf, spitzer Schnauze und drei orangefarbenen Sensoren. Schwere Panzerplatten in Grün und Grau mit goldenen Verzierungen.
 
 ## Kleidung und Ausrüstung
-Selten bewaffnet, manchmal mit einem Gewehr E-5.
+- **Ausrüstung:** Selten bewaffnet, manchmal mit einem Gewehr E-5.
 
 ## Persönlichkeit
 Logisch und nüchtern. Rechnet jede Lage durch.

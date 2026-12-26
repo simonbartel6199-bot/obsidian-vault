@@ -23,7 +23,10 @@ tags:
 > **Größe:** 2,48 m
 
 ## Aussehen
-Uralt, graue Haut, weißes Haar, langer Bart, blaue Augen auf schwarzem Grund.
+Uralt und hager, graue Haut mit tiefen Falten, langer weißer Bart, blaue Augen auf schwarzem Grund. Fast zweieinhalb Meter groß.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Hoher spitzer Hut mit Krone, dunkelgraues Gewand mit Überwurf und verziertem Kragen, Anhänger an langer Kette.
 
 ## Persönlichkeit
 Liebt seine Kinder und hält sie dennoch von der Galaxis fern.

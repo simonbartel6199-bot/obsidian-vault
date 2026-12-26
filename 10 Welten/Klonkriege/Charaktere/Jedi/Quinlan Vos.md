@@ -24,10 +24,11 @@ tags:
 > **Schüler:** [[Aayla Secura]]
 
 ## Aussehen
-Gebräunte Haut, lange schwarze Dreadlocks, gelbe Tätowierung im Gesicht und am linken Arm.
+Groß, gebräunte Haut, braune Augen, lange schwarze Dreadlocks. Gelbe Tätowierung quer über dem Gesicht und am linken Arm.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge, ärmellose Tunika mit leichter Rüstung.
+- **Kleidung:** Ärmellose Jedi-Tunika mit leichter Rüstung an Schulter und Unterarmen.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge.
 
 ## Persönlichkeit
 Eigensinnig, sarkastisch und locker. Biegt gern die Regeln.

@@ -25,10 +25,11 @@ tags:
 > **Schüler:** Nahdar Vebb
 
 ## Aussehen
-Grüne Haut, große schwarze Augen, viele biegsame Kopftentakel.
+Grüngelbe Haut mit dunklen Flecken, große schwarze Augen. Viele biegsame Kopftentakel, die vorderen reichen bis zur Hüfte und sind mit Ringen geschmückt.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge.
+- **Kleidung:** Braune Tunika mit breiter Schärpe, darüber eine dunkelbraune Robe. Ledergürtel.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge.
 
 ## Persönlichkeit
 Gelassen und humorvoll, lächelt selbst im Kampf. Aufmerksam und klug.

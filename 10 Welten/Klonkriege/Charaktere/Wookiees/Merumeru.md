@@ -25,10 +25,11 @@ tags:
 > **Größe:** 2,25 m
 
 ## Aussehen
-Braunes Fell, blaue Augen.
+Sehr groß, braunes Fell, blaue Augen.
 
 ## Kleidung und Ausrüstung
-Hölzerner Kommandostab, Helm, verzierte Schulterstücke und Gurtzeug.
+- **Kleidung:** Helm, verzierte Schulterstücke und Gurtzeug.
+- **Ausrüstung:** Hölzerner Kommandostab.
 
 ## Persönlichkeit
 Tapferer Kämpfer.

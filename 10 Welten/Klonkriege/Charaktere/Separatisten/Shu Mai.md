@@ -27,10 +27,10 @@ tags:
 > **Größe:** 1,65 m
 
 ## Aussehen
-Blaue faltige Haut, langer Hals mit Ringen, blaue Augen.
+Blaue faltige Haut, langer Hals, blaue Augen. Das Haupt läuft nach hinten in eine gebogene Spitze aus.
 
 ## Kleidung und Ausrüstung
-Schmuck und ein Rock aus seltener Seide.
+- **Kleidung:** Rotes Oberteil mit großem goldenem Brustschmuck, violetter Rock aus seltener Seide. Goldene Halsringe und verzierte goldene Haube.
 
 ## Persönlichkeit
 Besessen von Macht, Rang und Reichtum.

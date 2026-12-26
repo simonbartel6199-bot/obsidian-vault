@@ -23,10 +23,10 @@ tags:
 > **Größe:** 2,29 m
 
 ## Aussehen
-Sehr groß und schmal, weiße Haut, schwarze Augen, Kamm auf dem Kopf.
+Sehr groß und schmal, weiße Haut, schwarze Augen mit weißen Pupillen, Kamm auf dem Kopf.
 
 ## Kleidung und Ausrüstung
-Weißer Brustpanzer mit hohem Kragen über schwarzem Stoff.
+- **Kleidung:** Weißer Panzer mit hohem Kragen über Brust und Schultern, darunter schwarzer Stoff. Violetter Gürtel mit orangefarbener Schnalle.
 
 ## Persönlichkeit
 Kühl. Sieht in Klonen vor allem Ware.

@@ -20,10 +20,11 @@ tags:
 > **Größe:** 1,66 m
 
 ## Aussehen
-Braunes Haar, braune Augen, gebräunte Haut.
+Gebräunte Haut, braune Augen, Sommersprossen. Braune Locken, die Seiten des Kopfes rasiert.
 
 ## Kleidung und Ausrüstung
-Ein selbst gebautes Raumschiff.
+- **Kleidung:** Blaugraue Jacke mit hohem Kragen gegen die Kälte der unteren Ebenen.
+- **Schiff:** ein selbst gebautes Raumschiff.
 
 ## Persönlichkeit
 Gutgläubig und den Jedi gegenüber verbittert.

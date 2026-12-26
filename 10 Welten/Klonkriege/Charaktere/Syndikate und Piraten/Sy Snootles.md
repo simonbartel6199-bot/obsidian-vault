@@ -19,6 +19,12 @@ tags:
 > **Heimat:** Lowick  
 > **Größe:** 1,65 m
 
+## Aussehen
+Gelbgrüne Haut mit blauen Flecken, blaue Augen auf Stielen, langer Rüssel mit roten Lippen, dünne Arme und Beine.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Feder auf dem Kopf und ein dunkler, mit Schmuck behängter Rock.
+
 ## Hintergrund
 Frühere Geliebte von Ziro. Hilft ihm auf [[Nal Hutta]] bei der Flucht und erschießt ihn 21 VSY auf [[Teth]] im Auftrag von Jabba. Nimmt die geheimen Aufzeichnungen der Hutten an sich.
 

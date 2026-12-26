@@ -27,10 +27,11 @@ tags:
 > **Meister:** [[Anakin Skywalker]]
 
 ## Aussehen
-Orangefarbene Haut, weiße Gesichtszeichnung, blaue Augen. Weiße Montrals und Lekku mit blauen Streifen.
+Schlank und kräftig, orangefarbene Haut mit weißer Gesichtszeichnung, blaue Augen. Weiße Montrals und Lekku mit blauen Streifen, die mit den Jahren wachsen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge, dazu ein kürzeres in Gelbgrün. Am Kriegsende zwei blaue Klingen.
+- **Kleidung:** Anfangs dunkelrotes, bauchfreies Oberteil mit kurzem Rock, weiße Strumpfhose, rote Armschienen und hohe Stiefel. Eine Perlenkette an den Montrals zeigt, dass sie Padawan ist. Später braune, geschlossenere Kleidung mit Aussparungen an Armen und Beinen. Nach dem Austritt ein blaugrauer Overall. Bei der Belagerung von Mandalore ein blaugraues Kampfkleid mit Platten aus Beskar, Armschienen und fingerlosen Handschuhen.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge, dazu ein kürzeres in Gelbgrün. Am Kriegsende zwei blaue Klingen. Mehrzweckgürtel.
 
 ## Persönlichkeit
 Anfangs vorlaut, stur und ungestüm, dabei mutig und warmherzig. Wird im Krieg reifer und nachdenklicher.

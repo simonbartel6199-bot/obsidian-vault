@@ -31,10 +31,12 @@ tags:
 > **Schüler:** Qui-Gon Jinn, [[Asajj Ventress]], [[Savage Opress]]
 
 ## Aussehen
-Groß, schlank, weißes Haar und gepflegter weißer Bart, braune Augen.
+Groß, schlank, helle Haut, weißes Haar und gepflegter weißer Bart, braune Augen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit gebogenem Griff und roter Klinge, elegante dunkle Kleidung mit Umhang. Reist mit dem Solarsegler [[Punworcca 116]].
+- **Kleidung:** Elegante dunkle Tunika, Stiefel und Gürtel aus seltenem Rancorleder. Brauner Umhang als Zeichen des Grafen von Serenno, gehalten von einer silbernen Schließe.
+- **Ausrüstung:** Lichtschwert mit gebogenem Griff und roter Klinge.
+- **Schiff:** Solarsegler [[Punworcca 116]].
 
 ## Persönlichkeit
 Vornehm, höflich und kalt. Verachtet die Bestechlichkeit des Senats, ist aber selbst machthungrig.

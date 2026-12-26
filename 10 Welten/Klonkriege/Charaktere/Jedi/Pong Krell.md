@@ -24,10 +24,11 @@ tags:
 > **Größe:** 2,36 m
 
 ## Aussehen
-Massig, braune Haut, vier Arme, gelbe Augen.
+Massig und sehr groß, braune Haut, vier Arme, gelbe Augen, schwarzes Haar.
 
 ## Kleidung und Ausrüstung
-Zwei klappbare Doppellichtschwerter, eines grün, eines blau.
+- **Kleidung:** Hellbraune Jedi-Robe mit dunkelbraunem Gürtel, Teile einer Klonrüstung an Unterarmen und Oberschenkeln.
+- **Ausrüstung:** Zwei klappbare Doppellichtschwerter, eines grün, eines blau.
 
 ## Persönlichkeit
 Herrisch, kalt und siegessicher. Klone sind für ihn nur Material.

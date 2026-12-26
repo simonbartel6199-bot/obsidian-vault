@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,52 m
 
 ## Aussehen
-Graue Haut, Flügel, Rüssel, gelbe Augen.
+Graue Haut, dunkle Flügel, Rüssel, Stoßzähne und gelbe Augen. Schwarzes Haar in zwei geflochtenen Strähnen.
 
 ## Kleidung und Ausrüstung
-Gebogenes Zeremonienschwert.
+- **Kleidung:** Königsblaues Gewand mit goldenen Streifen, blaue Kappe mit goldenem Kopfschmuck. Goldene Platten an Schultern und Unterarmen, Ringe und Armreife.
+- **Ausrüstung:** Gebogenes Zeremonienschwert am Gürtel.
 
 ## Persönlichkeit
 Ehrlich, vorsichtig und seinem Volk verpflichtet.

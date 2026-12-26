@@ -28,10 +28,11 @@ tags:
 > **Schüler:** [[Savage Opress]]
 
 ## Aussehen
-Knochenweiße Haut mit violetten Tätowierungen, eisblaue Augen, kahl geschoren, später kurzes helles Haar.
+Knochenweiße Haut mit violetten Tätowierungen an Kopf und Mundwinkeln, eisblaue Augen. Kahl geschoren, später kurzes helles Haar.
 
 ## Kleidung und Ausrüstung
-Zwei rote Lichtschwerter mit gebogenem Griff, die sich verbinden lassen. Später eines mit gelber Klinge.
+- **Kleidung:** Enger dunkelblau-violetter Anzug mit hohem Kragen. Als Kopfgeldjägerin zeitweise eine Maske, die ihre Stimme verzerrt.
+- **Ausrüstung:** Zwei rote Lichtschwerter mit gebogenem Griff, die sich verbinden lassen. Später eines mit gelber Klinge.
 
 ## Persönlichkeit
 Spöttisch, zornig und zäh. Dahinter steckt viel Verlust. Findet später zu Mitgefühl zurück.

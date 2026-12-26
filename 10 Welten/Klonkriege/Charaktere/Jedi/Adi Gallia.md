@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,74 m
 
 ## Aussehen
-Dunkle Haut mit bläulichem Schimmer, blaue Augen, geschuppter Schädel mit acht weißen Kopfranken.
+Dunkle Haut mit bläulichem Schimmer, vor allem um die Augen. Blaue Augen. Geschuppter Schädel mit acht weißen Kopfranken, die bis zu den Schultern hängen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert und Jedi-Gewand.
+- **Kleidung:** Schlichte Tunika und Robe in ruhigen Farben, blaugraue Hose und hohe rostrote Reisestiefel. Im Krieg dazu Armschienen der Coruscant-Garde.
+- **Ausrüstung:** Lichtschwert, Gürtel mit Tasche und eckiger Schnalle.
 
 ## Persönlichkeit
 Gebildet, gewandt und gut vernetzt.

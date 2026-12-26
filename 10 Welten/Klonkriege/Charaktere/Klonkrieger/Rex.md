@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Gebräunte Haut, braune Augen, blondes Haar.
+Gebräunte Haut, braune Augen, kurz geschorenes blondes Haar, Narbe am Kinn.
 
 ## Kleidung und Ausrüstung
-Zwei Blasterpistolen DC-17. Eigene Rüstung aus Teilen von Phase I und II mit blauer Bemalung.
+- **Kleidung:** Eigene Rüstung aus Teilen von Phase I und II mit blauer Bemalung, Schulterstück links und Kama. Auf dem Helm Jaig-Augen.
+- **Ausrüstung:** Zwei Pistolen DC-17, klappbares Nachtsichtgerät am Helm, Komlink am linken Unterarm.
 
 ## Persönlichkeit
 Pflichtbewusst, mutig und seinen Männern treu. Lernt im Krieg, Befehle zu hinterfragen.

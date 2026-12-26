@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Früher wie jeder Klon. Nach der Gefangenschaft sehr blass, haarlos und mit künstlichen Gliedmaßen.
+Früher wie jeder Klon, nur etwas schmaler, mit gebräunter Haut und schwarzem Haar. Nach der Gefangenschaft ausgezehrt, sehr blass und haarlos bis auf die Augenbrauen, mit künstlichen Beinen.
 
 ## Kleidung und Ausrüstung
-Datenanschluss am rechten Arm, mit dem er sich in Computer einklinkt.
+- **Kleidung:** Als Kadett grüne Übungsrüstung, danach Rüstung der ARC-Trooper.
+- **Ausrüstung:** Anfangs Raketenrucksack JT-12 und Fernglas. Später ein Datenanschluss am rechten Arm, mit dem er sich in Computer einklinkt.
 
 ## Persönlichkeit
 Gewissenhaft, kennt jede Vorschrift. Wiederholt gern Befehle, daher der Name.

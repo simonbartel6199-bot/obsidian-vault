@@ -26,10 +26,10 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar zum Knoten gebunden, Tätowierung einer Träne unter dem Auge.
+Gebräunte Haut, braune Augen, schwarzes Haar zum Knoten gebunden. Blaue Träne als Tätowierung unter dem rechten Auge.
 
 ## Kleidung und Ausrüstung
-Rüstung Phase II mit blauer Bemalung.
+- **Kleidung:** Rüstung Phase II mit blauer Bemalung. Dieselbe Träne ist auf den Helm gemalt.
 
 ## Persönlichkeit
 Vorsichtig und freundlich, im Kampf angespannt.

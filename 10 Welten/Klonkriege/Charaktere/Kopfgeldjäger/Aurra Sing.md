@@ -25,10 +25,11 @@ tags:
 > **Schüler:** [[Boba Fett]]
 
 ## Aussehen
-Kreideweiße Haut, rotbrauner Haarschopf, grüne Augen, Antenne am Kopf.
+Schlank, kreideweiße Haut, grüne Augen mit dunklen Schatten. Kahler Vorderkopf, hinten ein langer rotbrauner Haarschopf. Antenne am Schädel, sehr lange Finger.
 
 ## Kleidung und Ausrüstung
-Scharfschützengewehr, zwei Pistolen und ein Computer im Schädel, der ihr beim Zielen hilft.
+- **Kleidung:** Enger orangefarbener Anzug, braune Weste mit Patronen und Taschen, abgetragene Stiefel aus Rancorleder.
+- **Ausrüstung:** Scharfschützengewehr und zwei Pistolen. Ein Computer im Schädel hilft ihr beim Zielen.
 
 ## Persönlichkeit
 Grausam und treulos. Nur bei Boba zeigt sie manchmal Wärme.

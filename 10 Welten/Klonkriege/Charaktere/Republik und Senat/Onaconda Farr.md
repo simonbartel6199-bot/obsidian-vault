@@ -27,10 +27,10 @@ tags:
 > **Schüler:** [[Padmé Amidala]]
 
 ## Aussehen
-Türkisfarbene, schimmernde Haut, große blaue Augen.
+Türkisfarbene, schimmernde Haut mit hellen Flecken am Kopf, große, glitzernde blaue Augen, Antennen und spitze Ohren.
 
 ## Kleidung und Ausrüstung
-Festliche Senatorenkleidung.
+- **Kleidung:** Violettes Gewand mit dunklen Streifen und breitem Kragen, darunter ein blaues Oberteil mit gelber Schärpe.
 
 ## Persönlichkeit
 Fürsorglich gegenüber seinem Volk, von Selbstzweifeln geplagt.

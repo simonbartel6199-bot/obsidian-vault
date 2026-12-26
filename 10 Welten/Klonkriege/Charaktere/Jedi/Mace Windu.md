@@ -26,10 +26,11 @@ tags:
 > **Schüler:** Depa Billaba
 
 ## Aussehen
-Kräftig gebaut, dunkle Haut, kahler Kopf, braune Augen.
+Groß und kräftig gebaut, dunkle Haut, kahler Kopf, braune Augen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit violetter Klinge, helle Tunika und brauner Umhang.
+- **Kleidung:** Helle Tunika und brauner Umhang mit weiten Ärmeln und tiefer Kapuze. Im Krieg Armschienen mit dem Zeichen des Ordens.
+- **Ausrüstung:** Lichtschwert mit violetter Klinge. Gürtel mit Komlink, Enterhaken, Holoprojektor und Atemgerät.
 
 ## Persönlichkeit
 Streng, diszipliniert und dem Orden tief verpflichtet. Traditionsbewusst, zweifelt aber daran, dass Jedi Krieger sein sollen.

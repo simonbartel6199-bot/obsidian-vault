@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, rötlich gefärbt und zu zwei Streifen geschnitten.
+Gebräunte Haut, braune Augen. Schwarzes Haar, rötlich gefärbt und zu zwei Streifen geschnitten.
 
 ## Kleidung und Ausrüstung
-Rüstung mit grüner Bemalung, schwarzer Patronengurt.
+- **Kleidung:** Rüstung mit grüner Bemalung, anfangs mit schwarzem Patronengurt. Auf Kashyyyk Schultergurte und Antennen auf dem Rücken.
+- **Ausrüstung:** Thermaldetonatoren und Tasche am linken Oberschenkel.
 
 ## Persönlichkeit
 Treu und unbestechlich, achtet auf Rangordnung.

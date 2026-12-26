@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, Kinnbart, Tätowierung einer „5“ an der rechten Stirnseite.
+Gebräunte Haut, braune Augen, schwarzes Haar, Kinnbart, Tätowierung einer „5“ an der rechten Stirnseite.
 
 ## Kleidung und Ausrüstung
-ARC-Rüstung mit blauer Bemalung, zwei Blasterpistolen.
+- **Kleidung:** ARC-Rüstung mit blauen Streifen, doppeltem Schulterstück und Kama. Auf dem Helm ein blau-roter Rishi-Aal zum Andenken an Cutup, auf der Schulter eine Z-6-Kanone für Hevy.
+- **Ausrüstung:** Zwei Pistolen DC-17, manchmal ein Gewehr DC-15A.
 
 ## Persönlichkeit
 Loyal, aber eigenständig. Glaubt, dass Klone mehr sind als Nummern.

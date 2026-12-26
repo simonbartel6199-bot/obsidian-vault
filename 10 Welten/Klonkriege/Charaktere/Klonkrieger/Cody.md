@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen, Narbe neben dem linken Auge.
+Gebräunte Haut, schwarzes Haar, braune Augen, Narbe neben dem linken Auge.
 
 ## Kleidung und Ausrüstung
-Rüstung mit gelb-orangefarbener Bemalung, Blastergewehr.
+- **Kleidung:** Rüstung mit orangefarbener Bemalung. Am Helm abnehmbarer Sonnenschutz, Lampe und Antenne. Später Phase II mit zwei grauen Streifen am Helm.
+- **Ausrüstung:** Blastergewehr, zeitweise ein Raketenrucksack.
 
 ## Persönlichkeit
 Ruhig, zuverlässig und regeltreu.

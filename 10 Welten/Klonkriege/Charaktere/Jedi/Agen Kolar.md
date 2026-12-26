@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,90 m
 
 ## Aussehen
-Dunkle Haut, schwarzes Haar, braune Augen.
+Dunkle Haut mit feinen Zeichnungen, braune Augen und langes schwarzes Haar in Strähnen. Ein Kranz kurzer Hörner über der Stirn.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit zwei Kristallen, dessen Klinge die Farbe wechseln kann.
+- **Kleidung:** Helle Tunika, darunter ein brauner Rollkragen, darüber eine weite braune Robe. Brauner Ledergürtel.
+- **Ausrüstung:** Lichtschwert mit zwei Kristallen, dessen Klinge die Farbe wechseln kann.
 
 ## Persönlichkeit
 Impulsiv, schlägt zuerst zu und fragt später.

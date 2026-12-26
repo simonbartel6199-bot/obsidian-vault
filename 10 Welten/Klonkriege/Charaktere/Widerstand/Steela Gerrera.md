@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,79 m
 
 ## Aussehen
-Dunkle Haut, schwarzes Haar, blaugrüne Augen.
+Dunkle Haut, blaugrüne Augen, schwarzes Haar in dicken Locken, hinten zusammengebunden.
 
 ## Kleidung und Ausrüstung
-Scharfschützengewehr und Pistole A140.
+- **Kleidung:** Helles Kopftuch mit Schutzbrille, hellgrünes ärmelloses Oberteil und Halstuch.
+- **Ausrüstung:** Scharfschützengewehr und Pistole A140.
 
 ## Persönlichkeit
 Entschlossen und besonnen, drängt sich nicht nach vorn.

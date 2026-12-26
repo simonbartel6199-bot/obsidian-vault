@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,89 m
 
 ## Aussehen
-Blondes Haar, graue Augen, helle Haut.
+Groß, helle Haut, graue Augen, blondes Haar.
 
 ## Kleidung und Ausrüstung
-Rot-schwarze Rüstung mit Hörnern am Helm, Jetpack, Blaster.
+- **Kleidung:** Mandalorianische Rüstung in Rot und Schwarz als Zeichen der Treue zu Maul, Hörner am Helm.
+- **Ausrüstung:** Raketenrucksack und Blaster.
 
 ## Persönlichkeit
 Brutal, ehrgeizig und Maul ergeben.

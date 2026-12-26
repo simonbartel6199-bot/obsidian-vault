@@ -28,10 +28,12 @@ tags:
 > **Lehrmeister:** [[Count Dooku (Fakten)|Count Dooku]]
 
 ## Aussehen
-Fast ganz künstlicher Körper in Knochenweiß. Nur Augen, Gehirn und einige Organe sind geblieben. Hustet oft.
+Fast ganz künstlicher Körper in Knochenweiß, über zwei Meter groß. Gesichtsplatte wie ein Totenschädel, goldgelbe Augen mit schmalen Pupillen. Nur Augen, Gehirn und einige Organe sind geblieben. Hustet oft.
 
 ## Kleidung und Ausrüstung
-Vier Lichtschwerter aus seiner Sammlung erbeuteter Waffen, dazu eine Blasterpistole. Fliegt den Jäger *Soulless One* ([[Belbullab-22]]).
+- **Kleidung:** Langer dunkelgrauer Umhang mit hohem Kragen.
+- **Ausrüstung:** Vier Lichtschwerter aus seiner Sammlung erbeuteter Waffen, dazu eine Blasterpistole.
+- **Schiff:** Jäger *Soulless One* ([[Belbullab-22]]).
 
 ## Persönlichkeit
 Brutal, stolz und voller Hass auf Jedi. Flieht, wenn es eng wird.

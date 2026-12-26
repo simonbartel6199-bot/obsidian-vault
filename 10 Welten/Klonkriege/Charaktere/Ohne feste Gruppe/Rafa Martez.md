@@ -20,10 +20,10 @@ tags:
 > **Größe:** 1,68 m
 
 ## Aussehen
-Braunes Haar, links rasiert, braune Augen, gebräunte Haut.
+Gebräunte Haut, braune Augen. Braunes, gewelltes Haar, rechts lang, links rasiert, eine beliebte Mode in den unteren Ebenen.
 
 ## Kleidung und Ausrüstung
-Mantel, den sie einem unachtsamen Kunden ihrer Wäscherei abgenommen hat.
+- **Kleidung:** Hellblauer Rollkragenpullover, graue Weste mit gelbem Saum und Anhänger um den Hals. Dazu ein Mantel, den sie einem unachtsamen Kunden ihrer Wäscherei abgenommen hat.
 
 ## Persönlichkeit
 Geschäftstüchtig und trickreich, sorgt aber für ihre Schwester.

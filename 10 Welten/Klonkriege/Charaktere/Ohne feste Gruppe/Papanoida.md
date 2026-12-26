@@ -26,7 +26,8 @@ tags:
 Blaue Haut mit gelben Tätowierungen, weißes Haar, braune Augen.
 
 ## Kleidung und Ausrüstung
-Violetter Mantel mit passendem Hut, Gehstock und verstecktes Messer.
+- **Kleidung:** Violetter Mantel mit passendem Hut, schwarzer Gürtel und schwarze Stiefel.
+- **Ausrüstung:** Gehstock und verstecktes Messer, im Kampf zwei Blasterpistolen.
 
 ## Persönlichkeit
 Schlau und entschlossen.

@@ -25,10 +25,7 @@ tags:
 > **Größe:** 3,70 m lang
 
 ## Aussehen
-Grün-braune Haut, gelbe Augen.
-
-## Kleidung und Ausrüstung
-Paläste auf [[Nal Hutta]] und Tatooine mit eigenen Wachen.
+Riesiger, massiger Körper mit faltiger Haut, oben dunkelgrün, vorn hellbraun. Bernsteingelbe Augen mit schmalen Pupillen, breiter Mund, kurze Arme.
 
 ## Persönlichkeit
 Herrisch und spielfreudig.
@@ -37,7 +34,7 @@ Herrisch und spielfreudig.
 Überzeugungskraft und Einschüchterung.
 
 ## Hintergrund
-Früher Besitzerin von Anakin und seiner Mutter, die sie beim Wetten verlor. Hält Ziro nach seiner Befreiung für den Rat gefangen.
+Früher Besitzerin von Anakin und seiner Mutter, die sie beim Wetten verlor. Hält Ziro nach seiner Befreiung für den Rat gefangen. Besitzt Paläste auf [[Nal Hutta]] und Tatooine mit eigenen Wachen.
 
 ## Beziehungen
 - [[Ziro]]: Gefangener

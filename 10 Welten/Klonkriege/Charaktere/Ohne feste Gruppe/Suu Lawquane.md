@@ -20,7 +20,10 @@ tags:
 > **Größe:** 1,85 m
 
 ## Aussehen
-Rosa Haut, blaue Augen, Tätowierungen an Armen und Lekku.
+Schlank und kräftig, rosa Haut, blaue Augen, gemusterte Tätowierungen an Armen und Lekku.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Abgetragene graue Hose, braune Stiefel und weite hellbraune Überhose. Kopf und Lekku-Ansatz sind in ein Tuch gewickelt. Später breitkrempiger Hut, graues Hemd und brauner Overall.
 
 ## Persönlichkeit
 Fürsorglich, will in Frieden leben und tut alles für ihre Familie.

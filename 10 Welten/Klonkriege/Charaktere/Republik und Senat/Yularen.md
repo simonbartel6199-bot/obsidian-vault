@@ -26,10 +26,10 @@ tags:
 > **Größe:** 1,81 m
 
 ## Aussehen
-Schnurrbart, dunkles, bald ergrauendes Haar, blaue Augen.
+Helle Haut, blaue Augen, dunkler Schnurrbart. Das dunkelbraune Haar ergraut im Lauf des Krieges.
 
 ## Kleidung und Ausrüstung
-Admiralsuniform.
+- **Kleidung:** Graue Admiralsuniform mit Stehkragen, blank geputzte schwarze Stiefel.
 
 ## Persönlichkeit
 Korrekt, erfahren und geduldig, auch mit Anakins riskanten Plänen.

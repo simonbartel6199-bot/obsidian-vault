@@ -23,7 +23,10 @@ tags:
 > **Größe:** 2,20 m
 
 ## Aussehen
-Weiße Haut mit roten Zeichnungen, glühend rote Augen auf schwarzem Grund.
+Sehr groß und schlank, kahl, weiße Haut mit roten Streifen. Glühend rote Augen auf schwarzem Grund.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Enger schwarz-roter Anzug mit gezacktem rotem Kragen, breiten Schultern und einer Brosche auf der Brust.
 
 ## Persönlichkeit
 Selbstsüchtig und manipulativ, will der Aufsicht seines Vaters entkommen.

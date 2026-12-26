@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,80 m
 
 ## Aussehen
-Langes dunkelbraunes Haar mit Stirnband, die linke Gesichtshälfte tätowiert wie ein Totenschädel.
+Gebräunte Haut, braune Augen, langes dunkelbraunes Haar. Die ganze linke Gesichtshälfte ist wie ein Totenschädel tätowiert.
 
 ## Kleidung und Ausrüstung
-Vibromesser, Pistole DC-17 und dunkle Katarn-Rüstung.
+- **Kleidung:** Dunkle, angepasste Katarn-Rüstung und rotes Stirnband mit kleinem weißem Totenkopf.
+- **Ausrüstung:** Vibromesser, Pistole DC-17 und Komlink.
 
 ## Persönlichkeit
 Wortkarg und direkt, sorgt sich um sein Team.

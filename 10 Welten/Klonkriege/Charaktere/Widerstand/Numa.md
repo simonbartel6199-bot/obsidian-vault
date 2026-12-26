@@ -24,10 +24,10 @@ tags:
 > **Größe:** 1,00 m (als Kind)
 
 ## Aussehen
-Türkisfarbene Haut, braune Augen.
+Kleines Mädchen mit türkisfarbener Haut und braunen Augen.
 
 ## Kleidung und Ausrüstung
-Braunes Kleid und Kopfbedeckung.
+- **Kleidung:** Braunes, ärmelloses Kleid, braune Kopfbedeckung und braune Schuhe.
 
 ## Persönlichkeit
 Temperamentvoll und mutig.

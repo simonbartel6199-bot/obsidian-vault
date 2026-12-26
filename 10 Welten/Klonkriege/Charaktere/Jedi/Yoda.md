@@ -23,10 +23,11 @@ tags:
 > **Schüler:** Generationen von Jedi, darunter [[Count Dooku (Fakten)|Count Dooku]]
 
 ## Aussehen
-Klein, grüne Haut, große spitze Ohren, grün-goldene Augen und wenig weißes Haar.
+Sehr klein, grüne, faltige Haut, große spitze Ohren, grün-goldene Augen und wenig weißes Haar.
 
 ## Kleidung und Ausrüstung
-Kurzes Lichtschwert mit grüner Klinge, schlichtes Gewand und Gehstock.
+- **Kleidung:** Dunkelbraune Robe, darüber ein ockerfarbener Umhang.
+- **Ausrüstung:** Kurzes Lichtschwert mit grüner Klinge und Gehstock.
 
 ## Persönlichkeit
 Weise, geduldig und demütig. Glaubt, dass in jedem Gutes steckt, und sieht jeden Klon als eigene Person.

@@ -28,7 +28,7 @@ tags:
 Weißes Haar, blaue Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Verzierter Umhang aus blauem Samt.
+- **Kleidung:** Verzierter Umhang aus blauem Samt.
 
 ## Persönlichkeit
 Wohlmeinend, aber der Bürokratie nicht gewachsen.

@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,96 m
 
 ## Aussehen
-Blaue Haut, blaue Augen, lange Hörner, gespaltene Zunge.
+Groß, blaue Haut, blaue Augen, lange Hörner, zwei dicke Kopftentakel, gespaltene Zunge.
 
 ## Kleidung und Ausrüstung
-Robe aus Seide und der Stab des Sprechers.
+- **Kleidung:** Prunkvolle Robe aus Seide.
+- **Ausrüstung:** Stab des Sprechers.
 
 ## Persönlichkeit
 Machtbewusst, streng und dem Kanzler ergeben.

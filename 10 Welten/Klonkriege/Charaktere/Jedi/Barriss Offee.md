@@ -24,10 +24,11 @@ tags:
 > **Meister:** [[Luminara Unduli]]
 
 ## Aussehen
-Gelbliche Haut mit rautenförmigen Tätowierungen, blaue Augen, braunes Haar.
+Gelbliche Haut mit schwarzen, rautenförmigen Tätowierungen, blaue Augen, braunes Haar.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge, schwarzes Gewand und dunkelblauer Umhang.
+- **Kleidung:** Schwarzes Gewand und dunkelblauer Umhang, eine Mischung aus Jedi-Kleidung und Tracht ihrer Heimat. Als Attentäterin enger schwarzer Anzug, schwarzer Umhang und der Helm von [[Asajj Ventress]].
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Klug, fleißig und pflichtbewusst. Zerbricht innerlich am Krieg.

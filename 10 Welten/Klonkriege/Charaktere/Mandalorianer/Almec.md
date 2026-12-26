@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,89 m
 
 ## Aussehen
-Groß, blondes Haar, violette Augen.
+Groß, helle Haut, blondes Haar, violette Augen.
 
 ## Kleidung und Ausrüstung
-Am Ende eine vergoldete Rüstung mit zwei Pistolen WESTAR-35.
+- **Kleidung:** Unter Maul eleganter blaugrauer Anzug mit gelben Mustern. Bei der Belagerung vergoldete mandalorianische Rüstung als Zeichen seines Ranges.
+- **Ausrüstung:** Zwei Pistolen WESTAR-35.
 
 ## Persönlichkeit
 Gewandt und berechnend. Hält sich für einen Diener des Volkes.

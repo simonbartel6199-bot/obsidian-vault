@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,80 m
 
 ## Aussehen
-Dunkle Haut mit grünlichem Schimmer, indigoblaue Augen, weiße Kopfranken.
+Dunkle Haut mit grünlichem Schimmer an Augen, Stirn und Händen, indigoblaue Augen, weiße Kopfranken.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge.
+- **Kleidung:** Weißes Hemd, weiße Hose und graue Tunika unter dunkler Robe, hohe hellbraune Stiefel. Kopfschmuck aus braunem Stoff mit feinen Ketten.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge, Mehrzweckgürtel.
 
 ## Persönlichkeit
 Konzentriert, streng und hilfsbereit.

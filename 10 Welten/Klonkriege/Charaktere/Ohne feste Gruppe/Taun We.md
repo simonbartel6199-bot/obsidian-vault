@@ -21,7 +21,10 @@ tags:
 > **Größe:** 2,13 m
 
 ## Aussehen
-Anmutig und schmal, weiße Haut, große schwarze Augen.
+Anmutig und schmal, weiße Haut, langer Hals, große schwarze Augen mit weißen Pupillen.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Anzug, der den ganzen Hals umschließt, und ein geflochtenes Band um den Kopf mit herabhängenden Enden.
 
 ## Persönlichkeit
 Sanft, stolz auf die Klone und etwas arglos.

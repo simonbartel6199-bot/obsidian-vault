@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen.
+Gebräunte Haut, braune Augen. Zunächst rasierter Kopf mit Blitzen und dem Satz „Nur ein toter Droide ist ein guter Droide“ als Tätowierung. Bei [[Anaxes]] volles schwarzes Haar.
 
 ## Kleidung und Ausrüstung
-Rüstung mit blauer Bemalung, Medipacks.
+- **Kleidung:** Rüstung mit blauer Bemalung.
+- **Ausrüstung:** Medipacks.
 
 ## Persönlichkeit
 Fürsorglich. In Gesundheitsfragen fühlt er sich ranghöher als jeder Offizier.

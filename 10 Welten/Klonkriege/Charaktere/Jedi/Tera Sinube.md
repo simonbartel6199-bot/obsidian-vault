@@ -23,7 +23,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Grün gesprenkelte Haut, weißes Haar, goldene Augen.
+Alt und gebeugt, grün gesprenkelte Haut, goldene Augen, schnabelartiger Mund. Langes weißes Haar in zwei Zöpfen.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Helle Tunika und rotbrauner Mantel, bunt gemusterte Bänder in den Haaren.
+- **Ausrüstung:** Gehstock.
 
 ## Fähigkeiten und Kampfstil
 Findiger Ermittler, trotz seines Alters ein guter Schwertkämpfer.

@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,98 bis 2,10 m (Quellen uneinig)
 
 ## Aussehen
-Riesig, kahl, linke Gesichtshälfte vernarbt, linkes Auge weiß.
+Riesig und breit, gebräunte Haut, kahl. Linke Gesichtshälfte vernarbt, linkes Auge weiß, rechtes braun.
 
 ## Kleidung und Ausrüstung
-Verstärkte Katarn-Rüstung, Sprengstoff, Vibromesser.
+- **Kleidung:** Verstärkte Katarn-Rüstung mit eigenem Helm.
+- **Ausrüstung:** Sprengstoff und Vibromesser.
 
 ## Persönlichkeit
 Laut, fröhlich und gutmütig. Liebt Explosionen.

@@ -22,10 +22,10 @@ tags:
 > **Heimat:** [[Kamino]]
 
 ## Aussehen
-Blondes Haar, braune Augen, gebräunte Haut.
+Kind mit blondem Haar, braunen Augen und gebräunter Haut.
 
 ## Kleidung und Ausrüstung
-Weiße Tunika mit rot-blauen Ärmeln, Stirnschmuck nach Art der Kaminoaner.
+- **Kleidung:** Weiße Tunika mit rot-blauen Ärmeln, schwarze Hose und Stiefel. Stirnschmuck nach Art der Kaminoaner.
 
 ## Persönlichkeit
 Neugierig, wach und eigenständig.

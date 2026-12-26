@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen, ein gelber Streifen auf jeder Wange.
+Gebräunte Haut, schwarzes Haar, braune Augen, ein gelber Streifen auf jeder Wange.
 
 ## Kleidung und Ausrüstung
-Rüstung mit gelber Bemalung.
+- **Kleidung:** Rüstung mit gelber Bemalung, Schulterstück links und ein Kama aus blitzfestem Stoff.
+- **Ausrüstung:** Zwei Pistolen DC-17, einklappbares Fernglas und starke Antenne am Helm.
 
 ## Persönlichkeit
 Verlässlich, stellt den Auftrag über alles.

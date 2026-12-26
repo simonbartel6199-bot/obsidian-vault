@@ -28,10 +28,12 @@ tags:
 > **Lehrmeister:** [[Mina Bonteri]], [[Onaconda Farr]]
 
 ## Aussehen
-Braune Haare und Augen, helle Haut.
+Braunes Haar, braune Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Blasterpistole ELG-3A, prächtige und oft praktische Kleidung, silberne [[Nubische Jacht Typ H]].
+- **Kleidung:** Große Garderobe aus eleganten, reich verzierten Kleidern und Roben. Auf gefährlichen Missionen Kampfkleidung oder eine Verkleidung.
+- **Ausrüstung:** Blasterpistole ELG-3A.
+- **Schiff:** silberne [[Nubische Jacht Typ H]].
 
 ## Persönlichkeit
 Mitfühlend, mutig und standhaft. Glaubt an Demokratie und Frieden.

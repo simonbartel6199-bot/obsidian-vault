@@ -25,7 +25,11 @@ tags:
 > **Größe:** 1,85 m
 
 ## Aussehen
-Braune Haut, schwarzes Haar, braune Augen. Hat das linke Auge verloren.
+Groß, braune Haut, kurzes schwarzes Haar, braune Augen. Über dem verlorenen linken Auge trägt er eine Augenklappe.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Dunkelblaue Uniform, darüber eine weinrote Lederweste mit breiten Schultern. Passende Schirmmütze und Armschützer.
+- **Ausrüstung:** Blasterpistole am Gürtel.
 
 ## Persönlichkeit
 Pflichtbewusst und Padmé völlig ergeben. Achtet die Jedi.

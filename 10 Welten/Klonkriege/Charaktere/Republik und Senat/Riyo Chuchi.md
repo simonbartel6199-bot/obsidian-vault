@@ -26,7 +26,7 @@ tags:
 Blaue Haut mit gelben Tätowierungen, zartviolettes Haar, goldene Augen.
 
 ## Kleidung und Ausrüstung
-Traditioneller goldener Kopfschmuck und Gewänder ihrer Heimat.
+- **Kleidung:** Goldener Kopfschmuck ihrer Heimat, der das Haar seitlich bauscht. Dunkelblauer Mantel und Hose, auf [[Orto Plutonia]] dazu weißer Poncho mit blauen Zeichen und hellblauer Schal. Später weinrote Tunika mit Goldsaum, hellblaue Hose und hohe schwarze Stiefel.
 
 ## Persönlichkeit
 Anfangs schüchtern, dann entschlossen und gerecht.

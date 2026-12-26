@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,53 m
 
 ## Aussehen
-Braunes Fell, braune Augen.
+Kleiner Wookiee mit braunem Fell, hellerem Bart und braunen Augen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge und Griff aus Holz.
+- **Kleidung:** Schärpe um die Hüfte mit Gürtel, dazu ein Schultergurt.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge und Griff aus Holz.
 
 ## Persönlichkeit
 Temperamentvoll und ungeduldig, lernt aber, sich Zeit zu nehmen.

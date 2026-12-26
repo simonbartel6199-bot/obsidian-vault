@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen.
+Gebräunte Haut, schwarzes Haar, braune Augen.
 
 ## Kleidung und Ausrüstung
-Rüstung Phase II.
+- **Kleidung:** Rüstung mit den blauen Zeichen der 501. Legion, auf dem Helm zunächst ein weißer Pfeil. Als Commander dazu ein schwarz-blaues Schulterstück, Patronengurte und ein schwarzer Kama.
+- **Ausrüstung:** Zwei Pistolen DC-17 in Holstern, Thermaldetonator am Gürtel.
 
 ## Persönlichkeit
 Gehorcht ohne Fragen.

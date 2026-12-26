@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,87 m
 
 ## Aussehen
-Gebräunte Haut mit Tätowierungen, schwarzes Haar, braune Augen.
+Gebräunte Haut mit Tätowierungen im Gesicht, schwarzes Haar, braune Augen, Hörner.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge.
+- **Kleidung:** Jedi-Robe.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge.
 
 ## Hintergrund
 Wird 21 VSY von Grievous gefangen und als Köder benutzt, dann bei [[Saleucami]] befreit.

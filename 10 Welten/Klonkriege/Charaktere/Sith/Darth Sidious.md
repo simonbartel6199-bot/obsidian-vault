@@ -30,10 +30,11 @@ tags:
 > **Schüler:** [[Darth Maul]], [[Count Dooku (Fakten)|Count Dooku]], [[Anakin Skywalker]]
 
 ## Aussehen
-Als Kanzler ein älterer Herr mit weißem Haar und blauen Augen. Als Sith liegt sein Gesicht im Schatten einer Kapuze.
+Als Kanzler ein schlanker älterer Herr mit schmalem Gesicht, markanter Nase, gewelltem weißem Haar und blauen Augen. Nach dem Kampf mit [[Mace Windu]] ist sein Gesicht entstellt: totenblass, voller Falten, mit gelben Augen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit roter Klinge, gut versteckt. Prächtige Kanzlerroben, als Sith ein schwarzer Umhang.
+- **Kleidung:** Als Kanzler prächtige Roben mit Samtüberwurf, zu Kriegsbeginn in Gold, am Ende in dunklem Purpur. Als Sith ein schwarzer Umhang, dessen Kapuze das Gesicht verdeckt.
+- **Ausrüstung:** Lichtschwert mit roter Klinge, gut versteckt.
 
 ## Persönlichkeit
 Nach außen bescheiden und väterlich, in Wahrheit machtgierig, geduldig und grausam. Passt Pläne sofort an.

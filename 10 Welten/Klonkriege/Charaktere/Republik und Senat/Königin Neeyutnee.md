@@ -25,7 +25,10 @@ tags:
 > **Größe:** 1,69 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen, helle Haut mit der Schminke der Königinnen.
+Braune Augen, weiß geschminktes Gesicht mit rotem Zeichen auf der Stirn und roten Dreiecken auf den Wangen. Das schwarze Haar steht in zwei langen Spitzen zur Seite ab.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Dunkles Gewand mit hohem Kragen und rotem Saum. Großer Kopfschmuck mit rotem Edelstein, rote Perlenketten im Haar.
 
 ## Persönlichkeit
 Freundlich, verabscheut den Krieg.

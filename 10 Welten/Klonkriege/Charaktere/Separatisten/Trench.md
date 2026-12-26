@@ -26,10 +26,12 @@ tags:
 > **Größe:** 1,89 m
 
 ## Aussehen
-Spinnenartig, braunes Fell, sechs Arme, rote Augen. Später ist die linke Seite künstlich.
+Spinnenartig, ungewöhnlich groß für sein Volk, graue Haut, braunes Fell, sechs Arme, sechs rote Augen. Nach [[Christophsis]] sind die linke Kopfhälfte und alle drei linken Arme künstlich.
 
 ## Kleidung und Ausrüstung
-Kommandostab, Schlachtschiffe *Invincible* und *Invulnerable*.
+- **Kleidung:** Dunkles Gewand mit goldenen Kanten und breitem, verziertem Kragen.
+- **Ausrüstung:** Kommandostab, der Stromstöße austeilt, und ein Elektronetz in einem künstlichen Arm.
+- **Schiff:** Schlachtschiffe *Invincible* und *Invulnerable*.
 
 ## Persönlichkeit
 Ruhig, hochmütig und angriffslustig. Genießt die Angst seiner Gegner.

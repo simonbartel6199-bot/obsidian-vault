@@ -26,16 +26,16 @@ tags:
 > **Größe:** 3,90 m lang
 
 ## Aussehen
-Violette Haut mit leuchtender Bemalung und gelben Tätowierungen, grüne Augen, Federhut und Ringe.
+Violette Haut mit gelben Tätowierungen, darunter eine Sonne auf dem Bauch. Bemalt sich mit Farbe, die im Dunkeln leuchtet. Grüne Augen.
 
 ## Kleidung und Ausrüstung
-Droiden als Leibwächter.
+- **Kleidung:** Federhut und mehrere Ringe an den Fingern.
 
 ## Persönlichkeit
 Eitel, gierig und feige. Spricht Basic mit hoher Stimme.
 
 ## Fähigkeiten und Kampfstil
-Überreden und Einschüchtern.
+Überreden und Einschüchtern. Lässt sich von Droiden bewachen.
 
 ## Hintergrund
 Hilft Dooku bei der Entführung von Jabbas Sohn und kommt ins Gefängnis. Cad Bane befreit ihn, weil der Rat seine geheimen Aufzeichnungen fürchtet. Wird auf [[Teth]] von seiner Geliebten Sy Snootles erschossen.

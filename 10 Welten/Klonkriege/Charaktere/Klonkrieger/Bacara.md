@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Aussehen wie die übrigen Klone.
+Gebräunte Haut, Gesicht wie alle Klone.
 
 ## Kleidung und Ausrüstung
-Auffällig umgebaute Rüstung Phase II.
+- **Kleidung:** Umgebaute Rüstung Phase II für große Kälte: beheizte Luftfilter am Helm, Heizung auf dem Rücken, geheizter Anzug darunter. Kastanienbraunes Schulterstück rechts und Kama.
+- **Ausrüstung:** Funkantenne am Helm. Im Gürtel Verpflegung, Munition und Granaten.
 
 ## Persönlichkeit
 Einzelgänger, sehr streng und militärisch.

@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,80 m
 
 ## Aussehen
-Gebräunte Haut, schwarzes Haar, braune Augen.
+Gebräunte Haut, braune Augen. Schwarzes Haar, oben zum Knoten gebunden, mit langen Strähnen vor den Ohren.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge.
+- **Kleidung:** Braunes Gewand mit Stehkragen, breiter Gürtel und lederne Armschützer.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Von düsteren Visionen gequält, aber entschlossen, das Schlimmste zu verhindern.

@@ -25,16 +25,17 @@ tags:
 > **Größe:** 1,90 m
 
 ## Aussehen
-Orangefarbene Haut, orangefarbene Augen, zwei Lekku.
+Groß und schlank, orangefarbene Haut mit dunklen Mustern an Kopf und Lekku, orangefarbene Augen, zwei Lekku.
 
 ## Kleidung und Ausrüstung
-Blaster, reitet auf Blurrgs.
+- **Kleidung:** Dunkelbraune Kampfkleidung mit gepolsterten Schultern und breitem Gürtel.
+- **Ausrüstung:** Blaster.
 
 ## Persönlichkeit
 Leidenschaftlich, stolz und misstrauisch gegenüber jeder Besatzung.
 
 ## Fähigkeiten und Kampfstil
-Mitreißender Redner und guter Anführer.
+Mitreißender Redner und guter Anführer. Reitet auf Blurrgs in den Kampf.
 
 ## Hintergrund
 Kämpft gegen die Besatzung durch die Separatisten und befreit mit Mace Windu die Hauptstadt.

@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,85 m
 
 ## Aussehen
-Rotbraunes Haar, goldene Augen, pelzige spitze Ohren.
+Gebräunte Haut, goldene Augen, rotbraunes Haar und große, pelzige, spitze Ohren.
 
 ## Kleidung und Ausrüstung
-Elektropeitsche, prächtige Gewänder.
+- **Kleidung:** Dunkelgrünes Kleid mit breitem goldenem Schulterkragen, goldene Halsringe, Krone mit drei Zacken und Ohrschmuck.
+- **Ausrüstung:** Elektropeitsche.
 
 ## Persönlichkeit
 Stolz, verführerisch und grausam.

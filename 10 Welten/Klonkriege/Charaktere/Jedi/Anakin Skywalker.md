@@ -30,10 +30,11 @@ tags:
 > **Schüler:** [[Ahsoka Tano]]
 
 ## Aussehen
-Dunkelblondes, längeres Haar, blaue Augen, Narbe am rechten Auge. Der rechte Unterarm ist künstlich.
+Muskulös, dunkelblondes, längeres Haar, blaue Augen, Narbe am rechten Auge. Der rechte Unterarm ist künstlich.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge, dunkles Jedi-Gewand, schwarzer Handschuh an der rechten Hand.
+- **Kleidung:** Zu Kriegsbeginn dunkle Rüstungsteile an Hals und Schultern über rotbraunen und blauen Gewändern. Später schwarz-braune Jedi-Robe. Über der künstlichen Hand ein schwarzer Handschuh.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Mutig, treu und leidenschaftlich, aber ungeduldig und stolz. Größte Schwäche ist die Angst, geliebte Menschen zu verlieren.

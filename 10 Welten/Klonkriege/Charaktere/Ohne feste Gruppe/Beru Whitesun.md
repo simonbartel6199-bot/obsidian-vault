@@ -25,7 +25,7 @@ tags:
 Blondes, später braunes Haar, blaue Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Leichte Gewänder in Braun- und Blautönen.
+- **Kleidung:** Leichte Gewänder in Braun- und Blautönen.
 
 ## Persönlichkeit
 Warmherzig und liebevoll.

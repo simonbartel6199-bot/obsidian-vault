@@ -25,10 +25,11 @@ tags:
 > **Meister:** [[Yoda]]
 
 ## Aussehen
-Hoher, kegelförmiger Schädel, weißes Haar und Bart, gelbe Augen.
+Hoher, kegelförmiger Schädel, weißes Haar und langer weißer Bart, gelbe Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge.
+- **Kleidung:** Schlichte braune Jedi-Robe.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Logisch, überlegt und mutig. Andere Meister fragen ihn oft um Rat.

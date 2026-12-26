@@ -23,10 +23,10 @@ tags:
 > **Größe:** 1,80 m
 
 ## Aussehen
-Lachsfarbene Haut, gelb-orangefarbene Augen.
+Lachsfarbene Haut, hoher Kopf, große gelb-orangefarbene Augen an den Seiten, Schwimmhäute.
 
 ## Kleidung und Ausrüstung
-Kampfstab.
+- **Ausrüstung:** Kampfstab.
 
 ## Persönlichkeit
 Pflichtbewusst, steht fest zu seinem Prinzen.

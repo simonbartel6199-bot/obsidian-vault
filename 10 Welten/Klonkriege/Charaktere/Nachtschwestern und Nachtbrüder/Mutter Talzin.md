@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,98 m
 
 ## Aussehen
-Weiße Haut mit schwarzen Zeichnungen, silberne Augen auf schwarzem Grund, sehr groß.
+Sehr groß, weiße Haut mit schwarzen Zeichnungen, silberne Augen auf schwarzem Grund.
 
 ## Kleidung und Ausrüstung
-Schwert aus grünem Ichor, weites, prächtiges rotes Gewand.
+- **Kleidung:** Weites, prächtiges rotes Gewand.
+- **Ausrüstung:** Schwert aus grünem Ichor.
 
 ## Persönlichkeit
 Berechnend und geduldig. Verfolgt hinter jeder Abmachung eigene Ziele.

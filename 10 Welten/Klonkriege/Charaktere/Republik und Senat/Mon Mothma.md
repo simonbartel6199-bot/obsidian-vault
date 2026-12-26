@@ -27,7 +27,7 @@ tags:
 Rotbraunes Haar, blaugrüne Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Weiße Tunika mit Überwurf.
+- **Kleidung:** Weiße Tunika mit Überwurf im Stil ihrer Heimat Chandrila.
 
 ## Persönlichkeit
 Ruhig, klug und prinzipientreu.

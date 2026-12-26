@@ -26,10 +26,11 @@ tags:
 > **Meister:** [[Count Dooku (Fakten)|Count Dooku]], [[Darth Maul]]
 
 ## Aussehen
-Gelbe Haut mit braunen Tätowierungen, Hörner, riesig und muskulös. Verliert den linken Arm.
+Riesig und muskulös, gelbe Haut mit braunen Tätowierungen, lange Hörner. Die graugrünen Augen werden durch die dunkle Seite gelb. Verliert den linken Arm und trägt danach einen künstlichen.
 
 ## Kleidung und Ausrüstung
-Verzauberter Speer von Talzin, später ein rotes Doppellichtschwert, dazu eine schwere Rüstung.
+- **Kleidung:** Als Nachtbruder einfache Lumpen. Nach der Verwandlung schwere, dunkle Rüstung mit breiten Schulterplatten, die Blasterfeuer und Säure standhält.
+- **Ausrüstung:** Verzauberter Speer von Talzin, später ein rotes Doppellichtschwert.
 
 ## Persönlichkeit
 Ursprünglich fürsorglich und selbstlos. Nach der Verwandlung voller Wut, seinem Bruder aber treu.

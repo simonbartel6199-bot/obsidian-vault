@@ -28,7 +28,8 @@ tags:
 Dunkelblondes langes Haar, blaue Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge.
+- **Kleidung:** Klassische Jedi-Robe und Stiefel, zeitweise Schützer an Armen und Händen.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge.
 
 ## Persönlichkeit
 Gefasst und entschlossen.

@@ -23,10 +23,11 @@ tags:
 > **Größe:** 2,13 m
 
 ## Aussehen
-Groß und schlank, weiße Haut, große schwarze Augen.
+Groß und schlank, weiße Haut, langer Hals, große schwarze Augen mit weißen Pupillen.
 
 ## Kleidung und Ausrüstung
-Medizinische Geräte und Datapad.
+- **Kleidung:** Ovaler grauer Stirnschmuck, an Bändern um den Kopf gebunden.
+- **Ausrüstung:** Medizinische Geräte und Datapad.
 
 ## Persönlichkeit
 Pflichtbewusst gegenüber Patienten, bei Geheimnissen unerbittlich.

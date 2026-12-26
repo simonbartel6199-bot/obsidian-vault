@@ -25,10 +25,10 @@ tags:
 > **Schüler:** [[Padmé Amidala]]
 
 ## Aussehen
-Schlank, kurzes braunes Haar mit grauen Strähnen, graue Augen.
+Schlank, helle Haut, graue Augen, kurzes braunes Haar mit grauen Strähnen. Verschlungene Tätowierungen an Hals und Armen.
 
 ## Kleidung und Ausrüstung
-Elegantes Kleid ihrer Heimat.
+- **Kleidung:** Elegantes graublaues Kleid ihrer Heimat mit breitem Schulterkragen, Schmuckspangen und Ohrringen.
 
 ## Persönlichkeit
 Warmherzig, unabhängig und friedliebend.

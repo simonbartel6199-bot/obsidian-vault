@@ -23,7 +23,10 @@ tags:
 > **Größe:** 1,96 m
 
 ## Aussehen
-Orange-weiße Haut, lange Ohrlappen, Augen auf Stielen.
+Groß und schlaksig, orange-weiße Haut, lange Ohrlappen, gelbe Augen auf Stielen, breiter Schnabel.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Als Abgeordneter dunkelrote Robe mit breitem, gemustertem Kragen.
 
 ## Persönlichkeit
 Tollpatschig und herzlich, aber treu und im richtigen Moment mutig.

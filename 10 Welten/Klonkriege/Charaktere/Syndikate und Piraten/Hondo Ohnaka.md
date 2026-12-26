@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,85 m
 
 ## Aussehen
-Braune ledrige Haut, schwarze Zöpfe, Schutzbrille und Helm.
+Braune, ledrige und zerfurchte Haut, braune Augen, kleine Hörner am Kiefer. Lange schwarze Zöpfe mit Bändern, unter Piraten hohe Mode.
 
 ## Kleidung und Ausrüstung
-Blasterpistole, Säbel oder Elektrostab, langer roter Mantel.
+- **Kleidung:** Langer roter Mantel mit breitem, gestreiftem blaugrünem Kragen, helle Weste, Schutzbrille und verzierter Helm.
+- **Ausrüstung:** Blasterpistole, Säbel oder Elektrostab.
 
 ## Persönlichkeit
 Selbstbezogen, gierig und immer auf das beste Geschäft aus. Lässt sich trotzdem manchmal bei seiner Ehre packen.

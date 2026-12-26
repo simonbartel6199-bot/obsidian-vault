@@ -25,10 +25,11 @@ tags:
 > **Größe:** 2,32 m
 
 ## Aussehen
-Riesig, dunkelbraunes Fell, blaue Augen.
+Riesig, dunkelbraunes Fell mit langen, von Silberringen gehaltenen Zöpfen, blaue Augen.
 
 ## Kleidung und Ausrüstung
-Rüstung an Schultern und Brust, langes Kashyyyk-Gewehr.
+- **Kleidung:** Verzierte Rüstungsplatten an den Schultern, Brustgurt und Gürtel.
+- **Ausrüstung:** Langes Kashyyyk-Gewehr.
 
 ## Persönlichkeit
 Treu und voller Vertrauen zu seinen Kriegern und Verbündeten.

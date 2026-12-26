@@ -26,16 +26,17 @@ tags:
 > **Größe:** 2,21 m
 
 ## Aussehen
-Haiähnlich, blau-weiße Haut, schwarze Augen, scharfe Zähne.
+Sehr groß, Kopf eines Hais, blau-weiße Haut, schwarze Augen, scharfe Zähne, Hände mit Krallen und Schwimmhäuten.
 
 ## Kleidung und Ausrüstung
-Explosive Messer, vor allem aber sein Gebiss.
+- **Kleidung:** Eng anliegender blau-weißer Anzug mit Brustpanzer und dem Zeichen der Separatisten.
+- **Ausrüstung:** Explosive Messer.
 
 ## Persönlichkeit
 Grausam und ehrgeizig.
 
 ## Fähigkeiten und Kampfstil
-Tödlicher Kämpfer unter Wasser.
+Tödlicher Kämpfer unter Wasser. Sein Gebiss ist seine gefährlichste Waffe.
 
 ## Hintergrund
 Lässt den König von [[Mon Cala]] ermorden und hetzt die Quarren auf. Wird am Ende vom jungen Prinzen getötet.

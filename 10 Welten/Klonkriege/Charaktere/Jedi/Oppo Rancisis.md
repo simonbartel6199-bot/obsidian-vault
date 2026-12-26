@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,38 m
 
 ## Aussehen
-Schlangenkörper, vier Arme, weißes Haar, blaue Augen, gelbgrüne Haut.
+Schlangenkörper, vier Arme, gelbgrüne Haut, blaue Augen. Dichtes weißes Haar und langer Bart.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge, braunes Gewand.
+- **Kleidung:** Braune Jedi-Robe.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge.
 
 ## Persönlichkeit
 Bedächtig, einer der Weisesten im Rat.

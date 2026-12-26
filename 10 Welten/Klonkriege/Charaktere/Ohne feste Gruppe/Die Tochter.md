@@ -23,7 +23,10 @@ tags:
 > **Größe:** 2,13 m
 
 ## Aussehen
-Blasse Haut, grünes Haar, grüne Augen. Leuchtet von innen.
+Groß und schlank, blasse Haut, grüne Augen, sehr langes, volles grünes Haar. Leuchtet von innen.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Enges weiß-goldenes Gewand mit tiefem Ausschnitt, hohem Kragen und weiten Schultern. Goldener Kopfschmuck mit Ohrgehängen.
 
 ## Persönlichkeit
 Selbstlos, mitfühlend und bescheiden.

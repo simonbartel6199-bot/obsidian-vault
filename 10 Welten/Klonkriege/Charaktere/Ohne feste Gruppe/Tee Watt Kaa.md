@@ -20,7 +20,10 @@ tags:
 > **Größe:** 1,03 m
 
 ## Aussehen
-Klein, weißes Haar, braune Augen, mit Wachs versteifter Bart.
+Klein, mit weißem Fell und dunkelgrauem Gesicht, braune Augen, geringelter Schwanz. Breiter weißer Bart, mit Wachs versteift.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Ockergelber, ausgefranster Mantel über brauner Tunika mit Gürtel, Kette mit Anhängern und Sandalen.
 
 ## Persönlichkeit
 Strenger Pazifist. Hilft Notleidenden, lehnt aber jeden Kampf ab, auch zur Verteidigung.

@@ -24,10 +24,10 @@ tags:
 > **Lehrmeister:** [[Rex]], [[Anakin Skywalker]]
 
 ## Aussehen
-Dunkle Haut, schwarzes Haar mit orangefarbenem Streifen.
+Groß und kräftig, dunkle Haut, schwarzes Haar mit orangefarbenem Streifen.
 
 ## Kleidung und Ausrüstung
-Pistole A140, Scharfschützengewehr und Karabiner.
+- **Ausrüstung:** Pistole A140, Scharfschützengewehr, Karabiner und Nachtsichtbrille.
 
 ## Persönlichkeit
 Mutig und mitreißend, aber aggressiver als seine Mitstreiter.

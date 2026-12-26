@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,98 m
 
 ## Aussehen
-Grüne Haut, verborgen in einem schweren Druckanzug.
+Groß, grüne Haut mit Wülsten auf dem Kopf, schwarze Augen. Das Gesicht steckt hinter Metallmaske und runden Augengläsern.
 
 ## Kleidung und Ausrüstung
-Druckanzug mit Stimmgerät. Ohne ihn überlebt er außerhalb seiner Heimat nicht.
+- **Kleidung:** Schwerer metallener Druckanzug mit Schläuchen und Reglern auf der Brust. Ohne ihn überlebt er außerhalb seiner Heimat nicht.
+- **Ausrüstung:** Stimmgerät im Anzug.
 
 ## Persönlichkeit
 Streng, erfinderisch und habgierig.

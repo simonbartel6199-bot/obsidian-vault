@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,99 m
 
 ## Aussehen
-Grüne Haut, orangefarbene Augen, breiter Metallhut.
+Sehr groß und drahtig, grüne Haut, orangefarbene Augen.
 
 ## Kleidung und Ausrüstung
-Bogenspanner. Der Hut dient als Schild, Wurfscheibe und Schlitten.
+- **Kleidung:** Breiter runder Metallhut, Atemmaske, Brustplatte, fingerlose Handschuhe und Armschiene rechts. Langer roter Kampfrock mit goldenen Zeichen.
+- **Ausrüstung:** Faltbarer Bogenspanner und Patronengurt. Der Hut dient als Schild, Wurfscheibe und Schlitten.
 
 ## Persönlichkeit
 Still, diszipliniert und meist gnadenlos. Spricht nur seine eigene Sprache.

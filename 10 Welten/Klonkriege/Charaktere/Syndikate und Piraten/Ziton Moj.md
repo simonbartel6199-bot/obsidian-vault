@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,95 m
 
 ## Aussehen
-Grüne Haut, schwarzes Haar, gelbe Augen.
+Groß und kräftig, grüne Haut mit Schuppenmuster an Stirn und Wangen, gelbe Augen. Schwarzes Haar als langer Pferdeschwanz, dazu ein schmaler Kinnbart.
 
 ## Kleidung und Ausrüstung
-Doppelblaster BH-4.
+- **Kleidung:** Graue Weste mit goldenen Besätzen und breiten Schultern über violetten Ärmeln, goldene Armschienen, Ringe.
+- **Ausrüstung:** Doppelblaster BH-4.
 
 ## Persönlichkeit
 Rauflustig, aber klug genug, aussichtslose Kämpfe zu meiden.

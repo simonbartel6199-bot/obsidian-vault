@@ -23,7 +23,9 @@ tags:
 Dunkelbraunes Haar, blaue Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Rotes Swoop-Bike Zephyr-G.
+- **Kleidung:** Grobe Kleidung aus Anchorhead, ein einfacher Mantel gegen die kalten Wüstenabende.
+- **Ausrüstung:** Werkzeugtasche.
+- **Fahrzeug:** rotes Swoop-Bike Zephyr-G.
 
 ## Persönlichkeit
 Praktisch, fleißig und streng.

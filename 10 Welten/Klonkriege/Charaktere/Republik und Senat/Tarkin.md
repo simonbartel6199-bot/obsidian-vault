@@ -26,10 +26,10 @@ tags:
 > **Größe:** 1,85 m
 
 ## Aussehen
-Hager, eingefallene Wangen, rotbraunes Haar, graublaue Augen.
+Groß und hager, eingefallene Wangen, rotbraunes Haar, graublaue Augen.
 
 ## Kleidung und Ausrüstung
-Offiziersuniform.
+- **Kleidung:** Uniform der Republik mit Rangabzeichen aus roten und blauen Feldern.
 
 ## Persönlichkeit
 Eiskalt, diszipliniert und überzeugt, dass nur Stärke Ordnung schafft.

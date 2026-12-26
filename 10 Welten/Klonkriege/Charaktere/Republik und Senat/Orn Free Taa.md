@@ -23,10 +23,10 @@ tags:
 > **Größe:** 1,84 m
 
 ## Aussehen
-Sehr beleibt, blaue Haut, gelbe Augen, vier Lekku.
+Sehr beleibt mit fünf Kinnen, blaue Haut, gelbe Augen, vier Lekku.
 
 ## Kleidung und Ausrüstung
-Kostbare Roben.
+- **Kleidung:** Kostbare braune Roben mit Schärpe, breitem Kragen und Fransenbesatz.
 
 ## Persönlichkeit
 Jovial nach außen, bequem und auf eigenen Reichtum bedacht.

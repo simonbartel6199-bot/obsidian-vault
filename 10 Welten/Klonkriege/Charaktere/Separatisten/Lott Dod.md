@@ -22,10 +22,10 @@ tags:
 > **Größe:** 1,90 m
 
 ## Aussehen
-Grüne Haut, rote Augen.
+Groß, grüne Haut, rote Augen, keine Nase.
 
 ## Kleidung und Ausrüstung
-Kostbare Amtskleidung mit hohem blauem Hut.
+- **Kleidung:** Dunkle, kostbare Robe mit dem Überwurf des obersten Vertreters. Hoher tiefblauer Hut mit pfeilförmiger Spitze.
 
 ## Persönlichkeit
 Aalglatt und bestechlich.

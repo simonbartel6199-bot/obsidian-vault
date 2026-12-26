@@ -26,16 +26,16 @@ tags:
 > **Größe:** 2,11 m
 
 ## Aussehen
-Beleibt, graue Haut, rote Augen.
+Groß und sehr beleibt, graue Haut, rot-orangefarbene Augen, schlaffe Wangen.
 
 ## Kleidung und Ausrüstung
-Der Entlauber, eine Waffe, die alles Leben zerstört und Droiden verschont.
+- **Kleidung:** Violettes Gewand mit grün gerippten Einsätzen und langem dunklem Mantel. Hoher dunkler Hut mit dem Zeichen der Separatisten.
 
 ## Persönlichkeit
 Ehrgeizig, eitel und skrupellos.
 
 ## Fähigkeiten und Kampfstil
-Waffenentwicklung.
+Waffenentwicklung. Hat den Entlauber gebaut, der alles Leben zerstört und Droiden verschont.
 
 ## Hintergrund
 Testet seine Waffe auf [[Maridun]] an einem Dorf der Lurmen. Wird dort von den Jedi gestoppt und gefangen.

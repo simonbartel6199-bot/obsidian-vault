@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,85 m
 
 ## Aussehen
-Blaue Haut, rote Augen, breitkrempiger Hut, Atemschläuche an den Wangen.
+Schlank, blaue Haut, rote Augen, schmale Lippen und spitze Zähne. Atemschläuche an den Wangen und eine Metallplatte am Kopf.
 
 ## Kleidung und Ausrüstung
-Zwei Blasterpistolen LL-30, Raketenstiefel und Armgeräte.
+- **Kleidung:** Breitkrempiger brauner Hut, langer brauner Mantel über einem Anzug mit hohem Kragen.
+- **Ausrüstung:** Zwei Blasterpistolen LL-30, Raketenstiefel mit Magneten. In den Armschienen Flammenwerfer, Fernsteuerung und Funk, in den Handschuhen Betäuber.
 
 ## Persönlichkeit
 Kalt und grausam. Die Absichten seiner Auftraggeber kümmern ihn nicht.

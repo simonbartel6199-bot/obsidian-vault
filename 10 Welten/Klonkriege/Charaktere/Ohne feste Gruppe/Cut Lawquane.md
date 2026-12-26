@@ -20,10 +20,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Rotbraunes Haar zum Pferdeschwanz gebunden, braune Augen, breite Schultern.
+Durchtrainiert mit breiten Schultern, braune Augen, Gesicht wie alle Klone. Rotbraunes Haar zum Pferdeschwanz gebunden.
 
 ## Kleidung und Ausrüstung
-Dunkelgrüne Tunika und weite Hose.
+- **Kleidung:** Dunkelgrüne Tunika mit braunen Besätzen über hellgrünem Hemd, weite beigefarbene Hose und Schärpe. Fingerlose Handschuhe und hellbraune Stiefel.
+- **Ausrüstung:** Gürtel mit großen Taschen.
 
 ## Persönlichkeit
 Von der Armee enttäuscht, seiner Familie treu.

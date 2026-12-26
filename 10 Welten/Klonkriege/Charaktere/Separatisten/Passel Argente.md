@@ -27,10 +27,10 @@ tags:
 > **Größe:** 1,86 m
 
 ## Aussehen
-Grüne Haut, spiralförmiges Horn, blassgrüne Augen.
+Grüne Haut, blassgrüne Augen, großes spiralförmiges Horn auf dem Kopf.
 
 ## Kleidung und Ausrüstung
-Braune Robe mit Kapuze und Brosche.
+- **Kleidung:** Braune Robe mit gehäkelter Kapuze und Brosche.
 
 ## Fähigkeiten und Kampfstil
 Erfahren in Politik und Handel.

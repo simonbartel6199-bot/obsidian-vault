@@ -23,10 +23,11 @@ tags:
 > **Größe:** 1,87 m
 
 ## Aussehen
-Kräftig, helle Haut, Turban um den Kopf.
+Kräftig, helle Haut, blaue Augen, braunes Haar, markante Nase.
 
 ## Kleidung und Ausrüstung
-Plattenrüstung, Blaster und Haftsprengsätze.
+- **Kleidung:** Braune Plattenrüstung mit verzierten roten Schulterstücken, Handschuhe. Um Kopf und Hals ein heller, gemusterter Turban.
+- **Ausrüstung:** Blaster, Haftsprengsätze und Rückentornister.
 
 ## Persönlichkeit
 Brutal und angriffslustig.

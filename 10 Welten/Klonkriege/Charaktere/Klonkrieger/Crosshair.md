@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,93 m
 
 ## Aussehen
-Groß und hager, silbergraues Haar, Fadenkreuz-Tätowierung um das rechte Auge.
+Größer und hagerer als seine Brüder, gebräunte Haut, braune Augen, silbergraues Haar. Fadenkreuz-Tätowierung um das rechte Auge.
 
 ## Kleidung und Ausrüstung
-Scharfschützengewehr 773 Firepuncher, dazu eine Pistole DC-17.
+- **Kleidung:** Angepasste Katarn-Rüstung. Am Visier ist rechts eine Aussparung für das Zielfernrohr.
+- **Ausrüstung:** Scharfschützengewehr 773 Firepuncher, dazu eine Pistole DC-17.
 
 ## Persönlichkeit
 Kühl, überheblich, hält wenig von normalen Klonen.

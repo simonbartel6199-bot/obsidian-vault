@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,88 m
 
 ## Aussehen
-Orangefarbene Haut, das Gesicht hinter Atemmaske und Schutzbrille verborgen.
+Orangefarbene Haut, das Gesicht hinter Atemmaske und Schutzbrille verborgen. Drei Finger und ein Daumen an jeder Hand.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge. Die Maske braucht er, weil Sauerstoff für Kel Dor giftig ist.
+- **Kleidung:** Einfache Jedi-Robe. Die Maske filtert den Sauerstoff, der für Kel Dor giftig ist, die Brille schützt die Augen vor dem Austrocknen.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Besonnen, optimistisch und fürsorglich. Jedes Leben zählt für ihn, auch das jedes Klons.

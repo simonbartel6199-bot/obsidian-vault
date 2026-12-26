@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,84 m
 
 ## Aussehen
-Blaue Augen, blondes Haar, später kahl rasiert. Narbe auf der linken Wange.
+Helle Haut, blaue Augen. Blondes, kurz nach hinten gekämmtes Haar, später kahl rasiert. Narbe auf der linken Wange aus einem Streit mit Dooku.
 
 ## Kleidung und Ausrüstung
-Mandalorianische Rüstung, Jetpack und der Darksaber.
+- **Kleidung:** Mandalorianische Rüstung in Blau und Grau mit rot-gelben Details, darunter ein Würgerfalke. Halber Umhang über der Schulter. Nach der ersten Niederlage ist die Rüstung zerkratzt und verblasst.
+- **Ausrüstung:** Darksaber, Raketenrucksack, Magnetstiefel und Armschienen.
 
 ## Persönlichkeit
 Ehrgeizig, ehrversessen und rücksichtslos.

@@ -25,16 +25,16 @@ tags:
 > **Größe:** 1,75 m
 
 ## Aussehen
-Blaugraue Haut, rote Augen.
+Blaugraue Haut, rote Augen, lange Schnauze mit Stoßzähnen und spitzen Zähnen, lange Krallen.
 
 ## Kleidung und Ausrüstung
-Führt Panzer und Droiden unter einem beweglichen Schild.
+- **Kleidung:** Blaues Gewand mit gemustertem, goldgelbem Kragen und den Zeichen der Separatisten, graue Schulterplatten. Hohe, spitz zulaufende blaue Kopfbedeckung.
 
 ## Persönlichkeit
 Achtet seine Gegner, nimmt aber keine Rücksicht auf Zivilisten. Klone sind für ihn Wegwerfware.
 
 ## Fähigkeiten und Kampfstil
-Erfahrener Feldherr.
+Erfahrener Feldherr. Führt Panzer und Droiden unter einem beweglichen Schild.
 
 ## Hintergrund
 Belagert [[Christophsis]]. Obi-Wan zieht Verhandlungen mit ihm in die Länge, bis sich die Republik neu formiert hat.

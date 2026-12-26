@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,87 m
 
 ## Aussehen
-Rote Haut mit weißer Zeichnung, dunkle Augen, Montrals und Lekku mit blauen Streifen, dazu Kopfschmuck.
+Groß und schlank, rote Haut mit weißer Zeichnung, dunkle Augen. Lange Montrals und Lekku mit blauen Streifen.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge.
+- **Kleidung:** Jedi-Robe über einem Kleid ihres Volkes: langer, fließender Rock, kunstvoller Überwurf und Schal. Mit Juwelen besetzter Kopfschmuck am Ansatz der Montrals.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Weise, ruhig und geduldig. Schweigt oft in Ratssitzungen. Behandelt die Klone mit Mitgefühl.

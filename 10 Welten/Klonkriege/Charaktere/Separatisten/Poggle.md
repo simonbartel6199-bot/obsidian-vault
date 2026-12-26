@@ -30,7 +30,8 @@ tags:
 Schmal, geflügelt, gelbe Augen, lange Hautlappen am Kinn.
 
 ## Kleidung und Ausrüstung
-Kommandostab aus Knochen, der auch als Waffe taugt.
+- **Kleidung:** Verzierte, vornehme Gewänder, Juwelen und kettenartiger Schmuck als Zeichen von Rang und Reichtum.
+- **Ausrüstung:** Kommandostab aus Knochen, der auch als Waffe taugt.
 
 ## Persönlichkeit
 Schlau und seiner Sache treu.

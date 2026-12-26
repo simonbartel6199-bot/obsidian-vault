@@ -27,10 +27,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, künstliches rechtes Auge mit Narbe.
+Gebräunte Haut, schwarzes Haar. Künstliches rechtes Auge, darüber eine lange Narbe quer durch die Gesichtshälfte.
 
 ## Kleidung und Ausrüstung
-Blaugraue Rüstung, oft zwei Pistolen DC-17.
+- **Kleidung:** Blaugraue Rüstung mit Kama.
+- **Ausrüstung:** Zwei Pistolen DC-17, Entfernungsmesser am Helm.
 
 ## Persönlichkeit
 Praktisch, ruhig und standhaft.

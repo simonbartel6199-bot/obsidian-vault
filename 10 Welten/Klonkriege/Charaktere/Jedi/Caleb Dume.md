@@ -27,10 +27,11 @@ tags:
 > **Meister:** [[Depa Billaba]]
 
 ## Aussehen
-Braunes Haar, blaugrüne Augen, helle Haut.
+Junge mit heller Haut, blaugrünen Augen und braunem, nach hinten gekämmtem Haar. Dünner Padawan-Zopf hinter dem rechten Ohr.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge.
+- **Kleidung:** Beigefarbene Tunika und braune Robe.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Neugierig, stellt ständig Fragen.

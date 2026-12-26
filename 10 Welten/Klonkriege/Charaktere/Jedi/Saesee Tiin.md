@@ -24,7 +24,10 @@ tags:
 > **Größe:** 1,93 m
 
 ## Aussehen
-Helle bis orangefarbene Haut, gelbe Augen.
+Helle, zum Kopf hin orangefarbene Haut, gelbe Augen. Zwei große, nach unten gebogene Hörner seitlich am Kopf.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Rotbraune Tunika mit Schärpe, roter Ledergürtel, darüber eine dunkelbraune Robe.
 
 ## Persönlichkeit
 Mutig, wortkarg und nachdenklich.

@@ -25,10 +25,11 @@ tags:
 > **Meister:** [[Quinlan Vos]]
 
 ## Aussehen
-Blaue Haut, haselnussbraune Augen, sportlich, zwei Lekku.
+Blaue Haut, haselnussbraune Augen, sportlich und beweglich. Zwei lange Lekku.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge.
+- **Kleidung:** Statt Jedi-Robe ein enges, bauchfreies Oberteil aus braunem Leder mit nur einem Ärmel und eine Hose mit Gürtel. Braune Lederkappe, die Lekku mit Riemen umwickelt.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Klug, mitfühlend und manchmal schelmisch. Stellt das Wohl vieler über das Einzelner.

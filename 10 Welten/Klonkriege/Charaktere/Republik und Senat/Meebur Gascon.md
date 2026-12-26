@@ -25,7 +25,10 @@ tags:
 > **Größe:** 0,33 m
 
 ## Aussehen
-Winzig, grüne Haut, blaue Augen.
+Winzig, grüne Haut mit dunklen Flecken, blaue Augen auf langen Stielen, breiter Kehlsack.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Dunkle Offiziersuniform mit rot-blauem Rangabzeichen.
 
 ## Persönlichkeit
 Entschlossen, stolz und auf Beförderung aus.

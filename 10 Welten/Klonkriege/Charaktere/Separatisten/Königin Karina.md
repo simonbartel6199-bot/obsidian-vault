@@ -26,16 +26,16 @@ tags:
 > **Größe:** 8,60 m lang
 
 ## Aussehen
-Riesig, hellbraune Haut, rot-schwarze Augen, gewaltiger Hinterleib.
+Riesig, hellbraune Haut, rot-schwarze Augen, sechs Arme und ein gewaltiger Hinterleib. Hinter dem Kopf ein großer, gefächerter Kamm.
 
 ## Kleidung und Ausrüstung
-Gehirnwürmer und eine Armee untoter Krieger.
+- **Kleidung:** Goldener Halskragen, langer verzierter Brustschmuck mit roten Steinen und goldene Armreife.
 
 ## Persönlichkeit
 Herrisch und machthungrig, will ihr Reich über ihr Volk hinaus ausdehnen.
 
 ## Fähigkeiten und Kampfstil
-Steuert mit den Würmern andere Wesen, sogar Tote.
+Steuert mit den Würmern andere Wesen, sogar Tote. Hält sich so eine Armee untoter Krieger.
 
 ## Hintergrund
 Lebt verborgen unter dem Progate-Tempel. Will [[Luminara Unduli]] zur Marionette machen und wird beim Einsturz des Tempels verschüttet.

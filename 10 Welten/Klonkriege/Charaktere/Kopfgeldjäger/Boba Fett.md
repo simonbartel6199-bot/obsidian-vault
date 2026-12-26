@@ -26,10 +26,12 @@ tags:
 > **Lehrmeister:** [[Jango Fett]], [[Aurra Sing]], [[Bossk]]
 
 ## Aussehen
-Dunkelbraunes Haar, braune Augen, gebräunte Haut.
+Junge mit gebräunter Haut, braunen Augen und dunkelbraunem Haar. Sieht den Klonkadetten zum Verwechseln ähnlich.
 
 ## Kleidung und Ausrüstung
-Blaster und zeitweise die *Slave I* ([[Firespray-31]]).
+- **Kleidung:** Zur Tarnung Uniform der Klonkadetten. Später eine eigene rot-graue Rüstung mit Helm.
+- **Ausrüstung:** Zwei Blasterpistolen.
+- **Schiff:** zeitweise die *Slave I* ([[Firespray-31]]).
 
 ## Persönlichkeit
 Zornig und verletzt nach dem Tod seines Vaters, aber nicht ohne Gewissen.

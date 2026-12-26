@@ -21,7 +21,10 @@ tags:
 > **Größe:** 1,80 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen, schwarze Tätowierungen.
+Gebräunte Haut, braune Augen, glattes schwarzes Haar. Schwarze Tätowierungen im Gesicht und am Arm.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Violettes, ärmelloses Oberteil mit Schuppenmuster und Stehkragen, passende violette Schirmmütze, Armreif.
 
 ## Persönlichkeit
 Radikal überzeugt, dass die Jedi zu Kriegstreibern geworden sind.

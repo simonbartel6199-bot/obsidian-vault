@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,92 m
 
 ## Aussehen
-Dunkles Haar, grüne Augen, gelbe Tätowierung als Zeichen seines Standes.
+Groß, helle Haut, braunes, nach hinten gekämmtes Haar, grüne Augen. Gelbe Tätowierungen auf der Stirn als Zeichen seines Standes.
 
 ## Kleidung und Ausrüstung
-Vornehme Kleidung, kleine Pistole.
+- **Kleidung:** Rotbraunes, gemustertes Oberteil mit Stehkragen, darüber ein heller Mantel.
+- **Ausrüstung:** Kleine Pistole.
 
 ## Persönlichkeit
 Charmant und idealistisch, aber leicht zu benutzen.

@@ -26,7 +26,7 @@ tags:
 Kahl, blasse Haut, weiße Augen.
 
 ## Kleidung und Ausrüstung
-Langer umbaranischer Schattenmantel mit hohem Kragen.
+- **Kleidung:** Langer umbaranischer Schattenmantel mit hohem Kragen, der einschüchtern soll.
 
 ## Persönlichkeit
 Schweigsam und dem Kanzler blind ergeben.

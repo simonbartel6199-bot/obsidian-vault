@@ -27,10 +27,12 @@ tags:
 > **Schüler:** [[Boba Fett]]
 
 ## Aussehen
-Gebräunte Haut, schwarzes Haar, braune Augen, mehrere Narben im Gesicht.
+Gebräunte Haut, schwarzes Haar, braune Augen, mehrere Narben im Gesicht, die er unter dem Helm verbirgt.
 
 ## Kleidung und Ausrüstung
-Mandalorianische Rüstung mit Jetpack und Flammenwerfer, zwei Pistolen WESTAR-34, das Schiff *Slave I* ([[Firespray-31]]).
+- **Kleidung:** Mandalorianische Rüstung aus Beskar mit Helm.
+- **Ausrüstung:** Zwei Pistolen WESTAR-34, Raketenrucksack und Flammenwerfer. Ein Sensor am Helm zeigt ihm, was hinter ihm geschieht.
+- **Schiff:** *Slave I* ([[Firespray-31]]).
 
 ## Persönlichkeit
 Ruhig, berechnend und listig, nach Meinung von Freunden auch ehrenhaft. Zieht Boba als seinen Sohn groß.

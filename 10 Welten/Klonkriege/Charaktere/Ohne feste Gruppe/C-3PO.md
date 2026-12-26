@@ -25,10 +25,7 @@ tags:
 > **Größe:** 1,77 m
 
 ## Aussehen
-Menschenähnlich, goldene Verkleidung.
-
-## Kleidung und Ausrüstung
-Keine Waffen.
+Menschenähnlicher Droide mit goldener Verkleidung und runden, leuchtenden Augen.
 
 ## Persönlichkeit
 Höflich, umständlich und ängstlich.

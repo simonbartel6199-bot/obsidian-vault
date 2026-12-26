@@ -20,7 +20,11 @@ tags:
 > **Größe:** 1,92 m
 
 ## Aussehen
-Blass lachsfarbene Haut, blaue Augen.
+Blass lachsfarbene Haut mit Flecken an der Stirn, blaue Augen, vier Kiefertentakel und kleine Hauer.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Dunkelblauer Anzug mit gemustertem Überwurf und rotem Abzeichen, rote Bandagen an den Unterarmen.
+- **Ausrüstung:** Gürtel mit Taschen.
 
 ## Persönlichkeit
 Um sein Volk besorgt, sieht seinen Fehler am Ende ein.

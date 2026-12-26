@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,22 m
 
 ## Aussehen
-Klein, ergrauendes Haar mit Zopf, blaue Augen, ein Auge verloren, tiefe Narben im Gesicht.
+Klein, mit langen Hängeohren und blauem Auge. Das andere Auge hat er verloren, tiefe Narben lassen ihn ständig finster wirken. Er trägt sie als Ehrenzeichen. Ergrauendes Haar, hoch auf dem Kopf zum Zopf gebunden.
 
 ## Kleidung und Ausrüstung
-Kurzes Lichtschwert.
+- **Kleidung:** Band am Haaransatz und verzierte Spange am Ende des Zopfes.
+- **Ausrüstung:** Kurzes Lichtschwert, passend zu seiner Größe.
 
 ## Persönlichkeit
 Schroff und kampflustig, dabei mitfühlend.

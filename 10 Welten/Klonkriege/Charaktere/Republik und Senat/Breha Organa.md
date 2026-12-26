@@ -24,10 +24,10 @@ tags:
 > **Heimat:** [[Alderaan]]
 
 ## Aussehen
-Schwarzes Haar, braune Augen, gebräunte Haut.
+Gebräunte Haut, braune Augen, schwarzes Haar.
 
 ## Kleidung und Ausrüstung
-Lange Gewänder, darunter eines in Blau und Bronze.
+- **Kleidung:** Lange Gewänder, darunter eines in Blau und Bronze mit geschlitzten Ärmeln, dazu ein blaues Tuch und goldener Stoff im Haar. Privat schlichte Samtroben und offenes Haar.
 
 ## Hintergrund
 Regiert [[Alderaan]] durch den ganzen Krieg. Nimmt danach mit Bail die neugeborene Leia als Tochter auf.

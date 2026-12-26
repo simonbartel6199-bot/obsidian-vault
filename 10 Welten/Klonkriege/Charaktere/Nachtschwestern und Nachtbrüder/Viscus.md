@@ -25,10 +25,10 @@ tags:
 > **Größe:** 1,88 m
 
 ## Aussehen
-Orangefarbene Haut mit feinen schwarzen Tätowierungen, blaue Augen, Hörner.
+Groß, orangefarbene Haut mit feinen schwarzen Tätowierungen an Gesicht und Körper, blaue Augen, Hörner.
 
 ## Kleidung und Ausrüstung
-Gepolsterter Anzug in Orange und Schwarz, graue Robe.
+- **Kleidung:** Gepolsterter Anzug in Orange und Schwarz, darüber eine graue Robe.
 
 ## Persönlichkeit
 Angesehen bei seinen Leuten, den Nachtschwestern gehorsam.

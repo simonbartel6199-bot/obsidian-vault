@@ -24,10 +24,11 @@ tags:
 > **Größe:** 1,67 m
 
 ## Aussehen
-Kurzes rotes Haar, grüne Augen, helle Haut.
+Helle Haut, hellgrüne Augen. Kurzes rotes Haar in kantigem mandalorianischem Schnitt, Narbe über der rechten Augenbraue.
 
 ## Kleidung und Ausrüstung
-Blau-weiße Rüstung, seit drei Generationen in der Familie. Jetpack, Armschienen und zwei Blaster.
+- **Kleidung:** Blau-weiße mandalorianische Rüstung, seit drei Generationen in der Familie. Stirnreif, der mit dem Helm verbunden ist.
+- **Ausrüstung:** Raketenrucksack, Armschienen und zwei Blaster.
 
 ## Persönlichkeit
 Stolz, kämpferisch und Mandalore treu ergeben.

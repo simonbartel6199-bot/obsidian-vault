@@ -22,7 +22,10 @@ tags:
 > **Größe:** 2,30 m
 
 ## Aussehen
-Gelbe Haut, rotes Haar, blaue Augen.
+Schlank und sehr groß, gelbe Haut, langer Hals, blaue Augen. Rotes, hoch aufgetürmtes Haar mit zwei langen Strähnen.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Graues, bauchfreies Oberteil mit goldenen Ornamenten, durchscheinendes Tuch über der Schulter. Goldenes Diadem mit Flügeln und viele Armreife.
 
 ## Fähigkeiten und Kampfstil
 Machtempfänglich, erfahrene Diplomatin.

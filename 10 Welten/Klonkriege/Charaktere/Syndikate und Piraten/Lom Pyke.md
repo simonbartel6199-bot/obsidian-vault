@@ -25,10 +25,11 @@ tags:
 > **Größe:** 1,91 m
 
 ## Aussehen
-Grüne Haut, violette Augen, großer Kopf mit kleinem Gesicht.
+Groß und schmal, grüne Haut, violette Augen, großer Kopf mit kleinem Gesicht.
 
 ## Kleidung und Ausrüstung
-Pistole CC-420.
+- **Kleidung:** Helles, weites Gewand mit rotem Siegel am Gürtel, goldene Stirnplatte und goldene Armreife.
+- **Ausrüstung:** Pistole CC-420.
 
 ## Persönlichkeit
 Geschäftsmäßig und misstrauisch.

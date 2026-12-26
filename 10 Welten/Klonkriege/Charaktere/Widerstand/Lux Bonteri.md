@@ -27,7 +27,8 @@ tags:
 Braunes Haar, graue Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
-Vornehme Kleidung, bei den Rebellen Blaster.
+- **Kleidung:** Auf Raxus bestickter lavendelfarbener Anzug mit Kragen und Anstecknadel, Schienbeinschützer und schwarze Lederstiefel. Bei den Rebellen dunkler Mantel mit Schulterschutz, Handschuhe und schwere Weste, zur Tarnung ein Kapuzenumhang.
+- **Ausrüstung:** Blaster und eine Pistole gegen Droiden.
 
 ## Persönlichkeit
 Weiß lange nicht, wem er glauben soll, und bildet sich dann ein eigenes Urteil.

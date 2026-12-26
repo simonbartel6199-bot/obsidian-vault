@@ -28,10 +28,11 @@ tags:
 > **Schüler:** [[Anakin Skywalker]]
 
 ## Aussehen
-Helle Haut, rotbraunes Haar, Vollbart und graublaue Augen.
+Helle Haut, rotbraunes Haar, Vollbart und graublaue Augen. Streicht sich beim Nachdenken über den Bart.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge, Jedi-Gewand, im Krieg mit Teilen einer Klonrüstung.
+- **Kleidung:** Jedi-Gewand, im Krieg mit Teilen einer Klonrüstung darüber.
+- **Ausrüstung:** Lichtschwert mit blauer Klinge.
 
 ## Persönlichkeit
 Ruhig, höflich, mit trockenem Humor. Hält sich an Regeln und redet lieber, als zu kämpfen.

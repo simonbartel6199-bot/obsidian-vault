@@ -26,10 +26,11 @@ tags:
 > **Schüler:** [[Caleb Dume]]
 
 ## Aussehen
-Gebräunte Haut, schwarzes Haar, braune Augen, Schmuck auf der Stirn.
+Gebräunte Haut, schwarzes Haar, braune Augen. Schmuck auf Stirn und Nasenwurzel.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner, zeitweise blauer Klinge.
+- **Kleidung:** Schlichte Jedi-Kleidung: braune Robe, darunter eine helle Kampftunika.
+- **Ausrüstung:** Lichtschwert mit grüner, zeitweise blauer Klinge. Gürtel mit Komlink, Enterhaken, Holoprojektor und Atemgerät.
 
 ## Persönlichkeit
 Weise und spirituell, mit lockerem Humor.

@@ -22,7 +22,10 @@ tags:
 > **Größe:** 1,88 m
 
 ## Aussehen
-Bauchig, vier Arme, hellbraune Haut, gelbe Augen, braun-schwarzer Schnurrbart.
+Bauchig, vier Arme, hellbraune Haut, gelbe Augen, Kopfkamm, Kehlsack und braun-schwarzer Schnurrbart.
+
+## Kleidung und Ausrüstung
+- **Kleidung:** Fleckiges, löchriges helles Hemd.
 
 ## Persönlichkeit
 Herzlich und hilfsbereit, nimmt es mit dem Gesetz nicht immer genau.

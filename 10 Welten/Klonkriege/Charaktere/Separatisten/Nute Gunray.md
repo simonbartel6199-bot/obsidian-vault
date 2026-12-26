@@ -27,16 +27,16 @@ tags:
 > **Größe:** 1,91 m
 
 ## Aussehen
-Graugrüne Haut, rotgoldene Augen.
+Groß, graugrüne Haut, rotgoldene Augen, keine Nase.
 
 ## Kleidung und Ausrüstung
-Prunkvolle Roben mit hohem Kopfschmuck. Umgibt sich mit Droiden.
+- **Kleidung:** Prunkvolle Roben mit dem Kragen des Vizekönigs und hohem Kopfschmuck, am Ende in Rot.
 
 ## Persönlichkeit
 Gierig, verschlagen und feige.
 
 ## Fähigkeiten und Kampfstil
-Harter Geschäftsmann, entkommt fast jeder Strafe.
+Harter Geschäftsmann, entkommt fast jeder Strafe. Umgibt sich mit Droiden.
 
 ## Hintergrund
 Blockiert 32 VSY [[Naboo (Fakten)|Naboo]] im Auftrag von Sidious. Will [[Padmé Amidala]] seither tot sehen. Wird auf [[Rodia]] gefangen und von einem Verräter befreit.

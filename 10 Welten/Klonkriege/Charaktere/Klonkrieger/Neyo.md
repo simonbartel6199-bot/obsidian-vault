@@ -26,10 +26,11 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Schwarzes Haar, braune Augen, seine Nummer als Tätowierung im Gesicht.
+Gebräunte Haut, schwarzes Haar, braune Augen, seine Nummer als Tätowierung im Gesicht.
 
 ## Kleidung und Ausrüstung
-Rüstung der BARC-Trooper.
+- **Kleidung:** Rüstung der BARC-Trooper mit vier Abzeichen des 91. Korps auf Helm, Brust, Oberarm und Oberschenkel.
+- **Ausrüstung:** Kommandogürtel.
 
 ## Persönlichkeit
 Kalt und auf den Kampf ausgerichtet.

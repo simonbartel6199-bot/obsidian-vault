@@ -24,10 +24,12 @@ tags:
 > **Schüler:** [[Barriss Offee]]
 
 ## Aussehen
-Grüne Haut, blaue Augen, schwarze Tätowierung am Kinn.
+Olivgrüne Haut, tiefblaue Augen, schwarzes Haar. Schwarze Tätowierung am Kinn, die für ihre Leistungen steht.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit grüner Klinge, Gewand mit einem Überwurf ihrer Heimat, grüne Delta-7B.
+- **Kleidung:** Schwarze Robe mit Kopfbedeckung und einem Überwurf ihrer Heimat. Messingfarbene Armreife und Schärpe mit verzierten Zeichen.
+- **Ausrüstung:** Lichtschwert mit grüner Klinge.
+- **Schiff:** grüne [[Delta-7B Aethersprite]].
 
 ## Persönlichkeit
 Geduldig, beherrscht und streng. Lebt die Lehre vom Loslassen vorbildlich.

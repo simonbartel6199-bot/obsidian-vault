@@ -20,10 +20,11 @@ tags:
 > **Größe:** 2,06 m
 
 ## Aussehen
-Hager und knochig, graue zerfurchte Haut, schwarze Augen mit roter Umrandung, spitze Zähne.
+Sehr groß, hager und knochig, graue zerfurchte Haut, spitze Zähne. Die Haut um die schwarzen Augen ist so rot, als würden sie bluten.
 
 ## Kleidung und Ausrüstung
-Gehstock der Hafenmeister.
+- **Kleidung:** Bodenlange purpurrote Robe. Ein breiter Gürtel stützt seinen schmalen Körper.
+- **Ausrüstung:** Gehstock der Hafenmeister.
 
 ## Hintergrund
 Wird mit seinem Volk von den Separatisten als Geisel gehalten. Empfängt Obi-Wan nach außen ahnungslos und flüstert ihm zu, dass Grievous mit seiner Armee auf der zehnten Ebene sitzt.
