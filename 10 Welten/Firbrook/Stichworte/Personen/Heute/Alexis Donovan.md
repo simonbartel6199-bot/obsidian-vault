@@ -7,7 +7,7 @@ aliases: ["FB-P-01614"]
 alter: 28
 viertel: ["[[Candlewick]]"]
 organisation: []
-rolle: "Karosseriebauer, Fahrer bei Protheroe Motorsport; Main Street; 58; Fahrer; Fahrer, Startnummer 58"
+rolle: "Rennfahrer bei Protheroe Motorsport; Main Street; 58; Fahrer; Fahrer, Startnummer 58"
 ort: ["[[Candlewick]]"]
 ort_art: "Viertel"
 team: ["Protheroe Motorsport"]
@@ -19,18 +19,20 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-28 Jahre · Karosseriebauer, Fahrer bei Protheroe Motorsport · Main Street · 58 · Fahrer · Fahrer, Startnummer 58 · Candlewick
+28 Jahre · Rennfahrer bei Protheroe Motorsport · Main Street · 58 · Fahrer · Fahrer, Startnummer 58 · Candlewick
 
 ## Stichworte
-- arbeitet in der Werkstatt von Morcant Griffin und fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
+- Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
 - McLaren 720S GT3 Evo
 - Protheroe Motorsport, Candlewick
-- Karosseriebauer in der Werkstatt von Morcant Griffin in Candlewick, der ihn für die Rennwochenenden freistellt, obwohl Firglen Racing in einer anderen Serie gegen ihn steht; kam aus der Kartjugend des Clubs
+- Profi und der einzige bezahlte Fahrer im Team
+- Kam aus der Kartjugend des Clubs, fuhr danach als Nachwuchsfahrer eines Herstellers GT4 und GT3 bei Teams außerhalb des Tals und lernte dort Fergie Protheroe kennen
+- Für das Team zog er 2026 nach Candlewick; sein Gehalt kommt aus dem Geld der Sponsoren
 - Spricht mit seinem Wagen, bevor er einsteigt, und gibt es zu, wenn man ihn fragt
 - Will einmal einen Platz in einem Team der IGTC
 
 ## Verbunden mit
-- [[Candlewick]] · [[Morcant Griffin]] · [[Main Street]] · [[Firglen]]
+- [[Candlewick]] · [[Main Street]] · [[Fergie Protheroe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

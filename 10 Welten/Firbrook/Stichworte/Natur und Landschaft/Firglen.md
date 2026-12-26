@@ -95,7 +95,6 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
 - [[Vereinsbuch_Motorsport]]
   - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
   - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
-  - [[Vereinsbuch_Motorsport#6.3 · Protheroe Motorsport, Candlewick]]
 - [[Viertelband_Neustadt]]
   - [[Viertelband_Neustadt#Adressen]]
   - [[Viertelband_Neustadt#13 · Menschen]]

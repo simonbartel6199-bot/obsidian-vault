@@ -327,7 +327,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 **Cole Bobby (30), Fahrzeugingenieur** — Renningenieur für Simon bei Firglen Racing, betreut den Audi mit der Startnummer 87; arbeitet in der Werkstatt von Morcant Griffin. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].
 
 
-**Alexis Donovan (28), Karosseriebauer, Fahrer bei Protheroe Motorsport** — arbeitet in der Werkstatt von Morcant Griffin und fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
+**Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport** — Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
 
 ### Hang
 
