@@ -515,6 +515,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Sveinssonstraße | Dr. Kelly Bancroft (44), Kinderärztin |
 | Sveinssonstraße | Jonna Karlsson (31), Café Karlsson |
 | Sveinssonstraße | Matt B. Rötchen (27), Bäckergeselle bei Andersen |
+| Sveinssonstraße | Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans |
 | Schulzentrum | Craig Cunningham (64), Hausmeister des Schulzentrums |
 | Schulzentrum | Dennis Fowler (59), Sportlehrer am Gymnasium |
 | Schulzentrum | Leah Forbes (52), Sekretärin des Gymnasiums |

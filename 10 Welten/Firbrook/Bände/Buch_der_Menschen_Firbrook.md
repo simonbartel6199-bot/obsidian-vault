@@ -628,6 +628,8 @@ Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem
 
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Blumenladen, Apotheke, Hausarzt und Zahnarzt in den übrigen Erdgeschossen.*
 
+**Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans** — kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.
+
 #### Leise Verbindungen
 
 Larsen wohnt über Boysen und lässt sich die Haare bei Barbier schneiden. Henderson wohnt über Hammond und hat Andersen, Barbier und Strachan einst das Schreiben beigebracht. Rötchen backt bei Andersen und bringt Weir die Zimtschnecken. Bancroft trinkt nach der Sprechstunde ihren Kaffee bei Karlsson. Strachan verkauft morgens Andersens Brötchen am Kiosk.
@@ -706,7 +708,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Zehn Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil): 56, darunter 11 Inhaber aus Kapitel 9; 28 Frauen und 28 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil): 57, darunter 11 Inhaber aus Kapitel 9; 28 Frauen und 29 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 
@@ -1181,8 +1183,6 @@ MacQuarrie schließt morgens auf, Ashby öffnet den Garten, Gerung führt, Sincl
 
 **Bethan von Eporedor (34), Steinrestauratorin in der Dombauhütte** — arbeitet an den Mauern der Kathedrale und lernt dort, was sie später an der eigenen Burg braucht. Soll die Burg einmal übernehmen und ist dafür wieder in die Burgvogtei gezogen, in ihr Zimmer unter dem Dach.
 
-**Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans** — kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber. Mittags stehen die Schüler des Schulzentrums bei ihm an. Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei.
-
 **Aisling MacQuarrie (43), Lehrerin an der Grundschule Unterstadt** — Frau des Kastellans Conor MacQuarrie, wohnt mit ihm und den Kindern in Wohnturm 3. Geht morgens mit Senan über die Zugbrücke hinunter zur Schule.
 
 **Orla MacQuarrie (12), Schülerin am MacCorquodale-Gymnasium** — Tochter von Conor und Aisling MacQuarrie; fährt morgens mit dem Bus hinüber zu den Agatha-MacCorquodale-Schulen, in denselben Fluren wie Orla Brunel (gleicher Vorname an derselben Schule, bewusst so; Ausnahmenregister 1).
@@ -1337,7 +1337,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 74 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sieben in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, darunter 11 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 73 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, darunter 11 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

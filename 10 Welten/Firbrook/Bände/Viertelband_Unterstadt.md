@@ -587,7 +587,6 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Familien der Burg | Alwyn von Eporedor (64), Burgherr und Vorsitzender der Stiftung |
 | Familien der Burg | Gwyneth von Eporedor (61), Geschäftsführerin der Stiftung |
 | Familien der Burg | Bethan von Eporedor (34), Steinrestauratorin in der Dombauhütte |
-| Familien der Burg | Ieuan von Eporedor (30), Inhaber und Koch des Imbiss Ieuans |
 | Familien der Burg | Aisling MacQuarrie (43), Lehrerin an der Grundschule Unterstadt |
 | Familien der Burg | Orla MacQuarrie (12), Schülerin am MacCorquodale-Gymnasium |
 | Familien der Burg | Senan MacQuarrie (9), Schüler an der Grundschule Unterstadt |

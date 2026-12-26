@@ -5,10 +5,10 @@ id: FB-P-01594
 welt: "[[Firbrook]]"
 aliases: ["FB-P-01594"]
 alter: 30
-viertel: ["[[Unterstadt]]"]
+viertel: ["[[Fischerwiek]]"]
 organisation: []
 rolle: "Inhaber und Koch des Imbiss Ieuans"
-ort: ["[[Unterstadt]]"]
+ort: ["[[Fischerwiek]]"]
 ort_art: "Viertel"
 arbeit: ["Imbiss Ieuans"]
 fuehrt: ["Imbiss Ieuans"]
@@ -20,7 +20,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-30 Jahre · Inhaber und Koch des Imbiss Ieuans · Unterstadt
+30 Jahre · Inhaber und Koch des Imbiss Ieuans · Fischerwiek
 
 ## Stichworte
 - kocht in seinem kleinen Imbiss an der Sveinssonstraße 15 in der Fischerwiek und wohnt in der Wohnung darüber
@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei
 
 ## Verbunden mit
-- [[Unterstadt]] · [[Sveinssonstraße]] · [[Fischerwiek]]
+- [[Fischerwiek]] · [[Sveinssonstraße]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Firbrook#Die Familien der Burg]]
+- [[Buch_der_Menschen_Firbrook#Sveinssonstraße]]
