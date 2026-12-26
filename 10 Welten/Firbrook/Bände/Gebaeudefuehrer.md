@@ -1831,7 +1831,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Adresse:** Herluinstraße 2–12
 
-**Bedeutung.** *(Entwurf)* Das Museum der Tiere, der Steine und der Erdgeschichte des Tals, gestiftet von **Alphonse und Madeleine Le Goff** aus den Sammlungen, die beide ein Leben lang angelegt haben. Es steht als erstes Haus des Bahnhofsviertels gleich jenseits des Rings dem Südtor gegenüber, und wer vom Bahnhof in die Altstadt geht, kommt an ihm vorbei. Seit 1931 gehört es der Stadt.
+**Bedeutung.** Das Museum der Tiere, der Steine und der Erdgeschichte des Tals, gestiftet von **Alphonse und Madeleine Le Goff** aus den Sammlungen, die beide ein Leben lang angelegt haben. Es steht als erstes Haus des Bahnhofsviertels gleich jenseits des Rings dem Südtor gegenüber, und wer vom Bahnhof in die Altstadt geht, kommt an ihm vorbei. Seit 1931 gehört es der Stadt.
 
 **Geschichte**
 - **1880er-Jahre · Das Sägewerk am Mühlkanal:** Das Sägewerk Le Goff liefert das Bauholz für das wachsende Bahnhofsviertel. Alphonse Le Goff präpariert in der Scheune hinter dem Werk die Tiere, die die Holzfäller aus dem Talwald mitbringen; Madeleine sammelt auf jeder Wanderung Steine aus dem Gebirge und schreibt Fundort und Höhe auf jeden.
@@ -1845,56 +1845,126 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Grundriss.** Ein Viereck von **58 × 42 m** um einen überdachten Lichthof, die vier Flügel je **14 m** tief.
 
-| Bauteil | Maße | Nutzung |
+| Bauteil | Maße | Lage |
 |---|---|---|
-| Nordflügel (Front zum Ring) | **58 × 14 m** | Vestibül, Kasse, Haupttreppe, Ausstellung |
-| Ostflügel (Herluinstraße) | **14 × 14 m** zwischen den Eckflügeln, mit dem Eckturm | Ausstellung, Aufzug, Nebentreppe |
-| Westflügel (Rotkohlstraße) | **14 × 14 m** zwischen den Eckflügeln | Ausstellung, Nebentreppe |
-| Südflügel (zum Garten) | **58 × 14 m** | Ausstellung, Gartensaal mit Café |
-| Lichthof | **30 × 14 m**, zwei Geschosse hoch | Halle mit Galerie im Obergeschoss |
-| Eckturm (Nordostecke) | **7 × 7 m**, **1,5 m** vor beide Fronten gestellt | Treppe zum Turmzimmer |
-| Grundfläche | **ca. 2.440 m²**, davon Lichthof **420 m²** | |
+| Nordflügel | **58 × 14 m** | Front zum Ring, mit dem Portal |
+| Ostflügel | **14 × 14 m** zwischen Nord- und Südflügel | an der Herluinstraße |
+| Südflügel | **58 × 14 m** | zum Garten |
+| Westflügel | **14 × 14 m** zwischen Nord- und Südflügel | nach Westen |
+| Lichthof | **30 × 14 m**, zwei Geschosse hoch | in der Mitte |
+| Eckturm | **7 × 7 m**, **1,5 m** vor beide Fronten gestellt | Nordostecke |
+| Treppenturm | achteckig, **5,4 m** Durchmesser | Südwestecke |
+| Arkade | **20 × 4,5 m** | vor der Mitte des Südflügels |
+| Grundfläche | **ca. 2.440 m²**, davon Lichthof **420 m²** | ohne Türme und Arkade |
 
 **Geschosse und Höhen.**
 
 | Bauteil | Höhe | Ausführung |
 |---|---|---|
-| Sockel | **1,4 m** | Kalkstein, Souterrain mit Fenstern über dem Boden |
-| Souterrain | **3,6 m**, davon **2,2 m** unter dem Gelände | Werkstatt, Präparation, Garderobe |
-| Hochparterre | **5,6 m** | Haustein, gebändert |
-| Obergeschoss | **5,6 m** | Backstein mit Hausteinbändern |
+| Sockel | **1,4 m** | Kalkstein, mit den Fenstern des Souterrains |
+| Souterrain | **3,6 m**, davon **2,2 m** unter dem Gelände | unter den vier Flügeln |
+| Hochparterre | **5,6 m** | Backstein und Haustein in Bändern |
+| Obergeschoss | **5,6 m** | Backstein mit Hausteinbändern, Rundbogenfenster |
 | Kranzgesims | **1,4 m** | auf Konsolen, Traufe bei **14 m** |
-| Dach | **45°** | Satteldächer über den Flügeln, Schiefer, Gauben |
-| First | **ca. 21 m** | |
-| Ziergiebel über dem Mittelrisalit | **ca. 24 m** | Schweifgiebel mit Voluten |
-| Eckturm, Turmzimmer | bis **ca. 18 m** | ein Geschoss über der Traufe |
-| Eckturm, Helm | **ca. 30 m** | Spitzhelm aus Schiefer |
-| Wetterfahne | **ca. 31,5 m** | vergoldeter Steinbock |
-| Glasdach des Lichthofs, Scheitel | **ca. 18 m** | Satteldach aus Eisen und Glas |
+| First | **ca. 21 m** | Satteldächer **45°**, Schiefer |
+| Schweifgiebel über dem Portal | **ca. 24 m** | mit Voluten und Obelisken |
+| Treppengiebel der Seitenrisalite | **ca. 19 m** | fünf Stufen |
+| Zwerchhäuser | **ca. 18,5 m** | mit geschweiften Giebeln |
+| Eckturm | Balustrade **18 m**, Helm **ca. 30 m**, Wetterfahne **ca. 31,5 m** | achteckiger Spitzhelm aus Schiefer |
+| Treppenturm | Gesims **18,5 m**, Haube **ca. 26 m** | welsche Haube mit Laterne |
+| Glasdach des Lichthofs | Scheitel **ca. 18 m** | Eisen und Glas |
+| Dachreiter auf dem Glasdach | **ca. 26 m** | achteckig, mit Laterne und Haube |
 
 **Maßkette.** Sockel **1,4 m** + Hochparterre **5,6 m** + Obergeschoss **5,6 m** + Kranzgesims **1,4 m** = Traufe **14 m**; bei **14 m** Flügeltiefe und **45°** steigt das Dach um **7 m** auf **ca. 21 m**.
 
-**Die Front zum Ring.** **15** Fensterachsen: in der Mitte der Risalit mit **drei** Achsen, **14 m** breit und **0,8 m** vorgezogen, links und rechts je **sechs**. Über dem Risalit steigt der Schweifgiebel bis **ca. 24 m**, mit Voluten, Obelisken und Kugeln; im Giebelfeld ein Ochsenauge, darunter ein Schriftband in vergoldeten Lettern mit dem Namen des Museums *(offen)* und den Jahreszahlen 1906 und 1909. An der Nordostecke der Eckturm, vor beide Fronten gestellt, mit dem Turmzimmer über der Traufe und einem Spitzhelm aus Schiefer; an der Nordwestecke ein Erker aus Haustein über beide Hauptgeschosse mit eigenem kleinen Helm.
+**Die Front zum Ring.** Eine Folge von Giebeln zwischen zwei Ecken, die sich nicht gleichen. In der Mitte steht der Risalit, **14 m** breit und **0,8 m** vorgezogen, darüber der Schweifgiebel mit drei Paaren von Voluten, Obelisken auf jedem Absatz und einem runden Ochsenauge in einem Kranz aus Sandstein; unter dem Ochsenauge ein Schriftband in vergoldeten Lettern mit dem Namen des Museums *(offen)*. Links und rechts folgt je ein Seitenrisalit von **7,3 m** Breite mit einem Treppengiebel, auf jeder Stufe ein Obelisk, auf der Spitze eine vergoldete Wetterfahne. Die linke Ecke hält der Eckturm, die rechte ein Erker aus Haustein über beide Hauptgeschosse, achteckig, mit Fenstern nach allen freien Seiten und eigener welscher Haube.
 
-**Wand.** Roter Backstein mit Bändern aus hellem Haustein, im Hochparterre ganz gebändert; Reihen schwarz glasierter Ziegel unter dem Kranzgesims. Gewände, Gesimse, Konsolen, Risalit und Erker aus Haustein, die bildhauerische Zier aus warmgelbem Sandstein. Über den Fenstern des Obergeschosses sitzen in den Lünetten Reliefs mit Tieren des Tals, an der Front zum Ring von links nach rechts Murmeltier, Gämse, Bartgeier, Steinbock, Wolf und Luchs; an der Herluinstraße Reliefs mit Muscheln, Schnecken und Farnen. In den Brüstungen unter den Fenstern des Hochparterres farbige Fliesen mit Blättern von Ahorn, Pappel und Lärche.
+**Portal, Balkon und Loggia.** Eine Freitreppe aus Kalkstein mit **neun** Stufen von **15,5 cm**, **8 m** breit, führt auf ein Podest; an ihrem Fuß stehen auf zwei Wangen dreiarmige Kandelaber aus Gusseisen. Das Portal ist ein Rundbogen von **3,6 m** Weite in einem Gewände aus Sandstein, die Tür zweiflügelig aus geschnitzter Eiche, darüber ein Oberlicht mit strahlenförmigen Sprossen. Zwei Säulen aus Kalkstein mit Kapitellen aus Sandstein tragen davor den Balkon mit seiner Balustrade. Dahinter öffnet sich im Obergeschoss eine Loggia in drei Bögen, der mittlere höher als die beiden anderen, zwischen schlanken Säulen aus warmgelbem Sandstein. Westlich der Treppe steigt eine Rampe mit **6 %** in **vier** Läufen zu je **6 m** und zwei Bahnen zum Podest, eingefasst von einer Balustrade.
 
-**Portal und Rampe.** Eine Freitreppe aus Kalkstein mit **neun** Stufen von **15,5 cm** führt in der Mitte des Risalits zum Portal: ein Rundbogen von **3,6 m** Weite in einem Gewände aus Sandstein, darin eine zweiflügelige Tür aus geschnitzter Eiche mit Oberlicht. Links und rechts der Treppe stehen zwei Kandelaber aus Gusseisen. Westlich der Treppe steigt im Vorgarten eine Rampe mit **6 %** in **vier** Läufen zu je **6 m** mit Podesten zum Portal, eingefasst von einer Balustrade aus Kalkstein wie an der Treppe.
+**Die übrigen Fronten.** Zur Herluinstraße und nach Westen **elf** Achsen mit je zwei Seitenrisaliten unter Treppengiebeln, zwischen ihnen ein Zwerchhaus. Zum Garten stehen drei Treppengiebel, zwei über den Seitenrisaliten und einer über der Mitte. Davor liegt eine Arkade mit **fünf** Bögen aus Haustein, Säulen aus Sandstein vor den Pfeilern und einer Terrasse mit Balustrade darüber; neun Stufen führen von ihr in den Garten.
 
-**Fenster.** Hohe Kreuzstockfenster aus Holz, weiß gefasst, im Hochparterre **ca. 1,6 × 3,8 m**, im Obergeschoss **ca. 1,6 × 3,4 m**, die Oberlichter mit Bleiverglasung; im Souterrain niedrige Fenster mit Gittern über dem Sockel.
+**Der Eckturm.** Vier Seiten mit Eckquaderung, im obersten Geschoss auf jeder Seite drei Rundbogenfenster, darüber ein Gesims auf Konsolen und eine Balustrade mit vier Ecktürmchen. Der Helm aus Schiefer ist unten geschweift und trägt auf jeder Seite eine Lukarne, auf der Spitze einen vergoldeten Steinbock als Wetterfahne. Zum Südtor hängt am Obergeschoss ein Uhrenerker aus Haustein mit eigenem Dach; sein Zifferblatt von **2 m** Durchmesser sieht man vom Tor aus.
 
-**Dach.** Satteldächer aus Schiefer über allen vier Flügeln, an den Ecken verschnitten, mit **zwei** Reihen Gauben; über dem Mittelrisalit der Schweifgiebel. Der Lichthof ist mit einem Satteldach aus Eisen und Glas auf genieteten Bindern gedeckt, das sich zwischen die Flügel spannt.
+**Der Treppenturm.** Achteckig, aus Backstein mit Hausteinbändern, die Fenster steigen mit der Wendeltreppe um den Turm. Oben ein Kranz von Fenstern und die welsche Haube aus Schiefer mit offener Laterne.
 
-**Vestibül und Haupttreppe.** Hinter dem Portal ein Vestibül von **14 × 10 m** mit Boden aus Terrazzo und einer Kassettendecke; im Boden eingelegt eine Windrose aus Messing. Gegenüber dem Portal führt eine Treppe aus Kalkstein mit gusseisernem Geländer in einem Lauf zum Podest und teilt sich dort in zwei Arme, die zur Galerie des Lichthofs steigen.
+**Wand und Fenster.** Roter Backstein mit Bändern aus hellem Haustein, im Hochparterre dicht, im Obergeschoss weiter; unter dem Kranzgesims zwei Reihen schwarz glasierter Ziegel. Alle Ecken und Risalite sind gequadert, zwischen den Fenstern der Risalite stehen Lisenen. Die Fenster sind Kreuzstockfenster aus Holz, weiß gefasst, mit bleiverglasten Oberlichtern: im Hochparterre **ca. 1,6 × 3,4 m** unter Verdachungen, die zwischen Dreiecksgiebel und Muschel wechseln, in den Brüstungen Fliesen in Grün und Blau mit Blättern von Ahorn, Pappel und Lärche; im Obergeschoss **ca. 1,6 × 3,5 m** mit Rundbogen und Schlussstein, in jeder Lünette ein Relief aus Sandstein. An der Front zum Ring sind es neun, von links nach rechts Murmeltier, Gämse, Bartgeier und Steinbock, jenseits des Portals Wolf, Luchs, Biber, Kranich und Auerhahn; an der Herluinstraße Muscheln, Schnecken, Fische und Farne.
 
-**Der Lichthof.** Eine Halle von **30 × 14 m** über zwei Geschosse, unter dem Glasdach. Im Obergeschoss läuft eine Galerie von **2,5 m** Breite auf Konsolen aus Gusseisen ringsum, mit Geländer aus Schmiedeeisen. Die Wände sind in Backstein mit Hausteinbändern gemauert wie außen; der Boden ist aus Kalksteinplatten.
+**Dach.** Satteldächer aus Schiefer, an den Ecken verschnitten. Auf der Traufe sitzen Zwerchhäuser aus Backstein mit geschweiften Giebeln, Muscheln und Obelisken, darüber eine Reihe Gauben. Den First begleitet ein Kamm aus Eisen mit vergoldeten Spitzen, an drei Ecken steht ein Obelisk, und **vier** Schornsteine aus Backstein tragen Bänder und Hauben aus Haustein. Aus dem Glasdach des Lichthofs steigt der Dachreiter.
 
-**Die Säle.** In den Flügeln liegen die Ausstellungssäle hintereinander, in jedem Geschoss rund um den Lichthof, zusammen **ca. 3.200 m²** Ausstellungsfläche auf beiden Geschossen und im Lichthof. Die Decken sind aus Holz mit Unterzügen auf gusseisernen Säulen, die Böden aus Eichenparkett.
+**Innen** *(Entwurf)*. Das Haus ist innen so reich wie außen. Durch alle Räume laufen dieselben Stoffe: Eiche für Türen, Decken und Lambris, warmgelber Sandstein für Portale und Kamine, glasierte Fliesen, Messing und Schmiedeeisen. Jeder Saal hat eine eigene Decke und einen eigenen Boden, und beide erzählen schon, worum es darin geht. Über jeder Tür sitzt ein Relief mit einem Tier oder einer Versteinerung, dem Zeichen des nächsten Saals. **Acht** Kamine aus Sandstein, je zwei übereinander an einem Schornstein, tragen geschnitzte Aufsätze bis unter die Decke.
 
-**Der Gartensaal.** In der Mitte des Südflügels ein Saal von **14 × 12 m** mit **drei** Fenstertüren zum Garten und einer Terrasse aus Kalkstein davor, **3** Stufen über dem Garten.
+**Das Vestibül** *(Entwurf)*. **14 × 10 m**, **sechs** Kreuzgewölbe auf **zwei** Säulen aus rosa Marmor; die Rippen sind vergoldet, die Kappen nachtblau, und auf den sechs Schlusssteinen sitzen Steinbock, Bartgeier, Fischotter, Muschel, Fisch und Farn. Im Boden aus Terrazzo liegt eine Windrose aus Messing. Um die Wände läuft bis auf **1,6 m** ein Fries aus blau-weißen Fliesen, rund **2.800** Stück, auf jeder zehnten eine andere Pflanze des Tals. Die Kasse steht hinter einem geschnitzten Tresen aus Eiche mit Messingbeschlägen. Durch einen Bogengang von **4 m** Tiefe mit drei Bögen tritt man in den Lichthof.
 
-**Treppen und Aufzug.** Neben der Haupttreppe eine Nebentreppe in Ost- und Westflügel vom Souterrain bis ins Dachgeschoss. Im Ostflügel neben dem Eckturm ein Aufzug von **2015–2017** in einem Schacht aus Backstein, vom Souterrain bis ins Dachgeschoss.
+**Der Lichthof** *(Entwurf)*. **30 × 14 m**, vom Boden bis unter das Glas **ca. 16,5 m** hoch. Die Wände aus Backstein und Haustein öffnen sich in beiden Geschossen in Rundbögen; zwischen den Bögen sitzen Medaillons aus Sandstein mit Köpfen der Tiere des Tals. Im Obergeschoss läuft eine Galerie von **2,5 m** Breite auf Konsolen aus Gusseisen ringsum, ihr Geländer ist ein geschmiedetes Rankenwerk, in dem sich Eidechsen, Vögel und Käfer verstecken. Der Boden zeigt in hellem und dunklem Stein das Tal von oben: den Fluss, den Kranichsee und den Ring der Stadt.
 
-**Der Museumsgarten.** Hinter dem Bau ein Garten von **ca. 78 × 56 m**, mit Wegen aus Kies und alten Linden an den Rändern. Darin ein Gesteinsgarten mit großen Blöcken der Gesteine des Tals in der Reihenfolge, in der sie im Berg liegen: unten Kalk und Dolomit der unteren Bank, darüber der dunkle Schiefer, darüber Kalk und Dolomit der oberen Bank, davor ein Findling aus der Moräne und ein Haufen Talschotter. Daneben ein Teich von **ca. 18 × 10 m** mit Schilf und einem Steg, eine Wiese mit den Blumen der Almen und ein Bienenhaus aus Holz. An der Lauchgasse liegt der Wirtschaftshof von **ca. 20 × 14 m** mit Zufahrt.
+**Die Haupttreppe** *(Entwurf)*. Sie steht frei im Westen des Lichthofs, **ca. 8 × 7 m**, aus hellem Kalkstein. **17** Stufen führen **3 m** breit auf ein Podest, dort teilt sie sich in zwei Arme mit je **18** Stufen zur Galerie. Am Antritt halten zwei Bären aus Sandstein je eine Laterne; ihre Nasen sind blank, weil jedes Kind sie anfasst. Mit **35** Stufen von **16 cm** überwindet sie die **5,6 m** bis zum Obergeschoss.
+
+**Nebentreppe, Aufzug und Treppenturm.** Im Ostflügel liegen Nebentreppe und Aufzug in einem Streifen von **3,5 m** Breite, der Aufzug von **2015–2017** in einem Schacht aus Backstein; beide verbinden Souterrain, Hochparterre, Obergeschoss und Dachgeschoss. Im Südwesten führt die Wendeltreppe des Treppenturms durch alle Geschosse. Das Turmzimmer im Eckturm erreicht man vom Dachgeschoss.
+
+**Souterrain.** Kappendecken aus Backstein auf gusseisernen Säulen, die Wände weiß gefliest mit einem grünen Fries.
+
+| Bereich | Lage, Maße | Nutzung |
+|---|---|---|
+| Garderobe, Schließfächer, Toiletten | Nordflügel unter dem Vestibül | für die Gäste, über Treppe und Aufzug |
+| Werkstattgang mit Fenster | Ostflügel, **14 × 10,5 m** | Präparationswerkstatt hinter einem Fenster von **6 m** |
+| Zwei Werkräume | Südflügel Ost, je **ca. 11 × 12 m** | Museumspädagogik für Schulklassen |
+| Kinderwagenraum, Lager | Südflügel Mitte | |
+| Sammlung und Anlieferung | Westflügel und Südflügel West | Magazin der Tiere, klimatisiert; Tor zum Wirtschaftshof |
+
+**Hochparterre · Die Erdgeschichte.** Der Rundgang geht vom Vestibül im Uhrzeigersinn.
+
+| Raum | Lage, Maße | Ausstattung *(Entwurf)* |
+|---|---|---|
+| Saal 1 · Das warme Meer | Nordflügel Ost, **22 × 14 m**, mit einem Kabinett im Eckturm | gewölbte Decke in Meergrün mit gemalten Wellen und Licht, Boden aus poliertem Kalkstein voller Muschelschalen, Kamin mit zwei Seepferden |
+| Saal 2 · Die dunkle Lagune | Ostflügel, **14 × 10,5 m** | schwarzblaue Kassettendecke mit goldenen Fischen, Wände aus dunklem Schiefer, Boden aus schwarzem Marmor |
+| Saal 3 · Das Gebirge | Südflügel Ost, **22 × 14 m** | Balkendecke, ringsum ein gemaltes Panorama der Gipfel von der Stadt aus, Kamin aus allen Gesteinen des Tals übereinander |
+| Gartensaal mit Café | Mitte Südflügel, **14 × 12 m** | weiß-goldener Stuck mit Ranken, Spiegel zwischen den Fenstern, **drei** Fenstertüren zur Arkade, Tresen aus Marmor und Messing |
+| Saal 4 · Das Eis | Südflügel West, **22 × 14 m** | Decke aus Stuck wie Eiszapfen, weiß und hellblau, Lüster aus geschliffenem Glas, Boden aus hellem Terrazzo mit eingelegtem Kies |
+| Saal 5 · Die Höhle | Westflügel, **14 × 14 m** | die nachgebaute Höhle; davor ein Vorraum mit Eichentäfelung und einem Portal in Form zweier Höhlenbären |
+| Saal 6 · Das Kabinett der Le Goffs | Nordwestecke, **14 × 14 m**, mit dem Erker | wie 1909: Wände in gepresstem Leder, Vitrinen aus Nussbaum bis unter die Kassettendecke, eine umlaufende Leiter auf Messingschiene, im Erker die beiden Schreibtische |
+| Museumsladen | Nordflügel westlich des Vestibüls, **8 × 14 m** | die alten Schubladenschränke der Steinsammlung als Regale, Kamin mit Murmeltieren |
+
+**Obergeschoss · Die Tierwelt.** Von der Galerie aus wieder im Uhrzeigersinn, erst durch die Zeit seit dem Eis, dann vom Fluss bis zu den Graten.
+
+| Raum | Lage, Maße | Ausstattung *(Entwurf)* |
+|---|---|---|
+| Saal 7 · Nach dem Eis | Nordflügel westlich der Loggia, **8 × 14 m** | Wandbild von der Tundra bis zum Wald, das um den Saal läuft; Kamin mit Rentieren |
+| Saal 8 · Gegangen und zurückgekehrt | Mitte Nordflügel, **14 × 14 m** | der Festsaal des Hauses: Spiegelgewölbe mit einem gemalten Himmel, in dem ein Bartgeier kreist, drei Lüster aus Messing, dahinter die Loggia mit Blick auf das Südtor |
+| Saal 9 · Fluss, Auwald und See | Nordflügel Ost, **22 × 14 m** | Wände aus blaugrünen Fliesen mit Schilf und Kranichen, Fenster mit farbigem Glas, Kamin mit zwei Fischottern |
+| Saal 10 · Weiden und Vorland | Ostflügel, **14 × 10,5 m** | Holzdecke mit gemalten Hecken durch alle vier Jahreszeiten |
+| Saal 11 · Der Bergwald | Südflügel Ost, **22 × 14 m** | geschnitzte Stützen als Baumstämme, deren Äste die Decke tragen, dunkler Eichenboden, Kamin mit einem Hirsch |
+| Saal 12 · Die Almen | Mitte Südflügel, **14 × 14 m** | bemalte Holzdecke mit den Blumen der Almen, **drei** Fenster zur Terrasse über der Arkade |
+| Saal 13 · Wände und Grate | Südflügel West, **22 × 14 m** | Decke in hellem Blau, Wände in rauem Kalkstein, Kamin mit zwei Steinböcken |
+| Saal 14 · Hören und Forschen | Westflügel, **14 × 14 m** | Nischen mit Polstern in gewölbten Muscheln aus Stuck, die den Schall sammeln |
+| Saal 15 · Forscherzimmer | Nordwestecke, **14 × 14 m**, mit dem Erker | Bibliothekstäfelung mit einer kleinen Empore, lange Tische mit grünen Lampen |
+
+**Dachgeschoss und Turm.** Unter dem Dach liegen die Sammlung der Vögel und Insekten, die Bibliothek der Le Goffs und die Büros; nicht öffentlich. Im Turmzimmer steht ein Fernrohr zum Gebirge, offen bei Führungen.
+
+**Was durch das Haus führt.** Zusammen sind es **ca. 3.200 m²** Ausstellung. Drei Dinge begleiten den Rundgang:
+- **Das Zeitband:** Ein Messingband im Boden läuft vom Vestibül durch das Hochparterre bis in die Höhle, **96 m** für 240 Millionen Jahre; ein Kinderschritt von **40 cm** ist eine Million Jahre. Der Mensch kommt erst auf den letzten zwölf Zentimetern.
+- **Texte in drei Höhen:** auf Kinderhöhe ein Murmeltier, das fragt, auf Augenhöhe der Text für alle, dazu Klappen mit „Wer es genau wissen will“.
+- **Das Forscherheft:** in jedem Saal eine Frage und ein Stempel; für das volle Heft gibt es im Forscherzimmer den Forscherausweis.
+
+**Was in den Räumen zu sehen und zu tun ist.**
+- **Lichthof:** ein aufgerichteter Grizzly, ein Wapiti und unter der Galerie ein Bartgeier mit ausgebreiteten Flügeln. An der Waage fragt eine Tafel: „Wie viele Kinder wiegen so viel wie der Grizzly?“ Die Abwurfstange des Wapiti darf man anheben, ein Spiegel am Boden zeigt den Bartgeier von unten.
+- **Werkstattgang:** Durch das Fenster sieht man der Präparatorin zu; freitags heißt es „Frag die Präparatorin“. Eine Tafel erklärt, woher die Tiere kommen: Fallwild und Verkehrsopfer, für das Museum stirbt kein Tier.
+- **Saal 1 · Das warme Meer:** Kalkplatten mit Muschelschalen zum Anfassen und ein Modell des Meeresbodens. Auf Kalk und Schiefer träufelt man Essig: Der Kalk schäumt, der Schiefer kaum. Der Stadtplan „Du stehst auf dem Meeresboden“ zeigt, welche Häuser aus diesem Kalk gebaut sind, und schickt die Kinder auf die Suche nach Muscheln in den Mauern der Stadt.
+- **Saal 2 · Die dunkle Lagune:** Schieferplatten mit Fischen und Farnen; an der Riechplatte riecht der Stein nach Öl. An der Spaltbank spalten Kinder bei Führungen selbst Platten. „Ohne Lagune keine Kur“ zeigt den Weg vom Schiefer über das Heilöl zum Kurhaus.
+- **Saal 3 · Das Gebirge:** ein aufklappbares Modell mit den Schichten. Mit einer Kurbel schiebt man zwei Kontinente zusammen, bis sich die Schichten auffalten. Am Wassertisch läuft Wasser durch den Kalk, staut sich am Schiefer und tritt als Quelle aus; dazu die Frage „Woher kommt dein Leitungswasser?“
+- **Saal 4 · Das Eis:** Auf dem Sandtisch wandern Gletscher und Fluss als Licht von oben. Man schiebt einen Eisblock mit Steinen über eine Platte und sieht den Schliff. An der Wand ist angezeichnet, wie hoch das Eis über der Stadt stand, daneben der Turm der Kathedrale.
+- **Saal 5 · Die Höhle:** Man geht mit der Taschenlampe hinein, findet Feuerstelle, Klingen aus Feuerstein und die Knochen von Höhlenbär, Steinbock und Gämse und ordnet sie zu. An der Feuerstelle stehen drei Fragen: „Wer saß hier? Was hat er gegessen? Wovor hatte er Angst?“
+- **Saal 6 · Das Kabinett der Le Goffs:** Alphonses erste Präparate und Madeleines Steine mit ihren Zetteln, in den Vitrinen von 1909. „Sammeln damals und heute“ erzählt, wie Alphonse für die Sammlung auch Tiere schießen ließ und warum das niemand mehr tut. Am Bestimmungstisch legt man den eigenen Stein vor und schreibt einen Fundzettel wie Madeleine.
+- **Saal 7 · Nach dem Eis:** Unter dem Mikroskop liegen Pollen aus dem Seeton des Kranichsees; an der Legewand ordnet man, wer zuerst kam: Tundra, Kiefer, Laubwald, Mensch.
+- **Saal 8 · Gegangen und zurückgekehrt:** Bartgeier, Wolf, Luchs und Bär, Biber und Fischotter. Am Hörrohr sprechen eine Hirtin, ein Jäger und eine Rangerin über den Wolf, jeder aus seiner Sicht. An der Wand steht „Wolf auf deiner Alm, was tust du?“, und die Besucher hängen ihre Antwort dazu. Daneben Herdenschutzhunde und eine Karte mit den Wegen der besenderten Bartgeier vom Amt 69.
+- **Saal 9 · Fluss, Auwald und See:** Dioramen mit Biber, Fischotter und Kranichen. Durch den Biberbau kriecht man hindurch, im Becken mit Lupen leben Kleintiere aus dem Museumsteich, und die Zugkarte zeigt, woher die Kraniche kommen und wann.
+- **Saal 10 · Weiden und Vorland:** eine Hecke im Querschnitt mit allen, die darin wohnen, Silhouetten der Greifvögel zum Bestimmen und die Frage: „Was braucht eine Weide, damit sie Bauern und Tieren reicht?“
+- **Saal 11 · Der Bergwald:** Rothirsch, Wapiti, Reh und Elch, Wolf, Puma und Schwarzbär. Am Netz „Wer frisst wen?“ zieht man an einem Seil und sieht, was alles mitwackelt. Duftboxen mit Harz, Pilzen und Fuchs; ein Lawinenstrich zeigt, warum die Bären dort im Frühsommer graben.
+- **Saal 12 · Die Almen:** Murmeltier, Birkhuhn und Auerhuhn. In den Murmeltierbau kriecht man hinein, und es pfeift; die Almblumen darf man anfassen. „Wie verhalte ich mich?“ handelt von Herden, Hunden und Wanderern.
+- **Saal 13 · Wände und Grate:** Gämse, Steinbock, Dickhornschaf, Schneeziege, Schneehuhn und Mauerläufer. An den Hörnern des Steinbocks zählt man die Jahresringe, auf der Höhenleiter steigt man Stufe um Stufe zum Grat. Die Frage am Ende: „Wohin sollen die Tiere der Grate, wenn es wärmer wird?“
+- **Saal 14 · Hören und Forschen:** der Hörgang mit den Stimmen der Tiere zum Raten, der Spurenboden, in dem man Abdrücke gießt, und Schubladen mit Fellen und Federn zum Fühlen.
+- **Saal 15 · Forscherzimmer:** Lupen, Mikroskope und Bestimmungsbücher, der „Fund der Woche“, Stempel und Ausweis.
+
+**Der Museumsgarten.** Hinter dem Bau ein Garten von **ca. 78 × 62 m**, mit Wegen aus Kies und alten Linden an den Rändern. Darin ein Gesteinsgarten mit großen Blöcken der Gesteine des Tals in der Reihenfolge, in der sie im Berg liegen: unten Kalk und Dolomit der unteren Bank, darüber der dunkle Schiefer, darüber Kalk und Dolomit der oberen Bank, davor ein Findling aus der Moräne und ein Haufen Talschotter. Daneben ein Teich von **ca. 18 × 10 m** mit Schilf und einem Steg, eine Wiese mit den Blumen der Almen und ein Bienenhaus aus Holz. An der Lauchgasse liegt der Wirtschaftshof von **ca. 20 × 14 m** mit Zufahrt.
 
 **Im Advent.** Laternen im Garten, und im Lichthof hängt ein Stern aus Holz unter dem Glasdach.
 

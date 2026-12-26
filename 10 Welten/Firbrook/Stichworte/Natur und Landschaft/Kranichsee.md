@@ -44,6 +44,8 @@ See, ca. 2,2 km² · Nordwesten des Kessels, ca. 996 m
   - [[Buch_der_Menschen_Firbrook#Altwiek]]
 - [[Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine#Ruderclub Firwater]]
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · A]]
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#1 · Wie Gebirge und Tal entstanden]]

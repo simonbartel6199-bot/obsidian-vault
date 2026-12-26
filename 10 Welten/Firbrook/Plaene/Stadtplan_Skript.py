@@ -3458,7 +3458,19 @@ _g(_m71r(98.0, 112.0, 60.0, 80.0), P["weg"], "ST-71 Wirtschaftshof 20 x 14 m mit
 _g(MUSEUM71, P["bau"], "ST-71 Naturkundemuseum, 58 x 42 m um den Lichthof, Flügel 14 m, Traufe 14 m, First ca. 21 m, neoflämische Renaissance 1906-1909", 1.0, 0.6)
 _g(MUSEUM71_HOF, P["papier"], "ST-71 Lichthof 30 x 14 m unter Glasdach, Scheitel ca. 18 m", 1.0, 0.4)
 _g(MUSEUM71_TURM, P["bau"], "ST-71 Eckturm 7 x 7 m, Spitzhelm ca. 30 m, Wetterfahne ca. 31,5 m", 1.0, 0.6)
-_g(_m71r(8.0, 14.0, 41.0, 49.0), P["papier"], "ST-71 Freitreppe vor dem Mittelrisalit, neun Stufen", 0.9, 0.4)
+_g(_m71r(6.9, 13.2, 41.0, 49.0), P["papier"], "ST-71 Podest und Freitreppe vor dem Portal, neun Stufen", 0.9, 0.4)
+_g(_m71r(9.2, 12.6, 50.0, 65.0), P["weg"], "ST-71 Rampe in vier Läufen zu 6 m, zwei Bahnen", 0.9, 0.4)
+_g(_m71r(13.2, 14.0, 38.0, 52.0), P["bau"], "ST-71 Mittelrisalit 14 m, 0,8 m vorgezogen", 1.0, 0.4)
+for _b71 in (27.0, 63.0):                                          # Seitenrisalite an Ring- und Gartenfront
+    _g(_m71r(13.4, 14.0, _b71 - 3.7, _b71 + 3.7), P["bau"], "ST-71 Seitenrisalit zum Ring, 7,3 m, 0,6 m vorgezogen", 1.0, 0.4)
+    _g(_m71r(56.0, 56.6, _b71 - 3.7, _b71 + 3.7), P["bau"], "ST-71 Seitenrisalit zum Garten, 7,3 m, 0,6 m vorgezogen", 1.0, 0.4)
+for _a71 in (25.5, 44.5):                                          # Seitenrisalite an Ost- und Westfront
+    _g(_m71r(_a71 - 3.8, _a71 + 3.8, 15.4, 16.0), P["bau"], "ST-71 Seitenrisalit zur Herluinstraße, 7,6 m", 1.0, 0.4)
+    _g(_m71r(_a71 - 3.8, _a71 + 3.8, 74.0, 74.6), P["bau"], "ST-71 Seitenrisalit nach Westen, 7,6 m", 1.0, 0.4)
+_g(_m71r(56.0, 60.5, 35.0, 55.0), P["papier"], "ST-71 Arkade 20 x 4,5 m vor dem Gartensaal, darüber die Terrasse", 1.0, 0.5)
+_pkt(_m71(56.4, 74.4), 2.7, P["bau"], "ST-71 Treppenturm an der Südwestecke, Durchmesser 5,4 m, welsche Haube ca. 26 m")
+_pkt(_m71(13.6, 72.0), 1.7, P["bau"], "ST-71 Erker an der Nordwestecke")
+_pkt(_m71(35.0, 45.0), 2.1, P["bau"], "ST-71 Dachreiter mit Laterne auf dem Glasdach, ca. 26 m")
 for _s9 in (7.3, 14.6):                                                                             # drei Schiffe von je 7,3 m, Brandwände von West nach Ost
     _gbl9 = np.array([_l9p - _l9u * _s9, _l9p - _l9u * _s9 + _l9n * 36.0])
     w(f'<path d="M{_gbl9[0][0]:.1f},{_gbl9[0][1]:.1f} L{_gbl9[1][0]:.1f},{_gbl9[1][1]:.1f}" stroke="{P["kontur"]}" stroke-width="0.4" stroke-dasharray="2 1.5" fill="none"/><!-- ST-69 Brandwand zwischen zwei Schiffen -->')

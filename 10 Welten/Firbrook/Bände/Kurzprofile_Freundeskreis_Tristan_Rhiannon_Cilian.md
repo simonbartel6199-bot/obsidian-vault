@@ -453,7 +453,7 @@ Man begegnet ihr in der Kita, auf den Waldwegen mit einer Reihe Kinder hinter si
 | **Alter** | 29 (geboren 21. Juni 1997) |
 | **Wohnort** | Wohnung in den Hintergassen, Glenhaven; allein |
 | **Zuordnung** | Tristans Freundin aus der Blockkirche, seit der Messdienerzeit |
-| **Beruf** | Präparatorin am Naturkundemuseum *(offen)* |
+| **Beruf** | Präparatorin am Naturkundemuseum |
 | **Körpergröße** | 1,70 m |
 | **Beziehungsstatus** | Single |
 
@@ -479,7 +479,7 @@ Was sie nicht zeigt: dass es ihr wehtut, wenn er sie „wie eine Schwester“ ne
 
 ### IV · Beruf und Alltag
 
-Síomha ist biologische Präparatorin, ausgebildet an einer Fachschule außerhalb des Tals, und arbeitet am Naturkundemuseum *(offen)*. Sie bereitet Tiere für die Sammlung und die Ausstellung auf; dazu kommen Fallwild aus dem Nationalpark und Vögel für Schulen und Hütten. Den Nationalpark führt das Amt 69 im [[Organisationsband_Stadtverwaltung|Organisationsband Stadtverwaltung]].
+Síomha ist biologische Präparatorin, ausgebildet an einer Fachschule außerhalb des Tals, und arbeitet am Naturkundemuseum. Sie bereitet Tiere für die Sammlung und die Ausstellung auf; dazu kommen Fallwild aus dem Nationalpark und Vögel für Schulen und Hütten. Den Nationalpark führt das Amt 69 im [[Organisationsband_Stadtverwaltung|Organisationsband Stadtverwaltung]].
 
 Ihr Tag richtet sich nach der Arbeit auf dem Tisch. Morgens läuft sie oft eine Runde am Hang, im Winter geht sie vor der Arbeit auf Tourenski hinauf. Erreichbar ist sie fast immer, nur nicht, wenn sie mit der Pinzette arbeitet; dann ruft sie später zurück. An Wochenenden ist sie oft am Berg und nicht erreichbar.
 

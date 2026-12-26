@@ -5866,7 +5866,21 @@ Stadtgebiet 100.0 km² (Grenze bei geglätteter Höhe 1035 m) -->
 <path d="M11986.6,11555.9 L11988.0,11597.8 L11930.0,11599.8 L11928.6,11557.8 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.6"/><!-- ST-71 Naturkundemuseum, 58 x 42 m um den Lichthof, Flügel 14 m, Traufe 14 m, First ca. 21 m, neoflämische Renaissance 1906-1909 -->
 <path d="M11973.1,11570.3 L11973.5,11584.3 L11943.5,11585.3 L11943.1,11571.3 Z" fill="#f4f1ea" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Lichthof 30 x 14 m unter Glasdach, Scheitel ca. 18 m -->
 <path d="M11988.0,11554.3 L11988.3,11561.3 L11981.3,11561.5 L11981.0,11554.5 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.6"/><!-- ST-71 Eckturm 7 x 7 m, Spitzhelm ca. 30 m, Wetterfahne ca. 31,5 m -->
-<path d="M11961.4,11550.7 L11961.6,11556.7 L11953.6,11557.0 L11953.4,11551.0 Z" fill="#f4f1ea" fill-opacity="0.9" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Freitreppe vor dem Mittelrisalit, neun Stufen -->
+<path d="M11961.3,11549.6 L11961.6,11555.9 L11953.6,11556.2 L11953.3,11549.9 Z" fill="#f4f1ea" fill-opacity="0.9" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Podest und Freitreppe vor dem Portal, neun Stufen -->
+<path d="M11952.4,11552.2 L11952.5,11555.6 L11937.6,11556.1 L11937.4,11552.7 Z" fill="#cbbfa2" fill-opacity="0.9" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Rampe in vier Läufen zu 6 m, zwei Bahnen -->
+<path d="M11964.6,11555.8 L11964.6,11556.6 L11950.6,11557.1 L11950.6,11556.3 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Mittelrisalit 14 m, 0,8 m vorgezogen -->
+<path d="M11979.3,11555.5 L11979.3,11556.1 L11971.9,11556.4 L11971.9,11555.8 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit zum Ring, 7,3 m, 0,6 m vorgezogen -->
+<path d="M11980.7,11598.1 L11980.7,11598.7 L11973.3,11598.9 L11973.3,11598.3 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit zum Garten, 7,3 m, 0,6 m vorgezogen -->
+<path d="M11943.3,11556.7 L11943.3,11557.3 L11935.9,11557.6 L11935.9,11557.0 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit zum Ring, 7,3 m, 0,6 m vorgezogen -->
+<path d="M11944.7,11599.3 L11944.7,11599.9 L11937.3,11600.2 L11937.3,11599.6 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit zum Garten, 7,3 m, 0,6 m vorgezogen -->
+<path d="M11987.4,11563.5 L11987.7,11571.1 L11987.1,11571.1 L11986.8,11563.5 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit zur Herluinstraße, 7,6 m -->
+<path d="M11928.9,11565.5 L11929.1,11573.1 L11928.5,11573.1 L11928.3,11565.5 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit nach Westen, 7,6 m -->
+<path d="M11988.1,11582.5 L11988.3,11590.1 L11987.7,11590.1 L11987.5,11582.5 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit zur Herluinstraße, 7,6 m -->
+<path d="M11929.5,11584.5 L11929.8,11592.1 L11929.2,11592.1 L11928.9,11584.5 Z" fill="#5c5442" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.4"/><!-- ST-71 Seitenrisalit nach Westen, 7,6 m -->
+<path d="M11969.0,11598.5 L11969.2,11603.0 L11949.2,11603.7 L11949.0,11599.2 Z" fill="#f4f1ea" fill-opacity="1.0" stroke="#2a2622" stroke-width="0.5"/><!-- ST-71 Arkade 20 x 4,5 m vor dem Gartensaal, darüber die Terrasse -->
+<circle cx="11929.6" cy="11600.2" r="2.7" fill="#5c5442" fill-opacity="1.0" stroke="none"/><!-- ST-71 Treppenturm an der Südwestecke, Durchmesser 5,4 m, welsche Haube ca. 26 m -->
+<circle cx="11930.6" cy="11557.4" r="1.7" fill="#5c5442" fill-opacity="1.0" stroke="none"/><!-- ST-71 Erker an der Nordwestecke -->
+<circle cx="11958.3" cy="11577.8" r="2.1" fill="#5c5442" fill-opacity="1.0" stroke="none"/><!-- ST-71 Dachreiter mit Laterne auf dem Glasdach, ca. 26 m -->
 <path d="M12243.2,11580.5 L12273.9,11599.3" stroke="#2a2622" stroke-width="0.4" stroke-dasharray="2 1.5" fill="none"/><!-- ST-69 Brandwand zwischen zwei Schiffen -->
 <path d="M12247.0,11574.3 L12277.7,11593.1" stroke="#2a2622" stroke-width="0.4" stroke-dasharray="2 1.5" fill="none"/><!-- ST-69 Brandwand zwischen zwei Schiffen -->
 <text x="12260" y="11589" font-family="Georgia, serif" font-size="6" fill="#1a1a1a" font-weight="normal" text-anchor="middle" font-style="italic" stroke="#f4f1ea" stroke-width="1" paint-order="stroke">Lager 9</text>

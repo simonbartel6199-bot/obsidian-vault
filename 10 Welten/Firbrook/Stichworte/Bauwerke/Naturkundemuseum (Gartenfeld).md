@@ -29,10 +29,10 @@ Baujahre 1906–1909, Umbau 2015–2017 · neoflämische Renaissance des Bahnhof
 - Grundstück und Lage: Das Grundstück nimmt den ersten Block des Bahnhofsviertels westlich der Herluinstraße ein, ca. 78 × 112 m, zwischen Rhiannonring im Norden, Herluinstraße im Osten und Lauchgasse im Süden; im Westen grenzt es an die Gärten der Häuser an der Rotkohlstraße.
 - Grundriss: Ein Viereck von 58 × 42 m um einen überdachten Lichthof, die vier Flügel je 14 m tief.
 - Maßkette: Sockel 1,4 m + Hochparterre 5,6 m + Obergeschoss 5,6 m + Kranzgesims 1,4 m = Traufe 14 m; bei 14 m Flügeltiefe und 45° steigt das Dach um 7 m auf ca. 21 m.
-- Die Front zum Ring: 15 Fensterachsen: in der Mitte der Risalit mit drei Achsen, 14 m breit und 0,8 m vorgezogen, links und rechts je sechs.
-- Wand: Roter Backstein mit Bändern aus hellem Haustein, im Hochparterre ganz gebändert; Reihen schwarz glasierter Ziegel unter dem Kranzgesims.
-- Portal und Rampe: Eine Freitreppe aus Kalkstein mit neun Stufen von 15,5 cm führt in der Mitte des Risalits zum Portal: ein Rundbogen von 3,6 m Weite in einem Gewände aus Sandstein, darin eine zweiflügelige Tür aus geschnitzter Eiche mit Oberlicht.
-- Fenster: Hohe Kreuzstockfenster aus Holz, weiß gefasst, im Hochparterre ca. 1,6 × 3,8 m, im Obergeschoss ca. 1,6 × 3,4 m, die Oberlichter mit Bleiverglasung; im Souterrain niedrige Fenster mit Gittern über dem Sockel.
+- Die Front zum Ring: Eine Folge von Giebeln zwischen zwei Ecken, die sich nicht gleichen.
+- Portal, Balkon und Loggia: Eine Freitreppe aus Kalkstein mit neun Stufen von 15,5 cm, 8 m breit, führt auf ein Podest; an ihrem Fuß stehen auf zwei Wangen dreiarmige Kandelaber aus Gusseisen.
+- Die übrigen Fronten: Zur Herluinstraße und nach Westen elf Achsen mit je zwei Seitenrisaliten unter Treppengiebeln, zwischen ihnen ein Zwerchhaus.
+- Der Eckturm: Vier Seiten mit Eckquaderung, im obersten Geschoss auf jeder Seite drei Rundbogenfenster, darüber ein Gesims auf Konsolen und eine Balustrade mit vier Ecktürmchen.
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Mühlkanal]]
