@@ -85,6 +85,25 @@ def ferien():
     return _FERIEN
 
 
+_FT = {}
+
+
+def feiertag(d):
+    """Name des Feiertags nach der Rahmenfestlegung oder None (Muttertag ist ohnehin Sonntag)."""
+    if d.year not in _FT:
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import weltdb
+            _FT[d.year] = weltdb.feiertage(d.year)
+        except Exception:
+            _FT[d.year] = {}
+    return _FT[d.year].get(d)
+
+
+def _wt(d):
+    """Wochentag für Wochentagsregeln: an Feiertagen gilt der Sonntag (Themenband Wirtschaft und Handel)."""
+    return 6 if feiertag(d) else d.weekday()
+
+
 def passt(regel, d):
     """True/False, ob die Regel auf das Datum fällt; None, wenn die Regel nicht lesbar ist."""
     r = re.sub(r"\(.*?\)", " ", regel.lower().replace("’", "'")); j = d.year
@@ -263,7 +282,7 @@ def passt(regel, d):
         for i, w in enumerate(WTG):
             if re.match(r"\s*(?:(?:montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)s?\s*(?:und|,)\s*)*" + w, r) and re.search(r"\b" + w + r"s?\b", r[:60]):
                 tage.add(i)
-    if tage: return d.weekday() in tage
+    if tage: return _wt(d) in tage
     if r.strip().startswith(("im winter",)): return d.month in (12, 1, 2)
     return None
 

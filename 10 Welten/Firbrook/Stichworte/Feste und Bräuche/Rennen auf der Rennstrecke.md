@@ -112,4 +112,3 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - [[Wochenraster_Firbrook]]
   - [[Wochenraster_Firbrook#Di 29.12.2026]]
   - [[Wochenraster_Firbrook#Do 31.12.2026]]
-  - [[Wochenraster_Firbrook#Fr 01.01.2027]]

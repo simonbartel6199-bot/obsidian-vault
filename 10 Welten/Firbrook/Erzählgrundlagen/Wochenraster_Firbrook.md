@@ -12,13 +12,13 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** |  |  |  |  |  | zu Hause |
-| **Esme** |  |  |  |  |  | zu Hause |
+| **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Esme** |  | Kindergottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Justine** |  |  |  |  |  | zu Hause |
 | **Maëlle** |  |  |  |  |  | zu Hause |
-| **Tristan** |  |  |  |  |  | zu Hause |
-| **Rhiannon** | Wochenmarkt: um 5 Uhr laden (05:00–13:00) | … | … |  |  | zu Hause |
-| **Cilian** | Wochenmarkt: um 5 Uhr laden (05:00–13:00) | … | … |  |  | zu Hause |
+| **Tristan** |  | Messe (10:00–12:00) |  |  |  | zu Hause |
+| **Rhiannon** |  |  |  |  |  | zu Hause |
+| **Cilian** |  |  |  |  |  | zu Hause |
 | **Senara** |  |  |  |  |  | zu Hause |
 
 ## So 27.12.2026
@@ -90,11 +90,11 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** | Fahrercoach für Formelserie und Cuprennen (08:00–17:00) | … | … | … |  | zu Hause |
-| **Esme** | Laden (08:00–18:00) | … | … | … |  | zu Hause |
+| **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Esme** |  | Kindergottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Justine** | Backstube ab 5 Uhr (05:00–18:00) | … | … | … |  | zu Hause |
-| **Maëlle** |  | Boutique (09:30–18:30) | … | … | … | zu Hause |
-| **Tristan** |  | Arbeit im Homeoffice (09:00–15:00) | … | … |  | zu Hause |
+| **Maëlle** |  |  |  |  |  | zu Hause |
+| **Tristan** |  | Messe (10:00–12:00) |  |  |  | zu Hause |
 | **Rhiannon** |  |  |  |  |  | zu Hause |
 | **Cilian** |  |  |  |  |  | zu Hause |
 | **Senara** |  |  |  |  |  | zu Hause |

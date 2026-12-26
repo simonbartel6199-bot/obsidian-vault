@@ -18,7 +18,7 @@ import datetime as dt, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HIER)
-import weltdb, inhalt_pruefen as IP
+import weltdb, termine, inhalt_pruefen as IP
 
 RASTER = os.path.join(HIER, "..", "Erzählgrundlagen", "Wochenraster_Firbrook.md")
 ZEITEN = [("Morgen", 6, 9), ("Vormittag", 9, 12), ("Mittag", 12, 14), ("Nachmittag", 14, 18), ("Abend", 18, 22), ("Nacht", 22, 30)]
