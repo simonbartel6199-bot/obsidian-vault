@@ -200,7 +200,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 **In die Stadt.** Mit ihrem Peugeot über den MacPherson-Hofweg, einen Feldweg von rund 1,7 km, und weiter in die Stadt: bis zum Hauptplatz rund 7,5 km, im Alltag eine Viertelstunde. In die Neustadt darf sie nach 9 Uhr nicht mehr hineinfahren.
 
-**Zum Markt.** Mittwochs und samstags fährt die Familie Stand und Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf. Rhiannon fährt im Hofwagen mit; nach dem Markt bringt sie ihn aus der Altstadt, stellt ihn vor dem Tor ab und geht zu Fuß ins Café Justine.
+**Zum Markt.** Mittwochs und samstags fährt die Familie das Marktmobil mit der Ware vor 7 Uhr auf den Hauptplatz, wenn Lieferverkehr in die Altstadt noch darf. Rhiannon fährt mit; nach dem Markt bringt sie es aus der Altstadt, stellt es vor dem Tor ab und geht zu Fuß ins Café Justine.
 
 **Zu den Freunden.** Zu Ariane an den Bahnhof sind es rund 8,3 km, zu Kyle nach Glenhaven rund 13 km; im Sommer fährt sie bis in den Ollersgrund und steigt mit Bran zu ihm auf die Ollersalm.
 
