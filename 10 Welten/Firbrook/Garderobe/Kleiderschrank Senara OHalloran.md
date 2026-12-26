@@ -128,7 +128,7 @@ Marke: Garmin (Schriftzug unter dem Display)
 *Die Frisuren verstehen sich „als Ergänzung zu offen getragenem Haar – keine davon ist verbindlich“.*
 
 **6 · a · OFFENE WELLEN**  
-Über schulterlang, locker gewellt und offen getragen, tiefer Seitenscheitel, eine Seite fällt ins Gesicht.
+Lang, locker gewellt und offen getragen, tiefer Seitenscheitel, eine Seite fällt ins Gesicht.
 
 **6 · b · PFERDESCHWANZ MIT SCHLEIFE**  
 Lang, mit dem Lockenstab gewellt, am Hinterkopf zum Pferdeschwanz zusammengenommen, ohne Scheitel nach hinten geführt, blaue Satinschleife am Ansatz.
