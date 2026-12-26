@@ -3196,6 +3196,18 @@
 },
 "name": "Born (Cupra Born Endurance 170 kW 79 kWh)"
 },
+"FB-FZ-00054": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "flüssigkeitsgekühlter Einzylinder mit 398 cm³ und vier Ventilen, 22,8 kW (32 PS) bei 7.000/min, 36 Nm bei 5.000/min, Sechsgang, Anti-Hopping-Kupplung, Kette; A2",
+"art": "Motorrad, bestellt, Lieferung Frühjahr 2027",
+"baujahr": "2027",
+"fahrzeugtyp": "Triumph Bonneville T40",
+"privat": "T40",
+"stellplatz": "MacPherson-Hof, Scheune"
+},
+"name": "T40 (Triumph Bonneville T40)"
+},
 "FB-G-00004": {
 "art": "dorf",
 "f": {

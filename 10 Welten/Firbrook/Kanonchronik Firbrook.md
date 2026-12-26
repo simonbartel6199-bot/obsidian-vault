@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `99fe3f3a` Cilian: Triumph Bonneville T40 bestellt (Lieferung Frühjahr 2027), Motorradausrüstung Kleiderschrank Kapitel 9
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- **neu:** T40 (Triumph Bonneville T40) (fahrzeug) – Typ Triumph Bonneville T40
+
 ## 2026-12-26 · `973f50f1` Rhiannon: inhaltliche Überarbeitung (Ungeduld, Woche, Liebesleben, Konto ohne Namen; Simon, Tristan, Senara folgen)
 
 **Fahrzeuge, Teams und Feste** (2)

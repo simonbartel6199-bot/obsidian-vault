@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 11 offene Punkte in 12 Dateien.**
+**129 Entwürfe, 12 offene Punkte in 13 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -182,6 +182,12 @@ dokumentart: arbeit
 |---|---|---|---|
 | Einsatzchronik Firbrook | 22 | Entwurf | / Mo 21.12.2026 / 0:31 / B 1 Mülltonne / Eannaplatz / TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg / HLF an der Einsatzstelle 0:41, Mülltonne mit einem C- |
 | Einsatzchronik Firbrook | 23 | Entwurf | / Mo 21.12.2026 / 10:38 / B BMA / Haus am Eannaplatz, Feldrainweg 27a / HLF 20 (1/46-1), TLF 20/40 (1/24-1), DLK (1/34-1), KdoW C-Dienst (1/10-2); B-Dienst (1/1 |
+
+## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 2 · Übersicht | 38 | offen | / T40 / Cilian MacPherson / Motorrad, bestellt, Lieferung Frühjahr 2027 / 2027 / Triumph Bonneville T40 / Länge *(offen)* × 0,82 × 1,08 m / fahrfertig 191 kg /  |
 
 ## Bände/Organisationsband_Polizei.md (1)
 
