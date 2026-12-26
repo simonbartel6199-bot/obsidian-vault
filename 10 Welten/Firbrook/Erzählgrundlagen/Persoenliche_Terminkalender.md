@@ -181,7 +181,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens, wenn auf dem Hof etwas ansteht, bleibt sie dort** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens dabei, nicht immer: wenn auf dem Hof etwas ansteht, bleibt sie dort** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson, meistens auch Cilian · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 ### Jahreslauf
 
@@ -193,7 +193,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird; meistens, wenn auf dem Hof eine Maschine stillliegt, bleibt er dort** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson, meistens auch Rhiannon · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird; meistens dabei, nicht immer: liegt auf dem Hof eine Maschine still, bleibt er dort** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson, meistens auch Rhiannon · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 **Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass** · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier · [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag|Vollprofil Cilian, Kap. XIV]]
 
@@ -240,8 +240,10 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 4. Februar | Éléonore Lecomte (2000) | [[Kurzprofile_MacPherson_Hof#Éléonore Lecomte\|Kurzprofile MacPherson-Hof]] |
 | 11. Februar | Didier Charbonneau (1966) | [[Kurzprofile_Charbonneau_Thibodeau#Didier Charbonneau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
 | 12. Februar | Ariane Dufour (2003) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Ariane Dufour\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
+| 17. Februar | Mélodie Sousa (2000) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Mélodie Sousa\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 25. Februar | Cariad Leone (2004) | [[Kurzprofile_Freundeskreis_Simon_Esme#Cariad Leone\|Kurzprofile Freundeskreis Simon und Esme]] |
 | 3. März | Mághnus O'Halloran (1976) | [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran\|Kurzprofile Umfeld Senara O'Halloran]] |
+| 9. März | Holly Brennan (1992) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Holly Brennan\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 14. März | Rhiannon MacPherson (2003) | [[Vollprofil_Rhiannon_MacPherson\|Vollprofil Rhiannon]] |
 | 22. März | Clémence Brion (1998) | [[Kurzprofile_Freundeskreis_Justine_Maelle#Clémence Brion\|Kurzprofile Freundeskreis Justine und Maëlle]] |
 | 24. März | Wade Coombs (1974) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Wade Coombs\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
@@ -258,10 +260,12 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 9. Juni | Catalina Madden (1991) | [[Kurzprofile_Praxis_Dr_Cote#Catalina Madden\|Kurzprofile Praxis Dr. Côté]] |
 | 13. Juni | Silvester Asselin (1985) | [[Kurzprofile_Freundeskreis_Justine_Maelle#Silvester Asselin\|Kurzprofile Freundeskreis Justine und Maëlle]] |
 | 21. Juni | Isabel Bartel (1951) | [[Kurzprofile_Familie_Bartel#Isabel Bartel\|Kurzprofile Familie Bartel]] |
+| 21. Juni | Síomha Wells (1997) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Síomha Wells\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 1. Juli | Dónal MacPherson (1966) | [[Kurzprofile_MacPherson_Hof#Dónal MacPherson\|Kurzprofile MacPherson-Hof]] |
 | 3. Juli | Damien Bartel (1970) | [[Kurzprofile_Familie_Bartel#Damien Bartel\|Kurzprofile Familie Bartel]] |
 | 27. Juli | Odile Charbonneau (1968) | [[Kurzprofile_Charbonneau_Thibodeau#Odile Charbonneau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
 | 29. Juli | Stella Julien (2000) | [[Kurzprofile_Freundeskreis_Simon_Esme#Stella Julien\|Kurzprofile Freundeskreis Simon und Esme]] |
+| 8. August | Darach Feldmann (1996) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Darach Feldmann\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 9. August | Marcella Renault (1968) | [[Kurzprofile_Freundeskreis_Justine_Maelle#Marcella Renault\|Kurzprofile Freundeskreis Justine und Maëlle]] |
 | 16. August | Dr. Valérie Côté (1978) | [[Kurzprofile_Praxis_Dr_Cote#Dr. Valérie Côté\|Kurzprofile Praxis Dr. Côté]] |
 | 23. August | Esme Bartel (2002) | [[Vollprofil_Esme_Bartel\|Vollprofil Esme]] |
@@ -276,6 +280,8 @@ Alle *fest*, jedes Jahr am selben Tag. Das Alter zählt vom Geburtsjahr an ([[Pr
 | 26. Oktober | Monique Bartel (1972) | [[Kurzprofile_Familie_Bartel#Monique Bartel\|Kurzprofile Familie Bartel]] |
 | 28. Oktober | Alison MacPherson (1968) | [[Kurzprofile_MacPherson_Hof#Alison MacPherson\|Kurzprofile MacPherson-Hof]] |
 | 4. November | Christophe Thibodeau (1970) | [[Kurzprofile_Charbonneau_Thibodeau#Christophe Thibodeau\|Kurzprofile Familien Charbonneau und Thibodeau]] |
+| 4. November | Naomi Corcoran (1999) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Naomi Corcoran\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |
 | 11. November | Maïka Robin (2000) | [[Kurzprofile_Freundeskreis_Simon_Esme#Maïka Robin\|Kurzprofile Freundeskreis Simon und Esme]] |
 | 28. November | Svea Dahl (1999) | [[Kurzprofile_Freundeskreis_Justine_Maelle#Svea Dahl\|Kurzprofile Freundeskreis Justine und Maëlle]] |
 | 10. Dezember | Cailean Iwanow (1998) | [[Kurzprofile_Freundeskreis_Simon_Esme#Cailean Iwanow\|Kurzprofile Freundeskreis Simon und Esme]] |
+| 12. Dezember | Chinedu MacNair (1998) | [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Chinedu MacNair\|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]] |

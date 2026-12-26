@@ -59,7 +59,7 @@ Mághnus trägt die Firma wie das Haus: als etwas, das man ihm anvertraut hat un
 
 **Was er nicht zeigt:** Angst, dass die Firma nach hundertsechsundzwanzig Jahren mit ihm endet. Darüber spricht er mit niemandem, nicht einmal mit Bronagh. Und er zeigt nicht, wie stolz er auf Senara ist. Er sagt es zu Kunden, nicht zu ihr.
 
-Er liebt seine Tochter, mehr als er sagen kann, und er kann es tatsächlich nicht sagen. Er zeigt es, indem er ihr den besten Saal gibt, ihren Account den Kunden zeigt und dienstags zwei Stunden für sie freihält.
+Er liebt seine Tochter, mehr als er sagen kann, und er kann es tatsächlich nicht sagen. Er zeigt es, indem er ihr den besten Saal gibt, ihren Account den Kunden zeigt und dienstagvormittags drei Stunden für sie freihält.
 
 ### IV · Beruf und Alltag
 
@@ -89,7 +89,7 @@ Die Bildnisse der Inhaber in der Halle hat er nach der Übergabe um das seines V
 
 **Was sich ändert, wenn er nicht da ist:** Die Firma läuft weiter, Bronagh und Justin können sie führen. Aber niemand hält die Fäden so zusammen wie er, und ohne ihn hätte Senara niemanden mehr, gegen den sie leise Nein sagen könnte.
 
-Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|privaten Beziehungsnetz]].
+Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umfeld|Privaten Netz · Umfeld]].
 
 ### VII · Eigenheiten
 
@@ -167,7 +167,7 @@ Dass Senara im Kirchenchor Neelville singt, in dem sie selbst als Mädchen gesun
 
 **Was sich ändert, wenn sie nicht da ist:** In der Firma fehlt die Küche, im Haus die Wärme. Und Senara hätte niemanden mehr, mit dem sie singt.
 
-Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|privaten Beziehungsnetz]].
+Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umfeld|Privaten Netz · Umfeld]].
 
 ### VII · Eigenheiten
 
@@ -250,7 +250,7 @@ Bis 2021 lebte er mit Sohn, Schwiegertochter und Enkelin in der Villa. Nach Maur
 
 **Was sich ändert, wenn er nicht da ist:** Senara hätte keinen Ort mehr, an dem niemand etwas von ihr will.
 
-Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|privaten Beziehungsnetz]].
+Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umfeld|Privaten Netz · Umfeld]].
 
 ### VII · Eigenheiten
 
@@ -323,7 +323,7 @@ Ins Tal kam er 2017 für die Stelle im Le Phare. Eine Familie mit hundertsechsun
 
 **Was sich ändert, wenn er nicht da ist:** Mághnus' Plan hätte keinen Mann mehr. Und Senara müsste sich nicht mehr fragen, warum sie bleibt.
 
-Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|privaten Beziehungsnetz]].
+Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umfeld|Privaten Netz · Umfeld]].
 
 ### VII · Eigenheiten
 
@@ -394,7 +394,7 @@ Senara kennt er seit der Oberstufe am Schulzentrum; 2017 waren sie zusammen auf 
 
 **Was sich ändert, wenn er nicht da ist:** Senara ginge nicht mehr in die erste Reihe, oder nur noch allein.
 
-Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|privaten Beziehungsnetz]].
+Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umfeld|Privaten Netz · Umfeld]].
 
 ### VII · Eigenheiten
 
@@ -463,7 +463,7 @@ Ophélie ist in der Unterstadt aufgewachsen, als jüngere von zwei Geschwistern;
 
 **Was sich ändert, wenn sie nicht da ist:** Senara hätte niemanden mehr, mit dem sie reden kann, wenn sie reden muss.
 
-Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook|privaten Beziehungsnetz]].
+Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umfeld|Privaten Netz · Umfeld]].
 
 ### VII · Eigenheiten
 
@@ -508,7 +508,7 @@ Seit 2021 steht sie hinter der Theke von Isabeaus Bar im Ostturm des Kurhotels, 
 
 ### V · Herkunft und Familie
 
-Aufgewachsen ist sie in der Fischerwiek, als Tochter einer Fischerfamilie. Ihr Vater fährt noch hinaus, ihre Mutter verkauft den Fang am Kai. Sonntags frühstückt sie dort, bevor sie schlafen geht.
+Aufgewachsen ist sie in der Fischerwiek, als Tochter einer Fischerfamilie. Ihr Vater ist früher hinausgefahren; heute fischt nur noch Knud Ingwersen. Sonntags frühstückt sie bei den Eltern am Kai, bevor sie schlafen geht.
 
 ### VI · Rolle im Gefüge
 

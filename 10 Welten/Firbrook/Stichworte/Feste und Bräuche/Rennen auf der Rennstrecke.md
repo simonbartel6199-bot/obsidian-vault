@@ -18,7 +18,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
 - Lichterketten an der Vorderkante des Kragdachs, ein Stern auf jedem Treppenturm; das Museum zeigt im Advent die Wagen der Schneerennen.
 - Gefahren werden Rallye- und Schneerennen auf der vollen Runde.
 - Eis- und Schneerennen, der Weihnachtsmarkt im Fahrerlager.
-- Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
+- Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA und WEC, die Firestone GT Series, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
 - Zum Rennsport kam sie spät: Mit achtzehn fuhr sie die ersten Trackdays am Ring, danach Lehrgänge, 2026 machte sie die Rennlizenz.
 - Bei den Trackdays auf dem Glenhaven Ring fährt er mit, wenn er einen Platz bekommt.
 - Im Obergeschoss des Sockels, neben den Konferenzräumen, liegen die Büros von Geschäftsführung, Verwaltung und Veranstaltungen und Verkauf, die Kasse für Karten und Trackdays und der Raum, in dem die Gesellschafterversammlung tagt.

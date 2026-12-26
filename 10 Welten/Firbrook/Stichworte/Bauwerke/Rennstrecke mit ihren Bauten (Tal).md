@@ -19,7 +19,7 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
 
 ## Stichworte
 - Name: Glenhaven Ring – Circuit Isabeau Fitz-Néel
-- Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
+- Heute: Im Sommer fahren eine lokale Formelserie, Läufe von IMSA und WEC, die Firestone GT Series, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen.
 - Umfang: Eine Rennstrecke von 5,8 km im Uhrzeigersinn mit 13 Kurven, dazu Boxenanlage, Rennleitung mit Zielturm, vier Tribünen und ein Zuschauerhang für zusammen 45.000 Zuschauer, Clubhaus, Eingangstor, vier Fußgängerbrücken und drei Bögen über der Strecke, …
 - Konstruktion und Wand: Stahlbeton und Stahl, außen ganz verputzt oder mit Stein verkleidet; Sichtbeton kommt nicht vor.
 - Ordnung: Jeder Bau ist symmetrisch um eine Mitte oder ruhig in die Länge gestreckt.

@@ -11,9 +11,9 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** die privaten Fahrzeuge der acht Hauptfiguren und den Wagen der Eltern O'Halloran, den Senara im Winter fährt, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, und die beiden Rennwagen, die Simon Bartel und Maëlle Thibodeau für ihre Teams fahren.
+**Es enthält:** die privaten Fahrzeuge der acht Hauptfiguren und den Wagen der Eltern O'Halloran, den Senara im Winter fährt, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, und die drei Rennwagen, die Simon Bartel und Maëlle Thibodeau für ihre Teams fahren.
 
-**Es regelt nicht:** wie die acht fahren und wohin (Vollprofile, Kapitel XIII), Besitz, Kauf und Wert (Vollprofile, Kapitel XII), die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs; den Defender, den Cilian am meisten fährt, gehört dem Hof und steht im [[Fuhrparkdokument_MacPherson_Hof|Fuhrparkdokument MacPherson-Hof]].
+**Es regelt nicht:** wie die acht fahren und wohin (Vollprofile, Kapitel XIII), Besitz, Kauf und Wert (Vollprofile, Kapitel XII), die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs; der Defender, den Cilian am meisten fährt, gehört dem Hof und steht im [[Fuhrparkdokument_MacPherson_Hof|Fuhrparkdokument MacPherson-Hof]].
 
 **Zieht mit:** [[Vollprofil_Simon_Bartel|Vollprofil Simon Bartel]] · [[Vollprofil_Esme_Bartel|Vollprofil Esme Bartel]] · [[Vollprofil_Justine_Charbonneau|Vollprofil Justine Charbonneau]] · [[Vollprofil_Maelle_Thibodeau|Vollprofil Maëlle Thibodeau]] · [[Vollprofil_Tristan_Gallant|Vollprofil Tristan Gallant]] · [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]] · [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]] · [[Hausbuch_Moenchsufer_54|Hausbuch Mönchsufer 54]] · [[Hausbuch_Blandovikastrasse_3|Hausbuch Blandovikastraße 3]] · [[Hausbuch_Blandovikastrasse_4|Hausbuch Blandovikastraße 4]] · [[Hausbuch_Groppenstrasse_14|Hausbuch Groppenstraße 14]] · [[Hausbuch_MacPherson_Hof|Hausbuch MacPherson-Hof]] · [[Vollprofil_Senara_OHalloran|Vollprofil Senara O'Halloran]] · [[Hausbuch_Kurstrasse_5|Hausbuch Kurstraße 5]] · [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]].
 
@@ -39,7 +39,7 @@ dokumentart: kanon
 | Shelby | Senara O'Halloran | Sportwagen, Oldtimer | 1967 | Shelby GT500 Fastback | 4,74 × 1,80 × 1,31 m | Leergewicht rund 1.490 kg | Kurstraße 5, Remise, Tor 4 |
 | RS 5 | Mághnus und Bronagh O'Halloran; im Winter fährt ihn Senara | Plug-in-Hybrid | 2026 | Audi RS 5 Limousine e-hybrid quattro | 4,90 × 1,95 × 1,43 m | Leergewicht 2.355 kg, zul. Gesamtmasse 2.905 kg | Kurstraße 5, Remise, Tor 3 |
 
-**Dreizehn Fahrzeuge:** acht Autos, drei Reisemobile und Camper, der Kaffeewagen und ein Motorrad im Aufbau; dazu die beiden Rennwagen in Kapitel 4, die den Teams gehören.
+**Fünfzehn Fahrzeuge:** neun Autos, drei Reisemobile und Camper, der Kaffeewagen und zwei Motorräder, eines im Aufbau, eines bestellt; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -183,7 +183,7 @@ dokumentart: kanon
 
 ## 4 · Rennwagen
 
-Beide gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen und Teams führt das [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]], Design, Anzug und Helm die Vollprofile, Kapitel XII.
+Alle drei gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen und Teams führt das [[Vereinsbuch_Motorsport|Vereinsbuch Motorsport]], das Design die Vollprofile, Kapitel XII, Anzug und Helm die Kleiderschränke.
 
 #### Audi #87 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick
 
@@ -193,6 +193,14 @@ Beide gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen un
 - **Motor und Antrieb:** 2,0-l-Vierzylinder-Turbo mit 1.984 cm³, rund 350 PS und rund 460 Nm; sequentielles Sechsganggetriebe mit Wippen am Lenkrad, Frontantrieb.
 - **Masse:** 1.285 kg.
 - **Klasse:** Tourenwagen nach den Regeln der TCR mit Leistungsausgleich zwischen den Marken.
+
+#### Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13
+
+- **Team und Fahrer:** FBM Racing, Simon Bartel, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot.
+- **Renningenieur:** Clayton Leblanc.
+- **Motor und Antrieb:** 5,5-l-V8-Saugmotor als Mittelmotor, je nach Leistungsausgleich rund 500 bis 600 PS; sequentielles Sechsganggetriebe, Hinterradantrieb.
+- **Masse:** rund 1.240 kg.
+- **Klasse:** GT3 nach FIA-Reglement mit Leistungsausgleich zwischen den Marken, Firestone GT Series.
 
 #### BMW #9 · BMW M2 Racing · aktuelle Generation · Neelville, beim Team
 

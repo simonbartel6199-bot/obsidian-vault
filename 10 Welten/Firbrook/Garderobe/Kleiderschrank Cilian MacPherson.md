@@ -32,8 +32,11 @@ Eine Café-Racer-Jacke mit braun durchscheinendem Abrieb und eine asymmetrische 
 **Unterwegs: Schuh, Radbrille und Kompass**  
 Ein komplett schwarzer Laufschuh, eine Radbrille in Neongelb mit türkisblau verspiegeltem Glas und ein großes Kompass-Tattoo mit Anker und Weltkarte am Unterarm. Die Brille ist funktionale Ausrüstung, das Tattoo greift Reise- und Seefahrtsmotive auf.
 
+**Auf dem Motorrad**  
+Für die Bonneville ein mattschwarzer Integralhelm, kurze schwarze Handschuhe aus Leder und Mesh, schwarze Schnürstiefel und eine schwarze Lederhose mit Knieprotektoren; dazu die Café-Racer-Jacke. Schutzkleidung ohne Dekor, schwarz wie der Rest, nur graue Reflexstreifen an Handschuhen und Hose.
+
 > **Gesamteindruck**  
-> Schwarzer Band-Merch und Denim bilden das Rückgrat, die beiden Lederjacken setzen den kantigen Kontrapunkt. Der schwarze Laufschuh und das maritime Kompass-Tattoo runden stimmig ab.
+> Schwarzer Band-Merch und Denim bilden das Rückgrat, die beiden Lederjacken setzen den kantigen Kontrapunkt. Der schwarze Laufschuh und das maritime Kompass-Tattoo runden stimmig ab; die Motorradausrüstung bleibt im selben Schwarz.
 
 ---
 
@@ -43,7 +46,7 @@ Ein komplett schwarzer Laufschuh, eine Radbrille in Neongelb mit türkisblau ver
 
 | Farbe | Wert | Fundstelle |
 |---|---|---|
-| **SCHWARZ** | #1C1B1D | *Shadow-of-Intent-Shirt, Metal-Bandshirt, Bikerjacke, Vintage-Lederjacke, Laufschuh* |
+| **SCHWARZ** | #1C1B1D | *Shadow-of-Intent-Shirt, Metal-Bandshirt, Bikerjacke, Vintage-Lederjacke, Laufschuh, Integralhelm, Handschuhe, Schnürstiefel, Lederhose* |
 | **JEANSBLAU** | #56749A | *Slim-Fit-Jeans, Destroyed-Jeans, Leinenhemd* |
 | **INDIGO** | #34466A | *Jeans-Kapuzenpullover, Flanellhemd* |
 | **ANTHRAZIT** | #4B4949 | *Washed-Shirt* |
@@ -56,7 +59,7 @@ Ein komplett schwarzer Laufschuh, eine Radbrille in Neongelb mit türkisblau ver
 | **TÜRKISBLAU** | #1C8CC8 | *Radbrille* |
 
 > **Kernpalette**  
-> **Basis:** Schwarz aus Merch, Leder und Schuh, Jeansblau und Indigo aus dem Denim und den Hemden.  
+> **Basis:** Schwarz aus Merch, Leder, Schuh und Motorradausrüstung, Jeansblau und Indigo aus dem Denim und den Hemden.  
 > **Akzente:** Gold und Giftgrün aus den Bandprints, Lederbraun aus der Vintage-Jacke, Tannengrün und Rot aus dem Flanellhemd.  
 > **Herkunft der Ausreißer:** Neongelb und Türkisblau stammen allein aus der Radbrille.
 
@@ -171,4 +174,4 @@ Schwarzes Rindleder mit schwarzen Stretcheinsätzen an Schritt, Knien und Waden.
 
 ---
 
-*Grundlage: 14 Bilder. Ausgewertet wurden 10 Kleidungsstücke, 1 Paar Schuhe, 1 Accessoire, keine Frisur und 1 Tattoo. Nicht mitgezählt: ein Duplikat (zweites Bild der Slim-Fit-Jeans) sowie die mitabgebildete Kleidung und die Accessoires der Models, etwa das weiße T-Shirt unter dem Flanellhemd, Rollkragenpullover, Lederschuhe sowie Uhr und Sonnenbrille zur Bikerjacke. Die Platzierung des Tattoos ist aus dem Bild nicht ablesbar und wurde festgelegt.*
+*Grundlage: 14 Bilder; Kapitel 9 (Motorradausrüstung) nach fünf weiteren Bildern vom 26.12.2026. Ausgewertet wurden 10 Kleidungsstücke, 1 Paar Schuhe, 1 Accessoire, keine Frisur und 1 Tattoo. Nicht mitgezählt: ein Duplikat (zweites Bild der Slim-Fit-Jeans) sowie die mitabgebildete Kleidung und die Accessoires der Models, etwa das weiße T-Shirt unter dem Flanellhemd, Rollkragenpullover, Lederschuhe sowie Uhr und Sonnenbrille zur Bikerjacke. Die Platzierung des Tattoos ist aus dem Bild nicht ablesbar und wurde festgelegt.*

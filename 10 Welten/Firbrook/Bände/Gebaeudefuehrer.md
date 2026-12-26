@@ -3954,7 +3954,7 @@ Fahrzeuge, Rufnamen und Abrollbehälter stehen im Fuhrparkdokument und im Organi
 
 **Geschichte**
 - Der Bau in Etappen steht im Bauwerksbuch (`Bauwerksbuch_Rennstrecke.md`).
-- **Heute:** Im Sommer fahren eine lokale Formelserie, Läufe von IMSA, WEC und GT World Challenge, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen. Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
+- **Heute:** Im Sommer fahren eine lokale Formelserie, Läufe von IMSA und WEC, die Firestone GT Series, Tourenwagen, Cuprennen und historische Rennen, dazu Trackdays; im Winter Eis- und Schneerennen. Ende Juli ist das Musikfestival, im Advent der Weihnachtsmarkt im Fahrerlager.
 
 **Umfang.** Eine Rennstrecke von **5,8 km** im Uhrzeigersinn mit **13** Kurven, dazu Boxenanlage, Rennleitung mit Zielturm, **vier** Tribünen und ein Zuschauerhang für zusammen **45.000** Zuschauer, Clubhaus, Eingangstor, **vier** Fußgängerbrücken und **drei** Bögen über der Strecke, **zwei** Tunnel, ein Fahrerlager von **ca. 16 ha**, ein Hotel, eine Eisbahn, ein Campingplatz, die Betriebsbauten und außerhalb des Geländes die Parkwiesen. Alle Hochbauten tragen dieselbe Formensprache des Art déco.
 

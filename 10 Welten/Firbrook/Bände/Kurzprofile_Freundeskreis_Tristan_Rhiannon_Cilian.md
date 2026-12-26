@@ -623,14 +623,14 @@ Für Tristan ist Mélodie die, mit der man am meisten lacht. Sie fragt ihn offen
 
 Holly Brennan und Darach Feldmann sehen es. Síomha und Naomi ahnen es, und Mélodie ahnt es von ihnen, sagt es aber als Einzige fast laut.
 
-Man begegnet ihr in der Schmiede auf der Ranch Leduc, in den Ställen der Ranches, sonntags in der Blockkirche und danach auf Tristans Veranda, meistens am Pizzaofen. Sie weiß, welches Pferd im Tal wem gehört und wie es läuft, und welcher Reiter sein Pferd zu hart nimmt. Fehlt sie, hat Fearghal Cyr niemanden, der die Arbeit mit ihm teilt, und die Runde niemanden, der laut sagt, was alle denken. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Glenhaven|Örtliches Netz Glenhaven]].
+Man begegnet ihr in der Schmiede auf der Ranch Leduc, in den Ställen der Ranches, sonntags in der Blockkirche und danach bei Tristan, meistens am Pizzaofen an der Hintertür. Sie weiß, welches Pferd im Tal wem gehört und wie es läuft, und welcher Reiter sein Pferd zu hart nimmt. Fehlt sie, hat Fearghal Cyr niemanden, der die Arbeit mit ihm teilt, und die Runde niemanden, der laut sagt, was alle denken. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Glenhaven|Örtliches Netz Glenhaven]].
 
 ### VII · Eigenheiten
 
 - Flucht auf Portugiesisch, wenn etwas schiefgeht, und entschuldigt sich danach auf Deutsch.
 - Riecht nach Horn und Rauch und hat es aufgegeben, das zu ändern.
 - Redet mit jedem Pferd, bevor sie seinen Huf anfasst.
-- Steht auf der Veranda immer am Pizzaofen und schiebt die Pizzen ein, ohne gefragt zu werden.
+- Steht bei Tristan immer am Pizzaofen an der Hintertür und schiebt die Pizzen ein, ohne gefragt zu werden.
 - Hat an jedem Finger eine kleine Brandnarbe und kennt die Geschichte zu jeder.
 
 ---

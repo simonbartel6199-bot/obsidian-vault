@@ -1047,14 +1047,6 @@ Hepworth wohnt bei Redfern und lernt bei Metcalfe. Die Oldroyds und die Midgleys
 
 **Rodrigue Gingras (47), Wirt der Weinbar Am Kurpark** — kam vor fünfzehn Jahren über den Austausch mit Saint-Firmin-des-Neiges ins Tal und ist geblieben; schenkt im Winter Eiswein aus Québec aus.
 
-*Kleine Geschäfte ohne eigene Personen: Café im Kurhaus, Laden in der Trinkhalle, Ferienzimmer in den Cottages am Fionnánring.*
-
-#### Leise Verbindungen
-
-Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt. Pickering spielt im Pavillon, um den Langley die Beete pflanzt. Marlow schickt die Kurgäste nach dem Bad in die Trinkhalle. Worthington, Stanley und Arm bilden das Team am Westrand; Stanley läuft beim Kurpark-Lauf, den der TV Firbrook 1848 ausrichtet und bei dem Langley mit den Gärtnern hilft.
-
-*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.4.*
-
 **Senara O'Halloran (25), Servicekraft bei O'Halloran · Bankett & Service** — Vollprofil.
 
 **Mághnus O'Halloran (50), Inhaber von O'Halloran · Bankett & Service** — führt die Firma seit 2010 in vierter Generation und richtet mit ihr die Bälle, Konzerte und Feste der Kur aus. Wohnt mit Bronagh und der Tochter Senara O'Halloran (Vollprofil) in der Villa an der Kurstraße 5 und zieht sonntags vor dem Mittagessen die Standuhr in der Halle auf. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].
@@ -1062,6 +1054,14 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 **Bronagh O'Halloran (48), Bankett, Küche und Personal bei O'Halloran** — aus Neelville, hat an der Isla-Hochschule Kirchenmusik studiert und trug als Studentin bei O'Halloran die Tabletts. Plant heute Menüs und Einkauf, führt die Küche und teilt die Leute ein; nach jedem großen Fest spielt sie eine halbe Stunde am Flügel im Salon der Villa. Mutter von Senara O'Halloran (Vollprofil). Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Bronagh O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].
 
 **Justin Bannerman (33), Assistent der Geschäftsführung bei O'Halloran** — kam Anfang 2025 aus dem Hotel Le Phare in die Firma, trägt auch sonntags eine Krawatte und läuft morgens seine Runden. Wohnt allein zur Miete in Klosterbrunn; seit dem Sommer 2025 mit Senara O'Halloran (Vollprofil) zusammen. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Justin Bannerman|Kurzprofile Umfeld Senara O'Halloran]].
+
+*Kleine Geschäfte ohne eigene Personen: Café im Kurhaus, Laden in der Trinkhalle, Ferienzimmer in den Cottages am Fionnánring.*
+
+#### Leise Verbindungen
+
+Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt. Pickering spielt im Pavillon, um den Langley die Beete pflanzt. Marlow schickt die Kurgäste nach dem Bad in die Trinkhalle. Worthington, Stanley und Arm bilden das Team am Westrand; Stanley läuft beim Kurpark-Lauf, den der TV Firbrook 1848 ausrichtet und bei dem Langley mit den Gärtnern hilft.
+
+*Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.4.*
 
 ### An der Ategnatastraße
 
@@ -1099,7 +1099,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf: 63, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin elf: 66, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

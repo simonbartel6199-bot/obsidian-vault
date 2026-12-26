@@ -15,7 +15,7 @@ dokumentart: kanon
 
 | Person | Alter | Zuordnung | Tiefenstufe |
 |---|---|---|---|
-| Frédérique MacRae | 25 | Esmes On-off-Beziehung; Tätowiererin von Esme und Rhiannon | voll |
+| Frédérique MacRae | 25 | Esmes On-off-Beziehung; Tätowiererin von Esme, Rhiannon und Justine | voll |
 | Clémence Fournier | 28 | Simons Freundin mit der Kamera; Feuerwehr, Drohne | mittel |
 | Cariad Leone | 22 | Simons Teamkollegin bei Firglen Racing | mittel |
 | Cole Bobby | 30 | Simons Renningenieur bei Firglen Racing | knapp |
@@ -38,7 +38,7 @@ dokumentart: kanon
 |---|---|
 | **Alter** | 25 (geboren 18. April 2001) |
 | **Wohnort** | Wohnung über ihrem Studio an der Thibodeaustraße, Bahnhofsviertel, Gartenfeld; allein |
-| **Zuordnung** | Esmes On-off-Beziehung; hat Esme und Rhiannon MacPherson tätowiert |
+| **Zuordnung** | Esmes On-off-Beziehung; hat Esme, Rhiannon MacPherson und Justine Charbonneau tätowiert |
 | **Beruf** | Tätowiererin mit eigenem Studio an der Thibodeaustraße seit 2023 |
 | **Körpergröße** | 1,67 m |
 | **Beziehungsstatus** | mit Esme Bartel mal an, mal aus, gerade irgendwo dazwischen |

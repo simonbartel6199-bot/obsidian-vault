@@ -7,7 +7,7 @@ aliases: ["FB-P-01537"]
 alter: 25
 viertel: ["[[Gartenfeld]]"]
 organisation: []
-rolle: "Tätowiererin; Esme, Rhiannon; Herluinstraße und Bahnhofsviertel"
+rolle: "Tätowiererin; Esme, Rhiannon, Justine; Herluinstraße und Bahnhofsviertel"
 geburtstag: 2001-04-18
 ort: ["[[Gartenfeld]]"]
 ort_art: "Viertel"
@@ -19,7 +19,7 @@ tags: [firbrook, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-25 Jahre · Tätowiererin · Esme, Rhiannon · Herluinstraße und Bahnhofsviertel · Gartenfeld
+25 Jahre · Tätowiererin · Esme, Rhiannon, Justine · Herluinstraße und Bahnhofsviertel · Gartenfeld
 
 ## Stichworte
 - hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet
@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals
 - Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Frédérique MacRae|Kurzprofile Freundeskreis Simon und Esme]]
 - Tätowiererin
-- Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
+- Sie hat Esme, Rhiannon und Justine tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - Tätowiererin; mehr dazu in Kapitel VIII
 
 ## Verbunden mit

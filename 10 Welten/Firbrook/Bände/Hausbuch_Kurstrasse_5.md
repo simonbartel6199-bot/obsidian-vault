@@ -20,7 +20,7 @@ dokumentart: kanon
 | Feld | |
 |---|---|
 | **Lage** | Kurstraße 5, Kurviertel, Klosterbrunn; allein am Westende der Kurstraße, hinter der Wendeschleife, vor den Feldern |
-| **Wohnfläche** | rund 811 m², dazu der Wintergarten mit rund 34 m² |
+| **Wohnfläche** | rund 811 m², dazu der Wintergarten mit 35 m² |
 | **Geschosse** | Souterrain, Hochparterre, Obergeschoss und Mansarde; Eckturm mit Belvedere |
 | **Zimmerzahl** | sechzehn Zimmer: im Hochparterre Speisezimmer, Familienküche, Bibliothek, Salon und Kaminzimmer; im Obergeschoss zwei Gästezimmer, Ankleide und Schlafzimmer der Eltern, Salon Bronagh und Büro; in der Mansarde Abendkleid-Kammer, Yoga- und Ruheraum, Ankleide, Wohnzimmer und Turmzimmer. Dazu Vestibül, Halle, Galerie, vier Bäder, Gäste-WC, Wintergarten und Veranda |
 | **Grundstücksfläche** | 100 × 82 m, rund 8.200 m² |
@@ -86,7 +86,7 @@ dokumentart: kanon
 | Waschküche | 42,8 m² | Süd |
 | Lager der Firma mit Turmkeller | 83,2 m² | Süd, Ost |
 | Dienstbotentreppe | 5,7 m² | — |
-| **Nutzfläche Souterrain** | **335,7 m²** | zählt nicht zur Wohnfläche |
+| **Nutzfläche Souterrain** | **335,6 m²** | zählt nicht zur Wohnfläche |
 
 ### Hochparterre
 
@@ -137,13 +137,13 @@ dokumentart: kanon
 | Ankleide Senara | 19,6 m² | West (Gaube als Tür zum Balkon über dem Bow-Window), Süd (Gaube) |
 | Wohnzimmer Senara | 37,4 m² | Süd (Gaube); Licht auch aus dem Turmzimmer |
 | Turmzimmer: Schlafzimmer Senara | 23,8 m² | rundum, Nordost bis Südwest |
-| **Wohnfläche Mansarde** | **177,8 m²** | |
+| **Wohnfläche Mansarde** | **177,9 m²** | |
 | Speicher West (Nebenfläche) | 45,9 m² | Nord, West (Gauben) |
 | Speicher Mitte (Nebenfläche) | 4,1 m² | Nord (Gaube) |
 | Speicher Ost (Nebenfläche) | 22,5 m² | Nord, Ost (Gauben) |
 | Dienstbotentreppe, Treppenlauf (Nebenfläche) | 18,4 m² | |
 
-**Wohnfläche gesamt: rund 811 m².** Treppen, Treppenaugen und Speicher zählen nicht mit, ebenso die Abseiten der Mansarde hinter den Kniestöcken. Der **Wintergarten** (rund 34 m², Glas nach Süden, Osten und Westen) ist nur temperiert und steht außerhalb der Wohnfläche, ebenso die offene **Veranda**.
+**Wohnfläche gesamt: rund 811 m².** Treppen, Treppenaugen und Speicher zählen nicht mit, ebenso die Abseiten der Mansarde hinter den Kniestöcken. Der **Wintergarten** (35 m², Glas nach Süden, Osten und Westen) ist nur temperiert und steht außerhalb der Wohnfläche, ebenso die offene **Veranda**.
 
 ### Remise
 
@@ -155,7 +155,7 @@ dokumentart: kanon
 | Stellplatz Tor 2 | 22,8 m² | Tor zum Vorplatz; Polestar 2 |
 | Stellplatz Tor 3 | 22,8 m² | Tor zum Vorplatz; Audi RS 5 |
 | Stellplatz Tor 4 | 22,8 m² | Tor zum Vorplatz; Shelby GT500 |
-| **Nutzfläche Remise** | **91,0 m²** | zählt nicht zur Wohnfläche des Hauses |
+| **Nutzfläche Remise** | **91,2 m²** | zählt nicht zur Wohnfläche des Hauses |
 
 ### Gästewohnung
 
@@ -300,7 +300,7 @@ Unten empfängt das Haus noch wie 1908: Marmor, Stuck, Eiche, Messing und Krista
 
 **Wer ihn nutzt.** Der Salon ist der festlichste Raum des Hauses. Hier stehen die Gäste nach dem Essen, hier wird an Heiligabend beschert. Von der Tür zur Halle bis zur Fenstertür in den Wintergarten bleibt östlich der Sitzgruppe ein breiter Weg frei.
 
-**Wintergarten, rund 34 m².** Vor dem Salon im Süden, 7 × 5 m, aus **Gusseisen und Glas** mit gewölbtem Dach und einem Band aus farbigem Glas unter der Traufe. Er ist nur temperiert und hält im Winter über 10 Grad.
+**Wintergarten.** Vor dem Salon im Süden, 7 × 5 m und damit 35 m², außerhalb der Wohnfläche, aus **Gusseisen und Glas** mit gewölbtem Dach und einem Band aus farbigem Glas unter der Traufe. Er ist nur temperiert und hält im Winter über 10 Grad.
 
 **Boden und Pflanzen.** Ein Boden aus **Zementfliesen** mit Muster in Weiß, Grau und Türkis. Entlang der Glaswände stehen **Palmen** und **Zitrusbäumchen** in Kübeln, im Winter dazu die Lorbeerbäumchen von der Veranda. Von den Streben hängen Körbe mit Farnen.
 
@@ -356,7 +356,7 @@ Unten empfängt das Haus noch wie 1908: Marmor, Stuck, Eiche, Messing und Krista
 
 **Wer sie nutzt.** Im Alltag holt sich die Familie hier von der Küche aus, was sie braucht. Bei Festen kommt durch den Aufzug das Essen aus der Festküche herauf und geht von hier auf die Anrichte im Speisezimmer.
 
-**Dienstbotentreppe, 5,7 m².** Ohne Fenster. Eine **Wendeltreppe aus Eiche** um eine Spindel, 1,70 m im Durchmesser, im Süden des Treppenhauses, vom Souterrain bis in die Mansarde. Jede Stufe steigt rund 20 cm: 15 Stufen vom Souterrain ins Hochparterre, 22 ins Obergeschoss, 20 in die Mansarde. In jedem Geschoss steigt man im Norden aus: im Souterrain in die Spülküche, im Hochparterre in die Speisekammer, im Obergeschoss in den Gästeflur und in die Wäsche, in der Mansarde in die Speicher West, Mitte und Ost. Ein Handlauf aus Messing läuft an der Wand mit, an jedem Austritt hängt eine kleine **Wandleuchte** mit Glasglocke.
+**Dienstbotentreppe, 5,7 m².** Ohne Fenster. Eine **Wendeltreppe aus Eiche** um eine Spindel, 1,70 m im Durchmesser, im Süden des Treppenhauses, vom Souterrain bis in die Mansarde. Jede Stufe steigt rund 20 cm: 15 Stufen vom Souterrain ins Hochparterre, 22 ins Obergeschoss, 20 in die Mansarde. In jedem Geschoss steigt man im Norden aus: im Souterrain in die Spülküche, im Hochparterre in die Speisekammer, im Obergeschoss in die Wäsche und nach Westen in den Gästeflur, in der Mansarde in die Speicher West, Mitte und Ost. Ein Handlauf aus Messing läuft an der Wand mit, an jedem Austritt hängt eine kleine **Wandleuchte** mit Glasglocke.
 
 **Wer sie nutzt.** Früher das Personal; heute bei Festen alle, die zwischen Festküche und Speisekammer laufen, und im Alltag die Familie, wenn sie Wäsche oder Vorräte trägt.
 
@@ -380,7 +380,7 @@ Unten empfängt das Haus noch wie 1908: Marmor, Stuck, Eiche, Messing und Krista
 
 **Wäsche, 5,9 m².** Ein Fenster nach Norden. Die Tür geht nach Süden zur Dienstbotentreppe (0,90 m). An beiden Seitenwänden stehen **Wäscheschränke aus Eiche** bis unter die Decke, darin Bettwäsche, Handtücher und die Tischwäsche mit dem Monogramm „O'H“, zwischen den Lagen Säckchen mit Lavendel. Unter dem Fenster steht ein **Bügeltisch**. Hier wird die Wäsche aus der Waschküche gelegt und für die Zimmer bereitgelegt.
 
-**Gästezimmer 1, 36,6 m².** Ein Fenster nach Norden, zwei nach Westen in den Garten. Die Tür geht nach Osten in den Gästeflur (0,90 m); das Gästebad 1 liegt gegenüber am selben Flur.
+**Gästezimmer 1, 36,6 m².** Ein Fenster nach Norden, zwei nach Westen in den Garten. Die Tür geht nach Osten in den Gästeflur (0,90 m); das Gästebad 1 liegt am selben Flur im Norden.
 
 **Boden und Wände.** **Eichenparkett** im Fischgrät, darauf ein **Teppich** in Salbei und Creme. Die Wände sind mit **Seidentapete in Salbeigrün** mit feinen Streifen bespannt, gerahmt von weißen Leisten. Die Decke trägt einen Stuckrahmen mit Blütenranken und eine Rosette.
 

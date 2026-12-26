@@ -136,7 +136,7 @@ dokumentart: kanon
 
 **Dr. Valérie Côté (48), Hausärztin** — die erste Praxis links im Versorgungszentrum, ihre eigene; die Räume mietet sie vom Versorgungszentrum; macht donnerstags die Visite im Haus am Eannaplatz, hat vormittags Sprechstunde und fährt an jedem Werktag nachmittags mit ihrer Rollenden Praxis in eines der Dörfer (Kapitel 7).
 
-Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Simon Bartel, Notfallsanitäter in der Praxis von Dr. Côté (Vollprofil); Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
+Dazu Dr. Marcus Ehrhardt (44), Kinderarzt mit einem Wartezimmer voller Holzspielzeug; Dr. Meera Nair (35), Zahnärztin im Obergeschoss; Armin Gips (53), Unfallchirurg, der richtet, was beim Schlittenfahren bricht; Kayleigh O'Brien (29) am Empfang; Isabelle Bertrand (50) in der Apotheke im Erdgeschoss, die die Praxen, das Pflegeheim und die halbe Stadt versorgt (Buch der Menschen, Kirchacker).
 
 **Was es besonders macht.** Das Versorgungszentrum ist die Praxis der ganzen Stadt: Wer im Viertel keinen Facharzt hat, kommt hierher, mit der Linie 3 bis zur Hauptwache. Weil es zum Klinikum gehört, gehen Befunde und Röntgenbilder ohne Umweg ins Krankenhaus und zurück; Armin Gips gipst, was die Notaufnahme am Wochenende geschient hat.
 

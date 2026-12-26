@@ -78,7 +78,7 @@ dokumentart: register
 | Sa/So 04./05.09.2027 | Formelserie, 3. Lauf | Automobilclub Salzpass | Sa 13 Uhr, So 11 Uhr | Kerwe-Wochenende in der Stadt |
 | Sa/So 11./12.09.2027 | — | | | frei, Almabtrieb in Glenhaven |
 | Sa/So 18./19.09.2027 | — | | | frei, Marathon |
-| Sa/So 25./26.09.2027 | Tourenwagen, 3. Lauf, Cuprennen, 3. Lauf, und Firestone GT Series, 4. Lauf | Automobilclub Salzpass | Tourenwagen Sa 13 Uhr, So 11 Uhr; Cuprennen Sa 14:30 Uhr, So 12:30 Uhr; Firestone GT Series So 14:30–16:30 Uhr | Saisonfinale; beide Serien nacheinander: Freitag Training Tourenwagen 10–11 Uhr, Cuprennen 11:15–12:15 Uhr; Samstag freies Training 8:00–8:30 und 8:40–9:10 Uhr, Qualifying 9:30–10:00 und 10:15–11:00 Uhr; Abwinken der Saison nach dem Rennen der Firestone GT Series am Sonntag |
+| Sa/So 25./26.09.2027 | Tourenwagen, 3. Lauf, Cuprennen, 3. Lauf, und Firestone GT Series, 4. Lauf | Automobilclub Salzpass | Tourenwagen Sa 13 Uhr, So 11 Uhr; Cuprennen Sa 14:30 Uhr, So 12:30 Uhr; Firestone GT Series So 14:30–16:30 Uhr | Saisonfinale; alle drei Serien nacheinander: Freitag Training Tourenwagen 10–11 Uhr, Cuprennen 11:15–12:15 Uhr; Samstag freies Training 8:00–8:30 und 8:40–9:10 Uhr, Qualifying 9:30–10:00 und 10:15–11:00 Uhr; Abwinken der Saison nach dem Rennen der Firestone GT Series am Sonntag |
 
 ---
 

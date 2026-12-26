@@ -207,7 +207,7 @@ Untereinander nennen sich die acht beim Vornamen. Was es darüber hinaus gibt:
 Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]]**. Hier stehen nur die Menschen, die zwei oder mehr der acht miteinander verbinden.
 
 - **Kyle Giguère (28)**, Hirte auf den Ranches von Glenhaven. Tristans Freund aus dem Dorf und Rhiannons Freund vom Vieh; über ihn haben sich Tristan und Rhiannon kennengelernt. Cilian kennt ihn über Rhiannon. (Örtliches Netz Glenhaven, Örtliches Netz Gartenfeld)
-- **Frédérique MacRae (25)**, Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
+- **Frédérique MacRae (25)**, Tätowiererin. Sie hat Esme, Rhiannon und Justine tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - **Mira Babineau (21)**, Aushilfe im Café Justine und am Kaffeewagen. Kennt Justine am besten und Simon von der Bestellung am Kaffeewagen. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])
 - **Ariane Dufour (23)**, Lokführerin. Rhiannons engste Freundin; sitzt abends manchmal mit am Küchentisch des MacPherson-Hofs und kennt dort auch Cilian. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]], Gartenfeld)
 - **Harriet Moorhouse (34)**, Café am Park. Justines Lehrmeisterin aus der Konditorlehre; Simon frühstückt samstags bei ihr; Esme holt sich dort auf dem Weg in den Laden einen Scone. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])

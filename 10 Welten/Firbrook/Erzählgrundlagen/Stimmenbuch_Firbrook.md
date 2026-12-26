@@ -188,7 +188,7 @@ dokumentart: kanon
 | **Geboren** | 26. Januar 1997 |
 | **Wohnort** | Dachwohnung in der Altwiek, Fischerwiek |
 | **Im Tal** | Medizinische Fachangestellte am Empfang der Praxis Dr. Côté; Freizeitmannschaft der Frauen im Handball |
-| **Zu wem** | Simons Kollegin |
+| **Zu wem** | Simons frühere Kollegin |
 
 | Stimme | |
 |---|---|
@@ -205,7 +205,7 @@ dokumentart: kanon
 | **Geboren** | 9. Juni 1991 |
 | **Wohnort** | Reihenhaus am Feldrand von Gartenfeld |
 | **Im Tal** | Erstkraft der Praxis Dr. Côté; Skip im Firbrook Curling Club |
-| **Zu wem** | Simons Kollegin |
+| **Zu wem** | Simons frühere Kollegin |
 
 | Stimme | |
 |---|---|

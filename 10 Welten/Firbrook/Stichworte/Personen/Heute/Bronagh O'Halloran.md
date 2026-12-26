@@ -35,5 +35,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Klosterbrunn]] · [[Neelville]] · [[Isla-Hochschule]] · [[Senara O'Halloran]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Firbrook#Leise Verbindungen]]
+- [[Buch_der_Menschen_Firbrook#Kurviertel]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]

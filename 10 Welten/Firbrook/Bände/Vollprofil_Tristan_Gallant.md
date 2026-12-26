@@ -128,7 +128,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **In einer Beziehung** wäre er verlässlich, aufmerksam und laut. Er merkt sich, was jemand braucht, und erledigt es, bevor darum gebeten wird: Er wechselt die Glühbirne, richtet das Telefon ein, kocht, wenn der andere spät heimkommt. Große Worte macht er viele, aber die wichtigen sagt er nur, wenn es still ist.
 
-**Was er gibt:** Ruhe, Zeit und Taten. Und ein Haus, in dem immer ein Platz frei ist.
+**Was er gibt:** Wärme, Zeit und Taten. Und ein Haus, in dem immer ein Platz frei ist.
 
 **Was er braucht:** Jemanden, der ihn nicht drängt und trotzdem merkt, wann er einen Schubs braucht. Jemanden, der den Hund mag und das Dorf, und der versteht, dass die Küche der Großmutter bleibt, wie sie ist.
 
@@ -185,7 +185,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 **Kochen.** Einfach, deftig, aus dem, was das Dorf hat: Kartoffeln, Lauch, Käse der Sommerweiden, Forelle aus dem Teapot Brook. Für Gäste kocht er gern und zu viel.
 
-**Auswärts.** Im Café und Restaurant am Dorfplatz bei Gilles Arsenault, wenn er keine Lust auf Abwasch hat. Nach dem Proben mit Simon eine Pizza in der Stadt. Nach der Messe manchmal ein Passbier in einer der Lodges.
+**Auswärts.** Im Café und Restaurant am Dorfplatz bei Gilles Arsenault, wenn er keine Lust auf Abwasch hat. Nach dem Proben mit Simon eine Pizza in der Stadt. Nach der Messe geht er selten aus, da sitzen die meisten bei ihm.
 
 **Trinken.** Schwarzer Kaffee aus der emaillierten Kanne der Großmutter, den ganzen Tag. Abends Tee oder ein Passbier aus der Hausbrauerei von Paul Lahner, im Advent dessen Bock mit Tannenspitzen.
 
@@ -230,13 +230,13 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 ### XIV · Typischer Alltag
 
-**Arbeitstag, montags bis freitags.** Um halb sieben klingelt der Wecker, Nuka steht schon an der Tür. Die erste Runde geht bis zum Biberweiher und zurück, danach Kaffee aus der Kanne der Großmutter. Um halb neun sitzt er am Schreibtisch unter dem Dach, von neun bis zwölf sind die Besprechungen per Video. Mittags kocht er unten in der Küche, um drei geht er die zweite Runde mit dem Hund, danach kommen die ruhigen Stunden bis etwa sechs. Abends kocht er, spielt unter dem Dach Gitarre und geht gegen elf ins Bett, wenn ihn kein Problem wach hält.
+**Arbeitstag, montags bis freitags.** Um halb sieben klingelt der Wecker, Nuka steht schon an der Tür. Die erste Runde geht bis zum Biberweiher und zurück, danach Kaffee aus der Kanne der Großmutter. Um halb neun sitzt er am Schreibtisch unter dem Dach, von neun bis zwölf sind die Besprechungen per Video. Mittags kocht er unten in der Küche, um drei geht er die zweite Runde mit dem Hund, danach kommen die ruhigen Stunden bis etwa sechs. Abends kocht er, selten nur für sich: Oft sitzen Holly, Mélodie oder andere aus der Runde auf der Veranda, und kommt niemand, ruft er jemanden an. Später spielt er unter dem Dach Gitarre und geht gegen elf ins Bett, wenn ihn kein Problem wach hält.
 
 **Mittwochabend.** Probe mit Simon im Schuppen am Mönchsufer, außer am zweiten Mittwoch im Monat, wenn Simon zur gemeinsamen Übung muss; mit dem Rafale in die Stadt, gegen elf zurück.
 
 **Samstag.** Vormittags backt er Brot, danach repariert er, was am Haus oder bei den Nachbarn ansteht. Im Winter geht er mit Nuka auf Skiern über die Feldwege, im Sommer ist er oft mit dem Campervan unterwegs, von Samstag früh bis Sonntagabend; an diesen Wochenenden fehlt er in der Messe.
 
-**Sonntag.** Um zehn ist Messe in der Blockkirche, er sitzt in der Bank der Großmutter. Danach geht er manchmal auf ein Passbier in eine der Lodges, am Nachmittag telefoniert er per Video mit den Eltern.
+**Sonntag.** Um zehn ist Messe in der Blockkirche, er sitzt in der Bank der Großmutter. Danach sitzen die meisten aus der Runde bei ihm auf der Veranda, am Nachmittag telefoniert er per Video mit den Eltern.
 
 **Im Advent und an Weihnachten.** Die Eltern kommen und wohnen in einer der Lodges an der Blandovikastraße; Heiligabend um vier gehen sie zu dritt in die Blockkirche, wie früher mit der Großmutter.
 

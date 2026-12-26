@@ -12,10 +12,10 @@ tags: [firbrook, stichwort, straße, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-hinter dem Kurhotel zum Nordtor des Kurparks
+vom Nordtor des Kurparks am Kurhotel vorbei nach Westen bis zur Wendeschleife vor der Villa O'Halloran
 
 ## Stichworte
-- Verlauf: hinter dem Kurhotel zum Nordtor des Kurparks
+- Verlauf: vom Nordtor des Kurparks am Kurhotel vorbei nach Westen bis zur Wendeschleife vor der Villa O'Halloran
 - Breite, Länge: —
 - Name nach: bleibt
 

@@ -59,7 +59,7 @@ dokumentart: kanon
 | Simon → Firbrook Athletic | Dauerkarte, Stehtribüne in der Ostkurve |
 | **Am Weg** | |
 | Simon ↔ Harriet Moorhouse (34) | Café am Park; samstags beim Frühstück steht der zweite Kaffee da, bevor er fragt |
-| Simon ↔ Juliana Baron (43) | Empfang des Pflegeheims; sagt ihm jeden Mittag, was der Großvater heute über die Heizkörper gesagt hat |
+| Simon ↔ Juliana Baron (43) | Empfang des Pflegeheims; sagt ihm montags, was der Großvater in der Woche über die Heizkörper gesagt hat |
 
 ## 3 · Esme Bartel
 
@@ -233,7 +233,7 @@ Personen aus dem Umfeld, die mehrere der acht berühren (ausgeführt im [[Privat
 | Person | berührt |
 |---|---|
 | Kyle Giguère (28) | Tristan, Rhiannon, Cilian |
-| Frédérique MacRae (25) | Esme, Rhiannon |
+| Frédérique MacRae (25) | Esme, Rhiannon, Justine |
 | Mira Babineau (21) | Justine, Simon (am Kaffeewagen) |
 | Ariane Dufour (23) | Rhiannon, Cilian |
 | Harriet Moorhouse (34) | Justine (Lehrmeisterin), Simon (am Weg), Esme (am Weg) |

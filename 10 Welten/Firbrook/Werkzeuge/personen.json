@@ -7355,14 +7355,13 @@
   "rolle": "Servicekraft bei O'Halloran · Bankett & Service",
   "text": "Vollprofil.",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Kurviertel",
   "kopf": [
    "Buch der Menschen Firbrooks",
    "Klosterbrunn",
-   "Kurviertel",
-   "Leise Verbindungen"
+   "Kurviertel"
   ],
-  "zeile": 1058,
+  "zeile": 1050,
   "art": "prosa"
  },
  {
@@ -7371,14 +7370,13 @@
   "rolle": "Inhaber von O'Halloran · Bankett & Service",
   "text": "führt die Firma seit 2010 in vierter Generation und richtet mit ihr die Bälle, Konzerte und Feste der Kur aus. Wohnt mit Bronagh und der Tochter Senara O'Halloran (Vollprofil) in der Villa an der Kurstraße 5 und zieht sonntags vor dem Mittagessen die Standuhr in der Halle auf. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Kurviertel",
   "kopf": [
    "Buch der Menschen Firbrooks",
    "Klosterbrunn",
-   "Kurviertel",
-   "Leise Verbindungen"
+   "Kurviertel"
   ],
-  "zeile": 1060,
+  "zeile": 1052,
   "art": "prosa"
  },
  {
@@ -7387,14 +7385,13 @@
   "rolle": "Bankett, Küche und Personal bei O'Halloran",
   "text": "aus Neelville, hat an der Isla-Hochschule Kirchenmusik studiert und trug als Studentin bei O'Halloran die Tabletts. Plant heute Menüs und Einkauf, führt die Küche und teilt die Leute ein; nach jedem großen Fest spielt sie eine halbe Stunde am Flügel im Salon der Villa. Mutter von Senara O'Halloran (Vollprofil). Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Bronagh O'Halloran|Kurzprofile Umfeld Senara O'Halloran]].",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Kurviertel",
   "kopf": [
    "Buch der Menschen Firbrooks",
    "Klosterbrunn",
-   "Kurviertel",
-   "Leise Verbindungen"
+   "Kurviertel"
   ],
-  "zeile": 1062,
+  "zeile": 1054,
   "art": "prosa"
  },
  {
@@ -7403,14 +7400,13 @@
   "rolle": "Assistent der Geschäftsführung bei O'Halloran",
   "text": "kam Anfang 2025 aus dem Hotel Le Phare in die Firma, trägt auch sonntags eine Krawatte und läuft morgens seine Runden. Wohnt allein zur Miete in Klosterbrunn; seit dem Sommer 2025 mit Senara O'Halloran (Vollprofil) zusammen. Kurzprofil: [[Kurzprofile_Umfeld_Senara_OHalloran#Justin Bannerman|Kurzprofile Umfeld Senara O'Halloran]].",
   "band": "Buch_der_Menschen_Firbrook",
-  "abschnitt": "Leise Verbindungen",
+  "abschnitt": "Kurviertel",
   "kopf": [
    "Buch der Menschen Firbrooks",
    "Klosterbrunn",
-   "Kurviertel",
-   "Leise Verbindungen"
+   "Kurviertel"
   ],
-  "zeile": 1064,
+  "zeile": 1056,
   "art": "prosa"
  },
  {
@@ -21114,7 +21110,7 @@
   "name": "Frédérique MacRae",
   "alter": 25,
   "rolle": "",
-  "text": "Tätowiererin. Sie hat Esme und Rhiannon tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])",
+  "text": "Tätowiererin. Sie hat Esme, Rhiannon und Justine tätowiert; mit Esme geht es seit Jahren hin und her. ([[Buch_der_Menschen_Firbrook|Buch der Menschen Firbrook]])",
   "band": "Privates_Netz_Firbrook",
   "abschnitt": "7 · Umfeld der Gruppe",
   "kopf": [
@@ -21183,7 +21179,7 @@
  {
   "name": "Frédérique MacRae",
   "alter": 25,
-  "rolle": "Esme, Rhiannon",
+  "rolle": "Esme, Rhiannon, Justine",
   "text": "",
   "band": "Privates_Netz_Firbrook_Umfeld",
   "abschnitt": "10 · Querverbindungen",

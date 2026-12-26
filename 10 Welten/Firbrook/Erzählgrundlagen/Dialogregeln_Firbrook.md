@@ -92,7 +92,7 @@ dokumentart: leitfaden
 
 - Geschriebenes ist eine eigene Ebene. Wer Mundart spricht, schreibt Hochdeutsch.
 - Nachrichten wie getippt: Emojis, Satzzeichen, Kleinschreibung, in Raten, Link ohne Kommentar. Nicht geglättet, nicht zusammengefasst.
-- Jede schreibt anders: Simon Sticker, Tristan lange, sorgfältige Nachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Stil je Figur: Kasten im [[Vollprofile|Vollprofil]], [[Stimmenbuch_Firbrook|Stimmenbuch]].
+- Jede schreibt anders: Simon Sticker, Tristan kurze Nachrichten voller Ausrufezeichen und Emojis oder gleich Sprachnachrichten ([[Privates_Netz_Firbrook#Simon ↔ Tristan|Privates Netz, Simon ↔ Tristan]]). Stil je Figur: Kasten im [[Vollprofile|Vollprofil]], [[Stimmenbuch_Firbrook|Stimmenbuch]].
 - Welche Gruppe, welcher Weg: [[Privates_Netz_Firbrook#9 · Wo und wie man sich austauscht|Privates Netz, Abschnitt 9]].
 
 ## 9 · Darstellung im Text

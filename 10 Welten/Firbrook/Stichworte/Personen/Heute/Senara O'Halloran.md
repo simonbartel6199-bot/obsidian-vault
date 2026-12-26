@@ -33,6 +33,6 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Klosterbrunn]]
 
 ## Fundstellen
-- [[Buch_der_Menschen_Firbrook#Leise Verbindungen]]
+- [[Buch_der_Menschen_Firbrook#Kurviertel]]
 - [[Viertelband_Klosterbrunn#13 · Menschen]]
 - [[Vollprofil_Senara_OHalloran|Vollprofil]]

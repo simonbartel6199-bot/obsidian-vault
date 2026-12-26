@@ -1,11 +1,11 @@
 ## faktenabgleich
 H · Zeile 11: Fahrzeug: rot bei Yaris (Toyota Yaris Hybrid 130 GR Sport) – Ausführung laut Fuhrparkdokument: Juniper Blue Metallic, Dach Mysticschwarz
-H · Zeile 11: Fahrzeug: „Aygo“ bei Simon Bartel – laut Fuhrparkdokument Privatfahrzeuge gehört es Justine Charbonneau; Simon Bartel hat Audi #87 (Audi RS 3 LMS TCR), Reisemobil (Dethleffs Globebus Performance 4x4 T 46), Charger (Dodge Charger SRT Hellcat), M3 (BMW M3 E46 Coupé)
+H · Zeile 11: Fahrzeug: „Aygo“ bei Simon Bartel – laut Fuhrparkdokument Privatfahrzeuge gehört es Justine Charbonneau; Simon Bartel hat Audi #87 (Audi RS 3 LMS TCR), Corvette #87 (Chevrolet Corvette Z06 GT3.R), Reisemobil (Dethleffs Globebus Performance 4x4 T 46), Charger (Dodge Charger SRT Hellcat), M3 (BMW M3 E46 Coupé)
 
 2 Hinweise.
 ## kapitel_pruefen --abschnitt
 F · Zeile 8: Strang 1: 32 Wörter, mindestens 300
 H · Zeile 11: Strang 1: Fahrzeug: rot bei Yaris (Toyota Yaris Hybrid 130 GR Sport) – Ausführung laut Fuhrparkdokument: Juniper Blue Metallic, Dach Mysticschwarz
-H · Zeile 11: Strang 1: Fahrzeug: „Aygo“ bei Simon Bartel – laut Fuhrparkdokument Privatfahrzeuge gehört es Justine Charbonneau; Simon Bartel hat Audi #87 (Audi RS 3 LMS TCR), Reisemobil (Dethleffs Globebus Performance 4x4 T 46), Charger (Dodge Charger SRT Hellcat), M3 (BMW M3 E46 Coupé)
+H · Zeile 11: Strang 1: Fahrzeug: „Aygo“ bei Simon Bartel – laut Fuhrparkdokument Privatfahrzeuge gehört es Justine Charbonneau; Simon Bartel hat Audi #87 (Audi RS 3 LMS TCR), Corvette #87 (Chevrolet Corvette Z06 GT3.R), Reisemobil (Dethleffs Globebus Performance 4x4 T 46), Charger (Dodge Charger SRT Hellcat), M3 (BMW M3 E46 Coupé)
 
 1 Fehler, 2 Hinweise.
