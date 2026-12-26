@@ -13,7 +13,7 @@ tags:
 ---
 # Settie-Klasse
 
-Absetzschiff der Separatistenflotte. Technische Daten sind nicht bekannt.
+Absetzschiff der Separatistenflotte.
 
 | Merkmal | Angabe |
 |---|---|

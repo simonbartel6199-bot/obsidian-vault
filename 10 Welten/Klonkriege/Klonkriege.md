@@ -11,13 +11,12 @@ Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, R
 ## Personen
 Nur Beschreibungen der Gruppen, keine einzelnen Personen.
 
-[[Jedi (Fakten)|Jedi]]
+[[Jedi (Fakten)|Jedi]] · [[Klonkrieger]]
 
 ## Gruppen
 [[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Kopfgeldjägergilde]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]
 
 ## Planeten
-- **Tiefkern:** *(noch leer)*
 - **Kernwelten:** [[Alderaan]] · [[Corellia]] · [[Coruscant (Fakten)|Coruscant]] · [[Kuat]]
 - **Kolonien:** [[Cato Neimoidia]]
 - **Inner Rim:** [[Onderon]]

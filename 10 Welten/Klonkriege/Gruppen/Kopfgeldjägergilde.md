@@ -18,8 +18,5 @@ Regelt das Geschäft der Kopfgeldjäger, vermittelt Aufträge und hat einen eige
 | Art | Berufsgilde |
 | Seite im Krieg | neutral |
 
-## In den Klonkriegen
-- Für die Klonkriege noch nichts Eigenes recherchiert.
-
 ## Quellen
 - [Wookieepedia: Bounty Hunters' Guild](https://starwars.fandom.com/wiki/Bounty_Hunters'_Guild)

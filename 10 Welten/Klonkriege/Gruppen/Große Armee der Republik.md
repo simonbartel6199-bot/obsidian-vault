@@ -13,7 +13,7 @@ tags:
 ---
 # Große Armee der Republik
 
-Besteht vor allem aus Klonen von Jango Fett. Den Auftrag dafür gab der Jedi-Meister Sifo-Dyas.
+Besteht vor allem aus Klonen von Jango Fett. Den Auftrag dafür gab der Jedi-Meister Sifo-Dyas. Wie die Klone leben und kämpfen, steht in [[Klonkrieger]].
 
 | Merkmal | Angabe |
 |---|---|

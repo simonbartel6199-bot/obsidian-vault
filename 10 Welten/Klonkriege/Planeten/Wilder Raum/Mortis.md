@@ -18,7 +18,6 @@ tags:
 | Merkmal | Angabe |
 |---|---|
 | Region | Wilder Raum |
-| Sektor | unbekannt |
 | System | Chrelythiumn (Zugang) |
 | Rasterfeld | K-2 (Zugang) |
 | Sonnen | keine |

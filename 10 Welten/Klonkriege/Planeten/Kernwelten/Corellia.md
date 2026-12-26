@@ -32,8 +32,5 @@ Bekannt für seine Piloten und seine großen Werften.
 | Hauptstadt | Coronet City |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
-## In den Klonkriegen
-- Noch nichts recherchiert.
-
 ## Quellen
 - [Wookieepedia: Corellia](https://starwars.fandom.com/wiki/Corellia)

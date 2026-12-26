@@ -86,9 +86,6 @@ Orden von Hütern, die die helle Seite der Macht nutzen. Diese Notiz beschreibt 
 - **Rüstung:** Vor dem Krieg unüblich. Jetzt tragen manche Teile umgebauter Klonrüstungen über dem Gewand.
 - **Schiffe:** [[Delta-7 Aethersprite]], [[Delta-7B Aethersprite]] und [[Eta-2 Actis]] als Jäger, das unbewaffnete [[T-6-Shuttle]] für Reisen.
 
-## Offene Fragen
-- Zu Essen und Mahlzeiten nennen die ausgewerteten Kanon-Seiten nichts.
-
 ## Quellen
 - [Wookieepedia: Jedi](https://starwars.fandom.com/wiki/Jedi)
 - [Wookieepedia: Jedi Order](https://starwars.fandom.com/wiki/Jedi_Order)

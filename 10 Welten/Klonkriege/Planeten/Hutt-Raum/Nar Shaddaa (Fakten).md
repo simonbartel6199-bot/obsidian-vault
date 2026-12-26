@@ -26,8 +26,5 @@ tags:
 | Hauptstadt | Hutta Town |
 | Zugehörigkeit im Krieg | [[Hutten]] |
 
-## In den Klonkriegen
-- Noch nichts recherchiert.
-
 ## Quellen
 - [Wookieepedia: Nar Shaddaa](https://starwars.fandom.com/wiki/Nar_Shaddaa)
