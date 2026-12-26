@@ -93,7 +93,7 @@ Wie die Verhältnisse im Einzelnen laufen, steht im [[Privates_Netz_Firbrook_Umf
 
 ### VII · Eigenheiten
 
-- Sonntags vor dem Mittagessen zieht er die **Standuhr** in der Halle auf, mit dem Schlüssel aus der Westentasche. Das hat vor ihm Séarlas gemacht und davor Cahir.
+- Sonntags vor dem Mittagessen zieht er die **Standuhr** in der Halle auf, mit dem Schlüssel aus der Westentasche. Das hat vor ihm Séarlas gemacht, davor dessen Vater und davor Cahir.
 - Die **Taschenuhr** des Gründers trägt er nur bei Bällen. Er schaut nie darauf, wenn ein Gast in der Nähe ist.
 - Vor jedem Ball geht er allein durch den leeren Saal und rückt an einem Tisch ein Glas zurecht, egal wie gut gedeckt ist. Senara weiß das und lässt ihm jedes Mal eines schief stehen.
 - Er führt das **Kellerbuch** im Weinkeller selbst, mit Füller, und trinkt auf den eigenen Bällen keinen Schluck, wie seine Tochter.
@@ -311,7 +311,7 @@ Justin will dazugehören, und er arbeitet dafür. Sein Grundzug ist Fleiß, der 
 
 Justin ist außerhalb des Tals aufgewachsen, als einziges Kind einer Lehrerin und eines Versicherungskaufmanns, in einem Reihenhaus ohne Geschichte. Seine Eltern sind stolz auf ihn und verstehen nicht genau, was er macht. Er ruft sie sonntagabends an, nach dem Essen in der Villa.
 
-Ins Tal kam er 2017 für die Stelle im Le Phare. Eine Familie mit hundertsechsundzwanzig Jahren, Bildnissen in der Halle und einer Standuhr, die seit drei Generationen sonntags aufgezogen wird, kannte er nur aus Büchern. Die Chronik der Firma hat er in seiner ersten Woche zweimal gelesen.
+Ins Tal kam er 2017 für die Stelle im Le Phare. Eine Familie mit hundertsechsundzwanzig Jahren, Bildnissen in der Halle und einer Standuhr, die seit vier Generationen sonntags aufgezogen wird, kannte er nur aus Büchern. Die Chronik der Firma hat er in seiner ersten Woche zweimal gelesen.
 
 ### VI · Rolle im Gefüge
 
