@@ -19,14 +19,14 @@ dokumentart: kanon
 |---|---|
 | **Was dazugehört** | Museen, Säle und Bühnen, das Kino, Musik, Bibliothek, Musikschule und Volkshochschule, bildende Kunst und Kunsthandwerk, die Vereine der Kultur; Tageszeitung, Wochenblatt, Lokalradio und Lokalfernsehen |
 | **Zuständig** | Amt 40 Schule, Kultur und Sport, Leitung Hélène Dupuis (53); die Medien sind private Häuser |
-| **Kulturhaushalt der Stadt** | rund **3 Mio. €** im Jahr, rund **80 €** je Einwohner; davon rund die Hälfte für Bibliothek, Musikschule und Volkshochschule |
+| **Kulturhaushalt der Stadt** | rund **3,3 Mio. €** im Jahr, rund **86 €** je Einwohner *(Entwurf)*; davon rund die Hälfte für Bibliothek, Musikschule und Volkshochschule |
 | **Arbeitsplätze** | rund **220** in Kultur und Medien, davon rund 110 bei den Medien |
 | **Ehrenamt** | rund **1.500** in den Vereinen der Kultur, Chören, Kapellen und Bühnen |
 | **Was es nicht gibt** | kein Theater mit eigenem Haus und Ensemble; Gastspiele kommen in die Arena und ins Kurhaus |
 
 Für eine Stadt ihrer Größe hat Firbrook mehr Kultur, als man erwarten würde. Das liegt an der Kur, die seit 1834 Konzerte und Bälle braucht, an den Gästen, die Museen und Führungen suchen, und an den Leuten im Tal selbst, die lieber singen, spielen und musizieren, als zuzuschauen. Vieles trägt das Ehrenamt: Die Laienbühne spielt auf der Burg, die Pipe Band marschiert zum Fest, und in jedem Dorf gibt es einen Chor.
 
-Was die Stadt selbst trägt, ist schlicht und solide: drei Museen, die Bibliothek, die Musikschule und die Volkshochschule. Die großen Abende entstehen anderswo, in der Arena, im Kurhaus, in der Kathedrale und am Ring. Und was im Tal geschieht, steht am nächsten Morgen in der Zeitung, läuft mittags im Radio und abends im Lokalfernsehen.
+Was die Stadt selbst trägt, ist schlicht und solide: vier Museen, die Bibliothek, die Musikschule und die Volkshochschule. Die großen Abende entstehen anderswo, in der Arena, im Kurhaus, in der Kathedrale und am Ring. Und was im Tal geschieht, steht am nächsten Morgen in der Zeitung, läuft mittags im Radio und abends im Lokalfernsehen.
 
 ---
 
@@ -39,18 +39,27 @@ Was die Stadt selbst trägt, ist schlicht und solide: drei Museen, die Bibliothe
 | **Ausstellung zur Wasserversorgung**, Wasserturm (ST-11) | Stadt | Behälter, Schieber, die Wärterwohnung der MacGillebrides, der Brand von 1924 | rund **8.000** |
 | **Burgmuseum** (Bauwerksbuch Burg) | Burgherren | 14 Stationen, Harnischkammer, Schatzkammern, Rittersaal | in den 220.000 der Burg |
 | **Schatzkammer der Kathedrale** | Domkapitel | Reliquiare, Gewänder, Gerät | in den 900.000 der Kathedrale |
+| **Naturkundemuseum**, Herluinstraße 2–12 (ST-71) *(Entwurf)* | Stadt, aus dem Vermächtnis von Alphonse und Madeleine Le Goff | die Tiere des Tals vom Talboden bis zu den Graten, die Erdgeschichte vom warmen Meer bis heute, die Tierwelt vom Höhlenbären bis zu den Rückkehrern; Museumsgarten mit Gesteinsgarten und Teich | rund **45.000** |
 | **Museum im Zechenhaus**, Candlewick (BS-02) | Grubenverein | das Silber, die elf Namen, der Korb mit der Erde des Tals | in den 30.000 des Schaubergwerks |
 
 | Feld | Angabe |
 |---|---|
 | **Leitung der städtischen Museen** | **Victorine Monti** (46), Museumsleiterin bei Amt 40 |
-| **Personal** | rund **10** in den drei städtischen Museen (Kasse, Aufsicht, Haustechnik, eine Restauratorin), dazu rund **30** Ehrenamtliche, die meisten vom Turmverein |
+| **Personal** | rund **16** in den vier städtischen Museen (Kasse, Aufsicht, Haustechnik, eine Restauratorin, eine Präparatorin, eine Museumspädagogin) *(Entwurf)*, dazu rund **30** Ehrenamtliche, die meisten vom Turmverein |
 | **Sonderausstellungen** | eine im Jahr, im Sommer im Spital der Nuala; im Advent im Roten Turm „Weihnachten im alten Tal“ |
-| **Gemeinsame Karte** | Museumskarte für alle drei städtischen Museen **9 €**, mit Gästekarte **7 €** |
+| **Gemeinsame Karte** | Museumskarte für alle vier städtischen Museen **12 €**, mit Gästekarte **9 €** *(Entwurf)*; im Naturkundemuseum haben Kinder freien Eintritt |
 
-Die Museen der Stadt sind klein und liegen nah beieinander: der Rote Turm in der Neustadt, das Spital vor dem Untertor, der Wasserturm in den Fachwerkgassen. Man schafft alle drei an einem Tag. Die großen Sammlungen liegen auf der Burg und in der Kathedrale, bei ihren eigenen Herren.
+Die Museen der Stadt liegen nah beieinander: der Rote Turm in der Neustadt, das Spital vor dem Untertor, der Wasserturm in den Fachwerkgassen und vor dem Südtor das Naturkundemuseum. Die drei kleinen schafft man an einem Tag; im Naturkundemuseum bleiben Familien meist einen halben. Die großen Sammlungen liegen auf der Burg und in der Kathedrale, bei ihren eigenen Herren.
 
 **Victorine Monti (46), Museumsleiterin bei Amt 40** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt.
+
+**Das Naturkundemuseum** *(Entwurf)*. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen darf. Der Rundgang führt in drei Teilen durch beide Geschosse:
+
+- **Die Erdgeschichte.** Vom warmen Meer, in dem vor rund 240 bis 200 Millionen Jahren der Kalk entstand, über die dunkle Lagune des Schieferbands bis zum Gebirge. Kalkplatten mit den Schalen großer Muscheln liegen offen zum Anfassen, an einer Platte aus Schiefer darf man riechen, und in den Abdrücken von Fischen und Farnen fahren Kinderfinger die Gräten nach. Ein Modell des Gebirges lässt sich aufklappen, so dass man die Schichten sieht, wie sie nach Westen ansteigen; daneben zeigt ein Sandtisch, wie das Eis den Talboden schliff und den Moränenwall liegen ließ. Am Ende steht die Höhle mit den Knochen der Höhlenbären und den Feuerstellen der ersten Menschen.
+- **Die Tierwelt im Wandel.** Von der Tundra nach dem Eis über den Wald, der darauf wuchs, bis heute: welche Tiere kamen, welche gingen und welche zurückgekehrt sind, Bartgeier, Wolf, Luchs und Bär im Gebirge, Biber und Fischotter am Fluss.
+- **Die Tiere des Tals heute.** Dioramen in der Reihenfolge der Höhe, vom Auwald und den Weiden über den Bergwald und die Almen bis zu den Graten. Im Lichthof steht ein aufgerichteter Grizzly neben einem Wapiti, und unter der Galerie hängt ein Bartgeier mit ausgebreiteten Flügeln.
+
+Dazu kommen Schubladen mit Fellen, Federn und Spuren zum Anfassen, ein Hörgang mit den Stimmen der Tiere, Tische mit Lupen und Mikroskopen und ein Fenster in die Werkstatt, durch das man der Präparatorin bei der Arbeit zusieht. Im Kabinett der Le Goffs stehen Alphonses erste Präparate und Madeleines Steine mit den Zetteln, auf die sie Fundort und Höhe geschrieben hat. Der Garten gehört zum Rundgang: Im Gesteinsgarten liegen die Gesteine des Tals so übereinander wie im Berg, am Teich wird gekeschert. Schulklassen kommen mit der Museumspädagogin, an den Wochenenden gibt es Führungen für Familien, und im Advent geht man abends mit Laternen durch den Garten.
 
 ---
 
@@ -413,7 +422,7 @@ Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten ge
 
 | Träger | Was er trägt | Woher das Geld kommt |
 |---|---|---|
-| **Die Stadt, Amt 40** | drei Museen, Stadtbibliothek, Musikschule, Volkshochschule | Kulturhaushalt, Eintritte, Gebühren |
+| **Die Stadt, Amt 40** | vier Museen, Stadtbibliothek, Musikschule, Volkshochschule | Kulturhaushalt, Eintritte, Gebühren |
 | **Die Stadt als Eigentümerin** | das Lichtspielhaus, verpachtet an Islay Sonntag | Pacht; den Bau unterhält Amt 65 |
 | **Die Kurdirektion** | Kurhaus mit großem Saal, das Kurorchester, die Kurkonzerte | Haushalt der Kur und Gästebeitrag, nicht der Kulturhaushalt |
 | **Die Kirchen** | Kirchenmusik in Kathedrale, Kloster und den Dorfkirchen, ihre Konzertreihen | Bistum, Kloster, Kollekten, Eintritte |
@@ -429,11 +438,11 @@ Kanal 9 ist das jüngste der vier Medien im Tal und das, über das am meisten ge
 | Posten | Betrag im Jahr |
 |---|---|
 | Stadtbibliothek, Musikschule, Volkshochschule | rund **1,5 Mio. €** |
-| drei Museen | rund **0,7 Mio. €** |
+| vier Museen | rund **1,0 Mio. €** *(Entwurf)* |
 | Zuschüsse an Vereine und Projekte | rund **0,3 Mio. €** |
 | Saalmieten und Veranstaltungen der Stadt, darunter der Neujahrsempfang | rund **0,3 Mio. €** |
 | Lichtspielhaus, Rücklage für Orgel und Schild | rund **0,2 Mio. €** |
-| **zusammen** | rund **3 Mio. €** |
+| **zusammen** | rund **3,3 Mio. €** *(Entwurf)* |
 
 Was die Stadt bezahlt, ist das Gerüst: die Häuser, in denen gelernt, gelesen und ausgestellt wird. Alles, was darüber hinaus klingt und leuchtet, tragen andere, die Kur, die Kirchen, die Vereine und drei Medienhäuser, die von ihren Lesern, Hörern und Zuschauern leben.
 

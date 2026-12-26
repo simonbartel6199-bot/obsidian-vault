@@ -148,6 +148,8 @@
 "FB-A|herluinstraße 122": "FB-A-00175",
 "FB-A|herluinstraße 126": "FB-A-00176",
 "FB-A|herluinstraße 128": "FB-A-00177",
+"FB-A|herluinstraße 2": "FB-A-00239",
+"FB-A|herluinstraße 2–12": "FB-A-00240",
 "FB-A|herluinstraße 52": "FB-A-00173",
 "FB-A|herluinstraße 54": "FB-A-00117",
 "FB-A|herluinstraße 84": "FB-A-00174",
@@ -2764,7 +2766,7 @@
 },
 "stand": "2026-12-26",
 "zaehler": {
-"FB-A": 238,
+"FB-A": 240,
 "FB-AC": 40,
 "FB-B": 53,
 "FB-BT": 118,

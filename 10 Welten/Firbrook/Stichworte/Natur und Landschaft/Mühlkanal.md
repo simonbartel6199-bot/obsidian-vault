@@ -59,8 +59,8 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Gebaeudefuehrer#ST-15 · Tourist-Information · B]]
   - [[Gebaeudefuehrer#ST-16 · Post · B]]
   - [[Gebaeudefuehrer#ST-25 · Brücke des Aubry-Rings über den Mühlkanal · C]]
-  - [[Gebaeudefuehrer#ST-29 · Wohngebiet Klosterbrunn · E]]
-  - … und 4 weitere Abschnitte
+  - [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · A]]
+  - … und 5 weitere Abschnitte
 - [[Geschichtsbuch]]
   - [[Geschichtsbuch#Zeitleiste]]
   - [[Geschichtsbuch#Der Kanal (1520–1560)]]

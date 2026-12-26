@@ -2595,7 +2595,11 @@
     },
     {
      "name": "Madeleine",
-     "alt": 0
+     "alt": 0,
+     "nachtrag": {
+      "historisch": 1,
+      "grund": "Alphonse und Madeleine Le Goff, Stifter des Naturkundemuseums (Gebäudeführer ST-71), ohne Personeneintrag in der Datenbank (26.12.2026)"
+     }
     },
     {
      "name": "Marguerite",
@@ -9757,7 +9761,11 @@
     },
     {
      "name": "Alphonse",
-     "alt": 0
+     "alt": 0,
+     "nachtrag": {
+      "historisch": 1,
+      "grund": "Alphonse und Madeleine Le Goff, Stifter des Naturkundemuseums (Gebäudeführer ST-71), ohne Personeneintrag in der Datenbank (26.12.2026)"
+     }
     },
     {
      "name": "Anatole",
@@ -20960,7 +20968,11 @@
     },
     {
      "name": "Le Goff",
-     "alt": 1
+     "alt": 1,
+     "nachtrag": {
+      "historisch": 2,
+      "grund": "Alphonse und Madeleine Le Goff, Stifter des Naturkundemuseums (Gebäudeführer ST-71), ohne Personeneintrag in der Datenbank (26.12.2026)"
+     }
     },
     {
      "name": "Le Gall",

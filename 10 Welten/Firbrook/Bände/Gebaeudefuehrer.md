@@ -1825,6 +1825,79 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 - **Drehscheibe:** **Ø 20 m** in einer Grube aus Granit, Bühne aus grünem Eisen; zwei Gleise führen strahlenförmig von ihr durch die Tore in die Stände, ein drittes zur Zufahrt.
 - **Davor:** ein Wasserkran aus grünem Eisen mit goldenem Knauf, der Kohlenbansen aus Granit und Laternen auf gusseisernen Säulen.
 
+### ST-71 · Naturkundemuseum · **A**
+
+*Baujahre 1906–1909, Umbau 2015–2017 · neoflämische Renaissance des Bahnhofsviertels, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer · Gartenfeld, Bahnhofsviertel, vor dem Südtor an der Ecke Rhiannonring und Herluinstraße · Herluinstraße 2–12*
+
+**Adresse:** Herluinstraße 2–12
+
+**Bedeutung.** *(Entwurf)* Das Museum der Tiere, der Steine und der Erdgeschichte des Tals, gestiftet von **Alphonse und Madeleine Le Goff** aus den Sammlungen, die beide ein Leben lang angelegt haben. Es steht als erstes Haus des Bahnhofsviertels gleich jenseits des Rings dem Südtor gegenüber, und wer vom Bahnhof in die Altstadt geht, kommt an ihm vorbei. Seit 1931 gehört es der Stadt.
+
+**Geschichte**
+- **1880er-Jahre · Das Sägewerk am Mühlkanal:** Das Sägewerk Le Goff liefert das Bauholz für das wachsende Bahnhofsviertel. Alphonse Le Goff präpariert in der Scheune hinter dem Werk die Tiere, die die Holzfäller aus dem Talwald mitbringen; Madeleine sammelt auf jeder Wanderung Steine aus dem Gebirge und schreibt Fundort und Höhe auf jeden.
+- **1901 · Die Bahn:** Mit dem Bahnhof fährt das Holz aus dem Talwald ins Land, und das Werk wird groß.
+- **1906–1909 · Der Bau:** Die Le Goffs kaufen den ersten Block vor dem Südtor und bauen das Museum am Weg vom Bahnhof in die Stadt, damit jeder Gast daran vorbeikommt. Eröffnet wird es im Herbst 1909, mit freiem Eintritt für Kinder.
+- **1931 · Das Vermächtnis:** Nach Madeleines Tod geht das Haus mit beiden Sammlungen an die Stadt; die Bedingung des freien Eintritts für Kinder steht im Vermächtnis.
+- **2015–2017 · Der Umbau:** Die Stadt stellt die Ausstellung neu auf, zum Anfassen und für alle Altersgruppen; dazu kommen Aufzug, Rampe und die Werkstatt im Souterrain.
+- **Heute:** Das vierte der städtischen Museen, mit Präparation und Sammlung im Haus.
+
+**Grundstück und Lage.** Das Grundstück nimmt den ersten Block des Bahnhofsviertels westlich der Herluinstraße ein, **ca. 78 × 112 m**, zwischen Rhiannonring im Norden, Herluinstraße im Osten und Lauchgasse im Süden; im Westen grenzt es an die Gärten der Häuser an der Rotkohlstraße. Der Bau steht frei, **8 m** hinter dem Ring und je **10 m** von der Herluinstraße und von der westlichen Grenze; dahinter liegt der Museumsgarten. Ein schmiedeeisernes Gitter auf einem Sockel aus Kalkstein umschließt das Grundstück, an der Ringseite mit einem Tor zwischen zwei Pfeilern, auf denen je ein Steinbock aus Sandstein liegt.
+
+**Grundriss.** Ein Viereck von **58 × 42 m** um einen überdachten Lichthof, die vier Flügel je **14 m** tief.
+
+| Bauteil | Maße | Nutzung |
+|---|---|---|
+| Nordflügel (Front zum Ring) | **58 × 14 m** | Vestibül, Kasse, Haupttreppe, Ausstellung |
+| Ostflügel (Herluinstraße) | **14 × 14 m** zwischen den Eckflügeln, mit dem Eckturm | Ausstellung, Aufzug, Nebentreppe |
+| Westflügel (Rotkohlstraße) | **14 × 14 m** zwischen den Eckflügeln | Ausstellung, Nebentreppe |
+| Südflügel (zum Garten) | **58 × 14 m** | Ausstellung, Gartensaal mit Café |
+| Lichthof | **30 × 14 m**, zwei Geschosse hoch | Halle mit Galerie im Obergeschoss |
+| Eckturm (Nordostecke) | **7 × 7 m**, **1,5 m** vor beide Fronten gestellt | Treppe zum Turmzimmer |
+| Grundfläche | **ca. 2.440 m²**, davon Lichthof **420 m²** | |
+
+**Geschosse und Höhen.**
+
+| Bauteil | Höhe | Ausführung |
+|---|---|---|
+| Sockel | **1,4 m** | Kalkstein, Souterrain mit Fenstern über dem Boden |
+| Souterrain | **3,6 m**, davon **2,2 m** unter dem Gelände | Werkstatt, Präparation, Garderobe |
+| Hochparterre | **5,6 m** | Haustein, gebändert |
+| Obergeschoss | **5,6 m** | Backstein mit Hausteinbändern |
+| Kranzgesims | **1,4 m** | auf Konsolen, Traufe bei **14 m** |
+| Dach | **45°** | Satteldächer über den Flügeln, Schiefer, Gauben |
+| First | **ca. 21 m** | |
+| Ziergiebel über dem Mittelrisalit | **ca. 24 m** | Schweifgiebel mit Voluten |
+| Eckturm, Turmzimmer | bis **ca. 18 m** | ein Geschoss über der Traufe |
+| Eckturm, Helm | **ca. 30 m** | Spitzhelm aus Schiefer |
+| Wetterfahne | **ca. 31,5 m** | vergoldeter Steinbock |
+| Glasdach des Lichthofs, Scheitel | **ca. 18 m** | Satteldach aus Eisen und Glas |
+
+**Maßkette.** Sockel **1,4 m** + Hochparterre **5,6 m** + Obergeschoss **5,6 m** + Kranzgesims **1,4 m** = Traufe **14 m**; bei **14 m** Flügeltiefe und **45°** steigt das Dach um **7 m** auf **ca. 21 m**.
+
+**Die Front zum Ring.** **15** Fensterachsen: in der Mitte der Risalit mit **drei** Achsen, **14 m** breit und **0,8 m** vorgezogen, links und rechts je **sechs**. Über dem Risalit steigt der Schweifgiebel bis **ca. 24 m**, mit Voluten, Obelisken und Kugeln; im Giebelfeld ein Ochsenauge, darunter ein Schriftband in vergoldeten Lettern mit dem Namen des Museums *(offen)* und den Jahreszahlen 1906 und 1909. An der Nordostecke der Eckturm, vor beide Fronten gestellt, mit dem Turmzimmer über der Traufe und einem Spitzhelm aus Schiefer; an der Nordwestecke ein Erker aus Haustein über beide Hauptgeschosse mit eigenem kleinen Helm.
+
+**Wand.** Roter Backstein mit Bändern aus hellem Haustein, im Hochparterre ganz gebändert; Reihen schwarz glasierter Ziegel unter dem Kranzgesims. Gewände, Gesimse, Konsolen, Risalit und Erker aus Haustein, die bildhauerische Zier aus warmgelbem Sandstein. Über den Fenstern des Obergeschosses sitzen in den Lünetten Reliefs mit Tieren des Tals, an der Front zum Ring von links nach rechts Murmeltier, Gämse, Bartgeier, Steinbock, Wolf und Luchs; an der Herluinstraße Reliefs mit Muscheln, Schnecken und Farnen. In den Brüstungen unter den Fenstern des Hochparterres farbige Fliesen mit Blättern von Ahorn, Pappel und Lärche.
+
+**Portal und Rampe.** Eine Freitreppe aus Kalkstein mit **neun** Stufen von **15,5 cm** führt in der Mitte des Risalits zum Portal: ein Rundbogen von **3,6 m** Weite in einem Gewände aus Sandstein, darin eine zweiflügelige Tür aus geschnitzter Eiche mit Oberlicht. Links und rechts der Treppe stehen zwei Kandelaber aus Gusseisen. Westlich der Treppe steigt im Vorgarten eine Rampe mit **6 %** in **vier** Läufen zu je **6 m** mit Podesten zum Portal, eingefasst von einer Balustrade aus Kalkstein wie an der Treppe.
+
+**Fenster.** Hohe Kreuzstockfenster aus Holz, weiß gefasst, im Hochparterre **ca. 1,6 × 3,8 m**, im Obergeschoss **ca. 1,6 × 3,4 m**, die Oberlichter mit Bleiverglasung; im Souterrain niedrige Fenster mit Gittern über dem Sockel.
+
+**Dach.** Satteldächer aus Schiefer über allen vier Flügeln, an den Ecken verschnitten, mit **zwei** Reihen Gauben; über dem Mittelrisalit der Schweifgiebel. Der Lichthof ist mit einem Satteldach aus Eisen und Glas auf genieteten Bindern gedeckt, das sich zwischen die Flügel spannt.
+
+**Vestibül und Haupttreppe.** Hinter dem Portal ein Vestibül von **14 × 10 m** mit Boden aus Terrazzo und einer Kassettendecke; im Boden eingelegt eine Windrose aus Messing. Gegenüber dem Portal führt eine Treppe aus Kalkstein mit gusseisernem Geländer in einem Lauf zum Podest und teilt sich dort in zwei Arme, die zur Galerie des Lichthofs steigen.
+
+**Der Lichthof.** Eine Halle von **30 × 14 m** über zwei Geschosse, unter dem Glasdach. Im Obergeschoss läuft eine Galerie von **2,5 m** Breite auf Konsolen aus Gusseisen ringsum, mit Geländer aus Schmiedeeisen. Die Wände sind in Backstein mit Hausteinbändern gemauert wie außen; der Boden ist aus Kalksteinplatten.
+
+**Die Säle.** In den Flügeln liegen die Ausstellungssäle hintereinander, in jedem Geschoss rund um den Lichthof, zusammen **ca. 3.200 m²** Ausstellungsfläche auf beiden Geschossen und im Lichthof. Die Decken sind aus Holz mit Unterzügen auf gusseisernen Säulen, die Böden aus Eichenparkett.
+
+**Der Gartensaal.** In der Mitte des Südflügels ein Saal von **14 × 12 m** mit **drei** Fenstertüren zum Garten und einer Terrasse aus Kalkstein davor, **3** Stufen über dem Garten.
+
+**Treppen und Aufzug.** Neben der Haupttreppe eine Nebentreppe in Ost- und Westflügel vom Souterrain bis ins Dachgeschoss. Im Ostflügel neben dem Eckturm ein Aufzug von **2015–2017** in einem Schacht aus Backstein, vom Souterrain bis ins Dachgeschoss.
+
+**Der Museumsgarten.** Hinter dem Bau ein Garten von **ca. 78 × 56 m**, mit Wegen aus Kies und alten Linden an den Rändern. Darin ein Gesteinsgarten mit großen Blöcken der Gesteine des Tals in der Reihenfolge, in der sie im Berg liegen: unten Kalk und Dolomit der unteren Bank, darüber der dunkle Schiefer, darüber Kalk und Dolomit der oberen Bank, davor ein Findling aus der Moräne und ein Haufen Talschotter. Daneben ein Teich von **ca. 18 × 10 m** mit Schilf und einem Steg, eine Wiese mit den Blumen der Almen und ein Bienenhaus aus Holz. An der Lauchgasse liegt der Wirtschaftshof von **ca. 20 × 14 m** mit Zufahrt.
+
+**Im Advent.** Laternen im Garten, und im Lichthof hängt ein Stern aus Holz unter dem Glasdach.
+
 ## Fischerwiek
 
 ### ST-26 · Wohngebiet Fischerwiek · **E**
@@ -4496,7 +4569,7 @@ Ein Hochhaus im Art déco zwischen Kurve 12 und der Geländegrenze, schlank und 
 
 ## Abschluss Teil 1
 
-Stufe G: 5 · Stufe A: 17 · Stufe B: 16 · Stufe C: 13 · Stufe E: 19 · zusammen 70 Einträge.
+Stufe G: 5 · Stufe A: 18 · Stufe B: 16 · Stufe C: 13 · Stufe E: 19 · zusammen 71 Einträge.
 
 # Teil 2 · Glenhaven (Arbeitskürzel DK)
 
@@ -5030,6 +5103,7 @@ Stufe C: 4 · Stufe E: 1 · zusammen 5 Einträge.
 | ST-68 | Sparkasse | B | Stadt, Neustadt |
 | ST-69 | Lager 9 | A | Stadt, Gartenfeld |
 | ST-70 | Studio am Kurpark | B | Stadt, Klosterbrunn |
+| ST-71 | Naturkundemuseum | A | Stadt, Gartenfeld |
 | DK-01 | Das Bergdorf mit seinen Bauernhöfen | E | Glenhaven, Ortslage |
 | DK-02 | Kirche mit Kirchhof | C | Glenhaven, Ortslage |
 | DK-03 | Rathaus | C | Glenhaven, Ortslage |

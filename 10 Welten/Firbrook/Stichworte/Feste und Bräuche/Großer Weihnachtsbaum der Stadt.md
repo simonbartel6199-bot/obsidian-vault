@@ -44,6 +44,7 @@ Im Winter wird der Brunnen abgestellt, der Obelisk abgenommen, und mitten im Bec
   - [[Gebaeudefuehrer#ST-68 · Sparkasse · B]]
   - [[Gebaeudefuehrer#ST-20 · Bahnhofsviertel · E]]
   - [[Gebaeudefuehrer#ST-63 · Grand Hôtel de la Gare · B]]
+  - [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · A]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Im Jahreslauf]]
   - [[Stadtbuch#Ein Herbsttag · der Bauer vom Kartoffelhof]]

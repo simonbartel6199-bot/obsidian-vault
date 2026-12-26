@@ -3292,7 +3292,31 @@ _l9u = np.array([-25.0, 41.0]) / np.hypot(-25.0, 41.0); _l9n = np.array([_l9u[1]
 _l9p = np.array([12234.0, 11587.0]) + _l9n * 4.5 - _l9u * 3.0                                      # Südwestecke: 4 m Kai und 0,5 m Abstand, 2,5 m Krangasse und 0,5 m
 LAGER9 = np.array([_l9p, _l9p - _l9u * 22.0, _l9p - _l9u * 22.0 + _l9n * 36.0, _l9p + _l9n * 36.0])
 ERSETZT.append(LAGER9)                                                                             # Häuser an seiner Stelle entfallen erst nach dem Würfeln, damit alle übrigen bleiben
-_sperr_sued = [BHF_PLATZ, KINO] + [np.asarray(h_[1]) for h_ in GARAGENHOEFE_SUED] + [np.asarray(h_[2]) for h_ in GARAGENHOEFE_SUED] + [np.asarray(sg) for sg, _ in GRUEN] + [R for st, _, R in EINRICHTUNGEN if st == "Süd"]
+# ST-71 Naturkundemuseum (Entwurf 26.12.2026): erster Block des Bahnhofsviertels westlich der Herluinstraße vor dem Südtor,
+# Grundstück ca. 78 x 112 m (Rhiannonring, Herluinstraße, Lauchgasse, Rotkohlstraße), Bau 58 x 42 m um einen Lichthof 30 x 14 m,
+# 8 m hinter dem Ring, je 10 m von Herluinstraße und Rotkohlstraße; Eckturm 7 x 7 m an der Nordostecke, 1,5 m vor beide Fronten
+def _schnitt71(a, b):
+    a = np.asarray(a, float); b = np.asarray(b, float)
+    for p0, p1 in zip(a[:-1], a[1:]):
+        for q0, q1 in zip(b[:-1], b[1:]):
+            d = (p1 - p0)[0] * (q1 - q0)[1] - (p1 - p0)[1] * (q1 - q0)[0]
+            if abs(d) < 1e-9: continue
+            t = ((q0 - p0)[0] * (q1 - q0)[1] - (q0 - p0)[1] * (q1 - q0)[0]) / d
+            u_ = ((q0 - p0)[0] * (p1 - p0)[1] - (q0 - p0)[1] * (p1 - p0)[0]) / d
+            if 0 <= t <= 1 and 0 <= u_ <= 1: return p0 + t * (p1 - p0), (q1 - q0) / np.hypot(*(q1 - q0))
+    raise ValueError("Ring und Südachse schneiden sich nicht")
+_m71p, _m71u = _schnitt71(HAUPT["Rhiannonring"], HAUPT["Südachse (Bundesstraße – Bahnhof – Altstadt)"])
+if _m71u[1] < 0: _m71u = -_m71u                                    # u: längs der Herluinstraße nach Süden
+_m71n = np.array([_m71u[1], -_m71u[0]])                            # n: quer nach Westen
+if _m71n[0] > 0: _m71n = -_m71n
+def _m71(a, b): return _m71p + _m71u * a + _m71n * b                # a nach Süden ab Ringmitte, b nach Westen ab Achsmitte
+def _m71r(a0, a1, b0, b1): return np.array([_m71(a0, b0), _m71(a1, b0), _m71(a1, b1), _m71(a0, b1)])
+MUSEUM71_GRUND = _m71r(6.0, 118.0, 6.0, 84.0)                     # Grundstück 112 x 78 m hinter Ring (6 m) und Herluinstraße (6 m)
+MUSEUM71 = _m71r(14.0, 56.0, 16.0, 74.0)                           # Bau 42 x 58 m
+MUSEUM71_HOF = _m71r(28.0, 42.0, 30.0, 60.0)                       # Lichthof 14 x 30 m
+MUSEUM71_TURM = _m71r(12.5, 19.5, 14.5, 21.5)                      # Eckturm 7 x 7 m, 1,5 m vor beide Fronten
+ERSETZT.append(MUSEUM71_GRUND)
+_sperr_sued = [BHF_PLATZ, KINO, MUSEUM71_GRUND] + [np.asarray(h_[1]) for h_ in GARAGENHOEFE_SUED] + [np.asarray(h_[2]) for h_ in GARAGENHOEFE_SUED] + [np.asarray(sg) for sg, _ in GRUEN] + [R for st, _, R in EINRICHTUNGEN if st == "Süd"]
 HAEUSER_SUED, FREIRAUM_SUED, GRUENLUECKEN_SUED, STAT_SUED = _bebauen("Süd", SUED_M & ~Z_BAHNGELAENDE, _lin_sued, _sperr_sued, [Z_BAHNGELAENDE], _typ_sued, TYPEN_SUED,
     [("Spielplatz", _z_bk, 4, 14.0, 180.0, 18.0), ("Grünfläche", _z_bk, 4, 12.0, 150.0, 18.0),
      ("Kleiner Park", _z_frei, 5, 35.0, 250.0, 20.0), ("Miniwald", _z_frei, 6, 22.0, 200.0, 20.0), ("Spielplatz", _z_wohn, 4, 14.0, 220.0, 20.0)],
@@ -3428,6 +3452,13 @@ _g(_re(_kx0, _kx0 + 12.0, _ky1 - 50.0, _ky1 - 24.0), P["papier"], "ST-67 Seitenf
 _g(_re(_kx0 + 13.0, _kx0 + 30.0, _ky1, _ky1 + 4.0), P["papier"], "ST-67 Vordach mit Programmtafeln, um die Ecke gezogen", 0.0, 0.4, "2 1.5")
 txt(_kx0 + 15.0, _ky1 - 28.0, "Lichtspielhaus", 9, P["schrift"], italic=True)
 _g(LAGER9, P["bau"], "ST-69 Lager 9, Speicher um 1700, 22 x 36 m, drei Treppengiebel zum Idriskai, Langseite an der Krangasse; Konzerte und Clubnächte", 1.0, 0.6)
+_g(MUSEUM71_GRUND, P["hgruen"], "ST-71 Naturkundemuseum: Grundstück 78 x 112 m mit Museumsgarten, Gitter auf Kalksteinsockel", 0.7, 0.6)
+_g(_m71r(70.0, 80.0, 52.0, 70.0), P["wasser"], "ST-71 Teich im Museumsgarten 18 x 10 m", 0.9, 0.4)
+_g(_m71r(98.0, 112.0, 60.0, 80.0), P["weg"], "ST-71 Wirtschaftshof 20 x 14 m mit Zufahrt von der Lauchgasse", 0.9, 0.4)
+_g(MUSEUM71, P["bau"], "ST-71 Naturkundemuseum, 58 x 42 m um den Lichthof, Flügel 14 m, Traufe 14 m, First ca. 21 m, neoflämische Renaissance 1906-1909", 1.0, 0.6)
+_g(MUSEUM71_HOF, P["papier"], "ST-71 Lichthof 30 x 14 m unter Glasdach, Scheitel ca. 18 m", 1.0, 0.4)
+_g(MUSEUM71_TURM, P["bau"], "ST-71 Eckturm 7 x 7 m, Spitzhelm ca. 30 m, Wetterfahne ca. 31,5 m", 1.0, 0.6)
+_g(_m71r(8.0, 14.0, 41.0, 49.0), P["papier"], "ST-71 Freitreppe vor dem Mittelrisalit, neun Stufen", 0.9, 0.4)
 for _s9 in (7.3, 14.6):                                                                             # drei Schiffe von je 7,3 m, Brandwände von West nach Ost
     _gbl9 = np.array([_l9p - _l9u * _s9, _l9p - _l9u * _s9 + _l9n * 36.0])
     w(f'<path d="M{_gbl9[0][0]:.1f},{_gbl9[0][1]:.1f} L{_gbl9[1][0]:.1f},{_gbl9[1][1]:.1f}" stroke="{P["kontur"]}" stroke-width="0.4" stroke-dasharray="2 1.5" fill="none"/><!-- ST-69 Brandwand zwischen zwei Schiffen -->')
@@ -5394,6 +5425,9 @@ _HN = [e_ for e_ in _HN if not _gs3_nah(float(e_.split(",")[0]), float(e_.split(
 _l9_p = _MP(LAGER9)
 _HN = [e_ for e_ in _HN if not _l9_p.contains_point((float(e_.split(",")[0]), float(e_.split(",")[1]))) and not any(np.hypot(float(e_.split(",")[0]) - q_[0], float(e_.split(",")[1]) - q_[1]) < 4.0 for q_ in ERSETZT_WEG)]   # ST-69 Lager 9 = Idriskai 13–14; Idriskai 13, 14 und Krangasse 1–9 entfallen
 _f9 = _l9p - _l9u * 11.0 + _l9n * 4.0; _HN.append(f"{_f9[0]:.0f},{_f9[1]:.0f},13–14")
+_m71_p = _MP(_m71r(2.0, 123.0, 2.0, 88.0))                        # Grundstück mit 4–5 m Rand: Nummern der entfallenen Häuser an Ring und Lauchgasse
+_HN = [e_ for e_ in _HN if not _m71_p.contains_point((float(e_.split(",")[0]), float(e_.split(",")[1])))]   # ST-71 Naturkundemuseum = Herluinstraße 2–12; die Häuser des Blocks entfallen (Entwurf)
+_f71 = _m71(35.0, 12.0); _HN.append(f"{_f71[0]:.0f},{_f71[1]:.0f},2–12")
 _kino_p = _MP(KINO)
 _HN = [e_ for e_ in _HN if not (_kino_p.contains_point((float(e_.split(",")[0]), float(e_.split(",")[1]))) and e_.split(",")[2] != "1")]   # ST-67 Lichtspielhaus = Bahnhofsplatz 1; De-la-Haye-Straße 15 und 17 entfallen
 for _e in _HN:

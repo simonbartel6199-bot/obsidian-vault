@@ -1,0 +1,46 @@
+---
+typ: bauwerk
+dokumentart: abgeleitet
+welt: "[[Firbrook]]"
+aliases: ["ST-71", "Naturkundemuseum"]
+liegt_in: "[[Gartenfeld]]"
+nummer: ST-71
+stufe: A
+zeit: "1906–1909, Umbau 2015–2017"
+adresse: "Herluinstraße 2–12"
+quelle: ["Gebaeudefuehrer"]
+tags: [firbrook, stichwort, bauwerk, entwurf]
+---
+# Naturkundemuseum (Gartenfeld)
+
+*Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
+
+## Kurz
+Baujahre 1906–1909, Umbau 2015–2017 · neoflämische Renaissance des Bahnhofsviertels, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer · Gartenfeld, Bahnhofsviertel, vor dem Südtor an der Ecke Rhiannonring und Herluinstraße · Herluinstraße 2–12
+
+## Stichworte
+- Bedeutung: Das Museum der Tiere, der Steine und der Erdgeschichte des Tals, gestiftet von Alphonse und Madeleine Le Goff aus den Sammlungen, die beide ein Leben lang angelegt haben.
+- 1880er-Jahre · Das Sägewerk am Mühlkanal: Das Sägewerk Le Goff liefert das Bauholz für das wachsende Bahnhofsviertel.
+- 1901 · Die Bahn: Mit dem Bahnhof fährt das Holz aus dem Talwald ins Land, und das Werk wird groß.
+- 1906–1909 · Der Bau: Die Le Goffs kaufen den ersten Block vor dem Südtor und bauen das Museum am Weg vom Bahnhof in die Stadt, damit jeder Gast daran vorbeikommt.
+- 1931 · Das Vermächtnis: Nach Madeleines Tod geht das Haus mit beiden Sammlungen an die Stadt; die Bedingung des freien Eintritts für Kinder steht im Vermächtnis.
+- 2015–2017 · Der Umbau: Die Stadt stellt die Ausstellung neu auf, zum Anfassen und für alle Altersgruppen; dazu kommen Aufzug, Rampe und die Werkstatt im Souterrain.
+- Heute: Das vierte der städtischen Museen, mit Präparation und Sammlung im Haus.
+- Grundstück und Lage: Das Grundstück nimmt den ersten Block des Bahnhofsviertels westlich der Herluinstraße ein, ca. 78 × 112 m, zwischen Rhiannonring im Norden, Herluinstraße im Osten und Lauchgasse im Süden; im Westen grenzt es an die Gärten der Häuser an der Rotkohlstraße.
+- Grundriss: Ein Viereck von 58 × 42 m um einen überdachten Lichthof, die vier Flügel je 14 m tief.
+- Maßkette: Sockel 1,4 m + Hochparterre 5,6 m + Obergeschoss 5,6 m + Kranzgesims 1,4 m = Traufe 14 m; bei 14 m Flügeltiefe und 45° steigt das Dach um 7 m auf ca. 21 m.
+- Die Front zum Ring: 15 Fensterachsen: in der Mitte der Risalit mit drei Achsen, 14 m breit und 0,8 m vorgezogen, links und rechts je sechs.
+- Wand: Roter Backstein mit Bändern aus hellem Haustein, im Hochparterre ganz gebändert; Reihen schwarz glasierter Ziegel unter dem Kranzgesims.
+- Portal und Rampe: Eine Freitreppe aus Kalkstein mit neun Stufen von 15,5 cm führt in der Mitte des Risalits zum Portal: ein Rundbogen von 3,6 m Weite in einem Gewände aus Sandstein, darin eine zweiflügelige Tür aus geschnitzter Eiche mit Oberlicht.
+- Fenster: Hohe Kreuzstockfenster aus Holz, weiß gefasst, im Hochparterre ca. 1,6 × 3,8 m, im Obergeschoss ca. 1,6 × 3,4 m, die Oberlichter mit Bleiverglasung; im Souterrain niedrige Fenster mit Gittern über dem Sockel.
+
+## Verbunden mit
+- [[Gartenfeld]] · [[Herluinstraße]] · [[Mühlkanal]]
+
+## Fundstellen
+- [[Gebaeudefuehrer]]
+  - [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · A]]
+- [[Themenband_Kultur_und_Medien]]
+  - [[Themenband_Kultur_und_Medien#2 · Museen]]
+- [[Viertelband_Gartenfeld]]
+  - [[Viertelband_Gartenfeld#Das Naturkundemuseum]]
