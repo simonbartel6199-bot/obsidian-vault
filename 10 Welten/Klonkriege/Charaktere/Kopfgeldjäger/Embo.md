@@ -23,13 +23,13 @@ tags:
 > **Größe:** 1,99 m
 
 ## Aussehen
-Grüne Haut, orangefarbene Augen, verhülltes Gesicht, breiter Metallhut.
+Grüne Haut, orangefarbene Augen, breiter Metallhut.
 
 ## Kleidung und Ausrüstung
 Bogenspanner. Der Hut dient als Schild, Wurfscheibe und Schlitten.
 
 ## Persönlichkeit
-Still, diszipliniert, spricht nur seine eigene Sprache.
+Still, diszipliniert und meist gnadenlos. Spricht nur seine eigene Sprache.
 
 ## Fähigkeiten und Kampfstil
 Außergewöhnlich schnell und sprungstark. Hält waffenlos mit Jedi mit.

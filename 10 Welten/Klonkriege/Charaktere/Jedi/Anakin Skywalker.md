@@ -34,7 +34,7 @@ tags:
 Dunkelblondes, längeres Haar, blaue Augen, Narbe am rechten Auge. Der rechte Unterarm ist künstlich.
 
 ## Kleidung und Ausrüstung
-Lichtschwert mit blauer Klinge, dunkles Jedi-Gewand, Handschuh über der Prothese.
+Lichtschwert mit blauer Klinge, dunkles Jedi-Gewand, schwarzer Handschuh an der rechten Hand.
 
 ## Persönlichkeit
 Mutig, treu und leidenschaftlich, aber ungeduldig und stolz. Größte Schwäche ist die Angst, geliebte Menschen zu verlieren.

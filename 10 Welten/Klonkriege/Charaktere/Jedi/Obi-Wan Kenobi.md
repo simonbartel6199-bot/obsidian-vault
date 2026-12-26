@@ -24,7 +24,7 @@ tags:
 > **Heimat:** Stewjon  
 > **Geboren:** 57 VSY  
 > **Gestorben:** 1 VSY, Todesstern  
-> **Größe:** 1,81 m  
+> **Größe:** 1,82 m  
 > **Meister:** Qui-Gon Jinn  
 > **Schüler:** [[Anakin Skywalker]]
 

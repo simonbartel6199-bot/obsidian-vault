@@ -27,9 +27,6 @@ tags:
 ## Aussehen
 Sehr dünn, blass, langer kahler Schädel, gelbe Augen.
 
-## Kleidung und Ausrüstung
-Schlichte, enge Kleidung.
-
 ## Persönlichkeit
 Kühl rechnend, zieht lieber hinter verschlossenen Türen die Fäden.
 
@@ -37,7 +34,7 @@ Kühl rechnend, zieht lieber hinter verschlossenen Türen die Fäden.
 Geld und Einfluss.
 
 ## Hintergrund
-Sagt Dooku auf [[Geonosis]] die Unterstützung des Bankenclans zu, ohne sich ganz festzulegen. Stirbt mit dem Rat durch Darth Vader.
+Unterschreibt auf [[Geonosis]] bei einem geheimen Treffen einen Vertrag mit Dooku und sagt ihm Geld und Truppen zu. Stirbt mit dem Rat durch Darth Vader.
 
 ## Beziehungen
 - [[Count Dooku (Fakten)|Count Dooku]]: Verbündeter

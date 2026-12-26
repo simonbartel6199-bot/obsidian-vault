@@ -29,7 +29,7 @@ Sehr groß und schmal, weiße Haut, schwarze Augen, Kamm auf dem Kopf.
 Weißer Brustpanzer mit hohem Kragen über schwarzem Stoff.
 
 ## Persönlichkeit
-Höflich und kühl. Sieht in Klonen vor allem Ware.
+Kühl. Sieht in Klonen vor allem Ware.
 
 ## Fähigkeiten und Kampfstil
 Verhandlungsgeschick.

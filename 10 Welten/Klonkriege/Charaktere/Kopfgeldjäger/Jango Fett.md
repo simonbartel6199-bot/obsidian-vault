@@ -34,7 +34,7 @@ Gebräunte Haut, schwarzes Haar, braune Augen, mehrere Narben im Gesicht.
 Mandalorianische Rüstung mit Jetpack und Flammenwerfer, zwei Pistolen WESTAR-34, das Schiff *Slave I* ([[Firespray-31]]).
 
 ## Persönlichkeit
-Ruhig, berechnend und ehrenhaft gegenüber Auftraggebern. Liebt seinen Sohn.
+Ruhig, berechnend und listig, nach Meinung von Freunden auch ehrenhaft. Zieht Boba als seinen Sohn groß.
 
 ## Fähigkeiten und Kampfstil
 Gilt als bester Kopfgeldjäger der Galaxis. Stark als Schütze und im waffenlosen Kampf.

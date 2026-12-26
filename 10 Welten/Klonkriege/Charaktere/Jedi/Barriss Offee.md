@@ -24,7 +24,7 @@ tags:
 > **Meister:** [[Luminara Unduli]]
 
 ## Aussehen
-Gelbliche Haut mit rautenförmigen Tätowierungen, blaue Augen, braunes Haar unter einer Kapuze.
+Gelbliche Haut mit rautenförmigen Tätowierungen, blaue Augen, braunes Haar.
 
 ## Kleidung und Ausrüstung
 Lichtschwert mit blauer Klinge, schwarzes Gewand und dunkelblauer Umhang.

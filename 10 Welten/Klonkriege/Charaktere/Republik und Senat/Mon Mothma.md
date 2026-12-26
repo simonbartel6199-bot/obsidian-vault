@@ -24,7 +24,7 @@ tags:
 > **Größe:** 1,73 m
 
 ## Aussehen
-Kurzes rotbraunes Haar, blaugrüne Augen, helle Haut.
+Rotbraunes Haar, blaugrüne Augen, helle Haut.
 
 ## Kleidung und Ausrüstung
 Weiße Tunika mit Überwurf.

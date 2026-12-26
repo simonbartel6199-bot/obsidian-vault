@@ -28,10 +28,10 @@ tags:
 Grüne Haut, violette Augen, großer Kopf mit kleinem Gesicht.
 
 ## Kleidung und Ausrüstung
-Pistole CC-420, Rüstung mit Helm.
+Pistole CC-420.
 
 ## Persönlichkeit
-Geschäftsmäßig und vorsichtig.
+Geschäftsmäßig und misstrauisch.
 
 ## Fähigkeiten und Kampfstil
 Zäher Verhandler.

@@ -40,7 +40,7 @@ Bildet seit rund 800 Jahren Jedi aus. Führt bei der Ersten Schlacht von [[Geono
 
 ## Beziehungen
 - [[Count Dooku (Fakten)|Count Dooku]]: früherer Schüler, heute Feind
-- [[Mace Windu]]: engster Vertrauter im Rat
+- [[Mace Windu]]: Weggefährte im Hohen Rat
 - [[Darth Sidious]]: duelliert sich mit ihm und muss fliehen
 
 ## Quellen

@@ -29,7 +29,7 @@ Braune ledrige Haut, schwarze Zöpfe, Schutzbrille und Helm.
 Blasterpistole, Säbel oder Elektrostab, langer roter Mantel.
 
 ## Persönlichkeit
-Redegewandt, gierig und charmant. Hat trotz allem eine Art Ehrgefühl.
+Selbstbezogen, gierig und immer auf das beste Geschäft aus. Lässt sich trotzdem manchmal bei seiner Ehre packen.
 
 ## Fähigkeiten und Kampfstil
 Verhandeln, Improvisieren, Anführen.

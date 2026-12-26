@@ -32,14 +32,11 @@ Grüne Haut, spiralförmiges Horn, blassgrüne Augen.
 ## Kleidung und Ausrüstung
 Braune Robe mit Kapuze und Brosche.
 
-## Persönlichkeit
-Geschäftstüchtig und auf den eigenen Vorteil bedacht.
-
 ## Fähigkeiten und Kampfstil
 Erfahren in Politik und Handel.
 
 ## Hintergrund
-War Senator der Republik, bevor er Kooriva zu den Separatisten führte. Viele seines Volkes folgten ihm nicht. Stirbt mit dem Rat.
+War Senator der Republik, bevor er Kooriva zu den Separatisten führte. Stirbt mit dem Rat.
 
 ## Beziehungen
 - [[Count Dooku (Fakten)|Count Dooku]]: Verbündeter

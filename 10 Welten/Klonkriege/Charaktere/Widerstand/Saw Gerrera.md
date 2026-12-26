@@ -31,7 +31,7 @@ Dunkle Haut, schwarzes Haar mit orangefarbenem Streifen.
 Pistole A140, Scharfschützengewehr und Karabiner.
 
 ## Persönlichkeit
-Mutig, hitzig und ungeduldig.
+Mutig und mitreißend, aber aggressiver als seine Mitstreiter.
 
 ## Fähigkeiten und Kampfstil
 Guerillakampf und Aufklärung.

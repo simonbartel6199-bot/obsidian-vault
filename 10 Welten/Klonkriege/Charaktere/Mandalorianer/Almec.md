@@ -30,7 +30,7 @@ tags:
 Groß, blondes Haar, violette Augen.
 
 ## Kleidung und Ausrüstung
-Amtskleidung, am Ende eine vergoldete Rüstung mit zwei Pistolen WESTAR-35.
+Am Ende eine vergoldete Rüstung mit zwei Pistolen WESTAR-35.
 
 ## Persönlichkeit
 Gewandt und berechnend. Hält sich für einen Diener des Volkes.

@@ -35,7 +35,7 @@ Blaue Haut, rote Augen, breitkrempiger Hut, Atemschläuche an den Wangen.
 Zwei Blasterpistolen LL-30, Raketenstiefel und Armgeräte.
 
 ## Persönlichkeit
-Kalt, geldgierig und furchtlos.
+Kalt und grausam. Die Absichten seiner Auftraggeber kümmern ihn nicht.
 
 ## Fähigkeiten und Kampfstil
 Meisterschütze mit zwei Pistolen, erfinderisch und schwer zu fassen.

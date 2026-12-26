@@ -25,13 +25,13 @@ tags:
 > **Größe:** 1,75 m
 
 ## Aussehen
-Blaugraue Haut, rote Augen, vorstehende Hauer.
+Blaugraue Haut, rote Augen.
 
 ## Kleidung und Ausrüstung
 Führt Panzer und Droiden unter einem beweglichen Schild.
 
 ## Persönlichkeit
-Alter Soldat mit Manieren, nimmt aber keine Rücksicht auf Zivilisten.
+Achtet seine Gegner, nimmt aber keine Rücksicht auf Zivilisten. Klone sind für ihn Wegwerfware.
 
 ## Fähigkeiten und Kampfstil
 Erfahrener Feldherr.

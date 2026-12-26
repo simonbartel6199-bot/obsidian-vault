@@ -23,10 +23,7 @@ tags:
 > **Größe:** 1,96 m
 
 ## Aussehen
-Orange-weiße Haut, lange Ohren, Augen auf Stielen.
-
-## Kleidung und Ausrüstung
-Bunte Amtsroben.
+Orange-weiße Haut, lange Ohrlappen, Augen auf Stielen.
 
 ## Persönlichkeit
 Tollpatschig und herzlich, aber treu und im richtigen Moment mutig.

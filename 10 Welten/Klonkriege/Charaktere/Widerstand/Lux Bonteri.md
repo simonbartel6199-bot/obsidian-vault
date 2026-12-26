@@ -30,7 +30,7 @@ Braunes Haar, graue Augen, helle Haut.
 Vornehme Kleidung, bei den Rebellen Blaster.
 
 ## Persönlichkeit
-Idealistisch und impulsiv, sucht seinen eigenen Weg.
+Weiß lange nicht, wem er glauben soll, und bildet sich dann ein eigenes Urteil.
 
 ## Fähigkeiten und Kampfstil
 Diplomatie, später auch Kampf.

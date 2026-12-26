@@ -11,25 +11,26 @@ Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, R
 ## Personen
 Nur Beschreibungen der Gruppen. Einzelne Personen stehen unter Charaktere.
 
-[[Jedi (Fakten)|Jedi]] · [[Klonkrieger]] · [[Sith-Orden|Sith]] · [[Republik und Senat]] · [[Mandalorianer (Fakten)|Mandalorianer]] · [[Nachtschwestern (Fakten)|Nachtschwestern]] · [[Kopfgeldjäger]] · [[Hutten (Fakten)|Hutten]] · [[Zivilisten]]
+[[Jedi (Fakten)|Jedi]] · [[Klonkrieger]] · [[Sith-Orden|Sith]] · [[Republik und Senat]] · [[Mandalorianer (Fakten)|Mandalorianer]] · [[Nachtschwestern (Fakten)|Nachtschwestern]] · [[Kopfgeldjäger]] · [[Hutten (Fakten)|Hutten]] · [[Wookiees]] · [[Zivilisten]]
 
 **Separatisten:** [[Handelsföderation (Fakten)|Handelsföderation]] · [[Techno-Union (Fakten)|Techno-Union]] · [[Bankenclan (Fakten)|Bankenclan]] · [[Handelsgilde (Fakten)|Handelsgilde]] · [[Handelsallianz (Fakten)|Handelsallianz]] · [[Geonosianer (Fakten)|Geonosianer]] · [[Kampfdroiden]]
 
 ## Charaktere
 Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
 
-- **Jedi:** [[Aayla Secura]] · [[Adi Gallia]] · [[Ahsoka Tano]] · [[Anakin Skywalker]] · [[Barriss Offee]] · [[Ki-Adi-Mundi]] · [[Kit Fisto]] · [[Luminara Unduli]] · [[Mace Windu]] · [[Obi-Wan Kenobi]] · [[Plo Koon (Fakten)|Plo Koon]] · [[Pong Krell]] · [[Quinlan Vos]] · [[Shaak Ti (Fakten)|Shaak Ti]] · [[Sifo-Dyas]] · [[Yoda]]
+- **Jedi:** [[Aayla Secura]] · [[Adi Gallia]] · [[Agen Kolar]] · [[Ahsoka Tano]] · [[Anakin Skywalker]] · [[Barriss Offee]] · [[Caleb Dume]] · [[Cin Drallig]] · [[Depa Billaba]] · [[Eeth Koth]] · [[Even Piell]] · [[Gungi]] · [[Jocasta Nu]] · [[Ki-Adi-Mundi]] · [[Kit Fisto]] · [[Luminara Unduli]] · [[Mace Windu]] · [[Obi-Wan Kenobi]] · [[Oppo Rancisis]] · [[Plo Koon (Fakten)|Plo Koon]] · [[Pong Krell]] · [[Quinlan Vos]] · [[Saesee Tiin]] · [[Shaak Ti (Fakten)|Shaak Ti]] · [[Sifo-Dyas]] · [[Stass Allie]] · [[Tera Sinube]] · [[Yoda]]
 - **Sith:** [[Count Dooku (Fakten)|Count Dooku]] · [[Darth Maul]] · [[Darth Sidious]]
 - **Nachtschwestern und Nachtbrüder:** [[Asajj Ventress]] · [[Mutter Talzin]] · [[Savage Opress]] · [[Viscus]]
-- **Klonkrieger:** [[Bly]] · [[Cody]] · [[Crosshair]] · [[Echo]] · [[Fives]] · [[Fox]] · [[Gree]] · [[Hunter]] · [[Rex]] · [[Tech]] · [[Tup]] · [[Wolffe]] · [[Wrecker]]
+- **Klonkrieger:** [[99]] · [[Appo]] · [[Bacara]] · [[Bly]] · [[Cody]] · [[Crosshair]] · [[Echo]] · [[Fives]] · [[Fox]] · [[Gree]] · [[Hunter]] · [[Jesse]] · [[Kix]] · [[Neyo]] · [[Rex]] · [[Tech]] · [[Tup]] · [[Wolffe]] · [[Wrecker]]
 - **Mandalorianer:** [[Almec]] · [[Bo-Katan Kryze]] · [[Gar Saxon]] · [[Pre Vizsla]] · [[Satine Kryze]]
 - **Kopfgeldjäger:** [[Aurra Sing]] · [[Boba Fett]] · [[Bossk]] · [[Cad Bane]] · [[Dengar]] · [[Embo]] · [[Jango Fett]]
 - **Hutten:** [[Gardulla]] · [[Jabba]] · [[Ziro]]
-- **Republik und Senat:** [[Bail Organa]] · [[Jar Jar Binks]] · [[Mas Amedda]] · [[Mon Mothma]] · [[Onaconda Farr]] · [[Orn Free Taa]] · [[Padmé Amidala]] · [[Riyo Chuchi]] · [[Rush Clovis]] · [[Tarkin]] · [[Yularen]]
+- **Wookiees:** [[Chewbacca]] · [[Merumeru]] · [[Tarfful]] · [[Wullffwarro]]
+- **Republik und Senat:** [[Bail Organa]] · [[Breha Organa]] · [[Captain Typho]] · [[Finis Valorum]] · [[Jar Jar Binks]] · [[Königin Apailana]] · [[Königin Neeyutnee]] · [[Mas Amedda]] · [[Meebur Gascon]] · [[Mon Mothma]] · [[Onaconda Farr]] · [[Orn Free Taa]] · [[Padmé Amidala]] · [[Riyo Chuchi]] · [[Roos Tarpals]] · [[Rush Clovis]] · [[Sly Moore]] · [[Tarkin]] · [[Yularen]]
 - **Separatisten:** [[Grievous]] · [[Kalani]] · [[Königin Karina]] · [[Lok Durd]] · [[Lott Dod]] · [[Mina Bonteri]] · [[Nute Gunray]] · [[Passel Argente]] · [[Poggle]] · [[Riff Tamson]] · [[San Hill]] · [[Shu Mai]] · [[Trench]] · [[Wat Tambor]] · [[Whorm Loathsom]]
-- **Syndikate und Piraten:** [[Hondo Ohnaka]] · [[Lom Pyke]] · [[Ziton Moj]]
-- **Widerstand:** [[Cham Syndulla]] · [[Lux Bonteri]] · [[Saw Gerrera]] · [[Steela Gerrera]]
-- **Ohne feste Gruppe:** [[C-3PO]] · [[Katuunko]] · [[Lama Su]] · [[Miraj Scintel]] · [[Nala Se]] · [[R2-D2]]
+- **Syndikate und Piraten:** [[Hondo Ohnaka]] · [[Lom Pyke]] · [[Sy Snootles]] · [[Ziton Moj]]
+- **Widerstand:** [[Cham Syndulla]] · [[Lux Bonteri]] · [[Numa]] · [[Saw Gerrera]] · [[Steela Gerrera]]
+- **Ohne feste Gruppe:** [[Ackbar]] · [[Beru Whitesun]] · [[C-3PO]] · [[Cut Lawquane]] · [[Der Sohn]] · [[Der Vater]] · [[Dexter Jettster]] · [[Die Tochter]] · [[Galen Erso]] · [[Katuunko]] · [[Königin Julia]] · [[Lama Su]] · [[Lee-Char]] · [[Letta Turmond]] · [[Miraj Scintel]] · [[Nala Se]] · [[Nossor Ri]] · [[Omega]] · [[Orson Krennic]] · [[Owen Lars]] · [[Papanoida]] · [[R2-D2]] · [[Rafa Martez]] · [[Suu Lawquane]] · [[Taun We]] · [[Tee Watt Kaa]] · [[Thrawn]] · [[Tion Medon]] · [[Trace Martez]]
 
 ## Gruppen
 [[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Kopfgeldjägergilde]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]

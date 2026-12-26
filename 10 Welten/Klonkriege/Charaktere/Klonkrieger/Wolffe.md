@@ -33,7 +33,7 @@ Schwarzes Haar, künstliches rechtes Auge mit Narbe.
 Blaugraue Rüstung, oft zwei Pistolen DC-17.
 
 ## Persönlichkeit
-Ernst, nüchtern und standhaft.
+Praktisch, ruhig und standhaft.
 
 ## Fähigkeiten und Kampfstil
 Erfahren im Raumkampf und als Stratege.
@@ -42,7 +42,7 @@ Erfahren im Raumkampf und als Stratege.
 Überlebt mit [[Plo Koon (Fakten)|Plo Koon]] den Angriff der *Malevolence*. Verliert sein Auge im Kampf gegen [[Asajj Ventress]].
 
 ## Beziehungen
-- [[Plo Koon (Fakten)|Plo Koon]]: General, für den er alles täte
+- [[Plo Koon (Fakten)|Plo Koon]]: sein General
 - [[Rex]]: Kamerad
 
 ## Quellen

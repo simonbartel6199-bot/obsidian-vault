@@ -27,7 +27,7 @@ tags:
 > **Größe:** 1,83 m
 
 ## Aussehen
-Gebräunte Haut, braune Augen, kurz geschorenes blondes Haar.
+Gebräunte Haut, braune Augen, blondes Haar.
 
 ## Kleidung und Ausrüstung
 Zwei Blasterpistolen DC-17. Eigene Rüstung aus Teilen von Phase I und II mit blauer Bemalung.

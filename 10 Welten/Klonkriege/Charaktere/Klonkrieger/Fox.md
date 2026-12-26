@@ -33,7 +33,7 @@ Aussehen wie die übrigen Klone.
 Rüstung mit roter Bemalung der Garde, Blasterpistolen.
 
 ## Persönlichkeit
-Furchtlos, streng und dem Kanzler treu.
+Furchtlos, pflichtbewusst und dem Kanzler treu.
 
 ## Fähigkeiten und Kampfstil
 Führt von vorn, geübt in der Kontrolle von Unruhen.

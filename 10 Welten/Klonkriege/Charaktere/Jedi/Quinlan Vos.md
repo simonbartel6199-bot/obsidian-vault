@@ -25,7 +25,7 @@ tags:
 > **Schüler:** [[Aayla Secura]]
 
 ## Aussehen
-Gebräunte Haut, lange schwarze Haare, gelbe Tätowierung im Gesicht und am linken Arm.
+Gebräunte Haut, lange schwarze Dreadlocks, gelbe Tätowierung im Gesicht und am linken Arm.
 
 ## Kleidung und Ausrüstung
 Lichtschwert mit grüner Klinge, ärmellose Tunika mit leichter Rüstung.
@@ -42,7 +42,7 @@ Jagt mit Obi-Wan den entflohenen [[Ziro]]. Soll später Count Dooku töten, verb
 ## Beziehungen
 - [[Asajj Ventress]]: Partnerin und Liebe
 - [[Aayla Secura]]: früherer Padawan
-- [[Obi-Wan Kenobi]]: alter Freund
+- [[Obi-Wan Kenobi]]: jagt mit ihm Ziro
 
 ## Quellen
 - [Wookieepedia: Quinlan Vos](https://starwars.fandom.com/wiki/Quinlan_Vos)

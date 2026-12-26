@@ -1,0 +1,41 @@
+---
+typ: figur
+dokumentart: kanon
+welt: "[[Klonkriege]]"
+gruppe: "Ohne feste Gruppe"
+spezies: "Mensch"
+heimat: "[[Tatooine (Fakten)|Tatooine]]"
+status: "überlebt den Krieg"
+tags:
+  - "figur"
+  - "charakterbogen"
+  - "starwars-kanon"
+---
+# Owen Lars
+
+> [!info] Steckbrief
+> **Spezies:** Mensch  
+> **Rolle:** Feuchtfarmer  
+> **Heimat:** [[Tatooine (Fakten)|Tatooine]]  
+> **Gestorben:** 1 VSY, Tatooine  
+> **Größe:** 1,70 m
+
+## Aussehen
+Dunkelbraunes Haar, blaue Augen, helle Haut.
+
+## Kleidung und Ausrüstung
+Rotes Swoop-Bike Zephyr-G.
+
+## Persönlichkeit
+Praktisch, fleißig und streng.
+
+## Hintergrund
+Leiht Anakin 22 VSY sein Bike für die Suche nach dessen Mutter. Betreibt im Krieg die Farm der Familie weiter und nimmt 19 VSY mit Beru den kleinen Luke auf.
+
+## Beziehungen
+- [[Beru Whitesun]]: Ehefrau
+- [[Anakin Skywalker]]: Stiefbruder
+- [[Obi-Wan Kenobi]]: bringt ihm Luke, soll sich aber fernhalten
+
+## Quellen
+- [Wookieepedia: Owen Lars](https://starwars.fandom.com/wiki/Owen_Lars)

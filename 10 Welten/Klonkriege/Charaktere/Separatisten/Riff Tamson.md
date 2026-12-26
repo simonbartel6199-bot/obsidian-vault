@@ -26,7 +26,7 @@ tags:
 > **Größe:** 2,21 m
 
 ## Aussehen
-Haiähnlich, blau-weiße Haut, schwarze Augen, mehrere Zahnreihen.
+Haiähnlich, blau-weiße Haut, schwarze Augen, scharfe Zähne.
 
 ## Kleidung und Ausrüstung
 Explosive Messer, vor allem aber sein Gebiss.

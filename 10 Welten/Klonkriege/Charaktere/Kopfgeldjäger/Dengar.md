@@ -28,6 +28,9 @@ Kräftig, helle Haut, Turban um den Kopf.
 ## Kleidung und Ausrüstung
 Plattenrüstung, Blaster und Haftsprengsätze.
 
+## Persönlichkeit
+Brutal und angriffslustig.
+
 ## Fähigkeiten und Kampfstil
 Guter Nahkämpfer, geschickt mit Sprengstoff.
 
