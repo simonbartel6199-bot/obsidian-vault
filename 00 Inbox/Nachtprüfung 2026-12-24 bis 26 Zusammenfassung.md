@@ -3,113 +3,131 @@ typ: bericht
 dokumentart: arbeit
 tags: [bericht, nachtpruefung]
 ---
-# Nachtprüfung 24. bis 26.12.2026 · Zusammenfassung
+# Nachtprüfung Firbrook · Sammelliste nach der Kanonüberarbeitung
 
-*Die Berichte [[Nachtprüfung 2026-12-24]], [[Nachtprüfung 2026-12-25]] und [[Nachtprüfung 2026-12-26]] in einem. Ältere Befunde habe ich am 26.12. gegen den aktuellen Stand nachgeprüft. Was inzwischen behoben ist, steht unten unter „Erledigt“. Am Kanon wurde nichts geändert.*
+*Stand 26.12.2026, abends. Die Liste fasst die Berichte [[Nachtprüfung 2026-12-24]], [[Nachtprüfung 2026-12-25]] und [[Nachtprüfung 2026-12-26]] mit einem Zwischenlauf vom Abend zusammen. Für den Zwischenlauf liefen die Skripte über den ganzen Kanon, inhaltlich gelesen wurden alle Änderungen an Firbrook seit heute Morgen. Jeder ältere Befund ist gegen den aktuellen Stand nachgeprüft, die Zeilenangaben gelten für diesen Stand. Es gilt nur für **Firbrook**; die anderen Welten bekommen eine eigene Prüfung. Am Kanon wurde nichts geändert. Der Stand der Nachtprüfung (`stand.json`) bleibt unverändert, damit die nächste Nacht wie gewohnt vergleicht.*
 
 ## Auf einen Blick
 
-| Nacht | Skriptbefunde offen | davon neu | erledigt seit Vornacht | gedeckt (Ausnahmenregister) | inhaltliche Befunde |
-|---|---|---|---|---|---|
-| 24.12. | 29 | 29 | 1 | 66 | 4 |
-| 25.12. | 35 | 31 | 25 | 66 | 23 |
-| 26.12. | 2 | 1 | 34 | 66 | 22 |
+| Lauf | Skriptbefunde offen | gedeckt (Ausnahmenregister) | inhaltliche Befunde |
+|---|---|---|---|
+| Nacht 24.12. | 29 | 66 | 4 |
+| Nacht 25.12. | 35 | 66 | 23 |
+| Nacht 26.12. | 2 | 66 | 22 |
+| **Zwischenlauf 26.12. abends, nur Firbrook** | **0** | **62** | **11 neu** |
 
-**Heute offen:** 2 Skriptbefunde und 38 inhaltliche Punkte. Das sind die 22 Befunde aus der Nacht zum 26.12. und 17 noch offene aus den Vornächten; die Flächenrechnungen im Hausbuch Kurstraße 5 sind zu einem Punkt zusammengefasst. Zwei weitere ältere Befunde sind nicht nachgeprüft.
+**Offen sind jetzt 0 Skriptbefunde und 50 inhaltliche Punkte.** Davon sind 11 neu seit heute Morgen (Abschnitt 1), 39 stammen aus den drei Nächten und bestehen weiter (Abschnitt 2). Erledigt oder hinfällig sind 10 Punkte (Abschnitt 4).
 
-> [!warning] In allen drei Nächten nicht vollständig gelaufen
-> - Fuhrparkdokument_Privatfahrzeuge: nicht ausgewertet. Das Dokument folgt nicht dem Schema der Einsatzfahrzeuge (Übersicht mit Funkrufname, Abschnitte „### Funkrufname · Typ · Baujahr · Stellplatz“).
-> - Fuhrparkdokument_MacPherson_Hof und Fuhrparkdokument_Stadtwerke: nur teilweise ausgewertet, weil die Übersicht keine Spalte Funkrufname hat.
+> [!warning] Nicht vollständig geprüft
+> - Fuhrparkdokument_Privatfahrzeuge wird nicht ausgewertet. Das Dokument folgt nicht dem Schema der Einsatzfahrzeuge (Übersicht mit Funkrufname, Abschnitte „### Funkrufname · Typ · Baujahr · Stellplatz“).
+> - Fuhrparkdokument_MacPherson_Hof und Fuhrparkdokument_Stadtwerke werden nur teilweise ausgewertet: Die Übersicht hat keine Spalte Funkrufname.
 
-## 1 · Inhaltlich offen
+## 1 · Neu seit heute Morgen
 
-*Die Zeilenangaben gelten für den Stand, den der jeweilige Bericht nennt. Die Herkunft steht in Klammern.*
+*Grundlage: die Änderungen seit dem Commit der Nachtprüfung (7d5dce42), vor allem die Runde aus der Blockkirche, die Überarbeitung von Tristan, Rhiannon, Cilian und Senara und die Bonneville T40.*
 
-### Simon: Wechsel von der Praxis an den Ring, nicht überall nachgezogen
+- **Fehler** · [[Buch_der_Menschen_Firbrook#Klosterbrunn]]: In der Verteilungszeile Z. 1102 stimmt die Summe nicht. Mit Darach Feldmann wurde aus „dreizehn“ „vierzehn“, die Summe stieg aber von 61 auf 63 statt auf 62 (12 + 14 + 12 + 13 + 11 = 62).
+- **Fehler / Rückfrage** · [[Buch_der_Menschen_Doerfer#Glenhaven]] ↔ [[Ortsband_Glenhaven]]: Die Verteilung Z. 150 nennt 21 + 17 + 16 = 54 Personen (30 Frauen, 24 Männer). Gezählt sind es 19 + 16 + 15 = 50, in den Personenabsätzen ebenso wie in der Tabelle im Ortsband (Z. 266–316). Holly Brennan wohnt laut Kurzprofil Z. 389 „in den Hintergassen“, steht aber in keiner der beiden Personenlisten. **Rückfrage:** Holly aufnehmen? Die Zählzeile ist in jedem Fall zu berichtigen.
+- **Widerspruch** · [[Vollprofil_Tristan_Gallant#XIV · Typischer Alltag]] ↔ [[Vollprofil_Tristan_Gallant#III · Persönlichkeit]]: Der Alltag ist nicht an die neue Persönlichkeit angepasst. Laut Z. 239 und Z. 188 geht er nach der Messe „manchmal auf ein Passbier in eine der Lodges“. Dagegen sitzen laut Z. 117 „die meisten bei ihm auf der Veranda“, und Z. 280 nennt als Abneigung „ein leeres Haus am Sonntagabend“. Nach Z. 233 verbringt er die Abende allein mit Kochen und Gitarre, während Holly und Mélodie „abends oft auf Tristans Veranda“ sind (Kurzprofile Z. 422, 612). Z. 131 sagt noch „Ruhe, Zeit und Taten“, Z. 59 „laut, warm“. Es gilt die neue Persönlichkeit: Kapitel XIV sowie Z. 131 und Z. 188 nachziehen.
+- **Widerspruch** · [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Mélodie Sousa]] ↔ [[Hausbuch_Blandovikastrasse_3#5 · Terrasse und Garten]]: Laut Kurzprofil steht der Pizzaofen auf der Veranda (Z. 626, Z. 633). Laut Hausbuch steht er am Platz an der Hintertür (Z. 163/165, ebenso Vollprofil Tristan Z. 207). Auf der Veranda steht nur der Gasgrill. Es gelten Hausbuch und Vollprofil.
+- **Fehler** · [[Dialogregeln_Firbrook#8 · Nachrichten und Schriftliches]]: Z. 95 sagt „Tristan lange, sorgfältige Nachrichten“. Laut Privatem Netz und Stimmenbuch schreibt Tristan jetzt kurz, mit vielen Ausrufezeichen und Emojis, oder schickt gleich Sprachnachrichten. Es gelten Stimmenbuch und Privates Netz.
+- **Rückfrage** · [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Síomha Wells]] ↔ [[Themenband_Kultur_und_Medien#2 · Museen]]: Ein „Naturkundemuseum“ gibt es im Kanon nicht (Museumstabelle Z. 35–42). Im Kurzprofil ist die Stelle *(offen)* (Z. 456), im Buch der Menschen Dörfer Z. 89 und im Ortsband Glenhaven Z. 301 steht sie ohne Vermerk. Welches Haus ist gemeint, oder bekommt die Angabe auch dort den Vermerk *(offen)*?
+- **Fehler** · [[Persoenliche_Terminkalender#9 · Geburtstage]]: Die sechs neuen Freunde fehlen in der Geburtstagsliste: Holly 9.3., Mélodie 17.2., Síomha 21.6., Darach 8.8., Naomi 4.11., Chinedu 12.12. Die übrigen Freunde aus demselben Band stehen darin.
+- **Rückfrage** · [[Persoenliche_Terminkalender#6 · Rhiannon MacPherson]] ↔ [[Vollprofil_Rhiannon_MacPherson#XIV · Typischer Alltag]]: Z. 185 (und Cilian Z. 197) liest sich, als bleibe sie meistens auf dem Hof. Das Vollprofil sagt: „Meistens steht sie mit am Stand, nicht immer.“ Rhiannons Eintrag nennt außerdem nur Alison und nicht Cilian. Es gilt das Vollprofil.
+- **Fehler** · [[Kleiderschrank Cilian MacPherson]]: Kapitel 9 (Motorradausrüstung) ist neu, aber Stilbeschreibung (Z. 19–36), Farbpalette und die Zählung in der Grundlagenzeile sind nicht nachgezogen.
+- **Rückfrage** · [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Holly Brennan]] ↔ [[Vollprofil_Tristan_Gallant]]: Holly (*1992) leitete laut Z. 426 „bis zu ihrer Ausbildung“ eine Messdienergruppe, „in der der zwölfjährige Tristan“ war. Tristan (*2.10.1999) war erst ab Oktober 2011 zwölf, Holly da 19½. Begann ihre Ausbildung erst danach?
+- **Fehler (Arbeitsdokument)** · [[Wochenraster_Firbrook]]: Am Fr 01.01.2027 (Neujahr, Z. 89–96) trägt das Raster normale Arbeit ein. Die Persönlichen Terminkalender nehmen aber nur den 24. bis 26.12. aus. Falls Neujahr frei ist, fehlt die Ausnahme dort und in `werwo.py`.
 
-- **Widerspruch** · [[Kapitel 001]] / [[Chronik_Firbrook]] / [[Einführung]] ↔ [[Vollprofil_Simon_Bartel#IV · Beruf]] / [[Fuhrparkdokument_Privatfahrzeuge#2 · Übersicht]]: Die Geschichte „Advent im Tal“ (Mo 21.12.2026) zeigt Simon noch als Notfallsanitäter der Praxis Dr. Côté, mit Rollender Praxis und Volvo. Justine fährt dort noch den Enyaq. Belege: Kapitel 001.md Z. 75 „Der Volvo steht hinter dem Haus …“, Z. 430 „Sprechstunde bis 12 Uhr, 14 Uhr Rollende Praxis“, Z. 827 „Justine hat den Enyaq am Bordstein geparkt“; Einführung.md Z. 22; Chronik_Firbrook.md Z. 26 und Z. 38. Dagegen steht im Vollprofil Z. 72/74, dass Simon seit Oktober 2026 Coach ist, und in Z. 251 der Charger. Das Fuhrparkdokument nennt in Z. 30/87 den Aygo. Ausnahmenregister 8 deckt nur die Fahrzeit. Nach der Kanon-Reihenfolge gelten Vollprofil und Fuhrparkdokument. **Rückfrage:** Kapitel 1 anpassen oder als Ausnahme eintragen? *(26.12.)*
-- **Widerspruch** · [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]] ↔ [[Vollprofil_Simon_Bartel#IV · Beruf]]: Z. 139 sagt „Simon Bartel, Notfallsanitäter in der Praxis von Dr. Côté“, das Vollprofil in Z. 74 „Ende September 2026 hörte er auf“. Derselbe Themenband schreibt in Z. 283 schon richtig „bis September“. Es gilt das Vollprofil. *(26.12.)*
-- **Widerspruch** · [[Kurzprofile_Familie_Bartel#Gérald Bartel]] / [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]] ↔ [[Vollprofil_Simon_Bartel#V · Herkunft und Familie]] / [[Buch_der_Menschen_Firbrook]]: Das Kurzprofil sagt in Z. 57 „Simon sieht ihn fast jeden Mittag“ (ähnlich Z. 123). Im Privaten Netz Umfeld sagt Juliana Baron in Z. 62 „jeden Mittag …“. Vollprofil Z. 104 und Buch der Menschen Z. 1388 sagen dagegen „montags“. Es gilt „montags“. *(26.12.)*
-- **Fehler** · [[Stimmenbuch_Firbrook#Kayleigh O'Brien]] / [[Stimmenbuch_Firbrook#Catalina Madden]]: Das Stimmenbuch nennt in Z. 191 und Z. 208 „Simons Kollegin“, das Kurzprofil der Praxis in Z. 109/157 „Simons frühere Kollegin“. Es gilt das Kurzprofil. *(26.12.)*
-- **Rückfrage** · [[Vollprofil_Simon_Bartel#IV · Beruf]] ↔ [[Terminkalender#5 · Candlewick]]: Laut Z. 76 fährt Simon „seit dem Ende der Ausbildung“ mittwochs RTW. In der Praxiszeit fuhr er aber die Rollende Praxis, und die fährt mittwochs nach Candlewick (Terminkalender Z. 702). Gilt „mittwochs“ erst seit Oktober 2026? *(26.12.)*
-- **Rückfrage** · [[Themenband_Kirchen_und_Glaube]] ↔ [[Persoenliche_Terminkalender#1 · Simon Bartel]]: Die Band der FeG probt donnerstags (Themenband Z. 251, 292). Bei Simon (Vollprofil XIV, Persönlicher Terminkalender) steht keine Probe. Probt er mit? *(25.12., noch offen)*
+## 2 · Weiter offen aus den drei Nächten
 
-### Motorsport: Firestone GT Series und Rennwagen
+### Simon: Wechsel von der Praxis an den Ring
 
-- **Widerspruch** · [[Gebaeudefuehrer#ST-44 Rennstrecke]] / [[Organisationsband_Rennstrecke#Steckbrief]] ↔ [[Rennkalender#1.1 · Allgemeines]]: Der Gebäudeführer nennt in Z. 3957 noch die „GT World Challenge“, ebenso zwei Stichwortnotizen (Rennen auf der Rennstrecke Z. 21, Rennstrecke mit ihren Bauten Z. 22). Der Organisationsband Rennstrecke führt in Z. 28 die Firestone GT Series nicht unter den Rennen des Clubs. Es gelten Rennkalender und Vereinsbuch. *(26.12.)*
-- **Fehler** · [[Rennkalender#2 · Kalender 2027]]: Z. 81 sagt beim Saisonfinale „beide Serien nacheinander“, es fahren aber drei Serien. *(26.12.)*
-- **Rückfrage** · [[Vereinsbuch_Motorsport#4.4 · Barre Motorsport, Stonehaven]] ↔ [[Starterfelder#8 · Firestone GT Series]]: Das Vereinsbuch kennt einen Ferrari, die Starterfelder haben in Z. 308 einen zweiten (#72, Sioned Keating). Außerdem fehlen zehn Teams der Firestone GT Series im Vereinsbuch, obwohl Starterfelder Z. 27 auf das Vereinsbuch verweist. *(26.12.)*
-- **Widerspruch** · [[Fuhrparkdokument_Privatfahrzeuge#4 · Rennwagen]] ↔ [[Vollprofil_Simon_Bartel#XII · Ausstattung]]: Das Fuhrparkdokument spricht von „den beiden Rennwagen“ (Audi #87, BMW #9). Die Corvette Z06 GT3.R ab 2027 fehlt (Vollprofil Z. 229, Vereinsbuch Z. 303). *(26.12.)*
+- **Widerspruch** · [[Kapitel 001]] / [[Chronik_Firbrook]] / [[Einführung]] ↔ [[Vollprofil_Simon_Bartel#IV · Beruf]] / [[Fuhrparkdokument_Privatfahrzeuge#2 · Übersicht]]: Die Geschichte zeigt Simon noch als Notfallsanitäter der Praxis, mit Rollender Praxis und Volvo, und Justine mit dem Enyaq (Kapitel 001 Z. 75, 430, 827; Einführung Z. 22; Chronik Z. 26, 38). Dagegen stehen Vollprofil Z. 72/74 und Z. 251 sowie Fuhrparkdokument Z. 30/85. Das Ausnahmenregister 8 deckt nur die Fahrzeit. **Rückfrage:** Kapitel 1 anpassen oder als Ausnahme eintragen?
+- **Widerspruch** · [[Themenband_Gesundheitsversorgung#3 · Das Medizinische Versorgungszentrum]]: Z. 139 sagt noch „Simon Bartel, Notfallsanitäter in der Praxis von Dr. Côté“. Es gilt das Vollprofil Z. 74: Er hörte Ende September 2026 auf.
+- **Widerspruch** · [[Kurzprofile_Familie_Bartel#Gérald Bartel]] / [[Privates_Netz_Firbrook_Umfeld#2 · Simon Bartel]]: Hier steht „fast jeden Mittag“ (Kurzprofile Z. 57, Z. 123) und „jeden Mittag“ (Umfeld Z. 62). Vollprofil Z. 104 und Buch der Menschen Z. 1390 sagen „montags“. Es gilt „montags“.
+- **Fehler** · [[Stimmenbuch_Firbrook]]: Z. 191 und Z. 208 nennen „Simons Kollegin“, es muss „Simons frühere Kollegin“ heißen (Kurzprofile Praxis Z. 109, 157).
+- **Rückfrage** · [[Vollprofil_Simon_Bartel#IV · Beruf]]: Laut Z. 76 fährt er „seit dem Ende der Ausbildung“ mittwochs RTW. In der Praxiszeit fuhr die Rollende Praxis aber mittwochs nach Candlewick (Terminkalender Z. 702). Gilt „mittwochs“ erst seit Oktober 2026?
+- **Rückfrage** · [[Themenband_Kirchen_und_Glaube]] ↔ [[Persoenliche_Terminkalender#1 · Simon Bartel]]: Die Band der Freien evangelischen Gemeinde probt donnerstags (Themenband Z. 254, 295), Simon sitzt dort am Schlagzeug (Vollprofil Z. 182). In seinen Terminen (Z. 30–45) und im Vollprofil Z. 265 steht keine Probe. Probt er mit?
+
+### Motorsport
+
+- **Widerspruch** · [[Gebaeudefuehrer#ST-44 Rennstrecke]] / [[Organisationsband_Rennstrecke#Steckbrief]]: Der Gebäudeführer nennt in Z. 3957 noch die „GT World Challenge“, ebenso die Stichwortnotizen „Rennen auf der Rennstrecke“ Z. 21 und „Rennstrecke mit ihren Bauten (Tal)“ Z. 22. Der Organisationsband nennt in Z. 28 die Firestone GT Series nicht unter den Rennen des Clubs. Es gelten Rennkalender und Vereinsbuch.
+- **Fehler** · [[Rennkalender#2 · Kalender 2027]]: Z. 81 sagt beim Saisonfinale „beide Serien nacheinander“. Es fahren drei Serien.
+- **Rückfrage** · [[Vereinsbuch_Motorsport]] ↔ [[Starterfelder#8 · Firestone GT Series]]: Sioned Keating (#72, Starterfelder Z. 308) fehlt bei Barre Motorsport. Die zwei Ferrari selbst stehen schon im Vereinsbuch (Z. 208). Außerdem fehlen zehn Teams (Starterfelder Z. 295–318: Tolmie, Stonehaven GT, Beynon, Écurie Legrand, Altenhafen Motorsport, Farquharson, Glenrowan GT, Protheroe, Squadra Bellini, MacVicar), obwohl Starterfelder Z. 27 auf das Vereinsbuch verweist. Anlegen oder Z. 27 einschränken?
+- **Widerspruch** · [[Fuhrparkdokument_Privatfahrzeuge#4 · Rennwagen]]: Z. 14, 42 und 186 sprechen von „den beiden Rennwagen“, also Audi #87 und BMW #9. Die Corvette Z06 GT3.R ab 2027 fehlt (Vollprofil Simon Z. 229, Vereinsbuch Z. 303).
 
 ### Fuhrpark und Fahrzeuge
 
-- **Fehler** · [[Fuhrparkdokument_Privatfahrzeuge#2 · Übersicht]]: Z. 41 sagt „Dreizehn Fahrzeuge: acht Autos“, die Tabelle hat aber 14 Fahrzeuge, davon 9 Autos. *(26.12.)*
-- **Fehler** · [[Fuhrparkdokument_Privatfahrzeuge#4 · Rennwagen]]: Der Verweis in Z. 178 „Anzug und Helm die Vollprofile, Kapitel XII“ stimmt nicht mehr, beides steht jetzt im Kleiderschrank. *(26.12.)*
-- **Fehler** · [[Fuhrparkdokument_Privatfahrzeuge#1 · Zuschnitt]]: In Z. 16 muss es „der Defender, den Cilian am meisten fährt“ heißen, nicht „den Defender“. *(26.12.)*
-- **Rückfrage** · [[Fuhrparkdokument_Privatfahrzeuge#Simon Bartel]] / [[Hausbuch_Moenchsufer_54]]: Beim Charger, einem V8-Benziner, steht eine Wallbox (Fuhrpark Z. 54, Hausbuch Z. 50). Ist das ein Rest vom Volvo? *(26.12.)*
-- **Rückfrage** · [[Vollprofil_Rhiannon_MacPherson#XIII · Fortbewegung]] ↔ [[Fuhrparkdokument_MacPherson_Hof#2 · Übersicht]]: Der „Hofwagen“ (Z. 201, 211) steht nicht im Fuhrparkdokument. Ist das Marktmobil gemeint? *(26.12.)*
-- **Widerspruch / Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran]] ↔ [[Hausbuch_Kurstrasse_5#1 · Grundstück]] / [[Vollprofil_Senara_OHalloran#XII · Ausstattung]]: Laut Kurzprofil Z. 101 fährt Mághnus „den Audi RS 5 der Familie“. Laut Hausbuch Z. 44 fahren die Eltern die beiden Elektrowagen, laut Vollprofil Senara Z. 198 fährt Senara den RS 5 im Winter. Wem gehört welcher Wagen? *(25.12., noch offen)*
+- **Fehler** · [[Fuhrparkdokument_Privatfahrzeuge#2 · Übersicht]]: Z. 42 sagt „Dreizehn Fahrzeuge: acht Autos … ein Motorrad im Aufbau“. Die Tabelle Z. 26–40 hat jetzt 15 Fahrzeuge: 9 Autos, 3 Reisemobile und Camper, den Kaffeewagen und 2 Motorräder (neu ist die T40).
+- **Fehler** · [[Fuhrparkdokument_Privatfahrzeuge#4 · Rennwagen]]: Z. 186 verweist mit „Anzug und Helm die Vollprofile, Kapitel XII“ auf die falsche Stelle. Beides steht jetzt in den Kleiderschränken.
+- **Fehler** · [[Fuhrparkdokument_Privatfahrzeuge#1 · Zuschnitt]]: In Z. 16 muss es „der Defender, den Cilian am meisten fährt“ heißen, nicht „den Defender“.
+- **Rückfrage** · [[Fuhrparkdokument_Privatfahrzeuge#Simon Bartel]] / [[Hausbuch_Moenchsufer_54]]: Beim Charger, einem V8-Benziner, steht eine Wallbox (Fuhrpark Z. 55, Hausbuch Z. 50). Ist das ein Rest vom Volvo?
+- **Rückfrage** · [[Vollprofil_Rhiannon_MacPherson#XIII · Fortbewegung]]: Den „Hofwagen“ aus Z. 203 und Z. 213 gibt es im Fuhrparkdokument MacPherson-Hof nicht, dort steht nur das Marktmobil (Z. 36, 135). Ist das Marktmobil gemeint?
+- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran]]: Laut Z. 101 fährt Mághnus „den Audi RS 5 der Familie“. Laut Hausbuch Kurstraße 5 Z. 44 fahren die Eltern die beiden Elektrowagen, laut Vollprofil Senara Z. 198 und Fuhrpark Z. 40 fährt Senara den RS 5 im Winter. Dass der Wagen den Eltern gehört, sagen alle Stellen gleich. Offen ist, wer ihn im Alltag fährt.
 
 ### Wochenraster, Tagesblatt und Termine
 
-- **Fehler** · [[Wochenraster_Firbrook]] ↔ [[Persoenliche_Terminkalender]]: Termine mit fester Anfangszeit fehlen, zum Beispiel Gottesdienst, Kindergottesdienst und langer Tisch am So 27.12., Tristans Messe, Senaras Yoga und Chor sowie Maëlles Lauftreff. Wahrscheinlich liest `werwo.py` das Format nicht. *(26.12.)*
-- **Fehler** · [[Wochenraster_Firbrook]]: Einige Texte sind abgeschnitten: Z. 67 „Cuprenne“, Z. 74 „bei ih“. Bei Esme fehlt dienstags die Lieferung ab 6 Uhr (Z. 68). *(26.12.)*
-- **Rückfrage** · [[Wochenraster_Firbrook]] ↔ [[Tagesblatt_Firbrook]]: Das Wochenraster beginnt Fr 25.12., im Tagesblatt steht als Zeit der Geschichte Di 22.12., 08:10 Uhr. Welcher Stand gilt? *(26.12.)*
-- **Fehler** · [[Tagesblatt_Firbrook#Termine]]: Z. 52 kennt die Ausnahme „außer am 2. Mittwoch“ bei der Probe noch nicht. Z. 60 führt noch die gestrichene Vorbereitung des Kindergottesdienstes. *(26.12.)*
-- **Widerspruch** · [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran]] ↔ [[Persoenliche_Terminkalender#8 · Senara O'Halloran]]: Das Kurzprofil sagt „dienstags zwei Stunden“ (Z. 62), der Persönliche Terminkalender „9 bis 12 Uhr“ (Z. 212). *(25.12., noch offen)*
+- **Fehler (Arbeitsdokument)** · [[Wochenraster_Firbrook]]: Termine mit fester Anfangszeit fehlen weiter, wahrscheinlich liest `werwo.py` das Format nicht. Am So 27.12. (Z. 26–35) fehlen Gottesdienst, Kindergottesdienst, langer Tisch und Tristans Messe, am Mi 30.12. Senaras Yoga, am Do 31.12. Senaras Chor und Maëlles Lauftreff. Es gelten die Persönlichen Terminkalender (Z. 42, 44, 93, 95, 142, 170, 214, 216).
+- **Fehler (Arbeitsdokument)** · [[Wochenraster_Firbrook]]: Texte sind abgeschnitten, „Cuprenne“ in Z. 57, 76 und 87 und „bei ih“ in Z. 63. Bei Esme fehlt am Di 29.12. (Z. 58) die Lieferung ab 6 Uhr (Terminkalender Z. 85).
+- **Rückfrage** · [[Wochenraster_Firbrook]] ↔ [[Tagesblatt_Firbrook]]: Das Wochenraster beginnt jetzt am Sa 26.12. (Z. 11), das Tagesblatt nennt in Z. 13 weiter „Zeit der Geschichte: Di 22.12.2026, 08:10 Uhr“. Welcher Stand gilt?
+- **Fehler** · [[Tagesblatt_Firbrook#Termine]]: Z. 52 kennt die Ausnahme „außer am 2. Mittwoch“ bei der Probe nicht. Z. 60 führt noch die gestrichene Vorbereitung des Kindergottesdienstes am Samstag.
+- **Widerspruch** · [[Kurzprofile_Umfeld_Senara_OHalloran#Mághnus O'Halloran]]: Z. 62 sagt „dienstags zwei Stunden“, der Persönliche Terminkalender Z. 212 „9 bis 12 Uhr“.
 
 ### Personen und Netze
 
-- **Fehler** · [[Privates_Netz_Firbrook]] / [[Privates_Netz_Firbrook_Umfeld#10 · Querverbindungen]] / [[Kurzprofile_Freundeskreis_Simon_Esme]]: Dass Frédérique MacRae auch Justine tätowiert hat, ist nicht nachgezogen (PN Z. 210, Umfeld Z. 227, Kurzprofile Z. 18/41). *(26.12.)*
-- **Widerspruch** · [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy]] ↔ [[Buch_der_kleinen_Vereine#Stammtisch der Fischerfamilien]]: Laut Z. 511 fährt Shaunas Vater noch hinaus. Laut Buch der kleinen Vereine Z. 400/522 und Buch der Menschen Z. 514 fischt Knud Ingwersen als Einziger noch. Es gelten Vereinsbuch und Buch der Menschen. *(25.12., noch offen)*
-- **Fehler** · [[Kurzprofile_Umfeld_Senara_OHalloran]]: Die Netzverweise (Z. 92, 170 u. a.) zeigen auf `Privates_Netz_Firbrook` statt auf `Privates_Netz_Firbrook_Umfeld`. *(25.12., noch offen)*
-- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Séarlas O'Halloran]]: Mághnus ist die vierte Generation (Z. 18, 38), Séarlas die dritte (Z. 204). Bei der Standuhr heißt es aber „vor ihm Séarlas … und davor Cahir“ (Z. 96) und „seit drei Generationen“ (Z. 314). Fehlt Séarlas' Vater? *(25.12., noch offen)*
-- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Gaëtan Renaud]] ↔ [[Themenband_Nahverkehr]]: Gaëtan Renaud und Gaétan Lapointe haben fast denselben Namen und dieselbe Eigenheit („erkennt jedes Auto / jeden GT8 am Klang“, Kurzprofile Z. 575, Nahverkehr Z. 67). Ändern oder ins Ausnahmenregister? *(25.12., noch offen)*
-- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Justin Bannerman]] ↔ [[Vollprofil_Justine_Charbonneau]]: Justin und Justine sind zu ähnlich (Namensregister, Grundsatz 4). Gewollt oder umbenennen? *(25.12., noch offen)*
-- **Fehler** · [[Namensregister_neutral]]: Maura (Z. 87) und Cahir (Z. 224) stehen ohne Zähler, O'Halloran steht auf (4). Zählen Personen der Geschichte hier mit? *(25.12., noch offen)*
-- **Rückfrage** · [[Vollprofil_Senara_OHalloran#II · Aussehen und Stil]] ↔ [[Kleiderschrank Senara OHalloran#6 · Frisuren]]: Laut Vollprofil Z. 34 trägt sie die Haare „fast bis zur Taille“, laut Kleiderschrank 6 · a (Z. 131) „über schulterlang“ mit Seitenscheitel. *(25.12., noch offen)*
+- **Fehler** · Frédérique MacRae hat auch Justine tätowiert. Das ist an vier Stellen nicht nachgezogen: [[Privates_Netz_Firbrook]] Z. 210, [[Privates_Netz_Firbrook_Umfeld]] Z. 236 sowie [[Kurzprofile_Freundeskreis_Simon_Esme]] Z. 18 und Z. 40. Es gilt das Vollprofil Justine Z. 123.
+- **Widerspruch** · [[Kurzprofile_Umfeld_Senara_OHalloran#Shauna Molloy]]: Laut Z. 511 fährt Shaunas Vater noch hinaus. Laut Buch der kleinen Vereine Z. 400/522 und Buch der Menschen Z. 538 fischt Knud Ingwersen als Einziger. Es gelten Buch der kleinen Vereine und Buch der Menschen.
+- **Fehler** · [[Kurzprofile_Umfeld_Senara_OHalloran]]: Die Netzverweise in Z. 92, 170, 253, 326, 397 und 466 zeigen auf `Privates_Netz_Firbrook` statt auf `Privates_Netz_Firbrook_Umfeld`.
+- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Séarlas O'Halloran]]: Mághnus ist laut Z. 18 und Z. 38 die vierte Generation, Séarlas laut Z. 204 die dritte. Die Standuhr hat aber laut Z. 96 vor ihm „Séarlas … und davor Cahir“ aufgezogen, und Z. 314 sagt „seit drei Generationen“. Fehlt Séarlas' Vater?
+- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Gaëtan Renaud]] ↔ [[Themenband_Nahverkehr]]: Gaëtan Renaud und Gaétan Lapointe haben fast denselben Namen und dieselbe Eigenheit, sie erkennen etwas „am Klang“ (Z. 575 ↔ Z. 67). Ändern oder ins Ausnahmenregister?
+- **Rückfrage** · [[Kurzprofile_Umfeld_Senara_OHalloran#Justin Bannerman]] ↔ [[Vollprofil_Justine_Charbonneau]]: Justin und Justine sind sich zu ähnlich (Namensregister, Grundsatz 4). Gewollt oder umbenennen?
+- **Fehler** · [[Namensregister_neutral]]: Maura (Z. 87) und Cahir (Z. 224) stehen ohne Zähler, O'Halloran auf (4). Ausnahmenregister 1 betrifft nur das Prüfskript und deckt das nicht. Sollen Personen der Geschichte hier mitzählen?
+- **Rückfrage** · [[Vollprofil_Senara_OHalloran#II · Aussehen und Stil]]: Laut Z. 34 reichen die Haare „fast bis zur Taille“, laut Kleiderschrank Z. 131 „über schulterlang“.
 
 ### Buch der Menschen und Viertel
 
-- **Dopplung** · [[Buch_der_Menschen_Firbrook]]: Neue Personen stehen unter „Leise Verbindungen“ statt in der Personenliste ihres Teilgebiets, zum Beispiel Justin Bannerman (Z. 1062, Kurviertel). *(25.12., noch offen)*
-- **Fehler** · [[Viertelband_Klosterbrunn#13 · Menschen]]: Die Verteilung in Z. 647 nennt weiter „61 Benannte“, „dreizehn“ im Kurviertel und „14 Inhaber“, obwohl die O'Hallorans dazugekommen sind. *(25.12., noch offen)*
-- **Widerspruch (teilweise behoben)** · [[Viertelband_Klosterbrunn]] ↔ [[Hausbuch_Kurstrasse_5#1 · Grundstück]]: Die Entfernungsangabe ist weg. Die Kurstraße führt aber weiter nur „zum Nordtor des Kurparks“ (Z. 158), und Kurstraße 5 fehlt in der Adressliste (Z. 434–436). *(25.12.)*
-- **Rückfrage** · [[Buch_der_Menschen_Firbrook#Die Familien der Burg]] ↔ [[Viertelband_Fischerwiek]]: Ieuan steht unter Unterstadt, wohnt und arbeitet aber in der Sveinssonstraße 15 (Fischerwiek). In der Zählung der Fischerwiek fehlt er. *(26.12.)*
-- **Rückfrage** · [[Buch_der_Menschen_Firbrook#Kirchacker]]: Una Wallace schaut auf „ihre Arkaden“ am Stadion (Z. 1502). Ihr Bau ist aber das Trainingszentrum, die Arkaden am Stadion stammen von Leopold Malet. *(26.12.)*
+- **Dopplung** · [[Buch_der_Menschen_Firbrook#Kurviertel]]: Senara, Mághnus, Bronagh und Justin stehen nach der Überschrift „Leise Verbindungen“ (Z. 1052) in Z. 1056–1064 statt in der Personenliste des Kurviertels.
+- **Fehler** · [[Viertelband_Klosterbrunn#13 · Menschen]]: Z. 648 nennt weiter „61 Benannte“, im Kurviertel „dreizehn“ und „14 Inhaber“. Die Tabelle hat im Kurviertel 17 Personen (Z. 621–637). Dazu passt der neue Fehler im Buch der Menschen in Abschnitt 1.
+- **Widerspruch (teilweise)** · [[Viertelband_Klosterbrunn]] ↔ [[Hausbuch_Kurstrasse_5]]: Kurstraße 5 steht in der Adressliste (Z. 447). Die Kurstraße führt aber laut Z. 158 nur „hinter dem Kurhotel zum Nordtor des Kurparks“, während das Hausbuch die Villa ans Westende des Kurviertels legt (Z. 6, 22, 38). Den Straßenverlauf nachziehen.
+- **Rückfrage** · [[Buch_der_Menschen_Firbrook#Die Familien der Burg]]: Ieuan steht in Z. 1184 unter Unterstadt, wohnt aber in der Sveinssonstraße 15 in der Fischerwiek (Viertelband Fischerwiek Z. 314/350). Dort fehlt er in Tabelle und Verteilung (Z. 541). Ist das gewollt?
+- **Rückfrage** · [[Buch_der_Menschen_Firbrook#Kirchacker]]: Laut Z. 1504 sind es Una Wallaces „Arkaden“ am Stadion. Diese Arkaden stammen aber von Leopold Malet (Gebäudeführer Z. 3591/3598), ihr Bau ist das Trainingszentrum.
 
 ### Bauten und Rechnungen
 
-- **Fehler** · [[Hausbuch_Kurstrasse_5]]: Die Summen passen nicht zu den Einzelwerten. Remise: 4 × 22,8 = 91,2, angegeben 91,0 (Z. 158). Souterrain: 335,7 statt 335,6 (Z. 89). Mansarde: 177,8 statt 177,9 (Z. 140). Wintergarten: 7 × 5 m = 35 m², angegeben „rund 34 m²“ (Z. 23, 303). *(25. und 26.12.)*
-- **Rückfrage** · [[Hausbuch_Kurstrasse_5#1 · Grundstück]]: Die Außentreppe der Remise steht laut Z. 162 an der „Nordgiebelseite“, die Tore gehen aber nebeneinander zum Vorplatz. Damit lägen die Giebel im Osten und Westen. *(25.12., noch offen)*
-- **Rückfrage** · [[Organisationsband_Bergbahnen#9 · Abläufe]] / [[Themenband_Nahverkehr#6 · Die Seilbahn]]: Der Winterbetrieb läuft „bis Ostern“, die Revision ist „die letzten zwei Wochen im April“. Bei spätem Ostern überschneidet sich beides, und es bleibt keine Zwischensaison. *(24.12., noch offen)*
-- **Rückfrage** · [[Gebaeudefuehrer#ST-70 · Studio am Kurpark]]: Hier steht „1905 … gegenüber dem neuen Kurhotel“ (Z. 2885), das Kurhotel wurde aber 1903–1906 gebaut. *(24.12., noch offen)*
+- **Fehler** · [[Hausbuch_Kurstrasse_5]]: Die Flächensummen stimmen nicht mit den Einzelwerten überein.
+  - Remise: 4 × 22,8 = 91,2, angegeben 91,0 (Z. 158).
+  - Souterrain: 335,6, angegeben 335,7 (Z. 89).
+  - Mansarde: 177,9, angegeben 177,8 (Z. 140).
+  - Wintergarten: 7 × 5 m = 35 m², angegeben „rund 34 m²“ (Z. 23, 146, 303).
+- **Fehler** · [[Hausbuch_Kurstrasse_5#Obergeschoss]]: Laut Z. 359 steigt man an der Dienstbotentreppe im Norden „in den Gästeflur“ aus. Die Tür des Gästeflurs geht aber nach Osten zur Treppe (Z. 379), nach Norden liegt nur die Wäsche (Z. 381). Gästebad 1 liegt laut Z. 383 „gegenüber“, nach Z. 379 und Z. 401 aber über Eck. Es gelten die Türangaben.
+- **Rückfrage** · [[Hausbuch_Kurstrasse_5#1 · Grundstück]]: Die Außentreppe der Remise steht an der „Nordgiebelseite“ (Z. 44, 162). Die Tore gehen aber nebeneinander zum Vorplatz, die Giebel lägen also im Osten und Westen.
+- **Rückfrage** · [[Organisationsband_Bergbahnen#9 · Abläufe]] / [[Themenband_Nahverkehr#6 · Die Seilbahn]]: Der Winterbetrieb läuft „bis Ostern“, die Revision ist „die letzten zwei Wochen im April“ (Bergbahnen Z. 286/287, Nahverkehr Z. 303–307). Bei spätem Ostern überschneidet sich beides. Ist die Revision fest, oder rückt sie mit Ostern?
+- **Rückfrage** · [[Gebaeudefuehrer#ST-70 · Studio am Kurpark]]: Z. 2885 sagt „1905 … gegenüber dem neuen Kurhotel“, das Kurhotel wurde aber 1903–1906 gebaut (Z. 2794). Ebenso steht es im Viertelband Klosterbrunn Z. 413.
 
-### Nicht nachgeprüft (aus dem 25.12.)
+## 3 · Skriptbefunde
 
-- **Fehler** · [[Hausbuch_Kurstrasse_5]]: Dienstbotentreppe und Gästeflur. Der Ausstieg „in den Gästeflur“ passt nicht zur Tür nach Osten, und Gästebad 1 liegt laut Text „gegenüber“, nach den Türangaben aber über Eck.
-- **Rückfrage** · [[Bauwerksbuch_Burg#3.19 · Burgvogtei, Wohnhaus der Burgherren]]: Fehlt der Treppenlauf vom Obergeschoss ins Dachgeschoss?
+Für Firbrook sind derzeit keine offen. Beide Befunde vom Morgen sind erledigt: das Namensregister ist wieder auf dem Stand der Namensdatenbank, und der Werkzeugtest `testfall_datenbank` läuft durch. 62 Befunde deckt das Ausnahmenregister.
 
-## 2 · Skriptbefunde offen (Stand 26.12.)
+## 4 · Erledigt oder hinfällig
 
-- **Fehler** · Firbrook · Namensregister nicht auf dem Stand der Namensdatenbank: 2 Zeilen weichen ab. Das Register wurde von Hand geändert oder `alle_notizen.sh` ist nicht gelaufen; `python3 namen.py schreiben` schreibt es neu. *(neu am 26.12.)*
-- **Hinweis** · Firbrook · Werkzeugtests: `testfall_datenbank` weicht ab, `python3 tests/tests.py testfall_datenbank` zeigt die Zeilen. *(seit 24.12.)*
+- Zähler `Stichworte/Personen` in [[Firbrook]] (24.12.): stimmt jetzt, 1600 Notizen.
+- Kapitel 001: „Himmel klar und blass“ gegen den Nebel im Kessel (24.12.). Die Stelle ist umgeschrieben.
+- Vollprofil Simon: Gibson gegen Schlagzeug in der Band der Freien evangelischen Gemeinde (25.12.).
+- Vollprofil Simon: DW-Doppelfußmaschine (25.12.). Die Stelle ist entfallen.
+- Burg: 36 gegen 35 Stufen (25.12.). Es stehen überall 35.
+- Burg: Koordinate der Haspel (25.12.). Die alte Angabe ist entfallen.
+- Hausbuch Kurstraße 5: Enfilade „jeweils mit Flügeltüren“ und Schränke in der Ankleide (25.12.).
+- Senara: was sie von November bis zum ersten Schnee fährt (25.12.). Die Winterregel für den Shelby ist neu gefasst.
+- Bauwerksbuch Burg 3.19, Treppe der Burgvogtei ins Dachgeschoss (25.12.): **kein Befund**. Die zweiläufige Treppe steht auch im Obergeschoss (Z. 2086–2087), und der Plan zeichnet den Austritt im Dachgeschoss.
+- Skriptbefunde vom 24. und 25.12. (Datenbankprüfung, Plan gegen Buch, Lawinenstriche, Adressen) sowie die beiden vom 26.12. morgens: Sie werden nicht mehr gemeldet.
 
-## 3 · Erledigt
+## 5 · Gelesen
 
-**Inhaltlich, inzwischen behoben:**
-- Zähler `Stichworte/Personen` in [[Firbrook]] (24.12.): er steht jetzt auf 1595 und stimmt mit dem Ordner überein.
-- Kapitel 001, Café Justine: „Himmel klar und blass“ gegen den Nebel im Kessel (24.12.). Die Stelle ist umgeschrieben.
-- Vollprofil Simon: Gibson in der FeG-Band gegen Schlagzeug (25.12.). Die Gibson hängt jetzt nur noch an der Wand.
-- Vollprofil Simon: DW-Doppelfußmaschine gegen die Ausstattung (25.12.). Die Stelle ist entfallen.
-- Bauwerksbuch Burg und Gebäudeführer: 36 gegen 35 Stufen (25.12.). Es stehen überall 35.
-- Bauwerksbuch Burg: Koordinate der Haspel (25.12.). Die alte Angabe 4,9 / 11,6 ist nicht mehr da.
-- Hausbuch Kurstraße 5: Enfilade „jeweils mit Flügeltüren“ und Schränke in der Ankleide (25.12.). Beide Stellen sind neu gefasst.
-- Senara: Was fährt sie von November bis zum ersten Schnee? (25.12.) Die Winterregel für den Shelby ist neu gefasst.
-
-**Skriptbefunde:** Alle Hinweise der Datenbankprüfung vom 24. und 25.12. werden am 26.12. nicht mehr gemeldet. Das waren unvollständige Einträge, Adressen nicht auf der Karte (Kurstraße 4 und 5, Thibodeaustraße 39), acht Orte in Lawinenstrich oder Kernzone, Abweichungen zwischen Plan und Buch (Burg, Kurstraße 5, MacPherson-Hof, Mönchsufer 54, Groppenstraße 14, Blandovikastraße 3, Zunftgasse 14) und der doppelt geführte Betrieb O'Halloran · Bankett & Service. Einzeln stehen sie in den beiden Tagesberichten.
-
-## 4 · Gelesen
-
-- **24.12.:** Bauwerksbücher Burg und Kathedrale, Buch der Menschen, Gebäudeführer, Namensregister, Organisationsbände Bergbahnen, Feuerwehr und Rettungsdienst, Personenband Feuerwehr, Themenbände Nahverkehr, Vereine und Sport, Wirtschaft und Handel, Vereinsbücher Eishockey und Fußball, Viertelbände Gartenfeld, Klosterbrunn und Neustadt, Chronik, Firbrook.md, Kapitel 001.
-- **25.12.:** Ausnahmenregister; ganz gelesen: Vollprofil und Kurzprofile Senara, Hausbuch Kurstraße 5, Kleiderschrank Senara. Dazu die geänderten Abschnitte von Bauwerksbuch Burg, Buch der Menschen (Stadt und Dörfer), Namensregister, Fuhrpark Privatfahrzeuge, Viertel- und Ortsbänden, Themenbänden, Terminregister, Vollprofil Simon und Erzählgrundlagen.
-- **26.12.:** alle 58 seit dem 25.12. geänderten Kanondokumente. Die Liste steht im [[Nachtprüfung 2026-12-26|Tagesbericht]].
+- **Nächte 24. bis 26.12.:** siehe die drei Tagesberichte.
+- **Abends:** alle seit dem Morgen geänderten Firbrook-Dokumente.
+  - Kurzprofile Freundeskreis Tristan, Rhiannon, Cilian (Runde aus der Blockkirche).
+  - Vollprofile Tristan, Rhiannon, Cilian, Senara und Simon.
+  - Buch der Menschen Stadt und Dörfer, Fuhrparkdokument Privatfahrzeuge, Kurzprofile Umfeld Senara, Namensregister.
+  - Örtliches Netz und Ortsband Glenhaven, Themenbände Kirchen sowie Land, Alm und Forstwirtschaft, Viertelband Klosterbrunn.
+  - Persönliche Terminkalender, Privates Netz und Umfeld, Stimmenbuch, Wochenraster, Kleiderschrank Cilian, Firbrook.md, Kanonchronik.
+- **Nachgeprüft:** alle älteren Befunde gegen den aktuellen Stand.
