@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**132 Entwürfe, 10 offene Punkte in 13 Dateien.**
+**130 Entwürfe, 10 offene Punkte in 13 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -154,14 +154,6 @@ dokumentart: arbeit
 | Aus der Geschichte | 26 | Entwurf | / Mo 21.12.2026 / 11:34 / Hauptwache / Schneehöhe 94 cm / Advent im Tal, Kapitel 1 *(Entwurf)* / |
 | Aus der Geschichte | 27 | Entwurf | / Mo 21.12.2026 / 17:02 / Burgstraße / −4 °C / Advent im Tal, Kapitel 1 *(Entwurf)* / |
 
-## Bände/Gebaeudefuehrer.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
-| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
-| ST-71 · Naturkundemuseum · **A** | 1965 | Entwurf | - **Saal 15 · Forscherzimmer:** Lupen, Mikroskope und Bestimmungsbücher, Stempel und Ausweis. In der Mitte steht auf einem gedrechselten Sockel die Vitrine mit  |
-
 ## Bände/Organisationsband_Feuerwehr.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -170,19 +162,19 @@ dokumentart: arbeit
 | Sonderfälle | 596 | offen | - **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang *(je Obj |
 | Wer sich kümmert | 622 | offen | / **Notfallseelsorge der Kirche** / kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an  |
 
+## Bände/Gebaeudefuehrer.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
+| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
+
 ## Erzählgrundlagen/Einsatzchronik_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Einsatzchronik Firbrook | 22 | Entwurf | / Mo 21.12.2026 / 0:31 / B 1 Mülltonne / Eannaplatz / TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg / HLF an der Einsatzstelle 0:41, Mülltonne mit einem C- |
 | Einsatzchronik Firbrook | 23 | Entwurf | / Mo 21.12.2026 / 10:38 / B BMA / Haus am Eannaplatz, Feldrainweg 27a / HLF 20 (1/46-1), TLF 20/40 (1/24-1), DLK (1/34-1), KdoW C-Dienst (1/10-2); B-Dienst (1/1 |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Privates Netz Firbrook | 12 | offen | **Es regelt nicht:** die einzelne Figur ([[Vollprofile/Vollprofile]]), die Verbindungen der acht zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfe |
-| Im Naturkundemuseum *(Entwurf)* | 301 | Entwurf | ### Im Naturkundemuseum *(Entwurf)* |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
 
@@ -196,12 +188,6 @@ dokumentart: arbeit
 |---|---|---|---|
 | Feste und Jahrestage | 541 | offen | / **Tag der offenen Tür der Polizeiinspektion** / *(Termin offen)* / Kapitel 8 / |
 
-## Bände/Themenband_Kultur_und_Medien.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 2 · Museen | 61 | Entwurf | - **Für alle, die es genau wissen wollen:** freitags „Frag die Präparatorin“ am Fenster der Werkstatt und jeden Tag der Bestimmungstisch, an den man seinen eige |
-
 ## Bände/Viertelband_Gartenfeld.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -213,4 +199,16 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | IV · Beruf | 96 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
+
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Privates Netz Firbrook | 12 | offen | **Es regelt nicht:** die einzelne Figur ([[Vollprofile/Vollprofile]]), die Verbindungen der acht zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfe |
+
+## Erzählgrundlagen/Running_Gags_Firbrook.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Regeln *(Entwurf)* | 15 | Entwurf | ## 1 · Regeln *(Entwurf)* |
 
