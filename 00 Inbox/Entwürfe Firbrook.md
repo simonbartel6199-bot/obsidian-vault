@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 12 offene Punkte in 13 Dateien.**
+**134 Entwürfe, 12 offene Punkte in 17 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -183,6 +183,13 @@ dokumentart: arbeit
 | Einsatzchronik Firbrook | 22 | Entwurf | / Mo 21.12.2026 / 0:31 / B 1 Mülltonne / Eannaplatz / TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg / HLF an der Einsatzstelle 0:41, Mülltonne mit einem C- |
 | Einsatzchronik Firbrook | 23 | Entwurf | / Mo 21.12.2026 / 10:38 / B BMA / Haus am Eannaplatz, Feldrainweg 27a / HLF 20 (1/46-1), TLF 20/40 (1/24-1), DLK (1/34-1), KdoW C-Dienst (1/10-2); B-Dienst (1/1 |
 
+## Erzählgrundlagen/Persoenliche_Terminkalender.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Laufende Termine | 42 | Entwurf | **1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasi |
+| Laufende Termine | 44 | Entwurf | **Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* |
+
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -194,6 +201,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Feste und Jahrestage | 541 | offen | / **Tag der offenen Tür der Polizeiinspektion** / *(Termin offen)* / Kapitel 8 / |
+
+## Bände/Themenband_Kirchen_und_Glaube.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Kirchenmusik | 254 | Entwurf | **Florin Karlsson (30), Leiter der Band der Freien evangelischen Gemeinde** — probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und |
 
 ## Bände/Viertelband_Gartenfeld.md (1)
 
@@ -207,9 +220,21 @@ dokumentart: arbeit
 |---|---|---|---|
 | IV · Beruf | 96 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
 
+## Bände/Vollprofil_Simon_Bartel.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| XIV · Typischer Alltag | 271 | Entwurf | **Fest ist wenig:** dienstagabends der Übungsabend, mittwochs der RTW und abends Tristan, sonntags um 10:30 Uhr der Gottesdienst in der weißen Kirche, um halb z |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Privates Netz Firbrook | 12 | offen | **Es regelt nicht:** die einzelne Figur ([[Vollprofile/Vollprofile]]), die Verbindungen der acht zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfe |
+
+## Erzählgrundlagen/Terminkalender.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Monatlich | 100 | Entwurf | **1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen** · weiße Kirche, Steinarplatz (ST-28) · Freie e |
 

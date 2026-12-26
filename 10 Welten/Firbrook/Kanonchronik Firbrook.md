@@ -6,6 +6,14 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `7e672f52` Band der weißen Kirche: Probe am ersten Donnerstag im Monat, Durchlauf sonntags vor dem Gottesdienst; Simon (Entwurf)
+
+**Fahrzeuge, Teams und Feste** (3)
+
+- **neu:** Durchlauf der Lieder des Gottesdienstes mit der Band (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel Sonntag 9:30 Uhr
+- **neu:** Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr
+- **neu:** Probe der Band, am Schlagzeug (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr
+
 ## 2026-12-26 · `ecd2898a` Holly Brennan im Buch der Menschen Dörfer und im Ortsband Glenhaven (Hintergassen); Verteilung Glenhaven 51
 
 **Personen** (1)

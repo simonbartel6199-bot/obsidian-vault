@@ -29925,6 +29925,30 @@
 },
 "name": "Wochenmarkt"
 },
+"FB-T-00375": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "1. Donnerstag im Monat, 19:30 bis 21:30 Uhr"
+},
+"name": "Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen"
+},
+"FB-T-00376": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "1. Donnerstag im Monat, 19:30 bis 21:30 Uhr"
+},
+"name": "Probe der Band, am Schlagzeug"
+},
+"FB-T-00377": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "Sonntag 9:30 Uhr"
+},
+"name": "Durchlauf der Lieder des Gottesdienstes mit der Band"
+},
 "FB-TM-00001": {
 "art": "team",
 "f": {
