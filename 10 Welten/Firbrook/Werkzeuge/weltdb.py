@@ -3561,18 +3561,20 @@ def _advent1(j):
 def betrieb(verkehr, zeit, linie=""):
     """Fährt der Verkehr zur Zeit (datetime)? → (takt in Minuten oder None, Text). Straßenbahn und Bahn nach Takt,
     Seilbahn nach Betriebszeiten (Winter vom 1. Advent bis Ostern, Sommer Mai bis Oktober, Advent Fr/Sa bis 21 Uhr,
-    Zwischensaison 9 bis 16 Uhr, Revision Anfang November)."""
+    Zwischensaison 9 bis 16 Uhr, Revisionen zwei Wochen ab dem 17. April bzw. nach Ostern und Anfang November)."""
     db = verbindung(); m = zeit.hour * 60 + zeit.minute; wt = str(zeit.weekday())
     ft = feiertag(zeit.date()) if verkehr == "Straßenbahn" else None
     if ft and zeit.weekday() != 6: wt = "6"   # Sonntag und Feiertag
     if verkehr == "Seilbahn":
         j = zeit.year; tag = zeit.date()
         winter = tag >= _advent1(j) or tag <= _ostern(j)
-        sommer = 5 <= zeit.month <= 10
+        # Revision im Frühjahr: zwei Wochen ab dem 17. April, liegt Ostern später, ab dem Dienstag nach Ostern (26.12.2026)
+        rv_a = max(dt.date(j, 4, 17), _ostern(j) + dt.timedelta(days=2)); rv_e = rv_a + dt.timedelta(days=13)
+        if rv_a <= tag <= rv_e: return None, f"Revision (zwei Wochen ab dem {rv_a:%d.%m.})"
+        sommer = 5 <= zeit.month <= 10 and tag > rv_e
         if not (winter or sommer):
-            # Zwischensaison: Ostern bis Ende April und Mitte November bis zum 1. Advent, 9 bis 16 Uhr, außer in den Revisionen
+            # Zwischensaison: Ostern bis zur Revision und Mitte November bis zum 1. Advent, 9 bis 16 Uhr
             if zeit.month == 11 and tag.day <= 14: return None, "Revision (zwei Wochen Anfang November)"
-            if zeit.month == 4 and tag.day >= 17: return None, "Revision (die letzten zwei Wochen im April)"
             zus = ""
             return ((10, "Zwischensaison, Betrieb 9 bis 16 Uhr" + zus) if 9 * 60 <= m <= 16 * 60
                     else (None, "Zwischensaison, Betrieb nur 9 bis 16 Uhr" + zus))

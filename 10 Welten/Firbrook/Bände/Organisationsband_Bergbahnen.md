@@ -283,9 +283,9 @@ dokumentart: kanon
 | **Mitte Dezember** | Saisonbeginn der Pisten und Lifte, wenn Schnee liegt; Unterweisung aller Saisonkräfte vorher |
 | **Advent** | Sternfahrt freitags und samstags |
 | **Ostern** | Saisonende Winter; Talabfahrt meist schon ab Mitte März zu |
-| **Ostern bis Ende April** | Zwischensaison der Bahn, 9 bis 16 Uhr, außer in der Revision |
-| **Ende April** | Revision, die letzten zwei Wochen im April Stillstand |
-| **Mai bis Oktober** | Sommerbetrieb |
+| **Ostern bis zur Revision** | Zwischensaison der Bahn, 9 bis 16 Uhr |
+| **Ende April** | Revision, zwei Wochen Stillstand ab dem 17. April; liegt Ostern später, ab dem Dienstag nach Ostern, dann bis in den Mai |
+| **Mai bis Oktober** | Sommerbetrieb, ab dem Ende der Revision |
 | **September** | Bergungsübung mit der Bergwacht |
 | **1. bis 14. November** | Revision, zwei Wochen Stillstand |
 | **Mitte November bis 1. Advent** | Zwischensaison der Bahn, 9 bis 16 Uhr |

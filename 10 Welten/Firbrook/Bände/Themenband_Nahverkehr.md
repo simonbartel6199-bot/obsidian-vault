@@ -301,10 +301,10 @@ Mit Ein- und Aussteigen fährt je Abschnitt etwa alle **10 Minuten** eine Kabine
 | Wann | Zeiten |
 |---|---|
 | Winter, vom 1. Advent bis Ostern | 8:30–16:30 |
-| Sommer, Mai bis Oktober | 8:30–17:30 |
-| Zwischensaison, Ostern bis Ende April und Mitte November bis zum 1. Advent, außer in den Revisionen | 9:00–16:00 |
+| Sommer, Mai bis Oktober, ab dem Ende der Revision | 8:30–17:30 |
+| Zwischensaison, Ostern bis zur Revision und Mitte November bis zum 1. Advent | 9:00–16:00 |
 | Advent | zusätzlich Freitag und Samstag abends bis 21 Uhr |
-| Revision | die letzten zwei Wochen im April, die ersten zwei Wochen im November (1. bis 14.) |
+| Revision | zwei Wochen ab dem 17. April, liegt Ostern später, ab dem Dienstag nach Ostern; die ersten zwei Wochen im November (1. bis 14.) |
 
 Bei Sturm steht die Bahn still; seit 1994 gilt das ohne Ausnahme.
 
