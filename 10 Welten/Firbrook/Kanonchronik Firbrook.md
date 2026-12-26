@@ -6,6 +6,57 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `68d2ab10` Firbrook: Naturkundemuseum ST-71 – reiche Architektur, Raumaufteilung und Ausstellung, Innenausstattung (Entwurf), Stadtplan
+
+**Orte und Bauwerke** (45)
+
+> [!note]- Alle Änderungen
+> - Abtei St. Johannes: gf_bis 2374 → 2444; gf_von 2035 → 2105
+> - Agatha-MacCorquodale-Schulen: gf_bis 1975 → 2045; gf_von 1950 → 2020
+> - Almhütten (Gebirge): gf_bis 4437 → 4507; gf_von 4400 → 4470
+> - Arena (Unterstadt): gf_bis 3431 → 3501; gf_von 3334 → 3404
+> - Berggasthäuser (Gebirge): gf_bis 4475 → 4545; gf_von 4438 → 4508
+> - Bergrettungswache (Firbrook): gf_bis 4381 → 4451; gf_von 4329 → 4399
+> - Burg (Unterstadt): gf_bis 3333 → 3403; gf_von 3156 → 3226
+> - Café und Restaurant (Glenhaven): gf_bis 4699 → 4769; gf_von 4681 → 4751
+> - Das Bergdorf mit seinen Bauernhöfen (Glenhaven): gf_bis 4624 → 4694; gf_von 4578 → 4648
+> - Feuerwache (Kirchacker): gf_bis 3891 → 3961; gf_von 3782 → 3852
+> - Feuerwehrhaus (Glenhaven): gf_bis 4680 → 4750; gf_von 4662 → 4732
+> - Friedhofskapelle (Klosterbrunn): gf_bis 2477 → 2547; gf_von 2459 → 2529
+> - Gasthäuser mit Frühstückspension (Glenhaven): gf_bis 4737 → 4807; gf_von 4719 → 4789
+> - Hallenbad (Unterstadt): gf_bis 3535 → 3605; gf_von 3495 → 3565
+> - Heizkraftwerk (Tal): gf_bis 4307 → 4377; gf_von 4278 → 4348
+> - Karseehütte (Gebirge): gf_bis 4506 → 4576; gf_von 4476 → 4546
+> - Kirche (Fischerwiek): gf_bis 1995 → 2065; gf_von 1976 → 2046
+> - Kirche mit Kirchhof (Glenhaven): gf_bis 4643 → 4713; gf_von 4625 → 4695
+> - Kirche mit Kirchhof (Kirchacker): gf_bis 3941 → 4011; gf_von 3892 → 3962
+> - Kirche mit Kirchhof (Unterstadt): gf_bis 3575 → 3645; gf_von 3557 → 3627
+> - Krankenhaus (Klosterbrunn): gf_bis 2458 → 2528; gf_von 2375 → 2445
+> - Kuranlage (Klosterbrunn): gf_bis 2857 → 2927; gf_von 2681 → 2751
+> - Kurhotel (Klosterbrunn): gf_bis 2950 → 3020; gf_von 2858 → 2928
+> - Kurpark (Klosterbrunn): gf_bis 2680 → 2750; gf_von 2608 → 2678
+> - Lawinengalerien an den Passstraßen West und Ost (Gebirge): gf_bis 4399 → 4469; gf_von 4382 → 4452
+> - Monument der Totenmatten (Kirchacker): gf_bis 4015 → 4085; gf_von 3942 → 4012
+> - Naturkundemuseum (Gartenfeld): dach Satteldach → Haube, Treppengiebel; gf_bis 1900 → 1970; material Backstein, Kalkstein, Lärche, Sandstein, Schiefer → Backstein, Kalkstein, Lärche, Marmor, Sandstein, Schiefer
+> - Polizeiinspektion: gf_bis 3556 → 3626; gf_von 3536 → 3606
+> - Rathaus (Glenhaven): gf_bis 4661 → 4731; gf_von 4644 → 4714
+> - Rennstrecke mit ihren Bauten (Tal): gf_bis 4277 → 4347; gf_von 4018 → 4088
+> - Rettungswache (Klosterbrunn): gf_bis 2607 → 2677; gf_von 2546 → 2616
+> - Schutzhütten (Gebirge): gf_bis 4569 → 4639; gf_von 4534 → 4604
+> - Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge): gf_bis 4328 → 4398; gf_von 4308 → 4378
+> - Stadion (Kirchacker): gf_bis 3781 → 3851; gf_von 3662 → 3732
+> - Stadtverwaltung (Klosterbrunn): gf_bis 3108 → 3178; gf_von 2985 → 3055
+> - Studio am Kurpark (Klosterbrunn): gf_bis 2984 → 3054; gf_von 2951 → 3021
+> - Tante-Emma-Laden (Glenhaven): gf_bis 4718 → 4788; gf_von 4700 → 4770
+> - Teehäuser (Gebirge): gf_bis 4533 → 4603; gf_von 4507 → 4577
+> - Trainingszentrum Firbrook Athletic (Unterstadt): gf_bis 3494 → 3564; gf_von 3432 → 3502
+> - Wache Nordwest (Klosterbrunn): gf_bis 2545 → 2615; gf_von 2478 → 2548
+> - Wohngebiet Fischerwiek: gf_bis 1949 → 2019; gf_von 1903 → 1973
+> - Wohngebiet Kirchacker außen: gf_bis 3661 → 3731; gf_von 3619 → 3689
+> - Wohngebiet Kirchacker innen: gf_bis 3618 → 3688; gf_von 3578 → 3648
+> - Wohngebiet Klosterbrunn: gf_bis 2034 → 2104; gf_von 1998 → 2068
+> - Wohngebiet Unterstadt: gf_bis 3155 → 3225; gf_von 3111 → 3181
+
 ## 2026-12-26 · `bead989f` Firbrook: Naturkundemuseum ST-71 (Entwurf) – Gebäudeführer, Stadtplan, Kulturband, Gartenfeld, Museumskarte
 
 **Orte und Bauwerke** (47)
