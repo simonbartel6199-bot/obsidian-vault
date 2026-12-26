@@ -53,13 +53,14 @@ Die Museen der Stadt liegen nah beieinander: der Rote Turm in der Neustadt, das 
 
 **Victorine Monti (46), Museumsleiterin bei Amt 40** — Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt.
 
-**Das Naturkundemuseum** *(Entwurf)*. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen darf. Der Rundgang führt in drei Teilen durch beide Geschosse:
+**Das Naturkundemuseum** *(Entwurf)*. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen darf. Unten führt der Rundgang vom warmen Meer bis in die Höhle der ersten Menschen, oben vom Ende des Eises bis zu den Tieren, die heute an den Graten leben. Die Säle beschreibt der Gebäudeführer (ST-71).
 
-- **Die Erdgeschichte.** Vom warmen Meer, in dem vor rund 240 bis 200 Millionen Jahren der Kalk entstand, über die dunkle Lagune des Schieferbands bis zum Gebirge. Kalkplatten mit den Schalen großer Muscheln liegen offen zum Anfassen, an einer Platte aus Schiefer darf man riechen, und in den Abdrücken von Fischen und Farnen fahren Kinderfinger die Gräten nach. Ein Modell des Gebirges lässt sich aufklappen, so dass man die Schichten sieht, wie sie nach Westen ansteigen; daneben zeigt ein Sandtisch, wie das Eis den Talboden schliff und den Moränenwall liegen ließ. Am Ende steht die Höhle mit den Knochen der Höhlenbären und den Feuerstellen der ersten Menschen.
-- **Die Tierwelt im Wandel.** Von der Tundra nach dem Eis über den Wald, der darauf wuchs, bis heute: welche Tiere kamen, welche gingen und welche zurückgekehrt sind, Bartgeier, Wolf, Luchs und Bär im Gebirge, Biber und Fischotter am Fluss.
-- **Die Tiere des Tals heute.** Dioramen in der Reihenfolge der Höhe, vom Auwald und den Weiden über den Bergwald und die Almen bis zu den Graten. Im Lichthof steht ein aufgerichteter Grizzly neben einem Wapiti, und unter der Galerie hängt ein Bartgeier mit ausgebreiteten Flügeln.
-
-Dazu kommen Schubladen mit Fellen, Federn und Spuren zum Anfassen, ein Hörgang mit den Stimmen der Tiere, Tische mit Lupen und Mikroskopen und ein Fenster in die Werkstatt, durch das man der Präparatorin bei der Arbeit zusieht. Im Kabinett der Le Goffs stehen Alphonses erste Präparate und Madeleines Steine mit den Zetteln, auf die sie Fundort und Höhe geschrieben hat. Der Garten gehört zum Rundgang: Im Gesteinsgarten liegen die Gesteine des Tals so übereinander wie im Berg, am Teich wird gekeschert. Schulklassen kommen mit der Museumspädagogin, an den Wochenenden gibt es Führungen für Familien, und im Advent geht man abends mit Laternen durch den Garten.
+- **Für Kinder:** freier Eintritt, wie es im Vermächtnis steht, dazu das Forscherheft. Wer in allen Sälen einen Stempel geholt hat, bekommt den Forscherausweis, und manche Eltern tragen ihren noch im Geldbeutel.
+- **Für Schulen:** Führungen und Stunden in den beiden Werkräumen mit der Museumspädagogin; im Sommer wird am Teich gekeschert.
+- **Für Familien:** an den Wochenenden Führungen durch das Haus.
+- **Für alle, die es genau wissen wollen:** freitags „Frag die Präparatorin“ am Fenster der Werkstatt und jeden Tag der Bestimmungstisch, an den man seinen eigenen Fund bringt. Der schönste liegt als „Fund der Woche“ im Forscherzimmer, mit dem Namen dessen, der ihn gefunden hat.
+- **Im Festsaal:** Von November bis März erzählen die Ranger vom Amt 69 einmal im Monat abends, was sie in den Bergen gesehen haben.
+- **Im Advent:** Man geht abends mit Laternen durch den Garten.
 
 ---
 

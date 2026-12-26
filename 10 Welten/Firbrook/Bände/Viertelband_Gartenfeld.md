@@ -202,7 +202,7 @@ Die Bogenbrücke von 1908 aus Backstein und Haustein mit den vier Kandelabern; d
 Hinter der Gleishalle, mit den Rundbogentoren und dem Rauch der 24 001 an Fahrtagen. Wenn die Lok auf der Drehscheibe gewendet wird, bleiben die Leute am Zaun stehen.
 → Gebäudeführer ST-61 (Stufe B)
 
-### Das Naturkundemuseum *(Entwurf)*
+### Das Naturkundemuseum
 
 Das erste Haus jenseits des Rings, dem Südtor gegenüber: roter Backstein mit dem Schweifgiebel über dem Portal und dem Eckturm mit dem goldenen Steinbock auf der Spitze. Wer vom Bahnhof in die Altstadt geht, kommt daran vorbei, und an den Wochenenden stehen Kinderwagen vor der Freitreppe.
 → Gebäudeführer ST-71 (Stufe A)
