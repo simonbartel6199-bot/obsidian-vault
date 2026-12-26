@@ -174,7 +174,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Leise Verbindungen | 330 | Entwurf | **Alexis Donovan (28), Karosseriebauer, Fahrer bei Protheroe Motorsport** — arbeitet in der Werkstatt von Morcant Griffin und fährt in der Firestone GT Series d |
+| Leise Verbindungen | 330 | Entwurf | **Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport** — Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mi |
 | Leise Verbindungen | 369 | Entwurf | **Fergie Protheroe (38), Teamchefin und Fahrerin von Protheroe Motorsport** — kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone |
 
 ## Bände/Gebaeudefuehrer.md (2)

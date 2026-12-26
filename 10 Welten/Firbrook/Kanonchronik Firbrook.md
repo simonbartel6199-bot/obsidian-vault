@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `3c7180d5` Alexis Donovan: Profifahrer bei Protheroe Motorsport (Entwurf)
+
+**Personen** (1)
+
+- Alexis Donovan: Ämter Karosseriebauer, Fahrer bei Protheroe Motorsport; Main Street; 58; Fahrer; Fahrer, Startnummer 58 → Rennfahrer bei Protheroe Motorsport; Main Street; 58; Fahrer; Fahrer, Startnummer 58
+
 ## 2026-12-26 · `976fef6b` Motorsport: Protheroe Motorsport (Candlewick) im Vereinsbuch, Sioned Keating bei Barre, Starterfelder Kapitel 1 nach dem Muster der Clubserien (Entwurf)
 
 **Personen** (3)
