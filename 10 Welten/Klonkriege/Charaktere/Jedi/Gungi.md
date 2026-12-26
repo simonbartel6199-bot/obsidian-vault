@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Jedi-Orden]]"
 gruppe: "Jedi"
@@ -31,6 +32,9 @@ Kleiner Wookiee mit braunem Fell, hellerem Bart und braunen Augen.
 
 ## Persönlichkeit
 Temperamentvoll und ungeduldig, lernt aber, sich Zeit zu nehmen.
+
+## Fähigkeiten und Kampfstil
+Telekinese und Kampf mit dem Lichtschwert.
 
 ## Hintergrund
 Findet bei der Zusammenkunft auf [[Ilum (Fakten)|Ilum]] seinen Kyberkristall. Auf dem Rückweg überfallen Piraten das Schiff der Jünglinge.

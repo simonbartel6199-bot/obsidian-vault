@@ -25,5 +25,8 @@ Friedliches, kluges Volk mit feinem Gehör.
 - Viele arbeiten als Musiker, Wissenschaftler und Ingenieure.
 - Ihre Heimat ist in Stadtstaaten geteilt. Ein Krieg hat sie schwer verwüstet.
 
+## In den Klonkriegen
+- Einige gehören zur [[Ohnaka-Bande]].
+
 ## Quellen
 - [Wookieepedia: Bith](https://starwars.fandom.com/wiki/Bith)

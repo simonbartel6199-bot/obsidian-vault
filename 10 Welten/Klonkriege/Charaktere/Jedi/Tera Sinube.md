@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Jedi-Orden]]"
 gruppe: "Jedi"
@@ -28,6 +29,9 @@ Alt und gebeugt, grün gesprenkelte Haut, goldene Augen, schnabelartiger Mund. L
 ## Kleidung und Ausrüstung
 - **Kleidung:** Helle Tunika und rotbrauner Mantel, bunt gemusterte Bänder in den Haaren.
 - **Ausrüstung:** Gehstock.
+
+## Persönlichkeit
+Ruhig und geduldig. Hält Ahsoka zurück, als sie vor Zorn die Beherrschung verliert.
 
 ## Fähigkeiten und Kampfstil
 Findiger Ermittler, trotz seines Alters ein guter Schwertkämpfer.

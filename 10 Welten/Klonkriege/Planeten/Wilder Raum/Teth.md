@@ -24,10 +24,12 @@ Früher vom B’omarr-Orden bewohnt. Einige der verlassenen Klöster haben die H
 | Sonnen | 1 |
 | Monde | 2 |
 | Gelände | Dschungel, hohe Tafelberge |
+| Einheimische / Bewohner | [[Hutten]] |
 | Zugehörigkeit im Krieg | [[Hutten]] |
 
 ## In den Klonkriegen
 - **Schlacht von Teth (22 VSY):** Die Republik befreit Jabbas entführten Sohn Rotta aus dem Kloster. Die Separatisten wollten die Tat den Jedi anhängen, um die Hutten auf ihre Seite zu ziehen.
+- **21 VSY:** Ziro wird hier erschossen.
 
 ## Quellen
 - [Wookieepedia: Teth](https://starwars.fandom.com/wiki/Teth)

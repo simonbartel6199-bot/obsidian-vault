@@ -28,6 +28,7 @@ Dschungelwelt mit einer Monarchie. Im Senat der Separatisten sitzen erst Mina Bo
 | Durchmesser | 15.190 km |
 | Klima | gemäßigt |
 | Gelände | Dschungel, ummauerte Städte |
+| Einheimische / Bewohner | [[Menschen]] |
 | Hauptstadt | Iziz |
 | Zugehörigkeit im Krieg | erst [[Separatisten]], dann [[Galaktische Republik]] |
 

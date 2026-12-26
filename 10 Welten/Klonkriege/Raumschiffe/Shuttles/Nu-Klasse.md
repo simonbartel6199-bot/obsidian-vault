@@ -24,6 +24,7 @@ Bewaffnetes Shuttle für lange Einsätze fern von Basis und Mutterschiff. Anders
 | Typ | Angriffsshuttle und Transporter |
 | Länge | 18,9 m |
 | Höhe | 24,34 m |
+| Geschwindigkeit | 850 km/h |
 | Hyperantrieb | Klasse 1, Reserve Klasse 12 |
 | Bewaffnung | 8 Laserkanonen |
 | Passagiere | 30 |

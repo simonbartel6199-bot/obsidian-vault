@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 gruppe: "Ohne feste Gruppe"
 spezies: "Mensch"
 heimat: "[[Coruscant (Fakten)|Coruscant]]"

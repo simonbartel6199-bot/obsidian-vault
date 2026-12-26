@@ -29,5 +29,8 @@ Zähes, menschenähnliches Volk mit Hörnern und zwei Herzen.
 - Sie sind stolz darauf, Überlebende zu sein.
 - Ein Teil des Volkes hat sich auf [[Dathomir]] niedergelassen, siehe [[Dathomirianer]].
 
+## In den Klonkriegen
+- Mehrere Zabrak dienen im [[Jedi-Orden]], andere arbeiten als [[Kopfgeldjäger]].
+
 ## Quellen
 - [Wookieepedia: Zabrak](https://starwars.fandom.com/wiki/Zabrak)

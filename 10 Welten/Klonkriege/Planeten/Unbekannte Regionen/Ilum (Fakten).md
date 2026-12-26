@@ -30,6 +30,9 @@ Eiswelt mit einem Kern aus Kyberkristall. Bei der „Zusammenkunft“ suchen die
 | Gelände | Gletscher, Eisebenen, Berge |
 | Zugehörigkeit im Krieg | [[Jedi-Orden]] |
 
+## In den Klonkriegen
+- **20 VSY:** Sechs Jünglinge finden hier ihre Kyberkristalle, begleitet von Ahsoka Tano und Yoda.
+
 ## Quellen
 - [Wookieepedia: Ilum](https://starwars.fandom.com/wiki/Ilum)
 - [Wookieepedia: Gathering](https://starwars.fandom.com/wiki/Gathering)

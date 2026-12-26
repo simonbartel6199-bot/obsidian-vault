@@ -22,10 +22,10 @@ Tausende Systeme, die sich wegen Steuern, Korruption und Vernachlässigung von d
 | Sitz | zuerst [[Geonosis]], dann [[Raxus Secundus]] |
 | Gegründet | 24 VSY |
 | Ende | 19 VSY |
+| Beteiligte Konzerne | [[Handelsföderation]], [[Techno-Union]], [[Intergalaktischer Bankenclan]], [[Handelsgilde]], [[Handelsallianz]] |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen
-- Beteiligte Konzerne: [[Handelsföderation]], [[Techno-Union]], [[Intergalaktischer Bankenclan]], [[Handelsgilde]], [[Handelsallianz]].
 - Wird heimlich von den [[Sith (Fakten)|Sith]] gesteuert.
 - **19 VSY:** Darth Vader tötet den Rat auf [[Mustafar (Fakten)|Mustafar]].
 

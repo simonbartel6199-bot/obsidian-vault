@@ -24,6 +24,7 @@ Heimat von Count Dooku, benannt nach dem Haus Serenno.
 | Sonnen | 1 |
 | Monde | 2 |
 | Gelände | Wälder, Berge, Ebenen |
+| Einheimische / Bewohner | [[Menschen]] |
 | Hauptstadt | Carannia |
 | Zugehörigkeit im Krieg | [[Separatisten]] |
 

@@ -22,6 +22,7 @@ Schwach bewaffneter Frachter mit beweglichen Flügeln.
 | Hersteller | Corellian Engineering Corporation |
 | Typ | leichter Frachter |
 | Länge | 34,1 m |
+| Geschwindigkeit | 700 km/h |
 | Hyperantrieb | Klasse 3 |
 | Bewaffnung | 3 schwere Blasterkanonen, 1 drehbare Laserkanone |
 | Besatzung | 2 |

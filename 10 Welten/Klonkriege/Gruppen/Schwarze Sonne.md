@@ -11,7 +11,7 @@ tags:
 ---
 # Schwarze Sonne
 
-Viele Mitglieder sind Falleen.
+Altes und mächtiges Verbrechersyndikat, geführt von Adligen der Falleen.
 
 | Merkmal | Angabe |
 |---|---|
@@ -19,6 +19,7 @@ Viele Mitglieder sind Falleen.
 | Führung | Xomit Grunseit, dann Ziton Moj |
 | Sitz | Festung auf [[Mustafar (Fakten)]] |
 | Gegründet | Jahrtausende vor dem Krieg |
+| Mitglieder | viele [[Falleen]] |
 | Seite im Krieg | [[Schattenkollektiv]] |
 
 ## In den Klonkriegen

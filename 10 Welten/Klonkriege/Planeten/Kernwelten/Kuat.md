@@ -24,6 +24,9 @@ Industriewelt mit den Werften von Kuat Drive Yards. Dort entstehen viele Kriegss
 | Einheimische / Bewohner | Kuati |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
+## In den Klonkriegen
+- Baut während des ganzen Krieges Schiffe und Gerät für die Republik.
+
 ## Quellen
 - [Wookieepedia: Kuat](https://starwars.fandom.com/wiki/Kuat)
 - [Wookieepedia: Venator-class Star Destroyer](https://starwars.fandom.com/wiki/Venator-class_Star_Destroyer)

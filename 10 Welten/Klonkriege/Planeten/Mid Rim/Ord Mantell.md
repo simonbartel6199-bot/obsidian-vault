@@ -30,5 +30,8 @@ Um 12.000 VSY von Corellianern besiedelt.
 | Hauptstadt | Ord Mantell City und Worlport (beide genannt) |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
+## In den Klonkriegen
+- Die [[Schwarze Sonne]] unterhält hier einen großen Stützpunkt.
+
 ## Quellen
 - [Wookieepedia: Ord Mantell](https://starwars.fandom.com/wiki/Ord_Mantell)

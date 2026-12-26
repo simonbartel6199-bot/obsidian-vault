@@ -22,6 +22,7 @@ Jäger der frühen Kriegsjahre, geflogen von Klonpiloten.
 | Typ | Abfangjäger |
 | Länge | 6 m |
 | Antrieb | 3 Triebwerke |
+| Geschwindigkeit | 1.200 km/h |
 | Hyperantrieb | Klasse 1 |
 | Bewaffnung | 2 Laserkanonen, 2 Werfer mit 6 Erschütterungsraketen |
 | Besatzung | 1 Pilot |

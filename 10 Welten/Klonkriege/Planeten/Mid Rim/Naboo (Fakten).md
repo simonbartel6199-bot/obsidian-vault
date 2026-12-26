@@ -13,7 +13,7 @@ tags:
 ---
 # Naboo (Fakten)
 
-Wahlmonarchie mit rund 4,5 Mrd. Einwohnern, davon 72 % Gungans. Heimat von Sheev Palpatine und Padmé Amidala.
+Wahlmonarchie mit rund 4,5 Mrd. Einwohnern, davon 72 % Gungans. Heimat von Sheev Palpatine und Padmé Amidala. 32 VSY besetzt die [[Handelsföderation]] den Planeten und wird in der Schlacht von Naboo geschlagen.
 
 | Merkmal | Angabe |
 |---|---|
@@ -34,7 +34,9 @@ Wahlmonarchie mit rund 4,5 Mrd. Einwohnern, davon 72 % Gungans. Heimat von Sheev
 
 ## In den Klonkriegen
 - Bleibt den ganzen Krieg über der Republik treu und ist mehrfach Schauplatz von Gefechten.
-- Vorgeschichte: 32 VSY besetzt die [[Handelsföderation]] den Planeten und wird in der Schlacht von Naboo geschlagen.
+- **21 VSY:** Unter den Sümpfen entdecken die Jedi ein Labor, in dem der Blauer-Schatten-Virus gezüchtet wird.
+- **20 VSY:** Die Separatisten hetzen die [[Gungans]] gegen Theed auf. Der Plan scheitert, Grievous wird kurz gefangen.
+- **20 VSY:** Count Dookus Kopfgeldjäger versuchen, den Kanzler zu entführen. Obi-Wan verhindert es.
 
 ## Quellen
 - [Wookieepedia: Naboo](https://starwars.fandom.com/wiki/Naboo)

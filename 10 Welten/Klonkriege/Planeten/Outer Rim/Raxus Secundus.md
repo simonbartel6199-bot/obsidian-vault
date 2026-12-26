@@ -24,11 +24,12 @@ Hauptwelt der Separatisten, meist nur „Raxus“ genannt. In Raxulon tagt der S
 | Sonnen | 1 |
 | Klima | gemäßigt |
 | Gelände | Wälder, Hügel, Meere, Ebenen |
+| Einheimische / Bewohner | [[Menschen]], [[Aqualishaner]], [[Bith]], [[Gossam]], [[Ithorianer]] und andere |
 | Hauptstadt | Raxulon |
 | Zugehörigkeit im Krieg | [[Separatisten]] |
 
 ## In den Klonkriegen
-- Die Flotte der Separatisten riegelt den Planeten ab. Padmé Amidala und Ahsoka Tano reisen trotzdem hin, um Mina Bonteri zu treffen.
+- **21 VSY:** Die Flotte der Separatisten riegelt den Planeten ab. Padmé Amidala und Ahsoka Tano reisen trotzdem hin, um Mina Bonteri zu treffen.
 
 ## Quellen
 - [Wookieepedia: Raxus Secundus](https://starwars.fandom.com/wiki/Raxus_Secundus)

@@ -26,5 +26,8 @@ Kräftiges Volk, das oft in der Unterwelt arbeitet.
 ## Wie sie leben
 - Viele verdienen ihr Geld als Handlanger und Kopfgeldjäger.
 
+## In den Klonkriegen
+- Ein Klatooinianer gehört zu den Kopfgeldjägern, die einen Anschlag auf einen Jedi-Meister planen.
+
 ## Quellen
 - [Wookieepedia: Klatooinian](https://starwars.fandom.com/wiki/Klatooinian)

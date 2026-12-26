@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Twi’lek-Widerstand]]"
 gruppe: "Widerstand"
@@ -31,6 +32,9 @@ Kleines Mädchen mit türkisfarbener Haut und braunen Augen.
 
 ## Persönlichkeit
 Temperamentvoll und mutig.
+
+## Fähigkeiten und Kampfstil
+Kennt die Kanalisation ihrer Stadt genau und weicht den Droiden geschickt aus.
 
 ## Hintergrund
 Versteckt sich allein in der besetzten Stadt Nabat, bis die Klone Waxer und Boil sie finden. Hilft ihnen und schließt Freundschaft mit beiden.

@@ -23,6 +23,7 @@ Vielseitiges Geleit- und Patrouillenschiff.
 | Typ | leichter Kreuzer |
 | Länge | 325 m |
 | Antrieb | 3 Triebwerke Dyne 577 |
+| Geschwindigkeit | 750 km/h |
 | Hyperantrieb | Klasse 2, Reserve Klasse 12 |
 | Bewaffnung | 4 leichte Zwillings-Turbolaser, 4 schwere Vierfach-Laserbatterien, 4 Raketenwerfer |
 | Besatzung | 100 |

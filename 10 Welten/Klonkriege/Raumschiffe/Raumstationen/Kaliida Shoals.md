@@ -20,7 +20,8 @@ Geheimes Lazarett der [[Haven-Klasse]] mit vielen Bactatanks. Leiterin ist die K
 | Merkmal | Angabe |
 |---|---|
 | Seite | [[Galaktische Republik]] |
-| Ort | Ryndellia-System; je nach Angabe Mid Rim oder Outer Rim |
+| Ort | Ryndellia-System |
+| Besatzung | Klonärzte |
 | Hersteller | VenteX Construction Yards |
 | Typ | Lazarettstation (Haven-Klasse) |
 | Durchmesser | 651,84 m |

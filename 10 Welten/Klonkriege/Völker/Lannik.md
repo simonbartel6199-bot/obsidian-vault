@@ -25,5 +25,8 @@ Kampferprobtes Volk mit großen Hängeohren.
 ## Wie sie leben
 - Kriege prägen ihre Geschichte. Mut und Tapferkeit zählen bei ihnen am meisten.
 
+## In den Klonkriegen
+- Ein Lannik sitzt im Hohen Rat des [[Jedi-Orden|Jedi-Ordens]] und stirbt auf [[Lola Sayu]].
+
 ## Quellen
 - [Wookieepedia: Lannik (species)](https://starwars.fandom.com/wiki/Lannik_(species))

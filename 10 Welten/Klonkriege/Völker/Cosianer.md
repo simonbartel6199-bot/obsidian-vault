@@ -30,5 +30,8 @@ Langlebiges, reptilienartiges Volk.
 - Jedes Dorf wird von einem Ältestenrat geführt.
 - Wenn Eier schlüpfen, gibt es ein großes Fest.
 
+## In den Klonkriegen
+- Ein Cosianer dient im [[Jedi-Orden]] als erfahrener Ermittler.
+
 ## Quellen
 - [Wookieepedia: Cosian](https://starwars.fandom.com/wiki/Cosian)

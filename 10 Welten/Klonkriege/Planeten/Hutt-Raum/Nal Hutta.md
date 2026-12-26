@@ -30,6 +30,7 @@ Heimatwelt der Hutten und Sitz ihres Großen Rates. Wird auch einfach „Hutta�
 
 ## In den Klonkriegen
 - Der Rat wird im Krieg von Jabba und Marlo geführt.
+- **21 VSY:** Ziro wird nach seiner Befreiung hier festgehalten und flieht mit Sy Snootles.
 
 ## Quellen
 - [Wookieepedia: Nal Hutta](https://starwars.fandom.com/wiki/Nal_Hutta)

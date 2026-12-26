@@ -12,7 +12,7 @@ tags:
 ---
 # Ohnaka-Bande
 
-Meist Weequay, aber auch Nikto, Bith, Jawas und andere.
+Piraten aus dem Outer Rim, die abgelegene Bauern- und Bergbauwelten überfallen und Lösegeld erpressen.
 
 | Merkmal | Angabe |
 |---|---|
@@ -21,9 +21,13 @@ Meist Weequay, aber auch Nikto, Bith, Jawas und andere.
 | Sitz | [[Florrum]] |
 | Gegründet | vor 32 VSY |
 | Ende | nach dem Krieg aufgelöst |
+| Mitglieder | meist [[Weequay]], dazu [[Nikto]], [[Bith]], [[Jawas]] und andere |
 | Seite im Krieg | eigenständig |
 
 ## In den Klonkriegen
+- **21 VSY:** Nimmt auf [[Florrum]] erst Count Dooku, dann Obi-Wan und Anakin gefangen. Alle drei entkommen.
+- **21 VSY:** Erpresst Bauern auf [[Felucia]] und wird von Jedi und Kopfgeldjägern zurückgeschlagen.
+- **20 VSY:** General Grievous zerstört ihr Lager auf [[Florrum]].
 - **19 VSY:** Ein Teil der Bande läuft zu Maul über. Mit Hilfe der Jedi behält Hondo die Oberhand.
 
 ## Quellen

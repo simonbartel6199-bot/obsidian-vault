@@ -32,5 +32,8 @@ Reptilienartiges Volk von Gestaltwandlern.
 - Zolan ist karg, deshalb denkt jeder zuerst an sich.
 - Untereinander herrscht Misstrauen. Sie haben eigene Verfahren, um zu prüfen, wer jemand wirklich ist.
 
+## In den Klonkriegen
+- Eine Clawditin hilft getarnt beim Raub eines Holocrons aus dem Jedi-Tempel.
+
 ## Quellen
 - [Wookieepedia: Clawdite](https://starwars.fandom.com/wiki/Clawdite)

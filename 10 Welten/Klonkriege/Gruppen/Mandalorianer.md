@@ -12,7 +12,7 @@ tags:
 ---
 # Mandalorianer
 
-Eine Kultur, keine Spezies: verbunden durch Kodex, Sprache (Mando’a) und Clans. Kennzeichen ist die Rüstung, oft aus Beskar. Berühmt als Söldner und Kopfgeldjäger. Wie sie leben und kämpfen, steht in [[Mandalorianer (Fakten)]].
+Eine Kultur, keine Spezies: verbunden durch Kodex, Sprache (Mando’a) und Clans. Kennzeichen ist die Rüstung, oft aus Beskar. Berühmt als Söldner und Kopfgeldjäger. Der Darksaber stammt von Tarre Vizsla, einem mandalorianischen Jedi (um 1050 VSY). Wie sie leben und kämpfen, steht in [[Mandalorianer (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|
@@ -25,7 +25,6 @@ Eine Kultur, keine Spezies: verbunden durch Kodex, Sprache (Mando’a) und Clans
 ## In den Klonkriegen
 - Seit einem Bürgerkrieg um 42 VSY gespalten in Pazifisten ([[Neue Mandalorianer]]) und Traditionalisten ([[Todeswache]]).
 - Jango Fett ist die genetische Vorlage der Klonkrieger.
-- Der Darksaber stammt von Tarre Vizsla, einem mandalorianischen Jedi (um 1050 VSY).
 
 ## Quellen
 - [Wookieepedia: Mandalorian](https://starwars.fandom.com/wiki/Mandalorian)

@@ -6,6 +6,7 @@ aliases:
   - "Nashtah"
 fraktion:
   - "[[Kopfgeldjäger]]"
+heimat: "Nar Shaddaa"
 gruppe: "Kopfgeldjäger"
 spezies: "Palliduvanerin"
 status: "überlebt den Krieg"
@@ -20,6 +21,7 @@ tags:
 > **Spezies:** Palliduvanerin  
 > **Rolle:** Kopfgeldjägerin und Attentäterin  
 > **Zugehörigkeit:** [[Kopfgeldjäger]]  
+> **Heimat:** Nar Shaddaa  
 > **Geboren:** 51 VSY  
 > **Größe:** 1,83 m  
 > **Schüler:** [[Boba Fett]]

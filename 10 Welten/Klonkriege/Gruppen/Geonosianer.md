@@ -18,12 +18,12 @@ Rund 1,7 m groß, leben in turmartigen Stöcken mit einem Schwarmbewusstsein. Me
 | Art | geflügelte, insektenartige Spezies |
 | Führung | Erzherzog Poggle der Geringere; Königin Karina |
 | Sitz | [[Geonosis]] |
+| Schiffe | [[Nantex-Klasse]] |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen
 - Bauen Kampfdroiden und verteidigen ihren Planeten mehrfach.
 - Entwerfen den [[Todesstern (Klonkriege)|Todesstern]].
-- Jäger: [[Nantex-Klasse]].
 
 ## Quellen
 - [Wookieepedia: Geonosian](https://starwars.fandom.com/wiki/Geonosian)

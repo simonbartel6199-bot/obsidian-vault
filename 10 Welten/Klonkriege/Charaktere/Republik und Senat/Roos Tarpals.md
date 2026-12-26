@@ -26,13 +26,13 @@ tags:
 > **Größe:** 2,24 m
 
 ## Aussehen
-Sehr groß, violett-weiße Haut, orangefarbene Augen auf Stielen, lange Barteln an der Schnauze.
+Sehr groß, violett-weiße Haut, orangefarbene Augen auf Stielen, lange Barteln an der Schnauze, raue Stimme.
 
 ## Kleidung und Ausrüstung
 - **Kleidung:** Lederrüstung mit wulstigen Kanten an Brust und Schultern, lange Armschützer.
 
 ## Persönlichkeit
-Raue Stimme, treu und opferbereit.
+Treu und opferbereit.
 
 ## Fähigkeiten und Kampfstil
 Guter Truppenführer.

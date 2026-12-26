@@ -19,12 +19,12 @@ Blasse, bläuliche Haut und farblose Augen. Berühmt für ihre hoch entwickelte 
 | Art | menschenähnliche Spezies |
 | Führung | im Senat bis zu seinem Tod Mee Deechi |
 | Sitz | [[Umbara]] |
+| Schiffe | [[Zenuas 33]] |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen
 - Nach dem Mord an Deechi schließt sich Umbara den Separatisten an.
-- Ihre Miliz kämpft in der Schlacht von Umbara gegen die Republik.
-- Jäger: [[Zenuas 33]].
+- **20 VSY:** Ihre Miliz kämpft in der Schlacht von [[Umbara]] gegen die Republik und verliert.
 
 ## Quellen
 - [Wookieepedia: Umbaran](https://starwars.fandom.com/wiki/Umbaran)

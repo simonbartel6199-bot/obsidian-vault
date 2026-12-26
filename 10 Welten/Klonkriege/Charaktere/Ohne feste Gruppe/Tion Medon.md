@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 gruppe: "Ohne feste Gruppe"
 spezies: "Pau’aner"
 heimat: "[[Utapau]]"
@@ -25,6 +26,9 @@ Sehr groß, hager und knochig, graue zerfurchte Haut, spitze Zähne. Die Haut um
 ## Kleidung und Ausrüstung
 - **Kleidung:** Bodenlange purpurrote Robe. Ein breiter Gürtel stützt seinen schmalen Körper.
 - **Ausrüstung:** Gehstock der Hafenmeister.
+
+## Persönlichkeit
+Gastfreundlich, umsichtig und mutig. Mag Dunkelheit lieber als Sonnenlicht.
 
 ## Hintergrund
 Wird mit seinem Volk von den Separatisten als Geisel gehalten. Empfängt Obi-Wan nach außen ahnungslos und flüstert ihm zu, dass Grievous mit seiner Armee auf der zehnten Ebene sitzt.

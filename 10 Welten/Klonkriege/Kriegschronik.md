@@ -71,7 +71,7 @@ Das Jahr der großen Feldzüge. Maul kehrt zurück und verfolgt eigene Pläne.
 - **Bürgerkrieg von Onderon:** Jedi bilden die Rebellen auf [[Onderon]] aus, König Rash wird gestürzt. Steela Gerrera fällt.
 - **Prüfung auf Ilum:** Jünglinge holen auf [[Ilum (Fakten)|Ilum]] ihre Kyberkristalle. Auf dem Rückweg überfallen Piraten ihr Schiff.
 - **Überfall auf Florrum:** Grievous zerstört das Lager der [[Ohnaka-Bande]] auf [[Florrum]]. Ahsoka, die Jünglinge und Hondo fliehen gemeinsam.
-- **Einsatz des D-Trupps:** Droiden unter Colonel Gascon stehlen ein Entschlüsselungsgerät, stranden auf [[Abafar]] und retten eine Konferenz der Republik auf der [[Valor-Station]].
+- **Einsatz der D-Squad:** Droiden unter Colonel Gascon stehlen ein Entschlüsselungsgerät, stranden auf [[Abafar]] und retten eine Konferenz der Republik auf der [[Valor-Station]].
 
 ## 19 VSY
 Der Krieg wird härter und endet mit dem Untergang der Republik und der Jedi.

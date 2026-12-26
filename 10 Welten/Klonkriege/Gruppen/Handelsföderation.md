@@ -11,7 +11,7 @@ tags:
 ---
 # Handelsföderation
 
-Wird von Neimoidianern geführt und hat eine eigene Armee und einen Sitz im Senat. Mehr zur Lebensweise und Bewaffnung steht in [[Handelsföderation (Fakten)]].
+Wird von Neimoidianern geführt und hat eine eigene Armee und einen Sitz im Senat. Ihre Invasion von [[Naboo (Fakten)|Naboo]] scheitert 32 VSY. Mehr zur Lebensweise und Bewaffnung steht in [[Handelsföderation (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|
@@ -20,12 +20,11 @@ Wird von Neimoidianern geführt und hat eine eigene Armee und einen Sitz im Sena
 | Sitz | [[Cato Neimoidia]] |
 | Gegründet | um 232 VSY |
 | Ende | nach dem Krieg verstaatlicht |
+| Schiffe | [[Lucrehulk-Klasse]], [[Geierdroide]] |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen
-- 32 VSY scheitert die Invasion von [[Naboo (Fakten)|Naboo]].
 - Blockiert 21 VSY [[Pantora]].
-- Schiffe: [[Lucrehulk-Klasse]], [[Geierdroide]].
 
 ## Quellen
 - [Wookieepedia: Trade Federation](https://starwars.fandom.com/wiki/Trade_Federation)

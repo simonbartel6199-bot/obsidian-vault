@@ -28,5 +28,8 @@ Schwebendes Volk, das Strom erzeugen kann.
 ## Wie sie leben
 - Manche sprechen nur ihre eigene Sprache und kein Basic.
 
+## In den Klonkriegen
+- Ein Parwaner ist an der versuchten Entführung des Kanzlers auf [[Naboo (Fakten)|Naboo]] beteiligt.
+
 ## Quellen
 - [Wookieepedia: Parwan](https://starwars.fandom.com/wiki/Parwan)

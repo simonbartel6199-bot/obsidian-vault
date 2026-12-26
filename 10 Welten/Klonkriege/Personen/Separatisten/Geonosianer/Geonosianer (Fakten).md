@@ -32,6 +32,7 @@ Geflügeltes Insektenvolk und wichtigste Waffenschmiede der Separatisten. Diese 
 - An Meckgin feiern sie den Fleiß.
 
 ## Besonderheiten
+- **Körper:** insektenartig und rund 1,7 m groß. Krieger können fliegen und haben einen harten Panzer.
 - **Verständigung:** Sie geben mit ihren zwei Paar Mundwerkzeugen auch Signale. Zweimal Klicken heißt „Arbeite härter“.
 - **Gehirnwürmer:** Eine Königin kann damit andere Wesen steuern.
 - **Gedankentricks:** wirken bei ihnen kaum.
@@ -50,7 +51,6 @@ Geflügeltes Insektenvolk und wichtigste Waffenschmiede der Separatisten. Diese 
 ## Bewaffnung
 - **Schallblaster:** betäubt oder bricht Knochen. Ein Lichtschwert kann den Schuss nicht ablenken.
 - **Piken:** Machtpiken der Krieger und Elektropiken in der Arena.
-- **Körper:** Krieger können fliegen und haben einen harten Panzer.
 - **Jäger:** [[Nantex-Klasse]].
 
 ## Quellen

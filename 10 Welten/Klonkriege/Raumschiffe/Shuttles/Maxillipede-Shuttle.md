@@ -22,6 +22,7 @@ tags:
 | Hersteller | Haor Chall Engineering |
 | Typ | Transportshuttle |
 | Länge | 14,4 m |
+| Geschwindigkeit | 880 km/h |
 | Hyperantrieb | Klasse 1 |
 | Bewaffnung | 3 Laserkanonen |
 

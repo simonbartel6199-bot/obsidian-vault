@@ -33,6 +33,7 @@ Vulkanwelt. Die Techno-Union baut in der Lava Mineralien ab. Auch die [[Schwarze
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Techno-Union]] |
 
 ## In den Klonkriegen
+- **21 VSY:** Cad Bane bringt entführte machtempfängliche Kinder hierher. Anakin und Ahsoka retten sie.
 - Produziert Kampfdroiden für die Separatisten.
 - **Mission nach Mustafar (19 VSY):** Letzte Zuflucht des Rates der Separatisten. Darth Vader tötet ihn, damit ist der Krieg praktisch vorbei.
 

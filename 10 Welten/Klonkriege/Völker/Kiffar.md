@@ -23,5 +23,8 @@ Menschenähnliches Volk mit Clan-Zeichen im Gesicht.
 ## Wie sie leben
 - Die Tätowierung im Gesicht zeigt, zu welchem Clan jemand gehört.
 
+## In den Klonkriegen
+- Ein Kiffar arbeitet für den [[Jedi-Orden]] als Spurensucher in der Unterwelt.
+
 ## Quellen
 - [Wookieepedia: Kiffar](https://starwars.fandom.com/wiki/Kiffar)

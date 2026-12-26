@@ -25,10 +25,12 @@ Schwefelige Wüstenwelt und Stützpunkt der Piraten von Hondo Ohnaka.
 | Monde | 1 |
 | Klima | heiß, trocken |
 | Gelände | Schwefelwüsten, Geysire |
+| Einheimische / Bewohner | [[Weequay]], [[Nikto]], [[Bith]] und [[Jawas]] |
 | Zugehörigkeit im Krieg | [[Ohnaka-Bande]] |
 
 ## In den Klonkriegen
-- Zeitweise von den Separatisten unter Grievous besetzt; Piraten und Jedi vertreiben sie.
+- **21 VSY:** Die Piraten halten hier Count Dooku, Obi-Wan und Anakin gefangen.
+- **20 VSY:** Grievous zerstört das Lager. Ahsoka, die Jünglinge und die Piraten fliehen gemeinsam.
 - **Gefecht auf Florrum (19 VSY):** Maul und Savage Opress wollen die Bande übernehmen. Die Jedi Adi Gallia stirbt.
 
 ## Quellen

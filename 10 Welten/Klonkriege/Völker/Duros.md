@@ -24,5 +24,8 @@ tags:
 - Grünes Blut und ein Mund ohne Lippen.
 - Bei großer Anstrengung sondern sie ein übel riechendes Öl ab.
 
+## In den Klonkriegen
+- Der gefragteste Kopfgeldjäger des Krieges ist ein Duros.
+
 ## Quellen
 - [Wookieepedia: Duros](https://starwars.fandom.com/wiki/Duros)

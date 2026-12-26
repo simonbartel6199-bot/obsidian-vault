@@ -4,6 +4,8 @@ dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases:
   - "Prinz Lee-Char"
+fraktion:
+  - "[[Galaktische Republik]]"
 gruppe: "Ohne feste Gruppe"
 spezies: "Mon Calamari"
 heimat: "[[Mon Cala]]"
@@ -18,6 +20,7 @@ tags:
 > [!info] Steckbrief
 > **Spezies:** Mon Calamari  
 > **Rolle:** Prinz, dann König von Mon Cala  
+> **Zugehörigkeit:** [[Galaktische Republik]]  
 > **Heimat:** [[Mon Cala]]  
 > **Größe:** 1,70 m
 
@@ -30,6 +33,9 @@ Goldgelbe Haut mit orangefarbenen Flecken, blaue Augen. Die Barteln am Kinn sind
 
 ## Persönlichkeit
 Zuerst ängstlich und unsicher, dann mutig.
+
+## Fähigkeiten und Kampfstil
+Kämpft mit und ohne Waffe. Wächst in der Schlacht zum Anführer.
 
 ## Hintergrund
 Verliert seinen Vater durch ein Attentat. Führt sein Volk in der Schlacht von [[Mon Cala]], tötet Riff Tamson und wird zum König gekrönt.

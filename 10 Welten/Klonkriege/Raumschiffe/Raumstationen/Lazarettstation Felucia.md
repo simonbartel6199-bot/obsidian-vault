@@ -21,6 +21,7 @@ Station der [[Haven-Klasse]] für die 12. Sektorarmee.
 |---|---|
 | Seite | [[Galaktische Republik]] |
 | Ort | Umlaufbahn von [[Felucia]] |
+| Besatzung | Klonkrieger |
 | Hersteller | VenteX Construction Yards |
 | Typ | Lazarettstation (Haven-Klasse) |
 | Durchmesser | 651,84 m |

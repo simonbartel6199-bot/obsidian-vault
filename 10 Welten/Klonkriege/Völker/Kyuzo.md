@@ -29,5 +29,8 @@ Drahtiges Kriegervolk von einer Welt mit hoher Schwerkraft.
 - Kampforden, die Clovocs, sorgen in ihren Gebieten für Ordnung.
 - Als Söldner, Ordnungshüter und Kopfgeldjäger sind sie gefragt.
 
+## In den Klonkriegen
+- Ein Kyuzo zählt zu den besten [[Kopfgeldjäger|Kopfgeldjägern]] des Krieges.
+
 ## Quellen
 - [Wookieepedia: Kyuzo](https://starwars.fandom.com/wiki/Kyuzo)

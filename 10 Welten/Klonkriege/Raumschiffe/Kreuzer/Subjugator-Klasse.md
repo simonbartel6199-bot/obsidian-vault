@@ -22,6 +22,7 @@ Möglicherweise das größte Kriegsschiff der Klonkriege. Seine Ionenkanonen leg
 | Typ | schwerer Kreuzer, Schlachtschiff |
 | Länge | 4.845 m |
 | Antrieb | 16 Sublichttriebwerke |
+| Geschwindigkeit | 1.050 km/h |
 | Hyperantrieb | Klasse 2, Reserve Klasse 12 |
 | Bewaffnung | 2 Mega-Ionenkanonen, 500 Doppel-Turbolaser, weitere Turbolaserbatterien, Flak, 400 Punktabwehrlaser |
 | Besatzung | 23.350 |

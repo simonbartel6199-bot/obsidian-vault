@@ -23,5 +23,8 @@ Reptilienartiges Volk mit langen Gliedern und Rüsselmund.
 - Der Rüssel ist rund 30 cm lang. Darunter liegt ein zweiter Mund mit einziehbaren Stoßzähnen.
 - Gefleckte Haut.
 
+## In den Klonkriegen
+- Eine Pa’lowick ist eine bekannte Sängerin und spioniert heimlich für die [[Hutten]].
+
 ## Quellen
 - [Wookieepedia: Pa'lowick](https://starwars.fandom.com/wiki/Pa'lowick)

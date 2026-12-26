@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Republik und Senat]]"
 gruppe: "Republik und Senat"

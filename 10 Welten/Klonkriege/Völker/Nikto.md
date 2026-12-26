@@ -26,5 +26,8 @@ Volk mit mehreren Unterarten, das seit Jahrhunderten den Hutten dient.
 ## Wie sie leben
 - Viele arbeiten als Schläger und Wachen der [[Hutten]].
 
+## In den Klonkriegen
+- Nikto dienen den [[Hutten]] als Vollstrecker, andere gehören zur [[Ohnaka-Bande]].
+
 ## Quellen
 - [Wookieepedia: Nikto](https://starwars.fandom.com/wiki/Nikto)

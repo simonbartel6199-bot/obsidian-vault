@@ -21,7 +21,6 @@ Großes, behaartes Waldvolk und einer der treuesten Verbündeten der Republik. D
 
 ## Wo sie leben
 - **[[Kashyyyk (Fakten)|Kashyyyk]]:** zwischen gewaltigen Wroshyr-Bäumen. Rund 56 Millionen Wookiees leben hier, die Hauptstadt ist Kachirho.
-- **Kälte macht ihnen nichts aus:** Auf Eiswelten wie [[Ilum (Fakten)|Ilum]] brauchen sie keine Schutzkleidung.
 
 ## Wie sie leben
 - **Mit den Bäumen:** Die Wroshyr-Bäume gelten als die wahren Besitzer des Landes. Vor jeder Schlacht legen Wookiees die Stirn an ihr Holz und bitten um Rat.
@@ -37,6 +36,7 @@ Großes, behaartes Waldvolk und einer der treuesten Verbündeten der Republik. D
 - **Körper:** bis knapp drei Meter groß, sehr stark, mit wasserabweisendem Fell in Braun, Schwarz, Grau oder Weiß.
 - **Alter:** im Schnitt etwa 400 Jahre.
 - **Krallen:** ausfahrbar und nur zum Klettern da. Wer sie im Kampf benutzt, verletzt den Ehrenkodex.
+- **Kälte:** Auf Eiswelten wie [[Ilum (Fakten)|Ilum]] brauchen sie keine Schutzkleidung.
 - **Zorn:** Sie sind klug und gutmütig, geraten gereizt aber in rasende Wut.
 - **Schlacht von Kashyyyk (19 VSY):** Weil sich hier wichtige Hyperraumrouten treffen, greifen die Separatisten den Planeten an. Die Wookiees verteidigen ihn mit der Republik.
 

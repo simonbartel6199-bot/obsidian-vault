@@ -24,6 +24,7 @@ Sehr robuster Frachter. Das [[Zygerrianisches Sklavenimperium|Sklavenimperium]] 
 | Länge | 52,3 m |
 | Breite | 42,33 m |
 | Höhe | 16,44 m |
+| Geschwindigkeit | 900 km/h |
 | Hyperantrieb | Klasse 1 |
 | Bewaffnung | 1 mittlere Zwillings-Laserkanone, 1 Enterhakenturm |
 | Besatzung | bis zu 10 |

@@ -24,6 +24,7 @@ Eiswelt mit dem Haupttresor und Sitz des Bankenclans.
 | Sonnen | 1 |
 | Klima | eisig |
 | Gelände | Berge, Hügel |
+| Einheimische / Bewohner | [[Menschen]] und [[Muuns]] |
 | Zugehörigkeit im Krieg | [[Intergalaktischer Bankenclan]] |
 
 ## In den Klonkriegen

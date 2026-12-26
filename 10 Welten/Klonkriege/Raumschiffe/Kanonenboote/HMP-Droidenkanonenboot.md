@@ -26,6 +26,7 @@ Unbemannte, schwer bewaffnete Antwort der Separatisten auf das [[LAAT-i]]. HMP s
 | Breite | 11 m |
 | Höhe | 3,1 m |
 | Antrieb | Ionentriebwerke |
+| Geschwindigkeit | 100 km/h |
 | Bewaffnung | 7 Laserkanonen, 14 Raketenplätze, dazu Bomben und Torpedos |
 | Besatzung | Droidengehirn |
 | Passagiere | 12 Kampfdroiden |

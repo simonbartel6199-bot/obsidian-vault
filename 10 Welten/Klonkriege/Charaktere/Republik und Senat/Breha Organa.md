@@ -29,6 +29,12 @@ Gebräunte Haut, braune Augen, schwarzes Haar.
 ## Kleidung und Ausrüstung
 - **Kleidung:** Lange Gewänder, darunter eines in Blau und Bronze mit geschlitzten Ärmeln, dazu ein blaues Tuch und goldener Stoff im Haar. Privat schlichte Samtroben und offenes Haar.
 
+## Persönlichkeit
+Klug, gütig und gerecht, bei ihrem Volk beliebt. Bildung ist ihr sehr wichtig.
+
+## Fähigkeiten und Kampfstil
+Diplomatie und Buchführung. Beherrscht mehrere Arten des Nahkampfs, wovon kaum jemand weiß.
+
 ## Hintergrund
 Regiert [[Alderaan]] durch den ganzen Krieg. Nimmt danach mit Bail die neugeborene Leia als Tochter auf.
 

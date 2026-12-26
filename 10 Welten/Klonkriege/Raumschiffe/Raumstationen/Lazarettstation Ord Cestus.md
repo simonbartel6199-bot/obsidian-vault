@@ -21,6 +21,7 @@ Station der [[Haven-Klasse]] unter dem Befehl von Jedi-Meister Kit Fisto.
 |---|---|
 | Seite | [[Galaktische Republik]] |
 | Ort | Umlaufbahn von Ord Cestus |
+| Besatzung | Klonärzte und Klonkrieger |
 | Typ | Lazarettstation (Haven-Klasse) |
 | Durchmesser | 651,84 m |
 

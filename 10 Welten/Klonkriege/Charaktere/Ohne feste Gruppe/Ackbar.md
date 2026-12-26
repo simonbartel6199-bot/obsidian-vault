@@ -5,6 +5,8 @@ welt: "[[Klonkriege]]"
 aliases:
   - "Gial Ackbar"
   - "Captain Ackbar"
+fraktion:
+  - "[[Galaktische Republik]]"
 gruppe: "Ohne feste Gruppe"
 spezies: "Mon Calamari"
 heimat: "[[Mon Cala]]"
@@ -19,6 +21,7 @@ tags:
 > [!info] Steckbrief
 > **Spezies:** Mon Calamari  
 > **Rolle:** Hauptmann der Mon-Calamari-Garde  
+> **Zugehörigkeit:** [[Galaktische Republik]]  
 > **Heimat:** [[Mon Cala]]  
 > **Größe:** 1,80 m
 

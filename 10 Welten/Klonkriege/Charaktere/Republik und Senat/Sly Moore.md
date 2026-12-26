@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Republik und Senat]]"
 gruppe: "Republik und Senat"
@@ -30,6 +31,9 @@ Kahl, blasse Haut, weiße Augen.
 
 ## Persönlichkeit
 Schweigsam und dem Kanzler blind ergeben.
+
+## Fähigkeiten und Kampfstil
+Spürt die Macht. Entlockt politischen Gegnern ihre Geheimnisse.
 
 ## Hintergrund
 Weicht dem Kanzler kaum von der Seite.

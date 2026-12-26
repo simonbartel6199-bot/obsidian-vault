@@ -33,6 +33,8 @@ Hauptwelt der Galaktischen Republik und Sitz des Senats. Die ganze Oberfläche i
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
 ## In den Klonkriegen
+- **21 VSY:** Die Zillo-Bestie bricht aus, Cad Bane nimmt Senatoren als Geiseln, und ein Anschlag legt die Stromversorgung lahm.
+- **19 VSY:** Bombenanschlag auf den Jedi-Tempel.
 - **Schlacht von Coruscant (19 VSY):** Die Separatisten greifen die Hauptstadt an. Kanzler Palpatine wird gerettet, Count Dooku stirbt, General Grievous entkommt. Sieg der Republik.
 
 ## Quellen

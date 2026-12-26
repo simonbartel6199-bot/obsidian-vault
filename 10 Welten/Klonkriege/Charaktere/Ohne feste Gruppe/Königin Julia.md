@@ -27,6 +27,9 @@ Schlank und sehr groß, gelbe Haut, langer Hals, blaue Augen. Rotes, hoch aufget
 ## Kleidung und Ausrüstung
 - **Kleidung:** Graues, bauchfreies Oberteil mit goldenen Ornamenten, durchscheinendes Tuch über der Schulter. Goldenes Diadem mit Flügeln und viele Armreife.
 
+## Persönlichkeit
+Stolz und den Jedi gegenüber misstrauisch. Weist sogar Mace Windu zurecht.
+
 ## Fähigkeiten und Kampfstil
 Machtempfänglich, erfahrene Diplomatin.
 

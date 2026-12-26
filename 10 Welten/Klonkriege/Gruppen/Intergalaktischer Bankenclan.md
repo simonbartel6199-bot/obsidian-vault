@@ -21,12 +21,12 @@ Einer der mächtigsten Konzerne der Galaxis. Mehr zur Lebensweise und Bewaffnung
 | Art | Bankenkonzern |
 | Führung | die Kern-Fünf; kurz Rush Clovis |
 | Sitz | Haupttresor auf [[Scipio]] |
+| Schiffe | [[Munificent-Klasse]] |
 | Seite im Krieg | Geschäfte mit beiden Seiten |
 
 ## In den Klonkriegen
 - Finanziert Kampfdroiden der Separatisten.
 - **19 VSY:** Nach der Krise um Rush Clovis geht die Kontrolle an das Büro des Kanzlers.
-- Schiff: [[Munificent-Klasse]].
 
 ## Quellen
 - [Wookieepedia: InterGalactic Banking Clan](https://starwars.fandom.com/wiki/InterGalactic_Banking_Clan)

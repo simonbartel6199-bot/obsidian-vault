@@ -25,6 +25,7 @@ Zum Kriegsschiff umgebauter Ringfrachter der [[Handelsföderation]].
 | Breite | 3.009 m |
 | Höhe | 1.028,8 m |
 | Antrieb | 3 Proton 2, 12 Proton 12 |
+| Geschwindigkeit | 500 km/h |
 | Hyperantrieb | Klasse 2, Reserve Klasse 10 |
 | Bewaffnung | im Krieg 51 Turbolaser, 520 Angriffslaser, 185 Vierfach-Punktabwehrlaser |
 | Besatzung | 203.060 (fast nur Droiden) |

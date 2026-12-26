@@ -22,6 +22,7 @@ Untertassenförmiges Shuttle der [[Ohnaka-Bande]].
 | Hersteller | Surronian Engineering |
 | Typ | Angriffsshuttle |
 | Länge | 22,6 m |
+| Geschwindigkeit | 1.175 km/h |
 | Hyperantrieb | Klasse 2 |
 | Bewaffnung | 2 Laserkanonen, 2 Torpedowerfer |
 

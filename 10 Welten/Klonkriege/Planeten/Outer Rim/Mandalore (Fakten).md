@@ -33,6 +33,8 @@ Lange Kriege haben den Planeten unbewohnbar gemacht, deshalb lebt man in Kuppels
 | Zugehörigkeit im Krieg | [[Neue Mandalorianer]], dann [[Schattenkollektiv]] |
 
 ## In den Klonkriegen
+- **21 VSY:** Obi-Wan und Satine decken die Verschwörung der [[Todeswache]] auf. Premierminister Almec kommt wegen des Schwarzmarkts ins Gefängnis.
+- **20 VSY:** Friedensverhandlungen zwischen Republik und Separatisten scheitern.
 - **Übernahme von Mandalore (19 VSY):** [[Todeswache]] und [[Schattenkollektiv]] stürzen Satines Regierung. Maul tötet Pre Vizsla und übernimmt die Macht.
 - **Belagerung von Mandalore (19 VSY):** Ahsoka Tano, Captain Rex und Bo-Katan Kryze besiegen das Schattenkollektiv. Maul wird gefangen, Bo-Katan wird Regentin.
 

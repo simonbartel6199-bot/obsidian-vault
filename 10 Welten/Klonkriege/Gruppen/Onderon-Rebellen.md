@@ -18,12 +18,13 @@ Kämpfen gegen König Sanjay Rash und die Separatisten.
 | Art | Widerstandsbewegung |
 | Führung | Steela und Saw Gerrera |
 | Sitz | [[Onderon]] |
-| Gegründet | im Krieg |
+| Gegründet | 22 VSY |
 | Seite im Krieg | Republik (inoffiziell) |
 
 ## In den Klonkriegen
 - Werden heimlich von den Jedi unterstützt.
 - Setzen König Ramsis Dendup wieder ein.
+- **20 VSY:** Anakin, Obi-Wan, Ahsoka und Rex bilden sie aus. Steela Gerrera fällt in der letzten Schlacht.
 
 ## Quellen
 - [Wookieepedia: Onderon rebels](https://starwars.fandom.com/wiki/Onderon_rebels)

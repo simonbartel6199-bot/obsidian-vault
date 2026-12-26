@@ -18,12 +18,13 @@ Umfasst Agrarfirmen, Händler, Dienstleister und die Bergbaugilde. Wird von den 
 | Art | Handelskonzern |
 | Führung | Präsidentin Shu Mai |
 | Sitz | [[Felucia]] |
+| Schiffe | [[Recusant-Klasse]], [[Diamond-Klasse]] |
 | Seite im Krieg | Separatisten |
 
 ## In den Klonkriegen
+- Ihre Kreuzer kämpfen 22 VSY bei der Ersten Schlacht von [[Geonosis]].
 - Unterstützt die Separatisten verdeckt.
 - Shu Mai stirbt auf [[Mustafar (Fakten)|Mustafar]].
-- Schiffe: [[Recusant-Klasse]], [[Diamond-Klasse]].
 
 ## Quellen
 - [Wookieepedia: Commerce Guild](https://starwars.fandom.com/wiki/Commerce_Guild)

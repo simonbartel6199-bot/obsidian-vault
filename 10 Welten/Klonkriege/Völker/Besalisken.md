@@ -26,5 +26,8 @@ Kräftiges Volk mit vier Armen und aufblasbarem Kehlsack.
 ## Wie sie leben
 - Sie gelten als fleißig und arbeitsam.
 
+## In den Klonkriegen
+- Ein Besalisk führt als Jedi-General Klone in den Kampf und verrät sie auf [[Umbara]]. Ein anderer betreibt auf [[Coruscant (Fakten)|Coruscant]] ein beliebtes Lokal.
+
 ## Quellen
 - [Wookieepedia: Besalisk](https://starwars.fandom.com/wiki/Besalisk)

@@ -23,10 +23,12 @@ Unbewaffnetes Diplomatenschiff, bekannt für seine rote Farbe. Im Krieg zur [[Ch
 | Typ | diplomatischer leichter Kreuzer |
 | Länge | 115 m |
 | Antrieb | 3 Triebwerke Dyne 577 |
+| Geschwindigkeit | 900 km/h |
 | Hyperantrieb | Klasse 2, Reserve Klasse 14 |
 | Bewaffnung | in der Grundform keine |
 | Besatzung | 9 |
 | Passagiere | bis 24 |
+| Beladung und Vorräte | Vorräte für 1 Jahr |
 | Preis | 3.000.000 Credits |
 
 ## Einsatz

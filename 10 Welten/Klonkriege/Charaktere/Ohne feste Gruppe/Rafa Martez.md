@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 gruppe: "Ohne feste Gruppe"
 spezies: "Mensch"
 heimat: "[[Coruscant (Fakten)|Coruscant]]"
@@ -27,6 +28,9 @@ Gebräunte Haut, braune Augen. Braunes, gewelltes Haar, rechts lang, links rasie
 
 ## Persönlichkeit
 Geschäftstüchtig und trickreich, sorgt aber für ihre Schwester.
+
+## Fähigkeiten und Kampfstil
+Verhandelt geschickt und repariert gut. Kann schießen und sich auch ohne Waffe wehren.
 
 ## Hintergrund
 Verlor ihre Eltern bei der Jagd auf den entflohenen [[Ziro]]. Lässt sich auf eine Lieferung Spice für die Pykes ein und gerät mit Trace und Ahsoka in Gefangenschaft.

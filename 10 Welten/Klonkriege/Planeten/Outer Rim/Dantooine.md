@@ -28,6 +28,7 @@ Ländliche Welt, überwiegend Grasland.
 | Durchmesser | 9.830 km |
 | Klima | gemäßigt |
 | Gelände | Grasland, Wälder, Seen, Flüsse |
+| Einheimische / Bewohner | [[Menschen]], vor allem Bauern |
 | Zugehörigkeit im Krieg | [[Galaktische Republik]] |
 
 ## In den Klonkriegen

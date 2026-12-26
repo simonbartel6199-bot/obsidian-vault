@@ -29,5 +29,8 @@ Volk, das außerhalb seiner Heimat nur mit Maske überlebt.
 - Sie leben in Clans. Jeder Clan verziert seine Masken mit einem eigenen Muster.
 - Ihr Gruß lautet „Koh-to-yah!“.
 
+## In den Klonkriegen
+- Ein Kel Dor sitzt im Hohen Rat des [[Jedi-Orden|Jedi-Ordens]] und führt als General Klontruppen.
+
 ## Quellen
 - [Wookieepedia: Kel Dor](https://starwars.fandom.com/wiki/Kel_Dor)

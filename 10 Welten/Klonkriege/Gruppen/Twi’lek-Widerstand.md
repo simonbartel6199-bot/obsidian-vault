@@ -18,7 +18,7 @@ Freiheitskämpfer gegen die Besetzung von Ryloth.
 | Art | Widerstandsbewegung |
 | Führung | Cham Syndulla |
 | Sitz | [[Ryloth]] |
-| Gegründet | im Krieg |
+| Gegründet | um 22 VSY |
 | Seite im Krieg | Republik |
 
 ## In den Klonkriegen

@@ -20,10 +20,10 @@ Maul vereint die Unterwelt, um sich an Darth Sidious zu rächen.
 | Sitz | Sundari, [[Mandalore (Fakten)]] |
 | Gegründet | im Krieg, von Maul |
 | Ende | 19 VSY |
+| Mitglieder | [[Todeswache]], [[Schwarze Sonne]], [[Pyke-Syndikat]], [[Nachtbrüder]], Crimson Dawn, kurz auch die [[Hutten]] |
 | Seite im Krieg | gegen beide Seiten |
 
 ## In den Klonkriegen
-- Mitglieder: [[Todeswache]], [[Schwarze Sonne]], [[Pyke-Syndikat]], [[Nachtbrüder]], Crimson Dawn, kurz auch die [[Hutten]].
 - **19 VSY:** Erobert Mandalore und verliert es in der Belagerung wieder.
 
 ## Quellen

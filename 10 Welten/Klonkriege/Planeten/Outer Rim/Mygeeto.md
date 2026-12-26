@@ -30,6 +30,7 @@ Eisige Kristallwelt und Hochburg des Bankenclans.
 | Zugehörigkeit im Krieg | [[Separatisten]], [[Intergalaktischer Bankenclan]] |
 
 ## In den Klonkriegen
+- Ein Teil der Lurmen flieht vor dem Krieg nach [[Maridun]].
 - **19 VSY:** Während der Belagerungen im Outer Rim greift die Republik unter Ki-Adi-Mundi an. Bei der Order 66 erschießen ihn seine eigenen Klone.
 
 ## Quellen

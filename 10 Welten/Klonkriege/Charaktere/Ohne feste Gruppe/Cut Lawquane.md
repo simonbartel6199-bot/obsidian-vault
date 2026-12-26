@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 gruppe: "Ohne feste Gruppe"
 spezies: "Mensch (Klon)"
 heimat: "[[Kamino]]"
@@ -16,6 +17,7 @@ tags:
 > [!info] Steckbrief
 > **Spezies:** Mensch (Klon)  
 > **Rolle:** Desertierter Klonkrieger, Farmer  
+> **Zugehörigkeit:** früher [[Große Armee der Republik]]  
 > **Heimat:** [[Kamino]]  
 > **Größe:** 1,83 m
 

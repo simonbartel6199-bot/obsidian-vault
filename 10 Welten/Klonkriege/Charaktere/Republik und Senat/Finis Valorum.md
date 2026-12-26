@@ -33,6 +33,9 @@ Weißes Haar, blaue Augen, helle Haut.
 ## Persönlichkeit
 Wohlmeinend, aber der Bürokratie nicht gewachsen.
 
+## Fähigkeiten und Kampfstil
+Durchschaut die Interessengruppen im Senat, kann sie aber selten bremsen.
+
 ## Hintergrund
 Wird 32 VSY abgewählt und durch Palpatine ersetzt. Hilft den Jedi im Krieg, den Tod von Sifo-Dyas aufzuklären, den er einst zu den Pykes geschickt hatte.
 

@@ -15,7 +15,7 @@ tags:
 ---
 # Firespray-31
 
-Ursprünglich ein Wachschiff für den Gefängnismond Oovo IV. Berühmt ist die umgebaute *Slave I* von Jango Fett, später von seinem Sohn Boba.
+Ursprünglich ein Wachschiff für den Gefängnismond Oovo IV. Berühmt ist die umgebaute *Slave I* von Jango Fett, später von seinem Sohn Boba. Die Maße gelten für die *Slave I*, die übrigen Angaben für das Grundmodell.
 
 | Merkmal | Angabe |
 |---|---|
@@ -35,7 +35,6 @@ Ursprünglich ein Wachschiff für den Gefängnismond Oovo IV. Berühmt ist die u
 ## Einsatz
 - **22 VSY:** Jango Fett liefert sich über [[Geonosis]] ein Duell mit Obi-Wan.
 - Nach einem Absturz gehört die *Slave I* kurz Hondo Ohnaka, gegen Kriegsende hat Boba sie zurück.
-- Die Maße gelten für die *Slave I*, die übrigen Angaben für das Grundmodell.
 
 ## Quellen
 - [Wookieepedia: Firespray-31-class patrol and attack craft](https://starwars.fandom.com/wiki/Firespray-31-class_patrol_and_attack_craft)

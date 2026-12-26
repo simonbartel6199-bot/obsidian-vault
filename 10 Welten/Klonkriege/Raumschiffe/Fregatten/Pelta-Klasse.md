@@ -22,6 +22,7 @@ Vielseitige Fregatte. Am bekanntesten ist sie als Lazarettschiff für verwundete
 | Hersteller | Kuat Drive Yards |
 | Typ | Fregatte |
 | Länge | 282 m |
+| Geschwindigkeit | 800 km/h |
 | Hyperantrieb | Klasse 2, Reserve Klasse 16 |
 | Bewaffnung | Punktabwehrlaser; Turbolaser nur nachgerüstet |
 | Besatzung | 900 |

@@ -35,6 +35,9 @@ Gebräunte Haut, schwarzes Haar, braune Augen.
 ## Persönlichkeit
 Gehorcht ohne Fragen.
 
+## Fähigkeiten und Kampfstil
+Geübt im Kampf mit und ohne Waffen, in Taktik und Aufklärung.
+
 ## Hintergrund
 Kämpft auf [[Umbara]]. Begleitet Darth Vader beim Angriff auf den Jedi-Tempel.
 

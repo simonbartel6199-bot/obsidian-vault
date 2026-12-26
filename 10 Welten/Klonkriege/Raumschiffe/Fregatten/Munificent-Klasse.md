@@ -26,6 +26,7 @@ Kampf- und Kommunikationsschiff, ursprünglich für den [[Intergalaktischer Bank
 | Breite | 426 m |
 | Höhe | 243 m |
 | Antrieb | 7 Ionentriebwerke |
+| Geschwindigkeit | 950 km/h |
 | Hyperantrieb | Klasse 1, Reserve Klasse 10 |
 | Bewaffnung | 2 schwere Turbolaser, 2 schwere Ionenkanonen, 26 leichte Zwillings-Turbolaser, 20 leichte Turbolaser, 40 Zwillingslaser |
 | Besatzung | weitgehend automatisch; mindestens 200 Kampfdroiden |

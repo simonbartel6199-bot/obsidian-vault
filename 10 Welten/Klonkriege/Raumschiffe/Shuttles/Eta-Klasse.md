@@ -23,6 +23,7 @@ Elegantes Shuttle für Senat und Botschafter. Im Krieg nutzen es auch die Armee 
 | Typ | Diplomatenshuttle |
 | Länge | 14,2 m |
 | Antrieb | 2 Triebwerke |
+| Geschwindigkeit | 750 km/h |
 | Hyperantrieb | Klasse 2, Reserve Klasse 12 |
 | Bewaffnung | 3 Laserkanonen |
 | Besatzung | 2 Piloten, 1 Schütze |

@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Jedi-Orden]]"
 gruppe: "Jedi"
@@ -32,6 +33,9 @@ Dunkle Haut mit grünlichem Schimmer an Augen, Stirn und Händen, indigoblaue Au
 
 ## Persönlichkeit
 Konzentriert, streng und hilfsbereit.
+
+## Fähigkeiten und Kampfstil
+Gute Schwertkämpferin und noch bessere Heilerin. Geschult in Diplomatie.
 
 ## Hintergrund
 Überlebt die Erste Schlacht von [[Geonosis]]. Übernimmt den Ratssitz ihrer Cousine Adi Gallia. Wird auf [[Saleucami]] bei der Order 66 erschossen.

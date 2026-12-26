@@ -22,5 +22,8 @@ Gehörntes Volk von einem felsigen Mond.
 - Die Haut ist pfirsichfarben bis braun, an der Stirn besonders dick und hart.
 - Große, fleischige Hände.
 
+## In den Klonkriegen
+- Ein Iktotchi sitzt im Hohen Rat des [[Jedi-Orden|Jedi-Ordens]].
+
 ## Quellen
 - [Wookieepedia: Iktotchi](https://starwars.fandom.com/wiki/Iktotchi)

@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 gruppe: "Ohne feste Gruppe"
 spezies: "Mensch"
 heimat: "[[Coruscant (Fakten)|Coruscant]]"
@@ -28,6 +29,9 @@ Gebräunte Haut, braune Augen, glattes schwarzes Haar. Schwarze Tätowierungen i
 
 ## Persönlichkeit
 Radikal überzeugt, dass die Jedi zu Kriegstreibern geworden sind.
+
+## Fähigkeiten und Kampfstil
+Sabotage.
 
 ## Hintergrund
 Ist am Anschlag auf den Jedi-Tempel beteiligt. Dafür gibt sie ihrem Mann heimlich Nano-Droiden ins Essen.

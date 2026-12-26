@@ -5,6 +5,8 @@ welt: "[[Klonkriege]]"
 aliases:
   - "Notluwiski Papanoida"
   - "Baron Papanoida"
+fraktion:
+  - "[[Galaktische Republik]]"
 gruppe: "Ohne feste Gruppe"
 spezies: "Pantoraner"
 heimat: "[[Pantora]]"
@@ -19,6 +21,7 @@ tags:
 > [!info] Steckbrief
 > **Spezies:** Pantoraner  
 > **Rolle:** Vorsitzender von Pantora  
+> **Zugehörigkeit:** [[Galaktische Republik]]  
 > **Heimat:** [[Pantora]]  
 > **Größe:** 1,77 m
 

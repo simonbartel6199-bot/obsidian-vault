@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Jedi-Orden]]"
 gruppe: "Jedi"
@@ -28,6 +29,12 @@ Dünn und gebrechlich, weißes Haar zum ordentlichen Knoten gebunden, blaue Auge
 ## Kleidung und Ausrüstung
 - **Kleidung:** Bräunliche Robe mit aufgestickten Zeichen, darunter schwarze Kleidung.
 - **Ausrüstung:** Lichtschwert mit blauer Klinge, das sie selten benutzt.
+
+## Persönlichkeit
+Stolz auf ihr Archiv und gereizt, wenn jemand seine Vollständigkeit anzweifelt. Zu jungen Jedi höflich und mitfühlend.
+
+## Fähigkeiten und Kampfstil
+Umfassendes Wissen. Beherrscht Telekinese und den Gedankentrick, im Kampf eher schwach.
 
 ## Hintergrund
 Hütet Archiv und Holocrons. Kann den Diebstahl eines Holocrons durch Cad Bane nicht verhindern.

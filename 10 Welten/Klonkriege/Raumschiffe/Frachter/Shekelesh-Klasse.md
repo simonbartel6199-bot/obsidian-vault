@@ -22,6 +22,7 @@ Von der [[Techno-Union]] gebauter Frachter, vor allem als Schiff mooganischer Sc
 | Hersteller | [[Techno-Union]] |
 | Typ | Frachter und Kanonenboot |
 | Höhe | 21,1 m |
+| Geschwindigkeit | 300 km/h |
 | Hyperantrieb | Klasse 1 |
 | Bewaffnung | 2 Zwillings-Laserkanonen |
 

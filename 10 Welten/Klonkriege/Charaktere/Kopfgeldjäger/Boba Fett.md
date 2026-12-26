@@ -23,6 +23,7 @@ tags:
 > **Zugehörigkeit:** [[Kopfgeldjäger]]  
 > **Heimat:** [[Kamino]]  
 > **Geboren:** 32 VSY  
+> **Größe:** 1,35 m (als Kind)  
 > **Lehrmeister:** [[Jango Fett]], [[Aurra Sing]], [[Bossk]]
 
 ## Aussehen

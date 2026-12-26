@@ -31,6 +31,9 @@ Klein, braune Augen, helle Haut mit der Schminke der Königinnen.
 ## Kleidung und Ausrüstung
 - **Kleidung:** Weiß-goldenes Trauerkleid mit violettem Untergewand und dem Wappen des Königshauses. Fächerförmiger Kopfschmuck mit Federn und Trauerperlen.
 
+## Persönlichkeit
+Reinen Herzens und den friedlichen Werten ihrer Welt ganz ergeben.
+
 ## Hintergrund
 Wird mit zwölf Jahren gewählt. Nimmt an Padmés Beerdigung teil.
 

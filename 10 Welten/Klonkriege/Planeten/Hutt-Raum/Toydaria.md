@@ -32,6 +32,7 @@ Feudale Monarchie unter König Katuunko.
 ## In den Klonkriegen
 - **22 VSY:** Der König erlaubt der Republik heimlich, eine Nacht lang Hilfslieferungen für [[Ryloth]] von hier zu starten.
 - **Schlacht von Rugosa (22 VSY):** Beeindruckt von Yoda und seinen Klonen, tritt Toydaria der Republik bei.
+- **20 VSY:** Savage Opress tötet König Katuunko.
 
 ## Quellen
 - [Wookieepedia: Toydaria](https://starwars.fandom.com/wiki/Toydaria)

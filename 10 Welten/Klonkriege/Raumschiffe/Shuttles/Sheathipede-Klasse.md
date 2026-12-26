@@ -23,6 +23,7 @@ Käferförmiges Kurzstreckenshuttle der [[Handelsföderation]]. Es gibt bewaffne
 | Typ | Transportshuttle |
 | Länge | 14,4 m |
 | Antrieb | 2 Triebwerke |
+| Geschwindigkeit | 880 km/h |
 | Hyperantrieb | Klasse 1, Reserve Klasse 10 |
 | Besatzung | Pilot, Kopilot, Funker, Techniker |
 | Passagiere | 8 |

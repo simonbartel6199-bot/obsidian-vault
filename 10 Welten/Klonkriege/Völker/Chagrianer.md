@@ -27,5 +27,8 @@ Großes, gehörntes Volk, das sich im Wasser am wohlsten fühlt.
 ## Wie sie leben
 - Ihre Siedlungen liegen im Gezeitenbereich der Meere und werden regelmäßig überflutet.
 
+## In den Klonkriegen
+- Ein Chagrianer ist Vizekanzler der [[Galaktische Republik|Republik]].
+
 ## Quellen
 - [Wookieepedia: Chagrian](https://starwars.fandom.com/wiki/Chagrian)

@@ -26,5 +26,8 @@ Säugetiervolk von einer Welt mit langen, harten Wintern.
 - Den Winter verbringen sie in unterirdischen Höhlen und widmen sich der Kunst.
 - Manche verlassen die Kälte und werden Kopfgeldjäger.
 
+## In den Klonkriegen
+- Ein Snivvianer wird von [[Trandoshaner|Trandoshanern]] zur Jagd auf ihren Mond verschleppt.
+
 ## Quellen
 - [Wookieepedia: Snivvian](https://starwars.fandom.com/wiki/Snivvian)

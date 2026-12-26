@@ -23,5 +23,8 @@ Hageres, menschenähnliches Volk mit kreideweißer Haut.
 ## Körper und Besonderheiten
 - Mit ihren langen, knochigen Fingern können sie Blut entziehen.
 
+## In den Klonkriegen
+- Eine Palliduvanerin gehört zu den gefürchtetsten [[Kopfgeldjäger|Kopfgeldjägern]].
+
 ## Quellen
 - [Wookieepedia: Palliduvan](https://starwars.fandom.com/wiki/Palliduvan)

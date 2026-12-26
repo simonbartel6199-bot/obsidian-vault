@@ -29,5 +29,8 @@ Friedliches Volk, das über und unter Wasser atmen kann.
 - Sie verehren den „Geist des Ozeans“, der die Natur im Gleichgewicht hält.
 - Mit den Anselmi, die auf derselben Welt leben, liegen sie im Streit.
 
+## In den Klonkriegen
+- Ein Nautolaner sitzt im Hohen Rat des [[Jedi-Orden|Jedi-Ordens]] und kämpft unter anderem auf [[Mon Cala]].
+
 ## Quellen
 - [Wookieepedia: Nautolan](https://starwars.fandom.com/wiki/Nautolan)

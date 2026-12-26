@@ -26,5 +26,8 @@ Kleines, sehr kluges Fischvolk.
 ## Wie sie leben
 - Einfallsreich. Viele arbeiten als Kopfgeldjäger.
 
+## In den Klonkriegen
+- Ein Patrolianer stiehlt auf [[Coruscant (Fakten)|Coruscant]] das Lichtschwert einer Jedi.
+
 ## Quellen
 - [Wookieepedia: Patrolian](https://starwars.fandom.com/wiki/Patrolian)

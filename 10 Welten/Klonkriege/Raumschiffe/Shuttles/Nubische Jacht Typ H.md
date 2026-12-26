@@ -25,6 +25,7 @@ Kleine, unbewaffnete Jacht mit starken Schilden. Der silberne Überzug zeigt, da
 | Breite | 8,1 m |
 | Höhe | 7,1 m |
 | Antrieb | 2 Sublichttriebwerke |
+| Geschwindigkeit | 2.000 km/h |
 | Hyperantrieb | Klasse 0,9 |
 | Bewaffnung | keine |
 | Besatzung | Pilot, Kopilot, 2 Astromechs |

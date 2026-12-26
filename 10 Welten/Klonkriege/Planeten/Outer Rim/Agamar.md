@@ -23,6 +23,7 @@ Karge Felswelt.
 | Rasterfeld | M-5 |
 | Klima | kalt |
 | Gelände | felsig |
+| Einheimische / Bewohner | [[Menschen]] |
 | Zugehörigkeit im Krieg | [[Separatisten]] |
 
 ## In den Klonkriegen

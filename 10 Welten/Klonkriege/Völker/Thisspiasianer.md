@@ -27,5 +27,8 @@ Schlangenartiges Volk mit langem Bart.
 ## Wie sie leben
 - Sie schlafen nur wenige Stunden am Tag. Die eigentliche Erholung bringt eine Trance, die Minuten oder Stunden dauert.
 
+## In den Klonkriegen
+- Ein Thisspiasianer sitzt im Hohen Rat des [[Jedi-Orden|Jedi-Ordens]].
+
 ## Quellen
 - [Wookieepedia: Thisspiasian](https://starwars.fandom.com/wiki/Thisspiasian)

@@ -15,7 +15,7 @@ tags:
 ---
 # LAAT-i
 
-Das Kanonenboot der [[Große Armee der Republik|Klonarmee]]. Es setzt Truppen ab und gibt ihnen aus der Luft Feuerschutz.
+Das Kanonenboot der [[Große Armee der Republik|Klonarmee]]. Es setzt Truppen ab und gibt ihnen aus der Luft Feuerschutz. Es gibt auch eine Variante für den Weltraum.
 
 | Merkmal | Angabe |
 |---|---|
@@ -26,6 +26,7 @@ Das Kanonenboot der [[Große Armee der Republik|Klonarmee]]. Es setzt Truppen ab
 | Breite | 17 oder 28,8 m (Quellen uneinig) |
 | Höhe | 6,1 oder 6,94 m (Quellen uneinig) |
 | Antrieb | Repulsoren, 2 Hecktriebwerke |
+| Geschwindigkeit | 620 km/h |
 | Bewaffnung | 3 Geschütztürme gegen Infanterie, 4 Punktstrahllaser, 8 leichte Raketen, Raketenwerfer auf dem Rücken |
 | Besatzung | 2 Piloten, 1 Kopilot und Bugschütze, bis zu 2 weitere Schützen |
 | Passagiere | 30 Klonkrieger |
@@ -35,7 +36,6 @@ Das Kanonenboot der [[Große Armee der Republik|Klonarmee]]. Es setzt Truppen ab
 ## Einsatz
 - **Erste Schlacht von [[Geonosis]] (22 VSY):** erster Einsatz. Die Kanonenboote holen Padmé Amidala und die Jedi aus der Arena.
 - Danach im ganzen Krieg im Einsatz, zum Beispiel auf [[Teth]], [[Umbara]], [[Utapau]] und [[Kashyyyk (Fakten)|Kashyyyk]].
-- Es gibt auch eine Variante für den Weltraum.
 
 ## Quellen
 - [Wookieepedia: Low Altitude Assault Transport/infantry](https://starwars.fandom.com/wiki/Low_Altitude_Assault_Transport/infantry)

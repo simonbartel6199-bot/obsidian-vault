@@ -25,6 +25,7 @@ Sonderanfertigung für Kanzler Palpatine. Das Shuttle war nie frei zu kaufen.
 | Breite | 29,3 m |
 | Höhe | 18,5 m |
 | Antrieb | 2 Ionentriebwerke |
+| Geschwindigkeit | 2.000 km/h |
 | Hyperantrieb | Klasse 1 |
 | Bewaffnung | 2 Vierfach-Laserkanonen, 1 Heckkanone |
 | Besatzung | 1 Pilot, bis zu 4 weitere |

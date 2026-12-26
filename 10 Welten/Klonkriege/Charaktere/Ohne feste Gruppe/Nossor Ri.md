@@ -2,6 +2,10 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
+fraktion:
+  - "[[Separatisten]]"
+  - "[[Galaktische Republik]]"
 gruppe: "Ohne feste Gruppe"
 spezies: "Quarren"
 heimat: "[[Mon Cala]]"
@@ -16,6 +20,7 @@ tags:
 > [!info] Steckbrief
 > **Spezies:** Quarren  
 > **Rolle:** Häuptling der Quarren  
+> **Zugehörigkeit:** [[Separatisten]], dann [[Galaktische Republik]]  
 > **Heimat:** [[Mon Cala]]  
 > **Größe:** 1,92 m
 

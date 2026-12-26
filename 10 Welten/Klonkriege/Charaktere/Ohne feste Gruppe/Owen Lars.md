@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 gruppe: "Ohne feste Gruppe"
 spezies: "Mensch"
 heimat: "[[Tatooine (Fakten)|Tatooine]]"
@@ -29,6 +30,9 @@ Dunkelbraunes Haar, blaue Augen, helle Haut.
 
 ## Persönlichkeit
 Praktisch, fleißig und streng.
+
+## Fähigkeiten und Kampfstil
+Kennt sich mit Feuchtfarmen und der Wartung von Vaporatoren aus.
 
 ## Hintergrund
 Leiht Anakin 22 VSY sein Bike für die Suche nach dessen Mutter. Betreibt im Krieg die Farm der Familie weiter und nimmt 19 VSY mit Beru den kleinen Luke auf.

@@ -22,6 +22,7 @@ Wird von Republik und Separatisten genutzt.
 | Hersteller | Slayn & Korpil |
 | Typ | Diplomatenshuttle |
 | Länge | 14,6 m |
+| Geschwindigkeit | 875 km/h |
 | Besatzung | 1 |
 | Passagiere | mindestens 5 |
 

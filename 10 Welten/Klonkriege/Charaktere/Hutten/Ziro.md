@@ -26,13 +26,13 @@ tags:
 > **Größe:** 3,90 m lang
 
 ## Aussehen
-Violette Haut mit gelben Tätowierungen, darunter eine Sonne auf dem Bauch. Bemalt sich mit Farbe, die im Dunkeln leuchtet. Grüne Augen.
+Violette Haut mit gelben Tätowierungen, darunter eine Sonne auf dem Bauch. Bemalt sich mit Farbe, die im Dunkeln leuchtet. Grüne Augen, hohe Stimme.
 
 ## Kleidung und Ausrüstung
 - **Kleidung:** Federhut und mehrere Ringe an den Fingern.
 
 ## Persönlichkeit
-Eitel, gierig und feige. Spricht Basic mit hoher Stimme.
+Eitel, gierig und feige.
 
 ## Fähigkeiten und Kampfstil
 Überreden und Einschüchtern. Lässt sich von Droiden bewachen.

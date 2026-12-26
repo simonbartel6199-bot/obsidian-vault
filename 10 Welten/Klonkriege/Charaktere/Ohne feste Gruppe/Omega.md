@@ -2,6 +2,7 @@
 typ: figur
 dokumentart: kanon
 welt: "[[Klonkriege]]"
+aliases: []
 fraktion:
   - "[[Klonkrieger]]"
 gruppe: "Ohne feste Gruppe"
@@ -19,7 +20,8 @@ tags:
 > **Spezies:** Mensch (Klon)  
 > **Rolle:** Medizinische Assistentin auf Kamino  
 > **Zugehörigkeit:** [[Klonkrieger]]  
-> **Heimat:** [[Kamino]]
+> **Heimat:** [[Kamino]]  
+> **Größe:** 1,29 m (kurz nach dem Krieg)
 
 ## Aussehen
 Kind mit blondem Haar, braunen Augen und gebräunter Haut.
@@ -29,6 +31,9 @@ Kind mit blondem Haar, braunen Augen und gebräunter Haut.
 
 ## Persönlichkeit
 Neugierig, wach und eigenständig.
+
+## Fähigkeiten und Kampfstil
+Denkt selbstständig und nimmt ungewöhnlich viel von ihrer Umgebung wahr.
 
 ## Hintergrund
 Unveränderter weiblicher Klon von Jango Fett. Verbringt den Krieg als Helferin in Tipoca City und lernt die Klon-Einheit 99 kennen, als diese nach der Order 66 zurückkehrt.

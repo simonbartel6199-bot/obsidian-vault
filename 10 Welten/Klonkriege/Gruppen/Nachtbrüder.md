@@ -22,6 +22,7 @@ Zabrak-Krieger von Dathomir, die den Nachtschwestern dienen.
 
 ## In den Klonkriegen
 - Aus ihren Reihen stammen Maul und sein Bruder Savage Opress.
+- **20 VSY:** Asajj Ventress wählt unter ihnen Savage Opress als Krieger aus. Mutter Talzin verwandelt ihn mit ihrer Magie.
 
 ## Quellen
 - [Wookieepedia: Nightbrothers](https://starwars.fandom.com/wiki/Nightbrothers)

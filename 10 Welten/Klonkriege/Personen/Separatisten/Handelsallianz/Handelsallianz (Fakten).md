@@ -3,6 +3,7 @@ typ: fraktion
 dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases: []
+sitz: "Murkhana"
 seite: "Separatisten"
 tags:
   - "fraktion"
@@ -17,6 +18,7 @@ Handelskonzern, an dessen Spitze ein Koorivar steht. Diese Notiz beschreibt die 
 - **Die Koorivar:** Ihre Ursprungswelt ist verloren. Später lassen sie sich auf einem Planeten nieder, den sie Kooriva nennen.
 
 ## Wo sie leben
+- **Murkhana:** Hauptsitz des Konzerns.
 - **Kooriva:** Heimat der Koorivar, im Krieg bei den Separatisten.
 
 ## Wie sie leben

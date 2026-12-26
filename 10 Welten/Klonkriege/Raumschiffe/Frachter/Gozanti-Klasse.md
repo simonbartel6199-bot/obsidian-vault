@@ -22,6 +22,7 @@ Gepanzertes Vielzweckschiff, das fast jeder nutzt: Separatisten, [[Intergalaktis
 | Hersteller | Corellian Engineering Corporation, Gallofree Yards |
 | Typ | bewaffneter Frachter und leichter Kreuzer |
 | Antrieb | 2 Ionentriebwerke |
+| Geschwindigkeit | 1.025 km/h |
 | Hyperantrieb | Klasse 3, Reserve Klasse 12 |
 | Bewaffnung | 4 Laserkanonen, 2 Vierfach-Laserkanonen, 1 Protonentorpedowerfer |
 | Besatzung | 12 |
