@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `dac4c98e` Entwürfe bestätigt: Band der weißen Kirche, Protheroe Motorsport (Sitz Candlewick), Sioned Keating, Alexis Donovan
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Protheroe Motorsport: vb_sitz Halle hinter dem Haus der Protheroes am Hang in Candlewick *(offen)* → Candlewick
+
 ## 2026-12-26 · `3d5b9cea` Ieuan von Eporedor im Buch der Menschen in der Fischerwiek (Sveinssonstraße), nicht mehr unter den Familien der Burg
 
 **Personen** (1)
