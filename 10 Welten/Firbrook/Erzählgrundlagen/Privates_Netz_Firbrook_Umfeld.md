@@ -139,6 +139,15 @@ dokumentart: kanon
 | Tristan – eine Freundin aus dem Studium *(ohne Namen)* | gut zwei Jahre; endete, als er zurück ins Tal wollte und sie nicht; ohne Streit, seitdem kein Kontakt |
 | **Freunde** | |
 | Tristan ↔ Kyle Giguère (28) | Hirte, Freund aus dem Dorf, zusammen groß geworden; im Sommer besucht Tristan ihn auf der Ollersalm, jedes Frühjahr richtet er ihm das Telefon wieder ein; nimmt den Hund, wenn Tristan zur Firma fährt |
+| **Die Runde aus der Blockkirche** | |
+| Tristan ↔ Holly Brennan (34) | Messdienerleiterin von damals; er fragt sie ein bisschen um Rat und nimmt sie ein bisschen nicht ernst; sie hat ihm einmal gesagt, dass Síomha ihn mag, er hat gelacht |
+| Tristan ↔ Síomha Wells (29) | seit der Messdienerzeit befreundet, für ihn „wie eine Schwester“; sie ist in ihn verliebt und bringt ihm Dinge zum Reparieren, die nicht kaputt sind; er merkt es nicht |
+| Tristan ↔ Naomi Corcoran (27) | sie bittet ihn um Duette an Orgel und Gitarre; er macht daraus Feste für alle und empfiehlt ihr Chinedu; sie ist in ihn verliebt, er merkt es nicht |
+| Tristan ↔ Mélodie Sousa (26) | sie fragt ihn offen nach einem Essen zu zweit; er kommt mit Nuka und fragt, ob Simon auch darf; sie ist in ihn verliebt, er merkt es nicht |
+| Tristan ↔ Darach Feldmann (30) | Freund seit der Messdienerzeit, mit dem man schweigen kann |
+| Tristan ↔ Chinedu MacNair (28) | der Freund für Blödsinn; der Einzige, den Tristan je in Liebesdingen um Rat gefragt hat, der Rat war schlecht |
+| Holly Brennan ↔ Darach Feldmann | wetten, ob Tristan es merkt, bevor eine aufgibt; wer verliert, backt in Tristans Ofen die Pizza für alle |
+| Chinedu MacNair → Naomi Corcoran | würde gern mit ihr singen, nicht nur im Chor; sagt es nicht |
 | **Arbeit** | |
 | Tristan ↔ Softwarehaus außerhalb des Tals | Softwareentwickler seit 2022, im Homeoffice; Kernzeit neun bis drei |
 | **Glenhaven** | |

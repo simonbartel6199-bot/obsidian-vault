@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1634,
+ "naechste": 1639,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -16367,8 +16367,58 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Pension Zum Fährmann; Im Kanalviertel"
+  },
+  {
+   "id": "FB-P-01634",
+   "seit": "2026-12-26",
+   "name": "Naomi Corcoran",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Naomi Corcoran.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Organistin der Blockkirche; Blandovikastraße"
+  },
+  {
+   "id": "FB-P-01635",
+   "seit": "2026-12-26",
+   "name": "Chinedu MacNair",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Chinedu MacNair.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gärtner in der Gärtnerei MacLean; Blandovikastraße"
+  },
+  {
+   "id": "FB-P-01636",
+   "seit": "2026-12-26",
+   "name": "Síomha Wells",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Síomha Wells.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Präparatorin am Naturkundemuseum; Hintergassen"
+  },
+  {
+   "id": "FB-P-01637",
+   "seit": "2026-12-26",
+   "name": "Mélodie Sousa",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Mélodie Sousa.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Hufbeschlagschmiedin bei Fearghal Cyr; Höfe"
+  },
+  {
+   "id": "FB-P-01638",
+   "seit": "2026-12-26",
+   "name": "Darach Feldmann",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Darach Feldmann.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Pflegefachmann in der Inneren"
   }
  ],
  "weltjahr": 2026,
- "stand": "2026-12-25"
+ "stand": "2026-12-26"
 }

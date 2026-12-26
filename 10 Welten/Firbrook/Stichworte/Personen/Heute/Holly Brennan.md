@@ -8,6 +8,7 @@ alter: 34
 viertel: ["[[Glenhaven]]"]
 organisation: []
 rolle: "Kita; Kita Glenhaven, Blandovikastraße 18, an der Morvengasse; Leiterin der Kita Glenhaven"
+geburtstag: 1992-03-09
 ort: ["[[Glenhaven]]"]
 ort_art: "Viertel"
 arbeit: ["Kita Glenhaven"]

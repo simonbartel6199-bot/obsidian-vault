@@ -62,6 +62,8 @@ dokumentart: kanon
 | Ysaline Cyr ↔ Roxanne Leduc | Tochter und Mutter |
 | Odette Leduc ↔ Roxanne Leduc | Mutter und Tochter; Odette hat die Zucht angefangen und gibt bis heute jedem Fohlen den Namen |
 | Fearghal Cyr → Áine Ó Laoghaire | beschlägt die Pferde ihrer Reitschule |
+| Mélodie Sousa → Fearghal Cyr | Hufbeschlagschmiedin in seiner Schmiede; beschlägt mit ihm die Pferde der Ranches |
+| Mélodie Sousa → Roxanne Leduc | wohnt zur Miete in ihrem kleinen Blockhaus an den Höfen |
 | Kyle Giguère → Roxanne Leduc | wohnt im Winter in der Kammer über ihrem Stall |
 | Kyle Giguère → Mylène Paradis | zieht im Sommer mit ihrem Vieh auf die Ostalmen |
 | Kyle Giguère ↔ Tristan Gallant | zusammen im Dorf groß geworden; Tristan hilft im Sommer auf der Ollersalm beim Zäunen |
@@ -77,6 +79,10 @@ dokumentart: kanon
 | Lorna Tizzard → Maeve Ó Donnchadha | verkauft ihre Quilts in ihrem Laden |
 | Niamh Snook ↔ Holly Brennan | Cousinen; Snook hilft an freien Tagen in ihrer Kita |
 | Eileen Cloutier → Conor Lessard | Küsterin seiner Blockkirche |
+| Naomi Corcoran → Conor Lessard | Organistin seiner Blockkirche |
+| Naomi Corcoran ↔ Chinedu MacNair | sie leitet den jungen Chor, er singt den Bass |
+| Holly Brennan ↔ Síomha Wells | Messdienerleiterin und Messdienerin von damals |
+| Síomha Wells, Naomi Corcoran, Mélodie Sousa, Chinedu MacNair, Holly Brennan → Tristan Gallant | die Runde aus der Blockkirche; nach der Sonntagsmesse auf seiner Veranda |
 | Aisling Lapointe → Gilles Arsenault | trinkt in ihrer Sprechstunde im Rathaus den Kaffee aus seinem Café gegenüber |
 | Christian Steifen ↔ Duncan Rideout | arbeiten oft zusammen; Rideout richtet die Balken, Steifen schließt das Dach |
 | Kendra Penney ↔ Duncan Rideout | stellvertretende Wehrführerin und Wehrführer der Dorfwehr |

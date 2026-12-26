@@ -92,11 +92,14 @@ Pfarrer Dónal baute die Kirche nach dem Hochwasser von 1372 weiter oben am Hang
 | **Kirche** | katholische Pfarrkirche von Glenhaven, 1852, Blockkirche aus Rundholz auf Feldstein (GF DK-02) |
 | **Pfarrer** | Conor Lessard |
 | **Küsterin** | Eileen Cloutier |
+| **Organistin** | Naomi Corcoran |
 | **Kirchhof** | Holzkreuze und Feldsteine unter Kiefern |
 
 Pfarrer Séamus ließ die Blockkirche 1852 bauen, als die alte Steinkirche, die 1491 stehen geblieben war, zu klein wurde. Ihre Glocke hängt heute im neuen Turm. Die Kirche ist neben Rathaus, Laden und Café einer der wenigen Räume, in denen das ganze Dorf zusammenkommt.
 
 **Conor Lessard (47), Pfarrer in Glenhaven** — seit zwölf Jahren an der Blockkirche. Läutet die alte Glocke von vor 1491 selbst und fährt im Winter mit Schneeschuhen zu den Kranken. *(Ortsband Glenhaven)*
+
+**Naomi Corcoran (27), Organistin der Blockkirche** — hat an der Isla-Hochschule Kirchenmusik studiert, spielt seit 2023 die Sonntagsmesse und leitet den jungen Chor, den sie gegründet hat. *(Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian)*
 
 ## 5 · Die evangelischen Gemeinden
 

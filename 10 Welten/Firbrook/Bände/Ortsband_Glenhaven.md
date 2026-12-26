@@ -144,7 +144,7 @@ Im Februar 1999 ist das Dorf zwei Wochen lang von der Stadt abgeschnitten; die B
 | Einrichtung | Wo | Leitung |
 |---|---|---|
 | Rathaus der Ortsgemeinde mit Sprechstunde der Stadt dienstags von 9 bis 12 Uhr | Dorfplatz (GF DK-03) | Ortsbürgermeisterin Aisling Lapointe (49), fraktionslos; Rat mit 8 gewählten Mitgliedern |
-| katholische Pfarrkirche | Blandovikastraße (GF DK-02) | Pfarrer Conor Lessard (47) |
+| katholische Pfarrkirche | Blandovikastraße (GF DK-02) | Pfarrer Conor Lessard (47); Organistin Naomi Corcoran (27) |
 | Kita | Blandovikastraße | Holly Brennan (34) |
 | Tante-Emma-Laden für den täglichen Bedarf | Blandovikastraße (GF DK-06) | Maeve Ó Donnchadha (51) |
 | Filiale der Sparkasse Firglen mit Geldautomat | Dorfplatz | Sparkasse Firglen, Hauptstelle am Hauptplatz |
@@ -288,6 +288,8 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Mea Mathieu (17), Schülerin am MacCorquodale-Gymnasium, Fahrerin der Formelserie |
 | Hintergassen | Quentin Simard (36), Schichtarbeiter im Heizkraftwerk |
 | Blandovikastraße | Riwal Larouche (64), Uhrmachermeister im Ruhestand, Leiter der Abteilung historische Fahrzeuge |
+| Blandovikastraße | Naomi Corcoran (27), Organistin der Blockkirche |
+| Blandovikastraße | Chinedu MacNair (28), Gärtner in der Gärtnerei MacLean |
 | Hintergassen | Xenia Stavrou (48), Wirtin der Taverne Stavrou im Vereinsheim |
 | Hintergassen | Lorna Tizzard (61), Quilterin |
 | Hintergassen | Brett Rowe (43), Elektriker bei den Stadtwerken |
@@ -296,6 +298,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Hintergassen | Shay Cullen (31), Koch in der Lodge von Iain Doucet |
 | Hintergassen | Glenys MacFie (74), Witwe |
 | Hintergassen | Gaëtan Renaud (29), Mechaniker im Autohaus Webb |
+| Hintergassen | Síomha Wells (29), Präparatorin am Naturkundemuseum |
 | Höfe | Deirdre Ó Laoghaire (82), Altbäuerin |
 | Höfe | Colm Ó Laoghaire (57), Rancher |
 | Höfe | Áine Ó Laoghaire (23), Reitlehrerin |
@@ -310,6 +313,7 @@ Die Menschen von Glenhaven stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Höfe | Fearghal Cyr (47), Hufschmied |
 | Höfe | Ysaline Cyr (15), Schülerin |
 | Höfe | Odette Leduc (80), Großmutter |
+| Höfe | Mélodie Sousa (26), Hufbeschlagschmiedin bei Fearghal Cyr |
 
 ---
 

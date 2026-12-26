@@ -43,6 +43,10 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 
 **Lucien Gagnon (42), Pflegedienstleitung der Malteser** — plant die Touren der ambulanten Pflege in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst (Themenband Gesundheitsversorgung, Kapitel 6).
 
+**Naomi Corcoran (27), Organistin der Blockkirche** — spielt die Sonntagsmesse und leitet den jungen Chor, den sie 2023 gegründet hat; unterrichtet an drei Nachmittagen Klavier an der Musikschule in der Stadt. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Naomi Corcoran|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
+
+**Chinedu MacNair (28), Gärtner in der Gärtnerei MacLean** — fährt jeden Morgen mit der Linie 2 in die Stadt und singt im jungen Chor den Bass; wünscht sich eine eigene kleine Gärtnerei im Dorf. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Chinedu MacNair|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
+
 **Justine Charbonneau (26), Café Justine** — Vollprofil.
 
 **Tristan Gallant (27), Softwareentwickler** — Vollprofil.
@@ -81,6 +85,8 @@ Ausgelagertes Buch zu den Ortsbänden Glenhaven, Neelville und Candlewick; ein g
 **Shay Cullen (31), Koch in der Lodge von Iain Doucet** — kocht an Rennwochenenden für hundert und unter der Woche für zehn. Angelt am Biberweiher und bringt den Fang manchmal direkt in die Küche.
 
 **Glenys MacFie (74), Witwe** — wohnt im ältesten Blockhaus der Hintergasse, das ihr Urgroßvater nach 1491 wieder aufgebaut hat, sagt sie, und keiner widerspricht. Backt sonntags Kuchen für die Nachbarn und schickt ihn mit Ailbhe Rowe von Haus zu Haus.
+
+**Síomha Wells (29), Präparatorin am Naturkundemuseum** — läuft morgens am Hang und geht im Winter vor der Arbeit auf Tourenski hinauf; hat ein Fernglas in jeder Jacke. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Síomha Wells|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
 
 #### Leise Verbindungen
 
@@ -131,6 +137,8 @@ Steifen deckt die Dächer, unter denen Tizzard näht und MacFie backt. Snook hil
 
 **Odette Leduc (80), Großmutter** — Mutter von Roxanne Leduc; hat die Zucht der Kaltblüter angefangen und gibt bis heute jedem Fohlen den Namen.
 
+**Mélodie Sousa (26), Hufbeschlagschmiedin bei Fearghal Cyr** — beschlägt mit ihm die Pferde der Ranches und der Reitschule und wohnt in einem kleinen Blockhaus, das sie von Roxanne Leduc gemietet hat. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Mélodie Sousa|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
+
 #### Leise Verbindungen
 
 Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gordon und Struan Lyons zwei auf der nächsten. Giguère hilft allen, wohnt bei Leduc und zieht mit Paradis’ Vieh auf die Alm. Rowan Paradis reitet bei Áine. Ohse verkauft seinen Käse auf dem Wochenmarkt neben den Einzelhöfen.
@@ -139,7 +147,7 @@ Deirdre, Colm und Áine Ó Laoghaire sind drei Generationen auf einer Ranch. Gor
 
 ---
 
-**Verteilung Glenhaven.** Siebzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch, Justine Charbonneau und Tristan Gallant (beide Vollprofil), vierzehn in den Hintergassen, vierzehn an den Höfen: 45, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 24 Frauen und 21 Männer. Alter von 8 bis 91, Median 42. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4); Justine Charbonneau ist Tochter von Odile und Didier Charbonneau (Buch der Menschen Firbrook).
+**Verteilung Glenhaven.** Neunzehn Benannte an der Blandovikastraße mit Keith Ulfsson aus dem Geschichtsbuch, Justine Charbonneau und Tristan Gallant (beide Vollprofil), sechzehn in den Hintergassen, fünfzehn an den Höfen: 50, darunter Deirdre Ó Laoghaire aus dem Geschichtsbuch und Rurik Olsen aus dem Buch der Menschen Firbrook; 27 Frauen und 23 Männer. Alter von 8 bis 91, Median rund 40. **Scherznamen:** Paul Lahner an der Blandovikastraße, Christian Steifen in den Hintergassen, Franz Ohse und Konstantin Opel an den Höfen. **Verwandtschaft:** Deirdre, Colm und Áine Ó Laoghaire; Gordon und Struan Lyons; Brett und Ailbhe Rowe; Mylène und Rowan Paradis; Odette und Roxanne Leduc, Fearghal und Ysaline Cyr; Franz Ohse ist, ohne es zu wissen, Zwillingsbruder von Frank Reich (Buch der Menschen Firbrook); Maeve Ó Donnchadha ist Urenkelin von Minnie Ó Donnchadha (GF DK-06); Niamh Snook ist Cousine von Holly Brennan (Ortsband Glenhaven 4); Justine Charbonneau ist Tochter von Odile und Didier Charbonneau (Buch der Menschen Firbrook).
 
 ## Neelville
 

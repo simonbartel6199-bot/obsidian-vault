@@ -169,6 +169,8 @@ Die fünf Ranches liegen am Ortsrand mit großen Scheunen, Stall und Koppeln, zu
 
 **Fearghal Cyr (47), Hufschmied** (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
+**Mélodie Sousa (26), Hufbeschlagschmiedin bei Fearghal Cyr** (Buch der Menschen Dörfer, Glenhaven, Höfe)
+
 **Ysaline Cyr (15), Schülerin** (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 **Odette Leduc (80), Großmutter** (Buch der Menschen Dörfer, Glenhaven, Höfe)
@@ -406,7 +408,7 @@ Was erlegt wird, wird ganz verwertet: Das Fleisch geht an die Wirtshäuser, etwa
 | **Tierärztin für Großvieh** im Kessel | **Aoife Sheehan (39)** | Stadt; fährt mit dem alten Geländewagen von Hof zu Hof |
 | **Tierärztin** im Warmen Land und auf den Almen | **Aideen Lambert (36)** | Praxis im Stall des Hofs Lambert, Neelville; im Sommer jede Woche eine Runde über die Vorlandalmen |
 | **Tierärztin** für Hunde, auch die Hütehunde | **Caitriona Keith (43)** | Stadt; zugleich Hundestaffel der Bergwacht |
-| **Hufschmiede** | **Leif Ketelsen (58)** am Ambigatosring für die Stadt und den Pferdeomnibus; **Fearghal Cyr (47)** in Glenhaven für die Ranches; **Eirik Hansen (50)** in Neelville für die Höfe und die Ritterspiele | je eigene Schmiede |
+| **Hufschmiede** | **Leif Ketelsen (58)** am Ambigatosring für die Stadt und den Pferdeomnibus; **Fearghal Cyr (47)** in Glenhaven für die Ranches, mit der Hufbeschlagschmiedin **Mélodie Sousa (26)**; **Eirik Hansen (50)** in Neelville für die Höfe und die Ritterspiele | je eigene Schmiede |
 | **Landmaschinen** | **Wade Coombs (52)**, Werkstatt am Ortsrand von Glenhaven; **Lars Detlefsen (47)**, Scheune in Neelville | beide zugleich Gerätewarte ihrer Wehr |
 
 **Die Maschinen.** Viele Höfe haben ihre eigenen Maschinen, die größeren oft mehr, als sie brauchen, und jeder verleiht gern: Wer zum Heuen ein zweites Mähwerk braucht, ruft beim Nachbarn an. Was nur wenige Tage im Jahr läuft und für einen Hof allein zu teuer wäre, gehört der **Genossenschaft der Höfe**, der auch die Molkerei gehört: der Mähdrescher für Munro, der Kartoffelroder für Boudreau, eine Rundballenpresse, ein Heukran für die Höfe der Stadt und ein Seilkran. Gebucht wird an der Tafel im Molkereihof; bei Heuwetter fährt ein Fahrer der Genossenschaft von Hof zu Hof. Gewartet wird alles bei Wade Coombs und Lars Detlefsen.

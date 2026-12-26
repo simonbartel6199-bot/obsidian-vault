@@ -961,6 +961,8 @@ Kirkby kocht mittags bei Lennox und studiert bei Gelium, die im Klostercafé ihr
 
 **Julian Farley (31), Assistenzarzt in der Inneren** — kam vor zwei Jahren für ein halbes Jahr ins Tal und ist geblieben, weil er im ersten Winter mit der Luftrettung auf dem Salzpass war. Joggt nach dem Dienst am Mönchsufer und kennt jede der sechs Brücken am Klang.
 
+**Darach Feldmann (30), Pflegefachmann in der Inneren** — macht seit Jahren fast nur Nachtdienst und trinkt danach einen Kakao, nie einen Kaffee; fährt sonntags nach Glenhaven und liest in der Blockkirche die Lesung. Kurzprofil: [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#Darach Feldmann|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]].
+
 **Kira Pendleton (33), Blumen Pendleton** — bindet die Sträuße für die Besucher und die Kränze für den Friedhof und legt jedem Strauß für die Wochenstation ein Zweiglein aus dem Klostergarten bei. Im Advent bindet sie für jede Station einen Adventskranz, umsonst. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Kira Pendleton|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Simon Bartel (27), Fahrercoach und Rennfahrer** — Vollprofil.
@@ -1097,7 +1099,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf: 61, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels und dem Wirt der Weinbar dreizehn, an der Ategnatastraße mit der Bergretterin elf: 62, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

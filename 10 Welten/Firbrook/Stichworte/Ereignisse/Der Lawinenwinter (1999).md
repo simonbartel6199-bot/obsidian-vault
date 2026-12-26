@@ -33,6 +33,8 @@ Lawinenwinter; Glenhaven ist zwei Wochen von der Stadt abgeschnitten
 - [[Kurzprofile_Freundeskreis_Justine_Maelle]]
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#I · Steckbrief]]
   - [[Kurzprofile_Freundeskreis_Justine_Maelle#V · Herkunft und Familie]]
+- [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian]]
+  - [[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian#I · Steckbrief]]
 - [[Ligenband]]
   - [[Ligenband#Geschichte und Titel]]
 - [[Organisationsband_Bergwacht]]

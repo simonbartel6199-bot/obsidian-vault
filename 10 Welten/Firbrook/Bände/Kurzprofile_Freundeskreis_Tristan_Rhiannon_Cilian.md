@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian
 
-**Zweck:** die Kurzprofile der Menschen um Tristan Gallant, Rhiannon und Cilian MacPherson, die nicht zur Familie gehören: Kyle Giguère, Ariane Dufour, Ciannait Cormier, Saoirse Lavoie und Wade Coombs.
+**Zweck:** die Kurzprofile der Menschen um Tristan Gallant, Rhiannon und Cilian MacPherson, die nicht zur Familie gehören: Kyle Giguère, Ariane Dufour, Ciannait Cormier, Saoirse Lavoie, Wade Coombs und die Runde aus der Blockkirche um Tristan: Holly Brennan, Síomha Wells, Naomi Corcoran, Mélodie Sousa, Darach Feldmann und Chinedu MacNair.
 
 **Es regelt nicht:** Tristan, Rhiannon und Cilian selbst ([[Vollprofil_Tristan_Gallant|Vollprofil Tristan Gallant]], [[Vollprofil_Rhiannon_MacPherson|Vollprofil Rhiannon MacPherson]], [[Vollprofil_Cilian_MacPherson|Vollprofil Cilian MacPherson]]), die Familie MacPherson ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze|Örtliche Netze]]) und das Dorf im Einzelnen ([[Ortsband_Glenhaven|Ortsband Glenhaven]], [[Themenband_Land_Alm_und_Forstwirtschaft|Themenband Land-, Alm- und Forstwirtschaft]]).
 
@@ -20,8 +20,16 @@ dokumentart: kanon
 | Ciannait Cormier | 29 | Cilians Freundin aus der Band; Brauerin | mittel |
 | Saoirse Lavoie | 25 | Cilians Freundin aus der Werkstatt; Gesellin | mittel |
 | Wade Coombs | 52 | Cilians Lehrmeister; Landmaschinenwerkstatt in Glenhaven | knapp |
+| Holly Brennan | 34 | Tristans Freundin aus der Blockkirche, früher seine Messdienerleiterin; Leiterin der Kita Glenhaven | mittel |
+| Síomha Wells | 29 | Tristans Freundin aus der Blockkirche, seit der Messdienerzeit; Präparatorin | mittel |
+| Naomi Corcoran | 27 | Tristans Freundin aus der Blockkirche; Organistin, leitet den jungen Chor | mittel |
+| Mélodie Sousa | 26 | Tristans Freundin aus der Blockkirche; Hufbeschlagschmiedin | mittel |
+| Darach Feldmann | 30 | Tristans Freund aus der Blockkirche, seit der Messdienerzeit; Pflegefachmann | knapp |
+| Chinedu MacNair | 28 | Tristans Freund aus der Blockkirche; Gärtner, Bass im jungen Chor | knapp |
 
 **Ein Dorf, ein Hof, eine Werkstatt.** Kyle und Wade gehören nach Glenhaven, Ariane und Ciannait in die Stadt, Saoirse in die Werkstatt am Ortsrand. Zusammen halten sie die drei, die am Hof und im Dorf leben: Kyle steht im Frühjahr nachts im Stall der MacPhersons und im Sommer auf der Ollersalm, wo Tristan zum Zäunen hinaufsteigt; Ariane sitzt abends am Küchentisch des Hofs; Ciannait und Saoirse sind Cilians Freundinnen aus der Band und der Werkstatt, und Wade ruft ihn, wenn dort jemand fehlt.
+
+**Die Runde aus der Blockkirche.** Holly, Síomha, Darach und Chinedu standen schon als Messdiener in der Blockkirche, Mélodie kam später dazu, Naomi zog 2023 als Organistin ins Dorf. Heute singen einige im jungen Chor, den Naomi leitet, und nach der Sonntagsmesse landen die meisten auf Tristans Veranda. Síomha, Naomi und Mélodie sind in Tristan verliebt; er merkt es bei keiner. Holly und Darach sehen es und wetten darauf.
 
 ---
 
@@ -371,3 +379,342 @@ Man begegnet ihm in der Werkstatt am Ortsrand, im Feuerwehrhaus und sonntags in 
 - Zeigt jedem neuen Lehrling am ersten Tag den fehlenden Finger und dann die Zapfwelle.
 - Nennt das StLF von 2009 „die Neue“.
 - Lässt den Bulldog einmal im Jahr an, am ersten warmen Samstag, und das ganze Dorf hört es.
+
+---
+
+## Holly Brennan
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 34 (geboren 9. März 1992) |
+| **Wohnort** | Blockhaus in den Hintergassen, Glenhaven; allein |
+| **Zuordnung** | Tristans Freundin aus der Blockkirche; früher seine Messdienerleiterin |
+| **Beruf** | Leiterin der Kita Glenhaven |
+| **Körpergröße** | 1,64 m |
+| **Beziehungsstatus** | Single |
+
+### II · Erscheinung und Auftreten
+
+Holly ist 1,64 m groß und wiegt 62 kg, eine weich geschwungene Sanduhr mit relativ schmaler Taille und einem etwas tiefer liegenden Schwerpunkt. Die Schultern sind normal breit und bilden mit den Hüften eine gerade Achse. Die Taille geht sanft und fließend in Hüfte und Brustkorb über, der Bauch ist weitgehend flach, mit einer kleinen, weichen Wölbung um den Nabel. Ihre Brust ist sehr voll, Körbchengröße D, glockenförmig, mit dem ganzen Volumen im unteren Drittel. Sie ist weich, hat wenig eigenen Halt, liegt tief und steht weit auseinander. Der Po ist breit und senkrecht lang gezogen, birnenförmig. Er beginnt schmal unter dem unteren Rücken, wird nach unten immer breiter und runder und läuft lang und weich in die Oberschenkel aus. Er ist breit, hoch und tief zugleich. Die Arme sind voll und prall, ohne sichtbare Muskeln, aber straff. Die Hände sind klein, mit eher kurzen Fingern, die Kinderjacken schneller zuknöpfen als jede andere im Dorf. Die Oberschenkel sind etwas voller, und die Beine werden zu den Knöcheln hin gleichmäßig schmaler.
+
+Ihr Gesicht ist lang und schmal oval, mit weich gerundeter Stirn und weichem Kinn. Die Haut hat einen rosigen Unterton unter gebräunter Oberfläche, mit leichten, unregelmäßigen Sommersprossen über das ganze Gesicht und Muttermalen an Kopf, Hals und Oberkörper. Am auffälligsten sind die Augen: leuchtend und sehr klar blau, mandelförmig und nach außen abfallend, weit auseinander und leicht hervortretend, mit dünn gesetzten, aber auffallend langen Wimpern. Darüber liegen dichte, mittelbreite, S-förmig geschwungene Brauen, die weit über die äußeren Augenwinkel hinausreichen. Die Nase ist eine Hakennase mit deutlichem Höcker und nach unten gezogener Spitze. Der Mund ist schmal und breit, mit einem ausgeprägt herzförmigen Amorbogen und stark abfallenden Mundwinkeln. Deshalb sieht sie ernst aus, auch wenn sie es nicht ist.
+
+Das Haar ist rot bis bernsteinfarben, sehr dicht und voluminös, leicht bis deutlich gewellt, mit Seitenscheitel links. Es ist kinnlang und nach hinten länger geschnitten und fällt an den Seiten über die Ohren *(veränderlich)*. Meistens trägt sie es als unordentlichen halben Dutt, aus dem nach einem Kita-Vormittag die Hälfte wieder heraushängt.
+
+Unter der Woche trägt sie Kleidung, die Matsch und Kleber aushält, aber sitzt: eng geschnittene Jeans, enge Langarmshirts, dicke Wollsocken und Gummistiefel, darüber eine taillierte wattierte Weste in Senfgelb. Sonntags in der Blockkirche trägt sie ein eng anliegendes dunkelgrünes Strickkleid mit Gürtel und dieselben Stiefel, nur geputzt.
+
+Sie spricht langsam und deutlich, wie man mit Kindern spricht, und merkt es bei Erwachsenen erst, wenn die lachen. Wenn sie zuhört, legt sie den Kopf schief und sagt eine ganze Weile nichts.
+
+### III · Wesen
+
+Holly ist geduldig, aufmerksam und schwer aus der Ruhe zu bringen. Sie sieht, was in einer Gruppe los ist, bevor es jemand ausspricht: wer gerade traurig ist, wer verliebt, wer gleich weint. Wird es eng, etwa ein Kind, das sich im Wald verlaufen hat, oder ein Elternabend, der kippt, wird sie leiser und langsamer. Alle anderen werden es dann mit ihr.
+
+Ihr Widerspruch: Sie erzählt Geschichten so gut, dass ein ganzer Kindergarten am Steinwall still sitzt, aber über sich selbst erzählt sie fast nichts. Wer sie fragt, wie es ihr geht, bekommt eine Geschichte über jemand anderen.
+
+Was sie nicht zeigt: dass sie manchmal gern die wäre, um die sich jemand kümmert, statt die, die sich um alle kümmert. Ihr Wunsch für sich selbst: die Geschichte vom Raben, die sie jeden Herbst erzählt, als Bilderbuch. Sie zeichnet allerdings so schlecht, dass die Kinder ihre Raben für Hühner halten.
+
+### IV · Beruf und Alltag
+
+Holly leitet die Kita Glenhaven an der Blandovikastraße 18, an der Morvengasse, mit rund 25 Kindern aus Glenhaven und Candlewick ([[Themenband_Kitas|Themenband Kitas]]). An freien Tagen hilft ihre Cousine Niamh Snook aus. Jeden Herbst geht Holly mit den Kindern an die Steinwälle im Wald und erzählt vom Raben, so, dass sich keiner fürchtet und alle zuhören.
+
+Ihr Tag beginnt früh in der Kita und endet am Nachmittag mit Papierkram, den sie hasst. Abends ist sie meistens zu Hause oder in der Runde bei Tristan auf der Veranda. Sonntags sitzt sie in der Messe in der Blockkirche, zwei Bänke hinter Tristan. Erreichbar ist sie tagsüber nur in der Mittagsruhe der Kinder, abends immer.
+
+### V · Herkunft und Familie
+
+Holly ist in Glenhaven aufgewachsen und war als Jugendliche Messdienerin in der Blockkirche. Mit sechzehn übernahm sie die Leitung der Messdiener und hatte bis zu ihrer Ausbildung eine Gruppe, in der der zwölfjährige Tristan Gallant, Síomha Wells, Darach Feldmann und Chinedu MacNair standen. Ausgebildet wurde sie in der Stadt, danach kam sie heim. Die Eltern wohnen noch im Dorf. Ihre Cousine Niamh Snook ist Pflegerin im Krankenhaus.
+
+Was sie bis heute prägt: die Jahre als Messdienerleiterin. Damals hat sie gelernt, dass man eine Gruppe nicht mit Lautstärke führt, sondern damit, dass man jeden einzeln kennt.
+
+### VI · Rolle im Gefüge
+
+Für Tristan ist Holly die Ältere aus der Messdienerzeit, die er bis heute ein bisschen um Rat fragt und ein bisschen nicht ernst nimmt. Für Síomha, Naomi und Mélodie ist sie die, die alles sieht und nichts sagt. Sie weiß, dass alle drei an Tristan interessiert sind, schon lange bevor die anderen es von sich selbst wissen. Mit Darach Feldmann hat sie eine Wette laufen, ob Tristan es merkt, bevor eine aufgibt. Wer verliert, backt in Tristans Ofen die Pizza für die ganze Runde. Einmal hat sie Tristan gesagt: „Síomha mag dich.“ Er hat gelacht und gesagt: „Natürlich, wir kennen uns seit der Messdienerzeit.“
+
+Man begegnet ihr in der Kita, auf den Waldwegen mit einer Reihe Kinder hinter sich, sonntags in der Blockkirche und danach auf Tristans Veranda. Fehlt sie, hat die Runde niemanden, der sieht, was los ist, und das Dorf niemanden, der jeden Herbst vom Raben erzählt. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Glenhaven|Örtliches Netz Glenhaven]].
+
+### VII · Eigenheiten
+
+- Spricht mit Erwachsenen manchmal wie mit Kindern und merkt es erst am Lachen.
+- Legt beim Zuhören den Kopf schief.
+- Hat in jeder Westentasche Taschentücher, Haargummis und ein Pflaster.
+- Zeichnet auf jede Serviette einen Raben, der aussieht wie ein Huhn.
+- Führt die Wette mit Darach in einem kleinen Notizbuch, mit Datum und Strich für jeden Versuch, den Tristan übersehen hat.
+- Sieht ernst aus, wenn sie sich freut, und alle, die sie nicht kennen, fragen, ob etwas ist.
+
+---
+
+## Síomha Wells
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 29 (geboren 21. Juni 1997) |
+| **Wohnort** | Wohnung in den Hintergassen, Glenhaven; allein |
+| **Zuordnung** | Tristans Freundin aus der Blockkirche, seit der Messdienerzeit |
+| **Beruf** | Präparatorin am Naturkundemuseum *(offen)* |
+| **Körpergröße** | 1,70 m |
+| **Beziehungsstatus** | Single |
+
+### II · Erscheinung und Auftreten
+
+Síomha ist 1,70 m groß und wiegt 67 kg, funktional athletisch, mit einer leicht V-förmigen, fast symmetrischen Statur. Die Schultern sind etwas breiter als die Hüfte, die Taille ist kaum ausgeprägt. In Ruhe wirkt ihr Körper weich, ohne sichtbare Muskeln oder Knochen; sobald sie sich anstrengt, zeichnet sich jeder Muskel ab. Der Bauch ist flach und weich. Ihre Brust hat Körbchengröße C und setzt tief an, auf Höhe der vierten Rippe, ohne seitliche Ausladung. Sie wird fast ganz vom eigenen Gewebe gehalten, weich bis straff, mit einer immer sichtbaren Furche dazwischen; nur in pushender Kleidung berühren sich die Brüste. Der Po steht kaum zur Seite, aber deutlich nach hinten, ist vom Training stark gezeichnet und hat eine sehr tief ansetzende Gesäßfalte. Oberschenkel und Waden sind kräftig und voluminös, die Knöchel dagegen sehr schmal, und dieser Gegensatz fällt jedem auf, der sie in Laufhose sieht.
+
+Das Gesicht ist rund-oval, etwas voller und weich gezeichnet, ohne füllig zu wirken. Die Augen sind mandelförmig und hellbraun, darüber dichte, gezupfte, gebogene Brauen, die genau der Form der Augen folgen. Der Mund ist länglich, mit mittelvollen Lippen, die Mundwinkel verlaufen flach bis ganz leicht nach unten. Um die Augen hat sie leichte Lachfalten, sonst ist das Gesicht glatt. Die Haut ist warm und leicht gebräunt, mit deutlichen Bräunungsstreifen von Laufshirt und Tourenträgern, natürlich, mit kleinen Unreinheiten. Im Gesicht liegen ein paar wenige, aber große Sommersprossen ohne Ordnung, an Armen und Oberkörper einzelne, gut sichtbare Muttermale.
+
+Das Haar ist dunkelblond, sehr dicht und reicht bis zur Brust. Oben ist es glatt, im unteren Drittel leicht gewellt *(veränderlich)*. Im Alltag steckt sie es mit einer großen Klammer am Hinterkopf hoch.
+
+In der Werkstatt trägt sie einen eng geschnittenen grauen Kittel, Nitrilhandschuhe und eine Lupenbrille, die sie auf die Stirn schiebt, wenn jemand hereinkommt. Draußen trägt sie enge Laufhosen und körpernahe Merino-Langarmshirts in Rostorange und Tannengrün, im Winter eine taillierte Tourenjacke. Sonntags trägt sie eine enge schwarze Rollkragenbluse zu einer hoch geschnittenen Jeans.
+
+Sie redet wenig und knapp und sagt, was sie meint. Nur bei Tristan redet sie zu viel.
+
+### III · Wesen
+
+Síomha ist genau, ruhig und unabhängig. Bei der Arbeit ist sie ruhig bis in die Fingerspitzen: Sie setzt die Feder eines Eisvogels mit der Pinzette so, dass man nicht sieht, wo sie gefehlt hat. Wird es eng, etwa wenn ein Stück für eine neue Vitrine bis Sonntag fertig sein soll, arbeitet sie die Nacht durch und sagt nichts dazu.
+
+Ihr Widerspruch: Mit allen redet sie kurz und direkt, mit Tristan zu viel. Seit der Messdienerzeit ist sie in ihn verliebt, und wenn er im Raum ist, erklärt sie ihm ungefragt, wie man einen Fuchs gerbt. Bei der Arbeit misst sie auf den Millimeter, in Gefühlen tut sie seit fünfzehn Jahren gar nichts.
+
+Was sie nicht zeigt: dass es ihr wehtut, wenn er sie „wie eine Schwester“ nennt. Ihr Wunsch für sich selbst: einmal einen Bartgeier lebend am Horst beobachten, eine ganze Brutzeit lang. Sie kennt jeden Knochen des Vogels, aber bisher nur von Tieren, die tot gefunden wurden.
+
+### IV · Beruf und Alltag
+
+Síomha ist biologische Präparatorin, ausgebildet an einer Fachschule außerhalb des Tals, und arbeitet am Naturkundemuseum *(offen)*. Sie bereitet Tiere für die Sammlung und die Ausstellung auf; dazu kommen Fallwild aus dem Nationalpark und Vögel für Schulen und Hütten. Den Nationalpark führt das Amt 69 im [[Organisationsband_Stadtverwaltung|Organisationsband Stadtverwaltung]].
+
+Ihr Tag richtet sich nach der Arbeit auf dem Tisch. Morgens läuft sie oft eine Runde am Hang, im Winter geht sie vor der Arbeit auf Tourenski hinauf. Erreichbar ist sie fast immer, nur nicht, wenn sie mit der Pinzette arbeitet; dann ruft sie später zurück. An Wochenenden ist sie oft am Berg und nicht erreichbar.
+
+### V · Herkunft und Familie
+
+Síomha ist in Glenhaven geboren und aufgewachsen. Ihr Vater kam als junger Elektriker ins Tal und blieb, ihre Mutter ist aus dem Dorf und Lehrerin. Die Eltern wohnen noch in Glenhaven, ein jüngerer Bruder studiert außerhalb des Tals.
+
+Ihren ersten Vogel, einen Buchfinken, der gegen das Küchenfenster geflogen war, hat sie mit vierzehn zusammen mit dem Großvater mütterlicherseits präpariert, der Jäger war. Von ihm hat sie die ruhigen Hände. In der Messdienergruppe von Holly Brennan stand sie neben Tristan und zündete beim Weihrauch die Kohle an, weil er sich nicht traute.
+
+### VI · Rolle im Gefüge
+
+Für Tristan ist Síomha die Freundin seit Kindertagen, „wie eine Schwester“. Das hat er ihr mehr als einmal gesagt, und jedes Mal ernst gemeint. Sie bringt ihm Dinge zum Reparieren, die nicht kaputt sind: eine Wanduhr, die sie selbst angehalten hat, eine Lampe mit lockerer Birne. Er sieht nach, erklärt ihr freundlich, dass alles in Ordnung ist, und gibt sie ihr mit einer Erklärung zurück. Dass es nie um die Uhr ging, merkt er nicht.
+
+Holly Brennan weiß es seit Jahren, Darach Feldmann auch. Naomi und Mélodie ahnen es, und sie ahnt es von ihnen.
+
+Man begegnet ihr im Naturkundemuseum, an den Hängen um Glenhaven, sonntags in der Blockkirche und danach auf Tristans Veranda, wo sie am Rand sitzt. Sie weiß, welches Tier im Park wo gefunden wurde und welcher Jäger im Tal mehr erzählt, als er geschossen hat. Fehlt sie, hat das Museum niemanden, der seine Tiere so herrichtet, dass sie wieder leben, und der Nationalpark niemanden, der seine Vögel für die Hütten aufbereitet. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Glenhaven|Örtliches Netz Glenhaven]].
+
+### VII · Eigenheiten
+
+- Schiebt die Lupenbrille auf die Stirn und vergisst sie dort, auch beim Bäcker.
+- Redet mit allen knapp, mit Tristan ohne Punkt und Komma.
+- Benennt jedes Tier auf dem Werktisch, bis es fertig ist.
+- Hat ein Fernglas in jeder Jacke und bleibt am Hang stehen, sobald ein großer Schatten über den Grat zieht.
+- Steckt das Haar mit derselben großen Klammer hoch, seit Jahren, und sucht sie jeden Morgen.
+- Bringt Tristan etwas zum Reparieren, wenn sie ihn sehen will, und hat inzwischen keine Ausrede mehr, die er nicht schon kennt.
+
+---
+
+## Naomi Corcoran
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 27 (geboren 4. November 1999) |
+| **Wohnort** | Dachwohnung an der Blandovikastraße, Glenhaven, zwei Häuser von der Blockkirche; allein |
+| **Zuordnung** | Tristans Freundin aus der Blockkirche; leitet den jungen Chor |
+| **Beruf** | Organistin der Blockkirche und Klavierlehrerin an der Musikschule |
+| **Körpergröße** | 1,67 m |
+| **Beziehungsstatus** | Single |
+
+### II · Erscheinung und Auftreten
+
+Naomi ist 1,67 m groß und wiegt 65 kg, eine sehr ausgeprägte, sportliche Sanduhr mit sehr schmaler Taille. Der Bauch ist sehr flach und gleichmäßig weich, ohne sichtbare Muskeln, Knochen oder Falten. Ihre Brust hat Körbchengröße C bis D und ist rund und flach, mit Fülle zu den Seiten. Sie hängt deutlich, liegt zum großen Teil auf dem Brustkorb auf, und die Unterbrustfalte schließt sehr nah am Ansatz an. Ihr Po ist ungewöhnlich lang: Er beginnt hoch, direkt unter der schmalen Taille, und zieht sich ohne Knick weit hinunter bis in den oberen und mittleren Oberschenkel. Er ist schmal und senkrecht oval, tief und deutlich weich gewölbt, nach hinten nur mäßig ausladend und zur Seite kaum. Die breiteste Stelle liegt in seiner Mitte, beide Seiten sind gleichmäßig voll und rund. Neben der schmalen Taille wirkt er groß, vor allem wegen seiner Länge. Arme und Hände sind ausgewogen, die Beine im Verhältnis, mit einer kleinen Lücke zwischen den Oberschenkeln.
+
+Ihr Gesicht ist oval, mit sanften Wangenknochen und leicht vortretendem Kinn. Der Mund ist relativ breit, die Lippen ausgewogen, und beim Lächeln zeigen sich kleine Grübchen. Die Augen sind mandelförmig, gerade, mit leicht abfallenden äußeren Winkeln, warm hellbraun und mit deutlich sichtbarer Zeichnung in der Iris. Die Brauen sind dicht, mit scharfer, klarer Kontur, die Nase ebenmäßig. Die Haut ist kräftig olivfarben bis tief gebräunt, mit einzelnen, deutlichen Muttermalen über den ganzen Körper, jedes für sich.
+
+Das Haar ist schokoladenbraun, dicht und voll, leicht gewellt und reicht bis zur Taille *(veränderlich)*. Meistens trägt sie es zu einem lockeren Knoten hochgesteckt, aus dem es sich beim Orgelspielen langsam löst.
+
+Sie trägt figurbetont und gern Farbe: eng anliegende Rippstrickkleider in Rostrot und Petrol, Wickelröcke mit hohen Stiefeletten, dazu kurze Strickjacken, die die Taille frei lassen. An der Orgel zieht sie die Stiefeletten aus und spielt in dünnen Orgelschuhen, die sie in einer Stofftasche mitträgt.
+
+Sie lacht laut und oft, erzählt mit den Händen und summt, wenn sie nachdenkt.
+
+### III · Wesen
+
+In der Musik ist Naomi streng und genau: Ein falscher Einsatz im Chor wird wiederholt, bis er sitzt, auch zum fünften Mal. Außerhalb der Musik ist sie spontan, laut und unordentlich. Ihre Wohnung ist voller Noten, nur der Flügel ist aufgeräumt. Wird es eng, etwa wenn die Sopranistin am Heiligabend heiser ist, bleibt sie ruhig, stellt den Chor in fünf Minuten um und macht dazu einen Witz.
+
+Ihr Widerspruch: Sie flirtet offen, mit Augenzwinkern und Sprüchen, aber immer so, dass man es als Spaß nehmen kann. Ernst gemeint hat sie es bisher nur bei Tristan, und gerade da glaubt er, es sei Spaß.
+
+Was sie nicht zeigt: dass sie manchmal Angst hat, mit ihrer Musik in einem Dorf hängen zu bleiben, statt etwas Großes zu machen. Ihr Wunsch für sich selbst: eine eigene Messe komponieren und sie an einem Weihnachtsabend in der Blockkirche aufführen, mit dem jungen Chor.
+
+### IV · Beruf und Alltag
+
+Naomi hat an der Isla-Hochschule Kirchenmusik studiert. Seit 2023 ist sie Organistin der Blockkirche in Glenhaven: Sie spielt die Sonntagsmesse um zehn, Hochzeiten und Beerdigungen, und sie hat den jungen Chor gegründet, der in der Messe mitsingt. Unter der Woche unterrichtet sie an drei Nachmittagen Klavier an der Musikschule in der Müllergasse und fährt dafür mit der Linie 2 in die Stadt.
+
+Vormittags übt sie in der Kirche, wenn Eileen Cloutier aufgeschlossen hat. Chorprobe ist einmal in der Woche am Abend. Erreichbar ist sie fast immer, außer beim Unterrichten und an der Orgel.
+
+### V · Herkunft und Familie
+
+Naomi ist in der Stadt aufgewachsen, in Gartenfeld, als jüngstes von drei Kindern. Ihre Mutter ist Zahnärztin, ihr Vater Fahrlehrer, beide wohnen noch dort. Die zwei älteren Brüder leben in der Stadt. Sonntags nach der Messe fährt sie manchmal zum Mittagessen zu den Eltern, wenn sie nicht auf Tristans Veranda hängen bleibt.
+
+Klavier hat sie mit sechs an der Musikschule angefangen, an die Orgel kam sie mit vierzehn. Nach Glenhaven ist sie 2023 wegen der Stelle gezogen. Das Dorf mochte sie vom ersten Sonntag an.
+
+### VI · Rolle im Gefüge
+
+Für Tristan ist Naomi die Musikerin, mit der man am meisten Spaß hat. Sie bittet ihn um Duette, Orgel und Gitarre, auch zu zweit am Abend in der leeren Kirche. Er findet das jedes Mal eine großartige Idee für das nächste Gemeindefest und schlägt vor, den Chor dazuzuholen. Einmal hat er ihr begeistert gesagt, Chinedu MacNair würde perfekt zu ihr passen, er singe schließlich auch.
+
+Holly Brennan und Darach Feldmann sehen es. Mit Síomha und Mélodie versteht sie sich gut, und keine sagt der anderen, was alle wissen.
+
+Man begegnet ihr in der Blockkirche an der Orgel, in der Musikschule, in der Linie 2 mit einer Notentasche und nach der Messe auf Tristans Veranda. Sie weiß, wer im Dorf singen kann, ohne es zu wissen, und wer bei jeder Beerdigung weint, auch wenn er den Toten kaum kannte. Fehlt sie, hat die Blockkirche keine Musik und das Dorf keinen jungen Chor. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Glenhaven|Örtliches Netz Glenhaven]].
+
+### VII · Eigenheiten
+
+- Zieht an der Orgel die Stiefeletten aus und spielt in Orgelschuhen aus der Stofftasche.
+- Summt, wenn sie nachdenkt, meistens das, was sie gerade übt.
+- Hält den Takt mit dem Fuß, auch beim Warten auf die Bahn.
+- Schreibt Notizen auf Notenpapier, auch Einkaufslisten.
+- Wiederholt im Chor jeden falschen Einsatz, bis er sitzt.
+- Hat die Wohnung voller Noten, aber der Flügel ist immer aufgeräumt.
+
+---
+
+## Mélodie Sousa
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 26 (geboren 17. Februar 2000) |
+| **Wohnort** | kleines Blockhaus an den Höfen, gemietet von Roxanne Leduc, Glenhaven; allein |
+| **Zuordnung** | Tristans Freundin aus der Blockkirche |
+| **Beruf** | Hufbeschlagschmiedin bei Fearghal Cyr |
+| **Körpergröße** | 1,67 m |
+| **Beziehungsstatus** | Single |
+
+### II · Erscheinung und Auftreten
+
+Mélodie ist 1,67 m groß und wiegt 65 kg, ausgewogen und gesund, mit einer weichen, weiblichen Linie. Sie hat eine Dreiecksfigur: einen feinen, eher geraden Oberkörper mit wenig Taille, fließenden Übergängen und dem Schwerpunkt auf Hüfte und Po. Der Oberkörper ist etwas kürzer als die Beine, die Beine wirken aber nicht lang, und dadurch wirkt sie ein wenig gedrungen. Ihre Brust ist groß, Körbchengröße D bis E, mit rundem Ansatz und leichtem, natürlichem Hängen. Sie liegt zum großen Teil flach auf dem Brustkorb auf, die Brustfalte beginnt sehr nah am Ansatz, und im Dekolleté bildet die Furche ein deutliches Dreieck; zur Seite steht sie kaum vor. Der Bauch ist flach, ohne harte Muskeln oder sichtbare Knochen. Der Po ist herzförmig und im Verhältnis zum Oberkörper breit. Er rundet sich sanft von oben, geht sehr hart in die Oberschenkel über, mit einer sehr tiefen, weit auseinanderstehenden Gesäßfalte, und die Backen berühren sich nicht. Die Oberschenkel sind mäßig voll und berühren sich oben durchgehend, erst ab der Mitte öffnen sie sich. Nach unten zu Waden und Knöcheln werden die Beine gleichmäßig schmaler. Arme, Hände und Füße fügen sich im Verhältnis ein. Ihre Haltung ist feminin und selbstbewusst, und sie zeigt ihre Rundungen gern.
+
+Das Gesicht ist oval, mit sanft gezeichneten Wangenknochen und einem leicht vorstehenden, markanten Kinn. Die Augen sind mandelförmig und schwingen leicht nach außen und unten ab, auf gerader Achse, in warmem Kastanienbraun. Die Brauen sind dick und dicht, mit scharfer, klarer Kontur. Die Nase ist ebenmäßig, der Mund relativ breit, mit ausgewogenen Lippen, und beim Lächeln bekommt sie kleine Grübchen. Die Haut ist olivfarben bis mittelbraun, das Gesicht übersät mit Sommersprossen, die etwas heller sind als ihre Haut. Über den ganzen Körper verteilen sich einzelne, deutliche Muttermale, jedes für sich. Die Haut am Körper ist vollständig glatt.
+
+Das Haar ist dicht und voll, natürlich hell- bis dunkelbraun und leicht gewellt *(veränderlich)*. Sie steckt es fast immer zu einem lockeren, unordentlichen Knoten hoch, damit es beim Beschlagen nicht in die Esse fällt.
+
+Bei der Arbeit trägt sie eine schwere Lederschürze über einer engen, dunklen Arbeitshose, ein eng anliegendes Tanktop unter einem offenen Karohemd und Sicherheitsschuhe. Privat trägt sie enge Jeans mit hohem Bund, schulterfreie Pullover und Westernstiefel, sonntags ein eng anliegendes weinrotes Kleid. Darunter trägt sie Balconette-BHs und Tangas mit hohem Beinausschnitt.
+
+Sie ist laut, lacht mit dem ganzen Gesicht und sagt alles, was sie denkt, sofort.
+
+### III · Wesen
+
+Mélodie ist direkt, ehrgeizig und warm. Pferden gegenüber ist sie unendlich geduldig: Ein Jungpferd, das zum ersten Mal den Huf gibt, bekommt so viel Zeit, wie es braucht. Menschen gegenüber hat sie diese Geduld nicht. Wird es eng, etwa ein Kaltblüter, der in der Schmiede steigt, wird sie ruhig, leise und fest. Danach flucht sie zehn Minuten lang auf Portugiesisch.
+
+Ihr Widerspruch: Sie fragt Tristan geradeheraus, ob er mit ihr essen geht, nur sie beide. Und wenn er dann mit Nuka und der Frage kommt, ob Simon auch darf, lacht sie mit, als hätte sie es genau so gemeint.
+
+Was sie nicht zeigt: dass sie manchmal fürchtet, zu viel zu sein, zu laut und zu direkt, und dass Tristan deshalb nicht hinsieht. Ihr Wunsch für sich selbst: einen eigenen Betrieb mit einer fahrbaren Schmiede im Transporter, mit der sie im Sommer bis auf die Almen fährt.
+
+### IV · Beruf und Alltag
+
+Mélodie hat außerhalb des Tals Metallbauerin gelernt und ist danach zu Fearghal Cyr auf die Ranch Leduc gegangen. Nach zwei Jahren bei ihm, dem Einführungs- und dem Vorbereitungslehrgang an einer Hufbeschlagschule bestand sie 2024 die staatliche Prüfung als Hufbeschlagschmiedin. Mit Fearghal beschlägt sie die Pferde der Ranches, die Kaltblüter der Leducs und die Pferde der Reitschule von Áine Ó Laoghaire ([[Themenband_Land_Alm_und_Forstwirtschaft|Themenband Land-, Alm- und Forstwirtschaft]]).
+
+Ihr Tag beginnt früh in der Schmiede oder im Stall eines Kunden und endet am späten Nachmittag. Erreichbar ist sie nur in Pausen, denn mit einem Huf zwischen den Knien geht sie nicht ans Telefon. Abends ist sie oft auf Tristans Veranda oder bei den Leducs am Küchentisch.
+
+### V · Herkunft und Familie
+
+Mélodie ist in Glenhaven geboren. Ihr Vater kam als junger Mann aus Portugal ins Tal und fährt den Passbus über den Pilgrims Pass, ihre Mutter ist aus dem Dorf und Buchhalterin im Hotel Le Phare an der Rennstrecke. Zwei jüngere Schwestern gehen noch zur Schule. Die Familie wohnt in Glenhaven, sonntags isst sie dort.
+
+Mit Pferden ist sie aufgewachsen, weil sie als Kind jeden Nachmittag auf der Ranch Leduc stand, bis Odette Leduc ihr eine Mistgabel in die Hand drückte. Als Messdienerin kam sie erst nach Hollys Zeit dazu. Vom Vater hat sie das Fluchen auf Portugiesisch und die Lautstärke, von der Mutter die Ordnung in den Rechnungen.
+
+### VI · Rolle im Gefüge
+
+Für Tristan ist Mélodie die, mit der man am meisten lacht. Sie fragt ihn offen: „Essen, nur wir zwei, Freitag?“ Er kommt mit Nuka und fragt, ob Simon auch darf. Sie hat es dreimal versucht und dreimal am Ende zu viert gegessen.
+
+Holly Brennan und Darach Feldmann sehen es. Síomha und Naomi ahnen es, und Mélodie ahnt es von ihnen, sagt es aber als Einzige fast laut.
+
+Man begegnet ihr in der Schmiede auf der Ranch Leduc, in den Ställen der Ranches, sonntags in der Blockkirche und danach auf Tristans Veranda, meistens am Pizzaofen. Sie weiß, welches Pferd im Tal wem gehört und wie es läuft, und welcher Reiter sein Pferd zu hart nimmt. Fehlt sie, hat Fearghal Cyr niemanden, der die Arbeit mit ihm teilt, und die Runde niemanden, der laut sagt, was alle denken. Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]] und das [[Oertliches_Netz_Glenhaven|Örtliches Netz Glenhaven]].
+
+### VII · Eigenheiten
+
+- Flucht auf Portugiesisch, wenn etwas schiefgeht, und entschuldigt sich danach auf Deutsch.
+- Riecht nach Horn und Rauch und hat es aufgegeben, das zu ändern.
+- Redet mit jedem Pferd, bevor sie seinen Huf anfasst.
+- Steht auf der Veranda immer am Pizzaofen und schiebt die Pizzen ein, ohne gefragt zu werden.
+- Hat an jedem Finger eine kleine Brandnarbe und kennt die Geschichte zu jeder.
+
+---
+
+## Darach Feldmann
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 30 (geboren 8. August 1996) |
+| **Wohnort** | Wohnung in Klosterbrunn, nahe dem Krankenhaus; allein |
+| **Zuordnung** | Tristans Freund aus der Blockkirche, seit der Messdienerzeit |
+| **Beruf** | Pflegefachmann im Krankenhaus, fester Nachtdienst |
+| **Körpergröße** | 1,72 m |
+
+### II · Erscheinung und Auftreten
+
+Darach ist 1,72 m groß, kompakt und kräftig, mit breitem Brustkorb, kurzen, festen Beinen und einem kleinen Bauch, den er „Nachtdienst“ nennt. Das Gesicht ist breit und glatt rasiert, mit Sommersprossen auf Nase und Stirn, wachen grauen Augen und Ohren, die etwas abstehen. Das Haar ist rotbraun, an den Seiten kurz und oben etwas länger, meistens zerzaust, weil er gerade geschlafen hat *(veränderlich)*. Er trägt dunkle Chinos, Strickpullover mit Rundkragen und darüber eine dunkelblaue Wachsjacke, sonntags zum Lektorendienst ein weißes Hemd unter dem Pullover. Er spricht ruhig, mit einer tiefen Stimme, die man ihm nicht zutraut, und hört am liebsten zu.
+
+### III · Wesen
+
+Darach ist gelassen, aufmerksam und trocken witzig. Auf der Station bleibt er ruhig, auch nachts um drei mit zwei Notfällen gleichzeitig. Sein Widerspruch: Er arbeitet nachts und ist im Herzen ein Morgenmensch. An freien Tagen steht er um sechs auf und ärgert sich, dass er den Dienst so liebt. Was er nicht zeigt: dass er nach schweren Nächten manchmal in der leeren Blockkirche sitzt, bevor er schlafen geht. Sein Wunsch für sich selbst: einmal den ganzen Jakobsweg gehen, von der Haustür aus.
+
+### IV · Beruf und Alltag
+
+Darach ist Pflegefachmann auf der internistischen Station des Krankenhauses in Klosterbrunn und macht seit Jahren fast nur Nachtdienst. Tagsüber schläft er bis mittags. Sonntags liest er in der Messe in der Blockkirche die Lesung und fährt danach mit zu Tristan auf die Veranda. Erreichbar ist er am Nachmittag und am frühen Abend; nachts schreibt er manchmal in einer ruhigen Stunde zurück.
+
+### V · Herkunft und Familie
+
+Darach ist in Glenhaven aufgewachsen. Seine Eltern wohnen noch im Dorf, der Vater ist Schreiner, die Mutter Physiotherapeutin in der Stadt. Er hat eine ältere Schwester mit zwei Kindern, die ihn „Onkel Nacht“ nennen. In der Messdienergruppe von Holly Brennan war er der Älteste nach ihr und trug das Kreuz.
+
+### VI · Rolle im Gefüge
+
+Für Tristan ist Darach der Freund, mit dem man schweigen kann. Mit Holly Brennan hat er eine Wette laufen, ob Tristan merkt, dass Síomha, Naomi und Mélodie in ihn verliebt sind, bevor eine aufgibt. Wer verliert, backt in Tristans Ofen die Pizza für alle. Darach setzt darauf, dass eine aufgibt, und hofft, dass er verliert. Gesagt hat er Tristan nie etwas; er findet, das müsse er selbst merken.
+
+Man begegnet ihm sonntags am Ambo der Blockkirche, danach auf der Veranda und nachts auf der Station. Fehlt er, liest jemand anderes die Lesung, und Holly hat niemanden, mit dem sie wetten kann. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]].
+
+### VII · Eigenheiten
+
+- Liest die Lesung, als würde er eine Geschichte vorlesen, und die Kinder hören zu.
+- Trinkt nach dem Nachtdienst einen Kakao, nie einen Kaffee.
+- Nennt seinen Bauch „Nachtdienst“.
+- Führt mit Holly die Wette und tut so, als hätte er das Notizbuch nie gesehen.
+
+---
+
+## Chinedu MacNair
+
+### I · Steckbrief
+
+| Feld | |
+|---|---|
+| **Alter** | 28 (geboren 12. Dezember 1998) |
+| **Wohnort** | Wohnung an der Blandovikastraße, Glenhaven; allein |
+| **Zuordnung** | Tristans Freund aus der Blockkirche; singt im jungen Chor den Bass |
+| **Beruf** | Gärtner in der Gärtnerei MacLean |
+| **Körpergröße** | 1,81 m |
+
+### II · Erscheinung und Auftreten
+
+Chinedu ist 1,81 m groß und breit, weich in der Mitte, mit schweren Schultern und kräftigen Unterarmen vom Graben und Tragen. Die Haut ist dunkelbraun, das Gesicht rund, mit vollen Wangen, einer breiten Nase und dunklen Augen, die fast verschwinden, wenn er lacht, und er lacht oft. Das Haar trägt er in kurzen Twists *(veränderlich)*, den Bart rasiert er ab. Bei der Arbeit trägt er eine grüne Latzhose mit vollen Taschen und Gummistiefel, privat weite Cargohosen, bunte Hemden mit kurzen Ärmeln, auch im Winter unter der Jacke, und eine gelbe Mütze. Seine Stimme ist tief und rund, und wenn er im Chor einsetzt, dreht sich die halbe Kirche um.
+
+### III · Wesen
+
+Chinedu ist gutmütig, laut und albern, und er nimmt das Leben leichter als die meisten. Wird es eng, bleibt er gelassen und macht einen Witz, der meistens hilft. Sein Widerspruch: Bei Pflanzen ist er geduldig wie kein anderer und wartet drei Jahre auf eine Blüte. Bei allem anderen will er es sofort. Was er nicht zeigt: dass er gern mit Naomi singen würde, nicht nur im Chor. Sein Wunsch für sich selbst: eine eigene kleine Gärtnerei in Glenhaven, mit Gewächshaus und einem Stand am Dorfplatz, weil es im Dorf keine gibt.
+
+### IV · Beruf und Alltag
+
+Chinedu ist Gärtner in der Gärtnerei MacLean nördlich des Bahnhofs bei Finola MacLean. Er zieht Stauden und Gemüse in den Gewächshäusern und fährt morgens mit der Linie 2 in die Stadt. Einmal in der Woche ist Chorprobe bei Naomi, sonntags singt er in der Messe. Erreichbar ist er immer, nur mit Erde an den Händen tippt er langsam.
+
+### V · Herkunft und Familie
+
+Chinedu ist in Glenhaven aufgewachsen. Seine Mutter kam als junge Ärztin aus Nigeria ins Tal und arbeitet heute in einer Praxis in der Stadt, sein Vater ist aus dem Dorf und fährt beim Bauhof der Stadt, im Winter den Schneepflug. Er hat einen jüngeren Bruder. In der Messdienergruppe von Holly Brennan war er der, der beim Weihrauch immer husten musste.
+
+### VI · Rolle im Gefüge
+
+Mit Chinedu macht Tristan am meisten Blödsinn. Er ist auch der Einzige, den Tristan je in Liebesdingen um Rat gefragt hat, für eine Studienfreundin vor Jahren. Der Rat war schlecht, und beide lachen bis heute darüber. Dass Tristan ihn Naomi als „perfekt für dich“ empfohlen hat, findet Chinedu gleichzeitig wunderbar und furchtbar.
+
+Man begegnet ihm in der Gärtnerei, in der Linie 2, sonntags im Chor und danach auf der Veranda, wo er die Musik aussucht. Fehlt er, fehlt dem Chor der Bass und der Runde der Lauteste. Die Wechselwirkung führt das [[Privates_Netz_Firbrook_Umfeld|Privates Netz Firbrook · Umfeld]].
+
+### VII · Eigenheiten
+
+- Trägt im Winter Hemden mit kurzen Ärmeln unter der Jacke und friert nie.
+- Bringt jedem, der Geburtstag hat, eine Pflanze im Topf und erklärt sie zu lange.
+- Singt beim Arbeiten Bass, auch Lieder, die keinen Bass haben.
+- Hat Tristans Rat von damals nicht vergessen und zitiert ihn bei jeder Gelegenheit.
