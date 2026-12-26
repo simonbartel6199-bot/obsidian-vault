@@ -52,7 +52,7 @@ dokumentart: kanon
 - **Antrieb:** 6,2-l-HEMI-V8 mit Kompressor, 527 kW (717 PS) und 881 Nm; TorqueFlite-Achtgang-Automatik, Hinterradantrieb; Verbrauch 19,9 l/100 km kombiniert.
 - **Maße und Massen:** 5.100 × 1.905 × 1.478 mm; Radstand 3.058 mm; Leergewicht rund 2.075 kg; Kofferraum 456 l.
 - **Ausführung:** Weiß, innen Laguna-Leder in Schwarz; adaptive Dämpfung, Competition-Fahrwerk, Brembo-Sechskolbenbremsen vorn, 20-Zoll-Räder in Low-gloss Black, Harman Kardon mit 19 Lautsprechern; seit Oktober 2026 über das Autohaus Webb geleast; gewartet in der Werkstatt von Webb.
-- **Stellplatz:** 3,0 × 5,5 m auf dem Kiesplatz, Wallbox am Holzpfosten.
+- **Stellplatz:** 3,0 × 5,5 m auf dem Kiesplatz.
 
 #### M3 · BMW M3 E46 Coupé · 2004 · Werkstatt Griffin, Candlewick
 
