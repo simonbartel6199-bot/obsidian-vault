@@ -12,7 +12,7 @@ tags:
 ---
 # Nachtschwestern
 
-Clan von Frauen, die mit einem magischen Ichor aus der Tiefe des Planeten arbeiten. Sie herrschen über die [[Nachtbrüder]].
+Clan von Frauen, die mit einem magischen Ichor aus der Tiefe des Planeten arbeiten. Sie herrschen über die [[Nachtbrüder]]. Mehr zur Lebensweise und Bewaffnung steht in [[Nachtschwestern (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

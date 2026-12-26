@@ -14,7 +14,7 @@ tags:
 ---
 # Intergalaktischer Bankenclan
 
-Einer der mächtigsten Konzerne der Galaxis.
+Einer der mächtigsten Konzerne der Galaxis. Mehr zur Lebensweise und Bewaffnung steht in [[Bankenclan (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

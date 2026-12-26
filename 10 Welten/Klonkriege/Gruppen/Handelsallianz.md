@@ -11,7 +11,7 @@ tags:
 ---
 # Handelsallianz
 
-Vertreten im Rat und im Senat der Separatisten.
+Vertreten im Rat und im Senat der Separatisten. Mehr zur Lebensweise und Bewaffnung steht in [[Handelsallianz (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

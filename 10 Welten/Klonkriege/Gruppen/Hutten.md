@@ -13,7 +13,7 @@ tags:
 ---
 # Hutten
 
-Große, schneckenartige Wesen, die bis zu 1.000 Jahre alt werden. Sie stammen eigentlich von Varl und sprechen Huttisch. Die Gesellschaft ist in Clans gegliedert, die Kajidics. Der Hutten-Clan beherrscht große Teile der Unterwelt.
+Große, schneckenartige Wesen, die bis zu 1.000 Jahre alt werden. Sie stammen eigentlich von Varl und sprechen Huttisch. Die Gesellschaft ist in Clans gegliedert, die Kajidics. Der Hutten-Clan beherrscht große Teile der Unterwelt. Mehr zur Lebensweise und Bewaffnung steht in [[Hutten (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

@@ -11,7 +11,7 @@ tags:
 ---
 # Techno-Union
 
-Baut Kampfdroiden, Fahrzeuge und Schiffe.
+Baut Kampfdroiden, Fahrzeuge und Schiffe. Mehr zur Lebensweise und Bewaffnung steht in [[Techno-Union (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

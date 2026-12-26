@@ -12,7 +12,7 @@ tags:
 ---
 # Galaktische Republik
 
-Wird vom Galaktischen Senat regiert. Amtssprache ist Galaktisches Basic.
+Wird vom Galaktischen Senat regiert. Amtssprache ist Galaktisches Basic. Mehr zur Lebensweise und Bewaffnung steht in [[Republik und Senat]].
 
 | Merkmal | Angabe |
 |---|---|

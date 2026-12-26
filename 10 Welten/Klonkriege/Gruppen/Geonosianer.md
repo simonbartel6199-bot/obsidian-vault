@@ -11,7 +11,7 @@ tags:
 ---
 # Geonosianer
 
-Rund 1,7 m groß, leben in turmartigen Stöcken mit einem Schwarmbewusstsein.
+Rund 1,7 m groß, leben in turmartigen Stöcken mit einem Schwarmbewusstsein. Mehr zur Lebensweise und Bewaffnung steht in [[Geonosianer (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

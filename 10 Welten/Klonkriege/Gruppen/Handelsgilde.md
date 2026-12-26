@@ -11,7 +11,7 @@ tags:
 ---
 # Handelsgilde
 
-Umfasst Agrarfirmen, Händler, Dienstleister und die Bergbaugilde. Wird von den Gossam geführt und ist Konkurrentin der [[Handelsallianz]].
+Umfasst Agrarfirmen, Händler, Dienstleister und die Bergbaugilde. Wird von den Gossam geführt und ist Konkurrentin der [[Handelsallianz]]. Mehr zur Lebensweise und Bewaffnung steht in [[Handelsgilde (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|

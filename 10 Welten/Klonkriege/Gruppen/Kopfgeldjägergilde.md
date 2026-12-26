@@ -11,7 +11,7 @@ tags:
 ---
 # Kopfgeldjägergilde
 
-Regelt das Geschäft der Kopfgeldjäger, vermittelt Aufträge und hat einen eigenen Kodex.
+Regelt das Geschäft der Kopfgeldjäger, vermittelt Aufträge und hat einen eigenen Kodex. Mehr zur Lebensweise und Bewaffnung steht in [[Kopfgeldjäger]].
 
 | Merkmal | Angabe |
 |---|---|

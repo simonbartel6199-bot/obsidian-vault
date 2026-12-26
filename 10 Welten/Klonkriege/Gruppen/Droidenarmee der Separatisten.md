@@ -12,7 +12,7 @@ tags:
 ---
 # Droidenarmee der Separatisten
 
-Größte Droidenarmee der Geschichte und zahlenmäßig stärker als die Klonarmee.
+Größte Droidenarmee der Geschichte und zahlenmäßig stärker als die Klonarmee. Mehr zur Lebensweise und Bewaffnung steht in [[Kampfdroiden]].
 
 | Merkmal | Angabe |
 |---|---|

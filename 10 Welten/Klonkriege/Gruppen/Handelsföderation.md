@@ -11,7 +11,7 @@ tags:
 ---
 # Handelsföderation
 
-Wird von Neimoidianern geführt und hat eine eigene Armee und einen Sitz im Senat.
+Wird von Neimoidianern geführt und hat eine eigene Armee und einen Sitz im Senat. Mehr zur Lebensweise und Bewaffnung steht in [[Handelsföderation (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|
