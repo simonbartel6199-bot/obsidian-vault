@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 38 Jahre · Teamchefin und Fahrerin von Protheroe Motorsport · Hang · 59 · Teamchefin · Fahrer · Teamchefin und Fahrerin, Startnummer 59 · Candlewick
 
 ## Stichworte
-- kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport). *(Entwurf)*
+- kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport)
 - McLaren 720S GT3 Evo
 - Protheroe Motorsport, Candlewick
 - In Candlewick aufgewachsen, als Jugendliche im Nachwuchsteam des Clubs in der Formelserie

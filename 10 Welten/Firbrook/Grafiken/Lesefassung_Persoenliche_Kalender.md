@@ -29,8 +29,8 @@ Laufend:
 - 2. Mittwoch im Monat ab 19:30 Uhr — Gemeinsame Übung beider Wachen · wechselnd · Freiwillige Feuerwehr · Organisationsband Feuerwehr, Kap. 11
 - Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · mit Tristan Gallant · Vollprofil Tristan, Kap. XIV
 - Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich · Rettungswache am Krankenhaus · Malteser Rettungsdienst · Organisationsband Rettungsdienst, Kap. 4
-- 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender *(Entwurf)*
-- Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde *(Entwurf)*
+- 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender
+- Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde
 - Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · Terminkalender, Kap. 1
 - Letzter Sonntag im Monat, nach dem Gottesdienst — der lange Tisch, das gemeinsame Essen der Gemeinde; Simon kocht · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · mit Cailean Iwanow · Terminkalender, Kap. 1
 

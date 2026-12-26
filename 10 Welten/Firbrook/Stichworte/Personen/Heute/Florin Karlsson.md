@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen
-- Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch. *(Entwurf)*
+- Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch
 
 ## Verbunden mit
 - 

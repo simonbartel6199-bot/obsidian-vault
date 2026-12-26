@@ -327,7 +327,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 **Cole Bobby (30), Fahrzeugingenieur** — Renningenieur für Simon bei Firglen Racing, betreut den Audi mit der Startnummer 87; arbeitet in der Werkstatt von Morcant Griffin. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].
 
 
-**Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport** — Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
+**Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport** — Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport).
 
 ### Hang
 
@@ -366,7 +366,7 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 **Bénédicte Rostami (58), Restauratorin für Gemälde** — fährt beim historischen Rennen einen Porsche 911 Carrera RSR 2.8, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport).
 
 
-**Fergie Protheroe (38), Teamchefin und Fahrerin von Protheroe Motorsport** — kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport). *(Entwurf)*
+**Fergie Protheroe (38), Teamchefin und Fahrerin von Protheroe Motorsport** — kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport).
 
 ### Bergwerk
 

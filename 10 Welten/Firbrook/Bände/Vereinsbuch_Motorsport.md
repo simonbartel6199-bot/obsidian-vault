@@ -217,7 +217,7 @@ dokumentart: kanon
 
 **Rhena Valentin (28), Fahrerin, Startnummer 28, BMW M240i Racing** — Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.
 
-**Sioned Keating (51), Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series** — Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt. Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld. Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren. *(Entwurf)*
+**Sioned Keating (51), Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series** — Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt. Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld. Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren.
 
 ## Kapitel 5 · Historisches Rennen
 
@@ -321,12 +321,12 @@ dokumentart: kanon
 
 **Nuria Verbeke (26), Renningenieurin der Startnummer 48** — Sie hat woanders studiert und dort ihre ersten Berufsjahre verbracht. Zurück ins Tal kam sie, weil ihr Vater Pflege braucht. Bei jeder Abstimmung fragt sie zuerst nach dem Warum. Sie trägt eine Uhr zum Aufziehen und führt ihren Kalender auf Papier. Abends baut sie Modelle von Rennwagen und will darin so gut werden, dass man ihre Modelle vom Vorbild nicht mehr unterscheiden kann.
 
-### 6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*
+### 6.3 · Protheroe Motorsport, Candlewick
 
 | Feld | Angabe |
 |---|---|
 | **Gegründet** | 2026 |
-| **Sitz** | Halle hinter dem Haus der Protheroes am Hang in Candlewick *(offen)* |
+| **Sitz** | Candlewick |
 | **Fahrzeuge** | zwei McLaren 720S GT3 Evo, ein Lastwagen mit Auflieger |
 | **Startnummern** | 58 und 59 |
 | **Teamchefin** | Fergie Protheroe (38), fährt selbst |

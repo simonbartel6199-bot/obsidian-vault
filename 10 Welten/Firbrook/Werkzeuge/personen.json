@@ -1685,7 +1685,7 @@
   "name": "Alexis Donovan",
   "alter": 28,
   "rolle": "Rennfahrer bei Protheroe Motorsport",
-  "text": "Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -1898,7 +1898,7 @@
   "name": "Fergie Protheroe",
   "alter": 38,
   "rolle": "Teamchefin und Fahrerin von Protheroe Motorsport",
-  "text": "kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport). *(Entwurf)*",
+  "text": "kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport).",
   "band": "Buch_der_Menschen_Doerfer",
   "abschnitt": "Leise Verbindungen",
   "kopf": [
@@ -25241,7 +25241,7 @@
   "name": "Florin Karlsson",
   "alter": 30,
   "rolle": "Leiter der Band der Freien evangelischen Gemeinde",
-  "text": "probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen. Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch. *(Entwurf)*",
+  "text": "probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen. Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch.",
   "band": "Themenband_Kirchen_und_Glaube",
   "abschnitt": "Kirchenmusik",
   "kopf": [
@@ -32548,7 +32548,7 @@
   "name": "Sioned Keating",
   "alter": 51,
   "rolle": "Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series",
-  "text": "Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt. Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld. Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren. *(Entwurf)*",
+  "text": "Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt. Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld. Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren.",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
   "kopf": [
@@ -32985,11 +32985,11 @@
   "rolle": "Teamchefin",
   "text": "",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 6 · Firestone GT Series",
-   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+   "6.3 · Protheroe Motorsport, Candlewick"
   ],
   "zeile": 332,
   "art": "zelle"
@@ -33000,11 +33000,11 @@
   "rolle": "Fahrer",
   "text": "",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 6 · Firestone GT Series",
-   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+   "6.3 · Protheroe Motorsport, Candlewick"
   ],
   "zeile": 333,
   "art": "zelle"
@@ -33015,11 +33015,11 @@
   "rolle": "Fahrer",
   "text": "",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 6 · Firestone GT Series",
-   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+   "6.3 · Protheroe Motorsport, Candlewick"
   ],
   "zeile": 333,
   "art": "zelle"
@@ -33030,11 +33030,11 @@
   "rolle": "Teamchefin und Fahrerin, Startnummer 59",
   "text": "In Candlewick aufgewachsen, als Jugendliche im Nachwuchsteam des Clubs in der Formelserie. Danach fuhr sie zehn Jahre als bezahlte Fahrerin für fremde Teams in GT-Serien, nie an der Spitze, aber nie ohne Vertrag. Als die Firestone GT Series an den Ring kam, kam sie heim und gründete mit ihrem Ersparten und zwei Sponsoren aus dem Tal ein eigenes Team. Vor jedem Rennen schläft sie im Lastwagen, nicht im Hotel, und den Funk benutzt sie nur, wenn es sein muss. Will einmal in ihrem eigenen Wagen in ihrem eigenen Tal gewinnen, vor den Leuten, die sie als Kind am Zaun gesehen haben.",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 6 · Firestone GT Series",
-   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+   "6.3 · Protheroe Motorsport, Candlewick"
   ],
   "zeile": 335,
   "art": "prosa"
@@ -33045,11 +33045,11 @@
   "rolle": "Fahrer, Startnummer 58",
   "text": "Profi und der einzige bezahlte Fahrer im Team. Kam aus der Kartjugend des Clubs, fuhr danach als Nachwuchsfahrer eines Herstellers GT4 und GT3 bei Teams außerhalb des Tals und lernte dort Fergie Protheroe kennen. Für das Team zog er 2026 nach Candlewick; sein Gehalt kommt aus dem Geld der Sponsoren. Spricht mit seinem Wagen, bevor er einsteigt, und gibt es zu, wenn man ihn fragt. Will einmal einen Platz in einem Team der IGTC.",
   "band": "Vereinsbuch_Motorsport",
-  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick",
   "kopf": [
    "Vereinsbuch Motorsport · Automobilclub Salzpass",
    "Kapitel 6 · Firestone GT Series",
-   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+   "6.3 · Protheroe Motorsport, Candlewick"
   ],
   "zeile": 337,
   "art": "prosa"

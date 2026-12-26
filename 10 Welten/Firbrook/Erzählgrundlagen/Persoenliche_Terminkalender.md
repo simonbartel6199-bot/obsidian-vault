@@ -39,9 +39,9 @@ dokumentart: register
 
 **Mittwoch, 7 bis 19 Uhr — Tagdienst auf dem RTW, ehrenamtlich** · Rettungswache am Krankenhaus · Malteser Rettungsdienst · *formelbasiert* · [[Organisationsband_Rettungsdienst#4 · Standorte|Organisationsband Rettungsdienst, Kap. 4]]
 
-**1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender#Monatlich|Terminkalender]] *(Entwurf)*
+**1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender#Monatlich|Terminkalender]]
 
-**Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* *(Entwurf)*
+**Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert*
 
 **Sonntag 10:30 Uhr — Gottesdienst, am Schlagzeug der Band** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 

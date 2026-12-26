@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Barre Motorsport, Stonehaven
 - Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt
 - Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld
-- Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren. *(Entwurf)*
+- Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren
 
 ## Verbunden mit
 - [[Clio Barre]]

@@ -251,7 +251,7 @@ Die Chöre der Kirchen sind Vereine (Buch der kleinen Vereine); die Konzertreihe
 
 **Owen Leslie (36), Organist der Feldkirche** — Musiklehrer; lässt nach dem Gottesdienst die Kinder auf der kleinen Orgel ausprobieren, welcher Ton zu welcher Pfeife gehört.
 
-**Florin Karlsson (30), Leiter der Band der Freien evangelischen Gemeinde** — probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen. Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch. *(Entwurf)*
+**Florin Karlsson (30), Leiter der Band der Freien evangelischen Gemeinde** — probt am ersten Donnerstag im Monat mit der Band in der Kirche bei offener Tür und spielt dann quer durch, was die Band kann; wer vorbeikommt, darf mitsingen. Sonntags vor dem Gottesdienst spielt die Band die sechs oder sieben Lieder des Tages noch einmal durch.
 
 ### Das Kirchenjahr in der Stadt
 

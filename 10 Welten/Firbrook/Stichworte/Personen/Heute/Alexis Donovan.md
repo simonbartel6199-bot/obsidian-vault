@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 28 Jahre · Rennfahrer bei Protheroe Motorsport · Main Street · 58 · Fahrer · Fahrer, Startnummer 58 · Candlewick
 
 ## Stichworte
-- Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
+- Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport)
 - McLaren 720S GT3 Evo
 - Protheroe Motorsport, Candlewick
 - Profi und der einzige bezahlte Fahrer im Team

@@ -97,7 +97,7 @@ dokumentart: register
 
 **1. Samstag im Monat, April bis Oktober, 8–14 Uhr — Flohmarkt** · Speicherufer · Stadt, Amt 80 · *formelbasiert* · für alle
 
-**1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · für alle *(Entwurf)*
+**1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · für alle
 
 **2. Donnerstag im Monat, Oktober bis März, 19:30 Uhr — Lesung** · Lesesaal der Stadtbibliothek (ST-17) · Stadtbibliothek · *formelbasiert* · für alle
 
