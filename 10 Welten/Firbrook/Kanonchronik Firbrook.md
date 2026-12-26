@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-26 · `3d5b9cea` Ieuan von Eporedor im Buch der Menschen in der Fischerwiek (Sveinssonstraße), nicht mehr unter den Familien der Burg
+
+**Personen** (1)
+
+- Ieuan von Eporedor: Ort Unterstadt → Fischerwiek
+
 ## 2026-12-26 · `3c7180d5` Alexis Donovan: Profifahrer bei Protheroe Motorsport (Entwurf)
 
 **Personen** (1)
