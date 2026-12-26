@@ -29749,14 +29749,6 @@
 },
 "name": "Gottesdienst an Heiligabend"
 },
-"FB-T-00354": {
-"art": "termin",
-"f": {
-"ort": "Hauptplatz, rund um Grahams Brunnen",
-"regel": "Mittwoch und Samstag, 5 bis 13 Uhr"
-},
-"name": "Wochenmarkt"
-},
 "FB-T-00355": {
 "art": "termin",
 "f": {
@@ -29900,6 +29892,14 @@
 "regel": "Rennwochenenden der Firestone GT Series, ab 2027"
 },
 "name": "Zeiten je Wochenende nach dem Rennkalender, Kap. 1.3; Rennen über 55 Runden"
+},
+"FB-T-00373": {
+"art": "termin",
+"f": {
+"ort": "Hauptplatz, rund um Grahams Brunnen",
+"regel": "Mittwoch und Samstag, 5 bis 13 Uhr"
+},
+"name": "Wochenmarkt"
 },
 "FB-TM-00001": {
 "art": "team",
