@@ -24,8 +24,8 @@ Erreichbar über einen engen, niedrigen Gang, dessen Inschriften sich verdichten
 Auf der Rückseite: ein einzelner, vollkommen glatter Stein ohne Inschrift. Unter der Oberfläche liegt ein in der Macht eingebrannter Handabdruck, zu groß für [[Darth Vaelith]], passend für Morvaans linke Hand. Er leuchtet kaltblau auf und öffnet einen Abstieg, der sich als Spirale unter dem Tempel wieder nach oben windet: zwei Wege in dieselbe Kammer.
 
 ## Wächter
-- [[Schwerer Wächter]]
-- [[Tempel-Wächter]]
+- [[Schwerer Wächter]]: draußen am Tor
+- [[Tempel-Wächter]]: in der Kammer
 
 ## Ereignisse hier
 [[Kapitel 01 Kashyyyk – Annäherung]] bis [[Kapitel 09 Das Duell und die Flucht]]

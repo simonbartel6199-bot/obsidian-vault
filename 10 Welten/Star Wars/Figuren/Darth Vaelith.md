@@ -32,7 +32,7 @@ Schulterlanges, offenes, welliges Haar mit Mittelscheitel: links nur blond, rech
 ## Kleidung und Ausrüstung
 Schwarze Sith-Kimonorobe mit V-Ausschnitt und weiten Glockenärmeln, breite Lederschärpe, asymmetrischer Wickelrock, schwarze Hose, kniehohe Stiefel mit Kreuzgurten.
 
-**Lichtschwert:** glänzend weißer Zylinder mit polierten Silberringen, leuchtend roter Aktivierungsknopf, Emitter und Pommel in perforiertem Silber. Krimsonrote Klinge.
+**Lichtschwert** (nach dem Bild): schwarzer Griff mit rot leuchtenden Einlagen am oberen Ende, darunter dunkle Ringe, in der Griffzone ein goldener Längsstreifen zwischen feinem Reliefmuster, unten goldene Details und ein roter Abschluss. Krimsonrote Klinge.
 
 ## Persönlichkeit
 Intelligent, kreativ, scharfsinnig. Emotional deutlich instabiler als Morvaan, trägt ständig unterdrückten Zorn und Hass. Würde am liebsten kaum jemanden verschonen; Morvaan bremst sie regelmäßig. Steht oft mit verschränkten Armen da. Unter Stress leicht zu triggern.
@@ -73,7 +73,6 @@ Aggressiv, rücksichtslos, schnell, teils unsauber. Geistesmanipulation, Telekin
 [[Die Asche von Vael'Koth]], Kapitel 1 bis 3, 5 bis 9 und 11
 
 ## Offene Fragen
-- Das Bild zeigt einen dunklen Griff mit Rot und Gold, Charakterbibel und Bildprompt einen weißen mit Silber. Hier gilt der Text.
 - Robe: Die Charakterbibel sagt V-Ausschnitt (so auch das Bild), der lange Bildprompt einen hohen Halsabschluss.
 
 ## Quellen

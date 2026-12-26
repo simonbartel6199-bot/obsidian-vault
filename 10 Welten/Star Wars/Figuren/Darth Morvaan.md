@@ -32,7 +32,7 @@ Groß, breit gebaut, massiv, aber proportioniert. Europäisches Gesicht, helle H
 ## Kleidung und Ausrüstung
 Schlichte schwarze Sith-Robe im Tunikaschnitt, Ärmel enden vor dem Handgelenk, hosenartiger Unterteil, schmaler Gürtel. Keine Rüstung, kein Umhang, keine Kapuze. Für Reisen und nach Kämpfen gibt es ein separates dunkles Reisecape.
 
-**Lichtschwert:** gerader, gleichmäßiger Zylinder in schwarzem Gunmetal, unten zwei senkrechte Rillen, kleiner runder Goldknopf als Schalter, Emitter aus gestapelten Goldringen (keine Zinken), flacher Pommel mit feinem Golddetail. Krimsonrote Klinge.
+**Lichtschwert** (nach dem Bild): gerader weißer Griff mit goldenen Ringbändern und kleinen goldenen Gravuren, goldener Emitter mit mehreren langen Zinken, goldener Abschluss am Pommel. Krimsonrote Klinge.
 
 ## Persönlichkeit
 Kontrolliert, schwer, endgültig. Nicht laut, aber immer spürbar. Sucht Wissen, nicht Herrschaft, und denkt nicht in Seiten. Tötet nicht grundlos. Tiefe, ruhige, meist emotionslose Stimme, gewählte und präzise Sprache.
@@ -74,7 +74,6 @@ Vollkommene Beherrschung der Macht jenseits der Trennung von Hell und Dunkel. Er
 ## Offene Fragen
 - War er 35 oder 36, als er Seyna fand? Die Charakterbibel nennt beides (35 bei der Entdeckung, 36 bei der Aufnahme).
 - Seyna war bei der Aufnahme 16 und ist jetzt Anfang bis Mitte 20. Dann ist er heute über 40, wirkt aber wie Anfang bis Mitte 30. Absicht?
-- Das Bild zeigt einen weiß-goldenen Griff, der Text einen schwarzen mit Gold. Hier gilt der Text.
 
 ## Quellen
 [[Star Wars Charakterbibel.docx]] · [[Die Asche von VaelKoth Chronik.pdf]] · Bildprompt: [[Darth Morvaan Charakterprompt.pdf]]

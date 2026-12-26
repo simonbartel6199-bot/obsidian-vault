@@ -67,7 +67,7 @@ Sarkastisch und zynisch, herzlich, wortgewandt, diplomatisch. Der Sarkasmus ist 
 [[Die Asche von Vael'Koth]], Kapitel 1 bis 15
 
 ## Offene Fragen
-- Wann fand er den grünen Kristall? Die Chronik sagt „sechs Jahre zuvor … zwei Monate nach Daras Absturz“. Der Absturz liegt aber neun Jahre zurück.
+- Wann fand er den grünen Kristall? Die Chronik sagt „sechs Jahre zuvor … zwei Monate nach Daras Absturz“. Der Absturz liegt aber neun Jahre zurück. Im alten Chat nennt Leia ebenfalls „zwei Monate nach Daras Absturz“; die „sechs Jahre“ stehen nur in der Chronik. Vorschlag: knapp neun Jahre.
 
 ## Quellen
 [[Star Wars Charakterbibel.docx]] · [[Die Asche von VaelKoth Chronik.pdf]] · Bildprompt: [[Tolan Vesk Charakterprompt.pdf]]

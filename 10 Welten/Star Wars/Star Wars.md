@@ -55,5 +55,9 @@ Eigenständig und **kein Kanon** für diese Geschichte, auch wenn ein Tolan Vesk
 ## Quellen und Vorrang
 Bei Widerspruch gilt (Festlegung vom 26.12.2026): [[Die Asche von VaelKoth Chronik.pdf]], dann [[Star Wars Charakterbibel.docx]], dann ältere Notizen im Vault.
 
+Abweichungen von diesen Quellen, von Simon am 26.12.2026 festgelegt:
+- **Wächter:** Draußen am Tor kämpfen nur die schweren, in der Kammer nur die kleinen. Kapitel 6 und 8 weichen deshalb vom PDF ab.
+- **Lichtschwertgriffe von Morvaan und Vaelith:** Es gelten die Bilder, nicht Charakterbibel und Bildprompts.
+
 ## Übersichten
 - ![[Figuren.base]]

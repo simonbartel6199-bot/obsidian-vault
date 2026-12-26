@@ -7,7 +7,7 @@ nummer: 6
 plotstrang: "[[Die Asche von Vael'Koth]]"
 ort: "[[Koth'Vari-Tempel auf Kashyyyk]]"
 figuren:
-  - "[[Tempel-Wächter]]"
+  - "[[Schwerer Wächter]]"
   - "[[Tolan Vesk]]"
   - "[[Dara Mell]]"
   - "[[Darth Vaelith]]"
@@ -19,11 +19,11 @@ tags:
 
 # Kapitel 06 Der zweite Schwung
 
-*Aus der Chronik „Die Asche von Vael’Koth“, Bild 06, im Wortlaut.*
+*Aus der Chronik „Die Asche von Vael’Koth“, Bild 06, an einer Stelle angepasst: Der schwere Wächter kämpft draußen am Tor, die kleinen erst in der Kammer (Festlegung vom 26.12.2026).*
 
-Das Tor öffnet sich erneut. Diesmal kommt eine andere Art von Wächter heraus: kleiner, schneller, in leichterer Rüstung, bewaffnet mit einem smaragdgrünen Schwert, das kein Lichtschwert ist. Tolan und Dara gehen aus der Meditation nahtlos in den Kampf über — ein wahnwitzig schnelles Duell, dem mit bloßem Auge kaum zu folgen ist. Vaelith ist tief beeindruckt von Tolans eleganter, einhändiger Schnelligkeit.
+Das Tor öffnet sich erneut. Diesmal kommt ein einzelner schwerer Wächter heraus, größer als die drei zuvor, bewaffnet mit einer Hellebarde mit saphirgrüner Klinge. Tolan und Dara gehen aus der Meditation nahtlos in den Kampf über.
 
-Tolan und Dara verstehen sich blind, taub und stumm. Sie überlisten die Wächter und schaffen es durch das Tor in den Tempel. Vaelith greift an, um ebenfalls hineinzukommen — doch sie ist der Wache nicht gewachsen und geht zu Boden; Morvaan muss eingreifen und sie retten, bevor die smaragdgrüne Klinge sie trifft. In diesem Moment schließt sich die Tür vor ihnen. Morvaan und Vaelith bleiben ausgesperrt.
+Tolan und Dara verstehen sich blind, taub und stumm. Sie überlisten den Wächter und schaffen es durch das Tor in den Tempel. Vaelith greift an, um ebenfalls hineinzukommen — doch sie ist der Wache nicht gewachsen und geht zu Boden; Morvaan muss eingreifen und sie retten, bevor die saphirgrüne Klinge sie trifft. In diesem Moment schließt sich die Tür vor ihnen. Morvaan und Vaelith bleiben ausgesperrt.
 
 ---
 ← [[Kapitel 05 Eine brüchige Allianz]] · [[Kapitel 07 Zwei Wege in die Tiefe]] →
