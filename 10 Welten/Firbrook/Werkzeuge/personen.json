@@ -1682,6 +1682,22 @@
   "art": "prosa"
  },
  {
+  "name": "Alexis Donovan",
+  "alter": 28,
+  "rolle": "Karosseriebauer, Fahrer bei Protheroe Motorsport",
+  "text": "arbeitet in der Werkstatt von Morcant Griffin und fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Main Street",
+   "Leise Verbindungen"
+  ],
+  "zeile": 330,
+  "art": "prosa"
+ },
+ {
   "name": "Rainer Zufall",
   "alter": 55,
   "rolle": "Ranger im Nationalpark",
@@ -1693,7 +1709,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 334,
+  "zeile": 336,
   "art": "prosa"
  },
  {
@@ -1708,7 +1724,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 336,
+  "zeile": 338,
   "art": "prosa"
  },
  {
@@ -1723,7 +1739,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 338,
+  "zeile": 340,
   "art": "prosa"
  },
  {
@@ -1738,7 +1754,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 340,
+  "zeile": 342,
   "art": "prosa"
  },
  {
@@ -1753,7 +1769,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 342,
+  "zeile": 344,
   "art": "prosa"
  },
  {
@@ -1768,7 +1784,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 344,
+  "zeile": 346,
   "art": "prosa"
  },
  {
@@ -1783,7 +1799,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 346,
+  "zeile": 348,
   "art": "prosa"
  },
  {
@@ -1798,7 +1814,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 348,
+  "zeile": 350,
   "art": "prosa"
  },
  {
@@ -1813,7 +1829,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 350,
+  "zeile": 352,
   "art": "prosa"
  },
  {
@@ -1828,7 +1844,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 352,
+  "zeile": 354,
   "art": "prosa"
  },
  {
@@ -1843,7 +1859,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 354,
+  "zeile": 356,
   "art": "prosa"
  },
  {
@@ -1859,7 +1875,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 362,
+  "zeile": 364,
   "art": "prosa"
  },
  {
@@ -1875,7 +1891,23 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 364,
+  "zeile": 366,
+  "art": "prosa"
+ },
+ {
+  "name": "Fergie Protheroe",
+  "alter": 38,
+  "rolle": "Teamchefin und Fahrerin von Protheroe Motorsport",
+  "text": "kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Hang",
+   "Leise Verbindungen"
+  ],
+  "zeile": 369,
   "art": "prosa"
  },
  {
@@ -1890,7 +1922,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 371,
+  "zeile": 375,
   "art": "prosa"
  },
  {
@@ -1905,7 +1937,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 373,
+  "zeile": 377,
   "art": "prosa"
  },
  {
@@ -1920,7 +1952,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 375,
+  "zeile": 379,
   "art": "prosa"
  },
  {
@@ -1934,7 +1966,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 389,
+  "zeile": 393,
   "art": "prosa"
  },
  {
@@ -1948,7 +1980,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 391,
+  "zeile": 395,
   "art": "prosa"
  },
  {
@@ -1962,7 +1994,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 393,
+  "zeile": 397,
   "art": "prosa"
  },
  {
@@ -1976,7 +2008,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 395,
+  "zeile": 399,
   "art": "prosa"
  },
  {
@@ -1990,7 +2022,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 397,
+  "zeile": 401,
   "art": "prosa"
  },
  {
@@ -2004,7 +2036,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 399,
+  "zeile": 403,
   "art": "prosa"
  },
  {
@@ -17486,6 +17518,20 @@
   "art": "zelle"
  },
  {
+  "name": "Alexis Donovan",
+  "alter": 28,
+  "rolle": "Main Street",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 285,
+  "art": "zelle"
+ },
+ {
   "name": "Émile Bergeron",
   "alter": 25,
   "rolle": "Hang",
@@ -17496,7 +17542,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 285,
+  "zeile": 286,
   "art": "zelle"
  },
  {
@@ -17510,7 +17556,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -17524,7 +17570,21 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 288,
+  "art": "zelle"
+ },
+ {
+  "name": "Fergie Protheroe",
+  "alter": 38,
+  "rolle": "Hang",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -17538,7 +17598,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -17552,7 +17612,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -17566,7 +17626,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -32410,6 +32470,21 @@
   "art": "zelle"
  },
  {
+  "name": "Sioned Keating",
+  "alter": 51,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 4 · Cuprennen",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 212,
+  "art": "zelle"
+ },
+ {
   "name": "Rhena Valentin",
   "alter": 28,
   "rolle": "Fahrer",
@@ -32470,6 +32545,21 @@
   "art": "prosa"
  },
  {
+  "name": "Sioned Keating",
+  "alter": 51,
+  "rolle": "Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series",
+  "text": "Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt. Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld. Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren. *(Entwurf)*",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "4.4 · Barre Motorsport, Stonehaven",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 4 · Cuprennen",
+   "4.4 · Barre Motorsport, Stonehaven"
+  ],
+  "zeile": 220,
+  "art": "prosa"
+ },
+ {
   "name": "Riwal Larouche",
   "alter": 64,
   "rolle": "Leiter",
@@ -32481,7 +32571,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 239,
+  "zeile": 241,
   "art": "zelle"
  },
  {
@@ -32496,7 +32586,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 240,
+  "zeile": 242,
   "art": "zelle"
  },
  {
@@ -32511,7 +32601,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 240,
+  "zeile": 242,
   "art": "zelle"
  },
  {
@@ -32526,7 +32616,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 242,
+  "zeile": 244,
   "art": "prosa"
  },
  {
@@ -32541,7 +32631,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 244,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -32556,7 +32646,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 246,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -32571,7 +32661,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 256,
+  "zeile": 258,
   "art": "zelle"
  },
  {
@@ -32586,7 +32676,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 257,
+  "zeile": 259,
   "art": "zelle"
  },
  {
@@ -32601,7 +32691,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 257,
+  "zeile": 259,
   "art": "zelle"
  },
  {
@@ -32616,7 +32706,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 259,
+  "zeile": 261,
   "art": "prosa"
  },
  {
@@ -32631,7 +32721,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 261,
+  "zeile": 263,
   "art": "prosa"
  },
  {
@@ -32646,7 +32736,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 263,
+  "zeile": 265,
   "art": "prosa"
  },
  {
@@ -32661,7 +32751,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 273,
+  "zeile": 275,
   "art": "zelle"
  },
  {
@@ -32676,7 +32766,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 274,
+  "zeile": 276,
   "art": "zelle"
  },
  {
@@ -32691,7 +32781,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 274,
+  "zeile": 276,
   "art": "zelle"
  },
  {
@@ -32706,7 +32796,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 276,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -32721,7 +32811,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 278,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -32736,7 +32826,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 280,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -32751,7 +32841,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 307,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -32766,7 +32856,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 308,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -32781,7 +32871,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 308,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -32796,7 +32886,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 309,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -32811,7 +32901,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 310,
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -32826,7 +32916,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 312,
+  "zeile": 314,
   "art": "prosa"
  },
  {
@@ -32841,7 +32931,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 314,
+  "zeile": 316,
   "art": "prosa"
  },
  {
@@ -32856,7 +32946,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 316,
+  "zeile": 318,
   "art": "prosa"
  },
  {
@@ -32871,7 +32961,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 318,
+  "zeile": 320,
   "art": "prosa"
  },
  {
@@ -32886,7 +32976,82 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 320,
+  "zeile": 322,
+  "art": "prosa"
+ },
+ {
+  "name": "Fergie Protheroe",
+  "alter": 38,
+  "rolle": "Teamchefin",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+  ],
+  "zeile": 332,
+  "art": "zelle"
+ },
+ {
+  "name": "Fergie Protheroe",
+  "alter": 38,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+  ],
+  "zeile": 333,
+  "art": "zelle"
+ },
+ {
+  "name": "Alexis Donovan",
+  "alter": 28,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+  ],
+  "zeile": 333,
+  "art": "zelle"
+ },
+ {
+  "name": "Fergie Protheroe",
+  "alter": 38,
+  "rolle": "Teamchefin und Fahrerin, Startnummer 59",
+  "text": "In Candlewick aufgewachsen, als Jugendliche im Nachwuchsteam des Clubs in der Formelserie. Danach fuhr sie zehn Jahre als bezahlte Fahrerin für fremde Teams in GT-Serien, nie an der Spitze, aber nie ohne Vertrag. Als die Firestone GT Series an den Ring kam, kam sie heim und gründete mit ihrem Ersparten und zwei Sponsoren aus dem Tal ein eigenes Team. Vor jedem Rennen schläft sie im Lastwagen, nicht im Hotel, und den Funk benutzt sie nur, wenn es sein muss. Will einmal in ihrem eigenen Wagen in ihrem eigenen Tal gewinnen, vor den Leuten, die sie als Kind am Zaun gesehen haben.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+  ],
+  "zeile": 335,
+  "art": "prosa"
+ },
+ {
+  "name": "Alexis Donovan",
+  "alter": 28,
+  "rolle": "Fahrer, Startnummer 58",
+  "text": "Karosseriebauer in der Werkstatt von Morcant Griffin in Candlewick, der ihn für die Rennwochenenden freistellt, obwohl Firglen Racing in einer anderen Serie gegen ihn steht; kam aus der Kartjugend des Clubs. Spricht mit seinem Wagen, bevor er einsteigt, und gibt es zu, wenn man ihn fragt. Will einmal einen Platz in einem Team der IGTC.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*"
+  ],
+  "zeile": 337,
   "art": "prosa"
  },
  {

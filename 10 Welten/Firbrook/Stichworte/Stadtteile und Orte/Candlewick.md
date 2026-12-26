@@ -26,12 +26,12 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
 - Anlageform: Straßendorf an einer kurzen Main Street, dahinter Wohnhäuser am Hang
 
 ## Verbunden mit
-- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]] · [[Nationalpark]] · [[Glenhaven]] · [[Miner's Lake]] · [[Cathal MacEachern]] · [[Erntewagenfest]] · [[Luciafest in der Fischerwiek]] · [[Alexis Donovan]] · [[Fergie Protheroe]] · [[Shani Abendroth]] · [[Éadaoin Farouk]] · [[Éléonore Lecomte]]
+- Straßen und Plätze: [[Cathal Street]] · [[Fenwick Square]] · [[Glück-auf-Weg]] · [[Lakeshore Walk]] · [[Main Street]] · [[Miners' Step]] · [[Nationalpark]] · [[Glenhaven]] · [[Miner's Lake]] · [[Cathal MacEachern]] · [[Erntewagenfest]] · [[Luciafest in der Fischerwiek]] · [[Shani Abendroth]] · [[Éadaoin Farouk]] · [[Éléonore Lecomte]]
 - Organisationen: [[Candlewick HC]] · [[Freiwillige Feuerwehr Candlewick]] · [[Rettungsdienst der Stadt]] · [[Stadtverwaltung Firbrook]] · [[Stadtwerke]]
 - Bauwerke: [[Altes Bergwerk (Candlewick)]] · [[Candlewick am Miner's Lake]] · [[Feuerwehrhaus (Candlewick)]] · [[Hotel mit Saloon-Bar (Candlewick)]] · [[Kirche (Candlewick)]]
 
-## Personen (34)
-[[Émile Bergeron]] · [[Nerys Bevan]] · [[Cole Bobby]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Morcant Griffin]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Cariad Leone]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Bénédicte Rostami]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
+## Personen (36)
+[[Émile Bergeron]] · [[Nerys Bevan]] · [[Cole Bobby]] · [[Morag Cameron]] · [[Wilf Coates]] · [[Alexis Donovan]] · [[Angus Drummond]] · [[Archie Galbraith]] · [[Morcant Griffin]] · [[Eilidh Gunn]] · [[Dale Hogan]] · [[Owain Hughes]] · [[Tegan Hynes]] · [[Ffion Jenkins]] · [[Sinéad Kearney]] · [[Ewan Kincaid]] · [[Cariad Leone]] · [[Glynis Lloyd]] · [[Mairi Lowther]] · [[Ruth MacEachern]] · [[Fraser Menzies]] · [[Garth Moffat]] · [[Isla Penry]] · [[Rhian Prosser]] · [[Fergie Protheroe]] · [[Emrys Pugh]] · [[Kirsty Rankin]] · [[Fia Rees]] · [[Alasdair Ross]] · [[Bénédicte Rostami]] · [[Gethin Rowlands]] · [[Chris T. Stollen]] · [[Callum Strachan]] · [[Megan Sutherland]] · [[Lachlan Weir]] · [[Rainer Zufall]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick]]
@@ -83,3 +83,4 @@ Candlewick wurde von den Enkeln der Ausgewanderten von 1817 gegründet, hoch obe
   - [[Vereinsbuch_Eishockey#Vereinswappen · Candlewick HC]]
 - [[Vereinsbuch_Motorsport]]
   - [[Vereinsbuch_Motorsport#3.2 · Firglen Racing, Candlewick]]
+  - [[Vereinsbuch_Motorsport#6.3 · Protheroe Motorsport, Candlewick]]

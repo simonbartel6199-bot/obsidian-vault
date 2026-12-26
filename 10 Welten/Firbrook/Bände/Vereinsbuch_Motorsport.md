@@ -209,13 +209,15 @@ dokumentart: kanon
 | **Klassen** | BMW M240i Racing |
 | **Startnummern** | 28; in der Firestone GT Series 27 und 72 |
 | **Teamchefin** | Clio Barre (47) |
-| **Fahrer** | Mordecai Guillaume (45), Rhena Valentin (28) |
+| **Fahrer** | Mordecai Guillaume (45), Sioned Keating (51), Rhena Valentin (28) |
 
 **Clio Barre (47), Teamchefin** — führt ein Unternehmen für Hafenkräne in Stonehaven und das Team aus eigener Tasche; hat den Ferrari gekauft, ohne ihn selbst je zu fahren. Will beweisen, dass ein privates Team mit den großen mithalten kann.
 
 **Mordecai Guillaume (45), Fahrer, Startnummer 27, Ferrari 296 GT3 in der Firestone GT Series** — Architekt; fuhr früher Langstrecke und kehrte nach zehn Jahren Pause zurück. Zeichnet nach jedem Rennen die Ideallinie aus dem Gedächtnis auf Transparentpapier. Will ein Rennen ohne einen einzigen Fehler fahren.
 
 **Rhena Valentin (28), Fahrerin, Startnummer 28, BMW M240i Racing** — Mechanikerin im Team und Fahrerin zugleich; baut ihren Wagen selbst auf und fährt ihn am Wochenende. Will mit ihrem Erspartem einmal in die Klasse der GT3.
+
+**Sioned Keating (51), Fahrerin, Startnummer 72, Ferrari 296 GT3 in der Firestone GT Series** — Hafenlotsin in Stonehaven; kennt Clio Barre, seit deren Kräne die Schiffe entladen, die sie hereinbringt. Fuhr zwanzig Jahre Bergrennen, bevor sie auf einen Rundkurs kam, und bremst bis heute später als alle anderen im Feld. Will ein Rennen über die ganze Distanz ohne Boxenstopp durchfahren. *(Entwurf)*
 
 ## Kapitel 5 · Historisches Rennen
 
@@ -318,3 +320,18 @@ dokumentart: kanon
 **Sadie Redmond (24), Fahrerin, Startnummer 48** — Die Redmonds leben seit Generationen im Tal, ihre Mutter ist eine Fitz-Néel und eine Tante von Bérénice Fitz-Néel. Sadie fährt auf eigene Rechnung und bezahlt ihren Platz im Wagen selbst. Im großen Haus der Familie leben drei Generationen unter einem Dach, und Sadie lacht darin am lautesten. Sie hält Bienen, wertet nach jedem Training ihre Daten bis spät in die Nacht aus und schreibt trotzdem jeden Dank an die Sponsoren von Hand. Gerade sucht sie sich ein neues Ehrenamt. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Sadie Redmond|Kurzprofile Freundeskreis Simon und Esme]].
 
 **Nuria Verbeke (26), Renningenieurin der Startnummer 48** — Sie hat woanders studiert und dort ihre ersten Berufsjahre verbracht. Zurück ins Tal kam sie, weil ihr Vater Pflege braucht. Bei jeder Abstimmung fragt sie zuerst nach dem Warum. Sie trägt eine Uhr zum Aufziehen und führt ihren Kalender auf Papier. Abends baut sie Modelle von Rennwagen und will darin so gut werden, dass man ihre Modelle vom Vorbild nicht mehr unterscheiden kann.
+
+### 6.3 · Protheroe Motorsport, Candlewick *(Entwurf)*
+
+| Feld | Angabe |
+|---|---|
+| **Gegründet** | 2026 |
+| **Sitz** | Halle hinter dem Haus der Protheroes am Hang in Candlewick *(offen)* |
+| **Fahrzeuge** | zwei McLaren 720S GT3 Evo, ein Lastwagen mit Auflieger |
+| **Startnummern** | 58 und 59 |
+| **Teamchefin** | Fergie Protheroe (38), fährt selbst |
+| **Fahrer** | Fergie Protheroe (38), Alexis Donovan (28) |
+
+**Fergie Protheroe (38), Teamchefin und Fahrerin, Startnummer 59** — In Candlewick aufgewachsen, als Jugendliche im Nachwuchsteam des Clubs in der Formelserie. Danach fuhr sie zehn Jahre als bezahlte Fahrerin für fremde Teams in GT-Serien, nie an der Spitze, aber nie ohne Vertrag. Als die Firestone GT Series an den Ring kam, kam sie heim und gründete mit ihrem Ersparten und zwei Sponsoren aus dem Tal ein eigenes Team. Vor jedem Rennen schläft sie im Lastwagen, nicht im Hotel, und den Funk benutzt sie nur, wenn es sein muss. Will einmal in ihrem eigenen Wagen in ihrem eigenen Tal gewinnen, vor den Leuten, die sie als Kind am Zaun gesehen haben.
+
+**Alexis Donovan (28), Fahrer, Startnummer 58** — Karosseriebauer in der Werkstatt von Morcant Griffin in Candlewick, der ihn für die Rennwochenenden freistellt, obwohl Firglen Racing in einer anderen Serie gegen ihn steht; kam aus der Kartjugend des Clubs. Spricht mit seinem Wagen, bevor er einsteigt, und gibt es zu, wenn man ihn fragt. Will einmal einen Platz in einem Team der IGTC.

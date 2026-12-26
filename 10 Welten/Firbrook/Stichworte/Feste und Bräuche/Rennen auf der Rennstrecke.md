@@ -104,6 +104,7 @@ Innen eine Bank, das Funkgerät zur Rennleitung, ein Schrank für die Flaggen, F
   - [[Vereinsbuch_Motorsport#2.4 · Écurie De Backer, Saint-Aldric]]
   - [[Vereinsbuch_Motorsport#4.3 · Durand Cup Racing, Fort Bellamy]]
   - [[Vereinsbuch_Motorsport#6.2 · FBM Racing, Firbrook]]
+  - [[Vereinsbuch_Motorsport#6.3 · Protheroe Motorsport, Candlewick]]
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#III · Persönlichkeit]]
   - [[Vollprofil_Simon_Bartel#IV · Beruf]]

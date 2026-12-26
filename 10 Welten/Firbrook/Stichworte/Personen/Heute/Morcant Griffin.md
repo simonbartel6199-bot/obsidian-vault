@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren
 
 ## Verbunden mit
-- [[Candlewick]] · [[Cole Bobby]] · [[Firglen]] · [[Main Street]] · [[Salzpass]]
+- [[Candlewick]] · [[Alexis Donovan]] · [[Cole Bobby]] · [[Firglen]] · [[Main Street]] · [[Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer#Leise Verbindungen]]

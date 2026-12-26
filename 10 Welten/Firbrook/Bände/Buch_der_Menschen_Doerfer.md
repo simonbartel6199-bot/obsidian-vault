@@ -327,6 +327,8 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 **Cole Bobby (30), Fahrzeugingenieur** — Renningenieur für Simon bei Firglen Racing, betreut den Audi mit der Startnummer 87; arbeitet in der Werkstatt von Morcant Griffin. Kurzprofil: [[Kurzprofile_Freundeskreis_Simon_Esme#Cole Bobby|Kurzprofile Freundeskreis Simon und Esme]].
 
 
+**Alexis Donovan (28), Karosseriebauer, Fahrer bei Protheroe Motorsport** — arbeitet in der Werkstatt von Morcant Griffin und fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport). *(Entwurf)*
+
 ### Hang
 
 *Cathal Street und Miners' Step mit den Bergmannshäusern und der Kirche*
@@ -364,6 +366,8 @@ Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr d
 **Bénédicte Rostami (58), Restauratorin für Gemälde** — fährt beim historischen Rennen einen Porsche 911 Carrera RSR 2.8, den sie in elf Wintern wieder aufgebaut hat (Vereinsbuch Motorsport).
 
 
+**Fergie Protheroe (38), Teamchefin und Fahrerin von Protheroe Motorsport** — kam nach zehn Jahren als Fahrerin in fremden Teams heim und fährt in der Firestone GT Series den McLaren mit der Startnummer 59 (Vereinsbuch Motorsport). *(Entwurf)*
+
 ### Bergwerk
 
 *Halde mit Förderturm, Maschinenhaus, Zechenhaus mit Museum und Mundloch*
@@ -382,7 +386,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Zwölf Benannte an der Main Street, dreizehn am Hang, drei am Bergwerk: 28, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 13 Frauen und 15 Männer. Alter von 8 bis 82, Median 47,5. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+**Verteilung Candlewick.** Dreizehn Benannte an der Main Street, vierzehn am Hang, drei am Bergwerk: 30, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 14 Frauen und 16 Männer. Alter von 8 bis 82, Median 47,5. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
 
 ## Motorsport
 
