@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**145 Entwürfe, 11 offene Punkte in 15 Dateien.**
+**138 Entwürfe, 10 offene Punkte in 15 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -145,20 +145,6 @@ dokumentart: arbeit
 | Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Mo 21.12.2026 / 22:24 / Simon Bartel / Esme Bartel / Chat / „mütze war in der tasche 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 | Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Mo 21.12.2026 / 22:24 / Esme Bartel / Simon Bartel / Chat / zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 
-## Bände/Gebaeudefuehrer.md (9)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
-| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
-| ST-71 · Naturkundemuseum · **A** | 1880 | offen | **Die Front zum Ring.** Eine Folge von Giebeln zwischen zwei Ecken, die sich nicht gleichen. In der Mitte steht der Risalit, **14 m** breit und **0,8 m** vorgez |
-| ST-71 · Naturkundemuseum · **A** | 1894 | Entwurf | **Innen** *(Entwurf)*. Das Haus ist innen so reich wie außen. Durch alle Räume laufen dieselben Stoffe: Eiche für Türen, Decken und Lambris, warmgelber Sandstei |
-| ST-71 · Naturkundemuseum · **A** | 1896 | Entwurf | **Das Vestibül** *(Entwurf)*. **14 × 10 m**, **sechs** Kreuzgewölbe auf **zwei** Säulen aus rosa Marmor; die Rippen sind vergoldet, die Kappen nachtblau, und au |
-| ST-71 · Naturkundemuseum · **A** | 1898 | Entwurf | **Der Lichthof** *(Entwurf)*. **30 × 14 m**, vom Boden bis unter das Glas **ca. 16,5 m** hoch. Die Wände aus Backstein und Haustein öffnen sich in beiden Gescho |
-| ST-71 · Naturkundemuseum · **A** | 1900 | Entwurf | **Die Haupttreppe** *(Entwurf)*. Sie steht frei im Westen des Lichthofs, **ca. 8 × 7 m**, aus hellem Kalkstein. **17** Stufen führen **3 m** breit auf ein Podes |
-| ST-71 · Naturkundemuseum · **A** | 1916 | Entwurf | / Raum / Lage, Maße / Ausstattung *(Entwurf)* / |
-| ST-71 · Naturkundemuseum · **A** | 1929 | Entwurf | / Raum / Lage, Maße / Ausstattung *(Entwurf)* / |
-
 ## Bände/Themenband_Kultur_und_Medien.md (7)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -168,8 +154,8 @@ dokumentart: arbeit
 | 2 · Museen | 48 | Entwurf | / **Personal** / rund **16** in den vier städtischen Museen (Kasse, Aufsicht, Haustechnik, eine Restauratorin, eine Präparatorin, eine Museumspädagogin) *(Entwu |
 | 2 · Museen | 50 | Entwurf | / **Gemeinsame Karte** / Museumskarte für alle vier städtischen Museen **12 €**, mit Gästekarte **9 €** *(Entwurf)*; im Naturkundemuseum haben Kinder freien Ein |
 | 2 · Museen | 56 | Entwurf | **Das Naturkundemuseum** *(Entwurf)*. Das Haus der Le Goffs vor dem Südtor ist das größte der städtischen Museen und das einzige, in dem man fast alles anfassen |
-| 13 · Wer trägt und bezahlt | 441 | Entwurf | / vier Museen / rund **1,0 Mio. €** *(Entwurf)* / |
-| 13 · Wer trägt und bezahlt | 445 | Entwurf | / **zusammen** / rund **3,3 Mio. €** *(Entwurf)* / |
+| 13 · Wer trägt und bezahlt | 442 | Entwurf | / vier Museen / rund **1,0 Mio. €** *(Entwurf)* / |
+| 13 · Wer trägt und bezahlt | 446 | Entwurf | / **zusammen** / rund **3,3 Mio. €** *(Entwurf)* / |
 
 ## Erzählgrundlagen/Wetterchronik_Firbrook.md (4)
 
@@ -188,12 +174,12 @@ dokumentart: arbeit
 | Sonderfälle | 596 | offen | - **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang *(je Obj |
 | Wer sich kümmert | 622 | offen | / **Notfallseelsorge der Kirche** / kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an  |
 
-## Bände/Viertelband_Gartenfeld.md (2)
+## Bände/Gebaeudefuehrer.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Das Naturkundemuseum *(Entwurf)* | 205 | Entwurf | ### Das Naturkundemuseum *(Entwurf)* |
-| Adressen | 434 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
+| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
+| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
 
 ## Erzählgrundlagen/Einsatzchronik_Firbrook.md (2)
 
@@ -219,6 +205,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 2 · Die Altstadt | 43 | Entwurf | / **Eintritt** / Altstadt, Plätze, Wehrgang und Stege frei; Museen 4 €, mit Gästekarte 3 €; Museumskarte für alle vier 12 €, mit Gästekarte 9 € *(Entwurf)*; im  |
+
+## Bände/Viertelband_Gartenfeld.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Adressen | 434 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
 
 ## Bände/Vollprofil_Esme_Bartel.md (1)
 
