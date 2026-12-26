@@ -66,11 +66,11 @@ dokumentart: kanon
 
 **Humor und Kommunikationsstil.** Extrem schlagfertig, direkt und warm. Am Marktstand hat sie für jeden einen Satz parat, kennt die Stammkundschaft mit Namen und kontert jeden Spruch über Kühe, rote Haare oder Dirndl, bevor er zu Ende ist. Sie redet viel und gern, hört aber genauso zu, wenn ihr jemand etwas über Tiere oder Böden erzählt, das sie noch nicht weiß.
 
-**Schwächen und Widersprüche.** Sie ist eigensinnig: Mit ihrer Mutter streitet sie gern und gründlich über Weideführung, Zucht und Käserei, und nachgeben fällt ihr schwer, auch wenn sie unrecht hat. Ihre Schlagfertigkeit trifft manchmal schneller, als sie gemeint ist. Und die, die sonst über alles redet, redet über das, was ihr am meisten bedeutet, mit niemandem.
+**Schwächen und Widersprüche.** Sie ist eigensinnig: Mit ihrer Mutter streitet sie gern und gründlich über Weideführung, Zucht und Käserei, und nachgeben fällt ihr schwer, auch wenn sie unrecht hat. Ungeduldig ist sie auch. Wer langsamer ist als sie, bekommt das zu spüren: Cilian, wenn er beim dritten Rufen noch nicht da ist; ein Kunde, der zum vierten Mal fragt, ob der Käse wirklich vom Hof ist; jemand, der am Zaun herumsteht, statt mit anzupacken. Dann wird sie spitz statt witzig, und der Spruch trifft, wo er nicht soll. Und die, die sonst über alles redet, redet über das, was ihr am meisten bedeutet, mit niemandem.
 
-**Beziehungen.** Sie ist mit vielen gut bekannt und mit wenigen wirklich eng. Wer ehrlich arbeitet und ehrlich redet, hat bei ihr gewonnen; wer sich wichtig macht, bekommt einen Spruch. Mit den Bauern und Hirten des Tals versteht sie sich, weil sie dieselbe Sprache spricht, und die Alten hören ihr zu, obwohl sie die Jüngste am Tisch ist.
+**Beziehungen.** Sie ist mit vielen gut bekannt und mit wenigen wirklich eng. Wer ehrlich arbeitet und ehrlich redet, hat bei ihr gewonnen; wer sich wichtig macht, bekommt einen Spruch. Mit den Bauern und Hirten des Tals versteht sie sich, weil sie dieselbe Sprache spricht. Die Alten mögen sie, nehmen sie aber nicht immer ernst; was sie über Weideführung sagt, halten sie für jugendlichen Eifer, und bei der Herde fragen sie lieber Alison.
 
-**Verborgenes.** Sie schreibt eigene Songs und spielt sie auf ihrer Gitarre, von Thrash Metal bis Black Metal, und sie ist extrem gut. Gespielt wird abends allein, für sich; im Tal hört außer ihrem Husky niemand zu. Die Aufnahmen lädt sie ohne Namen und ohne Gesicht hoch, und wer sie dort hört, weiß nicht, wer spielt. Dass sie Gitarre spielt, weiß man auf dem Hof, wie gut sie ist und dass die Songs ihre eigenen sind, weiß niemand.
+**Verborgenes.** Sie schreibt eigene Songs und spielt sie auf ihrer Gitarre, von Thrash Metal bis Black Metal. Sie ist gut, für jemanden, der sich alles selbst beigebracht hat, sogar richtig gut, aber nicht fehlerlos: Wenn sie schnell wird, wackelt das Timing, und manches Riff klingt nach den Bands, die sie gerade hört. Gespielt wird abends allein, für sich; im Tal hört außer ihrem Husky niemand zu. Die Aufnahmen stellt sie auf ein öffentliches Konto ohne Namen und ohne Gesicht; darunter steht nur „irgendwo in den Bergen“. Als Bilder zu den Songs nimmt sie eigene Fotos aus dem Tal im Stil von Black Metal, schwarz-weiß und körnig: ein Waldrand im Nebel, ein Zaunpfahl im Schnee, ein Grat im Gegenlicht. Auf den ersten Blick könnten sie aus jedem Gebirge sein; nur wer ganz genau hinsieht, erkennt Einzelheiten aus dem Tal. Ein paar hundert Leute folgen dem Konto, und wer dort zuhört, weiß nicht, wer spielt. Wer ihr folgt, weiß sie umgekehrt auch nicht. Dass sie Gitarre spielt, weiß man auf dem Hof; dass die Songs ihre eigenen sind und dass es das Konto gibt, weiß niemand.
 
 ### IV · Beruf
 
@@ -118,15 +118,17 @@ dokumentart: kanon
 
 ### VIII · Beziehungsdynamik
 
-**Stand.** Single. Sie fühlt sich zu Männern hingezogen. Ihre einzige längere Beziehung hatte sie in der Schulzeit mit einem Jungen aus ihrem Jahrgang; kurz nach dem Abitur gingen die beiden auseinander, ohne Drama, weil er zum Studium aus dem Tal zog und sie auf dem Hof blieb. Seitdem hat sich nichts Festes ergeben, und gesucht hat sie auch nicht.
+**Stand.** Single, und daran wird sich so schnell nichts ändern. Sie fühlt sich zu Männern hingezogen. Ihre einzige längere Beziehung hatte sie in der Schulzeit mit einem Jungen aus ihrem Jahrgang; kurz nach dem Abitur gingen die beiden auseinander, ohne Drama, weil er zum Studium aus dem Tal zog und sie auf dem Hof blieb. Seitdem hat sich nichts Festes ergeben. Sie sagt, sie suche nicht. Ariane sagt, sie suche schon, sortiere aber nur aus, und Ariane hat recht.
 
-**Wie sie flirtet.** Direkt und frech, mit derselben Schlagfertigkeit wie am Marktstand. Wer ihr gefällt, bekommt einen Spruch, auf den er antworten muss, und wenn die Antwort taugt, gleich den nächsten. Sie sagt geradeheraus, wenn sie jemanden mag, und wartet nicht darauf, gefragt zu werden.
+**Wie sie flirtet.** Direkt und frech, mit derselben Schlagfertigkeit wie am Marktstand. Wer ihr gefällt, bekommt einen Spruch, auf den er antworten muss, und wenn die Antwort taugt, gleich den nächsten. Sie sagt geradeheraus, wenn sie jemanden mag, und wartet nicht darauf, gefragt zu werden. Die meisten scheitern am zweiten Spruch.
 
-**Was sie anzieht.** Männer, die zurückreden können und nicht beleidigt sind, wenn sie verlieren. Wer mit den Händen arbeitet und weiß, was er tut. Wer sie ernst nimmt, ohne sie zu schonen.
+**Was sie anzieht.** Einer, der zurückredet und nicht beleidigt ist, wenn er verliert. Der mit den Händen arbeitet und weiß, was er tut. Der um halb sechs mit in den Stall kommt, ohne zu fragen, warum. Der sie ernst nimmt, ohne sie zu schonen. Der versteht, warum sie kein Fleisch isst und es trotzdem verkauft, ohne dass sie es erklären muss. Alles auf einmal, sonst zählt es nicht, und so einen gibt es nicht.
 
 **Was sie abschreckt.** Wer ihr erklärt, wie Landwirtschaft geht. Wer den Hof für eine Kulisse hält. Wer sich wichtig macht.
 
-**In einer Beziehung.** Treu, offen und unkompliziert, aber der Hof kommt nicht an zweiter Stelle. Wer mit ihr zusammen ist, steht auch einmal nachts mit im Stall oder sieht sie an manchen Tagen nur beim Mittagessen.
+**Sex.** Sie hat gern Sex, aber selten, weil sie selbst für ein Date oder eine Nacht kaum einer überzeugt. Wenn doch, dann ohne Umstände und ohne Fortsetzung.
+
+**In einer Beziehung** wäre sie treu, offen und unkompliziert, aber der Hof käme nicht an zweiter Stelle. Wer mit ihr zusammen wäre, stünde auch einmal nachts mit im Stall oder sähe sie an manchen Tagen nur beim Mittagessen.
 
 **Konfliktmuster.** Sie streitet laut und gründlich und ist danach schnell wieder gut. Nachtragend ist sie nicht, nachgeben fällt ihr trotzdem schwer.
 
@@ -136,17 +138,17 @@ dokumentart: kanon
 
 **Erster Eindruck.** Rote Wellen, Zöpfe, Jeans und ein bauchfreies Top, auch im März; dazu ein Blick, der einen schon gemessen hat, bevor sie etwas sagt. Wer sie zum ersten Mal am Marktstand sieht, hält sie für eine Aushilfe, bis sie den Preis für ein halbes Lamm aus dem Kopf rechnet und dazu erklärt, welches Stück wofür taugt.
 
-**Ruf.** Im Tal heißt sie Rhiannon; die, die ihr nahe sind, sagen „Rhi“, ihre Familie, Ariane Dufour und Kyle Giguère. Auf dem Wochenmarkt kennt sie die Stammkundschaft und die Stammkundschaft sie, und wer einmal einen Spruch von ihr bekommen hat, kommt wieder, um den nächsten zu hören. Bei den Bauern und Hirten gilt sie als eine, die weiß, was sie tut; die Alten hören ihr zu.
+**Ruf.** Im Tal heißt sie Rhiannon; die, die ihr nahe sind, sagen „Rhi“, ihre Familie, Ariane Dufour und Kyle Giguère. Auf dem Wochenmarkt kennt sie die Stammkundschaft und die Stammkundschaft sie, und wer einmal einen Spruch von ihr bekommen hat, kommt wieder, um den nächsten zu hören. Bei den Bauern und Hirten gilt sie als eine, die anpacken kann; dass sie auch weiß, wovon sie redet, glauben ihr die Alten erst, wenn Alison nickt.
 
-**Online.** Rhiannon führt ein Konto, auf dem sie den Hofalltag erklärt: das Kalben im Frühjahr, das Zäunen nach dem Sturm, warum Hochlandrinder Hörner haben und die Schafe im Winter trotzdem draußen bleiben wollen. Sie erklärt es mit denselben Sprüchen wie am Marktstand, und das Konto wird weit über das Tal hinaus gesehen; ihr Gesicht ist selten zu sehen, ihre Stimme immer. Daneben hat Bran ein eigenes Konto, auf dem sie angeblich selbst vom Hof berichtet; dass Rhiannon es schreibt, gibt sie nie zu. Und es gibt ein drittes Konto, ohne Namen und ohne Gesicht, auf dem sie Aufnahmen ihrer Riffs und Songs hochlädt. Niemand im Tal weiß, dass es ihres ist.
+**Online.** Rhiannon führt ein Konto, auf dem sie den Hofalltag erklärt: das Kalben im Frühjahr, das Zäunen nach dem Sturm, warum Hochlandrinder Hörner haben und die Schafe im Winter trotzdem draußen bleiben wollen. Sie erklärt es mit denselben Sprüchen wie am Marktstand; gesehen wird es vor allem im Tal, von der Stammkundschaft und von ein paar Höfen draußen. Ihr Gesicht ist selten zu sehen, ihre Stimme immer. Daneben hat Bran ein eigenes Konto, auf dem sie angeblich selbst vom Hof berichtet; dass Rhiannon es schreibt, gibt sie nie zu. Und es gibt ein drittes Konto, öffentlich, aber ohne Namen und ohne Gesicht, auf dem sie Aufnahmen ihrer Riffs und Songs hochlädt. Niemand im Tal weiß, dass es ihres ist.
 
-**Was sie nicht zeigt.** Ihre Songs und wie gut sie spielt. Wie viel Arbeit das Studium neben dem Hof macht. Wenn ihr etwas zu viel wird.
+**Was sie nicht zeigt.** Ihre Songs und das Konto dazu. Wie viel Arbeit das Studium neben dem Hof macht. Wenn ihr etwas zu viel wird.
 
 **Wer zusieht.** Ihre Eltern und die Großeltern, die jeden Tag sehen, was sie auf dem Hof leistet; Kyle Giguère, der weiß, wie sie mit Tieren ist; Ariane Dufour, die sie besser kennt als alle anderen.
 
 ### X · Lieblingsorte und Hobbys
 
-**Metal und die Gitarre.** Metal hört sie für sich, beim Ausmisten im Stall, auf dem Traktor und beim Zäunen, mit Kopfhörern oder so laut, dass die Rinder sich daran gewöhnt haben. Abends spielt sie auf ihrer Gitarre und schreibt eigene Songs, von Thrash Metal bis Black Metal; die Aufnahmen gehen ohne Namen ins Netz.
+**Metal und die Gitarre.** Metal hört sie für sich, beim Ausmisten im Stall, auf dem Traktor und beim Zäunen, mit Kopfhörern oder so laut, dass die Rinder sich daran gewöhnt haben. Abends spielt sie auf ihrer Gitarre und schreibt eigene Songs, von Thrash Metal bis Black Metal; die Aufnahmen gehen auf das Konto ohne Namen.
 
 **Der Hund.** Mit ihrem Husky ist sie bei jedem Wetter draußen: im Sommer auf den Weiden und an der Herde, im Winter beim Skijöring auf den Feldwegen, wo sie Tristan Gallant (Vollprofil) mit seinem Malamute trifft.
 
@@ -206,9 +208,9 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 
 ### XIV · Typischer Alltag
 
-**Ein gewöhnlicher Tag.** Um halb sechs aufstehen, der Espressokocher auf den Herd, dann mit Bran hinaus: im Winter in den Stall, im Sommer zu den Weiden, Tiere zählen, Wasser und Zäune prüfen. Um halb acht Frühstück, danach, was der Tag braucht: Weiden umstecken, Zäune flicken, Tiere umtreiben, Heu, Reparaturen, was gerade fehlt. Mittags essen alle sechs zusammen in der Küche, an manchen Tagen hat sie gekocht. Nachmittags wieder draußen, gegen sechs der Stall. Am Abend die Gitarre in ihrem Zimmer, im Winter vorher noch das Studium am Küchentisch.
+**Ein gewöhnlicher Tag.** Früh auf, wie früh, bestimmen die Tiere und die Jahreszeit. Zuerst der Espressokocher auf den Herd, dann mit Bran hinaus: im Winter in den Stall, im Sommer zu den Weiden, Tiere zählen, Wasser und Zäune prüfen. Danach Frühstück und, was der Tag braucht: Weiden umstecken, Zäune flicken, Tiere umtreiben, Heu, Reparaturen, was gerade fehlt. Mittags essen alle sechs zusammen in der Küche, an manchen Tagen hat sie gekocht. Nachmittags wieder draußen, abends noch einmal der Stall. Danach die Gitarre in ihrem Zimmer, im Winter vorher meistens das Studium am Küchentisch.
 
-**Markttage, mittwochs und samstags.** Früher auf, um fünf Uhr laden, vor sieben am Hauptplatz rund um Grahams Brunnen. Bis mittags am Stand, mit Sprüchen für jeden; danach den Hofwagen aus der Altstadt vor das Tor und zu Fuß ins Café Justine auf einen Kaffee, bevor es zurück auf den Hof geht.
+**Markttage, mittwochs und samstags.** Meistens steht sie mit am Stand, nicht immer: Wenn auf dem Hof etwas ansteht, bleibt sie dort, und Alison und Cilian fahren allein. Dann früher auf, laden, vor sieben am Hauptplatz rund um Grahams Brunnen. Bis mittags am Stand, mit Sprüchen für jeden; danach den Hofwagen aus der Altstadt vor das Tor und zu Fuß ins Café Justine auf einen Kaffee, bevor es zurück auf den Hof geht.
 
 **Durch das Jahr.** Im Frühjahr Kalben und Lammen, oft nachts, manchmal mit Kyle im Stall; im Sommer Heu und Weide, an freien Tagen auf die Ollersalm; im Herbst Absetzen und Zäune vor dem Winter; im Winter bleibt das Vieh draußen auf der Winterweide am offenen Laufstall, jeden Tag wird Heu gefahren, und mit Bran geht es zum Skijöring auf die Feldwege. Das Studium lernt sie vor allem im Winter.
 
@@ -246,6 +248,7 @@ Die Fahrzeuge im Einzelnen, mit Technik, Maßen und Stellplatz, stehen im [[Fuhr
 - Leute, die ihr Landwirtschaft erklären.
 - Wer den Hof für eine Kulisse hält.
 - Die Frage, warum sie als Bäuerin kein Fleisch isst.
+- Wer trödelt.
 
 **Stimme der Figur**
 

@@ -181,7 +181,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens, wenn auf dem Hof etwas ansteht, bleibt sie dort** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 ### Jahreslauf
 
@@ -193,7 +193,7 @@ Daten nach [[Rennkalender#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[
 
 ### Laufende Termine
 
-**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison und Rhiannon MacPherson · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird** · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · *formelbasiert* · mit Alison MacPherson, meistens auch Rhiannon · [[Terminkalender#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 **Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass** · wechselnd · die Band *(ohne Namen)* · *formelbasiert* · mit Ciannait Cormier · [[Vollprofil_Cilian_MacPherson#XIV · Typischer Alltag|Vollprofil Cilian, Kap. XIV]]
 

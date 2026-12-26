@@ -45,7 +45,7 @@ dokumentart: kanon
 - **Das Café Justine am Litumaraplatz.** Rhiannon trinkt dort nach dem Markt ihren Kaffee, Maëlle unterhält sich regelmäßig mit Justine; hier sehen sich die meisten, ohne sich zu verabreden.
 - **Der Ring.** Simon fährt für Firglen Racing in der Tourenwagen-Clubserie, Maëlle für Racing Neelville im BMW M2 Cup, Justine steht mit dem Kaffeewagen im Fahrerlager. Die beiden Serien fahren nicht unbedingt am selben Wochenende; Justine trifft jeden von beiden, die beiden einander nur, wenn die Termine zusammenfallen.
 - **Glenhaven, Blandovikastraße.** Tristan in Nr. 3, Justine in Nr. 4; Nachbarn über die Straße.
-- **Die Musik.** Simon, Tristan, Rhiannon und Cilian spielen ein Instrument und hören Metal; gespielt wird bisher getrennt: Simon und Tristan im Schuppen am Mönchsufer, Rhiannon allein, Cilian in einer Blues- und Countryband. Senara hört dieselbe Musik in der ersten Reihe im Lager 9 und singt im Kirchenchor Neelville.
+- **Die Musik.** Simon, Tristan, Rhiannon und Cilian spielen ein Instrument und hören Metal; gespielt wird bisher getrennt: Simon und Tristan im Schuppen am Mönchsufer, Rhiannon allein, Cilian in einer Blues- und Countryband. Senara hört dieselbe Musik in der ersten Reihe im Lager 9 und singt im Kirchenchor Neelville. Simon, Tristan und Senara folgen unabhängig voneinander dem Konto ohne Namen, auf dem Rhiannon ihre Songs hochlädt. Keiner weiß, dass es ihres ist, keiner weiß von den anderen beiden, und Rhiannon weiß nicht, wer ihr folgt.
 
 **Woher sie sich kennen.** Simon und Esme sind Geschwister, Rhiannon und Cilian auch. Simon und Tristan kennen sich seit der Schule (Abiturjahrgang 2018). Alle anderen Verbindungen sind über Orte entstanden: das Café, der Ring, die Straße in Glenhaven, die Hunde.
 
@@ -134,7 +134,7 @@ dokumentart: kanon
 
 **Wo es reibt.** Kaum; gestritten wird zwischen den beiden selten, geneckt umso mehr. Sie zieht ihn mit dem Café-Racer auf, der nie fertig wird, er sie mit den Kühen, mit denen sie redet wie mit Menschen.
 
-**Wer wovon weiß.** Beide spielen ein Instrument und beide hören Metal, und keiner weiß, wie viel es dem anderen bedeutet. Dass Rhiannon eigene Songs schreibt und wie gut sie ist, weiß Cilian nicht. Dass er lieber Metal spielen würde als Blues und Country, weiß Rhiannon nicht. Was im Café-Racer werden soll, weiß sie auch nicht.
+**Wer wovon weiß.** Beide spielen ein Instrument und beide hören Metal, und keiner weiß, wie viel es dem anderen bedeutet. Dass Rhiannon eigene Songs schreibt und hochlädt, weiß Cilian nicht. Dass er lieber Metal spielen würde als Blues und Country, weiß Rhiannon nicht. Was im Café-Racer werden soll, weiß sie auch nicht.
 
 **Was sich verändert hat.** Seit Cilian 2024 aus der Werkstatt von Wade Coombs zurück auf den Hof kam, ist ausgesprochen, wer was übernimmt, und seitdem gibt es zwischen den beiden nichts mehr zu klären, nur noch zu necken.
 

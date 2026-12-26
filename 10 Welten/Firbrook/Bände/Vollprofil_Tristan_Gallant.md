@@ -158,7 +158,7 @@ Der Großvater starb, bevor Tristan geboren wurde. Geschwister hat er keine.
 
 ### X · Lieblingsorte und Hobbys
 
-**Musik.** Gitarre und Bass, beides seit der Schulzeit. Er hört Metal, vor allem Shadow of Intent, Infant Annihilator, Heaven Shall Burn und Immortal Disfigurement. Mit Simon spielt er im Schuppen am Mönchsufer Popsongs als Metal-Cover, mal an der Gitarre, mal am Bass, je nachdem, was der Song braucht. Zu Hause spielt er abends unter dem Dach im Arbeitszimmer, leise, damit der Hund schläft. Von Simons Bandidee weiß er nichts.
+**Musik.** Gitarre und Bass, beides seit der Schulzeit. Er hört Metal, vor allem Shadow of Intent, Infant Annihilator, Heaven Shall Burn und Immortal Disfigurement. Mit Simon spielt er im Schuppen am Mönchsufer Popsongs als Metal-Cover, mal an der Gitarre, mal am Bass, je nachdem, was der Song braucht. Zu Hause spielt er abends unter dem Dach im Arbeitszimmer, leise, damit der Hund schläft. Von Simons Bandidee weiß er nichts. Seit einiger Zeit folgt er einem Konto ohne Namen, auf dem jemand eigene Riffs hochlädt, und hört die neuen Aufnahmen zuerst, bevor er selbst übt; wer dahintersteckt, weiß er nicht.
 
 **Mit dem Hund.** Jeden Tag eine lange Runde, morgens vor der Arbeit und nach drei Uhr noch einmal. Im Winter spannt er den Malamute ins Zuggeschirr und lässt sich auf Langlaufski über die Feldwege um Glenhaven ziehen; der Hund liebt es, und Tristan fällt jedes Jahr mindestens einmal in den Schnee.
 

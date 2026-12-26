@@ -149,7 +149,7 @@ Wie die beiden miteinander umgehen, steht im [[Privates_Netz_Firbrook_Umfeld|Pri
 
 **Was man sieht, wenn man genau hinschaut.** In den Kleidern fühlt sie sich sichtlich wohl. Das Lächeln auf den Fotos aus dem Saal ist dagegen das Lächeln für die Gäste, nicht ihr eigenes. Die Bilder, auf denen sie wirklich lacht, sind fast immer vor oder nach dem Fest entstanden, beim Anprobieren oder beim Abbau, wenn die Gäste schon weg sind. Den meisten fällt das nicht auf.
 
-**Der zweite Account.** Daneben hat sie einen privaten, geheimen Account. Dort folgt sie Metalbands, Clubs und Festivals, und gepostet hat sie dort fast nichts. Es ist ein Fenster nach draußen, kein Schaufenster.
+**Der zweite Account.** Daneben hat sie einen privaten, geheimen Account. Dort folgt sie Metalbands, Clubs und Festivals, und gepostet hat sie dort fast nichts. Es ist ein Fenster nach draußen, kein Schaufenster. Unter anderem folgt sie dort einem Konto ohne Namen und ohne Gesicht, auf dem jemand eigene Riffs und Songs hochlädt; wer, weiß sie nicht.
 
 **Bild und Person.** Im Tal ist sie die freundliche Tochter von O'Halloran, die auf jedem Ball lächelt und das Gesicht der Firma im Netz ist. Im Lager 9 ist sie die Frau in der ersten Reihe. Beide Bilder stimmen, und nur wenige kennen beide.
 

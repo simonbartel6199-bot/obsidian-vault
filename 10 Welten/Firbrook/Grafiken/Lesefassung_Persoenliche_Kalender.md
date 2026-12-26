@@ -7,11 +7,15 @@ Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `
 
 **Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
 
+- neu: Cilian MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz,
 - neu: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfst
+- neu: Rhiannon MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens, wenn auf dem Hof etwas ansteht, bleibt s
 - neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
 - neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
+- entfallen: Cilian MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz,
 - entfallen: Esme Bartel: Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
 - entfallen: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlag
+- entfallen: Rhiannon MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 
 - entfallen: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallan
 - entfallen: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
 
@@ -88,7 +92,7 @@ Jahreslauf:
 ## Rhiannon MacPherson
 
 Laufend:
-- Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · mit Alison MacPherson · Terminkalender, Kap. 1
+- Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens, wenn auf dem Hof etwas ansteht, bleibt sie dort · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · mit Alison MacPherson · Terminkalender, Kap. 1
 
 Jahreslauf:
 - 2. Samstag im Oktober und der Sonntag danach — Herbstmarkt mit Käsepreis; der MacPherson-Hof ist mit seinem Käse dabei · Festwiese · Ehrbare Käsergilde vom Tal · mit Alison MacPherson · Terminkalender, Kap. 2
@@ -97,7 +101,7 @@ Jahreslauf:
 ## Cilian MacPherson
 
 Laufend:
-- Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · mit Alison und Rhiannon MacPherson · Terminkalender, Kap. 1
+- Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 80 · mit Alison MacPherson, meistens auch Rhiannon · Terminkalender, Kap. 1
 - Donnerstag ab 19:30 Uhr, außer vom 24. bis 26.12. — Bandprobe, Bass · wechselnd · die Band *(ohne Namen)* · mit Ciannait Cormier · Vollprofil Cilian, Kap. XIV
 - Letzter Samstag im Monat, 20 Uhr, außer vom 24. bis 26.12. — Auftritt der Band in einer Kneipe in der Stadt · wechselnd · die Band · mit Ciannait Cormier
 
