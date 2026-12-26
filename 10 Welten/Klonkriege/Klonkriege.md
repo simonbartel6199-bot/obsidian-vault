@@ -9,7 +9,9 @@ tags: [welt]
 Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, Raumschiffe und Gruppen enthalten recherchierte Fakten aus dem offiziellen Star-Wars-Kanon.
 
 ## Personen
-*(noch leer)*
+Nur Beschreibungen der Gruppen, keine einzelnen Personen.
+
+[[Jedi (Fakten)|Jedi]]
 
 ## Gruppen
 [[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Kopfgeldjägergilde]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]

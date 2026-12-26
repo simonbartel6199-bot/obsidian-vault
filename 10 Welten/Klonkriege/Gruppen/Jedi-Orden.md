@@ -12,7 +12,7 @@ tags:
 ---
 # Jedi-Orden
 
-Hüter von Frieden und Gerechtigkeit in der [[Galaktische Republik|Republik]]. Der Orden entstand auf Ahch-To.
+Hüter von Frieden und Gerechtigkeit in der [[Galaktische Republik|Republik]]. Der Orden entstand auf Ahch-To. Wie die Jedi leben und kämpfen, steht in [[Jedi (Fakten)]].
 
 | Merkmal | Angabe |
 |---|---|
