@@ -1,6 +1,6 @@
 ---
 typ: objekt
-dokumentart: entwurf
+dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases:
   - "Theta-Klasse T-2c"

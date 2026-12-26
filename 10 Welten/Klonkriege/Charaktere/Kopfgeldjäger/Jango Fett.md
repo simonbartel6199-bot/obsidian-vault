@@ -1,0 +1,52 @@
+---
+typ: figur
+dokumentart: kanon
+welt: "[[Klonkriege]]"
+fraktion:
+  - "[[Kopfgeldjäger]]"
+  - "[[Mandalorianer]]"
+gruppe: "Kopfgeldjäger"
+spezies: "Mensch"
+heimat: "Concord Dawn"
+status: "tot 22 VSY"
+tags:
+  - "figur"
+  - "charakterbogen"
+  - "starwars-kanon"
+---
+# Jango Fett
+
+> [!info] Steckbrief
+> **Spezies:** Mensch  
+> **Rolle:** Kopfgeldjäger, Vorlage der Klonarmee  
+> **Zugehörigkeit:** [[Kopfgeldjäger]], [[Mandalorianer]]  
+> **Heimat:** Concord Dawn  
+> **Geboren:** 66 VSY  
+> **Gestorben:** 22 VSY, Geonosis  
+> **Größe:** 1,83 m  
+> **Lehrmeister:** Jaster  
+> **Schüler:** [[Boba Fett]], [[Cad Bane]]
+
+## Aussehen
+Gebräunte Haut, schwarzes Haar, braune Augen, mehrere Narben im Gesicht.
+
+## Kleidung und Ausrüstung
+Mandalorianische Rüstung mit Jetpack und Flammenwerfer, zwei Pistolen WESTAR-34, das Schiff *Slave I* ([[Firespray-31]]).
+
+## Persönlichkeit
+Ruhig, berechnend und ehrenhaft gegenüber Auftraggebern. Liebt seinen Sohn.
+
+## Fähigkeiten und Kampfstil
+Gilt als bester Kopfgeldjäger der Galaxis. Stark als Schütze und im waffenlosen Kampf.
+
+## Hintergrund
+Gibt auf [[Kamino]] sein Erbgut für die Klonarmee her und verlangt dafür einen unveränderten Klon als Sohn. Stirbt bei der Ersten Schlacht von [[Geonosis]] durch Mace Windu.
+
+## Beziehungen
+- [[Boba Fett]]: Sohn
+- [[Count Dooku (Fakten)|Count Dooku]]: warb ihn an
+- [[Mace Windu]]: tötet ihn
+- [[Obi-Wan Kenobi]]: duelliert sich mit ihm
+
+## Quellen
+- [Wookieepedia: Jango Fett](https://starwars.fandom.com/wiki/Jango_Fett)

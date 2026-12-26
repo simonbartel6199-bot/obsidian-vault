@@ -1,6 +1,6 @@
 ---
 typ: fraktion
-dokumentart: entwurf
+dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases:
   - "Zygerrianer"

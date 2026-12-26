@@ -1,0 +1,43 @@
+---
+typ: figur
+dokumentart: kanon
+welt: "[[Klonkriege]]"
+fraktion:
+  - "[[Kopfgeldjäger]]"
+gruppe: "Kopfgeldjäger"
+spezies: "Mensch"
+heimat: "[[Corellia]]"
+status: "überlebt den Krieg"
+tags:
+  - "figur"
+  - "charakterbogen"
+  - "starwars-kanon"
+---
+# Dengar
+
+> [!info] Steckbrief
+> **Spezies:** Mensch  
+> **Rolle:** Kopfgeldjäger, Mitglied von Krayt’s Claw  
+> **Zugehörigkeit:** [[Kopfgeldjäger]]  
+> **Heimat:** [[Corellia]]  
+> **Größe:** 1,87 m
+
+## Aussehen
+Kräftig, helle Haut, Turban um den Kopf.
+
+## Kleidung und Ausrüstung
+Plattenrüstung, Blaster und Haftsprengsätze.
+
+## Fähigkeiten und Kampfstil
+Guter Nahkämpfer, geschickt mit Sprengstoff.
+
+## Hintergrund
+Bewacht mit Bobas Gruppe einen Zug auf Quarzite und kämpft dort gegen Kage-Krieger.
+
+## Beziehungen
+- [[Boba Fett]]: Anführer
+- [[Bossk]]: Kollege
+- [[Asajj Ventress]]: einmalige Partnerin
+
+## Quellen
+- [Wookieepedia: Dengar](https://starwars.fandom.com/wiki/Dengar)

@@ -6,14 +6,30 @@ tags: [welt]
 ---
 # Klonkriege
 
-Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, Raumschiffe und Gruppen enthalten recherchierte Fakten aus dem offiziellen Star-Wars-Kanon.
+Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, Raumschiffe, Gruppen und Charaktere enthalten recherchierte Fakten aus dem offiziellen Star-Wars-Kanon.
 
 ## Personen
-Nur Beschreibungen der Gruppen, keine einzelnen Personen.
+Nur Beschreibungen der Gruppen. Einzelne Personen stehen unter Charaktere.
 
 [[Jedi (Fakten)|Jedi]] · [[Klonkrieger]] · [[Sith-Orden|Sith]] · [[Republik und Senat]] · [[Mandalorianer (Fakten)|Mandalorianer]] · [[Nachtschwestern (Fakten)|Nachtschwestern]] · [[Kopfgeldjäger]] · [[Hutten (Fakten)|Hutten]] · [[Zivilisten]]
 
 **Separatisten:** [[Handelsföderation (Fakten)|Handelsföderation]] · [[Techno-Union (Fakten)|Techno-Union]] · [[Bankenclan (Fakten)|Bankenclan]] · [[Handelsgilde (Fakten)|Handelsgilde]] · [[Handelsallianz (Fakten)|Handelsallianz]] · [[Geonosianer (Fakten)|Geonosianer]] · [[Kampfdroiden]]
+
+## Charaktere
+Charakterbögen der wichtigsten Personen, nach Gruppe sortiert.
+
+- **Jedi:** [[Aayla Secura]] · [[Adi Gallia]] · [[Ahsoka Tano]] · [[Anakin Skywalker]] · [[Barriss Offee]] · [[Ki-Adi-Mundi]] · [[Kit Fisto]] · [[Luminara Unduli]] · [[Mace Windu]] · [[Obi-Wan Kenobi]] · [[Plo Koon (Fakten)|Plo Koon]] · [[Pong Krell]] · [[Quinlan Vos]] · [[Shaak Ti (Fakten)|Shaak Ti]] · [[Sifo-Dyas]] · [[Yoda]]
+- **Sith:** [[Count Dooku (Fakten)|Count Dooku]] · [[Darth Maul]] · [[Darth Sidious]]
+- **Nachtschwestern und Nachtbrüder:** [[Asajj Ventress]] · [[Mutter Talzin]] · [[Savage Opress]] · [[Viscus]]
+- **Klonkrieger:** [[Bly]] · [[Cody]] · [[Crosshair]] · [[Echo]] · [[Fives]] · [[Fox]] · [[Gree]] · [[Hunter]] · [[Rex]] · [[Tech]] · [[Tup]] · [[Wolffe]] · [[Wrecker]]
+- **Mandalorianer:** [[Almec]] · [[Bo-Katan Kryze]] · [[Gar Saxon]] · [[Pre Vizsla]] · [[Satine Kryze]]
+- **Kopfgeldjäger:** [[Aurra Sing]] · [[Boba Fett]] · [[Bossk]] · [[Cad Bane]] · [[Dengar]] · [[Embo]] · [[Jango Fett]]
+- **Hutten:** [[Gardulla]] · [[Jabba]] · [[Ziro]]
+- **Republik und Senat:** [[Bail Organa]] · [[Jar Jar Binks]] · [[Mas Amedda]] · [[Mon Mothma]] · [[Onaconda Farr]] · [[Orn Free Taa]] · [[Padmé Amidala]] · [[Riyo Chuchi]] · [[Rush Clovis]] · [[Tarkin]] · [[Yularen]]
+- **Separatisten:** [[Grievous]] · [[Kalani]] · [[Königin Karina]] · [[Lok Durd]] · [[Lott Dod]] · [[Mina Bonteri]] · [[Nute Gunray]] · [[Passel Argente]] · [[Poggle]] · [[Riff Tamson]] · [[San Hill]] · [[Shu Mai]] · [[Trench]] · [[Wat Tambor]] · [[Whorm Loathsom]]
+- **Syndikate und Piraten:** [[Hondo Ohnaka]] · [[Lom Pyke]] · [[Ziton Moj]]
+- **Widerstand:** [[Cham Syndulla]] · [[Lux Bonteri]] · [[Saw Gerrera]] · [[Steela Gerrera]]
+- **Ohne feste Gruppe:** [[C-3PO]] · [[Katuunko]] · [[Lama Su]] · [[Miraj Scintel]] · [[Nala Se]] · [[R2-D2]]
 
 ## Gruppen
 [[Droidenarmee der Separatisten]] · [[Galaktische Republik]] · [[Geonosianer]] · [[Große Armee der Republik]] · [[Handelsallianz]] · [[Handelsföderation]] · [[Handelsgilde]] · [[Hutten]] · [[Intergalaktischer Bankenclan]] · [[Jedi-Orden]] · [[Kopfgeldjägergilde]] · [[Mandalorianer]] · [[Nachtbrüder]] · [[Nachtschwestern]] · [[Neue Mandalorianer]] · [[Ohnaka-Bande]] · [[Onderon-Rebellen]] · [[Pyke-Syndikat]] · [[Republikanische Flotte]] · [[Schattenkollektiv]] · [[Schwarze Sonne]] · [[Separatisten]] · [[Sith (Fakten)|Sith]] · [[Techno-Union]] · [[Todeswache]] · [[Twi’lek-Widerstand]] · [[Umbaraner]] · [[Zygerrianisches Sklavenimperium]]
@@ -42,6 +58,7 @@ Nur Beschreibungen der Gruppen, keine einzelnen Personen.
 - **Raumstationen:** [[Cybloc-Station]] · [[FireStar II]] · [[Geierdroiden-Station]] · [[Golan I]] · [[Haven-Klasse]] · [[Kaliida Shoals]] · [[Lazarettstation Felucia]] · [[Lazarettstation Ord Cestus]] · [[Regalia-Station]] · [[Ringo-Vinda-Station]] · [[Skytop-Station]] · [[Todesstern (Klonkriege)]] · [[Valor-Station]]
 
 ## Übersichten
+- ![[Charaktere Klonkriege.base]]
 - ![[Gruppen Klonkriege.base]]
 - ![[Planeten Klonkriege.base]]
 - ![[Raumschiffe Klonkriege.base]]

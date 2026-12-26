@@ -1,6 +1,6 @@
 ---
 typ: ort
-dokumentart: entwurf
+dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases: []
 ortstyp: "Reich der Macht"

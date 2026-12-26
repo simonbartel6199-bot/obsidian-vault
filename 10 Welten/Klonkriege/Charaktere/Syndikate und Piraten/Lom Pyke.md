@@ -1,0 +1,47 @@
+---
+typ: figur
+dokumentart: kanon
+welt: "[[Klonkriege]]"
+fraktion:
+  - "[[Pyke-Syndikat]]"
+  - "[[Schattenkollektiv]]"
+gruppe: "Syndikate und Piraten"
+spezies: "Pyke"
+heimat: "Oba Diah"
+status: "tot 19 VSY"
+tags:
+  - "figur"
+  - "charakterbogen"
+  - "starwars-kanon"
+---
+# Lom Pyke
+
+> [!info] Steckbrief
+> **Spezies:** Pyke  
+> **Rolle:** Anführer des Pyke-Syndikats  
+> **Zugehörigkeit:** [[Pyke-Syndikat]], [[Schattenkollektiv]]  
+> **Heimat:** Oba Diah  
+> **Gestorben:** 19 VSY, Oba Diah  
+> **Größe:** 1,91 m
+
+## Aussehen
+Grüne Haut, violette Augen, großer Kopf mit kleinem Gesicht.
+
+## Kleidung und Ausrüstung
+Pistole CC-420, Rüstung mit Helm.
+
+## Persönlichkeit
+Geschäftsmäßig und vorsichtig.
+
+## Fähigkeiten und Kampfstil
+Zäher Verhandler.
+
+## Hintergrund
+Ließ im Auftrag der Sith [[Sifo-Dyas]] ermorden. Tritt Mauls Bündnis bei. Verrät den Jedi am Ende die Wahrheit und wird von Dooku getötet.
+
+## Beziehungen
+- [[Darth Maul]]: Bündnispartner
+- [[Count Dooku (Fakten)|Count Dooku]]: Auftraggeber und Mörder
+
+## Quellen
+- [Wookieepedia: Lom Pyke](https://starwars.fandom.com/wiki/Lom_Pyke)

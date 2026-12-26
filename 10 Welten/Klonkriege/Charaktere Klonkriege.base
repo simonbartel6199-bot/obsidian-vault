@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.hasTag("charakterbogen")
+    - file.inFolder("10 Welten/Klonkriege/Charaktere")
+views:
+  - type: table
+    name: Charaktere
+    groupBy:
+      property: gruppe
+      direction: ASC
+    order:
+      - file.name
+      - gruppe
+      - spezies
+      - heimat
+      - status

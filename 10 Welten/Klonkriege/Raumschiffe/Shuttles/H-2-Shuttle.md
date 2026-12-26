@@ -1,6 +1,6 @@
 ---
 typ: objekt
-dokumentart: entwurf
+dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases:
   - "H-2 Executive"

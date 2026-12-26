@@ -1,6 +1,6 @@
 ---
 typ: objekt
-dokumentart: entwurf
+dokumentart: kanon
 welt: "[[Klonkriege]]"
 aliases:
   - "Z-95 Headhunter der Klone"
