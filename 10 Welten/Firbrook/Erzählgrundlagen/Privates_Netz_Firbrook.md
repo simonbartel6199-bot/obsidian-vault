@@ -300,7 +300,7 @@ Alle weiteren Verbindungen der acht führt das **[[Privates_Netz_Firbrook_Umfeld
 
 ### Im Naturkundemuseum *(Entwurf)*
 
-- **Der Fund der Woche.** Im Forscherzimmer liegt jede Woche etwas anderes auf rotem Samt, das sein Finder für eine Sensation hält. Es ist immer wertlos oder im Museum völlig fehl am Platz, und das Schild behandelt es mit vollem Ernst: erst die Deutung des Finders, dann der Befund des Museums. Entstanden am Bestimmungstisch; getragen vom Museum, gemeint für die Leserschaft. Die Figuren kommen daran vorbei, ohne einen Witz daraus zu machen. Kein Fund kommt zweimal, und nie ist einer echt. Läuft jede Woche. ([[Gebaeudefuehrer#ST-71 · Naturkundemuseum · **A**|Gebäudeführer ST-71]])
+- **Der Fund der Woche.** Im Forscherzimmer liegt jede Woche etwas anderes auf rotem Samt, das sein Finder für eine Sensation hält. Es ist immer wertlos oder im Museum völlig fehl am Platz, und das Schild behandelt es mit vollem Ernst: erst die Deutung des Finders, dann der Befund des Museums. Die Befunde schreibt Síomha Wells, knapp und ohne eine Miene zu verziehen. Entstanden am Bestimmungstisch; gemeint für die Leserschaft. Die Figuren kommen daran vorbei, ohne einen Witz daraus zu machen. Kein Fund kommt zweimal, und nie ist einer echt. Läuft jede Woche. ([[Gebaeudefuehrer#ST-71 · Naturkundemuseum · **A**|Gebäudeführer ST-71]])
   - „Ei eines Flugsauriers.“ Befund: Boulekugel.
   - „Säbelzahn, linker Oberkiefer.“ Befund: Croissant, etwa drei Wochen alt.
   - „Unbekannte Schlangenart, sehr zutraulich.“ Befund: Fahrradschlauch, geflickt.
