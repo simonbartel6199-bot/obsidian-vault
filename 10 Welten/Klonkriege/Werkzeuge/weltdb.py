@@ -437,6 +437,14 @@ def finde(name):
 def name_von(i): return (verbindung().execute("select name from ding where id=?", (i,)).fetchone() or ["?"])[0]
 
 
+def gruppe(name):
+    """Kennungen einer Gruppe samt ihrer zweiten Notiz (Eckdaten in Gruppen/, Lebensweise in Personen/; Beziehung beschrieben_in)."""
+    ids = [i for i in finde(name) if i.startswith(f"{KZ}-{PRAEFIX['organisation']}-")]; db = verbindung()
+    for i in list(ids):
+        ids += [r[0] for r in db.execute("select zu from beziehung where art='beschrieben_in' and von=? union select von from beziehung where art='beschrieben_in' and zu=?", (i, i)) if r[0] not in ids]
+    return ids
+
+
 def ding(i):
     db = verbindung(); r = db.execute("select * from ding where id=?", (i,)).fetchone()
     if not r: return None
@@ -470,12 +478,12 @@ def zeitleiste(name=None, von=None, bis=None):
             if (von is None or j >= -von) and (bis is None or j <= -bis) and (not name or n in notizen or (n, z) in wo or e in ids)]
 
 
-def lebt(jahr, gruppe=None):
+def lebt(jahr, gr=None):
     """Personen im Jahr <jahr> VSY: [(name, rolle, vermerk)]. Ohne Geburtsjahr gilt jemand als schon geboren."""
-    db = verbindung(); g = {v for i in (finde(gruppe) if gruppe else []) for (v,) in db.execute("select von from beziehung where art='mitglied_von' and zu=?", (i,))}
+    db = verbindung(); g = {v for i in (gruppe(gr) if gr else []) for (v,) in db.execute("select von from beziehung where art='mitglied_von' and zu=?", (i,))}
     out = []
     for i, n in db.execute("select id, name from ding where art='person' order by name"):
-        if gruppe and i not in g: continue
+        if gr and i not in g: continue
         e = ding(i)["eigenschaften"]; geb, tod = _jahr((e.get("geboren") or [""])[0]), _jahr((e.get("gestorben") or [""])[0])
         if (geb is not None and geb > -jahr) or (tod is not None and tod < -jahr): continue
         out.append((n, (e.get("rolle") or [""])[0], "stirbt in diesem Jahr" if tod == -jahr else ""))
@@ -643,11 +651,11 @@ def haupt(a):
             e = ding(i)["eigenschaften"]
             if all(any(v.lower() in x.lower() for x in e.get(k, [])) for k, v in opt.items()): print(f"{i} · {n}" + "".join(f" · {k}: {', '.join(e[k])}" for k in opt))
     elif b == "mitglieder":
-        for i in finde(wort):
-            d = ding(i)
-            for art, t in (("fuehrt", "führt"), ("mitglied_von", "gehört dazu")):
-                x = sorted(n for a_, _, n in d["rueckwaerts"] if a_ == art)
-                if x: print(f"{d['name']}, {t} ({len(x)}): {', '.join(x)}")
+        ds = [ding(i) for i in gruppe(wort)]
+        for art, t in (("fuehrt", "führt"), ("mitglied_von", "gehört dazu")):
+            x = sorted({n for d in ds for a_, _, n in d["rueckwaerts"] if a_ == art})
+            if x: print(f"{' / '.join(d['name'] for d in ds)}, {t} ({len(x)}): {', '.join(x)}")
+        if not ds: print("keine Gruppe gefunden")
     elif b == "verbindung":
         for v, z, g in verbindungen(*rest[:2]) or [(None,) * 3]: print(f"{v} ⇒ {z}: {g}" if v else "keine Beziehung eingetragen")
     elif b == "zeitleiste":

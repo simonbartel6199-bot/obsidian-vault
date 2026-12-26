@@ -14,11 +14,12 @@ def person(n, x, st, bez): return K.format(t="figur", n=n, x=x) + "> [!info] Ste
 
 
 WELT = {
-    "Klonkriege.md": '---\ntyp: welt\ndokumentart: kanon\n---\n# Klonkriege\n[[Testa Eins]] · [[Testo Zwei]] · [[Testbund]] · [[Testplanet (Fakten)]] · [[Testkreuzer]] · [[Teststation]]\n',
+    "Klonkriege.md": '---\ntyp: welt\ndokumentart: kanon\n---\n# Klonkriege\n[[Testa Eins]] · [[Testo Zwei]] · [[Testbund]] · [[Testplanet (Fakten)]] · [[Testkreuzer]] · [[Teststation]] · [[Testbund (Fakten)]]\n',
     "Charaktere/Testbund/Testa Eins.md": person("Testa Eins", 'aliases: ["Falke"]\nfraktion:\n  - "[[Testbund]]"\ngruppe: Testbund\nheimat: "[[Testplanet (Fakten)]]"\nstatus: "tot 19 VSY"\n',
         [("Geboren", "40 VSY"), ("Gestorben", "19 VSY"), ("Schüler", "[[Testo Zwei]]")], "- [[Testo Zwei]]: Schüler\n"),
-    "Charaktere/Testbund/Testo Zwei.md": person("Testo Zwei", 'fraktion: ["[[Testbund]]"]\ngruppe: Testbund\nstatus: "überlebt den Krieg"\n', [("Geboren", "20 VSY")], "- [[Testa Eins]]: Meisterin\n"),
-    "Gruppen/Testbund.md": K.format(t="fraktion", n="Testbund", x="") + "| Merkmal | Angabe |\n|---|---|\n| Führung | Testa Eins |\n| Sitz | [[Testplanet (Fakten)]] |\n\n- **Schlacht von Testplanet (20 VSY):** kämpft mit.\n" + Q,
+    "Charaktere/Testbund/Testo Zwei.md": person("Testo Zwei", 'fraktion: ["[[Testbund (Fakten)]]"]\ngruppe: Testbund\nstatus: "überlebt den Krieg"\n', [("Geboren", "20 VSY")], "- [[Testa Eins]]: Meisterin\n"),
+    "Gruppen/Testbund.md": K.format(t="fraktion", n="Testbund", x="") + "| Merkmal | Angabe |\n|---|---|\n| Führung | Testa Eins |\n| Sitz | [[Testplanet (Fakten)]] |\n\n- **Schlacht von Testplanet (20 VSY):** kämpft mit.\n\nWie sie leben, steht in [[Testbund (Fakten)]].\n" + Q,
+    "Personen/Testbund (Fakten).md": K.format(t="fraktion", n="Testbund", x="") + "## Wie sie leben\nIm Test.\n" + Q,
     "Planeten/Mid Rim/Testplanet (Fakten).md": K.format(t="ort", n="Testplanet", x='region: "Mid Rim"\n') + "| Merkmal | Angabe |\n|---|---|\n| Region | Mid Rim |\n\n## In den Klonkriegen\n- **Schlacht (20 VSY):** Falke siegt.\n" + Q,
     "Raumschiffe/Kreuzer/Testkreuzer.md": K.format(t="objekt", n="Testkreuzer", x='laenge: "100 m"\n') + "| Merkmal | Angabe |\n|---|---|\n| Seite | [[Testbund]] |\n| Länge | 100 m |\n" + Q,
     "Raumschiffe/Raumstationen/Teststation.md": K.format(t="objekt", n="Teststation", x="") + "| Merkmal | Angabe |\n|---|---|\n| Ort | über [[Testplanet (Fakten)]] |\n" + Q,
@@ -45,7 +46,7 @@ class Welt:
 
 def abfragen(w):
     return "".join(w(*a) for a in (["ding", "Falke"], ["ding", "Schlacht von Testplanet"], ["mitglieder", "Testbund"], ["verbindung", "Testa Eins", "Testo Zwei"], ["liste", "station"],
-                                   ["liste", "planet", "--region", "Mid"], ["zeitleiste", "--von", "22", "--bis", "19"], ["lebt", "19"], ["lebt", "30"], ["name", "Testo Drei"],
+                                   ["liste", "planet", "--region", "Mid"], ["zeitleiste", "--von", "22", "--bis", "19"], ["lebt", "19"], ["lebt", "19", "Testbund"], ["lebt", "30"], ["name", "Testo Drei"],
                                    ["suche", "siegt"], ["dokumentart"], ["pruefen"], ["selbst"]))
 
 

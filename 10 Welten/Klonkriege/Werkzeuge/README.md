@@ -27,7 +27,7 @@ Weltdatenbank der Welt Klonkriege nach dem Leitfaden Weltdatenbank. Sie ist ein 
 | `python3 weltdb.py wer "<Name>"` | alle Dinge, auf die ein Name passt |
 | `python3 weltdb.py suche "<Wörter>" [--notiz N] [-n 10]` | Volltextsuche |
 | `python3 weltdb.py liste <art> [--<feld> "<Teilwort>"]` | Dinge einer Art, gefiltert, etwa `liste planet --region "Outer Rim"` oder `liste person --spezies Togruta` |
-| `python3 weltdb.py mitglieder "<Gruppe>"` | wer eine Gruppe führt und wer dazugehört |
+| `python3 weltdb.py mitglieder "<Gruppe>"` | wer eine Gruppe führt und wer dazugehört; ihre Notizen in `Gruppen/` und `Personen/` zählen zusammen |
 | `python3 weltdb.py verbindung "<A>" ["<B>"]` | wie Personen oder Gruppen zueinander stehen, beide Richtungen |
 | `python3 weltdb.py zeitleiste ["<Name>"] [--von JAHR] [--bis JAHR]` | datierte Einträge; Jahre in VSY, etwa `--von 22 --bis 20` |
 | `python3 weltdb.py lebt JAHR ["<Gruppe>"]` | wer in diesem Jahr (VSY) lebt; wer kein Geburtsjahr hat, gilt als schon geboren |

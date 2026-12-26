@@ -21,8 +21,8 @@ KK-E-00001 · ereignis · Schlacht von Testplanet · Notiz [[Testplanet (Fakten)
   ← beteiligt_an: Testbund (KK-O-00001)
   Fundstellen: 1 in 1 Notizen: Testbund (1)
 $ mitglieder Testbund
-Testbund, führt (1): Testa Eins
-Testbund, gehört dazu (2): Testa Eins, Testo Zwei
+Testbund / Testbund (Fakten), führt (1): Testa Eins
+Testbund / Testbund (Fakten), gehört dazu (2): Testa Eins, Testo Zwei
 $ verbindung Testa Eins Testo Zwei
 Testa Eins ⇒ Testo Zwei: Schüler
 Testo Zwei ⇒ Testa Eins: Meisterin
@@ -37,6 +37,10 @@ $ lebt 19
 Testa Eins ·  · stirbt in diesem Jahr
 Testo Zwei · 
 2 Personen
+$ lebt 19 Testbund
+Testa Eins ·  · stirbt in diesem Jahr
+Testo Zwei · 
+2 Personen
 $ lebt 30
 Testa Eins · 
 1 Personen
@@ -46,7 +50,7 @@ vergeben: Testo – Testo Zwei
 $ suche siegt
 [[Testplanet (Fakten)#In den Klonkriegen]] (Z. 13): - **Schlacht (20 VSY):** Falke »siegt«. 
 $ dokumentart
-kanon: 7
+kanon: 8
 $ pruefen
 0 Befunde
 
