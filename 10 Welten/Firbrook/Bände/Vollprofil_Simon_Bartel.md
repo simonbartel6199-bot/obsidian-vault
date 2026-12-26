@@ -73,7 +73,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank, auch Rennanzüge und Helme (
 
 **Vorher: die Praxis.** Nach dem Abitur 2018 an den MacCorquodale-Schulen lernte er drei Jahre bei den Maltesern: an der Berufsfachschule außerhalb des Tals, auf der Lehrrettungswache in Klosterbrunn und im Krankenhaus. 2021 ging er als Notfallsanitäter in die Hausarztpraxis von Dr. Valérie Côté, die erste Praxis links im Medizinischen Versorgungszentrum am Aubry-Ring in Kirchacker (Themenband Gesundheitsversorgung). Fünf Jahre lang nahm er dort vormittags Blut ab, schrieb EKGs, versorgte Wunden und übernahm die Notfälle, die unangemeldet durch die Tür kamen. Nachmittags fuhr er mit Dr. Côté in der Rollenden Praxis in die Dörfer. Ende September 2026 hörte er auf, und seine Touren fährt jetzt Catalina Madden. In den Dörfern kennen ihn die meisten noch beim Vornamen.
 
-**RTW.** Seit dem Ende der Ausbildung fährt er ehrenamtlich einen Tagdienst auf dem RTW der Malteser, mittwochs von 7 bis 19 Uhr (Organisationsband Rettungsdienst).
+**RTW.** Seit Herbst 2026, seit er aus der Praxis ist, fährt er ehrenamtlich einen Tagdienst auf dem RTW der Malteser, mittwochs von 7 bis 19 Uhr (Organisationsband Rettungsdienst).
 
 **GT3.** Unabhängig von der Stelle beim Club holte ihn Siwan Le Corre für 2027 zu FBM Racing, in die Corvette mit der 87 (Vereinsbuch Motorsport, Kapitel 6). Das Team zahlt ihm eine Gage, seit den Testtagen im Oktober 2026.
 
