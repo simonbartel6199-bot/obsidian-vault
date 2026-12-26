@@ -26,7 +26,7 @@ Bringt die Klonarmee an die Front. Die Maße gelten für die Variante Acclamator
 | Höhe | 183 m |
 | Bewaffnung | Turbolaser, Laserkanonen, Erschütterungsraketen, Protonentorpedos |
 | Passagiere | 16.000 Klone und Personal |
-| Beladung und Vorräte | 66 LAAT/i, 14 LAAT/c, 48 AT-TE, 36 SPHA-T, 320 Speederbikes |
+| Beladung und Vorräte | 66 [[LAAT-i]], 14 [[LAAT-c]], 48 AT-TE, 36 SPHA-T, 320 Speederbikes |
 | Preis | 110.000.000 Credits |
 
 ## Einsatz

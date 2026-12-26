@@ -31,7 +31,7 @@ Vielseitige Fregatte. Am bekanntesten ist sie als Lazarettschiff für verwundete
 
 ## Einsatz
 - Versorgt die Truppen bei [[Ryloth]] und [[Christophsis]].
-- Die *Malevolence* greift Lazarettfregatten am Kaliida-Shoals-Zentrum an.
+- Die *Malevolence* greift Lazarettfregatten am Lazarett [[Kaliida Shoals]] an.
 
 ## Quellen
 - [Wookieepedia: Pelta-class frigate](https://starwars.fandom.com/wiki/Pelta-class_frigate)

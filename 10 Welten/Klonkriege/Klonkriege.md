@@ -27,11 +27,16 @@ Welt im Star-Wars-Universum zur Zeit der Klonkriege (22 bis 19 VSY). Planeten, R
 - **Unbekannte Regionen:** [[Ilum (Fakten)|Ilum]]
 
 ## Raumschiffe
-- **Sternenjäger:** [[ARC-170]] · [[Alpha-3 Nimbus V-Wing]] · [[Belbullab-22]] · [[Delta-7 Aethersprite]] · [[Delta-7B Aethersprite]] · [[Droiden-Tri-Jäger]] · [[Eta-2 Actis]] · [[Geierdroide]] · [[Klon-Z-95]] · [[N-1-Sternenjäger]] · [[Nantex-Klasse]] · [[Rogue-Klasse P-38]] · [[V-19 Torrent]] · [[Zenuas 33]]
+- **Sternenjäger:** [[ARC-170]] · [[Alpha-3 Nimbus V-Wing]] · [[Belbullab-22]] · [[Delta-7 Aethersprite]] · [[Delta-7B Aethersprite]] · [[Droiden-Tri-Jäger]] · [[Eta-2 Actis]] · [[Firespray-31]] · [[Geierdroide]] · [[Klon-Z-95]] · [[N-1-Sternenjäger]] · [[Nantex-Klasse]] · [[Rogue-Klasse P-38]] · [[V-19 Torrent]] · [[Zenuas 33]]
 - **Bomber:** [[BTL-B Y-Flügler]] · [[Hyänenbomber]]
 - **Fregatten:** [[Charger c70]] · [[Munificent-Klasse]] · [[Pelta-Klasse]]
 - **Kreuzer:** [[Acclamator-Klasse]] · [[Arquitens-Klasse]] · [[Consular-Klasse]] · [[Diamond-Klasse]] · [[Subjugator-Klasse]] · [[Venator-Klasse]]
 - **Schlachtschiffe:** [[Lucrehulk-Klasse]] · [[Providence-Klasse]] · [[Recusant-Klasse]]
+- **Kanonenboote:** [[DP20-Kanonenboot]] · [[HMP-Droidenkanonenboot]] · [[LAAT-c]] · [[LAAT-i]] · [[LAAT-le]]
+- **Landungsschiffe und Transporter:** [[C-9979]] · [[CSS-1]] · [[Coronet]] · [[Droch-Klasse]] · [[HAET-221]] · [[Hardcell-Klasse]] · [[Kom’rk-Klasse]] · [[Settie-Klasse]] · [[Trident-Klasse]]
+- **Shuttles:** [[Eta-Klasse]] · [[Flarestar-Klasse]] · [[H-2-Shuttle]] · [[Maxillipede-Shuttle]] · [[Nu-Klasse]] · [[Nubische Jacht Typ H]] · [[Punworcca 116]] · [[Rho-Klasse]] · [[Sheathipede-Klasse]] · [[T-6-Shuttle]] · [[Theta-Klasse]]
+- **Frachter:** [[C-ROC]] · [[G9 Rigger]] · [[Gozanti-Klasse]] · [[HWK-290]] · [[Lucrehulk LH-3210]] · [[Shekelesh-Klasse]] · [[Twilight]] · [[YT-1300]] · [[YV-865 Aurore]]
+- **Raumstationen:** [[Cybloc-Station]] · [[FireStar II]] · [[Geierdroiden-Station]] · [[Golan I]] · [[Haven-Klasse]] · [[Kaliida Shoals]] · [[Lazarettstation Felucia]] · [[Lazarettstation Ord Cestus]] · [[Regalia-Station]] · [[Ringo-Vinda-Station]] · [[Skytop-Station]] · [[Todesstern (Klonkriege)]] · [[Valor-Station]]
 
 ## Übersichten
 - ![[Gruppen Klonkriege.base]]

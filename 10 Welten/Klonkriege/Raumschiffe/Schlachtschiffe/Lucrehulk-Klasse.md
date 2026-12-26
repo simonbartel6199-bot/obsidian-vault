@@ -29,7 +29,7 @@ Zum Kriegsschiff umgebauter Ringfrachter der [[Handelsföderation]].
 | Bewaffnung | im Krieg 51 Turbolaser, 520 Angriffslaser, 185 Vierfach-Punktabwehrlaser |
 | Besatzung | 203.060 (fast nur Droiden) |
 | Passagiere | 139.000 Kampfdroiden, höchstens 329.000 |
-| Beladung und Vorräte | 1.500 Geierdroiden, 6.250 Panzer, 550 Truppentransporter, 50 Landungsschiffe C-9979 |
+| Beladung und Vorräte | 1.500 Geierdroiden, 6.250 Panzer, 550 Truppentransporter, 50 Landungsschiffe [[C-9979]] |
 | Preis | 500.000.000 Credits |
 
 ## Einsatz
