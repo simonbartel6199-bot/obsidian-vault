@@ -11,7 +11,7 @@ tags:
 ---
 # Sith (Fakten)
 
-Seit Darth Bane gilt die Regel der Zwei: ein Meister, ein Schüler.
+Seit Darth Bane gilt die Regel der Zwei: ein Meister, ein Schüler. Wie die Sith leben und kämpfen, steht in [[Sith-Orden]].
 
 | Merkmal | Angabe |
 |---|---|
