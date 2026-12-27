@@ -102,6 +102,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Projektblatt_Storytelling_Firbrook#3 · Wohnorte]]
 - [[Running_Gags_Firbrook]]
   - [[Running_Gags_Firbrook#6 · Der einzelne Handschuh]]
+  - [[Running_Gags_Firbrook#9 · Der Burgerladen]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Topografie]]

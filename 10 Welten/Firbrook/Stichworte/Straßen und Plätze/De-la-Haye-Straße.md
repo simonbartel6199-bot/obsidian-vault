@@ -42,6 +42,8 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
   - [[Kurzprofile_Charbonneau_Thibodeau#IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld#Antenne Firwater]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#9 · Der Burgerladen]]
 - [[Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung#4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Kultur_und_Medien]]
