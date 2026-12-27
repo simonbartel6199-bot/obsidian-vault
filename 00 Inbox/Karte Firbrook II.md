@@ -36,7 +36,7 @@ dokumentart: arbeit
 - Getränkehandel Vachon (betrieb)
 - Gästehaus Gervaiskai (betrieb)
 - Haus Prahmblick (betrieb)
-- Haustechnik Bartel (betrieb)
+- Haustechnik Texier (betrieb)
 - Kita am kleinen Platz (betrieb)
 - Laden für Zeitungen und Bücher (betrieb)
 - Lotsenstube (betrieb)

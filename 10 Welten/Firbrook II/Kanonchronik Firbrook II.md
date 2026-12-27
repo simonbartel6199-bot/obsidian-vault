@@ -6,6 +6,19 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-27 · `841ae484` Firbrook II: Familie Bartel heißt Texier, Haustechnik Texier
+
+**Personen** (4)
+
+- Damien Texier: umbenannt von „Damien Bartel“; Arbeit Haustechnik Bartel → Haustechnik Texier; führt Haustechnik Bartel → Haustechnik Texier; Ämter Haustechnik Bartel; Haustechnik Bartel, Heizung, Sanitär und Elektro → Haustechnik Texier; Haustechnik Texier, Heizung, Sanitär und Elektro
+- Gérald Texier: umbenannt von „Gérald Bartel“
+- Isabel Texier: umbenannt von „Isabel Bartel“
+- Monique Texier: umbenannt von „Monique Bartel“
+
+**Orte und Bauwerke** (1)
+
+- Haustechnik Texier: umbenannt von „Haustechnik Bartel“
+
 ## 2026-12-27 · `27241b35` Firbrook II: Taryn Poirier fährt den Audi #87 (Name Simon, Profil als Entwurf); Median Candlewick berichtigt
 
 **Personen** (1)

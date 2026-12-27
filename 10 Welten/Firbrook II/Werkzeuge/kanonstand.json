@@ -2319,7 +2319,7 @@
 "F2-BT-00112": {
 "art": "betrieb",
 "f": {},
-"name": "Haustechnik Bartel"
+"name": "Haustechnik Texier"
 },
 "F2-BT-00113": {
 "art": "betrieb",
@@ -23651,28 +23651,28 @@
 "Kirchacker"
 ]
 },
-"name": "Monique Bartel"
+"name": "Monique Texier"
 },
 "F2-P-01531": {
 "art": "person",
 "f": {
 "alter": "56",
 "arbeit": [
-"Haustechnik Bartel"
+"Haustechnik Texier"
 ],
 "fuehrt": [
-"Haustechnik Bartel"
+"Haustechnik Texier"
 ],
 "ort": [
 "Kirchacker"
 ],
 "ort_art": "Wohnung",
-"rolle": "Haustechnik Bartel; Haustechnik Bartel, Heizung, Sanitär und Elektro",
+"rolle": "Haustechnik Texier; Haustechnik Texier, Heizung, Sanitär und Elektro",
 "wohnort": [
 "Kirchacker"
 ]
 },
-"name": "Damien Bartel"
+"name": "Damien Texier"
 },
 "F2-P-01532": {
 "art": "person",
@@ -23684,7 +23684,7 @@
 "ort_art": "Viertel",
 "rolle": "Bewohner des Pflegeheims; Versorgungszentrum und Pflegeheim"
 },
-"name": "Gérald Bartel"
+"name": "Gérald Texier"
 },
 "F2-P-01533": {
 "art": "person",
@@ -23696,7 +23696,7 @@
 "ort_art": "Viertel",
 "rolle": "Bewohnerin des Pflegeheims; Die 87; Versorgungszentrum und Pflegeheim"
 },
-"name": "Isabel Bartel"
+"name": "Isabel Texier"
 },
 "F2-P-01534": {
 "art": "person",
