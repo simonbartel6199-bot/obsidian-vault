@@ -12,6 +12,7 @@ ohne --welt ist es Firbrook. Berichtsname: „Nachtprüfung <Welt> <Datum>.md“
 Werkzeuge (Kopien aus den Plugins, im Repo unter .github/nachtpruefung/werkzeuge/):
   konsistenz.py, verlinkung.py (Weltenpflege) · namen.py (Namenswerk; nur für Welten ohne eigene Namensdatenbank) · fuhrpark/ (Fuhrparkprüfung) · kanon.py (Kanonstatus)
   form.py (Tabellen, Codeblöcke, Abschnittsnummern, Kennungen) · abgleich.py (Stichwortnotiz gegen Quelle, Wohnort gegen Hausbuch)
+  hersteller.py (Fahrzeugdaten der Fuhrparkdokumente gegen die recherchierte Referenz herstellerangaben.json; Farben nicht)
 Eigene Prüfungen: Summen im Zahlenregister, doppelte Termine im Terminregister, doppelte Personen im ID-Register,
 wörtlich doppelte Sätze in verschiedenen Bänden.
 Aus der technischen Prüfung von ChatGPT übernommen (ersetzt sie, 23.12.2026): JSON-/Python-Dateien unter Werkzeuge lesbar,
@@ -83,6 +84,10 @@ TITEL = {
     'vollprofil_alter': ('Widerspruch', 'Alter im Vollprofil passt nicht zum Geburtsdatum'),
     'wochenende_datum': ('Fehler', 'Sa/So-Datum ist kein Wochenende'),
     'masse_bilanz': ('Fehler', 'Massen im Fuhrpark gehen nicht auf'),
+    # Herstellerangaben (hersteller.py, Simon 27.12.2026): Werte gegen herstellerangaben.json, Farben ausgenommen
+    'hersteller_abweichung': ('Fehler', 'Fuhrpark: Angabe weicht von der Herstellerangabe ab'),
+    'hersteller_kw_ps': ('Fehler', 'Fuhrpark: kW und PS passen nicht zusammen'),
+    'hersteller_ohne_referenz': ('Hinweis', 'Fuhrpark: Angabe noch ohne recherchierte Herstellerangabe'),
 }
 ORDNUNG = ('Widerspruch', 'Fehler', 'Dopplung', 'Hinweis')
 
@@ -482,6 +487,12 @@ def lauf(vault, werkzeuge, welt):
                     z = (d or {}).get('zusammenfassung', {})
                     if z.get('status') in ('nicht_ausgewertet', 'teilweise_ausgewertet'):   # Nulltreffer nicht als bestanden zählen (TECH-0001)
                         stoerungen.append(f"{welt} fuhrpark {f}: {z['status'].replace('_', ' ')} – {z.get('grund', '')}")
+            # Herstellerangaben: Fahrzeugdaten gegen die recherchierte Referenz (Recherche macht Claude, ABLAUF Schritt 3a)
+            d, err = lauf_json([W('hersteller.py'), 'pruefen', vault, '--welt', welt,
+                                '--referenz', os.path.join(HIER, 'herstellerangaben.json')])
+            if err: stoerungen.append(f'{welt} hersteller: {err}')
+            for x in (d or {}).get('befunde', []): add(welt, x.pop('art'), x)
+            for p, n in (d or {}).get('geprueft', {}).items(): umfang[(welt, p)] += n
             for x in zahlenregister(baende): add(welt, 'zahlenregister_summe', x)
             for x in terminregister(baende): add(welt, 'termin_doppelt', x)
             for x in saetze_doppelt(baende): add(welt, 'satz_doppelt', x)

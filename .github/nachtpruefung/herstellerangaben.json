@@ -1,0 +1,5 @@
+{
+ "zweck": "Recherchierte Herstellerangaben für die Fahrzeuge der Fuhrparkdokumente (hersteller.py). Werte in Normeinheit, jeder mit https-Quelle und Abrufdatum; Farben werden nicht geprüft. Einträge nur über „hersteller.py eintragen“.",
+ "stand": "2026-12-27",
+ "modelle": {}
+}
