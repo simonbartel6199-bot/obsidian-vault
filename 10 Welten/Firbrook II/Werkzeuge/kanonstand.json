@@ -2975,7 +2975,8 @@
 "fahrzeugtyp": "Audi RS 3 LMS TCR",
 "privat": "Audi #87",
 "spitzname": "Tomcat",
-"stellplatz": "Werkstatt Griffin, Candlewick"
+"stellplatz": "Werkstatt Griffin, Candlewick",
+"team": "Firglen Racing"
 },
 "name": "Audi #87 (Audi RS 3 LMS TCR)"
 },
@@ -25186,6 +25187,22 @@
 },
 "name": "Dáire O'Halloran"
 },
+"F2-P-01644": {
+"art": "person",
+"f": {
+"alter": "29",
+"ort": [
+"Candlewick"
+],
+"ort_art": "Viertel",
+"rolle": "Kfz-Mechatronikerin; Main Street; 87; Fahrer; Fahrerin, Startnummer 87",
+"startnummer": "Tourenwagen #87",
+"team": [
+"Firglen Racing"
+]
+},
+"name": "Taryn Poirier"
+},
 "F2-S-00001": {
 "art": "straße",
 "f": {
@@ -29028,7 +29045,7 @@
 "f": {
 "serie": "Tourenwagen",
 "sitz": "Candlewick",
-"vb_fahrer": "*(offen)*, Cariad Leone (22)",
+"vb_fahrer": "Taryn Poirier (29), Cariad Leone (22)",
 "vb_fahrzeuge": "zwei Audi RS 3 LMS TCR, ein Lastwagen mit Auflieger",
 "vb_sitz": "Werkstatt von Morcant Griffin in Candlewick",
 "vb_startnummern": "11 und 87"

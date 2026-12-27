@@ -6,7 +6,17 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-27 · `27241b35` Firbrook II: Taryn Poirier fährt den Audi #87 (Name Simon, Profil als Entwurf); Median Candlewick berichtigt
+
+**Personen** (1)
+
+- **neu:** Taryn Poirier (person) – Alter 29; Ämter Kfz-Mechatronikerin; Main Street; 87; Fahrer; Fahrerin, Startnummer 87; Ort Candlewick
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Audi #87 (Audi RS 3 LMS TCR): Team – → Firglen Racing
+- Firglen Racing: vb_fahrer *(offen)*, Cariad Leone (22) → Taryn Poirier (29), Cariad Leone (22)
+
 ## 2026-12-27 · Ausgangsstand
 
 Ab hier führt die Chronik. Im Kanon stehen 1594 Personen, 704 Orte und Bauwerke, 539 Fahrzeuge, Teams und Feste.
-
