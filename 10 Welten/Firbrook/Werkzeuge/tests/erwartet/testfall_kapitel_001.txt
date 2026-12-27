@@ -1,12 +1,13 @@
-H · Zeile 33: Strang 1: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
-H · Zeile 37: Strang 1: Präteritum außerhalb wörtlicher Rede (ging, stand) – Rückblende?
-H · Zeile 107: Strang 1: Kleidung: „Handschuhe“ bei Simon Bartel – kein solches Stück im Kleiderschrank
-H · Zeile 114: Strang 2: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
-H · Zeile 177: Strang 3: Präteritum außerhalb wörtlicher Rede (hatten, stand) – Rückblende?
-H · Zeile 223: Strang 4: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
-H · Zeile 292: Strang 5: Justine laut Kalender „Justine: Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr“, im Text „Justine: Café geöffnet bis 18 Uhr“
-H · Zeile 292: Strang 5: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
-H · Zeile 296: Strang 5: Lage von Fahrzeugen in der Wache („Drehleiter“) – laut Organisationsband: nicht gefunden
-H · Zeile 296: Strang 5: Wehr: Drehleiter in der Halle genannt, laut Einsatzchronik um 13:07 im Einsatz (B 3 Wohnzimmerbrand · Rosenstraße)
+H · Zeile 34: Strang 1: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
+H · Zeile 38: Strang 1: Präteritum außerhalb wörtlicher Rede (ging, stand) – Rückblende?
+H · Zeile 108: Strang 1: Kleidung: „Handschuhe“ bei Simon Bartel – kein solches Stück im Kleiderschrank
+H · Zeile 115: Strang 2: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
+H · Zeile 178: Strang 3: Präteritum außerhalb wörtlicher Rede (hatten, stand) – Rückblende?
+H · Zeile 224: Strang 4: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
+H · Zeile 293: Strang 5: Justine laut Kalender „Justine: Backstube ab 5 Uhr, Café geöffnet von 8 bis 18 Uhr“, im Text „Justine: Café geöffnet bis 18 Uhr“
+H · Zeile 293: Strang 5: Simon laut Kalender „Simon: Fahrercoach für Formelserie und Cuprennen bis 17 Uhr, 15 Uhr Glühweinstand“, im Text „Simon: 17 Uhr Glühweinstand“
+H · Zeile 297: Strang 5: Lage von Fahrzeugen in der Wache („Drehleiter“) – laut Organisationsband: nicht gefunden
+H · Zeile 297: Strang 5: Wehr: Drehleiter in der Halle genannt, laut Einsatzchronik um 13:07 im Einsatz (B 3 Wohnzimmerbrand · Rosenstraße)
+H · Zeile 551: Strang 8: Tier: Justines Katze – Justine hat laut Bänden kein Tier
 
-0 Fehler, 10 Hinweise.
+0 Fehler, 11 Hinweise.

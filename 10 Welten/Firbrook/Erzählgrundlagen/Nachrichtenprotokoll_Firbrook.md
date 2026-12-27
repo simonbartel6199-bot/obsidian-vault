@@ -20,15 +20,20 @@ dokumentart: register
 | Di 22.12.2026 | 12:47 | Justin Bannerman | Senara O'Halloran | Chat | „Wo bist du? Um diese Zeit fährt man besser über den Aubry-Ring, nicht durch das Wohngebiet.“ | Advent im Tal, Kapitel 1 |
 | Di 22.12.2026 | 12:47 | Senara O'Halloran | Justin Bannerman | Chat | „brennt“ | Advent im Tal, Kapitel 1 |
 | Di 22.12.2026 | 12:48 | Justin Bannerman | Senara O'Halloran | Chat | „Was brennt? Soll ich jemanden anrufen?“ (unbeantwortet) | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:49 | Esme Bartel | Simon Bartel | Chat | „bist du am ring“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:49 | Esme Bartel | Simon Bartel | Chat | „sag dass du am ring bist“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:50 | Esme Bartel | Simon Bartel | Chat | „🙄“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:51 | Simon Bartel | Esme Bartel | Chat | „war am ring“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:51 | Esme Bartel | Simon Bartel | Chat | „DOC“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:52 | Simon Bartel | Esme Bartel | Chat | „kein arzt“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:52 | Simon Bartel | Esme Bartel | Chat | „war nur draußen am haus. alle gesund, ich auch 🙃“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:53 | Esme Bartel | Simon Bartel | Chat | „HAST DU WAS GEGESSEN“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:54 | Simon Bartel | Esme Bartel | Chat | „croissant“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:54 | Esme Bartel | Simon Bartel | Chat | „du kaufst dir keine croissants“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:54 | Esme Bartel | Simon Bartel | Chat | „VON WEM“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 13:55 | Simon Bartel | Esme Bartel | Chat | Sticker: Waschbär, der langsam rückwärts aus dem Bild geht *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:49 | Esme Bartel | Simon Bartel | Chat | „bist du am ring“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:49 | Esme Bartel | Simon Bartel | Chat | „sag dass du am ring bist“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:50 | Esme Bartel | Simon Bartel | Chat | „🙄“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:51 | Simon Bartel | Esme Bartel | Chat | „war am ring“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:51 | Esme Bartel | Simon Bartel | Chat | „DOC“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:52 | Simon Bartel | Esme Bartel | Chat | „kein arzt“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:52 | Simon Bartel | Esme Bartel | Chat | „war nur draußen am haus. alle gesund, ich auch 🙃“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:53 | Esme Bartel | Simon Bartel | Chat | „HAST DU WAS GEGESSEN“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:54 | Simon Bartel | Esme Bartel | Chat | „croissant“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:54 | Esme Bartel | Simon Bartel | Chat | „du kaufst dir keine croissants“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:54 | Esme Bartel | Simon Bartel | Chat | „VON WEM“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 13:55 | Simon Bartel | Esme Bartel | Chat | Sticker: Waschbär, der langsam rückwärts aus dem Bild geht | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:41 | Tristan Gallant | Simon Bartel | Chat | „ICH HAB EINEN SONG FÜR MORGEN!!! 🤘🎄“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:41 | Tristan Gallant | Simon Bartel | Chat | „er is SO schlimm!!!“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:43 | Simon Bartel | Tristan Gallant | Chat | „wie schlimm“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:43 | Tristan Gallant | Simon Bartel | Chat | „LAST CHRISTMAS!!! auf 200!!! 🔥“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:44 | Simon Bartel | Tristan Gallant | Chat | „zu langsam“ *(Entwurf)* | Advent im Tal, Kapitel 1 |

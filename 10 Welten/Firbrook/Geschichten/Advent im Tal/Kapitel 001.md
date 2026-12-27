@@ -18,6 +18,7 @@ besetzung:
   - FB-P-01553 Peadar MacPherson
   - FB-P-01536 Esme Bartel
   - FB-P-00588 Kira Pendleton
+  - FB-P-01544 Tristan Gallant
 kleidung: "Simon: Einsatzkleidung, ab 13:07 Wetterjacke der Feuerwehr · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen · Rhiannon: Jeans-Latzhose"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -513,3 +514,71 @@ Sie wartet. Oben steht, dass er es gelesen hat. Dann steht da eine ganze Weile g
 Kira sieht hin, zwei Sekunden, höchstens. „Bäckerin“, sagt sie und greift nach dem nächsten Kranz.
 
 *13:56 Uhr.*
+
+---
+
+*Blandovikastraße 3 · 13:57 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Tristan: Arbeit im Homeoffice bis 15 Uhr*
+
+„Vierhundert“, sagt Tristan ins Headset. „Nich vier.“
+
+„Vierhundert“, sagt die Kollegin am anderen Ende. „Der Mann hat vier Christbaumständer bestellt, einen für sich und drei für die Verwandtschaft. Heute früh standen elf Paletten in seiner Einfahrt. Er kommt nicht mehr an sein Auto.“
+
+Tristan legt sich die freie Hand über den Mund. Man darf da nicht lachen. Man darf da wirklich nicht lachen.
+
+„Du lachst“, sagt die Kollegin.
+
+„Ich trauere. Mit dem Zwerchfell.“ Er rollt näher an die beiden Bildschirme heran. „Okay. Okay, schick mir die Bestellung. Und sag ihm, er soll nix auspacken. Wer auspackt, behält.“
+
+Unter dem Schreibtisch hebt Nuka den Kopf, stellt fest, dass es um Arbeit geht, und legt ihn auf seinen Fuß zurück. Eine Malamute-Hündin auf dem Fuß ist wie eine Heizung, die atmet.
+
+Die Bestellung kommt. Tristan streicht sich mit Daumen und Zeigefinger den Kinnbart glatt, liest von oben nach unten und dann noch mal von unten nach oben, weil man die Orks meistens erst auf dem Rückweg sieht. Menge, Preis, Lager, Versand. Alles richtig, jedes für sich.
+
+„Nuka“, sagt er. „Du bestellst vier Knochen.“
+
+Ein Ohr geht hoch.
+
+„Vier. Und dann kommt so ein neues Formular, das is ganz ordentlich und schreibt vier Komma null null. Und dahinter sitzt ein altes Lager, das kennt keine Kommas. Das hat noch nie eins gesehen. Was macht das alte Lager?“
+
+Nuka überlegt. Sie nimmt sich Zeit.
+
+„Genau. Das lässt es weg.“ Er schlägt mit der flachen Hand auf den Tisch, dass die Kaffeetasse der Großmutter hüpft, und fängt sie mit der anderen gerade noch auf. „Vier null null! Ich hab ihn! Er is die ganze Zeit durchs Westtor rein, und keiner hat ihn nach dem Passwort gefragt!“
+
+„Wer?“, fragt die Kollegin.
+
+„Das Komma!“
+
+Die nächste halbe Stunde ist er still, und wer ihn kennt, würde sich Sorgen machen. Draußen vor der Gaube liegt die Blandovikastraße in der Sonne, an jeder Veranda eine Lichterkette, und schräg gegenüber sitzt Justines Katze am Fenster und verachtet ihn, wie jeden Nachmittag. Um halb drei drückt er auf den Knopf, wartet, bestellt zur Probe vier Christbaumständer an seine eigene Adresse und bekommt vier angezeigt.
+
+„Vier“, sagt er andächtig.
+
+„Vier“, sagt die Kollegin. „Du hast Weihnachten gerettet.“
+
+„Mindestens. Was macht der Mann jetzt mit den anderen?“
+
+„Er hat gefragt, ob er sie behalten darf. Er baut was.“
+
+Darauf sagen sie beide eine Weile nichts, aus Respekt.
+
+Als das Headset wieder am Haken hängt, nimmt Tristan die Gitarre von der Wand. Nur kurz. Nur die eine Stelle, die ihm seit dem Mittag im Kopf herumläuft, die mit den Glöckchen. Er spielt sie einmal, wie sie sich gehört, und dann so, wie sie morgen klingen soll, tief und doppelt so schnell. Unter dem Tisch fängt Nuka an zu heulen, lang und inbrünstig.
+
+„Siehst du? Die Terz! Sie trifft die Terz!“
+
+> **Tristan** · 14:41
+> ICH HAB EINEN SONG FÜR MORGEN!!! 🤘🎄
+
+> **Tristan** · 14:41
+> er is SO schlimm!!!
+
+> **Simon** · 14:43
+> wie schlimm
+
+> **Tristan** · 14:43
+> LAST CHRISTMAS!!! auf 200!!! 🔥
+
+> **Simon** · 14:44
+> zu langsam
+
+Tristan lacht so laut, dass gegenüber die Katze das Fenster verlässt.
+
+*14:44 Uhr.*
