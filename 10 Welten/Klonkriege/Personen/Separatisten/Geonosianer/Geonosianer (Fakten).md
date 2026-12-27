@@ -34,7 +34,7 @@ Geflügeltes Insektenvolk und wichtigste Waffenschmiede der Separatisten. Diese 
 ## Besonderheiten
 - **Körper:** insektenartig und rund 1,7 m groß. Krieger können fliegen und haben einen harten Panzer.
 - **Verständigung:** Sie geben mit ihren zwei Paar Mundwerkzeugen auch Signale. Zweimal Klicken heißt „Arbeite härter“.
-- **Gehirnwürmer:** Eine Königin kann damit andere Wesen steuern.
+- **Hirnwürmer:** Eine Königin kann damit andere Wesen steuern.
 - **Gedankentricks:** wirken bei ihnen kaum.
 - **Todesstern:** Die ersten Pläne stammen von ihnen, siehe [[Todesstern (Klonkriege)]].
 

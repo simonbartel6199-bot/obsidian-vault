@@ -18,7 +18,7 @@
 "KK-C|Befreiung von Nute Gunray": "KK-C-00011",
 "KK-C|Befreiung von Ryloth": "KK-C-00017",
 "KK-C|Belagerung von Mandalore": "KK-C-00063",
-"KK-C|Blauer-Schatten-Virus": "KK-C-00016",
+"KK-C|Blauschattenvirus": "KK-C-00016",
 "KK-C|Blockade von Pantora": "KK-C-00029",
 "KK-C|Bürgerkrieg von Onderon": "KK-C-00046",
 "KK-C|Das Geheimnis von Sifo-Dyas": "KK-C-00057",
@@ -313,7 +313,7 @@
 "KK-H|N-1-Sternenjäger||Bekannt aus der Schlacht von Naboo 32 VSY.": "KK-H-00118",
 "KK-H|Naboo (Fakten)|20 VSY|Count Dookus Kopfgeldjäger versuchen, den Kanzler zu entführen. Obi-Wan verhinde": "KK-H-00142",
 "KK-H|Naboo (Fakten)|20 VSY|Die Separatisten hetzen die Gungans gegen Theed auf. Der Plan scheitert, Grievou": "KK-H-00141",
-"KK-H|Naboo (Fakten)|21 VSY|Unter den Sümpfen entdecken die Jedi ein Labor, in dem der Blauer-Schatten-Virus": "KK-H-00140",
+"KK-H|Naboo (Fakten)|21 VSY|Unter den Sümpfen entdecken die Jedi ein Labor, in dem das Blauschattenvirus gez": "KK-H-00140",
 "KK-H|Naboo (Fakten)||Vorgeschichte: 32 VSY besetzt die Handelsföderation den Planeten und wird in der": "KK-H-00040",
 "KK-H|Nachtbrüder|20 VSY|Asajj Ventress wählt unter ihnen Savage Opress als Krieger aus. Mutter Talzin ve": "KK-H-00125",
 "KK-H|Nachtschwestern (Fakten)|Untergang (20 VSY)|Die Droidenarmee löscht den Clan fast völlig aus. Nur wenige überleben.": "KK-H-00023",
@@ -502,7 +502,7 @@
 "KK-O|Zygerrianer": "KK-O-00115",
 "KK-O|Zygerrianisches Sklavenimperium": "KK-O-00027"
 },
-"stand": "2026-12-26",
+"stand": "2026-12-27",
 "zaehler": {
 "KK-B": 10,
 "KK-C": 71,

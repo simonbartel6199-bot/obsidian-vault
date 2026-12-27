@@ -18,7 +18,7 @@ Kleines, reptilienartiges Volk mit langem Hals.
 |---|---|
 | Heimat | Castell |
 | Region | Kolonien |
-| Größe | 1,25 m |
+| Größe | im Schnitt 1,25 m |
 | Sprache | Gossam |
 | Erkennungszeichen | langer Hals, runzlige blaue oder grüne Haut |
 

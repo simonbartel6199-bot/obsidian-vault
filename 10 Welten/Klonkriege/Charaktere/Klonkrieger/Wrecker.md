@@ -19,7 +19,7 @@ tags:
 
 > [!info] Steckbrief
 > **Spezies:** Mensch (Klon)  
-> **Rolle:** Mann fürs Grobe in der Klon-Einheit 99  
+> **Rolle:** Mann fürs Grobe in der Kloneinheit 99  
 > **Zugehörigkeit:** [[Klonkrieger]]  
 > **Heimat:** [[Kamino]]  
 > **Größe:** 1,98 bis 2,10 m (Quellen uneinig)

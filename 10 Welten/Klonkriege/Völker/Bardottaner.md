@@ -16,7 +16,7 @@ Schlankes Reptilienvolk, bekannt für Mystik, Kunst und Musik.
 | Merkmal | Angabe |
 |---|---|
 | Heimat | Bardotta |
-| Größe | 1 bis 2 m |
+| Größe | etwa 1 m bis über 2 m |
 | Sprache | Bardottanisch |
 | Erkennungszeichen | langer Hals, spitze Schnauze, Kopfkamm |
 

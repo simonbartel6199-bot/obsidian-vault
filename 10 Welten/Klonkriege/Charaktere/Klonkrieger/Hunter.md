@@ -19,7 +19,7 @@ tags:
 
 > [!info] Steckbrief
 > **Spezies:** Mensch (Klon)  
-> **Rolle:** Sergeant, Anführer der Klon-Einheit 99  
+> **Rolle:** Sergeant, Anführer der Kloneinheit 99  
 > **Zugehörigkeit:** [[Klonkrieger]]  
 > **Heimat:** [[Kamino]]  
 > **Größe:** 1,80 m

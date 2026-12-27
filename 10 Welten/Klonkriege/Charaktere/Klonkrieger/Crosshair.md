@@ -19,7 +19,7 @@ tags:
 
 > [!info] Steckbrief
 > **Spezies:** Mensch (Klon)  
-> **Rolle:** Scharfschütze der Klon-Einheit 99  
+> **Rolle:** Scharfschütze der Kloneinheit 99  
 > **Zugehörigkeit:** [[Klonkrieger]]  
 > **Heimat:** [[Kamino]]  
 > **Größe:** 1,93 m

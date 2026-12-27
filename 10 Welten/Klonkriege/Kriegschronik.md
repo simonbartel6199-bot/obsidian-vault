@@ -34,7 +34,7 @@ Der Krieg breitet sich aus. Friedensversuche scheitern, die Republik bestellt im
 - **Dooku bei den Piraten:** Die [[Ohnaka-Bande]] nimmt Dooku auf [[Florrum]] gefangen, dann auch Anakin und Obi-Wan. Alle drei entkommen.
 - **Verteidigung von Maridun:** Gestrandete Jedi und Klone schützen ein Dorf der [[Lurmen]] auf [[Maridun]] vor einer neuen Waffe.
 - **Gefecht auf Orto Plutonia:** [[Talz]] und [[Pantoraner]] kämpfen um [[Orto Plutonia]]. Senatorin Chuchi schließt Frieden.
-- **Blauer-Schatten-Virus:** Unter den Sümpfen von [[Naboo (Fakten)|Naboo]] züchtet ein Wissenschaftler ein tödliches Virus. Das Gegenmittel holen Anakin und Obi-Wan vom Planeten Iego.
+- **Blauschattenvirus:** Unter den Sümpfen von [[Naboo (Fakten)|Naboo]] züchtet ein Wissenschaftler ein tödliches Virus. Das Gegenmittel holen Anakin und Obi-Wan vom Planeten Iego.
 - **Befreiung von Ryloth:** Die Republik durchbricht die Blockade. Mace Windu und Cham Syndulla nehmen die Hauptstadt Lessu ein und fangen Wat Tambor.
 - **Erste Schlacht von Felucia:** Die Republik muss sich von [[Felucia]] zurückziehen.
 - **Raub des Holocrons:** Cad Bane stiehlt ein Holocron aus dem Jedi-Tempel und mit ihm die Liste machtempfänglicher Kinder. Die Jedi retten die entführten Kinder auf [[Mustafar (Fakten)|Mustafar]].
@@ -77,7 +77,7 @@ Das Jahr der großen Feldzüge. Maul kehrt zurück und verfolgt eigene Pläne.
 Der Krieg wird härter und endet mit dem Untergang der Republik und der Jedi.
 
 - **Gefecht auf Florrum:** Maul und Savage werben Piraten auf [[Florrum]] an. Adi Gallia fällt.
-- **Gründung des Schattenkollektivs:** Maul verbündet sich mit der [[Todeswache]], der [[Schwarze Sonne|Schwarzen Sonne]], den [[Pykes]] und den [[Hutten]].
+- **Gründung des Schattenkollektivs:** Maul verbündet sich mit der [[Todeswache]], der [[Schwarze Sonne|Schwarzen Sonne]], dem [[Pyke-Syndikat]] und den [[Hutten]].
 - **Übernahme von Mandalore:** Maul tötet Pre Vizsla und Satine und beherrscht [[Mandalore (Fakten)|Mandalore]]. Sidious stellt ihn selbst und tötet Savage.
 - **Anschlag auf den Jedi-Tempel:** Ahsoka wird zu Unrecht beschuldigt. Die Täterin ist Barriss Offee. Ahsoka verlässt den Orden.
 - **Schlacht von Ringo Vinda:** Tup erschießt über [[Ringo Vinda]] die Jedi-Meisterin Tiplar. Fives entdeckt die Chips in den Köpfen der Klone und wird getötet, bevor man ihm glaubt.
@@ -85,7 +85,7 @@ Der Krieg wird härter und endet mit dem Untergang der Republik und der Jedi.
 - **Entführungen auf Bardotta:** Mace Windu und Jar Jar Binks retten die Königin der [[Bardottaner]] vor Mutter Talzin.
 - **Das Geheimnis von Sifo-Dyas:** Die Jedi erfahren, dass Dooku hinter der Klonarmee steckt. Sie beschließen, das Spiel vorerst mitzuspielen.
 - **Mission nach Moraband:** Yoda reist über Dagobah bis nach [[Moraband]]. Er lernt, wie man nach dem Tod in der Macht fortbesteht.
-- **Ahsoka in der Unterwelt:** Auf Ebene 1313 von [[Coruscant (Fakten)|Coruscant]] trifft Ahsoka die Martez-Schwestern und gerät mit ihnen an die [[Pykes]].
+- **Ahsoka in der Unterwelt:** Auf Ebene 1313 von [[Coruscant (Fakten)|Coruscant]] trifft Ahsoka die Martez-Schwestern und gerät mit ihnen an das [[Pyke-Syndikat]].
 - **Schlacht von Anaxes:** Rex und die Kloneinheit 99 retten Echo von Skako Minor. Mit seiner Hilfe gewinnt die Republik [[Anaxes]], Trench stirbt.
 - **Schlacht von Yerbana:** Anakin beendet den festgefahrenen Kampf um [[Yerbana]] mit einer List. Danach bittet Ahsoka ihn um Hilfe für Mandalore.
 - **Schlacht von Coruscant:** Grievous entführt den Kanzler über [[Coruscant (Fakten)|Coruscant]]. Anakin tötet Dooku und rettet Palpatine.

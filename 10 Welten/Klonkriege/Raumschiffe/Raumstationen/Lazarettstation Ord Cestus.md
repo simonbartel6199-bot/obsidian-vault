@@ -26,7 +26,7 @@ Station der [[Haven-Klasse]] unter dem Befehl von Jedi-Meister Kit Fisto.
 | Durchmesser | 651,84 m |
 
 ## Einsatz
-- **21 VSY:** Nach der Zweiten Schlacht von [[Geonosis]] sollen Ahsoka Tano und Barriss Offee hier Nachschub für Mace Windu auf [[Dantooine]] holen. Unterwegs befallen Gehirnwürmer die Klone an Bord.
+- **21 VSY:** Nach der Zweiten Schlacht von [[Geonosis]] sollen Ahsoka Tano und Barriss Offee hier Nachschub für Mace Windu auf [[Dantooine]] holen. Unterwegs befallen Hirnwürmer die Klone an Bord.
 
 ## Quellen
 - [Wookieepedia: Ord Cestus medical station](https://starwars.fandom.com/wiki/Ord_Cestus_medical_station)

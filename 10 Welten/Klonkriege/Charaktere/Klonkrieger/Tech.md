@@ -19,7 +19,7 @@ tags:
 
 > [!info] Steckbrief
 > **Spezies:** Mensch (Klon)  
-> **Rolle:** Technikexperte der Klon-Einheit 99  
+> **Rolle:** Technikexperte der Kloneinheit 99  
 > **Zugehörigkeit:** [[Klonkrieger]]  
 > **Heimat:** [[Kamino]]  
 > **Größe:** 1,82 m

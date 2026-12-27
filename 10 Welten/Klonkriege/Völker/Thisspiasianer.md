@@ -16,7 +16,7 @@ Schlangenartiges Volk mit langem Bart.
 | Merkmal | Angabe |
 |---|---|
 | Heimat | Thisspias |
-| Größe | 2 m |
+| Größe | im Schnitt 2 m |
 | Lebenserwartung | lang |
 | Sprache | Thisspiasianisch |
 | Erkennungszeichen | Schlangenkörper, dichter Bart |

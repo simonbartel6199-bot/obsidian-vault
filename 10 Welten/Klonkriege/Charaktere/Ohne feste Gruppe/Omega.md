@@ -36,7 +36,7 @@ Neugierig, wach und eigenständig.
 Denkt selbstständig und nimmt ungewöhnlich viel von ihrer Umgebung wahr.
 
 ## Hintergrund
-Unveränderter weiblicher Klon von Jango Fett. Verbringt den Krieg als Helferin in Tipoca City und lernt die Klon-Einheit 99 kennen, als diese nach der Order 66 zurückkehrt.
+Unveränderter weiblicher Klon von Jango Fett. Verbringt den Krieg als Helferin in Tipoca City und lernt die Kloneinheit 99 kennen, als diese nach der Order 66 zurückkehrt.
 
 ## Beziehungen
 - [[Nala Se]]: Vorgesetzte, die sie schützt

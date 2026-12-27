@@ -19,7 +19,7 @@ tags:
 
 > [!info] Steckbrief
 > **Spezies:** Mensch (Klon)  
-> **Rolle:** ARC-Trooper, später Klon-Einheit 99  
+> **Rolle:** ARC-Trooper, später Kloneinheit 99  
 > **Zugehörigkeit:** [[Klonkrieger]]  
 > **Heimat:** [[Kamino]]  
 > **Größe:** 1,83 m
@@ -38,7 +38,7 @@ Gewissenhaft, kennt jede Vorschrift. Wiederholt gern Befehle, daher der Name.
 Taktisch stark, später einzigartig im Umgang mit Maschinen.
 
 ## Hintergrund
-Gilt nach der Mission zur Zitadelle auf [[Lola Sayu]] als tot. Die Techno-Union hat ihn gefangen und nutzt sein Gehirn. Wird 19 VSY befreit und schließt sich der Klon-Einheit 99 an.
+Gilt nach der Mission zur Zitadelle auf [[Lola Sayu]] als tot. Die Techno-Union hat ihn gefangen und nutzt sein Gehirn. Wird 19 VSY befreit und schließt sich der Kloneinheit 99 an.
 
 ## Beziehungen
 - [[Fives]]: bester Freund
