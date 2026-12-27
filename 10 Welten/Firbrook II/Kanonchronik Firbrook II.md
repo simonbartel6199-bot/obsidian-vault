@@ -6,6 +6,16 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-27 · `95e947a0` Firbrook II: Fahrerin des Audi #87 heißt Ricky Trickle (vorher Taryn Poirier, Kennung bleibt)
+
+**Personen** (1)
+
+- Ricky Trickle: umbenannt von „Taryn Poirier“
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Firglen Racing: vb_fahrer Taryn Poirier (29), Cariad Leone (22) → Ricky Trickle (29), Cariad Leone (22)
+
 ## 2026-12-27 · `841ae484` Firbrook II: Familie Bartel heißt Texier, Haustechnik Texier
 
 **Personen** (4)
