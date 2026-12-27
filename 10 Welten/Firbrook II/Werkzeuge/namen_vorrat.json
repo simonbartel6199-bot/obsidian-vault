@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-27",
  "bloecke": [
   {
    "text": "# Namensregister · neutral"
@@ -14393,6 +14393,10 @@
     {
      "name": "Maddox",
      "alt": 0
+    },
+    {
+     "name": "Ricky",
+     "alt": 0
     }
    ]
   },
@@ -16033,6 +16037,10 @@
     {
      "name": "Bobby",
      "alt": 1
+    },
+    {
+     "name": "Trickle",
+     "alt": 0
     }
    ]
   },
@@ -25626,7 +25634,8 @@
     {
      "name": "Karsten Bier",
      "alt": 1
-    }, {
+    },
+    {
      "name": "Jules Vincent",
      "alt": 0
     },

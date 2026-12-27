@@ -75,7 +75,7 @@ Alle drei gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klasse
 
 #### Audi #87 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick
 
-- **Team und Fahrer:** Firglen Racing, Taryn Poirier, Startnummer 87; Design „Axalta Audi #87“.
+- **Team und Fahrer:** Firglen Racing, Ricky Trickle, Startnummer 87; Design „Axalta Audi #87“.
 - **Name:** Tomcat.
 - **Renningenieur:** Cole Bobby.
 - **Motor und Antrieb:** 2,0-l-Vierzylinder-Turbo mit 1.984 cm³, rund 350 PS und rund 460 Nm; sequentielles Sechsganggetriebe mit Wippen am Lenkrad, Frontantrieb.

@@ -14,7 +14,7 @@ team: ["Firglen Racing"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Taryn Poirier
+# Ricky Trickle
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 

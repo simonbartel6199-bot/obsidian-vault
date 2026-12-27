@@ -327,7 +327,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 **Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport** — Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport).
 
-**Taryn Poirier (29), Kfz-Mechatronikerin** — arbeitet in der Werkstatt von Morcant Griffin und fährt für Firglen Racing den Audi mit der Startnummer 87. Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt (Vereinsbuch Motorsport).
+**Ricky Trickle (29), Kfz-Mechatronikerin** — arbeitet in der Werkstatt von Morcant Griffin und fährt für Firglen Racing den Audi mit der Startnummer 87. Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt (Vereinsbuch Motorsport).
 
 ### Hang
 

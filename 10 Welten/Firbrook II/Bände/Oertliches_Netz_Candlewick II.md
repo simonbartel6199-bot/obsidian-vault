@@ -39,8 +39,8 @@ dokumentart: kanon
 | Isla Penry → Emrys Pugh | trägt beim Lichterzug eine Grubenlampe, wie er sie schnitzt |
 | Angus Drummond → Megan Sutherland | zählt vor seinem Haus die Gäste, die bei ihr schlafen, und sagt, er wisse besser als das Hotel, wie gut ein Advent war |
 | Cole Bobby → Morcant Griffin | Fahrzeugingenieur in dessen Rennteam Firglen Racing; betreut die Startnummer 87 |
-| Taryn Poirier → Morcant Griffin | Kfz-Mechatronikerin in seiner Werkstatt und Fahrerin in seinem Rennteam |
-| Taryn Poirier ↔ Cole Bobby | er ist ihr Renningenieur; sie stimmen den „Tomcat“ gemeinsam ab |
+| Ricky Trickle → Morcant Griffin | Kfz-Mechatronikerin in seiner Werkstatt und Fahrerin in seinem Rennteam |
+| Ricky Trickle ↔ Cole Bobby | er ist ihr Renningenieur; sie stimmen den „Tomcat“ gemeinsam ab |
 
 ### 2.2 · Hang
 

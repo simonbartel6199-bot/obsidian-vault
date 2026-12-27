@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Cole Bobby II|Cole Bobby]] · [[Taryn Poirier II|Taryn Poirier]] · [[Firglen II|Firglen]] · [[Main Street II|Main Street]] · [[Salzpass II|Salzpass]]
+- [[Candlewick II|Candlewick]] · [[Cole Bobby II|Cole Bobby]] · [[Ricky Trickle II|Ricky Trickle]] · [[Firglen II|Firglen]] · [[Main Street II|Main Street]] · [[Salzpass II|Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]
