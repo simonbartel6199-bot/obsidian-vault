@@ -38,6 +38,8 @@ Baujahre um 1460, Fachwerkgeschoss um 1590 · Steinhaus mit Fachwerkobergeschoss
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-19 · Volkshochschule · C]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#16 · Das Jodeldiplom]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Bildung und Kultur]]
 - [[Themenband_Bildung]]

@@ -121,6 +121,8 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Rennkalender]]
   - [[Rennkalender#Kapitel 2 · Sommer 2027]]
   - [[Rennkalender#Kapitel 3 · Sommer 2028]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#18 · Die Sperrtafel]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Entfernungen]]

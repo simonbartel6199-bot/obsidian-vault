@@ -129,6 +129,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Privates_Netz_Firbrook_Umfeld#8 · Cilian MacPherson]]
 - [[Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook#1.3 · Spitznamen und Redewendungen]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#11 · Die zwei mit der Karte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#1862 bis 1910 · Kurort, Bahn und Gründerzeit]]
   - [[Stadtbuch#Im Jahreslauf]]

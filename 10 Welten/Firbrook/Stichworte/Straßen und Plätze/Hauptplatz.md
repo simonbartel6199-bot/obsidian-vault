@@ -90,6 +90,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Projektblatt_Dialog_Firbrook#1.3 · Spitznamen und Redewendungen]]
 - [[Projektblatt_Storytelling_Firbrook]]
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#11 · Die zwei mit der Karte]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Entfernungen]]
