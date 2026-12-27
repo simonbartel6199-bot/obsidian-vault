@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**141 Entwürfe, 10 offene Punkte in 13 Dateien.**
+**137 Entwürfe, 10 offene Punkte in 13 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -145,22 +145,18 @@ dokumentart: arbeit
 | Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Mo 21.12.2026 / 22:24 / Simon Bartel / Esme Bartel / Chat / „mütze war in der tasche 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 | Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Mo 21.12.2026 / 22:24 / Esme Bartel / Simon Bartel / Chat / zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 
-## Erzählgrundlagen/Running_Gags_Firbrook.md (12)
+## Erzählgrundlagen/Running_Gags_Firbrook.md (8)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 19 · Was war gestern? *(Entwurf)* | 183 | Entwurf | ## 19 · Was war gestern? *(Entwurf)* |
-| 20 · Der Einsiedler *(Entwurf)* | 189 | Entwurf | ## 20 · Der Einsiedler *(Entwurf)* |
-| 21 · Die Brille *(Entwurf)* | 205 | Entwurf | ## 21 · Die Brille *(Entwurf)* |
-| 22 · Das Loch *(Entwurf)* | 220 | Entwurf | ## 22 · Das Loch *(Entwurf)* |
-| 23 · Aufkleber verboten *(Entwurf)* | 226 | Entwurf | ## 23 · Aufkleber verboten *(Entwurf)* |
-| 24 · Blaues Licht *(Entwurf)* | 232 | Entwurf | ## 24 · Blaues Licht *(Entwurf)* |
-| 25 · Hier gibt es nichts zu sehen *(Entwurf)* | 240 | Entwurf | ## 25 · Hier gibt es nichts zu sehen *(Entwurf)* |
-| 26 · Das Rasierwasser *(Entwurf)* | 256 | Entwurf | ## 26 · Das Rasierwasser *(Entwurf)* |
-| 27 · Der Fensterputzer *(Entwurf)* | 264 | Entwurf | ## 27 · Der Fensterputzer *(Entwurf)* |
-| 28 · Der Kaffeebecher *(Entwurf)* | 272 | Entwurf | ## 28 · Der Kaffeebecher *(Entwurf)* |
-| 29 · Der fehlende Bordstein *(Entwurf)* | 280 | Entwurf | ## 29 · Der fehlende Bordstein *(Entwurf)* |
-| 30 · Außer Betrieb *(Entwurf)* | 286 | Entwurf | ## 30 · Außer Betrieb *(Entwurf)* |
+| 31 · Am Morgen *(Entwurf)* | 302 | Entwurf | ## 31 · Am Morgen *(Entwurf)* |
+| 32 · Der Räumdienst *(Entwurf)* | 310 | Entwurf | ## 32 · Der Räumdienst *(Entwurf)* |
+| 33 · Eins, zwei, drei, vier, fünf *(Entwurf)* | 318 | Entwurf | ## 33 · Eins, zwei, drei, vier, fünf *(Entwurf)* |
+| 34 · Alles mit Firbrook drauf *(Entwurf)* | 326 | Entwurf | ## 34 · Alles mit Firbrook drauf *(Entwurf)* |
+| 35 · Beim Zahnarzt *(Entwurf)* | 344 | Entwurf | ## 35 · Beim Zahnarzt *(Entwurf)* |
+| 36 · Die blaue Zelle *(Entwurf)* | 352 | Entwurf | ## 36 · Die blaue Zelle *(Entwurf)* |
+| 37 · Der Engel *(Entwurf)* | 360 | Entwurf | ## 37 · Der Engel *(Entwurf)* |
+| 38 · Der Hund *(Entwurf)* | 368 | Entwurf | ## 38 · Der Hund *(Entwurf)* |
 
 ## Erzählgrundlagen/Wetterchronik_Firbrook.md (4)
 
