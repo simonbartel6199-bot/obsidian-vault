@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**137 Entwürfe, 10 offene Punkte in 13 Dateien.**
+**141 Entwürfe, 10 offene Punkte in 13 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -145,18 +145,22 @@ dokumentart: arbeit
 | Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Mo 21.12.2026 / 22:24 / Simon Bartel / Esme Bartel / Chat / „mütze war in der tasche 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 | Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Mo 21.12.2026 / 22:24 / Esme Bartel / Simon Bartel / Chat / zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 
-## Erzählgrundlagen/Running_Gags_Firbrook.md (8)
+## Erzählgrundlagen/Running_Gags_Firbrook.md (12)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 11 · Die zwei mit der Karte *(Entwurf)* | 111 | Entwurf | ## 11 · Die zwei mit der Karte *(Entwurf)* |
-| 12 · Reserviert *(Entwurf)* | 129 | Entwurf | ## 12 · Reserviert *(Entwurf)* |
-| 13 · Die Tasse *(Entwurf)* | 137 | Entwurf | ## 13 · Die Tasse *(Entwurf)* |
-| 14 · Passierschein A38 *(Entwurf)* | 145 | Entwurf | ## 14 · Passierschein A38 *(Entwurf)* |
-| 15 · Die Steinlaus *(Entwurf)* | 153 | Entwurf | ## 15 · Die Steinlaus *(Entwurf)* |
-| 16 · Das Jodeldiplom *(Entwurf)* | 161 | Entwurf | ## 16 · Das Jodeldiplom *(Entwurf)* |
-| 17 · Vier nach zehn *(Entwurf)* | 169 | Entwurf | ## 17 · Vier nach zehn *(Entwurf)* |
-| 18 · Die Sperrtafel *(Entwurf)* | 177 | Entwurf | ## 18 · Die Sperrtafel *(Entwurf)* |
+| 19 · Was war gestern? *(Entwurf)* | 183 | Entwurf | ## 19 · Was war gestern? *(Entwurf)* |
+| 20 · Der Einsiedler *(Entwurf)* | 189 | Entwurf | ## 20 · Der Einsiedler *(Entwurf)* |
+| 21 · Die Brille *(Entwurf)* | 205 | Entwurf | ## 21 · Die Brille *(Entwurf)* |
+| 22 · Das Loch *(Entwurf)* | 220 | Entwurf | ## 22 · Das Loch *(Entwurf)* |
+| 23 · Aufkleber verboten *(Entwurf)* | 226 | Entwurf | ## 23 · Aufkleber verboten *(Entwurf)* |
+| 24 · Blaues Licht *(Entwurf)* | 232 | Entwurf | ## 24 · Blaues Licht *(Entwurf)* |
+| 25 · Hier gibt es nichts zu sehen *(Entwurf)* | 240 | Entwurf | ## 25 · Hier gibt es nichts zu sehen *(Entwurf)* |
+| 26 · Das Rasierwasser *(Entwurf)* | 256 | Entwurf | ## 26 · Das Rasierwasser *(Entwurf)* |
+| 27 · Der Fensterputzer *(Entwurf)* | 264 | Entwurf | ## 27 · Der Fensterputzer *(Entwurf)* |
+| 28 · Der Kaffeebecher *(Entwurf)* | 272 | Entwurf | ## 28 · Der Kaffeebecher *(Entwurf)* |
+| 29 · Der fehlende Bordstein *(Entwurf)* | 280 | Entwurf | ## 29 · Der fehlende Bordstein *(Entwurf)* |
+| 30 · Außer Betrieb *(Entwurf)* | 286 | Entwurf | ## 30 · Außer Betrieb *(Entwurf)* |
 
 ## Erzählgrundlagen/Wetterchronik_Firbrook.md (4)
 
