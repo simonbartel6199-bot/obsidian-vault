@@ -12,7 +12,8 @@ besetzung:
   - FB-P-00322 Céline Marchand
   - FB-P-00876 Svea Johansson-Berg
   - FB-P-01585 Senara O'Halloran
-kleidung: "Simon: Einsatzkleidung · Senara: Bikerjacke"
+  - FB-P-01540 Justine Charbonneau
+kleidung: "Simon: Einsatzkleidung · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen"
 status: entwurf
 tags: [geschichte, kapitel]
 dokumentart: kanon
@@ -279,3 +280,72 @@ Simon trinkt einen Schluck Tee. Neben ihm hört Ilan auf, den Schlauch abzukuppe
 „Zum Abmarsch fertig!“, ruft Simon, und Ilan, der als Einziger gemeint ist, sieht sich sehr gründlich nach den anderen um.
 
 *13:04 Uhr.*
+
+---
+
+*Hauptwache · 13:07 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Justine: Café geöffnet bis 18 Uhr · Simon: 17 Uhr Glühweinstand*
+
+Der Tisch am Fenster ist heute leer geblieben. Zu glatt, hat die alte Dame am Telefon gesagt, und dass es ihr um die Tarte leidtue, nicht um sich. Also hat Justine die Tarte eben zu ihr nach Kirchacker gebracht. Mira hält so lange den Tresen, und bis zur Straßenbahn sind es noch hundert Meter.
+
+Vor der Hauptwache muss sie stehen bleiben. Eins der roten Tore ist offen, darüber dreht sich die Leuchte, und quer über dem Vorplatz steht die Drehleiter und piept rückwärts auf die Halle zu. Jemand in Rot steht daneben und weist sie mit beiden Armen ein, ruhig, als hätte er einen sehr großen Hund zu überreden.
+
+Er macht einen Schritt zurück, um besser zu sehen, und steht beinahe auf ihren Stiefeletten.
+
+„Vorsicht, hinter Ihnen …“ Er dreht sich um. „Ach. Du bist's.“
+
+„Ich bin's.“ Justine braucht einen Moment länger. Im Fahrerlager hat er eine Kappe auf und keinen Ruß am Kinn. „Du hast da was.“
+
+„Wo?“
+
+„Überall.“
+
+Er wischt sich mit dem Handrücken übers Gesicht. Danach ist es gleichmäßiger verteilt.
+
+„War's schlimm?“, fragt sie.
+
+„Ein Weihnachtsbaum. Und das Zimmer drumherum. Alle gesund, sogar die Geschenke.“
+
+„Oh.“ Sie sieht zur Drehleiter, dann wieder zu ihm. „Und du?“
+
+Simon überlegt, als hätte heute noch keiner danach gefragt. „Hunger, glaub ich.“
+
+Das ist nun wirklich ihr Fach. Sie klappt die Schachtel auf. Ein Croissant ist übrig, mit einer Schleife aus Puderzucker, die unterwegs etwas gelitten hat. Er hält ihr die schwarzen Hände hin, erst die eine Seite, dann die andere. Sie wickelt die Serviette unten herum und reicht es ihm so, wie man einem Kind ein Eis gibt.
+
+Er beißt ab und sagt nichts mehr.
+
+„Der Kaffee fehlt“, sagt sie. „Ich weiß. Schwarz, und keiner, der dir die Hälfte wegtrinkt.“
+
+„Das wär ganz ungewohnt.“
+
+Hinter ihm piept es. Dann piept es nicht mehr.
+
+„Simon?“, ruft Ilan aus dem Fenster. „Ich steh hier halb drin und halb draußen. Ist das so gewollt?“
+
+„Noch einen Meter!“, ruft Simon mit vollem Mund.
+
+„In welche Richtung?“
+
+Justine presst die Lippen zusammen. Es hilft nicht viel. Simon hebt den freien Arm und winkt, das Croissant winkt mit, und zehn Meter Drehleiter verschwinden zentimetergenau zwischen dem HLF-Platz und dem TLF-Platz, die beide noch leer sind.
+
+„Hast du schon alles für Heiligabend?“, fragt sie, als das Piepen aufhört.
+
+„Ich hatte Papier. Das hab ich eben verschenkt.“
+
+„Und das, was reinsoll?“
+
+„Da fragt ihr heute alle nach.“
+
+Sie lacht, und der Atem steht zwischen ihnen in der Sonne. Vorn auf dem Ring klingelt die Straßenbahn.
+
+„Das ist meine.“ Sie drückt ihm die Schachtel in die Hand, warum, weiß sie auch nicht, es ist nichts mehr drin. „Wenn du was findest: Ich hab Schleifenband. Sehr viel. Bis sechs bin ich da, und ich schau auch nich hin, wenn's hässlich eingepackt ist.“
+
+„Und danach?“
+
+„Danach schau ich hin.“
+
+Sie läuft los und erwischt die hintere Tür gerade noch. Als die Bahn anfährt, sieht sie ihn durch die Scheibe vor dem offenen Tor stehen, in der einen Hand das halbe Croissant, in der anderen die leere Schachtel, und Ilan neben ihm, der auf beides zeigt und etwas sagt.
+
+An ihrem Ärmel ist Ruß. Sie lässt ihn dran.
+
+*13:14 Uhr.*
