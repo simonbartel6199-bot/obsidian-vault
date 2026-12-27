@@ -77,6 +77,7 @@ RAEUME = [
               ("Einbauschrank cremeweiß, Tür mit Spiegel", 5.6, 4.0, 1.8, 0.6, "creme"),
               ("Konsole mit Marmorplatte, Schlüsselschale", 9.0, 4.0, 1.2, 0.35, "creme"),
               ("Bodenlanger Spiegel im Goldrahmen, zwischen den Fenstern", 9.85, 7.1, 0.8, 0.1, "gold"),
+              ("Fallrohr vom Bad, verkleidet, cremeweiß", 7.1, 6.95, 0.25, 0.25, "creme"),
               ("Lederbank, darunter die Stiefel", 5.6, 6.2, 0.4, 1.0, "stoff"),
               ("Hutschachteln, gestreift Creme und Schwarz", 5.6, 4.65, 0.45, 0.45, "creme"),
               ("Rundenzeiten, gerahmt, die Treppe hinauf", 13.1, 4.1, 0.1, 0.8, "schwarz"),

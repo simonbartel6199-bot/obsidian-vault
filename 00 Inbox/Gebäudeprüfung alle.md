@@ -7,8 +7,7 @@
 *Haus/Erdgeschoss: Treppe, steil, Geländer aus Rundholz: 14 Steigungen à 19,29 cm, Auftritt 26,15 cm (Höhe 2,70 m, Lauf 3,40 m)*
 *Plan gegen Hausbuch_Blandovikastrasse_3: 10 Planräume, 9 im Buch mit Fläche gefunden*
 **Fehler (0)**
-**Hinweise (1)**
-- Haus/Dachgeschoss/Bad: kein Nassraum darunter – Fallrohr läuft durch einen Wohnraum
+**Hinweise (0)**
 
 ## Blandovikastraße 4
 *Plan Plaene/Blandovikastrasse_4/Blandovikastrasse_4_Grundrisse.py · 9 Räume · Baujahr 1740 (keine heutigen Normen)*
@@ -29,8 +28,7 @@
 *Haus/Erdgeschoss: Treppe, steil, alt, Holz, steigt nach Norden: 13 Steigungen à 21,54 cm, Auftritt 18,33 cm (Höhe 2,80 m, Lauf 2,20 m)*
 *Plan gegen Hausbuch_Groppenstrasse_14: 12 Planräume, 10 im Buch mit Fläche gefunden*
 **Fehler (0)**
-**Hinweise (1)**
-- Haus/Dachgeschoss/Bad: kein Nassraum darunter – Fallrohr läuft durch einen Wohnraum
+**Hinweise (0)**
 
 ## Kurstraße 5
 *Plan Plaene/Kurstrasse_5/Kurstrasse_5_Grundrisse.py · 47 Räume · Baujahr 1906 (keine heutigen Normen)*
@@ -40,14 +38,11 @@
 **Hinweise (0)**
 
 ## MacPherson Hof
-*Plan Plaene/MacPherson_Hof/MacPherson_Hof_Grundrisse.py · 20 Räume · Baujahr 1700 (keine heutigen Normen)*
+*Plan Plaene/MacPherson_Hof/MacPherson_Hof_Grundrisse.py · 21 Räume · Baujahr 1700 (keine heutigen Normen)*
 *Eigene Prüfung der Pläne: MacPherson_Hof_Wirtschaftsgebaeude.py*
-*Plan gegen Hausbuch_MacPherson_Hof: 57 Planräume, 45 im Buch mit Fläche gefunden*
-**Fehler (1)**
-- Wohnhaus/Obergeschoss/Bad: Tür (O, ab 1,50 m) nach Flur mit Treppe – Flur mit Treppe liegt nicht an dieser Wand
-**Hinweise (2)**
-- Wohnhaus/Erdgeschoss/Duschbad: Tür nach Diele mit Treppe – davor läuft in Diele mit Treppe die Treppe (Treppe ins Obergeschoss, Eiche), frei bleiben 0,00 m
-- Wohnhaus/Obergeschoss/Wäsche: Tür nach Flur mit Treppe – davor läuft in Flur mit Treppe die Treppe (Treppe vom Erdgeschoss), frei bleiben 0,10 m
+*Plan gegen Hausbuch_MacPherson_Hof: 58 Planräume, 46 im Buch mit Fläche gefunden*
+**Fehler (0)**
+**Hinweise (0)**
 
 ## Moenchsufer 54
 *Plan Plaene/Moenchsufer_54/Moenchsufer_54_Grundrisse.py · 14 Räume · Baujahr 1850 (keine heutigen Normen)*

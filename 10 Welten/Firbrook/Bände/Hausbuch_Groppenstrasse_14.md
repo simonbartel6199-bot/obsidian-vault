@@ -110,7 +110,7 @@ Eingerichtet ist das Haus wie Maëlle selbst: zeitlos elegant, hell in Creme, Sa
 
 ### Diele
 
-**Boden und Wände.** Breite **helle Eichendielen**, geölt; die Wände cremeweiß. Von der Haustür bis zur Treppe liegt ein schmaler **Läufer in Sand** mit schwarzer Kante.
+**Boden und Wände.** Breite **helle Eichendielen**, geölt; die Wände cremeweiß. Zwischen der Haustür und dem ersten Fenster läuft das Fallrohr des Bads herunter, in einem schmalen Kasten, cremeweiß wie die Wand. Von der Haustür bis zur Treppe liegt ein schmaler **Läufer in Sand** mit schwarzer Kante.
 
 **Einbauschrank.** An der Nordwand gegenüber der Haustür ein **Einbauschrank in Cremeweiß**, rund 1,8 m breit, für Mäntel, Jacken und Taschen. Seine Tür ist ganz verspiegelt.
 

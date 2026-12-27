@@ -229,6 +229,8 @@ def pruefe_raeume(ordner, skript, B, baujahr):
                     laengs = (tb if ax == "y" else th) >= (th if ax == "y" else tb)   # Lauf parallel zur Wand der Tür
                     ov = min(b, tx + tb) - max(a, tx) if ax == "y" else min(b, ty + th) - max(a, ty)
                     ab = min(abs(ty - w), abs(ty + th - w)) if ax == "y" else min(abs(tx - w), abs(tx + tb - w))
+                    unter = getattr(m, "TUER_UNTER_TREPPE", ())   # bewusst unter dem hohen Ende des Laufs
+                    if any((q["haus"], q["geschoss"], q["name"]) in unter for q in (r, x)): continue
                     if laengs and ov > 0.35 and ab < 0.6: B.H(f"{wo}: Tür nach {ziel} – davor läuft in {x['name']} die Treppe ({tn}), frei bleiben {f2(max(0, 0.9 - ov))} m")
             if hasattr(m, "tuer_rechteck") and not re.search(FLURE, r["name"]): aufschlag.append((ziel, m.tuer_rechteck(r, wand, von)))
         for i in range(len(aufschlag)):
@@ -282,7 +284,9 @@ def pruefe_raeume(ordner, skript, B, baujahr):
         # Nassräume übereinander
         for g1, g2 in zip(gs, gs[1:]):
             unten = [r for r in R if r["haus"] == hn and r["geschoss"] == g1 and re.search(NASS, r["name"])]
+            rohre = [(x, y, b, h) for q in R if q["haus"] == hn and q["geschoss"] == g1 for n, x, y, b, h, *_ in q["moebel"] if re.match(r"(?i)fallrohr", n)]
             for r in R:
+                if any(ueberlapp(rect(r), (x - 0.3, y - 0.3, b + 0.6, h + 0.6), 0) for x, y, b, h in rohre): continue   # verkleidetes Fallrohr eingezeichnet
                 if r["haus"] == hn and r["geschoss"] == g2 and re.search(NASS, r["name"]) and unten and not any(ueberlapp(rect(r), rect(u), -0.5) for u in unten):
                     B.H(f"{hn}/{g2}/{r['name']}: kein Nassraum darunter – Fallrohr läuft durch einen Wohnraum")
     # Treppenlöcher und Treppenräume ohne Türen hängen an den Räumen, die sie berühren

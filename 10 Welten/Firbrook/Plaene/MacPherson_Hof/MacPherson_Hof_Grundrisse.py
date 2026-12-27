@@ -39,6 +39,7 @@ def R(haus, geschoss, name, x, y, b, h, neben=False, fenster=(), tueren=(), moeb
     return dict(haus=haus, geschoss=geschoss, name=name, x=x, y=y, b=b, h=h, neben=neben,
                 fenster=list(fenster), tueren=list(tueren), moebel=list(moebel))
 
+TUER_UNTER_TREPPE = {("Wohnhaus", "Erdgeschoss", "Duschbad")}   # Tür unter dem hohen Ende des Laufs, knapp 2 m hoch (Simon, 27.12.2026)
 RAEUME = [
     # ---- Wohnhaus, Erdgeschoss ----
     R("Wohnhaus", "Erdgeschoss", "Diele mit Treppe", 6.5, 0, 3, 10,
@@ -64,8 +65,8 @@ RAEUME = [
               ("Regal mit Ordnern und Herdbüchern", 0.05, 1.3, 0.4, 2.0, "alt"),
               ("Drucker auf Rollwagen", 2.9, 2.6, 0.5, 0.5, "modern")]),
     R("Wohnhaus", "Erdgeschoss", "Duschbad", 3.5, 0, 3, 4,
-      fenster=[("N", 1.0, 0.8)], tueren=[("O", 1.5, "Diele mit Treppe")],
-      moebel=[("Dusche", 3.55, 0.05, 1.0, 1.0, "nass"), ("WC", 5.9, 0.1, 0.55, 0.7, "nass"),
+      fenster=[("N", 1.0, 0.8)], tueren=[("O", 0.1, "Diele mit Treppe")],
+      moebel=[("Dusche", 3.55, 0.05, 1.0, 1.0, "nass"), ("WC", 5.9, 3.2, 0.55, 0.7, "nass"),
               ("Waschtisch", 3.55, 3.4, 0.9, 0.55, "nass")]),
     R("Wohnhaus", "Erdgeschoss", "Speisekammer", 9.5, 0, 2.5, 4,
       fenster=[("N", 0.8, 0.8)], tueren=[("W", 1.5, "Diele mit Treppe")],
@@ -92,13 +93,15 @@ RAEUME = [
       moebel=[("Treppe vom Erdgeschoss", 6.6, 0.1, 1.0, 4.2, "alt"), ("Bodentreppe zum Dachboden", 8.3, 5.0, 0.8, 1.2, "holz"),
               ("Wäschetruhe", 8.95, 8.0, 0.5, 1.2, "alt")]),
     R("Wohnhaus", "Obergeschoss", "Bad", 0, 0, 4, 5,
-      fenster=[("N", 1.5, 0.8)], tueren=[("O", 1.5, "Flur mit Treppe")],
+      fenster=[("N", 1.5, 0.8)], tueren=[("O", 4.05, "Gang zum Bad")],
       moebel=[("Freistehende Badewanne", 0.3, 0.4, 0.8, 1.8, "nass"), ("Dusche", 2.95, 0.05, 1.0, 1.0, "nass"),
-              ("Doppelwaschtisch", 0.05, 3.2, 0.55, 1.6, "nass"), ("WC", 3.3, 4.2, 0.65, 0.7, "nass")]),
-    R("Wohnhaus", "Obergeschoss", "Wäsche", 4, 0, 2.5, 5,
-      fenster=[("N", 0.8, 0.8)], tueren=[("O", 3.5, "Flur mit Treppe")],
+              ("Doppelwaschtisch", 0.05, 3.2, 0.55, 1.6, "nass"), ("WC", 3.3, 3.25, 0.65, 0.7, "nass")]),
+    R("Wohnhaus", "Obergeschoss", "Wäsche", 4, 0, 2.5, 4,
+      fenster=[("N", 0.8, 0.8)], tueren=[("S", 1.3, "Gang zum Bad")],
       moebel=[("Waschmaschine und Trockner", 4.05, 0.05, 0.65, 1.3, "modern"), ("Regal", 6.05, 0.05, 0.4, 2.0, "holz"),
-              ("Bügelbrett", 4.05, 2.4, 0.4, 1.3, "holz"), ("Wäschekörbe", 4.05, 4.2, 0.6, 0.7, "holz")]),
+              ("Bügelbrett", 4.05, 2.4, 0.4, 1.3, "holz"), ("Wäschekörbe", 4.85, 0.05, 0.7, 0.6, "holz")]),
+    R("Wohnhaus", "Obergeschoss", "Gang zum Bad", 4, 4, 2.5, 1,
+      tueren=[("O", 0.1, "Flur mit Treppe"), ("W", 0.05, "Bad"), ("N", 1.3, "Wäsche")]),
     R("Wohnhaus", "Obergeschoss", "Zimmer Rhiannon", 9.5, 0, 5.5, 5.5,
       fenster=[("N", 2.0, 1.2), ("O", 1.0, 1.2), ("O", 3.2, 1.0)], tueren=[("W", 2.0, "Flur mit Treppe")],
       moebel=[("Bett, Eisenrahmen, 1,4 m", 9.55, 3.95, 2.0, 1.5, "alt"),

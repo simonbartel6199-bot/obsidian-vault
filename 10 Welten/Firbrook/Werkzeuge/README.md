@@ -134,6 +134,8 @@ es zur Bauzeit nicht gab, Stufen gegen Höhe. Teil C: Raumflächen des Plans geg
 Normen nach Baujahr: vor 1950 keine heutigen Normen (historische Treppen ohne DIN), danach LBauO RLP § 43 und DIN 18065.
 Ausgabe getrennt in Fehler und Hinweise; bei Widerspruch gilt der Plan.
 
+Treppenläufe vor Türen werden gemeldet; eine Tür bewusst unter dem hohen Ende der Treppe steht im Planskript in `TUER_UNTER_TREPPE`. Liegt ein Bad über einem Raum ohne Wasser, reicht ein als „Fallrohr …“ eingezeichnetes Möbel. Abseiten bis 0,8 m Tiefe gelten als geschlossene Hohlräume.
+
 ## nachbearbeitung.py
 Läuft in `alle_notizen.sh` nach allen Generatoren: löscht Stichwortnotizen, die kein Generator mehr schreibt (Marke `.laufbeginn`, außer `handgepflegt`), entflicht doppelte Aliase, ergänzt unter „Verbunden mit“ Links auf genannte Notizen und Rückverweise für Notizen ohne eingehenden Link. Titel „Dr.“: `personen.py` führt eine Person mit und ohne Titel zusammen.
 

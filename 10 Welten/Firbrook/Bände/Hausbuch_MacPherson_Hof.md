@@ -124,7 +124,8 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 | Flur mit Treppe | 30,0 m² | Norden |
 | Eltern | 24,75 m² | Süden |
 | Bad | 20,0 m² | Norden |
-| Wäsche | 12,5 m² | Norden |
+| Wäsche | 10,0 m² | Norden |
+| Gang zum Bad | 2,5 m² | – |
 | **Obergeschoss** | **150,0 m²** | |
 | **Wohnfläche Wohnhaus** | **300,0 m²** | |
 
@@ -164,7 +165,7 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 
 ### Erschließung
 
-**Wohnhaus.** Die Haustür führt in die Diele, die einmal quer durch das Haus läuft, von der Haustür im Süden bis zum Fenster im Norden. Von ihr gehen nach Westen die Stube und das Duschbad ab, nach Osten die Küche und die Speisekammer; im nördlichen Teil der Diele steigt die Treppe ins Obergeschoss. Der Stiefelraum hat die Hintertür zum Hof und eine Tür in die Küche. **Durchgangszimmer sind die Küche und die Stube:** Wer vom Hof durch die Hintertür kommt, geht durch Stiefelraum und Küche ins Haus, und das Büro des Hofs liegt hinter der Stube und ist nur durch sie zu erreichen. Im Obergeschoss gehen alle Zimmer, das Bad und die Wäsche vom Flur ab; eine Bodentreppe im Flur führt auf den Dachboden.
+**Wohnhaus.** Die Haustür führt in die Diele, die einmal quer durch das Haus läuft, von der Haustür im Süden bis zum Fenster im Norden. Von ihr gehen nach Westen die Stube und das Duschbad ab, nach Osten die Küche und die Speisekammer; im nördlichen Teil der Diele steigt die Treppe ins Obergeschoss. Der Stiefelraum hat die Hintertür zum Hof und eine Tür in die Küche. **Durchgangszimmer sind die Küche und die Stube:** Wer vom Hof durch die Hintertür kommt, geht durch Stiefelraum und Küche ins Haus, und das Büro des Hofs liegt hinter der Stube und ist nur durch sie zu erreichen. Im Obergeschoss gehen alle Zimmer vom Flur ab, das Bad und die Wäsche von einem kurzen Gang, der gleich neben der Treppe nach Westen führt; eine Bodentreppe im Flur führt auf den Dachboden.
 
 **Wohnhaus 2.** Die Haustür führt in die Diele; von ihr gehen die Wohnküche und das Bad ab, und eine Treppe steigt in die Dachkammer. Das Schlafzimmer erreicht man aus der Wohnküche, und es hat eine zweite Tür ins Bad.
 
@@ -178,13 +179,13 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 
 ### Das Wohnhaus · Erdgeschoss
 
-**Diele mit Treppe, 30,0 m².** Man kommt durch die Haustür von Süden herein und steht in einem langen, hellen Raum, der bis zum Fenster nach Norden durch das ganze Haus läuft. Gleich links an der Wand die alte Garderobe mit Hutablage, voll mit Jacken, rechts eine Truhe mit Sitzkissen, auf der man sich die Schuhe anzieht. Links gehen die Türen in die Stube und weiter hinten ins Duschbad, rechts in die Küche und in die Speisekammer. In der Mitte der rechten Wand tickt die Standuhr. Im nördlichen Teil steigt an der linken Wand die Treppe aus Eiche ins Obergeschoss, die Stufen in der Mitte ausgetreten. Durch die Diele geht jeder, der durch die Haustür kommt; die Familie selbst kommt meist hinten durch den Stiefelraum. Über der Haustür hängt das **Hornpaar einer alten Hochlandkuh**, auf einem Brett darunter ihr Name; daneben in einem Rahmen die **Preisschleifen** von den Tierschauen. Neben der Truhe steht eine **Milchkanne mit einem Strauß** aus dem Bauerngarten. **Advent:** Um das Treppengeländer läuft eine **Tannengirlande mit roten Schleifen**, an der Standuhr hängen ein paar **Strohsterne**, und auf der Truhe brennt eine **Laterne** mit echter Kerze.
+**Diele mit Treppe, 30,0 m².** Man kommt durch die Haustür von Süden herein und steht in einem langen, hellen Raum, der bis zum Fenster nach Norden durch das ganze Haus läuft. Gleich links an der Wand die alte Garderobe mit Hutablage, voll mit Jacken, rechts eine Truhe mit Sitzkissen, auf der man sich die Schuhe anzieht. Links geht die Tür in die Stube und ganz hinten, unter dem hohen Ende der Treppe, eine niedrige Tür ins Duschbad, rechts in die Küche und in die Speisekammer. In der Mitte der rechten Wand tickt die Standuhr. Im nördlichen Teil steigt an der linken Wand die Treppe aus Eiche ins Obergeschoss, die Stufen in der Mitte ausgetreten. Durch die Diele geht jeder, der durch die Haustür kommt; die Familie selbst kommt meist hinten durch den Stiefelraum. Über der Haustür hängt das **Hornpaar einer alten Hochlandkuh**, auf einem Brett darunter ihr Name; daneben in einem Rahmen die **Preisschleifen** von den Tierschauen. Neben der Truhe steht eine **Milchkanne mit einem Strauß** aus dem Bauerngarten. **Advent:** Um das Treppengeländer läuft eine **Tannengirlande mit roten Schleifen**, an der Standuhr hängen ein paar **Strohsterne**, und auf der Truhe brennt eine **Laterne** mit echter Kerze.
 
 **Stube, 39,0 m².** Zwei Fenster nach Süden zur Einfahrt, eines nach Westen; die Tür kommt von der Diele, eine zweite in der Nordwand führt ins Büro. Wer aus der Diele hereinkommt, sieht zuerst gegenüber am Westgiebel den Kamin mit dem Sims aus Kalkstein und davor die beiden Ohrensessel, deren Bezüge schon zweimal erneuert sind. In der Mitte steht auf den Dielen ein niedriger Couchtisch aus Eiche, davor das alte Ledersofa, durchgesessen und mit Decken von Nuala. An der Nordwand steht ein flaches Lowboard mit einem großen Fernseher, an der Westwand neben dem Fenster der Eichenschrank mit Vitrine, in dem das gute Geschirr und die alten Krüge stehen. Die Ecke zwischen dem östlichen Südfenster und der Diele bleibt frei: Dort steht im Advent der Baum vom Lindberg-Hof, mit Strohsternen, roten Kugeln und ein paar goldenen, und darunter liegt, was Nuala über das Jahr gestrickt hat. Die Stube ist der Raum für die Abende im Winter, für Besuch und für Weihnachten; durch sie geht man ins Büro. Über dem Kamin hängt ein **Ölbild des Hofs um 1900**; auf dem Sims stehen **Fotos von vier Generationen MacPherson** zwischen **Zinnkrügen und Kerzen**. Auf dem Sofa und in den Sesseln liegen **karierte Kissen** in Rot und Grün, von Nuala aus der eigenen Wolle. **Advent:** Auf dem Sims liegt **Tannengrün** mit Zapfen, Äpfeln und Kerzen, am Kamin hängen die **Strümpfe**, die Nuala gestrickt hat, einer für jeden, und auf dem Couchtisch steht der **Adventskranz** aus Tanne mit vier roten Kerzen.
 
 **Büro des Hofs, 14,0 m².** Ein Fenster nach Norden zum Obstgarten, die Tür von der Stube. Unter dem Fenster steht ein höhenverstellbarer Schreibtisch mit zwei Bildschirmen, davor ein Bürostuhl; rechts ein Aktenschrank, an der linken Wand das alte Regal mit den Ordnern und den Herdbüchern, in denen jedes Tier des Hofs seit Generationen steht. Neben der Tür ein Drucker auf einem Rollwagen. Hier machen Alison und Dónal die Buchhaltung, die Meldungen für die Tiere, die Kontrolle für den Biohof und die Bestellungen für den Hofladen und die Märkte.
 
-**Duschbad, 12,0 m².** Ein Fenster nach Norden, die Tür von der Diele. Eine Dusche in der Ecke, ein WC und ein Waschtisch; für alle, die mittags nicht nach oben wollen.
+**Duschbad, 12,0 m².** Ein Fenster nach Norden; die Tür von der Diele liegt unter der Treppe und ist knapp zwei Meter hoch. Eine Dusche in der Ecke, ein WC und ein Waschtisch; für alle, die mittags nicht nach oben wollen.
 
 **Speisekammer, 10,0 m².** Ein kleines Fenster nach Norden, wo es immer kühl bleibt; die Tür von der Diele. Regale aus Holz an beiden Wänden mit Eingemachtem, Mehl und Haferflocken vom Munro-Hof und Käse für den eigenen Tisch, dazu eine Gefriertruhe mit Fleisch vom eigenen Hof.
 
@@ -194,16 +195,16 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 
 ### Das Wohnhaus · Obergeschoss
 
-**Flur mit Treppe, 30,0 m².** Ein Fenster nach Norden; die Treppe kommt im Norden herauf. Nach Westen gehen die Türen ins Bad, in die Wäsche und in Cilians Zimmer, nach Osten in Rhiannons Zimmer und in das der Eltern. In der Mitte der Decke die Bodentreppe zum Dachboden, am Ende eine Wäschetruhe.
+**Flur mit Treppe, 30,0 m².** Ein Fenster nach Norden; die Treppe kommt im Norden herauf. Nach Westen geht neben der Treppe ein **Gang** ab, 2,5 × 1,0 m, mit den Türen ins Bad und in die Wäsche, dahinter die Tür in Cilians Zimmer, nach Osten in Rhiannons Zimmer und in das der Eltern. In der Mitte der Decke die Bodentreppe zum Dachboden, am Ende eine Wäschetruhe.
 
 **Zimmer Cilian, 32,5 m².** Zwei Fenster nach Süden zur Einfahrt, eines nach Westen; die Tür vom Flur. Wer hereinkommt, sieht zuerst rechts den Bassständer und den Verstärker, dahinter an der Nordwand eine alte Kommode mit dem Plattenspieler und den Platten, Blues und Country unten, Metal oben. In der Nordwestecke steht das Bett aus Eiche, an der Westwand links vom Fenster ein Regal voller beschrifteter Schachteln mit Schrauben, Lagern und Kleinteilen. An der Südwand zwischen den Fenstern ein Lesesessel, in der Ecke an der Tür der Kleiderschrank. Auf dem Fensterbrett liegt immer irgendein Teil, das auf seine Reparatur wartet. An den Wänden Bandposter und Filmplakate, dicht an dicht. Hier spielt Cilian abends für sich Bass. **Advent:** Am Fenster hängt ein **Stern, den er aus alten Kettengliedern gebaut und mit einer Lichterkette bestückt hat**; auf dem Plattenspieler liegt ab dem ersten Advent eine **Weihnachtsplatte mit Blues**.
 
 **E-Bass:** Jackson JS Series Concert Bass JS3VQ, Transparent Red Burst, fünfsaitig, auf dem Ständer in der Nordostecke.
 **Verstärker:** Bass-Combo mit 15-Zoll-Lautsprecher, einmal selbst neu verlötet.
 
-**Bad, 20,0 m².** Ein Fenster nach Norden, die Tür vom Flur. In der Mitte eine freistehende Badewanne auf Füßen, in der Ecke eine Dusche, an der Wand ein Doppelwaschtisch, neben der Tür das WC.
+**Bad, 20,0 m².** Ein Fenster nach Norden, die Tür am Ende des Gangs. In der Mitte eine freistehende Badewanne auf Füßen, in der Ecke eine Dusche, an der Wand ein Doppelwaschtisch, neben der Tür das WC.
 
-**Wäsche, 12,5 m².** Ein Fenster nach Norden, die Tür vom Flur. Waschmaschine und Trockner übereinander, ein Regal, das Bügelbrett und die Wäschekörbe; hier landet, was vom Hof dreckig zurückkommt.
+**Wäsche, 10,0 m².** Ein Fenster nach Norden, die Tür vom Gang. Waschmaschine und Trockner übereinander, ein Regal, das Bügelbrett und die Wäschekörbe; hier landet, was vom Hof dreckig zurückkommt.
 
 **Zimmer Rhiannon, 30,25 m².** Ein Fenster nach Norden, zwei nach Osten zum Hof und zu den Ställen; die Tür vom Flur. Wer hereinkommt, hat links den alten bemalten Bauernschrank, dann am Nordfenster einen Sessel, über den immer eine Latzhose hängt. In der Nordostecke am Fenster stehen der Röhrenverstärker mit seiner Box und auf dem Ständer die Gitarre; ist das Fenster offen, hört man im Stall, was sie spielt. An der Ostwand der Schreibtisch mit dem Laptop, dem kleinen Audio-Interface und den Unterlagen fürs Studium. An der Südwand das Bett mit dem Eisenrahmen, davor die Decke, auf der Bran abends liegt.
 

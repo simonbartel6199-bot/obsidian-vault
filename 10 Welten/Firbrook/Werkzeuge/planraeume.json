@@ -874,7 +874,17 @@
    "gebaeude": "Wohnhaus",
    "geschoss": "Obergeschoss",
    "raum": "Wäsche",
-   "flaeche": 12.5,
+   "flaeche": 10.0,
+   "wohnflaeche": null,
+   "haus": "MacPherson_Hof",
+   "band": "Hausbuch_MacPherson_Hof",
+   "plan": "MacPherson_Hof_Grundrisse.py"
+  },
+  {
+   "gebaeude": "Wohnhaus",
+   "geschoss": "Obergeschoss",
+   "raum": "Gang zum Bad",
+   "flaeche": 2.5,
    "wohnflaeche": null,
    "haus": "MacPherson_Hof",
    "band": "Hausbuch_MacPherson_Hof",
