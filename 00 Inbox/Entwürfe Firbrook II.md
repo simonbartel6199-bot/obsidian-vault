@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 79 offene Punkte in 14 Dateien.**
+**0 Entwürfe, 76 offene Punkte in 12 Dateien.**
 
 ## Bände/Hausbuch_Moenchsufer_54.md (13)
 
@@ -130,25 +130,12 @@ dokumentart: arbeit
 | Audi #87 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick | 78 | offen | - **Team und Fahrer:** Firglen Racing, *(offen)*, Startnummer 87; Design „Axalta Audi #87“. |
 | Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 87 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
 
-## Bände/Organisationsband_Feuerwehr.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Hauptwache · harter Kern | 340 | offen | / *(offen)* / / Brandmeister / Gruppenführer · Truppführer / Maschinist, Vorbeugender Brandschutz / ja / / |
-| Zusatzausbildungen | 478 | offen | / **Vorbeugender Brandschutz** / Lehrgang für Gruppenführer, danach Fortbildung alle zwei Jahre / Landesfeuerwehrakademie / 4: *(offen)*, Henrik Jacobsen, Maëll |
-
 ## Bände/Starterfelder.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Kapitel 3 · Tourenwagen | 89 | offen | / 87 / Audi RS 3 LMS TCR / Firglen Racing, Candlewick / *(offen)* / |
 | Kapitel 8 · Firestone GT Series | 312 | offen | / 87 / Corvette Z06 GT3.R / FBM Racing, Firbrook / *(offen)* / |
-
-## Bände/Personenband_Feuerwehr.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Gruppenführerinnen und Gruppenführer | 91 | offen | **N. N. *(offen)*, Gruppenführer. Stufe 1, AL·EX 015; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.** |
 
 ## Plaene/Kurstrasse_5/Kurstrasse_5_Grundrisse.py (1)
 
