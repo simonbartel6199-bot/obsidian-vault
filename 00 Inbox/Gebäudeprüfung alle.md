@@ -45,20 +45,15 @@
 *Plan gegen Hausbuch_MacPherson_Hof: 57 Planräume, 45 im Buch mit Fläche gefunden*
 **Fehler (1)**
 - Wohnhaus/Obergeschoss/Bad: Tür (O, ab 1,50 m) nach Flur mit Treppe – Flur mit Treppe liegt nicht an dieser Wand
-**Hinweise (3)**
-- Wohnhaus/Obergeschoss/Zimmer Cilian: Regal mit Schachteln und Ersatzteilen steht vor dem Fenster (W) – Flügel geht nicht auf
-- Wohnhaus 2/Dachkammer/Abseite Nord: von außen nicht erreichbar (keine Tür- oder Treppenverbindung) – Luke?
-- Wohnhaus 2/Dachkammer/Abseite Süd: von außen nicht erreichbar (keine Tür- oder Treppenverbindung) – Luke?
+**Hinweise (2)**
+- Wohnhaus/Erdgeschoss/Duschbad: Tür nach Diele mit Treppe – davor läuft in Diele mit Treppe die Treppe (Treppe ins Obergeschoss, Eiche), frei bleiben 0,00 m
+- Wohnhaus/Obergeschoss/Wäsche: Tür nach Flur mit Treppe – davor läuft in Flur mit Treppe die Treppe (Treppe vom Erdgeschoss), frei bleiben 0,10 m
 
 ## Moenchsufer 54
 *Plan Plaene/Moenchsufer_54/Moenchsufer_54_Grundrisse.py · 14 Räume · Baujahr 1850 (keine heutigen Normen)*
 *Plan gegen Hausbuch_Moenchsufer_54: 14 Planräume, 14 im Buch mit Fläche gefunden*
 **Fehler (0)**
-**Hinweise (4)**
-- Cottage/Dachgeschoss/Dachzimmer: Regal Giebelwand: Videospiele, Pokale, Seitenspiegel steht vor dem Fenster (W) – Flügel geht nicht auf
-- Cottage/Dachgeschoss/Dachboden: Regale mit Deko-Kisten, Ostwand steht vor dem Fenster (O) – Flügel geht nicht auf
-- Cottage/Dachgeschoss/Abseite Nord: von außen nicht erreichbar (keine Tür- oder Treppenverbindung) – Luke?
-- Cottage/Dachgeschoss/Abseite Süd: von außen nicht erreichbar (keine Tür- oder Treppenverbindung) – Luke?
+**Hinweise (0)**
 
 ## Rennstrecke
 *Eigene Prüfung der Pläne: d01.py, d02.py, d03.py, d04.py, d05.py, d06.py*
@@ -70,8 +65,7 @@
 *Plan Plaene/Zunftgasse_14/Zunftgasse_14_Grundriss.py · 6 Räume · Baujahr 1620 (keine heutigen Normen)*
 *Plan gegen Wohnungsbuch_Zunftgasse_14: 6 Planräume, 6 im Buch mit Fläche gefunden*
 **Fehler (0)**
-**Hinweise (1)**
-- Dachgeschoss/Treppenhaus: Tür nach „Wohnung“ führt aus dem Plan hinaus (Raum nicht gezeichnet)
+**Hinweise (0)**
 
 ## Bauwerksbuch Kathedrale
 **Fehler (0)**

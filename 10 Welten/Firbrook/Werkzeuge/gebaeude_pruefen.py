@@ -220,6 +220,16 @@ def pruefe_raeume(ordner, skript, B, baujahr):
                 gleich = [x for x in z if x["haus"] == r["haus"] and x["geschoss"] == r["geschoss"]]
                 if gleich and not any(an_kante(k, x, dicke) for x in gleich):
                     B.F(f"{wo}: Tür ({wand}, ab {f2(von)} m) nach {ziel} – {ziel} liegt nicht an dieser Wand")
+            # Treppenlauf vor der Tür (27.12.2026): auf keiner Seite darf ein Lauf die Öffnung zustellen; Anfang und Ende des Laufs an der Tür sind erlaubt
+            ax, w, a, b = k
+            for x in R:
+                if x["haus"] != r["haus"] or x["geschoss"] != r["geschoss"] or (x is not r and not an_kante(k, x, dicke)): continue
+                for tn, (tx, ty, tb, th) in treppen(x):
+                    if tn == x["name"]: continue
+                    laengs = (tb if ax == "y" else th) >= (th if ax == "y" else tb)   # Lauf parallel zur Wand der Tür
+                    ov = min(b, tx + tb) - max(a, tx) if ax == "y" else min(b, ty + th) - max(a, ty)
+                    ab = min(abs(ty - w), abs(ty + th - w)) if ax == "y" else min(abs(tx - w), abs(tx + tb - w))
+                    if laengs and ov > 0.35 and ab < 0.6: B.H(f"{wo}: Tür nach {ziel} – davor läuft in {x['name']} die Treppe ({tn}), frei bleiben {f2(max(0, 0.9 - ov))} m")
             if hasattr(m, "tuer_rechteck") and not re.search(FLURE, r["name"]): aufschlag.append((ziel, m.tuer_rechteck(r, wand, von)))
         for i in range(len(aufschlag)):
             for j in range(i + 1, len(aufschlag)):
@@ -295,6 +305,7 @@ def pruefe_raeume(ordner, skript, B, baujahr):
             if n not in gesehen: gesehen.add(n); stapel.append(n)
     for r in R:
         k = (r["haus"], r["geschoss"], r["name"])
+        if re.match(r"(?i)abseite", r["name"]) and min(r["b"], r["h"]) <= 0.8: continue   # schmaler Hohlraum hinter dem Kniestock, geschlossen
         if k not in gesehen and not re.match(r"(?i)treppenloch|luftraum", r["name"]):
             t = f"{r['haus']}/{r['geschoss']}/{r['name']}: von außen nicht erreichbar (keine Tür- oder Treppenverbindung)"
             (B.H if re.search(NEBENRAUM, r["name"]) or r.get("neben") else B.F)(t + (" – Luke?" if re.search(NEBENRAUM, r["name"]) else ""))

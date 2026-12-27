@@ -114,7 +114,7 @@ RAEUME = [
               ("Bass-Combo mit 15-Zoll-Lautsprecher", 5.7, 5.1, 0.7, 0.55, "modern"),
               ("Bassständer mit dem Jackson", 5.0, 5.15, 0.45, 0.45, "alt"),
               ("Plattenspieler auf alter Kommode", 3.6, 5.05, 1.2, 0.5, "alt"),
-              ("Regal mit Schachteln und Ersatzteilen", 0.05, 7.3, 0.4, 2.2, "holz"),
+              ("Regal mit Schachteln und Ersatzteilen", 0.05, 8.25, 0.4, 1.7, "holz"),
               ("Kleiderschrank", 5.85, 8.55, 0.6, 1.4, "alt"),
               ("Lesesessel", 2.5, 8.9, 0.8, 0.8, "stoff")]),
     R("Wohnhaus", "Obergeschoss", "Eltern", 9.5, 5.5, 5.5, 4.5,
@@ -150,8 +150,8 @@ RAEUME = [
               ("Körbe mit Wolle", 0.1, 4.6, 2.2, 0.6, "stoff"), ("Haspel", 3.0, 1.4, 0.6, 0.6, "alt"),
               ("Tisch für das Stricken", 3.6, 3.2, 1.4, 0.8, "alt"), ("Sessel", 5.4, 3.2, 0.8, 0.8, "stoff"),
               ("Treppenluke", 7.85, 3.4, 1.0, 2.3, "holz")]),
-    R("Wohnhaus 2", "Dachkammer", "Abseite Nord", 0, 0, 9, 1.2, neben=True),
-    R("Wohnhaus 2", "Dachkammer", "Abseite Süd", 0, 5.8, 9, 1.2, neben=True),
+    R("Wohnhaus 2", "Dachkammer", "Abseite Nord", 0, 0, 9, 1.2, neben=True, tueren=[("S", 5.6, "Spinnstube")]),
+    R("Wohnhaus 2", "Dachkammer", "Abseite Süd", 0, 5.8, 9, 1.2, neben=True, tueren=[("N", 5.6, "Spinnstube")]),
 ]
 
 # ---------------------------------------------------------------------------------------------

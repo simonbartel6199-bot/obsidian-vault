@@ -9,7 +9,7 @@
 <rect x="-0.25" y="5.3" width="0.25" height="0.9" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.9 m nach W -->
 <rect x="1.2" y="7.0" width="1.2" height="0.25" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 1.2 m nach S -->
 <rect x="4.88" y="0.6" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Diele -->
-<rect x="4.0" y="1.6" width="1.0" height="4.4" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe ins Dachgeschoss, Holz, offen, steigt nach Norden -->
+<rect x="4.0" y="2.0" width="1.0" height="4.4" fill="#a8845a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppe ins Dachgeschoss, Holz, offen, steigt nach Norden -->
 <rect x="0.0" y="2.9" width="0.6" height="1.2" fill="#e4ded0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Kamin aus Feldstein mit Holzsims -->
 <rect x="2.4" y="2.3" width="0.95" height="2.4" fill="#b9a7a0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Samtsofa in Rosa, zum Kamin gedreht -->
 <rect x="1.4" y="3.0" width="0.6" height="1.0" fill="#c9a77c" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Couchtisch, weiß, verspielte Beine -->
@@ -89,8 +89,8 @@
 <rect x="3.0" y="7.0" width="2.0" height="0.65" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 2.0 m nach S -->
 <rect x="2.88" y="3.1" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Schlafzimmer -->
 <rect x="4.88" y="1.1" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Gästezimmer -->
-<rect x="4.88" y="4.8" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Bad -->
-<rect x="4.0" y="1.6" width="1.0" height="3.0" fill="#e4ded0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppenloch über dem oberen Lauf -->
+<rect x="4.88" y="5.1" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Bad -->
+<rect x="4.0" y="2.0" width="1.0" height="3.0" fill="#e4ded0" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Treppenloch über dem oberen Lauf -->
 <text x="4.00" y="3.40" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Flur</text>
 <text x="4.00" y="3.95" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">14,0 m²</text>
 <rect x="5.0" y="0" width="3.5" height="3.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Gästezimmer, 12.2 m² -->
@@ -104,7 +104,7 @@
 <text x="6.75" y="2.20" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">12,2 m²</text>
 <rect x="5.0" y="3.5" width="3.5" height="3.5" fill="#fbf9f4" stroke="#2a2622" stroke-width="0.08"/><!-- Bad, 12.2 m² -->
 <rect x="8.5" y="4.7" width="0.25" height="0.8" fill="#9fc3d9" stroke="#2a2622" stroke-width="0.04"/><!-- Fenster 0.8 m nach O -->
-<rect x="4.88" y="4.8" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur -->
+<rect x="4.88" y="5.1" width="0.24" height="0.9" fill="#fbf9f4"/><!-- Tür nach Flur -->
 <rect x="6.3" y="5.95" width="1.7" height="0.8" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Wanne auf Löwenfüßen unter der Schräge -->
 <rect x="6.0" y="3.5" width="1.0" height="0.5" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- Waschtisch, rosa, mit Messing -->
 <rect x="7.9" y="3.9" width="0.6" height="0.4" fill="#cfe0e6" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.03"/><!-- WC -->

@@ -120,9 +120,11 @@
 <text x="4.50" y="3.40" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Spinnstube</text>
 <text x="4.50" y="3.95" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">41,4 m²</text>
 <rect x="0" y="0" width="9" height="1.2" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abseite Nord, 10.8 m² -->
+<rect x="5.6" y="1.08" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Spinnstube -->
 <text x="4.50" y="0.50" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Abseite Nord</text>
 <text x="4.50" y="1.05" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">10,8 m²</text>
 <rect x="0" y="5.8" width="9" height="1.2" fill="#e4ded0" stroke="#2a2622" stroke-width="0.08"/><!-- Abseite Süd, 10.8 m² -->
+<rect x="5.6" y="5.68" width="0.9" height="0.24" fill="#fbf9f4"/><!-- Tür nach Spinnstube -->
 <text x="4.50" y="6.30" font-family="Georgia, serif" font-size="0.420" fill="#1a1a1a" text-anchor="middle">Abseite Süd</text>
 <text x="4.50" y="6.85" font-family="Georgia, serif" font-size="0.340" fill="#5a584f" text-anchor="middle">10,8 m²</text>
 <text x="4.50" y="-1.30" font-family="Georgia, serif" font-size="0.600" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Wohnhaus 2 · Dachkammer</text>

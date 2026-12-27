@@ -33,14 +33,14 @@ def R(haus, geschoss, name, x, y, b, h, neben=False, fenster=(), tueren=(), moeb
 
 G = ("Haus", "Dachgeschoss")
 RAEUME = [
-    R(*G, "Treppenhaus", 0, 2.0, 1.3, 3.6, neben=True, wf=0, tueren=[("O", 0.3, "Wohnung")],
-      moebel=[("Treppe vom ersten Stock, Holz, steil", 0.15, 2.5, 1.0, 3.0, "alt")]),
+    R(*G, "Treppenhaus", 0, 2.0, 1.3, 3.6, neben=True, wf=0, tueren=[("O", 0.05, "Flur")],
+      moebel=[("Treppe vom ersten Stock, Holz, steil", 0.15, 2.95, 1.0, 2.6, "alt")]),
     R(*G, "Bad", 0, 0, 3.0, 2.0, fenster=[("N", 1.0, 0.8)], tueren=[("S", 1.6, "Flur")],
       moebel=[("Dusche an der Innenwand, Glaswand", 0.05, 1.1, 0.9, 0.9, "nass"),
               ("Waschbecken auf altem Unterschrank, Spiegel darüber", 0.95, 1.5, 0.6, 0.45, "nass"),
               ("WC unter der Schräge", 2.5, 0.5, 0.4, 0.6, "nass"),
               ("Handtuchleiter an der Wand zum Schlafzimmer", 2.85, 1.2, 0.1, 0.6, "holz")]),
-    R(*G, "Flur", 1.3, 2.0, 1.7, 1.6, tueren=[("W", 0.3, "Treppenhaus"), ("N", 0.3, "Bad"), ("O", 0.4, "Schlafzimmer"), ("S", 0.4, "Wohnküche")],
+    R(*G, "Flur", 1.3, 2.0, 1.7, 1.6, tueren=[("W", 0.05, "Treppenhaus"), ("N", 0.3, "Bad"), ("O", 0.4, "Schlafzimmer"), ("S", 0.4, "Wohnküche")],
       moebel=[("Hakenleiste für Jacken, Nordwand", 2.5, 2.0, 0.5, 0.1, "holz"),
               ("Schuhregal, schmal, Südostecke", 2.6, 3.32, 0.4, 0.28, "holz"),
               ("Brett mit Schlüsselschale, darüber Trockenstrauß, Westwand", 1.3, 3.25, 0.12, 0.33, "holz")]),

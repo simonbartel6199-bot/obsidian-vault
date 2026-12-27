@@ -196,7 +196,7 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 
 **Flur mit Treppe, 30,0 m².** Ein Fenster nach Norden; die Treppe kommt im Norden herauf. Nach Westen gehen die Türen ins Bad, in die Wäsche und in Cilians Zimmer, nach Osten in Rhiannons Zimmer und in das der Eltern. In der Mitte der Decke die Bodentreppe zum Dachboden, am Ende eine Wäschetruhe.
 
-**Zimmer Cilian, 32,5 m².** Zwei Fenster nach Süden zur Einfahrt, eines nach Westen; die Tür vom Flur. Wer hereinkommt, sieht zuerst rechts den Bassständer und den Verstärker, dahinter an der Nordwand eine alte Kommode mit dem Plattenspieler und den Platten, Blues und Country unten, Metal oben. In der Nordwestecke steht das Bett aus Eiche, an der Westwand ein Regal voller beschrifteter Schachteln mit Schrauben, Lagern und Kleinteilen. An der Südwand zwischen den Fenstern ein Lesesessel, in der Ecke an der Tür der Kleiderschrank. Auf dem Fensterbrett liegt immer irgendein Teil, das auf seine Reparatur wartet. An den Wänden Bandposter und Filmplakate, dicht an dicht. Hier spielt Cilian abends für sich Bass. **Advent:** Am Fenster hängt ein **Stern, den er aus alten Kettengliedern gebaut und mit einer Lichterkette bestückt hat**; auf dem Plattenspieler liegt ab dem ersten Advent eine **Weihnachtsplatte mit Blues**.
+**Zimmer Cilian, 32,5 m².** Zwei Fenster nach Süden zur Einfahrt, eines nach Westen; die Tür vom Flur. Wer hereinkommt, sieht zuerst rechts den Bassständer und den Verstärker, dahinter an der Nordwand eine alte Kommode mit dem Plattenspieler und den Platten, Blues und Country unten, Metal oben. In der Nordwestecke steht das Bett aus Eiche, an der Westwand links vom Fenster ein Regal voller beschrifteter Schachteln mit Schrauben, Lagern und Kleinteilen. An der Südwand zwischen den Fenstern ein Lesesessel, in der Ecke an der Tür der Kleiderschrank. Auf dem Fensterbrett liegt immer irgendein Teil, das auf seine Reparatur wartet. An den Wänden Bandposter und Filmplakate, dicht an dicht. Hier spielt Cilian abends für sich Bass. **Advent:** Am Fenster hängt ein **Stern, den er aus alten Kettengliedern gebaut und mit einer Lichterkette bestückt hat**; auf dem Plattenspieler liegt ab dem ersten Advent eine **Weihnachtsplatte mit Blues**.
 
 **E-Bass:** Jackson JS Series Concert Bass JS3VQ, Transparent Red Burst, fünfsaitig, auf dem Ständer in der Nordostecke.
 **Verstärker:** Bass-Combo mit 15-Zoll-Lautsprecher, einmal selbst neu verlötet.
@@ -230,7 +230,7 @@ Lageplan: `Plaene/MacPherson_Hof/MacPherson_Hof_Lageplan.svg`.
 
 **Spinnstube, 41,4 m².** Je ein Giebelfenster nach Westen und Osten; die Treppe kommt durch eine Luke herauf. Am Westfenster, wo das Licht am Nachmittag hereinfällt, steht Nualas Spinnrad mit dem Stuhl davor, daneben die Haspel. Unter der Schräge stehen Körbe mit der Wolle der eigenen Schafe, gewaschen, gekämmt und nach Farben sortiert. In der Mitte ein Tisch zum Stricken und ein Sessel. Hier spinnt Nuala die Wolle und strickt über das Jahr, was im Advent unter dem Baum liegt.
 
-**Abseiten, 21,6 m².** Unter den Schrägen nach Norden und Süden; Vorräte an Wolle und alles, was im Erdgeschoss keinen Platz hat.
+**Abseiten, 21,6 m².** Unter den Schrägen nach Norden und Süden, je durch eine niedrige Tür aus der Spinnstube zu erreichen; Vorräte an Wolle und alles, was im Erdgeschoss keinen Platz hat.
 
 **Pläne:** `Plaene/MacPherson_Hof/MacPherson_Hof_Grundrisse_moebliert.svg`; jeder Raum einzeln mit `MacPherson_Hof_Grundrisse.py --raum "<Raum>"`.
 
