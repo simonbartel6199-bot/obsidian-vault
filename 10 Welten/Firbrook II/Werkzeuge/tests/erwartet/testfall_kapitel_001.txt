@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/home/claude/simonbartel6199-bot/obsidian-vault/10 Welten/Firbrook II/Werkzeuge/kapitel_pruefen.py", line 229, in <module>
-    main(a[0], a[a.index("--abschnitt") + 1] if "--abschnitt" in a else None)
-    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/claude/simonbartel6199-bot/obsidian-vault/10 Welten/Firbrook II/Werkzeuge/kapitel_pruefen.py", line 45, in main
-    roh = open(pfad, encoding="utf-8").read()
-          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/simonbartel6199-bot/obsidian-vault/10 Welten/Firbrook II/Geschichten/Advent im Tal/Kapitel 001.md'

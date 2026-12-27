@@ -60,7 +60,8 @@ def faelle():
             p = os.path.join(HIER, "faelle", f)
             out.append((f[:-3], lambda p=p: "## faktenabgleich\n" + _lauf(["faktenabgleich.py", p])
                         + "## kapitel_pruefen --abschnitt\n" + _lauf(["kapitel_pruefen.py", p, "--abschnitt", _tag(p)])))
-    out.append(("testfall_kapitel_001", lambda: _lauf(["kapitel_pruefen.py", KAPITEL])))
+    if os.path.exists(KAPITEL):  # Firbrook II hat noch keine Geschichte
+        out.append(("testfall_kapitel_001", lambda: _lauf(["kapitel_pruefen.py", KAPITEL])))
     out.append(("testfall_gedeckt", _gedeckt))
     out.append(("testfall_datenbank", _datenbank))
     return out
