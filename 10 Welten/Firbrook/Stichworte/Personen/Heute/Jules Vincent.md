@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - gelernter Koch, stand nach der Lehre fünfzehn Jahre in der Küche des Grand Hôtel de la Gare an den Soßen; die auf seinem Cheeseburger braucht deshalb zwei Tage
 - Zu den Pommes stellt er jedem Mayonnaise hin, Ketchup gibt es nur auf Nachfrage
-- Tanzt nach Ladenschluss Twist zwischen den Tischen und möchte daraus einmal im Jahr einen Abend für alle machen. *(Entwurf)*
+- Tanzt nach Ladenschluss Twist zwischen den Tischen und möchte daraus einmal im Jahr einen Abend für alle machen
 
 ## Verbunden mit
 - [[Gartenfeld]] · [[Herluinstraße]] · [[Grand Hôtel de la Gare (Gartenfeld)]]

@@ -45,7 +45,7 @@ Was die Stadt selbst trägt, ist schlicht und solide: vier Museen, die Bibliothe
 | Feld | Angabe |
 |---|---|
 | **Leitung der städtischen Museen** | **Victorine Monti** (46), Museumsleiterin bei Amt 40 |
-| **Personal** | rund **24** in den vier städtischen Museen, davon **14** im Naturkundemuseum (Kasse, Aufsicht, Haustechnik, eine Restauratorin, eine Präparatorin, eine Museumspädagogin), dazu rund **30** Ehrenamtliche, die meisten vom Turmverein |
+| **Personal** | rund **24** in den vier städtischen Museen, darunter eine Restauratorin für alle vier Häuser; **14** im Naturkundemuseum (Kasse, Aufsicht, Haustechnik, eine Präparatorin, eine Museumspädagogin), dazu rund **30** Ehrenamtliche, die meisten vom Turmverein |
 | **Sonderausstellungen** | eine im Jahr, im Sommer im Spital der Nuala; im Advent im Roten Turm „Weihnachten im alten Tal“ |
 | **Gemeinsame Karte** | Museumskarte für alle vier städtischen Museen **12 €**, mit Gästekarte **9 €**; im Naturkundemuseum haben Kinder freien Eintritt |
 

@@ -311,7 +311,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Cristina Costa (44), Eisdiele Costa** — macht das Eis selbst und erfindet jeden Sommer eine neue Sorte, die nach einem Ort im Tal heißt. „Kuppelhalle“ ist Pistazie mit Gold, „Ringbrücke“ hat bisher niemand verstanden.
 
-**Jules Vincent (41), Burgerladen Royale** — gelernter Koch, stand nach der Lehre fünfzehn Jahre in der Küche des Grand Hôtel de la Gare an den Soßen; die auf seinem Cheeseburger braucht deshalb zwei Tage. Zu den Pommes stellt er jedem Mayonnaise hin, Ketchup gibt es nur auf Nachfrage. Tanzt nach Ladenschluss Twist zwischen den Tischen und möchte daraus einmal im Jahr einen Abend für alle machen. *(Entwurf)*
+**Jules Vincent (41), Burgerladen Royale** — gelernter Koch, stand nach der Lehre fünfzehn Jahre in der Küche des Grand Hôtel de la Gare an den Soßen; die auf seinem Cheeseburger braucht deshalb zwei Tage. Zu den Pommes stellt er jedem Mayonnaise hin, Ketchup gibt es nur auf Nachfrage. Tanzt nach Ladenschluss Twist zwischen den Tischen und möchte daraus einmal im Jahr einen Abend für alle machen.
 
 **Eamon Nolan (60), Hotel Lindenhof** — führt das Hotel an der Herluinstraße, dessen vordere Zimmer in die Linden sehen. Zählt jeden Herbst, wie viele Blätter vor seiner Tür liegen, und schickt die Zahl an die Stadtgärtnerei, die ihn nie darum gebeten hat.
 
@@ -524,7 +524,7 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 ---
 
-**Verteilung Gartenfeld.** Elf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, sechzehn an der Herluinstraße mit der Tätowiererin und den Wirtsleuten von vier Pensionen, siebzehn im Kanalviertel mit der Tierärztin und den Wirtsleuten von sechs Pensionen und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 Am Güterbahnhof: 99, darunter 22 Inhaber aus Kapitel 9 und 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 50 Frauen und 49 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Elf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, sechzehn an der Herluinstraße mit der Tätowiererin und den Wirtsleuten von vier Pensionen, siebzehn im Kanalviertel mit der Tierärztin und den Wirtsleuten von sechs Pensionen und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 Am Güterbahnhof: 99, darunter 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 50 Frauen und 49 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Justine Charbonneau (Buch der Menschen der Dörfer).
 
 
 ## Fischerwiek
@@ -710,7 +710,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil): 57, darunter 11 Inhaber aus Kapitel 9; 28 Frauen und 29 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Maëlle Thibodeau (Vollprofil): 57; 28 Frauen und 29 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 
@@ -1103,7 +1103,7 @@ Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Dento
 
 ---
 
-**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin elf: 66, darunter 14 Inhaber aus Kapitel 9 und Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft, Simon Bartel (Vollprofil) und dem Wirt am Mönchsufer vierzehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Justine zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin elf: 66, darunter Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 
@@ -1339,7 +1339,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 73 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, darunter 11 Inhaber aus Kapitel 9. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 73 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 
@@ -1533,7 +1533,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher zwölf: 68, darunter 10 Inhaber aus Kapitel 9. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
+**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Bartel, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher zwölf: 68. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
 
 ## Motorsport
 
