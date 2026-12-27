@@ -5,86 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 1 offene Punkte in 7 Dateien.**
-
-## Plaene/Stadtplan_Skript.py (74)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-|  | 87 | Entwurf | # Burghügel am Nordostrand der bebauten Stadt (+85 m); sein Mittelpunkt liegt auf dem Stadtrand, die stadtseitige Hälfte gehört zu Nord (Entwurf) |
-|  | 140 | Entwurf | # Kleine Seen und Bäche mit Wasserfällen (Entwurf) |
-|  | 191 | Entwurf | # ST-64 Trainingszentrum Firbrook Athletic (Entwurf): ca. 320 x 220 m nordwestlich der Arena vor dem Stadtrand |
-|  | 264 | Entwurf | # Einzelhöfe an den Feldern (Entwurf): 4 Höfe an Fluren, die nicht direkt an der Stadt liegen; Hofstelle 50 x 40 m am äußeren Rand der Flur |
-|  | 525 | Entwurf | # der der Zwingermauer in ca. 30 m Abstand folgt (Entwurf) |
-|  | 658 | Entwurf | # Wallgarten (Entwurf): grüner Gürtel zwischen Stadtmauer und Rhiannonring, angelegt mit dem Ring 1866; Bäume und die Wallpromenade rund um die Mauer |
-|  | 812 | Entwurf | # Kathedrale ST-07 (Entwurf): Grundriss nach dem 3D-Modell, Kuppelhalle 4 m hinter der Platzkante; die Gasse zwischen Block und Garten entfällt, |
-|  | 911 | Entwurf | # Brücken, Stege und Stadttore: Grundrisse bei ST-10, ST-12 und ST-13 (Entwurf) |
-|  | 944 | Entwurf | # Rathaus und Brunnen: Grundrisse bei ST-08 und ST-09 (Entwurf) |
-|  | 981 | Entwurf | # ---- Stufe d (Entwurf): Stadtteil Süd — Bereiche und Straßen ---- |
-|  | 1082 | Entwurf | # ---- Stufe d (Entwurf): Aubry-Ring ---- |
-|  | 1368 | Entwurf | # ---- Stufe d (Entwurf): Stadtteil West — Schulzentrum, Supermarkt, Wohnen nach Trelleborg ---- |
-|  | 1412 | Entwurf | # ---- Stufe d (Entwurf): Einrichtungen in den Wohnblöcken — Grundschulen, Kitas, Kirchen, Pflegeheime, Versorgungszentrum, Jugendzentrum ---- |
-|  | 1489 | Entwurf | # dritte Grundschule Gartenfeld (Entwurf): der ganze Block zwischen FitzHamonstraße und Rote-Bete-Weg, vierzügig |
-|  | 1678 | Entwurf | # ---- Stufe d (Entwurf): Stadtteil Nordwest — Krankenhaus im Park am Kanal, Wohnen nach Bibury ---- |
-|  | 1725 | Entwurf | # Leichtathletik- und Breitensportstadion im äußeren Teil an der Nordachse, Kloster am Kanal westlich des Krankenhauses (Entwurf) |
-|  | 1896 | Entwurf | # zweite Feuerwache für den Erstangriff (Entwurf): 42 x 30 m, mit der Ausfahrt direkt auf den Aubry-Ring, an seiner Südseite |
-|  | 1915 | Entwurf | # ---- Stufe d (Entwurf): Stadtteil Nord — Arena, Hallenbad, Polizeiinspektion, Grundschule, Wohnen nach Corfe Castle und Castleton ---- |
-|  | 1936 | Entwurf | # Stadtverwaltung (ST-62): 80 x 60 m an der Westseite der Nordachse, gegenüber der Polizeiinspektion (Entwurf) |
-|  | 1989 | Entwurf | # Burgweg (Entwurf): gewunden um den Hügel, gleichmäßig ca. 8 % Steigung, 6 m; beginnt im Wohngebiet von Nord am Fuß und endet am Burgtor |
-|  | 2079 | Entwurf | # ---- Stufe d (Entwurf): Stadtteil Ost — Feuerwache an einer neuen Querachse, Stadion, Wohnen; Betriebshöfe außerhalb der bebauten Stadt ---- |
-|  | 2236 | Entwurf | # ---- Stufe d (Entwurf): Umspannwerk und Wertstoffhof außerhalb der bebauten Stadt ---- |
-|  | 2260 | Entwurf | # Kläranlage (Entwurf): flussabwärts der Stadt zwischen Südachse und Firwater, im Außengebiet Süd vor der Engstelle; ca. 200 x 150 m (3 ha) für rund 50.000 Einw |
-|  | 2322 | Entwurf | # ---- Tankstellen (Entwurf): drei am Stadtrand an den Ausfallstraßen, eine in Neelville an der Bundesstraße, eine kleine auf dem Salzpass ---- |
-|  | 2345 | Entwurf | # ---- Lücken (Entwurf): Kita in der Altstadt, Hochbehälter ---- |
-|  | 2402 | Entwurf | # Wasserturm: Grundriss bei ST-11 (Entwurf) |
-|  | 2406 | Entwurf | # ---- Stufe e (Entwurf): Häuser der Altstadt — vorerst nur die Fläche, die jedes Haus einnimmt ---- |
-|  | 2441 | Entwurf | # Mehr Freiraum (Entwurf): weitere kleine Plätze an Gassenkreuzungen, öffentliche Gärten, Spielplätze und kleine Höfe im Inneren der Blöcke |
-|  | 2454 | Entwurf | # Raum um die Kathedrale nur für die Kathedrale; im Block hinter dem Chor ein größerer Garten (Entwurf) |
-|  | 2567 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Altstadt — Bauplätze nach dem Gebäudeführer, vor den Häuserreihen ---- |
-|  | 2627 | Entwurf | # Volkshochschule (ST-19): achteckiger Treppenturm hinten, Durchmesser ca. 4,5 m (Entwurf) |
-|  | 2729 | Entwurf | # Paradiesgarten (Entwurf): Laubengang an der Mauer, Wegekreuz mit Brunnen, Pavillon |
-|  | 2769 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Altstadt — Zeichnung nach dem Gebäudeführer ---- |
-|  | 3261 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Süd ---- |
-|  | 3333 | Entwurf | # ---- Stufe e (Entwurf): Häuser in West — Trelleborg aufgelockert ---- |
-|  | 3349 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nordwest — Cottages nach Bibury auf großen Grundstücken ---- |
-|  | 3373 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nord — Steinhäuser nach Corfe Castle und Castleton ---- |
-|  | 3398 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Ost — innen Fachwerk nach Monreal, außen verstreute Holzhäuser nach Undredal ---- |
-|  | 3436 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Süd — Bahnhof mit Bahnhofsplatz (ST-23), Kirche (ST-24), Brücke des Aubry-Rings (ST-25) ---- |
-|  | 3444 | Entwurf | # ST-63 Grand Hôtel de la Gare (Entwurf): Nordseite des Bahnhofsplatzes, Westecke der Bahnhofstraße (De-la-Haye-Straße), U-Form 60 x 40 m, Flügel 13 m, Lichthof |
-|  | 3584 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): West — Schulzentrum (ST-27), Kirche (ST-28) ---- |
-|  | 3637 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Nordwest — Krankenhaus (ST-31), Friedhofskapelle (ST-32) ---- |
-|  | 3702 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Nord — Arena (ST-35), Hallenbad (ST-36), Polizeiinspektion (ST-37), Kirche mit Kirchhof (ST-38) ---- |
-|  | 3824 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Ost — Stadion (ST-41), Kirche mit Kirchhof (ST-43) ---- |
-|  | 3912 | Entwurf | # ---- Stufe d (Entwurf): Straßenbahn — Meterspur, drei Linien, Ringlinie, Sonderlinie; Knotenpunkt Bahnhof ---- |
-|  | 4004 | Entwurf | # außerhalb der Stadt nur Haltestellen an Orten, höchstens rund 1000 m Abstand (Entwurf) |
-|  | 4023 | Entwurf | # ---- Dörfer (Entwurf): Glenhaven als Bergdorf der Rocky Mountains (Straßendorf), Neelville als alpines Bauerndorf (Haufendorf um einen Anger) ---- |
-|  | 4118 | Entwurf | # ---- Burgruine Caisteal Nèill (Entwurf): Ruine der Ritterburg des Hauses des Néel, flach, dicht am Dorfrand von Neelville ---- |
-|  | 4159 | Entwurf | # Candlewick am Karsee Ost (Entwurf): Straßendorf im Stil der amerikanischen Bergbaustadt, Main Street am Nordufer, Terrassen am Hang, Schaubergwerk darüber |
-|  | 4227 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Dörfer — Glenhaven (DK-02 bis DK-07), Neelville (DV-02 bis DV-05) ---- |
-|  | 4324 | Entwurf | # ---- Busnetz (Entwurf): alle Linien ab dem Busbahnhof am Bahnhofsplatz ---- |
-|  | 4454 | Entwurf | # Rodelweg des SC Firbrook: Mittelstation – Talstation, Gefälle höchstens 18 % (Entwurf) |
-|  | 4664 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): außerhalb der Ortslage — Heizkraftwerk (ST-45), Seilbahnstationen (ST-46), Lawinengalerien (ST-47) ---- |
-|  | 4831 | Entwurf | # ---- Grundriss ST-44 Rennstrecke mit ihren Bauten (Entwurf): Strecke 5,8 km im Uhrzeigersinn, Bauten im Art déco, Fahrerlager, Eisbahn, Camping, Hotel, Parkwi |
-|  | 4839 | Entwurf | # Auslaufzonen (Entwurf): RO = VR Leitplankenlinien rechts/links (Grünstreifen bis dorthin), G Kiesbetten, LANES Boxenein- und -ausfahrt, L Linien, KB Randstein |
-|  | 4858 | Entwurf | # Technische Infrastruktur (Entwurf): Reifenstapel und SAFER-Barrieren, Serviceweg, Streckenposten, Startbrücke mit LED-Anzeige, Bögen mit Werbung, Bogen mit Uh |
-|  | 4879 | Entwurf | # ---- Grundriss ST-34 Burg (Entwurf): Zwinger mit Rondellen, innere Mauer, Bergfried, Wohntürme um einen schiefen Hof, Bauten im Zwinger mit überdachten Wehrgä |
-|  | 4890 | Entwurf | # ST-34: Schalentürme zwischen den Rondellen und Bäume in Zwinger, Hof und Vorburg (Entwurf) |
-|  | 4943 | Entwurf | # ---- Namen der Gewässer und Hütten nach dem Ortsnamenregister (Entwurf) ---- |
-|  | 4973 | Entwurf | # ---- Namen der Hauptgassen und Plätze der Neustadt (Entwurf): Wege durch das Gassennetz zwischen festen Punkten ---- |
-|  | 5006 | Entwurf | # ---- Güterbahnhof Gartenfeld (Entwurf): östlich der Hauptstrecke, südlich des Bahnhofs; Anschluss Gewerbe an der Bahn und Heizkraftwerk ---- |
-|  | 5104 | Entwurf | # Bootsweg (Entwurf): von der Altwiek über die Wohnstraßen nach Westen, dann als Feldweg 4 m über die Felder an die Firwater, wo die Bucht der Fischer gewesen s |
-|  | 5230 | Entwurf | # NKTW-Gebäude des Rettungsdienstes am Ortsrand von Glenhaven und Candlewick, je ca. 14 x 12 m (Entwurf) |
-|  | 5235 | Entwurf | # Luftrettungsstation der DRF am Westrand von Nordwest, nördlich des Kanals, ca. 80 x 60 m (Entwurf) |
-|  | 5311 | Entwurf | # Benannte Orte der Geschichte (Geschichtsbuch, Anhang „Benannte Orte“) (Entwurf) |
-|  | 5319 | Entwurf | # ---- Straßennamen Glenhaven (Entwurf): zuletzt gezeichnet, über den Häusern; Quergassen von West nach Ost, senkrecht ---- |
-|  | 5331 | Entwurf | # ---- Straßennamen Neelville (Entwurf): zuletzt gezeichnet, über den Häusern ---- |
-|  | 5350 | Entwurf | # ---- Straßennamen Candlewick (Entwurf) ---- |
-|  | 5358 | Entwurf | # Wohnstraßen: Namen (Entwurf), Ketten aus geraden Fortsetzungen, Anker = Mitte des längsten Stücks |
-|  | 5422 | Entwurf | # ---- Hausnummern (Entwurf): festgeschrieben nach der Bestätigung der Adressen, wechselseitig, an Plätzen fortlaufend ---- |
-|  | 5425 | Entwurf | # Geändert 24.12.2026 (Entwurf): Thibodeaustraße in Gartenfeld (Querstraße Bahnhofsplatz–Herluinstraße, nur Nordseite bebaut) vom Bahnhofsplatz aus neu gezählt, |
-|  | 5426 | Entwurf | # Geändert 24.12.2026 (Entwurf): Haus 13098,12296 am Eannaplatz 12 -> 5 (Dorfladen Eannaplatz 5; im Straßenregister vorher Kiebitzweg 12) |
-|  | 5473 | Entwurf | # ---- ST-64 Trainingszentrum Firbrook Athletic, Eisenbahnerweg 1 (Entwurf) ---- |
-|  | 5548 | Entwurf | # Hütte von Steven Krapp: genau 10 x 10 m an der Passstraße West, im Bergwald, ohne Beschriftung (Entwurf) |
+**54 Entwürfe, 0 offene Punkte in 4 Dateien.**
 
 ## Erzählgrundlagen/Chronik_Firbrook.md (35)
 
@@ -159,16 +80,4 @@ dokumentart: arbeit
 |---|---|---|---|
 | Einsatzchronik Firbrook | 22 | Entwurf | / Mo 21.12.2026 / 0:31 / B 1 Mülltonne / Eannaplatz / TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg / HLF an der Einsatzstelle 0:41, Mülltonne mit einem C- |
 | Einsatzchronik Firbrook | 23 | Entwurf | / Mo 21.12.2026 / 10:38 / B BMA / Haus am Eannaplatz, Feldrainweg 27a / HLF 20 (1/46-1), TLF 20/40 (1/24-1), DLK (1/34-1), KdoW C-Dienst (1/10-2); B-Dienst (1/1 |
-
-## Bände/Organisationsband_Feuerwehr.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1862 · Gründung nach dem Brand | 37 | offen | Bis 1862 löscht die Stadt mit einer Pflichtfeuerwehr: Jeder Hausbesitzer stellt Eimer und Mann, geführt vom Rat. Im Frühjahr 1862 brennt ein Speicher am Mühlkan |
-
-## Bände/Viertelband_Gartenfeld.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Adressen | 436 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
 

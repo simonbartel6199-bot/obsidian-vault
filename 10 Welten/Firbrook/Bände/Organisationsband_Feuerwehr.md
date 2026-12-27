@@ -34,7 +34,7 @@ dokumentart: kanon
 
 ### 1862 · Gründung nach dem Brand
 
-Bis 1862 löscht die Stadt mit einer Pflichtfeuerwehr: Jeder Hausbesitzer stellt Eimer und Mann, geführt vom Rat. Im Frühjahr 1862 brennt ein Speicher am Mühlkanal im Westen; die Pflichtfeuerwehr kommt zu spät und schlecht geordnet, das Feuer greift über, drei Häuser brennen nieder. Noch im selben Jahr gründen Bürger und Mitglieder des Turnvereins die **Freiwillige Feuerwehr** mit Steigerabteilung und Spritzenabteilung. Gründer und erster Kommandant ist der Turnwart **Gavin MacKinlay** (Geschichtsbuch, Kapitel 13) *(Gründungsdatum offen)*.
+Bis 1862 löscht die Stadt mit einer Pflichtfeuerwehr: Jeder Hausbesitzer stellt Eimer und Mann, geführt vom Rat. Im Frühjahr 1862 brennt ein Speicher am Mühlkanal im Westen; die Pflichtfeuerwehr kommt zu spät und schlecht geordnet, das Feuer greift über, drei Häuser brennen nieder. Noch im selben Jahr gründen Bürger und Mitglieder des Turnvereins die **Freiwillige Feuerwehr** mit Steigerabteilung und Spritzenabteilung. Gründer und erster Kommandant ist der Turnwart **Gavin MacKinlay** (Geschichtsbuch, Kapitel 13).
 
 **Was das bedeutet:** Die Wehr ist von Anfang an ein Bürgerverein mit Turnerwurzeln — ehrenamtlich, stolz auf Ordnung und Übung. Daher kommt die rein ehrenamtliche Form, die sie bis heute behält.
 

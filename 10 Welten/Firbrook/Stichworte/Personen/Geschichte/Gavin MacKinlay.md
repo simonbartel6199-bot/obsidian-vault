@@ -21,7 +21,7 @@ Noch im selben Jahr gründet der Turnwart Gavin MacKinlay mit Bürgern und den M
 - Gavin MacKinlay, der Gründer der Feuerwehr, fordert vor dem Rat eine Leitung mit Hochbehälter.
 - 1864 · Das Spritzenhaus: Zwei Jahre nach dem Speicherbrand baut die neue Feuerwehr unter Gavin MacKinlay nahe dem Brandort ihre erste Wache, ein Steincottage wie die Häuser ringsum, mit zwei Toren und einer Glocke im Dachreiter.
 - Noch im selben Jahr gründet der Turnwart Gavin MacKinlay mit Bürgern und den Männern des Turnvereins die Freiwillige Feuerwehr, mit einer Steiger- und einer Spritzenabteilung.
-- Gründer und erster Kommandant ist der Turnwart Gavin MacKinlay (Geschichtsbuch, Kapitel 13) *(Gründungsdatum offen)*.
+- Gründer und erster Kommandant ist der Turnwart Gavin MacKinlay (Geschichtsbuch, Kapitel 13).
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke]]
