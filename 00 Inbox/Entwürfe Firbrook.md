@@ -3,9 +3,9 @@ dokumentart: arbeit
 ---
 # Entwürfe Firbrook
 
-*Erzeugt am 2026-12-26 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**130 Entwürfe, 10 offene Punkte in 13 Dateien.**
+**134 Entwürfe, 10 offene Punkte in 13 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -145,6 +145,16 @@ dokumentart: arbeit
 | Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Mo 21.12.2026 / 22:24 / Simon Bartel / Esme Bartel / Chat / „mütze war in der tasche 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 | Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Mo 21.12.2026 / 22:24 / Esme Bartel / Simon Bartel / Chat / zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 
+## Erzählgrundlagen/Running_Gags_Firbrook.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 6 · Der einzelne Handschuh | 66 | Entwurf | **Formel.** Jede Woche steht ein einzelner Handschuh bei den Fundsachen im Herald, und jeden Vormittag nennt auch Antenne Firwater einen. Nie sind es zwei. *(En |
+| 7 · Das Sofa *(Entwurf)* | 70 | Entwurf | ## 7 · Das Sofa *(Entwurf)* |
+| 8 · Das Tagesgericht *(Entwurf)* | 78 | Entwurf | ## 8 · Das Tagesgericht *(Entwurf)* |
+| 9 · Der Burgerladen *(Entwurf)* | 95 | Entwurf | ## 9 · Der Burgerladen *(Entwurf)* |
+| 10 · Derselbe Walzer *(Entwurf)* | 103 | Entwurf | ## 10 · Derselbe Walzer *(Entwurf)* |
+
 ## Erzählgrundlagen/Wetterchronik_Firbrook.md (4)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -205,10 +215,4 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Privates Netz Firbrook | 12 | offen | **Es regelt nicht:** die einzelne Figur ([[Vollprofile/Vollprofile]]), die Verbindungen der acht zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfe |
-
-## Erzählgrundlagen/Running_Gags_Firbrook.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Regeln *(Entwurf)* | 15 | Entwurf | ## 1 · Regeln *(Entwurf)* |
 
