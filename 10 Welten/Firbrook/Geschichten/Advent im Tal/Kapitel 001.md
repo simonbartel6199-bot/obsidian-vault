@@ -9,6 +9,8 @@ pov:
 besetzung:
   - FB-P-00849 Simon Bartel
   - FB-P-00506 Ilan Cohen
+  - FB-P-00322 Céline Marchand
+  - FB-P-00876 Svea Johansson-Berg
 kleidung: "Simon: Einsatzkleidung"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -98,3 +100,62 @@ Dann biegen sie ab, und zwischen den bunten Giebeln steht der Rauch, dunkel und 
 Simon zieht die Handschuhe an. „Vorgezogen.“
 
 *12:33 Uhr.*
+
+---
+
+*Rosenstraße · 12:33 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Simon: 17 Uhr Glühweinstand*
+
+Ilan stellt die Drehleiter schräg vor das Haus, ein Stück neben das Fenster, aus dem es brennt. Der Platz ist frei wie versprochen. Die Stützen fahren aus, eine davon mitten in einen Schneehaufen, den Ilan erst mit der Schaufel und dann mit einem Wort bearbeitet, das er in der Schule nicht benutzt.
+
+Céline kommt ihnen in der Einsatzleiterweste entgegen und zeigt nach oben. „Die Schwelle über dem Fenster ist schon schwarz. Dahinter liegt das Kinderzimmer.“
+
+„Leer?“, fragt Simon.
+
+„Leer. Die stehen alle drüben.“
+
+Drüben, in der offenen Tür gegenüber, stehen eine Frau und zwei Kinder unter einer einzigen Decke. Daneben ein Mann in Socken, der den Stern von der Baumspitze in der Hand hält und nicht zu wissen scheint, wie er dahin gekommen ist.
+
+Simon setzt die Maske auf. Mit der Maskenbrille bekommt die Welt wieder Kanten. Helm, Handschuhe, dann schraubt Ilan ihm den Lungenautomaten an, zieht einmal an jedem Gurt und klopft ihm auf die Schulter. Zeit und Druck gibt er an den ELW durch. Der erste Atemzug zischt.
+
+„Links sitzt“, sagt Ilan.
+
+„Hör ich“, sagt Simon durch die Maske.
+
+Er steigt in den Korb und hakt sich ein. Dann wird die Rosenstraße kleiner, die Schneehaufen, das TLF, von dem Svea die B-Leitung herüberzieht, die Lichterkette am Nachbarhaus, die unbeirrt weiterblinkt. Die Hitze kommt von der Seite, erst wie ein offener Backofen, dann wie zwei.
+
+„Noch einen Meter nach rechts“, sagt er in die Sprechanlage. „Und nicht höher.“
+
+„Einen Meter“, kommt es von unten zurück. „Sag halt.“
+
+„Halt.“
+
+Er stellt sich breit hin und nimmt das Rohr fest unter den Arm.
+
+„Zweites C-Rohr Wasser marsch!“
+
+Der Schlauch wird hart. Simon setzt den Strahl über dem Fenster an, breit und weich, und lässt ihn am Fachwerk hinauf bis zur Traufe wandern und wieder zurück. Es zischt, es dampft, das Wasser läuft in schwarzen Bahnen über das Hellgrün. Durch das Fenster sieht er nur Orange, und irgendwo dahinter arbeitet der Angriffstrupp. Er hält das Rohr eine Handbreit höher, als er müsste.
+
+*(Bleibt schön unten.)*
+
+> *Einsatzleitung von Angriffstrupp HLF — kommen.*
+>
+> *Hier Einsatzleitung.*
+>
+> *Wir sind an der Wohnzimmertür, erstes Rohr ist dran. Wird schon dunkler.*
+>
+> *Verstanden. Die Drehleiter hält euch oben die Fassade kalt — kommen.*
+>
+> *Ende.*
+
+Es wird wirklich dunkler. Das Orange fällt in sich zusammen, erst links, dann ganz, und was jetzt aus dem Fenster kommt, ist kein schwarzer Rauch mehr, sondern Dampf, dick und weiß wie aus einer Waschküche. Simon lässt das Wasser noch einen Moment laufen und beobachtet die Traufe. Kein Qualm unter den Ziegeln, kein Glimmen in den Fugen.
+
+„Oben sieht es gut aus“, sagt er. „Ich bleib noch dran, bis das jemand von innen bestätigt.“
+
+„Bleib, so lang du willst.“ In der Sprechanlage knirscht es. „Hier unten friert gerade die Straße zu. Ich brauch einen, der Splitt streut.“
+
+Simon sieht hinunter. Der Mann in Socken hat jetzt Gummistiefel an, rosa, zu klein, und einen Eimer in der Hand.
+
+„Du hast schon einen.“
+
+*12:43 Uhr.*

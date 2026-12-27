@@ -21,7 +21,7 @@ Was die Geschichte über das Wetter erzählt, steht hier und gilt; die Tage dana
 
 | Datum | Uhrzeit | Ort | Was feststeht | Kapitel |
 |---|---|---|---|---|
-| Di 22.12.2026 | 12:30 | Aubry-Ring | klar; Schneehöhe 89 cm | Advent im Tal, Kapitel 1 *(Entwurf)* |
+| Di 22.12.2026 | 12:30 | Aubry-Ring | klar; Schneehöhe 89 cm | Advent im Tal, Kapitel 1 |
 
 <!-- ab hier erzeugt von Werkzeuge/wetter.py -->
 
