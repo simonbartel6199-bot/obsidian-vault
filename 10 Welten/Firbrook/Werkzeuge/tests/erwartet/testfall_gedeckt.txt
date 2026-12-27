@@ -3,7 +3,7 @@ gedeckt | HLF 20 mit Besatzung 1/5 statt 1/8. ← 5 · Organisationen: HLF 20 (1
 gedeckt | Die Seitenschiffe der Kathedrale sind gotisch. ← 3 · Gestaltung: Seitenschiffe der Kathedrale innen hochgotisch
 gedeckt | Der Peugeot 9X8 fährt in der Serie. ← 5 · Organisationen: Peugeot TotalEnergies mit dem Peugeot 9X8 in der W
 gedeckt | Die Rüstung des Osbern steht im Festsaal. ← 4 · Bauwerke: Rüstung des Osbern: Plattenharnisch aus der Schlac
-gedeckt | Weg zu kurz für Simon Bartel: Mönchsufer 54 → Hauptwache (Advent im Tal, Kapitel 1, Strang 2) ← 8 · Geschichten: Simon Bartels Fahrt vom Mönchsufer 54 zur Hauptwac
+offen   | Weg zu kurz für Simon Bartel: Mönchsufer 54 → Hauptwache (Advent im Tal, Kapitel 1, Strang 2)
 offen   | Weg zu kurz: Hauptwache → Eannaplatz (Advent im Tal, Kapitel 1, Strang 4)
 offen   | Simon Bartel fährt Motorrad.
 offen   | Backstein an der Kathedrale.

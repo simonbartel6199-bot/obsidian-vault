@@ -99,7 +99,7 @@ ist, kommt ins Ausnahmenregister; dann fällt der Hinweis weg (Ausnahmen zu Name
 
 ## geschichten_ruhend.json (25.12.2026)
 
-Geschichten, die nicht mehr nachgezogen werden („Advent im Tal“). Ihre Befunde zum Erzählstand (Weg zu kurz, zwei Orte
+Geschichten, die nicht mehr nachgezogen werden (derzeit keine; die am 27.12.2026 neu begonnene „Advent im Tal“ läuft). Ihre Befunde zum Erzählstand (Weg zu kurz, zwei Orte
 zugleich, Chronik und Strang) zeigt `weltdb.py pruefen` nicht mehr; gelesen werden sie weiter, die Testfälle bleiben.
 
 ## werwo.py (25.12.2026)

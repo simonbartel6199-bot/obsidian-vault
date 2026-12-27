@@ -176,3 +176,5 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
 - [[Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel#IV · Beruf]]
   - [[Vollprofil_Simon_Bartel#V · Herkunft und Familie]]
+- [[Wetterchronik_Firbrook]]
+  - [[Wetterchronik_Firbrook#Aus der Geschichte]]
