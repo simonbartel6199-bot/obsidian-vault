@@ -3,7 +3,7 @@ dokumentart: register
 ---
 # Chronik Firbrook
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Startpunkt und Werte der Welt: [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]] · was die Figuren wissen können: [[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]*
 
@@ -25,5 +25,7 @@ dokumentart: register
 |---|---|---|---|---|---|---|
 | Di 22.12.2026 | 12:30 | Simon | B 3 Wohnzimmerbrand durch einen Weihnachtsbaum in der Rosenstraße, alarmiert um 12:23: Simon fährt als Fahrzeugführer mit Ilan als Maschinist auf der DLK (1/34-1) an und rüstet sich mit Atemschutz aus; alle Bewohner sind draußen, das HLF geht mit dem ersten C-Rohr vor, die DLK soll mit einem C-Rohr aus dem Korb die Fassade bis zur Traufe kühlen | Simon Bartel, Ilan Cohen | Organisationsband Feuerwehr | Advent im Tal, Kapitel 1 |
 | Di 22.12.2026 | 12:30 | Simon | Simon war beim Alarm in der Mittagspause in Kirchacker Geschenkpapier kaufen; Geschenke hat er noch keine. Ilan kam vom letzten Schultag an der Grundschule Kirchacker | Simon Bartel, Ilan Cohen |  | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 12:33 | Simon | Rosenstraße: Céline Marchand leitet den Einsatz; Simon kühlt unter Atemschutz aus dem Korb der DLK mit dem zweiten C-Rohr die Fassade unter dem leeren Kinderzimmer, Ilan bedient die Leiter, Svea legt die B-Leitung vom TLF; gegen 12:43 keine Flammen mehr, Fassade und Traufe unversehrt bis auf die geschwärzte Schwelle *(Entwurf)* | Simon Bartel, Ilan Cohen, Céline Marchand, Svea Johansson-Berg | Organisationsband Feuerwehr | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 12:33 | Simon | Die Bewohner, eine Frau, ein Mann und zwei Kinder, stehen unverletzt bei den Nachbarn gegenüber; der Mann hat den Stern von der Baumspitze gerettet und streut in rosa Gummistiefeln Splitt *(Entwurf)* | Simon Bartel, Ilan Cohen, Céline Marchand | | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:33 | Simon | Rosenstraße: Céline Marchand leitet den Einsatz; Simon kühlt unter Atemschutz aus dem Korb der DLK mit dem zweiten C-Rohr die Fassade unter dem leeren Kinderzimmer, Ilan bedient die Leiter, Svea legt die B-Leitung vom TLF; gegen 12:43 keine Flammen mehr, Fassade und Traufe unversehrt bis auf die geschwärzte Schwelle | Simon Bartel, Ilan Cohen, Céline Marchand, Svea Johansson-Berg | Organisationsband Feuerwehr | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:33 | Simon | Die Bewohner, eine Frau, ein Mann und zwei Kinder, stehen unverletzt bei den Nachbarn gegenüber; der Mann hat den Stern von der Baumspitze gerettet und streut in rosa Gummistiefeln Splitt | Simon Bartel, Ilan Cohen, Céline Marchand | | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:43 | Senara | Senara steht mit dem RS 5 und vier Kartons Stabkerzen vom Güterbahnhof im Stau im Kohlrabiweg, übt gutturalen Gesang und nimmt sich auf; eine alte Dame mit Dackel hört es und rät zu Salbei mit Honig *(Entwurf)* | Senara O'Halloran |  | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:50 | Senara | Senara sieht über den Dächern einen Feuerwehrmann mit Maske im Korb der Drehleiter; er erinnert sie an jemanden, sie kommt nicht darauf, an wen *(Entwurf)* | Senara O'Halloran |  | Advent im Tal, Kapitel 1 |

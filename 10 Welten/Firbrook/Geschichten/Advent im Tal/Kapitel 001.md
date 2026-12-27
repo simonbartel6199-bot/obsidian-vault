@@ -11,7 +11,8 @@ besetzung:
   - FB-P-00506 Ilan Cohen
   - FB-P-00322 Céline Marchand
   - FB-P-00876 Svea Johansson-Berg
-kleidung: "Simon: Einsatzkleidung"
+  - FB-P-01585 Senara O'Halloran
+kleidung: "Simon: Einsatzkleidung · Senara: Bikerjacke"
 status: entwurf
 tags: [geschichte, kapitel]
 dokumentart: kanon
@@ -159,3 +160,53 @@ Simon sieht hinunter. Der Mann in Socken hat jetzt Gummistiefel an, rosa, zu kle
 „Du hast schon einen.“
 
 *12:43 Uhr.*
+
+---
+
+*Kohlrabiweg · 12:43 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Senara: 13 Uhr Service im Saal*
+
+„Bruuuder“, sagt Senara zur Windschutzscheibe.
+
+Der Aubry-Ring stand, also ist sie durchs Wohngebiet gefahren. Die Idee hatten zwölf andere auch. Jetzt steht der RS 5 im Kohlrabiweg zwischen einem Lieferwagen und einer Familie mit Dachbox, links Schnee, rechts Schnee, und auf dem Rücksitz liegen vier Kartons Stabkerzen vom Güterbahnhof. Um eins ist Aufbau im Kurhaus. Die Familienkutsche hat eine Menge PS und braucht gerade keins davon.
+
+Sie stellt den Motor ab. Über den Häusern zieht etwas Graues hoch, und einmal quäkt irgendwo ein Funkgerät. Eine Straße weiter, mehr kann es nicht sein.
+
+Vorn rührt sich nichts. Im Rückspiegel wird gestritten, vermutlich über die Dachbox. Niemand sieht her.
+
+Senara legt das Handy auf den Schoß, startet die Aufnahme und macht Shadow Of Intent lauter. Sie atmet tief in den Bauch, bis die Bikerjacke spannt. Die erste Zeile singt sie hell und sauber, so würde sie sie am Donnerstag auch im Sopran abliefern. Dann lässt sie die Stimme fallen, eine Etage, noch eine, bis im Türfach die Münzen summen.
+
+Es ist gut. Es ist sogar ziemlich gut. Sie hält den Ton, bis die Luft alle ist, und grinst das Lenkrad an.
+
+Neben ihrem Fenster steht ein Dackel. Am anderen Ende der Leine steht eine alte Dame im Lodenmantel.
+
+Senara lässt die Scheibe herunter. „Husten“, sagt sie mit ihrem schönsten Ballsaallächeln.
+
+„Salbei“, sagt die Dame. „Mit Honig. Und nicht so viel schreien, Kind.“ Der Dackel sieht aus, als hätte es ihm gefallen. Dann gehen die beiden weiter, am ganzen Stau vorbei, und sind schneller als alle.
+
+Das Handy brummt.
+
+> **Justin** · 12:47
+> Wo bist du? Um diese Zeit fährt man besser über den Aubry-Ring, nicht durch das Wohngebiet.
+
+Sie liest es zweimal. Beim zweiten Mal wird es nicht besser.
+
+> **Senara** · 12:47
+> brennt
+
+> **Justin** · 12:48
+> Was brennt? Soll ich jemanden anrufen?
+
+Darauf fällt ihr einiges ein. Sie dreht das Handy um und legt es auf den Beifahrersitz.
+
+Als sie wieder hochsieht, hat sich der Dampf ein Stück verzogen. Zwischen zwei Giebeln steht der Korb der Drehleiter in der Sonne, hoch über den Dächern, und darin einer in Rot, mit Maske und Helm, das Rohr unterm Arm. Er spritzt nicht mehr. Er steht nur da und schaut, und zwar nicht dahin, wo es gebrannt hat, sondern ein Stück darüber. Einmal die Traufe entlang, einmal zurück. Als hätte er alle Zeit der Welt und würde trotzdem jeden Ziegel einzeln fragen.
+
+*(An wen erinnert der mich?)*
+
+Sie kommt nicht drauf. Mit dem Daumen streicht sie über den Ärmel, da, wo darunter das Datum steht. Aus dem Lager 9 jedenfalls nicht, da hält keiner so still.
+
+Hinter ihr hupt die Dachbox. Der Lieferwagen ist zehn Meter weiter.
+
+„Ja, ja“, sagt Senara, lässt den Motor an und hebt im Losfahren kurz zwei Finger vom Lenkrad, in Richtung Drehleiter. Es sieht ja keiner.
+
+*12:51 Uhr.*
