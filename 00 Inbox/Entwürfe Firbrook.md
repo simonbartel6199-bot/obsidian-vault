@@ -5,30 +5,22 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**15 Entwürfe, 0 offene Punkte in 2 Dateien.**
+**7 Entwürfe, 0 offene Punkte in 2 Dateien.**
 
-## Erzählgrundlagen/Nachrichtenprotokoll_Firbrook.md (12)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Nachrichtenprotokoll Firbrook | 23 | Entwurf | / Di 22.12.2026 / 13:49 / Esme Bartel / Simon Bartel / Chat / „bist du am ring“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 24 | Entwurf | / Di 22.12.2026 / 13:49 / Esme Bartel / Simon Bartel / Chat / „sag dass du am ring bist“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 25 | Entwurf | / Di 22.12.2026 / 13:50 / Esme Bartel / Simon Bartel / Chat / „🙄“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 26 | Entwurf | / Di 22.12.2026 / 13:51 / Simon Bartel / Esme Bartel / Chat / „war am ring“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 27 | Entwurf | / Di 22.12.2026 / 13:51 / Esme Bartel / Simon Bartel / Chat / „DOC“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 28 | Entwurf | / Di 22.12.2026 / 13:52 / Simon Bartel / Esme Bartel / Chat / „kein arzt“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 29 | Entwurf | / Di 22.12.2026 / 13:52 / Simon Bartel / Esme Bartel / Chat / „war nur draußen am haus. alle gesund, ich auch 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 30 | Entwurf | / Di 22.12.2026 / 13:53 / Esme Bartel / Simon Bartel / Chat / „HAST DU WAS GEGESSEN“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Di 22.12.2026 / 13:54 / Simon Bartel / Esme Bartel / Chat / „croissant“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Di 22.12.2026 / 13:54 / Esme Bartel / Simon Bartel / Chat / „du kaufst dir keine croissants“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 33 | Entwurf | / Di 22.12.2026 / 13:54 / Esme Bartel / Simon Bartel / Chat / „VON WEM“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 34 | Entwurf | / Di 22.12.2026 / 13:55 / Simon Bartel / Esme Bartel / Chat / Sticker: Waschbär, der langsam rückwärts aus dem Bild geht *(Entwurf)* / Advent im Tal, Kapitel 1  |
-
-## Erzählgrundlagen/Chronik_Firbrook.md (3)
+## Erzählgrundlagen/Nachrichtenprotokoll_Firbrook.md (5)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Chronik Firbrook | 40 | Entwurf | / Di 22.12.2026 / 13:41 / Esme / Esme bindet im Laden einer Kundin einen Strauß mit viel Ilex für deren Exmann, der mit dem Knie im Krankenhaus liegt *(Entwurf) |
-| Chronik Firbrook | 41 | Entwurf | / Di 22.12.2026 / 13:49 / Esme / Esme hört auf Antenne Firwater vom Zimmerbrand in der Rosenstraße und erfährt von Simon, dass er dabei war und gesund ist *(Ent |
-| Chronik Firbrook | 42 | Entwurf | / Di 22.12.2026 / 13:54 / Esme / Esme erfährt, dass Simon ein Croissant geschenkt bekommen hat, aber nicht, von wem; Kira tippt auf eine Bäckerin *(Entwurf)* /  |
+| Nachrichtenprotokoll Firbrook | 35 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan Gallant / Simon Bartel / Chat / „ICH HAB EINEN SONG FÜR MORGEN!!! 🤘🎄“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
+| Nachrichtenprotokoll Firbrook | 36 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan Gallant / Simon Bartel / Chat / „er is SO schlimm!!!“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
+| Nachrichtenprotokoll Firbrook | 37 | Entwurf | / Di 22.12.2026 / 14:43 / Simon Bartel / Tristan Gallant / Chat / „wie schlimm“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
+| Nachrichtenprotokoll Firbrook | 38 | Entwurf | / Di 22.12.2026 / 14:43 / Tristan Gallant / Simon Bartel / Chat / „LAST CHRISTMAS!!! auf 200!!! 🔥“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
+| Nachrichtenprotokoll Firbrook | 39 | Entwurf | / Di 22.12.2026 / 14:44 / Simon Bartel / Tristan Gallant / Chat / „zu langsam“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
+
+## Erzählgrundlagen/Chronik_Firbrook.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Chronik Firbrook | 43 | Entwurf | / Di 22.12.2026 / 13:57 / Tristan / Tristan findet im Homeoffice einen Fehler in einem Bestellformular: Ein Kunde bekam 400 statt 4 Christbaumständer, weil das  |
+| Chronik Firbrook | 44 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan / Tristan schlägt Simon für die Musik am Mittwochabend „Last Christmas“ als Metal-Cover mit 200 Schlägen vor; Simon findet das |
 
