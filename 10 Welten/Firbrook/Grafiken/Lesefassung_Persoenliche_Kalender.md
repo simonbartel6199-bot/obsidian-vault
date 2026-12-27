@@ -5,22 +5,6 @@ dokumentart: abgeleitet
 
 Automatisch erzeugt aus `Erzählgrundlagen/Persoenliche_Terminkalender.md` von `Werkzeuge/Grafiken/persoenliche_kalender.py`. Kein Kanon; maßgeblich sind die persönlichen Terminkalender. Überschneidungen sind zulässig, die Geschichte entscheidet.
 
-**Veraltet:** Wochenrhythmus, Rennwochenenden, Monate und Begegnungen in den Grafiken beruhen auf einem älteren Stand. Abweichungen:
-
-- neu: Cilian MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird; meistens dab
-- neu: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag ab 4 Uhr Backstube für Café und Kaffeewagen, 7 bis 18 Uhr Kaffeewagen, beim Zwölfst
-- neu: Rhiannon MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr; meistens dabei, nicht immer: wenn auf dem Hof etwa
-- neu: Simon Bartel: 1. Donnerstag im Monat, 19:30 bis 21:30 Uhr — Probe der Band, am Schlagzeug · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemein
-- neu: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
-- neu: Simon Bartel: Sonntag 9:30 Uhr — Durchlauf der Lieder des Gottesdienstes mit der Band · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde ·
-- neu: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer am 2. Mittwoch im Monat und vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelb
-- entfallen: Cilian MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand aufbauen, Waage und Kasse, Verkauf bis es ruhiger wird · Hauptplatz,
-- entfallen: Esme Bartel: Samstag, 15:30 bis 17 Uhr — Vorbereitung des Kindergottesdienstes · Esmes Gaube, Zunftgasse 14 · *formelbasiert* · mit Maïka Robin
-- entfallen: Justine Charbonneau: Rennwochenenden, Juni bis September, Samstag und Sonntag 7 bis 18 Uhr, beim Zwölfstundenrennen die Nacht hindurch — Kaffeewagen im Fahrerlag
-- entfallen: Rhiannon MacPherson: Mittwoch und Samstag, 5 bis 13 Uhr — Wochenmarkt: um 5 Uhr laden, Stand von 7 bis 13 Uhr · Hauptplatz, rund um Grahams Brunnen · Stadt, Amt 
-- entfallen: Simon Bartel: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Tristan Gallan
-- entfallen: Tristan Gallant: Mittwoch, 19:30 bis 22:30 Uhr, außer vom 24. bis 26.12. — Probe, Metal-Cover · Schuppen am Mönchsufer · *formelbasiert* · mit Simon Bartel ·
-
 ## Simon Bartel
 
 Laufend:
