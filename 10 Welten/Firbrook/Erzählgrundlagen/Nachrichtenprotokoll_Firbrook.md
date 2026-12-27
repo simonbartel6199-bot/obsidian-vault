@@ -17,6 +17,6 @@ dokumentart: register
 
 | Datum | Uhrzeit | Absender | Empfänger | Weg | Inhalt | Kapitel |
 |---|---|---|---|---|---|---|
-| Di 22.12.2026 | 12:47 | Justin Bannerman | Senara O'Halloran | Chat | „Wo bist du? Um diese Zeit fährt man besser über den Aubry-Ring, nicht durch das Wohngebiet.“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 12:47 | Senara O'Halloran | Justin Bannerman | Chat | „brennt“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 12:48 | Justin Bannerman | Senara O'Halloran | Chat | „Was brennt? Soll ich jemanden anrufen?“ (unbeantwortet) *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:47 | Justin Bannerman | Senara O'Halloran | Chat | „Wo bist du? Um diese Zeit fährt man besser über den Aubry-Ring, nicht durch das Wohngebiet.“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:47 | Senara O'Halloran | Justin Bannerman | Chat | „brennt“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 12:48 | Justin Bannerman | Senara O'Halloran | Chat | „Was brennt? Soll ich jemanden anrufen?“ (unbeantwortet) | Advent im Tal, Kapitel 1 |

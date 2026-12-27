@@ -210,3 +210,72 @@ Hinter ihr hupt die Dachbox. Der Lieferwagen ist zehn Meter weiter.
 „Ja, ja“, sagt Senara, lässt den Motor an und hebt im Losfahren kurz zwei Finger vom Lenkrad, in Richtung Drehleiter. Es sieht ja keiner.
 
 *12:51 Uhr.*
+
+---
+
+*Rosenstraße · 12:51 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Simon: 17 Uhr Glühweinstand*
+
+Von oben sieht der Stau im Kohlrabiweg aus wie eine Lichterkette, bei der eine Birne klemmt. Dann löst er sich. Ein roter Audi rollt an, und hinter der Scheibe geht kurz eine Hand hoch.
+
+Simon sieht sich um. Außer ihm ist hier oben niemand. Er hebt zwei Finger vom Rohr, vorsichtshalber.
+
+> *Einsatzleitung von Angriffstrupp HLF — kommen.*
+>
+> *Hier Einsatzleitung.*
+>
+> *Feuer aus. Decke ist offen, darüber ist alles kalt. Das Kinderzimmer riecht wie ein Schinken, sonst fehlt ihm nichts.*
+>
+> *Verstanden, Feuer aus, Kinderzimmer unversehrt — kommen.*
+>
+> *Ende.*
+
+„Hast du gehört?“, fragt Ilan in der Sprechanlage.
+
+„Schinken.“
+
+„Dann hol ich dich runter.“
+
+Unten schraubt Ilan ihm den Lungenautomaten ab, und die kalte Luft schmeckt nach nassem Holz und ein bisschen nach Tanne. Simon zieht die Maske vom Gesicht, und die Rosenstraße wird wieder Farbe. Bis er die Ray-Ban gefunden hat, hält ihm jemand einen Becher hin. Tee, sehr süß. Der Jemand hat rosa Gummistiefel.
+
+„Die gehören der Nachbarin“, sagt der Mann.
+
+„Stehen Ihnen.“
+
+Der Mann sieht an sich hinunter und dann zu seinem Haus hinüber. Das Fenster ist ein schwarzes Loch, darüber glänzt die nasse Fassade, als hätte sie jemand frisch gestrichen. Den Stern hat er immer noch, er steckt jetzt in der Brusttasche. „Ich war nur in der Küche. Zwei Minuten.“
+
+„Mehr braucht so ein Baum nicht“, sagt Simon. „Aber es sind alle draußen. Das war der schwierige Teil.“
+
+Der Mann nickt ein paarmal. Es sieht aus, als müsste er den Satz erst irgendwo hinstellen.
+
+„Heute Nacht schlafen wir hier drüben. Sie hat oben zwei Zimmer und hat gar nicht erst gefragt.“ Er zieht die Nase hoch. „Die Geschenke sind noch im Kofferraum. Wegen der Kinder, damit sie nichts finden. Da ist nichts dran. Nur das Papier lag im Wohnzimmer. Alles, was ich hatte.“ Er lacht, und man hört, dass er selbst nicht damit gerechnet hat. „Das ist das Blödeste, was man heute sagen kann, oder?“
+
+Simon trinkt einen Schluck Tee. Neben ihm hört Ilan auf, den Schlauch abzukuppeln.
+
+„Mögen die Kinder Rentiere?“, fragt Simon.
+
+„Was?“
+
+„Drei Rollen. Zwei mit Rentieren, eine mit Sternen. Liegt bei mir im Auto, an der Wache.“
+
+„Das kann ich doch nicht …“
+
+„Ich hab nichts zum Einpacken. Fragen Sie ihn.“
+
+„Er hat nichts zum Einpacken“, sagt Ilan.
+
+Über den Dächern schlägt es eins. Céline kommt aus dem Haus, klopft im Vorbeigehen mit dem Knöchel an den Türrahmen, horcht und scheint mit der Antwort zufrieden.
+
+> *Leitstelle von Florian Firbrook 1/10-2 — kommen.*
+>
+> *Hier Leitstelle.*
+>
+> *Feuer in der Rosenstraße ist aus, keine Verletzten, die Familie kommt bei den Nachbarn unter. Drehleiter rückt gleich ein, HLF und TLF bleiben zum Nachlöschen.*
+>
+> *Verstanden, Feuer aus, keine Verletzten, Drehleiter rückt ein. Schön — kommen.*
+>
+> *Ende.*
+
+„Zum Abmarsch fertig!“, ruft Simon, und Ilan, der als Einziger gemeint ist, sieht sich sehr gründlich nach den anderen um.
+
+*13:04 Uhr.*
