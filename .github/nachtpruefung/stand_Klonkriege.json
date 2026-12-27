@@ -1,7 +1,8 @@
 {
- "commit": "b99550c3f851329110ecbb3680ea2343804a70f3",
- "datum": "2026-12-26",
+ "commit": "00a061fc55e51697ba23b86eceaa17ecf86cb054",
+ "datum": "2026-12-27",
  "befunde": [
-  "8002cf0f5006"
+  "8002cf0f5006",
+  "e4588ff164d4"
  ]
 }
