@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**7 Entwürfe, 0 offene Punkte in 2 Dateien.**
+**8 Entwürfe, 0 offene Punkte in 3 Dateien.**
 
 ## Erzählgrundlagen/Nachrichtenprotokoll_Firbrook.md (5)
 
@@ -23,4 +23,10 @@ dokumentart: arbeit
 |---|---|---|---|
 | Chronik Firbrook | 43 | Entwurf | / Di 22.12.2026 / 13:57 / Tristan / Tristan findet im Homeoffice einen Fehler in einem Bestellformular: Ein Kunde bekam 400 statt 4 Christbaumständer, weil das  |
 | Chronik Firbrook | 44 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan / Tristan schlägt Simon für die Musik am Mittwochabend „Last Christmas“ als Metal-Cover mit 200 Schlägen vor; Simon findet das |
+
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Simon und Tristan | 233 | Entwurf | - **Je kitschiger, desto besser.** Im Schuppen am Mönchsufer werden Popsongs zu Metal-Covern, und je kitschiger das Original, desto besser; Weihnachtslieder in  |
 
