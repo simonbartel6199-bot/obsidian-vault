@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-27 · `88df51b0` Firbrook: Burgerladen Royale mit Heledd Monaghan im Viertelband Gartenfeld (Entwurf); Running Gags alle bestätigt
+
+**Personen** (1)
+
+- **neu:** Heledd Monaghan (person) – Alter 37; Ämter Burgerladen Royale; Herluinstraße und Bahnhofsviertel; Ort Gartenfeld
+
 ## 2026-12-26 · `38bc1b91` Firbrook: Museen mit 24 Leuten, Kulturhaushalt 4 Mio. €; Fund der Woche als Running Gag (Entwurf)
 
 **Personen** (1)

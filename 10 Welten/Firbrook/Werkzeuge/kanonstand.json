@@ -25750,6 +25750,18 @@
 },
 "name": "Darach Feldmann"
 },
+"FB-P-01639": {
+"art": "person",
+"f": {
+"alter": "37",
+"ort": [
+"Gartenfeld"
+],
+"ort_art": "Viertel",
+"rolle": "Burgerladen Royale; Herluinstraße und Bahnhofsviertel"
+},
+"name": "Heledd Monaghan"
+},
 "FB-S-00001": {
 "art": "straße",
 "f": {

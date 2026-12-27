@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**137 Entwürfe, 10 offene Punkte in 13 Dateien.**
+**133 Entwürfe, 10 offene Punkte in 13 Dateien.**
 
 ## Plaene/Stadtplan_Skript.py (75)
 
@@ -145,18 +145,14 @@ dokumentart: arbeit
 | Nachrichtenprotokoll Firbrook | 31 | Entwurf | / Mo 21.12.2026 / 22:24 / Simon Bartel / Esme Bartel / Chat / „mütze war in der tasche 🙃“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 | Nachrichtenprotokoll Firbrook | 32 | Entwurf | / Mo 21.12.2026 / 22:24 / Esme Bartel / Simon Bartel / Chat / zwei Emojis: Mütze mit Bommel, hochgezogene Augenbraue *(Entwurf)* / Advent im Tal, Kapitel 1 / |
 
-## Erzählgrundlagen/Running_Gags_Firbrook.md (8)
+## Bände/Viertelband_Gartenfeld.md (4)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 31 · Am Morgen *(Entwurf)* | 302 | Entwurf | ## 31 · Am Morgen *(Entwurf)* |
-| 32 · Der Räumdienst *(Entwurf)* | 310 | Entwurf | ## 32 · Der Räumdienst *(Entwurf)* |
-| 33 · Eins, zwei, drei, vier, fünf *(Entwurf)* | 318 | Entwurf | ## 33 · Eins, zwei, drei, vier, fünf *(Entwurf)* |
-| 34 · Alles mit Firbrook drauf *(Entwurf)* | 326 | Entwurf | ## 34 · Alles mit Firbrook drauf *(Entwurf)* |
-| 35 · Beim Zahnarzt *(Entwurf)* | 344 | Entwurf | ## 35 · Beim Zahnarzt *(Entwurf)* |
-| 36 · Die blaue Zelle *(Entwurf)* | 352 | Entwurf | ## 36 · Die blaue Zelle *(Entwurf)* |
-| 37 · Der Engel *(Entwurf)* | 360 | Entwurf | ## 37 · Der Engel *(Entwurf)* |
-| 38 · Der Hund *(Entwurf)* | 368 | Entwurf | ## 38 · Der Hund *(Entwurf)* |
+| Herluinstraße und Bahnhofsviertel | 356 | Entwurf | - **Royale** *(Entwurf)*, Burgerladen in der De-la-Haye-Straße 11, zwischen dem Studio von Antenne Firwater und der Apotheke, wenige Schritte vom Lichtspielhaus |
+| Adressen | 428 | Entwurf | / Royale, Burgerladen / De-la-Haye-Straße 11 *(Entwurf)* / |
+| Adressen | 436 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
+| Die Treffpunkte | 517 | Entwurf | / **Royale** in der De-la-Haye-Straße *(Entwurf)* / Kinogäste, Schüler, die Leute vom Radio / mittags und nach der letzten Kinovorstellung / |
 
 ## Erzählgrundlagen/Wetterchronik_Firbrook.md (4)
 
@@ -189,6 +185,12 @@ dokumentart: arbeit
 | Einsatzchronik Firbrook | 22 | Entwurf | / Mo 21.12.2026 / 0:31 / B 1 Mülltonne / Eannaplatz / TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg / HLF an der Einsatzstelle 0:41, Mülltonne mit einem C- |
 | Einsatzchronik Firbrook | 23 | Entwurf | / Mo 21.12.2026 / 10:38 / B BMA / Haus am Eannaplatz, Feldrainweg 27a / HLF 20 (1/46-1), TLF 20/40 (1/24-1), DLK (1/34-1), KdoW C-Dienst (1/10-2); B-Dienst (1/1 |
 
+## Bände/Buch_der_Menschen_Firbrook.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Herluinstraße und Bahnhofsviertel | 314 | Entwurf | **Heledd Monaghan (37), Burgerladen Royale** — war zehn Jahre Landvermesserin und legt noch heute an jedes Brötchen das Maß an: elf Zentimeter, keinen Millimete |
+
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -200,12 +202,6 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Feste und Jahrestage | 541 | offen | / **Tag der offenen Tür der Polizeiinspektion** / *(Termin offen)* / Kapitel 8 / |
-
-## Bände/Viertelband_Gartenfeld.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Adressen | 434 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
 
 ## Bände/Vollprofil_Esme_Bartel.md (1)
 
