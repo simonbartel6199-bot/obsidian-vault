@@ -13,7 +13,10 @@ besetzung:
   - FB-P-00876 Svea Johansson-Berg
   - FB-P-01585 Senara O'Halloran
   - FB-P-01540 Justine Charbonneau
-kleidung: "Simon: Einsatzkleidung, ab 13:07 Wetterjacke der Feuerwehr · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen"
+  - FB-P-01551 Rhiannon MacPherson
+  - FB-P-01556 Cilian MacPherson
+  - FB-P-01553 Peadar MacPherson
+kleidung: "Simon: Einsatzkleidung, ab 13:07 Wetterjacke der Feuerwehr · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen · Rhiannon: Jeans-Latzhose"
 status: entwurf
 tags: [geschichte, kapitel]
 dokumentart: kanon
@@ -349,3 +352,80 @@ Sie läuft los und erwischt die hintere Tür gerade noch. Als die Bahn anfährt,
 An ihrem Ärmel ist Puderzucker. Das ist bei ihr nichts Besonderes. Sie klopft ihn trotzdem nicht ab.
 
 *13:14 Uhr.*
+
+---
+
+*MacPherson-Hof · 13:20 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Rhiannon: Mittwoch 5 Uhr Wochenmarkt · Cilian: Mittwoch 5 Uhr Wochenmarkt*
+
+„Cil!“
+
+Aus der Scheune kommt nichts. Rhiannon steht vor der Maschinenhalle, die Hände in der Latzhose, und sieht den Traktor an. Der Traktor sieht zurück. Hinter dem Grat ist die Sonne schon seit elf verschwunden, und auf der Winterweide stehen die Hochlandrinder in einer Reihe am Zaun, dem Fell nach ohne Eile, dem Blick nach schon.
+
+„Cil! Er macht nur noch klack!“
+
+Bran setzt sich neben sie in den Schnee und legt den Kopf schief.
+
+„CIL!“
+
+„Ich hab's gehört“, sagt Cilian. Er steht seit einer Weile hinter ihr und wischt sich die Finger an einem Lappen ab. „Ich hab's nur noch nicht repariert.“
+
+„Morgen kommt dat runter wie aus dem Eimer. Um fünf stehen wir auf dem Markt. Ich brauch heute noch acht Ballen draußen, und Peadar springt nich an.“
+
+„Das hab ich auch gehört“, sagt es vom Weidezaun.
+
+Der Großvater steht da wie jeden Tag um diese Zeit, die Mütze tief, beide Arme auf der obersten Latte.
+
+„Der Zweite, Opa!“, ruft Rhiannon.
+
+„Der Erste ist heute auch nicht gleich angesprungen. Hat aber keiner so ein Geschrei gemacht.“
+
+Cilian ist schon auf dem Trittbrett. Er dreht den Schlüssel, es macht klack, er nickt, als hätte ihm jemand eine Uhrzeit gesagt. „Batterie. Leer.“
+
+„Die is doch neu.“
+
+„Vom Oktober.“ Er sieht sich in der Kabine um, langsam, von links nach rechts. Licht aus, Rundumleuchte aus. Dann bleibt sein Blick irgendwo in der Mitte hängen. „Wer ist gestern Abend zuletzt gefahren?“
+
+„Ich. Wieso?“
+
+„Nur so.“
+
+Er holt den Defender. Rhiannon nutzt die Zeit, geht an den Zaun und entschuldigt sich. „Zehn Minuten, *a stór*. Ich weiß. Ich würd mich auch beschweren.“ Die vorderste Kuh schiebt ihr ein Horn unter den Arm und atmet ihr warm auf die Latzhose. Sie bekommt erzählt, dass morgen Schnee kommt, dass der Wirsing billiger wird und dass man sich auf Brüder verlassen kann, nur eben nicht beim ersten Mal.
+
+„Mit der redest du mehr als mit mir“, sagt Cilian und klemmt das zweite Kabel an.
+
+„Die antwortet auch.“
+
+„Dreh mal.“
+
+Sie steigt hinauf und dreht. Der Motor hustet, schüttelt sich, kommt. Und mit ihm kommt das Radio, auf der Lautstärke von gestern Abend: Heaven Shall Burn, mitten im Breakdown. Zwei Raben verlassen den First der Maschinenhalle. Die Kühe heben alle gleichzeitig den Kopf.
+
+Rhiannon schlägt auf den Knopf. Danach klingt der Hof sehr leise, trotz Diesel.
+
+„Dat war die ganze Nacht an?“, fragt sie.
+
+„Bis die Batterie nich mehr wollte.“ Cilian rollt das Kabel auf, ordentlich, Schlaufe für Schlaufe. Mit dem Fuß wippt er noch zwei Takte weiter, dann merkt er es und hört auf.
+
+*(Seit wann hört sie die?)*
+
+*(Hat der gerade mitgewippt?)*
+
+Keiner von beiden sagt etwas.
+
+„War so ein Sender“, sagt Rhiannon.
+
+„Guter Empfang hier draußen.“
+
+„Ja.“
+
+Vom Zaun kommt ein Husten, das keins ist. Peadar hat gestern Abend auch schon da gestanden. Er hat den Traktor über den Hofweg kommen sehen, und den roten Zopf dahinter, wie er hinter der Scheibe auf und ab flog. Er sieht erst sie an, dann ihn, und beschließt, dass das bis nach Weihnachten Zeit hat.
+
+„Acht Ballen“, sagt Cilian und schwingt sich auf den Notsitz. „Ich mach dir die Schnüre auf. Und wenn du den Motor ausmachst, sag vorher Bescheid.“
+
+„Wann is eigentlich der Café-Racer fertig?“
+
+„Bald.“
+
+Sie legt den Gang ein.
+
+*13:41 Uhr.*
