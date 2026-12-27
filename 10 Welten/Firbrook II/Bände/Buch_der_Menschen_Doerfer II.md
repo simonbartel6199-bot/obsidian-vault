@@ -288,7 +288,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 ## Candlewick
 
-*Median 49 Jahre · das Dorf derer, die zurückkamen; Holzhäuser mit Scheinfassade und Backsteinhäuser an der Main Street, Bergmannshäuser am Hang, darüber das alte Bergwerk*
+*Median 44 Jahre · das Dorf derer, die zurückkamen; Holzhäuser mit Scheinfassade und Backsteinhäuser an der Main Street, Bergmannshäuser am Hang, darüber das alte Bergwerk*
 
 ### Main Street
 
@@ -326,6 +326,8 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 
 **Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport** — Profi, für das Team 2026 nach Candlewick gezogen; fährt in der Firestone GT Series den McLaren mit der Startnummer 58 (Vereinsbuch Motorsport).
+
+**Taryn Poirier (29), Kfz-Mechatronikerin** — arbeitet in der Werkstatt von Morcant Griffin und fährt für Firglen Racing den Audi mit der Startnummer 87. Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt (Vereinsbuch Motorsport). *(Entwurf)*
 
 ### Hang
 
@@ -384,7 +386,7 @@ MacEachern führt den Verein, Galbraith hat mit ihr den Stollen geöffnet, Kinca
 
 ---
 
-**Verteilung Candlewick.** Dreizehn Benannte an der Main Street, vierzehn am Hang, drei am Bergwerk: 30, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 14 Frauen und 16 Männer. Alter von 8 bis 82, Median 47,5. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
+**Verteilung Candlewick.** Vierzehn Benannte an der Main Street, vierzehn am Hang, drei am Bergwerk: 31, darunter Ruth MacEachern aus dem Geschichtsbuch und die Inhaberinnen Tegan Hynes und Megan Sutherland aus Kapitel 4; 15 Frauen und 16 Männer. Alter von 8 bis 82, Median 44. **Scherznamen** an der Main Street und am Hang: Chris T. Stollen, Rainer Zufall. **Verwandtschaft:** keine festgehalten.
 
 ## Motorsport
 

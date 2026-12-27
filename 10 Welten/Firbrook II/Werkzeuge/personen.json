@@ -1683,6 +1683,22 @@
   "art": "prosa"
  },
  {
+  "name": "Taryn Poirier",
+  "alter": 29,
+  "rolle": "Kfz-Mechatronikerin",
+  "text": "arbeitet in der Werkstatt von Morcant Griffin und fährt für Firglen Racing den Audi mit der Startnummer 87. Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt (Vereinsbuch Motorsport). *(Entwurf)*",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Leise Verbindungen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Candlewick",
+   "Main Street",
+   "Leise Verbindungen"
+  ],
+  "zeile": 330,
+  "art": "prosa"
+ },
+ {
   "name": "Rainer Zufall",
   "alter": 55,
   "rolle": "Ranger im Nationalpark",
@@ -1694,7 +1710,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 334,
+  "zeile": 336,
   "art": "prosa"
  },
  {
@@ -1709,7 +1725,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 336,
+  "zeile": 338,
   "art": "prosa"
  },
  {
@@ -1724,7 +1740,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 338,
+  "zeile": 340,
   "art": "prosa"
  },
  {
@@ -1739,7 +1755,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 340,
+  "zeile": 342,
   "art": "prosa"
  },
  {
@@ -1754,7 +1770,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 342,
+  "zeile": 344,
   "art": "prosa"
  },
  {
@@ -1769,7 +1785,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 344,
+  "zeile": 346,
   "art": "prosa"
  },
  {
@@ -1784,7 +1800,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 346,
+  "zeile": 348,
   "art": "prosa"
  },
  {
@@ -1799,7 +1815,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 348,
+  "zeile": 350,
   "art": "prosa"
  },
  {
@@ -1814,7 +1830,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 350,
+  "zeile": 352,
   "art": "prosa"
  },
  {
@@ -1829,7 +1845,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 352,
+  "zeile": 354,
   "art": "prosa"
  },
  {
@@ -1844,7 +1860,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 354,
+  "zeile": 356,
   "art": "prosa"
  },
  {
@@ -1860,7 +1876,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 362,
+  "zeile": 364,
   "art": "prosa"
  },
  {
@@ -1876,7 +1892,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 364,
+  "zeile": 366,
   "art": "prosa"
  },
  {
@@ -1892,7 +1908,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 367,
+  "zeile": 369,
   "art": "prosa"
  },
  {
@@ -1907,7 +1923,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 373,
+  "zeile": 375,
   "art": "prosa"
  },
  {
@@ -1922,7 +1938,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 375,
+  "zeile": 377,
   "art": "prosa"
  },
  {
@@ -1937,7 +1953,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 377,
+  "zeile": 379,
   "art": "prosa"
  },
  {
@@ -1951,7 +1967,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 391,
+  "zeile": 393,
   "art": "prosa"
  },
  {
@@ -1965,7 +1981,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 393,
+  "zeile": 395,
   "art": "prosa"
  },
  {
@@ -1979,7 +1995,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 395,
+  "zeile": 397,
   "art": "prosa"
  },
  {
@@ -1993,7 +2009,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 397,
+  "zeile": 399,
   "art": "prosa"
  },
  {
@@ -2007,7 +2023,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 399,
+  "zeile": 401,
   "art": "prosa"
  },
  {
@@ -2021,7 +2037,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 401,
+  "zeile": 403,
   "art": "prosa"
  },
  {
@@ -17487,6 +17503,20 @@
   "art": "zelle"
  },
  {
+  "name": "Taryn Poirier",
+  "alter": 29,
+  "rolle": "Main Street",
+  "text": "",
+  "band": "Ortsband_Candlewick",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Candlewick",
+   "7 · Menschen"
+  ],
+  "zeile": 286,
+  "art": "zelle"
+ },
+ {
   "name": "Émile Bergeron",
   "alter": 25,
   "rolle": "Hang",
@@ -17497,7 +17527,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 286,
+  "zeile": 287,
   "art": "zelle"
  },
  {
@@ -17511,7 +17541,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 287,
+  "zeile": 288,
   "art": "zelle"
  },
  {
@@ -17525,7 +17555,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 288,
+  "zeile": 289,
   "art": "zelle"
  },
  {
@@ -17539,7 +17569,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 289,
+  "zeile": 290,
   "art": "zelle"
  },
  {
@@ -17553,7 +17583,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 290,
+  "zeile": 291,
   "art": "zelle"
  },
  {
@@ -17567,7 +17597,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 291,
+  "zeile": 292,
   "art": "zelle"
  },
  {
@@ -17581,7 +17611,7 @@
    "Ortsband Candlewick",
    "7 · Menschen"
   ],
-  "zeile": 292,
+  "zeile": 293,
   "art": "zelle"
  },
  {
@@ -21680,6 +21710,20 @@
    "Kapitel 3 · Tourenwagen"
   ],
   "zeile": 88,
+  "art": "zelle"
+ },
+ {
+  "name": "Taryn Poirier",
+  "alter": 29,
+  "rolle": "87",
+  "text": "Audi RS 3 LMS TCR · Firglen Racing, Candlewick",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 3 · Tourenwagen",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 3 · Tourenwagen"
+  ],
+  "zeile": 89,
   "art": "zelle"
  },
  {
@@ -31747,6 +31791,21 @@
   "art": "zelle"
  },
  {
+  "name": "Taryn Poirier",
+  "alter": 29,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 3 · Tourenwagen",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 114,
+  "art": "zelle"
+ },
+ {
   "name": "Cariad Leone",
   "alter": 22,
   "rolle": "Fahrer",
@@ -31789,6 +31848,21 @@
    "3.2 · Firglen Racing, Candlewick"
   ],
   "zeile": 117,
+  "art": "prosa"
+ },
+ {
+  "name": "Taryn Poirier",
+  "alter": 29,
+  "rolle": "Fahrerin, Startnummer 87",
+  "text": "Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, aus Candlewick; fährt den Audi RS 3 LMS TCR „Tomcat“. Richtet unter der Woche die Autos des Dorfes und schraubt vor jedem Rennen am eigenen Wagen mit. Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt. Verliert ungern gegen Cariad Leone und jubelt trotzdem bei jedem ihrer Siege am lautesten. Will einmal eine ganze Saison ohne Kratzer am „Tomcat“ schaffen. *(Entwurf)*",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 3 · Tourenwagen",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 119,
   "art": "prosa"
  },
  {

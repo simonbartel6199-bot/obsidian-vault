@@ -283,6 +283,7 @@ Die Menschen von Candlewick stehen im **Buch der Menschen der Dörfer**, Abschni
 | Main Street | Morcant Griffin (54), Karosseriebauermeister, Teamchef von Firglen Racing |
 | Main Street | Cole Bobby (30), Fahrzeugingenieur, Renningenieur bei Firglen Racing |
 | Main Street | Alexis Donovan (28), Rennfahrer bei Protheroe Motorsport |
+| Main Street | Taryn Poirier (29), Kfz-Mechatronikerin |
 | Hang | Émile Bergeron (25), Pflegefachmann beim Pflegedienst Arsenault |
 | Hang | Cariad Leone (22), Physiotherapeutin in der Kuranlage, Fahrerin der Tourenwagen |
 | Hang | Bénédicte Rostami (58), Restauratorin für Gemälde, Fahrerin beim historischen Rennen |

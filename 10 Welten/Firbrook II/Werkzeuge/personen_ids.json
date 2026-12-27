@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1644,
+ "naechste": 1645,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -14198,7 +14198,7 @@
    "geburtsjahr": 2004,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Physiotherapeutin in der Kuranlage; Hang; 11; Fahrer; Fahrerin, Startnummer 11"
+   "rolle": "Physiotherapeutin in der Kuranlage; Hang; 11; Fahrerinnen; Fahrerin, Startnummer 11"
   },
   {
    "id": "F2-P-01417",
@@ -16478,6 +16478,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Servicekraft bei O'Halloran · Bankett & Service; Kurviertel"
+  },
+  {
+   "id": "F2-P-01644",
+   "seit": "2026-12-27",
+   "name": "Taryn Poirier",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Taryn Poirier.md",
+   "geburtsjahr": 1997,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Kfz-Mechatronikerin; Main Street; 87; Fahrerinnen; Fahrerin, Startnummer 87"
   }
  ],
  "weltjahr": 2026,

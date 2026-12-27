@@ -111,12 +111,12 @@ dokumentart: kanon
 | **Fahrzeuge** | zwei Audi RS 3 LMS TCR, ein Lastwagen mit Auflieger |
 | **Startnummern** | 11 und 87 |
 | **Teamchef** | Morcant Griffin (54) |
-| **Fahrer** | *(offen)*, Cariad Leone (22) |
+| **Fahrer** | Taryn Poirier (29), Cariad Leone (22) |
 | **Renningenieur #87** | Cole Bobby (30) |
 
 **Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
 
-**N. N. *(offen)*, Fahrer, Startnummer 87** — fährt den Audi RS 3 LMS TCR „Tomcat“.
+**Taryn Poirier (29), Fahrerin, Startnummer 87** — Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, aus Candlewick; fährt den Audi RS 3 LMS TCR „Tomcat“. Richtet unter der Woche die Autos des Dorfes und schraubt vor jedem Rennen am eigenen Wagen mit. Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt. Verliert ungern gegen Cariad Leone und jubelt trotzdem bei jedem ihrer Siege am lautesten. Will einmal eine ganze Saison ohne Kratzer am „Tomcat“ schaffen. *(Entwurf)*
 
 **Cole Bobby (30), Renningenieur der Startnummer 87** — betreut den Audi „Tomcat“, stimmt den Wagen ab und wertet die Telemetrie aus.
 

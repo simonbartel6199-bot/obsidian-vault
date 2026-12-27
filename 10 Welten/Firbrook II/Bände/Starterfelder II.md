@@ -86,7 +86,7 @@ Alle Wagen nach den Regeln der TCR.
 | 52 | Honda Civic Type R TCR | Écurie François, Port Lismore | Enfys Kobayashi (25) |
 | 70 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Lykke Makris (23) |
 | 71 | Peugeot 308 TCR | Ellingford Racing, Ellingford | Chaim Samuel (32) |
-| 87 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | *(offen)* |
+| 87 | Audi RS 3 LMS TCR | Firglen Racing, Candlewick | Taryn Poirier (29) |
 | 88 | Honda Civic Type R TCR | Privatfahrer, Tarnmouth | Kadidja Akana (38) |
 
 ## Kapitel 4 · Cuprennen
