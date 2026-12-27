@@ -175,6 +175,7 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#1520–1560 · Der Kanal]]
   - [[Viertelband_Gartenfeld#1927 · Das Hochwasser]]
+  - [[Viertelband_Gartenfeld#Herluinstraße und Bahnhofsviertel]]
   - [[Viertelband_Gartenfeld#Adressen]]
   - [[Viertelband_Gartenfeld#13 · Menschen]]
 - [[Viertelband_Klosterbrunn]]

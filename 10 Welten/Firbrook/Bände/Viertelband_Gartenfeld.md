@@ -353,6 +353,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 - **Markt Lemieux**, Lebensmittel mit Theke für Käse und Wurst aus dem Tal, im Erdgeschoss eines Eckhauses an der Herluinstraße; **Nadine Lemieux**, 48, führt ihn in zweiter Generation. Montag bis Samstag 7 bis 20 Uhr, samstags ab mittags voll.
 - **Frischemarkt Yılmaz** an der Thibodeaustraße, Obst, Gemüse, Gewürze und ein Backofen für Fladenbrot; **Kaan Yılmaz**, 33, hat ihn vom Vater übernommen und liefert mit dem Lastenrad bis ins Kanalviertel. Auch sonntags vormittags offen.
 - **Eisdiele Costa** an der Herluinstraße unter den Linden; **Cristina Costa**, 44, macht das Eis selbst, im Winter heiße Schokolade und Waffeln. Von März bis Oktober bis 22 Uhr.
+- **Royale** *(Entwurf)*, Burgerladen in der De-la-Haye-Straße 11, zwischen dem Studio von Antenne Firwater und der Apotheke, wenige Schritte vom Lichtspielhaus. Über der dunkelgrünen Ladenfront steht in roter Leuchtschrift „That's a tasty burger!“, drinnen zwölf Tische mit roten Bänken, eine Theke mit Hockern und der Grill vor aller Augen. Der Cheeseburger heißt Royale mit Käse; das Fleisch kommt von der Ranch Ó Laoghaire, die Brötchen backt die Bäckerei Fontaine, dazu gibt es Milchshakes. **Heledd Monaghan**, 37, hat ihn 2019 eröffnet. Täglich außer montags 11:30 bis 22 Uhr, freitags und samstags bis Mitternacht, nach der letzten Kinovorstellung am vollsten.
 - **The Crooked Lantern**, ein Pub im Eckhaus an der Südwestecke des Bahnhofsplatzes, mit der schiefen Laterne über der Tür; hier wurde am ersten Adventssonntag 1900 im Hinterzimmer der Fußballverein gegründet, und seitdem ist es sein Vereinsheim (Vereinsbuch Fußball). Vor und nach jedem Spiel voll; Wirtin ist Celia Woodward (35).
 - Drogerie, Bank, Post, drei Apotheken, Praxen und Läden aller Art in jedem vierten Haus.
 
@@ -424,6 +425,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
 | Apotheke am Proinsiasplatz | Proinsiasplatz 3 |
 | Hotel Portal | De-la-Haye-Straße 4 |
 | Antenne Firwater, Studio und Redaktion | De-la-Haye-Straße 9 |
+| Royale, Burgerladen | De-la-Haye-Straße 11 *(Entwurf)* |
 | Markt Lemieux | Herluinstraße 52 |
 | Eisdiele Costa | Herluinstraße 84 |
 | Apotheke an der Herluinstraße | Herluinstraße 116 |
@@ -512,6 +514,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Café de la Gare** im Grand Hôtel | Gäste, Geschäftsleute, die Älteren aus dem Bahnhofsviertel zum Kaffee | am Nachmittag |
 | **Bahnhofsrestaurant** | Reisende und die Leute aus dem Viertel, die mittags hier essen | mittags und bis zum letzten Zug |
 | **Eisdiele Costa** unter den Linden der Herluinstraße | Familien, Jugendliche nach der Schule | von März bis Oktober, an Sommerabenden voll |
+| **Royale** in der De-la-Haye-Straße *(Entwurf)* | Kinogäste, Schüler, die Leute vom Radio | mittags und nach der letzten Kinovorstellung |
 | **Café an der Gracht** am Gervaiskai | Paare, Mütter mit Kinderwagen, im Sommer alle auf den Liegestühlen am Kai | vormittags und sonntags |
 | **The Crooked Lantern** am Bahnhofsplatz | Fans und Mitglieder von Firbrook Athletic, Bahnarbeiter, Reisende | vor und nach jedem Spiel, sonst ab dem Abend |
 | **Kneipe Zum Kran** am Idriskai | Stammgäste vom Kanal, Leute vom Güterbahnhof und aus dem Gewerbe | ab fünf Uhr abends, am Wochenende lang |
@@ -610,6 +613,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Herluinstraße und Bahnhofsviertel | Esther Novotný (56), Pension Abendzug |
 | Herluinstraße und Bahnhofsviertel | Tegwen Carmichael (68), Pension Am Ring |
 | Herluinstraße und Bahnhofsviertel | Jun Almeida (38), Pension Zum Kandelaber |
+| Herluinstraße und Bahnhofsviertel | Heledd Monaghan (37), Burgerladen Royale |
 | Im Kanalviertel | Ainsley Rees (31), Café an der Gracht |
 | Im Kanalviertel | Bertrand Desjardins (54), Kneipe Zum Kran |
 | Im Kanalviertel | Solveig Haas (60), Goldschmiedin |

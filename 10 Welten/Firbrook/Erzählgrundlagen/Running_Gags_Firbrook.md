@@ -299,7 +299,7 @@ dokumentart: leitfaden
 | eine Parkbank mit einer fehlenden Latte | „Vorsicht, frisch gestrichen“ | |
 | die Leuchtschrift am Hotel Portal | kein Zettel; das O bleibt dunkel: „Hotel P rtal“ | |
 
-## 31 · Am Morgen *(Entwurf)*
+## 31 · Am Morgen
 
 **Formel.** Vormittags riecht die ganze Gasse nach dem Ofen der Siederei. Calum Morrison steht in der Ladentür, die Hände in den Hüften, und atmet tief ein: „Ich liebe den Geruch von Steinöl am Morgen.“ Fest.
 
@@ -307,7 +307,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Apocalypse Now*.
 
-## 32 · Der Räumdienst *(Entwurf)*
+## 32 · Der Räumdienst
 
 **Formel.** Nach einer Nacht mit Neuschnee kommen die Schneepflüge im ersten Licht nebeneinander über die Straße, die Rundumlichter an, der Schnee stiebt nach beiden Seiten, und aus den Lautsprechern dröhnt der Walkürenritt. Fest.
 
@@ -315,7 +315,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Apocalypse Now*.
 
-## 33 · Eins, zwei, drei, vier, fünf *(Entwurf)*
+## 33 · Eins, zwei, drei, vier, fünf
 
 **Formel.** Wer im Tal ein Zahlenschloss öffnet, sagt die Zahlen leise mit: „Eins, zwei, drei, vier, fünf.“ Es ist immer diese Kombination, am Fahrrad, am Spind, am Koffer und am Tresor. Fest.
 
@@ -323,7 +323,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Spaceballs*.
 
-## 34 · Alles mit Firbrook drauf *(Entwurf)*
+## 34 · Alles mit Firbrook drauf
 
 **Formel.** Im Schaufenster eines Andenkenladens steht, was man mit dem Schriftzug „Firbrook“ kaufen kann. Neben Tasse und Schneekugel liegt jedes Mal ein Stück, das niemand braucht. Vorrat.
 
@@ -341,7 +341,7 @@ dokumentart: leitfaden
 | Firbrook – das Zäpfchen | |
 | Firbrook – der Flammenwerfer; daneben ein Schild: „Bei Kindern sehr beliebt“ | |
 
-## 35 · Beim Zahnarzt *(Entwurf)*
+## 35 · Beim Zahnarzt
 
 **Formel.** Im Wartezimmer hängt ein Plakat mit einem sehr breiten Lächeln, darunter steht: **„Why so serious?“** Fest.
 
@@ -349,7 +349,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *The Dark Knight*.
 
-## 36 · Die blaue Zelle *(Entwurf)*
+## 36 · Die blaue Zelle
 
 **Formel.** Am Straßenrand steht eine blaue Notrufzelle aus Holz, so groß wie ein Schrank, und beim nächsten Mal steht sie woanders. Im Schnee davor führen Fußspuren hinein, aber keine heran. Einmal geht eine ganze Schulklasse hinein, zwei und zwei, und die Tür schließt sich. Fest, nur der Ort wechselt.
 
@@ -357,7 +357,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Doctor Who*.
 
-## 37 · Der Engel *(Entwurf)*
+## 37 · Der Engel
 
 **Formel.** Eine Engelsfigur aus grauem Stein hält die Hände vors Gesicht. Beim ersten Hinsehen steht sie hinten am Zaun, beim zweiten neben dem Brunnen, beim dritten gleich hinter der Bank. Bewegt hat sie sich nie, und Spuren im Schnee gibt es keine. Beim nächsten Mal steht sie in einer anderen Straße. Fest.
 
@@ -365,7 +365,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Doctor Who*.
 
-## 38 · Der Hund *(Entwurf)*
+## 38 · Der Hund
 
 **Formel.** Vor einem Laden sitzt ein junger Beagle, allein und ohne Leine. Alle machen einen auffallend höflichen Bogen um ihn, einer nimmt die Mütze ab, und niemand fasst ihn an. Fest.
 

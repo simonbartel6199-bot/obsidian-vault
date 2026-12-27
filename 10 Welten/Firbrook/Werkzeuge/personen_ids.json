@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1639,
+ "naechste": 1640,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -16417,6 +16417,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Pflegefachmann in der Inneren; Krankenhaus und Mönchsufer"
+  },
+  {
+   "id": "FB-P-01639",
+   "seit": "2026-12-27",
+   "name": "Heledd Monaghan",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Heledd Monaghan.md",
+   "geburtsjahr": 1989,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Burgerladen Royale; Herluinstraße und Bahnhofsviertel"
   }
  ],
  "weltjahr": 2026,
