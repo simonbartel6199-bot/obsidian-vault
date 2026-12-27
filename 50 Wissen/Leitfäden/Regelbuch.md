@@ -23,7 +23,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 2. **Offene Punkte zu einem Kapitel werden sofort geklärt.** Was nur ein einzelnes Kapitel betrifft, wird im Chat mit einem Vorschlag entschieden und sofort ins Kapitel eingetragen. Die Vorhabenliste nimmt nur Punkte auf, die Pläne, Legenden oder mehrere Dokumente betreffen oder in ein späteres, noch nicht geschriebenes Kapitel gehören.
 3. **Entscheidungen werden sofort festgehalten**: im Projektgedächtnis (laufende Entscheidungen) und im Arbeitsstand-Dokument (Protokoll).
 4. **Ansprache und Sprache:** Der Auftraggeber wird geduzt. Sätze müssen sich gut lesen und dürfen nicht nach Formular klingen.
-5. **Entwürfe werden immer vollständig in den Chat geschrieben**, nicht nur als Datei geschickt, damit der Auftraggeber sie direkt freigeben oder anpassen kann.
+5. **Entwürfe werden beim ersten Mal vollständig in den Chat geschrieben**, nicht nur als Datei geschickt, damit der Auftraggeber sie direkt freigeben oder anpassen kann. Nach Änderungen genügen die Absätze, die sich geändert haben.
 6. **Weitergehen heißt bestätigt.** Geht der Auftraggeber nach einem Entwurf ohne Einwand zum Nächsten über, gilt der Entwurf als freigegeben; die Vermerke werden entfernt.
 7. **Ohne Entwurf, direkt eingetragen** wird: was in Arbeitsdokumenten geändert wird; vom Auftraggeber bestätigte Befunde aus Prüfungen; das Angleichen betroffener Stellen in anderen Bänden (Bezeichnungen, Zahlen, Verweise). Vermerke wie „(vorgemerkt)“ auf noch fehlende Bände bleiben stehen.
 8. **Technik entscheidet der Assistent.** Wie Werkzeuge rechnen, ablegen und prüfen, entscheidet er selbst und sagt, was er gewählt hat. Inhalte der Welt entscheidet immer der Auftraggeber.
