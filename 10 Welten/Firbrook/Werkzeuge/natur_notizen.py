@@ -116,7 +116,7 @@ def main():
         if m: gipfel.append(clean(m.group(1))); LAGE.setdefault(clean(m.group(1)), ['Gebirge']); reg.append([clean(m.group(1))] + [plain(c).strip() for c in m.groups()[1:]])
     zonen_inhalt = {'Tal': [], 'Vorland': [], 'Gebirge': []}
     for name, gael, bed, art, lage, fs in reg:
-        rx = re.compile(r'(?<![\wÀ-ÿ])' + re.escape(name) + r'(?![\wÀ-ÿ])')
+        rx = re.compile(r'(?<![\wÀ-ÿ])(?<!Antenne )' + re.escape(name) + r'(?![\wÀ-ÿ])')
         stw = [f'gälisch: {gael.strip("*")}'] + ([f'Bedeutung: {bed}'] if bed and bed != '—' else []) + [f'Art: {art}', f'Lage: {lage}']
         for b in (NK,):
             stw += [s for s in saetze(alle[b]) if rx.search(s) and len(s) < 350][:4]
@@ -138,7 +138,7 @@ def main():
         m = re.match(r'^\| \*\*([^*|]+?)\*\* \| ([^|]*) \| ([^|]*) \| ([^|]*) \| ([^|]*) \| ([^|]*) \|$', z)
         if m and clean(m.group(1)) in LAND_LAGE: land.append([clean(m.group(1))] + [plain(c).strip() for c in m.groups()[1:]])
     for name, gael, bed, art, lage, fs in land:
-        rx = re.compile(r'(?<![\wÀ-ÿ])(' + re.escape(name) + '|' + re.escape(gael.strip('*')) + r')(?![\wÀ-ÿ])')
+        rx = re.compile(r'(?<![\wÀ-ÿ])(?<!Antenne )(' + re.escape(name) + '|' + re.escape(gael.strip('*')) + r')(?![\wÀ-ÿ])')
         stw = [f'gälisch: {gael.strip("*")}', f'Bedeutung: {bed}', f'Art: {art}', f'Lage: {lage}']
         for b in ('Geschichtsbuch', 'Stadtbuch', NK):
             stw += [s for s in saetze(alle[b]) if rx.search(s) and len(s) < 350][:3]

@@ -38,7 +38,7 @@ Die Stadt trägt den Tourismus selbst. Amt 80 wirbt, plant und hält die Verbind
 | Feld | Angabe |
 |---|---|
 | **Was man sieht** | Hauptplatz mit Rathaus und Grahams Brunnen, Stadtmauer mit vier Toren und Wehrgang, Fachwerkgassen, Häuser am Wasser mit den Stegen, Roter Turm, Wasserturm, Rhiannonplatz, Spital der Nuala; die Kathedrale in Kapitel 4 |
-| **Museen** | Museum der frühen Stadtgeschichte im Roten Turm (ST-54), Museum der Heilkunde im Spital der Nuala (ST-65), Ausstellung zur Wasserversorgung im Wasserturm (ST-11) |
+| **Museen** | Museum der frühen Stadtgeschichte im Roten Turm (ST-54), Museum der Heilkunde im Spital der Nuala (ST-65), Ausstellung zur Wasserversorgung im Wasserturm (ST-11); vor dem Südtor in Gartenfeld das Naturkundemuseum (ST-71) |
 | **Führungen** | Stadtführung ab der Tourist-Information täglich um 11 Uhr, im Advent auch um 15 Uhr, 8 €, mit Gästekarte 6 €; ehrenamtliche Führung samstags ab dem Untertor (Kapitel 12); Roter Turm nur mit Führung; Wasserturm samstags und sonntags |
 | **Eintritt** | Altstadt, Plätze, Wehrgang und Stege frei; Museen 4 €, mit Gästekarte 3 €; Museumskarte für alle vier 12 €, mit Gästekarte 9 €; im Naturkundemuseum haben Kinder freien Eintritt (Themenband Kultur und Medien) |
 | **Leitung** | Museen der Stadt bei Amt 40 Schule, Kultur und Sport; Roter Turm mit dem Turmverein; Stadtführungen bei der Tourist-Information |

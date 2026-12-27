@@ -24,7 +24,7 @@ dokumentart: register
 ## Kapitel 1 · Rahmen
 
 - **Saison:** Die Felder gelten für den Sommer 2027.
-- **Clubserien:** Teams des Clubs, aus dem Tal und aus den Ligastädten, dazu Privatfahrer mit einem Wagen; je Serie stehen drei Teams mit Teamchef und Fahrern im Vereinsbuch Motorsport, in der Firestone GT Series dazu Barre Motorsport aus dem Cuprennen.
+- **Clubserien:** Teams des Clubs, aus dem Tal und aus den Ligastädten, dazu Privatfahrer mit einem Wagen; je Serie stehen drei Teams mit Teamchef und Fahrern im Vereinsbuch Motorsport, in der Firestone GT Series eines davon Barre Motorsport aus dem Cuprennen.
 - **Große Serien:** das Feld, das zum Lauf am Ring kommt.
 - **Boxen:** **40** Boxen im Boxengebäude A, Box 11 für Safety Cars und Medical Car; jede Box hat Platz für zwei Wagen; bei großen Feldern teilen sich zwei Wagen eine Box, auch von verschiedenen Teams. Bei großen Feldern wird auch Box 11 an ein Team vergeben; Safety Car und Medical Car stehen dann während der Sessions an der Boxenausfahrt, sonst im Parc fermé.
 

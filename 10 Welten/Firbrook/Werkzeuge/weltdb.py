@@ -639,7 +639,7 @@ def bauen(still=False):
         k_ = st.lower(); ohne_ = re.sub(r"^(am|an der|auf der|im|in der|zum|zur|unter der) ", "", k_)
         return k_ in strassen or ohne_ in strassen or k_ in sr_strassen or k_ in adr_strassen or \
             bool(re.search(r"(straße|gasse|weg|allee)$", k_)) or bool(re.search(r"Adresse:?\**:?\s*$", davor))
-    adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?)\b(?![,.]\d)(?!\s*(?:km|m\b|m²|ha|%))")
+    adr_rx = re.compile(r"\b((?:Am |An der |Auf der |Im |In der |Zum |Zur |Unter der )?[A-ZÄÖÜ][\wäöüß'-]*(?:straße|gasse|weg|ufer|platz|ring|kai|markt|steig|hof|allee|zeile|stieg|reihe|graben|gang|wall|tor)) (\d{1,3}[a-z]?(?:–\d{1,3})?)\b(?![,.–]\d)(?!\s*(?:km|m\b|m²|ha|%))")
     personen_namen = sorted(((a_, i) for a_, i in aliase if i.startswith("FB-P") and " " in a_ and len(a_) >= 7), key=lambda x: (-len(x[0]), x))
     wohnwort = re.compile(r"\b(wohnt|wohnen|wohnte|lebt|leben|Wohnort|zur Miete|Cottage|Dachwohnung|Wohnung)\b")
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?[,.*]")
@@ -2424,10 +2424,13 @@ def bauform_lesen(aliase, eig, dinge):
             if stuecke: eig.append((st, "baujahre", stuecke[0].replace("Baujahre ", "").replace("Baujahr ", "")))
             if len(stuecke) > 1: eig.append((st, "baustil", stuecke[1]))
             if len(stuecke) > 2: eig.append((st, "lage_text", stuecke[2]))
+        roh = re.sub(r"(?i)lärchen(?:gold|zweig)\w*|(?:ahorn|pappel) und lärche|zweige von lärche", "", text)   # Schmuckmotive sind kein Baustoff
         for w in BAUSTOFFE:
-            if re.search(r"(?i)" + w.lower(), text): eig.append((st, "material", w))
+            if re.search(r"(?i)" + w.lower(), roh): eig.append((st, "material", w))
+        dz = "\n".join(z for z in teil if re.match(r"^(?:- )?\*\*Dach[.:]\*\*", z)).replace("dächer", "dach").replace("Dächer", "Dach")
+        if not any(w.lower() in dz.lower() for w in DACHFORM): dz = text   # ohne eigene Dachzeile der ganze Eintrag
         for w in DACHFORM:
-            if re.search(r"(?i)" + w.lower(), text): eig.append((st, "dach", w))
+            if re.search(r"(?i)" + w.lower(), dz): eig.append((st, "dach", w))
         werte = []
         for m in re.finditer(r"\|\s*Geschosse\s*\|\s*\**(\d+)(?:\s*[–-]\s*(\d+))?", text): werte += [int(m[1]), int(m[2] or m[1])]
         for m in re.finditer(r"(?i)\b(\d+|" + "|".join(ZAHLWORT) + r")\s*(?:Geschosse|Vollgeschosse|Stockwerke)\b|\b(" + "|".join(ZAHLWORT) + r")geschossig", text):
@@ -4786,7 +4789,7 @@ def selbst():
             H(T, f"{n}: Nummer {h} steht auf der Karte nicht an „{st}“" + (f" (dort {vorh[0]}–{vorh[-1]}, {len(vorh)} Nummern)" if vorh else " (dort keine Nummern)"))
             continue
         for x_, y_, q_ in db.execute("select x, y, quelle from lage where id=? and quelle != 'Straßenregister'", (i,)):
-            if math.hypot(g[0] - x_, g[1] - y_) > 40: H(T, f"{n}: Punkt laut {q_} {math.hypot(g[0] - x_, g[1] - y_):.0f} m von der Hausnummer der Karte entfernt")
+            if math.hypot(g[0] - x_, g[1] - y_) > 40 and "–" not in n0: H(T, f"{n}: Punkt laut {q_} {math.hypot(g[0] - x_, g[1] - y_):.0f} m von der Hausnummer der Karte entfernt")
     for st, hs in sorted(ohne_strasse.items()):
         H(T, f"„{st}“ ({', '.join(sorted(set(hs), key=lambda z: int(re.match(r'\d+', z)[0])))}): Straße oder Platz ohne Hausnummern im Straßenregister")
 

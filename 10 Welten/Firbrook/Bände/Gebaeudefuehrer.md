@@ -1835,7 +1835,7 @@ In der Achse führt die Bahnhofstraße nach Norden ab, an der Ostseite die Bahnh
 
 **Geschichte**
 - **1880er-Jahre · Das Sägewerk am Mühlkanal:** Das Sägewerk Le Goff liefert das Bauholz für das wachsende Bahnhofsviertel. Alphonse Le Goff präpariert in der Scheune hinter dem Werk die Tiere, die die Holzfäller aus dem Talwald mitbringen; Madeleine sammelt auf jeder Wanderung Steine aus dem Gebirge und schreibt Fundort und Höhe auf jeden.
-- **1901 · Die Bahn:** Mit dem Bahnhof fährt das Holz aus dem Talwald ins Land, und das Werk wird groß.
+- **1901 · Der neue Bahnhof:** Seit 1874 fährt das Holz aus dem Talwald mit der Bahn ins Land; mit dem neuen Bahnhof wächst das Viertel, und das Werk wird groß.
 - **1906–1909 · Der Bau:** Die Le Goffs kaufen den ersten Block vor dem Südtor und bauen das Museum am Weg vom Bahnhof in die Stadt, damit jeder Gast daran vorbeikommt. Eröffnet wird es im Herbst 1909, mit freiem Eintritt für Kinder.
 - **1931 · Das Vermächtnis:** Nach Madeleines Tod geht das Haus mit beiden Sammlungen an die Stadt; die Bedingung des freien Eintritts für Kinder steht im Vermächtnis.
 - **2015–2017 · Der Umbau:** Die Stadt stellt die Ausstellung neu auf, zum Anfassen und für alle Altersgruppen; dazu kommen Aufzug, Rampe und die Werkstatt im Souterrain.

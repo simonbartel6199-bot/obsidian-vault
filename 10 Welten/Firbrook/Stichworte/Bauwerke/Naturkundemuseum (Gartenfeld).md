@@ -21,7 +21,7 @@ Baujahre 1906–1909, Umbau 2015–2017 · neoflämische Renaissance des Bahnhof
 ## Stichworte
 - Bedeutung: Das Museum der Tiere, der Steine und der Erdgeschichte des Tals, gestiftet von Alphonse und Madeleine Le Goff aus den Sammlungen, die beide ein Leben lang angelegt haben.
 - 1880er-Jahre · Das Sägewerk am Mühlkanal: Das Sägewerk Le Goff liefert das Bauholz für das wachsende Bahnhofsviertel.
-- 1901 · Die Bahn: Mit dem Bahnhof fährt das Holz aus dem Talwald ins Land, und das Werk wird groß.
+- 1901 · Der neue Bahnhof: Seit 1874 fährt das Holz aus dem Talwald mit der Bahn ins Land; mit dem neuen Bahnhof wächst das Viertel, und das Werk wird groß.
 - 1906–1909 · Der Bau: Die Le Goffs kaufen den ersten Block vor dem Südtor und bauen das Museum am Weg vom Bahnhof in die Stadt, damit jeder Gast daran vorbeikommt.
 - 1931 · Das Vermächtnis: Nach Madeleines Tod geht das Haus mit beiden Sammlungen an die Stadt; die Bedingung des freien Eintritts für Kinder steht im Vermächtnis.
 - 2015–2017 · Der Umbau: Die Stadt stellt die Ausstellung neu auf, zum Anfassen und für alle Altersgruppen; dazu kommen Aufzug, Rampe und die Werkstatt im Souterrain.
@@ -40,11 +40,15 @@ Baujahre 1906–1909, Umbau 2015–2017 · neoflämische Renaissance des Bahnhof
 ## Fundstellen
 - [[Gebaeudefuehrer]]
   - [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · A]]
+- [[Ausnahmenregister]]
+  - [[Ausnahmenregister#4 · Bauwerke]]
 - [[Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung#1 · Überblick, Träger und Finanzierung]]
 - [[Running_Gags_Firbrook]]
   - [[Running_Gags_Firbrook#2 · Der Fund der Woche]]
 - [[Themenband_Kultur_und_Medien]]
   - [[Themenband_Kultur_und_Medien#2 · Museen]]
+- [[Themenband_Sehenswuerdigkeiten_und_Tourismus]]
+  - [[Themenband_Sehenswuerdigkeiten_und_Tourismus#2 · Die Altstadt]]
 - [[Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld#Das Naturkundemuseum]]

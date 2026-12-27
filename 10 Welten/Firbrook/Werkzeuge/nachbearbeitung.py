@@ -91,7 +91,7 @@ for n, d in notizen.items():
             ziele.setdefault(a, n)
 mehrdeutig = {a for a in ziele if sum(1 for n, d in notizen.items() if a == n or a in d['aliases']) > 1}
 muster = sorted((a for a in ziele if a not in mehrdeutig), key=len, reverse=True)
-rx = re.compile(r'(?<![\w\[|-])(' + '|'.join(re.escape(a) for a in muster) + r')(?![\w\]-])')
+rx = re.compile(r'(?<![\w\[|-])(?<!Antenne )(' + '|'.join(re.escape(a) for a in muster) + r')(?![\w\]-])')
 
 ergaenzt = 0
 for n, d in notizen.items():

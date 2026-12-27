@@ -637,7 +637,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 | Arena und Arenapark | Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH |
 
-**Verteilung.** 74 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sieben in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, davon 11 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 73 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena, davon 11 Inhaber aus Kapitel 9; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

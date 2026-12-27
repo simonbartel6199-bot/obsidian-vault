@@ -6,8 +6,6 @@ dokumentart: leitfaden
 **Zweck:** die Running Gags für die Leserschaft, also Späße, die der Welt gehören und nicht einer Figur. Je Gag: die Formel, wo er vorkommt, der Vorrat und was davon schon erzählt ist.
 **Regelt nicht:** Späße zwischen Figuren ([[Privates_Netz_Firbrook#8 · Laufende Späße und Rituale|Privates Netz, Abschnitt 8]], [[Privates_Netz_Firbrook_Umfeld|Umfeld]]).
 
-**Kennzeichnung:** bis zur Bestätigung.
-
 **Gliederung:** 1 Regeln · 2 Der Fund der Woche · 3 Scherznamen · 4 Die Titelseite des Herald · 5 Gefragt am Untertor · 6 Der einzelne Handschuh · 7 Das Sofa · 8 Das Tagesgericht · 9 Der Burgerladen · 10 Derselbe Walzer · 11 Die zwei mit der Karte · 12 Reserviert · 13 Die Tasse · 14 Passierschein A38 · 15 Die Steinlaus · 16 Das Jodeldiplom · 17 Vier nach zehn · 18 Die Sperrtafel · 19 Was war gestern? · 20 Der Einsiedler · 21 Die Brille · 22 Das Loch · 23 Aufkleber verboten · 24 Blaues Licht · 25 Hier gibt es nichts zu sehen · 26 Das Rasierwasser · 27 Der Fensterputzer · 28 Der Kaffeebecher · 29 Der fehlende Bordstein · 30 Außer Betrieb · 31 Am Morgen · 32 Der Räumdienst · 33 Eins, zwei, drei, vier, fünf · 34 Alles mit Firbrook drauf · 35 Beim Zahnarzt · 36 Die blaue Zelle · 37 Der Engel · 38 Der Hund.
 
 ---
@@ -152,7 +150,7 @@ dokumentart: leitfaden
 
 **Formel.** Zwischen den echten Tieren steht ein ganz normales Exponat mit lateinischem Namen und Verbreitungskarte: die Steinlaus. Die Vitrine ist leer, und der Sockel ist an einer Ecke angenagt; beim nächsten Mal fehlt ein Stück mehr. Fest, nur der Sockel wird kleiner.
 
-**Wo.** Naturkundemuseum, Saal 3 · Das Gebirge.
+**Wo.** Naturkundemuseum, Saal 13 · Wände und Grate.
 
 **Vorlage.** Loriot.
 
@@ -249,7 +247,7 @@ dokumentart: leitfaden
 |---|---|
 | Dreißig Schafe stehen in einem Reisebus, eines davon am Steuer. | |
 | Ein Schneemann, so hoch wie das Haus daneben, wird von der Drehleiter aus mit einem Kochtopf gekrönt. | |
-| Die Blaskapelle marschiert spielend in das Hallenbad, einer nach dem anderen durch die Drehtür. | |
+| Die Blaskapelle marschiert spielend in das Hallenbad, einer nach dem anderen durch die Flügeltür. | |
 | Ein aufblasbarer Nikolaus schwebt an einem Seil davon, sechs Leute halten das Seil und heben ab. | |
 | Ein Lastwagen hat tausend Christbaumkugeln verloren, sie rollen die Straße herunter, und zwei Hunde sind im Glück. | |
 

@@ -1,6 +1,6 @@
 {
  "kuerzel": "FB",
- "naechste": 1640,
+ "naechste": 1641,
  "personen": [
   {
    "id": "FB-P-00001",
@@ -16424,6 +16424,17 @@
    "name": "Heledd Monaghan",
    "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Heledd Monaghan.md",
    "geburtsjahr": 1989,
+   "zeit": null,
+   "status": "verwaist",
+   "rolle": "Burgerladen Royale; Herluinstraße und Bahnhofsviertel",
+   "verwaist_seit": "2026-12-27"
+  },
+  {
+   "id": "FB-P-01640",
+   "seit": "2026-12-27",
+   "name": "Jules Vincent",
+   "notiz": "10 Welten/Firbrook/Stichworte/Personen/Heute/Jules Vincent.md",
+   "geburtsjahr": 1985,
    "zeit": null,
    "status": "aktiv",
    "rolle": "Burgerladen Royale; Herluinstraße und Bahnhofsviertel"

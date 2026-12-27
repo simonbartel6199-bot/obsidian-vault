@@ -69,7 +69,9 @@ def termine(c, pid, tag, jl):
             if not s: continue
             s = _frueher(text, s, d)
             out.append((s[0], s[1], text, e.get("ort", ""), text in jl or was in jl))
-    return sorted(set(out))
+    # Termin nur mit Anfangszeit (genau zwei Stunden) endet spätestens, wenn der nächste am selben Tag beginnt
+    out = sorted(set(out)); starts = sorted({t[0] for t in out if not t[4]})
+    return [(t[0], next((x for x in starts if t[0] < x < t[1]), t[1])) + t[2:] if t[1] - t[0] == dt.timedelta(hours=2) and not t[4] else t for t in out]
 
 
 def erzaehlt(name, zeit):

@@ -181,10 +181,10 @@ Hochgerechnet auf die Einwohner des Tals, mit rund 10 % für Gäste geschätzt (
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
 | Kulturhaushalt der Stadt | rund 4 Mio. (rund 105 je Einwohner) | € im Jahr | TB KuM 1 |
-| Arbeitsplätze Kultur und Medien (davon Medien) | rund 220 (110) | Arbeitsplätze | TB KuM 1 |
+| Arbeitsplätze Kultur und Medien (davon Medien) | rund 230 (110) | Arbeitsplätze | TB KuM 1 |
 | Arena GmbH: Anteile Stadt / Candlewick HC / Firbrook HK / Sparkasse; Beschäftigte | 33 / 33 / 33 / 1; rund 20 | %; Personen | TB KuM 13 |
 | Ehrenamt in der Kultur | rund 1.500 | Personen | TB KuM 1 |
-| Besucher Roter Turm / Spital der Nuala / Wasserturm | rund 25.000 / 20.000 / 8.000 | im Jahr | TB KuM 2 |
+| Besucher Roter Turm / Spital der Nuala / Wasserturm / Naturkundemuseum | rund 25.000 / 20.000 / 8.000 / 45.000 | im Jahr | TB KuM 2 |
 | Museumskarte | 12 (Gästekarte 9) | € | TB KuM 2, TB ST 2 |
 | Personal städtische Museen (Ehrenamt) | rund 24 (30) | Personen | TB KuM 2 |
 | Plätze großer Saal Kurhaus / Ballsaal Kurhotel / Aula MacCorquodale | rund 600 / 300 / 350 | Plätze | TB KuM 3, GF ST-59, ST-60, ST-27 |
