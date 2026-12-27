@@ -176,8 +176,8 @@ dokumentart: leitfaden
 
 ## 18 · Die Sperrtafel *(Entwurf)*
 
-**Formel.** Ist der Salzpass zu, steht an der Schranke unter dem amtlichen Verkehrszeichen: **„You shall not pass“**. Fest.
+**Formel.** Ist der Salzpass zu, steht an der Absperrung unter dem amtlichen Verkehrszeichen: **„You shall not pass“**. Fest.
 
-**Wo.** Schranke an der Passstraße zum Salzpass, sobald gesperrt ist.
+**Wo.** Absperrung auf der Passstraße zum Salzpass, solange Wintersperre ist.
 
 **Vorlage.** *Der Herr der Ringe*.
