@@ -1,0 +1,10 @@
+## faktenabgleich
+H · Zeile 11: Preis: 20 € im Text, laut Bauwerksbuch_Kathedrale: „Eintritt: Kirche frei, Turm 5 €, mit Gästekarte 4 €; Schatzkammer nur mit Führung, 6 €.“
+
+1 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 16 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Preis: 20 € im Text, laut Bauwerksbuch_Kathedrale: „Eintritt: Kirche frei, Turm 5 €, mit Gästekarte 4 €; Schatzkammer nur mit Führung, 6 €.“
+
+1 Fehler, 2 Hinweise.

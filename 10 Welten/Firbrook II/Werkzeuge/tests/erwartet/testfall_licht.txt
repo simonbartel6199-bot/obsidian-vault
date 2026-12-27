@@ -1,0 +1,21 @@
+## faktenabgleich
+H · Zeile 11: Wetter: Sonne im Text – laut Wetterchronik 21.12.: bedeckt, trocken
+H · Zeile 11: Licht: dunkel im Text, um 12:00 ist heller Tag (Aufgang 8:00, Untergang 16:27)
+H · Zeile 11: Licht: Dämmerung im Text, um 12:00 ist keine Dämmerung (Morgen 7:24–8:00, Abend 16:27–17:03)
+H · Zeile 20: Wetter: Sonne im Text – laut Wetterchronik 21.12.: bedeckt, trocken
+H · Zeile 20: Licht: Sonne im Text, um 21:00 ist die Sonne nicht über dem Horizont (Aufgang 8:00, Untergang 16:27)
+
+5 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 17 Wörter, mindestens 300
+F · Zeile 17: Strang 2: 13 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 11: Strang 1: Wetter: Sonne im Text – laut Wetterchronik 21.12.: bedeckt, trocken
+H · Zeile 11: Strang 1: Licht: dunkel im Text, um 12:00 ist heller Tag (Aufgang 8:00, Untergang 16:27)
+H · Zeile 11: Strang 1: Licht: Dämmerung im Text, um 12:00 ist keine Dämmerung (Morgen 7:24–8:00, Abend 16:27–17:03)
+H · Zeile 18: Strang 2: Öffentlich laut Kalender „Öffentlich: Dienstag 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+H · Zeile 20: Strang 2: Wetter: Sonne im Text – laut Wetterchronik 21.12.: bedeckt, trocken
+H · Zeile 20: Strang 2: Licht: Sonne im Text, um 21:00 ist die Sonne nicht über dem Horizont (Aufgang 8:00, Untergang 16:27)
+H · Zeile 20: Strang 2: Sonne/Tageslicht erwähnt, aber dunkel (Dämmerung ab 7:24, bis 17:03)
+
+2 Fehler, 8 Hinweise.

@@ -1,0 +1,7 @@
+## faktenabgleich
+0 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 0 Wörter, mindestens 300
+F · Zeile 10: Strang 1: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt
+
+2 Fehler, 0 Hinweise.

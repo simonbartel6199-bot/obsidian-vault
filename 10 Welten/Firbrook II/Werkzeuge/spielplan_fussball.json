@@ -1,0 +1,7766 @@
+{
+ "2026/27": {
+  "nfl": [
+   {
+    "spieltag": 1,
+    "datum": "2026-08-15",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-14",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-14",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Bergfelder SC",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Corrbridge City",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-21",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-22",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "AS Belmaris",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-21",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-21",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-22",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-22",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-22",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-28",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "FC Lindwijk",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-29",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Port Lismore United",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-04",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "AS Belmaris",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "FC Lindwijk",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-11",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "AS Belmaris",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-19",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-18",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-19",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Bergfelder SC",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-25",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-26",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Bergfelder SC",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-25",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "AS Belmaris",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-25",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Halbrook Rangers",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-02",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Bergfelder SC",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "AS Belmaris",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Corrbridge City",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-17",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "AS Belmaris",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-23",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-30",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Bergfelder SC",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-30",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Halbrook Rangers",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "AS Belmaris",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-06",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-13",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-13",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-14",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Stonehaven County",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "IF Skarvik",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-20",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Halbrook Rangers",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "AS Belmaris",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Stonehaven County",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-27",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "IF Skarvik",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-28",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-12",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-11",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-18",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-18",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-19",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-16",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-15",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-16",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-15",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Stonehaven County",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Port Lismore United",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-23",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-23",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-23",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-23",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-29",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-29",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "IF Skarvik",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-29",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-30",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-05",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-06",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "FC Lindwijk",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-06",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "IF Skarvik",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Port Lismore United",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-05",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-06",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Stonehaven County",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-06",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-12",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "FC Lindwijk",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-12",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Port Lismore United",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-12",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-19",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Stonehaven County",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-20",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "FC Lindwijk",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Corrbridge City",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-05",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-05",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "FC Lindwijk",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-06",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-05",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Stonehaven County",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-19",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Stonehaven County",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "VfB Altenhafen",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-19",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Corrbridge City",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-20",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-19",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-02",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Bergfelder SC",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Corrbridge City",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Port Lismore United",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-02",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-03",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "FC Lindwijk",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-09",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-09",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Bergfelder SC",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Corrbridge City",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "FC Lindwijk",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Halbrook Rangers"
+   }
+  ],
+  "wfc": [
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-15",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-15",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-15",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2026-08-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2026-08-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-29",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2026-08-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2026-09-05",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-12",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2026-09-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2026-09-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2026-09-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-03",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2026-10-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2026-10-18",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-24",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2026-10-25",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-11-01",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2026-10-31",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-07",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2026-11-08",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2026-11-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-21",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2026-11-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2026-11-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2026-12-05",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-12",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-12",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2026-12-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2026-12-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-16",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-16",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2027-01-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-23",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2027-01-23",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-30",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2027-01-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-06",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2027-02-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2027-02-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2027-02-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-27",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2027-02-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2027-03-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2027-03-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2027-03-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2027-04-04",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-10",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2027-04-11",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Ellingford Corinthians"
+   }
+  ],
+  "freitage": [
+   "2026-08-14",
+   "2026-08-21",
+   "2026-08-28",
+   "2026-09-04",
+   "2026-09-11",
+   "2026-09-18",
+   "2026-09-25",
+   "2026-10-02",
+   "2026-10-16",
+   "2026-10-23",
+   "2026-10-30",
+   "2026-11-06",
+   "2026-11-13",
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11",
+   "2026-12-18",
+   "2027-01-15",
+   "2027-01-22",
+   "2027-01-29",
+   "2027-02-05",
+   "2027-02-12",
+   "2027-02-19",
+   "2027-02-26",
+   "2027-03-05",
+   "2027-03-12",
+   "2027-03-19",
+   "2027-04-02",
+   "2027-04-09"
+  ],
+  "pausen": [
+   "2026-10-09",
+   "2027-03-26"
+  ]
+ },
+ "2027/28": {
+  "nfl": [
+   {
+    "spieltag": 1,
+    "datum": "2027-08-14",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "AS Belmaris",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-13",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-14",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Corrbridge City",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-20",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-21",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Stonehaven County",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-20",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-21",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-27",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-28",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-27",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Stonehaven County",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Corrbridge City",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "AS Belmaris",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "FC Lindwijk",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "FC Lindwijk",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-03",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "AS Belmaris",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-10",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Corrbridge City",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Stonehaven County",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "FC Lindwijk",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Corrbridge City",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "AS Belmaris",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-01",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-01",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Stonehaven County",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-15",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "AS Belmaris",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Stonehaven County",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "FC Lindwijk",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Stonehaven County",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-22",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-29",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Stonehaven County",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "AS Belmaris",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Bergfelder SC",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Stonehaven County",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-05",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Stonehaven County",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Bergfelder SC",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Stonehaven County",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-19",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-19",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Bergfelder SC",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "IF Skarvik"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "SV Hohenstein 08",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Olympique Val d'Orsenne"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Port Lismore United",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "VfB Altenhafen",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-10",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Bergfelder SC",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Halbrook Rangers",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-17",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Tarnmouth Swifts",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-17",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Port Lismore United",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Bergfelder SC",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-15",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Racing Saint-Aldric"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "VfB Altenhafen",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-14",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "IF Skarvik",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-15",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-15",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Bergfelder SC",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-22",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Glenrowan Thistle",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-21",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Halbrook Rangers",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-22",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Bergfelder SC",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-29",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-28",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-29",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Bergfelder SC",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "IF Skarvik",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-29",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Port Lismore United",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-04",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "VfB Altenhafen",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-05",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-05",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Port Lismore United",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-04",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "IF Skarvik",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-11",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Halbrook Rangers",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Bergfelder SC",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-11",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-11",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "IF Skarvik",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-18",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Halbrook Rangers",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Corrbridge City",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Bergfelder SC",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-19",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Port Lismore United",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-19",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "IF Skarvik",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-18",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "FC Lindwijk"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Bergfelder SC",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-25",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Bergfelder SC",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "FC Lindwijk",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "IF Skarvik",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-03",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-10",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Port Lismore United",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "FC Lindwijk",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Corrbridge City",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "15:30",
+    "heim": "Port Lismore United",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "AS Belmaris",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Corrbridge City",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Firbrook Athletic 1900",
+    "gast": "Stonehaven County"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "IF Skarvik",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "AS Belmaris",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "FC Lindwijk",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-24",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Corrbridge City",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "13:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "VfB Altenhafen"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "IF Skarvik",
+    "gast": "Firbrook Athletic 1900"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Stonehaven County",
+    "gast": "SV Hohenstein 08"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "18:30",
+    "heim": "Olympique Val d'Orsenne",
+    "gast": "Port Lismore United"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "AS Belmaris",
+    "gast": "Tarnmouth Swifts"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "Racing Saint-Aldric",
+    "gast": "Bergfelder SC"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "15:30",
+    "heim": "FC Lindwijk",
+    "gast": "Glenrowan Thistle"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-07",
+    "tag": "Fr",
+    "zeit": "20:30",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Halbrook Rangers"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "17:30",
+    "heim": "Corrbridge City",
+    "gast": "VfB Altenhafen"
+   }
+  ],
+  "wfc": [
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-14",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 1,
+    "datum": "2027-08-15",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-21",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 2,
+    "datum": "2027-08-22",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-28",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-29",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 3,
+    "datum": "2027-08-28",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 4,
+    "datum": "2027-09-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-11",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 5,
+    "datum": "2027-09-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 6,
+    "datum": "2027-09-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-25",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 7,
+    "datum": "2027-09-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-03",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 8,
+    "datum": "2027-10-02",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-16",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 9,
+    "datum": "2027-10-17",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-23",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 10,
+    "datum": "2027-10-24",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-31",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 11,
+    "datum": "2027-10-30",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-06",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 12,
+    "datum": "2027-11-07",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-13",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 13,
+    "datum": "2027-11-14",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-20",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 14,
+    "datum": "2027-11-21",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-27",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilmara Shamrocks",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 15,
+    "datum": "2027-11-28",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Eintracht Brühlstedt"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 16,
+    "datum": "2027-12-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "VV Oosterveld",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-11",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 17,
+    "datum": "2027-12-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Sporting Lamarelle"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 18,
+    "datum": "2027-12-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ardnish Saints",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-15",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-15",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 19,
+    "datum": "2028-01-16",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Kilbrannan Rovers"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-22",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 20,
+    "datum": "2028-01-23",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "US Val-Brémont",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-29",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 21,
+    "datum": "2028-01-30",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "SC Westerdiek"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-05",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 22,
+    "datum": "2028-02-06",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "AS Belmaris",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-12",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 23,
+    "datum": "2028-02-13",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Dunmorie Albion"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 24,
+    "datum": "2028-02-20",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ellingford Corinthians",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-26",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 25,
+    "datum": "2028-02-27",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Corrbridge City"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-04",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 26,
+    "datum": "2028-03-05",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "TSV Kaltenbrunn",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-11",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 27,
+    "datum": "2028-03-12",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Lochgarry Harriers"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-18",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 28,
+    "datum": "2028-03-19",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Ravnsholm BK",
+    "gast": "Firbrook Athletic"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-25",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "AS Belmaris"
+   },
+   {
+    "spieltag": 29,
+    "datum": "2028-03-26",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Firbrook Athletic",
+    "gast": "Kilmara Shamrocks"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Eintracht Brühlstedt",
+    "gast": "Ravnsholm BK"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Lochgarry Harriers",
+    "gast": "VV Oosterveld"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Sporting Lamarelle",
+    "gast": "TSV Kaltenbrunn"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Corrbridge City",
+    "gast": "Ardnish Saints"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-08",
+    "tag": "Sa",
+    "zeit": "14:00",
+    "heim": "Kilbrannan Rovers",
+    "gast": "Ellingford Corinthians"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "Dunmorie Albion",
+    "gast": "US Val-Brémont"
+   },
+   {
+    "spieltag": 30,
+    "datum": "2028-04-09",
+    "tag": "So",
+    "zeit": "14:00",
+    "heim": "SC Westerdiek",
+    "gast": "AS Belmaris"
+   }
+  ],
+  "freitage": [
+   "2027-08-13",
+   "2027-08-20",
+   "2027-08-27",
+   "2027-09-03",
+   "2027-09-10",
+   "2027-09-17",
+   "2027-09-24",
+   "2027-10-01",
+   "2027-10-15",
+   "2027-10-22",
+   "2027-10-29",
+   "2027-11-05",
+   "2027-11-12",
+   "2027-11-19",
+   "2027-11-26",
+   "2027-12-03",
+   "2027-12-10",
+   "2027-12-17",
+   "2028-01-14",
+   "2028-01-21",
+   "2028-01-28",
+   "2028-02-04",
+   "2028-02-11",
+   "2028-02-18",
+   "2028-02-25",
+   "2028-03-03",
+   "2028-03-10",
+   "2028-03-17",
+   "2028-03-24",
+   "2028-04-07"
+  ],
+  "pausen": [
+   "2027-10-08",
+   "2028-03-31"
+  ]
+ }
+}

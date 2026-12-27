@@ -1,0 +1,7 @@
+## faktenabgleich
+0 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 1: Strang 1: 7 Wörter, mindestens 300
+F · Zeile 10: Strang 2: 5 Wörter, mindestens 300
+
+2 Fehler, 0 Hinweise.

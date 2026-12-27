@@ -1,0 +1,7 @@
+## faktenabgleich
+0 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 2 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: Dienstag 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe“, im Text „Öffentlich: 18 Uhr Adventsfenster“
+
+1 Fehler, 1 Hinweise.

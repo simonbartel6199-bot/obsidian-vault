@@ -1,0 +1,44 @@
+{
+ "teilgebiete": {
+  "Gartenfeld": [
+   "Gewerbe an der Bahn (Gartenfeld)"
+  ],
+  "Unterstadt": [
+   "Alte Unterstadt",
+   "Hofblöcke (Unterstadt)",
+   "Arenapark (Unterstadt)"
+  ],
+  "Klosterbrunn": [
+   "Cottages am Kanal (Klosterbrunn)",
+   "Cottages (Klosterbrunn)",
+   "Kurviertel (Klosterbrunn)"
+  ],
+  "Kirchacker": [
+   "Festwiese (Kirchacker)"
+  ],
+  "Fischerwiek": [
+   "Altwiek (Fischerwiek)",
+   "Bunte Reihe (Fischerwiek)"
+  ]
+ },
+ "ensembles": {
+  "Gartenfeld": [
+   "Bahnhofsviertel (Gartenfeld)",
+   "Kanalviertel (Gartenfeld)",
+   "Wohngebiet am Rand (Gartenfeld)"
+  ],
+  "Unterstadt": [
+   "Wohngebiet Unterstadt"
+  ],
+  "Kirchacker": [
+   "Wohngebiet Kirchacker innen",
+   "Wohngebiet Kirchacker außen"
+  ],
+  "Fischerwiek": [
+   "Wohngebiet Fischerwiek"
+  ],
+  "Klosterbrunn": [
+   "Wohngebiet Klosterbrunn"
+  ]
+ }
+}

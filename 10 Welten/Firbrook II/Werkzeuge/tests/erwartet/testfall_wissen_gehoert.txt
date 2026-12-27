@@ -1,0 +1,12 @@
+## faktenabgleich
+H · Zeile 11: Weg feuerwache (kirchacker) – grand hôtel de la gare: Text 5 min zu Fuß, auf dem Stadtplan 2.5 km, etwa 31 min
+H · Zeile 11: Weg feuerwache (kirchacker) – grand hôtel de la gare: Text 9 km, auf dem Stadtplan 2.5 km
+
+2 Hinweise.
+## kapitel_pruefen --abschnitt
+F · Zeile 8: Strang 1: 58 Wörter, mindestens 300
+H · Zeile 9: Strang 1: Öffentlich laut Kalender „Öffentlich: gegen 17 Uhr Laternenzug zum Sonnenfeuer“, im Text „Öffentlich: 18 Uhr Adventsfenster: Kirchacker, Bjarnasonweg“
+H · Zeile 11: Strang 1: Weg feuerwache (kirchacker) – grand hôtel de la gare: Text 5 min zu Fuß, auf dem Stadtplan 2.5 km, etwa 31 min
+H · Zeile 11: Strang 1: Weg feuerwache (kirchacker) – grand hôtel de la gare: Text 9 km, auf dem Stadtplan 2.5 km
+
+1 Fehler, 3 Hinweise.

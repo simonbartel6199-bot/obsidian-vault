@@ -37,6 +37,13 @@ Jede Welt hat ihre eigene geplante Aufgabe. Sie nennt nur die Welt, der Ablauf s
   - Danach die offenen Skriptbefunde aus `/tmp/nacht_befunde.json` (nur `befunde`, nie `gedeckt`), 🆕 hinter jedem, dessen `fp` nicht in `/tmp/stand_alt.json` steht: 3 · Fahrzeuge (`fuhrpark`, `masse_bilanz`, `hersteller_kw_ps`, `hersteller_abweichung` mit Herstellerwert, Quelle und Abrufdatum). 4 · Doppelte Nummern, Namen, Aliase und Verweise, mit der Frage „zusammenlegen, neu vergeben oder gewollt (dann Ausnahmenregister)?“. 5 · Gleiche Sätze in mehreren Bänden (`satz_doppelt`) nach Bandpaar. 6 · Namensregister (`ohne_registereintrag`, `zaehler_abweichend`). 7 · Seltene typ-Werte und Sonstiges. Leere Abschnitte weglassen.
   - Wo eine Ausnahme vorgeschlagen wird, so formulieren, dass das Skript sie erkennt: Kennzeichen (Funkrufname, Nummer, Name mit (vor)/(nach), Alias, Satzanfang) oder Prüfungstitel in die Spalte Element, betroffene Bände in Backticks in die Spalte Dokument.
 
+## Firbrook II (zurzeit ausgeschaltet)
+
+Kopie von Firbrook ohne die Hauptfiguren (Simon, 27.12.2026); eingeschaltet wird sie, wenn Simon die Welt mit Leben füllt.
+
+- **Lesen:** wie bei Firbrook, mit den Dateien dieser Welt: zuerst `Bände/Ausnahmenregister II.md` ganz; was dort steht, ist nie ein Befund. Alle Notizen heißen „<Name> II.md“, Links „[[<Name> II|<Name>]]“ (Werkzeuge/ii_namen.py); das ist kein Befund. *(offen)* bei Stellen ohne Person, leere Erzählgrundlagen und fehlende Hauptfiguren sind gewollt.
+- **Nichts geändert**, **Viele große Änderungen**, **Festlegungen von Simon** und **Melden** wie bei Firbrook.
+
 ## Klonkriege
 
 - **Lesen:** zuerst die Startseite `Klonkriege.md`, vor allem „Hinweise“ mit den Kanon-Regeln; ein Verstoß dagegen ist ein Befund. Zum Gegenprüfen die Weltdatenbank nutzen (`Werkzeuge/README.md`): `python3 weltdb.py ding`, `verbindung`, `zeitleiste`, `mitglieder`, `suche`. Bei mehr als 30 geänderten Notizen die mit den größten Änderungen zuerst. Höchstens 15 Befunde.
