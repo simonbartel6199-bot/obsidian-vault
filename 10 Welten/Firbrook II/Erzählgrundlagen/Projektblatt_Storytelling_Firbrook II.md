@@ -21,7 +21,11 @@ dokumentart: leitfaden
 
 ## 2 · Hauptfiguren
 
-*(offen)*
+**Rahmen:** wahrscheinlich sechs, vier Frauen und zwei Männer. Eine der Frauen fährt die Corvette mit der Startnummer 87 bei FBM Racing ([[Vereinsbuch_Motorsport II#6.2 · FBM Racing, Firbrook|Vereinsbuch Motorsport]]).
+
+**Zueinander:** Sie haben losen Kontakt und laufen sich oft über den Weg. Daraus sollen sich Freundschaften und Beziehungen harmonisch entwickeln.
+
+**Wer sie sind:** *(offen)*
 
 ## 3 · Wohnorte
 

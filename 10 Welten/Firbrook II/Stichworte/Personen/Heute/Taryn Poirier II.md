@@ -23,14 +23,14 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - arbeitet in der Werkstatt von Morcant Griffin und fährt für Firglen Racing den Audi mit der Startnummer 87
-- Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt (Vereinsbuch Motorsport). *(Entwurf)*
+- Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt (Vereinsbuch Motorsport)
 - Audi RS 3 LMS TCR
 - Firglen Racing, Candlewick
 - Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, aus Candlewick; fährt den Audi RS 3 LMS TCR „Tomcat“
 - Richtet unter der Woche die Autos des Dorfes und schraubt vor jedem Rennen am eigenen Wagen mit
 - Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt
 - Verliert ungern gegen Cariad Leone und jubelt trotzdem bei jedem ihrer Siege am lautesten
-- Will einmal eine ganze Saison ohne Kratzer am „Tomcat“ schaffen. *(Entwurf)*
+- Will einmal eine ganze Saison ohne Kratzer am „Tomcat“ schaffen
 
 ## Verbunden mit
 - [[Candlewick II|Candlewick]] · [[Morcant Griffin II|Morcant Griffin]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]] · [[Cariad Leone II|Cariad Leone]]
