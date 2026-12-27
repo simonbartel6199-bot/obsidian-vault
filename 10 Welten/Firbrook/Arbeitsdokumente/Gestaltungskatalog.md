@@ -139,13 +139,13 @@ Farben der Vereine der Stadt, für Bauten, Licht und Schmuck, die zu einem Verei
 | Fußballverein, Farbe 3 | Schwarz, hex **#000000**, rgb (0, 0, 0) | Stadion (ST-41) |
 | Fußballverein, Farbe 4 | Dunkelrot, hex **#70071c**, rgb (112, 7, 28) | Stadion (ST-41) |
 | Fußballverein, Farbe 5 | Leuchtrot, hex **#ed0404**, rgb (237, 4, 4) | Stadion (ST-41) |
-| Handballverein, Farbe 1 | Blau, hex **#0038a8**, rgb (0, 56, 168) *(Farbname Entwurf)* | Arena (ST-35) |
-| Handballverein, Farbe 2 | Rot, hex **#ce1126**, rgb (206, 17, 38) *(Farbname Entwurf)* | Arena (ST-35) |
+| Handballverein, Farbe 1 | Blau, hex **#0038a8**, rgb (0, 56, 168) | Arena (ST-35) |
+| Handballverein, Farbe 2 | Rot, hex **#ce1126**, rgb (206, 17, 38) | Arena (ST-35) |
 | Handballverein, Farbe 3 | Weiß, hex **#ffffff**, rgb (255, 255, 255) | Arena (ST-35) |
-| Handballverein, Farbe 4 | Orange, hex **#ff4c00**, rgb (255, 76, 0) *(Farbname Entwurf)* | Arena (ST-35) |
-| Handballverein, Farbe 5 | Anthrazit, hex **#2e2e2e**, rgb (46, 46, 46) *(Farbname Entwurf)* | Arena (ST-35) |
-| Eishockeyverein, Farbe 1 | Violett, hex **#241773**, rgb (36, 23, 115) *(Farbname Entwurf)* | Arena (ST-35) |
-| Eishockeyverein, Farbe 2 | Altgold, hex **#9e7c0c**, rgb (158, 124, 12) *(Farbname Entwurf)* | Arena (ST-35) |
-| Eishockeyverein, Farbe 3 | Blau, hex **#003594**, rgb (0, 53, 148) *(Farbname Entwurf)* | Arena (ST-35) |
+| Handballverein, Farbe 4 | Orange, hex **#ff4c00**, rgb (255, 76, 0) | Arena (ST-35) |
+| Handballverein, Farbe 5 | Anthrazit, hex **#2e2e2e**, rgb (46, 46, 46) | Arena (ST-35) |
+| Eishockeyverein, Farbe 1 | Violett, hex **#241773**, rgb (36, 23, 115) | Arena (ST-35) |
+| Eishockeyverein, Farbe 2 | Altgold, hex **#9e7c0c**, rgb (158, 124, 12) | Arena (ST-35) |
+| Eishockeyverein, Farbe 3 | Blau, hex **#003594**, rgb (0, 53, 148) | Arena (ST-35) |
 | Eishockeyverein, Farbe 4 | Schwarz, hex **#000000**, rgb (0, 0, 0) | Arena (ST-35) |
-| Eishockeyverein, Farbe 5 | Gelb, hex **#ffd100**, rgb (255, 209, 0) *(Farbname Entwurf)* | Arena (ST-35) |
+| Eishockeyverein, Farbe 5 | Gelb, hex **#ffd100**, rgb (255, 209, 0) | Arena (ST-35) |
