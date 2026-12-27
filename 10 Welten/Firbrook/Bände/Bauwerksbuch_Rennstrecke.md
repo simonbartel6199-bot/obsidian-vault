@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Buch über die Rennstrecke mit ihren Bauten. Es greift die baulichen Fakten aus dem Gebäudeführer (ST-44) auf und vertieft sie: wie die Anlage wirkt, wie man sie erlebt, wie sie genutzt wird und wie sie entstanden ist. Maße stehen im Gebäudeführer; weicht dieses Buch davon ab, ist es ein Fehler. Bei Widerspruch zwischen Text und Plan gilt der Plan.
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 ---
 

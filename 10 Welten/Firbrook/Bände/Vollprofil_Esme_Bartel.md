@@ -93,7 +93,7 @@ Die Garderobe im Einzelnen steht im Kleiderschrank.
 
 **Was sie gut kann, was nicht.** Sie hat ein Auge für Farben, Brautsträuße sind ihre Spezialität, und mit Kundinnen und Kunden kann sie so gut, dass jeder mit mehr Blumen geht, als er wollte. Trauernde behandelt sie behutsam, ohne dass es aufgesetzt wirkt. Schlecht ist sie in allem, was mit Zahlen zu tun hat: Bestellungen, Kalkulation, Rechnungen. Das macht Kira.
 
-**Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann, ist *(offen)*. Danach würde sie den Laden gern mit Kira zusammen führen.
+**Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann, weiß sie noch nicht. Danach würde sie den Laden gern mit Kira zusammen führen.
 
 **Wirtschaftliche Lage.** Sie verdient rund **2.600 €** brutto, also etwa 1.800 € netto. Davon gehen rund 650 € warm für die Dachwohnung in der Zunftgasse ab und grob 350 € für Leasingrate, Versicherung und Tanken des Yaris, den sie als Jahreswagen least (Kapitel XII). Was übrig bleibt, landet zu einem guten Teil im Kleiderschrank: Neue Kleider, Tops und Stiefel kauft sie gern und oft, und am Monatsende ist das Konto entsprechend leer. Sparen ist nicht ihre Stärke. Die Saint-Laurent-Tasche hat ihr die Großmutter zur Gesellenprüfung geschenkt. Esme nennt sie trotzdem „meine beste Investition“.
 

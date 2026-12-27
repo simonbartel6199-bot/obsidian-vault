@@ -9,7 +9,7 @@ dokumentart: kanon
 
 **Dieser Band führt die Sozialstruktur.** Zahlen, Altersaufbau, Haushalte, Eigentum und Mieten stehen hier und nur hier; Stadtbuch und Viertelbände verweisen darauf.
 
-**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, für Neues.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 ---
 

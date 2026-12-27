@@ -7,7 +7,7 @@ dokumentart: kanon
 
 **Er regelt nicht:** die Stadt als Ganzes (Stadtbuch), die Bauwerke im Einzelnen (Gebäudeführer ST-20 bis ST-25, ST-61), die Organisationen (Organisationsbände), Zahlen der Sozialstruktur (Gesellschaftsstruktur), die Menschen im Einzelnen (Buch der Menschen Firbrooks) und Lage und Maße im Einzelnen (Stadtplan).
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes, *(Vorschlag)* für Neues.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, *(Vorschlag)* für Neues.
 
 ---
 

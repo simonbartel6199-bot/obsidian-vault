@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Fuhrparkdokument Privatfahrzeuge
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 **Gliederung:** 1 Zuschnitt · 2 Übersicht · 3 Fahrzeuge · 4 Rennwagen.
 
@@ -35,7 +35,7 @@ dokumentart: kanon
 | Campervan | Tristan Gallant | Kastenwagen, neu gekauft | 2026 | Sunlight IBEX 604D auf VW Crafter 4MOTION | 5,99 × 2,04 × 2,72 m | fahrbereit rund 3.062 kg, zul. Gesamtmasse 3.500 kg | Blandovikastraße 3, Unterstand hinten |
 | 208 | Rhiannon MacPherson | Hybrid-Kleinwagen | 2026 | Peugeot 208 Hybrid 110 e-DSC6 | 4,06 × 1,75 × 1,43 m | zul. Gesamtmasse 1.690 kg | MacPherson-Hof, Carport |
 | Bonneville | Cilian MacPherson | Motorrad im Umbau zum Café-Racer | 1968 | Triumph Bonneville T120 | — | — | MacPherson-Hof, Werkstattecke der Scheune |
-| T40 | Cilian MacPherson | Motorrad, bestellt, Lieferung Frühjahr 2027 | 2027 | Triumph Bonneville T40 | Länge *(offen)* × 0,82 × 1,08 m | fahrfertig 191 kg | MacPherson-Hof, Scheune |
+| T40 | Cilian MacPherson | Motorrad, bestellt, Lieferung Frühjahr 2027 | 2027 | Triumph Bonneville T40 | 0,82 m breit, 1,08 m hoch, Radstand 1,42 m | fahrfertig 191 kg | MacPherson-Hof, Scheune |
 | Shelby | Senara O'Halloran | Sportwagen, Oldtimer | 1967 | Shelby GT500 Fastback | 4,74 × 1,80 × 1,31 m | Leergewicht rund 1.490 kg | Kurstraße 5, Remise, Tor 4 |
 | RS 5 | Mághnus und Bronagh O'Halloran; im Winter fährt ihn Senara | Plug-in-Hybrid | 2026 | Audi RS 5 Limousine e-hybrid quattro | 4,90 × 1,95 × 1,43 m | Leergewicht 2.355 kg, zul. Gesamtmasse 2.905 kg | Kurstraße 5, Remise, Tor 3 |
 

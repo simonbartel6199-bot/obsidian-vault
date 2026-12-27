@@ -5,9 +5,9 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**129 Entwürfe, 10 offene Punkte in 12 Dateien.**
+**129 Entwürfe, 1 offene Punkte in 7 Dateien.**
 
-## Plaene/Stadtplan_Skript.py (75)
+## Plaene/Stadtplan_Skript.py (74)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
@@ -44,7 +44,6 @@ dokumentart: arbeit
 |  | 2627 | Entwurf | # Volkshochschule (ST-19): achteckiger Treppenturm hinten, Durchmesser ca. 4,5 m (Entwurf) |
 |  | 2729 | Entwurf | # Paradiesgarten (Entwurf): Laubengang an der Mauer, Wegekreuz mit Brunnen, Pavillon |
 |  | 2769 | Entwurf | # ---- Grundrisse der fertigen Bauwerke (Entwurf): Altstadt — Zeichnung nach dem Gebäudeführer ---- |
-|  | 2949 | offen | # ST-10 Stadtmauer (offen): Mauer 2 m, 36 Mauertürme im Wechsel halbrund und viereckig, vier Torburgen 22 x 22 m, zwei Wassertore |
 |  | 3261 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Süd ---- |
 |  | 3333 | Entwurf | # ---- Stufe e (Entwurf): Häuser in West — Trelleborg aufgelockert ---- |
 |  | 3349 | Entwurf | # ---- Stufe e (Entwurf): Häuser in Nordwest — Cottages nach Bibury auf großen Grundstücken ---- |
@@ -154,21 +153,6 @@ dokumentart: arbeit
 | Aus der Geschichte | 26 | Entwurf | / Mo 21.12.2026 / 11:34 / Hauptwache / Schneehöhe 94 cm / Advent im Tal, Kapitel 1 *(Entwurf)* / |
 | Aus der Geschichte | 27 | Entwurf | / Mo 21.12.2026 / 17:02 / Burgstraße / −4 °C / Advent im Tal, Kapitel 1 *(Entwurf)* / |
 
-## Bände/Organisationsband_Feuerwehr.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1862 · Gründung nach dem Brand | 37 | offen | Bis 1862 löscht die Stadt mit einer Pflichtfeuerwehr: Jeder Hausbesitzer stellt Eimer und Mann, geführt vom Rat. Im Frühjahr 1862 brennt ein Speicher am Mühlkan |
-| Sonderfälle | 596 | offen | - **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang *(je Obj |
-| Wer sich kümmert | 622 | offen | / **Notfallseelsorge der Kirche** / kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an  |
-
-## Bände/Gebaeudefuehrer.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Gebäudeführer | 18 | offen | **Baujahre** stehen *(offen)*, wo Geschichte und Quellen noch nichts festlegen; die Adressen folgen den Adresstabellen der Viertel- und Ortsbände. |
-| ST-54 · Roter Turm · **A** | 1057 | offen | **Nutzung heute**. Der Turm hat drei Rollen zugleich: Er ist das **Museum der frühen Stadtgeschichte**, gezeigt nur mit Führung in kleinen Gruppen, weil es nur  |
-
 ## Erzählgrundlagen/Einsatzchronik_Firbrook.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -176,33 +160,15 @@ dokumentart: arbeit
 | Einsatzchronik Firbrook | 22 | Entwurf | / Mo 21.12.2026 / 0:31 / B 1 Mülltonne / Eannaplatz / TLF 20/40 (1/24-1); HLF 20 (1/46-1) bereits vorweg / HLF an der Einsatzstelle 0:41, Mülltonne mit einem C- |
 | Einsatzchronik Firbrook | 23 | Entwurf | / Mo 21.12.2026 / 10:38 / B BMA / Haus am Eannaplatz, Feldrainweg 27a / HLF 20 (1/46-1), TLF 20/40 (1/24-1), DLK (1/34-1), KdoW C-Dienst (1/10-2); B-Dienst (1/1 |
 
-## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
+## Bände/Organisationsband_Feuerwehr.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 2 · Übersicht | 38 | offen | / T40 / Cilian MacPherson / Motorrad, bestellt, Lieferung Frühjahr 2027 / 2027 / Triumph Bonneville T40 / Länge *(offen)* × 0,82 × 1,08 m / fahrfertig 191 kg /  |
-
-## Bände/Organisationsband_Polizei.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Feste und Jahrestage | 541 | offen | / **Tag der offenen Tür der Polizeiinspektion** / *(Termin offen)* / Kapitel 8 / |
+| 1862 · Gründung nach dem Brand | 37 | offen | Bis 1862 löscht die Stadt mit einer Pflichtfeuerwehr: Jeder Hausbesitzer stellt Eimer und Mann, geführt vom Rat. Im Frühjahr 1862 brennt ein Speicher am Mühlkan |
 
 ## Bände/Viertelband_Gartenfeld.md (1)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Adressen | 436 | Entwurf | / Frischemarkt Yılmaz / Thibodeaustraße 5 *(Entwurf)* / |
-
-## Bände/Vollprofil_Esme_Bartel.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| IV · Beruf | 96 | offen | **Wie sie zu ihrer Arbeit steht.** Es ist ihre Berufung, auch wenn sie das selten so nennt (Kapitel III, Verborgenes). Sie will den Meister machen; wie und wann |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Privates Netz Firbrook | 12 | offen | **Es regelt nicht:** die einzelne Figur ([[Vollprofile/Vollprofile]]), die Verbindungen der acht zu allen anderen Menschen im Tal ([[Privates_Netz_Firbrook_Umfe |
 

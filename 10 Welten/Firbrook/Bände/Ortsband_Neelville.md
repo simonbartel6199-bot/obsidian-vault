@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Ortsband Neelville
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 **Zweck:** der Band über das Dorf Neelville im Vorland vor der Engstelle. Er regelt nicht Gebäude (Gebäudeführer), die Feuerwehr als Organisation (Organisationsband Feuerwehr) und die Geschichte des Tals (Geschichtsbuch).
 

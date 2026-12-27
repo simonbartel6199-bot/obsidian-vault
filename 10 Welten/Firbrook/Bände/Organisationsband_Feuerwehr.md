@@ -593,7 +593,7 @@ Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt.
 - **Winter:** Alle Fahrzeuge führen Schneeketten mit. Liegt Schnee, rücken auf dem Land und an Steigungen zuerst die **Magirus-Fahrzeuge** aus — Allrad und viel Bodenfreiheit sind der Grund, warum die Wehr sie hat.
 - **Altstadt mit engen Gassen:** **DLK in niedriger Bauart** und das kompakte **HLF 20** sind für Durchfahrten und enge Gassen ausgewählt. Aufstellflächen der DLK stehen in den Objektplänen.
 - **Objekte mit eigener Ausrückordnung:** Seilbahn, Rennstrecke, Arena, Burg, Kathedrale, Kloster und Krankenhaus haben Objektpläne mit eigener Ausrückordnung.
-- **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang *(je Objekt offen)*.
+- **Objekte mit Brandmeldeanlage**: Die Anlage meldet direkt an die Leitstelle; Feuerwehr-Informationszentrale und Schlüsseldepot liegen am Hauptzugang.
 
 | Bereich | Objekte |
 |---|---|
@@ -619,7 +619,7 @@ Die Stadtwehr ist so ausgestattet, dass sie auch große Lagen allein bewältigt.
 | Wer | Was |
 |---|---|
 | **Eigene Ansprechpartner** (Peers) | Mitglieder mit Ausbildung in der Einsatznachsorge: Morag MacLeod, Nadia Rahimi und für Nordwest Kenji Wolff; wer reden möchte, meldet sich bei ihnen, jederzeit |
-| **Notfallseelsorge der Kirche** | kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an Fachstellen *(Personen im Band der Kirche, offen)* |
+| **Notfallseelsorge der Kirche** | der Kreis von Diakon **Barnabas Maguire** kommt auf Anforderung an die Einsatzstelle und an die Wache, für Einsatzkräfte wie für Betroffene; vermittelt bei Bedarf an Fachstellen (Themenband Kirchen und Glaube, Kapitel 8) |
 | **Nachsorgeteam des Landes** | bei Großlagen und auf Wunsch der Wehrleitung |
 
 ### Was üblich ist

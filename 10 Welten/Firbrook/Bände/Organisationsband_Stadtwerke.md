@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Organisationsband Stadtwerke Firbrook
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Regeln: `Leitfaden Organisationsband.md` · Träger: Organisationsband Stadtverwaltung · Gebäude: Gebäudeführer ST-11 (Wasserturm), ST-45 (Heizkraftwerk) · Fahrzeuge: Fuhrparkdokument Stadtwerke · Netze und Anlagen: Themenband Infrastruktur*
 

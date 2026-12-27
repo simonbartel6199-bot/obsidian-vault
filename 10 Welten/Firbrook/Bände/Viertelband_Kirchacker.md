@@ -7,7 +7,7 @@ dokumentart: kanon
 
 **Er regelt nicht:** die Stadt als Ganzes (Stadtbuch), die Bauwerke im Einzelnen (Gebäudeführer ST-39 bis ST-43, ST-56), die Hauptwache im Einzelnen (Dienstgebäudebuch Feuerwache), die Organisationen (Organisationsbände), Zahlen der Sozialstruktur (Gesellschaftsstruktur), die Menschen im Einzelnen (Buch der Menschen Firbrooks) und Lage und Maße im Einzelnen (Stadtplan).
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes, *(Vorschlag)* für Neues.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes, *(Vorschlag)* für Neues.
 
 ---
 

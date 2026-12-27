@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Organisationsband Rennstrecke Firbrook
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Regeln: `Leitfaden Organisationsband.md` · Bauwerk: Bauwerksbuch Rennstrecke, Gebäudeführer ST-44 · Träger und Ausrichter der Rennen: Automobilclub Salzpass im Buch der kleinen Vereine · Brandsicherheitswachen: Organisationsband Feuerwehr · Sanitätsdienst: Organisationsband Rettungsdienst · Termine: Terminregister*
 

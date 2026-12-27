@@ -2946,10 +2946,10 @@ for k, i in enumerate(_ord):
     if k == 1:
         for sg in (-1, 1): _g(_kreis(STEGE_P[i] + kn * 1.6 * sg, 0.7, 8), P["fels"], "ST-13 Pfeiler aus Kalkstein im Wasser", 1.0, 0.2)
     GRUNDRISSE.append(("ST-13", "Steg " + _stegart[k].split(":")[0].split(",")[0], Q))
-# ST-10 Stadtmauer (offen): Mauer 2 m, 36 Mauertürme im Wechsel halbrund und viereckig, vier Torburgen 22 x 22 m, zwei Wassertore
+# ST-10 Stadtmauer: Mauer 2 m, 36 Mauertürme im Wechsel halbrund und viereckig, vier Torburgen 22 x 22 m, zwei Wassertore
 _ring = np.r_[ALTSTADT, ALTSTADT[:1]]
 _area_sign = np.sign(np.sum(ALTSTADT[:, 0] * np.roll(ALTSTADT[:, 1], -1) - np.roll(ALTSTADT[:, 0], -1) * ALTSTADT[:, 1]))
-_ln(_ring, P["fels"], 2.0, "ST-10 Stadtmauer aus Kalkbruchstein, unten ca. 2 m stark, Wehrgang 1,5 m mit Pultdach (offen)")
+_ln(_ring, P["fels"], 2.0, "ST-10 Stadtmauer aus Kalkbruchstein, unten ca. 2 m stark, Wehrgang 1,5 m mit Pultdach")
 _md = _dicht(_ring, 1.0); _ms = np.r_[0, np.cumsum(np.hypot(*np.diff(_md, axis=0).T))]
 def _aussen(i):
     t_ = _md[min(i + 2, len(_md) - 1)] - _md[max(i - 2, 0)]; t_ /= np.hypot(*t_); n_ = np.array([t_[1], -t_[0]]) * _area_sign
@@ -2965,9 +2965,9 @@ for k in range(36):
     t_, n_ = _aussen(i)
     if k % 2 == 0:
         hb = np.array([c_ + 3.5 * (math.cos(a_) * t_ + math.sin(a_) * n_) for a_ in np.linspace(0, math.pi, 13)])
-        _g(hb, P["fels"], "ST-10 halbrunder Schalenturm, 7 m, zur Stadt offen, Kegeldach (offen)", 1.0, 0.4)
+        _g(hb, P["fels"], "ST-10 halbrunder Schalenturm, 7 m, zur Stadt offen, Kegeldach", 1.0, 0.4)
     else:
-        _g(np.array([c_ - t_ * 3.5 - n_ * 1, c_ + t_ * 3.5 - n_ * 1, c_ + t_ * 3.5 + n_ * 6, c_ - t_ * 3.5 + n_ * 6]), P["fels"], "ST-10 viereckiger Mauerturm, 7 m, Zeltdach (offen)", 1.0, 0.4)
+        _g(np.array([c_ - t_ * 3.5 - n_ * 1, c_ + t_ * 3.5 - n_ * 1, c_ + t_ * 3.5 + n_ * 6, c_ - t_ * 3.5 + n_ * 6]), P["fels"], "ST-10 viereckiger Mauerturm, 7 m, Zeltdach", 1.0, 0.4)
     _turm_i += 1
 TURM_ABSTAND = _fs[-1] / 36
 _torname = {}
@@ -2975,20 +2975,20 @@ for nm, h_ in ALT_HAUPT.items():
     for q in _schnitt(h_, _ring): _torname[tuple(np.round(q, 3))] = nm.split("(")[0].strip().replace("straße", "tor")
 for q, u_, v_, nm in TORBURGEN:
     _LT = lambda a, b, c, e: np.array([q + u_ * a + v_ * c, q + u_ * b + v_ * c, q + u_ * b + v_ * e, q + u_ * a + v_ * e])
-    _g(_LT(-12, 10, -11, 11), P["weg"], f"ST-10 {nm}: Torburg 22 x 22 m, Zwinger (offen)", 0.9, 0.3)
-    _g(_LT(-12, 0, -6, 6), P["bau"], f"ST-10 {nm}: Torturm 12 x 12 m über der Durchfahrt, ca. 30 m (offen)", 1.0, 0.6)
+    _g(_LT(-12, 10, -11, 11), P["weg"], f"ST-10 {nm}: Torburg 22 x 22 m, Zwinger", 0.9, 0.3)
+    _g(_LT(-12, 0, -6, 6), P["bau"], f"ST-10 {nm}: Torturm 12 x 12 m über der Durchfahrt, ca. 30 m", 1.0, 0.6)
     for sg in (-1, 1):
-        _g(_LT(0, 10, sg * 10, sg * 11), P["fels"], f"ST-10 {nm}: Zwingermauer (offen)", 1.0, 0.3)
-        _g(_kreis(q + u_ * 6 + v_ * sg * 7.5, 3.5, 20), P["bau"], f"ST-10 {nm}: runder Flankenturm am Vortor (offen)", 1.0, 0.5)
-    _g(_LT(-12.5, 10.5, -3.5, 3.5), P["papier"], f"ST-10 {nm}: Durchfahrt 7 m breit, 7 m hoch, für die Straßenbahn (offen)", 1.0, 0.3)
+        _g(_LT(0, 10, sg * 10, sg * 11), P["fels"], f"ST-10 {nm}: Zwingermauer", 1.0, 0.3)
+        _g(_kreis(q + u_ * 6 + v_ * sg * 7.5, 3.5, 20), P["bau"], f"ST-10 {nm}: runder Flankenturm am Vortor", 1.0, 0.5)
+    _g(_LT(-12.5, 10.5, -3.5, 3.5), P["papier"], f"ST-10 {nm}: Durchfahrt 7 m breit, 7 m hoch, für die Straßenbahn", 1.0, 0.3)
     GRUNDRISSE.append(("ST-10", nm, _LT(-12, 10, -11, 11)))
 for q in _wtore:
     q = np.asarray(q, float); i = int(np.argmin(np.hypot(*(_KD - q).T)))
     k_ = _KD[min(i + 3, len(_KD) - 1)] - _KD[max(i - 3, 0)]; k_ /= np.hypot(*k_); kn = np.array([-k_[1], k_[0]])
     for sg in (-1, 1):
         c_ = q + kn * sg * 8.0
-        _g(np.array([c_ - k_ * 3 - kn * 3, c_ + k_ * 3 - kn * 3, c_ + k_ * 3 + kn * 3, c_ - k_ * 3 + kn * 3]), P["fels"], "ST-10 Wassertor: viereckiger Turm am Ufer (offen)", 1.0, 0.4)
-    _ln(np.array([q - kn * 5, q + kn * 5]), P["kontur"], 0.5, "ST-10 Wassertor: Rundbogen 10 m mit Gitter aus Eisen über dem Kanal (offen)")
+        _g(np.array([c_ - k_ * 3 - kn * 3, c_ + k_ * 3 - kn * 3, c_ + k_ * 3 + kn * 3, c_ - k_ * 3 + kn * 3]), P["fels"], "ST-10 Wassertor: viereckiger Turm am Ufer", 1.0, 0.4)
+    _ln(np.array([q - kn * 5, q + kn * 5]), P["kontur"], 0.5, "ST-10 Wassertor: Rundbogen 10 m mit Gitter aus Eisen über dem Kanal")
 # Beschriftung
 for nr, nm, poly in GRUNDRISSE:
     if nr in ("ST-10", "ST-11", "ST-12", "ST-13"): continue
