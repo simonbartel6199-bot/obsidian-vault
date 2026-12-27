@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**4 Entwürfe, 72 offene Punkte in 14 Dateien.**
+**0 Entwürfe, 72 offene Punkte in 12 Dateien.**
 
 ## Bände/Hausbuch_Moenchsufer_54.md (13)
 
@@ -110,30 +110,16 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
-| 2 · Hauptfiguren | 24 | offen | *(offen)* |
-| 3 · Wohnorte | 28 | offen | *(offen)* |
-| 4 · Wege | 32 | offen | *(offen)* |
+| 2 · Hauptfiguren | 28 | offen | **Wer sie sind:** *(offen)* |
+| 3 · Wohnorte | 32 | offen | *(offen)* |
+| 4 · Wege | 36 | offen | *(offen)* |
 
-## Bände/Vereinsbuch_Motorsport.md (3)
+## Bände/Vereinsbuch_Motorsport.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.2 · Firglen Racing, Candlewick | 119 | Entwurf | **Taryn Poirier (29), Fahrerin, Startnummer 87** — Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, aus Candlewick; fährt den Audi RS 3 LMS TCR „Tomcat |
 | 6.2 · FBM Racing, Firbrook | 309 | offen | / **Fahrer** / *(offen)*, Sadie Redmond (24) / |
 | 6.2 · FBM Racing, Firbrook | 315 | offen | **N. N. *(offen)*, Fahrer, Startnummer 87** — fährt die weiße Valvoline-Corvette. |
-
-## Bände/Oertliches_Netz_Candlewick.md (2)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 2.1 · Main Street | 42 | Entwurf | / Taryn Poirier → Morcant Griffin / Kfz-Mechatronikerin in seiner Werkstatt und Fahrerin in seinem Rennteam *(Entwurf)* / |
-| 2.1 · Main Street | 43 | Entwurf | / Taryn Poirier ↔ Cole Bobby / er ist ihr Renningenieur; sie stimmen den „Tomcat“ gemeinsam ab *(Entwurf)* / |
-
-## Bände/Buch_der_Menschen_Doerfer.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Leise Verbindungen | 330 | Entwurf | **Taryn Poirier (29), Kfz-Mechatronikerin** — arbeitet in der Werkstatt von Morcant Griffin und fährt für Firglen Racing den Audi mit der Startnummer 87. Schrei |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
 
