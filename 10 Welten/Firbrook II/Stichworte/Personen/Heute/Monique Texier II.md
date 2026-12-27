@@ -14,7 +14,7 @@ wohnort: ["[[Kirchacker II|Kirchacker]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Monique Bartel
+# Monique Texier
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 

@@ -26,10 +26,10 @@ dokumentart: kanon
 | **Grundstücksfläche** | 34,5 × 54 m, rund 1.863 m², bis an den Kanal: Garten hinter der Mauer rund 1.310 m², der öffentliche Uferweg rund 173 m², das Ufer rund 369 m² |
 | **Baujahr** | 1850 |
 | **Stil** | englisches Steincottage aus honigfarbenem Kalkbruchstein, zweigeschossig und traufständig zum Uferweg, mit einstöckigem Anbau nach Norden, Steinplattendach mit Gaube, salbeigrüne Haustür |
-| **Bewohner** | keine; das Haus steht leer, seit Gérald und Isabel Bartel ins Pflegeheim am Feldrainweg 27a gezogen sind |
-| **Eigentum oder Miete** | Eigentum von Gérald und Isabel Bartel |
+| **Bewohner** | keine; das Haus steht leer, seit Gérald und Isabel Texier ins Pflegeheim am Feldrainweg 27a gezogen sind |
+| **Eigentum oder Miete** | Eigentum von Gérald und Isabel Texier |
 
-> **Kanon-Grundsatz:** Das Haus bleibt, wie Gérald und Isabel Bartel es hatten. Neu sind nur Technik und Einrichtung, nie der Baukörper.
+> **Kanon-Grundsatz:** Das Haus bleibt, wie Gérald und Isabel Texier es hatten. Neu sind nur Technik und Einrichtung, nie der Baukörper.
 
 ---
 
@@ -51,7 +51,7 @@ Im Westen grenzt es an Nr. 56, im Osten an Nr. 52, im Norden an die Gärten am F
 **Rückwärtiger Bereich.** Hinter dem Haus steht der **Anbau** mit dem Esszimmer, und westlich daneben, parallel zu ihm, liegt die **Terrasse**. Dahinter Rasen bis zum Schuppen, im Nordwesten der **Feuerplatz** und der **Walnussbaum**, an der Westgrenze das **Staudenbeet**. Von der Terrasse führen Trittplatten zum Schuppen und ein Plattenweg zum Kiesplatz.
 
 **Besonderheiten.**
-- **Das Ufer:** Jenseits des Weges gehört der Grasstreifen bis an die Mauer von 1927 zum Grundstück. Dort steht der alte **Apfelbaum am Wasser**, den Isabel Bartel gepflanzt hat, und eine **Holzbank** mit Blick auf den Kanal. Wer auf dem Uferweg vorbeigeht, geht zwischen Garten und Ufer hindurch.
+- **Das Ufer:** Jenseits des Weges gehört der Grasstreifen bis an die Mauer von 1927 zum Grundstück. Dort steht der alte **Apfelbaum am Wasser**, den Isabel Texier gepflanzt hat, und eine **Holzbank** mit Blick auf den Kanal. Wer auf dem Uferweg vorbeigeht, geht zwischen Garten und Ufer hindurch.
 - **Wegerecht:** Die Zufahrt zum Kiesplatz läuft als Kiesweg von 3 m Breite und rund 18 m Länge vom Fenchelweg zwischen Nr. 13 und Nr. 11 herunter. Das Wegerecht ist im Grundbuch eingetragen und so alt wie die Häuser am Fenchelweg.
 - **Der Uferweg** über das Grundstück ist öffentlich; das steht ebenfalls im Grundbuch, seit die Stadt das Mönchsufer als Weg führt.
 - **Hochwassermarke von 1927** an der Südwand des Hauses, eingehauen von Wilfred Crowther.
@@ -74,7 +74,7 @@ Im Westen grenzt es an Nr. 56, im Osten an Nr. 52, im Norden an die Gärten am F
 
 **Anbauten.** An der Nordseite der Küche steht ein einstöckiger **Anbau**, außen 5 × 5,5 m, aus demselben Kalkbruchstein wie das Haus, mit einem Pultdach aus Steinplatten, das unter der Traufe des Hauses ansetzt. Er ist so alt wie das Haus und war immer das Esszimmer. Fenster gehen nach Norden in den Garten und nach Osten zum Kiesplatz.
 
-**Zustand.** Gepflegt und sorgfältig erhalten; man sieht dem Haus von außen nichts Neues an. Innen ist die **Heizung** erneuert, von Haustechnik Bartel: eine **Wärmepumpe**, deren Innenteil im Hauswirtschaftsraum im Obergeschoss sitzt; die Außeneinheit steht unauffällig am Ostgiebel. Die Heizkörper unter den Fenstern sind die alten gusseisernen **Rippenheizkörper**, frisch lackiert.
+**Zustand.** Gepflegt und sorgfältig erhalten; man sieht dem Haus von außen nichts Neues an. Innen ist die **Heizung** erneuert, von Haustechnik Texier: eine **Wärmepumpe**, deren Innenteil im Hauswirtschaftsraum im Obergeschoss sitzt; die Außeneinheit steht unauffällig am Ostgiebel. Die Heizkörper unter den Fenstern sind die alten gusseisernen **Rippenheizkörper**, frisch lackiert.
 
 ---
 
@@ -204,7 +204,7 @@ An der Westgrenze, neben der Terrasse, blüht im Sommer das **Staudenbeet** mit 
 
 ### Ufer
 
-**Ufer, 34,5 × 10,7 m.** Jenseits des öffentlichen Uferwegs, zwischen Weg und Wasser, liegt der Grasstreifen, der zum Grundstück gehört. Im Westen steht der alte **Apfelbaum**, den Isabel Bartel gepflanzt hat. Weiter östlich steht die **Holzbank** mit Blick auf den Mühlkanal. Entlang der niedrigen **Mauer von 1927** bleibt ein Streifen ungemäht, in dem im Sommer **Wildblumen** blühen. In der Achse des Gartentors führen zwei Stufen über die Mauer auf einen kleinen **Holzsteg**, 1,2 m breit, der ein Stück aufs Wasser hinausreicht.
+**Ufer, 34,5 × 10,7 m.** Jenseits des öffentlichen Uferwegs, zwischen Weg und Wasser, liegt der Grasstreifen, der zum Grundstück gehört. Im Westen steht der alte **Apfelbaum**, den Isabel Texier gepflanzt hat. Weiter östlich steht die **Holzbank** mit Blick auf den Mühlkanal. Entlang der niedrigen **Mauer von 1927** bleibt ein Streifen ungemäht, in dem im Sommer **Wildblumen** blühen. In der Achse des Gartentors führen zwei Stufen über die Mauer auf einen kleinen **Holzsteg**, 1,2 m breit, der ein Stück aufs Wasser hinausreicht.
 
 ---
 

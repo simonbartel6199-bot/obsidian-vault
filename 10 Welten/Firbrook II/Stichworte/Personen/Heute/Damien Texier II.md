@@ -7,21 +7,21 @@ aliases: ["F2-P-01531"]
 alter: 56
 viertel: ["[[Kirchacker II|Kirchacker]]"]
 organisation: []
-rolle: "Haustechnik Bartel; Haustechnik Bartel, Heizung, Sanitär und Elektro"
+rolle: "Haustechnik Texier; Haustechnik Texier, Heizung, Sanitär und Elektro"
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]
-arbeit: ["Haustechnik Bartel"]
-fuehrt: ["Haustechnik Bartel"]
+arbeit: ["Haustechnik Texier"]
+fuehrt: ["Haustechnik Texier"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Damien Bartel
+# Damien Texier
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-56 Jahre · Haustechnik Bartel · Haustechnik Bartel, Heizung, Sanitär und Elektro · Kirchacker
+56 Jahre · Haustechnik Texier · Haustechnik Texier, Heizung, Sanitär und Elektro · Kirchacker
 
 ## Stichworte
 - führt den Betrieb, den sein Vater aufgebaut hat, mit rund 60 Leuten für Heizung, Sanitär und Elektro; wohnt in Kirchacker

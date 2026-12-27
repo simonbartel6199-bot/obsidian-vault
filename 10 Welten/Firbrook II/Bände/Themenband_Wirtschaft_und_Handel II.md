@@ -233,7 +233,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Baustoffe Ryan**, mit Kranwagen | Am Sägewerk 7 | rund **40** | **Nigel Ryan** (67) |
 | **Autohaus Rioux** mit Werkstatt und Abschleppdienst rund um die Uhr | Am Sägewerk 9 | rund **35** | **Aron Rioux** (39) |
 | **Autohaus Webb**, Verkauf und Werkstatt für US-Autos, Oldtimer und Muscle Cars, eröffnet 2024 | Am Sägewerk 11 | rund **8** | **Marisol Webb** (39) |
-| **Haustechnik Bartel**, Heizung, Sanitär und Elektro | Am Sägewerk 4 | rund **60**, die meisten auf den Baustellen | **Damien Bartel** (56), zweite Generation |
+| **Haustechnik Texier**, Heizung, Sanitär und Elektro | Am Sägewerk 4 | rund **60**, die meisten auf den Baustellen | **Damien Texier** (56), zweite Generation |
 | rund 32 weitere Betriebe: Zimmereien, Elektro, Sanitär und Heizung, Maler, Dachdecker, Schlosser, Gerüstbau, eine Druckerei | Am Sägewerk 6–12 und in gemeinsamen Hallen | zusammen rund **2.077**, gut zwei Drittel davon unterwegs | — |
 
 An Renntagen stellt Rioux die zwei Abschleppwagen für den Ring, die drei Kranwagen kommen von Ryan und Duffy. Im Winter räumt Duffy mit den Stadtwerken die Passstraßen.

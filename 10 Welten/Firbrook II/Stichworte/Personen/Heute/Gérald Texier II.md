@@ -13,7 +13,7 @@ ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Gérald Bartel
+# Gérald Texier
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
@@ -21,7 +21,7 @@ tags: [firbrook, stichwort, person, entwurf]
 78 Jahre · Bewohner des Pflegeheims · Versorgungszentrum und Pflegeheim · Kirchacker
 
 ## Stichworte
-- hat Haustechnik Bartel aufgebaut und an seinen Sohn Damien übergeben; als er und seine Frau Isabel es im Haus am Kanal in Klosterbrunn nicht mehr schafften, zogen sie ins Pflegeheim; das Haus steht seitdem leer
+- hat Haustechnik Texier aufgebaut und an seinen Sohn Damien übergeben; als er und seine Frau Isabel es im Haus am Kanal in Klosterbrunn nicht mehr schafften, zogen sie ins Pflegeheim; das Haus steht seitdem leer
 - Legt bei jedem Rundgang die flache Hand auf die Heizkörper und meldet Pascale Robichaud, welcher nicht warm wird
 
 ## Verbunden mit

@@ -13,7 +13,7 @@ ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Vereinsbuch_Handball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
-# Isabel Bartel
+# Isabel Texier
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 

@@ -30,7 +30,6 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 ## Personen (52)
 - [[Sindre Bakken II|Sindre Bakken]] (29) · Rückraum links
 - [[Sanne Bakker II|Sanne Bakker]] (25) · Niederländerin
-- [[Isabel Bartel II|Isabel Bartel]] (75) · Die 87
 - [[Keno Behrens II|Keno Behrens]] (20) · Linksaußen
 - [[Annika Berg II|Annika Berg]] (30) · Schwedin
 - [[Rosalie Bouchard II|Rosalie Bouchard]] (66) · Legende
@@ -75,6 +74,7 @@ Handballverein aus der Fischerwiek; die Frauen sind ein Spitzenteam der obersten
 - [[Ingrid Solberg II|Ingrid Solberg]] (31) · Norwegerin
 - [[Femke Sönnichsen II|Femke Sönnichsen]] (24) · aus der Fischerwiek
 - [[Mikkel Sørensen II|Mikkel Sørensen]] (25) · Tor
+- [[Isabel Texier II|Isabel Texier]] (75) · Die 87
 - [[Fiete Thomsen II|Fiete Thomsen]] (34) · Co-Trainer, Angriff
 - [[Jasper Visser II|Jasper Visser]] (24) · Rückraum rechts
 - [[Felix Wagner II|Felix Wagner]] (28) · Tor

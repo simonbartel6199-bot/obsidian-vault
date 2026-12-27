@@ -33,7 +33,7 @@ GEDECKT_PROBEN = [
     "Weg zu kurz: Hauptwache → Eannaplatz (Advent im Tal, Kapitel 1, Strang 4)",
     "Simon Bartel fährt Motorrad.",
     "Backstein an der Kathedrale.",
-    "Gérald Bartel ist laut Familie 61, im Text 60.",
+    "Gérald Texier ist laut Familie 61, im Text 60.",
     "Esme besucht heute die Eltern im Pflegeheim.",
     "Familie MacPherson und die Großeltern heute auf dem Hof.",
     "Termin Jahreshauptübung am 02.10.2027 statt nach der Formel",
