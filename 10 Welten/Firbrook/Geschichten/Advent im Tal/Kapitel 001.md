@@ -16,6 +16,8 @@ besetzung:
   - FB-P-01551 Rhiannon MacPherson
   - FB-P-01556 Cilian MacPherson
   - FB-P-01553 Peadar MacPherson
+  - FB-P-01536 Esme Bartel
+  - FB-P-00588 Kira Pendleton
 kleidung: "Simon: Einsatzkleidung, ab 13:07 Wetterjacke der Feuerwehr · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen · Rhiannon: Jeans-Latzhose"
 status: entwurf
 tags: [geschichte, kapitel]
@@ -429,3 +431,85 @@ Vom Zaun kommt ein Husten, das keins ist. Peadar hat gestern Abend auch schon da
 Sie legt den Gang ein.
 
 *13:41 Uhr.*
+
+---
+
+*Blumen Pendleton · 13:41 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Esme: Laden bis 18 Uhr*
+
+„Es soll nett sein“, sagt die Kundin. „Aber nicht zu nett.“
+
+Esme stellt die Dose mit den Linsen neben die Kasse und wischt sich die Hände an der Schürze ab. Seit acht Uhr war niemand mehr da, der einfach nur Tulpen wollte. „Für wen?“
+
+„Für meinen Exmann. Er liegt gegenüber, Knie.“ Die Kundin nimmt die Mütze ab. „Ich bin ihm nicht mehr böse. Er soll nur auch nicht denken, ich hätte ihn vermisst.“
+
+„Oh, das ist ja viel besser als alles, was ich heute hatte, warten Sie, nicht sagen, ich weiß es, ich weiß es schon.“ Esme verschwindet zwischen den Eimern und kommt mit beiden Armen voll wieder heraus. Weiße Amaryllis, weil man da nicht dran vorbeischauen kann. Kiefer, weil sie ewig hält und keiner sich kümmern muss. Und Ilex, viel davon, dunkelgrün mit roten Beeren. „Der sieht wunderschön aus, und wenn er ihn anfasst, piekst er.“
+
+Die Kundin sieht den Ilex an. Dann lacht sie, zum ersten Mal, seit sie im Laden ist, wahrscheinlich zum ersten Mal heute. „Haben Sie noch mehr davon?“
+
+„Vierunddreißig achtzig“, sagt Kira vom Bindetisch, ohne aufzusehen, und da ist Esme noch gar nicht fertig. Als die Kundin bezahlt hat, steckt trotzdem ein Zweiglein aus dem Klostergarten im Papier und eine Rose, von der niemand etwas gesagt hat.
+
+Die Tür klingelt, die Kälte kommt kurz herein und geht wieder. Esme holt sich ihre Linsen zurück.
+
+„Ich mach das beruflich“, sagt sie mit vollem Mund. „Leute mit Büschen beleidigen.“
+
+„Du bist gut darin.“
+
+Im Radio auf dem Regal hört ein Lied auf, und Nye Smith erzählt auf Antenne Firwater, zwischen zwei Glöckchen, dass es am Mittag in der Rosenstraße gebrannt hat. Ein Wohnzimmer, ein Weihnachtsbaum. Alle wohlauf, die Feuerwehr war schnell da, und bitte, liebe Leute, gießt eure Bäume.
+
+Esme kaut langsamer.
+
+„Dienstags ist er am Ring“, sagt sie.
+
+Kira zieht den Draht um den Kranz fest und wartet.
+
+„Er ist dienstags immer am Ring. Da kann er gar nicht.“ Das Handy hat sie schon in der Hand.
+
+> **Esme** · 13:49
+> bist du am ring
+
+> **Esme** · 13:49
+> sag dass du am ring bist
+
+> **Esme** · 13:50
+> 🙄
+
+„Der antwortet eh erst heute Abend“, sagt sie. „Oder Donnerstag.“
+
+Es brummt.
+
+> **Simon** · 13:51
+> war am ring
+
+„War“, sagt Esme. „Kira. *War.*“
+
+> **Esme** · 13:51
+> DOC
+
+> **Simon** · 13:52
+> kein arzt
+
+> **Simon** · 13:52
+> war nur draußen am haus. alle gesund, ich auch 🙃
+
+Sie liest es zweimal. Dann legt sie das Handy hin und isst eine Gabel Linsen, und noch eine, und bei der dritten ist sie wieder laut.
+
+> **Esme** · 13:53
+> HAST DU WAS GEGESSEN
+
+> **Simon** · 13:54
+> croissant
+
+> **Esme** · 13:54
+> du kaufst dir keine croissants
+
+> **Esme** · 13:54
+> VON WEM
+
+Sie wartet. Oben steht, dass er es gelesen hat. Dann steht da eine ganze Weile gar nichts, und dann kommt ein Sticker: ein Waschbär, der sehr langsam rückwärts aus dem Bild geht.
+
+„Kira“, sagt Esme und dreht ihr das Handy hin. „Da ist was.“
+
+Kira sieht hin, zwei Sekunden, höchstens. „Bäckerin“, sagt sie und greift nach dem nächsten Kranz.
+
+*13:56 Uhr.*
