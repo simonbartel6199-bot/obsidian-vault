@@ -397,11 +397,6 @@
 "f": {},
 "name": "Isabeaustraße 33"
 },
-"FB-A-00018": {
-"art": "adresse",
-"f": {},
-"name": "Idriskai 13"
-},
 "FB-A-00019": {
 "art": "adresse",
 "f": {},
@@ -1381,11 +1376,6 @@
 "art": "adresse",
 "f": {},
 "name": "Sveinssonstraße 15"
-},
-"FB-A-00239": {
-"art": "adresse",
-"f": {},
-"name": "Herluinstraße 2"
 },
 "FB-A-00240": {
 "art": "adresse",
@@ -25750,17 +25740,17 @@
 },
 "name": "Darach Feldmann"
 },
-"FB-P-01639": {
+"FB-P-01640": {
 "art": "person",
 "f": {
-"alter": "37",
+"alter": "41",
 "ort": [
 "Gartenfeld"
 ],
 "ort_art": "Viertel",
 "rolle": "Burgerladen Royale; Herluinstraße und Bahnhofsviertel"
 },
-"name": "Heledd Monaghan"
+"name": "Jules Vincent"
 },
 "FB-S-00001": {
 "art": "straße",
@@ -31453,11 +31443,7 @@
 "adresse": "Hauptplatz 2",
 "baujahre": "1584–1612",
 "baustil": "eigener Mischstil, in dem Weserrenaissance und flämische Renaissance in Formen, Farben und Elementen ganz verschmelzen; roter Backstein, heller Kalkstein und warmgelber Sandstein",
-"dach": [
-"Haube",
-"Satteldach",
-"Treppengiebel"
-],
+"dach": "Satteldach",
 "gf_bis": "637",
 "gf_von": "547",
 "hat_adresse": [
@@ -31676,11 +31662,7 @@
 "adresse": "Köhlergasse 10",
 "baujahre": "um 1200",
 "baustil": "Romanik in spätromanischen Formen des Rheinlands; warmgelber Sandstein, Bänder aus rotem Sandstein, Säulchen und Füllungen aus dunklem Basalt",
-"dach": [
-"Kuppel",
-"Satteldach",
-"Treppengiebel"
-],
+"dach": "Satteldach",
 "gf_bis": "993",
 "gf_von": "917",
 "hat_adresse": [
@@ -32005,6 +31987,7 @@
 "f": {
 "baujahre": "1840–1960",
 "baustil": "englische Steincottages aus Kalkbruchstein",
+"dach": "Satteldach",
 "geschosse": "1–2",
 "gf_bis": "2104",
 "gf_von": "2068",
@@ -32083,7 +32066,6 @@
 "material": [
 "Kalkstein",
 "Kupfer",
-"Lärche",
 "Naturstein",
 "Schiefer"
 ],
@@ -32374,8 +32356,7 @@
 "dach": [
 "Haube",
 "Mansarddach",
-"Satteldach",
-"Turmhelm"
+"Satteldach"
 ],
 "geschosse": "1",
 "gf_bis": "3961",
@@ -32661,7 +32642,7 @@
 "adresse": "Aubry-Ring 140",
 "baujahre": "1864, erste Wache der Stadt",
 "baustil": "englisches Steincottage aus Kalkbruchstein, wie die Häuser des Viertels",
-"dach": "Haube",
+"dach": "Satteldach",
 "geschosse": "2",
 "gf_bis": "2615",
 "gf_von": "2548",
@@ -32718,10 +32699,7 @@
 "adresse": "Ó-Ceallaigh-Straße 1",
 "baujahre": "1914",
 "baustil": "später Jugendstil wie die jüngeren Pavillons des Krankenhauses, mit dem reichen Schmuck der älteren; heller Kalkstein, Putz in warmem Weiß, Majolika, Eisen und Glas, Mansarddach aus Schiefer, Turmhaube aus Kupfer",
-"dach": [
-"Haube",
-"Mansarddach"
-],
+"dach": "Mansarddach",
 "geschosse": "2",
 "gf_bis": "2677",
 "gf_von": "2616",
@@ -33137,11 +33115,7 @@
 "adresse": "Kurstraße 4",
 "baujahre": "1905",
 "baustil": "Pavillon der Belle Époque, heller Kalkstein, Kupferdach mit Laterne",
-"dach": [
-"Haube",
-"Kuppel",
-"Mansarddach"
-],
+"dach": "Mansarddach",
 "gf_bis": "3054",
 "gf_von": "3021",
 "hat_adresse": [
@@ -33171,7 +33145,7 @@
 "baustil": "neoflämische Renaissance des Bahnhofsviertels, roter Backstein mit Bändern aus hellem Haustein, Zier aus warmgelbem Sandstein, Schiefer",
 "dach": [
 "Haube",
-"Treppengiebel"
+"Satteldach"
 ],
 "geschosse": "2",
 "gf_bis": "1970",
@@ -33185,7 +33159,6 @@
 "material": [
 "Backstein",
 "Kalkstein",
-"Lärche",
 "Marmor",
 "Sandstein",
 "Schiefer"

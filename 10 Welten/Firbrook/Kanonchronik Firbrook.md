@@ -6,6 +6,27 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-27 · `7947022d` Firbrook: Jules Vincent führt das Royale (Entwurf); Nachtprüfung 27.12. abgearbeitet
+
+**Personen** (2)
+
+- **entfallen:** Heledd Monaghan (person)
+- **neu:** Jules Vincent (person) – Alter 41; Ämter Burgerladen Royale; Herluinstraße und Bahnhofsviertel; Ort Gartenfeld
+
+**Orte und Bauwerke** (11)
+
+- Bibliothek (Neustadt): dach Kuppel, Satteldach, Treppengiebel → Satteldach
+- Feuerwache (Kirchacker): dach Haube, Mansarddach, Satteldach, Turmhelm → Haube, Mansarddach, Satteldach
+- **entfallen:** Herluinstraße 2 (adresse)
+- **entfallen:** Idriskai 13 (adresse)
+- Krankenhaus (Klosterbrunn): material Kalkstein, Kupfer, Lärche, Naturstein, Schiefer → Kalkstein, Kupfer, Naturstein, Schiefer
+- Naturkundemuseum (Gartenfeld): dach Haube, Treppengiebel → Haube, Satteldach; material Backstein, Kalkstein, Lärche, Marmor, Sandstein, Schiefer → Backstein, Kalkstein, Marmor, Sandstein, Schiefer
+- Rathaus (Neustadt): dach Haube, Satteldach, Treppengiebel → Satteldach
+- Rettungswache (Klosterbrunn): dach Haube, Mansarddach → Mansarddach
+- Studio am Kurpark (Klosterbrunn): dach Haube, Kuppel, Mansarddach → Mansarddach
+- Wache Nordwest (Klosterbrunn): dach Haube → Satteldach
+- Wohngebiet Klosterbrunn: dach – → Satteldach
+
 ## 2026-12-27 · `88df51b0` Firbrook: Burgerladen Royale mit Heledd Monaghan im Viertelband Gartenfeld (Entwurf); Running Gags alle bestätigt
 
 **Personen** (1)

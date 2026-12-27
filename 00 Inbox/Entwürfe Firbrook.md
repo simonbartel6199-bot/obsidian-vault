@@ -189,7 +189,7 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Herluinstraße und Bahnhofsviertel | 314 | Entwurf | **Heledd Monaghan (37), Burgerladen Royale** — war zehn Jahre Landvermesserin und legt noch heute an jedes Brötchen das Maß an: elf Zentimeter, keinen Millimete |
+| Herluinstraße und Bahnhofsviertel | 314 | Entwurf | **Jules Vincent (41), Burgerladen Royale** — gelernter Koch, stand nach der Lehre fünfzehn Jahre in der Küche des Grand Hôtel de la Gare an den Soßen; die auf s |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (1)
 
