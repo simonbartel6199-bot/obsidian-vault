@@ -20,7 +20,7 @@ Sprechweise (Dialogregeln).
 | **1 · Lesen** | diesen Leitfaden; das Vollprofil der zugehörigen Hauptfigur; Leitfaden Personen, Teil A (Namen, Alter, Aufhänger); Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"`, `alltag "<Hauptfigur>"`, `geschichte "<Name>"`; dazu die Quellen aus Abschnitt 1 |
 | **3 · Zuschnitt und Stufe** | Gruppe des Bandes (Abschnitt 2), Übersichtstabelle mit Stufe je Person (Abschnitte 3 und 4) |
-| **4 · Schreiben** | Person für Person die sieben Kapitel (Abschnitt 5), bei Paaren der Block „Gemeinsam“ (Abschnitt 6); Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4); jede Person individuell und vielfältig, kein stereotyper Aufhänger; jede Person als Entwurf im Chat, erst nach Freigabe in den Band |
+| **4 · Schreiben** | Person für Person die sieben Kapitel (Abschnitt 5), bei Paaren der Block „Gemeinsam“ (Abschnitt 6); Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4); jede Person individuell und vielfältig, kein stereotyper Aufhänger; jede Person als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 8) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

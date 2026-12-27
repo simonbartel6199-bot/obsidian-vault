@@ -21,7 +21,7 @@ die Garderobe im Einzelnen (Kleiderschrank).
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Personen, Teil A (Namen, Alter, Aufhänger); die Quellen aus Abschnitt 1; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"`, `geschichte "<Name>"`, `wo "<Name>"`, `alltag "<Name>"`; dazu Beziehungsnetze und Kurzprofile |
 | **3 · Festlegen** | Name, Geburtsdatum, Wohnort, Beruf und die eine Eigenschaft (Abschnitt 1); Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4) |
-| **4 · Schreiben** | die fünfzehn Kapitel in fester Reihenfolge (Abschnitte 3 bis 17), Formen für die Datenbank (Abschnitt 18a); jede Person individuell und vielfältig, kein stereotyper Aufhänger; Kapitel für Kapitel als Entwurf im Chat, erst nach Freigabe ins Profil |
+| **4 · Schreiben** | die fünfzehn Kapitel in fester Reihenfolge (Abschnitte 3 bis 17), Formen für die Datenbank (Abschnitt 18a); jede Person individuell und vielfältig, kein stereotyper Aufhänger; Kapitel für Kapitel als Entwurf direkt ins Profil und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Stimmenbuch mit dem Stimmenkasten abgleichen, Personenband mit Verweis, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 19) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

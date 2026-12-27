@@ -24,7 +24,7 @@ Profil — **zwei Ausschnitte derselben Sache.**
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.6 (Einordnung); die Vollprofile der Beteiligten (Kapitel VII, VIII, „Verborgenes“); Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `wer "<Name>"` für jede Person der Gruppe (Verbindungen, Spitznamen, Familie), `geschichte "<Name>"`, `weiss "<Name>"` |
 | **3 · Zuschnitt** | wer zur Gruppe gehört, woher sie sich kennen, was sie zusammenhält (Abschnitt 1); Umfang nach Abschnitt 2 |
-| **4 · Schreiben** | die Abschnitte in der Folge aus Abschnitt 3, jedes Paar mit Stufe (Abschnitt 5), nur vorkommende Konstellationen (Abschnitt 6), Formen für die Datenbank (Abschnitt 8a); als Entwurf im Chat, erst nach Freigabe ins Netz |
+| **4 · Schreiben** | die Abschnitte in der Folge aus Abschnitt 3, jedes Paar mit Stufe (Abschnitt 5), nur vorkommende Konstellationen (Abschnitt 6), Formen für die Datenbank (Abschnitt 8a); als Entwurf direkt ins Netz und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Vollprofile und Stimmenbuch abgleichen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 9) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

@@ -25,7 +25,7 @@ verweisen darauf.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.8 (Einordnung); Regelbuch, Abschnitte 2, 3 und 5 (vor dem Schreiben, Ablauf, Zahlen und Maße) |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `zahl "<Wort>"` für jeden Wert, `ding "<Teilgebiet>"`, `ding "<Arbeitgeber>"`; dazu die Quellen aus Abschnitt 1 |
 | **3 · Warten, bis die Quellen stehen** | der Band entsteht spät: Einwohnerzahl, Gliederung und Personalstärken der großen Arbeitgeber müssen feststehen (Abschnitt 1) |
-| **4 · Schreiben** | die sechs Kapitel in fester Folge (Abschnitt 3); jede Summe gerechnet, jede Tabelle mit Bestandteilen; jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **4 · Schreiben** | die sechs Kapitel in fester Folge (Abschnitt 3); jede Summe gerechnet, jede Tabelle mit Bestandteilen; jedes Kapitel als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | jede Zahl, die auch anderswo steht, mit Zeile im Zahlenregister; „Zieht mit“-Liste; `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 11) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

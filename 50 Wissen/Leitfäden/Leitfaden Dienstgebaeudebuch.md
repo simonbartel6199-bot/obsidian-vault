@@ -26,7 +26,7 @@ Organisation stehen im Organisationsband, auch wenn sie hier sitzen.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 6.4 und Leitfaden Ortsband, Abschnitt 7 (wann ein eigenes Buch); den Organisationsband; die Projektfassung des Fachleitfadens; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Gebäude>"`, `fahrzeuge "<Organisation>"`, Formen mit `formen "Dienstgebäudebuch"`; dazu Pläne und Gebäudeführer |
 | **3 · Plan zuerst** | Stellplätze, Tore und Wege sind gerechnet, bevor ein Fahrzeug darin beschrieben wird (Abschnitt 1) |
-| **4 · Schreiben** | Kopf, dann die Abschnitte 1 bis 5 (Abschnitt 2), je Raum die sieben Etiketten; Außenarchitektur grob oder selbst nach dem Zuschnitt (Abschnitt 3); Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe ins Buch |
+| **4 · Schreiben** | Kopf, dann die Abschnitte 1 bis 5 (Abschnitt 2), je Raum die sieben Etiketten; Außenarchitektur grob oder selbst nach dem Zuschnitt (Abschnitt 3); Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf direkt ins Buch und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Stellplätze mit Organisationsband und Fuhrparkdokument abgleichen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 10) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

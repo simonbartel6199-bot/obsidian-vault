@@ -22,7 +22,7 @@ Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
 | **1 · Lesen** | diesen Leitfaden, Teil A für ein Haus, Teil B für eine Wohnung; Leitfaden Dokumenttypen, Abschnitt 6 (wann ein eigenes Buch); die Vollprofile der Bewohner; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Adresse>"`, `wer "<Bewohner>"`, Formen mit `formen "Hausbuch"`; dazu Gebäudeführer, Gebietsband und Vorbildband |
 | **3 · Plan zuerst** | Lageplan und Grundrisse entstehen vor oder mit dem Text (Leitfaden Pläne); möblierte Fassungen und Gartenzeichnung gehören dazu |
-| **4 · Schreiben** | Kapitel für Kapitel nach dem Aufbau (Abschnitt 2 oder 10), Räume im Rundgang, jeder Gegenstand am möblierten Plan geprüft; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe ins Buch |
+| **4 · Schreiben** | Kapitel für Kapitel nach dem Aufbau (Abschnitt 2 oder 10), Räume im Rundgang, jeder Gegenstand am möblierten Plan geprüft; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf direkt ins Buch und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Grundriss-Skript mit `--pruefen` ohne Befund, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 18) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

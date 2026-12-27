@@ -22,7 +22,7 @@ Gebäudeführer) und die Zeichnung selbst (Leitfaden Pläne).
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitte 6.3 und 8.4 (wann ein eigenes Buch); den Eintrag im Gebäudeführer mit Stufe G; bei bewohnten Teilen den Leitfaden Hausbuch; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Bauwerk>"`, `bauform "<Bauwerk>"`, Termine mit `termine JJJJ-MM-TT`, Formen mit `formen "Bauwerksbuch"`; dazu die Quellen aus Abschnitt 2 |
 | **3 · Plan zuerst** | Grundriss und Detailserie entstehen vor oder mit dem Text (Leitfaden Pläne); die Maßkette muss die Gesamtmaße ergeben |
-| **4 · Schreiben** | fester Rahmen und freie Mitte (Abschnitt 1), Maße aus dem Gebäudeführer, prächtig nach Baustil und Epoche; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe ins Buch |
+| **4 · Schreiben** | fester Rahmen und freie Mitte (Abschnitt 1), Maße aus dem Gebäudeführer, prächtig nach Baustil und Epoche; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf direkt ins Buch und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 10) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

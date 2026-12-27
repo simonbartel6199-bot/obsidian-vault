@@ -24,7 +24,7 @@ Wechselwirkung zwischen Figuren (Leitfäden zu den Beziehungsnetzen), die Sprech
 | **1 · Lesen** | diesen Leitfaden, Teil A und Teil P; Leitfaden Dokumenttypen, Abschnitt 1.2 (Personenzeile) und 9.4 (wann ein Personenband entsteht); Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"`, `ding "<Ort oder Organisation>"`, `suche "<Rolle>"`; vor jeder neuen Person prüfen, ob es sie schon gibt |
 | **3 · Benennen** | Namen mit `python3 namen.py vorschlagen …` und `pruefen …` (Leitfaden Namensregister, Abschnitt 4); Alter zum Bezugsjahr der Welt (A 2) |
-| **4 · Schreiben** | je Person die Personenzeile und zwei bis fünf Sätze mit Aufhänger (P 4), Gruppen als Sammelabschnitt (P 5); jede Person individuell und vielfältig, kein stereotyper Aufhänger; als Entwurf im Chat, erst nach Freigabe in den Band |
+| **4 · Schreiben** | je Person die Personenzeile und zwei bis fünf Sätze mit Aufhänger (P 4), Gruppen als Sammelabschnitt (P 5); jede Person individuell und vielfältig, kein stereotyper Aufhänger; als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Verteilung über den Band prüfen (A 4), Tabelle im Ortsband nachziehen (P 1), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (P 8) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

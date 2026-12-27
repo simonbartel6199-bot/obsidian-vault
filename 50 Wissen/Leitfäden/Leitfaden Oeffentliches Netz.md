@@ -24,7 +24,7 @@ immer zusammenhängen.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.7 (Einordnung); Gebietsbände, Themenband Wirtschaft, Organisationsbände; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `achsen "<Name>"`, `wer "<Name>"`, `ding "<Betrieb oder Organisation>"`, Sitze und Beschäftigte mit `zahl "<Wort>"` |
 | **3 · Grundlagen klären** | Gremien mit Größe, die wichtigsten Betriebe und Verbände und wer sie führt (Abschnitt 1); fehlt ein Beteiligter in der Datenbank, bekommt er zuerst seinen Eintrag im Band |
-| **4 · Schreiben** | je Ebene Akteure, politische und wirtschaftliche Achsen (Abschnitte 2 bis 5), am Ende „Zwischen den Ebenen“ und „Bewusst offen gelassen“ (Abschnitte 7 und 8), Formen aus Abschnitt 9a; als Entwurf im Chat, erst nach Freigabe ins Netz |
+| **4 · Schreiben** | je Ebene Akteure, politische und wirtschaftliche Achsen (Abschnitte 2 bis 5), am Ende „Zwischen den Ebenen“ und „Bewusst offen gelassen“ (Abschnitte 7 und 8), Formen aus Abschnitt 9a; als Entwurf direkt ins Netz und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Sitze gegen Zahlenregister rechnen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Achse ohne Beteiligte, Checkliste (Abschnitt 10) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

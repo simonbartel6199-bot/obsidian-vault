@@ -23,7 +23,7 @@ führt sie nicht mit — sonst driften beide auseinander.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 9.5 (Einordnung); den Personenband des Ortes; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, wer da ist** | in der Weltdatenbank: `wer "<Name>"` je Person, `ding "<Teilgebiet>"`, `suche "<Betrieb oder Verein>"` |
 | **3 · Warten auf den Personenband** | das Netz entsteht nach dem Personenband und verbindet nur, was es gibt (Abschnitt 1) |
-| **4 · Schreiben** | Gliederung wie der Personenband (Abschnitt 3), je Verbindung eine Zeile mit Richtung und Grund (Abschnitt 5), Konstellationen am Ende (Abschnitt 6); als Entwurf im Chat, erst nach Freigabe ins Netz |
+| **4 · Schreiben** | Gliederung wie der Personenband (Abschnitt 3), je Verbindung eine Zeile mit Richtung und Grund (Abschnitt 5), Konstellationen am Ende (Abschnitt 6); als Entwurf direkt ins Netz und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Verweiszeilen im Personenband prüfen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 9) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

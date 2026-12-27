@@ -21,7 +21,7 @@ Gebäude (Gebäudeleitfäden) und das Netz aus Politik und Wirtschaft (Leitfaden
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 8 (Kapitelfolge, Gliederungsprinzip, Bausteine, Auslöser für einen eigenen Band); Regelbuch, Abschnitte 2 und 3 (vor dem Schreiben, Ablauf je Kapitel) |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `suche "<Sachgebiet>"`, je Gegenstand `ding "<Name>"`, Zahlen mit `zahl "<Wort>"`, Formen mit `formen "Themenband"` |
 | **3 · Gliedern** | Gliederungsprinzip wählen (nach Sache, nach Ort, nach Sachbereich); Gegenstände mit eigenem Band nur als Kurzeintrag |
-| **4 · Schreiben** | Kapitel für Kapitel: Überblick (3), Gegenstände (4), „Was quer liegt“ (5), Alltagskapitel (6, optional); jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **4 · Schreiben** | Kapitel für Kapitel: Überblick (3), Gegenstände (4), „Was quer liegt“ (5), Alltagskapitel (6, optional); jedes Kapitel als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (8) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

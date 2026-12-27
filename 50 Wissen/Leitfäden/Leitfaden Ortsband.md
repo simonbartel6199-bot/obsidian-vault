@@ -23,7 +23,7 @@ Organisationen (eigene Leitfäden), Personen (Leitfaden Personen) und die Pläne
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Ort>"`, `suche "<Ort>"`, Zahlen mit `zahl "<Wort>"`, Entfernungen mit `entfernung "<A>" "<B>"`, Formen mit `formen "Ortsband"`; dazu die Quellen aus Abschnitt 1 |
 | **3 · Grundsatzentscheidungen vorlegen** | Größe, Politik und Ergänzungsdokumente (Teil A) als Vorschlag; ohne Einwohner, Fläche, Lage, Gliederung und Teil A beginnt kein Ortsband (Abschnitt 1) |
 | **4 · Plan mitführen** | der Ortsplan entsteht parallel (Leitfaden Pläne); was der Plan nicht hergibt, steht nicht im Text |
-| **5 · Schreiben** | Kapitel für Kapitel nach der Kapitelfolge (Abschnitt 2), je Kapitel Zweck, Umfang und Pflichtfragen, dazu die laufenden Regeln (Abschnitt 13); jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **5 · Schreiben** | Kapitel für Kapitel nach der Kapitelfolge (Abschnitt 2), je Kapitel Zweck, Umfang und Pflichtfragen, dazu die laufenden Regeln (Abschnitt 13); jedes Kapitel als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **6 · Abschließen** | Register nachziehen (Regelbuch 3.5), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 14) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

@@ -11,15 +11,15 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
 1. Prüfen, ob es schon festgelegt ist — mit der Weltdatenbank (2.1)
 2. Detailleitfaden und betroffene Dokumente neu lesen (2.2)
 3. Daten sammeln, am Plan messen (3.1)
-4. Entwurf vollständig im Chat, mit Anpassungen und der Frage, ob es passt (3.2, 3.3)
-5. Nach der Freigabe in den Band schreiben, Register nachziehen, Datenbank neu bauen (3.4, 3.5)
+4. Entwurf mit Vermerk direkt in den Band eintragen, sichern und vollständig im Chat zeigen, mit Anpassungen und der Frage, ob es passt (3.2–3.4)
+5. Nach der Freigabe Vermerke entfernen, Register nachziehen, Datenbank neu bauen (3.4, 3.5)
 6. Gegenlesen, Selbstprüfung ohne Fehler, Sicherung (3.6, 3.7)
 
 ---
 
 ## 1 · Zusammenarbeit
 
-1. **Erst Vorschlag, der Auftraggeber entscheidet, dann wird geschrieben.** Nichts wird allein festgelegt, auch keine „kleinen“ Korrekturen an Kanon-Texten. **Ausnahme:** offensichtliche Schreib- und Rechenfehler werden jederzeit ohne Zustimmung berichtigt und die Berichtigung genannt; verschiebt die Berichtigung weitere Dinge, wird der Auftraggeber vorher über die Änderung informiert, berichtigt wird trotzdem.
+1. **Der Assistent schlägt vor und trägt den Vorschlag sofort als Entwurf ein; der Auftraggeber entscheidet, und erst seine Bestätigung macht ihn zum Kanon.** Nichts wird allein festgelegt, auch keine „kleinen“ Korrekturen an Kanon-Texten. **Ausnahme:** offensichtliche Schreib- und Rechenfehler werden jederzeit ohne Zustimmung berichtigt und die Berichtigung genannt; verschiebt die Berichtigung weitere Dinge, wird der Auftraggeber vorher über die Änderung informiert, berichtigt wird trotzdem.
 2. **Offene Punkte zu einem Kapitel werden sofort geklärt.** Was nur ein einzelnes Kapitel betrifft, wird im Chat mit einem Vorschlag entschieden und sofort ins Kapitel eingetragen. Die Vorhabenliste nimmt nur Punkte auf, die Pläne, Legenden oder mehrere Dokumente betreffen oder in ein späteres, noch nicht geschriebenes Kapitel gehören.
 3. **Entscheidungen werden sofort festgehalten**: im Projektgedächtnis (laufende Entscheidungen) und im Arbeitsstand-Dokument (Protokoll).
 4. **Ansprache und Sprache:** Der Auftraggeber wird geduzt. Sätze müssen sich gut lesen und dürfen nicht nach Formular klingen.
@@ -54,7 +54,7 @@ Das Regelbuch gilt für jede Sitzung. Es wird vor jedem Arbeitsschritt gelesen u
    - Berichtigungen und Verweise: was am bestehenden Text berichtigt wurde und ob und welche Verneinungen entfernt wurden.
 
    Darunter steht die Frage, ob es so passt. Beide Absätze kommen auch in den Protokolleintrag des Kapitels.
-4. **Erst nach der Freigabe („Ja“, „Passt“) wird in den Band geschrieben.**
+4. **Der Entwurf wird sofort in den Band geschrieben,** mit dem Vermerk *(Entwurf)*, und im selben Schritt gesichert. Grund: Was nur im Chat steht, geht bei Komprimierung oder Sitzungsreset verloren. Bestätigt wird er allein vom Auftraggeber („Ja“, „Passt“ oder Weitergehen nach 1.6); dann werden die Vermerke entfernt. Lehnt er ab, wird der Entwurf geändert oder entfernt.
 5. **Danach werden die Register nachgezogen** (Zahlen, Orts- und Personennamen, Historische Figuren, Geschichte, Gestaltungskatalog, Gebäudeführer, Vorhabenliste, Arbeitsstand). Erzeugte Register (Namensregister, Übersichten, Lesefassungen) werden nicht von Hand nachgezogen, sondern neu erzeugt; danach wird die Weltdatenbank neu gebaut.
 6. **Jedes Kapitel wird nach dem Schreiben gegengelesen,** bevor es gemeldet wird. Das Kapitel und der bisherige Band werden geprüft:
    - Personen und Alter gegen das Namensregister und die Historischen Figuren

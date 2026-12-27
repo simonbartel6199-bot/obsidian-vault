@@ -20,7 +20,7 @@ Kleiderschrank HTMLs).
 | **2 · Sammeln und sortieren** | Bildmaterial des Auftraggebers zusammenziehen und aussortieren (Abschnitt 2, Schritte 01 und 02) |
 | **3 · Beschreiben** | jedes Element einzeln in der festen Reihenfolge seines Kapitels, Marken nur mit sichtbarem Beleg (Schritte 03 und 04, Abschnitt 3) |
 | **4 · Deuten** | Cluster, Gesamteindruck und Palette erst danach (Schritte 05 und 06) |
-| **5 · Ablegen** | Datei in der Form aus Abschnitt 4 und 6a: `Garderobe/Kleiderschrank <Vorname Nachname>.md`, Kopf mit `figur: <Kennung>` und `dokumentart`; als Entwurf im Chat, erst nach Freigabe in den Vault |
+| **5 · Ablegen** | Datei in der Form aus Abschnitt 4 und 6a: `Garderobe/Kleiderschrank <Vorname Nachname>.md`, Kopf mit `figur: <Kennung>` und `dokumentart`; als Entwurf direkt in den Vault und vollständig im Chat, Vermerk bis zur Freigabe |
 | **6 · Abschließen** | `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 7) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

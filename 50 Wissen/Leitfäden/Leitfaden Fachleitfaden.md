@@ -20,7 +20,7 @@ Storytelling**, B8) und wie Fachleute sprechen (**Leitfaden Dialogregeln**, B4).
 |---|---|
 | **1 · Lesen** | diesen Leitfaden; die Vorschriften des Fachgebiets im Wortlaut, recherchiert und nie aus dem Gedächtnis; beim Projekt zusätzlich den neutralen Fachleitfaden |
 | **2 · Ablegen** | neutral als `Fachleitfaden_<Fachgebiet>.md` im Wissensordner des Fachgebiets, die Projektfassung als `Fachleitfaden_<Fachgebiet>_<Projekt>.md` in den Bänden der Welt (Abschnitt 1) |
-| **3 · Schreiben** | Vorschriften oben (Abschnitt 2), Kapitel nach dem Muster (Abschnitt 3), Text nach den Regeln (Abschnitt 4); als Entwurf im Chat, erst nach Freigabe in die Datei |
+| **3 · Schreiben** | Vorschriften oben (Abschnitt 2), Kapitel nach dem Muster (Abschnitt 3), Text nach den Regeln (Abschnitt 4); als Entwurf direkt in die Datei und vollständig im Chat, Vermerk bis zur Freigabe |
 | **4 · Projektfassung** | aus dem neutralen Text die Welt einweben (Abschnitt 5); kein fachlicher Satz ändert sich |
 | **5 · Abschließen** | `dokumentart: leitfaden` im Kopf, Begriffe wie in der Datenbank, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 7) |
 

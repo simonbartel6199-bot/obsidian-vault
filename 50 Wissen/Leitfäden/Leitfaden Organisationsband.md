@@ -26,7 +26,7 @@ Organisationsband die Aufstellung.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitte 1 und 8.3 (gemeinsame Bausteine, wann eine Organisation einen Band bekommt); die Projektfassung des Fachleitfadens; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Organisation>"`, `wer "<Name>"`, Fahrzeuge mit `fahrzeuge "<Organisation>"`, Zahlen mit `zahl "<Wort>"`, Formen mit `formen "Organisationsband"`; dazu die Quellen aus Abschnitt 1 |
 | **3 · Grundlagen klären** | Träger, Zuständigkeitsgebiet, Standorte, Dienstform und das Rechenmodell der Personalstärke müssen feststehen (Abschnitt 1) |
-| **4 · Schreiben** | die dreizehn Kapitel in ihrer Folge (Abschnitt 3), Nachträge als Buchstabenkapitel; jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **4 · Schreiben** | die dreizehn Kapitel in ihrer Folge (Abschnitt 3), Nachträge als Buchstabenkapitel; jedes Kapitel als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Mitziehen** | Stellplätze mit Dienstgebäudebuch und Plan, Fahrzeuge und Beladung mit dem Fuhrparkdokument, Personalstärken mit Gesellschaftsstruktur und Zahlenregister |
 | **6 · Abschließen** | Eintrag im Erzeuger der Organisationen, Register nachziehen (Regelbuch 3.5), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 18) |
 

@@ -24,7 +24,7 @@ setzt keine eigenen.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitt 7 (Einordnung); Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Bauwerk oder Nummer>"`, `bauform "<Bauwerk>"`, `suche "<Name>"`; dazu Sammelliste, Plan und Vorbildband |
 | **3 · Aufnehmen und einstufen** | Aufnahmekriterium prüfen (Abschnitt 1), Stufe A, B, C, E oder G wählen (Abschnitt 2), nächste freie Nummer des Orts vergeben (Abschnitt 4) |
-| **4 · Schreiben** | Kopfzeile, kursive Zeile und Beschreibung nach Stufe (Abschnitt 5), Maße fett, reich nach Baustil und Epoche; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf im Chat, erst nach Freigabe in den Führer |
+| **4 · Schreiben** | Kopfzeile, kursive Zeile und Beschreibung nach Stufe (Abschnitt 5), Maße fett, reich nach Baustil und Epoche; Maße und Flächen auf Plausibilität rechnen; Stil, Bauweise und Epoche recherchieren, nie aus dem Gedächtnis; als Entwurf direkt in den Führer und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | dieselbe Nummer im Kommentar des Plans, Teilabschluss und Gesamtübersicht nachziehen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 8) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

@@ -15,7 +15,7 @@
 | **1 · Lesen** | diesen Leitfaden; Organisationsband der Organisation, Kapitel 4, 5 und 12 (Standorte, Ausstattung, Kennzeichnung); Dienstgebäudebuch und Pläne; Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `fahrzeuge "<Organisation>"`, `ding "<Funkrufname>"`, Bestände mit `zahl "<Wort>"`, Formen mit `formen "Fuhrparkdokument"` |
 | **3 · Werte beschaffen** | jede technische Angabe aus Datenblatt oder Herstellerangabe, recherchiert, nie aus dem Gedächtnis |
-| **4 · Schreiben** | Kapitel nach dem Aufbau (Abschnitt 2), je Fahrzeug die Felder in fester Reihenfolge (Abschnitt 5); Beladung wörtlich aus dem Organisationsband; jedes Fahrzeug gegen Tor und Stellplatz prüfen; als Entwurf im Chat, erst nach Freigabe ins Dokument |
+| **4 · Schreiben** | Kapitel nach dem Aufbau (Abschnitt 2), je Fahrzeug die Felder in fester Reihenfolge (Abschnitt 5); Beladung wörtlich aus dem Organisationsband; jedes Fahrzeug gegen Tor und Stellplatz prüfen; als Entwurf direkt ins Dokument und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Summen mit Organisationsband und Zahlenregister abgleichen, `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 9) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):

@@ -23,7 +23,7 @@ und Wandel.
 | **1 · Lesen** | diesen Leitfaden; Leitfaden Dokumenttypen, Abschnitte 1 und 2 (gemeinsame Bausteine, wann ein Viertel einen Band bekommt); Leitfaden Ortsband, Abschnitt 13 (laufende Regeln, Personenformel); Regelbuch, Abschnitte 2 und 3 |
 | **2 · Fragen, was es gibt** | in der Weltdatenbank: `ding "<Viertel>"`, `suche "<Viertel>"`, Zahlen mit `zahl "<Wort>"`, Halte mit `halt "<Ort>"`, Formen mit `formen "Viertelband"`; dazu die Quellen aus Abschnitt 1 |
 | **3 · Grenzen klären** | Grenzen, Einwohner, Fläche, Bauzeit und Prägung müssen feststehen; die Grenzen stehen im Plan, bevor der Text sie beschreibt (Abschnitt 1) |
-| **4 · Schreiben** | die fünfzehn Kapitel in ihrer Folge (Abschnitt 3), Nummern bleiben auch bei fehlenden optionalen Kapiteln; jedes Kapitel als Entwurf im Chat, erst nach Freigabe in den Band |
+| **4 · Schreiben** | die fünfzehn Kapitel in ihrer Folge (Abschnitt 3), Nummern bleiben auch bei fehlenden optionalen Kapiteln; jedes Kapitel als Entwurf direkt in den Band und vollständig im Chat, Vermerk bis zur Freigabe |
 | **5 · Abschließen** | Register nachziehen (Regelbuch 3.5), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler, Checkliste (Abschnitt 20) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
