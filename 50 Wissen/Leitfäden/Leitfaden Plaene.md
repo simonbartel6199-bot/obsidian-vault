@@ -21,7 +21,7 @@ gilt der Plan.** Dieser Leitfaden sorgt dafür, dass der Plan das auch verdient.
 | **1 · Lesen** | diesen Leitfaden; den Text, zu dem der Plan gehört (Gebäudebuch, Gebietsband); Regelbuch, Abschnitte 2 und 5 (vor dem Schreiben, Zahlen und Maße) |
 | **2 · Rechnen** | in Metern anlegen, Möbel und Einbauten mit recherchierten realen Maßen, Flächen aus der Geometrie (Abschnitte 2 und 7) |
 | **3 · Zeichnen** | als Skript, Maßstab, Palette, Nordpfeil, Maßstabsleiste, Türen mit Schwenkbogen, jedes Element mit Kommentar (Abschnitte 2 bis 6 und 10) |
-| **4 · Prüfen** | rendern und ansehen; bei Grundrissen `--pruefen` ohne Befund (Abschnitt 9); Pläne untereinander abgleichen (Abschnitt 8); als Entwurf zeigen, erst nach Freigabe gilt der Plan |
+| **4 · Prüfen** | rendern und ansehen; bei Grundrissen `--pruefen` ohne Befund (Abschnitt 9); Pläne untereinander abgleichen (Abschnitt 8); als Entwurf zeigen, erst nach Freigabe gilt der Plan (Ausnahme: Ausschnitte freigegebener Pläne, Abschnitt 11) |
 | **5 · Abschließen** | Kommentare und `--liste` für die Datenbank (Abschnitt 11a), `sh alle_notizen.sh`, `python3 weltdb.py selbst` ohne Fehler und ohne Abweichung zwischen Plan und Buch, Checkliste (Abschnitt 12) |
 
 **Wer entscheidet** (Regelbuch, Abschnitte 1 und 3):
@@ -267,6 +267,8 @@ nichts zu tun hat.
 ---
 
 ## 11 · Detailserien
+
+**Freigabe:** Ein Ausschnitt aus einem Plan, der schon freigegeben ist, braucht keine eigene Freigabe, solange er nichts Neues zeigt; gemeldet werden nur Widersprüche. Alles, was Räume, Wände oder Möbel neu festlegt, braucht die Freigabe des Auftraggebers: Grundrisse, möblierte Fassungen und die Gesamtkarte, auch wenn sie „Detailplan“ heißen.
 
 **Mehrere Pläne eines einzigen Bauwerks bekommen einen Übersichtsplan**, in dem die
 Ausschnitte der Detailpläne markiert und nummeriert sind.

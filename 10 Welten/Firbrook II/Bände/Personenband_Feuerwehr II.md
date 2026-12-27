@@ -29,9 +29,9 @@ Dieser Band führt alle benannten Mitglieder der Freiwilligen Feuerwehr der Stad
 
 | Standort | harter Kern | erweiterter Kern | loser Kern | gesamt |
 |---|---|---|---|---|
-| Hauptwache | 40 | 36 | 23 | 99 |
+| Hauptwache | 39 | 36 | 23 | 98 |
 | Wache Nordwest | 7 | 7 | 4 | 18 |
-| **Summe** | **47** | **43** | **27** | **117** |
+| **Summe** | **46** | **43** | **27** | **116** |
 
 ## Sonderfahrzeuge
 
@@ -49,7 +49,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ## 1 · Wehrleitung und Führungsdienste
 
-**Führung der Wehr:** Wehrleitung und Stellvertretung, **fünf** Zugführerinnen und Zugführer im Wochenwechsel des C-Dienstes, an der Hauptwache **zehn** Gruppenführerinnen und Gruppenführer, an der Wache Nordwest die Wachleitung mit Stellvertretung und **vier** Gruppenführer. Die Gruppenführer stehen bei ihrem Kern (Kapitel 2 und 5). Der A-Dienst gehört nicht zu den Aktiven der Wehr und steht hier getrennt.
+**Führung der Wehr:** Wehrleitung und Stellvertretung, **fünf** Zugführerinnen und Zugführer im Wochenwechsel des C-Dienstes, an der Hauptwache **neun** Gruppenführerinnen und Gruppenführer, an der Wache Nordwest die Wachleitung mit Stellvertretung und **vier** Gruppenführer. Die Gruppenführer stehen bei ihrem Kern (Kapitel 2 und 5). Der A-Dienst gehört nicht zu den Aktiven der Wehr und steht hier getrennt.
 
 ### A-Dienst (nicht Mitglied der Wehr)
 
@@ -84,11 +84,9 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ## 2 · Hauptwache · Harter Kern
 
-**Zum harten Kern der Hauptwache gehören 40 Personen:** die sieben aus Kapitel 1 (Wehrleitung und Zugführer) und die 33 hier, darunter die zehn Gruppenführerinnen und Gruppenführer und die beiden Gerätewarte. Stufe 1 haben 24 der 40.
+**Zum harten Kern der Hauptwache gehören 39 Personen:** die sieben aus Kapitel 1 (Wehrleitung und Zugführer) und die 32 hier, darunter die neun Gruppenführerinnen und Gruppenführer und die beiden Gerätewarte. Stufe 1 haben 24 der 39.
 
 ### Gruppenführerinnen und Gruppenführer
-
-**N. N. *(offen)*, Gruppenführer. Stufe 1, AL·EX 015; Brandmeister, Truppführer, Maschinist, Vorbeugender Brandschutz.**
 
 **Aoife Murphy (34), Gruppenführerin, Leiterin des Atemschutzes. Seit 2004 dabei, 22 Jahre, Stufe 1, AL·EX 019; Brandmeisterin, Motorkettensäge.** Mittelgroß und drahtig, schmales Gesicht mit hellen Augenbrauen, kurzes rötliches Haar, das im Nacken immer etwas absteht; eine Laufuhr, die sie nie abnimmt. Zahnmedizinische Fachangestellte in einer Praxis in Kirchacker, verheiratet, zwei Kinder, wohnt in Kirchacker. Zählt bei jeder Übung halblaut die Sekunden mit, auch wenn niemand gefragt hat.
 

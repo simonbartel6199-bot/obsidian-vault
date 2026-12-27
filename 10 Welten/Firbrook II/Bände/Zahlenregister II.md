@@ -44,10 +44,10 @@ dokumentart: register
 
 | Gegenstand | Wert | Einheit | Fundstelle |
 |---|---|---|---|
-| Aktive, Stadtwehr (Hauptwache 99 + Wache Nordwest 18) | 117 | Personen | OB Fw 3, 6 |
-| Aktive, Hauptwache | 99 | Personen | OB Fw 3, 6 |
+| Aktive, Stadtwehr (Hauptwache 98 + Wache Nordwest 18) | 116 | Personen | OB Fw 3, 6 |
+| Aktive, Hauptwache | 98 | Personen | OB Fw 3, 6 |
 | Aktive, Wache Nordwest | 18 | Personen | OB Fw 3, 6 |
-| Stufe 1, Hauptwache | 30 | Personen | OB Fw 3, 6 |
+| Stufe 1, Hauptwache | 29 | Personen | OB Fw 3, 6 |
 | Jugendfeuerwehr | 25 | Jugendliche | OB Fw 8 |
 | Kinderfeuerwehr | 15 | Kinder | OB Fw 8 |
 | Ehrenabteilung | rund 30 | Personen | OB Fw 6, PB Fw 7 |
