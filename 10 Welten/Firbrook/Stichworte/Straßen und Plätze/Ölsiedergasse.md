@@ -30,5 +30,7 @@ im Südosten zwischen Kanal und Mauer, ca. 310 m
   - [[Viertelband_Neustadt#Was man hört und riecht]]
 - [[Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook#In den Gassen]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#31 · Am Morgen]]
 - [[Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel#2 · Neustadt]]

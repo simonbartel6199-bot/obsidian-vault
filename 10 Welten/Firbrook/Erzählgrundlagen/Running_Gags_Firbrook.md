@@ -8,7 +8,7 @@ dokumentart: leitfaden
 
 **Kennzeichnung:** bis zur Bestätigung.
 
-**Gliederung:** 1 Regeln · 2 Der Fund der Woche · 3 Scherznamen · 4 Die Titelseite des Herald · 5 Gefragt am Untertor · 6 Der einzelne Handschuh · 7 Das Sofa · 8 Das Tagesgericht · 9 Der Burgerladen · 10 Derselbe Walzer · 11 Die zwei mit der Karte · 12 Reserviert · 13 Die Tasse · 14 Passierschein A38 · 15 Die Steinlaus · 16 Das Jodeldiplom · 17 Vier nach zehn · 18 Die Sperrtafel · 19 Was war gestern? · 20 Der Einsiedler · 21 Die Brille · 22 Das Loch · 23 Aufkleber verboten · 24 Blaues Licht · 25 Hier gibt es nichts zu sehen · 26 Das Rasierwasser · 27 Der Fensterputzer · 28 Der Kaffeebecher · 29 Der fehlende Bordstein · 30 Außer Betrieb.
+**Gliederung:** 1 Regeln · 2 Der Fund der Woche · 3 Scherznamen · 4 Die Titelseite des Herald · 5 Gefragt am Untertor · 6 Der einzelne Handschuh · 7 Das Sofa · 8 Das Tagesgericht · 9 Der Burgerladen · 10 Derselbe Walzer · 11 Die zwei mit der Karte · 12 Reserviert · 13 Die Tasse · 14 Passierschein A38 · 15 Die Steinlaus · 16 Das Jodeldiplom · 17 Vier nach zehn · 18 Die Sperrtafel · 19 Was war gestern? · 20 Der Einsiedler · 21 Die Brille · 22 Das Loch · 23 Aufkleber verboten · 24 Blaues Licht · 25 Hier gibt es nichts zu sehen · 26 Das Rasierwasser · 27 Der Fensterputzer · 28 Der Kaffeebecher · 29 Der fehlende Bordstein · 30 Außer Betrieb · 31 Am Morgen · 32 Der Räumdienst · 33 Eins, zwei, drei, vier, fünf · 34 Alles mit Firbrook drauf · 35 Beim Zahnarzt · 36 Die blaue Zelle · 37 Der Engel · 38 Der Hund.
 
 ---
 
@@ -180,13 +180,13 @@ dokumentart: leitfaden
 
 **Vorlage.** *Der Herr der Ringe*.
 
-## 19 · Was war gestern? *(Entwurf)*
+## 19 · Was war gestern?
 
 **Formel.** Im Quiz geht eine der Fragen um eine Nebensache, die am Tag davor in der Geschichte vorkam und auf die niemand geachtet hat: „In welche Richtung wurde gestern um 16:20 Uhr das grüne Sofa über die Ringbrücke getragen?“ Die drei Kandidaten antworten ernsthaft, aufgelöst wird wie immer mit Beleg: Foto, Kassenzettel, Protokoll. Gefragt wird nur nach dem, was auf der Straße jeder hätte sehen können. Vorrat, aus dem Kapitel davor.
 
 **Wo.** Kanal 9, montags bis freitags 16 bis 17 Uhr, mit Morwenna Paradis; läuft in Gasthäusern, Küchen und Wartezimmern ([[Themenband_Kultur_und_Medien#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]]). Die Sendung fragt nur nach dem Vortag; wer gewinnt, kommt wieder, der Rekord liegt bei elf Tagen.
 
-## 20 · Der Einsiedler *(Entwurf)*
+## 20 · Der Einsiedler
 
 **Formel.** Irgendwo erzählt jemand von Steven Krapp, dem Einsiedler an der Passstraße, und jedes Mal kommt etwas dazu. Selbst dabei war nie jemand, immer war es ein Schwager, eine Kollegin, der Fahrer vom Milchwagen. Alles Schreckliche hat einen harmlosen Grund, den nur die Leserschaft kennt, weil sie weiß, wie er wirklich ist: 1,30 m groß, Schuhgröße 35, Veganer, mit Filzpantoffeln, Nachtlicht, acht Katzen und dem Chihuahua Napoleon. Gesehen wird er nie. Vorrat.
 
@@ -202,7 +202,7 @@ dokumentart: leitfaden
 | „Sein Wolf hat meinen Schwager bis zur Straße gejagt.“ | Napoleon | |
 | „Es gibt nur ein Wesen, das er fürchtet.“ | Eichhörnchen | |
 
-## 21 · Die Brille *(Entwurf)*
+## 21 · Die Brille
 
 **Formel.** Gwilym Thériault liest die Nachrichten mit einer Brille in der Hand, die er nie aufsetzt, und verliest sich einmal je Sendung. Er bemerkt es nicht und liest würdevoll weiter. Vorrat.
 
@@ -217,19 +217,19 @@ dokumentart: leitfaden
 | „Am Wochenende werden bis zu dreißig Zentimeter Neuschnaps erwartet.“ | |
 | „Der Bürgerverein lädt zum gemeinsamen Singen und Stinken.“ | |
 
-## 22 · Das Loch *(Entwurf)*
+## 22 · Das Loch
 
 **Formel.** Drei Leute in Warnwesten stehen um ein Loch in der Straße und schauen hinein. Niemand gräbt, niemand sagt etwas, einer nickt. Beim nächsten Mal ist das Loch woanders. Fest, nur der Ort wechselt.
 
 **Wo.** Auf jeder Straße im Tal; die drei gehören zu Amt 66 Tiefbau.
 
-## 23 · Aufkleber verboten *(Entwurf)*
+## 23 · Aufkleber verboten
 
 **Formel.** An Laternen, Schaltkästen, Haltestellen und Toilettentüren klebt ein Aufkleber mit dem Text **„Aufkleber verboten“**. Manchmal kleben mehrere übereinander. Fest.
 
 **Wo.** Überall.
 
-## 24 · Blaues Licht *(Entwurf)*
+## 24 · Blaues Licht
 
 **Formel.** Ein Kind bleibt vor der Polizeiinspektion stehen und zeigt nach oben. „Was ist das?“ „Das ist blaues Licht.“ „Und was macht es?“ „Es leuchtet blau.“ Das Kind nickt und geht weiter. Fest, nur wer antwortet, wechselt.
 
@@ -237,7 +237,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Rambo III*.
 
-## 25 · Hier gibt es nichts zu sehen *(Entwurf)*
+## 25 · Hier gibt es nichts zu sehen
 
 **Formel.** Bezirksbeamter Werner G. Fahr steht mit ausgebreiteten Armen vor den Leuten: „Bitte gehen Sie weiter, hier gibt es nichts zu sehen.“ Hinter ihm geschieht gerade etwas völlig Irres, das keinem wehtut. Vorrat.
 
@@ -253,7 +253,7 @@ dokumentart: leitfaden
 | Ein aufblasbarer Nikolaus schwebt an einem Seil davon, sechs Leute halten das Seil und heben ab. | |
 | Ein Lastwagen hat tausend Christbaumkugeln verloren, sie rollen die Straße herunter, und zwei Hunde sind im Glück. | |
 
-## 26 · Das Rasierwasser *(Entwurf)*
+## 26 · Das Rasierwasser
 
 **Formel.** Im Fenster steht ein Pappaufsteller mit einem Rasierwasser und dem Satz: **„Wirkt in 60 Prozent der Fälle jedes Mal.“** Fest.
 
@@ -261,7 +261,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Anchorman*.
 
-## 27 · Der Fensterputzer *(Entwurf)*
+## 27 · Der Fensterputzer
 
 **Formel.** Unter dem Glasdach hängt ein Mann in Schwarz an einem Seil, waagerecht, Arme und Beine gestreckt, eine Handbreit über dem Boden, und staubt dem Grizzly die Füße ab. Die Besucher gehen um ihn herum. Fest.
 
@@ -269,7 +269,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Mission: Impossible*.
 
-## 28 · Der Kaffeebecher *(Entwurf)*
+## 28 · Der Kaffeebecher
 
 **Formel.** Auf der festlich gedeckten Tafel steht zwischen dem Zinngeschirr ein Kaffeebecher aus Pappe. Keine Führung erwähnt ihn, auf jedem Foto ist er drauf. Fest.
 
@@ -277,13 +277,13 @@ dokumentart: leitfaden
 
 **Vorlage.** *Game of Thrones*.
 
-## 29 · Der fehlende Bordstein *(Entwurf)*
+## 29 · Der fehlende Bordstein
 
 **Formel.** Am Gehweg fehlt ein einzelner Bordstein, sauber herausgenommen, und jemand stolpert über die Lücke. Er dreht sich um, sieht die Lücke vorwurfsvoll an und geht weiter. Wo die Steine sind, weiß niemand. Fest, nur der Ort wechselt.
 
 **Wo.** Auf jeder Straße mit Gehweg.
 
-## 30 · Außer Betrieb *(Entwurf)*
+## 30 · Außer Betrieb
 
 **Formel.** Irgendetwas ist immer kaputt und wird nie repariert. Es sind kleine Dinge, nie etwas, worauf jemand angewiesen ist. Dran hängt ein Zettel, und der Zettel ist alt. Vorrat; was einmal kaputt ist, bleibt es in jedem späteren Kapitel.
 
@@ -298,3 +298,77 @@ dokumentart: leitfaden
 | die zweite Kaffeemaschine auf der Feuerwache | „Finger weg. Ernsthaft.“ | |
 | eine Parkbank mit einer fehlenden Latte | „Vorsicht, frisch gestrichen“ | |
 | die Leuchtschrift am Hotel Portal | kein Zettel; das O bleibt dunkel: „Hotel P rtal“ | |
+
+## 31 · Am Morgen *(Entwurf)*
+
+**Formel.** Vormittags riecht die ganze Gasse nach dem Ofen der Siederei. Calum Morrison steht in der Ladentür, die Hände in den Hüften, und atmet tief ein: „Ich liebe den Geruch von Steinöl am Morgen.“ Fest.
+
+**Wo.** Steinöl-Manufaktur Morrison, Ölsiedergasse in der Neustadt, nur vormittags.
+
+**Vorlage.** *Apocalypse Now*.
+
+## 32 · Der Räumdienst *(Entwurf)*
+
+**Formel.** Nach einer Nacht mit Neuschnee kommen die Schneepflüge im ersten Licht nebeneinander über die Straße, die Rundumlichter an, der Schnee stiebt nach beiden Seiten, und aus den Lautsprechern dröhnt der Walkürenritt. Fest.
+
+**Wo.** Auf den Hauptstraßen der Stadt und auf den Straßen zu den Pässen, bei Neuschnee vor Sonnenaufgang.
+
+**Vorlage.** *Apocalypse Now*.
+
+## 33 · Eins, zwei, drei, vier, fünf *(Entwurf)*
+
+**Formel.** Wer im Tal ein Zahlenschloss öffnet, sagt die Zahlen leise mit: „Eins, zwei, drei, vier, fünf.“ Es ist immer diese Kombination, am Fahrrad, am Spind, am Koffer und am Tresor. Fest.
+
+**Wo.** An jedem Zahlenschloss.
+
+**Vorlage.** *Spaceballs*.
+
+## 34 · Alles mit Firbrook drauf *(Entwurf)*
+
+**Formel.** Im Schaufenster eines Andenkenladens steht, was man mit dem Schriftzug „Firbrook“ kaufen kann. Neben Tasse und Schneekugel liegt jedes Mal ein Stück, das niemand braucht. Vorrat.
+
+**Wo.** Andenkenläden an der Pilgerstraße und in der Kuppelhalle des Bahnhofs.
+
+**Vorlage.** *Spaceballs*.
+
+| Im Schaufenster | Erzählt in |
+|---|---|
+| Firbrook – das Toilettenpapier | |
+| Firbrook – die Brotdose | |
+| Firbrook – das Frühstücksmüsli | |
+| Firbrook – der Duschvorhang | |
+| Firbrook – das Ersatzrad | |
+| Firbrook – das Zäpfchen | |
+| Firbrook – der Flammenwerfer; daneben ein Schild: „Bei Kindern sehr beliebt“ | |
+
+## 35 · Beim Zahnarzt *(Entwurf)*
+
+**Formel.** Im Wartezimmer hängt ein Plakat mit einem sehr breiten Lächeln, darunter steht: **„Why so serious?“** Fest.
+
+**Wo.** Praxis von Dr. Meera Nair, Obergeschoss des Versorgungszentrums in Kirchacker.
+
+**Vorlage.** *The Dark Knight*.
+
+## 36 · Die blaue Zelle *(Entwurf)*
+
+**Formel.** Am Straßenrand steht eine blaue Notrufzelle aus Holz, so groß wie ein Schrank, und beim nächsten Mal steht sie woanders. Im Schnee davor führen Fußspuren hinein, aber keine heran. Einmal geht eine ganze Schulklasse hinein, zwei und zwei, und die Tür schließt sich. Fest, nur der Ort wechselt.
+
+**Wo.** Überall, auch auf der Alm und mitten auf dem Hauptplatz.
+
+**Vorlage.** *Doctor Who*.
+
+## 37 · Der Engel *(Entwurf)*
+
+**Formel.** Eine Engelsfigur aus grauem Stein hält die Hände vors Gesicht. Beim ersten Hinsehen steht sie hinten am Zaun, beim zweiten neben dem Brunnen, beim dritten gleich hinter der Bank. Bewegt hat sie sich nie, und Spuren im Schnee gibt es keine. Beim nächsten Mal steht sie in einer anderen Straße. Fest.
+
+**Wo.** Draußen, in Höfen, Gärten und auf Plätzen; nicht auf Friedhöfen.
+
+**Vorlage.** *Doctor Who*.
+
+## 38 · Der Hund *(Entwurf)*
+
+**Formel.** Vor einem Laden sitzt ein junger Beagle, allein und ohne Leine. Alle machen einen auffallend höflichen Bogen um ihn, einer nimmt die Mütze ab, und niemand fasst ihn an. Fest.
+
+**Wo.** Vor jedem Laden, jedem Café und einmal vor der Bank.
+
+**Vorlage.** *John Wick*.

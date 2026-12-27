@@ -92,6 +92,7 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Projektblatt_Storytelling_Firbrook#4 · Wege]]
 - [[Running_Gags_Firbrook]]
   - [[Running_Gags_Firbrook#11 · Die zwei mit der Karte]]
+  - [[Running_Gags_Firbrook#36 · Die blaue Zelle]]
 - [[Stadtbuch]]
   - [[Stadtbuch#Steckbrief]]
   - [[Stadtbuch#Entfernungen]]
