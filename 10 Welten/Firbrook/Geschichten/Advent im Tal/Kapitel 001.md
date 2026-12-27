@@ -13,7 +13,7 @@ besetzung:
   - FB-P-00876 Svea Johansson-Berg
   - FB-P-01585 Senara O'Halloran
   - FB-P-01540 Justine Charbonneau
-kleidung: "Simon: Einsatzkleidung · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen"
+kleidung: "Simon: Einsatzkleidung, ab 13:07 Wetterjacke der Feuerwehr · Senara: Bikerjacke · Justine: Schwarze Stiefeletten Fellkragen"
 status: entwurf
 tags: [geschichte, kapitel]
 dokumentart: kanon
@@ -288,19 +288,19 @@ Simon trinkt einen Schluck Tee. Neben ihm hört Ilan auf, den Schlauch abzukuppe
 
 Der Tisch am Fenster ist heute leer geblieben. Zu glatt, hat die alte Dame am Telefon gesagt, und dass es ihr um die Tarte leidtue, nicht um sich. Also hat Justine die Tarte eben zu ihr nach Kirchacker gebracht. Mira hält so lange den Tresen, und bis zur Straßenbahn sind es noch hundert Meter.
 
-Vor der Hauptwache muss sie stehen bleiben. Eins der roten Tore ist offen, darüber dreht sich die Leuchte, und quer über dem Vorplatz steht die Drehleiter und piept rückwärts auf die Halle zu. Jemand in Rot steht daneben und weist sie mit beiden Armen ein, ruhig, als hätte er einen sehr großen Hund zu überreden.
+Vor der Hauptwache muss sie stehen bleiben. Eins der roten Tore ist offen, darüber dreht sich die Leuchte, und quer über dem Vorplatz steht die Drehleiter und piept rückwärts auf die Halle zu. Jemand in gelber Wetterjacke steht daneben und weist sie mit beiden Armen ein, ruhig, als hätte er einen sehr großen Hund zu überreden.
 
 Er macht einen Schritt zurück, um besser zu sehen, und steht beinahe auf ihren Stiefeletten.
 
 „Vorsicht, hinter Ihnen …“ Er dreht sich um. „Ach. Du bist's.“
 
-„Ich bin's.“ Justine braucht einen Moment länger. Im Fahrerlager hat er eine Kappe auf und keinen Ruß am Kinn. „Du hast da was.“
+„Ich bin's.“ Justine braucht einen Moment länger. Im Fahrerlager hat er eine Kappe auf und keinen roten Streifen, der einmal ums ganze Gesicht läuft. „Du hast da was.“
 
 „Wo?“
 
-„Überall.“
+„Außenrum.“
 
-Er wischt sich mit dem Handrücken übers Gesicht. Danach ist es gleichmäßiger verteilt.
+Er fährt mit dem Finger die Stirn entlang und über die Wange bis unters Kinn. „Die Maske. Geht bis heute Abend weg.“
 
 „War's schlimm?“, fragt sie.
 
@@ -310,7 +310,7 @@ Er wischt sich mit dem Handrücken übers Gesicht. Danach ist es gleichmäßiger
 
 Simon überlegt, als hätte heute noch keiner danach gefragt. „Hunger, glaub ich.“
 
-Das ist nun wirklich ihr Fach. Sie klappt die Schachtel auf. Ein Croissant ist übrig, mit einer Schleife aus Puderzucker, die unterwegs etwas gelitten hat. Er hält ihr die schwarzen Hände hin, erst die eine Seite, dann die andere. Sie wickelt die Serviette unten herum und reicht es ihm so, wie man einem Kind ein Eis gibt.
+Das ist nun wirklich ihr Fach. Sie klappt die Schachtel auf. Ein Croissant ist übrig, mit einer Schleife aus Puderzucker, die unterwegs etwas gelitten hat. Er hält ihr die Hände hin, erst die eine Seite, dann die andere, sauber geschrubbt und rot vom kalten Wasser. Der Einsatzanzug liegt verschnürt im Sack auf dem Vorplatz. Sie wickelt die Serviette unten herum und reicht es ihm so, wie man einem Kind ein Eis gibt.
 
 Er beißt ab und sagt nichts mehr.
 
@@ -346,6 +346,6 @@ Sie lacht, und der Atem steht zwischen ihnen in der Sonne. Vorn auf dem Ring kli
 
 Sie läuft los und erwischt die hintere Tür gerade noch. Als die Bahn anfährt, sieht sie ihn durch die Scheibe vor dem offenen Tor stehen, in der einen Hand das halbe Croissant, in der anderen die leere Schachtel, und Ilan neben ihm, der auf beides zeigt und etwas sagt.
 
-An ihrem Ärmel ist Ruß. Sie lässt ihn dran.
+An ihrem Ärmel ist Puderzucker. Das ist bei ihr nichts Besonderes. Sie klopft ihn trotzdem nicht ab.
 
 *13:14 Uhr.*
