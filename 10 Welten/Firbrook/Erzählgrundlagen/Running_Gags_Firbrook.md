@@ -8,7 +8,7 @@ dokumentart: leitfaden
 
 **Kennzeichnung:** bis zur Bestätigung.
 
-**Gliederung:** 1 Regeln · 2 Der Fund der Woche · 3 Scherznamen · 4 Die Titelseite des Herald · 5 Gefragt am Untertor · 6 Der einzelne Handschuh · 7 Das Sofa · 8 Das Tagesgericht · 9 Der Burgerladen · 10 Derselbe Walzer · 11 Die zwei mit der Karte · 12 Reserviert · 13 Die Tasse · 14 Passierschein A38 · 15 Die Steinlaus · 16 Das Jodeldiplom · 17 Vier nach zehn · 18 Die Sperrtafel.
+**Gliederung:** 1 Regeln · 2 Der Fund der Woche · 3 Scherznamen · 4 Die Titelseite des Herald · 5 Gefragt am Untertor · 6 Der einzelne Handschuh · 7 Das Sofa · 8 Das Tagesgericht · 9 Der Burgerladen · 10 Derselbe Walzer · 11 Die zwei mit der Karte · 12 Reserviert · 13 Die Tasse · 14 Passierschein A38 · 15 Die Steinlaus · 16 Das Jodeldiplom · 17 Vier nach zehn · 18 Die Sperrtafel · 19 Was war gestern? · 20 Der Einsiedler · 21 Die Brille · 22 Das Loch · 23 Aufkleber verboten · 24 Blaues Licht · 25 Hier gibt es nichts zu sehen · 26 Das Rasierwasser · 27 Der Fensterputzer · 28 Der Kaffeebecher · 29 Der fehlende Bordstein · 30 Außer Betrieb.
 
 ---
 
@@ -20,8 +20,6 @@ dokumentart: leitfaden
 - Er darf absurd sein, bleibt aber ulkig und nimmt keiner Szene ihren Ernst. In Einsätzen, bei Trauer und in ernsten Gesprächen kommt keiner vor.
 - **Fest** bleibt, was seinen Reiz aus der Wiederholung hat: Ort, Schild, Spruch, Ablauf stehen jedes Mal gleich da.
 - **Vorrat** heißt, dass jedes Mal ein neues Stück dran ist. Erzähltes bekommt hier sein Kapitel in der letzten Spalte; ist der Vorrat aufgebraucht, kommen neue Vorschläge an Simon.
-- Am besten sind Gags, die etwas nehmen, was im Kanon schon steht, und es einfach laufen lassen: nichts dazuerfunden, nichts erklärt, nur die Leserschaft sieht den Witz (Muster: Derselbe Walzer).
-- Popkultur ist erlaubt, aber kein Muss. Viele Gags sind einfach nur albern.
 - **Vorlagen:** Hat ein Gag eine, steht sie nur hier, in der Zeile „Vorlage“, nie im Kapitel und nie in einem Band. Keine Figur nennt den Film oder die Serie.
 
 ## 2 · Der Fund der Woche
@@ -108,7 +106,7 @@ dokumentart: leitfaden
 
 **Vorlage.** Die Cantina-Band aus *Star Wars* in der Fassung von *Family Guy*.
 
-## 11 · Die zwei mit der Karte *(Entwurf)*
+## 11 · Die zwei mit der Karte
 
 **Formel.** Zwei Gäste mit einer großen Faltkarte fragen jemanden nach dem Weg. Entweder stehen sie direkt vor dem, was sie suchen, oder es gibt es hier nicht. Die Antwort bekommen sie freundlich, sie bedanken sich und gehen in die falsche Richtung. Vorrat.
 
@@ -126,7 +124,7 @@ dokumentart: leitfaden
 | am Bahnhof, vor dem Zug | „Wo hält denn hier die U-Bahn?“ | |
 | unter dem Wegweiser zur Burg | „Hat die Burg auch einen Wegweiser?“ | |
 
-## 12 · Reserviert *(Entwurf)*
+## 12 · Reserviert
 
 **Formel.** Auf dem Tisch vor dem besten Sofa steht ein Schild „Reserviert“, und darauf sitzen immer dieselben sechs, drei Frauen und drei Männer, mit großen Tassen, gleich ob dienstags um elf oder sonntags um drei. Wann sie arbeiten, weiß niemand. Fest.
 
@@ -134,7 +132,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Friends*.
 
-## 13 · Die Tasse *(Entwurf)*
+## 13 · Die Tasse
 
 **Formel.** Auf dem Schreibtisch jeder Amtsleitung steht eine Tasse mit der Aufschrift „Bester Chef der Welt“. Es sind alle die gleichen, und jede Leitung hat ihre selbst gekauft. Sitzen mehrere in einer Besprechung, stehen sie nebeneinander. Fest.
 
@@ -142,7 +140,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *The Office*.
 
-## 14 · Passierschein A38 *(Entwurf)*
+## 14 · Passierschein A38
 
 **Formel.** Ein Mann im Mantel fragt nach dem Passierschein A38. Den gibt es an diesem Schalter nicht, man schickt ihn an den nächsten, und der schickt ihn zurück. Jedes Mal ist der Stapel Papier unter seinem Arm höher. Fest, nur der Stapel wächst.
 
@@ -150,7 +148,7 @@ dokumentart: leitfaden
 
 **Vorlage.** *Asterix erobert Rom*.
 
-## 15 · Die Steinlaus *(Entwurf)*
+## 15 · Die Steinlaus
 
 **Formel.** Zwischen den echten Tieren steht ein ganz normales Exponat mit lateinischem Namen und Verbreitungskarte: die Steinlaus. Die Vitrine ist leer, und der Sockel ist an einer Ecke angenagt; beim nächsten Mal fehlt ein Stück mehr. Fest, nur der Sockel wird kleiner.
 
@@ -158,7 +156,7 @@ dokumentart: leitfaden
 
 **Vorlage.** Loriot.
 
-## 16 · Das Jodeldiplom *(Entwurf)*
+## 16 · Das Jodeldiplom
 
 **Formel.** Im Programm der Volkshochschule steht der Kurs „Jodeln mit Abschluss (Diplom)“, seit Jahren ausgebucht, mit Warteliste. Wer das Diplom hat, erwähnt es beiläufig: „Da hat man was Eigenes.“ Bei manchen hängt es gerahmt neben dem Meisterbrief. Fest.
 
@@ -166,7 +164,7 @@ dokumentart: leitfaden
 
 **Vorlage.** Loriot.
 
-## 17 · Vier nach zehn *(Entwurf)*
+## 17 · Vier nach zehn
 
 **Formel.** Im Schaufenster hängen zwei Dutzend Uhren, und alle zeigen vier nach zehn. Fest.
 
@@ -174,10 +172,129 @@ dokumentart: leitfaden
 
 **Vorlage.** *Zurück in die Zukunft*.
 
-## 18 · Die Sperrtafel *(Entwurf)*
+## 18 · Die Sperrtafel
 
 **Formel.** Ist der Salzpass zu, steht an der Absperrung unter dem amtlichen Verkehrszeichen: **„You shall not pass“**. Fest.
 
 **Wo.** Absperrung auf der Passstraße zum Salzpass, solange Wintersperre ist.
 
 **Vorlage.** *Der Herr der Ringe*.
+
+## 19 · Was war gestern? *(Entwurf)*
+
+**Formel.** Im Quiz geht eine der Fragen um eine Nebensache, die am Tag davor in der Geschichte vorkam und auf die niemand geachtet hat: „In welche Richtung wurde gestern um 16:20 Uhr das grüne Sofa über die Ringbrücke getragen?“ Die drei Kandidaten antworten ernsthaft, aufgelöst wird wie immer mit Beleg: Foto, Kassenzettel, Protokoll. Gefragt wird nur nach dem, was auf der Straße jeder hätte sehen können. Vorrat, aus dem Kapitel davor.
+
+**Wo.** Kanal 9, montags bis freitags 16 bis 17 Uhr, mit Morwenna Paradis; läuft in Gasthäusern, Küchen und Wartezimmern ([[Themenband_Kultur_und_Medien#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]]). Die Sendung fragt nur nach dem Vortag; wer gewinnt, kommt wieder, der Rekord liegt bei elf Tagen.
+
+## 20 · Der Einsiedler *(Entwurf)*
+
+**Formel.** Irgendwo erzählt jemand von Steven Krapp, dem Einsiedler an der Passstraße, und jedes Mal kommt etwas dazu. Selbst dabei war nie jemand, immer war es ein Schwager, eine Kollegin, der Fahrer vom Milchwagen. Alles Schreckliche hat einen harmlosen Grund, den nur die Leserschaft kennt, weil sie weiß, wie er wirklich ist: 1,30 m groß, Schuhgröße 35, Veganer, mit Filzpantoffeln, Nachtlicht, acht Katzen und dem Chihuahua Napoleon. Gesehen wird er nie. Vorrat.
+
+**Wo.** Überall, am liebsten am Stammtisch, im Bus und an der Kasse; er selbst im [[Buch_der_Menschen_Firbrook|Buch der Menschen]].
+
+| Was erzählt wird | Was dahintersteckt | Erzählt in |
+|---|---|---|
+| „Vier Meter. Mindestens.“ | 1,30 m | |
+| „Zwischen den Bäumen glühen nachts seine Augen.“ | das Nachtlicht am Fenster | |
+| „Acht Bestien schlafen bei ihm im Bett.“ | die Katzen | |
+| „Man hört ihn nachts mit dem Teufel streiten.“ | er streitet mit Barry, der Katze; Barry gewinnt | |
+| „Der frisst den Wald kahl.“ | Salat und Kräuter | |
+| „Sein Wolf hat meinen Schwager bis zur Straße gejagt.“ | Napoleon | |
+| „Es gibt nur ein Wesen, das er fürchtet.“ | Eichhörnchen | |
+
+## 21 · Die Brille *(Entwurf)*
+
+**Formel.** Gwilym Thériault liest die Nachrichten mit einer Brille in der Hand, die er nie aufsetzt, und verliest sich einmal je Sendung. Er bemerkt es nicht und liest würdevoll weiter. Vorrat.
+
+**Wo.** Kanal 9, Abendschau um 18 Uhr und Nachtausgabe um 22 Uhr, an den Abenden, an denen nicht Delphine Urquhart spricht.
+
+| Was er liest | Erzählt in |
+|---|---|
+| „Guten Abend, meine Damen und Hörner.“ | |
+| „Der Stadtrat hat den Haushalt mit großer Mehrheit verspeist.“ | |
+| „Auf der Bundesstraße kam es zu einem Stau durch einen langsam fahrenden Doktor.“ | |
+| „Die Feuerwehr rettete eine Kasse vom Baum.“ | |
+| „Am Wochenende werden bis zu dreißig Zentimeter Neuschnaps erwartet.“ | |
+| „Der Bürgerverein lädt zum gemeinsamen Singen und Stinken.“ | |
+
+## 22 · Das Loch *(Entwurf)*
+
+**Formel.** Drei Leute in Warnwesten stehen um ein Loch in der Straße und schauen hinein. Niemand gräbt, niemand sagt etwas, einer nickt. Beim nächsten Mal ist das Loch woanders. Fest, nur der Ort wechselt.
+
+**Wo.** Auf jeder Straße im Tal; die drei gehören zu Amt 66 Tiefbau.
+
+## 23 · Aufkleber verboten *(Entwurf)*
+
+**Formel.** An Laternen, Schaltkästen, Haltestellen und Toilettentüren klebt ein Aufkleber mit dem Text **„Aufkleber verboten“**. Manchmal kleben mehrere übereinander. Fest.
+
+**Wo.** Überall.
+
+## 24 · Blaues Licht *(Entwurf)*
+
+**Formel.** Ein Kind bleibt vor der Polizeiinspektion stehen und zeigt nach oben. „Was ist das?“ „Das ist blaues Licht.“ „Und was macht es?“ „Es leuchtet blau.“ Das Kind nickt und geht weiter. Fest, nur wer antwortet, wechselt.
+
+**Wo.** Unter der blauen Laterne über dem Portal der Polizeiinspektion an der Ategnatastraße, abends und nachts; sie brennt seit 1891 jede Nacht.
+
+**Vorlage.** *Rambo III*.
+
+## 25 · Hier gibt es nichts zu sehen *(Entwurf)*
+
+**Formel.** Bezirksbeamter Werner G. Fahr steht mit ausgebreiteten Armen vor den Leuten: „Bitte gehen Sie weiter, hier gibt es nichts zu sehen.“ Hinter ihm geschieht gerade etwas völlig Irres, das keinem wehtut. Vorrat.
+
+**Wo.** Unterstadt, sein Bezirk; an Spieltagen an der MacIlwraithstraße.
+
+**Vorlage.** *Die nackte Kanone*.
+
+| Hinter ihm | Erzählt in |
+|---|---|
+| Dreißig Schafe stehen in einem Reisebus, eines davon am Steuer. | |
+| Ein Schneemann, so hoch wie das Haus daneben, wird von der Drehleiter aus mit einem Kochtopf gekrönt. | |
+| Die Blaskapelle marschiert spielend in das Hallenbad, einer nach dem anderen durch die Drehtür. | |
+| Ein aufblasbarer Nikolaus schwebt an einem Seil davon, sechs Leute halten das Seil und heben ab. | |
+| Ein Lastwagen hat tausend Christbaumkugeln verloren, sie rollen die Straße herunter, und zwei Hunde sind im Glück. | |
+
+## 26 · Das Rasierwasser *(Entwurf)*
+
+**Formel.** Im Fenster steht ein Pappaufsteller mit einem Rasierwasser und dem Satz: **„Wirkt in 60 Prozent der Fälle jedes Mal.“** Fest.
+
+**Wo.** Friseur Barbier, Sveinssonstraße in der Fischerwiek, an der Ecke mit dem gelben Türmchen.
+
+**Vorlage.** *Anchorman*.
+
+## 27 · Der Fensterputzer *(Entwurf)*
+
+**Formel.** Unter dem Glasdach hängt ein Mann in Schwarz an einem Seil, waagerecht, Arme und Beine gestreckt, eine Handbreit über dem Boden, und staubt dem Grizzly die Füße ab. Die Besucher gehen um ihn herum. Fest.
+
+**Wo.** Lichthof des Naturkundemuseums.
+
+**Vorlage.** *Mission: Impossible*.
+
+## 28 · Der Kaffeebecher *(Entwurf)*
+
+**Formel.** Auf der festlich gedeckten Tafel steht zwischen dem Zinngeschirr ein Kaffeebecher aus Pappe. Keine Führung erwähnt ihn, auf jedem Foto ist er drauf. Fest.
+
+**Wo.** Rittersaal im Wohnturm 1 der Burg, Station des Burgmuseums.
+
+**Vorlage.** *Game of Thrones*.
+
+## 29 · Der fehlende Bordstein *(Entwurf)*
+
+**Formel.** Am Gehweg fehlt ein einzelner Bordstein, sauber herausgenommen, und jemand stolpert über die Lücke. Er dreht sich um, sieht die Lücke vorwurfsvoll an und geht weiter. Wo die Steine sind, weiß niemand. Fest, nur der Ort wechselt.
+
+**Wo.** Auf jeder Straße mit Gehweg.
+
+## 30 · Außer Betrieb *(Entwurf)*
+
+**Formel.** Irgendetwas ist immer kaputt und wird nie repariert. Es sind kleine Dinge, nie etwas, worauf jemand angewiesen ist. Dran hängt ein Zettel, und der Zettel ist alt. Vorrat; was einmal kaputt ist, bleibt es in jedem späteren Kapitel.
+
+**Wo.** Überall.
+
+| Was | Was auf dem Zettel steht | Erzählt in |
+|---|---|---|
+| der Süßigkeitenautomat am Bahnhof | „Defekt. Techniker ist unterwegs.“ | |
+| eine Haustürklingel | „Klingel kaputt, bitte klopfen“, darunter: „Klopfer auch“ | |
+| der Händetrockner auf einer Gasthaustoilette | „Nicht mehr lange“ | |
+| der Kopierer im Bürgerbüro | „Geht wieder“, durchgestrichen, „Geht wieder nicht“ | |
+| die zweite Kaffeemaschine auf der Feuerwache | „Finger weg. Ernsthaft.“ | |
+| eine Parkbank mit einer fehlenden Latte | „Vorsicht, frisch gestrichen“ | |
+| die Leuchtschrift am Hotel Portal | kein Zettel; das O bleibt dunkel: „Hotel P rtal“ | |

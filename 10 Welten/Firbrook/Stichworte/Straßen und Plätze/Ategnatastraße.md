@@ -107,6 +107,8 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
 - [[Ortsnamenregister]]
   - [[Ortsnamenregister#1 · Siedlungen]]
   - [[Ortsnamenregister#5 · Höfe]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#24 · Blaues Licht]]
 - [[Spielplaene]]
   - [[Spielplaene#1.1 · Rahmen]]
 - [[Stadtbuch]]

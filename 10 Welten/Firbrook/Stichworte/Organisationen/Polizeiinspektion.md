@@ -157,6 +157,8 @@ Polizei der Stadt und der Dörfer im Amtshaus an der Ategnatastraße in der Unte
   - [[Projektblatt_Dialog_Firbrook#4.3 · Die übrigen Domänen der Welt]]
   - [[Projektblatt_Dialog_Firbrook#5.1 · Die Medien des Tals]]
   - [[Projektblatt_Dialog_Firbrook#5.2 · Was nicht in die Medien kommt]]
+- [[Running_Gags_Firbrook]]
+  - [[Running_Gags_Firbrook#24 · Blaues Licht]]
 - [[Terminkalender]]
   - [[Terminkalender#April]]
   - [[Terminkalender#Mai]]
