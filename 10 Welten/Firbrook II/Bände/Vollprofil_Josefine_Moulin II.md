@@ -54,7 +54,7 @@ dokumentart: kanon
 | **Rechter Oberarm, außen** | French Press mit drei Kaffeebohnen |
 | **Rechter Unterarm, innen** | achteckiger Espressokocher |
 
-**Stil** ([[Kleiderschrank Josefine Moulin II#2 · Stilbeschreibung|Kleiderschrank, Kap. 2]])**.** Romantisch und verspielt, mit Blümchen auf fast allem. Tagsüber trägt sie kurze, weit schwingende Kleider in Creme, Zartrosa und Vanillegelb, mit Puffärmeln, freien Schultern und eng gearbeiteter Taille, oder kurze Tops mit Schleife am Ausschnitt. Dagegen setzt sie Spitzenbodys in Schwarz, Rot, Tannengrün und Dunkelviolett, die sie als Oberteil trägt, auch im Alltag. Geht sie aus, wird es lang: rote Pailletten bis zum Boden, blaue Blumenranken oder weiße Punkte auf Himmelblau.
+**Stil** ([[Kleiderschrank Josefine Moulin II#2 · Stilbeschreibung|Kleiderschrank, Kap. 2]])**.** Romantisch und verspielt, mit Blümchen auf fast allem. Tagsüber trägt sie kurze, weit schwingende Kleider in Creme, Zartrosa und Vanillegelb, mit Puffärmeln, freien Schultern und eng gearbeiteter Taille, oder kurze Tops mit Schleife am Ausschnitt. Dagegen setzt sie Spitzenbodys in Schwarz, Rot, Tannengrün und Dunkelviolett, die sie als Oberteil trägt, auch im Alltag. Geht sie aus, wird es lang: rote Pailletten bis zum Boden, blaue Blumenranken oder weiße Punkte auf Himmelblau. Das alles trägt sie das ganze Jahr. Wird es kalt, kommen Strumpfhosen, Overknees und der cremefarbene Wintermantel mit dem breiten Kunstfell dazu.
 
 **Was man immer an ihr sieht:**
 - die große Haarklammer am Hinterkopf
