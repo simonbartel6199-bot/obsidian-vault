@@ -3,24 +3,15 @@ dokumentart: arbeit
 ---
 # Entwürfe Firbrook
 
-*Erzeugt am 2026-12-27 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**7 Entwürfe, 0 offene Punkte in 2 Dateien.**
+**3 Entwürfe, 0 offene Punkte in 1 Dateien.**
 
-## Erzählgrundlagen/Nachrichtenprotokoll_Firbrook.md (5)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Nachrichtenprotokoll Firbrook | 35 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan Gallant / Simon Bartel / Chat / „ICH HAB EINEN SONG FÜR MORGEN!!! 🤘🎄“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 36 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan Gallant / Simon Bartel / Chat / „er is SO schlimm!!!“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 37 | Entwurf | / Di 22.12.2026 / 14:43 / Simon Bartel / Tristan Gallant / Chat / „wie schlimm“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 38 | Entwurf | / Di 22.12.2026 / 14:43 / Tristan Gallant / Simon Bartel / Chat / „LAST CHRISTMAS!!! auf 200!!! 🔥“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-| Nachrichtenprotokoll Firbrook | 39 | Entwurf | / Di 22.12.2026 / 14:44 / Simon Bartel / Tristan Gallant / Chat / „zu langsam“ *(Entwurf)* / Advent im Tal, Kapitel 1 / |
-
-## Erzählgrundlagen/Chronik_Firbrook.md (2)
+## Erzählgrundlagen/Chronik_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| Chronik Firbrook | 43 | Entwurf | / Di 22.12.2026 / 13:57 / Tristan / Tristan findet im Homeoffice einen Fehler in einem Bestellformular: Ein Kunde bekam 400 statt 4 Christbaumständer, weil das  |
-| Chronik Firbrook | 44 | Entwurf | / Di 22.12.2026 / 14:41 / Tristan / Tristan schlägt Simon für die Musik am Mittwochabend „Last Christmas“ als Metal-Cover mit 200 Schlägen vor; Simon findet das |
+| Chronik Firbrook | 45 | Entwurf | / Di 22.12.2026 / 14:46 / Simon / Simon bringt der Familie aus der Rosenstraße das Geschenkpapier ins Haus der Nachbarin; der Vater packt heimlich am Auto ein,  |
+| Chronik Firbrook | 46 | Entwurf | / Di 22.12.2026 / 15:00 / Simon / Baum und Kugeln der Familie sind verbrannt, auch der Vogel mit einem Flügel von der Oma des Mädchens; der gerettete Stern häng |
+| Chronik Firbrook | 47 | Entwurf | / Di 22.12.2026 / 15:20 / Simon / Das Mädchen gibt Simon die halbe Rolle mit den Sternen zurück; sie liegt mit Justines leerer Schachtel im Charger, Geschenke h |
 
