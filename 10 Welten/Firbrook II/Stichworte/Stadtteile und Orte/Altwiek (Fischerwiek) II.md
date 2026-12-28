@@ -70,3 +70,5 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
 - [[Vereinsbuch_Handball II|Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball II#Kapitel 2 · Geschichte|Vereinsbuch_Handball › Kapitel 2 · Geschichte]]
   - [[Vereinsbuch_Handball II#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch_Handball › Kapitel 4 · Arena und Trainingshalle]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#VII · Freunde|Vollprofil_Simon_Bartel › VII · Freunde]]

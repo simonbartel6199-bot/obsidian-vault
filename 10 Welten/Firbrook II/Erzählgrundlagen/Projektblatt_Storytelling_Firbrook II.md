@@ -25,11 +25,21 @@ dokumentart: leitfaden
 
 **Zueinander:** Sie haben losen Kontakt und laufen sich oft über den Weg. Daraus sollen sich Freundschaften und Beziehungen harmonisch entwickeln.
 
-**Wer sie sind:** *(offen)*
+**Wer sie sind:**
+
+| Figur | Geburtsdatum | Rolle im Tal | Rolle in der Gruppe |
+|---|---|---|---|
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | 6. Januar 1999 | Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Racing | *(offen)* |
+
+Die übrigen *(offen)*.
 
 ## 3 · Wohnorte
 
-*(offen)*
+| Figur | Adresse | Ort | Haus |
+|---|---|---|---|
+| Simon Bartel | *(offen)* | Kirchacker, Holzhaus außerhalb des Aubry-Rings | *(offen)* |
+
+Die übrigen *(offen)*.
 
 ## 4 · Wege
 

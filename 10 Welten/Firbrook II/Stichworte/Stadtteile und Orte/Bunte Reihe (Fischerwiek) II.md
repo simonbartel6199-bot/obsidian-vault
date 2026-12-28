@@ -79,3 +79,6 @@ Ringsum die Bunte Reihe, das Wohnviertel von 1895–1960.
   - [[Themenband_Wirtschaft_und_Handel II#4 · Fischerwiek|Themenband_Wirtschaft_und_Handel › 4 · Fischerwiek]]
 - [[Vereinsbuch_Handball II|Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball II#Vorstand des e. V., ehrenamtlich|Vereinsbuch_Handball › Vorstand des e. V., ehrenamtlich]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil_Simon_Bartel › V · Herkunft und Familie]]
+  - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]

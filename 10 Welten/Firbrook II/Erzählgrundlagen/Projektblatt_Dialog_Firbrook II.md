@@ -109,7 +109,9 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 
 ### 1.7 · Die Hauptfiguren
 
-*(offen)*
+| Figur | Sprache laut Vollprofil |
+|---|---|
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Hochdeutsch; nur ganz selten rutscht ihm ein „nich“ oder „dat“ aus der Fischerwiek heraus |
 
 ## 2 · Referenzsatz und Varianten
 
@@ -117,7 +119,9 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 
 Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 
-*(offen)*
+| Figur | Variante | Was verändert ist |
+|---|---|---|
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | „Ich weiß nich, ob wir das heute noch schaffen.“ | nur das „nich“, und auch das nicht jedes Mal |
 
 ---
 
@@ -163,7 +167,12 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 
 ### 4.1 · Die Domänen der Hauptfiguren
 
-*(offen)*
+| Figur | Domäne | woher | Fachleitfaden |
+|---|---|---|---|
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Feuerwehr | Ehrenamt: Brandmeister und Gruppenführer an der Hauptwache, Maschinist, auch für Drehleiter, Wechsellader, Ladekran und Boot | [[Fachleitfaden_Feuerwehr_Firbrook II\|Fachleitfaden_Feuerwehr_Firbrook]] |
+| | Schornsteinfegerhandwerk | Beruf: Schornsteinfegermeister bei Heathcote Schornsteinfeger |  |
+| | Motorsport | Renningenieur bei Firglen Racing: Datenauswertung und Fahrwerk |  |
+| | Musik | spielt Schlagzeug, für sich auch Gitarre |  |
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
 

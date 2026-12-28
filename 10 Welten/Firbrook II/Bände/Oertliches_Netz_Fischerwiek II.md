@@ -52,6 +52,7 @@ dokumentart: kanon
 | Jan G. Sund → Tammo Behrens | läuft jeden Morgen um sechs an seinem Fenster vorbei; nach ihm stellt Behrens die Uhren, nach dem Turm nicht |
 | Nele Vasseur → Annette Coates | bringt die Kita-Kinder einmal im Jahr an ihren Webstuhl |
 | Ylvie Delmas → Kalle Weir | lässt bei ihm ihr Rad reparieren und zahlt in Zimtschnecken |
+| Vanessa Bartel ↔ Frédéric Bartel | Ehepaar; ihre Dienste wechseln ständig, deshalb schreiben sie sich Zettel auf dem Küchentisch |
 
 ### 2.3 · Sveinssonstraße
 

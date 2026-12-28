@@ -10,7 +10,7 @@ organisation: ["[[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der S
 rolle: "Brandmeister; Gruppenführer"
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Viertel"
-quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr"]
+quelle: ["Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Henrik Jacobsen
@@ -27,6 +27,14 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittelgroß und sehnig, offenes Gesicht mit hellen Augen, blonde Locken und ein kurzer, etwas rötlicher Bart
 - Zimmerer bei einem Betrieb in Kirchacker, lebt mit seiner Partnerin in Kirchacker
 - Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört
+- ([[Personenband_Feuerwehr II|Personenband Feuerwehr]]) kennt er aus der Jugendfeuerwehr
+- Henrik kam 2011 dazu, Simon war schon zwei Jahre dabei und zeigte ihm, wo der Kakao steht
+- Heute sind beide Gruppenführer an der Hauptwache
+- Rücken sie zusammen aus, sitzen sie meistens auf demselben Löschfahrzeug
+- Dann führt einer von ihnen, und der andere fährt oder geht im Trupp mit
+- Wer welchen Platz nimmt, ist zwischen ihnen schnell geklärt
+- Weil Henrik Zimmerer ist, treffen sie sich auch tagsüber auf den Dächern von Kirchacker
+- Henrik pfeift dabei, Simon errät das Lied absichtlich falsch
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Kirchacker II|Kirchacker]]
@@ -34,3 +42,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]
 - [[Personenband_Feuerwehr II#Gruppenführerinnen und Gruppenführer|Personenband_Feuerwehr › Gruppenführerinnen und Gruppenführer]]
+- [[Vollprofil_Simon_Bartel II#VII · Freunde|Vollprofil_Simon_Bartel › VII · Freunde]]

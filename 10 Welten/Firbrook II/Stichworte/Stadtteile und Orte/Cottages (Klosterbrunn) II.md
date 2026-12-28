@@ -77,3 +77,5 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
   - [[Themenband_Wirtschaft_und_Handel II#6 · Klosterbrunn|Themenband_Wirtschaft_und_Handel › 6 · Klosterbrunn]]
 - [[Viertelband_Fischerwiek II|Viertelband_Fischerwiek]]
   - [[Viertelband_Fischerwiek II#Die Bebauung|Viertelband_Fischerwiek › Die Bebauung]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil_Simon_Bartel › IV · Beruf]]

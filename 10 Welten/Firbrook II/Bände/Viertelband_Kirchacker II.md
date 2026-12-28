@@ -389,6 +389,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 ### Am Aubry-Ring
 
 - **Apotheke** im Erdgeschoss des Versorgungszentrums; Apothekerin **Isabelle Bertrand**, 50, versorgt die Praxen, das Pflegeheim und die halbe Stadt. Werktags ab 8 Uhr.
+- **Heathcote Schornsteinfeger**, wenige Häuser von der Hauptwache entfernt, kehrt die Schornsteine der ganzen Stadt; **Glenn Heathcote**, 52, führt den Betrieb und hat selbst Klosterbrunn. Für jeden der sechs Stadtteile ist jemand fest zuständig, für Kirchacker **Simon Bartel**, 27 ([[Vollprofil_Simon_Bartel II|Vollprofil]]). Um sechs geht das Tor auf.
 
 ### Draußen
 
@@ -408,6 +409,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | Festwiese mit Monument (ST-56) | Maletstraße 1 |
 | Feldkirche (ST-43) | Eannaplatz 1 |
 | Medizinisches Versorgungszentrum mit Apotheke | Aubry-Ring 304 |
+| Heathcote Schornsteinfeger | Aubry-Ring 341 |
 | Pflegeheim | Feldrainweg 27a |
 | Grundschule Kirchacker | Atepomarosstraße 21 |
 | Kita | Bjarnasonweg 39 |
@@ -435,7 +437,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 
 ## 10 · Arbeiten im Viertel
 
-**Hier wohnt man, pflegt und heilt, und an Spieltagen arbeitet das halbe Viertel im Stadion.** Kirchacker hat rund **280** Arbeitsplätze, die meisten im Versorgungszentrum, im Pflegeheim und im Stadion. Von den rund 2.800 Bewohnern arbeiten etwa **1.350**, so viele wie im Schnitt der Stadt (Gesellschaftsstruktur Kap. 1); rund 180 davon im eigenen Viertel, viele bei den Betriebshöfen gleich vor dem Stadtrand, die übrigen in der Neustadt, in Klosterbrunn und in Gartenfeld. Rund 100 kommen jeden Tag von außen.
+**Hier wohnt man, pflegt und heilt, und an Spieltagen arbeitet das halbe Viertel im Stadion.** Kirchacker hat rund **290** Arbeitsplätze, die meisten im Versorgungszentrum, im Pflegeheim und im Stadion. Von den rund 2.800 Bewohnern arbeiten etwa **1.350**, so viele wie im Schnitt der Stadt (Gesellschaftsstruktur Kap. 1); rund 180 davon im eigenen Viertel, viele bei den Betriebshöfen gleich vor dem Stadtrand, die übrigen in der Neustadt, in Klosterbrunn und in Gartenfeld. Rund 110 kommen jeden Tag von außen.
 
 ### Wer hier arbeitet
 
@@ -446,6 +448,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 | **Stadion und Verein** | Ostrand (ST-41) | rund **60** fest, an Spieltagen dazu rund **400** Aushilfen | Geschäftsstelle, Platzwart und Greenkeeper, Technik, Stadiongaststätte, Fanladen, Stadionführungen; an Spieltagen Ordner, Kassen und Stände |
 | **Grundschule und Kitas** | Wohngebiet | rund **45** | rund 170 Grundschulkinder in acht Klassen, mit den Kindern aus der Neustadt, zwei Kitas mit je rund 12 Kräften |
 | **Läden, Wirtshaus und Handwerk** | Eannaplatz, Kirchhof, Bjarnasonweg | rund **35** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen, Fahrradwerkstatt (Kapitel 9) |
+| **Heathcote Schornsteinfeger** | Aubry-Ring | **6** | je Stadtteil jemand fest zuständig; unterwegs in der ganzen Stadt |
 | **Höfe** | Hofblöcke am Rand | rund **20** | neun Höfe mit Ziegen, Schafen, Pferden und Kühen, einer mit Hofladen |
 | **Feldkirche** | Eannaplatz (ST-43) | rund **3** | Pfarrerin oder Pfarrer, Küster, Organist |
 
@@ -607,6 +610,7 @@ Die Menschen von Kirchacker stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Holzhäuser und Höfe | Gráinne Turcotte (58), Ziegenhalterin |
 | Holzhäuser und Höfe | Iolo Asselin (57), Schäfer und Hundeführer |
 | Holzhäuser und Höfe | Eoghan Morin (44), Betriebshelfer |
+| Holzhäuser und Höfe | Simon Bartel (27), Schornsteinfegermeister, [[Vollprofil_Simon_Bartel II\|Vollprofil]] |
 | Stadion und Festwiese | Alan Crawford (69), Stadionführer |
 | Stadion und Festwiese | Una Wallace (61), Architektin |
 | Stadion und Festwiese | Dale Gallant (60), Platzwart |

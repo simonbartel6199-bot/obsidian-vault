@@ -1,5 +1,9 @@
 ## faktenabgleich
-0 Hinweise.
+H · Zeile 10: Ding: Simons Kamera ist laut Vollprofil Nikon Z70 mit Nikkor Z DX 16-50 mm f/2.8 VR, im Text Canon, Sony (Simon nimmt seine Canon vom Regal, dann seine Kamera von Sony.)
+H · Zeile 10: Ding: Simons Kamera ist laut Vollprofil Nikon Z70 mit Nikkor Z DX 16-50 mm f/2.8 VR, im Text Canon (Simons Kamera, eine Canon, liegt auf dem Tisch.)
+H · Zeile 10: Ding: Simon trägt laut Vollprofil Brille, im Text Kontaktlinsen (Simon trägt heute Kontaktlinsen.)
+
+3 Hinweise.
 ## kapitel_pruefen --abschnitt
 F · Zeile 8: Strang 1: 0 Wörter, mindestens 300
 F · Zeile 10: Strang 1: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt

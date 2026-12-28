@@ -57,5 +57,7 @@ Eröffnet 1934, Hotel 1937, Tribünen und Eisbahn 1950er, Fahrerlager und Campin
   - [[Vereinsbuch_Motorsport II#Kapitel 1 · Steckbrief|Vereinsbuch_Motorsport › Kapitel 1 · Steckbrief]]
 - [[Viertelband_Kirchacker II|Viertelband_Kirchacker]]
   - [[Viertelband_Kirchacker II#Adressen|Viertelband_Kirchacker › Adressen]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]
 - [[Zahlenregister II|Zahlenregister]]
   - [[Zahlenregister II#6 · Gäste und Tourismus|Zahlenregister › 6 · Gäste und Tourismus]]

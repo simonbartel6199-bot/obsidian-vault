@@ -69,3 +69,5 @@ Baujahre 1920er, Ausbau 2000er · Bau in Form eines Rechtecks mit gerundeten Eck
   - [[Viertelband_Kirchacker II#7 · Infrastruktur und Versorgung|Viertelband_Kirchacker › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Kirchacker II#Adressen|Viertelband_Kirchacker › Adressen]]
   - [[Viertelband_Kirchacker II#Wer hier arbeitet|Viertelband_Kirchacker › Wer hier arbeitet]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#XI · Essen und Ernährung|Vollprofil_Simon_Bartel › XI · Essen und Ernährung]]

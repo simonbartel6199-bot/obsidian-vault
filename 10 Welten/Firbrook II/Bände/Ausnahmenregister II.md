@@ -28,6 +28,7 @@ dokumentart: register
 | Thibodeau (nach): sieben Vergaben, davon vier in der Familie von Élodie Thibodeau | `Namensregister_neutral.md` | Namensregister, Grundsatz 5 (Obergrenze fünf) | Familien dürfen nach Grundsatz 5 und 6 über die Obergrenze; ohne die Familie bleiben drei Vergaben | 16.12.2026 |
 | Heutige gälische Namensformen für Orte und das Tal schon in vor- und frühgeschichtlicher Zeit (z. B. *Gleann a' Ghiuthais* um 550 v. Chr.) | `Geschichtsbuch.md`, `Ortsnamenregister.md` | Namen in der Form ihrer Zeit | die Namen stehen in ihrer heutigen Form, wie in jeder Geschichtsschreibung; **kein Befund** | 21.12.2026 |
 | Orla Brunel (14) und Orla MacQuarrie (12), gleicher Vorname an den Agatha-MacCorquodale-Schulen (beide MacCorquodale-Gymnasium) | `Buch_der_Menschen_Firbrook.md`, Abschnitt Unterstadt | Namensregister, Grundsatz 6 (kein Bezug) | beide Namen standen schon im Kanon, die Schule hat der Auftraggeber gewählt; zwei Jahrgänge auseinander, in Szenen über den Nachnamen zu unterscheiden | 25.12.2026 |
+| Togo und Rügen in den Wortwitzen von Simon Bartel („Der Kaffee zum Mitnehmen kommt aus Togo, geschimpft wird viel auf Rügen“) | `Vollprofil_Simon_Bartel.md`, Kapitel XV | Kanon ohne reale Orte | gesprochene Witze der Figur, vom Auftraggeber gewollt; das Tal bleibt unverortet | 28.12.2026 |
 
 ## 2 · Pläne
 

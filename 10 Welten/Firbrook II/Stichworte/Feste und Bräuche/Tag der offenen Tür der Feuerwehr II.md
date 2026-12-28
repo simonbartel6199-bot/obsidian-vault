@@ -20,6 +20,7 @@ Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn emp
 - Seit 2016 dabei, 10 Jahre, mit 16 nach einem Tag der offenen Tür, Stufe 1, AL·EX 015; Brandmeisterin, Motorkettensäge, Vorbeugender Brandschutz.
 - Sonntag im Oktober, 10–17 Uhr — Tag der offenen Tür der Feuerwehr · Hauptwache der Feuerwehr · Feuerwehr · *formelbasiert* · für alle
 - Einmal im Jahr, am Tag der offenen Tür, darf jeder auf den Uhrenturm.
+- Im Oktober 2005, am [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Tag der offenen Tür]], war Simon sechs und der Kleinste in der Schlange, und auf einmal stand er höher als alle anderen.
 
 ## Verbunden mit
 - [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Feuerwehrfest II|Feuerwehrfest]]
@@ -41,3 +42,5 @@ Zum Tag der offenen Tür und zu Festen wird die Anreise mit der Straßenbahn emp
 - [[Viertelband_Kirchacker II|Viertelband_Kirchacker]]
   - [[Viertelband_Kirchacker II#7 · Infrastruktur und Versorgung|Viertelband_Kirchacker › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Kirchacker II#Die Treffpunkte|Viertelband_Kirchacker › Die Treffpunkte]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil_Simon_Bartel › IV · Beruf]]

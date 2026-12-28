@@ -3,6 +3,48 @@ dokumentart: kanon
 ---
 # Privates Netz Firbrook · Umfeld
 
-**Zweck:** alle Verbindungen der acht Hauptfiguren zu den Menschen außerhalb ihres Kreises: Familie, Partner, Freunde, Arbeit, Verein und Bekanntschaften, je Hauptfigur an einer Stelle.
+**Kennzeichnung:** *(offen)* für Ungeklärtes.
 
-*Noch leer.*
+*Das Netz der Hauptfiguren untereinander: [[Privates_Netz_Firbrook II|Privates Netz Firbrook]] · die einzelnen Figuren: [[Vollprofile II|Vollprofile]] · Personen im Einzelnen: [[Buch_der_Menschen_Firbrook II|Buch der Menschen]], [[Organisationsbaende II|Organisationsbände]], [[Oertliche_Netze II|Örtliche Netze]]*
+
+**Zweck:** alle Verbindungen der Hauptfiguren zu den Menschen außerhalb ihres Kreises: Familie, Partner, Freunde, Arbeit, Verein und Bekanntschaften, je Hauptfigur an einer Stelle.
+
+**Veränderlich.** Wie das Private Netz wird dieses Netz beim Erzählen mitgelesen und fortgeschrieben.
+
+---
+
+## 1 · Notation und Zuschnitt
+
+| Zeichen | Bedeutung |
+|---|---|
+| **A ↔ B** | beidseitig etwa gleich stark |
+| **A → B** | einseitig gerichtet |
+
+**Zuschnitt.** Je Hauptfigur ein Kapitel, gegliedert nach Familie, früherer Beziehung, Freunden, Arbeit und Ehrenamt, Bekanntschaften und Am Weg. Verbindungen der Hauptfiguren untereinander stehen nur im [[Privates_Netz_Firbrook II|Privaten Netz]].
+
+---
+
+## 2 · Simon Bartel
+
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Simon ↔ Vanessa Bartel (46) | Mutter, Straßenbahnfahrerin; von ihr hat er Humor und Gelassenheit, und sie will seit Jahren ihre erste Metalplatte zurück |
+| Simon ↔ Frédéric Bartel (48) | Vater, Briefträger in der Fischerwiek; erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist |
+| **Frühere Beziehung** | |
+| Simon → seine letzte Freundin | vier Jahre zusammen, bis 2024; sie wollte mit ihm zusammenziehen, er schob die Antwort ein Jahr vor sich her, bis sie ging. Er hätte Ja gesagt und hat es ihr nie gesagt |
+| **Freunde** | |
+| Simon ↔ Henrik Jacobsen (27) | aus der Jugendfeuerwehr, seit 2011; beide Gruppenführer an der Hauptwache, meistens auf demselben Löschfahrzeug; Henrik pfeift auf den Dächern, Simon errät das Lied absichtlich falsch |
+| Simon ↔ Maïka Robin (26) | aus der weißen Kirche, seit der Kindheit; er spielt in ihren Geschichten im Kindergottesdienst mit, und mit ihr redet er über Glauben |
+| Simon ↔ Ricky Trickle (29) | aus dem Rennteam; sie sagt ihm ohne Umweg, wenn er sich vor etwas drückt |
+| **Arbeit und Ehrenamt** | |
+| Simon → Glenn Heathcote (52) | sein Chef bei Heathcote Schornsteinfeger; trägt mit, dass er bei Alarm sofort losfährt, und ist selbst Fachberater der Feuerwehr |
+| Simon ↔ Cariad Leone (22) | ihr Renningenieur seit der Saison 2025; sie sagt, seine Stimme am Funk werde immer ruhiger, je knapper es wird |
+| Simon ↔ die Hauptwache | Gruppenführer der Freiwilligen Feuerwehr, bei den Aktiven seit 2016 |
+| **Bekanntschaften** | |
+| Simon ↔ Cole Bobby (30) | Renningenieur der 87; Streit über Zehntelsekunden, danach der letzte Kaffee |
+| Simon ↔ Rangi Tamihana (29) | aus der Wehr; fährt wie Simons Mutter Straßenbahn, und so weiß jeder der beiden ständig etwas über Simon |
+| **Am Weg** | |
+| Simon → Rhian Llewellyn (52) | ihr Dorfladen, in dem ihm die Leute an die Schulter fassen, bevor sie Lotto spielen |
+| Simon → Cédric Gagné (45) | das Lamm für den Grill und die Bratwurst an Spieltagen |
+| Simon → Alistair Cameron (58) | der große Tisch im Wirtshaus nach dem Übungsabend |

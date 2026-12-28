@@ -5134,6 +5134,36 @@
   "art": "prosa"
  },
  {
+  "name": "Vanessa Bartel",
+  "alter": 46,
+  "rolle": "Straßenbahnfahrerin",
+  "text": "fährt bei den Verkehrsbetrieben und ist im Führerstand die Ruhe selbst; auf dem Weg zum Dienst läuft Thrash Metal. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht. Wohnt mit ihrem Mann Frédéric in einem kleinen hellblauen Haus mit einem Apfelbaum im Vorgarten. Mutter von Simon Bartel ([[Vollprofil_Simon_Bartel#V · Herkunft und Familie|Vollprofil, Kapitel V]]).",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Bunte Reihe",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Fischerwiek",
+   "Bunte Reihe"
+  ],
+  "zeile": 597,
+  "art": "prosa"
+ },
+ {
+  "name": "Frédéric Bartel",
+  "alter": 48,
+  "rolle": "Briefträger",
+  "text": "bringt die Post mit dem Rad durch die Fischerwiek und wäre mittags längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt auch mal die Einkäufe mit hinein; seine eigene Post lässt er tagelang ungeöffnet liegen. Vater von Simon Bartel, und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße.",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Bunte Reihe",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Fischerwiek",
+   "Bunte Reihe"
+  ],
+  "zeile": 599,
+  "art": "prosa"
+ },
+ {
   "name": "Milan Larsen",
   "alter": 28,
   "rolle": "Bewohner über der Metzgerei",
@@ -5145,7 +5175,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 609,
+  "zeile": 613,
   "art": "prosa"
  },
  {
@@ -5160,7 +5190,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 611,
+  "zeile": 615,
   "art": "prosa"
  },
  {
@@ -5175,7 +5205,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 613,
+  "zeile": 617,
   "art": "prosa"
  },
  {
@@ -5190,7 +5220,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 615,
+  "zeile": 619,
   "art": "prosa"
  },
  {
@@ -5205,7 +5235,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 617,
+  "zeile": 621,
   "art": "prosa"
  },
  {
@@ -5220,7 +5250,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 619,
+  "zeile": 623,
   "art": "prosa"
  },
  {
@@ -5235,7 +5265,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 621,
+  "zeile": 625,
   "art": "prosa"
  },
  {
@@ -5250,7 +5280,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 623,
+  "zeile": 627,
   "art": "prosa"
  },
  {
@@ -5265,7 +5295,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 625,
+  "zeile": 629,
   "art": "prosa"
  },
  {
@@ -5280,7 +5310,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 627,
+  "zeile": 631,
   "art": "prosa"
  },
  {
@@ -5295,7 +5325,7 @@
    "Fischerwiek",
    "Sveinssonstraße"
   ],
-  "zeile": 631,
+  "zeile": 635,
   "art": "prosa"
  },
  {
@@ -5310,7 +5340,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 643,
+  "zeile": 647,
   "art": "prosa"
  },
  {
@@ -5325,7 +5355,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 645,
+  "zeile": 649,
   "art": "prosa"
  },
  {
@@ -5340,7 +5370,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 647,
+  "zeile": 651,
   "art": "prosa"
  },
  {
@@ -5355,7 +5385,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 649,
+  "zeile": 653,
   "art": "prosa"
  },
  {
@@ -5370,7 +5400,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 651,
+  "zeile": 655,
   "art": "prosa"
  },
  {
@@ -5385,7 +5415,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 653,
+  "zeile": 657,
   "art": "prosa"
  },
  {
@@ -5400,7 +5430,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 655,
+  "zeile": 659,
   "art": "prosa"
  },
  {
@@ -5415,7 +5445,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 657,
+  "zeile": 661,
   "art": "prosa"
  },
  {
@@ -5430,7 +5460,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 659,
+  "zeile": 663,
   "art": "prosa"
  },
  {
@@ -5445,7 +5475,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 661,
+  "zeile": 665,
   "art": "prosa"
  },
  {
@@ -5460,7 +5490,7 @@
    "Fischerwiek",
    "Schulzentrum"
   ],
-  "zeile": 663,
+  "zeile": 667,
   "art": "prosa"
  },
  {
@@ -5475,7 +5505,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 678,
+  "zeile": 682,
   "art": "prosa"
  },
  {
@@ -5490,7 +5520,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 680,
+  "zeile": 684,
   "art": "prosa"
  },
  {
@@ -5505,7 +5535,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 682,
+  "zeile": 686,
   "art": "prosa"
  },
  {
@@ -5520,7 +5550,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 684,
+  "zeile": 688,
   "art": "prosa"
  },
  {
@@ -5535,7 +5565,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 686,
+  "zeile": 690,
   "art": "prosa"
  },
  {
@@ -5550,7 +5580,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 688,
+  "zeile": 692,
   "art": "prosa"
  },
  {
@@ -5565,7 +5595,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 690,
+  "zeile": 694,
   "art": "prosa"
  },
  {
@@ -5580,7 +5610,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 692,
+  "zeile": 696,
   "art": "prosa"
  },
  {
@@ -5595,7 +5625,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 694,
+  "zeile": 698,
   "art": "prosa"
  },
  {
@@ -5610,7 +5640,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 696,
+  "zeile": 700,
   "art": "prosa"
  },
  {
@@ -5625,7 +5655,7 @@
    "Fischerwiek",
    "Am Stadtrand"
   ],
-  "zeile": 700,
+  "zeile": 704,
   "art": "prosa"
  },
  {
@@ -5639,7 +5669,7 @@
    "Buch der Menschen Firbrooks",
    "Im Wald an der Passstraße West"
   ],
-  "zeile": 717,
+  "zeile": 721,
   "art": "prosa"
  },
  {
@@ -5653,7 +5683,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 726,
+  "zeile": 730,
   "art": "prosa"
  },
  {
@@ -5667,7 +5697,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 728,
+  "zeile": 732,
   "art": "prosa"
  },
  {
@@ -5681,7 +5711,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 730,
+  "zeile": 734,
   "art": "prosa"
  },
  {
@@ -5695,7 +5725,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 732,
+  "zeile": 736,
   "art": "prosa"
  },
  {
@@ -5709,7 +5739,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 734,
+  "zeile": 738,
   "art": "prosa"
  },
  {
@@ -5723,7 +5753,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 736,
+  "zeile": 740,
   "art": "prosa"
  },
  {
@@ -5737,7 +5767,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 738,
+  "zeile": 742,
   "art": "prosa"
  },
  {
@@ -5751,7 +5781,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 740,
+  "zeile": 744,
   "art": "prosa"
  },
  {
@@ -5765,7 +5795,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 742,
+  "zeile": 746,
   "art": "prosa"
  },
  {
@@ -5779,7 +5809,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 744,
+  "zeile": 748,
   "art": "prosa"
  },
  {
@@ -5793,7 +5823,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 746,
+  "zeile": 750,
   "art": "prosa"
  },
  {
@@ -5807,7 +5837,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 748,
+  "zeile": 752,
   "art": "prosa"
  },
  {
@@ -5821,7 +5851,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 750,
+  "zeile": 754,
   "art": "prosa"
  },
  {
@@ -5835,7 +5865,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 752,
+  "zeile": 756,
   "art": "prosa"
  },
  {
@@ -5849,7 +5879,7 @@
    "Buch der Menschen Firbrooks",
    "Bei den Stadtwerken"
   ],
-  "zeile": 754,
+  "zeile": 758,
   "art": "prosa"
  },
  {
@@ -5863,7 +5893,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 768,
+  "zeile": 772,
   "art": "prosa"
  },
  {
@@ -5877,7 +5907,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 770,
+  "zeile": 774,
   "art": "prosa"
  },
  {
@@ -5891,7 +5921,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 772,
+  "zeile": 776,
   "art": "prosa"
  },
  {
@@ -5905,7 +5935,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 774,
+  "zeile": 778,
   "art": "prosa"
  },
  {
@@ -5919,7 +5949,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 776,
+  "zeile": 780,
   "art": "prosa"
  },
  {
@@ -5933,7 +5963,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 778,
+  "zeile": 782,
   "art": "prosa"
  },
  {
@@ -5947,7 +5977,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 780,
+  "zeile": 784,
   "art": "prosa"
  },
  {
@@ -5961,7 +5991,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 782,
+  "zeile": 786,
   "art": "prosa"
  },
  {
@@ -5975,7 +6005,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 784,
+  "zeile": 788,
   "art": "prosa"
  },
  {
@@ -5989,7 +6019,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 786,
+  "zeile": 790,
   "art": "prosa"
  },
  {
@@ -6003,7 +6033,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 788,
+  "zeile": 792,
   "art": "prosa"
  },
  {
@@ -6017,7 +6047,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 790,
+  "zeile": 794,
   "art": "prosa"
  },
  {
@@ -6031,7 +6061,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 792,
+  "zeile": 796,
   "art": "prosa"
  },
  {
@@ -6045,7 +6075,7 @@
    "Buch der Menschen Firbrooks",
    "Ambulante Pflege"
   ],
-  "zeile": 794,
+  "zeile": 798,
   "art": "prosa"
  },
  {
@@ -6060,7 +6090,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 804,
+  "zeile": 808,
   "art": "prosa"
  },
  {
@@ -6075,7 +6105,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 806,
+  "zeile": 810,
   "art": "prosa"
  },
  {
@@ -6090,7 +6120,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 808,
+  "zeile": 812,
   "art": "prosa"
  },
  {
@@ -6105,7 +6135,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 810,
+  "zeile": 814,
   "art": "prosa"
  },
  {
@@ -6120,7 +6150,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 812,
+  "zeile": 816,
   "art": "prosa"
  },
  {
@@ -6135,7 +6165,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 814,
+  "zeile": 818,
   "art": "prosa"
  },
  {
@@ -6150,7 +6180,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 816,
+  "zeile": 820,
   "art": "prosa"
  },
  {
@@ -6165,7 +6195,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 818,
+  "zeile": 822,
   "art": "prosa"
  },
  {
@@ -6180,7 +6210,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 820,
+  "zeile": 824,
   "art": "prosa"
  },
  {
@@ -6195,7 +6225,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 822,
+  "zeile": 826,
   "art": "prosa"
  },
  {
@@ -6210,7 +6240,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 824,
+  "zeile": 828,
   "art": "prosa"
  },
  {
@@ -6225,7 +6255,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 826,
+  "zeile": 830,
   "art": "prosa"
  },
  {
@@ -6240,7 +6270,7 @@
    "Außengebiete",
    "Gewerbegebiet an der Isabeaustraße und Tankstellen"
   ],
-  "zeile": 828,
+  "zeile": 832,
   "art": "prosa"
  },
  {
@@ -6255,7 +6285,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 836,
+  "zeile": 840,
   "art": "prosa"
  },
  {
@@ -6270,7 +6300,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 838,
+  "zeile": 842,
   "art": "prosa"
  },
  {
@@ -6285,7 +6315,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 840,
+  "zeile": 844,
   "art": "prosa"
  },
  {
@@ -6300,7 +6330,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 842,
+  "zeile": 846,
   "art": "prosa"
  },
  {
@@ -6315,7 +6345,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 844,
+  "zeile": 848,
   "art": "prosa"
  },
  {
@@ -6330,7 +6360,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 846,
+  "zeile": 850,
   "art": "prosa"
  },
  {
@@ -6345,7 +6375,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 848,
+  "zeile": 852,
   "art": "prosa"
  },
  {
@@ -6360,7 +6390,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 850,
+  "zeile": 854,
   "art": "prosa"
  },
  {
@@ -6375,7 +6405,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 852,
+  "zeile": 856,
   "art": "prosa"
  },
  {
@@ -6390,7 +6420,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 854,
+  "zeile": 858,
   "art": "prosa"
  },
  {
@@ -6405,7 +6435,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 856,
+  "zeile": 860,
   "art": "prosa"
  },
  {
@@ -6420,7 +6450,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 858,
+  "zeile": 862,
   "art": "prosa"
  },
  {
@@ -6435,7 +6465,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 860,
+  "zeile": 864,
   "art": "prosa"
  },
  {
@@ -6450,7 +6480,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 862,
+  "zeile": 866,
   "art": "prosa"
  },
  {
@@ -6465,7 +6495,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 864,
+  "zeile": 868,
   "art": "prosa"
  },
  {
@@ -6480,7 +6510,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 866,
+  "zeile": 870,
   "art": "prosa"
  },
  {
@@ -6495,7 +6525,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 868,
+  "zeile": 872,
   "art": "prosa"
  },
  {
@@ -6510,7 +6540,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 870,
+  "zeile": 874,
   "art": "prosa"
  },
  {
@@ -6525,7 +6555,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 872,
+  "zeile": 876,
   "art": "prosa"
  },
  {
@@ -6540,7 +6570,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 874,
+  "zeile": 878,
   "art": "prosa"
  },
  {
@@ -6555,7 +6585,7 @@
    "Außengebiete",
    "Einzelhöfe"
   ],
-  "zeile": 876,
+  "zeile": 880,
   "art": "prosa"
  },
  {
@@ -6570,7 +6600,7 @@
    "Außengebiete",
    "Forsthaus"
   ],
-  "zeile": 884,
+  "zeile": 888,
   "art": "prosa"
  },
  {
@@ -6585,7 +6615,7 @@
    "Außengebiete",
    "Forsthaus"
   ],
-  "zeile": 886,
+  "zeile": 890,
   "art": "prosa"
  },
  {
@@ -6600,7 +6630,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 894,
+  "zeile": 898,
   "art": "prosa"
  },
  {
@@ -6615,7 +6645,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 896,
+  "zeile": 900,
   "art": "prosa"
  },
  {
@@ -6630,7 +6660,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 898,
+  "zeile": 902,
   "art": "prosa"
  },
  {
@@ -6645,7 +6675,7 @@
    "Außengebiete",
    "Almen"
   ],
-  "zeile": 900,
+  "zeile": 904,
   "art": "prosa"
  },
  {
@@ -6660,7 +6690,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 914,
+  "zeile": 918,
   "art": "prosa"
  },
  {
@@ -6675,7 +6705,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 916,
+  "zeile": 920,
   "art": "prosa"
  },
  {
@@ -6690,7 +6720,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 918,
+  "zeile": 922,
   "art": "prosa"
  },
  {
@@ -6705,7 +6735,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 920,
+  "zeile": 924,
   "art": "prosa"
  },
  {
@@ -6720,7 +6750,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 922,
+  "zeile": 926,
   "art": "prosa"
  },
  {
@@ -6735,7 +6765,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 924,
+  "zeile": 928,
   "art": "prosa"
  },
  {
@@ -6750,7 +6780,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 926,
+  "zeile": 930,
   "art": "prosa"
  },
  {
@@ -6765,7 +6795,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 928,
+  "zeile": 932,
   "art": "prosa"
  },
  {
@@ -6780,7 +6810,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 930,
+  "zeile": 934,
   "art": "prosa"
  },
  {
@@ -6795,7 +6825,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 932,
+  "zeile": 936,
   "art": "prosa"
  },
  {
@@ -6810,7 +6840,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 934,
+  "zeile": 938,
   "art": "prosa"
  },
  {
@@ -6825,7 +6855,7 @@
    "Klosterbrunn",
    "Kloster und Hochschule"
   ],
-  "zeile": 936,
+  "zeile": 940,
   "art": "prosa"
  },
  {
@@ -6840,7 +6870,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 950,
+  "zeile": 954,
   "art": "prosa"
  },
  {
@@ -6855,7 +6885,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 952,
+  "zeile": 956,
   "art": "prosa"
  },
  {
@@ -6870,7 +6900,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 954,
+  "zeile": 958,
   "art": "prosa"
  },
  {
@@ -6885,7 +6915,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 956,
+  "zeile": 960,
   "art": "prosa"
  },
  {
@@ -6900,7 +6930,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 958,
+  "zeile": 962,
   "art": "prosa"
  },
  {
@@ -6915,7 +6945,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 960,
+  "zeile": 964,
   "art": "prosa"
  },
  {
@@ -6930,7 +6960,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 962,
+  "zeile": 966,
   "art": "prosa"
  },
  {
@@ -6945,7 +6975,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 964,
+  "zeile": 968,
   "art": "prosa"
  },
  {
@@ -6960,7 +6990,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 966,
+  "zeile": 970,
   "art": "prosa"
  },
  {
@@ -6975,7 +7005,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 968,
+  "zeile": 972,
   "art": "prosa"
  },
  {
@@ -6990,7 +7020,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 970,
+  "zeile": 974,
   "art": "prosa"
  },
  {
@@ -7005,7 +7035,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 972,
+  "zeile": 976,
   "art": "prosa"
  },
  {
@@ -7020,7 +7050,7 @@
    "Klosterbrunn",
    "Krankenhaus und Mönchsufer"
   ],
-  "zeile": 976,
+  "zeile": 980,
   "art": "prosa"
  },
  {
@@ -7035,7 +7065,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 988,
+  "zeile": 992,
   "art": "prosa"
  },
  {
@@ -7050,14 +7080,14 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 990,
+  "zeile": 994,
   "art": "prosa"
  },
  {
   "name": "Glenn Heathcote",
   "alter": 52,
   "rolle": "Bezirksschornsteinfeger",
-  "text": "kehrt die Kamine von Klosterbrunn, in fast jedem Haus einen Holz- oder Kachelofen, und klettert dafür über mehr Steinplattendächer als jeder andere in der Stadt. Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech.",
+  "text": "führt Heathcote Schornsteinfeger am Aubry-Ring in Kirchacker und ist Fachberater der Feuerwehr. Kehrt selbst die Kamine von Klosterbrunn, in fast jedem Haus einen Holz- oder Kachelofen, und klettert dafür über mehr Steinplattendächer als jeder andere in der Stadt. Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech.",
   "band": "Buch_der_Menschen_Firbrook",
   "abschnitt": "Cottages",
   "kopf": [
@@ -7065,7 +7095,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 992,
+  "zeile": 996,
   "art": "prosa"
  },
  {
@@ -7080,7 +7110,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 994,
+  "zeile": 998,
   "art": "prosa"
  },
  {
@@ -7095,7 +7125,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 996,
+  "zeile": 1000,
   "art": "prosa"
  },
  {
@@ -7110,7 +7140,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 998,
+  "zeile": 1002,
   "art": "prosa"
  },
  {
@@ -7125,7 +7155,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 1000,
+  "zeile": 1004,
   "art": "prosa"
  },
  {
@@ -7140,7 +7170,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 1002,
+  "zeile": 1006,
   "art": "prosa"
  },
  {
@@ -7155,7 +7185,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 1004,
+  "zeile": 1008,
   "art": "prosa"
  },
  {
@@ -7170,7 +7200,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 1006,
+  "zeile": 1010,
   "art": "prosa"
  },
  {
@@ -7185,7 +7215,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 1008,
+  "zeile": 1012,
   "art": "prosa"
  },
  {
@@ -7200,7 +7230,7 @@
    "Klosterbrunn",
    "Cottages"
   ],
-  "zeile": 1010,
+  "zeile": 1014,
   "art": "prosa"
  },
  {
@@ -7215,7 +7245,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1024,
+  "zeile": 1028,
   "art": "prosa"
  },
  {
@@ -7230,7 +7260,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1026,
+  "zeile": 1030,
   "art": "prosa"
  },
  {
@@ -7245,7 +7275,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1028,
+  "zeile": 1032,
   "art": "prosa"
  },
  {
@@ -7260,7 +7290,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1030,
+  "zeile": 1034,
   "art": "prosa"
  },
  {
@@ -7275,7 +7305,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1032,
+  "zeile": 1036,
   "art": "prosa"
  },
  {
@@ -7290,7 +7320,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1034,
+  "zeile": 1038,
   "art": "prosa"
  },
  {
@@ -7305,7 +7335,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1036,
+  "zeile": 1040,
   "art": "prosa"
  },
  {
@@ -7320,7 +7350,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1038,
+  "zeile": 1042,
   "art": "prosa"
  },
  {
@@ -7335,7 +7365,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1040,
+  "zeile": 1044,
   "art": "prosa"
  },
  {
@@ -7350,7 +7380,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1042,
+  "zeile": 1046,
   "art": "prosa"
  },
  {
@@ -7365,7 +7395,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1044,
+  "zeile": 1048,
   "art": "prosa"
  },
  {
@@ -7380,7 +7410,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1046,
+  "zeile": 1050,
   "art": "prosa"
  },
  {
@@ -7395,7 +7425,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1048,
+  "zeile": 1052,
   "art": "prosa"
  },
  {
@@ -7410,7 +7440,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1050,
+  "zeile": 1054,
   "art": "prosa"
  },
  {
@@ -7425,7 +7455,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1052,
+  "zeile": 1056,
   "art": "prosa"
  },
  {
@@ -7440,7 +7470,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1054,
+  "zeile": 1058,
   "art": "prosa"
  },
  {
@@ -7455,7 +7485,7 @@
    "Klosterbrunn",
    "Kurviertel"
   ],
-  "zeile": 1056,
+  "zeile": 1060,
   "art": "prosa"
  },
  {
@@ -7470,7 +7500,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1070,
+  "zeile": 1074,
   "art": "prosa"
  },
  {
@@ -7485,7 +7515,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1072,
+  "zeile": 1076,
   "art": "prosa"
  },
  {
@@ -7500,7 +7530,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1074,
+  "zeile": 1078,
   "art": "prosa"
  },
  {
@@ -7515,7 +7545,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1076,
+  "zeile": 1080,
   "art": "prosa"
  },
  {
@@ -7530,7 +7560,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1078,
+  "zeile": 1082,
   "art": "prosa"
  },
  {
@@ -7545,7 +7575,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1080,
+  "zeile": 1084,
   "art": "prosa"
  },
  {
@@ -7560,7 +7590,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1082,
+  "zeile": 1086,
   "art": "prosa"
  },
  {
@@ -7575,7 +7605,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1084,
+  "zeile": 1088,
   "art": "prosa"
  },
  {
@@ -7590,7 +7620,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1086,
+  "zeile": 1090,
   "art": "prosa"
  },
  {
@@ -7605,7 +7635,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1088,
+  "zeile": 1092,
   "art": "prosa"
  },
  {
@@ -7620,7 +7650,7 @@
    "Klosterbrunn",
    "An der Ategnatastraße"
   ],
-  "zeile": 1090,
+  "zeile": 1094,
   "art": "prosa"
  },
  {
@@ -7635,7 +7665,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1112,
+  "zeile": 1116,
   "art": "prosa"
  },
  {
@@ -7650,7 +7680,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1114,
+  "zeile": 1118,
   "art": "prosa"
  },
  {
@@ -7665,7 +7695,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1116,
+  "zeile": 1120,
   "art": "prosa"
  },
  {
@@ -7680,7 +7710,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1118,
+  "zeile": 1122,
   "art": "prosa"
  },
  {
@@ -7695,7 +7725,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1120,
+  "zeile": 1124,
   "art": "prosa"
  },
  {
@@ -7710,7 +7740,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1122,
+  "zeile": 1126,
   "art": "prosa"
  },
  {
@@ -7725,7 +7755,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1124,
+  "zeile": 1128,
   "art": "prosa"
  },
  {
@@ -7740,7 +7770,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1126,
+  "zeile": 1130,
   "art": "prosa"
  },
  {
@@ -7755,7 +7785,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1128,
+  "zeile": 1132,
   "art": "prosa"
  },
  {
@@ -7770,7 +7800,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1130,
+  "zeile": 1134,
   "art": "prosa"
  },
  {
@@ -7785,7 +7815,7 @@
    "Unterstadt",
    "Alte Unterstadt"
   ],
-  "zeile": 1132,
+  "zeile": 1136,
   "art": "prosa"
  },
  {
@@ -7800,7 +7830,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1146,
+  "zeile": 1150,
   "art": "prosa"
  },
  {
@@ -7815,7 +7845,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1148,
+  "zeile": 1152,
   "art": "prosa"
  },
  {
@@ -7830,7 +7860,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1150,
+  "zeile": 1154,
   "art": "prosa"
  },
  {
@@ -7845,7 +7875,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1152,
+  "zeile": 1156,
   "art": "prosa"
  },
  {
@@ -7860,7 +7890,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1154,
+  "zeile": 1158,
   "art": "prosa"
  },
  {
@@ -7875,7 +7905,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1156,
+  "zeile": 1160,
   "art": "prosa"
  },
  {
@@ -7890,7 +7920,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1158,
+  "zeile": 1162,
   "art": "prosa"
  },
  {
@@ -7905,7 +7935,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1160,
+  "zeile": 1164,
   "art": "prosa"
  },
  {
@@ -7920,7 +7950,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1162,
+  "zeile": 1166,
   "art": "prosa"
  },
  {
@@ -7935,7 +7965,7 @@
    "Unterstadt",
    "Burg und Burgweg"
   ],
-  "zeile": 1164,
+  "zeile": 1168,
   "art": "prosa"
  },
  {
@@ -7950,7 +7980,7 @@
    "Unterstadt",
    "Die Familien der Burg"
   ],
-  "zeile": 1178,
+  "zeile": 1182,
   "art": "prosa"
  },
  {
@@ -7965,7 +7995,7 @@
    "Unterstadt",
    "Die Familien der Burg"
   ],
-  "zeile": 1180,
+  "zeile": 1184,
   "art": "prosa"
  },
  {
@@ -7980,7 +8010,7 @@
    "Unterstadt",
    "Die Familien der Burg"
   ],
-  "zeile": 1182,
+  "zeile": 1186,
   "art": "prosa"
  },
  {
@@ -7995,7 +8025,7 @@
    "Unterstadt",
    "Die Familien der Burg"
   ],
-  "zeile": 1184,
+  "zeile": 1188,
   "art": "prosa"
  },
  {
@@ -8010,7 +8040,7 @@
    "Unterstadt",
    "Die Familien der Burg"
   ],
-  "zeile": 1186,
+  "zeile": 1190,
   "art": "prosa"
  },
  {
@@ -8025,7 +8055,7 @@
    "Unterstadt",
    "Die Familien der Burg"
   ],
-  "zeile": 1188,
+  "zeile": 1192,
   "art": "prosa"
  },
  {
@@ -8040,7 +8070,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1200,
+  "zeile": 1204,
   "art": "prosa"
  },
  {
@@ -8055,7 +8085,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1202,
+  "zeile": 1206,
   "art": "prosa"
  },
  {
@@ -8070,7 +8100,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1204,
+  "zeile": 1208,
   "art": "prosa"
  },
  {
@@ -8085,7 +8115,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1206,
+  "zeile": 1210,
   "art": "prosa"
  },
  {
@@ -8100,7 +8130,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1208,
+  "zeile": 1212,
   "art": "prosa"
  },
  {
@@ -8115,7 +8145,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1210,
+  "zeile": 1214,
   "art": "prosa"
  },
  {
@@ -8130,7 +8160,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1212,
+  "zeile": 1216,
   "art": "prosa"
  },
  {
@@ -8145,7 +8175,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1214,
+  "zeile": 1218,
   "art": "prosa"
  },
  {
@@ -8160,7 +8190,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1216,
+  "zeile": 1220,
   "art": "prosa"
  },
  {
@@ -8175,7 +8205,7 @@
    "Unterstadt",
    "Steinhäuser im Wohngebiet"
   ],
-  "zeile": 1218,
+  "zeile": 1222,
   "art": "prosa"
  },
  {
@@ -8190,7 +8220,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1232,
+  "zeile": 1236,
   "art": "prosa"
  },
  {
@@ -8205,7 +8235,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1234,
+  "zeile": 1238,
   "art": "prosa"
  },
  {
@@ -8220,7 +8250,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1236,
+  "zeile": 1240,
   "art": "prosa"
  },
  {
@@ -8235,7 +8265,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1238,
+  "zeile": 1242,
   "art": "prosa"
  },
  {
@@ -8250,7 +8280,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1240,
+  "zeile": 1244,
   "art": "prosa"
  },
  {
@@ -8265,7 +8295,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1242,
+  "zeile": 1246,
   "art": "prosa"
  },
  {
@@ -8280,7 +8310,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1244,
+  "zeile": 1248,
   "art": "prosa"
  },
  {
@@ -8295,7 +8325,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1246,
+  "zeile": 1250,
   "art": "prosa"
  },
  {
@@ -8310,7 +8340,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1248,
+  "zeile": 1252,
   "art": "prosa"
  },
  {
@@ -8325,7 +8355,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1250,
+  "zeile": 1254,
   "art": "prosa"
  },
  {
@@ -8340,7 +8370,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1252,
+  "zeile": 1256,
   "art": "prosa"
  },
  {
@@ -8355,7 +8385,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1254,
+  "zeile": 1258,
   "art": "prosa"
  },
  {
@@ -8370,7 +8400,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1256,
+  "zeile": 1260,
   "art": "prosa"
  },
  {
@@ -8385,7 +8415,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1258,
+  "zeile": 1262,
   "art": "prosa"
  },
  {
@@ -8400,7 +8430,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1260,
+  "zeile": 1264,
   "art": "prosa"
  },
  {
@@ -8415,7 +8445,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1262,
+  "zeile": 1266,
   "art": "prosa"
  },
  {
@@ -8430,7 +8460,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1264,
+  "zeile": 1268,
   "art": "prosa"
  },
  {
@@ -8445,7 +8475,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1266,
+  "zeile": 1270,
   "art": "prosa"
  },
  {
@@ -8460,7 +8490,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1268,
+  "zeile": 1272,
   "art": "prosa"
  },
  {
@@ -8475,7 +8505,7 @@
    "Unterstadt",
    "Gehöfte und Hofblöcke"
   ],
-  "zeile": 1272,
+  "zeile": 1276,
   "art": "prosa"
  },
  {
@@ -8490,7 +8520,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1284,
+  "zeile": 1288,
   "art": "prosa"
  },
  {
@@ -8505,7 +8535,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1286,
+  "zeile": 1290,
   "art": "prosa"
  },
  {
@@ -8520,7 +8550,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1288,
+  "zeile": 1292,
   "art": "prosa"
  },
  {
@@ -8535,7 +8565,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1290,
+  "zeile": 1294,
   "art": "prosa"
  },
  {
@@ -8550,7 +8580,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1292,
+  "zeile": 1296,
   "art": "prosa"
  },
  {
@@ -8565,7 +8595,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1294,
+  "zeile": 1298,
   "art": "prosa"
  },
  {
@@ -8580,7 +8610,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1296,
+  "zeile": 1300,
   "art": "prosa"
  },
  {
@@ -8595,7 +8625,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1298,
+  "zeile": 1302,
   "art": "prosa"
  },
  {
@@ -8610,7 +8640,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1300,
+  "zeile": 1304,
   "art": "prosa"
  },
  {
@@ -8625,7 +8655,7 @@
    "Unterstadt",
    "An der Ategnatastraße"
   ],
-  "zeile": 1302,
+  "zeile": 1306,
   "art": "prosa"
  },
  {
@@ -8640,7 +8670,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1316,
+  "zeile": 1320,
   "art": "prosa"
  },
  {
@@ -8655,7 +8685,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1318,
+  "zeile": 1322,
   "art": "prosa"
  },
  {
@@ -8670,7 +8700,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1320,
+  "zeile": 1324,
   "art": "prosa"
  },
  {
@@ -8685,7 +8715,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1322,
+  "zeile": 1326,
   "art": "prosa"
  },
  {
@@ -8700,7 +8730,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1324,
+  "zeile": 1328,
   "art": "prosa"
  },
  {
@@ -8715,7 +8745,7 @@
    "Unterstadt",
    "Arena und Arenapark"
   ],
-  "zeile": 1326,
+  "zeile": 1330,
   "art": "prosa"
  },
  {
@@ -8730,7 +8760,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1348,
+  "zeile": 1352,
   "art": "prosa"
  },
  {
@@ -8745,7 +8775,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1350,
+  "zeile": 1354,
   "art": "prosa"
  },
  {
@@ -8760,7 +8790,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1352,
+  "zeile": 1356,
   "art": "prosa"
  },
  {
@@ -8775,7 +8805,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1354,
+  "zeile": 1358,
   "art": "prosa"
  },
  {
@@ -8790,7 +8820,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1356,
+  "zeile": 1360,
   "art": "prosa"
  },
  {
@@ -8805,7 +8835,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1358,
+  "zeile": 1362,
   "art": "prosa"
  },
  {
@@ -8820,7 +8850,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1360,
+  "zeile": 1364,
   "art": "prosa"
  },
  {
@@ -8835,7 +8865,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1362,
+  "zeile": 1366,
   "art": "prosa"
  },
  {
@@ -8850,7 +8880,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1364,
+  "zeile": 1368,
   "art": "prosa"
  },
  {
@@ -8865,7 +8895,7 @@
    "Kirchacker",
    "Eannaplatz und Feldkirche"
   ],
-  "zeile": 1366,
+  "zeile": 1370,
   "art": "prosa"
  },
  {
@@ -8880,7 +8910,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1378,
+  "zeile": 1382,
   "art": "prosa"
  },
  {
@@ -8895,7 +8925,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1380,
+  "zeile": 1384,
   "art": "prosa"
  },
  {
@@ -8910,7 +8940,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1382,
+  "zeile": 1386,
   "art": "prosa"
  },
  {
@@ -8925,7 +8955,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1384,
+  "zeile": 1388,
   "art": "prosa"
  },
  {
@@ -8940,7 +8970,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1386,
+  "zeile": 1390,
   "art": "prosa"
  },
  {
@@ -8955,7 +8985,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1388,
+  "zeile": 1392,
   "art": "prosa"
  },
  {
@@ -8970,7 +9000,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1390,
+  "zeile": 1394,
   "art": "prosa"
  },
  {
@@ -8985,7 +9015,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1392,
+  "zeile": 1396,
   "art": "prosa"
  },
  {
@@ -9000,7 +9030,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1394,
+  "zeile": 1398,
   "art": "prosa"
  },
  {
@@ -9015,7 +9045,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1396,
+  "zeile": 1400,
   "art": "prosa"
  },
  {
@@ -9030,7 +9060,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1398,
+  "zeile": 1402,
   "art": "prosa"
  },
  {
@@ -9045,7 +9075,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1400,
+  "zeile": 1404,
   "art": "prosa"
  },
  {
@@ -9060,7 +9090,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1402,
+  "zeile": 1406,
   "art": "prosa"
  },
  {
@@ -9075,7 +9105,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1404,
+  "zeile": 1408,
   "art": "prosa"
  },
  {
@@ -9090,7 +9120,7 @@
    "Kirchacker",
    "Am Aubry-Ring: Versorgungszentrum und Pflegeheim"
   ],
-  "zeile": 1406,
+  "zeile": 1410,
   "art": "prosa"
  },
  {
@@ -9105,7 +9135,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1418,
+  "zeile": 1422,
   "art": "prosa"
  },
  {
@@ -9120,7 +9150,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1420,
+  "zeile": 1424,
   "art": "prosa"
  },
  {
@@ -9135,7 +9165,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1422,
+  "zeile": 1426,
   "art": "prosa"
  },
  {
@@ -9150,7 +9180,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1424,
+  "zeile": 1428,
   "art": "prosa"
  },
  {
@@ -9165,7 +9195,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1426,
+  "zeile": 1430,
   "art": "prosa"
  },
  {
@@ -9180,7 +9210,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1428,
+  "zeile": 1432,
   "art": "prosa"
  },
  {
@@ -9195,7 +9225,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1430,
+  "zeile": 1434,
   "art": "prosa"
  },
  {
@@ -9210,7 +9240,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1432,
+  "zeile": 1436,
   "art": "prosa"
  },
  {
@@ -9225,7 +9255,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1434,
+  "zeile": 1438,
   "art": "prosa"
  },
  {
@@ -9240,7 +9270,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1436,
+  "zeile": 1440,
   "art": "prosa"
  },
  {
@@ -9255,7 +9285,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1438,
+  "zeile": 1442,
   "art": "prosa"
  },
  {
@@ -9270,7 +9300,7 @@
    "Kirchacker",
    "Fachwerkviertel"
   ],
-  "zeile": 1440,
+  "zeile": 1444,
   "art": "prosa"
  },
  {
@@ -9285,7 +9315,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1452,
+  "zeile": 1456,
   "art": "prosa"
  },
  {
@@ -9300,7 +9330,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1454,
+  "zeile": 1458,
   "art": "prosa"
  },
  {
@@ -9315,7 +9345,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1456,
+  "zeile": 1460,
   "art": "prosa"
  },
  {
@@ -9330,7 +9360,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1458,
+  "zeile": 1462,
   "art": "prosa"
  },
  {
@@ -9345,7 +9375,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1460,
+  "zeile": 1464,
   "art": "prosa"
  },
  {
@@ -9360,7 +9390,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1462,
+  "zeile": 1466,
   "art": "prosa"
  },
  {
@@ -9375,7 +9405,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1464,
+  "zeile": 1468,
   "art": "prosa"
  },
  {
@@ -9390,7 +9420,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1466,
+  "zeile": 1470,
   "art": "prosa"
  },
  {
@@ -9405,7 +9435,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1468,
+  "zeile": 1472,
   "art": "prosa"
  },
  {
@@ -9420,7 +9450,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1470,
+  "zeile": 1474,
   "art": "prosa"
  },
  {
@@ -9435,7 +9465,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1472,
+  "zeile": 1476,
   "art": "prosa"
  },
  {
@@ -9450,7 +9480,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1474,
+  "zeile": 1478,
   "art": "prosa"
  },
  {
@@ -9465,7 +9495,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1476,
+  "zeile": 1480,
   "art": "prosa"
  },
  {
@@ -9480,7 +9510,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1478,
+  "zeile": 1482,
   "art": "prosa"
  },
  {
@@ -9495,7 +9525,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1480,
+  "zeile": 1484,
   "art": "prosa"
  },
  {
@@ -9510,7 +9540,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1482,
+  "zeile": 1486,
   "art": "prosa"
  },
  {
@@ -9525,7 +9555,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1484,
+  "zeile": 1488,
   "art": "prosa"
  },
  {
@@ -9540,7 +9570,7 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1486,
+  "zeile": 1490,
   "art": "prosa"
  },
  {
@@ -9555,7 +9585,22 @@
    "Kirchacker",
    "Holzhäuser und Höfe"
   ],
-  "zeile": 1488,
+  "zeile": 1492,
+  "art": "prosa"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Schornsteinfegermeister",
+  "text": "kehrt die Schornsteine von Kirchacker und wohnt mit seiner Husky-Hündin Gojira in einem kleinen Holzhaus außerhalb des Aubry-Rings; alles Weitere im [[Vollprofil_Simon_Bartel|Vollprofil]].",
+  "band": "Buch_der_Menschen_Firbrook",
+  "abschnitt": "Holzhäuser und Höfe",
+  "kopf": [
+   "Buch der Menschen Firbrooks",
+   "Kirchacker",
+   "Holzhäuser und Höfe"
+  ],
+  "zeile": 1494,
   "art": "prosa"
  },
  {
@@ -9570,7 +9615,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1500,
+  "zeile": 1506,
   "art": "prosa"
  },
  {
@@ -9585,7 +9630,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1502,
+  "zeile": 1508,
   "art": "prosa"
  },
  {
@@ -9600,7 +9645,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1504,
+  "zeile": 1510,
   "art": "prosa"
  },
  {
@@ -9615,7 +9660,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1506,
+  "zeile": 1512,
   "art": "prosa"
  },
  {
@@ -9630,7 +9675,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1508,
+  "zeile": 1514,
   "art": "prosa"
  },
  {
@@ -9645,7 +9690,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1510,
+  "zeile": 1516,
   "art": "prosa"
  },
  {
@@ -9660,7 +9705,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1512,
+  "zeile": 1518,
   "art": "prosa"
  },
  {
@@ -9675,7 +9720,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1514,
+  "zeile": 1520,
   "art": "prosa"
  },
  {
@@ -9690,7 +9735,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1516,
+  "zeile": 1522,
   "art": "prosa"
  },
  {
@@ -9705,7 +9750,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1518,
+  "zeile": 1524,
   "art": "prosa"
  },
  {
@@ -9720,7 +9765,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1520,
+  "zeile": 1526,
   "art": "prosa"
  },
  {
@@ -9735,7 +9780,7 @@
    "Kirchacker",
    "Stadion und Festwiese"
   ],
-  "zeile": 1522,
+  "zeile": 1528,
   "art": "prosa"
  },
  {
@@ -9749,7 +9794,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1536,
+  "zeile": 1542,
   "art": "prosa"
  },
  {
@@ -9763,7 +9808,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1538,
+  "zeile": 1544,
   "art": "prosa"
  },
  {
@@ -9777,7 +9822,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1540,
+  "zeile": 1546,
   "art": "prosa"
  },
  {
@@ -9791,7 +9836,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1542,
+  "zeile": 1548,
   "art": "prosa"
  },
  {
@@ -9805,7 +9850,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1544,
+  "zeile": 1550,
   "art": "prosa"
  },
  {
@@ -9819,7 +9864,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1546,
+  "zeile": 1552,
   "art": "prosa"
  },
  {
@@ -9833,7 +9878,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1548,
+  "zeile": 1554,
   "art": "prosa"
  },
  {
@@ -9847,7 +9892,7 @@
    "Buch der Menschen Firbrooks",
    "Motorsport"
   ],
-  "zeile": 1550,
+  "zeile": 1556,
   "art": "prosa"
  },
  {
@@ -12396,6 +12441,21 @@
   "art": "zelle"
  },
  {
+  "name": "Glenn Heathcote",
+  "alter": 52,
+  "rolle": "Schornsteine und Feuerstätten",
+  "text": "Bezirksschornsteinfeger, Heathcote Schornsteinfeger · Schornsteinbrände, Öfen und Abgasanlagen",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 170,
+  "art": "zelle"
+ },
+ {
   "name": "Kathleen Garrido",
   "alter": 49,
   "rolle": "Chemikerin",
@@ -12407,7 +12467,7 @@
    "3 · Struktur",
    "Fachberater und Fachgruppen"
   ],
-  "zeile": 171,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -12422,7 +12482,7 @@
    "3 · Struktur",
    "Fachberater und Fachgruppen"
   ],
-  "zeile": 173,
+  "zeile": 174,
   "art": "prosa"
  },
  {
@@ -12437,7 +12497,7 @@
    "3 · Struktur",
    "Fachberater und Fachgruppen"
   ],
-  "zeile": 175,
+  "zeile": 176,
   "art": "prosa"
  },
  {
@@ -12452,7 +12512,7 @@
    "3 · Struktur",
    "Fachberater und Fachgruppen"
   ],
-  "zeile": 177,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -12467,7 +12527,7 @@
    "3 · Struktur",
    "Fachberater und Fachgruppen"
   ],
-  "zeile": 179,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -12482,7 +12542,22 @@
    "3 · Struktur",
    "Fachberater und Fachgruppen"
   ],
-  "zeile": 181,
+  "zeile": 182,
+  "art": "prosa"
+ },
+ {
+  "name": "Glenn Heathcote",
+  "alter": 52,
+  "rolle": "Bezirksschornsteinfeger",
+  "text": "führt Heathcote Schornsteinfeger am Aubry-Ring; steht bei Schornsteinbränden manchmal mit seinem eigenen Mitarbeiter Simon Bartel an derselben Einsatzstelle.",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Fachberater und Fachgruppen",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt",
+   "3 · Struktur",
+   "Fachberater und Fachgruppen"
+  ],
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -12497,7 +12572,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 333,
+  "zeile": 336,
   "art": "tabelle"
  },
  {
@@ -12512,7 +12587,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 334,
+  "zeile": 337,
   "art": "tabelle"
  },
  {
@@ -12527,7 +12602,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 335,
+  "zeile": 338,
   "art": "tabelle"
  },
  {
@@ -12542,7 +12617,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 336,
+  "zeile": 339,
   "art": "tabelle"
  },
  {
@@ -12557,7 +12632,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 337,
+  "zeile": 340,
   "art": "tabelle"
  },
  {
@@ -12572,7 +12647,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 338,
+  "zeile": 341,
   "art": "tabelle"
  },
  {
@@ -12587,7 +12662,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 339,
+  "zeile": 342,
   "art": "tabelle"
  },
  {
@@ -12602,7 +12677,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 340,
+  "zeile": 343,
   "art": "tabelle"
  },
  {
@@ -12617,7 +12692,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 341,
+  "zeile": 344,
   "art": "tabelle"
  },
  {
@@ -12632,7 +12707,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 342,
+  "zeile": 345,
   "art": "tabelle"
  },
  {
@@ -12647,7 +12722,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 343,
+  "zeile": 346,
   "art": "tabelle"
  },
  {
@@ -12662,7 +12737,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 344,
+  "zeile": 347,
   "art": "tabelle"
  },
  {
@@ -12677,7 +12752,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 345,
+  "zeile": 348,
   "art": "tabelle"
  },
  {
@@ -12692,7 +12767,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 346,
+  "zeile": 349,
   "art": "tabelle"
  },
  {
@@ -12707,7 +12782,22 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 347,
+  "zeile": 350,
+  "art": "tabelle"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Brandmeister",
+  "text": "Gruppenführer · Maschinist, Motorkettensäge, Drehleiter, Wechsellader, Ladekran, Bootsführer · ja · an drei Rennwochenenden im Jahr und eine Woche im Mai abgemeldet",
+  "band": "Organisationsband_Feuerwehr",
+  "abschnitt": "Hauptwache · harter Kern",
+  "kopf": [
+   "Organisationsband Freiwillige Feuerwehr der Stadt",
+   "6 · Personal",
+   "Hauptwache · harter Kern"
+  ],
+  "zeile": 351,
   "art": "tabelle"
  },
  {
@@ -12722,7 +12812,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 348,
+  "zeile": 352,
   "art": "tabelle"
  },
  {
@@ -12737,7 +12827,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 349,
+  "zeile": 353,
   "art": "tabelle"
  },
  {
@@ -12752,7 +12842,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 350,
+  "zeile": 354,
   "art": "tabelle"
  },
  {
@@ -12767,7 +12857,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 351,
+  "zeile": 355,
   "art": "tabelle"
  },
  {
@@ -12782,7 +12872,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 352,
+  "zeile": 356,
   "art": "tabelle"
  },
  {
@@ -12797,7 +12887,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 353,
+  "zeile": 357,
   "art": "tabelle"
  },
  {
@@ -12812,7 +12902,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 354,
+  "zeile": 358,
   "art": "tabelle"
  },
  {
@@ -12827,7 +12917,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 355,
+  "zeile": 359,
   "art": "tabelle"
  },
  {
@@ -12842,7 +12932,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 356,
+  "zeile": 360,
   "art": "tabelle"
  },
  {
@@ -12857,7 +12947,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 357,
+  "zeile": 361,
   "art": "tabelle"
  },
  {
@@ -12872,7 +12962,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 358,
+  "zeile": 362,
   "art": "tabelle"
  },
  {
@@ -12887,7 +12977,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 359,
+  "zeile": 363,
   "art": "tabelle"
  },
  {
@@ -12902,7 +12992,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 360,
+  "zeile": 364,
   "art": "tabelle"
  },
  {
@@ -12917,7 +13007,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 361,
+  "zeile": 365,
   "art": "tabelle"
  },
  {
@@ -12932,7 +13022,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 362,
+  "zeile": 366,
   "art": "tabelle"
  },
  {
@@ -12947,7 +13037,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 363,
+  "zeile": 367,
   "art": "tabelle"
  },
  {
@@ -12962,7 +13052,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 364,
+  "zeile": 368,
   "art": "tabelle"
  },
  {
@@ -12977,7 +13067,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 365,
+  "zeile": 369,
   "art": "tabelle"
  },
  {
@@ -12992,7 +13082,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 366,
+  "zeile": 370,
   "art": "tabelle"
  },
  {
@@ -13007,7 +13097,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 367,
+  "zeile": 371,
   "art": "tabelle"
  },
  {
@@ -13022,7 +13112,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 368,
+  "zeile": 372,
   "art": "tabelle"
  },
  {
@@ -13037,7 +13127,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 369,
+  "zeile": 373,
   "art": "tabelle"
  },
  {
@@ -13052,7 +13142,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 370,
+  "zeile": 374,
   "art": "tabelle"
  },
  {
@@ -13067,7 +13157,7 @@
    "6 · Personal",
    "Hauptwache · harter Kern"
   ],
-  "zeile": 371,
+  "zeile": 375,
   "art": "tabelle"
  },
  {
@@ -13082,7 +13172,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 377,
+  "zeile": 381,
   "art": "tabelle"
  },
  {
@@ -13097,7 +13187,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 378,
+  "zeile": 382,
   "art": "tabelle"
  },
  {
@@ -13112,7 +13202,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 379,
+  "zeile": 383,
   "art": "tabelle"
  },
  {
@@ -13127,7 +13217,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 380,
+  "zeile": 384,
   "art": "tabelle"
  },
  {
@@ -13142,7 +13232,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 381,
+  "zeile": 385,
   "art": "tabelle"
  },
  {
@@ -13157,7 +13247,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 382,
+  "zeile": 386,
   "art": "tabelle"
  },
  {
@@ -13172,7 +13262,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 383,
+  "zeile": 387,
   "art": "tabelle"
  },
  {
@@ -13187,7 +13277,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 384,
+  "zeile": 388,
   "art": "tabelle"
  },
  {
@@ -13202,7 +13292,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 385,
+  "zeile": 389,
   "art": "tabelle"
  },
  {
@@ -13217,7 +13307,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 386,
+  "zeile": 390,
   "art": "tabelle"
  },
  {
@@ -13232,7 +13322,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 387,
+  "zeile": 391,
   "art": "tabelle"
  },
  {
@@ -13247,7 +13337,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 388,
+  "zeile": 392,
   "art": "tabelle"
  },
  {
@@ -13262,7 +13352,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 389,
+  "zeile": 393,
   "art": "tabelle"
  },
  {
@@ -13277,7 +13367,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 390,
+  "zeile": 394,
   "art": "tabelle"
  },
  {
@@ -13292,7 +13382,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 391,
+  "zeile": 395,
   "art": "tabelle"
  },
  {
@@ -13307,7 +13397,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 392,
+  "zeile": 396,
   "art": "tabelle"
  },
  {
@@ -13322,7 +13412,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 393,
+  "zeile": 397,
   "art": "tabelle"
  },
  {
@@ -13337,7 +13427,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 394,
+  "zeile": 398,
   "art": "tabelle"
  },
  {
@@ -13352,7 +13442,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 395,
+  "zeile": 399,
   "art": "tabelle"
  },
  {
@@ -13367,7 +13457,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 396,
+  "zeile": 400,
   "art": "tabelle"
  },
  {
@@ -13382,7 +13472,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 397,
+  "zeile": 401,
   "art": "tabelle"
  },
  {
@@ -13397,7 +13487,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 398,
+  "zeile": 402,
   "art": "tabelle"
  },
  {
@@ -13412,7 +13502,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 399,
+  "zeile": 403,
   "art": "tabelle"
  },
  {
@@ -13427,7 +13517,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 400,
+  "zeile": 404,
   "art": "tabelle"
  },
  {
@@ -13442,7 +13532,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 401,
+  "zeile": 405,
   "art": "tabelle"
  },
  {
@@ -13457,7 +13547,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 402,
+  "zeile": 406,
   "art": "tabelle"
  },
  {
@@ -13472,7 +13562,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 403,
+  "zeile": 407,
   "art": "tabelle"
  },
  {
@@ -13487,7 +13577,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 404,
+  "zeile": 408,
   "art": "tabelle"
  },
  {
@@ -13502,7 +13592,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 405,
+  "zeile": 409,
   "art": "tabelle"
  },
  {
@@ -13517,7 +13607,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 406,
+  "zeile": 410,
   "art": "tabelle"
  },
  {
@@ -13532,7 +13622,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 407,
+  "zeile": 411,
   "art": "tabelle"
  },
  {
@@ -13547,7 +13637,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 408,
+  "zeile": 412,
   "art": "tabelle"
  },
  {
@@ -13562,7 +13652,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 409,
+  "zeile": 413,
   "art": "tabelle"
  },
  {
@@ -13577,7 +13667,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 410,
+  "zeile": 414,
   "art": "tabelle"
  },
  {
@@ -13592,7 +13682,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 411,
+  "zeile": 415,
   "art": "tabelle"
  },
  {
@@ -13607,7 +13697,7 @@
    "6 · Personal",
    "Hauptwache · erweiterter Kern"
   ],
-  "zeile": 412,
+  "zeile": 416,
   "art": "tabelle"
  },
  {
@@ -13622,7 +13712,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 418,
+  "zeile": 422,
   "art": "tabelle"
  },
  {
@@ -13637,7 +13727,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 419,
+  "zeile": 423,
   "art": "tabelle"
  },
  {
@@ -13652,7 +13742,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 420,
+  "zeile": 424,
   "art": "tabelle"
  },
  {
@@ -13667,7 +13757,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 421,
+  "zeile": 425,
   "art": "tabelle"
  },
  {
@@ -13682,7 +13772,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 422,
+  "zeile": 426,
   "art": "tabelle"
  },
  {
@@ -13697,7 +13787,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 423,
+  "zeile": 427,
   "art": "tabelle"
  },
  {
@@ -13712,7 +13802,7 @@
    "6 · Personal",
    "Wache Nordwest · harter Kern"
   ],
-  "zeile": 424,
+  "zeile": 428,
   "art": "tabelle"
  },
  {
@@ -13727,7 +13817,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 430,
+  "zeile": 434,
   "art": "tabelle"
  },
  {
@@ -13742,7 +13832,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 431,
+  "zeile": 435,
   "art": "tabelle"
  },
  {
@@ -13757,7 +13847,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 432,
+  "zeile": 436,
   "art": "tabelle"
  },
  {
@@ -13772,7 +13862,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 433,
+  "zeile": 437,
   "art": "tabelle"
  },
  {
@@ -13787,7 +13877,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 434,
+  "zeile": 438,
   "art": "tabelle"
  },
  {
@@ -13802,7 +13892,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 435,
+  "zeile": 439,
   "art": "tabelle"
  },
  {
@@ -13817,7 +13907,7 @@
    "6 · Personal",
    "Wache Nordwest · erweiterter Kern"
   ],
-  "zeile": 436,
+  "zeile": 440,
   "art": "tabelle"
  },
  {
@@ -19572,6 +19662,21 @@
   "art": "prosa"
  },
  {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Gruppenführer. Seit 2009 dabei, 17 Jahre, mit zehn in die Jugendfeuerwehr und 2016 mit 17 zu den Aktiven, Stufe 1, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Wechsellader, Ladekran, Bootsführer.",
+  "text": "Alles Weitere im [[Vollprofil_Simon_Bartel|Vollprofil]].",
+  "band": "Personenband_Feuerwehr",
+  "abschnitt": "Gruppenführerinnen und Gruppenführer",
+  "kopf": [
+   "Personenband Freiwillige Feuerwehr der Stadt",
+   "2 · Hauptwache · Harter Kern",
+   "Gruppenführerinnen und Gruppenführer"
+  ],
+  "zeile": 107,
+  "art": "prosa"
+ },
+ {
   "name": "Lucía Navarro",
   "alter": 33,
   "rolle": "Gruppenführerin. Seit 2013 dabei, 13 Jahre, mit 20 zum Studium hergezogen, Stufe 1, AL·EX 019; Brandmeisterin, Motorkettensäge.",
@@ -19583,7 +19688,7 @@
    "2 · Hauptwache · Harter Kern",
    "Gruppenführerinnen und Gruppenführer"
   ],
-  "zeile": 107,
+  "zeile": 109,
   "art": "prosa"
  },
  {
@@ -19598,7 +19703,7 @@
    "2 · Hauptwache · Harter Kern",
    "Gerätewarte"
   ],
-  "zeile": 111,
+  "zeile": 113,
   "art": "prosa"
  },
  {
@@ -19613,7 +19718,7 @@
    "2 · Hauptwache · Harter Kern",
    "Gerätewarte"
   ],
-  "zeile": 113,
+  "zeile": 115,
   "art": "prosa"
  },
  {
@@ -19628,7 +19733,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 117,
+  "zeile": 119,
   "art": "prosa"
  },
  {
@@ -19643,7 +19748,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 119,
+  "zeile": 121,
   "art": "prosa"
  },
  {
@@ -19658,7 +19763,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 121,
+  "zeile": 123,
   "art": "prosa"
  },
  {
@@ -19673,7 +19778,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 123,
+  "zeile": 125,
   "art": "prosa"
  },
  {
@@ -19688,7 +19793,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 125,
+  "zeile": 127,
   "art": "prosa"
  },
  {
@@ -19703,7 +19808,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 127,
+  "zeile": 129,
   "art": "prosa"
  },
  {
@@ -19718,7 +19823,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 129,
+  "zeile": 131,
   "art": "prosa"
  },
  {
@@ -19733,7 +19838,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 131,
+  "zeile": 133,
   "art": "prosa"
  },
  {
@@ -19748,7 +19853,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 133,
+  "zeile": 135,
   "art": "prosa"
  },
  {
@@ -19763,7 +19868,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 135,
+  "zeile": 137,
   "art": "prosa"
  },
  {
@@ -19778,7 +19883,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 137,
+  "zeile": 139,
   "art": "prosa"
  },
  {
@@ -19793,7 +19898,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 139,
+  "zeile": 141,
   "art": "prosa"
  },
  {
@@ -19808,7 +19913,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 141,
+  "zeile": 143,
   "art": "prosa"
  },
  {
@@ -19823,7 +19928,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 143,
+  "zeile": 145,
   "art": "prosa"
  },
  {
@@ -19838,7 +19943,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 145,
+  "zeile": 147,
   "art": "prosa"
  },
  {
@@ -19853,7 +19958,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 147,
+  "zeile": 149,
   "art": "prosa"
  },
  {
@@ -19868,7 +19973,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 149,
+  "zeile": 151,
   "art": "prosa"
  },
  {
@@ -19883,7 +19988,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 151,
+  "zeile": 153,
   "art": "prosa"
  },
  {
@@ -19898,7 +20003,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 153,
+  "zeile": 155,
   "art": "prosa"
  },
  {
@@ -19913,7 +20018,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 155,
+  "zeile": 157,
   "art": "prosa"
  },
  {
@@ -19928,7 +20033,7 @@
    "2 · Hauptwache · Harter Kern",
    "Weitere im harten Kern"
   ],
-  "zeile": 157,
+  "zeile": 159,
   "art": "prosa"
  },
  {
@@ -19942,7 +20047,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 166,
+  "zeile": 168,
   "art": "prosa"
  },
  {
@@ -19956,7 +20061,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 167,
+  "zeile": 169,
   "art": "prosa"
  },
  {
@@ -19970,7 +20075,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 168,
+  "zeile": 170,
   "art": "prosa"
  },
  {
@@ -19984,7 +20089,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 169,
+  "zeile": 171,
   "art": "prosa"
  },
  {
@@ -19998,7 +20103,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 170,
+  "zeile": 172,
   "art": "prosa"
  },
  {
@@ -20012,7 +20117,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 171,
+  "zeile": 173,
   "art": "prosa"
  },
  {
@@ -20026,7 +20131,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 172,
+  "zeile": 174,
   "art": "prosa"
  },
  {
@@ -20040,7 +20145,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 173,
+  "zeile": 175,
   "art": "prosa"
  },
  {
@@ -20054,7 +20159,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 174,
+  "zeile": 176,
   "art": "prosa"
  },
  {
@@ -20068,7 +20173,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 175,
+  "zeile": 177,
   "art": "prosa"
  },
  {
@@ -20082,7 +20187,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 176,
+  "zeile": 178,
   "art": "prosa"
  },
  {
@@ -20096,7 +20201,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 177,
+  "zeile": 179,
   "art": "prosa"
  },
  {
@@ -20110,7 +20215,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 178,
+  "zeile": 180,
   "art": "prosa"
  },
  {
@@ -20124,7 +20229,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 179,
+  "zeile": 181,
   "art": "prosa"
  },
  {
@@ -20138,7 +20243,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 180,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -20152,7 +20257,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 181,
+  "zeile": 183,
   "art": "prosa"
  },
  {
@@ -20166,7 +20271,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 182,
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -20180,7 +20285,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 183,
+  "zeile": 185,
   "art": "prosa"
  },
  {
@@ -20194,7 +20299,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 184,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -20208,7 +20313,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 185,
+  "zeile": 187,
   "art": "prosa"
  },
  {
@@ -20222,7 +20327,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 186,
+  "zeile": 188,
   "art": "prosa"
  },
  {
@@ -20236,7 +20341,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 187,
+  "zeile": 189,
   "art": "prosa"
  },
  {
@@ -20250,7 +20355,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 188,
+  "zeile": 190,
   "art": "prosa"
  },
  {
@@ -20264,7 +20369,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 189,
+  "zeile": 191,
   "art": "prosa"
  },
  {
@@ -20278,7 +20383,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 190,
+  "zeile": 192,
   "art": "prosa"
  },
  {
@@ -20292,7 +20397,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 191,
+  "zeile": 193,
   "art": "prosa"
  },
  {
@@ -20306,7 +20411,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 192,
+  "zeile": 194,
   "art": "prosa"
  },
  {
@@ -20320,7 +20425,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 193,
+  "zeile": 195,
   "art": "prosa"
  },
  {
@@ -20334,7 +20439,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 194,
+  "zeile": 196,
   "art": "prosa"
  },
  {
@@ -20348,7 +20453,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 195,
+  "zeile": 197,
   "art": "prosa"
  },
  {
@@ -20362,7 +20467,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 196,
+  "zeile": 198,
   "art": "prosa"
  },
  {
@@ -20376,7 +20481,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 197,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -20390,7 +20495,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 198,
+  "zeile": 200,
   "art": "prosa"
  },
  {
@@ -20404,7 +20509,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 199,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -20418,7 +20523,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 200,
+  "zeile": 202,
   "art": "prosa"
  },
  {
@@ -20432,7 +20537,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "3 · Hauptwache · Erweiterter Kern"
   ],
-  "zeile": 201,
+  "zeile": 203,
   "art": "prosa"
  },
  {
@@ -20446,7 +20551,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 210,
+  "zeile": 212,
   "art": "prosa"
  },
  {
@@ -20460,7 +20565,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 211,
+  "zeile": 213,
   "art": "prosa"
  },
  {
@@ -20474,7 +20579,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 212,
+  "zeile": 214,
   "art": "prosa"
  },
  {
@@ -20488,7 +20593,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 213,
+  "zeile": 215,
   "art": "prosa"
  },
  {
@@ -20502,7 +20607,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 214,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -20516,7 +20621,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 215,
+  "zeile": 217,
   "art": "prosa"
  },
  {
@@ -20530,7 +20635,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 216,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -20544,7 +20649,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 217,
+  "zeile": 219,
   "art": "prosa"
  },
  {
@@ -20558,7 +20663,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 218,
+  "zeile": 220,
   "art": "prosa"
  },
  {
@@ -20572,7 +20677,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 219,
+  "zeile": 221,
   "art": "prosa"
  },
  {
@@ -20586,7 +20691,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 220,
+  "zeile": 222,
   "art": "prosa"
  },
  {
@@ -20600,7 +20705,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 221,
+  "zeile": 223,
   "art": "prosa"
  },
  {
@@ -20614,7 +20719,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 222,
+  "zeile": 224,
   "art": "prosa"
  },
  {
@@ -20628,7 +20733,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 223,
+  "zeile": 225,
   "art": "prosa"
  },
  {
@@ -20642,7 +20747,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 224,
+  "zeile": 226,
   "art": "prosa"
  },
  {
@@ -20656,7 +20761,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 225,
+  "zeile": 227,
   "art": "prosa"
  },
  {
@@ -20670,7 +20775,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 226,
+  "zeile": 228,
   "art": "prosa"
  },
  {
@@ -20684,7 +20789,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 227,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -20698,7 +20803,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 228,
+  "zeile": 230,
   "art": "prosa"
  },
  {
@@ -20712,7 +20817,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 229,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -20726,7 +20831,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 230,
+  "zeile": 232,
   "art": "prosa"
  },
  {
@@ -20740,7 +20845,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 231,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -20754,7 +20859,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "4 · Hauptwache · Loser Kern"
   ],
-  "zeile": 232,
+  "zeile": 234,
   "art": "prosa"
  },
  {
@@ -20769,7 +20874,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 243,
+  "zeile": 245,
   "art": "prosa"
  },
  {
@@ -20784,7 +20889,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 245,
+  "zeile": 247,
   "art": "prosa"
  },
  {
@@ -20799,7 +20904,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 247,
+  "zeile": 249,
   "art": "prosa"
  },
  {
@@ -20814,7 +20919,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 249,
+  "zeile": 251,
   "art": "prosa"
  },
  {
@@ -20829,7 +20934,7 @@
    "5 · Wache Nordwest",
    "Harter Kern"
   ],
-  "zeile": 251,
+  "zeile": 253,
   "art": "prosa"
  },
  {
@@ -20844,7 +20949,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 255,
+  "zeile": 257,
   "art": "prosa"
  },
  {
@@ -20859,7 +20964,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 256,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -20874,7 +20979,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 257,
+  "zeile": 259,
   "art": "prosa"
  },
  {
@@ -20889,7 +20994,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 258,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -20904,7 +21009,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 259,
+  "zeile": 261,
   "art": "prosa"
  },
  {
@@ -20919,7 +21024,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 260,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -20934,7 +21039,7 @@
    "5 · Wache Nordwest",
    "Erweiterter Kern"
   ],
-  "zeile": 261,
+  "zeile": 263,
   "art": "prosa"
  },
  {
@@ -20949,7 +21054,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 265,
+  "zeile": 267,
   "art": "prosa"
  },
  {
@@ -20964,7 +21069,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 266,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -20979,7 +21084,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 267,
+  "zeile": 269,
   "art": "prosa"
  },
  {
@@ -20994,7 +21099,7 @@
    "5 · Wache Nordwest",
    "Loser Kern"
   ],
-  "zeile": 268,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -21008,7 +21113,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 277,
+  "zeile": 279,
   "art": "prosa"
  },
  {
@@ -21022,7 +21127,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 278,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -21036,7 +21141,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 279,
+  "zeile": 281,
   "art": "prosa"
  },
  {
@@ -21050,7 +21155,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 280,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -21064,7 +21169,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "6 · Jugendfeuerwehr"
   ],
-  "zeile": 281,
+  "zeile": 283,
   "art": "prosa"
  },
  {
@@ -21079,7 +21184,7 @@
    "6 · Jugendfeuerwehr",
    "Kinderfeuerwehr"
   ],
-  "zeile": 287,
+  "zeile": 289,
   "art": "prosa"
  },
  {
@@ -21093,7 +21198,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 296,
+  "zeile": 298,
   "art": "prosa"
  },
  {
@@ -21107,7 +21212,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 297,
+  "zeile": 299,
   "art": "prosa"
  },
  {
@@ -21121,7 +21226,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 298,
+  "zeile": 300,
   "art": "prosa"
  },
  {
@@ -21135,7 +21240,7 @@
    "Personenband Freiwillige Feuerwehr der Stadt",
    "7 · Ehrenabteilung"
   ],
-  "zeile": 299,
+  "zeile": 301,
   "art": "prosa"
  },
  {
@@ -31836,6 +31941,21 @@
   "art": "zelle"
  },
  {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Renningenieur #11",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 3 · Tourenwagen",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 116,
+  "art": "zelle"
+ },
+ {
   "name": "Morcant Griffin",
   "alter": 54,
   "rolle": "Teamchef",
@@ -31847,7 +31967,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 117,
+  "zeile": 118,
   "art": "prosa"
  },
  {
@@ -31862,7 +31982,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 119,
+  "zeile": 120,
   "art": "prosa"
  },
  {
@@ -31877,7 +31997,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 121,
+  "zeile": 122,
   "art": "prosa"
  },
  {
@@ -31892,7 +32012,22 @@
    "Kapitel 3 · Tourenwagen",
    "3.2 · Firglen Racing, Candlewick"
   ],
-  "zeile": 123,
+  "zeile": 124,
+  "art": "prosa"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Renningenieur der Startnummer 11",
+  "text": "Schornsteinfegermeister aus Kirchacker; betreut den Audi von Cariad Leone seit der Saison 2025 und kam über den Simulator und zwei Winter mit Kursen in Datenauswertung und Fahrwerkstechnik ins Team. Alles Weitere im [[Vollprofil_Simon_Bartel|Vollprofil]].",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "3.2 · Firglen Racing, Candlewick",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 3 · Tourenwagen",
+   "3.2 · Firglen Racing, Candlewick"
+  ],
+  "zeile": 126,
   "art": "prosa"
  },
  {
@@ -31907,7 +32042,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 132,
+  "zeile": 135,
   "art": "zelle"
  },
  {
@@ -31922,7 +32057,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 133,
+  "zeile": 136,
   "art": "zelle"
  },
  {
@@ -31937,7 +32072,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 133,
+  "zeile": 136,
   "art": "zelle"
  },
  {
@@ -31952,7 +32087,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 135,
+  "zeile": 138,
   "art": "prosa"
  },
  {
@@ -31967,7 +32102,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 137,
+  "zeile": 140,
   "art": "prosa"
  },
  {
@@ -31982,7 +32117,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.3 · Wallace Racing, Kilbrannan"
   ],
-  "zeile": 139,
+  "zeile": 142,
   "art": "prosa"
  },
  {
@@ -31997,7 +32132,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 148,
+  "zeile": 151,
   "art": "zelle"
  },
  {
@@ -32012,7 +32147,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 149,
+  "zeile": 152,
   "art": "zelle"
  },
  {
@@ -32027,7 +32162,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 149,
+  "zeile": 152,
   "art": "zelle"
  },
  {
@@ -32042,7 +32177,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 151,
+  "zeile": 154,
   "art": "prosa"
  },
  {
@@ -32057,7 +32192,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 153,
+  "zeile": 156,
   "art": "prosa"
  },
  {
@@ -32072,7 +32207,7 @@
    "Kapitel 3 · Tourenwagen",
    "3.4 · Écurie François, Port Lismore"
   ],
-  "zeile": 155,
+  "zeile": 158,
   "art": "prosa"
  },
  {
@@ -32087,7 +32222,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 176,
+  "zeile": 179,
   "art": "zelle"
  },
  {
@@ -32102,7 +32237,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 177,
+  "zeile": 180,
   "art": "zelle"
  },
  {
@@ -32117,7 +32252,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 177,
+  "zeile": 180,
   "art": "zelle"
  },
  {
@@ -32132,7 +32267,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 179,
+  "zeile": 182,
   "art": "prosa"
  },
  {
@@ -32147,7 +32282,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 181,
+  "zeile": 184,
   "art": "prosa"
  },
  {
@@ -32162,7 +32297,7 @@
    "Kapitel 4 · Cuprennen",
    "4.2 · Racing Neelville"
   ],
-  "zeile": 183,
+  "zeile": 186,
   "art": "prosa"
  },
  {
@@ -32177,7 +32312,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 193,
+  "zeile": 196,
   "art": "zelle"
  },
  {
@@ -32192,7 +32327,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 194,
+  "zeile": 197,
   "art": "zelle"
  },
  {
@@ -32207,7 +32342,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 194,
+  "zeile": 197,
   "art": "zelle"
  },
  {
@@ -32222,7 +32357,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 196,
+  "zeile": 199,
   "art": "prosa"
  },
  {
@@ -32237,7 +32372,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 198,
+  "zeile": 201,
   "art": "prosa"
  },
  {
@@ -32252,7 +32387,7 @@
    "Kapitel 4 · Cuprennen",
    "4.3 · Durand Cup Racing, Fort Bellamy"
   ],
-  "zeile": 200,
+  "zeile": 203,
   "art": "prosa"
  },
  {
@@ -32267,7 +32402,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 210,
+  "zeile": 213,
   "art": "zelle"
  },
  {
@@ -32282,7 +32417,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 211,
+  "zeile": 214,
   "art": "zelle"
  },
  {
@@ -32297,7 +32432,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 211,
+  "zeile": 214,
   "art": "zelle"
  },
  {
@@ -32312,7 +32447,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 211,
+  "zeile": 214,
   "art": "zelle"
  },
  {
@@ -32327,7 +32462,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 213,
+  "zeile": 216,
   "art": "prosa"
  },
  {
@@ -32342,7 +32477,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 215,
+  "zeile": 218,
   "art": "prosa"
  },
  {
@@ -32357,7 +32492,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 217,
+  "zeile": 220,
   "art": "prosa"
  },
  {
@@ -32372,7 +32507,7 @@
    "Kapitel 4 · Cuprennen",
    "4.4 · Barre Motorsport, Stonehaven"
   ],
-  "zeile": 219,
+  "zeile": 222,
   "art": "prosa"
  },
  {
@@ -32387,7 +32522,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 240,
+  "zeile": 243,
   "art": "zelle"
  },
  {
@@ -32402,7 +32537,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 241,
+  "zeile": 244,
   "art": "zelle"
  },
  {
@@ -32417,7 +32552,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 241,
+  "zeile": 244,
   "art": "zelle"
  },
  {
@@ -32432,7 +32567,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 243,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -32447,7 +32582,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 245,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -32462,7 +32597,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.2 · Abteilung historische Fahrzeuge des Automobilclubs Salzpass"
   ],
-  "zeile": 247,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -32477,7 +32612,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 257,
+  "zeile": 260,
   "art": "zelle"
  },
  {
@@ -32492,7 +32627,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 258,
+  "zeile": 261,
   "art": "zelle"
  },
  {
@@ -32507,7 +32642,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 258,
+  "zeile": 261,
   "art": "zelle"
  },
  {
@@ -32522,7 +32657,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 260,
+  "zeile": 263,
   "art": "prosa"
  },
  {
@@ -32537,7 +32672,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 262,
+  "zeile": 265,
   "art": "prosa"
  },
  {
@@ -32552,7 +32687,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.3 · Altenhafen Classic, Altenhafen"
   ],
-  "zeile": 264,
+  "zeile": 267,
   "art": "prosa"
  },
  {
@@ -32567,7 +32702,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 274,
+  "zeile": 277,
   "art": "zelle"
  },
  {
@@ -32582,7 +32717,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 275,
+  "zeile": 278,
   "art": "zelle"
  },
  {
@@ -32597,7 +32732,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 275,
+  "zeile": 278,
   "art": "zelle"
  },
  {
@@ -32612,7 +32747,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 277,
+  "zeile": 280,
   "art": "prosa"
  },
  {
@@ -32627,7 +32762,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 279,
+  "zeile": 282,
   "art": "prosa"
  },
  {
@@ -32642,7 +32777,7 @@
    "Kapitel 5 · Historisches Rennen",
    "5.4 · Écurie Val d'Orsenne Historique, Val d'Orsenne"
   ],
-  "zeile": 281,
+  "zeile": 284,
   "art": "prosa"
  },
  {
@@ -32657,7 +32792,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 308,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -32672,7 +32807,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 309,
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -32687,7 +32822,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 310,
+  "zeile": 313,
   "art": "zelle"
  },
  {
@@ -32702,7 +32837,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 311,
+  "zeile": 314,
   "art": "zelle"
  },
  {
@@ -32717,7 +32852,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 313,
+  "zeile": 316,
   "art": "prosa"
  },
  {
@@ -32732,7 +32867,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 317,
+  "zeile": 320,
   "art": "prosa"
  },
  {
@@ -32747,7 +32882,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 319,
+  "zeile": 322,
   "art": "prosa"
  },
  {
@@ -32762,7 +32897,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.2 · FBM Racing, Firbrook"
   ],
-  "zeile": 321,
+  "zeile": 324,
   "art": "prosa"
  },
  {
@@ -32777,7 +32912,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.3 · Protheroe Motorsport, Candlewick"
   ],
-  "zeile": 331,
+  "zeile": 334,
   "art": "zelle"
  },
  {
@@ -32792,7 +32927,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.3 · Protheroe Motorsport, Candlewick"
   ],
-  "zeile": 332,
+  "zeile": 335,
   "art": "zelle"
  },
  {
@@ -32807,7 +32942,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.3 · Protheroe Motorsport, Candlewick"
   ],
-  "zeile": 332,
+  "zeile": 335,
   "art": "zelle"
  },
  {
@@ -32822,7 +32957,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.3 · Protheroe Motorsport, Candlewick"
   ],
-  "zeile": 334,
+  "zeile": 337,
   "art": "prosa"
  },
  {
@@ -32837,7 +32972,7 @@
    "Kapitel 6 · Firestone GT Series",
    "6.3 · Protheroe Motorsport, Candlewick"
   ],
-  "zeile": 336,
+  "zeile": 339,
   "art": "prosa"
  },
  {
@@ -33163,6 +33298,34 @@
   "art": "zelle"
  },
  {
+  "name": "Vanessa Bartel",
+  "alter": 46,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 508,
+  "art": "zelle"
+ },
+ {
+  "name": "Frédéric Bartel",
+  "alter": 48,
+  "rolle": "Bunte Reihe",
+  "text": "",
+  "band": "Viertelband_Fischerwiek",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Fischerwiek",
+   "13 · Menschen"
+  ],
+  "zeile": 509,
+  "art": "zelle"
+ },
+ {
   "name": "Milan Larsen",
   "alter": 28,
   "rolle": "Sveinssonstraße",
@@ -33173,7 +33336,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 508,
+  "zeile": 510,
   "art": "zelle"
  },
  {
@@ -33187,7 +33350,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 509,
+  "zeile": 511,
   "art": "zelle"
  },
  {
@@ -33201,7 +33364,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 510,
+  "zeile": 512,
   "art": "zelle"
  },
  {
@@ -33215,7 +33378,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 511,
+  "zeile": 513,
   "art": "zelle"
  },
  {
@@ -33229,7 +33392,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 512,
+  "zeile": 514,
   "art": "zelle"
  },
  {
@@ -33243,7 +33406,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 513,
+  "zeile": 515,
   "art": "zelle"
  },
  {
@@ -33257,7 +33420,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 514,
+  "zeile": 516,
   "art": "zelle"
  },
  {
@@ -33271,7 +33434,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 515,
+  "zeile": 517,
   "art": "zelle"
  },
  {
@@ -33285,7 +33448,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 516,
+  "zeile": 518,
   "art": "zelle"
  },
  {
@@ -33299,7 +33462,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 519,
+  "zeile": 521,
   "art": "zelle"
  },
  {
@@ -33313,7 +33476,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 520,
+  "zeile": 522,
   "art": "zelle"
  },
  {
@@ -33327,7 +33490,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 521,
+  "zeile": 523,
   "art": "zelle"
  },
  {
@@ -33341,7 +33504,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 522,
+  "zeile": 524,
   "art": "zelle"
  },
  {
@@ -33355,7 +33518,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 523,
+  "zeile": 525,
   "art": "zelle"
  },
  {
@@ -33369,7 +33532,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 524,
+  "zeile": 526,
   "art": "zelle"
  },
  {
@@ -33383,7 +33546,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 525,
+  "zeile": 527,
   "art": "zelle"
  },
  {
@@ -33397,7 +33560,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 526,
+  "zeile": 528,
   "art": "zelle"
  },
  {
@@ -33411,7 +33574,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 527,
+  "zeile": 529,
   "art": "zelle"
  },
  {
@@ -33425,7 +33588,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 528,
+  "zeile": 530,
   "art": "zelle"
  },
  {
@@ -33439,7 +33602,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 529,
+  "zeile": 531,
   "art": "zelle"
  },
  {
@@ -33453,7 +33616,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 530,
+  "zeile": 532,
   "art": "zelle"
  },
  {
@@ -33467,7 +33630,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 531,
+  "zeile": 533,
   "art": "zelle"
  },
  {
@@ -33481,7 +33644,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 532,
+  "zeile": 534,
   "art": "zelle"
  },
  {
@@ -33495,7 +33658,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 533,
+  "zeile": 535,
   "art": "zelle"
  },
  {
@@ -33509,7 +33672,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 534,
+  "zeile": 536,
   "art": "zelle"
  },
  {
@@ -33523,7 +33686,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 535,
+  "zeile": 537,
   "art": "zelle"
  },
  {
@@ -33537,7 +33700,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 536,
+  "zeile": 538,
   "art": "zelle"
  },
  {
@@ -33551,7 +33714,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 537,
+  "zeile": 539,
   "art": "zelle"
  },
  {
@@ -33565,7 +33728,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 538,
+  "zeile": 540,
   "art": "zelle"
  },
  {
@@ -33579,7 +33742,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 539,
+  "zeile": 541,
   "art": "zelle"
  },
  {
@@ -33593,7 +33756,7 @@
    "Viertelband Fischerwiek",
    "13 · Menschen"
   ],
-  "zeile": 540,
+  "zeile": 542,
   "art": "zelle"
  },
  {
@@ -35021,7 +35184,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 554,
+  "zeile": 557,
   "art": "zelle"
  },
  {
@@ -35035,7 +35198,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 555,
+  "zeile": 558,
   "art": "zelle"
  },
  {
@@ -35049,7 +35212,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 556,
+  "zeile": 559,
   "art": "zelle"
  },
  {
@@ -35063,7 +35226,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 557,
+  "zeile": 560,
   "art": "zelle"
  },
  {
@@ -35077,7 +35240,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 558,
+  "zeile": 561,
   "art": "zelle"
  },
  {
@@ -35091,7 +35254,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 559,
+  "zeile": 562,
   "art": "zelle"
  },
  {
@@ -35105,7 +35268,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 560,
+  "zeile": 563,
   "art": "zelle"
  },
  {
@@ -35119,7 +35282,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 561,
+  "zeile": 564,
   "art": "zelle"
  },
  {
@@ -35133,7 +35296,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 562,
+  "zeile": 565,
   "art": "zelle"
  },
  {
@@ -35147,7 +35310,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 563,
+  "zeile": 566,
   "art": "zelle"
  },
  {
@@ -35161,7 +35324,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 564,
+  "zeile": 567,
   "art": "zelle"
  },
  {
@@ -35175,7 +35338,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 565,
+  "zeile": 568,
   "art": "zelle"
  },
  {
@@ -35189,7 +35352,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 566,
+  "zeile": 569,
   "art": "zelle"
  },
  {
@@ -35203,7 +35366,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 567,
+  "zeile": 570,
   "art": "zelle"
  },
  {
@@ -35217,7 +35380,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 568,
+  "zeile": 571,
   "art": "zelle"
  },
  {
@@ -35231,7 +35394,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 569,
+  "zeile": 572,
   "art": "zelle"
  },
  {
@@ -35245,7 +35408,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 570,
+  "zeile": 573,
   "art": "zelle"
  },
  {
@@ -35259,7 +35422,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 571,
+  "zeile": 574,
   "art": "zelle"
  },
  {
@@ -35273,7 +35436,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 572,
+  "zeile": 575,
   "art": "zelle"
  },
  {
@@ -35287,7 +35450,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 573,
+  "zeile": 576,
   "art": "zelle"
  },
  {
@@ -35301,7 +35464,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 574,
+  "zeile": 577,
   "art": "zelle"
  },
  {
@@ -35315,7 +35478,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 575,
+  "zeile": 578,
   "art": "zelle"
  },
  {
@@ -35329,7 +35492,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 576,
+  "zeile": 579,
   "art": "zelle"
  },
  {
@@ -35343,7 +35506,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 577,
+  "zeile": 580,
   "art": "zelle"
  },
  {
@@ -35357,7 +35520,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 578,
+  "zeile": 581,
   "art": "zelle"
  },
  {
@@ -35371,7 +35534,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 579,
+  "zeile": 582,
   "art": "zelle"
  },
  {
@@ -35385,7 +35548,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 580,
+  "zeile": 583,
   "art": "zelle"
  },
  {
@@ -35399,7 +35562,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 581,
+  "zeile": 584,
   "art": "zelle"
  },
  {
@@ -35413,7 +35576,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 582,
+  "zeile": 585,
   "art": "zelle"
  },
  {
@@ -35427,7 +35590,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 583,
+  "zeile": 586,
   "art": "zelle"
  },
  {
@@ -35441,7 +35604,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 584,
+  "zeile": 587,
   "art": "zelle"
  },
  {
@@ -35455,7 +35618,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 585,
+  "zeile": 588,
   "art": "zelle"
  },
  {
@@ -35469,7 +35632,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 586,
+  "zeile": 589,
   "art": "zelle"
  },
  {
@@ -35483,7 +35646,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 587,
+  "zeile": 590,
   "art": "zelle"
  },
  {
@@ -35497,7 +35660,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 588,
+  "zeile": 591,
   "art": "zelle"
  },
  {
@@ -35511,7 +35674,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 589,
+  "zeile": 592,
   "art": "zelle"
  },
  {
@@ -35525,7 +35688,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 590,
+  "zeile": 593,
   "art": "zelle"
  },
  {
@@ -35539,7 +35702,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 591,
+  "zeile": 594,
   "art": "zelle"
  },
  {
@@ -35553,7 +35716,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 592,
+  "zeile": 595,
   "art": "zelle"
  },
  {
@@ -35567,7 +35730,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 593,
+  "zeile": 596,
   "art": "zelle"
  },
  {
@@ -35581,7 +35744,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 594,
+  "zeile": 597,
   "art": "zelle"
  },
  {
@@ -35595,7 +35758,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 595,
+  "zeile": 598,
   "art": "zelle"
  },
  {
@@ -35609,7 +35772,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 596,
+  "zeile": 599,
   "art": "zelle"
  },
  {
@@ -35623,7 +35786,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 597,
+  "zeile": 600,
   "art": "zelle"
  },
  {
@@ -35637,7 +35800,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 598,
+  "zeile": 601,
   "art": "zelle"
  },
  {
@@ -35651,7 +35814,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 599,
+  "zeile": 602,
   "art": "zelle"
  },
  {
@@ -35665,7 +35828,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 600,
+  "zeile": 603,
   "art": "zelle"
  },
  {
@@ -35679,7 +35842,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 601,
+  "zeile": 604,
   "art": "zelle"
  },
  {
@@ -35693,7 +35856,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 602,
+  "zeile": 605,
   "art": "zelle"
  },
  {
@@ -35707,7 +35870,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 603,
+  "zeile": 606,
   "art": "zelle"
  },
  {
@@ -35721,7 +35884,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 604,
+  "zeile": 607,
   "art": "zelle"
  },
  {
@@ -35735,7 +35898,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 605,
+  "zeile": 608,
   "art": "zelle"
  },
  {
@@ -35749,7 +35912,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 606,
+  "zeile": 609,
   "art": "zelle"
  },
  {
@@ -35763,7 +35926,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 607,
+  "zeile": 610,
   "art": "zelle"
  },
  {
@@ -35777,7 +35940,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 608,
+  "zeile": 611,
   "art": "zelle"
  },
  {
@@ -35791,7 +35954,21 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 609,
+  "zeile": 612,
+  "art": "zelle"
+ },
+ {
+  "name": "Simon Bartel",
+  "alter": 27,
+  "rolle": "Holzhäuser und Höfe",
+  "text": "",
+  "band": "Viertelband_Kirchacker",
+  "abschnitt": "13 · Menschen",
+  "kopf": [
+   "Viertelband Kirchacker",
+   "13 · Menschen"
+  ],
+  "zeile": 613,
   "art": "zelle"
  },
  {
@@ -35805,7 +35982,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 610,
+  "zeile": 614,
   "art": "zelle"
  },
  {
@@ -35819,7 +35996,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 611,
+  "zeile": 615,
   "art": "zelle"
  },
  {
@@ -35833,7 +36010,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 612,
+  "zeile": 616,
   "art": "zelle"
  },
  {
@@ -35847,7 +36024,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 613,
+  "zeile": 617,
   "art": "zelle"
  },
  {
@@ -35861,7 +36038,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 614,
+  "zeile": 618,
   "art": "zelle"
  },
  {
@@ -35875,7 +36052,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 615,
+  "zeile": 619,
   "art": "zelle"
  },
  {
@@ -35889,7 +36066,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 616,
+  "zeile": 620,
   "art": "zelle"
  },
  {
@@ -35903,7 +36080,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 617,
+  "zeile": 621,
   "art": "zelle"
  },
  {
@@ -35917,7 +36094,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 618,
+  "zeile": 622,
   "art": "zelle"
  },
  {
@@ -35931,7 +36108,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 619,
+  "zeile": 623,
   "art": "zelle"
  },
  {
@@ -35945,7 +36122,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 620,
+  "zeile": 624,
   "art": "zelle"
  },
  {
@@ -35959,7 +36136,7 @@
    "Viertelband Kirchacker",
    "13 · Menschen"
   ],
-  "zeile": 621,
+  "zeile": 625,
   "art": "zelle"
  },
  {
@@ -38873,5 +39050,47 @@
   ],
   "zeile": 638,
   "art": "zelle"
+ },
+ {
+  "name": "Henrik Jacobsen",
+  "alter": 27,
+  "rolle": "",
+  "text": "([[Personenband_Feuerwehr|Personenband Feuerwehr]]) kennt er aus der Jugendfeuerwehr. Henrik kam 2011 dazu, Simon war schon zwei Jahre dabei und zeigte ihm, wo der Kakao steht. Heute sind beide Gruppenführer an der Hauptwache. Rücken sie zusammen aus, sitzen sie meistens auf demselben Löschfahrzeug. Dann führt einer von ihnen, und der andere fährt oder geht im Trupp mit. Wer welchen Platz nimmt, ist zwischen ihnen schnell geklärt. Weil Henrik Zimmerer ist, treffen sie sich auch tagsüber auf den Dächern von Kirchacker. Henrik pfeift dabei, Simon errät das Lied absichtlich falsch.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 130,
+  "art": "prosa"
+ },
+ {
+  "name": "Maïka Robin",
+  "alter": 26,
+  "rolle": "",
+  "text": "([[Buch_der_Menschen_Firbrook#Altwiek|Buch der Menschen]]) gehörte zu den Kindern, die ihn damals in die weiße Kirche mitnahmen. Sie unterrichtet an der Grundschule Fischerwiek und hält den Kindergottesdienst. Braucht sie für eine Geschichte einen Esel, einen Drachen oder einen störrischen Propheten, spielt Simon ihn mit unbewegter Miene. Mit ihr kann er über Glauben reden, ohne dass es feierlich wird.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 131,
+  "art": "prosa"
+ },
+ {
+  "name": "Ricky Trickle",
+  "alter": 29,
+  "rolle": "",
+  "text": "([[Buch_der_Menschen_Doerfer#Main Street|Buch der Menschen der Dörfer]]) fährt bei Firglen Racing die Startnummer 87. Nach jedem Training schreibt sie mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und Simon malt etwas daneben, das ihr nicht weiterhilft. Sie sagt ihm ohne Umweg, wenn er sich vor etwas drückt, und er nimmt es ihr nicht übel.",
+  "band": "Vollprofil_Simon_Bartel",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Simon Bartel",
+   "VII · Freunde"
+  ],
+  "zeile": 132,
+  "art": "prosa"
  }
 ]

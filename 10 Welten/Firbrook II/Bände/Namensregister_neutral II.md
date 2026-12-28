@@ -47,7 +47,7 @@ dokumentart: register
 ### Kanadisch (frankokanadisch, akadisch, anglokanadisch)
 *vor 1955:* Pierrette, Rollande, Réjeanne, Ghislaine **(h1)**
 *1955–1970:* Francine **(1)**, Jocelyne, Johanne **(1)**, Lisette **(1)**, Carole, Lyne, Josée **(1)**
-*1970–1985:* Karine **(1)**, Mylène **(1)**, Valérie **(1)**, Vanessa, Marianne **(1)**, Roxanne **(1)**
+*1970–1985:* Karine **(1)**, Mylène **(1)**, Valérie **(1)**, Vanessa **(1)**, Marianne **(1)**, Roxanne **(1)**
 *1985–2000:* Maude **(1)**, Mégane **(1)**, Alexanne **(1)**, Andréanne **(1)**, Laurie **(1)**, Gabrielle **(2)**, Émy, Léanne **(1)**, Annabelle, Frédérique **(1)**, Mélodie **(1)**, Kassandra, Brianna **(1)**, Kaitlyn, Shania, Taryn, Jordyn, Kylie, Justine
 *nach 2000:* Maélie, Livia, Romane, Lexie, Béatrice, Noélie, Malie, Maïka **(1)**, Ève, Élianne, Laurianne, Évangéline, Brooklyn, Hailey, Paisley, Kaylee **(1)**
 
@@ -179,7 +179,7 @@ dokumentart: register
 *1970–1985:* Darren **(1)**, Gary **(1)**, Kevin **(1)**, Lee, Mark, Neil **(1)**, Philip, Steven **(2)**, Jeremy **(1)**, Timothy **(2)**, Spencer, Dominic **(1)**, Giles **(2)**, Rupert **(1)**
 *1985–2000:* Jake **(2)**, Josh, Bradley, Billy, Jonty, Kit **(1)**, Toby **(1)**, Crispin, Nathaniel
 *nach 2000:* Jayden **(1)**, Alfred, Barnaby, Bertie, Edmund **(1)**, Edgar, Edwin, Hugh, Humphrey, Jolyon, Lancelot, Monty, Ambrose, Benedict, Percy, Rufus, Sebastian, Roderick **(h1)**, Barney, Ronnie **(1)**, Joe
-*zeitlos:* Simon
+*zeitlos:* Simon **(1)**
 
 ### Kanadisch (frankokanadisch, akadisch, anglokanadisch)
 *vor 1955:* Rosaire, Laurier, Donat, Réal, Clermont **(h1)**, Gordie
@@ -207,7 +207,7 @@ dokumentart: register
 ### Französisch
 *vor 1955:* Achille **(h1)**, Alphonse **(h1)**, Anatole **(h1)**, Armand **(1)**, Edmond **(h1)**, Fernand **(h1)**, Firmin **(h1)**, Gaston **(1)**, Honoré **(h1)**, Isidore **(h1)**, Lazare **(h1)**, Marcellin **(h1)**, Maurice, Octave **(h1)**, Prosper **(h1)**, Raoul, Raymond **(h1)**, Roger, René **(h1)**, Gustave, Hippolyte **(h1)**, Léon, Léopold **(1)**, Napoléon, Clermont
 *1955–1970:* Alain, André, Bernard, Claude **(1)**, Didier **(1)**, Gérard **(2)**, Gilbert **(1)**, Jacques, Jean, Jean-Claude, Michel, Philippe, Pierre, Roland, Serge, Thierry, Patrice **(1)**, Pascal, Denis, Hervé, Yves **(1)**
-*1970–1985:* Arnaud, Benoît **(3 · h1)**, Bertrand **(1)**, Cédric **(1)**, Christophe **(2)**, Damien **(1)**, Éric, Fabien **(1)**, Frédéric, Guillaume **(h1)**, Julien **(1)**, Laurent **(2)**, Lionel **(1)**, Loïc **(1)**, Mickaël, Nicolas **(1)**, Olivier **(1)**, Sébastien, Sylvain **(1)**, Xavier, Jérôme **(1)**, Joël
+*1970–1985:* Arnaud, Benoît **(3 · h1)**, Bertrand **(1)**, Cédric **(1)**, Christophe **(2)**, Damien **(1)**, Éric, Fabien **(1)**, Frédéric **(1)**, Guillaume **(h1)**, Julien **(1)**, Laurent **(2)**, Lionel **(1)**, Loïc **(1)**, Mickaël, Nicolas **(1)**, Olivier **(1)**, Sébastien, Sylvain **(1)**, Xavier, Jérôme **(1)**, Joël
 *1985–2000:* Bastien **(1)**, Adrien **(h1)**, Alexandre **(1)**, Alexis **(1)**, Antoine **(1)**, Aurélien, Baptiste **(h1)**, Clément **(1)**, Florent **(1 · h1)**, Kévin, Mathieu **(h1)**, Matthieu **(1)**, Maxime **(1)**, Quentin **(1)**, Romain **(1)**, Thibault **(1)**, Vincent, Jérémie, Lucien **(3)**, Gaëtan **(1)**
 *nach 2000:* Gabin **(1)**, Kylian, Mathéo, Mathis **(2)**, Mathias, Théo **(2)**, Élian, Émile **(2)**, Émilien, Raphaël, Timothée, Ulysse, Valère, Victorien, Basile, Cyprien, Augustin, Joséphin, Noël, Elouan **(1)**
 *zeitlos:* Amaury **(2)**, Ambroise **(h1)**, Barthélemy **(h1)**, Baudouin **(h1)**, Blaise **(h1)**, Élie, Etienne, Eugène, Évrard **(h1)**, Félix, François, Gautier **(h1)**, Georges, Gérald **(1)**, Gervais **(h1)**, Grégoire, Hector **(h1)**, Ignace **(h1)**, Josselin **(h1)**, Léandre, Martial **(1)**, Maximilien **(1)**, Renaud **(1)**, Rémi **(1)**, Rodolphe, Théodore **(1)**, Théophile **(h1)**, Marcel **(1)**, Gilles **(2)**, Patrick **(2)**, Aymeric **(h1)**, Gaël **(1)**
@@ -321,7 +321,7 @@ dokumentart: register
 Hagedorn **(1)**, Ehrhardt **(1)**, Lindemann **(h1)**, Wiegand **(3)**, Gebhardt **(1 · h2)**, Reinhardt **(1)**, Hildebrandt, Burkhardt **(1)**, Gerhardt, Leonhardt, Siegmund, Hartwig **(1)**, Wolfram, Eckert, Dietrich, Albrecht **(1)**, Seifert **(1)**, Rüdiger, Gottschalk, Adelmann, Bernhardt **(1)**, Engelbrecht, Friedrich **(1)**, Gerlach **(1)**, Giesbrecht **(1)**, Gunther, Hartmann **(1 · h1)**, Hinz **(1)**, Kunz, Lambrecht **(1)**, Lienhard, Meinhardt, Notz, Ortwein, Reinhold **(1)**, Rupprecht **(1)**, Siegfried **(1)**, Volkmann **(2)**, Walther, Wendel, Wernher, Wilhelmi, Wolfhardt
 
 ### Deutsch, kurz
-Roth, Lang **(2)**, Kern **(1)**, Frey **(1)**, Haas **(1)**, Voss **(1)**, Graf, Brandt **(4)**, Kraft **(1)**, Funk, Lenz, Arndt **(1)**, Ernst, Busch, Stein, Vogt, Witt **(1)**, Kühn **(1)**, Pohl, Jahn, Thiel **(1)**, Beck **(1)**, Mohr **(1)**, Rau, Sander **(1)**, Ebert, Wolff **(1)**, Seidel **(2)**, Raab, Ries, Lutz **(1)**, Kurz, Merz **(1)**, Bach **(1)**, Böhm, Dorn **(1)**, Eck, Falk **(1)**, Geis **(1)**, Hein, Hesse **(1)**, Kamp **(1)**, Klee **(1)**, Lux, Marx, Nolte, Popp, Rabe, Rehm **(1)**, Sieg, Wahl **(1)**, Zahn, Bartel, Weber **(1)**, Krause **(1)**, Wagner **(1)**, Krüger **(1)**, Schulte **(1)**, Hoffmann **(1)**
+Roth, Lang **(2)**, Kern **(1)**, Frey **(1)**, Haas **(1)**, Voss **(1)**, Graf, Brandt **(4)**, Kraft **(1)**, Funk, Lenz, Arndt **(1)**, Ernst, Busch, Stein, Vogt, Witt **(1)**, Kühn **(1)**, Pohl, Jahn, Thiel **(1)**, Beck **(1)**, Mohr **(1)**, Rau, Sander **(1)**, Ebert, Wolff **(1)**, Seidel **(2)**, Raab, Ries, Lutz **(1)**, Kurz, Merz **(1)**, Bach **(1)**, Böhm, Dorn **(1)**, Eck, Falk **(1)**, Geis **(1)**, Hein, Hesse **(1)**, Kamp **(1)**, Klee **(1)**, Lux, Marx, Nolte, Popp, Rabe, Rehm **(1)**, Sieg, Wahl **(1)**, Zahn, Bartel **(3)**, Weber **(1)**, Krause **(1)**, Wagner **(1)**, Krüger **(1)**, Schulte **(1)**, Hoffmann **(1)**
 
 ### Deutsch, selten
 Morgenstern **(2)**, Abendroth **(1)**, Morgenroth **(1)**, Sonntag **(1)**, Feiertag **(1)**, Ostertag, Pfingst, Winter **(1)**, Frühling, Herbst, Nachtigall, Sperling, Fink **(1)**, Kranich **(1)**, Habicht, Wunderlich, Fröhlich, Freudenberg, Lilienthal, Blumenthal, Silbermann, Goldschmidt **(1 · h1)**, Edelmann, Himmel, Sternberg, Mondschein **(1)**, Regenbogen, Wolkenhauer, Donner **(1)**, Blitz, Hagel, Seefried **(1)**, Waldvogel, Lichtenberg **(1)**, Rosenstock, Rabenstein, Eichhorn, Dachs **(1)**, Biber, Wachtel, Lerche **(1)**, Specht, Zeisig, Taube, Storch
@@ -529,13 +529,13 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 
 | | Register | davon lebend vergeben | davon in der Geschichte vergeben |
 |---|---|---|---|
-| Vornamen weiblich | 1524 | 501 | 63 |
-| Vornamen männlich | 1553 | 469 | 175 |
+| Vornamen weiblich | 1524 | 502 | 63 |
+| Vornamen männlich | 1553 | 471 | 175 |
 | Vornamen unisex | 130 | 9 | 1 |
-| Nachnamen (einfach) | 1492 | 794 | 69 |
+| Nachnamen (einfach) | 1492 | 795 | 69 |
 | Doppelvornamen und Doppelnachnamen | 565 | 17 | 0 |
 | Historische Namen | 193 | 4 | 108 |
 | Alte Familiennamen | 76 | 15 | 43 |
 | Scherznamen | 55 | 43 | 0 |
 
-**Vergeben insgesamt:** 1248 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 27.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt, ebenso wer außerhalb des Tals lebt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau, von Eporedor. Über fünf: MacPherson (6) (nur Familien nach Grundsatz 5).
+**Vergeben insgesamt:** 1251 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 28.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt, ebenso wer außerhalb des Tals lebt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau, von Eporedor. Über fünf: MacPherson (6) (nur Familien nach Grundsatz 5).

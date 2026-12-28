@@ -102,7 +102,7 @@ def raster(c):
     jl = IP._jahreslauf(); start = weltdb.welttag()
     if not isinstance(start, dt.date): start = dt.date.fromisoformat(str(start)[:10])
     z = ["---", "dokumentart: arbeit", "---", "", "# Wochenraster Firbrook", "", "**Kennzeichnung:** erzeugt; nicht von Hand ändern.", "",
-         "*Wo die acht laut [[Persoenliche_Terminkalender|persönlichem Terminkalender]] sein müssten, sieben Tage ab der Zeit der "
+         "*Wo die Hauptfiguren laut [[Persoenliche_Terminkalender|persönlichem Terminkalender]] sein müssten, sieben Tage ab der Zeit der "
          "Geschichte; daneben das [[Tagesblatt_Firbrook|Tagesblatt]]. Vorschlag: Was erzählt wird, gilt. „kann“ = Fest oder Stand "
          "aus dem Jahreslauf, man ist dabei, wird aber nicht gebraucht. Leer = kein Termin; nachts zu Hause. Erzeugt von "
          "`Werkzeuge/werwo.py`.*", ""]

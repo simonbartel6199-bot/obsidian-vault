@@ -505,6 +505,8 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Bunte Reihe | Élodie Thibodeau (28), Boutique Élodie, wohnt in der Groppenstraße 14 ([[Hausbuch_Groppenstrasse_14 II\|Hausbuch Groppenstraße 14]]) |
 | Bunte Reihe | Kalle Weir (24), Radwerkstatt Weir |
 | Bunte Reihe | Ylvie Delmas (12), Schülerin an der MacCorquodale-Realschule |
+| Bunte Reihe | Vanessa Bartel (46), Straßenbahnfahrerin |
+| Bunte Reihe | Frédéric Bartel (48), Briefträger |
 | Sveinssonstraße | Milan Larsen (28), Bewohner über der Metzgerei |
 | Sveinssonstraße | Gunnar Boysen (72), Metzgerei Boysen |
 | Sveinssonstraße | Ilona Hammond (60), Buchhandlung Hammond |
@@ -539,7 +541,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 57 Benannte, elf an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Élodie Thibodeau; 28 Frauen und 29 Männer, Alter von 8 bis 79, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 59 Benannte, elf an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel; 29 Frauen und 30 Männer, Alter von 8 bis 79, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ---
 

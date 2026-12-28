@@ -73,3 +73,5 @@ Hauptstraße am Nordufer, 8 m
   - [[Themenband_Wirtschaft_und_Handel II#11 · Candlewick|Themenband_Wirtschaft_und_Handel › 11 · Candlewick]]
 - [[Vereinsbuch_Eishockey II|Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey II#Stimmung bei Heimspielen|Vereinsbuch_Eishockey › Stimmung bei Heimspielen]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#VII · Freunde|Vollprofil_Simon_Bartel › VII · Freunde]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1645,
+ "naechste": 1647,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -4602,7 +4602,7 @@
    "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Glenn Heathcote.md",
    "geburtsjahr": 1974,
    "zeit": null,
-   "rolle": "Bezirksschornsteinfeger; 11; Cottages",
+   "rolle": "Bezirksschornsteinfeger; Schornsteine und Feuerstätten; 11; Cottages",
    "status": "aktiv",
    "seit": "2026-12-03"
   },
@@ -8494,10 +8494,9 @@
    "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Simon Bartel.md",
    "geburtsjahr": 1999,
    "zeit": null,
-   "rolle": "Fahrercoach und Rennfahrer; Brandmeister; Gruppenführer. Seit 2015 dabei, 11 Jahre, mit 16 in die Einsatzabteilung, Stuf",
-   "status": "verwaist",
-   "seit": "2026-12-03",
-   "verwaist_seit": "2026-12-27"
+   "rolle": "Schornsteinfegermeister; Brandmeister; Gruppenführer. Seit 2009 dabei, 17 Jahre, mit zehn in die Jugendfeuerwehr und 201",
+   "status": "aktiv",
+   "seit": "2026-12-03"
   },
   {
    "id": "F2-P-00850",
@@ -16488,8 +16487,28 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Kfz-Mechatronikerin; Main Street; 87; Fahrer; Fahrerin, Startnummer 87"
+  },
+  {
+   "id": "F2-P-01645",
+   "seit": "2026-12-28",
+   "name": "Vanessa Bartel",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Vanessa Bartel.md",
+   "geburtsjahr": 1980,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Straßenbahnfahrerin; Bunte Reihe"
+  },
+  {
+   "id": "F2-P-01646",
+   "seit": "2026-12-28",
+   "name": "Frédéric Bartel",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Frédéric Bartel.md",
+   "geburtsjahr": 1978,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Briefträger; Bunte Reihe"
   }
  ],
  "weltjahr": 2026,
- "stand": "2026-12-27"
+ "stand": "2026-12-28"
 }

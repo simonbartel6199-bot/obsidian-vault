@@ -63,5 +63,7 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
   - [[Viertelband_Klosterbrunn II#1834 · Das Badehaus|Viertelband_Klosterbrunn › 1834 · Das Badehaus]]
   - [[Viertelband_Klosterbrunn II#Das Brunnenhaus an der Quelle|Viertelband_Klosterbrunn › Das Brunnenhaus an der Quelle]]
   - [[Viertelband_Klosterbrunn II#Adressen|Viertelband_Klosterbrunn › Adressen]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#XV · Eigenheiten auf einen Blick|Vollprofil_Simon_Bartel › XV · Eigenheiten auf einen Blick]]
 - [[Zahlenregister II|Zahlenregister]]
   - [[Zahlenregister II#7 · Kultur und Medien|Zahlenregister › 7 · Kultur und Medien]]

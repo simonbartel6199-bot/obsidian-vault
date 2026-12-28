@@ -20,7 +20,7 @@ dokumentart: kanon
 | **Wer über Anschaffungen entscheidet** | der Stadtrat auf Grundlage des Feuerwehrbedarfsplans, den die Wehrleitung mit der Verwaltung fortschreibt; kleineres Gerät aus dem laufenden Budget der Wehrleitung |
 | **Zuständigkeitsgebiet** | die Stadt mit allen Stadtteilen und dem Umland innerhalb der Stadtgrenze, einschließlich der Einzelhöfe; überörtlich auf Anforderung mit den Sonderfahrzeugen |
 | **Standorte** | **Hauptwache** in Kirchacker am Aubry-Ring (Dienstgebäudebuch Feuerwache, ST-42) · **Wache Nordwest** an der Südseite des Aubry-Rings (ST-53) |
-| **Personalstärke** | rund **116 Aktive** (Hauptwache 98, Wache Nordwest 18), dazu Jugendfeuerwehr mit 25 Jugendlichen, Kinderfeuerwehr mit 15 Kindern und Ehrenabteilung mit rund 30 Mitgliedern |
+| **Personalstärke** | rund **117 Aktive** (Hauptwache 99, Wache Nordwest 18), dazu Jugendfeuerwehr mit 25 Jugendlichen, Kinderfeuerwehr mit 15 Kindern und Ehrenabteilung mit rund 30 Mitgliedern |
 | **Fahrzeugzahl** | **19** Fahrzeuge: Hauptwache 14 (zehn in der Fahrzeughalle, vier im Südflügel), Wache Nordwest 2, drei weitere Kommandowagen (zwei bei den Führungsdiensten, der Ranger Tremor auf dem Parkplatz Nord der Hauptwache, auf dem ersten Stellplatz an der Zufahrt); dazu **11** Abrollbehälter und ein Notstromanhänger |
 | **Gründung** | 1862 (Kapitel 2) |
 | **Leitung** | Wehrleiterin Ivy Cormier, Stellvertreter Rhys Okafor (Personenband) |
@@ -114,7 +114,7 @@ Die Aktiven der Hauptwache sind nicht nach Fahrzeugen, sondern **nach Erreichbar
 
 | Stufe | Wer | Zahl | Aufgabe |
 |---|---|---|---|
-| **Stufe 1** | wohnt oder arbeitet höchstens **2 Minuten** von der Wache entfernt, mit jedem Verkehrsmittel | **29** | bildet den **ersten Abmarsch** |
+| **Stufe 1** | wohnt oder arbeitet höchstens **2 Minuten** von der Wache entfernt, mit jedem Verkehrsmittel | **30** | bildet den **ersten Abmarsch** |
 | **Stufe 2** | alle übrigen Aktiven | **69** | kommt so schnell wie möglich und besetzt die Fahrzeuge, die über den ersten Abmarsch hinaus gebraucht werden — den **zweiten Abmarsch** |
 
 Nah wohnen heißt nicht immer können: Darum ist Stufe 1 größer als der erste Abmarsch selbst.
@@ -167,6 +167,7 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 | **Motorsport** | Vito McGrath (51) | Rennleiter bei den Rennen des Clubs, sonst Streckenverantwortlicher am Glenhaven Ring | Unfälle und Brände an der Rennstrecke, Rennkraftstoffe |
 | **Landwirtschaft** | Lorenz Wiegand (34) | Landwirt, Hofladen Wiegand | Silos, Güllegruben, Heubrände, große Tierbestände |
 | **Eis und Wasserrettung** | Gavin Hartley (46) | Schwimmmeister im Hallenbad | Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal |
+| **Schornsteine und Feuerstätten** | Glenn Heathcote (52) | Bezirksschornsteinfeger, Heathcote Schornsteinfeger | Schornsteinbrände, Öfen und Abgasanlagen |
 
 **Kathleen Garrido (49), Chemikerin** — leitet das Wasserlabor der Stadtwerke, in dem Hana Tanaka arbeitet; kennt jeden Stoff, der je in die Firwater gelangt ist.
 
@@ -180,16 +181,18 @@ Die Wehr ist **rein ehrenamtlich**, ohne Tagbereitschaft und ohne Wachbesetzung.
 
 **Vito McGrath (51), Rennleiter bei den Rennen des Clubs am Glenhaven Ring** — steht bei jedem Rennen auf dem Turm und kennt jede Kurve, in der es schon gebrannt hat.
 
+**Glenn Heathcote (52), Bezirksschornsteinfeger** — führt Heathcote Schornsteinfeger am Aubry-Ring; steht bei Schornsteinbränden manchmal mit seinem eigenen Mitarbeiter Simon Bartel an derselben Einsatzstelle.
+
 **Fachgruppe Drohne:** sechs Drohnenpiloten mit dem Drohnenkoffer des ELW 1 (Kapitel 5); Leitung **Bao Tran**, Vertretung **Yusuf Aydın**, dazu Clémence Fournier, Takumi Suzuki, Yusuf Aydın, Mila Horvat und Ellie Thornton. Im Einsatz sind sie allein für die Drohne zuständig.
 
-**Von außen** kommen der **Leitende Notarzt (LNA)**, gestellt vom Krankenhaus, und der **Organisatorische Leiter Rettungsdienst (OrgL)**, eine Notfallsanitäterin oder ein Notfallsanitäter des Rettungsdienstes; dazu ohne eigene Kennzeichnung der Schornsteinfeger, die Bergwacht und die Notfallseelsorge (Kapitel 10). Kennzeichnung: Kapitel 12.
+**Von außen** kommen der **Leitende Notarzt (LNA)**, gestellt vom Krankenhaus, und der **Organisatorische Leiter Rettungsdienst (OrgL)**, eine Notfallsanitäterin oder ein Notfallsanitäter des Rettungsdienstes; dazu ohne eigene Kennzeichnung die Bergwacht und die Notfallseelsorge (Kapitel 10). Kennzeichnung: Kapitel 12.
 
 ### Woraus sich die Stärke ergibt
 
 1. **Besetzung je Fahrzeug für die Rechnung.** Gerechnet wird nicht mit voller Besetzung: Löschfahrzeuge **1/6**, das HLF 20 mit seiner Staffelkabine **1/5**, alle übrigen Fahrzeuge **1/1**, KdoW **1/0**, Einsatzleitwagen **0/2**, weil der Führungsdienst mit dem KdoW kommt. Ausrücken darf ein Löschfahrzeug schon mit **1/5**, bei Bedarf auch mit weniger.
 2. **Summe Hauptwache.** Vier Löschfahrzeuge (zwei LF 10, zwei LF 20 KatS) zu je 1/6 = **28** und das HLF 20 zu 1/5 = **6**; Drehleiter, Rüstwagen, TLF 20/40, Gerätewagen Logistik, Wechsellader, Wechsellader mit Kran und Gerätewagen Boot zu je 1/1 = **14**; KdoW in der Halle 1/0 = **1**; ELW 1 0/2 = **2**. Zusammen **51** Funktionen je Einsatz mit allen Fahrzeugen (28 + 6 + 14 + 1 + 2).
 3. **Ausfallreserve.** Für Schicht, Urlaub, Krankheit, Lehrgänge und Kräfte, die auswärts arbeiten, braucht eine Freiwillige Wehr das Doppelte jeder Funktion: **51 × 2 = 102**, also rund **100**.
-4. **Ergebnis.** Hauptwache **98** Aktive, davon **29** in Stufe 1. Wache Nordwest: beide Fahrzeuge zusammen 1/4 und 1/1 = **7** Funktionen, mit etwas mehr Reserve **18** Aktive, weil die kleine Wache Ausfälle schlechter auffängt. Stadtwehr **116** Aktive. Die Kabinen haben Platz für mehr; Neumitglieder sind willkommen.
+4. **Ergebnis.** Hauptwache **99** Aktive, davon **30** in Stufe 1. Wache Nordwest: beide Fahrzeuge zusammen 1/4 und 1/1 = **7** Funktionen, mit etwas mehr Reserve **18** Aktive, weil die kleine Wache Ausfälle schlechter auffängt. Stadtwehr **117** Aktive. Die Kabinen haben Platz für mehr; Neumitglieder sind willkommen.
 
 ---
 
@@ -318,11 +321,11 @@ Zwischen 5 und 6 die Durchfahrt unter dem Uhrenturm, ohne Stellplatz. Drehleiter
 
 | Einheit | harter Kern | erweiterter Kern | loser Kern | gesamt |
 |---|---|---|---|---|
-| Hauptwache | 39 | 36 | 23 | 98 |
+| Hauptwache | 40 | 36 | 23 | 99 |
 | Wache Nordwest | 7 | 7 | 4 | 18 |
-| **Stadtwehr** | **46** | **43** | **27** | **116** |
+| **Stadtwehr** | **47** | **43** | **27** | **117** |
 
-Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der Wehr), die Jugendfeuerwehr mit **25** Jugendlichen und die Ehrenabteilung mit rund **30** Mitgliedern. Stufe 1 an der Hauptwache: **29** Aktive; Wache Nordwest ohne Stufen. Ausbildungsstand: **89** Truppführer oder höher (77 %), **32** Maschinisten (28 %), **89** mit Motorkettensäge (77 %); Sprechfunk und Atemschutz haben alle. Führungsdienste und Vertretungen: Kapitel 3.
+Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der Wehr), die Jugendfeuerwehr mit **25** Jugendlichen und die Ehrenabteilung mit rund **30** Mitgliedern. Stufe 1 an der Hauptwache: **30** Aktive; Wache Nordwest ohne Stufen. Ausbildungsstand: **90** Truppführer oder höher (77 %), **33** Maschinisten (28 %), **90** mit Motorkettensäge (77 %); Sprechfunk und Atemschutz haben alle. Führungsdienste und Vertretungen: Kapitel 3.
 
 **Profile, Aussehen, Wohnort und Eigenheiten** aller benannten Personen stehen im Personenband (`Bände/Personenband_Feuerwehr.md`). Hier steht die Aufstellung des harten und erweiterten Kerns; der **lose Kern** steht nur im Personenband (Kapitel 4 und 5). **Harter, erweiterter und loser Kern sind keine Einstufung der Wehr.** Die Einteilung beschreibt nur, wie eng jemand eingebunden ist und wie oft er da ist; offiziell kennt die Wehr nur Aktive, Jugendfeuerwehr und Ehrenabteilung. **Die Verfügbarkeit wird negativ geführt:** Vermerkt ist nur, wer tagsüber eingeschränkt verfügbar ist.
 
@@ -345,6 +348,7 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Ruairi O'Sullivan | 41 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge |  |  |
 | Hana Tanaka | 30 | Brandmeisterin | Gruppenführerin · Leiterin der Gefahrstoffgruppe | Gefahrstoffe | ja |  |
 | Henrik Jacobsen | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz | ja |  |
+| Simon Bartel | 27 | Brandmeister | Gruppenführer | Maschinist, Motorkettensäge, Drehleiter, Wechsellader, Ladekran, Bootsführer | ja | an drei Rennwochenenden im Jahr und eine Woche im Mai abgemeldet |
 | Lucía Navarro | 33 | Brandmeisterin | Gruppenführerin | Motorkettensäge | ja |  |
 | Ilan Cohen | 44 | Hauptlöschmeister | Gerätewart · Truppführer | Maschinist, Motorkettensäge, Drehleiter, Atemschutzgerätewart | ja |  |
 | Svea Johansson-Berg | 36 | Oberlöschmeisterin | Gerätewartin · Truppführerin | Maschinistin, Motorkettensäge, Bootsführerin, Atemschutzgerätewartin | ja |  |
@@ -463,10 +467,10 @@ Dazu der A-Dienst (Brandoberinspektor der Stadtverwaltung, nicht Mitglied der We
 | Ausbildung | Umfang | Wo | Wer sie hat |
 |---|---|---|---|
 | **Motorkettensäge** | rund **16 Stunden** in zwei Modulen | Ausbildung der Stadt, praktischer Teil im Stadtwald | rund drei Viertel der Wehr |
-| **Maschinist Drehleiter** | rund **35 Stunden**, danach Einweisung auf die eigene Leiter | Ausbildung der Stadt und Hersteller | 7 (Personenband, Abschnitt Sonderfahrzeuge) |
-| **Wechsellader** | Führerschein **CE** und Einweisung auf Hakenlift und Behälter | Fahrschule und eigene Einweisung | 7 |
-| **Ladekran** | Kranführerschein für Ladekrane, rund **16 Stunden** | externe Schulung | 3 |
-| **Bootsführer** | **40 Stunden** (Führer von Rettungsbooten), mit Bootsführerschein | Ausbildung der Stadt, Praxis auf dem Kranichsee | 6 |
+| **Maschinist Drehleiter** | rund **35 Stunden**, danach Einweisung auf die eigene Leiter | Ausbildung der Stadt und Hersteller | 8 (Personenband, Abschnitt Sonderfahrzeuge) |
+| **Wechsellader** | Führerschein **CE** und Einweisung auf Hakenlift und Behälter | Fahrschule und eigene Einweisung | 8 |
+| **Ladekran** | Kranführerschein für Ladekrane, rund **16 Stunden** | externe Schulung | 4 |
+| **Bootsführer** | **40 Stunden** (Führer von Rettungsbooten), mit Bootsführerschein | Ausbildung der Stadt, Praxis auf dem Kranichsee | 7 |
 | **Absturzsicherung** | rund **16 Stunden** | Ausbildung der Stadt, Übung am Schlauchturm | einzelne |
 | **Sanitätsdienst** | Sanitätsausbildung, rund **48 Stunden** | Hilfsorganisation | einzelne |
 | **Gefahrstoffe** (CSA-Träger) | rund **18 Stunden** | Ausbildung der Stadt | 12, die Gefahrstoffgruppe unter Hana Tanaka |

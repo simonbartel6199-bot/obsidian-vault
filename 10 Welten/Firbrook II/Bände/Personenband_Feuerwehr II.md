@@ -29,9 +29,9 @@ Dieser Band führt alle benannten Mitglieder der Freiwilligen Feuerwehr der Stad
 
 | Standort | harter Kern | erweiterter Kern | loser Kern | gesamt |
 |---|---|---|---|---|
-| Hauptwache | 39 | 36 | 23 | 98 |
+| Hauptwache | 40 | 36 | 23 | 99 |
 | Wache Nordwest | 7 | 7 | 4 | 18 |
-| **Summe** | **46** | **43** | **27** | **116** |
+| **Summe** | **47** | **43** | **27** | **117** |
 
 ## Sonderfahrzeuge
 
@@ -39,17 +39,17 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 | Fahrzeug | Wer | Zahl |
 |---|---|---|
-| **Drehleiter** (Maschinist Drehleiter) | Linus Haddad · Henrik Jacobsen · Ilan Cohen · Pilar Ortega · Adrian Kern · Piotr Nowak · Lucien Gauthier | 7 |
-| **Wechsellader und Wechsellader mit Kran** (Führerschein CE) | Mateo Gallagher · Ivar Holm · Miriam Katz · Leilani Kahale · Bjarne Iversen · Tiago Gomes · Ines Tavares | 7 |
-| **Ladekran** des Wechselladers mit Kran | Ivar Holm · Leilani Kahale · Adrian Kern | 3 |
+| **Drehleiter** (Maschinist Drehleiter) | Linus Haddad · Henrik Jacobsen · Simon Bartel · Ilan Cohen · Pilar Ortega · Adrian Kern · Piotr Nowak · Lucien Gauthier | 8 |
+| **Wechsellader und Wechsellader mit Kran** (Führerschein CE) | Mateo Gallagher · Simon Bartel · Ivar Holm · Miriam Katz · Leilani Kahale · Bjarne Iversen · Tiago Gomes · Ines Tavares | 8 |
+| **Ladekran** des Wechselladers mit Kran | Simon Bartel · Ivar Holm · Leilani Kahale · Adrian Kern | 4 |
 | **Drohne** im ELW 1 (Drohnenpilot) | Bao Tran · Clémence Fournier · Takumi Suzuki · Yusuf Aydın · Mila Horvat · Ellie Thornton | 6 |
-| **Gerätewagen Boot** (Bootsführer) | Tomás Herrera · Svea Johansson-Berg · Rangi Tamihana · Anna-Lena Hoffmann-Busch · Ömer Asaf Kılıç · Liv Paulsen-Wiese | 6 |
+| **Gerätewagen Boot** (Bootsführer) | Tomás Herrera · Simon Bartel · Svea Johansson-Berg · Rangi Tamihana · Anna-Lena Hoffmann-Busch · Ömer Asaf Kılıç · Liv Paulsen-Wiese | 7 |
 
 ---
 
 ## 1 · Wehrleitung und Führungsdienste
 
-**Führung der Wehr:** Wehrleitung und Stellvertretung, **fünf** Zugführerinnen und Zugführer im Wochenwechsel des C-Dienstes, an der Hauptwache **neun** Gruppenführerinnen und Gruppenführer, an der Wache Nordwest die Wachleitung mit Stellvertretung und **vier** Gruppenführer. Die Gruppenführer stehen bei ihrem Kern (Kapitel 2 und 5). Der A-Dienst gehört nicht zu den Aktiven der Wehr und steht hier getrennt.
+**Führung der Wehr:** Wehrleitung und Stellvertretung, **fünf** Zugführerinnen und Zugführer im Wochenwechsel des C-Dienstes, an der Hauptwache **zehn** Gruppenführerinnen und Gruppenführer, an der Wache Nordwest die Wachleitung mit Stellvertretung und **vier** Gruppenführer. Die Gruppenführer stehen bei ihrem Kern (Kapitel 2 und 5). Der A-Dienst gehört nicht zu den Aktiven der Wehr und steht hier getrennt.
 
 ### A-Dienst (nicht Mitglied der Wehr)
 
@@ -84,7 +84,7 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 
 ## 2 · Hauptwache · Harter Kern
 
-**Zum harten Kern der Hauptwache gehören 39 Personen:** die sieben aus Kapitel 1 (Wehrleitung und Zugführer) und die 32 hier, darunter die neun Gruppenführerinnen und Gruppenführer und die beiden Gerätewarte. Stufe 1 haben 24 der 39.
+**Zum harten Kern der Hauptwache gehören 40 Personen:** die sieben aus Kapitel 1 (Wehrleitung und Zugführer) und die 33 hier, darunter die zehn Gruppenführerinnen und Gruppenführer und die beiden Gerätewarte. Stufe 1 haben 25 der 40.
 
 ### Gruppenführerinnen und Gruppenführer
 
@@ -103,6 +103,8 @@ Drehleiter, Wechsellader und Boot fahren nur, wer dafür eigens ausgebildet ist.
 **Hana Tanaka (30), Gruppenführerin. Seit 2014 dabei, 12 Jahre, mit 18, weil ihr Vater schon dabei war, Stufe 1, AL·EX 019; Brandmeisterin, Gefahrstoffe, Leiterin der Gefahrstoffgruppe.** Mittelgroß und zierlich, schmales Gesicht mit runder Brille, glattes schwarzes Haar mit geradem Pony, das sie im Einsatz unter eine Mütze steckt. Chemielaborantin im Wasserlabor der Stadtwerke, verheiratet, wohnt in Kirchacker. Riecht am Rauch und sagt, was brennt — meistens stimmt es. Expertin der Wehr für Chemie und Wasser; leitet im Jahreslauf die Übungen zu Gefahrstoffen und Hochwasser.
 
 **Henrik Jacobsen (27), Gruppenführer. Seit 2011 dabei, 15 Jahre, Stufe 1, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Vorbeugender Brandschutz.** Mittelgroß und sehnig, offenes Gesicht mit hellen Augen, blonde Locken und ein kurzer, etwas rötlicher Bart. Zimmerer bei einem Betrieb in Kirchacker, lebt mit seiner Partnerin in Kirchacker. Pfeift bei der Arbeit, auch unter Atemschutz, wo es nur er selbst hört.
+
+**Simon Bartel (27), Gruppenführer. Seit 2009 dabei, 17 Jahre, mit zehn in die Jugendfeuerwehr und 2016 mit 17 zu den Aktiven, Stufe 1, AL·EX 015; Brandmeister, Maschinist, Motorkettensäge, Drehleiter, Wechsellader, Ladekran, Bootsführer.** Alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]].
 
 **Lucía Navarro (33), Gruppenführerin. Seit 2013 dabei, 13 Jahre, mit 20 zum Studium hergezogen, Stufe 1, AL·EX 019; Brandmeisterin, Motorkettensäge.** Groß und sportlich, ovales Gesicht mit Sommersprossen, dunkle Haare schulterlang, meist zu einem tiefen Zopf gebunden. Grundschullehrerin in Kirchacker, verheiratet, zwei Kinder, wohnt in Kirchacker. Macht die Brandschutzerziehung in Schulen und Kindergärten und redet bei Übungen manchmal versehentlich im selben Ton mit Erwachsenen.
 

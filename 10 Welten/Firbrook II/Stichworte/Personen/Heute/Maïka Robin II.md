@@ -10,7 +10,7 @@ organisation: ["[[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]]
 rolle: "Lehrerin an der Grundschule Fischerwiek; Altwiek"
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Maïka Robin
@@ -23,6 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - wohnt in einem der Fischerhäuser an der Netzgasse und hält den Kindergottesdienst der Freien evangelischen Gemeinde und erzählt die Geschichten, mit einer eigenen Stimme für jede Figur
 - Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf
+- ([[Buch_der_Menschen_Firbrook II#Altwiek|Buch der Menschen]]) gehörte zu den Kindern, die ihn damals in die weiße Kirche mitnahmen
+- Sie unterrichtet an der Grundschule Fischerwiek und hält den Kindergottesdienst
+- Braucht sie für eine Geschichte einen Esel, einen Drachen oder einen störrischen Propheten, spielt Simon ihn mit unbewegter Miene
+- Mit ihr kann er über Glauben reden, ohne dass es feierlich wird
 
 ## Verbunden mit
 - [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Netzgasse II|Netzgasse]]
@@ -30,3 +34,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]
 - [[Viertelband_Fischerwiek II#13 · Menschen|Viertelband_Fischerwiek › 13 · Menschen]]
+- [[Vollprofil_Simon_Bartel II#VII · Freunde|Vollprofil_Simon_Bartel › VII · Freunde]]

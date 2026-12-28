@@ -594,11 +594,15 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Ylvie Delmas (12), Schülerin an der MacCorquodale-Realschule** — klettert jeden Nachmittag auf dem Fischerboot ihres Vaters, obwohl sie dafür eigentlich zu groß ist. Lässt bei Kalle Weir ihr Rad reparieren und bezahlt in Zimtschnecken.
 
+**Vanessa Bartel (46), Straßenbahnfahrerin** — fährt bei den Verkehrsbetrieben und ist im Führerstand die Ruhe selbst; auf dem Weg zum Dienst läuft Thrash Metal. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht. Wohnt mit ihrem Mann Frédéric in einem kleinen hellblauen Haus mit einem Apfelbaum im Vorgarten. Mutter von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+
+**Frédéric Bartel (48), Briefträger** — bringt die Post mit dem Rad durch die Fischerwiek und wäre mittags längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt auch mal die Einkäufe mit hinein; seine eigene Post lässt er tagelang ungeöffnet liegen. Vater von Simon Bartel, und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße.
+
 *Kleine Geschäfte ohne eigene Personen: Werkstätten und Ateliers in den Nebenhäusern, die Spielplätze und die beiden Kitas.*
 
 #### Leise Verbindungen
 
-Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem seine Tochter klettert. Gerlach wohnt bei Behrens und bringt ihm die Uhren der Stadtwerke. McArthur schläft in der Veranda, die Delmas gebaut hat. Vasseur bringt die Kita-Kinder zu Coates an den Webstuhl. Sund läuft jeden Morgen um sechs an Behrens’ Fenster vorbei; nach ihm, sagt Behrens, könne man die Uhren stellen, nach dem Turm nicht. Ylvie Delmas zahlt bei Weir in Zimtschnecken von Andersen.
+Delmas hat seine Muster bei Hinrichsen abgezeichnet und das Boot gebaut, auf dem seine Tochter klettert. Gerlach wohnt bei Behrens und bringt ihm die Uhren der Stadtwerke. McArthur schläft in der Veranda, die Delmas gebaut hat. Vasseur bringt die Kita-Kinder zu Coates an den Webstuhl. Sund läuft jeden Morgen um sechs an Behrens’ Fenster vorbei; nach ihm, sagt Behrens, könne man die Uhren stellen, nach dem Turm nicht. Ylvie Delmas zahlt bei Weir in Zimtschnecken von Andersen. Frédéric Bartel bringt ihnen allen die Post, und wer mit der Straßenbahn in die Stadt fährt, sitzt manchmal bei seiner Frau im Wagen.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.2.*
 
@@ -708,7 +712,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 ---
 
-**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, dreizehn in der Bunten Reihe mit dem Erzieher der Gemeindekita und Élodie Thibodeau: 57; 28 Frauen und 29 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel: 59; 29 Frauen und 30 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
 
 ## Im Wald an der Passstraße West
 
@@ -989,7 +993,7 @@ Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schl
 
 **Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation** — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht.
 
-**Glenn Heathcote (52), Bezirksschornsteinfeger** — kehrt die Kamine von Klosterbrunn, in fast jedem Haus einen Holz- oder Kachelofen, und klettert dafür über mehr Steinplattendächer als jeder andere in der Stadt. Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech.
+**Glenn Heathcote (52), Bezirksschornsteinfeger** — führt Heathcote Schornsteinfeger am Aubry-Ring in Kirchacker und ist Fachberater der Feuerwehr. Kehrt selbst die Kamine von Klosterbrunn, in fast jedem Haus einen Holz- oder Kachelofen, und klettert dafür über mehr Steinplattendächer als jeder andere in der Stadt. Bringt zum Neujahr jedem Haus ein kleines Kleeblatt aus Blech.
 
 **Darren Oldroyd (49), Sachbearbeiter in der Stadtverwaltung** — geht jeden Morgen zu Fuß zur Ategnatastraße und kommt abends über den Friedhof zurück, „weil es dort am ruhigsten ist“. Hat im Garten einen Teich angelegt, in dem mehr Frösche sitzen als bei allen Nachbarn zusammen.
 
@@ -1487,9 +1491,11 @@ Gebhardt hütet die Pläne, Mackenzie die Laternen, Witt die Klappläden, Eckel 
 
 **Eoghan Morin (44), Betriebshelfer der Genossenschaft der Höfe** — Landwirtschaftsmeister; hat den Hof seiner Eltern verpachtet, weil er lieber auf vielen Höfen arbeitet. Kann jede Kuh im Tal mit Namen rufen und macht im Winter die Klauenpflege.
 
+**Simon Bartel (27), Schornsteinfegermeister** — kehrt die Schornsteine von Kirchacker und wohnt mit seiner Husky-Hündin Gojira in einem kleinen Holzhaus außerhalb des Aubry-Rings; alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]].
+
 #### Leise Verbindungen
 
-Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den Ziegen, und Fiadh hilft ihr. Fährlich hält die Holzhäuser zusammen, Feddersen die Räder, Conti die Straßenbahnen, Arndt die Straßen frei. Douglas fährt zu den Familien.
+Die Patersons halten das Vieh, Ouellet zieht mit den Schafen, Robertson mit den Ziegen, und Fiadh hilft ihr. Fährlich hält die Holzhäuser zusammen, Feddersen die Räder, Conti die Straßenbahnen, Arndt die Straßen frei. Bartel kehrt ihnen allen die Schornsteine. Douglas fährt zu den Familien.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Kirchacker, Abschnitt 2.4.*
 
@@ -1529,7 +1535,7 @@ Carlisle sagt an, Bianchi plant, Trainer holt die Jugend auf den Nebenplatz, und
 
 ---
 
-**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Texier, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen neunzehn, am Stadion mit dem Stadionsprecher zwölf: 68. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
+**Verteilung Kirchacker.** Zehn Benannte am Eannaplatz, fünfzehn am Aubry-Ring mit Gérald und Isabel Texier, im Fachwerkviertel mit dem Bürgermeister a. D. zwölf, an den Holzhäusern und Höfen mit Simon Bartel zwanzig, am Stadion mit dem Stadionsprecher zwölf: 69. Alter von 9 bis 89, Median rund 46. **Scherznamen** je einer in jedem Teilgebiet: Nick Olaus, Armin Gips, Claude Eckel, Sergej Fährlich, Jeff Trainer. **Verwandtschaft:** Steven und Ella Mackenzie, Stuart und Kerr Paterson, Eryn und Fiadh Douglas, Valérie Côté und Hélène Tétreault.
 
 ## Motorsport
 

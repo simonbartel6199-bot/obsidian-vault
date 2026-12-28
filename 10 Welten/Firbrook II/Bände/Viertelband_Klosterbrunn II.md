@@ -605,7 +605,7 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | Krankenhaus und Mönchsufer | Darach Feldmann (30), Pflegefachmann in der Inneren |
 | Cottages | Mildred Redfern (77), Bewohnerin |
 | Cottages | Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation |
-| Cottages | Glenn Heathcote (52), Bezirksschornsteinfeger |
+| Cottages | Glenn Heathcote (52), Bezirksschornsteinfeger, Heathcote Schornsteinfeger in Kirchacker |
 | Cottages | Darren Oldroyd (49), Sachbearbeiter in der Stadtverwaltung |
 | Cottages | Vicky Oldroyd (47), Erzieherin in der Kita im Norden |
 | Cottages | Kai Mauer (44), Trockenmauerbauer |

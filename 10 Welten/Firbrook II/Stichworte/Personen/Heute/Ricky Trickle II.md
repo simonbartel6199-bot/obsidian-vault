@@ -11,7 +11,7 @@ rolle: "Kfz-Mechatronikerin; Main Street; 87; Fahrer; Fahrerin, Startnummer 87"
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 team: ["Firglen Racing"]
-quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport"]
+quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Starterfelder", "Vereinsbuch_Motorsport", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Ricky Trickle
@@ -31,6 +31,9 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt nach jedem Training mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und wischt es erst weg, wenn es stimmt
 - Verliert ungern gegen Cariad Leone und jubelt trotzdem bei jedem ihrer Siege am lautesten
 - Will einmal eine ganze Saison ohne Kratzer am „Tomcat“ schaffen
+- ([[Buch_der_Menschen_Doerfer II#Main Street|Buch der Menschen der Dörfer]]) fährt bei Firglen Racing die Startnummer 87
+- Nach jedem Training schreibt sie mit Kreide ans Werkstatttor, in welcher Kurve sie noch Zeit verliert, und Simon malt etwas daneben, das ihr nicht weiterhilft
+- Sie sagt ihm ohne Umweg, wenn er sich vor etwas drückt, und er nimmt es ihr nicht übel
 
 ## Verbunden mit
 - [[Candlewick II|Candlewick]] · [[Morcant Griffin II|Morcant Griffin]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]] · [[Cariad Leone II|Cariad Leone]]
@@ -41,3 +44,4 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Starterfelder II#Kapitel 3 · Tourenwagen|Starterfelder › Kapitel 3 · Tourenwagen]]
 - [[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch_Motorsport › 3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch_Motorsport › 3.2 · Firglen Racing, Candlewick]]
+- [[Vollprofil_Simon_Bartel II#VII · Freunde|Vollprofil_Simon_Bartel › VII · Freunde]]

@@ -16,6 +16,7 @@ An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugniss
 ## Stichworte
 - An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugnissen aus dem Tal, Lebensmittel und Handwerk; dazu der Adventszirkus · Festwiese, Kirchacker · Höfe von Kirchacker und der Unterstadt; Zirkus von außerhalb · *beweglich* · für alle
 - Am Eannaplatz hat der Bäcker Schnee auf die Scheiben gemalt, der Blumenladen stellt Kränze vor die Tür, und hinten auf der Festwiese leuchten der Adventsmarkt und das Zelt des Zirkus; der Reiter auf dem Monument trägt bei Schnee seine weiße Mütze.
+- Läuft irgendwo ein ganz normales Lied, im Supermarkt oder auf dem Adventsmarkt, spielen seine Füße den Takt dazu mit zwei Bassdrums.
 
 ## Verbunden mit
 - [[Leif Ketelsen II|Leif Ketelsen]] · [[Morag Hamilton II|Morag Hamilton]] · [[Hugues Dion II|Hugues Dion]] · [[Lorcan Brassard II|Lorcan Brassard]] · [[Benoît MacRae II|Benoît MacRae]] · [[Alistair Cameron II|Alistair Cameron]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Gero Witt II|Gero Witt]] · [[Karine Ouellet II|Karine Ouellet]] · [[Sergej Fährlich II|Sergej Fährlich]] · [[Delyth Robertson II|Delyth Robertson]] · [[Màiri Charron II|Màiri Charron]] · [[Gaël Dumont II|Gaël Dumont]] · [[Oonagh Bérubé II|Oonagh Bérubé]] · [[Padraig Lemay II|Padraig Lemay]] · [[Gráinne Turcotte II|Gráinne Turcotte]] · [[Iolo Asselin II|Iolo Asselin]] · [[Lisette Bouvier II|Lisette Bouvier]] · [[Annaig Le Floch II|Annaig Le Floch]] · [[Adventszirkus II|Adventszirkus]] · [[Kirchacker II|Kirchacker]] · [[Unterstadt II|Unterstadt]] · [[Eannaplatz II|Eannaplatz]]
@@ -44,3 +45,5 @@ An den Adventswochenenden, Sa und So 11–20 Uhr — Adventsmarkt mit Erzeugniss
   - [[Themenband_Weihnachten_und_Advent II#13 · Wer trägt und bezahlt|Themenband_Weihnachten_und_Advent › 13 · Wer trägt und bezahlt]]
 - [[Viertelband_Kirchacker II|Viertelband_Kirchacker]]
   - [[Viertelband_Kirchacker II#Im Advent|Viertelband_Kirchacker › Im Advent]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#XV · Eigenheiten auf einen Blick|Vollprofil_Simon_Bartel › XV · Eigenheiten auf einen Blick]]

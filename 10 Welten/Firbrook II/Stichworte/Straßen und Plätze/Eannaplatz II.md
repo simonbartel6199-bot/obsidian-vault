@@ -76,3 +76,7 @@ der Platz vor der Feldkirche
   - [[Themenband_Wirtschaft_und_Handel II#7 · Kirchacker|Themenband_Wirtschaft_und_Handel › 7 · Kirchacker]]
 - [[Viertelband_Unterstadt II|Viertelband_Unterstadt]]
   - [[Viertelband_Unterstadt II#Nach Kirchacker: über die Senovirastraße|Viertelband_Unterstadt › Nach Kirchacker: über die Senovirastraße]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil_Simon_Bartel › IV · Beruf]]
+  - [[Vollprofil_Simon_Bartel II#XI · Essen und Ernährung|Vollprofil_Simon_Bartel › XI · Essen und Ernährung]]
+  - [[Vollprofil_Simon_Bartel II#XIV · Typischer Alltag|Vollprofil_Simon_Bartel › XIV · Typischer Alltag]]

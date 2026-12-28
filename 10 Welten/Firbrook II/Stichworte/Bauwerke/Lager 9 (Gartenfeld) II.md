@@ -44,3 +44,5 @@ Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter B
   - [[Buch_der_kleinen_Vereine II#Lager 9|Buch_der_kleinen_Vereine › Lager 9]]
 - [[Viertelband_Gartenfeld II|Viertelband_Gartenfeld]]
   - [[Viertelband_Gartenfeld II#Am Kanal|Viertelband_Gartenfeld › Am Kanal]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]

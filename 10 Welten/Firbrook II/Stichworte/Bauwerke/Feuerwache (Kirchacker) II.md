@@ -58,3 +58,5 @@ Nordflügel und Schlauchturm um 1885, Haupthaus mit Uhrenturm um 1904, Südflüg
   - [[Viertelband_Kirchacker II#Der Schlauchturm|Viertelband_Kirchacker › Der Schlauchturm]]
   - [[Viertelband_Kirchacker II#7 · Infrastruktur und Versorgung|Viertelband_Kirchacker › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Kirchacker II#Adressen|Viertelband_Kirchacker › Adressen]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil_Simon_Bartel › IV · Beruf]]

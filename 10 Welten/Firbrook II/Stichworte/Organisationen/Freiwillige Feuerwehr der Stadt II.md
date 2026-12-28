@@ -20,7 +20,7 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 - Drehleiter, Rüstwagen mit Kran, Wechselladersystem mit elf Abrollbehältern und Boot
 - Hauptwache in Kirchacker am Aubry-Ring
 - Wache Nordwest an der Südseite des Aubry-Rings
-- rund 116 Aktive (Hauptwache 98, Wache Nordwest 18)
+- rund 117 Aktive (Hauptwache 99, Wache Nordwest 18)
 - Jugendfeuerwehr mit 25 Jugendlichen, Kinderfeuerwehr mit 15 Kindern und Ehrenabteilung mit rund 30 Mitgliedern
 - Wehrleiterin Ivy Cormier, Stellvertreter Rhys Okafor
 - „Florian Firbrook“
@@ -28,12 +28,13 @@ Rein ehrenamtliche Freiwillige Feuerwehr mit zwei Wachen, ohne Hauptamtliche; Tr
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook II|Stadtverwaltung Firbrook]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Kirchacker II|Kirchacker]] · [[Klosterbrunn II|Klosterbrunn]] · [[Ivy Cormier II|Ivy Cormier]] · [[Rhys Okafor II|Rhys Okafor]] · [[Aubry-Ring II|Aubry-Ring]] · [[Wache Nordwest (Klosterbrunn) II|Wache Nordwest (Klosterbrunn)]] · [[Glühweinstand der Feuerwehr II|Glühweinstand der Feuerwehr]] · [[Martinsfeuer und Martinsumzug II|Martinsfeuer und Martinsumzug]] · [[Tag der offenen Tür der Feuerwehr II|Tag der offenen Tür der Feuerwehr]]
 
-## Personen (127)
+## Personen (128)
 - [[Merle Ahlers II|Merle Ahlers]] (40) · Hauptfeuerwehrfrau
 - [[Selma Aksoy II|Selma Aksoy]] (34) · seit 2017, AL·EX 015, Hauptfeuerwehrfrau, Truppführerin, Motorkettensäge
 - [[Dominik Arsenault II|Dominik Arsenault]] (35) · Löschmeister
 - [[Imogen Ashworth-Clarke II|Imogen Ashworth-Clarke]] (37) · Hauptfeuerwehrfrau
 - [[Yusuf Aydın II|Yusuf Aydın]] (24) · Hauptfeuerwehrmann
+- [[Simon Bartel II|Simon Bartel]] (27) · Brandmeister
 - [[Arlo Bennett II|Arlo Bennett]] (25) · seit 2022, AL·EX 015, Oberfeuerwehrmann, Truppmann 2
 - [[Maëlle Le Bihan II|Maëlle Le Bihan]] (26) · Brandmeisterin
 - [[Ylva Brennan II|Ylva Brennan]] (41) · Oberbrandmeisterin

@@ -113,6 +113,7 @@ dokumentart: kanon
 | **Teamchef** | Morcant Griffin (54) |
 | **Fahrer** | Ricky Trickle (29), Cariad Leone (22) |
 | **Renningenieur #87** | Cole Bobby (30) |
+| **Renningenieur #11** | Simon Bartel (27) |
 
 **Morcant Griffin (54), Teamchef** — Karosseriebauermeister mit eigener Werkstatt in Candlewick; fuhr bis 2009 selbst Tourenwagen im Club und gründete danach das Team mit dem Geld aus dem Verkauf seines letzten Rennwagens. Richtet jede Delle am Wagen noch in der Nacht nach dem Rennen. Will einmal mit dem Team ein Rennen der großen Serien am Ring fahren.
 
@@ -121,6 +122,8 @@ dokumentart: kanon
 **Cole Bobby (30), Renningenieur der Startnummer 87** — betreut den Audi „Tomcat“, stimmt den Wagen ab und wertet die Telemetrie aus.
 
 **Cariad Leone (22), Fahrerin, Startnummer 11** — Physiotherapeutin in der Kuranlage, gerade fertig mit der Ausbildung, aus Candlewick; kam aus der Kartjugend des Clubs und fährt ihre zweite Saison im Team. Behandelt nach dem Rennen schon die Nacken der halben Boxengasse und hält die Startaufstellung jedes Rennens in einem kleinen Heft fest. Will die Serie gewinnen, bevor Morcant Griffin aufhört.
+
+**Simon Bartel (27), Renningenieur der Startnummer 11** — Schornsteinfegermeister aus Kirchacker; betreut den Audi von Cariad Leone seit der Saison 2025 und kam über den Simulator und zwei Winter mit Kursen in Datenauswertung und Fahrwerkstechnik ins Team. Alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]].
 
 ### 3.3 · Wallace Racing, Kilbrannan
 

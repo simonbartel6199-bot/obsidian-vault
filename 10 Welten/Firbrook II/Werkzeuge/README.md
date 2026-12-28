@@ -6,8 +6,9 @@ dokumentart: arbeit
 **Firbrook II** (Simon, 27.12.2026): Kopie der Werkzeuge von Firbrook für die Welt ohne die Hauptfiguren. Unterschiede:
 Kennungen mit `F2-`; jede Notiz der Welt heißt „<Name> II.md“, damit Obsidian-Links nicht nach Firbrook springen.
 `ii_namen.py ent` nimmt den Zusatz vor einem Lauf weg, `ii_namen.py an` setzt ihn danach wieder; `alle_notizen.sh` und
-`pflege.py` tun das selbst. Hauptfiguren (`weltdb.SIEBEN`) gibt es noch keine; persönliche Kalender und Beziehungsnetz
-laufen erst mit ihnen. Berichte heißen „00 Inbox/… Firbrook II.md“; die Action ist `weltdatenbank-firbrook-ii.yml`.
+`pflege.py` tun das selbst. Hauptfiguren stehen in `weltdb.SIEBEN` und `szene.SIEBEN`; die erste ist
+Simon Bartel (28.12.2026), jede neue kommt an beiden Stellen dazu. Die Grafiken `persoenliche_kalender.py` und
+`beziehungsnetz.py` enthalten noch die Daten der alten Figuren und bleiben aus, bis sie umgestellt sind. Berichte heißen „00 Inbox/… Firbrook II.md“; die Action ist `weltdatenbank-firbrook-ii.yml`.
 
 Skripte, mit denen Stichwortnotizen aus den Bänden erzeugt und nachgepflegt werden. Die Bände in `../Bände/` bleiben maßgeblich; die Dokumente in `../Erzählgrundlagen/` (alles, was beim Erzählen in jeder Szene gebraucht wird) werden wie die Bände mitgelesen; die Skripte lesen nur.
 

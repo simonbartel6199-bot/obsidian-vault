@@ -111,6 +111,11 @@ dokumentart: kanon
 | Maëlle Le Bihan ↔ Steven Mackenzie | Elektriker bei den Stadtwerken |
 | Lucía Navarro ↔ Ilka Vaughan | Lehrerinnen an der Grundschule Kirchacker; Navarro macht dort die Brandschutzerziehung |
 | Aoife Murphy → Meera Nair | Zahnmedizinische Fachangestellte in der Zahnarztpraxis im Versorgungszentrum |
+| Simon Bartel ↔ Henrik Jacobsen | Freunde seit der Jugendfeuerwehr und beide Gruppenführer an der Hauptwache; tagsüber treffen sich Schornsteinfeger und Zimmerer auf den Dächern des Viertels |
+| Simon Bartel ↔ Rangi Tamihana | kennen sich aus der Wehr; Tamihana fährt wie Simons Mutter Straßenbahn |
+| Simon Bartel → Cédric Gagné | kauft bei ihm das Lamm für den Grill |
+| Simon Bartel → Rhian Llewellyn | gab in ihrem Dorfladen den Lottoschein ab, der ihm 77.777 Euro brachte |
+| Simon Bartel → Alistair Cameron | sitzt nach dem Übungsabend an seinem großen Tisch und trinkt Spezi |
 
 ---
 
@@ -130,6 +135,13 @@ dokumentart: kanon
 | Zuri Diallo → Arran Klee | Erzieherin in der Kita Bjarnasonweg, die Klee leitet |
 | Zuri Diallo ↔ Estrella Jarvis | Erzieherinnen in derselben Kita; Jarvis malt mit den Kindern die Fahrzeuge der Wehr |
 | Mateo Gallagher ↔ Patrick Gallagher | Sohn und Vater; Patrick ist in der Ehrenabteilung der Wehr |
+| Simon Bartel → Glenn Heathcote | Schornsteinfeger in seinem Betrieb am Aubry-Ring; Heathcote ist auch Fachberater der Feuerwehr (Klosterbrunn) |
+| Simon Bartel ↔ Vanessa Bartel | Sohn und Mutter (Fischerwiek) |
+| Simon Bartel ↔ Frédéric Bartel | Sohn und Vater (Fischerwiek) |
+| Simon Bartel ↔ Maïka Robin | Freunde seit der Kindheit in der weißen Kirche; er spielt im Kindergottesdienst Esel, Drachen und störrische Propheten (Fischerwiek) |
+| Simon Bartel ↔ Cariad Leone | ihr Renningenieur bei Firglen Racing (Candlewick) |
+| Simon Bartel ↔ Ricky Trickle | Freunde aus dem Rennteam; er malt ihr etwas neben die Kreideschrift am Werkstatttor (Candlewick) |
+| Simon Bartel ↔ Cole Bobby | Renningenieure im selben Team; streiten über Zehntelsekunden und teilen danach den letzten Kaffee (Candlewick) |
 
 ### Bei den Stadtwerken
 
@@ -190,7 +202,7 @@ Pascale Robichaud, Lukas Wiśniewski, Lina Thiel, Hedwig MacKay, Valérie Côté
 
 ### Die Hauptwache
 
-Ivy Cormier, Mateo Gallagher, Miriam Katz, Lucía Navarro, Zuri Diallo, Alistair Cameron, Hedwig MacKay und Ilka Vaughan. Einundzwanzig Aktive der Freiwilligen Feuerwehr wohnen in Kirchacker, darunter die Wehrleiterin; außer den Genannten Rhys Okafor, Aoife Murphy, Freya Nilsson, Maëlle Le Bihan, Hana Tanaka, Henrik Jacobsen, Ilan Cohen, Svea Johansson-Berg, Nikolai Orlow, Ngaio Parata, Jarek Kowalczyk, Pilar Ortega, Giulia Rossi, Yusuf Aydın, Rangi Tamihana und Iker Domínguez. Cormier leitet die Disposition im Bauhof, fünf Minuten von der Wache. Gallagher fährt Bus mit geteilten Schichten und ist mittags oft der Erste an der Wache; Katz fährt im selben Depot. Dienstags nach dem Übungsabend steht bei Cameron der große Tisch frei. MacKay zählt von der Bank am Eannaplatz die Fahrzeuge, wenn die Hauptwache ausrückt. Vaughan geht mit jeder Klasse einmal zur Wache, und Navarro macht an derselben Schule die Brandschutzerziehung. In der Kita Bjarnasonweg, in der Diallo arbeitet, malen die Kinder die Fahrzeuge der Wehr; die Bilder hängen im Gerätehaus.
+Ivy Cormier, Mateo Gallagher, Miriam Katz, Lucía Navarro, Zuri Diallo, Alistair Cameron, Hedwig MacKay und Ilka Vaughan. Zweiundzwanzig Aktive der Freiwilligen Feuerwehr wohnen in Kirchacker, darunter die Wehrleiterin; außer den Genannten Rhys Okafor, Aoife Murphy, Freya Nilsson, Maëlle Le Bihan, Hana Tanaka, Henrik Jacobsen, Simon Bartel, Ilan Cohen, Svea Johansson-Berg, Nikolai Orlow, Ngaio Parata, Jarek Kowalczyk, Pilar Ortega, Giulia Rossi, Yusuf Aydın, Rangi Tamihana und Iker Domínguez. Cormier leitet die Disposition im Bauhof, fünf Minuten von der Wache. Gallagher fährt Bus mit geteilten Schichten und ist mittags oft der Erste an der Wache; Katz fährt im selben Depot. Dienstags nach dem Übungsabend steht bei Cameron der große Tisch frei. MacKay zählt von der Bank am Eannaplatz die Fahrzeuge, wenn die Hauptwache ausrückt. Vaughan geht mit jeder Klasse einmal zur Wache, und Navarro macht an derselben Schule die Brandschutzerziehung. In der Kita Bjarnasonweg, in der Diallo arbeitet, malen die Kinder die Fahrzeuge der Wehr; die Bilder hängen im Gerätehaus.
 
 ### Das Fachwerk und die Laternen
 

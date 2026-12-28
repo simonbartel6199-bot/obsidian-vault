@@ -43,3 +43,5 @@ der Weg hinaus zu den Ziegenweiden am Stadtrand
   - [[Themenband_Land_Alm_und_Forstwirtschaft II#12 · Fleisch, Wolle, Acker und Garten|Themenband_Land_Alm_und_Forstwirtschaft › 12 · Fleisch, Wolle, Acker und Garten]]
 - [[Themenband_Wirtschaft_und_Handel II|Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel II#7 · Kirchacker|Themenband_Wirtschaft_und_Handel › 7 · Kirchacker]]
+- [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
+  - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]

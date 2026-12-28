@@ -192,15 +192,15 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 | Feld | Angabe |
 |---|---|
-| **Arbeitsplätze** | rund **280**; die meisten in Versorgungszentrum, Pflegeheim und Stadion (in ihren Bänden) |
-| **Betriebe** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen und Fahrradwerkstatt mit rund 35 Beschäftigten; rund zehn Höfe mit rund 20, einer mit Hofladen |
+| **Arbeitsplätze** | rund **290**; die meisten in Versorgungszentrum, Pflegeheim und Stadion (in ihren Bänden) |
+| **Betriebe** | Bäckerei mit Café, Metzgerei, Dorfladen, Wirtshaus, Friseur, Blumenladen und Fahrradwerkstatt mit rund 35 Beschäftigten; Heathcote Schornsteinfeger mit 6; rund zehn Höfe mit rund 20, einer mit Hofladen |
 | **An Spieltagen** | das Stadion mit rund 60 Festen und rund 400 Aushilfen |
 | **Nachbarn** | gleich vor dem Viertel die Betriebshöfe und das Gewerbegebiet an der Isabeaustraße (Kapitel 8) |
 | **Einzelheiten und Adressen** | Viertelband Kirchacker, Kapitel 9 und 10 |
 
 **Am Eannaplatz.** Kirchacker kauft fast alles für die Woche am eigenen Platz, nur nicht im Supermarkt. In der **Bäckerei mit Café** backt Falko Burkhardt (47) Roggenbrot und im Advent Stollen; morgens sitzen die Älteren aus dem Pflegeheim im Café. Die **Metzgerei** von Cédric Gagné (45) verkauft Fleisch von den Höfen am Rand und an Spieltagen die Bratwürste für die Stände vor dem Stadion. Im **Dorfladen** führt Rhian Llewellyn (52) das breiteste Sortiment des Viertels mit Post, Zeitung und Lotto und bestellt, was fehlt, bis zum nächsten Tag. Im **Wirtshaus** zapft Alistair Cameron (58) das Bier der Klosterbrauerei; am Stammtisch sitzen die Feuerwehrleute nach der Übung. Der **Friseur** Laurie Atkinson (33) geht einmal in der Woche ins Pflegeheim, und im **Blumenladen am Kirchhof** verkauft Sinéad Farrell (43) an Allerseelen die Lichter für die Pestgräber.
 
-**Am Aubry-Ring.** Die **Apotheke** im Versorgungszentrum (Isabelle Bertrand, 50) versorgt die Praxen, das Pflegeheim und die halbe Stadt; Versorgungszentrum und Pflegeheim stehen im Themenband Gesundheitsversorgung.
+**Am Aubry-Ring.** Die **Apotheke** im Versorgungszentrum (Isabelle Bertrand, 50) versorgt die Praxen, das Pflegeheim und die halbe Stadt; Versorgungszentrum und Pflegeheim stehen im Themenband Gesundheitsversorgung. Wenige Häuser von der Hauptwache entfernt hat **Heathcote Schornsteinfeger** (Glenn Heathcote, 52) seinen Sitz; der Betrieb kehrt in der ganzen Stadt, und für jeden der sechs Stadtteile ist jemand fest zuständig.
 
 **Draußen.** Die **Fahrradwerkstatt** am Bjarnasonweg (Nils Feddersen, 41) baut im Winter Spikes auf; der **Hofladen am Gebhardtring** (Delyth Robertson, 36) verkauft Ziegenkäse von den Weiden an Muirnes Trift, Ziegenmilch, Eier und Obst von den Streuobstwiesen. In manchen Holzhäusern haben Zimmerleute und Schreiner ihre Werkstatt im Stall und pflegen die Holzhäuser des Viertels.
 
