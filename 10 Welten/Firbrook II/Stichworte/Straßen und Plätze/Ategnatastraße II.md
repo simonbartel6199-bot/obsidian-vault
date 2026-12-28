@@ -23,7 +23,7 @@ Grenze zur Unterstadt, vom Nordtor an Stadtverwaltung, Friedhof und Stadion vorb
 - Unterstadt: Name nach: Ategnata, der Gründerin, deren Dorf am Wall an dieser Straße lag
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Unterstadt II|Unterstadt]] · [[Bergrettungswache (Firbrook) II|Bergrettungswache (Firbrook)]] · [[Polizeiinspektion (Unterstadt) II|Polizeiinspektion (Unterstadt)]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge) II|Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Stadtverwaltung (Klosterbrunn) II|Stadtverwaltung (Klosterbrunn)]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Laternentag II|Laternentag]] · [[Tag der offenen Tür der Polizeiinspektion II|Tag der offenen Tür der Polizeiinspektion]] · [[Gabin Boudreau II|Gabin Boudreau]] · [[Linh Kenny II|Linh Kenny]] · [[Boudreau-Hofweg II|Boudreau-Hofweg]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Unterstadt II|Unterstadt]] · [[Bergrettungswache (Firbrook) II|Bergrettungswache (Firbrook)]] · [[Polizeiinspektion (Unterstadt) II|Polizeiinspektion (Unterstadt)]] · [[Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge) II|Seilbahn mit Tal-, Mittel- und Bergstation (Gebirge)]] · [[Stadtverwaltung (Klosterbrunn) II|Stadtverwaltung (Klosterbrunn)]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Laternentag II|Laternentag]] · [[Tag der offenen Tür der Polizeiinspektion II|Tag der offenen Tür der Polizeiinspektion]] · [[Linh Kenny II|Linh Kenny]] · [[Boudreau-Hofweg II|Boudreau-Hofweg]]
 
 ## Fundstellen
 - [[Viertelband_Klosterbrunn II|Viertelband_Klosterbrunn]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lichtertechniker
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Stadtwerke II|Stadtwerke]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Stadtwerke II|Stadtwerke]] · [[Aliza Le Meur II|Aliza Le Meur]] · [[Gwenaëlle McCarthy II|Gwenaëlle McCarthy]] · [[Lenny Gerlach II|Lenny Gerlach]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Die Lichter in der Stadt|Buch_der_Menschen_Firbrook › Die Lichter in der Stadt]]

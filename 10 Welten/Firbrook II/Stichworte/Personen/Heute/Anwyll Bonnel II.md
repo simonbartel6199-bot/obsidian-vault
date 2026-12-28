@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - war dreißig Jahre Maschinist an der Seilbahn und hat mit 55 umgeschult, weil er „Menschen statt Seile“ wollte; repariert nebenbei jeden Rollator, der wackelt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]]
+- [[Unterstadt II|Unterstadt]] · [[Yannick Arsenault II|Yannick Arsenault]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

@@ -10,6 +10,8 @@ organisation: []
 rolle: "Bezirksschornsteinfeger; Schornsteine und Feuerstätten; 11; Cottages"
 ort: ["[[Klosterbrunn II|Klosterbrunn]]"]
 ort_art: "Viertel"
+arbeit: ["Heathcote Schornsteinfeger"]
+fuehrt: ["Heathcote Schornsteinfeger"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Themenband_Weihnachten_und_Advent", "Viertelband_Klosterbrunn"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -31,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Maronen im Hof, für jedes Kind ein Glücksbringer
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Aubry-Ring II|Aubry-Ring]] · [[Kirchacker II|Kirchacker]] · [[Simon Bartel II|Simon Bartel]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Simon Bartel II|Simon Bartel]] · [[Aubry-Ring II|Aubry-Ring]] · [[Kirchacker II|Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

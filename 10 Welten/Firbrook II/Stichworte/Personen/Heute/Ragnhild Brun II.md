@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Neelville, Höfe)
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Ivar Brun II|Ivar Brun]]
+- [[Neelville II|Neelville]] · [[Ivar Brun II|Ivar Brun]] · [[Jonna Garnier II|Jonna Garnier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

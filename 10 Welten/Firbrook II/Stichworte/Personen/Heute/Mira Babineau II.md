@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt jeden Morgen die Kuchentafel und will ihre Abschlussarbeit über die Geschichte des Rings schreiben, weil sie ohnehin an jedem Rennwochenende dort ist
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Litumaraplatz II|Litumaraplatz]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Marcella Renault II|Marcella Renault]] · [[Litumaraplatz II|Litumaraplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Isobelgasse II|Isobelgasse]]
+- [[Neustadt II|Neustadt]] · [[Amélie Aubert II|Amélie Aubert]] · [[Gottfried Faber II|Gottfried Faber]] · [[Isobelgasse II|Isobelgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

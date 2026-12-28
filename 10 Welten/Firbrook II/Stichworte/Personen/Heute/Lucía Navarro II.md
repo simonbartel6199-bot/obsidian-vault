@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Macht die Brandschutzerziehung in Schulen und Kindergärten und redet bei Übungen manchmal versehentlich im selben Ton mit Erwachsenen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Ilka Vaughan II|Ilka Vaughan]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

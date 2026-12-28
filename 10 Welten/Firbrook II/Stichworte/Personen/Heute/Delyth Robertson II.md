@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegen, Ziegenkäse, Hofladen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Karine Ouellet II|Karine Ouellet]] · [[Gebhardtring II|Gebhardtring]] · [[Muirnes Trift II|Muirnes Trift]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Fiadh Douglas II|Fiadh Douglas]] · [[Gráinne Turcotte II|Gráinne Turcotte]] · [[Karine Ouellet II|Karine Ouellet]] · [[Gebhardtring II|Gebhardtring]] · [[Muirnes Trift II|Muirnes Trift]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

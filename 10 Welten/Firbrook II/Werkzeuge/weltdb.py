@@ -1013,7 +1013,7 @@ TYPWORT = re.compile(r"(?i)\b(Bäckerei|Backstube|Metzgerei|Konditorei|Confiseri
                      r"Manufaktur|Werkstatt|Schreinerei|Tischlerei|Schmiede|Glasbläserei|Töpferei|Goldschmiede|Uhrmacher\w*|Schneiderei|"
                      r"Schuhmacherei|Kerzenzieherei|Schnitzerei|Imbiss|Restaurant|Bistro|Stube|Käserei|Salon|Friseur\w*|Optiker|Sparkasse|"
                      r"Markt|Supermarkt|Fischhandel|Räucherei|Gärtnerei|Blumen\w*|Werft|Bootsbau\w*|Sägewerk|Mühle|Garage|Tankstelle|Hofladen|"
-                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering|Kita|Kindergarten|Zimmerei|Bauunternehmen|Getränkehandel|Baustoffe|Haustechnik|Druckerei)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
+                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering|Kita|Kindergarten|Zimmerei|Schornsteinfeger|Bauunternehmen|Getränkehandel|Baustoffe|Haustechnik|Druckerei)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
 BETRIEB_BAENDE = re.compile(r"^(Viertelband_|Ortsband_|Themenband_Wirtschaft|Themenband_Kultur|Themenband_Land|Themenband_Kitas|Buch_der_Menschen)")
 FUEHRT = re.compile(r"(?i)\b(Inhaber\w*|Wirt\b|Wirtin|Wirte|führt\w*|übernomm\w*|übernahm|kaufte|gekauft|Chef\w*|Besitzer\w*|gehört|Leiter\w*|leitet|\w*[Mm]eister\w*)\b")   # auch „Käsermeisterin“, „Bäckermeister“
 RUHE = re.compile(r"(?i)\bRuhetag(?:e)? (?:ist )?(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)|\b(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags)(?:nachmittags?)? (?:zu|geschlossen)\b")
@@ -1189,7 +1189,7 @@ def familie_lesen(aliase, bez, dinge):
             bez.append((a, k, b, quelle)); bez.append((b, k, a, quelle))
 
     zuordnung = re.compile(r"\b(" + REL_RX + r") (?:von|des|der) ((?:[A-ZÄÖÜ][\wäöüßéèçë'-]+)(?:(?:,| und) [A-ZÄÖÜ][\wäöüßéèçë'-]+)*(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)", re.I)
-    pron = re.compile(r"\b(?:sein|seine|seinem|seinen|seiner|ihr|ihre|ihrem|ihren|ihrer) (" + REL_RX + r") ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
+    pron = re.compile(r"\b(?:sein|seine|seinem|seinen|seiner|ihr|ihre|ihrem|ihren|ihrer) ((?i:" + REL_RX + r")) ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
     ehe = re.compile(r"\bverheiratet mit ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?(?:,[^*]*)?\*\*")
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
@@ -1210,6 +1210,10 @@ def familie_lesen(aliase, bez, dinge):
                 if c and c[0].strip() == "**Zuordnung**" and kopf_person and len(c) > 1:
                     for m in zuordnung.finditer(c[1]):
                         for b_ in gruppe(m[2], [nachname(kopf_person)]): merke(m[1], kopf_person, b_, q)
+                    continue
+                if c and c[0].strip() == "**Beziehungsstatus**" and eigner and len(c) > 1:   # Steckbrief im Vollprofil: „vergeben, Fanny Bouquet (28)“
+                    m = re.match(r"\s*(vergeben|verlobt|verheiratet),? (?:mit )?([^(,;]+?)\s*(?:\(|,|;|$)", c[1])
+                    if m: merke("ehemann" if m[1] == "verheiratet" else "partner", eigner, person(m[2]), q)
                     continue
                 if tab_kopf and tab_kopf[0].startswith("person") and len(c) >= 3:
                     a_ = person(c[0])
@@ -2516,6 +2520,7 @@ def profil_lesen(aliase, eig):
         for _, kap, k, text in [r for r in out if r[0] == p]:
             if k == "Was nie":
                 erst = re.sub(r"\([^)]*\)|„[^“]*“", "", text.split(".")[0])
+                erst = re.sub(r"(?: lehnt (?:sie|er) ab)?, so \w+, dass .*$", "", erst)   # „… lehnt sie ab, so freundlich, dass …“: nur die Sache zählt
                 for w in re.split(r",\s*|\s+und\s+", erst):
                     w = re.sub(r"\b(in keiner Form|im Kuchen|auch nicht.*)$", "", w.strip()).strip()
                     if w: eig.append((p, "nie", w))
@@ -3827,6 +3832,7 @@ BETRIEBSART = [
     ("Hotel", r"Hotel|Pension|Herberge"),
     ("Tankstelle", r"Tankstelle"),
     ("Bankett und Service", r"Bankett|Catering"),   # arbeitet auf Bestellung, ohne Öffnungszeit
+    ("Schornsteinfeger", r"Schornsteinfeger"),   # unterwegs von Haus zu Haus, ohne Öffnungszeit (28.12.2026)
     ("Kita", r"\bKita\b|Kindergarten"),   # Öffnungszeiten nennt der Themenband Kitas nicht (25.12.2026)
     ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage|Schreinerei|Zimmerei|Tischlerei|Molkerei|Autohaus|Bauunternehmen|Baustoffe|Haustechnik|Getränkehandel"),
     ("Laden in den Gassen", r"Goldschmiede|Uhrmacher|Schuhmacherei|Schneiderei|Töpferei|Glasbläserei|Schnitzerei|Kerzenzieherei|Manufaktur|Atelier|Galerie"),

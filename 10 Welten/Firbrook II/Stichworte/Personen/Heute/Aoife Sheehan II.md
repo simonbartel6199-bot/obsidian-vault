@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt; fährt mit dem alten Geländewagen von Hof zu Hof
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Claire Grube II|Claire Grube]] · [[Orla Brunel II|Orla Brunel]]
+- [[Unterstadt II|Unterstadt]] · [[Aideen Lambert II|Aideen Lambert]] · [[Claire Grube II|Claire Grube]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Ondine Roussel II|Ondine Roussel]] · [[Orla Brunel II|Orla Brunel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

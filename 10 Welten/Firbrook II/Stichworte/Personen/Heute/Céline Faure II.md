@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gemeindesekretärin; führt die Akten der Ortsgemeinde und die Sprechstunde der Stadt, weiß, welcher Hof welches Stück Wiese seit wann hat
 
 ## Verbunden mit
-- [[Neelville II|Neelville]]
+- [[Neelville II|Neelville]] · [[Henrik Brodersen II|Henrik Brodersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Anger|Buch_der_Menschen_Doerfer › Anger]]

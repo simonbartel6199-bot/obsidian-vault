@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Herluinstraße II|Herluinstraße]] · [[Firbrook HK II|Firbrook HK]]
+- [[Gartenfeld II|Gartenfeld]] · [[Seren Comeau II|Seren Comeau]] · [[Herluinstraße II|Herluinstraße]] · [[Firbrook HK II|Firbrook HK]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel|Buch_der_Menschen_Firbrook › Herluinstraße und Bahnhofsviertel]]

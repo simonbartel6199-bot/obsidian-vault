@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat auf dem Schulhof ein Vogelhaus in Form des Bahnhofs gebaut, mit Kuppel; die Spatzen streiten sich jeden Winter darum
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Clément Fontaine II|Clément Fontaine]] · [[Lindsay Gray II|Lindsay Gray]] · [[Mila Kowalski II|Mila Kowalski]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Clément Fontaine II|Clément Fontaine]] · [[Lindsay Gray II|Lindsay Gray]] · [[Mila Kowalski II|Mila Kowalski]] · [[Rupert Whelan II|Rupert Whelan]] · [[Saoirse Duffy II|Saoirse Duffy]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

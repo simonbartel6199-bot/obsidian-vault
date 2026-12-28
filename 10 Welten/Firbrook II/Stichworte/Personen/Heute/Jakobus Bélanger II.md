@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Adventssingen unter der Kuppel eingeführt, zu dem jedes Jahr mehr Leute kommen als in die Christmette
 
 ## Verbunden mit
-- 
+- [[Timothy Blackwood II|Timothy Blackwood]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube II#2 · Das Bistum und die Kathedrale|Themenband_Kirchen_und_Glaube › 2 · Das Bistum und die Kathedrale]]

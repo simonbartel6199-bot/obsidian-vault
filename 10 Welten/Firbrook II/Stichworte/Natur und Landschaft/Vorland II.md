@@ -24,7 +24,7 @@ Das Land vor der Engstelle, im Kartenblatt etwa zwischen x 1,5 und 21 km und von
 - Außerhalb des Kartenblatts: Nach Süden setzt sich das Vorland fort: Es wird flacher und offener, der Fluss breiter, und Weiden, Hecken und Höfe reichen bis zu den Nachbargemeinden.
 
 ## Verbunden mit
-- liegt in [[Tal II|Tal]] · [[Totenmatten (Tal) II|Totenmatten (Tal)]] · [[Caryl Patterson II|Caryl Patterson]] · [[Frederik Dumas II|Frederik Dumas]] · [[Loïc Buchanan II|Loïc Buchanan]]
+- liegt in [[Tal II|Tal]] · [[Totenmatten (Tal) II|Totenmatten (Tal)]] · [[Loïc Buchanan II|Loïc Buchanan]]
 - Landschaft: [[Firwater II|Firwater]] · [[Erlenau II|Erlenau]] · [[Ulfsholz II|Ulfsholz]] · [[Warmes Land II|Warmes Land]]
 - Schutz: [[Nationalpark II|Nationalpark]] · [[Naturschutzgebiete II|Naturschutzgebiete]] · [[Landschaftsschutzgebiet II|Landschaftsschutzgebiet]] · [[Natura 2000 II|Natura 2000]] · [[Biosphärenreservat II|Biosphärenreservat]]
 

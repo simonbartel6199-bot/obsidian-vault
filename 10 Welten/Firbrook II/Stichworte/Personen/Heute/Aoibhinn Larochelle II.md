@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt abends auf dem Balkon Geige, und die Ziegen kommen näher
 
 ## Verbunden mit
-- [[Edelweißalm (Gebirge) II|Edelweißalm (Gebirge)]] · [[Gebirge II|Gebirge]] · [[Edelweißkopf II|Edelweißkopf]] · [[Glenhaven II|Glenhaven]]
+- [[Edelweißalm (Gebirge) II|Edelweißalm (Gebirge)]] · [[Caryl Patterson II|Caryl Patterson]] · [[Mylène Paradis II|Mylène Paradis]] · [[Gebirge II|Gebirge]] · [[Edelweißkopf II|Edelweißkopf]] · [[Glenhaven II|Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Almen|Buch_der_Menschen_Firbrook › Almen]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht bei Schnee vor sechs mit dem Stativ auf der Salzbrücke und wird von Emil Hinrichs angeklingelt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Antoine Avril II|Antoine Avril]] · [[Blair Lindsay II|Blair Lindsay]] · [[Speicherufer II|Speicherufer]] · [[Emil Hinrichs II|Emil Hinrichs]]
+- [[Neustadt II|Neustadt]] · [[Antoine Avril II|Antoine Avril]] · [[Blair Lindsay II|Blair Lindsay]] · [[Emil Hinrichs II|Emil Hinrichs]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

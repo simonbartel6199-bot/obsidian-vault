@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Alte Unterstadt II|Alte Unterstadt]]
+- [[Unterstadt II|Unterstadt]] · [[Fia Lacroix II|Fia Lacroix]] · [[Kalle Nyström II|Kalle Nyström]] · [[Tiago Ferreira II|Tiago Ferreira]] · [[Alte Unterstadt II|Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

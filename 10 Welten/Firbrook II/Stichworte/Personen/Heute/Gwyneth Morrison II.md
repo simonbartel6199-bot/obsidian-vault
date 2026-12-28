@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tee in der Strickstube, Lieder am offenen Fenster
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]]
+- [[Unterstadt II|Unterstadt]] · [[Margarete Hartwig II|Margarete Hartwig]] · [[Morag Hamilton II|Morag Hamilton]] · [[Màiri Charron II|Màiri Charron]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

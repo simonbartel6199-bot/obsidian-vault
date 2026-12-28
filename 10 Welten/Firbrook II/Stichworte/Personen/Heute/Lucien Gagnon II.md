@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pflegefachmann aus Glenhaven, plant die Touren in Glenhaven und am Ring und fährt bei Rennen Sanitätsdienst
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Blandovikastraße II|Blandovikastraße]]
+- [[Glenhaven II|Glenhaven]] · [[Gaëlle Tremblay II|Gaëlle Tremblay]] · [[Blandovikastraße II|Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Trägt samstags Zeitungen für Rhian Llewellyn aus
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Fischerwiek II|Fischerwiek]] · [[Rhian Llewellyn II|Rhian Llewellyn]]
+- [[Kirchacker II|Kirchacker]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Fischerwiek II|Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Fachwerkviertel|Buch_der_Menschen_Firbrook › Fachwerkviertel]]

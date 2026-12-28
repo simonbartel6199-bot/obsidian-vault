@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]] · [[Ardal Frey II|Ardal Frey]]
+- [[Gartenfeld II|Gartenfeld]] · [[Ardal Frey II|Ardal Frey]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]

@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]]
+- [[Stadtwerke II|Stadtwerke]] · [[Ruadhar Pierre II|Ruadhar Pierre]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Fachberater und Fachgruppen|Organisationsband_Feuerwehr › Fachberater und Fachgruppen]]

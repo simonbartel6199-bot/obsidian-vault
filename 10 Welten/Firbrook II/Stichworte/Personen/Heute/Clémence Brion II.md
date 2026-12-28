@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kommt jeden Morgen mit der RB aus Neelville
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Dirk Tator II|Dirk Tator]]
+- [[Neelville II|Neelville]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Dirk Tator II|Dirk Tator]] · [[Glenna Li II|Glenna Li]] · [[Véronique Thibodeau II|Véronique Thibodeau]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

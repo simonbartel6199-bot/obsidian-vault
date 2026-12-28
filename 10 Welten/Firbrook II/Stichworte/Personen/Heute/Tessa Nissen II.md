@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt das Wort am Stammtisch der Fischerfamilien
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Ubbo Martensen II|Ubbo Martensen]] · [[Netzgasse II|Netzgasse]]
+- [[Fischerwiek II|Fischerwiek]] · [[Knud Ingwersen II|Knud Ingwersen]] · [[Ubbo Martensen II|Ubbo Martensen]] · [[Netzgasse II|Netzgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

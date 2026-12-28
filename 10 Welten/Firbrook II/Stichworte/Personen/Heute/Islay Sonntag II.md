@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt bei jeder Premiere in der letzten Reihe des Rangs, um zu hören, wo gelacht wird
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]]
+- [[Gartenfeld II|Gartenfeld]] · [[Lola Caron II|Lola Caron]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Bahnhof|Buch_der_Menschen_Firbrook › Am Bahnhof]]

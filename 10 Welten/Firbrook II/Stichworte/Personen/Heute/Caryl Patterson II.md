@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 60
 
 ## Verbunden mit
-- [[Vorland II|Vorland]]
+- [[Aoibhinn Larochelle II|Aoibhinn Larochelle]] · [[Tadhg Fournel II|Tadhg Fournel]] · [[Vorland II|Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]

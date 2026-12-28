@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt jeden Juni die erste Schale zu Theresa Blanchard, „damit sie weiß, wer gewonnen hat“
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Bjorn Seifert II|Bjorn Seifert]] · [[Rasmus Bell II|Rasmus Bell]] · [[Theresa Blanchard II|Theresa Blanchard]]
+- [[Fischerwiek II|Fischerwiek]] · [[Bjorn Seifert II|Bjorn Seifert]] · [[Liva Tadsen II|Liva Tadsen]] · [[Rasmus Bell II|Rasmus Bell]] · [[Theresa Blanchard II|Theresa Blanchard]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Stadtrand|Buch_der_Menschen_Firbrook › Am Stadtrand]]

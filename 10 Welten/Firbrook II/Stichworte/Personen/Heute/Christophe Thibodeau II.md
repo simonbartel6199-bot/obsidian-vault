@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Anger
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Vorland II|Vorland]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
+- [[Neelville II|Neelville]] · [[Maxime Thibodeau II|Maxime Thibodeau]] · [[Véronique Thibodeau II|Véronique Thibodeau]] · [[Vorland II|Vorland]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

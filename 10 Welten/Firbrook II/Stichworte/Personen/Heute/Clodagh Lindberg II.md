@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- [[Lindberg-Hof II|Lindberg-Hof]] · [[Antke Lindberg II|Antke Lindberg]]
+- [[Lindberg-Hof II|Lindberg-Hof]] · [[Annaig Le Floch II|Annaig Le Floch]] · [[Antke Lindberg II|Antke Lindberg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

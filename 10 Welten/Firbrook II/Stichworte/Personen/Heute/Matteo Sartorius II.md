@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]]
+- [[Neustadt II|Neustadt]] · [[Markus Morgenstern II|Markus Morgenstern]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Diviciacosstraße und Pilgerstraße|Buch_der_Menschen_Firbrook › Diviciacosstraße und Pilgerstraße]]

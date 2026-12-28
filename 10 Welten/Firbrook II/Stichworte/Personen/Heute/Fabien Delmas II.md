@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson II|Solveig Sveinsson]] · [[Edith Hinrichsen II|Edith Hinrichsen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Edith Hinrichsen II|Edith Hinrichsen]] · [[Leanne McArthur II|Leanne McArthur]] · [[Ylvie Delmas II|Ylvie Delmas]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson II|Solveig Sveinsson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

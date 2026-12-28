@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - betreibt die Skischule an der Talstation; der ruhigste Funk im Tal
 
 ## Verbunden mit
-- [[Bergwacht II|Bergwacht]]
+- [[Bergwacht II|Bergwacht]] · [[Stella Julien II|Stella Julien]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht II#Benannte Personen|Organisationsband_Bergwacht › Benannte Personen]]

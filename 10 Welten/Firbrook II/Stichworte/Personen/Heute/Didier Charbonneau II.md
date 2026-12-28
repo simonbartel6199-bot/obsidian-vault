@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt im Kanalviertel und geht morgens zu Fuß zur Arbeit
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Grand Hôtel de la Gare (Gartenfeld) II|Grand Hôtel de la Gare (Gartenfeld)]] · [[De-la-Haye-Straße II|De-la-Haye-Straße]] · [[Aude Charbonneau II|Aude Charbonneau]]
+- [[Gartenfeld II|Gartenfeld]] · [[Odile Charbonneau II|Odile Charbonneau]] · [[Svea Dahl II|Svea Dahl]] · [[Grand Hôtel de la Gare (Gartenfeld) II|Grand Hôtel de la Gare (Gartenfeld)]] · [[De-la-Haye-Straße II|De-la-Haye-Straße]] · [[Aude Charbonneau II|Aude Charbonneau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Bahnhof|Buch_der_Menschen_Firbrook › Am Bahnhof]]

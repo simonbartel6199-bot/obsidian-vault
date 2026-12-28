@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Übt abends, wenn die Kathedrale zu ist; wer in der Pilgerstraße das Fenster offen hat, hört ihn, und die Nachbarn erkennen an der Lautstärke, wie sein Tag war
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]]
+- [[Neustadt II|Neustadt]] · [[Eugen Allard II|Eugen Allard]] · [[Gerald Ashworth II|Gerald Ashworth]] · [[Jakobus Bélanger II|Jakobus Bélanger]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Diviciacosstraße und Pilgerstraße|Buch_der_Menschen_Firbrook › Diviciacosstraße und Pilgerstraße]]

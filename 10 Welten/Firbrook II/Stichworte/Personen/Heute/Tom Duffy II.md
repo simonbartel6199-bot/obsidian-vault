@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 150, die meisten auf den Baustellen
 
 ## Verbunden mit
-- 
+- [[Brian Power II|Brian Power]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]

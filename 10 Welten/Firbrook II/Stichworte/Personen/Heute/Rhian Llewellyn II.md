@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer im Pflegeheim Geburtstag hat, und schickt eine Karte hinüber
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Laurie Atkinson II|Laurie Atkinson]] · [[Nick Olaus II|Nick Olaus]] · [[Sinéad Farrell II|Sinéad Farrell]] · [[Eannaplatz II|Eannaplatz]]
+- [[Kirchacker II|Kirchacker]] · [[Laurie Atkinson II|Laurie Atkinson]] · [[Lina Thiel II|Lina Thiel]] · [[Nick Olaus II|Nick Olaus]] · [[Odhrán Moran II|Odhrán Moran]] · [[Pascale Robichaud II|Pascale Robichaud]] · [[Simon Bartel II|Simon Bartel]] · [[Sinéad Farrell II|Sinéad Farrell]] · [[Eannaplatz II|Eannaplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

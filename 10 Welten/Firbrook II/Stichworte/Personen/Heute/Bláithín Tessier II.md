@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Winter arbeitet sie bei Roxanne Leduc in Glenhaven und will einmal eigene Noriker züchten
 
 ## Verbunden mit
-- [[Schwarzturmalm (Gebirge) II|Schwarzturmalm (Gebirge)]] · [[Gebirge II|Gebirge]] · [[Roxanne Leduc II|Roxanne Leduc]] · [[Glenhaven II|Glenhaven]] · [[Ruine des Schwarzen Turms (Gebirge) II|Ruine des Schwarzen Turms (Gebirge)]]
+- [[Schwarzturmalm (Gebirge) II|Schwarzturmalm (Gebirge)]] · [[Marit Ek II|Marit Ek]] · [[Roxanne Leduc II|Roxanne Leduc]] · [[Gebirge II|Gebirge]] · [[Glenhaven II|Glenhaven]] · [[Ruine des Schwarzen Turms (Gebirge) II|Ruine des Schwarzen Turms (Gebirge)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Almen|Buch_der_Menschen_Firbrook › Almen]]

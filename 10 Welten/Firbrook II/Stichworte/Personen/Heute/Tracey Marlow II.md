@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist es nicht, sagt sie dann, aber man glaubt es
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Mirren Hargreaves II|Mirren Hargreaves]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

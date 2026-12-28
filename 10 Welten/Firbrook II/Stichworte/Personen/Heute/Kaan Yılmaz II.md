@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Lastenrad bei Hagen Jenkins bauen lassen und fährt es so schnell, dass die Straßenbahnfahrer ihm zuwinken
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Herluinstraße II|Herluinstraße]] · [[Hagen Jenkins II|Hagen Jenkins]]
+- [[Gartenfeld II|Gartenfeld]] · [[Hagen Jenkins II|Hagen Jenkins]] · [[Herluinstraße II|Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel|Buch_der_Menschen_Firbrook › Herluinstraße und Bahnhofsviertel]]

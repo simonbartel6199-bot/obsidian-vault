@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Praxis im Stall des Hofs Lambert, Neelville; im Sommer jede Woche eine Runde über die Vorlandalmen
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Torin Lambert II|Torin Lambert]] · [[Vorland II|Vorland]]
+- [[Neelville II|Neelville]] · [[Aoife Sheehan II|Aoife Sheehan]] · [[Torin Lambert II|Torin Lambert]] · [[Vorland II|Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

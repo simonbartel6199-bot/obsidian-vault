@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Liest jeder vierten Klasse ein Kapitel aus Gérard Fontaines Chronik der Unterstadt vor und lässt die Kinder dann den Ort suchen, um den es geht
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Vorland II|Vorland]]
+- [[Clodagh Brunel II|Clodagh Brunel]] · [[Gérard Fontaine II|Gérard Fontaine]] · [[Unterstadt II|Unterstadt]] · [[Vorland II|Vorland]]
 
 ## Fundstellen
 - [[Themenband_Bildung II#2 · Grundschulen und Dorfschule|Themenband_Bildung › 2 · Grundschulen und Dorfschule]]

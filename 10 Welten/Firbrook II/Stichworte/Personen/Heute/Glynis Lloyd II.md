@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Übt bei offenem Fenster, und am Hang singt mit, wer will
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Morag Cameron II|Morag Cameron]] · [[Wilf Coates II|Wilf Coates]]
+- [[Candlewick II|Candlewick]] · [[Morag Cameron II|Morag Cameron]] · [[Rhian Prosser II|Rhian Prosser]] · [[Wilf Coates II|Wilf Coates]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

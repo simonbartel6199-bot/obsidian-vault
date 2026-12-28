@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Historikerin; hat den Roten Turm in ihrer Doktorarbeit vermessen und streitet mit dem Turmverein freundlich darüber, wer ihn besser kennt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Gildas Praetorius II|Gildas Praetorius]] · [[Leonard Fink II|Leonard Fink]] · [[Sylvie Gagnon II|Sylvie Gagnon]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

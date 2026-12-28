@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt das LF von 1984 wie ein Familienauto und kennt jede Macke im Getriebe beim Namen
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn II|Klosterbrunn]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Faustine Lennox II|Faustine Lennox]] · [[Fiete Brodersen II|Fiete Brodersen]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · harter Kern|Organisationsband_Feuerwehr › Wache Nordwest · harter Kern]]

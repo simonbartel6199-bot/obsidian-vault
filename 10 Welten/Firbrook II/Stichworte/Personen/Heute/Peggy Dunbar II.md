@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat dem Vorstand vierzig Jahre lang das Hinterzimmer aufgeschlossen; das älteste weibliche Mitglied
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900 II|Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900 II|Firbrook Athletic 1900]] · [[Celia Woodward II|Celia Woodward]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball II#Ehrenrat|Vereinsbuch_Fussball › Ehrenrat]]

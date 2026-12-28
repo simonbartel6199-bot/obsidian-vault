@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gartenfeld, ein Teil der Neustadt, Neelville
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz II|Proinsiasplatz]] · [[Neustadt II|Neustadt]] · [[Neelville II|Neelville]]
+- [[Gartenfeld II|Gartenfeld]] · [[Mila Kowalski II|Mila Kowalski]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz II|Proinsiasplatz]] · [[Neustadt II|Neustadt]] · [[Neelville II|Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

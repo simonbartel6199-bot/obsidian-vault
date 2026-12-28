@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband Kirchacker
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Stadtwerke II|Stadtwerke]] · [[Isabeaustraße II|Isabeaustraße]] · [[Ella Mackenzie II|Ella Mackenzie]]
+- [[Kirchacker II|Kirchacker]] · [[Stadtwerke II|Stadtwerke]] · [[Brett Rowe II|Brett Rowe]] · [[Ella Mackenzie II|Ella Mackenzie]] · [[Maëlle Le Bihan II|Maëlle Le Bihan]] · [[Ruprecht Gebhardt II|Ruprecht Gebhardt]] · [[Isabeaustraße II|Isabeaustraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Fachwerkviertel|Buch_der_Menschen_Firbrook › Fachwerkviertel]]

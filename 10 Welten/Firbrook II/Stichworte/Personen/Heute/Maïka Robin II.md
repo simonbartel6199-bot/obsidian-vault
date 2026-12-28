@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mit ihr kann er über Glauben reden, ohne dass es feierlich wird
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Netzgasse II|Netzgasse]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Caitlin Hayes II|Caitlin Hayes]] · [[Simon Bartel II|Simon Bartel]] · [[Netzgasse II|Netzgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

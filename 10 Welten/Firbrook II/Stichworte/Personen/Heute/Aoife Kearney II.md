@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kam aus der Intensivpflege des Krankenhauses und versorgt Beatmete und Schwerkranke zu Hause; hat durchgesetzt, dass jeder im Dienst einen festen freien Tag in der Woche hat
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Yannick Arsenault II|Yannick Arsenault]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

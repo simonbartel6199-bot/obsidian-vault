@@ -19,7 +19,7 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
 - Name nach: dem Untertor zur alten Unterstadt, um 1220
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Unterstadt II|Unterstadt]] · [[Morag Gallagher II|Morag Gallagher]]
+- [[Neustadt II|Neustadt]] · [[Unterstadt II|Unterstadt]]
 
 ## Fundstellen
 - [[Viertelband_Neustadt II|Viertelband_Neustadt]]

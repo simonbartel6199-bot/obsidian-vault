@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Einbruch ins Eis, Rettung aus Seen, Fluss und Kanal
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bergwacht II|Bergwacht]] · [[Imke Rowlands II|Imke Rowlands]] · [[Ronna MacIlwraith II|Ronna MacIlwraith]]
+- [[Unterstadt II|Unterstadt]] · [[Bergwacht II|Bergwacht]] · [[Clodagh Brunel II|Clodagh Brunel]] · [[Imke Rowlands II|Imke Rowlands]] · [[Joëlle Moulin II|Joëlle Moulin]] · [[Ronna MacIlwraith II|Ronna MacIlwraith]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

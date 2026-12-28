@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sagt, die Neustadt sei der weiteste Ort, an dem er je gewesen sei
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Cerys Owen II|Cerys Owen]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

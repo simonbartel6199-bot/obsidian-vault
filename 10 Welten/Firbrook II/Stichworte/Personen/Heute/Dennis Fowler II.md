@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kennt die Bestzeit jedes Jahrgangs auf der 400-m-Bahn
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham II|Craig Cunningham]] · [[Ulfsring II|Ulfsring]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Craig Cunningham II|Craig Cunningham]] · [[Leah Forbes II|Leah Forbes]] · [[Ulfsring II|Ulfsring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Schulzentrum|Buch_der_Menschen_Firbrook › Schulzentrum]]

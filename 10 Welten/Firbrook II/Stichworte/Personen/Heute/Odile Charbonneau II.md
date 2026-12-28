@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mit dem Konditor des Hauses, Didier Charbonneau, war sie verheiratet; ihre Tochter ist Aude Charbonneau, die das Café Aude am Litumaraplatz führt
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Grand Hôtel de la Gare (Gartenfeld) II|Grand Hôtel de la Gare (Gartenfeld)]] · [[Didier Charbonneau II|Didier Charbonneau]] · [[Aude Charbonneau II|Aude Charbonneau]] · [[Litumaraplatz II|Litumaraplatz]]
+- [[Gartenfeld II|Gartenfeld]] · [[Didier Charbonneau II|Didier Charbonneau]] · [[Rhys Parry II|Rhys Parry]] · [[Grand Hôtel de la Gare (Gartenfeld) II|Grand Hôtel de la Gare (Gartenfeld)]] · [[Aude Charbonneau II|Aude Charbonneau]] · [[Litumaraplatz II|Litumaraplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Bahnhof|Buch_der_Menschen_Firbrook › Am Bahnhof]]

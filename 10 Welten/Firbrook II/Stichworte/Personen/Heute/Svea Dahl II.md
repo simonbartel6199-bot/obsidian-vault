@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Jekaterina Mazur II|Jekaterina Mazur]]
+- [[Gartenfeld II|Gartenfeld]] · [[Didier Charbonneau II|Didier Charbonneau]] · [[Jekaterina Mazur II|Jekaterina Mazur]] · [[Pauline Fortin II|Pauline Fortin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Bahnhof|Buch_der_Menschen_Firbrook › Am Bahnhof]]

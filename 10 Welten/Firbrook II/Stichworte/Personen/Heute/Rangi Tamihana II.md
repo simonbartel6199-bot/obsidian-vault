@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kann jeden Fahrplan der Stadt auswendig und nennt Einsatzstellen nach der nächsten Haltestelle
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Riccardo Conti II|Riccardo Conti]] · [[Simon Bartel II|Simon Bartel]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

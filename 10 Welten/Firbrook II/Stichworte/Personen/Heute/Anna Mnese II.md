@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schläft nach dem Nachtdienst zwei Stunden auf dem Sofa im Café am Park, bevor sie heimfährt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Cecil Wolstenholme II|Cecil Wolstenholme]] · [[Harriet Moorhouse II|Harriet Moorhouse]] · [[Mönchsufer II|Mönchsufer]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Cecil Wolstenholme II|Cecil Wolstenholme]] · [[Gemma Fairfax II|Gemma Fairfax]] · [[Harriet Moorhouse II|Harriet Moorhouse]] · [[Véronique Boyd II|Véronique Boyd]] · [[Mönchsufer II|Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Krankenhaus und Mönchsufer|Buch_der_Menschen_Firbrook › Krankenhaus und Mönchsufer]]

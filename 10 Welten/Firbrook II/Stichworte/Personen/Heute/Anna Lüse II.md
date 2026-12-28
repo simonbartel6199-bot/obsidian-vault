@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - unterrichtet die Oberstufe
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Wiekenahorn II|Wiekenahorn]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Jarno Nommensen II|Jarno Nommensen]] · [[Wiekenahorn II|Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Schulzentrum|Buch_der_Menschen_Firbrook › Schulzentrum]]

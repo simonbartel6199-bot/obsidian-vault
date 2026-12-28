@@ -389,7 +389,7 @@ Der **Rettungsdienst** kommt aus Klosterbrunn, der **Katastrophenschutz** mit de
 ### Am Aubry-Ring
 
 - **Apotheke** im Erdgeschoss des Versorgungszentrums; Apothekerin **Isabelle Bertrand**, 50, versorgt die Praxen, das Pflegeheim und die halbe Stadt. Werktags ab 8 Uhr.
-- **Heathcote Schornsteinfeger**, wenige Häuser von der Hauptwache entfernt, kehrt die Schornsteine der ganzen Stadt; **Glenn Heathcote**, 52, führt den Betrieb und hat selbst Klosterbrunn. Für jeden der sechs Stadtteile ist jemand fest zuständig, für Kirchacker **Simon Bartel**, 27 ([[Vollprofil_Simon_Bartel II|Vollprofil]]). Um sechs geht das Tor auf.
+- **Heathcote Schornsteinfeger**, Aubry-Ring 341, wenige Häuser von der Hauptwache entfernt, kehrt die Schornsteine der ganzen Stadt; **Glenn Heathcote**, 52, führt den Betrieb und hat selbst Klosterbrunn. Für jeden der sechs Stadtteile ist jemand fest zuständig, für Kirchacker **Simon Bartel**, 27 ([[Vollprofil_Simon_Bartel II|Vollprofil]]). Um sechs geht das Tor auf.
 
 ### Draußen
 

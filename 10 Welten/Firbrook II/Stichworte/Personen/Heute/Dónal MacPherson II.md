@@ -13,6 +13,7 @@ ort_art: "Wohnung"
 wohnort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
 eltern: ["[[Hamish Ouellet II|Hamish Ouellet]]"]
 kinder: ["[[Rhiannon MacPherson II|Rhiannon MacPherson]]", "[[Cilian MacPherson II|Cilian MacPherson]]"]
+partner: ["[[Alison MacPherson II|Alison MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -28,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wenn eine Maschine streikt, holt man meistens ihn
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]] · [[Hamish Ouellet II|Hamish Ouellet]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Alison MacPherson II|Alison MacPherson]] · [[Hamish Ouellet II|Hamish Ouellet]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

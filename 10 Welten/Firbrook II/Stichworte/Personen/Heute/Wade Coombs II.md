@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - beide zugleich Gerätewarte ihrer Wehr
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven II|Freiwillige Feuerwehr Glenhaven]] · [[Saoirse Lavoie II|Saoirse Lavoie]]
+- [[Glenhaven II|Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven II|Freiwillige Feuerwehr Glenhaven]] · [[Cilian MacPherson II|Cilian MacPherson]] · [[Duncan Rideout II|Duncan Rideout]] · [[Saoirse Lavoie II|Saoirse Lavoie]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven II#Die Dorfwehr|Ortsband_Glenhaven › Die Dorfwehr]]

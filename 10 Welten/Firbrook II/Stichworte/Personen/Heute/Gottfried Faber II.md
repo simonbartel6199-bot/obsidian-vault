@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wer vorbeigeht, bekommt einen Gruß mit dem Pinsel, und wer stehen bleibt, einen Rat, wie man die Kugeln richtig aufhängt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]]
+- [[Neustadt II|Neustadt]] · [[Kaspar Faber II|Kaspar Faber]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

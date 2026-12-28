@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kirchacker, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Andréanne Pelletier II|Andréanne Pelletier]] · [[Marga Albrecht II|Marga Albrecht]] · [[Marion Bonnet II|Marion Bonnet]] · [[Atepomarosstraße II|Atepomarosstraße]] · [[Neustadt II|Neustadt]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]] · [[Joschua Lloyd II|Joschua Lloyd]]
+- [[Kirchacker II|Kirchacker]] · [[Andréanne Pelletier II|Andréanne Pelletier]] · [[Ella Mackenzie II|Ella Mackenzie]] · [[Ilan Cohen II|Ilan Cohen]] · [[Joschua Lloyd II|Joschua Lloyd]] · [[Lucía Navarro II|Lucía Navarro]] · [[Marga Albrecht II|Marga Albrecht]] · [[Marion Bonnet II|Marion Bonnet]] · [[Atepomarosstraße II|Atepomarosstraße]] · [[Neustadt II|Neustadt]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Fachwerkviertel|Buch_der_Menschen_Firbrook › Fachwerkviertel]]

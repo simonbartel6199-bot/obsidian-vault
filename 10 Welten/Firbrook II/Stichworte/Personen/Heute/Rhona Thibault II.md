@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt Rundballenpresse und Heukran besser als die meisten Bauern und spielt sonntags Akkordeon bei den Landfrauen
 
 ## Verbunden mit
-- [[Neelville II|Neelville]]
+- [[Neelville II|Neelville]] · [[Eoghan Morin II|Eoghan Morin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

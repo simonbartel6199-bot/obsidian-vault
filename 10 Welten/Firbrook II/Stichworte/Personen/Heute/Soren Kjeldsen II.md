@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schlank, schmales Gesicht, hellblonder Kurzhaarschnitt; Hotelier in der Altstadt, zur Hochsaison verschollen
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Levke Jensen II|Levke Jensen]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Levke Jensen II|Levke Jensen]] · [[Sienna Moretti II|Sienna Moretti]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]

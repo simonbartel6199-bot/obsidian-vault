@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat auf das Schild über der Tür groß „Nur echte Butter“ geschrieben und erklärt jedem, der lacht, dass das eine Haltung sei
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Ainsley Rees II|Ainsley Rees]] · [[MacPherson-Hof II|MacPherson-Hof]]
+- [[Gartenfeld II|Gartenfeld]] · [[Ainsley Rees II|Ainsley Rees]] · [[Alison MacPherson II|Alison MacPherson]] · [[MacPherson-Hof II|MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Kanalviertel|Buch_der_Menschen_Firbrook › Im Kanalviertel]]

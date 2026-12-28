@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Die Netze unter der Decke, das Ruder von 1927, die Fischsuppe nach dem Rezept der Urgroßmutter und der Stammtisch sind geblieben, „weil man ein Gasthaus erneuern kann, aber keine Erinnerung“
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Jarno Nommensen II|Jarno Nommensen]] · [[Knud Ingwersen II|Knud Ingwersen]] · [[Smilla Ohlsen II|Smilla Ohlsen]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Ubbo Martensen II|Ubbo Martensen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Jarno Nommensen II|Jarno Nommensen]] · [[Knud Ingwersen II|Knud Ingwersen]] · [[Roman Tisch II|Roman Tisch]] · [[Smilla Ohlsen II|Smilla Ohlsen]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Ubbo Martensen II|Ubbo Martensen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

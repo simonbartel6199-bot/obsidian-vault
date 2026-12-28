@@ -33,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, ovales Gesicht, dunkle Haare unter einem Kopftuch, das sie unter der Flammschutzhaube trägt; Notfallsanitäterin auf der Rettungswache, Kollegin von Ngaio Parata
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Ngaio Parata II|Ngaio Parata]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Kenji Wolff II|Kenji Wolff]] · [[Ngaio Parata II|Ngaio Parata]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · erweiterter Kern|Organisationsband_Feuerwehr › Hauptwache · erweiterter Kern]]

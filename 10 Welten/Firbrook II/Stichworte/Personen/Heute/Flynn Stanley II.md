@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft jedes Jahr beim Kurpark-Lauf mit und gewinnt in seiner Altersklasse
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Al Arm II|Al Arm]] · [[Gary Langley II|Gary Langley]] · [[Pippa Worthington II|Pippa Worthington]] · [[Kurpark-Lauf II|Kurpark-Lauf]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Al Arm II|Al Arm]] · [[Gary Langley II|Gary Langley]] · [[Jamie Walters II|Jamie Walters]] · [[Pippa Worthington II|Pippa Worthington]] · [[Kurpark-Lauf II|Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

@@ -21,7 +21,7 @@ Gipfel · Westen, ca. 2.715 m
 - Lage: Westen, ca. 2.715 m
 
 ## Verbunden mit
-- [[Gebirge II|Gebirge]] · [[Adlerfels-Unterstand (Gebirge) II|Adlerfels-Unterstand (Gebirge)]] · [[Yannick Bouffard II|Yannick Bouffard]]
+- [[Gebirge II|Gebirge]] · [[Adlerfels-Unterstand (Gebirge) II|Adlerfels-Unterstand (Gebirge)]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]

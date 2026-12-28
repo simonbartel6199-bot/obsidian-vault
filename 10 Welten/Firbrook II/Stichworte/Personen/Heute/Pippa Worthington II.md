@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat am Salzpass schon an der Winde hängende Bergsteiger geholt, bei Nacht
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Al Arm II|Al Arm]] · [[Flynn Stanley II|Flynn Stanley]] · [[Gary Langley II|Gary Langley]] · [[Salzpass II|Salzpass]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Al Arm II|Al Arm]] · [[Flynn Stanley II|Flynn Stanley]] · [[Gary Langley II|Gary Langley]] · [[Jamie Walters II|Jamie Walters]] · [[Salzpass II|Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

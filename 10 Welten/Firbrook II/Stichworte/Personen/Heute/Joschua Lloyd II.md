@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Baut mit jeder vierten Klasse ein Fachwerkhaus aus dem Viertel als Modell nach; die Modelle stehen auf den Fensterbänken im Flur und sind inzwischen eine halbe Straße lang
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Ilka Vaughan II|Ilka Vaughan]]
+- [[Ilka Vaughan II|Ilka Vaughan]] · [[Kirchacker II|Kirchacker]]
 
 ## Fundstellen
 - [[Themenband_Bildung II#2 · Grundschulen und Dorfschule|Themenband_Bildung › 2 · Grundschulen und Dorfschule]]

@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht mit den Großen an den Kanal und zählt die Enten; das Ergebnis hängt an der Tür
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Amara Traoré II|Amara Traoré]]
+- [[Amara Traoré II|Amara Traoré]] · [[Gartenfeld II|Gartenfeld]]
 
 ## Fundstellen
 - [[Themenband_Kitas II#2 · Die Kitas der Stadt|Themenband_Kitas › 2 · Die Kitas der Stadt]]

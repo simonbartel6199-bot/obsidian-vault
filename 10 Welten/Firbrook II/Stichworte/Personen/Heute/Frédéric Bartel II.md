@@ -11,6 +11,7 @@ rolle: "Briefträger; Bunte Reihe"
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
 kinder: ["[[Simon Bartel II|Simon Bartel]]"]
+partner: ["[[Vanessa Bartel II|Vanessa Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -24,10 +25,10 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - bringt die Post mit dem Rad durch die Fischerwiek und wäre mittags längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe
 - Er merkt, wer Hilfe braucht, und trägt auch mal die Einkäufe mit hinein; seine eigene Post lässt er tagelang ungeöffnet liegen
-- Vater von Simon Bartel, und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße
+- Vater von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]), und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Simon Bartel II|Simon Bartel]]
+- [[Fischerwiek II|Fischerwiek]] · [[Simon Bartel II|Simon Bartel]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

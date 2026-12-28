@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - bringt den Kindern bei, die Glocken des Klosters am Klang zu unterscheiden
 
 ## Verbunden mit
-- [[Étiennestraße II|Étiennestraße]] · [[Klosterbrunn II|Klosterbrunn]] · [[Vicky Oldroyd II|Vicky Oldroyd]]
+- [[Vicky Oldroyd II|Vicky Oldroyd]] · [[Étiennestraße II|Étiennestraße]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Themenband_Kitas II#2 · Die Kitas der Stadt|Themenband_Kitas › 2 · Die Kitas der Stadt]]

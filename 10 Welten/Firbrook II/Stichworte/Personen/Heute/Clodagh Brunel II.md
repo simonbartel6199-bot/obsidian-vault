@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unterstadt, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Dónalsplatz II|Dónalsplatz]] · [[Burgweg II|Burgweg]] · [[Gérard Fontaine II|Gérard Fontaine]] · [[Nualastraße II|Nualastraße]] · [[Neustadt II|Neustadt]]
+- [[Unterstadt II|Unterstadt]] · [[Aisling MacQuarrie II|Aisling MacQuarrie]] · [[Frederik Dumas II|Frederik Dumas]] · [[Gavin Hartley II|Gavin Hartley]] · [[Gérard Fontaine II|Gérard Fontaine]] · [[Jannis Lund II|Jannis Lund]] · [[Orla Brunel II|Orla Brunel]] · [[Dónalsplatz II|Dónalsplatz]] · [[Burgweg II|Burgweg]] · [[Nualastraße II|Nualastraße]] · [[Neustadt II|Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

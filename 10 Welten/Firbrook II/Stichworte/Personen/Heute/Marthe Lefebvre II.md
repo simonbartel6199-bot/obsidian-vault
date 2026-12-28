@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Strickt Socken für die ganze Feuerwehr
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Tjorben Wiese II|Tjorben Wiese]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
+- [[Neelville II|Neelville]] · [[Estelle Roche II|Estelle Roche]] · [[Leif Ohrt II|Leif Ohrt]] · [[Tjorben Wiese II|Tjorben Wiese]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

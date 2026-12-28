@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kann jede Tablette am Aussehen erkennen und hat bei Wohnungsbränden schon mehr als einmal den Medikamentenplan der Bewohner aus dem Rauch gerettet
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Hannah Sutherland II|Hannah Sutherland]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · harter Kern|Organisationsband_Feuerwehr › Wache Nordwest · harter Kern]]

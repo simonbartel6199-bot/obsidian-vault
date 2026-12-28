@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt jeden Herbst seine Klassen den Bootsweg hinaus zum Wiekenahorn
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Ronja Tierney II|Ronja Tierney]] · [[Smilla Ohlsen II|Smilla Ohlsen]] · [[Ubbo Martensen II|Ubbo Martensen]] · [[Bootsweg II|Bootsweg]] · [[Wiekenahorn II|Wiekenahorn]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Anna Lüse II|Anna Lüse]] · [[Ronja Tierney II|Ronja Tierney]] · [[Smilla Ohlsen II|Smilla Ohlsen]] · [[Ubbo Martensen II|Ubbo Martensen]] · [[Bootsweg II|Bootsweg]] · [[Wiekenahorn II|Wiekenahorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

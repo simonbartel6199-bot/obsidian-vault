@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - „Kuppelhalle“ ist Pistazie mit Gold, „Ringbrücke“ hat bisher niemand verstanden
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Hamish Drummond II|Hamish Drummond]] · [[Ivy Turner II|Ivy Turner]] · [[Herluinstraße II|Herluinstraße]]
+- [[Gartenfeld II|Gartenfeld]] · [[Hamish Drummond II|Hamish Drummond]] · [[Ivy Turner II|Ivy Turner]] · [[Josefine Moulin II|Josefine Moulin]] · [[Herluinstraße II|Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel|Buch_der_Menschen_Firbrook › Herluinstraße und Bahnhofsviertel]]

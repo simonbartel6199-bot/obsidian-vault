@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gelassener als seine Schwester Élodie Thibodeau, lacht viel und ist der Erste, dem sie nach einem schlechten Rennen schreibt
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Mireille Vidal II|Mireille Vidal]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
+- [[Neelville II|Neelville]] · [[Christophe Thibodeau II|Christophe Thibodeau]] · [[Florent Masson II|Florent Masson]] · [[Mireille Vidal II|Mireille Vidal]] · [[Véronique Thibodeau II|Véronique Thibodeau]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Anger|Buch_der_Menschen_Doerfer › Anger]]

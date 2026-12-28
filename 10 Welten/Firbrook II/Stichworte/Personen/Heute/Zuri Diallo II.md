@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kommt aus der Jugendfeuerwehr und betreut sie jetzt selbst mit
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Bjarnasonweg II|Bjarnasonweg]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Arran Klee II|Arran Klee]] · [[Estrella Jarvis II|Estrella Jarvis]] · [[Bjarnasonweg II|Bjarnasonweg]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

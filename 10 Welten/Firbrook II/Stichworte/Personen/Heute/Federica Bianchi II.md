@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt die Geschäftsstelle des Vereins im Stadion, plant die Spieltage mit den Verkehrsbetrieben und weiß, wie viele Karten verkauft sind
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Jeff Trainer II|Jeff Trainer]] · [[Stacey Carlisle II|Stacey Carlisle]] · [[Stefano Lang II|Stefano Lang]]
+- [[Kirchacker II|Kirchacker]] · [[Jeff Trainer II|Jeff Trainer]] · [[Mhairi McKinnon II|Mhairi McKinnon]] · [[Stacey Carlisle II|Stacey Carlisle]] · [[Stefano Lang II|Stefano Lang]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Stadion und Festwiese|Buch_der_Menschen_Firbrook › Stadion und Festwiese]]

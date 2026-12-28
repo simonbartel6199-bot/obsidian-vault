@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - war selbst als Kind in der Kita, die er jetzt leitet
 
 ## Verbunden mit
-- [[Bjarnasonweg II|Bjarnasonweg]] · [[Kirchacker II|Kirchacker]] · [[Estrella Jarvis II|Estrella Jarvis]]
+- [[Zuri Diallo II|Zuri Diallo]] · [[Bjarnasonweg II|Bjarnasonweg]] · [[Kirchacker II|Kirchacker]] · [[Estrella Jarvis II|Estrella Jarvis]]
 
 ## Fundstellen
 - [[Themenband_Kitas II#2 · Die Kitas der Stadt|Themenband_Kitas › 2 · Die Kitas der Stadt]]

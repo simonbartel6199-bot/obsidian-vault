@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt sonntags Gäste von der Eaglerock-Alm zum Gipfel
 
 ## Verbunden mit
-- [[Eaglerock-Alm (Gebirge) II|Eaglerock-Alm (Gebirge)]] · [[Gebirge II|Gebirge]] · [[Eaglerock II|Eaglerock]]
+- [[Eaglerock-Alm (Gebirge) II|Eaglerock-Alm (Gebirge)]] · [[Marit Ek II|Marit Ek]] · [[Gebirge II|Gebirge]] · [[Eaglerock II|Eaglerock]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Almen|Buch_der_Menschen_Firbrook › Almen]]

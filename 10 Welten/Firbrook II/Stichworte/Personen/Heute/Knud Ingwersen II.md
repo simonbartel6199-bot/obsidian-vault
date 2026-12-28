@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt jeden Abend am selben Platz unter dem Ruder von 1927 und erzählt von der Bucht, als hätte er sie selbst gesehen
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Ronja Tierney II|Ronja Tierney]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Firwater II|Firwater]] · [[Tessa Nissen II|Tessa Nissen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Ronja Tierney II|Ronja Tierney]] · [[Sidonie Metcalfe II|Sidonie Metcalfe]] · [[Tessa Nissen II|Tessa Nissen]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Firwater II|Firwater]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

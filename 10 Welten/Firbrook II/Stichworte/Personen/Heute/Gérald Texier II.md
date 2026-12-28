@@ -10,6 +10,8 @@ organisation: []
 rolle: "Bewohner des Pflegeheims; Versorgungszentrum und Pflegeheim"
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Viertel"
+kinder: ["[[Damien Texier II|Damien Texier]]"]
+partner: ["[[Isabel Texier II|Isabel Texier]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -25,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Legt bei jedem Rundgang die flache Hand auf die Heizkörper und meldet Pascale Robichaud, welcher nicht warm wird
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Klosterbrunn II|Klosterbrunn]] · [[Pascale Robichaud II|Pascale Robichaud]]
+- [[Kirchacker II|Kirchacker]] · [[Damien Texier II|Damien Texier]] · [[Isabel Texier II|Isabel Texier]] · [[Klosterbrunn II|Klosterbrunn]] · [[Pascale Robichaud II|Pascale Robichaud]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Aubry-Ring: Versorgungszentrum und Pflegeheim|Buch_der_Menschen_Firbrook › Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

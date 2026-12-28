@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Pilot und Stationsleiter der Luftrettungsstation, fliegt seit über 25 Jahren im Tal; kommt jedes Jahr zur Jahresversammlung
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Bergwacht II|Bergwacht]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Bergwacht II|Bergwacht]] · [[Al Arm II|Al Arm]] · [[Flynn Stanley II|Flynn Stanley]] · [[Pippa Worthington II|Pippa Worthington]] · [[Tristram Chisholm II|Tristram Chisholm]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

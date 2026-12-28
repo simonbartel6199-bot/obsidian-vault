@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt seinen Stand bewusst weit weg von dem von Franz Ohse aus Glenhaven
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Marit Ek II|Marit Ek]] · [[Franz Ohse II|Franz Ohse]] · [[Glenhaven II|Glenhaven]]
+- [[Neelville II|Neelville]] · [[Franz Ohse II|Franz Ohse]] · [[Gunnar Ek II|Gunnar Ek]] · [[Marit Ek II|Marit Ek]] · [[Glenhaven II|Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

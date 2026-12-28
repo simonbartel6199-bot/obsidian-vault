@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Étiennestraße II|Étiennestraße]] · [[Dearbhla Alexiou II|Dearbhla Alexiou]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Darren Oldroyd II|Darren Oldroyd]] · [[Dearbhla Alexiou II|Dearbhla Alexiou]] · [[Elsie Midgley II|Elsie Midgley]] · [[Rosemary Lennox II|Rosemary Lennox]] · [[Étiennestraße II|Étiennestraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

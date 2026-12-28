@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt jeden Vormittag mit seinem Heft im Dorfladen und fragt die Leute aus
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Margarete Hartwig II|Margarete Hartwig]] · [[Treasa MacIain II|Treasa MacIain]] · [[Alte Unterstadt II|Alte Unterstadt]]
+- [[Unterstadt II|Unterstadt]] · [[Clodagh Brunel II|Clodagh Brunel]] · [[Frederik Dumas II|Frederik Dumas]] · [[Margarete Hartwig II|Margarete Hartwig]] · [[Treasa MacIain II|Treasa MacIain]] · [[Alte Unterstadt II|Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

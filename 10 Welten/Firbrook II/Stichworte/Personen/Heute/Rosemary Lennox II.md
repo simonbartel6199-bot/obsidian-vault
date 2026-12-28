@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt die meisten ihrer Gäste beim Namen und fragt nie, warum sie kommen
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Abtei St. Johannes II|Abtei St. Johannes]] · [[Eva N. Gelium II|Eva N. Gelium]] · [[Ilmar Kirkby II|Ilmar Kirkby]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Abtei St. Johannes II|Abtei St. Johannes]] · [[Eva N. Gelium II|Eva N. Gelium]] · [[Ilmar Kirkby II|Ilmar Kirkby]] · [[Vicky Oldroyd II|Vicky Oldroyd]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kloster und Hochschule|Buch_der_Menschen_Firbrook › Kloster und Hochschule]]

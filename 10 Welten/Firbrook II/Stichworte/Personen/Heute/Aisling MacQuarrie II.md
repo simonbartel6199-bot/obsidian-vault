@@ -11,6 +11,7 @@ rolle: "Lehrerin an der Grundschule Unterstadt; Familien der Burg"
 ort: ["[[Unterstadt II|Unterstadt]]"]
 ort_art: "Viertel"
 kinder: ["[[Orla MacQuarrie II|Orla MacQuarrie]]", "[[Senan MacQuarrie II|Senan MacQuarrie]]"]
+partner: ["[[Conor MacQuarrie II|Conor MacQuarrie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -26,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht morgens mit Senan über die Zugbrücke hinunter zur Schule
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Conor MacQuarrie II|Conor MacQuarrie]]
+- [[Unterstadt II|Unterstadt]] · [[Clodagh Brunel II|Clodagh Brunel]] · [[Conor MacQuarrie II|Conor MacQuarrie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Die Familien der Burg|Buch_der_Menschen_Firbrook › Die Familien der Burg]]

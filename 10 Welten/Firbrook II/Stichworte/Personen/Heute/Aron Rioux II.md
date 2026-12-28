@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 35
 
 ## Verbunden mit
-- 
+- [[Vito McGrath II|Vito McGrath]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]

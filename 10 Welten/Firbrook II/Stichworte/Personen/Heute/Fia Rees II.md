@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Vermisst die Schule oben und besucht Eilidh Gunn jeden Freitag nach dem Bus
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Lachlan Weir II|Lachlan Weir]] · [[Sinéad Kearney II|Sinéad Kearney]] · [[Eilidh Gunn II|Eilidh Gunn]]
+- [[Candlewick II|Candlewick]] · [[Eilidh Gunn II|Eilidh Gunn]] · [[Lachlan Weir II|Lachlan Weir]] · [[Sinéad Kearney II|Sinéad Kearney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Reitet im Sommer bis zur Galgenalm und kommt erst bei Dunkelheit zurück
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Deirdre Ó Laoghaire II|Deirdre Ó Laoghaire]] · [[Fearghal Cyr II|Fearghal Cyr]] · [[Rowan Paradis II|Rowan Paradis]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

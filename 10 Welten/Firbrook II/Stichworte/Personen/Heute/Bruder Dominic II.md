@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kam als junger Brauer aus dem Westen ins Tal, um das Bier zu lernen, und blieb, um Mönch zu werden
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Abtei St. Johannes II|Abtei St. Johannes]] · [[Bruder Gregory II|Bruder Gregory]] · [[Bruder Jonte II|Bruder Jonte]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Abtei St. Johannes II|Abtei St. Johannes]] · [[Bruder Gregory II|Bruder Gregory]] · [[Bruder Jonte II|Bruder Jonte]] · [[Ciannait Cormier II|Ciannait Cormier]] · [[Fergal Daly II|Fergal Daly]] · [[Yumi Vachon II|Yumi Vachon]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kloster und Hochschule|Buch_der_Menschen_Firbrook › Kloster und Hochschule]]

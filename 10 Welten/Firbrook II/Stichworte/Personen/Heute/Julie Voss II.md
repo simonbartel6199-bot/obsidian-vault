@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Legt Davies jeden Herbst eine Liste hin, was die Leute im Winter lesen wollen, und liegt fast immer richtig, was die Lesekreis-Damen ihr bis heute nicht verzeihen
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]]
+- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Leonard Fink II|Leonard Fink]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Die Zuschauer klatschen, wenn er nach dem zweiten Drittel vom Eis fährt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Joséphine Chevalier II|Joséphine Chevalier]] · [[Marit Leclerc II|Marit Leclerc]] · [[Rory Kavanagh II|Rory Kavanagh]] · [[Tiago Ferreira II|Tiago Ferreira]]
+- [[Unterstadt II|Unterstadt]] · [[Joséphine Chevalier II|Joséphine Chevalier]] · [[Lucien Vasseur II|Lucien Vasseur]] · [[Marit Leclerc II|Marit Leclerc]] · [[Rory Kavanagh II|Rory Kavanagh]] · [[Tiago Ferreira II|Tiago Ferreira]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Arena und Arenapark|Buch_der_Menschen_Firbrook › Arena und Arenapark]]

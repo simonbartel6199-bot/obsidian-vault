@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat das Bild von Eilidh MacFie in ihr Arbeitszimmer gehängt, gegenüber dem Fenster zum Hof
 
 ## Verbunden mit
-- [[Isla-Hochschule II|Isla-Hochschule]] · [[Eilidh MacFie II|Eilidh MacFie]]
+- [[Calla Hepworth II|Calla Hepworth]] · [[Ffion Jenkins II|Ffion Jenkins]] · [[Sabine Metcalfe II|Sabine Metcalfe]] · [[Isla-Hochschule II|Isla-Hochschule]] · [[Eilidh MacFie II|Eilidh MacFie]]
 
 ## Fundstellen
 - [[Themenband_Bildung II#5 · Isla-Hochschule|Themenband_Bildung › 5 · Isla-Hochschule]]

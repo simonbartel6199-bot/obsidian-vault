@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kühe (Pinzgauer), Pferde, Schafe
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Gebhardtring II|Gebhardtring]] · [[Kerr Paterson II|Kerr Paterson]]
+- [[Kirchacker II|Kirchacker]] · [[Cédric Gagné II|Cédric Gagné]] · [[Kerr Paterson II|Kerr Paterson]] · [[Gebhardtring II|Gebhardtring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

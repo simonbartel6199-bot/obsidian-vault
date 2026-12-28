@@ -23,7 +23,7 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
 - Unterhalb des Sees zweigt der Mühlkanal ab, läuft durch die Altstadt und das Kanalviertel und mündet unterhalb der Stadt wieder ein.
 
 ## Verbunden mit
-- [[Tal II|Tal]] · [[Neustadt II|Neustadt]] · [[Gartenfeld II|Gartenfeld]] · [[Klosterbrunn II|Klosterbrunn]] · [[Fischerwiek II|Fischerwiek]] · [[Firwater II|Firwater]] · [[Mönchsholz II|Mönchsholz]] · [[Haselhag II|Haselhag]] · [[Krähenholz II|Krähenholz]] · [[Birkenhag II|Birkenhag]] · [[Hofholz II|Hofholz]] · [[Ellernbusch II|Ellernbusch]] · [[Schäfersholz II|Schäfersholz]] · [[Erlenau II|Erlenau]] · [[Weidenau II|Weidenau]] · [[Domhnall Le Goff II|Domhnall Le Goff]]
+- [[Tal II|Tal]] · [[Neustadt II|Neustadt]] · [[Gartenfeld II|Gartenfeld]] · [[Klosterbrunn II|Klosterbrunn]] · [[Fischerwiek II|Fischerwiek]] · [[Firwater II|Firwater]] · [[Mönchsholz II|Mönchsholz]] · [[Haselhag II|Haselhag]] · [[Krähenholz II|Krähenholz]] · [[Birkenhag II|Birkenhag]] · [[Hofholz II|Hofholz]] · [[Ellernbusch II|Ellernbusch]] · [[Schäfersholz II|Schäfersholz]] · [[Erlenau II|Erlenau]] · [[Weidenau II|Weidenau]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]

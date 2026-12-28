@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spricht mit den Seiten, wenn sie glaubt, dass keiner zuhört
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Wendy Booth II|Wendy Booth]] · [[Bruder Ithel II|Bruder Ithel]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Calla Hepworth II|Calla Hepworth]] · [[Daireann Egan II|Daireann Egan]] · [[Georgina Denton II|Georgina Denton]] · [[Wendy Booth II|Wendy Booth]] · [[Bruder Ithel II|Bruder Ithel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kloster und Hochschule|Buch_der_Menschen_Firbrook › Kloster und Hochschule]]

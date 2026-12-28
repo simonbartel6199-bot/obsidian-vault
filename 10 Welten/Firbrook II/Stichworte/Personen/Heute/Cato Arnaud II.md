@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt das Lastenrad durch die Gassen der Neustadt, bei jedem Wetter; spielt abends Akkordeon und manchmal, wenn man ihn bittet, auch bei seinen Leuten
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]]
+- [[Neustadt II|Neustadt]] · [[Morag Gallagher II|Morag Gallagher]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fährt nachmittags mit dem Lastenrad das Brot in die Gassen, in die kein Lieferwagen kommt, und klingelt an jeder Ecke, auch wenn keiner da ist
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Dylan Griffiths II|Dylan Griffiths]] · [[Imke Hinrichs II|Imke Hinrichs]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

@@ -23,7 +23,7 @@ Erste Rektorin ist Professorin Eilidh MacFie, eine Nachfahrin aus Islas Familie.
 - Hat das Bild von Eilidh MacFie in ihr Arbeitszimmer gehängt, gegenüber dem Fenster zum Hof.
 
 ## Verbunden mit
-- [[Abt Aodh II|Abt Aodh]] · [[Daireann Egan II|Daireann Egan]]
+- [[Abt Aodh II|Abt Aodh]]
 
 ## Fundstellen
 - [[Bauwerksbuch_Kloster II#Der Bau in Etappen|Bauwerksbuch_Kloster › Der Bau in Etappen]]

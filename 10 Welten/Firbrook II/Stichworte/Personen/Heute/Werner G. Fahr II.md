@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - leitet den Bezirksdienst (Buch der Menschen Firbrook)
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Ailsa Kowalczyk II|Ailsa Kowalczyk]] · [[Stéphane Morel II|Stéphane Morel]] · [[Uta Brandt II|Uta Brandt]] · [[MacIlwraithstraße II|MacIlwraithstraße]]
+- [[Unterstadt II|Unterstadt]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Ailsa Kowalczyk II|Ailsa Kowalczyk]] · [[Fergal Daly II|Fergal Daly]] · [[Josée Harrison II|Josée Harrison]] · [[Nora Fairfax II|Nora Fairfax]] · [[Stéphane Morel II|Stéphane Morel]] · [[Uta Brandt II|Uta Brandt]] · [[MacIlwraithstraße II|MacIlwraithstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

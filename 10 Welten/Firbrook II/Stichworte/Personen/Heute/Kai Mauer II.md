@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Toby Haworth zusammen
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Toby Haworth II|Toby Haworth]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Elsie Midgley II|Elsie Midgley]] · [[Toby Haworth II|Toby Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

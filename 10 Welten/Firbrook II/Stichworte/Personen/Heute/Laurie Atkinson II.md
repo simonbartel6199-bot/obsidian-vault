@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß über das Viertel fast so viel wie Rhian Llewellyn, verrät aber weniger
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Nick Olaus II|Nick Olaus]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Sinéad Farrell II|Sinéad Farrell]] · [[Eannaplatz II|Eannaplatz]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
+- [[Kirchacker II|Kirchacker]] · [[Nick Olaus II|Nick Olaus]] · [[Pascale Robichaud II|Pascale Robichaud]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Sinéad Farrell II|Sinéad Farrell]] · [[Eannaplatz II|Eannaplatz]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

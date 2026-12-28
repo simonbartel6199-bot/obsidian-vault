@@ -31,7 +31,7 @@ Das Spital der Nuala vor dem Untertor wird in Stein gebaut, mit Saal, Kapelle un
 - … weitere 34 Stellen in den Fundstellen
 
 ## Verbunden mit
-- [[Stadtverwaltung Firbrook II|Stadtverwaltung Firbrook]] · [[Herluin II|Herluin]] · [[Senovira II|Senovira]] · [[Morven II|Morven]] · [[Mairi II|Mairi]] · [[Fürst Gethin II|Fürst Gethin]] · [[Florent II|Florent]] · [[Fionnán II|Fionnán]] · [[Bronwen Ó Ceallaigh II|Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt) II|Spital der Nuala (Neustadt)]] · [[Strohsterne am größten Bergahorn II|Strohsterne am größten Bergahorn]] · [[Gwilym Bernhardt II|Gwilym Bernhardt]] · [[Peadar MacPherson II|Peadar MacPherson]]
+- [[Stadtverwaltung Firbrook II|Stadtverwaltung Firbrook]] · [[Herluin II|Herluin]] · [[Senovira II|Senovira]] · [[Morven II|Morven]] · [[Mairi II|Mairi]] · [[Fürst Gethin II|Fürst Gethin]] · [[Florent II|Florent]] · [[Fionnán II|Fionnán]] · [[Bronwen Ó Ceallaigh II|Bronwen Ó Ceallaigh]] · [[Spital der Nuala (Neustadt) II|Spital der Nuala (Neustadt)]] · [[Strohsterne am größten Bergahorn II|Strohsterne am größten Bergahorn]] · [[Gwilym Bernhardt II|Gwilym Bernhardt]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer II#ST-65 · Spital der Nuala · A|Gebaeudefuehrer › ST-65 · Spital der Nuala · A]]

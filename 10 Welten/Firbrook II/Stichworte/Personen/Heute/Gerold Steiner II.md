@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat sich den Witz über seinen Namen so oft angehört, dass er ihn auf die Kisten gedruckt hat: „Steiners Sprudel“
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Leif Ketelsen II|Leif Ketelsen]] · [[Ambigatosring II|Ambigatosring]]
+- [[Unterstadt II|Unterstadt]] · [[Benno Volkmann II|Benno Volkmann]] · [[Fergal Daly II|Fergal Daly]] · [[Leif Ketelsen II|Leif Ketelsen]] · [[Ambigatosring II|Ambigatosring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

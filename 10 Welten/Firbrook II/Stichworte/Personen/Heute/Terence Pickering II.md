@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt seit vierzig Jahren dieselben Walzer und behauptet, sie würden jedes Jahr schneller
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Gary Langley II|Gary Langley]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Amber Prescott II|Amber Prescott]] · [[Gary Langley II|Gary Langley]] · [[Mirren Hargreaves II|Mirren Hargreaves]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

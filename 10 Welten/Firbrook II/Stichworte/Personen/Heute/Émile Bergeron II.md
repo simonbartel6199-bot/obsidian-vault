@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - aus Candlewick, fährt die Pass-Tour im T-Roc und ist im Winter manchmal der Einzige, der durchkommt; spielt im Winter abends Eishockey auf dem Miner's Lake
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Miner's Lake II|Miner's Lake]]
+- [[Candlewick II|Candlewick]] · [[Yannick Arsenault II|Yannick Arsenault]] · [[Miner's Lake II|Miner's Lake]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

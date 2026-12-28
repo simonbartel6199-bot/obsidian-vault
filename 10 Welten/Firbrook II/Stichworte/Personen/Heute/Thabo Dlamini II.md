@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dehnt sich vor jeder Übung und überredet andere, mitzumachen
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Unterstadt II|Unterstadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Ruairi O'Sullivan II|Ruairi O'Sullivan]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

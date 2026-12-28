@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kauft Käse bei Lorenz Wiegand und Lamm bei Morag Hamilton
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Mathis Barbier II|Mathis Barbier]] · [[Maude Gingras II|Maude Gingras]] · [[Burgweg II|Burgweg]] · [[Sonnenfeuer II|Sonnenfeuer]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Morag Hamilton II|Morag Hamilton]]
+- [[Unterstadt II|Unterstadt]] · [[Alwyn von Eporedor II|Alwyn von Eporedor]] · [[Florent Masson II|Florent Masson]] · [[Lorcan Brassard II|Lorcan Brassard]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Mathis Barbier II|Mathis Barbier]] · [[Maude Gingras II|Maude Gingras]] · [[Morag Hamilton II|Morag Hamilton]] · [[Burgweg II|Burgweg]] · [[Sonnenfeuer II|Sonnenfeuer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Burg und Burgweg|Buch_der_Menschen_Firbrook › Burg und Burgweg]]

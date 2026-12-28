@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will Tierärztin werden, seit Aoife Sheehan ihr ein Lamm hat halten lassen
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Clodagh Brunel II|Clodagh Brunel]] · [[Fischerwiek II|Fischerwiek]] · [[Aoife Sheehan II|Aoife Sheehan]]
+- [[Unterstadt II|Unterstadt]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Aoife Sheehan II|Aoife Sheehan]] · [[Clodagh Brunel II|Clodagh Brunel]] · [[Morag Hamilton II|Morag Hamilton]] · [[Fischerwiek II|Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

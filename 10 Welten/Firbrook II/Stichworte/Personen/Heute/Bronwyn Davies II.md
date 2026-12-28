@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Melitta Mann II|Melitta Mann]] · [[Philippa Stewart II|Philippa Stewart]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Julie Voss II|Julie Voss]] · [[Melitta Mann II|Melitta Mann]] · [[Philippa Stewart II|Philippa Stewart]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]

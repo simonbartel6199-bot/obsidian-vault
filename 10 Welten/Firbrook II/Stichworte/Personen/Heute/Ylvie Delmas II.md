@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt bei Kalle Weir ihr Rad reparieren und bezahlt in Zimtschnecken
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Kalle Weir II|Kalle Weir]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Fabien Delmas II|Fabien Delmas]] · [[Kalle Weir II|Kalle Weir]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

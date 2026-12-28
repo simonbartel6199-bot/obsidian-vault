@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fragt lieber einmal zu viel nach als einmal zu wenig und lässt sich von keiner Geschichte beeindrucken, die sie nicht nachprüfen konnte
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Christophe Thibodeau II|Christophe Thibodeau]]
+- [[Neelville II|Neelville]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Christophe Thibodeau II|Christophe Thibodeau]] · [[Clémence Brion II|Clémence Brion]] · [[Maxime Thibodeau II|Maxime Thibodeau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

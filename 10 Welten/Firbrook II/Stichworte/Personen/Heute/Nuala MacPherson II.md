@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alisons Mutter; spinnt die Wolle der Schafe und ist in der Käserei immer noch die Schnellste
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Peadar MacPherson II|Peadar MacPherson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gartenfeld um den Proinsiasplatz, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße II|FitzHamonstraße]] · [[Proinsiasplatz II|Proinsiasplatz]] · [[Neustadt II|Neustadt]]
+- [[Gartenfeld II|Gartenfeld]] · [[Lucille Cloutier II|Lucille Cloutier]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße II|FitzHamonstraße]] · [[Proinsiasplatz II|Proinsiasplatz]] · [[Neustadt II|Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

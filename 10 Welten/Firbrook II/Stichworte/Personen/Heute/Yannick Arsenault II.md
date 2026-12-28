@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - gelernter Krankenpfleger, hat den Dienst vor fünfzehn Jahren mit zwei Autos gegründet; macht die Dienstpläne nachts am Küchentisch und nimmt Touren nach Candlewick am liebsten selbst
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Aubry-Ring II|Aubry-Ring]] · [[Candlewick II|Candlewick]]
+- [[Kirchacker II|Kirchacker]] · [[Anwyll Bonnel II|Anwyll Bonnel]] · [[Aoife Kearney II|Aoife Kearney]] · [[Émile Bergeron II|Émile Bergeron]] · [[Aubry-Ring II|Aubry-Ring]] · [[Candlewick II|Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Bryony Mercer II|Bryony Mercer]] · [[Iain Doucet II|Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven) II|Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße II|Blandovikastraße]] · [[Lindberg-Hof II|Lindberg-Hof]]
+- [[Glenhaven II|Glenhaven]] · [[Antke Lindberg II|Antke Lindberg]] · [[Bryony Mercer II|Bryony Mercer]] · [[Iain Doucet II|Iain Doucet]] · [[Gasthäuser mit Frühstückspension (Glenhaven) II|Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße II|Blandovikastraße]] · [[Lindberg-Hof II|Lindberg-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

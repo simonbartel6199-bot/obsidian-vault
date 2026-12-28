@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jungpferde hinauf, Stuten und Arbeitspferde bleiben unten
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Klosterbrunn II|Klosterbrunn]] · [[Roy Crabtree II|Roy Crabtree]] · [[Bláithín Tessier II|Bláithín Tessier]]
+- [[Glenhaven II|Glenhaven]] · [[Bláithín Tessier II|Bláithín Tessier]] · [[Fearghal Cyr II|Fearghal Cyr]] · [[Kyle Giguère II|Kyle Giguère]] · [[Mélodie Sousa II|Mélodie Sousa]] · [[Odette Leduc II|Odette Leduc]] · [[Roy Crabtree II|Roy Crabtree]] · [[Ysaline Cyr II|Ysaline Cyr]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

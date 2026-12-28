@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Frau von Yves Boudreau und Tochter von Berthe Fréchette; verkauft die alten Kartoffelsorten des Hofs auf dem Wochenmarkt
 
 ## Verbunden mit
-- [[Boudreau-Hof II|Boudreau-Hof]] · [[Yves Boudreau II|Yves Boudreau]] · [[Berthe Fréchette II|Berthe Fréchette]]
+- [[Boudreau-Hof II|Boudreau-Hof]] · [[Berthe Fréchette II|Berthe Fréchette]] · [[Gabin Boudreau II|Gabin Boudreau]] · [[Yannick Morin II|Yannick Morin]] · [[Yves Boudreau II|Yves Boudreau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Die Stände des Wochenmarkts|Buch_der_Menschen_Firbrook › Die Stände des Wochenmarkts]]

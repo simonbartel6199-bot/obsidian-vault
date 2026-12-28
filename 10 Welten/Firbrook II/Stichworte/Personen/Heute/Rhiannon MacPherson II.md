@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 150 ha Weide und Wiese
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]] · [[Dónal MacPherson II|Dónal MacPherson]] · [[Hauptplatz II|Hauptplatz]] · [[Firwater II|Firwater]] · [[Unterstadt II|Unterstadt]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Ariane Dufour II|Ariane Dufour]] · [[Cilian MacPherson II|Cilian MacPherson]] · [[Frédérique MacRae II|Frédérique MacRae]] · [[Kyle Giguère II|Kyle Giguère]] · [[Dónal MacPherson II|Dónal MacPherson]] · [[Hauptplatz II|Hauptplatz]] · [[Firwater II|Firwater]] · [[Unterstadt II|Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

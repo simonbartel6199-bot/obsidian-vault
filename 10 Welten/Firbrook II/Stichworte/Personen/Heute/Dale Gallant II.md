@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß als Erster, ob gespielt werden kann, wenn es geschneit hat
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Alan Crawford II|Alan Crawford]] · [[Jake Ellison II|Jake Ellison]] · [[Lucas Simard II|Lucas Simard]] · [[Maja Thomson II|Maja Thomson]]
+- [[Kirchacker II|Kirchacker]] · [[Alan Crawford II|Alan Crawford]] · [[Jake Ellison II|Jake Ellison]] · [[Lisette Bouvier II|Lisette Bouvier]] · [[Lucas Simard II|Lucas Simard]] · [[Maja Thomson II|Maja Thomson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Stadion und Festwiese|Buch_der_Menschen_Firbrook › Stadion und Festwiese]]

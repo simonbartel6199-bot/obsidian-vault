@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - schlank, schmales Gesicht, kurze silberne Haare; Tierärztin mit Praxis im Viertel, kommt, wenn das Wartezimmer leer ist; Expertin der Wehr für Tiere, leitet im Jahreslauf die Übungen zur Tierrettung
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Aoife Sheehan II|Aoife Sheehan]]
 
 ## Fundstellen
 - [[Personenband_Feuerwehr II#Loser Kern|Personenband_Feuerwehr › Loser Kern]]

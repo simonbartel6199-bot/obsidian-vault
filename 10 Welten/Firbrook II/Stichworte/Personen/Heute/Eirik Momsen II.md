@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Predigt kurz, damit die Kinder sitzen bleiben, und hält die Kita der Gemeinde für sein wichtigstes Amt
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Margaret Wainwright II|Margaret Wainwright]]
+- [[Fischerwiek II|Fischerwiek]] · [[Margaret Wainwright II|Margaret Wainwright]] · [[Nele Vasseur II|Nele Vasseur]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

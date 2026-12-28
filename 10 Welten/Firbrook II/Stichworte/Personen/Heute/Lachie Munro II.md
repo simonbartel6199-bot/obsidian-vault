@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- [[Munro-Hof II|Munro-Hof]]
+- [[Munro-Hof II|Munro-Hof]] · [[Fenella Munro II|Fenella Munro]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

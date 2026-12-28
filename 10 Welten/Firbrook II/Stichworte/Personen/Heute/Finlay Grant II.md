@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Karsten Bier II|Karsten Bier]] · [[Róisín Doyle II|Róisín Doyle]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[MacPherson-Hof II|MacPherson-Hof]]
+- [[Neustadt II|Neustadt]] · [[Alison MacPherson II|Alison MacPherson]] · [[Benoît MacRae II|Benoît MacRae]] · [[Karsten Bier II|Karsten Bier]] · [[Róisín Doyle II|Róisín Doyle]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[MacPherson-Hof II|MacPherson-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

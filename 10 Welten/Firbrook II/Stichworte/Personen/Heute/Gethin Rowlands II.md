@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ortsbürgermeister, fraktionslos; Doppelrolle: Schreiner an der Main Street, der die Galerien und Scheinfassaden repariert; unterbricht die Ratssitzung, solange draußen der Passbus hält
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Main Street II|Main Street]]
+- [[Candlewick II|Candlewick]] · [[Callum Strachan II|Callum Strachan]] · [[Tegan Hynes II|Tegan Hynes]] · [[Main Street II|Main Street]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.3 · Candlewick|Oeffentliches_Netz › 3.3 · Candlewick]]

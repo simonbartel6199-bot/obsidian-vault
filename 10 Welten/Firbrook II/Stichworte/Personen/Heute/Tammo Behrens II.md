@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Behauptet, der Uhrenturm des Gymnasiums gehe eine halbe Minute nach, und hat es der Schule schon dreimal schriftlich gegeben
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Jan G. Sund II|Jan G. Sund]] · [[Lenny Gerlach II|Lenny Gerlach]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek II|Fischerwiek]] · [[Craig Cunningham II|Craig Cunningham]] · [[Jan G. Sund II|Jan G. Sund]] · [[Lenny Gerlach II|Lenny Gerlach]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

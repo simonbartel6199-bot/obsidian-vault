@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - spielte selbst in der Frauenmannschaft, bis das Knie nicht mehr wollte; die jüngste Präsidentin in der Geschichte des Vereins, gewählt mit den Stimmen der Fanabteilung
 
 ## Verbunden mit
-- [[Firbrook Athletic 1900 II|Firbrook Athletic 1900]]
+- [[Firbrook Athletic 1900 II|Firbrook Athletic 1900]] · [[Federica Bianchi II|Federica Bianchi]]
 
 ## Fundstellen
 - [[Vereinsbuch_Fussball II#Präsidium des e. V.|Vereinsbuch_Fussball › Präsidium des e. V.]]

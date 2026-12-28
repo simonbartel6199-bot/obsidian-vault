@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Expertin der Wehr für Strom und Energie; leitet im Jahreslauf die Übungen an Leitungen und elektrischen Anlagen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Steven Mackenzie II|Steven Mackenzie]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

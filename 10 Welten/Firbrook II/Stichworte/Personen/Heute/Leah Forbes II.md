@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - sitzt im Vorzimmer unter dem Uhrenturm
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Dennis Fowler II|Dennis Fowler]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Schulzentrum|Buch_der_Menschen_Firbrook › Schulzentrum]]

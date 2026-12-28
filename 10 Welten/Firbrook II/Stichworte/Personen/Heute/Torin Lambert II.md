@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alpmeister der Almgenossenschaft Warmes Land
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Eirik Hansen II|Eirik Hansen]] · [[Warmes Land II|Warmes Land]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
+- [[Neelville II|Neelville]] · [[Aideen Lambert II|Aideen Lambert]] · [[Eirik Hansen II|Eirik Hansen]] · [[Elouan Lambert II|Elouan Lambert]] · [[Idun Paulsen II|Idun Paulsen]] · [[Marit Ek II|Marit Ek]] · [[Warmes Land II|Warmes Land]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

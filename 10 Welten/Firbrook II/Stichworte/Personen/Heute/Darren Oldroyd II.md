@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat im Garten einen Teich angelegt, in dem mehr Frösche sitzen als bei allen Nachbarn zusammen
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Ategnatastraße II|Ategnatastraße]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Harris Oldroyd II|Harris Oldroyd]] · [[Kit Midgley II|Kit Midgley]] · [[Vicky Oldroyd II|Vicky Oldroyd]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

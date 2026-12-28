@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wehrführer; Doppelrolle: Zimmermann mit eigener Zimmerei, pflegt die Blockbau-Obergeschosse und liefert Holzarbeit aus dem Tal (Kapitel 2.4, W3)
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Freiwillige Feuerwehr Neelville II|Freiwillige Feuerwehr Neelville]]
+- [[Neelville II|Neelville]] · [[Freiwillige Feuerwehr Neelville II|Freiwillige Feuerwehr Neelville]] · [[Aurélie Dupuis II|Aurélie Dupuis]] · [[Freya Wiese II|Freya Wiese]] · [[Keno Johannsen II|Keno Johannsen]] · [[Lars Detlefsen II|Lars Detlefsen]] · [[Marthe Lefebvre II|Marthe Lefebvre]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.2 · Neelville|Oeffentliches_Netz › 3.2 · Neelville]]

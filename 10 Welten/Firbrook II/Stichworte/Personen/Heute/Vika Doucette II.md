@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jeden Baum im Wald beim Namen und lässt jede neue erste Klasse einen pflanzen
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]]
+- [[Bethany Crowther II|Bethany Crowther]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Themenband_Bildung II#2 · Grundschulen und Dorfschule|Themenband_Bildung › 2 · Grundschulen und Dorfschule]]

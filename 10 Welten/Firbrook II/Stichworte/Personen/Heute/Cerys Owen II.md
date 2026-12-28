@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Backt die Kuchen selbst und stellt im Sommer Tische auf die Kalksteinplatten am Wasser; sonntags ist kein Platz frei, und die Enten wissen das auch
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Doris Sherwood II|Doris Sherwood]] · [[Gilbert Bouchard II|Gilbert Bouchard]] · [[Kate Holden II|Kate Holden]] · [[Nora Hesse II|Nora Hesse]] · [[Till Sutcliffe II|Till Sutcliffe]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Doris Sherwood II|Doris Sherwood]] · [[Gilbert Bouchard II|Gilbert Bouchard]] · [[Kate Holden II|Kate Holden]] · [[Leah Laflamme II|Leah Laflamme]] · [[Nora Hesse II|Nora Hesse]] · [[Till Sutcliffe II|Till Sutcliffe]] · [[Tim Buktu II|Tim Buktu]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

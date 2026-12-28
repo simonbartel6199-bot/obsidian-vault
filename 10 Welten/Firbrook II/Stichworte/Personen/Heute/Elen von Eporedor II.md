@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - studiert Geschichte und betreut den Lesesaal in Wohnturm 5 der Burg
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bela Gerung II|Bela Gerung]] · [[Alwyn von Eporedor II|Alwyn von Eporedor]] · [[Isla-Hochschule II|Isla-Hochschule]]
+- [[Unterstadt II|Unterstadt]] · [[Alwyn von Eporedor II|Alwyn von Eporedor]] · [[Bela Gerung II|Bela Gerung]] · [[Isla-Hochschule II|Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Burg und Burgweg|Buch_der_Menschen_Firbrook › Burg und Burgweg]]

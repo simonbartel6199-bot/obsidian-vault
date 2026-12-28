@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt im Saloon kein Lied über Bergleute spielen, das sie nicht vorher gehört hat
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Megan Sutherland II|Megan Sutherland]] · [[Owain Hughes II|Owain Hughes]] · [[Main Street II|Main Street]] · [[Glenhaven II|Glenhaven]]
+- [[Candlewick II|Candlewick]] · [[Alasdair Ross II|Alasdair Ross]] · [[Megan Sutherland II|Megan Sutherland]] · [[Owain Hughes II|Owain Hughes]] · [[Paul Lahner II|Paul Lahner]] · [[Main Street II|Main Street]] · [[Glenhaven II|Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Main Street|Buch_der_Menschen_Doerfer › Main Street]]

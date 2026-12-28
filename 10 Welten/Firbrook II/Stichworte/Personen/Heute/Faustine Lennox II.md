@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Telefoniert jede Woche mit Pascale Robichaud; die beiden tauschen Betten und Personal, wenn es eng wird
 
 ## Verbunden mit
-- [[Pascale Robichaud II|Pascale Robichaud]]
+- [[Jannis Brodersen II|Jannis Brodersen]] · [[Pascale Robichaud II|Pascale Robichaud]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung II#Haus MacPhail am Krankenhaus|Themenband_Gesundheitsversorgung › Haus MacPhail am Krankenhaus]]

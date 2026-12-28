@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]]
+- [[Unterstadt II|Unterstadt]] · [[Caryl Patterson II|Caryl Patterson]] · [[Morag Tait II|Morag Tait]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - plant die Touren so, dass jede Familie möglichst immer dieselben Gesichter sieht; hält den Dienstplan auf Papier, weil das Programm „zu wenig Ahnung von Menschen“ habe
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]]
+- [[Gartenfeld II|Gartenfeld]] · [[Benoît Lévesque II|Benoît Lévesque]] · [[Kamau Guillot II|Kamau Guillot]] · [[Maja Donnelly II|Maja Donnelly]] · [[Monique Texier II|Monique Texier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

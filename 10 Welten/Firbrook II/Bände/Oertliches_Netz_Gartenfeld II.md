@@ -121,6 +121,8 @@ dokumentart: kanon
 | Amara Traoré → Asaf McMillan | Erzieherin in der Kita am Feldrand, die McMillan leitet |
 | Mateo Ferreira → Leonard Fink | spielt donnerstags mit dem Schachclub, dessen Vorsitzender er ist, im Lesesaal der Stadtbibliothek (Neustadt) |
 | Svea Dahl → Pauline Fortin | rudert im Ruderclub Firwater, den Fortin leitet |
+| Frédérique MacRae ↔ Josefine Moulin | befreundet; hat alle ihre Tattoos gestochen (Unterstadt) |
+| Theodore Blackie ↔ Josefine Moulin | stehen im Lager 9 zusammen hinter der Theke (Unterstadt) |
 
 ### MacPherson-Hof
 

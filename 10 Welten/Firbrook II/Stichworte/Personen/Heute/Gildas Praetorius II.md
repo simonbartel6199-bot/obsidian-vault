@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führungen im Museum im Roten Turm, Spenden für den Turm (Kapitel 2)
 
 ## Verbunden mit
-- 
+- [[Sylvie Gagnon II|Sylvie Gagnon]] · [[Victorine Monti II|Victorine Monti]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine II#Turmverein|Buch_der_kleinen_Vereine › Turmverein]]

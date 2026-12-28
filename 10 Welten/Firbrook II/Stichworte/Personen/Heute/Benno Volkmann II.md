@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Leif Ketelsen II|Leif Ketelsen]]
+- [[Unterstadt II|Unterstadt]] · [[Gerold Steiner II|Gerold Steiner]] · [[Kian Volkmann II|Kian Volkmann]] · [[Leif Ketelsen II|Leif Ketelsen]] · [[Roy Crabtree II|Roy Crabtree]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

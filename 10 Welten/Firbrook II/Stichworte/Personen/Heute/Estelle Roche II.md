@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Marthe Lefebvre II|Marthe Lefebvre]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
+- [[Neelville II|Neelville]] · [[Armand Roche II|Armand Roche]] · [[Margot Roche II|Margot Roche]] · [[Marthe Lefebvre II|Marthe Lefebvre]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

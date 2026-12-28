@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Außengebiete, Einzelhöfe)
 
 ## Verbunden mit
-- [[Boudreau-Hof II|Boudreau-Hof]]
+- [[Boudreau-Hof II|Boudreau-Hof]] · [[Johanne Boudreau II|Johanne Boudreau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

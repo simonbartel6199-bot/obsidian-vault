@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hilft samstags im Hofladen der Eks aus, weil sie dort aufgewachsen ist
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Annaig Le Floch II|Annaig Le Floch]]
+- [[Neelville II|Neelville]] · [[Annaig Le Floch II|Annaig Le Floch]] · [[Marit Ek II|Marit Ek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

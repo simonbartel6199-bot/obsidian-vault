@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft jeden Morgen den Burgweg hinauf, auch bei Schnee
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bela Gerung II|Bela Gerung]] · [[Conor MacQuarrie II|Conor MacQuarrie]] · [[Freya Sinclair II|Freya Sinclair]] · [[Torin Ashby II|Torin Ashby]] · [[Burgweg II|Burgweg]]
+- [[Unterstadt II|Unterstadt]] · [[Alwyn von Eporedor II|Alwyn von Eporedor]] · [[Bela Gerung II|Bela Gerung]] · [[Conor MacQuarrie II|Conor MacQuarrie]] · [[Freya Sinclair II|Freya Sinclair]] · [[Lorcan Brassard II|Lorcan Brassard]] · [[Torin Ashby II|Torin Ashby]] · [[Burgweg II|Burgweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Burg und Burgweg|Buch_der_Menschen_Firbrook › Burg und Burgweg]]

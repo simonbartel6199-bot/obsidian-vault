@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Muirnes Trift II|Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker II|Kirchacker]] · [[Karine Ouellet II|Karine Ouellet]] · [[Muirnes Trift II|Muirnes Trift]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

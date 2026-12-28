@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 150 ha Weide und Wiese
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]] · [[Dónal MacPherson II|Dónal MacPherson]] · [[Hauptplatz II|Hauptplatz]] · [[Éléonore Lecomte II|Éléonore Lecomte]] · [[Firwater II|Firwater]] · [[Unterstadt II|Unterstadt]] · [[Saoirse Lavoie II|Saoirse Lavoie]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Ciannait Cormier II|Ciannait Cormier]] · [[Rhiannon MacPherson II|Rhiannon MacPherson]] · [[Saoirse Lavoie II|Saoirse Lavoie]] · [[Wade Coombs II|Wade Coombs]] · [[Éléonore Lecomte II|Éléonore Lecomte]] · [[Dónal MacPherson II|Dónal MacPherson]] · [[Hauptplatz II|Hauptplatz]] · [[Firwater II|Firwater]] · [[Unterstadt II|Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

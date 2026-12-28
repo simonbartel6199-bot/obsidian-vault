@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Hausnummer in seinem Bezirk und die Hunde dahinter
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Unterstadt II|Unterstadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Céline Marchand II|Céline Marchand]] · [[Margarete Hartwig II|Margarete Hartwig]] · [[Siobhan O'Sullivan II|Siobhan O'Sullivan]] · [[Thabo Dlamini II|Thabo Dlamini]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

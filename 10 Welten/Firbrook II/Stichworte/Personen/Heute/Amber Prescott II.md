@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt Janet Townsend ihr Zimmer jedes Jahr frei halten, auch wenn andere mehr zahlen würden
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Janet Townsend II|Janet Townsend]] · [[Noel Winterbottom II|Noel Winterbottom]] · [[Roy Crabtree II|Roy Crabtree]] · [[Adventsball im Kurhotel II|Adventsball im Kurhotel]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Bérénice Fitz-Néel II|Bérénice Fitz-Néel]] · [[Janet Townsend II|Janet Townsend]] · [[Noel Winterbottom II|Noel Winterbottom]] · [[Roy Crabtree II|Roy Crabtree]] · [[Terence Pickering II|Terence Pickering]] · [[Adventsball im Kurhotel II|Adventsball im Kurhotel]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

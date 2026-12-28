@@ -20,7 +20,7 @@ Almhütte mit Stall · Nordosten, unter dem Edelweißkopf, ca. 2.160 m
 - Lage und Höhe: Nordosten, unter dem Edelweißkopf, ca. 2.160 m
 
 ## Verbunden mit
-- [[Gebirge II|Gebirge]] · [[Almhütten (Gebirge) II|Almhütten (Gebirge)]] · [[Edelweißkopf II|Edelweißkopf]] · [[Aoibhinn Larochelle II|Aoibhinn Larochelle]]
+- [[Gebirge II|Gebirge]] · [[Almhütten (Gebirge) II|Almhütten (Gebirge)]] · [[Edelweißkopf II|Edelweißkopf]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]

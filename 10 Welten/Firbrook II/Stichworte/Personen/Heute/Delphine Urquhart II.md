@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Cathal Gauthier II|Cathal Gauthier]] · [[Gwilym Thériault II|Gwilym Thériault]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]

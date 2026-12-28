@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - malt mit den Kindern die Fahrzeuge der Wehr nach und hängt die Bilder ins Gerätehaus
 
 ## Verbunden mit
-- [[Bjarnasonweg II|Bjarnasonweg]] · [[Kirchacker II|Kirchacker]] · [[Arran Klee II|Arran Klee]]
+- [[Zuri Diallo II|Zuri Diallo]] · [[Bjarnasonweg II|Bjarnasonweg]] · [[Kirchacker II|Kirchacker]] · [[Arran Klee II|Arran Klee]]
 
 ## Fundstellen
 - [[Themenband_Kitas II#2 · Die Kitas der Stadt|Themenband_Kitas › 2 · Die Kitas der Stadt]]

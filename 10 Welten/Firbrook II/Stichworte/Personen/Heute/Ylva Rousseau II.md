@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - seit acht Jahren in Neelville; hält den Gottesdienst zum Erntedank im Gastgarten des Cafés, weil die Kirche zu klein ist. *(Ortsband Neelville)*
 
 ## Verbunden mit
-- [[Neelville II|Neelville]]
+- [[Neelville II|Neelville]] · [[Gregor Janisch II|Gregor Janisch]] · [[Mireille Vidal II|Mireille Vidal]] · [[Solveig Iversen II|Solveig Iversen]]
 
 ## Fundstellen
 - [[Ortsband_Neelville II#Was das Dorf selbst hat|Ortsband_Neelville › Was das Dorf selbst hat]]

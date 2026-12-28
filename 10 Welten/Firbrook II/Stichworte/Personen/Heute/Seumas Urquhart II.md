@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die älteste Schafherde der Stadt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Gregor Urquhart II|Gregor Urquhart]]
+- [[Unterstadt II|Unterstadt]] · [[Finlay Hamilton II|Finlay Hamilton]] · [[Gregor Urquhart II|Gregor Urquhart]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

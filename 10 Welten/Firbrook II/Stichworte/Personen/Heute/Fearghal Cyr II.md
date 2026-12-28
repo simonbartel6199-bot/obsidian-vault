@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Dörfer, Glenhaven, Höfe)
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Roxanne Leduc II|Roxanne Leduc]]
+- [[Glenhaven II|Glenhaven]] · [[Mélodie Sousa II|Mélodie Sousa]] · [[Roxanne Leduc II|Roxanne Leduc]] · [[Áine Ó Laoghaire II|Áine Ó Laoghaire]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Glenhaven Ring GmbH II|Glenhaven Ring GmbH]]
+- [[Glenhaven II|Glenhaven]] · [[Glenhaven Ring GmbH II|Glenhaven Ring GmbH]] · [[Gilles Arsenault II|Gilles Arsenault]] · [[Jenna Maddox II|Jenna Maddox]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.1 · Glenhaven|Oeffentliches_Netz › 3.1 · Glenhaven]]

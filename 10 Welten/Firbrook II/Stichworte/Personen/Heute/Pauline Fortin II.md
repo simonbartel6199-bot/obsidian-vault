@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - trainiert das Schulrudern
 
 ## Verbunden mit
-- 
+- [[Svea Dahl II|Svea Dahl]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine II#Ruderclub Firwater|Buch_der_kleinen_Vereine › Ruderclub Firwater]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat ein Schild an die Tür gehängt, auf dem die Preise in Zimtschnecken stehen, und Ole Andersen liefert sie ihm
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Ole Andersen II|Ole Andersen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Matt B. Rötchen II|Matt B. Rötchen]] · [[Ylvie Delmas II|Ylvie Delmas]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Ole Andersen II|Ole Andersen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

@@ -125,6 +125,9 @@ dokumentart: kanon
 | Cailean Iwanow ↔ Nele Vasseur | arbeiten in derselben Kita |
 | Yannick Morin → Johanne Boudreau | bezieht die Kartoffeln für die Mensa vom Boudreau-Hof |
 | Yannick Morin → Allan Munro | bezieht das Mehl für die Mensa vom Munro-Hof |
+| Vanessa Bartel ↔ Simon Bartel | Mutter und Sohn (Kirchacker) |
+| Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
+| Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |
 
 ### Almen im Westen
 

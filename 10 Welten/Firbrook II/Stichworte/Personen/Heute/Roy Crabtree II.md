@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die Pferde im Stall, Glühwein am Tor
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Amber Prescott II|Amber Prescott]] · [[Janet Townsend II|Janet Townsend]] · [[Noel Winterbottom II|Noel Winterbottom]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Amber Prescott II|Amber Prescott]] · [[Benno Volkmann II|Benno Volkmann]] · [[Janet Townsend II|Janet Townsend]] · [[Leif Ketelsen II|Leif Ketelsen]] · [[Noel Winterbottom II|Noel Winterbottom]] · [[Roxanne Leduc II|Roxanne Leduc]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

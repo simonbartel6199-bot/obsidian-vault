@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - → Buch der Menschen Firbrook, Klosterbrunn
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Bethany Crowther II|Bethany Crowther]] · [[Mönchsufer II|Mönchsufer]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Bethany Crowther II|Bethany Crowther]] · [[Hannah Sutherland II|Hannah Sutherland]] · [[Megan Bramwell II|Megan Bramwell]] · [[Mönchsufer II|Mönchsufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Krankenhaus und Mönchsufer|Buch_der_Menschen_Firbrook › Krankenhaus und Mönchsufer]]

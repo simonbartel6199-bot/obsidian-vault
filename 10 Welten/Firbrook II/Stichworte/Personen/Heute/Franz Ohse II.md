@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kühe bleiben unten, das Jungvieh geht hinauf
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Konstantin Opel II|Konstantin Opel]] · [[Frank Reich II|Frank Reich]]
+- [[Glenhaven II|Glenhaven]] · [[Frank Reich II|Frank Reich]] · [[Konstantin Opel II|Konstantin Opel]] · [[Ole Ek II|Ole Ek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

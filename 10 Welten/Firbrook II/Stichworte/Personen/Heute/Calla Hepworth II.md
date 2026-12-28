@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt die Einkaufszettel ihrer Vermieterin in einer Schrift aus dem dreizehnten Jahrhundert, bis Mildred sie lesen lernt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Isla-Hochschule II|Isla-Hochschule]] · [[Mildred Redfern II|Mildred Redfern]] · [[Sabine Metcalfe II|Sabine Metcalfe]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Isla-Hochschule II|Isla-Hochschule]] · [[Daireann Egan II|Daireann Egan]] · [[Ffion Jenkins II|Ffion Jenkins]] · [[Mildred Redfern II|Mildred Redfern]] · [[Sabine Metcalfe II|Sabine Metcalfe]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat ihr Werkzeug nach Farben sortiert und weiß sofort, wer sich etwas geliehen hat
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Axel Schweiß II|Axel Schweiß]] · [[Ciara Hadley II|Ciara Hadley]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]

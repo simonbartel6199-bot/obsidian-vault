@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gärtnerin, Hauptfriedhof
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Perrine Prieto II|Perrine Prieto]]
+- [[Stadtwerke II|Stadtwerke]] · [[Felicity Bentley II|Felicity Bentley]] · [[Freya Nilsson II|Freya Nilsson]] · [[Perrine Prieto II|Perrine Prieto]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

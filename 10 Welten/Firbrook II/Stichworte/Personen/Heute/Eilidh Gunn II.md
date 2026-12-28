@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Candlewick
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]]
+- [[Candlewick II|Candlewick]] · [[Fia Rees II|Fia Rees]] · [[Isla Penry II|Isla Penry]] · [[Ruth MacEachern II|Ruth MacEachern]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick II#Was das Dorf selbst hat|Ortsband_Candlewick › Was das Dorf selbst hat]]

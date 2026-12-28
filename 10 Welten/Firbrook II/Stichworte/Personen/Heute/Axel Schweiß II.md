@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sein Bruder arbeitet in einer Parfümerie; bei Familienfesten heißt es, die beiden glichen sich aus
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Noah Kamp II|Noah Kamp]] · [[Scott Moreau II|Scott Moreau]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Noah Kamp II|Noah Kamp]] · [[Scott Moreau II|Scott Moreau]] · [[Tamsin Polglase II|Tamsin Polglase]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]

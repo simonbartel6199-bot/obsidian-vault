@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weihnachtslieder auf der Fiedel am Fenster über der Gracht
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Dario Russo II|Dario Russo]]
+- [[Gartenfeld II|Gartenfeld]] · [[Dario Russo II|Dario Russo]] · [[Josefine Moulin II|Josefine Moulin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Kanalviertel|Buch_der_Menschen_Firbrook › Im Kanalviertel]]

@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Singt Bass im Kirchenchor bei Nerys Bowen und ist dessen Vorsitzender
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Ategnatastraße II|Ategnatastraße]] · [[Gemma Fairfax II|Gemma Fairfax]] · [[Nerys Bowen II|Nerys Bowen]]
+- [[Unterstadt II|Unterstadt]] · [[Gemma Fairfax II|Gemma Fairfax]] · [[Nerys Bowen II|Nerys Bowen]] · [[Nora Fairfax II|Nora Fairfax]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

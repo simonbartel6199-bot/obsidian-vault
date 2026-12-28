@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Käsepreis II|Käsepreis]] · [[Warmes Land II|Warmes Land]]
+- [[Neelville II|Neelville]] · [[Agathe Perrin II|Agathe Perrin]] · [[Annaig Le Floch II|Annaig Le Floch]] · [[Bente Martens II|Bente Martens]] · [[Bláithín Tessier II|Bláithín Tessier]] · [[Fintan Desrosiers II|Fintan Desrosiers]] · [[Florent Masson II|Florent Masson]] · [[Mireille Vidal II|Mireille Vidal]] · [[Ole Ek II|Ole Ek]] · [[Torin Lambert II|Torin Lambert]] · [[Yannick Bouffard II|Yannick Bouffard]] · [[Käsepreis II|Käsepreis]] · [[Warmes Land II|Warmes Land]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Rinder mit Kyle Giguère hinauf; Mylène führt die Abtriebe der kleineren Höfe zusammen
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Biberweiher II|Biberweiher]] · [[Rowan Paradis II|Rowan Paradis]] · [[Sommerweiden II|Sommerweiden]] · [[Kyle Giguère II|Kyle Giguère]]
+- [[Glenhaven II|Glenhaven]] · [[Aoibhinn Larochelle II|Aoibhinn Larochelle]] · [[Colm Ó Laoghaire II|Colm Ó Laoghaire]] · [[Elspeth Rochon II|Elspeth Rochon]] · [[Kyle Giguère II|Kyle Giguère]] · [[Rowan Paradis II|Rowan Paradis]] · [[Biberweiher II|Biberweiher]] · [[Sommerweiden II|Sommerweiden]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

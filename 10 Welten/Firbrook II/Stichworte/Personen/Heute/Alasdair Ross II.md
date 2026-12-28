@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in der Saloon-Bar am Freitag Fiddle, die Lieder, die seine Familie aus Übersee mitgebracht hat
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Rainer Zufall II|Rainer Zufall]] · [[Nationalpark II|Nationalpark]] · [[Cathal Street II|Cathal Street]]
+- [[Candlewick II|Candlewick]] · [[Kirsty Rankin II|Kirsty Rankin]] · [[Rainer Zufall II|Rainer Zufall]] · [[Nationalpark II|Nationalpark]] · [[Cathal Street II|Cathal Street]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

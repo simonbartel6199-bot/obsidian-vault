@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Freitags gibt es Fischstäbchen aus Saiblingen der Räucherei Eriksson, und das ist der einzige Tag ohne Reste
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]]
+- [[Fischerwiek II|Fischerwiek]] · [[Allan Munro II|Allan Munro]] · [[Johanne Boudreau II|Johanne Boudreau]] · [[Tjark Eriksson II|Tjark Eriksson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Schulzentrum|Buch_der_Menschen_Firbrook › Schulzentrum]]

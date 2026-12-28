@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läuft sonntags mit der ganzen Familie den Bannasteig hinauf zur Quelle
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Bannasteig II|Bannasteig]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Elsie Midgley II|Elsie Midgley]] · [[Kaja Nyström II|Kaja Nyström]] · [[Kit Midgley II|Kit Midgley]] · [[Bannasteig II|Bannasteig]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

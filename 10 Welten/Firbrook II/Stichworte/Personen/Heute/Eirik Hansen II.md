@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet bei offener Tür, und die Kinder des Dorfs stehen nach der Schule davor
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Aurélie Dupuis II|Aurélie Dupuis]] · [[Keno Johannsen II|Keno Johannsen]]
+- [[Neelville II|Neelville]] · [[Aurélie Dupuis II|Aurélie Dupuis]] · [[Keno Johannsen II|Keno Johannsen]] · [[Torin Lambert II|Torin Lambert]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

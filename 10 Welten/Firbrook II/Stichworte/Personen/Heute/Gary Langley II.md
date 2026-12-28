@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Winter spritzt er den Teich, damit das Eis glatt wird
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Al Arm II|Al Arm]] · [[Flynn Stanley II|Flynn Stanley]] · [[Pippa Worthington II|Pippa Worthington]] · [[Terence Pickering II|Terence Pickering]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Al Arm II|Al Arm]] · [[Flynn Stanley II|Flynn Stanley]] · [[Perrine Prieto II|Perrine Prieto]] · [[Pippa Worthington II|Pippa Worthington]] · [[Terence Pickering II|Terence Pickering]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kapitel 1
 
 ## Verbunden mit
-- [[Polizeiinspektion II|Polizeiinspektion]]
+- [[Polizeiinspektion II|Polizeiinspektion]] · [[Uta Brandt II|Uta Brandt]] · [[Werner G. Fahr II|Werner G. Fahr]]
 
 ## Fundstellen
 - [[Organisationsband_Polizei II#1 · Überblick, Träger und Finanzierung|Organisationsband_Polizei › 1 · Überblick, Träger und Finanzierung]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]] · [[Candlewick II|Candlewick]]
+- [[Neustadt II|Neustadt]] · [[Cathal Gauthier II|Cathal Gauthier]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]] · [[Candlewick II|Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Diviciacosstraße und Pilgerstraße|Buch_der_Menschen_Firbrook › Diviciacosstraße und Pilgerstraße]]

@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Main Street, Platz (GF BS-01)
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Chris T. Stollen II|Chris T. Stollen]] · [[Dale Hogan II|Dale Hogan]] · [[Main Street II|Main Street]] · [[Glenhaven II|Glenhaven]] · [[Fenwick Square II|Fenwick Square]]
+- [[Candlewick II|Candlewick]] · [[Chris T. Stollen II|Chris T. Stollen]] · [[Dale Hogan II|Dale Hogan]] · [[Gethin Rowlands II|Gethin Rowlands]] · [[Main Street II|Main Street]] · [[Glenhaven II|Glenhaven]] · [[Fenwick Square II|Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Main Street|Buch_der_Menschen_Doerfer › Main Street]]

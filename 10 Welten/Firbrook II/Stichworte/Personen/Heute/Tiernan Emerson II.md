@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Winterdienst in den Gassen
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Aengus Hackett II|Aengus Hackett]] · [[Aliza Le Meur II|Aliza Le Meur]] · [[Damhnait Spencer II|Damhnait Spencer]]
+- [[Stadtwerke II|Stadtwerke]] · [[Aengus Hackett II|Aengus Hackett]] · [[Aliza Le Meur II|Aliza Le Meur]] · [[Brian Power II|Brian Power]] · [[Damhnait Spencer II|Damhnait Spencer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

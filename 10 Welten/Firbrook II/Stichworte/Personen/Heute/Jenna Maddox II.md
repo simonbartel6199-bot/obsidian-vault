@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - auf Reisen zu den Serien
 
 ## Verbunden mit
-- [[Glenhaven Ring GmbH II|Glenhaven Ring GmbH]] · [[Salzpass II|Salzpass]] · [[Glenhaven II|Glenhaven]]
+- [[Glenhaven Ring GmbH II|Glenhaven Ring GmbH]] · [[Aisling Lapointe II|Aisling Lapointe]] · [[Salzpass II|Salzpass]] · [[Glenhaven II|Glenhaven]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#2.1 · Die Akteure|Oeffentliches_Netz › 2.1 · Die Akteure]]

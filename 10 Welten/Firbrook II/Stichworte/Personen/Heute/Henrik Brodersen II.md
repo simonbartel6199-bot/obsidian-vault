@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hinauf mit der Genossenschaft
 
 ## Verbunden mit
-- [[Neelville II|Neelville]]
+- [[Neelville II|Neelville]] · [[Céline Faure II|Céline Faure]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.2 · Neelville|Oeffentliches_Netz › 3.2 · Neelville]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erzählt bei den Kinderführungen die Geschichte vom Säumer in der Giebelnische jedes Mal ein bisschen anders
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Melitta Mann II|Melitta Mann]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Melitta Mann II|Melitta Mann]] · [[Renaud Konstantinou II|Renaud Konstantinou]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]

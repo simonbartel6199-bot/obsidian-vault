@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Struan Lyons II|Struan Lyons]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

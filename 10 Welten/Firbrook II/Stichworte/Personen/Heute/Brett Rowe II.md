@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Elektriker
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Stadtwerke II|Stadtwerke]] · [[Isabeaustraße II|Isabeaustraße]] · [[Blandovikastraße II|Blandovikastraße]] · [[Ailbhe Rowe II|Ailbhe Rowe]]
+- [[Glenhaven II|Glenhaven]] · [[Stadtwerke II|Stadtwerke]] · [[Ailbhe Rowe II|Ailbhe Rowe]] · [[Steven Mackenzie II|Steven Mackenzie]] · [[Isabeaustraße II|Isabeaustraße]] · [[Blandovikastraße II|Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hintergassen|Buch_der_Menschen_Doerfer › Hintergassen]]

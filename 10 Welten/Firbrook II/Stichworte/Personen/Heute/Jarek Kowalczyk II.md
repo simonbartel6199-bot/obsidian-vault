@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hebt allein, wofür andere zu zweit sind, und wird deshalb bei jeder Tragehilfe zuerst gerufen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Daniel Kowalczyk-Schmitt II|Daniel Kowalczyk-Schmitt]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Ivy Cormier II|Ivy Cormier]] · [[Daniel Kowalczyk-Schmitt II|Daniel Kowalczyk-Schmitt]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

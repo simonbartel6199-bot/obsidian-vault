@@ -27,7 +27,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Levke Jensen (29), Kellnerin im Hotel am Markt** — kam als Saisonkraft für einen Winter und ist nach dem ersten Lawinenwinter für immer geblieben. Trägt vier Teller auf einem Arm und erklärt den Gästen nebenbei, warum es in der Neustadt kein Parkhaus gibt.
 
-**Melitta Mann (58), Café am Platz** — lässt den Kaffee im eigenen Gewölbekeller rösten. Das Handwerk hat sie Josefine Moulin beigebracht, die seither an drei Tagen in der Woche an der Trommel steht; Melitta kommt zum Probieren herunter. Hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“ Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag.
+**Melitta Mann (58), Café am Platz** — lässt den Kaffee im eigenen Gewölbekeller rösten. Das Handwerk hat sie Josefine Moulin beigebracht ([[Vollprofil_Josefine_Moulin II|Vollprofil]]), die seither an drei Tagen in der Woche an der Trommel steht; Melitta kommt zum Probieren herunter. Hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“ Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag.
 
 **Gerald Ashworth (62), Küster der Kathedrale** — schließt morgens um sechs die Dreiturmfront auf und abends um acht wieder zu. Läutet mittags das Angelus, kennt jede Glocke am Ton und sitzt nach dem Aufschließen eine Viertelstunde allein im Langhaus, „damit die Kathedrale weiß, dass jemand da ist“.
 
@@ -45,7 +45,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen** — hat als Bankkauffrau am Schalter der Hauptstelle angefangen und ist über das Kreditgeschäft mit Höfen und Handwerk in den Vorstand gekommen. Kennt die meisten Betriebe im Tal noch von ihrem ersten Kredit und fragt bei jedem Antrag zuerst, wer den Laden nach dem Inhaber führen wird. Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt.
 
-**Fanny Bouquet (28), Bankangestellte in der Sparkasse Firglen** — trägt am Hauptplatz tagsüber Bluse und steht freitags im Lager 9 in der ersten Reihe. Rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört. In ihrer Schublade liegt ganz oben ein Paarfoto in Herzform. Freundin von Josefine Moulin.
+**Fanny Bouquet (28), Bankangestellte in der Sparkasse Firglen** — trägt am Hauptplatz tagsüber Bluse und steht freitags im Lager 9 in der ersten Reihe. Rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört. In ihrer Schublade liegt ganz oben ein Paarfoto in Herzform. Freundin von Josefine Moulin ([[Vollprofil_Josefine_Moulin II|Vollprofil]]).
 
 **Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt.
 
@@ -353,7 +353,7 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Seren Comeau (22), Kommentatorin Handball** — macht die Zahlen: Wurfquoten, Paraden, Zeitstrafen. Hat für jede Spielerin ein eigenes Blatt und liest im Notfall daraus Geburtstage vor.
 
-**Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift; Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals.
+**Frédérique MacRae (25), Tätowiererin** — hat ihr eigenes kleines Studio an der Thibodeaustraße, ein Raum mit Schaufenster, in dem sie zwischen den Terminen zeichnet. Sticht feine Linien, Blumen und Schrift. Fährt im Winter an jedem freien Tag Ski und trägt auf dem Unterarm die Höhenlinien des Tals.
 
 
 **Meryem Lichtenberg (34), Brückenhaus** — führt das Haus an der Thibodeaustraße mit ihrer Frau. Fährt Rollstuhl und hat das Haus beim Kauf umbauen lassen; seitdem steigen bei ihr Gäste ab, die sonst nirgends am Bahnhof unterkommen. Kocht sonntags eine große Suppe für die Nachbarschaft, und wer gerade Gast ist, isst mit.
@@ -596,9 +596,9 @@ Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem R
 
 **Ylvie Delmas (12), Schülerin an der MacCorquodale-Realschule** — klettert jeden Nachmittag auf dem Fischerboot ihres Vaters, obwohl sie dafür eigentlich zu groß ist. Lässt bei Kalle Weir ihr Rad reparieren und bezahlt in Zimtschnecken.
 
-**Vanessa Bartel (46), Straßenbahnfahrerin** — fährt bei den Verkehrsbetrieben und ist im Führerstand die Ruhe selbst; auf dem Weg zum Dienst läuft Thrash Metal. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht. Wohnt mit ihrem Mann Frédéric in einem kleinen hellblauen Haus mit einem Apfelbaum im Vorgarten. Mutter von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+**Vanessa Bartel (46), Straßenbahnfahrerin** — geborene Guthrie; fährt bei den Verkehrsbetrieben und ist im Führerstand die Ruhe selbst; auf dem Weg zum Dienst läuft Thrash Metal. Streiten sich hinter ihr zwei um einen Sitzplatz, reicht eine trockene Durchsage, und der Wagen lacht. Wohnt mit ihrem Mann Frédéric in einem kleinen hellblauen Haus mit einem Apfelbaum im Vorgarten. Mutter von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
 
-**Frédéric Bartel (48), Briefträger** — bringt die Post mit dem Rad durch die Fischerwiek und wäre mittags längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt auch mal die Einkäufe mit hinein; seine eigene Post lässt er tagelang ungeöffnet liegen. Vater von Simon Bartel, und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße.
+**Frédéric Bartel (48), Briefträger** — bringt die Post mit dem Rad durch die Fischerwiek und wäre mittags längst fertig, wenn er nicht an jedem zweiten Gartentor stehen bliebe. Er merkt, wer Hilfe braucht, und trägt auch mal die Einkäufe mit hinein; seine eigene Post lässt er tagelang ungeöffnet liegen. Vater von Simon Bartel ([[Vollprofil_Simon_Bartel II#V · Herkunft und Familie|Vollprofil, Kapitel V]]), und dass der Sohn bei der Feuerwehr ist, erzählt er der ganzen Straße.
 
 *Kleine Geschäfte ohne eigene Personen: Werkstätten und Ateliers in den Nebenhäusern, die Spielplätze und die beiden Kitas.*
 
@@ -1225,7 +1225,7 @@ Alwyn entzündet das Feuer, Gwyneth führt die Bücher, Bethan lernt die Burg an
 
 **Josefine Moulin (25), Rösterin im Café am Platz** — wohnt mit ihrer Mutter im Haselweg 12, trägt Blümchen und ist an freien Tagen mit dem Campervan unterwegs; alles Weitere im [[Vollprofil_Josefine_Moulin II|Vollprofil]].
 
-**Joëlle Moulin (44), Saunameisterin im Hallenbad** — erzählt beim Aufguss Geschichten und kennt dabei weder Scham noch Zimmerlautstärke. Hat das graue Steinhaus im Haselweg 2019 von ihren Eltern Hervé und Bernadette geerbt; davor lebte sie mit ihrer Tochter in der ausgebauten Scheune dahinter. Türen hält sie für einen Vorschlag. Mutter von Josefine Moulin ([[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+**Joëlle Moulin (44), Saunameisterin im Hallenbad** — erzählt beim Aufguss Geschichten und kennt dabei weder Scham noch Zimmerlautstärke. Sie wohnt im Haselweg 12, in dem grauen Steinhaus, das sie 2019 von ihren Eltern Hervé und Bernadette geerbt hat; davor lebte sie mit ihrer Tochter in der ausgebauten Scheune dahinter. Türen hält sie für einen Vorschlag. Mutter von Josefine Moulin ([[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
 
 *Kleine Geschäfte ohne eigene Personen: die Werkstätten in den Scheunen, ein Schreiner, ein Friseur in einer Stube.*
 

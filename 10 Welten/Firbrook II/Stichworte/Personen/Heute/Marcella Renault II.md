@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will einmal den Titel der Klasse ins Dorf holen
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Salzpass II|Salzpass]] · [[Silvester Asselin II|Silvester Asselin]]
+- [[Neelville II|Neelville]] · [[Mira Babineau II|Mira Babineau]] · [[Salzpass II|Salzpass]] · [[Silvester Asselin II|Silvester Asselin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]

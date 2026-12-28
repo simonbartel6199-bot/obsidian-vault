@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Legt Gérard Fontaine jeden Morgen die Zeitung beiseite, damit er sie zuerst liest
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Gérard Fontaine II|Gérard Fontaine]] · [[Treasa MacIain II|Treasa MacIain]] · [[Dónalsplatz II|Dónalsplatz]] · [[Alte Unterstadt II|Alte Unterstadt]]
+- [[Unterstadt II|Unterstadt]] · [[Gwyneth Morrison II|Gwyneth Morrison]] · [[Gérard Fontaine II|Gérard Fontaine]] · [[Ruairi O'Sullivan II|Ruairi O'Sullivan]] · [[Treasa MacIain II|Treasa MacIain]] · [[Dónalsplatz II|Dónalsplatz]] · [[Alte Unterstadt II|Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

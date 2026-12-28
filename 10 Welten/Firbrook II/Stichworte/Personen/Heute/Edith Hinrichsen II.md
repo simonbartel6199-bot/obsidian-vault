@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt ihr Haus alle zehn Jahre neu streichen, immer im selben Pfefferminzgrün, und bringt die Farbprobe selbst zum Maler
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson II|Solveig Sveinsson]] · [[Edda Sveinsson II|Edda Sveinsson]]
+- [[Fischerwiek II|Fischerwiek]] · [[Fabien Delmas II|Fabien Delmas]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Solveig Sveinsson II|Solveig Sveinsson]] · [[Edda Sveinsson II|Edda Sveinsson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

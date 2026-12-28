@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat am Teich seines Vaters noch keinen Frosch gefangen
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Vicky Oldroyd II|Vicky Oldroyd]] · [[Kurpark-Lauf II|Kurpark-Lauf]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Darren Oldroyd II|Darren Oldroyd]] · [[Robyn Dawes II|Robyn Dawes]] · [[Vicky Oldroyd II|Vicky Oldroyd]] · [[Kurpark-Lauf II|Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

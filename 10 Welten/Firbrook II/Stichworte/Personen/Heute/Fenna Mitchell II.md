@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat den Innenhof in den Pausen auch für die Jüngeren geöffnet
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Ebba Sander II|Ebba Sander]] · [[Findlay Gibson II|Findlay Gibson]] · [[Rurik Olsen II|Rurik Olsen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Ayla Strachan II|Ayla Strachan]] · [[Ebba Sander II|Ebba Sander]] · [[Findlay Gibson II|Findlay Gibson]] · [[Rurik Olsen II|Rurik Olsen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Schulzentrum|Buch_der_Menschen_Firbrook › Schulzentrum]]

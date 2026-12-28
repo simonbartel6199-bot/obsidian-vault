@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Jede Tasse hat irgendwo einen Fingerabdruck, mit Absicht
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Cerys Owen II|Cerys Owen]] · [[Nora Hesse II|Nora Hesse]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Cerys Owen II|Cerys Owen]] · [[Markus Morgenstern II|Markus Morgenstern]] · [[Nora Hesse II|Nora Hesse]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

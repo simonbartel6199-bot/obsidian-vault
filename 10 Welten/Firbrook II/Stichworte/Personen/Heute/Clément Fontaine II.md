@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Lindsay Gray II|Lindsay Gray]] · [[Mila Kowalski II|Mila Kowalski]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz II|Proinsiasplatz]]
+- [[Gartenfeld II|Gartenfeld]] · [[Lindsay Gray II|Lindsay Gray]] · [[Lucille Cloutier II|Lucille Cloutier]] · [[Mila Kowalski II|Mila Kowalski]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[Proinsiasplatz II|Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

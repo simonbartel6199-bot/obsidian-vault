@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Onkel von Elen im Lesesaal
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Sonnenfeuer II|Sonnenfeuer]]
+- [[Unterstadt II|Unterstadt]] · [[Elen von Eporedor II|Elen von Eporedor]] · [[Iona Palmer II|Iona Palmer]] · [[Maude Gingras II|Maude Gingras]] · [[Sandrine Collet II|Sandrine Collet]] · [[Sonnenfeuer II|Sonnenfeuer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Die Familien der Burg|Buch_der_Menschen_Firbrook › Die Familien der Burg]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gibt jedem Lastenrad einen Namen und trägt ihn in ein Buch ein; Kaan Yılmaz fährt „Komet“
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]] · [[Kaan Yılmaz II|Kaan Yılmaz]]
+- [[Gartenfeld II|Gartenfeld]] · [[Kaan Yılmaz II|Kaan Yılmaz]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]

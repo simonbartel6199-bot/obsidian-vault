@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - baut die Geräte ein, erklärt sie so oft, bis jeder sie versteht, und ruft alle Neuen in der ersten Woche jeden Abend einmal an
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]]
+- [[Kirchacker II|Kirchacker]] · [[Gaëlle Tremblay II|Gaëlle Tremblay]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

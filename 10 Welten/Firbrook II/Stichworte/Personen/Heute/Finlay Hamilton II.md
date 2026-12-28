@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sohn von Morag Hamilton; schert im Frühjahr die Schafe aller Gehöfte der Unterstadt und darüber hinaus bis Neelville und lernt nebenbei bei Seumas Urquhart, wie man eine Herde durch die Stadt treibt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Morag Hamilton II|Morag Hamilton]] · [[Neelville II|Neelville]] · [[Seumas Urquhart II|Seumas Urquhart]]
+- [[Unterstadt II|Unterstadt]] · [[Morag Hamilton II|Morag Hamilton]] · [[Seumas Urquhart II|Seumas Urquhart]] · [[Neelville II|Neelville]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

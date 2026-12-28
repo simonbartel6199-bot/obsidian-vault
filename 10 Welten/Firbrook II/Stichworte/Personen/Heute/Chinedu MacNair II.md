@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt jeden Morgen mit der Linie 2 in die Stadt und singt im jungen Chor den Bass; wünscht sich eine eigene kleine Gärtnerei im Dorf
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Blandovikastraße II|Blandovikastraße]]
+- [[Glenhaven II|Glenhaven]] · [[Naomi Corcoran II|Naomi Corcoran]] · [[Blandovikastraße II|Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

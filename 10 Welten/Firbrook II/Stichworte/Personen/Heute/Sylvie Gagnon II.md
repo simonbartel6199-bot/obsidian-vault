@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Führt die kleinen Gruppen die einzige Wendeltreppe hinauf und hält oben an jedem Fenster an, „wegen der Aussicht“, damit die Älteren Luft holen können, ohne dass es auffällt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Kieran Falk II|Kieran Falk]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Gildas Praetorius II|Gildas Praetorius]] · [[Kieran Falk II|Kieran Falk]] · [[Victorine Monti II|Victorine Monti]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

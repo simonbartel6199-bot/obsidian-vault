@@ -44,11 +44,12 @@ for fn,DD in DATEIEN:
                     out.append(dict(name=mm.group(1).strip(),alter=int(cells[ai]),rolle=rest[0] if rest else '',text=' · '.join(rest[1:]),band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='tabelle'))
                     continue
             # Zellen der Form "Rolle Name Nachname (Alter)"
+            bezst=cells[0].replace('**','')=='Beziehungsstatus'   # Steckbrief: „Beziehungsstatus“ ist keine Rolle des Partners
             for c in cells:
                 for mz in ZELLE.finditer(c.replace('**','')):
                     rolle,name,alter=mz.groups()
                     zeile=[x.replace('**','') for x in cells if x!=c]
-                    out.append(dict(name=name,alter=int(alter),rolle=(rolle or '').strip() or (zeile[0] if zeile else ''),text=' · '.join(zeile[1:]) if not rolle else '',band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='zelle'))
+                    out.append(dict(name=name,alter=int(alter),rolle=(rolle or '').strip() or (zeile[0] if zeile and not bezst else ''),text=' · '.join(zeile[1:]) if not rolle else '',band=band,abschnitt=sect[-1] if sect else '',kopf=sect,zeile=i+1,art='zelle'))
             continue
         else: header=None
         mp=PAAR.match(l)

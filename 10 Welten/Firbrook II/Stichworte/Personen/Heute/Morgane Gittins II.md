@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- 
+- [[Robyn Dawes II|Robyn Dawes]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine II#TV Firbrook 1848|Buch_der_kleinen_Vereine › TV Firbrook 1848]]

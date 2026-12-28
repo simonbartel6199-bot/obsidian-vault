@@ -10,6 +10,7 @@ organisation: ["[[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der S
 rolle: "Sohn der Wehrleiterin Ivy Cormier"
 ort: ["[[Feuerwache (Kirchacker) II|Feuerwache (Kirchacker)]]"]
 ort_art: "Organisation"
+eltern: ["[[Ivy Cormier II|Ivy Cormier]]"]
 quelle: ["Personenband_Feuerwehr"]
 tags: [firbrook, stichwort, person, entwurf]
 ---

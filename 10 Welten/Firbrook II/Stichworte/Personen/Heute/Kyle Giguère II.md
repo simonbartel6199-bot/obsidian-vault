@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - niedrigste Alm, zuerst bestoßen; in geraden Jahren Almfest
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Mylène Paradis II|Mylène Paradis]] · [[Rhiannon MacPherson II|Rhiannon MacPherson]] · [[Roxanne Leduc II|Roxanne Leduc]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

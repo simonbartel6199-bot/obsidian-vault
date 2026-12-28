@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - läuft morgens am Hang und geht im Winter vor der Arbeit auf Tourenski hinauf; hat ein Fernglas in jeder Jacke
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Holly Brennan II|Holly Brennan]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hintergassen|Buch_der_Menschen_Doerfer › Hintergassen]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sein Großvater zündete sie noch an; er putzt die Gläser und wechselt die Lampen, die Leif Ketelsen schmiedet
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Burgweg II|Burgweg]] · [[Leif Ketelsen II|Leif Ketelsen]]
+- [[Unterstadt II|Unterstadt]] · [[Leif Ketelsen II|Leif Ketelsen]] · [[Burgweg II|Burgweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Burg und Burgweg|Buch_der_Menschen_Firbrook › Burg und Burgweg]]

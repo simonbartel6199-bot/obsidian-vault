@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jeden Gang unter der Schüssel und hat mit Bjorn Eriksson den kürzesten Weg zur Eismaschine gefunden
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Jannis Lund II|Jannis Lund]] · [[Shona Pugh II|Shona Pugh]] · [[Ategnatastraße II|Ategnatastraße]] · [[Bjorn Eriksson II|Bjorn Eriksson]]
+- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Jannis Lund II|Jannis Lund]] · [[Shona Pugh II|Shona Pugh]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

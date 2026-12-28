@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Den Witz über seinen Namen hört er bei jeder Probe, und er antwortet immer: „Choral ist Choral.“
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Solveig Iversen II|Solveig Iversen]]
+- [[Neelville II|Neelville]] · [[Solveig Iversen II|Solveig Iversen]] · [[Ylva Rousseau II|Ylva Rousseau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Anger|Buch_der_Menschen_Doerfer › Anger]]

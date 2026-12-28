@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat an der Isla-Hochschule Kirchenmusik studiert, spielt seit 2023 die Sonntagsmesse und leitet den jungen Chor, den sie gegründet hat
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Blandovikastraße II|Blandovikastraße]] · [[Isla-Hochschule II|Isla-Hochschule]]
+- [[Glenhaven II|Glenhaven]] · [[Chinedu MacNair II|Chinedu MacNair]] · [[Conor Lessard II|Conor Lessard]] · [[Blandovikastraße II|Blandovikastraße]] · [[Isla-Hochschule II|Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt in einem Zimmer über dem Hofladen
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Fiete Ahlers II|Fiete Ahlers]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Käsepreis II|Käsepreis]]
+- [[Unterstadt II|Unterstadt]] · [[Fiete Ahlers II|Fiete Ahlers]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Noémie Gillis II|Noémie Gillis]] · [[Käsepreis II|Käsepreis]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

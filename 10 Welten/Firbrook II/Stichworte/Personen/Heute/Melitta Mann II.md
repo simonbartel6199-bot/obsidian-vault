@@ -24,12 +24,12 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - lässt den Kaffee im eigenen Gewölbekeller rösten
-- Das Handwerk hat sie Josefine Moulin beigebracht, die seither an drei Tagen in der Woche an der Trommel steht; Melitta kommt zum Probieren herunter
+- Das Handwerk hat sie Josefine Moulin beigebracht ([[Vollprofil_Josefine_Moulin II|Vollprofil]]), die seither an drei Tagen in der Woche an der Trommel steht; Melitta kommt zum Probieren herunter
 - Hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“
 - Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Finn Marsden II|Finn Marsden]] · [[Philippa Stewart II|Philippa Stewart]] · [[Hauptplatz II|Hauptplatz]] · [[Josefine Moulin II|Josefine Moulin]]
+- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Fanny Bouquet II|Fanny Bouquet]] · [[Finn Marsden II|Finn Marsden]] · [[Josefine Moulin II|Josefine Moulin]] · [[Philippa Stewart II|Philippa Stewart]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]

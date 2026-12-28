@@ -22,7 +22,7 @@ Einzelhof im Norden, Kartoffelhof
 - Die Kartoffeln vom Boudreau-Hof reichen für das ganze Tal, und ohne seine Pflanzkartoffeln hätten die Kleingärten in Gartenfeld keine.
 
 ## Verbunden mit
-- [[Tal II|Tal]] · [[Johanne Boudreau II|Johanne Boudreau]] · [[Munro-Hof II|Munro-Hof]] · [[Lindberg-Hof II|Lindberg-Hof]] · [[Gartenfeld II|Gartenfeld]] · [[Gabin Boudreau II|Gabin Boudreau]] · [[Boudreau-Hofweg II|Boudreau-Hofweg]]
+- [[Tal II|Tal]] · [[Johanne Boudreau II|Johanne Boudreau]] · [[Munro-Hof II|Munro-Hof]] · [[Lindberg-Hof II|Lindberg-Hof]] · [[Gartenfeld II|Gartenfeld]] · [[Boudreau-Hofweg II|Boudreau-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]

@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kann jede Kuh im Tal mit Namen rufen, hat in jedem Stall einen eigenen Haken für seine Jacke und macht im Winter die Klauenpflege
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]]
+- [[Kirchacker II|Kirchacker]] · [[Rhona Thibault II|Rhona Thibault]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jeden Vormittag einmal die Salzstraße hinauf bis zum Roten Turm und zurück, „damit der Turm noch steht“, und kauft auf dem Rückweg zwei Brötchen bei Hinrichs
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Brenda Lister II|Brenda Lister]] · [[Imke Hinrichs II|Imke Hinrichs]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

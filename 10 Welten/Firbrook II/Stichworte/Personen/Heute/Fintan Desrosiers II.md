@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat in der Stube ein Regal mit allem, was er zwischen den Mauern gefunden hat, und gibt nichts davon her
 
 ## Verbunden mit
-- [[Klosteralm (Gebirge) II|Klosteralm (Gebirge)]] · [[Abtei St. Johannes II|Abtei St. Johannes]] · [[Gebirge II|Gebirge]] · [[Mauerreste des ersten Klosters (Tal) II|Mauerreste des ersten Klosters (Tal)]]
+- [[Klosteralm (Gebirge) II|Klosteralm (Gebirge)]] · [[Abtei St. Johannes II|Abtei St. Johannes]] · [[Marit Ek II|Marit Ek]] · [[Gebirge II|Gebirge]] · [[Mauerreste des ersten Klosters (Tal) II|Mauerreste des ersten Klosters (Tal)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Almen|Buch_der_Menschen_Firbrook › Almen]]

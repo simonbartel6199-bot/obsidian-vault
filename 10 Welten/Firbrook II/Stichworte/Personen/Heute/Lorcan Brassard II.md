@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Unterstadt II|Unterstadt]] · [[Fergal Daly II|Fergal Daly]] · [[Iona Palmer II|Iona Palmer]] · [[Sandrine Collet II|Sandrine Collet]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

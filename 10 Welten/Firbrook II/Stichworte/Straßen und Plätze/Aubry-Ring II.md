@@ -126,6 +126,8 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Oertliches_Netz_Kirchacker II#2.2 · Am Aubry-Ring|Oertliches_Netz_Kirchacker › 2.2 · Am Aubry-Ring]]
   - [[Oertliches_Netz_Kirchacker II#4 · Nach außen|Oertliches_Netz_Kirchacker › 4 · Nach außen]]
   - [[Oertliches_Netz_Kirchacker II#Das Pflegeheim|Oertliches_Netz_Kirchacker › Das Pflegeheim]]
+- [[Oertliches_Netz_Klosterbrunn II|Oertliches_Netz_Klosterbrunn]]
+  - [[Oertliches_Netz_Klosterbrunn II#4 · Nach außen|Oertliches_Netz_Klosterbrunn › 4 · Nach außen]]
 - [[Organisationsband_Feuerwehr II|Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr II#1 · Überblick, Träger und Finanzierung|Organisationsband_Feuerwehr › 1 · Überblick, Träger und Finanzierung]]
   - [[Organisationsband_Feuerwehr II#Fachberater und Fachgruppen|Organisationsband_Feuerwehr › Fachberater und Fachgruppen]]

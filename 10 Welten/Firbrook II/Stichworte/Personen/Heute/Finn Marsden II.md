@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Am nächsten Tag sitzen sie wieder da
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Melitta Mann II|Melitta Mann]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Melitta Mann II|Melitta Mann]] · [[Udo Hagedorn II|Udo Hagedorn]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]

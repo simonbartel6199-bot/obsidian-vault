@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - betreut den Audi „Tomcat“, stimmt den Wagen ab und wertet die Telemetrie aus
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Morcant Griffin II|Morcant Griffin]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]]
+- [[Candlewick II|Candlewick]] · [[Morcant Griffin II|Morcant Griffin]] · [[Ricky Trickle II|Ricky Trickle]] · [[Simon Bartel II|Simon Bartel]] · [[Main Street II|Main Street]] · [[Firglen II|Firglen]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]

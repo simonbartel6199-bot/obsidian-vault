@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Freie evangelische Gemeinde
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Morgane O'Connor II|Morgane O'Connor]] · [[Luciafest in der Fischerwiek II|Luciafest in der Fischerwiek]]
+- [[Nele Vasseur II|Nele Vasseur]] · [[Fischerwiek II|Fischerwiek]] · [[Morgane O'Connor II|Morgane O'Connor]] · [[Luciafest in der Fischerwiek II|Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube II#6 · Die Freie evangelische Gemeinde|Themenband_Kirchen_und_Glaube › 6 · Die Freie evangelische Gemeinde]]

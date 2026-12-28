@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt nachts hinaus, wenn jemand den Knopf drückt und keinen Notarzt braucht, sondern Hilfe aus dem Sessel ins Bett
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]]
+- [[Gartenfeld II|Gartenfeld]] · [[Gaëlle Tremblay II|Gaëlle Tremblay]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

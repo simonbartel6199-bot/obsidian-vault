@@ -11,6 +11,7 @@ rolle: "Kastellan der Burg; Burg und Burgweg"
 ort: ["[[Unterstadt II|Unterstadt]]"]
 ort_art: "Viertel"
 kinder: ["[[Orla MacQuarrie II|Orla MacQuarrie]]", "[[Senan MacQuarrie II|Senan MacQuarrie]]"]
+partner: ["[[Aisling MacQuarrie II|Aisling MacQuarrie]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -30,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lässt die Zugbrücke jeden Morgen einmal hoch und wieder herunter, „damit sie nicht vergisst, wie es geht“
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bela Gerung II|Bela Gerung]] · [[Freya Sinclair II|Freya Sinclair]] · [[Iona Palmer II|Iona Palmer]] · [[Torin Ashby II|Torin Ashby]] · [[Burgweg II|Burgweg]] · [[Gordon MacQuarrie II|Gordon MacQuarrie]]
+- [[Unterstadt II|Unterstadt]] · [[Aisling MacQuarrie II|Aisling MacQuarrie]] · [[Bela Gerung II|Bela Gerung]] · [[Freya Sinclair II|Freya Sinclair]] · [[Iona Palmer II|Iona Palmer]] · [[Torin Ashby II|Torin Ashby]] · [[Burgweg II|Burgweg]] · [[Gordon MacQuarrie II|Gordon MacQuarrie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Burg und Burgweg|Buch_der_Menschen_Firbrook › Burg und Burgweg]]

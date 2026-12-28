@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat den Witz über ihren Namen auf das Güllefass lackieren lassen und sagt, so wisse wenigstens jeder, was kommt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Aoife Sheehan II|Aoife Sheehan]]
+- [[Unterstadt II|Unterstadt]] · [[Aoife Sheehan II|Aoife Sheehan]] · [[Lorenz Wiegand II|Lorenz Wiegand]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

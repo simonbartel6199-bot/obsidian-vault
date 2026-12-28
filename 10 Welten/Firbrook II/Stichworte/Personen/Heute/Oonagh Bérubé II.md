@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Kirchacker, Holzhäuser und Höfe)
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker II|Kirchacker]] · [[Wiebke Hansen-Feddersen II|Wiebke Hansen-Feddersen]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

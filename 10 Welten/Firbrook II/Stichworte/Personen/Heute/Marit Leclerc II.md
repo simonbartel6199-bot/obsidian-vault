@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt das Restaurant mit Blick auf die Eisfläche hinter Glas, kocht mit Käse von Lorenz Wiegand und Lamm von Morag Hamilton und hat an Spieltagen die Tische zwei Monate im Voraus vergeben
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Rory Kavanagh II|Rory Kavanagh]] · [[Tiago Ferreira II|Tiago Ferreira]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Morag Hamilton II|Morag Hamilton]]
+- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Morag Hamilton II|Morag Hamilton]] · [[Rory Kavanagh II|Rory Kavanagh]] · [[Tiago Ferreira II|Tiago Ferreira]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Arena und Arenapark|Buch_der_Menschen_Firbrook › Arena und Arenapark]]

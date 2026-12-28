@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hilft im Sommer im Schaubergwerk und kann die Führung schon auswendig
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Fia Rees II|Fia Rees]] · [[Sinéad Kearney II|Sinéad Kearney]]
+- [[Candlewick II|Candlewick]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Fia Rees II|Fia Rees]] · [[Ruth MacEachern II|Ruth MacEachern]] · [[Sinéad Kearney II|Sinéad Kearney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

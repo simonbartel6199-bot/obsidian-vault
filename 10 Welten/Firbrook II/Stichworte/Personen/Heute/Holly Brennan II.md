@@ -34,7 +34,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - ist in Glenhaven aufgewachsen, in der Stadt ausgebildet und wieder heimgekommen; geht mit den Kindern jeden Herbst an die Steinwälle im Wald und erzählt vom Raben (Ortsband Glenhaven)
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Niamh Snook II|Niamh Snook]] · [[Blandovikastraße II|Blandovikastraße]] · [[Morvengasse II|Morvengasse]] · [[Candlewick II|Candlewick]]
+- [[Glenhaven II|Glenhaven]] · [[Kendra Penney II|Kendra Penney]] · [[Niamh Snook II|Niamh Snook]] · [[Síomha Wells II|Síomha Wells]] · [[Blandovikastraße II|Blandovikastraße]] · [[Morvengasse II|Morvengasse]] · [[Candlewick II|Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]

@@ -23,7 +23,7 @@ Turm des Raubritters Drogo le Noir am Salzpass, 1261 geschleift
 - Ruine des Schwarzen Turms
 
 ## Verbunden mit
-- [[Gebirge II|Gebirge]] · [[Drogo II|Drogo]] · [[Salzpass II|Salzpass]] · [[Bláithín Tessier II|Bláithín Tessier]]
+- [[Gebirge II|Gebirge]] · [[Drogo II|Drogo]] · [[Salzpass II|Salzpass]]
 
 ## Fundstellen
 - [[Geschichtsbuch II|Geschichtsbuch]]

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - führt das Haus und kennt jeden Bewohner beim Vornamen; hat durchgesetzt, dass der Garten zum Aubry-Ring offen bleibt, damit die Bewohner sehen, was draußen geschieht
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Hedwig MacKay II|Hedwig MacKay]] · [[Lina Thiel II|Lina Thiel]] · [[Lukas Wiśniewski II|Lukas Wiśniewski]] · [[Eannaplatz II|Eannaplatz]] · [[Aubry-Ring II|Aubry-Ring]] · [[Faustine Lennox II|Faustine Lennox]]
+- [[Kirchacker II|Kirchacker]] · [[Falko Burkhardt II|Falko Burkhardt]] · [[Faustine Lennox II|Faustine Lennox]] · [[Hedwig MacKay II|Hedwig MacKay]] · [[Isabelle Bertrand II|Isabelle Bertrand]] · [[Laurie Atkinson II|Laurie Atkinson]] · [[Lina Thiel II|Lina Thiel]] · [[Lukas Wiśniewski II|Lukas Wiśniewski]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Stefano Lang II|Stefano Lang]] · [[Eannaplatz II|Eannaplatz]] · [[Aubry-Ring II|Aubry-Ring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Aubry-Ring: Versorgungszentrum und Pflegeheim|Buch_der_Menschen_Firbrook › Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

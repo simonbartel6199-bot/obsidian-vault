@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht ab vier in der Backstube und ab sechs im Laden; mittags ist das Brot aus, und sie backt aus Prinzip nicht nach
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[Munro-Hof II|Munro-Hof]]
+- [[Neustadt II|Neustadt]] · [[Allan Munro II|Allan Munro]] · [[Emil Hinrichs II|Emil Hinrichs]] · [[Mechthild Dixon II|Mechthild Dixon]] · [[Róisín Doyle II|Róisín Doyle]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[Munro-Hof II|Munro-Hof]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

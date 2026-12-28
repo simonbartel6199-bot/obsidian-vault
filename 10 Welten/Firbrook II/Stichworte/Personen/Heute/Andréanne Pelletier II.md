@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Ilka Vaughan II|Ilka Vaughan]] · [[Marga Albrecht II|Marga Albrecht]] · [[Marion Bonnet II|Marion Bonnet]] · [[Atepomarosstraße II|Atepomarosstraße]] · [[Lea Patenaude II|Lea Patenaude]]
+- [[Kirchacker II|Kirchacker]] · [[Ilka Vaughan II|Ilka Vaughan]] · [[Lea Patenaude II|Lea Patenaude]] · [[Marga Albrecht II|Marga Albrecht]] · [[Marion Bonnet II|Marion Bonnet]] · [[Atepomarosstraße II|Atepomarosstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Fachwerkviertel|Buch_der_Menschen_Firbrook › Fachwerkviertel]]

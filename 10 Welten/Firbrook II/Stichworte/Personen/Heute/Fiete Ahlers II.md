@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - lernt auf dem Hof Wiegand
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Solène Guérin II|Solène Guérin]] · [[Fischerwiek II|Fischerwiek]]
+- [[Unterstadt II|Unterstadt]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Solène Guérin II|Solène Guérin]] · [[Fischerwiek II|Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

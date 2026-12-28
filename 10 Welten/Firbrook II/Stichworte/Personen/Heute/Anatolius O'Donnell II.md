@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Am Ende unterschreibt er immer, aber erst nach einem Rundgang auf dem Dach, das er mit 63 noch selbst hinaufsteigt
 
 ## Verbunden mit
-- [[Catriona Basset II|Catriona Basset]]
+- [[Gerald Ashworth II|Gerald Ashworth]] · [[Catriona Basset II|Catriona Basset]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube II#2 · Das Bistum und die Kathedrale|Themenband_Kirchen_und_Glaube › 2 · Das Bistum und die Kathedrale]]

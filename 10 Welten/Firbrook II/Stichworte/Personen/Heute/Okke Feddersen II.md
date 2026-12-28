@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - betreut zugleich die zweite Mannschaft und die A-Jugend
 
 ## Verbunden mit
-- [[Firbrook HK II|Firbrook HK]]
+- [[Firbrook HK II|Firbrook HK]] · [[Ivi Janssens II|Ivi Janssens]]
 
 ## Fundstellen
 - [[Vereinsbuch_Handball II#Trainerstab|Vereinsbuch_Handball › Trainerstab]]

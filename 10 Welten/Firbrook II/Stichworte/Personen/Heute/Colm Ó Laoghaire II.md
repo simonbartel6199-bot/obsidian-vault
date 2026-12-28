@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Rinder auf die Ostalmen; Colm treibt beim Abtrieb als Erster durchs Dorf
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Almabtrieb II|Almabtrieb]] · [[Sommerweiden II|Sommerweiden]] · [[Angus II|Angus]]
+- [[Glenhaven II|Glenhaven]] · [[Deirdre Ó Laoghaire II|Deirdre Ó Laoghaire]] · [[Mylène Paradis II|Mylène Paradis]] · [[Almabtrieb II|Almabtrieb]] · [[Sommerweiden II|Sommerweiden]] · [[Angus II|Angus]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

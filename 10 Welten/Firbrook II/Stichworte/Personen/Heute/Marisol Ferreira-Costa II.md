@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Der Freund ist längst weg, die Wehr ist geblieben — sie erzählt das bei jeder Einweisung als Warnung
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Fergus MacGregor II|Fergus MacGregor]] · [[Neil Radcliffe II|Neil Radcliffe]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · harter Kern|Organisationsband_Feuerwehr › Wache Nordwest · harter Kern]]

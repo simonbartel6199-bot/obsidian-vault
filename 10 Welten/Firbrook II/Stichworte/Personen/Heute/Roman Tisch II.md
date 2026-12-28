@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]]
+- [[Fischerwiek II|Fischerwiek]] · [[Ronja Tierney II|Ronja Tierney]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

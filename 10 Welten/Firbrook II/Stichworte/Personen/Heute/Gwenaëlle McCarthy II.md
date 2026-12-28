@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 1
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Tag der offenen Tür im Heizkraftwerk II|Tag der offenen Tür im Heizkraftwerk]]
+- [[Stadtwerke II|Stadtwerke]] · [[Lars Krismes II|Lars Krismes]] · [[Tag der offenen Tür im Heizkraftwerk II|Tag der offenen Tür im Heizkraftwerk]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#2.1 · Die Akteure|Oeffentliches_Netz › 2.1 · Die Akteure]]

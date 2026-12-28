@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schreibt nichts an, „außer im Notfall“, und der Notfall ist an jedem Freitag vor den Ferien
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Ilona Hammond II|Ilona Hammond]] · [[Laurent Barbier II|Laurent Barbier]] · [[Ole Andersen II|Ole Andersen]] · [[Wilma Henderson II|Wilma Henderson]] · [[Sveinssonstraße II|Sveinssonstraße]]
+- [[Fischerwiek II|Fischerwiek]] · [[Fenna Mitchell II|Fenna Mitchell]] · [[Ilona Hammond II|Ilona Hammond]] · [[Laurent Barbier II|Laurent Barbier]] · [[Ole Andersen II|Ole Andersen]] · [[Wilma Henderson II|Wilma Henderson]] · [[Sveinssonstraße II|Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Sveinssonstraße|Buch_der_Menschen_Firbrook › Sveinssonstraße]]

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wehrführer; Doppelrolle: Schmied an der Main Street; sagt, in einem Dorf aus Holz sei die Wehr wichtiger als der Rat
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Freiwillige Feuerwehr Candlewick II|Freiwillige Feuerwehr Candlewick]] · [[Main Street II|Main Street]]
+- [[Candlewick II|Candlewick]] · [[Freiwillige Feuerwehr Candlewick II|Freiwillige Feuerwehr Candlewick]] · [[Garth Moffat II|Garth Moffat]] · [[Gethin Rowlands II|Gethin Rowlands]] · [[Mairi Lowther II|Mairi Lowther]] · [[Main Street II|Main Street]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.3 · Candlewick|Oeffentliches_Netz › 3.3 · Candlewick]]

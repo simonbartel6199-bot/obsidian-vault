@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - mittelgroß, ovales Gesicht, Brille, grau melierter Bart; Lehrer an der Grundschule in Klosterbrunn, kommt in jeder Pause, in der es piept
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn II|Klosterbrunn]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Bethany Crowther II|Bethany Crowther]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · erweiterter Kern|Organisationsband_Feuerwehr › Wache Nordwest · erweiterter Kern]]

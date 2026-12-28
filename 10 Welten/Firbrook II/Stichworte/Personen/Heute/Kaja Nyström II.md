@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Poliert die Motorspritze von 1926 an jedem ersten Sonntag im Monat, mit Thermoskanne und Publikum
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn II|Klosterbrunn]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Bertil Nyström II|Bertil Nyström]] · [[Gustav Ek II|Gustav Ek]] · [[Kenji Wolff II|Kenji Wolff]] · [[Tegan Midgley II|Tegan Midgley]] · [[Yuki Sato II|Yuki Sato]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · harter Kern|Organisationsband_Feuerwehr › Wache Nordwest · harter Kern]]

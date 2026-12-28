@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kundenservice
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Floyd Wahl II|Floyd Wahl]] · [[Mona Berger II|Mona Berger]] · [[Ruadhar Pierre II|Ruadhar Pierre]]
+- [[Stadtwerke II|Stadtwerke]] · [[Floyd Wahl II|Floyd Wahl]] · [[Jory Douglas II|Jory Douglas]] · [[Mona Berger II|Mona Berger]] · [[Ruadhar Pierre II|Ruadhar Pierre]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

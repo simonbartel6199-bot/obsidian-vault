@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fahr, der zurückwinkt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Ategnatastraße II|Ategnatastraße]] · [[Owain Fairfax II|Owain Fairfax]] · [[Nualastraße II|Nualastraße]]
+- [[Unterstadt II|Unterstadt]] · [[Owain Fairfax II|Owain Fairfax]] · [[Werner G. Fahr II|Werner G. Fahr]] · [[Ategnatastraße II|Ategnatastraße]] · [[Nualastraße II|Nualastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

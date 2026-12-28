@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wehrführer; Zimmermann, der die Blockhäuser pflegt
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven II|Freiwillige Feuerwehr Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Freiwillige Feuerwehr Glenhaven II|Freiwillige Feuerwehr Glenhaven]] · [[Christian Steifen II|Christian Steifen]] · [[Kendra Penney II|Kendra Penney]] · [[Struan Lyons II|Struan Lyons]] · [[Wade Coombs II|Wade Coombs]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.1 · Glenhaven|Oeffentliches_Netz › 3.1 · Glenhaven]]

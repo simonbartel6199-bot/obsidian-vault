@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat Harris Oldroyd erklärt, dass man über den Bannasteig nicht rennt, sondern geht, und ist dann selbst gerannt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Jayden Birch II|Jayden Birch]] · [[Ategnatastraße II|Ategnatastraße]] · [[Kurpark-Lauf II|Kurpark-Lauf]] · [[Harris Oldroyd II|Harris Oldroyd]] · [[Bannasteig II|Bannasteig]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Harris Oldroyd II|Harris Oldroyd]] · [[Jayden Birch II|Jayden Birch]] · [[Morgane Gittins II|Morgane Gittins]] · [[Ategnatastraße II|Ategnatastraße]] · [[Kurpark-Lauf II|Kurpark-Lauf]] · [[Bannasteig II|Bannasteig]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

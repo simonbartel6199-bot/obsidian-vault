@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Käsepreis II|Käsepreis]]
+- [[Unterstadt II|Unterstadt]] · [[Solène Guérin II|Solène Guérin]] · [[Käsepreis II|Käsepreis]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

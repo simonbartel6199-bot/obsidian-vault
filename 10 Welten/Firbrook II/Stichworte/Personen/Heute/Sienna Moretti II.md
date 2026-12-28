@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sie ist wie Simon bei der Freiwilligen Feuerwehr an der Hauptwache, und wenn er verschweigt, dass ein Einsatz schlimm war, erfährt Josefine es von ihr
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Silvia Claes II|Silvia Claes]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Josefine Moulin II|Josefine Moulin]] · [[Silvia Claes II|Silvia Claes]] · [[Soren Kjeldsen II|Soren Kjeldsen]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

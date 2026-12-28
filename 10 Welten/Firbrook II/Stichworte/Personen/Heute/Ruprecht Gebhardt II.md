@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Laterne im Viertel und meldet der Stadt, wenn eine flackert
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Claude Eckel II|Claude Eckel]] · [[Gero Witt II|Gero Witt]] · [[Hélène Tétreault II|Hélène Tétreault]] · [[Konrad Gebhardt II|Konrad Gebhardt]]
+- [[Kirchacker II|Kirchacker]] · [[Claude Eckel II|Claude Eckel]] · [[Gero Witt II|Gero Witt]] · [[Hélène Tétreault II|Hélène Tétreault]] · [[Marga Albrecht II|Marga Albrecht]] · [[Steven Mackenzie II|Steven Mackenzie]] · [[Konrad Gebhardt II|Konrad Gebhardt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Fachwerkviertel|Buch_der_Menschen_Firbrook › Fachwerkviertel]]

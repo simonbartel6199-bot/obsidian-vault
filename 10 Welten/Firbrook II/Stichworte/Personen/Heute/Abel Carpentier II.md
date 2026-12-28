@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]]
+- [[Stadtwerke II|Stadtwerke]] · [[Tali McInnes II|Tali McInnes]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke II#Führung und Vertretung|Organisationsband_Stadtwerke › Führung und Vertretung]]

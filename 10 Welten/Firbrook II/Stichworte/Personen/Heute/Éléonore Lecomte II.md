@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Cilians Freundin; wohnt bei ihren Eltern in Candlewick
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]]
+- [[Cilian MacPherson II|Cilian MacPherson]] · [[Candlewick II|Candlewick]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

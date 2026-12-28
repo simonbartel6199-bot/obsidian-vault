@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Kurpark-Lauf II|Kurpark-Lauf]]
+- [[Stadtwerke II|Stadtwerke]] · [[Carlotta Babineau II|Carlotta Babineau]] · [[Kurpark-Lauf II|Kurpark-Lauf]]
 
 ## Fundstellen
 - [[Organisationsband_Stadtwerke II#Führung und Vertretung|Organisationsband_Stadtwerke › Führung und Vertretung]]

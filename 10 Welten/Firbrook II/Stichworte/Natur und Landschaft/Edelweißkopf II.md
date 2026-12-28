@@ -20,7 +20,7 @@ Gipfel, mit der Bergstation der Seilbahn · Nordosten, ca. 2.767 m
 - Lage: Nordosten, ca. 2.767 m
 
 ## Verbunden mit
-- [[Gebirge II|Gebirge]] · [[Bruder Diarmuid II|Bruder Diarmuid]] · [[Aoibhinn Larochelle II|Aoibhinn Larochelle]]
+- [[Gebirge II|Gebirge]] · [[Bruder Diarmuid II|Bruder Diarmuid]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]

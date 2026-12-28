@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Glühwein und warmer Räucherfisch vor der Räucherkate
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Knud Ingwersen II|Knud Ingwersen]] · [[Ronja Tierney II|Ronja Tierney]] · [[Netzgasse II|Netzgasse]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]]
+- [[Fischerwiek II|Fischerwiek]] · [[Knud Ingwersen II|Knud Ingwersen]] · [[Ronja Tierney II|Ronja Tierney]] · [[Sidonie Metcalfe II|Sidonie Metcalfe]] · [[Yannick Morin II|Yannick Morin]] · [[Netzgasse II|Netzgasse]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

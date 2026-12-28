@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt in einem Cottage am Fionnánring und hört den Hubschrauber, bevor der Alarm kommt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Flynn Stanley II|Flynn Stanley]] · [[Gary Langley II|Gary Langley]] · [[Pippa Worthington II|Pippa Worthington]] · [[Fionnánring II|Fionnánring]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Flynn Stanley II|Flynn Stanley]] · [[Gary Langley II|Gary Langley]] · [[Jamie Walters II|Jamie Walters]] · [[Pippa Worthington II|Pippa Worthington]] · [[Fionnánring II|Fionnánring]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]

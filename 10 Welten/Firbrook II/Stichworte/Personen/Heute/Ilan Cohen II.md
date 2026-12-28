@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Erkennt jeden Schlauch an der Nummer und weiß, wer ihn zuletzt falsch aufgerollt hat
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Ilka Vaughan II|Ilka Vaughan]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

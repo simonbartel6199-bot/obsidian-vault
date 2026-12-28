@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - arbeitet im Betriebshof an der Isabeaustraße an den Straßenbahnen und hat sich hinter seinem blauen Holzhaus eine eigene kleine Werkstatt gebaut
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Nils Feddersen II|Nils Feddersen]] · [[Sergej Fährlich II|Sergej Fährlich]] · [[Tanja Arndt II|Tanja Arndt]] · [[Isabeaustraße II|Isabeaustraße]]
+- [[Kirchacker II|Kirchacker]] · [[Nils Feddersen II|Nils Feddersen]] · [[Rangi Tamihana II|Rangi Tamihana]] · [[Sergej Fährlich II|Sergej Fährlich]] · [[Tanja Arndt II|Tanja Arndt]] · [[Isabeaustraße II|Isabeaustraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

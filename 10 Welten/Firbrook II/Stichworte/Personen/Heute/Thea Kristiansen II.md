@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - groß, kantiges Gesicht, hellblonder Pferdeschwanz; Friedhofsgärtnerin am Hauptfriedhof, zwei Minuten vom Spritzenhaus
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Neil Radcliffe II|Neil Radcliffe]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · erweiterter Kern|Organisationsband_Feuerwehr › Wache Nordwest · erweiterter Kern]]

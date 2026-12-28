@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Gartenfeld
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Herluinstraße II|Herluinstraße]]
+- [[Gartenfeld II|Gartenfeld]] · [[Naama Rosenberg II|Naama Rosenberg]] · [[Herluinstraße II|Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel|Buch_der_Menschen_Firbrook › Herluinstraße und Bahnhofsviertel]]

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Abteilung der Gälischen Gesellschaft (Kapitel 5)
 
 ## Verbunden mit
-- 
+- [[Tadhg Fournel II|Tadhg Fournel]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine II#Firbrook Pipe Band|Buch_der_kleinen_Vereine › Firbrook Pipe Band]]

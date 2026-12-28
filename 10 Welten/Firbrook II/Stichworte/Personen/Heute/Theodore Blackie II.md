@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seit 2023 in der Kita, im Lager 9 im Thekendienst
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Lager 9 (Gartenfeld) II|Lager 9 (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Josefine Moulin II|Josefine Moulin]] · [[Lager 9 (Gartenfeld) II|Lager 9 (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Leise Verbindungen|Buch_der_Menschen_Firbrook › Leise Verbindungen]]

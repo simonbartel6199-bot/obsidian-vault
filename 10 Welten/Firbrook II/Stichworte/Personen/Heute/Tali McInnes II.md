@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fahrerin, Frontlader
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Cedrik Laflamme II|Cedrik Laflamme]] · [[Ciara Ramos II|Ciara Ramos]] · [[Coilín Wheeler II|Coilín Wheeler]] · [[Giles Nicholas II|Giles Nicholas]]
+- [[Stadtwerke II|Stadtwerke]] · [[Abel Carpentier II|Abel Carpentier]] · [[Cedrik Laflamme II|Cedrik Laflamme]] · [[Ciara Ramos II|Ciara Ramos]] · [[Coilín Wheeler II|Coilín Wheeler]] · [[Giles Nicholas II|Giles Nicholas]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

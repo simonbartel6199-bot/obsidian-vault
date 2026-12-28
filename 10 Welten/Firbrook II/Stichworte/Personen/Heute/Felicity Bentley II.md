@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Geht jeden Abend einmal unter den Linden um die Kapelle, bevor sie das Tor schließt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Georgina Denton II|Georgina Denton]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Reuben Barker II|Reuben Barker]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Georgina Denton II|Georgina Denton]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Ornella Flanagan II|Ornella Flanagan]] · [[Reuben Barker II|Reuben Barker]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

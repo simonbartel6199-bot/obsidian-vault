@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - –
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Glenhaven Ring GmbH II|Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven II|Freiwillige Feuerwehr Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Glenhaven Ring GmbH II|Glenhaven Ring GmbH]] · [[Freiwillige Feuerwehr Glenhaven II|Freiwillige Feuerwehr Glenhaven]] · [[Duncan Rideout II|Duncan Rideout]] · [[Gilles Arsenault II|Gilles Arsenault]] · [[Holly Brennan II|Holly Brennan]] · [[Vito McGrath II|Vito McGrath]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.1 · Glenhaven|Oeffentliches_Netz › 3.1 · Glenhaven]]

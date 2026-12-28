@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- 
+- [[Clémence Brion II|Clémence Brion]]
 
 ## Fundstellen
 - [[Buch_der_kleinen_Vereine II#Blaskapelle Neelville|Buch_der_kleinen_Vereine › Blaskapelle Neelville]]

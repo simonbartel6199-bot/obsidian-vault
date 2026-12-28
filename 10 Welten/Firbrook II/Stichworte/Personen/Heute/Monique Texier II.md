@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat im Auto immer eine Thermoskanne Tee für die, die sonst niemand besucht
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]]
+- [[Kirchacker II|Kirchacker]] · [[Damien Texier II|Damien Texier]] · [[Gwenola Joly II|Gwenola Joly]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

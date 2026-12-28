@@ -142,6 +142,7 @@ dokumentart: kanon
 | Simon Bartel ↔ Cariad Leone | ihr Renningenieur bei Firglen Racing (Candlewick) |
 | Simon Bartel ↔ Ricky Trickle | Freunde aus dem Rennteam; er malt ihr etwas neben die Kreideschrift am Werkstatttor (Candlewick) |
 | Simon Bartel ↔ Cole Bobby | Renningenieure im selben Team; streiten über Zehntelsekunden und teilen danach den letzten Kaffee (Candlewick) |
+| Simon Bartel ↔ Josefine Moulin | beste Freunde seit der Realschule (Unterstadt) |
 
 ### Bei den Stadtwerken
 

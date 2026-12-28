@@ -33,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Expertin der Wehr für Chemie und Wasser; leitet im Jahreslauf die Übungen zu Gefahrstoffen und Hochwasser
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Kathleen Garrido II|Kathleen Garrido]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

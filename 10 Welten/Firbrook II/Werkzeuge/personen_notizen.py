@@ -45,6 +45,13 @@ for (b,k),ps in sec.items():
         for a in hits:
             for c in hits:
                 if a!=c: verb[a].add(c)
+# Örtliche Netze: „| A ↔ B | Grund |“ verbindet beide Notizen, auch wenn das Paar nur in einem Netz steht (28.12.2026)
+_namen={p['name'] for p in P}
+for fn in sorted(os.listdir(BAND)):
+    if not re.match(r'Oertliches_Netz_.*\.md$',fn): continue
+    for z in band_lines(fn[:-3]):
+        m=re.match(r'^\|\s*(.+?)\s+(?:↔|→)\s+(.+?)\s*\|',z)
+        if m and m[1] in _namen and m[2] in _namen and m[1]!=m[2]: verb[m[1]].add(m[2]); verb[m[2]].add(m[1])
 by=collections.OrderedDict()
 for p in P: by.setdefault(p['name'],[]).append(p)
 VERWEIS=re.compile(r'^(?:(?:Personenband|Organisationsband|Vereinsbuch|Themenband|Stadtbuch|Buch der Menschen)[^,;]*(?:,\s*)?)+$')

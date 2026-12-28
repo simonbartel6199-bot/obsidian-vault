@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Brett Rowe; sammelt im Herbst Zapfen an den Steinwällen und behauptet, einer davon sei vom Raben
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Brett Rowe II|Brett Rowe]]
+- [[Glenhaven II|Glenhaven]] · [[Brett Rowe II|Brett Rowe]] · [[Glenys MacFie II|Glenys MacFie]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hintergassen|Buch_der_Menschen_Doerfer › Hintergassen]]

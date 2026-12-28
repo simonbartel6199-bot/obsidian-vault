@@ -11,6 +11,7 @@ rolle: "Hauptbrandmeisterin; Bauhof; Wehrleiterin, B-Dienst"
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]
+kinder: ["[[Elias Cormier II|Elias Cormier]]"]
 quelle: ["Organisationsband_Feuerwehr", "Organisationsband_Stadtwerke", "Personenband_Feuerwehr", "Stadtbuch"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -34,7 +35,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wettet bei jeder Gelegenheit um einen Kuchen und verliert fast immer — die Küche der Wache lebt davon
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Isabeaustraße II|Isabeaustraße]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Alistair Cameron II|Alistair Cameron]] · [[Floyd Wahl II|Floyd Wahl]] · [[Freya Nilsson II|Freya Nilsson]] · [[Freya Wiese II|Freya Wiese]] · [[Jarek Kowalczyk II|Jarek Kowalczyk]] · [[Tanja Arndt II|Tanja Arndt]] · [[Isabeaustraße II|Isabeaustraße]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

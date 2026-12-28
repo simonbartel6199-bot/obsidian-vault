@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit Ständen auf dem Adventsmarkt auf der Festwiese und auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Bente Martens II|Bente Martens]] · [[Caisteal Nèill (Neelville) II|Caisteal Nèill (Neelville)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Neelville II|Neelville]] · [[Bente Martens II|Bente Martens]] · [[Clodagh Lindberg II|Clodagh Lindberg]] · [[Florent Masson II|Florent Masson]] · [[Marit Ek II|Marit Ek]] · [[Caisteal Nèill (Neelville) II|Caisteal Nèill (Neelville)]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

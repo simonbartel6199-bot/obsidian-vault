@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - liest jedes Jahr bei der Mettenschicht im Stollen die elf Namen, langsam, und lässt nach jedem Namen eine Lampe anzünden. *(Ortsband Candlewick)*
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Mettenschicht II|Mettenschicht]]
+- [[Candlewick II|Candlewick]] · [[Glynis Lloyd II|Glynis Lloyd]] · [[Morag Cameron II|Morag Cameron]] · [[Mettenschicht II|Mettenschicht]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.3 · Candlewick|Oeffentliches_Netz › 3.3 · Candlewick]]

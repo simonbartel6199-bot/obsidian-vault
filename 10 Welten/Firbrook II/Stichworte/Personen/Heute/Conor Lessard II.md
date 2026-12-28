@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Läutet die alte Glocke von vor 1491 selbst und fährt im Winter mit Schneeschuhen zu den Kranken. *(Ortsband Glenhaven)*
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]]
+- [[Glenhaven II|Glenhaven]] · [[Eileen Cloutier II|Eileen Cloutier]] · [[Naomi Corcoran II|Naomi Corcoran]]
 
 ## Fundstellen
 - [[Ortsband_Glenhaven II#Was das Dorf selbst hat|Ortsband_Glenhaven › Was das Dorf selbst hat]]

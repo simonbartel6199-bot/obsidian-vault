@@ -22,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat mit Cilian MacPherson in der Landmaschinenwerkstatt in Glenhaven gelernt; die beiden helfen sich bei jeder Maschine
 
 ## Verbunden mit
-- [[Wade Coombs II|Wade Coombs]] · [[Cilian MacPherson II|Cilian MacPherson]] · [[Glenhaven II|Glenhaven]]
+- [[Cilian MacPherson II|Cilian MacPherson]] · [[Wade Coombs II|Wade Coombs]] · [[Glenhaven II|Glenhaven]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Einzelhöfe|Buch_der_Menschen_Firbrook › Einzelhöfe]]

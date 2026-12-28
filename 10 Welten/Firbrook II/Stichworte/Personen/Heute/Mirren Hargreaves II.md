@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat die Kurkonzerte wieder an jedem Sonntag eingeführt und trinkt jeden Morgen als Erste ein Glas aus dem Brunnen im Brunnenhaus, „damit ich weiß, wovon ich rede“
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Gillian Talbot II|Gillian Talbot]]
+- [[Terence Pickering II|Terence Pickering]] · [[Tracey Marlow II|Tracey Marlow]] · [[Klosterbrunn II|Klosterbrunn]] · [[Gillian Talbot II|Gillian Talbot]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung II#9 · Die Kur an der Quelle|Themenband_Gesundheitsversorgung › 9 · Die Kur an der Quelle]]

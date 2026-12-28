@@ -8,8 +8,9 @@ alter: 44
 viertel: ["[[Unterstadt II|Unterstadt]]"]
 organisation: []
 rolle: "Saunameisterin im Hallenbad; Steinhäuser"
-ort: ["[[Unterstadt II|Unterstadt]]"]
-ort_art: "Viertel"
+ort: ["Haselweg 12"]
+ort_art: "Wohnung"
+wohnort: ["Haselweg 12"]
 kinder: ["[[Josefine Moulin II|Josefine Moulin]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Unterstadt"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -23,12 +24,12 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - erzählt beim Aufguss Geschichten und kennt dabei weder Scham noch Zimmerlautstärke
-- Hat das graue Steinhaus im Haselweg 2019 von ihren Eltern Hervé und Bernadette geerbt; davor lebte sie mit ihrer Tochter in der ausgebauten Scheune dahinter
+- Sie wohnt im Haselweg 12, in dem grauen Steinhaus, das sie 2019 von ihren Eltern Hervé und Bernadette geerbt hat; davor lebte sie mit ihrer Tochter in der ausgebauten Scheune dahinter
 - Türen hält sie für einen Vorschlag
 - Mutter von Josefine Moulin ([[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie|Vollprofil, Kapitel V]])
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Josefine Moulin II|Josefine Moulin]]
+- [[Unterstadt II|Unterstadt]] · [[Gavin Hartley II|Gavin Hartley]] · [[Josefine Moulin II|Josefine Moulin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

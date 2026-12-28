@@ -93,6 +93,9 @@ dokumentart: kanon
 | Ffion Jenkins ↔ Calla Hepworth | studieren beide Handschriftenkunde an der Isla-Hochschule (Klosterbrunn) |
 | Émile Bergeron → Yannick Arsenault | Pflegefachmann in seinem Pflegedienst; fährt die Pass-Tour (Kirchacker) |
 | Cariad Leone ↔ Élodie Thibodeau | vergleichen im Fahrerlager nach jedem Lauf die Rundenzeiten (Neelville) |
+| Cariad Leone ↔ Simon Bartel | er ist ihr Renningenieur bei Firglen Racing (Kirchacker) |
+| Ricky Trickle ↔ Simon Bartel | Freunde aus dem Rennteam (Kirchacker) |
+| Cole Bobby ↔ Simon Bartel | Renningenieure im selben Team (Kirchacker) |
 
 ---
 

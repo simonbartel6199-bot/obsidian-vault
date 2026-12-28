@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will am Stadtwald eine Waldgruppe gründen
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
+- [[Fischerwiek II|Fischerwiek]] · [[Morgane O'Connor II|Morgane O'Connor]] · [[Nele Vasseur II|Nele Vasseur]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

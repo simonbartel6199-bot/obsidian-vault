@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will die Profimannschaft einmal betreuen, nicht in ihr spielen
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Firbrook HK II|Firbrook HK]] · [[Okke Feddersen II|Okke Feddersen]]
+- [[Fischerwiek II|Fischerwiek]] · [[Okke Feddersen II|Okke Feddersen]] · [[Firbrook HK II|Firbrook HK]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Schulzentrum|Buch_der_Menschen_Firbrook › Schulzentrum]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sitzt in der alten Zunftstube unter dem Schild mit dem Maultier und hängt an jedes neue Programmheft eine Seite mit einer Sage aus dem Tal
 
 ## Verbunden mit
-- 
+- [[Ceridwen Siegfried II|Ceridwen Siegfried]]
 
 ## Fundstellen
 - [[Themenband_Bildung II#6 · Volkshochschule|Themenband_Bildung › 6 · Volkshochschule]]

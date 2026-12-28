@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Seiner ist der jüngste, und er hat Platz für zehn weitere gelassen
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Chris Tus II|Chris Tus]] · [[Ciarán Lebrun II|Ciarán Lebrun]] · [[Nerys Bowen II|Nerys Bowen]] · [[Dónalsplatz II|Dónalsplatz]] · [[Alte Unterstadt II|Alte Unterstadt]] · [[Morag Hamilton II|Morag Hamilton]]
+- [[Unterstadt II|Unterstadt]] · [[Bruder Dominic II|Bruder Dominic]] · [[Chris Tus II|Chris Tus]] · [[Ciarán Lebrun II|Ciarán Lebrun]] · [[Gerold Steiner II|Gerold Steiner]] · [[Lorcan Brassard II|Lorcan Brassard]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Morag Hamilton II|Morag Hamilton]] · [[Nerys Bowen II|Nerys Bowen]] · [[Werner G. Fahr II|Werner G. Fahr]] · [[Dónalsplatz II|Dónalsplatz]] · [[Alte Unterstadt II|Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Altenpfleger aus Neelville, singt beim Waschen leise mit, wenn das Radio läuft, und hat die Station von vier auf fünfzig Leute gebracht
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Gartenfeld II|Gartenfeld]] · [[Herluinstraße II|Herluinstraße]]
+- [[Neelville II|Neelville]] · [[Gwenola Joly II|Gwenola Joly]] · [[Gartenfeld II|Gartenfeld]] · [[Herluinstraße II|Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

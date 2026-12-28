@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Unfälle und Eingeschlossene im Stollen
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Archie Galbraith II|Archie Galbraith]] · [[Ruth MacEachern II|Ruth MacEachern]] · [[Fenwick Square II|Fenwick Square]]
+- [[Candlewick II|Candlewick]] · [[Archie Galbraith II|Archie Galbraith]] · [[Mairi Lowther II|Mairi Lowther]] · [[Ruth MacEachern II|Ruth MacEachern]] · [[Fenwick Square II|Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Bergwerk|Buch_der_Menschen_Doerfer › Bergwerk]]

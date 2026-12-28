@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ziegenkäse von Ivar; Margot lernt hier die Schäferei
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Glenhaven II|Glenhaven]] · [[Glacierhorn II|Glacierhorn]]
+- [[Neelville II|Neelville]] · [[Margot Roche II|Margot Roche]] · [[Nolwenn Brun II|Nolwenn Brun]] · [[Ragnhild Brun II|Ragnhild Brun]] · [[Glenhaven II|Glenhaven]] · [[Glacierhorn II|Glacierhorn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

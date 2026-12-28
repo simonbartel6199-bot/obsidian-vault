@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Will die Serie gewinnen, bevor Morcant Griffin aufhört
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Firglen II|Firglen]] · [[Morcant Griffin II|Morcant Griffin]]
+- [[Candlewick II|Candlewick]] · [[Simon Bartel II|Simon Bartel]] · [[Élodie Thibodeau II|Élodie Thibodeau]] · [[Firglen II|Firglen]] · [[Morcant Griffin II|Morcant Griffin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]

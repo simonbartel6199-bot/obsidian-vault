@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wohnt mit ihrer Familie in einem der Zweifamilienhäuser
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Ategnatastraße II|Ategnatastraße]] · [[Klosterbrunn II|Klosterbrunn]]
+- [[Unterstadt II|Unterstadt]] · [[Anna Mnese II|Anna Mnese]] · [[Owain Fairfax II|Owain Fairfax]] · [[Véronique Boyd II|Véronique Boyd]] · [[Ategnatastraße II|Ategnatastraße]] · [[Klosterbrunn II|Klosterbrunn]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

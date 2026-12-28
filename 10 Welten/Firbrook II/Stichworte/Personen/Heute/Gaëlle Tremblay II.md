@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Notfallsanitäterin, die nach zehn Jahren auf dem RTW in die Pflege wechselte; hat den Hausnotruf so eingerichtet, dass nachts dieselbe Leitstelle abnimmt wie für den Rettungsdienst
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Isabeaustraße II|Isabeaustraße]]
+- [[Fischerwiek II|Fischerwiek]] · [[Lucien Gagnon II|Lucien Gagnon]] · [[Maëlle Dorn II|Maëlle Dorn]] · [[Rémi Thériault II|Rémi Thériault]] · [[Isabeaustraße II|Isabeaustraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

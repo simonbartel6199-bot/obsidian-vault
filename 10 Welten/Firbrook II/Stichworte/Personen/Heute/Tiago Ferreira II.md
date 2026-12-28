@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Die Schlange ist in der Drittelpause länger als vor den Toiletten
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Marit Leclerc II|Marit Leclerc]] · [[Rory Kavanagh II|Rory Kavanagh]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Christophe Lacroix II|Christophe Lacroix]] · [[Morag Hamilton II|Morag Hamilton]]
+- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Christophe Lacroix II|Christophe Lacroix]] · [[Lorenz Wiegand II|Lorenz Wiegand]] · [[Marit Leclerc II|Marit Leclerc]] · [[Morag Hamilton II|Morag Hamilton]] · [[Rory Kavanagh II|Rory Kavanagh]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Arena und Arenapark|Buch_der_Menschen_Firbrook › Arena und Arenapark]]

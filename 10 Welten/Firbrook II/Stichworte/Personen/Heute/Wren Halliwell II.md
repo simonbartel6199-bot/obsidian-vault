@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt am Ende der Komplet manchmal einen Takt aus einem Weihnachtslied, und die Mönche tun so, als hätten sie es nicht gehört
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Isla-Hochschule II|Isla-Hochschule]] · [[Bruder Lionel II|Bruder Lionel]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Isla-Hochschule II|Isla-Hochschule]] · [[Bruder Lionel II|Bruder Lionel]] · [[Pater Timotheus II|Pater Timotheus]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Kloster und Hochschule|Buch_der_Menschen_Firbrook › Kloster und Hochschule]]

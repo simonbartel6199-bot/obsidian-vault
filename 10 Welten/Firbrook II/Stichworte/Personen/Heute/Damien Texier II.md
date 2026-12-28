@@ -13,6 +13,7 @@ ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]
 arbeit: ["Haustechnik Texier"]
 fuehrt: ["Haustechnik Texier"]
+eltern: ["[[Gérald Texier II|Gérald Texier]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Wirtschaft_und_Handel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -30,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 60, die meisten auf den Baustellen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]]
+- [[Kirchacker II|Kirchacker]] · [[Gérald Texier II|Gérald Texier]] · [[Monique Texier II|Monique Texier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]

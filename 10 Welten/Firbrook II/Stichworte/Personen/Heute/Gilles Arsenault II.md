@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dorfplatz (GF DK-05)
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Maeve Ó Donnchadha II|Maeve Ó Donnchadha]] · [[Paul Lahner II|Paul Lahner]] · [[Sorcha Dawe II|Sorcha Dawe]] · [[Blandovikastraße II|Blandovikastraße]] · [[Teapot Brook II|Teapot Brook]] · [[Senovira II|Senovira]]
+- [[Glenhaven II|Glenhaven]] · [[Aisling Lapointe II|Aisling Lapointe]] · [[Kendra Penney II|Kendra Penney]] · [[Maeve Ó Donnchadha II|Maeve Ó Donnchadha]] · [[Paul Lahner II|Paul Lahner]] · [[Sorcha Dawe II|Sorcha Dawe]] · [[Blandovikastraße II|Blandovikastraße]] · [[Teapot Brook II|Teapot Brook]] · [[Senovira II|Senovira]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kehrmaschinenfahrerin
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Aengus Hackett II|Aengus Hackett]] · [[Damhnait Spencer II|Damhnait Spencer]] · [[Tiernan Emerson II|Tiernan Emerson]]
+- [[Stadtwerke II|Stadtwerke]] · [[Aengus Hackett II|Aengus Hackett]] · [[Brian Power II|Brian Power]] · [[Damhnait Spencer II|Damhnait Spencer]] · [[Lars Krismes II|Lars Krismes]] · [[Tiernan Emerson II|Tiernan Emerson]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

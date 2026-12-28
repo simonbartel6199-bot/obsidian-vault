@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stellt jedes Jahr das erste Licht selbst an das Grab des Feldpfarrers Eanna
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Laurie Atkinson II|Laurie Atkinson]] · [[Nick Olaus II|Nick Olaus]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Eannaplatz II|Eannaplatz]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
+- [[Kirchacker II|Kirchacker]] · [[Laurie Atkinson II|Laurie Atkinson]] · [[Nick Olaus II|Nick Olaus]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Tabea Reinhardt II|Tabea Reinhardt]] · [[Eannaplatz II|Eannaplatz]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

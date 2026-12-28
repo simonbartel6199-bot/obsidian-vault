@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - wird von den Hausärzten gerufen, wenn eine Wunde nicht heilen will; hat im Kofferraum ihres Duster mehr Verbandsmaterial als manche Praxis
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Morag Gallagher II|Morag Gallagher]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

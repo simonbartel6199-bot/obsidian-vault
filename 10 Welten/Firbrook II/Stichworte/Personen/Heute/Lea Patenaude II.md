@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt einmal im Monat mit den Großen in der Straßenbahn zum Hauptplatz an Grahams Brunnen
 
 ## Verbunden mit
-- [[Atepomarosstraße II|Atepomarosstraße]] · [[Kirchacker II|Kirchacker]] · [[Andréanne Pelletier II|Andréanne Pelletier]] · [[Hauptplatz II|Hauptplatz]]
+- [[Andréanne Pelletier II|Andréanne Pelletier]] · [[Atepomarosstraße II|Atepomarosstraße]] · [[Kirchacker II|Kirchacker]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Themenband_Kitas II#2 · Die Kitas der Stadt|Themenband_Kitas › 2 · Die Kitas der Stadt]]

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - stellvertretende Wehrführerin; Doppelrolle: führt im Schaubergwerk die Gäste und schrieb den einzigen Einsatzplan des Tals für einen Stollen
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Freiwillige Feuerwehr Candlewick II|Freiwillige Feuerwehr Candlewick]]
+- [[Candlewick II|Candlewick]] · [[Freiwillige Feuerwehr Candlewick II|Freiwillige Feuerwehr Candlewick]] · [[Callum Strachan II|Callum Strachan]] · [[Ewan Kincaid II|Ewan Kincaid]]
 
 ## Fundstellen
 - [[Oeffentliches_Netz II#3.3 · Candlewick|Oeffentliches_Netz › 3.3 · Candlewick]]

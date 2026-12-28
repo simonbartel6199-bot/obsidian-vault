@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Er steht im Laden, sie macht die Bleiglasbilder in der Werkstatt dahinter; die Kinder gehen in die Grundschule in Kirchacker und wollen beide nie wieder Lametta sehen
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Pilgerstraße II|Pilgerstraße]] · [[Kirchacker II|Kirchacker]]
+- [[Neustadt II|Neustadt]] · [[Kate Holden II|Kate Holden]] · [[Matteo Sartorius II|Matteo Sartorius]] · [[Stéphanie Morgenstern II|Stéphanie Morgenstern]] · [[Pilgerstraße II|Pilgerstraße]] · [[Kirchacker II|Kirchacker]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Diviciacosstraße und Pilgerstraße|Buch_der_Menschen_Firbrook › Diviciacosstraße und Pilgerstraße]]

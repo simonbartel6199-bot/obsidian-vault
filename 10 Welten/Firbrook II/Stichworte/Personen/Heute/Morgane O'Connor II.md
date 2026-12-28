@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Eoghan Friedrich (35)
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Nele Vasseur II|Nele Vasseur]] · [[Cordelia Johansson II|Cordelia Johansson]] · [[Cailean Iwanow II|Cailean Iwanow]] · [[Eoghan Friedrich II|Eoghan Friedrich]]
+- [[Cailean Iwanow II|Cailean Iwanow]] · [[Nele Vasseur II|Nele Vasseur]] · [[Fischerwiek II|Fischerwiek]] · [[Cordelia Johansson II|Cordelia Johansson]] · [[Eoghan Friedrich II|Eoghan Friedrich]]
 
 ## Fundstellen
 - [[Themenband_Kitas II#2 · Die Kitas der Stadt|Themenband_Kitas › 2 · Die Kitas der Stadt]]

@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 45
 
 ## Verbunden mit
-- [[Mühlkanal II|Mühlkanal]]
+- [[Wiebke Hansen-Feddersen II|Wiebke Hansen-Feddersen]] · [[Mühlkanal II|Mühlkanal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]

@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat die neue Schule vom ersten Tag an aufgebaut und jedes Fach selbst eingeräumt (Buch der Menschen, Gartenfeld)
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße II|FitzHamonstraße]] · [[Lindsay Gray II|Lindsay Gray]] · [[Proinsiasplatz II|Proinsiasplatz]]
+- [[Gartenfeld II|Gartenfeld]] · [[Clément Fontaine II|Clément Fontaine]] · [[Emmanuelle McBride II|Emmanuelle McBride]] · [[Lindsay Gray II|Lindsay Gray]] · [[Rupert Whelan II|Rupert Whelan]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[FitzHamonstraße II|FitzHamonstraße]] · [[Proinsiasplatz II|Proinsiasplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

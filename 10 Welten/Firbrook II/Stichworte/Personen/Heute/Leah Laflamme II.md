@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - in der Isobelgasse, dreht Geschirr in den Farben des Tals, auch für das Gasthaus an der Salzbrücke und das Café am Steg
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Isobelgasse II|Isobelgasse]]
+- [[Neustadt II|Neustadt]] · [[Cerys Owen II|Cerys Owen]] · [[Róisín Doyle II|Róisín Doyle]] · [[Isobelgasse II|Isobelgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

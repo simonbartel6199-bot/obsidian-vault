@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht um vier in der Backstube bei Christophe Lacroix
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Alte Unterstadt II|Alte Unterstadt]] · [[Christophe Lacroix II|Christophe Lacroix]]
+- [[Unterstadt II|Unterstadt]] · [[Christophe Lacroix II|Christophe Lacroix]] · [[Alte Unterstadt II|Alte Unterstadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

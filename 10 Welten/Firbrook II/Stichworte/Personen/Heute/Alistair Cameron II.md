@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Adventsmarkt auf der Festwiese
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Tabea Reinhardt II|Tabea Reinhardt]] · [[Éamonn Kearney II|Éamonn Kearney]] · [[Eannaplatz II|Eannaplatz]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Kirchacker II|Kirchacker]] · [[Ivy Cormier II|Ivy Cormier]] · [[Simon Bartel II|Simon Bartel]] · [[Tabea Reinhardt II|Tabea Reinhardt]] · [[Éamonn Kearney II|Éamonn Kearney]] · [[Eannaplatz II|Eannaplatz]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

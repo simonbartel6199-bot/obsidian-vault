@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Schaubergwerk und Museum im Zechenhaus
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Archie Galbraith II|Archie Galbraith]] · [[Ewan Kincaid II|Ewan Kincaid]] · [[Eilidh Gunn II|Eilidh Gunn]] · [[Fenwick Square II|Fenwick Square]]
+- [[Candlewick II|Candlewick]] · [[Archie Galbraith II|Archie Galbraith]] · [[Eilidh Gunn II|Eilidh Gunn]] · [[Ewan Kincaid II|Ewan Kincaid]] · [[Fraser Menzies II|Fraser Menzies]] · [[Lachlan Weir II|Lachlan Weir]] · [[Fenwick Square II|Fenwick Square]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Bergwerk|Buch_der_Menschen_Doerfer › Bergwerk]]

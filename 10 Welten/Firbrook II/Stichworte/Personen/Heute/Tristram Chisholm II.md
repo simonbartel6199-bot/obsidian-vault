@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bergführer und Skilehrer an der Talstation, seit seinem siebzehnten Lebensjahr dabei
 
 ## Verbunden mit
-- [[Bergwacht II|Bergwacht]]
+- [[Bergwacht II|Bergwacht]] · [[Jamie Walters II|Jamie Walters]] · [[Stella Julien II|Stella Julien]]
 
 ## Fundstellen
 - [[Organisationsband_Bergwacht II#1 · Überblick, Träger und Finanzierung|Organisationsband_Bergwacht › 1 · Überblick, Träger und Finanzierung]]

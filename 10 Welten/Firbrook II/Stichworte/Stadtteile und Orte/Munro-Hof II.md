@@ -24,7 +24,7 @@ Einzelhof im Nordnordosten, Getreidehof mit Steinmühle
 - Getreide baut nur der Munro-Hof an, Kartoffeln der Boudreau-Hof, Christbäume der Lindberg-Hof.
 
 ## Verbunden mit
-- [[Tal II|Tal]] · [[Allan Munro II|Allan Munro]] · [[Imke Hinrichs II|Imke Hinrichs]] · [[MacPherson-Hof II|MacPherson-Hof]] · [[Boudreau-Hof II|Boudreau-Hof]] · [[Lindberg-Hof II|Lindberg-Hof]] · [[Fenella Munro II|Fenella Munro]] · [[Lachie Munro II|Lachie Munro]] · [[Margaux Munro II|Margaux Munro]] · [[Munro-Hofweg II|Munro-Hofweg]]
+- [[Tal II|Tal]] · [[Allan Munro II|Allan Munro]] · [[Imke Hinrichs II|Imke Hinrichs]] · [[MacPherson-Hof II|MacPherson-Hof]] · [[Boudreau-Hof II|Boudreau-Hof]] · [[Lindberg-Hof II|Lindberg-Hof]] · [[Munro-Hofweg II|Munro-Hofweg]]
 
 ## Fundstellen
 - [[Ortsnamenregister II|Ortsnamenregister]]

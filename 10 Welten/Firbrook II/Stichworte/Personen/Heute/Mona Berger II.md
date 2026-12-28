@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fachkraft in der Kläranlage
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Carlotta Babineau II|Carlotta Babineau]] · [[Floyd Wahl II|Floyd Wahl]] · [[Ruadhar Pierre II|Ruadhar Pierre]]
+- [[Stadtwerke II|Stadtwerke]] · [[Aline Pothier II|Aline Pothier]] · [[Carlotta Babineau II|Carlotta Babineau]] · [[Floyd Wahl II|Floyd Wahl]] · [[Ruadhar Pierre II|Ruadhar Pierre]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

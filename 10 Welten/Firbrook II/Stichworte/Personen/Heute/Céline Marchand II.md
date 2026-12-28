@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Expertin der Wehr für Bau und Statik; leitet im Jahreslauf die Übungen zu Einsturz und Abstützen
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Unterstadt II|Unterstadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Matthis Giroux II|Matthis Giroux]] · [[Ruairi O'Sullivan II|Ruairi O'Sullivan]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

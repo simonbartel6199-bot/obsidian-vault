@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - an zwei der fünf Bauernhöfe (GF DV-01)
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Mireille Vidal II|Mireille Vidal]] · [[Warmes Land II|Warmes Land]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
+- [[Neelville II|Neelville]] · [[Annaig Le Floch II|Annaig Le Floch]] · [[Henri Masson II|Henri Masson]] · [[Marit Ek II|Marit Ek]] · [[Maxime Thibodeau II|Maxime Thibodeau]] · [[Mireille Vidal II|Mireille Vidal]] · [[Sandrine Collet II|Sandrine Collet]] · [[Warmes Land II|Warmes Land]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

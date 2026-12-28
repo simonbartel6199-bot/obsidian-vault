@@ -12,6 +12,7 @@ geburtstag: 1999-01-06
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]
+arbeit: ["Heathcote Schornsteinfeger"]
 eltern: ["[[Vanessa Bartel II|Vanessa Bartel]]", "[[Frédéric Bartel II|Frédéric Bartel]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Vollprofil_Josefine_Moulin", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
@@ -42,7 +43,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wer danach fragt, bekommt von beiden denselben entsetzten Blick
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Cariad Leone II|Cariad Leone]] · [[Stefania Rehm II|Stefania Rehm]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Alistair Cameron II|Alistair Cameron]] · [[Cariad Leone II|Cariad Leone]] · [[Cole Bobby II|Cole Bobby]] · [[Cédric Gagné II|Cédric Gagné]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Glenn Heathcote II|Glenn Heathcote]] · [[Henrik Jacobsen II|Henrik Jacobsen]] · [[Josefine Moulin II|Josefine Moulin]] · [[Maïka Robin II|Maïka Robin]] · [[Rangi Tamihana II|Rangi Tamihana]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Ricky Trickle II|Ricky Trickle]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Stefania Rehm II|Stefania Rehm]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hört bei der Arbeit die Glocken des Klosters und weiß daran, wann er Feierabend hat
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Darren Oldroyd II|Darren Oldroyd]] · [[Tegan Midgley II|Tegan Midgley]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]

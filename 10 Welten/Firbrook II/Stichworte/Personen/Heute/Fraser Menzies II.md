@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hängt im Advent den Schwibbogen über das Mundloch und prüft ihn dreimal
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]]
+- [[Candlewick II|Candlewick]] · [[Ruth MacEachern II|Ruth MacEachern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

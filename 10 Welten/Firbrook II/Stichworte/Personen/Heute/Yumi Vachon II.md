@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - rund 25
 
 ## Verbunden mit
-- 
+- [[Bruder Dominic II|Bruder Dominic]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]

@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - kocht mit den Leuten statt für sie, geht mit ihnen einkaufen und spazieren und organisiert einmal im Monat einen Kaffee im Gemeindehaus der Gärtnerkirche
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]]
+- [[Gartenfeld II|Gartenfeld]] · [[Gwenola Joly II|Gwenola Joly]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Ambulante Pflege|Buch_der_Menschen_Firbrook › Ambulante Pflege]]

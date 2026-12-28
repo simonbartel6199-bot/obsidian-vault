@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Freiwillige Feuerwehr Neelville II|Freiwillige Feuerwehr Neelville]]
+- [[Neelville II|Neelville]] · [[Freiwillige Feuerwehr Neelville II|Freiwillige Feuerwehr Neelville]] · [[Ivy Cormier II|Ivy Cormier]] · [[Leif Ohrt II|Leif Ohrt]] · [[Tjorben Wiese II|Tjorben Wiese]]
 
 ## Fundstellen
 - [[Ortsband_Neelville II#Die Dorfwehr|Ortsband_Neelville › Die Dorfwehr]]

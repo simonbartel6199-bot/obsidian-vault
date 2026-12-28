@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Winterdienst, Salzpass
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Aliza Le Meur II|Aliza Le Meur]] · [[Damhnait Spencer II|Damhnait Spencer]] · [[Tiernan Emerson II|Tiernan Emerson]] · [[Salzpass II|Salzpass]]
+- [[Stadtwerke II|Stadtwerke]] · [[Aliza Le Meur II|Aliza Le Meur]] · [[Brian Power II|Brian Power]] · [[Damhnait Spencer II|Damhnait Spencer]] · [[Tanja Arndt II|Tanja Arndt]] · [[Tiernan Emerson II|Tiernan Emerson]] · [[Salzpass II|Salzpass]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

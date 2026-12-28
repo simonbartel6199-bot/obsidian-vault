@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Main Street, Platz am Seeufer (GF BS-04)
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Angus Drummond II|Angus Drummond]] · [[Kirsty Rankin II|Kirsty Rankin]] · [[Owain Hughes II|Owain Hughes]] · [[Hotel mit Saloon-Bar (Candlewick) II|Hotel mit Saloon-Bar (Candlewick)]] · [[Main Street II|Main Street]] · [[Hattie Fenwick II|Hattie Fenwick]] · [[Mettenschicht II|Mettenschicht]]
+- [[Candlewick II|Candlewick]] · [[Angus Drummond II|Angus Drummond]] · [[Garth Moffat II|Garth Moffat]] · [[Kirsty Rankin II|Kirsty Rankin]] · [[Owain Hughes II|Owain Hughes]] · [[Hotel mit Saloon-Bar (Candlewick) II|Hotel mit Saloon-Bar (Candlewick)]] · [[Main Street II|Main Street]] · [[Hattie Fenwick II|Hattie Fenwick]] · [[Mettenschicht II|Mettenschicht]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Main Street|Buch_der_Menschen_Doerfer › Main Street]]

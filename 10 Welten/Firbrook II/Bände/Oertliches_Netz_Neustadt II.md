@@ -128,6 +128,10 @@ dokumentart: kanon
 | Gerald Ashworth → Anatolius O'Donnell | Küster der Kathedrale, die das Domkapitel unter dem Dompropst führt |
 | Victorine Monti ↔ Gildas Praetorius | streiten freundlich darüber, wer den Roten Turm besser kennt, sie als Museumsleiterin, er als Vorsitzender des Turmvereins |
 | Sylvie Gagnon → Gildas Praetorius | führt als Ehrenamtliche des Turmvereins durch den Roten Turm |
+| Melitta Mann ↔ Josefine Moulin | hat ihr das Rösten beigebracht; Moulin ist Rösterin in ihrem Café (Unterstadt) |
+| Fanny Bouquet ↔ Josefine Moulin | ein Paar, zum dritten Mal (Unterstadt) |
+| Léa Fortin ↔ Josefine Moulin | befreundet; legt ihr in der Boutique Élodie alles mit Blümchen zurück (Unterstadt) |
+| Sienna Moretti ↔ Josefine Moulin | befreundet; wetten darauf, wie lange die Ehen halten, für die Moretti den Strauß bindet (Unterstadt) |
 
 ### Ambulante Pflege
 

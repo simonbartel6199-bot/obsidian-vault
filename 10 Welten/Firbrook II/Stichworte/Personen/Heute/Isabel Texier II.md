@@ -10,6 +10,7 @@ organisation: ["[[Firbrook HK II|Firbrook HK]]"]
 rolle: "Bewohnerin des Pflegeheims; Die 87; Versorgungszentrum und Pflegeheim"
 ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Viertel"
+partner: ["[[Gérald Texier II|Gérald Texier]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Vereinsbuch_Handball", "Viertelband_Kirchacker"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -25,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hört die Heimspiele der Frauen im Gemeinschaftsraum am Radio, weil sie dort lauter rufen darf als in der Arena
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Firbrook HK II|Firbrook HK]]
+- [[Kirchacker II|Kirchacker]] · [[Firbrook HK II|Firbrook HK]] · [[Gérald Texier II|Gérald Texier]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Aubry-Ring: Versorgungszentrum und Pflegeheim|Buch_der_Menschen_Firbrook › Am Aubry-Ring: Versorgungszentrum und Pflegeheim]]

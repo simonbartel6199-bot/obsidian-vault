@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Klosterbrunn, ein Teil der Neustadt
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Saga Rushworth II|Saga Rushworth]] · [[Mönchsufer II|Mönchsufer]] · [[Ignacestraße II|Ignacestraße]] · [[Neustadt II|Neustadt]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Rohan Nair II|Rohan Nair]] · [[Saga Rushworth II|Saga Rushworth]] · [[Tilda Bramwell II|Tilda Bramwell]] · [[Vika Doucette II|Vika Doucette]] · [[Mönchsufer II|Mönchsufer]] · [[Ignacestraße II|Ignacestraße]] · [[Neustadt II|Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Krankenhaus und Mönchsufer|Buch_der_Menschen_Firbrook › Krankenhaus und Mönchsufer]]

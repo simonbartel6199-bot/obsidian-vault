@@ -23,7 +23,7 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Freiwillige Feuerwehr Candlewick II|Freiwillige Feuerwehr Candlewick]]
+- [[Candlewick II|Candlewick]] · [[Freiwillige Feuerwehr Candlewick II|Freiwillige Feuerwehr Candlewick]] · [[Callum Strachan II|Callum Strachan]] · [[Megan Sutherland II|Megan Sutherland]]
 
 ## Fundstellen
 - [[Ortsband_Candlewick II#Die Dorfwehr|Ortsband_Candlewick › Die Dorfwehr]]

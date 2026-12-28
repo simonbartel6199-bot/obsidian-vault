@@ -47,6 +47,7 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
   - [[Gebaeudefuehrer II#ST-35 · Arena · A|Gebaeudefuehrer › ST-35 · Arena · A]]
 - [[Oertliches_Netz_Candlewick II|Oertliches_Netz_Candlewick]]
   - [[Oertliches_Netz_Candlewick II#2.1 · Main Street|Oertliches_Netz_Candlewick › 2.1 · Main Street]]
+  - [[Oertliches_Netz_Candlewick II#4 · Nach außen|Oertliches_Netz_Candlewick › 4 · Nach außen]]
 - [[Oertliches_Netz_Kirchacker II|Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker II#4 · Nach außen|Oertliches_Netz_Kirchacker › 4 · Nach außen]]
 - [[Organisationsband_Stadtverwaltung II|Organisationsband_Stadtverwaltung]]

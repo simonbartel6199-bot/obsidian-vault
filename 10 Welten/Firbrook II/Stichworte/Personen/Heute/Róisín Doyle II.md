@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Familie der Gassen beim Vornamen und setzt Fremde an den Tisch der Säumerfamilien, wenn es voll ist; bisher hat sich noch keiner beschwert, weil keiner sich traut
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Finlay Grant II|Finlay Grant]] · [[Karsten Bier II|Karsten Bier]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Finlay Grant II|Finlay Grant]] · [[Imke Hinrichs II|Imke Hinrichs]] · [[Karsten Bier II|Karsten Bier]] · [[Leah Laflamme II|Leah Laflamme]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

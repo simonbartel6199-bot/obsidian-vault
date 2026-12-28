@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-06)
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Gilles Arsenault II|Gilles Arsenault]] · [[Sorcha Dawe II|Sorcha Dawe]] · [[Blandovikastraße II|Blandovikastraße]] · [[Minnie Ó Donnchadha II|Minnie Ó Donnchadha]]
+- [[Glenhaven II|Glenhaven]] · [[Gilles Arsenault II|Gilles Arsenault]] · [[Lorna Tizzard II|Lorna Tizzard]] · [[Sorcha Dawe II|Sorcha Dawe]] · [[Blandovikastraße II|Blandovikastraße]] · [[Minnie Ó Donnchadha II|Minnie Ó Donnchadha]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Ist, ohne es zu wissen, der Zwillingsbruder von Franz Ohse; die beiden wurden bei der Geburt getrennt und wuchsen bei verschiedenen Eltern auf
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Eamon Nolan II|Eamon Nolan]] · [[Solène Mercier II|Solène Mercier]] · [[Tobias Seidel II|Tobias Seidel]] · [[Herluinstraße II|Herluinstraße]] · [[Franz Ohse II|Franz Ohse]]
+- [[Gartenfeld II|Gartenfeld]] · [[Eamon Nolan II|Eamon Nolan]] · [[Franz Ohse II|Franz Ohse]] · [[Solène Mercier II|Solène Mercier]] · [[Tobias Seidel II|Tobias Seidel]] · [[Herluinstraße II|Herluinstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel|Buch_der_Menschen_Firbrook › Herluinstraße und Bahnhofsviertel]]

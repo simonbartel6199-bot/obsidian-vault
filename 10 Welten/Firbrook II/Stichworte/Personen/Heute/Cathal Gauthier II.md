@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Buch der Menschen Firbrooks, Neustadt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]]
+- [[Neustadt II|Neustadt]] · [[Alisa Pelletier II|Alisa Pelletier]] · [[Delphine Urquhart II|Delphine Urquhart]] · [[Hamish Ouellet II|Hamish Ouellet]] · [[Mafalda Goldschmidt II|Mafalda Goldschmidt]] · [[Saoirse Dufresne II|Saoirse Dufresne]] · [[Diviciacosstraße II|Diviciacosstraße]] · [[Pilgerstraße II|Pilgerstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Diviciacosstraße und Pilgerstraße|Buch_der_Menschen_Firbrook › Diviciacosstraße und Pilgerstraße]]

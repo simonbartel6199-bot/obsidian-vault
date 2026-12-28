@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sennerei für den Bergkäse vom Hof Ek; in ungeraden Jahren Almfest
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Vorland II|Vorland]] · [[Gunnar Ek II|Gunnar Ek]]
+- [[Neelville II|Neelville]] · [[Gunnar Ek II|Gunnar Ek]] · [[Marit Ek II|Marit Ek]] · [[Vorland II|Vorland]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

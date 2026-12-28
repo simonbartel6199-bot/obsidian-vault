@@ -31,7 +31,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - geht mit den Kindern jede Woche auf einen der Höfe, zum Melken, zum Eiersammeln oder zum Käsewenden (Ortsband Neelville)
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Néelring II|Néelring]] · [[Burggasse II|Burggasse]] · [[Clíodhna Porter II|Clíodhna Porter]]
+- [[Neelville II|Neelville]] · [[Ragnhild Brun II|Ragnhild Brun]] · [[Néelring II|Néelring]] · [[Burggasse II|Burggasse]] · [[Clíodhna Porter II|Clíodhna Porter]]
 
 ## Fundstellen
 - [[Ortsband_Neelville II#Was das Dorf selbst hat|Ortsband_Neelville › Was das Dorf selbst hat]]

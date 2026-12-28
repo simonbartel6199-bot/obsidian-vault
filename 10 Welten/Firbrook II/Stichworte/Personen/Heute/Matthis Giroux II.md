@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - hat für fast jedes Dach der Altstadt die Schneelast gerechnet
 
 ## Verbunden mit
-- 
+- [[Céline Marchand II|Céline Marchand]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Fachberater und Fachgruppen|Organisationsband_Feuerwehr › Fachberater und Fachgruppen]]

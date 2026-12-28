@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - alles hinauf
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Gordon Lyons II|Gordon Lyons]]
+- [[Glenhaven II|Glenhaven]] · [[Duncan Rideout II|Duncan Rideout]] · [[Gordon Lyons II|Gordon Lyons]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

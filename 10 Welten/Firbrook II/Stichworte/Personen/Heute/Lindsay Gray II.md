@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kennt jede Familie der Gärtnerhöfe seit drei Generationen und weiß, wer bei welcher Taufe geweint hat
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Benoît Gosselin II|Benoît Gosselin]] · [[Clément Fontaine II|Clément Fontaine]] · [[Mila Kowalski II|Mila Kowalski]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Benoît Gosselin II|Benoît Gosselin]] · [[Clément Fontaine II|Clément Fontaine]] · [[Lucille Cloutier II|Lucille Cloutier]] · [[Mila Kowalski II|Mila Kowalski]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

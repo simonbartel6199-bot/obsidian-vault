@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Holt jeden Sonntag das Brot bei Fontaine und darf dafür das letzte Stück vom Kuchen essen, wenn noch eins da ist
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Clément Fontaine II|Clément Fontaine]] · [[Lindsay Gray II|Lindsay Gray]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[Saoirse Duffy II|Saoirse Duffy]]
+- [[Gartenfeld II|Gartenfeld]] · [[Clément Fontaine II|Clément Fontaine]] · [[Lindsay Gray II|Lindsay Gray]] · [[Saoirse Duffy II|Saoirse Duffy]] · [[Thilo Beck II|Thilo Beck]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

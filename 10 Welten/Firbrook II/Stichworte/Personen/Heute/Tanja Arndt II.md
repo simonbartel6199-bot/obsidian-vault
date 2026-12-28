@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband Kirchacker
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Stadtwerke II|Stadtwerke]] · [[Nils Feddersen II|Nils Feddersen]] · [[Riccardo Conti II|Riccardo Conti]] · [[Sergej Fährlich II|Sergej Fährlich]] · [[Bjarnasonweg II|Bjarnasonweg]]
+- [[Kirchacker II|Kirchacker]] · [[Stadtwerke II|Stadtwerke]] · [[Aengus Hackett II|Aengus Hackett]] · [[Ivy Cormier II|Ivy Cormier]] · [[Nils Feddersen II|Nils Feddersen]] · [[Riccardo Conti II|Riccardo Conti]] · [[Sergej Fährlich II|Sergej Fährlich]] · [[Bjarnasonweg II|Bjarnasonweg]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]

@@ -32,7 +32,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bringt im Frühjahr Setzlinge für den Grillplatz mit, ohne zu fragen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Ivy Cormier II|Ivy Cormier]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Stadtwerke II|Stadtwerke]] · [[Ivy Cormier II|Ivy Cormier]] · [[Ornella Flanagan II|Ornella Flanagan]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

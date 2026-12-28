@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - An den Rennwochenenden führt sie den Laden allein, dann bringt Josefine ihr Kaffee und bleibt, bis sie drei Kleider anprobiert hat
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
+- [[Neustadt II|Neustadt]] · [[Josefine Moulin II|Josefine Moulin]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

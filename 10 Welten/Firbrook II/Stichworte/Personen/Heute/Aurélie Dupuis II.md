@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem kleinen Markt am Anger
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Eirik Hansen II|Eirik Hansen]] · [[Keno Johannsen II|Keno Johannsen]] · [[Brieuc Van de Velde II|Brieuc Van de Velde]]
+- [[Neelville II|Neelville]] · [[Eirik Hansen II|Eirik Hansen]] · [[Keno Johannsen II|Keno Johannsen]] · [[Leif Ohrt II|Leif Ohrt]] · [[Brieuc Van de Velde II|Brieuc Van de Velde]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Gassen|Buch_der_Menschen_Doerfer › Gassen]]

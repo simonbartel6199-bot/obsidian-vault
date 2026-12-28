@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Apotheke am Park, Ó-Ceallaigh-Straße 32
 
 ## Verbunden mit
-- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Klosterbrunn II|Klosterbrunn]] · [[Ó-Ceallaigh-Straße II|Ó-Ceallaigh-Straße]]
+- [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Kaja Nyström II|Kaja Nyström]] · [[Klosterbrunn II|Klosterbrunn]] · [[Ó-Ceallaigh-Straße II|Ó-Ceallaigh-Straße]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Wache Nordwest · harter Kern|Organisationsband_Feuerwehr › Wache Nordwest · harter Kern]]

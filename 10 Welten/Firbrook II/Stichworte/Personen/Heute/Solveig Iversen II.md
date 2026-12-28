@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält den Schlüssel zum Gedenkstein am Kirchhof und legt dort jeden Winter einen Tannenzweig ab
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Gregor Janisch II|Gregor Janisch]]
+- [[Neelville II|Neelville]] · [[Gregor Janisch II|Gregor Janisch]] · [[Ylva Rousseau II|Ylva Rousseau]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Anger|Buch_der_Menschen_Doerfer › Anger]]

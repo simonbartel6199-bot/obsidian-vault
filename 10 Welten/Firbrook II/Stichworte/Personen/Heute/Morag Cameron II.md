@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Putzt vor der Mettenschicht die Tafel mit den elf Namen neben dem Altar mit einem eigenen Tuch, das sonst nie benutzt wird
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Ffion Jenkins II|Ffion Jenkins]] · [[Glynis Lloyd II|Glynis Lloyd]] · [[Wilf Coates II|Wilf Coates]] · [[Cathal Street II|Cathal Street]] · [[Mettenschicht II|Mettenschicht]]
+- [[Candlewick II|Candlewick]] · [[Ffion Jenkins II|Ffion Jenkins]] · [[Glynis Lloyd II|Glynis Lloyd]] · [[Rhian Prosser II|Rhian Prosser]] · [[Wilf Coates II|Wilf Coates]] · [[Cathal Street II|Cathal Street]] · [[Mettenschicht II|Mettenschicht]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

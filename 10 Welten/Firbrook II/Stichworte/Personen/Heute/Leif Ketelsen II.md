@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - je eigene Schmiede
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Gerold Steiner II|Gerold Steiner]] · [[Ambigatosring II|Ambigatosring]] · [[Burgweg II|Burgweg]] · [[Vorland II|Vorland]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
+- [[Unterstadt II|Unterstadt]] · [[Benno Volkmann II|Benno Volkmann]] · [[Gerold Steiner II|Gerold Steiner]] · [[Isolde Larivière II|Isolde Larivière]] · [[Ivar Dahl II|Ivar Dahl]] · [[Roy Crabtree II|Roy Crabtree]] · [[Ambigatosring II|Ambigatosring]] · [[Burgweg II|Burgweg]] · [[Vorland II|Vorland]] · [[Weihnachtsmarkt der Stadt II|Weihnachtsmarkt der Stadt]] · [[Adventsmarkt mit Erzeugnissen aus dem Tal II|Adventsmarkt mit Erzeugnissen aus dem Tal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Steinhäuser im Wohngebiet|Buch_der_Menschen_Firbrook › Steinhäuser im Wohngebiet]]

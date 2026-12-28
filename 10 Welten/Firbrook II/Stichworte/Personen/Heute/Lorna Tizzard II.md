@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Für jedes neugeborene Kind im Dorf näht sie eine, umsonst
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Christian Steifen II|Christian Steifen]] · [[Glenys MacFie II|Glenys MacFie]]
+- [[Glenhaven II|Glenhaven]] · [[Christian Steifen II|Christian Steifen]] · [[Glenys MacFie II|Glenys MacFie]] · [[Maeve Ó Donnchadha II|Maeve Ó Donnchadha]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hintergassen|Buch_der_Menschen_Doerfer › Hintergassen]]

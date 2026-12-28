@@ -12,6 +12,7 @@ ort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
 ort_art: "Wohnung"
 wohnort: ["[[MacPherson-Hof II|MacPherson-Hof]]"]
 kinder: ["[[Rhiannon MacPherson II|Rhiannon MacPherson]]", "[[Cilian MacPherson II|Cilian MacPherson]]"]
+partner: ["[[Dónal MacPherson II|Dónal MacPherson]]"]
 quelle: ["Buch_der_Menschen_Firbrook", "Themenband_Land_Alm_und_Forstwirtschaft", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -29,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - steht für den Hof auf dem Wochenmarkt; Mutter von Cilian und Rhiannon
 
 ## Verbunden mit
-- [[MacPherson-Hof II|MacPherson-Hof]]
+- [[MacPherson-Hof II|MacPherson-Hof]] · [[Dónal MacPherson II|Dónal MacPherson]] · [[Finlay Grant II|Finlay Grant]] · [[Marga Rine II|Marga Rine]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Die Stände des Wochenmarkts|Buch_der_Menschen_Firbrook › Die Stände des Wochenmarkts]]

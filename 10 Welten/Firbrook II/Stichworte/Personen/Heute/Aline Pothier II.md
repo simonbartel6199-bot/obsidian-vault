@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kap. 3
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]]
+- [[Stadtwerke II|Stadtwerke]] · [[Mona Berger II|Mona Berger]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Fachberater und Fachgruppen|Organisationsband_Feuerwehr › Fachberater und Fachgruppen]]

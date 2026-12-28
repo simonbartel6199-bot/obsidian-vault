@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Stadt
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Finola MacLean II|Finola MacLean]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]] · [[Asaf McMillan II|Asaf McMillan]]
+- [[Gartenfeld II|Gartenfeld]] · [[Asaf McMillan II|Asaf McMillan]] · [[Finola MacLean II|Finola MacLean]] · [[Wohngebiet am Rand (Gartenfeld) II|Wohngebiet am Rand (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Wohngebiet am Rand|Buch_der_Menschen_Firbrook › Im Wohngebiet am Rand]]

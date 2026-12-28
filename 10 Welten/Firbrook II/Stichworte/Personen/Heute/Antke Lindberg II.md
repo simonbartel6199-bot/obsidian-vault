@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt am Ring
 
 ## Verbunden mit
-- [[Lindberg-Hof II|Lindberg-Hof]]
+- [[Lindberg-Hof II|Lindberg-Hof]] · [[Clodagh Lindberg II|Clodagh Lindberg]] · [[Fiona Landry II|Fiona Landry]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Die Stände des Wochenmarkts|Buch_der_Menschen_Firbrook › Die Stände des Wochenmarkts]]

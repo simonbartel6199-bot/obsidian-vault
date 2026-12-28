@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Léanne Townsend (38)
 
 ## Verbunden mit
-- [[Léanne Townsend II|Léanne Townsend]]
+- [[Anna Mnese II|Anna Mnese]] · [[Gemma Fairfax II|Gemma Fairfax]] · [[Léanne Townsend II|Léanne Townsend]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung II#2 · Das Krankenhaus|Themenband_Gesundheitsversorgung › 2 · Das Krankenhaus]]

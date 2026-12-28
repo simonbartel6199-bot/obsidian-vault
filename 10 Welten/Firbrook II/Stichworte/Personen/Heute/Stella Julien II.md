@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Skilehrerin an der Skischule Sutherland, in der Ausbildung zur staatlich geprüften Bergführerin; ist mehr am Berg als im Tal;
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Bergwacht II|Bergwacht]] · [[Ategnatastraße II|Ategnatastraße]] · [[Bernardo Sutherland II|Bernardo Sutherland]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Bergwacht II|Bergwacht]] · [[Bernardo Sutherland II|Bernardo Sutherland]] · [[Tristram Chisholm II|Tristram Chisholm]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

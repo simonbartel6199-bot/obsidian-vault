@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, was Jeff Trainer bestellt, bevor er sich setzt
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Federica Bianchi II|Federica Bianchi]] · [[Jeff Trainer II|Jeff Trainer]] · [[Stacey Carlisle II|Stacey Carlisle]]
+- [[Kirchacker II|Kirchacker]] · [[Federica Bianchi II|Federica Bianchi]] · [[Jeff Trainer II|Jeff Trainer]] · [[Pascale Robichaud II|Pascale Robichaud]] · [[Stacey Carlisle II|Stacey Carlisle]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Stadion und Festwiese|Buch_der_Menschen_Firbrook › Stadion und Festwiese]]

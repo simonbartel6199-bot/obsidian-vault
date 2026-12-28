@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Den Witz über seinen Namen hört er von jedem Durchreisenden und antwortet mit einem Lächeln: „Diesel ist auch da.“
 
 ## Verbunden mit
-- [[Neelville II|Neelville]]
+- [[Neelville II|Neelville]] · [[Matthieu Leroux II|Matthieu Leroux]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Höfe|Buch_der_Menschen_Doerfer › Höfe]]

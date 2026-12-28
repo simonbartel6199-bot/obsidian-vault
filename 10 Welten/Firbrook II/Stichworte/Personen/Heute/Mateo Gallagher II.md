@@ -33,7 +33,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Dienstältester der Führung; erzählt jede Einsatzgeschichte so oft, dass die Jüngeren sie mitsprechen
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Miriam Katz II|Miriam Katz]] · [[Patrick Gallagher II|Patrick Gallagher]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

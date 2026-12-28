@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tochter von Christophe Lacroix; zeigt jedem Besuch zuerst Ultans Keller und dann den Brunnen auf dem Dónalsplatz, in den man nichts werfen darf, außer im Advent
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Alte Unterstadt II|Alte Unterstadt]] · [[Christophe Lacroix II|Christophe Lacroix]] · [[Dónalsplatz II|Dónalsplatz]]
+- [[Unterstadt II|Unterstadt]] · [[Christophe Lacroix II|Christophe Lacroix]] · [[Alte Unterstadt II|Alte Unterstadt]] · [[Dónalsplatz II|Dónalsplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

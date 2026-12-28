@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die jüngste Dampflokführerin, die das Tal je hatte; Prüfung auf der 24 001 mit Wilf daneben, seit letztem Jahr Leiterin der Dampfmannschaft und Vorsitzende der Eisenbahnfreunde; beruflich fährt sie RE und RB der Verkehrsbetriebe
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Firbrooker Verkehrsbetriebe II|Firbrooker Verkehrsbetriebe]] · [[Cameron Ferguson II|Cameron Ferguson]] · [[Wilf Greenwood II|Wilf Greenwood]]
+- [[Gartenfeld II|Gartenfeld]] · [[Firbrooker Verkehrsbetriebe II|Firbrooker Verkehrsbetriebe]] · [[Cameron Ferguson II|Cameron Ferguson]] · [[Tamsin Polglase II|Tamsin Polglase]] · [[Wilf Greenwood II|Wilf Greenwood]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Bahnhof|Buch_der_Menschen_Firbrook › Am Bahnhof]]

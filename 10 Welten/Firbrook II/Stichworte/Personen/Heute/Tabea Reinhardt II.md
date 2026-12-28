@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hält am Allerseelenabend die Andacht an den Pestgräbern und liest die Namen, die noch zu lesen sind
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Alistair Cameron II|Alistair Cameron]] · [[Éamonn Kearney II|Éamonn Kearney]] · [[Eannaplatz II|Eannaplatz]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
+- [[Kirchacker II|Kirchacker]] · [[Alistair Cameron II|Alistair Cameron]] · [[Sinéad Farrell II|Sinéad Farrell]] · [[Éamonn Kearney II|Éamonn Kearney]] · [[Eannaplatz II|Eannaplatz]] · [[Lichter an den Pestgräbern II|Lichter an den Pestgräbern]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Eannaplatz und Feldkirche|Buch_der_Menschen_Firbrook › Eannaplatz und Feldkirche]]

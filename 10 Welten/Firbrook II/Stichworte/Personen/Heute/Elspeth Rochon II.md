@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - (Buch der Menschen Firbrook, Unterstadt, Gehöfte und Hofblöcke)
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Sommerweiden II|Sommerweiden]]
+- [[Unterstadt II|Unterstadt]] · [[Mylène Paradis II|Mylène Paradis]] · [[Sommerweiden II|Sommerweiden]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gehöfte und Hofblöcke|Buch_der_Menschen_Firbrook › Gehöfte und Hofblöcke]]

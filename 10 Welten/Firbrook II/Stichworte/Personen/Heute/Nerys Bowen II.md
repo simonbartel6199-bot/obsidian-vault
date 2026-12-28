@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Leitet den Kirchenchor, in dem halb die Unterstadt singt
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Chris Tus II|Chris Tus]] · [[Ciarán Lebrun II|Ciarán Lebrun]] · [[Fergal Daly II|Fergal Daly]] · [[Alte Unterstadt II|Alte Unterstadt]] · [[Dónalsplatz II|Dónalsplatz]]
+- [[Unterstadt II|Unterstadt]] · [[Chris Tus II|Chris Tus]] · [[Ciarán Lebrun II|Ciarán Lebrun]] · [[Fergal Daly II|Fergal Daly]] · [[Owain Fairfax II|Owain Fairfax]] · [[Alte Unterstadt II|Alte Unterstadt]] · [[Dónalsplatz II|Dónalsplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Alte Unterstadt|Buch_der_Menschen_Firbrook › Alte Unterstadt]]

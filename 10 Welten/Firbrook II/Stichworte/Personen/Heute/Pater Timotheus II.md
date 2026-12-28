@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Singt jeden Morgen in der Kollegskapelle vor, bevor die Vorlesungen beginnen, und hört am Abend in der Great Hall jedem zu, der reden will
 
 ## Verbunden mit
-- [[Isla-Hochschule II|Isla-Hochschule]]
+- [[Wren Halliwell II|Wren Halliwell]] · [[Isla-Hochschule II|Isla-Hochschule]]
 
 ## Fundstellen
 - [[Themenband_Bildung II#5 · Isla-Hochschule|Themenband_Bildung › 5 · Isla-Hochschule]]

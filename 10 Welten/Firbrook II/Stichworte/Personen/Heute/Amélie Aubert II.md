@@ -29,7 +29,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - die Kinder ziehen die erste Kerze des Kalenders; Eröffnung mit allen Gemeinden
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Zunftgasse II|Zunftgasse]]
+- [[Neustadt II|Neustadt]] · [[Kaspar Faber II|Kaspar Faber]] · [[Zunftgasse II|Zunftgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

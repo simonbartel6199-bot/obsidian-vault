@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat als Junge in der alten Halle der 1970er auf den Rängen gestanden und die Tore mitgerufen, bis man ihm das Mikrofon gab
 
 ## Verbunden mit
-- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Marit Leclerc II|Marit Leclerc]] · [[Tiago Ferreira II|Tiago Ferreira]]
+- [[Unterstadt II|Unterstadt]] · [[Bjorn Eriksson II|Bjorn Eriksson]] · [[Marit Leclerc II|Marit Leclerc]] · [[Stacey Carlisle II|Stacey Carlisle]] · [[Tiago Ferreira II|Tiago Ferreira]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Arena und Arenapark|Buch_der_Menschen_Firbrook › Arena und Arenapark]]

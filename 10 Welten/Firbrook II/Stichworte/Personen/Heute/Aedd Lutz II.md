@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - zeichnet im Herbst die Bäume im Schutzwald über den Pässen selbst aus
 
 ## Verbunden mit
-- [[Hauptplatz II|Hauptplatz]]
+- [[Brian Power II|Brian Power]] · [[Wiebke Hansen-Feddersen II|Wiebke Hansen-Feddersen]] · [[Hauptplatz II|Hauptplatz]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Forsthaus|Buch_der_Menschen_Firbrook › Forsthaus]]

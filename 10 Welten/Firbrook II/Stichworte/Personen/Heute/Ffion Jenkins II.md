@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - fährt jeden Tag mit Passbus und Straßenbahn aus Candlewick herunter und studiert Handschriftenkunde und schreibt ihre Abschlussarbeit über die Sprache der Rückkehrer
 
 ## Verbunden mit
-- [[Candlewick II|Candlewick]] · [[Morag Cameron II|Morag Cameron]] · [[Wilf Coates II|Wilf Coates]] · [[Isla-Hochschule II|Isla-Hochschule]]
+- [[Candlewick II|Candlewick]] · [[Calla Hepworth II|Calla Hepworth]] · [[Daireann Egan II|Daireann Egan]] · [[Morag Cameron II|Morag Cameron]] · [[Wilf Coates II|Wilf Coates]] · [[Isla-Hochschule II|Isla-Hochschule]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Hang|Buch_der_Menschen_Doerfer › Hang]]

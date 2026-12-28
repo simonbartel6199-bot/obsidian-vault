@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Viertelband Fischerwiek
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Stadtwerke II|Stadtwerke]] · [[Tammo Behrens II|Tammo Behrens]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße II|Sveinssonstraße]] · [[Mittsommer in der Fischerwiek II|Mittsommer in der Fischerwiek]]
+- [[Fischerwiek II|Fischerwiek]] · [[Stadtwerke II|Stadtwerke]] · [[Lars Krismes II|Lars Krismes]] · [[Tammo Behrens II|Tammo Behrens]] · [[Bunte Reihe (Fischerwiek) II|Bunte Reihe (Fischerwiek)]] · [[Sveinssonstraße II|Sveinssonstraße]] · [[Mittsommer in der Fischerwiek II|Mittsommer in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]

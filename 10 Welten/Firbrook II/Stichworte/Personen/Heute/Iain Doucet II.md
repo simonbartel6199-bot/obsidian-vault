@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Blandovikastraße (GF DK-07)
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Bryony Mercer II|Bryony Mercer]] · [[Fiona Landry II|Fiona Landry]] · [[Gasthäuser mit Frühstückspension (Glenhaven) II|Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße II|Blandovikastraße]]
+- [[Glenhaven II|Glenhaven]] · [[Bryony Mercer II|Bryony Mercer]] · [[Fiona Landry II|Fiona Landry]] · [[Paul Lahner II|Paul Lahner]] · [[Shay Cullen II|Shay Cullen]] · [[Gasthäuser mit Frühstückspension (Glenhaven) II|Gasthäuser mit Frühstückspension (Glenhaven)]] · [[Blandovikastraße II|Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]
