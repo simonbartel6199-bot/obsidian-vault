@@ -52,7 +52,7 @@ Sechs feine schwarze Tattoos erzählen von Campingbus, Zelt und Sternenhimmel au
 | **CREMEWEISS** | #F3EDDD | *Blumen-Trägerkleid lang, Blumenkleid Off-Shoulder, Sommerkleid Corsage, Blumenkleid Carmen, Blumenkleid Off-Shoulder Puffärmel, Lochstickerei-Minikleid, Blumentop rosa Schleife, Spitzentop asymmetrisch, Blumen-Corsagentop Flügelärmel, Blumentop V-Ausschnitt* |
 | **GOLD** | #D9B468 | *Strass-Halbcreolen, Creole, Blütenstecker, Ohrklemme, Bauchnabelpiercing Herz, Bauchnabelpiercing Blütenanhänger, Schnallen der Umhängetasche, Zierknöpfe der Plateau-Sneaker* |
 | **ZARTROSA** | #EBCDCB | *Blumenkleid Off-Shoulder Stufen, Blumenkleid Off-Shoulder gesmokt, Kleid Spitzenkragen, Off-Shoulder-Corsagenkleid, Blumen-Corsagentop Träger* |
-| **SANDBEIGE** | #D0B899 | *Stoffhose hochtailliert, Mantel, Blumen-Corsagenkleid Puffärmel, Blumentop gesmokt, Umhängetasche* |
+| **SANDBEIGE** | #D0B899 | *Stoffhose hochtailliert, Mantel, Blumen-Corsagenkleid Puffärmel, Blumentop gesmokt, Umhängetasche, Haarklammer* |
 | **SCHWARZ** | #1B1A1D | *Spitzen-Body Schwarz, Strumpfhose Rautenmuster, Bralette-Set Racerback, Triangel-Set, Sonnenbrille* |
 | **HELLBLAU** | #9DBDE3 | *Kleid Schulterschleifen, Blumen-Maxikleid Off-Shoulder, Punktekleid Beinschlitz* |
 | **VANILLEGELB** | #F1E3BC | *Blumenkleid V-Ausschnitt, Blumen-Minikleid Puffärmel* |
@@ -81,7 +81,7 @@ Camel, Overknee-Stiefel in Velours-Optik, weicher, leicht geraffter Schaft, Inne
 
 ## 5 · Accessoires
 
-*Goldschmuck mit kleinen Steinen, dazu eine Tasche und eine Sonnenbrille in klaren Formen.*
+*Goldschmuck mit kleinen Steinen, dazu eine Tasche, eine Sonnenbrille und eine große Haarklammer.*
 
 **5 · a · UMHÄNGETASCHE**  
 Beige mit Rosé-Stich, rechteckige Form mit Überschlag, fein genarbte Lederoptik, goldfarbene Schnallen, breiter heller Gurt mit schwarzem Schriftzug.  
@@ -107,6 +107,9 @@ Goldfarben, offenes Herz als Anhänger, Kontur mit kleinen klaren Steinen besetz
 
 **5 · h · BAUCHNABELPIERCING BLÜTENANHÄNGER**  
 Gold, Stab mit Kugel, runder klarer Stein in Krappenfassung, beweglicher Anhänger aus vier blattförmigen Steinen.
+
+**5 · i · HAARKLAMMER**  
+Beige mit Rosé-Stich, große, breite Klammer mit gebogenen Zinken, glatte Oberfläche, am Hinterkopf getragen.
 
 ---
 
@@ -288,4 +291,4 @@ Marke: Calvin Klein (Schriftzug auf den Bündchen)
 
 ---
 
-*Grundlage: 54 Bilder in einem Ordner. Ausgewertet: 34 Kleidungsstücke, 2 Paar Schuhe, 8 Accessoires, 6 Frisuren, 6 Tattoos. Creole, Blütenstecker und Ohrklemme stammen aus einem gemeinsamen Bild. Duplikate lagen nicht vor. Die Verteilung der Tattoos auf die Arme ist festgelegt, nicht aus den Bildern abgelesen. Nicht mitgezählt: Styling-Beiwerk auf den Fotos, darunter Jeans und weißes Corsagentop bei den Bauchnabelpiercings, Pumps bei der Stoffhose, Fußkettchen bei den Sneakern, Sandalen beim Abendkleid, Schmuck und Kleidung bei den Frisuren sowie weitere, nur angeschnittene Tattoos beim French-Press-Foto.*
+*Grundlage: 54 Bilder in einem Ordner. Ausgewertet: 34 Kleidungsstücke, 2 Paar Schuhe, 9 Accessoires, 6 Frisuren, 6 Tattoos. Creole, Blütenstecker und Ohrklemme stammen aus einem gemeinsamen Bild, die Haarklammer aus der Körperbeschreibung. Duplikate lagen nicht vor. Die Verteilung der Tattoos auf die Arme ist festgelegt, nicht aus den Bildern abgelesen. Nicht mitgezählt: Styling-Beiwerk auf den Fotos, darunter Jeans und weißes Corsagentop bei den Bauchnabelpiercings, Pumps bei der Stoffhose, Fußkettchen bei den Sneakern, Sandalen beim Abendkleid, Schmuck und Kleidung bei den Frisuren sowie weitere, nur angeschnittene Tattoos beim French-Press-Foto.*
