@@ -116,7 +116,7 @@ Simon zieht die Handschuhe an. „Vorgezogen.“
 
 Ilan stellt die Drehleiter schräg vor das Haus, ein Stück neben das Fenster, aus dem es brennt. Der Platz ist frei wie versprochen. Die Stützen fahren aus, eine davon mitten in einen Schneehaufen, den Ilan erst mit der Schaufel und dann mit einem Wort bearbeitet, das er in der Schule nicht benutzt.
 
-Céline kommt ihnen in der Einsatzleiterweste entgegen und zeigt nach oben. „Die Schwelle über dem Fenster ist schon schwarz. Dahinter liegt das Kinderzimmer.“
+Céline kommt ihnen im roten Koller entgegen und zeigt nach oben. „Die Schwelle über dem Fenster ist schon schwarz. Dahinter liegt das Kinderzimmer.“
 
 „Leer?“, fragt Simon.
 
