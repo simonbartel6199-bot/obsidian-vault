@@ -582,3 +582,68 @@ Als das Headset wieder am Haken hängt, nimmt Tristan die Gitarre von der Wand. 
 Tristan lacht so laut, dass gegenüber die Katze das Fenster verlässt.
 
 *14:44 Uhr.*
+
+---
+
+*Rosenstraße · 14:46 Uhr*
+*Öffentlich: 18 Uhr Adventsfenster: Fischerwiek, Bunte Reihe · Simon: 17 Uhr Glühweinstand*
+
+„Du bist der aus dem Korb“, sagt das Mädchen in der Tür.
+
+Simon steckt das Handy weg. „Woran erkennst du das?“
+
+„Du hast da einen Kreis.“ Sie malt ihn sich selbst ums Gesicht, einmal ganz herum. Hinter ihr schiebt sich ein kleiner Bruder unter ihrem Arm durch, sieht die drei Rollen und bekommt große Augen.
+
+Der Vater kommt aus der Küche, wieder in eigenen Schuhen. Er sieht die Rollen, dann die Kinder, dann Simon, und in seinem Gesicht läuft etwas ab wie bei einem, der im falschen Moment die Fernbedienung gefunden hat.
+
+„Landkarten“, sagt Simon.
+
+„Da sind Rentiere drauf“, sagt das Mädchen.
+
+„Von Gegenden mit viel Rentier.“
+
+Der Vater nimmt die Landkarten sehr ernst entgegen und sagt, er müsse mal eben ans Auto, etwas nachsehen, eine halbe Stunde vielleicht. An der Tür bleibt er noch einmal stehen. Er macht den Mund auf, und es kommt nichts, also nickt er. Simon nickt zurück. Dann fällt draußen eine Autotür zu, und Simon steht in einer fremden Küche mit zwei Kindern, die Fragen haben.
+
+Die Nachbarin stellt ihm einen Kakao hin, ohne zu fragen. Die Mutter schläft oben.
+
+„War das hoch?“, fragt der Bruder.
+
+„Ziemlich.“
+
+„Hattest du Angst?“
+
+Simon rührt um. „Vorher ein bisschen. Oben hatte ich zu tun.“
+
+Das Mädchen nickt, als käme das ungefähr hin. Sie sieht zum Fenster. Drüben ist das Haus dunkel, und vor dem Loch, das ihr Wohnzimmer war, sind jetzt Bretter. „Unser Baum ist weg“, sagt sie. „Und die Kugeln. Die mit dem Vogel auch.“
+
+„War das deine?“
+
+„Von Oma. Der hatte nur noch einen Flügel.“
+
+Simon sagt nicht, dass man eine neue kaufen kann. Er schiebt ihr die Dose mit den Marshmallows hin. Eine Weile fischen sie alle drei in ihren Tassen, und keiner muss etwas sagen.
+
+„Aber der Stern ist noch da“, sagt der Bruder schließlich.
+
+„Der Stern ist noch da“, sagt Simon. „Den hat dein Papa rausgeholt. Ich hab ihn gesehen, der hat ihn gar nicht mehr losgelassen.“
+
+„Ein Stern braucht aber einen Baum.“
+
+„Heute vielleicht nicht. Heute reicht ein Nagel.“
+
+Die Nachbarin sieht den Bruder an, dann den Türrahmen, dann zieht sie wortlos eine Schublade auf und legt einen Hammer auf den Tisch.
+
+Als der Vater zurückkommt, hat er rote Ohren und Klebeband am Ärmel. Über der Küchentür hängt ein Stern, ein bisschen schief, und der Bruder steht darunter und passt auf, dass ihn keiner gerade rückt. Von den drei Rollen ist eine noch halb voll, die mit den Sternen. Der Vater hält sie Simon hin.
+
+„Die ist übrig.“
+
+„Behalten Sie sie.“
+
+„Nein“, sagt das Mädchen. Sie nimmt ihrem Vater die Rolle ab und drückt sie Simon vor den Bauch. „Papa sagt, du hast noch gar keine Geschenke. Dann brauchst du doch wenigstens eine Landkarte.“
+
+Dagegen fällt ihm nichts ein.
+
+Im Auto legt er die halbe Rolle auf den Beifahrersitz, zu der leeren Schachtel aus dem Café, und sieht die beiden eine Zeit lang an. Papier. Schleifenband, wenn er bis sechs da ist. Fehlt nur noch der Inhalt.
+
+„Eins nach dem anderen“, sagt er und lässt den Motor an.
+
+*15:24 Uhr.*

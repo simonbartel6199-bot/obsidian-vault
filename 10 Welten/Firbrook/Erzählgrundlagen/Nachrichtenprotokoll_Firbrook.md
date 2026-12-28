@@ -32,8 +32,8 @@ dokumentart: register
 | Di 22.12.2026 | 13:54 | Esme Bartel | Simon Bartel | Chat | „du kaufst dir keine croissants“ | Advent im Tal, Kapitel 1 |
 | Di 22.12.2026 | 13:54 | Esme Bartel | Simon Bartel | Chat | „VON WEM“ | Advent im Tal, Kapitel 1 |
 | Di 22.12.2026 | 13:55 | Simon Bartel | Esme Bartel | Chat | Sticker: Waschbär, der langsam rückwärts aus dem Bild geht | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 14:41 | Tristan Gallant | Simon Bartel | Chat | „ICH HAB EINEN SONG FÜR MORGEN!!! 🤘🎄“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 14:41 | Tristan Gallant | Simon Bartel | Chat | „er is SO schlimm!!!“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 14:43 | Simon Bartel | Tristan Gallant | Chat | „wie schlimm“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 14:43 | Tristan Gallant | Simon Bartel | Chat | „LAST CHRISTMAS!!! auf 200!!! 🔥“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
-| Di 22.12.2026 | 14:44 | Simon Bartel | Tristan Gallant | Chat | „zu langsam“ *(Entwurf)* | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:41 | Tristan Gallant | Simon Bartel | Chat | „ICH HAB EINEN SONG FÜR MORGEN!!! 🤘🎄“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:41 | Tristan Gallant | Simon Bartel | Chat | „er is SO schlimm!!!“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:43 | Simon Bartel | Tristan Gallant | Chat | „wie schlimm“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:43 | Tristan Gallant | Simon Bartel | Chat | „LAST CHRISTMAS!!! auf 200!!! 🔥“ | Advent im Tal, Kapitel 1 |
+| Di 22.12.2026 | 14:44 | Simon Bartel | Tristan Gallant | Chat | „zu langsam“ | Advent im Tal, Kapitel 1 |
