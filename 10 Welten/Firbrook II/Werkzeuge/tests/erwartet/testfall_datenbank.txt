@@ -1,3 +1,3 @@
-echte Datenbank: 0 Fehler, 4 Hinweise
+echte Datenbank: 0 Fehler, 5 Hinweise
 eingebaut: 1 Links · Beziehung mitglied_von: Ausgang F2-P-99999 gibt es nicht (→ F2-O-00001)
 eingebaut: 1 Links · Fundstelle [[Stadtbuch#Gibt es nicht]] (Simon Bartel): Abschnitt gibt es nicht
