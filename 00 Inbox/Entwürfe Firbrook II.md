@@ -5,26 +5,59 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 36 offene Punkte in 11 Dateien.**
+**17 Entwürfe, 57 offene Punkte in 11 Dateien.**
 
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (14)
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (23)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Vanessa Bartel | 35 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 72 | offen | Vanessa ist eine geborene Guthrie. Ihre Eltern und der Ort, an dem sie aufgewachsen ist: *(offen)*. Simon kam im Januar 1999 zur Welt, da war sie achtzehn. Gepr |
-| Frédéric Bartel | 92 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 129 | offen | Seine Eltern und der Ort, an dem er aufgewachsen ist: *(offen)*. Mit zwanzig wurde er Vater, mitten in den ersten Berufsjahren, und lernte Wickeln, Kochen und S |
-| Vanessa und Frédéric · Gemeinsam | 149 | Entwurf | *(Entwurf)* |
-| Henrik Jacobsen | 163 | Entwurf | *(Entwurf)* |
-| Maïka Robin | 221 | Entwurf | *(Entwurf)* |
-| Ricky Trickle | 269 | Entwurf | *(Entwurf)* |
-| Cole Bobby | 325 | Entwurf | *(Entwurf)* |
-| Cariad Leone | 370 | Entwurf | *(Entwurf)* |
-| VII · Eigenheiten | 415 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
-| Rangi Tamihana | 421 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 448 | offen | Mit achtzehn kam er 2015 zur Feuerwehr. Er ist verheiratet und hat ein Kind, das jede Straßenbahn für seine hält. Seine Eltern und der Ort, an dem er aufgewachs |
+| Vanessa Bartel | 33 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 47 | offen | *(offen)* |
+| V · Herkunft und Familie | 59 | offen | Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*. |
+| Frédéric Bartel | 75 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 89 | offen | *(offen)* |
+| V · Herkunft und Familie | 101 | offen | Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*. |
+| Vanessa und Frédéric · Gemeinsam | 117 | Entwurf | *(Entwurf)* |
+| Vanessa und Frédéric · Gemeinsam | 125 | offen | **Wie sie sich kennengelernt haben:** *(offen)* |
+| Henrik Jacobsen | 131 | Entwurf | *(Entwurf)* |
+| III · Wesen | 150 | offen | *(offen)* |
+| V · Herkunft und Familie | 158 | offen | *(offen)* |
+| Maïka Robin | 174 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 203 | offen | Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brü |
+| Ricky Trickle | 221 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 235 | offen | *(offen)* |
+| V · Herkunft und Familie | 247 | offen | Ricky kommt aus Candlewick. Ihre Familie: *(offen)*. |
+| Cole Bobby | 263 | Entwurf | *(Entwurf)* |
+| Cariad Leone | 308 | Entwurf | *(Entwurf)* |
+| VII · Eigenheiten | 353 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
+| Rangi Tamihana | 359 | Entwurf | *(Entwurf)* |
+| III · Wesen | 378 | offen | *(offen)* |
+| V · Herkunft und Familie | 386 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
+
+## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (19)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Joëlle Moulin | 31 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 45 | offen | *(offen)* |
+| Fanny Bouquet | 78 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 85 | offen | / **Wohnort** / *(offen)* / |
+| II · Erscheinung und Auftreten | 92 | offen | Tagsüber trägt sie Bluse, freitags steht sie im Lager 9 in der ersten Reihe. Ihr Aussehen: *(offen)*. |
+| V · Herkunft und Familie | 104 | offen | *(offen)* |
+| Frédérique MacRae | 120 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 131 | offen | / **Beziehungsstatus** / *(offen)* / |
+| III · Wesen | 151 | offen | Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wär |
+| V · Herkunft und Familie | 167 | offen | Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und |
+| Léa Fortin | 193 | Entwurf | *(Entwurf)* |
+| Sienna Moretti | 247 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 254 | offen | / **Wohnort** / *(offen)* / |
+| III · Wesen | 265 | offen | *(offen)* |
+| V · Herkunft und Familie | 273 | offen | *(offen)* |
+| VII · Eigenheiten | 283 | offen | *(offen)* |
+| Theodore Blackie | 289 | Entwurf | *(Entwurf)* |
+| III · Wesen | 316 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
 
@@ -38,18 +71,6 @@ dokumentart: arbeit
 | 3 · Wohnorte | 42 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
 | 3 · Wohnorte | 44 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 48 | offen | *(offen)* |
-
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (7)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Übersicht | 16 | Entwurf | *(Entwurf)* |
-| Joëlle Moulin | 33 | Entwurf | *(Entwurf)* |
-| Fanny Bouquet | 103 | Entwurf | *(Entwurf)* |
-| Frédérique MacRae | 169 | Entwurf | *(Entwurf)* |
-| Léa Fortin | 242 | Entwurf | *(Entwurf)* |
-| Sienna Moretti | 296 | Entwurf | *(Entwurf)* |
-| Theodore Blackie | 356 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
 
