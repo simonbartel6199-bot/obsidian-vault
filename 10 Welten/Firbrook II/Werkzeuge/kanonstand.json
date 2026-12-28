@@ -1352,6 +1352,11 @@
 "f": {},
 "name": "Herluinstraße 2–12"
 },
+"F2-A-00241": {
+"art": "adresse",
+"f": {},
+"name": "Haselweg 12"
+},
 "F2-B-00001": {
 "art": "bauwerk",
 "f": {
@@ -2341,6 +2346,11 @@
 "f": {},
 "name": "Café Aude"
 },
+"F2-BT-00120": {
+"art": "betrieb",
+"f": {},
+"name": "Café am Platz"
+},
 "F2-F-00001": {
 "art": "veranstaltung",
 "f": {},
@@ -2923,6 +2933,18 @@
 },
 "name": "SW 52 Müllwagen"
 },
+"F2-FZ-00040": {
+"art": "fahrzeug",
+"f": {
+"art": "Campingbus",
+"ausfuehrung": "Agave Blue.",
+"baujahr": "Modelljahr 2026",
+"fahrzeugtyp": "Ahorn Camp CV 560 auf Renault Master",
+"privat": "Campervan",
+"stellplatz": "Stellplatz Haselweg 12, auf dem Hof"
+},
+"name": "Campervan (Ahorn Camp CV 560 auf Renault Master)"
+},
 "F2-FZ-00043": {
 "art": "fahrzeug",
 "f": {
@@ -2991,6 +3013,19 @@
 "team": "Firglen Racing"
 },
 "name": "Audi #11 (Audi RS 3 LMS TCR)"
+},
+"F2-FZ-00059": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "Elektromotor, 6 kW (8 PS), feste Übersetzung, Höchstgeschwindigkeit 45 km/h; Reichweite bis zu 75 km, Verbrauch 7,2 kWh auf 100 km.",
+"art": "Leichtkraftfahrzeug, elektrisch",
+"ausfuehrung": "Aktiv Grau mit schwarzem Dach",
+"baujahr": "elektrisches Leichtkraftfahrzeug",
+"fahrzeugtyp": "Opel Rocks GS",
+"privat": "Opel Rocks",
+"stellplatz": "Stellplatz Haselweg 12, unten in der Scheune an der Steckdose"
+},
+"name": "Opel Rocks (Opel Rocks GS)"
 },
 "F2-G-00004": {
 "art": "dorf",
@@ -12782,6 +12817,12 @@
 "art": "person",
 "f": {
 "alter": "58",
+"arbeit": [
+"Café am Platz"
+],
+"fuehrt": [
+"Café am Platz"
+],
 "ort": [
 "Neustadt"
 ],
@@ -25205,6 +25246,60 @@
 },
 "name": "Frédéric Bartel"
 },
+"F2-P-01647": {
+"art": "person",
+"f": {
+"alter": "28",
+"ort": [
+"Neustadt"
+],
+"ort_art": "Viertel",
+"rolle": "Bankangestellte in der Sparkasse Firglen; Am Hauptplatz; Beziehungsstatus"
+},
+"name": "Fanny Bouquet"
+},
+"F2-P-01648": {
+"art": "person",
+"f": {
+"alter": "25",
+"arbeit": [
+"Café am Platz"
+],
+"eltern": [
+"Joëlle Moulin"
+],
+"geburtstag": "2001-02-10",
+"nie": [
+"Filterkaffee aus der Thermoskanne lehnt sie ab",
+"dass man es für ein Kompliment halten könnte",
+"so freundlich"
+],
+"ort": [
+"Haselweg 12"
+],
+"ort_art": "Wohnung",
+"rolle": "Rösterin im Café am Platz; Steinhäuser",
+"wohnort": [
+"Haselweg 12"
+]
+},
+"name": "Josefine Moulin"
+},
+"F2-P-01649": {
+"art": "person",
+"f": {
+"alter": "44",
+"kinder": [
+"Josefine Moulin"
+],
+"ort": [
+"Unterstadt"
+],
+"ort_art": "Viertel",
+"rolle": "Saunameisterin im Hallenbad; Steinhäuser"
+},
+"name": "Joëlle Moulin"
+},
 "F2-S-00001": {
 "art": "straße",
 "f": {
@@ -28986,10 +29081,7 @@
 "art": "termin",
 "f": {
 "ort": "Aubry-Ring 341 und Kehrbezirk Kirchacker",
-"regel": [
-"Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12.",
-"Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12."
-]
+"regel": "Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12."
 },
 "name": "Arbeit"
 },
@@ -29016,6 +29108,38 @@
 "regel": "Samstag und Sonntag der Rennwochenenden der Tourenwagen"
 },
 "name": "Renningenieur der Startnummer 11"
+},
+"F2-T-00383": {
+"art": "termin",
+"f": {
+"ort": "Aubry-Ring 341 und Kehrbezirk Kirchacker",
+"regel": "Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12."
+},
+"name": "Arbeit am Freitag"
+},
+"F2-T-00384": {
+"art": "termin",
+"f": {
+"ort": "Hauptplatz, Gewölbekeller im Café am Platz",
+"regel": "Dienstag bis Donnerstag, 7 bis 15:30 Uhr"
+},
+"name": "Rösten"
+},
+"F2-T-00385": {
+"art": "termin",
+"f": {
+"ort": "Hauptplatz, Café am Platz",
+"regel": "Samstag, 7 bis 15:30 Uhr"
+},
+"name": "Thekendienst am Samstag"
+},
+"F2-T-00386": {
+"art": "termin",
+"f": {
+"ort": "Hauptplatz, Café am Platz",
+"regel": "Sonntag, 7 bis 10 Uhr"
+},
+"name": "Thekendienst am Sonntag"
 },
 "F2-TM-00001": {
 "art": "team",

@@ -6,6 +6,30 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `903c7766` Firbrook II: Vollprofil Josefine Moulin im Vault, alle zugehörigen Bände nachgezogen
+
+**Personen** (4)
+
+- **neu:** Fanny Bouquet (person) – Alter 28; Ämter Bankangestellte in der Sparkasse Firglen; Am Hauptplatz; Beziehungsstatus; Ort Neustadt
+- **neu:** Josefine Moulin (person) – Alter 25; Ämter Rösterin im Café am Platz; Steinhäuser; Ort Haselweg 12
+- **neu:** Joëlle Moulin (person) – Alter 44; Ämter Saunameisterin im Hallenbad; Steinhäuser; Ort Unterstadt
+- Melitta Mann: Arbeit – → Café am Platz; führt – → Café am Platz
+
+**Orte und Bauwerke** (2)
+
+- **neu:** Café am Platz (betrieb)
+- **neu:** Haselweg 12 (adresse)
+
+**Fahrzeuge, Teams und Feste** (7)
+
+- Arbeit: Regel Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12., Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12. → Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12.
+- **neu:** Arbeit am Freitag (termin) – Ort Aubry-Ring 341 und Kehrbezirk Kirchacker; Regel Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12.
+- **neu:** Campervan (Ahorn Camp CV 560 auf Renault Master) (fahrzeug) – Typ Ahorn Camp CV 560 auf Renault Master
+- **neu:** Opel Rocks (Opel Rocks GS) (fahrzeug) – Typ Opel Rocks GS
+- **neu:** Rösten (termin) – Ort Hauptplatz, Gewölbekeller im Café am Platz; Regel Dienstag bis Donnerstag, 7 bis 15:30 Uhr
+- **neu:** Thekendienst am Samstag (termin) – Ort Hauptplatz, Café am Platz; Regel Samstag, 7 bis 15:30 Uhr
+- **neu:** Thekendienst am Sonntag (termin) – Ort Hauptplatz, Café am Platz; Regel Sonntag, 7 bis 10 Uhr
+
 ## 2026-12-28 · `0400c3dc` Firbrook II: Design des Audi #11
 
 **Fahrzeuge, Teams und Feste** (1)

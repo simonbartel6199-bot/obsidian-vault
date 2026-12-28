@@ -5,43 +5,31 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 33 offene Punkte in 8 Dateien.**
+**0 Entwürfe, 31 offene Punkte in 8 Dateien.**
 
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
-| 1 · Kerngruppe | 22 | offen | **Seine beste Freundin** ist eine der anderen Hauptfiguren *(offen)*. |
-| 3 · Was die Gruppe zusammenhält | 33 | offen | *(offen)* |
-| 4 · Die Paare | 37 | offen | *(offen)* |
-| 5 · Konstellationen | 41 | offen | *(offen)* |
-| 6 · Spitznamen und Anreden | 45 | offen | *(offen)* |
-| 8 · Laufende Späße und Rituale | 53 | offen | *(offen)* |
-| 9 · Wo und wie man sich austauscht | 57 | offen | *(offen)* |
-
-## Bände/Vollprofil_Simon_Bartel.md (7)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
-| III · Persönlichkeit | 76 | offen | **Verborgenes.** In neuer, unvertrauter Umgebung fühlt er sich klein, im wörtlichen wie im übertragenen Sinn: wie jemand, der gerade volljährig geworden ist und |
-| VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
-| VII · Freunde | 129 | offen | - **Seine beste Freundin** *(offen)* |
-| XI · Essen und Ernährung | 211 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
-| XII · Ausstattung | 225 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
-| XII · Ausstattung | 226 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
-
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (6)
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 2 · Hauptfiguren | 32 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] / 6. Januar 1999 / Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Rac |
-| 2 · Hauptfiguren | 34 | offen | Die übrigen *(offen)*. |
-| 3 · Wohnorte | 40 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
-| 3 · Wohnorte | 42 | offen | Die übrigen *(offen)*. |
-| 4 · Wege | 46 | offen | *(offen)* |
+| 2 · Hauptfiguren | 33 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] / 10. Februar 2001 / Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 / *(offen)* / |
+| 2 · Hauptfiguren | 35 | offen | Die übrigen *(offen)*. |
+| 3 · Wohnorte | 41 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
+| 3 · Wohnorte | 42 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
+| 3 · Wohnorte | 44 | offen | Die übrigen *(offen)*. |
+| 4 · Wege | 48 | offen | *(offen)* |
+
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
+| 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
+| 3 · Was die Gruppe zusammenhält | 32 | offen | *(offen)* |
+| 4 · Die Paare | 40 | offen | Die übrigen *(offen)*. |
+| 5 · Konstellationen | 44 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 48 | offen | *(offen)* |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (5)
 
@@ -49,17 +37,27 @@ dokumentart: arbeit
 |---|---|---|---|
 | 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
 | 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
-| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 37 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
-| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 44 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
-| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 78 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 39 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
+| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 46 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
+| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 97 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+
+## Bände/Vollprofil_Simon_Bartel.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
+| VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
+| XI · Essen und Ernährung | 211 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+| XII · Ausstattung | 225 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
+| XII · Ausstattung | 226 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.1 · Die Hauptfiguren | 134 | offen | *(offen)* |
-| 3.4 · Die Hauptfiguren im Beruf | 162 | offen | *(offen)* |
-| 4.2 · Wer mit wem auf Augenhöhe redet | 179 | offen | *(offen)* |
+| 3.1 · Die Hauptfiguren | 136 | offen | *(offen)* |
+| 3.4 · Die Hauptfiguren im Beruf | 164 | offen | *(offen)* |
+| 4.2 · Wer mit wem auf Augenhöhe redet | 184 | offen | *(offen)* |
 
 ## Bände/Vereinsbuch_Motorsport.md (2)
 

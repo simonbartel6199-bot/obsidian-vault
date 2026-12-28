@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Stand 2026-12-28. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
-**Punkte auf dem Stadtplan:** Betrieb 76 von 98 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 54
+**Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 55
 
 ## Ohne Punkt auf dem Stadtplan (80)
 
@@ -99,7 +99,7 @@ dokumentart: arbeit
 ## Beschriftung des Plans, die im Kanon nicht vorkommt (0)
 
 
-## Abgeleitete Punkte (54)
+## Abgeleitete Punkte (55)
 
 *Aus Adresse, Haus, Ort oder Text der Bände; „Straße“ heißt Mitte des Verlaufs, „Viertel“ und „Dorf“ nur grob.*
 
@@ -119,6 +119,7 @@ dokumentart: arbeit
 - Café Aude (betrieb) · Hausnummer, Litumaraplatz 4
 - Café Karlsson (betrieb) · Hausnummer, Sveinssonstraße 21
 - Café am Park (betrieb) · Hausnummer, Ó-Ceallaigh-Straße 34
+- Café am Platz (betrieb) · Platz, Hauptplatz
 - Café am Steg (betrieb) · Hausnummer, Speicherufer 201
 - Café an der Gracht (betrieb) · Hausnummer, Gervaiskai 70
 - Christbaumschmuck-Manufaktur Halvorsen (betrieb) · Adresse, Am Güterbahnhof 4
