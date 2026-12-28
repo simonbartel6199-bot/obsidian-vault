@@ -50,7 +50,7 @@ Das kurze bis schulterlange Haar wird geflochten, eingedreht oder halb hochgeste
 | Farbe | Wert | Fundstelle |
 |---|---|---|
 | **SCHWARZ** | #1E1E20 | *enge Stoffhose, Culotte, Kunstlederrock, Lederrock, Bikerjacke, Nadelstreifen-Set, Rad-Set Mineral (Trägerhose), Rad-Set Venom (Trägerhose), Spitzen-Negligee, Sneaker Leo-Sohle, Sneaker Gummisohle, kniehohe Stiefel, Gürtel, eckige Sonnenbrille, Kettentasche, Fahrradcomputer* |
-| **CREMEWEISS** | #F1ECDD | *V-Pullunder, Strickjacke Perlmuttknöpfe, Strickjacke dunkle Knöpfe, Troyer, V-Shirt, Ripptop, Satin-Brautkleid, Rad-Set Modular (Trikot), Rad-Set Venom (Trikot), Kurzarmtrikot, Trägerhose weiß, Bustier-Set, Rennradschuhe zwei Drehverschlüsse, Rennradschuhe Perlmuttferse, Radhandschuhe* |
+| **CREMEWEISS** | #F1ECDD | *V-Pullunder, Strickjacke Perlmuttknöpfe, Strickjacke dunkle Knöpfe, Troyer, V-Shirt, Ripptop, Satin-Abendkleid, Rad-Set Modular (Trikot), Rad-Set Venom (Trikot), Kurzarmtrikot, Trägerhose weiß, Bustier-Set, Rennradschuhe zwei Drehverschlüsse, Rennradschuhe Perlmuttferse, Radhandschuhe* |
 | **GOLD** | #C9A35A | *Kreuzkette, Bauchnabelpiercing, Gürtelschnalle, Schließe am Lederrock, Schnalle der kniehohen Stiefel* |
 | **SILBERGRAU** | #C5C7CF | *Rad-Set Modular (Trägerhose), Rosa Dirndl (Schürze), Rennradhelm, Beschläge der Kettentasche* |
 | **ALTROSA** | #C99088 | *Corsagentop, Rosa Dirndl, Satin-Negligee, Sneaker Altrosa* |
@@ -275,7 +275,7 @@ Sandbeige und Creme längs gestreift, tiefer V-Ausschnitt, weite Flügelärmel, 
 **8 · IV · b · BANDAGE-MINIKLEID**  
 Weinrot, schmale Träger, gerader Ausschnitt, hauteng in Minilänge, elastische Querbahnen in Bandage-Optik.
 
-**8 · IV · c · SATIN-BRAUTKLEID**  
+**8 · IV · c · SATIN-ABENDKLEID**  
 Cremeweiß, bodenlang mit Schleppe, schulterfrei mit drapierten Ärmeln, Corsagenoberteil, seitlich geraffte Taille, schmaler, unten ausgestellter Rock, matt glänzender Satin.
 
 **8 · IV · d · GRÜNES DIRNDL**  
