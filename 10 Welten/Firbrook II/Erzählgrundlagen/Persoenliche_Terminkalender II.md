@@ -21,7 +21,7 @@ dokumentart: register
 
 **Arten:** *formelbasiert* (der Normalfall, „jeden Dienstag“) · *fest* (immer gleiches Datum) · *beweglich* (Kirchenjahr) · *lose* (bewusst ohne festen Tag).
 
-**Gliederung:** 1 Simon Bartel · 2 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
+**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
 
 ---
 
@@ -31,7 +31,7 @@ dokumentart: register
 
 **Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12. — Arbeit** · Aubry-Ring 341 und Kehrbezirk Kirchacker · Heathcote Schornsteinfeger · *formelbasiert* · [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil Simon, Kap. IV]]
 
-**Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12. — Arbeit** · Aubry-Ring 341 und Kehrbezirk Kirchacker · Heathcote Schornsteinfeger · *formelbasiert* · [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil Simon, Kap. IV]]
+**Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12. — Arbeit am Freitag** · Aubry-Ring 341 und Kehrbezirk Kirchacker · Heathcote Schornsteinfeger · *formelbasiert* · [[Vollprofil_Simon_Bartel II#IV · Beruf|Vollprofil Simon, Kap. IV]]
 
 **Dienstag ab 19:30 Uhr — Übungsabend** · Hauptwache · Freiwillige Feuerwehr · *formelbasiert* · [[Organisationsband_Feuerwehr II#Wiederkehrende Termine|Organisationsband Feuerwehr, Kap. 11]]
 
@@ -55,10 +55,26 @@ Freitag Training 10 bis 11 Uhr, Technische Abnahme ab 14 Uhr. Samstag Freies Tra
 
 Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
 
-## 2 · Geburtstage
+---
+
+## 2 · Josefine Moulin
+
+### Laufende Termine
+
+**Dienstag bis Donnerstag, 7 bis 15:30 Uhr — Rösten** · Hauptplatz, Gewölbekeller im Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+
+**Samstag, 7 bis 15:30 Uhr — Thekendienst am Samstag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+
+**Sonntag, 7 bis 10 Uhr — Thekendienst am Sonntag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+
+---
+
+## 3 · Geburtstage
 
 Alle *fest*, jedes Jahr am selben Tag.
 
 | Datum | Wer | Profil |
 |---|---|---|
 | 6. Januar | Simon Bartel (1999) | [[Vollprofil_Simon_Bartel II\|Vollprofil Simon]] |
+| 10. Februar | Josefine Moulin (2001) | [[Vollprofil_Josefine_Moulin II\|Vollprofil Josefine]] |
+| 30. April | Joëlle Moulin (1982), Josefines Mutter | [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie\|Vollprofil Josefine, Kap. V]] |

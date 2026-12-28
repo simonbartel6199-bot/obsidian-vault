@@ -48,3 +48,29 @@ dokumentart: kanon
 | Simon → Rhian Llewellyn (52) | ihr Dorfladen, in dem ihm die Leute an die Schulter fassen, bevor sie Lotto spielen |
 | Simon → Cédric Gagné (45) | das Lamm für den Grill und die Bratwurst an Spieltagen |
 | Simon → Alistair Cameron (58) | der große Tisch im Wirtshaus nach dem Übungsabend |
+
+---
+
+## 3 · Josefine Moulin
+
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Josefine ↔ Joëlle Moulin (44) | Mutter, Saunameisterin im Hallenbad; redet über alles und mit jedem, Josefine möchte dabei im Boden versinken und wäre gern ein bisschen wie sie |
+| **Partnerin** | |
+| Josefine ↔ Fanny Bouquet (28) | zum dritten Mal zusammen; Josefine will Kerzen und Rosenblätter, das ist Fanny zu viel. Fanny will mehr als etwas Leichtes, sagt es aber so nüchtern, dass Josefine es jedes Mal falsch versteht |
+| **Frühere Beziehung** | |
+| Josefine → ihr letzter Freund | hatte etwas mit Joëlle, während er noch mit Josefine zusammen war; sie nennt ihn den Verstorbenen |
+| **Freunde** | |
+| Josefine ↔ Frédérique MacRae (25) | hat alle ihre Tattoos gestochen; dabei reden sie über alles, weil keine die andere ansehen muss |
+| Josefine ↔ Léa Fortin (23) | legt ihr in der Boutique Élodie alles mit Blümchen zurück; Josefine bringt ihr an Rennwochenenden Kaffee |
+| Josefine ↔ Sienna Moretti (25) | Wetten darauf, wie lange eine Ehe hält; von ihr erfährt Josefine, wenn Simon einen schlimmen Einsatz verschweigt |
+| **Arbeit und Ehrenamt** | |
+| Josefine ↔ Melitta Mann (58) | ihre Chefin im Café am Platz, die ihr das Rösten beigebracht hat; seufzt über Josefines viele Milch im Kaffee |
+| Josefine ↔ das Lager 9 | seit 2019 ehrenamtlich an der Bar, meistens, wenn jemand fehlt |
+| **Bekanntschaften** | |
+| Josefine ↔ Theodore Blackie (25) | steht mit ihr hinter der Theke im Lager 9 und verschluckt sich an ihren Witzen |
+| **Am Weg** | |
+| Josefine → Jules Vincent (41) | der Cheeseburger im Royale, ihre große Ausnahme beim Fleisch |
+| Josefine → Cristina Costa (44) | Eis im Sommer, Waffeln im Winter |
+| Josefine → Bríd Daly (76) | die Fiddle auf der Ringbrücke, zu der Josefine ihre Freundin wie zufällig führt |

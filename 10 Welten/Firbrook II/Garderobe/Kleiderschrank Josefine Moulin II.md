@@ -1,6 +1,6 @@
 ---
 typ: kleiderschrank
-figur:
+figur: F2-P-01648
 welt: "[[Firbrook II|Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
@@ -8,7 +8,7 @@ dokumentart: kanon
 ---
 # Kleiderschrank Josefine Moulin
 
-**Figur:** Josefine Moulin, die beste Freundin von [[Vollprofil_Simon_Bartel II|Simon Bartel]]
+**Figur:** Josefine Moulin (F2-P-01648) · [[Vollprofil_Josefine_Moulin II|Vollprofil]]
 
 **Stilbeschreibung & Farbpalette**
 

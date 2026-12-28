@@ -10,7 +10,7 @@ organisation: []
 rolle: "Boutique Élodie; Untertorstraße und Salzstraße"
 ort: ["[[Neustadt II|Neustadt]]"]
 ort_art: "Viertel"
-quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
+quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Josefine_Moulin"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Léa Fortin
@@ -23,6 +23,9 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Stichworte
 - hat bei Élodie Thibodeau Kauffrau im Einzelhandel gelernt und ist seit Sommer 2026 fest angestellt
 - Wohnt in einer kleinen Wohnung unter dem Dach an der Salzstraße und führt an den Rennwochenenden den Laden allein
+- ([[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch der Menschen]]) arbeitet in der Boutique Élodie
+- Kommt etwas mit Blümchen herein, liegt es unter der Theke, bevor es ins Fenster kann
+- An den Rennwochenenden führt sie den Laden allein, dann bringt Josefine ihr Kaffee und bleibt, bis sie drei Kleider anprobiert hat
 
 ## Verbunden mit
 - [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]] · [[Élodie Thibodeau II|Élodie Thibodeau]]
@@ -30,3 +33,4 @@ tags: [firbrook, stichwort, person, entwurf]
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]
 - [[Viertelband_Neustadt II#13 · Menschen|Viertelband_Neustadt › 13 · Menschen]]
+- [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]

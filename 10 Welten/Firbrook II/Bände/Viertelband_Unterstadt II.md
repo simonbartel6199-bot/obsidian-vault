@@ -600,6 +600,8 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Steinhäuser | Darragh Seidel (31), Pfleger im Krankenhaus |
 | Steinhäuser | Orla Brunel (14), Schülerin am MacCorquodale-Gymnasium |
 | Steinhäuser | Kian Volkmann (7), Schüler an der Grundschule Unterstadt |
+| Steinhäuser | Josefine Moulin (25), Rösterin im Café am Platz, [[Vollprofil_Josefine_Moulin II\|Vollprofil]] |
+| Steinhäuser | Joëlle Moulin (44), Saunameisterin im Hallenbad |
 | Gehöfte | Seumas Urquhart (77), Schäfer |
 | Gehöfte | Morag Hamilton (63), Hofladen Hamilton |
 | Gehöfte | Dorothea Wiegand (62), Bäuerin |
@@ -637,7 +639,7 @@ Die Menschen der Unterstadt stehen im **Buch der Menschen Firbrooks**, Abschnitt
 | Arena und Arenapark | Finn Holmes (24), Vereinsstand vor der Plattform West |
 | Arena und Arenapark | Joséphine Chevalier (47), Geschäftsführerin der Arena GmbH |
 
-**Verteilung.** 73 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung.** 75 Benannte, elf in der Alten Unterstadt mit der Wirtin des Uisge, zwölf in den Steinhäusern mit Josefine und Joëlle Moulin, je zehn in zwei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena; Alter von 5 bis 81, Median rund 42. Scherznamen: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ---
 

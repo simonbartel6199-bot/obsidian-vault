@@ -38,6 +38,7 @@ dokumentart: kanon
 | Philippa Stewart → Bronwyn Davies | schickt ihr die Gäste, die ein Buch über das Tal suchen; *stärker als* die Verbindung zu Mann |
 | Philippa Stewart → Melitta Mann | schickt ihr die Gäste, die warten müssen |
 | Finn Marsden → Melitta Mann | wohnt mit seinen Eltern über ihrem Café |
+| Fanny Bouquet → Melitta Mann | holt sich in der Mittagspause den Kaffee in ihrem Café |
 | Udo Hagedorn → Finn Marsden | schickt ihn und seine Freunde vom Rand von Grahams Brunnen; am nächsten Tag sitzen sie wieder da |
 
 ### 2.2 · Untertorstraße und Salzstraße

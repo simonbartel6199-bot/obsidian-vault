@@ -27,7 +27,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Levke Jensen (29), Kellnerin im Hotel am Markt** — kam als Saisonkraft für einen Winter und ist nach dem ersten Lawinenwinter für immer geblieben. Trägt vier Teller auf einem Arm und erklärt den Gästen nebenbei, warum es in der Neustadt kein Parkhaus gibt.
 
-**Melitta Mann (58), Café am Platz** — röstet den Kaffee selbst im Gewölbekeller und hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“ Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag.
+**Melitta Mann (58), Café am Platz** — lässt den Kaffee im eigenen Gewölbekeller rösten. Das Handwerk hat sie Josefine Moulin beigebracht, die seither an drei Tagen in der Woche an der Trommel steht; Melitta kommt zum Probieren herunter. Hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“ Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag.
 
 **Gerald Ashworth (62), Küster der Kathedrale** — schließt morgens um sechs die Dreiturmfront auf und abends um acht wieder zu. Läutet mittags das Angelus, kennt jede Glocke am Ton und sitzt nach dem Aufschließen eine Viertelstunde allein im Langhaus, „damit die Kathedrale weiß, dass jemand da ist“.
 
@@ -45,6 +45,8 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 **Maryse Aziz (59), Vorstandsvorsitzende der Sparkasse Firglen** — hat als Bankkauffrau am Schalter der Hauptstelle angefangen und ist über das Kreditgeschäft mit Höfen und Handwerk in den Vorstand gekommen. Kennt die meisten Betriebe im Tal noch von ihrem ersten Kredit und fragt bei jedem Antrag zuerst, wer den Laden nach dem Inhaber führen wird. Möchte, dass die Filialen in den Dörfern bleiben, solange sie im Vorstand sitzt.
 
+**Fanny Bouquet (28), Bankangestellte in der Sparkasse Firglen** — trägt am Hauptplatz tagsüber Bluse und steht freitags im Lager 9 in der ersten Reihe. Rechnet schneller, als andere fragen, und sagt auch die wichtigen Dinge so nüchtern, dass man sie leicht überhört. In ihrer Schublade liegt ganz oben ein Paarfoto in Herzform. Freundin von Josefine Moulin.
+
 **Kyla Rhys (42), Vorstand der Sparkasse Firglen** — verantwortet die Privatkunden und die Automaten in Läden und an der Straße; die Jüngste, die je im Vorstand der Sparkasse saß. Stellt jeden neuen Automaten selbst mit auf und probiert ihn mit der eigenen Karte aus, bevor er läuft. Will, dass im ganzen Tal jeder zu Fuß an Bargeld kommt.
 
 **Mirren Duncan (29), Wirtin von Zum Kuppelblick** — Dachdeckerin; hat den Altan auf Hauptplatz 6 mit ihrem Vater neu abgedichtet und kehrt im Advent morgens selbst den Schnee.
@@ -57,7 +59,7 @@ Ausgelagertes Buch zum *Stadtbuch Firbrook* und zu den Viertelbänden.
 
 #### Leise Verbindungen
 
-Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann. Aziz und Rhys teilen sich den Sitz der Sparkasse im Aufsichtsrat der Arena, jede ein halbes Jahr.
+Ashworth und Pelletier grüßen sich jeden Morgen über den Platz. Cartwright stellt die Uhr, deren Glocke Hagedorn zu jeder Sitzung läuten lässt. Jensen arbeitet bei Kjeldsen. Marsden wohnt über Mann. Stewart schickt Gäste, die ein Buch über das Tal suchen, zu Davies, und solche, die warten müssen, zu Mann. Bouquet holt sich dort in der Mittagspause ihren Kaffee und bleibt länger als nötig. Aziz und Rhys teilen sich den Sitz der Sparkasse im Aufsichtsrat der Arena, jede ein halbes Jahr.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.1.*
 
@@ -249,7 +251,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, und der Fraktionsvorsitzenden der Bürgerliste siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde der Wirtin vom Kuppelblick und der Wirtin der Weinstube im Ratskeller sechzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Élodie und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 79, davon 44 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, und der Fraktionsvorsitzenden der Bürgerliste siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen und einer Bankangestellten der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde, der Wirtin vom Kuppelblick und der Wirtin der Weinstube im Ratskeller siebzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Élodie und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 80, davon 45 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -1221,11 +1223,15 @@ Alwyn entzündet das Feuer, Gwyneth führt die Bücher, Bethan lernt die Burg an
 
 **Kian Volkmann (7), Schüler an der Grundschule Unterstadt** — Sohn von Benno Volkmann; sitzt nachmittags in der Werkstatt seines Vaters und stanzt Löcher in Lederreste. Fährt im Winter am liebsten auf den Wiesen am Burghügel Schlitten.
 
+**Josefine Moulin (25), Rösterin im Café am Platz** — wohnt mit ihrer Mutter im Haselweg 12, trägt Blümchen und ist an freien Tagen mit dem Campervan unterwegs; alles Weitere im [[Vollprofil_Josefine_Moulin II|Vollprofil]].
+
+**Joëlle Moulin (44), Saunameisterin im Hallenbad** — erzählt beim Aufguss Geschichten und kennt dabei weder Scham noch Zimmerlautstärke. Hat das graue Steinhaus im Haselweg 2019 von ihren Eltern Hervé und Bernadette geerbt; davor lebte sie mit ihrer Tochter in der ausgebauten Scheune dahinter. Türen hält sie für einen Vorschlag. Mutter von Josefine Moulin ([[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+
 *Kleine Geschäfte ohne eigene Personen: die Werkstätten in den Scheunen, ein Schreiner, ein Friseur in einer Stube.*
 
 #### Leise Verbindungen
 
-Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstags den Sprudel. Morrison strickt aus Hamiltons Wolle, Orla Brunel hilft dort samstags. Clodagh Brunel und Rowlands bringen die Kinder des Viertels zu Hartley ins Bad. Seidel fährt morgens, wenn Kian Volkmann zur Schule geht.
+Ketelsen schmiedet, Volkmann näht das Leder dazu, Steiner bringt beiden samstags den Sprudel. Morrison strickt aus Hamiltons Wolle, Orla Brunel hilft dort samstags. Clodagh Brunel und Rowlands bringen die Kinder des Viertels zu Hartley ins Bad; Joëlle Moulin arbeitet dort in der Sauna, und ihre Tochter macht einen Bogen darum. Seidel fährt morgens, wenn Kian Volkmann zur Schule geht.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Unterstadt, Abschnitt 2.3.*
 
@@ -1339,7 +1345,7 @@ Eriksson macht das Eis, Kavanagh sagt die Tore an, Leclerc und Ferreira kochen m
 
 ---
 
-**Verteilung Unterstadt.** 73 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, je zehn in drei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
+**Verteilung Unterstadt.** 75 Benannte: elf in der Alten Unterstadt mit der Wirtin des Uisge, zwölf in den Steinhäusern mit Josefine und Joëlle Moulin, je zehn in zwei Teilgebieten, sechs in den Familien der Burg, zwanzig an den Gehöften und sechs in der Arena. Alter von 5 bis 81, Median rund 42. **Scherznamen** je einer in den fünf Teilgebieten: Chris Tus, Bela Gerung, Gerold Steiner, Claire Grube, Werner G. Fahr; in der Arena keiner.
 
 ## Kirchacker
 

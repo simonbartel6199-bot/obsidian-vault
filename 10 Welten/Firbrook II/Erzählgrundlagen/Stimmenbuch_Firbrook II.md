@@ -32,3 +32,21 @@ dokumentart: kanon
 | **Schriftliche Nachrichten** | Meistens kurz, klein und ohne Punkt am Ende, oft auch nur ein Sticker. Ab und zu kommt ein 💀 oder 🙃. Ist ihm etwas wichtig, schreibt er auf einmal ganze, saubere Sätze mit Punkt und Komma, und wer ihn kennt, liest dann genauer. Die Antwort kommt schnell. |
 
 *Profil: [[Vollprofil_Simon_Bartel II#XV · Eigenheiten auf einen Blick|Vollprofil Simon, Kapitel XV]]*
+
+### Josefine Moulin
+
+| Kerndaten | |
+|---|---|
+| **Geboren** | 10. Februar 2001 |
+| **Wohnort** | Unterstadt, Haselweg 12 |
+| **Im Tal** | Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 |
+| **Sprache** | Hochdeutsch, bei Wut die Mundart der Unterstadt |
+
+| Stimme | |
+|---|---|
+| **Sprachmuster** | Weich, freundlich, bildhaft. Sie redet in langen Sätzen mit Umwegen und schließt sie gern mit „oder so“, wenn es wichtig war. Die schwarzen Sätze kommen kurz, leise und im selben Tonfall wie die Frage nach der Milch. Sie spricht Hochdeutsch. Wird sie wütend, kippt sie in die Mundart der Unterstadt, wird laut und braucht nur noch halb so viele Wörter. Hört man ein „och“ am Satzanfang, ist es zu spät. |
+| **Referenzsatz** | „Och, ich weiß nich, ob mer dat heute noch schaffen.“ So klingt sie nur, wenn sie wütend ist, mit „och“, „nich“, „mer“ und „dat“. Sonst sagt sie den Satz in reinem Hochdeutsch und hängt „aber es wäre schon schön“ an. |
+| **Beispielsätze** | (Fanny kommt eine Stunde zu spät zum Essen) „Passt schon. Die Kerzen waren sowieso fast durch.“ · (ein Gast lobt den Kuchen) „Danke! Den gab es auch auf der letzten Beerdigung. Da ist auch nichts übrig geblieben.“ · (jemand sagt ihr, dass das Kleid ihr steht) „Ach, das. Das ist alt. Ist es warm hier?“ · (Joëlle erzählt beim Aufbauen von früher) „Mama, bitte. Der Platz hat Ohren.“ · (jemand schüttet ihren frisch gerösteten Kaffee weg, wütend) „Och, dat ist nich dein Ernst!“ |
+| **Schriftliche Nachrichten** | Viel, sofort und in mehreren Teilen. Herzen, Blumen und Schmetterlinge stehen in jeder Zeile, Großbuchstaben bei allem, was sie toll findet: „OMG WIE CUTE 🌸🦋💕“. Ist sie gekränkt, fehlen die Smileys, und es steht nur noch „Alles gut.“ da, mit Punkt. Mit Simon schreibt sie kaum Wörter, da reichen Sticker und Memes. |
+
+*Profil: [[Vollprofil_Josefine_Moulin II#XV · Eigenheiten auf einen Blick|Vollprofil Josefine, Kapitel XV]]*

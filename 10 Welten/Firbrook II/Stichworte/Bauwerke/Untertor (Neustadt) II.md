@@ -120,3 +120,5 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
   - [[Viertelband_Unterstadt II#6 · Verkehr im Viertel|Viertelband_Unterstadt › 6 · Verkehr im Viertel]]
   - [[Viertelband_Unterstadt II#7 · Infrastruktur und Versorgung|Viertelband_Unterstadt › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Unterstadt II#Zur Neustadt: die alte Rechnung am Untertor|Viertelband_Unterstadt › Zur Neustadt: die alte Rechnung am Untertor]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]

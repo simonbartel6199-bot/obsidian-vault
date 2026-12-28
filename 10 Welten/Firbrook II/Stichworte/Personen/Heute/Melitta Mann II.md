@@ -10,6 +10,8 @@ organisation: []
 rolle: "Café am Platz; Am Hauptplatz"
 ort: ["[[Neustadt II|Neustadt]]"]
 ort_art: "Viertel"
+arbeit: ["Café am Platz"]
+fuehrt: ["Café am Platz"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -21,11 +23,13 @@ tags: [firbrook, stichwort, person, entwurf]
 58 Jahre · Café am Platz · Am Hauptplatz · Neustadt
 
 ## Stichworte
-- röstet den Kaffee selbst im Gewölbekeller und hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“
+- lässt den Kaffee im eigenen Gewölbekeller rösten
+- Das Handwerk hat sie Josefine Moulin beigebracht, die seither an drei Tagen in der Woche an der Trommel steht; Melitta kommt zum Probieren herunter
+- Hat zu ihrem Namen nur einen Satz: „Ich war zuerst da.“
 - Unten Kuchen, oben die Marsdens; wer nach dem Filterkaffee fragt, bekommt einen Vortrag
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Finn Marsden II|Finn Marsden]] · [[Philippa Stewart II|Philippa Stewart]] · [[Hauptplatz II|Hauptplatz]]
+- [[Neustadt II|Neustadt]] · [[Bronwyn Davies II|Bronwyn Davies]] · [[Finn Marsden II|Finn Marsden]] · [[Philippa Stewart II|Philippa Stewart]] · [[Hauptplatz II|Hauptplatz]] · [[Josefine Moulin II|Josefine Moulin]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Hauptplatz|Buch_der_Menschen_Firbrook › Am Hauptplatz]]

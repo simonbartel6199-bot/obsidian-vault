@@ -13,7 +13,7 @@ ort: ["[[Kirchacker II|Kirchacker]]"]
 ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]
 eltern: ["[[Vanessa Bartel II|Vanessa Bartel]]", "[[Frédéric Bartel II|Frédéric Bartel]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Vollprofil_Josefine_Moulin", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -32,9 +32,17 @@ tags: [firbrook, stichwort, person, entwurf]
 - Alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]]
 - Schornsteinfegermeister aus Kirchacker; betreut den Audi von Cariad Leone seit der Saison 2025 und kam über den Simulator und zwei Winter mit Kursen in Datenauswertung und Fahrwerkstechnik ins Team
 - Alles Weitere im [[Vollprofil_Simon_Bartel II|Vollprofil]]
+- ([[Vollprofil_Simon_Bartel II|Vollprofil]]) ist ihr bester Freund, und angefangen hat es mit einem toten Meerschweinchen
+- Er war an der [[Themenband_Bildung II#3 · Die Agatha-MacCorquodale-Schulen|Realschule]] zwei Klassen über ihr, als sie mit zwölf für die Schülerzeitung „Der Uhrenturm“ einen Nachruf auf das Klassentier schrieb
+- Der Rand war voller Blümchen, der Text so schwarz, dass Stefania Rehm ihn erst beim zweiten Lesen bemerkte
+- Simon reichte einen Leserbrief ein, unterschrieben vom Meerschweinchen
+- Beide mussten nachsitzen, und als sie zwei Stunden später herauskamen, waren sie Freunde
+- Heute ist sie die Einzige, der er erzählt hat, wie klein er sich in neuer Umgebung manchmal fühlt, und er ist der Einzige, der weiß, dass sie gern so frei wäre wie ihre Mutter
+- Verliebt waren sie nie ineinander
+- Wer danach fragt, bekommt von beiden denselben entsetzten Blick
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Cariad Leone II|Cariad Leone]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Cariad Leone II|Cariad Leone]] · [[Stefania Rehm II|Stefania Rehm]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]
@@ -43,4 +51,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch_Motorsport › 3.2 · Firglen Racing, Candlewick]]
 - [[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch_Motorsport › 3.2 · Firglen Racing, Candlewick]]
 - [[Viertelband_Kirchacker II#13 · Menschen|Viertelband_Kirchacker › 13 · Menschen]]
+- [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
 - [[Vollprofil_Simon_Bartel II|Vollprofil]]

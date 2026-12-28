@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1647,
+ "naechste": 1650,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16507,6 +16507,36 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Briefträger; Bunte Reihe"
+  },
+  {
+   "id": "F2-P-01647",
+   "seit": "2026-12-28",
+   "name": "Fanny Bouquet",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Fanny Bouquet.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bankangestellte in der Sparkasse Firglen; Am Hauptplatz; Beziehungsstatus"
+  },
+  {
+   "id": "F2-P-01648",
+   "seit": "2026-12-28",
+   "name": "Josefine Moulin",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Josefine Moulin.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Rösterin im Café am Platz; Steinhäuser"
+  },
+  {
+   "id": "F2-P-01649",
+   "seit": "2026-12-28",
+   "name": "Joëlle Moulin",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Joëlle Moulin.md",
+   "geburtsjahr": 1982,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Saunameisterin im Hallenbad; Steinhäuser"
   }
  ],
  "weltjahr": 2026,

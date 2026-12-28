@@ -112,6 +112,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 | Figur | Sprache laut Vollprofil |
 |---|---|
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Hochdeutsch; nur ganz selten rutscht ihm ein „nich“ oder „dat“ aus der Fischerwiek heraus |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | Hochdeutsch; nur wenn sie wütend ist, kippt sie in die Mundart der Unterstadt, mit „och“, „nich“, „mer“ und „dat“ |
 
 ## 2 · Referenzsatz und Varianten
 
@@ -122,6 +123,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | Figur | Variante | Was verändert ist |
 |---|---|---|
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | „Ich weiß nich, ob wir das heute noch schaffen.“ | nur das „nich“, und auch das nicht jedes Mal |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | „Och, ich weiß nich, ob mer dat heute noch schaffen.“ | „och“, „nich“, „mer“ und „dat“, nur wenn sie wütend ist; sonst reines Hochdeutsch |
 
 ---
 
@@ -173,6 +175,9 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | | Schornsteinfegerhandwerk | Beruf: Schornsteinfegermeister bei Heathcote Schornsteinfeger |  |
 | | Motorsport | Renningenieur bei Firglen Racing: Datenauswertung und Fahrwerk |  |
 | | Musik | spielt Schlagzeug, für sich auch Gitarre |  |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | Kaffee und Rösten | Beruf: Rösterin im Café am Platz, angelernt von Melitta Mann |  |
+| | Camping | fast jede Woche mit dem eigenen Campervan unterwegs |  |
+| | Nähen | Schleifen, Kleider und Vorhänge auf der Nähmaschine ihrer Großmutter |  |
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
 

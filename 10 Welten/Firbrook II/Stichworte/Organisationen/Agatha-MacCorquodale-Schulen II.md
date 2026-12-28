@@ -195,5 +195,7 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
 - [[Viertelband_Unterstadt II|Viertelband_Unterstadt]]
   - [[Viertelband_Unterstadt II#7 · Infrastruktur und Versorgung|Viertelband_Unterstadt › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Unterstadt II#13 · Menschen|Viertelband_Unterstadt › 13 · Menschen]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
 - [[Zahlenregister II|Zahlenregister]]
   - [[Zahlenregister II#7 · Kultur und Medien|Zahlenregister › 7 · Kultur und Medien]]

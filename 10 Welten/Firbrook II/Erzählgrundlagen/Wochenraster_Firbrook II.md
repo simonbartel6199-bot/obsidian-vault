@@ -12,40 +12,47 @@ dokumentart: arbeit
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** | Arbeit (06:00–11:30) | … |  |  |  | zu Hause |
+| **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
+| **Josefine** |  |  |  |  |  | zu Hause |
 
 ## Di 29.12.2026
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** | Arbeit (06:00–11:30) | … |  |  | Übungsabend (19:30–21:30) | zu Hause |
+| **Simon** | Arbeit (06:00–15:00) | … | … | … | Übungsabend (19:30–21:30) | zu Hause |
+| **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 
 ## Mi 30.12.2026
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** | Arbeit (06:00–11:30) | … |  |  |  | zu Hause |
+| **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
+| **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 
 ## Do 31.12.2026
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
-| **Simon** | Arbeit (06:00–11:30) | … |  |  |  | zu Hause |
+| **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
+| **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 
 ## Fr 01.01.2027
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
 | **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Josefine** | Thekendienst am Sonntag (07:00–10:00) | … |  |  |  | zu Hause |
 
 ## Sa 02.01.2027
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
 | **Simon** |  |  |  |  |  | zu Hause |
+| **Josefine** | Thekendienst am Samstag (07:00–15:30) | … | … | … |  | zu Hause |
 
 ## So 03.01.2027
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
 |---|---|---|---|---|---|---|
 | **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Josefine** | Thekendienst am Sonntag (07:00–10:00) | … |  |  |  | zu Hause |

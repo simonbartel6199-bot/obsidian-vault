@@ -11,11 +11,11 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo er Renningenieur ist, und die Corvette #87 von FBM Racing.
+**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel und die beiden Fahrzeuge von Josefine Moulin, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die Corvette #87 von FBM Racing.
 
 **Es regelt nicht:** die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs ([[Fuhrparkdokument_MacPherson_Hof II|Fuhrparkdokument MacPherson-Hof]]).
 
-**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
+**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
 
 ---
 
@@ -25,8 +25,10 @@ dokumentart: kanon
 |---|---|---|---|---|---|---|---|
 | Hellcat | Simon Bartel | Limousine | 2025 | Dodge Charger SRT Hellcat | 5,10 × 1,91 × 1,48 m | Leergewicht rund 2.075 kg | *(offen)* |
 | Land Cruiser | Heathcote Schornsteinfeger, gefahren von Simon Bartel | Geländewagen, Arbeitsauto | — | Toyota Land Cruiser, Baureihe 250 | 4,93 m lang | — | *(offen)* |
+| Campervan | Josefine Moulin | Campingbus | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zulässiges Gesamtgewicht 3.500 kg | Haselweg 12, auf dem Hof |
+| Opel Rocks | Josefine Moulin | Leichtkraftfahrzeug, elektrisch | — | Opel Rocks GS | — | — | Haselweg 12, unten in der Scheune |
 
-**Zwei Fahrzeuge:** ein Privatwagen und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
+**Vier Fahrzeuge:** drei private und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -47,6 +49,23 @@ dokumentart: kanon
 - **Maße und Massen:** rund 4,93 m lang, fünf Sitze.
 - **Ausführung:** sandfarben; Leitern auf dem Dach, Besen, Kugel und Messkoffer im Heck.
 - **Besonderheiten:** Der Betrieb hat ihn für Kirchacker angeschafft, weil die Holzhäuser draußen im Winter oft nur mit Allrad zu erreichen sind. Nach Feierabend nimmt Simon ihn mit nach Hause.
+
+### Josefine Moulin
+
+#### Campervan · Ahorn Camp CV 560 auf Renault Master · Modelljahr 2026 · Stellplatz Haselweg 12, auf dem Hof
+
+- **Maße und Massen:** 5,68 × 2,08 × 2,60 m, Innenhöhe 1,87 m; zulässiges Gesamtgewicht 3.500 kg.
+- **Ausführung:** Agave Blue.
+- **Innenraum:** festes Querbett im Heck, 190 × 134 cm, samt Lattenrost hochklappbar, darunter großer Laderaum; Küche mit zwei Flammen, Kühlschrank 70 l, Bad mit Kassettentoilette und Waschbecken.
+- **Technik:** Heizung Truma Combi 4, 100 l Frischwasser, 80 l Abwasser, zwei Gasflaschen zu 11 kg, Steckdosen für 12 und 230 V, Smart-Home-System.
+- **Besonderheiten:** Auf Raten gekauft, auf zwölf Jahre. Die Vorhänge mit Streublümchen hat Josefine selbst genäht. Fast jede Woche ist sie damit für eine oder zwei Nächte unterwegs.
+
+#### Opel Rocks · Opel Rocks GS · elektrisches Leichtkraftfahrzeug · Stellplatz Haselweg 12, unten in der Scheune an der Steckdose
+
+- **Antrieb:** Elektromotor, 6 kW (8 PS), feste Übersetzung, Höchstgeschwindigkeit 45 km/h; Reichweite bis zu 75 km, Verbrauch 7,2 kWh auf 100 km.
+- **Laden:** rund 4 Stunden an jeder Haushaltssteckdose, das Kabel ist 3 m lang und fest eingebaut.
+- **Ausführung:** Aktiv Grau mit schwarzem Dach; zwei Sitze, gegenläufig öffnende Türen, Panorama-Glasdach, Radkappen.
+- **Besonderheiten:** Leichtkraftfahrzeug, ab 15 Jahren mit Führerschein der Klasse AM. In der Stadt steht er meistens am Rhiannonring.
 
 ---
 

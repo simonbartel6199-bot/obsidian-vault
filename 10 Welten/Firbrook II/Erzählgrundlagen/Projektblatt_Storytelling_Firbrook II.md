@@ -30,6 +30,7 @@ dokumentart: leitfaden
 | Figur | Geburtsdatum | Rolle im Tal | Rolle in der Gruppe |
 |---|---|---|---|
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | 6. Januar 1999 | Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Racing | *(offen)* |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | 10. Februar 2001 | Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 | *(offen)* |
 
 Die übrigen *(offen)*.
 
@@ -38,6 +39,7 @@ Die übrigen *(offen)*.
 | Figur | Adresse | Ort | Haus |
 |---|---|---|---|
 | Simon Bartel | *(offen)* | Kirchacker, Holzhaus außerhalb des Aubry-Rings | *(offen)* |
+| Josefine Moulin | Haselweg 12 | Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter | *(offen)* |
 
 Die übrigen *(offen)*.
 

@@ -4115,7 +4115,7 @@ def wer_weiss(geschehen, bis=None):
     return {p for (p,) in db.execute("select von from beziehung where zu=? and art='beteiligt_an'", (geschehen,))}
 
 
-SIEBEN = ["Simon Bartel"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
+SIEBEN = ["Simon Bartel", "Josefine Moulin"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
 
 
 def _vp_person(band):

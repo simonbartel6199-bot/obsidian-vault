@@ -81,3 +81,6 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
 - [[Themenband_Wirtschaft_und_Handel II|Themenband_Wirtschaft_und_Handel]]
   - [[Themenband_Wirtschaft_und_Handel II#3 · Gartenfeld|Themenband_Wirtschaft_und_Handel › 3 · Gartenfeld]]
   - [[Themenband_Wirtschaft_und_Handel II#8 · Außengebiete|Themenband_Wirtschaft_und_Handel › 8 · Außengebiete]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
+  - [[Vollprofil_Josefine_Moulin II#XI · Essen und Ernährung|Vollprofil_Josefine_Moulin › XI · Essen und Ernährung]]

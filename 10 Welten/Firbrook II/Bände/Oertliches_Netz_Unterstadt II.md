@@ -62,6 +62,8 @@ dokumentart: kanon
 | Orla Brunel ↔ Clodagh Brunel | Tochter und Mutter |
 | Clodagh Brunel → Gavin Hartley | bringt ihre Klassen zu ihm ins Hallenbad |
 | Imke Rowlands → Gavin Hartley | bringt die Kinder der Kita im Osten zu ihm ins Bad |
+| Josefine Moulin ↔ Joëlle Moulin | Tochter und Mutter; wohnen zusammen im Haselweg 12 |
+| Joëlle Moulin ↔ Gavin Hartley | arbeiten beide im Hallenbad, sie in der Sauna, er am Becken |
 
 ### 2.4 · Gehöfte und Hofblöcke
 
@@ -159,6 +161,16 @@ dokumentart: kanon
 | Uta Brandt → Josée Harrison | leitet die Verwaltung ihrer Inspektion |
 | Céline Marchand ↔ Matthis Giroux | Bau und Statik: sie leitet die Übungen der Wehr dazu, er ist Fachberater der Wehr |
 | Aoife Sheehan ↔ Ondine Roussel | Tiere: Sheehan ist Fachberaterin der Wehr, Roussel leitet die Übungen zur Tierrettung (Klosterbrunn) |
+| Josefine Moulin ↔ Melitta Mann | Rösterin in ihrem Café am Platz; Mann hat ihr das Rösten beigebracht (Neustadt) |
+| Josefine Moulin ↔ Fanny Bouquet | ein Paar, zum dritten Mal; kennen sich aus dem Lager 9 (Neustadt) |
+| Josefine Moulin ↔ Simon Bartel | beste Freunde seit der Realschule (Kirchacker) |
+| Josefine Moulin ↔ Frédérique MacRae | befreundet; MacRae hat alle ihre Tattoos gestochen (Gartenfeld) |
+| Josefine Moulin ↔ Léa Fortin | befreundet; Fortin legt ihr in der Boutique Élodie alles mit Blümchen zurück (Neustadt) |
+| Josefine Moulin ↔ Sienna Moretti | befreundet; wetten darauf, wie lange die Ehen halten, für die Moretti den Strauß bindet (Neustadt) |
+| Josefine Moulin ↔ Theodore Blackie | stehen im Lager 9 zusammen hinter der Theke (Gartenfeld) |
+| Josefine Moulin → Jules Vincent | isst vor der Schicht im Lager 9 seinen Cheeseburger (Gartenfeld) |
+| Josefine Moulin → Cristina Costa | sitzt das ganze Jahr in ihrer Eisdiele, im Winter bei den Waffeln (Gartenfeld) |
+| Josefine Moulin → Bríd Daly | führt ihre Freundin auf die Ringbrücke, wenn Daly dort Fiddle spielt (Gartenfeld) |
 
 ### Einzelhöfe Munro und Boudreau
 

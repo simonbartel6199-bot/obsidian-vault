@@ -52,3 +52,5 @@ Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unt
   - [[Viertelband_Unterstadt II#7 · Infrastruktur und Versorgung|Viertelband_Unterstadt › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Unterstadt II#Adressen|Viertelband_Unterstadt › Adressen]]
   - [[Viertelband_Unterstadt II#Wer hier arbeitet|Viertelband_Unterstadt › Wer hier arbeitet]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie|Vollprofil_Josefine_Moulin › V · Herkunft und Familie]]

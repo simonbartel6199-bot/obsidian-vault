@@ -69,3 +69,5 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
   - [[Viertelband_Fischerwiek II#Die Bebauung|Viertelband_Fischerwiek › Die Bebauung]]
   - [[Viertelband_Fischerwiek II#Beleuchtung|Viertelband_Fischerwiek › Beleuchtung]]
   - [[Viertelband_Fischerwiek II#Zur Neustadt: durch das Westtor|Viertelband_Fischerwiek › Zur Neustadt: durch das Westtor]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]

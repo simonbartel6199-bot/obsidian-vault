@@ -65,3 +65,5 @@ vom Untertor im Norden an die Nordecke des Platzes, zwischen Rathaus und Kathedr
 - [[Viertelband_Unterstadt II|Viertelband_Unterstadt]]
   - [[Viertelband_Unterstadt II#Die Bebauung|Viertelband_Unterstadt › Die Bebauung]]
   - [[Viertelband_Unterstadt II#Zur Neustadt: die alte Rechnung am Untertor|Viertelband_Unterstadt › Zur Neustadt: die alte Rechnung am Untertor]]
+- [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
+  - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]

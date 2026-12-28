@@ -18,8 +18,7 @@ dokumentart: kanon
 | Person | Rolle in der Gruppe | Kernmerkmale |
 |---|---|---|
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | *(offen)* | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
-
-**Seine beste Freundin** ist eine der anderen Hauptfiguren *(offen)*.
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | *(offen)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
 
 ## 2 · Notation
 
@@ -34,7 +33,11 @@ dokumentart: kanon
 
 ## 4 · Die Paare
 
-*(offen)*
+| Verbindung | Was sie verbindet | Was der andere weiß |
+|---|---|---|
+| Simon ↔ Josefine | beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen; nie verliebt ineinander | Josefine weiß als Einzige, wie klein er sich in neuer Umgebung manchmal fühlt; Simon weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter |
+
+Die übrigen *(offen)*.
 
 ## 5 · Konstellationen
 
@@ -50,8 +53,10 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 ## 8 · Laufende Späße und Rituale
 
-*(offen)*
+- **Die Memes.** Simon macht aus Josefines schönsten Bildern Memes und schickt sie ihr zurück. Die besten hebt sie auf.
+- **Die Todesanzeige.** Fährt Simon im Hellcat schneller als nötig, hält Josefine sich die Augen zu und diktiert laut ihre eigene Todesanzeige, bis er vom Gas geht.
+- **Das Konzert.** Simon überredet sie ins Lager 9, sie beschwert sich mit Ohrstöpseln zwischen zwei Liedern und kommt beim nächsten Mal wieder mit.
 
 ## 9 · Wo und wie man sich austauscht
 
-*(offen)*
+**Simon und Josefine** schicken sich Sticker und Memes, eines schwärzer als das andere, und zeigen den Verlauf keinem Dritten. Ein Meme mit Uhrzeit genügt als Verabredung.
