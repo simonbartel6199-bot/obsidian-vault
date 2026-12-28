@@ -339,13 +339,18 @@ def zahlen_text(c, z):
     return "\n".join(t)
 
 
+def _ohne_datum(t):
+    """Text ohne das Tagesdatum „(Stand TT.MM.JJJJ)“: Ein neuer Tag allein ist keine Änderung (Simon, 28.12.2026)."""
+    return re.sub(r"\(Stand \d\d\.\d\d\.\d{4}\)", "(Stand)", t)
+
+
 def schreiben(probe=False):
     sys.path.insert(0, HIER); import weltdb
     c = weltdb.verbindung(); z = zaehler(c)
     text = register_text(z) + "\n" + zahlen_text(c, z) + "\n"
     if probe: return text
     alt = open(REGISTER, encoding="utf-8").read()
-    if text != alt:
+    if _ohne_datum(text) != _ohne_datum(alt):
         open(REGISTER, "w", encoding="utf-8").write(text); print("Namensregister neu geschrieben")
     else:
         print("Namensregister unverändert")
@@ -355,8 +360,8 @@ def stand(c):
     """Ist das Register auf dem Stand der Namensdatenbank? Liste der Befunde (leer, wenn ja)."""
     z = zaehler(c); soll = register_text(z) + "\n" + zahlen_text(c, z) + "\n"
     ist = open(REGISTER, encoding="utf-8").read() if os.path.exists(REGISTER) else ""
-    if soll == ist: return []
-    a, b = ist.split("\n"), soll.split("\n")
+    if _ohne_datum(soll) == _ohne_datum(ist): return []
+    a, b = _ohne_datum(ist).split("\n"), _ohne_datum(soll).split("\n")
     import difflib
     n = sum(1 for d in difflib.ndiff(a, b) if d[:2] in ("- ", "+ "))
     return [f"Namensregister nicht auf dem Stand der Namensdatenbank ({n} Zeilen abweichend; von Hand geändert oder "

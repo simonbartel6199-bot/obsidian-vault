@@ -3,7 +3,7 @@ dokumentart: register
 ---
 # Chronik Firbrook
 
-**Kennzeichnung:** bis zur Bestätigung, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Startpunkt und Werte der Welt: [[Projektblatt_Storytelling_Firbrook|Projektblatt Storytelling]] · was die Figuren wissen können: [[Dialogregeln_Firbrook#5 · Wer was wissen kann|Dialogregeln, Kapitel 5]]*
 

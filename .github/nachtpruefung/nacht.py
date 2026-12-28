@@ -78,6 +78,7 @@ TITEL = {
     'datenbank_vollstaendig': ('Hinweis', 'Datenbankprüfung: unvollständiger Eintrag'),
     'datenbank_geschichte': ('Hinweis', 'Datenbankprüfung: Ergänzung aus der Geschichte'),
     'werkzeugtest': ('Hinweis', 'Werkzeugtests: Ergebnis weicht vom erwarteten ab'),
+    'einsatzkleidung': ('Fehler', 'Einsatzkleidung passt nicht zur Funktion (Geschichten)'),
     # aus der technischen Prüfung von ChatGPT übernommen (23.12.2026)
     'syntax': ('Fehler', 'JSON- oder Python-Datei lässt sich nicht lesen'),
     'person_id_doppelt': ('Dopplung', 'Personen-ID mehrfach vergeben'),
@@ -431,7 +432,7 @@ def lauf(vault, werkzeuge, welt):
 
     def add(welt, pruefung, item):
         stufe, titel = TITEL.get(pruefung, ('Hinweis', pruefung))
-        if pruefung == 'fuhrpark' and isinstance(item, dict):
+        if pruefung in ('fuhrpark', 'einsatzkleidung') and isinstance(item, dict):
             stufe = {'Fehler': 'Fehler', 'Rückfrage': 'Hinweis'}.get(item.get('stufe'), 'Hinweis')
         b = {'welt': welt, 'pruefung': pruefung, 'stufe': stufe, 'titel': titel,
              'text': kurz(item),
@@ -529,6 +530,15 @@ def lauf(vault, werkzeuge, welt):
                 if r.returncode not in (0, 1): stoerungen.append(f'{welt} werkzeugtests: {r.stderr.strip()[-300:]}')
             except Exception as e:
                 stoerungen.append(f'{welt} werkzeugtests: {e}')
+        ek = os.path.join(wp, 'Werkzeuge', 'einsatzkleidung.py')
+        gesch = os.path.join(wp, 'Geschichten')
+        if os.path.exists(ek) and os.path.isdir(gesch):   # Einsatzkleidung in den Geschichten (Simon, 28.12.2026); meldet nur Falsches, nie Fehlendes
+            kap = sorted(os.path.join(r, f) for r, _, fs in os.walk(gesch) for f in fs if f.endswith('.md'))
+            if kap:
+                d, err = lauf_json([ek, 'pruefen', *kap])
+                if err: stoerungen.append(f'{welt} einsatzkleidung: {err}')
+                for x in (d or {}).get('befunde', []):
+                    add(welt, 'einsatzkleidung', {'stufe': x['stufe'], 'dokument': x['datei'][:-3], 'zeile': x['zeile'], 'befund': x['text']})
         d, err = lauf_json([W('kanon.py'), 'einstufen', vault, rel])
         if err: stoerungen.append(f'{welt} kanonstatus: {err}')
         for x in (d or []):

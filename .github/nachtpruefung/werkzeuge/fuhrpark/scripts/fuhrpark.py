@@ -85,14 +85,31 @@ def typschluessel(t):
 
 
 def lesen(pfad):
+    """Übersicht und Abschnitte. Einsatzfahrzeuge: Übersicht mit Spalte Funkrufname, Abschnitte „### Funkrufname · Typ ·
+    Baujahr · Stellplatz“. Übrige Fuhrparks (Hof, Stadtwerke, Privatfahrzeuge; Simon, 28.12.2026): Übersicht mit erster
+    Spalte Fahrzeug oder Kennung und Spalte Stellplatz; Abschnitte „### Name · Hersteller und Typ · Baujahr · Stellplatz“,
+    sofern der Name in der Übersicht steht. Rückgabe: Text, Übersicht, Abschnitte, Art („einsatz“ oder „zivil“)."""
     t = open(pfad, encoding='utf-8').read()
-    uebersicht = []
-    for tab in re.finditer(r'^\|([^\n]*Funkrufname[^\n]*)\|\n\|[-| :]+\|\n((?:\|[^\n]*\n?)+)', t, re.M):
-        kopf = [k.strip().lower() for k in tab.group(1).split('|')]
-        for zeile in tab.group(2).splitlines():
-            z = [c.strip() for c in zeile.strip().strip('|').split('|')]
-            if len(z) == len(kopf):
-                uebersicht.append(dict(zip(kopf, z)))
+    def tabellen(muster):
+        out = []
+        for tab in re.finditer(r'^\|(' + muster + r')\|\n\|[-| :]+\|\n((?:\|[^\n]*\n?)+)', t, re.M):
+            kopf = [k.strip().lower() for k in tab.group(1).split('|')]
+            for zeile in tab.group(2).splitlines():
+                z = [c.strip() for c in zeile.strip().strip('|').split('|')]
+                if len(z) == len(kopf):
+                    out.append(dict(zip(kopf, z)))
+        return out
+    uebersicht, art = tabellen(r'[^\n]*Funkrufname[^\n]*'), 'einsatz'
+    if not uebersicht:
+        roh = tabellen(r'\s*(?:Fahrzeug|Kennung)\s*\|[^\n]*Stellplatz[^\n]*')
+        if roh:
+            art = 'zivil'
+            for u in roh:
+                u['funkrufname'] = u.get('fahrzeug') or u.get('kennung', '')
+                if u.get('hersteller und typ'):
+                    u['typ'] = u['hersteller und typ']
+            uebersicht = roh
+    namen = {u['funkrufname'] for u in uebersicht} if art == 'zivil' else set()
     abschnitte = []
     teile = re.split(r'^### ', t, flags=re.M)
     for teil in teile[1:]:
@@ -100,22 +117,28 @@ def lesen(pfad):
         f = [x.strip() for x in kopf.split('·')]
         if len(f) < 2:
             continue
+        if art == 'zivil' and f[0] not in namen:
+            continue   # Gruppen- oder Personenüberschrift, kein Fahrzeugabschnitt
         felder = dict(re.findall(r'\*\*([^*]+?)\.\*\*\s*(.*?)(?=\n\n\*\*|\n\n#|\Z)', rumpf, re.S))
         codes = codes_aus(kopf)
-        if re.match(r'^\d+/\d+-\d+', f[0]):
+        jahre = [x for x in f if re.fullmatch(r'\d{4}(?:[–-]\d{4})?(?:,.*)?', x)]
+        if art == 'zivil':
+            funk, typ = f[0], (f[1] if len(f) > 2 else '')
+            bj = jahre[0] if jahre else ''
+            sp = f[-1] if len(f) > 2 and not re.match(r'\d', f[-1]) else ''
+        elif re.match(r'^\d+/\d+-\d+', f[0]):
             funk, typ, bj, sp = f[0], (f[1] if len(f) > 1 else ''), (f[2] if len(f) > 2 else ''), (f[3] if len(f) > 3 else '')
         else:
-            jahre = [x for x in f if re.fullmatch(r'\d{4}(?:[–-]\d{4})?(?:,.*)?', x)]
             funk, typ = (sorted(codes)[0] if codes else f[0]), f[0]
             bj = jahre[0] if jahre else ''
             sp = f[-1] if len(f) > 2 and not re.match(r'\d', f[-1]) else ''
         abschnitte.append({'kopf': kopf.strip(), 'funk': funk, 'codes': codes, 'typ': typ, 'baujahr': bj,
                            'stellplatz': sp, 'felder': felder, 'text': rumpf[:6000]})
-    return t, uebersicht, abschnitte
+    return t, uebersicht, abschnitte, art
 
 
 def pruefen(pfad, tor=None, stell=None):
-    t, ueb, abs_ = lesen(pfad)
+    t, ueb, abs_, art = lesen(pfad)
     bef = []
     def melde(stufe, wo, was):
         bef.append({'stufe': stufe, 'fahrzeug': wo, 'befund': was})
@@ -130,6 +153,9 @@ def pruefen(pfad, tor=None, stell=None):
         u = nach_funk.get(a['funk'])
         if u:
             tu, ta = typschluessel(u.get('typ', '')), typschluessel(a['typ'])
+            if art == 'zivil':   # „2 × Geräteträger“, „Iveco Daily 72C21 mit Koffer …“: Anzahl und Zusätze weglassen
+                kern = lambda x: re.split(r',| MIT ', re.sub(r'^\d+\s*[×X]\s*', '', x))[0].strip()
+                tu, ta = kern(tu), kern(ta)
             if tu != ta and not tu.startswith(ta) and not ta.startswith(tu):
                 melde('Fehler', a['funk'], f"Typ Übersicht „{u.get('typ')}“ ≠ Abschnitt „{a['typ']}“")
             if u.get('baujahr') and a['baujahr'] and zahl(u['baujahr']) != zahl(a['baujahr']):
@@ -142,9 +168,10 @@ def pruefen(pfad, tor=None, stell=None):
             if lu and la and [round(x, 2) for x in lu] != [round(x, 2) for x in la]:
                 melde('Fehler', a['funk'], f"Maße Übersicht {lu} ≠ Abschnitt {la}")
             gu = zahl(u.get('zul. gesamtmasse', ''))
-            ga = re.search(r'zulässige Gesamtmasse\s*\**([\d.]+)', mm)
-            if gu and ga and gu != zahl(ga.group(1)):
-                melde('Fehler', a['funk'], f"zul. Gesamtmasse Übersicht {gu:.0f} ≠ Abschnitt {zahl(ga.group(1)):.0f} kg")
+            ga = re.search(r'zulässige Gesamtmasse\s*\**([\d.,]+)\s*\**\s*(kg|t)\b', mm)
+            gak = (zahl(ga.group(1)) * (1000 if ga.group(2) == 't' else 1)) if ga else None
+            if gu and gak and abs(gu - gak) > 0.5:
+                melde('Fehler', a['funk'], f"zul. Gesamtmasse Übersicht {gu:.0f} ≠ Abschnitt {gak:.0f} kg")
         elif not re.match(r'^\d', a['funk']) and not a['funk'][:1].isdigit():
             pass
         k = typschluessel(a['typ'])
@@ -171,7 +198,7 @@ def pruefen(pfad, tor=None, stell=None):
             m = re.search(r'(\d+)\s+(?:Pressluftatmer|Atemschutzgeräte|PA)\b', a['felder'].get('Beladung', ''))
             if m and k in ATEM and int(m.group(1)) < ATEM[k]:
                 melde('Rückfrage', a['funk'], f"nur {m.group(1)} Atemschutzgeräte genannt, Mindestbeladung {a['typ']}: {ATEM[k]} (weitere im Geräteraum?)")
-        else:
+        elif art == 'einsatz':
             for alt, (von, bis) in ALT.items():
                 if typschluessel(a['typ']).startswith(alt.upper()) and bj and not (von - 2 <= bj <= bis + 2):
                     melde('Hinweis', a['funk'], f"Alte Bezeichnung {a['typ']} passt zu Baujahren etwa {von}–{bis}, nicht {bj:.0f}")
@@ -191,12 +218,14 @@ def pruefen(pfad, tor=None, stell=None):
     alle_codes = set().union(*[a['codes'] for a in abs_]) if abs_ else set()
     ohne = [u.get('funkrufname') for u in ueb
             if not (codes_aus(u.get('funkrufname', '')) and codes_aus(u.get('funkrufname', '')) <= alle_codes)]
-    for f in ohne:
+    for f in (ohne if art == 'einsatz' else []):
         melde('Hinweis', f, 'in der Übersicht, aber ohne eigenen Abschnitt')
     stufe = {'Fehler': 0, 'Rückfrage': 1, 'Hinweis': 2}
     bef.sort(key=lambda b: (stufe[b['stufe']], b['fahrzeug']))
     # Nulltreffer nicht als bestanden ausgeben (Befund TECH-0001, 18.12.2026)
-    if not ueb and not abs_:
+    if art == 'zivil':   # Hof, Stadtwerke, Privatfahrzeuge: keine Funkrufnamen, Daten über Übersicht und Herstellerangaben
+        status, grund = 'ausgewertet', ('' if abs_ else 'Übersicht ohne Einzelabschnitte; Fahrzeugdaten über die Herstellerangaben')
+    elif not ueb and not abs_:
         status = 'nicht_ausgewertet'; grund = 'keine Übersicht mit Spalte Funkrufname und keine Abschnitte „### Funkrufname · Typ · Baujahr · Stellplatz“ erkannt; das Dokument folgt nicht dem Schema der Einsatzfahrzeuge'
     elif not ueb or not abs_:
         status = 'teilweise_ausgewertet'; grund = ('keine Übersicht mit Spalte Funkrufname: Abgleich Übersicht ↔ Abschnitt nicht möglich' if not ueb
@@ -206,7 +235,7 @@ def pruefen(pfad, tor=None, stell=None):
     z = {s: sum(b['stufe'] == s for b in bef) for s in stufe}
     z['status'] = status
     if grund: z['grund'] = grund
-    return {'dokument': os.path.basename(pfad), 'fahrzeuge_uebersicht': len(ueb), 'abschnitte': len(abs_),
+    return {'dokument': os.path.basename(pfad), 'art': art, 'fahrzeuge_uebersicht': len(ueb), 'abschnitte': len(abs_),
             'befunde': bef, 'zusammenfassung': z}
 
 
@@ -243,7 +272,7 @@ def main():
     elif cmd == 'geraet':
         r = geraet(a[1], a[2])
     elif cmd == 'liste':
-        _, ueb, abs_ = lesen(a[1])
+        _, ueb, abs_, _art = lesen(a[1])
         r = {'uebersicht': ueb, 'abschnitte': [{k: v for k, v in x.items() if k not in ('text',)} | {'felder': list(x['felder']), 'codes': sorted(x['codes'])} for x in abs_]}
     else:
         print(__doc__); sys.exit(1)

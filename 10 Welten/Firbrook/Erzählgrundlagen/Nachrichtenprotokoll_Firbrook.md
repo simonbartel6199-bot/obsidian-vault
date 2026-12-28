@@ -3,7 +3,7 @@ dokumentart: register
 ---
 # Nachrichtenprotokoll Firbrook
 
-**Kennzeichnung:** *(offen)* für Ungeklärtes.
+**Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
 *Wie Nachrichten geschrieben und dargestellt werden: [[Dialogregeln_Firbrook#8 · Nachrichten und Schriftliches|Dialogregeln, Kapitel 8]] und [[Dialogregeln_Firbrook#9 · Darstellung im Text|Kapitel 9]] · wann eingetragen wird: [[Regeln_Storytelling_Firbrook#16 · Rückspeisung, Chronik, Nachrichtenprotokoll|Regeln Storytelling, Kapitel 16]] · Tagesablauf und Erreichbarkeit: [[Persoenliche_Terminkalender]], [[Vollprofile|Vollprofile]]*
 

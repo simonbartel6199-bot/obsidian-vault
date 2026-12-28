@@ -178,6 +178,7 @@ dokumentart: leitfaden
 - Rahmen und Detailgrad aus der Vorgabe: was, wer, Ausgang. Einsätze ohne eine der acht: je ein Halbsatz; mit einer der acht: ausgespielt.
 - Erzählt aus Sicht der beteiligten Figur; was anderswo passiert, hört sie über Funk.
 - Eher gerafft als Echtzeit. Ein Einsatzkapitel gehört dem Einsatz; wer nicht vor Ort ist, höchstens mittelbar.
+- **Einsatzkleidung** nur erwähnen, wenn die Szene es braucht (Simon, 28.12.2026). Wird sie erwähnt, stimmt sie mit dem Organisationsband überein (Kapitel „Woran man Funktionen erkennt“): Koller statt Weste für die Führungskräfte der Wehr; was eine Person trägt, sagt `python3 Werkzeuge/einsatzkleidung.py person "<Name>" --lage brand|th|wetter --rolle "<Funktion>"`.
 
 ### Sprechen im Einsatz
 
