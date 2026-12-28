@@ -11,10 +11,10 @@ tags: [firbrook, stichwort, fest, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Im Dezember übt Maïka Robin mit Caitlin Hayes und den Kindern der Grundschule das Luciafest ein.
+Im Dezember hilft Maïka Robin mit Caitlin Hayes beim Luciafest der Grundschule.
 
 ## Stichworte
-- Im Dezember übt Maïka Robin mit Caitlin Hayes und den Kindern der Grundschule das Luciafest ein.
+- Im Dezember hilft Maïka Robin mit Caitlin Hayes beim Luciafest der Grundschule.
 - Singt im Advent mit seinen Kindern die Lieder des Luciafests mit, obwohl er den Text nie ganz kann.
 - Dezember — Luciafest: die Kinder der Grundschule Fischerwiek mit Lichterkronen durch die Bunte Reihe zur alten Kirche (ST-28), danach Safranbrötchen im Gasthaus Zum Netz · Fischerwiek, Bunte Reihe, Steinarplatz · Norden-Verein Wiek mit der Grundschule Fischerwiek und der Freien evangelischen Gemeinde · *fest* · für alle
 - Im Kloster Rorate-Messen bei Kerzenlicht, in der Fischerwiek das Luciafest, in Candlewick am dritten Advent die Mettenschicht im Stollen, und die Pfadfinder holen das Friedenslicht in die Kathedrale.

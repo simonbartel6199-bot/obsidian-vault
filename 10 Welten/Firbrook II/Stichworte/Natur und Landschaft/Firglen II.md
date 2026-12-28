@@ -47,7 +47,6 @@ Tal · das ganze Gebiet innerhalb der Grate, mit dem Warmen Land
   - [[Gebaeudefuehrer II#ST-35 · Arena · A|Gebaeudefuehrer › ST-35 · Arena · A]]
 - [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
   - [[Kurzprofile_Umfeld_Josefine_Moulin II#I · Steckbrief|Kurzprofile_Umfeld_Josefine_Moulin › I · Steckbrief]]
-  - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]

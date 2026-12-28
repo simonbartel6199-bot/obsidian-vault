@@ -35,8 +35,6 @@ der Feldweg von 4 m, der am Stadtrand am Westende der Groppenstraße beginnt und
   - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]
 - [[Buch_der_kleinen_Vereine II|Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine II#Laufclub Wiek|Buch_der_kleinen_Vereine › Laufclub Wiek]]
-- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
-  - [[Kurzprofile_Umfeld_Simon_Bartel II#VI · Rolle im Gefüge|Kurzprofile_Umfeld_Simon_Bartel › VI · Rolle im Gefüge]]
 - [[Natur-und-Klimaband II|Natur-und-Klimaband]]
   - [[Natur-und-Klimaband II#2.1 Tal|Natur-und-Klimaband › 2.1 Tal]]
 - [[Organisationsband_Polizei II|Organisationsband_Polizei]]

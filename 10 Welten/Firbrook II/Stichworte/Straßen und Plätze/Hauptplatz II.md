@@ -56,7 +56,6 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
   - [[Kurzprofile_Umfeld_Josefine_Moulin II#Übersicht|Kurzprofile_Umfeld_Josefine_Moulin › Übersicht]]
   - [[Kurzprofile_Umfeld_Josefine_Moulin II#I · Steckbrief|Kurzprofile_Umfeld_Josefine_Moulin › I · Steckbrief]]
   - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
-  - [[Kurzprofile_Umfeld_Josefine_Moulin II#VI · Rolle im Gefüge|Kurzprofile_Umfeld_Josefine_Moulin › VI · Rolle im Gefüge]]
 - [[Natur-und-Klimaband II|Natur-und-Klimaband]]
   - [[Natur-und-Klimaband II#Sonderlagen|Natur-und-Klimaband › Sonderlagen]]
   - [[Natur-und-Klimaband II#2.1 Tal|Natur-und-Klimaband › 2.1 Tal]]
