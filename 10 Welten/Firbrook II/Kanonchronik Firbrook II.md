@@ -6,6 +6,36 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `1224232a` Firbrook II: Kurzprofilbände Umfeld Simon Bartel und Umfeld Josefine Moulin (Entwurf)
+
+**Personen** (21)
+
+- Aisling MacQuarrie: Partner – → Conor MacQuarrie
+- Alison MacPherson: Partner – → Dónal MacPherson
+- Cariad Leone: Geburtstag – → 2004-02-25
+- Cole Bobby: Geburtstag – → 1996-05-26
+- Conor MacQuarrie: Partner – → Aisling MacQuarrie
+- Damien Texier: Eltern – → Gérald Texier
+- Dónal MacPherson: Partner – → Alison MacPherson
+- Elias Cormier: Eltern – → Ivy Cormier
+- Fanny Bouquet: Partner – → Josefine Moulin; Ämter Bankangestellte in der Sparkasse Firglen; Am Hauptplatz; Beziehungsstatus → Bankangestellte in der Sparkasse Firglen; Am Hauptplatz
+- Frédéric Bartel: Partner – → Vanessa Bartel
+- Frédérique MacRae: Geburtstag – → 2001-04-18
+- Glenn Heathcote: Arbeit – → Heathcote Schornsteinfeger; führt – → Heathcote Schornsteinfeger
+- Gérald Texier: Kinder – → Damien Texier; Partner – → Isabel Texier
+- Isabel Texier: Partner – → Gérald Texier
+- Ivy Cormier: Kinder – → Elias Cormier
+- Josefine Moulin: nie Filterkaffee aus der Thermoskanne lehnt sie ab, dass man es für ein Kompliment halten könnte, so freundlich → Filterkaffee aus der Thermoskanne; Partner – → Fanny Bouquet
+- Joëlle Moulin: Geburtstag – → 1982-04-30; Ort Unterstadt → Haselweg 12; Ort (Art) Viertel → Wohnung; Wohnort – → Haselweg 12
+- Léa Fortin: Geburtstag – → 2003-10-16
+- Maïka Robin: Geburtstag – → 2000-11-11
+- Simon Bartel: Arbeit – → Heathcote Schornsteinfeger
+- Vanessa Bartel: geburtsname – → Guthrie; Partner – → Frédéric Bartel
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Heathcote Schornsteinfeger (betrieb)
+
 ## 2026-12-28 · `903c7766` Firbrook II: Vollprofil Josefine Moulin im Vault, alle zugehörigen Bände nachgezogen
 
 **Personen** (4)

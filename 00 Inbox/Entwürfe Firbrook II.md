@@ -5,7 +5,26 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 32 offene Punkte in 9 Dateien.**
+**17 Entwürfe, 36 offene Punkte in 11 Dateien.**
+
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (14)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Vanessa Bartel | 35 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 72 | offen | Vanessa ist eine geborene Guthrie. Ihre Eltern und der Ort, an dem sie aufgewachsen ist: *(offen)*. Simon kam im Januar 1999 zur Welt, da war sie achtzehn. Gepr |
+| Frédéric Bartel | 92 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 129 | offen | Seine Eltern und der Ort, an dem er aufgewachsen ist: *(offen)*. Mit zwanzig wurde er Vater, mitten in den ersten Berufsjahren, und lernte Wickeln, Kochen und S |
+| Vanessa und Frédéric · Gemeinsam | 149 | Entwurf | *(Entwurf)* |
+| Henrik Jacobsen | 163 | Entwurf | *(Entwurf)* |
+| Maïka Robin | 221 | Entwurf | *(Entwurf)* |
+| Ricky Trickle | 269 | Entwurf | *(Entwurf)* |
+| Cole Bobby | 325 | Entwurf | *(Entwurf)* |
+| Cariad Leone | 370 | Entwurf | *(Entwurf)* |
+| VII · Eigenheiten | 415 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
+| Rangi Tamihana | 421 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 448 | offen | Mit achtzehn kam er 2015 zur Feuerwehr. Er ist verheiratet und hat ein Kind, das jede Straßenbahn für seine hält. Seine Eltern und der Ort, an dem er aufgewachs |
 
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
 
@@ -19,6 +38,18 @@ dokumentart: arbeit
 | 3 · Wohnorte | 42 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
 | 3 · Wohnorte | 44 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 48 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (7)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Joëlle Moulin | 33 | Entwurf | *(Entwurf)* |
+| Fanny Bouquet | 103 | Entwurf | *(Entwurf)* |
+| Frédérique MacRae | 169 | Entwurf | *(Entwurf)* |
+| Léa Fortin | 242 | Entwurf | *(Entwurf)* |
+| Sienna Moretti | 296 | Entwurf | *(Entwurf)* |
+| Theodore Blackie | 356 | Entwurf | *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
 

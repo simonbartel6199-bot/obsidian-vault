@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Stand 2026-12-28. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
-**Punkte auf dem Stadtplan:** Betrieb 77 von 99 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 55
+**Punkte auf dem Stadtplan:** Betrieb 78 von 100 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 56
 
 ## Ohne Punkt auf dem Stadtplan (80)
 
@@ -99,7 +99,7 @@ dokumentart: arbeit
 ## Beschriftung des Plans, die im Kanon nicht vorkommt (0)
 
 
-## Abgeleitete Punkte (55)
+## Abgeleitete Punkte (56)
 
 *Aus Adresse, Haus, Ort oder Text der Bände; „Straße“ heißt Mitte des Verlaufs, „Viertel“ und „Dorf“ nur grob.*
 
@@ -129,6 +129,7 @@ dokumentart: arbeit
 - Gasthaus an der Salzbrücke (betrieb) · Hausnummer, Salzstraße 2
 - Gärtnerei Blanchard (betrieb) · Hausnummer, Renkenstraße 32
 - Gärtnerei MacLean (betrieb) · Hausnummer, Schifferstraße 19
+- Heathcote Schornsteinfeger (betrieb) · Hausnummer, Aubry-Ring 341
 - Hofladen Hamilton (betrieb) · Hausnummer, Ambigatosring 40
 - Hofladen Wiegand (betrieb) · Hausnummer, Ambigatosring 72
 - Hotel Lindenhof (betrieb) · Hausnummer, Herluinstraße 122

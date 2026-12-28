@@ -2351,6 +2351,11 @@
 "f": {},
 "name": "Café am Platz"
 },
+"F2-BT-00121": {
+"art": "betrieb",
+"f": {},
+"name": "Heathcote Schornsteinfeger"
+},
 "F2-F-00001": {
 "art": "veranstaltung",
 "f": {},
@@ -5691,6 +5696,9 @@
 "MacPherson-Hof"
 ],
 "ort_art": "Wohnung",
+"partner": [
+"Dónal MacPherson"
+],
 "rolle": "Käse und Weidefleisch; Bäuerin; Wochenmarkt",
 "wohnort": [
 "MacPherson-Hof"
@@ -7233,6 +7241,9 @@
 "Unterstadt"
 ],
 "ort_art": "Viertel",
+"partner": [
+"Aisling MacQuarrie"
+],
 "rolle": "Kastellan der Burg; Burg und Burgweg"
 },
 "name": "Conor MacQuarrie"
@@ -8005,6 +8016,9 @@
 "art": "person",
 "f": {
 "alter": "14",
+"eltern": [
+"Ivy Cormier"
+],
 "ort": [
 "Feuerwache (Kirchacker)"
 ],
@@ -9267,6 +9281,12 @@
 "art": "person",
 "f": {
 "alter": "52",
+"arbeit": [
+"Heathcote Schornsteinfeger"
+],
+"fuehrt": [
+"Heathcote Schornsteinfeger"
+],
 "ort": [
 "Klosterbrunn"
 ],
@@ -10318,6 +10338,9 @@
 "fw_stufe1": "ja",
 "fw_wache": "Hauptwache",
 "fw_zusatz": "Motorkettensäge",
+"kinder": [
+"Elias Cormier"
+],
 "ort": [
 "Kirchacker"
 ],
@@ -15033,6 +15056,9 @@
 "art": "person",
 "f": {
 "alter": "27",
+"arbeit": [
+"Heathcote Schornsteinfeger"
+],
 "eltern": [
 "Vanessa Bartel",
 "Frédéric Bartel"
@@ -21958,6 +21984,7 @@
 "art": "person",
 "f": {
 "alter": "22",
+"geburtstag": "2004-02-25",
 "ort": [
 "Candlewick"
 ],
@@ -23673,6 +23700,9 @@
 "arbeit": [
 "Haustechnik Texier"
 ],
+"eltern": [
+"Gérald Texier"
+],
 "fuehrt": [
 "Haustechnik Texier"
 ],
@@ -23691,10 +23721,16 @@
 "art": "person",
 "f": {
 "alter": "78",
+"kinder": [
+"Damien Texier"
+],
 "ort": [
 "Kirchacker"
 ],
 "ort_art": "Viertel",
+"partner": [
+"Isabel Texier"
+],
 "rolle": "Bewohner des Pflegeheims; Versorgungszentrum und Pflegeheim"
 },
 "name": "Gérald Texier"
@@ -23707,6 +23743,9 @@
 "Kirchacker"
 ],
 "ort_art": "Viertel",
+"partner": [
+"Gérald Texier"
+],
 "rolle": "Bewohnerin des Pflegeheims; Die 87; Versorgungszentrum und Pflegeheim"
 },
 "name": "Isabel Texier"
@@ -23742,6 +23781,7 @@
 "art": "person",
 "f": {
 "alter": "25",
+"geburtstag": "2001-04-18",
 "ort": [
 "Gartenfeld"
 ],
@@ -23754,6 +23794,7 @@
 "art": "person",
 "f": {
 "alter": "26",
+"geburtstag": "2000-11-11",
 "ort": [
 "Fischerwiek"
 ],
@@ -23811,6 +23852,7 @@
 "art": "person",
 "f": {
 "alter": "23",
+"geburtstag": "2003-10-16",
 "ort": [
 "Neustadt"
 ],
@@ -23904,6 +23946,9 @@
 "MacPherson-Hof"
 ],
 "ort_art": "Wohnung",
+"partner": [
+"Alison MacPherson"
+],
 "rolle": "Landwirt",
 "wohnort": [
 "MacPherson-Hof"
@@ -24046,6 +24091,7 @@
 "art": "person",
 "f": {
 "alter": "30",
+"geburtstag": "1996-05-26",
 "ort": [
 "Candlewick"
 ],
@@ -24474,6 +24520,9 @@
 "Unterstadt"
 ],
 "ort_art": "Viertel",
+"partner": [
+"Conor MacQuarrie"
+],
 "rolle": "Lehrerin an der Grundschule Unterstadt; Familien der Burg"
 },
 "name": "Aisling MacQuarrie"
@@ -25220,6 +25269,7 @@
 "art": "person",
 "f": {
 "alter": "46",
+"geburtsname": "Guthrie",
 "kinder": [
 "Simon Bartel"
 ],
@@ -25227,6 +25277,9 @@
 "Fischerwiek"
 ],
 "ort_art": "Viertel",
+"partner": [
+"Frédéric Bartel"
+],
 "rolle": "Straßenbahnfahrerin; Bunte Reihe"
 },
 "name": "Vanessa Bartel"
@@ -25242,6 +25295,9 @@
 "Fischerwiek"
 ],
 "ort_art": "Viertel",
+"partner": [
+"Vanessa Bartel"
+],
 "rolle": "Briefträger; Bunte Reihe"
 },
 "name": "Frédéric Bartel"
@@ -25254,7 +25310,10 @@
 "Neustadt"
 ],
 "ort_art": "Viertel",
-"rolle": "Bankangestellte in der Sparkasse Firglen; Am Hauptplatz; Beziehungsstatus"
+"partner": [
+"Josefine Moulin"
+],
+"rolle": "Bankangestellte in der Sparkasse Firglen; Am Hauptplatz"
 },
 "name": "Fanny Bouquet"
 },
@@ -25269,15 +25328,14 @@
 "Joëlle Moulin"
 ],
 "geburtstag": "2001-02-10",
-"nie": [
-"Filterkaffee aus der Thermoskanne lehnt sie ab",
-"dass man es für ein Kompliment halten könnte",
-"so freundlich"
-],
+"nie": "Filterkaffee aus der Thermoskanne",
 "ort": [
 "Haselweg 12"
 ],
 "ort_art": "Wohnung",
+"partner": [
+"Fanny Bouquet"
+],
 "rolle": "Rösterin im Café am Platz; Steinhäuser",
 "wohnort": [
 "Haselweg 12"
@@ -25289,14 +25347,18 @@
 "art": "person",
 "f": {
 "alter": "44",
+"geburtstag": "1982-04-30",
 "kinder": [
 "Josefine Moulin"
 ],
 "ort": [
-"Unterstadt"
+"Haselweg 12"
 ],
-"ort_art": "Viertel",
-"rolle": "Saunameisterin im Hallenbad; Steinhäuser"
+"ort_art": "Wohnung",
+"rolle": "Saunameisterin im Hallenbad; Steinhäuser",
+"wohnort": [
+"Haselweg 12"
+]
 },
 "name": "Joëlle Moulin"
 },
