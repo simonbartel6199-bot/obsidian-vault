@@ -43,5 +43,3 @@ Baujahre 1275–1320, Ladenfronten 1880er · Fachwerk über steinernen Erdgescho
   - [[Viertelband_Neustadt II#1274 · Der Stadtbrand|Viertelband_Neustadt › 1274 · Der Stadtbrand]]
   - [[Viertelband_Neustadt II#3 · Straßen und Bebauung|Viertelband_Neustadt › 3 · Straßen und Bebauung]]
   - [[Viertelband_Neustadt II#Die Bebauung|Viertelband_Neustadt › Die Bebauung]]
-- [[Wohnungsbuch_Zunftgasse_14 II|Wohnungsbuch_Zunftgasse_14]]
-  - [[Wohnungsbuch_Zunftgasse_14 II#1 · Das Gebäude|Wohnungsbuch_Zunftgasse_14 › 1 · Das Gebäude]]

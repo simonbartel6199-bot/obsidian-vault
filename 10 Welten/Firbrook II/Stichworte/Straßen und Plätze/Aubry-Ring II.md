@@ -121,8 +121,6 @@ durch Kanal- und Bahnhofsviertel über die vorhandenen Straßen, über die Ringb
   - [[Haltestellenregister II#Linie 2 · Ulfsring – Hauptplatz – Glenhaven|Haltestellenregister › Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
   - [[Haltestellenregister II#Linie 3 · Aubry-Ring|Haltestellenregister › Linie 3 · Aubry-Ring]]
   - [[Haltestellenregister II#2 · Passbusse|Haltestellenregister › 2 · Passbusse]]
-- [[Hausbuch_Moenchsufer_54 II|Hausbuch_Moenchsufer_54]]
-  - [[Hausbuch_Moenchsufer_54 II#1 · Grundstück|Hausbuch_Moenchsufer_54 › 1 · Grundstück]]
 - [[Oertliches_Netz_Kirchacker II|Oertliches_Netz_Kirchacker]]
   - [[Oertliches_Netz_Kirchacker II#1 · Notation und Zuschnitt|Oertliches_Netz_Kirchacker › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Kirchacker II#2.2 · Am Aubry-Ring|Oertliches_Netz_Kirchacker › 2.2 · Am Aubry-Ring]]

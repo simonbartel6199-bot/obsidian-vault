@@ -169,7 +169,5 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Viertelband_Neustadt II#11 · Wer hier wohnt|Viertelband_Neustadt › 11 · Wer hier wohnt]]
   - [[Viertelband_Neustadt II#Im Advent|Viertelband_Neustadt › Im Advent]]
   - [[Viertelband_Neustadt II#Zur Fischerwiek: Schule und Einkauf|Viertelband_Neustadt › Zur Fischerwiek: Schule und Einkauf]]
-- [[Wohnungsbuch_Zunftgasse_14 II|Wohnungsbuch_Zunftgasse_14]]
-  - [[Wohnungsbuch_Zunftgasse_14 II#2 · Lage im Haus|Wohnungsbuch_Zunftgasse_14 › 2 · Lage im Haus]]
 - [[Zahlenregister II|Zahlenregister]]
   - [[Zahlenregister II#9 · Weihnachten und Advent|Zahlenregister › 9 · Weihnachten und Advent]]

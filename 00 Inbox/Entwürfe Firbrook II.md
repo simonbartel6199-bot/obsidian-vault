@@ -5,41 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 63 offene Punkte in 11 Dateien.**
-
-## Bände/Hausbuch_Moenchsufer_54.md (13)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Erdgeschoss | 135 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 139 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 143 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 147 | offen | **Einrichtung.** *(offen)* |
-| Obergeschoss | 153 | offen | **Einrichtung.** *(offen)* |
-| Obergeschoss | 157 | offen | **Einrichtung.** *(offen)* |
-| Obergeschoss | 161 | offen | **Einrichtung.** *(offen)* |
-| Obergeschoss | 165 | offen | **Einrichtung.** *(offen)* |
-| Obergeschoss | 169 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 175 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 179 | offen | **Einrichtung.** *(offen)* |
-| Schuppen | 185 | offen | **Einrichtung.** *(offen)* |
-| Eigenheit des Hauses | 213 | offen | *(offen)* |
-
-## Bände/Hausbuch_Blandovikastrasse_3.md (11)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Erdgeschoss | 110 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 114 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 118 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 122 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 126 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 132 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 136 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 140 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 144 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 148 | offen | **Einrichtung.** *(offen)* |
-| Eigenheit des Hauses | 168 | offen | *(offen)* |
+**0 Entwürfe, 32 offene Punkte in 8 Dateien.**
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
 
@@ -66,17 +32,6 @@ dokumentart: arbeit
 | XII · Ausstattung | 225 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 226 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
 
-## Bände/Wohnungsbuch_Zunftgasse_14.md (6)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 4 · Räume im Detail | 76 | offen | **Einrichtung.** *(offen)* |
-| 4 · Räume im Detail | 80 | offen | **Einrichtung.** *(offen)* |
-| 4 · Räume im Detail | 84 | offen | **Einrichtung.** *(offen)* |
-| 4 · Räume im Detail | 88 | offen | **Einrichtung.** *(offen)* |
-| 4 · Räume im Detail | 92 | offen | **Einrichtung.** *(offen)* |
-| Eigenheit der Wohnung | 96 | offen | *(offen)* |
-
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -88,15 +43,14 @@ dokumentart: arbeit
 | 3 · Wohnorte | 42 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 46 | offen | *(offen)* |
 
-## Bände/Fuhrparkdokument_Privatfahrzeuge.md (5)
+## Bände/Fuhrparkdokument_Privatfahrzeuge.md (4)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
 | 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
-| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 41 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
-| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 48 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
-| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 105 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 37 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
+| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 44 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 

@@ -6,6 +6,29 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `ba169061` Firbrook II: leere Hausbücher entfernt, Fuhrparkdokument Privatfahrzeuge nur noch für Hauptfiguren
+
+**Personen** (1)
+
+- Wilfred Crowther: Ämter Hochwassermarke von 1927 an der Südwand des Hauses, eingehauen von Wilfred Crowther → Was das bedeutet: Der Steinmetz Wilfred Crowther, dessen Cottage am Uferweg bis zum Fensterbrett im Wasser stand …
+
+**Orte und Bauwerke** (4)
+
+- **entfallen:** Blandovikastraße 3 (adresse)
+- **entfallen:** Fenchelweg 11 (adresse)
+- **entfallen:** Fenchelweg 13 (adresse)
+- **entfallen:** Mönchsufer 54 (adresse)
+
+**Fahrzeuge, Teams und Feste** (7)
+
+- **entfallen:** 208 (Peugeot 208 Hybrid 110 e-DSC6) (fahrzeug)
+- **entfallen:** Audi #87 (Audi RS 3 LMS TCR) (fahrzeug)
+- **entfallen:** BMW #9 (BMW M2 Racing) (fahrzeug)
+- **entfallen:** Bonneville (Triumph Bonneville T120) (fahrzeug)
+- **entfallen:** Corvette #87 (Chevrolet Corvette Z06 GT3.R) (fahrzeug)
+- **entfallen:** RS 5 (Audi RS 5 Limousine e-hybrid quattro) (fahrzeug)
+- **entfallen:** T40 (Triumph Bonneville T40) (fahrzeug)
+
 ## 2026-12-28 · `06448874` Firbrook II: Hausbücher Groppenstraße 14, Blandovikastraße 4 und Kurstraße 5 mit ihren Plänen entfernt
 
 **Fahrzeuge, Teams und Feste** (2)

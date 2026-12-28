@@ -334,20 +334,10 @@
 },
 "name": "Café und Restaurant (Neelville)"
 },
-"F2-A-00001": {
-"art": "adresse",
-"f": {},
-"name": "Mönchsufer 54"
-},
 "F2-A-00002": {
 "art": "adresse",
 "f": {},
 "name": "Zunftgasse 14"
-},
-"F2-A-00003": {
-"art": "adresse",
-"f": {},
-"name": "Blandovikastraße 3"
 },
 "F2-A-00008": {
 "art": "adresse",
@@ -666,16 +656,6 @@
 "art": "adresse",
 "f": {},
 "name": "Feldrainweg 27a"
-},
-"F2-A-00081": {
-"art": "adresse",
-"f": {},
-"name": "Fenchelweg 13"
-},
-"F2-A-00082": {
-"art": "adresse",
-"f": {},
-"name": "Fenchelweg 11"
 },
 "F2-A-00083": {
 "art": "adresse",
@@ -2943,67 +2923,6 @@
 },
 "name": "SW 52 Müllwagen"
 },
-"F2-FZ-00041": {
-"art": "fahrzeug",
-"f": {
-"antrieb": "1,2-l-Dreizylinder mit Mildhybrid, 81 kW (110 PS), Sechsgang-Doppelkupplung, Frontantrieb.",
-"art": "Hybrid-Kleinwagen",
-"ausfuehrung": "Alvao Grün",
-"baujahr": "2026",
-"fahrzeugtyp": "Peugeot 208 Hybrid 110 e-DSC6",
-"privat": "208",
-"stellplatz": "MacPherson-Hof, Carport"
-},
-"name": "208 (Peugeot 208 Hybrid 110 e-DSC6)"
-},
-"F2-FZ-00042": {
-"art": "fahrzeug",
-"f": {
-"antrieb": "luftgekühlter Zweizylinder-Reihenmotor mit 649 cm³, Viergang.",
-"art": "Motorrad im Umbau zum Café-Racer",
-"baujahr": "1968",
-"fahrzeugtyp": "Triumph Bonneville T120",
-"privat": "Bonneville",
-"stellplatz": "MacPherson-Hof, Scheune"
-},
-"name": "Bonneville (Triumph Bonneville T120)"
-},
-"F2-FZ-00043": {
-"art": "fahrzeug",
-"f": {
-"baujahr": "aktuelle Generation",
-"fahrzeugtyp": "Audi RS 3 LMS TCR",
-"privat": "Audi #87",
-"spitzname": "Tomcat",
-"stellplatz": "Werkstatt Griffin, Candlewick",
-"team": "Firglen Racing"
-},
-"name": "Audi #87 (Audi RS 3 LMS TCR)"
-},
-"F2-FZ-00044": {
-"art": "fahrzeug",
-"f": {
-"baujahr": "aktuelle Generation",
-"fahrzeugtyp": "BMW M2 Racing",
-"privat": "BMW #9",
-"spitzname": "Mirage",
-"stellplatz": "Neelville, beim Team",
-"team": "Racing Neelville"
-},
-"name": "BMW #9 (BMW M2 Racing)"
-},
-"F2-FZ-00046": {
-"art": "fahrzeug",
-"f": {
-"antrieb": "2,9-l-V6 mit Biturbo, 375 kW (510 PS) und 600 Nm, dazu ein Elektromotor im Achtgang-tiptronic mit 130 kW (177 PS); Systemleistung 470 kW (639 PS), 825 Nm; quatt",
-"ausfuehrung": "Progressivrot Metallic, Leder Schwarz mit Expressrot.",
-"baujahr": "2026",
-"fahrzeugtyp": "Audi RS 5 Limousine e-hybrid quattro",
-"privat": "RS 5",
-"stellplatz": "Kurstraße 5, Remise"
-},
-"name": "RS 5 (Audi RS 5 Limousine e-hybrid quattro)"
-},
 "F2-FZ-00051": {
 "art": "fahrzeug",
 "f": {
@@ -3013,28 +2932,6 @@
 "stellplatz": "Carport"
 },
 "name": "Defender Land Rover Defender 110 Station Wagon 2.2 TD4"
-},
-"F2-FZ-00054": {
-"art": "fahrzeug",
-"f": {
-"antrieb": "flüssigkeitsgekühlter Einzylinder mit 398 cm³ und vier Ventilen, 22,8 kW (32 PS) bei 7.000/min, 36 Nm bei 5.000/min, Sechsgang, Anti-Hopping-Kupplung, Kette; A2",
-"art": "Motorrad, bestellt, Lieferung Frühjahr 2027",
-"baujahr": "2027",
-"fahrzeugtyp": "Triumph Bonneville T40",
-"privat": "T40",
-"stellplatz": "MacPherson-Hof, Scheune"
-},
-"name": "T40 (Triumph Bonneville T40)"
-},
-"F2-FZ-00055": {
-"art": "fahrzeug",
-"f": {
-"baujahr": "ab 2027",
-"fahrzeugtyp": "Chevrolet Corvette Z06 GT3.R",
-"privat": "Corvette #87",
-"stellplatz": "FBM Racing, Am Sägewerk 13"
-},
-"name": "Corvette #87 (Chevrolet Corvette Z06 GT3.R)"
 },
 "F2-FZ-00056": {
 "art": "fahrzeug",
@@ -5526,7 +5423,7 @@
 "F2-P-00191": {
 "art": "person",
 "f": {
-"rolle": "Hochwassermarke von 1927 an der Südwand des Hauses, eingehauen von Wilfred Crowther",
+"rolle": "Was das bedeutet: Der Steinmetz Wilfred Crowther, dessen Cottage am Uferweg bis zum Fensterbrett im Wasser stand …",
 "zeit": "1927–1927 (Jahreszahlen in den Fundstellen)"
 },
 "name": "Wilfred Crowther"
