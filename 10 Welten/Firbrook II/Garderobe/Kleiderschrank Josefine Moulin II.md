@@ -6,9 +6,9 @@ aliases: []
 tags: [firbrook, kleiderschrank]
 dokumentart: kanon
 ---
-# Kleiderschrank Beste Freundin von Simon Bartel
+# Kleiderschrank Josefine Moulin
 
-**Figur:** die beste Freundin von [[Vollprofil_Simon_Bartel II|Simon Bartel]], Name *(offen)*
+**Figur:** Josefine Moulin, die beste Freundin von [[Vollprofil_Simon_Bartel II|Simon Bartel]]
 
 **Stilbeschreibung & Farbpalette**
 
