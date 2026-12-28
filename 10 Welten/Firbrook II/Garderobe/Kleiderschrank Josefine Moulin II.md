@@ -30,7 +30,7 @@ Die Oberteile übersetzen die Kleider ins Kleine: gesmokt, gerafft oder als Cors
 Vier Bodys mit Bügelcups, Spitze und transparenten Einsätzen brechen mit der hellen Blümchenlinie. Sie werden als Oberteile im Alltag und beim Ausgehen getragen und bringen Schwarz, Rot, Tannengrün und Dunkelviolett in den Schrank.
 
 **Ruhige Basis in Beige und Schwarz**  
-Stoffhose, Mantel und Umhängetasche bleiben uni und in Sandtönen. Feinstrumpfhosen, eckige Sonnenbrille und zwei gerippte Wäschesets in Schwarz sind ebenso schlicht gehalten, die Overknees in Camel setzen dazu einen kräftigeren Braunton.
+Stoffhose, Mantel und Umhängetasche bleiben uni und in Sandtönen. Feinstrumpfhosen, eckige Sonnenbrille und zwei gerippte Wäschesets in Schwarz sind ebenso schlicht gehalten, die Overknees in Camel setzen dazu einen kräftigeren Braunton. Im Winter kommt ein Mantel in Creme dazu, der mit enger Taille und weitem Rock den Schnitt der Kleider aufnimmt und an Kragen, Ärmeln und Saum breit mit braunem Kunstfell besetzt ist.
 
 **Große Kleider zum Ausgehen**  
 Zum Ausgehen wird die Silhouette länger: ein bodenlanges Paillettenkleid in Rot, ein schulterfreies Maxikleid mit blauem Blumenmuster und ein Punktekleid mit Beinschlitz.
@@ -49,7 +49,7 @@ Sechs feine schwarze Tattoos erzählen von Campingbus, Zelt und Sternenhimmel au
 
 | Farbe | Wert | Fundstelle |
 |---|---|---|
-| **CREMEWEISS** | #F3EDDD | *Blumen-Trägerkleid lang, Blumenkleid Off-Shoulder, Sommerkleid Corsage, Blumenkleid Carmen, Blumenkleid Off-Shoulder Puffärmel, Lochstickerei-Minikleid, Blumentop rosa Schleife, Spitzentop asymmetrisch, Blumen-Corsagentop Flügelärmel, Blumentop V-Ausschnitt* |
+| **CREMEWEISS** | #F3EDDD | *Blumen-Trägerkleid lang, Blumenkleid Off-Shoulder, Sommerkleid Corsage, Blumenkleid Carmen, Blumenkleid Off-Shoulder Puffärmel, Lochstickerei-Minikleid, Blumentop rosa Schleife, Spitzentop asymmetrisch, Blumen-Corsagentop Flügelärmel, Blumentop V-Ausschnitt, Wintermantel* |
 | **GOLD** | #D9B468 | *Strass-Halbcreolen, Creole, Blütenstecker, Ohrklemme, Bauchnabelpiercing Herz, Bauchnabelpiercing Blütenanhänger, Schnallen der Umhängetasche, Zierknöpfe der Plateau-Sneaker* |
 | **ZARTROSA** | #EBCDCB | *Blumenkleid Off-Shoulder Stufen, Blumenkleid Off-Shoulder gesmokt, Kleid Spitzenkragen, Off-Shoulder-Corsagenkleid, Blumen-Corsagentop Träger* |
 | **SANDBEIGE** | #D0B899 | *Stoffhose hochtailliert, Mantel, Blumen-Corsagenkleid Puffärmel, Blumentop gesmokt, Umhängetasche, Haarklammer* |
@@ -58,12 +58,12 @@ Sechs feine schwarze Tattoos erzählen von Campingbus, Zelt und Sternenhimmel au
 | **VANILLEGELB** | #F1E3BC | *Blumenkleid V-Ausschnitt, Blumen-Minikleid Puffärmel* |
 | **ROT** | #B3182A | *Pailletten-Abendkleid, Blumenspitzen-Body Rot* |
 | **TANNENGRÜN** | #35504A | *Blumen-Carmen-Top, Blumenspitzen-Body Grün* |
-| **CAMELBRAUN** | #AB6E51 | *Overknees Camel, Strumpfhose Dunkelbraun* |
+| **CAMELBRAUN** | #AB6E51 | *Overknees Camel, Strumpfhose Dunkelbraun, Kunstfell am Wintermantel* |
 | **DUNKELVIOLETT** | #3F3A63 | *Spitzen-Body Blumenstickerei* |
 | **ROSÉGOLD** | #C78C7D | *Plateau-Sneaker Roségold* |
 
 > **Kernpalette**  
-> Basis sind Cremeweiß, Zartrosa und Sandbeige aus Kleidern, Tops, Stoffhose und Mantel. Hellblau und Vanillegelb ergänzen sie als helle Kleiderfarben. Akzente setzen Rot, Tannengrün und Dunkelviolett, sie stammen aus Abendkleid, Carmen-Top und Bodys. Schwarz kommt aus Body, Strumpfhose, Wäsche und Sonnenbrille, Gold aus dem Schmuck, Camelbraun und Roségold vor allem aus den Schuhen.
+> Basis sind Cremeweiß, Zartrosa und Sandbeige aus Kleidern, Tops, Stoffhose und Mantel. Hellblau und Vanillegelb ergänzen sie als helle Kleiderfarben. Akzente setzen Rot, Tannengrün und Dunkelviolett, sie stammen aus Abendkleid, Carmen-Top und Bodys. Schwarz kommt aus Body, Strumpfhose, Wäsche und Sonnenbrille, Gold aus dem Schmuck, Camelbraun und Roségold vor allem aus den Schuhen, Camelbraun dazu aus dem Kunstfell am Wintermantel.
 
 ---
 
@@ -268,6 +268,10 @@ Schwarz, transparent, breiter blickdichter Bund, Feinstrick, kleine Rauten mit P
 **8 · III · d · STRUMPFHOSE DUNKELBRAUN**  
 Dunkelbraun, transparent, uni, breiter blickdichter Bund, glatter Feinstrick.
 
+**8 · III · e · WINTERMANTEL**  
+Creme, einreihig mit fünf großen bezogenen Knöpfen, hochgeschlossen, eng anliegendes Oberteil, ab der Taille in tiefe Falten gelegter, weit schwingender Rock bis übers Knie, warmer, leicht dehnbarer Mantelstoff ohne Futter, seitliche Taschen, breiter brauner Kunstfellbesatz an Kragen, Ärmeln und Saum.  
+Marke: Hearts & Roses (Datenblatt)
+
 ### IV · Ausgehen
 
 **8 · IV · a · PAILLETTEN-ABENDKLEID**  
@@ -291,4 +295,4 @@ Marke: Calvin Klein (Schriftzug auf den Bündchen)
 
 ---
 
-*Grundlage: 54 Bilder in einem Ordner. Ausgewertet: 34 Kleidungsstücke, 2 Paar Schuhe, 9 Accessoires, 6 Frisuren, 6 Tattoos. Creole, Blütenstecker und Ohrklemme stammen aus einem gemeinsamen Bild, die Haarklammer aus der Körperbeschreibung. Duplikate lagen nicht vor. Die Verteilung der Tattoos auf die Arme ist festgelegt, nicht aus den Bildern abgelesen. Nicht mitgezählt: Styling-Beiwerk auf den Fotos, darunter Jeans und weißes Corsagentop bei den Bauchnabelpiercings, Pumps bei der Stoffhose, Fußkettchen bei den Sneakern, Sandalen beim Abendkleid, Schmuck und Kleidung bei den Frisuren sowie weitere, nur angeschnittene Tattoos beim French-Press-Foto.*
+*Grundlage: 54 Bilder in einem Ordner und ein nachgereichtes Bild mit Datenblatt (Wintermantel). Ausgewertet: 35 Kleidungsstücke, 2 Paar Schuhe, 9 Accessoires, 6 Frisuren, 6 Tattoos. Creole, Blütenstecker und Ohrklemme stammen aus einem gemeinsamen Bild, die Haarklammer aus der Körperbeschreibung. Duplikate lagen nicht vor. Die Verteilung der Tattoos auf die Arme ist festgelegt, nicht aus den Bildern abgelesen. Nicht mitgezählt: Styling-Beiwerk auf den Fotos, darunter Jeans und weißes Corsagentop bei den Bauchnabelpiercings, Pumps bei der Stoffhose, Fußkettchen bei den Sneakern, Sandalen beim Abendkleid, Baskenmütze, Strumpfhose und Riemchenpumps beim Wintermantel, Schmuck und Kleidung bei den Frisuren sowie weitere, nur angeschnittene Tattoos beim French-Press-Foto.*
