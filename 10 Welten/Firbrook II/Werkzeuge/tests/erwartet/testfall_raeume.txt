@@ -1,8 +1,10 @@
 ## faktenabgleich
-H · Zeile 10: Raum: „Balkon“ – das Haus hat laut [[Wohnungsbuch_Zunftgasse_14]] keinen (Esme tritt auf den Balkon und schaut auf die Gasse.)
-H · Zeile 18: Raum: „Wintergarten“ – das Haus hat laut [[Hausbuch_Moenchsufer_54]] keinen (Er sitzt im Wintergarten.)
+H · Zeile 10: Raum: „Balkon“ – das Haus hat laut [[Hausbuch_MacPherson_Hof]] keinen (Esme tritt auf den Balkon und schaut auf die Gasse.)
+H · Zeile 18: Raum: „Terrasse“ – das Haus hat laut [[Hausbuch_MacPherson_Hof]] keinen (Simon steht auf der Terrasse.)
+H · Zeile 18: Raum: „Garage“ – das Haus hat laut [[Hausbuch_MacPherson_Hof]] keinen (Dann geht er in die Garage.)
+H · Zeile 18: Raum: „Wintergarten“ – das Haus hat laut [[Hausbuch_MacPherson_Hof]] keinen (Er sitzt im Wintergarten.)
 
-2 Hinweise.
+4 Hinweise.
 ## kapitel_pruefen --abschnitt
 F · Zeile 8: Strang 1: 0 Wörter, mindestens 300
 F · Zeile 10: Strang 1: Ereigniszeile *Öffentlich: … · Vorname: …* unter der Strangüberschrift fehlt

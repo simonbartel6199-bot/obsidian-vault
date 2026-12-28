@@ -5,7 +5,7 @@ beginn: 2026-12-21 14:00
 
 ## Montag, 21. Dezember 2026 · 14:00 Uhr
 
-*Zunftgasse 14 · 14:00 Uhr*
+*MacPherson-Hof · 14:00 Uhr*
 
 Esme tritt auf den Balkon und schaut auf die Gasse. Später holt sie Kartoffeln aus dem Keller. „Wir bräuchten einen Garten“, sagt sie.
 
@@ -13,7 +13,7 @@ Esme tritt auf den Balkon und schaut auf die Gasse. Später holt sie Kartoffeln 
 
 ---
 
-*Mönchsufer 54 · 15:00 Uhr*
+*MacPherson-Hof · 15:00 Uhr*
 
 Simon steht auf der Terrasse. Dann geht er in die Garage. Er sitzt im Wintergarten.
 

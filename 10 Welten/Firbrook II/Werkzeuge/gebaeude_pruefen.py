@@ -5,7 +5,7 @@ und architektonische Richtigkeit prüfen. Läuft nur auf Abruf – wenn ein Geb�
 
 Aufruf:
   python3 gebaeude_pruefen.py                       Liste der prüfbaren Gebäude
-  python3 gebaeude_pruefen.py "Moenchsufer_54"      ein Gebäude mit Plan (Ordner unter Plaene/)
+  python3 gebaeude_pruefen.py "MacPherson_Hof"      ein Gebäude mit Plan (Ordner unter Plaene/)
   python3 gebaeude_pruefen.py "Rathaus"             ein Gebäude ohne Plan: nur Text (Gebäudeführer, Bücher)
   python3 gebaeude_pruefen.py alle [--bericht]      alles; mit --bericht nach „00 Inbox/Gebäudeprüfung <Name>.md“
 
