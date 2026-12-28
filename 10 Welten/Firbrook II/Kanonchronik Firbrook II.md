@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `0400c3dc` Firbrook II: Design des Audi #11
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- Audi #11 (Audi RS 3 LMS TCR): ausfuehrung – → neongelb mit königsblauer Motorhaube, blauem Heck und blauem Streifen über den Schwellern
+
 ## 2026-12-28 · `482c67fc` Firbrook II: Audi #87, Audi #11 und Corvette #87 im Fuhrparkdokument Privatfahrzeuge
 
 **Fahrzeuge, Teams und Feste** (3)
