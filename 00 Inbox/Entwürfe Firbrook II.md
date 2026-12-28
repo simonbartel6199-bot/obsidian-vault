@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 32 offene Punkte in 8 Dateien.**
+**0 Entwürfe, 34 offene Punkte in 8 Dateien.**
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
 
@@ -32,6 +32,17 @@ dokumentart: arbeit
 | XII · Ausstattung | 225 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 226 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
 
+## Bände/Fuhrparkdokument_Privatfahrzeuge.md (6)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
+| 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
+| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 37 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
+| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 44 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
+| Audi #11 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick | 68 | offen | - **Team und Fahrerin:** Firglen Racing, Cariad Leone, Startnummer 11; Design *(offen)*. |
+| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 76 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -42,15 +53,6 @@ dokumentart: arbeit
 | 3 · Wohnorte | 40 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
 | 3 · Wohnorte | 42 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 46 | offen | *(offen)* |
-
-## Bände/Fuhrparkdokument_Privatfahrzeuge.md (4)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
-| 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
-| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 37 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
-| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 44 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 

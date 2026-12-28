@@ -2923,6 +2923,18 @@
 },
 "name": "SW 52 Müllwagen"
 },
+"F2-FZ-00043": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "aktuelle Generation",
+"fahrzeugtyp": "Audi RS 3 LMS TCR",
+"privat": "Audi #87",
+"spitzname": "Tomcat",
+"stellplatz": "Werkstatt Griffin, Candlewick",
+"team": "Firglen Racing"
+},
+"name": "Audi #87 (Audi RS 3 LMS TCR)"
+},
 "F2-FZ-00051": {
 "art": "fahrzeug",
 "f": {
@@ -2932,6 +2944,16 @@
 "stellplatz": "Carport"
 },
 "name": "Defender Land Rover Defender 110 Station Wagon 2.2 TD4"
+},
+"F2-FZ-00055": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "ab 2027",
+"fahrzeugtyp": "Chevrolet Corvette Z06 GT3.R",
+"privat": "Corvette #87",
+"stellplatz": "FBM Racing, Am Sägewerk 13"
+},
+"name": "Corvette #87 (Chevrolet Corvette Z06 GT3.R)"
 },
 "F2-FZ-00056": {
 "art": "fahrzeug",
@@ -2957,6 +2979,17 @@
 "stellplatz": "Stellplatz *(offen)*"
 },
 "name": "Land Cruiser (Toyota Land Cruiser, Baureihe 250)"
+},
+"F2-FZ-00058": {
+"art": "fahrzeug",
+"f": {
+"baujahr": "aktuelle Generation",
+"fahrzeugtyp": "Audi RS 3 LMS TCR",
+"privat": "Audi #11",
+"stellplatz": "Werkstatt Griffin, Candlewick",
+"team": "Firglen Racing"
+},
+"name": "Audi #11 (Audi RS 3 LMS TCR)"
 },
 "F2-G-00004": {
 "art": "dorf",

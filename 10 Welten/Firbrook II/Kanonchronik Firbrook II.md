@@ -6,6 +6,14 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `482c67fc` Firbrook II: Audi #87, Audi #11 und Corvette #87 im Fuhrparkdokument Privatfahrzeuge
+
+**Fahrzeuge, Teams und Feste** (3)
+
+- **neu:** Audi #11 (Audi RS 3 LMS TCR) (fahrzeug) – Typ Audi RS 3 LMS TCR
+- **neu:** Audi #87 (Audi RS 3 LMS TCR) (fahrzeug) – Typ Audi RS 3 LMS TCR
+- **neu:** Corvette #87 (Chevrolet Corvette Z06 GT3.R) (fahrzeug) – Typ Chevrolet Corvette Z06 GT3.R
+
 ## 2026-12-28 · `ba169061` Firbrook II: leere Hausbücher entfernt, Fuhrparkdokument Privatfahrzeuge nur noch für Hauptfiguren
 
 **Personen** (1)
