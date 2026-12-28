@@ -32,3 +32,6 @@ die alte Gasse durch die Altwiek vom Steinarplatz nach Westen, zwischen den Netz
   - [[Viertelband_Fischerwiek II#Was vom früheren Gewerbe bleibt|Viertelband_Fischerwiek › Was vom früheren Gewerbe bleibt]]
 - [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]
+- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#VI · Rolle im Gefüge|Kurzprofile_Umfeld_Simon_Bartel › VI · Rolle im Gefüge]]

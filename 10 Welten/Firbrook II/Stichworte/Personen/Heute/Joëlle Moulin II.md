@@ -8,6 +8,7 @@ alter: 44
 viertel: ["[[Unterstadt II|Unterstadt]]"]
 organisation: []
 rolle: "Saunameisterin im Hallenbad; Steinhäuser"
+geburtstag: 1982-04-30
 ort: ["Haselweg 12"]
 ort_art: "Wohnung"
 wohnort: ["Haselweg 12"]

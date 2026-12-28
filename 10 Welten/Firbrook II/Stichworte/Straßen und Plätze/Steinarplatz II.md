@@ -43,6 +43,8 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Gebaeudefuehrer II#ST-28 · Kirche · C|Gebaeudefuehrer › ST-28 · Kirche · C]]
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 3 · Aubry-Ring|Haltestellenregister › Linie 3 · Aubry-Ring]]
+- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
   - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
 - [[Terminkalender II|Terminkalender]]

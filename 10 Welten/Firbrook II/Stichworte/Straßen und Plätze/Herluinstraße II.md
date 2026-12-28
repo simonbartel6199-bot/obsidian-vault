@@ -44,6 +44,8 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
   - [[Gebaeudefuehrer II#ST-71 · Naturkundemuseum · A|Gebaeudefuehrer › ST-71 · Naturkundemuseum · A]]
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#2 · Passbusse|Haltestellenregister › 2 · Passbusse]]
+- [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
+  - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Gartenfeld II|Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld II#1 · Notation und Zuschnitt|Oertliches_Netz_Gartenfeld › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Gartenfeld II#2.2 · Herluinstraße und Bahnhofsviertel|Oertliches_Netz_Gartenfeld › 2.2 · Herluinstraße und Bahnhofsviertel]]

@@ -38,6 +38,8 @@ Baujahre 1909–1911 · Volksbad mit Fassade aus grauem Kalkstein wie in der Unt
   - [[Gebaeudefuehrer II#ST-36 · Hallenbad · B|Gebaeudefuehrer › ST-36 · Hallenbad · B]]
 - [[Buch_der_kleinen_Vereine II|Buch_der_kleinen_Vereine]]
   - [[Buch_der_kleinen_Vereine II#TV Firbrook 1848|Buch_der_kleinen_Vereine › TV Firbrook 1848]]
+- [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
+  - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
 - [[Stadtbuch II|Stadtbuch]]
   - [[Stadtbuch II#Sport und Freizeit|Stadtbuch › Sport und Freizeit]]
 - [[Themenband_Vereine_und_Sport II|Themenband_Vereine_und_Sport]]

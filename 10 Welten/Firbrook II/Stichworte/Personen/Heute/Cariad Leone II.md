@@ -8,6 +8,7 @@ alter: 22
 viertel: ["[[Candlewick II|Candlewick]]"]
 organisation: []
 rolle: "Physiotherapeutin in der Kuranlage; Hang; 11; Fahrer; Fahrerin, Startnummer 11"
+geburtstag: 2004-02-25
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 team: ["Firglen Racing"]

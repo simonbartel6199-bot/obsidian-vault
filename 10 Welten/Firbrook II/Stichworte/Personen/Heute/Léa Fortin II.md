@@ -8,6 +8,7 @@ alter: 23
 viertel: ["[[Neustadt II|Neustadt]]"]
 organisation: []
 rolle: "Boutique Élodie; Untertorstraße und Salzstraße"
+geburtstag: 2003-10-16
 ort: ["[[Neustadt II|Neustadt]]"]
 ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt", "Vollprofil_Josefine_Moulin"]

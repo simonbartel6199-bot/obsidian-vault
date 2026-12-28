@@ -48,6 +48,8 @@ Im Osten der Arenapark mit Arena, Hallenbad und Freibad.
   - [[Gebaeudefuehrer II#ST-36 · Hallenbad · B|Gebaeudefuehrer › ST-36 · Hallenbad · B]]
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 3 · Aubry-Ring|Haltestellenregister › Linie 3 · Aubry-Ring]]
+- [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
+  - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
 - [[Oertliches_Netz_Unterstadt II|Oertliches_Netz_Unterstadt]]
   - [[Oertliches_Netz_Unterstadt II#1 · Notation und Zuschnitt|Oertliches_Netz_Unterstadt › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Unterstadt II#2.6 · Arena und Arenapark|Oertliches_Netz_Unterstadt › 2.6 · Arena und Arenapark]]

@@ -48,6 +48,8 @@ Um die alte Kirche die Altwiek mit den Fischerhäusern ab um 1600.
   - [[Gebaeudefuehrer II#ST-26 · Wohngebiet Fischerwiek · E|Gebaeudefuehrer › ST-26 · Wohngebiet Fischerwiek · E]]
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 3 · Aubry-Ring|Haltestellenregister › Linie 3 · Aubry-Ring]]
+- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#I · Steckbrief|Kurzprofile_Umfeld_Simon_Bartel › I · Steckbrief]]
 - [[Oertliches_Netz_Fischerwiek II|Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek II#1 · Notation und Zuschnitt|Oertliches_Netz_Fischerwiek › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Fischerwiek II#2.1 · Altwiek|Oertliches_Netz_Fischerwiek › 2.1 · Altwiek]]

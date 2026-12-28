@@ -8,6 +8,7 @@ alter: 26
 viertel: ["[[Fischerwiek II|Fischerwiek]]"]
 organisation: ["[[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]]"]
 rolle: "Lehrerin an der Grundschule Fischerwiek; Altwiek"
+geburtstag: 2000-11-11
 ort: ["[[Fischerwiek II|Fischerwiek]]"]
 ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Fischerwiek", "Vollprofil_Simon_Bartel"]
@@ -29,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mit ihr kann er über Glauben reden, ohne dass es feierlich wird
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Caitlin Hayes II|Caitlin Hayes]] · [[Simon Bartel II|Simon Bartel]] · [[Netzgasse II|Netzgasse]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Caitlin Hayes II|Caitlin Hayes]] · [[Simon Bartel II|Simon Bartel]] · [[Netzgasse II|Netzgasse]] · [[Luciafest in der Fischerwiek II|Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

@@ -40,6 +40,8 @@ Baujahre 1626–1630, Schalterhalle 1907 · flämische Renaissance, roter Backst
 ## Fundstellen
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]
   - [[Gebaeudefuehrer II#ST-68 · Sparkasse · B|Gebaeudefuehrer › ST-68 · Sparkasse · B]]
+- [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
+  - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
 - [[Organisationsband_Stadtverwaltung II|Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung II#1 · Überblick, Träger und Finanzierung|Organisationsband_Stadtverwaltung › 1 · Überblick, Träger und Finanzierung]]
 - [[Themenband_Wirtschaft_und_Handel II|Themenband_Wirtschaft_und_Handel]]

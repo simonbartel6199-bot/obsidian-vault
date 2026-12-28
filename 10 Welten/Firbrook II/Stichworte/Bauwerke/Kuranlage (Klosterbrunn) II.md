@@ -40,6 +40,8 @@ Baujahre 1834 (Badehaus), 1892–1895 (Trinkhalle mit Wandelhalle), 1895 (Brunne
 ## Fundstellen
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]
   - [[Gebaeudefuehrer II#ST-59 · Kuranlage · A|Gebaeudefuehrer › ST-59 · Kuranlage · A]]
+- [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
+  - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Organisationsband_Stadtverwaltung II|Organisationsband_Stadtverwaltung]]
   - [[Organisationsband_Stadtverwaltung II#11 · Kultur und Traditionen|Organisationsband_Stadtverwaltung › 11 · Kultur und Traditionen]]
 - [[Stadtbuch II|Stadtbuch]]

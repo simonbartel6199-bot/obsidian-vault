@@ -8,6 +8,7 @@ alter: 30
 viertel: ["[[Candlewick II|Candlewick]]"]
 organisation: []
 rolle: "Fahrzeugingenieur; Main Street; Renningenieur #87; Renningenieur der Startnummer 87"
+geburtstag: 1996-05-26
 ort: ["[[Candlewick II|Candlewick]]"]
 ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Candlewick", "Vereinsbuch_Motorsport"]

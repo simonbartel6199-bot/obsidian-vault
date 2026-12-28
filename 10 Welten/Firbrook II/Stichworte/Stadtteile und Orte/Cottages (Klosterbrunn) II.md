@@ -53,6 +53,8 @@ Dahinter die Cottages bis an den Stadtrand mit Wiesen und Wäldchen.
 - [[Gesellschaftsstruktur II|Gesellschaftsstruktur]]
   - [[Gesellschaftsstruktur II#Die Teilgebiete im Vergleich|Gesellschaftsstruktur › Die Teilgebiete im Vergleich]]
   - [[Gesellschaftsstruktur II#Was Wohnen kostet|Gesellschaftsstruktur › Was Wohnen kostet]]
+- [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
+  - [[Kurzprofile_Umfeld_Josefine_Moulin II#V · Herkunft und Familie|Kurzprofile_Umfeld_Josefine_Moulin › V · Herkunft und Familie]]
 - [[Oertliches_Netz_Klosterbrunn II|Oertliches_Netz_Klosterbrunn]]
   - [[Oertliches_Netz_Klosterbrunn II#1 · Notation und Zuschnitt|Oertliches_Netz_Klosterbrunn › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Klosterbrunn II#2.3 · Cottages|Oertliches_Netz_Klosterbrunn › 2.3 · Cottages]]

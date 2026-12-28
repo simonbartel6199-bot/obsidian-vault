@@ -8,6 +8,7 @@ alter: 25
 viertel: ["[[Gartenfeld II|Gartenfeld]]"]
 organisation: []
 rolle: "Tätowiererin; Herluinstraße und Bahnhofsviertel"
+geburtstag: 2001-04-18
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Viertel"
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Gartenfeld", "Vollprofil_Josefine_Moulin"]
