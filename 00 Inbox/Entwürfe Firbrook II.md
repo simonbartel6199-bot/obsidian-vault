@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 31 offene Punkte in 8 Dateien.**
+**0 Entwürfe, 32 offene Punkte in 9 Dateien.**
 
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
 
@@ -77,4 +77,10 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Simon Bartel | 23 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
+
+## Garderobe/Kleiderschrank Notärztin.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Kleiderschrank Notärztin | 11 | offen | **Figur:** die Notärztin, Name *(offen)* |
 
