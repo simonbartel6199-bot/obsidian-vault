@@ -502,7 +502,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Bunte Reihe | Nele Vasseur (35), Erzieherin in der Kita der Freien evangelischen Gemeinde |
 | Bunte Reihe | Lenny Gerlach (31), Elektriker bei den Stadtwerken |
 | Bunte Reihe | Cailean Iwanow (28), Erzieher in der Kita der Freien evangelischen Gemeinde |
-| Bunte Reihe | Élodie Thibodeau (28), Boutique Élodie, wohnt in der Groppenstraße 14 ([[Hausbuch_Groppenstrasse_14 II\|Hausbuch Groppenstraße 14]]) |
+| Bunte Reihe | Élodie Thibodeau (28), Boutique Élodie, wohnt in der Groppenstraße 14 |
 | Bunte Reihe | Kalle Weir (24), Radwerkstatt Weir |
 | Bunte Reihe | Ylvie Delmas (12), Schülerin an der MacCorquodale-Realschule |
 | Bunte Reihe | Vanessa Bartel (46), Straßenbahnfahrerin |

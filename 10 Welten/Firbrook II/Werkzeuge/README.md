@@ -130,7 +130,7 @@ neu veröffentlichen und die neue Version in `artifact.json` eintragen.
 
 Prüft Grundrisse und Beschreibungen von Gebäuden und Räumen auf Plausibilität und architektonische Richtigkeit.
 Läuft nur auf Abruf (wenn ein Gebäude gebaut wird oder Simon es will), nicht in der Action; ändert nichts.
-`python3 gebaeude_pruefen.py` listet die Gebäude mit Plan; `… "Groppenstrasse_14"` prüft eines (Ordner unter `Plaene/`),
+`python3 gebaeude_pruefen.py` listet die Gebäude mit Plan; `… "Moenchsufer_54"` prüft eines (Ordner unter `Plaene/`),
 `… "Rathaus"` ein Bauwerk ohne Plan nur im Text, `… alle --bericht` alles mit Bericht `00 Inbox/Gebäudeprüfung <Name>.md`.
 Teil A Grundriss: Türen (Zielraum an der Wand, Außentür an der Außenwand, Aufschläge), Fenster (Außenwand, nicht von
 hohen Möbeln verstellt), Treppen (an einer Wand, Gegenstück im Geschoss darüber, Steigungsverhältnis), Möbel (über
