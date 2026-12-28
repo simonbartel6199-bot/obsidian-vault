@@ -34,7 +34,7 @@ Gutgläubig und den Jedi gegenüber verbittert.
 Begabte Mechanikerin.
 
 ## Hintergrund
-Ahsoka landet nach ihrem Austritt aus dem Orden mit einem kaputten Speeder in ihrer Werkstatt. Trace kippt eine Ladung Spice der Pykes ins All und wird mit den beiden anderen gefangen.
+Ahsoka landet nach ihrem Austritt aus dem Orden mit einem kaputten Speeder in ihrer Werkstatt. Trace kippt eine Ladung Gewürz der Pykes ins All und wird mit den beiden anderen gefangen.
 
 ## Beziehungen
 - [[Rafa Martez]]: ältere Schwester

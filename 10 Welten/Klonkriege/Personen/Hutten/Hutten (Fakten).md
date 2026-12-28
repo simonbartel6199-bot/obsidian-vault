@@ -25,7 +25,7 @@ Schneckenartige Spezies, deren Clans große Teile der Unterwelt beherrschen. Die
 
 ## Wie sie leben
 - Die Gesellschaft besteht aus Familienclans, den Kajidics. Die mächtigsten sitzen im Großen Rat.
-- Sie leben von Schmuggel, Spice, Sklaverei, Kopfgeldern und der Kontrolle über Hyperraumrouten.
+- Sie leben von Schmuggel, Gewürz, Sklaverei, Kopfgeldern und der Kontrolle über Hyperraumrouten.
 - Macht sichern sie durch Angst und Einschüchterung. Die Arbeit und das Kämpfen überlassen sie anderen.
 - Kinder verbringen ihre ersten 50 Jahre im Brutbeutel der Eltern.
 - Sie sprechen Huttisch.

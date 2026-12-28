@@ -13,7 +13,7 @@ tags:
 ---
 # Twilight
 
-Klappriger [[G9 Rigger]], den Anakin Skywalker immer wieder repariert und umbaut. Vorher schmuggelte Ziro der Hutt damit Spice.
+Klappriger [[G9 Rigger]], den Anakin Skywalker immer wieder repariert und umbaut. Vorher schmuggelte Ziro der Hutt damit Gewürz.
 
 | Merkmal | Angabe |
 |---|---|

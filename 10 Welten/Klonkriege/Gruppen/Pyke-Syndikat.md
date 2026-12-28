@@ -11,18 +11,18 @@ tags:
 ---
 # Pyke-Syndikat
 
-Kontrolliert fast die gesamte Herstellung von rohem Spice.
+Kontrolliert fast die gesamte Herstellung von rohem Gewürz.
 
 | Merkmal | Angabe |
 |---|---|
-| Art | Spice-Kartell |
+| Art | Gewürzkartell |
 | Führung | Lom Pyke, dann Marg Krim |
 | Sitz | Oba Diah |
 | Seite im Krieg | [[Schattenkollektiv]] |
 
 ## In den Klonkriegen
 - Schließt sich im Krieg Mauls Schattenkollektiv an.
-- **19 VSY:** Nimmt Ahsoka Tano und die Martez-Schwestern gefangen, weil ihnen eine Ladung Spice fehlt.
+- **19 VSY:** Nimmt Ahsoka Tano und die Martez-Schwestern gefangen, weil ihnen eine Ladung Gewürz fehlt.
 - **19 VSY:** Lom Pyke verrät den Jedi die Wahrheit über den Tod von Sifo-Dyas und wird von Count Dooku getötet.
 
 ## Quellen

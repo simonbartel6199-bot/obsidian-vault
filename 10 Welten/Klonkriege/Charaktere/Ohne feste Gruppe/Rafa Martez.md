@@ -33,7 +33,7 @@ Geschäftstüchtig und trickreich, sorgt aber für ihre Schwester.
 Verhandelt geschickt und repariert gut. Kann schießen und sich auch ohne Waffe wehren.
 
 ## Hintergrund
-Verlor ihre Eltern bei der Jagd auf den entflohenen [[Ziro]]. Lässt sich auf eine Lieferung Spice für die Pykes ein und gerät mit Trace und Ahsoka in Gefangenschaft.
+Verlor ihre Eltern bei der Jagd auf den entflohenen [[Ziro]]. Lässt sich auf eine Lieferung Gewürz für die Pykes ein und gerät mit Trace und Ahsoka in Gefangenschaft.
 
 ## Beziehungen
 - [[Trace Martez]]: jüngere Schwester

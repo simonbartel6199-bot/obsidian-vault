@@ -331,6 +331,7 @@
 "KK-H|Orto Plutonia|Gefecht auf Orto Plutonia (21 VSY)|Die Talz wehren sich gegen Droiden, Klone und Pantoraner. Danach erkennt Pantora": "KK-H-00060",
 "KK-H|Pantora|Blockade von Pantora (21 VSY)|Die Handelsföderation blockiert den Mond, um ihn zu den Separatisten zu zwingen.": "KK-H-00061",
 "KK-H|Pyke-Syndikat|19 VSY|Lom Pyke verrät den Jedi die Wahrheit über den Tod von Sifo-Dyas und wird von Co": "KK-H-00131",
+"KK-H|Pyke-Syndikat|19 VSY|Nimmt Ahsoka Tano und die Martez-Schwestern gefangen, weil ihnen eine Ladung Gew": "KK-H-00153",
 "KK-H|Pyke-Syndikat|19 VSY|Nimmt Ahsoka Tano und die Martez-Schwestern gefangen, weil ihnen eine Ladung Spi": "KK-H-00130",
 "KK-H|Raxus Secundus|21 VSY|Die Flotte der Separatisten riegelt den Planeten ab. Padmé Amidala und Ahsoka Ta": "KK-H-00149",
 "KK-H|Republik und Senat|Ende (19 VSY)|Unter Beifall vieler Senatoren wird aus der Republik das Imperium.": "KK-H-00025",
@@ -502,14 +503,14 @@
 "KK-O|Zygerrianer": "KK-O-00115",
 "KK-O|Zygerrianisches Sklavenimperium": "KK-O-00027"
 },
-"stand": "2026-12-27",
+"stand": "2026-12-28",
 "zaehler": {
 "KK-B": 10,
 "KK-C": 71,
 "KK-E": 37,
 "KK-FZ": 58,
 "KK-G": 58,
-"KK-H": 152,
+"KK-H": 153,
 "KK-O": 115
 }
 }
