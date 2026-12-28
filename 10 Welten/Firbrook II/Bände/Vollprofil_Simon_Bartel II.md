@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** das Vollprofil von Simon Bartel in fünfzehn Kapiteln: wer er ist, wie er lebt, arbeitet, liebt und spricht.
 
-**Es regelt nicht:** seine Aufgabe in der Wehr im Einzelnen ([[Organisationsband_Feuerwehr II|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]), das Rennteam ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Kirchacker II|Viertelband Kirchacker]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Kirchacker II|Örtliches Netz Kirchacker]]).
+**Es regelt nicht:** die Garderobe im Einzelnen ([[Kleiderschrank Simon Bartel II|Kleiderschrank]]), seine Aufgabe in der Wehr im Einzelnen ([[Organisationsband_Feuerwehr II|Organisationsband Feuerwehr]], [[Personenband_Feuerwehr II|Personenband Feuerwehr]]), das Rennteam ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]), die Fahrzeuge im Einzelnen ([[Fuhrparkdokument_Privatfahrzeuge II|Fuhrparkdokument Privatfahrzeuge]]), das Viertel ([[Viertelband_Kirchacker II|Viertelband Kirchacker]]) und die Verbindungen der Bewohner untereinander ([[Oertliches_Netz_Kirchacker II|Örtliches Netz Kirchacker]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(offen)* für Ungeklärtes.
 
@@ -46,9 +46,9 @@ dokumentart: kanon
 
 **Haut.** Leicht gebräunt, trotzdem hell *(veränderlich: Bräune)*, porig, kleine Muttermale überall verteilt, keins so auffällig, dass man es direkt erkennen würde. Über dem rechten Auge hat er eine Narbe aus der Kindheit.
 
-**Tätowierungen.** Der ganze rechte Arm ist von der Schulter bis zum Handgelenk ein Sleeve: ein rot-weiß gestreifter Leuchtturm vor roter Sonnenscheibe, darunter eine Steilküste mit Haus, Brandung, Möwen und Strandgras, realistisch schattiert in Schwarz-Grau, mit Aquarellflächen in Rot und Blau und feinen geometrischen Linien. Innen am linken Unterarm steht in feinen schwarzen Linien ein Campingbus mit Aufstelldach unter Mondsichel und Sternen, daneben eine Tanne.
+**Tätowierungen** ([[Kleiderschrank Simon Bartel II#7 · Tattoos|Kleiderschrank, Kap. 7]])**.** Der ganze rechte Arm ist von der Schulter bis zum Handgelenk ein Sleeve: ein rot-weiß gestreifter Leuchtturm vor roter Sonnenscheibe, darunter eine Steilküste mit Haus, Brandung, Möwen und Strandgras, realistisch schattiert in Schwarz-Grau, mit Aquarellflächen in Rot und Blau und feinen geometrischen Linien. Innen am linken Unterarm steht in feinen schwarzen Linien ein Campingbus mit Aufstelldach unter Mondsichel und Sternen, daneben eine Tanne.
 
-**Stil.** Schwarzer Band-Merch, kantiges Leder und Küstenmotive, und einmal im Jahr eine Wand aus Strick. Die Bandshirts und Hoodies sind fast alle schwarz, mit großen Prints in Gold, Giftgrün und Blutrot. Lederjacken, Jeans und Hemden geben ihnen einen ruhigen Rahmen, dazu trägt er im Alltag komplett schwarze Laufschuhe. In der Weihnachtszeit kommen die Ugly Christmas Sweater heraus, mit Wortwitz, LED-Lichtern und Metal-Anspielungen.
+**Stil** ([[Kleiderschrank Simon Bartel II#2 · Stilbeschreibung|Kleiderschrank, Kap. 2]])**.** Schwarzer Band-Merch, kantiges Leder und Küstenmotive, und einmal im Jahr eine Wand aus Strick. Die Bandshirts und Hoodies sind fast alle schwarz, mit großen Prints in Gold, Giftgrün und Blutrot. Lederjacken, Jeans und Hemden geben ihnen einen ruhigen Rahmen, dazu trägt er im Alltag komplett schwarze Laufschuhe. In der Weihnachtszeit kommen die Ugly Christmas Sweater heraus, mit Wortwitz, LED-Lichtern und Metal-Anspielungen.
 
 **Was man immer an ihm sieht:**
 - ein schwarzes Bandshirt oder einen schwarzen Bandhoodie *(außer in der Weihnachtszeit)*
