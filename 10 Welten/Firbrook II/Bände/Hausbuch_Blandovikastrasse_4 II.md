@@ -100,41 +100,23 @@ dokumentart: kanon
 
 **Diele, 4,4 m².** Hinter der rosa Haustür ein kleiner Raum, 2,0 × 2,2 m, mit breiten Holzdielen und cremeweißen Wänden.
 
-**Einrichtung.** *(offen)*
-
 **Wohnzimmer, 35,0 m².** Der größte Raum, 5,0 × 7,0 m, mit Fenstern zur Veranda, zum Garten und zum Westgiebel, breiten Holzdielen und cremeweißen Wänden.
-
-**Einrichtung.** *(offen)*
 
 **Küche, 16,8 m².** Die Küche liegt nach Osten und Süden zum Garten, 3,5 × 4,8 m, mit zwei Fenstern nach Osten, einem nach Süden und der Hintertür in den Garten; der Boden ist aus Holzdielen.
 
-**Einrichtung.** *(offen)*
-
 **Hauswirtschaftsraum, 3,3 m².** Eine schmale Kammer neben der Diele, 1,5 × 2,2 m, mit einem kleinen Fenster zur Veranda.
-
-**Einrichtung.** *(offen)*
 
 ### Dachgeschoss
 
 **Flur, 14,0 m².** Die Treppe aus dem Wohnzimmer kommt unter der vorderen Gaube an; durch beide Gauben fällt Licht in den langen Flur, nach Norden auf die Straße, nach Süden über den Garten. Am Treppenloch läuft ein weißes Geländer entlang. Sonst bleibt der Flur leer.
 
-**Einrichtung.** *(offen)*
-
 **Schlafzimmer, 14,4 m².** Unter der Schräge, 3,0 × 4,8 m, mit einem Fenster im Westgiebel und einem Dachfenster nach Süden. Die Dielen sind weiß geölt.
-
-**Einrichtung.** *(offen)*
 
 **Ankleide, 6,6 m².** Man erreicht sie durch das Schlafzimmer; ein kleines Fenster im Westgiebel.
 
-**Einrichtung.** *(offen)*
-
 **Gästezimmer, 12,2 m².** Nach Osten, mit einem Fenster über den Garten.
 
-**Einrichtung.** *(offen)*
-
 **Bad, 12,2 m².** Nach Osten und Süden, unter der Schräge. Es ist ganz **rosa Retro**: rosa Fliesen wie aus den Fünfzigerjahren bis auf halbe Höhe, darüber weiße Wände, Armaturen aus **Messing**. Unter der Schräge zum Garten steht die freistehende **Wanne auf Löwenfüßen**, an der Wand zum Gästezimmer der rosa **Waschtisch** mit einem runden Spiegel, und unter dem Ostfenster das **WC**.
-
-**Einrichtung.** *(offen)*
 
 ## 5 · Terrasse und Garten
 

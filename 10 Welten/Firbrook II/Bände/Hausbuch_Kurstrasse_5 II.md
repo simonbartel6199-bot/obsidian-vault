@@ -526,31 +526,21 @@ Unten empfängt das Haus noch wie 1908: Marmor, Stuck, Eiche, Messing und Krista
 
 **Treppenauge und Decke.** Um das Treppenauge läuft dieselbe **Brüstung** mit gedrechselten Docken wie auf der Galerie. Darüber sitzt in der Decke der **Deckenspiegel** aus Stuck mit Akanthusranken und einer vergoldeten Rosette; von ihm hängt an der langen Kette der große **Kronleuchter** durch drei Geschosse hinab.
 
-**Einrichtung.** *(offen)*
-
 **Westkammer, 26,0 m².** Zwei Gauben nach Westen in den Garten. Türen nach Osten in den Flur (0,90 m) und nach Süden in die Ankleide (0,90 m).
 
 **Boden und Wände.** **Eichenparkett** im Fischgrät, darauf ein runder **Teppich** in Creme mit schwarzer Bordüre. Wo keine Schränke stehen, sind die Wände mit **Seide in Creme** bespannt, gerahmt von schwarz lackierten Leisten mit vergoldeten Profilen. Die Decke trägt einen Stuckrahmen mit Blütenranken und eine vergoldete Rosette.
-
-**Einrichtung.** *(offen)*
 
 **Ostkammer, 26,0 m².** Eine Gaube nach Osten und das Fenster im geschweiften Giebel des Risalits. Die Tür geht nach Westen in den Flur (0,90 m).
 
 **Boden und Wände.** **Eichenparkett** im Fischgrät, hell geölt. Die Wände sind in **Elfenbein** gehalten, in Felder mit Stuckrahmen geteilt. Die Decke trägt einen Stuckrahmen mit Blütenranken und eine Rosette.
 
-**Einrichtung.** *(offen)*
-
 **Wohnzimmer Dáire, 37,4 m².** Eine Gaube nach Süden, Licht auch durch den Durchgang aus dem Turmzimmer. Türen nach Norden in den Flur (Flügeltür, 1,40 m) und nach Westen ins Bad (1,00 m); in der Südostecke führt ein offener Durchgang, 1,10 m breit, ins Turmzimmer.
 
 **Boden und Wände.** **Eichenparkett** im Fischgrät, darauf ein großer **Teppich** in Creme und Schwarz mit Ranken in Gold und Türkis. Die Wände sind mit einer **Stofftapete in Creme** mit goldenen Ranken bespannt, gerahmt von weißen Leisten. Die Decke trägt einen breiten Stuckrahmen mit Blütengirlanden und eine vergoldete Rosette.
 
-**Einrichtung.** *(offen)*
-
 **Turmzimmer: Schlafzimmer Dáire, 23,8 m².** Rund, 5,50 m im Durchmesser, mit fünf Fenstern von Nordost bis Südwest. Vom Wohnzimmer führt ein offener Durchgang herein (1,10 m).
 
 **Boden und Wände.** **Eichenparkett**, im Rund als Stern verlegt, darauf ein runder **Teppich** in Creme und Gold und vor dem Bett ein weiches **Schaffell**. Die Wände folgen dem Rund, mit **Seide in Schilfgrün** bespannt und von weißen Leisten gerahmt. Die Decke steigt in der Mitte zu einer flachen Kuppel aus Stuck mit vergoldeten Rippen auf; zwischen den Rippen ist sie **nachtblau** gemalt, mit kleinen **Sternen aus Blattgold**. In ihr sitzt die **Luke** zum Belvedere.
-
-**Einrichtung.** *(offen)*
 
 **Bad Dáire, 19,0 m².** Eine Gaube nach Süden. Türen nach Norden in den Flur (1,00 m), nach Osten ins Wohnzimmer (1,00 m) und nach Westen in die Ankleide (0,90 m).
 
@@ -562,15 +552,11 @@ Unten empfängt das Haus noch wie 1908: Marmor, Stuck, Eiche, Messing und Krista
 
 **Dusche.** An der Ostwand, gleich südlich der Flurtür, steht die **Dusche** hinter Glas mit Rahmen aus Messing, 1,30 × 0,90 m, mit einer großen Kopfbrause; ihr Boden hat dasselbe Mosaik.
 
-**Einrichtung.** *(offen)*
-
 **Ankleide Dáire, 19,6 m².** Eine Gaube nach Süden; nach Westen führt eine Gaube als Tür auf den **Balkon** über dem Bow-Window. Türen nach Norden in die Westkammer (0,90 m) und nach Osten ins Bad (0,90 m).
 
 **Boden und Wände.** **Eichenparkett** im Fischgrät, darauf ein **Teppich** in Creme und Hellblau. Wo keine Schränke stehen, sind die Wände mit **Seide in Hellblau** bespannt und von cremeweißen Leisten mit vergoldeten Profilen gerahmt. Die Decke trägt einen Stuckrahmen mit Blütenranken und eine vergoldete Rosette.
 
 **Balkon.** Draußen auf dem Dach des Bow-Windows liegt der Balkon mit seiner Balustrade und den Vasen. Darauf stehen zwei **Stühle aus Schmiedeeisen** und ein kleiner Tisch, auf dem im Sommer morgens ihr Kaffee steht.
-
-**Einrichtung.** *(offen)*
 
 ### Souterrain
 
