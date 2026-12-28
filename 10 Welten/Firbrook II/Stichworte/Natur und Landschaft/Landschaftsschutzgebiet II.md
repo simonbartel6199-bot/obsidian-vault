@@ -26,7 +26,5 @@ Es umfasst ca. 130 km², alles offene Land in Tal und Vorland außerhalb von Nat
   - [[Natur-und-Klimaband II#2.5 Schutzgebiete|Natur-und-Klimaband › 2.5 Schutzgebiete]]
   - [[Natur-und-Klimaband II#3 · Was quer liegt|Natur-und-Klimaband › 3 · Was quer liegt]]
   - [[Natur-und-Klimaband II#4.6 Schutzgebiete|Natur-und-Klimaband › 4.6 Schutzgebiete]]
-- [[Hausbuch_Kurstrasse_5 II|Hausbuch_Kurstrasse_5]]
-  - [[Hausbuch_Kurstrasse_5 II#1 · Grundstück|Hausbuch_Kurstrasse_5 › 1 · Grundstück]]
 - [[Themenband_Land_Alm_und_Forstwirtschaft II|Themenband_Land_Alm_und_Forstwirtschaft]]
   - [[Themenband_Land_Alm_und_Forstwirtschaft II#15 · Was quer liegt|Themenband_Land_Alm_und_Forstwirtschaft › 15 · Was quer liegt]]

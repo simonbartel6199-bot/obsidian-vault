@@ -28,8 +28,6 @@ Vor dem Westrand das Kurviertel mit Kurpark, Kuranlage und Kurhotel.
 - [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook II#Kurviertel|Buch_der_Menschen_Firbrook › Kurviertel]]
   - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]
-- [[Hausbuch_Kurstrasse_5 II|Hausbuch_Kurstrasse_5]]
-  - [[Hausbuch_Kurstrasse_5 II#Steckbrief|Hausbuch_Kurstrasse_5 › Steckbrief]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
   - [[Oeffentliches_Netz II#7.3 · Was man über die Gäste sagt|Oeffentliches_Netz › 7.3 · Was man über die Gäste sagt]]
 - [[Oertliches_Netz_Klosterbrunn II|Oertliches_Netz_Klosterbrunn]]

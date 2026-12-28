@@ -3004,28 +3004,6 @@
 },
 "name": "RS 5 (Audi RS 5 Limousine e-hybrid quattro)"
 },
-"F2-FZ-00047": {
-"art": "fahrzeug",
-"f": {
-"ausfuehrung": "Midnight",
-"baujahr": "2026",
-"fahrzeugtyp": "Polestar 2 Long Range Dual Motor",
-"privat": "Polestar 2",
-"stellplatz": "Remise, Tor 2"
-},
-"name": "Polestar 2"
-},
-"F2-FZ-00048": {
-"art": "fahrzeug",
-"f": {
-"ausfuehrung": "Eichengrün Metallic Neo",
-"baujahr": "2026",
-"fahrzeugtyp": "Porsche Cayenne S Coupé Electric",
-"privat": "Porsche Cayenne S Coupé Electric",
-"stellplatz": "Remise, Tor 1"
-},
-"name": "Porsche Cayenne S Coupé Electric"
-},
 "F2-FZ-00051": {
 "art": "fahrzeug",
 "f": {

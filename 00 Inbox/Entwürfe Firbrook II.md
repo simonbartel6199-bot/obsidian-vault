@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**0 Entwürfe, 91 offene Punkte in 15 Dateien.**
+**0 Entwürfe, 63 offene Punkte in 11 Dateien.**
 
 ## Bände/Hausbuch_Moenchsufer_54.md (13)
 
@@ -41,36 +41,6 @@ dokumentart: arbeit
 | Dachgeschoss | 148 | offen | **Einrichtung.** *(offen)* |
 | Eigenheit des Hauses | 168 | offen | *(offen)* |
 
-## Bände/Hausbuch_Groppenstrasse_14.md (11)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Diele | 117 | offen | **Einrichtung.** *(offen)* |
-| Esszimmer | 123 | offen | **Einrichtung.** *(offen)* |
-| Küche | 129 | offen | **Einrichtung.** *(offen)* |
-| Stube | 137 | offen | **Einrichtung.** *(offen)* |
-| Hauswirtschaftsraum | 145 | offen | **Einrichtung.** *(offen)* |
-| Flur | 151 | offen | **Einrichtung.** *(offen)* |
-| Schlafzimmer | 157 | offen | **Einrichtung.** *(offen)* |
-| Ankleidezimmer | 163 | offen | **Einrichtung.** *(offen)* |
-| Atelier | 167 | offen | **Einrichtung.** *(offen)* |
-| Bad | 181 | offen | **Einrichtung.** *(offen)* |
-| Abstellraum | 185 | offen | **Einrichtung.** *(offen)* |
-
-## Bände/Hausbuch_Blandovikastrasse_4.md (9)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Erdgeschoss | 103 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 107 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 111 | offen | **Einrichtung.** *(offen)* |
-| Erdgeschoss | 115 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 121 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 125 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 129 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 133 | offen | **Einrichtung.** *(offen)* |
-| Dachgeschoss | 137 | offen | **Einrichtung.** *(offen)* |
-
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -83,18 +53,6 @@ dokumentart: arbeit
 | 6 · Spitznamen und Anreden | 45 | offen | *(offen)* |
 | 8 · Laufende Späße und Rituale | 53 | offen | *(offen)* |
 | 9 · Wo und wie man sich austauscht | 57 | offen | *(offen)* |
-
-## Bände/Hausbuch_Kurstrasse_5.md (7)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Mansarde | 529 | offen | **Einrichtung.** *(offen)* |
-| Mansarde | 535 | offen | **Einrichtung.** *(offen)* |
-| Mansarde | 541 | offen | **Einrichtung.** *(offen)* |
-| Mansarde | 547 | offen | **Einrichtung.** *(offen)* |
-| Mansarde | 553 | offen | **Einrichtung.** *(offen)* |
-| Mansarde | 565 | offen | **Einrichtung.** *(offen)* |
-| Mansarde | 573 | offen | **Einrichtung.** *(offen)* |
 
 ## Bände/Vollprofil_Simon_Bartel.md (7)
 
@@ -166,10 +124,4 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Simon Bartel | 23 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
-
-## Plaene/Kurstrasse_5/Kurstrasse_5_Grundrisse.py (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-|  | 551 | offen | # Mansarde: Räume von Dáire O'Halloran; Einrichtung (offen), nur Feststehendes |
 

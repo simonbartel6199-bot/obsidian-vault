@@ -36,8 +36,6 @@ einer der kleinen Plätze im Nordosten, zum Burghügel hin, nach Fürstin Lituma
   - [[Buch_der_Menschen_Firbrook II#Cottages|Buch_der_Menschen_Firbrook › Cottages]]
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]
   - [[Gebaeudefuehrer II#ST-19 · Volkshochschule · C|Gebaeudefuehrer › ST-19 · Volkshochschule · C]]
-- [[Hausbuch_Blandovikastrasse_4 II|Hausbuch_Blandovikastrasse_4]]
-  - [[Hausbuch_Blandovikastrasse_4 II#1 · Grundstück|Hausbuch_Blandovikastrasse_4 › 1 · Grundstück]]
 - [[Organisationsband_Feuerwehr II|Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr II#Abnahme des Weihnachtsmarkts|Organisationsband_Feuerwehr › Abnahme des Weihnachtsmarkts]]
 - [[Stadtbuch II|Stadtbuch]]

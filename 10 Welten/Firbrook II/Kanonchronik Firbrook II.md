@@ -6,6 +6,13 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `06448874` Firbrook II: Hausbücher Groppenstraße 14, Blandovikastraße 4 und Kurstraße 5 mit ihren Plänen entfernt
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- **entfallen:** Polestar 2 (fahrzeug)
+- **entfallen:** Porsche Cayenne S Coupé Electric (fahrzeug)
+
 ## 2026-12-28 · `4cfc6273` Firbrook II: Vollprofil Simon Bartel eingetragen, zugehörige Bände nachgezogen
 
 **Personen** (4)

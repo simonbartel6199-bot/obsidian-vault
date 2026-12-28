@@ -92,8 +92,6 @@ Schulzentrum der Stadt in der Fischerwiek mit Gymnasium, Realschule und Grundsch
   - [[Gesellschaftsstruktur II#Was junge Familien hält|Gesellschaftsstruktur › Was junge Familien hält]]
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 2 · Ulfsring – Hauptplatz – Glenhaven|Haltestellenregister › Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
-- [[Hausbuch_Groppenstrasse_14 II|Hausbuch_Groppenstrasse_14]]
-  - [[Hausbuch_Groppenstrasse_14 II#1 · Grundstück|Hausbuch_Groppenstrasse_14 › 1 · Grundstück]]
 - [[Ligenband II|Ligenband]]
   - [[Ligenband II#B · Handball (NHL)|Ligenband › B · Handball (NHL)]]
 - [[Oeffentliches_Netz II|Oeffentliches_Netz]]
