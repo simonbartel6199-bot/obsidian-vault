@@ -187,7 +187,7 @@ dokumentart: kanon
 
 **Gojira.** Seine Husky-Hündin ist zwei Jahre alt, grau und weiß, mit dunkler Maske und blauen Augen. Sie heißt nach der Band und ist freundlicher, als der Name vermuten lässt. Auf der Kehrrunde fährt sie im Land Cruiser mit, und in Kirchacker fragen die Leute zuerst nach ihr. Nachmittags laufen die beiden über [[Viertelband_Kirchacker II#Die Straßen|Muirnes Trift]] hinaus auf die Feldwege, selten unter einer Stunde und bei jedem Wetter. Je kälter es ist, desto besser gelaunt ist sie. An Rennwochenenden nehmen sie seine Eltern.
 
-**Das Meer.** Jedes Jahr im Mai, bevor die Rennen anfangen, leiht er sich einen Campingbus und fährt eine Woche allein ans Meer, seit zwei Jahren mit Gojira. Er steht früh auf, läuft mit ihr die Küste entlang und redet tagelang kaum ein Wort. Vom Leuchtturm bis zum Campingbus trägt er diese Woche auf den Armen.
+**Das Meer.** Jedes Jahr im Mai, bevor die Rennen anfangen, leiht er sich bei einem Händler einen Campingbus und fährt eine Woche allein ans Meer, seit zwei Jahren mit Gojira. Er steht früh auf, läuft mit ihr die Küste entlang und redet tagelang kaum ein Wort. Vom Leuchtturm bis zum Campingbus trägt er diese Woche auf den Armen.
 
 **Gemeinde.** Sonntags geht er meistens in die [[Gebaeudefuehrer II#ST-28 · Kirche · **C**|weiße Kirche am Steinarplatz]]. Am letzten Sonntag im Monat bleibt er zum langen Tisch und meldet sich zum Abspülen, weil man dabei in Ruhe reden kann.
 
