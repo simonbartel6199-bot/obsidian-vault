@@ -3058,6 +3058,31 @@
 },
 "name": "Corvette #87 (Chevrolet Corvette Z06 GT3.R)"
 },
+"F2-FZ-00056": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "6,2-l-HEMI-V8 mit Kompressor, 527 kW (717 PS), 881 Nm, Achtgang-Automatik, Hinterradantrieb; Verbrauch 19,9 l auf 100 km.",
+"art": "Limousine",
+"ausfuehrung": "weiß, Innenraum rot, 20-Zoll-Räder in mattem Schwarz",
+"baujahr": "2025 bei Autohaus Webb gekauft",
+"fahrzeugtyp": "Dodge Charger SRT Hellcat",
+"privat": "Hellcat",
+"stellplatz": "Stellplatz *(offen)*"
+},
+"name": "Hellcat (Dodge Charger SRT Hellcat)"
+},
+"F2-FZ-00057": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allradantrieb mit Untersetzung und sperrbarem Mitteldifferenzial.",
+"ausfuehrung": "sandfarben",
+"baujahr": "Arbeitsauto von Heathcote Schornsteinfeger",
+"fahrzeugtyp": "Toyota Land Cruiser, Baureihe 250",
+"privat": "Land Cruiser",
+"stellplatz": "Stellplatz *(offen)*"
+},
+"name": "Land Cruiser (Toyota Land Cruiser, Baureihe 250)"
+},
 "F2-G-00004": {
 "art": "dorf",
 "f": {
@@ -9302,7 +9327,7 @@
 "Klosterbrunn"
 ],
 "ort_art": "Viertel",
-"rolle": "Bezirksschornsteinfeger; 11; Cottages"
+"rolle": "Bezirksschornsteinfeger; Schornsteine und Feuerstätten; 11; Cottages"
 },
 "name": "Glenn Heathcote"
 },
@@ -15053,6 +15078,44 @@
 "rolle": "Goldschmiedin; In den Gassen"
 },
 "name": "Silvia Claes"
+},
+"F2-P-00849": {
+"art": "person",
+"f": {
+"alter": "27",
+"eltern": [
+"Vanessa Bartel",
+"Frédéric Bartel"
+],
+"fw_alter_pb": "27",
+"fw_dienstgrad": "Brandmeister",
+"fw_eingeschraenkt": "an drei Rennwochenenden im Jahr und eine Woche im Mai abgemeldet",
+"fw_funktion": "Gruppenführer",
+"fw_jahre": "17",
+"fw_kern": "harter Kern",
+"fw_seit": "2009",
+"fw_stufe1": "ja",
+"fw_wache": "Hauptwache",
+"fw_zusatz": [
+"Bootsführer",
+"Drehleiter",
+"Ladekran",
+"Maschinist",
+"Motorkettensäge",
+"Wechsellader"
+],
+"geburtstag": "1999-01-06",
+"nie": "Gurken",
+"ort": [
+"Kirchacker"
+],
+"ort_art": "Wohnung",
+"rolle": "Schornsteinfegermeister; Brandmeister; Gruppenführer",
+"wohnort": [
+"Kirchacker"
+]
+},
+"name": "Simon Bartel"
 },
 "F2-P-00850": {
 "art": "person",
@@ -25203,6 +25266,36 @@
 },
 "name": "Ricky Trickle"
 },
+"F2-P-01645": {
+"art": "person",
+"f": {
+"alter": "46",
+"kinder": [
+"Simon Bartel"
+],
+"ort": [
+"Fischerwiek"
+],
+"ort_art": "Viertel",
+"rolle": "Straßenbahnfahrerin; Bunte Reihe"
+},
+"name": "Vanessa Bartel"
+},
+"F2-P-01646": {
+"art": "person",
+"f": {
+"alter": "48",
+"kinder": [
+"Simon Bartel"
+],
+"ort": [
+"Fischerwiek"
+],
+"ort_art": "Viertel",
+"rolle": "Briefträger; Bunte Reihe"
+},
+"name": "Frédéric Bartel"
+},
 "F2-S-00001": {
 "art": "straße",
 "f": {
@@ -28948,6 +29041,22 @@
 },
 "name": "Christvesper"
 },
+"F2-T-00316": {
+"art": "termin",
+"f": {
+"ort": "Hauptwache",
+"regel": "Dienstag ab 19:30 Uhr"
+},
+"name": "Übungsabend"
+},
+"F2-T-00317": {
+"art": "termin",
+"f": {
+"ort": "wechselnd",
+"regel": "2. Mittwoch im Monat ab 19:30 Uhr"
+},
+"name": "Gemeinsame Übung beider Wachen"
+},
 "F2-T-00370": {
 "art": "termin",
 "f": {
@@ -28963,6 +29072,41 @@
 "regel": "1. Donnerstag im Monat, 19:30 bis 21:30 Uhr"
 },
 "name": "Probe der Band bei offener Tür; wer vorbeikommt, darf mitsingen"
+},
+"F2-T-00378": {
+"art": "termin",
+"f": {
+"ort": "Aubry-Ring 341 und Kehrbezirk Kirchacker",
+"regel": [
+"Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12.",
+"Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12."
+]
+},
+"name": "Arbeit"
+},
+"F2-T-00379": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "Sonntag 10:30 Uhr"
+},
+"name": "Gottesdienst"
+},
+"F2-T-00380": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "Letzter Sonntag im Monat, nach dem Gottesdienst"
+},
+"name": "der lange Tisch, das gemeinsame Essen der Gemeinde"
+},
+"F2-T-00382": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Samstag und Sonntag der Rennwochenenden der Tourenwagen"
+},
+"name": "Renningenieur der Startnummer 11"
 },
 "F2-TM-00001": {
 "art": "team",

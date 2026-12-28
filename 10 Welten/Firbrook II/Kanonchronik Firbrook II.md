@@ -6,6 +6,26 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-28 · `4cfc6273` Firbrook II: Vollprofil Simon Bartel eingetragen, zugehörige Bände nachgezogen
+
+**Personen** (4)
+
+- **neu:** Frédéric Bartel (person) – Alter 48; Ämter Briefträger; Bunte Reihe; Ort Fischerwiek
+- Glenn Heathcote: Ämter Bezirksschornsteinfeger; 11; Cottages → Bezirksschornsteinfeger; Schornsteine und Feuerstätten; 11; Cottages
+- **neu:** Simon Bartel (person) – Alter 27; Ämter Schornsteinfegermeister; Brandmeister; Gruppenführer; Ort Kirchacker
+- **neu:** Vanessa Bartel (person) – Alter 46; Ämter Straßenbahnfahrerin; Bunte Reihe; Ort Fischerwiek
+
+**Fahrzeuge, Teams und Feste** (8)
+
+- **neu:** Arbeit (termin) – Ort Aubry-Ring 341 und Kehrbezirk Kirchacker; Regel Freitag, 6 bis 11:30 Uhr, außer vom 24. bis 26.12., Montag bis Donnerstag, 6 bis 15 Uhr, außer vom 24. bis 26.12.
+- **neu:** der lange Tisch, das gemeinsame Essen der Gemeinde (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel Letzter Sonntag im Monat, nach dem Gottesdienst
+- **neu:** Gemeinsame Übung beider Wachen (termin) – Ort wechselnd; Regel 2. Mittwoch im Monat ab 19:30 Uhr
+- **neu:** Gottesdienst (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel Sonntag 10:30 Uhr
+- **neu:** Hellcat (Dodge Charger SRT Hellcat) (fahrzeug) – Typ Dodge Charger SRT Hellcat
+- **neu:** Land Cruiser (Toyota Land Cruiser, Baureihe 250) (fahrzeug) – Typ Toyota Land Cruiser, Baureihe 250
+- **neu:** Renningenieur der Startnummer 11 (termin) – Ort Glenhaven Ring; Regel Samstag und Sonntag der Rennwochenenden der Tourenwagen
+- **neu:** Übungsabend (termin) – Ort Hauptwache; Regel Dienstag ab 19:30 Uhr
+
 ## 2026-12-27 · `95e947a0` Firbrook II: Fahrerin des Audi #87 heißt Ricky Trickle (vorher Taryn Poirier, Kennung bleibt)
 
 **Personen** (1)
