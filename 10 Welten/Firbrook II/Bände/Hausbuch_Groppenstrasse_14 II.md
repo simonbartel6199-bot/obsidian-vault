@@ -114,19 +114,13 @@ Die Haustür führt von der Straße in die breite **Diele**. Von ihr geht es nac
 
 **Treppe.** Die **steile alte Holztreppe** am Ostgiebel, die Stufen ausgetreten, steigt nach Norden ins Dachgeschoss.
 
-**Einrichtung.** *(offen)*
-
 ### Esszimmer
 
 **Boden und Wände.** Dieselben hellen Eichendielen wie in der Diele, die Wände in einem warmen Sandton.
 
-**Einrichtung.** *(offen)*
-
 ### Küche
 
 **Einbauküche.** Die Küche gehört zum Haus: eine **Landhausküche in Pinie weiß** mit Arbeitsplatten in Eiche, Griffen in Altsilber und einem **Wandpaneel** in derselben Pinie statt Fliesen. Die Zeile läuft als L an der Nordwand und an der Wand zur Stube: links der Unterschrank, unter dem Gartenfenster der **Spülenschrank**, in der Ecke der Eckschrank; an der Ostwand der Herd, daneben eine **Kommode** mit einem Hängeschrank darüber. Über dem Eckschrank ein offenes Regal. Über dem Herd hängen an einer Messingstange **Kupferpfannen**.
-
-**Einrichtung.** *(offen)*
 
 ### Stube
 
@@ -134,37 +128,27 @@ Die Haustür führt von der Straße in die breite **Diele**. Von ihr geht es nac
 
 **Ofen.** An der Westwand ein runder **Schwedenofen aus schwarzem Gusseisen** mit Sichtfenster.
 
-**Einrichtung.** *(offen)*
-
 ### Hauswirtschaftsraum
 
 **Boden und Wände.** Am Boden **schwarz-weiße Fliesen** im Schachbrett, ein Hauch Pariser Waschküche; die Wände weiß.
 
 **Technik.** In der Nordostecke die **Inneneinheit der Wärmepumpe** mit dem Warmwasserspeicher. An der Ostwand die **Waschmaschine**, darauf der **Trockner**.
 
-**Einrichtung.** *(offen)*
-
 ### Flur
 
 **Boden und Licht.** Oben kommt die Treppe im **Flur** an, der kein eigenes Fenster hat. Der Boden ist aus hellen Eichendielen, an den Wänden sitzen zwei **Wandleuchten aus Messing**.
-
-**Einrichtung.** *(offen)*
 
 ### Schlafzimmer
 
 **Boden und Wände.** Helle Eichendielen; die Wände cremeweiß, unter der Schräge und im Zwerchhaus ebenso.
 
-**Einrichtung.** *(offen)*
-
 ### Ankleidezimmer
 
 **Boden und Wände.** Helle Eichendielen, die Wände und Schrägen cremeweiß.
 
-**Einrichtung.** *(offen)*
-
 ### Atelier
 
-**Einrichtung.** *(offen)*
+**Lage.** Zum Ostgiebel, mit einem Giebelfenster; die Tür geht zum Flur.
 
 ### Bad
 
@@ -178,11 +162,9 @@ Die Haustür führt von der Straße in die breite **Diele**. Von ihr geht es nac
 
 **WC.** Am Westende unter der Schräge.
 
-**Einrichtung.** *(offen)*
-
 ### Abstellraum
 
-**Einrichtung.** *(offen)*
+**Lage.** Unter der Südschräge; die Tür geht zum Flur.
 
 ## 5 · Glasveranda und Garten
 
