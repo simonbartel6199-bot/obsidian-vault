@@ -8,13 +8,6 @@ dokumentart: arbeit
 
 *Wo die Hauptfiguren laut [[Persoenliche_Terminkalender II|persönlichem Terminkalender]] sein müssten, sieben Tage ab der Zeit der Geschichte; daneben das [[Tagesblatt_Firbrook II|Tagesblatt]]. Vorschlag: Was erzählt wird, gilt. „kann“ = Fest oder Stand aus dem Jahreslauf, man ist dabei, wird aber nicht gebraucht. Leer = kein Termin; nachts zu Hause. Erzeugt von `Werkzeuge/werwo.py`.*
 
-## Mo 28.12.2026
-
-| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
-|---|---|---|---|---|---|---|
-| **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
-| **Josefine** |  |  |  |  |  | zu Hause |
-
 ## Di 29.12.2026
 
 | | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
@@ -56,3 +49,10 @@ dokumentart: arbeit
 |---|---|---|---|---|---|---|
 | **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Josefine** | Thekendienst am Sonntag (07:00–10:00) | … |  |  |  | zu Hause |
+
+## Mo 04.01.2027
+
+| | Morgen 6–9 | Vormittag 9–12 | Mittag 12–14 | Nachmittag 14–18 | Abend 18–22 | Nacht 22–6 |
+|---|---|---|---|---|---|---|
+| **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
+| **Josefine** |  |  |  |  |  | zu Hause |

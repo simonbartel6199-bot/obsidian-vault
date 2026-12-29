@@ -3,61 +3,59 @@ dokumentart: arbeit
 ---
 # Entwürfe Firbrook II
 
-*Erzeugt am 2026-12-28 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
+*Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 57 offene Punkte in 11 Dateien.**
+**17 Entwürfe, 55 offene Punkte in 11 Dateien.**
 
-## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (23)
+## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
 | Vanessa Bartel | 33 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 47 | offen | *(offen)* |
-| V · Herkunft und Familie | 59 | offen | Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*. |
-| Frédéric Bartel | 75 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 89 | offen | *(offen)* |
-| V · Herkunft und Familie | 101 | offen | Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*. |
-| Vanessa und Frédéric · Gemeinsam | 117 | Entwurf | *(Entwurf)* |
-| Vanessa und Frédéric · Gemeinsam | 125 | offen | **Wie sie sich kennengelernt haben:** *(offen)* |
-| Henrik Jacobsen | 131 | Entwurf | *(Entwurf)* |
-| III · Wesen | 150 | offen | *(offen)* |
-| V · Herkunft und Familie | 158 | offen | *(offen)* |
-| Maïka Robin | 174 | Entwurf | *(Entwurf)* |
-| V · Herkunft und Familie | 203 | offen | Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brü |
-| Ricky Trickle | 221 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 235 | offen | *(offen)* |
-| V · Herkunft und Familie | 247 | offen | Ricky kommt aus Candlewick. Ihre Familie: *(offen)*. |
-| Cole Bobby | 263 | Entwurf | *(Entwurf)* |
-| Cariad Leone | 308 | Entwurf | *(Entwurf)* |
-| VII · Eigenheiten | 353 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
-| Rangi Tamihana | 359 | Entwurf | *(Entwurf)* |
-| III · Wesen | 378 | offen | *(offen)* |
-| V · Herkunft und Familie | 386 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
+| V · Herkunft und Familie | 64 | offen | Vanessa ist eine geborene Guthrie. Mit achtzehn bekam sie Simon, ihr einziges Kind. Ihre Eltern: *(offen)*. |
+| Frédéric Bartel | 80 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 94 | offen | *(offen)* |
+| V · Herkunft und Familie | 106 | offen | Mit zwanzig wurde er Vater. Simon ist sein einziges Kind. Seine Eltern: *(offen)*. |
+| Vanessa und Frédéric · Gemeinsam | 122 | Entwurf | *(Entwurf)* |
+| Vanessa und Frédéric · Gemeinsam | 130 | offen | **Wie sie sich kennengelernt haben:** *(offen)* |
+| Henrik Jacobsen | 136 | Entwurf | *(Entwurf)* |
+| III · Wesen | 155 | offen | *(offen)* |
+| V · Herkunft und Familie | 163 | offen | *(offen)* |
+| Maïka Robin | 179 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 208 | offen | Maïka ist 2000 geboren, als Tochter einer Vermessungstechnikerin im Bauamt, die im Trupp von Keren Gauvin misst, und eines Dachdeckers; sie hat zwei jüngere Brü |
+| Ricky Trickle | 226 | Entwurf | *(Entwurf)* |
+| V · Herkunft und Familie | 259 | offen | Ricky kommt aus Candlewick. Ihre Familie: *(offen)*. |
+| Cole Bobby | 275 | Entwurf | *(Entwurf)* |
+| Cariad Leone | 320 | Entwurf | *(Entwurf)* |
+| II · Erscheinung und Auftreten | 338 | offen | Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, o |
+| VII · Eigenheiten | 367 | offen | - Der Name, den sie ihrem Audi mit der Startnummer 11 gegeben hat: *(offen)* |
+| Rangi Tamihana | 373 | Entwurf | *(Entwurf)* |
+| III · Wesen | 392 | offen | *(offen)* |
+| V · Herkunft und Familie | 400 | offen | Er ist verheiratet und hat ein Kind. Seine Herkunft: *(offen)*. |
 
-## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (19)
+## Bände/Kurzprofile_Umfeld_Josefine_Moulin.md (18)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Übersicht | 16 | Entwurf | *(Entwurf)* |
 | Joëlle Moulin | 31 | Entwurf | *(Entwurf)* |
-| II · Erscheinung und Auftreten | 45 | offen | *(offen)* |
-| Fanny Bouquet | 78 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 85 | offen | / **Wohnort** / *(offen)* / |
-| II · Erscheinung und Auftreten | 92 | offen | Tagsüber trägt sie Bluse, freitags steht sie im Lager 9 in der ersten Reihe. Ihr Aussehen: *(offen)*. |
-| V · Herkunft und Familie | 104 | offen | *(offen)* |
-| Frédérique MacRae | 120 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 131 | offen | / **Beziehungsstatus** / *(offen)* / |
-| III · Wesen | 151 | offen | Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wär |
-| V · Herkunft und Familie | 167 | offen | Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und |
-| Léa Fortin | 193 | Entwurf | *(Entwurf)* |
-| Sienna Moretti | 247 | Entwurf | *(Entwurf)* |
-| I · Steckbrief | 254 | offen | / **Wohnort** / *(offen)* / |
-| III · Wesen | 265 | offen | *(offen)* |
-| V · Herkunft und Familie | 273 | offen | *(offen)* |
-| VII · Eigenheiten | 283 | offen | *(offen)* |
-| Theodore Blackie | 289 | Entwurf | *(Entwurf)* |
-| III · Wesen | 316 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
+| Fanny Bouquet | 85 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 92 | offen | / **Wohnort** / *(offen)* / |
+| II · Erscheinung und Auftreten | 101 | offen | Das Gesicht ist oval bis leicht herzförmig, nach unten schmal, Kinn und Kiefer sind weich gerundet. Die Augen sind groß und liegen unter natürlichen, feinen Bra |
+| V · Herkunft und Familie | 115 | offen | *(offen)* |
+| Frédérique MacRae | 131 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 142 | offen | / **Beziehungsstatus** / *(offen)* / |
+| III · Wesen | 162 | offen | Ihre Freundschaften sind wenige und alt, aus der Skischule und der Schule, und sie hält sie, ohne sich je zu melden: Wer sie anruft, bekommt sie sofort, als wär |
+| V · Herkunft und Familie | 178 | offen | Im Februar 2019 lernte sie das Tätowieren noch, 2023 machte sie sich mit einer eigenen Maschine und einem eigenen Schaufenster selbstständig. Schulabschluss und |
+| Léa Fortin | 204 | Entwurf | *(Entwurf)* |
+| Sienna Moretti | 258 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 265 | offen | / **Wohnort** / *(offen)* / |
+| III · Wesen | 281 | offen | *(offen)* |
+| V · Herkunft und Familie | 289 | offen | *(offen)* |
+| VII · Eigenheiten | 299 | offen | *(offen)* |
+| Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
+| III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
 
