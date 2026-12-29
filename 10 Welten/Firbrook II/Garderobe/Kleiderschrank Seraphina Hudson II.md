@@ -27,7 +27,7 @@ Das Rückgrat: Pullunder, Strickjacken und Pullover, überwiegend mit Zopfmuster
 Hellblaue Skinny-Jeans, Jeansshorts und Jeansrock sind die unkomplizierten Partner zum Strick, durchgehend mit hohem Bund. Die enge schwarze Hose und die weite gemusterte Culotte erweitern das um eine dunkle und eine luftige Variante.
 
 **Schwarzes Leder**  
-Bikerjacke, zwei Leder- und Kunstlederröcke im Minischnitt, Nadelstreifen-Set und kniehohe Stiefel mit Kette bilden den Gegenpol zum hellen Strick. Goldene Schnallen an Gürtel, Rock und Stiefeln und die gesteppte Kettentasche verbinden die Teile.
+Bikerjacke, zwei Leder- und Kunstlederröcke im Minischnitt, Nadelstreifen-Set und kniehohe Stiefel mit Kette bilden den Gegenpol zum hellen Strick. Goldene Schnallen an Gürtel, Rock und Stiefeln und die gesteppte Kettentasche verbinden die Teile. Im Winter kommt eine hochglänzende schwarze Steppjacke mit Gürtel dazu, die zum Leder passt.
 
 **Kleider für den Anlass**  
 Für das Ausgehen gibt es wenige, klar unterschiedene Stücke: ein weinrotes Bandage-Minikleid, ein bodenlanges cremefarbenes Satinkleid und zwei Dirndl in Tannengrün und Rosa. Das gestreifte Midikleid ist das ruhige Sommerstück daneben.
@@ -49,7 +49,7 @@ Das kurze bis schulterlange Haar wird geflochten, eingedreht oder halb hochgeste
 
 | Farbe | Wert | Fundstelle |
 |---|---|---|
-| **SCHWARZ** | #1E1E20 | *enge Stoffhose, Culotte, Kunstlederrock, Lederrock, Bikerjacke, Nadelstreifen-Set, Rad-Set Mineral (Trägerhose), Rad-Set Venom (Trägerhose), Spitzen-Negligee, Sneaker Leo-Sohle, Sneaker Gummisohle, kniehohe Stiefel, Gürtel, eckige Sonnenbrille, Kettentasche, Fahrradcomputer* |
+| **SCHWARZ** | #1E1E20 | *enge Stoffhose, Culotte, Kunstlederrock, Lederrock, Bikerjacke, Winterjacke, Nadelstreifen-Set, Rad-Set Mineral (Trägerhose), Rad-Set Venom (Trägerhose), Spitzen-Negligee, Sneaker Leo-Sohle, Sneaker Gummisohle, kniehohe Stiefel, Gürtel, eckige Sonnenbrille, Kettentasche, Fahrradcomputer* |
 | **CREMEWEISS** | #F1ECDD | *V-Pullunder, Strickjacke Perlmuttknöpfe, Strickjacke dunkle Knöpfe, Troyer, V-Shirt, Ripptop, Satin-Abendkleid, Rad-Set Modular (Trikot), Rad-Set Venom (Trikot), Kurzarmtrikot, Trägerhose weiß, Bustier-Set, Rennradschuhe zwei Drehverschlüsse, Rennradschuhe Perlmuttferse, Radhandschuhe* |
 | **GOLD** | #C9A35A | *Kreuzkette, Bauchnabelpiercing, Gürtelschnalle, Schließe am Lederrock, Schnalle der kniehohen Stiefel* |
 | **SILBERGRAU** | #C5C7CF | *Rad-Set Modular (Trägerhose), Rosa Dirndl (Schürze), Rennradhelm, Beschläge der Kettentasche* |
@@ -187,7 +187,7 @@ Achteckiger Espressokocher mit gefülltem Griff, Fineline, schwarz, rechter Unte
 
 ## 8 · Inventar im Detail
 
-*Alle Kleidungsstücke, vom hellen Strick über Leder und Ausgehkleidung bis zur Radbekleidung.*
+*Alle Kleidungsstücke, vom hellen Strick über Leder und Ausgehkleidung bis zur Radbekleidung, dazu die Dienstkleidung.*
 
 ### I · Strick & Oberteile
 
@@ -267,6 +267,9 @@ Schwarz, kurzer Schnitt über der Taille, Glattleder, breites Revers mit silbern
 **8 · III · b · NADELSTREIFEN-SET**  
 Schwarz mit weißen Nadelstreifen, zweiteilig: kurzer Blazer mit Reverskragen und drei Knöpfen, Minirock mit durchgehender Knopfleiste und Taschenpatten, fester Webstoff.
 
+**8 · III · c · WINTERJACKE**  
+Schwarz, hüftlang und tailliert, warm gefütterte Steppjacke aus hochglänzendem Stoff mit breiten Quernähten. Große Kapuze mit mehrfach abgesteppter Kante und mattem Futter, durchgehender Reißverschluss, abgesteppter Gürtel mit schwarzer Steckschnalle, zwei schräge Reißverschlusstaschen, elastische Innenbündchen am Ärmel.
+
 ### IV · Kleider & Ausgehkleidung
 
 **8 · IV · a · STREIFENKLEID**  
@@ -330,6 +333,36 @@ Rosé-Beige, kurzes Hemdchen mit schmalen Trägern, V-Ausschnitt, glänzender Sa
 **8 · VI · c · SPITZEN-NEGLIGEE**  
 Schwarz, kurz, tiefer V-Ausschnitt, breite Spitzenträger, Oberteil und Taillenband aus Blumenspitze, transparenter, fein gestreifter Rockteil.
 
+### VII · Dienstkleidung
+
+**8 · VII · a · KASACK**  
+Farbe *(offen)*, kurze Ärmel, V-Ausschnitt, gerader Schnitt, aufgesetzte Taschen. Vom Klinikum gestellt, für OP und Intensivstation.
+
+**8 · VII · b · KASACKHOSE**  
+Farbe wie der Kasack *(offen)*, gerades, lockeres Bein, elastischer Bund. Vom Klinikum gestellt.
+
+**8 · VII · c · EINSATZJACKE NOTARZT**  
+Tagesleuchtrot und dunkelblau, Warnschutzklasse 3, Rückenschild „Notarzt“, dunkelblaues Namensband mit weißer Schrift. Von den Maltesern gestellt, für alle Einsätze im Freien.  
+Marke: Kübler Rescue
+
+**8 · VII · d · EINSATZHOSE**  
+Tagesleuchtrot und dunkelblau, Warnschutzklasse 2. Von den Maltesern gestellt.  
+Marke: Kübler Rescue
+
+**8 · VII · e · SOFTSHELLJACKE MALTESER**  
+Dunkelblau mit Malteserkreuz, für die Zeit zwischen den Einsätzen und unter der Einsatzjacke. Von den Maltesern gestellt.  
+Marke: Kübler Rescue
+
+**8 · VII · f · POLOSHIRT MALTESER**  
+Dunkelblau, kurze Ärmel, auf dem Rücken der Schriftzug Malteser und „Notarzt“, dunkelblaues Namensband. Von den Maltesern gestellt.
+
+**8 · VII · g · SICHERHEITSSTIEFEL**  
+Schwarz, Schutzklasse S3, zur Einsatzkleidung. Von den Maltesern gestellt.  
+Marke: Haix
+
+**8 · VII · h · RETTUNGSDIENSTHELM**  
+Weiß, für Verkehrsunfälle, technische Rettung und Gelände. Von den Maltesern gestellt.
+
 ---
 
-*Grundlage: 62 Bilder. Ausgewertet wurden 37 Kleidungseinträge (zusammengehörige Sets zählen als ein Eintrag), 6 Paar Schuhe, 9 Accessoires, 6 Frisuren und 3 Tattoos. Nicht mitgezählt: ein Doppelbild der cremefarbenen Strickjacke mit dunklen Knöpfen sowie Kleidung, Schuhe und Schmuck, die auf den Bildern nur als Beiwerk zu sehen sind. Die Platzierung der Tattoos ist festgelegt und weicht bei der Blumenranke vom Bild (Schulterblatt) ab.*
+*Grundlage: 63 Bilder. Ausgewertet wurden 38 Kleidungseinträge (zusammengehörige Sets zählen als ein Eintrag), 6 Paar Schuhe, 9 Accessoires, 6 Frisuren und 3 Tattoos. Die Dienstkleidung stammt nicht aus Bildern und zählt weder dort noch in der Farbpalette mit. Nicht mitgezählt: ein Doppelbild der cremefarbenen Strickjacke mit dunklen Knöpfen sowie Kleidung, Schuhe und Schmuck, die auf den Bildern nur als Beiwerk zu sehen sind. Die Platzierung der Tattoos ist festgelegt und weicht bei der Blumenranke vom Bild (Schulterblatt) ab.*
