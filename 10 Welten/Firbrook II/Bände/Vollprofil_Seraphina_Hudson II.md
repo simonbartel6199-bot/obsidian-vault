@@ -53,7 +53,7 @@ dokumentart: kanon
 | **Linkes Handgelenk, innen** | zwei Avocadohälften mit Gesichtern, Armen und Beinen, wie aus einem Comic |
 | **Rechter Unterarm, innen** | achteckiger Espressokocher |
 
-**Stil** (Kleiderschrank, Kap. 2)**.** Tagsüber trägt sie Zopfstrick und hellen Denim: Pullunder, Strickjacken und kurze Pullover in Creme und Marine, dazu Skinny-Jeans, Shorts oder den Jeansrock, immer mit hohem Bund. Geht sie aus, wechselt sie zu schwarzem Leder. Dann kommen Bikerjacke, Minirock und kniehohe Stiefel mit Kette aus dem Schrank, oder gleich das weinrote Minikleid. Auf dem Rennrad trägt sie Trägerhose und Trikot, und davon hat sie mehr als manch anderer Hosen. Mit dem Alltag mischt sie die Radkleidung nie.
+**Stil** (Kleiderschrank, Kap. 2)**.** Tagsüber trägt sie Zopfstrick und hellen Denim: Pullunder, Strickjacken und kurze Pullover in Creme und Marine, dazu Skinny-Jeans, Shorts oder den Jeansrock, immer mit hohem Bund. Geht sie aus, wechselt sie zu schwarzem Leder. Dann kommen Bikerjacke, Minirock und kniehohe Stiefel mit Kette aus dem Schrank, oder gleich das weinrote Minikleid. Wird es kalt, zieht sie die glänzend schwarze Steppjacke mit der großen Kapuze über, den Gürtel eng geschlossen, und zwar zum Strick genauso wie zum Leder. Auf dem Rennrad trägt sie Trägerhose und Trikot, und davon hat sie mehr als manch anderer Hosen. Mit dem Alltag mischt sie die Radkleidung nie.
 
 **Was man immer an ihr sieht:**
 - Zopfstrick in Creme, mit dem kleinen gestickten Polo-Pferd
