@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 67 offene Punkte in 14 Dateien.**
+**21 Entwürfe, 71 offene Punkte in 15 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -86,6 +86,17 @@ dokumentart: arbeit
 | 4 · Die Paare | 45 | offen | Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Die übrigen *(offen)*. |
 | 5 · Konstellationen | 49 | offen | *(offen)* |
 | 6 · Spitznamen und Anreden | 53 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Übersicht | 20 | offen | / Blair Lindsay / 31 / Seraphinas engste Freundin / *(offen)* / |
+| Blair Lindsay | 26 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
+| III · Wesen | 48 | offen | *(offen)* |
+| V · Herkunft und Familie | 56 | offen | *(offen)* |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (5)
 
