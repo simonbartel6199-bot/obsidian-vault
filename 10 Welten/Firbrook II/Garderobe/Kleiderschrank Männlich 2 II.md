@@ -101,8 +101,6 @@ Im Bildmaterial ist keine Frisur enthalten.
 
 *Zwei Sleeves und ein großes Motiv am Oberkörper – religiöse Bildsprache in Schwarz-Grau.*
 
-*(Entwurf)*
-
 **7 · a · KREUZABNAHME-SLEEVE**  
 Am Oberarm eine Kreuzabnahme mit verhüllter Gestalt, stützenden Figuren und angedeuteten Flügeln, am Unterarm zwei eng verschlungene Figuren mit lockigem Haar, am Handgelenk eine dunkle Perlenkette wie ein Rosenkranz. Realistik im Stil einer barocken Marmorskulptur, starkes Hell-Dunkel. Schwarz-grau. Sleeve, rechter Arm von der Schulter bis zum Handgelenk.
 
