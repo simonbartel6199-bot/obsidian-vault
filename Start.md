@@ -13,8 +13,6 @@ tags: [start]
 ## Struktur
 - **00 Inbox** für schnelle Notizen und Ideen → [[Inbox]]
 - **10 Welten** für Worldbuilding, ein Ordner pro Welt
-- **20 Uni** für das Studium
-- **30 Unterricht** für deine Arbeit als Dozent
 - **40 Projekte** für sonstige Projekte
 - **50 Wissen** für dauerhafte Notizen zu einzelnen Themen
 - **60 Tagebuch** für Tagesnotizen
