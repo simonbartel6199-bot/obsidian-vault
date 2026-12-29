@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**42 Entwürfe, 62 offene Punkte in 13 Dateien.**
+**21 Entwürfe, 62 offene Punkte in 12 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -57,44 +57,6 @@ dokumentart: arbeit
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
-## Erzählgrundlagen/Running_Gags_Firbrook.md (18)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| Running Gags Firbrook | 8 | Entwurf | **(Entwurf)** heißt: eingetragen, aber noch nicht bestätigt. **(Vorschlag)** heißt: der Stoff steht fest, ob ein Running Gag daraus wird, ist *(offen)*. |
-| 1 · Die verdrehten Sprichwörter (Entwurf) | 12 | Entwurf | ## 1 · Die verdrehten Sprichwörter (Entwurf) |
-| 2 · Wallace und Gromit (Entwurf) | 26 | Entwurf | ## 2 · Wallace und Gromit (Entwurf) |
-| 3 · Forrest Gumps Leben (Entwurf) | 32 | Entwurf | ## 3 · Forrest Gumps Leben (Entwurf) |
-| 4 · Das Frühstück im Morgenmantel (Entwurf) | 46 | Entwurf | ## 4 · Das Frühstück im Morgenmantel (Entwurf) |
-| 5 · Die Titelseite des Herald (Entwurf) | 52 | Entwurf | ## 5 · Die Titelseite des Herald (Entwurf) |
-| 6 · Der Leserbrief der Woche (Entwurf) | 64 | Entwurf | ## 6 · Der Leserbrief der Woche (Entwurf) |
-| 7 · Gefragt am Untertor (Entwurf) | 70 | Entwurf | ## 7 · Gefragt am Untertor (Entwurf) |
-| 8 · Der verlorene Handschuh (Entwurf) | 82 | Entwurf | ## 8 · Der verlorene Handschuh (Entwurf) |
-| 9 · Das verbotene Wort (Entwurf) | 88 | Entwurf | ## 9 · Das verbotene Wort (Entwurf) |
-| 10 · Was war gestern? (Entwurf) | 94 | Entwurf | ## 10 · Was war gestern? (Entwurf) |
-| 11 · Die Brille (Entwurf) | 100 | Entwurf | ## 11 · Die Brille (Entwurf) |
-| 12 · Derselbe Walzer (Entwurf) | 106 | Entwurf | ## 12 · Derselbe Walzer (Entwurf) |
-| 13 · Der Einsiedler (Entwurf) | 112 | Entwurf | ## 13 · Der Einsiedler (Entwurf) |
-| 14 · Die Kordhose (Entwurf) | 118 | Entwurf | ## 14 · Die Kordhose (Entwurf) |
-| 15 · Die Zwillinge (Entwurf) | 124 | Entwurf | ## 15 · Die Zwillinge (Entwurf) |
-| 16 · Der Burgerladen (Entwurf) | 130 | Entwurf | ## 16 · Der Burgerladen (Entwurf) |
-| 17 · Scherznamen (Entwurf) | 136 | Entwurf | ## 17 · Scherznamen (Entwurf) |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (10)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
-| 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
-| 1 · Kerngruppe | 22 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / *(offen)* / Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene  |
-| 3 · Was die Gruppe zusammenhält | 33 | offen | *(offen)* |
-| 4 · Die Paare | 42 | offen | Josefine und Seraphina kennen sich noch nicht. Die übrigen *(offen)*. |
-| 5 · Konstellationen | 46 | offen | *(offen)* |
-| 6 · Spitznamen und Anreden | 50 | offen | *(offen)* |
-| Simon und sein Umfeld (Entwurf) | 64 | Entwurf | ### Simon und sein Umfeld (Entwurf) |
-| Josefine und ihr Umfeld (Entwurf) | 75 | Entwurf | ### Josefine und ihr Umfeld (Entwurf) |
-| Seraphina und ihr Umfeld (Entwurf) | 85 | Entwurf | ### Seraphina und ihr Umfeld (Entwurf) |
-
 ## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (10)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -121,6 +83,18 @@ dokumentart: arbeit
 | XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 | XII · Ausstattung | 230 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 231 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
+
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (7)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
+| 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
+| 1 · Kerngruppe | 22 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / *(offen)* / Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene  |
+| 3 · Was die Gruppe zusammenhält | 33 | offen | *(offen)* |
+| 4 · Die Paare | 42 | offen | Josefine und Seraphina kennen sich noch nicht. Die übrigen *(offen)*. |
+| 5 · Konstellationen | 46 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 50 | offen | *(offen)* |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (5)
 
