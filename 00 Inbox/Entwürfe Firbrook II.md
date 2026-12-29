@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**25 Entwürfe, 75 offene Punkte in 15 Dateien.**
+**26 Entwürfe, 77 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -156,6 +156,14 @@ dokumentart: arbeit
 | 7 · Tattoos | 192 | offen | Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, sc |
 | 7 · Tattoos | 195 | offen | Kleiner Schriftzug, blass, unmittelbar oberhalb des rechten Knies, Wortlaut *(offen)*. |
 | 7 · Tattoos | 198 | offen | Kleines Linienmotiv, dunkel, seitlich am linken Unterschenkel nahe dem Knöchel, Motiv *(offen)*. |
+
+## Garderobe/Kleiderschrank Sängerin.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Kleiderschrank Sängerin | 11 | Entwurf | **Figur:** *(offen, Name)* · *(Entwurf)* |
+| 7 · Tattoos | 185 | offen | Kleines, spitz zulaufendes Linienmotiv, Motiv *(offen)*. Schwarz. Linker Unterarm, oben. |
+| 7 · Tattoos | 194 | offen | Schmaler Schriftzug in feiner, verbundener Schreibschrift, leicht geschwungen und waagerecht bis leicht ansteigend, Wortlaut *(offen)*. Schwarz. Direkt unter de |
 
 ## Bände/Vollprofil_Seraphina_Hudson.md (2)
 
