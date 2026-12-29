@@ -6,9 +6,9 @@ aliases: []
 tags: [firbrook, kleiderschrank]
 dokumentart: kanon
 ---
-# Kleiderschrank Männlich 2
+# Kleiderschrank Levi Keogh
 
-**Figur:** *(offen, Name)*
+**Figur:** Levi Keogh
 
 **Stilbeschreibung & Farbpalette**
 
