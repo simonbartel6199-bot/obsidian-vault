@@ -35,7 +35,7 @@ Baujahr um 1700 · Speicher mit drei Treppengiebeln nebeneinander, dunkelroter B
 - 4. Achse: Notausgang in der Mitte der Halle, ebenso.
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]]
+- [[Gartenfeld II|Gartenfeld]] · [[Levi Keogh II|Levi Keogh]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]

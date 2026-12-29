@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1651,
+ "naechste": 1652,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16547,6 +16547,15 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Notärztin am Klinikum Firbrook; Am Speicherufer"
+  },
+  {
+   "id": "F2-P-01651",
+   "seit": "2026-12-29",
+   "name": "Levi Keogh",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Levi Keogh.md",
+   "geburtsjahr": 2000,
+   "zeit": null,
+   "status": "aktiv"
   }
  ],
  "weltjahr": 2026,
