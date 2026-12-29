@@ -263,8 +263,8 @@ Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18*
 | 83 | Ferrari 499 P2 | Hypercar | AF Corse | Phil Hanson, Yifei Ye, Robert Kubica |
 | 59 | McLaren MCL-HY | Hypercar | McLaren United AS | Malthe Jakobsen, Mikkel Jensen, Grégoire Saucy |
 | 95 | McLaren MCL-HY | Hypercar | McLaren United AS | Leonardo Fornaroli, Alex Lynn, Laurens Vanthoor |
-| 66 | Ford GT41 | Hypercar | Ford Racing | Tom Blomqvist, Matt Campbell, Logan Sargeant |
-| 67 | Ford GT41 | Hypercar | Ford Racing | Sebastian Priaulx, Mike Rockenfeller, Nick Yelloly |
+| 48 | Ford GT41 | Hypercar | Ford Racing | Tom Blomqvist, Matt Campbell, Logan Sargeant |
+| 24 | Ford GT41 | Hypercar | Ford Racing | Sebastian Priaulx, Mike Rockenfeller, Nick Yelloly |
 | 93 | Peugeot 9X8 | Hypercar | Peugeot TotalEnergies | Nick Cassidy, Paul di Resta, Stoffel Vandoorne |
 | 94 | Peugeot 9X8 | Hypercar | Peugeot TotalEnergies | Loïc Duval, Théo Pourchaire, Alex Quinn |
 | 4 | Chevrolet Corvette Z06 GT3.R Evo | LMGT3 | TF Sport DK Engineering | James Cottingham, Jonny Edgar, Nicky Catsburg |

@@ -35,11 +35,11 @@ Zwei vollständige Sponsorenlooks bilden den lautesten Teil des Schranks: Rot, W
 **Laufen**  
 Die Laufsachen sind knapp und funktional, mit Sport-BHs, hoch geschnittenen Laufslips und langen Leggings. Hier tauchen die weichen Farben auf, die im Alltag fehlen: Mint, Altrosa und Hellblau. Die pinke Sportbrille setzt den kräftigsten Farbpunkt.
 
-**Gold, Blüten und lange Wellen**  
-Feine Ketten, Creolen und ein mehrfach gestochenes Ohr halten den Schmuck durchgehend in Gold. Das Tattoo aus Rose und Lilien am Unterarm greift das Blütenmotiv des Bauchnabelpiercings auf, an Hüfte und Beinen kommen feine schwarze Linien dazu. Das Haar ist lang und meist gewellt, halb hochgenommen oder als Pferdeschwanz getragen. Glatter Dutt und zwei holländische Zöpfe bilden die strenge Variante.
+**Gold, Blüten und glattes Haar**  
+Feine Ketten, Creolen und ein mehrfach gestochenes Ohr halten den Schmuck durchgehend in Gold. Das Tattoo aus Rose und Lilien am Unterarm greift das Blütenmotiv des Bauchnabelpiercings auf, an Hüfte und Beinen kommen feine schwarze Linien dazu. Das Haar ist schulterlang und glatt und sitzt meistens in einem strengen, glatten Dutt tief im Nacken. Halb hochgenommen, als Pferdeschwanz oder in Wellen trägt sie es seltener, zwei holländische Zöpfe sind die sportliche Variante.
 
 > **Gesamteindruck**  
-> Enge Tops, Rollkragen und schwarzes Leder bilden das Rückgrat, die farbigen Rennanzüge und die rote Spitze setzen die Kontrapunkte, feiner Goldschmuck, das Blütentattoo und lange Wellen runden ab.
+> Enge Tops, Rollkragen und schwarzes Leder bilden das Rückgrat, die farbigen Rennanzüge und die rote Spitze setzen die Kontrapunkte, feiner Goldschmuck, das Blütentattoo und glattes, schulterlanges Haar runden ab.
 
 ---
 
@@ -150,31 +150,31 @@ Marke: Alpinestars (Logo auf Handrücken und Stulpe)
 *„als Ergänzung zu offen getragenem Haar – keine davon ist verbindlich“*
 
 **6 · a · HALBOFFEN GEDREHT**  
-Sehr lang, zwei seitliche Partien nach hinten eingedreht und am Hinterkopf zusammengeführt, ohne sichtbaren Scheitel, Längen offen in weichen Wellen.
+Schulterlang, zwei seitliche Partien nach hinten eingedreht und am Hinterkopf zusammengeführt, ohne sichtbaren Scheitel, Längen offen in weichen Wellen.
 
 **6 · b · HALBOFFEN MIT KNOTEN**  
-Lang, Deckhaar locker zurückgenommen und am Hinterkopf zu einem kleinen Knoten geschlungen, ohne sichtbaren Scheitel, Längen offen mit leicht gewellten Spitzen.
+Schulterlang, Deckhaar locker zurückgenommen und am Hinterkopf zu einem kleinen Knoten geschlungen, ohne sichtbaren Scheitel, Längen offen mit leicht gewellten Spitzen.
 
 **6 · c · HALBOFFEN MIT KLEINER KLAMMER**  
-Sehr lang, Deckhaar eingedreht und hoch am Hinterkopf mit einer kleinen cremefarbenen Klammer gefasst, Längen in großen Wellen, schmale lose Strähne an der Stirn.
+Schulterlang, Deckhaar eingedreht und hoch am Hinterkopf mit einer kleinen cremefarbenen Klammer gefasst, Längen in weichen Wellen, schmale lose Strähne an der Stirn.
 
 **6 · d · HOHER PFERDESCHWANZ**  
-Sehr lang, hoch am Oberkopf gebunden, Ansatz glatt zurückgenommen, ohne Scheitel, Längen leicht gewellt, längere lose Strähnen am Gesicht.
+Schulterlang, hoch am Oberkopf gebunden, Ansatz glatt zurückgenommen, ohne Scheitel, Längen leicht gewellt, längere lose Strähnen am Gesicht.
 
 **6 · e · LOCKIGER PFERDESCHWANZ**  
-Lang, hoch angesetzter, voluminöser Pferdeschwanz, Seiten in weichen Bögen über den Ansatz gelegt, Längen in großen Locken, lose Strähnen an der Stirn.
+Schulterlang, hoch angesetzter, voluminöser Pferdeschwanz, Seiten in weichen Bögen über den Ansatz gelegt, Längen in großen Locken, lose Strähnen an der Stirn.
 
 **6 · f · TIEFER PFERDESCHWANZ GEDREHT**  
-Lang, auf halber Höhe am Hinterkopf gebunden, Seitenpartien eingedreht, Ansatz mit einer Haarsträhne umwickelt, Oberkopf locker mit Volumen, Längen in Korkenzieherlocken, gewellte Strähnen am Gesicht.
+Schulterlang, auf halber Höhe am Hinterkopf gebunden, Seitenpartien eingedreht, Ansatz mit einer Haarsträhne umwickelt, Oberkopf locker mit Volumen, Längen in Korkenzieherlocken, gewellte Strähnen am Gesicht.
 
 **6 · g · GLATTER DUTT**  
-Lang, straff zurückgenommen und am Hinterkopf zu einem Dutt aus breiten, verschlungenen Strähnen gesteckt, ohne Scheitel, glänzend glatter Ansatz.
+Schulterlang, straff zurückgenommen und tief im Nacken zu einem Dutt aus breiten, verschlungenen Strähnen gesteckt, ohne Scheitel, glänzend glatter Ansatz.
 
 **6 · h · EINGESCHLAGEN MIT HAARKLAMMER**  
-Lang, am Hinterkopf senkrecht eingedreht und mit einer großen, geriffelten Klammer in Mint gehalten, glatt zurückgenommen, ohne Scheitel.
+Schulterlang, am Hinterkopf senkrecht eingedreht und mit einer großen, geriffelten Klammer in Mint gehalten, glatt zurückgenommen, ohne Scheitel.
 
 **6 · i · ZWEI HOLLÄNDISCHE ZÖPFE**  
-Lang, zwei plastisch aufliegende Zöpfe vom Haaransatz bis über die Schultern geflochten, Mittelscheitel, kurze offene Enden.
+Schulterlang, zwei plastisch aufliegende Zöpfe vom Haaransatz bis auf die Schultern geflochten, Mittelscheitel, kurze offene Enden.
 
 ---
 
@@ -185,27 +185,25 @@ Lang, zwei plastisch aufliegende Zöpfe vom Haaransatz bis über die Schultern g
 **7 · a · ROSE UND LILIEN**  
 Senkrechte Ranke aus drei Lilienblüten und einer Rose mit Blättern und kleinen Knospenzweigen, feine Linien mit weicher Schattierung, Blüten in Rosa, Blattwerk in Schwarz-Grau, linker Unterarm innen, von unterhalb der Ellenbeuge bis über das Handgelenk.
 
-*(Entwurf: 7 · b bis 7 · e)*
-
 **7 · b · SYMBOLREIHE**  
-Senkrechte Reihe einzelner Symbole, von oben nach unten: Punkte, ornamentales Pflanzenmotiv mit länglicher Spitze und rundlichen Elementen, Sonne mit Strahlen, Waage-Symbol, mehrstrahliger, länglicher Stern und ornamentale Hand mit nach oben gerichteten Fingern, dazwischen kleine Punkte. Fineline, überwiegend schwarz, von der seitlichen Hüfte über den äußeren Oberschenkel, Seite *(offen)*.
+Senkrechte Reihe einzelner Symbole, von oben nach unten: Punkte, ornamentales Pflanzenmotiv mit länglicher Spitze und rundlichen Elementen, Sonne mit Strahlen, Waage-Symbol, mehrstrahliger, länglicher Stern und ornamentale Hand mit nach oben gerichteten Fingern, dazwischen kleine Punkte. Fineline, überwiegend schwarz, von der rechten seitlichen Hüfte über den äußeren rechten Oberschenkel.
 
 **7 · c · SCHRIFTZUG OBERSCHENKEL**  
-Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, schwarz, quer bis leicht diagonal und leicht geschwungen über die Vorderseite eines Oberschenkels, Seite und Wortlaut *(offen)*.
+Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, schwarz, quer bis leicht diagonal und leicht geschwungen über die Vorderseite des linken Oberschenkels, Wortlaut *(offen)*.
 
 **7 · d · SCHRIFTZUG KNIE**  
-Kleiner Schriftzug, blass, unmittelbar oberhalb eines Knies, Seite und Wortlaut *(offen)*.
+Kleiner Schriftzug, blass, unmittelbar oberhalb des rechten Knies, Wortlaut *(offen)*.
 
 **7 · e · LINIENMOTIV KNÖCHEL**  
-Kleines Linienmotiv, dunkel, seitlich am Unterschenkel nahe dem Knöchel, Seite und Motiv *(offen)*.
+Kleines Linienmotiv, dunkel, seitlich am linken Unterschenkel nahe dem Knöchel, Motiv *(offen)*.
 
 | Stelle | Tattoo |
 |---|---|
 | Linker Unterarm innen | Rose und Lilien |
-| Seitliche Hüfte und äußerer Oberschenkel | Symbolreihe |
-| Oberschenkel vorn | Schriftzug Oberschenkel |
-| Oberhalb des Knies | Schriftzug Knie |
-| Seitlich nahe dem Knöchel | Linienmotiv Knöchel |
+| Rechte seitliche Hüfte und rechter äußerer Oberschenkel | Symbolreihe |
+| Linker Oberschenkel vorn | Schriftzug Oberschenkel |
+| Oberhalb des rechten Knies | Schriftzug Knie |
+| Links seitlich nahe dem Knöchel | Linienmotiv Knöchel |
 
 ---
 
@@ -291,7 +289,7 @@ Königsblau auf Hautton, Bügel-BH mit Blütenstickerei auf transparentem Tüll,
 
 **8 · IV · e · SPITZEN-SET LOUNGE**  
 Leuchtendes Rot, Balconette-Bügel-BH mit transparenten Körbchen, fein gezacktem Abschluss, schmalem Mittelsteg mit tropfenförmiger Aussparung und schmalen Trägern, dazu ein hoch ausgeschnittener Slip mit V-förmigem Bund, dreieckiger Vorderpartie und schmal eingefassten Beinausschnitten, florale Spitze mit Blüten und Blättern und feinmaschiges Netz, elastische Bündchen.  
-Marke: Lounge (weißer Schriftzug auf Unterbrustband und Slipbund) *(Entwurf)*
+Marke: Lounge (weißer Schriftzug auf Unterbrustband und Slipbund)
 
 ### V · Laufbekleidung
 
