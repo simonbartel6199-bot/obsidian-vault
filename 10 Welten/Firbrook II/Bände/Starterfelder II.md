@@ -263,7 +263,7 @@ Lauf über 8 Stunden, **37** Wagen in zwei Klassen: Hypercar **19**, LMGT3 **18*
 | 83 | Ferrari 499 P2 | Hypercar | AF Corse | Phil Hanson, Yifei Ye, Robert Kubica |
 | 59 | McLaren MCL-HY | Hypercar | McLaren United AS | Malthe Jakobsen, Mikkel Jensen, Grégoire Saucy |
 | 95 | McLaren MCL-HY | Hypercar | McLaren United AS | Leonardo Fornaroli, Alex Lynn, Laurens Vanthoor |
-| 48 | Ford GT41 | Hypercar | Ford Racing | Tom Blomqvist, Matt Campbell, Logan Sargeant |
+| 48 | Ford GT41 | Hypercar | Ford Racing | Tom Blomqvist, Fiora Lozano (25), Logan Sargeant |
 | 24 | Ford GT41 | Hypercar | Ford Racing | Sebastian Priaulx, Mike Rockenfeller, Nick Yelloly |
 | 93 | Peugeot 9X8 | Hypercar | Peugeot TotalEnergies | Nick Cassidy, Paul di Resta, Stoffel Vandoorne |
 | 94 | Peugeot 9X8 | Hypercar | Peugeot TotalEnergies | Loïc Duval, Théo Pourchaire, Alex Quinn |
@@ -309,7 +309,7 @@ Ein Rennen über 55 Runden, **24** Wagen, zwölf Teams mit je zwei; Serie und FB
 | 33 | Ford Mustang GT3 Evo | Glenrowan GT, Glenrowan | Nathaniel Sharp (41) |
 | 34 | Ford Mustang GT3 Evo | Glenrowan GT, Glenrowan | Malie Doherty (22) |
 | 48 | Corvette Z06 GT3.R | FBM Racing, Firbrook | Sadie Redmond (24) |
-| 87 | Corvette Z06 GT3.R | FBM Racing, Firbrook | *(offen)* |
+| 87 | Corvette Z06 GT3.R | FBM Racing, Firbrook | Fiora Lozano (25) |
 | 58 | McLaren 720S GT3 Evo | Protheroe Motorsport, Candlewick | Alexis Donovan (28) |
 | 59 | McLaren 720S GT3 Evo | Protheroe Motorsport, Candlewick | Fergie Protheroe (38) |
 | 63 | Lamborghini Temerario GT3 | Squadra Bellini, Hohenstein | Leire Bellini (41) |

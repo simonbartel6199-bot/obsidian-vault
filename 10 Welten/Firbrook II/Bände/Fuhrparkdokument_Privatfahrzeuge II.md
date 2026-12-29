@@ -116,7 +116,7 @@ Alle drei gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klasse
 
 #### Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13
 
-- **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot.
+- **Team und Fahrerin:** FBM Racing, Fiora Lozano, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot.
 - **Renningenieur:** Clayton Leblanc.
 - **Motor und Antrieb:** 5,5-l-V8-Saugmotor als Mittelmotor, je nach Leistungsausgleich rund 500 bis 600 PS; sequentielles Sechsganggetriebe, Hinterradantrieb.
 - **Masse:** rund 1.240 kg.

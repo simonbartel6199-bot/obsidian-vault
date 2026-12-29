@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1655,
+ "naechste": 1656,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16587,6 +16587,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Schichtführerin in der Leitstelle"
+  },
+  {
+   "id": "F2-P-01655",
+   "seit": "2026-12-29",
+   "name": "Fiora Lozano",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Fiora Lozano.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "48; 87; Fahrer; Fahrerin, Startnummer 87"
   }
  ],
  "weltjahr": 2026,

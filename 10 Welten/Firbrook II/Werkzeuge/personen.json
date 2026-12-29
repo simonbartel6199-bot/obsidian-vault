@@ -23015,6 +23015,20 @@
   "art": "zelle"
  },
  {
+  "name": "Fiora Lozano",
+  "alter": 25,
+  "rolle": "48",
+  "text": "Ford GT41 · Hypercar · Ford Racing",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 7 · WEC",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 7 · WEC"
+  ],
+  "zeile": 266,
+  "art": "zelle"
+ },
+ {
   "name": "Keylam Israel",
   "alter": 50,
   "rolle": "2",
@@ -23250,6 +23264,20 @@
    "Kapitel 8 · Firestone GT Series"
   ],
   "zeile": 311,
+  "art": "zelle"
+ },
+ {
+  "name": "Fiora Lozano",
+  "alter": 25,
+  "rolle": "87",
+  "text": "Corvette Z06 GT3.R · FBM Racing, Firbrook",
+  "band": "Starterfelder",
+  "abschnitt": "Kapitel 8 · Firestone GT Series",
+  "kopf": [
+   "Starterfelder · Rennen am Glenhaven Ring",
+   "Kapitel 8 · Firestone GT Series"
+  ],
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -32943,6 +32971,21 @@
   "art": "zelle"
  },
  {
+  "name": "Fiora Lozano",
+  "alter": 25,
+  "rolle": "Fahrer",
+  "text": "",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.2 · FBM Racing, Firbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.2 · FBM Racing, Firbrook"
+  ],
+  "zeile": 312,
+  "art": "zelle"
+ },
+ {
   "name": "Sadie Redmond",
   "alter": 24,
   "rolle": "Fahrer",
@@ -33000,6 +33043,21 @@
    "6.2 · FBM Racing, Firbrook"
   ],
   "zeile": 316,
+  "art": "prosa"
+ },
+ {
+  "name": "Fiora Lozano",
+  "alter": 25,
+  "rolle": "Fahrerin, Startnummer 87",
+  "text": "Sie kommt von außerhalb und fährt die weiße Valvoline-Corvette. In der WEC sitzt sie außerdem im Werkswagen von Ford, und liegen beide Rennen auf einem Wochenende, geht die WEC vor. Dann springt bei FBM Racing jemand für sie ein. Am Funk ist sie frech, solange alles gut läuft. Wird sie höflich, rennt die Box.",
+  "band": "Vereinsbuch_Motorsport",
+  "abschnitt": "6.2 · FBM Racing, Firbrook",
+  "kopf": [
+   "Vereinsbuch Motorsport · Automobilclub Salzpass",
+   "Kapitel 6 · Firestone GT Series",
+   "6.2 · FBM Racing, Firbrook"
+  ],
+  "zeile": 318,
   "art": "prosa"
  },
  {

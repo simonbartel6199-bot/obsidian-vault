@@ -1,14 +1,14 @@
 ---
 typ: kleiderschrank
-figur:
+figur: F2-P-01655
 welt: "[[Firbrook II|Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
 dokumentart: kanon
 ---
-# Kleiderschrank Corvette-Fahrerin
+# Kleiderschrank Fiora Lozano
 
-**Figur:** *(offen, Name)*
+**Figur:** Fiora Lozano (F2-P-01655)
 
 **Stilbeschreibung & Farbpalette**
 
