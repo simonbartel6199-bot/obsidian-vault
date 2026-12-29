@@ -18,7 +18,7 @@ dokumentart: kanon
 
 ## 2 · Stilbeschreibung
 
-*Deathcore-Shirts und schwarze Hosen für den Tag, Punkte und Swingröcke für den Abend, dazwischen viel Spitze und Gold.*
+*Deathcore-Shirts und schwarze Hosen, Punkte und Swingröcke, beides im Alltag, dazwischen viel Spitze und Gold.*
 
 **Bandshirts, Hoodies und Schwarz**  
 Das Rückgrat: weite Shirts und Hoodies mit Bandlogos aus dem Metal, dazu ein verwaschenes ärmelloses Shirt. Unten bleibt es schwarz und meist eng, mit Destroyed-Jeans, schmaler Stoffhose und ausgestellten Leggings. Die gekürzte Bikerjacke, Chelsea-Boots und mehrreihige Lederarmbänder führen die Linie weiter.
@@ -27,7 +27,7 @@ Das Rückgrat: weite Shirts und Hoodies mit Bandlogos aus dem Metal, dazu ein ve
 Knoten-Shirt und Knotenbluse enden an der Taille und gehören zu Jeansshorts, Jeansrock und dem Minirock mit Knopfreihe. Grau, Salbeigrün und Blau lockern das Schwarz auf, Strumpfhosen in Schwarz und Dunkelbraun machen die Röcke wandelbar. Trenchcoat und weite Stoffhose bringen mit Camel und Beige einen ruhigen Gegenton.
 
 **Punkte und Swingröcke**  
-Zum Ausgehen wechselt der Stil in die Fünfziger: Zehn der dreizehn Ausgehkleider sind gepunktet, fast alle betonen die Taille und lassen die Schultern frei. Die Röcke schwingen in Mini- oder Midilänge, die Farben reichen von Rot und Königsblau bis Türkis, Mint und Rosa. Das bodenlange Ballkleid aus Tüll steht als einzelnes großes Stück daneben.
+An anderen Tagen und zum Ausgehen wechselt der Stil in die Fünfziger: Zehn der dreizehn Ausgehkleider sind gepunktet, fast alle betonen die Taille und lassen die Schultern frei. Die Röcke schwingen in Mini- oder Midilänge, die Farben reichen von Rot und Königsblau bis Türkis, Mint und Rosa. Das bodenlange Ballkleid aus Tüll steht als einzelnes großes Stück daneben.
 
 **Spitze und Bademode**  
 Die Dessous-Sets kommen überwiegend mit Strapsgürtel, aus Tüll, Stickerei und floraler Spitze, in Schwarz, Rot, Blautönen, Rosa, Grün und Grau. Die Bademode ist farblich ruhiger und lebt vom Schnitt: offene Taille, tiefer Schlitz, hohe Hose, Ketten- oder Perlendetail.
