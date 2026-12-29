@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**17 Entwürfe, 59 offene Punkte in 11 Dateien.**
+**19 Entwürfe, 59 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -72,6 +72,18 @@ dokumentart: arbeit
 | 3 · Wohnorte | 46 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 50 | offen | *(offen)* |
 
+## Bände/Vollprofil_Simon_Bartel.md (7)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
+| VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
+| VII · Freunde | 133 | Entwurf | - **Levi Keogh (26)** *(Entwurf)* stand an einem Freitag im Herbst 2024 im Lager 9 an der Rückwand, genau auf Simons Platz und im selben Shirt. Keiner von beide |
+| X · Lieblingsorte und Hobbys | 187 | Entwurf | **Das Bandprojekt** *(Entwurf)***.** Seit dem Herbst 2024 kommt Levi Keogh mit seiner Gitarre in den Anbau. Meistens spielen sie Pop und Weihnachtsmusik, die We |
+| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+| XII · Ausstattung | 230 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
+| XII · Ausstattung | 231 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
+
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (7)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -93,16 +105,6 @@ dokumentart: arbeit
 | Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 40 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
 | Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 47 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 | Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 108 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
-
-## Bände/Vollprofil_Simon_Bartel.md (5)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
-| VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
-| XI · Essen und Ernährung | 213 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
-| XII · Ausstattung | 227 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
-| XII · Ausstattung | 228 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 

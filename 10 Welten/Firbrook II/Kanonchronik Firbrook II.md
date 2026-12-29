@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-29 · `205bde47` Firbrook II: Bandprojekt Sound und Stil abgelegt, Levi Keogh bei Simon Bartel als Entwurf
+
+**Personen** (1)
+
+- **neu:** Levi Keogh (person) – Alter 26; Ämter *(Entwurf)* stand an einem Freitag im Herbst 2024 im Lager 9 an der Rückwand
+
 ## 2026-12-29 · `fb08c984` Firbrook II: Vollprofil Seraphina Hudson im Vault, alle zugehörigen Bände nachgezogen
 
 **Personen** (1)
