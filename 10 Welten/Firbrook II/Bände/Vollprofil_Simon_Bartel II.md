@@ -185,6 +185,8 @@ dokumentart: kanon
 
 **Metal.** Metal läuft bei ihm immer irgendwo mit. Zu den Favoriten gehören Heaven Shall Burn, Trivium, Shadow of Intent, Fit for an Autopsy, Knocked Loose, Whitechapel, Wolves in the Throne Room, Gojira, The Butcher Sisters, Thrown, Infant Annihilator, Lorna Shore, Paleface Swiss, Gaerea, Kanonenfieber und Thy Art Is Murder. Zu Konzerten geht er ins [[Buch_der_kleinen_Vereine II#Lager 9|Lager 9]] am Idriskai. Dort steht er hinten an der Wand, sieht dem Schlagzeuger auf die Füße und geht zufrieden und halb taub nach Hause.
 
+**Filme und Serien.** *(Entwurf)* Im Wohnzimmer steht neben den Platten ein zweites Regal, und wer Simon verstehen will, kann dort anfangen. Ein ganzes Fach gehört den Kriegsfilmen. Die sieht er allein, bis zum Ende des Abspanns, und danach ist er eine Weile still. Am meisten bedeutet ihm „Hacksaw Ridge“, weil da einer ohne Waffe in die Schlacht geht und die Verwundeten herausholt. Eine Reihe darunter wird es albern: „The Office“, „Parks and Recreation“ und „Anchorman“ kann er mitsprechen, und er tut es auch. „Don Camillo“ hat er komplett. Ein Pfarrer streitet dort mit dem kommunistischen Bürgermeister, und Simon gibt am liebsten beiden recht. Alles, was einen Motor hat, steht griffbereit, von „Knight Rider“ bis „Le Mans 66“. Dass er bei Firglen Racing ausgerechnet mit Ricky Trickle und Cole Bobby zusammenarbeitet, hält er seit „Tage des Donners“ und „Talladega Nights“ für den besten Zufall seines Lebens. Und dann sind da die Naturdokus. Nach einem Abend mit „Planet Erde“ kann er dem Hellcat am nächsten Morgen kaum in die Scheinwerfer sehen. Die ganze Sammlung steht in Kapitel XII.
+
 **Gojira.** Seine Husky-Hündin ist zwei Jahre alt, grau und weiß, mit dunkler Maske und blauen Augen. Sie heißt nach der Band und ist freundlicher, als der Name vermuten lässt. Auf der Kehrrunde fährt sie im Land Cruiser mit, und in Kirchacker fragen die Leute zuerst nach ihr. Nachmittags laufen die beiden über [[Viertelband_Kirchacker II#Die Straßen|Muirnes Trift]] hinaus auf die Feldwege, selten unter einer Stunde und bei jedem Wetter. Je kälter es ist, desto besser gelaunt ist sie. An Rennwochenenden nehmen sie seine Eltern.
 
 **Das Meer.** Jedes Jahr im Mai, bevor die Rennen anfangen, leiht er sich bei einem Händler einen Campingbus und fährt eine Woche allein ans Meer, seit zwei Jahren mit Gojira. Er steht früh auf, läuft mit ihr die Küste entlang und redet tagelang kaum ein Wort. Vom Leuchtturm bis zum Campingbus trägt er diese Woche auf den Armen.
@@ -236,6 +238,7 @@ dokumentart: kanon
 | **Teleobjektiv** | Nikkor Z 70-200 mm f/2.8 VR S | lichtstark und gegen Regen und Staub abgedichtet; damit holt er die 11 auch vom anderen Ende der Kurve groß ins Bild | bei der Kamera |
 | **Plattenspieler** | — | dazu ein Regal voller Metalplatten | im Wohnzimmer |
 | **Seine erste Metalplatte** | — | stammt aus dem Regal seiner Mutter, die sie seit Jahren zurückhaben will | im Plattenregal, ganz vorne |
+| **Filmregal** | — | *(Entwurf)* vier Fächer für Filme, Kriegsfilme, Serien und Dokus, die Titel stehen unter der Tabelle | im Wohnzimmer, neben den Platten |
 | **Lottoschein** | Kopie | der Schein vom Spiel 77 mit den 77.777 Euro, inzwischen etwas verblichen | am Kühlschrank |
 | **Topf** | Gusseisen, groß | darin landet unter der Woche das ganze Abendessen | auf dem Herd |
 | **Grill** | Backstein und Kunststein, selbst gemauert, 190 cm breit, mit Abzug 252 cm hoch | 90-cm-Rost, in der Höhe verstellbar, für Holz und Holzkohle, breite Ablagen; den Abzug kehrt er selbst, und für eine Zwischenlösung ist das Ganze ziemlich schwer | hinter dem Haus |
@@ -250,6 +253,12 @@ dokumentart: kanon
 | **Meldeempfänger** | der Wehr | — | bei ihm, zu Hause neben der Haustür |
 
 Antrieb, Maße und Massen der beiden Autos führt das [[Fuhrparkdokument_Privatfahrzeuge II#Simon Bartel|Fuhrparkdokument Privatfahrzeuge]].
+
+**Die Filmsammlung.** *(Entwurf)*
+- **Filme:** Beverly Hills Cop (alle) · Per Anhalter durch die Galaxis · Don Camillo (alle) · The Dark Knight (Trilogie) · The Batman · Tage des Donners · Mission: Impossible (alle) · Top Gun (1 und 2) · Jagd auf Roter Oktober · Red Sparrow · Forrest Gump · Ocean's (alle) · Zurück in die Zukunft · Bullet Train · Le Mans 66 · Star Wars (1 bis 6 und Rogue One) · Deadpool (alle) · Harry Potter (alle) · Indiana Jones (alle) · Talladega Nights · Anchorman · Der Herr der Ringe (alle) · Der Hobbit (alle) · Fluch der Karibik (alle)
+- **Kriegsfilme:** Im Westen nichts Neues (neue Verfilmung) · Apocalypse Now · Geboren am 4. Juli · Midway · Inglourious Basterds · Der Soldat James Ryan · Dunkirk · Jojo Rabbit · Herz aus Stahl · Hacksaw Ridge · 1917 · Der schmale Grat · Der längste Tag · Wir waren Helden
+- **Serien:** Doctor Who (Staffel 1 bis 11) · Game of Thrones (alle) · House of the Dragon (1 und 2) · Knight Rider (alle) · The Office (alle) · Parks and Recreation · Firefly · Friends · Peaky Blinders
+- **Dokus:** Planet Erde (1 bis 3) · Unsere Erde (1 und 2) · Ein perfekter Planet · Sieben Kontinente, ein Planet · Unser blauer Planet (1 und 2) · Die Planeten · Frozen Planet
 
 **Der Hund.** Gojira, Siberian-Husky-Hündin, freundlich, sanftmütig und kontaktfreudig, kein Wachhund. Zwei Jahre alt, grau und weiß mit dunkler Maske, blaue Augen.
 
