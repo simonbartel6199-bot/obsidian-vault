@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 54 offene Punkte in 10 Dateien.**
+**18 Entwürfe, 54 offene Punkte in 10 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -70,17 +70,16 @@ dokumentart: arbeit
 | 3 · Wohnorte | 44 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 48 | offen | *(offen)* |
 
-## Bände/Vollprofil_Simon_Bartel.md (7)
+## Bände/Vollprofil_Simon_Bartel.md (6)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
 | VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
+| X · Lieblingsorte und Hobbys | 184 | Entwurf | **Schlagzeug.** *(Entwurf)* Sein erstes Set bekam er mit zwölf, gebraucht und viel zu laut für das kleine Haus in der Bunten Reihe. Unterricht hatte er nie, er  |
 | XI · Essen und Ernährung | 213 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
 | XII · Ausstattung | 227 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 228 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
-| XII · Ausstattung | 241 | Entwurf | / **Filmregal** / — / *(Entwurf)* vier Fächer für Filme, Kriegsfilme, Serien und Dokus, die Titel stehen unter der Tabelle / im Wohnzimmer, neben den Platten / |
-| XII · Ausstattung | 257 | Entwurf | **Die Filmsammlung.** *(Entwurf)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
 
