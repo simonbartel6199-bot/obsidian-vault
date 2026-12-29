@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**19 Entwürfe, 59 offene Punkte in 11 Dateien.**
+**21 Entwürfe, 62 offene Punkte in 12 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -105,6 +105,16 @@ dokumentart: arbeit
 | Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 40 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
 | Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 47 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 | Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 108 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+
+## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Übersicht | 20 | offen | / Charlène Keogh / 31 / Levis ältere Schwester / *(offen)* / |
+| Charlène Keogh | 26 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
+| VII · Eigenheiten | 70 | offen | *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 
