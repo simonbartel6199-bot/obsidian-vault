@@ -172,7 +172,7 @@ Achteckiger Herdkocher, Fineline mit schwarz gefülltem Griff, schwarz, rechter 
 
 ## 8 · Inventar im Detail
 
-*34 Kleidungsstücke in fünf Kategorien: drei für den Alltag, dann Ausgehen und Dessous.*
+*35 Kleidungsstücke in fünf Kategorien: drei für den Alltag, dann Ausgehen und Dessous.*
 
 ### I · Alltag · Kleider
 

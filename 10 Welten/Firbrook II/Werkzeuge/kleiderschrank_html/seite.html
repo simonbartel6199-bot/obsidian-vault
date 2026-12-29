@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kleiderschrank %%NAME%%</title>
+<style>
+/* Design-System Firbrook II: Stadtfarben Tannengrün, Rot und Lärchengold auf Papier. Gilt für alle Kleiderschrank-Seiten. */
+:root{--papier:#F8F5EC;--papier2:#EFEADB;--tinte:#1E4D2B;--text:#26302A;--kalk:#C9A227;--rot:#C8102E;--linie:#D3CAB0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--papier);color:var(--text);font:17px/1.55 Georgia,"Times New Roman",serif;overflow-wrap:break-word}
+header,main{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding-top:36px;padding-bottom:20px}
+.kicker{margin:0;color:var(--rot);font-size:.95rem}
+h1{margin:.2em 0 .4em;font-size:clamp(2rem,8vw,3.1rem);line-height:1.1;font-style:italic;font-weight:400;color:var(--tinte)}
+header p:last-child{margin-bottom:0}
+nav{position:sticky;top:0;z-index:2;background:var(--papier);border-top:3px solid var(--kalk);border-bottom:1px solid var(--linie)}
+nav div{max-width:760px;margin:0 auto;padding:8px 18px;display:flex;gap:8px;overflow-x:auto}
+nav a{flex:none;padding:8px 12px;border:1px solid var(--linie);border-radius:4px;background:var(--papier2);color:var(--tinte);text-decoration:none;font-size:.95rem}
+nav a.aktiv{border-color:var(--kalk);box-shadow:inset 0 -3px var(--kalk)}
+section{padding-top:32px}
+h2{margin:0;font-weight:400;font-style:italic;font-size:1.7rem;color:var(--tinte)}
+section>p{margin:.4em 0 1em}
+article{background:var(--papier2);border:1px solid var(--linie);border-radius:6px;padding:16px;margin:0 0 14px}
+.nr{color:var(--rot);font-size:.95rem}
+h3{margin:.1em 0 .7em;font-size:1.12rem;line-height:1.35}
+h3 span{display:block}
+h3 small{font-weight:400;font-size:.88rem;color:#5B6158}
+button{font:inherit;min-height:44px;padding:8px 18px;border:0;border-radius:4px;background:var(--tinte);color:#fff;cursor:pointer}
+button.ok{background:var(--kalk);color:#1b1b12}
+:focus-visible{outline:3px solid var(--kalk);outline-offset:2px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--tinte);padding:8px 0}
+pre{margin:6px 0 0;padding:14px;background:var(--papier);border:1px solid var(--linie);border-radius:4px;white-space:pre-wrap;font:15px/1.55 Georgia,serif}
+aside{margin:32px 0 48px;padding:16px 18px;border:1px solid var(--kalk);border-radius:6px}
+aside h2{font-size:1.3rem}aside ul{margin:.5em 0 0;padding-left:1.2em}
+</style>
+</head>
+<body>
+<header>
+<p class="kicker">%%KICKER%%</p>
+<h1>Kleiderschrank %%NAME%%</h1>
+<p id="intro"></p>
+</header>
+<nav aria-label="Gruppen"><div id="sprung"></div></nav>
+<main id="inhalt"></main>
+<script>
+const GRUPPEN = %%GRUPPEN%%;
+const CARDS = %%CARDS%%;
+const HINWEISE = %%HINWEISE%%;
+const el = (t, text, klasse) => { const e = document.createElement(t); if (text) e.textContent = text; if (klasse) e.className = klasse; return e; };
+async function kopieren(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+  const f = document.createElement("textarea");
+  f.value = text; f.style.position = "fixed"; f.style.opacity = "0"; f.setAttribute("readonly", "");
+  document.body.appendChild(f); f.select(); f.setSelectionRange(0, text.length);
+  let ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
+  f.remove(); return ok;
+}
+document.getElementById("intro").textContent = CARDS.length + " Outfits als fertige Bildprompts auf Englisch. Ein Tipp auf „Prompt kopieren“ legt den ganzen Text in die Zwischenablage.";
+const inhalt = document.getElementById("inhalt"), sprung = document.getElementById("sprung");
+GRUPPEN.forEach((g, i) => {
+  const a = el("a", g.name); a.href = "#g" + i; sprung.append(a);
+  const s = el("section"); s.id = "g" + i; s.append(el("h2", g.name), el("p", g.text));
+  CARDS.filter(c => c.gruppe === i).forEach(c => {
+    const k = el("article"), h = el("h3");
+    c.stuecke.forEach(x => { const z = el("span", x.titel + " "); z.append(el("small", x.id)); h.append(z); });
+    const b = el("button", "Prompt kopieren"); b.type = "button";
+    b.addEventListener("click", async () => {
+      const ok = await kopieren(c.prompt);
+      b.textContent = ok ? "Kopiert" : "Bitte unten markieren"; b.classList.toggle("ok", ok);
+      if (!ok) d.open = true;
+      setTimeout(() => { b.textContent = "Prompt kopieren"; b.classList.remove("ok"); }, 1800);
+    });
+    const d = el("details"); d.append(el("summary", "Prompt anzeigen"), el("pre", c.prompt));
+    k.append(el("div", "Karte " + c.nr, "nr"), h, b, d); s.append(k);
+  });
+  inhalt.append(s);
+});
+const h = el("aside"), ul = el("ul"); h.append(el("h2", "Hinweise")); HINWEISE.forEach(x => ul.append(el("li", x))); h.append(ul); inhalt.append(h);
+if ("IntersectionObserver" in window) {
+  const o = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) [...sprung.children].forEach(a => a.classList.toggle("aktiv", a.hash === "#" + e.target.id)); }), { rootMargin: "-20% 0px -70% 0px" });
+  document.querySelectorAll("section").forEach(s => o.observe(s));
+}
+</script>
+</body>
+</html>
