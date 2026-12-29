@@ -6,6 +6,31 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-29 · `e65c8ed3` Firbrook II: Vollprofil Levi Keogh im Vault, alle zugehörigen Bände nachgezogen
+
+**Personen** (5)
+
+- **neu:** Charlène Keogh (person) – Alter 31; Ämter Schichtführerin in der Leitstelle; Ort Am Betriebshof 5
+- Ciara Ramos: Ämter Wertstoffhof der Stadtwerke; Entsorgung → Wertstoffhof der Stadtwerke; Entsorgung; samstags am Wertstoffhof, auf der Bank und mit den geretteten Stühlen
+- **neu:** Forrest Gump (person) – Alter 84; Ämter Bewohner an der Netzgasse; Altwiek; Ort Fischerwiek
+- Levi Keogh: Geburtstag – → 2000-04-01; Geschwister – → Charlène Keogh; Ort – → Netzgasse 31; Ort (Art) – → Wohnung; Ämter *(Entwurf)* stand an einem Freitag im Herbst 2024 im Lager 9 an der Rückwand → Müllwerker der Stadtwerke; Entsorgung; Altwiek; Wohnort – → Netzgasse 31
+- **neu:** Steffan Marechal (person) – Alter 27; Ämter Bestattungshaus Marechal; An der Ategnatastraße; Ort Klosterbrunn
+
+**Orte und Bauwerke** (2)
+
+- **neu:** Bestattungshaus Marechal (betrieb)
+- **neu:** Netzgasse 31 (adresse)
+
+**Fahrzeuge, Teams und Feste** (7)
+
+- **neu:** Die letzte Tour vor dem Fest (termin) – Ort Altstadt; Regel 24. Dezember, 5 bis 13:15 Uhr
+- **neu:** Essen bei den Großeltern (termin) – Ort Candlewick, am Hang; Regel Sonntag 12 bis 15 Uhr
+- **neu:** Friedhofsgärtnerei (termin) – Ort Haworthstraße 4 und Hauptfriedhof (ST-32); Regel Montag bis Freitag, 13:45 bis 15 Uhr, außer vom 24. bis 26.12.
+- **neu:** Laute Nacht (termin) – Ort Lager 9, Idriskai 13–14; Regel Samstag vor Heiligabend, abends
+- **neu:** Messe (termin) – Ort Blockkirche in Glenhaven (DK-02); Regel Sonntag 10 Uhr
+- **neu:** Müllabfuhr (termin) – Ort Am Betriebshof 4 und Tour durch die Altstadt; Regel Montag bis Freitag, 5 bis 13:15 Uhr, außer vom 24. bis 26.12.
+- **neu:** Renault 5 (Renault 5 E-Tech, Ausstattung Evolution) (fahrzeug) – Typ Renault 5 E-Tech, Ausstattung Evolution
+
 ## 2026-12-29 · `205bde47` Firbrook II: Bandprojekt Sound und Stil abgelegt, Levi Keogh bei Simon Bartel als Entwurf
 
 **Personen** (1)

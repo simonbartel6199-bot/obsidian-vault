@@ -5,9 +5,9 @@ dokumentart: arbeit
 
 *Stand 2026-12-29. Erzeugt von `Werkzeuge/karte_db.py` nach jedem Push. Arbeitsliste, kein Kanon.*
 
-**Punkte auf dem Stadtplan:** Betrieb 78 von 100 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 56
+**Punkte auf dem Stadtplan:** Betrieb 78 von 101 · Organisation 7 von 20 · Verein 6 von 32 · davon abgeleitet 56
 
-## Ohne Punkt auf dem Stadtplan (80)
+## Ohne Punkt auf dem Stadtplan (81)
 
 - Krämerstraße 8 (adresse)
 - Almhütten (Gebirge) (bauwerk)
@@ -30,6 +30,7 @@ dokumentart: arbeit
 - Wohngebiet Unterstadt (bauwerk)
 - Autohaus Webb (betrieb)
 - Bauunternehmen Duffy (betrieb)
+- Bestattungshaus Marechal (betrieb) · grob über Straße, Haworthstraße
 - Brückenhaus (betrieb) · grob über Straße, Thibodeaustraße
 - Bäckerei Stollen (betrieb)
 - General Store Hynes (betrieb)

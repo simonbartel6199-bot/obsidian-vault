@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**21 Entwürfe, 62 offene Punkte in 12 Dateien.**
+**19 Entwürfe, 67 offene Punkte in 14 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -57,7 +57,7 @@ dokumentart: arbeit
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (10)
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (12)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
@@ -65,36 +65,27 @@ dokumentart: arbeit
 | 2 · Hauptfiguren | 32 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] / 6. Januar 1999 / Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Rac |
 | 2 · Hauptfiguren | 33 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] / 10. Februar 2001 / Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 / *(offen)* / |
 | 2 · Hauptfiguren | 34 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] / 29. Februar 1996 / Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin |
-| 2 · Hauptfiguren | 36 | offen | Die übrigen *(offen)*. |
-| 3 · Wohnorte | 42 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
-| 3 · Wohnorte | 43 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
-| 3 · Wohnorte | 44 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
-| 3 · Wohnorte | 46 | offen | Die übrigen *(offen)*. |
-| 4 · Wege | 50 | offen | *(offen)* |
+| 2 · Hauptfiguren | 35 | offen | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] / 1. April 2000 / Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe / *(offen)* / |
+| 2 · Hauptfiguren | 37 | offen | Die übrigen *(offen)*. |
+| 3 · Wohnorte | 43 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
+| 3 · Wohnorte | 44 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
+| 3 · Wohnorte | 45 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
+| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
+| 3 · Wohnorte | 48 | offen | Die übrigen *(offen)*. |
+| 4 · Wege | 52 | offen | *(offen)* |
 
-## Bände/Vollprofil_Simon_Bartel.md (7)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
-| VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
-| VII · Freunde | 133 | Entwurf | - **Levi Keogh (26)** *(Entwurf)* stand an einem Freitag im Herbst 2024 im Lager 9 an der Rückwand, genau auf Simons Platz und im selben Shirt. Keiner von beide |
-| X · Lieblingsorte und Hobbys | 187 | Entwurf | **Das Bandprojekt** *(Entwurf)***.** Seit dem Herbst 2024 kommt Levi Keogh mit seiner Gitarre in den Anbau. Meistens spielen sie Pop und Weihnachtsmusik, die We |
-| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
-| XII · Ausstattung | 230 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
-| XII · Ausstattung | 231 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (7)
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
 | 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
 | 1 · Kerngruppe | 22 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / *(offen)* / Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene  |
-| 3 · Was die Gruppe zusammenhält | 33 | offen | *(offen)* |
-| 4 · Die Paare | 42 | offen | Josefine und Seraphina kennen sich noch nicht. Die übrigen *(offen)*. |
-| 5 · Konstellationen | 46 | offen | *(offen)* |
-| 6 · Spitznamen und Anreden | 50 | offen | *(offen)* |
+| 1 · Kerngruppe | 23 | offen | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] (26) / *(offen)* / Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre |
+| 3 · Was die Gruppe zusammenhält | 34 | offen | *(offen)* |
+| 4 · Die Paare | 45 | offen | Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Die übrigen *(offen)*. |
+| 5 · Konstellationen | 49 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 53 | offen | *(offen)* |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (5)
 
@@ -102,9 +93,9 @@ dokumentart: arbeit
 |---|---|---|---|
 | 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
 | 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
-| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 40 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
-| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 47 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
-| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 108 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 41 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
+| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 48 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
+| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 119 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
 
 ## Bände/Kurzprofile_Umfeld_Levi_Keogh.md (5)
 
@@ -116,13 +107,23 @@ dokumentart: arbeit
 | I · Steckbrief | 33 | offen | / **Wohnort** / *(offen)* / |
 | VII · Eigenheiten | 70 | offen | *(offen)* |
 
+## Bände/Vollprofil_Simon_Bartel.md (5)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| I · Steckbrief | 21 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
+| VI · Wohnen | 122 | offen | **Straße, Hausnummer und Grundriss** *(offen)* |
+| XI · Essen und Ernährung | 216 | offen | **Unterwegs.** Auf der Kehrrunde hält er jeden Tag bei „Brot von gestern“ *(offen)*. Der Bäcker heißt so und verkauft auch genau das. Es ist günstiger, es lande |
+| XII · Ausstattung | 230 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
+| XII · Ausstattung | 231 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
+
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.1 · Die Hauptfiguren | 138 | offen | *(offen)* |
-| 3.4 · Die Hauptfiguren im Beruf | 166 | offen | *(offen)* |
-| 4.2 · Wer mit wem auf Augenhöhe redet | 189 | offen | *(offen)* |
+| 3.1 · Die Hauptfiguren | 140 | offen | *(offen)* |
+| 3.4 · Die Hauptfiguren im Beruf | 168 | offen | *(offen)* |
+| 4.2 · Wer mit wem auf Augenhöhe redet | 194 | offen | *(offen)* |
 
 ## Bände/Vereinsbuch_Motorsport.md (2)
 
@@ -143,6 +144,18 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Kapitel 8 · Firestone GT Series | 312 | offen | / 87 / Corvette Z06 GT3.R / FBM Racing, Firbrook / *(offen)* / |
+
+## Bände/Viertelband_Klosterbrunn.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Adressen | 441 | offen | / Bestattungshaus Marechal / Haworthstraße, Hausnummer *(offen)* / |
+
+## Bände/Vollprofil_Levi_Keogh.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| VI · Wohnen | 144 | offen | **Adresse.** Netzgasse 31. **Grundriss** *(offen)* |
 
 ## Erzählgrundlagen/Stimmenbuch_Firbrook.md (1)
 

@@ -1357,6 +1357,11 @@
 "f": {},
 "name": "Haselweg 12"
 },
+"F2-A-00242": {
+"art": "adresse",
+"f": {},
+"name": "Netzgasse 31"
+},
 "F2-B-00001": {
 "art": "bauwerk",
 "f": {
@@ -2356,6 +2361,11 @@
 "f": {},
 "name": "Heathcote Schornsteinfeger"
 },
+"F2-BT-00122": {
+"art": "betrieb",
+"f": {},
+"name": "Bestattungshaus Marechal"
+},
 "F2-F-00001": {
 "art": "veranstaltung",
 "f": {},
@@ -3044,6 +3054,19 @@
 "stellplatz": "Stellplatz Klosterbrunn, in der Scheune von Mildred Redfern"
 },
 "name": "Peugeot (Peugeot E-208 GTi)"
+},
+"F2-FZ-00061": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "Elektromotor, 110 kW (150 PS).",
+"art": "Kleinwagen, elektrisch",
+"ausfuehrung": "gelb mit schwarzem Dach, rote Linie an der Dachkante, zwei Bildschirme mit 10 Zoll.",
+"baujahr": "elektrischer Kleinwagen, auf Raten gekauft",
+"fahrzeugtyp": "Renault 5 E-Tech, Ausstattung Evolution",
+"privat": "Renault 5",
+"stellplatz": "Stellplatz Netzgasse 31, neben dem Haus"
+},
+"name": "Renault 5 (Renault 5 E-Tech, Ausstattung Evolution)"
 },
 "F2-G-00004": {
 "art": "dorf",
@@ -17621,7 +17644,7 @@
 "Am Betriebshof 4"
 ],
 "ort_art": "Organisation",
-"rolle": "Wertstoffhof der Stadtwerke; Entsorgung"
+"rolle": "Wertstoffhof der Stadtwerke; Entsorgung; samstags am Wertstoffhof, auf der Bank und mit den geretteten Stühlen"
 },
 "name": "Ciara Ramos"
 },
@@ -25396,9 +25419,65 @@
 "art": "person",
 "f": {
 "alter": "26",
-"rolle": "*(Entwurf)* stand an einem Freitag im Herbst 2024 im Lager 9 an der Rückwand"
+"geburtstag": "2000-04-01",
+"geschwister": [
+"Charlène Keogh"
+],
+"ort": [
+"Netzgasse 31"
+],
+"ort_art": "Wohnung",
+"rolle": "Müllwerker der Stadtwerke; Entsorgung; Altwiek",
+"wohnort": [
+"Netzgasse 31"
+]
 },
 "name": "Levi Keogh"
+},
+"F2-P-01652": {
+"art": "person",
+"f": {
+"alter": "84",
+"ort": [
+"Fischerwiek"
+],
+"ort_art": "Viertel",
+"rolle": "Bewohner an der Netzgasse; Altwiek"
+},
+"name": "Forrest Gump"
+},
+"F2-P-01653": {
+"art": "person",
+"f": {
+"alter": "27",
+"arbeit": [
+"Bestattungshaus Marechal"
+],
+"fuehrt": [
+"Bestattungshaus Marechal"
+],
+"ort": [
+"Klosterbrunn"
+],
+"ort_art": "Viertel",
+"rolle": "Bestattungshaus Marechal; An der Ategnatastraße"
+},
+"name": "Steffan Marechal"
+},
+"F2-P-01654": {
+"art": "person",
+"f": {
+"alter": "31",
+"geschwister": [
+"Levi Keogh"
+],
+"ort": [
+"Am Betriebshof 5"
+],
+"ort_art": "Organisation",
+"rolle": "Schichtführerin in der Leitstelle"
+},
+"name": "Charlène Keogh"
 },
 "F2-S-00001": {
 "art": "straße",
@@ -29296,6 +29375,54 @@
 "regel": "Samstag und Sonntag der Rennwochenenden der Tourenwagen"
 },
 "name": "Ärztin im Medical Car"
+},
+"F2-T-00394": {
+"art": "termin",
+"f": {
+"ort": "Am Betriebshof 4 und Tour durch die Altstadt",
+"regel": "Montag bis Freitag, 5 bis 13:15 Uhr, außer vom 24. bis 26.12."
+},
+"name": "Müllabfuhr"
+},
+"F2-T-00395": {
+"art": "termin",
+"f": {
+"ort": "Haworthstraße 4 und Hauptfriedhof (ST-32)",
+"regel": "Montag bis Freitag, 13:45 bis 15 Uhr, außer vom 24. bis 26.12."
+},
+"name": "Friedhofsgärtnerei"
+},
+"F2-T-00396": {
+"art": "termin",
+"f": {
+"ort": "Blockkirche in Glenhaven (DK-02)",
+"regel": "Sonntag 10 Uhr"
+},
+"name": "Messe"
+},
+"F2-T-00397": {
+"art": "termin",
+"f": {
+"ort": "Candlewick, am Hang",
+"regel": "Sonntag 12 bis 15 Uhr"
+},
+"name": "Essen bei den Großeltern"
+},
+"F2-T-00398": {
+"art": "termin",
+"f": {
+"ort": "Lager 9, Idriskai 13–14",
+"regel": "Samstag vor Heiligabend, abends"
+},
+"name": "Laute Nacht"
+},
+"F2-T-00399": {
+"art": "termin",
+"f": {
+"ort": "Altstadt",
+"regel": "24. Dezember, 5 bis 13:15 Uhr"
+},
+"name": "Die letzte Tour vor dem Fest"
 },
 "F2-TM-00001": {
 "art": "team",
