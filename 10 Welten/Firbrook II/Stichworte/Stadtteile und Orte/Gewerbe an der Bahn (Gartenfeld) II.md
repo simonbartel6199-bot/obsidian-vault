@@ -39,6 +39,8 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
   - [[Viertelband_Gartenfeld II#13 · Menschen|Viertelband_Gartenfeld › 13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]
+- [[Kurzprofile_Umfeld_Élianne_Beauchamp II|Kurzprofile_Umfeld_Élianne_Beauchamp]]
+  - [[Kurzprofile_Umfeld_Élianne_Beauchamp II#I · Steckbrief|Kurzprofile_Umfeld_Élianne_Beauchamp › I · Steckbrief]]
 - [[Oertliches_Netz_Gartenfeld II|Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld II#1 · Notation und Zuschnitt|Oertliches_Netz_Gartenfeld › 1 · Notation und Zuschnitt]]
   - [[Oertliches_Netz_Gartenfeld II#2.5 · Gewerbe an der Bahn und Güterbahnhof|Oertliches_Netz_Gartenfeld › 2.5 · Gewerbe an der Bahn und Güterbahnhof]]

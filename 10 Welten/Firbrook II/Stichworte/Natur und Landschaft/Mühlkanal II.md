@@ -70,6 +70,8 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Geschichtsbuch II#Das Hochwasser (1927)|Geschichtsbuch › Das Hochwasser (1927)]]
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 3 · Aubry-Ring|Haltestellenregister › Linie 3 · Aubry-Ring]]
+- [[Kurzprofile_Umfeld_Élianne_Beauchamp II|Kurzprofile_Umfeld_Élianne_Beauchamp]]
+  - [[Kurzprofile_Umfeld_Élianne_Beauchamp II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Élianne_Beauchamp › IV · Beruf und Alltag]]
 - [[Organisationsband_Feuerwehr II|Organisationsband_Feuerwehr]]
   - [[Organisationsband_Feuerwehr II#1862 · Gründung nach dem Brand|Organisationsband_Feuerwehr › 1862 · Gründung nach dem Brand]]
   - [[Organisationsband_Feuerwehr II#Fahrzeuge|Organisationsband_Feuerwehr › Fahrzeuge]]
