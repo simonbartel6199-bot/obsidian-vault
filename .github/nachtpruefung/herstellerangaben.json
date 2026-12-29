@@ -1,7 +1,130 @@
 {
  "zweck": "Recherchierte Herstellerangaben für die Fahrzeuge der Fuhrparkdokumente (hersteller.py). Werte in Normeinheit, jeder mit https-Quelle und Abrufdatum; Farben werden nicht geprüft. Einträge nur über „hersteller.py eintragen“.",
- "stand": "2026-12-28",
+ "stand": "2026-12-29",
  "modelle": {
+  "Ford Explorer EV|2025": {
+   "bezeichnung": "Ford Explorer EV",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 250,
+     "quelle": "https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "leistung_ps": {
+     "wert": 340,
+     "quelle": "https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "laenge_mm": {
+     "wert": 4468,
+     "quelle": "https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "breite_mm": {
+     "wert": 1872,
+     "quelle": "https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "hoehe_mm": {
+     "wert": 1639,
+     "quelle": "https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 2740,
+     "quelle": "https://ford.de/content/dam/guxeu/de/documents/brochures/cars/explorer/Technische_Daten_des_neuen_Ford_Explorer.pdf",
+     "abgerufen": "2026-12-29"
+    }
+   },
+   "hinweis": "250 kW (340 PS) gibt es nur als Extended Range AWD; dafür nennt Ford Höhe 1.639 mm (RWD 1.630 mm) und zul. Gesamtgewicht 2.740 kg (2.675 kg gilt für Extended Range RWD 210 kW). Breite ohne Spiegel."
+  },
+  "Ford Ranger Tremor|2024": {
+   "bezeichnung": "Ford Ranger Tremor",
+   "baujahr": "2024",
+   "werte": {
+    "leistung_kw": {
+     "wert": 151,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "leistung_ps": {
+     "wert": 205,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "gaenge": {
+     "wert": 10,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "e-4wd",
+      "4x4"
+     ],
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "laenge_mm": {
+     "wert": 5370,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Ford nennt nur die Breite mit Spiegeln (ausgeklappt 2.208 mm, eingeklappt 2.015 mm), nicht ohne Spiegel"
+    },
+    "hoehe_mm": {
+     "von": 1884,
+     "bis": 1914,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "zul_gesamtmasse_kg": {
+     "wert": 3280,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    }
+   },
+   "hinweis": "Doppelkabine; die Tremor-Kurzbeschreibung im selben Ford-Prospekt nennt abweichend 153 kW (205 PS), die Verfügbarkeitstabelle 151 kW. Gesamtmasse nach Tabellenposition zugeordnet."
+  },
+  "Ford Ranger Wildtrak|2023": {
+   "bezeichnung": "Ford Ranger Wildtrak",
+   "baujahr": "2023",
+   "werte": {
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "e-4wd",
+      "4x4"
+     ],
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "laenge_mm": {
+     "wert": 5370,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-Ford_Ranger-eBroschure.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Ford nennt nur die Breite mit Spiegeln (ausgeklappt 2.208 mm, eingeklappt 2.015 mm), nicht ohne Spiegel"
+    },
+    "hoehe_mm": {
+     "von": 1884,
+     "bis": 1914,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-ford-ranger.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "zul_gesamtmasse_kg": {
+     "von": 3280,
+     "bis": 3350,
+     "quelle": "https://www.ford.de/content/dam/guxeu/de/documents/brochures/commercial-vehicles/ranger/BRO-Ford_Ranger-eBroschure.pdf",
+     "abgerufen": "2026-12-29"
+    }
+   },
+   "hinweis": "Doppelkabine. Motor im Dokument nicht genannt, daher Spanne: 2.0 EcoBlue 151 kW 3.280 kg, 3.0 EcoBlue 177 kW 3.350 kg (Spaltenzuordnung der Ford-Gewichtstabelle im PDF-Text nicht beschriftet)."
+  },
   "Iveco Eurocargo 150 E 30 W|2010": {
    "bezeichnung": "Iveco Eurocargo 150 E 30 W",
    "baujahr": "2010",
@@ -216,6 +339,45 @@
    },
    "hinweis": "MAN-Feuerwehrprospekt (Ausgabe 2026): TGM 13.250–320 4x4 BL, Radstände 3.650/3.950/4.250 mm, techn. zul. Gesamtgewicht 16.000 kg, Fußnote 2: 'Auch in Lastvarianten von 10 000-16 000 kg erhältlich'. Ausgabe 2017 nannte 13.000 kg."
   },
+  "MAN TGS 26.430|2023": {
+   "bezeichnung": "MAN TGS 26.430",
+   "baujahr": "2023",
+   "werte": {
+    "leistung_kw": {
+     "wert": 316,
+     "quelle": "https://www.man.com.au/the-man-tgs",
+     "abgerufen": "2026-12-29"
+    },
+    "leistung_ps": {
+     "wert": 430,
+     "quelle": "https://press.mantruckandbus.com/man-truck--bus-introduces-new-truck-generation/",
+     "abgerufen": "2026-12-29"
+    },
+    "hubraum_l": {
+     "wert": 12.4,
+     "quelle": "https://www.man.eu/bg/en/truck/models/man-tgs/specifications/tgs-specifications.html",
+     "abgerufen": "2026-12-29"
+    },
+    "zylinder": {
+     "wert": 6,
+     "quelle": "https://www.man.eu/bg/en/truck/models/man-tgs/specifications/tgs-specifications.html",
+     "abgerufen": "2026-12-29"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Fahrgestellhersteller nennt nur Fahrgestellmaße"
+    },
+    "zul_gesamtmasse_kg": {
+     "nicht_pruefbar": "Zulässige Gesamtmasse hängt von Achsformel und Zulassung ab; MAN-Feuerwehrprospekt 2024 nennt für TGS 26.xxx technisch 28.000–33.000 kg"
+    }
+   },
+   "hinweis": "D26 mit 430 PS laut MAN-Pressemitteilung zur neuen Truck-Generation (2020, Spanne 430–510 PS); 316 kW wie beim Eintrag MAN TGS|2024 (MAN Australia). Hubraum 12,4 l und 6 Zylinder: D2676 laut MAN-TGS-Spezifikation; die aktuelle Seite nennt die Leistungsstufen ab 2024 (324/353/382 kW)."
+  },
   "MAN TGS|2024": {
    "bezeichnung": "MAN TGS",
    "baujahr": "2024",
@@ -320,6 +482,83 @@
     }
    },
    "hinweis": "Typzusatz 'F' bei Mercedes-Benz nicht gefunden; geprüft gegen Atego 1530 (15 t, OM 936 220 kW). Hubraum 7.698 cm³ aus Mercedes-Benz-Special-Trucks-Datenblatt (Unimog, gleicher Motor OM 936 220 kW); Atego-Unterlagen nennen 7,7 l. Radstandliste aus Mercedes-Prospekt 'Der Atego. Der Antos.' (2016), Liste 15 t: 3560/4160/4760/5360 mm. zul. Gesamtmasse: Typenübersicht 15 t, Mercedes nennt für Atego 1530 eine 16-t-Gewichtsvariante (bauma 2025)."
+  },
+  "Mercedes-Benz Unimog U 5023|2023": {
+   "bezeichnung": "Mercedes-Benz Unimog U 5023",
+   "baujahr": "2023",
+   "werte": {
+    "leistung_kw": {
+     "wert": 170,
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "leistung_ps": {
+     "wert": 231,
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "radstand_mm": {
+     "wert": 3850,
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau und von der Kabine (Doppelkabine), Hersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Hersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Hersteller nennt nur Fahrgestellmaße"
+    },
+    "zul_gesamtmasse_kg": {
+     "nicht_pruefbar": "Herstellerangaben uneinheitlich (Defence-Datenblatt 12.500/12.700/13.000 kg, zivile Prospekte bis 15.000 kg) und abhängig von der Auflastung"
+    }
+   },
+   "hinweis": "Leistung und Radstand gleichlautend im Mercedes-Benz-Prospekt Unimog U 4023/U 5023 (Daimler AG, Redaktionsschluss 01.01.2017, über Händler henne-unimog.de abrufbar) und im Defence-Datenblatt."
+  },
+  "Mercedes-Benz Unimog U 5023|2025": {
+   "bezeichnung": "Mercedes-Benz Unimog U 5023",
+   "baujahr": "2025",
+   "werte": {
+    "leistung_kw": {
+     "wert": 170,
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "leistung_ps": {
+     "wert": 231,
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "antrieb": {
+     "wert": [
+      "allrad",
+      "4x4",
+      "allradantrieb4x4"
+     ],
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "radstand_mm": {
+     "wert": 3850,
+     "quelle": "https://defence.mercedes-benz-trucks.com/fileadmin/Defence/Downloads/D_Technische-Daten_Unimog_ENG_screen.pdf",
+     "abgerufen": "2026-12-29"
+    },
+    "laenge_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Hersteller nennt nur Fahrgestellmaße"
+    },
+    "breite_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Hersteller nennt nur Fahrgestellmaße"
+    },
+    "hoehe_mm": {
+     "nicht_pruefbar": "Maße abhängig vom Feuerwehraufbau, Hersteller nennt nur Fahrgestellmaße"
+    },
+    "zul_gesamtmasse_kg": {
+     "nicht_pruefbar": "Herstellerangaben uneinheitlich (Defence-Datenblatt 12.500/12.700/13.000 kg, zivile Prospekte bis 15.000 kg) und abhängig von der Auflastung"
+    }
+   },
+   "hinweis": "Wie U 5023|2023; Abgasnorm Euro 6e nicht geprüft."
   },
   "Scania G 500 B6x24 NB|2025": {
    "bezeichnung": "Scania G 500 B6x24 NB",
