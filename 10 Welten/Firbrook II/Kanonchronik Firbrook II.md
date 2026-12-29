@@ -6,6 +6,12 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-29 · `e1d4d310` Firbrook II: Siwan Le Corre vertritt Fiora Lozano in der Corvette #87
+
+**Fahrzeuge, Teams und Feste** (1)
+
+- FBM Racing: vb_fahrer Fiora Lozano (25), Sadie Redmond (24) → Fiora Lozano (25), Sadie Redmond (24); Vertretung in der #87 Siwan Le Corre (34)
+
 ## 2026-12-29 · `a6cf4b38` Firbrook II: Fiora Lozano, Fahrerin der Corvette #87 und des Ford #48 in der WEC
 
 **Personen** (1)
