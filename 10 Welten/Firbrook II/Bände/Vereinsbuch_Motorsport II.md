@@ -309,13 +309,13 @@ dokumentart: kanon
 | **Farben** | #87 weiß mit Blau und Rot, Valvoline; #48 blau mit Gelb und Rot, Sunoco |
 | **Sponsoren** | Valvoline, Sunoco, Visa, Loctite |
 | **Teamchefin** | Siwan Le Corre (34) |
-| **Fahrer** | Fiora Lozano (25), Sadie Redmond (24) |
+| **Fahrer** | Fiora Lozano (25), Sadie Redmond (24); Vertretung in der #87 Siwan Le Corre (34) |
 | **Renningenieur #87** | Clayton Leblanc (38) |
 | **Renningenieurin #48** | Nuria Verbeke (26) |
 
-**Siwan Le Corre (34), Teamchefin** — In Glenhaven am Ring aufgewachsen. Mit sechzehn stand sie als Streckenpostin am Zaun, danach fuhr sie im Nachwuchsteam des Clubs in der Formelserie, bis mit zweiundzwanzig das Geld nicht mehr reichte. Bei einem Team der IGTC lernte sie Logistik, Budgets und Sponsoren. 2026 holte sie Valvoline für ein eigenes Team. Ein Rennwochenende plant sie auf die Minute, und trotzdem kommt sie zu jeder privaten Verabredung zu spät. Sie läuft Marathon, auch den der Stadt im September, und will einmal mit dem eigenen Team die 12 Stunden der IGTC am Ring fahren.
+**Siwan Le Corre (34), Teamchefin** — In Glenhaven am Ring aufgewachsen. Mit sechzehn stand sie als Streckenpostin am Zaun, danach fuhr sie im Nachwuchsteam des Clubs in der Formelserie, bis mit zweiundzwanzig das Geld nicht mehr reichte. Bei einem Team der IGTC lernte sie Logistik, Budgets und Sponsoren. 2026 holte sie Valvoline für ein eigenes Team. Ein Rennwochenende plant sie auf die Minute, und trotzdem kommt sie zu jeder privaten Verabredung zu spät. Sie läuft Marathon, auch den der Stadt im September, und wenn Fiora Lozano in der WEC startet, fährt sie die Startnummer 87 selbst. Sie will einmal mit dem eigenen Team die 12 Stunden der IGTC am Ring fahren.
 
-**Fiora Lozano (25), Fahrerin, Startnummer 87** — Sie kommt von außerhalb und fährt die weiße Valvoline-Corvette. In der WEC sitzt sie außerdem im Werkswagen von Ford, und liegen beide Rennen auf einem Wochenende, geht die WEC vor. Dann springt bei FBM Racing jemand für sie ein. Am Funk ist sie frech, solange alles gut läuft. Wird sie höflich, rennt die Box.
+**Fiora Lozano (25), Fahrerin, Startnummer 87** — Sie kommt von außerhalb und fährt die weiße Valvoline-Corvette. In der WEC sitzt sie außerdem im Werkswagen von Ford, und liegen beide Rennen auf einem Wochenende, geht die WEC vor. Dann fährt Teamchefin Siwan Le Corre die 87. Am Funk ist sie frech, solange alles gut läuft. Wird sie höflich, rennt die Box.
 
 **Clayton Leblanc (38), Renningenieur der Startnummer 87** — Er hat Fahrzeugtechnik studiert und Jahre bei einem Team der GTWC gearbeitet. Als die Serie 2026 zum letzten Mal am Ring fuhr, blieb er im Tal. Jede Abstimmung schreibt er zusätzlich von Hand in ein Notizbuch, und an der Box rechnet er alles nach, während er zu Hause nie nach Rezept kocht. In der Kartjugend des Clubs leitet er eine Technikgruppe, in der die Kinder lernen, ihre Karts selbst abzustimmen und Daten zu lesen. Er will den Flugschein machen.
 

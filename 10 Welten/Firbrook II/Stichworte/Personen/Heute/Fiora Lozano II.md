@@ -29,12 +29,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - FBM Racing, Firbrook
 - Sie kommt von außerhalb und fährt die weiße Valvoline-Corvette
 - In der WEC sitzt sie außerdem im Werkswagen von Ford, und liegen beide Rennen auf einem Wochenende, geht die WEC vor
-- Dann springt bei FBM Racing jemand für sie ein
+- Dann fährt Teamchefin Siwan Le Corre die 87
 - Am Funk ist sie frech, solange alles gut läuft
 - Wird sie höflich, rennt die Box
 
 ## Verbunden mit
-- 
+- [[Siwan Le Corre II|Siwan Le Corre]]
 
 ## Fundstellen
 - [[Starterfelder II#Kapitel 7 · WEC|Starterfelder › Kapitel 7 · WEC]]
