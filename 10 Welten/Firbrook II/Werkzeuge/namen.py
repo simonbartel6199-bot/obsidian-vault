@@ -584,16 +584,17 @@ def befunde(c=None):
 
 def neu(name, rolle, gruppe, jahrgang=None):
     """Namen in den Vorrat aufnehmen: an die passende Liste (Abschnitt der Rolle, Gruppe, Jahrgang) anhängen."""
-    V = vorrat(); ab = {"vorname_w": "1", "vorname_m": "2", "vorname_u": "3", "nachname": "4"}.get(rolle)
+    V = vorrat(); ab = {"vorname_w": "1", "vorname_m": "2", "vorname_u": "3", "nachname": "4", "scherz": "8"}.get(rolle)
     if any(e["name"] == name and klasse(e["rolle"]) == klasse(rolle) for e in eintraege()): return f"{name} steht schon im Vorrat"
+    gruppe = gruppe or ""      # Scherznamen: ohne Gruppe in die Hauptliste, mit --gruppe Römisch zu den römischen
     for b in V["bloecke"]:
-        if b.get("abschnitt") == ab and (b.get("gruppe") or "").lower() == gruppe.lower() or \
+        if b.get("abschnitt") == ab and ((b.get("label") if ab == "8" else b.get("gruppe")) or "").lower() == gruppe.lower() or \
            (ab == "3" and b.get("abschnitt") == "3" and b["label"].lower() == gruppe.lower()):
             if jahrgang and ab in ("1", "2") and _jahrgang(b["label"]) != jahrgang: continue
             b["namen"].append({"name": name, "alt": 0})
             V["stand"] = dt.date.today().isoformat()
             json.dump(V, open(VORRAT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-            return f"{name} aufgenommen: {b['gruppe']} · {b['label'] or '—'}"
+            return f"{name} aufgenommen: {b['gruppe'] or 'Scherznamen'} · {b['label'] or '—'}"
     return "keine passende Liste gefunden (Abschnitt, Gruppe, Jahrgang prüfen)"
 
 

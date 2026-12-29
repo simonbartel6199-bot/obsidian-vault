@@ -288,7 +288,7 @@ dokumentart: register
 *1970–1985:* Timo **(1)**, Tom **(1)**, Sam **(1)**, Aron **(1)**, Kilian, Frederik **(1)**, Jakob **(1)**, Mats **(2)**
 *1985–2000:* Flynn **(1)**, Maxim, Jaden, Luis, Edvin, Ivo
 *nach 2000:* Alaric, Caspian, Dashiell, Fintan **(1)**, Gideon, Orson, Percival, Rafferty, Sullivan, Viggo **(1)**, Asher, Bodhi, Cyrus, Finnegan, Galen, Hendrix, Lysander, Phineas, Thaddeus, Jonah, Elia, Mio, Moe, Romeo, Emilio, Marley, Orion, Bear, Aaro, Alban, Cosmo, Hauke **(1)**, Jaro **(1)**, Leano, Lev, Luan, Miro, Nemo, Nevio, Oke, Peer, Rune, Tamo, Tino, Yaro, Yunes, Zayn, Zeno, Lio, Kalani, Akoni, Kaleo
-*zeitlos:* Balthazar, Hawthorne, Icarus, Jareth, Mordecai, Quillon, Thorne **(1)**, Ulysses, Xerxes, Zephyr, Daxton, Indigo, Jovian, Kairos, Noble, Oberon, Quade, Valor, Winslow, Yarrow, Zebedee **(1)**, Eduardo, Pino, Francesco, Jarik, Cailan **(1)**, Lono, Makani, Ano, Dusk, Hawk
+*zeitlos:* Balthazar, Hawthorne, Icarus, Jareth, Mordecai, Quillon, Thorne **(1)**, Ulysses, Xerxes, Zephyr, Daxton, Indigo, Jovian, Kairos, Noble, Oberon, Quade, Valor, Winslow, Yarrow, Zebedee **(1)**, Eduardo, Pino, Francesco, Jarik, Cailan **(1)**, Lono, Makani, Ano, Dusk, Hawk, Gromit
 
 ### Historisch und mittelalterlich
 *zeitlos:* Adalbrecht, Ludger **(h1)**, Ebrin, Hildulf, Hanno **(h1)**, Everhard, Joris, Matthis **(1)**, Philipp, Maelwyn **(h1)**, Gwrhyd **(h1)**, Fergan **(h1)**, Ruadhar **(1)**, Ithel **(h1)**, Ollumar, Seghenar, Talvan **(h1)**, Cattavo **(h1)**, Dunvagor, Durnovax, Enniorig, Cormavic, Cunagus, Taranvic
@@ -515,9 +515,9 @@ Ab etwa 1300 verschmelzen keltische und normannische Namen im Tal. Die Namen kom
 
 ## 8 · Scherznamen
 
-Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1)**, Ben Zin **(1)**, Petersson Findus **(1)**, Marga Rine **(1)**, Martin S. Horn **(1)**, Kurt C. Hose **(1)**, Melitta Mann **(1)**, Gregor Janisch **(1)**, Hugo Slawien, Matt B. Rötchen **(1)**, Franz Ohse **(1)**, Frank Reich **(1)**, Niko Tin **(1)**, Werner G. Fahr **(1)**, Axel Schweiß **(1)**, Claire Grube **(1)**, Nick Olaus **(1)**, Eva N. Gelium **(1)**, Claude Eckel **(1)**, Anna Mnese **(1)**, Günther Goloke, Anna Lüse **(1)**, Peter Silie **(1)**, Karsten Bier **(1)**, Jules Vincent **(1)**, Roman Tisch **(1)**, Dirk Tator **(1)**, Sergej Fährlich **(1)**, Tim Buktu **(1)**, Armin Gips **(1)**, Al Arm **(1)**, Bela Gerung **(1)**, Chris Tus **(1)**, Jeff Trainer **(1)**, Mike Rhosoft, Kai Mauer **(1)**, Justus Richter, Peter Schulz, Bob Herrmann, Ali Gator, Christian Steifen **(1)**, Rico K. Bumm, Chris T. Stollen **(1)**, Rainer Zufall **(1)**, Steven Krapp **(1)**, Lars Krismes **(1)**, Misty Toe **(1)**, Konstantin Opel **(1)**
+Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1)**, Ben Zin **(1)**, Petersson Findus **(1)**, Marga Rine **(1)**, Martin S. Horn **(1)**, Kurt C. Hose **(1)**, Melitta Mann **(1)**, Gregor Janisch **(1)**, Hugo Slawien, Matt B. Rötchen **(1)**, Franz Ohse **(1)**, Frank Reich **(1)**, Niko Tin **(1)**, Werner G. Fahr **(1)**, Axel Schweiß **(1)**, Claire Grube **(1)**, Nick Olaus **(1)**, Eva N. Gelium **(1)**, Claude Eckel **(1)**, Anna Mnese **(1)**, Günther Goloke, Anna Lüse **(1)**, Peter Silie **(1)**, Karsten Bier **(1)**, Jules Vincent **(1)**, Roman Tisch **(1)**, Dirk Tator **(1)**, Sergej Fährlich **(1)**, Tim Buktu **(1)**, Armin Gips **(1)**, Al Arm **(1)**, Bela Gerung **(1)**, Chris Tus **(1)**, Jeff Trainer **(1)**, Mike Rhosoft, Kai Mauer **(1)**, Justus Richter, Peter Schulz, Bob Herrmann, Ali Gator, Christian Steifen **(1)**, Rico K. Bumm, Chris T. Stollen **(1)**, Rainer Zufall **(1)**, Steven Krapp **(1)**, Lars Krismes **(1)**, Misty Toe **(1)**, Konstantin Opel **(1)**, Forrest Gump
 
-**Zurückgehalten:** Justus Richter, Peter Schulz und Bob Herrmann gehören zusammen und werden nur gemeinsam vergeben, wenn sich im Menschenteil eine passende Rolle findet.
+**Zurückgehalten:** Justus Richter, Peter Schulz und Bob Herrmann gehören zusammen und werden nur gemeinsam vergeben, wenn sich im Menschenteil eine passende Rolle findet. Forrest Gump ist für den Vermieter von Levi Keogh in der Altwiek bestimmt.
 
 **Römisch:** Marcus Nixwiewegus, Gaius Querulus, Decimus Dormitus, Quintus Tardus
 
@@ -530,12 +530,12 @@ Paul Lahner **(1)**, Gerold Steiner **(1)**, Gerd Nehr **(1)**, Jan G. Sund **(1
 | | Register | davon lebend vergeben | davon in der Geschichte vergeben |
 |---|---|---|---|
 | Vornamen weiblich | 1524 | 506 | 63 |
-| Vornamen männlich | 1553 | 472 | 175 |
+| Vornamen männlich | 1554 | 472 | 175 |
 | Vornamen unisex | 130 | 9 | 1 |
 | Nachnamen (einfach) | 1492 | 800 | 69 |
 | Doppelvornamen und Doppelnachnamen | 565 | 17 | 0 |
 | Historische Namen | 193 | 4 | 108 |
 | Alte Familiennamen | 76 | 15 | 43 |
-| Scherznamen | 55 | 43 | 0 |
+| Scherznamen | 56 | 43 | 0 |
 
 **Vergeben insgesamt:** 1256 lebende Personen und 232 Personen der Geschichte in der Weltdatenbank (Stand 29.12.2026), jede Person einmal; die Fahrer der großen Serien sind echte Personen und nicht mitgezählt, ebenso wer außerhalb des Tals lebt. Gesperrte Namen (Zähler 5): Arsenault, Boudreau, Morag, Munro, Saoirse, Thibodeau, von Eporedor. Über fünf: MacPherson (6) (nur Familien nach Grundsatz 5).

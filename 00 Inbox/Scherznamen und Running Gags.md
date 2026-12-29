@@ -1,0 +1,845 @@
+---
+dokumentart: arbeit
+---
+# Scherznamen und Running Gags
+
+*Erzeugt von `.github/gagsammler/sammeln.py` nach jedem Push. Hier nichts von Hand ändern, der nächste Lauf überschreibt es. Neue Einträge kommen an ihre Stelle in der Welt (siehe unten).*
+
+| Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
+|---|---|---|---|---|
+| Firbrook II | 21 | 22 | 56 | 43 |
+| Firbrook | 37 | 38 | 55 | 43 |
+
+## Running Gags für die Leserschaft
+
+### Firbrook II · Leserschaft
+
+#### Die verdrehten Sprichwörter (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#1 · Die verdrehten Sprichwörter (Entwurf)|Quelle]]*
+
+**Formel.** Levi Keogh liebt Sprichwörter, und keines übersteht den Weg bis zu seinem Mund. Er verdreht sie oder macht aus zweien eines. Irgendwie stimmt es sogar, und trotzdem ist alles daran falsch. Er selbst merkt es nie, und nach einer kurzen Pause nicken die meisten.
+
+**Wo.** Überall, wo Levi redet. Von seiner Großmutter Myfanwy hat er sie gelernt, und er ist überzeugt, dass er sie wörtlich zitiert.
+
+> [!note]- Vorrat (5)
+> | Sprichwort | Erzählt in |
+> |---|---|
+> | „Man soll den Tag nicht vor dem Abend auf die Goldwaage legen.“ | |
+> | „Wer im Glashaus sitzt, fällt selbst hinein.“ | |
+> | „Auch andere Mütter haben viele Fische im Meer.“ | |
+> | „Gut Ding will getrunken sein.“ | |
+> | „Eile hat Gold im Mund, aber nicht bei mir.“ | |
+
+#### Wallace und Gromit (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#2 · Wallace und Gromit (Entwurf)|Quelle]]*
+
+**Formel.** Wallace Keogh baut im Schuppen Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Zu allem gibt es bei ihm Käse. Sein Sohn Gromit sagt fast nichts; am Telefon hört man nur, wie er die Stirn runzelt. An den beiden findet niemand im Tal etwas auffällig.
+
+**Wo.** Candlewick, bei Levis Großeltern; Gromit ist weggezogen und meldet sich am Telefon.
+
+#### Forrest Gumps Leben (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#3 · Forrest Gumps Leben (Entwurf)|Quelle]]*
+
+**Formel.** Forrest Gump (84) erzählt jeden Abend sein Leben, und zwar jeden Abend ein anderes. Er war in jedem Krieg dabei, bei jedem großen Ereignis und mit allen befreundet, die je wichtig waren. Erfunden ist davon so gut wie alles. Passen zwei Geschichten nicht zusammen, sagt er, das sei eben ein langer Tag gewesen.
+
+**Wo.** Altwiek in der Fischerwiek, auf der Bank vor dem blauen Haus und am Küchentisch.
+
+> [!note]- Vorrat (5)
+> | Was er erlebt hat | Erzählt in |
+> |---|---|
+> | Er hat in jedem Krieg gekämpft, auch in denen, die vor seiner Geburt zu Ende waren. | |
+> | „Damals, auf dem Mond.“ | |
+> | Könige haben ihn um Rat gefragt. | |
+> | Zwei Päpste schulden ihm noch Geld. | |
+> | Eine Raumfahrerin schreibt ihm zu Weihnachten, nur kommt die Karte leider nie an. | |
+
+#### Das Frühstück im Morgenmantel (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#4 · Das Frühstück im Morgenmantel (Entwurf)|Quelle]]*
+
+**Formel.** Führt die Tour der Müllabfuhr durch ihre Gasse, hat die Dame im Morgenmantel auf dem Tonnendeckel ein vollständiges englisches Frühstück gedeckt. Beim Abstellen beugt sie sich weit nach vorn. Levi weist sie freundlich darauf hin, dass man gerade alles sieht, und sie bietet ihm frische Milch an. Er trinke morgens keine Milch, sagt er, und erkundigt sich, von welchem Hof sie ist. Den Teller bekommt ein Mann, der zwei Straßen weiter im Freien schläft. Der Ablauf ist fest, und Levi versteht es nie.
+
+**Wo.** Altstadt, frühmorgens auf der Tour. Die Dame und der Mann bleiben ohne Namen.
+
+#### Die Titelseite des Herald (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#5 · Die Titelseite des Herald (Entwurf)|Quelle]]*
+
+**Formel.** Der Chefredakteur schreibt den Aufmacher groß, und dahinter steckt fast nichts. Man liest die Zeile im Vorbeigehen, am Kiosk oder auf einem fremden Küchentisch.
+
+**Wo.** [[Themenband_Kultur_und_Medien II#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]]; geschrieben von [[Cathal Gauthier II|Cathal Gauthier]], für den ein Ausrufezeichen kostenlos ist.
+
+> [!note]- Vorrat (3)
+> | Titelzeile | Was war | Erzählt in |
+> |---|---|---|
+> | „BRUCH AM UNTERTOR!“ | ein loser Pflasterstein in der Durchfahrt | |
+> | „Die Firwater steigt!“ | vier Zentimeter nach zwei Tagen Regen | |
+> | „Rätsel um die Glocke vom Rathaus“ | angekündigte Wartung, das Werk stand am Montagmittag still | |
+
+#### Der Leserbrief der Woche (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#6 · Der Leserbrief der Woche (Entwurf)|Quelle]]*
+
+**Formel.** [[Hamish Ouellet II|Hamish Ouellet]] (81) schreibt seit 1971 jede Woche mit der Hand einen Brief an den Herald, immer zur Titelseite. Die Redaktion antwortet jedes Mal höflich und in genau einer Zeile.
+
+**Wo.** Rubrik „Post an den Herald“, Seite 3; [[Themenband_Kultur_und_Medien II#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]].
+
+#### Gefragt am Untertor (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#7 · Gefragt am Untertor (Entwurf)|Quelle]]*
+
+**Formel.** [[Alisa Pelletier II|Alisa Pelletier]] stellt donnerstags Leuten auf der Straße mit vollem Ernst mehrere Fragen. Gedruckt wird eine Antwort, wörtlich richtig, unter einer der anderen Fragen. Beschwert sich jemand, steht unter dem Brief: „Wir haben Sie richtig zitiert.“
+
+**Wo.** Untertor und Herald, Seite 4; [[Themenband_Kultur_und_Medien II#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]].
+
+> [!note]- Vorrat (3)
+> | Gedruckte Frage | Gedruckte Antwort | Erzählt in |
+> |---|---|---|
+> | Ist Schnee nur Wasser, das sich verkleidet? | „Ja, eigentlich schon.“ (Amélie Galbraith) | |
+> | Gibt es die Zeit wirklich? | „Seit 1612.“ (Ralph Cartwright) | |
+> | Wer wohnt heute in der Burg? | „Die Rüstung im Rittersaal.“ (Freya Sinclair) | |
+
+#### Der verlorene Handschuh (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#8 · Der verlorene Handschuh (Entwurf)|Quelle]]*
+
+**Formel.** Jeden Montag steht ein einzelner Handschuh bei den Fundsachen im Herald, und jeden Vormittag nennt Antenne Firwater einen. Es ist immer nur einer.
+
+**Wo.** [[Themenband_Kultur_und_Medien II#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]], und [[Themenband_Kultur_und_Medien II#11 · Das Lokalradio|Themenband Kultur und Medien, Kapitel 11]].
+
+#### Das verbotene Wort (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#9 · Das verbotene Wort (Entwurf)|Quelle]]*
+
+**Formel.** Wer morgens anruft, sobald einer der beiden Moderatoren „Schnee“ sagt, gewinnt. Im Winter fällt das Wort meistens vor sechs.
+
+**Wo.** „Firwater am Morgen“ bei Antenne Firwater, im Hintergrund in Küchen, Bussen und Werkstätten; [[Themenband_Kultur_und_Medien II#11 · Das Lokalradio|Themenband Kultur und Medien, Kapitel 11]].
+
+#### Was war gestern? (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#10 · Was war gestern? (Entwurf)|Quelle]]*
+
+**Formel.** Das Quiz fragt nur nach dem Vortag: nach dem Tagesgericht der Rathauskantine, dem Pegel um zwölf oder dem Zug mit der Verspätung. Jede Antwort wird mit einem amtlichen Beleg aufgelöst, und alle Beteiligten nehmen es sehr ernst.
+
+**Wo.** Kanal 9, montags bis freitags von 16 bis 17 Uhr, mit [[Morwenna Paradis II|Morwenna Paradis]]; [[Themenband_Kultur_und_Medien II#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]].
+
+#### Die Brille (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#11 · Die Brille (Entwurf)|Quelle]]*
+
+**Formel.** [[Gwilym Thériault II|Gwilym Thériault]] hält bei jeder Abendschau dieselbe Brille in der Hand. Aufgesetzt hat er sie noch nie.
+
+**Wo.** Kanal 9, Abendschau und Nachtausgabe; [[Themenband_Kultur_und_Medien II#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]].
+
+#### Derselbe Walzer (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#12 · Derselbe Walzer (Entwurf)|Quelle]]*
+
+**Formel.** Das Kurorchester spielt seit vierzig Jahren dieselben Walzer. [[Terence Pickering II|Terence Pickering]] behauptet, sie würden jedes Jahr schneller.
+
+**Wo.** Sommersonntage im Musikpavillon, im Advent beim Ball im Kurhotel.
+
+#### Der Einsiedler (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#13 · Der Einsiedler (Entwurf)|Quelle]]*
+
+**Formel.** Im Tal erzählt man sich von einem Riesen im Wald an der Passstraße, behaart, über dreihundert Jahre alt, mit gelb leuchtenden Augen. Gesehen hat ihn keiner, und jeder weiß noch etwas Schlimmeres. [[Steven Krapp II|Steven Krapp]] ist 1,30 m groß, lispelt, isst Salat, schläft mit Nachtlicht und verliert Streitgespräche gegen seine Katze Barry.
+
+**Wo.** Erzählt wird es überall; die Hütte steht im Wald an der Passstraße.
+
+#### Die Kordhose (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#14 · Die Kordhose (Entwurf)|Quelle]]*
+
+**Formel.** Im Schaufenster von [[Kurt C. Hose II|Kurt C. Hose]] steht seit 1998 dieselbe Kordhose, unverkäuflich.
+
+**Wo.** Beim Herrenausstatter, im Vorbeigehen.
+
+#### Die Zwillinge (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#15 · Die Zwillinge (Entwurf)|Quelle]]*
+
+**Formel.** [[Franz Ohse II|Franz Ohse]] und [[Frank Reich II|Frank Reich]] wurden bei der Geburt getrennt und wissen nichts voneinander. Der eine verkauft Käse auf dem Wochenmarkt, der andere führt das Hotel Portal.
+
+**Wo.** Wochenmarkt, Hotel Portal, im Advent auf dem Weihnachtsmarkt.
+
+#### Der Burgerladen (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#16 · Der Burgerladen (Entwurf)|Quelle]]*
+
+**Formel.** Über dem Laden leuchtet „That's a tasty burger!“, und der Cheeseburger heißt Royale mit Käse. Zu den Pommes stellt [[Jules Vincent II|Jules Vincent]] jedem Mayonnaise hin, Ketchup gibt es nur auf Nachfrage. Nach Ladenschluss tanzt er Twist zwischen den Tischen.
+
+**Wo.** Royale, De-la-Haye-Straße 11; [[Viertelband_Gartenfeld II|Viertelband Gartenfeld]].
+
+#### Scherznamen (Entwurf)
+
+*Firbrook II · [[Running_Gags_Firbrook II#17 · Scherznamen (Entwurf)|Quelle]]*
+
+**Formel.** Leute, deren Name auf ihren Beruf oder auf gar nichts anspielt. Das Tal nimmt es hin. Höchstens fällt dazu ein trockener Satz, und danach geht es weiter.
+
+**Wo.** In fast jedem Teilgebiet; Vorrat und Vergabe im [[Namensregister_neutral II#8 · Scherznamen|Namensregister, Abschnitt 8]].
+
+#### Die singenden Tonnen (Vorschlag)
+
+*Firbrook II · [[Running_Gags_Firbrook II#18 · Die singenden Tonnen (Vorschlag)|Quelle]]*
+
+**Formel.** Levi stimmt die Mülltonnen der Altstadt und will „Stille Nacht“ auf elf Tonnen spielen. Zehn hat er. Es fehlt das hohe F, und immer hat es gerade jemand eine Gasse weiter gehört.
+
+**Wo.** Altstadt, auf der Tour.
+
+#### Die Grabsteinsprüche (Vorschlag)
+
+*Firbrook II · [[Running_Gags_Firbrook II#19 · Die Grabsteinsprüche (Vorschlag)|Quelle]]*
+
+**Formel.** Levi liest Grabsteine, findet, dass die meisten zu wenig sagen, und schreibt auf dem Handy bessere Vorschläge auf. Er feilt daran mit großem Ernst.
+
+**Wo.** Levis Handynotiz, von der niemand weiß.
+
+> [!note]- Vorrat (4)
+> | Spruch | Erzählt in |
+> |---|---|
+> | „Sie hatte recht. Er liegt nebenan und weiß es.“ | |
+> | „Der Kellerschlüssel war in seiner Hosentasche.“ | |
+> | „Abgeholt. Wie immer kurz nach fünf.“ | |
+> | „Zum ersten Mal pünktlich.“ (für sich selbst) | |
+
+#### Wallaces Käse (Vorschlag)
+
+*Firbrook II · [[Running_Gags_Firbrook II#20 · Wallaces Käse (Vorschlag)|Quelle]]*
+
+**Formel.** Jeden Sonntag bekommt Levi von Wallace ein Stück Käse mit, das so stinkt, dass er auch im Januar mit offenen Fenstern heimfährt. Wallace sagt, das müsse so.
+
+**Wo.** Candlewick und der Heimweg.
+
+#### Die Dame in Dessous (Vorschlag)
+
+*Firbrook II · [[Running_Gags_Firbrook II#21 · Die Dame in Dessous (Vorschlag)|Quelle]]*
+
+**Formel.** Eine zweite Frau in der Altstadt stellt ihre Tonne persönlich heraus, frühmorgens, bei jedem Wetter und in Dessous. Levi fragt sie, ob ihr nicht kalt sei.
+
+**Wo.** Altstadt, auf der Tour.
+
+### Firbrook · Leserschaft
+
+#### Der Fund der Woche
+
+*Firbrook · [[Running_Gags_Firbrook#2 · Der Fund der Woche|Quelle]]*
+
+**Formel.** Im Forscherzimmer des Naturkundemuseums liegt jede Woche etwas auf rotem Samt unter Glas, das sein Finder für eine Sensation hält. Es ist immer wertlos oder im Museum völlig fehl am Platz. Das Messingschild behandelt es mit vollem Ernst: erst der Name und die Deutung des Finders, dann der Befund des Museums. Nie ist einer echt.
+
+**Wo.** [[Gebaeudefuehrer#ST-71 · Naturkundemuseum · **A**|Naturkundemuseum]], Saal 15; [[Themenband_Kultur_und_Medien#2 · Museen|Themenband Kultur und Medien, Kapitel 2]].
+
+> [!note]- Vorrat (12)
+> | Deutung des Finders | Befund des Museums | Erzählt in |
+> |---|---|---|
+> | „Ei eines Flugsauriers.“ | Boulekugel. | |
+> | „Säbelzahn, linker Oberkiefer.“ | Croissant, etwa drei Wochen alt. | |
+> | „Unbekannte Schlangenart, sehr zutraulich.“ | Fahrradschlauch, geflickt. | |
+> | „Faustkeil der ersten Menschen.“ | Eiskratzer, Autohaus Webb. | |
+> | „Meteorit, bei der Bergung noch warm.“ | Grillkohle. | |
+> | „Ausgestorbenes Nagetier, vollständig erhalten.“ | Toupet. Der Besitzer darf sich melden. | |
+> | „Kiefer eines Höhlenmenschen.“ | Gebiss, oben. Der Besitzer hat sich gemeldet. | |
+> | „Versteinerte Bienenwabe von ungewöhnlicher Regelmäßigkeit.“ | Waffeleisen. | |
+> | „Fußspur eines Riesen, auf Wunsch mit Umgebung.“ | Gehwegplatte, Gummistiefel Größe 46. Das Tiefbauamt bittet um Rückgabe. | |
+> | „Kartoffel, vermutlich Jura.“ | Kartoffel. | |
+> | „Fell eines Schneemenschen.“ | Badvorleger, waschbar bei 40 Grad. | |
+> | „Einbauküche, Epoche unklar.“ | Einbauküche. Wir bitten, von weiteren Teilen abzusehen. | |
+
+#### Scherznamen
+
+*Firbrook · [[Running_Gags_Firbrook#3 · Scherznamen|Quelle]]*
+
+**Formel.** Leute, deren Name auf ihren Beruf oder auf gar nichts anspielt. Niemand im Tal hört den Witz, auch sie selbst nicht.
+
+**Wo.** Je einer in fast jedem Teilgebiet; Vorrat und Vergabe im [[Namensregister_neutral#8 · Scherznamen|Namensregister, Abschnitt 8]], die Personen in den Büchern der Menschen.
+
+#### Die Titelseite des Herald
+
+*Firbrook · [[Running_Gags_Firbrook#4 · Die Titelseite des Herald|Quelle]]*
+
+**Formel.** Der Chefredakteur schreibt den Aufmacher groß, und dahinter steckt fast nichts. Man sieht die Zeile im Vorbeigehen, am Kiosk oder auf dem Küchentisch.
+
+**Wo.** [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]]; dort stehen auch die Beispiele.
+
+#### Gefragt am Untertor
+
+*Firbrook · [[Running_Gags_Firbrook#5 · Gefragt am Untertor|Quelle]]*
+
+**Formel.** Jeden Donnerstag eine Frage an Leute auf der Straße; gedruckt wird eine wörtlich richtige Antwort unter der falschen Frage.
+
+**Wo.** Herald, Seite 4; [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]].
+
+#### Der einzelne Handschuh
+
+*Firbrook · [[Running_Gags_Firbrook#6 · Der einzelne Handschuh|Quelle]]*
+
+**Formel.** Jede Woche steht ein einzelner Handschuh bei den Fundsachen im Herald, und jeden Vormittag nennt auch Antenne Firwater einen. Nie sind es zwei. Der zweite liegt in einer ganz anderen Szene: auf einer Bank, auf einem Zaunpfahl, am Griff einer Straßenbahn. Beschrieben wird er so genau wie in der Fundsache, sonst nichts; nur die Leserschaft kann beide zusammenbringen.
+
+**Wo.** [[Themenband_Kultur_und_Medien#9 · Die Tageszeitung|Kapitel 9]] und [[Themenband_Kultur_und_Medien#11 · Das Lokalradio|Kapitel 11]] des Themenbands Kultur und Medien.
+
+#### Das Sofa
+
+*Firbrook · [[Running_Gags_Firbrook#7 · Das Sofa|Quelle]]*
+
+**Formel.** Zwei Leute tragen ein Sofa durch die Stadt, immer dasselbe: grün, dreisitzig, mit einem Preisschild am Bein. Sie sind nie dort, wo ein Sofa hingehört, und kommen nie an. Fest.
+
+**Wo.** Überall, auch in den Dörfern, in der Straßenbahn und an der Talstation der Seilbahn.
+
+#### Das Tagesgericht
+
+*Firbrook · [[Running_Gags_Firbrook#8 · Das Tagesgericht|Quelle]]*
+
+**Formel.** Auf der Kreidetafel eines Gasthauses steht das Tagesgericht mit einem Schreibfehler, der es ungenießbar oder strafbar macht. Bestellt wird es trotzdem, unter dem falschen Namen. Vorrat.
+
+**Wo.** Vor jedem Gasthaus im Tal.
+
+> [!note]- Vorrat (8)
+> | Auf der Tafel | Erzählt in |
+> |---|---|
+> | „Geschmorte Nachbarn vom Grill“ | |
+> | „Pfarrer im Speckmantel“ | |
+> | „Lammeintopf nach Art des Hauses, mit Haus“ | |
+> | „Suppe des Todes, 5,50 €“ | |
+> | „Forelle, frisch gefangen, heute auf Bewährung“ | |
+> | „Hausgemachte Klosprühe mit Petersilie“ | |
+> | „Kinderteller, solange der Vorrat reicht“ | |
+> | „Apfelstrudel mit warmer Vanillesorge“ | |
+
+#### Der Burgerladen
+
+*Firbrook · [[Running_Gags_Firbrook#9 · Der Burgerladen|Quelle]]*
+
+**Formel.** Über der Tür steht in roter Leuchtschrift der Werbespruch: **„That's a tasty burger!“** Drinnen heißt der Cheeseburger „Royale mit Käse“, und auf der Karte steht: „Milchshake, 5 €“, darunter: **„That is some serious gourmet shit“**. Wer dort isst, beißt ab, hält inne und sagt nur „Mhm“. Fest.
+
+**Wo.** Burgerladen **Royale**, De-la-Haye-Straße 11 im Bahnhofsviertel, zwischen dem Studio von Antenne Firwater (Nr. 9) und der Apotheke am Bahnhofsplatz (Nr. 13), wenige Schritte vom Lichtspielhaus.
+
+**Vorlage.** *Pulp Fiction*.
+
+#### Derselbe Walzer
+
+*Firbrook · [[Running_Gags_Firbrook#10 · Derselbe Walzer|Quelle]]*
+
+**Formel.** Das Kurorchester spielt einen Walzer zu Ende. Applaus. Der Kapellmeister verbeugt sich, bedankt sich und fragt nach Wünschen. Jemand ruft: „Noch mal dasselbe!“ „Gern. Noch mal dasselbe.“ Und es spielt noch mal dasselbe. Fest.
+
+**Wo.** Von Mai bis September sonntags um 15 Uhr im Musikpavillon des Kurparks, bei Regen in der Wandelhalle; im Winter einmal im Monat im Kurhaus; im Advent beim Ball im Kurhotel. Kapellmeister ist Terence Pickering, der seit vierzig Jahren dieselben Walzer spielt.
+
+**Vorlage.** Die Cantina-Band aus *Star Wars* in der Fassung von *Family Guy*.
+
+#### Die zwei mit der Karte
+
+*Firbrook · [[Running_Gags_Firbrook#11 · Die zwei mit der Karte|Quelle]]*
+
+**Formel.** Zwei Gäste mit einer großen Faltkarte fragen jemanden nach dem Weg. Entweder stehen sie direkt vor dem, was sie suchen, oder es gibt es hier nicht. Die Antwort bekommen sie freundlich, sie bedanken sich und gehen in die falsche Richtung. Vorrat.
+
+**Wo.** Überall.
+
+> [!note]- Vorrat (9)
+> | Wo sie stehen | Was sie fragen | Erzählt in |
+> |---|---|---|
+> | auf dem Weihnachtsmarkt, zwischen den Buden | „Entschuldigung, wo ist denn hier der Weihnachtsmarkt?“ | |
+> | vor der Kathedrale | „Gibt es hier auch eine Kirche?“ | |
+> | auf der Ringbrücke | „Wie kommt man hier über den Kanal?“ | |
+> | in der Gondel der Seilbahn | „Fährt hier auch eine Seilbahn?“ | |
+> | am Hauptplatz | „Zum Strand?“ | |
+> | am Untertor | „Wo geht es denn zum Hafen mit den Kreuzfahrtschiffen?“ | |
+> | im Schneetreiben | „Wann macht das Freibad auf?“ | |
+> | am Bahnhof, vor dem Zug | „Wo hält denn hier die U-Bahn?“ | |
+> | unter dem Wegweiser zur Burg | „Hat die Burg auch einen Wegweiser?“ | |
+
+#### Reserviert
+
+*Firbrook · [[Running_Gags_Firbrook#12 · Reserviert|Quelle]]*
+
+**Formel.** Auf dem Tisch vor dem besten Sofa steht ein Schild „Reserviert“, und darauf sitzen immer dieselben sechs, drei Frauen und drei Männer, mit großen Tassen, gleich ob dienstags um elf oder sonntags um drei. Wann sie arbeiten, weiß niemand. Fest.
+
+**Wo.** Café an der Gracht, Gervaiskai.
+
+**Vorlage.** *Friends*.
+
+#### Die Tasse
+
+*Firbrook · [[Running_Gags_Firbrook#13 · Die Tasse|Quelle]]*
+
+**Formel.** Auf dem Schreibtisch jeder Amtsleitung steht eine Tasse mit der Aufschrift „Bester Chef der Welt“. Es sind alle die gleichen, und jede Leitung hat ihre selbst gekauft. Sitzen mehrere in einer Besprechung, stehen sie nebeneinander. Fest.
+
+**Wo.** Rathaus, Bürgerbüro und Stadtverwaltung.
+
+**Vorlage.** *The Office*.
+
+#### Passierschein A38
+
+*Firbrook · [[Running_Gags_Firbrook#14 · Passierschein A38|Quelle]]*
+
+**Formel.** Ein Mann im Mantel fragt nach dem Passierschein A38. Den gibt es an diesem Schalter nicht, man schickt ihn an den nächsten, und der schickt ihn zurück. Jedes Mal ist der Stapel Papier unter seinem Arm höher. Fest, nur der Stapel wächst.
+
+**Wo.** Halle des Bürgerbüros, manchmal auch auf dem Weg von dort zur Stadtverwaltung.
+
+**Vorlage.** *Asterix erobert Rom*.
+
+#### Die Steinlaus
+
+*Firbrook · [[Running_Gags_Firbrook#15 · Die Steinlaus|Quelle]]*
+
+**Formel.** Zwischen den echten Tieren steht ein ganz normales Exponat mit lateinischem Namen und Verbreitungskarte: die Steinlaus. Die Vitrine ist leer, und der Sockel ist an einer Ecke angenagt; beim nächsten Mal fehlt ein Stück mehr. Fest, nur der Sockel wird kleiner.
+
+**Wo.** Naturkundemuseum, Saal 13 · Wände und Grate.
+
+**Vorlage.** Loriot.
+
+#### Das Jodeldiplom
+
+*Firbrook · [[Running_Gags_Firbrook#16 · Das Jodeldiplom|Quelle]]*
+
+**Formel.** Im Programm der Volkshochschule steht der Kurs „Jodeln mit Abschluss (Diplom)“, seit Jahren ausgebucht, mit Warteliste. Wer das Diplom hat, erwähnt es beiläufig: „Da hat man was Eigenes.“ Bei manchen hängt es gerahmt neben dem Meisterbrief. Fest.
+
+**Wo.** Volkshochschule im Zunfthaus der Säumer (ST-19); die Urkunde in Läden, Praxen und Wohnzimmern.
+
+**Vorlage.** Loriot.
+
+#### Vier nach zehn
+
+*Firbrook · [[Running_Gags_Firbrook#17 · Vier nach zehn|Quelle]]*
+
+**Formel.** Im Schaufenster hängen zwei Dutzend Uhren, und alle zeigen vier nach zehn. Fest.
+
+**Wo.** Werkstatt von Christophe Thibodeau am Anger in Neelville.
+
+**Vorlage.** *Zurück in die Zukunft*.
+
+#### Die Sperrtafel
+
+*Firbrook · [[Running_Gags_Firbrook#18 · Die Sperrtafel|Quelle]]*
+
+**Formel.** Ist der Salzpass zu, steht an der Absperrung unter dem amtlichen Verkehrszeichen: **„You shall not pass“**. Fest.
+
+**Wo.** Absperrung auf der Passstraße zum Salzpass, solange Wintersperre ist.
+
+**Vorlage.** *Der Herr der Ringe*.
+
+#### Was war gestern?
+
+*Firbrook · [[Running_Gags_Firbrook#19 · Was war gestern?|Quelle]]*
+
+**Formel.** Im Quiz geht eine der Fragen um eine Nebensache, die am Tag davor in der Geschichte vorkam und auf die niemand geachtet hat: „In welche Richtung wurde gestern um 16:20 Uhr das grüne Sofa über die Ringbrücke getragen?“ Die drei Kandidaten antworten ernsthaft, aufgelöst wird wie immer mit Beleg: Foto, Kassenzettel, Protokoll. Gefragt wird nur nach dem, was auf der Straße jeder hätte sehen können. Vorrat, aus dem Kapitel davor.
+
+**Wo.** Kanal 9, montags bis freitags 16 bis 17 Uhr, mit Morwenna Paradis; läuft in Gasthäusern, Küchen und Wartezimmern ([[Themenband_Kultur_und_Medien#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]]). Die Sendung fragt nur nach dem Vortag; wer gewinnt, kommt wieder, der Rekord liegt bei elf Tagen.
+
+#### Der Einsiedler
+
+*Firbrook · [[Running_Gags_Firbrook#20 · Der Einsiedler|Quelle]]*
+
+**Formel.** Irgendwo erzählt jemand von Steven Krapp, dem Einsiedler an der Passstraße, und jedes Mal kommt etwas dazu. Selbst dabei war nie jemand, immer war es ein Schwager, eine Kollegin, der Fahrer vom Milchwagen. Alles Schreckliche hat einen harmlosen Grund, den nur die Leserschaft kennt, weil sie weiß, wie er wirklich ist: 1,30 m groß, Schuhgröße 35, Veganer, mit Filzpantoffeln, Nachtlicht, acht Katzen und dem Chihuahua Napoleon. Gesehen wird er nie. Vorrat.
+
+**Wo.** Überall, am liebsten am Stammtisch, im Bus und an der Kasse; er selbst im [[Buch_der_Menschen_Firbrook|Buch der Menschen]].
+
+> [!note]- Vorrat (7)
+> | Was erzählt wird | Was dahintersteckt | Erzählt in |
+> |---|---|---|
+> | „Vier Meter. Mindestens.“ | 1,30 m | |
+> | „Zwischen den Bäumen glühen nachts seine Augen.“ | das Nachtlicht am Fenster | |
+> | „Acht Bestien schlafen bei ihm im Bett.“ | die Katzen | |
+> | „Man hört ihn nachts mit dem Teufel streiten.“ | er streitet mit Barry, der Katze; Barry gewinnt | |
+> | „Der frisst den Wald kahl.“ | Salat und Kräuter | |
+> | „Sein Wolf hat meinen Schwager bis zur Straße gejagt.“ | Napoleon | |
+> | „Es gibt nur ein Wesen, das er fürchtet.“ | Eichhörnchen | |
+
+#### Die Brille
+
+*Firbrook · [[Running_Gags_Firbrook#21 · Die Brille|Quelle]]*
+
+**Formel.** Gwilym Thériault liest die Nachrichten mit einer Brille in der Hand, die er nie aufsetzt, und verliest sich einmal je Sendung. Er bemerkt es nicht und liest würdevoll weiter. Vorrat.
+
+**Wo.** Kanal 9, Abendschau um 18 Uhr und Nachtausgabe um 22 Uhr, an den Abenden, an denen nicht Delphine Urquhart spricht.
+
+> [!note]- Vorrat (6)
+> | Was er liest | Erzählt in |
+> |---|---|
+> | „Guten Abend, meine Damen und Hörner.“ | |
+> | „Der Stadtrat hat den Haushalt mit großer Mehrheit verspeist.“ | |
+> | „Auf der Bundesstraße kam es zu einem Stau durch einen langsam fahrenden Doktor.“ | |
+> | „Die Feuerwehr rettete eine Kasse vom Baum.“ | |
+> | „Am Wochenende werden bis zu dreißig Zentimeter Neuschnaps erwartet.“ | |
+> | „Der Bürgerverein lädt zum gemeinsamen Singen und Stinken.“ | |
+
+#### Das Loch
+
+*Firbrook · [[Running_Gags_Firbrook#22 · Das Loch|Quelle]]*
+
+**Formel.** Drei Leute in Warnwesten stehen um ein Loch in der Straße und schauen hinein. Niemand gräbt, niemand sagt etwas, einer nickt. Beim nächsten Mal ist das Loch woanders. Fest, nur der Ort wechselt.
+
+**Wo.** Auf jeder Straße im Tal; die drei gehören zu Amt 66 Tiefbau.
+
+#### Aufkleber verboten
+
+*Firbrook · [[Running_Gags_Firbrook#23 · Aufkleber verboten|Quelle]]*
+
+**Formel.** An Laternen, Schaltkästen, Haltestellen und Toilettentüren klebt ein Aufkleber mit dem Text **„Aufkleber verboten“**. Manchmal kleben mehrere übereinander. Fest.
+
+**Wo.** Überall.
+
+#### Blaues Licht
+
+*Firbrook · [[Running_Gags_Firbrook#24 · Blaues Licht|Quelle]]*
+
+**Formel.** Ein Kind bleibt vor der Polizeiinspektion stehen und zeigt nach oben. „Was ist das?“ „Das ist blaues Licht.“ „Und was macht es?“ „Es leuchtet blau.“ Das Kind nickt und geht weiter. Fest, nur wer antwortet, wechselt.
+
+**Wo.** Unter der blauen Laterne über dem Portal der Polizeiinspektion an der Ategnatastraße, abends und nachts; sie brennt seit 1891 jede Nacht.
+
+**Vorlage.** *Rambo III*.
+
+#### Hier gibt es nichts zu sehen
+
+*Firbrook · [[Running_Gags_Firbrook#25 · Hier gibt es nichts zu sehen|Quelle]]*
+
+**Formel.** Bezirksbeamter Werner G. Fahr steht mit ausgebreiteten Armen vor den Leuten: „Bitte gehen Sie weiter, hier gibt es nichts zu sehen.“ Hinter ihm geschieht gerade etwas völlig Irres, das keinem wehtut. Vorrat.
+
+**Wo.** Unterstadt, sein Bezirk; an Spieltagen an der MacIlwraithstraße.
+
+**Vorlage.** *Die nackte Kanone*.
+
+> [!note]- Vorrat (5)
+> | Hinter ihm | Erzählt in |
+> |---|---|
+> | Dreißig Schafe stehen in einem Reisebus, eines davon am Steuer. | |
+> | Ein Schneemann, so hoch wie das Haus daneben, wird von der Drehleiter aus mit einem Kochtopf gekrönt. | |
+> | Die Blaskapelle marschiert spielend in das Hallenbad, einer nach dem anderen durch die Flügeltür. | |
+> | Ein aufblasbarer Nikolaus schwebt an einem Seil davon, sechs Leute halten das Seil und heben ab. | |
+> | Ein Lastwagen hat tausend Christbaumkugeln verloren, sie rollen die Straße herunter, und zwei Hunde sind im Glück. | |
+
+#### Das Rasierwasser
+
+*Firbrook · [[Running_Gags_Firbrook#26 · Das Rasierwasser|Quelle]]*
+
+**Formel.** Im Fenster steht ein Pappaufsteller mit einem Rasierwasser und dem Satz: **„Wirkt in 60 Prozent der Fälle jedes Mal.“** Fest.
+
+**Wo.** Friseur Barbier, Sveinssonstraße in der Fischerwiek, an der Ecke mit dem gelben Türmchen.
+
+**Vorlage.** *Anchorman*.
+
+#### Der Fensterputzer
+
+*Firbrook · [[Running_Gags_Firbrook#27 · Der Fensterputzer|Quelle]]*
+
+**Formel.** Unter dem Glasdach hängt ein Mann in Schwarz an einem Seil, waagerecht, Arme und Beine gestreckt, eine Handbreit über dem Boden, und staubt dem Grizzly die Füße ab. Die Besucher gehen um ihn herum. Fest.
+
+**Wo.** Lichthof des Naturkundemuseums.
+
+**Vorlage.** *Mission: Impossible*.
+
+#### Der Kaffeebecher
+
+*Firbrook · [[Running_Gags_Firbrook#28 · Der Kaffeebecher|Quelle]]*
+
+**Formel.** Auf der festlich gedeckten Tafel steht zwischen dem Zinngeschirr ein Kaffeebecher aus Pappe. Keine Führung erwähnt ihn, auf jedem Foto ist er drauf. Fest.
+
+**Wo.** Rittersaal im Wohnturm 1 der Burg, Station des Burgmuseums.
+
+**Vorlage.** *Game of Thrones*.
+
+#### Der fehlende Bordstein
+
+*Firbrook · [[Running_Gags_Firbrook#29 · Der fehlende Bordstein|Quelle]]*
+
+**Formel.** Am Gehweg fehlt ein einzelner Bordstein, sauber herausgenommen, und jemand stolpert über die Lücke. Er dreht sich um, sieht die Lücke vorwurfsvoll an und geht weiter. Wo die Steine sind, weiß niemand. Fest, nur der Ort wechselt.
+
+**Wo.** Auf jeder Straße mit Gehweg.
+
+#### Außer Betrieb
+
+*Firbrook · [[Running_Gags_Firbrook#30 · Außer Betrieb|Quelle]]*
+
+**Formel.** Irgendetwas ist immer kaputt und wird nie repariert. Es sind kleine Dinge, nie etwas, worauf jemand angewiesen ist. Dran hängt ein Zettel, und der Zettel ist alt. Vorrat; was einmal kaputt ist, bleibt es in jedem späteren Kapitel.
+
+**Wo.** Überall.
+
+> [!note]- Vorrat (7)
+> | Was | Was auf dem Zettel steht | Erzählt in |
+> |---|---|---|
+> | der Süßigkeitenautomat am Bahnhof | „Defekt. Techniker ist unterwegs.“ | |
+> | eine Haustürklingel | „Klingel kaputt, bitte klopfen“, darunter: „Klopfer auch“ | |
+> | der Händetrockner auf einer Gasthaustoilette | „Nicht mehr lange“ | |
+> | der Kopierer im Bürgerbüro | „Geht wieder“, durchgestrichen, „Geht wieder nicht“ | |
+> | die zweite Kaffeemaschine auf der Feuerwache | „Finger weg. Ernsthaft.“ | |
+> | eine Parkbank mit einer fehlenden Latte | „Vorsicht, frisch gestrichen“ | |
+> | die Leuchtschrift am Hotel Portal | kein Zettel; das O bleibt dunkel: „Hotel P rtal“ | |
+
+#### Am Morgen
+
+*Firbrook · [[Running_Gags_Firbrook#31 · Am Morgen|Quelle]]*
+
+**Formel.** Vormittags riecht die ganze Gasse nach dem Ofen der Siederei. Calum Morrison steht in der Ladentür, die Hände in den Hüften, und atmet tief ein: „Ich liebe den Geruch von Steinöl am Morgen.“ Fest.
+
+**Wo.** Steinöl-Manufaktur Morrison, Ölsiedergasse in der Neustadt, nur vormittags.
+
+**Vorlage.** *Apocalypse Now*.
+
+#### Der Räumdienst
+
+*Firbrook · [[Running_Gags_Firbrook#32 · Der Räumdienst|Quelle]]*
+
+**Formel.** Nach einer Nacht mit Neuschnee kommen die Schneepflüge im ersten Licht nebeneinander über die Straße, die Rundumlichter an, der Schnee stiebt nach beiden Seiten, und aus den Lautsprechern dröhnt der Walkürenritt. Fest.
+
+**Wo.** Auf den Hauptstraßen der Stadt und auf den Straßen zu den Pässen, bei Neuschnee vor Sonnenaufgang.
+
+**Vorlage.** *Apocalypse Now*.
+
+#### Eins, zwei, drei, vier, fünf
+
+*Firbrook · [[Running_Gags_Firbrook#33 · Eins, zwei, drei, vier, fünf|Quelle]]*
+
+**Formel.** Wer im Tal ein Zahlenschloss öffnet, sagt die Zahlen leise mit: „Eins, zwei, drei, vier, fünf.“ Es ist immer diese Kombination, am Fahrrad, am Spind, am Koffer und am Tresor. Fest.
+
+**Wo.** An jedem Zahlenschloss.
+
+**Vorlage.** *Spaceballs*.
+
+#### Alles mit Firbrook drauf
+
+*Firbrook · [[Running_Gags_Firbrook#34 · Alles mit Firbrook drauf|Quelle]]*
+
+**Formel.** Im Schaufenster eines Andenkenladens steht, was man mit dem Schriftzug „Firbrook“ kaufen kann. Neben Tasse und Schneekugel liegt jedes Mal ein Stück, das niemand braucht. Vorrat.
+
+**Wo.** Andenkenläden an der Pilgerstraße und in der Kuppelhalle des Bahnhofs.
+
+**Vorlage.** *Spaceballs*.
+
+> [!note]- Vorrat (7)
+> | Im Schaufenster | Erzählt in |
+> |---|---|
+> | Firbrook – das Toilettenpapier | |
+> | Firbrook – die Brotdose | |
+> | Firbrook – das Frühstücksmüsli | |
+> | Firbrook – der Duschvorhang | |
+> | Firbrook – das Ersatzrad | |
+> | Firbrook – das Zäpfchen | |
+> | Firbrook – der Flammenwerfer; daneben ein Schild: „Bei Kindern sehr beliebt“ | |
+
+#### Beim Zahnarzt
+
+*Firbrook · [[Running_Gags_Firbrook#35 · Beim Zahnarzt|Quelle]]*
+
+**Formel.** Im Wartezimmer hängt ein Plakat mit einem sehr breiten Lächeln, darunter steht: **„Why so serious?“** Fest.
+
+**Wo.** Praxis von Dr. Meera Nair, Obergeschoss des Versorgungszentrums in Kirchacker.
+
+**Vorlage.** *The Dark Knight*.
+
+#### Die blaue Zelle
+
+*Firbrook · [[Running_Gags_Firbrook#36 · Die blaue Zelle|Quelle]]*
+
+**Formel.** Am Straßenrand steht eine blaue Notrufzelle aus Holz, so groß wie ein Schrank, und beim nächsten Mal steht sie woanders. Im Schnee davor führen Fußspuren hinein, aber keine heran. Einmal geht eine ganze Schulklasse hinein, zwei und zwei, und die Tür schließt sich. Fest, nur der Ort wechselt.
+
+**Wo.** Überall, auch auf der Alm und mitten auf dem Hauptplatz.
+
+**Vorlage.** *Doctor Who*.
+
+#### Der Engel
+
+*Firbrook · [[Running_Gags_Firbrook#37 · Der Engel|Quelle]]*
+
+**Formel.** Eine Engelsfigur aus grauem Stein hält die Hände vors Gesicht. Beim ersten Hinsehen steht sie hinten am Zaun, beim zweiten neben dem Brunnen, beim dritten gleich hinter der Bank. Bewegt hat sie sich nie, und Spuren im Schnee gibt es keine. Beim nächsten Mal steht sie in einer anderen Straße. Fest.
+
+**Wo.** Draußen, in Höfen, Gärten und auf Plätzen; nicht auf Friedhöfen.
+
+**Vorlage.** *Doctor Who*.
+
+#### Der Hund
+
+*Firbrook · [[Running_Gags_Firbrook#38 · Der Hund|Quelle]]*
+
+**Formel.** Vor einem Laden sitzt ein junger Beagle, allein und ohne Leine. Alle machen einen auffallend höflichen Bogen um ihn, einer nimmt die Mütze ab, und niemand fasst ihn an. Fest.
+
+**Wo.** Vor jedem Laden, jedem Café und einmal vor der Bank.
+
+**Vorlage.** *John Wick*.
+
+## Späße zwischen Figuren
+
+### Firbrook II · Figuren
+
+#### Simon und Josefine
+
+- **Die Memes.** Simon macht aus Josefines schönsten Bildern Memes und schickt sie ihr zurück. Die besten hebt sie auf. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und Josefine|Quelle]])*
+- **Die Todesanzeige.** Fährt Simon im Hellcat schneller als nötig, hält Josefine sich die Augen zu und diktiert laut ihre eigene Todesanzeige, bis er vom Gas geht. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und Josefine|Quelle]])*
+- **Das Konzert.** Simon überredet sie ins Lager 9, sie beschwert sich mit Ohrstöpseln zwischen zwei Liedern und kommt beim nächsten Mal wieder mit. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und Josefine|Quelle]])*
+
+#### Simon und sein Umfeld (Entwurf)
+
+- **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Die Kleine vom Lackierer.** So nennt Morcant Griffin Cariad Leone seit dem Kart, und sie lässt es nur ihm durchgehen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+
+#### Josefine und ihr Umfeld (Entwurf)
+
+- **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Mama, bitte.** Joëlle Moulin erzählt beim Zeltaufbau, mit wem sie früher hier war und wie es ging. Josefine zieht sich die Sonnenbrille ins Gesicht, sagt „Mama, bitte“ und geht nicht weg. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Der Verstorbene.** So nennt Josefine ihren letzten Freund, obwohl es ihm gut geht. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Verschluckt.** Josefine macht hinter der Theke im Lager 9 die Witze, bei denen Theodore Blackie sich verschluckt. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Die Aufbahrung.** Josefine pult Rosinen überall heraus und legt sie am Tellerrand in eine Reihe. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+
+#### Seraphina und ihr Umfeld (Entwurf)
+
+- **Die Familienwetten.** In der Gruppe mit ihrem Vater Graham Hudson und ihrem Bruder Joshua Hudson schreibt Seraphina Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“ *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
+- **Der Bildausschnitt.** Blair schaut jedes Bild von Seraphina an und bemängelt den Bildausschnitt. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
+- **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
+- **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
+
+### Firbrook · Figuren
+
+#### Simon und Esme
+
+- **Drei Emojis.** Simon kommentiert jedes Outfit von Esme mit einem trockenen Satz, sie antwortet mit genau drei Emojis. Entstanden im Familienchat; beide machen ihn, beide wissen davon. Läuft täglich. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Esme|Quelle]])*
+- **Die Sprachnachrichten.** Esme schickt Sprachnachrichten von drei Minuten, Simon hört keine davon und antwortet trotzdem richtig. Esme weiß, dass er sie nicht hört; wie er trotzdem richtig antwortet, weiß sie nicht. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Esme|Quelle]])*
+- **Das Einparkfoto.** Jedes Mal, wenn Esme den Yaris am Mönchsufer abstellt, schickt Simon ein Foto davon in den Familienchat. Die Familie lacht, Esme erträgt es. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Esme|Quelle]])*
+- **Die Gurken.** Am Familientisch isst Esme demonstrativ Gurkenscheiben in Simons Richtung und schiebt ihm jedes Stück zu, das er aus dem Salat sortiert. Die ganze Familie kennt es. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Esme|Quelle]])*
+- **„Doc“.** Esme nennt Simon „Doc“, und er korrigiert sie jedes Mal. Nur sie darf das. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Esme|Quelle]])*
+- **Das Gegenfoto.** Auf jedes Einparkfoto von Esmes Yaris antwortet Monique im Familienchat mit einem Foto ihres Corsa, rückwärts und auf den Zentimeter eingeparkt. Entstanden aus Simons Einparkfoto; Monique macht ihn, Esme erträgt jetzt zwei Fotos statt einem, die Familie lacht über beide. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Esme|Quelle]])*
+
+#### Die Familie Bartel
+
+- **„Meister“ und „Nummer 87“.** Will Isabel Gérald ärgern, nennt sie ihn „Meister“; er antwortet mit „Nummer 87“, ihrer Rückennummer beim Firbrook HK, die Simon heute am Ring fährt. Die ganze Familie kennt es; dass die 87 am Audi daher kommt, wissen am Ring die wenigsten. Läuft seit Jahrzehnten. ([[Kurzprofile_Familie_Bartel|Kurzprofile Familie Bartel]]) *(Firbrook · [[Privates_Netz_Firbrook#Die Familie Bartel|Quelle]])*
+- **„Esme. Wir essen.“** Wird Esme am Sonntagstisch in Kirchacker zu offen, von der Periode bis zur Farbe ihres Urins, legt Damien die Gabel hin und sieht aus dem Fenster, und Monique sagt nur: „Esme. Wir essen.“ Dass ausgerechnet Monique so etwas als Pflegefachfrau jeden Tag hört, macht es für Esme nur lustiger; Monique sagt, bei der Arbeit sei das etwas anderes. Simon isst ungerührt weiter. Esme macht ihn, die Eltern ertragen ihn, die ganze Familie kennt ihn. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Die Familie Bartel|Quelle]])*
+
+#### Simon und Tristan
+
+- **Je kitschiger, desto besser.** Im Schuppen am Mönchsufer werden Popsongs zu Metal-Covern, und je kitschiger das Original, desto besser; Weihnachtslieder in Metalversionen spielen sie besonders gern. Entstanden in der Schulzeit; beide tragen ihn, außer ihnen weiß kaum jemand davon. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Tristan|Quelle]])*
+- **Das Hundebild.** Tristan postet alle paar Wochen ein Bild von Nuka, Simon kommentiert jedes mit einem trockenen Satz, und Tristan lacht als Erster darüber. *(Firbrook · [[Privates_Netz_Firbrook#Simon und Tristan|Quelle]])*
+- **Die Gemeinschaft des Rings.** Bei gemeinsamen Campingausflügen bezeichnet Tristan Simon und sich gelegentlich als die Gemeinschaft des Rings. Seit sie im Spätherbst 2026 mit Tristans Campervan Gimli eingeschneit waren und mit Nuka durch den Tiefschnee spazierten, vergleichen sie winterliche Reisehindernisse mit dem Caradhras. Beide kennen den Spaß. ([[Vollprofil_Tristan_Gallant#X · Lieblingsorte und Hobbys|Vollprofil Tristan, Kap. X]]) *(Firbrook · [[Privates_Netz_Firbrook#Simon und Tristan|Quelle]])*
+
+#### Simon und seine Freunde
+
+- **Der Himmel um sechs.** Clémence Fournier schickt Simon jeden Morgen um sechs ein Bild vom Himmel, ohne Text; er antwortet nur mit der Uhrzeit. Beide machen ihn, außer ihnen weiß niemand davon. Läuft täglich. *(Firbrook · [[Privates_Netz_Firbrook#Simon und seine Freunde|Quelle]])*
+- **Die Strichliste.** An der Kühlschranktür der Gemeindeküche führen Simon und Cailean Iwanow eine Strichliste, wessen Topf am langen Tisch zuerst leer war. Beide behaupten, sie zählten nicht mit; alle, die in der Gemeindeküche helfen, sehen die Liste. Läuft an jedem langen Tisch. *(Firbrook · [[Privates_Netz_Firbrook#Simon und seine Freunde|Quelle]])*
+- **Der Reiter.** Seit der Nacht am Salzpass im Oktober 2026, als der Pass zu war und die Wirtsleute die Sage vom schwarzen Reiter erzählten, sagt Cailean Iwanow bei jedem Wetterbericht: „Wenn der Reiter umgeht, bleib unten.“ Simon antwortet, er habe das Pferd gehört. Beide machen ihn; wer nicht dabei war, versteht ihn nicht. Läuft. ([[Vollprofil_Simon_Bartel#X · Lieblingsorte und Hobbys|Vollprofil Simon, Kap. X]]) *(Firbrook · [[Privates_Netz_Firbrook#Simon und seine Freunde|Quelle]])*
+- **Der halbe Becher.** Vor dem Start wärmt sich Cariad Leone die Hände an Simons Kaffeebecher und gibt ihn halb leer zurück. Simon erträgt es; Justine füllt ihn am Kaffeewagen wieder auf, ohne zu fragen. Läuft an jedem Rennwochenende von Firglen Racing. *(Firbrook · [[Privates_Netz_Firbrook#Simon und seine Freunde|Quelle]])*
+- **Talk to me, Goose.** Simon nennt seinen Rennwagen Tomcat und seinen Renningenieur Cole Bobby Goose. Cole nennt Simon im Gegenzug Maverick. Beide unterhalten sich am Boxenfunk grundsätzlich auf Englisch. Wenn Simon seinen Renningenieur anfunkt, beginnt er immer mit „Talk to me, Goose“. *(Firbrook · [[Privates_Netz_Firbrook#Simon und seine Freunde|Quelle]])*
+
+#### Rhiannon und Cilian
+
+- **„Ich hab's gehört.“** Rhiannon ruft Cilian dreimal, bevor er antwortet: „Ich hab's gehört. Ich hab's nur noch nicht repariert.“ Der ganze Hof kennt es. *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **Der Café-Racer.** Rhiannon fragt, wann er endlich fertig ist; Cilian sagt „bald“, seit Jahren. *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **„Peadar der Zweite“.** Cilian nennt den alten Traktor nach dem Großvater, und Peadar tut jedes Mal beleidigt. Die Familie trägt es mit. *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **„Nur noch nicht gemacht.“** Cilians „Ich hab's nur noch nicht repariert“ benutzt auch Rhiannon: „Ich hab's nicht vergessen. Ich hab's nur noch nicht gemacht.“, am Telefon zu Ariane Dufour. Die Formel gehört der Familie; außerhalb des Hofs kennen sie Ariane und alle, die am Küchentisch sitzen. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **„Rhi, ich hab Frühschicht.“** Mit diesem Satz bringt Ariane Dufour Rhiannon zum Schweigen, als Einzige. Ariane macht ihn, Rhiannon erträgt ihn; die Familie am Küchentisch kennt ihn. Läuft. ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]) *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **Der Salzstreuer.** Streiten Alison und Rhiannon beim Mittagessen, stellt Dónal wortlos den Salzstreuer in die Mitte des Tischs; wer darüber hinausgreift, hat verloren. Dónal macht ihn, die beiden ertragen ihn; die ganze Familie kennt die Regel. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **Nualas Pullover.** Éléonore Lecomte hat von Nuala als Einzige genau den Pullover bekommen, den sie sich gewünscht hat, und erwähnt das bei jedem Mittagessen, an dem Rhiannon dabei ist. Éléonore macht ihn, Rhiannon erträgt ihn, Nuala lächelt. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+- **„Du bist schneller.“** Alison ruft Cilian für alles, was einen Mechanismus hat, auch für einen klemmenden Kugelschreiber, und sagt jedes Mal: „Du bist schneller.“ Alison macht ihn, Cilian kommt trotzdem. Läuft. ([[Kurzprofile_MacPherson_Hof|Kurzprofile MacPherson-Hof]]) *(Firbrook · [[Privates_Netz_Firbrook#Rhiannon und Cilian|Quelle]])*
+
+#### Simon und die Praxis
+
+- **„Er ist süß.“** Kayleigh O'Brien erzählt in jeder Pause von „ihm“ und schreibt ihm in jeder freien Minute, mit Herzen und Seufzern; wie er heißt oder aussieht, weiß in der Praxis niemand, und wer fragt, bekommt nur „Er ist süß.“ Kayleigh trägt ihn, Simon, Catalina Madden und Josephine Laurent kennen ihn. Läuft täglich. *(Firbrook · [[Privates_Netz_Firbrook#Simon und die Praxis|Quelle]])*
+- **„Du darfst messen, aber nicht lenken.“** Dr. Valérie Côté hat Simon nie ans Steuer der Rollenden Praxis gelassen, obwohl er Rennfahrer ist. Sie sagte den Satz, er ertrug ihn; die ganze Praxis kennt ihn. Lief fünf Jahre lang bei jeder Tour; seit Simon weg ist, ruht er. *(Firbrook · [[Privates_Netz_Firbrook#Simon und die Praxis|Quelle]])*
+- **Der Handrücken.** Kayleigh O'Brien hat Simon die Rückrufe, die er aufschiebt, mit Kugelschreiber auf den Handrücken geschrieben, damit er sie nicht verlegen kann. Kayleigh machte ihn, Simon hielt still; Catalina Madden und Josephine Laurent sahen es jeden Tag. Ruht, seit Simon weg ist. *(Firbrook · [[Privates_Netz_Firbrook#Simon und die Praxis|Quelle]])*
+
+#### Esme und ihre Freundinnen
+
+- **„Ja.“** Ivi Janssens bewertet Esmes Outfits mit einem einzigen Wort, „Nein.“ oder „Ja.“. Esme zählt die „Ja.“ mit, bisher drei; Ivi weiß nicht, dass gezählt wird. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Esme und ihre Freundinnen|Quelle]])*
+- **Gesehen, nicht reagiert.** Frédérique MacRae schaut jede Story von Esme an und reagiert auf keine. Esme sieht ihren Namen in der Liste und sagt nichts; beide wissen, dass die andere es weiß. Läuft, solange es zwischen den beiden hin und her geht. *(Firbrook · [[Privates_Netz_Firbrook#Esme und ihre Freundinnen|Quelle]])*
+
+#### Justine
+
+- **Die Marzipan-Justine.** Didier versteckt jedes Jahr eine winzige Justine aus Marzipan im Lebkuchenbahnhof, mal auf dem Bahnsteig, mal hinter der Uhr; an ihrem Montag muss sie sie finden, bevor sie die Zuckerfenster einsetzen darf. Didier macht ihn, Justine sucht; die Backstube im Grand Hôtel weiß davon. Läuft jeden Advent. ([[Kurzprofile_Charbonneau_Thibodeau|Kurzprofile Charbonneau und Thibodeau]]) *(Firbrook · [[Privates_Netz_Firbrook#Justine|Quelle]])*
+- **Der Zug ohne Waggon.** Svea Dahl schreibt unter jedes Kuchenbild von Justine nur einen Zug, unter einen schlechten Kuchen einen Zug ohne Waggon. Entstanden aus dem Zug mit Waggon, den Svea ihr im Advent 2022 in den Milchschaum malte; Svea macht ihn, Justine erträgt ihn, Mira Babineau liest mit. Läuft bei jedem Kuchen. ([[Kurzprofile_Freundeskreis_Justine_Maelle|Kurzprofile Freundeskreis Justine und Maëlle]]) *(Firbrook · [[Privates_Netz_Firbrook#Justine|Quelle]])*
+
+#### Maëlle
+
+- **Farben gegen Marken.** Léa Fortin ordnet die Kleiderstangen der Boutique nach Farben, Maëlle nach Marken; jeden Morgen hängt die eine um, was die andere am Abend gehängt hat. Keine von beiden spricht es an. Läuft täglich. ([[Kurzprofile_Freundeskreis_Justine_Maelle|Kurzprofile Freundeskreis Justine und Maëlle]]) *(Firbrook · [[Privates_Netz_Firbrook#Maëlle|Quelle]])*
+- **Das Sonntagsessen.** Maxime kocht Maëlle nach jedem schlechten Rennen am Sonntag ihr Lieblingsessen, nach jedem guten das, was sie am wenigsten mag; sie weiß nie, ob das eine Strafe ist. Maxime macht ihn, die Familie Thibodeau isst mit. Läuft in jeder Saison. ([[Kurzprofile_Charbonneau_Thibodeau|Kurzprofile Charbonneau und Thibodeau]]) *(Firbrook · [[Privates_Netz_Firbrook#Maëlle|Quelle]])*
+
+#### Tristan
+
+- **Das Herz.** Kyle Giguère setzt unter jede Nachricht ein Herz, weil er nicht weiß, wie man es wieder wegmacht; Tristan richtet ihm jedes Frühjahr das Telefon neu ein, und spätestens im Advent ist das Herz wieder da. Kyle macht ihn ohne Absicht, Tristan erträgt ihn; das ganze Dorf weiß, dass das Herz nichts bedeutet. Läuft jedes Jahr. ([[Kurzprofile_Freundeskreis_Tristan_Rhiannon_Cilian|Kurzprofile Freundeskreis Tristan, Rhiannon und Cilian]]) *(Firbrook · [[Privates_Netz_Firbrook#Tristan|Quelle]])*
+
+#### Cilian
+
+- **Die Takte nach der Probe.** Am Ende jeder Probe, wenn die anderen gegangen sind, spielt Ciannait Cormier ein paar Takte, die mit Blues nichts zu tun haben, und wartet, ob Cilian einsteigt. Nur die beiden wissen davon; eingestiegen ist er bisher nie. Läuft jeden Donnerstag. *(Firbrook · [[Privates_Netz_Firbrook#Cilian|Quelle]])*
+- **Der beste Lehrling.** Wade Coombs erzählt jedem, dass Cilian sein bester Lehrling war, auch wenn Saoirse Lavoie danebensteht; Saoirse sagt Cilian nie, wie gut er ist, aber erzählt es Wade. Wade macht ihn, Saoirse trägt ihn mit, Cilian hört nur Wades Hälfte. Dass Wade übertreibt, wissen alle außer Wade. Läuft. *(Firbrook · [[Privates_Netz_Firbrook#Cilian|Quelle]])*
+
+#### Senara
+
+- **Die Namen der Champagnertürme.** Senara gibt den Champagnertürmen auf den Bällen heimlich Namen nach Metalalben; nach jedem Ball fragt Shauna Molloy nur nach dem Namen und stößt darauf an. Senara macht ihn, Shauna kennt als Einzige die Liste. Läuft jeden Ball. *(Firbrook · [[Privates_Netz_Firbrook#Senara|Quelle]])*
+- **Das schiefe Glas.** Vor jedem Ball geht Mághnus O'Halloran allein durch den leeren Saal und rückt an einem Tisch ein Glas zurecht. Senara lässt ihm jedes Mal eines schief stehen. Senara macht ihn, Mághnus rückt es gerade. Läuft vor jedem Ball. *(Firbrook · [[Privates_Netz_Firbrook#Senara|Quelle]])*
+
+## Scherznamen
+
+Wer den Namen trägt, mit Alter und Rolle; „frei“ heißt im Vorrat, aber nicht vergeben; „–“ heißt, dass die Welt den Namen nicht führt.
+
+| Name | Firbrook II | Firbrook |
+|---|---|---|
+| Al Arm | [[Al Arm II\|41 · Techniker an der Luftrettungsstation]] | [[Al Arm\|41 · Techniker an der Luftrettungsstation]] |
+| Ali Gator | frei | frei |
+| Anna Lüse | [[Anna Lüse II\|41 · Lehrerin für Mathematik am Gymnasium]] | [[Anna Lüse\|41 · Lehrerin für Mathematik am Gymnasium]] |
+| Anna Mnese | [[Anna Mnese II\|35 · Ärztin in der Notaufnahme]] | [[Anna Mnese\|35 · Ärztin in der Notaufnahme]] |
+| Armin Gips | [[Armin Gips II\|53 · Unfallchirurg]] | [[Armin Gips\|53 · Unfallchirurg]] |
+| Axel Schweiß | [[Axel Schweiß II\|31 · Schweißer in der Wartungshalle]] | [[Axel Schweiß\|31 · Schweißer in der Wartungshalle]] |
+| Bela Gerung | [[Bela Gerung II\|38 · Burgführerin]] | [[Bela Gerung\|38 · Burgführerin]] |
+| Ben Zin | [[Ben Zin II\|47 · Tankstelle an der Bundesstraße]] | [[Ben Zin\|47 · Tankstelle an der Bundesstraße]] |
+| Bob Herrmann | frei | frei |
+| Chris T. Stollen | [[Chris T. Stollen II\|57 · Bäcker]] | [[Chris T. Stollen\|57 · Bäcker]] |
+| Chris Tus | [[Chris Tus II\|55 · Küster der Kirche]] | [[Chris Tus\|55 · Küster der Kirche]] |
+| Christian Steifen | [[Christian Steifen II\|45 · Dachdecker]] | [[Christian Steifen\|45 · Dachdecker]] |
+| Claire Grube | [[Claire Grube II\|49 · Lohnunternehmerin]] | [[Claire Grube\|49 · Lohnunternehmerin]] |
+| Claude Eckel | [[Claude Eckel II\|49 · Installateur]] | [[Claude Eckel\|49 · Installateur]] |
+| Dirk Tator | [[Dirk Tator II\|55 · Dirigent der Blaskapelle]] | [[Dirk Tator\|55 · Dirigent der Blaskapelle]] |
+| Eva N. Gelium | [[Eva N. Gelium II\|38 · Dozentin für Neues Testament an der Isla-Hochschule]] | [[Eva N. Gelium\|38 · Dozentin für Neues Testament an der Isla-Hochschule]] |
+| Forrest Gump | frei | – |
+| Frank Reich | [[Frank Reich II\|36 · Hotel Portal]] | [[Frank Reich\|36 · Hotel Portal]] |
+| Franz Ohse | [[Franz Ohse II\|36 · Rancher]] | [[Franz Ohse\|36 · Rancher]] |
+| Gerd Nehr | [[Gerd Nehr II\|66 · Hobbygärtner]] | [[Gerd Nehr\|66 · Hobbygärtner]] |
+| Gerold Steiner | [[Gerold Steiner II\|51 · Getränkehandel Steiner]] | [[Gerold Steiner\|51 · Getränkehandel Steiner]] |
+| Gregor Janisch | [[Gregor Janisch II\|52 · Organist und Chorleiter]] | [[Gregor Janisch\|52 · Organist und Chorleiter]] |
+| Günther Goloke | frei | frei |
+| Hugo Slawien | frei | frei |
+| Jan G. Sund | [[Jan G. Sund II\|40 · Lauftrainer]] | [[Jan G. Sund\|40 · Lauftrainer]] |
+| Jeff Trainer | [[Jeff Trainer II\|51 · Jugendtrainer]] | [[Jeff Trainer\|51 · Jugendtrainer]] |
+| Jules Vincent | [[Jules Vincent II\|41 · Burgerladen Royale]] | [[Jules Vincent\|41 · Burgerladen Royale]] |
+| Justus Richter | frei | frei |
+| Kai Mauer | [[Kai Mauer II\|44 · Trockenmauerbauer]] | [[Kai Mauer\|44 · Trockenmauerbauer]] |
+| Karsten Bier | [[Karsten Bier II\|52 · Zapfer im Gasthaus an der Salzbrücke]] | [[Karsten Bier\|52 · Zapfer im Gasthaus an der Salzbrücke]] |
+| Konstantin Opel | [[Konstantin Opel II\|35 · Käser]] | [[Konstantin Opel\|35 · Käser]] |
+| Kurt C. Hose | [[Kurt C. Hose II\|61 · Herrenausstatter]] | [[Kurt C. Hose\|61 · Herrenausstatter]] |
+| Lars Krismes | [[Lars Krismes II\|38 · Lichtertechniker der Stadtwerke]] | [[Lars Krismes\|38 · Lichtertechniker der Stadtwerke]] |
+| Marga Rine | [[Marga Rine II\|39 · Feinkost am Kai]] | [[Marga Rine\|39 · Feinkost am Kai]] |
+| Martin S. Horn | [[Martin S. Horn II\|58 · Fahrlehrer]] | [[Martin S. Horn\|58 · Fahrlehrer]] |
+| Matt B. Rötchen | [[Matt B. Rötchen II\|27 · Bäckergeselle bei Andersen]] | [[Matt B. Rötchen\|27 · Bäckergeselle bei Andersen]] |
+| Melitta Mann | [[Melitta Mann II\|58 · Café am Platz]] | [[Melitta Mann\|58 · Café am Platz]] |
+| Mike Rhosoft | frei | frei |
+| Misty Toe | [[Misty Toe II\|29 · Blumen, im Advent Mistelzweige]] | [[Misty Toe\|29 · Blumen, im Advent Mistelzweige]] |
+| Nick Olaus | [[Nick Olaus II\|61 · Rentner]] | [[Nick Olaus\|61 · Rentner]] |
+| Niko Tin | [[Niko Tin II\|35 · Zeitungs- und Tabakladen im Grand Hôtel]] | [[Niko Tin\|35 · Zeitungs- und Tabakladen im Grand Hôtel]] |
+| Paul Lahner | [[Paul Lahner II\|42 · Hausbrauerei hinter der Lodge von Iain Doucet]] | [[Paul Lahner\|42 · Hausbrauerei hinter der Lodge von Iain Doucet]] |
+| Peter Schulz | frei | frei |
+| Peter Silie | [[Peter Silie II\|33 · Gärtnerhof]] | [[Peter Silie\|33 · Gärtnerhof]] |
+| Petersson Findus | [[Petersson Findus II\|55 · Ehrenamtlicher im Tierheim]] | [[Petersson Findus\|55 · Ehrenamtlicher im Tierheim]] |
+| Rainer Zufall | [[Rainer Zufall II\|55 · Ranger im Nationalpark]] | [[Rainer Zufall\|55 · Ranger im Nationalpark]] |
+| Rico K. Bumm | frei | frei |
+| Roman Tisch | [[Roman Tisch II\|57 · Maler im Netzschuppen]] | [[Roman Tisch\|57 · Maler im Netzschuppen]] |
+| Sergej Fährlich | [[Sergej Fährlich II\|39 · Zimmermann]] | [[Sergej Fährlich\|39 · Zimmermann]] |
+| Steven Krapp | [[Steven Krapp II\|30 · Einsiedler]] | [[Steven Krapp\|30 · Einsiedler]] |
+| Tim Buktu | [[Tim Buktu II\|27 · Reiseschriftsteller]] | [[Tim Buktu\|27 · Reiseschriftsteller]] |
+| Werner G. Fahr | [[Werner G. Fahr II\|54 · Bezirksbeamter der Polizeiinspektion]] | [[Werner G. Fahr\|54 · Bezirksbeamter der Polizeiinspektion]] |
+| Decimus Dormitus (Römisch) | frei | frei |
+| Gaius Querulus (Römisch) | frei | frei |
+| Marcus Nixwiewegus (Römisch) | frei | frei |
+| Quintus Tardus (Römisch) | frei | frei |
+
+**Zurückgehalten:** Justus Richter, Peter Schulz und Bob Herrmann gehören zusammen und werden nur gemeinsam vergeben, wenn sich im Menschenteil eine passende Rolle findet. Forrest Gump ist für den Vermieter von Levi Keogh in der Altwiek bestimmt.
+
+**Zurückgehalten:** Justus Richter, Peter Schulz und Bob Herrmann gehören zusammen und werden nur gemeinsam vergeben, wenn sich im Menschenteil eine passende Rolle findet.
+
+## So kommt ein neuer Eintrag hierher
+
+- **Gag für die Leserschaft:** eigenes Kapitel „## Nummer · Name“ in `Running_Gags_Firbrook` der Welt, darunter „**Formel.** …“ und „**Wo.** …“, bei Bedarf „**Vorlage.** …“ und eine Tabelle mit dem Vorrat.
+- **Spaß zwischen Figuren:** Zeile „- **Name.** Text“ im Kapitel „Laufende Späße und Rituale“ in `Privates_Netz_Firbrook` der Welt, gern unter einer Zwischenüberschrift „### Figur“.
+- **Scherzname:** in Firbrook II im Ordner Werkzeuge `python3 namen.py neu "<Name>" --rolle scherz`. Steht die Person in einem Band, erscheint sie hier mit Alter und Rolle.

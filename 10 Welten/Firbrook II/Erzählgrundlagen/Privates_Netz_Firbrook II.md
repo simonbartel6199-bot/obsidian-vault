@@ -55,9 +55,39 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 ## 8 · Laufende Späße und Rituale
 
+### Simon und Josefine
+
 - **Die Memes.** Simon macht aus Josefines schönsten Bildern Memes und schickt sie ihr zurück. Die besten hebt sie auf.
 - **Die Todesanzeige.** Fährt Simon im Hellcat schneller als nötig, hält Josefine sich die Augen zu und diktiert laut ihre eigene Todesanzeige, bis er vom Gas geht.
 - **Das Konzert.** Simon überredet sie ins Lager 9, sie beschwert sich mit Ohrstöpseln zwischen zwei Liedern und kommt beim nächsten Mal wieder mit.
+
+### Simon und sein Umfeld (Entwurf)
+
+- **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch.
+- **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft.
+- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne.
+- **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist.
+- **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene.
+- **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen.
+- **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm.
+- **Die Kleine vom Lackierer.** So nennt Morcant Griffin Cariad Leone seit dem Kart, und sie lässt es nur ihm durchgehen.
+
+### Josefine und ihr Umfeld (Entwurf)
+
+- **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran.
+- **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten.
+- **Mama, bitte.** Joëlle Moulin erzählt beim Zeltaufbau, mit wem sie früher hier war und wie es ging. Josefine zieht sich die Sonnenbrille ins Gesicht, sagt „Mama, bitte“ und geht nicht weg.
+- **Der Verstorbene.** So nennt Josefine ihren letzten Freund, obwohl es ihm gut geht.
+- **Verschluckt.** Josefine macht hinter der Theke im Lager 9 die Witze, bei denen Theodore Blackie sich verschluckt.
+- **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden.
+- **Die Aufbahrung.** Josefine pult Rosinen überall heraus und legt sie am Tellerrand in eine Reihe.
+
+### Seraphina und ihr Umfeld (Entwurf)
+
+- **Die Familienwetten.** In der Gruppe mit ihrem Vater Graham Hudson und ihrem Bruder Joshua Hudson schreibt Seraphina Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“
+- **Der Bildausschnitt.** Blair schaut jedes Bild von Seraphina an und bemängelt den Bildausschnitt.
+- **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster.
+- **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee.
 
 ## 9 · Wo und wie man sich austauscht
 

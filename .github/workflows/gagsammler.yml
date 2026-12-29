@@ -1,0 +1,51 @@
+# Sammeldokument „00 Inbox/Scherznamen und Running Gags.md“ aus beiden Firbrook-Welten (Simon, 29.12.2026).
+# Läuft nach jedem Push, der eine der Quellen ändert, und nach der Pflege der Weltdatenbanken: Deren eigener Commit
+# (GITHUB_TOKEN) löst keinen Push-Lauf aus, bringt aber neue Personennotizen. Der Commit dieser Action liegt in
+# „00 Inbox“ und löst nichts aus. Die Welten werden nur gelesen. Skript: .github/gagsammler/sammeln.py
+name: Gagsammler
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '10 Welten/Firbrook*/Erzählgrundlagen/Running_Gags_Firbrook*.md'
+      - '10 Welten/Firbrook*/Erzählgrundlagen/Privates_Netz_Firbrook*.md'
+      - '10 Welten/Firbrook*/Werkzeuge/namen_vorrat.json'
+      - '.github/gagsammler/**'
+      - '.github/workflows/gagsammler.yml'
+  workflow_run:
+    workflows: ['Weltdatenbank Firbrook II', 'Weltdatenbank']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gagsammler
+  cancel-in-progress: false
+
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Sammeln, committen, pushen
+        run: |
+          git config user.name "Gagsammler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Kommt ein anderer Push dazwischen, wird auf dem neuen Stand neu gebaut statt zusammengeführt.
+          for i in 1 2 3 4 5; do
+            python3 -I .github/gagsammler/sammeln.py . || exit 1
+            git add -- '00 Inbox/Scherznamen und Running Gags.md'
+            if git diff --cached --quiet; then echo "Nichts Neues."; exit 0; fi
+            git commit -q -m "Scherznamen und Running Gags: Sammeldokument nachgeführt"
+            git push origin HEAD:main && exit 0
+            sleep 5
+            git fetch -q origin main && git reset -q --hard origin/main
+          done
+          exit 1
