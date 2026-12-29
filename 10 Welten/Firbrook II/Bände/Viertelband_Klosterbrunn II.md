@@ -405,6 +405,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 
 - **Friedhofsgärtnerei Radcliffe** an der Haworthstraße; **Neil Radcliffe**, 51, pflegt Gräber, zieht Grabpflanzen in zwei Gewächshäusern und legt im Advent auf jedes Grab, das er pflegt, ein Tannengesteck. Werktags.
 - **Steinmetz Haworth**; **Toby Haworth**, 33, Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus. Werkstatt mit Hof voller Steine.
+- **Bestattungshaus Marechal** an der Haworthstraße, ein Familienbetrieb; richtet Beerdigungen und Trauerfeiern aus, meistens in der Friedhofskapelle gegenüber. **Steffan Marechal**, 27, soll das Haus einmal übernehmen. Tag und Nacht erreichbar.
 
 ### Am Kurpark
 
@@ -437,6 +438,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | Luftrettungsstation | Fionnánring 94 |
 | Friedhofsgärtnerei Radcliffe | Haworthstraße 4 |
 | Steinmetz Haworth | Haworthstraße 1 |
+| Bestattungshaus Marechal | Haworthstraße, Hausnummer *(offen)* |
 | Apotheke am Park | Ó-Ceallaigh-Straße 32 |
 | Blumen Pendleton | Ó-Ceallaigh-Straße 30 |
 | Café am Park | Ó-Ceallaigh-Straße 34 |
@@ -467,7 +469,7 @@ Die **Wache Nordwest** liegt mitten in Klosterbrunn am Aubry-Ring; sie erreicht 
 | **Pflegeheim** | am Krankenhaus | rund **70** | |
 | **Isla-Hochschule** | im Kloster | rund **40**: Dozentinnen und Dozenten, Bibliothek, Verwaltung | |
 | **Grundschule und Kitas** | Wohngebiet | rund **60** | |
-| **Läden, Café, Friedhofsgärtnerei, Steinmetz** | Ó-Ceallaigh-Straße, Haworthstraße | rund **30** | Kapitel 9 |
+| **Läden, Café, Friedhofsgärtnerei, Steinmetz, Bestattungshaus** | Ó-Ceallaigh-Straße, Haworthstraße | rund **35** | Kapitel 9 |
 | **Luftrettung** | Westrand | rund **20**: Piloten, Notfallsanitäter für den Hubschrauber, Technik | |
 | **Friedhof und Leichtathletikstadion** | Ategnatastraße | rund **15** | |
 
@@ -640,11 +642,12 @@ Die Menschen von Klosterbrunn stehen im **Buch der Menschen Firbrooks**, Abschni
 | An der Ategnatastraße | Kenji Wolff (39), Rettungssanitäter und stellvertretender Wachleiter Nordwest |
 | An der Ategnatastraße | Georgina Denton (34), Archivarin der Stadt |
 | An der Ategnatastraße | Toby Haworth (33), Steinmetz Haworth |
+| An der Ategnatastraße | Steffan Marechal (27), Bestattungshaus Marechal |
 | An der Ategnatastraße | Robyn Dawes (30), Leichtathletiktrainerin |
 | An der Ategnatastraße | Stella Julien (26), Skilehrerin und Bergretterin |
 | An der Ategnatastraße | Reuben Barker (19), Lehrling in der Friedhofsgärtnerei |
 
-**Verteilung.** 65 Benannte, zwölf an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Aude zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin elf, darunter Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung.** 66 Benannte, zwölf an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Aude zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin und Steffan Marechal zwölf, darunter Kenji Wolff aus dem Personenband Feuerwehr; Alter von 4 bis 79, Median rund 38. Scherznamen: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ---
 

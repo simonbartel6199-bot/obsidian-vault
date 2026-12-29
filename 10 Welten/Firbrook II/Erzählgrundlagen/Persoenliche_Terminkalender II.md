@@ -21,7 +21,7 @@ dokumentart: register
 
 **Arten:** *formelbasiert* (der Normalfall, „jeden Dienstag“) · *fest* (immer gleiches Datum) · *beweglich* (Kirchenjahr) · *lose* (bewusst ohne festen Tag).
 
-**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
+**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Levi Keogh · 5 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
 
 ---
 
@@ -103,7 +103,27 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ---
 
-## 4 · Geburtstage
+## 4 · Levi Keogh
+
+### Laufende Termine
+
+**Montag bis Freitag, 5 bis 13:15 Uhr, außer vom 24. bis 26.12. — Müllabfuhr** · Am Betriebshof 4 und Tour durch die Altstadt · Stadtwerke · *formelbasiert* · mit Coilín Wheeler und Cedrik Laflamme · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
+
+**Montag bis Freitag, 13:45 bis 15 Uhr, außer vom 24. bis 26.12. — Friedhofsgärtnerei** · Haworthstraße 4 und Hauptfriedhof (ST-32) · Friedhofsgärtnerei Radcliffe · *formelbasiert* · bei Beerdigungen länger · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
+
+**Sonntag 10 Uhr — Messe** · Blockkirche in Glenhaven (DK-02) · Pfarrei Glenhaven · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+
+**Sonntag 12 bis 15 Uhr — Essen bei den Großeltern** · Candlewick, am Hang · Wallace und Myfanwy Keogh · *formelbasiert* · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
+
+### Jahreslauf
+
+**Samstag vor Heiligabend, abends — Laute Nacht** · Lager 9, Idriskai 13–14 · Verein Lager 9 · *formelbasiert* · [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil Levi, Kap. XIV]]
+
+**24. Dezember, 5 bis 13:15 Uhr — Die letzte Tour vor dem Fest** · Altstadt · Stadtwerke · *fest* · mit Abel Carpentier · [[Organisationsband_Stadtwerke II|Organisationsband Stadtwerke]]
+
+---
+
+## 5 · Geburtstage
 
 Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schalttag als 1. März.
 
@@ -112,4 +132,5 @@ Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schal
 | 6. Januar | Simon Bartel (1999) | [[Vollprofil_Simon_Bartel II\|Vollprofil Simon]] |
 | 10. Februar | Josefine Moulin (2001) | [[Vollprofil_Josefine_Moulin II\|Vollprofil Josefine]] |
 | 29. Februar | Seraphina Hudson (1996) | [[Vollprofil_Seraphina_Hudson II\|Vollprofil Seraphina]] |
+| 1. April | Levi Keogh (2000) | [[Vollprofil_Levi_Keogh II\|Vollprofil Levi]] |
 | 30. April | Joëlle Moulin (1982), Josefines Mutter | [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie\|Vollprofil Josefine, Kap. V]] |

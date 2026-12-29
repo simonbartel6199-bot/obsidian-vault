@@ -1,6 +1,6 @@
 ---
 typ: kleiderschrank
-figur:
+figur: F2-P-01651
 welt: "[[Firbrook II|Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
@@ -8,7 +8,7 @@ dokumentart: kanon
 ---
 # Kleiderschrank Levi Keogh
 
-**Figur:** Levi Keogh
+**Figur:** Levi Keogh (F2-P-01651) · [[Vollprofil_Levi_Keogh II|Vollprofil]]
 
 **Stilbeschreibung & Farbpalette**
 
@@ -108,7 +108,7 @@ Am Oberarm eine Kreuzabnahme mit verhüllter Gestalt, stützenden Figuren und an
 Am Oberarm die weinende Maria mit Spitzenschleier, über dem Ellenbogen ein flammendes Herz mit Dornen und kleinen Schwertern, am Unterarm ein Flügel mit dichtem Gefieder und eine große, geöffnete Rose. Realistik mit weichen Schattierungen und harten Glanzlichtern. Schwarz-grau. Sleeve, linker Arm von der Schulter bis zum Handgelenk.
 
 **7 · c · RELIGIÖSE FINELINE-KOMPOSITION**  
-Kreuzigung mit Kreisen, betender Mann, Maria mit Sternenkranz und Taube, facettiertes Herz mit sechs Schwertern, Kirchenkuppel unter Reihen aus Nullen und Einsen, Erzengel Michael auf dem Drachen, dazu zwei kleine Textblöcke in Hebräisch und Griechisch, ein Schriftzug am rechten Schlüsselbein *(offen: Name oder Wort)* und eine Zahlenkolonne über dem Nabel *(offen: Daten)*. Fineline mit geometrischen Elementen. Schwarz-grau. Brust und Bauch, mit viel freier Haut dazwischen.
+Kreuzigung mit Kreisen, betender Mann, Maria mit Sternenkranz und Taube, facettiertes Herz mit sechs Schwertern, Kirchenkuppel unter Reihen aus Nullen und Einsen, Erzengel Michael auf dem Drachen, dazu zwei kleine Textblöcke in Hebräisch und Griechisch, am rechten Schlüsselbein der Schriftzug 鸭肉饭 („Ente mit Reis“) und über dem Nabel die Zahlenkolonne 14 09 2009 und 06 02 2010. Fineline mit geometrischen Elementen. Schwarz-grau. Brust und Bauch, mit viel freier Haut dazwischen.
 
 | Stelle | Tattoo |
 |---|---|

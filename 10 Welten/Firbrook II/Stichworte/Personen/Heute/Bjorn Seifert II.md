@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Hat aus Weggeworfenem eine Bank gebaut, auf der jetzt die Wartenden sitzen
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Jule Ehlers II|Jule Ehlers]]
+- [[Fischerwiek II|Fischerwiek]] · [[Jule Ehlers II|Jule Ehlers]] · [[Levi Keogh II|Levi Keogh]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Stadtrand|Buch_der_Menschen_Firbrook › Am Stadtrand]]

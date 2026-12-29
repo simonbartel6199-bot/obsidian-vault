@@ -357,7 +357,7 @@ Hynes nimmt die Bestellungen an, Hogan trägt sie den Hang hinauf, Stollen backt
 
 #### Leise Verbindungen
 
-Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
+In einem der Holzhäuser am Hang haben Wallace und Myfanwy Keogh ihre Enkel Charlène und Levi aufgezogen; Levi sitzt bis heute jeden Sonntag bei ihnen am Tisch ([[Vollprofil_Levi_Keogh II#V · Herkunft und Familie|Vollprofil, Kapitel V]]). Cameron hält den Schlüssel der Kirche, in der Lloyd spielt; Coates hackt ihr das Holz. Zufall und Ross arbeiten beide im Bergwald. Menzies hält die Lichter am Bergwerk an. Weir und Rees fahren zusammen im Passbus, Kearney sitzt morgens schon darin. Jenkins fragt die Alten aus, Coates und Cameron zuerst.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Candlewick, Abschnitt 2.2.*
 

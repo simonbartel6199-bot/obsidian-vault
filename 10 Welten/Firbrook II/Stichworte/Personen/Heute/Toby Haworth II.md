@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Arbeitet oft mit Kai Mauer und hat dessen Firmenschild in Stein gehauen
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Georgina Denton II|Georgina Denton]] · [[Kai Mauer II|Kai Mauer]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Reuben Barker II|Reuben Barker]] · [[Ategnatastraße II|Ategnatastraße]] · [[Cuthbert Haworth II|Cuthbert Haworth]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Georgina Denton II|Georgina Denton]] · [[Kai Mauer II|Kai Mauer]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Reuben Barker II|Reuben Barker]] · [[Steffan Marechal II|Steffan Marechal]] · [[Ategnatastraße II|Ategnatastraße]] · [[Cuthbert Haworth II|Cuthbert Haworth]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

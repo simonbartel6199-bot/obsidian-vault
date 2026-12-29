@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bekommt die Kränze von Kira Pendleton und die Steine von Toby Haworth gezeigt, bevor sie aufgestellt werden
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Fergus MacGregor II|Fergus MacGregor]] · [[Georgina Denton II|Georgina Denton]] · [[Kira Pendleton II|Kira Pendleton]] · [[Marisol Ferreira-Costa II|Marisol Ferreira-Costa]] · [[Reuben Barker II|Reuben Barker]] · [[Thea Kristiansen II|Thea Kristiansen]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]] · [[Haworthstraße II|Haworthstraße]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Fergus MacGregor II|Fergus MacGregor]] · [[Georgina Denton II|Georgina Denton]] · [[Kira Pendleton II|Kira Pendleton]] · [[Levi Keogh II|Levi Keogh]] · [[Marisol Ferreira-Costa II|Marisol Ferreira-Costa]] · [[Reuben Barker II|Reuben Barker]] · [[Steffan Marechal II|Steffan Marechal]] · [[Thea Kristiansen II|Thea Kristiansen]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]] · [[Haworthstraße II|Haworthstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

@@ -39,7 +39,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sorgt dafür, dass nach jedem Einsatz beide Fahrzeuge wieder vollgetankt und bestückt sind, und hinterlässt, was noch fehlt, auf Zetteln mit Magneten aus seiner Sammlung an der Hallentür
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Kaja Nyström II|Kaja Nyström]] · [[Martin S. Horn II|Martin S. Horn]] · [[Nadia Rahimi II|Nadia Rahimi]] · [[Ategnatastraße II|Ategnatastraße]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Kaja Nyström II|Kaja Nyström]] · [[Martin S. Horn II|Martin S. Horn]] · [[Nadia Rahimi II|Nadia Rahimi]] · [[Steffan Marechal II|Steffan Marechal]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

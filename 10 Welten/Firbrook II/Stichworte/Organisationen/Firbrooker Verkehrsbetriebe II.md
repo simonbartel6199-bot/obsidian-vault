@@ -25,7 +25,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook II|Stadtverwaltung Firbrook]] · [[Seonaid Whitaker II|Seonaid Whitaker]] · [[Isabeaustraße II|Isabeaustraße]] · [[Sternfahrt der Seilbahn II|Sternfahrt der Seilbahn]] · [[Weihnachtsbahn II|Weihnachtsbahn]] · [[Isabel McNeil II|Isabel McNeil]] · [[Raymond McQueen II|Raymond McQueen]]
 
-## Personen (24)
+## Personen (25)
 - [[Yolanda Bergeron II|Yolanda Bergeron]] (43) · Seilbahn
 - [[Ioan Bowen II|Ioan Bowen]] (36) · Lokführer
 - [[Efraim Chiasson II|Efraim Chiasson]] (41) · Pisten
@@ -36,6 +36,7 @@ Stadteigenes Unternehmen für Straßenbahn, Bus, Bahn und Seilbahn.
 - [[Wilf Greenwood II|Wilf Greenwood]] (76) · Lokführer im Ehrenamt
 - [[Nerys Gwynne II|Nerys Gwynne]] (48) · Betriebsleiterin Bus
 - [[Ciara Hadley II|Ciara Hadley]] (29) · Lokführerin
+- [[Charlène Keogh II|Charlène Keogh]] (31) · Schichtführerin in der Leitstelle
 - [[Gaétan Lapointe II|Gaétan Lapointe]] (64) · Betriebsleiter Straßenbahn
 - [[Fiachra McEwan II|Fiachra McEwan]] (57) · Stellvertreter des technischen Betriebsleiters
 - [[Fabricio McGill II|Fabricio McGill]] (52) · Pistenchef

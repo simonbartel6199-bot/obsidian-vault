@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1652,
+ "naechste": 1655,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -10570,7 +10570,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Wertstoffhof der Stadtwerke; Entsorgung"
+   "rolle": "Wertstoffhof der Stadtwerke; Entsorgung; samstags am Wertstoffhof, auf der Bank und mit den geretteten Stühlen"
   },
   {
    "id": "F2-P-01056",
@@ -16555,7 +16555,38 @@
    "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Levi Keogh.md",
    "geburtsjahr": 2000,
    "zeit": null,
-   "status": "aktiv"
+   "status": "aktiv",
+   "rolle": "Müllwerker der Stadtwerke; Entsorgung; Altwiek"
+  },
+  {
+   "id": "F2-P-01652",
+   "seit": "2026-12-29",
+   "name": "Forrest Gump",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Forrest Gump.md",
+   "geburtsjahr": 1942,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bewohner an der Netzgasse; Altwiek"
+  },
+  {
+   "id": "F2-P-01653",
+   "seit": "2026-12-29",
+   "name": "Steffan Marechal",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Steffan Marechal.md",
+   "geburtsjahr": 1999,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bestattungshaus Marechal; An der Ategnatastraße"
+  },
+  {
+   "id": "F2-P-01654",
+   "seit": "2026-12-29",
+   "name": "Charlène Keogh",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Charlène Keogh.md",
+   "geburtsjahr": 1995,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Schichtführerin in der Leitstelle"
   }
  ],
  "weltjahr": 2026,

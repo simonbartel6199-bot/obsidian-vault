@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Weiß, wer unter welchem Holzkreuz liegt, auch wo der Name längst verwittert ist
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Conor Lessard II|Conor Lessard]] · [[Síle Parsons II|Síle Parsons]] · [[Blandovikastraße II|Blandovikastraße]]
+- [[Glenhaven II|Glenhaven]] · [[Conor Lessard II|Conor Lessard]] · [[Levi Keogh II|Levi Keogh]] · [[Síle Parsons II|Síle Parsons]] · [[Blandovikastraße II|Blandovikastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Blandovikastraße|Buch_der_Menschen_Doerfer › Blandovikastraße]]

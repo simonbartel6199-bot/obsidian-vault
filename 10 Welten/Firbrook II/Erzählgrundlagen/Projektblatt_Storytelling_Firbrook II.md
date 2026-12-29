@@ -32,6 +32,7 @@ dokumentart: leitfaden
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | 6. Januar 1999 | Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Racing | *(offen)* |
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | 10. Februar 2001 | Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 | *(offen)* |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | 29. Februar 1996 | Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin im Medical Car | *(offen)* |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | 1. April 2000 | Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe | *(offen)* |
 
 Die übrigen *(offen)*.
 
@@ -42,6 +43,7 @@ Die übrigen *(offen)*.
 | Simon Bartel | *(offen)* | Kirchacker, Holzhaus außerhalb des Aubry-Rings | *(offen)* |
 | Josefine Moulin | Haselweg 12 | Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter | *(offen)* |
 | Seraphina Hudson | Speicherufer, Hausnummer *(offen)* | Neustadt, Dachwohnung in einem alten Speicherhaus | *(offen)* |
+| Levi Keogh | Netzgasse 31 | Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump | *(offen)* |
 
 Die übrigen *(offen)*.
 

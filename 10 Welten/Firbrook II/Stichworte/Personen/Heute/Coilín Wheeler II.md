@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Müllwerker, kleiner Hecklader
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Cedrik Laflamme II|Cedrik Laflamme]] · [[Ciara Ramos II|Ciara Ramos]] · [[Giles Nicholas II|Giles Nicholas]] · [[Tali McInnes II|Tali McInnes]]
+- [[Stadtwerke II|Stadtwerke]] · [[Cedrik Laflamme II|Cedrik Laflamme]] · [[Ciara Ramos II|Ciara Ramos]] · [[Giles Nicholas II|Giles Nicholas]] · [[Levi Keogh II|Levi Keogh]] · [[Tali McInnes II|Tali McInnes]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

@@ -93,3 +93,31 @@ dokumentart: kanon
 | **Am Weg** | |
 | Seraphina → Innes Lindsay (34) | ein kleiner Whisky an der Bar der Säumerstube, mit Erklärung |
 | Seraphina → Tjark Eriksson (36) | die Forelle am Freitag oder Samstag; dass Süßwasserfisch für sie kein richtiger Fisch ist, hat sie ihm nie gesagt |
+
+---
+
+## 5 · Levi Keogh
+
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Levi ↔ Charlène Keogh (31) | seine ältere Schwester, Schichtführerin in der Leitstelle der Verkehrsbetriebe; ruft ihn an, bevor er etwas vergisst |
+| Levi ↔ Wallace Keogh | sein Großvater in Candlewick, bei dem er aufwuchs; baut Apparate und gibt ihm jeden Sonntag Käse mit, den Levi nicht mehr sehen kann. Gesagt hat er es ihm nie |
+| Levi ↔ Myfanwy Keogh | seine Großmutter; von ihr hat er die Sprichwörter, nur nicht am Stück |
+| Levi → Gromit Keogh | sein Vater, lebt außerhalb des Tals; ruft zum Geburtstag an, einen Tag zu spät, und sagt fast nichts |
+| Levi → Sarah Keogh | seine Mutter, lebt außerhalb des Tals; schickt Pullover, die einem Vierzehnjährigen passen würden |
+| **Freunde** | |
+| Levi ↔ Forrest Gump (84) | sein Vermieter und bester Freund; der eine erzählt, der andere will alles wissen |
+| Levi ↔ Steffan Marechal (27) | vom Hauptfriedhof, aus dem Bestattungshaus Marechal; gibt ihm vor jeder Trauerfeier genau eine Aufgabe |
+| **Arbeit und Ehrenamt** | |
+| Levi ↔ Coilín Wheeler (36) | fährt den Hecklader, auf dem Levi mitgeht |
+| Levi ↔ Cedrik Laflamme (36) | Lader neben ihm; pfeift die Lieder, die Levi rät |
+| Levi → Abel Carpentier (46) | leitet die Entsorgung; an Heiligabend fahren sie zusammen die letzte Tour |
+| Levi → Neil Radcliffe (51) | seine Friedhofsgärtnerei; stellt Levi bei Beerdigungen weit weg von allem, was man fallen lassen kann |
+| **Bekanntschaften** | |
+| Levi → Conor Lessard | sein Pfarrer in Glenhaven, der mit seinen Fragen Geduld hat |
+| Levi → Eileen Cloutier (66) | die Küsterin mit den Streichhölzern |
+| **Am Weg** | |
+| Levi → Ieuan von Eporedor (30) | macht ihm im Imbiss etwas ohne Fleisch warm, und wenn Levi fertig erzählt hat, noch einmal |
+| Levi → Bjorn Seifert (49), Ciara Ramos (43) | samstags am Wertstoffhof, auf der Bank und mit den geretteten Stühlen |
+| Levi → die Dame im Morgenmantel, die Dame in Dessous | zwei Frauen an der Tour durch die Altstadt; er versteht beide nicht |

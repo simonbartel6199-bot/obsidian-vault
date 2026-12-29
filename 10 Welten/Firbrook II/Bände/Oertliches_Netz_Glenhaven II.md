@@ -104,6 +104,8 @@ dokumentart: kanon
 | Aisling Lapointe → Jenna Maddox | leitet die Verwaltung der Rennstrecke, deren Geschäftsführerin Maddox ist |
 | Kendra Penney → Vito McGrath | koordiniert die Streckenposten an der Strecke, für die McGrath verantwortlich ist |
 | Brett Rowe ↔ Steven Mackenzie | Elektriker bei den Stadtwerken (Kirchacker) |
+| Conor Lessard ↔ Levi Keogh | sein Pfarrer; sieht ihn sonntags in der Messe, meistens zum letzten Glockenschlag (Fischerwiek) |
+| Eileen Cloutier ↔ Levi Keogh | drückte ihm mit fünfzehn die Streichhölzer für die Kerzen in die Hand (Fischerwiek) |
 
 ### Edelweißalm
 

@@ -14,7 +14,7 @@ ort_art: "Wohnung"
 wohnort: ["[[Kirchacker II|Kirchacker]]"]
 arbeit: ["Heathcote Schornsteinfeger"]
 eltern: ["[[Vanessa Bartel II|Vanessa Bartel]]", "[[Frédéric Bartel II|Frédéric Bartel]]"]
-quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Vollprofil_Josefine_Moulin", "Vollprofil_Simon_Bartel"]
+quelle: ["Buch_der_Menschen_Firbrook", "Organisationsband_Feuerwehr", "Personenband_Feuerwehr", "Vereinsbuch_Motorsport", "Viertelband_Kirchacker", "Vollprofil_Josefine_Moulin", "Vollprofil_Levi_Keogh", "Vollprofil_Simon_Bartel"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
 # Simon Bartel
@@ -41,9 +41,15 @@ tags: [firbrook, stichwort, person, entwurf]
 - Heute ist sie die Einzige, der er erzählt hat, wie klein er sich in neuer Umgebung manchmal fühlt, und er ist der Einzige, der weiß, dass sie gern so frei wäre wie ihre Mutter
 - Verliebt waren sie nie ineinander
 - Wer danach fragt, bekommt von beiden denselben entsetzten Blick
+- ([[Vollprofil_Simon_Bartel II|Vollprofil]]) stand im Herbst 2024 im [[Buch_der_kleinen_Vereine II#Lager 9|Lager 9]] an der Rückwand, im selben Shirt wie Levi
+- Beim nächsten Konzert trugen sie wieder das gleiche
+- Beim dritten fragte Levi, ob sie sich absprechen, und meinte die Frage ernst
+- Seitdem sitzt Simon am Schlagzeug, wenn Levi Gitarre spielt
+- Simon meint fast nichts so, wie er es sagt, und Levi fast alles
+- Ein einfaches Gespräch kann deshalb dauern, und meistens merkt nur Simon, dass es gerade lustig war
 
 ## Verbunden mit
-- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Alistair Cameron II|Alistair Cameron]] · [[Cariad Leone II|Cariad Leone]] · [[Cole Bobby II|Cole Bobby]] · [[Cédric Gagné II|Cédric Gagné]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Glenn Heathcote II|Glenn Heathcote]] · [[Henrik Jacobsen II|Henrik Jacobsen]] · [[Josefine Moulin II|Josefine Moulin]] · [[Maïka Robin II|Maïka Robin]] · [[Rangi Tamihana II|Rangi Tamihana]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Ricky Trickle II|Ricky Trickle]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Stefania Rehm II|Stefania Rehm]]
+- [[Kirchacker II|Kirchacker]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Alistair Cameron II|Alistair Cameron]] · [[Cariad Leone II|Cariad Leone]] · [[Cole Bobby II|Cole Bobby]] · [[Cédric Gagné II|Cédric Gagné]] · [[Frédéric Bartel II|Frédéric Bartel]] · [[Glenn Heathcote II|Glenn Heathcote]] · [[Henrik Jacobsen II|Henrik Jacobsen]] · [[Josefine Moulin II|Josefine Moulin]] · [[Levi Keogh II|Levi Keogh]] · [[Maïka Robin II|Maïka Robin]] · [[Rangi Tamihana II|Rangi Tamihana]] · [[Rhian Llewellyn II|Rhian Llewellyn]] · [[Ricky Trickle II|Ricky Trickle]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Vanessa Bartel II|Vanessa Bartel]] · [[Stefania Rehm II|Stefania Rehm]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Holzhäuser und Höfe|Buch_der_Menschen_Firbrook › Holzhäuser und Höfe]]
@@ -53,4 +59,5 @@ tags: [firbrook, stichwort, person, entwurf]
 - [[Vereinsbuch_Motorsport II#3.2 · Firglen Racing, Candlewick|Vereinsbuch_Motorsport › 3.2 · Firglen Racing, Candlewick]]
 - [[Viertelband_Kirchacker II#13 · Menschen|Viertelband_Kirchacker › 13 · Menschen]]
 - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
+- [[Vollprofil_Levi_Keogh II#VII · Freunde|Vollprofil_Levi_Keogh › VII · Freunde]]
 - [[Vollprofil_Simon_Bartel II|Vollprofil]]

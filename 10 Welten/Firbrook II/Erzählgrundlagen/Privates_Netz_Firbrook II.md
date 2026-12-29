@@ -20,6 +20,7 @@ dokumentart: kanon
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | *(offen)* | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | *(offen)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | *(offen)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | *(offen)* | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
 
 ## 2 · Notation
 
@@ -38,8 +39,10 @@ dokumentart: kanon
 |---|---|---|
 | Simon ↔ Josefine | beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen; nie verliebt ineinander | Josefine weiß als Einzige, wie klein er sich in neuer Umgebung manchmal fühlt; Simon weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter |
 | Simon ↔ Seraphina | Bekannte aus der weißen Kirche und von der Rennstrecke; sie reden über das Wetter, die Strecke und die Predigt, und keiner ist sicher, wann der andere scherzt | Seraphina kennt alle Bands auf seinen Shirts und hat es nie gesagt. Dass beide dieselbe Musik hören und bei denselben Konzerten im Lager 9 stehen, weiß keiner von beiden |
+| Simon ↔ Levi | Freunde aus dem Lager 9 seit dem Herbst 2024, erkannt am gleichen Shirt; proben im Anbau Pop, Weihnachtsmusik und Deathcore und wollen eine Band gründen | Simon weiß, wie ruhig Levi wird, sobald er spielt; Levi merkt meistens nicht, wann Simon scherzt |
+| Josefine ↔ Levi | grüßen sich seit Monaten im Lager 9, wenn Simon dabei ist | Levi hat bei der Lautstärke ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen |
 
-Josefine und Seraphina kennen sich noch nicht. Die übrigen *(offen)*.
+Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Die übrigen *(offen)*.
 
 ## 5 · Konstellationen
 
@@ -88,6 +91,11 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Der Bildausschnitt.** Blair schaut jedes Bild von Seraphina an und bemängelt den Bildausschnitt.
 - **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster.
 - **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee.
+
+### Levi und sein Umfeld
+
+- **Kommentarlos zurück.** Simon schreibt die verdrehten Sprichwörter aus Levis Videos heraus und schickt sie ihm ohne ein Wort. Levi bedankt sich.
+- **Welches Lied.** Cedrik Laflamme pfeift auf der Tour, und Levi muss raten, was es ist. Er liegt fast immer richtig und freut sich jedes Mal.
 
 ## 9 · Wo und wie man sich austauscht
 

@@ -1013,7 +1013,7 @@ TYPWORT = re.compile(r"(?i)\b(Bäckerei|Backstube|Metzgerei|Konditorei|Confiseri
                      r"Manufaktur|Werkstatt|Schreinerei|Tischlerei|Schmiede|Glasbläserei|Töpferei|Goldschmiede|Uhrmacher\w*|Schneiderei|"
                      r"Schuhmacherei|Kerzenzieherei|Schnitzerei|Imbiss|Restaurant|Bistro|Stube|Käserei|Salon|Friseur\w*|Optiker|Sparkasse|"
                      r"Markt|Supermarkt|Fischhandel|Räucherei|Gärtnerei|Blumen\w*|Werft|Bootsbau\w*|Sägewerk|Mühle|Garage|Tankstelle|Hofladen|"
-                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering|Kita|Kindergarten|Zimmerei|Schornsteinfeger|Bauunternehmen|Getränkehandel|Baustoffe|Haustechnik|Druckerei)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
+                     r"Praxis|Studio|Atelier|Galerie|Kino|Theater|Club|Lager \d+|Autohaus|Bankett|Catering|Kita|Kindergarten|Zimmerei|Schornsteinfeger|Bauunternehmen|Getränkehandel|Baustoffe|Haustechnik|Druckerei|Bestattungshaus)\b|^(Zum|Zur|Zu den|Am|Im|Alte|Altes|Café) ")
 BETRIEB_BAENDE = re.compile(r"^(Viertelband_|Ortsband_|Themenband_Wirtschaft|Themenband_Kultur|Themenband_Land|Themenband_Kitas|Buch_der_Menschen)")
 FUEHRT = re.compile(r"(?i)\b(Inhaber\w*|Wirt\b|Wirtin|Wirte|führt\w*|übernomm\w*|übernahm|kaufte|gekauft|Chef\w*|Besitzer\w*|gehört|Leiter\w*|leitet|\w*[Mm]eister\w*)\b")   # auch „Käsermeisterin“, „Bäckermeister“
 RUHE = re.compile(r"(?i)\bRuhetag(?:e)? (?:ist )?(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags|Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)|\b(montags|dienstags|mittwochs|donnerstags|freitags|samstags|sonntags)(?:nachmittags?)? (?:zu|geschlossen)\b")
@@ -3833,6 +3833,7 @@ BETRIEBSART = [
     ("Tankstelle", r"Tankstelle"),
     ("Bankett und Service", r"Bankett|Catering"),   # arbeitet auf Bestellung, ohne Öffnungszeit
     ("Schornsteinfeger", r"Schornsteinfeger"),   # unterwegs von Haus zu Haus, ohne Öffnungszeit (28.12.2026)
+    ("Bestattungshaus", r"Bestattungshaus"),   # Tag und Nacht erreichbar, ohne Öffnungszeit (29.12.2026)
     ("Kita", r"\bKita\b|Kindergarten"),   # Öffnungszeiten nennt der Themenband Kitas nicht (25.12.2026)
     ("Werkstatt ohne Laden", r"Bootsbau|Schmiede\b|Werft|Sägewerk|Garage|Schreinerei|Zimmerei|Tischlerei|Molkerei|Autohaus|Bauunternehmen|Baustoffe|Haustechnik|Getränkehandel"),
     ("Laden in den Gassen", r"Goldschmiede|Uhrmacher|Schuhmacherei|Schneiderei|Töpferei|Glasbläserei|Schnitzerei|Kerzenzieherei|Manufaktur|Atelier|Galerie"),
@@ -4121,7 +4122,7 @@ def wer_weiss(geschehen, bis=None):
     return {p for (p,) in db.execute("select von from beziehung where zu=? and art='beteiligt_an'", (geschehen,))}
 
 
-SIEBEN = ["Simon Bartel", "Josefine Moulin", "Seraphina Hudson"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
+SIEBEN = ["Simon Bartel", "Josefine Moulin", "Seraphina Hudson", "Levi Keogh"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
 
 
 def _vp_person(band):

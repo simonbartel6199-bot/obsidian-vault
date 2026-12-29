@@ -90,6 +90,8 @@ dokumentart: kanon
 | Toby Haworth → Neil Radcliffe | zeigt ihm die Steine, bevor sie aufgestellt werden |
 | Neil Radcliffe → Felicity Bentley | pflegt die Gräber auf dem Friedhof, den sie verwaltet |
 | Toby Haworth → Felicity Bentley | haut die Grabsteine für ihren Friedhof, dessen Kapelle sein Ururgroßvater 1872 baute |
+| Steffan Marechal → Felicity Bentley | richtet die Beerdigungen auf dem Friedhof aus, den sie verwaltet |
+| Steffan Marechal ↔ Neil Radcliffe | bei jeder Beerdigung zusammen: Marechal das Bestattungshaus, Radcliffe die Kränze und das Grab |
 | Georgina Denton → Felicity Bentley | holt sich bei ihr die alten Grablisten |
 | Alfie Eastwood ↔ Georgina Denton | er schließt morgens das Haus unter der Kuppel auf, sie sitzt unter dem Dach bei den Akten |
 | Martin S. Horn → Kenji Wolff | lässt seine Fahrschüler vor der Wache halten, damit Wolff ihnen zeigt, wie viel Platz ein Löschfahrzeug braucht |
@@ -151,6 +153,8 @@ dokumentart: kanon
 | Mira Babineau ↔ Marcella Renault | die Stoppuhr ihres Vaters und seine Rennen, Erinnerungen für Miras Arbeit über den Ring (Neelville) |
 | Glenn Heathcote ↔ Simon Bartel | führt den Betrieb am Aubry-Ring, in dem Bartel für Kirchacker zuständig ist (Kirchacker) |
 | Mildred Redfern ↔ Seraphina Hudson | vermietet ihr in der Scheune den Platz mit Wallbox und möchte einmal mitfahren (Neustadt) |
+| Neil Radcliffe ↔ Levi Keogh | hilft mittags in seiner Friedhofsgärtnerei; bei Beerdigungen gibt Radcliffe ihm genau eine Aufgabe (Fischerwiek) |
+| Steffan Marechal ↔ Levi Keogh | Freunde; essen nach den Beerdigungen auf der Bank hinter der Kapelle ihre Brote (Fischerwiek) |
 
 ### Klosteralm
 

@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sein Zimmer im Dachgeschoss der Burgvogtei hält die Familie für ihn und für Gäste frei
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Sveinssonstraße II|Sveinssonstraße]]
+- [[Fischerwiek II|Fischerwiek]] · [[Levi Keogh II|Levi Keogh]] · [[Sveinssonstraße II|Sveinssonstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Sveinssonstraße|Buch_der_Menschen_Firbrook › Sveinssonstraße]]

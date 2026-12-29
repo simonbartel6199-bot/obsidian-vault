@@ -35,6 +35,8 @@ Baujahre 1872 · neugotische Doppelkapelle aus honigfarbenem Kalkstein, passend 
 ## Fundstellen
 - [[Gebaeudefuehrer II|Gebaeudefuehrer]]
   - [[Gebaeudefuehrer II#ST-32 · Friedhofskapelle · C|Gebaeudefuehrer › ST-32 · Friedhofskapelle · C]]
+- [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
 - [[Stadtbuch II|Stadtbuch]]
   - [[Stadtbuch II#Glaube|Stadtbuch › Glaube]]
 - [[Terminkalender II|Terminkalender]]

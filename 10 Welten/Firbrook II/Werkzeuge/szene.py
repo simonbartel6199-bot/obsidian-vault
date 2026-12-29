@@ -21,7 +21,7 @@ WELT = os.path.join(HIER, "..")
 B = os.path.join(WELT, "Bände"); E = os.path.join(WELT, "Erzählgrundlagen"); G = os.path.join(WELT, "Garderobe")
 WT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
-SIEBEN = {"Simon": "Simon Bartel", "Josefine": "Josefine Moulin", "Seraphina": "Seraphina Hudson"}   # Hauptfiguren von Firbrook II, wie weltdb.SIEBEN
+SIEBEN = {"Simon": "Simon Bartel", "Josefine": "Josefine Moulin", "Seraphina": "Seraphina Hudson", "Levi": "Levi Keogh"}   # Hauptfiguren von Firbrook II, wie weltdb.SIEBEN
 _T = {}
 
 

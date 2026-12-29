@@ -74,6 +74,8 @@ dokumentart: kanon
 
 > **Gérard Rousseau (60), Werkstattmeister Straßenbahn** — fertigt die Ersatzteile für die alten Wagen auf eigenen Maschinen.
 
+> **Charlène Keogh (31), Schichtführerin in der Leitstelle** — hat die Umleitung schon durchgesagt, bevor sich die Fahrgäste ärgern.
+
 **Liegenschaften.**
 - **Straßenbahn-Betriebshof** an der Isabeaustraße außerhalb der bebauten Stadt, mit Abstellhalle, Werkstatt und Waschanlage; über das Betriebsgleis an die Linie E angebunden (Gebäudeführer, Stadtplan).
 - **Busdepot** daneben an der Isabeaustraße, mit Ladestation für alle Busse.

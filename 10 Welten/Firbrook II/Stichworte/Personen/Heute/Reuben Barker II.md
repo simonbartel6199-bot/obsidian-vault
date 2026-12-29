@@ -27,7 +27,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Gärtnereien MacLean und Blanchard, Friedhofsgärtnerei Radcliffe
 
 ## Verbunden mit
-- [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Georgina Denton II|Georgina Denton]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]]
+- [[Klosterbrunn II|Klosterbrunn]] · [[Felicity Bentley II|Felicity Bentley]] · [[Georgina Denton II|Georgina Denton]] · [[Neil Radcliffe II|Neil Radcliffe]] · [[Steffan Marechal II|Steffan Marechal]] · [[Toby Haworth II|Toby Haworth]] · [[Ategnatastraße II|Ategnatastraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#An der Ategnatastraße|Buch_der_Menschen_Firbrook › An der Ategnatastraße]]

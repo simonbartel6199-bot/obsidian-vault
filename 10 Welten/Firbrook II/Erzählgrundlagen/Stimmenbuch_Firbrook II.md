@@ -68,3 +68,21 @@ dokumentart: kanon
 | **Schriftliche Nachrichten** | Fast keine, sie ruft zurück. In der Familiengruppe schreibt sie Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“ Muss sie doch einmal antworten, steht da „Ruf dich an.“, mit Punkt und ohne Uhrzeit. Emojis benutzt sie nicht. Sie verschickt lieber ein Foto ohne jede Erklärung. |
 
 *Profil: [[Vollprofil_Seraphina_Hudson II#XV · Eigenheiten auf einen Blick|Vollprofil Seraphina, Kapitel XV]]*
+
+### Levi Keogh
+
+| Kerndaten | |
+|---|---|
+| **Geboren** | 1. April 2000 |
+| **Wohnort** | Fischerwiek, Netzgasse 31 |
+| **Im Tal** | Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe |
+| **Sprache** | Mundart des Tals mit leichtem Einschlag von Candlewick |
+
+| Stimme | |
+|---|---|
+| **Sprachmuster** | Langsam, warm und mit vielen Nebenwegen. Er fängt mit „Okay, also“ an, kommt über drei andere Themen zum Ziel und ist überrascht, dass er dort ist. Er spricht die Mundart des Tals mit dem leichten Einschlag von Candlewick: „nich“, „dat“, „wat“ und „mer“, am Satzende gern „gell?“, dazwischen „okay“ und „yeah“. Bei den Großeltern wird es mehr, bei Beerdigungen gibt er sich Mühe. Sprichwörter kommen immer verdreht und immer mit voller Überzeugung. Unter Druck redet er schneller, und die Wörter tauschen die Plätze. |
+| **Referenzsatz** | „Okay, ich weiß nich, ob mer dat heute noch schaffen.“ Unter Druck wird daraus: „Ich schaff nich, ob mer dat heute noch wissen!“ |
+| **Beispielsätze** | (an der Tonne, zu einer Anwohnerin) „Moin! Wat macht dat Knie?“ · (die Dame im Morgenmantel beugt sich vor) „Da sieht man jetzt alles, gell? Nur dat Sie's wissen.“ · (hinter dem Müllwagen hupt jemand) „Okay, okay, ich stell den Wagen in die Tonne!“ · (nach einem Breakdown, bei dem der Putz rieselt) „Der war lieb.“ · (zum Trost, die Hand auf der Schulter) „Wo eine Tür zufällt, fällt der Apfel nich weit vom Fenster.“ |
+| **Schriftliche Nachrichten** | Er schreibt so gut wie nie, und wenn, dann in Hochdeutsch und nur ein Wort, meistens „Ja“ auf eine Frage mit zwei Möglichkeiten. Alles andere ist eine Sprachnachricht. Sie beginnt mit Windgeräuschen und endet mit „Ach so, und wat ich eigentlich sagen wollte“, dann ist sie zu Ende. |
+
+*Profil: [[Vollprofil_Levi_Keogh II#XV · Eigenheiten auf einen Blick|Vollprofil Levi, Kapitel XV]]*

@@ -11,11 +11,11 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin und das Auto von Seraphina Hudson, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die Corvette #87 von FBM Racing.
+**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin, das Auto von Seraphina Hudson und das Auto von Levi Keogh, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die Corvette #87 von FBM Racing.
 
 **Es regelt nicht:** die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs ([[Fuhrparkdokument_MacPherson_Hof II|Fuhrparkdokument MacPherson-Hof]]).
 
-**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
+**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil Levi Keogh]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
 
 ---
 
@@ -28,8 +28,9 @@ dokumentart: kanon
 | Campervan | Josefine Moulin | Campingbus | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zulässiges Gesamtgewicht 3.500 kg | Haselweg 12, auf dem Hof |
 | Opel Rocks | Josefine Moulin | Leichtkraftfahrzeug, elektrisch | — | Opel Rocks GS | — | — | Haselweg 12, unten in der Scheune |
 | Peugeot | Seraphina Hudson | Kleinwagen, elektrisch | — | Peugeot E-208 GTi | — | — | Klosterbrunn, Scheune von Mildred Redfern |
+| Renault 5 | Levi Keogh | Kleinwagen, elektrisch | — | Renault 5 E-Tech, Ausstattung Evolution | 3,92 m lang | — | Netzgasse 31, neben dem Haus |
 
-**Fünf Fahrzeuge:** vier private und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
+**Sechs Fahrzeuge:** fünf private und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -77,6 +78,16 @@ dokumentart: kanon
 - **Fahrwerk:** 30 mm tiefergelegt, verbreiterte Spur, Bremsscheiben vorn mit 355 mm Durchmesser, 18-Zoll-Räder; im Winter auf Winterreifen.
 - **Ausführung:** Agueda Gelb Metallic mit schwarzem Dach, ein grelles Gelb mit einem Stich ins Grüne; Sportsitze, rote Gurte und roter Teppich, kleines Lenkrad mit Alcantara.
 - **Besonderheiten:** Bei starkem Schneefall bleibt er in der Scheune. Wer mitfährt, darf über die Lautstärke verhandeln, über die Musik nicht.
+
+### Levi Keogh
+
+#### Renault 5 · Renault 5 E-Tech, Ausstattung Evolution · elektrischer Kleinwagen, auf Raten gekauft · Stellplatz Netzgasse 31, neben dem Haus
+
+- **Antrieb:** Elektromotor, 110 kW (150 PS).
+- **Batterie und Laden:** 52 kWh, nach Norm bis zu 417 km Reichweite, bei Levis Fahrweise über 500 km; an der Schnellladesäule in einer halben Stunde von 15 auf 80 Prozent. Geladen wird an der Tankstelle an der Sveinssonstraße; der Wagen gibt auch Strom an andere Geräte ab.
+- **Maße und Massen:** 3,92 m lang, fünf Sitze, 326 l Kofferraum.
+- **Ausführung:** gelb mit schwarzem Dach, rote Linie an der Dachkante, zwei Bildschirme mit 10 Zoll.
+- **Besonderheiten:** Die Raten laufen bis 2030. Der Passbus kennt den Wagen gut, vor allem von hinten.
 
 ---
 

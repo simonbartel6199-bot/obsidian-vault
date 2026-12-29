@@ -559,12 +559,16 @@ Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie
 
 **Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek** — wohnt in einem der Fischerhäuser an der Netzgasse und hält den Kindergottesdienst der Freien evangelischen Gemeinde und erzählt die Geschichten, mit einer eigenen Stimme für jede Figur. Begleitet die Lieder auf der Ukulele, nicht besonders gut, und sagt, den Kindern falle das nicht auf.
 
+**Forrest Gump (84), Bewohner an der Netzgasse** — wohnt in dem langen, niedrigen blauen Haus Nummer 31 mit dem roten Netzschuppen im Garten und sitzt bei trockenem Wetter auf der Bank vor der Tür. Erzählt jeden Abend ein anderes Leben: Er war in jedem Krieg, auch in denen, die vor seiner Geburt zu Ende waren, hat Könige beraten und ist auf dem Mond gewesen. Passen zwei Geschichten nicht zusammen, war es eben ein langer Tag. Kocht sonntags nach den Rezepten seiner Feldküche, für zweihundert Mann, und montags isst die Nachbarschaft mit. Vermietet die Kammer unter dem Dach an Levi Keogh ([[Vollprofil_Levi_Keogh II#VI · Wohnen|Vollprofil, Kapitel VI]]).
+
+**Levi Keogh (26), Müllwerker der Stadtwerke** — lädt auf dem kleinen Hecklader die Tonnen der Altstadt, hilft mittags in der Friedhofsgärtnerei Radcliffe und wohnt in der Netzgasse 31 zur Untermiete bei Forrest Gump; alles Weitere im [[Vollprofil_Levi_Keogh II|Vollprofil]].
+
 
 *Kleine Geschäfte ohne eigene Personen: keine; wer in der Altwiek etwas braucht, geht an die Sveinssonstraße.*
 
 #### Leise Verbindungen
 
-Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem Ruder, das Nissens Großvater gehörte. Wainwright schließt die Kirche auf, in der Momsen predigt. Martensen richtet die Boote aus den Netzschuppen her, auch das von Nissen, mit ihr zusammen. Ohlsen bedient samstags bei Tierney und will bei Martensen lernen; Nommensen ist ihr Geschichtslehrer. Tisch verkauft seine Karten im Gasthaus.
+Ingwersen bringt Eriksson die Saiblinge und sitzt abends bei Tierney unter dem Ruder, das Nissens Großvater gehörte. Wainwright schließt die Kirche auf, in der Momsen predigt. Martensen richtet die Boote aus den Netzschuppen her, auch das von Nissen, mit ihr zusammen. Ohlsen bedient samstags bei Tierney und will bei Martensen lernen; Nommensen ist ihr Geschichtslehrer. Tisch verkauft seine Karten im Gasthaus. Gump vermietet seine Kammer unter dem Dach an Keogh, und abends sitzen die beiden auf der Bank vor dem Haus.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.1.*
 
@@ -709,14 +713,14 @@ Cunningham zieht die Uhr auf, über die Behrens schreibt, und gibt Fowler die Sc
 
 #### Leise Verbindungen
 
-Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne. Kraft und Coleman sitzen im Wiekmarkt nebeneinander, Thomsen ist ihre Chefin. Findus und Brooks arbeiten im Tierheim, Tadsen kommt zu beiden. Seifert hat die Bank am Wertstoffhof gebaut, auf der Ehlers samstags sitzt.
+Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne. Kraft und Coleman sitzen im Wiekmarkt nebeneinander, Thomsen ist ihre Chefin. Findus und Brooks arbeiten im Tierheim, Tadsen kommt zu beiden. Seifert hat die Bank am Wertstoffhof gebaut, auf der Ehlers samstags sitzt und manchmal auch Levi Keogh aus der Altwiek.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Fischerwiek, Abschnitt 2.5.*
 
 
 ---
 
-**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel: 59; 29 Frauen und 30 Männer. Alter von 8 bis 79, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung Fischerwiek.** Elf Benannte an der Sveinssonstraße, dreizehn in der Altwiek mit der Grundschullehrerin, Forrest Gump und Levi Keogh, je elf am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel: 61; 29 Frauen und 32 Männer. Alter von 8 bis 84, Median rund 40. **Scherznamen** je einer in jedem Teilgebiet: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus, dazu in der Altwiek Forrest Gump.
 
 ## Im Wald an der Passstraße West
 
@@ -763,7 +767,7 @@ Ehlers und Blanchard wetten um die Erbsen, Bell zieht bei ihr die jungen Ahorne.
 
 #### Leise Verbindungen
 
-Wheeler, Laflamme und McInnes fahren die Müllabfuhr, Nicholas holt das Glas und die Container bei Ramos. Hackett, Spencer und Emerson räumen im Winter Pass, Straßen und Gassen; Le Meur kehrt danach den Splitt. Prieto und Flanagan pflegen Kurpark und Friedhof. Wahl und Berger halten das Abwasser in Gang, Pierre das Heizkraftwerk, und Babineau nimmt die Anrufe an, wenn etwas nicht läuft.
+Wheeler, Laflamme und McInnes fahren die Müllabfuhr, und Levi Keogh aus der Altwiek geht als dritter Mann auf Wheelers Hecklader mit, Nicholas holt das Glas und die Container bei Ramos. Hackett, Spencer und Emerson räumen im Winter Pass, Straßen und Gassen; Le Meur kehrt danach den Splitt. Prieto und Flanagan pflegen Kurpark und Friedhof. Wahl und Berger halten das Abwasser in Gang, Pierre das Heizkraftwerk, und Babineau nimmt die Anrufe an, wenn etwas nicht läuft.
 
 *Verhältnisse: Örtliches Beziehungsnetz Kirchacker, Kapitel 4, Bei den Stadtwerken.*
 
@@ -1091,6 +1095,8 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 **Toby Haworth (33), Steinmetz Haworth** — Ururenkel von Cuthbert Haworth, der 1872 die Friedhofskapelle baute; haut Grabsteine aus dem Kalkstein des Tals und bessert an den Cottages Fenstergewände und Knäufe aus. Arbeitet oft mit Kai Mauer und hat dessen Firmenschild in Stein gehauen.
 
+**Steffan Marechal (27), Bestattungshaus Marechal** — arbeitet im Betrieb seiner Familie, den er einmal übernehmen soll; ob er das möchte, hat ihn bisher nur Levi Keogh gefragt. Steht bei Beerdigungen ganz hinten, in Schwarz, und gibt Levi vor jeder Trauerfeier genau eine Aufgabe, klar und in einem Satz. Ist alles vorbei, essen die beiden auf der Bank hinter der Friedhofskapelle ihre Brote.
+
 **Robyn Dawes (30), Leichtathletiktrainerin** — trainiert nachmittags die Jugend im Stadion und richtet den Kurpark-Lauf mit aus. Hat Harris Oldroyd erklärt, dass man über den Bannasteig nicht rennt, sondern geht, und ist dann selbst gerannt.
 
 **Stella Julien (26), Skilehrerin und Bergretterin** — unterrichtet an der Skischule von Bernardo Sutherland an der Talstation, ist in der Ausbildung zur staatlich geprüften Bergführerin und Einsatzkraft der Bergwacht; wohnt in einem Cottage nah an der Bergrettungswache. Ist mehr am Berg als im Tal und kennt jeden Grat, von dem aus man das Tal im ersten Licht sieht.
@@ -1101,13 +1107,13 @@ Townsend wohnt bei Prescott und fährt mit Crabtree, den Winterbottom ankündigt
 
 #### Leise Verbindungen
 
-Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Denton holt sich bei ihr die alten Grablisten. Eastwood schließt das Haus auf, in dem Denton unter dem Dach sitzt. Horn lässt seine Fahrschüler vor der Wache halten, damit Wolff ihnen zeigt, wie viel Platz ein Löschfahrzeug braucht. Birch und Dawes richten am Stadion den Kurpark-Lauf mit aus, bei dem Flynn Stanley gewinnt.
+Radcliffe, Haworth und Barker arbeiten am Friedhof, den Bentley verwaltet; Marechal begleitet dort die Beerdigungen, und Levi Keogh aus der Altwiek trägt für Radcliffe die Kränze; Denton holt sich bei ihr die alten Grablisten. Eastwood schließt das Haus auf, in dem Denton unter dem Dach sitzt. Horn lässt seine Fahrschüler vor der Wache halten, damit Wolff ihnen zeigt, wie viel Platz ein Löschfahrzeug braucht. Birch und Dawes richten am Stadion den Kurpark-Lauf mit aus, bei dem Flynn Stanley gewinnt.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Klosterbrunn, Abschnitt 2.5.*
 
 ---
 
-**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Aude zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin elf: 65, darunter Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
+**Verteilung Klosterbrunn.** Zwölf Benannte an Kloster und Hochschule mit der Wirtin der Buchecke, am Krankenhaus und Mönchsufer mit der Pflegefachkraft und dem Wirt am Mönchsufer dreizehn, in den Cottages mit dem Leiter der Luftrettungsstation und der Aushilfe aus dem Café Aude zwölf, im Kurviertel mit der Eigentümerin des Kurhotels, dem Wirt der Weinbar und der Familie O'Halloran siebzehn, an der Ategnatastraße mit der Bergretterin und Steffan Marechal zwölf: 66, darunter Kenji Wolff aus dem Personenband Feuerwehr. Alter von 4 bis 79, Median rund 38. **Scherznamen** je einer in jedem Teilgebiet: Eva N. Gelium, Anna Mnese, Kai Mauer, Al Arm, Martin S. Horn.
 
 ## Unterstadt
 

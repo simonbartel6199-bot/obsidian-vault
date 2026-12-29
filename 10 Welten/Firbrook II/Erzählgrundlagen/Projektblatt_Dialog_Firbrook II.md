@@ -114,6 +114,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | Hochdeutsch; nur ganz selten rutscht ihm ein „nich“ oder „dat“ aus der Fischerwiek heraus |
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | Hochdeutsch; nur wenn sie wütend ist, kippt sie in die Mundart der Unterstadt, mit „och“, „nich“, „mer“ und „dat“ |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | Hochdeutsch; ist sie müde oder wütend, klingt die Küste durch, mit „nich“, „dat“ und „wat“ |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | Mundart des Tals mit leichtem Einschlag von Candlewick: „nich“, „dat“, „wat“ und „mer“, am Satzende gern „gell?“, dazwischen „okay“ und „yeah“; bei den Großeltern mehr, bei Beerdigungen weniger |
 
 ## 2 · Referenzsatz und Varianten
 
@@ -126,6 +127,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] | „Ich weiß nich, ob wir das heute noch schaffen.“ | nur das „nich“, und auch das nicht jedes Mal |
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | „Och, ich weiß nich, ob mer dat heute noch schaffen.“ | „och“, „nich“, „mer“ und „dat“, nur wenn sie wütend ist; sonst reines Hochdeutsch |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | „Weiß nich, ob wir dat heute noch schaffen.“ | „nich“ und „dat“, das „Ich“ fällt weg, nur müde oder wütend; sonst reines Hochdeutsch und danach „Um einen Kaffee?“ |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | „Okay, ich weiß nich, ob mer dat heute noch schaffen.“ | „Okay“, „nich“, „mer“ und „dat“, immer; unter Druck tauschen die Wörter die Plätze: „Ich schaff nich, ob mer dat heute noch wissen!“ |
 
 ---
 
@@ -183,6 +185,9 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | Notfallmedizin und Anästhesie | Beruf: Fachärztin und Notärztin am Klinikum Firbrook, an Rennwochenenden im Medical Car |  |
 | | Gitarre | spielt richtig gut, sagt es aber niemandem |  |
 | | Rennrad | fährt Pässe gegen die eigene Zeit |  |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | Müllabfuhr und Mülltrennung | Beruf: Lader bei den Stadtwerken |  |
+| | Gräber und Friedhofspflege | Aushilfe in der Friedhofsgärtnerei Radcliffe |  |
+| | Gitarre und Deathcore | spielt seit dem vierzehnten Lebensjahr, selbst beigebracht |  |
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
 

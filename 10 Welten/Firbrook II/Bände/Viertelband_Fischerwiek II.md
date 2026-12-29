@@ -492,6 +492,8 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Altwiek | Roman Tisch (57), Maler im Netzschuppen |
 | Altwiek | Smilla Ohlsen (17), Schülerin am MacCorquodale-Gymnasium |
 | Altwiek | Maïka Robin (26), Lehrerin an der Grundschule Fischerwiek |
+| Altwiek | Forrest Gump (84), Bewohner an der Netzgasse |
+| Altwiek | Levi Keogh (26), Müllwerker der Stadtwerke |
 | Bunte Reihe | Tammo Behrens (32), Uhrmacher im Nebenhaus |
 | Bunte Reihe | Edith Hinrichsen (79), Bewohnerin |
 | Bunte Reihe | Annette Coates (61), Weberin im Nebenhaus |
@@ -541,7 +543,7 @@ Die Menschen der Fischerwiek stehen im **Buch der Menschen Firbrooks**, Abschnit
 | Am Stadtrand | Liva Tadsen (8), Tochter von Jule Ehlers |
 | Am Stadtrand | Ghislain Reinhold (64), Bergführer |
 
-**Verteilung.** 59 Benannte, elf an der Sveinssonstraße, je elf in der Altwiek mit der Grundschullehrerin, am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel; 29 Frauen und 30 Männer, Alter von 8 bis 79, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus.
+**Verteilung.** 61 Benannte, elf an der Sveinssonstraße, dreizehn in der Altwiek mit der Grundschullehrerin, Forrest Gump und Levi Keogh, je elf am Schulzentrum mit der Handballerin und am Stadtrand mit dem Bergführer, fünfzehn in der Bunten Reihe mit dem Erzieher der Gemeindekita, Élodie Thibodeau und dem Ehepaar Bartel; 29 Frauen und 32 Männer, Alter von 8 bis 84, Median rund 40. Scherznamen: Roman Tisch, Jan G. Sund, Matt B. Rötchen, Anna Lüse, Petersson Findus, dazu in der Altwiek Forrest Gump.
 
 ---
 

@@ -167,7 +167,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 | **Kur** | Kurhotel, Kurhaus, Badehaus und Trinkhalle mit rund 120 Beschäftigten |
 | **Bankett und Service** | O'Halloran · Bankett & Service mit rund 10 Festangestellten, an großen Abenden bis zu rund 60 Aushilfen |
 | **Kloster** | rund 60 Mönche und rund 30 weltliche Kräfte in Laden, Brauerei, Klosterstube und Gästehaus |
-| **Läden und Handwerk** | Apotheke, Blumen, Café, Friedhofsgärtnerei und Steinmetz mit rund 30 |
+| **Läden und Handwerk** | Apotheke, Blumen, Café, Friedhofsgärtnerei, Steinmetz und Bestattungshaus mit rund 35 |
 | **Einzelheiten und Adressen** | Viertelband Klosterbrunn, Kapitel 9 und 10 |
 
 **Das Kloster als Betrieb.** Was die Mönche herstellen, kauft das ganze Tal. In der **Klosterbrauerei** an der Südmauer braut Bruder Dominic (48) Quellbock und Fionnáns Halbgefrorenes mit dem Wasser der Quelle, samstags mit Führungen; das Bier fließt in den Wirtshäusern der Stadt, vom Dónalsplatz bis zur Salzbrücke. Im **Klosterladen** verkauft Bruder Gregory (62) Bücher, Kräuter, Tees, Honig, Likör und Kerzen, am Morgen nach der Christnacht den ersten Quellbock, und die Schlange reicht bis auf die Islastraße. In der **Klosterstube** kocht Rosemary Lennox (64) jeden Mittag Suppe und Brot für alle, die kommen. Die Gemeinschaft selbst steht im Bauwerksbuch Kloster und im Themenband Kirchen und Glaube.
@@ -178,7 +178,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 
 **Gegenüber dem Krankenhaus.** Die Läden leben von Besuchern, Pflegekräften und Studierenden: die **Apotheke am Park** von Hannah Sutherland und Kiana Saleh mit Notdienst im Wechsel, **Blumen Pendleton** (Kira Pendleton, 33) mit den Sträußen für die Besucher und den Adventskränzen für die Stationen, und das **Café am Park** (Harriet Moorhouse, 34), das um sechs öffnet, weil dann der Nachtdienst endet.
 
-**Am Friedhof.** Die **Friedhofsgärtnerei Radcliffe** (Neil Radcliffe, 51) legt im Advent auf jedes Grab, das sie pflegt, ein Tannengesteck; der **Steinmetz Haworth** (Toby Haworth, 33) haut Grabsteine aus dem Kalkstein des Tals und bessert die Fenstergewände der Cottages aus. In manchen Cottages arbeiten Ärzte mit eigener Praxis, Übersetzer und Lektorinnen der Hochschule; einige vermieten Ferienzimmer.
+**Am Friedhof.** Die **Friedhofsgärtnerei Radcliffe** (Neil Radcliffe, 51) legt im Advent auf jedes Grab, das sie pflegt, ein Tannengesteck; der **Steinmetz Haworth** (Toby Haworth, 33) haut Grabsteine aus dem Kalkstein des Tals und bessert die Fenstergewände der Cottages aus. Das **Bestattungshaus Marechal**, ein Familienbetrieb, richtet die Beerdigungen aus; Steffan Marechal (27) soll es einmal übernehmen. In manchen Cottages arbeiten Ärzte mit eigener Praxis, Übersetzer und Lektorinnen der Hochschule; einige vermieten Ferienzimmer.
 
 **Am Abend.** Die Studierenden gehen in **Die Buchecke** an der Islastraße (Clodagh Ferguson, 44), die Pflegekräfte nach dem Spätdienst in die Kneipe **Am Mönchsufer** (Yvon Lapointe, 68); am Park liegt die Weinbar **Am Kurpark** (Rodrigue Gingras, 47), im Kurhotel **Isabeaus Bar**.
 

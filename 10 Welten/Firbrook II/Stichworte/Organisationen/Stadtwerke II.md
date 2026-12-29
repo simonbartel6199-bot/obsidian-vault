@@ -31,7 +31,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 ## Verbunden mit
 - [[Stadtverwaltung Firbrook II|Stadtverwaltung Firbrook]] · [[Firbrooker Verkehrsbetriebe II|Firbrooker Verkehrsbetriebe]] · [[Kirchacker II|Kirchacker]] · [[Gwenaëlle McCarthy II|Gwenaëlle McCarthy]] · [[Lars Krismes II|Lars Krismes]] · [[Barnabas Maguire II|Barnabas Maguire]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Rettungsdienst der Stadt II|Rettungsdienst der Stadt]] · [[Polizeiinspektion II|Polizeiinspektion]] · [[Glenhaven II|Glenhaven]] · [[Neelville II|Neelville]] · [[Candlewick II|Candlewick]] · [[Sveinssonstraße II|Sveinssonstraße]] · [[Isabeaustraße II|Isabeaustraße]] · [[Weihnachtsessen auf der Rettungswache II|Weihnachtsessen auf der Rettungswache]] · [[Weihnachtsessen der Stadtwerke II|Weihnachtsessen der Stadtwerke]] · [[Clarisse Parent II|Clarisse Parent]] · [[Maelwyn Vallée II|Maelwyn Vallée]]
 
-## Personen (37)
+## Personen (38)
 - [[Tanja Arndt II|Tanja Arndt]] (52) · Fahrerin beim Bauhof
 - [[Carlotta Babineau II|Carlotta Babineau]] (58) · Kundenservice der Stadtwerke
 - [[Mona Berger II|Mona Berger]] (43) · Fachkraft in der Kläranlage der Stadtwerke
@@ -47,6 +47,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Lenny Gerlach II|Lenny Gerlach]] (31) · Elektriker bei den Stadtwerken
 - [[Aengus Hackett II|Aengus Hackett]] (64) · Winterdienst im Bauhof der Stadtwerke
 - [[Ina James II|Ina James]] (50) · Leitung Netze
+- [[Levi Keogh II|Levi Keogh]] (26) · Müllwerker der Stadtwerke
 - [[Jarek Kowalczyk II|Jarek Kowalczyk]] (25) · Bauhof
 - [[Lars Krismes II|Lars Krismes]] (38) · Lichtertechniker der Stadtwerke
 - [[Cedrik Laflamme II|Cedrik Laflamme]] (36) · Lader bei der Müllabfuhr der Stadtwerke
@@ -118,6 +119,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Viertelband_Kirchacker II#13 · Menschen|Viertelband_Kirchacker › 13 · Menschen]]
 - [[Buch_der_Menschen_Firbrook II|Buch_der_Menschen_Firbrook]]
   - [[Buch_der_Menschen_Firbrook II#Die Lichter in der Stadt|Buch_der_Menschen_Firbrook › Die Lichter in der Stadt]]
+  - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]
   - [[Buch_der_Menschen_Firbrook II#Bunte Reihe|Buch_der_Menschen_Firbrook › Bunte Reihe]]
   - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]
   - [[Buch_der_Menschen_Firbrook II#Gewerbegebiet an der Isabeaustraße und Tankstellen|Buch_der_Menschen_Firbrook › Gewerbegebiet an der Isabeaustraße und Tankstellen]]
@@ -138,6 +140,7 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Oeffentliches_Netz II#2.5 · Wie Politik hier auf die Wirtschaft wirkt|Oeffentliches_Netz › 2.5 · Wie Politik hier auf die Wirtschaft wirkt]]
 - [[Oertliches_Netz_Fischerwiek II|Oertliches_Netz_Fischerwiek]]
   - [[Oertliches_Netz_Fischerwiek II#2.2 · Bunte Reihe|Oertliches_Netz_Fischerwiek › 2.2 · Bunte Reihe]]
+  - [[Oertliches_Netz_Fischerwiek II#4 · Nach außen|Oertliches_Netz_Fischerwiek › 4 · Nach außen]]
   - [[Oertliches_Netz_Fischerwiek II#Die Uhren|Oertliches_Netz_Fischerwiek › Die Uhren]]
 - [[Oertliches_Netz_Glenhaven II|Oertliches_Netz_Glenhaven]]
   - [[Oertliches_Netz_Glenhaven II#4 · Nach außen|Oertliches_Netz_Glenhaven › 4 · Nach außen]]
@@ -177,11 +180,20 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
   - [[Ortsband_Glenhaven II#7 · Menschen|Ortsband_Glenhaven › 7 · Menschen]]
 - [[Ortsband_Neelville II|Ortsband_Neelville]]
   - [[Ortsband_Neelville II#7 · Menschen|Ortsband_Neelville › 7 · Menschen]]
+- [[Persoenliche_Terminkalender II|Persoenliche_Terminkalender]]
+  - [[Persoenliche_Terminkalender II#Laufende Termine|Persoenliche_Terminkalender › Laufende Termine]]
+  - [[Persoenliche_Terminkalender II#Jahreslauf|Persoenliche_Terminkalender › Jahreslauf]]
 - [[Personenband_Feuerwehr II|Personenband_Feuerwehr]]
   - [[Personenband_Feuerwehr II#Wehrleitung|Personenband_Feuerwehr › Wehrleitung]]
   - [[Personenband_Feuerwehr II#Gruppenführerinnen und Gruppenführer|Personenband_Feuerwehr › Gruppenführerinnen und Gruppenführer]]
   - [[Personenband_Feuerwehr II#Weitere im harten Kern|Personenband_Feuerwehr › Weitere im harten Kern]]
   - [[Personenband_Feuerwehr II#3 · Hauptwache · Erweiterter Kern|Personenband_Feuerwehr › 3 · Hauptwache · Erweiterter Kern]]
+- [[Projektblatt_Dialog_Firbrook II|Projektblatt_Dialog_Firbrook]]
+  - [[Projektblatt_Dialog_Firbrook II#4.1 · Die Domänen der Hauptfiguren|Projektblatt_Dialog_Firbrook › 4.1 · Die Domänen der Hauptfiguren]]
+- [[Projektblatt_Storytelling_Firbrook II|Projektblatt_Storytelling_Firbrook]]
+  - [[Projektblatt_Storytelling_Firbrook II#2 · Hauptfiguren|Projektblatt_Storytelling_Firbrook › 2 · Hauptfiguren]]
+- [[Stimmenbuch_Firbrook II|Stimmenbuch_Firbrook]]
+  - [[Stimmenbuch_Firbrook II#Levi Keogh|Stimmenbuch_Firbrook › Levi Keogh]]
 - [[Terminkalender II|Terminkalender]]
   - [[Terminkalender II#Januar|Terminkalender › Januar]]
   - [[Terminkalender II#Oktober|Terminkalender › Oktober]]
@@ -250,3 +262,9 @@ Stadtwerke Firbrook GmbH, ganz im Besitz der Stadt: Strom, Wärme, Wasser, Abfal
 - [[Viertelband_Unterstadt II|Viertelband_Unterstadt]]
   - [[Viertelband_Unterstadt II#1 · Überblick|Viertelband_Unterstadt › 1 · Überblick]]
   - [[Viertelband_Unterstadt II#7 · Infrastruktur und Versorgung|Viertelband_Unterstadt › 7 · Infrastruktur und Versorgung]]
+- [[Vollprofil_Levi_Keogh II|Vollprofil_Levi_Keogh]]
+  - [[Vollprofil_Levi_Keogh II#I · Steckbrief|Vollprofil_Levi_Keogh › I · Steckbrief]]
+  - [[Vollprofil_Levi_Keogh II#IV · Beruf|Vollprofil_Levi_Keogh › IV · Beruf]]
+  - [[Vollprofil_Levi_Keogh II#VII · Freunde|Vollprofil_Levi_Keogh › VII · Freunde]]
+  - [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil_Levi_Keogh › XII · Ausstattung]]
+  - [[Vollprofil_Levi_Keogh II#XIV · Typischer Alltag|Vollprofil_Levi_Keogh › XIV · Typischer Alltag]]

@@ -144,14 +144,18 @@ dokumentart: kanon
 | Simon Bartel ↔ Cole Bobby | Renningenieure im selben Team; streiten über Zehntelsekunden und teilen danach den letzten Kaffee (Candlewick) |
 | Simon Bartel ↔ Josefine Moulin | beste Freunde seit der Realschule (Unterstadt) |
 | Simon Bartel ↔ Seraphina Hudson | Bekannte aus der Gemeinde und von der Rennstrecke; reden über das Wetter, die Strecke und die Predigt (Neustadt) |
+| Simon Bartel ↔ Levi Keogh | Freunde aus dem Lager 9; proben im Anbau bei Simon und wollen eine Band gründen (Fischerwiek) |
 
 ### Bei den Stadtwerken
 
 | Verbindung | Grund |
 |---|---|
 | Coilín Wheeler ↔ Cedrik Laflamme | fahren zusammen die Müllabfuhr, Wheeler den Hecklader, Laflamme als Lader |
+| Coilín Wheeler ↔ Levi Keogh | Lader auf seinem kleinen Hecklader (Fischerwiek) |
+| Cedrik Laflamme ↔ Levi Keogh | Lader auf demselben Wagen; einer pfeift, der andere rät das Lied (Fischerwiek) |
 | Tali McInnes → Abel Carpentier | Fahrerin der Müllabfuhr im Bereich Entsorgung, den Carpentier leitet |
 | Giles Nicholas ↔ Ciara Ramos | holt das Glas und die Container an ihrem Wertstoffhof |
+| Levi Keogh → Abel Carpentier | Lader in der Entsorgung; meldet sich als Erster für seine letzte Tour an Heiligabend (Fischerwiek) |
 | Aengus Hackett → Brian Power | räumt seit über vierzig Wintern den Salzpass für den Bauhof, den Power leitet |
 | Damhnait Spencer ↔ Aengus Hackett | räumen im Winter die Passstraßen |
 | Tiernan Emerson → Brian Power | Winterdienst im Bauhof; räumt die Gassen der Altstadt vor Sonnenaufgang |

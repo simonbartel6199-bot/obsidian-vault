@@ -96,6 +96,7 @@ dokumentart: kanon
 | Cariad Leone ↔ Simon Bartel | er ist ihr Renningenieur bei Firglen Racing (Kirchacker) |
 | Ricky Trickle ↔ Simon Bartel | Freunde aus dem Rennteam (Kirchacker) |
 | Cole Bobby ↔ Simon Bartel | Renningenieure im selben Team (Kirchacker) |
+| Wallace Keogh, Myfanwy Keogh ↔ Levi Keogh | Großeltern und Enkel; er sitzt jeden Sonntag nach der Messe bei ihnen am Tisch (Fischerwiek) |
 
 ---
 

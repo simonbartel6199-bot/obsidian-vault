@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** die Kurzprofile der Familie und des Freundeskreises von Levi Keogh: seine Schwester Charlène Keogh.
 
-**Es regelt nicht:** Levi Keogh selbst, die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Betriebe, in denen sie arbeiten ([[Themenband_Nahverkehr II|Themenband Nahverkehr]]).
+**Es regelt nicht:** Levi Keogh selbst ([[Vollprofil_Levi_Keogh II|Vollprofil]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Betriebe, in denen sie arbeiten ([[Themenband_Nahverkehr II|Themenband Nahverkehr]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(Entwurf)* für noch nicht Bestätigtes, *(offen)* für Ungeklärtes.
 

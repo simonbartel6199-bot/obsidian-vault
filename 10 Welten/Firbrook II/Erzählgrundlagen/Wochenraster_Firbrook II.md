@@ -15,6 +15,7 @@ dokumentart: arbeit
 | **Simon** | Arbeit (06:00–15:00) | … | … | … | Übungsabend (19:30–21:30) | zu Hause |
 | **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 | **Seraphina** | Dienst im OP (07:00–15:30) | … | … | … |  | zu Hause |
+| **Levi** | Müllabfuhr (05:00–13:15) | … | …<br>Friedhofsgärtnerei (13:45–15:00) | … |  | zu Hause |
 
 ## Mi 30.12.2026
 
@@ -23,6 +24,7 @@ dokumentart: arbeit
 | **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
 | **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 | **Seraphina** | Dienst im OP (07:00–15:30) | … | … | … |  | zu Hause |
+| **Levi** | Müllabfuhr (05:00–13:15) | … | …<br>Friedhofsgärtnerei (13:45–15:00) | … |  | zu Hause |
 
 ## Do 31.12.2026
 
@@ -31,6 +33,7 @@ dokumentart: arbeit
 | **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
 | **Josefine** | Rösten (07:00–15:30) | … | … | … |  | zu Hause |
 | **Seraphina** | Dienst im OP (07:00–15:30) | … | … | … |  | zu Hause |
+| **Levi** | Müllabfuhr (05:00–13:15) | … | …<br>Friedhofsgärtnerei (13:45–15:00) | … |  | zu Hause |
 
 ## Fr 01.01.2027
 
@@ -39,6 +42,7 @@ dokumentart: arbeit
 | **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Josefine** | Thekendienst am Sonntag (07:00–10:00) | … |  |  |  | zu Hause |
 | **Seraphina** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Levi** |  | Messe (10:00–12:00) | Essen bei den Großeltern (12:00–15:00) | … |  | zu Hause |
 
 ## Sa 02.01.2027
 
@@ -47,6 +51,7 @@ dokumentart: arbeit
 | **Simon** |  |  |  |  |  | zu Hause |
 | **Josefine** | Thekendienst am Samstag (07:00–15:30) | … | … | … |  | zu Hause |
 | **Seraphina** |  |  |  |  |  | zu Hause |
+| **Levi** |  |  |  |  |  | zu Hause |
 
 ## So 03.01.2027
 
@@ -55,6 +60,7 @@ dokumentart: arbeit
 | **Simon** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
 | **Josefine** | Thekendienst am Sonntag (07:00–10:00) | … |  |  |  | zu Hause |
 | **Seraphina** |  | Gottesdienst (10:30–12:30) | … |  |  | zu Hause |
+| **Levi** |  | Messe (10:00–12:00) | Essen bei den Großeltern (12:00–15:00) | … |  | zu Hause |
 
 ## Mo 04.01.2027
 
@@ -63,3 +69,4 @@ dokumentart: arbeit
 | **Simon** | Arbeit (06:00–15:00) | … | … | … |  | zu Hause |
 | **Josefine** |  |  |  |  |  | zu Hause |
 | **Seraphina** |  |  |  |  |  | zu Hause |
+| **Levi** | Müllabfuhr (05:00–13:15) | … | …<br>Friedhofsgärtnerei (13:45–15:00) | … |  | zu Hause |

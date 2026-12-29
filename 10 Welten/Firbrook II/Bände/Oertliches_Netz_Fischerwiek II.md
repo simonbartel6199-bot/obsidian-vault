@@ -40,6 +40,7 @@ dokumentart: kanon
 | Smilla Ohlsen → Ubbo Martensen | will bei ihm Bootsbauerin werden, wenn er sie lässt |
 | Jarno Nommensen → Smilla Ohlsen | ihr Geschichtslehrer am Gymnasium |
 | Roman Tisch → Ronja Tierney | verkauft im Advent seine Karten in ihrem Gasthaus |
+| Forrest Gump ↔ Levi Keogh | Vermieter und Untermieter in der Netzgasse 31 und beste Freunde, 58 Jahre auseinander |
 
 ### 2.2 · Bunte Reihe
 
@@ -109,6 +110,8 @@ dokumentart: kanon
 | Fenna Mitchell → Ayla Strachan | hat durchgesetzt, dass es an ihrem Kiosk wieder Lakritz gibt |
 | Ivi Janssens → Okke Feddersen | tapet in der Kabine und schaut ihm dabei über die Schulter |
 | Maïka Robin ↔ Caitlin Hayes | Kolleginnen an der Grundschule Fischerwiek, beim Luciafest gemeinsam |
+| Levi Keogh → Ieuan von Eporedor | isst nach dem Friedhof oft in seinem Imbiss, immer ohne Fleisch |
+| Levi Keogh → Bjorn Seifert | sitzt samstags auf der Bank, die er am Wertstoffhof gebaut hat, und sieht zu |
 
 ---
 
@@ -129,6 +132,16 @@ dokumentart: kanon
 | Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
 | Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |
 | Maïka Robin ↔ Seraphina Hudson | aus der weißen Kirche, seit dem ersten langen Tisch; gehen ab und zu am Kanal spazieren (Neustadt) |
+| Levi Keogh ↔ Simon Bartel | Freunde aus dem Lager 9; machen zusammen Musik und wollen eine Band gründen (Kirchacker) |
+| Levi Keogh ↔ Steffan Marechal | Freunde vom Hauptfriedhof; Marechal gibt ihm bei Beerdigungen genau eine Aufgabe (Klosterbrunn) |
+| Levi Keogh → Neil Radcliffe | hilft mittags und bei Beerdigungen in seiner Friedhofsgärtnerei (Klosterbrunn) |
+| Levi Keogh ↔ Coilín Wheeler | Lader auf seinem kleinen Hecklader; Wheeler fährt langsamer, damit Levi die Tonnen besser hört (Stadtwerke) |
+| Levi Keogh ↔ Cedrik Laflamme | Lader auf demselben Wagen; Laflamme pfeift, Levi rät das Lied (Stadtwerke) |
+| Levi Keogh → Abel Carpentier | arbeitet in der Entsorgung, die Carpentier leitet, und fährt an Heiligabend die letzte Tour mit ihm (Stadtwerke) |
+| Levi Keogh → Ciara Ramos | trägt den Leuten samstags die Stühle zum Auto, die sie vor dem Sperrmüll gerettet hat (Stadtwerke) |
+| Levi Keogh → Conor Lessard | sein Pfarrer in Glenhaven; hat drei Jahre lang seine Fragen beantwortet (Glenhaven) |
+| Levi Keogh → Eileen Cloutier | hat ihm mit fünfzehn in der Blockkirche die Streichhölzer für die Kerzen in die Hand gedrückt (Glenhaven) |
+| Levi Keogh ↔ Charlène Keogh | Bruder und ältere Schwester; telefonieren, wenn er im Auto sitzt (Verkehrsbetriebe) |
 
 ### Almen im Westen
 

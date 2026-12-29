@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Lader
 
 ## Verbunden mit
-- [[Stadtwerke II|Stadtwerke]] · [[Ciara Ramos II|Ciara Ramos]] · [[Coilín Wheeler II|Coilín Wheeler]] · [[Giles Nicholas II|Giles Nicholas]] · [[Tali McInnes II|Tali McInnes]] · [[Neustadt II|Neustadt]]
+- [[Stadtwerke II|Stadtwerke]] · [[Ciara Ramos II|Ciara Ramos]] · [[Coilín Wheeler II|Coilín Wheeler]] · [[Giles Nicholas II|Giles Nicholas]] · [[Levi Keogh II|Levi Keogh]] · [[Tali McInnes II|Tali McInnes]] · [[Neustadt II|Neustadt]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Bei den Stadtwerken|Buch_der_Menschen_Firbrook › Bei den Stadtwerken]]

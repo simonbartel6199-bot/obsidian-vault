@@ -92,6 +92,7 @@ Unter der Geschäftsführung stehen der **kaufmännische Bereich** und fünf **t
 ### Dienstformen
 
 - **Tagdienst** Montag bis Freitag in allen Bereichen.
+- **Müllabfuhr** Montag bis Freitag von 5 bis 13:15 Uhr, ab Betriebshof.
 - **Schichtbetrieb** rund um die Uhr in der Netzleitstelle im Heizkraftwerk.
 - **Bereitschaft** rund um die Uhr in Netze, Erzeugung, Abwasser und Bauhof, je Bereich eine Person, bei den Netzen zwei, Netzmonteur und Rohrnetzmonteur, die von zu Hause ausrücken.
 - **Winterdienst im Schichtdienst** von November bis März: Der Bauhof räumt und streut in zwei Schichten; bei Neuschnee rücken die ersten Fahrzeuge um vier Uhr aus.
@@ -207,6 +208,7 @@ Der Fuhrpark folgt den Aufgaben im Tal: Winterdienst auf Pass- und Hauptstraßen
 | **Abel Carpentier** | 46 | Entsorgung | Leitung | Kap. 3 |
 | **Coilín Wheeler** | 36 | Entsorgung | Müllwerker, kleiner Hecklader | Buch der Menschen Firbrook |
 | **Cedrik Laflamme** | 36 | Entsorgung | Lader | Buch der Menschen Firbrook |
+| **Levi Keogh** | 26 | Entsorgung | Lader, kleiner Hecklader | [[Vollprofil_Levi_Keogh II\|Vollprofil]] |
 | **Tali McInnes** | 31 | Entsorgung | Fahrerin, Frontlader | Buch der Menschen Firbrook |
 | **Giles Nicholas** | 51 | Entsorgung | Kranladerfahrer | Buch der Menschen Firbrook |
 | **Ciara Ramos** | 43 | Entsorgung | Wertstoffhof | Buch der Menschen Firbrook |
@@ -361,7 +363,7 @@ Zuständig ist die jeweilige **Bereichsleitung**, im Bauhof also **Brian Power**
 | **November** | Lars Krismes hängt die Lichterketten in der Altstadt auf und bringt am Samstag vor dem ersten Advent den Hebel von 1900 aus dem Kraftwerk auf den Hauptplatz; dort legt er ihn um, neben Gwenaëlle McCarthy und der Bürgermeisterin. |
 | **Advent** | Weihnachtsessen aller Bereiche am Freitag vor dem 2. Advent in der Fahrzeughalle des Betriebshofs; die Fahrzeuge stehen solange draußen, die Ehrungen des Jahres werden dort ausgesprochen. |
 | **Ende November** | Der Bauhof stellt die Weihnachtsbäume der Plätze auf (Themenband Weihnachten und Advent 8). |
-| **Heiligabend** | Abel Carpentier fährt die letzte Tour mit und hängt an jede Tonne einen Strohstern. |
+| **Heiligabend** | Abel Carpentier fährt die letzte Tour mit und hängt an jede Tonne einen Strohstern; Levi Keogh meldet sich jedes Jahr als Erster dafür. |
 | **Januar** | Ab dem 8. Januar nehmen die Stadtwerke die Lichterketten ab; der Bauhof häckselt die gesammelten Christbäume. |
 | **Tag der offenen Tür im Heizkraftwerk** | Gwenaëlle McCarthy führt durch die Hallen, jedes Kind zieht einmal den Dampfpfeifenzug von 1899; die Auszubildenden erklären die Anlagen. |
 | **Umzüge** | Der Müllwagen von 1952 fährt mit, gefahren von den Ältesten der Müllabfuhr. |
