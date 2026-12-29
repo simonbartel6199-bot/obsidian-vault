@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**22 Entwürfe, 75 offene Punkte in 16 Dateien.**
+**21 Entwürfe, 74 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -128,16 +128,6 @@ dokumentart: arbeit
 | XII · Ausstattung | 230 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 231 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
 
-## Garderobe/Kleiderschrank Corvette-Fahrerin.md (5)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 7 · Tattoos | 191 | offen | Senkrechte Reihe einzelner Symbole, von oben nach unten: Punkte, ornamentales Pflanzenmotiv mit länglicher Spitze und rundlichen Elementen, Sonne mit Strahlen,  |
-| 7 · Tattoos | 194 | offen | Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, sc |
-| 7 · Tattoos | 197 | offen | Kleiner Schriftzug, blass, unmittelbar oberhalb eines Knies, Seite und Wortlaut *(offen)*. |
-| 7 · Tattoos | 200 | offen | Kleines Linienmotiv, dunkel, seitlich am Unterschenkel nahe dem Knöchel, Seite und Motiv *(offen)*. |
-| IV · Dessous | 294 | Entwurf | Marke: Lounge (weißer Schriftzug auf Unterbrustband und Slipbund) *(Entwurf)* |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -145,6 +135,14 @@ dokumentart: arbeit
 | 3.1 · Die Hauptfiguren | 140 | offen | *(offen)* |
 | 3.4 · Die Hauptfiguren im Beruf | 168 | offen | *(offen)* |
 | 4.2 · Wer mit wem auf Augenhöhe redet | 194 | offen | *(offen)* |
+
+## Garderobe/Kleiderschrank Corvette-Fahrerin.md (3)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 7 · Tattoos | 192 | offen | Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, sc |
+| 7 · Tattoos | 195 | offen | Kleiner Schriftzug, blass, unmittelbar oberhalb des rechten Knies, Wortlaut *(offen)*. |
+| 7 · Tattoos | 198 | offen | Kleines Linienmotiv, dunkel, seitlich am linken Unterschenkel nahe dem Knöchel, Motiv *(offen)*. |
 
 ## Bände/Vereinsbuch_Motorsport.md (2)
 
