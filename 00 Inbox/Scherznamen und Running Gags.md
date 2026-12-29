@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 17 | 24 | 58 | 46 |
+| Firbrook II | 17 | 29 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -651,6 +651,14 @@ dokumentart: arbeit
 
 - **Kommentarlos zurück.** Simon schreibt die verdrehten Sprichwörter aus Levis Videos heraus und schickt sie ihm ohne ein Wort. Levi bedankt sich. *(Firbrook II · [[Privates_Netz_Firbrook II#Levi und sein Umfeld|Quelle]])*
 - **Welches Lied.** Cedrik Laflamme pfeift auf der Tour, und Levi muss raten, was es ist. Er liegt fast immer richtig und freut sich jedes Mal. *(Firbrook II · [[Privates_Netz_Firbrook II#Levi und sein Umfeld|Quelle]])*
+
+#### Fiora und ihr Umfeld
+
+- **Fünf Sekunden.** Fiora verteilt Zeitstrafen an jeden, für Zuspätkommen, für das letzte Stück Kuchen und an die Katzen. Einspruch ist möglich, stattgegeben hat sie noch keinem. *(Firbrook II · [[Privates_Netz_Firbrook II#Fiora und ihr Umfeld|Quelle]])*
+- **Der Reifenzettel.** Simon legte seinen Einspruch schriftlich ein. Er ist abgelehnt und klebt an ihrem Kühlschrank. *(Firbrook II · [[Privates_Netz_Firbrook II#Fiora und ihr Umfeld|Quelle]])*
+- **Ein Zug am Tag.** Fiora und Harper spielen auf dem Handy immer eine Partie, ohne ein Wort dazu. Fiora liegt zurück. *(Firbrook II · [[Privates_Netz_Firbrook II#Fiora und ihr Umfeld|Quelle]])*
+- **Drittelpause.** Ist Fiora beim Eishockey, ruft sie Spencer an. Er hat das Spiel nicht gesehen und kommentiert es trotzdem. *(Firbrook II · [[Privates_Netz_Firbrook II#Fiora und ihr Umfeld|Quelle]])*
+- **War in Ordnung.** Das höchste Lob, das bei den Schwestern Lozano zu haben ist. *(Firbrook II · [[Privates_Netz_Firbrook II#Fiora und ihr Umfeld|Quelle]])*
 
 ### Firbrook · Figuren
 
