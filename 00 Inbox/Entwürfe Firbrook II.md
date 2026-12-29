@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**27 Entwürfe, 61 offene Punkte in 13 Dateien.**
+**17 Entwürfe, 59 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -72,20 +72,6 @@ dokumentart: arbeit
 | 3 · Wohnorte | 46 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 50 | offen | *(offen)* |
 
-## Bände/Vollprofil_Seraphina_Hudson.md (9)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
-| II · Aussehen und Stil | 34 | Entwurf | / **Schultern und Rücken** / Schultern mittelbreit und weich abfallend, schlanker Nacken; die Schulterblätter weich konturiert und kaum abgezeichnet; ein leicht |
-| II · Aussehen und Stil | 35 | Entwurf | / **Brust** / Körbchengröße E bis F, füllig und extrem weich, glocken- bis tropfenförmig, oben, unten und seitlich stark gerundet; sehr hoher Ansatz, kaum Absta |
-| II · Aussehen und Stil | 38 | Entwurf | / **Po** / voluminös, breit und voll, vertikal oval, weich und deutlich nach hinten gewölbt; Fülle oben wie unten, an den Seiten geschwungen, klar von den Obers |
-| II · Aussehen und Stil | 39 | Entwurf | / **Arme und Beine** / proportional und kräftig, ohne ausgeprägte Muskeln und ohne deutliche Fettpolster; die Arme eine Spur länger als üblich *(Entwurf)* / |
-| II · Aussehen und Stil | 42 | Entwurf | **Haare.** *(Entwurf)* Mittellang und leicht wellig, mit einem harmonischen Farbverlauf von Dunkelbraun über Karamell bis fast Blond in den Spitzen. Der Scheite |
-| II · Aussehen und Stil | 44 | Entwurf | **Gesicht.** *(Entwurf)* Oval bis leicht herzförmig. Die Stirn ist relativ hoch und breit, glatt und faltenfrei, etwas breiter als der Unterkiefer; der seitlich |
-| II · Aussehen und Stil | 46 | Entwurf | **Haut.** *(Entwurf)* Sehr hell, mit einem natürlichen Hauch Rosé auf Wangen und Lippen. Im Gesicht ist sie gleichmäßig, mit natürlicher Porenstruktur und kaum  |
-| VI · Wohnen | 131 | offen | **Hausnummer, Vermieter und Grundriss** *(offen)* |
-
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (7)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -118,14 +104,6 @@ dokumentart: arbeit
 | XII · Ausstattung | 227 | offen | / **Auto** / Dodge Charger SRT Hellcat, weiß / sein absolutes Lieblingsauto, vom Lottogewinn bezahlt; 6,2-l-V8 mit Kompressor, 717 PS, Achtgang-Automatik, Hinte |
 | XII · Ausstattung | 228 | offen | / **Arbeitsauto** / Toyota Land Cruiser, Baureihe 250, sandfarben / gehört dem Betrieb; 2,8-l-Turbodiesel, 204 PS, 500 Nm, Achtgang-Automatik, permanenter Allra |
 
-## Bände/Vollprofil_Josefine_Moulin.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| II · Aussehen und Stil | 34 | Entwurf | / **Brust** / Körbchengröße E, sehr voluminös; längliche Form mit dem Hauptvolumen im unteren Bereich, komplett ohne seitliche Projektion *(Entwurf)* / |
-| II · Aussehen und Stil | 37 | Entwurf | / **Po** / herzförmig mit längerer vertikaler Achse, starke Projektion nach hinten, mittlere zur Seite, stark ausgeprägte, senkrechte Gesäßspalte *(Entwurf)* / |
-| II · Aussehen und Stil | 42 | Entwurf | **Gesicht.** Ein längliches Oval. Die Augen sind rehbraun, rund und an den Außenwinkeln leicht nach oben geschwungen, darüber liegen dichte, breite, geschwungen |
-
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
@@ -141,12 +119,12 @@ dokumentart: arbeit
 | 6.2 · FBM Racing, Firbrook | 312 | offen | / **Fahrer** / *(offen)*, Sadie Redmond (24) / |
 | 6.2 · FBM Racing, Firbrook | 318 | offen | **N. N. *(offen)*, Fahrer, Startnummer 87** — fährt die weiße Valvoline-Corvette. |
 
-## Garderobe/Kleiderschrank Seraphina Hudson.md (2)
+## Bände/Vollprofil_Seraphina_Hudson.md (2)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| VII · Dienstkleidung | 339 | offen | Farbe *(offen)*, kurze Ärmel, V-Ausschnitt, gerader Schnitt, aufgesetzte Taschen. Vom Klinikum gestellt, für OP und Intensivstation. |
-| VII · Dienstkleidung | 342 | offen | Farbe wie der Kasack *(offen)*, gerades, lockeres Bein, elastischer Bund. Vom Klinikum gestellt. |
+| I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
+| VI · Wohnen | 133 | offen | **Hausnummer und Grundriss** *(offen)* |
 
 ## Bände/Starterfelder.md (1)
 
