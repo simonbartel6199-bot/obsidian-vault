@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Sie will einmal mit dem eigenen Team die 12 Stunden der IGTC am Ring fahren
 
 ## Verbunden mit
-- [[Glenhaven II|Glenhaven]] · [[Fiora Lozano II|Fiora Lozano]]
+- [[Fiora Lozano II|Fiora Lozano]] · [[Glenhaven II|Glenhaven]]
 
 ## Fundstellen
 - [[Vereinsbuch_Motorsport II#6.2 · FBM Racing, Firbrook|Vereinsbuch_Motorsport › 6.2 · FBM Racing, Firbrook]]

@@ -11,11 +11,11 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin, das Auto von Seraphina Hudson und das Auto von Levi Keogh, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die Corvette #87 von FBM Racing.
+**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin, das Auto von Seraphina Hudson, das Auto von Levi Keogh und die beiden Autos von Fiora Lozano, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu vier Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die beiden Wagen, die Fiora fährt, die Corvette #87 von FBM Racing und der Ford #48 von Ford Racing.
 
 **Es regelt nicht:** die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs ([[Fuhrparkdokument_MacPherson_Hof II|Fuhrparkdokument MacPherson-Hof]]).
 
-**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil Levi Keogh]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
+**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil Levi Keogh]] · [[Vollprofil_Fiora_Lozano II#XII · Ausstattung|Vollprofil Fiora Lozano]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
 
 ---
 
@@ -29,8 +29,10 @@ dokumentart: kanon
 | Opel Rocks | Josefine Moulin | Leichtkraftfahrzeug, elektrisch | — | Opel Rocks GS | — | — | Haselweg 12, unten in der Scheune |
 | Peugeot | Seraphina Hudson | Kleinwagen, elektrisch | — | Peugeot E-208 GTi | — | — | Klosterbrunn, Scheune von Mildred Redfern |
 | Renault 5 | Levi Keogh | Kleinwagen, elektrisch | — | Renault 5 E-Tech, Ausstattung Evolution | 3,92 m lang | — | Netzgasse 31, neben dem Haus |
+| Shelby | Fiora Lozano | Oldtimer | 1967 | Shelby GT500 Fastback | 4,74 × 1,80 × 1,31 m | rund 1.490 kg | Turoldgasse 9, im Stadel |
+| Prius | Fiora Lozano | Kompaktwagen, Plug-in-Hybrid | — | Toyota Prius Plug-in Hybrid, fünfte Generation | — | — | Turoldgasse 9, neben der Holzlege |
 
-**Sechs Fahrzeuge:** fünf private und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
+**Acht Fahrzeuge:** sieben private und ein Arbeitsauto, das dem Betrieb gehört; dazu die vier Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -89,11 +91,28 @@ dokumentart: kanon
 - **Ausführung:** gelb mit schwarzem Dach, rote Linie an der Dachkante, zwei Bildschirme mit 10 Zoll.
 - **Besonderheiten:** Die Raten laufen bis 2030. Der Passbus kennt den Wagen gut, vor allem von hinten.
 
+### Fiora Lozano
+
+#### Shelby · Shelby GT500 Fastback · 1967, als Wrack gekauft und selbst aufgebaut · Stellplatz Turoldgasse 9, im Stadel hinter dem Haus
+
+- **Antrieb:** 7,0-l-V8 „Police Interceptor“ (428 cu in) mit zwei Holley-Vierfachvergasern, 265 kW (355 PS), 569 Nm, Viergang-Schaltgetriebe Ford Top Loader, Hinterradantrieb; in 6,5 Sekunden auf 97 km/h, Spitze rund 206 km/h.
+- **Maße und Massen:** 4,74 × 1,80 × 1,31 m, rund 1.490 kg, Tank rund 60 l.
+- **Fahrwerk:** vorn Scheiben-, hinten Trommelbremsen, Lenkung mit Servounterstützung, Räder mit 15 Zoll.
+- **Ausführung:** Nightmist Blue, auf Basis des Ford Mustang; innen Parchment mit Holzlenkrad und Holzdekor.
+- **Besonderheiten:** Er fährt nur, wenn die Straße trocken und ohne Splitt ist, sonst steht er unter der Plane. Ans Steuer lässt Fiora niemanden. Gegessen wird darin nicht, auch das Brot fährt im Kofferraum.
+
+#### Prius · Toyota Prius Plug-in Hybrid · fünfte Generation, das Alltagsauto · Stellplatz Turoldgasse 9, neben der Holzlege an der Steckdose
+
+- **Antrieb:** 2,0-l-Benziner mit Elektromotor, zusammen rund 164 kW (223 PS), stufenlose Automatik, Frontantrieb; in rund 6,8 Sekunden auf 100 km/h.
+- **Batterie und Laden:** 13,6 kWh, elektrisch bis zu rund 86 km; in die Stadt und zurück reicht der Strom.
+- **Ausführung:** Platinum White Pearl, ein Weiß mit silbrigem Schimmer.
+- **Besonderheiten:** Bei Regen, Schnee und Splitt ist er an der Reihe. Auf dem Heimweg jagt Fiora mit ihm ihren eigenen Verbrauchsrekord.
+
 ---
 
 ## 4 · Rennwagen
 
-Alle drei gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen und Teams führt das [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
+Alle vier gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klassen und Teams führt das [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
 
 #### Audi #87 · Audi RS 3 LMS TCR · aktuelle Generation · Werkstatt Griffin, Candlewick
 
@@ -116,8 +135,16 @@ Alle drei gehören den Teams; Fahrerinnen und Fahrer zahlen ihren Anteil. Klasse
 
 #### Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13
 
-- **Team und Fahrerin:** FBM Racing, Fiora Lozano, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot.
+- **Team und Fahrerin:** FBM Racing, [[Vollprofil_Fiora_Lozano II|Fiora Lozano]], Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot.
 - **Renningenieur:** Clayton Leblanc.
 - **Motor und Antrieb:** 5,5-l-V8-Saugmotor als Mittelmotor, je nach Leistungsausgleich rund 500 bis 600 PS; sequentielles Sechsganggetriebe, Hinterradantrieb.
 - **Masse:** rund 1.240 kg.
 - **Klasse:** GT3 nach FIA-Reglement mit Leistungsausgleich zwischen den Marken, Firestone GT Series.
+
+#### Ford #48 · Ford GT41 · Saison 2027 · beim Team Ford Racing
+
+- **Team und Fahrerin:** Ford Racing, [[Vollprofil_Fiora_Lozano II|Fiora Lozano]] mit Tom Blomqvist und Logan Sargeant, Startnummer 48; Design „Shell V-Power #48“.
+- **Ausführung:** oben weiß, unten rot, mit gelben Streifen, Heckflügel schwarz.
+- **Motor und Antrieb:** 5,4-l-V8-Saugmotor in Mittelmotorlage mit Einheits-Hybridsystem, zusammen rund 500 kW (680 PS); sequentielles Siebenganggetriebe, Hinterradantrieb, Spitze rund 354 km/h.
+- **Maße und Massen:** rund 5,10 × 2,00 × 1,06 m, mindestens 1.030 kg; Monocoque aus Kohlefaser von ORECA.
+- **Klasse:** Hypercar in der WEC ([[Starterfelder II#Kapitel 7 · WEC|Starterfelder, Kapitel 7]]).

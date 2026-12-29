@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Steht bei den Alten Herren im Tor und will einmal gegen die SG aus dem Kessel gewinnen
 
 ## Verbunden mit
-- [[Neelville II|Neelville]]
+- [[Neelville II|Neelville]] · [[Fiora Lozano II|Fiora Lozano]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Leise Verbindungen|Buch_der_Menschen_Doerfer › Leise Verbindungen]]

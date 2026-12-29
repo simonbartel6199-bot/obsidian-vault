@@ -86,3 +86,21 @@ dokumentart: kanon
 | **Schriftliche Nachrichten** | Er schreibt so gut wie nie, und wenn, dann in Hochdeutsch und nur ein Wort, meistens „Ja“ auf eine Frage mit zwei Möglichkeiten. Alles andere ist eine Sprachnachricht. Sie beginnt mit Windgeräuschen und endet mit „Ach so, und wat ich eigentlich sagen wollte“, dann ist sie zu Ende. |
 
 *Profil: [[Vollprofil_Levi_Keogh II#XV · Eigenheiten auf einen Blick|Vollprofil Levi, Kapitel XV]]*
+
+### Fiora Lozano
+
+| Kerndaten | |
+|---|---|
+| **Geboren** | 24. September 2001 |
+| **Wohnort** | Neelville, Turoldgasse 9 |
+| **Im Tal** | Rennfahrerin bei FBM Racing, Startnummer 87; dazu Werksfahrerin im Ford #48 der WEC |
+| **Sprache** | klares Hochdeutsch, am Funk Englisch |
+
+| Stimme | |
+|---|---|
+| **Sprachmuster** | Schnell, frech und in kurzen Sätzen. Sie spricht klares Hochdeutsch, auch wenn sie wütend ist. Am Funk wechselt sie ins Englische, in der WEC immer, in der Corvette je nach Laune. Ihre Scherze klingen wie ein Urteil der Rennleitung, knapp und ohne Begründung, und danach wartet sie auf den Einspruch. Lob ist noch kürzer. Geflucht wird nur am Funk und auf dem Beifahrersitz, und dann ist die Welt in Ordnung. Wird es ernst, kippt alles ins Gegenteil: Die Sätze werden lang und vollständig, sie sagt „bitte“ und „wäre es möglich“, im Ford „please“ und „if you don't mind“, und kein einziges Schimpfwort fällt mehr. |
+| **Referenzsatz** | „Das schaffen wir heute noch. Fünf Sekunden für die Frage.“ Ist es ernst, sagt sie: „Ich wäre euch sehr dankbar, wenn wir das heute noch schaffen könnten.“ Dann fangen alle sofort an. |
+| **Beispielsätze** | (am Funk in der WEC, hinter einem langsameren Wagen, bester Laune) „He turns like a piano in a stairwell! Tell that muppet the car park is behind the grandstand!“ · (am Funk in der Corvette, es ist ernst) „Clayton, wäre es möglich, dass ich bei Gelegenheit einen Reifen vorne rechts bekomme? Vielen Dank.“ · (auf dem Beifahrersitz, vor einer Lücke) „Himmel, Arsch und Zylinderkopf, da passt ein Viehtransporter durch! Mit Kühen! Quer!“ · (früh an der Strecke, die Nase im Wind) „Ich liebe den Geruch von verbranntem Gummi am Morgen.“ · (jemand sagt, für eine Frau fahre sie gut) „Danke. Und was fährst du so für Zeiten?“ |
+| **Schriftliche Nachrichten** | Sofort, trocken und in Stücken. Aus einem Satz macht sie fünf Nachrichten: „Zug steht.“ „Kuh.“ „Auf dem Gleis.“ „Schöne Kuh.“ „Komme später.“ Dazwischen kommt ein Bild von Bonnie oder Clyde, ohne Erklärung und meistens unscharf. Emojis benutzt sie zwei, die karierte Flagge für Ja und die schwarze für Nein. Steht in einer Nachricht „bitte“, ruft man sie am besten gleich an. |
+
+*Profil: [[Vollprofil_Fiora_Lozano II#XV · Eigenheiten auf einen Blick|Vollprofil Fiora, Kapitel XV]]*

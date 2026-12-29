@@ -215,8 +215,9 @@ def passt(regel, d):
     for name, tag in (("fastnachtssamstag", o - D(50)), ("fastnachtssonntag", o - D(49)), ("rosenmontag", o - D(48)),
                       ("fastnachtsdienstag", o - D(47))):
         if r.strip().startswith(name): return d == tag
-    m = re.search(r"(\d{1,2})\.\s*(?:bis|und)\s*(\d{1,2})\.\s*(" + "|".join(MON) + ")", r)
-    if m: return d.month == MON[m[3]] and int(m[1]) <= d.day <= int(m[2])
+    # „18. bis 29. März“ gilt jedes Jahr, „18. bis 29. März 2027“ nur in diesem (Fiora Lozano, 29.12.2026)
+    m = re.search(r"(\d{1,2})\.\s*(?:bis|und)\s*(\d{1,2})\.\s*(" + "|".join(MON) + r")(?:\s+(\d{4}))?", r)
+    if m: return (not m[4] or int(m[4]) == j) and d.month == MON[m[3]] and int(m[1]) <= d.day <= int(m[2])
     m = re.match(r"\s*erste[rn]? (montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag) ab dem (\d{1,2})\. (" + "|".join(MON) + ")", r)
     if m:
         t = dt.date(j, MON[m[3]], int(m[2])); t += D(days=(wt_von(m[1]) - t.weekday()) % 7); return d == t

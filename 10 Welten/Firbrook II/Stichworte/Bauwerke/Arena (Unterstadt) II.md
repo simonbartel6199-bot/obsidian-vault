@@ -81,3 +81,5 @@ Baujahre 2022–2025 · zeitgenössischer Bau; Außenhaut aus gebogenen Metallpa
   - [[Viertelband_Unterstadt II#7 · Infrastruktur und Versorgung|Viertelband_Unterstadt › 7 · Infrastruktur und Versorgung]]
   - [[Viertelband_Unterstadt II#Adressen|Viertelband_Unterstadt › Adressen]]
   - [[Viertelband_Unterstadt II#Wer hier arbeitet|Viertelband_Unterstadt › Wer hier arbeitet]]
+- [[Vollprofil_Fiora_Lozano II|Vollprofil_Fiora_Lozano]]
+  - [[Vollprofil_Fiora_Lozano II#X · Lieblingsorte und Hobbys|Vollprofil_Fiora_Lozano › X · Lieblingsorte und Hobbys]]

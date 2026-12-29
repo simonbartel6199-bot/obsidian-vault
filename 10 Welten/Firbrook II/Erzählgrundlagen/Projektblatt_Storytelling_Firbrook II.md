@@ -21,7 +21,7 @@ dokumentart: leitfaden
 
 ## 2 · Hauptfiguren
 
-**Rahmen:** wahrscheinlich sechs, vier Frauen und zwei Männer. Eine der Frauen fährt die Corvette mit der Startnummer 87 bei FBM Racing ([[Vereinsbuch_Motorsport II#6.2 · FBM Racing, Firbrook|Vereinsbuch Motorsport]]).
+**Rahmen:** wahrscheinlich sechs, vier Frauen und zwei Männer. Eine der Frauen, Fiora Lozano, fährt die Corvette mit der Startnummer 87 bei FBM Racing ([[Vereinsbuch_Motorsport II#6.2 · FBM Racing, Firbrook|Vereinsbuch Motorsport]]).
 
 **Zueinander:** Sie haben losen Kontakt und laufen sich oft über den Weg. Daraus sollen sich Freundschaften und Beziehungen harmonisch entwickeln.
 
@@ -33,6 +33,7 @@ dokumentart: leitfaden
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] | 10. Februar 2001 | Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 | *(offen)* |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | 29. Februar 1996 | Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin im Medical Car | *(offen)* |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | 1. April 2000 | Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe | *(offen)* |
+| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] | 24. September 2001 | Rennfahrerin bei FBM Racing in der Corvette #87, dazu Werksfahrerin im Ford #48 in der WEC | *(offen)* |
 
 Die übrigen *(offen)*.
 
@@ -44,6 +45,7 @@ Die übrigen *(offen)*.
 | Josefine Moulin | Haselweg 12 | Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter | *(offen)* |
 | Seraphina Hudson | Speicherufer, Hausnummer *(offen)* | Neustadt, Dachwohnung in einem alten Speicherhaus | *(offen)* |
 | Levi Keogh | Netzgasse 31 | Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump | *(offen)* |
+| Fiora Lozano | Turoldgasse 9 | Neelville, altes Bauernhaus mit Stadel, zur Miete | *(offen)* |
 
 Die übrigen *(offen)*.
 

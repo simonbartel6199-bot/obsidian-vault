@@ -140,6 +140,8 @@ dokumentart: kanon
 | Seraphina Hudson ↔ Simon Bartel | Bekannte aus der Gemeinde und von der Rennstrecke (Kirchacker) |
 | Seraphina Hudson ↔ Mildred Redfern | mietet in ihrer Scheune den Platz mit Wallbox für den Peugeot (Klosterbrunn) |
 | Seraphina Hudson → Tjark Eriksson | holt sich freitags oder samstags eine Forelle in seiner Räucherei (Fischerwiek) |
+| Seraphina Hudson ↔ Fiora Lozano | treffen sich immer wieder zufällig in der Säumerstube (Neelville) |
+| Clémence Fournier ↔ Fiora Lozano | macht in ihrem Atelier die Fotografien, die Lozano veröffentlicht (Neelville) |
 
 ### Ambulante Pflege
 

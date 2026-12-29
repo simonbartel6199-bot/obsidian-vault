@@ -26,9 +26,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mittelgroß und aufrecht, breite Hüften, ovales Gesicht mit grünen Augen und goldbraunen Sommersprossen, dunkelblondes, leicht gewelltes Haar meist im lockeren Dutt, eine Kamera um den Hals
 - Fotografin mit Atelier in der Altstadt, ledig, wohnt in der Altstadt
 - Dokumentiert Übungen für die Chronik — und steht dabei ständig im Weg
+- In ihrem Atelier entstehen auch die Fotografien von [[Vollprofil_Fiora_Lozano II|Fiora Lozano]], für ein einziges Bild nehmen sich die beiden einen ganzen Nachmittag
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]]
+- [[Neustadt II|Neustadt]] · [[Freiwillige Feuerwehr der Stadt II|Freiwillige Feuerwehr der Stadt]] · [[Fiora Lozano II|Fiora Lozano]]
 
 ## Fundstellen
 - [[Organisationsband_Feuerwehr II#Hauptwache · harter Kern|Organisationsband_Feuerwehr › Hauptwache · harter Kern]]

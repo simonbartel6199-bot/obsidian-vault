@@ -1134,6 +1134,21 @@
   "art": "prosa"
  },
  {
+  "name": "Fiora Lozano",
+  "alter": 25,
+  "rolle": "Rennfahrerin",
+  "text": "kam im Herbst 2026 von außerhalb, fährt die Corvette von FBM Racing und den Werkswagen von Ford und wohnt in der Turoldgasse 9 zur Miete, mit zwei Katzen vom Hof Ek und einem Shelby im Stadel; alles Weitere im [[Vollprofil_Fiora_Lozano|Vollprofil]].",
+  "band": "Buch_der_Menschen_Doerfer",
+  "abschnitt": "Gassen",
+  "kopf": [
+   "Buch der Menschen der Dörfer",
+   "Neelville",
+   "Gassen"
+  ],
+  "zeile": 221,
+  "art": "prosa"
+ },
+ {
   "name": "Brice Fleury",
   "alter": 55,
   "rolle": "Vorsitzender des SV Neelville",
@@ -1146,7 +1161,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 227,
+  "zeile": 229,
   "art": "prosa"
  },
  {
@@ -1162,7 +1177,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 229,
+  "zeile": 231,
   "art": "prosa"
  },
  {
@@ -1178,7 +1193,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 231,
+  "zeile": 233,
   "art": "prosa"
  },
  {
@@ -1194,7 +1209,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 233,
+  "zeile": 235,
   "art": "prosa"
  },
  {
@@ -1210,7 +1225,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 235,
+  "zeile": 237,
   "art": "prosa"
  },
  {
@@ -1226,7 +1241,7 @@
    "Gassen",
    "Leise Verbindungen"
   ],
-  "zeile": 237,
+  "zeile": 239,
   "art": "prosa"
  },
  {
@@ -1241,7 +1256,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 244,
+  "zeile": 246,
   "art": "prosa"
  },
  {
@@ -1256,7 +1271,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 246,
+  "zeile": 248,
   "art": "prosa"
  },
  {
@@ -1271,7 +1286,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 248,
+  "zeile": 250,
   "art": "prosa"
  },
  {
@@ -1286,7 +1301,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 250,
+  "zeile": 252,
   "art": "prosa"
  },
  {
@@ -1301,7 +1316,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 252,
+  "zeile": 254,
   "art": "prosa"
  },
  {
@@ -1316,7 +1331,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 254,
+  "zeile": 256,
   "art": "prosa"
  },
  {
@@ -1331,7 +1346,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 256,
+  "zeile": 258,
   "art": "prosa"
  },
  {
@@ -1346,7 +1361,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 258,
+  "zeile": 260,
   "art": "prosa"
  },
  {
@@ -1361,7 +1376,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 260,
+  "zeile": 262,
   "art": "prosa"
  },
  {
@@ -1376,7 +1391,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 262,
+  "zeile": 264,
   "art": "prosa"
  },
  {
@@ -1391,7 +1406,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 264,
+  "zeile": 266,
   "art": "prosa"
  },
  {
@@ -1406,7 +1421,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 266,
+  "zeile": 268,
   "art": "prosa"
  },
  {
@@ -1421,7 +1436,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 268,
+  "zeile": 270,
   "art": "prosa"
  },
  {
@@ -1436,7 +1451,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 270,
+  "zeile": 272,
   "art": "prosa"
  },
  {
@@ -1451,7 +1466,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 272,
+  "zeile": 274,
   "art": "prosa"
  },
  {
@@ -1466,7 +1481,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 274,
+  "zeile": 276,
   "art": "prosa"
  },
  {
@@ -1481,7 +1496,7 @@
    "Neelville",
    "Höfe"
   ],
-  "zeile": 276,
+  "zeile": 278,
   "art": "prosa"
  },
  {
@@ -1496,7 +1511,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 297,
+  "zeile": 299,
   "art": "prosa"
  },
  {
@@ -1511,7 +1526,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 299,
+  "zeile": 301,
   "art": "prosa"
  },
  {
@@ -1526,7 +1541,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 301,
+  "zeile": 303,
   "art": "prosa"
  },
  {
@@ -1541,7 +1556,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 303,
+  "zeile": 305,
   "art": "prosa"
  },
  {
@@ -1556,7 +1571,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 305,
+  "zeile": 307,
   "art": "prosa"
  },
  {
@@ -1571,7 +1586,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 307,
+  "zeile": 309,
   "art": "prosa"
  },
  {
@@ -1586,7 +1601,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 309,
+  "zeile": 311,
   "art": "prosa"
  },
  {
@@ -1601,7 +1616,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 311,
+  "zeile": 313,
   "art": "prosa"
  },
  {
@@ -1616,7 +1631,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 313,
+  "zeile": 315,
   "art": "prosa"
  },
  {
@@ -1631,7 +1646,7 @@
    "Candlewick",
    "Main Street"
   ],
-  "zeile": 315,
+  "zeile": 317,
   "art": "prosa"
  },
  {
@@ -1647,7 +1662,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 323,
+  "zeile": 325,
   "art": "prosa"
  },
  {
@@ -1663,7 +1678,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 325,
+  "zeile": 327,
   "art": "prosa"
  },
  {
@@ -1679,7 +1694,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 328,
+  "zeile": 330,
   "art": "prosa"
  },
  {
@@ -1695,7 +1710,7 @@
    "Main Street",
    "Leise Verbindungen"
   ],
-  "zeile": 330,
+  "zeile": 332,
   "art": "prosa"
  },
  {
@@ -1710,7 +1725,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 336,
+  "zeile": 338,
   "art": "prosa"
  },
  {
@@ -1725,7 +1740,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 338,
+  "zeile": 340,
   "art": "prosa"
  },
  {
@@ -1740,7 +1755,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 340,
+  "zeile": 342,
   "art": "prosa"
  },
  {
@@ -1755,7 +1770,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 342,
+  "zeile": 344,
   "art": "prosa"
  },
  {
@@ -1770,7 +1785,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 344,
+  "zeile": 346,
   "art": "prosa"
  },
  {
@@ -1785,7 +1800,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 346,
+  "zeile": 348,
   "art": "prosa"
  },
  {
@@ -1800,7 +1815,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 348,
+  "zeile": 350,
   "art": "prosa"
  },
  {
@@ -1815,7 +1830,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 350,
+  "zeile": 352,
   "art": "prosa"
  },
  {
@@ -1830,7 +1845,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 352,
+  "zeile": 354,
   "art": "prosa"
  },
  {
@@ -1845,7 +1860,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 354,
+  "zeile": 356,
   "art": "prosa"
  },
  {
@@ -1860,7 +1875,7 @@
    "Candlewick",
    "Hang"
   ],
-  "zeile": 356,
+  "zeile": 358,
   "art": "prosa"
  },
  {
@@ -1876,7 +1891,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 364,
+  "zeile": 366,
   "art": "prosa"
  },
  {
@@ -1892,7 +1907,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 366,
+  "zeile": 368,
   "art": "prosa"
  },
  {
@@ -1908,7 +1923,7 @@
    "Hang",
    "Leise Verbindungen"
   ],
-  "zeile": 369,
+  "zeile": 371,
   "art": "prosa"
  },
  {
@@ -1923,7 +1938,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 375,
+  "zeile": 377,
   "art": "prosa"
  },
  {
@@ -1938,7 +1953,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 377,
+  "zeile": 379,
   "art": "prosa"
  },
  {
@@ -1953,7 +1968,7 @@
    "Candlewick",
    "Bergwerk"
   ],
-  "zeile": 379,
+  "zeile": 381,
   "art": "prosa"
  },
  {
@@ -1967,7 +1982,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 393,
+  "zeile": 395,
   "art": "prosa"
  },
  {
@@ -1981,7 +1996,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 395,
+  "zeile": 397,
   "art": "prosa"
  },
  {
@@ -1995,7 +2010,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 397,
+  "zeile": 399,
   "art": "prosa"
  },
  {
@@ -2009,7 +2024,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 399,
+  "zeile": 401,
   "art": "prosa"
  },
  {
@@ -2023,7 +2038,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 401,
+  "zeile": 403,
   "art": "prosa"
  },
  {
@@ -2037,7 +2052,7 @@
    "Buch der Menschen der Dörfer",
    "Motorsport"
   ],
-  "zeile": 403,
+  "zeile": 405,
   "art": "prosa"
  },
  {
@@ -19105,6 +19120,20 @@
   "art": "zelle"
  },
  {
+  "name": "Fiora Lozano",
+  "alter": 25,
+  "rolle": "Gassen",
+  "text": "",
+  "band": "Ortsband_Neelville",
+  "abschnitt": "7 · Menschen",
+  "kopf": [
+   "Ortsband Neelville",
+   "7 · Menschen"
+  ],
+  "zeile": 298,
+  "art": "zelle"
+ },
+ {
   "name": "Tjorben Wiese",
   "alter": 10,
   "rolle": "Gassen",
@@ -19115,7 +19144,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 298,
+  "zeile": 299,
   "art": "zelle"
  },
  {
@@ -19129,7 +19158,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 299,
+  "zeile": 300,
   "art": "zelle"
  },
  {
@@ -19143,7 +19172,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 300,
+  "zeile": 301,
   "art": "zelle"
  },
  {
@@ -19157,7 +19186,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 301,
+  "zeile": 302,
   "art": "zelle"
  },
  {
@@ -19171,7 +19200,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 302,
+  "zeile": 303,
   "art": "zelle"
  },
  {
@@ -19185,7 +19214,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 303,
+  "zeile": 304,
   "art": "zelle"
  },
  {
@@ -19199,7 +19228,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 304,
+  "zeile": 305,
   "art": "zelle"
  },
  {
@@ -19213,7 +19242,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 305,
+  "zeile": 306,
   "art": "zelle"
  },
  {
@@ -19227,7 +19256,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 306,
+  "zeile": 307,
   "art": "zelle"
  },
  {
@@ -19241,7 +19270,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 307,
+  "zeile": 308,
   "art": "zelle"
  },
  {
@@ -19255,7 +19284,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 308,
+  "zeile": 309,
   "art": "zelle"
  },
  {
@@ -19269,7 +19298,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 309,
+  "zeile": 310,
   "art": "zelle"
  },
  {
@@ -19283,7 +19312,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 310,
+  "zeile": 311,
   "art": "zelle"
  },
  {
@@ -19297,7 +19326,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 311,
+  "zeile": 312,
   "art": "zelle"
  },
  {
@@ -19311,7 +19340,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 312,
+  "zeile": 313,
   "art": "zelle"
  },
  {
@@ -19325,7 +19354,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 313,
+  "zeile": 314,
   "art": "zelle"
  },
  {
@@ -19339,7 +19368,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 314,
+  "zeile": 315,
   "art": "zelle"
  },
  {
@@ -19353,7 +19382,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 315,
+  "zeile": 316,
   "art": "zelle"
  },
  {
@@ -19367,7 +19396,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 316,
+  "zeile": 317,
   "art": "zelle"
  },
  {
@@ -19381,7 +19410,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 317,
+  "zeile": 318,
   "art": "zelle"
  },
  {
@@ -19395,7 +19424,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 318,
+  "zeile": 319,
   "art": "zelle"
  },
  {
@@ -19409,7 +19438,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 319,
+  "zeile": 320,
   "art": "zelle"
  },
  {
@@ -19423,7 +19452,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 320,
+  "zeile": 321,
   "art": "zelle"
  },
  {
@@ -19437,7 +19466,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 321,
+  "zeile": 322,
   "art": "zelle"
  },
  {
@@ -19451,7 +19480,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 322,
+  "zeile": 323,
   "art": "zelle"
  },
  {
@@ -19465,7 +19494,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 323,
+  "zeile": 324,
   "art": "zelle"
  },
  {
@@ -19479,7 +19508,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 324,
+  "zeile": 325,
   "art": "zelle"
  },
  {
@@ -19493,7 +19522,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 325,
+  "zeile": 326,
   "art": "zelle"
  },
  {
@@ -19507,7 +19536,7 @@
    "Ortsband Neelville",
    "7 · Menschen"
   ],
-  "zeile": 326,
+  "zeile": 327,
   "art": "zelle"
  },
  {
@@ -20099,7 +20128,7 @@
   "name": "Clémence Fournier",
   "alter": 28,
   "rolle": ". Seit 2022 dabei, 4 Jahre, mit 24 — kam zum Fotografieren und blieb, AL·EX 019; Oberfeuerwehrfrau, Truppmann 2, Drohnenpilotin.",
-  "text": "Mittelgroß und aufrecht, breite Hüften, ovales Gesicht mit grünen Augen und goldbraunen Sommersprossen, dunkelblondes, leicht gewelltes Haar meist im lockeren Dutt, eine Kamera um den Hals. Fotografin mit Atelier in der Altstadt, ledig, wohnt in der Altstadt. Dokumentiert Übungen für die Chronik — und steht dabei ständig im Weg.",
+  "text": "Mittelgroß und aufrecht, breite Hüften, ovales Gesicht mit grünen Augen und goldbraunen Sommersprossen, dunkelblondes, leicht gewelltes Haar meist im lockeren Dutt, eine Kamera um den Hals. Fotografin mit Atelier in der Altstadt, ledig, wohnt in der Altstadt. Dokumentiert Übungen für die Chronik — und steht dabei ständig im Weg. In ihrem Atelier entstehen auch die Fotografien von [[Vollprofil_Fiora_Lozano|Fiora Lozano]], für ein einziges Bild nehmen sich die beiden einen ganzen Nachmittag.",
   "band": "Personenband_Feuerwehr",
   "abschnitt": "Weitere im harten Kern",
   "kopf": [
@@ -33049,7 +33078,7 @@
   "name": "Fiora Lozano",
   "alter": 25,
   "rolle": "Fahrerin, Startnummer 87",
-  "text": "Sie kommt von außerhalb und fährt die weiße Valvoline-Corvette. In der WEC sitzt sie außerdem im Werkswagen von Ford, und liegen beide Rennen auf einem Wochenende, geht die WEC vor. Dann fährt Teamchefin Siwan Le Corre die 87. Am Funk ist sie frech, solange alles gut läuft. Wird sie höflich, rennt die Box.",
+  "text": "Sie kommt von außerhalb und fährt die weiße Valvoline-Corvette. In der WEC sitzt sie außerdem im Werkswagen von Ford, und liegen beide Rennen auf einem Wochenende, geht die WEC vor. Dann fährt Teamchefin Siwan Le Corre die 87. Am Funk ist sie frech, solange alles gut läuft. Wird sie höflich, rennt die Box. Alles Weitere steht im [[Vollprofil_Fiora_Lozano|Vollprofil]].",
   "band": "Vereinsbuch_Motorsport",
   "abschnitt": "6.2 · FBM Racing, Firbrook",
   "kopf": [
@@ -39353,6 +39382,20 @@
   ],
   "zeile": 640,
   "art": "zelle"
+ },
+ {
+  "name": "Seraphina Hudson",
+  "alter": 30,
+  "rolle": "",
+  "text": "([[Vollprofil_Seraphina_Hudson|Vollprofil]]) trifft sie regelmäßig, und immer zufällig, in der [[Viertelband_Neustadt#Salzstraße|Säumerstube]]. Fiora redet, Seraphina hört mit ernstem Gesicht zu und sagt dann einen Satz, über den Fiora noch in der Regionalbahn lacht. Dass die eine Rennen fährt und die andere am Ring im Medical Car sitzt, kam erst beim dritten Mal heraus. Sie haben darauf angestoßen, sich dort nie beruflich zu begegnen. Verabredet waren sie noch kein einziges Mal, und keine schlägt es vor. Es läuft ja.",
+  "band": "Vollprofil_Fiora_Lozano",
+  "abschnitt": "VII · Freunde",
+  "kopf": [
+   "Vollprofil Fiora Lozano",
+   "VII · Freunde"
+  ],
+  "zeile": 161,
+  "art": "prosa"
  },
  {
   "name": "Fanny Bouquet",

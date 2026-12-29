@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Anger (GF DV-05)
 
 ## Verbunden mit
-- [[Neelville II|Neelville]] · [[Florent Masson II|Florent Masson]] · [[Marit Ek II|Marit Ek]] · [[Maxime Thibodeau II|Maxime Thibodeau]] · [[Nolwenn Brun II|Nolwenn Brun]] · [[Ylva Rousseau II|Ylva Rousseau]] · [[Émile Fournier II|Émile Fournier]] · [[Glenhaven II|Glenhaven]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
+- [[Neelville II|Neelville]] · [[Fiora Lozano II|Fiora Lozano]] · [[Florent Masson II|Florent Masson]] · [[Marit Ek II|Marit Ek]] · [[Maxime Thibodeau II|Maxime Thibodeau]] · [[Nolwenn Brun II|Nolwenn Brun]] · [[Ylva Rousseau II|Ylva Rousseau]] · [[Émile Fournier II|Émile Fournier]] · [[Glenhaven II|Glenhaven]] · [[Burgfest in Caisteal Nèill II|Burgfest in Caisteal Nèill]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Doerfer II#Anger|Buch_der_Menschen_Doerfer › Anger]]

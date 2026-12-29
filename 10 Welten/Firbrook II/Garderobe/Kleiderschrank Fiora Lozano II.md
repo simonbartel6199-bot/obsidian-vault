@@ -8,7 +8,7 @@ dokumentart: kanon
 ---
 # Kleiderschrank Fiora Lozano
 
-**Figur:** Fiora Lozano (F2-P-01655)
+**Figur:** Fiora Lozano (F2-P-01655) · [[Vollprofil_Fiora_Lozano II|Vollprofil]]
 
 **Stilbeschreibung & Farbpalette**
 
@@ -189,21 +189,21 @@ Senkrechte Ranke aus drei Lilienblüten und einer Rose mit Blättern und kleinen
 Senkrechte Reihe einzelner Symbole, von oben nach unten: Punkte, ornamentales Pflanzenmotiv mit länglicher Spitze und rundlichen Elementen, Sonne mit Strahlen, Waage-Symbol, mehrstrahliger, länglicher Stern und ornamentale Hand mit nach oben gerichteten Fingern, dazwischen kleine Punkte. Fineline, überwiegend schwarz, von der rechten seitlichen Hüfte über den äußeren rechten Oberschenkel.
 
 **7 · c · SCHRIFTZUG OBERSCHENKEL**  
-Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, schwarz, quer bis leicht diagonal und leicht geschwungen über die Vorderseite des linken Oberschenkels, Wortlaut *(offen)*.
+„Loose is fast“ in feiner, verbundener Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, schwarz, quer bis leicht diagonal und leicht geschwungen über die Vorderseite des linken Oberschenkels.
 
 **7 · d · SCHRIFTZUG KNIE**  
-Kleiner Schriftzug, blass, unmittelbar oberhalb des rechten Knies, Wortlaut *(offen)*.
+„don't lift“, kleiner Schriftzug, blass, unmittelbar oberhalb des rechten Knies.
 
-**7 · e · LINIENMOTIV KNÖCHEL**  
-Kleines Linienmotiv, dunkel, seitlich am linken Unterschenkel nahe dem Knöchel, Motiv *(offen)*.
+**7 · e · WASSERTURM**  
+Der Wasserturm ihrer Heimatstadt als kleines Linienmotiv, dunkel, seitlich am linken Unterschenkel nahe dem Knöchel.
 
 | Stelle | Tattoo |
 |---|---|
 | Linker Unterarm innen | Rose und Lilien |
 | Rechte seitliche Hüfte und rechter äußerer Oberschenkel | Symbolreihe |
-| Linker Oberschenkel vorn | Schriftzug Oberschenkel |
-| Oberhalb des rechten Knies | Schriftzug Knie |
-| Links seitlich nahe dem Knöchel | Linienmotiv Knöchel |
+| Linker Oberschenkel vorn | Schriftzug „Loose is fast“ |
+| Oberhalb des rechten Knies | Schriftzug „don't lift“ |
+| Links seitlich nahe dem Knöchel | Wasserturm |
 
 ---
 

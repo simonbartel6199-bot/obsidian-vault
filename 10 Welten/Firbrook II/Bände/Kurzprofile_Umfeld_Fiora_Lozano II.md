@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** die Kurzprofile der Familie und des Freundeskreises von Fiora Lozano: ihre Mutter Gianna Lozano, ihre Schwester Harper Lozano und ihre Freundin Tabea Cordier.
 
-**Es regelt nicht:** Fiora Lozano selbst, die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Rennserien und Teams ([[Starterfelder II|Starterfelder]], [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]).
+**Es regelt nicht:** Fiora Lozano selbst ([[Vollprofil_Fiora_Lozano II|Vollprofil]]), die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]) und die Rennserien und Teams ([[Starterfelder II|Starterfelder]], [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(Entwurf)* für noch nicht Bestätigtes, *(offen)* für Ungeklärtes.
 

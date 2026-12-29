@@ -218,9 +218,11 @@ Vidal kauft den Käse bei den Eks, Fournier bedient bei ihr. Janisch spielt in d
 
 **Véronique Thibodeau (54), Kriminalhauptkommissarin** — bei der Kriminalpolizei für Eigentumsdelikte zuständig, pendelt jeden Morgen in die Stadt. Ruhig, genau und nicht leicht zu beeindrucken; verheiratet mit Christophe Thibodeau, Mutter von Élodie und Maxime.
 
+**Fiora Lozano (25), Rennfahrerin** — kam im Herbst 2026 von außerhalb, fährt die Corvette von FBM Racing und den Werkswagen von Ford und wohnt in der Turoldgasse 9 zur Miete, mit zwei Katzen vom Hof Ek und einem Shelby im Stadel; alles Weitere im [[Vollprofil_Fiora_Lozano II|Vollprofil]].
+
 #### Leise Verbindungen
 
-Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen schmiedet die Gitter davor, Johannsen baut die Bänke am Anger bei Leif Ohrt. Martens hilft bei den Eks, Le Floch verkauft dort ihren Honig. Leroux plante die Ladesäulen bei Ben Zin. Lefebvre strickt die Socken, die Tjorben Wiese zur Übung trägt.
+Tator leitet die Kapelle, in der Brion spielt. Dupuis malt die Häuser, Hansen schmiedet die Gitter davor, Johannsen baut die Bänke am Anger bei Leif Ohrt. Martens hilft bei den Eks, Le Floch verkauft dort ihren Honig. Leroux plante die Ladesäulen bei Ben Zin. Lefebvre strickt die Socken, die Tjorben Wiese zur Übung trägt, und füttert die Katzen von Fiora Lozano, wenn diese auf Reisen ist.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neelville, Abschnitt 2.2.*
 
@@ -283,7 +285,7 @@ Marit, Ole und Gunnar Ek sind drei Generationen auf einem Hof, Perrin macht dort
 
 ---
 
-**Verteilung Neelville.** Zwölf Benannte am Anger, achtzehn in den Gassen, siebzehn an den Höfen: 47; 21 Frauen und 26 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Christophe, Véronique und Maxime Thibodeau, Eltern und Bruder von Élodie Thibodeau; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
+**Verteilung Neelville.** Zwölf Benannte am Anger, neunzehn in den Gassen mit Fiora Lozano, siebzehn an den Höfen: 48; 22 Frauen und 26 Männer. Alter von 6 bis 84, Median 45. **Scherznamen** je einer in jedem Teilgebiet: Gregor Janisch, Dirk Tator, Ben Zin. **Verwandtschaft:** Marit, Ole und Gunnar Ek; Florent und Henri Masson; Armand, Estelle und Margot Roche; Torin, Aideen und Elouan Lambert; Ragnhild, Ivar und Nolwenn Brun; Christophe, Véronique und Maxime Thibodeau, Eltern und Bruder von Élodie Thibodeau; Tjorben Wiese ist Sohn von Freya Wiese (Ortsband Neelville 5); Amaury Fitz-Néel ist Nachfahre des Hauses Néel und Isabeau Fitz-Néels (Geschichtsbuch 14).
 
 
 ## Candlewick

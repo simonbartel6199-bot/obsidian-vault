@@ -21,6 +21,7 @@ dokumentart: kanon
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | *(offen)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | *(offen)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | *(offen)* | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
+| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | *(offen)* | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
 
 ## 2 · Notation
 
@@ -41,8 +42,10 @@ dokumentart: kanon
 | Simon ↔ Seraphina | Bekannte aus der weißen Kirche und von der Rennstrecke; sie reden über das Wetter, die Strecke und die Predigt, und keiner ist sicher, wann der andere scherzt | Seraphina kennt alle Bands auf seinen Shirts und hat es nie gesagt. Dass beide dieselbe Musik hören und bei denselben Konzerten im Lager 9 stehen, weiß keiner von beiden |
 | Simon ↔ Levi | Freunde aus dem Lager 9 seit dem Herbst 2024, erkannt am gleichen Shirt; proben im Anbau Pop, Weihnachtsmusik und Deathcore und wollen eine Band gründen | Simon weiß, wie ruhig Levi wird, sobald er spielt; Levi merkt meistens nicht, wann Simon scherzt |
 | Josefine ↔ Levi | grüßen sich seit Monaten im Lager 9, wenn Simon dabei ist | Levi hat bei der Lautstärke ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen |
+| Simon ↔ Fiora | Bekannte vom Ring; Wortgefechte über die Boxenmauer, seit sie in der Box von Firglen Racing die Daten mitlas | Sein schriftlicher Einspruch klebt an ihrem Kühlschrank; ob er das weiß, ist *(offen)* |
+| Seraphina ↔ Fiora | treffen sich regelmäßig und immer zufällig in der Säumerstube; Fiora redet, Seraphina sagt einen Satz | Dass die eine Rennen fährt und die andere im Medical Car sitzt, wissen sie seit dem dritten Mal. Keine schlägt vor, sich zu verabreden |
 
-Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Die übrigen *(offen)*.
+Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Fiora kennt weder Josefine noch Levi. Die übrigen *(offen)*.
 
 ## 5 · Konstellationen
 
@@ -96,6 +99,14 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 - **Kommentarlos zurück.** Simon schreibt die verdrehten Sprichwörter aus Levis Videos heraus und schickt sie ihm ohne ein Wort. Levi bedankt sich.
 - **Welches Lied.** Cedrik Laflamme pfeift auf der Tour, und Levi muss raten, was es ist. Er liegt fast immer richtig und freut sich jedes Mal.
+
+### Fiora und ihr Umfeld
+
+- **Fünf Sekunden.** Fiora verteilt Zeitstrafen an jeden, für Zuspätkommen, für das letzte Stück Kuchen und an die Katzen. Einspruch ist möglich, stattgegeben hat sie noch keinem.
+- **Der Reifenzettel.** Simon legte seinen Einspruch schriftlich ein. Er ist abgelehnt und klebt an ihrem Kühlschrank.
+- **Ein Zug am Tag.** Fiora und Harper spielen auf dem Handy immer eine Partie, ohne ein Wort dazu. Fiora liegt zurück.
+- **Drittelpause.** Ist Fiora beim Eishockey, ruft sie Spencer an. Er hat das Spiel nicht gesehen und kommentiert es trotzdem.
+- **War in Ordnung.** Das höchste Lob, das bei den Schwestern Lozano zu haben ist.
 
 ## 9 · Wo und wie man sich austauscht
 

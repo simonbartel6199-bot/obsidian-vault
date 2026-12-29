@@ -145,6 +145,7 @@ dokumentart: kanon
 | Simon Bartel ↔ Josefine Moulin | beste Freunde seit der Realschule (Unterstadt) |
 | Simon Bartel ↔ Seraphina Hudson | Bekannte aus der Gemeinde und von der Rennstrecke; reden über das Wetter, die Strecke und die Predigt (Neustadt) |
 | Simon Bartel ↔ Levi Keogh | Freunde aus dem Lager 9; proben im Anbau bei Simon und wollen eine Band gründen (Fischerwiek) |
+| Simon Bartel ↔ Fiora Lozano | Bekannte vom Ring; Wortgefechte über die Boxenmauer, sein schriftlicher Einspruch klebt an ihrem Kühlschrank (Neelville) |
 
 ### Bei den Stadtwerken
 

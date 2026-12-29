@@ -121,3 +121,32 @@ dokumentart: kanon
 | Levi → Ieuan von Eporedor (30) | macht ihm im Imbiss etwas ohne Fleisch warm, und wenn Levi fertig erzählt hat, noch einmal |
 | Levi → Bjorn Seifert (49), Ciara Ramos (43) | samstags am Wertstoffhof, auf der Bank und mit den geretteten Stühlen |
 | Levi → die Dame im Morgenmantel, die Dame in Dessous | zwei Frauen an der Tour durch die Altstadt; er versteht beide nicht |
+
+---
+
+## 6 · Fiora Lozano
+
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Fiora ↔ Harper Lozano (22) | ihre jüngere Schwester und beste Freundin, lebt außerhalb des Tals; lernt Fluglotsin und gewinnt jedes Spiel gegen sie |
+| Fiora ↔ Gianna Lozano (47) | ihre Mutter, lebt außerhalb des Tals; fuhr zwanzig Jahre in der NASCAR und war mit Platz achtzehn glücklich |
+| Fiora ↔ Spencer Lozano (51) | ihr Vater, lebt außerhalb des Tals; kommentiert Sport im Fernsehen und zu Hause alles andere |
+| **Frühere Beziehung** | |
+| Fiora ↔ der Mann mit der Autowäsche | drei Jahre ein Paar, ohne Streit auseinandergegangen; wäscht ihr zu Hause das Auto, und sie zahlt den vollen Preis |
+| **Jetzt** | |
+| Fiora ↔ das „freie Training“ | ab und zu und ohne Verpflichtung; wer es ist, weiß nur Harper, und Tabea hat es erraten |
+| **Freunde** | |
+| Fiora ↔ Tabea Cordier (29) | Mechanikerin am Ford #48, lebt außerhalb des Tals; sagt ihr, wenn eine Runde schlecht war, bevor es die Daten tun |
+| **Arbeit und Ehrenamt** | |
+| Fiora ↔ Clayton Leblanc (38) | ihr Renningenieur in der Corvette; weiß als Einziger, dass ihr vor dem Start die Hände zittern, und hält ihr die Handschuhe hin |
+| Fiora ↔ Siwan Le Corre (34) | ihre Teamchefin; steigt selbst in die 87, wenn Fiora in der WEC fährt |
+| Fiora ↔ Sadie Redmond (24) | fährt bei FBM Racing die zweite Corvette, die ebenfalls eine 48 trägt |
+| **Bekanntschaften** | |
+| Fiora ↔ Marthe Lefebvre (84) | füttert Bonnie und Clyde und meint es gut mit den Portionen; Fioras Notfallkontakt |
+| Fiora ↔ Clémence Fournier (28) | macht die Fotografien, auf die Fiora am stolzesten ist |
+| **Am Weg** | |
+| Fiora → Marit Ek (48) | von ihrem Hof kommen die Katzen, und an der Ecke dahinter schneidet Fiora beim Laufen die Kurve |
+| Fiora → Enrico Marchetti (52) | stellt ihr in der Trattoria das Chiliöl hin, bevor sie sitzt |
+| Fiora → Mireille Vidal | sonntags Käsekuchen, zwei Stücke |
+| Fiora → Florent Masson (41) | Fleisch für den Schmortopf, selten und nur mit Auskunft über das Rind |

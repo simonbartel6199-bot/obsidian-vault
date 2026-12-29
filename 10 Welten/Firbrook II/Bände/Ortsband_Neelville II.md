@@ -295,6 +295,7 @@ Die Menschen von Neelville stehen im **Buch der Menschen der Dörfer**, Abschnit
 | Gassen | Matthieu Leroux (33), Ingenieur bei den Stadtwerken |
 | Gassen | Annaig Le Floch (51), Imkerin |
 | Gassen | Marthe Lefebvre (84), die Älteste im Dorf |
+| Gassen | Fiora Lozano (25), Rennfahrerin |
 | Gassen | Tjorben Wiese (10), Schüler |
 | Gassen | Clémence Brion (28), Lehrerin am MacCorquodale-Gymnasium |
 | Gassen | Benoît Lévesque (54), Leiter der Diakoniestation im Tal |

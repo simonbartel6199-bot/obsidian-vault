@@ -9,3 +9,4 @@ dokumentart: abgeleitet
 - [[Vollprofil_Josefine_Moulin II|Josefine Moulin]]
 - [[Vollprofil_Seraphina_Hudson II|Seraphina Hudson]]
 - [[Vollprofil_Levi_Keogh II|Levi Keogh]]
+- [[Vollprofil_Fiora_Lozano II|Fiora Lozano]]

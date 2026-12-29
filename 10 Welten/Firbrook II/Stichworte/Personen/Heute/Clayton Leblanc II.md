@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Er will den Flugschein machen
 
 ## Verbunden mit
-- 
+- [[Fiora Lozano II|Fiora Lozano]]
 
 ## Fundstellen
 - [[Vereinsbuch_Motorsport II#6.2 · FBM Racing, Firbrook|Vereinsbuch_Motorsport › 6.2 · FBM Racing, Firbrook]]

@@ -131,6 +131,7 @@ Vorbilder ohne Zuordnung. Sie wandern in die Abschnitte 1 bis 8, sobald feststeh
 | Musik der Freien evangelischen Gemeinde (Themenband Kirchen und Glaube, Kapitel 9) | Elevation Worship, Hillsong, Bethel Music und andere Worship-Künstler und -Bands (vom Auftraggeber genannt) | moderne Worshipmusik mit Band statt Chor und Orgel | Namen der Bands und Lieder im Kanon | Auftraggeber |
 | Startnummern 48 und 24 der beiden Ford GT41 in der WEC (Starterfelder, Kapitel 7) | Jimmie Johnson (#48) und Jeff Gordon (#24), Fahrer der NASCAR (vom Auftraggeber genannt) | die beiden Startnummern | Namen, Lebensläufe, Farben | Auftraggeber |
 | Fahrstil von Fiora Lozano, Corvette #87 (Vereinsbuch Motorsport, 6.2) | Max Verstappen und Ayrton Senna (vom Auftraggeber genannt) | scharf einlenkende Vorderachse mit losem Heck, Gas in kurzen Stößen, Härte im Zweikampf, Stärke im Qualifying und im Regen | Namen, Lebensläufe | Auftraggeber |
+| Satz von Fiora Lozano über den Geruch von verbranntem Gummi am Morgen (Vollprofil Fiora Lozano, XV) | Apocalypse Now (vom Auftraggeber genannt) | Bau des Satzes | Figur, Lage und Wortlaut des Films | Auftraggeber |
 
 ## 8 · Feste, Märkte und Bräuche
 

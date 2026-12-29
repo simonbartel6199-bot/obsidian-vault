@@ -21,7 +21,7 @@ dokumentart: register
 
 **Arten:** *formelbasiert* (der Normalfall, „jeden Dienstag“) · *fest* (immer gleiches Datum) · *beweglich* (Kirchenjahr) · *lose* (bewusst ohne festen Tag).
 
-**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Levi Keogh · 5 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
+**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Levi Keogh · 5 Fiora Lozano · 6 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
 
 ---
 
@@ -123,7 +123,79 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ---
 
-## 5 · Geburtstage
+## 5 · Fiora Lozano
+
+### Laufende Termine
+
+**Dienstag 10 Uhr — Datenbesprechung** · Halle Am Sägewerk 13 · FBM Racing · *formelbasiert* · mit Clayton Leblanc, wenn sie im Tal ist · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+### Jahreslauf
+
+#### WEC 2027 im Ford #48
+
+**18. bis 29. März 2027 — WEC, Katar: Prolog am 21. und 22., 1812 Kilometer am 27.** · Katar · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**8. bis 12. April 2027 — WEC, 6 Stunden von Imola, Rennen am 11.** · Imola · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**22. bis 26. April 2027 — WEC, 6 Stunden von Silverstone, Rennen am 25.** · Silverstone · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**13. bis 17. Mai 2027 — WEC, 6 Stunden von Spa-Francorchamps, Rennen am 15.** · Spa-Francorchamps · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**3. bis 14. Juni 2027 — WEC, 24 Stunden von Le Mans, Rennen am 12. und 13.** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**8. bis 12. Juli 2027 — WEC, 6 Stunden von São Paulo, Rennen am 11.** · São Paulo · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**22. bis 24. Juli 2027 — WEC, 8 Stunden am Glenhaven Ring, Rennen am Samstag von 16 bis 24 Uhr** · Glenhaven Ring · Ford Racing · *fest* · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
+
+**9. bis 13. September 2027 — WEC, Lone Star Le Mans, Rennen am 12.** · Austin · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**23. bis 27. September 2027 — WEC, 6 Stunden von Fuji, Rennen am 26.** · Fuji · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**4. bis 8. November 2027 — WEC, 8 Stunden von Bahrain, Rennen am 6.** · Bahrain · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+#### Die Woche von Le Mans
+
+**Freitag, 4. Juni 2027, 10 bis 19 Uhr — Technische Abnahme in Le Mans, erster Tag** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Samstag, 5. Juni 2027, 10 bis 15 Uhr — Technische Abnahme in Le Mans, zweiter Tag** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Sonntag, 6. Juni 2027, 10 bis 13 Uhr — Testtag in Le Mans, erste Sitzung mit zehn Pflichtrunden für Neulinge** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Sonntag, 6. Juni 2027, 15:30 bis 18:30 Uhr — Testtag in Le Mans, zweite Sitzung** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Dienstag, 8. Juni 2027, 11 Uhr — Foto aller Fahrer in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Dienstag, 8. Juni 2027, 15:30 bis 17:30 Uhr — Autogrammstunde in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Mittwoch, 9. Juni 2027, 14 bis 17 Uhr — Erstes Freies Training in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Mittwoch, 9. Juni 2027, 19 bis 20 Uhr — Qualifying in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Mittwoch, 9. Juni 2027, 22 bis 24 Uhr — Nachttraining in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Donnerstag, 10. Juni 2027, 14:30 bis 17:30 Uhr — Zweites Freies Training in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Donnerstag, 10. Juni 2027, 20:45 bis 21:35 Uhr — Hyperpole der Hypercars in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Donnerstag, 10. Juni 2027, 23 bis 24 Uhr — Letztes Training in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Freitag, 11. Juni 2027, 16 bis 19 Uhr — Fahrerparade in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Samstag, 12. Juni 2027, 12 Uhr — Warm-up in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Samstag, 12. Juni 2027, 16 Uhr — Start in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+**Sonntag, 13. Juni 2027, 16 Uhr — Zieldurchfahrt in Le Mans** · Le Mans · Ford Racing · *fest* · [[Vollprofil_Fiora_Lozano II#XIV · Typischer Alltag|Vollprofil Fiora, Kap. XIV]]
+
+#### Firestone GT Series 2027 in der Corvette #87
+
+**Samstag, 19. Juni 2027, 15:45 bis 17:45 Uhr — Firestone GT Series, 1. Lauf** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
+
+**Samstag, 21. August 2027, 14 bis 16 Uhr — Firestone GT Series, 3. Lauf** · Glenhaven Ring · FBM Racing · *fest* · mit Clayton Leblanc · [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]]
+
+---
+
+## 6 · Geburtstage
 
 Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schalttag als 1. März.
 
@@ -134,3 +206,4 @@ Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schal
 | 29. Februar | Seraphina Hudson (1996) | [[Vollprofil_Seraphina_Hudson II\|Vollprofil Seraphina]] |
 | 1. April | Levi Keogh (2000) | [[Vollprofil_Levi_Keogh II\|Vollprofil Levi]] |
 | 30. April | Joëlle Moulin (1982), Josefines Mutter | [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie\|Vollprofil Josefine, Kap. V]] |
+| 24. September | Fiora Lozano (2001) | [[Vollprofil_Fiora_Lozano II\|Vollprofil Fiora]] |

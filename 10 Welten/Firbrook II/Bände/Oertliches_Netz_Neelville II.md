@@ -49,6 +49,7 @@ dokumentart: kanon
 | Véronique Thibodeau ↔ Maxime Thibodeau | Mutter und Sohn |
 | Clémence Brion ↔ Élodie Thibodeau | zusammen in den Gassen groß geworden, Freundinnen seit der Schule |
 | Véronique Thibodeau ↔ Clémence Brion | fahren morgens mit derselben Regionalbahn in die Stadt; Clémence hört ihr die Rollen ab |
+| Fiora Lozano ↔ Marthe Lefebvre | Lefebvre füttert die beiden Katzen, wenn Lozano auf Reisen ist, und gibt ihnen mehr, als abgemacht war; im Notfall klopft sie bei ihr an |
 
 ### 2.3 · Höfe
 
@@ -93,6 +94,10 @@ dokumentart: kanon
 | Ragnhild Brun ↔ Jonna Garnier | erzählt den Kita-Kindern die Geschichte vom Raben, wenn Garnier mit ihnen auf den Hof kommt |
 | Keno Johannsen → Leif Ohrt | Lehrling in seiner Zimmerei; sagt ihm jeden Monat, dass er sie übernehmen will |
 | Tjorben Wiese ↔ Freya Wiese | Sohn und Mutter; darf bei der Übung ihrer Wehr den Schlauch halten |
+| Fiora Lozano → Marit Ek | hat ihre beiden Katzen von deren Hof; morgens läuft sie dort vorbei und schneidet die Kurve |
+| Fiora Lozano ↔ Enrico Marchetti | er stellt ihr das Chiliöl hin, bevor sie sitzt; sonntags holt sie bei ihm Brot |
+| Fiora Lozano → Mireille Vidal | holt sonntags Käsekuchen, ein Stück für dort und eines für später |
+| Fiora Lozano → Florent Masson | kauft selten Fleisch und will dann wissen, von welchem Rind es ist |
 | Freya Wiese ↔ Leif Ohrt | stellvertretende Wehrführerin und Wehrführer der Dorfwehr |
 | Lars Detlefsen → Leif Ohrt | Gerätewart der Wehr, die Ohrt führt |
 | Aurélie Dupuis ↔ Leif Ohrt | hat das Wandbild am Feuerwehrhaus aufgefrischt und dafür von der Wehr ein Fass Bier bekommen |
@@ -110,6 +115,11 @@ dokumentart: kanon
 | Freya Wiese ↔ Ivy Cormier | haben 2021 die Schneise gegen den Waldbrand zusammen abgesteckt (Kirchacker) |
 | Rhona Thibault ↔ Eoghan Morin | Betriebshelfer der Genossenschaft der Höfe (Kirchacker) |
 | Aideen Lambert ↔ Aoife Sheehan | Tierärztinnen für Großvieh im Tal (Unterstadt) |
+| Fiora Lozano ↔ Clayton Leblanc | ihr Renningenieur bei FBM Racing; dienstags gehen sie die Daten durch, und vor jeder Ausfahrt hält er ihr die Handschuhe hin |
+| Fiora Lozano ↔ Siwan Le Corre | ihre Teamchefin bei FBM Racing; fährt die 87 selbst, wenn Lozano in der WEC startet |
+| Fiora Lozano ↔ Clémence Fournier | arbeiten an Fotografien, für ein einziges Bild einen ganzen Nachmittag (Neustadt) |
+| Fiora Lozano ↔ Simon Bartel | Bekannte vom Ring; Wortgefechte über die Boxenmauer, sein Einspruch klebt an ihrem Kühlschrank (Kirchacker) |
+| Fiora Lozano ↔ Seraphina Hudson | treffen sich immer wieder zufällig in der Säumerstube (Neustadt) |
 
 ---
 
