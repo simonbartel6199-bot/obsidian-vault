@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**18 Entwürfe, 59 offene Punkte in 12 Dateien.**
+**17 Entwürfe, 59 offene Punkte in 11 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -137,10 +137,4 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Simon Bartel | 23 | offen | / **Wohnort** / Kirchacker, Straße und Hausnummer *(offen)* / |
-
-## Garderobe/Kleiderschrank Männlich 2.md (1)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 7 · Tattoos | 104 | Entwurf | *(Entwurf)* |
 
