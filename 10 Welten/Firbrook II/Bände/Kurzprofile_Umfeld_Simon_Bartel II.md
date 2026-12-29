@@ -40,11 +40,16 @@ dokumentart: kanon
 | **Wohnort** | kleines hellblaues Haus in der Bunten Reihe, Fischerwiek; mit ihrem Mann |
 | **Zuordnung** | Simons Mutter |
 | **Beruf** | Straßenbahnfahrerin bei den Verkehrsbetrieben |
+| **Körpergröße** | 1,75 m |
 | **Beziehungsstatus** | verheiratet mit Frédéric Bartel |
 
 ### II · Erscheinung und Auftreten
 
-*(offen)*
+Vanessa ist 1,75 m groß und wiegt 75 kg, eine füllige Sanduhrfigur, an der sich das Volumen gleichmäßig verteilt; bei ihrer Größe wirkt das stattlich und in sich stimmig. Der Oberkörper ist überall gleich voll. Die Brust ist sehr groß, Körbchengröße F bis G, länglich und rund zugleich, mit einer deutlichen Lücke am Brustbein, sodass sich die Brüste ohne BH nicht berühren. Der Po ist voluminös und rund, und auch die Beine haben eine natürliche, weiche Fülle.
+
+Das Gesicht ist oval, mit vollen, weichen Konturen, einer Andeutung von Wangengruben und kleinen Grübchen, und es lässt sie deutlich jünger aussehen, als sie ist. Die Augen sind braun und rund, nur ein wenig mandelförmig, darüber liegen gerade, dunkelblonde Brauen mit klarer Kontur. Die Nase ist eine leichte Stupsnase mit runder Spitze, die Lippen sind klein und herzförmig. Die Haut ist hell und warm im Ton, mit vereinzelten Muttermalen und kleinen Unreinheiten am ganzen Körper. Das Haar ist weißblond, am Ansatz etwas dunkler, glatt und schulterlang; meistens bindet sie es zum Pferdeschwanz, manchmal trägt sie es offen oder in zwei eng am Kopf geflochtenen Zöpfen *(veränderlich)*.
+
+Sie schaut freundlich und aufgeschlossen in die Welt.
 
 ### III · Wesen
 
@@ -228,11 +233,18 @@ Man begegnet ihr in ihrem Klassenzimmer, an der Netzgasse und sonntags vorn in d
 | **Wohnort** | Main Street, Candlewick |
 | **Zuordnung** | Simons Freundin aus dem Rennteam |
 | **Beruf** | Kfz-Mechatronikerin in der Werkstatt von Morcant Griffin, Candlewick |
+| **Körpergröße** | 1,74 m |
 | **Zugehörigkeiten** | Firglen Racing, Fahrerin der Startnummer 87 |
 
 ### II · Erscheinung und Auftreten
 
-*(offen)*
+Ricky ist 1,74 m groß und wiegt 65 kg, schlank und ausgewogen gebaut, mit einer sanften Sanduhrform und Armen und Beinen, die im Verhältnis zum Oberkörper lang sind. Die Brust hat Körbchengröße C, ist flach-rund, fest und athletisch und setzt tief am Brustkorb an; zum Dekolleté hin verläuft sie gerader, und zwischen den Brüsten bleibt durchgehend ein Abstand von drei bis fünf Zentimetern. Der Bauch ist ganz flach und weich, Beckenknochen und Rippenansatz deuten sich nur an. Die Hüfte schließt sanft an und lädt seitlich kaum aus. Der Po beginnt hoch am unteren Rücken, läuft nach unten schmaler zu, mehr V als Pfirsich, ist nach hinten eher flach und geht weich in die Gesäßfalte über. Die Beine sind schlank, mit einer breiten Lücke zwischen den Oberschenkeln, und verjüngen sich gleichmäßig bis zu den feinen Knöcheln. Die Arme sind lang und schlank, die Finger schmal und langgliedrig, die Nägel sauber gerundet.
+
+Das Gesicht ist weich, oval bis leicht herzförmig, mit hoher Stirn, sanft ausgeprägten Wangen und einem fein zulaufenden Kinn. Die Augen sind mandelförmig und strahlend smaragdgrün, mit langen Wimpern und einem aufmerksamen, verspielten Blick, die Brauen mittelstark und natürlich geschwungen. Die Nase ist schmal und gerade mit weich gerundeter Spitze. Die Lippen sind schmal und bogenförmig, die untere etwas voller, und um den Mund liegt etwas Freundliches mit einer trockenen Kante. Die Haut ist hell und rosig, feinporig und glatt, mit einigen Pigmentflecken und dunklen Muttermalen, die sich über Gesicht und Körper verstreuen. Das Haar ist dunkelblond, vollkommen glatt und reicht bis zum Bauchnabel, mit einem präzisen Mittelscheitel *(veränderlich)*.
+
+Unter der Kleidung trägt sie feine Lingerie aus zarter, halb durchsichtiger Leavers-Spitze mit filigranen, grafischen Borten: einen Balconette-BH mit tiefen, offenen Cups und einen hoch geschnittenen Spitzenstring im selben Design.
+
+Sie hält sich aufrecht, elegant, feminin und selbstbewusst.
 
 ### III · Wesen
 
@@ -315,21 +327,23 @@ Man begegnet ihm vor allem in der Boxengasse, am Kommandostand und in der Werkst
 | **Wohnort** | ausgebautes Dachgeschoss im Haus ihrer Eltern am Hang, Candlewick |
 | **Zuordnung** | Fahrerin bei Firglen Racing; Simon ist ihr Renningenieur |
 | **Beruf** | Physiotherapeutin in der Kuranlage, Klosterbrunn, seit Herbst 2026 |
-| **Körpergröße** | 1,69 m |
+| **Körpergröße** | 1,65 m |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Firglen Racing, Startnummer 11; Automobilclub Salzpass |
 
 ### II · Erscheinung und Auftreten
 
-Cariad ist 1,69 m groß und ausgewogen gebaut, Oberkörper und Beine gleich lang, mit einem mittellangen Hals und weich und steil abfallenden Schultern, die mit den Außenkanten ihres Pos eine senkrechte Linie bilden. Die Schlüsselbeine liegen tief und zeigen sich erst bei Bewegung, die Grube am Halsansatz ist deutlich. Die Brust ist groß, seitlich rund und länglich und nach vorn ausladend; sie liegt schwer und tief auf dem Brustkorb auf und bleibt unter jeder Kleidung als natürlich aufliegende Form sichtbar. Die Taille ist sichtbar, aber nicht tief eingeschnitten, der Bauch leicht gewölbt und weich. Der Po ist hoch und senkrecht oval, von vorn schmal und kaum breiter als die Hüfte, nach hinten aber stark ausgeprägt, mit tiefer Gesäßfalte und tiefer Spalte. Arme und Beine sind voll, aber im Verhältnis.
+Cariad ist 1,65 m groß und wiegt etwa 64 kg, eine leichte Sanduhrfigur, die von vorn und von hinten schmal wirkt und im Profil deutliche Kurven zeigt. Die Brust ist voll, rundlich bis leicht tropfenförmig, mit der meisten Fülle in der Mitte und unten; sie setzt breit am Brustkorb an, ragt deutlich nach vorn und lädt zu den Seiten aus. Innen liegen die Ansätze weit auseinander, und das Dekolleté steigt weich und gefüllt an. Der Bauch ist sehr flach, dabei weich und entspannt, der Nabel sitzt ein wenig nach rechts und nach oben versetzt. Der Po ist ganz weich und klassisch pfirsichförmig, voll und rund nach hinten gewölbt. Er setzt sehr hoch am unteren Rücken an, verläuft in einer senkrecht geschwungenen Linie nach unten und geht fließend in die Oberschenkel über; die Spalte ist sehr tief und so breit, dass sich die Ränder nicht berühren. Zwischen den Oberschenkeln bleibt eine ausgeprägte Lücke. Arme und Beine sind etwas voller und passen zum übrigen Körper, Hände und Füße sind wohlproportioniert.
 
-Das Gesicht ist eher oval als rund, senkrecht ausgerichtet und leicht unregelmäßig, an Augen, Brauen und Lippen sieht man es. Die Augen sind grün, rund und leicht nach unten gerichtet, mit vollen Wimpern, die Brauen fein und schmal. Die Nase ist klein, sitzt ein wenig nach rechts versetzt, hat einen flachen, breiten Rücken, eine weiche Spitze und im oberen Drittel einen kleinen Höcker. Der Mund ist schmal mit halbvollen Lippen, die Kieferlinie klar und trocken, das Kinn flach und leicht zurückgesetzt. Die Haut ist mittelwarm gebräunt, mit unregelmäßiger Struktur und kleinen Unreinheiten, und über den ganzen Körper liegen viele dunkle Muttermale, von ganz klein bis groß. Das Haar ist glatt und fällt in Tönen von Hell- bis Dunkelbraun bis auf die Schultern, vorn auf Kinnlänge gekürzt *(veränderlich)*; unter dem Helm trägt sie es zu einem tiefen Zopf.
+Das Gesicht ist oval mit einem zarten herzförmigen Einschlag, das Kinn klein und abgerundet, die Kieferlinie sehr weich. Die Augen sind bernsteinfarben, groß, offen und mandelförmig, mit leicht aufschwingenden Winkeln und einem warmen, freundlichen Blick, die Brauen schmal, in sanftem Bogen und klar gezeichnet. Die Nase ist klassisch geformt mit einer leichten Tendenz zur Stupsnase, die Lippen sind voll und sanft geschwungen, und weil die Mundwinkel ein wenig nach oben zeigen, scheint sie immer leicht zu lächeln. Die Haut ist olivfarben und dunkel gebräunt, mit einem auffälligen Muttermal; wo es sitzt: *(offen)*. Das Haar ist bernsteinfarben mit sehr dunklem Ansatz, brustlang, sanft gestuft und leicht gewellt, mit Seitenscheitel *(veränderlich)*; unter dem Helm trägt sie es zu einem tiefen Zopf.
+
+Unter der Kleidung trägt sie feine Spitzenlingerie, einen Balconette-BH und einen Stringtanga mit Blütenspitze.
 
 In der Kuranlage trägt sie die weiße Praxiskleidung, Hose und Poloshirt, und weiße Laufschuhe. Privat trägt sie vor allem die rote Teamjacke von Firglen Racing, kurz geschnitten und immer offen, darunter ein schmales Bustier, dazu eine hoch geschnittene, weite Baggy-Jeans, im Sommer kurze Hotpants; die Jacke zieht sie auch im Winter nicht aus. An der Strecke trägt sie den Rennanzug, oben offen und um die Hüfte geknotet, solange sie nicht im Wagen sitzt. Sie bewegt sich schnell und federnd und redet schnell, mit Händen, die beim Erzählen eine Kurve nach der anderen nachfahren.
 
 ### III · Wesen
 
-Cariad ist ehrgeizig, direkt und sehr jung in ihrer Ungeduld. Sie will gewinnen und sagt es; die Serie will sie gewinnen, bevor Morcant Griffin aufhört, und das sagt sie auch ihm. Wird es eng, ein Dreher in der ersten Runde, ein Motor, der im Training aussetzt, wird sie nicht laut, sondern genau: Sie schreibt auf, was passiert ist, Runde für Runde, und erst danach flucht sie. Ihr Widerspruch: Auf der Strecke kennt sie keine Rücksicht und keinen Zentimeter Platz für andere, und nach dem Rennen knetet sie denselben Fahrern die Nacken, die sie eben in der Schikane abgedrängt hat. Was sie nicht zeigt: dass sie vor jedem Start einmal zum Kommandostand hinüberschaut, ob Simon das Headset schon aufhat, weil sie sich dann ruhiger fühlt. Sie lernt gern, von jedem, der etwas besser kann, und gibt es zu. Mit Patienten in der Kuranlage ist sie überraschend geduldig, als hätte sie ihre ganze Ungeduld für die Strecke aufgehoben; die älteren Kurgäste fragen nach „der Kleinen mit den grünen Augen“. Ihr Humor ist schnell und frech, und über eine verpatzte Runde kann sie am Abend schon lachen. Ihr Wunsch: einmal mit Firglen Racing ein Rennen der großen Serien am Ring fahren, wie Griffin es sich wünscht, und dann mit Simon am Funk.
+Cariad ist ehrgeizig, direkt und sehr jung in ihrer Ungeduld. Sie will gewinnen und sagt es; die Serie will sie gewinnen, bevor Morcant Griffin aufhört, und das sagt sie auch ihm. Wird es eng, ein Dreher in der ersten Runde, ein Motor, der im Training aussetzt, wird sie nicht laut, sondern genau: Sie schreibt auf, was passiert ist, Runde für Runde, und erst danach flucht sie. Ihr Widerspruch: Auf der Strecke kennt sie keine Rücksicht und keinen Zentimeter Platz für andere, und nach dem Rennen knetet sie denselben Fahrern die Nacken, die sie eben in der Schikane abgedrängt hat. Was sie nicht zeigt: dass sie vor jedem Start einmal zum Kommandostand hinüberschaut, ob Simon das Headset schon aufhat, weil sie sich dann ruhiger fühlt. Sie lernt gern, von jedem, der etwas besser kann, und gibt es zu. Mit Patienten in der Kuranlage ist sie überraschend geduldig, als hätte sie ihre ganze Ungeduld für die Strecke aufgehoben; die älteren Kurgäste fragen nach „der Kleinen mit den Bernsteinaugen“. Ihr Humor ist schnell und frech, und über eine verpatzte Runde kann sie am Abend schon lachen. Ihr Wunsch: einmal mit Firglen Racing ein Rennen der großen Serien am Ring fahren, wie Griffin es sich wünscht, und dann mit Simon am Funk.
 
 ### IV · Beruf und Alltag
 

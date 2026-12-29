@@ -25,7 +25,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Bindet für jede Hochzeit im Rathaus den Strauß und weiß deshalb vor allen, wer heiratet, manchmal sogar vor dem Bräutigam
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 - Truppmann 2
-- klein, zierlich, dunkle Locken; Floristin in der Altstadt, bringt zum Adventsdienst Gestecke für die Halle
+- klein, rundlich, dunkles Haar im hohen Dutt; Floristin in der Altstadt, bringt zum Adventsdienst Gestecke für die Halle
 - ([[Buch_der_Menschen_Firbrook II#In den Gassen|Buch der Menschen]]) hat ihren Blumenladen in einer Gasse am Hauptplatz
 - Sie weiß als Erste, wer heiratet, und Josefine schließt mit ihr Wetten ab, wie lange es hält
 - Sienna tut jedes Mal schockiert und liegt meistens näher dran

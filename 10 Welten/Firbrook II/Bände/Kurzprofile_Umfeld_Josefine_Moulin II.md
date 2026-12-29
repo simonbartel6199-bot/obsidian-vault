@@ -39,10 +39,17 @@ dokumentart: kanon
 | **Wohnort** | Haselweg 12, Unterstadt; mit ihrer Tochter |
 | **Zuordnung** | Josefines Mutter |
 | **Beruf** | Saunameisterin im Hallenbad |
+| **Körpergröße** | 1,67 m |
 
 ### II · Erscheinung und Auftreten
 
-*(offen)*
+Joëlle ist 1,67 m groß und wiegt 72 kg. Ihre Figur liegt zwischen Dreieck und Sanduhr: Schultern und Brustpartie sind etwas schmaler, die Taille ist im Verhältnis schmal, die Hüften sind weich. Die Brust hat Körbchengröße C bis D, setzt sehr hoch an, fast am Schlüsselbein, und läuft länglich und keilförmig nach außen, mit geraden Seiten und rundem Ende. Das Dekolleté ist außergewöhnlich breit; oben liegen sieben Zentimeter zwischen den Brüsten, ganz unten fünfundzwanzig. Sie hängen und liegen flächig auf dem Brustkorb auf, das Volumen verteilt sich gleichmäßig, und so wirken sie flacher, als sie sind. Der Bauch ist sehr weich und gleichmäßig gewölbt. Der Po ist pfirsichförmig und stark in die Länge gezogen, seitlich lädt er kaum aus: Er beginnt sehr hoch am unteren Rücken und reicht weit hinunter, bis zu einer ausgeprägten Gesäßfalte auf halber Höhe der Oberschenkel, sanft gerundet, mit einer tiefen, breiten Spalte, in der sich die Hälften nicht berühren. Die Oberschenkel sind mäßig voll, im Stand bleibt zwischen ihnen eine kleine Lücke. Die Hände sind schmal und langgliedrig.
+
+Das Gesicht ist oval bis leicht länglich, an den Wangen am breitesten, mit breiter, hoher Stirn, dezenten Jochbeinen, einer weichen Kieferlinie und einem rundlichen Kinn. Die Augen sind mandelförmig, graugrün bis blaugrau, mit langen, dichten, dunklen Wimpern; darüber stehen dunkle, dichte, leicht gebogene Brauen, die nach außen schmal auslaufen. Die Nase ist gerade, mit gerundeter Spitze und sanft gerundeten Flügeln, am rechten trägt sie einen runden goldenen Ring. Die Lippen sind rosa, die obere schmaler als die rundliche untere, die Mundwinkel zeigen leicht nach oben. Lacht sie, sieht man gleichmäßige Zähne, und die Wangen heben sich.
+
+Die Haut ist olivfarben gebräunt, Wangen und Nase sind rosig. Das Gesicht ist voller hell- bis dunkelbrauner Sommersprossen, dicht auf der Stirn und am dichtesten auf dem Nasenrücken. Über den ganzen Körper verteilen sich Pigmentflecken, vor allem auf den Schultern und gut sichtbar im Dekolleté, dazu kommen leichte Unreinheiten am Po. Das Haar ist rosskastanienbraun, außergewöhnlich dicht und voluminös und reicht bis zum Po, mit tiefem Seitenscheitel rechts; die obere Hälfte fällt fast glatt, die untere in natürlichen Wellen *(veränderlich)*.
+
+Als Wäsche trägt sie einen aufreizenden Balconette-BH, der die Brust anhebt, und eine hoch geschnittene Panty. Ihre Haltung ist entspannt und feminin, ihr Gesicht ruhig und gelassen, bis ein breites Lächeln daraus wird.
 
 ### III · Wesen
 
@@ -89,7 +96,11 @@ Die Wechselwirkung führen das [[Privates_Netz_Firbrook_Umfeld II|Private Netz F
 
 ### II · Erscheinung und Auftreten
 
-Tagsüber trägt sie Bluse, freitags steht sie im Lager 9 in der ersten Reihe. Ihr Aussehen: *(offen)*.
+Fanny ist mittelgroß und weich-kurvig gebaut, mit einem deutlichen Kontrast zwischen schmaler Taille und breitem Becken. Die Schultern sind mittelbreit und leicht gerundet, der Oberkörper ist kompakt. Die Brust ist voll und rundlich, weich, mit der meisten Fülle unten und an den Seiten. Der Bauch ist weich und leicht gerundet, mit einer natürlichen Wölbung unterhalb des Nabels. Der Rücken verjüngt sich von oben zur Taille und geht unten schmal in das breite, deutlich gerundete Becken über. Der Po ist breit, ausgeprägt und rund und geht weich in Hüften und Oberschenkel über. Die Oberschenkel sind kräftig, vor allem oben, von dort werden die Beine bis zu den schlankeren Unterschenkeln und Knöcheln gleichmäßig schmaler. Die Arme sind mittelkräftig und weich, die Hände eher fein, mit langen, schlanken Fingern.
+
+Das Gesicht ist oval bis leicht herzförmig, nach unten schmal, Kinn und Kiefer sind weich gerundet. Die Augen sind groß und liegen unter natürlichen, feinen Brauen; ihre Farbe: *(offen)*. Die Nase ist schmal und gerade, die Lippen sind mittelvoll, die untere etwas stärker. Die Haut ist hell und gleichmäßig, mit kleinen Pigmentmalen und vereinzelten Unregelmäßigkeiten. Das Haar ist mittel- bis dunkelbraun und reicht bis auf den Rücken, überwiegend glatt mit leichter natürlicher Bewegung; sie trägt es offen oder zusammengebunden *(veränderlich)*.
+
+Tagsüber trägt sie Bluse, freitags steht sie im Lager 9 in der ersten Reihe.
 
 ### III · Wesen
 
@@ -254,11 +265,16 @@ Man begegnet ihr hinter der Kasse in der Untertorstraße, im Schaufenster zwisch
 | **Wohnort** | *(offen)* |
 | **Zuordnung** | Josefines Freundin |
 | **Beruf** | Floristin, Blumen Moretti |
+| **Körpergröße** | 1,53 m |
 | **Zugehörigkeiten** | Freiwillige Feuerwehr der Stadt, Hauptwache |
 
 ### II · Erscheinung und Auftreten
 
-Sienna ist klein und zierlich und hat dunkle Locken *(veränderlich)*.
+Sienna ist 1,53 m groß, klein und kompakt, rundlich und weich gebaut, mit fließenden Übergängen am ganzen Körper. Der Oberkörper ist kurz und etwas gedrungen, dadurch wirken die Beine im Verhältnis länger; die Schultern sind weich und sanft gerundet. Die Brust ist sehr voluminös und weich, länglich und tropfenförmig, mit einem langen, eng anliegenden Dekolleté. Sie ragt deutlich nach vorn, lädt leicht zu den Seiten aus und hängt natürlich; weil der Oberkörper so kurz ist, liegt sie tief, nahe am Bauch. Der Bauch ist überwiegend flach und rundet sich nur um den Nabel ein wenig, und Bauch, Taille und Hüften gehen fließend ineinander über. Die Hüften sind breit und weich gerundet. Der Po ist rund und voluminös, wölbt sich deutlich nach hinten und leicht zur Seite und zeichnet von hinten ein weiches, gerundetes V. Die Oberschenkel sind rund und kräftig, die Unterschenkel weich, mit einer gleichmäßigen Linie bis zu den Knöcheln.
+
+Das Gesicht ist freundlich und harmonisch, mit weichen Zügen und dunkelbraunen Augen. Die Haut ist sonnengebräunt. Auf Nase und Wangen hat sie auffällige Sommersprossen, und über den ganzen Körper verteilen sich zahlreiche Muttermale in verschiedenen Größen, viele davon groß. Das dunkle Haar trägt sie zu einem hohen Dutt gedreht, aus dem sich an Schläfen und Nacken gewellte Strähnen lösen *(veränderlich)*.
+
+Sie wirkt natürlich, bodenständig und einladend.
 
 ### III · Wesen
 
