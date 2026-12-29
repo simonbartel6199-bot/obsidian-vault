@@ -31,15 +31,15 @@ dokumentart: kanon
 
 | Partie | Beschreibung |
 |---|---|
-| **Brust** | Körbchengröße E, sehr voluminös; längliche Form mit dem Hauptvolumen im unteren Bereich, ohne seitliche Projektion |
+| **Brust** | Körbchengröße E, sehr voluminös; längliche Form mit dem Hauptvolumen im unteren Bereich, komplett ohne seitliche Projektion *(Entwurf)* |
 | **Taille** | passend zur Statur eher gerade |
 | **Bauch** | gleichmäßiges Volumen ohne auffällige Wölbungen, sehr weich |
-| **Po** | herzförmig mit längerer vertikaler Achse, starke Projektion nach hinten, mittlere zur Seite, ausgeprägte Gesäßspalte |
+| **Po** | herzförmig mit längerer vertikaler Achse, starke Projektion nach hinten, mittlere zur Seite, stark ausgeprägte, senkrechte Gesäßspalte *(Entwurf)* |
 | **Arme, Beine, Hände, Füße** | ausgewogen im Verhältnis zum ganzen Körper |
 
 **Haare.** Hellbraun, schulterlang, glatt bis leicht gewellt. Meistens steckt sie es halbhoch am Hinterkopf mit einer großen Haarklammer hoch. Wie ordentlich das ausfällt, hängt von der Frisur ab: Mal sitzt alles streng, mal fallen ihr Strähnen ins Gesicht und in den Nacken. *(veränderlich: Länge und Frisur)*
 
-**Gesicht.** Ein längliches Oval. Die Augen sind rehbraun, rund und an den Außenwinkeln leicht nach oben geschwungen, darüber liegen dichte, breite, geschwungene Brauen mit klarer Kontur. Die Nase ist eine Sattelnase von normaler Breite, die Lippen sind voll und wellenförmig. Meistens spielt ein verspieltes Lächeln darum.
+**Gesicht.** Ein längliches Oval. Die Augen sind rehbraun, rund und an den Außenwinkeln leicht nach oben geschwungen, darüber liegen dichte, breite, geschwungene Brauen mit klarer Kontur. Die Nase ist eine Sattelnase von normaler Breite, die Lippen sind prall und wellenförmig *(Entwurf)*. Meistens spielt ein verspieltes Lächeln darum.
 
 **Haut.** Hell und warm im Ton. Gesicht, Arme und Beine sind leicht gebräunt, Dekolleté, Brust, Bauch und Po bleiben heller *(veränderlich: Bräune)*. Im Gesicht und auf den Schultern hat sie wild verteilte Sommersprossen, am ganzen Körper vereinzelt kleine Muttermale, von denen keines hervorsticht. Am Bauchnabel trägt sie ein Piercing, mal mit offenem Herz, mal mit einem Anhänger aus vier Blättern.
 
