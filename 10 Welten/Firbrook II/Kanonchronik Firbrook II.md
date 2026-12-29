@@ -6,6 +6,17 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-29 · `a6cf4b38` Firbrook II: Fiora Lozano, Fahrerin der Corvette #87 und des Ford #48 in der WEC
+
+**Personen** (1)
+
+- **neu:** Fiora Lozano (person) – Alter 25; Ämter 48; 87; Fahrer; Fahrerin, Startnummer 87; Ort Außengebiet Ost
+
+**Fahrzeuge, Teams und Feste** (2)
+
+- Corvette #87 (Chevrolet Corvette Z06 GT3.R): Team – → FBM Racing
+- FBM Racing: vb_fahrer *(offen)*, Sadie Redmond (24) → Fiora Lozano (25), Sadie Redmond (24)
+
 ## 2026-12-29 · `e65c8ed3` Firbrook II: Vollprofil Levi Keogh im Vault, alle zugehörigen Bände nachgezogen
 
 **Personen** (5)

@@ -2988,7 +2988,8 @@
 "baujahr": "ab 2027",
 "fahrzeugtyp": "Chevrolet Corvette Z06 GT3.R",
 "privat": "Corvette #87",
-"stellplatz": "FBM Racing, Am Sägewerk 13"
+"stellplatz": "FBM Racing, Am Sägewerk 13",
+"team": "FBM Racing"
 },
 "name": "Corvette #87 (Chevrolet Corvette Z06 GT3.R)"
 },
@@ -25479,6 +25480,26 @@
 },
 "name": "Charlène Keogh"
 },
+"F2-P-01655": {
+"art": "person",
+"f": {
+"alter": "25",
+"ort": [
+"Außengebiet Ost"
+],
+"ort_art": "Organisation",
+"rolle": "48; 87; Fahrer; Fahrerin, Startnummer 87",
+"startnummer": [
+"Firestone GT Series #87",
+"WEC #48"
+],
+"team": [
+"FBM Racing",
+"Ford Racing"
+]
+},
+"name": "Fiora Lozano"
+},
 "F2-S-00001": {
 "art": "straße",
 "f": {
@@ -30373,7 +30394,7 @@
 "f": {
 "serie": "Firestone GT Series",
 "sitz": "Firbrook",
-"vb_fahrer": "*(offen)*, Sadie Redmond (24)",
+"vb_fahrer": "Fiora Lozano (25), Sadie Redmond (24)",
 "vb_fahrzeuge": "zwei Corvette Z06 GT3.R, ein Lastwagen mit Auflieger",
 "vb_sitz": "Halle Am Sägewerk 13, im Gewerbegebiet an der Isabeaustraße",
 "vb_startnummern": "48 und 87"
