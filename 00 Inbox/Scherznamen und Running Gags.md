@@ -7,7 +7,7 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 17 | 22 | 58 | 45 |
+| Firbrook II | 17 | 24 | 58 | 46 |
 | Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
@@ -647,6 +647,11 @@ dokumentart: arbeit
 - **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld|Quelle]])*
 - **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld|Quelle]])*
 
+#### Levi und sein Umfeld
+
+- **Kommentarlos zurück.** Simon schreibt die verdrehten Sprichwörter aus Levis Videos heraus und schickt sie ihm ohne ein Wort. Levi bedankt sich. *(Firbrook II · [[Privates_Netz_Firbrook II#Levi und sein Umfeld|Quelle]])*
+- **Welches Lied.** Cedrik Laflamme pfeift auf der Tour, und Levi muss raten, was es ist. Er liegt fast immer richtig und freut sich jedes Mal. *(Firbrook II · [[Privates_Netz_Firbrook II#Levi und sein Umfeld|Quelle]])*
+
 ### Firbrook · Figuren
 
 #### Simon und Esme
@@ -746,7 +751,7 @@ Wer den Namen trägt, mit Alter und Rolle; „frei“ heißt im Vorrat, aber nic
 | Cole Bobby | [[Cole Bobby II\|30 · Fahrzeugingenieur]] | – |
 | Dirk Tator | [[Dirk Tator II\|55 · Dirigent der Blaskapelle]] | [[Dirk Tator\|55 · Dirigent der Blaskapelle]] |
 | Eva N. Gelium | [[Eva N. Gelium II\|38 · Dozentin für Neues Testament an der Isla-Hochschule]] | [[Eva N. Gelium\|38 · Dozentin für Neues Testament an der Isla-Hochschule]] |
-| Forrest Gump | frei | – |
+| Forrest Gump | [[Forrest Gump II\|84 · Bewohner an der Netzgasse]] | – |
 | Frank Reich | [[Frank Reich II\|36 · Hotel Portal]] | [[Frank Reich\|36 · Hotel Portal]] |
 | Franz Ohse | [[Franz Ohse II\|36 · Rancher]] | [[Franz Ohse\|36 · Rancher]] |
 | Gerd Nehr | [[Gerd Nehr II\|66 · Hobbygärtner]] | [[Gerd Nehr\|66 · Hobbygärtner]] |
