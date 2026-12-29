@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Fachärztin für Anästhesie, wohnt seit Anfang 2026 in der Dachwohnung eines alten Speichers und lacht angeblich nie; alles Weitere im [[Vollprofil_Seraphina_Hudson II|Vollprofil]]
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Blair Lindsay II|Blair Lindsay]] · [[Innes Lindsay II|Innes Lindsay]] · [[Maïka Robin II|Maïka Robin]] · [[Mildred Redfern II|Mildred Redfern]] · [[Priscilla McCulloch II|Priscilla McCulloch]] · [[Simon Bartel II|Simon Bartel]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Blair Lindsay II|Blair Lindsay]] · [[Gilbert Bouchard II|Gilbert Bouchard]] · [[Innes Lindsay II|Innes Lindsay]] · [[Maïka Robin II|Maïka Robin]] · [[Mildred Redfern II|Mildred Redfern]] · [[Priscilla McCulloch II|Priscilla McCulloch]] · [[Simon Bartel II|Simon Bartel]] · [[Tjark Eriksson II|Tjark Eriksson]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

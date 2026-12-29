@@ -215,7 +215,7 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 **Tim Buktu (27), Reiseschriftsteller** — wohnt im Dachgeschoss eines Speichers und schreibt Bücher über ferne Länder, war aber seit drei Jahren nicht mehr aus dem Tal heraus. Sagt, die Neustadt sei der weiteste Ort, an dem er je gewesen sei.
 
-**Gilbert Bouchard (68), Bewohner** — wohnt im Erdgeschoss eines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist. Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht.
+**Gilbert Bouchard (68), Bewohner** — wohnt im Erdgeschoss seines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist. Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht. Die Dachwohnung hat er seit Anfang 2026 an Seraphina Hudson vermietet ([[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil, Kapitel VI]]).
 
 **Doris Sherwood (79), Bewohnerin** — Tochter des letzten Kornwiegers am Speicherufer, wohnt im Haus, in dem ihr Vater die Säcke wog. Füttert jeden Morgen die Enten am Kanal, obwohl Owen sie bittet, es zu lassen.
 
@@ -223,7 +223,7 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 #### Leise Verbindungen
 
-Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griffiths aus. Hudson schläft an freien Nachmittagen auf dem alten Sofa in Lindsays Atelier ein. Bouchard trinkt jeden Morgen seinen Kaffee bei Owen und sagt ihr, wie hoch das Wasser steht; Sutcliffe fragt ihn danach. Sherwood füttert die Enten, die Owen nicht will. Buktu schreibt in Owens Café.
+Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griffiths aus. Hudson schläft an freien Nachmittagen auf dem alten Sofa in Lindsays Atelier ein. Bouchard trinkt jeden Morgen seinen Kaffee bei Owen und sagt ihr, wie hoch das Wasser steht; Sutcliffe fragt ihn danach. Unter Bouchards Dach wohnt Hudson. Sherwood füttert die Enten, die Owen nicht will. Buktu schreibt in Owens Café.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.5.*
 

@@ -21,11 +21,12 @@ tags: [firbrook, stichwort, person, entwurf]
 68 Jahre · Bewohner · Am Speicherufer · Neustadt
 
 ## Stichworte
-- wohnt im Erdgeschoss eines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist
+- wohnt im Erdgeschoss seines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist
 - Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht
+- Die Dachwohnung hat er seit Anfang 2026 an Seraphina Hudson vermietet ([[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil, Kapitel VI]])
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Cerys Owen II|Cerys Owen]] · [[Till Sutcliffe II|Till Sutcliffe]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Cerys Owen II|Cerys Owen]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Till Sutcliffe II|Till Sutcliffe]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

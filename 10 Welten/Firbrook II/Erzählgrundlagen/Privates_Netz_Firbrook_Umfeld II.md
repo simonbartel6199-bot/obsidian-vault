@@ -88,6 +88,7 @@ dokumentart: kanon
 | **Arbeit und Ehrenamt** | |
 | Seraphina → Dr. Priscilla McCulloch (60) | ihre Chefärztin; weiß, dass Seraphina in den Rettungshubschrauber und auf das Medical Intervention Car will |
 | **Bekanntschaften** | |
+| Seraphina ↔ Gilbert Bouchard (68) | ihm gehört das Speicherhaus, unter dessen Dach sie wohnt; bei Hochwasser hält sie ihm die Lampe zum Messen |
 | Seraphina ↔ Mildred Redfern (77) | vermietet ihr in Klosterbrunn den Scheunenplatz mit Wallbox und möchte einmal mitfahren |
 | **Am Weg** | |
 | Seraphina → Innes Lindsay (34) | ein kleiner Whisky an der Bar der Säumerstube, mit Erklärung |

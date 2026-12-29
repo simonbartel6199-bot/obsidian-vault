@@ -78,7 +78,7 @@ dokumentart: kanon
 
 **Beziehungen.** Nähe entsteht bei ihr beim gemeinsamen Tun, auf dem Rad, am Küchentisch oder beim Abwasch nach dem Essen in der Gemeinde. Sie braucht eine Weile, bis sie jemanden wirklich hereinlässt, und bleibt dann. Gibt es Streit, will sie ihn klären und fragt nach dem Grund, auch wenn der andere lieber erst einmal seine Ruhe hätte. Inzwischen kann sie eine Nacht darauf warten. Ist die Sache ausgeräumt, kommt sie nicht mehr darauf zurück.
 
-**Verborgenes.** Auf die Gitarre angesprochen, sagt sie, sie könne drei Akkorde. In Wahrheit spielt sie richtig gut. Vor dem Tal hatte sie eine Band, und wer den Namen kennt, findet die Lieder heute noch. Den Namen kennt hier niemand, im Tal hat sie die Band nie erwähnt; Bescheid weiß nur ihre Familie. Zu Hause spielt sie mit Kopfhörern, und ihr schiefes Summen im Dienst hält jeden Verdacht fern. Im Gitarrenkoffer liegt außerdem ein gefalteter Zettel mit einem Datum. Als sie herzog, hat sie mit sich selbst gewettet, wie lange sie bleibt. Von dieser Wette weiß niemand, auch ihre Familie nicht.
+**Verborgenes.** Auf die Gitarre angesprochen, sagt sie, sie könne drei Akkorde. In Wahrheit spielt sie richtig gut. Vor dem Tal hatte sie eine Band, und wer den Namen kennt, findet die Lieder heute noch. Den Namen kennt hier niemand, im Tal hat sie die Band nie erwähnt; Bescheid weiß nur ihre Familie. Zu Hause spielt sie mit Kopfhörern, und ihr schiefes Summen im Dienst hält jeden Verdacht fern. Im Gitarrenkoffer liegt außerdem ein gefalteter Zettel, auf dem nur ein Datum steht: 29. Februar 2028. Als sie herzog, hat sie mit sich selbst gewettet, dass sie bis dahin wieder weg ist. Es ist ihr nächster richtiger Geburtstag, und zwei Jahre kamen ihr damals lang vor. Von dieser Wette weiß niemand, auch ihre Familie nicht.
 
 ---
 
@@ -86,7 +86,7 @@ dokumentart: kanon
 
 **Beruf und Werdegang.** Seraphina ist Fachärztin für Anästhesie und Notärztin im [[Themenband_Gesundheitsversorgung II#2 · Das Krankenhaus|Klinikum Firbrook]] in Klosterbrunn. Sie arbeitet in der Anästhesie und Intensivmedizin bei Chefärztin Dr. Priscilla McCulloch. Nach dem Abitur 2014 kamen sechs Jahre Studium und fünf Jahre Weiterbildung, ohne eine einzige Pause dazwischen. Anfang 2026 bestand sie die Facharztprüfung und zog gleich danach ins Tal. Es ist ihre erste Stelle als Fachärztin.
 
-**Arbeitstag.** Ihr Dienstplan wechselt zwischen OP, Intensivstation und Notarztdienst. Im OP beginnt der Tag am Bett des ersten Patienten, der meistens mehr Angst hat, als er zugibt. Auf der Intensivstation geht sie von Bett zu Bett und denkt in Stunden statt in Minuten. Dort wie im OP trägt sie Kasack und Kasackhose wie alle anderen. Im [[Organisationsband_Rettungsdienst II#Notarzt|Notarztdienst]] sind es zwölf Stunden am Stück, von sieben bis neunzehn Uhr oder durch die Nacht. Dann fährt sie im Notarzteinsatzfahrzeug mit, am Steuer sitzt eine Notfallsanitäterin oder ein Notfallsanitäter, und was als Nächstes kommt, weiß keiner von beiden. Das Fahrzeug stellen die Malteser, und so trägt auch sie deren Einsatzkleidung in Leuchtrot und Dunkelblau, mit „Notarzt“ auf dem Rücken.
+**Arbeitstag.** Ihr Dienstplan wechselt zwischen OP, Intensivstation und Notarztdienst. Im OP beginnt der Tag am Bett des ersten Patienten, der meistens mehr Angst hat, als er zugibt. Auf der Intensivstation geht sie von Bett zu Bett und denkt in Stunden statt in Minuten. Dort wie im OP trägt sie den hellblauen Kasack und die passende Hose der Klinik, und beides bleibt auch dort. Im [[Organisationsband_Rettungsdienst II#Notarzt|Notarztdienst]] sind es zwölf Stunden am Stück, von sieben bis neunzehn Uhr oder durch die Nacht. Dann fährt sie im Notarzteinsatzfahrzeug mit, am Steuer sitzt eine Notfallsanitäterin oder ein Notfallsanitäter, und was als Nächstes kommt, weiß keiner von beiden. Das Fahrzeug stellen die Malteser, und so trägt auch sie im Notarztdienst deren Einsatzkleidung in Leuchtrot und Dunkelblau, mit dem Patch „Notarzt“ auf dem Rücken.
 
 **An der Rennstrecke.** Bei den Rennen des Clubs sitzt sie regelmäßig als Ärztin im [[Organisationsband_Rennstrecke II#5 · Ausstattung|Medical Car]], einem dunkelgrünen Audi RS 6 mit eigenem Fahrer. In der ersten Runde jagt er hinter dem Feld her, danach stehen sie am Ende der Boxengasse und warten. Meistens passiert den ganzen Tag nichts, und sie findet, dass genau das ein guter Renntag ist. Die erste Runde genießt sie trotzdem jedes Mal, mit demselben ernsten Gesicht wie immer.
 
@@ -128,7 +128,9 @@ dokumentart: kanon
 
 **Was es ihr bedeutet.** Hier redet niemand mit ihr, und nach zwölf Stunden Ansagen ist das ein Geschenk. Sie macht das Fenster auf, hört das Wasser und wird langsamer. Besuch bekommt einen Espresso und den besseren Sessel. Den Mietvertrag hat sie ohne Enddatum unterschrieben. Auf dem Zettel im Gitarrenkoffer steht trotzdem eines.
 
-**Hausnummer, Vermieter und Grundriss** *(offen)*
+**Der Vermieter.** Das Haus gehört **Gilbert Bouchard (68)** ([[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch der Menschen]]), der im Erdgeschoss wohnt, gleich hinter der Hochwassermarke von 1927. Steigt der Kanal, geht er mit Zollstock und Kreide hinaus und misst nach. Kommt Seraphina dann gerade vom Dienst, hält sie ihm die Lampe, und beide betrachten den Strich mit demselben ernsten Gesicht.
+
+**Hausnummer und Grundriss** *(offen)*
 
 ---
 
@@ -215,7 +217,7 @@ dokumentart: kanon
 |---|---|---|---|
 | **Auto** | Peugeot E-208 GTi, Agueda Gelb Metallic mit schwarzem Dach | grelles Gelb mit einem Stich ins Grüne; Elektromotor an der Vorderachse, 207 kW (281 PS), 345 Nm, in 5,5 Sekunden auf 100 km/h; mechanisches Sperrdifferenzial, 30 mm tiefergelegt; Batterie 51 kWh, 350 bis 374 km Reichweite; Sportsitze, rote Gurte und roter Teppich | in Mildred Redferns Scheune in [[Viertelband_Klosterbrunn II|Klosterbrunn]] |
 | **E-Gitarre** | Gibson Explorer DES, Ghost Burst | Mahagoni mit Decke aus Riegelahorn, Ebenholzgriffbrett mit Perlmutt-Einlagen, zwei ELEV8-Tonabnehmer, schwarze Hardware, ohne Schlagbrett | an der alten Ladeluke |
-| **Gitarrenkoffer** | Hartschale, schwarz | darin liegt der gefaltete Zettel mit dem Datum | hinter dem Sofa |
+| **Gitarrenkoffer** | Hartschale, schwarz | darin liegt der gefaltete Zettel mit dem Datum 29. Februar 2028 | hinter dem Sofa |
 | **Verstärker und Kopfhörer** | — | der Verstärker ist klein und fast immer stumm | neben der Gitarre |
 | **Plektrum** | — | aus der Zeit mit der Band, an einer Ecke rund gespielt; fragt jemand danach, hat sie es gefunden | in der Hosentasche, auch im Dienst |
 | **Riffbuch** | Notizbuch | Riffs in einer eigenen Kurzschrift aus Zahlen, Strichen und Pfeilen, die außer ihr niemand lesen kann; dazwischen Kaffeeringe | auf dem Verstärker |

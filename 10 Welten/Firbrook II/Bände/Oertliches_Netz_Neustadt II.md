@@ -95,6 +95,7 @@ dokumentart: kanon
 | Till Sutcliffe → Gilbert Bouchard | fragt ihn nach dem Wasserstand, bevor er die Boote hinauslässt |
 | Antoine Avril → Blair Lindsay | stellt ihre Bilder in der Galerie aus; *stärker als* die Verbindung zu Griffiths |
 | Antoine Avril → Dylan Griffiths | stellt seine Fotografien aus |
+| Gilbert Bouchard ↔ Seraphina Hudson | ihm gehört das Speicherhaus, in dem sie die Dachwohnung gemietet hat; bei Hochwasser hält sie ihm die Lampe zum Messen |
 | Seraphina Hudson ↔ Blair Lindsay | enge Freundinnen, seit Hudson in ihrer ersten Woche am Speicherufer im Bild stand |
 
 ---

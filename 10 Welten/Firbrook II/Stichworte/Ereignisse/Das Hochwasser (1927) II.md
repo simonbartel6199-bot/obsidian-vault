@@ -60,3 +60,5 @@ Großes Hochwasser; die Dampflok 24 001 kommt ins Tal
   - [[Viertelband_Klosterbrunn II#8 · Gefahrenabwehr|Viertelband_Klosterbrunn › 8 · Gefahrenabwehr]]
 - [[Viertelband_Neustadt II|Viertelband_Neustadt]]
   - [[Viertelband_Neustadt II#1924 und 1927 · Brand und Hochwasser|Viertelband_Neustadt › 1924 und 1927 · Brand und Hochwasser]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil_Seraphina_Hudson › VI · Wohnen]]

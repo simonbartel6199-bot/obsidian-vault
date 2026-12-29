@@ -336,13 +336,13 @@ Schwarz, kurz, tiefer V-Ausschnitt, breite Spitzenträger, Oberteil und Taillenb
 ### VII · Dienstkleidung
 
 **8 · VII · a · KASACK**  
-Farbe *(offen)*, kurze Ärmel, V-Ausschnitt, gerader Schnitt, aufgesetzte Taschen. Vom Klinikum gestellt, für OP und Intensivstation.
+Hellblau, kurze Ärmel, V-Ausschnitt, gerader Schnitt, aufgesetzte Taschen. Vom Klinikum gestellt, nur in der Klinik getragen, im OP und auf der Intensivstation.
 
 **8 · VII · b · KASACKHOSE**  
-Farbe wie der Kasack *(offen)*, gerades, lockeres Bein, elastischer Bund. Vom Klinikum gestellt.
+Hellblau wie der Kasack, gerades, lockeres Bein, elastischer Bund. Vom Klinikum gestellt, nur in der Klinik getragen.
 
 **8 · VII · c · EINSATZJACKE NOTARZT**  
-Tagesleuchtrot und dunkelblau, Warnschutzklasse 3, Rückenschild „Notarzt“, dunkelblaues Namensband mit weißer Schrift. Von den Maltesern gestellt, für alle Einsätze im Freien.  
+Tagesleuchtrot und dunkelblau, Warnschutzklasse 3, Patch „Notarzt“ auf dem Rücken, dunkelblaues Namensband mit weißer Schrift. Von den Maltesern gestellt, für alle Einsätze im Freien.  
 Marke: Kübler Rescue
 
 **8 · VII · d · EINSATZHOSE**  
