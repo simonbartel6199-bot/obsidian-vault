@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**26 Entwürfe, 79 offene Punkte in 16 Dateien.**
+**30 Entwürfe, 85 offene Punkte in 17 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -75,6 +75,21 @@ dokumentart: arbeit
 | 3 · Wohnorte | 48 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
 | 3 · Wohnorte | 50 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 54 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Élianne_Beauchamp.md (10)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Übersicht | 20 | offen | / Sioned Beauchamp / 55 / Éliannes Mutter / *(offen)* / |
+| Übersicht | 21 | offen | / Annabelle Beauchamp / 28 / Éliannes ältere Schwester / *(offen)* / |
+| Übersicht | 22 | offen | / Azenor Gilchrist / 25 / Éliannes beste Freundin / *(offen)* / |
+| Sioned Beauchamp | 28 | Entwurf | *(Entwurf)* |
+| Annabelle Beauchamp | 78 | Entwurf | *(Entwurf)* |
+| I · Steckbrief | 85 | offen | / **Wohnort** / *(offen)* / |
+| VII · Eigenheiten | 130 | offen | *(offen)* |
+| Azenor Gilchrist | 136 | Entwurf | *(Entwurf)* |
+| III · Wesen | 167 | offen | *(offen)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (10)
 
