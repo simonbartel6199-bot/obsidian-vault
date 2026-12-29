@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**18 Entwürfe, 54 offene Punkte in 11 Dateien.**
+**18 Entwürfe, 59 offene Punkte in 12 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -57,29 +57,32 @@ dokumentart: arbeit
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (8)
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (10)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Startpunkt | 20 | offen | *(offen)* |
 | 2 · Hauptfiguren | 32 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] / 6. Januar 1999 / Schornsteinfegermeister in Kirchacker, Gruppenführer der Feuerwehr, Renningenieur bei Firglen Rac |
 | 2 · Hauptfiguren | 33 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] / 10. Februar 2001 / Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 / *(offen)* / |
-| 2 · Hauptfiguren | 35 | offen | Die übrigen *(offen)*. |
-| 3 · Wohnorte | 41 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
-| 3 · Wohnorte | 42 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
-| 3 · Wohnorte | 44 | offen | Die übrigen *(offen)*. |
-| 4 · Wege | 48 | offen | *(offen)* |
+| 2 · Hauptfiguren | 34 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] / 29. Februar 1996 / Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin |
+| 2 · Hauptfiguren | 36 | offen | Die übrigen *(offen)*. |
+| 3 · Wohnorte | 42 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
+| 3 · Wohnorte | 43 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
+| 3 · Wohnorte | 44 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
+| 3 · Wohnorte | 46 | offen | Die übrigen *(offen)*. |
+| 4 · Wege | 50 | offen | *(offen)* |
 
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (6)
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (7)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
 | 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
-| 3 · Was die Gruppe zusammenhält | 32 | offen | *(offen)* |
-| 4 · Die Paare | 40 | offen | Die übrigen *(offen)*. |
-| 5 · Konstellationen | 44 | offen | *(offen)* |
-| 6 · Spitznamen und Anreden | 48 | offen | *(offen)* |
+| 1 · Kerngruppe | 22 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / *(offen)* / Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene  |
+| 3 · Was die Gruppe zusammenhält | 33 | offen | *(offen)* |
+| 4 · Die Paare | 42 | offen | Josefine und Seraphina kennen sich noch nicht. Die übrigen *(offen)*. |
+| 5 · Konstellationen | 46 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 50 | offen | *(offen)* |
 
 ## Bände/Fuhrparkdokument_Privatfahrzeuge.md (5)
 
@@ -87,9 +90,9 @@ dokumentart: arbeit
 |---|---|---|---|
 | 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
 | 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
-| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 39 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
-| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 46 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
-| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 97 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
+| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 40 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
+| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 47 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
+| Corvette #87 · Chevrolet Corvette Z06 GT3.R · ab 2027 · FBM Racing, Am Sägewerk 13 | 108 | offen | - **Team und Fahrer:** FBM Racing, *(offen)*, Startnummer 87; Design „Valvoline #87“, weiß mit Blau und Rot. |
 
 ## Bände/Vollprofil_Simon_Bartel.md (5)
 
@@ -105,9 +108,9 @@ dokumentart: arbeit
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.1 · Die Hauptfiguren | 136 | offen | *(offen)* |
-| 3.4 · Die Hauptfiguren im Beruf | 164 | offen | *(offen)* |
-| 4.2 · Wer mit wem auf Augenhöhe redet | 184 | offen | *(offen)* |
+| 3.1 · Die Hauptfiguren | 138 | offen | *(offen)* |
+| 3.4 · Die Hauptfiguren im Beruf | 166 | offen | *(offen)* |
+| 4.2 · Wer mit wem auf Augenhöhe redet | 189 | offen | *(offen)* |
 
 ## Bände/Vereinsbuch_Motorsport.md (2)
 
@@ -115,6 +118,13 @@ dokumentart: arbeit
 |---|---|---|---|
 | 6.2 · FBM Racing, Firbrook | 312 | offen | / **Fahrer** / *(offen)*, Sadie Redmond (24) / |
 | 6.2 · FBM Racing, Firbrook | 318 | offen | **N. N. *(offen)*, Fahrer, Startnummer 87** — fährt die weiße Valvoline-Corvette. |
+
+## Bände/Vollprofil_Seraphina_Hudson.md (2)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| I · Steckbrief | 21 | offen | / **Wohnort** / Neustadt, Speicherufer, Hausnummer *(offen)* / |
+| VI · Wohnen | 131 | offen | **Hausnummer, Vermieter und Grundriss** *(offen)* |
 
 ## Bände/Starterfelder.md (1)
 

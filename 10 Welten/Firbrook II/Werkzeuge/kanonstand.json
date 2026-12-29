@@ -3032,6 +3032,19 @@
 },
 "name": "Opel Rocks (Opel Rocks GS)"
 },
+"F2-FZ-00060": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "Elektromotor an der Vorderachse, 207 kW (281 PS), 345 Nm, mechanisches Sperrdifferenzial; in 5,5 Sekunden auf 100 km/h.",
+"art": "Kleinwagen, elektrisch",
+"ausfuehrung": "Agueda Gelb Metallic mit schwarzem Dach, ein grelles Gelb mit einem Stich ins Grüne",
+"baujahr": "elektrischer Kleinwagen, auf drei Jahre geleast",
+"fahrzeugtyp": "Peugeot E-208 GTi",
+"privat": "Peugeot",
+"stellplatz": "Stellplatz Klosterbrunn, in der Scheune von Mildred Redfern"
+},
+"name": "Peugeot (Peugeot E-208 GTi)"
+},
 "F2-G-00004": {
 "art": "dorf",
 "f": {
@@ -25362,6 +25375,23 @@
 },
 "name": "Joëlle Moulin"
 },
+"F2-P-01650": {
+"art": "person",
+"f": {
+"alter": "30",
+"geburtstag": "1996-02-29",
+"nie": "Kaffee mit Aroma",
+"ort": [
+"Neustadt"
+],
+"ort_art": "Wohnung",
+"rolle": "Notärztin am Klinikum Firbrook; Am Speicherufer",
+"wohnort": [
+"Neustadt"
+]
+},
+"name": "Seraphina Hudson"
+},
 "F2-S-00001": {
 "art": "straße",
 "f": {
@@ -29202,6 +29232,62 @@
 "regel": "Sonntag, 7 bis 10 Uhr"
 },
 "name": "Thekendienst am Sonntag"
+},
+"F2-T-00387": {
+"art": "termin",
+"f": {
+"ort": "Klinikum Firbrook (ST-31)",
+"regel": "Montag bis Freitag, 7 bis 15:30 Uhr, alle vier Wochen ab dem 28.12.2026, außer an Feiertagen"
+},
+"name": "Dienst im OP"
+},
+"F2-T-00388": {
+"art": "termin",
+"f": {
+"ort": "Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug",
+"regel": "Freitag bis Sonntag, 7 bis 19 Uhr, alle vier Wochen ab dem 04.01.2027"
+},
+"name": "Notarztdienst am Tag"
+},
+"F2-T-00389": {
+"art": "termin",
+"f": {
+"ort": "Klinikum Firbrook (ST-31)",
+"regel": "Dienstag bis Freitag, 7 bis 15:30 Uhr, alle vier Wochen ab dem 11.01.2027"
+},
+"name": "Dienst auf der Intensivstation"
+},
+"F2-T-00390": {
+"art": "termin",
+"f": {
+"ort": "Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug",
+"regel": "Montag bis Donnerstag, 19 bis 7 Uhr, alle vier Wochen ab dem 18.01.2027"
+},
+"name": "Notarztdienst in der Nacht"
+},
+"F2-T-00391": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027"
+},
+"name": "Gottesdienst"
+},
+"F2-T-00392": {
+"art": "termin",
+"f": {
+"ort": "weiße Kirche, Steinarplatz (ST-28)",
+"regel": "Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027"
+},
+"name": "der lange Tisch, das gemeinsame Essen der Gemeinde"
+},
+"F2-T-00393": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Samstag und Sonntag der Rennwochenenden der Tourenwagen"
+},
+"name": "Ärztin im Medical Car"
 },
 "F2-TM-00001": {
 "art": "team",

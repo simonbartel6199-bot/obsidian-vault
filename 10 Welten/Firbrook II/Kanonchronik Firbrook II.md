@@ -6,6 +6,23 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-29 · `fb08c984` Firbrook II: Vollprofil Seraphina Hudson im Vault, alle zugehörigen Bände nachgezogen
+
+**Personen** (1)
+
+- **neu:** Seraphina Hudson (person) – Alter 30; Ämter Notärztin am Klinikum Firbrook; Am Speicherufer; Ort Neustadt
+
+**Fahrzeuge, Teams und Feste** (8)
+
+- **neu:** der lange Tisch, das gemeinsame Essen der Gemeinde (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027
+- **neu:** Dienst auf der Intensivstation (termin) – Ort Klinikum Firbrook (ST-31); Regel Dienstag bis Freitag, 7 bis 15:30 Uhr, alle vier Wochen ab dem 11.01.2027
+- **neu:** Dienst im OP (termin) – Ort Klinikum Firbrook (ST-31); Regel Montag bis Freitag, 7 bis 15:30 Uhr, alle vier Wochen ab dem 28.12.2026, außer an Feiertagen
+- **neu:** Gottesdienst (termin) – Ort weiße Kirche, Steinarplatz (ST-28); Regel Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027
+- **neu:** Notarztdienst am Tag (termin) – Ort Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug; Regel Freitag bis Sonntag, 7 bis 19 Uhr, alle vier Wochen ab dem 04.01.2027
+- **neu:** Notarztdienst in der Nacht (termin) – Ort Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug; Regel Montag bis Donnerstag, 19 bis 7 Uhr, alle vier Wochen ab dem 18.01.2027
+- **neu:** Peugeot (Peugeot E-208 GTi) (fahrzeug) – Typ Peugeot E-208 GTi
+- **neu:** Ärztin im Medical Car (termin) – Ort Glenhaven Ring; Regel Samstag und Sonntag der Rennwochenenden der Tourenwagen
+
 ## 2026-12-28 · `1224232a` Firbrook II: Kurzprofilbände Umfeld Simon Bartel und Umfeld Josefine Moulin (Entwurf)
 
 **Personen** (21)
