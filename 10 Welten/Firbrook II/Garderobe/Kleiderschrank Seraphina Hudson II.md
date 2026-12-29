@@ -6,9 +6,9 @@ aliases: []
 tags: [firbrook, kleiderschrank]
 dokumentart: kanon
 ---
-# Kleiderschrank Notärztin
+# Kleiderschrank Seraphina Hudson
 
-**Figur:** die Notärztin, Name *(offen)*
+**Figur:** Seraphina Hudson
 
 **Stilbeschreibung & Farbpalette**
 
