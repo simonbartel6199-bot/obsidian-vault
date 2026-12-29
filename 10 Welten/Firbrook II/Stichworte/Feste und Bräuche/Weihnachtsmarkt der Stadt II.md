@@ -69,6 +69,8 @@ Sanitätsdienst auf dem Weihnachtsmarkt
   - [[Gebaeudefuehrer II#ST-45 · Heizkraftwerk · B|Gebaeudefuehrer › ST-45 · Heizkraftwerk · B]]
 - [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]
   - [[Kurzprofile_Umfeld_Josefine_Moulin II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Josefine_Moulin › IV · Beruf und Alltag]]
+- [[Kurzprofile_Umfeld_Seraphina_Hudson II|Kurzprofile_Umfeld_Seraphina_Hudson]]
+  - [[Kurzprofile_Umfeld_Seraphina_Hudson II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Seraphina_Hudson › IV · Beruf und Alltag]]
 - [[Kurzprofile_Umfeld_Simon_Bartel II|Kurzprofile_Umfeld_Simon_Bartel]]
   - [[Kurzprofile_Umfeld_Simon_Bartel II#IV · Beruf und Alltag|Kurzprofile_Umfeld_Simon_Bartel › IV · Beruf und Alltag]]
 - [[Natur-und-Klimaband II|Natur-und-Klimaband]]
