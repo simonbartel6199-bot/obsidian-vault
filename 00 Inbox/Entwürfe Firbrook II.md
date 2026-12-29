@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**21 Entwürfe, 70 offene Punkte in 14 Dateien.**
+**25 Entwürfe, 75 offene Punkte in 15 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -73,6 +73,20 @@ dokumentart: arbeit
 | 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
 | 3 · Wohnorte | 48 | offen | Die übrigen *(offen)*. |
 | 4 · Wege | 52 | offen | *(offen)* |
+
+## Bände/Kurzprofile_Umfeld_Fiora_Lozano.md (9)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| Übersicht | 16 | Entwurf | *(Entwurf)* |
+| Übersicht | 20 | offen | / Gianna Lozano / 47 / Fioras Mutter / *(offen)* / |
+| Übersicht | 21 | offen | / Harper Lozano / 22 / Fioras jüngere Schwester und beste Freundin / *(offen)* / |
+| Übersicht | 22 | offen | / Tabea Cordier / 29 / Fioras Freundin aus dem Ford-Team / *(offen)* / |
+| Gianna Lozano | 28 | Entwurf | *(Entwurf)* |
+| Harper Lozano | 75 | Entwurf | *(Entwurf)* |
+| Tabea Cordier | 118 | Entwurf | *(Entwurf)* |
+| III · Wesen | 143 | offen | *(offen)* |
+| V · Herkunft und Familie | 151 | offen | *(offen)* |
 
 ## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
 
