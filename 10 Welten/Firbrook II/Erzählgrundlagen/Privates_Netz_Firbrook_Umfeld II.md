@@ -74,3 +74,21 @@ dokumentart: kanon
 | Josefine → Jules Vincent (41) | der Cheeseburger im Royale, ihre große Ausnahme beim Fleisch |
 | Josefine → Cristina Costa (44) | Eis im Sommer, Waffeln im Winter |
 | Josefine → Bríd Daly (76) | die Fiddle auf der Ringbrücke, zu der Josefine ihre Freundin wie zufällig führt |
+
+## 4 · Seraphina Hudson
+
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Seraphina ↔ Graham Hudson (62) | ihr Vater, Seenotretter, lebt außerhalb des Tals, in der Hafenstadt, aus der sie kommt; antwortet in der Familiengruppe als Letzter und mit einem einzigen Wort |
+| Seraphina ↔ Joshua Hudson (34) | ihr Bruder, Musiklehrer, lebt außerhalb des Tals; hat ihr die ersten Griffe auf der Gitarre gezeigt und behält die Band für sich |
+| **Freunde** | |
+| Seraphina ↔ Blair Lindsay (31) | ihre engste Freundin, Malerin ein paar Häuser weiter; hat die Hornhaut an Seraphinas Hand längst bemerkt und nie gefragt |
+| Seraphina ↔ Maïka Robin (26) | aus der weißen Kirche; ab und zu ein Spaziergang am Kanal |
+| **Arbeit und Ehrenamt** | |
+| Seraphina → Dr. Priscilla McCulloch (60) | ihre Chefärztin; weiß, dass Seraphina in den Rettungshubschrauber und auf das Medical Intervention Car will |
+| **Bekanntschaften** | |
+| Seraphina ↔ Mildred Redfern (77) | vermietet ihr in Klosterbrunn den Scheunenplatz mit Wallbox und möchte einmal mitfahren |
+| **Am Weg** | |
+| Seraphina → Innes Lindsay (34) | ein kleiner Whisky an der Bar der Säumerstube, mit Erklärung |
+| Seraphina → Tjark Eriksson (36) | die Forelle am Freitag oder Samstag; dass Süßwasserfisch für sie kein richtiger Fisch ist, hat sie ihm nie gesagt |

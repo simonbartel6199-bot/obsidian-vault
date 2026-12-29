@@ -600,6 +600,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Am Speicherufer | Cerys Owen (34), Café am Steg |
 | Am Speicherufer | Nora Hesse (22), Studentin an der Isla-Hochschule |
 | Am Speicherufer | Blair Lindsay (31), Malerin |
+| Am Speicherufer | Seraphina Hudson (30), Notärztin am Klinikum Firbrook ([[Vollprofil_Seraphina_Hudson II\|Vollprofil]]) |
 | Am Speicherufer | Antoine Avril (36), Galerie am Speicherufer |
 | Am Speicherufer | Dylan Griffiths (29), Fotograf |
 | Am Speicherufer | Till Sutcliffe (34), Ruderbootverleih |
@@ -614,7 +615,7 @@ Die Menschen der Neustadt stehen im **Buch der Menschen Firbrooks**, Abschnitt N
 | Wochenmarkt | Misty Toe (29), Floristin, Stand Blumen, im Advent Mistelzweige |
 | Lichter in der Stadt | Lars Krismes (38), Lichtertechniker der Stadtwerke |
 
-**80 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 45 Frauen und 35 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
+**81 Benannte** in den fünf Teilgebieten, auf dem Wochenmarkt und bei den Lichtern der Stadt; 46 Frauen und 35 Männer, von 16 bis 85 Jahren (Viertelmedian 47, Gesellschaftsstruktur Kap. 1).
 
 ---
 

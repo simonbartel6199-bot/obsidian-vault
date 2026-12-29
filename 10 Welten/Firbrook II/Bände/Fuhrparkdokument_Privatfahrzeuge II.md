@@ -11,11 +11,11 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel und die beiden Fahrzeuge von Josefine Moulin, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die Corvette #87 von FBM Racing.
+**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin und das Auto von Seraphina Hudson, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu drei Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die Corvette #87 von FBM Racing.
 
 **Es regelt nicht:** die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs ([[Fuhrparkdokument_MacPherson_Hof II|Fuhrparkdokument MacPherson-Hof]]).
 
-**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
+**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
 
 ---
 
@@ -27,8 +27,9 @@ dokumentart: kanon
 | Land Cruiser | Heathcote Schornsteinfeger, gefahren von Simon Bartel | Geländewagen, Arbeitsauto | — | Toyota Land Cruiser, Baureihe 250 | 4,93 m lang | — | *(offen)* |
 | Campervan | Josefine Moulin | Campingbus | 2026 | Ahorn Camp CV 560 auf Renault Master | 5,68 × 2,08 × 2,60 m | zulässiges Gesamtgewicht 3.500 kg | Haselweg 12, auf dem Hof |
 | Opel Rocks | Josefine Moulin | Leichtkraftfahrzeug, elektrisch | — | Opel Rocks GS | — | — | Haselweg 12, unten in der Scheune |
+| Peugeot | Seraphina Hudson | Kleinwagen, elektrisch | — | Peugeot E-208 GTi | — | — | Klosterbrunn, Scheune von Mildred Redfern |
 
-**Vier Fahrzeuge:** drei private und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
+**Fünf Fahrzeuge:** vier private und ein Arbeitsauto, das dem Betrieb gehört; dazu die drei Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -66,6 +67,16 @@ dokumentart: kanon
 - **Laden:** rund 4 Stunden an jeder Haushaltssteckdose, das Kabel ist 3 m lang und fest eingebaut.
 - **Ausführung:** Aktiv Grau mit schwarzem Dach; zwei Sitze, gegenläufig öffnende Türen, Panorama-Glasdach, Radkappen.
 - **Besonderheiten:** Leichtkraftfahrzeug, ab 15 Jahren mit Führerschein der Klasse AM. In der Stadt steht er meistens am Rhiannonring.
+
+### Seraphina Hudson
+
+#### Peugeot · Peugeot E-208 GTi · elektrischer Kleinwagen, auf drei Jahre geleast · Stellplatz Klosterbrunn, in der Scheune von Mildred Redfern
+
+- **Antrieb:** Elektromotor an der Vorderachse, 207 kW (281 PS), 345 Nm, mechanisches Sperrdifferenzial; in 5,5 Sekunden auf 100 km/h.
+- **Batterie und Laden:** 51 kWh, Reichweite 350 bis 374 km, Verbrauch 16,0 bis 17,2 kWh auf 100 km; zu Hause an der Wallbox mit 11 kW, an der Schnellladesäule in 27 Minuten von 20 auf 80 Prozent.
+- **Fahrwerk:** 30 mm tiefergelegt, verbreiterte Spur, Bremsscheiben vorn mit 355 mm Durchmesser, 18-Zoll-Räder; im Winter auf Winterreifen.
+- **Ausführung:** Agueda Gelb Metallic mit schwarzem Dach, ein grelles Gelb mit einem Stich ins Grüne; Sportsitze, rote Gurte und roter Teppich, kleines Lenkrad mit Alcantara.
+- **Besonderheiten:** Bei starkem Schneefall bleibt er in der Scheune. Wer mitfährt, darf über die Lautstärke verhandeln, über die Musik nicht.
 
 ---
 

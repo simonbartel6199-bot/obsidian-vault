@@ -201,7 +201,9 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 **Nora Hesse (22), Studentin an der Isla-Hochschule** — wohnt zu dritt in einem Speicher und bedient an den Wochenenden bei Owen. Fährt mit dem Rad über die Salzbrücke zur Hochschule und ist trotzdem jeden Morgen zu spät.
 
-**Blair Lindsay (31), Malerin** — Atelier im obersten Geschoss eines Speichers, malt die Dächer der Neustadt vom Kranbalken aus. Verkauft nur im Advent, dann aber alles, und lebt den Rest des Jahres davon. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Blair Lindsay (31), Malerin** — Atelier im obersten Geschoss eines Speichers, malt die Dächer der Neustadt vom Kranbalken aus. Verkauft nur im Advent, dann aber alles, und lebt den Rest des Jahres davon. Im Advent mit einem Stand auf dem Weihnachtsmarkt. Befreundet mit Seraphina Hudson, die ein paar Häuser weiter unter dem Dach wohnt.
+
+**Seraphina Hudson (30), Notärztin am Klinikum Firbrook** — Fachärztin für Anästhesie, wohnt seit Anfang 2026 in der Dachwohnung eines alten Speichers und lacht angeblich nie; alles Weitere im [[Vollprofil_Seraphina_Hudson II|Vollprofil]].
 
 **Antoine Avril (36), Galerie am Speicherufer** — hat den unteren Speicher, in dem früher Korn lag, zur Galerie gemacht, nachmittags offen. Stellt Lindsay aus und Fotografien von Griffiths und schwört, dass es manchmal noch nach Korn riecht.
 
@@ -221,7 +223,7 @@ Gottfried Faber bemalt die Kugeln seines Sohnes. Voss legt Davies die Leseliste 
 
 #### Leise Verbindungen
 
-Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griffiths aus. Bouchard trinkt jeden Morgen seinen Kaffee bei Owen und sagt ihr, wie hoch das Wasser steht; Sutcliffe fragt ihn danach. Sherwood füttert die Enten, die Owen nicht will. Buktu schreibt in Owens Café.
+Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griffiths aus. Hudson schläft an freien Nachmittagen auf dem alten Sofa in Lindsays Atelier ein. Bouchard trinkt jeden Morgen seinen Kaffee bei Owen und sagt ihr, wie hoch das Wasser steht; Sutcliffe fragt ihn danach. Sherwood füttert die Enten, die Owen nicht will. Buktu schreibt in Owens Café.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Neustadt, Abschnitt 2.5.*
 
@@ -251,7 +253,7 @@ Hesse bedient bei Owen, Holden macht ihre Tassen. Avril stellt Lindsay und Griff
 
 ---
 
-**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, und der Fraktionsvorsitzenden der Bürgerliste siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen und einer Bankangestellten der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde, der Wirtin vom Kuppelblick und der Wirtin der Weinstube im Ratskeller siebzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Élodie und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 80, davon 45 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
+**Verteilung Neustadt.** Je zehn Benannte in den fünf Teilgebieten, in den Gassen mit den fünf Handwerkern, und der Fraktionsvorsitzenden der Bürgerliste siebzehn, am Hauptplatz mit dem Leiter der Tourist-Information, den beiden Vorständinnen und einer Bankangestellten der Sparkasse, der Fraktionsvorsitzenden der Altstadtfreunde, der Wirtin vom Kuppelblick und der Wirtin der Weinstube im Ratskeller siebzehn, an der Untertorstraße mit der Museumsleiterin, dem Leiter der Stadtbibliothek, der Fraktionsvorsitzenden von Tal und Gast, der Angestellten der Boutique Élodie und dem Wirt der Säumerstube fünfzehn, an der Diviciacosstraße mit der Verlegerin, dem Chefredakteur, der Lokalreporterin dem Leserbriefschreiber und der Reporterin des Herald fünfzehn, am Speicherufer mit der Notärztin elf, dazu fünf auf dem Wochenmarkt und der Lichtertechniker der Stadtwerke: 81, davon 46 Frauen und 35 Männer; Alter von 16 bis 85. **Scherznamen** je einer in jedem Teilgebiet: Melitta Mann, Karsten Bier, Kurt C. Hose, Gerd Nehr, Tim Buktu; dazu Misty Toe auf dem Wochenmarkt und Lars Krismes.
 
 ---
 
@@ -991,7 +993,7 @@ Wolstenholme und Mnese sitzen morgens im Café von Moorhouse, er hört, sie schl
 
 *Steinhäuser hinter Trockenmauern, Wiesen und Wäldchen, Grundschule im kleinen Stadtwald*
 
-**Mildred Redfern (77), Bewohnerin** — wohnt seit fünfzig Jahren im selben Cottage mit Glyzinie über der Tür und vermietet das Dachzimmer an Studierende, „damit oben jemand lacht“. Kennt jede Rosensorte der Straße und schneidet im März die Hecken der Nachbarn mit, ob sie wollen oder nicht.
+**Mildred Redfern (77), Bewohnerin** — wohnt seit fünfzig Jahren im selben Cottage mit Glyzinie über der Tür und vermietet das Dachzimmer an Studierende, „damit oben jemand lacht“. Kennt jede Rosensorte der Straße und schneidet im März die Hecken der Nachbarn mit, ob sie wollen oder nicht. In der steinernen Scheune hinter dem Cottage hat Seraphina Hudson einen Platz mit Wallbox gemietet ([[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil, Kapitel VI]]); den grellgelben Peugeot fand Mildred zuerst sehr laut, inzwischen fragt sie, wann sie einmal mitfahren darf.
 
 **Jamie Walters (58), Pilot und Stationsleiter der Luftrettungsstation** — fliegt seit über 25 Jahren den Rettungshubschrauber im Tal und wohnt in einem Cottage nahe der Station am Westrand; kommt jedes Jahr zur Jahresversammlung der Bergwacht.
 

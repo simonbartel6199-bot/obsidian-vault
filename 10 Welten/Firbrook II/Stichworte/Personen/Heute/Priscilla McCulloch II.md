@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Kim Johnstone (44)
 
 ## Verbunden mit
-- [[Kim Johnstone II|Kim Johnstone]]
+- [[Seraphina Hudson II|Seraphina Hudson]] · [[Kim Johnstone II|Kim Johnstone]]
 
 ## Fundstellen
 - [[Themenband_Gesundheitsversorgung II#2 · Das Krankenhaus|Themenband_Gesundheitsversorgung › 2 · Das Krankenhaus]]

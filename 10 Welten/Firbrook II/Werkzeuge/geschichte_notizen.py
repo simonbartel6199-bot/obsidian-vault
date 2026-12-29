@@ -55,6 +55,10 @@ JAHR=re.compile(r'(\d{1,2}\.\d{3}|\d{1,4})(?:–\d{1,4})? v\. Chr\.'          # 
 # Vornamen, die in einem Band zu einer heutigen Person gehören (voller Name steht dort):
 # dort zählt der Vorname allein nicht als Nennung der historischen Person (z. B. Nuala, Dónal MacPherson).
 HEUTIG={b:{v.split()[0] for v in LEBEND0 if ' ' in v and v in tx and re.search(r'(?<![\w-])'+re.escape(v)+r'(?![\w-])',tx)} for b,tx in TEXT.items()}
+# Familie der Hauptfiguren außerhalb des Tals (kein Eintrag in personen.json): „Graham Hudson (62)“ im Vollprofil oder im Privaten Netz.
+for b,tx in TEXT.items():
+    if b.startswith(('Vollprofil_','Privates_Netz_')):
+        HEUTIG[b]|=set(re.findall(r"(?<![\w-])([A-ZÄÖÜÉ][\w’'-]+) [A-ZÄÖÜ][\w’'-]+ \(\d{1,3}\)",tx.replace('**','')))
 def jahr_am_namen(t,such):
     """Jahreszahl der Fundstelle, die dem Namen am nächsten steht; v. Chr. negativ."""
     pos=[m.start() for s in such for m in re.finditer(r'(?<![\w-])'+re.escape(s)+r'(?![\w-])',t)]

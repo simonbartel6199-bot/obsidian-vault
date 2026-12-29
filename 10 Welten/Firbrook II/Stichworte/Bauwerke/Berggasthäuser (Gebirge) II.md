@@ -37,3 +37,5 @@ Baujahre 1932 (Berggasthaus Salzpass), 1936 (Pilgerhaus), 1938 (Berggasthaus Ede
   - [[Gebaeudefuehrer II#ST-49 · Berggasthäuser · E|Gebaeudefuehrer › ST-49 · Berggasthäuser · E]]
 - [[Organisationsband_Bergbahnen II|Organisationsband_Bergbahnen]]
   - [[Organisationsband_Bergbahnen II#13 · Verhältnis zu anderen Organisationen|Organisationsband_Bergbahnen › 13 · Verhältnis zu anderen Organisationen]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#X · Lieblingsorte und Hobbys|Vollprofil_Seraphina_Hudson › X · Lieblingsorte und Hobbys]]

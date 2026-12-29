@@ -24,11 +24,12 @@ tags: [firbrook, stichwort, person, entwurf]
 - Atelier im obersten Geschoss eines Speichers, malt die Dächer der Neustadt vom Kranbalken aus
 - Verkauft nur im Advent, dann aber alles, und lebt den Rest des Jahres davon
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
+- Befreundet mit Seraphina Hudson, die ein paar Häuser weiter unter dem Dach wohnt
 - Neustadt, Speicherufer
 - Atelier offen, die Kinder malen Sterne für die Fenster
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Antoine Avril II|Antoine Avril]] · [[Dylan Griffiths II|Dylan Griffiths]] · [[Speicherufer II|Speicherufer]]
+- [[Neustadt II|Neustadt]] · [[Antoine Avril II|Antoine Avril]] · [[Dylan Griffiths II|Dylan Griffiths]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Speicherufer II|Speicherufer]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch_der_Menschen_Firbrook › Am Speicherufer]]

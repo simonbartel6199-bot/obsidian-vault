@@ -143,6 +143,7 @@ dokumentart: kanon
 | Simon Bartel ↔ Ricky Trickle | Freunde aus dem Rennteam; er malt ihr etwas neben die Kreideschrift am Werkstatttor (Candlewick) |
 | Simon Bartel ↔ Cole Bobby | Renningenieure im selben Team; streiten über Zehntelsekunden und teilen danach den letzten Kaffee (Candlewick) |
 | Simon Bartel ↔ Josefine Moulin | beste Freunde seit der Realschule (Unterstadt) |
+| Simon Bartel ↔ Seraphina Hudson | Bekannte aus der Gemeinde und von der Rennstrecke; reden über das Wetter, die Strecke und die Predigt (Neustadt) |
 
 ### Bei den Stadtwerken
 

@@ -50,3 +50,21 @@ dokumentart: kanon
 | **Schriftliche Nachrichten** | Viel, sofort und in mehreren Teilen. Herzen, Blumen und Schmetterlinge stehen in jeder Zeile, Großbuchstaben bei allem, was sie toll findet: „OMG WIE CUTE 🌸🦋💕“. Ist sie gekränkt, fehlen die Smileys, und es steht nur noch „Alles gut.“ da, mit Punkt. Mit Simon schreibt sie kaum Wörter, da reichen Sticker und Memes. |
 
 *Profil: [[Vollprofil_Josefine_Moulin II#XV · Eigenheiten auf einen Blick|Vollprofil Josefine, Kapitel XV]]*
+
+### Seraphina Hudson
+
+| Kerndaten | |
+|---|---|
+| **Geboren** | 29. Februar 1996 |
+| **Wohnort** | Neustadt, Speicherufer |
+| **Im Tal** | Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook |
+| **Sprache** | Hochdeutsch, müde oder wütend mit Anklang an die Küste |
+
+| Stimme | |
+|---|---|
+| **Sprachmuster** | Ruhig, tief, geradeaus. Kurze Hauptsätze, viele Fragen, und den Unsinn trägt sie im selben Ton vor wie einen Befund. Eine Pointe erklärt sie nie. Unter Druck redet sie mehr als sonst, dann aber nur noch in Ansagen. Sie spricht Hochdeutsch. Ist sie müde oder wütend, klingt die Küste durch, mit „nich“, „dat“ und „wat“, und die Sätze werden noch kürzer. |
+| **Referenzsatz** | „Weiß nich, ob wir dat heute noch schaffen.“ So klingt sie nur müde oder wütend. Sonst sagt sie den Satz in reinem Hochdeutsch und fragt danach: „Um einen Kaffee?“ |
+| **Beispielsätze** | (am Bett vor der Narkose, der Patient zittert) „Erzählen Sie mir von Ihrem Hund. Und lassen Sie die schlechten Seiten nicht weg.“ · (im Einsatz, die Hände schon am Patienten) „Ich lege jetzt einen Zugang. Das piekst. Danach wird es besser.“ · (jemand sagt, sie könne ruhig einmal lächeln) „Das war gerade eins.“ · (ein Autofahrer steht in der Rettungsgasse, sehr höflich) „Bleiben Sie ruhig stehen. Ich richte dem Patienten aus, dass Sie es eilig hatten.“ · (nach der vierten Nacht, Blair fragt, ob sie noch mitkommt) „Nee. Ich weiß nich mal mehr, wat für'n Tag is.“ |
+| **Schriftliche Nachrichten** | Fast keine, sie ruft zurück. In der Familiengruppe schreibt sie Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“ Muss sie doch einmal antworten, steht da „Ruf dich an.“, mit Punkt und ohne Uhrzeit. Emojis benutzt sie nicht. Sie verschickt lieber ein Foto ohne jede Erklärung. |
+
+*Profil: [[Vollprofil_Seraphina_Hudson II#XV · Eigenheiten auf einen Blick|Vollprofil Seraphina, Kapitel XV]]*

@@ -33,3 +33,5 @@ Berggasthaus (Kategorie III) · Passhöhe des Salzpasses, ca. 2.167 m
   - [[Haltestellenregister II#2 · Passbusse|Haltestellenregister › 2 · Passbusse]]
 - [[Themenband_Sehenswuerdigkeiten_und_Tourismus II|Themenband_Sehenswuerdigkeiten_und_Tourismus]]
   - [[Themenband_Sehenswuerdigkeiten_und_Tourismus II#7 · Bergbahnen und Gebirge|Themenband_Sehenswuerdigkeiten_und_Tourismus › 7 · Bergbahnen und Gebirge]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#X · Lieblingsorte und Hobbys|Vollprofil_Seraphina_Hudson › X · Lieblingsorte und Hobbys]]

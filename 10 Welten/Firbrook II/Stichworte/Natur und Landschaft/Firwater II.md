@@ -144,3 +144,6 @@ Fluss, *die* Firwater, 28 m; nach dem Tal benannt · aus dem Kranichsee durch di
   - [[Viertelband_Klosterbrunn II#13 · Menschen|Viertelband_Klosterbrunn › 13 · Menschen]]
 - [[Viertelband_Unterstadt II|Viertelband_Unterstadt]]
   - [[Viertelband_Unterstadt II#1349 und 1372 · Pest und Hochwasser|Viertelband_Unterstadt › 1349 und 1372 · Pest und Hochwasser]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#X · Lieblingsorte und Hobbys|Vollprofil_Seraphina_Hudson › X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil_Seraphina_Hudson › XIV · Typischer Alltag]]

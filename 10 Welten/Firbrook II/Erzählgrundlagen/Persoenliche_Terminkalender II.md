@@ -21,7 +21,7 @@ dokumentart: register
 
 **Arten:** *formelbasiert* (der Normalfall, „jeden Dienstag“) · *fest* (immer gleiches Datum) · *beweglich* (Kirchenjahr) · *lose* (bewusst ohne festen Tag).
 
-**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
+**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
 
 ---
 
@@ -69,12 +69,47 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ---
 
-## 3 · Geburtstage
+## 3 · Seraphina Hudson
 
-Alle *fest*, jedes Jahr am selben Tag.
+### Laufende Termine
+
+Der Dienstplan läuft in vier Wochen: OP, Notarzt am Tag, Intensivstation, Notarzt in der Nacht. Nur der Dienst im OP fällt an Feiertagen aus.
+
+**Montag bis Freitag, 7 bis 15:30 Uhr, alle vier Wochen ab dem 28.12.2026, außer an Feiertagen — Dienst im OP** · Klinikum Firbrook (ST-31) · Klinikum Firbrook · *formelbasiert* · [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil Seraphina, Kap. XIV]]
+
+**Freitag bis Sonntag, 7 bis 19 Uhr, alle vier Wochen ab dem 04.01.2027 — Notarztdienst am Tag** · Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug · Klinikum Firbrook · *formelbasiert* · [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil Seraphina, Kap. XIV]]
+
+**Dienstag bis Freitag, 7 bis 15:30 Uhr, alle vier Wochen ab dem 11.01.2027 — Dienst auf der Intensivstation** · Klinikum Firbrook (ST-31) · Klinikum Firbrook · *formelbasiert* · [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil Seraphina, Kap. XIV]]
+
+**Montag bis Donnerstag, 19 bis 7 Uhr, alle vier Wochen ab dem 18.01.2027 — Notarztdienst in der Nacht** · Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug · Klinikum Firbrook · *formelbasiert* · [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil Seraphina, Kap. XIV]]
+
+**Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+
+**Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 — der lange Tisch, das gemeinsame Essen der Gemeinde** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+
+### Jahreslauf
+
+**Samstag und Sonntag der Rennwochenenden der Tourenwagen — Ärztin im Medical Car** · Glenhaven Ring · Automobilclub Salzpass · *fest* (je Sommer gesetzt) · [[Rennkalender II#Kapitel 1 · Rahmen|Rennkalender, Kap. 1]]
+
+Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr. Sonntag Rennen 2 um 11 Uhr.
+
+| Lauf | Sommer 2027 | Sommer 2028 |
+|---|---|---|
+| 1. Lauf | Sa/So 03./04.07.2027 | Sa/So 01./02.07.2028 |
+| 2. Lauf | Sa/So 28./29.08.2027 | Sa/So 26./27.08.2028 |
+| 3. Lauf, Saisonfinale | Sa/So 25./26.09.2027 | Sa/So 30.09./01.10.2028 |
+
+Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
+
+---
+
+## 4 · Geburtstage
+
+Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schalttag als 1. März.
 
 | Datum | Wer | Profil |
 |---|---|---|
 | 6. Januar | Simon Bartel (1999) | [[Vollprofil_Simon_Bartel II\|Vollprofil Simon]] |
 | 10. Februar | Josefine Moulin (2001) | [[Vollprofil_Josefine_Moulin II\|Vollprofil Josefine]] |
+| 29. Februar | Seraphina Hudson (1996) | [[Vollprofil_Seraphina_Hudson II\|Vollprofil Seraphina]] |
 | 30. April | Joëlle Moulin (1982), Josefines Mutter | [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie\|Vollprofil Josefine, Kap. V]] |

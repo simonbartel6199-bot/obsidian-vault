@@ -139,3 +139,5 @@ Kanal, 8 m, Seitenarm der Firwater · durch den inneren Teil der Stadt
   - [[Viertelband_Neustadt II#8 · Gefahrenabwehr|Viertelband_Neustadt › 8 · Gefahrenabwehr]]
   - [[Viertelband_Neustadt II#Der Tag|Viertelband_Neustadt › Der Tag]]
   - [[Viertelband_Neustadt II#Zu Klosterbrunn: Krankenhaus und Kloster|Viertelband_Neustadt › Zu Klosterbrunn: Krankenhaus und Kloster]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil_Seraphina_Hudson › VI · Wohnen]]

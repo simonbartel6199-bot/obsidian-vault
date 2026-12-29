@@ -4121,7 +4121,7 @@ def wer_weiss(geschehen, bis=None):
     return {p for (p,) in db.execute("select von from beziehung where zu=? and art='beteiligt_an'", (geschehen,))}
 
 
-SIEBEN = ["Simon Bartel", "Josefine Moulin"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
+SIEBEN = ["Simon Bartel", "Josefine Moulin", "Seraphina Hudson"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
 
 
 def _vp_person(band):
@@ -4882,13 +4882,14 @@ def selbst():
 def personen_ohne_eintrag(db=None):
     """Namen der Form „Vorname Nachname (Alter)“ in Bänden und Erzählgrundlagen, die keine Person der Datenbank sind:
     [(Name, Bände)]. Vor dem Namen stehende Wörter („Wehrführer Leif Ohrt“) werden abgestreift; gemeldet wird nur, was mit
-    einem Vornamen des Namensvorrats beginnt (Mannschaften wie „IK Skarvik“ nicht)."""
+    einem Vornamen des Namensvorrats beginnt (Mannschaften wie „IK Skarvik“ nicht). Wer laut seiner Zeile „außerhalb des
+    Tals“ lebt (Seraphina Hudsons Familie), braucht keinen Eintrag, bis ein Band die Person führt."""
     db = db or verbindung()
     pers = {n.lower() for (n,) in db.execute("select name from ding where art='person'")} | \
            {a.lower() for (a,) in db.execute("select a.name from alias a join ding d on d.id=a.id where d.art='person'")}
     vor = {n for (n,) in db.execute("select name from name where rolle like 'vorname%' or rolle like 'doppelvorname%'")}
     rx = re.compile(r"(?<![\w])((?:[A-ZÄÖÜÉ][\wäöüéèáíóúñçÁÉÍÓÚ'’-]+ ){1,4}[A-ZÄÖÜÉ][\wäöüéèáíóúñç'’-]+) \((\d{1,3}|\*\d{4})\)")
-    fund = {}
+    fund = {}; fern = set()
     for f in sorted(glob.glob(os.path.join(B, "*.md")) + sorted(glob.glob(os.path.join(ERZ, "*.md")))):
         band = os.path.basename(f)[:-3]
         if band.startswith(("Vorbild", "Namensregister", "Ausnahmenregister")): continue
@@ -4897,8 +4898,10 @@ def personen_ohne_eintrag(db=None):
             kand = [" ".join(w[k:]) for k in range(len(w) - 1)]   # längster zuerst, mindestens zwei Wörter
             if any(k.lower() in pers or re.sub(r"^(Dr|Prof)\. ", "", k).lower() in pers for k in kand): continue
             name = next((k for k in kand if k.split()[0] in vor), None)
-            if name: fund.setdefault(name, []).append(band)
-    return [(n, ", ".join(sorted(set(b)))) for n, b in sorted(fund.items())]
+            if not name: continue
+            fund.setdefault(name, []).append(band)
+            if re.match(r"[^\n]*?lebt[^.;\n]{0,30} außerhalb des Tals", m.string[m.end():]): fern.add(name)
+    return [(n, ", ".join(sorted(set(b)))) for n, b in sorted(fund.items()) if n not in fern]
 
 
 def selbst_bericht(pfad=None):

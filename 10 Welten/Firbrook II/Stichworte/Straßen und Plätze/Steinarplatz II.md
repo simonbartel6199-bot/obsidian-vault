@@ -66,5 +66,7 @@ der Platz vor der alten Kirche, unter den Linden des Kirchhofs
   - [[Themenband_Kitas II#4 · Die kirchlichen Kitas|Themenband_Kitas › 4 · Die kirchlichen Kitas]]
 - [[Vereinsbuch_Handball II|Vereinsbuch_Handball]]
   - [[Vereinsbuch_Handball II#Kapitel 4 · Arena und Trainingshalle|Vereinsbuch_Handball › Kapitel 4 · Arena und Trainingshalle]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#III · Persönlichkeit|Vollprofil_Seraphina_Hudson › III · Persönlichkeit]]
 - [[Vollprofil_Simon_Bartel II|Vollprofil_Simon_Bartel]]
   - [[Vollprofil_Simon_Bartel II#X · Lieblingsorte und Hobbys|Vollprofil_Simon_Bartel › X · Lieblingsorte und Hobbys]]

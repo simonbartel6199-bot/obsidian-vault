@@ -7,3 +7,4 @@ dokumentart: abgeleitet
 
 - [[Vollprofil_Simon_Bartel II|Simon Bartel]]
 - [[Vollprofil_Josefine_Moulin II|Josefine Moulin]]
+- [[Vollprofil_Seraphina_Hudson II|Seraphina Hudson]]

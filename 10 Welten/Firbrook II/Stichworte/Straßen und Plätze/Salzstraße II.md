@@ -74,3 +74,5 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
   - [[Viertelband_Fischerwiek II#Zur Neustadt: durch das Westtor|Viertelband_Fischerwiek › Zur Neustadt: durch das Westtor]]
 - [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
   - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
+- [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
+  - [[Vollprofil_Seraphina_Hudson II#X · Lieblingsorte und Hobbys|Vollprofil_Seraphina_Hudson › X · Lieblingsorte und Hobbys]]

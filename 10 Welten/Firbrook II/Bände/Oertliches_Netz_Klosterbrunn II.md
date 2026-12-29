@@ -150,6 +150,7 @@ dokumentart: kanon
 | Robyn Dawes ↔ Morgane Gittins | richten den Kurpark-Lauf des TV Firbrook 1848 aus, Dawes am Stadion, Gittins als Vorsitzende |
 | Mira Babineau ↔ Marcella Renault | die Stoppuhr ihres Vaters und seine Rennen, Erinnerungen für Miras Arbeit über den Ring (Neelville) |
 | Glenn Heathcote ↔ Simon Bartel | führt den Betrieb am Aubry-Ring, in dem Bartel für Kirchacker zuständig ist (Kirchacker) |
+| Mildred Redfern ↔ Seraphina Hudson | vermietet ihr in der Scheune den Platz mit Wallbox und möchte einmal mitfahren (Neustadt) |
 
 ### Klosteralm
 

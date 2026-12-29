@@ -95,6 +95,7 @@ dokumentart: kanon
 | Till Sutcliffe → Gilbert Bouchard | fragt ihn nach dem Wasserstand, bevor er die Boote hinauslässt |
 | Antoine Avril → Blair Lindsay | stellt ihre Bilder in der Galerie aus; *stärker als* die Verbindung zu Griffiths |
 | Antoine Avril → Dylan Griffiths | stellt seine Fotografien aus |
+| Seraphina Hudson ↔ Blair Lindsay | enge Freundinnen, seit Hudson in ihrer ersten Woche am Speicherufer im Bild stand |
 
 ---
 
@@ -114,6 +115,7 @@ dokumentart: kanon
 | Emil Hinrichs → Dylan Griffiths | klingelt ihn an, wenn er bei Schnee vor sechs mit dem Stativ auf der Salzbrücke steht |
 | Finlay Grant → Alison MacPherson | bezieht das Weidefleisch von ihrem Hof; sie steht mit Käse und Fleisch auf dem Wochenmarkt |
 | Imke Hinrichs → Allan Munro | bezieht ihr Mehl vom Munro-Hof; er steht mit Mehl und Brot auf dem Wochenmarkt |
+| Seraphina Hudson → Innes Lindsay | lässt sich an seiner Bar in der Säumerstube erklären, welchen Whisky sie gerade trinkt |
 | Soren Kjeldsen ↔ Sienna Moretti | beide in der Freiwilligen Feuerwehr an der Hauptwache |
 
 ---
@@ -132,6 +134,11 @@ dokumentart: kanon
 | Fanny Bouquet ↔ Josefine Moulin | ein Paar, zum dritten Mal (Unterstadt) |
 | Léa Fortin ↔ Josefine Moulin | befreundet; legt ihr in der Boutique Élodie alles mit Blümchen zurück (Unterstadt) |
 | Sienna Moretti ↔ Josefine Moulin | befreundet; wetten darauf, wie lange die Ehen halten, für die Moretti den Strauß bindet (Unterstadt) |
+| Seraphina Hudson → Priscilla McCulloch | Fachärztin in der Anästhesie und Intensivmedizin, die McCulloch als Chefärztin führt; fragt einmal im Monat nach dem Rettungshubschrauber |
+| Seraphina Hudson ↔ Maïka Robin | aus der weißen Kirche, seit dem ersten langen Tisch; gehen ab und zu am Kanal spazieren (Fischerwiek) |
+| Seraphina Hudson ↔ Simon Bartel | Bekannte aus der Gemeinde und von der Rennstrecke (Kirchacker) |
+| Seraphina Hudson ↔ Mildred Redfern | mietet in ihrer Scheune den Platz mit Wallbox für den Peugeot (Klosterbrunn) |
+| Seraphina Hudson → Tjark Eriksson | holt sich freitags oder samstags eine Forelle in seiner Räucherei (Fischerwiek) |
 
 ### Ambulante Pflege
 

@@ -24,7 +24,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - gelernter Holzbildhauer; hat die Salzregale für seine Whiskybar aus einem abgerissenen Speicher geholt und aufgearbeitet
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
+- [[Neustadt II|Neustadt]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Untertorstraße II|Untertorstraße]] · [[Salzstraße II|Salzstraße]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Untertorstraße und Salzstraße|Buch_der_Menschen_Firbrook › Untertorstraße und Salzstraße]]

@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1650,
+ "naechste": 1651,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16537,6 +16537,16 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Saunameisterin im Hallenbad; Steinhäuser"
+  },
+  {
+   "id": "F2-P-01650",
+   "seit": "2026-12-29",
+   "name": "Seraphina Hudson",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Seraphina Hudson.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Notärztin am Klinikum Firbrook; Am Speicherufer"
   }
  ],
  "weltjahr": 2026,

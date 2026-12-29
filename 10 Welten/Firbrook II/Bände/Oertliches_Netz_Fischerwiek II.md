@@ -128,6 +128,7 @@ dokumentart: kanon
 | Vanessa Bartel ↔ Simon Bartel | Mutter und Sohn (Kirchacker) |
 | Frédéric Bartel ↔ Simon Bartel | Vater und Sohn (Kirchacker) |
 | Maïka Robin ↔ Simon Bartel | Freunde seit der Kindheit in der weißen Kirche; er spielt in ihrem Kindergottesdienst mit (Kirchacker) |
+| Maïka Robin ↔ Seraphina Hudson | aus der weißen Kirche, seit dem ersten langen Tisch; gehen ab und zu am Kanal spazieren (Neustadt) |
 
 ### Almen im Westen
 

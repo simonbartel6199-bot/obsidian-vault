@@ -30,7 +30,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Mit ihr kann er über Glauben reden, ohne dass es feierlich wird
 
 ## Verbunden mit
-- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Caitlin Hayes II|Caitlin Hayes]] · [[Simon Bartel II|Simon Bartel]] · [[Netzgasse II|Netzgasse]] · [[Luciafest in der Fischerwiek II|Luciafest in der Fischerwiek]]
+- [[Fischerwiek II|Fischerwiek]] · [[Agatha-MacCorquodale-Schulen II|Agatha-MacCorquodale-Schulen]] · [[Caitlin Hayes II|Caitlin Hayes]] · [[Seraphina Hudson II|Seraphina Hudson]] · [[Simon Bartel II|Simon Bartel]] · [[Netzgasse II|Netzgasse]] · [[Luciafest in der Fischerwiek II|Luciafest in der Fischerwiek]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Altwiek|Buch_der_Menschen_Firbrook › Altwiek]]

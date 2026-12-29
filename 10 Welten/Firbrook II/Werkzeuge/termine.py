@@ -107,6 +107,20 @@ def _wt(d):
 def passt(regel, d):
     """True/False, ob die Regel auf das Datum fällt; None, wenn die Regel nicht lesbar ist."""
     r = re.sub(r"\(.*?\)", " ", regel.lower().replace("’", "'")); j = d.year
+    # Dienstplan im Takt: „Montag bis Freitag, …, alle vier Wochen ab dem 28.12.2026“ gilt in der Woche (Mo–So) dieses Datums und
+    # dann alle vier Wochen; davor nie. Er läuft an Feiertagen weiter, außer es steht „außer an Feiertagen“ dabei.
+    # „außer alle vier Wochen ab dem …“ nimmt genau diese Wochen aus. (Seraphina Hudson, 29.12.2026)
+    takt = False
+    m = re.search(r",?\s*(außer )?alle (zwei|drei|vier|fünf|sechs) wochen ab dem (\d{1,2})\.(\d{1,2})\.(\d{4})", r)
+    if m:
+        a = dt.date(int(m[5]), int(m[4]), int(m[3])); a -= dt.timedelta(days=a.weekday())
+        n = {"zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6}[m[2]]
+        drin = d >= a and (d - a).days // 7 % n == 0
+        if drin == bool(m[1]): return False
+        takt = not m[1]; r = r.replace(m[0], "")
+        if takt and "außer an feiertagen" in r:
+            if feiertag(d): return False
+            r = re.sub(r",?\s*außer an feiertagen", "", r)
     # Monatsspannen
     m = re.search(r"(mitte )?(" + "|".join(MON) + r")\s+(?:bis|und)\s+(mitte )?(" + "|".join(MON) + r")", r)
     if m:
@@ -159,7 +173,7 @@ def passt(regel, d):
         tage = {i for i, w in enumerate(WTG) if re.search(r"\b" + w + r"s\b", r)}
         return d.weekday() in tage if tage else True
     # Rennwochenenden selbst: einer Serie oder aller Serien
-    m = re.match(r"\s*rennwochenenden(?: (?:des |der )?(cuprennens|tourenwagen|formelserie))?\b", r)
+    m = re.match(r"\s*(?:samstag und sonntag der )?rennwochenenden(?: (?:des |der )?(cuprennens|tourenwagen|formelserie))?\b", r)
     if m:
         serie = {"cuprennens": "Cuprennen"}.get(m[1], (m[1] or "").capitalize())
         try:
@@ -282,7 +296,7 @@ def passt(regel, d):
         for i, w in enumerate(WTG):
             if re.match(r"\s*(?:(?:montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag)s?\s*(?:und|,)\s*)*" + w, r) and re.search(r"\b" + w + r"s?\b", r[:60]):
                 tage.add(i)
-    if tage: return _wt(d) in tage
+    if tage: return (d.weekday() if takt else _wt(d)) in tage
     if r.strip().startswith(("im winter",)): return d.month in (12, 1, 2)
     return None
 

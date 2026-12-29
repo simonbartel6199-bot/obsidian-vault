@@ -1,6 +1,6 @@
 ---
 typ: kleiderschrank
-figur:
+figur: F2-P-01650
 welt: "[[Firbrook II|Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
@@ -8,7 +8,7 @@ dokumentart: kanon
 ---
 # Kleiderschrank Seraphina Hudson
 
-**Figur:** Seraphina Hudson
+**Figur:** Seraphina Hudson (F2-P-01650) · [[Vollprofil_Seraphina_Hudson II|Vollprofil]]
 
 **Stilbeschreibung & Farbpalette**
 

@@ -19,6 +19,7 @@ dokumentart: kanon
 |---|---|---|
 | [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | *(offen)* | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
 | [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | *(offen)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
+| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | *(offen)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
 
 ## 2 · Notation
 
@@ -36,8 +37,9 @@ dokumentart: kanon
 | Verbindung | Was sie verbindet | Was der andere weiß |
 |---|---|---|
 | Simon ↔ Josefine | beste Freunde seit der Realschule, seit dem Nachruf auf das Klassenmeerschweinchen und dem gemeinsamen Nachsitzen; nie verliebt ineinander | Josefine weiß als Einzige, wie klein er sich in neuer Umgebung manchmal fühlt; Simon weiß als Einziger, dass sie gern so frei wäre wie ihre Mutter |
+| Simon ↔ Seraphina | Bekannte aus der weißen Kirche und von der Rennstrecke; sie reden über das Wetter, die Strecke und die Predigt, und keiner ist sicher, wann der andere scherzt | Seraphina kennt alle Bands auf seinen Shirts und hat es nie gesagt. Dass beide dieselbe Musik hören und bei denselben Konzerten im Lager 9 stehen, weiß keiner von beiden |
 
-Die übrigen *(offen)*.
+Josefine und Seraphina kennen sich noch nicht. Die übrigen *(offen)*.
 
 ## 5 · Konstellationen
 
