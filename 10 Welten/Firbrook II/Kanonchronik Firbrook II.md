@@ -6,6 +6,52 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-29 · `8960d111` Firbrook II: Vollprofil Fiora Lozano im Vault, alle zugehörigen Bände nachgezogen
+
+**Personen** (1)
+
+- Fiora Lozano: Geburtstag – → 2001-09-24; nie – → Salat; Ort Außengebiet Ost → Turoldgasse 9; Ort (Art) Organisation → Wohnung; Ämter 48; 87; Fahrer; Fahrerin, Startnummer 87 → Rennfahrerin; Gassen; 48; 87; Fahrer; Fahrerin, Startnummer 87; Wohnort – → Turoldgasse 9
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Turoldgasse 9 (adresse)
+
+**Fahrzeuge, Teams und Feste** (33)
+
+- **neu:** Autogrammstunde in Le Mans (termin) – Ort Le Mans; Regel Dienstag, 8. Juni 2027, 15:30 bis 17:30 Uhr
+- Corvette #87 (Chevrolet Corvette Z06 GT3.R): Team FBM Racing → –
+- **neu:** Datenbesprechung (termin) – Ort Halle Am Sägewerk 13; Regel Dienstag 10 Uhr
+- **neu:** Erstes Freies Training in Le Mans (termin) – Ort Le Mans; Regel Mittwoch, 9. Juni 2027, 14 bis 17 Uhr
+- **neu:** Fahrerparade in Le Mans (termin) – Ort Le Mans; Regel Freitag, 11. Juni 2027, 16 bis 19 Uhr
+- **neu:** Firestone GT Series, 1. Lauf (termin) – Ort Glenhaven Ring; Regel Samstag, 19. Juni 2027, 15:45 bis 17:45 Uhr
+- **neu:** Firestone GT Series, 3. Lauf (termin) – Ort Glenhaven Ring; Regel Samstag, 21. August 2027, 14 bis 16 Uhr
+- **neu:** Ford #48 (Ford GT41) (fahrzeug) – Typ Ford GT41
+- **neu:** Foto aller Fahrer in Le Mans (termin) – Ort Le Mans; Regel Dienstag, 8. Juni 2027, 11 Uhr
+- **neu:** Hyperpole der Hypercars in Le Mans (termin) – Ort Le Mans; Regel Donnerstag, 10. Juni 2027, 20:45 bis 21:35 Uhr
+- **neu:** Letztes Training in Le Mans (termin) – Ort Le Mans; Regel Donnerstag, 10. Juni 2027, 23 bis 24 Uhr
+- **neu:** Nachttraining in Le Mans (termin) – Ort Le Mans; Regel Mittwoch, 9. Juni 2027, 22 bis 24 Uhr
+- **neu:** Prius (Toyota Prius Plug-in Hybrid) (fahrzeug) – Typ Toyota Prius Plug-in Hybrid
+- **neu:** Qualifying in Le Mans (termin) – Ort Le Mans; Regel Mittwoch, 9. Juni 2027, 19 bis 20 Uhr
+- **neu:** Shelby (Shelby GT500 Fastback) (fahrzeug) – Typ Shelby GT500 Fastback
+- **neu:** Start in Le Mans (termin) – Ort Le Mans; Regel Samstag, 12. Juni 2027, 16 Uhr
+- **neu:** Technische Abnahme in Le Mans, erster Tag (termin) – Ort Le Mans; Regel Freitag, 4. Juni 2027, 10 bis 19 Uhr
+- **neu:** Technische Abnahme in Le Mans, zweiter Tag (termin) – Ort Le Mans; Regel Samstag, 5. Juni 2027, 10 bis 15 Uhr
+- **neu:** Testtag in Le Mans, erste Sitzung mit zehn Pflichtrunden für Neulinge (termin) – Ort Le Mans; Regel Sonntag, 6. Juni 2027, 10 bis 13 Uhr
+- **neu:** Testtag in Le Mans, zweite Sitzung (termin) – Ort Le Mans; Regel Sonntag, 6. Juni 2027, 15:30 bis 18:30 Uhr
+- **neu:** Warm-up in Le Mans (termin) – Ort Le Mans; Regel Samstag, 12. Juni 2027, 12 Uhr
+- **neu:** WEC, 24 Stunden von Le Mans, Rennen am 12. und 13. (termin) – Ort Le Mans; Regel 3. bis 14. Juni 2027
+- **neu:** WEC, 6 Stunden von Fuji, Rennen am 26. (termin) – Ort Fuji; Regel 23. bis 27. September 2027
+- **neu:** WEC, 6 Stunden von Imola, Rennen am 11. (termin) – Ort Imola; Regel 8. bis 12. April 2027
+- **neu:** WEC, 6 Stunden von Silverstone, Rennen am 25. (termin) – Ort Silverstone; Regel 22. bis 26. April 2027
+- **neu:** WEC, 6 Stunden von Spa-Francorchamps, Rennen am 15. (termin) – Ort Spa-Francorchamps; Regel 13. bis 17. Mai 2027
+- **neu:** WEC, 6 Stunden von São Paulo, Rennen am 11. (termin) – Ort São Paulo; Regel 8. bis 12. Juli 2027
+- **neu:** WEC, 8 Stunden am Glenhaven Ring, Rennen am Samstag von 16 bis 24 Uhr (termin) – Ort Glenhaven Ring; Regel 22. bis 24. Juli 2027
+- **neu:** WEC, 8 Stunden von Bahrain, Rennen am 6. (termin) – Ort Bahrain; Regel 4. bis 8. November 2027
+- **neu:** WEC, Katar (termin) – Ort Katar; Regel 18. bis 29. März 2027
+- **neu:** WEC, Lone Star Le Mans, Rennen am 12. (termin) – Ort Austin; Regel 9. bis 13. September 2027
+- **neu:** Zieldurchfahrt in Le Mans (termin) – Ort Le Mans; Regel Sonntag, 13. Juni 2027, 16 Uhr
+- **neu:** Zweites Freies Training in Le Mans (termin) – Ort Le Mans; Regel Donnerstag, 10. Juni 2027, 14:30 bis 17:30 Uhr
+
 ## 2026-12-29 · `e1d4d310` Firbrook II: Siwan Le Corre vertritt Fiora Lozano in der Corvette #87
 
 **Fahrzeuge, Teams und Feste** (1)

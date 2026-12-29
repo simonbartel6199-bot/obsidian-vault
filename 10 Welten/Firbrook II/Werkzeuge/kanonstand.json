@@ -1362,6 +1362,11 @@
 "f": {},
 "name": "Netzgasse 31"
 },
+"F2-A-00243": {
+"art": "adresse",
+"f": {},
+"name": "Turoldgasse 9"
+},
 "F2-B-00001": {
 "art": "bauwerk",
 "f": {
@@ -2972,6 +2977,19 @@
 },
 "name": "Audi #87 (Audi RS 3 LMS TCR)"
 },
+"F2-FZ-00045": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "7,0-l-V8 „Police Interceptor“ (428 cu in) mit zwei Holley-Vierfachvergasern, 265 kW (355 PS), 569 Nm, Viergang-Schaltgetriebe Ford Top Loader, Hinterradantrieb;",
+"art": "Oldtimer",
+"ausfuehrung": "Nightmist Blue, auf Basis des Ford Mustang",
+"baujahr": "1967, als Wrack gekauft und selbst aufgebaut",
+"fahrzeugtyp": "Shelby GT500 Fastback",
+"privat": "Shelby",
+"stellplatz": "Stellplatz Turoldgasse 9, im Stadel hinter dem Haus"
+},
+"name": "Shelby (Shelby GT500 Fastback)"
+},
 "F2-FZ-00051": {
 "art": "fahrzeug",
 "f": {
@@ -2988,8 +3006,7 @@
 "baujahr": "ab 2027",
 "fahrzeugtyp": "Chevrolet Corvette Z06 GT3.R",
 "privat": "Corvette #87",
-"stellplatz": "FBM Racing, Am Sägewerk 13",
-"team": "FBM Racing"
+"stellplatz": "FBM Racing, Am Sägewerk 13"
 },
 "name": "Corvette #87 (Chevrolet Corvette Z06 GT3.R)"
 },
@@ -3068,6 +3085,30 @@
 "stellplatz": "Stellplatz Netzgasse 31, neben dem Haus"
 },
 "name": "Renault 5 (Renault 5 E-Tech, Ausstattung Evolution)"
+},
+"F2-FZ-00062": {
+"art": "fahrzeug",
+"f": {
+"antrieb": "2,0-l-Benziner mit Elektromotor, zusammen rund 164 kW (223 PS), stufenlose Automatik, Frontantrieb; in rund 6,8 Sekunden auf 100 km/h.",
+"art": "Kompaktwagen, Plug-in-Hybrid",
+"ausfuehrung": "Platinum White Pearl, ein Weiß mit silbrigem Schimmer.",
+"baujahr": "fünfte Generation, das Alltagsauto",
+"fahrzeugtyp": "Toyota Prius Plug-in Hybrid",
+"privat": "Prius",
+"stellplatz": "Stellplatz Turoldgasse 9, neben der Holzlege an der Steckdose"
+},
+"name": "Prius (Toyota Prius Plug-in Hybrid)"
+},
+"F2-FZ-00063": {
+"art": "fahrzeug",
+"f": {
+"ausfuehrung": "oben weiß, unten rot, mit gelben Streifen, Heckflügel schwarz.",
+"baujahr": "Saison 2027",
+"fahrzeugtyp": "Ford GT41",
+"privat": "Ford #48",
+"stellplatz": "beim Team Ford Racing"
+},
+"name": "Ford #48 (Ford GT41)"
 },
 "F2-G-00004": {
 "art": "dorf",
@@ -25484,11 +25525,13 @@
 "art": "person",
 "f": {
 "alter": "25",
+"geburtstag": "2001-09-24",
+"nie": "Salat",
 "ort": [
-"Außengebiet Ost"
+"Turoldgasse 9"
 ],
-"ort_art": "Organisation",
-"rolle": "48; 87; Fahrer; Fahrerin, Startnummer 87",
+"ort_art": "Wohnung",
+"rolle": "Rennfahrerin; Gassen; 48; 87; Fahrer; Fahrerin, Startnummer 87",
 "startnummer": [
 "Firestone GT Series #87",
 "WEC #48"
@@ -25496,6 +25539,9 @@
 "team": [
 "FBM Racing",
 "Ford Racing"
+],
+"wohnort": [
+"Turoldgasse 9"
 ]
 },
 "name": "Fiora Lozano"
@@ -29444,6 +29490,238 @@
 "regel": "24. Dezember, 5 bis 13:15 Uhr"
 },
 "name": "Die letzte Tour vor dem Fest"
+},
+"F2-T-00400": {
+"art": "termin",
+"f": {
+"ort": "Halle Am Sägewerk 13",
+"regel": "Dienstag 10 Uhr"
+},
+"name": "Datenbesprechung"
+},
+"F2-T-00401": {
+"art": "termin",
+"f": {
+"ort": "Katar",
+"regel": "18. bis 29. März 2027"
+},
+"name": "WEC, Katar"
+},
+"F2-T-00402": {
+"art": "termin",
+"f": {
+"ort": "Imola",
+"regel": "8. bis 12. April 2027"
+},
+"name": "WEC, 6 Stunden von Imola, Rennen am 11."
+},
+"F2-T-00403": {
+"art": "termin",
+"f": {
+"ort": "Silverstone",
+"regel": "22. bis 26. April 2027"
+},
+"name": "WEC, 6 Stunden von Silverstone, Rennen am 25."
+},
+"F2-T-00404": {
+"art": "termin",
+"f": {
+"ort": "Spa-Francorchamps",
+"regel": "13. bis 17. Mai 2027"
+},
+"name": "WEC, 6 Stunden von Spa-Francorchamps, Rennen am 15."
+},
+"F2-T-00405": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "3. bis 14. Juni 2027"
+},
+"name": "WEC, 24 Stunden von Le Mans, Rennen am 12. und 13."
+},
+"F2-T-00406": {
+"art": "termin",
+"f": {
+"ort": "São Paulo",
+"regel": "8. bis 12. Juli 2027"
+},
+"name": "WEC, 6 Stunden von São Paulo, Rennen am 11."
+},
+"F2-T-00407": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "22. bis 24. Juli 2027"
+},
+"name": "WEC, 8 Stunden am Glenhaven Ring, Rennen am Samstag von 16 bis 24 Uhr"
+},
+"F2-T-00408": {
+"art": "termin",
+"f": {
+"ort": "Austin",
+"regel": "9. bis 13. September 2027"
+},
+"name": "WEC, Lone Star Le Mans, Rennen am 12."
+},
+"F2-T-00409": {
+"art": "termin",
+"f": {
+"ort": "Fuji",
+"regel": "23. bis 27. September 2027"
+},
+"name": "WEC, 6 Stunden von Fuji, Rennen am 26."
+},
+"F2-T-00410": {
+"art": "termin",
+"f": {
+"ort": "Bahrain",
+"regel": "4. bis 8. November 2027"
+},
+"name": "WEC, 8 Stunden von Bahrain, Rennen am 6."
+},
+"F2-T-00411": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Freitag, 4. Juni 2027, 10 bis 19 Uhr"
+},
+"name": "Technische Abnahme in Le Mans, erster Tag"
+},
+"F2-T-00412": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Samstag, 5. Juni 2027, 10 bis 15 Uhr"
+},
+"name": "Technische Abnahme in Le Mans, zweiter Tag"
+},
+"F2-T-00413": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Sonntag, 6. Juni 2027, 10 bis 13 Uhr"
+},
+"name": "Testtag in Le Mans, erste Sitzung mit zehn Pflichtrunden für Neulinge"
+},
+"F2-T-00414": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Sonntag, 6. Juni 2027, 15:30 bis 18:30 Uhr"
+},
+"name": "Testtag in Le Mans, zweite Sitzung"
+},
+"F2-T-00415": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Dienstag, 8. Juni 2027, 11 Uhr"
+},
+"name": "Foto aller Fahrer in Le Mans"
+},
+"F2-T-00416": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Dienstag, 8. Juni 2027, 15:30 bis 17:30 Uhr"
+},
+"name": "Autogrammstunde in Le Mans"
+},
+"F2-T-00417": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Mittwoch, 9. Juni 2027, 14 bis 17 Uhr"
+},
+"name": "Erstes Freies Training in Le Mans"
+},
+"F2-T-00418": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Mittwoch, 9. Juni 2027, 19 bis 20 Uhr"
+},
+"name": "Qualifying in Le Mans"
+},
+"F2-T-00419": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Mittwoch, 9. Juni 2027, 22 bis 24 Uhr"
+},
+"name": "Nachttraining in Le Mans"
+},
+"F2-T-00420": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Donnerstag, 10. Juni 2027, 14:30 bis 17:30 Uhr"
+},
+"name": "Zweites Freies Training in Le Mans"
+},
+"F2-T-00421": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Donnerstag, 10. Juni 2027, 20:45 bis 21:35 Uhr"
+},
+"name": "Hyperpole der Hypercars in Le Mans"
+},
+"F2-T-00422": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Donnerstag, 10. Juni 2027, 23 bis 24 Uhr"
+},
+"name": "Letztes Training in Le Mans"
+},
+"F2-T-00423": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Freitag, 11. Juni 2027, 16 bis 19 Uhr"
+},
+"name": "Fahrerparade in Le Mans"
+},
+"F2-T-00424": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Samstag, 12. Juni 2027, 12 Uhr"
+},
+"name": "Warm-up in Le Mans"
+},
+"F2-T-00425": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Samstag, 12. Juni 2027, 16 Uhr"
+},
+"name": "Start in Le Mans"
+},
+"F2-T-00426": {
+"art": "termin",
+"f": {
+"ort": "Le Mans",
+"regel": "Sonntag, 13. Juni 2027, 16 Uhr"
+},
+"name": "Zieldurchfahrt in Le Mans"
+},
+"F2-T-00427": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Samstag, 19. Juni 2027, 15:45 bis 17:45 Uhr"
+},
+"name": "Firestone GT Series, 1. Lauf"
+},
+"F2-T-00428": {
+"art": "termin",
+"f": {
+"ort": "Glenhaven Ring",
+"regel": "Samstag, 21. August 2027, 14 bis 16 Uhr"
+},
+"name": "Firestone GT Series, 3. Lauf"
 },
 "F2-TM-00001": {
 "art": "team",

@@ -5,7 +5,7 @@ dokumentart: arbeit
 
 *Erzeugt am 2026-12-29 von `Werkzeuge/entwuerfe.py liste` (auch automatisch nach jedem Push). Arbeitsliste, kein Kanon. Freigeben: Simon sagt im Chat, was bestätigt ist; dann `entwuerfe.py freigeben <Datei> --abschnitt "…"`.*
 
-**26 Entwürfe, 77 offene Punkte in 16 Dateien.**
+**26 Entwürfe, 79 offene Punkte in 16 Dateien.**
 
 ## Bände/Kurzprofile_Umfeld_Simon_Bartel.md (22)
 
@@ -57,7 +57,7 @@ dokumentart: arbeit
 | Theodore Blackie | 305 | Entwurf | *(Entwurf)* |
 | III · Wesen | 332 | offen | Er kümmert sich um alle und fragt jeden, wie es ihm geht. Sein Widerspruch: *(offen)*. Was er nicht zeigt: dass er mehr will als die Kita. Er träumt von einer e |
 
-## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (12)
+## Erzählgrundlagen/Projektblatt_Storytelling_Firbrook.md (14)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
@@ -66,13 +66,30 @@ dokumentart: arbeit
 | 2 · Hauptfiguren | 33 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] / 10. Februar 2001 / Rösterin im Café am Platz, ehrenamtlich an der Bar im Lager 9 / *(offen)* / |
 | 2 · Hauptfiguren | 34 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] / 29. Februar 1996 / Fachärztin für Anästhesie und Notärztin am Klinikum Firbrook, an Rennwochenenden Ärztin |
 | 2 · Hauptfiguren | 35 | offen | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] / 1. April 2000 / Müllwerker bei den Stadtwerken, Aushilfe in der Friedhofsgärtnerei Radcliffe / *(offen)* / |
-| 2 · Hauptfiguren | 37 | offen | Die übrigen *(offen)*. |
-| 3 · Wohnorte | 43 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
-| 3 · Wohnorte | 44 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
-| 3 · Wohnorte | 45 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
-| 3 · Wohnorte | 46 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
-| 3 · Wohnorte | 48 | offen | Die übrigen *(offen)*. |
-| 4 · Wege | 52 | offen | *(offen)* |
+| 2 · Hauptfiguren | 36 | offen | / [[Vollprofil_Fiora_Lozano\/Fiora Lozano]] / 24. September 2001 / Rennfahrerin bei FBM Racing in der Corvette #87, dazu Werksfahrerin im Ford #48 in der WEC /  |
+| 2 · Hauptfiguren | 38 | offen | Die übrigen *(offen)*. |
+| 3 · Wohnorte | 44 | offen | / Simon Bartel / *(offen)* / Kirchacker, Holzhaus außerhalb des Aubry-Rings / *(offen)* / |
+| 3 · Wohnorte | 45 | offen | / Josefine Moulin / Haselweg 12 / Unterstadt, graues Steinhaus mit Scheune, zusammen mit ihrer Mutter / *(offen)* / |
+| 3 · Wohnorte | 46 | offen | / Seraphina Hudson / Speicherufer, Hausnummer *(offen)* / Neustadt, Dachwohnung in einem alten Speicherhaus / *(offen)* / |
+| 3 · Wohnorte | 47 | offen | / Levi Keogh / Netzgasse 31 / Fischerwiek, Kammer unter dem Dach im blauen Haus von Forrest Gump / *(offen)* / |
+| 3 · Wohnorte | 48 | offen | / Fiora Lozano / Turoldgasse 9 / Neelville, altes Bauernhaus mit Stadel, zur Miete / *(offen)* / |
+| 3 · Wohnorte | 50 | offen | Die übrigen *(offen)*. |
+| 4 · Wege | 54 | offen | *(offen)* |
+
+## Erzählgrundlagen/Privates_Netz_Firbrook.md (10)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
+| 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
+| 1 · Kerngruppe | 22 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / *(offen)* / Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene  |
+| 1 · Kerngruppe | 23 | offen | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] (26) / *(offen)* / Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre |
+| 1 · Kerngruppe | 24 | offen | / [[Vollprofil_Fiora_Lozano\/Fiora Lozano]] (25) / *(offen)* / Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn |
+| 3 · Was die Gruppe zusammenhält | 35 | offen | *(offen)* |
+| 4 · Die Paare | 45 | offen | / Simon ↔ Fiora / Bekannte vom Ring; Wortgefechte über die Boxenmauer, seit sie in der Box von Firglen Racing die Daten mitlas / Sein schriftlicher Einspruch kl |
+| 4 · Die Paare | 48 | offen | Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Fiora kennt weder Josefine noch Levi. Die übrigen *(offen)*. |
+| 5 · Konstellationen | 52 | offen | *(offen)* |
+| 6 · Spitznamen und Anreden | 56 | offen | *(offen)* |
 
 ## Bände/Kurzprofile_Umfeld_Fiora_Lozano.md (9)
 
@@ -87,19 +104,6 @@ dokumentart: arbeit
 | Tabea Cordier | 118 | Entwurf | *(Entwurf)* |
 | III · Wesen | 143 | offen | *(offen)* |
 | V · Herkunft und Familie | 151 | offen | *(offen)* |
-
-## Erzählgrundlagen/Privates_Netz_Firbrook.md (8)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 1 · Kerngruppe | 20 | offen | / [[Vollprofil_Simon_Bartel\/Simon Bartel]] (27) / *(offen)* / Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Hus |
-| 1 · Kerngruppe | 21 | offen | / [[Vollprofil_Josefine_Moulin\/Josefine Moulin]] (25) / *(offen)* / Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Cam |
-| 1 · Kerngruppe | 22 | offen | / [[Vollprofil_Seraphina_Hudson\/Seraphina Hudson]] (30) / *(offen)* / Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene  |
-| 1 · Kerngruppe | 23 | offen | / [[Vollprofil_Levi_Keogh\/Levi Keogh]] (26) / *(offen)* / Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre |
-| 3 · Was die Gruppe zusammenhält | 34 | offen | *(offen)* |
-| 4 · Die Paare | 45 | offen | Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Die übrigen *(offen)*. |
-| 5 · Konstellationen | 49 | offen | *(offen)* |
-| 6 · Spitznamen und Anreden | 53 | offen | *(offen)* |
 
 ## Bände/Kurzprofile_Umfeld_Seraphina_Hudson.md (6)
 
@@ -138,24 +142,16 @@ dokumentart: arbeit
 |---|---|---|---|
 | 2 · Übersicht | 26 | offen | / Hellcat / Simon Bartel / Limousine / 2025 / Dodge Charger SRT Hellcat / 5,10 × 1,91 × 1,48 m / Leergewicht rund 2.075 kg / *(offen)* / |
 | 2 · Übersicht | 27 | offen | / Land Cruiser / Heathcote Schornsteinfeger, gefahren von Simon Bartel / Geländewagen, Arbeitsauto / — / Toyota Land Cruiser, Baureihe 250 / 4,93 m lang / — / * |
-| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 41 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
-| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 48 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
+| Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* | 43 | offen | #### Hellcat · Dodge Charger SRT Hellcat · 2025 bei Autohaus Webb gekauft · Stellplatz *(offen)* |
+| Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* | 50 | offen | #### Land Cruiser · Toyota Land Cruiser, Baureihe 250 · Arbeitsauto von Heathcote Schornsteinfeger · Stellplatz *(offen)* |
 
 ## Erzählgrundlagen/Projektblatt_Dialog_Firbrook.md (3)
 
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
-| 3.1 · Die Hauptfiguren | 140 | offen | *(offen)* |
-| 3.4 · Die Hauptfiguren im Beruf | 168 | offen | *(offen)* |
-| 4.2 · Wer mit wem auf Augenhöhe redet | 194 | offen | *(offen)* |
-
-## Garderobe/Kleiderschrank Fiora Lozano.md (3)
-
-| Abschnitt | Zeile | Art | Stelle |
-|---|---|---|---|
-| 7 · Tattoos | 192 | offen | Mehrere verbundene Wörter in feiner Schreibschrift, unterschiedlich hohe Buchstaben mit einzelnen langen Ober- und Unterlängen, schmale, gleichmäßige Linien, sc |
-| 7 · Tattoos | 195 | offen | Kleiner Schriftzug, blass, unmittelbar oberhalb des rechten Knies, Wortlaut *(offen)*. |
-| 7 · Tattoos | 198 | offen | Kleines Linienmotiv, dunkel, seitlich am linken Unterschenkel nahe dem Knöchel, Motiv *(offen)*. |
+| 3.1 · Die Hauptfiguren | 142 | offen | *(offen)* |
+| 3.4 · Die Hauptfiguren im Beruf | 170 | offen | *(offen)* |
+| 4.2 · Wer mit wem auf Augenhöhe redet | 199 | offen | *(offen)* |
 
 ## Garderobe/Kleiderschrank Sängerin.md (3)
 
@@ -177,6 +173,12 @@ dokumentart: arbeit
 | Abschnitt | Zeile | Art | Stelle |
 |---|---|---|---|
 | Adressen | 441 | offen | / Bestattungshaus Marechal / Haworthstraße, Hausnummer *(offen)* / |
+
+## Bände/Vollprofil_Fiora_Lozano.md (1)
+
+| Abschnitt | Zeile | Art | Stelle |
+|---|---|---|---|
+| VI · Wohnen | 147 | offen | **Adresse.** Turoldgasse 9. **Grundriss** *(offen)* |
 
 ## Bände/Vollprofil_Levi_Keogh.md (1)
 
