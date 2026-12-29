@@ -61,7 +61,7 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Die Todesanzeige.** Fährt Simon im Hellcat schneller als nötig, hält Josefine sich die Augen zu und diktiert laut ihre eigene Todesanzeige, bis er vom Gas geht.
 - **Das Konzert.** Simon überredet sie ins Lager 9, sie beschwert sich mit Ohrstöpseln zwischen zwei Liedern und kommt beim nächsten Mal wieder mit.
 
-### Simon und sein Umfeld (Entwurf)
+### Simon und sein Umfeld
 
 - **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch.
 - **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft.
@@ -72,7 +72,7 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm.
 - **Die Kleine vom Lackierer.** So nennt Morcant Griffin Cariad Leone seit dem Kart, und sie lässt es nur ihm durchgehen.
 
-### Josefine und ihr Umfeld (Entwurf)
+### Josefine und ihr Umfeld
 
 - **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran.
 - **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten.
@@ -82,9 +82,9 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 - **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden.
 - **Die Aufbahrung.** Josefine pult Rosinen überall heraus und legt sie am Tellerrand in eine Reihe.
 
-### Seraphina und ihr Umfeld (Entwurf)
+### Seraphina und ihr Umfeld
 
-- **Die Familienwetten.** In der Gruppe mit ihrem Vater Graham Hudson und ihrem Bruder Joshua Hudson schreibt Seraphina Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“
+- **Die Familienwetten.** In der Gruppe mit ihrem Vater und ihrem Bruder schreibt Seraphina Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“
 - **Der Bildausschnitt.** Blair schaut jedes Bild von Seraphina an und bemängelt den Bildausschnitt.
 - **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster.
 - **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee.

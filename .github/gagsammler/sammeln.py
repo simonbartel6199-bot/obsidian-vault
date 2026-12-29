@@ -5,7 +5,7 @@
   sammeln.py <vault> --probe    zeigt nur die Zahlen
 
 Die Welten werden nur gelesen. Gelesen wird je Welt:
-  Erzählgrundlagen/Running_Gags_Firbrook.md     je „## “-Kapitel ein Gag (außer „Regeln“)
+  Erzählgrundlagen/Running_Gags_Firbrook.md     je „## “-Kapitel ein Gag (außer „Regeln“ und „Scherznamen“)
   Erzählgrundlagen/Privates_Netz_Firbrook.md    Kapitel mit „Späße“ im Titel, je Spaß „- **Name.** Text“
   Bände/Namensregister_neutral.md               Hinweis „Zurückgehalten“
   Werkzeuge/namen_vorrat.json                   Scherznamen (Abschnitt 8); wer sie trägt, aus Stichworte/Personen
@@ -60,7 +60,7 @@ def leser_gags(welt, suf, wurzel):
     note = f"Running_Gags_Firbrook{suf}"
     out = []
     for titel, inhalt in kapitel(lies(os.path.join(wurzel, "Erzählgrundlagen", note + ".md")), 2):
-        if ohne_nummer(titel) == "Regeln":
+        if ohne_nummer(titel) in ("Regeln", "Scherznamen"):   # Scherznamen haben unten ihre eigene Liste (Simon, 29.12.2026)
             continue
         zeilen = sauber(inhalt).split("\n")
         text = re.sub(r"\n{3,}", "\n\n", "\n".join(z for z in zeilen if not z.startswith("|"))).strip()

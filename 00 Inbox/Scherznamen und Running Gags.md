@@ -7,16 +7,16 @@ dokumentart: arbeit
 
 | Welt | Gags für die Leserschaft | Späße zwischen Figuren | Scherznamen | davon vergeben |
 |---|---|---|---|---|
-| Firbrook II | 21 | 22 | 56 | 43 |
-| Firbrook | 37 | 38 | 55 | 43 |
+| Firbrook II | 17 | 22 | 58 | 45 |
+| Firbrook | 36 | 38 | 55 | 43 |
 
 ## Running Gags für die Leserschaft
 
 ### Firbrook II · Leserschaft
 
-#### Die verdrehten Sprichwörter (Entwurf)
+#### Die verdrehten Sprichwörter
 
-*Firbrook II · [[Running_Gags_Firbrook II#1 · Die verdrehten Sprichwörter (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#1 · Die verdrehten Sprichwörter|Quelle]]*
 
 **Formel.** Levi Keogh liebt Sprichwörter, und keines übersteht den Weg bis zu seinem Mund. Er verdreht sie oder macht aus zweien eines. Irgendwie stimmt es sogar, und trotzdem ist alles daran falsch. Er selbst merkt es nie, und nach einer kurzen Pause nicken die meisten.
 
@@ -31,17 +31,17 @@ dokumentart: arbeit
 > | „Gut Ding will getrunken sein.“ | |
 > | „Eile hat Gold im Mund, aber nicht bei mir.“ | |
 
-#### Wallace und Gromit (Entwurf)
+#### Wallace und Gromit
 
-*Firbrook II · [[Running_Gags_Firbrook II#2 · Wallace und Gromit (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#2 · Wallace und Gromit|Quelle]]*
 
 **Formel.** Wallace Keogh baut im Schuppen Apparate, die einem das Frühstück abnehmen sollen und danach meistens die Küche. Zu allem gibt es bei ihm Käse. Sein Sohn Gromit sagt fast nichts; am Telefon hört man nur, wie er die Stirn runzelt. An den beiden findet niemand im Tal etwas auffällig.
 
 **Wo.** Candlewick, bei Levis Großeltern; Gromit ist weggezogen und meldet sich am Telefon.
 
-#### Forrest Gumps Leben (Entwurf)
+#### Forrest Gumps Leben
 
-*Firbrook II · [[Running_Gags_Firbrook II#3 · Forrest Gumps Leben (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#3 · Forrest Gumps Leben|Quelle]]*
 
 **Formel.** Forrest Gump (84) erzählt jeden Abend sein Leben, und zwar jeden Abend ein anderes. Er war in jedem Krieg dabei, bei jedem großen Ereignis und mit allen befreundet, die je wichtig waren. Erfunden ist davon so gut wie alles. Passen zwei Geschichten nicht zusammen, sagt er, das sei eben ein langer Tag gewesen.
 
@@ -56,17 +56,17 @@ dokumentart: arbeit
 > | Zwei Päpste schulden ihm noch Geld. | |
 > | Eine Raumfahrerin schreibt ihm zu Weihnachten, nur kommt die Karte leider nie an. | |
 
-#### Das Frühstück im Morgenmantel (Entwurf)
+#### Das Frühstück im Morgenmantel
 
-*Firbrook II · [[Running_Gags_Firbrook II#4 · Das Frühstück im Morgenmantel (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#4 · Das Frühstück im Morgenmantel|Quelle]]*
 
 **Formel.** Führt die Tour der Müllabfuhr durch ihre Gasse, hat die Dame im Morgenmantel auf dem Tonnendeckel ein vollständiges englisches Frühstück gedeckt. Beim Abstellen beugt sie sich weit nach vorn. Levi weist sie freundlich darauf hin, dass man gerade alles sieht, und sie bietet ihm frische Milch an. Er trinke morgens keine Milch, sagt er, und erkundigt sich, von welchem Hof sie ist. Den Teller bekommt ein Mann, der zwei Straßen weiter im Freien schläft. Der Ablauf ist fest, und Levi versteht es nie.
 
 **Wo.** Altstadt, frühmorgens auf der Tour. Die Dame und der Mann bleiben ohne Namen.
 
-#### Die Titelseite des Herald (Entwurf)
+#### Die Titelseite des Herald
 
-*Firbrook II · [[Running_Gags_Firbrook II#5 · Die Titelseite des Herald (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#5 · Die Titelseite des Herald|Quelle]]*
 
 **Formel.** Der Chefredakteur schreibt den Aufmacher groß, und dahinter steckt fast nichts. Man liest die Zeile im Vorbeigehen, am Kiosk oder auf einem fremden Küchentisch.
 
@@ -79,17 +79,17 @@ dokumentart: arbeit
 > | „Die Firwater steigt!“ | vier Zentimeter nach zwei Tagen Regen | |
 > | „Rätsel um die Glocke vom Rathaus“ | angekündigte Wartung, das Werk stand am Montagmittag still | |
 
-#### Der Leserbrief der Woche (Entwurf)
+#### Der Leserbrief der Woche
 
-*Firbrook II · [[Running_Gags_Firbrook II#6 · Der Leserbrief der Woche (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#6 · Der Leserbrief der Woche|Quelle]]*
 
 **Formel.** [[Hamish Ouellet II|Hamish Ouellet]] (81) schreibt seit 1971 jede Woche mit der Hand einen Brief an den Herald, immer zur Titelseite. Die Redaktion antwortet jedes Mal höflich und in genau einer Zeile.
 
 **Wo.** Rubrik „Post an den Herald“, Seite 3; [[Themenband_Kultur_und_Medien II#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]].
 
-#### Gefragt am Untertor (Entwurf)
+#### Gefragt am Untertor
 
-*Firbrook II · [[Running_Gags_Firbrook II#7 · Gefragt am Untertor (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#7 · Gefragt am Untertor|Quelle]]*
 
 **Formel.** [[Alisa Pelletier II|Alisa Pelletier]] stellt donnerstags Leuten auf der Straße mit vollem Ernst mehrere Fragen. Gedruckt wird eine Antwort, wörtlich richtig, unter einer der anderen Fragen. Beschwert sich jemand, steht unter dem Brief: „Wir haben Sie richtig zitiert.“
 
@@ -102,121 +102,81 @@ dokumentart: arbeit
 > | Gibt es die Zeit wirklich? | „Seit 1612.“ (Ralph Cartwright) | |
 > | Wer wohnt heute in der Burg? | „Die Rüstung im Rittersaal.“ (Freya Sinclair) | |
 
-#### Der verlorene Handschuh (Entwurf)
+#### Der verlorene Handschuh
 
-*Firbrook II · [[Running_Gags_Firbrook II#8 · Der verlorene Handschuh (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#8 · Der verlorene Handschuh|Quelle]]*
 
 **Formel.** Jeden Montag steht ein einzelner Handschuh bei den Fundsachen im Herald, und jeden Vormittag nennt Antenne Firwater einen. Es ist immer nur einer.
 
 **Wo.** [[Themenband_Kultur_und_Medien II#9 · Die Tageszeitung|Themenband Kultur und Medien, Kapitel 9]], und [[Themenband_Kultur_und_Medien II#11 · Das Lokalradio|Themenband Kultur und Medien, Kapitel 11]].
 
-#### Das verbotene Wort (Entwurf)
+#### Das verbotene Wort
 
-*Firbrook II · [[Running_Gags_Firbrook II#9 · Das verbotene Wort (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#9 · Das verbotene Wort|Quelle]]*
 
 **Formel.** Wer morgens anruft, sobald einer der beiden Moderatoren „Schnee“ sagt, gewinnt. Im Winter fällt das Wort meistens vor sechs.
 
 **Wo.** „Firwater am Morgen“ bei Antenne Firwater, im Hintergrund in Küchen, Bussen und Werkstätten; [[Themenband_Kultur_und_Medien II#11 · Das Lokalradio|Themenband Kultur und Medien, Kapitel 11]].
 
-#### Was war gestern? (Entwurf)
+#### Was war gestern?
 
-*Firbrook II · [[Running_Gags_Firbrook II#10 · Was war gestern? (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#10 · Was war gestern?|Quelle]]*
 
 **Formel.** Das Quiz fragt nur nach dem Vortag: nach dem Tagesgericht der Rathauskantine, dem Pegel um zwölf oder dem Zug mit der Verspätung. Jede Antwort wird mit einem amtlichen Beleg aufgelöst, und alle Beteiligten nehmen es sehr ernst.
 
 **Wo.** Kanal 9, montags bis freitags von 16 bis 17 Uhr, mit [[Morwenna Paradis II|Morwenna Paradis]]; [[Themenband_Kultur_und_Medien II#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]].
 
-#### Die Brille (Entwurf)
+#### Die Brille
 
-*Firbrook II · [[Running_Gags_Firbrook II#11 · Die Brille (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#11 · Die Brille|Quelle]]*
 
 **Formel.** [[Gwilym Thériault II|Gwilym Thériault]] hält bei jeder Abendschau dieselbe Brille in der Hand. Aufgesetzt hat er sie noch nie.
 
 **Wo.** Kanal 9, Abendschau und Nachtausgabe; [[Themenband_Kultur_und_Medien II#12 · Das Lokalfernsehen|Themenband Kultur und Medien, Kapitel 12]].
 
-#### Derselbe Walzer (Entwurf)
+#### Derselbe Walzer
 
-*Firbrook II · [[Running_Gags_Firbrook II#12 · Derselbe Walzer (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#12 · Derselbe Walzer|Quelle]]*
 
 **Formel.** Das Kurorchester spielt seit vierzig Jahren dieselben Walzer. [[Terence Pickering II|Terence Pickering]] behauptet, sie würden jedes Jahr schneller.
 
 **Wo.** Sommersonntage im Musikpavillon, im Advent beim Ball im Kurhotel.
 
-#### Der Einsiedler (Entwurf)
+#### Der Einsiedler
 
-*Firbrook II · [[Running_Gags_Firbrook II#13 · Der Einsiedler (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#13 · Der Einsiedler|Quelle]]*
 
 **Formel.** Im Tal erzählt man sich von einem Riesen im Wald an der Passstraße, behaart, über dreihundert Jahre alt, mit gelb leuchtenden Augen. Gesehen hat ihn keiner, und jeder weiß noch etwas Schlimmeres. [[Steven Krapp II|Steven Krapp]] ist 1,30 m groß, lispelt, isst Salat, schläft mit Nachtlicht und verliert Streitgespräche gegen seine Katze Barry.
 
 **Wo.** Erzählt wird es überall; die Hütte steht im Wald an der Passstraße.
 
-#### Die Kordhose (Entwurf)
+#### Die Kordhose
 
-*Firbrook II · [[Running_Gags_Firbrook II#14 · Die Kordhose (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#14 · Die Kordhose|Quelle]]*
 
 **Formel.** Im Schaufenster von [[Kurt C. Hose II|Kurt C. Hose]] steht seit 1998 dieselbe Kordhose, unverkäuflich.
 
 **Wo.** Beim Herrenausstatter, im Vorbeigehen.
 
-#### Die Zwillinge (Entwurf)
+#### Die Zwillinge
 
-*Firbrook II · [[Running_Gags_Firbrook II#15 · Die Zwillinge (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#15 · Die Zwillinge|Quelle]]*
 
 **Formel.** [[Franz Ohse II|Franz Ohse]] und [[Frank Reich II|Frank Reich]] wurden bei der Geburt getrennt und wissen nichts voneinander. Der eine verkauft Käse auf dem Wochenmarkt, der andere führt das Hotel Portal.
 
 **Wo.** Wochenmarkt, Hotel Portal, im Advent auf dem Weihnachtsmarkt.
 
-#### Der Burgerladen (Entwurf)
+#### Der Burgerladen
 
-*Firbrook II · [[Running_Gags_Firbrook II#16 · Der Burgerladen (Entwurf)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#16 · Der Burgerladen|Quelle]]*
 
 **Formel.** Über dem Laden leuchtet „That's a tasty burger!“, und der Cheeseburger heißt Royale mit Käse. Zu den Pommes stellt [[Jules Vincent II|Jules Vincent]] jedem Mayonnaise hin, Ketchup gibt es nur auf Nachfrage. Nach Ladenschluss tanzt er Twist zwischen den Tischen.
 
 **Wo.** Royale, De-la-Haye-Straße 11; [[Viertelband_Gartenfeld II|Viertelband Gartenfeld]].
 
-#### Scherznamen (Entwurf)
+#### Die Dame in Dessous
 
-*Firbrook II · [[Running_Gags_Firbrook II#17 · Scherznamen (Entwurf)|Quelle]]*
-
-**Formel.** Leute, deren Name auf ihren Beruf oder auf gar nichts anspielt. Das Tal nimmt es hin. Höchstens fällt dazu ein trockener Satz, und danach geht es weiter.
-
-**Wo.** In fast jedem Teilgebiet; Vorrat und Vergabe im [[Namensregister_neutral II#8 · Scherznamen|Namensregister, Abschnitt 8]].
-
-#### Die singenden Tonnen (Vorschlag)
-
-*Firbrook II · [[Running_Gags_Firbrook II#18 · Die singenden Tonnen (Vorschlag)|Quelle]]*
-
-**Formel.** Levi stimmt die Mülltonnen der Altstadt und will „Stille Nacht“ auf elf Tonnen spielen. Zehn hat er. Es fehlt das hohe F, und immer hat es gerade jemand eine Gasse weiter gehört.
-
-**Wo.** Altstadt, auf der Tour.
-
-#### Die Grabsteinsprüche (Vorschlag)
-
-*Firbrook II · [[Running_Gags_Firbrook II#19 · Die Grabsteinsprüche (Vorschlag)|Quelle]]*
-
-**Formel.** Levi liest Grabsteine, findet, dass die meisten zu wenig sagen, und schreibt auf dem Handy bessere Vorschläge auf. Er feilt daran mit großem Ernst.
-
-**Wo.** Levis Handynotiz, von der niemand weiß.
-
-> [!note]- Vorrat (4)
-> | Spruch | Erzählt in |
-> |---|---|
-> | „Sie hatte recht. Er liegt nebenan und weiß es.“ | |
-> | „Der Kellerschlüssel war in seiner Hosentasche.“ | |
-> | „Abgeholt. Wie immer kurz nach fünf.“ | |
-> | „Zum ersten Mal pünktlich.“ (für sich selbst) | |
-
-#### Wallaces Käse (Vorschlag)
-
-*Firbrook II · [[Running_Gags_Firbrook II#20 · Wallaces Käse (Vorschlag)|Quelle]]*
-
-**Formel.** Jeden Sonntag bekommt Levi von Wallace ein Stück Käse mit, das so stinkt, dass er auch im Januar mit offenen Fenstern heimfährt. Wallace sagt, das müsse so.
-
-**Wo.** Candlewick und der Heimweg.
-
-#### Die Dame in Dessous (Vorschlag)
-
-*Firbrook II · [[Running_Gags_Firbrook II#21 · Die Dame in Dessous (Vorschlag)|Quelle]]*
+*Firbrook II · [[Running_Gags_Firbrook II#17 · Die Dame in Dessous|Quelle]]*
 
 **Formel.** Eine zweite Frau in der Altstadt stellt ihre Tonne persönlich heraus, frühmorgens, bei jedem Wetter und in Dessous. Levi fragt sie, ob ihr nicht kalt sei.
 
@@ -247,14 +207,6 @@ dokumentart: arbeit
 > | „Kartoffel, vermutlich Jura.“ | Kartoffel. | |
 > | „Fell eines Schneemenschen.“ | Badvorleger, waschbar bei 40 Grad. | |
 > | „Einbauküche, Epoche unklar.“ | Einbauküche. Wir bitten, von weiteren Teilen abzusehen. | |
-
-#### Scherznamen
-
-*Firbrook · [[Running_Gags_Firbrook#3 · Scherznamen|Quelle]]*
-
-**Formel.** Leute, deren Name auf ihren Beruf oder auf gar nichts anspielt. Niemand im Tal hört den Witz, auch sie selbst nicht.
-
-**Wo.** Je einer in fast jedem Teilgebiet; Vorrat und Vergabe im [[Namensregister_neutral#8 · Scherznamen|Namensregister, Abschnitt 8]], die Personen in den Büchern der Menschen.
 
 #### Die Titelseite des Herald
 
@@ -667,33 +619,33 @@ dokumentart: arbeit
 - **Die Todesanzeige.** Fährt Simon im Hellcat schneller als nötig, hält Josefine sich die Augen zu und diktiert laut ihre eigene Todesanzeige, bis er vom Gas geht. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und Josefine|Quelle]])*
 - **Das Konzert.** Simon überredet sie ins Lager 9, sie beschwert sich mit Ohrstöpseln zwischen zwei Liedern und kommt beim nächsten Mal wieder mit. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und Josefine|Quelle]])*
 
-#### Simon und sein Umfeld (Entwurf)
+#### Simon und sein Umfeld
 
-- **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
-- **Die Kleine vom Lackierer.** So nennt Morcant Griffin Cariad Leone seit dem Kart, und sie lässt es nur ihm durchgehen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld (Entwurf)|Quelle]])*
+- **Das Lied auf dem Dach.** Henrik Jacobsen pfeift bei der Arbeit, und Simon errät das Lied absichtlich falsch. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die Kreide am Tor.** Ricky Trickle schreibt nach jedem Training ans Werkstatttor, in welcher Kurve sie noch Zeit verliert. Simon malt etwas daneben, das ihr nicht weiterhilft. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die geliehene Platte.** Vanessa Bartel will seit Jahren ihre erste Metalplatte zurück. Sie steht bei Simon im Regal, ganz vorne. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Das Gartentor.** Frédéric Bartel erzählt an jedem Gartentor, dass sein Sohn bei der Feuerwehr ist. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Der störrische Prophet.** Braucht Maïka Robin für den Kindergottesdienst einen Esel, einen Drachen oder einen Propheten, spielt Simon ihn mit unbewegter Miene. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Der Ärmel.** Vor dem Dorfladen fassen die Leute Simon an die Schulter, bevor sie ihren Lottoschein abgeben. Er sagt jedes Mal, für den Jackpot müssten sie den Ärmel nehmen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die Zwischenlösung.** Simon nennt sein Haus seit sieben Jahren eine Zwischenlösung, und keiner glaubt es ihm. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
+- **Die Kleine vom Lackierer.** So nennt Morcant Griffin Cariad Leone seit dem Kart, und sie lässt es nur ihm durchgehen. *(Firbrook II · [[Privates_Netz_Firbrook II#Simon und sein Umfeld|Quelle]])*
 
-#### Josefine und ihr Umfeld (Entwurf)
+#### Josefine und ihr Umfeld
 
-- **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
-- **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
-- **Mama, bitte.** Joëlle Moulin erzählt beim Zeltaufbau, mit wem sie früher hier war und wie es ging. Josefine zieht sich die Sonnenbrille ins Gesicht, sagt „Mama, bitte“ und geht nicht weg. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
-- **Der Verstorbene.** So nennt Josefine ihren letzten Freund, obwohl es ihm gut geht. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
-- **Verschluckt.** Josefine macht hinter der Theke im Lager 9 die Witze, bei denen Theodore Blackie sich verschluckt. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
-- **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
-- **Die Aufbahrung.** Josefine pult Rosinen überall heraus und legt sie am Tellerrand in eine Reihe. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld (Entwurf)|Quelle]])*
+- **Die Ehewetten.** Josefine wettet mit Sienna Moretti, wie lange eine Ehe hält. Sienna tut jedes Mal schockiert und liegt meistens näher dran. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Die Thermoskanne.** Jeden Winter will Frédérique MacRae Josefine auf Ski stellen, und jeden Winter wartet Josefine mit der Thermoskanne unten. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Mama, bitte.** Joëlle Moulin erzählt beim Zeltaufbau, mit wem sie früher hier war und wie es ging. Josefine zieht sich die Sonnenbrille ins Gesicht, sagt „Mama, bitte“ und geht nicht weg. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Der Verstorbene.** So nennt Josefine ihren letzten Freund, obwohl es ihm gut geht. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Verschluckt.** Josefine macht hinter der Theke im Lager 9 die Witze, bei denen Theodore Blackie sich verschluckt. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Nur ganz kurz.** Mit diesen Worten kommt Josefine zur Tür herein, behält die Schuhe an und bleibt zwei Stunden. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
+- **Die Aufbahrung.** Josefine pult Rosinen überall heraus und legt sie am Tellerrand in eine Reihe. *(Firbrook II · [[Privates_Netz_Firbrook II#Josefine und ihr Umfeld|Quelle]])*
 
-#### Seraphina und ihr Umfeld (Entwurf)
+#### Seraphina und ihr Umfeld
 
-- **Die Familienwetten.** In der Gruppe mit ihrem Vater Graham Hudson und ihrem Bruder Joshua Hudson schreibt Seraphina Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“ *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
-- **Der Bildausschnitt.** Blair schaut jedes Bild von Seraphina an und bemängelt den Bildausschnitt. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
-- **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
-- **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld (Entwurf)|Quelle]])*
+- **Die Familienwetten.** In der Gruppe mit ihrem Vater und ihrem Bruder schreibt Seraphina Wetten wie Verträge: „Schnee vor Freitag. Ein Kaffee. Wer hält dagegen?“ *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld|Quelle]])*
+- **Der Bildausschnitt.** Blair schaut jedes Bild von Seraphina an und bemängelt den Bildausschnitt. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld|Quelle]])*
+- **Der Blick aus dem Fenster.** Greift Maïka Robin auf der Ukulele daneben, schaut Seraphina sehr aufmerksam aus dem Fenster. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld|Quelle]])*
+- **Das Wort mit R.** „Ruhig“ sagt im Dienst niemand. Wer es doch tut, holt Seraphina und den anderen den nächsten Kaffee. *(Firbrook II · [[Privates_Netz_Firbrook II#Seraphina und ihr Umfeld|Quelle]])*
 
 ### Firbrook · Figuren
 
@@ -791,6 +743,7 @@ Wer den Namen trägt, mit Alter und Rolle; „frei“ heißt im Vorrat, aber nic
 | Christian Steifen | [[Christian Steifen II\|45 · Dachdecker]] | [[Christian Steifen\|45 · Dachdecker]] |
 | Claire Grube | [[Claire Grube II\|49 · Lohnunternehmerin]] | [[Claire Grube\|49 · Lohnunternehmerin]] |
 | Claude Eckel | [[Claude Eckel II\|49 · Installateur]] | [[Claude Eckel\|49 · Installateur]] |
+| Cole Bobby | [[Cole Bobby II\|30 · Fahrzeugingenieur]] | – |
 | Dirk Tator | [[Dirk Tator II\|55 · Dirigent der Blaskapelle]] | [[Dirk Tator\|55 · Dirigent der Blaskapelle]] |
 | Eva N. Gelium | [[Eva N. Gelium II\|38 · Dozentin für Neues Testament an der Isla-Hochschule]] | [[Eva N. Gelium\|38 · Dozentin für Neues Testament an der Isla-Hochschule]] |
 | Forrest Gump | frei | – |
@@ -823,6 +776,7 @@ Wer den Namen trägt, mit Alter und Rolle; „frei“ heißt im Vorrat, aber nic
 | Peter Silie | [[Peter Silie II\|33 · Gärtnerhof]] | [[Peter Silie\|33 · Gärtnerhof]] |
 | Petersson Findus | [[Petersson Findus II\|55 · Ehrenamtlicher im Tierheim]] | [[Petersson Findus\|55 · Ehrenamtlicher im Tierheim]] |
 | Rainer Zufall | [[Rainer Zufall II\|55 · Ranger im Nationalpark]] | [[Rainer Zufall\|55 · Ranger im Nationalpark]] |
+| Ricky Trickle | [[Ricky Trickle II\|29 · Kfz-Mechatronikerin]] | – |
 | Rico K. Bumm | frei | frei |
 | Roman Tisch | [[Roman Tisch II\|57 · Maler im Netzschuppen]] | [[Roman Tisch\|57 · Maler im Netzschuppen]] |
 | Sergej Fährlich | [[Sergej Fährlich II\|39 · Zimmermann]] | [[Sergej Fährlich\|39 · Zimmermann]] |

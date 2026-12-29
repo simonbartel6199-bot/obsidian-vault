@@ -43,7 +43,7 @@ vom Bahnhofsplatz in der Achse des Portals nach Norden ins Bahnhofsviertel
 - [[Oertliches_Netz_Gartenfeld II|Oertliches_Netz_Gartenfeld]]
   - [[Oertliches_Netz_Gartenfeld II#Antenne Firwater|Oertliches_Netz_Gartenfeld › Antenne Firwater]]
 - [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
-  - [[Running_Gags_Firbrook II#16 · Der Burgerladen (Entwurf)|Running_Gags_Firbrook › 16 · Der Burgerladen (Entwurf)]]
+  - [[Running_Gags_Firbrook II#16 · Der Burgerladen|Running_Gags_Firbrook › 16 · Der Burgerladen]]
 - [[Themenband_Gesundheitsversorgung II|Themenband_Gesundheitsversorgung]]
   - [[Themenband_Gesundheitsversorgung II#4 · Praxen und Apotheken in den Vierteln|Themenband_Gesundheitsversorgung › 4 · Praxen und Apotheken in den Vierteln]]
 - [[Themenband_Kultur_und_Medien II|Themenband_Kultur_und_Medien]]

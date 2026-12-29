@@ -68,7 +68,7 @@ das Nordtor der Stadtmauer, Tor zur Unterstadt
 - [[Projektblatt_Dialog_Firbrook II|Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook II#5.1 · Die Medien des Tals|Projektblatt_Dialog_Firbrook › 5.1 · Die Medien des Tals]]
 - [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
-  - [[Running_Gags_Firbrook II#7 · Gefragt am Untertor (Entwurf)|Running_Gags_Firbrook › 7 · Gefragt am Untertor (Entwurf)]]
+  - [[Running_Gags_Firbrook II#7 · Gefragt am Untertor|Running_Gags_Firbrook › 7 · Gefragt am Untertor]]
 - [[Stadtbuch II|Stadtbuch]]
   - [[Stadtbuch II#Wie man hinkommt|Stadtbuch › Wie man hinkommt]]
   - [[Stadtbuch II#Verwaltung und Ordnung|Stadtbuch › Verwaltung und Ordnung]]

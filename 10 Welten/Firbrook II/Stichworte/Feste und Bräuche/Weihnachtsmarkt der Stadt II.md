@@ -121,7 +121,7 @@ Sanitätsdienst auf dem Weihnachtsmarkt
 - [[Projektblatt_Dialog_Firbrook II|Projektblatt_Dialog_Firbrook]]
   - [[Projektblatt_Dialog_Firbrook II#1.3 · Spitznamen und Redewendungen|Projektblatt_Dialog_Firbrook › 1.3 · Spitznamen und Redewendungen]]
 - [[Running_Gags_Firbrook II|Running_Gags_Firbrook]]
-  - [[Running_Gags_Firbrook II#15 · Die Zwillinge (Entwurf)|Running_Gags_Firbrook › 15 · Die Zwillinge (Entwurf)]]
+  - [[Running_Gags_Firbrook II#15 · Die Zwillinge|Running_Gags_Firbrook › 15 · Die Zwillinge]]
 - [[Stadtbuch II|Stadtbuch]]
   - [[Stadtbuch II#1862 bis 1910 · Kurort, Bahn und Gründerzeit|Stadtbuch › 1862 bis 1910 · Kurort, Bahn und Gründerzeit]]
   - [[Stadtbuch II#Im Jahreslauf|Stadtbuch › Im Jahreslauf]]
