@@ -62,3 +62,5 @@ Großes Hochwasser; die Dampflok 24 001 kommt ins Tal
   - [[Viertelband_Neustadt II#1924 und 1927 · Brand und Hochwasser|Viertelband_Neustadt › 1924 und 1927 · Brand und Hochwasser]]
 - [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
   - [[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil_Seraphina_Hudson › VI · Wohnen]]
+- [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch_Speicherufer_6]]
+  - [[Wohnungsbuch_Speicherufer_6 II#1 · Das Gebäude|Wohnungsbuch_Speicherufer_6 › 1 · Das Gebäude]]

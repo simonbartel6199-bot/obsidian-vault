@@ -155,3 +155,5 @@ Benediktinerabtei in Klosterbrunn mit rund 60 Mönchen; Bau und Gelände stehen 
   - [[Viertelband_Klosterbrunn II#1811–1817 · Krankenpflege und Klosterstube|Viertelband_Klosterbrunn › 1811–1817 · Krankenpflege und Klosterstube]]
   - [[Viertelband_Klosterbrunn II#Die Straßen|Viertelband_Klosterbrunn › Die Straßen]]
   - [[Viertelband_Klosterbrunn II#7 · Infrastruktur und Versorgung|Viertelband_Klosterbrunn › 7 · Infrastruktur und Versorgung]]
+- [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch_Speicherufer_6]]
+  - [[Wohnungsbuch_Speicherufer_6 II#2 · Lage im Haus|Wohnungsbuch_Speicherufer_6 › 2 · Lage im Haus]]

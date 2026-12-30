@@ -1377,6 +1377,11 @@
 "f": {},
 "name": "Mohnweg 18"
 },
+"F2-A-00246": {
+"art": "adresse",
+"f": {},
+"name": "Speicherufer 6"
+},
 "F2-B-00001": {
 "art": "bauwerk",
 "f": {
@@ -9321,10 +9326,13 @@
 "f": {
 "alter": "68",
 "ort": [
-"Neustadt"
+"Speicherufer 6"
 ],
-"ort_art": "Viertel",
-"rolle": "Bewohner; Am Speicherufer"
+"ort_art": "Wohnung",
+"rolle": "Bewohner; Am Speicherufer",
+"wohnort": [
+"Speicherufer 6"
+]
 },
 "name": "Gilbert Bouchard"
 },
@@ -25495,12 +25503,12 @@
 "geburtstag": "1996-02-29",
 "nie": "Kaffee mit Aroma",
 "ort": [
-"Neustadt"
+"Speicherufer 6"
 ],
 "ort_art": "Wohnung",
 "rolle": "Notärztin am Klinikum Firbrook; Am Speicherufer",
 "wohnort": [
-"Neustadt"
+"Speicherufer 6"
 ]
 },
 "name": "Seraphina Hudson"

@@ -182,3 +182,5 @@ Pass, Passstraße West · Westen, ca. 2.170 m
 - [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
   - [[Vollprofil_Seraphina_Hudson II#X · Lieblingsorte und Hobbys|Vollprofil_Seraphina_Hudson › X · Lieblingsorte und Hobbys]]
   - [[Vollprofil_Seraphina_Hudson II#XIII · Fortbewegung|Vollprofil_Seraphina_Hudson › XIII · Fortbewegung]]
+- [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch_Speicherufer_6]]
+  - [[Wohnungsbuch_Speicherufer_6 II#2 · Lage im Haus|Wohnungsbuch_Speicherufer_6 › 2 · Lage im Haus]]

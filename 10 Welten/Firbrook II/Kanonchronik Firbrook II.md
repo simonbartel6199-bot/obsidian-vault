@@ -6,6 +6,17 @@ tags: [firbrook, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `2c95912f` Firbrook II: Wohnungsbuch Speicherufer 6, Steckbrief und Kapitel 1 und 2 als Entwurf
+
+**Personen** (2)
+
+- Gilbert Bouchard: Ort Neustadt → Speicherufer 6; Ort (Art) Viertel → Wohnung; Wohnort – → Speicherufer 6
+- Seraphina Hudson: Ort Neustadt → Speicherufer 6; Wohnort Neustadt → Speicherufer 6
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Speicherufer 6 (adresse)
+
 ## 2026-12-30 · `e22e7357` Terminregister: 114 Zeilen Fehlkandidaten aus dem abgebrochenen Lauf (71dfd20) zurückgenommen
 
 **Personen** (1)

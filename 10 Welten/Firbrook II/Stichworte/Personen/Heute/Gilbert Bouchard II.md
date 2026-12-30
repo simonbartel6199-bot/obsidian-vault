@@ -8,8 +8,9 @@ alter: 68
 viertel: ["[[Neustadt II|Neustadt]]"]
 organisation: []
 rolle: "Bewohner; Am Speicherufer"
-ort: ["[[Neustadt II|Neustadt]]"]
-ort_art: "Viertel"
+ort: ["Speicherufer 6"]
+ort_art: "Wohnung"
+wohnort: ["Speicherufer 6"]
 quelle: ["Buch_der_Menschen_Firbrook", "Viertelband_Neustadt"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -21,7 +22,7 @@ tags: [firbrook, stichwort, person, entwurf]
 68 Jahre · Bewohner · Am Speicherufer · Neustadt
 
 ## Stichworte
-- wohnt im Erdgeschoss seines Speicherhauses, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist
+- wohnt im Erdgeschoss seines Speicherhauses, Speicherufer 6, an dessen Wand die Hochwassermarke von 1927 eingeschlagen ist
 - Misst bei jedem Hochwasser selbst nach und schreibt den Stand mit Kreide darunter; bisher lag er immer darunter, und er ist ein bisschen enttäuscht
 - Die Dachwohnung hat er seit Anfang 2026 an Seraphina Hudson vermietet ([[Vollprofil_Seraphina_Hudson II#VI · Wohnen|Vollprofil, Kapitel VI]])
 

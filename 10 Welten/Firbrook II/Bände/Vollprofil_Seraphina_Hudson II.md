@@ -18,7 +18,7 @@ dokumentart: kanon
 | **Name** | Seraphina Hudson |
 | **Geburtsdatum** | 29. Februar 1996 (30) |
 | **Körpergröße** | 1,72 m |
-| **Wohnort** | Neustadt, Speicherufer, Hausnummer *(offen)* |
+| **Wohnort** | Neustadt, Speicherufer 6 |
 | **Beruf und Arbeitgeber** | Fachärztin und Notärztin, Klinikum Firbrook, Anästhesie und Intensivmedizin |
 | **Beziehungsstatus** | Single |
 | **Zugehörigkeiten** | Freie evangelische Gemeinde |
@@ -122,7 +122,7 @@ dokumentart: kanon
 
 ### VI · Wohnen
 
-**Die Wohnung.** Seraphina wohnt am nordwestlichen Rand der [[Viertelband_Neustadt II#Am Speicherufer|Neustadt]], am Speicherufer, wo der Mühlkanal in die Mauer kommt. Dort hat sie seit Anfang 2026 die Dachwohnung in einem der schmalen alten Speicherhäuser gemietet, rund 60 Quadratmeter für etwa 950 Euro kalt. Der Sockel des Hauses steht im Wasser. Seraphina entschied sich bereits bei der ersten Besichtigung für die Wohnung, nachdem sie unter dem Fenster das Klappern der festgemachten Boote gehört hatte. Die Küche sah sie sich anschließend an. Zum Glück war auch eine vorhanden.
+**Die Wohnung.** Seraphina wohnt am nordwestlichen Rand der [[Viertelband_Neustadt II#Am Speicherufer|Neustadt]], am Speicherufer, wo der Mühlkanal in die Mauer kommt. Dort hat sie seit Anfang 2026 die Dachwohnung in einem der schmalen alten Speicherhäuser gemietet, Speicherufer 6, rund 60 Quadratmeter für etwa 950 Euro kalt. Der Sockel des Hauses steht im Wasser. Seraphina entschied sich bereits bei der ersten Besichtigung für die Wohnung, nachdem sie unter dem Fenster das Klappern der festgemachten Boote gehört hatte. Die Küche sah sie sich anschließend an. Zum Glück war auch eine vorhanden.
 
 **Die Lage.** Zum Krankenhaus geht sie zu Fuß am Kanal entlang. Vor dem Tagdienst sind nur die Enten wach, nach dem Nachtdienst riecht es in den Gassen schon nach Brot. In der Mauer gibt es keine Stellplätze, deshalb steht der Peugeot auf der anderen Seite in [[Viertelband_Klosterbrunn II|Klosterbrunn]], in der steinernen Scheune hinter dem Cottage von Mildred Redfern (77), wo sie einen Platz mit Wallbox gemietet hat. Mildred fand die Farbe zuerst sehr laut. Inzwischen fragt sie, wann sie einmal mitfahren darf. Braucht sie ihn einmal eilig, nimmt sie das Rennrad bis dorthin.
 
@@ -132,7 +132,7 @@ dokumentart: kanon
 
 **Der Vermieter.** Das Haus gehört **Gilbert Bouchard (68)** ([[Buch_der_Menschen_Firbrook II#Am Speicherufer|Buch der Menschen]]), der im Erdgeschoss wohnt, gleich hinter der Hochwassermarke von 1927. Steigt der Kanal, geht er mit Zollstock und Kreide hinaus und misst nach. Kommt Seraphina dann gerade vom Dienst, hält sie ihm die Lampe, und beide betrachten den Strich mit demselben ernsten Gesicht.
 
-**Hausnummer und Grundriss** *(offen)*
+**Das Haus im Einzelnen:** Speicherufer 6, beschrieben im [[Wohnungsbuch_Speicherufer_6 II|Wohnungsbuch]].
 
 ---
 
