@@ -5,6 +5,8 @@ dokumentart: kanon
 
 Bahn, Bus und Schiff — und wie man tatsächlich von einem Ort zum anderen kommt.
 
+Karte aller Linien im Kreis: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Kreis_Linien.svg|Gesamtkarte, Linien im Kreis]]. Jede Linie steht mit Länge, Halten und Straßen im [[Strassenregister_Lundharde|Straßenregister]].
+
 ---
 
 ## I · Überblick
@@ -153,6 +155,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Osterlund** halten beide Regiobusse am **Dorfplatz** und wenden um ihn herum.
 
+**Zwischen den Orten** halten die Regiobusse an zwei Abzweigen: Reetum–Holtum an **Abzweig Werderkamp** (L 1), Nesborg–Sandhörn und Nesborg–Bakendorp an **Abzweig Nordauwisch** (L 10, Ecke L 11). Die Linien Reetum–Sandhörn und Nesborg–Bakendorp fahren mit der Autofähre über den Westersund.
+
 **An der Schlossinsel Schloßwerder** legen die Rundfahrtschiffe der Weißen Flotte am **Besucheranleger** an.
 
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
@@ -162,6 +166,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 **Keine eigenen Linien, sondern zusätzliche Fahrten der Regiobusse** zu den Schulzeiten.
 
 Morgens kommen so die Kinder aus **Frederikskoog, Holtum und Osterlund nach Reetum** zur Gesamtschule — und die Kinder der östlichen Geest zur Grundschule nach **Osterlund**.
+
+**Zwei Schulfahrten halten auch an den Höfen:** Die Fahrt der östlichen Geest nach Osterlund beginnt an **Abzweig Bargenhof** und hält an **Abzweig Sietwisch**, **Abzweig Heidhof** und **Abzweig Sünnenhang**, alle an der L 6. Die Fahrt von **Abzweig Heidhus** (K 102) nach Reetum hält auch an **Abzweig Werderkamp**.
 
 **Langby und Sandhörn fahren dagegen mit der Bahn**, dieselbe, die die Pendler nutzen; **Bakendorp** über die Fähre nach Norderhavn und von dort weiter.
 

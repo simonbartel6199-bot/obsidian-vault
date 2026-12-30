@@ -99,11 +99,11 @@ def pruefen():
             for q in p:
                 if bahn and min(lot(q, z)[0] for z in bahn) < 3.5: f.append(f"auf dem Gleis: {k}"); break
                 if fluss and min(lot(q, z)[0] for z in fluss) < 14: f.append(f"in der Bardau: {k}"); break
-                s = next((s for s, e in nah(q, False).items() if s != "Am Markt" and e < (3.2 if s == "Lange Straße" else 1.9 if ST[s]["ort"] == "Langby" else ST[s]["breite"]/2-.3)), None)
+                s = next((s for s, e in nah(q, False).items() if s != "Am Markt" and ST[s]["art"] != "Autobahn" and e < (3.2 if s == "Lange Straße" else 1.9 if ST[s]["ort"] == "Langby" else ST[s]["breite"]/2-.3)), None)
                 if s: f.append(f"auf der Straße {s}: {k}"); break
     print(len(HN), "Nummern,", len(ST), "Straßen,", alle, "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:400]))
 ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
-KARTE = {"Bakendorp": "Bakenoog", "Schloßwerder": "Schlosswerder", "Campingplatz an der Küste": "Camping_Kueste", "Campingplatz am See": "Camping_See", "Höfe": "Hof_*"}  # Ort und Kartenblatt heißen nicht immer gleich
+KARTE = {"Bakendorp": "Bakenoog", "Schloßwerder": "Schlosswerder", "Campingplatz an der Küste": "Camping_Kueste", "Campingplatz am See": "Camping_See", "Höfe": "Hof_*", "Landkreis": "Kreis_*"}  # Ort und Kartenblatt heißen nicht immer gleich
 ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
             "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
             "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.",
@@ -117,12 +117,23 @@ ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße m
             "Fischerwerder": "Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das Gemeinschaftshaus in der Mitte.",
             "Campingplatz an der Küste": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–90), dann die Touristikplätze (91–244).",
             "Campingplatz am See": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–45), dann die Touristikplätze (46–149). Eingang und Wohnhaus stehen am Landzungenweg.",
-            "Höfe": "Der Hofname ist die Adresse. Das Wohnhaus trägt die 1, weitere Nummern haben nur Gebäude, in denen jemand wohnt oder übernachtet. Lage und Zufahrt je Hof auf dem Blatt `Gesamtkarte_Hof_<Name>.svg`."}
-IN = lambda ort: "der Höfe" if ort == "Höfe" else f"in {ort}"
+            "Höfe": "Der Hofname ist die Adresse. Das Wohnhaus trägt die 1, weitere Nummern haben nur Gebäude, in denen jemand wohnt oder übernachtet. Lage und Zufahrt je Hof auf dem Blatt `Gesamtkarte_Hof_<Name>.svg`.",
+            "Landkreis": "Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straßen erschließen: K 1xx Südwesten, 2xx Nordwesten, 3xx Nordosten, 4xx Osten, 5xx Südosten. Wo eine Straße im Ort weitergeht, beginnt sie am Ortsende oder an der ersten Straße des Ortes."}
+IN = lambda ort: "der Höfe" if ort == "Höfe" else "zwischen den Orten" if ort == "Landkreis" else f"in {ort}"
+def kreis(o):
+    km = lambda x: f"{x/1000:.1f}".replace(".", ",")+" km"; S = [(n, v) for n, v in ST.items() if v["ort"] == "Landkreis"]
+    o += ["", "## Landkreis", "", ZAEHLUNG["Landkreis"], "", "### Straßen zwischen den Orten", "", "| Straße | Art | Länge | Verlauf |", "|---|---|---|---|"]+[f"| {n} | {v['art']} | {km(sum(map(lg, v['verlauf'])))} | {v['zweck'] or '–'} |" for n, v in S]
+    art = {}
+    for n, v in S: a = v["art"].split(" (")[0]; art[a] = art.get(a, 0)+sum(map(lg, v["verlauf"]))
+    o += ["", "**Summen:** "+", ".join(f"{a} {km(l)}" for a, l in art.items())+". Die Bundesstraße geht in Norderhavn als Reetumer Straße und Fährstraße weiter.", "", "### Brücken, Bahnübergänge, Anschlussstellen", "", "| Bauwerk | Art | Länge | Lage (m) |", "|---|---|---|---|"]
+    o += [f"| {b['name']} | {b['art']} | {str(b['laenge'])+' m' if b['laenge'] else '–'} | {b['x']} / {b['y']} |" for b in R["bauwerke"]]+["", "### Bahnstrecken", "", "| Strecke | Länge |", "|---|---|"]+[f"| {n} | {km(b['laenge'])} |" for n, b in R["bahn"].items()]
+    o += ["", "### Haltestellen zwischen den Orten", "", "| Haltestelle | Lage | Linien |", "|---|---|---|"]+[f"| {h['name']} | {h['lage']} | {', '.join(h['linien'])} |" for h in HS["haltestellen"] if h["ort"] == "Landkreis"]
+    o += ["", "### Linien im Kreis", "", "| Linie | Art | Takt | Länge | Halte | Straßen zwischen den Orten |", "|---|---|---|---|---|---|"]+[f"| {n} | {l['art']} | {l['takt'] or '–'} | {str(l['km']).replace('.', ',')} km | {' – '.join(l['halte'])} | {', '.join(l['strassen']) or '–'} |" for n, l in HS["linien"].items()]
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]
     for ort in ORTE:
+        if ort == "Landkreis": kreis(o); continue
         o += ["", f"## {ort}", ""]+([ZAEHLUNG[ort], ""] if ort in ZAEHLUNG else [])+[f"### Straßen {IN(ort)}", "", "| Straße | Art | Länge | Nummern | Häuser |", "|---|---|---|---|---|"]
         for s, v in ST.items():
             if v["ort"] != ort: continue
@@ -137,6 +148,7 @@ a = sys.argv[1:] or ["hilfe"]
 if a[0] == "adresse":
     q = (float(a[1]), float(a[2])); print(*[f"{n}: {e:.0f} m" for e, n in sorted((ab(q, n), n) for n in ST)[:3]], sep="\n"); print("nächste:", ", ".join(f"{s} {n} ({e:.0f} m)" for e, s, n in sorted((math.dist(q, h[:2]), h[3], h[2]) for h in HN)[:5]))
 elif a[0] == "nummer": print(finde(f"{a[1]} {a[2]}")[0])
+elif a[0] == "strasse" and ST[a[1]]["ort"] == "Landkreis": print(a[1], ST[a[1]]["art"], f"{sum(map(lg, ST[a[1]]['verlauf']))/1000:.1f} km", ST[a[1]]["zweck"])
 elif a[0] == "strasse": n = [int(h[2]) for h in HN if h[3] == a[1]]; print(a[1], f"{sum(map(lg, ST[a[1]]['verlauf'])):.0f} m, Nr. {min(n)}–{max(n)}, {len(n)} Häuser")
 elif a[0] == "suche": t = a[1].lower(); print(*[s for s in ST if t in s.lower()], *[f"{e['name']}: {e['adresse']}" for e in R["oeffentlich"] if t in e["name"].lower()], *["Haltestelle "+h["name"] for h in HS["haltestellen"] if t in h["name"].lower()], sep="\n")
 elif a[0] == "weg": (p, _), (q, _) = finde(a[1]), finde(a[2]); l = weg(p, q); print(f"{l:.0f} m, {l/80:.0f} min zu Fuß" if l else "keine Verbindung")

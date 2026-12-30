@@ -940,3 +940,238 @@ Der Hofname ist die Adresse. Das Wohnhaus trägt die 1, weitere Nummern haben nu
 | Hof Rohrkamp, Wohnhaus | – | Rohrkamp 1 | 48406 / 28594 |
 | Hof Sietwisch, Wohnhaus | – | Sietwisch 1 | 40707 / 20138 |
 | Altenteil Sietwisch | – | Sietwisch 2 | 40737 / 20136 |
+
+## Landkreis
+
+Straßen zwischen den Orten, ohne Hausnummern. L-Straßen gehen durch, K-Straßen erschließen: K 1xx Südwesten, 2xx Nordwesten, 3xx Nordosten, 4xx Osten, 5xx Südosten. Wo eine Straße im Ort weitergeht, beginnt sie am Ortsende oder an der ersten Straße des Ortes.
+
+### Straßen zwischen den Orten
+
+| Straße | Art | Länge | Verlauf |
+|---|---|---|---|
+| A 32 | Autobahn | 13,7 km | Kreisgrenze West – Reetum |
+| A 34 | Autobahn | 17,6 km | Kreisgrenze Ost – Nesborg |
+| B 1 | Bundesstraße | 37,7 km | Norderhavn – Reetum – Frederikskoog – Nesborg |
+| L 1 | Landstraße (L) | 19,3 km | Reetum – Holtum |
+| L 2 | Landstraße (L) | 21,7 km | Holtum – Wolfsberg – L 1 |
+| L 3 | Landstraße (L) | 11,0 km | L 1 – Tannenkoppel – Kreisgrenze West |
+| L 4 | Landstraße (L) | 13,8 km | B 1 – Langby – Westerfeld |
+| L 5 | Landstraße (L) | 21,6 km | B 1 bei Frederikskoog – Lehner Bergland – östliche Geest |
+| L 6 | Landstraße (L) | 29,5 km | Nesborg – Heidhof – Sünnenhang – L 5 |
+| L 7 | Landstraße (L) | 14,1 km | L 5 – südliches Bergland |
+| L 8 | Landstraße (L) | 10,0 km | Heiligenberg – Kreisgrenze Süd |
+| L 9 | Landstraße (L) | 9,3 km | L 6 – A 34 – Nordküste |
+| L 10 | Landstraße (L) | 16,3 km | Sandhörn – Nordauwisch – L 9 |
+| L 11 | Landstraße (L) | 2,8 km | L 10 – L 6, über die A 34 |
+| L 12 | Landstraße (L) | 5,8 km | L 7 – Osterlund |
+| K 101 | Landstraße (K) | 8,8 km | an K 108 |
+| K 102 | Landstraße (K) | 8,4 km | an L 2, K 107, K 120, K 121; Hof Heidhus |
+| K 103 | Landstraße (K) | 6,5 km | an K 123 |
+| K 104 | Landstraße (K) | 6,9 km | an B 1, K 135 |
+| K 105 | Landstraße (K) | 5,1 km | an K 111 |
+| K 106 | Landstraße (K) | 4,3 km | an L 2, K 128 |
+| K 107 | Landstraße (K) | 4,2 km | an K 102 |
+| K 108 | Landstraße (K) | 4,2 km | an K 101, K 115 |
+| K 109 | Landstraße (K) | 4,0 km | an K 116, K 131, K 134 |
+| K 110 | Landstraße (K) | 4,0 km | an L 1, K 117 |
+| K 111 | Landstraße (K) | 4,0 km | an K 105 |
+| K 112 | Landstraße (K) | 3,9 km | an K 115 |
+| K 113 | Landstraße (K) | 3,7 km | an L 1, L 2 |
+| K 114 | Landstraße (K) | 3,4 km | an L 2, K 122 |
+| K 115 | Landstraße (K) | 3,4 km | an K 108, K 112 |
+| K 116 | Landstraße (K) | 3,1 km | an L 2, K 109 |
+| K 117 | Landstraße (K) | 3,0 km | an K 110, K 130 |
+| K 118 | Landstraße (K) | 2,9 km | an L 1 |
+| K 119 | Landstraße (K) | 2,4 km | an K 128 |
+| K 120 | Landstraße (K) | 2,4 km | an K 102; Hof Heidhus |
+| K 121 | Landstraße (K) | 2,3 km | an K 102 |
+| K 122 | Landstraße (K) | 2,3 km | an K 114 |
+| K 123 | Landstraße (K) | 2,2 km | an L 2, K 103 |
+| K 124 | Landstraße (K) | 2,2 km | an L 3, K 125; Hof Tannenkoppel |
+| K 125 | Landstraße (K) | 2,2 km | an K 124 |
+| K 126 | Landstraße (K) | 2,2 km | an K 132 |
+| K 127 | Landstraße (K) | 2,1 km | an L 1 |
+| K 128 | Landstraße (K) | 2,1 km | an K 106, K 119 |
+| K 129 | Landstraße (K) | 2,1 km | an L 2 |
+| K 130 | Landstraße (K) | 2,1 km | an K 117 |
+| K 131 | Landstraße (K) | 2,0 km | an K 109 |
+| K 132 | Landstraße (K) | 2,0 km | an L 3, K 126 |
+| K 133 | Landstraße (K) | 2,0 km | an L 1 |
+| K 134 | Landstraße (K) | 1,9 km | an K 109 |
+| K 135 | Landstraße (K) | 1,7 km | an K 104 |
+| K 201 | Landstraße (K) | 5,3 km | an L 4, K 209, K 213; Hof Heidkate |
+| K 202 | Landstraße (K) | 3,5 km | an L 4, K 210 |
+| K 203 | Landstraße (K) | 3,2 km | an L 4, K 212; Hof Westerfeld |
+| K 204 | Landstraße (K) | 3,2 km | an L 4, K 207 |
+| K 205 | Landstraße (K) | 1,2 km | an K 208 |
+| K 206 | Landstraße (K) | 2,9 km | an L 4, K 211 |
+| K 207 | Landstraße (K) | 2,0 km | an K 204 |
+| K 208 | Landstraße (K) | 2,0 km | an L 4, K 205 |
+| K 209 | Landstraße (K) | 1,8 km | an K 201 |
+| K 210 | Landstraße (K) | 1,8 km | an K 202 |
+| K 211 | Landstraße (K) | 1,8 km | an K 206 |
+| K 212 | Landstraße (K) | 1,8 km | an K 203 |
+| K 213 | Landstraße (K) | 1,7 km | an K 201; Hof Heidkate |
+| K 301 | Landstraße (K) | 5,8 km | an K 302, K 309; Hof Nordermarsch |
+| K 302 | Landstraße (K) | 5,5 km | an K 301 |
+| K 303 | Landstraße (K) | 5,3 km | an K 306, K 307, K 317, K 322 |
+| K 304 | Landstraße (K) | 4,1 km | an K 312; Hof Seekante |
+| K 305 | Landstraße (K) | 4,1 km | an K 309, K 325 |
+| K 306 | Landstraße (K) | 4,1 km | an L 10, K 303 |
+| K 307 | Landstraße (K) | 3,8 km | an K 303 |
+| K 308 | Landstraße (K) | 3,6 km | an K 313 |
+| K 309 | Landstraße (K) | 3,3 km | an L 9, K 301, K 305, K 313; Hof Nordermarsch |
+| K 310 | Landstraße (K) | 3,3 km | an L 6, K 324; Hof Heidhof |
+| K 311 | Landstraße (K) | 3,1 km | an K 313; Hof Grenzkamp |
+| K 312 | Landstraße (K) | 3,1 km | an L 9, K 304, K 327 |
+| K 313 | Landstraße (K) | 3,0 km | an K 308, K 309, K 311 |
+| K 314 | Landstraße (K) | 2,9 km | an L 6 |
+| K 315 | Landstraße (K) | 2,9 km | an L 6; Hof Sietwisch |
+| K 316 | Landstraße (K) | 2,8 km | an L 6; Hof Bargenhof |
+| K 317 | Landstraße (K) | 2,3 km | an K 303 |
+| K 318 | Landstraße (K) | 2,2 km | an K 326 |
+| K 319 | Landstraße (K) | 2,9 km | nur über Forstwege erreichbar |
+| K 320 | Landstraße (K) | 2,1 km | an L 6 |
+| K 321 | Landstraße (K) | 2,0 km | an K 327 |
+| K 322 | Landstraße (K) | 2,0 km | an K 303 |
+| K 323 | Landstraße (K) | 2,0 km | an K 324; Hof Ostkoppel |
+| K 324 | Landstraße (K) | 2,0 km | an K 310, K 323 |
+| K 325 | Landstraße (K) | 2,0 km | an K 305 |
+| K 326 | Landstraße (K) | 1,8 km | an L 10, K 318 |
+| K 327 | Landstraße (K) | 1,7 km | an K 312, K 321 |
+| K 401 | Landstraße (K) | 13,5 km | an L 6, K 406, K 425, K 428; Hof Bekhof, Hof Rohrkamp |
+| K 402 | Landstraße (K) | 9,2 km | an L 5, K 411, K 423 |
+| K 403 | Landstraße (K) | 6,3 km | an L 5, K 412, K 421 |
+| K 404 | Landstraße (K) | 5,8 km | an L 5, K 415 |
+| K 405 | Landstraße (K) | 5,1 km | an L 5 |
+| K 406 | Landstraße (K) | 4,3 km | an K 401 |
+| K 407 | Landstraße (K) | 4,3 km | an L 5, K 419 |
+| K 408 | Landstraße (K) | 4,1 km | an L 6, K 416; Hof Sünnenhang |
+| K 409 | Landstraße (K) | 4,1 km | an L 6 |
+| K 410 | Landstraße (K) | 3,9 km | an L 6 |
+| K 411 | Landstraße (K) | 3,2 km | an K 402 |
+| K 412 | Landstraße (K) | 3,2 km | an K 403 |
+| K 413 | Landstraße (K) | 3,1 km | an L 5 |
+| K 414 | Landstraße (K) | 3,0 km | an L 6 |
+| K 415 | Landstraße (K) | 2,3 km | an K 404, K 427 |
+| K 416 | Landstraße (K) | 2,3 km | an K 408, K 418 |
+| K 417 | Landstraße (K) | 3,3 km | an K 423, K 515 |
+| K 418 | Landstraße (K) | 2,2 km | an K 416 |
+| K 419 | Landstraße (K) | 2,1 km | an K 407 |
+| K 420 | Landstraße (K) | 2,1 km | an L 6 |
+| K 421 | Landstraße (K) | 2,1 km | an K 403; Hof Aumarsch |
+| K 422 | Landstraße (K) | 2,1 km | an L 6; Hof Aukoppel |
+| K 423 | Landstraße (K) | 2,1 km | an K 402, K 417 |
+| K 424 | Landstraße (K) | 2,1 km | an L 12 |
+| K 425 | Landstraße (K) | 2,0 km | an K 401 |
+| K 426 | Landstraße (K) | 1,9 km | an L 6 |
+| K 427 | Landstraße (K) | 1,9 km | an K 415 |
+| K 428 | Landstraße (K) | 1,7 km | an K 401; Hof Rohrkamp |
+| K 501 | Landstraße (K) | 8,6 km | an L 8, K 502 |
+| K 502 | Landstraße (K) | 6,5 km | an K 501, K 510, K 513 |
+| K 503 | Landstraße (K) | 6,2 km | an L 8, K 515, K 519 |
+| K 504 | Landstraße (K) | 5,2 km | an K 505, K 518 |
+| K 505 | Landstraße (K) | 4,0 km | an K 504, K 506, K 511, K 516 |
+| K 506 | Landstraße (K) | 3,9 km | an L 7, K 505, K 512 |
+| K 507 | Landstraße (K) | 3,9 km | an L 8 |
+| K 508 | Landstraße (K) | 3,2 km | an L 8 |
+| K 509 | Landstraße (K) | 3,2 km | an L 8, K 517 |
+| K 510 | Landstraße (K) | 3,0 km | an K 502 |
+| K 511 | Landstraße (K) | 2,2 km | an K 505 |
+| K 512 | Landstraße (K) | 2,1 km | an K 506 |
+| K 513 | Landstraße (K) | 2,1 km | an K 502 |
+| K 514 | Landstraße (K) | 2,0 km | an L 7 |
+| K 515 | Landstraße (K) | 1,9 km | an K 417, K 503 |
+| K 516 | Landstraße (K) | 1,9 km | an K 505 |
+| K 517 | Landstraße (K) | 1,8 km | an K 509 |
+| K 518 | Landstraße (K) | 1,7 km | an K 504 |
+| K 519 | Landstraße (K) | 1,7 km | an K 503 |
+| K 214 | Landstraße (K) | 0,4 km | an L 4 |
+| Wirtschaftsweg Wolfsberg | Wirtschaftsweg | 28,0 km | Forstweg um den Wolfsberg, für den Verkehr gesperrt |
+| Wirtschaftsweg Steinberg | Wirtschaftsweg | 27,7 km | Forstweg um den Steinberg, für den Verkehr gesperrt |
+| Wirtschaftsweg Heiligenberg | Wirtschaftsweg | 40,4 km | Forstweg um den Heiligenberg, für den Verkehr gesperrt |
+| Wirtschaftsweg Buchenberg | Wirtschaftsweg | 27,3 km | Forstweg um den Buchenberg, für den Verkehr gesperrt |
+
+**Summen:** Autobahn 31,3 km, Bundesstraße 37,7 km, Landstraße 580,2 km, Wirtschaftsweg 123,4 km. Die Bundesstraße geht in Norderhavn als Reetumer Straße und Fährstraße weiter.
+
+### Brücken, Bahnübergänge, Anschlussstellen
+
+| Bauwerk | Art | Länge | Lage (m) |
+|---|---|---|---|
+| A 32 über die Bardau | Brücke | 710 m | 8969 / 23855 |
+| A 34 über die Nordau | Brücke | 620 m | 32759 / 19927 |
+| B 1 über die Bardau | Brücke | 540 m | 15807 / 22145 |
+| B 1 über die Krumme Au | Brücke | 890 m | 17696 / 31301 |
+| B 1 über die Lehne | Brücke | 2370 m | 26558 / 33952 |
+| B 1 über die Erlenbek | Brücke | 680 m | 31411 / 27136 |
+| B 1 über die Osterau | Brücke | 1150 m | 33007 / 24991 |
+| L 1 über die Steenbek | Brücke | 1080 m | 10030 / 32296 |
+| L 3 über die Steenbek | Brücke | 1410 m | 8947 / 28314 |
+| L 5 über die Erlenbek | Brücke | 450 m | 29888 / 33864 |
+| L 6 über die Nordau | Brücke | 670 m | 33583 / 20942 |
+| L 6 über die Osterau | Brücke | 2010 m | 43714 / 24009 |
+| Hauptstrecke Süd über die Lehne | Brücke | 1050 m | 23782 / 48162 |
+| Hauptstrecke Süd über die Krumme Au | Brücke | 780 m | 17373 / 31638 |
+| Hauptstrecke Nordost über die Bardau | Brücke | 620 m | 16806 / 21933 |
+| Hauptstrecke Nordost über den Westersund | Brücke | 1820 m | 21766 / 17540 |
+| Hauptstrecke Nordost über die Nordau | Brücke | 700 m | 31603 / 17982 |
+| Hauptstrecke Nordost über die Nordau | Brücke | 840 m | 31891 / 19121 |
+| Abzweig Langby über die Bardau | Brücke | 590 m | 15954 / 22041 |
+| Anschlussstelle Nesborg-Ost, A 34 / L 9 | Anschlussstelle | – | 38435 / 18697 |
+| L 11 über die A 34 | Brücke | – | 34483 / 19036 |
+| B 1 und Hauptstrecke Süd | Brücke | – | 15543 / 27216 |
+| B 1 und Abzweig Frederikskoog | Brücke | – | 22274 / 33489 |
+| B 1 und Abzweig Langby | Brücke | – | 15891 / 21947 |
+| L 1 und Hauptstrecke Süd | Brücke | – | 15953 / 27770 |
+| K 104 und Hauptstrecke Süd | Bahnübergang | – | 20853 / 33790 |
+| K 104 und Abzweig Frederikskoog | Bahnübergang | – | 20858 / 33703 |
+
+### Bahnstrecken
+
+| Strecke | Länge |
+|---|---|
+| Hauptstrecke Süd | 31,9 km |
+| Hauptstrecke Nordost | 25,6 km |
+| Abzweig Frederikskoog | 2,9 km |
+| Abzweig Langby | 3,0 km |
+| Abzweig Sandhörn | 1,9 km |
+| Hafengleis Norderhavn | 0,8 km |
+
+### Haltestellen zwischen den Orten
+
+| Haltestelle | Lage | Linien |
+|---|---|---|
+| Abzweig Werderkamp | L 1, Zufahrt Werderkamp | Regiobus Reetum–Holtum, Schulfahrt Heidhus–Reetum |
+| Abzweig Nordauwisch | L 10, Ecke L 11 | Regiobus Nesborg–Sandhörn, Regiobus Nesborg–Bakendorp |
+| Abzweig Bargenhof | L 6, Zufahrt Bargenhof | Schulfahrt östliche Geest–Osterlund |
+| Abzweig Sietwisch | L 6, Zufahrt Sietwisch | Schulfahrt östliche Geest–Osterlund |
+| Abzweig Heidhof | L 6, Zufahrt Heidhof | Schulfahrt östliche Geest–Osterlund |
+| Abzweig Sünnenhang | L 6, Zufahrt Sünnenhang | Schulfahrt östliche Geest–Osterlund |
+| Abzweig Heidhus | K 102, Zufahrt Heidhus | Schulfahrt Heidhus–Reetum |
+
+### Linien im Kreis
+
+| Linie | Art | Takt | Länge | Halte | Straßen zwischen den Orten |
+|---|---|---|---|---|---|
+| Regiobus Reetum–Frederikskoog | Bus | stündlich | 17,7 km | Reetum, Bahnhof / ZOB – Frederikskoog, Ringstraße Süd – Frederikskoog, Markt – Frederikskoog, Bahnhof | L 1, B 1 |
+| Regiobus Reetum–Langby | Bus | stündlich | 12,5 km | Reetum, Bahnhof / ZOB – Langby, Schifferkirche – Langby, Schifferschule – Langby, Bahnhof | B 1, L 4, K 214 |
+| Regiobus Reetum–Sandhörn | Bus | stündlich | 19,3 km | Reetum, Bahnhof / ZOB – Norderhavn, Fähranleger Sandhörn – Sandhörn, Fähranleger – Sandhörn, Anger – Sandhörn, Bahnhofssteg | B 1, Autofähre Norderhavn–Sandhörn |
+| Regiobus Reetum–Bakendorp | Bus | stündlich | 15,0 km | Reetum, Bahnhof / ZOB – Campingplatz an der Küste – Norderhavn, Gewerbegebiet – Norderhavn, Güterbahnhof – Norderhavn, Wohnheime – Norderhavn, Fähranleger – Norderhavn, Fähranleger Sandhörn | B 1 |
+| Regiobus Reetum–Holtum | Bus | stündlich | 26,4 km | Reetum, Bahnhof / ZOB – Abzweig Werderkamp – Holtum Nord – Holtum Mitte – Holtum Süd | L 1 |
+| Regiobus Reetum–Osterlund | Bus | stündlich | 38,1 km | Reetum, Bahnhof / ZOB – Osterlund, Dorfplatz | L 1, B 1, L 5, L 7, L 12 |
+| Regiobus Nesborg–Frederikskoog | Bus | stündlich | 24,2 km | Nesborg, Bahnhof – Frederikskoog, Ringstraße Süd – Frederikskoog, Markt – Frederikskoog, Bahnhof | B 1 |
+| Regiobus Nesborg–Langby | Bus | stündlich | 45,2 km | Nesborg, Bahnhof – Langby, Schifferkirche – Langby, Schifferschule – Langby, Bahnhof | B 1, L 4, K 214 |
+| Regiobus Nesborg–Sandhörn | Bus | stündlich | 24,4 km | Nesborg, Bahnhof – Abzweig Nordauwisch – Sandhörn, Bahnhofssteg – Sandhörn, Anger – Sandhörn, Fähranleger | L 6, L 11, L 10 |
+| Regiobus Nesborg–Bakendorp | Bus | stündlich | 29,9 km | Nesborg, Bahnhof – Abzweig Nordauwisch – Norderhavn, Fähranleger Sandhörn – Norderhavn, Fähranleger – Norderhavn, Wohnheime – Norderhavn, Güterbahnhof – Norderhavn, Gewerbegebiet | L 6, L 11, L 10, Autofähre Norderhavn–Sandhörn |
+| Regiobus Nesborg–Holtum | Bus | stündlich | 57,3 km | Nesborg, Bahnhof – Holtum Nord – Holtum Mitte – Holtum Süd | B 1, L 1 |
+| Regiobus Nesborg–Osterlund | Bus | stündlich | 36,2 km | Nesborg, Bahnhof – Osterlund, Dorfplatz | B 1, L 5, L 7, L 12 |
+| Bus zum Campingplatz am See | Bus | – | 6,5 km | Frederikskoog, Bahnhof – Frederikskoog, Markt – Frederikskoog, Fähranleger – Frederikskoog, Kleiner Hafen – Campingplatz am See | – |
+| Schulfahrt östliche Geest–Osterlund | Bus | Schulzeiten | 35,4 km | Abzweig Bargenhof – Abzweig Sietwisch – Abzweig Heidhof – Abzweig Sünnenhang – Osterlund, Dorfplatz | L 6, L 5, L 7, L 12 |
+| Schulfahrt Heidhus–Reetum | Bus | Schulzeiten | 24,9 km | Abzweig Heidhus – Abzweig Werderkamp – Reetum, Nordertor | K 102, L 2, L 1 |
+| RE 1 | Bahn | 4–6 stündlich, 6–20 halbstündlich, 20–23 stündlich | 41,8 km | Frederikskoog, Bahnhof – Reetum, Bahnhof / ZOB – Norderhavn, Güterbahnhof – Sandhörn, Bahnhofssteg – Nesborg, Bahnhof | – |
+| RB 1 | Bahn | stündlich 5:30–22:30 | 19,7 km | Frederikskoog, Bahnhof – Reetum, Bahnhof / ZOB – Langby, Bahnhof | – |
+| Autofähre Norderhavn–Sandhörn | Schiff | stündlich | 2,3 km | Norderhavn, Fähranleger Sandhörn – Sandhörn, Fähranleger | – |
+| Personenfähre Norderhavn–Bakendorp | Schiff | 3 x täglich nach der Tide | 4,0 km | Norderhavn, Fähranleger – Bakendorp, Fähranleger | – |
+| Seelinie 1 | Schiff | – | 13,0 km | Nesborg, Fähranleger – Reetum, Nordertor | – |
+| Seelinie 2 | Schiff | – | 14,2 km | Nesborg, Fähranleger – Frederikskoog, Fähranleger | – |
+| Seelinie 3 | Schiff | – | 14,3 km | Frederikskoog, Fähranleger – Reetum, Nordertor | – |
