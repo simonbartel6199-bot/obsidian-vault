@@ -51,6 +51,7 @@ dokumentart: register
 | ✓ Lauftreff | donnerstags | Sportplatz der MacCorquodale-Schulen (ST-27) | Laufclub Wiek (Jan G. Sund) | Buch der Menschen, Buch der kleinen Vereine |
 | Curling | dienstags und donnerstags abends, im Winter | Trainingshalle Eishockey an der Arena (ST-35) | Firbrook Curling Club | Buch der kleinen Vereine |
 | ✓ Spielabend des Schachclubs | donnerstags ab 19:00 | Lesesaal der Stadtbibliothek (ST-17) | Schachclub Firbrook | Buch der kleinen Vereine |
+| ✓ Élianne Beauchamp singt Swing, Jazz und Blues | donnerstags 21 Uhr, alle zwei Wochen ab dem 07.01.2027 | Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63) | Grand Hôtel de la Gare | Viertelband Gartenfeld 9, TB KuM 5 |
 | ✓ Stammtisch der Fischerfamilien | freitags abends | Gasthaus Zum Netz, Steinarplatz | Stammtisch der Fischerfamilien | Viertelband Fischerwiek, Buch der kleinen Vereine |
 | ✓ Vorlesestunde für Kinder | dienstags | Stadtbibliothek (GF ST-17), Kinderecke | Stadtbibliothek | TB KuM 6 |
 | ✓ Firbrook Woche in den Briefkästen | mittwochs | alle Haushalte im Tal | Verlag Goldschmidt | TB KuM 10 |

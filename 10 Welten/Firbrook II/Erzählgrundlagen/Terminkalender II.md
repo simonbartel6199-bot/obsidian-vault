@@ -63,6 +63,8 @@ dokumentart: register
 
 **Donnerstags ab 19 Uhr, außer vom 24. bis 26.12. — Spielabend des Schachclubs** · Lesesaal der Stadtbibliothek (ST-17) · Schachclub Firbrook · *fest* · für alle, Gäste willkommen
 
+**Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027 — Élianne Beauchamp singt Swing, Jazz und Blues** · Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63) · Grand Hôtel de la Gare · *formelbasiert* · für alle, mit Reservierung
+
 **Freitags abends, außer vom 24. bis 26.12. — Stammtisch der Fischerfamilien** · Gasthaus Zum Netz, Steinarplatz · Stammtisch der Fischerfamilien · *fest*
 
 **Freitags, 18 Uhr, außer vom 24. bis 26.12. — Familienabend mit Liedern und Suppe** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *fest* · für Familien

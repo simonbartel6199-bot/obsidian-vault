@@ -374,7 +374,7 @@ In Gartenfeld liegt keine Wache; es wird meist von der Hauptwache in Kirchacker 
   - **Pension Am Ring**, Greenwoodstraße, 10 Zimmer; **Tegwen Carmichael**, 68
   - **Pension Zum Kandelaber**, Lemairestraße, 10 Zimmer; **Jun Almeida**, 38
 
-- **Die Laterne** im Grand Hôtel: Abends wird die Aussichtsstube in der Laterne des Eckturms zur Cocktailbar für rund 20 Gäste, rund 31 m über dem Platz, ringsum Fenster über Gleise, Bahnhof und Stadt; man reserviert.
+- **Die Laterne** im Grand Hôtel: Abends wird die Aussichtsstube in der Laterne des Eckturms zur Cocktailbar für rund 20 Gäste, rund 31 m über dem Platz, ringsum Fenster über Gleise, Bahnhof und Stadt; man reserviert. Jeden zweiten Donnerstag singt hier ab 21 Uhr **Élianne Beauchamp** ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]) Swing, Jazz und Blues, begleitet von einer Gitarre, gezählt ab dem 7. Januar 2027.
 
 ### Am Kanal
 
@@ -520,7 +520,7 @@ Zahlen zu Alter, Haushalten, Eigentum und Mieten stehen für alle Viertel in der
 | **Kneipe Zum Kran** am Idriskai | Stammgäste vom Kanal, Leute vom Güterbahnhof und aus dem Gewerbe | ab fünf Uhr abends, am Wochenende lang |
 | **Lager 9** am Idriskai | die Szene aus dem ganzen Tal, Bands aus dem Proberaum | freitags und samstags ab acht, zur Lauten Nacht bis in den Morgen |
 | **Der Haken** in der Lagerhausstraße | die Szene vor und nach dem Lager 9, Billardspieler | ab fünf, freitags und samstags bis drei |
-| **Die Laterne** im Grand Hôtel | Gäste, Paare, wer reserviert hat | abends, über den Dächern |
+| **Die Laterne** im Grand Hôtel | Gäste, Paare, wer reserviert hat | abends, über den Dächern; jeden zweiten Donnerstag mit Gesang |
 | **Bäckerei Fontaine** am Proinsiasplatz | das Wohngebiet; die Schlange nach dem Gottesdienst ist ein Treffpunkt für sich | früh am Morgen und sonntags mittags |
 | **Proinsiasplatz** vor der Gärtnerkirche | die alten Gärtnerfamilien, Kirchgänger | nach dem Gottesdienst und an warmen Abenden |
 | **Hofladen der Gärtnerei MacLean** | das Wohngebiet beim Einkauf | samstags vormittags |
@@ -613,6 +613,8 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Herluinstraße und Bahnhofsviertel | Esther Novotný (56), Pension Abendzug |
 | Herluinstraße und Bahnhofsviertel | Tegwen Carmichael (68), Pension Am Ring |
 | Herluinstraße und Bahnhofsviertel | Jun Almeida (38), Pension Zum Kandelaber |
+| Herluinstraße und Bahnhofsviertel | Élianne Beauchamp (25), Goldschmiedin |
+| Herluinstraße und Bahnhofsviertel | Mathys Beauchamp (19), Bäckerlehrling bei Fontaine |
 | Herluinstraße und Bahnhofsviertel | Jules Vincent (41), Burgerladen Royale |
 | Im Kanalviertel | Ainsley Rees (31), Café an der Gracht |
 | Im Kanalviertel | Bertrand Desjardins (54), Kneipe Zum Kran |
@@ -643,6 +645,9 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Im Wohngebiet am Rand | Lucille Cloutier (50), Rektorin der Grundschule Gartenfeld Nord |
 | Im Wohngebiet am Rand | Emmanuelle McBride (33), Lehrerin an der Grundschule Gartenfeld Nord |
 | Im Wohngebiet am Rand | Rupert Whelan (56), Hausmeister der Grundschule Gartenfeld Nord |
+| Im Wohngebiet am Rand | Thierry Beauchamp (58), Gärtnerhof Beauchamp |
+| Im Wohngebiet am Rand | Sioned Beauchamp (55), Buchhalterin |
+| Im Wohngebiet am Rand | Meurig Beauchamp (30), Gärtner auf dem Gärtnerhof Beauchamp |
 | Im Wohngebiet am Rand | Mila Kowalski (8), Schülerin |
 | Im Wohngebiet am Rand | Peter Silie (33), Gärtnerhof |
 | Im Wohngebiet am Rand | Timo Blanc (47), Fahrer im Winterdienst |
@@ -654,6 +659,7 @@ Die Menschen Gartenfelds stehen im **Buch der Menschen Firbrooks**, Abschnitt Ga
 | Gewerbe an der Bahn und Güterbahnhof | Kaya Lynch (23), Lagerarbeiterin |
 | Gewerbe an der Bahn und Güterbahnhof | Ruairi Brady (41), Lastwagenfahrer |
 | Gewerbe an der Bahn und Güterbahnhof | Noah Kamp (28), Zimmerergeselle bei Moreau |
+| Gewerbe an der Bahn und Güterbahnhof | Annabelle Beauchamp (28), Zimmerin bei Moreau |
 | Gewerbe an der Bahn und Güterbahnhof | Tamsin Polglase (40), Mechanikerin in der Wartungshalle |
 | Gewerbe an der Bahn und Güterbahnhof | Axel Schweiß (31), Schweißer in der Wartungshalle |
 | Gewerbe an der Bahn und Güterbahnhof | Fionnuala Arsenault (58), Geschäftsführerin und Programmchefin von Kanal 9 |

@@ -10,3 +10,4 @@ dokumentart: abgeleitet
 - [[Vollprofil_Seraphina_Hudson II|Seraphina Hudson]]
 - [[Vollprofil_Levi_Keogh II|Levi Keogh]]
 - [[Vollprofil_Fiora_Lozano II|Fiora Lozano]]
+- [[Vollprofil_Élianne_Beauchamp II|Élianne Beauchamp]]

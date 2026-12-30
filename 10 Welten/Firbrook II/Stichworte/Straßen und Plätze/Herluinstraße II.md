@@ -86,3 +86,7 @@ die Südachse vom Südtor bis an den Bahnhofsplatz, die Prachtstraße des Vierte
 - [[Vollprofil_Josefine_Moulin II|Vollprofil_Josefine_Moulin]]
   - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
   - [[Vollprofil_Josefine_Moulin II#XI · Essen und Ernährung|Vollprofil_Josefine_Moulin › XI · Essen und Ernährung]]
+- [[Vollprofil_Élianne_Beauchamp II|Vollprofil_Élianne_Beauchamp]]
+  - [[Vollprofil_Élianne_Beauchamp II#VI · Wohnen|Vollprofil_Élianne_Beauchamp › VI · Wohnen]]
+  - [[Vollprofil_Élianne_Beauchamp II#X · Lieblingsorte und Hobbys|Vollprofil_Élianne_Beauchamp › X · Lieblingsorte und Hobbys]]
+  - [[Vollprofil_Élianne_Beauchamp II#XI · Essen und Ernährung|Vollprofil_Élianne_Beauchamp › XI · Essen und Ernährung]]

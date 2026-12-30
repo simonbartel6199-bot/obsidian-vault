@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Tanzt nach Ladenschluss Twist zwischen den Tischen und möchte daraus einmal im Jahr einen Abend für alle machen
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Josefine Moulin II|Josefine Moulin]] · [[Herluinstraße II|Herluinstraße]] · [[Grand Hôtel de la Gare (Gartenfeld) II|Grand Hôtel de la Gare (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Josefine Moulin II|Josefine Moulin]] · [[Élianne Beauchamp II|Élianne Beauchamp]] · [[Herluinstraße II|Herluinstraße]] · [[Grand Hôtel de la Gare (Gartenfeld) II|Grand Hôtel de la Gare (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Herluinstraße und Bahnhofsviertel|Buch_der_Menschen_Firbrook › Herluinstraße und Bahnhofsviertel]]

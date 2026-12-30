@@ -22,6 +22,7 @@ dokumentart: kanon
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | *(offen)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | *(offen)* | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
 | [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | *(offen)* | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | *(offen)* | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
 
 ## 2 · Notation
 
@@ -44,6 +45,8 @@ dokumentart: kanon
 | Josefine ↔ Levi | grüßen sich seit Monaten im Lager 9, wenn Simon dabei ist | Levi hat bei der Lautstärke ihren Namen nicht verstanden und traut sich nicht, noch einmal zu fragen |
 | Simon ↔ Fiora | Bekannte vom Ring; Wortgefechte über die Boxenmauer, seit sie in der Box von Firglen Racing die Daten mitlas | Sein schriftlicher Einspruch klebt an ihrem Kühlschrank; ob er das weiß, ist *(offen)* |
 | Seraphina ↔ Fiora | treffen sich regelmäßig und immer zufällig in der Säumerstube; Fiora redet, Seraphina sagt einen Satz | Dass die eine Rennen fährt und die andere im Medical Car sitzt, wissen sie seit dem dritten Mal. Keine schlägt vor, sich zu verabreden |
+| Simon ↔ Élianne | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser | Keiner kennt den Namen des anderen. Bei Élianne und Azenor heißen Simon und Levi „die Zwillinge“ |
+| Levi ↔ Élianne | kennen sich nur vom Sehen aus dem Lager 9, vom selben Abend mit dem gleichen Shirt | Er wüsste gern, woher sie ihr Shirt hat. Dass sie guttural singen kann, weiß weder er noch Simon |
 
 Josefine und Seraphina kennen sich noch nicht, Levi und Seraphina auch nicht. Fiora kennt weder Josefine noch Levi. Die übrigen *(offen)*.
 
@@ -99,6 +102,14 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 - **Kommentarlos zurück.** Simon schreibt die verdrehten Sprichwörter aus Levis Videos heraus und schickt sie ihm ohne ein Wort. Levi bedankt sich.
 - **Welches Lied.** Cedrik Laflamme pfeift auf der Tour, und Levi muss raten, was es ist. Er liegt fast immer richtig und freut sich jedes Mal.
+
+### Élianne und ihr Umfeld
+
+- **Zehn Sekunden.** Für Élianne und Azenor ist das eine Maßeinheit, auch an Bushaltestellen und in Warteschlangen.
+- **Ja oder ja?** Mit dieser Frage kommen Éliannes Fotos aus der Umkleidekabine.
+- **Die Zwillinge.** So heißen Simon und Levi bei Azenor, obwohl sie nur die Shirts gemeinsam haben.
+- **Élianne, wir essen.** Der Satz, mit dem Sioned jede Geschichte aufhalten will. Es ist ihr noch nie gelungen.
+- **Die dritte Tasse.** Kommt morgens jemand Fremdes aus Éliannes Zimmer, stellt Mathys ihm wortlos eine Tasse hin.
 
 ### Fiora und ihr Umfeld
 

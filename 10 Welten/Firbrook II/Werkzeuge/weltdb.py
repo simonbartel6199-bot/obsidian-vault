@@ -406,7 +406,7 @@ def bauen(still=False):
     for datei in sorted(glob.glob(os.path.join(B, "Hausbuch_*.md"))):
         band = os.path.basename(datei)[:-3]
         absatz = next((z for z in _lies(datei).split("\n") if z.startswith("**Nebengebäude.**")), "")
-        fahrer = re.search(r"Die (?:zwei|beiden) \w+ fahren ([A-ZÄÖÜ][\wäöüßáéíóú]+) und ([A-ZÄÖÜ][\wäöüßáéíóú]+)", absatz)
+        fahrer = re.search(r"Die (?:zwei|beiden) \w+ fahren ([A-ZÀ-ÖØ-Þ][\wäöüßáéíóú]+) und ([A-ZÀ-ÖØ-Þ][\wäöüßáéíóú]+)", absatz)
         fahrer = [pers_v.get(x.lower()) for x in fahrer.groups()] if fahrer else []
         bj = re.search(r"beide von (\d{4})", absatz)
         for m_ in re.finditer(r"an Tor (\d) (?:der|die|das|ein|eine) \*\*([^*]+)\*\*([^,.]*?)(?= und an Tor|[,.])", absatz):
@@ -454,7 +454,7 @@ def bauen(still=False):
             if lack: eig.append((i, "ausfuehrung", lack[1].strip()))
             nm_ = re.match(r"^- \*\*Name:\*\* ([^.]+)\.", z)
             if nm_: eig.append((i, "spitzname", nm_[1].strip())); aliase.append((nm_[1].strip().lower(), i))
-            sp_ = re.search(r"\bheißt ([A-ZÄÖÜ][\wäöüß]+(?: [A-ZÄÖÜ][\wäöüß]+)?)", z)
+            sp_ = re.search(r"\bheißt ([A-ZÀ-ÖØ-Þ][\wäöüß]+(?: [A-ZÀ-ÖØ-Þ][\wäöüß]+)?)", z)
             if sp_ and z.startswith("- **Besonderheiten:**"):
                 eig.append((i, "spitzname", sp_[1])); aliase.append((sp_[1].lower(), i))
             fa = re.match(r"^- \*\*Team und Fahrer(?:in)?:\*\* ([^,]+), ([^,]+), Startnummer (\d+)", z)
@@ -835,7 +835,7 @@ def bauen(still=False):
                 if ziel: bez.append((wer, "wohnt_in", ziel, band)); hat_adr.add(wer)
             elif feld == "Zuordnung":
                 for teil in re.split(r";\s*", wert):
-                    a = re.match(r"^([A-ZÄÖÜ][\wäöüßáéíóú']+)s (Vater|Mutter|Großvater|Großmutter|Sohn|Tochter|Enkel|Enkelin)$", teil.strip())
+                    a = re.match(r"^([A-ZÀ-ÖØ-Þ][\wäöüßáéíóú']+)s (Vater|Mutter|Großvater|Großmutter|Sohn|Tochter|Enkel|Enkelin)$", teil.strip())
                     b = re.match(r"^(Vater|Mutter|Großvater|Großmutter|Sohn|Tochter|Ehemann|Ehefrau|Enkel|Enkelin) von (.+)$", teil.strip())
                     if a: rel, x = a[2].lower(), wen(a[1])
                     elif b: rel, x = b[1].lower(), wen(b[2])
@@ -965,8 +965,8 @@ def bauen(still=False):
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))) + sorted(glob.glob(os.path.join(ERZ, "*.md"))):
         if os.path.basename(datei).startswith(("Vorbild", "Namensregister")): continue
         t_ = open(datei, encoding="utf-8").read()
-        for m in re.finditer(r"([A-ZÄÖÜ][\w'’-]+(?: [A-ZÄÖÜ][\w'’-]+)+)(?: \(\d+\))?,? geb\. ([A-ZÄÖÜ][\w'’-]+)"
-                             r"|\*\*([A-ZÄÖÜ][\w'’-]+(?: [A-ZÄÖÜ][\w'’-]+)+) \(\d+\)[^*\n]*\*\* — geborene ([A-ZÄÖÜ][\w'’-]+)", t_):
+        for m in re.finditer(r"([A-ZÀ-ÖØ-Þ][\w'’-]+(?: [A-ZÀ-ÖØ-Þ][\w'’-]+)+)(?: \(\d+\))?,? geb\. ([A-ZÀ-ÖØ-Þ][\w'’-]+)"
+                             r"|\*\*([A-ZÀ-ÖØ-Þ][\w'’-]+(?: [A-ZÀ-ÖØ-Þ][\w'’-]+)+) \(\d+\)[^*\n]*\*\* — geborene ([A-ZÀ-ÖØ-Þ][\w'’-]+)", t_):
             n_, g_ = (m[1], m[2]) if m[1] else (m[3], m[4])
             i = _pers.get(n_.lower())
             if i and (i, g_) not in _gb: _gb.add((i, g_)); eig.append((i, "geburtsname", g_))
@@ -1188,9 +1188,9 @@ def familie_lesen(aliase, bez, dinge):
             k = {"geschwister": "geschwister_von", "ehe": "ehe_mit", "partner": "partner_von", "verwandt": "verwandt_mit"}[art]
             bez.append((a, k, b, quelle)); bez.append((b, k, a, quelle))
 
-    zuordnung = re.compile(r"\b(" + REL_RX + r") (?:von|des|der) ((?:[A-ZÄÖÜ][\wäöüßéèçë'-]+)(?:(?:,| und) [A-ZÄÖÜ][\wäöüßéèçë'-]+)*(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)", re.I)
-    pron = re.compile(r"\b(?:sein|seine|seinem|seinen|seiner|ihr|ihre|ihrem|ihren|ihrer) ((?i:" + REL_RX + r")) ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
-    ehe = re.compile(r"\bverheiratet mit ([A-ZÄÖÜ][\wäöüßéèçë'-]+(?: [A-ZÄÖÜ][\wäöüßéèçë'-]+)?)")
+    zuordnung = re.compile(r"\b(" + REL_RX + r") (?:von|des|der) ((?:[A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+)(?:(?:,| und) [A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+)*(?: [A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+)?)", re.I)
+    pron = re.compile(r"\b(?:sein|seine|seinem|seinen|seiner|ihr|ihre|ihrem|ihren|ihrer) ((?i:" + REL_RX + r")) ([A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+(?: [A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+)?)")
+    ehe = re.compile(r"\bverheiratet mit ([A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+(?: [A-ZÀ-ÖØ-Þ][\wäöüßéèçë'-]+)?)")
     eintrag = re.compile(r"^\s*[-|]?\s*\*\*([^*(]+?)(?: \(\d+\))?(?:,[^*]*)?\*\*")
     for datei in sorted(glob.glob(os.path.join(B, "*.md"))):
         band = os.path.basename(datei)[:-3]
@@ -1228,7 +1228,7 @@ def familie_lesen(aliase, bez, dinge):
                 continue
             tab_kopf = None
             # „**Großvater: Peadar MacPherson (86).**“ im Vollprofil
-            m = re.match(r"^\s*[-]?\s*\*\*(" + REL_RX + r"): ([^*(]+?)(?: \(\d+\))?\.?\*\*", z, re.I)
+            m = re.match(r"^\s*[-]?\s*\*\*(" + REL_RX + r"): ([^*(]+?)(?: \(\d+\))?(?:, geborene [^*]+?)?\.?\*\*", z, re.I)
             if m and eigner:
                 merke(m[1], person(m[2], [nachname(eigner)]), eigner, q); continue
             e = eintrag.match(z)
@@ -1497,7 +1497,7 @@ def feuerwehr_lesen(ding, aliase, eig, bez, dinge, K):
         for f in re.findall(r"\((\d/\d+-\d)\)", c[4]):
             if f in fz: bez.append((fz[f], "rueckte_aus_zu", i, "Einsatzchronik_Firbrook"))
         bes = _kapitel_besetzung(c[8])
-        for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+(?: [A-ZÄÖÜ][\wäöüßéèëç'-]+)?", c[4] + " " + c[5]):
+        for w in re.findall(r"[A-ZÀ-ÖØ-Þ][\wäöüßéèëç'-]+(?: [A-ZÀ-ÖØ-Þ][\wäöüßéèëç'-]+)?", c[4] + " " + c[5]):
             p = bes.get(w.lower()) or bes.get(w.split()[0].lower())
             if p: bez.append((p, "im_einsatz", i, "Einsatzchronik_Firbrook"))
 
@@ -2934,7 +2934,7 @@ def _gags():
         for pid in [x for x in (wer or "").split(",") if x]:
             n = (db.execute("select name from ding where id=?", (pid,)).fetchone() or [""])[0]
             if n: vn.add(re.sub(r"^(Dr\.|Prof\.)\s+", "", n).split()[0])
-        vn |= {w for w in re.findall(r"[A-ZÄÖÜ][a-zäöüé]+", gruppe) if w in {x.split()[0] for x in SIEBEN}}
+        vn |= {w for w in re.findall(r"[A-ZÀ-ÖØ-Þ][a-zäöüé]+", gruppe) if w in {x.split()[0] for x in SIEBEN}}
         _GAGS.append((titel, gag_anker(titel, text), vn, text))
     return _GAGS
 
@@ -4122,7 +4122,7 @@ def wer_weiss(geschehen, bis=None):
     return {p for (p,) in db.execute("select von from beziehung where zu=? and art='beteiligt_an'", (geschehen,))}
 
 
-SIEBEN = ["Simon Bartel", "Josefine Moulin", "Seraphina Hudson", "Levi Keogh", "Fiora Lozano"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
+SIEBEN = ["Simon Bartel", "Josefine Moulin", "Seraphina Hudson", "Levi Keogh", "Fiora Lozano", "Élianne Beauchamp"]   # Hauptfiguren von Firbrook II (seit 28.12.2026); neue kommen hier und in szene.py dazu
 
 
 def _vp_person(band):
@@ -4191,7 +4191,7 @@ def netze_lesen(aliase, dinge):
             if drin and m:
                 text = m[2]
                 wer = []
-                for w in re.findall(r"[A-ZÄÖÜ][\wäöüßéèëç'-]+(?: [A-ZÄÖÜ][\wäöüßéèëç'-]+)?", m[1] + " " + text):
+                for w in re.findall(r"[A-ZÀ-ÖØ-Þ][\wäöüßéèëç'-]+(?: [A-ZÀ-ÖØ-Þ][\wäöüßéèëç'-]+)?", m[1] + " " + text):
                     i = person(w) or person(w.split()[0]) if w.split()[0].lower() in sieben else person(w)
                     if i and i not in wer: wer.append(i)
                 out["gag"].append((m[1].strip(" .“„"), gruppe, ",".join(wer), text[:400], f"{band}#{gruppe}"))
@@ -4748,7 +4748,7 @@ def selbst():
     nachnamen = _lies(os.path.join(B, "Namensregister_neutral.md"))   # nur Wörter, die das Namensregister als Namen kennt
     gemeldet = set()
     for wo, txt in texte:
-        for vn, nn in re.findall(r"(?<![\w'’-])([A-ZÄÖÜ][a-zäöüßéèëïçáàâ]+) ((?:O['’]|Mac|Mc)?[A-ZÄÖÜ][a-zäöüßéèëïç]+(?:-[A-ZÄÖÜ][a-zäöüßéèëïç]+)?)(?![\w'’-])", txt):
+        for vn, nn in re.findall(r"(?<![\w'’-])([A-ZÀ-ÖØ-Þ][a-zäöüßéèëïçáàâ]+) ((?:O['’]|Mac|Mc)?[A-ZÀ-ÖØ-Þ][a-zäöüßéèëïç]+(?:-[A-ZÀ-ÖØ-Þ][a-zäöüßéèëïç]+)?)(?![\w'’-])", txt):
             nm = f"{vn} {nn}"
             if not re.search(r"(?<![\w-])" + re.escape(nn.split("-")[0]) + r"(?![\w])", nachnamen): continue
             if vn in vg and nm.lower() not in personen and nm not in personen and not nicht.match(nn) and nm not in gemeldet:

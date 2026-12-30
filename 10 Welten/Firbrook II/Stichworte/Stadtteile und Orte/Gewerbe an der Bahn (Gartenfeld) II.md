@@ -54,3 +54,5 @@ Am Mühlkanal das Kanalviertel mit den Grachten, an der Herluinstraße das Bahnh
   - [[Themenband_Wirtschaft_und_Handel II#3 · Gartenfeld|Themenband_Wirtschaft_und_Handel › 3 · Gartenfeld]]
 - [[Vereinsbuch_Eishockey II|Vereinsbuch_Eishockey]]
   - [[Vereinsbuch_Eishockey II#Kapitel 6 · Präsidium und Vorstand|Vereinsbuch_Eishockey › Kapitel 6 · Präsidium und Vorstand]]
+- [[Vollprofil_Élianne_Beauchamp II|Vollprofil_Élianne_Beauchamp]]
+  - [[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil_Élianne_Beauchamp › V · Herkunft und Familie]]

@@ -142,6 +142,9 @@ dokumentart: kanon
 | Seraphina Hudson → Tjark Eriksson | holt sich freitags oder samstags eine Forelle in seiner Räucherei (Fischerwiek) |
 | Seraphina Hudson ↔ Fiora Lozano | treffen sich immer wieder zufällig in der Säumerstube (Neelville) |
 | Clémence Fournier ↔ Fiora Lozano | macht in ihrem Atelier die Fotografien, die Lozano veröffentlicht (Neelville) |
+| Katell Beaton ↔ Élianne Beauchamp | hat sie ausgebildet und behalten; weiß als Einzige, wie es um ihren Kontostand steht (Gartenfeld) |
+| Rania LeBlanc → Élianne Beauchamp | ruft ihr jeden Mittag nach, dass sie zu dünn angezogen ist (Gartenfeld) |
+| Róisín Doyle → Élianne Beauchamp | macht ihr den Teller gleich etwas voller (Gartenfeld) |
 
 ### Ambulante Pflege
 

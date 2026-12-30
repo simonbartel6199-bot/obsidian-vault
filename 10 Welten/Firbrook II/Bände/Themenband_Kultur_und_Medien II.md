@@ -76,6 +76,7 @@ Die Museen der Stadt liegen nah beieinander: der Rote Turm in der Neustadt, das 
 | **Kathedrale** (Bauwerksbuch Kathedrale) | rund **1.800** Sitzplätze | Orgelkonzerte, Oratorien zu Weihnachten und Ostern |
 | **Aula der MacCorquodale-Schulen** (ST-27) | rund **350** | Schultheater, Abschlussfeiern, Konzerte der Musikschule |
 | **Lager 9** am Idriskai (Buch der kleinen Vereine) | rund **900** stehend | Konzerte und Clubnächte, vor allem Metal und Punk |
+| **Die Laterne** im Eckturm des Grand Hôtel de la Gare (ST-63) | rund **20** | Swing, Jazz und Blues, jeden zweiten Donnerstag |
 
 | Feld | Angabe |
 |---|---|
@@ -118,6 +119,7 @@ Das Lichtspielhaus ist das Kino des ganzen Tals. Die Leute aus Glenhaven, Neelvi
 | **Vereine** | Firbrook Pipe Band, Blaskapelle Neelville, Kirchenchöre der Unterstadt und von Neelville, Lager 9 (Buch der kleinen Vereine) |
 | **Konzerte** | rund **350** im Jahr ohne die Arena, davon gut ein Drittel in Kathedrale und Kloster und rund 100 im Lager 9; Besucher stehen in Kapitel 3 |
 | **Ohne Bühne** | Ceilidh im Saal der Stadtpfeifer; Bands im Proberaum des Jugendzentrums; Straßenmusik auf der Ringbrücke und im Advent am Hauptplatz |
+| **In der Laterne** | jeden zweiten Donnerstag um 21 Uhr singt **Élianne Beauchamp** ([[Vollprofil_Élianne_Beauchamp II\|Vollprofil]]) in der Cocktailbar Swing, Jazz und Blues, begleitet nur von einer Gitarre |
 | **Bandabend** | am letzten Samstag vor den Sommerferien auf der Festwiese, 17 bis 23 Uhr; es spielen die Bands aus dem Proberaum des Jugendzentrums und Schulbands der MacCorquodale-Schulen; ausgerichtet vom Jugendzentrum, Eintritt frei |
 | **Lied der Stadt** | „Down by the Firwater“, beginnt mit „Down by the Firwater the lanterns burn low …“; die ganze Stadt kann es, gesungen zum Schluss der Christmetten in der Kathedrale und in St. Dónal |
 

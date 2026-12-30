@@ -150,3 +150,28 @@ dokumentart: kanon
 | Fiora → Enrico Marchetti (52) | stellt ihr in der Trattoria das Chiliöl hin, bevor sie sitzt |
 | Fiora → Mireille Vidal | sonntags Käsekuchen, zwei Stücke |
 | Fiora → Florent Masson (41) | Fleisch für den Schmortopf, selten und nur mit Auskunft über das Rind |
+
+---
+
+## 7 · Élianne Beauchamp
+
+| Verbindung | Woran sie hängt |
+|---|---|
+| **Familie** | |
+| Élianne ↔ Mathys Beauchamp (19) | ihr jüngster Bruder und Mitbewohner, Bäckerlehrling; hört jede Geschichte morgens um drei zuerst |
+| Élianne ↔ Sioned Beauchamp (55) | ihre Mutter, in allem Körperlichen äußerst diskret; ahnt nichts von der Hutschachtel mit den Rechnungen |
+| Élianne ↔ Thierry Beauchamp (58) | ihr Vater, Gärtner; wird es persönlich, betrachtet er seine Kartoffeln |
+| Élianne ↔ Meurig Beauchamp (30) | ihr älterer Bruder, übernimmt einmal den Hof; wird rot und fragt trotzdem nach |
+| Élianne ↔ Annabelle Beauchamp (28) | ihre ältere Schwester, Zimmerin; die Vernünftige |
+| Élianne ↔ Françoise Beauchamp (64) | ihre Tante und erste Lehrerin; hebt die Augenbraue und gibt ihr danach den größten Nachtisch |
+| **Frühere Beziehung** | |
+| Élianne → der Nette | mit einundzwanzig ein paar Monate zusammen; nach ihm sind die zehn Sekunden benannt |
+| **Freunde** | |
+| Élianne ↔ Azenor Gilchrist (25) | ihre beste Freundin seit der ersten Klasse; hört die Geschichte der Nacht in der ersten Fassung und stellt genau eine Frage |
+| **Arbeit und Ehrenamt** | |
+| Élianne ↔ Katell Beaton (54) | ihre Chefin, bei der sie gelernt hat; weiß als Einzige, wie es um ihren Kontostand steht |
+| **Am Weg** | |
+| Élianne ↔ Jules Vincent (41) | Twist nach Ladenschluss im Royale |
+| Élianne → Mateo Ferreira (29) | fährt sie nachts bei Eis und Regen heim und hört den ganzen Abend in Kurzfassung |
+| Élianne → Rania LeBlanc (28) | mittags im Café La Brioche etwas mit viel Käse und der Hinweis, dass sie zu dünn angezogen ist |
+| Élianne → Róisín Doyle (38) | der etwas vollere Teller im Gasthaus an der Salzbrücke |

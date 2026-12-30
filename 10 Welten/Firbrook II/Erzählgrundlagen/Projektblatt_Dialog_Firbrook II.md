@@ -116,6 +116,7 @@ Wie Mundart, Gälisch und Nordisches im Text stehen, regeln die [[Dialogregeln_F
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | Hochdeutsch; ist sie müde oder wütend, klingt die Küste durch, mit „nich“, „dat“ und „wat“ |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | Mundart des Tals mit leichtem Einschlag von Candlewick: „nich“, „dat“, „wat“ und „mer“, am Satzende gern „gell?“, dazwischen „okay“ und „yeah“; bei den Großeltern mehr, bei Beerdigungen weniger |
 | [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] | klares Hochdeutsch, auch wenn sie wütend ist; am Funk Englisch, in der WEC immer, in der Corvette je nach Laune |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | Mundart des Tals in leichter Form, mit „nich“, „wat“ und „e bissel“, manchmal „och“, bei Azenor auch „gell?“; im Laden und vor Fremden fast nur „nich“. Französische Wörter spricht sie makellos aus, immer nur das einzelne Wort |
 
 ## 2 · Referenzsatz und Varianten
 
@@ -130,6 +131,7 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] | „Weiß nich, ob wir dat heute noch schaffen.“ | „nich“ und „dat“, das „Ich“ fällt weg, nur müde oder wütend; sonst reines Hochdeutsch und danach „Um einen Kaffee?“ |
 | [[Vollprofil_Levi_Keogh II\|Levi Keogh]] | „Okay, ich weiß nich, ob mer dat heute noch schaffen.“ | „Okay“, „nich“, „mer“ und „dat“, immer; unter Druck tauschen die Wörter die Plätze: „Ich schaff nich, ob mer dat heute noch wissen!“ |
 | [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] | „Das schaffen wir heute noch. Fünf Sekunden für die Frage.“ | reines Hochdeutsch, der Zweifel fällt weg, dafür gibt es eine Strafe; ist es ernst, wird sie höflich: „Ich wäre euch sehr dankbar, wenn wir das heute noch schaffen könnten.“ |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | „Och, ich weiß nich, ob wir das heute noch schaffen. Aber vorher essen wir wat.“ | „och“, „nich“ und „wat“, und das Essen geht vor; unter Druck fängt sie drei Sätze an und beendet keinen: „Ich weiß nich, ob wir ... Moment, hast du ... wo ist hier das Klo?“ |
 
 ---
 
@@ -193,6 +195,9 @@ Jede Hauptfigur bekommt ihre Variante; daran wird jeder Dialogsatz gemessen.
 | [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] | Motorsport | Beruf: Fahrerin in der Firestone GT Series und in der WEC |  |
 | | Kraftfahrzeugtechnik | gelernte Kfz-Mechatronikerin, hat den Shelby selbst aufgebaut |  |
 | | Alte Möbel | schleift, leimt und ölt im Stadel |  |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] | Goldschmiedehandwerk | Beruf: Gesellin in der Goldschmiede Beaton, fasst vor allem Bergkristall |  |
+| | Gesang | singt klar in der Laterne, Swing, Jazz und Blues; guttural nur für sich |  |
+| | Kleider der Fünfziger | trägt sie, sucht sie aus zweiter Hand und bessert die Säume selbst aus |  |
 
 ### 4.2 · Wer mit wem auf Augenhöhe redet
 

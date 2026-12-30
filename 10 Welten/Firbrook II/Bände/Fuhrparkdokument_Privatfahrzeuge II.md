@@ -11,11 +11,11 @@ dokumentart: kanon
 
 ## 1 · Zuschnitt
 
-**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin, das Auto von Seraphina Hudson, das Auto von Levi Keogh und die beiden Autos von Fiora Lozano, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu vier Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die beiden Wagen, die Fiora fährt, die Corvette #87 von FBM Racing und der Ford #48 von Ford Racing.
+**Es enthält:** das Auto und das Arbeitsauto von Simon Bartel, die beiden Fahrzeuge von Josefine Moulin, das Auto von Seraphina Hudson, das Auto von Levi Keogh, die beiden Autos von Fiora Lozano und das Auto von Élianne Beauchamp, je Fahrzeug mit Antrieb, Maßen, Massen und Stellplatz, dazu vier Rennwagen: die beiden Audi von Firglen Racing, wo Simon Renningenieur ist, und die beiden Wagen, die Fiora fährt, die Corvette #87 von FBM Racing und der Ford #48 von Ford Racing.
 
 **Es regelt nicht:** die Häuser und Stellplätze im Einzelnen (Hausbücher), die Rennserien, Teams und Klassen ([[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]]) und die Fahrzeuge des MacPherson-Hofs ([[Fuhrparkdokument_MacPherson_Hof II|Fuhrparkdokument MacPherson-Hof]]).
 
-**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil Levi Keogh]] · [[Vollprofil_Fiora_Lozano II#XII · Ausstattung|Vollprofil Fiora Lozano]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
+**Zieht mit:** [[Vollprofil_Simon_Bartel II#XII · Ausstattung|Vollprofil Simon Bartel]] · [[Vollprofil_Josefine_Moulin II#XII · Ausstattung|Vollprofil Josefine Moulin]] · [[Vollprofil_Seraphina_Hudson II#XII · Ausstattung|Vollprofil Seraphina Hudson]] · [[Vollprofil_Levi_Keogh II#XII · Ausstattung|Vollprofil Levi Keogh]] · [[Vollprofil_Fiora_Lozano II#XII · Ausstattung|Vollprofil Fiora Lozano]] · [[Vollprofil_Élianne_Beauchamp II#XII · Ausstattung|Vollprofil Élianne Beauchamp]] · [[Vereinsbuch_Motorsport II|Vereinsbuch Motorsport]].
 
 ---
 
@@ -31,8 +31,9 @@ dokumentart: kanon
 | Renault 5 | Levi Keogh | Kleinwagen, elektrisch | — | Renault 5 E-Tech, Ausstattung Evolution | 3,92 m lang | — | Netzgasse 31, neben dem Haus |
 | Shelby | Fiora Lozano | Oldtimer | 1967 | Shelby GT500 Fastback | 4,74 × 1,80 × 1,31 m | rund 1.490 kg | Turoldgasse 9, im Stadel |
 | Prius | Fiora Lozano | Kompaktwagen, Plug-in-Hybrid | — | Toyota Prius Plug-in Hybrid, fünfte Generation | — | — | Turoldgasse 9, neben der Holzlege |
+| ID.5 | Élianne Beauchamp | SUV-Coupé, elektrisch | — | Volkswagen ID.5 Pro | 4,60 m lang | — | Gartenfeld, Anwohnerplatz im Bahnhofsviertel |
 
-**Acht Fahrzeuge:** sieben private und ein Arbeitsauto, das dem Betrieb gehört; dazu die vier Rennwagen in Kapitel 4, die den Teams gehören.
+**Neun Fahrzeuge:** acht private und ein Arbeitsauto, das dem Betrieb gehört; dazu die vier Rennwagen in Kapitel 4, die den Teams gehören.
 
 ---
 
@@ -107,6 +108,16 @@ dokumentart: kanon
 - **Batterie und Laden:** 13,6 kWh, elektrisch bis zu rund 86 km; in die Stadt und zurück reicht der Strom.
 - **Ausführung:** Platinum White Pearl, ein Weiß mit silbrigem Schimmer.
 - **Besonderheiten:** Bei Regen, Schnee und Splitt ist er an der Reihe. Auf dem Heimweg jagt Fiora mit ihm ihren eigenen Verbrauchsrekord.
+
+### Élianne Beauchamp
+
+#### ID.5 · Volkswagen ID.5 Pro · elektrisches SUV-Coupé, geleast · Stellplatz Gartenfeld, auf einem Anwohnerplatz im Bahnhofsviertel
+
+- **Antrieb:** Elektromotor an der Hinterachse, 210 kW (286 PS), Spitze 160 km/h.
+- **Batterie und Laden:** 77 kWh, bis zu 520 km Reichweite, lädt mit bis zu 135 kW. Geladen wird sonntags an der Kraftstromdose neben dem Gewächshaus auf dem Gärtnerhof ihrer Eltern.
+- **Maße und Massen:** 4,60 m lang, fünf Sitze, 549 bis 1.561 l Kofferraum.
+- **Ausführung:** Costa Azul Metallic, ein leuchtendes Blau, mit schwarzem Dach; abfallende Dachlinie mit Spoiler, Parkassistent.
+- **Besonderheiten:** Auf dem Rücksitz liegt immer ein Petticoat. Nachts, wenn es etwas zu trinken gibt, bleibt der Wagen stehen, und zur Arbeit fährt Élianne mit der Straßenbahn.
 
 ---
 

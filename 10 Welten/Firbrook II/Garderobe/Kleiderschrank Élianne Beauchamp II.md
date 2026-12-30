@@ -1,14 +1,14 @@
 ---
 typ: kleiderschrank
-figur:
+figur: F2-P-01656
 welt: "[[Firbrook II|Firbrook]]"
 aliases: []
 tags: [firbrook, kleiderschrank]
 dokumentart: kanon
 ---
-# Kleiderschrank Sängerin
+# Kleiderschrank Élianne Beauchamp
 
-**Figur:** *(offen, Name)* · *(Entwurf)*
+**Figur:** Élianne Beauchamp (F2-P-01656) · [[Vollprofil_Élianne_Beauchamp II|Vollprofil]]
 
 **Stilbeschreibung & Farbpalette**
 
@@ -181,17 +181,17 @@ Stilisiertes Auge mit geschwungenem äußerem Winkel und den typischen Fortsätz
 **7 · f · SCHLANGE**  
 Mehrfach gewundener, breiter Schlangenkörper mit feiner Schuppenzeichnung. Teils flächig schattiert, schwarz-grau. Großflächig um mehrere Seiten des linken Unterarms.
 
-**7 · g · SPITZES LINIENMOTIV**  
-Kleines, spitz zulaufendes Linienmotiv, Motiv *(offen)*. Schwarz. Linker Unterarm, oben.
+**7 · g · STICHEL**  
+Ein Stichel, ihr liebstes Werkzeug, als kleines, spitz zulaufendes Linienmotiv. Schwarz. Linker Unterarm, oben.
 
 **7 · h · SONNE**  
 Runde Mitte mit spitzen, verschieden langen Strahlen. Feine Linien, schwarz. Rückseite des linken Handgelenks, am Übergang zum Handrücken.
 
 **7 · i · 111 IM ZWEIGKRANZ**  
-Die Ziffern 111 in gotisch anmutender Schrift, seitlich zwei gebogene Zweige mit kleinen, länglichen Blättern, die unter den Ziffern zusammenlaufen und einen nach oben offenen Kranz bilden. Schwarz. Rückseite des rechten Oberarms, knapp über dem Ellenbogen.
+Die Ziffern 111 in gotisch anmutender Schrift, seitlich zwei gebogene Zweige mit kleinen, länglichen Blättern, die unter den Ziffern zusammenlaufen und einen nach oben offenen Kranz bilden. Schwarz. Rückseite des rechten Oberarms, knapp über dem Ellenbogen. Es sind die drei Einsen, die sie in der Schule nie bekommen hat.
 
-**7 · j · SCHRIFTZUG**  
-Schmaler Schriftzug in feiner, verbundener Schreibschrift, leicht geschwungen und waagerecht bis leicht ansteigend, Wortlaut *(offen)*. Schwarz. Direkt unter der linken Brust, zur seitlichen Rippenpartie hin.
+**7 · j · SCHRIFTZUG „POURQUOI PAS“**  
+„pourquoi pas“, warum nicht, als schmaler Schriftzug in feiner, verbundener Schreibschrift, leicht geschwungen und waagerecht bis leicht ansteigend. Schwarz. Direkt unter der linken Brust, zur seitlichen Rippenpartie hin.
 
 **7 · k · SATURN**  
 Kleiner, runder Planet mit mehreren gebogenen Linien und breitem, schräg liegendem Ring, der seitlich übersteht. Konturen mit dunkler Schattierung, schwarz. Seitlich am rechten Brustkorb unter der Brust.
@@ -204,10 +204,10 @@ Kleiner, runder Planet mit mehreren gebogenen Linien und breitem, schräg liegen
 | Linker Oberarm, unten | Schmetterling |
 | Linker Oberarm, vorn bis innen über dem Ellenbogen | Horusauge |
 | Linker Unterarm, rundum | Schlange |
-| Linker Unterarm, oben | Spitzes Linienmotiv |
+| Linker Unterarm, oben | Stichel |
 | Linkes Handgelenk, außen | Sonne |
 | Rechter Oberarm, hinten über dem Ellenbogen | 111 im Zweigkranz |
-| Linke Rippen, unter der Brust | Schriftzug |
+| Linke Rippen, unter der Brust | Schriftzug „pourquoi pas“ |
 | Rechte Rippen, unter der Brust | Saturn |
 
 ---

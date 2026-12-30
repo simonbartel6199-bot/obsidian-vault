@@ -54,6 +54,8 @@ dokumentart: kanon
 | Tobias Seidel → Solène Mercier | bringt ihr die Post in die Apotheke |
 | Amos Rezaei ↔ Naama Rosenberg | kommentieren zusammen die Heimspiele von Firbrook Athletic |
 | Muireann Lafrance ↔ Seren Comeau | kommentieren zusammen den Handball, Lafrance das Spiel, Comeau die Zahlen |
+| Élianne Beauchamp ↔ Mathys Beauchamp | Geschwister; teilen sich die Dachwohnung in der Ghislainestraße 23, er bringt das Brot, sie bezahlt den Kaffee |
+| Élianne Beauchamp ↔ Jules Vincent | tanzt mit, wenn er nach Ladenschluss im Royale Twist tanzt, und geht als Letzte |
 
 ### 2.3 · Im Kanalviertel
 
@@ -81,6 +83,9 @@ dokumentart: kanon
 | Lindsay Gray → Lucille Cloutier | hat ihr die alte Handglocke der Gärtnerkirche geliehen |
 | Lucille Cloutier → Clément Fontaine | sitzt abends mit den Nachbarinnen auf der Bank vor seiner Bäckerei |
 | Benoît Gosselin → Lindsay Gray | grüßt sie jeden Morgen auf dem Weg zum Zug |
+| Thierry Beauchamp ↔ Sioned Beauchamp | verheiratet; er bewirtschaftet den Gärtnerhof, sie führt die Bücher |
+| Meurig Beauchamp ↔ Thierry Beauchamp | Sohn und Vater; Meurig arbeitet auf dem Hof mit und soll ihn übernehmen |
+| Françoise Beauchamp ↔ Thierry Beauchamp | Geschwister; sonntags nach dem Gottesdienst sitzt sie mit am langen Tisch |
 
 ### 2.5 · Gewerbe an der Bahn und Güterbahnhof
 
@@ -90,6 +95,8 @@ dokumentart: kanon
 | Kaya Lynch → Piotr Woźniak | lagert im Lagerhaus am Anschlussgleis ein, was er vom Zug hebt |
 | Ruairi Brady → Hélène Lavoie | fährt für ihre Spedition die Ware in die Stadtteile ohne Schiene |
 | Noah Kamp → Scott Moreau | Zimmerergeselle bei ihm, seit er mit sechzehn als Lehrling kam |
+| Annabelle Beauchamp → Scott Moreau | Zimmerin in seinem Betrieb |
+| Annabelle Beauchamp ↔ Noah Kamp | arbeiten zusammen bei Moreau |
 | Axel Schweiß → Noah Kamp | hat das Geländer seines Baumhauses geschweißt, mit einem Zug darin |
 | Tamsin Polglase ↔ Axel Schweiß | arbeiten beide in der Wartungshalle |
 | Ffion Landry ↔ Étienne Menzies | moderieren zusammen die Frühschicht von Kanal 9 |
@@ -104,6 +111,14 @@ dokumentart: kanon
 |---|---|
 | Kaan Yılmaz → Hagen Jenkins | fährt „Komet“, das Lastenrad, das Jenkins für ihn gebaut hat |
 | Tamsin Polglase → Ciara Hadley | hilft an Fahrtagen der Dampfmannschaft am Lokschuppen |
+| Élianne Beauchamp ↔ Azenor Gilchrist | beste Freundinnen seit der ersten Klasse; ist die Lotsenstube voll, bezieht Élianne montags die Betten |
+| Élianne Beauchamp ↔ Thierry Beauchamp | Tochter und Vater; er hat ihr am Hof ein Kabel für das Auto gelegt |
+| Élianne Beauchamp ↔ Sioned Beauchamp | Tochter und Mutter; „Élianne, wir essen“ |
+| Élianne Beauchamp ↔ Meurig Beauchamp | Geschwister; kommt sie sonntags nicht, bringt er ihr den Teller vorbei |
+| Élianne Beauchamp ↔ Annabelle Beauchamp | Geschwister; Annabelle ermahnt sie zu wärmerer Kleidung |
+| Élianne Beauchamp ↔ Françoise Beauchamp | Nichte und Tante; in der ersten Klasse war sie ihre Lehrerin |
+| Élianne Beauchamp → Mateo Ferreira | lässt sich nachts bei Eis und Regen von ihm heimfahren und erzählt ihm bis zur Haustür den Abend |
+| Mathys Beauchamp → Clément Fontaine | lernt bei ihm das Bäckerhandwerk |
 
 ---
 
@@ -123,6 +138,11 @@ dokumentart: kanon
 | Svea Dahl → Pauline Fortin | rudert im Ruderclub Firwater, den Fortin leitet |
 | Frédérique MacRae ↔ Josefine Moulin | befreundet; hat alle ihre Tattoos gestochen (Unterstadt) |
 | Theodore Blackie ↔ Josefine Moulin | stehen im Lager 9 zusammen hinter der Theke (Unterstadt) |
+| Élianne Beauchamp ↔ Katell Beaton | Gesellin in ihrer Goldschmiede; hat bei ihr gelernt und ist geblieben (Neustadt) |
+| Élianne Beauchamp → Rania LeBlanc | holt sich bei ihr mittags etwas mit viel Käse (Neustadt) |
+| Élianne Beauchamp → Róisín Doyle | isst nach der Arbeit in ihrem Gasthaus an der Salzbrücke (Neustadt) |
+| Élianne Beauchamp ↔ Simon Bartel | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Kirchacker) |
+| Élianne Beauchamp ↔ Levi Keogh | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Fischerwiek) |
 
 ### MacPherson-Hof
 

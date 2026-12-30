@@ -79,3 +79,5 @@ vom Westtor an den Scheitel des Platzbogens, über die Salzbrücke
   - [[Vollprofil_Josefine_Moulin II#VII · Freunde|Vollprofil_Josefine_Moulin › VII · Freunde]]
 - [[Vollprofil_Seraphina_Hudson II|Vollprofil_Seraphina_Hudson]]
   - [[Vollprofil_Seraphina_Hudson II#X · Lieblingsorte und Hobbys|Vollprofil_Seraphina_Hudson › X · Lieblingsorte und Hobbys]]
+- [[Vollprofil_Élianne_Beauchamp II|Vollprofil_Élianne_Beauchamp]]
+  - [[Vollprofil_Élianne_Beauchamp II#XI · Essen und Ernährung|Vollprofil_Élianne_Beauchamp › XI · Essen und Ernährung]]

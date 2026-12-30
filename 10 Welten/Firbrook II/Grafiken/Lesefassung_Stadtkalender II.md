@@ -30,6 +30,7 @@ Automatisch erzeugt aus `Erzählgrundlagen/Terminkalender.md` von `Werkzeuge/Gra
 - Donnerstags, außer vom 24. bis 26.12. — Gefragt am Untertor im Firbrook Herald · Firbrook Herald
 - Donnerstags, 18 Uhr — Lauftreff · Sportplatz der MacCorquodale-Schulen (ST-27)
 - Donnerstags ab 19 Uhr, außer vom 24. bis 26.12. — Spielabend des Schachclubs · Lesesaal der Stadtbibliothek (ST-17)
+- Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027 — Élianne Beauchamp singt Swing, Jazz und Blues · Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63)
 - Freitags abends, außer vom 24. bis 26.12. — Stammtisch der Fischerfamilien · Gasthaus Zum Netz, Steinarplatz
 - Freitags, 18 Uhr, außer vom 24. bis 26.12. — Familienabend mit Liedern und Suppe · weiße Kirche, Steinarplatz (ST-28)
 - Freitags, abends — Konzert im Lager 9; vor allem Metal und Punk in allen Spielarten, ab und zu anderes · Lager 9, Idriskai 13–14

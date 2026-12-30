@@ -117,7 +117,7 @@ Die Gärtner vor der Stadt bauten sich die Kirche selbst; Pfarrer Proinsias samm
 
 **Soazig McFarlane (48), Pfarrerin der Gärtnerkirche** — seit vierzehn Jahren in Gartenfeld. Hält im Frühjahr den Gottesdienst unter freiem Himmel zwischen den Gärtnerhöfen und segnet Saatgut und Setzlinge, die die Leute in Körben mitbringen, so wie einst Pfarrer Proinsias Korb für Korb das Geld für die Kirche sammelte. Predigt kurz, weil nach dem Gottesdienst ohnehin alle zu Fontaine wollen.
 
-**Françoise Beauchamp (64), Älteste, Vorsitz des Gemeinderats** — frühere Lehrerin an der Grundschule im Wohngebiet; kennt die halbe Gemeinde aus der ersten Klasse und redet sie in den Sitzungen manchmal noch so an.
+**Françoise Beauchamp (64), Älteste, Vorsitz des Gemeinderats** — frühere Lehrerin an der Grundschule im Wohngebiet; kennt die halbe Gemeinde aus der ersten Klasse und redet sie in den Sitzungen manchmal noch so an. Schwester des Gärtners Thierry Beauchamp und Tante von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]).
 
 **Morwenna Archambault (63), Älteste, Kasse und Gebäude** — führt die Kirchenkasse in einem Kassenbuch von Hand und tippt alles erst danach ab.
 

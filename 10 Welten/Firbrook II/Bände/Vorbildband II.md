@@ -132,6 +132,8 @@ Vorbilder ohne Zuordnung. Sie wandern in die Abschnitte 1 bis 8, sobald feststeh
 | Startnummern 48 und 24 der beiden Ford GT41 in der WEC (Starterfelder, Kapitel 7) | Jimmie Johnson (#48) und Jeff Gordon (#24), Fahrer der NASCAR (vom Auftraggeber genannt) | die beiden Startnummern | Namen, Lebensläufe, Farben | Auftraggeber |
 | Fahrstil von Fiora Lozano, Corvette #87 (Vereinsbuch Motorsport, 6.2) | Max Verstappen und Ayrton Senna (vom Auftraggeber genannt) | scharf einlenkende Vorderachse mit losem Heck, Gas in kurzen Stößen, Härte im Zweikampf, Stärke im Qualifying und im Regen | Namen, Lebensläufe | Auftraggeber |
 | Satz von Fiora Lozano über den Geruch von verbranntem Gummi am Morgen (Vollprofil Fiora Lozano, XV) | Apocalypse Now (vom Auftraggeber genannt) | Bau des Satzes | Figur, Lage und Wortlaut des Films | Auftraggeber |
+| Stimme von Élianne Beauchamp, guttural (Vollprofil Élianne Beauchamp, X) | Mitch Lucker und Will Ramos (vom Auftraggeber genannt) | Umfang von sehr tief bis sehr hoch und der schnelle Wechsel dazwischen | Namen, Lebensläufe, Lieder | Auftraggeber |
+| Stimme von Élianne Beauchamp, klar (Vollprofil Élianne Beauchamp, X) | Floor Jansen (vom Auftraggeber genannt) | große, warme Stimme, die bis ins Opernhafte reicht | Name, Lebenslauf, Lieder | Auftraggeber |
 
 ## 8 · Feste, Märkte und Bräuche
 

@@ -21,7 +21,7 @@ dokumentart: register
 
 **Arten:** *formelbasiert* (der Normalfall, „jeden Dienstag“) · *fest* (immer gleiches Datum) · *beweglich* (Kirchenjahr) · *lose* (bewusst ohne festen Tag).
 
-**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Levi Keogh · 5 Fiora Lozano · 6 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
+**Gliederung:** 1 Simon Bartel · 2 Josefine Moulin · 3 Seraphina Hudson · 4 Levi Keogh · 5 Fiora Lozano · 6 Élianne Beauchamp · 7 Geburtstage. Je Figur: Laufende Termine · Jahreslauf.
 
 ---
 
@@ -195,7 +195,23 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ---
 
-## 6 · Geburtstage
+## 6 · Élianne Beauchamp
+
+### Laufende Termine
+
+**Dienstag bis Samstag, 10 bis 12 Uhr, außer vom 24. bis 26.12. — Arbeit am Vormittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
+**Dienstag bis Samstag, 13 bis 18 Uhr, außer vom 24. bis 26.12. — Arbeit am Nachmittag** · Zunftgasse 22 · Goldschmiede Beaton · *formelbasiert* · mit Katell Beaton · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
+**Donnerstag, 21 Uhr, alle zwei Wochen ab dem 07.01.2027 — Auftritt** · Die Laterne, Eckturm des Grand Hôtel de la Gare (ST-63) · Grand Hôtel de la Gare · *formelbasiert* · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
+### Jahreslauf
+
+**Samstags im Advent, 10 bis 20 Uhr — Arbeit im Advent** · Zunftgasse 22 · Goldschmiede Beaton · *beweglich* · [[Vollprofil_Élianne_Beauchamp II#XIV · Typischer Alltag|Vollprofil Élianne, Kap. XIV]]
+
+---
+
+## 7 · Geburtstage
 
 Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schalttag als 1. März.
 
@@ -206,4 +222,5 @@ Alle *fest*, jedes Jahr am selben Tag; der 29. Februar gilt in Jahren ohne Schal
 | 29. Februar | Seraphina Hudson (1996) | [[Vollprofil_Seraphina_Hudson II\|Vollprofil Seraphina]] |
 | 1. April | Levi Keogh (2000) | [[Vollprofil_Levi_Keogh II\|Vollprofil Levi]] |
 | 30. April | Joëlle Moulin (1982), Josefines Mutter | [[Vollprofil_Josefine_Moulin II#V · Herkunft und Familie\|Vollprofil Josefine, Kap. V]] |
+| 8. Mai | Élianne Beauchamp (2001) | [[Vollprofil_Élianne_Beauchamp II\|Vollprofil Élianne]] |
 | 24. September | Fiora Lozano (2001) | [[Vollprofil_Fiora_Lozano II\|Vollprofil Fiora]] |

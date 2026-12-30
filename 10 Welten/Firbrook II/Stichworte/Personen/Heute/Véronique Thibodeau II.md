@@ -10,7 +10,7 @@ organisation: ["[[Polizeiinspektion II|Polizeiinspektion]]"]
 rolle: "Kriminalhauptkommissarin; Kriminalhauptkommissarin, Eigentumsdelikte; Gassen"
 ort: ["[[Neelville II|Neelville]]"]
 ort_art: "Viertel"
-kinder: ["[[Élodie Thibodeau II|Élodie Thibodeau]]"]
+kinder: ["[[Maxime Thibodeau II|Maxime Thibodeau]]", "[[Élodie Thibodeau II|Élodie Thibodeau]]"]
 partner: ["[[Christophe Thibodeau II|Christophe Thibodeau]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Organisationsband_Polizei", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]

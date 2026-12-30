@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Wischt morgens drinnen die Tische ab und ruft jedem, der zu dünn angezogen vorbeigeht, nach, dass das für das Wetter zu kalt ist
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Zunftgasse II|Zunftgasse]]
+- [[Neustadt II|Neustadt]] · [[Élianne Beauchamp II|Élianne Beauchamp]] · [[Zunftgasse II|Zunftgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

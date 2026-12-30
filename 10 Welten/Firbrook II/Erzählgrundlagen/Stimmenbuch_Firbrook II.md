@@ -104,3 +104,21 @@ dokumentart: kanon
 | **Schriftliche Nachrichten** | Sofort, trocken und in Stücken. Aus einem Satz macht sie fünf Nachrichten: „Zug steht.“ „Kuh.“ „Auf dem Gleis.“ „Schöne Kuh.“ „Komme später.“ Dazwischen kommt ein Bild von Bonnie oder Clyde, ohne Erklärung und meistens unscharf. Emojis benutzt sie zwei, die karierte Flagge für Ja und die schwarze für Nein. Steht in einer Nachricht „bitte“, ruft man sie am besten gleich an. |
 
 *Profil: [[Vollprofil_Fiora_Lozano II#XV · Eigenheiten auf einen Blick|Vollprofil Fiora, Kapitel XV]]*
+
+### Élianne Beauchamp
+
+| Kerndaten | |
+|---|---|
+| **Geboren** | 8. Mai 2001 |
+| **Wohnort** | Gartenfeld, Ghislainestraße 23 |
+| **Im Tal** | Goldschmiedin in der Goldschmiede Beaton, singt in der Laterne |
+| **Sprache** | Mundart des Tals in leichter Form, einzelne französische Wörter in perfekter Aussprache |
+
+| Stimme | |
+|---|---|
+| **Sprachmuster** | Schnell, warm und mit beiden Händen. Sie spricht die Mundart des Tals in ihrer leichten Form, mit „nich“, „wat“ und „e bissel“, manchmal einem „och“ und bei Azenor einem „gell?“. Im Laden und vor Fremden bleibt davon fast nur das „nich“. Französische Wörter kommen in perfektem Französisch, immer nur das einzelne Wort, vom *Croissant* über das *Baguette* bis zum *Trottoir*, das alle anderen „Trottwar“ nennen. Ihre Vergleiche stammen aus Küche, Bett und Werkstatt, und das harmloseste Wort bekommt bei ihr eine Pause davor. Derb wird sie nie. Unter Druck fängt sie drei Sätze an, beendet keinen und fragt, wo hier die Toilette ist. |
+| **Referenzsatz** | „Och, ich weiß nich, ob wir das heute noch schaffen. Aber vorher essen wir wat.“ Unter Druck wird daraus: „Ich weiß nich, ob wir ... Moment, hast du ... wo ist hier das Klo?“ |
+| **Beispielsätze** | (beim Bäcker, ohne Pause) „Ich nehm zwei *Croissants* und e bissel wat von dem da, dat sieht unanständig gut aus.“ · (am Familientisch, der Vater studiert seine Kartoffeln) „Ich hab nur gesagt, dass ich meine Tage hab, Papa. Die Kartoffeln haben damit nix zu tun.“ · (am Morgen danach, zu Azenor) „Zehn Sekunden. Und da rechne ich dat Schuheausziehen schon mit.“ · (jemand macht eine Bemerkung über die Figur einer anderen Frau) „Ach, wie schön, dass du dir Gedanken machst. Fang doch bei dir an, wir hören alle zu.“ · (am Werktisch, ein Kratzer im Gold) „Ganz ruhig, mein Schatz, dat kriegen wir weg.“ (Sie meint den Ring.) |
+| **Schriftliche Nachrichten** | Das hängt davon ab, wer sie bekommt und worum es geht. Freundinnen und Geschwister kriegen Romane mit vielen Ausrufezeichen, drei Fotos und zwei Kirschen am Ende, und die Pointe steht in der nächsten Nachricht. Alles Geschäftliche und alle Männer, bei denen sie noch überlegt, bekommen einen einzigen trockenen Satz: „Donnerstag, neun, Laterne. Iss vorher was.“ Geht es um Geld, schreibt sie nur „Ja, ja“. Wer von ihr plötzlich einen Punkt statt eines Ausrufezeichens bekommt, sollte überlegen, was er getan hat. |
+
+*Profil: [[Vollprofil_Élianne_Beauchamp II#XV · Eigenheiten auf einen Blick|Vollprofil Élianne, Kapitel XV]]*

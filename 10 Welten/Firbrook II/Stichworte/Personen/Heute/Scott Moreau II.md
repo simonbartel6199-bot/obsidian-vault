@@ -28,7 +28,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Im Advent mit einem Stand auf dem Markt am Bahnhof
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Axel Schweiß II|Axel Schweiß]] · [[Noah Kamp II|Noah Kamp]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
+- [[Gartenfeld II|Gartenfeld]] · [[Annabelle Beauchamp II|Annabelle Beauchamp]] · [[Axel Schweiß II|Axel Schweiß]] · [[Noah Kamp II|Noah Kamp]] · [[Gewerbe an der Bahn (Gartenfeld) II|Gewerbe an der Bahn (Gartenfeld)]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Gewerbe an der Bahn und Güterbahnhof|Buch_der_Menschen_Firbrook › Gewerbe an der Bahn und Güterbahnhof]]

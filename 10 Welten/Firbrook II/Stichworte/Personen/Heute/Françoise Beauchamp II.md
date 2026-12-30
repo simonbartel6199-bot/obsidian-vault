@@ -10,6 +10,7 @@ organisation: []
 rolle: "Älteste, Vorsitz des Gemeinderats"
 ort: ["[[Gartenfeld II|Gartenfeld]]"]
 ort_art: "Organisation"
+verwandt: ["[[Élianne Beauchamp II|Élianne Beauchamp]]"]
 quelle: ["Themenband_Kirchen_und_Glaube"]
 tags: [firbrook, stichwort, person, entwurf]
 ---
@@ -22,9 +23,10 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - frühere Lehrerin an der Grundschule im Wohngebiet; kennt die halbe Gemeinde aus der ersten Klasse und redet sie in den Sitzungen manchmal noch so an
+- Schwester des Gärtners Thierry Beauchamp und Tante von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]])
 
 ## Verbunden mit
-- 
+- [[Thierry Beauchamp II|Thierry Beauchamp]] · [[Élianne Beauchamp II|Élianne Beauchamp]]
 
 ## Fundstellen
 - [[Themenband_Kirchen_und_Glaube II#Die Gärtnerkirche in Gartenfeld|Themenband_Kirchen_und_Glaube › Die Gärtnerkirche in Gartenfeld]]

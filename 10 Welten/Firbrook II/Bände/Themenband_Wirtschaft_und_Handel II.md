@@ -56,7 +56,7 @@ Die Stadt trägt mit, was anderswo ein Kreis trüge; deshalb arbeiten mehr Mensc
 - **Kerzenzieherei Aubert**, Zunftgasse 36: Amélie Aubert (39), im Advent mit Kindern an den Wachsbädern.
 - **Glasbläserei Faber**, Isobelgasse 38: Kaspar Faber (39), in dritter Generation; nachmittags zu, wenn er bläst.
 - **Schnitzerei Sartorius**, Pilgerstraße 30: Matteo Sartorius (35) schnitzt Krippenfiguren, Sterne und Engel.
-- **Goldschmiede Beaton**, Zunftgasse 22: Katell Beaton (54) arbeitet mit Bergkristall aus dem Tal; zu jeder Taufe in der Kathedrale fertigt sie einen Anhänger.
+- **Goldschmiede Beaton**, Zunftgasse 22: Katell Beaton (54) arbeitet mit Bergkristall aus dem Tal; zu jeder Taufe in der Kathedrale fertigt sie einen Anhänger. Ihre Gesellin Élianne Beauchamp (25) hat bei ihr gelernt und fasst die Steine.
 - **Uhrmacher Wynn**, Köhlergasse 15: Geoffrey Wynn (65) wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright aufzieht, dazu die Turmuhren der Stadt und alles, was tickt.
 - **Schneiderei Perrin**, Pilgerstraße 24: Neasa Perrin (38) näht Trachten und Festkleidung; vor dem Advent ist sie Wochen im Voraus ausgebucht.
 - **Schuhmacherei MacPhee**, Untertorstraße 29: Mats MacPhee (47) besohlt Bergschuhe und näht Stiefel nach Maß für Wanderer und Säumer-Darsteller.

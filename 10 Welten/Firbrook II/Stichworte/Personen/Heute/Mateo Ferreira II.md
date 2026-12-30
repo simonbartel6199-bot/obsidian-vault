@@ -26,7 +26,7 @@ tags: [firbrook, stichwort, person, entwurf]
 - Spielt in den Pausen Schach mit Rhys auf der Motorhaube und verliert absichtlich, wenn ein Gast zusieht
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Leonard Fink II|Leonard Fink]] · [[Rhys Parry II|Rhys Parry]]
+- [[Gartenfeld II|Gartenfeld]] · [[Leonard Fink II|Leonard Fink]] · [[Rhys Parry II|Rhys Parry]] · [[Élianne Beauchamp II|Élianne Beauchamp]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Am Bahnhof|Buch_der_Menschen_Firbrook › Am Bahnhof]]

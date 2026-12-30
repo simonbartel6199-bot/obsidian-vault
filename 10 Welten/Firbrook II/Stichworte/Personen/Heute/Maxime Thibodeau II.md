@@ -10,6 +10,7 @@ organisation: []
 rolle: "Koch im Café; Anger"
 ort: ["[[Neelville II|Neelville]]"]
 ort_art: "Viertel"
+eltern: ["[[Véronique Thibodeau II|Véronique Thibodeau]]"]
 geschwister: ["[[Élodie Thibodeau II|Élodie Thibodeau]]"]
 quelle: ["Buch_der_Menschen_Doerfer", "Ortsband_Neelville"]
 tags: [firbrook, stichwort, person, entwurf]

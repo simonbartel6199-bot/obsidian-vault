@@ -5,7 +5,7 @@ dokumentart: kanon
 
 **Zweck:** die Kurzprofile der Familie und des Freundeskreises von Élianne Beauchamp: ihre Mutter Sioned Beauchamp, ihre Schwester Annabelle Beauchamp und ihre beste Freundin Azenor Gilchrist.
 
-**Es regelt nicht:** Élianne Beauchamp selbst und die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]).
+**Es regelt nicht:** Élianne Beauchamp selbst ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]) und die Wechselwirkung zwischen den Figuren ([[Privates_Netz_Firbrook II|Privates Netz Firbrook]], [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]], [[Oertliche_Netze II|Örtliche Netze]]).
 
 **Kennzeichnung:** *(veränderlich)* für Merkmale, die sich ändern können, *(Entwurf)* für noch nicht Bestätigtes, *(offen)* für Ungeklärtes.
 

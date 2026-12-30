@@ -1,6 +1,6 @@
 {
  "kuerzel": "F2",
- "naechste": 1656,
+ "naechste": 1662,
  "personen": [
   {
    "id": "F2-P-00001",
@@ -16597,8 +16597,68 @@
    "zeit": null,
    "status": "aktiv",
    "rolle": "Rennfahrerin; Gassen; 48; 87; Fahrer; Fahrerin, Startnummer 87"
+  },
+  {
+   "id": "F2-P-01656",
+   "seit": "2026-12-30",
+   "name": "Élianne Beauchamp",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Élianne Beauchamp.md",
+   "geburtsjahr": 2001,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Goldschmiedin; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "F2-P-01657",
+   "seit": "2026-12-30",
+   "name": "Mathys Beauchamp",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Mathys Beauchamp.md",
+   "geburtsjahr": 2007,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Bäckerlehrling bei Fontaine; Herluinstraße und Bahnhofsviertel"
+  },
+  {
+   "id": "F2-P-01658",
+   "seit": "2026-12-30",
+   "name": "Thierry Beauchamp",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Thierry Beauchamp.md",
+   "geburtsjahr": 1968,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gärtnerhof Beauchamp; Im Wohngebiet am Rand"
+  },
+  {
+   "id": "F2-P-01659",
+   "seit": "2026-12-30",
+   "name": "Sioned Beauchamp",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Sioned Beauchamp.md",
+   "geburtsjahr": 1971,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Buchhalterin; Im Wohngebiet am Rand"
+  },
+  {
+   "id": "F2-P-01660",
+   "seit": "2026-12-30",
+   "name": "Meurig Beauchamp",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Meurig Beauchamp.md",
+   "geburtsjahr": 1996,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Gärtner auf dem Gärtnerhof Beauchamp; Im Wohngebiet am Rand"
+  },
+  {
+   "id": "F2-P-01661",
+   "seit": "2026-12-30",
+   "name": "Annabelle Beauchamp",
+   "notiz": "10 Welten/Firbrook II/Stichworte/Personen/Heute/Annabelle Beauchamp.md",
+   "geburtsjahr": 1998,
+   "zeit": null,
+   "status": "aktiv",
+   "rolle": "Zimmerin bei Moreau; Gewerbe an der Bahn und Güterbahnhof"
   }
  ],
  "weltjahr": 2026,
- "stand": "2026-12-29"
+ "stand": "2026-12-30"
 }

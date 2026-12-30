@@ -142,6 +142,7 @@ dokumentart: kanon
 | Levi Keogh → Conor Lessard | sein Pfarrer in Glenhaven; hat drei Jahre lang seine Fragen beantwortet (Glenhaven) |
 | Levi Keogh → Eileen Cloutier | hat ihm mit fünfzehn in der Blockkirche die Streichhölzer für die Kerzen in die Hand gedrückt (Glenhaven) |
 | Levi Keogh ↔ Charlène Keogh | Bruder und ältere Schwester; telefonieren, wenn er im Auto sitzt (Verkehrsbetriebe) |
+| Levi Keogh ↔ Élianne Beauchamp | kennen sich nur vom Sehen aus dem Lager 9; einmal trugen sie das gleiche Shirt und hoben die Gläser (Gartenfeld) |
 
 ### Almen im Westen
 

@@ -24,11 +24,11 @@ tags: [firbrook, stichwort, person, entwurf]
 
 ## Stichworte
 - in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal
-- Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger
+- Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger, den Stein darin fasst ihre Gesellin Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]])
 - Im Advent mit einem Stand auf dem Weihnachtsmarkt
 
 ## Verbunden mit
-- [[Neustadt II|Neustadt]] · [[Zunftgasse II|Zunftgasse]]
+- [[Neustadt II|Neustadt]] · [[Élianne Beauchamp II|Élianne Beauchamp]] · [[Zunftgasse II|Zunftgasse]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#In den Gassen|Buch_der_Menschen_Firbrook › In den Gassen]]

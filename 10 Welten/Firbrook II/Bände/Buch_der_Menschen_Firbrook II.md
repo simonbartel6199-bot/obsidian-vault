@@ -157,7 +157,7 @@ Winter arbeitet unter Bradshaws Praxis und bezieht ihr Steinöl bei Morrison. Sa
 
 **Gottfried Faber (72), Glasmaler** — sein Vater, bläst nicht mehr, bemalt aber jeden Vormittag die Kugeln seines Sohnes am Fenster zur Gasse. Wer vorbeigeht, bekommt einen Gruß mit dem Pinsel, und wer stehen bleibt, einen Rat, wie man die Kugeln richtig aufhängt.
 
-**Katell Beaton (54), Goldschmiede Beaton** — in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal. Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger. Im Advent mit einem Stand auf dem Weihnachtsmarkt.
+**Katell Beaton (54), Goldschmiede Beaton** — in der Zunftgasse, arbeitet mit Bergkristall aus dem Tal. Zu jeder Taufe in der Kathedrale fertigt sie einen kleinen Anhänger, den Stein darin fasst ihre Gesellin Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]). Im Advent mit einem Stand auf dem Weihnachtsmarkt.
 
 **Geoffrey Wynn (65), Uhrmacher** — in der Köhlergasse, wartet und repariert das Uhrwerk am Rathaus, das Ralph Cartwright jeden Montag aufzieht, dazu die Turmuhren der Stadt und alles, was tickt.
 
@@ -366,11 +366,15 @@ Berg und Tin teilen sich die Zeitungen. Hadley isst bei Ferguson, Greenwood sitz
 
 **Jun Almeida (38), Pension Zum Kandelaber** — führt das Haus in der Lemairestraße mit seinen Eltern und seiner Schwester, drei Generationen unter einem Dach. Spricht am Empfang kaum mehr als nötig, erzählt beim Abendbrot ganze Abende lang. Putzt jeden Samstag den gusseisernen Kandelaber vor der Tür, nach dem die Pension heißt, obwohl er der Stadt gehört.
 
+**Élianne Beauchamp (25), Goldschmiedin** — Gesellin bei Katell Beaton in der Zunftgasse, singt jeden zweiten Donnerstag in der Laterne und wohnt mit ihrem Bruder Mathys unter dem Dach der Ghislainestraße 23; alles Weitere im [[Vollprofil_Élianne_Beauchamp II|Vollprofil]].
+
+**Mathys Beauchamp (19), Bäckerlehrling bei Fontaine** — steht nachts um halb drei auf und trifft freitags in der Küche seine Schwester, die gerade nach Hause kommt; für ihn ist es Frühstück, für sie Abendessen. Spielt Bass und behauptet, unter seiner Wäsche liege ein Teppich. Bruder von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+
 *Kleine Geschäfte ohne eigene Personen: Drogerie, Bank und Post an der Herluinstraße, zwei weitere Apotheken, Praxen und die Läden in jedem vierten Haus.*
 
 #### Leise Verbindungen
 
-Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und probiert ihr Eis; Drummond winkt ihr jeden Morgen. Seidel bringt Nolan, Reich und Mercier die Post. Kennedy schickt ihre Patienten mit dem Rezept zu Mercier, und Mercier schickt die, die keinen Arzt brauchen, zurück zu Lemieux auf einen Tee.
+Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und probiert ihr Eis; Drummond winkt ihr jeden Morgen. Seidel bringt Nolan, Reich und Mercier die Post. Kennedy schickt ihre Patienten mit dem Rezept zu Mercier, und Mercier schickt die, die keinen Arzt brauchen, zurück zu Lemieux auf einen Tee. Tanzt Vincent nach Ladenschluss Twist, tanzt Élianne Beauchamp mit und geht als Letzte.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.2.*
 
@@ -402,7 +406,7 @@ Yılmaz fährt das Rad von Jenkins aus dem Gewerbe. Turner wohnt über Costa und
 
 **Pádraigín Kelleher (43), Pension Zur Schleuse** — führt die neun Zimmer in der Schleusengasse und repariert nebenher alte Uhren. In jedem Zimmer hängt eine, alle auf die Sekunde gleich gestellt; wer sich über das Ticken beschwert, bekommt das Dachzimmer, das als einziges keine hat. Will den Hof überdachen, damit die Gäste auch bei Regen draußen frühstücken.
 
-**Azenor Gilchrist (25), Lotsenstube** — hat die acht Zimmer in der Lotsengasse mit dreiundzwanzig von ihrer Großtante übernommen und alles gelassen, wie es war. Nur das WLAN-Passwort wechselt jede Woche: ein Wort für „Wasser“ in einer anderen Sprache, das sie den Gästen erklärt. Rudert vor dem Frühstück eine Runde auf dem Mühlkanal. Will unterm Dach ein neuntes Zimmer ausbauen.
+**Azenor Gilchrist (25), Lotsenstube** — hat die acht Zimmer in der Lotsengasse mit dreiundzwanzig von ihrer Großtante übernommen und alles gelassen, wie es war. Nur das WLAN-Passwort wechselt jede Woche: ein Wort für „Wasser“ in einer anderen Sprache, das sie den Gästen erklärt. Rudert vor dem Frühstück eine Runde auf dem Mühlkanal. Will unterm Dach ein neuntes Zimmer ausbauen. Beste Freundin von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]), seit die beiden in der ersten Klasse nebeneinandersaßen.
 
 **Piaras Theodorou (64), Gästehaus Gervaiskai** — war dreißig Jahre Koch, führt jetzt das Gästehaus am Kai und gibt Frühstück bis 13 Uhr, weil Urlaub für ihn nicht vor zehn anfängt. Im Fenster zum Kai steht ein Schachbrett; er spielt gegen die Gäste, und Spaziergänger flüstern Züge durch die Scheibe.
 
@@ -454,13 +458,19 @@ Rees backt mit der Butter von Rine. Lorenzen wohnt über Russo und steht ihm Mod
 
 **Rupert Whelan (56), Hausmeister der Grundschule Gartenfeld Nord** — war dreißig Jahre Zimmermann und hält das Fachwerk der Schule selbst in Schuss; jeden Sommer streicht er ein Gefach neu, jedes Jahr in einer anderen Farbe, die die vierten Klassen wählen. Räumt im Winter den Schulhof vor sechs Uhr, damit die Kinder als Erste darauf rodeln. Tauscht mit Thilo Beck vom Lupinenweg Werkzeug und Ratschläge.
 
+**Thierry Beauchamp (58), Gärtnerhof Beauchamp** — zieht hinter der Gärtnerkirche Gemüse wie seine Familie seit Generationen und beliefert die Hotels am Bahnhof. Über Mehltau kann er eine Stunde lang reden; wird es am Tisch persönlich, betrachtet er sehr gründlich seine Kartoffeln. Vater von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+
+**Sioned Beauchamp (55), Buchhalterin** — geborene Gillespie; führt die Bücher des Gärtnerhofs und die von einem halben Dutzend anderer Betriebe, und bei ihr stimmt jede Spalte. Fragt man sie nach ihrer zweiten Tochter, sagt sie „Gut“ und erkundigt sich nach den Bohnen. Mutter von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+
+**Meurig Beauchamp (30), Gärtner auf dem Gärtnerhof Beauchamp** — arbeitet auf dem Hof seiner Eltern mit und soll ihn einmal übernehmen. Wird bei jeder Geschichte seiner Schwester rot und fragt trotzdem nach, wie sie ausging. Bruder von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
+
 *Kleine Geschäfte ohne eigene Personen: Lebensmittelmarkt, Grundschule Gartenfeld West, die übrigen Kitas und eine Apotheke im Wohngebiet.*
 
 **Timo Blanc (47), Fahrer im Winterdienst bei Bau Duffy** — sitzt als Einziger der Weißen Weihnacht im Rat. Schickt der Bürgermeisterin jeden Dezember seine eigene Schneeprognose.
 
 #### Leise Verbindungen
 
-McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt ihre Kita-Gruppe zu MacLean. Kowalski geht in Duffys Klasse, an der Beck Hausmeister ist, und holt sonntags das Brot bei Fontaine, während Gray die Glocke läutet. Gosselin grüßt Gray jeden Morgen auf dem Weg zum Zug.
+McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt ihre Kita-Gruppe zu MacLean. Kowalski geht in Duffys Klasse, an der Beck Hausmeister ist, und holt sonntags das Brot bei Fontaine, während Gray die Glocke läutet; in der Backstube steht Mathys Beauchamp, dessen Eltern den Gärtnerhof hinter der Kirche führen. Gosselin grüßt Gray jeden Morgen auf dem Weg zum Zug.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.4.*
 
@@ -483,6 +493,8 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 **Ruairi Brady (41), Lastwagenfahrer** — fährt für Lavoie die Ware vom Güterbahnhof in die Stadtteile, die nicht an der Schiene liegen. Hält jeden Tag an derselben Stelle auf der Ringbrücke, um auf die Gracht zu schauen, auch wenn er hupend überholt wird.
 
 **Noah Kamp (28), Zimmerergeselle bei Moreau** — kam mit sechzehn als Lehrling und ist geblieben. Baut nach Feierabend an einem Baumhaus im Wohngebiet, das inzwischen zwei Stockwerke hat.
+
+**Annabelle Beauchamp (28), Zimmerin bei Moreau** — vom Gärtnerhof hinter der Gärtnerkirche und die Vernünftige von vier Geschwistern. Schreibt unter die Fotos ihrer Schwester, dass es minus acht Grad sind und sie sich etwas überziehen soll. Schwester von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II#V · Herkunft und Familie|Vollprofil, Kapitel V]]).
 
 **Tamsin Polglase (40), Mechanikerin in der Wartungshalle** — wartet die Elektroloks und die Güterwagen und hilft an Fahrtagen der Dampfmannschaft am Lokschuppen. Hat ihr Werkzeug nach Farben sortiert und weiß sofort, wer sich etwas geliehen hat.
 
@@ -520,13 +532,13 @@ McLaren arbeitet bei MacLean, Silie verkauft in ihrem Hofladen. Traoré bringt i
 
 #### Leise Verbindungen
 
-Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie ausfährt. Kamp arbeitet bei Moreau, Schweiß hat sein Baumhaus mit einem Geländer versehen. Polglase hilft an Fahrtagen der Dampfmannschaft am Lokschuppen. Jenkins baut die Lastenräder, mit denen die Läden der Herluinstraße beliefert werden.
+Ross prüft die Wagen, die Woźniak entlädt, Lynch lagert und Brady für Lavoie ausfährt. Kamp und Annabelle Beauchamp arbeiten bei Moreau, Schweiß hat sein Baumhaus mit einem Geländer versehen. Polglase hilft an Fahrtagen der Dampfmannschaft am Lokschuppen. Jenkins baut die Lastenräder, mit denen die Läden der Herluinstraße beliefert werden.
 
 *Verhältnisse dieses Teilgebiets: Örtliches Beziehungsnetz Gartenfeld, Abschnitt 2.5.*
 
 ---
 
-**Verteilung Gartenfeld.** Elf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, sechzehn an der Herluinstraße mit der Tätowiererin und den Wirtsleuten von vier Pensionen, siebzehn im Kanalviertel mit der Tierärztin und den Wirtsleuten von sechs Pensionen und vierzehn im Wohngebiet am Rand, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 Am Güterbahnhof: 99, darunter 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 50 Frauen und 49 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß; dazu Jules Vincent. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Aude Charbonneau (Buch der Menschen der Dörfer).
+**Verteilung Gartenfeld.** Zwölf Benannte im Gewerbe an der Bahn mit dem Wirt vom Haken und Annabelle Beauchamp, zwölf am Bahnhof mit dem Konditor und der Lokführerin Ariane Dufour, achtzehn an der Herluinstraße mit der Tätowiererin, den Wirtsleuten von vier Pensionen sowie Élianne und Mathys Beauchamp, siebzehn im Kanalviertel mit der Tierärztin und den Wirtsleuten von sechs Pensionen und siebzehn im Wohngebiet am Rand mit Thierry, Sioned und Meurig Beauchamp, dazu Celia Woodward als Wirtin der Crooked Lantern, Islay Sonntag als Pächter, Lola Caron als Organistin des Lichtspielhauses dreizehn von Antenne Firwater an der De-la-Haye-Straße und dreizehn von Kanal 9 Am Güterbahnhof: 105, darunter 2 aus dem Themenband Nahverkehr (Ciara Hadley, Wilf Greenwood); 53 Frauen und 52 Männer. Alter von 8 bis 76, Median rund 39. **Scherznamen** je einer in jedem Teilgebiet: Niko Tin, Frank Reich, Marga Rine, Peter Silie, Axel Schweiß; dazu Jules Vincent. **Verwandtschaft:** Frank Reich ist, ohne es zu wissen, Zwillingsbruder von Franz Ohse (Buch der Menschen der Dörfer); Odile und Didier Charbonneau sind die Eltern von Aude Charbonneau (Buch der Menschen der Dörfer); Thierry und Sioned Beauchamp sind die Eltern von Meurig, Annabelle, Élianne und Mathys.
 
 
 ## Fischerwiek

@@ -27,9 +27,10 @@ tags: [firbrook, stichwort, person, entwurf]
 - Nur das WLAN-Passwort wechselt jede Woche: ein Wort für „Wasser“ in einer anderen Sprache, das sie den Gästen erklärt
 - Rudert vor dem Frühstück eine Runde auf dem Mühlkanal
 - Will unterm Dach ein neuntes Zimmer ausbauen
+- Beste Freundin von Élianne Beauchamp ([[Vollprofil_Élianne_Beauchamp II|Vollprofil]]), seit die beiden in der ersten Klasse nebeneinandersaßen
 
 ## Verbunden mit
-- [[Gartenfeld II|Gartenfeld]] · [[Mühlkanal II|Mühlkanal]]
+- [[Gartenfeld II|Gartenfeld]] · [[Élianne Beauchamp II|Élianne Beauchamp]] · [[Mühlkanal II|Mühlkanal]]
 
 ## Fundstellen
 - [[Buch_der_Menschen_Firbrook II#Im Kanalviertel|Buch_der_Menschen_Firbrook › Im Kanalviertel]]
