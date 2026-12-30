@@ -29,7 +29,7 @@ Baujahr: 14. Jahrhundert · Stil: einschiffige Feldsteinkirche · Standort: in d
 - Warum eine Schifferkirche hier: Langby liegt vier Kilometer landeinwärts an einem Fluss — die Schiffer fuhren auf der Bardau hinunter, als sie noch der Weg ins Hinterland war
 
 ## Verbunden mit
-- [[Langby]]
+- [[Langby]] · [[Lange Straße]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#K-07 · Schifferkirche Langby · A]]

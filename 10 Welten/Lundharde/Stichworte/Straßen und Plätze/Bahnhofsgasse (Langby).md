@@ -2,22 +2,22 @@
 typ: straße
 dokumentart: abgeleitet
 welt: "[[Lundharde]]"
-aliases: []
-liegt_in: "[[Marktviertel (Nesborg)]]"
-quelle: ["Stadtbuch_Nesborg"]
+aliases: ["Bahnhofsgasse"]
+liegt_in: "[[Langby]]"
+quelle: ["Dorfbuch_Langby"]
 tags: [lundharde, stichwort, straße, entwurf]
 ---
-# Bahnhofsgasse
+# Bahnhofsgasse (Langby)
 
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Bahnhofsgasse, näher am Bahnhof im Norden
+18 Gassen, Nord-Süd, von der Langen Straße abgehend, von West nach Ost durchnummeriert: 1. Gasse bis 18. Gasse
 
 ## Stichworte
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Nesborg]] · [[Bahnhof Nesborg]]
+- [[Langby]]
 
 ## Fundstellen
-- [[Stadtbuch_Nesborg#Die Straßen des Marktviertels]]
+- [[Dorfbuch_Langby#Die Straßen]]

@@ -2969,6 +2969,7 @@ def zonen_an(x, y):
     if _ZONEN is None:
         _ZONEN = [(k, kl, json.loads(p), x0, y0, x1, y1) for k, kl, p, x0, y0, x1, y1 in
                   verbindung().execute("select karte, klasse, punkte, xmin, ymin, xmax, ymax from zone")]
+    if not _ZONEN: return []   # keine Themenkarten (Lundharde)
     sys.path.insert(0, HIER); import themenkarten as _TK
     return _TK.klassen_an(x, y, _ZONEN)
 

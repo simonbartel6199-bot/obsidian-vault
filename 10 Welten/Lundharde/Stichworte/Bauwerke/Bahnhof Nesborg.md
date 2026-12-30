@@ -25,7 +25,7 @@ Baujahr: 19. Jahrhundert · Stil: Historismus · Standort: Marktviertel, keine 2
 - Die Gleise: Drei Kopfgleise unter einer offenen Bahnsteigüberdachung auf Stahlstützen — keine Halle wie in Reetum
 
 ## Verbunden mit
-- [[Marktviertel (Nesborg)]] · [[Bahnhofsgasse]] · [[Reetum]]
+- [[Marktviertel (Nesborg)]] · [[Reetum]]
 
 ## Fundstellen
 - [[Gebaeudefuehrer_der_Lundharde#N-09 · Bahnhof Nesborg · A]]

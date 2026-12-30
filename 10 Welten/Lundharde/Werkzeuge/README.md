@@ -64,6 +64,8 @@ Reihenfolge: [[Kurzanleitung_Werkzeuge_Erzaehlen_Lundharde|Kurzanleitung]].
 
 Jeder Plan in `Plaene/` hat sein Skript neben sich; `python3 <Plan>.py` schreibt die SVG neu. Die Zeichenbefehle stehen in `Plaene/planlib.py`. Geändert wird das Skript, nicht die SVG.
 
+**Gesamtkarte:** `Plaene/Gesamtkarte_Skript.py` zeichnet die Karte im Maßstab 1 : 1 und schreibt `Strassenregister.json` und `Haltestellen.json` (bisher Langby). `python3 strassenregister.py adresse X Y`, `nummer`, `strasse`, `suche`, `weg "<Adresse>" "<Adresse>"`, `pruefen`, `schreiben` (erneuert [[Strassenregister_Lundharde]]).
+
 ## Nicht übernommen
 
-Skripte aus Firbrook, die an Orten oder Bänden hängen, die es hier nicht gibt: Motorsport, Eishockey, Ligen und Spielpläne, Themenkarten (Gestein, Lawinen), Straßennetz und Hausnummern (`wege.py`, `strassenregister.py`, `karte_db.py`: brauchen einen Stadtplan mit benannten Straßen), `einsatzkleidung.py`, `menschen.py` und `person.py` (Personentabellen der Viertelbände), die Weltseite, die Grafiken und die Testfälle.
+Skripte aus Firbrook, die an Orten oder Bänden hängen, die es hier nicht gibt: Motorsport, Eishockey, Ligen und Spielpläne, Themenkarten (Gestein, Lawinen), Straßennetz (`wege.py`, `karte_db.py`), `einsatzkleidung.py`, `menschen.py` und `person.py` (Personentabellen der Viertelbände), die Weltseite, die Grafiken und die Testfälle.

@@ -6,6 +6,7 @@ aliases: ["K-45", "Haus Rickmers"]
 liegt_in: "[[Langby]]"
 nummer: K-45
 stufe: "C"
+adresse: "2. Gasse 33"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: 2. Gasse, Außendorf Langby, an der Bardau
+Standort: 2. Gasse, Außendorf Langby, an der Bardau · Adresse: 2. Gasse 33
 
 ## Stichworte
 - Zuhause von Daniel Rickmers, mit der Garage, in der Walls of Seven probt

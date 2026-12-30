@@ -95,10 +95,17 @@ for s, vs in STAEDTE.items():
             n = m[1].strip(" .,:")
             if not re.search(r"(straße|gasse|gang|weg|wall|grube|ufer|platz|damm|steig|twiete|allee|markt|brücke|kai|hof)$", n, re.I) or re.match(r"(Fünf|Vier|Drei|Neun|Acht|Zwei|Sechs|Sieben|Eine?|Der|Die|Kein)\b", n): continue
             str_.setdefault((s, n), []).append((v, h, l))
+# Straßen der Dörfer („### Die Straßen“ im Dorfbuch, bisher Langby): dieselben Regeln, ohne Viertel
+for o, b in DOERFER.items():
+    an = False
+    for l in T[b].split("\n"):
+        if l.startswith("#"): an = l.strip() == "### Die Straßen"; continue
+        if not an: continue
+        for m in re.finditer(r"\*\*([A-ZÄÖÜ][^*]{3,40}(?:straße|Straße|gasse))\*\*", l): str_.setdefault((o, m[1]), []).append((None, "Die Straßen", l))
 dop = {n for n, c in collections.Counter(n for _, n in str_).items() if c > 1}
 for (s, n), st in str_.items():
-    sw = list(dict.fromkeys(erster_satz(re.sub(r"^(?:[-*] |\d+\. )", "", l)) for _, _, l in st)); vv = list(dict.fromkeys(viertel(s, v) for v, _, _ in st))
-    schreibe("Straßen und Plätze", "straße", f"{n} ({s})" if n in dop else n, sw[0], sw[1:], vv + [s], [f"{STB[s]}#{h}" for _, h, _ in st], alias=[n], liegt_in=f"[[{vv[0]}]]")
+    sw = list(dict.fromkeys(erster_satz(re.sub(r"^(?:[-*] |\d+\. )", "", l)) for _, _, l in st)); vv = list(dict.fromkeys(viertel(s, v) for v, _, _ in st if v))
+    schreibe("Straßen und Plätze", "straße", f"{n} ({s})" if n in dop else n, sw[0], sw[1:], vv + [s], [f"{STB[s] if s in STB else DOERFER[s]}#{h}" for _, h, _ in st], alias=[n], liegt_in=f"[[{vv[0] if vv else s}]]")
 
 # Organisationen
 for o, (b, k) in ORGANISATIONEN.items():
