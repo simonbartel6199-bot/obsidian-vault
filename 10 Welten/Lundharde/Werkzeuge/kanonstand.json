@@ -1611,6 +1611,11 @@
 "f": {},
 "name": "Bekhof 1"
 },
+"LU-A-00136": {
+"art": "adresse",
+"f": {},
+"name": "Bahnhofsgasse 27"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3102,7 +3107,7 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Wehrführer; seit 2010"
 },
 "name": "Uwe-Heinz Rathje"
@@ -3114,7 +3119,7 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Stellvertreterin"
 },
 "name": "Sandra Delfs"
@@ -3126,7 +3131,7 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Gerätewart"
 },
 "name": "Harro Iwersen"
@@ -3139,7 +3144,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Landmaschinenmechaniker"
+"rolle": "Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt"
 },
 "name": "Rainer Voigt"
 },
@@ -3151,7 +3156,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Bäckerin an der Langen Straße"
+"rolle": "Bäckerin an der Langen Straße; Bäckerin — kann bei Alarm sofort schließen"
 },
 "name": "Marga Rine"
 },
@@ -3211,7 +3216,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Kaufmann"
+"rolle": "Kaufmann; Kaufmann — gehört zum harten Kern der Wehr"
 },
 "name": "Fabian Jarchow"
 },
@@ -3223,7 +3228,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Tischlerei im Innendorf"
+"rolle": "Tischlerei im Innendorf; Tischler — baut jeden Sarg selbst"
 },
 "name": "Hans-Jürgen Petersen-Nommensen"
 },
@@ -3235,7 +3240,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Kaufmannsladen an der Langen Straße"
+"rolle": "Kaufmannsladen an der Langen Straße; Kauffrau — kennt jeden Kredit im Kopf"
 },
 "name": "Marie-Luise Cordes"
 },
@@ -3271,33 +3276,9 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Landwirt im Außendorf"
+"rolle": "Landwirt im Außendorf; Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit"
 },
 "name": "Peter-Ove Dircks"
-},
-"LU-P-00044": {
-"art": "person",
-"f": {
-"alter": "44",
-"ort": [
-"Langby"
-],
-"ort_art": "Organisation",
-"rolle": "Wehrführer"
-},
-"name": "Sievert Rathje"
-},
-"LU-P-00045": {
-"art": "person",
-"f": {
-"alter": "36",
-"ort": [
-"Langby"
-],
-"ort_art": "Organisation",
-"rolle": "Stellvertreterin"
-},
-"name": "Swantje Delfs"
 },
 "LU-P-00046": {
 "art": "person",
@@ -6340,7 +6321,7 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Schifferschule"
+"rolle": "Schulleiterin"
 },
 "name": "Ursel Volkertsen"
 },
@@ -6352,9 +6333,9 @@
 "Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Hausärztin"
+"rolle": "Hausärztin; Hausärztin — führt die einzige Praxis im Ort"
 },
-"name": "Doris Wilkens"
+"name": "Dr. Doris Wilkens"
 },
 "LU-P-00307": {
 "art": "person",
@@ -6363,8 +6344,8 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
-"rolle": "Bürgermeister"
+"ort_art": "Organisation",
+"rolle": "Bürgermeister — führt sie seit vierzehn Jahren und arbeitet hauptberuf"
 },
 "name": "Rikko Wrage"
 },
@@ -6375,7 +6356,7 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Pastorin"
 },
 "name": "Metje Frahm"
@@ -6388,7 +6369,7 @@
 "Langby"
 ],
 "ort_art": "Viertel",
-"rolle": "Innendorf"
+"rolle": "Anwohner der Langen Straße 5"
 },
 "name": "Ulfert Gosch"
 },
@@ -6399,8 +6380,8 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
-"rolle": "Kauffrau"
+"ort_art": "Organisation",
+"rolle": "Kauffrau — weiß vor dem Bürgermeister"
 },
 "name": "Thala Matzen"
 },
@@ -6411,7 +6392,7 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Bahnhofsvorsteher"
 },
 "name": "Jorik Klindt"
@@ -9414,7 +9395,11 @@
 "art": "person",
 "f": {
 "alter": "28",
-"rolle": "selbstständiger IT-Spezialist"
+"ort": [
+"Langby"
+],
+"ort_art": "Viertel",
+"rolle": "IT-Spezialist; selbstständiger IT-Spezialist"
 },
 "name": "Daniel Rickmers"
 },
@@ -9807,8 +9792,8 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende des Feuerwehrvereins; Vorsitz"
 },
 "name": "Katja Freese"
 },
@@ -11036,10 +11021,10 @@
 "f": {
 "alter": "54",
 "ort": [
-"Reetum"
+"Langby"
 ],
 "ort_art": "Organisation",
-"rolle": "Ortsbeauftragter"
+"rolle": "Ortsbeauftragter; Elektromeister — führt den THW-Kreisverband und moderiert dort jede Ve"
 },
 "name": "Frank Oldenburg"
 },
@@ -14681,8 +14666,8 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Organisation",
-"rolle": "310 Mitglieder"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende des Dorfvereins"
 },
 "name": "Barbara Hollmann"
 },
@@ -14693,8 +14678,8 @@
 "ort": [
 "Langby"
 ],
-"ort_art": "Organisation",
-"rolle": "Vorsitz: Matthias Carstens (47)"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender des Langbyer SV 1932"
 },
 "name": "Matthias Carstens"
 },

@@ -6,6 +6,38 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `a34eca9f` Merge pull request #16 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (23)
+
+- Barbara Hollmann: Ort (Art) Organisation → Viertel; Ämter 310 Mitglieder → Vorsitzende des Dorfvereins
+- Daniel Rickmers: Ort – → Langby; Ort (Art) – → Viertel; Ämter selbstständiger IT-Spezialist → IT-Spezialist; selbstständiger IT-Spezialist
+- Dr. Doris Wilkens: umbenannt von „Doris Wilkens“; Ämter Hausärztin → Hausärztin; Hausärztin — führt die einzige Praxis im Ort
+- Fabian Jarchow: Ämter Kaufmann → Kaufmann; Kaufmann — gehört zum harten Kern der Wehr
+- Frank Oldenburg: Ort Reetum → Langby; Ämter Ortsbeauftragter → Ortsbeauftragter; Elektromeister — führt den THW-Kreisverband und moderiert dort jede Ve
+- Hans-Jürgen Petersen-Nommensen: Ämter Tischlerei im Innendorf → Tischlerei im Innendorf; Tischler — baut jeden Sarg selbst
+- Harro Iwersen: Ort (Art) Viertel → Organisation
+- Jorik Klindt: Ort (Art) Viertel → Organisation
+- Katja Freese: Ort (Art) Organisation → Viertel; Ämter Vorsitz → Vorsitzende des Feuerwehrvereins; Vorsitz
+- Marga Rine: Ämter Bäckerin an der Langen Straße → Bäckerin an der Langen Straße; Bäckerin — kann bei Alarm sofort schließen
+- Marie-Luise Cordes: Ämter Kaufmannsladen an der Langen Straße → Kaufmannsladen an der Langen Straße; Kauffrau — kennt jeden Kredit im Kopf
+- Matthias Carstens: Ort (Art) Organisation → Viertel; Ämter Vorsitz: Matthias Carstens (47) → Vorsitzender des Langbyer SV 1932
+- Metje Frahm: Ort (Art) Viertel → Organisation
+- Peter-Ove Dircks: Ämter Landwirt im Außendorf → Landwirt im Außendorf; Landwirt im Außendorf — bringt zum Einsatz seinen Trecker mit
+- Rainer Voigt: Ämter Landmaschinenmechaniker → Landmaschinenmechaniker; Landmaschinenmechaniker — zwanzig Meter vom Gerätehaus entfernt
+- Rikko Wrage: Ort (Art) Viertel → Organisation; Ämter Bürgermeister → Bürgermeister — führt sie seit vierzehn Jahren und arbeitet hauptberuf
+- Sandra Delfs: Ort (Art) Viertel → Organisation
+- **entfallen:** Sievert Rathje (person)
+- **entfallen:** Swantje Delfs (person)
+- Thala Matzen: Ort (Art) Viertel → Organisation; Ämter Kauffrau → Kauffrau — weiß vor dem Bürgermeister
+- Ulfert Gosch: Ämter Innendorf → Anwohner der Langen Straße 5
+- Ursel Volkertsen: Ämter Schifferschule → Schulleiterin
+- Uwe-Heinz Rathje: Ort (Art) Viertel → Organisation
+
+**Orte und Bauwerke** (1)
+
+- **neu:** Bahnhofsgasse 27 (adresse)
+
 ## 2026-12-30 · `f5d81e58` Gesamtkarte der Lundharde: die zwanzig Höfe 1:1 (#13)
 
 **Orte und Bauwerke** (3)
