@@ -50,6 +50,8 @@ Baujahre um 1180 (Markt), Brunnen 1730 · Platz mit Brunnen des Barock, Naturste
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 1 · Talstation – Hauptplatz – Bahnhof|Haltestellenregister › Linie 1 · Talstation – Hauptplatz – Bahnhof]]
   - [[Haltestellenregister II#Linie 2 · Ulfsring – Hauptplatz – Glenhaven|Haltestellenregister › Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
+- [[Hausbuch_Haselweg_12 II|Hausbuch_Haselweg_12]]
+  - [[Hausbuch_Haselweg_12 II#1 · Grundstück|Hausbuch_Haselweg_12 › 1 · Grundstück]]
 - [[Hausbuch_MacPherson_Hof II|Hausbuch_MacPherson_Hof]]
   - [[Hausbuch_MacPherson_Hof II#1 · Grundstück|Hausbuch_MacPherson_Hof › 1 · Grundstück]]
 - [[Kurzprofile_Umfeld_Josefine_Moulin II|Kurzprofile_Umfeld_Josefine_Moulin]]

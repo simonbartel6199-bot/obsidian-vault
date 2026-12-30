@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -22 50 76" width="500" height="760">
+<!-- Lageplan Haselweg 12, Maßstab 1 : 200, 1 m = 10 px -->
+<rect x="-20.00" y="-22.00" width="50.00" height="76.00" fill="#8fa87a" stroke="#2a2622" stroke-width="0" /><!-- Wiesen und Gärten ringsum -->
+<rect x="-20.00" y="-17.50" width="50.00" height="6.00" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Haselweg, Wohnstraße 6 m -->
+<rect x="-15.00" y="-11.50" width="38.00" height="55.00" fill="#5f8a4a" stroke="#2a2622" stroke-width="0" fill-opacity="0.35"/><!-- Grundstück 38 x 55 m, 2.090 m² -->
+<rect x="-15.00" y="28.50" width="38.00" height="15.00" fill="#8fa87a" stroke="#2a2622" stroke-width="0" /><!-- Schafweide 38 x 15 m, 570 m² -->
+<rect x="6.30" y="-11.50" width="3.50" height="14.65" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Zufahrt 3,5 m breit, Kies -->
+<rect x="-4.00" y="3.15" width="16.00" height="11.55" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Hof 16 x 11,5 m, Kalksteinpflaster -->
+<rect x="-0.70" y="-11.50" width="1.40" height="8.35" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.12" /><!-- Weg von der Gartenpforte zur Haustür, 1,4 m -->
+<rect x="-5.10" y="-3.15" width="10.20" height="6.30" fill="#5c5442" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.75"/><!-- Wohnhaus 10,2 x 6,3 m, Steinhaus um 1680 -->
+<path d="M-5.1 0 L5.1 0" stroke="#2a2622" stroke-width="0.1"/><!-- First -->
+<rect x="-3.10" y="14.70" width="7.10" height="4.10" fill="#5c5442" stroke="#2a2622" stroke-width="0.3" fill-opacity="0.75"/><!-- Scheune 7,1 x 4,1 m, Stein -->
+<rect x="4.00" y="14.90" width="1.00" height="3.70" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- steinerne Außentreppe zur Scheunenwohnung -->
+<path d="M4 15.21 L5 15.21" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 15.52 L5 15.52" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 15.83 L5 15.83" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.13 L5 16.13" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.44 L5 16.44" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 16.75 L5 16.75" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.06 L5 17.06" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.37 L5 17.37" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.68 L5 17.68" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 17.98 L5 17.98" stroke="#2a2622" stroke-width="0.05"/>
+<path d="M4 18.29 L5 18.29" stroke="#2a2622" stroke-width="0.05"/>
+<rect x="-1.00" y="14.60" width="2.60" height="0.20" fill="#8a1216" stroke="#2a2622" stroke-width="0.05" /><!-- Scheunentor nach Westen zum Hof -->
+<rect x="8.60" y="5.50" width="2.08" height="5.68" fill="#f4f1ea" stroke="#2a2622" stroke-width="0.12" /><!-- Campervan 5,68 x 2,08 m -->
+<path d="M-4 11.5 L-10.5 11.5 L-10.5 15" fill="none" stroke="#cbbfa2" stroke-width="1.0"/><!-- Weg vom Hof zur Sauna -->
+<rect x="-12.00" y="15.00" width="3.00" height="2.40" fill="#5c5442" stroke="#2a2622" stroke-width="0.25" fill-opacity="0.75"/><!-- Sauna 3,0 x 2,4 m, Holz -->
+<path d="M7.5 14.7 L7.5 28.5" stroke="#cbbfa2" stroke-width="1.2"/><!-- Weg zum Holzgatter der Weide -->
+<rect x="13.50" y="15.00" width="6.00" height="6.00" fill="#cbbfa2" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.45" stroke-dasharray="0.4 0.2"/><!-- Auslauf der Hühner 6 x 6 m -->
+<rect x="17.20" y="15.40" width="1.90" height="1.50" fill="#5c5442" stroke="#2a2622" stroke-width="0.2" fill-opacity="0.75"/><!-- Hühnerstall 1,9 x 1,5 m, Holz -->
+<rect x="-14.00" y="1.00" width="3.00" height="9.00" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.35"/><!-- Blumenbeet 3 x 9 m -->
+<circle cx="-13.2" cy="1.90" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-11.799999999999999" cy="2.93" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-13.2" cy="3.96" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-11.799999999999999" cy="4.99" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-13.2" cy="6.02" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-11.799999999999999" cy="7.05" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-13.2" cy="8.08" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-11.799999999999999" cy="9.11" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<rect x="-9.60" y="1.00" width="3.00" height="9.00" fill="#5c5442" stroke="#2a2622" stroke-width="0.1" fill-opacity="0.35"/><!-- Blumenbeet 3 x 9 m -->
+<circle cx="-8.799999999999999" cy="1.90" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-7.399999999999999" cy="2.93" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-8.799999999999999" cy="3.96" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-7.399999999999999" cy="4.99" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-8.799999999999999" cy="6.02" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-7.399999999999999" cy="7.05" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-8.799999999999999" cy="8.08" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<circle cx="-7.399999999999999" cy="9.11" r="0.28" fill="#8a1216"/><!-- Rosenstock -->
+<rect x="-5.70" y="-2.60" width="0.50" height="5.20" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.05" /><!-- Kletterrosen am südlichen Giebel -->
+<circle cx="-10" cy="23.5" r="2.8" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Apfelbaum, Krone Ø 5,6 m -->
+<circle cx="-10" cy="23.5" r="0.2" fill="#5c5442"/>
+<circle cx="-1.5" cy="24" r="2.6" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Birnbaum, Krone Ø 5,2 m -->
+<circle cx="-1.5" cy="24" r="0.2" fill="#5c5442"/>
+<circle cx="15" cy="24.8" r="2.2" fill="#5f8a4a" fill-opacity="0.75" stroke="#2a2622" stroke-width="0.1"/><!-- Zwetschgenbaum, Krone Ø 4,4 m -->
+<circle cx="15" cy="24.8" r="0.2" fill="#5c5442"/>
+<rect x="21.60" y="-10.50" width="1.20" height="38.40" fill="#5f8a4a" stroke="#2a2622" stroke-width="0.08" /><!-- Haselhecke an der Nordgrenze -->
+<path d="M-15.0 -11.5 L-0.7 -11.5 M0.7 -11.5 L6.3 -11.5 M9.8 -11.5 L23.0 -11.5" fill="none" stroke="#5c5442" stroke-width="0.5"/><!-- Trockenmauer zur Straße, offen an Gartenpforte und Zufahrt -->
+<path d="M-15.0 -11.5 L-15.0 43.5 L23.0 43.5 L23.0 -11.5" fill="none" stroke="#5c5442" stroke-width="0.5"/><!-- Trockenmauer ringsum -->
+<path d="M-15.0 28.5 L6.2 28.5 M8.8 28.5 L23.0 28.5" fill="none" stroke="#5c5442" stroke-width="0.5"/><!-- Trockenmauer vor der Schafweide, mit Holzgatter 2,6 m -->
+<path d="M6.2 28.5 L8.8 28.5" stroke="#8a1216" stroke-width="0.2"/><!-- Holzgatter -->
+<text x="4" y="-14.1" font-family="Georgia, serif" font-size="1.3" fill="#1a1a1a" text-anchor="middle" font-style="italic">Haselweg</text>
+<text x="4" y="-18.5" font-family="Georgia, serif" font-size="0.95" fill="#5a584f" text-anchor="middle" font-style="italic">gegenüber Nr. 15 und 17, dahinter die Streuobstwiese</text>
+<text x="0" y="-0.9" font-family="Georgia, serif" font-size="0.95" fill="#f4f1ea" text-anchor="middle" >Wohnhaus</text>
+<text x="0" y="1.5" font-family="Georgia, serif" font-size="0.8" fill="#f4f1ea" text-anchor="middle" >10,2 × 6,3 m</text>
+<text x="0.45" y="16.7" font-family="Georgia, serif" font-size="0.95" fill="#f4f1ea" text-anchor="middle" >Scheune</text>
+<text x="0.45" y="18" font-family="Georgia, serif" font-size="0.8" fill="#f4f1ea" text-anchor="middle" >7,1 × 4,1 m</text>
+<text x="5.3" y="19.7" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="middle" >Treppe</text>
+<text x="2.2" y="9.3" font-family="Georgia, serif" font-size="1.0" fill="#1a1a1a" text-anchor="middle" >Hof</text>
+<text x="9.64" y="8.35" font-family="Georgia, serif" font-size="0.8" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 9.64 8.35) translate(0 0.28)">Campervan</text>
+<text x="8.05" y="-4" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 8.05 -4) translate(0 0.28)">Zufahrt</text>
+<text x="-10.5" y="18.6" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle" >Sauna</text>
+<text x="16.5" y="22" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle" >Hühner</text>
+<text x="-10.3" y="0.2" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle" >Bernadettes Garten</text>
+<text x="-10" y="27.3" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Apfel</text>
+<text x="-1.5" y="27.6" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Birne</text>
+<text x="15" y="27.75" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >Zwetschge</text>
+<text x="4" y="36.5" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle" >Schafweide</text>
+<text x="5.9" y="27.7" font-family="Georgia, serif" font-size="0.75" fill="#1a1a1a" text-anchor="end" >Gatter</text>
+<text x="20.9" y="2" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" transform="rotate(-90 20.9 2)">Haselhecke</text>
+<text x="-8" y="-6.5" font-family="Georgia, serif" font-size="0.9" fill="#1a1a1a" text-anchor="middle" >Vorgarten</text>
+<text x="4" y="44.9" font-family="Georgia, serif" font-size="0.85" fill="#5a584f" text-anchor="middle" >38 m</text>
+<text x="-15.7" y="16" font-family="Georgia, serif" font-size="0.85" fill="#5a584f" text-anchor="middle" transform="rotate(-90 -15.7 16)">55 m</text>
+<g transform="translate(26 -8) rotate(78)"><path d="M0 -1.9 L0.7 1 L0 0.5 L-0.7 1 Z" fill="#2a2622"/></g><!-- Nordpfeil -->
+<text x="28.7" y="-8.2" font-family="Georgia, serif" font-size="1.1" fill="#1a1a1a" text-anchor="middle" >N</text>
+<rect x="-15.0" y="47.5" width="10" height="0.35" fill="#2a2622"/><!-- Maßstabsleiste 10 m -->
+<text x="-10.0" y="47.1" font-family="Georgia, serif" font-size="0.85" fill="#1a1a1a" text-anchor="middle" >10 m</text>
+<text x="4" y="51.3" font-family="Georgia, serif" font-size="1.4" fill="#1a1a1a" text-anchor="middle" font-weight="bold">Haselweg 12 · Lageplan</text>
+</svg>

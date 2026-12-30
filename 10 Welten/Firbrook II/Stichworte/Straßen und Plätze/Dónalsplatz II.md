@@ -45,6 +45,8 @@ der Platz vor der Kirche
 - [[Haltestellenregister II|Haltestellenregister]]
   - [[Haltestellenregister II#Linie 2 · Ulfsring – Hauptplatz – Glenhaven|Haltestellenregister › Linie 2 · Ulfsring – Hauptplatz – Glenhaven]]
   - [[Haltestellenregister II#Linie 3 · Aubry-Ring|Haltestellenregister › Linie 3 · Aubry-Ring]]
+- [[Hausbuch_Haselweg_12 II|Hausbuch_Haselweg_12]]
+  - [[Hausbuch_Haselweg_12 II#1 · Grundstück|Hausbuch_Haselweg_12 › 1 · Grundstück]]
 - [[Oertliches_Netz_Unterstadt II|Oertliches_Netz_Unterstadt]]
   - [[Oertliches_Netz_Unterstadt II#Die Sieben|Oertliches_Netz_Unterstadt › Die Sieben]]
 - [[Stadtbuch II|Stadtbuch]]
