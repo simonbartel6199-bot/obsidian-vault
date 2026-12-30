@@ -143,6 +143,8 @@ Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 **In Sandhörn** halten beide Regiobusse an **Bahnhofssteg**, **Anger** und **Fähranleger**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
+**In Norderhavn** halten die beiden Regiobusse nach Bakendorp an **Gewerbegebiet**, **Güterbahnhof**, **Wohnheime**, **Fähranleger** und **Fähranleger Sandhörn**. Alle Haltestellen stehen im [[Strassenregister_Lundharde|Straßenregister]].
+
 **Holtum und Osterlund haben keine andere Anbindung** — für sie ist der Regiobus alles.
 
 ### Schulbusse

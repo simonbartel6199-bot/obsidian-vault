@@ -1172,7 +1172,7 @@ Kabinen · **Geschäftsstelle des SV 1904** · Gerätelager · Vereinsgaststätt
 
 ### R-37 · Wasser-, Klär- und Umspannwerk · **C**
 
-*Standort: an der **B 540** zwischen Reetum und Norderhavn*
+*Standort: an der **B 540** zwischen Reetum und Norderhavn · Adresse: Am Wasserwerk 1 bis 4*
 
 - **Gemeinsames Gelände** mit **Fernwärme** und der **Busdepot** der Stadtwerke
 - **Wasserwerk** mit Filterhalle und Hochbehälter
@@ -1494,7 +1494,7 @@ Ehemaliges Haus eines Schiffers oder Kaischauers, niedriger als die Speicher rin
 
 ### R-60 · Busdepot Reetum/Norderhavn · **C**
 
-*Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn*
+*Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6*
 
 - Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert
 - Ziegelrotes Mauerwerk, Werkstattanbau im selben Material
@@ -3131,7 +3131,7 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ### K-19 · Fähranleger Skandinavien · **A**
 
-*Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostkante des Hafens, Norderhavn*
+*Baujahr: 20. Jahrhundert, mehrfach erweitert · Stil: Zweckbau · Standort: Ostkante des Hafens, Norderhavn · Adresse: Terminalstraße 2 (Terminal)*
 
 **Zwei RoRo-Liegeplätze mit Klappenrampen** für die Linien nach **Dänemark, Schweden und Norwegen** — **das eigentliche Geschäft des Hafens.**
 
@@ -3153,7 +3153,7 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ### K-20 · Kreuzfahrtkai · **B**
 
-*Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort: Nordkante des Hafens, Norderhavn*
+*Baujahr: späteres 20. Jahrhundert · Stil: Hafen-Zweckbau, Terminal · Standort: Nordkante des Hafens, Norderhavn · Adresse: Am Kreuzfahrtkai 2 (Terminal)*
 
 **Ein Liegeplatz mit eigenem Terminalgebäude**, getrennt vom Fähranleger. **Rund 30 Kreuzfahrtanläufe im Jahr**, saisonal von Mai bis September — ein regionaler Ostseehafen, kein großer Hub wie Kiel oder Hamburg.
 
@@ -3163,7 +3163,7 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ### K-21 · Werft Norderhavn · **B**
 
-*Baujahr: 20. Jahrhundert · Stil: Werftanlage, Zweckbau · Standort: Nordwestrand, eigenes Becken, Norderhavn*
+*Baujahr: 20. Jahrhundert · Stil: Werftanlage, Zweckbau · Standort: Nordwestrand, eigenes Becken, Norderhavn · Adresse: Werftstraße 3 (Maschinenbauhalle), 7 (Schiffbauhalle)*
 
 **Reparatur und Wartung, kein Neubau** — das sagt der Werftleiter **Ralf Baumann (52)** selbst so.
 
@@ -3175,7 +3175,7 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ### K-22 · Silos und Schüttgutliegeplatz · **C**
 
-*Standort: neben Nord- und Südbecken, Norderhavn*
+*Standort: neben Nord- und Südbecken, Norderhavn · Adresse: Silostraße 1*
 
 - Eigener Liegeplatz neben Nord- und Südbecken
 - **Silomeister Gerrit Koster** kennt jede Pumpe und jeden Kompressor
@@ -3210,7 +3210,7 @@ Wartehalle · Fahrkartenschalter · kleines Diensträumchen.
 
 ### K-30 · Der Bunker · **B**
 
-*Baujahr: Lagerhalle, frühes 20. Jahrhundert · Stil: Backstein-Industriebau · Standort: Rand von Norderhavn*
+*Baujahr: Lagerhalle, frühes 20. Jahrhundert · Stil: Backstein-Industriebau · Standort: Rand von Norderhavn · Adresse: Werftstraße 1*
 
 **Außen unverändert** — eine schlichte Backstein-Lagerhalle mit hohen, teils vergitterten Sprossenfenstern, Blechtor an der Stirnseite, keine Beschilderung außer einem handgesprühten Schriftzug neben der Tür.
 

@@ -678,6 +678,73 @@
    "umstieg": [
     "Autofähre nach Norderhavn"
    ]
+  },
+  {
+   "ort": "Norderhavn",
+   "name": "Gewerbegebiet",
+   "lage": "Reetumer Straße, vor dem Supermarkt",
+   "x": 19980,
+   "y": 18215,
+   "linien": [
+    "Regiobus Reetum–Bakendorp",
+    "Regiobus Nesborg–Bakendorp"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Norderhavn",
+   "name": "Güterbahnhof",
+   "lage": "Fährstraße, hinter dem Tor, am Zugang zum Bahnsteig",
+   "x": 20459,
+   "y": 18170,
+   "linien": [
+    "Regiobus Reetum–Bakendorp",
+    "Regiobus Nesborg–Bakendorp"
+   ],
+   "umstieg": [
+    "RE 1"
+   ]
+  },
+  {
+   "ort": "Norderhavn",
+   "name": "Wohnheime",
+   "lage": "Fährstraße, am Weg zur Heimstraße",
+   "x": 20697,
+   "y": 18077,
+   "linien": [
+    "Regiobus Reetum–Bakendorp",
+    "Regiobus Nesborg–Bakendorp"
+   ],
+   "umstieg": []
+  },
+  {
+   "ort": "Norderhavn",
+   "name": "Fähranleger",
+   "lage": "Inselkai, vor dem Fähranleger Bakendorp",
+   "x": 21320,
+   "y": 17540,
+   "linien": [
+    "Regiobus Reetum–Bakendorp",
+    "Regiobus Nesborg–Bakendorp"
+   ],
+   "umstieg": [
+    "Personenfähre nach Bakendorp",
+    "Skandinavienfähren"
+   ]
+  },
+  {
+   "ort": "Norderhavn",
+   "name": "Fähranleger Sandhörn",
+   "lage": "Fährstraße, am Ende der B 1",
+   "x": 21410,
+   "y": 17690,
+   "linien": [
+    "Regiobus Reetum–Bakendorp",
+    "Regiobus Nesborg–Bakendorp"
+   ],
+   "umstieg": [
+    "Autofähre nach Sandhörn"
+   ]
   }
  ],
  "linienwege": {
@@ -796,6 +863,13 @@
    "Bahnhofssteg",
    "Anger",
    "Fähranleger"
+  ],
+  "Norderhavn, Regiobusse": [
+   "Gewerbegebiet",
+   "Güterbahnhof",
+   "Wohnheime",
+   "Fähranleger",
+   "Fähranleger Sandhörn"
   ]
  }
 }

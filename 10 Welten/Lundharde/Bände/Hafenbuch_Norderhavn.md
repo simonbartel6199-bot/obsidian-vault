@@ -7,7 +7,7 @@ dokumentart: kanon
 
 Nach der Skalenentscheidung ein **Hauptbuch mit Kapiteln**, ohne ausgelagerte Bände.
 
-Plan: [[10 Welten/Lundharde/Plaene/Orte/Norderhavn_Hafenplan.svg|Norderhavn Hafenplan]]
+Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Norderhavn.svg|Gesamtkarte, Ausschnitt Norderhavn]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/Norderhavn_Hafenplan.svg|Norderhavn Hafenplan]]
 
 ---
 
@@ -55,6 +55,18 @@ Ein durchgehend betriebliches Gelände, in Bereiche gegliedert statt in Viertel.
 **Das Gewerbegebiet an der B 1** mit Speditionen, Werkstätten, einem Baustoffhandel — und dem **einzigen Supermarkt des Kreises**. Er ist der einzige Teil Norderhavns, den jeder betreten kann, und deshalb der Ort, an dem der halbe Kreis regelmäßig auftaucht.
 
 **Reetums Versorgungsanlagen** liegen ebenfalls hier draußen: Wasserwerk, Klärwerk und Umspannwerk. Sie gehören der Stadt Reetum, nicht dem Hafen.
+
+Die Straßen zählen vom Tor aus:
+
+- **Fährstraße** — die B 1 im Hafen, vom Tor zum Fähranleger Sandhörn
+- **Lotsenweg** — am Westrand, vom Tor nach Norden zu den Häusern der Lotsen
+- **Zollstraße** — in der Mitte, von der Hafenmeisterei zur Terminalstraße
+- **Werftstraße** und **Am Kreuzfahrtkai** — zur Werft und um das Kreuzfahrtterminal
+- **Containerstraße** und **Terminalstraße** — zum Nordbecken und zum Terminal Skandinavien
+- **Inselkai** — zum Fähranleger Bakendorp
+- **Silostraße** und **Löschbootkai** — nördlich und südlich des Südbeckens
+- **Heimstraße** und **Zeilenring** — Wohnheime, möblierte Wohnungen und Zeilenbauten
+- **Reetumer Straße** — die B 1 vor dem Tor; an ihr liegen **Gewerbering** und **Am Wasserwerk**
 
 ---
 

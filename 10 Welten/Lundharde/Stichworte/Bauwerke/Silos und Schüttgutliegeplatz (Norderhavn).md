@@ -6,6 +6,7 @@ aliases: ["K-22", "Silos und Schüttgutliegeplatz"]
 liegt_in: "[[Norderhavn]]"
 nummer: K-22
 stufe: "C"
+adresse: "Silostraße 1"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -14,7 +15,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Standort: neben Nord- und Südbecken, Norderhavn
+Standort: neben Nord- und Südbecken, Norderhavn · Adresse: Silostraße 1
 
 ## Stichworte
 - Eigener Liegeplatz neben Nord- und Südbecken

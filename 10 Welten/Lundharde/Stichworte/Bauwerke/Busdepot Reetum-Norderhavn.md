@@ -8,6 +8,7 @@ nummer: R-60
 stufe: "C"
 zeit: "umgebaute Scheune, 19. Jahrhundert"
 stil: "Backstein, Satteldach"
+adresse: "Reetumer Straße 6"
 quelle: ["Gebaeudefuehrer_der_Lundharde"]
 tags: [lundharde, stichwort, bauwerk, entwurf]
 ---
@@ -16,7 +17,7 @@ tags: [lundharde, stichwort, bauwerk, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn
+Baujahr: umgebaute Scheune, 19. Jahrhundert · Stil: Backstein, Satteldach · Standort: B 540 zwischen Reetum und Norderhavn · Adresse: Reetumer Straße 6
 
 ## Stichworte
 - Ehemalige Wirtschaftsscheune eines Hofs, das große Dielentor zur Einfahrt erweitert

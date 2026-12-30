@@ -107,7 +107,8 @@ ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße m
             "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
             "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.",
             "Frederikskoog": "Gezählt wird vom Marktplatz weg. Der Marktplatz zählt rechtsherum ab der Alten Waage. Die Ringstraße beginnt am Südende der Straße Am Markt und zählt gegen den Uhrzeigersinn.",
-            "Sandhörn": "Die Dorfstraße zählt ab dem Bahnhofssteg erst nach Südwesten, dann nach Nordosten. Nach Südwesten liegen die geraden Nummern links, weil Feuerwache (2) und Kirche (8) dort stehen. Die Gassen zählen vom Kai weg, die Querwege von der Dorfstraße weg."}
+            "Sandhörn": "Die Dorfstraße zählt ab dem Bahnhofssteg erst nach Südwesten, dann nach Nordosten. Nach Südwesten liegen die geraden Nummern links, weil Feuerwache (2) und Kirche (8) dort stehen. Die Gassen zählen vom Kai weg, die Querwege von der Dorfstraße weg.",
+            "Norderhavn": "Alle Straßen zählen vom Tor aus, die Fährstraße in den Hafen hinein, die Reetumer Straße nach Westen."}
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]
