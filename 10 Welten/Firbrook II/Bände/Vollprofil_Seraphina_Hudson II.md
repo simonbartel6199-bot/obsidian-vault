@@ -264,8 +264,9 @@ dokumentart: kanon
 An gesetzlichen Feiertagen fällt der Dienst in Woche 1 aus, alle anderen Dienste laufen weiter.
 
 **Was sonst feststeht.**
-- Sonntag, 10:30 Uhr: Gottesdienst in der weißen Kirche, außer in Woche 2; am letzten Sonntag im Monat danach der lange Tisch
+- Sonntag, 10:30 Uhr: Gottesdienst in der weißen Kirche, außer in Woche 2 und an ihren Rennwochenenden; am letzten Sonntag im Monat danach der lange Tisch
 - die drei Rennwochenenden der Tourenwagen: Ärztin im Medical Car, nach dem [[Rennkalender II|Rennkalender]]
+- einmal im Jahr ein paar Tage zu Hause am Meer, bei Vater und Bruder *(Entwurf)*
 
 Alles andere kann sein und muss nicht.
 

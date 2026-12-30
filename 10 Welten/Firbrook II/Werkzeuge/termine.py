@@ -156,6 +156,11 @@ def passt(regel, d):
         if not m[1]: return drin
         if drin: return False
         r = r.replace(m[0], "außer" if m[3] else " ")
+    # „Sonntag, …, außer an Feiertagen am Montag und Freitag und am 24. und 25.12.“ (Josefine Moulin, 30.12.2026)
+    m = re.search(r"außer an feiertagen am (montag|dienstag|mittwoch|donnerstag|freitag|samstag) und (montag|dienstag|mittwoch|donnerstag|freitag|samstag)( und)?", r)
+    if m:
+        if feiertag(d) and d.weekday() in (wt_von(m[1]), wt_von(m[2])): return False
+        r = r.replace(m[0], "außer" if m[3] else " ")
     # „außer am 2. Mittwoch im Monat“ (25.12.2026: Probe fällt für die gemeinsame Übung aus); „… und vom 24. bis 26.12.“ bleibt
     m = re.search(r"außer am (\d)\. (montag|dienstag|mittwoch|donnerstag|freitag|samstag|sonntag) im monat( und)?", r)
     if m:
@@ -195,7 +200,7 @@ def passt(regel, d):
             tage = set()
         return d in tage
     # Rennwochenenden einer Serie (Samstag und Sonntag aus dem Rennkalender)
-    m = re.search(r"außer an den rennwochenenden (?:des |der )?(cuprennens|cuprennen|tourenwagen|formelserie)", r)
+    m = re.search(r"(?:außer|und) an den rennwochenenden (?:des |der )?(cuprennens|cuprennen|tourenwagen|formelserie)", r)
     if m:
         serie = {"cuprennens": "Cuprennen"}.get(m[1], m[1].capitalize())
         try:

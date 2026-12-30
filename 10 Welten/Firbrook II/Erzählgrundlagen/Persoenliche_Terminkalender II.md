@@ -77,11 +77,13 @@ Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und
 
 ### Laufende Termine
 
-**Dienstag bis Donnerstag, 7 bis 15:30 Uhr — Rösten** · Hauptplatz, Gewölbekeller im Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+An Feiertagen gilt der Dienst vom Sonntag. Fällt ein Feiertag auf Montag oder Freitag, bleibt der Tag frei.
 
-**Samstag, 7 bis 15:30 Uhr — Thekendienst am Samstag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+**Dienstag bis Donnerstag, 7 bis 15:30 Uhr, außer am 24. und 25.12. — Rösten** · Hauptplatz, Gewölbekeller im Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
 
-**Sonntag, 7 bis 10 Uhr — Thekendienst am Sonntag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+**Samstag, 7 bis 15:30 Uhr, außer am 24. und 25.12. — Thekendienst am Samstag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
+
+**Sonntag, 7 bis 10 Uhr, außer an Feiertagen am Montag und Freitag und am 24. und 25.12. — Thekendienst am Sonntag** · Hauptplatz, Café am Platz · Café am Platz · *formelbasiert* · mit Melitta Mann · [[Vollprofil_Josefine_Moulin II#IV · Beruf|Vollprofil Josefine, Kap. IV]]
 
 ### Jahreslauf
 
@@ -103,9 +105,9 @@ Der Dienstplan läuft in vier Wochen: OP, Notarzt am Tag, Intensivstation, Notar
 
 **Montag bis Donnerstag, 19 bis 7 Uhr, alle vier Wochen ab dem 18.01.2027 — Notarztdienst in der Nacht** · Klinikum Firbrook (ST-31), Notarzteinsatzfahrzeug · Klinikum Firbrook · *formelbasiert* · [[Vollprofil_Seraphina_Hudson II#XIV · Typischer Alltag|Vollprofil Seraphina, Kap. XIV]]
 
-**Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Sonntag 10:30 Uhr, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen — Gottesdienst** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
-**Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 — der lange Tisch, das gemeinsame Essen der Gemeinde** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
+**Letzter Sonntag im Monat, nach dem Gottesdienst, außer alle vier Wochen ab dem 04.01.2027 und an den Rennwochenenden der Tourenwagen — der lange Tisch, das gemeinsame Essen der Gemeinde** · weiße Kirche, Steinarplatz (ST-28) · Freie evangelische Gemeinde · *formelbasiert* · [[Terminkalender II#1 · Laufende Termine|Terminkalender, Kap. 1]]
 
 ### Jahreslauf
 
@@ -120,6 +122,8 @@ Samstag Freies Training 8:30 Uhr, Qualifying 9:30 Uhr, Rennen 1 um 13 Uhr. Sonnt
 | 3. Lauf, Saisonfinale | Sa/So 25./26.09.2027 | Sa/So 30.09./01.10.2028 |
 
 Daten nach [[Rennkalender II#Kapitel 2 · Sommer 2027|Rennkalender, Kap. 2]] und [[Rennkalender II#Kapitel 3 · Sommer 2028|Kap. 3]].
+
+**Einmal im Jahr, ein paar Tage — Besuch bei Vater und Bruder am Meer** *(Entwurf)* · in der Hafenstadt, aus der sie kommt · *lose*, jedes Jahr neu gelegt · mit Graham und Joshua Hudson · [[Vollprofil_Seraphina_Hudson II#V · Herkunft und Familie|Vollprofil Seraphina, Kap. V]]
 
 ---
 

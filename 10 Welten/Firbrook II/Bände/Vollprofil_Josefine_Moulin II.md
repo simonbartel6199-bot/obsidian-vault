@@ -246,7 +246,8 @@ Die beiden Fahrzeuge führt das [[Fuhrparkdokument_Privatfahrzeuge II#3 · Fahrz
 **Was feststeht.**
 - Dienstag bis Donnerstag, 7 bis 15:30 Uhr: Rösten im Café am Platz
 - Samstag, 7 bis 15:30 Uhr: Theke im Café am Platz
-- Sonntag, 7 bis 10 Uhr: Theke im Café am Platz
+- Sonntag, 7 bis 10 Uhr: Theke im Café am Platz, ebenso an Feiertagen, die nicht auf Montag oder Freitag fallen
+- Heiligabend und erster Weihnachtstag: frei
 - einmal im Jahr im Mai: Camping mit Joëlle, die Woche legen die beiden jedes Jahr neu fest
 
 Alles andere kann sein und muss nicht. Die Daten führt der [[Persoenliche_Terminkalender II#2 · Josefine Moulin|persönliche Terminkalender]].
@@ -255,7 +256,7 @@ Alles andere kann sein und muss nicht. Die Daten führt der [[Persoenliche_Termi
 
 **Wochenende.** Samstags und sonntags steht sie oben an der Theke und bekommt mit, was in der Stadt geredet wird. Der Samstagabend endet meistens früh, weil der Sonntag um sieben anfängt. Um zehn hängt die Schürze am Haken, und dann ist sie oft schon weg.
 
-**Freie Tage.** Montag und Freitag gehören ihr, und am liebsten verbringt sie wenigstens einen davon am Wasser. Bleibt sie zu Hause, wird es ein langsamer Tag mit Waffeln, Chansons und einem Liebesroman, bis Joëlle in der Tür steht und erzählt.
+**Freie Tage.** Montag und Freitag gehören ihr, auch wenn einer davon ein Feiertag ist, und am liebsten verbringt sie wenigstens einen davon am Wasser. Bleibt sie zu Hause, wird es ein langsamer Tag mit Waffeln, Chansons und einem Liebesroman, bis Joëlle in der Tür steht und erzählt.
 
 **Mit Fanny und Simon.** Beide sieht sie regelmäßig, aber nie nach Plan. Fanny holt sich in der Mittagspause einen Kaffee und bleibt länger als nötig, und manchmal wird daraus ein Abend. Bei Simon genügt ein Meme mit Uhrzeit, und einer von beiden steht beim anderen vor der Tür.
 
