@@ -1751,6 +1751,71 @@
 "f": {},
 "name": "Westerweg 9"
 },
+"LU-A-00164": {
+"art": "adresse",
+"f": {},
+"name": "Deichweg 39"
+},
+"LU-A-00165": {
+"art": "adresse",
+"f": {},
+"name": "Deichweg 43"
+},
+"LU-A-00166": {
+"art": "adresse",
+"f": {},
+"name": "Deichweg 4"
+},
+"LU-A-00167": {
+"art": "adresse",
+"f": {},
+"name": "Deichweg 1"
+},
+"LU-A-00168": {
+"art": "adresse",
+"f": {},
+"name": "Kirchgasse 28"
+},
+"LU-A-00169": {
+"art": "adresse",
+"f": {},
+"name": "Muschelweg 32"
+},
+"LU-A-00170": {
+"art": "adresse",
+"f": {},
+"name": "Bernsteinweg 11"
+},
+"LU-A-00171": {
+"art": "adresse",
+"f": {},
+"name": "Krabbenweg 32"
+},
+"LU-A-00172": {
+"art": "adresse",
+"f": {},
+"name": "Wattweg 26"
+},
+"LU-A-00173": {
+"art": "adresse",
+"f": {},
+"name": "Deichweg 2"
+},
+"LU-A-00174": {
+"art": "adresse",
+"f": {},
+"name": "Muschelweg 24"
+},
+"LU-A-00175": {
+"art": "adresse",
+"f": {},
+"name": "Hafengasse 5"
+},
+"LU-A-00176": {
+"art": "adresse",
+"f": {},
+"name": "Kirchgasse 26"
+},
 "LU-F-00001": {
 "art": "fest",
 "f": {
@@ -3621,7 +3686,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Wehrführer"
 },
 "name": "Ede Sievertsen"
@@ -3729,7 +3794,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Fährbetrieb"
 },
 "name": "Hartmut Cordts"
@@ -3766,7 +3831,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Kellnerin im Fährcafé"
+"rolle": "Kellnerin im Fährcafé; Kellnerin — lacht viel"
 },
 "name": "Eva-Kathrin Brandt-Sörensen"
 },
@@ -3777,7 +3842,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Zimmermann"
 },
 "name": "Karl-Peter Lorenzen-Carstensen"
@@ -3789,7 +3854,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Organisation",
+"ort_art": "Viertel",
 "rolle": "Krankenschwester"
 },
 "name": "Marie-Ann Reimers-Clausen"
@@ -3823,10 +3888,13 @@
 "f": {
 "alter": "49",
 "ort": [
-"Bakendorp"
+"Muschelweg 32"
 ],
-"ort_art": "Viertel",
-"rolle": "Vormann"
+"ort_art": "Wohnung",
+"rolle": "Vormann",
+"wohnort": [
+"Muschelweg 32"
+]
 },
 "name": "Jes Wollesen"
 },
@@ -9926,7 +9994,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Schulleiterin"
 },
 "name": "Tilda Mortensen"
@@ -10562,8 +10630,8 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Viertel",
-"rolle": "Ärztin; eine Apotheke — Filiale der Ratsapotheke in Reetum"
+"ort_art": "Organisation",
+"rolle": "Ärztin; Ärztin — hat die einzige Praxis der Insel"
 },
 "name": "Dr. Christiane Momsen"
 },
@@ -11145,8 +11213,8 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Viertel",
-"rolle": "Pensionswirtin"
+"ort_art": "Organisation",
+"rolle": "Pensionswirtin — renoviert im Winter"
 },
 "name": "Neele Jepsen"
 },
@@ -11157,7 +11225,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Fischer"
 },
 "name": "Pay Bruun"
@@ -11169,7 +11237,7 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Viertel",
+"ort_art": "Organisation",
 "rolle": "Fährmann"
 },
 "name": "Gonne Lorentzen"
@@ -11455,10 +11523,10 @@
 "f": {
 "alter": "41",
 "ort": [
-"Reetum"
+"Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Helfer"
+"rolle": "Gonne Nissen (52); Helfer"
 },
 "name": "Peter Clausen"
 },
@@ -11527,7 +11595,7 @@
 "f": {
 "alter": "52",
 "ort": [
-"Reetum"
+"Bakendorp"
 ],
 "ort_art": "Organisation",
 "rolle": "Helfer"
@@ -11611,10 +11679,10 @@
 "f": {
 "alter": "44",
 "ort": [
-"Reetum"
+"Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Truppführer"
+"rolle": "Truppführer; Fischer — gehören alle drei zum THW"
 },
 "name": "Sievert Zöllner"
 },
@@ -13017,7 +13085,11 @@
 "art": "person",
 "f": {
 "alter": "35",
-"rolle": "Bakendorp"
+"ort": [
+"Bakendorp"
+],
+"ort_art": "Organisation",
+"rolle": "Wasserretterin; Bakendorp"
 },
 "name": "Michaela Klein"
 },
@@ -13025,7 +13097,11 @@
 "art": "person",
 "f": {
 "alter": "52",
-"rolle": "Bakendorp"
+"ort": [
+"Bakendorp"
+],
+"ort_art": "Organisation",
+"rolle": "Wasserretter; Bakendorp"
 },
 "name": "Robert Wolf"
 },
@@ -14884,8 +14960,8 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Organisation",
-"rolle": "240 Mitglieder"
+"ort_art": "Viertel",
+"rolle": "Vorsitzende — sammelt mit dem Verein für die Station"
 },
 "name": "Gabriele Bruhns"
 },
@@ -14896,8 +14972,8 @@
 "ort": [
 "Bakendorp"
 ],
-"ort_art": "Organisation",
-"rolle": "Naturfreunde Bakenoog"
+"ort_art": "Viertel",
+"rolle": "Vorsitzender — betreut mit ihnen Salzwiesen"
 },
 "name": "Joachim Schacht"
 },
@@ -14909,7 +14985,7 @@
 "Bakendorp"
 ],
 "ort_art": "Organisation",
-"rolle": "Pensionswirtin — sie organisiert den Grünkohlabend im Januar"
+"rolle": "Pensionswirtin — leitet den Feuerwehrverein; Pensionswirtin — sie organisiert den Grünkohlabend im Januar"
 },
 "name": "Nicole Duwe"
 },
@@ -15818,6 +15894,96 @@
 ]
 },
 "name": "Westerweg"
+},
+"LU-S-00100": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Bernsteinweg"
+},
+"LU-S-00101": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Deichweg"
+},
+"LU-S-00102": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Hafengasse"
+},
+"LU-S-00103": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Kirchgasse"
+},
+"LU-S-00104": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Krabbenweg"
+},
+"LU-S-00105": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Muschelweg"
+},
+"LU-S-00106": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Möwenweg"
+},
+"LU-S-00107": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Salzwiesenweg"
+},
+"LU-S-00108": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Strandweg"
+},
+"LU-S-00109": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Bakendorp"
+]
+},
+"name": "Wattweg"
 },
 "LU-T-00001": {
 "art": "termin",
