@@ -5,11 +5,11 @@ id: LU-P-00315
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00315"]
 alter: 48
-viertel: ["[[Osterlund]]"]
+viertel: []
 organisation: []
-rolle: "Hält **Angler Rotvieh und Bunte Bentheimer**"
+rolle: "Landwirt — hält Angler Rotvieh und Bunte Bentheimer"
 ort: ["[[Osterlund]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Osterlund"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,14 +18,13 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-48 Jahre · Osterlund
+48 Jahre · Landwirt — hält Angler Rotvieh und Bunte Bentheimer
 
 ## Stichworte
-- Hält **Angler Rotvieh und Bunte Bentheimer**, baut **Emmer und Champagnerroggen** an
-- Er hat vor fünfzehn Jahren umgestellt, **als es noch als Spinnerei galt** — heute machen es fast alle im Ring
+- Eilert Kolbe (48), Landwirt — hält Angler Rotvieh und Bunte Bentheimer, baut Emmer und Champagnerroggen an
 
 ## Verbunden mit
-- [[Osterlund]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Osterlund#Auf dem Hof]]
+- [[Dorfbuch_Osterlund#Landwirtschaft]]

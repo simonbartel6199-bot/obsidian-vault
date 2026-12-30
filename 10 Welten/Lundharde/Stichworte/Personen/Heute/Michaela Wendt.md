@@ -22,7 +22,7 @@ tags: [lundharde, stichwort, person, entwurf]
 - Michaela Wendt (23), Auszubildende
 
 ## Verbunden mit
-- [[Heidhof]]
+- 
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 9 · Heidhof]]

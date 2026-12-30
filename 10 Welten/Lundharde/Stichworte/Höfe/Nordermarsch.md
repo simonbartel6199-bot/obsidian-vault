@@ -21,7 +21,7 @@ Hof 12 · Äußerster Nordosten, dreizehn Kilometer bis Osterlund — der abgele
 - Was den Hof ausmacht: Die Abgeschiedenheit ist kein Nachteil, sondern der Grund für die Betriebsform
 
 ## Verbunden mit
-- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Nesborg]] · [[Osterlund]] · [[Geest]] · [[Marsch]] · [[Seekante]] · [[Rico Dabelstein]]
+- [[Fiete Carstensen]] · [[Gisa Brodersen]] · [[Nesborg]] · [[Osterlund]] · [[Geest]] · [[Marsch]] · [[Seekante]]
 
 ## Fundstellen
 - [[Hoefebuch_der_Lundharde#Hof 12 · Nordermarsch]]

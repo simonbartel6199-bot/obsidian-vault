@@ -5,11 +5,11 @@ id: LU-P-00313
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00313"]
 alter: 43
-viertel: ["[[Osterlund]]"]
+viertel: []
 organisation: []
 rolle: "Schulleiter"
 ort: ["[[Osterlund]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Osterlund", "Schulsystem_der_Lundharde"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,16 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-43 Jahre · Schulleiter · Osterlund
+43 Jahre · Schulleiter
 
 ## Stichworte
-- Eine Klasse mit **zweiundzwanzig Kindern, vier Jahrgänge zusammen** — **die Hälfte kommt mit dem Bus von den Höfen**. Er unterrichtet selbst; **Gisa Brodersen** vom Hof Nordermarsch ergänzt halbtags
+- unterrichtet selbst, alle vier Jahrgänge in einem Raum
 - In einem der vierzehn Hallenhäuser
 - Eine Klasse, 22 Kinder
 
 ## Verbunden mit
-- [[Osterlund]] · [[Gisa Brodersen]] · [[Nordermarsch]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Osterlund#In der Schule]]
+- [[Dorfbuch_Osterlund#Schule]]
 - [[Schulsystem_der_Lundharde#2 · Die acht Grundschulen]]

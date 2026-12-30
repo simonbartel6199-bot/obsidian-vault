@@ -10,7 +10,7 @@ organisation: ["[[Feuerwehr Osterlund]]"]
 rolle: "Schmied"
 ort: ["[[Osterlund]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Buch_der_Kreiswehren", "Dorfbuch_Osterlund"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Volker Meins
@@ -18,16 +18,18 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-55 Jahre · Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Feuerwehr Osterlund
+55 Jahre · Schmied. Seit 2007 dabei, 19 Jahre, Dräger HPS SafeGuard, Ersatzhelm nach Jahren mit dem Colsman · Schmied — beschlägt Pferde und repariert Landmaschinen · Feuerwehr Osterlund
 
 ## Stichworte
 - Untersetzt, kahl, Brandnarben an den Unterarmen
 - Verheiratet
 - Beschlägt Pferde und repariert Landmaschinen im Ring
+- Volker Meins (55), Schmied — beschlägt Pferde und repariert Landmaschinen, zusammen mit seinem Bruder
 
 ## Verbunden mit
 - [[Feuerwehr Osterlund]]
 
 ## Fundstellen
 - [[Buch_der_Kreiswehren#Harter Kern]]
+- [[Dorfbuch_Osterlund#Handwerk und Verarbeitung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]

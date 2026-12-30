@@ -243,7 +243,7 @@ Wer in Osterlund lebt, fährt selten nach Reetum. **Wer in Sandhörn wohnt, war 
 
 - **Ein Jahr** konnte niemand entscheiden, ob es **„Kreisfest" oder „Kreis-Fest"** heißt. Der Streit ging über zwei Sitzungen, dann war der Sommer vorbei.
 - **Im nächsten Jahr** stand alles, bis jemand fragte, ob der **Kranich im Wappen auf den Plakaten nach links oder nach rechts** schauen soll. Beide Varianten wurden gedruckt. **Beide waren falsch.**
-- **Ein anderes Jahr** war Datum und Ort beschlossen — aber die bestellten **Bierzeltgarnituren kamen nach Osterlund statt nach Frederikskoog**, und niemand traute sich, sie die 27,8 Kilometer zurückzufahren. **Sie stehen dort noch.**
+- **Ein anderes Jahr** war Datum und Ort beschlossen — aber die bestellten **Bierzeltgarnituren kamen nach Osterlund statt nach Frederikskoog**, und niemand traute sich, sie die 17,5 Kilometer zurückzufahren. **Sie stehen dort noch.**
 - **Im Jahr darauf** wurde abgesagt, weil **Landrätin und Nesborger Bürgermeisterin sich nicht einigen konnten, wer wen zuerst begrüßt.**
 - **Zuletzt** hat **Sierk** für die Sicherheitsplanung ein Formular verschickt, das **per Fax zurückkommen sollte**. Das war 2024. **Es ist bis heute nicht beantwortet.**
 

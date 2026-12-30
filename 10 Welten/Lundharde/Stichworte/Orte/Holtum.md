@@ -44,7 +44,7 @@ Einwohner: 500
 - Die Leute: Ihno Fedders (51), Wehrführer
 
 ## Verbunden mit
-- [[Feuerwehr Holtum]] · [[Reetum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Osterlund]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Seekante]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Jörgen Tychsen]] · [[Konstantin Lienau]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]]
+- [[Feuerwehr Holtum]] · [[Reetum]] · [[Lehner Bergland]] · [[Buchenwald]] · [[Osterlund]] · [[Ihno Fedders]] · [[Feuerwache Sandhörn]] · [[Gerätehaus Holtum]] · [[Holtum und Osterlund werden eigenständige Gemeinden (1937)]] · [[Dorffest (Holtum)]] · [[Fackelwanderung durchs Bergland (Holtum)]] · [[Sonntagswanderung]] · [[Wintergrillen des Wandervereins]] · [[Seekante]] · [[Bente Zeller]] · [[Bjørn Lindqvist]] · [[Grietje Vollertsen]] · [[Jörgen Tychsen]] · [[Konstantin Lienau]] · [[Metke Quedens]] · [[Rieke Eilts]] · [[Rixte Rohwer]]
 
 ## Fundstellen
 - [[Dorfbuch_Holtum]]

@@ -5,11 +5,11 @@ id: LU-P-00105
 welt: "[[Lundharde]]"
 aliases: ["LU-P-00105"]
 alter: 34
-viertel: ["[[Osterlund]]"]
+viertel: []
 organisation: []
-rolle: "Gerätewartin; Gerätewartin — ausführlich in Kapitel IV"
+rolle: "Gerätewartin"
 ort: ["[[Osterlund]]"]
-ort_art: "Viertel"
+ort_art: "Organisation"
 quelle: ["Dorfbuch_Osterlund", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
@@ -18,19 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Gerätewartin · Gerätewartin — ausführlich in Kapitel IV · Osterlund
+34 Jahre · Gerätewartin
 
 ## Stichworte
-- Kfz-Mechatronikerin, hat das LF 20 übernommen, als der Vorgänger aufhörte
-- **Sie ist jünger als ihr Fahrzeug** — es lief schon zehn Jahre, als sie geboren wurde
-- Ersatzteile besorgt sie über Foren und Kontakte, und **sie weiß mehr über den SK 1625 als über ihr eigenes Auto.**
-- Wiebke Tewes (34), Gerätewartin — ausführlich in Kapitel IV
+- Kfz-Mechatronikerin, acht Jahre jünger als ihr LF 20
+- Ersatzteile besorgt sie über Foren und Kontakte, und über den SK 1625 weiß sie mehr als über ihr eigenes Auto
 
 ## Verbunden mit
-- [[Osterlund]]
+- 
 
 ## Fundstellen
-- [[Dorfbuch_Osterlund#Die Leute]]
 - [[Dorfbuch_Osterlund#Die Wehr]]
 - [[Buch_der_Kreiswehren#Führung]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
