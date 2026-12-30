@@ -30,8 +30,14 @@ tags: [idee]
 
 „Ne. Das sollte erstmal passen. Den Infieldkurs würde ich nicht beleuchten, nur das Leben dadrin, durch entsprechend niedrige Masten bzw. Beleuchtung.“ (Simon, 30.12.2026, zu Claudes Vorschlägen für Tribünen, Licht, Videowände und Leben im Infield)
 
+„Passt alles. Machen wir das als Nächstes ja. Und baue diese Fahrzeuge auch. Sie fahren alle mit dem Hypercar. Für den Ferrari liefere ich dir Bilder nach“ (Simon, 30.12.2026, mit 16 Fotos; „das“ meint Parkplätze und Eingänge außerhalb des Ovals, dazu zuerst Vorschläge)
+
+„Die Fahrzeuge bauen wir auch. Nicht von mir bereitgestellte Perspektiven musst du recherchieren“ (Simon, 30.12.2026, mit 14 weiteren Fotos)
+
+„Merk dir für den nächsten Schritt, dass wir eine Dämmerung für Sonnenaufgang und Sonnenuntergang einbauen. Aber erst wenn wir den nächsten Bauschritt angehen“ (Simon, 30.12.2026)
+
 ## Stand
-Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut, dem Simon zugestimmt hat; der Infield-Kurs bleibt nachts dunkel. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
+Fest stehen das Oval mit seinen Maßen, die Busstopp-Schikane am Ende der Gegengeraden und eine Boxenanlage im Stil der amerikanischen Ovale. Dazu gehören der Anzeigeturm an der Boxenausfahrt, die Videowand mittig auf der Achse von Start/Ziel, Hospitality und ein Bereich für Rahmenserien mit Stellflächen und Zelten. Tribünen, Licht, weitere Videowände und das Leben im Infield sind nach dem Vorschlag gebaut und von Simon angenommen; der Infield-Kurs bleibt nachts dunkel. Was dort über den Vorschlag hinausgeht, ist mit *(Entwurf)* markiert. Einzelheiten der Boxenanlage, Verlauf des Infield-Kurses und Maße der Schikane sind *(Entwurf)*, von Claude vorgeschlagen und von Simon noch nicht bestätigt.
 
 ![[Lageplan.svg]]
 
@@ -89,7 +95,7 @@ Wie auf amerikanischen Ovalen ist die Boxengasse offen und hat keine Boxengebäu
 
 **Lage der Videowand.** Ihre Mitte liegt genau auf der verlängerten Start-Ziel-Linie (im Boxenplan gestrichelt), das Bild steht im rechten Winkel dazu. Sie steht im Grünstreifen zwischen dem Hof hinter den Boxen und dem Infield-Kurs, zur Fahrbahn bleiben rund 12 m.
 
-**Bild der Videowand.** In der 3D-Ansicht läuft sie: rechts das Fernsehbild mit Nummer, Platz und Tempo, links die Rangliste. Ohne Rennen zeigt sie die drei Wagen im Probelauf. Der Anzeigeturm zeigt im Rennen die Startnummern in der Reihenfolge des Feldes.
+**Bild der Videowand.** In der 3D-Ansicht läuft sie: rechts das Fernsehbild mit Nummer, Platz und Tempo, links die Rangliste. Ohne Rennen zeigt sie Wagen im Probelauf. Der Anzeigeturm zeigt im Rennen die Startnummern in der Reihenfolge des Feldes.
 
 ### Flächen
 | Fläche | Platz für | Lage |
@@ -169,26 +175,56 @@ Alle Wände zeigen dasselbe laufende Bild.
 Zum Infield-Kurs bleiben überall mindestens 14 m frei, zum Apron 10 m.
 
 ## Wagen
-Drei Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*.
+14 Wagen fahren in der 3D-Ansicht, geformt nach Simons Fotos. Fehlende Ansichten sind recherchiert. Die Lackierungen sind vereinfacht, statt der Sponsoren stehen Platzhalter darauf *(Entwurf)*. Mit ≈ markierte Maße sind geschätzt.
 
-| Wagen | Maße im Modell | Aussehen |
+**Oval**
+
+| Wagen | Länge × Breite, Radstand | Aussehen |
 |---|---|---|
-| WEC-Hypercar | 5,0 × 2,0 m, Radstand 3,12 m | blaues Tarnmuster, schwarze Rückenflosse, hohe Endplatten, rotes Leuchtband am Heck, Reifen mit hellbraunen Flanken |
-| NASCAR | 4,91 × 2,0 m, 1,28 m hoch, Radstand 2,79 m | neongelb mit blauer Haube und rotem Streifen, Startnummer 2 |
-| IndyCar | 5,1 × 1,94 m, Radstand 3,02 m | orange und schwarz, Kopfschutz aus Scheibe und Rahmen, Startnummer 7 |
+| NASCAR | 4,91 × 2,0 m, 2,79 m | neongelb mit blauer Haube und rotem Streifen, Nr. 2 |
+| IndyCar | 5,1 × 1,94 m, 3,02 m | orange und schwarz, Kopfschutz aus Scheibe und Rahmen, Nr. 7 |
 
-Quellen der Maße: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12), [Le Mans Hypercar](https://en.wikipedia.org/wiki/Le_Mans_Hypercar).
+Quellen: [Next Gen](https://en.wikipedia.org/wiki/Next_Gen_(NASCAR)), [Dallara DW12](https://wikiwand.com/en/Dallara_DW12).
+
+**Hypercar-Klasse**
+
+| Wagen | Länge × Breite, Radstand | Aussehen | Quelle |
+|---|---|---|---|
+| Hypercar | 5,0 × 2,0 m, 3,12 m | blaues Tarnmuster, schwarze Rückenflosse, rotes Leuchtband, Nr. 65 | [Regelwerk](https://en.wikipedia.org/wiki/Le_Mans_Hypercar) |
+| Porsche 963 | 5,10 × 2,0 m, 3,15 m | rot, weiß und schwarz, Nr. 6 | [Wikipedia](https://en.wikipedia.org/wiki/Porsche_963) |
+| Cadillac V-Series.R | 4,99 × 2,0 m, 3,15 m | gold mit Rot und Schwarz, senkrechte Leuchten, Nr. 38 | [Wayne Taylor Racing](https://www.waynetaylorracing.com/carspecs) |
+| BMW M Hybrid V8 | 5,10 × 2,0 m, 3,15 m | weiß und schwarz geteilt, leuchtende Nieren, Nr. 25 | [BMW](https://newsroom.bmwgroup.com/global/world-premiere-in-los-angeles-bmw-m-motorsport-unveils-the-bmw-m-hybrid-v8-in-its-race-livery-and-announces-2023-imsa-season-drivers) |
+| Ferrari 499P | 5,10 × 2,0 m, 3,15 m | rot mit Gelb, doppelter Heckflügel mit Leuchtband, Nr. 50 | [Made in Maranello](https://made-in-maranello.fr/en/model/ferrari-499p), [FIA WEC](https://www.fiawec.com/en/news/the-ferrari-499p/7470) |
+
+**GT3-Klasse**
+
+| Wagen | Länge × Breite, Radstand | Nr. | Quelle |
+|---|---|---|---|
+| BMW M4 GT3 | 5,02 × 2,04 m, 2,92 m | 33 | [BMW M](https://www.bmw-m.com/en/fastlane/motorsport/race-cars/bmw-m4-gt3-evo.html) |
+| Toyota GR GT3 | 4,79 × 2,05 m, Radstand ≈ | 85 | [Toyota](https://toyotagazooracing.com/pressrelease/2025/1205-03/) |
+| Mercedes-AMG GT3 | 4,75 × 2,05 m, Radstand ≈ | 77 | [Haupt Racing](https://hauptracingteam.de/en/mercedes-amg-gt3.html) |
+| Porsche 911 GT3 R | Maße ≈ | 91 | [Porsche](https://racing.porsche.com/en-US/cars/911-gt3-r-992) |
+| Ford Mustang GT3 | Maße ≈ | 68 | [Multimatic](https://multimaticmotorsports.com/wp-content/uploads/2024/08/2024_08_05-Mustang-GT3-Overview.pdf) |
+| Audi R8 LMS GT3 evo II | 4,60 × 2,0 m, 2,70 m | 15 | [Land-Motorsport](https://land-motorsport.de/en/audi-r8-lms-gt3-evo-ii), [Radstand](https://s100.iracing.com/wp-content/uploads/2024/07/Audi-R8-LMS-EVO-II-GT3_Manual.pdf) |
+| Aston Martin Vantage GT3 | Maße ≈ | 007 | [GT World Challenge](https://www.gt-world-challenge-europe.com/images/News%202024/STATE-OF-THE-ART%20ASTON%20MARTIN%20VANTAGE%20GT3%20SPEARHEADS%20NEW%20ERA%20IN%20TOP-FLIGHT%20GT%20RACING_FINAL_120224.pdf) |
+
+**Recherchierte Ansichten:** [BMW M Hybrid V8](https://www.dailyrevs.com/cars/2022-bmw-m-hybrid-v8), [Aston Martin](https://www.dailyrevs.com/cars/2024-aston-martin-vantage-gt3), [Audi R8](https://www.netcarshow.com/audi/2019-r8_lms_gt3/) (Vorgänger-Ausbaustufe von 2019), [Mustang](https://www.caranddriver.com/news/a44132134/ford-mustang-gt3-race-car-revealed/).
 
 ## Rennen schauen
+### NASCAR-Rennen
 NASCAR-Rennen auf dem Oval über 15 Runden mit 16 Wagen, Dauer rund siebeneinhalb Minuten. Das Tempo kommt aus der Rundenrechnung unten; dazu kommen Windschatten, Spurwechsel und Überholen. Jedes Rennen läuft anders aus. Die Wagen 2 und 12 tragen die Farben von den Fotos, die übrigen 14 sind erfunden *(Entwurf)*.
 
+### Langstreckenrennen
+Das Hypercar fährt mit den elf anderen Wagen in einem gemeinsamen Rennen auf dem Infield-Kurs: 5 Hypercars und 7 GT3 über 12 Runden, rund 15 Minuten. Die schnellen Wagen überrunden dabei die GT3, gewertet wird je Klasse. Nachts fahren alle mit Scheinwerfern. Damit das Feld zusammenbleibt, sind verfolgende Wagen etwas schneller gerechnet *(Entwurf)*.
+
+### Kameras und Rangliste
 - **Regie:** wechselt von allein zwischen den Kameras und sucht enge Zweikämpfe.
-- **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Videowand.
+- **Einzelne Kameras:** Tribüne, Helikopter, Verfolger, Bordkamera, Mauer, Strecke, Videowand. Tribüne und Mauer gibt es nur im NASCAR-Rennen.
 - **Rangliste:** ein Tipp auf eine Startnummer folgt diesem Wagen.
 - **Noch nicht dabei:** Boxenstopps, Unfälle, Gelbphasen, Ton.
 
 ## Mitfahrt
-In der 3D-Ansicht fährt man im NASCAR, IndyCar oder Hypercar mit, im Cockpit oder mit Blick von hinten, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
+In der 3D-Ansicht fährt man in jedem der 14 Wagen mit, im Cockpit oder mit Blick von hinten, erst aus dem Stand, dann in fliegenden Runden. Das Tempo ist berechnet: aus Haftung, Abtrieb, Luftwiderstand, Motorleistung und Überhöhung auf der Ideallinie. Reifenverschleiß, Verkehr und Schaltpausen fehlen. Die Fahrzeugwerte sind geschätzt und am Oval so eingestellt, dass sie zu echten Qualifikationsrunden passen *(Entwurf)*.
 
 | Kurs | Wagen | Fliegende Runde | Schnitt | Schnellste und langsamste Stelle |
 |---|---|---|---|---|
@@ -198,11 +234,14 @@ In der 3D-Ansicht fährt man im NASCAR, IndyCar oder Hypercar mit, im Cockpit od
 | Infield | NASCAR | 82,2 s | 149 km/h | 288 und 66 km/h |
 | Infield | IndyCar | 66,5 s | 184 km/h | 314 und 79 km/h |
 | Infield | Hypercar | 71,9 s | 170 km/h | 309 und 74 km/h |
+| Infield | die vier anderen Hypercars | 71,8 bis 72,0 s | | |
+| Infield | die sieben GT3 | 80,4 bis 80,6 s | 152 km/h | rund 274 und 69 km/h |
 
 **Zum Vergleich:**
 - NASCAR in Charlotte, Oval mit 1,5 Meilen: 29,532 s, 294 km/h (Pole 2025). [NASCAR](https://www.nascar.com/news-media/2025/05/24/charlotte-coca-cola-600-practice-qualifying-recap/)
 - IndyCar in Texas: 354 km/h (Pole 2023). [IndyCar](https://www.indycar.com/news/2023/04/04-01-texas-qualifying)
 - NASCAR auf dem Charlotte-Roval, einem anderen Kurs: 154 km/h (Pole 2025). [Motorsport.com](https://au.motorsport.com/nascar-cup/news/tyler-reddick-shane-van-gisbergen-charlotte-roval-nascar-pole/10765151/)
+- GT3 gegen Hypercar in Daytona: 1:45,1 zu 1:34,0 min, also rund 12 % langsamer (Qualifikation 2026). Danach ist der Abstand hier eingestellt. [NBC Sports](https://www.nbcsports.com/motor-sports/news/2026-rolex-24-at-daytona-starting-lineup-international-speedway-imsa-qualifying-results-acura-porsche-cadillac-bmw)
 - Für den IndyCar auf dem Infield-Kurs und für den Hypercar gibt es keinen Vergleichswert. Beim Hypercar sind nur 1.030 kg Mindestgewicht und 500 kW Höchstleistung belegt ([FIA](https://www.fia.com/news/le-mans-hypercar-explained)), Haftung und Luftkräfte sind geschätzt.
 
 ## Reale Vorbilder
@@ -232,8 +271,8 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 | `umfeld.py` | Tribünen, Fangzaun, Licht, weitere Videowände und Infield; eigener Block `MASSE`, wird von `rennstrecke.py` benutzt |
 | `umfeld.js` | Publikum, Menschen, Fahnen, Elektrowagen, Tag und Nacht |
 | `runde.py` | Ideallinie und Tempo der Mitfahrt, wird von `rennstrecke.py` benutzt |
-| `wagen.js` | die drei Wagen als 3D-Modelle |
-| `rennen.js` | Rennen, Kameras, Videowand und Anzeigeturm |
+| `wagen.js` | die Wagen als 3D-Modelle |
+| `rennen.js` | beide Rennen, Kameras, Videowand und Anzeigeturm |
 | `ansicht_vorlage.html` | Vorlage für die 3D-Ansicht im Browser |
 
 - **Ändern:** Maß im Block `MASSE` ändern, `python3 rennstrecke.py` starten, dann die Werte in dieser Notiz nachziehen. Modell, Plan und die Ansicht `Rennstrecke_3D.html` entstehen neu.
@@ -243,5 +282,6 @@ Alles liegt im Ordner `Rennstrecke Modell` neben dieser Notiz.
 - Welche Welt, oder eine eigene?
 - Name der Strecke
 - Farben: Rot, Weiß und Blau sind nur Platzhalter
-- Parkplätze und Eingänge außerhalb des Ovals: noch nichts angelegt
+- Parkplätze und Eingänge außerhalb des Ovals: Vorschläge liegen Simon vor, noch nichts gebaut
+- Für den nächsten Bauschritt gemerkt: Dämmerung für Sonnenaufgang und Sonnenuntergang
 - Für später gemerkt: Boxenstopps, Gelbphasen und Ton im Rennen

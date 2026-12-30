@@ -22,6 +22,36 @@ WAGEN = {
 }
 
 
+def _hyper(haftung, abtrieb, luft):
+    """Hypercar nach Reglement wie oben; kleine Unterschiede zwischen den Wagen sind gewählt."""
+    return dict(masse=1130, gaenge=(24, 34, 45, 57, 70, 84, 120), auge=.90,
+                Oval=dict(kw=490, haftung=1.42, abtrieb=2.45, luft=.62, bremse=.85),
+                Infield=dict(kw=490, haftung=haftung, abtrieb=abtrieb, luft=luft, bremse=.85))
+
+
+def _gt3(masse, kw, haftung, abtrieb, luft):
+    """GT3: Masse mit Fahrer und Kraftstoff (Wagen + 110 kg); Beiwerte so geeicht, dass der Abstand zum Hypercar
+    etwa dem aus Daytona entspricht (Qualifikation 2026: 1:34,0 gegen 1:45,1)."""
+    return dict(masse=masse, gaenge=(24, 35, 46, 58, 70, 110), auge=1.05,
+                Oval=dict(kw=kw, haftung=1.24, abtrieb=1.55, luft=luft, bremse=.82),
+                Infield=dict(kw=kw, haftung=haftung, abtrieb=abtrieb, luft=luft, bremse=.82))
+
+
+WAGEN.update({
+    "Porsche 963": _hyper(1.50, 2.62, .665),
+    "Cadillac V-Series.R": _hyper(1.505, 2.58, .665),
+    "BMW M Hybrid V8": _hyper(1.495, 2.62, .66),
+    "Ferrari 499P": _hyper(1.51, 2.56, .655),
+    "BMW M4 GT3": _gt3(1375, 372, 1.36, 1.75, .66),
+    "Toyota GR GT3": _gt3(1410, 380, 1.365, 1.75, .65),
+    "Mercedes-AMG GT3": _gt3(1395, 372, 1.37, 1.79, .67),
+    "Porsche 911 GT3 R": _gt3(1360, 366, 1.36, 1.75, .66),
+    "Ford Mustang GT3": _gt3(1410, 382, 1.36, 1.75, .66),
+    "Audi R8 LMS GT3": _gt3(1345, 362, 1.36, 1.73, .66),
+    "Aston Martin Vantage GT3": _gt3(1375, 373, 1.36, 1.75, .66),
+})
+
+
 def ideallinie(p, n, lo, hi, runden=6000):
     """Kleinste Krümmung innerhalb der Fahrbahn; p Mittellinie, n Normalen nach links."""
     N = len(p); d = [0.0] * N
@@ -143,7 +173,7 @@ def berechne(R):
             z = [(z[i - 1] + 2 * z[i] + z[(i + 1) % M]) / 4 for i in range(M)]
         v = dict(ds=[math.dist((x[i], y[i]), (x[(i + 1) % M], y[(i + 1) % M])) for i in range(M)], k=kruemmung(x, y), bank=bank)
         aus[name] = dict(x=[round(q, 2) for q in x], y=[round(q, 2) for q in y], z=[round(q, 3) for q in z], b=[round(q, 4) for q in bank],
-                         d=[round(q, 2) for q in d],      # Abstand der Ideallinie von der Mittellinie, innen positiv
+                         d=[round(q, 2) for q in d], g=[round(q, 2) for q in hi],      # Abstand der Ideallinie von der Mittellinie, innen positiv
                          wagen={w: fahrt(c, v, name) for w, c in WAGEN.items()}, _k=v["k"], _d=d)
     return aus
 
@@ -152,5 +182,5 @@ def bericht(aus):
     for s, a in aus.items():
         for w, f in a["wagen"].items():
             v, t = f["flug"]["v"], f["flug"]["t"][-1]
-            print(f"{s:8} {w:8} Runde {t:6.2f} s, Schnitt {sum(math.dist((a['x'][i-1],a['y'][i-1]),(a['x'][i],a['y'][i])) for i in range(len(v)))/t*3.6:4.0f} km/h, "
+            print(f"{s:8} {w:24} Runde {t:6.2f} s, Schnitt {sum(math.dist((a['x'][i-1],a['y'][i-1]),(a['x'][i],a['y'][i])) for i in range(len(v)))/t*3.6:4.0f} km/h, "
                   f"schnellste {max(v)*3.6:4.0f}, langsamste {min(v)*3.6:4.0f} km/h; aus dem Stand {f['start']['t'][-1]:6.2f} s")

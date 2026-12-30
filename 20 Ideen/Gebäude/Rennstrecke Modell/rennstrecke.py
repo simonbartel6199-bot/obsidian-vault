@@ -703,7 +703,7 @@ def main():
         if v.exists():
             import runde
             f = runde.berechne(sys.modules[__name__]); runde.bericht(f)
-            wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"]) for n, w in runde.WAGEN.items()}
+            wagen = {n: dict(gaenge=w["gaenge"], auge=w["auge"], masse=w["masse"], kw=w["Infield"]["kw"], luft=w["Infield"]["luft"]) for n, w in runde.WAGEN.items()}
             daten = json.dumps(dict(wagen=wagen, wege={n: {k: x for k, x in a.items() if k[0] != "_"} for n, a in f.items()}, umfeld=UMFELD.daten()), separators=(",", ":"))
             (HIER / "Rennstrecke_3D.html").write_text(v.read_text(encoding="utf-8").replace("@@GLB@@", base64.b64encode(g).decode()).replace("@@FAHRT@@", daten)
                 .replace("@@WAGEN@@", (HIER / "wagen.js").read_text(encoding="utf-8")).replace("@@RENNEN@@", (HIER / "rennen.js").read_text(encoding="utf-8")).replace("@@UMFELD@@", (HIER / "umfeld.js").read_text(encoding="utf-8")), encoding="utf-8")

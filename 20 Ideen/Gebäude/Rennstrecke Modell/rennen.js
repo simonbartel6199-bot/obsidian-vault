@@ -18,7 +18,7 @@ const FELD=[['2','#d6f21d','#2a49c4','#d8431f'],['12','#d6f21d','#2f6fd6','#d843
  ['48','#7a3fc0','#e03a8c','#f2f2ee'],['6','#0f2f66','#e2572a','#f2f2ee'],['1','#2f8fd0','#14306e','#e23a26'],['23','#f2f2ee','#2f9d8a','#14181c']];
 const RUNDEN=15,WAGENLAENGE=4.91,SPUR=3.4;
 class Rennen{
- constructor(w,v){this.w=w;this.vp=v;this.ds=schritt(w);this.N=w.x.length;this.autos=FELD.map(([nr,...farben],i)=>({nr,farbe:farben[0],m:Wagenbau.nascar({nr,farben,fein:i<2,ziffer:hell(farben[0])?'#101214':'#f6f6f2',rand:hell(farben[0])?'#c9ced6':'#101214'}),name:'Nummer '+nr}));this.neu()}
+ constructor(w,v){this.w=w;this.vp=v;this.runden=RUNDEN;this.ds=schritt(w);this.N=w.x.length;this.autos=FELD.map(([nr,...farben],i)=>({nr,farbe:farben[0],m:Wagenbau.nascar({nr,farben,fein:i<2,ziffer:hell(farben[0])?'#101214':'#f6f6f2',rand:hell(farben[0])?'#c9ced6':'#101214'}),name:'Nummer '+nr}));this.neu()}
  neu(){this.t=0;this.ende=null;this.fuehrung=0;this.wechsel=0;const los=this.autos.map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
   los.forEach((a,i)=>{a.s=-(45+Math.floor(i/2)*11+(i%2)*2);a.spur=i%2?-1:0;a.seit=a.spur*SPUR;a.v=31;a.form=(Math.random()-.5)*.011-(i*.0002);a.ph=Math.random()*6;a.om=.05+Math.random()*.07;a.ziel=null;a.warte=0});
   this.rang=los.slice()}
@@ -54,7 +54,54 @@ class Rennen{
 }
 function hell(f){const n=parseInt(f.slice(1),16);return (n>>16)*.3+((n>>8)&255)*.59+(n&255)*.11>125}
 
-// ---- Drei Wagen im Probelauf, jeder auf seiner Runde
+// ---- Langstrecke: Hypercars und GT3 zusammen auf dem Infield-Kurs, jeder Wagen mit seinem eigenen Tempo
+const KLASSE={HYP:['Hypercar','#e0352b'],GT3:['GT3','#2fa24f']};
+const LANG=[['Hypercar','Hypercar','65','#0f3fae','HYP'],['Porsche 963','Porsche','6','#e0262c','HYP'],['Cadillac V-Series.R','Cadillac','38','#b3966a','HYP'],['BMW M Hybrid V8','BMW','25','#eef2f7','HYP'],['Ferrari 499P','Ferrari','50','#d3121b','HYP'],
+ ['BMW M4 GT3','BMW M4','33','#1b1d21','GT3'],['Toyota GR GT3','Toyota','85','#6b707a','GT3'],['Mercedes-AMG GT3','AMG','77','#f07a10','GT3'],['Porsche 911 GT3 R','911','91','#141518','GT3'],['Ford Mustang GT3','Mustang','68','#2a2f7a','GT3'],['Audi R8 LMS GT3','Audi','15','#ea3348','GT3'],['Aston Martin Vantage GT3','Aston','007','#0b6f63','GT3']];
+class Langstrecke{
+ constructor(w,daten,hol){this.w=w;this.ds=schritt(w);this.N=w.x.length;this.runden=12;this.autos=LANG.map(([name,kurz,nr,farbe,klasse])=>({name,kurz,nr,farbe,klasse,w,wegname:'Infield',vp:w.wagen[name].flug.v,d:daten[name],m:hol(name)}));this.neu()}
+ neu(){this.t=0;this.ende=null;this.fertig=0;this.wechsel=0;const los=k=>this.autos.filter(a=>a.klasse===k).map(a=>[Math.random(),a]).sort((a,b)=>a[0]-b[0]).map(q=>q[1]);
+  this.rang=[...los('HYP'),...los('GT3')];this.rang.forEach((a,i)=>{a.s=-(30+i*9+(a.klasse==='GT3'?45:0));a.k=a.s/this.ds;a.q=i%2?-2.2:2.2;a.v=26;a.form=(Math.random()-.5)*.012;a.ph=Math.random()*6;a.om=.012+Math.random()*.03;a.ziel=null;a.neben=null;a.warte=0;a.weg=0})}
+ lang(){return this.N*this.ds}
+ get runde(){return Math.min(this.runden,Math.max(1,Math.floor(this.rang[0].s/this.lang())+1))}
+ schritt(dt){this.t+=dt;const R=this.lang(),A=this.autos,gruen=this.t>5,AB=2.5;
+  // Wer hinter einem Gegner seiner Klasse liegt, fährt eine Spur schneller: hält das Feld zusammen (gewollt vereinfacht)
+  for(const a of A){let g=1e9;for(const b of A)if(b!==a&&b.klasse===a.klasse&&b.s>a.s)g=Math.min(g,b.s-a.s);a.jagd=g<1e9?Math.min(.014,.004+g*.00008):0}
+  for(const a of A){const k=a.s/this.ds,d=wert(this.w.d,k),rand=wert(this.w.g,k),dv=(wert(this.w.d,k+1)-d)/this.ds*a.v;let vor=null,gv=1e9;const nah=[];
+   for(const b of A){if(b===a)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>-7&&g<60)nah.push([b,g]);if(g>0&&g<gv&&(Math.abs(b.q-a.q)<AB-.15||g>7&&Math.abs(b.q-(a.neben?a.q:d))<AB-.15&&g<60)){gv=g;vor=b}}
+   const eigen=wert(a.vp,k)*(1+a.form+a.jagd+.016*Math.sin(this.t*a.om+a.ph)),aus=Math.abs(a.q-d),sog=a.neben?.025:vor&&gv<40&&a.v>42?.03*Math.min(1,(40-gv)/25):0;
+   let ziel=a.ziel!=null?Math.min(45,eigen):gruen?eigen*(1+sog)*(1-Math.min(.03,.003*aus)):26;a.warte-=dt;
+   // Überholen: Seite mit Platz suchen, danebenfahren, vorbei, zurück auf die Ideallinie
+   if(a.neben){let g=a.neben.s-a.s;g-=Math.round(g/R)*R;if(g<-7.5||g>38||a.warte<-9){a.neben=null;a.warte=1.2}}
+   else if(vor&&gruen&&gv<9+Math.max(0,a.v-vor.v)*1.6+(a.klasse!==vor.klasse?8:5)&&ziel>vor.v*1.002&&a.warte<0){
+    const voraus=Math.min(...[0,8,16,24].map(m=>wert(this.w.g,k+m/this.ds))),frei=[1,-1].map(s=>vor.q+s*(AB+.25)).filter(q=>Math.abs(q)<voraus&&!nah.some(([b,g])=>b!==vor&&g<gv+14&&Math.abs(b.q-q)<AB)).sort((p,q)=>Math.abs(p-a.q)-Math.abs(q-a.q));if(frei.length){a.neben=vor;a.warte=0;a.seite=Math.sign(frei[0]-vor.q)}}
+   let qz=d;if(a.neben)qz=a.neben.q+a.seite*(AB+.25);if(!gruen)qz=a.q-dv*dt;
+   // Abstand zu jedem Wagen halten, der auf gleicher Höhe fährt
+   let lo=-rand,hi=rand,eng=false;for(const [b,g] of nah)if(g<7.5&&g>-7){if(b.q<a.q)lo=Math.max(lo,b.q+AB-.1);else hi=Math.min(hi,b.q-AB+.1);if(g>0&&Math.abs(b.q-a.q)<AB+.1&&(Math.abs(b.q+Math.sign(a.q-b.q)*AB)>rand-.05))eng=b}
+   // Von beiden Seiten eingeklemmt oder zu dicht daneben: Der hintere Wagen steckt zurück
+   if(!eng)for(const [b,g] of nah)if(g>0&&g<7.5&&Math.abs(b.q-a.q)<(lo>hi?AB+.1:AB-.3)){eng=b;break}
+   qz=lo>hi?(lo+hi)/2:Math.max(lo,Math.min(hi,qz));
+   if(vor&&vor!==a.neben||vor&&Math.abs(a.q-vor.q)<AB-.2){const luft=gv-5.1-1.6;ziel=Math.min(ziel,luft>0?Math.sqrt(vor.v*vor.v+9*luft):vor.v+luft*1.2)}
+   if(eng)ziel=Math.min(ziel,eng.v-2.5);
+   const D=a.d,zug=Math.min(a.klasse==='HYP'?8.5:7,D.kw*1e3/Math.max(a.v,6)/D.masse)-D.luft*(1-sog*13)*a.v*a.v/D.masse-.15,alt=a.v;
+   a.v=Math.max(4,ziel>a.v?Math.min(ziel,a.v+Math.max(.2,zug)*(1+sog*5+a.form+a.jagd)*dt):Math.max(ziel,a.v-24*dt));a.b=(a.v-alt)/dt;
+   const rate=(2.4+Math.abs(dv))*dt,z=qz-a.q;a.dq=Math.max(-rate,Math.min(rate,Math.abs(z)<.6?z*Math.min(1,dt*6)+Math.max(-Math.abs(dv)*dt,Math.min(Math.abs(dv)*dt,z)):z))}
+  for(const a of A){const alt=a.s;a.q+=a.dq;const rand=wert(this.w.g,a.s/this.ds);a.q=Math.max(-rand,Math.min(rand,a.q));a.weg=a.v*dt;a.s+=a.weg;
+   if(a.ziel==null&&(a.s>=this.runden*R&&alt<this.runden*R||this.ende!=null&&Math.floor(a.s/R)>Math.floor(alt/R))){a.ziel=++this.fertig;a.rd=Math.floor(a.s/R);if(this.ende==null)this.ende=this.t}}
+  // Letzte Sicherung gegen Berührungen: nebeneinander seitlich auseinander, am Rand weicht nur der andere, sonst bremst der Hintere
+  for(let n=0;n<2;n++)for(const a of A)for(const b of A){if(a===b)continue;let g=b.s-a.s;g-=Math.round(g/R)*R;const e=b.q-a.q;if(g<0||g>5.8||Math.abs(e)>2.25)continue;
+   const x=(e<0?-1:1)*Math.min(.05,2.25-Math.abs(e)),ra=wert(this.w.g,a.s/this.ds),rb=wert(this.w.g,b.s/this.ds),fa=Math.abs(a.q-x)<ra,fb=Math.abs(b.q+x)<rb;
+   if(fa)a.q-=fb?x/2:x;if(fb)b.q+=fa?x/2:x;if(g>3.5||!fa&&!fb)a.v=Math.min(a.v,b.v-2)}
+  const erst=this.rang[0];const stand=a=>a.ziel==null?a.s:a.rd*R;this.rang=A.slice().sort((a,b)=>stand(b)-stand(a)||(a.ziel??99)-(b.ziel??99));if(this.rang[0]!==erst&&gruen&&this.ende==null)this.wechsel++;
+  if(this.ende!=null&&this.t>this.ende+110)this.neu()}
+ lauf(dt){for(let r=Math.min(dt,.5);r>0;r-=.04)this.schritt(Math.min(.04,r));
+  for(const a of this.autos){const k=a.s/this.ds,d=wert(this.w.d,k);a.k=k;Object.assign(a,lage(this.w,k,a.q-d));a.vor=a.vor.clone().addScaledVector(a.li,((a.dq||0)/.04-(wert(this.w.d,k+1)-d)/this.ds*a.v)/Math.max(15,a.v)).normalize();stelle(a.m,a);a.m.rolle(a.weg||0)}}
+ // Rückstand auf den Ersten der eigenen Klasse
+ abstand(i){const a=this.rang[i],b=this.rang.find(q=>q.klasse===a.klasse);if(a===b)return this.ende!=null&&a.ziel!=null?'Sieger':'Führt';if(a.ziel!=null)return'im Ziel';const g=b.s-a.s;return g>this.lang()?'+'+Math.floor(g/this.lang())+' Rd.':'+'+(g/Math.max(25,a.v)).toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})}
+ kampf(){let m=1e9,z=this.rang[0];const R=this.lang();for(const a of this.autos)for(const b of this.autos)if(a!==b){let g=b.s-a.s;g-=Math.round(g/R)*R;if(g>0&&g+Math.random()*12<m){m=g;z=a}}return z}
+}
+
+// ---- Wagen im Probelauf, jeder auf seiner Runde
 class Probe{
  constructor(name,weg,m,spur,F){Object.assign(this,{name,wegname:weg,m,spur,w:F.wege[weg],p:F.wege[weg].wagen[name],s:0,nr:''});this.t=0;this.k=0;this.oval=F.wege.Oval}
  lauf(dt){const u=this.p.flug.t,N=this.w.x.length;this.t+=dt;if(this.t>=u[N]){this.t-=u[N];this.letzte=u[N]}
@@ -70,7 +117,9 @@ const KAM={
  'Bordkamera'(C,z){C.position.copy(z.pos).addScaledVector(z.auf,1.52).addScaledVector(z.vor,-.05);C.fov=66;C.up.copy(z.auf);C.lookAt(z.pos.clone().addScaledVector(z.vor,16).addScaledVector(z.auf,.75))},
  'Mauer'(C,z,st,dt,W){const p=lage(W,70/schritt(W),0),d=wert(W.d,70/schritt(W));C.position.copy(p.pos).addScaledVector(p.li,-(d+9.1));C.position.y+=2.2;zoom(C,z,st,dt,6,6,58)},
  // Kameratürme rund ums Oval: der Turm vor dem Wagen übernimmt, lässt ihn vorbeifahren und gibt weiter
- 'Strecke'(C,z,st,dt,W){const n=W.x.length;if(z.wegname!=='Oval')return KAM.Helikopter(C,z,st,dt);if(st.t==null)st.t=z.k+170/schritt(W);if((z.k-st.t)*schritt(W)>190||z.k<st.t-n/2)st.t=z.k+210/schritt(W),st.b=null;
+ 'Strecke'(C,z,st,dt,W){const n=W.x.length;if(z.wegname!=='Oval'){const I=z.w,ds=schritt(I),n=I.x.length;if(st.t==null||(z.k-st.t)*ds>75||z.k<st.t-n/2){st.t=z.k+(st.t==null?70:120)/ds;st.b=null}
+   const i=st.t,d=wert(I.d,i),g=wert(I.g,i),a=lage(I,i-8,0).vor,b=lage(I,i+8,0).vor,s=a.x*b.z-a.z*b.x>0?1:-1,p=lage(I,i,0),oval=g>5;C.position.copy(p.pos).addScaledVector(p.li,oval?-(d+19):s*12.5-d);C.position.y=p.pos.y+(oval?15:6);return zoom(C,z,st,dt,9,8,58)}
+  if(st.t==null)st.t=z.k+170/schritt(W);if((z.k-st.t)*schritt(W)>190||z.k<st.t-n/2)st.t=z.k+210/schritt(W),st.b=null;
   const i=Math.round((st.t%n+n)%n),d=wert(W.d,i),p=lage(W,i,0);C.position.copy(p.pos).addScaledVector(p.li,-(d+19));C.position.y=p.pos.y+15;zoom(C,z,st,dt,10,6,50)},
  'Videowand'(C){C.position.set(9,15,292);C.up.set(0,1,0);C.fov=C.aspect<1?40:33;C.lookAt(2,11,60)}
 };
@@ -112,11 +161,11 @@ class Wand{
  tafel(autos,ren){const g=this.c.getContext('2d'),dz=(x,n)=>x.toLocaleString('de-DE',{minimumFractionDigits:n,maximumFractionDigits:n});g.fillStyle='#0c1016';g.fillRect(0,0,384,562);g.textBaseline='middle';
   const S='Barlow,Arial,sans-serif',T=(t,x,y,f,h,al='left',c=g)=>{c.font=`700 ${h}px ${S}`;c.fillStyle=f;c.textAlign=al;c.fillText(t,x,y)};
   g.fillStyle=ren?(ren.ende!=null?'#e8ecef':ren.t>5?'#1f9d4d':'#e2b714'):'#c8372d';g.fillRect(0,0,384,66);
-  T(ren?(ren.ende!=null?'ZIEL':ren.t>5?`RUNDE ${ren.runde}/${RUNDEN}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.t<=5)?'#101214':'#fff',42,'center');
-  if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
-  else autos.forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
+  T(ren?(ren.ende!=null?'ZIEL':ren.t>5?`RUNDE ${ren.runde}/${ren.runden}`:'EINFÜHRUNG'):'PROBELAUF',192,35,ren&&(ren.ende!=null||ren.t<=5)?'#101214':'#fff',42,'center');
+  if(ren)ren.rang.slice(0,10).forEach((a,i)=>{const y=90+i*48.5;if(i%2){g.fillStyle='#161c25';g.fillRect(0,y-24,384,48.5)}T(i+1,46,y+2,'#fff',32,'right');if(a.klasse){g.fillStyle=KLASSE[a.klasse][1];g.fillRect(0,y-24,8,48.5)}schild(g,a,60,y-19,70,38);T(ren.abstand(i),372,y+2,i?'#dfe5ea':'#ffd23a',30,'right')});
+  else autos.slice(0,3).forEach((a,i)=>{const y=110+i*150;T(a.name,20,y,'#fff',a.name.length>14?28:40);T(Math.round(a.v*3.6)+' km/h',20,y+44,'#ffd23a',38);T('Runde '+dz(a.p.flug.t[a.w.x.length],2)+' s',20,y+84,'#aeb8c2',28)});
   this.t.needsUpdate=true;
-  const k=this.k.getContext('2d'),z=this.regie.z;if(z){k.fillStyle='#0c1016';k.fillRect(0,0,1024,64);k.fillStyle='#c8372d';k.fillRect(0,0,130,64);T('LIVE',65,34,'#fff',38,'center',k);T(ren?`Nummer ${z.nr}, Platz ${ren.rang.indexOf(z)+1}`:z.name,154,34,'#fff',38,'left',k);T(Math.round(z.v*3.6)+' km/h',1004,34,'#ffd23a',38,'right',k);this.kt.needsUpdate=true}
+  const k=this.k.getContext('2d'),z=this.regie.z;if(z){k.fillStyle='#0c1016';k.fillRect(0,0,1024,64);k.fillStyle='#c8372d';k.fillRect(0,0,130,64);T('LIVE',65,34,'#fff',38,'center',k);T(ren?`${z.kurz||'Nummer'} ${z.nr}, Platz ${ren.rang.indexOf(z)+1}`:z.name,154,34,'#fff',38,'left',k);T(Math.round(z.v*3.6)+' km/h',1004,34,'#ffd23a',38,'right',k);this.kt.needsUpdate=true}
   const n=this.n.getContext('2d');n.fillStyle='#0d1014';n.fillRect(0,0,96,840);const r=ren?ren.rang:[];for(let i=0;i<20;i++)T(r[i]?r[i].nr:ren?'':'–',48,22+i*42,i?'#ffc21a':'#fff',40,'center',n);this.nt.needsUpdate=true}
 }
 function schild(g,a,x,y,b,h){g.fillStyle=a.farbe;g.fillRect(x,y,b,h);g.fillStyle=hell(a.farbe)?'#101214':'#fff';g.textAlign='center';g.font=`700 ${h*.86}px Barlow,Arial,sans-serif`;g.fillText(a.nr,x+b/2,y+h/2+2)}
