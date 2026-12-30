@@ -6,6 +6,41 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `a18b364c` Gesamtkarte der Lundharde: Nesborg 1:1 mit Hausnummern, Registern und Stadtbus (#4)
+
+**Orte und Bauwerke** (30)
+
+- **neu:** Bahnhofsgasse 1 (adresse)
+- **neu:** Bahnhofsgasse 1, Promenade 4 und 36 (adresse)
+- Busdepot Nesborg: adresse – → Landstraße 34; Adresse – → Landstraße 34
+- Domhof (Nesborg): adresse – → Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung); Adresse – → Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)
+- **neu:** Domhof 1 (adresse)
+- **neu:** Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung) (adresse)
+- Freikirche Nesborg: adresse – → Gerberstraße 48; Adresse – → Gerberstraße 48
+- Fußballplatz (Nesborg): adresse – → Landstraße 3; Baustil – → Adresse: Landstraße 3; Adresse – → Landstraße 3
+- Gemeindesaal Sülzviertel (Nesborg): adresse – → Rosenstraße 41; Adresse – → Rosenstraße 41
+- **neu:** Gerberstraße 48 (adresse)
+- **neu:** Grüner Weg (straße) – liegt in Domhalbinsel
+- Haus am Kurpark (Nesborg): adresse – → Promenade 61; Adresse – → Promenade 61
+- **neu:** Herrenstraße 6 (adresse)
+- Hotels im Backsteinlook (Nesborg): adresse – → Bahnhofsgasse 1, Promenade 4 und 36; Baustil – → Adresse: Bahnhofsgasse 1, Promenade 4 und 36; Adresse – → Bahnhofsgasse 1, Promenade 4 und 36
+- **neu:** Landstraße 3 (adresse)
+- **neu:** Landstraße 34 (adresse)
+- **neu:** Landstraße 36 (adresse)
+- **neu:** Landstraße 5 (adresse)
+- **neu:** Marktgasse 43 (adresse)
+- Nesborg-Arena: adresse – → Landstraße 5; Adresse – → Landstraße 5
+- **neu:** Pfannengasse (straße) – liegt in Sülzviertel
+- Polizeiwache Nesborg: adresse – → Landstraße 36; Adresse – → Landstraße 36
+- **neu:** Promenade 61 (adresse)
+- **neu:** Rosenstraße 41 (adresse)
+- Ruderclub Nesborg, Bootshaus am Kanal: adresse – → Herrenstraße 6; Adresse – → Herrenstraße 6
+- **neu:** Sandgasse (straße) – liegt in Sandviertel
+- Seniorenresidenz Domblick (Nesborg): adresse – → Westwall 59; Adresse – → Westwall 59
+- **neu:** Siedergasse (straße) – liegt in Sülzviertel
+- **neu:** Westwall 59 (adresse)
+- **entfallen:** Wiesenweg 12 (adresse)
+
 ## 2026-12-30 · `badcd913` Gesamtkarte der Lundharde: Reetum 1:1 mit Hausnummern, Registern und Stadtbus (#3)
 
 **Orte und Bauwerke** (43)

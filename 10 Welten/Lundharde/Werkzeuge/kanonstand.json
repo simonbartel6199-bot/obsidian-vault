@@ -986,11 +986,6 @@
 "f": {},
 "name": "Marktgasse 18"
 },
-"LU-A-00031": {
-"art": "adresse",
-"f": {},
-"name": "Wiesenweg 12"
-},
 "LU-A-00032": {
 "art": "adresse",
 "f": {},
@@ -1215,6 +1210,76 @@
 "art": "adresse",
 "f": {},
 "name": "Am Kai 5"
+},
+"LU-A-00079": {
+"art": "adresse",
+"f": {},
+"name": "Domhof 1"
+},
+"LU-A-00080": {
+"art": "adresse",
+"f": {},
+"name": "Marktgasse 43"
+},
+"LU-A-00081": {
+"art": "adresse",
+"f": {},
+"name": "Landstraße 5"
+},
+"LU-A-00082": {
+"art": "adresse",
+"f": {},
+"name": "Landstraße 3"
+},
+"LU-A-00083": {
+"art": "adresse",
+"f": {},
+"name": "Bahnhofsgasse 1"
+},
+"LU-A-00084": {
+"art": "adresse",
+"f": {},
+"name": "Westwall 59"
+},
+"LU-A-00085": {
+"art": "adresse",
+"f": {},
+"name": "Landstraße 36"
+},
+"LU-A-00086": {
+"art": "adresse",
+"f": {},
+"name": "Gerberstraße 48"
+},
+"LU-A-00087": {
+"art": "adresse",
+"f": {},
+"name": "Herrenstraße 6"
+},
+"LU-A-00088": {
+"art": "adresse",
+"f": {},
+"name": "Rosenstraße 41"
+},
+"LU-A-00089": {
+"art": "adresse",
+"f": {},
+"name": "Landstraße 34"
+},
+"LU-A-00090": {
+"art": "adresse",
+"f": {},
+"name": "Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)"
+},
+"LU-A-00091": {
+"art": "adresse",
+"f": {},
+"name": "Promenade 61"
+},
+"LU-A-00092": {
+"art": "adresse",
+"f": {},
+"name": "Bahnhofsgasse 1, Promenade 4 und 36"
 },
 "LU-F-00001": {
 "art": "fest",
@@ -15161,6 +15226,42 @@
 },
 "name": "Zeughausgasse"
 },
+"LU-S-00088": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Domhalbinsel"
+]
+},
+"name": "Grüner Weg"
+},
+"LU-S-00089": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sülzviertel"
+]
+},
+"name": "Pfannengasse"
+},
+"LU-S-00090": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sandviertel"
+]
+},
+"name": "Sandgasse"
+},
+"LU-S-00091": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Sülzviertel"
+]
+},
+"name": "Siedergasse"
+},
 "LU-T-00001": {
 "art": "termin",
 "f": {
@@ -16733,10 +16834,14 @@
 "N-04": {
 "art": "bauwerk",
 "f": {
+"adresse": "Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)",
 "baujahre": "Anlage: mittelalterlich, seit 1937 beim Kreis",
 "baustil": "Stil: geistlicher Wirtschaftshof",
 "gf_bis": "1663",
 "gf_von": "1650",
+"hat_adresse": [
+"Domhof 1 (Dompropstei), 2 (Domsingschule), 3 (Bistumsverwaltung)"
+],
 "liegt_in": [
 "Domhalbinsel"
 ],
@@ -17197,10 +17302,14 @@
 "N-28": {
 "art": "bauwerk",
 "f": {
+"adresse": "Landstraße 5",
 "baujahre": "Baujahr: 2016",
 "baustil": "Stil: moderne Sportarena",
 "gf_bis": "2387",
 "gf_von": "2359",
+"hat_adresse": [
+"Landstraße 5"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17214,9 +17323,14 @@
 "N-29": {
 "art": "bauwerk",
 "f": {
+"adresse": "Landstraße 3",
 "baujahre": "Standort: an der Landstraße, neben der Arena",
+"baustil": "Adresse: Landstraße 3",
 "gf_bis": "2398",
 "gf_von": "2388",
+"hat_adresse": [
+"Landstraße 3"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17249,10 +17363,15 @@
 "N-31": {
 "art": "bauwerk",
 "f": {
+"adresse": "Bahnhofsgasse 1, Promenade 4 und 36",
 "baujahre": "Standort: am Bahnhofsvorplatz und an der Kurparkkante",
+"baustil": "Adresse: Bahnhofsgasse 1, Promenade 4 und 36",
 "geschosse": "5",
 "gf_bis": "2427",
 "gf_von": "2413",
+"hat_adresse": [
+"Bahnhofsgasse 1, Promenade 4 und 36"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17332,10 +17451,14 @@
 "N-35": {
 "art": "bauwerk",
 "f": {
+"adresse": "Westwall 59",
 "baujahre": "Baujahr: Barockraster, Umbau zum Pflegeheim",
 "baustil": "Stil: Backstein-Giebelhaus",
 "gf_bis": "2467",
 "gf_von": "2460",
+"hat_adresse": [
+"Westwall 59"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17350,10 +17473,14 @@
 "N-36": {
 "art": "bauwerk",
 "f": {
+"adresse": "Promenade 61",
 "baujahre": "Baujahr: Gründerzeit als Kurpension, Umbau zum Pflegeheim",
 "baustil": "Stil: Historismus",
 "gf_bis": "2475",
 "gf_von": "2468",
+"hat_adresse": [
+"Promenade 61"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17411,10 +17538,14 @@
 "N-39": {
 "art": "bauwerk",
 "f": {
+"adresse": "Landstraße 36",
 "baujahre": "Baujahr: um 1900, ehemalige Bootswerft-Werkstatt",
 "baustil": "Stil: Backstein mit Sheddach",
 "gf_bis": "2517",
 "gf_von": "2509",
+"hat_adresse": [
+"Landstraße 36"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17429,10 +17560,14 @@
 "N-40": {
 "art": "bauwerk",
 "f": {
+"adresse": "Gerberstraße 48",
 "baujahre": "Baujahr: Werkstatthalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein mit Sheddach",
 "gf_bis": "2534",
 "gf_von": "2518",
+"hat_adresse": [
+"Gerberstraße 48"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17447,11 +17582,15 @@
 "N-41": {
 "art": "bauwerk",
 "f": {
+"adresse": "Herrenstraße 6",
 "baujahre": "Baujahr: um 1900",
 "baustil": "Stil: Backstein mit Klinkerzier, Flachdach",
 "dach": "Flachdach",
 "gf_bis": "2543",
 "gf_von": "2535",
+"hat_adresse": [
+"Herrenstraße 6"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17487,10 +17626,14 @@
 "N-43": {
 "art": "bauwerk",
 "f": {
+"adresse": "Rosenstraße 41",
 "baujahre": "Baujahr: um 1900 als Giebelhaus",
 "baustil": "Stil: Backstein-Giebelhaus mit farbig abgesetztem Ziergiebel",
 "gf_bis": "2561",
 "gf_von": "2553",
+"hat_adresse": [
+"Rosenstraße 41"
+],
 "liegt_in": [
 "Nesborg"
 ],
@@ -17505,10 +17648,14 @@
 "N-44": {
 "art": "bauwerk",
 "f": {
+"adresse": "Landstraße 34",
 "baujahre": "Baujahr: ehemalige Bootswerft-Werkhalle, frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein mit Sheddach",
 "gf_bis": "2570",
 "gf_von": "2562",
+"hat_adresse": [
+"Landstraße 34"
+],
 "liegt_in": [
 "Nesborg"
 ],
