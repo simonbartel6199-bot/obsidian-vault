@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Privates Netz Firbrook
 
-**Kennzeichnung:** *(Entwurf)* für Unbestätigtes, *(offen)* für Ungeklärtes.
+**Kennzeichnung:** für Unbestätigtes, *(offen)* für Ungeklärtes.
 
 *Die einzelnen Figuren: [[Vollprofile II|Vollprofile]] · alle weiteren Verbindungen: [[Privates_Netz_Firbrook_Umfeld II|Privates Netz Firbrook · Umfeld]]*
 
@@ -17,12 +17,12 @@ dokumentart: kanon
 
 | Person | Rolle in der Gruppe | Kernmerkmale |
 |---|---|---|
-| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | das Bindeglied: hat als Einziger zu allen fünf eine Verbindung *(Entwurf)* | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
-| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | die Vertraute: merkt, was Simon überspielt, und macht einen Witz daraus *(Entwurf)* | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
-| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | die Beobachterin: weiß mehr, als sie sagt *(Entwurf)* | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
-| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | der Ernsthafte: nimmt jeden beim Wort *(Entwurf)* | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
-| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | die Herausforderin: verteilt Strafen und wartet auf den Einspruch *(Entwurf)* | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
-| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | die Offene: kennt im Lager 9 fast jeden, nur diese beiden nicht *(Entwurf)* | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
+| [[Vollprofil_Simon_Bartel II\|Simon Bartel]] (27) | das Bindeglied: hat als Einziger zu allen fünf eine Verbindung | Schornsteinfeger in Kirchacker, Feuerwehr, Renningenieur; Sarkasmus und Wortwitz; Schlagzeug, Husky Gojira |
+| [[Vollprofil_Josefine_Moulin II\|Josefine Moulin]] (25) | die Vertraute: merkt, was Simon überspielt, und macht einen Witz daraus | Rösterin im Café am Platz, Bar im Lager 9; Blümchen, Schleifen und tiefschwarzer Humor; Camping |
+| [[Vollprofil_Seraphina_Hudson II\|Seraphina Hudson]] (30) | die Beobachterin: weiß mehr, als sie sagt | Notärztin am Klinikum, dazu im Medical Car am Glenhaven Ring; Witze mit unbewegter Miene und Wetten um Kaffee; Metalriffs mit Kopfhörern, Rennrad |
+| [[Vollprofil_Levi_Keogh II\|Levi Keogh]] (26) | der Ernsthafte: nimmt jeden beim Wort | Müllwerker, mittags am Friedhof; gibt jedem Zeit und verdreht jedes Sprichwort; Deathcore und Gitarre; unter Druck verliert er den Faden |
+| [[Vollprofil_Fiora_Lozano II\|Fiora Lozano]] (25) | die Herausforderin: verteilt Strafen und wartet auf den Einspruch | Rennfahrerin in der Corvette #87 und im Ford #48; frech, solange alles gut ist, und höflich, wenn es ernst wird; verteilt Zeitstrafen; Shelby, Dessous und zwei Katzen |
+| [[Vollprofil_Élianne_Beauchamp II\|Élianne Beauchamp]] (25) | die Offene: kennt im Lager 9 fast jeden, nur diese beiden nicht | Goldschmiedin in der Zunftgasse, singt in der Laterne; Bandshirts und Petticoats; redet über alles, nur nicht über ihren Kontostand; unter Druck fahrig und auf der Suche nach dem Klo |
 
 ## 2 · Notation
 
@@ -31,7 +31,7 @@ dokumentart: kanon
 | **A ↔ B** | beidseitig etwa gleich stark |
 | **A → B** | einseitig gerichtet |
 
-## 3 · Was die Gruppe zusammenhält *(Entwurf)*
+## 3 · Was die Gruppe zusammenhält
 
 Die sechs haben losen Kontakt und laufen sich oft über den Weg. Simon ist mit jedem der fünf anderen verbunden: mit Josefine seit der Realschule, mit Levi und Élianne durch das Lager 9, mit Seraphina durch die weiße Kirche und den Ring, mit Fiora durch die Boxenmauer. Über ihn kam auch der Gruß zwischen Josefine und Levi zustande.
 
@@ -45,7 +45,7 @@ Die sechs haben losen Kontakt und laufen sich oft über den Weg. Simon ist mit j
 
 An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei von ihnen wissen voneinander. Ohne Simon bliebe davon nur ein Paar übrig: Seraphina und Fiora träfen sich weiter in der Säumerstube.
 
-## 4 · Die Paare *(Entwurf)*
+## 4 · Die Paare
 
 ### Tragend
 
@@ -95,7 +95,7 @@ An einem Freitag können fünf der sechs in derselben Halle stehen, und nur drei
 - Josefine und Seraphina, Josefine und Fiora, Seraphina und Levi, Levi und Fiora kennen sich noch nicht.
 - Josefine und Élianne, Seraphina und Élianne, Fiora und Élianne: *(offen)*
 
-## 5 · Konstellationen *(Entwurf)*
+## 5 · Konstellationen
 
 ### Lager 9: Simon, Josefine und Levi
 
@@ -113,7 +113,7 @@ Den Anfang machte Élianne, wie überall. Simon ließ es bei der Geste. Levi hä
 
 Fehlt einer der beiden, sind es keine Zwillinge mehr, und Élianne hat keinen Anlass, das Glas zu heben. Fehlt Élianne, bemerkt außer Simon und Levi niemand, dass sie schon wieder das Gleiche tragen.
 
-## 6 · Spitznamen und Anreden *(Entwurf)*
+## 6 · Spitznamen und Anreden
 
 | Person | Wie sie genannt wird | Von wem | Wer nicht |
 |---|---|---|---|
@@ -187,6 +187,6 @@ Alle weiteren Verbindungen führt das [[Privates_Netz_Firbrook_Umfeld II|Private
 
 **Simon und Josefine** schicken sich Sticker und Memes, eines schwärzer als das andere, und zeigen den Verlauf keinem Dritten. Ein Meme mit Uhrzeit genügt als Verabredung.
 
-**Simon und Levi** machen ihre Abende im Anbau kurzfristig aus: Einer schreibt, der andere kommt. Simon antwortet sofort, meistens mit einem Sticker. Levi schickt Sprachnachrichten, die kürzeste dauert vier Minuten, und das Wichtige kommt am Ende. *(Entwurf)*
+**Simon und Levi** machen ihre Abende im Anbau kurzfristig aus: Einer schreibt, der andere kommt. Simon antwortet sofort, meistens mit einem Sticker. Levi schickt Sprachnachrichten, die kürzeste dauert vier Minuten, und das Wichtige kommt am Ende.
 
-**Seraphina und Fiora** reden nur, wenn sie sich in der Säumerstube treffen, **Simon und Seraphina** in der Gemeinde und am Ring, **Simon und Fiora** über die Boxenmauer. *(Entwurf)*
+**Seraphina und Fiora** reden nur, wenn sie sich in der Säumerstube treffen, **Simon und Seraphina** in der Gemeinde und am Ring, **Simon und Fiora** über die Boxenmauer.
