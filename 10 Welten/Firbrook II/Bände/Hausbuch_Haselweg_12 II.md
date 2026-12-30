@@ -9,9 +9,9 @@ dokumentart: kanon
 
 **Kennzeichnung:** *(Entwurf)* bis zur Bestätigung, *(offen)* für Ungeklärtes.
 
-**Pläne:** `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg` (Lageplan), `Haselweg_12_Grundrisse.svg` (Grundrisse unmöbliert) und `Haselweg_12_Grundrisse_moebliert.svg` (möbliert), erzeugt von den Skripten daneben.
+**Pläne:** `Plaene/Haselweg_12/Haselweg_12_Lageplan.svg` (Lageplan), `Haselweg_12_Grundrisse.svg` (Grundrisse unmöbliert) und `Haselweg_12_Grundrisse_moebliert.svg` (möbliert) und `Haselweg_12_Garten.svg` (Hof und Garten), erzeugt von den Skripten daneben.
 
-**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss · 4 Räume.
+**Gliederung:** Steckbrief · 1 Grundstück · 2 Architektur · 3 Grundriss · 4 Räume · 5 Hof und Garten.
 
 ---
 
@@ -131,8 +131,6 @@ Eine zweite Treppe über der ersten führt ins Dachgeschoss. Sie endet im **Spei
 
 ## 4 · Räume im Detail
 
-*(Entwurf)*
-
 **Für alle Räume:** Die Mauern sind gut einen halben Meter dick, und deshalb hat jedes Fenster eine tiefe Bank, auf der etwas steht oder jemand sitzt. Auf den Böden liegen breite, alte Dielen, nur in der Diele, der Küche und der Kammer sind es große Platten aus hellem Kalkstein und im Bad kleine weiße Fliesen. Unter den Decken im Erdgeschoss laufen dunkle Eichenbalken von einer Hausseite zur anderen. Geheizt wird mit Fernwärme, und wenn es gemütlich werden soll, mit dem Ofen. Die Zimmertüren sind schwer, aus altem Holz und offen.
 
 ### Erdgeschoss
@@ -184,3 +182,31 @@ Rechts neben der Tür steht der **Spiegelschrank**, zwei Meter hoch und auf ganz
 **Scheunenwohnung, 18,9 m².** Die Luke nach Westen, die Tür im Norden zur Außentreppe. Gleich rechts liegen im niedrigen Regal die **Stoffe**, nach Farben gefaltet. Daneben steht vor der Luke **Bernadettes Nähmaschine** auf ihrem Tisch, schwarz mit goldenen Ranken, das Fußpedal blank getreten. In der Ecke dahinter steht noch die schmale **Liege**, auf der Josefine als Kind geschlafen hat, heute mit geblümter Decke. Links unter der Schräge lagern im Regal **Zelt, Schlafsäcke und Campingkocher**, jede Tasche beschriftet. In der Mitte steht der alte Esstisch, auf dem sie Stoffe zuschneidet.
 
 Am Türrahmen sind Bleistiftstriche mit Jahreszahlen, von 2002 an. Der letzte ist von 2017 und steht bei 1,60 m, und Josefine sagt, da habe jemand aufgehört zu messen. Hierher kommt sie zum Nähen, zum Zuhören bei wahren Kriminalfällen und um allein zu sein. An der roten Tür klopft Joëlle. Sie wartet sogar die Antwort ab, manchmal. **Advent:** Ein einzelner **Stern aus gefaltetem Papier** in der Luke, der abends über den ganzen Hof leuchtet.
+
+---
+
+## 5 · Hof und Garten
+
+**Der Hof.** Der Hof ist im Sommer das größte Zimmer des Hauses. Gleich neben der Küchentür steht auf dem Kalksteinpflaster der lange **Holztisch**, 2,60 m, den Hervé aus alten Scheunentoren gebaut hat. Um ihn herum stehen acht **Stühle**, bunt zusammengewürfelt und in acht Farben gestrichen. Josefine hat die Farben ausgesucht, Joëlle hat gestrichen, und an einem Stuhl klebt seitdem der Abdruck einer sehr zufriedenen Pobacke. Darüber hängen das ganze Jahr **Lichterketten**, gespannt vom Haus bis hinüber zur Scheune, hoch genug für jedes Schaf. Auf der anderen Seite des Hofs steht der Campervan, dazwischen bleibt der Weg für den Opel Rocks frei.
+
+**Bernadettes Garten.** Die beiden Beete, je 3 × 9 m, sind voller **Rosen** in Rosa, Creme und dunklem Rot, dazwischen Rittersporn, Frauenmantel und Katzenminze. Josefine pflegt sie genau so weiter, wie ihre Großmutter es getan hat, nach einem Heft mit Fettflecken, in dem zu jeder Rose Pflanzjahr und Charakter stehen. Bei einer steht nur „undankbar“. Sie blüht am schönsten. Zwischen den Beeten führt ein schmaler Weg auf eine **Bank** zu, auf der man rechts und links nur Rosen sieht und vom Haus nur hört, was Joëlle gerade erzählt.
+
+**An der Sauna.** Vor der Tür des Saunafasses liegt ein Platz aus Kalksteinplatten, 4 × 4 m. Dort stehen eine **Außendusche** an einem Holzpfosten, ein runder **Zuber** mit kaltem Wasser und zwei **Liegen**, nebeneinander und ohne jeden Sichtschutz. Den hält Joëlle für eine Erfindung von Leuten, die etwas zu verbergen haben.
+
+Im Hallenbad geht Josefine nie in die Sauna. Hier schon, an manchen Abenden, wenn beide frei haben, und es ist der eine Ort, an dem Mutter und Tochter bewusst gleichzeitig nackt sind. Überall sonst ist Joëlles Nacktheit etwas, das Josefine passiert. Hier ist es eine Verabredung. Josefine legt ihr Kleid gefaltet auf eine der Liegen, Joëlle hat ohnehin nichts abzulegen. Drinnen macht Joëlle den Aufguss mit Lavendel, danach sitzen sie eine Weile nur da und schwitzen, und meistens ist es Josefine, die als Erste redet. Was in der Sauna gesagt wird, kommt am nächsten Tag nicht in der Küche vor. Joëlle hält sich daran, und das ist vermutlich das größte Geschenk, das sie zu vergeben hat. Im Winter steigen sie dampfend in den Zuber, Joëlle mit einem Seufzer, Josefine mit einem Wort, das nicht zu ihren Schleifen passt.
+
+**Unter den Obstbäumen.** Zwischen dem **Apfelbaum** und dem **Birnbaum** hängt eine **Hängematte** aus rosa gestreiftem Stoff, gut fünf Meter von Stamm zu Stamm. Das ist Josefines Leseplatz von Mai bis September. Im August fällt gelegentlich ein Apfel auf die spannendste Seite. Ein Stück weiter, mit genügend Abstand zu Bäumen und Scheune, liegt die **Feuerstelle**, ein Kreis aus Feldsteinen mit fünf **Baumstämmen** zum Sitzen. Dort gibt es Stockbrot, Wein und Geschichten. Die harmlosen kommen zuerst. Aus der **Zwetschge** neben den Hühnern wird im September Kuchen, und was übrig bleibt, setzt Joëlle in Schnaps an.
+
+**Die Hühner.** Fünf Hennen, benannt nach Heldinnen aus Josefines Romanen: **Arabella, Cosima, Henriette, Rosalinde und Viktoria**. Rosalinde ist die Schönste und legt am wenigsten. Henriette brennt regelmäßig durch und wird jedes Mal im Haselweg wieder aufgelesen, wie in Band drei. Einen Hahn haben sie nicht, und Josefine findet, der käme ohnehin erst auf der vorletzten Seite.
+
+**Die Weide.** Hinter der Mauer stehen von Frühjahr bis Herbst die Schafe von Seumas Urquhart. Eines davon kennt den Weg zum Küchentisch und lässt sich am Gatter mit Brotrinde bestechen. Im Winter gehört die Weide dem Schnee und den Spuren der Füchse.
+
+**Vorgarten.** Wiese, in der Mitte der Weg zur Haustür und auf beiden Seiten davon ein Streifen **Lavendel**. Joëlle schneidet ihn im Juli und nimmt ihn mit in die Sauna.
+
+**Wer sich kümmert.** Josefine um die Rosen, die Bank und alles, was blüht. Joëlle um die Hühner, die Sauna, den Lavendel und das Brennholz, das an der Südseite der Scheune gestapelt ist. Den Rasen mäht, wer zuerst nicht mehr hindurchsieht. Joëlle trägt dabei feste Schuhe, darauf hat Josefine bestanden.
+
+**Über das Jahr.** Im März wird die Küchentür aufgemacht, und die Rosen werden geschnitten. Im Mai fährt der Campervan mit beiden davon, dann füttert die Nachbarin aus Nummer 14 die Hühner und zieht ihre Vorhänge auf. Im Juni blüht Bernadettes Garten, und auf dem Weg dazwischen macht Josefine vierzig Bilder und behält eines. Im Sommer wird jeden Abend draußen gegessen. Im Herbst kommen Äpfel, Birnen und Zwetschgen in die Küche, und die Schafe gehen über den Hof nach Hause. Im Winter führt ein einziger freigeschaufelter Weg durch den Schnee, von der Küchentür zur Sauna.
+
+**Advent.** Zur Straße hin schmückt Josefine: An der roten Haustür hängt ein **Kranz mit Rosenblüten aus cremefarbenem Stoff** und goldenem Band, im Erker leuchten die Papiersterne, und den Weg säumen **Laternen** zwischen dem Lavendel. Um die kahle Rose auf dem Vordach windet sich eine warmweiße Lichterkette. Hinten im Hof hört die Abstimmung auf. Zwischen den Lichterketten baumeln dort **rote und goldene Kugeln**, auf dem Saunafass liegt ein beleuchtetes **Rentier** auf dem Bauch, und der Hühnerstall hat seine eigene kleine Lichterkette, die pünktlich um acht ausgeht, damit die Damen schlafen können. Am Heckfenster des Campervans hängt ein Kranz mit rosa Schleife. An den Abenden brennt die Feuerstelle, und auf dem langen Tisch steht ein Topf mit Glühwein. Wer durch den Haselweg kommt und dem Geruch nachgeht, sitzt zehn Minuten später mit einem Becher auf einem der acht Stühle.
+
+**Gartenzeichnung:** `Plaene/Haselweg_12/Haselweg_12_Garten.svg`, erzeugt von `Haselweg_12_Lageplan.py`.
