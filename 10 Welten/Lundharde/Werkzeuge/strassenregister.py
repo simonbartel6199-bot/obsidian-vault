@@ -9,7 +9,7 @@
   pruefen            doppelte Adressen, Lücken, falsche Straßenseite, Überschneidungen auf der Karte
   schreiben          Strassenregister_Lundharde.md neu erzeugen
 """
-import heapq, json, math, os, re, sys
+import glob, heapq, json, math, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(os.path.join(H, "Strassenregister.json"), encoding="utf-8")); HS = json.load(open(os.path.join(H, "Haltestellen.json"), encoding="utf-8"))
 HN, ST = R["hausnummern"], R["strassen"]
@@ -85,7 +85,7 @@ def pruefen():
         return False
     alle = 0
     for ort in ORTE:
-        svg = open(os.path.join(H, "..", "Plaene", f'Gesamtkarte_{KARTE.get(ort, ort).replace("ö", "oe")}.svg'), encoding="utf-8").read()
+        svg = "\n".join(open(f_, encoding="utf-8").read() for f_ in sorted(glob.glob(os.path.join(glob.escape(os.path.join(H, "..", "Plaene")), f'Gesamtkarte_{KARTE.get(ort, ort).replace("ö", "oe")}.svg'))))   # Höfe: ein Blatt je Hof
         hs = [(k, pol(d)) for k, d in re.findall(r'<!-- ([^>]*?(?:haus|Haus|Gebäude|Nebengebäude|K-07 Schifferkirche)[^>]*?) --><path d="([^"]+)"', svg) if d.count("M") == 1 and "Z" in d]; alle += len(hs)
         G = {}
         for i, (k, p) in enumerate(hs): c = (sum(x for x, _ in p)/len(p), sum(y for _, y in p)/len(p)); G.setdefault((int(c[0]//40), int(c[1]//40)), []).append(i)
@@ -103,7 +103,7 @@ def pruefen():
                 if s: f.append(f"auf der Straße {s}: {k}"); break
     print(len(HN), "Nummern,", len(ST), "Straßen,", alle, "Gebäude geprüft,", len(f), "Befunde"); print("\n".join(f[:400]))
 ORTE = list(dict.fromkeys(v["ort"] for v in ST.values()))
-KARTE = {"Bakendorp": "Bakenoog", "Schloßwerder": "Schlosswerder", "Campingplatz an der Küste": "Camping_Kueste", "Campingplatz am See": "Camping_See"}  # Ort und Kartenblatt heißen nicht immer gleich
+KARTE = {"Bakendorp": "Bakenoog", "Schloßwerder": "Schlosswerder", "Campingplatz an der Küste": "Camping_Kueste", "Campingplatz am See": "Camping_See", "Höfe": "Hof_*"}  # Ort und Kartenblatt heißen nicht immer gleich
 ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße mit 1 und 2, der Südast zählt von dort weiter. Die Lange Straße zählt ab der 9. Gasse nach Westen, dann von dort nach Osten weiter.",
             "Reetum": "Gezählt wird vom Markt weg. Wo eine Straße am Markt vorbeiführt, beginnt sie dort und zählt erst in die eine, dann in die andere Richtung. Am Markt zählt rund um den Platz.",
             "Nesborg": "Gezählt wird vom Markt weg, im Sandviertel und Sülzviertel ab dem Ortskern des Viertels. Die Marktgasse zählt rechts um den Markt herum, der Stintmarkt rechtsherum ab der Lundburgbrücke.",
@@ -116,16 +116,19 @@ ZAEHLUNG = {"Langby": "An den Gassen beginnt der Nordast an der Langen Straße m
             "Schloßwerder": "Die Insel selbst ist die Adresse; 1 ist das Schloss, danach folgen die Bauten im Garten.",
             "Fischerwerder": "Keine Straße; die Häuser zählen rechtsherum vom Fähranleger aus, 17 ist das Gemeinschaftshaus in der Mitte.",
             "Campingplatz an der Küste": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–90), dann die Touristikplätze (91–244).",
-            "Campingplatz am See": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–45), dann die Touristikplätze (46–149). Eingang und Wohnhaus stehen am Landzungenweg."}
+            "Campingplatz am See": "Die Stellplätze zählen vom Eingang aus, erst die Dauerstandplätze (1–45), dann die Touristikplätze (46–149). Eingang und Wohnhaus stehen am Landzungenweg.",
+            "Höfe": "Der Hofname ist die Adresse. Das Wohnhaus trägt die 1, weitere Nummern haben nur Gebäude, in denen jemand wohnt oder übernachtet. Lage und Zufahrt je Hof auf dem Blatt `Gesamtkarte_Hof_<Name>.svg`."}
+IN = lambda ort: "der Höfe" if ort == "Höfe" else f"in {ort}"
 def schreiben():
     o = ["---", "dokumentart: arbeit", "---", "# Straßenregister der Lundharde", "", f"Stand {R['stand']}, erzeugt aus der Gesamtkarte (`strassenregister.py schreiben`), nicht von Hand ändern. Maßgeblich ist die Karte.", "",
          "**Zählung:** rechts gerade, links ungerade, vom Ortskern nach außen."]
     for ort in ORTE:
-        o += ["", f"## {ort}", ""]+([ZAEHLUNG[ort], ""] if ort in ZAEHLUNG else [])+[f"### Straßen in {ort}", "", "| Straße | Art | Länge | Nummern | Häuser |", "|---|---|---|---|---|"]
+        o += ["", f"## {ort}", ""]+([ZAEHLUNG[ort], ""] if ort in ZAEHLUNG else [])+[f"### Straßen {IN(ort)}", "", "| Straße | Art | Länge | Nummern | Häuser |", "|---|---|---|---|---|"]
         for s, v in ST.items():
             if v["ort"] != ort: continue
             n = [int(n) for _, _, n, k in HN if k == s]; o.append(f"| {s} | {v['art']} | {sum(map(lg, v['verlauf'])):.0f} m | {f'{min(n)}–{max(n)}' if n else '–'} | {len(n)} |")
-        o += ["", f"### Öffentliche Gebäude, Läden, Betriebe in {ort}", "", "| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |", "|---|---|---|---|"]+[f"| {e['name']} | {e['nummer'] or '–'} | {e['adresse']} | {e['x']} / {e['y']} |" for e in R["oeffentlich"] if e.get("ort", "Langby") == ort]
+        o += ["", f"### Öffentliche Gebäude, Läden, Betriebe {IN(ort)}", "", "| Gebäude | Nr. im Gebäudeführer | Adresse | Lage (m) |", "|---|---|---|---|"]+[f"| {e['name']} | {e['nummer'] or '–'} | {e['adresse']} | {e['x']} / {e['y']} |" for e in R["oeffentlich"] if e.get("ort", "Langby") == ort]
+        if ort == "Höfe": continue
         o += ["", f"### Haltestellen in {ort}", "", "| Haltestelle | Lage | Linien | Umstieg |", "|---|---|---|---|"]+[f"| {h['name']} | {h['lage']} | {', '.join(h['linien'])} | {', '.join(h['umstieg']) or '–'} |" for h in HS["haltestellen"] if h["ort"] == ort]
         for n, l in HS["linienwege"].items():
             if ort in n: o += ["", f"**{n}:** "+" – ".join(l)]

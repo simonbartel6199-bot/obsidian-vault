@@ -3,7 +3,7 @@ dokumentart: kanon
 ---
 # Höfebuch der Lundharde
 
-Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**. Kartiert auf der Landschaftskarte, hier ausgearbeitet.
+Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**. Kartiert auf der Landschaftskarte, hier ausgearbeitet. Jeder Hof hat ein eigenes Blatt der Gesamtkarte im Maßstab 1 : 1. Der Hofname ist die Adresse, das Wohnhaus trägt die 1; alle Nummern stehen im [[Strassenregister_Lundharde|Straßenregister]].
 
 > **Vorgehen:** Wir arbeiten **Region für Region** und darin **Hof für Hof**, von Norden nach Süden. Zuerst wird die **Lage** betrachtet — Boden, Nachbarschaft,
 > Anbindung —, daraus ergibt sich die **Betriebsart**. So entstehen keine fünf Weizenhöfe nebeneinander.
@@ -29,6 +29,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 12 · Nordermarsch
 
+Adresse: **Nordermarsch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Nordermarsch.svg|Gesamtkarte, Hof Nordermarsch]]
+
 **Lage.** Äußerster Nordosten, dreizehn Kilometer bis Osterlund — der abgelegenste Hof des Kreises. Vierhundert Meter nördlich die **Küste**, davor breite **Marschwiesen** mit Entwässerungsgräben. Ein Weidezuweg führt vom Hof aus in die Marsch hinein und endet dort. Im Süden beginnt die **Geest** mit Ackerschlägen. Der Hof steht auf dem letzten trockenen Streifen, mit dem Rücken zur Marsch.
 
 **Der Hof.** Vierseithof aus Backstein, Wohnhaus nach Süden zur Geest, Ställe nach Norden zur Marsch. Gepflasterter Innenhof mit einer Linde. Wohnhaus von 1847, große Stallung von 1962.
@@ -44,6 +46,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 ---
 ### Hof 3 · Grenzkamp
 
+Adresse: **Grenzkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Grenzkamp.svg|Gesamtkarte, Hof Grenzkamp]]
+
 **Lage.** Unmittelbar an der **Kreisgrenze**, mit Flächen auf beiden Seiten — **40 der 180 Hektar sind jenseits der Grenze gepachtet**, was für den Betrieb zwei Kreisverwaltungen bedeutet. Offene Geest mit mehreren großen Ackerschlägen, im Süden die ersten Kuppen des **Berglands**. Ein dichtes Wegenetz kreuzt sich am Hof. Nachbarn nah: Hof 11 in 3,8 km, Hof 12 in 4,5 km.
 
 **Der Hof.** Winkelhof — Wohnhaus und Wirtschaftsgebäude im rechten Winkel, davor eine offene Maschinenfläche. Zwei große Hallen aus den Neunzigern, Wohnhaus von 1901 mit Backsteinfassade. **Keine Ställe**: Hier steht kein Vieh.
@@ -57,6 +61,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 ---
 
 ### Hof 11 · Höhenkate
+
+Adresse: **Höhenkate 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Hoehenkate.svg|Gesamtkarte, Hof Höhenkate]]
 
 **Lage.** 3,8 km westlich von Grenzkamp, aber ganz anderes Gelände. Im Süden beginnt unmittelbar das **Bergland**, die Hänge steigen direkt hinter dem Hof an. Im Norden nur ein schmaler Geeststreifen mit **zwei Ackerschlägen** im Umkreis von zwei Kilometern. Die Kreisgrenze läuft dicht südlich vorbei, mehrere Wege treffen sich am Hof.
 
@@ -72,6 +78,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 5 · Bargenhof
 
+Adresse: **Bargenhof 1** Wohnhaus, **2** Unterkunft der Erntehelfer · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Bargenhof.svg|Gesamtkarte, Hof Bargenhof]]
+
 **Lage.** Unmittelbar **nördlich der A 34**, keine hundert Meter von der Fahrbahn. Im Norden steigt ein **Berg** an, an dessen Südfuß der Hof steht. Rundum Ackerschläge, östlich ein Moor- und Heidefleck. **Zwölf Kilometer nach Nesborg** über die Autobahn — der am besten angebundene Hof des Kreises.
 
 **Der Hof.** Langes Wohnhaus quer zum Hang, davor drei Hallen: eine gemauerte von 1968, zwei Leichtbauhallen von 2004 und 2019. Dazu ein **Kühlhaus**, das größte Gebäude auf dem Platz. Der Hofplatz ist asphaltiert, weil hier täglich Lastwagen wenden.
@@ -83,6 +91,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 **Was den Hof ausmacht.** Die Autobahn ist die Geschäftsgrundlage. Kohl hält, Salat nicht — dass Thomsen Salat anbauen kann, liegt allein an der Auffahrt zwei Kilometer entfernt. Der Lärm stört ihn nicht; er sagt, er höre ihn nicht mehr.
 
 ### Hof 9 · Heidhof
+
+Adresse: **Heidhof 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Heidhof.svg|Gesamtkarte, Hof Heidhof]]
 
 **Lage.** Südlich der **A 34**, in einer Senke zwischen Kuppen im Norden, Osten und Süden. Westlich eine große **Heidefläche**, die bis an den Hof heranreicht. Nur **zwei Ackerschläge** im Umkreis von zwei Kilometern. Sieben Kilometer nach Osterlund, Nachbarhöfe in 3,3 und 4,3 km.
 
@@ -98,6 +108,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ---
 ### Hof 20 · Sietwisch
+
+Adresse: **Sietwisch 1** Wohnhaus, **2** Altenteil · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Sietwisch.svg|Gesamtkarte, Hof Sietwisch]]
 
 „Siet" ist plattdeutsch für niedrig, „Wisch" für Wiese — der Hof an der niedrigen Wiese.
 
@@ -116,6 +128,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 15 · Ostkoppel
 
+Adresse: **Ostkoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Ostkoppel.svg|Gesamtkarte, Hof Ostkoppel]]
+
 **Lage.** Äußerster **Ostrand des Kreises**, unmittelbar an der Kreisgrenze — und **hier endet die A 34**. Direkt im Norden die Autobahn, dahinter ein Bergrücken bis an die Fahrbahn. Im Süden ein Streifen Grünland, dahinter offenes Land. **Nur zwei Ackerschläge**, ein einzelner Weg von der Autobahn herunter. Elf Kilometer nach Osterlund, Nachbarn in 4,3 und 5,8 km.
 
 **Der Hof.** Vom alten Hof steht nur noch das Wohnhaus von 1954. Alles andere ist neu: **drei Maststallungen** von 1996, 2007 und 2014, lange flache Bauten mit Zwangslüftung, dazu zwei Futtersilos, eine Verladerampe und ein Güllebehälter mit Schleppschlauchtechnik. Der Hofplatz ist betoniert und breit genug für Sattelzüge.
@@ -128,6 +142,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 18 · Aukoppel
 
+Adresse: **Aukoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Aukoppel.svg|Gesamtkarte, Hof Aukoppel]]
+
 **Lage.** In der **Marsch an der Osterau**, der Fluss keine dreihundert Meter nördlich. Marschwiesen in alle Richtungen mit dicht gezogenen Entwässerungsgräben — nasses Grünland, so weit man sieht. **Nur ein einziger Ackerschlag** im Umkreis von zwei Kilometern, weniger als bei jedem anderen Hof. Im Süden steigt die Geest an. Acht Kilometer nach Osterlund, Nachbarn in je 3,7 km.
 
 **Der Hof.** Niedriges Wohnhaus von 1889 auf einer **aufgeschütteten Warft**, weil die Au bei Hochwasser über die Wiesen tritt. Daneben zwei offene Ställe mit Stroheinstreu für die Nacht, ein Schlachtraum mit Kühlzelle, eine Scheune für Futter und Gerät. Alles ebenerdig, alles flach — hier darf nichts Wind fangen.
@@ -139,6 +155,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 **Was den Hof ausmacht.** Der Betrieb arbeitet ein halbes Jahr und ruht das andere. Von Januar bis März ist der Hof still, die Wiesen leer, und Ricklefs repariert, was im Herbst kaputtgegangen ist. Er sagt, das sei der Grund, warum er noch da ist — die Rinder hätten ihn nie schlafen lassen.
 
 ### Hof 19 · Rohrkamp
+
+Adresse: **Rohrkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Rohrkamp.svg|Gesamtkarte, Hof Rohrkamp]]
 
 **Lage.** Zwischen **Marsch und Bergland**, unmittelbar an der **Kreisgrenze** im Südosten — 11,5 km bis Osterlund, der zweitabgelegenste Hof. Im Norden der Marschstreifen der Osterau mit seinem **Röhricht**, im Süden und Südwesten die Hügel direkt hinter dem Hof. Zwei Ackerschläge im Osten, sonst offene Geest.
 
@@ -154,6 +172,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 6 · Bekhof
 
+Adresse: **Bekhof 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Bekhof.svg|Gesamtkarte, Hof Bekhof]]
+
 **Lage.** Am Ostufer der **Erlenbek**, die hier in einer breiten Marschzunge mündet. Im Westen der Bach mit Feuchtwiesen, Gräben und kleinen Inseln; im Südosten ein Hügel, an dessen Fuß der Hof steht. Drei Ackerschläge, ein Weg nach Osterlund. **Nur 5,1 km nach Osterlund**, Nachbarn in 3,3 und 4,4 km — das dichteste Umfeld der Region. **Der einzige Hof des Kreises an fließendem Wasser.**
 
 **Der Hof.** Wohnhaus von 1923 mit Anbau, dahinter die Betriebsgebäude in Reihe: Brutanlage, Aufzuchthalle, **Räucherei** und ein kleiner Verkaufsraum. Vor dem Hof, an den Bach angeschlossen, **elf Erdteiche in Terrassen** — das Wasser läuft von einem zum nächsten und wieder in die Bek zurück. Dazwischen Kieswege und Weiden.
@@ -168,6 +188,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 7 · Sünnenhang
 
+Adresse: **Sünnenhang 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Suennenhang.svg|Gesamtkarte, Hof Sünnenhang]]
+
 „Sünn" ist plattdeutsch für Sonne — der Hof am Sonnenhang.
 
 **Lage.** Am Fuß eines großen Hügels, an einer Wegekreuzung, mit **fünf Ackerschlägen** in der Nähe — die meiste Ackerfläche der Region. Der Hügel liegt östlich, die Kreisgrenze läuft über seinen Rücken. Im Norden die Marsch der Osterau, wo Ricklefs' Gänse laufen, nur 3,7 km. Nach Osterlund 7,7 km. **Der einzige Hof mit einer nach Süden geneigten Lage.**
@@ -181,6 +203,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 **Was den Hof ausmacht.** Der Hang ist alles. Bergmann sagt, sein Vater habe ihn für verrückt erklärt, weil auf dieser Schräge nie ein Trecker vernünftig fahren konnte. Genau deshalb steht dort heute Obst — und der Frost bleibt im Tal, nicht am Hang.
 
 ### Hof 4 · Aumarsch
+
+Adresse: **Aumarsch 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Aumarsch.svg|Gesamtkarte, Hof Aumarsch]]
 
 **Lage.** In der **Marsch an der Nordau**, wo der Fluss in Schleifen verläuft. Im Westen breite Marschwiesen, im Osten die Geest mit **fünf Ackerschlägen**. Der Hof steht auf der Kante zwischen beidem — wie Brodersen im Nordosten, nur an einem Fluss statt am Meer. Acht Kilometer nach Osterlund, der Bekhof 3,3 km entfernt.
 
@@ -223,6 +247,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 1 · Seekante
 
+Adresse: **Seekante 1** Wohnhaus, **2** Nordflügel mit den Ferienwohnungen · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Seekante.svg|Gesamtkarte, Hof Seekante]]
+
 **Lage.** An der **Nordostküste**, auf derselben Marschkante wie Nordermarsch — nur **3,5 km** von Brodersens Hof und damit sein direkter Nachbar. Im Norden die Küste mit breitem Marschstreifen, im Süden die Geest mit **vier Ackerschlägen**. Elf Kilometer bis Holtum, zwölf bis Osterlund.
 
 **Der Hof.** Vierseithof von 1893, dessen Ställe alle umgebaut sind. Im Nordflügel **fünf Ferienwohnungen** für zwei bis sechs Personen, mit Fenstern zur Marsch. Im Westflügel der **Streichelzoo** mit offenem Stall, im Südflügel Aufenthaltsraum, Waschküche und Frühstücksraum. Der Innenhof ist zum Spielplatz geworden: Sandkasten, Strohballen, ein alter Trecker zum Draufsitzen. Hinter dem Hof ein Weidezuweg in die Marsch.
@@ -241,6 +267,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 13 · Heidkate
 
+Adresse: **Heidkate 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Heidkate.svg|Gesamtkarte, Hof Heidkate]]
+
 **Lage.** Am **westlichen Kreisrand**, unmittelbar an einer großen **Heidefläche**, die bis an den Hof heranreicht. Im Norden und Süden je ein Marschstreifen, dazu **nur zwei Ackerschläge** und ein Wegekreuz. 8,4 km bis Sandhörn, 13,6 bis Reetum. Nachbar Hof 17 in 2,9 km, Hof 16 in 5,8 km.
 
 **Der Hof.** Niedriges Wohnhaus von 1901 mit angebautem Wirtschaftsteil, daneben die **Schleuderei** in einem Anbau von 1988: Schleuder, Rührwerk, Abfüllung, Lager. Dahinter eine offene Halle mit den Beuten, die nicht im Einsatz sind, und ein Anhänger mit Rampe für den Transport. Im Hofgarten stehen dreißig Beuten das ganze Jahr.
@@ -256,6 +284,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 17 · Westerfeld
 
+Adresse: **Westerfeld 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Westerfeld.svg|Gesamtkarte, Hof Westerfeld]]
+
 **Lage.** Auf der **Geest zwischen Marsch und Heide**, mit **sechs Ackerschlägen** — die meiste Ackerfläche am Westufer. Im Norden der Marschstreifen und dahinter das Meer, keine zwei Kilometer entfernt; im Südwesten die Heide, an der Eilts' Bienen stehen. 5,7 km nach Sandhörn, elf nach Reetum. Nachbarn in 2,9 und 3,1 km.
 
 **Der Hof.** Hofplatz in Reihe: Wohnhaus von 1878 mit Krüppelwalmdach, dahinter die alte Scheune, heute Werkstatt, und zwei große Maschinenhallen von 1994 und 2012. Am Rand drei **Getreidesilos mit Trocknungsanlage** — die einzigen im Kreis, die auch Nachbarn nutzen dürfen. Ställe gibt es keine.
@@ -267,6 +297,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 **Was den Hof ausmacht.** Die **Trocknung** ist der eigentliche Wert. Klausens Großvater hat sie 1971 gebaut, als es sonst niemand hatte, und seither bringen die kleineren Höfe ihr Getreide her. Das kostet Klausen zwei Wochen Arbeit im Jahr und bringt ihm mehr Wohlwollen ein als jede Nachbarschaftshilfe.
 
 ### Hof 16 · Wiesenkamp
+
+Adresse: **Wiesenkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Wiesenkamp.svg|Gesamtkarte, Hof Wiesenkamp]]
 
 **Lage.** Direkt auf der **Kante zwischen Marsch und Geest**, das Meer knapp zwei Kilometer nördlich — und **ohne einen einzigen Ackerschlag** im Umkreis von zwei Kilometern. Im Norden breite Marschwiesen mit Gräben und mehreren Weidezuwegen. **Nur 4,3 km nach Sandhörn**, neun nach Reetum — der ortsnächste Hof der Region.
 
@@ -296,6 +328,8 @@ Die **zwanzig Höfe** außerhalb der Ortslagen, zusammen rund **120 Einwohner**.
 
 ### Hof 2 · Tannenkoppel
 
+Adresse: **Tannenkoppel 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Tannenkoppel.svg|Gesamtkarte, Hof Tannenkoppel]]
+
 Der Name ist neu — bis 1998 hieß der Hof Süderkoppel, danach hat ihn niemand mehr so genannt.
 
 **Lage.** Im **Südwesten am Kreisrand**, dort wo die **A 32 endet** — mit Abstand der abgelegenste Hof: 13 km bis Reetum, 13 bis Norderhavn, und der einzige nähere Ort ist Bakendorp auf der Insel. Nördlich die Autobahn und zwei Marschstreifen, südlich die Geest mit einer **Heidefläche** knapp dahinter. Nur zwei Ackerschläge. Nachbar Hof 10 in 4,1 km, sonst nichts in zehn.
@@ -316,6 +350,8 @@ Der Name ist neu — bis 1998 hieß der Hof Süderkoppel, danach hat ihn niemand
 
 
 ### Hof 10 · Heidhus
+
+Adresse: **Heidhus 1** Wohnhaus, **2 bis 5** Ferienhäuser · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Heidhus.svg|Gesamtkarte, Hof Heidhus]]
 
 Plattdeutsch für Heidehaus — so heißt der Hof, seit ihn jemand so auf ein Schild geschrieben hat.
 
@@ -351,6 +387,8 @@ Das Einkommen kommt aus drei Quellen: **Ausgleichszahlungen** für die Pflege, d
 
 ### Hof 14 · Nordauwisch
 
+Adresse: **Nordauwisch 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Nordauwisch.svg|Gesamtkarte, Hof Nordauwisch]]
+
 **Lage.** Mitten in einer **großen, geschlossenen Feuchtwiesenfläche** an der Nordau, mit dichten Entwässerungsgräben und von Wegen umschlossen. **Kein einziger Ackerschlag** in Reichweite. Die Nordau im Südwesten, ein Hügel im Nordosten. **Sechs Kilometer nach Nesborg** — der Hof, der der Bischofsstadt am nächsten liegt; Bargenhof ist 3,1 km entfernt.
 
 **Der Hof.** Wohnhaus von 1902 mit hohem Sockel, weil die Wiesen im Winter unter Wasser stehen. Daneben ein **offener Laufstall**, in den die Tiere selbst entscheiden, ob sie gehen, und die **Käserei** in einem Anbau von 2016 — Kessel, Reifekammer, Kühlraum. Am Weg ein kleiner Verkaufsraum, drei Nachmittage die Woche offen. Um den Hof ein Ring aus Erlen gegen den Wind.
@@ -368,6 +406,8 @@ Die Milch geht **vollständig in die eigene Käserei**: Mozzarella, ein Frischk�
 ## Bei Norderhavn
 
 ### Hof 8 · Werderkamp
+
+Adresse: **Werderkamp 1** · Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Hof_Werderkamp.svg|Gesamtkarte, Hof Werderkamp]]
 
 Nach der Geestinsel — dem Werder — in der Marsch, auf der er steht.
 
