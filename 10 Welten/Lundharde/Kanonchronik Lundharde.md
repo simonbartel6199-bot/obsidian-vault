@@ -6,6 +6,57 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `202bcd7f` Merge pull request #18 from simonbartel6199-bot/claude/project-thread-sa3v04
+
+**Personen** (22)
+
+- Anke-Marie Rohde: Ämter Reitstall im Süden → Reitstall im Süden; Reitstallbetreiberin — kennt jeden Sandweg zu Pferd
+- Beke Timmermann: Ort (Art) Organisation → Viertel
+- Bjørn Lindqvist: Ort – → Holtum; Ort (Art) – → Viertel; Ämter Holtum → Sammler; Holtum
+- Dirk Brodthagen: Ort (Art) Viertel → Organisation; Ämter Gerätewart; Gerätewart — ausführlich in Kapitel IV → Gerätewart
+- Ede Hufschmidt: Ort Reetum → Holtum; Ämter Maschinist → Landmaschinenmechaniker; Maschinist
+- Enno Michelsen: Ort Reetum → Holtum; Ämter Maschinist → Maschinist; Landwirt — fährt beim THW den GKW I
+- Frerk Duncker: Ämter Forstarbeiter bei Warnke → Forstarbeiter bei Warnke; Forstarbeiter
+- Gudrun Wiechmann: Ort Reetum → Holtum; Ämter Helferin → Helferin; Bauunternehmerin — fährt beim THW lieber den kleinen Radlader als den
+- Ihno Fedders: Ort (Art) Viertel → Organisation
+- Jutta Lohmann: Ämter kleiner Hof → kleiner Hof; Landwirtin — hält Weidevieh auf einer Lichtung im Süden
+- Karsten Ohl: Ämter Selbstständiger Schreiner → Selbstständiger Schreiner; Schreiner — hat die Werkstatt am Haus
+- Kevin Bendixen: Ämter Homeoffice → Homeoffice; Softwaretester — ist der Jüngste im harten Kern der Wehr und tagsüber
+- Konstantin Lienau: Ort Holtum → Mittelweg 43; Ort (Art) Viertel → Wohnung; Wohnort – → Mittelweg 43
+- Lisa-Elke Petersen-Asmussen: Ämter Hof am Waldrand → Hof am Waldrand; Landwirtin — hält nebenbei Bienen am Waldrand
+- Maike Gerdes: Ämter Sägewerk → Sägewerk; Sägewerkerin — bedient die Bandsäge und fährt den Gabelstapler
+- Metke Quedens: Ort Holtum → Mittelweg 38; Ort (Art) Viertel → Wohnung; Ämter Im Ort geboren → Älteste des Orts; Wohnort – → Mittelweg 38
+- Norbert Wehde: Ort (Art) Organisation → Viertel; Ämter Waldarbeiter im Ruhestand → Vorsitzender; Waldarbeiter im Ruhestand
+- Rembert Ahsbahs: Ort (Art) Viertel → Organisation
+- Rixte Rohwer: Ort Holtum → Westerweg 9; Ort (Art) Viertel → Wohnung; Ämter Wohnt allein → Hofbesitzerin; Wohnort – → Westerweg 9
+- Rudolf Steen: Ort (Art) Organisation → Viertel
+- Sibbert Dethlefs: Ort (Art) Viertel → Organisation
+- Wilke Emcke: Ort (Art) Viertel → Organisation; Ämter der Hof in der Mitte → Landwirt
+
+**Orte und Bauwerke** (21)
+
+- **neu:** Koppelweg (straße) – liegt in Holtum
+- **neu:** Koppelweg 2 (adresse)
+- **neu:** Köhlerweg (straße) – liegt in Holtum
+- **neu:** Mittelweg (straße) – liegt in Holtum
+- **neu:** Mittelweg 38 (adresse)
+- **neu:** Mittelweg 43 (adresse)
+- **neu:** Mittelweg 9 (adresse)
+- **neu:** Norderweg (straße) – liegt in Holtum
+- **neu:** Norderweg 7 (adresse)
+- **neu:** Sandweg (straße) – liegt in Holtum
+- **neu:** Sandweg 11 (adresse)
+- **neu:** Sandweg 18 (adresse)
+- **neu:** Sandweg 20 (adresse)
+- **neu:** Sandweg 29 (adresse)
+- **neu:** Sandweg 52 (adresse)
+- **neu:** Sandweg 79 (adresse)
+- **neu:** Sandweg 91 (adresse)
+- **neu:** Sandweg 95 (adresse)
+- **neu:** Süderweg (straße) – liegt in Holtum
+- **neu:** Westerweg (straße) – liegt in Holtum
+- **neu:** Westerweg 9 (adresse)
+
 ## 2026-12-30 · `c1bde9ec` Merge pull request #17 from simonbartel6199-bot/claude/project-thread-sa3v04
 
 **Personen** (22)
