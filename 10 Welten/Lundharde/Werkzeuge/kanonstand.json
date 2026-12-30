@@ -185,9 +185,14 @@
 "K-09": {
 "art": "bauwerk",
 "f": {
+"adresse": "Sandweg 101",
 "baujahre": "Standort: im Ort, aber ohne zentrale Lage",
+"baustil": "Adresse: Sandweg 101",
 "gf_bis": "2930",
 "gf_von": "2920",
+"hat_adresse": [
+"Sandweg 101"
+],
 "liegt_in": [
 "Holtum"
 ],
@@ -1530,6 +1535,11 @@
 "art": "adresse",
 "f": {},
 "name": "Hafengasse 2 (Eingangsgebäude)"
+},
+"LU-A-00124": {
+"art": "adresse",
+"f": {},
+"name": "Sandweg 101"
 },
 "LU-F-00001": {
 "art": "fest",

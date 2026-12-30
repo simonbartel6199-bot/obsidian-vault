@@ -6,6 +6,13 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `d8222167` Gesamtkarte der Lundharde: Holtum 1:1 mit Wegnamen, Hausnummern, Registern und Haltestellen (#9)
+
+**Orte und Bauwerke** (2)
+
+- Gerätehaus Holtum: adresse – → Sandweg 101; Baustil – → Adresse: Sandweg 101; Adresse – → Sandweg 101
+- **neu:** Sandweg 101 (adresse)
+
 ## 2026-12-30 · `cf7a3878` Gesamtkarte der Lundharde: Bakenoog 1:1 mit Hausnummern, Registern und Haltestelle (#8)
 
 **Orte und Bauwerke** (3)
