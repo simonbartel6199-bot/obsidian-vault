@@ -6,6 +6,21 @@ tags: [lundharde, kanonchronik]
 
 *Erzeugt von `Werkzeuge/kanonchronik.py` nach jedem Push: was sich am Kanon geändert hat (Personen, Orte und Bauwerke, Fahrzeuge, Teams und Feste). Neueste Einträge oben. Maßgeblich sind die Bände.*
 
+## 2026-12-30 · `815cb47e` Gesamtkarte der Lundharde: Langby 1:1 mit Hausnummern, Straßenregister und Haltestellen (#1)
+
+**Orte und Bauwerke** (10)
+
+- **neu:** 15. Gasse 6 (adresse)
+- **neu:** 2. Gasse 33 (adresse)
+- **entfallen:** Bahnhofsgasse (straße)
+- **neu:** Bahnhofsgasse (Langby) (straße) – liegt in Langby
+- **neu:** Bahnhofsgasse (Nesborg) (straße) – liegt in Marktviertel (Nesborg)
+- **neu:** Bahnhofsgasse 24 (adresse)
+- Gerätehaus Langby: adresse – → 15. Gasse 6; Adresse – → 15. Gasse 6
+- Haus Rickmers (Langby): adresse – → 2. Gasse 33; Baustil – → Adresse: 2. Gasse 33; Adresse – → 2. Gasse 33
+- **neu:** Lange Straße (straße) – liegt in Langby
+- Schifferschule Langby: adresse – → Bahnhofsgasse 24; Adresse – → Bahnhofsgasse 24
+
 ## 2026-12-30 · `5500a831` Vollprofil Élianne II: freigegebenes Lektorat, Humor und Charme ohne neue Tanzeigenheit
 
 **Fahrzeuge, Teams und Feste** (1)

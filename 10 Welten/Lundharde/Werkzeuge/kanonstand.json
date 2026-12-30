@@ -689,10 +689,14 @@
 "K-36": {
 "art": "bauwerk",
 "f": {
+"adresse": "Bahnhofsgasse 24",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
 "gf_bis": "3291",
 "gf_von": "3283",
+"hat_adresse": [
+"Bahnhofsgasse 24"
+],
 "liegt_in": [
 "Langby"
 ],
@@ -707,10 +711,14 @@
 "K-37": {
 "art": "bauwerk",
 "f": {
+"adresse": "15. Gasse 6",
 "baujahre": "Baujahr: frühes 20. Jahrhundert",
 "baustil": "Stil: Backstein-Villenbau, Außendorf-Charakter",
 "gf_bis": "3306",
 "gf_von": "3292",
+"hat_adresse": [
+"15. Gasse 6"
+],
 "liegt_in": [
 "Langby"
 ],
@@ -823,9 +831,14 @@
 "K-45": {
 "art": "bauwerk",
 "f": {
+"adresse": "2. Gasse 33",
 "baujahre": "Standort: 2. Gasse, Außendorf Langby, an der Bardau",
+"baustil": "Adresse: 2. Gasse 33",
 "gf_bis": "3368",
 "gf_von": "3361",
+"hat_adresse": [
+"2. Gasse 33"
+],
 "liegt_in": [
 "Langby"
 ],
@@ -1142,6 +1155,21 @@
 "art": "adresse",
 "f": {},
 "name": "Am Wall 5"
+},
+"LU-A-00060": {
+"art": "adresse",
+"f": {},
+"name": "Bahnhofsgasse 24"
+},
+"LU-A-00061": {
+"art": "adresse",
+"f": {},
+"name": "15. Gasse 6"
+},
+"LU-A-00062": {
+"art": "adresse",
+"f": {},
+"name": "2. Gasse 33"
 },
 "LU-F-00001": {
 "art": "fest",
@@ -14341,15 +14369,6 @@
 },
 "name": "Apothekergasse"
 },
-"LU-S-00004": {
-"art": "straße",
-"f": {
-"liegt_in": [
-"Marktviertel (Nesborg)"
-]
-},
-"name": "Bahnhofsgasse"
-},
 "LU-S-00005": {
 "art": "straße",
 "f": {
@@ -15024,6 +15043,33 @@
 ]
 },
 "name": "Zeilenweg"
+},
+"LU-S-00080": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Langby"
+]
+},
+"name": "Bahnhofsgasse (Langby)"
+},
+"LU-S-00081": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Marktviertel (Nesborg)"
+]
+},
+"name": "Bahnhofsgasse (Nesborg)"
+},
+"LU-S-00082": {
+"art": "straße",
+"f": {
+"liegt_in": [
+"Langby"
+]
+},
+"name": "Lange Straße"
 },
 "LU-T-00001": {
 "art": "termin",
