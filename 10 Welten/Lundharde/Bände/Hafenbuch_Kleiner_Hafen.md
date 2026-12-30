@@ -3,97 +3,177 @@ dokumentart: kanon
 ---
 # Hafenbuch Kleiner Hafen
 
-Der **Binnenhafen des Kreises**, nordöstlich von Frederikskoog. Kein eigener Ort, sondern eine Anlage der Gemeinde.
+## 1 · Überblick
+
+**Der Binnenhafen des Kreises, offen für jeden und im Besitz des Dorfs.**
+
+**Zweck:** der Band über den Hafen. Der Ort steht im [[Dorfbuch_Frederikskoog|Dorfbuch Frederikskoog]], die Wehr im [[Buch_der_Kreiswehren|Buch der Kreiswehren]], der Pegel der Lehne in [[Natur_und_Wetter_der_Lundharde|Natur und Wetter]], der Bus im [[OEPNV_der_Lundharde|ÖPNV]].
 
 Karte: [[10 Welten/Lundharde/Plaene/Gesamtkarte_Frederikskoog.svg|Gesamtkarte, Ausschnitt Frederikskoog]] mit [[Strassenregister_Lundharde|Straßenregister]] · älterer Plan: [[10 Welten/Lundharde/Plaene/Orte/KleinerHafen_Plan.svg|KleinerHafen Plan]]
 
----
-
-## I · Überblick
-
-| | |
+| Feld | Angabe |
 |---|---|
-| **Art** | Binnenhafen mit etwas Fischerei |
-| **Lage** | an der **Lehne**, dem Hauptstrom des Kreises, wo sie in den Lundsee mündet; nordöstlich der Ortslage von Frederikskoog |
-| **Gelände** | rund **450 × 720 m** — ein Achtel von Norderhavn |
-| **Entfernung** | Frederikskoog: **1,9 km** bis zum Ortsmittelpunkt |
-| **Zugang** | offen; kein umzäuntes Betriebsgelände, man fährt einfach hin |
+| **Einwohner** | keine · rund 25 Beschäftigte, alle aus Frederikskoog |
+| **Fläche** | Gelände rund 450 × 720 m |
+| **Lage** | nordöstlich von Frederikskoog an der Lehne, wo sie in den Lundsee mündet |
+| **Gliederung** | ein Kai mit fünf Liegeplätzen, dahinter Hallen, Waage und Büro |
+| **Anbindung** | Straße Zum Kleinen Hafen von der Ringstraße · Bus zum Campingplatz am See, Halt Kleiner Hafen · kein Gleis |
+| **Zuständigkeiten** | Hafengesellschaft der Gemeinde Frederikskoog · Feuerwehr aus Frederikskoog · Zollamt in Norderhavn |
+| **Prägung** | **Massengut, das keine Eile hat, rund 250.000 Tonnen im Jahr** |
 
-**Warum er existiert.** **Binnenschiffe dürfen die Lehne herauffahren, aber nicht auf den Lundsee.** Der See ist offenes Wasser mit Seegang — dafür sind Binnenschiffe weder gebaut noch zugelassen. Hier ist die Grenze, und deshalb wird hier umgeschlagen: von Binnenschiff auf Lastwagen, seltener auf Küstenschiffe.
+**Entfernungen**
 
-**Was umgeschlagen wird:** Baustoffe, Kies, Getreide, Futtermittel, Dünger — was in Masse kommt und keine Eile hat. Nichts Verderbliches. **Rund 250.000 Tonnen im Jahr.**
-
-**Dazu ein Rest Fischerei:** vier Kutter, die auf der Lehne und im südlichen See fischen.
-
-**Und die Folge fürs Dorf:** Frederikskoog ist mit 6.600 Einwohnern das größte Dorf des Kreises — der Hafen ist ein Grund dafür.
+| Ort | Entfernung | Wofür |
+|---|---|---|
+| Frederikskoog, Marktplatz | 2,4 km, 4 Minuten | Wohnort der Beschäftigten |
+| Campingplatz am See | 2,7 km, 5 Minuten | Nachbar auf der Landzunge |
+| Bahnhof Frederikskoog | 4,7 km, 7 Minuten | nächstes Ladegleis |
+| Reetum | 18,8 km, 21 Minuten | Lastwagen in den Westen des Kreises |
+| Nesborg | 23,8 km, 25 Minuten | Lastwagen in den Osten des Kreises |
+| Norderhavn | 28,8 km, 24 Minuten | Zollamt, Seehafen |
 
 ---
 
-## II · Was zum Hafen gehört
+## 2 · Geschichte
 
-**Die Kaimauer** hält alles zusammen: **570 Meter durchgehend**, Spundwand mit Betonholm, davor **3,50 m Wassertiefe**. Keine Becken, keine Schleuse — die Lehne ist hier breit genug, dass die Schiffe längsseits gehen und drehen können.
+### Der Umschlagplatz
 
-### Die fünf Liegeplätze, von Nord nach Süd
+Im 18. Jahrhundert machte die Zollfreiheit Frederikskoog zum Umschlagplatz. Getreide aus der Marsch ging über die Lehne hinaus.
+
+### Der Binnenhafen
+
+Im 19. Jahrhundert entstand der Hafen an der Mündung. Binnenschiffe dürfen die Lehne herauffahren, aber nicht auf den Lundsee, denn für offenes Wasser mit Seegang sind sie weder gebaut noch zugelassen. An dieser Grenze wird umgeladen, meist auf Lastwagen, seltener auf Küstenschiffe.
+
+### Die Kutter
+
+Früher lagen hier zwölf Kutter, heute sind es vier.
+
+### Der Containerplatz
+
+Seit 2011 gibt es den Liegeplatz für Container. Er ist der jüngste Teil des Hafens und der mit dem kleinsten Umschlag.
+
+---
+
+## 3 · Struktur
+
+**Grundfigur.** Ein gerader Kai von 570 Metern, dahinter Lagerflächen und Hallen. Es gibt keine Becken und keine Schleuse. Die Lehne ist hier breit genug, dass die Schiffe längsseits gehen und drehen können.
+
+**Topografie.** Flaches Ufer an der Flussmündung. Die Kaimauer ist eine Spundwand mit Betonholm, davor stehen 3,50 m Wasser.
+
+**Erschließung.** Die Straße Zum Kleinen Hafen führt von der Ringstraße auf das Gelände, vorbei an der Fahrzeugwaage. Einen Zaun gibt es nicht, man fährt einfach hin. Gefahren wird auf Betonplatten und Asphalt, auf den Umschlagflächen liegt Schwerlastpflaster.
+
+### Die Liegeplätze, von Nord nach Süd
 
 | Liegeplatz | Länge | Was dazugehört |
 |---|---|---|
-| **Container** | 110 m | Stapelfläche für rund **200 TEU**, ein Portalkran. Der kleinste Umschlag des Hafens und der jüngste — erst seit **2011** |
-| **Schüttgut** | 110 m | vier **Silos**, Trichter und Förderband, dazu ein **Greiferkran**. Kies, Sand, Getreide, Futtermittel, Dünger |
-| **Stückgut 1** | 90 m | Lagerhalle dahinter |
-| **Stückgut 2** | 90 m | zweite Lagerhalle. Paletten, Baustoffe, Holz, Maschinenteile |
-| **Fischerei** | 80 m | eigener Steg für **vier Kutter**, dazu die **Fischhalle mit Eismaschine** |
+| **Container** | 110 m | Stapelfläche für rund 200 TEU, Portalkran |
+| **Schüttgut** | 110 m | vier Silos, Trichter, Förderband, Greiferkran |
+| **Stückgut 1** | 90 m | Lagerhalle, Zum Kleinen Hafen 6 |
+| **Stückgut 2** | 90 m | Lagerhalle, Zum Kleinen Hafen 4 |
+| **Fischerei** | 80 m | Steg für vier Kutter, Fischhalle mit Eismaschine, Zum Kleinen Hafen 2 |
 
-### Dahinter
+### Hinter dem Kai
 
-**Hafenbüro**, **Fahrzeugwaage** an der Zufahrt, **Parkfläche**. Kein Zollamt — das sitzt in Norderhavn.
-
-### Was fehlt, sagt am meisten
-
-**Kein Gleisanschluss.** Alles, was hier ankommt, geht auf Lastwagen weiter. Die Bahnstrecke folgt zwar der Lehne, aber sie führt am Hafen vorbei, nicht hinein.
-
----
+Dort stehen das Hafenbüro (Zum Kleinen Hafen 10), die Fahrzeugwaage (Zum Kleinen Hafen 8) und eine Parkfläche.
 
 ### Die Beleuchtung
 
-**Eigene Hafenbeleuchtung, auf Taghelligkeit ausgelegt** — Mastaufsatzstrahler auf Stahlmasten über den Fahrwegen, Flutlichtmasten über den Umschlagflächen, Arbeitsplatzleuchten an den Kranbahnen. **Nichts davon ist historisch, nichts davon soll gemütlich wirken:** Wer hier nachts arbeitet, muss sehen, wohin er tritt.
-
-**Der Boden** ist Betonplatte und Asphalt, auf den Umschlagflächen Schwerlastpflaster.
-
-## III · Betrieb und Menschen
-
-**Die Hafengesellschaft gehört der Gemeinde Frederikskoog** — anders als in Norderhavn, wo Reetum nur ein Viertel hält. Das erklärt die Offenheit des Geländes: Der Hafen ist kommunal, kein Konzern.
-
-**Rund fünfundzwanzig Beschäftigte:** Hafenmeister, drei Kranführer, Lagerarbeiter, zwei im Büro, ein Wiegemeister. Die **Fischer** sind selbständig und mieten nur Liegeplatz und Halle.
-
-**Die Schiffe** kommen unregelmäßig, **drei bis sechs in der Woche**. Europaschiffe und Großmotorgüterschiffe, meist unter niederländischer oder deutscher Flagge; die Besatzungen leben an Bord.
-
-### Die Leute
-
-**Egon Westphal (62), Hafenmeister.** Seit dreißig Jahren dabei, kennt jeden Schiffsführer, der regelmäßig kommt, und dessen Frau meist auch. Sagt am Funk wenig und am Kai viel.
-
-**Kathleen Schult (43), Büro.** Frachtpapiere, Liegegebühren — und die Zollformalitäten, die eigentlich nach Norderhavn gehören und trotzdem hier vorbereitet werden, weil es sonst niemand macht.
-
-**Lutz Ostwald (41), Kranführer.** Fährt den Greiferkran am Schüttgutplatz und den Portalkran am Container, je nachdem, was ansteht.
-
-**Alfred Riis (68), Fischer.** Der Älteste der vier, fährt noch selbst hinaus. Er weiß, wie es war, als hier zwölf Kutter lagen; er erzählt es aber nur, wenn man fragt.
-
-### Was den Hafen ausmacht
-
-Er ist **der einzige Ort im Kreis, an dem man Schiffe von nah sehen kann, ohne dass einen jemand wegschickt.** Frederikskooger gehen abends am Kai spazieren, Kinder sehen beim Löschen zu, und niemand hat je etwas dagegen gesagt.
+Strahler auf Stahlmasten machen die Fahrwege taghell. Über den Umschlagflächen steht Flutlicht, an den Kranbahnen hängen Arbeitsleuchten.
 
 ---
 
-## IV · Beziehungen zum Kreis
+## 4 · Infrastruktur und Versorgung
 
-**Zu Frederikskoog** ist die Bindung vollständig. Der Hafen gehört der Gemeinde, die Beschäftigten wohnen im Dorf, und der Kai ist Teil des Dorfalltags. Wer in Frederikskoog aufwächst, kennt den Hafen, bevor er in die Schule kommt.
+### Hafengesellschaft
 
-**Zu Norderhavn** eine klare Arbeitsteilung: **Was über See kommt, geht dorthin; was über die Flüsse kommt, hierher.** Man konkurriert nicht, weil man verschiedene Schiffe bedient. Der Zoll sitzt in Norderhavn — weshalb Kathleen Schult Formulare vorbereitet, für die sie nicht zuständig ist.
+Sie gehört ganz der Gemeinde Frederikskoog. Was der Hafen verdient, bleibt im Ort.
 
-**Zu den Höfen** über das Schüttgut. Futtermittel und Dünger für die halbe östliche Geest kommen hier an, Christiansens Raps vom Grenzkamp geht von hier weg. **Wenn der Greiferkran steht, merken es zwanzig Betriebe.**
+**Egon Westphal (62), Hafenmeister** — ist seit dreißig Jahren dabei. Er kennt jeden Schiffsführer, der regelmäßig kommt, und dessen Frau meist auch. Am Funk sagt er wenig und am Kai viel.
 
-**Zum Kreis** ist die Beziehung dünn. Der Hafen taucht in der Kreispolitik nicht auf, weil er niemandem Ärger macht.
+**Kathleen Schult (43), Hafenbüro** — macht Frachtpapiere und Liegegebühren. Die Zollformulare bereitet sie auch vor, obwohl sie nach Norderhavn gehören, weil es sonst niemand macht.
 
-### Der offene Punkt
+### Schiffe
 
-**Der fehlende Gleisanschluss.** Alle paar Jahre schlägt jemand vor, die Bahnstrecke anzubinden — sie folgt der Lehne und führt keine dreihundert Meter vorbei. Und jedes Mal rechnet es sich nicht.
+Drei bis sechs kommen in der Woche, ohne festen Plan. Es sind Europaschiffe und Großmotorgüterschiffe, meist unter niederländischer oder deutscher Flagge. Die Besatzungen leben an Bord.
 
+### Der fehlende Gleisanschluss
+
+Was hier ankommt, geht auf Lastwagen weiter. Das nächste Ladegleis liegt am Bahnhof, am anderen Ende des Orts. Alle paar Jahre schlägt jemand vor, den Hafen anzubinden, und jedes Mal rechnet es sich nicht.
+
+---
+
+## 5 · Gefahrenabwehr
+
+### Feuerwehr
+
+Zuständig ist die Wehr Frederikskoog mit dem Gerätehaus an der Ostergracht 181, 3,4 Kilometer entfernt. Eine eigene Wache hat der Hafen nicht, aber mindestens drei der Aktiven arbeiten am Kai.
+
+**Femke Mulder (35), stellvertretende Wehrführerin** — arbeitet im Hafen und ist im Wasserrettungszug des Kreises die Fachfrau für Hafen und Wasserverkehr.
+
+| Fahrzeug | Kennung | Wofür am Hafen |
+|---|---|---|
+| HLF 20 | 3/46-1 | Brand und technische Hilfe |
+| GW-Boot | 3/57-1 | bringt das Rettungsboot ans Wasser |
+| WLF 18/5900 | 3/65-1 | holt den passenden Abrollbehälter, darunter den AB Boot |
+
+**Warum genau diese Ausstattung.** Der Hafen, der Yachthafen und der See liegen im Umkreis weniger Kilometer. Deshalb hat Frederikskoog den einzigen Abrollbehälter Boot im Kreis.
+
+### Hochwasser
+
+Bei Hochwasser der Lehne kann der Kai überströmt werden. Das Wasser kommt aus dem Oberlauf und braucht ein bis zwei Tage bis hierher. Am Hafen weiß man also vorher, was kommt.
+
+---
+
+## 6 · Wovon man lebt
+
+### Umschlag
+
+- **Schüttgut** — Kies, Sand, Getreide, Futtermittel und Dünger.
+- **Stückgut** — Paletten, Baustoffe, Holz und Maschinenteile.
+- **Container** — der kleinste Umschlag des Hafens.
+
+Verderbliches kommt nicht über den Kleinen Hafen.
+
+### Fischerei
+
+Vier Kutter fischen auf der Lehne und im südlichen See. Die Fischer sind selbständig und mieten Liegeplatz und Halle.
+
+---
+
+## 7 · Menschen
+
+Zum Hafen gehören der Hafenmeister, drei Kranführer, der Silomeister, ein Wiegemeister, zwei im Büro und die Lagerarbeiter.
+
+**Joost Dekker (34), Kranführer und Schichtleiter** — ist der Jüngste mit Verantwortung. Er will Westphals Stelle, wenn der geht, und alle wissen es.
+
+**Lutz Ostwald (41), Kranführer** — fährt den Greiferkran am Schüttgut und den Portalkran am Container, je nachdem, was ansteht.
+
+**Fenna Bakker (34), Kranführerin** — fährt bei der Feuerwehr den Wechsellader, weil sie das Verlasten beruflich macht.
+
+**Gerrit Koster (47), Silomeister** — kennt jede Pumpe und jeden Kompressor im Hafen. In der Wehr ist er seit 2010.
+
+**Alfred Riis (68), Fischer** — ist der Älteste der vier und fährt noch selbst hinaus. Er weiß, wie es mit zwölf Kuttern war, erzählt es aber nur, wenn man fragt.
+
+### Der Kai am Abend
+
+Frederikskooger gehen abends am Kai spazieren, und Kinder sehen beim Löschen zu. Man steht nah an den Schiffen, und niemand schickt einen weg.
+
+---
+
+## 8 · Beziehungen
+
+### Zu Frederikskoog
+
+Der Hafen gehört der Gemeinde, und die Beschäftigten wohnen im Dorf. Wer dort aufwächst, kennt den Kai, bevor er in die Schule kommt. Wenn im Yachthafen etwas Schweres zu bewegen ist, ruft Hafenmeisterin Neeltje Prins bei Joost Dekker an.
+
+### Zu Norderhavn
+
+Was über See kommt, geht dorthin. Was über den Fluss kommt, geht hierher. Man bedient verschiedene Schiffe und macht sich keine Konkurrenz.
+
+### Zu den Höfen
+
+Futtermittel und Dünger für die halbe östliche Geest kommen hier an, der Raps vom Grenzkamp geht von hier weg. Wenn der Greiferkran steht, merken es zwanzig Betriebe.
+
+### Zum Kreis
+
+In der Kreispolitik taucht der Hafen nicht auf, weil er niemandem Ärger macht.

@@ -22,12 +22,13 @@ tags: [lundharde, stichwort, person, entwurf]
 
 ## Stichworte
 - Seit dreißig Jahren dabei
-- Seit dreißig Jahren dabei, kennt jeden Schiffsführer, der regelmäßig kommt, und dessen Frau meist auch
-- Sagt am Funk wenig und am Kai viel
+- ist seit dreißig Jahren dabei
+- Er kennt jeden Schiffsführer, der regelmäßig kommt, und dessen Frau meist auch
+- Am Funk sagt er wenig und am Kai viel
 
 ## Verbunden mit
 - [[Frederikskoog]]
 
 ## Fundstellen
 - [[Dorfbuch_Frederikskoog#VIII · Menschen]]
-- [[Hafenbuch_Kleiner_Hafen#Die Leute]]
+- [[Hafenbuch_Kleiner_Hafen#Hafengesellschaft]]

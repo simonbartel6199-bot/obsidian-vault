@@ -3074,7 +3074,7 @@ Saal mit flacher Decke · **Westempore mit Orgel** · Sakristei am Chor.
 
 #### Die Gleise
 
-**Zwei Bahnsteiggleise**, dazu das **Ladegleis** zum Kleinen Hafen.
+**Zwei Bahnsteiggleise**, dazu ein **Ladegleis**.
 
 #### Die Räume
 

@@ -101,7 +101,7 @@
    "geburtsjahr": 1991,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Stellvertreterin"
+   "rolle": "stellvertretende Wehrführerin"
   },
   {
    "id": "LU-P-00011",
@@ -141,7 +141,7 @@
    "geburtsjahr": 1992,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Kranführerin im Kleinen Hafen"
+   "rolle": "Kranführerin; Kranführerin im Kleinen Hafen"
   },
   {
    "id": "LU-P-00015",
@@ -171,7 +171,7 @@
    "geburtsjahr": 1979,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Silomeister am Schüttgutliegeplatz"
+   "rolle": "Silomeister; Silomeister am Schüttgutliegeplatz"
   },
   {
    "id": "LU-P-00018",
@@ -6416,7 +6416,7 @@
    "geburtsjahr": 1983,
    "zeit": null,
    "status": "aktiv",
-   "rolle": "Büro"
+   "rolle": "Hafenbüro"
   },
   {
    "id": "LU-P-00654",

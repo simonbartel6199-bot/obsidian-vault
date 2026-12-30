@@ -7,10 +7,10 @@ aliases: ["LU-P-00014"]
 alter: 34
 viertel: []
 organisation: ["[[Feuerwehr Frederikskoog]]"]
-rolle: "Kranführerin im Kleinen Hafen"
+rolle: "Kranführerin; Kranführerin im Kleinen Hafen"
 ort: ["[[Frederikskoog]]"]
 ort_art: "Organisation"
-quelle: ["Buch_der_Kreiswehren"]
+quelle: ["Hafenbuch_Kleiner_Hafen", "Buch_der_Kreiswehren"]
 tags: [lundharde, stichwort, person, entwurf]
 ---
 # Fenna Bakker
@@ -18,14 +18,16 @@ tags: [lundharde, stichwort, person, entwurf]
 *Stichwortnotiz (Entwurf). Maßgeblich ist der verlinkte Band; hier steht nichts, was nicht dort steht.*
 
 ## Kurz
-34 Jahre · Kranführerin im Kleinen Hafen · Feuerwehr Frederikskoog
+34 Jahre · Kranführerin · Kranführerin im Kleinen Hafen · Feuerwehr Frederikskoog
 
 ## Stichworte
+- fährt bei der Feuerwehr den Wechsellader, weil sie das Verlasten beruflich macht
 - Fenna Bakker (34), Kranführerin im Kleinen Hafen
 
 ## Verbunden mit
 - [[Feuerwehr Frederikskoog]]
 
 ## Fundstellen
+- [[Hafenbuch_Kleiner_Hafen#7 · Menschen]]
 - [[Buch_der_Kreiswehren#Harter Kern]]
 - [[Buch_der_Kreiswehren#Qualifikationen nach FwDV 2]]
